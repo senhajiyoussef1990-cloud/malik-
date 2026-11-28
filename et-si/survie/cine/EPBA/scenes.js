@@ -149,7 +149,7 @@ return SCENES[0];})();
 ['seconde','compte'].forEach(w=>RED_W.add(w));['18','heures','gestes','minute','abonne-toi'].forEach(w=>GREEN_W.add(w));
 // accroche sans la signature (elle est dite à la fin)
 function hook(H){return (c,t,d)=>{const sig=signature;signature=()=>{};try{H(c,t,d);}finally{signature=sig;}flash(c,t);};}
-function flash(c,t){const a=1-clamp(t/0.18);if(a>0){c.fillStyle=`rgba(255,255,255,${0.35*a})`;c.fillRect(0,0,W,H);}}
+function flash(c,t){const a=1-clamp(t/0.18);if(a>0){c.fillStyle=`rgba(255,255,255,${0.22*a})`;c.fillRect(0,0,W,H);}}
 function logoEtSi(c,cx,cy,s,a){if(a<=0)return;c.save();c.globalAlpha=a;c.translate(cx,cy);c.scale(s,s);c.textAlign='center';c.textBaseline='middle';c.font='900 210px M';c.letterSpacing='6px';
   c.shadowColor='rgba(0,0,0,0.6)';c.shadowBlur=30;c.fillStyle='#FF9F1C';c.fillText('ET SI',-70,0);c.fillStyle=PAL.blanc;c.fillText('?',345,0);c.shadowBlur=0;c.fillStyle=PAL.rouge;c.fillRect(-300,120,600*eout(a),16);c.restore();}
 function chrono(c,x,y,r,t,a){if(a<=0)return;c.save();c.globalAlpha=a;c.translate(x,y);c.fillStyle='rgba(16,24,36,0.9)';c.beginPath();c.arc(0,0,r,0,TAU);c.fill();
@@ -159,9 +159,9 @@ function chrono(c,x,y,r,t,a){if(a<=0)return;c.save();c.globalAlpha=a;c.translate
   const an=-Math.PI/2+TAU*k;c.strokeStyle=PAL.blanc;c.lineWidth=10;c.beginPath();c.moveTo(0,0);c.lineTo(Math.cos(an)*r*0.66,Math.sin(an)*r*0.66);c.stroke();c.fillStyle=PAL.rouge;c.beginPath();c.arc(0,0,16,0,TAU);c.fill();c.restore();}
 const SCENES=[hook(H0),hook(H1),hook(H2),hook(H3),hook(H4),
 (c,t,d)=>{darkBg(c);flash(c,t);chrono(c,W/2,800,250,t,clamp(t/0.3));
-  c.save();c.textAlign='center';c.font='900 86px M';c.fillStyle=PAL.blanc;c.globalAlpha=clamp(t/0.3);c.fillText('Dans ces moments-là,',W/2,300);
-  c.fillStyle=PAL.rouge;c.globalAlpha=clamp((t-C('seconde',1.2)+0.3)/0.3);c.font='900 96px M';c.fillText('chaque seconde compte',W/2,1200);c.restore();grade(c,t,{vig:0.45});},
-(c,t,d)=>{planche(c,t,t,[['horloge','',C('jour',0.4)-0.2,'chaque jour à 18 h'],['secours','oui',C('gestes',2.4)-0.3,'les bons gestes'],['sablier','',C('minute',3.6)-0.3,'moins d’une minute']],{kicker:'SUR LA CHAÎNE',cols:3,s:0.95,y:900});
+  c.save();c.textAlign='center';kicker(c,'DANS CES MOMENTS-LÀ',300,clamp(t/0.3));
+  c.fillStyle=PAL.rouge;c.globalAlpha=clamp((t-C('seconde',1.2)+0.3)/0.3);c.font='900 88px M';c.fillText('CHAQUE SECONDE',W/2,1170);c.fillText('COMPTE',W/2,1270);c.restore();grade(c,t,{vig:0.45});},
+(c,t,d)=>{planche(c,t,t,[['horloge','',C('jour',0.4)-0.2,'18 h'],['secours','oui',C('gestes',2.4)-0.3,'bons gestes'],['sablier','',C('minute',3.6)-0.3,'< 1 minute']],{kicker:'SUR LA CHAÎNE',cols:3,s:0.95,y:900});
   logoEtSi(c,W/2+30,470,0.62,clamp(t/0.3));},
 (c,t,d)=>{darkBg(c);const g=rg(c,W/2,700,0,900,[[0,'rgba(255,140,40,0.22)'],[1,'rgba(0,0,0,0)']]);c.fillStyle=g;c.fillRect(0,0,W,H);
   logoEtSi(c,W/2+30,520,1.15,clamp(t/0.35));button(c,'ABONNE-TOI',1150,clamp((t-C('abonne',0.3))/0.3),true);signature(c,t,C('saurais',1.4)-0.2);
