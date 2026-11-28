@@ -9,18 +9,18 @@ function logo(x,cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.textAlign='c
 function perso(x,who,cx,cy,u,o={}){acteur(x,who,cx,cy,u,{turn:1,look:0,ex:o.ex||{eye:1,brow:0.3,mouth:0.6},near:o.near||{},far:o.far||{}},{light:LT(u,0.9,'rgba(255,190,120,1)')});}
 function pict(x,n,px,py,s,a){x.save();x.globalAlpha=a;picto(x,n,px,py,s,1,'',1);x.restore();}
 function profil(){const w=1080,h=1080;cv.width=w;cv.height=h;const x=cv.getContext('2d');fond(x,w,h);glow(x,540,470,560,'rgba(255,140,40,0.32)');
-  x.textAlign='center';x.textBaseline='middle';x.font='900 900px M';x.fillStyle='rgba(255,159,28,0.95)';x.shadowColor='rgba(0,0,0,0.5)';x.shadowBlur=40;x.fillText('?',700,470);x.shadowBlur=0;
-  perso(x,'heros',450,470,150,{ex:{eye:1,brow:0.3,mouth:0.25}});
+  x.textAlign='center';x.textBaseline='middle';x.font='900 900px M';x.fillStyle='rgba(255,159,28,0.95)';x.shadowColor='rgba(0,0,0,0.5)';x.shadowBlur=40;x.fillText('?',540,470);x.shadowBlur=0;
+  
   x.fillStyle=lg(x,0,700,0,1080,[[0,'rgba(8,11,16,0)'],[0.55,'rgba(8,11,16,0.95)'],[1,'rgba(8,11,16,1)']]);x.fillRect(0,700,w,380);
   x.fillStyle='rgba(8,11,16,0.9)';x.beginPath();x.roundRect(270,800,540,150,26);x.fill();x.fillStyle=PAL.rouge;x.fillRect(270,800,14,150);
   x.font='900 104px M';x.letterSpacing='8px';x.fillStyle=OR;x.fillText('ET SI',512,878);x.fillStyle=PAL.blanc;x.fillText('?',728,878);return cv.toDataURL('image/png');}
 // couverture : zone sûre centrale (mobile rogne les côtés), photo de profil en bas à gauche sur ordinateur
 function couverture(w,h,safe){cv.width=w;cv.height=h;const x=cv.getContext('2d');fond(x,w,h);const cx=w/2,cy=h/2;glow(x,cx,cy,w*0.45,'rgba(255,140,40,0.18)');
   const items=[['coeur',-1],['secours',-1],['couverture',-1],['horloge',1],['telephone',1],['pile',1]];let li=0,ri=0;const ps=h/830;
-  for(const [n,side] of items){const k=side<0?li++:ri++;const px=cx+side*(safe.w/2+h*0.22+k*h*0.27),py=cy+(k%2?h*0.1:-h*0.1);if(px<h*0.12||px>w-h*0.12)continue;pict(x,n,px,py,ps,0.45);}
+  for(const [n,side] of items){const k=side<0?li++:ri++;const px=cx+side*(safe.w/2+h*0.02+k*h*0.3),py=cy+(k%2?h*0.1:-h*0.1);if(px<h*0.12||px>w-h*0.12)continue;pict(x,n,px,py,ps,0.45);}
   const u=safe.h*0.115,bx=cx-safe.w*0.43,by=cy-safe.h*0.3;
-  perso(x,'heros',bx,by,u,{ex:{eye:1,brow:0.3,mouth:0.25}});
-  const ax=cx+safe.w*0.45;perso(x,'ami',ax,by+0.25*u,u*0.95,{ex:{eye:1,brow:0.3,mouth:0.25}});
+  
+  const ax=cx+safe.w*0.45;
   x.fillStyle=lg(x,0,cy+safe.h*0.22,0,h,[[0,'rgba(8,11,16,0)'],[1,'rgba(8,11,16,0.92)']]);x.fillRect(0,cy+safe.h*0.22,w,h);
   logo(x,cx,cy-safe.h*0.16,safe.h/560);
   x.textAlign='center';x.textBaseline='middle';x.letterSpacing='0px';x.font=`800 ${Math.round(safe.h*0.09)}px M`;x.fillStyle=PAL.blanc;x.fillText('Saurais-tu comment réagir ?',cx,cy+safe.h*0.17);
