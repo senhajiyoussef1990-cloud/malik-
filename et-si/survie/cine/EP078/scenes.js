@@ -1,0 +1,13 @@
+['baies','bouche','toxicité','innocuité'].forEach(w=>RED_W.add(w));['retire','antipoisons','plante','photographies','070','112','étiquettes','surveille'].forEach(w=>GREEN_W.add(w));
+function jardin(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T);b.fillStyle='#3e6a32';for(const [x,y,r] of [[1080,1330,120],[1180,1300,110],[1130,1250,100]]){b.beginPath();b.arc(x,y,r,0,TAU);b.fill();}b.fillStyle='#c0203a';for(let i=0;i<22;i++){const r=mulberry(i+9);b.beginPath();b.arc(1010+r()*240,1200+r()*200,11,0,TAU);b.fill();}return [B,b];}
+function scene(b,T,k){role(b,'enfant',840,1290,120,{look:0.9,eye:1,mouth:0.4,near:{to:[840+0.6*120,1290-0.2*120],hand:'grip'}});role(b,'femme',380,1000,175,{look:0.95,eye:lerp(0.8,1,k),brow:0.8*k,mouth:0.4*k,near:k>0.4?{to:[380+1.0*175,1000+0.6*175],hand:'open',ang:-0.4}:{}});}
+const SCENES=[
+(c,t,d)=>{const [B,b]=jardin(t);scene(b,t,ease(seg(t,0.4,1)));accroche(c,t,d,B,camAt(t,d,{x:760,y:1100,z:1.0},{x:760,y:1110,z:1.08}),['ton enfant avalait','des baies inconnues ?']);},
+(c,t,d)=>{const [B,b]=jardin(t);scene(b,t,1);show(c,B,camAt(t,d,{x:760,y:1110,z:1.08},{x:860,y:1250,z:1.35}));grade(c,t);tag(c,'DE PETITES BAIES COLORÉES',T1,clamp((t-C('baies',2.0))/0.3),'rouge',40);tag(c,'IL EN A MIS EN BOUCHE',T2,clamp((t-C('bouche',4.4))/0.3),'rouge',42);},
+(c,t,d)=>planche(c,t,t,[['bouche','oui',C('retire',0.3),'retire les restes'],['antipoison','oui',C('antipoisons',2.8)-0.3,'Antipoisons']],{kicker:'TOUT DE SUITE',y:860}),
+(c,t,d)=>planche(c,t,t,[['etiquette','oui',C('plante',1.6)-0.3,'nom de la plante'],['photo','oui',C('photographies',2.6)-0.3,'photos']],{kicker:'IDENTIFIE-LA',y:860}),
+(c,t,d)=>{planche(c,t,t,[['baies','',C('toxicite',0.4)-0.2,'l’apparence ne dit rien']],{kicker:'LA TOXICITÉ VARIE',y:820,s:1.8});tag(c,'NE TE FIE PAS À L’ASPECT',1250,clamp((t-C('apparence',4.0))/0.3),'rouge',40);},
+(c,t,d)=>{planche(c,t,t,[['antipoison','oui',C('070',1.0)-0.3,'Antipoisons'],['secours','oui',C('urgence',3.8)-0.3,'danger vital']],{kicker:'EN BELGIQUE',y:860});c.save();c.font='900 56px M';c.textAlign='center';c.globalAlpha=clamp((t-C('070',1.0))/0.3);c.fillStyle=PAL.vert;c.fillText('070 245 245',W/2-225,1270);c.globalAlpha=clamp((t-C('urgence',3.8))/0.3);c.fillStyle=PAL.rouge;c.fillText('112',W/2+225,1270);c.restore();},
+(c,t,d)=>planche(c,t,t,[['etiquette','oui',C('etiquettes',1.8)-0.3,'étiquettes'],['yeux','oui',C('surveille',3.6)-0.3,'surveillance']],{kicker:'POUR LA SUITE',y:860}),
+(c,t,d)=>fin(c,t,d,[['Retire les restes de sa bouche',PAL.vert],['Centre Antipoisons : 070 245 245',PAL.vert],['Photographie la plante',PAL.vert],['L’aspect ne dit rien de la toxicité',PAL.rouge]]),
+];
