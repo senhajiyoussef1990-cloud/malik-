@@ -167,11 +167,11 @@ const SCENES=[hook(H0),hook(H1),hook(H2),hook(H3),hook(H4),
 (c,t,d)=>{darkBg(c);flash(c,t);chrono(c,W/2,800,250,t,clamp(t/0.3));
   c.save();c.textAlign='center';kicker(c,'DANS CES MOMENTS-LÀ',300,clamp(t/0.3));
   c.fillStyle=PAL.rouge;c.globalAlpha=clamp((t-C('seconde',1.2)+0.3)/0.3);c.font='900 88px M';c.fillText('CHAQUE SECONDE',W/2,1170);c.fillText('COMPTE',W/2,1270);c.restore();grade(c,t,{vig:0.45});},
-(c,t,d)=>{planche(c,t,t,[['horloge','',C('jour',0.4)-0.2,'18 h'],['secours','oui',C('gestes',2.4)-0.3,'bons gestes'],['sablier','',C('minute',3.6)-0.3,'< 1 minute']],{kicker:'SUR LA CHAÎNE',cols:3,s:0.95,y:900});
+(c,t,d)=>{planche(c,t,t,[['horloge','',C('jour',0.4)-0.2,'10 h · 18 h'],['secours','oui',C('gestes',2.4)-0.3,'bons gestes'],['sablier','',C('minute',3.6)-0.3,'< 1 minute']],{kicker:'SUR LA CHAÎNE',cols:3,s:0.95,y:900});
   logoEtSi(c,W/2+30,470,0.62,clamp(t/0.3));},
 (c,t,d)=>{darkBg(c);const g=rg(c,W/2,700,0,900,[[0,'rgba(255,140,40,0.22)'],[1,'rgba(0,0,0,0)']]);c.fillStyle=g;c.fillRect(0,0,W,H);
   logoEtSi(c,W/2+30,520,1.15,clamp(t/0.35));button(c,'ABONNE-TOI',1150,clamp((t-C('abonne',0.3))/0.3),true);signature(c,t,C('saurais',1.4)-0.2);
-  c.save();c.font='700 40px M';c.fillStyle='rgba(245,245,245,0.75)';c.textAlign='center';c.globalAlpha=clamp((t-0.6)/0.4);c.fillText('1 vidéo par jour à 18 h',W/2,1300);c.restore();
+  c.save();c.font='700 40px M';c.fillStyle='rgba(245,245,245,0.75)';c.textAlign='center';c.globalAlpha=clamp((t-0.6)/0.4);c.fillText('2 vidéos par jour · 10 h et 18 h',W/2,1300);c.restore();
   grade(c,t,{vig:0.45});const fo=ease(seg(t,d-0.9,d));if(fo>0){c.fillStyle=`rgba(4,6,10,${fo})`;c.fillRect(0,0,W,H);}},
 ];
 </script></body></html>

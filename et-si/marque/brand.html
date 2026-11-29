@@ -24,7 +24,7 @@ function couverture(w,h,safe){cv.width=w;cv.height=h;const x=cv.getContext('2d')
   x.fillStyle=lg(x,0,cy+safe.h*0.22,0,h,[[0,'rgba(8,11,16,0)'],[1,'rgba(8,11,16,0.92)']]);x.fillRect(0,cy+safe.h*0.22,w,h);
   logo(x,cx,cy-safe.h*0.16,safe.h/560);
   x.textAlign='center';x.textBaseline='middle';x.letterSpacing='0px';x.font=`800 ${Math.round(safe.h*0.09)}px M`;x.fillStyle=PAL.blanc;x.fillText('Saurais-tu comment réagir ?',cx,cy+safe.h*0.17);
-  x.font=`600 ${Math.round(safe.h*0.052)}px M`;x.fillStyle='rgba(245,245,245,0.75)';x.fillText('Premiers secours et sécurité · 1 vidéo par jour à 18 h',cx,cy+safe.h*0.31);
+  x.font=`600 ${Math.round(safe.h*0.052)}px M`;x.fillStyle='rgba(245,245,245,0.75)';x.fillText('Premiers secours et sécurité · 2 vidéos par jour, 10 h et 18 h',cx,cy+safe.h*0.31);
   return cv.toDataURL('image/png');}
 window.READY=document.fonts.load('900 100px M').then(()=>document.fonts.load('600 26px M')).then(()=>true);
 </script></body></html>
