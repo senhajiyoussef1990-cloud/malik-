@@ -5,7 +5,7 @@
 <script>
 /* EP070 — « Et si un nuage de fumée toxique approchait de ton quartier ? » — Texte repris mot pour mot de kits-90s-lot-18.json (EP067), placé en épisode 70 ; fin de la série « … pour plus de conseils ». */
 ['dangereux','fumée','toxique'].forEach(w=>RED_W.add(w));['abri','bâtiment','ferme','arrête','centrale','messages'].forEach(w=>GREEN_W.add(w));
-function quartier(T,k){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T,{fleurs:false});fumee(b,1150,1050,1.5,T,'rgba(110,110,80,',0.9*k);assombrir(b,0.25*k,'60,60,30');return [B,b];}
+function quartier(T,k){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T,{fleurs:false});fumee(b,1150,1050,1.5,T,'rgba(90,90,60,',1.8*k);assombrir(b,0.25*k,'60,60,30');return [B,b];}
 function scene(b,T,k){role(b,'heros',520,1000,170,{look:0.95,eye:1,brow:0.6*k,mouth:0.3*k,near:{to:[520+0.9*170,1000+0.5*170],hand:'grip'},after:tenir('smartphone',0.006)});}
 const SCENES=[
 (c,t,d)=>{const k=ease(seg(t,0,d));const [B,b]=quartier(t,k);scene(b,t,k);accroche(c,t,d,B,camAt(t,d,{x:740,y:1100,z:1.0},{x:760,y:1110,z:1.08}),['un nuage de fumée','toxique approchait','de ton quartier ?']);},
