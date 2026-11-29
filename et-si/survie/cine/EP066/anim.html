@@ -15,7 +15,7 @@ const SCENES=[
 (c,t,d)=>planche(c,t,t,[['meteoAlerte','oui',C('alertes',1.4)-0.3,'alertes météo']],{kicker:'AVANT DE PARTIR',y:820,s:1.8}),
 (c,t,d)=>planche(c,t,t,[['batiment','oui',C('batiment',0.8)-0.3,'abrite-toi dans un bâtiment']],{kicker:'PENDANT L’ORAGE',y:820,s:1.8}),
 (c,t,d)=>{planche(c,t,t,[['arbreIco','non',C('arbre',1.4)-0.3,'jamais sous un arbre']],{kicker:'CONTRE LA FOUDRE',y:820,s:1.8});},
-(c,t,d)=>planche(c,t,t,[['pylone','non',C('metalliques',1.4)-0.3,'loin du métal'],['meteoAlerte','oui',C('recommandations',3.0)-0.3,'consignes officielles']],{kicker:'ÉLOIGNE-TOI',y:860}),
+(c,t,d)=>planche(c,t,t,[['pylone','non',C('metalliques',1.4)-0.3,'loin du métal'],['meteoAlerte','oui',C('recommandations',3.0)-0.3,'consignes']],{kicker:'ÉLOIGNE-TOI',y:860}),
 (c,t,d)=>planche(c,t,t,[['horloge','oui',C('passe',1.4)-0.3,'attends la fin du danger']],{kicker:'AVANT DE REPARTIR',y:820,s:1.8}),
 (c,t,d)=>fin(c,t,d,[['Consulte les alertes avant de partir',PAL.vert],['Abrite-toi dans un bâtiment',PAL.vert],['Jamais sous un arbre, loin du métal',PAL.rouge],['Attends que le danger soit passé',PAL.vert]]),
 ];
