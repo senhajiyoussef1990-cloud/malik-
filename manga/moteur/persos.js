@@ -6,6 +6,7 @@ const PERSOS = {
   INES: { peau: '#f8d8c0', ombre: '#e6ad94', chev: ['#3e2619', '#22130b', '#74503a'], coiffure: 'couettes', iris: ['#2a1408', '#7e4c22', '#eab878'], visage: 'enfant', tenue: 'sweat' },
   YANIS: { peau: '#c78a5f', ombre: '#a36a45', chev: ['#ff7a2a', '#c24c16', '#ffb878'], coiffure: 'meches', iris: ['#173210', '#3f8a25', '#b2e87a'], visage: 'homme', tenue: 'hoodie', casquette: true },
   VICTOR: { peau: '#f3d6c0', ombre: '#d6a68e', chev: ['#e6e6f0', '#a2a2ba', '#ffffff'], coiffure: 'plaque', iris: ['#4a2e00', '#d4a017', '#fff3a8'], visage: 'mur', tenue: 'costume', lunettes: true },
+  LEA: { peau: '#f4dccb', ombre: '#d8ae98', chev: ['#15141f', '#07070d', '#3b3a5a'], coiffure: 'longs', iris: ['#2a0a3a', '#8a3ad0', '#e0b0ff'], visage: 'femme', tenue: 'veste', boucle: true },
   DURAND: { peau: '#f5d3bc', ombre: '#dca690', chev: ['#9a3b2a', '#62211a', '#d0705a'], coiffure: 'carre', iris: ['#1a2a10', '#4f7a2a', '#b8d888'], visage: 'femme', tenue: 'tailleur' },
 };
 const FORMES = {
@@ -219,6 +220,17 @@ const COIFFURES = {
     },
     anneau: null,
   },
+  longs: { // longs cheveux noirs, mèche qui cache un œil (Léa)
+    arriere(c, P) { const s = Math.sin(P.t * 1.4) * 6; c.beginPath(); c.moveTo(-215 + s, 470); c.bezierCurveTo(-270, -150, -150, -305, 0, -305); c.bezierCurveTo(150, -305, 270, -150, 215 + s, 470); c.quadraticCurveTo(0, 500, -215 + s, 470); c.closePath(); },
+    devant(c, P, dy = 0) {
+      c.beginPath(); c.moveTo(-192, 230 + dy);
+      c.bezierCurveTo(-218, -150 + dy, -120, -294 + dy, 0, -294 + dy); c.bezierCurveTo(140, -294 + dy, 218, -150 + dy, 196, 230 + dy);
+      c.lineTo(162, 230 + dy); c.quadraticCurveTo(176, 40 + dy, 160, -30 + dy);
+      c.quadraticCurveTo(130, 60 + dy, 36, 76 + dy); c.quadraticCurveTo(70, 0 + dy, 40, -80 + dy);
+      c.quadraticCurveTo(-60, -110 + dy, -150, -60 + dy); c.quadraticCurveTo(-170, 60 + dy, -158, 230 + dy); c.closePath();
+    },
+    anneau: -210,
+  },
   carre: {
     arriere(c, P) { c.beginPath(); c.moveTo(-210, 170); c.bezierCurveTo(-240, -170, -140, -300, 0, -300); c.bezierCurveTo(140, -300, 240, -170, 210, 170); c.quadraticCurveTo(0, 200, -210, 170); },
     devant(c, P, dy = 0) {
@@ -241,6 +253,7 @@ function tete(c, P) {
     c.beginPath(); c.moveTo(x, -20); c.quadraticCurveTo(x + s * 48, -30, x + s * 36, 40); c.quadraticCurveTo(x + s * 26, 90, x - s * 12, 88);
     c.fillStyle = C.peau; c.fill(); trait(c, 4); c.stroke();
   }
+  if (C.boucle) { c.fillStyle = '#d02a40'; c.beginPath(); c.arc(-F.w - 8, 104, 11, 0, 7); c.fill(); trait(c, 3); c.stroke(); trait(c, 3, '#d02a40'); c.beginPath(); c.moveTo(-F.w - 8, 92); c.lineTo(-F.w - 8, 80); c.stroke(); }
   cheminVisage(c, F); c.fillStyle = C.peau; c.fill();
   c.save(); cheminVisage(c, F); c.clip();
   if (P.lumiere > 0) { c.fillStyle = `rgba(${P.lumiereCol},${P.lumiere})`; c.fillRect(-300, -300, 600, 600); cheminVisage(c, F, -16); c.fillStyle = C.peau; c.fill(); }
@@ -327,6 +340,7 @@ const TENUES = {
   sweat: { col: '#ffd23f', colO: '#e0a820', liseret: '#fff0a0', interieur: '#ffd23f', capuche: true, cordons: true, epaules: .82 },
   hoodie: { col: '#3e9b5a', colO: '#2a6e3e', liseret: '#7fd09a', interieur: '#2a2a2a', capuche: true, chaine: true },
   costume: { col: '#4a4e5e', colO: '#303340', liseret: '#7a7f94', interieur: '#f4f4f8', revers: true, cravate: '#7a1428' },
+  veste: { col: '#1c1c26', colO: '#0c0c12', liseret: '#4a4a60', interieur: '#5a2a6a', revers: true },
   tailleur: { col: '#6a3a8a', colO: '#48245e', liseret: '#9a6ab8', interieur: '#f6e6c8', revers: true },
 };
 function buste(c, P) {
