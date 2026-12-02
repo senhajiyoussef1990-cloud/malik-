@@ -19,12 +19,20 @@ function tableAvant(b){b.fillStyle=lg(b,0,TY,0,TY+50,[[0,'#9a6a3e'],[1,'#6e4626'
 const back=(x,c1=0.9)=>{x=clamp(x);const c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
 function pas(x,x0){return (x-x0)/(2.2*U);}
 function mix(a,b,k){k=clamp(k);if(k<=0)return a;if(k>=1)return b;return {to:[lerp(a.to[0],b.to[0],k),lerp(a.to[1],b.to[1],k)],hand:k<0.5?a.hand:b.hand,ang:lerp(a.ang??1.57,b.ang??1.57,k),bend:(k<0.5?a.bend:b.bend)};}
-const reposN=(x,y)=>({to:[x+0.78*U,y+2.4*U],hand:'rest',ang:1.5}),reposF=(x,y)=>({to:[x-0.78*U,y+2.4*U],hand:'rest',ang:1.64,bend:-1});
+// bras au repos ; en marchant ils se balancent en opposition avec les jambes
+let BALANCE=0;
+const reposN=(x,y)=>({to:[x+0.78*U+Math.sin(BALANCE)*0.35*U,y+2.4*U-Math.abs(Math.sin(BALANCE))*0.08*U],hand:'rest',ang:1.5-Math.sin(BALANCE)*0.3}),reposF=(x,y)=>({to:[x-0.78*U-Math.sin(BALANCE)*0.35*U,y+2.4*U-Math.abs(Math.sin(BALANCE))*0.08*U],hand:'rest',ang:1.64+Math.sin(BALANCE)*0.3,bend:-1});
+// ombre de contact sous les pieds (ancre le personnage au sol)
+function ombreSol(b,x,k){b.save();b.fillStyle=rg(b,x,SOL,0,lerp(1.5,1.9,k)*U,[[0,'rgba(0,0,0,0.42)'],[1,'rgba(0,0,0,0)']]);b.beginPath();b.ellipse(x,SOL-0.04*U,lerp(1.5,1.9,k)*U,0.32*U,0,0,TAU);b.fill();b.restore();}
+// suivi : la tête et le buste réagissent avec un léger retard aux changements de vitesse
+let VPREC=null;
 // k : 0 debout -> 1 accroupi ; o.tr : tremblement (genoux fléchis, équilibre) ; o.near/o.far : fonctions (x,yNeck) -> bras
-function perso(b,T,x,k,o={}){const tr=o.tr||0;const yNeck=lerp(SOL-6.35*U,SOL-3.4*U,k)+0.28*U*tr+(o.dip||0)*U;const ex=o.ex||{eye:1,brow:0.9,mouth:0.6};
-  const TT=o.turn??(o.walk!=null?0.3:1);const lean=lerp(0,0.5,k)*(1-TT)+(o.lean||0)*(1-TT)+Math.sin(T*15)*0.035*tr+Math.sin(T*6.3)*0.02*tr;
+function perso(b,T,x,k,o={}){const tr=o.tr||0;BALANCE=o.walk!=null?o.walk*Math.PI*2*(o.walkAmp??1):0;ombreSol(b,x+0.02*U,k);const amp=o.walkAmp??0;const yNeck=lerp(SOL-6.35*U,SOL-3.4*U,k)+0.28*U*tr+(o.dip||0)*U;const ex=o.ex||{eye:1,brow:0.9,mouth:0.6};
+  const TT=o.turn??(o.walk!=null?0.3:1);const lean=lerp(0,0.5,k)*(1-TT)+(o.lean||0)*(1-TT)+(o.walk!=null?Math.sin(o.walk*Math.PI*4)*0.018*amp:0)+Math.sin(T*15)*0.035*tr+Math.sin(T*6.3)*0.02*tr;
   const nr=o.near?o.near(x,yNeck):reposN(x,yNeck),fr=o.far?o.far(x,yNeck):reposF(x,yNeck);
-  const R=acteur(b,HEROS2,x,yNeck,U,{lean,look:o.look??0.9,tilt:(o.tilt||0)+Math.sin(T*11)*0.04*tr,turn:TT,ex:{eye:ex.eye,brow:ex.brow,mouth:ex.mouth},near:nr,far:fr,walk:o.walk,walkAmp:o.walkAmp,legs:true,sol:SOL,legsFront:k>0.45,ecart:0.55*k*TT},{mirror:o.mirror});
+  const R=acteur(b,HEROS2,x,yNeck,U,{lean,look:o.look??0.9,tilt:(o.tilt||0)+Math.sin(T*11)*0.04*tr+(o.walk!=null?Math.sin(o.walk*Math.PI*2)*0.05*amp:0)-(o.dip||0)*0.4,turn:TT,ex:{eye:ex.eye,brow:ex.brow,mouth:ex.mouth},near:nr,far:fr,walk:o.walk,walkAmp:o.walkAmp,legs:true,sol:SOL,legsFront:k>0.45,ecart:0.55*k*TT},{mirror:o.mirror});
+  // de face accroupi : genoux qui viennent vers nous, devant le t-shirt
+  const kg=clamp((k-0.4)/0.5)*clamp((TT-0.5)/0.5);if(kg>0){const pc=HEROS2.pants||[40,46,58];for(const s of [-1,1]){const kx=x+s*0.5*U,ky=yNeck+lerp(3.4,3.0,kg)*U;b.fillStyle=lg(b,kx-0.4*U,ky-0.4*U,kx+0.3*U,ky+0.4*U,[[0,rgb(pc,1.15)],[1,rgb(pc,0.8)]]);b.globalAlpha=kg;b.beginPath();b.ellipse(kx,ky,0.46*U,0.4*U,s*0.25,0,TAU);b.fill();b.globalAlpha=1;}}
   return {x,yNeck,R};}
 // repères visuels (dans le repère monde : à dessiner après camXf)
 function cible(c,x,y,r,a,T){if(a<=0)return;c.save();c.globalAlpha=a;c.strokeStyle='#ffd84a';c.lineWidth=10;c.setLineDash([22,14]);c.lineDashOffset=-T*60;c.beginPath();c.arc(x,y,r*(1+0.06*Math.sin(T*6)),0,TAU);c.stroke();c.restore();}
@@ -60,7 +68,7 @@ const SCENES=[
   tag(c,'PROTÈGE TA TÊTE',T1,clamp((t-C('tete',0.85)+0.2)/0.3),'vert',44);tag(c,'ET TON TORSE',T2,clamp((t-C('torse',1.5)+0.2)/0.3),'vert',44);},
 // 4 pas de meuble solide : il marche jusqu'au mur intérieur, s'accroupit, se couvre la tête
 (c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',t,{nuit:false});b.fillStyle=lg(b,600,0,760,0,[[0,'#b8a890'],[1,'#d8ccb4']]);b.fillRect(600,300,160,SOL-300);b.fillStyle='rgba(0,0,0,0.18)';b.fillRect(760,300,14,SOL-300);
-  const w=ease(seg(t,0.4,1.9));const x=lerp(1180,880,w);const k=back(seg(ralenti(t,1.9,3.0,0.5),1.9,2.6));const marche=w>0&&w<1;const a=ease(seg(t,2.3,2.9));
+  const w=ease(seg(t,0.4,1.9));const x=lerp(1180,840,w);const k=back(seg(ralenti(t,1.9,3.0,0.5),1.9,2.6));const marche=w>0&&w<1;const a=ease(seg(t,2.3,2.9));
   perso(b,t,x,Math.min(k,1),{tr:0.35,walk:marche?pas(1180,x):null,walkAmp:Math.sin(Math.PI*w),ex:{eye:lerp(1,0.3,a),brow:0.9,mouth:0.2},tilt:0.2*a,look:-0.9,mirror:true,
     near:(x,y)=>mix(reposN(x,y),{to:[x+0.25*U,y-1.15*U],hand:'open',ang:-2.6,bend:-1},a),far:(x,y)=>mix(reposF(x,y),{to:[x,y-1.1*U],hand:'open',ang:-2.2,bend:-1},a)});AMB(b);
   const cam=secoue({x:760,y:1150,z:1.08},t,8);vue(c,B,cam,()=>{croix(c,255,620,110,clamp((t-C('fenetres',4.5)+0.4)/0.3));fleche(c,420,1250,740,1250,clamp((t-C('fenetres',4.5)+0.2)/0.5),PAL.vert);cible(c,700,1300,150,clamp((t-C('accroupis',2.4)+0.2)/0.3),t);});
