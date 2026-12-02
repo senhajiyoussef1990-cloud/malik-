@@ -74,13 +74,14 @@ function figure(c, x, y, u, p = {}, col = MAN){const V = p.calme === false ? {br
   const far = armOf(c, sF, p.far === undefined ? {} : p.far, u, col, false, 0, T0), near = armOf(c, sN, p.near === undefined ? {} : p.near, u, col, true, 0, T0);
   const farFront = p.farFront || T0 > 0.5;
   if(far && !p.defer && !farFront)limbDraw(c, far.S, far.E, far.W, u, col, false, far.hand, far.hang);
-  if(p.legs){const ly = y+3.25*u, L = p.legLen ?? 3.1*u, A = L*0.52, B = L*0.5, pc = col.pants || [44, 50, 62];
+  const jambes = () => {if(p.legs){const ly = y+3.25*u, L = p.legLen ?? 3.1*u, A = L*0.52, B = L*0.5, pc = col.pants || [44, 50, 62];
     const w = p.walk;const leg = (hx, ph, dark) => {
-      let fx = hx, fy = ly+L-0.05*u;if(w != null){fx += Math.sin(ph)*0.55*u;fy -= Math.max(0, -Math.cos(ph))*0.28*u;}
+      const amp = p.walkAmp ?? 1;let fx = hx, fy = p.sol != null ? p.sol-0.13*u : ly+L-0.05*u;if(w != null){fx += Math.sin(ph)*0.55*u*amp;fy -= Math.max(0, -Math.cos(ph))*0.28*u*amp;}
       const k1 = ik([hx, ly], [fx, fy], A, B, 1), k2 = ik([hx, ly], [fx, fy], A, B, -1);const K = (k1.E[0] >= k2.E[0] ? k1 : k2);
       c.fillStyle = rgb(pc, dark ? 0.78 : 1);taper(c, [hx, ly], K.E, 0.5*u, 0.42*u);taper(c, K.E, K.W, 0.42*u, 0.34*u);
       c.fillStyle = dark ? '#101215' : '#16181c';c.save();c.translate(K.W[0], K.W[1]);c.rotate(w != null ? Math.max(0, -Math.cos(ph))*-0.25 : 0);c.beginPath();c.roundRect(-0.22*u, -0.08*u, 0.62*u, 0.26*u, 0.12*u);c.fill();c.restore();};
-    const ph = (w || 0)*Math.PI*2;leg(x-0.2*u, ph+Math.PI, true);leg(x+0.22*u, ph, false);}
+    const ph = (w || 0)*Math.PI*2;leg(x-0.2*u, ph+Math.PI, true);leg(x+0.22*u, ph, false);}};
+  if(!p.legsFront)jambes();
   // torse
   c.save();c.translate(piv[0], piv[1]);c.rotate(lean);c.translate(-piv[0], -piv[1]);
   c.fillStyle = T0 > 0.5 ? lg(c, x-0.85*u, 0, x+0.85*u, 0, [[0, rgb(col.shirtD, 0.95)], [0.5, rgb(col.shirt, 1.06)], [1, rgb(col.shirtD, 0.95)]]) : lg(c, x-0.8*u, 0, x+0.8*u, 0, [[0, rgb(col.shirtD, 0.95)], [0.45, rgb(col.shirt, 1.0)], [1, rgb(col.shirt, 1.1)]]);
@@ -93,6 +94,7 @@ function figure(c, x, y, u, p = {}, col = MAN){const V = p.calme === false ? {br
   c.fillStyle = rgb(col.skinD, 1.05);c.beginPath();c.roundRect(x-0.16*u, y-0.28*u, 0.34*u, 0.38*u, 0.1*u);c.fill();
   c.fillStyle = rgb(col.shirtD, 0.8);c.beginPath();c.ellipse(x+0.02*u, y+0.02*u, 0.24*u, 0.08*u, 0, 0, Math.PI);c.fill();
   c.restore();
+  if(p.legsFront)jambes();
   const hc = rot([x+lerp(0.04, 0.01, clamp(p.turn ?? TOURNE))*u+(p.headDX||0)*u, y-0.72*u]);const ex0 = p.ex||{};const exB = V.blink ? {...ex0, eye: Math.min(ex0.eye ?? 0.6, 0.6*(1-V.blink))} : ex0;head2(c, hc[0], hc[1]-V.br*0.012*u, u, exB, p.look??0.6, col, (p.tilt||0) + V.nod, p.turn ?? TOURNE);
   if(far && !p.defer && farFront)limbDraw(c, far.S, far.E, far.W, u, col, false, far.hand, far.hang);
   if(p.held)p.held(c);
