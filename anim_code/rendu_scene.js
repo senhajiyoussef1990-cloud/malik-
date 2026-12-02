@@ -1,5 +1,6 @@
 // Rendu d'une scène d'épisode à 30 images par seconde, avec les voix.
 // node rendu_scene.js ep01 01 [--images 1,3]   -> sortie/EP01_scene01.mp4
+// CADRE=V : format vertical plein écran — on garde la bande centrale x 216…864 (4:5), sortie 1080×1350
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), { spawn, execFileSync } = require('child_process');
 const D = __dirname, FPS = 30;
@@ -34,7 +35,7 @@ const dur = (f) => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_ent
     for (const s of stills) fs.writeFileSync(path.join(D, `travail/${nom}_${s}.jpg`), Buffer.from((await img(s)).split(',')[1], 'base64'));
   } else {
     const T = await pg.evaluate(() => DUREE), AUD = await pg.evaluate(() => AUDIO), tmp = path.join(D, `travail/${nom}_muet.mp4`);
-    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-', ...(process.env.HD ? ['-vf', 'scale=1080:810:flags=lanczos'] : []), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-pix_fmt', 'yuv420p', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-', ...(process.env.HD ? ['-vf', process.env.CADRE === 'V' ? `crop=${648 * +process.env.HD}:${810 * +process.env.HD}:${216 * +process.env.HD}:0,scale=1080:1350:flags=lanczos` : 'scale=1080:810:flags=lanczos'] : []), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-pix_fmt', 'yuv420p', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let i = 0; i < Math.round(T * FPS); i++) { const d = await img(i / FPS); if (!ff.stdin.write(Buffer.from(d.split(',')[1], 'base64'))) await new Promise(r => ff.stdin.once('drain', r)); }
     ff.stdin.end(); await new Promise(r => ff.on('close', r));
     if (AUD.length === 0) fs.copyFileSync(tmp, path.join(D, `sortie/${nom}.mp4`)); else {

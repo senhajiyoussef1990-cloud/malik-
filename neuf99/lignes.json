@@ -1,0 +1,114 @@
+[
+ {
+  "id": "s02a",
+  "plan": 1,
+  "scene": 1,
+  "who": "mouton",
+  "pause": 0.3,
+  "text": "Neuf euros quatre-vingt-dix-neuf, ce grille-pain ! Même pas dix euros !"
+ },
+ {
+  "id": "s02b",
+  "plan": 2,
+  "scene": 1,
+  "who": "renard",
+  "pause": 0.3,
+  "text": "Ah, tu crois vraiment qu’il coûte moins de dix euros ?"
+ },
+ {
+  "id": "s03a",
+  "plan": 3,
+  "scene": 2,
+  "who": "vendeur",
+  "pause": 0.25,
+  "text": "Quatre-vingt-dix-neuf centimes ! Même pas un franc !"
+ },
+ {
+  "id": "s03b",
+  "plan": 4,
+  "scene": 2,
+  "who": "narr",
+  "pause": 0.25,
+  "text": "En face, l’épicier affiche un franc tout rond. Et sa boutique reste vide."
+ },
+ {
+  "id": "s04a",
+  "plan": 5,
+  "scene": 3,
+  "who": "cliente",
+  "pause": 0.25,
+  "text": "Même pas un franc ? Alors j’en prends trois !"
+ },
+ {
+  "id": "s04b",
+  "plan": 6,
+  "scene": 3,
+  "who": "mouton",
+  "pause": 0.3,
+  "text": "Trois ?! Pour un seul centime de différence ?!"
+ },
+ {
+  "id": "s05a",
+  "plan": 7,
+  "scene": 4,
+  "who": "renard",
+  "pause": 0.3,
+  "text": "À ton avis : pourquoi un seul centime change tout ?"
+ },
+ {
+  "id": "s06a",
+  "plan": 8,
+  "scene": 5,
+  "who": "renard",
+  "pause": 0.3,
+  "text": "Réponse B. L’œil lit de gauche à droite… et s’arrête au premier chiffre."
+ },
+ {
+  "id": "s06b",
+  "plan": 9,
+  "scene": 5,
+  "who": "narr",
+  "pause": 0.25,
+  "text": "Neuf euros quatre-vingt-dix-neuf ? Le cerveau entend : neuf euros. Pas dix."
+ },
+ {
+  "id": "s07a",
+  "plan": 10,
+  "scene": 6,
+  "who": "narr",
+  "pause": 0.25,
+  "text": "Des chercheurs ont testé : la même robe s’est mieux vendue à trente-neuf dollars… qu’à trente-quatre !"
+ },
+ {
+  "id": "s08a",
+  "plan": 11,
+  "scene": 7,
+  "who": "mouton",
+  "pause": 0.3,
+  "text": "Donc mon grille-pain… il coûte dix euros."
+ },
+ {
+  "id": "s08b",
+  "plan": 12,
+  "scene": 7,
+  "who": "renard",
+  "pause": 0.3,
+  "text": "Exactement. Arrondis toujours au-dessus : c’est ça, le vrai prix."
+ },
+ {
+  "id": "s09a",
+  "plan": 13,
+  "scene": 8,
+  "who": "renard",
+  "pause": 0.3,
+  "text": "Et toi, quel prix en neuf t’a déjà eu ? Dis-le en commentaire !"
+ },
+ {
+  "id": "s16a",
+  "plan": 14,
+  "scene": 9,
+  "who": "narr",
+  "pause": 0.25,
+  "text": "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"
+ }
+]

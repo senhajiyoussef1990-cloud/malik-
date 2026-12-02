@@ -189,6 +189,7 @@ function drawRenard(c, P) {
     c.save(); c.translate(foot[0] + sd * 6, foot[1] + 40); c.rotate(sd * .1);
     chaussure(c, 0, 0, sd > 0 ? 1 : -1, R.chaus, 1.15); c.restore();
   }
+  if (typeof QUEUE_RENARD !== 'undefined') queueRenard(c, P);
   c.save(); c.translate(0, hipY); c.rotate(P.lean || 0); c.translate(0, -hipY);
   // bras arrière
   const hL = P.handL || [-104, -440], hR = P.handR || [104, -440];
@@ -200,7 +201,7 @@ function drawRenard(c, P) {
   F(c, veste, R.cost, 5); rayures(c, veste, R.ray, 16);
   ombre(c, veste, -60, shY, 90, -420, .34); reflet(c, veste, -50, shY + 60, 26, 90, .08, .1);
   for (const sd of [-1, 1]) {                                                                               // poches à rabat
-    const pk = poly([[sd * 26, -470], [sd * 72, -472], [sd * 72, -452], [sd * 26, -450]]); F(c, pk, '#4a1d0e', 3);
+    const pk = poly([[sd * 26, -470], [sd * 72, -472], [sd * 72, -452], [sd * 26, -450]]); F(c, pk, (R.revers || '#4a1d0e'), 3);
     ink(c, 1.6, 'rgba(255,220,180,.35)'); c.setLineDash([4, 4]); c.beginPath(); c.moveTo(sd * 29, -455); c.lineTo(sd * 69, -457); c.stroke(); c.setLineDash([]);
   }
   ink(c, 2, 'rgba(30,8,2,.6)'); c.beginPath(); c.moveTo(0, -560); c.lineTo(0, -380); c.stroke();          // ouverture de la veste
@@ -209,12 +210,12 @@ function drawRenard(c, P) {
   F(c, poly([[-50, shY - 14], [50, shY - 14], [30, shY + 126], [0, shY + 136], [-30, shY + 126]]), R.chemise, 4);           // plastron de chemise, bien visible
   ombre(c, poly([[-50, shY - 14], [50, shY - 14], [30, shY + 126], [0, shY + 136], [-30, shY + 126]]), -30, 0, 50, 0, .18);
   const gil = poly([[-58, shY - 2], [-46, shY - 2], [0, shY + 118], [46, shY - 2], [58, shY - 2], [54, -420], [0, -400], [-54, -420]]);   // gilet ouvert en V
-  F(c, gil, '#4d1f10', 4); rayures(c, gil, '#6a321c', 14); ink(c, 4); c.stroke(gil);
+  F(c, gil, (R.gilet || '#4d1f10'), 4); rayures(c, gil, (R.gilet2 || '#6a321c'), 14); ink(c, 4); c.stroke(gil);
   for (const sd of [-1, 1]) F(c, poly([[sd * 4, shY - 18], [sd * 40, shY - 20], [sd * 26, shY + 22]]), R.chemise, 2.5);    // pointes du col
   F(c, poly([[-10, shY - 4], [10, shY - 4], [15, shY + 90], [0, shY + 112], [-15, shY + 90]]), R.cravate, 3);
   F(c, poly([[-12, shY - 4], [12, shY - 4], [6, shY + 10], [-6, shY + 10]]), '#d44f0a', 2);
   ink(c, 1.4, 'rgba(120,30,0,.55)'); for (let k = 0; k < 6; k++) { c.beginPath(); c.moveTo(-14 + k * 6, shY + 20 + k * 10); c.lineTo(-4 + k * 6, shY + 28 + k * 10); c.stroke(); }   // motif de la cravate
-  for (const sd of [-1, 1]) F(c, poly([[sd * 56, shY - 10], [sd * 76, shY + 2], [sd * 50, -560], [sd * 44, shY + 110]]), '#4a1d0e', 4);   // revers, écartés : la chemise se voit
+  for (const sd of [-1, 1]) F(c, poly([[sd * 56, shY - 10], [sd * 76, shY + 2], [sd * 50, -560], [sd * 44, shY + 110]]), (R.revers || '#4a1d0e'), 4);   // revers, écartés : la chemise se voit
   [-560, -524, -488, -452].forEach(y => F(c, ell(0, y, 6, 6), "#3a1608", 2));
   F(c, poly([[46, shY + 64], [72, shY + 58], [68, shY + 74], [48, shY + 76]]), R.chemise, 2);            // pochette
   { const pts = []; for (let k = 0; k <= 14; k++) { const u = k / 14, x = lerp(-40, 46, u), y = -560 + Math.sin(u * Math.PI) * 34 - (u > .5 ? 0 : 0); pts.push([x, y]); }
@@ -283,7 +284,7 @@ function drawRenard(c, P) {
       ink(c, 5); c.beginPath(); c.moveTo(ex - 24, ey - 13 + 24 * lid); c.quadraticCurveTo(ex, ey - 17 + 24 * lid, ex + 24, ey - 12 + 24 * lid); c.stroke();   // bord de paupière
       ink(c, 2.2); c.beginPath(); c.moveTo(ex - 20, ey + 12); c.quadraticCurveTo(ex, ey + 16, ex + 20, ey + 11); c.stroke();                               // pli sous l'œil
     }
-    const br = P.sourcil || 0;
+    const br = (P.sourcil || 0) + (P.sceptique || 0) * (sd > 0 ? 2.2 : -.6);          // P.sceptique : un seul sourcil levé
     F(c, smooth([[ex - 34, ey - 22], [ex - 8, ey - 40 - br * 8], [ex + 24, ey - 38 - br * 6], [ex + 36, ey - 26], [ex + 20, ey - 30 - br * 6], [ex - 8, ey - 32 - br * 8]]), '#5a2410', 2);
     c.restore();
   }
@@ -311,6 +312,16 @@ function drawRenard(c, P) {
   tube(c, sR, hR, -14, 40, R.cost); manchette(c, hR[0], hR[1] - 8, Math.atan2(hR[1] - sR[1], hR[0] - sR[0]) - Math.PI / 2, 46, 20, R.chemise);
   for (let k = 1; k <= 2; k++) F(c, ell(lerp(hR[0], sR[0], .1 * k), lerp(hR[1], sR[1], .1 * k), 4, 4), '#3a1608', 1.5);
   c.restore(); c.restore();
+}
+
+// queue touffue du renard (derrière le corps) : P.queue = humeur (-1 basse … 1 dressée), elle ondule doucement
+function queueRenard(c, P) {
+  const R = RENARD, t = P.t || 0, q = P.queue != null ? P.queue : .3, a = -.5 - q * .5 + Math.sin(t * 2.2) * .12;
+  c.save(); c.translate(-46, -480); c.rotate(a);
+  const p = smooth([[0, -20], [-70, -40], [-170, -20], [-250, -60], [-300, -40], [-280, 10], [-200, 40], [-110, 40], [0, 24]]);
+  F(c, p, R.fur, 5); c.save(); c.clip(p); F(c, ell(-280, -14, 70, 60), R.creme, 0); ombre(c, p, 0, -60, 0, 50, .3); c.restore(); ink(c, 5); c.stroke(p);
+  ink(c, 2.4, R.fur2); for (let k = 0; k < 5; k++) { c.beginPath(); c.moveTo(-60 - k * 40, -10); c.quadraticCurveTo(-80 - k * 40, 0, -90 - k * 40, 14); c.stroke(); }
+  c.restore();
 }
 
 // ============================================================ LE MOUTON
@@ -372,8 +383,9 @@ function drawMouton(c, P) {
   c.fillStyle = 'rgba(240,140,120,.22)'; for (const sd of [-1, 1]) { c.beginPath(); c.ellipse(sd * 40, hy + 40, 12, 7, 0, 0, 7); c.fill(); }
   // laine : frange sur le front et côtés jusqu'aux joues — pas de laine au menton
   const laine = [[-70, hy + 34], [-74, hy + 10], [-74, hy - 16], [-66, hy - 40], [-50, hy - 58], [-28, hy - 64], [-6, hy - 66], [16, hy - 66], [38, hy - 62], [58, hy - 50], [70, hy - 28], [76, hy - 2], [74, hy + 24], [68, hy + 44]];
-  for (const [x, y] of laine) F(c, ell(x, y, 20, 18), M.laine2, 3.5);
-  for (const [x, y] of laine) F(c, ell(x - 1, y - 2, 16, 14), M.laine, 0);
+  const fz = P.frise || 0, fk = (i) => 1 + fz * (.3 + .25 * Math.sin(i * 2.7 + t * 9));   // laine qui frise d'un coup (P.frise 0..1)
+  laine.forEach(([x, y], i) => F(c, ell(x, y, 20 * fk(i), 18 * fk(i)), M.laine2, 3.5));
+  laine.forEach(([x, y], i) => F(c, ell(x - 1, y - 2, 16 * fk(i), 14 * fk(i)), M.laine, 0));
   for (const [x, y] of laine) { c.fillStyle = 'rgba(255,255,250,.55)'; c.beginPath(); c.ellipse(x - 6, y - 6, 6, 4, -.5, 0, 7); c.fill(); }
   ink(c, 2, M.laine2); for (const [x, y] of laine) { c.beginPath(); c.arc(x + 2, y + 1, 8, 0.3, 2.6); c.stroke(); }
   F(c, smooth([[-50, hy - 44], [0, hy - 52], [50, hy - 44], [44, hy - 30], [0, hy - 38], [-44, hy - 30]]), M.visage, 0);   // le front passe sous la frange
@@ -383,24 +395,29 @@ function drawMouton(c, P) {
     const ex = sd * 26, ey = hy + 4;
     if (P.blink || P.rire) { ink(c, 5); c.beginPath(); c.moveTo(ex - 18, ey + 2); c.quadraticCurveTo(ex, ey - 12, ex + 18, ey + 2); c.stroke(); }
     else {
-      F(c, ell(ex, ey, 19, 22), '#fffaf0', 3.5);
-      F(c, ell(ex + lk[0] * 6, ey + 3 + lk[1] * 5, 11, 12), '#8a4416', 0); F(c, ell(ex + lk[0] * 6, ey + 3 + lk[1] * 5, 5.5, 6.5), '#1a0a04', 0);
+      const ch = P.choc || 0, ge = 1 + ch * .32, pu = 1 - ch * .42;                                       // P.choc : yeux écarquillés, pupilles minuscules
+      F(c, ell(ex, ey - ch * 4, 19 * ge, 22 * ge), '#fffaf0', 3.5);
+      F(c, ell(ex + lk[0] * 6, ey + 3 + lk[1] * 5, 11 * pu, 12 * pu), '#8a4416', 0); F(c, ell(ex + lk[0] * 6, ey + 3 + lk[1] * 5, 5.5 * pu, 6.5 * pu), '#1a0a04', 0);
       c.fillStyle = '#fff'; c.beginPath(); c.arc(ex + lk[0] * 6 - 4, ey - 2, 3.4, 0, 7); c.fill();
       ink(c, 2, 'rgba(90,40,14,.55)'); c.beginPath(); c.moveTo(ex - 16, ey + 18); c.quadraticCurveTo(ex, ey + 24, ex + 16, ey + 18); c.stroke();
     }
     const fr = P.froncer != null ? P.froncer : .6;                                                            // sourcils épais, froncés vers le centre
+    c.save(); c.translate(0, -(P.choc || 0) * 16 - (P.sourcil || 0) * 5);
     F(c, smooth([[ex - sd * 22, ey - 30 - (1 - fr) * 4], [ex, ey - 36 - (1 - fr) * 6], [ex + sd * 20, ey - 30 + fr * 8], [ex + sd * 16, ey - 24 + fr * 8], [ex, ey - 30 - (1 - fr) * 6], [ex - sd * 20, ey - 25]]), '#4a2410', 2);
+    c.restore();
   }
   F(c, smooth([[-9, hy + 44], [9, hy + 44], [0, hy + 54]]), '#e88c86', 2.5);                                    // petit nez
   ink(c, 3); c.beginPath(); c.moveTo(0, hy + 54); c.lineTo(0, hy + 60); c.stroke();
   const visM = P.viseme || '', talkM = visM === 'm' ? 0 : (P.talk || 0) * (visM === 'i' ? .6 : 1);
   c.save(); c.translate(0, hy + 66); c.scale(visM === 'o' ? .62 : visM === 'i' ? 1.15 : 1, visM === 'o' ? 1.15 : 1); c.translate(0, -(hy + 66));
-  if (talkM < .06 && !P.rire) { ink(c, 3.5); c.beginPath(); c.moveTo(-10, hy + 64); c.quadraticCurveTo(-4, hy + 60, 0, hy + 61); c.quadraticCurveTo(4, hy + 60, 10, hy + 64); c.stroke(); }
+  if (talkM < .06 && !P.rire && (P.choc || 0) > .4) bouche(c, 0, hy + 62, 22, .55 + P.choc * .4, -.4, '#6a2016');   // bouche en « o » de stupeur
+  else if (talkM < .06 && !P.rire) { ink(c, 3.5); c.beginPath(); c.moveTo(-10, hy + 64); c.quadraticCurveTo(-4, hy + 60, 0, hy + 61); c.quadraticCurveTo(4, hy + 60, 10, hy + 64); c.stroke(); }
   else bouche(c, 0, hy + 64, 34, Math.max(talkM, P.rire ? .8 : 0), P.rire ? 1.4 : (P.sourire != null ? P.sourire : .3), '#6a2016');
   c.restore();
   c.restore();
   // ---- grande casquette plate en tweed (ou un autre chapeau : P.chapeau(c, hy) le dessine à la place)
   if (P.chapeau) P.chapeau(c, hy); else {
+  const bj = P.beret || 0; c.save(); c.translate(-bj * 18, -bj * 95); c.rotate(-bj * .45);                 // P.beret : la casquette saute (gag)
   const cq = smooth([[-118, hy - 76], [-104, hy - 122], [-60, hy - 150], [0, hy - 158], [64, hy - 150], [108, hy - 120], [120, hy - 80], [104, hy - 62], [0, hy - 70], [-104, hy - 62]]);
   F(c, cq, M.casq, 5); chevrons(c, cq, M.casq2, 12); ombre(c, cq, -50, hy - 150, 100, hy - 66, .32); reflet(c, cq, -46, hy - 128, 38, 12, .18); ink(c, 5); c.stroke(cq);
   ink(c, 2.4, M.casq2); for (let k = -3; k <= 3; k++) { c.beginPath(); c.moveTo(k * 6, hy - 156); c.quadraticCurveTo(k * 28, hy - 124, k * 36, hy - 74); c.stroke(); }
@@ -408,6 +425,7 @@ function drawMouton(c, P) {
   F(c, vi, M.casq2, 4); chevrons(c, vi, '#6a2408', 10); ink(c, 4); c.stroke(vi);
   ink(c, 1.4, 'rgba(255,220,190,.5)'); c.setLineDash([4, 3]); c.beginPath(); c.moveTo(-84, hy - 56); c.quadraticCurveTo(0, hy - 68, 88, hy - 54); c.stroke(); c.setLineDash([]);
   F(c, ell(2, hy - 160, 16, 9), M.casq, 4);
+  c.restore();
   }
   c.restore();
   // ---- manche avant

@@ -1,0 +1,114 @@
+{
+ "ep": "neuf99",
+ "nom": "EP15_Le_prix_en_99",
+ "badge": "ÉPISODE 15",
+ "titre": "LE PRIX EN 99",
+ "sous": "« Un centime pour ton œil »",
+ "accroche": "9,99 € = 10 € ?",
+ "apres": "aucun",
+ "noms": {
+  "vendeur": "VENDEUR",
+  "cliente": "CLIENTE"
+ },
+ "lignes": [
+  [
+   "s02a",
+   1,
+   "mouton",
+   0.3,
+   "Neuf euros quatre-vingt-dix-neuf, ce grille-pain ! Même pas dix euros !"
+  ],
+  [
+   "s02b",
+   1,
+   "renard",
+   0.3,
+   "Ah, tu crois vraiment qu’il coûte moins de dix euros ?"
+  ],
+  [
+   "s03a",
+   2,
+   "vendeur",
+   0.3,
+   "Quatre-vingt-dix-neuf centimes ! Même pas un franc !"
+  ],
+  [
+   "s03b",
+   2,
+   "narr",
+   0.3,
+   "En face, l’épicier affiche un franc tout rond. Et sa boutique reste vide."
+  ],
+  [
+   "s04a",
+   3,
+   "cliente",
+   0.3,
+   "Même pas un franc ? Alors j’en prends trois !"
+  ],
+  [
+   "s04b",
+   3,
+   "mouton",
+   0.3,
+   "Trois ?! Pour un seul centime de différence ?!"
+  ],
+  [
+   "s05a",
+   4,
+   "renard",
+   0.3,
+   "À ton avis : pourquoi un seul centime change tout ?"
+  ],
+  [
+   "s06a",
+   5,
+   "renard",
+   0.3,
+   "Réponse B. L’œil lit de gauche à droite… et s’arrête au premier chiffre."
+  ],
+  [
+   "s06b",
+   5,
+   "narr",
+   0.3,
+   "Neuf euros quatre-vingt-dix-neuf ? Le cerveau entend : neuf euros. Pas dix."
+  ],
+  [
+   "s07a",
+   6,
+   "narr",
+   0.3,
+   "Des chercheurs ont testé : la même robe s’est mieux vendue à trente-neuf dollars… qu’à trente-quatre !"
+  ],
+  [
+   "s08a",
+   7,
+   "mouton",
+   0.3,
+   "Donc mon grille-pain… il coûte dix euros."
+  ],
+  [
+   "s08b",
+   7,
+   "renard",
+   0.3,
+   "Exactement. Arrondis toujours au-dessus : c’est ça, le vrai prix."
+  ],
+  [
+   "s09a",
+   8,
+   "renard",
+   0.3,
+   "Et toi, quel prix en neuf t’a déjà eu ? Dis-le en commentaire !"
+  ],
+  [
+   "s16a",
+   9,
+   "narr",
+   0.3,
+   "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"
+  ]
+ ],
+ "format": "vertical"
+}
