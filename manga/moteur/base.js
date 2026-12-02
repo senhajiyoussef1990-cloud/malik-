@@ -1,0 +1,97 @@
+// Moteur manga — outils communs et effets graphiques
+'use strict';
+const W = 1080, H = 1920;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, k) => a + (b - a) * k;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const easeOut = k => 1 - Math.pow(1 - k, 3);
+const easeIn = k => k * k * k;
+const easeInOut = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const backOut = k => { const s = 1.7; k -= 1; return k * k * ((s + 1) * k + s) + 1; };
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let x = Math.imul(seed ^ seed >>> 15, 1 | seed); x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x; return ((x ^ x >>> 14) >>> 0) / 4294967296; }; }
+const ENCRE = '#120d18';
+function trait(c, w, col = ENCRE) { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = 'round'; c.lineCap = 'round'; }
+function poly(c, pts) { c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); }
+function toile() { const e = document.createElement('canvas'); e.width = W; e.height = H; return e; }
+
+// trame (screentone)
+const TRAME = (() => {
+  const p = document.createElement('canvas'); p.width = p.height = 14;
+  const g = p.getContext('2d'); g.fillStyle = '#000';
+  g.beginPath(); g.arc(3.5, 3.5, 2.4, 0, 7); g.arc(10.5, 10.5, 2.4, 0, 7); g.fill();
+  return p;
+})();
+function trame(c, alpha, x = 0, y = 0, w = W, h = H) { c.save(); c.globalAlpha = alpha; c.fillStyle = c.createPattern(TRAME, 'repeat'); c.fillRect(x, y, w, h); c.restore(); }
+
+function lignesFocus(c, cx, cy, rIn, n, seed, col = 'rgba(0,0,0,.85)') {
+  const r = rng(seed); c.fillStyle = col; c.beginPath();
+  for (let i = 0; i < n; i++) {
+    const a = r() * Math.PI * 2, ri = rIn * (1 + r() * .5), w = .004 + r() * .012;
+    c.moveTo(cx + Math.cos(a) * ri, cy + Math.sin(a) * ri);
+    c.lineTo(cx + Math.cos(a - w) * 2400, cy + Math.sin(a - w) * 2400);
+    c.lineTo(cx + Math.cos(a + w) * 2400, cy + Math.sin(a + w) * 2400);
+  }
+  c.fill();
+}
+function lignesVitesse(c, t, seed, col, vertical = false) {
+  const r = rng(seed + Math.floor(t * 20)); c.fillStyle = col;
+  for (let i = 0; i < 60; i++) { const a = r() * (vertical ? W : H), l = 200 + r() * 700, b = r() * (vertical ? H : W), e = 2 + r() * 5; vertical ? c.fillRect(a, b - l / 2, e, l) : c.fillRect(b - l / 2, a, l, e); }
+}
+function onomato(c, txt, x, y, taille, rot, rempl, contour, vertical = false) {
+  c.save(); c.translate(x, y); c.rotate(rot);
+  c.font = `bold ${taille}px "IPAGothic", sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle';
+  const chars = vertical ? [...txt] : [txt];
+  chars.forEach((ch, i) => {
+    const yy = vertical ? (i - (chars.length - 1) / 2) * taille * .95 : 0;
+    c.lineJoin = 'round'; c.lineWidth = taille * .22; c.strokeStyle = contour; c.strokeText(ch, 0, yy);
+    c.fillStyle = rempl; c.fillText(ch, 0, yy);
+  });
+  c.restore();
+}
+function secousse(c, force, t) { c.translate(Math.sin(t * 91) * force, Math.cos(t * 73) * force); }
+function vignette(c, force, col = '0,0,0') {
+  const g = c.createRadialGradient(W / 2, H / 2, H * .25, W / 2, H / 2, H * .75);
+  g.addColorStop(0, `rgba(${col},0)`); g.addColorStop(1, `rgba(${col},${force})`);
+  c.fillStyle = g; c.fillRect(0, 0, W, H);
+}
+function etincelles(c, t, n, seed, col = '#fff') {
+  const r = rng(seed);
+  for (let i = 0; i < n; i++) {
+    const x = r() * W, y = r() * H * .8 + 100, ph = r() * 7, s = (12 + r() * 22) * Math.max(0, Math.sin(t * 4 + ph));
+    c.save(); c.translate(x, y); c.fillStyle = col; c.beginPath();
+    c.moveTo(0, -s); c.quadraticCurveTo(0, 0, s, 0); c.quadraticCurveTo(0, 0, 0, s); c.quadraticCurveTo(0, 0, -s, 0); c.quadraticCurveTo(0, 0, 0, -s); c.fill(); c.restore();
+  }
+}
+function petales(c, t, n, seed, zoom = 1) {
+  const r = rng(seed);
+  for (let i = 0; i < n; i++) {
+    const x0 = r() * W * 1.4, y0 = r() * H, vit = 120 + r() * 220, ph = r() * 7, taille = (10 + r() * 12) * zoom;
+    const x = ((x0 + t * vit) % (W * 1.4)) - 150, y = (y0 + t * vit * .35 + Math.sin(t * 2 + ph) * 60) % H;
+    c.save(); c.translate(x, y); c.rotate(t * 3 + ph); c.scale(1, Math.cos(t * 4 + ph));
+    c.fillStyle = r() > .5 ? '#ffc4d8' : '#ffe0ea';
+    c.beginPath(); c.moveTo(0, -taille); c.quadraticCurveTo(taille, 0, 0, taille); c.quadraticCurveTo(-taille, 0, 0, -taille); c.fill();
+    c.restore();
+  }
+}
+function pluieLumiere(c, t, n, seed, col) { // poussière / bokeh
+  const r = rng(seed); c.save(); c.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < n; i++) {
+    const x = (r() * W + Math.sin(t * .5 + i) * 30), y = (r() * H - t * (10 + r() * 30) + H * 10) % H, rr = 6 + r() * 30;
+    const g = c.createRadialGradient(x, y, 0, x, y, rr); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)');
+    c.fillStyle = g; c.fillRect(x - rr, y - rr, rr * 2, rr * 2);
+  }
+  c.restore();
+}
+// texte multiligne centré, renvoie la hauteur
+function texteBloc(c, txt, x, y, largeurMax, taille, interligne = 1.25) {
+  const mots = txt.split(' '), lignes = []; let l = '';
+  for (const m of mots) { const e = l ? l + ' ' + m : m; if (c.measureText(e).width > largeurMax && l) { lignes.push(l); l = m; } else l = e; }
+  if (l) lignes.push(l);
+  lignes.forEach((li, i) => { const yy = y + i * taille * interligne; if (c.lineWidth > 0 && c.__contour) c.strokeText(li, x, yy); c.fillText(li, x, yy); });
+  return lignes.length * taille * interligne;
+}
+function decoupeLignes(c, txt, largeurMax) {
+  const mots = txt.split(' '), lignes = []; let l = '';
+  for (const m of mots) { const e = l ? l + ' ' + m : m; if (c.measureText(e).width > largeurMax && l) { lignes.push(l); l = m; } else l = e; }
+  if (l) lignes.push(l); return lignes;
+}

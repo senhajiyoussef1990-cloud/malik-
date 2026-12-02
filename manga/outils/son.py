@@ -1,0 +1,126 @@
+"""Bande-son d'un épisode : voix + musique d'ambiance + bruitages, tout synthétisé en code.
+usage : python3 outils/son.py le_manipulateur/ep01  ->  ep01/travail/son.wav"""
+import json, sys, subprocess
+from pathlib import Path
+import numpy as np
+from scipy.signal import butter, sosfilt
+SR = 48000
+ep = Path(sys.argv[1]); E = json.loads((ep / 'travail' / 'episode.json').read_text())
+N = int(E['duree'] * SR) + SR; rng = np.random.default_rng(7)
+voix = np.zeros(N); musique = np.zeros(N); sfx = np.zeros(N)
+
+def filtre(x, lo=None, hi=None, ordre=2):
+    if lo and hi: s = butter(ordre, [lo, hi], 'band', fs=SR, output='sos')
+    elif lo: s = butter(ordre, lo, 'high', fs=SR, output='sos')
+    else: s = butter(ordre, hi, 'low', fs=SR, output='sos')
+    return sosfilt(s, x)
+def bruit(d, lo=None, hi=None): return filtre(rng.standard_normal(int(d * SR)), lo, hi)
+def place(buf, sig, t0, g=1.0):
+    i = int(t0 * SR); j = min(len(buf), i + len(sig))
+    if j > i: buf[i:j] += sig[:j - i] * g
+def env(n, a, r): x = np.linspace(0, 1, n); return np.minimum(1, x / max(a, 1e-4)) * np.clip((1 - x) / max(r, 1e-4), 0, 1)
+def lire(f):
+    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(f), '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'])
+    return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
+hz = lambda n: 440 * 2 ** ((n - 69) / 12)
+
+# ---------- voix ----------
+actif = np.zeros(N)
+for p in E['plans']:
+    if 'voix' not in p: continue
+    x = lire(ep / 'voix' / f"{p['id']}.wav"); d0, d1 = p['voixCoupe']
+    x = x[int(d0 * SR):int(d1 * SR)]
+    x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * .09   # niveau homogène
+    if p['voix'].get('off'): x = filtre(x, 90, None) * 1.0  # voix intérieure
+    t0 = p['debut'] + p['voixDebut']; place(voix, x, t0)
+    place(actif, np.ones(len(x)), t0)
+    if p['voix'].get('off'):  # légère réverbération pour la voix intérieure
+        for dl, g in ((.045, .25), (.09, .15), (.14, .08)): place(voix, x, t0 + dl, g)
+
+# ---------- musique par ambiance ----------
+def piano(f, d=2.5, v=.5):
+    n = int(d * SR); x = np.arange(n) / SR
+    s = sum(np.sin(2 * np.pi * f * h * x) / h ** 1.6 for h in (1, 2, 3, 4)) * np.exp(-x * 2.2)
+    return s * env(n, .004, .2) * v
+def nappe(fs, d, v=.12):
+    n = int(d * SR); x = np.arange(n) / SR; s = np.zeros(n)
+    for f in fs:
+        for det in (-.15, .15): s += ((2 * ((f + det) * x % 1) - 1))
+    return filtre(s, None, 900) * env(n, .35, .25) * v / len(fs)
+def basse(f, d, v=.35):
+    n = int(d * SR); x = np.arange(n) / SR
+    return np.sin(2 * np.pi * f * x) * np.exp(-x * 7) * env(n, .005, .1) * v
+def tambour(d=.5, v=.6):
+    n = int(d * SR); x = np.arange(n) / SR
+    return np.sin(2 * np.pi * (55 + 90 * np.exp(-x * 30)) * x) * np.exp(-x * 9) * v
+ACCORDS = {  # notes MIDI
+    'calme': [[57, 64, 69, 72], [53, 60, 65, 69], [48, 55, 64, 67], [55, 62, 67, 71]],
+    'famille': [[53, 60, 64, 69], [48, 55, 64, 67], [57, 64, 67, 72], [55, 62, 65, 71]],
+    'tension': [[50, 57, 62, 65], [50, 56, 62, 65], [46, 53, 58, 62], [49, 56, 61, 64]],
+    'seminaire': [[48, 55, 60, 64], [55, 62, 67, 71], [57, 64, 69, 72], [53, 60, 65, 69]],
+    'choc': [[45, 52, 57, 60], [44, 51, 56, 59]], 'menace': [[38, 45, 50, 53], [37, 44, 49, 53]], 'fin': [[45, 52, 57, 60, 64]],
+}
+segs = []
+for p in E['plans']:
+    a = p.get('ambiance', 'calme')
+    if segs and segs[-1][0] == a: segs[-1][2] = p['debut'] + p['duree']
+    else: segs.append([a, p['debut'], p['debut'] + p['duree']])
+for a, t0, t1 in segs:
+    d = t1 - t0; acc = ACCORDS[a]; m = np.zeros(int((d + 3) * SR))
+    mesure = {'calme': 3.2, 'famille': 2.8, 'tension': 2.4, 'seminaire': 2.2, 'choc': 3.0, 'menace': 3.0, 'fin': 4.5}[a]
+    k = 0; t = 0.0
+    while t < d:
+        ch = acc[k % len(acc)]
+        place(m, nappe([hz(n) for n in ch], mesure + .6, .16 if a != 'seminaire' else .1), t)
+        if a in ('calme', 'famille'):
+            for j, n in enumerate([ch[1], ch[2], ch[3], ch[2]] if a == 'famille' else [ch[3] + 12, ch[2] + 12]):
+                place(m, piano(hz(n), 2.4, .22), t + j * mesure / (4 if a == 'famille' else 2))
+        if a == 'tension':
+            for j in range(8): place(m, basse(hz(ch[0] - 12), .3, .4), t + j * mesure / 8)
+            place(m, bruit(mesure, 3000, 9000) * np.linspace(0, .05, int(mesure * SR)), t)
+        if a == 'seminaire':
+            for j in range(4): place(m, tambour(.4, .4), t + j * mesure / 4)
+            for j in (0, 2): place(m, piano(hz(ch[3] + 12), 1.0, .2), t + j * mesure / 4 + mesure / 8)
+        if a == 'menace':
+            for j in (0, .32): place(m, tambour(.6, .7), t + j)
+            place(m, basse(hz(ch[0] - 12), mesure, .3), t)
+        if a in ('choc', 'fin') and k == 0: place(m, tambour(1.2, 1.0), t); place(m, bruit(2.5, 30, 200) * np.exp(-np.arange(int(2.5 * SR)) / SR * 1.5) * .6, t)
+        t += mesure; k += 1
+    m = m[:int((d + .8) * SR)]; m *= np.minimum(1, np.minimum(np.arange(len(m)) / (.25 * SR), (len(m) - np.arange(len(m))) / (.8 * SR)))
+    place(musique, m, t0)
+# la musique baisse quand quelqu'un parle
+lisse = np.convolve(actif, np.ones(int(.25 * SR)) / int(.25 * SR), 'same')
+musique *= 1 - .55 * np.clip(lisse, 0, 1)
+
+# ---------- bruitages ----------
+def fx(nom):
+    if nom == 'impact':
+        n = int(1.6 * SR); x = np.arange(n) / SR
+        return np.sin(2 * np.pi * (80 * x - 25 * x * x)) * np.exp(-x * 2.8) + bruit(1.6, 40, 3000) * np.exp(-x * 7) * .7
+    if nom == 'swish': n = int(.35 * SR); return bruit(.35, 500, 6000) * env(n, .6, .4) * .8
+    if nom == 'foule':
+        n = int(5 * SR); b = bruit(5, 250, 1800); return b * (.6 + .4 * np.sin(np.arange(n) / SR * 3)) * env(n, .15, .2) * .25
+    if nom == 'applaudissements':
+        n = int(3.5 * SR); s = np.zeros(n)
+        for _ in range(900):
+            i = rng.integers(0, n - 2000); s[i:i + 600] += rng.standard_normal(600) * np.exp(-np.arange(600) / 90)
+        return filtre(s, 800, 7000) * env(n, .1, .35) * .12
+    if nom == 'stylo':
+        n = int(1.0 * SR); b = bruit(1.0, 2000, 8000); return b * (np.abs(np.sin(np.arange(n) / SR * 40)) ** 2) * env(n, .05, .2) * .5
+    if nom == 'glitch':
+        n = int(.6 * SR); x = np.arange(n) / SR; return np.sign(np.sin(2 * np.pi * 180 * x)) * (np.sin(2 * np.pi * 13 * x) > 0) * .15 * env(n, .02, .2)
+    if nom == 'vibre':
+        n = int(.4 * SR); x = np.arange(n) / SR; return np.sin(2 * np.pi * 140 * x) * (np.sign(np.sin(2 * np.pi * 25 * x)) * .5 + .5) * .35 * env(n, .02, .1)
+    raise ValueError(nom)
+for p in E['plans']:
+    for s in p.get('sfx', []): place(sfx, fx(s['nom']), p['debut'] + s['a'])
+    if p['plan'] == 'titre' or p['plan'] == 'fin': place(sfx, bruit(.5, 1500, 9000) * env(int(.5 * SR), .2, .6) * .4, p['debut'])
+    if p['plan'] in ('toitLarge', 'toitNuitLarge'):
+        n = int(p['duree'] * SR); v = bruit(p['duree'], 200, 1100); place(sfx, v * (.6 + .4 * np.sin(np.arange(n) / SR * 2.3)) * env(n, .1, .1) * .18, p['debut'])
+
+mix = voix * 1.0 + musique * .55 + sfx * .8
+mix = np.tanh(mix * 1.3) * .92
+mix = mix[:int(E['duree'] * SR)]
+import scipy.io.wavfile as wf
+wf.write(ep / 'travail' / 'son.wav', SR, (mix * 32767).astype(np.int16))
+print('son ok', round(len(mix) / SR, 1), 's')

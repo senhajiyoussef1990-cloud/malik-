@@ -1,0 +1,29 @@
+// Rendu d'un épisode : node outils/rendu.js le_manipulateur/ep01 [--images 1,4.5,7] [--de 10 --a 20]
+const { chromium } = require('playwright');
+const { spawn } = require('child_process');
+const path = require('path'), fs = require('fs');
+const ep = path.resolve(process.argv[2]);
+const arg = n => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
+(async () => {
+  const E = JSON.parse(fs.readFileSync(path.join(ep, 'travail', 'episode.json'), 'utf8'));
+  const nav = await chromium.launch();
+  const page = await nav.newPage({ viewport: { width: 1080, height: 1920 } });
+  page.on('pageerror', e => { console.error('Erreur page :', e); process.exit(1); });
+  page.on('console', m => console.log('[page]', m.text()));
+  await page.goto('file://' + path.join(__dirname, '..', 'moteur', 'index.html'));
+  await page.evaluate(E => charger(E), E);
+  await page.evaluate(() => document.fonts.ready);
+  const capture = t => page.evaluate(t => { dessiner(t); return document.getElementById('c').toDataURL('image/jpeg', .92); }, t).then(u => Buffer.from(u.split(',')[1], 'base64'));
+  if (arg('--images')) {
+    const d = path.join(ep, 'travail', 'captures'); fs.mkdirSync(d, { recursive: true });
+    for (const t of arg('--images').split(',').map(Number)) fs.writeFileSync(path.join(d, `t${t}.jpg`), await capture(t));
+  } else {
+    const de = Number(arg('--de') || 0), a = Number(arg('--a') || E.duree);
+    const sortie = path.join(ep, 'travail', 'image.mp4');
+    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(E.fps), '-i', '-', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '19', '-preset', 'medium', sortie], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const n0 = Math.round(de * E.fps), n1 = Math.round(a * E.fps);
+    for (let f = n0; f < n1; f++) { if (!ff.stdin.write(await capture(f / E.fps))) await new Promise(r => ff.stdin.once('drain', r)); if (f % 300 === 0) console.log(`image ${f}/${n1}`); }
+    ff.stdin.end(); await new Promise(r => ff.on('close', r));
+  }
+  await nav.close();
+})();

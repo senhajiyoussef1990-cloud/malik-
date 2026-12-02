@@ -1,0 +1,489 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 1,
+ "titre": "Tout ce qu'elle avait",
+ "suivant": "Épisode 2 : La fille sous le pont",
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "toitLarge",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Il y a trois semaines, j'ai donné à un inconnu tout ce que ma mère avait mis de côté en quinze ans."
+   }
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "MALIK",
+   "expr": "sombre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Dix-huit mille euros. En une seule soirée."
+   },
+   "pad": 0.9
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "duo",
+   "decor": "cuisine",
+   "gauche": [
+    "NADIA",
+    "fatigue"
+   ],
+   "droite": [
+    "MALIK",
+    "neutre"
+   ],
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Je reprends de nuit cette semaine. Tu surveilles ta sœur, d'accord ?"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "duo",
+   "decor": "cuisine",
+   "gauche": [
+    "NADIA",
+    "fatigue"
+   ],
+   "droite": [
+    "MALIK",
+    "inquiet"
+   ],
+   "ambiance": "famille",
+   "voix": {
+    "perso": "MALIK",
+    "texte": "Maman, t'as déjà fait trois nuits. Tu dors quand ?"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "sourireTriste",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Quand on aura la maison. Encore un an… peut-être deux."
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "INES",
+   "expr": "joie",
+   "ambiance": "famille",
+   "effet": "etoiles",
+   "voix": {
+    "perso": "INES",
+    "texte": "Et moi j'aurai ma chambre ! Avec une porte qui ferme !"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "MALIK",
+   "expr": "triste",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Deux ans. Moi, je voulais lui offrir ça tout de suite."
+   }
+  },
+  {
+   "id": "p08b",
+   "plan": "appBanque",
+   "ambiance": "famille",
+   "pad": 0.8,
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Sur le compte de ma mère, il y avait dix-huit mille euros. Quinze ans de nuits de garde.",
+    "dit": "Sur le compte de ma mère, il y avait dix-huit mille euros. Quinze ans de nuits de garde."
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "YANIS",
+   "expr": "excite",
+   "ambiance": "tension",
+   "entree": "saut",
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Malik ! Frère, j'ai trouvé un truc de fou. Mon cousin a doublé son argent en un mois !"
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "duo",
+   "decor": "rue",
+   "gauche": [
+    "MALIK",
+    "sceptique"
+   ],
+   "droite": [
+    "YANIS",
+    "excite"
+   ],
+   "ambiance": "tension",
+   "voix": {
+    "perso": "MALIK",
+    "texte": "Doublé ? Ça existe pas, ça."
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "duo",
+   "decor": "rue",
+   "gauche": [
+    "MALIK",
+    "sceptique"
+   ],
+   "droite": [
+    "YANIS",
+    "persuasif"
+   ],
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Viens juste écouter. Une seule soirée. Après, tu décides."
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "seminaireLarge",
+   "ambiance": "seminaire",
+   "sfx": [
+    {
+     "nom": "foule",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Une seule soirée. C'est toujours comme ça que ça commence."
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Bonsoir à tous. Regardez autour de vous. Chaque personne ici a dit oui au changement."
+   }
+  },
+  {
+   "id": "p13b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "seminaire",
+   "camera": "lent",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Il y a dix ans, je dormais dans ma voiture. Aujourd'hui, je suis libre. Et vous pouvez l'être aussi."
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "seminaire",
+   "camera": "lent",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Madame Durand, levez-vous. Combien avez-vous gagné ce trimestre ?"
+   }
+  },
+  {
+   "id": "p15",
+   "plan": "foule",
+   "ambiance": "seminaire",
+   "sfx": [
+    {
+     "nom": "applaudissements",
+     "a": 1.0
+    }
+   ],
+   "pad": 1.4,
+   "voix": {
+    "perso": "DURAND",
+    "texte": "Quarante-deux mille euros !"
+   }
+  },
+  {
+   "id": "p16",
+   "plan": "cases",
+   "cases": [
+    "oeilMalik",
+    "applaudir",
+    "yanisApplaudit"
+   ],
+   "ambiance": "seminaire",
+   "sfx": [
+    {
+     "nom": "applaudissements",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Tout le monde applaudissait. Tout le monde avait l'air tellement sûr."
+   }
+  },
+  {
+   "id": "p17",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Ce soir seulement, il reste trois places dans le programme. Trois. Après, c'est fini."
+   }
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "YANIS",
+   "expr": "presse",
+   "ambiance": "tension",
+   "effet": "vitesse",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Frère, c'est maintenant ou jamais !"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "signature",
+   "ambiance": "tension",
+   "sfx": [
+    {
+     "nom": "stylo",
+     "a": 3.2
+    }
+   ],
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Ma tête me disait d'arrêter. Mais personne autour de moi ne doutait. Alors j'ai signé."
+   }
+  },
+  {
+   "id": "p19b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "YANIS",
+   "expr": "joie",
+   "ambiance": "seminaire",
+   "effet": "etoiles",
+   "sfx": [
+    {
+     "nom": "applaudissements",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Bienvenue dans le Cercle, frère !"
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 1,
+   "nom": "LA PREUVE SOCIALE",
+   "pad": 1.2,
+   "points": [
+    "Quand on hésite, on copie ce que font les autres.",
+    "Ici, la salle était pleine de complices payés pour applaudir.",
+    "Se protéger : « Qui me prouve que ces gens sont vrais ? »"
+   ],
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Ça s'appelle la preuve sociale. Quand on hésite, on copie les autres. Et cette salle était remplie de complices."
+   }
+  },
+  {
+   "id": "p20b",
+   "plan": "appGains",
+   "ambiance": "tension",
+   "pad": 0.8,
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Les premiers jours, l'appli affichait des gains. Plus douze pour cent. Plus vingt. J'y croyais.",
+    "dit": "Les premiers jours, l'appli affichait des gains. Plus douze pour cent. Plus vingt pour cent. J'y croyais."
+   }
+  },
+  {
+   "id": "p21",
+   "plan": "site404",
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0.3
+    }
+   ],
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Trois semaines plus tard, le site avait disparu. Les numéros ne répondaient plus."
+   }
+  },
+  {
+   "id": "p22",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "NADIA",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "larmes",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Malik… Où est l'argent ?"
+   },
+   "pad": 1.3
+  },
+  {
+   "id": "p23",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "MALIK",
+   "expr": "honte",
+   "ambiance": "choc",
+   "effet": "ombre",
+   "voix": {
+    "perso": "MALIK",
+    "texte": "Maman, je… je vais le récupérer. Je te le jure.",
+    "dit": "Maman. Je... je vais le récupérer. Je te le jure."
+   },
+   "pad": 1.0
+  },
+  {
+   "id": "p23b",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "INES",
+   "expr": "triste",
+   "ambiance": "choc",
+   "effet": "ombre",
+   "pad": 1.5,
+   "voix": {
+    "perso": "INES",
+    "texte": "Maman… pourquoi tu pleures ?"
+   }
+  },
+  {
+   "id": "p24",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 5.5,
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ],
+   "message": "Tu veux savoir comment il t'a eu ?\nDemain, 18h. Sous le pont.",
+   "signature": "— L."
+  },
+  {
+   "id": "p25",
+   "plan": "toitNuitLarge",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "MALIK",
+    "off": true,
+    "texte": "Ce soir-là, j'ai compris une chose. Pour battre un manipulateur…"
+   }
+  },
+  {
+   "id": "p26",
+   "plan": "gros",
+   "decor": "toitNuit",
+   "perso": "MALIK",
+   "expr": "determine",
+   "ambiance": "menace",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "final": true,
+   "pad": 1.6,
+   "voix": {
+    "perso": "MALIK",
+    "texte": "…il faut devenir meilleur que lui."
+   }
+  },
+  {
+   "id": "p27",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

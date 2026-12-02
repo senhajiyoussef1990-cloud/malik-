@@ -1,0 +1,346 @@
+// Moteur manga — types de plans. Chaque plan : PLANS[type](c, X) avec
+// X = { t: temps global, k: temps dans le plan, d: durée du plan, plan: objet du script, parle: ouverture de bouche 0..1 }
+'use strict';
+const TAMPONS = [toile(), toile(), toile()];
+const ECLAIRAGE = {
+  toit: [.6, '255,150,80', 1], toitNuit: [.5, '120,140,255', .55], seminaire: [.5, '255,205,120', 0],
+  rue: [.35, '255,190,120', .15], cuisine: [.25, '255,200,140', 0], cuisineNuit: [.35, '120,140,255', 0], chambre: [.4, '120,170,255', 0],
+};
+function decorFlou(c, nom, t, flou, zoom = 1) {
+  const e = TAMPONS[0].getContext('2d'); e.setTransform(1, 0, 0, 1, 0, 0); e.filter = 'none';
+  DECORS[nom](e, t, { zoom });
+  c.save(); c.filter = `blur(${flou}px)`; c.drawImage(TAMPONS[0], -30, -30, W + 60, H + 60); c.restore();
+}
+function dessinePerso(c, nom, expr, x, y, s, t, o = {}) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  buste(c, etat(nom, expr, t, o));
+  c.restore();
+}
+function enNB(c, dessin, filtre = 'grayscale(1) contrast(1.35)') {
+  const e = TAMPONS[1].getContext('2d'); e.setTransform(1, 0, 0, 1, 0, 0); e.filter = 'none'; e.clearRect(0, 0, W, H);
+  dessin(e);
+  c.save(); c.filter = filtre; c.drawImage(TAMPONS[1], 0, 0); c.restore();
+}
+function cadreCases(c, X, cases) {
+  // cases : [{poly, debut, dx, dessin(c)}]
+  c.fillStyle = '#f3efe6'; c.fillRect(0, 0, W, H); trame(c, .07);
+  for (const p of cases) {
+    const k = easeOut(seg(X.k, p.debut, p.debut + .35)); if (k <= 0) continue;
+    c.save(); c.translate(p.dx * (1 - k) * 1100, 0);
+    poly(c, p.poly); c.save(); c.clip(); p.dessin(c); c.restore();
+    poly(c, p.poly); trait(c, 10); c.stroke(); c.restore();
+  }
+}
+const CASES3 = [[[40, 160], [1040, 160], [1040, 720], [40, 880]], [[40, 920], [1040, 760], [1040, 1320], [40, 1250]], [[40, 1290], [1040, 1360], [1040, 1760], [40, 1760]]];
+
+function mains(c, x, y, s, t, ph, couleur = '#fff') { // une paire de mains qui applaudit
+  const e = Math.abs(Math.sin(t * 9 + ph)) * 40;
+  c.save(); c.translate(x, y); c.scale(s, s);
+  for (const k of [-1, 1]) { c.save(); c.translate(k * (14 + e), 0); c.rotate(k * .25); c.beginPath(); c.roundRect(-30, -90, 60, 150, 30); c.fillStyle = couleur; c.fill(); trait(c, 5); c.stroke(); trait(c, 3); c.beginPath(); c.moveTo(-k * 10, -70); c.lineTo(-k * 10, -20); c.stroke(); c.restore(); }
+  c.restore();
+}
+
+const PLANS = {
+  toitLarge(c, X, nuit = false) {
+    const zoom = lerp(1, 1.16, easeInOut(seg(X.k, 0, X.d)));
+    const dec = nuit ? 'toitNuit' : 'toit';
+    DECORS[dec](c, X.t, { zoom });
+    couche(c, X.t, zoom, 1, () => silhouetteDos(c, X.t, 560, 1562, 1.05, nuit ? { vent: .5, liseret: '#7080ff' } : {}));
+    if (!nuit) petales(c, X.t, 34, 5); else pluieLumiere(c, X.t, 10, 3, 'rgba(150,170,255,.2)');
+    c.fillStyle = '#000'; c.fillRect(0, 0, W, 150); c.fillRect(0, H - 150, W, 150);
+  },
+  toitNuitLarge(c, X) { PLANS.toitLarge(c, X, true); },
+
+  gros(c, X) {
+    const p = X.plan, ecl = ECLAIRAGE[p.decor] || [0, '255,255,255', 0];
+    const push = p.camera === 'lent' ? .12 : .05;
+    const z = 1 + push * easeInOut(seg(X.k, 0, X.d));
+    c.save();
+    if (p.effet === 'focus' || p.final) secousse(c, 2 + 6 * seg(X.k, 0, X.d), X.t);
+    c.translate(540, 960); c.scale(z, z); c.translate(-540, -960);
+    decorFlou(c, p.decor, X.t, 9);
+    if (p.effet === 'focus') lignesFocus(c, 540, 820, 520, 160, 1 + Math.floor(X.t * 15) % 3, p.decor.includes('Nuit') ? 'rgba(160,170,255,.35)' : 'rgba(30,5,20,.55)');
+    if (p.effet === 'vitesse') lignesVitesse(c, X.t, 3, 'rgba(255,255,255,.35)');
+    if (p.effet === 'ombre') { c.fillStyle = 'rgba(10,5,30,.45)'; c.fillRect(0, 0, W, H); }
+    let y = 1040;
+    if (p.entree === 'saut') y += (1 - backOut(seg(X.k, 0, .45))) * 800;
+    const extra = { vent: ecl[2], lumiere: ecl[0], lumiereCol: ecl[1], parle: X.parle };
+    if (p.final) { extra.lueur = seg(X.k, X.d - 1.6, X.d - 1.2); }
+    dessinePerso(c, p.perso, p.expr, 540, y, 1.55, X.t, extra);
+    if (p.effet === 'etoiles') etincelles(c, X.t, 14, 5, '#fff6b0');
+    if (p.effet === 'larmes') { c.fillStyle = 'rgba(40,60,140,.18)'; c.fillRect(0, 0, W, H); }
+    if (p.effet === 'ombre') vignette(c, .75, '10,5,30');
+    if (p.onomato) { const a = seg(X.k, .4, .8); c.globalAlpha = a; onomato(c, p.onomato, 120, 640 + Math.sin(X.t * 30) * 5, 110, -.08, '#5a1a7a', '#fff', true); onomato(c, p.onomato, 960, 1150 + Math.cos(X.t * 30) * 5, 110, .08, '#5a1a7a', '#fff', true); c.globalAlpha = 1; }
+    c.restore();
+    vignette(c, .35);
+  },
+
+  duo(c, X) {
+    const p = X.plan, ecl = ECLAIRAGE[p.decor] || [0, '255,255,255', 0];
+    const z = 1 + .04 * easeInOut(seg(X.k, 0, X.d));
+    c.save(); c.translate(540, 960); c.scale(z, z); c.translate(-540 - X.k * 4, -960);
+    decorFlou(c, p.decor, X.t, 7);
+    const qui = p.voix && p.voix.perso;
+    const [g, gE] = p.gauche, [d, dE] = p.droite;
+    const base = { vent: ecl[2] * .5, lumiere: ecl[0], lumiereCol: ecl[1] };
+    dessinePerso(c, g, gE, 300, 1150, 1.05, X.t, { ...base, tourne: .45, regard: [.5, 0], parle: qui === g ? X.parle : 0 });
+    dessinePerso(c, d, dE, 790, 1180, 1.05, X.t + 1.3, { ...base, tourne: -.45, regard: [-.5, 0], parle: qui === d ? X.parle : 0 });
+    c.restore();
+    vignette(c, .35);
+  },
+
+  seminaireLarge(c, X) {
+    const z = lerp(1, 1.12, easeInOut(seg(X.k, 0, X.d)));
+    c.save(); c.translate(540, 1100); c.scale(z, z); c.translate(-540, -1100);
+    DECORS.seminaire(c, X.t);
+    dessinePerso(c, 'VICTOR', 'charme', 540, 1110, .42, X.t, { lumiere: .5, lumiereCol: '255,205,120', parle: .3 * Math.abs(Math.sin(X.t * 7)) });
+    c.fillStyle = '#2a1840'; poly(c, [[400, 1240], [680, 1240], [650, 1480], [430, 1480]]); c.fill(); trait(c, 5); c.stroke();
+    c.fillStyle = '#ffd25a'; c.beginPath(); c.arc(540, 1320, 26, 0, 7); c.fill();
+    const rangs = [[1640, .8, '#1c1030'], [1800, 1.0, '#120a22'], [1990, 1.25, '#07040f']];
+    rangs.forEach(([y, s, col], i) => { for (let x = -60 + i * 40; x < W + 100; x += 190 * s) silhouettePublic(c, x, y + Math.sin(X.t * 3 + x) * 4, s, (x * 7 + i) | 0, col); });
+    silhouettePublic(c, 380, 1990, 1.25, 3, '#07040f', { pointes: true, echarpe: '#7a1020' });
+    silhouettePublic(c, 680, 2000, 1.25, 4, '#07040f', { casquette: true });
+    c.restore();
+    onomato(c, 'ザワ', 860, 520, 110, .12, '#fff', ENCRE); onomato(c, 'ザワ', 200, 760, 90, -.1, '#fff', ENCRE);
+  },
+
+  foule(c, X) {
+    decorFlou(c, 'seminaire', X.t, 10);
+    c.fillStyle = 'rgba(10,5,25,.45)'; c.fillRect(0, 0, W, H);
+    c.save(); c.globalCompositeOperation = 'lighter';
+    const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(255,230,170,.5)'); g.addColorStop(1, 'rgba(255,230,170,.05)');
+    c.fillStyle = g; c.beginPath(); c.moveTo(500, -20); c.lineTo(580, -20); c.lineTo(900, H); c.lineTo(180, H); c.fill(); c.restore();
+    const leve = backOut(seg(X.k, 0, .5));
+    dessinePerso(c, 'DURAND', 'excite', 540, 1300 + (1 - leve) * 300, 1.1, X.t, { lumiere: .4, lumiereCol: '255,220,150', parle: X.parle });
+    const ap = X.k > 1.0;
+    for (const [x, y, s] of [[90, 1700, 1.3], [300, 1820, 1.4], [800, 1820, 1.4], [1000, 1700, 1.3], [-40, 1500, 1.1], [1120, 1500, 1.1]]) {
+      silhouettePublic(c, x, y + 120, s, x | 0, '#0a0614');
+      if (ap) mains(c, x + 20, y - 240 * s * .6, s * .8, X.t, x, '#2a1a3a');
+    }
+    if (ap) { onomato(c, 'パチパチ', 250, 520, 90, -.15, '#fff', ENCRE); onomato(c, 'パチパチ', 830, 700, 90, .12, '#fff', ENCRE); }
+  },
+
+  cases(c, X) {
+    cadreCases(c, X, [
+      { poly: CASES3[0], debut: 0, dx: -1, dessin: e => {
+        e.fillStyle = PERSOS.MALIK.peau; e.fillRect(0, 0, W, H);
+        e.save(); e.translate(540, 520); e.scale(5, 5); e.translate(-72, -30);
+        tete(e, etat('MALIK', 'ebloui', X.t, { lumiere: 0, lueur: 0, cligne: false })); e.restore();
+        e.save(); e.globalCompositeOperation = 'lighter'; const g = e.createRadialGradient(560, 520, 10, 560, 520, 420); g.addColorStop(0, 'rgba(255,210,120,.45)'); g.addColorStop(1, 'rgba(255,200,100,0)'); e.fillStyle = g; e.fillRect(0, 0, W, H); e.restore();
+      } },
+      { poly: CASES3[1], debut: .5, dx: 1, dessin: e => enNB(e, f => {
+        f.fillStyle = '#fff'; f.fillRect(0, 0, W, H); trame(f, .3);
+        lignesFocus(f, 540, 1040, 200, 90, 6, 'rgba(0,0,0,.6)');
+        for (let i = 0; i < 6; i++) mains(f, 160 + i * 160, 1060 + (i % 2) * 90, 1.1, X.t, i * 1.3);
+        onomato(f, 'パチパチ', 820, 900, 100, .1, '#000', '#fff');
+      }) },
+      { poly: CASES3[2], debut: 1.0, dx: -1, dessin: e => enNB(e, f => {
+        f.fillStyle = '#ddd'; f.fillRect(0, 0, W, H); lignesVitesse(f, X.t, 5, 'rgba(0,0,0,.35)');
+        f.save(); f.translate(540, 1500); f.scale(.72, .72); buste(f, etat('YANIS', 'excite', X.t, { parle: 0 })); f.restore();
+        mains(f, 820, 1640, 1.2, X.t, 0, '#f0c8a8');
+        trame(f, .2, 0, 1300, W, 500);
+      }, 'grayscale(1) contrast(1.5)') },
+    ]);
+  },
+
+  signature(c, X) {
+    cadreCases(c, X, [
+      { poly: [[40, 160], [1040, 160], [1040, 820], [40, 900]], debut: 0, dx: 1, dessin: e => enNB(e, f => {
+        f.fillStyle = '#eee'; f.fillRect(0, 0, W, H); trame(f, .25);
+        f.save(); secousse(f, 3, X.t); f.translate(540, 560); f.scale(1.25, 1.25);
+        tete(f, etat('MALIK', 'inquiet', X.t, { sueur: 1, regard: [0, .6] })); f.restore();
+        lignesVitesse(f, X.t, 8, 'rgba(0,0,0,.25)', true);
+        onomato(f, 'ドキ', 880, 300, 120, .15, '#000', '#fff'); onomato(f, 'ドキ', 190, 760, 90, -.15, '#000', '#fff');
+      }) },
+      { poly: [[40, 940], [1040, 860], [1040, 1760], [40, 1760]], debut: .6, dx: -1, dessin: e => {
+        e.fillStyle = '#2a1e3a'; e.fillRect(0, 0, W, H);
+        e.save(); e.translate(540, 1330); e.rotate(-.06);
+        e.fillStyle = '#fbf8f0'; e.fillRect(-380, -380, 760, 820); trait(e, 4, '#998'); e.strokeRect(-380, -380, 760, 820);
+        e.fillStyle = '#222'; e.font = '800 34px "Inter", sans-serif'; e.textAlign = 'center'; e.fillText("CONTRAT D'ADHÉSION", 0, -310);
+        e.font = '600 26px "Inter", sans-serif'; e.fillStyle = '#7a5a10'; e.fillText('CERCLE INVEST — Programme Élite', 0, -268);
+        e.fillStyle = '#bbb'; for (let i = 0; i < 9; i++) e.fillRect(-320, -220 + i * 34, 640 - (i % 3) * 90, 10);
+        e.fillStyle = '#fff3c0'; e.fillRect(-330, 100, 660, 70); e.fillStyle = '#111'; e.font = '800 40px "Inter", sans-serif'; e.fillText('Montant : 18 000 €', 0, 150);
+        trait(e, 3, '#444'); e.beginPath(); e.moveTo(-60, 330); e.lineTo(320, 330); e.stroke(); e.font = '500 22px "Inter"'; e.fillStyle = '#444'; e.textAlign = 'left'; e.fillText('Signature :', -260, 335);
+        // signature qui s'écrit
+        const sk = seg(X.k, 3.0, 3.9);
+        if (sk > 0) { trait(e, 6, '#1a2a8a'); e.beginPath(); const n = Math.floor(sk * 40); for (let i = 0; i <= n; i++) { const u = i / 40; const x = -40 + u * 330, y = 310 + Math.sin(u * 26) * 22 * (1 - u * .5) - u * 10; i ? e.lineTo(x, y) : e.moveTo(x, y); } e.stroke(); }
+        // main + stylo
+        const mk = easeOut(seg(X.k, 1.4, 2.6)), sx = -40 + sk * 330, sy = 310 + Math.sin(sk * 26) * 22;
+        e.save(); e.translate(lerp(600, sx, mk), lerp(700, sy, mk)); e.rotate(-.5);
+        e.fillStyle = '#1a1a2a'; e.fillRect(-8, -230, 16, 220); e.fillStyle = '#e0b43a'; e.fillRect(-8, -230, 16, 30); e.beginPath(); e.moveTo(-8, -10); e.lineTo(8, -10); e.lineTo(0, 10); e.fill();
+        e.fillStyle = PERSOS.MALIK.peau; e.beginPath(); e.ellipse(40, -90, 70, 52, .3, 0, 7); e.fill(); trait(e, 5); e.stroke();
+        e.beginPath(); e.ellipse(6, -50, 22, 40, .2, 0, 7); e.fill(); e.stroke();
+        e.fillStyle = '#2b1624'; e.fillRect(60, -170, 160, 120); e.restore();
+        if (X.k > 4.0) { const sc = 1 + 2 * (1 - easeOut(seg(X.k, 4.0, 4.25))); e.save(); e.translate(170, -40); e.rotate(-.25); e.scale(sc, sc); e.globalAlpha = seg(X.k, 4.0, 4.15); e.strokeStyle = '#d02a40'; e.lineWidth = 10; e.strokeRect(-170, -60, 340, 120); e.fillStyle = '#d02a40'; e.font = '900 80px "Inter"'; e.textAlign = 'center'; e.fillText('VALIDÉ', 0, 28); e.restore(); }
+        e.restore();
+      } },
+    ]);
+  },
+
+  technique(c, X) {
+    const p = X.plan;
+    c.fillStyle = '#f3efe6'; c.fillRect(0, 0, W, H); trame(c, .06);
+    lignesFocus(c, 540, 420, 340, 90, 12, 'rgba(0,0,0,.07)');
+    const a = easeOut(seg(X.k, 0, .35));
+    c.save(); c.translate((1 - a) * -1100, 0); c.fillStyle = '#d02a40'; c.beginPath(); c.moveTo(0, 190); c.lineTo(760, 190); c.lineTo(700, 290); c.lineTo(0, 290); c.fill();
+    c.font = '900 56px "Inter", sans-serif'; c.fillStyle = '#fff'; c.textAlign = 'left'; c.fillText(`TECHNIQUE N°${p.numero}`, 60, 262); c.restore();
+    const b = backOut(seg(X.k, .2, .55));
+    c.save(); c.translate(540, 420); c.scale(b, b); c.rotate(-.04);
+    c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
+    c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
+    // illustration : tout le monde lève la main… puis Malik aussi
+    const yb = 860;
+    for (let i = 0; i < 7; i++) {
+      const x = 130 + i * 137, malik = i === 3;
+      const leve = malik ? easeOut(seg(X.k, 2.6, 3.0)) : easeOut(seg(X.k, .6 + i * .12, .9 + i * .12));
+      c.save(); c.translate(x, yb);
+      c.fillStyle = malik ? '#262d55' : '#3a3346';
+      trait(c, 14, c.fillStyle); c.beginPath(); c.moveTo(30, -60); c.lineTo(50 + 10 * leve, -60 - 130 * leve); c.stroke();
+      c.beginPath(); c.arc(0, -110, 40, 0, 7); c.fill(); c.beginPath(); c.moveTo(-60, 60); c.quadraticCurveTo(-55, -50, 0, -55); c.quadraticCurveTo(55, -50, 60, 60); c.fill();
+      if (malik) { c.fillStyle = '#d02a40'; c.fillRect(-36, -70, 72, 18); if (X.k < 2.6) onomato(c, '?', 0, -200, 70, 0, '#d02a40', '#fff'); }
+      c.restore();
+    }
+    trait(c, 6, '#d02a40'); c.setLineDash([16, 12]); c.beginPath(); c.moveTo(80, 960); c.lineTo(1000, 960); c.stroke(); c.setLineDash([]);
+    // points
+    const n = p.points.length;
+    p.points.forEach((txt, i) => {
+      const deb = 1.0 + i * (X.d - 2) / n, k = easeOut(seg(X.k, deb, deb + .35)); if (k <= 0) return;
+      const der = i === n - 1, y = 1000 + i * 168;
+      c.save(); c.globalAlpha = k; c.translate((1 - k) * 80, 0);
+      c.fillStyle = der ? '#262d55' : '#fff'; c.beginPath(); c.roundRect(70, y, 940, 148, 22); c.fill(); trait(c, 5); c.stroke();
+      c.fillStyle = der ? '#ffd25a' : '#d02a40'; c.font = '900 64px "Inter", sans-serif'; c.textAlign = 'center'; c.fillText(der ? '✓' : String(i + 1), 135, y + 96);
+      c.fillStyle = der ? '#fff' : ENCRE; c.font = '700 40px "Inter", sans-serif'; c.textAlign = 'left';
+      decoupeLignes(c, txt, 800).forEach((l, j, L) => c.fillText(l, 190, y + 88 - (L.length - 1) * 24 + j * 50));
+      c.restore();
+    });
+  },
+
+  site404(c, X) {
+    c.fillStyle = '#05060c'; c.fillRect(0, 0, W, H);
+    const gl = (Math.floor(X.t * 30) % 11 === 0) || (X.k > .3 && X.k < .5);
+    const dessin = (e, dx) => {
+      e.save(); e.translate(dx, 0);
+      e.fillStyle = '#1b1e2a'; e.beginPath(); e.roundRect(60, 200, 960, 1360, 36); e.fill();
+      e.fillStyle = '#2a2e40'; e.beginPath(); e.roundRect(60, 200, 960, 110, [36, 36, 0, 0]); e.fill();
+      e.fillStyle = '#11131c'; e.beginPath(); e.roundRect(110, 228, 860, 56, 28); e.fill();
+      e.fillStyle = '#8a90a8'; e.font = '500 32px "Inter"'; e.textAlign = 'left'; e.fillText('🔒 cercle-invest.fr/mon-compte', 140, 268);
+      e.textAlign = 'center'; e.fillStyle = '#e8ecf8'; e.font = '900 260px "Inter Display", "Inter"'; e.fillText('404', 540, 800);
+      e.font = '700 52px "Inter"'; e.fillText('Cette page n\'existe plus.', 540, 900);
+      e.fillStyle = '#8a90a8'; e.font = '500 36px "Inter"'; e.fillText('Le domaine a été supprimé.', 540, 970);
+      e.restore();
+    };
+    if (gl) { c.save(); c.globalCompositeOperation = 'lighter'; c.globalAlpha = .7; c.filter = 'sepia(1) hue-rotate(-50deg) saturate(6)'; dessin(c, -12); c.filter = 'sepia(1) hue-rotate(150deg) saturate(6)'; dessin(c, 12); c.restore(); }
+    else dessin(c, 0);
+    if (gl) { const r = rng(Math.floor(X.t * 30)); for (let i = 0; i < 6; i++) { const y = 200 + r() * 1300; c.drawImage(c.canvas, 0, y, W, 30, (r() - .5) * 80, y, W, 30); } }
+    const tk = easeOut(seg(X.k, 2.6, 3.0));
+    if (tk > 0) { c.save(); c.translate(0, (1 - tk) * 300); c.globalAlpha = tk; c.fillStyle = '#d02a40'; c.beginPath(); c.roundRect(110, 1180, 860, 200, 26); c.fill();
+      c.fillStyle = '#fff'; c.font = '800 44px "Inter"'; c.textAlign = 'center'; c.fillText('📞 Appel impossible', 540, 1260); c.font = '500 36px "Inter"'; c.fillText('Le numéro n\'est plus attribué', 540, 1320); c.restore(); }
+    // reflet de Malik dans l'écran
+    c.save(); c.globalAlpha = .12; silhouettePublic(c, 540, 1800, 2.6, 2, '#9aa8ff', { pointes: true }); c.restore();
+    vignette(c, .7);
+  },
+
+  sms(c, X) {
+    const p = X.plan;
+    DECORS.chambre(c, X.t);
+    c.save();
+    const vib = (X.k > .6 && X.k < 1.0) || (X.k > 1.4 && X.k < 1.8);
+    if (vib) c.translate(Math.sin(X.t * 120) * 10, 0);
+    const z = lerp(1, 1.08, easeInOut(seg(X.k, 0, X.d))); c.translate(540, 1000); c.scale(z, z); c.translate(-540, -1000);
+    c.fillStyle = '#0a0a10'; c.beginPath(); c.roundRect(200, 240, 680, 1380, 70); c.fill(); trait(c, 6, '#333'); c.stroke();
+    const ec = c.createLinearGradient(0, 270, 0, 1590); ec.addColorStop(0, '#1c2350'); ec.addColorStop(1, '#3a1a4a');
+    c.fillStyle = ec; c.beginPath(); c.roundRect(224, 266, 632, 1328, 52); c.fill();
+    c.fillStyle = '#fff'; c.textAlign = 'center'; c.font = '200 150px "Inter"'; c.fillText('23:47', 540, 480);
+    c.font = '500 34px "Inter"'; c.fillText('mardi 3 décembre', 540, 540);
+    const nk = easeOut(seg(X.k, .6, 1.0));
+    if (nk > 0) {
+      c.save(); c.translate(0, (1 - nk) * -300); c.globalAlpha = nk;
+      c.fillStyle = 'rgba(255,255,255,.92)'; c.beginPath(); c.roundRect(250, 640, 580, 420, 34); c.fill();
+      c.fillStyle = '#555'; c.font = '600 28px "Inter"'; c.textAlign = 'left'; c.fillText('MESSAGES · maintenant', 290, 692);
+      c.fillStyle = '#111'; c.font = '800 36px "Inter"'; c.fillText('Numéro masqué', 290, 745);
+      const txt = p.message, n = Math.floor(txt.length * seg(X.k, 1.2, 3.4));
+      c.font = '500 36px "Inter"'; let y = 800;
+      for (const l of txt.slice(0, n).split('\n')) { for (const ll of decoupeLignes(c, l, 500)) { c.fillText(ll, 290, y); y += 48; } }
+      if (X.k > 3.6) { c.fillStyle = '#d02a40'; c.font = '900 64px "Inter"'; c.textAlign = 'right'; c.globalAlpha = nk * seg(X.k, 3.6, 3.9); c.fillText(p.signature, 790, 1030); }
+      c.restore();
+    }
+    c.restore();
+    if (X.k > 3.6) { c.globalAlpha = seg(X.k, 3.6, 4.0); onomato(c, 'ゴゴゴ', 110, 900, 100, -.08, '#5a1a7a', '#fff', true); onomato(c, 'ゴゴゴ', 970, 1200, 100, .08, '#5a1a7a', '#fff', true); c.globalAlpha = 1; }
+    vignette(c, .6);
+  },
+
+  titre(c, X) {
+    c.fillStyle = '#07050c'; c.fillRect(0, 0, W, H);
+    lignesFocus(c, 540, 960, 380, 130, 8, 'rgba(255,255,255,.07)');
+    // yeux dorés de Victor dans l'ombre
+    c.save(); c.globalAlpha = .9 * seg(X.k, .1, .8); c.translate(540, 470); c.scale(1.6, 1.6);
+    for (const s of [1, -1]) { c.save(); c.translate(s * 72, 0); c.scale(s, 1); c.fillStyle = '#ffd25a'; c.shadowColor = '#ffb020'; c.shadowBlur = 40; c.beginPath(); c.moveTo(-50, 4); c.quadraticCurveTo(0, -36, 58, -18); c.quadraticCurveTo(20, 22, -50, 4); c.fill(); c.fillStyle = '#000'; c.shadowBlur = 0; c.beginPath(); c.ellipse(4, -6, 6, 14, 0, 0, 7); c.fill(); c.restore(); }
+    c.restore();
+    const p = easeOut(seg(X.k, 0, .3));
+    c.save(); c.translate(540, 980); c.rotate(-.12); const r = rng(12); c.fillStyle = '#d02a40'; c.beginPath(); const L = 1400 * p;
+    c.moveTo(-700, -70); for (let i = 0; i <= 30; i++) c.lineTo(-700 + L * i / 30, -110 + Math.sin(i * 1.3) * 12 + r() * 14); for (let i = 30; i >= 0; i--) c.lineTo(-700 + L * i / 30, 110 - Math.sin(i) * 14 - r() * 18); c.fill(); c.restore();
+    const tk = backOut(seg(X.k, .15, .5));
+    c.save(); c.translate(540, 980); c.rotate(-.12); c.scale(tk, tk); c.transform(1, 0, -.15, 1, 0, 0);
+    c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
+    c.font = '900 60px "Inter", sans-serif'; c.lineWidth = 14; c.strokeStyle = '#07050c'; c.strokeText('LE', -330, -95); c.fillStyle = '#fff'; c.fillText('LE', -330, -95);
+    c.font = '900 132px "Inter Display", "Inter", sans-serif'; c.lineWidth = 22; c.strokeText('MANIPULATEUR', 0, 10); c.fillText('MANIPULATEUR', 0, 10);
+    c.restore();
+    c.globalAlpha = seg(X.k, .6, 1.0);
+    onomato(c, '操る者', 540, 1250, 110, 0, '#d02a40', '#07050c');
+    c.font = '700 44px "Inter"'; c.textAlign = 'center'; c.fillStyle = '#ffb3c0';
+    c.fillText(`ÉPISODE ${EPISODE.numero} · ${EPISODE.titre.toUpperCase()}`, 540, 1420);
+    c.globalAlpha = 1;
+  },
+
+  fin(c, X) {
+    c.fillStyle = '#05040a'; c.fillRect(0, 0, W, H);
+    lignesFocus(c, 540, 900, 300, 120, 21, 'rgba(255,210,90,.06)');
+    c.save(); c.globalAlpha = seg(X.k, .2, 1.2); c.translate(540, 640); c.scale(2.2, 2.2);
+    tete(c, etat('VICTOR', 'ruse', X.t, { ombreYeux: .85, reflet: 1, cligne: false })); c.restore();
+    c.fillStyle = 'rgba(5,4,10,.55)'; c.fillRect(0, 0, W, H);
+    const a = backOut(seg(X.k, .5, .9));
+    c.save(); c.translate(540, 1240); c.scale(a, a); c.rotate(-.06);
+    c.font = '900 130px "Inter Display", "Inter"'; c.textAlign = 'center'; c.lineJoin = 'round'; c.lineWidth = 20; c.strokeStyle = '#05040a'; c.strokeText('À SUIVRE…', 0, 0); c.fillStyle = '#fff'; c.fillText('À SUIVRE…', 0, 0); c.restore();
+    c.globalAlpha = seg(X.k, 1.2, 1.6); c.font = '700 46px "Inter"'; c.textAlign = 'center'; c.fillStyle = '#ffd25a'; c.fillText(EPISODE.suivant, 540, 1360);
+    c.font = '600 36px "Inter"'; c.fillStyle = '#aaa'; c.fillText('Abonne-toi pour ne pas rater la suite', 540, 1450); c.globalAlpha = 1;
+  },
+};
+
+// ---------- écrans de téléphone ----------
+function telephone(c, X, fond, dessin) {
+  DECORS[fond](c, X.t);
+  c.save(); const z = lerp(1, 1.06, easeInOut(seg(X.k, 0, X.d))); c.translate(540, 1000); c.scale(z, z); c.translate(-540, -1000);
+  c.fillStyle = '#0a0a10'; c.beginPath(); c.roundRect(170, 200, 740, 1440, 76); c.fill(); trait(c, 6, '#333'); c.stroke();
+  c.save(); c.beginPath(); c.roundRect(194, 226, 692, 1388, 56); c.clip(); c.fillStyle = '#f4f6fa'; c.fillRect(194, 226, 692, 1388); dessin(c); c.restore();
+  c.fillStyle = '#000'; c.beginPath(); c.roundRect(470, 244, 140, 36, 18); c.fill();
+  c.restore(); vignette(c, .55);
+}
+function montantAnime(v) { return Math.round(v).toLocaleString('fr-FR').replace(/ | /g, ' ') + ',00 €'; }
+PLANS.appBanque = (c, X) => telephone(c, X, 'chambre', e => {
+  e.fillStyle = '#1d4e89'; e.fillRect(194, 226, 692, 420);
+  e.fillStyle = '#fff'; e.textAlign = 'left'; e.font = '700 34px "Inter"'; e.fillText('Ma Banque', 240, 340);
+  e.font = '500 30px "Inter"'; e.fillStyle = '#cfe0f5'; e.fillText('Livret d\'épargne — N. BENALI', 240, 420);
+  e.fillStyle = '#fff'; e.font = '900 88px "Inter"'; e.fillText(montantAnime(18000 * easeOut(seg(X.k, .4, 2.2))), 240, 540);
+  const lignes = [['Virement épargne', '+100,00 €'], ['Virement épargne', '+150,00 €'], ['Prime de nuit', '+80,00 €'], ['Virement épargne', '+100,00 €'], ['Virement épargne', '+120,00 €']];
+  lignes.forEach(([a, b], i) => { const y = 740 + i * 120; e.fillStyle = '#fff'; e.fillRect(220, y - 70, 640, 100); e.fillStyle = '#333'; e.font = '600 32px "Inter"'; e.textAlign = 'left'; e.fillText(a, 250, y); e.fillStyle = '#1a8a4a'; e.textAlign = 'right'; e.fillText(b, 830, y); });
+  e.fillStyle = '#1d4e89'; e.beginPath(); e.roundRect(240, 1420, 600, 110, 55); e.fill(); e.fillStyle = '#fff'; e.font = '800 40px "Inter"'; e.textAlign = 'center'; e.fillText('Faire un virement', 540, 1490);
+  // pouce qui hésite au-dessus du bouton
+  const h = Math.sin(X.t * 2.5) * 20;
+  e.fillStyle = PERSOS.MALIK.peau; e.beginPath(); e.ellipse(620 + h, 1600, 90, 130, -.4, 0, 7); e.fill(); trait(e, 5); e.stroke();
+});
+PLANS.appGains = (c, X) => telephone(c, X, 'chambre', e => {
+  e.fillStyle = '#120a24'; e.fillRect(194, 226, 692, 1388);
+  e.fillStyle = '#ffd25a'; e.textAlign = 'center'; e.font = '800 40px "Inter"'; e.fillText('◎ CERCLE INVEST', 540, 350);
+  const k = seg(X.k, .3, X.d - .6), gain = k < .45 ? lerp(0, 12, k / .45) : lerp(12, 20, (k - .45) / .55);
+  e.fillStyle = '#fff'; e.font = '900 92px "Inter"'; e.fillText(montantAnime(18000 * (1 + gain / 100)), 540, 520);
+  e.fillStyle = '#3dff9a'; e.font = '800 56px "Inter"'; e.fillText(`▲ +${gain.toFixed(1).replace('.', ',')} %`, 540, 610);
+  trait(e, 10, '#3dff9a'); e.beginPath(); const n = Math.floor(2 + k * 28);
+  for (let i = 0; i < n; i++) { const x = 230 + i * 21, y = 1150 - Math.pow(i / 30, 1.6) * 380 - Math.sin(i * 1.7) * 20; i ? e.lineTo(x, y) : e.moveTo(x, y); } e.stroke();
+  e.fillStyle = 'rgba(61,255,154,.12)'; e.lineTo(230 + (n - 1) * 21, 1250); e.lineTo(230, 1250); e.fill();
+  for (const [t0, txt] of [[1.2, '🎉 +12 % cette semaine !'], [3.0, '🚀 +20 % ! Invitez un ami']]) {
+    const a = easeOut(seg(X.k, t0, t0 + .3)); if (a <= 0) continue;
+    e.save(); e.translate(0, (1 - a) * -200); e.globalAlpha = a; e.fillStyle = 'rgba(255,255,255,.95)'; e.beginPath(); e.roundRect(220, 260 + (t0 > 2 ? 140 : 0), 640, 110, 24); e.fill();
+    e.fillStyle = '#111'; e.font = '700 36px "Inter"'; e.fillText(txt, 540, 330 + (t0 > 2 ? 140 : 0)); e.restore();
+  }
+  e.fillStyle = '#ffd25a'; e.beginPath(); e.roundRect(240, 1400, 600, 110, 55); e.fill(); e.fillStyle = '#120a24'; e.font = '800 40px "Inter"'; e.fillText('Réinvestir mes gains', 540, 1470);
+});
