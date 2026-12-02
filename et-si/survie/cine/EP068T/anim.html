@@ -19,12 +19,12 @@ function tableAvant(b){b.fillStyle=lg(b,0,TY,0,TY+50,[[0,'#9a6a3e'],[1,'#6e4626'
 const back=(x,c1=0.9)=>{x=clamp(x);const c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
 function pas(x,x0){return (x-x0)/(2.2*U);}
 function mix(a,b,k){k=clamp(k);if(k<=0)return a;if(k>=1)return b;return {to:[lerp(a.to[0],b.to[0],k),lerp(a.to[1],b.to[1],k)],hand:k<0.5?a.hand:b.hand,ang:lerp(a.ang??1.57,b.ang??1.57,k),bend:(k<0.5?a.bend:b.bend)};}
-const reposN=(x,y)=>({to:[x+0.5*U,y+2.4*U],hand:'rest',ang:1.45}),reposF=(x,y)=>({to:[x-0.22*U,y+2.38*U],hand:'rest',ang:1.6,bend:-1});
+const reposN=(x,y)=>({to:[x+0.78*U,y+2.4*U],hand:'rest',ang:1.5}),reposF=(x,y)=>({to:[x-0.78*U,y+2.4*U],hand:'rest',ang:1.64,bend:-1});
 // k : 0 debout -> 1 accroupi ; o.tr : tremblement (genoux fléchis, équilibre) ; o.near/o.far : fonctions (x,yNeck) -> bras
 function perso(b,T,x,k,o={}){const tr=o.tr||0;const yNeck=lerp(SOL-6.35*U,SOL-3.4*U,k)+0.28*U*tr+(o.dip||0)*U;const ex=o.ex||{eye:1,brow:0.9,mouth:0.6};
-  const lean=lerp(0,0.5,k)+(o.lean||0)+Math.sin(T*15)*0.035*tr+Math.sin(T*6.3)*0.02*tr;
+  const TT=o.turn??(o.walk!=null?0.3:1);const lean=lerp(0,0.5,k)*(1-TT)+(o.lean||0)*(1-TT)+Math.sin(T*15)*0.035*tr+Math.sin(T*6.3)*0.02*tr;
   const nr=o.near?o.near(x,yNeck):reposN(x,yNeck),fr=o.far?o.far(x,yNeck):reposF(x,yNeck);
-  const R=acteur(b,HEROS2,x,yNeck,U,{lean,look:o.look??0.9,tilt:(o.tilt||0)+Math.sin(T*11)*0.04*tr,turn:o.turn,ex:{eye:ex.eye,brow:ex.brow,mouth:ex.mouth},near:nr,far:fr,walk:o.walk,walkAmp:o.walkAmp,legs:true,sol:SOL,legsFront:k>0.45},{mirror:o.mirror});
+  const R=acteur(b,HEROS2,x,yNeck,U,{lean,look:o.look??0.9,tilt:(o.tilt||0)+Math.sin(T*11)*0.04*tr,turn:TT,ex:{eye:ex.eye,brow:ex.brow,mouth:ex.mouth},near:nr,far:fr,walk:o.walk,walkAmp:o.walkAmp,legs:true,sol:SOL,legsFront:k>0.45,ecart:0.55*k*TT},{mirror:o.mirror});
   return {x,yNeck,R};}
 // repères visuels (dans le repère monde : à dessiner après camXf)
 function cible(c,x,y,r,a,T){if(a<=0)return;c.save();c.globalAlpha=a;c.strokeStyle='#ffd84a';c.lineWidth=10;c.setLineDash([22,14]);c.lineDashOffset=-T*60;c.beginPath();c.arc(x,y,r*(1+0.06*Math.sin(T*6)),0,TAU);c.stroke();c.restore();}
@@ -75,7 +75,7 @@ const SCENES=[
 // 6 dehors : il s'éloigne du bâtiment fissuré, se retourne, geste stop
 (c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'dehors',t);b.strokeStyle='#0a0806';b.lineWidth=12;b.beginPath();b.moveTo(600,380);b.lineTo(650,620);b.lineTo(580,820);b.lineTo(660,1050);b.lineTo(600,1330);b.stroke();
   const w=ease(seg(t,0.2,1.8));const x=lerp(700,1020,w);const marche=w>0&&w<1;const s=ease(seg(t,2.6,3.2));
-  const SOL0=SOL;perso(b,t,x,0,{walk:marche?pas(x,700):null,walkAmp:Math.sin(Math.PI*w),ex:{eye:1,brow:0.8,mouth:0.25},look:marche?1:lerp(1,-1,s),turn:0.35*s,
+  const SOL0=SOL;perso(b,t,x,0,{walk:marche?pas(x,700):null,walkAmp:Math.sin(Math.PI*w),ex:{eye:1,brow:0.8,mouth:0.25},look:marche?1:lerp(1,-0.6,s),turn:marche?0.3:lerp(0.3,1,s),
     far:(x,y)=>mix(reposF(x,y),{to:[x-1.75*U,y+0.7*U],hand:'open',ang:-1.57,bend:-1},s)});
   ambiance(b,[{x:1220,y:700,r:900,c:'rgba(255,226,168,0.6)'},{x:700,y:900,r:900,c:'rgba(200,210,230,0.45)'}],'#5a6070');
   const cam={x:820,y:1050,z:1.0};vue(c,B,cam,()=>{cible(c,630,850,240,clamp((t-C('endommage',1.3)+0.2)/0.3),t);croix(c,580,1460,90,clamp((t-3.2)/0.3));});

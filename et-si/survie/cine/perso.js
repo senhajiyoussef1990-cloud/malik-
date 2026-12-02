@@ -76,11 +76,13 @@ function figure(c, x, y, u, p = {}, col = MAN){const V = p.calme === false ? {br
   if(far && !p.defer && !farFront)limbDraw(c, far.S, far.E, far.W, u, col, false, far.hand, far.hang);
   const jambes = () => {if(p.legs){const ly = y+3.25*u, L = p.legLen ?? 3.1*u, A = L*0.52, B = L*0.5, pc = col.pants || [44, 50, 62];
     const w = p.walk;const leg = (hx, ph, dark) => {
-      const amp = p.walkAmp ?? 1;let fx = hx, fy = p.sol != null ? p.sol-0.13*u : ly+L-0.05*u;if(w != null){fx += Math.sin(ph)*0.55*u*amp;fy -= Math.max(0, -Math.cos(ph))*0.28*u*amp;}
-      const k1 = ik([hx, ly], [fx, fy], A, B, 1), k2 = ik([hx, ly], [fx, fy], A, B, -1);const K = (k1.E[0] >= k2.E[0] ? k1 : k2);
+      const amp = p.walkAmp ?? 1;let fx = hx + (T0 > 0.5 ? (hx < x ? -1 : 1)*(p.ecart || 0)*u : 0), fy = p.sol != null ? p.sol-0.13*u : ly+L-0.05*u;if(w != null){fx += Math.sin(ph)*0.55*u*amp;fy -= Math.max(0, -Math.cos(ph))*0.28*u*amp;}
+      const k1 = ik([hx, ly], [fx, fy], A, B, 1), k2 = ik([hx, ly], [fx, fy], A, B, -1);const out = T0 > 0.5 ? (hx < x ? -1 : 1) : 1;let K = ((k1.E[0]-k2.E[0])*out >= 0 ? k1 : k2);
+      // de face : le genou avance vers nous (raccourci), il s'écarte juste un peu vers l'extérieur
+      if(T0 > 0.5){const d = Math.hypot(fx-hx, fy-ly);const ex = Math.max(0, A+B-d);K = {E:[(hx+fx)/2+out*Math.min(0.32*u, ex*0.28), (ly+fy)/2-ex*0.05], W:[fx, fy]};}
       c.fillStyle = rgb(pc, dark ? 0.78 : 1);taper(c, [hx, ly], K.E, 0.5*u, 0.42*u);taper(c, K.E, K.W, 0.42*u, 0.34*u);
       c.fillStyle = dark ? '#101215' : '#16181c';c.save();c.translate(K.W[0], K.W[1]);c.rotate(w != null ? Math.max(0, -Math.cos(ph))*-0.25 : 0);c.beginPath();c.roundRect(-0.22*u, -0.08*u, 0.62*u, 0.26*u, 0.12*u);c.fill();c.restore();};
-    const ph = (w || 0)*Math.PI*2;leg(x-0.2*u, ph+Math.PI, true);leg(x+0.22*u, ph, false);}};
+    const ph = (w || 0)*Math.PI*2;const hs = lerp(0, 0.1, T0)*u;leg(x-0.2*u-hs, ph+Math.PI, true);leg(x+0.22*u+hs, ph, false);}};
   if(!p.legsFront)jambes();
   // torse
   c.save();c.translate(piv[0], piv[1]);c.rotate(lean);c.translate(-piv[0], -piv[1]);
