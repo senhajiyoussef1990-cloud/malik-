@@ -165,7 +165,9 @@ function painted(c,fn,light){const cw=c.canvas.width,ch=c.canvas.height;const F=
   // lumière de contour
   const R=buf('pr'+cw,cw,ch),r=R.getContext('2d');r.drawImage(M,0,0);r.globalCompositeOperation='destination-out';r.drawImage(M,-light.dx*sc*0.06,-light.dy*sc*0.06);r.globalCompositeOperation='source-in';r.fillStyle=light.col||'rgba(255,160,80,1)';r.fillRect(0,0,cw,ch);
   f.save();f.globalCompositeOperation='source-atop';f.globalAlpha=light.k??0.8;f.filter=`blur(${sc*0.025}px)`;f.drawImage(R,0,0);f.filter='none';f.globalAlpha=(light.k??0.8)*0.6;f.drawImage(R,0,0);f.restore();
-  c.save();c.filter=`blur(${light.soft??0.8}px)`;c.drawImage(F,0,0);c.restore();}
+  c.save();c.filter=`blur(${light.soft??0.8}px)`+(CONTOUR>0?` drop-shadow(0 0 ${CONTOUR}px ${CONTOUR_COL}) drop-shadow(0 0 ${CONTOUR*0.5}px ${CONTOUR_COL})`:'');c.drawImage(F,0,0);c.restore();}
+// contour lumineux autour des personnages (0 = aucun)
+let CONTOUR=0,CONTOUR_COL='rgba(255,255,255,0.85)';
 
 /* ================= CUISINE DÉTAILLÉE (vue de face, couches) ================= */
 function tiles(c,x0,y0,x1,y1,tw,th,seed,base=[226,222,214]){c.fillStyle='#9c978f';c.fillRect(x0,y0,x1-x0,y1-y0);const r=mulberry(seed);

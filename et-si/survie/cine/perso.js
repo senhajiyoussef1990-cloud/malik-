@@ -6,6 +6,8 @@
 let STYLE_TETE = 'B';
 // angle par défaut du personnage : 0 = trois-quarts, 1 = de face (pose.turn le remplace)
 let TOURNE = 0;
+// échelle des mains (1 = normal ; >1 pour des gestes plus lisibles)
+let MAIN = 1;
 function setStyleTete(s){STYLE_TETE = s;}
 const ARM_A = 1.12, ARM_B = 1.02; // longueurs bras / avant-bras (en u)
 function ik(S, T, a, b, bend = 1){const dx = T[0]-S[0], dy = T[1]-S[1];let d = Math.hypot(dx, dy);const dd = clamp(d, Math.abs(a-b)+1e-3, a+b-1e-3);
@@ -14,7 +16,7 @@ function ik(S, T, a, b, bend = 1){const dx = T[0]-S[0], dy = T[1]-S[1];let d = M
   // si la cible est hors de portée, le poignet s'arrête au bout du bras (pas d'étirement)
   const fa = Math.atan2(W[1]-E[1], W[0]-E[0]);return {E, W:[E[0]+Math.cos(fa)*b, E[1]+Math.sin(fa)*b], fa};}
 // main : paume, quatre doigts et pouce. Repère local : +x = prolongement de l'avant-bras, -y = côté du pouce.
-function mitt(c, x, y, ang, u, type, col){const s = u;c.save();c.translate(x, y);c.rotate(ang);
+function mitt(c, x, y, ang, u, type, col){const s = u*MAIN;c.save();c.translate(x, y);c.rotate(ang);
   const sk = rgb(col.skin, 1.02), skD = rgb(col.skinD, 0.9);c.lineCap = 'round';c.lineJoin = 'round';
   const seg2 = (pts, w) => {c.strokeStyle = sk;c.lineWidth = w*s;c.beginPath();c.moveTo(pts[0][0]*s, pts[0][1]*s);for(const q of pts.slice(1))c.lineTo(q[0]*s, q[1]*s);c.stroke();};
   const outline = (pts, w) => {c.strokeStyle = skD;c.lineWidth = (w+0.016)*s;c.beginPath();c.moveTo(pts[0][0]*s, pts[0][1]*s);for(const q of pts.slice(1))c.lineTo(q[0]*s, q[1]*s);c.stroke();};
