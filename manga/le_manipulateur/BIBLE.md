@@ -12,7 +12,7 @@
 
 | | Personnage | Look (repères visuels) | Rôle |
 |---|---|---|---|
-| 🔵 | **Rayan Benali**, 19 ans | Cheveux bleu nuit en pointes, yeux bleus, manteau bordeaux, **écharpe rouge** (celle de son père) | Le héros. Intelligent mais impulsif, veut sortir sa famille de la galère trop vite. |
+| 🔵 | **Rayan Benali**, 19 ans | Cheveux noirs en mèches avec frange balayée, **yeux ambrés**, sourcil fendu (cicatrice), peau mate, manteau bordeaux, **écharpe rouge** (celle de son père) | Le héros. Intelligent mais impulsif, veut sortir sa famille de la galère trop vite. |
 | 🟣 | **Nadia Benali**, 44 ans | Chignon brun, yeux noisette, blouse d'infirmière bleue | La mère. Infirmière de nuit, digne, épuisée. Elle économise pour une maison. |
 | 🟡 | **Inès Benali**, 12 ans | Couettes brunes, sweat jaune | La petite sœur. Drôle, lucide, rêve d'une chambre « avec une porte qui ferme ». |
 | 🟠 | **Yanis Diallo**, 19 ans | Cheveux orange en bataille, casquette à l'envers, sweat vert | Le meilleur ami. C'est lui qui amène Rayan au séminaire… sans savoir qu'il est lui-même une victime. |
@@ -56,3 +56,9 @@
 - Les moments de bascule passent en **noir et blanc tramé** (cases manga), les chocs en **image négative**.
 - Onomatopées japonaises : ゴゴゴ (menace), ドン (choc), キッ (regard), ザワ (foule qui murmure).
 - Sous-titres incrustés en bas (beaucoup regardent sans le son).
+
+## Voix (ElevenLabs, modèle v3)
+
+Voix enregistrées dans le compte sous « Le Manipulateur - … » (identifiants dans `voix_design/voix_choisies.json`).
+Rayan : proposition 1 · Victor : 3 · Nadia : 2 · Inès : Maevys (bibliothèque) · Yanis : 1 · Léa : 2 · Mme Durand : 1.
+Génération : `python3 outils/voix_eleven.py le_manipulateur/epXX` (le champ `jeu` de chaque réplique donne l'intention : `[crying]`, `[whispers]`…).

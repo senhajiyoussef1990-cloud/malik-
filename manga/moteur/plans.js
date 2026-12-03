@@ -191,13 +191,13 @@ const PLANS = {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {
-      const x = 130 + i * 137, malik = i === 3;
-      const leve = malik ? easeOut(seg(X.k, 2.6, 3.0)) : easeOut(seg(X.k, .6 + i * .12, .9 + i * .12));
+      const x = 130 + i * 137, rayan = i === 3;
+      const leve = rayan ? easeOut(seg(X.k, 2.6, 3.0)) : easeOut(seg(X.k, .6 + i * .12, .9 + i * .12));
       c.save(); c.translate(x, yb);
-      c.fillStyle = malik ? '#262d55' : '#3a3346';
+      c.fillStyle = rayan ? '#262d55' : '#3a3346';
       trait(c, 14, c.fillStyle); c.beginPath(); c.moveTo(30, -60); c.lineTo(50 + 10 * leve, -60 - 130 * leve); c.stroke();
       c.beginPath(); c.arc(0, -110, 40, 0, 7); c.fill(); c.beginPath(); c.moveTo(-60, 60); c.quadraticCurveTo(-55, -50, 0, -55); c.quadraticCurveTo(55, -50, 60, 60); c.fill();
-      if (malik) { c.fillStyle = '#d02a40'; c.fillRect(-36, -70, 72, 18); if (X.k < 2.6) onomato(c, '?', 0, -200, 70, 0, '#d02a40', '#fff'); }
+      if (rayan) { c.fillStyle = '#d02a40'; c.fillRect(-36, -70, 72, 18); if (X.k < 2.6) onomato(c, '?', 0, -200, 70, 0, '#d02a40', '#fff'); }
       c.restore();
     }
     trait(c, 6, '#d02a40'); c.setLineDash([16, 12]); c.beginPath(); c.moveTo(80, 960); c.lineTo(1000, 960); c.stroke(); c.setLineDash([]);
@@ -338,9 +338,9 @@ PLANS.appGains = (c, X) => telephone(c, X, 'chambre', e => {
   for (let i = 0; i < n; i++) { const x = 230 + i * 21, y = 1150 - Math.pow(i / 30, 1.6) * 380 - Math.sin(i * 1.7) * 20; i ? e.lineTo(x, y) : e.moveTo(x, y); } e.stroke();
   e.fillStyle = 'rgba(61,255,154,.12)'; e.lineTo(230 + (n - 1) * 21, 1250); e.lineTo(230, 1250); e.fill();
   for (const [t0, txt] of [[1.2, '🎉 +12 % cette semaine !'], [3.0, '🚀 +20 % ! Invitez un ami']]) {
-    const a = easeOut(seg(X.k, t0, t0 + .3)); if (a <= 0) continue;
-    e.save(); e.translate(0, (1 - a) * -200); e.globalAlpha = a; e.fillStyle = 'rgba(255,255,255,.95)'; e.beginPath(); e.roundRect(220, 260 + (t0 > 2 ? 140 : 0), 640, 110, 24); e.fill();
-    e.fillStyle = '#111'; e.font = '700 36px "Inter"'; e.fillText(txt, 540, 330 + (t0 > 2 ? 140 : 0)); e.restore();
+    const a = easeOut(seg(X.k, t0, t0 + .3)) * (t0 < 2 ? 1 - seg(X.k, 2.7, 3.0) : 1); if (a <= 0) continue;
+    e.save(); e.translate(0, (1 - a) * -200); e.globalAlpha = a; e.fillStyle = 'rgba(255,255,255,.95)'; e.beginPath(); e.roundRect(220, 250, 640, 110, 24); e.fill();
+    e.fillStyle = '#111'; e.font = '700 36px "Inter"'; e.fillText(txt, 540, 320); e.restore();
   }
   e.fillStyle = '#ffd25a'; e.beginPath(); e.roundRect(240, 1400, 600, 110, 55); e.fill(); e.fillStyle = '#120a24'; e.font = '800 40px "Inter"'; e.fillText('Réinvestir mes gains', 540, 1470);
 });

@@ -11,7 +11,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Il y a trois semaines, j'ai donné à un inconnu tout ce que ma mère avait mis de côté en quinze ans."
+    "texte": "Il y a trois semaines, j'ai donné à un inconnu tout ce que ma mère avait mis de côté en quinze ans.",
+    "jeu": "[quietly, full of regret]"
    }
   },
   {
@@ -24,7 +25,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Dix-huit mille euros. En une seule soirée."
+    "texte": "Dix-huit mille euros. En une seule soirée.",
+    "jeu": "[bitter, quiet]"
    },
    "pad": 0.9
   },
@@ -55,7 +57,8 @@
    "ambiance": "famille",
    "voix": {
     "perso": "NADIA",
-    "texte": "Je reprends de nuit cette semaine. Tu surveilles ta sœur, d'accord ?"
+    "texte": "Je reprends de nuit cette semaine. Tu surveilles ta sœur, d'accord ?",
+    "jeu": "[tired, gentle]"
    }
   },
   {
@@ -73,7 +76,8 @@
    "ambiance": "famille",
    "voix": {
     "perso": "RAYAN",
-    "texte": "Maman, t'as déjà fait trois nuits. Tu dors quand ?"
+    "texte": "Maman, t'as déjà fait trois nuits. Tu dors quand ?",
+    "jeu": "[worried]"
    }
   },
   {
@@ -85,7 +89,8 @@
    "ambiance": "famille",
    "voix": {
     "perso": "NADIA",
-    "texte": "Quand on aura la maison. Encore un an… peut-être deux."
+    "texte": "Quand on aura la maison. Encore un an… peut-être deux.",
+    "jeu": "[tired smile]"
    }
   },
   {
@@ -98,7 +103,8 @@
    "effet": "etoiles",
    "voix": {
     "perso": "INES",
-    "texte": "Et moi j'aurai ma chambre ! Avec une porte qui ferme !"
+    "texte": "Et moi j'aurai ma chambre ! Avec une porte qui ferme !",
+    "jeu": "[excited, giggling]"
    }
   },
   {
@@ -111,7 +117,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Deux ans. Moi, je voulais lui offrir ça tout de suite."
+    "texte": "Deux ans. Moi, je voulais lui offrir ça tout de suite.",
+    "jeu": "[sad, quiet]"
    }
   },
   {
@@ -123,7 +130,7 @@
     "perso": "RAYAN",
     "off": true,
     "texte": "Sur le compte de ma mère, il y avait dix-huit mille euros. Quinze ans de nuits de garde.",
-    "dit": "Sur le compte de ma mère, il y avait dix-huit mille euros. Quinze ans de nuits de garde."
+    "jeu": "[quietly]"
    }
   },
   {
@@ -142,7 +149,8 @@
    ],
    "voix": {
     "perso": "YANIS",
-    "texte": "Rayan ! Frère, j'ai trouvé un truc de fou. Mon cousin a doublé son argent en un mois !"
+    "texte": "Rayan ! Frère, j'ai trouvé un truc de fou. Mon cousin a doublé son argent en un mois !",
+    "jeu": "[excited, out of breath]"
    }
   },
   {
@@ -160,7 +168,8 @@
    "ambiance": "tension",
    "voix": {
     "perso": "RAYAN",
-    "texte": "Doublé ? Ça existe pas, ça."
+    "texte": "Doublé ? Ça existe pas, ça.",
+    "jeu": "[skeptical]"
    }
   },
   {
@@ -178,7 +187,8 @@
    "ambiance": "tension",
    "voix": {
     "perso": "YANIS",
-    "texte": "Viens juste écouter. Une seule soirée. Après, tu décides."
+    "texte": "Viens juste écouter. Une seule soirée. Après, tu décides.",
+    "jeu": "[insistent]"
    }
   },
   {
@@ -194,7 +204,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Une seule soirée. C'est toujours comme ça que ça commence."
+    "texte": "Une seule soirée. C'est toujours comme ça que ça commence.",
+    "jeu": "[bitter, quiet]"
    }
   },
   {
@@ -206,7 +217,8 @@
    "ambiance": "seminaire",
    "voix": {
     "perso": "VICTOR",
-    "texte": "Bonsoir à tous. Regardez autour de vous. Chaque personne ici a dit oui au changement."
+    "texte": "Bonsoir à tous. Regardez autour de vous. Chaque personne ici a dit oui au changement.",
+    "jeu": "[warm, charismatic]"
    }
   },
   {
@@ -219,7 +231,8 @@
    "camera": "lent",
    "voix": {
     "perso": "VICTOR",
-    "texte": "Il y a dix ans, je dormais dans ma voiture. Aujourd'hui, je suis libre. Et vous pouvez l'être aussi."
+    "texte": "Il y a dix ans, je dormais dans ma voiture. Aujourd'hui, je suis libre. Et vous pouvez l'être aussi.",
+    "jeu": "[slowly, charming]"
    }
   },
   {
@@ -232,7 +245,8 @@
    "camera": "lent",
    "voix": {
     "perso": "VICTOR",
-    "texte": "Madame Durand, levez-vous. Combien avez-vous gagné ce trimestre ?"
+    "texte": "Madame Durand, levez-vous. Combien avez-vous gagné ce trimestre ?",
+    "jeu": "[smooth, smiling]"
    }
   },
   {
@@ -248,7 +262,8 @@
    "pad": 1.4,
    "voix": {
     "perso": "DURAND",
-    "texte": "Quarante-deux mille euros !"
+    "texte": "Quarante-deux mille euros !",
+    "jeu": "[excited]"
    }
   },
   {
@@ -269,7 +284,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Tout le monde applaudissait. Tout le monde avait l'air tellement sûr."
+    "texte": "Tout le monde applaudissait. Tout le monde avait l'air tellement sûr.",
+    "jeu": "[quietly, troubled]"
    }
   },
   {
@@ -283,7 +299,8 @@
    "onomato": "ゴゴゴ",
    "voix": {
     "perso": "VICTOR",
-    "texte": "Ce soir seulement, il reste trois places dans le programme. Trois. Après, c'est fini."
+    "texte": "Ce soir seulement, il reste trois places dans le programme. Trois. Après, c'est fini.",
+    "jeu": "[slowly, with a dangerous calm]"
    }
   },
   {
@@ -296,7 +313,8 @@
    "effet": "vitesse",
    "voix": {
     "perso": "YANIS",
-    "texte": "Frère, c'est maintenant ou jamais !"
+    "texte": "Frère, c'est maintenant ou jamais !",
+    "jeu": "[urgent]"
    }
   },
   {
@@ -312,7 +330,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Ma tête me disait d'arrêter. Mais personne autour de moi ne doutait. Alors j'ai signé."
+    "texte": "Ma tête me disait d'arrêter. Mais personne autour de moi ne doutait. Alors j'ai signé.",
+    "jeu": "[tense, quiet]"
    }
   },
   {
@@ -331,7 +350,8 @@
    ],
    "voix": {
     "perso": "YANIS",
-    "texte": "Bienvenue dans le Cercle, frère !"
+    "texte": "Bienvenue dans le Cercle, frère !",
+    "jeu": "[cheerful, shouting]"
    }
   },
   {
@@ -349,7 +369,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Ça s'appelle la preuve sociale. Quand on hésite, on copie les autres. Et cette salle était remplie de complices."
+    "texte": "Ça s'appelle la preuve sociale. Quand on hésite, on copie les autres. Et cette salle était remplie de complices.",
+    "jeu": "[calm, explanatory]"
    }
   },
   {
@@ -361,7 +382,7 @@
     "perso": "RAYAN",
     "off": true,
     "texte": "Les premiers jours, l'appli affichait des gains. Plus douze pour cent. Plus vingt. J'y croyais.",
-    "dit": "Les premiers jours, l'appli affichait des gains. Plus douze pour cent. Plus vingt pour cent. J'y croyais."
+    "jeu": "[bitter]"
    }
   },
   {
@@ -377,7 +398,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Trois semaines plus tard, le site avait disparu. Les numéros ne répondaient plus."
+    "texte": "Trois semaines plus tard, le site avait disparu. Les numéros ne répondaient plus.",
+    "jeu": "[cold, quiet]"
    }
   },
   {
@@ -396,7 +418,8 @@
    ],
    "voix": {
     "perso": "NADIA",
-    "texte": "Rayan… Où est l'argent ?"
+    "texte": "Rayan… Où est l'argent ?",
+    "jeu": "[shocked, trembling voice]"
    },
    "pad": 1.3
   },
@@ -411,7 +434,7 @@
    "voix": {
     "perso": "RAYAN",
     "texte": "Maman, je… je vais le récupérer. Je te le jure.",
-    "dit": "Maman. Je... je vais le récupérer. Je te le jure."
+    "jeu": "[crying, ashamed]"
    },
    "pad": 1.0
   },
@@ -426,7 +449,8 @@
    "pad": 1.5,
    "voix": {
     "perso": "INES",
-    "texte": "Maman… pourquoi tu pleures ?"
+    "texte": "Maman… pourquoi tu pleures ?",
+    "jeu": "[small voice, scared]"
    }
   },
   {
@@ -454,7 +478,8 @@
    "voix": {
     "perso": "RAYAN",
     "off": true,
-    "texte": "Ce soir-là, j'ai compris une chose. Pour battre un manipulateur…"
+    "texte": "Ce soir-là, j'ai compris une chose. Pour battre un manipulateur…",
+    "jeu": "[quietly, determined]"
    }
   },
   {
@@ -470,7 +495,8 @@
    "pad": 1.6,
    "voix": {
     "perso": "RAYAN",
-    "texte": "…il faut devenir meilleur que lui."
+    "texte": "…il faut devenir meilleur que lui.",
+    "jeu": "[cold, determined whisper]"
    }
   },
   {

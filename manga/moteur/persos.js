@@ -515,7 +515,8 @@ function silhouetteDos(c, t, x, y, s, o = {}) {
   p.moveTo(-70, -430); p.quadraticCurveTo(-95, -300, -85, -170); p.lineTo(-40, -150);
   p.quadraticCurveTo(40, -140 + v * 10, 90 + v * 30, -125 + v2 * 25); p.quadraticCurveTo(100, -260, 72, -430); p.closePath();
   p.moveTo(-36, -470); p.ellipse(0, -505, 44, 55, 0, 0, 7);
-  for (let i = 0; i < 7; i++) { const a = -2.6 + i * .42, w = Math.sin(t * 7 + i) * 6; p.moveTo(Math.cos(a) * 38, -515 + Math.sin(a) * 45); p.lineTo(Math.cos(a + .2) * 80 + 25 * (o.vent ?? 1) + w, -515 + Math.sin(a + .2) * 80 + w); p.lineTo(Math.cos(a + .4) * 38, -515 + Math.sin(a + .4) * 45); }
+  p.moveTo(-50, -500); p.bezierCurveTo(-62, -560, -30, -585, 0, -583); p.bezierCurveTo(40, -585, 64, -560, 52, -500); p.closePath();
+  for (let i = 0; i < 6; i++) { const a = -2.7 + i * .5, w = Math.sin(t * 6 + i) * 4 * (o.vent ?? 1); p.moveTo(Math.cos(a) * 44, -520 + Math.sin(a) * 58); p.quadraticCurveTo(Math.cos(a + .2) * 60 + 6 * (o.vent ?? 1), -520 + Math.sin(a + .2) * 72, Math.cos(a + .25) * 66 + 12 * (o.vent ?? 1) + w, -520 + Math.sin(a + .25) * 76 + w); p.lineTo(Math.cos(a + .45) * 44, -520 + Math.sin(a + .45) * 58); }
   p.moveTo(-80, -420); p.quadraticCurveTo(0, -470, 80, -420); p.lineTo(70, -380); p.lineTo(-70, -380); p.closePath();
   const ech = new Path2D(); ech.moveTo(20, -445);
   const vv = o.vent ?? 1;
@@ -536,7 +537,7 @@ function silhouettePublic(c, x, y, s, seed, col, o = {}) {
   if (o.casquette) { c.ellipse(0, -190, 60, 30, 0, Math.PI, 0); }
   c.moveTo(-150, 40); c.quadraticCurveTo(-140, -80, -40, -90); c.lineTo(40, -90); c.quadraticCurveTo(140, -80, 150, 40); c.closePath();
   c.fill();
-  if (o.pointes) { c.beginPath(); for (let i = 0; i < 7; i++) { const a = -2.8 + i * .45; c.moveTo(Math.cos(a) * 50, -160 + Math.sin(a) * 55); c.lineTo(Math.cos(a + .22) * 100, -160 + Math.sin(a + .22) * 100); c.lineTo(Math.cos(a + .44) * 50, -160 + Math.sin(a + .44) * 55); } c.fill(); }
+  if (o.pointes) { c.beginPath(); c.ellipse(0, -175, 62, 52, 0, Math.PI, 0); for (let i = 0; i < 6; i++) { const a = -2.8 + i * .5; c.moveTo(Math.cos(a) * 55, -165 + Math.sin(a) * 60); c.quadraticCurveTo(Math.cos(a + .2) * 72, -165 + Math.sin(a + .2) * 76, Math.cos(a + .25) * 80, -165 + Math.sin(a + .25) * 84); c.lineTo(Math.cos(a + .45) * 55, -165 + Math.sin(a + .45) * 60); } c.fill(); }
   if (o.echarpe) { c.fillStyle = o.echarpe; c.beginPath(); c.ellipse(0, -88, 70, 22, 0, 0, 7); c.fill(); }
   c.restore();
 }
