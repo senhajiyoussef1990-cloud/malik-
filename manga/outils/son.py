@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from scipy.signal import butter, sosfilt
 SR = 48000
-ep = Path(sys.argv[1]); E = json.loads((ep / 'travail' / 'episode.json').read_text())
+ep = Path(sys.argv[1]); E = json.loads((ep / 'travail' / 'episode.json').read_text()); RYTHME = E.get('rythme', 1)
 N = int(E['duree'] * SR) + SR; rng = np.random.default_rng(7)
 voix = np.zeros(N); musique = np.zeros(N); sfx = np.zeros(N)
 
@@ -20,7 +20,7 @@ def place(buf, sig, t0, g=1.0):
     if j > i: buf[i:j] += sig[:j - i] * g
 def env(n, a, r): x = np.linspace(0, 1, n); return np.minimum(1, x / max(a, 1e-4)) * np.clip((1 - x) / max(r, 1e-4), 0, 1)
 def lire(f):
-    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(f), '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'])
+    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(f), '-af', f'atempo={RYTHME}', '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'])
     return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
 hz = lambda n: 440 * 2 ** ((n - 69) / 12)
 

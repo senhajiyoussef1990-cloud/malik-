@@ -5,9 +5,10 @@ from pathlib import Path
 import numpy as np
 FPS, AVANT, APRES = 30, .3, .5
 ep = Path(sys.argv[1]); (ep / 'travail').mkdir(exist_ok=True)
-S = json.loads((ep / 'script.json').read_text())
+S = json.loads((ep / 'script.json').read_text()); RYTHME = S.get('rythme', 1)
+AVANT, APRES = (AVANT, APRES) if RYTHME == 1 else (.15, .25)
 def lire(f, sr=16000):
-    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(f), '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'])
+    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(f), '-af', f'atempo={RYTHME}', '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'])
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 def rogner(x, sr=16000, seuil=.012):  # silences en début/fin
     a = np.where(np.abs(x) > seuil)[0]
@@ -15,6 +16,7 @@ def rogner(x, sr=16000, seuil=.012):  # silences en début/fin
 t = 0.0; plans = []
 for p in S['plans']:
     q = dict(p)
+    if 'voix' not in p and RYTHME != 1 and p['plan'] not in ('fin', 'titre'): q['duree'] = round(p['duree'] * .8, 3)
     if 'voix' in p:
         f = ep / 'voix' / f"{p['id']}.wav"
         x = lire(f); d0, d1 = rogner(x)
@@ -23,9 +25,9 @@ for p in S['plans']:
         env = np.array([np.sqrt(np.mean(x[int(i * 16000 / FPS):int((i + 1) * 16000 / FPS)] ** 2) + 1e-9) for i in range(n)])
         env = np.clip(env / (np.percentile(env, 95) + 1e-6), 0, 1)
         q.update(voixDebut=AVANT, voixDuree=round(d1 - d0, 3), voixCoupe=[round(d0, 3), round(d1, 3)], env=[round(float(v), 2) for v in env])
-        q['duree'] = round(AVANT + (d1 - d0) + p.get('pad', APRES), 3)
+        q['duree'] = round(AVANT + (d1 - d0) + (p.get('pad', APRES) * (.55 if RYTHME != 1 else 1)), 3)
     q['debut'] = round(t, 3); t += q['duree']; plans.append(q)
-E = {k: S[k] for k in ('serie', 'numero', 'titre', 'suivant')}
+E = {k: S[k] for k in ('serie', 'numero', 'titre', 'suivant')}; E['rythme'] = RYTHME
 E.update(fps=FPS, duree=round(t, 3), plans=plans)
 (ep / 'travail' / 'episode.json').write_text(json.dumps(E, ensure_ascii=False))
 print(f"durée totale : {int(t // 60)} min {t % 60:.1f} s ({len(plans)} plans)")
