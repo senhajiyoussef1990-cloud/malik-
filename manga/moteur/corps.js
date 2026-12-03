@@ -118,7 +118,7 @@ function formeMembre(c, K, r2, r0) {
   cheminLisse(c, [...d].reverse(), false);
   c.quadraticCurveTo(s0.P[0] - s0.T[0] * r0 * 1.1, s0.P[1] - s0.T[1] * r0 * 1.1, g[0][0], g[0][1]); c.closePath();
 }
-function hachures(c, K, cote, dens = 1, fin) { // traits d'ombre manga côté gauche
+function hachures(c, K, cote, dens = 1, fin) { return; // (style anime : pas de hachures)
   const pts = (cote > 0 ? K.g : K.d).slice(0, fin || 99);
   trait(c, 1.8, 'rgba(18,13,24,.5)'); c.beginPath();
   for (let i = 2; i < pts.length - 2; i += dens) { const { n, r } = K.ns[i], s = cote > 0 ? -1 : 1, p = pts[i];
@@ -128,7 +128,7 @@ function hachures(c, K, cote, dens = 1, fin) { // traits d'ombre manga côté ga
 function plis(c, K, o) { // plis du tissu au coude / genou, et le long du membre
   const { ns, L1, t1, t2 } = K, cr = t1[0] * t2[1] - t1[1] * t2[0], creux = cr > 0 ? 1 : -1;
   const iB = ns.findIndex(q => q.sv >= L1);
-  trait(c, 2.6, 'rgba(18,13,24,.65)'); c.beginPath();
+  trait(c, 2.2, 'rgba(60,30,40,.38)'); c.beginPath();
   if (Math.abs(cr) > .12 || o.toujours) for (let j = -1; j <= 1; j++) { const q = ns[clamp(iB + j * 2, 0, ns.length - 1)];
     const p = [q.P[0] + q.n[0] * q.r * .95 * creux, q.P[1] + q.n[1] * q.r * .95 * creux];
     c.moveTo(p[0], p[1]); c.quadraticCurveTo(q.P[0] + q.n[0] * q.r * .4 * creux + q.T[0] * 8, q.P[1] + q.n[1] * q.r * .4 * creux + q.T[1] * 8, q.P[0] + q.n[0] * q.r * .15 * creux - q.T[0] * 6, q.P[1] + q.n[1] * q.r * .15 * creux - q.T[1] * 6); }
@@ -159,7 +159,7 @@ function membre(c, A, B, C2, r0, r1, r2, col, colO, col2, o = {}) {
     if (!(cc && cc === PEAU_COURANTE)) hachures(c, K, K.g[8][0] < K.d[8][0] ? 1 : -1, 2, deux ? 8 : 99);
     if (o.tissu !== false) plis(c, K, { cheville: jambe });
     c.restore();
-    formeMembre(c, K, rc, ra); trait(c, 4.2); c.stroke();
+    formeMembre(c, K, rc, ra); trait(c, 3.2); c.stroke();
   }
 }
 function doigt(c, x0, y0, ang, L, w, courbe) {
@@ -365,13 +365,13 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
       if (T.vCol || T.revers) { c.fillStyle = T.interieur === T.col ? C.peau : T.interieur; c.beginPath(); c.moveTo(e * .4, -6); c.lineTo(e * 1.05, -4); c.lineTo(e * .85, 70); c.closePath(); c.fill(); }
     } else detailsTenueFace(c, C, T, e, h, L, pan);
     // plis et hachures du torse (aisselles, taille, ourlet)
-    trait(c, 2.6, 'rgba(18,13,24,.6)'); c.beginPath();
+    trait(c, 2.2, 'rgba(60,30,40,.35)'); c.beginPath();
     for (const k of [-1, 1]) { c.moveTo(k * e * .95, 60); c.quadraticCurveTo(k * e * .7, 95, k * e * .45, 110); c.moveTo(k * e * .9, 92); c.quadraticCurveTo(k * e * .7, 120, k * e * .5, 128);
       c.moveTo(k * (h + 6), L - 10); c.quadraticCurveTo(k * (h - 20), L + 6, k * (h - 46), L + 4); }
     c.stroke();
-    trait(c, 1.8, 'rgba(18,13,24,.45)'); c.beginPath(); for (let y = 50; y < L + pan - 20; y += 16) { c.moveTo(-e - 2 + (y / (L + pan)) * (e - h) * .8, y); c.lineTo(-e + 18 + (y / (L + pan)) * (e - h) * .8, y + 10); } c.stroke();
+    if (0) { c.beginPath(); for (let y = 50; y < L + pan - 20; y += 16) { c.moveTo(-e - 2 + (y / (L + pan)) * (e - h) * .8, y); c.lineTo(-e + 18 + (y / (L + pan)) * (e - h) * .8, y + 10); } c.stroke(); }
     c.restore();
-    torse(); trait(c, 4.5); c.stroke();
+    torse(); trait(c, 3.4); c.stroke();
     c.restore();
   };
   const dessineSac = () => {

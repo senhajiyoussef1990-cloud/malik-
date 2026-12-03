@@ -31,6 +31,7 @@ function dessiner(t) {
   const plans = EPISODE.plans;
   let i = plans.findIndex(p => t < p.debut + p.duree); if (i < 0) i = plans.length - 1;
   const p = plans[i], k = t - p.debut;
+  AMB = AMBIANCES[p.decor || (p.cases && p.cases[0].scene.decor) || ({ toitLarge: 'toit', toitNuitLarge: 'toitNuit', seminaireLarge: 'seminaire', foule: 'seminaire' })[p.plan]] || AMBIANCES.cuisine;
   const X = { t, k, d: p.duree, plan: p, parle: p.voix && p.voix.off ? 0 : ouvertureBouche(p, k) };
   c.save();
   // petit « punch » de caméra à chaque coupe
@@ -43,7 +44,8 @@ function dessiner(t) {
   // fondu au noir au début et à la fin de l'épisode
   if (t < .5) { c.fillStyle = `rgba(0,0,0,${1 - t / .5})`; c.fillRect(0, 0, W, H); }
   if (t > EPISODE.duree - .6) { c.fillStyle = `rgba(0,0,0,${seg(t, EPISODE.duree - .6, EPISODE.duree)})`; c.fillRect(0, 0, W, H); }
-  grainPapier(c, .13);
+  etalonnage(c, cv);
+  grainPapier(c, .08);
   sousTitre(c, p, k);
 }
 window.dessiner = dessiner; window.charger = charger;
