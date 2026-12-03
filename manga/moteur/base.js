@@ -13,7 +13,8 @@ function bruit(t, seed) { return (Math.sin(t * 1.0 + seed) * .5 + Math.sin(t * 2
 function saccade(t, seed, periode = 1.7) { const n = Math.floor(t / periode + seed), r = rng(n * 7919 + seed)(); const k = seg((t / periode + seed) % 1, 0, .08); return lerp(rng((n - 1) * 7919 + seed)(), r, easeOut(k)) * 2 - 1; }
 function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let x = Math.imul(seed ^ seed >>> 15, 1 | seed); x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x; return ((x ^ x >>> 14) >>> 0) / 4294967296; }; }
 const ENCRE = '#120d18';
-function trait(c, w, col = ENCRE) { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = 'round'; c.lineCap = 'round'; }
+let EPAIS = 1;
+function trait(c, w, col = ENCRE) { c.lineWidth = w * EPAIS; c.strokeStyle = col; c.lineJoin = 'round'; c.lineCap = 'round'; }
 function poly(c, pts) { c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); }
 function toile() { const e = document.createElement('canvas'); e.width = W; e.height = H; return e; }
 

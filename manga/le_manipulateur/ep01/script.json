@@ -17,10 +17,8 @@
   },
   {
    "id": "p02",
-   "plan": "gros",
+   "plan": "scene",
    "decor": "toit",
-   "perso": "RAYAN",
-   "expr": "sombre",
    "ambiance": "calme",
    "voix": {
     "perso": "RAYAN",
@@ -28,7 +26,44 @@
     "texte": "Dix-huit mille euros. En une seule soirée.",
     "jeu": "[bitter, quiet]"
    },
-   "pad": 0.9
+   "pad": 0.9,
+   "cam": [
+    [
+     0,
+     540,
+     1150,
+     1.2
+    ],
+    [
+     3.7,
+     560,
+     1030,
+     1.55
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": 380,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "pistes": [
+      [
+       0.1,
+       "marche",
+       [
+        560,
+        1800
+       ],
+       140,
+       "poingsSerres"
+      ]
+     ],
+     "regard": 1,
+     "tourne": -0.15
+    }
+   ]
   },
   {
    "id": "p03",
@@ -44,41 +79,110 @@
   },
   {
    "id": "p04",
-   "plan": "duo",
-   "decor": "cuisine",
-   "gauche": [
-    "NADIA",
-    "fatigue"
-   ],
-   "droite": [
-    "RAYAN",
-    "neutre"
-   ],
+   "plan": "scene",
+   "decor": "cuisineSol",
    "ambiance": "famille",
    "voix": {
     "perso": "NADIA",
     "texte": "Je reprends de nuit cette semaine. Tu surveilles ta sœur, d'accord ?",
     "jeu": "[tired, gentle]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1130,
+     1.0
+    ],
+    [
+     4.2,
+     640,
+     1000,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 300,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "fatigue",
+     "x": 1180,
+     "y": 1790,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        760,
+        1790
+       ],
+       260
+      ]
+     ],
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p05",
-   "plan": "duo",
-   "decor": "cuisine",
-   "gauche": [
-    "NADIA",
-    "fatigue"
-   ],
-   "droite": [
-    "RAYAN",
-    "inquiet"
-   ],
+   "plan": "scene",
+   "decor": "cuisineSol",
    "ambiance": "famille",
    "voix": {
     "perso": "RAYAN",
     "texte": "Maman, t'as déjà fait trois nuits. Tu dors quand ?",
     "jeu": "[worried]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     420,
+     1000,
+     1.45
+    ],
+    [
+     3.5,
+     450,
+     980,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 300,
+     "y": 1800,
+     "pistes": [
+      [
+       0.2,
+       "marche",
+       [
+        400,
+        1800
+       ],
+       200,
+       "presente"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "fatigue",
+     "x": 760,
+     "y": 1790,
+     "pose": "teteBasse",
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p06",
@@ -95,17 +199,81 @@
   },
   {
    "id": "p07",
-   "plan": "gros",
-   "decor": "cuisine",
-   "perso": "INES",
-   "expr": "joie",
+   "plan": "scene",
+   "decor": "cuisineSol",
    "ambiance": "famille",
-   "effet": "etoiles",
    "voix": {
     "perso": "INES",
     "texte": "Et moi j'aurai ma chambre ! Avec une porte qui ferme !",
     "jeu": "[excited, giggling]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.05
+    ],
+    [
+     4.3,
+     560,
+     1150,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 330,
+     "y": 1760,
+     "pose": "mainsPoches",
+     "regards": [
+      [
+       0,
+       1
+      ],
+      [
+       0.6,
+       -1
+      ],
+      [
+       1.3,
+       1
+      ]
+     ]
+    },
+    {
+     "perso": "NADIA",
+     "expr": "sourireTriste",
+     "x": 780,
+     "y": 1760,
+     "regards": [
+      [
+       0,
+       -1
+      ]
+     ]
+    },
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": -150,
+     "y": 1870,
+     "pistes": [
+      [
+       0,
+       "course",
+       [
+        560,
+        1870
+       ],
+       700,
+       "saute"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "p08",
@@ -135,12 +303,9 @@
   },
   {
    "id": "p09",
-   "plan": "gros",
+   "plan": "scene",
    "decor": "rue",
-   "perso": "YANIS",
-   "expr": "excite",
    "ambiance": "tension",
-   "entree": "saut",
    "sfx": [
     {
      "nom": "swish",
@@ -151,45 +316,164 @@
     "perso": "YANIS",
     "texte": "Rayan ! Frère, j'ai trouvé un truc de fou. Mon cousin a doublé son argent en un mois !",
     "jeu": "[excited, out of breath]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1100,
+     1.0
+    ],
+    [
+     1.2,
+     600,
+     1060,
+     1.1
+    ],
+    [
+     4.8,
+     640,
+     980,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 330,
+     "y": 1790,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "excite",
+     "x": 1300,
+     "y": 1810,
+     "pistes": [
+      [
+       0,
+       "course",
+       [
+        720,
+        1810
+       ],
+       650,
+       "brasOuverts"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "p10",
-   "plan": "duo",
+   "plan": "scene",
    "decor": "rue",
-   "gauche": [
-    "RAYAN",
-    "sceptique"
-   ],
-   "droite": [
-    "YANIS",
-    "excite"
-   ],
    "ambiance": "tension",
    "voix": {
     "perso": "RAYAN",
     "texte": "Doublé ? Ça existe pas, ça.",
     "jeu": "[skeptical]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     380,
+     960,
+     1.6
+    ],
+    [
+     3.3,
+     400,
+     960,
+     1.7
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sceptique",
+     "x": 330,
+     "y": 1790,
+     "pose": "brasCroises",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "excite",
+     "x": 720,
+     "y": 1810,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p11",
-   "plan": "duo",
+   "plan": "scene",
    "decor": "rue",
-   "gauche": [
-    "RAYAN",
-    "sceptique"
-   ],
-   "droite": [
-    "YANIS",
-    "persuasif"
-   ],
    "ambiance": "tension",
    "voix": {
     "perso": "YANIS",
     "texte": "Viens juste écouter. Une seule soirée. Après, tu décides.",
     "jeu": "[insistent]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1000,
+     1.2
+    ],
+    [
+     4.0,
+     560,
+     980,
+     1.4
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sceptique",
+     "x": 330,
+     "y": 1790,
+     "pose": "brasCroises",
+     "regards": [
+      [
+       0,
+       1
+      ],
+      [
+       0.8,
+       -1
+      ],
+      [
+       2.8,
+       1
+      ]
+     ]
+    },
+    {
+     "perso": "YANIS",
+     "expr": "persuasif",
+     "x": 720,
+     "y": 1810,
+     "pistes": [
+      [
+       0.1,
+       "marche",
+       [
+        600,
+        1810
+       ],
+       200,
+       "presente"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "p12",
@@ -210,44 +494,154 @@
   },
   {
    "id": "p13",
-   "plan": "gros",
+   "plan": "scene",
    "decor": "seminaire",
-   "perso": "VICTOR",
-   "expr": "charme",
    "ambiance": "seminaire",
    "voix": {
     "perso": "VICTOR",
     "texte": "Bonsoir à tous. Regardez autour de vous. Chaque personne ici a dit oui au changement.",
     "jeu": "[warm, charismatic]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     420,
+     1100,
+     1.15,
+     -0.03
+    ],
+    [
+     2.6,
+     540,
+     1050,
+     1.2,
+     0
+    ],
+    [
+     5.7,
+     540,
+     980,
+     1.45,
+     0
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": -120,
+     "y": 1720,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        540,
+        1720
+       ],
+       260,
+       "brasOuverts"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "p13b",
-   "plan": "gros",
+   "plan": "scene",
    "decor": "seminaire",
-   "perso": "VICTOR",
-   "expr": "charme",
    "ambiance": "seminaire",
-   "camera": "lent",
    "voix": {
     "perso": "VICTOR",
     "texte": "Il y a dix ans, je dormais dans ma voiture. Aujourd'hui, je suis libre. Et vous pouvez l'être aussi.",
     "jeu": "[slowly, charming]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1000,
+     1.5
+    ],
+    [
+     4.5,
+     700,
+     980,
+     1.6
+    ],
+    [
+     7.1,
+     740,
+     940,
+     1.9
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": 540,
+     "y": 1720,
+     "pose": "presente",
+     "pistes": [
+      [
+       0.3,
+       "marche",
+       [
+        740,
+        1720
+       ],
+       70,
+       "presente"
+      ],
+      [
+       4.8,
+       "brasOuverts"
+      ]
+     ],
+     "regard": 1
+    }
+   ]
   },
   {
    "id": "p14",
-   "plan": "gros",
+   "plan": "scene",
    "decor": "seminaire",
-   "perso": "VICTOR",
-   "expr": "ruse",
    "ambiance": "seminaire",
-   "camera": "lent",
    "voix": {
     "perso": "VICTOR",
     "texte": "Madame Durand, levez-vous. Combien avez-vous gagné ce trimestre ?",
     "jeu": "[smooth, smiling]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     640,
+     1050,
+     1.25
+    ],
+    [
+     4.4,
+     620,
+     1000,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "VICTOR",
+     "expr": "ruse",
+     "x": 700,
+     "y": 1720,
+     "pistes": [
+      [
+       0.4,
+       "pointe"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p15",
@@ -336,10 +730,8 @@
   },
   {
    "id": "p19b",
-   "plan": "gros",
+   "plan": "scene",
    "decor": "seminaire",
-   "perso": "YANIS",
-   "expr": "joie",
    "ambiance": "seminaire",
    "effet": "etoiles",
    "sfx": [
@@ -352,7 +744,39 @@
     "perso": "YANIS",
     "texte": "Bienvenue dans le Cercle, frère !",
     "jeu": "[cheerful, shouting]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.1
+    ],
+    [
+     2.2,
+     560,
+     1050,
+     1.22
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 380,
+     "y": 1760,
+     "pose": "teteBasse",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 700,
+     "y": 1780,
+     "pose": "saute",
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p20",
@@ -404,10 +828,8 @@
   },
   {
    "id": "p22",
-   "plan": "gros",
-   "decor": "cuisineNuit",
-   "perso": "NADIA",
-   "expr": "choc",
+   "plan": "scene",
+   "decor": "cuisineNuitSol",
    "ambiance": "choc",
    "effet": "larmes",
    "sfx": [
@@ -421,14 +843,78 @@
     "texte": "Rayan… Où est l'argent ?",
     "jeu": "[shocked, trembling voice]"
    },
-   "pad": 1.3
+   "pad": 1.3,
+   "cam": [
+    [
+     0,
+     540,
+     1000,
+     1.05
+    ],
+    [
+     4.6,
+     640,
+     900,
+     1.5
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": [
+      [
+       0,
+       "triste"
+      ],
+      [
+       1.3,
+       "choc"
+      ]
+     ],
+     "x": 680,
+     "y": 1790,
+     "pose": "regardeTel",
+     "pistes": [
+      [
+       1.3,
+       "mainsBouche"
+      ]
+     ],
+     "regards": [
+      [
+       0,
+       1
+      ],
+      [
+       1.3,
+       -1
+      ]
+     ]
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": -120,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        300,
+        1800
+       ],
+       300,
+       "repos"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "p23",
-   "plan": "gros",
-   "decor": "cuisineNuit",
-   "perso": "RAYAN",
-   "expr": "honte",
+   "plan": "scene",
+   "decor": "cuisineNuitSol",
    "ambiance": "choc",
    "effet": "ombre",
    "voix": {
@@ -436,14 +922,49 @@
     "texte": "Maman, je… je vais le récupérer. Je te le jure.",
     "jeu": "[crying, ashamed]"
    },
-   "pad": 1.0
+   "pad": 1.0,
+   "cam": [
+    [
+     0,
+     520,
+     1050,
+     1.1
+    ],
+    [
+     4.3,
+     450,
+     1150,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "honte",
+     "x": 420,
+     "y": 1810,
+     "pistes": [
+      [
+       0.7,
+       "genoux"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "triste",
+     "x": 720,
+     "y": 1790,
+     "pose": "mainsBouche",
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p23b",
-   "plan": "gros",
-   "decor": "cuisineNuit",
-   "perso": "INES",
-   "expr": "triste",
+   "plan": "scene",
+   "decor": "cuisineNuitSol",
    "ambiance": "choc",
    "effet": "ombre",
    "pad": 1.5,
@@ -451,7 +972,57 @@
     "perso": "INES",
     "texte": "Maman… pourquoi tu pleures ?",
     "jeu": "[small voice, scared]"
-   }
+   },
+   "cam": [
+    [
+     0,
+     640,
+     1000,
+     1.1
+    ],
+    [
+     4.1,
+     840,
+     960,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "honte",
+     "x": 420,
+     "y": 1810,
+     "pose": "genoux",
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "triste",
+     "x": 680,
+     "y": 1790,
+     "pose": "mainsBouche",
+     "regards": [
+      [
+       0,
+       -1
+      ],
+      [
+       1.2,
+       1
+      ]
+     ]
+    },
+    {
+     "perso": "INES",
+     "expr": "triste",
+     "x": 930,
+     "y": 1700,
+     "s": 0.9,
+     "pose": "teteBasse",
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p24",
@@ -473,14 +1044,49 @@
   },
   {
    "id": "p25",
-   "plan": "toitNuitLarge",
+   "plan": "scene",
    "ambiance": "menace",
    "voix": {
     "perso": "RAYAN",
     "off": true,
     "texte": "Ce soir-là, j'ai compris une chose. Pour battre un manipulateur…",
     "jeu": "[quietly, determined]"
-   }
+   },
+   "decor": "toitNuit",
+   "cam": [
+    [
+     0,
+     540,
+     1150,
+     1.0
+    ],
+    [
+     5,
+     560,
+     1000,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 150,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        560,
+        1800
+       ],
+       120,
+       "poingsSerres"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "p26",

@@ -3,6 +3,7 @@
 'use strict';
 const TAMPONS = [toile(), toile(), toile()];
 const ECLAIRAGE = {
+  cuisineSol: [.25, '255,200,140', 0], cuisineNuitSol: [.35, '120,140,255', 0],
   toit: [.6, '255,150,80', 1], toitNuit: [.5, '120,140,255', .55], seminaire: [.5, '255,205,120', 0],
   rue: [.35, '255,190,120', .15], cuisine: [.25, '255,200,140', 0], cuisineNuit: [.35, '120,140,255', 0], chambre: [.4, '120,170,255', 0],
 };
@@ -81,7 +82,48 @@ function premierPlan(c, p, X, v) {
   c.restore();
 }
 
+// ---------- plans « scène » : personnages en pied qui jouent, caméra animée ----------
+function camScene(cles, k) {
+  cles = cles || [[0, 540, 960, 1]];
+  let i = 0; while (i + 1 < cles.length && cles[i + 1][0] <= k) i++;
+  const a = cles[i], b = cles[i + 1];
+  if (!b) return a.slice(1);
+  const u = easeInOut(seg(k, a[0], b[0]));
+  return a.slice(1).map((v, j) => lerp(v, b[j + 1] ?? v, u));
+}
+function gesticule(pose, parle, t) { // bras qui accompagnent la parole
+  if (!parle) return pose;
+  const p = { ...pose, bd: [...pose.bd] };
+  if (pose.md === 'ouverte' && pose.bd[0] < .5) { p.bd[0] += .25 * parle + .1 * Math.sin(t * 3.1); p.bd[1] += .5 * parle; }
+  return p;
+}
+
 const PLANS = {
+  scene(c, X) {
+    const p = X.plan, ecl = ECLAIRAGE[p.decor] || [0, '255,255,255', 0];
+    const [cx, cy, z, roulis = 0] = camScene(p.cam, X.k);
+    c.save();
+    if (p.effet === 'focus' || p.secousse) secousse(c, p.secousse || 4, X.t);
+    const hx = bruit(X.t * .7, 11) * 5, hy = bruit(X.t * .6, 23) * 4;
+    c.translate(540, 960); c.rotate(roulis); c.scale(z, z); c.translate(-cx + hx, -cy + hy);
+    decorFlou(c, p.decor, X.t, p.flou ?? 1.2);
+    if (p.effet === 'ombre') { c.fillStyle = 'rgba(10,5,30,.4)'; c.fillRect(-600, -600, W + 1200, H + 1200); }
+    if (p.effet === 'vitesse') lignesVitesse(c, X.t, 3, 'rgba(255,255,255,.3)');
+    const qui = p.voix && !p.voix.off ? p.voix.perso : null;
+    const ordre = p.acteurs.map(a => [a, evalActeur(a, X.k)]).sort((u, v) => u[1].y - v[1].y);
+    for (const [a, v] of ordre) {
+      const parle = a.perso === qui ? X.parle : 0;
+      personnage(c, a.perso, v.expr, v.x, v.y, v.s, X.k + (a.perso.charCodeAt(0) % 5), gesticule(v.pose, parle, X.t), { sens: v.sens, parle, vent: ecl[2] + (a.vent || 0), lumiere: ecl[0] * .7, lumiereCol: ecl[1], tourne: a.tourne, extra: a.extra });
+    }
+    if (p.effet === 'focus') lignesFocus(c, cx, cy, 420 / z, 150, 1 + Math.floor(X.t * 15) % 3, 'rgba(20,5,30,.5)');
+    if (p.effet === 'etoiles') etincelles(c, X.t, 14, 5, '#fff6b0');
+    c.restore();
+    if (p.effet === 'larmes') { c.fillStyle = 'rgba(40,60,140,.18)'; c.fillRect(0, 0, W, H); }
+    if (p.effet === 'ombre') vignette(c, .7, '10,5,30');
+    if (p.onomato) { const a = seg(X.k, .3, .6); c.globalAlpha = a; onomato(c, p.onomato, p.onomatoX || 200, 520, 110, -.1, '#fff', ENCRE); c.globalAlpha = 1; }
+    vignette(c, .3);
+  },
+
   toitLarge(c, X, nuit = false) {
     const zoom = lerp(1, 1.16, easeInOut(seg(X.k, 0, X.d)));
     const dec = nuit ? 'toitNuit' : 'toit';
@@ -168,7 +210,7 @@ const PLANS = {
     const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(255,230,170,.5)'); g.addColorStop(1, 'rgba(255,230,170,.05)');
     c.fillStyle = g; c.beginPath(); c.moveTo(500, -20); c.lineTo(580, -20); c.lineTo(900, H); c.lineTo(180, H); c.fill(); c.restore();
     const leve = backOut(seg(X.k, 0, .5));
-    dessinePerso(c, 'DURAND', 'excite', 540, 1300 + (1 - leve) * 300, 1.1, X.t, { lumiere: .4, lumiereCol: '255,220,150', parle: X.parle });
+    personnage(c, 'DURAND', 'excite', 540, 2020 + (1 - leve) * 300, 1.08, X.t, melangePose(POSES.repos(), POSES.brasLeves(), seg(X.k, .3, .7)), { lumiere: .4, lumiereCol: '255,220,150', parle: X.parle, tourne: 0 });
     const ap = X.k > 1.0;
     for (const [x, y, s] of [[90, 1700, 1.3], [300, 1820, 1.4], [800, 1820, 1.4], [1000, 1700, 1.3], [-40, 1500, 1.1], [1120, 1500, 1.1]]) {
       silhouettePublic(c, x, y + 120, s, x | 0, '#0a0614');

@@ -56,9 +56,9 @@ const DECORS = {
     couche(c, t, zoom, 1, () => toitPremierPlan(c, '#04030b', '#5a6ad0'));
   },
   cuisine(c, t, o = {}) {
-    c.fillStyle = '#f2d6ae'; c.fillRect(0, 0, W, H);
+    c.fillStyle = '#f2d6ae'; c.fillRect(-500, 0, W + 1000, H);
     // papier peint à motifs
-    c.fillStyle = 'rgba(200,150,100,.18)'; for (let y = 40; y < 1100; y += 90) for (let x = (y / 90 % 2) * 45; x < W; x += 90) { c.beginPath(); c.arc(x, y, 9, 0, 7); c.fill(); }
+    c.fillStyle = 'rgba(200,150,100,.18)'; for (let y = 40; y < 1100; y += 90) for (let x = (y / 90 % 2) * 45 - 450; x < W + 450; x += 90) { c.beginPath(); c.arc(x, y, 9, 0, 7); c.fill(); }
     // fenêtre de nuit
     c.fillStyle = '#1b2350'; c.fillRect(90, 250, 380, 470);
     c.save(); c.beginPath(); c.rect(90, 250, 380, 470); c.clip(); c.translate(0, -560); ville(c, 5, 1300, 100, 400, '#0b0f2a', true, 1.6); c.restore();
@@ -66,10 +66,10 @@ const DECORS = {
     c.fillStyle = '#e8597a'; c.beginPath(); c.moveTo(60, 220); c.quadraticCurveTo(110, 500, 80, 760); c.lineTo(40, 760); c.lineTo(40, 220); c.fill();
     c.beginPath(); c.moveTo(500, 220); c.quadraticCurveTo(450, 500, 480, 760); c.lineTo(520, 760); c.lineTo(520, 220); c.fill();
     // carrelage + plan de travail
-    c.fillStyle = '#fbf3e6'; c.fillRect(0, 1000, W, 300);
-    trait(c, 2, 'rgba(150,120,90,.35)'); c.beginPath(); for (let x = 0; x < W; x += 70) { c.moveTo(x, 1000); c.lineTo(x, 1300); } for (let y = 1000; y < 1300; y += 70) { c.moveTo(0, y); c.lineTo(W, y); } c.stroke();
-    c.fillStyle = '#8a5a3a'; c.fillRect(0, 1290, W, 60); c.fillStyle = '#6a4028'; c.fillRect(0, 1350, W, 600);
-    c.fillStyle = '#5a3420'; for (let x = 20; x < W; x += 270) { c.fillRect(x, 1380, 240, 500); } c.fillStyle = '#d8b070'; for (let x = 20; x < W; x += 270) c.fillRect(x + 100, 1420, 40, 10);
+    c.fillStyle = '#fbf3e6'; c.fillRect(-500, 1000, W + 1000, 300);
+    trait(c, 2, 'rgba(150,120,90,.35)'); c.beginPath(); for (let x = -490; x < W + 490; x += 70) { c.moveTo(x, 1000); c.lineTo(x, 1300); } for (let y = 1000; y < 1300; y += 70) { c.moveTo(-500, y); c.lineTo(W + 500, y); } c.stroke();
+    c.fillStyle = '#8a5a3a'; c.fillRect(-500, 1290, W + 1000, 60); c.fillStyle = '#6a4028'; c.fillRect(-500, 1350, W + 1000, 600);
+    c.fillStyle = '#5a3420'; for (let x = -520; x < W + 400; x += 270) { c.fillRect(x, 1380, 240, 500); } c.fillStyle = '#d8b070'; for (let x = -520; x < W + 400; x += 270) c.fillRect(x + 100, 1420, 40, 10);
     // placards hauts
     c.fillStyle = '#a06c46'; c.fillRect(560, 160, 520, 420); c.fillStyle = '#8a5a3a'; c.fillRect(580, 180, 230, 380); c.fillRect(830, 180, 230, 380);
     // frigo avec dessins
@@ -84,10 +84,23 @@ const DECORS = {
     trait(c, 4, '#3a2a20'); c.beginPath(); c.moveTo(540, 0); c.lineTo(540, 200); c.stroke();
     c.fillStyle = '#e8a040'; c.beginPath(); c.moveTo(470, 260); c.lineTo(610, 260); c.lineTo(570, 200); c.lineTo(510, 200); c.closePath(); c.fill();
     const g = c.createRadialGradient(540, 280, 20, 540, 300, 900); g.addColorStop(0, 'rgba(255,230,160,.6)'); g.addColorStop(1, 'rgba(255,200,120,0)');
-    c.fillStyle = g; c.fillRect(0, 0, W, H);
-    if (o.nuit) { c.fillStyle = 'rgba(10,15,60,.62)'; c.fillRect(0, 0, W, H); const g2 = c.createRadialGradient(540, 280, 10, 540, 300, 500); g2.addColorStop(0, 'rgba(255,220,150,.45)'); g2.addColorStop(1, 'rgba(255,200,120,0)'); c.fillStyle = g2; c.fillRect(0, 0, W, H); }
+    c.fillStyle = g; c.fillRect(-500, 0, W + 1000, H);
+    if (o.nuit) { c.fillStyle = 'rgba(10,15,60,.62)'; c.fillRect(-500, 0, W + 1000, H); const g2 = c.createRadialGradient(540, 280, 10, 540, 300, 500); g2.addColorStop(0, 'rgba(255,220,150,.45)'); g2.addColorStop(1, 'rgba(255,200,120,0)'); c.fillStyle = g2; c.fillRect(-500, 0, W + 1000, H); }
   },
   cuisineNuit(c, t, o = {}) { DECORS.cuisine(c, t, { ...o, nuit: true }); },
+  // cuisine vue plus large, avec le sol (pour les plans en pied)
+  cuisineSol(c, t, o = {}) {
+    c.save(); c.translate(540, 0); c.scale(.74, .74); c.translate(-540, 0); DECORS.cuisine(c, t, { nuit: o.nuit }); c.restore();
+    const y0 = 1420, g = c.createLinearGradient(0, y0, 0, H); g.addColorStop(0, '#9a6e4a'); g.addColorStop(1, '#5e3e28'); c.fillStyle = g; c.fillRect(-300, y0, W + 600, H - y0 + 100);
+    trait(c, 3, 'rgba(60,30,15,.45)'); c.beginPath();
+    for (let i = -12; i <= 12; i++) { c.moveTo(540 + i * 70, y0); c.lineTo(540 + i * 230, H + 100); }
+    for (let k = 0; k < 7; k++) { const y = y0 + Math.pow(k / 6, 1.7) * (H - y0 + 60); c.moveTo(-300, y); c.lineTo(W + 300, y); }
+    c.stroke();
+    c.fillStyle = 'rgba(255,220,160,.12)'; c.beginPath(); c.ellipse(540, 1620, 520, 120, 0, 0, 7); c.fill();
+    c.fillStyle = '#4a2c1a'; c.fillRect(-300, y0 - 8, W + 600, 14);
+    if (o.nuit) { c.fillStyle = 'rgba(10,15,60,.55)'; c.fillRect(-300, y0, W + 600, H); }
+  },
+  cuisineNuitSol(c, t, o = {}) { DECORS.cuisineSol(c, t, { ...o, nuit: true }); },
   rue(c, t, o = {}) {
     ciel(c, [[0, '#050818'], [.6, '#16204a'], [1, '#3a2a5a']], 1200);
     etoiles(c, t, 50, 3, 500);
