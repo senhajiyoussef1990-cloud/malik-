@@ -49,7 +49,7 @@ function dessiner(t) {
   const X = { t, k, d: p.duree, plan: p, parle: p.voix && p.voix.off ? 0 : ouvertureBouche(p, k) };
   c.save();
   // petit « punch » de caméra à chaque coupe
-  const pk = 1 - easeOut(seg(k, 0, .24)), vivant = !['technique', 'sms', 'titre', 'fin', 'site404', 'appBanque', 'appGains'].includes(p.plan);
+  const pk = 1 - easeOut(seg(k, 0, .24)), vivant = !['technique', 'sms', 'feed', 'affiche', 'titre', 'fin', 'site404', 'appBanque', 'appGains'].includes(p.plan);
   c.translate(540, 960);
   if (pk > 0 && i > 0) { c.scale(1 + .09 * pk, 1 + .09 * pk); c.rotate((i % 2 ? 1 : -1) * .014 * pk); }
   // poussée continue de la caméra pendant tout le plan
@@ -60,6 +60,8 @@ function dessiner(t) {
   PLANS[p.plan](c, X);
   c.restore();
   c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'none'; c.globalAlpha = 1;
+  // barreaux de prison
+  if (p.barreaux) { c.fillStyle = 'rgba(0,0,0,.3)'; c.fillRect(0, 0, W, H); for (let i = 0; i < 7; i++) { const x = 70 + i * 160, g = c.createLinearGradient(x - 24, 0, x + 24, 0); g.addColorStop(0, '#0c0c12'); g.addColorStop(.35, '#7a7a8a'); g.addColorStop(1, '#08080c'); c.fillStyle = g; c.fillRect(x - 24, 0, 48, H); } }
   // gyrophares de police : rouge / bleu en alternance
   if (p.gyro) for (const [x, col, ph] of [[0, '255,40,60', 0], [W, '40,100,255', Math.PI]]) {
     const a = Math.max(0, Math.sin(t * 10 + ph)) * .6; if (a <= 0) continue;

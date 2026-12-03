@@ -58,7 +58,7 @@ ACCORDS = {  # notes MIDI
     'famille': [[53, 60, 64, 69], [48, 55, 64, 67], [57, 64, 67, 72], [55, 62, 65, 71]],
     'tension': [[50, 57, 62, 65], [50, 56, 62, 65], [46, 53, 58, 62], [49, 56, 61, 64]],
     'seminaire': [[48, 55, 60, 64], [55, 62, 67, 71], [57, 64, 69, 72], [53, 60, 65, 69]],
-    'choc': [[45, 52, 57, 60], [44, 51, 56, 59]], 'menace': [[38, 45, 50, 53], [37, 44, 49, 53]], 'fin': [[45, 52, 57, 60, 64]],
+    'choc': [[45, 52, 57, 60], [44, 51, 56, 59]], 'toile': [[50, 57, 62, 65], [46, 53, 58, 62], [43, 50, 55, 58], [45, 52, 57, 61]], 'menace': [[38, 45, 50, 53], [37, 44, 49, 53]], 'fin': [[45, 52, 57, 60, 64]],
 }
 segs = []
 for p in E['plans']:
@@ -67,7 +67,7 @@ for p in E['plans']:
     else: segs.append([a, p['debut'], p['debut'] + p['duree']])
 for a, t0, t1 in segs:
     d = t1 - t0; acc = ACCORDS[a]; m = np.zeros(int((d + 3) * SR))
-    mesure = {'calme': 3.2, 'famille': 2.8, 'tension': 2.4, 'seminaire': 2.2, 'choc': 3.0, 'menace': 3.0, 'fin': 4.5}[a]
+    mesure = {'calme': 3.2, 'famille': 2.8, 'tension': 2.4, 'seminaire': 2.2, 'choc': 3.0, 'menace': 3.0, 'fin': 4.5, 'toile': 2.4}[a]
     k = 0; t = 0.0
     while t < d:
         ch = acc[k % len(acc)]
@@ -81,17 +81,20 @@ for a, t0, t1 in segs:
         if a == 'seminaire':
             for j in range(4): place(m, tambour(.4, .4), t + j * mesure / 4)
             for j in (0, 2): place(m, piano(hz(ch[3] + 12), 1.0, .2), t + j * mesure / 4 + mesure / 8)
+        if a == 'toile':  # arpège synthé hypnotique (saison 2)
+            for j in range(8): place(m, piano(hz(ch[[0, 2, 3, 1][j % 4]] + 12 + (12 if j >= 4 else 0)), .6, .15), t + j * mesure / 8)
+            for j in range(4): place(m, tambour(.35, .45), t + j * mesure / 4)
         if a == 'menace':
             for j in (0, .32): place(m, tambour(.6, .7), t + j)
             place(m, basse(hz(ch[0] - 12), mesure, .3), t)
         if a in ('choc', 'fin') and k == 0: place(m, tambour(1.2, 1.0), t); place(m, bruit(2.5, 30, 200) * np.exp(-np.arange(int(2.5 * SR)) / SR * 1.5) * .6, t)
         # pulsation : charleston en croches + grosse caisse, pour garder l'énergie
-        if a in ('tension', 'menace', 'seminaire', 'famille', 'calme'):
-            nb = 8; vh = {'tension': .09, 'menace': .07, 'seminaire': .07, 'famille': .045, 'calme': .035}[a]
+        if a in ('tension', 'menace', 'seminaire', 'famille', 'calme', 'toile'):
+            nb = 8; vh = {'tension': .09, 'menace': .07, 'seminaire': .07, 'famille': .045, 'calme': .035, 'toile': .06}[a]
             for j in range(nb):
                 ch_ = bruit(.05, 6000, 14000) * np.exp(-np.arange(int(.05 * SR)) / SR * 90)
                 place(m, ch_ * vh * (1.4 if j % 2 else 1), t + j * mesure / nb)
-            for j in ((0, .5) if a in ('calme', 'famille') else (0, .25, .5, .625, .75)): place(m, tambour(.35, .5 if a in ('tension', 'menace') else .3), t + j * mesure)
+            for j in ((0, .5) if a in ('calme', 'famille') else () if a == 'toile' else (0, .25, .5, .625, .75)): place(m, tambour(.35, .5 if a in ('tension', 'menace') else .3), t + j * mesure)
         t += mesure; k += 1
     m = m[:int((d + .8) * SR)]; m *= np.minimum(1, np.minimum(np.arange(len(m)) / (.25 * SR), (len(m) - np.arange(len(m))) / (.8 * SR)))
     place(musique, m, t0)

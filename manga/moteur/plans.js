@@ -3,7 +3,7 @@
 'use strict';
 const TAMPONS = [toile(), toile(), toile()];
 const ECLAIRAGE = {
-  pont: [.4, '255,170,100', .2], college: [.35, '255,200,130', .1],
+  pont: [.4, '255,170,100', .2], college: [.35, '255,200,130', .1], studio: [.5, '255,130,210', 0],
   cuisineSol: [.25, '255,200,140', 0], cuisineNuitSol: [.35, '120,140,255', 0],
   toit: [.6, '255,150,80', 1], toitNuit: [.5, '120,140,255', .55], seminaire: [.5, '255,205,120', 0],
   rue: [.35, '255,190,120', .15], cuisine: [.25, '255,200,140', 0], cuisineNuit: [.35, '120,140,255', 0], chambre: [.4, '120,170,255', 0],
@@ -297,6 +297,15 @@ function illustrationToutes(c, X) { // les neuf techniques de la saison, qui s'a
   });
 }
 
+function toileAraignee(c, cx, cy, k, col) { // toile d'araignée qui se tisse (saison 2)
+  c.save(); c.strokeStyle = col; c.lineWidth = 3; const n = 14, R = 1400;
+  c.beginPath(); for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2 + .2; c.moveTo(cx, cy); c.lineTo(cx + Math.cos(a) * R * Math.min(1, k * 2), cy + Math.sin(a) * R * Math.min(1, k * 2)); } c.stroke();
+  const tours = Math.floor(12 * k); for (let j = 1; j <= tours; j++) { const r = j * 95; c.beginPath();
+    for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2 + .2, a0 = (i - .5) / n * Math.PI * 2 + .2, x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r; i ? c.quadraticCurveTo(cx + Math.cos(a0) * r * .9, cy + Math.sin(a0) * r * .9, x, y) : c.moveTo(x, y); } c.stroke(); }
+  c.restore();
+}
+function avatar(c, nom, expr, x, y, r, t) { c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = '#f6d0e0'; c.fill(); c.clip(); c.translate(x, y + r * .25); c.scale(r / 300, r / 300); tete(c, etat(nom, expr, t)); c.restore(); trait(c, 4, '#ff6ab8'); c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke(); }
+
 const PLANS = {
   scene(c, X) { dessineScene(c, X.plan, X); vignette(c, .3); },
   // une photo tendue vers la caméra (scène miniature dans un cadre de polaroïd)
@@ -517,6 +526,62 @@ const PLANS = {
     vignette(c, .7);
   },
 
+  // un réseau social dans un téléphone : vidéo en direct, cœurs, commentaires, compteur d'abonnés
+  feed(c, X) {
+    const p = X.plan;
+    decorFlou(c, p.fond || 'chambre', X.t, 14); c.fillStyle = 'rgba(10,5,25,.55)'; c.fillRect(0, 0, W, H);
+    const a = easeOut(seg(X.k, 0, .5)), z = lerp(.8, 1, a) * lerp(1, 1.08, easeInOut(seg(X.k, .5, X.d)));
+    c.save(); c.translate(540, 960 + (1 - a) * 400); c.rotate(lerp(.08, -.02, a)); c.scale(z, z); c.translate(-540, -960);
+    c.fillStyle = '#0a0a10'; c.beginPath(); c.roundRect(200, 200, 680, 1460, 70); c.fill(); trait(c, 6, '#333'); c.stroke();
+    c.save(); c.beginPath(); c.roundRect(224, 226, 632, 1408, 52); c.clip(); c.fillStyle = '#000'; c.fillRect(224, 226, 632, 1408);
+    c.save(); c.translate(540, 900); c.scale(.62, .62); c.translate(-540, -960);
+    dessineScene(c, { ...p.scene, voix: p.voix ? { perso: p.voix.perso } : null }, X, true); c.restore();
+    let g = c.createLinearGradient(0, 226, 0, 460); g.addColorStop(0, 'rgba(0,0,0,.7)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(224, 226, 632, 240);
+    g = c.createLinearGradient(0, 1150, 0, 1634); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.85)'); c.fillStyle = g; c.fillRect(224, 1150, 632, 484);
+    // en-tête
+    avatar(c, p.perso || 'MAELLE', 'joie', 296, 310, 40, X.t);
+    c.textAlign = 'left'; c.fillStyle = '#fff'; c.font = '800 34px "Inter"'; c.fillText(p.compte || '@maelle.ardent', 350, 302); c.fillStyle = '#ff6ab8'; c.fillText('✓', 350 + c.measureText(p.compte || '@maelle.ardent').width + 8, 302);
+    const [a0, a1] = p.abonnes || [1980000, 2000000], ab = Math.round(lerp(a0, a1, easeInOut(seg(X.k, .3, X.d - .5))));
+    c.fillStyle = '#ddd'; c.font = '600 26px "Inter"'; c.fillText(ab.toLocaleString('fr-FR') + ' abonnés', 350, 340);
+    c.fillStyle = '#e0245e'; c.beginPath(); c.roundRect(700, 280, 130, 46, 10); c.fill(); c.fillStyle = '#fff'; c.font = '800 26px "Inter"'; c.textAlign = 'center'; c.fillText('● LIVE', 765, 312);
+    // icônes à droite
+    const lk = Math.round(lerp(p.likes || 84000, (p.likes || 84000) * 1.12, seg(X.k, 0, X.d)));
+    c.font = '70px "Inter"'; c.fillStyle = '#ff3b7a'; c.fillText('♥', 800, 1120); c.fillStyle = '#fff'; c.font = '700 26px "Inter"'; c.fillText((lk / 1000).toFixed(1).replace('.', ',') + 'k', 800, 1158);
+    c.font = '56px "Inter"'; c.fillText('💬', 800, 1250); c.font = '56px "Inter"'; c.fillText('↗', 800, 1350);
+    // cœurs qui montent
+    const rh = rng(5); for (let i = 0; i < 16; i++) { const v = .4 + rh() * .6, kk = ((X.t * v * .6 + rh()) % 1), x = 800 + Math.sin(X.t * 2 + i) * 30 - kk * 60, y = 1080 - kk * 600;
+      c.globalAlpha = (1 - kk) * .9; c.fillStyle = ['#ff3b7a', '#ff8ac0', '#ffd0e6'][i % 3]; c.font = `${30 + 20 * rh()}px "Inter"`; c.fillText('♥', x, y); } c.globalAlpha = 1;
+    // commentaires
+    const L = p.commentaires || [], n = L.length;
+    L.forEach((txt, i) => {
+      const deb = .7 + i * (X.d - 1.4) / Math.max(1, n), k2 = easeOut(seg(X.k, deb, deb + .3)); if (k2 <= 0) return;
+      const rang = L.filter((_, j) => j > i && X.k >= .7 + j * (X.d - 1.4) / n).length; if (rang > 3) return;
+      const y = 1470 - rang * 92 + (1 - k2) * 60; c.globalAlpha = k2 * (1 - rang * .2);
+      c.fillStyle = 'rgba(0,0,0,.45)'; c.beginPath(); c.roundRect(244, y - 46, 520, 76, 20); c.fill();
+      c.textAlign = 'left'; c.fillStyle = '#ffb0d8'; c.font = '700 24px "Inter"'; c.fillText(txt[0], 264, y - 18); c.fillStyle = '#fff'; c.font = '500 28px "Inter"'; c.fillText(txt[1], 264, y + 16); c.globalAlpha = 1;
+    });
+    c.restore(); c.restore();
+    vignette(c, .6);
+  },
+
+  // affiche de la saison 2
+  affiche(c, X) {
+    decorFlou(c, 'studio', X.t, 8); c.fillStyle = 'rgba(12,4,24,.5)'; c.fillRect(0, 0, W, H);
+    toileAraignee(c, 540, 620, 1, 'rgba(255,150,220,.2)');
+    const z = lerp(1, 1.05, seg(X.k, 0, X.d));
+    c.save(); c.translate(540, 700); c.scale(2.0 * z, 2.0 * z); tete(c, etat('MAELLE', 'charme', X.t, { reflet: 1 })); c.restore();
+    const g = c.createLinearGradient(0, 900, 0, H); g.addColorStop(0, 'rgba(10,4,20,0)'); g.addColorStop(.35, 'rgba(10,4,20,.92)'); g.addColorStop(1, '#07030e'); c.fillStyle = g; c.fillRect(0, 900, W, H);
+    for (const [nom, ex, x, y, s] of [['RAYAN', 'determine', 250, 1160, .62], ['INES', 'ebloui', 830, 1180, .55]]) { c.save(); c.translate(x, y); c.scale(s, s); tete(c, etat(nom, ex, X.t)); c.restore(); }
+    const g2 = c.createLinearGradient(0, 1150, 0, 1400); g2.addColorStop(0, 'rgba(7,3,14,0)'); g2.addColorStop(1, '#07030e'); c.fillStyle = g2; c.fillRect(0, 1150, W, 260);
+    c.save(); c.translate(540, 1460); c.rotate(-.06); c.fillStyle = '#e0408a'; c.beginPath(); c.moveTo(-620, -90); c.lineTo(620, -110); c.lineTo(600, 100); c.lineTo(-600, 90); c.fill();
+    c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.transform(1, 0, -.15, 1, 0, 0);
+    c.font = '900 52px "Inter"'; c.lineWidth = 12; c.strokeStyle = '#07030e'; c.strokeText('LE', -330, -95); c.fillStyle = '#fff'; c.fillText('LE', -330, -95);
+    c.font = '900 124px "Inter Display", "Inter"'; c.lineWidth = 20; c.strokeText('MANIPULATEUR', 0, 6); c.fillText('MANIPULATEUR', 0, 6); c.restore();
+    c.textAlign = 'center'; c.fillStyle = '#ffd0ea'; c.font = '900 64px "Inter"'; c.fillText('SAISON 2 · LA TOILE', 540, 1660);
+    c.fillStyle = '#fff'; c.font = 'italic 600 38px "Inter"'; c.fillText('« Elle ne veut pas ton argent.', 540, 1750); c.fillText('Elle veut ta place. »', 540, 1800);
+    vignette(c, .5);
+  },
+
   technique(c, X) {
     const p = X.plan;
     c.fillStyle = '#f3efe6'; c.fillRect(0, 0, W, H); trame(c, .06);
@@ -615,12 +680,14 @@ const PLANS = {
   titre(c, X) {
     c.fillStyle = '#07050c'; c.fillRect(0, 0, W, H);
     lignesFocus(c, 540, 960, 380, 130, 8, 'rgba(255,255,255,.07)');
-    // yeux dorés de Victor dans l'ombre
+    const P_ = X.plan, coul = P_.couleur || '#d02a40';
+    if (P_.toile) toileAraignee(c, 540, 470, seg(X.k, 0, 1.2), 'rgba(255,150,220,.16)');
+    // yeux dorés de Victor dans l'ombre (ou ceux de Maëlle)
     c.save(); c.globalAlpha = .9 * seg(X.k, .1, .8); c.translate(540, 470); c.scale(1.6, 1.6);
-    for (const s of [1, -1]) { c.save(); c.translate(s * 72, 0); c.scale(s, 1); c.fillStyle = '#ffd25a'; c.shadowColor = '#ffb020'; c.shadowBlur = 40; c.beginPath(); c.moveTo(-50, 4); c.quadraticCurveTo(0, -36, 58, -18); c.quadraticCurveTo(20, 22, -50, 4); c.fill(); c.fillStyle = '#000'; c.shadowBlur = 0; c.beginPath(); c.ellipse(4, -6, 6, 14, 0, 0, 7); c.fill(); c.restore(); }
+    for (const s of [1, -1]) { c.save(); c.translate(s * 72, 0); c.scale(s, 1); c.fillStyle = P_.yeux || '#ffd25a'; c.shadowColor = P_.yeuxHalo || '#ffb020'; c.shadowBlur = 40; c.beginPath(); c.moveTo(-50, 4); c.quadraticCurveTo(0, -36, 58, -18); c.quadraticCurveTo(20, 22, -50, 4); c.fill(); c.fillStyle = '#000'; c.shadowBlur = 0; c.beginPath(); c.ellipse(4, -6, 6, 14, 0, 0, 7); c.fill(); c.restore(); }
     c.restore();
     const p = easeOut(seg(X.k, 0, .3));
-    c.save(); c.translate(540, 980); c.rotate(-.12); const r = rng(12); c.fillStyle = '#d02a40'; c.beginPath(); const L = 1400 * p;
+    c.save(); c.translate(540, 980); c.rotate(-.12); const r = rng(12); c.fillStyle = coul; c.beginPath(); const L = 1400 * p;
     c.moveTo(-700, -70); for (let i = 0; i <= 30; i++) c.lineTo(-700 + L * i / 30, -110 + Math.sin(i * 1.3) * 12 + r() * 14); for (let i = 30; i >= 0; i--) c.lineTo(-700 + L * i / 30, 110 - Math.sin(i) * 14 - r() * 18); c.fill(); c.restore();
     const tk = backOut(seg(X.k, .15, .5));
     c.save(); c.translate(540, 980); c.rotate(-.12); c.scale(tk, tk); c.transform(1, 0, -.15, 1, 0, 0);
@@ -629,9 +696,9 @@ const PLANS = {
     c.font = '900 132px "Inter Display", "Inter", sans-serif'; c.lineWidth = 22; c.strokeText('MANIPULATEUR', 0, 10); c.fillText('MANIPULATEUR', 0, 10);
     c.restore();
     c.globalAlpha = seg(X.k, .6, 1.0);
-    onomato(c, '操る者', 540, 1250, 110, 0, '#d02a40', '#07050c');
+    onomato(c, P_.kanji || '操る者', 540, 1250, 110, 0, coul, '#07050c');
     c.font = '700 44px "Inter"'; c.textAlign = 'center'; c.fillStyle = '#ffb3c0';
-    c.fillText(`ÉPISODE ${EPISODE.numero} · ${EPISODE.titre.toUpperCase()}`, 540, 1420);
+    c.fillText(P_.ligne || `ÉPISODE ${EPISODE.numero} · ${EPISODE.titre.toUpperCase()}`, 540, 1420);
     c.globalAlpha = 1;
   },
 
@@ -639,13 +706,13 @@ const PLANS = {
     c.fillStyle = '#05040a'; c.fillRect(0, 0, W, H);
     lignesFocus(c, 540, 900, 300, 120, 21, 'rgba(255,210,90,.06)');
     c.save(); c.globalAlpha = seg(X.k, .2, 1.2); c.translate(540, 640); c.scale(2.2, 2.2);
-    tete(c, etat('VICTOR', 'ruse', X.t, { ombreYeux: .85, reflet: 1, cligne: false })); c.restore();
+    tete(c, etat(X.plan.perso || 'VICTOR', X.plan.expr || 'ruse', X.t, { ombreYeux: .85, reflet: 1, cligne: false })); c.restore();
     c.fillStyle = 'rgba(5,4,10,.55)'; c.fillRect(0, 0, W, H);
     const a = backOut(seg(X.k, .5, .9));
     c.save(); c.translate(540, 1240); c.scale(a, a); c.rotate(-.06);
-    c.font = '900 130px "Inter Display", "Inter"'; c.textAlign = 'center'; c.lineJoin = 'round'; c.lineWidth = 20; c.strokeStyle = '#05040a'; c.strokeText('À SUIVRE…', 0, 0); c.fillStyle = '#fff'; c.fillText('À SUIVRE…', 0, 0); c.restore();
+    c.font = '900 130px "Inter Display", "Inter"'; c.textAlign = 'center'; c.lineJoin = 'round'; c.lineWidth = 20; c.strokeStyle = '#05040a'; const gt = X.plan.grand || 'À SUIVRE…'; c.strokeText(gt, 0, 0); c.fillStyle = '#fff'; c.fillText(gt, 0, 0); c.restore();
     c.globalAlpha = seg(X.k, 1.2, 1.6); c.font = '700 46px "Inter"'; c.textAlign = 'center'; c.fillStyle = '#ffd25a'; c.fillText(EPISODE.suivant, 540, 1360);
-    c.font = '600 36px "Inter"'; c.fillStyle = '#aaa'; c.fillText('Abonne-toi pour ne pas rater la suite', 540, 1450); c.globalAlpha = 1;
+    c.font = '600 36px "Inter"'; c.fillStyle = '#aaa'; c.fillText(X.plan.appel || 'Abonne-toi pour ne pas rater la suite', 540, 1450); c.globalAlpha = 1;
   },
 };
 

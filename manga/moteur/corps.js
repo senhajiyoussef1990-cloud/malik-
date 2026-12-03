@@ -18,10 +18,11 @@ const BAS = {
   LEA: { pant: '#121219', chaus: '#24101a', semelle: '#000', bottes: true },
   FERRAND: { pant: '#18181e', chaus: '#0a0a0e', semelle: '#000' },
   SYLVIE: { pant: '#e89ab4', chaus: '#f4f4f4', semelle: '#c8c8d0' },
+  MAELLE: { pant: '#efe9f2', chaus: '#f08ab4', semelle: '#b04a7a' },
   DURAND: { pant: '#3a2a40', chaus: '#1a1014', semelle: '#000', jupe: true },
 };
 // longueur des vestes sous la ligne des hanches
-const PANS = { manteau: 250, blouse: 40, blouseRose: 40, sweat: 30, hoodie: 36, costume: 70, costumeNoir: 70, veste: 16, tailleur: 50 };
+const PANS = { manteau: 250, blouse: 40, blouseRose: 40, sweat: 30, hoodie: 36, costume: 70, costumeNoir: 70, veste: 16, tailleur: 50, tailleurBlanc: 50 };
 
 // ---------- poses ----------
 // bd / bg : bras droit / gauche de l'écran [épaule, coude, raccourci du bras]

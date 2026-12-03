@@ -1,0 +1,465 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": "S2",
+ "titre": "La Toile",
+ "suivant": "Saison 2 · La Toile",
+ "rythme": 1.18,
+ "plans": [
+  {
+   "id": "t01",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "On croyait que c'était fini. Victor en prison. La famille, enfin à l'abri.",
+    "jeu": "[inner voice, calm, slightly ominous]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.2
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "INES",
+     "expr": "ebloui",
+     "x": 540,
+     "y": 1860,
+     "pose": "regardeTel"
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "plan": "feed",
+   "ambiance": "toile",
+   "fond": "chambre",
+   "pad": 1.0,
+   "abonnes": [
+    1994000,
+    2000000
+   ],
+   "likes": 84000,
+   "scene": {
+    "decor": "studio",
+    "cam": [
+     [
+      0,
+      540,
+      1000,
+      1.25
+     ],
+     [
+      6,
+      540,
+      980,
+      1.35
+     ]
+    ],
+    "acteurs": [
+     {
+      "perso": "MAELLE",
+      "expr": "charme",
+      "x": 540,
+      "y": 1790,
+      "pose": "presente"
+     }
+    ]
+   },
+   "commentaires": [
+    [
+     "@lina_14",
+     "Tu m'as sauvée ❤️"
+    ],
+    [
+     "@ines.b",
+     "Ma famille me comprend pas…"
+    ],
+    [
+     "@maelle.ardent",
+     "Moi, je te comprends 💗"
+    ],
+    [
+     "@sam.98",
+     "Merci reine 👑"
+    ]
+   ],
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Salut ma belle communauté. Ici, personne ne te juge. Ici, tu es enfin chez toi.",
+    "jeu": "[soft, warm, smiling, intimate]",
+    "off": true
+   },
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "MAELLE",
+   "expr": "charme",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Ta famille ne te comprend pas ? Moi, si. Viens. On t'attend.",
+    "jeu": "[sweet, intimate, slow]"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "t04",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "INES",
+   "expr": "ebloui",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "INES",
+    "texte": "Elle, au moins, elle m'écoute vraiment.",
+    "jeu": "[dreamy, quiet, clearly]"
+   }
+  },
+  {
+   "id": "t05",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Inès ? Qui t'a dit ça ?",
+    "jeu": "[shocked, clearly]"
+   },
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 0.6
+  },
+  {
+   "id": "t06",
+   "plan": "carnet",
+   "ambiance": "menace",
+   "titre": "Le Cercle",
+   "entoure": 1,
+   "onomato": "ゴゴゴ",
+   "pad": 0.8,
+   "lignes": [
+    "V. Sorel — Paris — arrêté.",
+    "M. — Lyon — 40 recrues."
+   ],
+   "voix": {
+    "perso": "LEA",
+    "texte": "Celle de Lyon. Elle ne vole pas ton argent, Rayan. Elle vole ta place.",
+    "jeu": "[low, serious, warning]",
+    "off": true
+   }
+  },
+  {
+   "id": "t07",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Pour attraper une manipulatrice… il te faut un meilleur manipulateur. Moi.",
+    "jeu": "[slow, amused, dangerous]"
+   },
+   "barreaux": true,
+   "onomato": "ゴゴゴ"
+  },
+  {
+   "id": "t08",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "FERRAND",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Bonjour, ambassadeur. Tu m'as manqué.",
+    "jeu": "[cold, mocking, clearly]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "t09",
+   "plan": "scene",
+   "decor": "studio",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Rayan ! Enfin ! Tu vas adorer ma communauté.",
+    "jeu": "[bright, welcoming, fake warmth]"
+   },
+   "cam": [
+    [
+     0,
+     600,
+     1060,
+     1.05
+    ],
+    [
+     4,
+     640,
+     1020,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": 340,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "MAELLE",
+     "expr": "joie",
+     "x": 1200,
+     "y": 1790,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        740,
+        1790
+       ],
+       300,
+       "brasOuverts"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "plan": "planche",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Cette fois, ce n'est pas notre argent qu'ils veulent. C'est ma sœur.",
+    "jeu": "[inner voice, determined, tense]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       680
+      ],
+      [
+       30,
+       780
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "toit",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "determine",
+        "x": 540,
+        "y": 1800,
+        "pose": "poingsSerres"
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       820
+      ],
+      [
+       1050,
+       720
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.2,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "sombre",
+        "x": 540,
+        "y": 1770
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.4,
+     "scene": {
+      "decor": "studio",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "determine",
+        "x": 540,
+        "y": 1810
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true
+    }
+   ],
+   "pad": 0.6
+  },
+  {
+   "id": "t11",
+   "plan": "titre",
+   "duree": 3.8,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ],
+   "couleur": "#e0408a",
+   "yeux": "#ff6ab8",
+   "yeuxHalo": "#ff2f9a",
+   "toile": true,
+   "kanji": "蜘蛛の巣",
+   "ligne": "SAISON 2 · LA TOILE"
+  },
+  {
+   "id": "t12",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "MAELLE",
+   "expr": "ruse",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Abonne-toi.",
+    "jeu": "[whispering, sweet, menacing]"
+   },
+   "effet": "focus",
+   "onomato": "ゾクッ",
+   "final": true,
+   "pad": 1.8
+  },
+  {
+   "id": "t13",
+   "plan": "affiche",
+   "duree": 4.2,
+   "ambiance": "toile"
+  },
+  {
+   "id": "t14",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "perso": "MAELLE",
+   "expr": "ruse",
+   "grand": "BIENTÔT…",
+   "appel": "Abonne-toi pour ne rien rater",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

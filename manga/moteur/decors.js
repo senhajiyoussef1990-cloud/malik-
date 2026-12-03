@@ -198,6 +198,41 @@ const DECORS = {
     const rd = rng(8); c.fillStyle = 'rgba(255,240,200,.7)'; for (let i = 0; i < 40; i++) { const x = (rd() * W + t * 12 * (rd() + .2)) % W, y = 300 + rd() * 1300 + Math.sin(t + i) * 20; c.beginPath(); c.arc(x, y, 1.5 + rd() * 2, 0, 7); c.fill(); }
   },
   // devant le collège, fin d'après-midi : façade de briques claires, grille verte, platanes, trottoir
+  // studio d'influenceuse : ring light, néon, écran de likes, sol brillant
+  studio(c, t, o = {}) {
+    const mur = c.createLinearGradient(0, 0, 0, 1400); mur.addColorStop(0, '#140a24'); mur.addColorStop(1, '#2e1442'); c.fillStyle = mur; c.fillRect(-300, 0, W + 600, 1400);
+    // guirlande lumineuse
+    trait(c, 3, '#3a2a4a'); c.beginPath(); c.moveTo(-300, 180); for (let x = -300; x <= W + 300; x += 120) c.quadraticCurveTo(x + 60, 240, x + 120, 180); c.stroke();
+    for (let x = -240; x < W + 300; x += 60) { const y = 180 + Math.sin(((x + 300) % 120) / 120 * Math.PI) * 45, a = .6 + .4 * Math.sin(t * 3 + x);
+      const g = c.createRadialGradient(x, y, 0, x, y, 30); g.addColorStop(0, `rgba(255,220,160,${a})`); g.addColorStop(1, 'rgba(255,220,160,0)'); c.fillStyle = g; c.fillRect(x - 30, y - 30, 60, 60); }
+    // néon « TOI D'ABORD »
+    c.save(); c.translate(540, 390); c.rotate(-.04); const fl = Math.floor(t * 12) % 37 === 0 ? .4 : 1;
+    c.font = 'italic 900 110px "Inter"'; c.textAlign = 'center'; c.lineJoin = 'round';
+    c.shadowColor = '#ff4fb0'; c.shadowBlur = 60 * fl; c.lineWidth = 10; c.strokeStyle = `rgba(255,120,200,${fl})`; c.strokeText("TOI D'ABORD", 0, 0);
+    c.shadowBlur = 20 * fl; c.fillStyle = `rgba(255,230,245,${fl})`; c.fillText("TOI D'ABORD", 0, 0); c.restore();
+    c.save(); c.font = '900 60px "Inter"'; c.fillStyle = '#ff7ad0'; c.shadowColor = '#ff4fb0'; c.shadowBlur = 30; c.textAlign = 'center'; c.fillText('♥', 160, 300); c.fillText('♥', 920, 300); c.restore();
+    // grand écran : compteur d'abonnés
+    c.fillStyle = '#0a0612'; c.beginPath(); c.roundRect(640, 540, 420, 300, 18); c.fill(); trait(c, 6, '#2a1a3a'); c.stroke();
+    const ec = c.createLinearGradient(0, 560, 0, 820); ec.addColorStop(0, '#5a1a6a'); ec.addColorStop(1, '#1a0a3a'); c.fillStyle = ec; c.fillRect(660, 560, 380, 260);
+    c.fillStyle = '#fff'; c.font = '900 64px "Inter"'; c.textAlign = 'center'; c.fillText((2000000 + Math.floor(t * 137)).toLocaleString('fr-FR'), 850, 700);
+    c.fillStyle = '#ffb0e0'; c.font = '700 30px "Inter"'; c.fillText('abonnés · en direct', 850, 750);
+    for (let i = 0; i < 6; i++) { const k = ((t * .5 + i / 6) % 1), x = 700 + i * 60, y = 800 - k * 220; c.globalAlpha = 1 - k; c.fillStyle = '#ff5fa8'; c.font = '40px "Inter"'; c.fillText('♥', x, y); } c.globalAlpha = 1;
+    // étagère + plantes + plaque dorée
+    c.fillStyle = '#4a2a3a'; c.fillRect(-100, 900, 420, 22);
+    for (const [x, h] of [[-20, 120], [90, 90], [230, 140]]) { c.fillStyle = '#e8d8e0'; c.fillRect(x - 30, 900 - 60, 60, 60); trait(c, 3); c.strokeRect(x - 30, 840, 60, 60);
+      c.fillStyle = '#4e9a6a'; for (let i = 0; i < 5; i++) { c.beginPath(); c.ellipse(x + (i - 2) * 14, 840 - h * .5, 14, h * .5, (i - 2) * .3 + Math.sin(t + i) * .03, 0, 7); c.fill(); } }
+    // ring light sur trépied
+    const rx = 200, ry = 740; trait(c, 8, '#1a1a22'); c.beginPath(); c.moveTo(rx, ry + 180); c.lineTo(rx, 1380); c.moveTo(rx, 1380); c.lineTo(rx - 90, 1480); c.moveTo(rx, 1380); c.lineTo(rx + 90, 1480); c.stroke();
+    c.save(); c.globalCompositeOperation = 'screen'; const rg = c.createRadialGradient(rx, ry, 100, rx, ry, 420); rg.addColorStop(0, 'rgba(255,240,250,.55)'); rg.addColorStop(1, 'rgba(255,200,240,0)'); c.fillStyle = rg; c.fillRect(rx - 420, ry - 420, 840, 840); c.restore();
+    trait(c, 34, '#fff6fc'); c.shadowColor = '#ffd0f0'; c.shadowBlur = 50; c.beginPath(); c.arc(rx, ry, 160, 0, 7); c.stroke(); c.shadowBlur = 0; trait(c, 4, '#c8b0c8'); c.beginPath(); c.arc(rx, ry, 178, 0, 7); c.arc(rx, ry, 142, 0, 7); c.stroke();
+    // sol brillant
+    const so = c.createLinearGradient(0, 1400, 0, H); so.addColorStop(0, '#3a1a4e'); so.addColorStop(1, '#12081c'); c.fillStyle = so; c.fillRect(-300, 1400, W + 600, H);
+    c.save(); c.globalAlpha = .25; c.fillStyle = '#ff7ad0'; c.fillRect(300, 1420, 480, 6); c.fillStyle = '#fff'; c.beginPath(); c.ellipse(rx, 1560, 160, 26, 0, 0, 7); c.fill(); c.restore();
+    trait(c, 2, 'rgba(255,150,220,.12)'); c.beginPath(); for (let i = -10; i <= 10; i++) { c.moveTo(540 + i * 60, 1400); c.lineTo(540 + i * 220, H + 40); } c.stroke();
+    // bokeh
+    const rb = rng(77); for (let i = 0; i < 18; i++) { const x = rb() * W, y = (rb() * 1300 + t * 12 * (rb() + .2)) % 1400, r = 10 + rb() * 26;
+      c.fillStyle = `rgba(255,${150 + (i % 3) * 40},230,${.08 + .06 * Math.sin(t * 2 + i)})`; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); }
+  },
   college(c, t, o = {}) {
     ciel(c, [[0, '#7d8fc4'], [.3, '#e0a888'], [.5, '#ffc98a'], [.62, '#ffe2b0']], 1250);
     const so = c.createRadialGradient(880, 620, 10, 880, 620, 600); so.addColorStop(0, 'rgba(255,245,210,.95)'); so.addColorStop(1, 'rgba(255,190,120,0)'); c.fillStyle = so; c.fillRect(-300, 0, W + 600, 1300);
