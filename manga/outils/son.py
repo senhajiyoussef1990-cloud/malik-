@@ -96,7 +96,8 @@ for a, t0, t1 in segs:
     m = m[:int((d + .8) * SR)]; m *= np.minimum(1, np.minimum(np.arange(len(m)) / (.25 * SR), (len(m) - np.arange(len(m))) / (.8 * SR)))
     place(musique, m, t0)
 # la musique baisse quand quelqu'un parle
-lisse = np.convolve(actif, np.ones(int(.25 * SR)) / int(.25 * SR), 'same')
+_k = int(.25 * SR); _c = np.concatenate([[0], np.cumsum(actif, dtype=float)]); _i = np.arange(len(actif)) - _k // 2  # moyenne glissante (= convolve 'same', en O(n))
+lisse = (_c[np.clip(_i + _k, 0, len(actif))] - _c[np.clip(_i, 0, len(actif))]) / _k
 musique *= 1 - .55 * np.clip(lisse, 0, 1)
 
 # ---------- bruitages ----------

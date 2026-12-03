@@ -57,6 +57,13 @@ RECAPS = {
      planche('r02', V("Sylvie a dit non. Mais le lendemain, Léa avait disparu. Et Victor a appelé ma mère.", '[tense, quick]'), [
         case(H2[0], 0, 'pont', [[0, 540, 1100, 1.4]], [A('RAYAN', 'choc', 540, 1830, pose='genoux')], dx=-1),
         case(H2[1], 2.2, 'cuisineNuitSol', [[0, 560, 1000, 2.2]], [A('NADIA', 'choc', 560, 1790, pose='telephone')], dy=1, focus=True, onomato='ゴゴゴ')])],
+ 9: [planche('r01', V("Léa était vivante. J'ai tendu un piège à Victor : le carnet, samedi, à son gala. Sa dernière chance."), [
+        case(H3[0], 0, 'chambre', [[0, 540, 1000, 1.9]], [A('RAYAN', 'sourireTriste', 540, 1810, pose='regardeTel')], dx=-1),
+        case(H3[1], 1.6, 'seminaire', [[0, 600, 1060, 1.25]], [A('RAYAN', 'determine', 380, 1800, pose='presente', regard=1), A('VICTOR', 'sceptique', 720, 1740, pose='brasCroises', regard=-1)], dx=1),
+        case(H3[2], 3.2, 'toit', [[0, 540, 1060, 1.25]], [A('RAYAN', 'joie', 400, 1810, regard=1), A('YANIS', 'sourireTriste', 680, 1800, pose='presente', regard=-1)], dy=1)]),
+     planche('r02', V("Yanis était revenu de notre côté. Du moins, c'est ce que je croyais.", '[tense, quick]'), [
+        case(H2[0], 0, 'seminaire', [[0, 640, 1060, 1.2]], [A('YANIS', 'sombre', 420, 1800, regard=1), A('VICTOR', 'neutre', 780, 1740, pose='brasCroises', regard=-1)], dx=-1),
+        case(H2[1], 2.0, 'seminaire', [[0, 540, 960, 2.4]], [A('VICTOR', 'charme', 540, 1740)], dy=1, focus=True, onomato='ゴゴゴ')])],
 }
 ep = Path(sys.argv[1]); f = ep / 'script.json'; d = json.loads(f.read_text())
 n = d['numero']
