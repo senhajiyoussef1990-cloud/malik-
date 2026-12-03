@@ -6,6 +6,281 @@
  "rythme": 1.18,
  "plans": [
   {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Premier test de Léa : la réciprocité. Je donne à Yanis… et il m'offre l'adresse de la soirée du Cercle.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        600,
+        1000,
+        1.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "persuasif",
+        "x": 640,
+        "y": 1770,
+        "pose": "indexLeve",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "neutre",
+        "x": 400,
+        "y": 1830,
+        "pose": "mainsPoches",
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.6,
+     "scene": {
+      "decor": "rue",
+      "cam": [
+       [
+        0,
+        540,
+        1050,
+        1.35
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "joie",
+        "x": 380,
+        "y": 1820,
+        "pose": "presente",
+        "regard": 1
+       },
+       {
+        "perso": "YANIS",
+        "expr": "joie",
+        "x": 700,
+        "y": 1810,
+        "pose": "presente",
+        "regard": -1
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.2,
+     "scene": {
+      "decor": "rue",
+      "cam": [
+       [
+        0,
+        640,
+        1000,
+        2.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "excite",
+        "x": 640,
+        "y": 1810,
+        "pose": "indexLeve",
+        "regard": -1
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Mais devant le collège de ma sœur, Yanis distribuait les invitations. Même à ma mère.",
+    "jeu": "[tense, quick]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       980
+      ],
+      [
+       30,
+       1080
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "college",
+      "cam": [
+       [
+        0,
+        640,
+        1060,
+        1.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "DURAND",
+        "expr": "joie",
+        "x": 420,
+        "y": 1830,
+        "pose": "presente",
+        "regard": 1
+       },
+       {
+        "perso": "YANIS",
+        "expr": "charme",
+        "x": 780,
+        "y": 1820,
+        "pose": "presente",
+        "regard": -1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1120
+      ],
+      [
+       1050,
+       1020
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.2,
+     "scene": {
+      "decor": "college",
+      "cam": [
+       [
+        0,
+        560,
+        1000,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "choc",
+        "x": 540,
+        "y": 1840
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true,
+     "onomato": "ゴゴゴ"
+    }
+   ]
+  },
+  {
    "id": "p01",
    "plan": "scene",
    "decor": "toit",

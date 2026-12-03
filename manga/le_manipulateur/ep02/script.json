@@ -3,8 +3,284 @@
  "numero": 2,
  "titre": "La fille sous le pont",
  "suivant": "Épisode 3 : Le premier test",
- "rythme": 1.12,
+ "rythme": 1.18,
  "plans": [
+  {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Mon meilleur ami m'a emmené à un séminaire. Victor m'a promis de doubler l'argent de ma mère.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "rue",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        1.35
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "persuasif",
+        "x": 650,
+        "y": 1810,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "sceptique",
+        "x": 330,
+        "y": 1790,
+        "pose": "brasCroises",
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.4,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        1.5
+       ],
+       [
+        3,
+        540,
+        980,
+        1.65
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 540,
+        "y": 1720,
+        "pose": "brasOuverts"
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1040,
+        1.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "ebloui",
+        "x": 540,
+        "y": 1790,
+        "pose": "signe"
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Dix-huit mille euros. Envolés. Et puis ce message : « Tu veux savoir comment il t'a eu ? »",
+    "jeu": "[bitter, quick]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       980
+      ],
+      [
+       30,
+       1080
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "cuisineNuitSol",
+      "cam": [
+       [
+        0,
+        560,
+        1080,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "NADIA",
+        "expr": "triste",
+        "x": 620,
+        "y": 1790,
+        "pose": "mainsBouche"
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "honte",
+        "x": 380,
+        "y": 1810,
+        "pose": "teteBasse",
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1120
+      ],
+      [
+       1050,
+       1020
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.2,
+     "scene": {
+      "decor": "chambre",
+      "cam": [
+       [
+        0,
+        540,
+        1040,
+        1.5
+       ],
+       [
+        3,
+        540,
+        1000,
+        1.7
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "choc",
+        "x": 540,
+        "y": 1810,
+        "pose": "regardeTel"
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true
+    }
+   ]
+  },
   {
    "id": "p01",
    "plan": "scene",

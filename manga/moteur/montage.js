@@ -26,6 +26,20 @@ function sousTitre(c, p, k) {
   });
   c.restore();
 }
+// « Précédemment… » : image désaturée, bandeau rouge, petite barre de retour en arrière
+function bandeauRecap(c, t, k, p) {
+  c.save(); c.globalCompositeOperation = 'saturation'; c.fillStyle = 'rgba(128,128,128,.55)'; c.fillRect(0, 0, W, H); c.restore();
+  c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = 'rgba(255,225,190,.35)'; c.fillRect(0, 0, W, H); c.restore();
+  const a = easeOut(seg(t, .1, .5));
+  c.save(); c.translate((1 - a) * -700, 0);
+  c.fillStyle = '#d02a40'; c.beginPath(); c.moveTo(0, 70); c.lineTo(640, 70); c.lineTo(590, 150); c.lineTo(0, 150); c.fill();
+  c.fillStyle = '#fff'; c.font = '900 52px "Inter", sans-serif'; c.textAlign = 'left'; c.fillText('PRÉCÉDEMMENT…', 50, 130);
+  c.restore();
+  if (Math.floor(t * 2) % 2 === 0) { c.fillStyle = '#ff3344'; c.beginPath(); c.arc(1000, 110, 16, 0, 7); c.fill(); }
+  c.fillStyle = 'rgba(255,255,255,.85)'; c.font = '800 34px "Inter"'; c.textAlign = 'right'; c.fillText('◀◀', 970, 122);
+  // lignes de balayage façon cassette
+  c.fillStyle = 'rgba(0,0,0,.08)'; for (let y = (t * 120) % 8; y < H; y += 8) c.fillRect(0, y, W, 2);
+}
 function dessiner(t) {
   const c = ctx; c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'none'; c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
   const plans = EPISODE.plans;
@@ -53,6 +67,7 @@ function dessiner(t) {
   if (t > EPISODE.duree - .6) { c.fillStyle = `rgba(0,0,0,${seg(t, EPISODE.duree - .6, EPISODE.duree)})`; c.fillRect(0, 0, W, H); }
   etalonnage(c, cv);
   grainPapier(c, .08);
+  if (p.recap) bandeauRecap(c, t, k, p);
   sousTitre(c, p, k);
 }
 window.dessiner = dessiner; window.charger = charger;

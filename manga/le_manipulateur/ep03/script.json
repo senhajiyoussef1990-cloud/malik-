@@ -3,8 +3,290 @@
  "numero": 3,
  "titre": "Le premier test",
  "suivant": "Épisode 4 : L'ami",
- "rythme": 1.12,
+ "rythme": 1.18,
  "plans": [
+  {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Sous le pont, j'ai rencontré Léa. Elle a travaillé pour Victor. Elle m'a montré comment il m'avait eu.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        420,
+        1000,
+        1.35
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "neutre",
+        "x": 300,
+        "y": 1760,
+        "pose": "brasCroises",
+        "regard": 1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "choc",
+        "x": 640,
+        "y": 1830,
+        "pose": "sursaut",
+        "regard": -1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.5,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1050,
+        1.45
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "charme",
+        "x": 640,
+        "y": 1760,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "DURAND",
+        "expr": "excite",
+        "x": 360,
+        "y": 1780,
+        "regard": 1
+       }
+      ]
+     },
+     "dx": 1,
+     "nb": true
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.0,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        2.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1770,
+        "pose": "indexLeve"
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et là, elle m'a montré une photo. Yanis… avec Victor.",
+    "jeu": "[low, tense]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       980
+      ],
+      [
+       30,
+       1080
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1050,
+        1.25
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 700,
+        "y": 1720,
+        "regard": -1,
+        "contacts": [
+         {
+          "de": 0,
+          "a": 9,
+          "vers": "YANIS",
+          "ou": "epaule",
+          "main": "g"
+         }
+        ]
+       },
+       {
+        "perso": "YANIS",
+        "expr": "joie",
+        "x": 430,
+        "y": 1760,
+        "pose": "indexLeve",
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1120
+      ],
+      [
+       1050,
+       1020
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.0,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "choc",
+        "x": 540,
+        "y": 1830
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true,
+     "onomato": "ドン"
+    }
+   ]
+  },
   {
    "id": "p01",
    "plan": "scene",

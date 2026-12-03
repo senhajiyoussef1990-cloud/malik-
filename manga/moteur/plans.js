@@ -243,7 +243,7 @@ const PLANS = {
       if (k.focus) lignesFocus(c, 540, 960, 380, 120, 1 + Math.floor(X.t * 15) % 3, 'rgba(0,0,0,.7)');
       c.restore();
       poly(c, pts); trait(c, 10); c.stroke(); c.restore();
-      if (k.onomato) { c.globalAlpha = ap; onomato(c, k.onomato, k.onomato_xy[0], k.onomato_xy[1], 100, -.1, '#fff', ENCRE); c.globalAlpha = 1; }
+      if (k.onomato) { c.globalAlpha = ap; onomato(c, k.onomato, (k.onomato_xy || [880, pts[0][1] + 160])[0], (k.onomato_xy || [880, pts[0][1] + 160])[1], 100, -.1, '#fff', ENCRE); c.globalAlpha = 1; }
     }
   },
   toitLarge(c, X, nuit = false) {
