@@ -335,21 +335,43 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
     if (loin) { c.save(); c.globalCompositeOperation = 'source-atop'; c.restore(); }
   };
   const jambe = (k, J) => {
-    const H0 = [bassin[0] + (prof ? -k * 6 : k * G.hanche * lar), bassin[1]];
+    const H0 = [bassin[0] + (prof ? -k * 6 : k * G.hanche * .8 * lar), bassin[1]];
     const d1 = dirA(J[0]), d2 = dirA(J[0] + J[1]);
     const K = [H0[0] + d1[0] * Lc * J[2], H0[1] + d1[1] * Lc * J[2]];
     return { H0, K, A: [K[0] + d2[0] * Lt * J[3], K[1] + d2[1] * Lt * J[3]] };
   };
   const jD = jambe(1, pose.jd), jG = jambe(-1, pose.jg);
   const dessineJambe = j => { membre(c, j.H0, j.K, j.A, G.rJ, G.rJ * .78, G.rJ * .6, B_.jupe ? C.peau : B_.pant, B_.jupe ? C.ombre : alpha(ENCRE, .92), B_.jupe ? C.peau : B_.pant, { type: 'jambe', tissu: !B_.jupe }); pied(c, j.A, prof ? sens : (dos ? 0 : sens * .4), B_); };
+  const dessineBassin = () => {
+    if (B_.jupe || (prof && (PANS[C.tenue] || 30) > 80)) return;
+    const hw = (G.hanche * .8 + G.rJ * 1.02) * (prof ? 1 : lar), y0 = bassin[1] - 46, bx = bassin[0];
+    c.beginPath();
+    if (prof) { const r = G.rJ * 1.1, ar = -sens; // de profil : hanche + fesse vers l'arrière
+      c.moveTo(bx + sens * r, y0); c.bezierCurveTo(bx + sens * (r + 6), y0 + 40, bx + sens * (r + 2), y0 + 80, bx + sens * r * .7, y0 + 110);
+      c.lineTo(bx + ar * r * .8, y0 + 112); c.bezierCurveTo(bx + ar * (r + 10), y0 + 92, bx + ar * (r + 8), y0 + 30, bx + ar * r, y0); c.closePath();
+    } else {
+      const dD = dirA(pose.jd[0]), dG = dirA(pose.jg[0]), q = 64;
+      const QD = [jD.H0[0] + dD[0] * q, jD.H0[1] + dD[1] * q], QG = [jG.H0[0] + dG[0] * q, jG.H0[1] + dG[1] * q];
+      const rq = G.rJ * .98;
+      c.moveTo(bx - hw, y0);
+      c.bezierCurveTo(bx - hw - 5, y0 + 30, QG[0] - rq - 4, QG[1] - 30, QG[0] - rq, QG[1]);
+      c.lineTo(QG[0] + rq, QG[1]);
+      c.quadraticCurveTo(bx, bassin[1] + G.rJ * .2, QD[0] - rq, QD[1]);
+      c.lineTo(QD[0] + rq, QD[1]);
+      c.bezierCurveTo(QD[0] + rq + 4, QD[1] - 30, bx + hw + 5, y0 + 30, bx + hw, y0); c.closePath();
+    }
+    c.fillStyle = B_.pant; c.fill();
+    trait(c, 4); c.stroke();
+    if (!prof) { trait(c, 2.2, 'rgba(255,255,255,.12)'); c.beginPath(); c.moveTo(bx, y0 + 20); c.quadraticCurveTo(bx + 2, bassin[1] + 6, bx, bassin[1] + G.rJ * .1); c.stroke(); }
+  };
   // ---- torse ----
   const e = G.epaule, h = G.hanche, L = G.tronc, pan = PANS[C.tenue] || 30, flot = Math.sin(t * 3) * 6 * (1 + (o.vent || 0) * 3);
   const torse = () => {
     c.beginPath(); c.moveTo(-e * .42, -4);
     c.bezierCurveTo(-e * .8, 0, -e - 10, 6, -e - 6, 40);
-    c.bezierCurveTo(-e - 2, L * .45, -e * .82, L * .7, -h - 14, L);
-    c.lineTo(-h - 14 - pan * .22 + flot * (pan / 250), L + pan); c.lineTo(h + 14 + pan * .22 + flot * (pan / 250), L + pan);
-    c.lineTo(h + 14, L); c.bezierCurveTo(e * .82, L * .7, e + 2, L * .45, e + 6, 40);
+    c.bezierCurveTo(-e - 2, L * .45, -e * .86, L * .72, -h - 24, L);
+    c.lineTo(-h - 24 - pan * .22 + flot * (pan / 250), L + pan); c.lineTo(h + 24 + pan * .22 + flot * (pan / 250), L + pan);
+    c.lineTo(h + 24, L); c.bezierCurveTo(e * .86, L * .72, e + 2, L * .45, e + 6, 40);
     c.bezierCurveTo(e + 10, 6, e * .8, 0, e * .42, -4); c.closePath();
   };
   const dessineTorse = () => {
@@ -399,13 +421,13 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
   if (dessineCorps) {
     if (orient === 'face') {
       enTete(() => { const H_ = COIFFURES[C.coiffure]; c.save(); c.translate(P.tourne * 10, 0); H_.arriere(c, P); c.fillStyle = C.chev[1]; c.fill(); trait(c, 5); c.stroke(); c.restore(); });
-      dessineJambe(jG); dessineJambe(jD);
+      dessineJambe(jG); dessineJambe(jD); dessineBassin();
       if (B_.jupe) { c.beginPath(); c.moveTo(-G.hanche - 22, bassin[1] - 30); c.lineTo(G.hanche + 22, bassin[1] - 30); c.lineTo(jD.K[0] + 30, jD.K[1] - 20); c.lineTo(jG.K[0] - 30, jG.K[1] - 20); c.closePath(); c.fillStyle = T.colO; c.fill(); trait(c, 4); c.stroke(); }
       dessineCou(); dessineTorse(); dessineEcharpe(); dessineSac();
       enTete(() => tete(c, P));
     } else if (dos) {
       if (T.echarpe) dessineEcharpe();
-      dessineJambe(jG); dessineJambe(jD);
+      dessineJambe(jG); dessineJambe(jD); dessineBassin();
       if (B_.jupe) { c.beginPath(); c.moveTo(-G.hanche - 22, bassin[1] - 30); c.lineTo(G.hanche + 22, bassin[1] - 30); c.lineTo(jD.K[0] + 30, jD.K[1] - 20); c.lineTo(jG.K[0] - 30, jG.K[1] - 20); c.closePath(); c.fillStyle = T.colO; c.fill(); trait(c, 4); c.stroke(); }
       dessineCou(); dessineTorse(); dessineSac();
       enTete(() => teteDos(c, P));
@@ -413,7 +435,7 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
       if (dessineBras) { c.save(); c.filter = 'brightness(.72)'; dessineBrasUn(bLoin, mLoin, true); c.restore(); }
       enTete(() => { c.scale(sens, 1); profilCheveux(c, P, 'arriere'); });
       c.save(); c.filter = 'brightness(.75)'; dessineJambe(sens > 0 ? jG : jD); c.restore();
-      dessineJambe(sens > 0 ? jD : jG);
+      dessineJambe(sens > 0 ? jD : jG); dessineBassin();
       if (B_.jupe) { const k1 = jD.K, k2 = jG.K; c.beginPath(); c.moveTo(-40, bassin[1] - 30); c.lineTo(40, bassin[1] - 30); c.lineTo(Math.max(k1[0], k2[0]) + 30, k1[1] - 20); c.lineTo(Math.min(k1[0], k2[0]) - 30, k1[1] - 20); c.closePath(); c.fillStyle = T.colO; c.fill(); trait(c, 4); c.stroke(); }
       dessineCou(); dessineTorse(); dessineSac(); dessineEcharpe();
       enTete(() => { c.scale(sens, 1); P.tourne = 0; teteProfil(c, P); });
