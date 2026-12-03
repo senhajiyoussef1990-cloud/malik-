@@ -98,32 +98,78 @@ function gesticule(pose, parle, t) { // bras qui accompagnent la parole
   return p;
 }
 
-const PLANS = {
-  scene(c, X) {
-    const p = X.plan, ecl = ECLAIRAGE[p.decor] || [0, '255,255,255', 0];
-    const [cx, cy, z, roulis = 0] = camScene(p.cam, X.k);
-    c.save();
-    if (p.effet === 'focus' || p.secousse) secousse(c, p.secousse || 4, X.t);
-    const hx = bruit(X.t * .7, 11) * 5, hy = bruit(X.t * .6, 23) * 4;
-    c.translate(540, 960); c.rotate(roulis); c.scale(z, z); c.translate(-cx + hx, -cy + hy);
-    decorFlou(c, p.decor, X.t, p.flou ?? 1.2);
-    if (p.effet === 'ombre') { c.fillStyle = 'rgba(10,5,30,.4)'; c.fillRect(-600, -600, W + 1200, H + 1200); }
-    if (p.effet === 'vitesse') lignesVitesse(c, X.t, 3, 'rgba(255,255,255,.3)');
-    const qui = p.voix && !p.voix.off ? p.voix.perso : null;
-    const ordre = p.acteurs.map(a => [a, evalActeur(a, X.k)]).sort((u, v) => u[1].y - v[1].y);
-    for (const [a, v] of ordre) {
-      const parle = a.perso === qui ? X.parle : 0;
-      personnage(c, a.perso, v.expr, v.x, v.y, v.s, X.k + (a.perso.charCodeAt(0) % 5), gesticule(v.pose, parle, X.t), { sens: v.sens, parle, vent: ecl[2] + (a.vent || 0), lumiere: ecl[0] * .7, lumiereCol: ecl[1], tourne: a.tourne, extra: a.extra });
-    }
-    if (p.effet === 'focus') lignesFocus(c, cx, cy, 420 / z, 150, 1 + Math.floor(X.t * 15) % 3, 'rgba(20,5,30,.5)');
-    if (p.effet === 'etoiles') etincelles(c, X.t, 14, 5, '#fff6b0');
-    c.restore();
-    if (p.effet === 'larmes') { c.fillStyle = 'rgba(40,60,140,.18)'; c.fillRect(0, 0, W, H); }
-    if (p.effet === 'ombre') vignette(c, .7, '10,5,30');
-    if (p.onomato) { const a = seg(X.k, .3, .6); c.globalAlpha = a; onomato(c, p.onomato, p.onomatoX || 200, 520, 110, -.1, '#fff', ENCRE); c.globalAlpha = 1; }
-    vignette(c, .3);
-  },
+// cibles des contacts (main sur l'épaule, étreinte…)
+function ciblesContact(ct, moi, lui) {
+  const s = lui.s, pres = (Math.abs(lui.epD[0] - moi.cou[0]) < Math.abs(lui.epG[0] - moi.cou[0])) ? lui.epD : lui.epG;
+  if (ct.ou === 'epaule') { const p = [pres[0], pres[1] + 6 * s]; return ct.main === 'g' ? { g: p } : { d: p }; }
+  // étreinte : les deux mains dans le dos de l'autre
+  return { d: [lui.epD[0] + 6 * s, lui.dos[1] + 50 * s], g: [lui.epG[0] - 6 * s, lui.dos[1] + 40 * s] };
+}
+function dessineScene(c, p, X, enCase) {
+  const ecl = ECLAIRAGE[p.decor] || [0, '255,255,255', 0];
+  const [cx, cy, z, roulis = 0] = camScene(p.cam, X.k);
+  c.save();
+  if (p.effet === 'focus' || p.secousse) secousse(c, p.secousse || 4, X.t);
+  const hx = bruit(X.t * .7, 11) * 5, hy = bruit(X.t * .6, 23) * 4;
+  c.translate(540, 960); c.rotate(roulis); c.scale(z, z); c.translate(-cx + hx, -cy + hy);
+  decorFlou(c, p.decor, X.t, p.flou ?? 1.2);
+  if (p.effet === 'ombre') { c.fillStyle = 'rgba(10,5,30,.4)'; c.fillRect(-600, -600, W + 1200, H + 1200); }
+  if (p.effet === 'vitesse') lignesVitesse(c, X.t, 3, 'rgba(255,255,255,.3)');
+  const qui = p.voix && !p.voix.off ? p.voix.perso : null;
+  const ambi = a => ({ vent: ecl[2] + (a.vent || 0), lumiere: ecl[0] * .7, lumiereCol: ecl[1], tourne: a.tourne, extra: a.extra, sac: a.sac });
+  const tA = a => X.k + (a.perso.charCodeAt(0) % 5);
+  const L = p.acteurs.map(a => { const v = evalActeur(a, X.k); return { a, v, parle: a.perso === qui ? X.parle : 0 }; });
+  for (const e of L) { e.pose = gesticule(e.v.pose, e.parle, X.t); e.r = personnage(c, e.a.perso, e.v.expr, e.v.x, e.v.y, e.v.s, tA(e.a), e.pose, { sens: e.v.sens, orient: e.v.orient, mesure: true }); }
+  const par = Object.fromEntries(L.map(e => [e.a.perso, e]));
+  for (const e of L) for (const ct of e.a.contacts || []) {
+    const k = easeInOut(seg(X.k, ct.de, ct.de + .35)) * (1 - seg(X.k, (ct.a ?? 99) - .3, ct.a ?? 99)); if (k <= 0 || !par[ct.vers]) continue;
+    e.ik = { ...ciblesContact(ct, e.r, par[ct.vers].r), k, coude: ct.coude }; if (ct.dessus) e.dessus = true;
+  }
+  L.sort((u, v) => u.v.y - v.v.y);
+  const dessine = (e, parties) => personnage(c, e.a.perso, e.v.expr, e.v.x, e.v.y, e.v.s, tA(e.a), e.pose, { sens: e.v.sens, orient: e.v.orient, ecrase: e.v.ecrase, parle: e.parle, ik: e.ik, parties, ...ambi(e.a) });
+  for (const e of L) dessine(e, e.dessus ? 'corps' : 'tout');
+  for (const e of L) if (e.dessus) dessine(e, 'bras');
+  // objets (téléphone qui tombe…)
+  for (const ob of p.objets || []) {
+    const e = par[ob.acteur]; if (!e || X.k < ob.lache) continue;
+    const v0 = evalActeur(e.a, ob.lache), r0 = personnage(c, e.a.perso, v0.expr, v0.x, v0.y, v0.s, ob.lache, v0.pose, { sens: v0.sens, orient: v0.orient, mesure: true });
+    const m0 = ob.main === 'g' ? r0.mainG : r0.mainD, dt = X.k - ob.lache, g = 2600, vy0 = -260;
+    const tSol = (-vy0 + Math.sqrt(vy0 * vy0 + 2 * g * (ob.sol - m0[1]))) / g;
+    let yy, rotA, xx = m0[0] + (ob.vx ?? -90) * Math.min(dt, tSol + .2);
+    if (dt < tSol) { yy = m0[1] + vy0 * dt + .5 * g * dt * dt; rotA = dt * 9; }
+    else { const b = dt - tSol, rb = Math.max(0, Math.sin(Math.min(b, .28) / .28 * Math.PI)) * 40; yy = ob.sol - rb; rotA = tSol * 9 + Math.min(b, .28) * 6; }
+    c.save(); c.translate(xx, yy); c.rotate(dt < tSol + .28 ? rotA : Math.PI / 2 + .1); c.fillStyle = '#16161e'; c.beginPath(); c.roundRect(-16, -30, 32, 60, 6); c.fill(); trait(c, 3); c.stroke(); c.fillStyle = '#7fd0ff'; c.fillRect(-12, -25, 24, 50); c.restore();
+    if (dt >= tSol && dt < tSol + .3 && !enCase) onomato(c, ob.son || 'ガシャ', xx + 40, ob.sol - 140, 70, -.15, '#fff', ENCRE);
+  }
+  if (p.effet === 'focus') lignesFocus(c, cx, cy, 420 / z, 150, 1 + Math.floor(X.t * 15) % 3, 'rgba(20,5,30,.5)');
+  if (p.effet === 'etoiles') etincelles(c, X.t, 14, 5, '#fff6b0');
+  c.restore();
+  if (p.effet === 'larmes') { c.fillStyle = 'rgba(40,60,140,.18)'; c.fillRect(0, 0, W, H); }
+  if (p.effet === 'ombre' && !enCase) vignette(c, .7, '10,5,30');
+  if (p.onomato && !enCase) { const a = seg(X.k, .3, .6); c.globalAlpha = a; onomato(c, p.onomato, p.onomatoX || 200, 520, 110, -.1, '#fff', ENCRE); c.globalAlpha = 1; }
+}
 
+const PLANS = {
+  scene(c, X) { dessineScene(c, X.plan, X); vignette(c, .3); },
+  // planche manga : chaque case est une mini-scène animée
+  planche(c, X) {
+    const p = X.plan;
+    c.fillStyle = '#f3efe6'; c.fillRect(0, 0, W, H); trame(c, .06);
+    for (const k of p.cases) {
+      const ap = easeOut(seg(X.k, k.debut || 0, (k.debut || 0) + .3)); if (ap <= 0) continue;
+      const pts = k.poly, cxp = pts.reduce((u, q) => u + q[0], 0) / pts.length, cyp = pts.reduce((u, q) => u + q[1], 0) / pts.length;
+      c.save(); c.translate((k.dx || 0) * (1 - ap) * 1100, (k.dy || 0) * (1 - ap) * 900);
+      poly(c, pts); c.save(); c.clip();
+      c.translate(cxp - 540, cyp - 960);
+      dessineScene(c, { ...p, ...k.scene, voix: p.voix, objets: k.scene.objets }, X, true);
+      if (k.nb) { c.globalCompositeOperation = 'saturation'; c.fillStyle = '#000'; c.fillRect(-500, -500, W + 1000, H + 1000); c.globalCompositeOperation = 'source-over'; trame(c, .1, -500, -500, W + 1000, H + 1000); }
+      if (k.vitesse) lignesVitesse(c, X.t, 5, 'rgba(255,255,255,.5)');
+      if (k.focus) lignesFocus(c, 540, 960, 380, 120, 1 + Math.floor(X.t * 15) % 3, 'rgba(0,0,0,.7)');
+      c.restore();
+      poly(c, pts); trait(c, 10); c.stroke(); c.restore();
+      if (k.onomato) { c.globalAlpha = ap; onomato(c, k.onomato, k.onomato_xy[0], k.onomato_xy[1], 100, -.1, '#fff', ENCRE); c.globalAlpha = 1; }
+    }
+  },
   toitLarge(c, X, nuit = false) {
     const zoom = lerp(1, 1.16, easeInOut(seg(X.k, 0, X.d)));
     const dec = nuit ? 'toitNuit' : 'toit';
