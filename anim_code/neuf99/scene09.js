@@ -3,8 +3,8 @@ const A = L.s16a, DUREE = (typeof GRILLE !== "undefined" ? GRILLE : Math.max(A[0
 function logo(cc, t) {
   cc.fillStyle = GRIS.noir; cc.fillRect(0, 0, W, H);
   for (let k = 0; k < 24; k++) { const a = k * Math.PI / 12 + t * .15; cc.fillStyle = k % 2 ? 'rgba(255,255,255,.07)' : 'rgba(0,0,0,0)'; cc.beginPath(); cc.moveTo(540, 405); cc.arc(540, 405, 900, a, a + Math.PI / 12); cc.fill(); }   // rayons
-  ink(cc, 6, GRIS.blanc); cc.strokeRect(330, 330, 420, 210);
-  cc.save(); cc.textAlign = 'center'; cc.fillStyle = GRIS.blanc; cc.font = 'bold 46px Georgia'; cc.fillText('NE SUIS PAS', 540, 392); cc.fillText('LES MOUTONS', 540, 452);
+
+  cc.save(); cc.textAlign = 'center'; cc.fillStyle = GRIS.blanc; cc.font = 'bold 40px Georgia'; cc.fillText('NE SUIS PAS', 540, 392); cc.fillText('LES MOUTONS', 540, 452);
   cc.font = 'italic 24px Georgia'; cc.fillText('pense par toi-même', 540, 510); cc.restore();
   for (const sd of [-1, 1]) etoile(cc, 540 + sd * 165, 270, 14);
 }
