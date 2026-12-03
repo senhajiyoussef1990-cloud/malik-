@@ -1,4 +1,4 @@
-# LE MANIPULATEUR — calendrier de publication
+# PsychoSaga · LE MANIPULATEUR — calendrier de publication
 
 Un épisode par jour à 19 h (heure de Paris), rappel 1 h avant. Fichier à importer : `CALENDRIER_PUBLICATION.ics`.
 
