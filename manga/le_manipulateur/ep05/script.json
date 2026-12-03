@@ -1,0 +1,1123 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 5,
+ "titre": "L'invitation",
+ "suivant": "Épisode 6 : Double jeu",
+ "rythme": 1.18,
+ "plans": [
+  {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Yanis défend Victor, même face aux preuves. C'est la dissonance cognitive.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "toit",
+      "cam": [
+       [
+        0,
+        520,
+        1050,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "determine",
+        "x": 380,
+        "y": 1810,
+        "pose": "brasOuverts",
+        "regard": 1
+       },
+       {
+        "perso": "YANIS",
+        "expr": "sombre",
+        "x": 700,
+        "y": 1800,
+        "pose": "poingsSerres",
+        "regard": -1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.5,
+     "scene": {
+      "decor": "toit",
+      "cam": [
+       [
+        0,
+        600,
+        1000,
+        2.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "persuasif",
+        "x": 600,
+        "y": 1800,
+        "pose": "brasCroises"
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.0,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        600,
+        1060,
+        1.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "ruse",
+        "x": 640,
+        "y": 1770,
+        "pose": "indexLeve",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "inquiet",
+        "x": 400,
+        "y": 1830,
+        "regard": 1
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Alors je suis allé à la soirée du Cercle. Et Victor connaissait mon prénom.",
+    "jeu": "[tense, quick]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       980
+      ],
+      [
+       30,
+       1080
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        640,
+        1060,
+        1.15
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "inquiet",
+        "x": 420,
+        "y": 1800,
+        "pose": "sursaut",
+        "regard": 1
+       },
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 860,
+        "y": 1740,
+        "pose": "mainsPoches",
+        "regard": -1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1120
+      ],
+      [
+       1050,
+       1020
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        960,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1740
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true,
+     "onomato": "ゴゴゴ"
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Viens. Marchons un peu, tous les deux.",
+    "jeu": "[warm, smooth]"
+   }
+  },
+  {
+   "id": "p02",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Sa main sur mon épaule. Exactement comme sur la photo de Yanis.",
+    "jeu": "[tense inner voice]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     520,
+     1080,
+     1.1
+    ],
+    [
+     4.5,
+     600,
+     1040,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 300,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        560,
+        1800
+       ],
+       110,
+       "repos"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": 520,
+     "y": 1740,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        780,
+        1740
+       ],
+       110,
+       "repos"
+      ]
+     ],
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 0.3,
+       "a": 9,
+       "vers": "RAYAN",
+       "ou": "epaule",
+       "main": "g"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p02b",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Je te l'avais dit, frère ! Il t'aime bien !",
+    "jeu": "[excited, from afar]"
+   },
+   "cam": [
+    [
+     0,
+     700,
+     1060,
+     1.2
+    ],
+    [
+     3,
+     720,
+     1040,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 800,
+     "y": 1790,
+     "pose": "signe",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 420,
+     "y": 1800,
+     "pose": "repos",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "persuasif",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Tu as perdu de l'argent avec nous. Je le sais. Et ça me désole, sincèrement.",
+    "jeu": "[gentle, caring, fake]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ah ouais ? Sincèrement ?",
+    "jeu": "[cold, sarcastic]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Je te présente Ferrand. Il s'occupe de la sécurité du Cercle.",
+    "jeu": "[calm, amused]"
+   },
+   "cam": [
+    [
+     0,
+     620,
+     1060,
+     1.1
+    ],
+    [
+     4,
+     680,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 360,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": 620,
+     "y": 1740,
+     "pose": "presente",
+     "regard": -1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 1200,
+     "y": 1790,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        880,
+        1790
+       ],
+       200,
+       "brasCroises"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "cadrage": "contre",
+   "onomato": "キッ",
+   "duree": 2.2,
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Je cherche des ambassadeurs. Des jeunes qui ont faim. Comme toi.",
+    "jeu": "[smooth, flattering]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Normalement, entrer dans le cercle privé, c'est cinq mille euros.",
+    "jeu": "[casual, matter-of-fact]"
+   },
+   "cam": [
+    [
+     0,
+     520,
+     1060,
+     1.3
+    ],
+    [
+     3.5,
+     520,
+     1020,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "choc",
+     "x": 360,
+     "y": 1800,
+     "pose": "sursaut",
+     "regard": 1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": 640,
+     "y": 1740,
+     "pose": "indexLeve",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "seminaire",
+   "effet": "focus",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Mais pour toi… cinq cents. Et je te rembourse tout ce que tu as perdu. En six mois.",
+    "jeu": "[warm, generous, slow]"
+   }
+  },
+  {
+   "id": "p10b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "YANIS",
+   "expr": "excite",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Accepte ! Moi aussi, il m'a fait ce prix-là !",
+    "jeu": "[enthusiastic, pushing]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "ebloui",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Cinq cents euros. Après cinq mille euros, ça paraissait presque rien. J'ai failli dire oui.",
+    "jeu": "[inner voice, troubled, clearly]",
+    "off": true
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "planche",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Le premier chiffre, c'est le piège. Tout le reste se mesure par rapport à lui.",
+    "jeu": "[cold, memory]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       880
+      ],
+      [
+       30,
+       980
+      ]
+     ],
+     "debut": 0,
+     "dx": -1,
+     "nb": true,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        560,
+        1000,
+        2.0
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "ruse",
+        "x": 560,
+        "y": 1770,
+        "pose": "indexLeve"
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       1020
+      ],
+      [
+       1050,
+       920
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.2,
+     "dy": 1,
+     "focus": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "determine",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je vais réfléchir.",
+    "jeu": "[controlled, firm]"
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "pad": 0.6,
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Réfléchis vite. L'offre s'arrête ce soir.",
+    "jeu": "[smiling, cold]"
+   }
+  },
+  {
+   "id": "p15",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je me suis isolé. Et j'ai écrit à Léa.",
+    "jeu": "[quick, tense]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1100,
+     1.0
+    ],
+    [
+     3,
+     540,
+     1040,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 200,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        540,
+        1800
+       ],
+       260,
+       "regardeTel"
+      ]
+     ],
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "plan": "sms",
+   "ambiance": "tension",
+   "duree": 5.8,
+   "heure": "22:48",
+   "date": "samedi 7 décembre",
+   "expediteur": "L.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    }
+   ],
+   "message": "5 000, puis 500 ? C'est un ancrage.\nNe signe rien. Sors de là.",
+   "signature": "— L."
+  },
+  {
+   "id": "p16b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "effet": "focus",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le prix à cinq mille euros n'avait jamais existé. Il l'avait inventé pour moi.",
+    "jeu": "[inner voice, realizing, cold]",
+    "off": true
+   }
+  },
+  {
+   "id": "p16c",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "duree": 2.8,
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.0
+    ],
+    [
+     2.8,
+     540,
+     1040,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 120,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        700,
+        1800
+       ],
+       260
+      ]
+     ]
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 960,
+     "y": 1790,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 5,
+   "nom": "L'ANCRAGE",
+   "illustration": "ancre",
+   "pad": 1.4,
+   "points": [
+    "Le premier chiffre entendu sert de repère… même s'il est inventé.",
+    "Tout ce qui vient après paraît petit, ou raisonnable.",
+    "Se protéger : « Combien je l'aurais payé sans ce premier chiffre ? »"
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle l'ancrage. Le premier chiffre sert de repère. Après cinq mille euros, cinq cents euros paraît une affaire. Alors que c'est cinq cents de trop.",
+    "jeu": "[calm, explanatory, clearly]",
+    "off": true
+   }
+  },
+  {
+   "id": "p18",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Ton téléphone. Contrôle à la sortie.",
+    "jeu": "[cold, flat]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1060,
+     1.2
+    ],
+    [
+     3.5,
+     560,
+     1020,
+     1.4
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 200,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        420,
+        1800
+       ],
+       240,
+       "sursaut"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 720,
+     "y": 1790,
+     "pose": "brasCroises",
+     "pistes": [
+      [
+       1.2,
+       "presente"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Pourquoi ?",
+    "jeu": "[nervous]"
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Règle du Cercle. Personne n'enregistre rien.",
+    "jeu": "[cold, slow]"
+   }
+  },
+  {
+   "id": "p21",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "duree": 3.2,
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 1.6
+    }
+   ],
+   "cam": [
+    [
+     0,
+     560,
+     1040,
+     1.4
+    ],
+    [
+     3.2,
+     600,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 420,
+     "y": 1800,
+     "pose": "presente",
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0,
+       "a": 1.2,
+       "vers": "FERRAND",
+       "ou": "main",
+       "main": "d"
+      }
+     ]
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 720,
+     "y": 1790,
+     "pose": "presente",
+     "pistes": [
+      [
+       1.2,
+       "regardeTel"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 5.0,
+   "heure": "23:02",
+   "date": "samedi 7 décembre",
+   "expediteur": "L.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    }
+   ],
+   "message": "Tu es sorti ? Réponds-moi.",
+   "signature": "— L."
+  },
+  {
+   "id": "p23",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Léa… Tiens, tiens. Quelle surprise.",
+    "jeu": "[slow, dangerous, amused]"
+   }
+  },
+  {
+   "id": "p24",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "duree": 2.4
+  },
+  {
+   "id": "p25",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "final": true,
+   "pad": 2.4,
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Victor va être ravi. Ça fait deux ans qu'on la cherche.",
+    "jeu": "[cold smile, menacing]"
+   }
+  },
+  {
+   "id": "p26",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

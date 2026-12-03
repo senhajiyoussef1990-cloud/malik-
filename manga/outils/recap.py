@@ -29,6 +29,20 @@ RECAPS = {
      planche('r02', V("Mais devant le collège de ma sœur, Yanis distribuait les invitations. Même à ma mère.", '[tense, quick]'), [
         case(H2[0], 0, 'college', [[0, 640, 1060, 1.2]], [A('DURAND', 'joie', 420, 1830, pose='presente', regard=1), A('YANIS', 'charme', 780, 1820, pose='presente', regard=-1)], dx=-1),
         case(H2[1], 2.2, 'college', [[0, 560, 1000, 2.4]], [A('RAYAN', 'choc', 540, 1840)], dy=1, focus=True, onomato='ゴゴゴ')])],
+ 5: [planche('r01', V("Yanis défend Victor, même face aux preuves. C'est la dissonance cognitive."), [
+        case(H3[0], 0, 'toit', [[0, 520, 1050, 1.3]], [A('RAYAN', 'determine', 380, 1810, pose='brasOuverts', regard=1), A('YANIS', 'sombre', 700, 1800, pose='poingsSerres', regard=-1)], dx=-1),
+        case(H3[1], 1.5, 'toit', [[0, 600, 1000, 2.2]], [A('YANIS', 'persuasif', 600, 1800, pose='brasCroises')], dx=1),
+        case(H3[2], 3.0, 'pont', [[0, 600, 1060, 1.4]], [A('LEA', 'ruse', 640, 1770, pose='indexLeve', regard=-1), A('RAYAN', 'inquiet', 400, 1830, regard=1)], dy=1)]),
+     planche('r02', V("Alors je suis allé à la soirée du Cercle. Et Victor connaissait mon prénom.", '[tense, quick]'), [
+        case(H2[0], 0, 'seminaire', [[0, 640, 1060, 1.15]], [A('RAYAN', 'inquiet', 420, 1800, pose='sursaut', regard=1), A('VICTOR', 'charme', 860, 1740, pose='mainsPoches', regard=-1)], dx=-1),
+        case(H2[1], 2.0, 'seminaire', [[0, 540, 960, 2.4]], [A('VICTOR', 'ruse', 540, 1740)], dy=1, focus=True, onomato='ゴゴゴ')])],
+ 6: [planche('r01', V("Victor m'a proposé d'entrer dans son cercle. Cinq mille euros… puis cinq cents. L'ancrage."), [
+        case(H3[0], 0, 'seminaire', [[0, 560, 1050, 1.3]], [A('VICTOR', 'charme', 680, 1740, pose='presente', regard=-1), A('RAYAN', 'sceptique', 400, 1800, regard=1)], dx=-1),
+        case(H3[1], 1.6, 'seminaire', [[0, 540, 960, 2.4]], [A('VICTOR', 'persuasif', 540, 1740, pose='indexLeve')], dx=1),
+        case(H3[2], 3.2, 'seminaire', [[0, 540, 980, 2.4]], [A('RAYAN', 'ebloui', 540, 1800)], dy=1)]),
+     planche('r02', V("Mais en sortant, son bras droit a pris mon téléphone. Et il a vu le nom de Léa.", '[tense, quick]'), [
+        case(H2[0], 0, 'seminaire', [[0, 560, 1060, 1.3]], [A('FERRAND', 'sombre', 680, 1790, pose='regardeTel', regard=-1), A('RAYAN', 'inquiet', 400, 1800, regard=1)], dx=-1),
+        case(H2[1], 2.0, 'seminaire', [[0, 540, 980, 2.4]], [A('FERRAND', 'ruse', 540, 1790)], dy=1, focus=True, onomato='ゴゴゴ')])],
 }
 ep = Path(sys.argv[1]); f = ep / 'script.json'; d = json.loads(f.read_text())
 n = d['numero']

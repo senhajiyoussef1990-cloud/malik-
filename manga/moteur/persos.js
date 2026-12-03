@@ -7,6 +7,7 @@ const PERSOS = {
   YANIS: { peau: '#c78a5f', ombre: '#a36a45', chev: ['#ff7a2a', '#c24c16', '#ffb878'], coiffure: 'meches', iris: ['#173210', '#3f8a25', '#b2e87a'], visage: 'homme', tenue: 'hoodie', casquette: true },
   VICTOR: { peau: '#f3d6c0', ombre: '#d6a68e', chev: ['#e6e6f0', '#a2a2ba', '#ffffff'], coiffure: 'plaque', iris: ['#4a2e00', '#d4a017', '#fff3a8'], visage: 'mur', tenue: 'costume', lunettes: true, rides: true },
   LEA: { peau: '#f4dccb', ombre: '#d8ae98', chev: ['#15141f', '#07070d', '#3b3a5a'], coiffure: 'longs', iris: ['#2a0a3a', '#8a3ad0', '#e0b0ff'], visage: 'femme', tenue: 'veste', boucle: true },
+  FERRAND: { peau: '#b07a55', ombre: '#8a5a3c', chev: ['#141218', '#050407', '#4a4a5a'], coiffure: 'plaque', iris: ['#10181c', '#5a7a8a', '#d0e6ee'], visage: 'mur', tenue: 'costumeNoir', barbe: true },
   DURAND: { peau: '#f5d3bc', ombre: '#dca690', chev: ['#9a3b2a', '#62211a', '#d0705a'], coiffure: 'carre', iris: ['#1a2a10', '#4f7a2a', '#b8d888'], visage: 'femme', tenue: 'tailleur' },
 };
 const FORMES = {
@@ -356,6 +357,7 @@ function tete(c, P) {
     trait(c, 4, '#b88a1e'); c.beginPath(); c.moveTo(-12, 16); c.quadraticCurveTo(0, 8, 12, 16); c.moveTo(-136, 10); c.lineTo(-160, 0); c.moveTo(136, 10); c.lineTo(160, 0); c.stroke();
   }
   bouche(c, P);
+  if (C.barbe) { c.fillStyle = alpha(C.chev[1], .85); c.beginPath(); c.moveTo(-46, 228); c.quadraticCurveTo(0, 214, 46, 228); c.quadraticCurveTo(40, 290, 0, 300); c.quadraticCurveTo(-40, 290, -46, 228); c.fill(); c.fillStyle = alpha(C.chev[1], .18); c.beginPath(); c.ellipse(0, 200, 140, 110, 0, .1, Math.PI - .1); c.fill(); }
   if (C.rides) { trait(c, 2.2, alpha(C.ombre, .9)); c.beginPath(); c.moveTo(-50, 140); c.quadraticCurveTo(-62, 170, -54, 200); c.moveTo(50, 140); c.quadraticCurveTo(62, 170, 54, 200); c.stroke(); }
   c.restore();
   if (P.sueur > 0) {
@@ -424,6 +426,7 @@ const TENUES = {
   blouse: { col: '#7fb3d9', colO: '#5a8fbf', liseret: '#b4daf4', interieur: '#7fb3d9', vCol: true, stetho: true, badge: true },
   sweat: { col: '#ffd23f', colO: '#e0a820', liseret: '#fff0a0', interieur: '#ffd23f', capuche: true, cordons: true, epaules: .82, logo: true },
   hoodie: { col: '#3e9b5a', colO: '#2a6e3e', liseret: '#8fe0aa', interieur: '#2a2a2a', capuche: true, chaine: true, zip: true },
+  costumeNoir: { col: '#24242c', colO: '#121218', liseret: '#4a4a5a', interieur: '#2a2a34', revers: true, cravate: '#101014', boutons: true },
   costume: { col: '#4a4e5e', colO: '#303340', liseret: '#8a8fa4', interieur: '#f4f4f8', revers: true, cravate: '#7a1428', boutons: true },
   veste: { col: '#1c1c26', colO: '#0c0c12', liseret: '#5a5a74', interieur: '#5a2a6a', revers: true, cuir: true, zip: true },
   tailleur: { col: '#6a3a8a', colO: '#48245e', liseret: '#a77ac4', interieur: '#f6e6c8', revers: true, boutons: true },

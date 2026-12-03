@@ -209,6 +209,22 @@ function illustrationBulles(c, X) { // deux pensées s'entrechoquent… la véri
   c.restore();
 }
 
+function illustrationAncre(c, X) { // un premier prix énorme… puis le « petit » prix paraît une affaire
+  const etiquette = (x, y, txt, col, k, rot) => { if (k <= 0) return; c.save(); c.translate(x, y); c.rotate(rot); c.scale(k, k);
+    c.fillStyle = col; c.beginPath(); c.moveTo(-200, -80); c.lineTo(150, -80); c.lineTo(210, 0); c.lineTo(150, 80); c.lineTo(-200, 80); c.closePath(); c.fill(); trait(c, 6); c.stroke();
+    c.fillStyle = '#f3efe6'; c.beginPath(); c.arc(160, 0, 14, 0, 7); c.fill(); trait(c, 4); c.stroke();
+    c.fillStyle = '#fff'; c.font = '900 86px "Inter"'; c.textAlign = 'center'; c.fillText(txt, -20, 30); c.restore(); };
+  // ancre au bout d'une chaîne
+  const a = easeOut(seg(X.k, .4, .9));
+  if (a > 0) { c.save(); c.globalAlpha = a; trait(c, 8, '#3a3346'); c.setLineDash([18, 10]); c.beginPath(); c.moveTo(150, 520); c.quadraticCurveTo(170, 640, 260, 650); c.stroke(); c.setLineDash([]);
+    c.translate(140, 500); trait(c, 14, '#3a3346'); c.beginPath(); c.moveTo(0, -60); c.lineTo(0, 60); c.moveTo(-36, -30); c.lineTo(36, -30); c.moveTo(-60, 30); c.quadraticCurveTo(0, 110, 60, 30); c.stroke(); c.beginPath(); c.arc(0, -78, 18, 0, 7); c.stroke(); c.restore(); }
+  etiquette(560, 650, '5 000 €', '#5a5266', backOut(seg(X.k, .6, 1.1)), -.06);
+  const raye = seg(X.k, 1.6, 1.9); if (raye > 0) { trait(c, 14, '#d02a40'); c.beginPath(); c.moveTo(360, 690); c.lineTo(360 + 420 * raye, 610 - 20 * raye); c.stroke(); }
+  etiquette(600, 880, '500 €', '#d02a40', backOut(seg(X.k, 2.0, 2.5)) * .8, .05);
+  if (X.k > 2.5) { c.save(); c.globalAlpha = seg(X.k, 2.5, 2.8); c.fillStyle = '#2a8a5a'; c.font = '900 46px "Inter"'; c.textAlign = 'center'; c.translate(780, 800); c.rotate(.1); c.fillText('« une affaire ! »', 0, 0); c.restore(); }
+  if (X.k > 3.2) onomato(c, '!?', 200, 900, 80, -.1, '#d02a40', '#fff');
+}
+
 const PLANS = {
   scene(c, X) { dessineScene(c, X.plan, X); vignette(c, .3); },
   // une photo tendue vers la caméra (scène miniature dans un cadre de polaroïd)
@@ -412,7 +428,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else {
+    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {

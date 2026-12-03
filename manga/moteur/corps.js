@@ -16,10 +16,11 @@ const BAS = {
   YANIS: { pant: '#2b2b33', chaus: '#f2f2f2', semelle: '#e04a3a' },
   VICTOR: { pant: '#424654', chaus: '#16101a', semelle: '#000' },
   LEA: { pant: '#121219', chaus: '#24101a', semelle: '#000', bottes: true },
+  FERRAND: { pant: '#18181e', chaus: '#0a0a0e', semelle: '#000' },
   DURAND: { pant: '#3a2a40', chaus: '#1a1014', semelle: '#000', jupe: true },
 };
 // longueur des vestes sous la ligne des hanches
-const PANS = { manteau: 250, blouse: 40, sweat: 30, hoodie: 36, costume: 70, veste: 16, tailleur: 50 };
+const PANS = { manteau: 250, blouse: 40, sweat: 30, hoodie: 36, costume: 70, costumeNoir: 70, veste: 16, tailleur: 50 };
 
 // ---------- poses ----------
 // bd / bg : bras droit / gauche de l'écran [épaule, coude, raccourci du bras]
@@ -330,7 +331,7 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
   const manche = T.vCol ? 'courte' : 'longue';
   const dessineBrasUn = (b, mt, loin) => {
     membre(c, b.S, b.Co, b.Po, G.rB * 1.05, G.rB * .9, G.rB * .72, T.col, T.colO, manche === 'courte' ? C.peau : T.col, { type: 'bras', peau: C.peau });
-    if (manche === 'longue') { capsule(c, [b.Po[0] - b.d[0] * 14, b.Po[1] - b.d[1] * 14], b.Po, G.rB * .78, G.rB * .78); c.fillStyle = C.tenue === 'costume' ? '#f4f4f8' : T.colO; c.fill(); trait(c, 3); c.stroke(); }
+    if (manche === 'longue') { capsule(c, [b.Po[0] - b.d[0] * 14, b.Po[1] - b.d[1] * 14], b.Po, G.rB * .78, G.rB * .78); c.fillStyle = C.tenue === 'costume' ? '#f4f4f8' : C.tenue === 'costumeNoir' ? '#2a2a34' : T.colO; c.fill(); trait(c, 3); c.stroke(); }
     mainDessin(c, P, b.Po, b.d, dos && mt === 'telephone' ? 'poing' : mt, G.main);
     if (loin) { c.save(); c.globalCompositeOperation = 'source-atop'; c.restore(); }
   };
