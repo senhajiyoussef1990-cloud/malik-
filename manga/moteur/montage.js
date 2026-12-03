@@ -31,7 +31,7 @@ function dessiner(t) {
   const plans = EPISODE.plans;
   let i = plans.findIndex(p => t < p.debut + p.duree); if (i < 0) i = plans.length - 1;
   const p = plans[i], k = t - p.debut;
-  AMB = AMBIANCES[p.decor || (p.cases && p.cases[0].scene.decor) || ({ toitLarge: 'toit', toitNuitLarge: 'toitNuit', seminaireLarge: 'seminaire', foule: 'seminaire' })[p.plan]] || AMBIANCES.cuisine;
+  AMB = AMBIANCES[p.decor || (p.cases && p.cases[0].scene && p.cases[0].scene.decor) || ({ toitLarge: 'toit', toitNuitLarge: 'toitNuit', seminaireLarge: 'seminaire', foule: 'seminaire' })[p.plan]] || AMBIANCES.cuisine;
   const X = { t, k, d: p.duree, plan: p, parle: p.voix && p.voix.off ? 0 : ouvertureBouche(p, k) };
   c.save();
   // petit « punch » de caméra à chaque coupe
