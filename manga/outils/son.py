@@ -85,6 +85,13 @@ for a, t0, t1 in segs:
             for j in (0, .32): place(m, tambour(.6, .7), t + j)
             place(m, basse(hz(ch[0] - 12), mesure, .3), t)
         if a in ('choc', 'fin') and k == 0: place(m, tambour(1.2, 1.0), t); place(m, bruit(2.5, 30, 200) * np.exp(-np.arange(int(2.5 * SR)) / SR * 1.5) * .6, t)
+        # pulsation : charleston en croches + grosse caisse, pour garder l'énergie
+        if a in ('tension', 'menace', 'seminaire', 'famille', 'calme'):
+            nb = 8; vh = {'tension': .09, 'menace': .07, 'seminaire': .07, 'famille': .045, 'calme': .035}[a]
+            for j in range(nb):
+                ch_ = bruit(.05, 6000, 14000) * np.exp(-np.arange(int(.05 * SR)) / SR * 90)
+                place(m, ch_ * vh * (1.4 if j % 2 else 1), t + j * mesure / nb)
+            for j in ((0, .5) if a in ('calme', 'famille') else (0, .25, .5, .625, .75)): place(m, tambour(.35, .5 if a in ('tension', 'menace') else .3), t + j * mesure)
         t += mesure; k += 1
     m = m[:int((d + .8) * SR)]; m *= np.minimum(1, np.minimum(np.arange(len(m)) / (.25 * SR), (len(m) - np.arange(len(m))) / (.8 * SR)))
     place(musique, m, t0)
@@ -114,11 +121,12 @@ def fx(nom):
     raise ValueError(nom)
 for p in E['plans']:
     for s in p.get('sfx', []): place(sfx, fx(s['nom']), p['debut'] + s['a'])
+    if p['plan'] in ('gros', 'scene', 'planche', 'photo') and p['debut'] > 1: place(sfx, fx('swish'), p['debut'] - .12, .35)  # petit souffle à chaque coupe
     if p['plan'] == 'titre' or p['plan'] == 'fin': place(sfx, bruit(.5, 1500, 9000) * env(int(.5 * SR), .2, .6) * .4, p['debut'])
     if p['plan'] in ('toitLarge', 'toitNuitLarge'):
         n = int(p['duree'] * SR); v = bruit(p['duree'], 200, 1100); place(sfx, v * (.6 + .4 * np.sin(np.arange(n) / SR * 2.3)) * env(n, .1, .1) * .18, p['debut'])
 
-mix = voix * 1.0 + musique * .55 + sfx * .8
+mix = voix * 1.0 + musique * .7 + sfx * .8
 mix = np.tanh(mix * 1.3) * .92
 mix = mix[:int(E['duree'] * SR)]
 import scipy.io.wavfile as wf
