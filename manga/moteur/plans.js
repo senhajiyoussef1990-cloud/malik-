@@ -40,6 +40,47 @@ function mains(c, x, y, s, t, ph, couleur = '#fff') { // une paire de mains qui 
   c.restore();
 }
 
+// ---------- cadrages des gros plans : varie d'un plan à l'autre ----------
+function hachage(str) { let h = 7; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) | 0; return Math.abs(h); }
+const CADRAGES = ['tiers', 'recul', 'travelling', 'face', 'contre', 'tiers2'];
+function cadrageGros(p, X) {
+  let nom = p.cadrage || CADRAGES[hachage(p.id) % CADRAGES.length];
+  let k = seg(X.k, 0, X.d), u = easeInOut(k);
+  // plans longs : coupe dans l'axe vers un cadrage serré à mi-parcours
+  if (X.d > 5.2 && X.k > X.d * .5) { nom = 'serre'; k = seg(X.k, X.d * .5, X.d); u = easeInOut(k); }
+  const v = { nom, u, z: 1, cx: 0, cy: 0, roulis: 0, px: 540, py: 1040, s: 1.55, flou: 9, tourne: 0 };
+  switch (nom) {
+    case 'face': v.z = 1 + .07 * u; break;
+    case 'tiers': case 'tiers2': { const sens = nom === 'tiers' ? -1 : 1;
+      v.px = 540 + sens * 170; v.py = 1110; v.s = 1.32; v.flou = 5; v.tourne = -sens * .35; v.regard = [-sens * .55, 0];
+      v.cx = sens * lerp(-50, 50, u); break; }
+    case 'travelling': v.px = 540; v.py = 1080; v.s = 1.42; v.flou = 6; v.cx = lerp(-150, 110, u); v.tourne = lerp(.3, -.2, u); break;
+    case 'recul': v.z = lerp(1.45, 1.0, easeOut(k)); v.cy = lerp(160, 0, easeOut(k)); break;
+    case 'contre': v.py = 1100; v.s = 1.6; v.roulis = lerp(-.05, -.025, u); v.cy = lerp(-260, 0, easeOut(k)); v.z = 1.03; break;
+    case 'serre': v.py = 1240; v.s = 2.0; v.z = 1 + .06 * u; v.flou = 12; break;
+  }
+  return v;
+}
+// geste automatique selon l'expression, pendant la réplique
+const GESTES = { charme: 'paume', ruse: 'index', persuasif: 'paume', excite: 'paume', joie: 'paume', presse: 'index', determine: 'poing', sombre: 'poing' };
+function gesteAuto(p, X, cote) {
+  const type = p.geste || GESTES[p.expr]; if (!type || (p.voix && p.voix.off) || !p.voixDuree || p.plan === 'duo' && X.d < 3) return null;
+  if (cote === undefined) cote = hachage(p.id) % 2 ? 1 : -1;
+  const d0 = p.voixDebut + .15, d1 = p.voixDebut + p.voixDuree;
+  const k = Math.min(seg(X.k, d0, d0 + .45), 1 - seg(X.k, d1 - .1, d1 + .4));
+  return k > 0 ? { type, k, cote } : null;
+}
+// objets flous au premier plan qui glissent (profondeur)
+function premierPlan(c, p, X, v) {
+  if (!['tiers', 'tiers2', 'travelling'].includes(v.nom)) return;
+  const nuit = p.decor.includes('Nuit') || p.decor === 'seminaire';
+  c.save(); c.filter = 'blur(18px)'; c.fillStyle = nuit ? 'rgba(8,4,18,.92)' : 'rgba(40,20,30,.85)';
+  const dx = -v.cx * 1.8, sens = v.px > 540 ? -1 : 1;
+  if (p.decor === 'seminaire') { for (const [x, y] of [[sens < 0 ? 40 : 1040, 1900], [sens < 0 ? 260 : 820, 2010]]) { c.beginPath(); c.ellipse(x + dx, y, 170, 200, 0, 0, 7); c.fill(); } }
+  else { c.beginPath(); c.roundRect((sens < 0 ? -60 : 1000) + dx, -100, 140, H + 200, 30); c.fill(); }
+  c.restore();
+}
+
 const PLANS = {
   toitLarge(c, X, nuit = false) {
     const zoom = lerp(1, 1.16, easeInOut(seg(X.k, 0, X.d)));
@@ -53,38 +94,54 @@ const PLANS = {
 
   gros(c, X) {
     const p = X.plan, ecl = ECLAIRAGE[p.decor] || [0, '255,255,255', 0];
-    const push = p.camera === 'lent' ? .12 : .05;
-    const z = 1 + push * easeInOut(seg(X.k, 0, X.d));
+    const v = cadrageGros(p, X), u = v.u;
     c.save();
     if (p.effet === 'focus' || p.final) secousse(c, 2 + 6 * seg(X.k, 0, X.d), X.t);
-    c.translate(540, 960); c.scale(z, z); c.translate(-540, -960);
-    decorFlou(c, p.decor, X.t, 9);
-    if (p.effet === 'focus') lignesFocus(c, 540, 820, 520, 160, 1 + Math.floor(X.t * 15) % 3, p.decor.includes('Nuit') ? 'rgba(160,170,255,.35)' : 'rgba(30,5,20,.55)');
+    // caméra « à l'épaule » : légère dérive permanente
+    const hx = bruit(X.t * .7, 11) * 6, hy = bruit(X.t * .6, 23) * 5;
+    c.translate(540, 960); c.rotate(v.roulis + bruit(X.t * .4, 5) * .004); c.scale(v.z, v.z); c.translate(-540 + v.cx + hx, -960 + v.cy + hy);
+    // décor en parallaxe (bouge moins vite que le perso)
+    c.save(); c.translate(-v.cx * .6, -v.cy * .5); c.translate(540, 960); c.scale(1 + (v.z - 1) * -.4, 1 + (v.z - 1) * -.4); c.translate(-540, -960);
+    decorFlou(c, p.decor, X.t, v.flou); c.restore();
+    if (p.effet === 'focus') lignesFocus(c, v.px, v.py - 220, 520, 160, 1 + Math.floor(X.t * 15) % 3, p.decor.includes('Nuit') ? 'rgba(160,170,255,.35)' : 'rgba(30,5,20,.55)');
     if (p.effet === 'vitesse') lignesVitesse(c, X.t, 3, 'rgba(255,255,255,.35)');
-    if (p.effet === 'ombre') { c.fillStyle = 'rgba(10,5,30,.45)'; c.fillRect(0, 0, W, H); }
-    let y = 1040;
+    if (p.effet === 'ombre') { c.fillStyle = 'rgba(10,5,30,.45)'; c.fillRect(-200, -200, W + 400, H + 400); }
+    let y = v.py;
     if (p.entree === 'saut') y += (1 - backOut(seg(X.k, 0, .45))) * 800;
-    const extra = { vent: ecl[2], lumiere: ecl[0], lumiereCol: ecl[1], parle: X.parle };
+    const extra = { vent: ecl[2], lumiere: ecl[0], lumiereCol: ecl[1], parle: X.parle, tourne: v.tourne, regard: v.regard };
+    if (!extra.regard) delete extra.regard;
     if (p.final) { extra.lueur = seg(X.k, X.d - 1.6, X.d - 1.2); }
-    dessinePerso(c, p.perso, p.expr, 540, y, 1.55, X.t, extra);
+    const g = gesteAuto(p, X); if (g) extra.geste = g;
+    dessinePerso(c, p.perso, p.expr, v.px, y, v.s, X.t, extra);
+    premierPlan(c, p, X, v);
     if (p.effet === 'etoiles') etincelles(c, X.t, 14, 5, '#fff6b0');
-    if (p.effet === 'larmes') { c.fillStyle = 'rgba(40,60,140,.18)'; c.fillRect(0, 0, W, H); }
+    if (p.effet === 'larmes') { c.fillStyle = 'rgba(40,60,140,.18)'; c.fillRect(-200, -200, W + 400, H + 400); }
+    c.restore();
     if (p.effet === 'ombre') vignette(c, .75, '10,5,30');
     if (p.onomato) { const a = seg(X.k, .4, .8); c.globalAlpha = a; onomato(c, p.onomato, 120, 640 + Math.sin(X.t * 30) * 5, 110, -.08, '#5a1a7a', '#fff', true); onomato(c, p.onomato, 960, 1150 + Math.cos(X.t * 30) * 5, 110, .08, '#5a1a7a', '#fff', true); c.globalAlpha = 1; }
-    c.restore();
     vignette(c, .35);
   },
 
   duo(c, X) {
     const p = X.plan, ecl = ECLAIRAGE[p.decor] || [0, '255,255,255', 0];
-    const z = 1 + .04 * easeInOut(seg(X.k, 0, X.d));
-    c.save(); c.translate(540, 960); c.scale(z, z); c.translate(-540 - X.k * 4, -960);
-    decorFlou(c, p.decor, X.t, 7);
     const qui = p.voix && p.voix.perso;
     const [g, gE] = p.gauche, [d, dE] = p.droite;
+    // la caméra glisse vers celui qui parle et resserre
+    const cible = qui === g ? 300 : qui === d ? 790 : 540;
+    const m = easeInOut(seg(X.k, .2, Math.min(2.2, X.d)));
+    const cx = lerp(0, (540 - cible) * .45, m), z = lerp(1.02, 1.16, m);
+    const hx = bruit(X.t * .7, 11) * 5, hy = bruit(X.t * .6, 23) * 4;
+    c.save(); c.translate(540, 1000); c.scale(z, z); c.translate(-540 + cx + hx, -1000 + hy);
+    c.save(); c.translate(-cx * .6, 0); decorFlou(c, p.decor, X.t, 7); c.restore();
     const base = { vent: ecl[2] * .5, lumiere: ecl[0], lumiereCol: ecl[1] };
-    dessinePerso(c, g, gE, 300, 1150, 1.05, X.t, { ...base, tourne: .45, regard: [.5, 0], parle: qui === g ? X.parle : 0 });
-    dessinePerso(c, d, dE, 790, 1180, 1.05, X.t + 1.3, { ...base, tourne: -.45, regard: [-.5, 0], parle: qui === d ? X.parle : 0 });
+    const gg = qui === g ? gesteAuto({ ...p, perso: g, expr: gE }, X, -1) : null, gd = qui === d ? gesteAuto({ ...p, perso: d, expr: dE }, X, 1) : null;
+    // celui qui écoute recule un peu dans le flou
+    const ecoute = n => qui && qui !== n ? m : 0;
+    c.save(); c.filter = `blur(${ecoute(g) * 2.5}px)`;
+    dessinePerso(c, g, gE, 300 - ecoute(g) * 30, 1150, 1.05 - ecoute(g) * .05, X.t, { ...base, tourne: .45, regard: [.5, 0], parle: qui === g ? X.parle : 0, geste: gg });
+    c.filter = `blur(${ecoute(d) * 2.5}px)`;
+    dessinePerso(c, d, dE, 790 + ecoute(d) * 30, 1180, 1.05 - ecoute(d) * .05, X.t + 1.3, { ...base, tourne: -.45, regard: [-.5, 0], parle: qui === d ? X.parle : 0, geste: gd });
+    c.restore();
     c.restore();
     vignette(c, .35);
   },

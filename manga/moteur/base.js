@@ -8,6 +8,9 @@ const easeOut = k => 1 - Math.pow(1 - k, 3);
 const easeIn = k => k * k * k;
 const easeInOut = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
 const backOut = k => { const s = 1.7; k -= 1; return k * k * ((s + 1) * k + s) + 1; };
+// bruit doux (somme de sinus) dans [-1,1] et regard « par saccades »
+function bruit(t, seed) { return (Math.sin(t * 1.0 + seed) * .5 + Math.sin(t * 2.31 + seed * 1.7) * .3 + Math.sin(t * 4.13 + seed * 2.9) * .2); }
+function saccade(t, seed, periode = 1.7) { const n = Math.floor(t / periode + seed), r = rng(n * 7919 + seed)(); const k = seg((t / periode + seed) % 1, 0, .08); return lerp(rng((n - 1) * 7919 + seed)(), r, easeOut(k)) * 2 - 1; }
 function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let x = Math.imul(seed ^ seed >>> 15, 1 | seed); x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x; return ((x ^ x >>> 14) >>> 0) / 4294967296; }; }
 const ENCRE = '#120d18';
 function trait(c, w, col = ENCRE) { c.lineWidth = w; c.strokeStyle = col; c.lineJoin = 'round'; c.lineCap = 'round'; }

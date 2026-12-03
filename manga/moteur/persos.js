@@ -33,7 +33,16 @@ const EXPRESSIONS = {
   ebloui: { pupille: -.3, ouvert: 1.08, colere: -.4, lueur: .6, bouche: 'ouverte' },
 };
 function etat(nom, expr, t, o = {}) {
-  return Object.assign({ perso: PERSOS[nom], nom, t, vent: 0, ouvert: 1, regard: [0, 0], colere: 0, triste: 0, asym: 0, pupille: 0, bouche: 'neutre', parle: 0, sueur: 0, larmes: 0, rougeur: 0, ombreYeux: 0, lueur: 0, rieurs: 0, reflet: 0, lumiere: 0, lumiereCol: '255,150,80', tourne: 0, cligne: true }, EXPRESSIONS[expr] || {}, o);
+  const P = Object.assign({ perso: PERSOS[nom], nom, t, vent: 0, ouvert: 1, regard: [0, 0], colere: 0, triste: 0, asym: 0, pupille: 0, bouche: 'neutre', parle: 0, sueur: 0, larmes: 0, rougeur: 0, ombreYeux: 0, lueur: 0, rieurs: 0, reflet: 0, lumiere: 0, lumiereCol: '255,150,80', tourne: 0, cligne: true }, EXPRESSIONS[expr] || {}, o);
+  // « vie » : la tête tourne un peu, penche, le regard bouge, hochements sur la parole
+  if (!P.fige) {
+    const sd = nom.charCodeAt(0) + nom.charCodeAt(1) * .37, v = P.vie ?? 1;
+    P.tourne += v * (.22 * bruit(t * .45, sd) + .12 * saccade(t, sd, 2.6));
+    P.penche = (P.penche || 0) + v * .05 * bruit(t * .6, sd + 3);
+    P.regard = [P.regard[0] + v * .22 * saccade(t, sd + 1, 1.9), P.regard[1] + v * .08 * saccade(t, sd + 5, 2.3)];
+    P.hoche = P.parle * (.5 + .5 * Math.sin(t * 5.5 + sd));
+  }
+  return P;
 }
 function clignement(t, seed) { const p = 3.1 + (seed % 7) * .23, k = ((t + seed * .37) % p) / p; return k > .965 ? 0.05 : 1; }
 const alpha = (hex, a) => hex + Math.round(a * 255).toString(16).padStart(2, '0');
@@ -498,8 +507,46 @@ function buste(c, P) {
     tour(); trait(c, 5); c.stroke();
   }
   // respiration + hochement quand il parle
-  c.save(); c.translate(0, Math.sin(P.t * 2.2) * 3); c.rotate(P.parle * .025 * Math.sin(P.t * 9) + (P.penche || 0));
+  c.save(); c.translate(P.tourne * 8, Math.sin(P.t * 2.2) * 3 + (P.hoche || 0) * 9); c.rotate(P.parle * .03 * Math.sin(P.t * 9) + (P.penche || 0) + (P.hoche || 0) * .03);
   tete(c, P);
+  c.restore();
+  if (P.geste) geste(c, P, T);
+}
+
+// ---------- gestes : avant-bras + main qui entrent dans le cadre ----------
+function main_(c, P, type) {
+  const C = P.perso; c.fillStyle = C.peau;
+  const contour = () => { trait(c, 5); c.stroke(); };
+  if (type === 'paume') { // main ouverte, paume vers le spectateur
+    c.beginPath(); c.roundRect(-58, -70, 116, 120, 34); c.fill(); contour();
+    const doigts = [[-44, -150, 26, 96], [-14, -170, 27, 112], [17, -164, 27, 106], [46, -138, 24, 84]];
+    for (const [x, y, w, h] of doigts) { c.beginPath(); c.roundRect(x - w / 2, y, w, h, 13); c.fill(); contour(); }
+    c.beginPath(); c.roundRect(-58, -68, 112, 50, 20); c.fill();
+    c.save(); c.translate(-62, -6); c.rotate(-.75); c.beginPath(); c.roundRect(-16, -70, 32, 82, 16); c.fill(); contour(); c.restore();
+    c.beginPath(); c.roundRect(-52, -60, 100, 56, 18); c.fill();
+    trait(c, 3, alpha(C.ombre, .9)); c.beginPath(); c.moveTo(-34, -20); c.quadraticCurveTo(-4, 6, 34, -6); c.moveTo(-20, -42); c.quadraticCurveTo(10, -38, 40, -50); c.stroke();
+  } else { // poing (et index levé)
+    if (type === 'index') { c.beginPath(); c.roundRect(-46, -190, 30, 140, 15); c.fill(); contour(); }
+    c.beginPath(); c.roundRect(-62, -78, 124, 128, 36); c.fill(); contour();
+    trait(c, 4); c.beginPath();
+    for (const x of type === 'index' ? [-12, 18, 46] : [-40, -10, 20, 48]) { c.moveTo(x - 14, -74); c.quadraticCurveTo(x, -84, x + 14, -74); }
+    c.moveTo(-10, -74); c.lineTo(-10, -50); c.moveTo(20, -74); c.lineTo(20, -50); c.stroke();
+    c.save(); c.translate(-50, -16); c.rotate(.9); c.beginPath(); c.roundRect(-16, -48, 34, 74, 16); c.fill(); contour(); c.restore();
+    c.fillStyle = alpha(C.ombre, .5); c.beginPath(); c.roundRect(-58, 10, 116, 34, 16); c.fill();
+  }
+}
+function geste(c, P, T) {
+  const g = P.geste, k = easeOut(clamp(g.k)); if (k <= 0) return;
+  const cote = g.cote || 1, agite = Math.sin(P.t * 6) * 10 * (P.parle || 0);
+  const bx = 330 * cote, by = 1200, hx = lerp(bx, 250 * cote, k), hy = lerp(1400, 300, k) + agite;
+  c.save();
+  // avant-bras (manche)
+  c.beginPath(); c.moveTo(bx - 95, by + 60); c.lineTo(hx - 70, hy + 60); c.lineTo(hx + 70, hy + 60); c.lineTo(bx + 95, by + 60); c.closePath();
+  c.fillStyle = T.col; c.fill(); trait(c, 6); c.stroke();
+  c.save(); c.clip(); c.fillStyle = T.colO; c.globalAlpha = .55; c.fillRect(hx + 20 * cote - 30, hy, 60, 700); c.restore();
+  c.beginPath(); c.roundRect(hx - 74, hy + 40, 148, 40, 16); c.fillStyle = T.colO; c.fill(); trait(c, 5); c.stroke();
+  c.translate(hx, hy + 30); c.scale(-cote, 1); c.rotate(-.12 * cote + agite * .004);
+  c.scale(1.2, 1.2); main_(c, P, g.type);
   c.restore();
 }
 

@@ -31,7 +31,7 @@ function dessiner(t) {
   const plans = EPISODE.plans;
   let i = plans.findIndex(p => t < p.debut + p.duree); if (i < 0) i = plans.length - 1;
   const p = plans[i], k = t - p.debut;
-  const X = { t, k, d: p.duree, plan: p, parle: ouvertureBouche(p, k) };
+  const X = { t, k, d: p.duree, plan: p, parle: p.voix && p.voix.off ? 0 : ouvertureBouche(p, k) };
   c.save();
   // petit « punch » de caméra à chaque coupe
   const pk = 1 - easeOut(seg(k, 0, .18)); if (pk > 0 && i > 0) { c.translate(540, 960); c.scale(1 + .035 * pk, 1 + .035 * pk); c.translate(-540, -960); }
