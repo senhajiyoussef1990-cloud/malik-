@@ -3,7 +3,7 @@
 'use strict';
 const TAMPONS = [toile(), toile(), toile()];
 const ECLAIRAGE = {
-  pont: [.4, '255,170,100', .2],
+  pont: [.4, '255,170,100', .2], college: [.35, '255,200,130', .1],
   cuisineSol: [.25, '255,200,140', 0], cuisineNuitSol: [.35, '120,140,255', 0],
   toit: [.6, '255,150,80', 1], toitNuit: [.5, '120,140,255', .55], seminaire: [.5, '255,205,120', 0],
   rue: [.35, '255,190,120', .15], cuisine: [.25, '255,200,140', 0], cuisineNuit: [.35, '120,140,255', 0], chambre: [.4, '120,170,255', 0],
@@ -172,6 +172,22 @@ function illustrationEscalier(c, X) { // petites marches puis une très grande :
   if (i < 3) { px += 190 * u; py -= ([60, 70, 190][i] || 0) * easeOut(clamp(u * 1.5)) * (i < 2 ? 1 : 0); }
   if (X.k > .9) { c.save(); c.translate(px, py - Math.abs(Math.sin(u * Math.PI)) * 30); c.fillStyle = '#262d55'; c.beginPath(); c.arc(0, -110, 34, 0, 7); c.fill(); c.beginPath(); c.moveTo(-46, 0); c.quadraticCurveTo(-42, -70, 0, -76); c.quadraticCurveTo(42, -70, 46, 0); c.fill(); c.fillStyle = '#d02a40'; c.fillRect(-30, -86, 60, 16); c.restore();
     if (pas > 2.2) onomato(c, '!?', 860, 700, 80, .1, '#d02a40', '#fff'); }
+}
+
+function illustrationCadeau(c, X) { // un petit cadeau part… un gros retour revient
+  const bonhomme = (x, y, col, sc = 1) => { c.save(); c.translate(x, y); c.scale(sc, sc); c.fillStyle = col; c.beginPath(); c.arc(0, -110, 34, 0, 7); c.fill(); c.beginPath(); c.moveTo(-46, 0); c.quadraticCurveTo(-42, -70, 0, -76); c.quadraticCurveTo(42, -70, 46, 0); c.fill(); c.restore(); };
+  const boite = (x, y, s, col) => { c.fillStyle = col; c.fillRect(x - s / 2, y - s, s, s); trait(c, 4); c.strokeRect(x - s / 2, y - s, s, s); c.fillStyle = '#ffd25a'; c.fillRect(x - s * .08, y - s, s * .16, s); c.fillRect(x - s / 2, y - s * .58, s, s * .16); c.beginPath(); c.ellipse(x - s * .16, y - s - 8, s * .18, s * .1, -.5, 0, 7); c.ellipse(x + s * .16, y - s - 8, s * .18, s * .1, .5, 0, 7); c.fill(); };
+  const y = 975, a = easeOut(seg(X.k, .4, .8));
+  if (a > 0) { c.globalAlpha = a; bonhomme(170, y, '#5a3a6a', 1.6); bonhomme(910, y, '#262d55', 1.6); c.fillStyle = '#d02a40'; c.fillRect(862, y - 138, 96, 24); c.globalAlpha = 1; }
+  // aller : petit cadeau
+  const u = easeInOut(seg(X.k, .9, 1.9));
+  if (u > 0) { const x = lerp(260, 800, u); boite(x, 640 - Math.sin(u * Math.PI) * 40, 80, '#4ad0c0');
+    trait(c, 6, '#3a3346'); c.beginPath(); c.moveTo(260, 670); c.lineTo(260 + 540 * u, 670); c.stroke(); c.fillStyle = '#3a3346'; c.font = '800 44px "Inter"'; c.textAlign = 'center'; c.fillText('petit cadeau', 540, 726); }
+  // retour : grand
+  const v = easeInOut(seg(X.k, 2.4, 3.4));
+  if (v > 0) { const x = lerp(800, 300, v); boite(x, 880 - Math.sin(v * Math.PI) * 30, 160 * (.55 + .45 * v), '#d02a40');
+    trait(c, 6, '#d02a40'); c.beginPath(); c.moveTo(800, 905); c.lineTo(800 - 540 * v, 905); c.stroke(); c.fillStyle = '#d02a40'; c.font = '900 54px "Inter"'; c.textAlign = 'center'; c.fillText('GROS RETOUR', 540, 968);
+    if (v > .9) onomato(c, '!?', 960, 660, 90, .1, '#d02a40', '#fff'); }
 }
 
 const PLANS = {
@@ -377,7 +393,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'escalier') illustrationEscalier(c, X); else {
+    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {

@@ -1,0 +1,1200 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 3,
+ "titre": "Le premier test",
+ "suivant": "Épisode 4 : L'ami",
+ "rythme": 1.12,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Trois jours après le pont, Léa m'a envoyé mon premier test.",
+    "jeu": "[quietly, tense]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1150,
+     1.0
+    ],
+    [
+     4.5,
+     540,
+     1060,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": -150,
+     "y": 1820,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        560,
+        1820
+       ],
+       240,
+       "regardeTel"
+      ]
+     ],
+     "vent": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 5.6,
+   "heure": "16:12",
+   "date": "vendredi 6 décembre",
+   "expediteur": "L.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ],
+   "message": "Test n°1 : trouve l'adresse de la soirée privée du Cercle.\nInterdiction de la demander.",
+   "signature": "— L."
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Comment je suis censé avoir une adresse sans la demander ?",
+    "jeu": "[frustrated]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.1
+    ],
+    [
+     4,
+     520,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sceptique",
+     "x": 300,
+     "y": 1830,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        420,
+        1830
+       ],
+       160,
+       "brasOuverts"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": 760,
+     "y": 1770,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "calme",
+   "cadrage": "contre",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Simple. Tu ne prends pas. Tu donnes d'abord.",
+    "jeu": "[calm, knowing]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Donner quoi ? J'ai plus un centime.",
+    "jeu": "[bitter]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Pas de l'argent. Un service, un petit cadeau. Quelque chose qui crée une dette.",
+    "jeu": "[slow, teacher-like]"
+   },
+   "cam": [
+    [
+     0,
+     600,
+     1060,
+     1.2
+    ],
+    [
+     4.5,
+     660,
+     1000,
+     1.4
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "persuasif",
+     "x": 760,
+     "y": 1770,
+     "pistes": [
+      [
+       0.3,
+       "marche",
+       [
+        640,
+        1770
+       ],
+       120,
+       "indexLeve"
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 420,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "effet": "focus",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Victor fait pareil. Souviens-toi de ton arrivée au séminaire.",
+    "jeu": "[low, pointed]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "planche",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le café gratuit. Le livre offert à l'entrée. Victor qui me serre la main… comme si j'étais déjà quelqu'un.",
+    "jeu": "[remembering, slow]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       720
+      ],
+      [
+       30,
+       840
+      ]
+     ],
+     "debut": 0,
+     "dx": -1,
+     "nb": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        1020,
+        1.5
+       ],
+       [
+        4,
+        540,
+        1000,
+        1.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 640,
+        "y": 1720,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "neutre",
+        "x": 380,
+        "y": 1790,
+        "pose": "repos",
+        "regard": 1
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       880
+      ],
+      [
+       1050,
+       760
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.8,
+     "dx": 1,
+     "nb": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        520,
+        1000,
+        1.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 640,
+        "y": 1720,
+        "regard": -1,
+        "contacts": [
+         {
+          "de": 0,
+          "a": 9,
+          "vers": "RAYAN",
+          "ou": "main",
+          "main": "d"
+         }
+        ]
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "joie",
+        "x": 400,
+        "y": 1790,
+        "regard": 1
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.8,
+     "dy": 1,
+     "nb": true,
+     "focus": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        640,
+        1000,
+        2.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "ruse",
+        "x": 640,
+        "y": 1720,
+        "regard": -1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 1.4,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et après ça… je me sentais obligé de rester.",
+    "jeu": "[stunned, quiet]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 3,
+   "nom": "LA RÉCIPROCITÉ",
+   "illustration": "cadeau",
+   "pad": 1.2,
+   "points": [
+    "On nous offre quelque chose, même tout petit.",
+    "On se sent en dette… et on rend souvent beaucoup plus.",
+    "Se protéger : un cadeau n'oblige à rien. On peut dire merci… et non."
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle la réciprocité. Quand on reçoit, on se sent obligé de rendre. Même ce qu'on n'a jamais demandé.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p11b",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "À toi de jouer. Mais attention : le cadeau doit avoir l'air sincère.",
+    "jeu": "[serious, low]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1060,
+     1.15
+    ],
+    [
+     4,
+     600,
+     1000,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "sombre",
+     "x": 700,
+     "y": 1770,
+     "pistes": [
+      [
+       0.2,
+       "marche",
+       [
+        620,
+        1770
+       ],
+       100,
+       "indexLeve"
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "sceptique",
+     "x": 380,
+     "y": 1830,
+     "pose": "brasCroises",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p11c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et si ça marche pas ?",
+    "jeu": "[unsure]"
+   }
+  },
+  {
+   "id": "p11d",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "cadrage": "contre",
+   "onomato": "キッ",
+   "pad": 0.8,
+   "voix": {
+    "perso": "LEA",
+    "texte": "Ça marche toujours. C'est bien ça le problème.",
+    "jeu": "[cold smile]"
+   }
+  },
+  {
+   "id": "p11e",
+   "plan": "planche",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Cette nuit-là, j'ai recopié une semaine de cours. Proprement. Avec des couleurs. Comme un vrai cadeau.",
+    "jeu": "[quiet, focused]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       760
+      ],
+      [
+       30,
+       860
+      ]
+     ],
+     "debut": 0,
+     "dx": -1,
+     "scene": {
+      "decor": "cuisineNuit",
+      "cam": [
+       [
+        0,
+        540,
+        1060,
+        1.4
+       ],
+       [
+        5,
+        540,
+        1040,
+        1.5
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "determine",
+        "x": 540,
+        "y": 1800,
+        "pose": "regardeTel",
+        "regard": 1
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       900
+      ],
+      [
+       1050,
+       800
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.6,
+     "dy": 1,
+     "focus": true,
+     "scene": {
+      "decor": "cuisineNuit",
+      "cam": [
+       [
+        0,
+        560,
+        1040,
+        2.7
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "fatigue",
+        "x": 540,
+        "y": 1800,
+        "pose": "repos",
+        "regard": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Yanis avait raté toute la semaine de cours. Moi, j'avais les notes.",
+    "jeu": "[thoughtful]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1100,
+     1.05
+    ],
+    [
+     4.5,
+     560,
+     1040,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "fatigue",
+     "x": 700,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": -120,
+     "y": 1820,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        380,
+        1820
+       ],
+       230,
+       "repos"
+      ]
+     ],
+     "sac": "#7a4a2a"
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Tiens. Je t'ai tout recopié. Et je t'ai ramené à manger.",
+    "jeu": "[casual, warm]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1050,
+     1.3
+    ],
+    [
+     4,
+     540,
+     1020,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 380,
+     "y": 1820,
+     "pose": "presente",
+     "regard": 1,
+     "sac": "#7a4a2a"
+    },
+    {
+     "perso": "YANIS",
+     "expr": "neutre",
+     "x": 700,
+     "y": 1810,
+     "pistes": [
+      [
+       1.2,
+       "presente"
+      ]
+     ],
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 1.6,
+       "a": 9,
+       "vers": "RAYAN",
+       "ou": "main",
+       "main": "g"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "YANIS",
+   "expr": "joie",
+   "ambiance": "famille",
+   "onomato": "ワッ",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Sérieux ? T'es le meilleur ! Je te dois un service, là.",
+    "jeu": "[happy, clearly]"
+   }
+  },
+  {
+   "id": "p15",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Laisse tomber. T'aurais fait pareil.",
+    "jeu": "[relaxed, shrugging]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1060,
+     1.15
+    ],
+    [
+     3.5,
+     560,
+     1040,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 380,
+     "y": 1820,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 700,
+     "y": 1810,
+     "pose": "regardeTel",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "YANIS",
+   "expr": "persuasif",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Attends… Samedi, y a une soirée privée du Cercle. Je peux te faire entrer.",
+    "jeu": "[lowering voice, excited]"
+   }
+  },
+  {
+   "id": "p17",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "RAYAN",
+   "expr": "neutre",
+   "ambiance": "tension",
+   "effet": "focus",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je n'avais rien demandé. Il me l'offrait tout seul.",
+    "jeu": "[inner voice, cold]",
+    "off": true
+   },
+   "pad": 1.0
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "YANIS",
+   "expr": "excite",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Quatorze, rue Molière. Neuf heures du soir. Tu vas voir, ça change une vie.",
+    "jeu": "[excited, clearly]"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "famille",
+   "duree": 3.2,
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.1
+    ],
+    [
+     3.2,
+     540,
+     1060,
+     1.0
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 700,
+     "y": 1810,
+     "pistes": [
+      [
+       0,
+       "signe"
+      ],
+      [
+       1.2,
+       "marche",
+       [
+        1250,
+        1810
+       ],
+       260
+      ]
+     ]
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 380,
+     "y": 1820,
+     "pose": "mainsPoches",
+     "regard": 1,
+     "pistes": [
+      [
+       0.6,
+       "signe"
+      ],
+      [
+       2,
+       "mainsPoches"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p19b",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "RAYAN",
+   "expr": "triste",
+   "ambiance": "calme",
+   "pad": 0.8,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "J'aurais dû être content. Mais j'avais l'impression d'avoir volé mon meilleur ami.",
+    "jeu": "[guilty, quiet]",
+    "off": true
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "sms",
+   "ambiance": "calme",
+   "duree": 6.0,
+   "heure": "18:40",
+   "date": "vendredi 6 décembre",
+   "expediteur": "L.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    }
+   ],
+   "message": "Bien joué. Tu apprends vite.\nMaintenant va chercher ta sœur au collège. Et regarde bien qui est devant.",
+   "signature": "— L."
+  },
+  {
+   "id": "p21",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Inès ? Qu'est-ce qu'elle vient faire là-dedans ?",
+    "jeu": "[worried]"
+   }
+  },
+  {
+   "id": "p22",
+   "plan": "scene",
+   "decor": "college",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "INES",
+    "texte": "Rayan ! T'es venu me chercher ? C'est jamais toi !",
+    "jeu": "[happy, surprised]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1100,
+     1.0
+    ],
+    [
+     4,
+     540,
+     1060,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": -120,
+     "y": 1840,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        360,
+        1840
+       ],
+       240,
+       "brasOuverts"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": 900,
+     "y": 1860,
+     "pistes": [
+      [
+       0.3,
+       "course",
+       [
+        560,
+        1860
+       ],
+       380,
+       "saute"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "plan": "scene",
+   "decor": "college",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "INES",
+    "texte": "Regarde, c'est pas ton copain, là-bas ?",
+    "jeu": "[curious, pointing]"
+   },
+   "cam": [
+    [
+     0,
+     460,
+     1100,
+     1.25
+    ],
+    [
+     3,
+     480,
+     1060,
+     1.4
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 360,
+     "y": 1840,
+     "pose": "repos",
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0,
+       "a": 9,
+       "vers": "INES",
+       "ou": "epaule",
+       "main": "g"
+      }
+     ]
+    },
+    {
+     "perso": "INES",
+     "expr": "neutre",
+     "x": 560,
+     "y": 1860,
+     "pistes": [
+      [
+       0.4,
+       "pointe"
+      ]
+     ],
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "plan": "scene",
+   "decor": "college",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Soirée découverte gratuite ! Un petit cadeau pour chaque famille !",
+    "jeu": "[salesman, cheerful]"
+   },
+   "cam": [
+    [
+     0,
+     640,
+     1080,
+     1.15
+    ],
+    [
+     4.5,
+     680,
+     1020,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "DURAND",
+     "expr": "joie",
+     "x": 420,
+     "y": 1830,
+     "pose": "presente",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "charme",
+     "x": 780,
+     "y": 1820,
+     "pose": "presente",
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 0.8,
+       "a": 9,
+       "vers": "DURAND",
+       "ou": "main",
+       "main": "d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 0.8,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il fait exactement ce que Victor m'a fait.",
+    "jeu": "[shocked whisper]"
+   }
+  },
+  {
+   "id": "p26",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "INES",
+   "expr": "neutre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "INES",
+    "texte": "Il a donné le même papier à maman, hier. Elle l'a gardé.",
+    "jeu": "[innocent, casual]"
+   },
+   "pad": 1.0
+  },
+  {
+   "id": "p27",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "final": true,
+   "pad": 2.2,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Maman… ?",
+    "jeu": "[stunned, broken whisper]"
+   }
+  },
+  {
+   "id": "p28",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

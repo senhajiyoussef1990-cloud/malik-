@@ -197,6 +197,48 @@ const DECORS = {
     // poussières dans la lumière
     const rd = rng(8); c.fillStyle = 'rgba(255,240,200,.7)'; for (let i = 0; i < 40; i++) { const x = (rd() * W + t * 12 * (rd() + .2)) % W, y = 300 + rd() * 1300 + Math.sin(t + i) * 20; c.beginPath(); c.arc(x, y, 1.5 + rd() * 2, 0, 7); c.fill(); }
   },
+  // devant le collège, fin d'après-midi : façade de briques claires, grille verte, platanes, trottoir
+  college(c, t, o = {}) {
+    ciel(c, [[0, '#7d8fc4'], [.3, '#e0a888'], [.5, '#ffc98a'], [.62, '#ffe2b0']], 1250);
+    const so = c.createRadialGradient(880, 620, 10, 880, 620, 600); so.addColorStop(0, 'rgba(255,245,210,.95)'); so.addColorStop(1, 'rgba(255,190,120,0)'); c.fillStyle = so; c.fillRect(-300, 0, W + 600, 1300);
+    ville(c, 52, 1000, 60, 220, 'rgba(214,150,140,.7)', false);
+    // bâtiment du collège
+    const bx0 = -200, bx1 = 1280, by0 = 560, by1 = 1260;
+    const fa = c.createLinearGradient(0, by0, 0, by1); fa.addColorStop(0, '#ecc79c'); fa.addColorStop(1, '#c98f6c'); c.fillStyle = fa; c.fillRect(bx0, by0, bx1 - bx0, by1 - by0);
+    c.fillStyle = '#9a5a4c'; c.fillRect(bx0, by0 - 30, bx1 - bx0, 36);
+    trait(c, 1.4, 'rgba(120,70,60,.18)'); c.beginPath(); for (let y = by0 + 20; y < by1; y += 22) { c.moveTo(bx0, y); c.lineTo(bx1, y); } c.stroke();
+    for (let e = 0; e < 3; e++) for (let i = 0; i < 9; i++) { const x = -150 + i * 165, y = by0 + 50 + e * 190; if (e === 2 && i > 2 && i < 6) continue;
+      c.fillStyle = '#6a5a70'; c.fillRect(x, y, 110, 130); c.fillStyle = (i + e) % 4 === 0 ? 'rgba(255,230,170,.8)' : 'rgba(160,190,220,.6)'; c.fillRect(x + 8, y + 8, 94, 114);
+      trait(c, 4, '#f6ead8'); c.strokeRect(x + 4, y + 4, 102, 122); c.beginPath(); c.moveTo(x + 55, y + 4); c.lineTo(x + 55, y + 126); c.stroke(); }
+    // fronton + nom
+    c.fillStyle = '#2e5a6a'; c.beginPath(); c.roundRect(250, 930, 580, 90, 10); c.fill(); trait(c, 4, '#f6ead8'); c.stroke();
+    c.fillStyle = '#fff6e6'; c.font = '900 50px "Inter"'; c.textAlign = 'center'; c.fillText('COLLÈGE JEAN-MOULIN', 540, 992);
+    c.fillStyle = '#3a3040'; c.fillRect(380, 1040, 320, 220);
+    // drapeaux
+    for (const [x, col] of [[250, '#2a4aa0'], [290, '#f4f4f4'], [330, '#d02a40']]) { c.fillStyle = col; c.fillRect(x - 160, 860 + Math.sin(t * 3 + x) * 3, 34, 50); }
+    // mur bas + grille verte
+    c.fillStyle = '#d8b48c'; c.fillRect(-300, 1260, W + 600, 90); c.fillStyle = '#b48868'; c.fillRect(-300, 1260, W + 600, 14);
+    trait(c, 7, '#2f6a4a'); c.beginPath(); for (let x = -300; x < W + 300; x += 34) { if (x > 370 && x < 710) continue; c.moveTo(x, 1262); c.lineTo(x, 1110); } c.moveTo(-300, 1130); c.lineTo(370, 1130); c.moveTo(710, 1130); c.lineTo(W + 300, 1130); c.stroke();
+    c.fillStyle = '#2f6a4a'; for (let x = -300; x < W + 300; x += 34) { if (x > 370 && x < 710) continue; c.beginPath(); c.moveTo(x - 7, 1112); c.lineTo(x, 1092); c.lineTo(x + 7, 1112); c.fill(); }
+    // portail ouvert
+    for (const k of [-1, 1]) { const x = 540 + k * 170; c.fillStyle = '#244f38'; c.fillRect(x - 14, 1060, 28, 300); }
+    // trottoir
+    const tr = c.createLinearGradient(0, 1350, 0, H); tr.addColorStop(0, '#d9b08c'); tr.addColorStop(1, '#8a6656'); c.fillStyle = tr; c.fillRect(-300, 1350, W + 600, H);
+    trait(c, 2, 'rgba(90,60,50,.3)'); c.beginPath(); for (let k = 0; k < 8; k++) { const y = 1360 + Math.pow(k / 7, 1.5) * 560; c.moveTo(-300, y); c.lineTo(W + 300, y); } for (let i = -10; i <= 10; i++) { c.moveTo(540 + i * 60, 1352); c.lineTo(540 + i * 200, H + 40); } c.stroke();
+    // platanes
+    for (const [x, sc] of [[-40, 1.1], [1060, 1.25]]) {
+      c.fillStyle = '#8a7a5a'; c.beginPath(); c.moveTo(x - 26 * sc, 1500); c.quadraticCurveTo(x - 10, 1100, x - 18 * sc, 760); c.lineTo(x + 18 * sc, 760); c.quadraticCurveTo(x + 10, 1100, x + 26 * sc, 1500); c.fill(); trait(c, 4); c.stroke();
+      const rf = rng(x + 3); for (let i = 0; i < 16; i++) { const a = rf() * 7, r = rf() * 220 * sc, fx = x + Math.cos(a) * r + Math.sin(t * 1.2 + i) * 4, fy = 640 + Math.sin(a) * r * .55;
+        c.fillStyle = ['#6a9a5a', '#8ab468', '#4e7a4a', '#a6c47a'][i % 4]; c.beginPath(); c.ellipse(fx, fy, 110 * sc, 80 * sc, 0, 0, 7); c.fill(); }
+    }
+    // panneau « attention école »
+    c.fillStyle = '#555'; c.fillRect(890, 1150, 10, 360); c.fillStyle = '#fff'; c.beginPath(); c.moveTo(895, 1080); c.lineTo(955, 1180); c.lineTo(835, 1180); c.closePath(); c.fill(); trait(c, 9, '#d02a40'); c.stroke();
+    c.fillStyle = '#222'; c.beginPath(); c.arc(880, 1145, 9, 0, 7); c.arc(907, 1150, 8, 0, 7); c.fill();
+    // lumière rasante + feuilles qui volent
+    c.save(); c.globalCompositeOperation = 'screen'; const lr = c.createLinearGradient(1080, 600, 0, 1600); lr.addColorStop(0, 'rgba(255,214,150,.4)'); lr.addColorStop(1, 'rgba(255,190,120,0)'); c.fillStyle = lr; c.fillRect(-300, 0, W + 600, H); c.restore();
+    const rl = rng(21); for (let i = 0; i < 14; i++) { const x = (rl() * W - t * 40 * (rl() + .4)) % W + W, y = (500 + rl() * 1300 + t * 30 * rl() + Math.sin(t * 2 + i) * 30) % 1900;
+      c.save(); c.translate(x % W, y); c.rotate(t * 2 + i); c.fillStyle = ['#d8a04a', '#c8743a', '#a6c47a'][i % 3]; c.beginPath(); c.ellipse(0, 0, 12, 6, 0, 0, 7); c.fill(); c.restore(); }
+  },
   // sous le pont, au crépuscule : voûte de béton, quai mouillé, rivière et ville au loin, lampadaire orange
   pont(c, t, o = {}) {
     const VX = 540, VY = 1180;
