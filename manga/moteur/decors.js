@@ -181,7 +181,7 @@ const DECORS = {
     }
     // passants au loin (silhouettes dans la brume)
     const rp = rng(17);
-    for (let i = 0; i < 12; i++) { const z = 12 + rp() * 40, x = (rp() - .5) * 8, dir = rp() > .5 ? 1 : -1, zz = z + ((t * 1.2 * dir + rp() * 20) % 20), p = pr(x, 0, zz), hh = 1.7 * F / zz;
+    for (let i = 0; i < 12; i++) { const z = 12 + rp() * 40, x = (rp() - .5) * 8, dir = rp() > .5 ? 1 : -1, zz = z + (((t * 1.2 * dir + rp() * 20) % 20) + 20) % 20, p = pr(x, 0, zz), hh = 1.7 * F / zz; if (zz < 4) continue;
       const v = brume(zz); c.fillStyle = `rgba(${Math.round(lerp(110, 246, v))},${Math.round(lerp(60, 194, v))},${Math.round(lerp(70, 122, v))},.95)`;
       const bob = Math.abs(Math.sin(t * 6 + i)) * hh * .02; c.beginPath(); c.ellipse(p[0], p[1] - hh * .9 - bob, hh * .09, hh * .1, 0, 0, 7); c.fill();
       c.beginPath(); c.roundRect(p[0] - hh * .12, p[1] - hh * .8 - bob, hh * .24, hh * .45, hh * .06); c.fill();
