@@ -10,10 +10,10 @@ const PERSOS = {
   DURAND: { peau: '#f5d3bc', ombre: '#dca690', chev: ['#9a3b2a', '#62211a', '#d0705a'], coiffure: 'carre', iris: ['#1a2a10', '#4f7a2a', '#b8d888'], visage: 'femme', tenue: 'tailleur' },
 };
 const FORMES = {
-  homme: { w: 156, jx: 118, jy: 124, cy: 270, oe: 1, oy: 0 },
-  femme: { w: 150, jx: 108, jy: 122, cy: 252, oe: 1.07, oy: 4 },
-  enfant: { w: 160, jx: 132, jy: 138, cy: 232, oe: 1.16, oy: 16 },
-  mur: { w: 156, jx: 128, jy: 150, cy: 272, oe: .92, oy: -2 },
+  homme: { w: 156, jx: 138, jy: 138, cy: 254, oe: 1, oy: 0 },
+  femme: { w: 150, jx: 128, jy: 136, cy: 242, oe: 1.07, oy: 4 },
+  enfant: { w: 160, jx: 144, jy: 138, cy: 230, oe: 1.16, oy: 14 },
+  mur: { w: 156, jx: 140, jy: 150, cy: 264, oe: .92, oy: -2 },
 };
 const EXPRESSIONS = {
   neutre: {}, sombre: { ombreYeux: .55, colere: .35, regard: [0, .3] },
@@ -44,9 +44,8 @@ function cheminVisage(c, F, dx = 0) {
   c.beginPath();
   c.moveTo(-w + dx, -110);
   c.bezierCurveTo(-w - 8 + dx, -10, -w + 3 + dx, jy - 70, -jx + dx, jy);
-  c.quadraticCurveTo(-jx * .5 + dx, cy - 40, -14 + dx, cy - 2);
-  c.quadraticCurveTo(dx, cy + 3, 14 + dx, cy - 2);
-  c.quadraticCurveTo(jx * .5 + dx, cy - 40, jx + dx, jy);
+  c.bezierCurveTo(-jx * .82 + dx, jy + (cy - jy) * .75, -jx * .42 + dx, cy, dx, cy);
+  c.bezierCurveTo(jx * .42 + dx, cy, jx * .82 + dx, jy + (cy - jy) * .75, jx + dx, jy);
   c.bezierCurveTo(w - 3 + dx, jy - 70, w + 8 + dx, -10, w + dx, -110);
   c.bezierCurveTo(w - 8 + dx, -250, -w + 8 + dx, -250, -w + dx, -110);
   c.closePath();
@@ -321,7 +320,7 @@ function tete(c, P) {
   // ombre portée des cheveux + côté gauche + mâchoire
   H_.devant(c, P, 26); c.fillStyle = C.ombre; c.fill();
   c.beginPath(); c.moveTo(-200, -100); c.lineTo(-120, -100); c.bezierCurveTo(-140, 40, -110, 150, -10, 290); c.lineTo(-200, 290); c.fillStyle = alpha(C.ombre, .55); c.fill();
-  c.beginPath(); c.moveTo(F.jx, F.jy); c.quadraticCurveTo(F.jx * .5, F.cy - 45, 0, F.cy); c.lineTo(0, F.cy - 16); c.quadraticCurveTo(F.jx * .45, F.cy - 62, F.jx - 12, F.jy - 8); c.closePath(); c.fillStyle = alpha(C.ombre, .45); c.fill();
+  c.beginPath(); c.moveTo(F.jx, F.jy); c.bezierCurveTo(F.jx * .82, F.jy + (F.cy - F.jy) * .75, F.jx * .42, F.cy, 0, F.cy); c.lineTo(0, F.cy - 14); c.bezierCurveTo(F.jx * .4, F.cy - 16, F.jx * .75, F.jy + (F.cy - F.jy) * .55, F.jx - 14, F.jy - 10); c.closePath(); c.fillStyle = alpha(C.ombre, .45); c.fill();
   // joues
   const fort = P.rougeur || C.visage === 'enfant' ? .2 + .2 * P.rougeur : .1;
   c.fillStyle = `rgba(255,110,130,${fort})`; c.beginPath(); c.ellipse(-98 + P.tourne * 22, 112, 42, 18, 0, 0, 7); c.ellipse(98 + P.tourne * 22, 112, 42, 18, 0, 0, 7); c.fill();
