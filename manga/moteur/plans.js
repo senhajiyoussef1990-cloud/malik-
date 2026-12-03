@@ -285,6 +285,7 @@ function illustrationLoupe(c, X) { // on ne voit que ce qui confirme ce qu'on cr
 }
 function illustrationToutes(c, X) { // les neuf techniques de la saison, qui s'allument une à une
   const noms = ['PREUVE SOCIALE', 'PIED DANS LA PORTE', 'RÉCIPROCITÉ', 'DISSONANCE', 'ANCRAGE', 'ESCALADE', 'RECADRAGE', 'RARETÉ', 'BIAIS DE CONFIRMATION'];
+  const lk = seg(X.k, 2.4, 3.4); if (lk > 0) { trait(c, 6, '#ffd25a'); c.setLineDash([14, 10]); c.beginPath(); for (let i = 0; i < 9 * lk; i++) { const x = 210 + (i % 3) * 330, y = 560 + Math.floor(i / 3) * 150; i ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); c.setLineDash([]); }
   noms.forEach((nom, i) => {
     const k = easeOut(seg(X.k, .3 + i * .22, .6 + i * .22)); if (k <= 0) return;
     const x = 210 + (i % 3) * 330, y = 560 + Math.floor(i / 3) * 150;
@@ -294,7 +295,6 @@ function illustrationToutes(c, X) { // les neuf techniques de la saison, qui s'a
     c.fillStyle = '#fff'; c.font = '800 28px "Inter"'; decoupeLignes(c, nom, 250).forEach((l, j, L) => c.fillText(l, 6, 12 - (L.length - 1) * 16 + j * 32));
     c.restore();
   });
-  const lk = seg(X.k, 2.4, 3.4); if (lk > 0) { trait(c, 6, '#ffd25a'); c.setLineDash([14, 10]); c.beginPath(); for (let i = 0; i < 9 * lk; i++) { const x = 210 + (i % 3) * 330, y = 560 + Math.floor(i / 3) * 150; i ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); c.setLineDash([]); }
 }
 
 const PLANS = {

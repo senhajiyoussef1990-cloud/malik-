@@ -64,6 +64,13 @@ RECAPS = {
      planche('r02', V("Yanis était revenu de notre côté. Du moins, c'est ce que je croyais.", '[tense, quick]'), [
         case(H2[0], 0, 'seminaire', [[0, 640, 1060, 1.2]], [A('YANIS', 'sombre', 420, 1800, regard=1), A('VICTOR', 'neutre', 780, 1740, pose='brasCroises', regard=-1)], dx=-1),
         case(H2[1], 2.0, 'seminaire', [[0, 540, 960, 2.4]], [A('VICTOR', 'charme', 540, 1740)], dy=1, focus=True, onomato='ゴゴゴ')])],
+ 10: [planche('r01', V("Au gala de Victor, tout devait se jouer. Mais le micro a été coupé. Et Ferrand tenait ma mère."), [
+        case(H3[0], 0, 'seminaire', [[0, 540, 960, 1.2]], [A('VICTOR', 'joie', 540, 1740, pose='brasOuverts')], dx=-1),
+        case(H3[1], 1.6, 'seminaire', [[0, 540, 980, 2.3]], [A('RAYAN', 'choc', 540, 1800)], dx=1, focus=True),
+        case(H3[2], 3.0, 'seminaire', [[0, 600, 1060, 1.3]], [A('NADIA', 'inquiet', 480, 1790, pose='mainsBouche', regard=-1), A('FERRAND', 'ruse', 680, 1790, regard=-1, contacts=[dict(de=0, a=9, vers='NADIA', ou='epaule', main='d')])], dy=1)]),
+     planche('r02', V("Puis Yanis nous a trahis. Et Victor m'a dit : « C'est moi qui t'ai choisi. »", '[tense, quick]'), [
+        case(H2[0], 0, 'seminaire', [[0, 540, 980, 2.4]], [A('YANIS', 'sombre', 540, 1800)], dx=-1, onomato='ドン'),
+        case(H2[1], 2.0, 'seminaire', [[0, 540, 960, 2.4]], [A('VICTOR', 'ruse', 540, 1740)], dy=1, focus=True, onomato='ゴゴゴ')])],
 }
 ep = Path(sys.argv[1]); f = ep / 'script.json'; d = json.loads(f.read_text())
 n = d['numero']

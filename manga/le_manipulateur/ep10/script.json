@@ -1,0 +1,1577 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 10,
+ "titre": "Le Manipulateur",
+ "suivant": "Saison 2 : bientôt",
+ "rythme": 1.18,
+ "plans": [
+  {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Au gala de Victor, tout devait se jouer. Mais le micro a été coupé. Et Ferrand tenait ma mère.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        960,
+        1.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "joie",
+        "x": 540,
+        "y": 1740,
+        "pose": "brasOuverts"
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.6,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "choc",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": 1,
+     "focus": true
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        600,
+        1060,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "NADIA",
+        "expr": "inquiet",
+        "x": 480,
+        "y": 1790,
+        "pose": "mainsBouche",
+        "regard": -1
+       },
+       {
+        "perso": "FERRAND",
+        "expr": "ruse",
+        "x": 680,
+        "y": 1790,
+        "regard": -1,
+        "contacts": [
+         {
+          "de": 0,
+          "a": 9,
+          "vers": "NADIA",
+          "ou": "epaule",
+          "main": "d"
+         }
+        ]
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Puis Yanis nous a trahis. Et Victor m'a dit : « C'est moi qui t'ai choisi. »",
+    "jeu": "[tense, quick]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       980
+      ],
+      [
+       30,
+       1080
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "sombre",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": -1,
+     "onomato": "ドン"
+    },
+    {
+     "poly": [
+      [
+       30,
+       1120
+      ],
+      [
+       1050,
+       1020
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        960,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1740
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true,
+     "onomato": "ゴゴゴ"
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Alors, Rayan ? Tu appelles Léa, oui ou non ?",
+    "jeu": "[impatient, cold]"
+   },
+   "cam": [
+    [
+     0,
+     640,
+     1060,
+     1.0
+    ],
+    [
+     4,
+     700,
+     1020,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": 260,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "inquiet",
+     "x": 480,
+     "y": 1790,
+     "pose": "mainsBouche",
+     "regard": -1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "ruse",
+     "x": 660,
+     "y": 1790,
+     "pose": "repos",
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 0,
+       "a": 9,
+       "vers": "NADIA",
+       "ou": "epaule",
+       "main": "d"
+      }
+     ]
+    },
+    {
+     "perso": "YANIS",
+     "expr": "sombre",
+     "x": 840,
+     "y": 1800,
+     "pose": "brasCroises",
+     "regard": -1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "ruse",
+     "x": 1000,
+     "y": 1740,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ],
+   "effet": "ombre"
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "D'accord. J'appelle.",
+    "jeu": "[defeated, quiet]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "YANIS",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et là… Yanis m'a fait un clin d'œil.",
+    "jeu": "[inner voice, a hint of a smile]",
+    "off": true
+   },
+   "onomato": "キラッ"
+  },
+  {
+   "id": "p04",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "plan": "planche",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Jeudi soir. Sur le toit. Yanis et moi, on avait tout prévu. Même sa trahison.",
+    "jeu": "[narrating, quick]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       880
+      ],
+      [
+       30,
+       980
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "toit",
+      "cam": [
+       [
+        0,
+        540,
+        1060,
+        1.25
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "ruse",
+        "x": 400,
+        "y": 1810,
+        "pose": "indexLeve",
+        "regard": 1
+       },
+       {
+        "perso": "YANIS",
+        "expr": "joie",
+        "x": 680,
+        "y": 1800,
+        "pose": "presente",
+        "regard": -1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1020
+      ],
+      [
+       1050,
+       920
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.4,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        640,
+        1060,
+        1.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "sombre",
+        "x": 420,
+        "y": 1800,
+        "regard": 1
+       },
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 780,
+        "y": 1740,
+        "pose": "brasCroises",
+        "regard": -1
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "plan": "planche",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Si je te trahis pour de faux, Victor croira tout ce que je lui dis. Il ne vérifiera rien.",
+    "jeu": "[conspiratorial, memory]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       880
+      ],
+      [
+       30,
+       980
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "toit",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1800,
+        "pose": "indexLeve"
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1020
+      ],
+      [
+       1050,
+       920
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.6,
+     "scene": {
+      "decor": "toit",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "joie",
+        "x": 540,
+        "y": 1810
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le biais de confirmation, Victor. C'est vous qui m'avez appris ça.",
+    "jeu": "[calm, cold smile]"
+   },
+   "effet": "focus",
+   "onomato": "キッ"
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Qu'est-ce que tu racontes ?",
+    "jeu": "[irritated, uneasy]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "YANIS",
+   "expr": "joie",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Le micro coupé, c'était celui de Rayan, patron. Le vôtre… tourne depuis le début.",
+    "jeu": "[cheeky, triumphant]"
+   }
+  },
+  {
+   "id": "p09b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Yanis… Toi ?",
+    "jeu": "[shocked, quiet]"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p09c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "YANIS",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "« Utile jusqu'à l'été. Puis : à jeter. » Vous vous souvenez, patron ?",
+    "jeu": "[cold, proud]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p10",
+   "plan": "photo",
+   "ambiance": "choc",
+   "fond": "seminaire",
+   "legende": "● EN DIRECT — écran géant",
+   "figee": 1,
+   "choc": 1.6,
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.6
+    }
+   ],
+   "scene": {
+    "decor": "seminaire",
+    "cam": [
+     [
+      0,
+      700,
+      1040,
+      1.2
+     ]
+    ],
+    "acteurs": [
+     {
+      "perso": "NADIA",
+      "expr": "inquiet",
+      "x": 480,
+      "y": 1790,
+      "pose": "mainsBouche",
+      "regard": 1
+     },
+     {
+      "perso": "VICTOR",
+      "expr": "ruse",
+      "x": 820,
+      "y": 1740,
+      "pose": "indexLeve",
+      "regard": -1
+     }
+    ]
+   },
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Sur l'écran géant, trois cents invités venaient de tout voir. Et de tout entendre.",
+    "jeu": "[inner voice, triumphant]",
+    "off": true
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Mes amis ! C'est une mise en scène ! Ce garçon est jaloux, il veut nous détruire !",
+    "jeu": "[panicking, shouting]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     980,
+     1.25
+    ],
+    [
+     4,
+     540,
+     960,
+     1.5
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "VICTOR",
+     "expr": "choc",
+     "x": 540,
+     "y": 1740,
+     "pose": "brasOuverts"
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "foule",
+     "a": 0
+    }
+   ],
+   "secousse": 3
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il essayait de recadrer. Mais cette fois, tout le monde avait vu les faits.",
+    "jeu": "[inner voice, calm]",
+    "off": true
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "C'est trop tard, Victor. Les journalistes ont le carnet depuis une heure.",
+    "jeu": "[calm, cold, victorious]"
+   },
+   "cam": [
+    [
+     0,
+     600,
+     1060,
+     1.1
+    ],
+    [
+     4.5,
+     640,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 360,
+     "y": 1810,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "choc",
+     "x": 900,
+     "y": 1740,
+     "pose": "recule",
+     "regard": -1
+    },
+    {
+     "perso": "LEA",
+     "expr": "ruse",
+     "x": -150,
+     "y": 1770,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        620,
+        1770
+       ],
+       320,
+       "presente"
+      ]
+     ],
+     "regard": 1,
+     "sac": true
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Les policiers aussi. Tous les noms. Tous les comptes.",
+    "jeu": "[cold smile]"
+   },
+   "onomato": "キッ",
+   "cadrage": "contre"
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Patron… Je crois que c'est fini. Pour vous.",
+    "jeu": "[cold, detached, clearly]"
+   }
+  },
+  {
+   "id": "p16",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ferrand a été le premier à partir. Sans un regard pour son patron.",
+    "jeu": "[inner voice, quiet]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     640,
+     1060,
+     1.05
+    ],
+    [
+     5,
+     700,
+     1040,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "VICTOR",
+     "expr": "choc",
+     "x": 400,
+     "y": 1740,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 640,
+     "y": 1790,
+     "pistes": [
+      [
+       0.4,
+       "marche",
+       [
+        1250,
+        1790
+       ],
+       220
+      ]
+     ],
+     "regard": 1,
+     "orients": [
+      [
+       0,
+       "profil"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Tu as été un excellent élève, Rayan.",
+    "jeu": "[quiet, bitter, defeated]"
+   }
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Non. J'ai juste été le dernier.",
+    "jeu": "[calm, firm]"
+   },
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.2
+    }
+   ],
+   "pad": 1.0
+  },
+  {
+   "id": "p18b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "LEA",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Pas mal… pour un débutant.",
+    "jeu": "[amused, proud]"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 10,
+   "nom": "TOUTES À LA FOIS",
+   "illustration": "toutes",
+   "pad": 1.4,
+   "points": [
+    "Un manipulateur ne compte jamais sur une seule technique.",
+    "Il les enchaîne, vite, jusqu'à ce qu'on ne pense plus par soi-même.",
+    "Se protéger : ralentir. Le temps est l'ennemi du manipulateur."
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "La dernière leçon : un manipulateur ne se sert jamais d'une seule technique. Il les enchaîne, jusqu'à ce qu'on ne réfléchisse plus. Alors, ralentissez.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Vingt-trois heures quarante. Victor Sorel est sorti par la grande porte. Menottes aux poignets.",
+    "jeu": "[inner voice, solemn]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.1
+    ],
+    [
+     5,
+     640,
+     1020,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "VICTOR",
+     "expr": "honte",
+     "x": 300,
+     "y": 1740,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        1250,
+        1740
+       ],
+       150,
+       "teteBasse"
+      ]
+     ],
+     "regard": 1,
+     "pose": "teteBasse",
+     "orients": [
+      [
+       0,
+       "profil"
+      ]
+     ]
+    }
+   ],
+   "gyro": true
+  },
+  {
+   "id": "p21",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "On se reverra, Rayan.",
+    "jeu": "[quiet, cold]"
+   },
+   "gyro": true
+  },
+  {
+   "id": "p22",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Mon fils… Mon fils.",
+    "jeu": "[crying, relieved]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.3
+    ],
+    [
+     3.5,
+     540,
+     1040,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sourireTriste",
+     "x": 420,
+     "y": 1810,
+     "pose": "repos",
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0.2,
+       "a": 9,
+       "vers": "NADIA",
+       "ou": "dos",
+       "main": "g"
+      }
+     ]
+    },
+    {
+     "perso": "NADIA",
+     "expr": "triste",
+     "x": 640,
+     "y": 1790,
+     "pose": "repos",
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 0.2,
+       "a": 9,
+       "vers": "RAYAN",
+       "ou": "dos",
+       "main": "d"
+      }
+     ]
+    }
+   ],
+   "gyro": true
+  },
+  {
+   "id": "p23",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Les comptes du Cercle sont gelés. On va peut-être récupérer une partie de l'argent.",
+    "jeu": "[warm, hopeful]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.05
+    ],
+    [
+     5,
+     560,
+     1040,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 340,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "joie",
+     "x": 620,
+     "y": 1790,
+     "pose": "presente",
+     "regard": -1
+    },
+    {
+     "perso": "INES",
+     "expr": "excite",
+     "x": 860,
+     "y": 1860,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "INES",
+   "expr": "excite",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "INES",
+    "texte": "Alors on pourra avoir une porte qui ferme ?",
+    "jeu": "[excited, hopeful]"
+   },
+   "onomato": "ワッ"
+  },
+  {
+   "id": "p25",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Une porte qui ferme. Promis, ma puce.",
+    "jeu": "[laughing, tender]"
+   }
+  },
+  {
+   "id": "p26",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "On n'avait pas tout récupéré. Mais on était ensemble. Et plus personne ne nous ferait signer quoi que ce soit.",
+    "jeu": "[warm inner voice]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.15
+    ],
+    [
+     5,
+     560,
+     1060,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 380,
+     "y": 1810,
+     "pose": "repos",
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0.3,
+       "a": 9,
+       "vers": "INES",
+       "ou": "epaule",
+       "main": "g"
+      }
+     ]
+    },
+    {
+     "perso": "NADIA",
+     "expr": "joie",
+     "x": 680,
+     "y": 1790,
+     "pose": "repos",
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 0.3,
+       "a": 9,
+       "vers": "INES",
+       "ou": "epaule",
+       "main": "d"
+      }
+     ]
+    },
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": 540,
+     "y": 1860,
+     "pose": "brasLeves"
+    }
+   ]
+  },
+  {
+   "id": "p26b",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Rayan… je suis fière de toi. Tellement fière.",
+    "jeu": "[tender, emotional]"
+   }
+  },
+  {
+   "id": "p26c",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "RAYAN",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Moi aussi, maman. Fier de nous.",
+    "jeu": "[emotional, warm]"
+   },
+   "pad": 0.6
+  },
+  {
+   "id": "p27",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Et maintenant, on fait quoi ? On monte notre propre Cercle ?",
+    "jeu": "[joking, relaxed]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4,
+     540,
+     1040,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 400,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 680,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "RAYAN",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Non. On apprend aux autres à ne pas se faire avoir.",
+    "jeu": "[smiling, sincere]"
+   }
+  },
+  {
+   "id": "p29",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "YANIS",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Ça me va, frère.",
+    "jeu": "[warm, laughing]"
+   },
+   "pad": 0.6
+  },
+  {
+   "id": "p30",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Je pars, Rayan. Une nouvelle ville. Un nouveau nom.",
+    "jeu": "[soft, calm]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4,
+     540,
+     1040,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "sourireTriste",
+     "x": 700,
+     "y": 1770,
+     "pose": "repos",
+     "regard": -1,
+     "sac": true
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Pourquoi ? Victor est en prison. C'est fini.",
+    "jeu": "[confused]"
+   }
+  },
+  {
+   "id": "p32",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sourireTriste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "J'ai donné une copie du carnet aux journalistes. Seulement les pages de Victor.",
+    "jeu": "[quiet, careful]"
+   }
+  },
+  {
+   "id": "p33",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et les autres pages ?",
+    "jeu": "[suspicious]"
+   }
+  },
+  {
+   "id": "p34",
+   "plan": "carnet",
+   "ambiance": "menace",
+   "titre": "Le Cercle",
+   "entoure": 3,
+   "onomato": "ゴゴゴ",
+   "pad": 1.0,
+   "lignes": [
+    "V. Sorel — Paris — arrêté.",
+    "M. — Lyon — 40 recrues.",
+    "K. — Marseille — 65 recrues.",
+    "Tout en haut : ???"
+   ],
+   "voix": {
+    "perso": "LEA",
+    "texte": "Victor n'était qu'un étage, Rayan. Il y en a d'autres. Dans d'autres villes.",
+    "jeu": "[low, serious]",
+    "off": true
+   }
+  },
+  {
+   "id": "p35",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Le Cercle n'a jamais eu un seul chef.",
+    "jeu": "[slow, ominous]"
+   },
+   "effet": "focus",
+   "onomato": "ゴゴゴ"
+  },
+  {
+   "id": "p36",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Elle est partie avec son carnet noir. Et moi, j'ai compris une chose.",
+    "jeu": "[inner voice, quiet]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.1
+    ],
+    [
+     5,
+     540,
+     1030,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": 640,
+     "y": 1770,
+     "pistes": [
+      [
+       0.3,
+       "marche",
+       [
+        1300,
+        1770
+       ],
+       200
+      ]
+     ],
+     "regard": 1,
+     "sac": true,
+     "orients": [
+      [
+       0,
+       "dos"
+      ]
+     ]
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p37",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ce n'était que le début.",
+    "jeu": "[inner voice, determined]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.6
+  },
+  {
+   "id": "p38",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

@@ -199,7 +199,76 @@ def ep09():
     FIN('p30'),
     ])
 
-EPISODES = {7: ep07, 8: ep08, 9: ep09}
+def ep10():
+    BAL = [A('RAYAN', 'sombre', 260, 1810, pose='mainsPoches', regard=1), A('NADIA', 'inquiet', 480, 1790, pose='mainsBouche', regard=-1),
+           A('FERRAND', 'ruse', 660, 1790, pose='repos', regard=-1, contacts=[dict(de=0, a=9, vers='NADIA', ou='epaule', main='d')]), A('YANIS', 'sombre', 840, 1800, pose='brasCroises', regard=-1), A('VICTOR', 'ruse', 1000, 1740, pose='mainsPoches', regard=-1)]
+    return dict(serie='LE MANIPULATEUR', numero=10, titre='Le Manipulateur', suivant='Saison 2 : bientôt', rythme=1.18, plans=[
+    S('p01', 'seminaire', 'menace', V('VICTOR', "Alors, Rayan ? Tu appelles Léa, oui ou non ?", '[impatient, cold]'), [[0, 640, 1060, 1.0], [4, 700, 1020, 1.2]], BAL, effet='ombre'),
+    G('p02', 'seminaire', 'RAYAN', 'sombre', 'tension', "D'accord. J'appelle.", '[defeated, quiet]'),
+    G('p03', 'seminaire', 'YANIS', 'ruse', 'tension', "Et là… Yanis m'a fait un clin d'œil.", '[inner voice, a hint of a smile]', True, onomato='キラッ'),
+    TITRE('p04'),
+    P('p05', 'calme', V('RAYAN', "Jeudi soir. Sur le toit. Yanis et moi, on avait tout prévu. Même sa trahison.", '[narrating, quick]', True), [
+        C(H2[0], 0, 'toit', [[0, 540, 1060, 1.25]], [A('RAYAN', 'ruse', 400, 1810, pose='indexLeve', regard=1), A('YANIS', 'joie', 680, 1800, pose='presente', regard=-1)], dx=-1),
+        C(H2[1], 2.4, 'seminaire', [[0, 640, 1060, 1.2]], [A('YANIS', 'sombre', 420, 1800, regard=1), A('VICTOR', 'charme', 780, 1740, pose='brasCroises', regard=-1)], dy=1)]),
+    P('p06', 'calme', V('YANIS', "Si je te trahis pour de faux, Victor croira tout ce que je lui dis. Il ne vérifiera rien.", '[conspiratorial, memory]', True), [
+        C(H2[0], 0, 'toit', [[0, 540, 980, 2.2]], [A('YANIS', 'ruse', 540, 1800, pose='indexLeve')], dx=-1),
+        C(H2[1], 2.6, 'toit', [[0, 540, 980, 2.3]], [A('RAYAN', 'joie', 540, 1810)], dy=1)]),
+    G('p07', 'seminaire', 'RAYAN', 'ruse', 'tension', "Le biais de confirmation, Victor. C'est vous qui m'avez appris ça.", '[calm, cold smile]', effet='focus', onomato='キッ'),
+    G('p08', 'seminaire', 'VICTOR', 'sceptique', 'tension', "Qu'est-ce que tu racontes ?", '[irritated, uneasy]'),
+    G('p09', 'seminaire', 'YANIS', 'joie', 'tension', "Le micro coupé, c'était celui de Rayan, patron. Le vôtre… tourne depuis le début.", '[cheeky, triumphant]'),
+    G('p09b', 'seminaire', 'VICTOR', 'choc', 'choc', "Yanis… Toi ?", '[shocked, quiet]', effet='focus'),
+    G('p09c', 'seminaire', 'YANIS', 'determine', 'tension', "« Utile jusqu'à l'été. Puis : à jeter. » Vous vous souvenez, patron ?", '[cold, proud]', cadrage='contre'),
+    dict(id='p10', plan='photo', ambiance='choc', fond='seminaire', legende='● EN DIRECT — écran géant', figee=1, choc=1.6, sfx=IMPACT(1.6),
+         scene=dict(decor='seminaire', cam=[[0, 700, 1040, 1.2]], acteurs=[A('NADIA', 'inquiet', 480, 1790, pose='mainsBouche', regard=1), A('VICTOR', 'ruse', 820, 1740, pose='indexLeve', regard=-1)]),
+         voix=V('RAYAN', "Sur l'écran géant, trois cents invités venaient de tout voir. Et de tout entendre.", '[inner voice, triumphant]', True)),
+    S('p11', 'seminaire', 'choc', V('VICTOR', "Mes amis ! C'est une mise en scène ! Ce garçon est jaloux, il veut nous détruire !", '[panicking, shouting]'), [[0, 540, 980, 1.25], [4, 540, 960, 1.5]],
+      [A('VICTOR', 'choc', 540, 1740, pose='brasOuverts')], sfx=[dict(nom='foule', a=0)], secousse=3),
+    G('p12', 'seminaire', 'RAYAN', 'determine', 'tension', "Il essayait de recadrer. Mais cette fois, tout le monde avait vu les faits.", '[inner voice, calm]', True),
+    S('p13', 'seminaire', 'tension', V('LEA', "C'est trop tard, Victor. Les journalistes ont le carnet depuis une heure.", '[calm, cold, victorious]'), [[0, 600, 1060, 1.1], [4.5, 640, 1020, 1.3]],
+      [A('RAYAN', 'joie', 360, 1810, pose='repos', regard=1), A('VICTOR', 'choc', 900, 1740, pose='recule', regard=-1), A('LEA', 'ruse', -150, 1770, pistes=[[0, 'marche', [620, 1770], 320, 'presente']], regard=1, sac=True)]),
+    G('p14', 'seminaire', 'LEA', 'ruse', 'tension', "Les policiers aussi. Tous les noms. Tous les comptes.", '[cold smile]', onomato='キッ', cadrage='contre'),
+    G('p15', 'seminaire', 'FERRAND', 'sombre', 'menace', "Patron… Je crois que c'est fini. Pour vous.", '[cold, detached, clearly]'),
+    S('p16', 'seminaire', 'tension', V('RAYAN', "Ferrand a été le premier à partir. Sans un regard pour son patron.", '[inner voice, quiet]', True), [[0, 640, 1060, 1.05], [5, 700, 1040, 1.15]],
+      [A('VICTOR', 'choc', 400, 1740, pose='repos', regard=1), A('FERRAND', 'sombre', 640, 1790, pistes=[[.4, 'marche', [1250, 1790], 220]], regard=1, orients=[[0, 'profil']])]),
+    G('p17', 'seminaire', 'VICTOR', 'sombre', 'menace', "Tu as été un excellent élève, Rayan.", '[quiet, bitter, defeated]'),
+    G('p18', 'seminaire', 'RAYAN', 'determine', 'choc', "Non. J'ai juste été le dernier.", '[calm, firm]', effet='focus', onomato='ドン', sfx=IMPACT(.2), pad=1.0),
+    G('p18b', 'seminaire', 'LEA', 'sourireTriste', 'calme', "Pas mal… pour un débutant.", '[amused, proud]'),
+    dict(id='p19', plan='technique', ambiance='calme', numero=10, nom='TOUTES À LA FOIS', illustration='toutes', pad=1.4,
+         points=["Un manipulateur ne compte jamais sur une seule technique.", "Il les enchaîne, vite, jusqu'à ce qu'on ne pense plus par soi-même.", "Se protéger : ralentir. Le temps est l'ennemi du manipulateur."],
+         voix=V('RAYAN', "La dernière leçon : un manipulateur ne se sert jamais d'une seule technique. Il les enchaîne, jusqu'à ce qu'on ne réfléchisse plus. Alors, ralentissez.", '[calm, explanatory]', True)),
+    S('p20', 'seminaire', 'tension', V('RAYAN', "Vingt-trois heures quarante. Victor Sorel est sorti par la grande porte. Menottes aux poignets.", '[inner voice, solemn]', True), [[0, 540, 1040, 1.1], [5, 640, 1020, 1.25]],
+      [A('VICTOR', 'honte', 300, 1740, pistes=[[0, 'marche', [1250, 1740], 150, 'teteBasse']], regard=1, pose='teteBasse', orients=[[0, 'profil']])], gyro=True),
+    G('p21', 'seminaire', 'VICTOR', 'sombre', 'menace', "On se reverra, Rayan.", '[quiet, cold]', gyro=True),
+    S('p22', 'seminaire', 'famille', V('NADIA', "Mon fils… Mon fils.", '[crying, relieved]'), [[0, 540, 1060, 1.3], [3.5, 540, 1040, 1.45]],
+      [A('RAYAN', 'sourireTriste', 420, 1810, pose='repos', regard=1, contacts=[dict(de=.2, a=9, vers='NADIA', ou='dos', main='g')]), A('NADIA', 'triste', 640, 1790, pose='repos', regard=-1, contacts=[dict(de=.2, a=9, vers='RAYAN', ou='dos', main='d')])], gyro=True),
+    S('p23', 'cuisineSol', 'famille', V('NADIA', "Les comptes du Cercle sont gelés. On va peut-être récupérer une partie de l'argent.", '[warm, hopeful]'), [[0, 560, 1080, 1.05], [5, 560, 1040, 1.15]],
+      [A('RAYAN', 'joie', 340, 1810, pose='mainsPoches', regard=1), A('NADIA', 'joie', 620, 1790, pose='presente', regard=-1), A('INES', 'excite', 860, 1860, pose='repos', regard=-1)]),
+    G('p24', 'cuisine', 'INES', 'excite', 'famille', "Alors on pourra avoir une porte qui ferme ?", '[excited, hopeful]', onomato='ワッ'),
+    G('p25', 'cuisine', 'NADIA', 'joie', 'famille', "Une porte qui ferme. Promis, ma puce.", '[laughing, tender]'),
+    S('p26', 'cuisineSol', 'famille', V('RAYAN', "On n'avait pas tout récupéré. Mais on était ensemble. Et plus personne ne nous ferait signer quoi que ce soit.", '[warm inner voice]', True), [[0, 560, 1080, 1.15], [5, 560, 1060, 1.3]],
+      [A('RAYAN', 'joie', 380, 1810, pose='repos', regard=1, contacts=[dict(de=.3, a=9, vers='INES', ou='epaule', main='g')]), A('NADIA', 'joie', 680, 1790, pose='repos', regard=-1, contacts=[dict(de=.3, a=9, vers='INES', ou='epaule', main='d')]), A('INES', 'joie', 540, 1860, pose='brasLeves')]),
+    G('p26b', 'cuisine', 'NADIA', 'sourireTriste', 'calme', "Rayan… je suis fière de toi. Tellement fière.", '[tender, emotional]'),
+    G('p26c', 'cuisine', 'RAYAN', 'sourireTriste', 'calme', "Moi aussi, maman. Fier de nous.", '[emotional, warm]', pad=.6),
+    S('p27', 'toit', 'calme', V('YANIS', "Et maintenant, on fait quoi ? On monte notre propre Cercle ?", '[joking, relaxed]'), [[0, 540, 1060, 1.15], [4, 540, 1040, 1.3]],
+      [A('RAYAN', 'joie', 400, 1810, pose='mainsPoches', regard=1), A('YANIS', 'joie', 680, 1800, pose='mainsPoches', regard=-1)]),
+    G('p28', 'toit', 'RAYAN', 'joie', 'famille', "Non. On apprend aux autres à ne pas se faire avoir.", '[smiling, sincere]'),
+    G('p29', 'toit', 'YANIS', 'joie', 'famille', "Ça me va, frère.", '[warm, laughing]', pad=.6),
+    S('p30', 'pont', 'calme', V('LEA', "Je pars, Rayan. Une nouvelle ville. Un nouveau nom.", '[soft, calm]'), [[0, 540, 1060, 1.15], [4, 540, 1040, 1.3]],
+      [A('LEA', 'sourireTriste', 700, 1770, pose='repos', regard=-1, sac=True), A('RAYAN', 'inquiet', 380, 1830, pose='mainsPoches', regard=1)]),
+    G('p31', 'pont', 'RAYAN', 'inquiet', 'calme', "Pourquoi ? Victor est en prison. C'est fini.", '[confused]'),
+    G('p32', 'pont', 'LEA', 'sourireTriste', 'tension', "J'ai donné une copie du carnet aux journalistes. Seulement les pages de Victor.", '[quiet, careful]'),
+    G('p33', 'pont', 'RAYAN', 'sceptique', 'tension', "Et les autres pages ?", '[suspicious]'),
+    dict(id='p34', plan='carnet', ambiance='menace', titre='Le Cercle', entoure=3, onomato='ゴゴゴ', pad=1.0,
+         lignes=["V. Sorel — Paris — arrêté.", "M. — Lyon — 40 recrues.", "K. — Marseille — 65 recrues.", "Tout en haut : ???"],
+         voix=V('LEA', "Victor n'était qu'un étage, Rayan. Il y en a d'autres. Dans d'autres villes.", '[low, serious]', True)),
+    G('p35', 'pont', 'LEA', 'ruse', 'menace', "Le Cercle n'a jamais eu un seul chef.", '[slow, ominous]', effet='focus', onomato='ゴゴゴ'),
+    S('p36', 'pont', 'calme', V('RAYAN', "Elle est partie avec son carnet noir. Et moi, j'ai compris une chose.", '[inner voice, quiet]', True), [[0, 540, 1060, 1.1], [5, 540, 1030, 1.25]],
+      [A('LEA', 'neutre', 640, 1770, pistes=[[.3, 'marche', [1300, 1770], 200]], regard=1, sac=True, orients=[[0, 'dos']]), A('RAYAN', 'determine', 380, 1830, pose='mainsPoches', regard=1)]),
+    G('p37', 'pont', 'RAYAN', 'determine', 'menace', "Ce n'était que le début.", '[inner voice, determined]', True, effet='focus', final=True, pad=2.6),
+    FIN('p38'),
+    ])
+
+EPISODES = {7: ep07, 8: ep08, 9: ep09, 10: ep10}
 if __name__ == '__main__':
     for n in sys.argv[1:]:
         s = EPISODES[int(n)](); d = Path(f'le_manipulateur/ep{int(n):02d}'); d.mkdir(parents=True, exist_ok=True)
