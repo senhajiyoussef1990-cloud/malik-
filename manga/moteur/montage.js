@@ -60,6 +60,12 @@ function dessiner(t) {
   PLANS[p.plan](c, X);
   c.restore();
   c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'none'; c.globalAlpha = 1;
+  // gyrophares de police : rouge / bleu en alternance
+  if (p.gyro) for (const [x, col, ph] of [[0, '255,40,60', 0], [W, '40,100,255', Math.PI]]) {
+    const a = Math.max(0, Math.sin(t * 10 + ph)) * .6; if (a <= 0) continue;
+    const g = c.createRadialGradient(x, 260, 40, x, 260, 1500); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`);
+    c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();
+  }
   // flash blanc sur les impacts
   for (const s of p.sfx || []) if (s.nom === 'impact') { const f = 1 - seg(k, s.a, s.a + .25); if (k >= s.a && f > 0) { c.fillStyle = `rgba(255,255,255,${f * .9})`; c.fillRect(0, 0, W, H); } }
   // fondu au noir au début et à la fin de l'épisode

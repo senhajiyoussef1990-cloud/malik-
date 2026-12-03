@@ -1,0 +1,1582 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 7,
+ "titre": "Le passé de Léa",
+ "suivant": "Épisode 8 : L'appât",
+ "rythme": 1.18,
+ "plans": [
+  {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Pour sauver ma peau, j'ai fait semblant de rejoindre Victor. J'ai signé. Et Léa m'a donné un téléphone secret.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        480,
+        1000,
+        1.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "sombre",
+        "x": 420,
+        "y": 1800,
+        "pose": "signe",
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.6,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "FERRAND",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1790
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.2,
+     "scene": {
+      "decor": "pont",
+      "cam": [
+       [
+        0,
+        540,
+        1050,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "neutre",
+        "x": 680,
+        "y": 1770,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "determine",
+        "x": 380,
+        "y": 1830,
+        "pose": "presente",
+        "regard": 1
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Puis Victor m'a donné une mission : faire signer Sylvie, la collègue de ma mère. Avant vendredi.",
+    "jeu": "[tense, quick]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       980
+      ],
+      [
+       30,
+       1080
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "cuisineSol",
+      "cam": [
+       [
+        0,
+        560,
+        1080,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "NADIA",
+        "expr": "joie",
+        "x": 620,
+        "y": 1790,
+        "pose": "mainsHanches",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "neutre",
+        "x": 380,
+        "y": 1810,
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1120
+      ],
+      [
+       1050,
+       1020
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.2,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        960,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1740
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true,
+     "onomato": "ゴゴゴ"
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Sylvie ? Il veut que tu arnaques la collègue de ta mère ?",
+    "jeu": "[shocked, angry]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "choc",
+     "x": 700,
+     "y": 1770,
+     "pose": "brasOuverts",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Avant vendredi. Sinon, je ne sais pas ce qu'il va me faire.",
+    "jeu": "[worried, quick]"
+   }
+  },
+  {
+   "id": "p02b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Il teste ta loyauté. En te salissant les mains. C'est comme ça qu'il m'a eue, moi aussi.",
+    "jeu": "[cold, bitter]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p02c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Toi ? Il t'a eue, toi aussi ?",
+    "jeu": "[surprised]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Tu veux vraiment savoir ? Alors écoute bien.",
+    "jeu": "[quiet, sad]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "planche",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "J'avais dix-sept ans. Mes parents m'avaient mise dehors. Je dormais dans le métro.",
+    "jeu": "[quiet, memory]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       880
+      ],
+      [
+       30,
+       980
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "rue",
+      "cam": [
+       [
+        0,
+        540,
+        1040,
+        1.3
+       ],
+       [
+        4,
+        540,
+        1020,
+        1.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "triste",
+        "x": 540,
+        "y": 1770,
+        "pose": "teteBasse",
+        "sac": true
+       }
+      ]
+     },
+     "dx": -1,
+     "nb": true
+    },
+    {
+     "poly": [
+      [
+       30,
+       1020
+      ],
+      [
+       1050,
+       920
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.6,
+     "scene": {
+      "decor": "rue",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        2.2
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "fatigue",
+        "x": 540,
+        "y": 1790,
+        "pose": "genoux"
+       }
+      ]
+     },
+     "dy": 1,
+     "nb": true
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "plan": "planche",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Un soir, un homme m'a offert un repas. Puis un toit. Puis un travail.",
+    "jeu": "[quiet, memory]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       680
+      ],
+      [
+       30,
+       780
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "rue",
+      "cam": [
+       [
+        0,
+        560,
+        1040,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 700,
+        "y": 1740,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "LEA",
+        "expr": "triste",
+        "x": 380,
+        "y": 1790,
+        "pose": "teteBasse",
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1,
+     "nb": true
+    },
+    {
+     "poly": [
+      [
+       30,
+       820
+      ],
+      [
+       1050,
+       720
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.5,
+     "scene": {
+      "decor": "cuisineSol",
+      "cam": [
+       [
+        0,
+        560,
+        1060,
+        1.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "sourireTriste",
+        "x": 540,
+        "y": 1790,
+        "pose": "repos"
+       }
+      ]
+     },
+     "dx": 1,
+     "nb": true
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1060,
+        1.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "joie",
+        "x": 680,
+        "y": 1740,
+        "pose": "brasOuverts",
+        "regard": -1
+       },
+       {
+        "perso": "LEA",
+        "expr": "joie",
+        "x": 400,
+        "y": 1790,
+        "regard": 1
+       }
+      ]
+     },
+     "dy": 1,
+     "nb": true
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "planche",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Tu n'es pas une arnaqueuse, Léa. Tu es une coach. Tu aides les gens à oser.",
+    "jeu": "[warm, persuasive, memory]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       880
+      ],
+      [
+       30,
+       980
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        960,
+        2.3
+       ],
+       [
+        4,
+        540,
+        950,
+        2.5
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 540,
+        "y": 1740
+       }
+      ]
+     },
+     "dx": -1,
+     "nb": true
+    },
+    {
+     "poly": [
+      [
+       30,
+       1020
+      ],
+      [
+       1050,
+       920
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.8,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "ebloui",
+        "x": 540,
+        "y": 1770
+       }
+      ]
+     },
+     "dy": 1,
+     "nb": true,
+     "focus": true
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Il ne mentait jamais sur les faits. Jamais. Il changeait juste le cadre autour.",
+    "jeu": "[cold, precise]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "planche",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Un vieux monsieur a tout perdu à cause de moi. Et tu sais ce qu'il m'a écrit ? « Merci de m'avoir donné de l'espoir. »",
+    "jeu": "[sad, memory]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       880
+      ],
+      [
+       30,
+       980
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1050,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "charme",
+        "x": 680,
+        "y": 1770,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "DURAND",
+        "expr": "excite",
+        "x": 380,
+        "y": 1780,
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1,
+     "nb": true
+    },
+    {
+     "poly": [
+      [
+       30,
+       1020
+      ],
+      [
+       1050,
+       920
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.2,
+     "scene": {
+      "decor": "chambre",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        1.9
+       ],
+       [
+        3,
+        540,
+        980,
+        2.1
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "choc",
+        "x": 540,
+        "y": 1790,
+        "pose": "regardeTel"
+       }
+      ]
+     },
+     "dy": 1,
+     "nb": true,
+     "focus": true
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il te remerciait… de l'avoir ruiné ?",
+    "jeu": "[shocked, quiet]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Ce soir-là, j'ai volé le carnet noir de Victor. Tous les noms. Tous les comptes. Et je suis partie.",
+    "jeu": "[determined, low]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le carnet que Ferrand cherche… c'est toi qui l'as.",
+    "jeu": "[shocked, intense]"
+   },
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 0.8
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "persuasif",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Ta mission, accepte-la. Va voir Sylvie. Mais présente-lui l'offre… dans le bon cadre.",
+    "jeu": "[conspiratorial]"
+   }
+  },
+  {
+   "id": "p13b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le bon cadre ?",
+    "jeu": "[confused]"
+   }
+  },
+  {
+   "id": "p13c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Victor dit : « doubler ». Toi, tu diras : « tout perdre ». Mêmes faits. Autre cadre.",
+    "jeu": "[sly, clearly]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p14",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 7,
+   "nom": "LE RECADRAGE",
+   "illustration": "cadre",
+   "pad": 1.4,
+   "points": [
+    "On ne change pas les faits. On change la façon de les présenter.",
+    "« Une perte » devient « un investissement »… et la décision change.",
+    "Se protéger : reformuler soi-même. « Concrètement, je risque quoi ? »"
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle le recadrage. On ne touche pas aux faits. On change juste le cadre autour… et la décision change avec.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p15",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Rayan, voici Sylvie. Elle voulait rencontrer le génie de la famille !",
+    "jeu": "[warm, proud, teasing]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.05
+    ],
+    [
+     5,
+     560,
+     1040,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 300,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "joie",
+     "x": 560,
+     "y": 1790,
+     "pose": "presente",
+     "regard": 1
+    },
+    {
+     "perso": "SYLVIE",
+     "expr": "joie",
+     "x": 820,
+     "y": 1790,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "INES",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "INES",
+    "texte": "C'est toi la dame qui a hérité ? Tu vas acheter une maison ?",
+    "jeu": "[cheerful, curious]"
+   },
+   "onomato": "ワッ"
+  },
+  {
+   "id": "p16b",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "SYLVIE",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "SYLVIE",
+    "texte": "Peut-être, ma puce ! Mais d'abord, je voulais l'avis de ton frère.",
+    "jeu": "[warm, amused]"
+   }
+  },
+  {
+   "id": "p17",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le dossier de Victor était dans mon sac. Je l'ai sorti… et j'ai tout dit. Mais à ma façon.",
+    "jeu": "[inner voice, tense]",
+    "off": true
+   }
+  },
+  {
+   "id": "p18",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "On vous promet de doubler votre héritage. Mais si ça rate… vous perdez tout. Tout, d'un coup.",
+    "jeu": "[serious, slow]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.1
+    ],
+    [
+     5,
+     520,
+     1040,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": 360,
+     "y": 1810,
+     "pose": "presente",
+     "regard": 1
+    },
+    {
+     "perso": "SYLVIE",
+     "expr": "inquiet",
+     "x": 720,
+     "y": 1790,
+     "pose": "mainsBouche",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "SYLVIE",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SYLVIE",
+    "texte": "Tout ? Même ce que ma tante m'a laissé ?",
+    "jeu": "[worried, quiet]"
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Nous, on a tout perdu. Dix-huit mille euros, partis en une nuit.",
+    "jeu": "[bitter, slow, clearly]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p21",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "SYLVIE",
+   "expr": "determine",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "SYLVIE",
+    "texte": "Alors c'est non. Je préfère dormir tranquille.",
+    "jeu": "[firm, relieved]"
+   },
+   "onomato": "キッ"
+  },
+  {
+   "id": "p21b",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Pour la première fois, j'avais retourné ses armes contre lui.",
+    "jeu": "[warm, proud inner voice]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.15
+    ],
+    [
+     4,
+     560,
+     1060,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 380,
+     "y": 1810,
+     "pose": "repos",
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0.3,
+       "a": 9,
+       "vers": "NADIA",
+       "ou": "epaule",
+       "main": "g"
+      }
+     ]
+    },
+    {
+     "perso": "NADIA",
+     "expr": "joie",
+     "x": 660,
+     "y": 1790,
+     "pose": "mainsBouche",
+     "regard": -1
+    },
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": 860,
+     "y": 1860,
+     "pose": "saute",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Alors, Rayan ? Notre chère Sylvie ?",
+    "jeu": "[smooth, expectant]"
+   },
+   "cam": [
+    [
+     0,
+     640,
+     1080,
+     1.05
+    ],
+    [
+     4,
+     700,
+     1020,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 360,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": 760,
+     "y": 1740,
+     "pose": "mainsPoches",
+     "regard": -1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 980,
+     "y": 1790,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "neutre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Elle réfléchit. Elle a besoin d'un peu de temps.",
+    "jeu": "[calm, lying]"
+   }
+  },
+  {
+   "id": "p23b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Les gens qui réfléchissent… ne signent jamais.",
+    "jeu": "[cold, slow]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p24",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Vendredi, Rayan. Pas un jour de plus.",
+    "jeu": "[soft, deadly]"
+   },
+   "effet": "focus",
+   "onomato": "ゴゴゴ"
+  },
+  {
+   "id": "p25",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Léa ? Tu es là ?",
+    "jeu": "[worried, calling]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.1
+    ],
+    [
+     4,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": -120,
+     "y": 1830,
+     "pistes": [
+      [
+       0,
+       "course",
+       [
+        480,
+        1830
+       ],
+       420,
+       "brasOuverts"
+      ]
+     ],
+     "regard": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Personne. Juste sa boucle d'oreille rouge, par terre. Elle ne l'enlevait jamais.",
+    "jeu": "[inner voice, scared]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1100,
+     1.3
+    ],
+    [
+     5,
+     540,
+     1150,
+     1.7
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "choc",
+     "x": 540,
+     "y": 1830,
+     "pose": "genoux",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Allez, décroche… Décroche !",
+    "jeu": "[panicking, whisper]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.4
+    ],
+    [
+     3,
+     540,
+     1000,
+     1.7
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 540,
+     "y": 1830,
+     "pose": "telephone"
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "SYLVIE",
+    "texte": "Le numéro que vous avez demandé n'est plus attribué.",
+    "jeu": "[robotic, neutral, flat]",
+    "off": true
+   },
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ils l'ont trouvée.",
+    "jeu": "[shocked, clearly]"
+   },
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 1.0
+  },
+  {
+   "id": "p30",
+   "plan": "scene",
+   "decor": "cuisineNuitSol",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Allô ?",
+    "jeu": "[tired, surprised]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1060,
+     1.2
+    ],
+    [
+     3,
+     560,
+     1020,
+     1.4
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "fatigue",
+     "x": 560,
+     "y": 1790,
+     "pose": "telephone"
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "NADIA",
+   "expr": "neutre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Madame Benali ? Bonsoir. Je m'appelle Victor Sorel.",
+    "jeu": "[smooth, polite, phone]",
+    "off": true
+   }
+  },
+  {
+   "id": "p32",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "NADIA",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Comment vous avez eu mon numéro ?",
+    "jeu": "[worried]"
+   }
+  },
+  {
+   "id": "p33",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "NADIA",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Il faut qu'on parle de votre fils.",
+    "jeu": "[slow, soft, menacing]",
+    "off": true
+   },
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "final": true,
+   "pad": 2.4
+  },
+  {
+   "id": "p34",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

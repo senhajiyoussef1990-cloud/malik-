@@ -238,6 +238,65 @@ function illustrationEscalade(c, X) { // des piles de pièces qui montent : « j
   if (X.k > 2.7) { c.save(); c.globalAlpha = seg(X.k, 2.7, 3.0); c.fillStyle = '#d02a40'; c.font = '900 42px "Inter"'; c.textAlign = 'left'; c.translate(110, 560); c.rotate(-.06); c.fillText("« J'ai déjà trop mis", 0, 0); c.fillText('pour arrêter… »', 40, 52); c.restore(); }
 }
 
+function illustrationCadre(c, X) { // le même chiffre, deux cadres : « perdu » ou « investi »
+  const cadre = (x, k, sombre) => {
+    if (k <= 0) return; c.save(); c.globalAlpha = k; c.translate(x, 740); c.scale(.7 + .3 * k, .7 + .3 * k); c.rotate(sombre ? -.04 : .04);
+    c.fillStyle = sombre ? '#2a2630' : '#e0a830'; c.fillRect(-215, -210, 430, 420); trait(c, 6); c.strokeRect(-215, -210, 430, 420);
+    c.fillStyle = sombre ? '#4a4452' : '#ffd25a'; c.fillRect(-190, -185, 380, 370);
+    c.fillStyle = sombre ? '#1c1a22' : '#fff8e0'; c.fillRect(-160, -155, 320, 310);
+    c.fillStyle = sombre ? '#ff6a7a' : '#2e8a4a'; c.font = '900 66px "Inter"'; c.textAlign = 'center'; c.fillText('18 000 €', 0, 10);
+    c.fillStyle = sombre ? '#aaa' : ENCRE; c.font = '900 44px "Inter"'; c.fillText(sombre ? '« PERDUS »' : '« INVESTIS »', 0, 100);
+    c.font = '48px "Inter"'; c.fillText(sombre ? '☠' : '★', 0, -80); c.restore();
+  };
+  cadre(290, easeOut(seg(X.k, .5, 1.0)), true);
+  cadre(790, easeOut(seg(X.k, 1.4, 1.9)), false);
+  if (X.k > 2.2) { c.save(); c.globalAlpha = seg(X.k, 2.2, 2.5); c.fillStyle = '#d02a40'; c.font = '900 40px "Inter"'; c.textAlign = 'center'; c.translate(540, 520); c.rotate(-.03); c.fillText('MÊMES FAITS. AUTRE CADRE.', 0, 0); c.restore(); }
+}
+function illustrationSablier(c, X) { // le temps qui file + « plus que 1 »
+  const x = 300, y = 740, f = clamp(seg(X.k, .4, X.d - 1));
+  c.save(); c.translate(x, y); c.rotate(Math.sin(X.t * 2) * .03);
+  c.fillStyle = '#7a4a22'; c.fillRect(-150, -240, 300, 30); c.fillRect(-150, 210, 300, 30); trait(c, 5); c.strokeRect(-150, -240, 300, 30); c.strokeRect(-150, 210, 300, 30);
+  const verre = () => { c.beginPath(); c.moveTo(-120, -210); c.lineTo(120, -210); c.quadraticCurveTo(120, -60, 14, 0); c.quadraticCurveTo(120, 60, 120, 210); c.lineTo(-120, 210); c.quadraticCurveTo(-120, 60, -14, 0); c.quadraticCurveTo(-120, -60, -120, -210); c.closePath(); };
+  verre(); c.fillStyle = 'rgba(200,230,255,.35)'; c.fill();
+  c.save(); verre(); c.clip(); c.fillStyle = '#e0a830';
+  const hh = 190 * (1 - f); c.fillRect(-130, -10 - hh, 260, hh);
+  c.beginPath(); c.moveTo(-125, 210); c.lineTo(125, 210); c.lineTo(0, 210 - 200 * f); c.closePath(); c.fill();
+  if (f < 1) c.fillRect(-4, -5, 8, 215); c.restore();
+  verre(); trait(c, 6); c.stroke(); c.restore();
+  const n = Math.max(1, 5 - Math.floor(seg(X.k, .8, 2.6) * 4.99));
+  c.save(); c.translate(760, 620); c.rotate(-.06); const bl = n === 1 && Math.floor(X.t * 4) % 2;
+  c.fillStyle = bl ? '#fff' : '#d02a40'; c.beginPath(); c.roundRect(-210, -70, 420, 140, 20); c.fill(); trait(c, 6); c.stroke();
+  c.fillStyle = bl ? '#d02a40' : '#fff'; c.font = '900 44px "Inter"'; c.textAlign = 'center'; c.fillText('DERNIÈRE CHANCE', 0, 16); c.restore();
+  c.fillStyle = ENCRE; c.font = '700 44px "Inter"'; c.textAlign = 'center'; c.fillText('Plus que', 760, 790);
+  c.fillStyle = '#d02a40'; c.font = '900 150px "Inter"'; c.fillText(String(n), 760, 940);
+}
+function illustrationLoupe(c, X) { // on ne voit que ce qui confirme ce qu'on croit déjà
+  const pts = [[180, 600, 1], [330, 860, 0], [470, 640, 1], [620, 900, 0], [760, 600, 0], [880, 820, 1], [250, 760, 0], [560, 780, 1], [900, 560, 0]];
+  const lx = lerp(200, 860, easeInOut(seg(X.k, .4, X.d - 1.2))), ly = 720 + Math.sin(X.k * 2) * 60, R = 150;
+  for (const [x, y, ok] of pts) {
+    const dans = Math.hypot(x - lx, y - ly) < R;
+    c.save(); c.globalAlpha = ok ? (dans ? 1 : .45) : .18; c.translate(x, y);
+    c.fillStyle = ok ? '#2e9a52' : '#d02a40'; c.font = `900 ${dans && ok ? 110 : 70}px "Inter"`; c.textAlign = 'center'; c.fillText(ok ? '✓' : '✗', 0, 30); c.restore();
+  }
+  c.save(); c.translate(lx, ly); trait(c, 26, '#3a2a1a'); c.beginPath(); c.moveTo(R * .72, R * .72); c.lineTo(R * 1.5, R * 1.5); c.stroke();
+  c.fillStyle = 'rgba(180,220,255,.25)'; c.beginPath(); c.arc(0, 0, R, 0, 7); c.fill(); trait(c, 14, ENCRE); c.stroke();
+  c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 8; c.beginPath(); c.arc(0, 0, R - 30, 3.6, 4.4); c.stroke(); c.restore();
+  if (X.k > 2.4) { c.save(); c.globalAlpha = seg(X.k, 2.4, 2.7); c.fillStyle = '#d02a40'; c.font = '900 40px "Inter"'; c.textAlign = 'center'; c.translate(540, 520); c.rotate(-.03); c.fillText('ON NE VOIT QUE CE QU\'ON CROIT DÉJÀ', 0, 0); c.restore(); }
+}
+function illustrationToutes(c, X) { // les neuf techniques de la saison, qui s'allument une à une
+  const noms = ['PREUVE SOCIALE', 'PIED DANS LA PORTE', 'RÉCIPROCITÉ', 'DISSONANCE', 'ANCRAGE', 'ESCALADE', 'RECADRAGE', 'RARETÉ', 'BIAIS DE CONFIRMATION'];
+  noms.forEach((nom, i) => {
+    const k = easeOut(seg(X.k, .3 + i * .22, .6 + i * .22)); if (k <= 0) return;
+    const x = 210 + (i % 3) * 330, y = 560 + Math.floor(i / 3) * 150;
+    c.save(); c.translate(x, y); c.scale(k, k); c.rotate(((i * 7) % 5 - 2) * .015);
+    c.fillStyle = i % 2 ? '#262d55' : '#d02a40'; c.beginPath(); c.roundRect(-150, -58, 300, 116, 16); c.fill(); trait(c, 5); c.stroke();
+    c.fillStyle = '#ffd25a'; c.font = '900 30px "Inter"'; c.textAlign = 'center'; c.fillText(String(i + 1), -118, -20);
+    c.fillStyle = '#fff'; c.font = '800 28px "Inter"'; decoupeLignes(c, nom, 250).forEach((l, j, L) => c.fillText(l, 6, 12 - (L.length - 1) * 16 + j * 32));
+    c.restore();
+  });
+  const lk = seg(X.k, 2.4, 3.4); if (lk > 0) { trait(c, 6, '#ffd25a'); c.setLineDash([14, 10]); c.beginPath(); for (let i = 0; i < 9 * lk; i++) { const x = 210 + (i % 3) * 330, y = 560 + Math.floor(i / 3) * 150; i ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); c.setLineDash([]); }
+}
+
 const PLANS = {
   scene(c, X) { dessineScene(c, X.plan, X); vignette(c, .3); },
   // une photo tendue vers la caméra (scène miniature dans un cadre de polaroïd)
@@ -429,6 +488,35 @@ const PLANS = {
     ]);
   },
 
+  // une page du carnet noir de Victor : notes manuscrites, une ligne entourée en rouge
+  carnet(c, X) {
+    const p = X.plan;
+    c.fillStyle = '#1a1210'; c.fillRect(0, 0, W, H); trame(c, .08);
+    const lp = c.createRadialGradient(540, 900, 100, 540, 900, 1100); lp.addColorStop(0, 'rgba(255,200,120,.25)'); lp.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = lp; c.fillRect(0, 0, W, H);
+    const a = easeOut(seg(X.k, 0, .5)), z = lerp(.85, 1, a) * lerp(1, 1.1, easeInOut(seg(X.k, .5, X.d)));
+    c.save(); c.translate(540, 980); c.rotate(lerp(.12, -.03, a)); c.scale(z, z);
+    c.fillStyle = '#0c0a0c'; c.beginPath(); c.roundRect(-440, -700, 880, 1400, 26); c.fill();
+    c.fillStyle = '#f2e8d2'; c.fillRect(-405, -665, 810, 1330); trait(c, 3, 'rgba(0,0,0,.4)'); c.strokeRect(-405, -665, 810, 1330);
+    c.strokeStyle = 'rgba(80,110,180,.25)'; c.lineWidth = 2; for (let y = -540; y < 640; y += 70) { c.beginPath(); c.moveTo(-380, y); c.lineTo(380, y); c.stroke(); }
+    c.strokeStyle = 'rgba(200,60,60,.35)'; c.beginPath(); c.moveTo(-300, -665); c.lineTo(-300, 665); c.stroke();
+    c.fillStyle = '#c02030'; c.fillRect(300, -700, 40, 260);
+    c.fillStyle = '#1a1a2a'; c.textAlign = 'left'; c.font = '700 58px "Comic Sans MS", cursive'; c.fillText(p.titre || '', -270, -575);
+    const L = p.lignes || [];
+    L.forEach((l, i) => {
+      const deb = .6 + i * (X.d - 2.2) / L.length, f = seg(X.k, deb, deb + .7); if (f <= 0) return;
+      const y = -450 + i * 140; c.font = '600 46px "Comic Sans MS", cursive'; c.fillStyle = '#1a1a2a';
+      const txt = l.slice(0, Math.ceil(l.length * f)); let yy = y;
+      for (const ll of decoupeLignes(c, txt, 640)) { c.fillText(ll, -270, yy); yy += 56; }
+      if (i === p.entoure && X.k > deb + .9) {
+        const e = easeOut(seg(X.k, deb + .9, deb + 1.5)), w = Math.min(680, c.measureText(l).width) + 60;
+        trait(c, 8, '#d02a40'); c.beginPath(); c.ellipse(-270 + w / 2 - 30, y - 14 + (yy - y - 56) / 2, w / 2 + 10, 50 + (yy - y - 56) / 2, -.03, -1, -1 + e * 6.6); c.stroke();
+      }
+    });
+    c.restore();
+    if (p.onomato && X.k > (p.onomato_a ?? X.d - 1.6)) { c.globalAlpha = seg(X.k, p.onomato_a ?? X.d - 1.6, (p.onomato_a ?? X.d - 1.6) + .3); onomato(c, p.onomato, 900, 260, 110, .1, '#fff', ENCRE); c.globalAlpha = 1; }
+    vignette(c, .7);
+  },
+
   technique(c, X) {
     const p = X.plan;
     c.fillStyle = '#f3efe6'; c.fillRect(0, 0, W, H); trame(c, .06);
@@ -441,7 +529,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else {
+    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {

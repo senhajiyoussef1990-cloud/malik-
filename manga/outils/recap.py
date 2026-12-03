@@ -43,6 +43,20 @@ RECAPS = {
      planche('r02', V("Mais en sortant, son bras droit a pris mon téléphone. Et il a vu le nom de Léa.", '[tense, quick]'), [
         case(H2[0], 0, 'seminaire', [[0, 560, 1060, 1.3]], [A('FERRAND', 'sombre', 680, 1790, pose='regardeTel', regard=-1), A('RAYAN', 'inquiet', 400, 1800, regard=1)], dx=-1),
         case(H2[1], 2.0, 'seminaire', [[0, 540, 980, 2.4]], [A('FERRAND', 'ruse', 540, 1790)], dy=1, focus=True, onomato='ゴゴゴ')])],
+ 7: [planche('r01', V("Pour sauver ma peau, j'ai fait semblant de rejoindre Victor. J'ai signé. Et Léa m'a donné un téléphone secret."), [
+        case(H3[0], 0, 'seminaire', [[0, 480, 1000, 1.6]], [A('RAYAN', 'sombre', 420, 1800, pose='signe', regard=1)], dx=-1),
+        case(H3[1], 1.6, 'seminaire', [[0, 540, 980, 2.4]], [A('FERRAND', 'ruse', 540, 1790)], dx=1),
+        case(H3[2], 3.2, 'pont', [[0, 540, 1050, 1.3]], [A('LEA', 'neutre', 680, 1770, pose='presente', regard=-1), A('RAYAN', 'determine', 380, 1830, pose='presente', regard=1)], dy=1)]),
+     planche('r02', V("Puis Victor m'a donné une mission : faire signer Sylvie, la collègue de ma mère. Avant vendredi.", '[tense, quick]'), [
+        case(H2[0], 0, 'cuisineSol', [[0, 560, 1080, 1.3]], [A('NADIA', 'joie', 620, 1790, pose='mainsHanches', regard=-1), A('RAYAN', 'neutre', 380, 1810, regard=1)], dx=-1),
+        case(H2[1], 2.2, 'seminaire', [[0, 540, 960, 2.4]], [A('VICTOR', 'ruse', 540, 1740)], dy=1, focus=True, onomato='ゴゴゴ')])],
+ 8: [planche('r01', V("Léa m'a raconté son passé. Victor ne mentait jamais sur les faits : il changeait le cadre. Alors j'ai recadré à mon tour."), [
+        case(H3[0], 0, 'seminaire', [[0, 540, 960, 2.3]], [A('VICTOR', 'charme', 540, 1740)], dx=-1, nb=True),
+        case(H3[1], 1.6, 'pont', [[0, 540, 1000, 2.2]], [A('LEA', 'ruse', 540, 1770, pose='indexLeve')], dx=1),
+        case(H3[2], 3.2, 'cuisineSol', [[0, 560, 1080, 1.2]], [A('RAYAN', 'sombre', 360, 1810, pose='presente', regard=1), A('SYLVIE', 'determine', 720, 1790, regard=-1)], dy=1)]),
+     planche('r02', V("Sylvie a dit non. Mais le lendemain, Léa avait disparu. Et Victor a appelé ma mère.", '[tense, quick]'), [
+        case(H2[0], 0, 'pont', [[0, 540, 1100, 1.4]], [A('RAYAN', 'choc', 540, 1830, pose='genoux')], dx=-1),
+        case(H2[1], 2.2, 'cuisineNuitSol', [[0, 560, 1000, 2.2]], [A('NADIA', 'choc', 560, 1790, pose='telephone')], dy=1, focus=True, onomato='ゴゴゴ')])],
 }
 ep = Path(sys.argv[1]); f = ep / 'script.json'; d = json.loads(f.read_text())
 n = d['numero']

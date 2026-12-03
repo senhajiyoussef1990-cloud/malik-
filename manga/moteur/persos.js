@@ -8,6 +8,7 @@ const PERSOS = {
   VICTOR: { peau: '#f3d6c0', ombre: '#d6a68e', chev: ['#e6e6f0', '#a2a2ba', '#ffffff'], coiffure: 'plaque', iris: ['#4a2e00', '#d4a017', '#fff3a8'], visage: 'mur', tenue: 'costume', lunettes: true, rides: true },
   LEA: { peau: '#f4dccb', ombre: '#d8ae98', chev: ['#15141f', '#07070d', '#3b3a5a'], coiffure: 'longs', iris: ['#2a0a3a', '#8a3ad0', '#e0b0ff'], visage: 'femme', tenue: 'veste', boucle: true },
   FERRAND: { peau: '#b07a55', ombre: '#8a5a3c', chev: ['#141218', '#050407', '#4a4a5a'], coiffure: 'plaque', iris: ['#10181c', '#5a7a8a', '#d0e6ee'], visage: 'mur', tenue: 'costumeNoir', barbe: true },
+  SYLVIE: { peau: '#f7dcc6', ombre: '#e0b098', chev: ['#d8b070', '#a8803e', '#f4dca0'], coiffure: 'carre', iris: ['#1a2030', '#4a6a9a', '#b0c8f0'], visage: 'femme', tenue: 'blouseRose' },
   DURAND: { peau: '#f5d3bc', ombre: '#dca690', chev: ['#9a3b2a', '#62211a', '#d0705a'], coiffure: 'carre', iris: ['#1a2a10', '#4f7a2a', '#b8d888'], visage: 'femme', tenue: 'tailleur' },
 };
 const FORMES = {
@@ -424,6 +425,7 @@ function echarpeQueue(c, P) {
 const TENUES = {
   manteau: { col: '#2b1624', colO: '#180b14', liseret: '#6b3550', echarpe: true, interieur: '#e8e4f0', colHaut: true, boutons: true },
   blouse: { col: '#7fb3d9', colO: '#5a8fbf', liseret: '#b4daf4', interieur: '#7fb3d9', vCol: true, stetho: true, badge: true },
+  blouseRose: { col: '#e89ab4', colO: '#c8708e', liseret: '#f8c8d8', interieur: '#e89ab4', vCol: true, badge: true },
   sweat: { col: '#ffd23f', colO: '#e0a820', liseret: '#fff0a0', interieur: '#ffd23f', capuche: true, cordons: true, epaules: .82, logo: true },
   hoodie: { col: '#3e9b5a', colO: '#2a6e3e', liseret: '#8fe0aa', interieur: '#2a2a2a', capuche: true, chaine: true, zip: true },
   costumeNoir: { col: '#24242c', colO: '#121218', liseret: '#4a4a5a', interieur: '#2a2a34', revers: true, cravate: '#101014', boutons: true },
