@@ -1,0 +1,1031 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 4,
+ "titre": "L'ami",
+ "suivant": "Épisode 5 : L'invitation",
+ "rythme": 1.12,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le jour suivant, j'ai retrouvé Yanis sur le toit. Là où on se racontait tout, depuis le collège.",
+    "jeu": "[quiet, nostalgic]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1150,
+     1.0
+    ],
+    [
+     5,
+     560,
+     1060,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "neutre",
+     "x": 720,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "orients": [
+      [
+       0,
+       "dos"
+      ]
+     ]
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": -150,
+     "y": 1810,
+     "pistes": [
+      [
+       0.4,
+       "marche",
+       [
+        360,
+        1810
+       ],
+       220,
+       "mainsPoches"
+      ]
+     ],
+     "vent": 0.3
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Yo, Rayan ! Alors, t'es prêt pour samedi ?",
+    "jeu": "[cheerful, excited]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.2
+    ],
+    [
+     3,
+     560,
+     1050,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 720,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "signe"
+      ],
+      [
+       1.6,
+       "mainsHanches"
+      ]
+     ],
+     "orients": [
+      [
+       0,
+       "dos"
+      ],
+      [
+       0.5,
+       "face"
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": 360,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Hier, devant le collège d'Inès. Les invitations. C'était toi ?",
+    "jeu": "[cold, controlled]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "YANIS",
+   "expr": "charme",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Ouais, je donne un coup de main au Cercle. Et alors ?",
+    "jeu": "[casual, defensive]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "tension",
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et alors ? Ils ont pris dix-huit mille euros à ma mère, Yanis !",
+    "jeu": "[angry, shouting]"
+   },
+   "cam": [
+    [
+     0,
+     520,
+     1050,
+     1.3
+    ],
+    [
+     3.5,
+     500,
+     1000,
+     1.5
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 360,
+     "y": 1810,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        460,
+        1810
+       ],
+       300,
+       "brasOuverts"
+      ]
+     ],
+     "regard": 1,
+     "vent": 0.4
+    },
+    {
+     "perso": "YANIS",
+     "expr": "neutre",
+     "x": 720,
+     "y": 1800,
+     "pose": "mainsHanches",
+     "pistes": [
+      [
+       1.5,
+       "recule"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "YANIS",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "duree": 2.2
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "YANIS",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "C'est pas ça. Les gains arrivent dans six mois. Victor me l'a expliqué.",
+    "jeu": "[stubborn, low]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Leur site n'existe plus ! Regarde !",
+    "jeu": "[urgent]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.4
+    ],
+    [
+     3,
+     540,
+     1010,
+     1.55
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 380,
+     "y": 1810,
+     "pose": "regardeTel",
+     "pistes": [
+      [
+       1.0,
+       "presente"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "sceptique",
+     "x": 700,
+     "y": 1800,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "site404",
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0.3
+    }
+   ],
+   "duree": 3.0
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "YANIS",
+   "expr": "persuasif",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "C'est juste une maintenance. Ça arrive à toutes les grandes entreprises.",
+    "jeu": "[dismissive, confident]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "RAYAN",
+   "expr": "triste",
+   "ambiance": "calme",
+   "effet": "focus",
+   "pad": 0.8,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il avait la preuve sous les yeux. Et il ne la voyait pas.",
+    "jeu": "[inner voice, sad]",
+    "off": true
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Toi, t'as tout perdu parce que t'as manqué de patience. Moi, j'y crois.",
+    "jeu": "[hurt, angry]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.1
+    ],
+    [
+     4.5,
+     600,
+     1060,
+     1.0
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "sombre",
+     "x": 700,
+     "y": 1800,
+     "pose": "poingsSerres",
+     "pistes": [
+      [
+       2.0,
+       "marche",
+       [
+        1250,
+        1800
+       ],
+       240
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "triste",
+     "x": 380,
+     "y": 1810,
+     "pose": "repos",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p13b",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "duree": 3.4,
+   "cam": [
+    [
+     0,
+     540,
+     1000,
+     1.3
+    ],
+    [
+     3.4,
+     540,
+     1100,
+     1.0
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "triste",
+     "x": 540,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "orients": [
+      [
+       0,
+       "dos"
+      ]
+     ],
+     "vent": 0.5
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il a vu le site. Il a vu les chiffres. Et il défend encore Victor !",
+    "jeu": "[frustrated, desperate]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.1
+    ],
+    [
+     4,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 360,
+     "y": 1830,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        460,
+        1830
+       ],
+       180,
+       "brasOuverts"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": 760,
+     "y": 1770,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "neutre",
+   "ambiance": "calme",
+   "cadrage": "contre",
+   "voix": {
+    "perso": "LEA",
+    "texte": "S'il admet que c'est une arnaque, il doit admettre qu'il y a fait entrer ses amis. Toi. Des familles.",
+    "jeu": "[calm, precise]"
+   }
+  },
+  {
+   "id": "p16",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "effet": "focus",
+   "pad": 0.6,
+   "voix": {
+    "perso": "LEA",
+    "texte": "Alors son cerveau choisit l'autre option. Victor a raison.",
+    "jeu": "[slow, intense]"
+   }
+  },
+  {
+   "id": "p17",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 4,
+   "nom": "LA DISSONANCE COGNITIVE",
+   "illustration": "bulles",
+   "pad": 1.4,
+   "points": [
+    "Quand nos actes contredisent la réalité, on ressent un malaise.",
+    "Pour le faire taire, on tord la réalité plutôt que d'avouer l'erreur.",
+    "Se protéger : se tromper n'est pas une honte. Plus tôt on l'admet, moins ça coûte."
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle la dissonance cognitive. Quand la vérité fait trop mal, on la change. Et plus on a investi, plus on défend ce qui nous ruine.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Alors comment je le sors de là ?",
+    "jeu": "[determined]"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Pas en l'attaquant. Il faut qu'il le voie de ses propres yeux. Samedi, tu iras à cette soirée.",
+    "jeu": "[serious, low]"
+   },
+   "cam": [
+    [
+     0,
+     600,
+     1060,
+     1.15
+    ],
+    [
+     5,
+     640,
+     1000,
+     1.4
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "sombre",
+     "x": 760,
+     "y": 1770,
+     "pistes": [
+      [
+       0.3,
+       "marche",
+       [
+        640,
+        1770
+       ],
+       120,
+       "indexLeve"
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 420,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p19b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et si Victor me reconnaît ?",
+    "jeu": "[nervous]"
+   }
+  },
+  {
+   "id": "p19c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "cadrage": "contre",
+   "onomato": "キッ",
+   "pad": 0.8,
+   "voix": {
+    "perso": "LEA",
+    "texte": "Il te reconnaîtra. C'est exactement ce que je veux.",
+    "jeu": "[cold, mysterious]"
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "scene",
+   "decor": "cuisineNuitSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Yanis est passé tout à l'heure. Il est vraiment gentil. Il m'a invitée pour samedi soir.",
+    "jeu": "[tired, warm, clearly]"
+   },
+   "cam": [
+    [
+     0,
+     620,
+     1080,
+     1.05
+    ],
+    [
+     5,
+     640,
+     1040,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "sourireTriste",
+     "x": 720,
+     "y": 1790,
+     "pose": "presente",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": -120,
+     "y": 1810,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        340,
+        1810
+       ],
+       230,
+       "repos"
+      ]
+     ],
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Maman… Tu n'iras pas. Promets-le-moi.",
+    "jeu": "[shaken, pleading]"
+   }
+  },
+  {
+   "id": "p22",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "NADIA",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Je n'ai plus rien à placer, mon chéri. Tu le sais bien.",
+    "jeu": "[gentle, sad]"
+   }
+  },
+  {
+   "id": "p23",
+   "plan": "scene",
+   "decor": "cuisineNuitSol",
+   "ambiance": "calme",
+   "effet": "ombre",
+   "pad": 1.0,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Samedi, c'est moi qui irai. À sa place.",
+    "jeu": "[inner voice, resolute]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.15
+    ],
+    [
+     4.5,
+     560,
+     1120,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "triste",
+     "x": 470,
+     "y": 1810,
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0.4,
+       "a": 9,
+       "vers": "NADIA",
+       "ou": "dos",
+       "dessus": true
+      }
+     ]
+    },
+    {
+     "perso": "NADIA",
+     "expr": "triste",
+     "x": 660,
+     "y": 1790,
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 0.6,
+       "a": 9,
+       "vers": "RAYAN",
+       "ou": "dos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "seminaire",
+   "sfx": [
+    {
+     "nom": "foule",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Quatorze, rue Molière. Vingt et une heures. Je n'avais jamais eu aussi peur.",
+    "jeu": "[tense, quiet]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1100,
+     1.0
+    ],
+    [
+     5,
+     540,
+     1040,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": -150,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        420,
+        1800
+       ],
+       220,
+       "mainsPoches"
+      ]
+     ],
+     "vent": 0
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "T'es venu ! Viens, faut que je te présente quelqu'un.",
+    "jeu": "[surprised, happy]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1060,
+     1.2
+    ],
+    [
+     3.5,
+     560,
+     1040,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 420,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 1150,
+     "y": 1790,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        720,
+        1790
+       ],
+       300,
+       "presente"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "onomato": "ゴゴゴ",
+   "duree": 3.6,
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0.4
+    }
+   ],
+   "cam": [
+    [
+     0,
+     640,
+     1060,
+     1.1
+    ],
+    [
+     3.6,
+     700,
+     1000,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 420,
+     "y": 1800,
+     "pose": "sursaut",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 720,
+     "y": 1790,
+     "pose": "presente",
+     "regard": -1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": 1250,
+     "y": 1740,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        930,
+        1740
+       ],
+       140,
+       "mainsPoches"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Rayan Benali. C'est bien ça ?",
+    "jeu": "[warm, calm, smooth]"
+   }
+  },
+  {
+   "id": "p28",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 0.8,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il connaissait mon prénom.",
+    "jeu": "[shocked inner whisper]",
+    "off": true
+   }
+  },
+  {
+   "id": "p29",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "final": true,
+   "pad": 2.2,
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Yanis m'a beaucoup parlé de toi. Tu m'as l'air… doué.",
+    "jeu": "[slow, smooth, menacing]"
+   }
+  },
+  {
+   "id": "p30",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

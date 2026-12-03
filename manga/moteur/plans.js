@@ -190,6 +190,25 @@ function illustrationCadeau(c, X) { // un petit cadeau part… un gros retour re
     if (v > .9) onomato(c, '!?', 960, 660, 90, .1, '#d02a40', '#fff'); }
 }
 
+function illustrationBulles(c, X) { // deux pensées s'entrechoquent… la vérité est rayée et remplacée
+  const a = easeOut(seg(X.k, .4, .8)); if (a <= 0) return;
+  c.save(); c.globalAlpha = a;
+  // tête de profil au centre
+  c.fillStyle = '#3a3346'; c.beginPath(); c.ellipse(540, 845, 115, 125, 0, 0, 7); c.fill(); c.beginPath(); c.moveTo(455, 930); c.quadraticCurveTo(540, 1000, 625, 930); c.lineTo(660, 990); c.lineTo(420, 990); c.fill();
+  const choc = seg(X.k, 1.6, 2.4), tremble = X.k > 1.6 && X.k < 3.2 ? Math.sin(X.t * 60) * 6 : 0;
+  const bulle = (x, y, txt, col, k) => { if (k <= 0) return; c.save(); c.globalAlpha = a * k; c.translate(x + tremble, y); c.scale(.6 + .4 * k, .6 + .4 * k);
+    c.fillStyle = '#fff'; c.beginPath(); c.roundRect(-235, -90, 470, 180, 70); c.fill(); trait(c, 6, col); c.stroke();
+    c.fillStyle = col; c.font = '800 46px "Inter"'; c.textAlign = 'center'; decoupeLignes(c, txt, 400).forEach((l, j, L) => c.fillText(l, 0, 16 - (L.length - 1) * 27 + j * 54)); c.restore(); };
+  bulle(275, 620, "J'ai convaincu mes amis", '#3a3346', easeOut(seg(X.k, .8, 1.2)));
+  const raye = seg(X.k, 2.6, 3.0), remplace = easeOut(seg(X.k, 3.2, 3.6));
+  if (remplace < 1) bulle(805, 620, 'Victor est un escroc', '#d02a40', easeOut(seg(X.k, 1.2, 1.6)) * (1 - remplace));
+  if (raye > 0 && remplace < 1) { trait(c, 12, '#d02a40'); c.beginPath(); c.moveTo(590, 570); c.lineTo(590 + 430 * raye, 680); c.stroke(); }
+  bulle(805, 620, 'Victor a raison', '#2a8a5a', remplace);
+  if (choc > 0 && choc < 1 || (X.k > 1.6 && X.k < 3.2)) { c.fillStyle = '#ffd25a'; trait(c, 4); c.beginPath(); c.moveTo(560, 520); c.lineTo(500, 640); c.lineTo(550, 640); c.lineTo(510, 760); c.lineTo(610, 600); c.lineTo(555, 600); c.lineTo(600, 520); c.closePath(); c.fill(); c.stroke(); }
+  if (remplace > .9) onomato(c, 'ホッ', 760, 860, 64, .1, '#2a8a5a', '#fff');
+  c.restore();
+}
+
 const PLANS = {
   scene(c, X) { dessineScene(c, X.plan, X); vignette(c, .3); },
   // une photo tendue vers la caméra (scène miniature dans un cadre de polaroïd)
@@ -393,7 +412,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else {
+    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {
