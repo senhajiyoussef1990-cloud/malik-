@@ -225,6 +225,19 @@ function illustrationAncre(c, X) { // un premier prix énorme… puis le « peti
   if (X.k > 3.2) onomato(c, '!?', 200, 900, 80, -.1, '#d02a40', '#fff');
 }
 
+function illustrationEscalade(c, X) { // des piles de pièces qui montent : « j'ai déjà trop mis pour arrêter »
+  const piles = [['500 €', 2], ['2 000 €', 5], ['5 000 €', 9], ['TOUT', 14]], x0 = 170, base = 960;
+  piles.forEach(([mot, n], i) => {
+    const k = easeOut(seg(X.k, .5 + i * .5, 1.0 + i * .5)); if (k <= 0) return;
+    const x = x0 + i * 245, m = Math.round(n * k);
+    for (let j = 0; j < m; j++) { const y = base - j * 26; c.fillStyle = i === 3 ? '#d02a40' : '#e0a830'; c.beginPath(); c.ellipse(x, y, 80, 20, 0, 0, 7); c.fill(); trait(c, 4); c.stroke();
+      c.fillStyle = i === 3 ? '#ff6a7a' : '#ffd25a'; c.beginPath(); c.ellipse(x, y - 5, 66, 13, 0, 0, 7); c.fill(); }
+    c.fillStyle = i === 3 ? '#d02a40' : '#3a3346'; c.font = '900 40px "Inter"'; c.textAlign = 'center'; c.fillText(mot, x, base - m * 26 - 30);
+  });
+  const fl = easeOut(seg(X.k, 1.2, 2.6)); if (fl > 0) { trait(c, 10, '#d02a40'); c.beginPath(); c.moveTo(150, 900); c.quadraticCurveTo(500, 860, 150 + 760 * fl, 900 - 420 * fl * fl); c.stroke(); }
+  if (X.k > 2.7) { c.save(); c.globalAlpha = seg(X.k, 2.7, 3.0); c.fillStyle = '#d02a40'; c.font = '900 42px "Inter"'; c.textAlign = 'left'; c.translate(110, 560); c.rotate(-.06); c.fillText("« J'ai déjà trop mis", 0, 0); c.fillText('pour arrêter… »', 40, 52); c.restore(); }
+}
+
 const PLANS = {
   scene(c, X) { dessineScene(c, X.plan, X); vignette(c, .3); },
   // une photo tendue vers la caméra (scène miniature dans un cadre de polaroïd)
@@ -428,7 +441,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else {
+    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {

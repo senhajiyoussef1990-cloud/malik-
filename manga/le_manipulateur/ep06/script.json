@@ -1,0 +1,970 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 6,
+ "titre": "Double jeu",
+ "suivant": "Épisode 7 : Le passé de Léa",
+ "rythme": 1.18,
+ "plans": [
+  {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Victor m'a proposé d'entrer dans son cercle. Cinq mille euros… puis cinq cents. L'ancrage.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1050,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 680,
+        "y": 1740,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "sceptique",
+        "x": 400,
+        "y": 1800,
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.6,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        960,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "persuasif",
+        "x": 540,
+        "y": 1740,
+        "pose": "indexLeve"
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.2,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "ebloui",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "plan": "planche",
+   "ambiance": "tension",
+   "recap": true,
+   "pad": 2.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Mais en sortant, son bras droit a pris mon téléphone. Et il a vu le nom de Léa.",
+    "jeu": "[tense, quick]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       980
+      ],
+      [
+       30,
+       1080
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1060,
+        1.3
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "FERRAND",
+        "expr": "sombre",
+        "x": 680,
+        "y": 1790,
+        "pose": "regardeTel",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "inquiet",
+        "x": 400,
+        "y": 1800,
+        "regard": 1
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1120
+      ],
+      [
+       1050,
+       1020
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.0,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.4
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "FERRAND",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1790
+       }
+      ]
+     },
+     "dy": 1,
+     "focus": true,
+     "onomato": "ゴゴゴ"
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Léa. Notre petite Léa. Elle te parle, maintenant ?",
+    "jeu": "[soft, amused, dangerous]"
+   },
+   "cam": [
+    [
+     0,
+     620,
+     1060,
+     1.1
+    ],
+    [
+     4.5,
+     680,
+     1000,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 330,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 540,
+     "y": 1790,
+     "pose": "brasCroises",
+     "regard": -1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "ruse",
+     "x": 820,
+     "y": 1740,
+     "pose": "regardeTel",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Alors, Rayan. Tu travailles pour elle ?",
+    "jeu": "[slow, cold smile]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Si je mentais mal, j'étais fini. Alors j'ai menti… avec un peu de vérité.",
+    "jeu": "[tense inner voice]",
+    "off": true
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Elle m'a contacté. Elle veut se venger de vous. Moi, je veux juste l'argent de ma mère.",
+    "jeu": "[controlled, cold]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "sceptique",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Et pourquoi est-ce que je te croirais ?",
+    "jeu": "[calm, testing]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.2
+    }
+   ],
+   "pad": 0.8,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Parce que je peux vous la livrer.",
+    "jeu": "[firm, intense]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "J'aime bien ce garçon. Alors prouve-le. Tu signes pour les cinq cents euros. Ce soir.",
+    "jeu": "[amused, then cold, clearly]"
+   },
+   "cam": [
+    [
+     0,
+     620,
+     1060,
+     1.1
+    ],
+    [
+     5,
+     620,
+     1020,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 330,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 540,
+     "y": 1790,
+     "pose": "brasCroises",
+     "regard": -1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "joie",
+     "x": 820,
+     "y": 1740,
+     "pose": "brasOuverts",
+     "pistes": [
+      [
+       2.4,
+       "presente"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "honte",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Cinq cents euros pour sortir vivant de là. Je n'avais pas le choix.",
+    "jeu": "[inner voice, bitter]",
+    "off": true
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "tension",
+   "duree": 2.8,
+   "sfx": [
+    {
+     "nom": "stylo",
+     "a": 0.8
+    }
+   ],
+   "cam": [
+    [
+     0,
+     480,
+     1000,
+     1.6
+    ],
+    [
+     2.8,
+     480,
+     980,
+     1.8
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": 420,
+     "y": 1800,
+     "pose": "signe",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p10b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "cadrage": "contre",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Bienvenue au Cercle… ambassadeur.",
+    "jeu": "[cold, mocking]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "tension",
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "LEA",
+    "texte": "Tu leur as dit que tu allais me livrer ?!",
+    "jeu": "[furious, shouting]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.2
+    ],
+    [
+     3,
+     520,
+     1000,
+     1.4
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "determine",
+     "x": 800,
+     "y": 1770,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        640,
+        1770
+       ],
+       320,
+       "pointe"
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "recule",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "C'était ça, ou Ferrand. Fais-moi confiance.",
+    "jeu": "[pleading]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "cadrage": "contre",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Tu viens de faire exactement ce qu'il voulait. Tu as payé. Maintenant, il va te demander plus. Toujours plus.",
+    "jeu": "[cold, serious]"
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je peux arrêter quand je veux.",
+    "jeu": "[defensive]"
+   }
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "onomato": "キッ",
+   "pad": 0.8,
+   "voix": {
+    "perso": "LEA",
+    "texte": "C'est ce que disent tous ceux qui ont déjà payé.",
+    "jeu": "[bitter smile]"
+   }
+  },
+  {
+   "id": "p15b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Ça fait deux ans qu'ils me cherchent. Si tu me trahis… je disparais.",
+    "jeu": "[quiet, vulnerable]"
+   }
+  },
+  {
+   "id": "p15c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "calme",
+   "pad": 0.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je ne te trahirai pas. Jamais.",
+    "jeu": "[sincere, firm]"
+   }
+  },
+  {
+   "id": "p16",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 6,
+   "nom": "L'ESCALADE D'ENGAGEMENT",
+   "illustration": "escalade",
+   "pad": 1.4,
+   "points": [
+    "Plus on a investi — argent, temps, fierté — plus il est dur d'arrêter.",
+    "On remet encore… pour ne pas avoir perdu pour rien.",
+    "Se protéger : ce qui est perdu est perdu. On décide seulement pour la suite."
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle l'escalade d'engagement. Plus on a mis, plus on remet. Juste pour ne pas admettre qu'on a perdu.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p17",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Ma collègue Sylvie vient d'hériter de sa tante. Elle ne sait même pas quoi en faire, la pauvre.",
+    "jeu": "[tired, amused, warm]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.05
+    ],
+    [
+     5,
+     560,
+     1040,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "sourireTriste",
+     "x": 700,
+     "y": 1790,
+     "pose": "mainsHanches",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 380,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": 560,
+     "y": 1860,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "INES",
+   "expr": "joie",
+   "ambiance": "famille",
+   "onomato": "ワッ",
+   "voix": {
+    "perso": "INES",
+    "texte": "Elle a qu'à acheter une maison ! Avec une porte qui ferme !",
+    "jeu": "[cheerful, cheeky]"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "famille",
+   "pad": 0.8,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Pour la première fois depuis des semaines, on a bien rigolé. Tous les trois.",
+    "jeu": "[warm, quiet]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.15
+    ],
+    [
+     4,
+     560,
+     1060,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "joie",
+     "x": 700,
+     "y": 1790,
+     "pose": "mainsBouche",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 380,
+     "y": 1810,
+     "pose": "repos",
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0.3,
+       "a": 9,
+       "vers": "INES",
+       "ou": "epaule",
+       "main": "g"
+      }
+     ]
+    },
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": 560,
+     "y": 1860,
+     "pose": "saute",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 5.6,
+   "heure": "23:58",
+   "date": "lundi 9 décembre",
+   "expediteur": "Victor S.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ],
+   "message": "Demain, 18h, à mon bureau.\nJ'ai une mission pour toi.",
+   "signature": "— V."
+  },
+  {
+   "id": "p21",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Ta loyauté, maintenant. Une vraie mission.",
+    "jeu": "[calm, slow]"
+   },
+   "cam": [
+    [
+     0,
+     640,
+     1080,
+     1.05
+    ],
+    [
+     4,
+     700,
+     1020,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": -120,
+     "y": 1800,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        400,
+        1800
+       ],
+       240,
+       "mainsPoches"
+      ]
+     ],
+     "regard": 1
+    },
+    {
+     "perso": "VICTOR",
+     "expr": "charme",
+     "x": 800,
+     "y": 1740,
+     "pose": "mainsPoches",
+     "regard": -1
+    },
+    {
+     "perso": "FERRAND",
+     "expr": "sombre",
+     "x": 1000,
+     "y": 1790,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Ta mère travaille de nuit, à l'hôpital. Sa collègue, Sylvie, vient d'hériter.",
+    "jeu": "[smooth, knowing]"
+   }
+  },
+  {
+   "id": "p23",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 0.8,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Comment il pouvait savoir ça ?",
+    "jeu": "[shocked inner whisper]",
+    "off": true
+   }
+  },
+  {
+   "id": "p24",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "final": true,
+   "pad": 2.4,
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Je veux qu'elle signe avant vendredi. Et c'est toi qui vas la convaincre.",
+    "jeu": "[slow, cold, menacing]"
+   }
+  },
+  {
+   "id": "p25",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}
