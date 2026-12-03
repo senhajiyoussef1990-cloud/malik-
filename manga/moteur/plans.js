@@ -123,9 +123,9 @@ const PLANS = {
   cases(c, X) {
     cadreCases(c, X, [
       { poly: CASES3[0], debut: 0, dx: -1, dessin: e => {
-        e.fillStyle = PERSOS.MALIK.peau; e.fillRect(0, 0, W, H);
+        e.fillStyle = PERSOS.RAYAN.peau; e.fillRect(0, 0, W, H);
         e.save(); e.translate(540, 520); e.scale(5, 5); e.translate(-72, -30);
-        tete(e, etat('MALIK', 'ebloui', X.t, { lumiere: 0, lueur: 0, cligne: false })); e.restore();
+        tete(e, etat('RAYAN', 'ebloui', X.t, { lumiere: 0, lueur: 0, cligne: false })); e.restore();
         e.save(); e.globalCompositeOperation = 'lighter'; const g = e.createRadialGradient(560, 520, 10, 560, 520, 420); g.addColorStop(0, 'rgba(255,210,120,.45)'); g.addColorStop(1, 'rgba(255,200,100,0)'); e.fillStyle = g; e.fillRect(0, 0, W, H); e.restore();
       } },
       { poly: CASES3[1], debut: .5, dx: 1, dessin: e => enNB(e, f => {
@@ -148,7 +148,7 @@ const PLANS = {
       { poly: [[40, 160], [1040, 160], [1040, 820], [40, 900]], debut: 0, dx: 1, dessin: e => enNB(e, f => {
         f.fillStyle = '#eee'; f.fillRect(0, 0, W, H); trame(f, .25);
         f.save(); secousse(f, 3, X.t); f.translate(540, 560); f.scale(1.25, 1.25);
-        tete(f, etat('MALIK', 'inquiet', X.t, { sueur: 1, regard: [0, .6] })); f.restore();
+        tete(f, etat('RAYAN', 'inquiet', X.t, { sueur: 1, regard: [0, .6] })); f.restore();
         lignesVitesse(f, X.t, 8, 'rgba(0,0,0,.25)', true);
         onomato(f, 'ドキ', 880, 300, 120, .15, '#000', '#fff'); onomato(f, 'ドキ', 190, 760, 90, -.15, '#000', '#fff');
       }) },
@@ -168,7 +168,7 @@ const PLANS = {
         const mk = easeOut(seg(X.k, 1.4, 2.6)), sx = -40 + sk * 330, sy = 310 + Math.sin(sk * 26) * 22;
         e.save(); e.translate(lerp(600, sx, mk), lerp(700, sy, mk)); e.rotate(-.5);
         e.fillStyle = '#1a1a2a'; e.fillRect(-8, -230, 16, 220); e.fillStyle = '#e0b43a'; e.fillRect(-8, -230, 16, 30); e.beginPath(); e.moveTo(-8, -10); e.lineTo(8, -10); e.lineTo(0, 10); e.fill();
-        e.fillStyle = PERSOS.MALIK.peau; e.beginPath(); e.ellipse(40, -90, 70, 52, .3, 0, 7); e.fill(); trait(e, 5); e.stroke();
+        e.fillStyle = PERSOS.RAYAN.peau; e.beginPath(); e.ellipse(40, -90, 70, 52, .3, 0, 7); e.fill(); trait(e, 5); e.stroke();
         e.beginPath(); e.ellipse(6, -50, 22, 40, .2, 0, 7); e.fill(); e.stroke();
         e.fillStyle = '#2b1624'; e.fillRect(60, -170, 160, 120); e.restore();
         if (X.k > 4.0) { const sc = 1 + 2 * (1 - easeOut(seg(X.k, 4.0, 4.25))); e.save(); e.translate(170, -40); e.rotate(-.25); e.scale(sc, sc); e.globalAlpha = seg(X.k, 4.0, 4.15); e.strokeStyle = '#d02a40'; e.lineWidth = 10; e.strokeRect(-170, -60, 340, 120); e.fillStyle = '#d02a40'; e.font = '900 80px "Inter"'; e.textAlign = 'center'; e.fillText('VALIDÉ', 0, 28); e.restore(); }
@@ -188,7 +188,7 @@ const PLANS = {
     c.save(); c.translate(540, 420); c.scale(b, b); c.rotate(-.04);
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    // illustration : tout le monde lève la main… puis Malik aussi
+    // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {
       const x = 130 + i * 137, malik = i === 3;
@@ -235,7 +235,7 @@ const PLANS = {
     const tk = easeOut(seg(X.k, 2.6, 3.0));
     if (tk > 0) { c.save(); c.translate(0, (1 - tk) * 300); c.globalAlpha = tk; c.fillStyle = '#d02a40'; c.beginPath(); c.roundRect(110, 1180, 860, 200, 26); c.fill();
       c.fillStyle = '#fff'; c.font = '800 44px "Inter"'; c.textAlign = 'center'; c.fillText('📞 Appel impossible', 540, 1260); c.font = '500 36px "Inter"'; c.fillText('Le numéro n\'est plus attribué', 540, 1320); c.restore(); }
-    // reflet de Malik dans l'écran
+    // reflet de Rayan dans l'écran
     c.save(); c.globalAlpha = .12; silhouettePublic(c, 540, 1800, 2.6, 2, '#9aa8ff', { pointes: true }); c.restore();
     vignette(c, .7);
   },
@@ -326,7 +326,7 @@ PLANS.appBanque = (c, X) => telephone(c, X, 'chambre', e => {
   e.fillStyle = '#1d4e89'; e.beginPath(); e.roundRect(240, 1420, 600, 110, 55); e.fill(); e.fillStyle = '#fff'; e.font = '800 40px "Inter"'; e.textAlign = 'center'; e.fillText('Faire un virement', 540, 1490);
   // pouce qui hésite au-dessus du bouton
   const h = Math.sin(X.t * 2.5) * 20;
-  e.fillStyle = PERSOS.MALIK.peau; e.beginPath(); e.ellipse(620 + h, 1600, 90, 130, -.4, 0, 7); e.fill(); trait(e, 5); e.stroke();
+  e.fillStyle = PERSOS.RAYAN.peau; e.beginPath(); e.ellipse(620 + h, 1600, 90, 130, -.4, 0, 7); e.fill(); trait(e, 5); e.stroke();
 });
 PLANS.appGains = (c, X) => telephone(c, X, 'chambre', e => {
   e.fillStyle = '#120a24'; e.fillRect(194, 226, 692, 1388);

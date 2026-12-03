@@ -11,7 +11,7 @@ from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 ICI = Path(__file__).resolve().parent.parent
 # perso : (voix de référence, exagération, cfg)
 CASTING = {
-    "MALIK":  ("passant", .50, .5),
+    "RAYAN":  ("passant", .50, .5),
     "VICTOR": ("client", .42, .45),
     "YANIS":  ("tv-homme", .70, .5),
     "NADIA":  ("tv-femme", .50, .5),

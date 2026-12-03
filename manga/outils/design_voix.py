@@ -4,7 +4,7 @@ import json, sys, base64, urllib.request
 from pathlib import Path
 ICI = Path(__file__).resolve().parent.parent; D = ICI / 'voix_design'; D.mkdir(exist_ok=True)
 FICHES = {
- 'MALIK': ("Young French man, 19 years old, native French speaker from the Paris suburbs, standard French accent. Medium pitch with a slight warm grain. "
+ 'RAYAN': ("Young French man, 19 years old, native French speaker from the Paris suburbs, standard French accent. Medium pitch with a slight warm grain. "
            "Natural, sincere, introspective, like an intimate film voice-over narrator carrying guilt. Calm, close to the microphone, clear studio quality.",
            "Il y a trois semaines, j'ai fait la pire erreur de ma vie. Ma mère m'avait fait confiance… et moi, j'ai tout perdu. Mais je vais le récupérer. Je te le jure."),
  'VICTOR': ("French man, 47 years old, native French speaker, standard Parisian accent. Deep, warm, velvety baritone voice. Extremely calm, smooth and charming, "
@@ -18,7 +18,7 @@ FICHES = {
           "Et moi, j'aurai ma chambre ! Avec une porte qui ferme ! Et je mettrai une pancarte : interdit aux grands frères ! C'est trop bien, maman !"),
  'YANIS': ("Young French man, 19 years old, native French speaker from the Paris suburbs, casual street French. Slightly higher and more nasal than an average male voice, "
            "energetic, enthusiastic, talks fast, excited, sincere and friendly, a hype best friend who always has a crazy plan. Studio quality.",
-           "Malik ! Frère, écoute-moi, j'ai trouvé un truc de fou ! Mon cousin, il a doublé son argent en un mois, je te jure ! Viens juste écouter, une seule soirée !"),
+           "Rayan ! Frère, écoute-moi, j'ai trouvé un truc de fou ! Mon cousin, il a doublé son argent en un mois, je te jure ! Viens juste écouter, une seule soirée !"),
  'LEA': ("Young French woman, 22 years old, native French speaker, standard accent. Low, calm, slightly husky voice. Cold, ironic, confident and mysterious, "
          "short sentences, slow delivery, like a film noir detective or a fearless hacker. Studio quality.",
          "Tu veux savoir comment il t'a eu ? C'est simple. Tu as regardé les autres, et tu as fait comme eux. Moi, je vais t'apprendre à voir ce que les autres ne voient pas."),

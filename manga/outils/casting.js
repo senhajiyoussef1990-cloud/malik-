@@ -3,7 +3,7 @@ const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const path = require('path'), fs = require('fs');
 const D = path.join(__dirname, '..', 'voix_design'), T = path.join(D, 'travail'); fs.mkdirSync(T, { recursive: true });
-const ROLES = [['MALIK', 'Malik', 'Le héros · 19 ans', 'determine', 'toitNuit'], ['VICTOR', 'Victor Sorel', 'Le manipulateur · 47 ans', 'charme', 'seminaire'],
+const ROLES = [['RAYAN', 'Rayan', 'Le héros · 19 ans', 'determine', 'toitNuit'], ['VICTOR', 'Victor Sorel', 'Le manipulateur · 47 ans', 'charme', 'seminaire'],
   ['NADIA', 'Nadia', 'La mère · 44 ans', 'sourireTriste', 'cuisine'], ['INES', 'Inès', 'La petite sœur · 12 ans', 'joie', 'cuisine'],
   ['YANIS', 'Yanis', 'Le meilleur ami · 19 ans', 'excite', 'rue'], ['LEA', 'Léa', 'La mentore mystérieuse · 22 ans', 'ruse', 'toitNuit'], ['DURAND', 'Mme Durand', 'La complice du séminaire', 'excite', 'seminaire']];
 const NOMS_INES = ['Lucie', 'Morgane', 'Maevys'];

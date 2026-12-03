@@ -9,7 +9,7 @@
    "plan": "toitLarge",
    "ambiance": "calme",
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Il y a trois semaines, j'ai donné à un inconnu tout ce que ma mère avait mis de côté en quinze ans."
    }
@@ -18,11 +18,11 @@
    "id": "p02",
    "plan": "gros",
    "decor": "toit",
-   "perso": "MALIK",
+   "perso": "RAYAN",
    "expr": "sombre",
    "ambiance": "calme",
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Dix-huit mille euros. En une seule soirée."
    },
@@ -49,7 +49,7 @@
     "fatigue"
    ],
    "droite": [
-    "MALIK",
+    "RAYAN",
     "neutre"
    ],
    "ambiance": "famille",
@@ -67,12 +67,12 @@
     "fatigue"
    ],
    "droite": [
-    "MALIK",
+    "RAYAN",
     "inquiet"
    ],
    "ambiance": "famille",
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "texte": "Maman, t'as déjà fait trois nuits. Tu dors quand ?"
    }
   },
@@ -105,11 +105,11 @@
    "id": "p08",
    "plan": "gros",
    "decor": "cuisine",
-   "perso": "MALIK",
+   "perso": "RAYAN",
    "expr": "triste",
    "ambiance": "famille",
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Deux ans. Moi, je voulais lui offrir ça tout de suite."
    }
@@ -120,7 +120,7 @@
    "ambiance": "famille",
    "pad": 0.8,
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Sur le compte de ma mère, il y avait dix-huit mille euros. Quinze ans de nuits de garde.",
     "dit": "Sur le compte de ma mère, il y avait dix-huit mille euros. Quinze ans de nuits de garde."
@@ -142,7 +142,7 @@
    ],
    "voix": {
     "perso": "YANIS",
-    "texte": "Malik ! Frère, j'ai trouvé un truc de fou. Mon cousin a doublé son argent en un mois !"
+    "texte": "Rayan ! Frère, j'ai trouvé un truc de fou. Mon cousin a doublé son argent en un mois !"
    }
   },
   {
@@ -150,7 +150,7 @@
    "plan": "duo",
    "decor": "rue",
    "gauche": [
-    "MALIK",
+    "RAYAN",
     "sceptique"
    ],
    "droite": [
@@ -159,7 +159,7 @@
    ],
    "ambiance": "tension",
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "texte": "Doublé ? Ça existe pas, ça."
    }
   },
@@ -168,7 +168,7 @@
    "plan": "duo",
    "decor": "rue",
    "gauche": [
-    "MALIK",
+    "RAYAN",
     "sceptique"
    ],
    "droite": [
@@ -192,7 +192,7 @@
     }
    ],
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Une seule soirée. C'est toujours comme ça que ça commence."
    }
@@ -255,7 +255,7 @@
    "id": "p16",
    "plan": "cases",
    "cases": [
-    "oeilMalik",
+    "oeilRayan",
     "applaudir",
     "yanisApplaudit"
    ],
@@ -267,7 +267,7 @@
     }
    ],
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Tout le monde applaudissait. Tout le monde avait l'air tellement sûr."
    }
@@ -310,7 +310,7 @@
     }
    ],
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Ma tête me disait d'arrêter. Mais personne autour de moi ne doutait. Alors j'ai signé."
    }
@@ -347,7 +347,7 @@
     "Se protéger : « Qui me prouve que ces gens sont vrais ? »"
    ],
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Ça s'appelle la preuve sociale. Quand on hésite, on copie les autres. Et cette salle était remplie de complices."
    }
@@ -358,7 +358,7 @@
    "ambiance": "tension",
    "pad": 0.8,
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Les premiers jours, l'appli affichait des gains. Plus douze pour cent. Plus vingt. J'y croyais.",
     "dit": "Les premiers jours, l'appli affichait des gains. Plus douze pour cent. Plus vingt pour cent. J'y croyais."
@@ -375,7 +375,7 @@
     }
    ],
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Trois semaines plus tard, le site avait disparu. Les numéros ne répondaient plus."
    }
@@ -396,7 +396,7 @@
    ],
    "voix": {
     "perso": "NADIA",
-    "texte": "Malik… Où est l'argent ?"
+    "texte": "Rayan… Où est l'argent ?"
    },
    "pad": 1.3
   },
@@ -404,12 +404,12 @@
    "id": "p23",
    "plan": "gros",
    "decor": "cuisineNuit",
-   "perso": "MALIK",
+   "perso": "RAYAN",
    "expr": "honte",
    "ambiance": "choc",
    "effet": "ombre",
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "texte": "Maman, je… je vais le récupérer. Je te le jure.",
     "dit": "Maman. Je... je vais le récupérer. Je te le jure."
    },
@@ -452,7 +452,7 @@
    "plan": "toitNuitLarge",
    "ambiance": "menace",
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "off": true,
     "texte": "Ce soir-là, j'ai compris une chose. Pour battre un manipulateur…"
    }
@@ -461,7 +461,7 @@
    "id": "p26",
    "plan": "gros",
    "decor": "toitNuit",
-   "perso": "MALIK",
+   "perso": "RAYAN",
    "expr": "determine",
    "ambiance": "menace",
    "effet": "focus",
@@ -469,7 +469,7 @@
    "final": true,
    "pad": 1.6,
    "voix": {
-    "perso": "MALIK",
+    "perso": "RAYAN",
     "texte": "…il faut devenir meilleur que lui."
    }
   },
