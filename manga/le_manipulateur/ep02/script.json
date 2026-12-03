@@ -506,6 +506,32 @@
    ]
   },
   {
+   "id": "p04c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "T'es qui, toi ?",
+    "jeu": "[defensive]"
+   }
+  },
+  {
+   "id": "p04d",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Quelqu'un qui le connaît mieux que personne.",
+    "jeu": "[calm, mysterious]"
+   }
+  },
+  {
    "id": "p05",
    "plan": "gros",
    "decor": "pont",
@@ -679,6 +705,33 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p08c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et pourquoi tu m'aiderais, toi ?",
+    "jeu": "[suspicious]"
+   }
+  },
+  {
+   "id": "p08d",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Parce que j'ai des comptes à régler avec lui. Comme toi.",
+    "jeu": "[cold, determined]"
+   },
+   "cadrage": "contre"
   },
   {
    "id": "p09",
@@ -1069,6 +1122,19 @@
    ]
   },
   {
+   "id": "p13b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et à la fin… dix-huit mille euros.",
+    "jeu": "[quiet, bitter]"
+   }
+  },
+  {
    "id": "p14",
    "plan": "gros",
    "decor": "pont",
@@ -1354,6 +1420,34 @@
    ]
   },
   {
+   "id": "p20b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Comment tu sais tout ça, toi ?",
+    "jeu": "[impressed, suspicious]"
+   }
+  },
+  {
+   "id": "p20c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Parce que le discours de Victor… c'est moi qui l'ai écrit.",
+    "jeu": "[slow, cold smile]"
+   },
+   "onomato": "キッ",
+   "pad": 0.6
+  },
+  {
    "id": "p21",
    "plan": "scene",
    "decor": "pont",
@@ -1413,6 +1507,19 @@
     "perso": "LEA",
     "texte": "D'accord. Mais à une condition : tu fais exactement ce que je te dis.",
     "jeu": "[serious, slow]"
+   }
+  },
+  {
+   "id": "p21c",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "D'accord. Je ferai ce que tu dis.",
+    "jeu": "[firm]"
    }
   },
   {
@@ -1578,6 +1685,20 @@
      }
     ]
    }
+  },
+  {
+   "id": "p25b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Elle date d'il y a deux semaines. Avant ton séminaire.",
+    "jeu": "[low, ominous]"
+   },
+   "effet": "focus"
   },
   {
    "id": "p26",

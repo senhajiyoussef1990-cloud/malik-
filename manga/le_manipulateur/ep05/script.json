@@ -410,6 +410,19 @@
    ]
   },
   {
+   "id": "p02c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Yanis est un garçon formidable. Fidèle. J'aime beaucoup la fidélité.",
+    "jeu": "[smooth, subtle threat]"
+   }
+  },
+  {
    "id": "p03",
    "plan": "titre",
    "duree": 3.2,
@@ -445,6 +458,33 @@
     "perso": "RAYAN",
     "texte": "Ah ouais ? Sincèrement ?",
     "jeu": "[cold, sarcastic]"
+   }
+  },
+  {
+   "id": "p05b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "persuasif",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Je ne suis pas ton ennemi, Rayan. Les marchés ont été cruels avec tout le monde.",
+    "jeu": "[gentle, fake sympathy]"
+   }
+  },
+  {
+   "id": "p05c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il mentait avec une telle douceur… qu'on avait envie de le croire.",
+    "jeu": "[inner voice, troubled]",
+    "off": true
    }
   },
   {
@@ -510,6 +550,20 @@
    ]
   },
   {
+   "id": "p06b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ferrand. Il ne souriait jamais. Même ses yeux avaient l'air froids.",
+    "jeu": "[inner voice, uneasy]",
+    "off": true
+   }
+  },
+  {
    "id": "p07",
    "plan": "gros",
    "decor": "seminaire",
@@ -537,6 +591,32 @@
     "perso": "VICTOR",
     "texte": "Je cherche des ambassadeurs. Des jeunes qui ont faim. Comme toi.",
     "jeu": "[smooth, flattering]"
+   }
+  },
+  {
+   "id": "p08b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ambassadeur ? Ça veut dire quoi ?",
+    "jeu": "[cautious]"
+   }
+  },
+  {
+   "id": "p08c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Ça veut dire que tu amènes des gens. Et que tu touches dix pour cent de ce qu'ils placent.",
+    "jeu": "[smooth, tempting]"
    }
   },
   {
@@ -621,6 +701,19 @@
     "texte": "Cinq cents euros. Après cinq mille euros, ça paraissait presque rien. J'ai failli dire oui.",
     "jeu": "[inner voice, troubled, clearly]",
     "off": true
+   }
+  },
+  {
+   "id": "p11b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Alors ? On se serre la main, et c'est réglé.",
+    "jeu": "[warm, pushing, clearly]"
    }
   },
   {
@@ -735,6 +828,19 @@
    }
   },
   {
+   "id": "p13b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "sceptique",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Réfléchir… Les gens qui réfléchissent restent pauvres, Rayan.",
+    "jeu": "[amused, condescending]"
+   }
+  },
+  {
    "id": "p14",
    "plan": "gros",
    "decor": "seminaire",
@@ -749,6 +855,49 @@
     "texte": "Réfléchis vite. L'offre s'arrête ce soir.",
     "jeu": "[smiling, cold]"
    }
+  },
+  {
+   "id": "p14b",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "DURAND",
+    "texte": "Acceptez, jeune homme ! Moi aussi j'ai hésité. Et regardez-moi aujourd'hui !",
+    "jeu": "[overly enthusiastic]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1060,
+     1.2
+    ],
+    [
+     3.5,
+     560,
+     1040,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sceptique",
+     "x": 420,
+     "y": 1800,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "DURAND",
+     "expr": "excite",
+     "x": 720,
+     "y": 1830,
+     "pose": "brasOuverts",
+     "regard": -1
+    }
+   ]
   },
   {
    "id": "p15",
@@ -878,6 +1027,84 @@
    ]
   },
   {
+   "id": "p16d",
+   "plan": "scene",
+   "decor": "seminaire",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Tu pars déjà ? T'as signé, au moins ?",
+    "jeu": "[worried, grabbing]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.25
+    ],
+    [
+     3,
+     540,
+     1040,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 420,
+     "y": 1800,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "YANIS",
+     "expr": "inquiet",
+     "x": 700,
+     "y": 1790,
+     "regard": -1,
+     "contacts": [
+      {
+       "de": 0.4,
+       "a": 9,
+       "vers": "RAYAN",
+       "ou": "epaule",
+       "main": "g"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16e",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "neutre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Pas encore.",
+    "jeu": "[flat]"
+   }
+  },
+  {
+   "id": "p16f",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "YANIS",
+   "expr": "triste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Me lâche pas, frère. J'ai dit à Victor que t'étais sûr.",
+    "jeu": "[pleading, scared]"
+   },
+   "pad": 0.6
+  },
+  {
    "id": "p17",
    "plan": "technique",
    "ambiance": "calme",
@@ -984,6 +1211,20 @@
    }
   },
   {
+   "id": "p20b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Mon cœur battait si fort que j'étais sûr qu'il l'entendait.",
+    "jeu": "[inner voice, panicked]",
+    "off": true
+   }
+  },
+  {
    "id": "p21",
    "plan": "scene",
    "decor": "seminaire",
@@ -1073,6 +1314,32 @@
     "perso": "FERRAND",
     "texte": "Léa… Tiens, tiens. Quelle surprise.",
     "jeu": "[slow, dangerous, amused]"
+   }
+  },
+  {
+   "id": "p23b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je… je ne connais pas de Léa.",
+    "jeu": "[nervous, lying]"
+   }
+  },
+  {
+   "id": "p23c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Bien sûr. Et elle t'écrit à onze heures du soir.",
+    "jeu": "[cold, sarcastic]"
    }
   },
   {

@@ -207,6 +207,19 @@
    }
   },
   {
+   "id": "p06b",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "sourireTriste",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Je dormirai quand ta sœur aura sa porte qui ferme.",
+    "jeu": "[tired, tender smile]"
+   }
+  },
+  {
    "id": "p07",
    "plan": "scene",
    "decor": "cuisineSol",
@@ -309,6 +322,42 @@
     "texte": "Sur le compte de ma mère, il y avait dix-huit mille euros. Quinze ans de nuits de garde.",
     "jeu": "[quietly]"
    }
+  },
+  {
+   "id": "p08c",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Moi, je bossais au fast-food le week-end. Trois cents euros par mois. À ce rythme-là, la maison, c'était dans vingt ans.",
+    "jeu": "[bitter, quiet]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.1
+    ],
+    [
+     5,
+     540,
+     1040,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "fatigue",
+     "x": 540,
+     "y": 1810,
+     "pose": "regardeTel",
+     "regard": 1
+    }
+   ]
   },
   {
    "id": "p09",
@@ -613,6 +662,32 @@
    ]
   },
   {
+   "id": "p11b",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et ça coûte combien, ta soirée ?",
+    "jeu": "[suspicious]"
+   }
+  },
+  {
+   "id": "p11c",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "YANIS",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Rien ! C'est gratuit, frère. Y a même un buffet !",
+    "jeu": "[excited, laughing]"
+   }
+  },
+  {
    "id": "p12",
    "plan": "seminaireLarge",
    "ambiance": "seminaire",
@@ -741,6 +816,109 @@
    ]
   },
   {
+   "id": "p13c",
+   "plan": "planche",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il parlait de liberté. De sa mère qu'il avait sortie de la galère. Il racontait mon rêve.",
+    "jeu": "[quiet, hypnotized]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       880
+      ],
+      [
+       30,
+       980
+      ]
+     ],
+     "debut": 0,
+     "dx": -1,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        1.6
+       ],
+       [
+        4,
+        540,
+        960,
+        1.75
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 540,
+        "y": 1720,
+        "pose": "brasOuverts"
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       1020
+      ],
+      [
+       1050,
+       920
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.2,
+     "dy": 1,
+     "focus": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        980,
+        2.5
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "ebloui",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "p14",
    "plan": "scene",
    "decor": "seminaire",
@@ -835,6 +1013,34 @@
    }
   },
   {
+   "id": "p17b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Dix-huit mille… C'est tout ce qu'on a.",
+    "jeu": "[hesitant, whisper]",
+    "off": true
+   }
+  },
+  {
+   "id": "p17c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "charme",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Dans trois mois, vous en aurez trente-six mille. Qui parierait contre lui-même ?",
+    "jeu": "[warm, smiling, persuasive]"
+   },
+   "effet": "focus"
+  },
+  {
    "id": "p18",
    "plan": "gros",
    "decor": "seminaire",
@@ -925,6 +1131,20 @@
    ]
   },
   {
+   "id": "p19c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Dix-huit mille euros. Je les ai virés le soir même.",
+    "jeu": "[inner voice, flat]",
+    "off": true
+   }
+  },
+  {
    "id": "p20",
    "plan": "technique",
    "ambiance": "calme",
@@ -956,6 +1176,62 @@
    }
   },
   {
+   "id": "p20c",
+   "plan": "scene",
+   "decor": "cuisineSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Maman, bientôt, tu pourras arrêter les nuits. Promis.",
+    "jeu": "[proud, happy]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.1
+    ],
+    [
+     4,
+     560,
+     1040,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 380,
+     "y": 1810,
+     "pose": "brasOuverts",
+     "regard": 1
+    },
+    {
+     "perso": "NADIA",
+     "expr": "fatigue",
+     "x": 700,
+     "y": 1790,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p20d",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "sourireTriste",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Qu'est-ce que tu racontes encore, mon chéri ?",
+    "jeu": "[tired, tender]"
+   }
+  },
+  {
    "id": "p21",
    "plan": "site404",
    "ambiance": "choc",
@@ -971,6 +1247,59 @@
     "texte": "Trois semaines plus tard, le site avait disparu. Les numéros ne répondaient plus.",
     "jeu": "[cold, quiet]"
    }
+  },
+  {
+   "id": "p21b",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "J'ai couru jusqu'à leur adresse. Un local vide. Avec une affiche : « À louer ».",
+    "jeu": "[out of breath, panicked]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1100,
+     1.0
+    ],
+    [
+     4,
+     540,
+     1040,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "choc",
+     "x": -150,
+     "y": 1820,
+     "pistes": [
+      [
+       0,
+       "course",
+       [
+        560,
+        1820
+       ],
+       520,
+       "sursaut"
+      ]
+     ],
+     "vent": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0
+    }
+   ]
   },
   {
    "id": "p22",
@@ -1339,6 +1668,20 @@
      "regard": -1
     }
    ]
+  },
+  {
+   "id": "p23c",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "NADIA",
+   "expr": "triste",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Quinze ans, Rayan. Quinze ans de nuits.",
+    "jeu": "[broken, crying quietly]"
+   },
+   "pad": 0.8
   },
   {
    "id": "p24",

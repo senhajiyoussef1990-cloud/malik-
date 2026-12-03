@@ -334,6 +334,33 @@
    }
   },
   {
+   "id": "p02b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Elle nous a volé quelque chose. Un carnet noir. Tu sais où elle se cache ?",
+    "jeu": "[cold, interrogating]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p02c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Non. Je vous jure.",
+    "jeu": "[nervous]"
+   }
+  },
+  {
    "id": "p03",
    "plan": "titre",
    "duree": 3.2,
@@ -370,6 +397,33 @@
     "perso": "RAYAN",
     "texte": "Elle m'a contacté. Elle veut se venger de vous. Moi, je veux juste l'argent de ma mère.",
     "jeu": "[controlled, cold]"
+   }
+  },
+  {
+   "id": "p05b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "FERRAND",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "Il raconte des histoires, patron.",
+    "jeu": "[cold, clearly]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p05c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Tout le monde raconte des histoires. Ce qui compte, c'est pourquoi.",
+    "jeu": "[calm, slow, clearly]"
    }
   },
   {
@@ -463,6 +517,20 @@
      "regard": -1
     }
    ]
+  },
+  {
+   "id": "p08b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Et Rayan… Si tu me mens, Ferrand le saura. Il sait toujours.",
+    "jeu": "[soft, deadly]"
+   },
+   "effet": "focus"
   },
   {
    "id": "p09",
@@ -617,6 +685,19 @@
    }
   },
   {
+   "id": "p13b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Il ne t'a pas acheté pour cinq cents euros. Il a acheté ton premier oui.",
+    "jeu": "[cold, precise]"
+   }
+  },
+  {
    "id": "p14",
    "plan": "gros",
    "decor": "pont",
@@ -670,6 +751,64 @@
     "texte": "Je ne te trahirai pas. Jamais.",
     "jeu": "[sincere, firm]"
    }
+  },
+  {
+   "id": "p15d",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Prends ce téléphone. Ne m'appelle plus jamais avec l'autre.",
+    "jeu": "[serious, quiet]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1050,
+     1.3
+    ],
+    [
+     3.5,
+     540,
+     1020,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": 680,
+     "y": 1770,
+     "pose": "presente",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "pistes": [
+      [
+       1.0,
+       "presente"
+      ]
+     ],
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 1.2,
+       "a": 9,
+       "vers": "LEA",
+       "ou": "main",
+       "main": "d"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p16",
@@ -757,6 +896,19 @@
    }
   },
   {
+   "id": "p18b",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Arrête, toi ! Ta porte qui ferme… tu ne penses qu'à ça !",
+    "jeu": "[laughing, warm]"
+   }
+  },
+  {
    "id": "p19",
    "plan": "scene",
    "decor": "cuisineSol",
@@ -814,6 +966,42 @@
      "x": 560,
      "y": 1860,
      "pose": "saute",
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p19b",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Cette nuit-là, je n'ai pas dormi. Je comptais. Cinq cents euros. Et la prochaine fois… combien ?",
+    "jeu": "[inner voice, anxious]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.1
+    ],
+    [
+     5,
+     540,
+     1020,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 540,
+     "y": 1810,
+     "pose": "regardeTel",
      "regard": 1
     }
    ]
@@ -936,6 +1124,33 @@
     "jeu": "[shocked inner whisper]",
     "off": true
    }
+  },
+  {
+   "id": "p23b",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je ne ferai jamais ça. Pas à quelqu'un que ma mère connaît.",
+    "jeu": "[firm, angry]"
+   }
+  },
+  {
+   "id": "p23c",
+   "plan": "gros",
+   "decor": "seminaire",
+   "perso": "VICTOR",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "VICTOR",
+    "texte": "Tu as déjà signé, Rayan. Tu es des nôtres. Et les nôtres… obéissent.",
+    "jeu": "[slow, cold]"
+   },
+   "onomato": "ゴゴゴ"
   },
   {
    "id": "p24",

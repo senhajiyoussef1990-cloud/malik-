@@ -449,6 +449,19 @@
    }
   },
   {
+   "id": "p06b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "charme",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Tout le monde a quelque chose à offrir. Même toi.",
+    "jeu": "[gentle, knowing]"
+   }
+  },
+  {
    "id": "p07",
    "plan": "scene",
    "decor": "pont",
@@ -921,6 +934,86 @@
    ]
   },
   {
+   "id": "p11f",
+   "plan": "scene",
+   "decor": "cuisineNuitSol",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "INES",
+    "texte": "Tu fais des devoirs, toi ? T'es malade ou quoi ?",
+    "jeu": "[sleepy, teasing]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.1
+    ],
+    [
+     4,
+     560,
+     1050,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "fatigue",
+     "x": 380,
+     "y": 1810,
+     "pose": "regardeTel",
+     "regard": 1
+    },
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": 1100,
+     "y": 1860,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        680,
+        1860
+       ],
+       220,
+       "mainsHanches"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p11g",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "RAYAN",
+   "expr": "sourireTriste",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "C'est pour mon pote Yanis. Il a raté des cours.",
+    "jeu": "[soft, tired]"
+   }
+  },
+  {
+   "id": "p11h",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "INES",
+   "expr": "sceptique",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "INES",
+    "texte": "T'es trop gentil avec lui, toi.",
+    "jeu": "[pouting, sleepy]"
+   }
+  },
+  {
    "id": "p12",
    "plan": "scene",
    "decor": "rue",
@@ -1034,6 +1127,50 @@
    ]
   },
   {
+   "id": "p13c",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il a tout mangé en deux minutes. Il n'avait rien avalé depuis le matin.",
+    "jeu": "[inner voice, soft]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1060,
+     1.25
+    ],
+    [
+     4,
+     560,
+     1040,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "joie",
+     "x": 700,
+     "y": 1810,
+     "pose": "mainsBouche",
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "sourireTriste",
+     "x": 380,
+     "y": 1820,
+     "pose": "mainsPoches",
+     "regard": 1
+    }
+   ]
+  },
+  {
    "id": "p14",
    "plan": "gros",
    "decor": "rue",
@@ -1045,6 +1182,19 @@
     "perso": "YANIS",
     "texte": "Sérieux ? T'es le meilleur ! Je te dois un service, là.",
     "jeu": "[happy, clearly]"
+   }
+  },
+  {
+   "id": "p14b",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "YANIS",
+   "expr": "sourireTriste",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Tu sais… personne fait jamais ce genre de truc pour moi.",
+    "jeu": "[touched, quiet]"
    }
   },
   {
@@ -1101,6 +1251,20 @@
     "perso": "YANIS",
     "texte": "Attends… Samedi, y a une soirée privée du Cercle. Je peux te faire entrer.",
     "jeu": "[lowering voice, excited]"
+   }
+  },
+  {
+   "id": "p16b",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "RAYAN",
+   "expr": "neutre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça marchait. La dette faisait son travail.",
+    "jeu": "[inner voice, cold]",
+    "off": true
    }
   },
   {
@@ -1210,6 +1374,20 @@
    }
   },
   {
+   "id": "p19c",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "RAYAN",
+   "expr": "sombre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le pire, c'est que ça avait été facile. Beaucoup trop facile.",
+    "jeu": "[inner voice, disturbed]",
+    "off": true
+   }
+  },
+  {
    "id": "p20",
    "plan": "sms",
    "ambiance": "calme",
@@ -1237,6 +1415,20 @@
     "perso": "RAYAN",
     "texte": "Inès ? Qu'est-ce qu'elle vient faire là-dedans ?",
     "jeu": "[worried]"
+   }
+  },
+  {
+   "id": "p21b",
+   "plan": "gros",
+   "decor": "rue",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Léa ne disait jamais rien au hasard.",
+    "jeu": "[inner voice, worried]",
+    "off": true
    }
   },
   {
@@ -1414,6 +1606,52 @@
    ]
   },
   {
+   "id": "p24b",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "YANIS",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Rayan ?! Qu'est-ce que tu fais là ?",
+    "jeu": "[caught, surprised]"
+   },
+   "onomato": "ギクッ",
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p24c",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "RAYAN",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Je viens chercher ma sœur. Et toi ?",
+    "jeu": "[cold, controlled]"
+   }
+  },
+  {
+   "id": "p24d",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "YANIS",
+   "expr": "persuasif",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Moi ? Je… je rends service, c'est tout.",
+    "jeu": "[nervous, forced smile]"
+   }
+  },
+  {
    "id": "p25",
    "plan": "gros",
    "decor": "college",
@@ -1448,6 +1686,19 @@
     "jeu": "[innocent, casual]"
    },
    "pad": 1.0
+  },
+  {
+   "id": "p26b",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "INES",
+   "expr": "neutre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "INES",
+    "texte": "Il a dit que c'était gratuit. Et qu'il y aurait un cadeau.",
+    "jeu": "[innocent]"
+   }
   },
   {
    "id": "p27",
