@@ -43,6 +43,7 @@ function dessiner(t) {
   // fondu au noir au début et à la fin de l'épisode
   if (t < .5) { c.fillStyle = `rgba(0,0,0,${1 - t / .5})`; c.fillRect(0, 0, W, H); }
   if (t > EPISODE.duree - .6) { c.fillStyle = `rgba(0,0,0,${seg(t, EPISODE.duree - .6, EPISODE.duree)})`; c.fillRect(0, 0, W, H); }
+  grainPapier(c, .13);
   sousTitre(c, p, k);
 }
 window.dessiner = dessiner; window.charger = charger;

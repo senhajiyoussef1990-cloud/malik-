@@ -117,8 +117,9 @@ function dessineScene(c, p, X, enCase) {
   if (p.effet === 'vitesse') lignesVitesse(c, X.t, 3, 'rgba(255,255,255,.3)');
   const qui = p.voix && !p.voix.off ? p.voix.perso : null;
   const ambi = a => ({ vent: ecl[2] + (a.vent || 0), lumiere: ecl[0] * .7, lumiereCol: ecl[1], tourne: a.tourne, extra: a.extra, sac: a.sac });
-  const tA = a => X.k + (a.perso.charCodeAt(0) % 5);
-  const L = p.acteurs.map(a => { const v = evalActeur(a, X.k); return { a, v, parle: a.perso === qui ? X.parle : 0 }; });
+  const tA = a => deux(X.k) + (a.perso.charCodeAt(0) % 5);
+  const kq = deux(X.k);
+  const L = p.acteurs.map(a => { const v = evalActeur(a, kq); return { a, v, parle: a.perso === qui ? X.parle : 0 }; });
   for (const e of L) { e.pose = gesticule(e.v.pose, e.parle, X.t); e.r = personnage(c, e.a.perso, e.v.expr, e.v.x, e.v.y, e.v.s, tA(e.a), e.pose, { sens: e.v.sens, orient: e.v.orient, mesure: true }); }
   const par = Object.fromEntries(L.map(e => [e.a.perso, e]));
   for (const e of L) for (const ct of e.a.contacts || []) {
@@ -126,6 +127,9 @@ function dessineScene(c, p, X, enCase) {
     e.ik = { ...ciblesContact(ct, e.r, par[ct.vers].r), k, coude: ct.coude }; if (ct.dessus) e.dessus = true;
   }
   L.sort((u, v) => u.v.y - v.v.y);
+  const dessine = (e, parties) => personnage(c, e.a.perso, e.v.expr, e.v.x, e.v.y, e.v.s, tA(e.a), e.pose, { sens: e.v.sens, orient: e.v.orient, ecrase: e.v.ecrase, parle: e.parle, ik: e.ik, parties, ...ambi(e.a) });
+  const c0 = c;
+  avecCrayon(c0, X.t, c => {
   const dessine = (e, parties) => personnage(c, e.a.perso, e.v.expr, e.v.x, e.v.y, e.v.s, tA(e.a), e.pose, { sens: e.v.sens, orient: e.v.orient, ecrase: e.v.ecrase, parle: e.parle, ik: e.ik, parties, ...ambi(e.a) });
   for (const e of L) dessine(e, e.dessus ? 'corps' : 'tout');
   for (const e of L) if (e.dessus) dessine(e, 'bras');
@@ -141,6 +145,7 @@ function dessineScene(c, p, X, enCase) {
     c.save(); c.translate(xx, yy); c.rotate(dt < tSol + .28 ? rotA : Math.PI / 2 + .1); c.fillStyle = '#16161e'; c.beginPath(); c.roundRect(-16, -30, 32, 60, 6); c.fill(); trait(c, 3); c.stroke(); c.fillStyle = '#7fd0ff'; c.fillRect(-12, -25, 24, 50); c.restore();
     if (dt >= tSol && dt < tSol + .3 && !enCase) onomato(c, ob.son || 'ガシャ', xx + 40, ob.sol - 140, 70, -.15, '#fff', ENCRE);
   }
+  });
   if (p.effet === 'focus') lignesFocus(c, cx, cy, 420 / z, 150, 1 + Math.floor(X.t * 15) % 3, 'rgba(20,5,30,.5)');
   if (p.effet === 'etoiles') etincelles(c, X.t, 14, 5, '#fff6b0');
   c.restore();
@@ -200,7 +205,7 @@ const PLANS = {
     if (!extra.regard) delete extra.regard;
     if (p.final) { extra.lueur = seg(X.k, X.d - 1.6, X.d - 1.2); }
     const g = gesteAuto(p, X); if (g) extra.geste = g;
-    dessinePerso(c, p.perso, p.expr, v.px, y, v.s, X.t, extra);
+    avecCrayon(c, X.t, c => dessinePerso(c, p.perso, p.expr, v.px, y, v.s, deux(X.t), extra));
     premierPlan(c, p, X, v);
     if (p.effet === 'etoiles') etincelles(c, X.t, 14, 5, '#fff6b0');
     if (p.effet === 'larmes') { c.fillStyle = 'rgba(40,60,140,.18)'; c.fillRect(-200, -200, W + 400, H + 400); }
@@ -225,11 +230,13 @@ const PLANS = {
     const gg = qui === g ? gesteAuto({ ...p, perso: g, expr: gE }, X, -1) : null, gd = qui === d ? gesteAuto({ ...p, perso: d, expr: dE }, X, 1) : null;
     // celui qui écoute recule un peu dans le flou
     const ecoute = n => qui && qui !== n ? m : 0;
+    avecCrayon(c, X.t, c => {
     c.save(); c.filter = `blur(${ecoute(g) * 2.5}px)`;
     dessinePerso(c, g, gE, 300 - ecoute(g) * 30, 1150, 1.05 - ecoute(g) * .05, X.t, { ...base, tourne: .45, regard: [.5, 0], parle: qui === g ? X.parle : 0, geste: gg });
     c.filter = `blur(${ecoute(d) * 2.5}px)`;
     dessinePerso(c, d, dE, 790 + ecoute(d) * 30, 1180, 1.05 - ecoute(d) * .05, X.t + 1.3, { ...base, tourne: -.45, regard: [-.5, 0], parle: qui === d ? X.parle : 0, geste: gd });
     c.restore();
+    });
     c.restore();
     vignette(c, .35);
   },

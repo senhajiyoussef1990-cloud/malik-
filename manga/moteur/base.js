@@ -99,3 +99,16 @@ function decoupeLignes(c, txt, largeurMax) {
   for (const m of mots) { const e = l ? l + ' ' + m : m; if (c.measureText(e).width > largeurMax && l) { lignes.push(l); l = m; } else l = e; }
   if (l) lignes.push(l); return lignes;
 }
+
+// grain de papier + trait d'encre tremblé (filtres SVG #crayon0..3 dans index.html)
+const GRAIN = (() => { const p = document.createElement('canvas'); p.width = p.height = 256; const g = p.getContext('2d'), im = g.createImageData(256, 256), r = rng(99);
+  for (let i = 0; i < im.data.length; i += 4) { const v = 200 + r() * 55; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } g.putImageData(im, 0, 0); return p; })();
+function grainPapier(c, a = .12) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'multiply'; c.globalAlpha = a; c.fillStyle = c.createPattern(GRAIN, 'repeat'); c.fillRect(0, 0, W, H); c.restore(); }
+let TAMPON_CRAYON = null;
+function avecCrayon(c, t, f) {
+  if (!TAMPON_CRAYON) TAMPON_CRAYON = toile();
+  const e = TAMPON_CRAYON.getContext('2d'); e.setTransform(1, 0, 0, 1, 0, 0); e.filter = 'none'; e.globalAlpha = 1; e.clearRect(0, 0, W, H);
+  e.setTransform(c.getTransform()); f(e);
+  c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = `url(#crayon${Math.floor(t * 8) % 4})`; c.drawImage(TAMPON_CRAYON, 0, 0); c.restore();
+}
+const deux = t => Math.floor(t * 12) / 12; // animation « en deux » (12 poses / s)

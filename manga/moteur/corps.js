@@ -87,32 +87,105 @@ function capsule(c, A, B, ra, rb) {
   c.arc(A[0], A[1], ra, ang - Math.PI / 2, ang + Math.PI / 2, true);
   c.closePath();
 }
-// un membre en deux segments, ombré à gauche (lumière venant de la droite)
-function membre(c, A, B, C2, r0, r1, r2, col, colO, col2) {
-  for (const [P0, P1, ra, rb, cc] of [[A, B, r0, r1, col], [B, C2, r1, r2, col2 || col]]) {
-    capsule(c, P0, P1, ra, rb); c.fillStyle = colO; c.fill();
-    c.save(); capsule(c, P0, P1, ra, rb); c.clip(); c.translate(ra * .42, -2); capsule(c, P0, P1, ra, rb); c.fillStyle = cc; c.fill(); c.restore();
-    capsule(c, P0, P1, ra, rb); trait(c, 4); c.stroke();
+// ---------- membres « dessinés » : contour organique (muscles), plis de tissu, hachures ----------
+function contourMembre(A, B, C2, r0, r1, r2, o) {
+  const L1 = Math.hypot(B[0] - A[0], B[1] - A[1]) || 1, L2 = Math.hypot(C2[0] - B[0], C2[1] - B[1]) || 1;
+  const t1 = [(B[0] - A[0]) / L1, (B[1] - A[1]) / L1], t2 = [(C2[0] - B[0]) / L2, (C2[1] - B[1]) / L2];
+  const N = 16, dl = Math.min(L1, L2) * .3, g = [], d = [], ns = [];
+  for (let i = 0; i <= N; i++) {
+    const sv = i / N * (L1 + L2);
+    const P = sv < L1 ? [A[0] + t1[0] * sv, A[1] + t1[1] * sv] : [B[0] + t2[0] * (sv - L1), B[1] + t2[1] * (sv - L1)];
+    const w = clamp((sv - (L1 - dl)) / (2 * dl)); let T = [lerp(t1[0], t2[0], w), lerp(t1[1], t2[1], w)]; const tl = Math.hypot(...T) || 1; T = [T[0] / tl, T[1] / tl];
+    let r = sv < L1 ? lerp(r0, r1, sv / L1) : lerp(r1, r2, (sv - L1) / L2);
+    const u1 = clamp(sv / L1), u2 = clamp((sv - L1) / L2);
+    const b1 = sv < L1 ? Math.sin(Math.PI * u1) * o.b1 : 0, b2 = sv >= L1 ? Math.sin(Math.PI * Math.min(1, u2 * 1.6)) * o.b2 * (1 - u2 * .5) : 0;
+    const n = [-T[1], T[0]];
+    g.push([P[0] + n[0] * r * (1 + b1 * o.cg + b2 * o.cg2), P[1] + n[1] * r * (1 + b1 * o.cg + b2 * o.cg2)]);
+    d.push([P[0] - n[0] * r * (1 + b1 * (1 - o.cg) + b2 * (1 - o.cg2)), P[1] - n[1] * r * (1 + b1 * (1 - o.cg) + b2 * (1 - o.cg2))]);
+    ns.push({ P, n, r, sv, T });
   }
-  // efface la couture au coude / genou
-  c.fillStyle = col2 || col; c.beginPath(); c.arc(B[0] + r1 * .2, B[1], r1 - 3, 0, 7); c.fill();
+  return { g, d, ns, L1, L2, t1, t2 };
+}
+function cheminLisse(c, pts, debut) {
+  if (debut) c.moveTo(pts[0][0], pts[0][1]); else c.lineTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length - 1; i++) { const m = [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2]; c.quadraticCurveTo(pts[i][0], pts[i][1], m[0], m[1]); }
+  const z = pts[pts.length - 1]; c.lineTo(z[0], z[1]);
+}
+function formeMembre(c, K, r2, r0) {
+  const { g, d, ns } = K, e = ns[ns.length - 1], s0 = ns[0];
+  c.beginPath(); cheminLisse(c, g, true);
+  c.quadraticCurveTo(e.P[0] + e.T[0] * r2 * 1.3, e.P[1] + e.T[1] * r2 * 1.3, d[d.length - 1][0], d[d.length - 1][1]);
+  cheminLisse(c, [...d].reverse(), false);
+  c.quadraticCurveTo(s0.P[0] - s0.T[0] * r0 * 1.1, s0.P[1] - s0.T[1] * r0 * 1.1, g[0][0], g[0][1]); c.closePath();
+}
+function hachures(c, K, cote, dens = 1, fin) { // traits d'ombre manga côté gauche
+  const pts = (cote > 0 ? K.g : K.d).slice(0, fin || 99);
+  trait(c, 1.8, 'rgba(18,13,24,.5)'); c.beginPath();
+  for (let i = 2; i < pts.length - 2; i += dens) { const { n, r } = K.ns[i], s = cote > 0 ? -1 : 1, p = pts[i];
+    c.moveTo(p[0] + s * n[0] * 2, p[1] + s * n[1] * 2); c.lineTo(p[0] + s * n[0] * r * .42 + K.ns[i].T[0] * 6, p[1] + s * n[1] * r * .42 + K.ns[i].T[1] * 6); }
+  c.stroke();
+}
+function plis(c, K, o) { // plis du tissu au coude / genou, et le long du membre
+  const { ns, L1, t1, t2 } = K, cr = t1[0] * t2[1] - t1[1] * t2[0], creux = cr > 0 ? 1 : -1;
+  const iB = ns.findIndex(q => q.sv >= L1);
+  trait(c, 2.6, 'rgba(18,13,24,.65)'); c.beginPath();
+  if (Math.abs(cr) > .12 || o.toujours) for (let j = -1; j <= 1; j++) { const q = ns[clamp(iB + j * 2, 0, ns.length - 1)];
+    const p = [q.P[0] + q.n[0] * q.r * .95 * creux, q.P[1] + q.n[1] * q.r * .95 * creux];
+    c.moveTo(p[0], p[1]); c.quadraticCurveTo(q.P[0] + q.n[0] * q.r * .4 * creux + q.T[0] * 8, q.P[1] + q.n[1] * q.r * .4 * creux + q.T[1] * 8, q.P[0] + q.n[0] * q.r * .15 * creux - q.T[0] * 6, q.P[1] + q.n[1] * q.r * .15 * creux - q.T[1] * 6); }
+  const q1 = ns[3], q2 = ns[Math.max(4, iB - 3)]; // long pli
+  c.moveTo(q1.P[0] - q1.n[0] * q1.r * .3, q1.P[1] - q1.n[1] * q1.r * .3); c.quadraticCurveTo(q2.P[0] - q2.n[0] * q2.r * .5, q2.P[1] - q2.n[1] * q2.r * .5, q2.P[0] - q2.n[0] * q2.r * .1, q2.P[1] - q2.n[1] * q2.r * .1);
+  if (o.cheville) { const q = ns[ns.length - 3]; for (const k of [-.6, .2]) { c.moveTo(q.P[0] + q.n[0] * q.r * k - q.T[0] * 6, q.P[1] + q.n[1] * q.r * k - q.T[1] * 6); c.lineTo(q.P[0] + q.n[0] * q.r * (k + .35) + q.T[0] * 4, q.P[1] + q.n[1] * q.r * (k + .35) + q.T[1] * 4); } }
+  c.stroke();
+}
+let PEAU_COURANTE = null;
+// type : 'bras' | 'jambe' ; tissu : bool (manche / pantalon) ; col2 : couleur du segment bas (peau si manche courte)
+function membre(c, A, B, C2, r0, r1, r2, col, colO, col2, o = {}) {
+  PEAU_COURANTE = o.peau || null;
+  const t1 = [B[0] - A[0], B[1] - A[1]], t2 = [C2[0] - B[0], C2[1] - B[1]];
+  const ang = Math.acos(clamp((t1[0] * t2[0] + t1[1] * t2[1]) / ((Math.hypot(...t1) || 1) * (Math.hypot(...t2) || 1)), -1, 1));
+  const jambe = o.type === 'jambe';
+  const prm = jambe ? { b1: .12, b2: .16, cg: .5, cg2: .35 } : { b1: .14, b2: .18, cg: .55, cg2: .6 };
+  const morceaux = ang > 1.45 ? [[A, [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2], B, r0, (r0 + r1) / 2, r1, col], [B, [(B[0] + C2[0]) / 2, (B[1] + C2[1]) / 2], C2, r1, (r1 + r2) / 2, r2, col2 || col]] : [[A, B, C2, r0, r1, r2, null]];
+  for (const [P0, P1, P2, ra, rb, rc, cc] of morceaux) {
+    const K = contourMembre(P0, P1, P2, ra, rb, rc, prm);
+    const deux = !cc && col2 && col2 !== col;
+    formeMembre(c, K, rc, ra); c.fillStyle = colO; c.fill();
+    c.save(); formeMembre(c, K, rc, ra); c.clip();
+    c.save(); c.translate(ra * .38, -3); formeMembre(c, K, rc, ra); c.fillStyle = cc || col; c.fill(); c.restore();
+    if (deux) { c.beginPath(); c.arc(P1[0], P1[1], rb * 1.05, 0, 7); const L1 = K.L1; c.save(); c.beginPath(); c.moveTo(P1[0] - K.t2[1] * 300, P1[1] + K.t2[0] * 300); c.lineTo(P1[0] + K.t2[1] * 300, P1[1] - K.t2[0] * 300); c.lineTo(P1[0] + K.t2[1] * 300 + K.t2[0] * 600, P1[1] - K.t2[0] * 300 + K.t2[1] * 600); c.lineTo(P1[0] - K.t2[1] * 300 + K.t2[0] * 600, P1[1] + K.t2[0] * 300 + K.t2[1] * 600); c.closePath(); c.clip();
+      c.translate(ra * .38, -3); formeMembre(c, K, rc, ra); c.fillStyle = col2; c.fill(); c.translate(-ra * .38, 3); c.globalCompositeOperation = 'source-atop'; c.fillStyle = alpha(col2, 0); c.restore();
+      // ourlet de manche courte
+      trait(c, 3); c.beginPath(); c.moveTo(P1[0] + K.t2[1] * rb * 1.25, P1[1] - K.t2[0] * rb * 1.25); c.lineTo(P1[0] - K.t2[1] * rb * 1.25, P1[1] + K.t2[0] * rb * 1.25); c.stroke(); }
+    if (!(cc && cc === PEAU_COURANTE)) hachures(c, K, K.g[8][0] < K.d[8][0] ? 1 : -1, 2, deux ? 8 : 99);
+    if (o.tissu !== false) plis(c, K, { cheville: jambe });
+    c.restore();
+    formeMembre(c, K, rc, ra); trait(c, 4.2); c.stroke();
+  }
+}
+function doigt(c, x0, y0, ang, L, w, courbe) {
+  const p1 = [x0 + Math.sin(ang) * L * .5, y0 + Math.cos(ang) * L * .5], a2 = ang + courbe, p2 = [p1[0] + Math.sin(a2) * L * .5, p1[1] + Math.cos(a2) * L * .5];
+  c.beginPath(); c.moveTo(x0 - w, y0); c.quadraticCurveTo(p1[0] - w, p1[1], p2[0] - w * .7, p2[1]); c.quadraticCurveTo(p2[0], p2[1] + w * 1.2, p2[0] + w * .7, p2[1]); c.quadraticCurveTo(p1[0] + w, p1[1], x0 + w, y0); c.closePath();
 }
 function mainDessin(c, P, W_, dirAvb, type, r) {
   if (type === 'cachee') return;
   const C = P.perso, ang = Math.atan2(dirAvb[1], dirAvb[0]) - Math.PI / 2;
   c.save(); c.translate(W_[0], W_[1]); c.rotate(ang);
-  c.fillStyle = C.peau;
-  const enc = () => { trait(c, 3.5); c.stroke(); };
-  if (type === 'poing') { c.beginPath(); c.ellipse(0, r * .7, r * 1.05, r * 1.0, 0, 0, 7); c.fill(); enc(); trait(c, 2.5); c.beginPath(); c.moveTo(-r * .5, r * 1.2); c.lineTo(-r * .5, r * .8); c.moveTo(r * .1, r * 1.3); c.lineTo(r * .1, r * .9); c.stroke(); }
-  else if (type === 'index') { capsule(c, [r * .3, r * .9], [r * .3, r * 2.6], r * .32, r * .28); c.fill(); enc(); c.beginPath(); c.ellipse(0, r * .7, r, r * .95, 0, 0, 7); c.fill(); enc(); }
-  else if (type === 'telephone' || type === 'stylo') {
-    if (type === 'telephone') { c.save(); c.rotate(.15); c.fillStyle = '#16161e'; c.beginPath(); c.roundRect(-r * .8, r * .2, r * 1.6, r * 3, r * .3); c.fill(); trait(c, 3); c.stroke(); c.fillStyle = '#7fd0ff'; c.fillRect(-r * .6, r * .45, r * 1.2, r * 2.5); c.restore(); }
-    else { trait(c, 5, '#1a1a1a'); c.beginPath(); c.moveTo(0, r * .4); c.lineTo(r * .3, r * 2.6); c.stroke(); }
-    c.fillStyle = C.peau; c.beginPath(); c.ellipse(0, r * .8, r * .95, r * .9, 0, 0, 7); c.fill(); enc();
-  } else { // ouverte (moufle + pouce)
-    c.beginPath(); c.ellipse(0, r * 1.0, r * .9, r * 1.35, 0, 0, 7); c.fill(); enc();
-    c.beginPath(); c.ellipse(r * .75, r * .55, r * .3, r * .62, -.5, 0, 7); c.fill(); enc();
-    trait(c, 2, alpha(C.ombre, .9)); c.beginPath(); c.moveTo(-r * .3, r * 1.6); c.lineTo(-r * .3, r * 2.1); c.moveTo(r * .15, r * 1.65); c.lineTo(r * .15, r * 2.2); c.stroke();
+  const peau = () => { c.fillStyle = C.peau; c.fill(); trait(c, 3.2); c.stroke(); };
+  const paume = () => { c.beginPath(); c.moveTo(-r * .8, 0); c.quadraticCurveTo(-r * 1.0, r * .9, -r * .78, r * 1.45); c.lineTo(r * .8, r * 1.5); c.quadraticCurveTo(r * 1.0, r * .8, r * .7, 0); c.closePath(); peau(); };
+  if (type === 'ouverte') {
+    doigt(c, r * .85, r * .5, -.9, r * 1.1, r * .2, .5); peau(); // pouce
+    paume();
+    [[-r * .55, -.12, 1.05], [-r * .18, -.03, 1.2], [r * .2, .04, 1.15], [r * .55, .14, .9]].forEach(([x, a, k]) => { doigt(c, x, r * 1.35, a, r * 1.25 * k, r * .19, .25); peau(); });
+    trait(c, 1.6, alpha(C.ombre, 1)); c.beginPath(); c.moveTo(-r * .5, r * .8); c.quadraticCurveTo(0, r * 1.0, r * .5, r * .7); c.stroke();
+  } else if (type === 'poing' || type === 'index' || type === 'telephone' || type === 'stylo') {
+    if (type === 'telephone') { c.save(); c.rotate(.15); c.fillStyle = '#16161e'; c.beginPath(); c.roundRect(-r * .8, r * .1, r * 1.6, r * 3, r * .3); c.fill(); trait(c, 3); c.stroke(); c.fillStyle = '#7fd0ff'; c.fillRect(-r * .6, r * .35, r * 1.2, r * 2.5); c.restore(); }
+    if (type === 'stylo') { trait(c, 5, '#1a1a1a'); c.beginPath(); c.moveTo(0, r * .4); c.lineTo(r * .4, r * 2.8); c.stroke(); }
+    if (type === 'index') { doigt(c, -r * .45, r * 1.2, -.05, r * 1.6, r * .2, 0); peau(); }
+    c.beginPath(); c.moveTo(-r * .85, 0); c.quadraticCurveTo(-r * 1.15, r * .9, -r * .85, r * 1.5);
+    for (let i = 0; i < 4; i++) { const x = -r * .85 + i * r * .43; if (type === 'index' && i === 0) { c.lineTo(x + r * .43, r * 1.45); continue; } c.quadraticCurveTo(x + r * .21, r * 1.78, x + r * .43, r * 1.5); }
+    c.quadraticCurveTo(r * 1.1, r * .8, r * .8, 0); c.closePath(); peau();
+    trait(c, 2.2); c.beginPath(); for (let i = 1; i < 4; i++) { const x = -r * .85 + i * r * .43; c.moveTo(x, r * 1.5); c.lineTo(x - r * .05, r * 1.15); } c.stroke();
+    doigt(c, -r * .7, r * .55, .9, r * .9, r * .2, .6); peau(); // pouce replié
   }
   c.restore();
 }
@@ -256,7 +329,7 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
   const fonce = col => col; // (les membres « loin » sont assombris via un voile)
   const manche = T.vCol ? 'courte' : 'longue';
   const dessineBrasUn = (b, mt, loin) => {
-    membre(c, b.S, b.Co, b.Po, G.rB, G.rB * .85, G.rB * .7, T.col, T.colO, manche === 'courte' ? C.peau : T.col);
+    membre(c, b.S, b.Co, b.Po, G.rB * 1.05, G.rB * .9, G.rB * .72, T.col, T.colO, manche === 'courte' ? C.peau : T.col, { type: 'bras', peau: C.peau });
     if (manche === 'longue') { capsule(c, [b.Po[0] - b.d[0] * 14, b.Po[1] - b.d[1] * 14], b.Po, G.rB * .78, G.rB * .78); c.fillStyle = C.tenue === 'costume' ? '#f4f4f8' : T.colO; c.fill(); trait(c, 3); c.stroke(); }
     mainDessin(c, P, b.Po, b.d, dos && mt === 'telephone' ? 'poing' : mt, G.main);
     if (loin) { c.save(); c.globalCompositeOperation = 'source-atop'; c.restore(); }
@@ -268,7 +341,7 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
     return { H0, K, A: [K[0] + d2[0] * Lt * J[3], K[1] + d2[1] * Lt * J[3]] };
   };
   const jD = jambe(1, pose.jd), jG = jambe(-1, pose.jg);
-  const dessineJambe = j => { membre(c, j.H0, j.K, j.A, G.rJ, G.rJ * .78, G.rJ * .6, B_.jupe ? C.peau : B_.pant, B_.jupe ? C.ombre : '#0c0c14', B_.jupe ? C.peau : B_.pant); pied(c, j.A, prof ? sens : (dos ? 0 : sens * .4), B_); };
+  const dessineJambe = j => { membre(c, j.H0, j.K, j.A, G.rJ, G.rJ * .78, G.rJ * .6, B_.jupe ? C.peau : B_.pant, B_.jupe ? C.ombre : alpha(ENCRE, .92), B_.jupe ? C.peau : B_.pant, { type: 'jambe', tissu: !B_.jupe }); pied(c, j.A, prof ? sens : (dos ? 0 : sens * .4), B_); };
   // ---- torse ----
   const e = G.epaule, h = G.hanche, L = G.tronc, pan = PANS[C.tenue] || 30, flot = Math.sin(t * 3) * 6 * (1 + (o.vent || 0) * 3);
   const torse = () => {
@@ -291,6 +364,12 @@ function personnage(c, nom, expr, x, y, s, t, pose, o = {}) {
       if (T.cravate) { c.fillStyle = T.cravate; c.fillRect(e * .7, 6, 18, 90); }
       if (T.vCol || T.revers) { c.fillStyle = T.interieur === T.col ? C.peau : T.interieur; c.beginPath(); c.moveTo(e * .4, -6); c.lineTo(e * 1.05, -4); c.lineTo(e * .85, 70); c.closePath(); c.fill(); }
     } else detailsTenueFace(c, C, T, e, h, L, pan);
+    // plis et hachures du torse (aisselles, taille, ourlet)
+    trait(c, 2.6, 'rgba(18,13,24,.6)'); c.beginPath();
+    for (const k of [-1, 1]) { c.moveTo(k * e * .95, 60); c.quadraticCurveTo(k * e * .7, 95, k * e * .45, 110); c.moveTo(k * e * .9, 92); c.quadraticCurveTo(k * e * .7, 120, k * e * .5, 128);
+      c.moveTo(k * (h + 6), L - 10); c.quadraticCurveTo(k * (h - 20), L + 6, k * (h - 46), L + 4); }
+    c.stroke();
+    trait(c, 1.8, 'rgba(18,13,24,.45)'); c.beginPath(); for (let y = 50; y < L + pan - 20; y += 16) { c.moveTo(-e - 2 + (y / (L + pan)) * (e - h) * .8, y); c.lineTo(-e + 18 + (y / (L + pan)) * (e - h) * .8, y + 10); } c.stroke();
     c.restore();
     torse(); trait(c, 4.5); c.stroke();
     c.restore();
