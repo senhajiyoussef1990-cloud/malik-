@@ -1,0 +1,1335 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "numero": 2,
+ "titre": "La fille sous le pont",
+ "suivant": "Épisode 3 : Le premier test",
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "rue",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le lendemain, à dix-huit heures, j'ai fait ce qu'un message anonyme me demandait.",
+    "jeu": "[quietly, tense]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1150,
+     1.0
+    ],
+    [
+     5,
+     560,
+     1080,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": -150,
+     "y": 1820,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        900,
+        1820
+       ],
+       230
+      ]
+     ],
+     "vent": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "pad": 1.4,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Il y a quelqu'un ?",
+    "jeu": "[nervous, calling out]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1100,
+     1.0
+    ],
+    [
+     3,
+     500,
+     1050,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 1150,
+     "y": 1820,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        520,
+        1820
+       ],
+       260
+      ]
+     ],
+     "orients": [
+      [
+       2.6,
+       "dos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p02b",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "duree": 3.4,
+   "cam": [
+    [
+     0,
+     540,
+     1000,
+     1.25
+    ],
+    [
+     3.4,
+     560,
+     1100,
+     1.0
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 520,
+     "y": 1820,
+     "pose": "mainsPoches",
+     "orients": [
+      [
+       0,
+       "dos"
+      ],
+      [
+       1.3,
+       "face"
+      ],
+      [
+       2.4,
+       "dos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "pad": 0.6,
+   "voix": {
+    "perso": "LEA",
+    "texte": "Tu as quatre minutes de retard.",
+    "jeu": "[calm, cold, amused]"
+   },
+   "cam": [
+    [
+     0,
+     420,
+     1100,
+     1.05
+    ],
+    [
+     3.5,
+     380,
+     1000,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "choc",
+     "x": 600,
+     "y": 1830,
+     "pose": "sursaut",
+     "regard": -1
+    },
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": -120,
+     "y": 1760,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        300,
+        1760
+       ],
+       180,
+       "brasCroises"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p04b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "neutre",
+   "ambiance": "menace",
+   "cadrage": "contre",
+   "duree": 2.6,
+   "onomato": "キッ",
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "C'est toi, « L. » ? Comment t'as eu mon numéro ?",
+    "jeu": "[suspicious]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "neutre",
+   "ambiance": "menace",
+   "cadrage": "contre",
+   "voix": {
+    "perso": "LEA",
+    "texte": "J'ai aussi le montant. Dix-huit mille euros. Les économies de ta mère.",
+    "jeu": "[flat, precise]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "tension",
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 0
+    }
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Si t'es avec eux, je te jure que…",
+    "jeu": "[angry, threatening]"
+   },
+   "cam": [
+    [
+     0,
+     480,
+     1050,
+     1.25
+    ],
+    [
+     2.5,
+     460,
+     1000,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 650,
+     "y": 1830,
+     "pistes": [
+      [
+       0,
+       "marche",
+       [
+        480,
+        1830
+       ],
+       300,
+       "poingsSerres"
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": 300,
+     "y": 1760,
+     "pose": "brasCroises",
+     "pistes": [
+      [
+       1.4,
+       "indexLeve"
+      ]
+     ],
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Je ne suis plus avec eux. Pendant deux ans, j'ai travaillé pour Victor.",
+    "jeu": "[quiet, regretful]"
+   }
+  },
+  {
+   "id": "p08b",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Victor ne vole jamais l'argent. Il fait en sorte qu'on le lui donne.",
+    "jeu": "[quiet, bitter]"
+   },
+   "pad": 0.6,
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.05
+    ],
+    [
+     4.5,
+     620,
+     1040,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "triste",
+     "x": 300,
+     "y": 1760,
+     "pistes": [
+      [
+       0.2,
+       "marche",
+       [
+        760,
+        1740
+       ],
+       140,
+       "repos"
+      ]
+     ],
+     "orients": [
+      [
+       3.2,
+       "dos"
+      ]
+     ]
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 480,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regards": [
+      [
+       0,
+       -1
+      ],
+      [
+       1.5,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "planche",
+   "ambiance": "seminaire",
+   "voix": {
+    "perso": "LEA",
+    "texte": "C'était moi qui faisais signer les gens. Les sourires, les formulaires… c'était moi.",
+    "jeu": "[low voice, ashamed]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       720
+      ],
+      [
+       30,
+       840
+      ]
+     ],
+     "debut": 0,
+     "dx": -1,
+     "nb": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        1.5
+       ],
+       [
+        4,
+        540,
+        980,
+        1.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "charme",
+        "x": 540,
+        "y": 1720,
+        "pose": "brasOuverts"
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       880
+      ],
+      [
+       1050,
+       760
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.4,
+     "dx": 1,
+     "nb": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        560,
+        1050,
+        1.45
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "charme",
+        "x": 640,
+        "y": 1760,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "DURAND",
+        "expr": "excite",
+        "x": 360,
+        "y": 1780,
+        "regard": 1
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.8,
+     "dy": 1,
+     "nb": true,
+     "focus": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        640,
+        1020,
+        2.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "ruse",
+        "x": 640,
+        "y": 1760,
+        "regard": -1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Dis-moi. La toute première fois, ton ami t'a demandé quoi ?",
+    "jeu": "[calm, teacher-like]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.1
+    ],
+    [
+     4,
+     560,
+     1020,
+     1.25
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "sceptique",
+     "x": 480,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": -1
+    },
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": 300,
+     "y": 1760,
+     "pistes": [
+      [
+       0.3,
+       "marche",
+       [
+        760,
+        1790
+       ],
+       120,
+       "mainsHanches"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Juste… de venir écouter. Une seule soirée.",
+    "jeu": "[hesitant, remembering]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "persuasif",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Une toute petite chose. Facile à accepter. Et ensuite ?",
+    "jeu": "[calm, leading]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "planche",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ensuite… lever la main. Puis remplir un formulaire. Puis signer.",
+    "jeu": "[slowly, realizing]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       140
+      ],
+      [
+       1050,
+       140
+      ],
+      [
+       1050,
+       680
+      ],
+      [
+       30,
+       780
+      ]
+     ],
+     "debut": 0,
+     "dx": 1,
+     "scene": {
+      "decor": "rue",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        1.35
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "persuasif",
+        "x": 650,
+        "y": 1810,
+        "pose": "presente",
+        "regard": -1
+       },
+       {
+        "perso": "RAYAN",
+        "expr": "sceptique",
+        "x": 330,
+        "y": 1790,
+        "pose": "brasCroises",
+        "regard": 1
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       820
+      ],
+      [
+       1050,
+       720
+      ],
+      [
+       1050,
+       1240
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.5,
+     "dx": -1,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        1000,
+        1.5
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "inquiet",
+        "x": 540,
+        "y": 1760,
+        "pose": "indexLeve",
+        "regard": 1
+       }
+      ]
+     }
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1280
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 3.0,
+     "dy": 1,
+     "focus": true,
+     "scene": {
+      "decor": "seminaire",
+      "cam": [
+       [
+        0,
+        540,
+        1100,
+        1.6
+       ]
+      ],
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "honte",
+        "x": 540,
+        "y": 1760,
+        "pose": "signe",
+        "regard": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "effet": "focus",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Chaque « oui » rendait le suivant plus facile. Reculer, c'était avouer que tu t'étais trompé.",
+    "jeu": "[slow, intense]"
+   },
+   "pad": 0.6
+  },
+  {
+   "id": "p15",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 2,
+   "nom": "LE PIED DANS LA PORTE",
+   "illustration": "escalier",
+   "pad": 1.2,
+   "points": [
+    "On commence par une petite demande, facile à accepter.",
+    "Chaque « oui » nous pousse à rester cohérent avec nous-même.",
+    "Se protéger : juger chaque demande seule, comme si c'était la première."
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle le pied dans la porte. Un petit oui, puis un plus grand. On veut rester cohérent… alors on continue.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p16",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Je vais te montrer. Tu peux me tenir ça une seconde ?",
+    "jeu": "[casual, friendly]"
+   },
+   "cam": [
+    [
+     0,
+     520,
+     1050,
+     1.3
+    ],
+    [
+     3.5,
+     520,
+     1020,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "charme",
+     "x": 680,
+     "y": 1770,
+     "pose": "presente",
+     "regard": -1,
+     "pistes": [
+      [
+       0,
+       "presente"
+      ]
+     ]
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 360,
+     "y": 1820,
+     "pose": "mainsPoches",
+     "regard": 1,
+     "pistes": [
+      [
+       1.8,
+       "repos"
+      ]
+     ],
+     "contacts": [
+      {
+       "de": 1.9,
+       "a": 9,
+       "vers": "LEA",
+       "ou": "main",
+       "main": "d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Merci. Et tu peux noter ton numéro dedans ? Pour te recontacter.",
+    "jeu": "[light, natural]"
+   },
+   "cam": [
+    [
+     0,
+     420,
+     1000,
+     1.6
+    ],
+    [
+     3.5,
+     420,
+     980,
+     1.75
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 360,
+     "y": 1820,
+     "pose": "regardeTel",
+     "regard": 1
+    },
+    {
+     "perso": "LEA",
+     "expr": "charme",
+     "x": 680,
+     "y": 1770,
+     "pose": "mainsHanches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p17b",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "duree": 2.6,
+   "cam": [
+    [
+     0,
+     520,
+     1050,
+     1.35
+    ],
+    [
+     2.6,
+     520,
+     1040,
+     1.45
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "neutre",
+     "x": 360,
+     "y": 1820,
+     "pose": "presente",
+     "regard": 1,
+     "contacts": [
+      {
+       "de": 0,
+       "a": 1.8,
+       "vers": "LEA",
+       "ou": "main",
+       "main": "d"
+      }
+     ]
+    },
+    {
+     "perso": "LEA",
+     "expr": "charme",
+     "x": 680,
+     "y": 1770,
+     "pose": "presente",
+     "regard": -1,
+     "pistes": [
+      [
+       1.6,
+       "mainsHanches"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "charme",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Parfait. Et maintenant… tu me prêtes cinquante euros ?",
+    "jeu": "[sweet, innocent]"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 1.3,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "…J'allais dire oui.",
+    "jeu": "[shocked whisper]"
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Tu vois ? Trois petites marches. Et tu montes l'escalier sans même t'en rendre compte.",
+    "jeu": "[softly, smiling]"
+   },
+   "cam": [
+    [
+     0,
+     560,
+     1080,
+     1.1
+    ],
+    [
+     5,
+     600,
+     1000,
+     1.35
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "triste",
+     "x": 360,
+     "y": 1820,
+     "pose": "teteBasse",
+     "regard": 1
+    },
+    {
+     "perso": "LEA",
+     "expr": "charme",
+     "x": 680,
+     "y": 1770,
+     "pistes": [
+      [
+       0.4,
+       "marche",
+       [
+        820,
+        1760
+       ],
+       90,
+       "brasCroises"
+      ]
+     ],
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Apprends-moi. Je veux le battre avec ses propres armes.",
+    "jeu": "[determined, intense]"
+   },
+   "cam": [
+    [
+     0,
+     420,
+     1000,
+     1.4
+    ],
+    [
+     4,
+     420,
+     950,
+     1.7
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 360,
+     "y": 1820,
+     "pistes": [
+      [
+       0.5,
+       "poingLeve"
+      ]
+     ],
+     "regard": 1,
+     "vent": 0.3
+    },
+    {
+     "perso": "LEA",
+     "expr": "neutre",
+     "x": 800,
+     "y": 1760,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p21b",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LEA",
+    "texte": "D'accord. Mais à une condition : tu fais exactement ce que je te dis.",
+    "jeu": "[serious, slow]"
+   }
+  },
+  {
+   "id": "p22",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "LEA",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "cadrage": "recul",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Première règle : ne fais confiance à personne. Pas même à ton meilleur ami.",
+    "jeu": "[cold, serious]"
+   }
+  },
+  {
+   "id": "p23",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Yanis ? Il s'est fait avoir, comme moi.",
+    "jeu": "[defensive]"
+   }
+  },
+  {
+   "id": "p24",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "pad": 0.6,
+   "voix": {
+    "perso": "LEA",
+    "texte": "Tu en es sûr ?",
+    "jeu": "[quietly, ominous]"
+   },
+   "cam": [
+    [
+     0,
+     700,
+     1000,
+     1.5
+    ],
+    [
+     2.5,
+     720,
+     960,
+     1.8
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "ruse",
+     "x": 800,
+     "y": 1760,
+     "pistes": [
+      [
+       0.2,
+       "presente"
+      ]
+     ],
+     "regard": -1
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 360,
+     "y": 1820,
+     "regard": 1
+    }
+   ]
+  },
+  {
+   "id": "p24b",
+   "plan": "scene",
+   "decor": "pont",
+   "ambiance": "menace",
+   "duree": 2.4,
+   "sfx": [
+    {
+     "nom": "swish",
+     "a": 1.2
+    }
+   ],
+   "cam": [
+    [
+     0,
+     760,
+     1000,
+     1.9
+    ],
+    [
+     2.4,
+     760,
+     980,
+     2.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LEA",
+     "expr": "ruse",
+     "x": 800,
+     "y": 1760,
+     "pose": "presente",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "plan": "photo",
+   "fond": "pont",
+   "ambiance": "choc",
+   "duree": 6.2,
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.2
+    }
+   ],
+   "legende": "Cercle — soirée privée",
+   "figee": 2,
+   "scene": {
+    "decor": "seminaire",
+    "cam": [
+     [
+      0,
+      560,
+      1050,
+      1.25
+     ]
+    ],
+    "acteurs": [
+     {
+      "perso": "VICTOR",
+      "expr": "charme",
+      "x": 700,
+      "y": 1720,
+      "regard": -1,
+      "contacts": [
+       {
+        "de": 0,
+        "a": 9,
+        "vers": "YANIS",
+        "ou": "epaule",
+        "main": "g"
+       }
+      ]
+     },
+     {
+      "perso": "YANIS",
+      "expr": "joie",
+      "x": 430,
+      "y": 1760,
+      "pose": "indexLeve",
+      "regard": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "p26",
+   "plan": "gros",
+   "decor": "pont",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "choc",
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "final": true,
+   "pad": 2.2,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Yanis… et Victor ?",
+    "jeu": "[stunned, broken whisper]"
+   }
+  },
+  {
+   "id": "p27",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

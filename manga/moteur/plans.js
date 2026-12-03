@@ -3,6 +3,7 @@
 'use strict';
 const TAMPONS = [toile(), toile(), toile()];
 const ECLAIRAGE = {
+  pont: [.4, '255,170,100', .2],
   cuisineSol: [.25, '255,200,140', 0], cuisineNuitSol: [.35, '120,140,255', 0],
   toit: [.6, '255,150,80', 1], toitNuit: [.5, '120,140,255', .55], seminaire: [.5, '255,205,120', 0],
   rue: [.35, '255,190,120', .15], cuisine: [.25, '255,200,140', 0], cuisineNuit: [.35, '120,140,255', 0], chambre: [.4, '120,170,255', 0],
@@ -101,6 +102,7 @@ function gesticule(pose, parle, t) { // bras qui accompagnent la parole
 // cibles des contacts (main sur l'épaule, étreinte…)
 function ciblesContact(ct, moi, lui) {
   const s = lui.s, pres = (Math.abs(lui.epD[0] - moi.cou[0]) < Math.abs(lui.epG[0] - moi.cou[0])) ? lui.epD : lui.epG;
+  if (ct.ou === 'main') { const p = lui.mainD; return ct.main === 'g' ? { g: p } : { d: p }; }
   if (ct.ou === 'epaule') { const p = [pres[0], pres[1] + 6 * s]; return ct.main === 'g' ? { g: p } : { d: p }; }
   // étreinte : les deux mains dans le dos de l'autre
   return { d: [lui.epD[0] + 6 * s, lui.dos[1] + 50 * s], g: [lui.epG[0] - 6 * s, lui.dos[1] + 40 * s] };
@@ -154,8 +156,42 @@ function dessineScene(c, p, X, enCase) {
   if (p.onomato && !enCase) { const a = seg(X.k, .3, .6); c.globalAlpha = a; onomato(c, p.onomato, p.onomatoX || 200, 520, 110, -.1, '#fff', ENCRE); c.globalAlpha = 1; }
 }
 
+function illustrationEscalier(c, X) { // petites marches puis une très grande : chaque « oui » monte d'un cran
+  const marches = [['oui', 60], ['oui', 60], ['oui', 70], ['OUI ?', 190]], x0 = 110, yb = 975;
+  let x = x0, y = yb;
+  marches.forEach(([mot, h], i) => {
+    const k = easeOut(seg(X.k, .5 + i * .45, .9 + i * .45)); if (k <= 0) return;
+    const w = i === 3 ? 260 : 190;
+    c.save(); c.globalAlpha = k; c.fillStyle = i === 3 ? '#d02a40' : '#3a3346'; c.fillRect(x, y - h * k, w, h * k + 4); trait(c, 4); c.strokeRect(x, y - h * k, w, h * k + 4);
+    c.font = '900 40px "Inter"'; c.textAlign = 'center'; c.fillStyle = '#fff'; c.fillText(mot, x + w / 2, y - h * k + 50); c.restore();
+    x += w; y -= h;
+  });
+  // le petit personnage qui monte
+  const pas = clamp((X.k - .9) / .45, 0, 3.2), i = Math.floor(pas), u = pas - i;
+  let px = x0 + 95, py = yb - 60; for (let j = 0; j < Math.min(i, 3); j++) { px += 190; py -= [60, 70, 190][j]; }
+  if (i < 3) { px += 190 * u; py -= ([60, 70, 190][i] || 0) * easeOut(clamp(u * 1.5)) * (i < 2 ? 1 : 0); }
+  if (X.k > .9) { c.save(); c.translate(px, py - Math.abs(Math.sin(u * Math.PI)) * 30); c.fillStyle = '#262d55'; c.beginPath(); c.arc(0, -110, 34, 0, 7); c.fill(); c.beginPath(); c.moveTo(-46, 0); c.quadraticCurveTo(-42, -70, 0, -76); c.quadraticCurveTo(42, -70, 46, 0); c.fill(); c.fillStyle = '#d02a40'; c.fillRect(-30, -86, 60, 16); c.restore();
+    if (pas > 2.2) onomato(c, '!?', 860, 700, 80, .1, '#d02a40', '#fff'); }
+}
+
 const PLANS = {
   scene(c, X) { dessineScene(c, X.plan, X); vignette(c, .3); },
+  // une photo tendue vers la caméra (scène miniature dans un cadre de polaroïd)
+  photo(c, X) {
+    const p = X.plan;
+    decorFlou(c, p.fond || 'pont', X.t, 14); c.fillStyle = 'rgba(10,8,25,.45)'; c.fillRect(0, 0, W, H);
+    const a = easeOut(seg(X.k, 0, .6)), z = lerp(.6, 1, a) * lerp(1, 1.12, easeInOut(seg(X.k, .6, X.d)));
+    c.save(); c.translate(540, 900 + (1 - a) * 700); c.rotate(lerp(-.25, -.05, a)); c.scale(z, z);
+    c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 40; c.fillStyle = '#f6f1e6'; c.fillRect(-400, -470, 800, 900); c.shadowBlur = 0;
+    c.save(); c.beginPath(); c.rect(-360, -430, 720, 680); c.clip(); c.translate(-540, -960 - 90); c.translate(0, 0);
+    c.save(); c.translate(540, 960); c.scale(.72, .72); c.translate(-540, -960);
+    dessineScene(c, { ...p.scene, voix: null }, { ...X, k: p.figee ?? 1, parle: 0 }, true); c.restore();
+    c.fillStyle = 'rgba(255,200,120,.12)'; c.fillRect(0, 0, W * 2, H * 2); c.restore();
+    c.font = '600 48px "Comic Sans MS", cursive'; c.fillStyle = '#2a2a3a'; c.textAlign = 'center'; c.fillText(p.legende || '', 0, 360);
+    c.restore();
+    if (X.k > (p.choc ?? 1.2)) { c.globalAlpha = seg(X.k, p.choc ?? 1.2, (p.choc ?? 1.2) + .3); onomato(c, 'ドン', 900, 300, 120, .1, '#fff', ENCRE); c.globalAlpha = 1; }
+    vignette(c, .55);
+  },
   // planche manga : chaque case est une mini-scène animée
   planche(c, X) {
     const p = X.plan;
@@ -339,7 +375,9 @@ const PLANS = {
     const b = backOut(seg(X.k, .2, .55));
     c.save(); c.translate(540, 420); c.scale(b, b); c.rotate(-.04);
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
+    { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
+    if (p.illustration === 'escalier') illustrationEscalier(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {
@@ -353,6 +391,7 @@ const PLANS = {
       c.restore();
     }
     trait(c, 6, '#d02a40'); c.setLineDash([16, 12]); c.beginPath(); c.moveTo(80, 960); c.lineTo(1000, 960); c.stroke(); c.setLineDash([]);
+    }
     // points
     const n = p.points.length;
     p.points.forEach((txt, i) => {
@@ -402,14 +441,14 @@ const PLANS = {
     c.fillStyle = '#0a0a10'; c.beginPath(); c.roundRect(200, 240, 680, 1380, 70); c.fill(); trait(c, 6, '#333'); c.stroke();
     const ec = c.createLinearGradient(0, 270, 0, 1590); ec.addColorStop(0, '#1c2350'); ec.addColorStop(1, '#3a1a4a');
     c.fillStyle = ec; c.beginPath(); c.roundRect(224, 266, 632, 1328, 52); c.fill();
-    c.fillStyle = '#fff'; c.textAlign = 'center'; c.font = '200 150px "Inter"'; c.fillText('23:47', 540, 480);
-    c.font = '500 34px "Inter"'; c.fillText('mardi 3 décembre', 540, 540);
+    c.fillStyle = '#fff'; c.textAlign = 'center'; c.font = '200 150px "Inter"'; c.fillText(p.heure || '23:47', 540, 480);
+    c.font = '500 34px "Inter"'; c.fillText(p.date || 'mardi 3 décembre', 540, 540);
     const nk = easeOut(seg(X.k, .6, 1.0));
     if (nk > 0) {
       c.save(); c.translate(0, (1 - nk) * -300); c.globalAlpha = nk;
       c.fillStyle = 'rgba(255,255,255,.92)'; c.beginPath(); c.roundRect(250, 640, 580, 420, 34); c.fill();
       c.fillStyle = '#555'; c.font = '600 28px "Inter"'; c.textAlign = 'left'; c.fillText('MESSAGES · maintenant', 290, 692);
-      c.fillStyle = '#111'; c.font = '800 36px "Inter"'; c.fillText('Numéro masqué', 290, 745);
+      c.fillStyle = '#111'; c.font = '800 36px "Inter"'; c.fillText(p.expediteur || 'Numéro masqué', 290, 745);
       const txt = p.message, n = Math.floor(txt.length * seg(X.k, 1.2, 3.4));
       c.font = '500 36px "Inter"'; let y = 800;
       for (const l of txt.slice(0, n).split('\n')) { for (const ll of decoupeLignes(c, l, 500)) { c.fillText(ll, 290, y); y += 48; } }
