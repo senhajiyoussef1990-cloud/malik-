@@ -19,10 +19,18 @@ const BAS = {
   FERRAND: { pant: '#18181e', chaus: '#0a0a0e', semelle: '#000' },
   SYLVIE: { pant: '#e89ab4', chaus: '#f4f4f4', semelle: '#c8c8d0' },
   MAELLE: { pant: '#efe9f2', chaus: '#f08ab4', semelle: '#b04a7a' },
+  NOAH: { pant: '#22242c', chaus: '#f2f2f4', semelle: '#9a9aa8' },
+  SARAH: { pant: '#3a4a7a', chaus: '#f4ece0', semelle: '#b8a890' },
+  JADE: { pant: '#1a1a22', chaus: '#14141a', semelle: '#000', bottes: true },
+  THEO: { pant: '#5a6a3a', chaus: '#ff8a3a', semelle: '#fff' },
+  LUCAS: { pant: '#2a3a5a', chaus: '#f4f4f4', semelle: '#d02a40' },
+  ILYES: { pant: '#1c1c22', chaus: '#2a2a32', semelle: '#e8e8e8' },
+  MOREL: { pant: '#4a4a3a', chaus: '#4a2a1a', semelle: '#1a0a04' },
+  FAURE: { pant: '#4a4a54', chaus: '#1a1a20', semelle: '#000', jupe: true },
   DURAND: { pant: '#3a2a40', chaus: '#1a1014', semelle: '#000', jupe: true },
 };
 // longueur des vestes sous la ligne des hanches
-const PANS = { manteau: 250, blouse: 40, blouseRose: 40, sweat: 30, hoodie: 36, costume: 70, costumeNoir: 70, veste: 16, tailleur: 50, tailleurBlanc: 50 };
+const PANS = { manteau: 250, blouse: 40, blouseRose: 40, sweat: 30, hoodie: 36, costume: 70, costumeNoir: 70, veste: 16, tailleur: 50, tailleurBlanc: 50, hoodieGris: 34, cardigan: 40, jean: 24, teddy: 20, sweatTeal: 30, hoodieNoir: 50, velours: 60, tailleurGris: 50 };
 
 // ---------- poses ----------
 // bd / bg : bras droit / gauche de l'écran [épaule, coude, raccourci du bras]
