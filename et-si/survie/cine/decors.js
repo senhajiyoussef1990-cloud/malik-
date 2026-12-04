@@ -508,3 +508,61 @@ function eauMonte(b,y,T,col='rgba(70,110,150,0.82)'){b.save();b.fillStyle=col;b.
 function fumee(b,x,y,s,T,col='rgba(90,90,96,',a=0.8){for(let i=0;i<14;i++){const r=mulberry(i*5+2);const ph=(T*0.12+r())%1;const yy=y-ph*900*s,xx=x+Math.sin(ph*5+i)*80*s+ph*160*s,rr=(60+ph*220)*s;b.fillStyle=col+(a*(1-ph)*0.8)+')';b.beginPath();b.arc(xx,yy,rr,0,TAU);b.fill();}}
 function sueur(c,x,y,T,a=1){if(a<=0)return;for(let i=0;i<3;i++){const ph=(T*0.8+i/3)%1;c.fillStyle=`rgba(170,210,240,${a*(1-ph)})`;c.beginPath();c.ellipse(x+i*18-18,y+ph*60,6,10,0,0,TAU);c.fill();}}
 function phares(b,x,y,dir,a=1){b.save();b.globalCompositeOperation='lighter';const g=lg(b,x,y,x+dir*700,y,[[0,`rgba(255,240,190,${0.55*a})`],[1,'rgba(255,240,190,0)']]);b.fillStyle=g;b.beginPath();b.moveTo(x,y-10);b.lineTo(x+dir*700,y-160);b.lineTo(x+dir*700,y+200);b.closePath();b.fill();b.restore();}
+
+/* ---------- STYLE 2 : personnage qui agit (de face, pieds au sol, gestes lisibles) ----------
+   À activer dans un scenes.js : CONTOUR=6; MAIN=1.45;  puis heros2(b,T,x,k,{...}) dans les scènes. */
+const S2 = {SOL: 1640, U: 140};
+const HEROS2 = {...PERSOS.heros, shirt: [255, 140, 30], shirtD: [196, 92, 14]};
+const back2 = (x, c1 = 0.9) => {x = clamp(x);const c3 = c1 + 1;return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);};
+function mix2(a, b, k){k = clamp(k);if(k <= 0)return a;if(k >= 1)return b;return {to: [lerp(a.to[0], b.to[0], k), lerp(a.to[1], b.to[1], k)], hand: k < 0.5 ? a.hand : b.hand, ang: lerp(a.ang ?? 1.57, b.ang ?? 1.57, k), bend: (k < 0.5 ? a.bend : b.bend)};}
+function ralenti2(t, a, b, k = 0.35){return t < a ? t : t < b ? a + (t - a) * k : a + (b - a) * k + (t - b);}
+function secoue2(cam, t, a){const s = shake(t, a);return {...cam, x: (cam.x ?? W / 2) + s.x, y: (cam.y ?? H / 2) + s.y};}
+function vue2(c, B, cam, f){show(c, B, cam);grade(c, TNOW);if(f){c.save();camXf(c, cam);f();c.restore();}}
+let BAL2 = 0;
+// bras (en coordonnées monde) : x,y = base du cou, U = taille ; vue de face
+const G2 = {
+  reposN: (x, y, U) => ({to: [x + 0.78 * U + Math.sin(BAL2) * 0.35 * U, y + 2.4 * U - Math.abs(Math.sin(BAL2)) * 0.08 * U], hand: 'rest', ang: 1.5 - Math.sin(BAL2) * 0.3}),
+  reposF: (x, y, U) => ({to: [x - 0.78 * U - Math.sin(BAL2) * 0.35 * U, y + 2.4 * U - Math.abs(Math.sin(BAL2)) * 0.08 * U], hand: 'rest', ang: 1.64 + Math.sin(BAL2) * 0.3, bend: -1}),
+  tel: (x, y, U) => ({to: [x + 0.5 * U, y - 0.45 * U], hand: 'grip', ang: -2.3}),
+  telDevant: (x, y, U) => ({to: [x + 0.55 * U, y + 1.25 * U], hand: 'grip', ang: -0.9}),
+  stop: (x, y, U) => ({to: [x + 1.0 * U, y + 0.55 * U], hand: 'open', ang: -1.57}),
+  stopF: (x, y, U) => ({to: [x - 1.0 * U, y + 0.55 * U], hand: 'open', ang: -1.57, bend: -1}),
+  pointe: (x, y, U) => ({to: [x + 1.95 * U, y + 0.75 * U], hand: 'point', ang: 0}),
+  pointeF: (x, y, U) => ({to: [x - 1.95 * U, y + 0.75 * U], hand: 'point', ang: Math.PI, bend: -1}),
+  poitrine: (x, y, U) => ({to: [x + 0.35 * U, y + 1.35 * U], hand: 'grip', ang: -0.6}),
+  poitrineF: (x, y, U) => ({to: [x - 0.25 * U, y + 1.4 * U], hand: 'grip', ang: -0.2, bend: -1}),
+  tete: (x, y, U) => ({to: [x + 0.25 * U, y - 1.15 * U], hand: 'open', ang: -2.6, bend: -1}),
+  teteF: (x, y, U) => ({to: [x - 0.05 * U, y - 1.1 * U], hand: 'open', ang: -2.2, bend: -1}),
+  visage: (x, y, U) => ({to: [x + 0.5 * U, y - 0.6 * U], hand: 'open', ang: -1.9}),
+  menton: (x, y, U) => ({to: [x + 0.3 * U, y - 0.15 * U], hand: 'grip', ang: -2.1}),
+  appel: (x, y, U) => ({to: [x + 1.3 * U, y - 1.1 * U], hand: 'open', ang: -1.9}),
+  sol: (x, y, U) => ({to: [x + 1.3 * U, y + 2.7 * U], hand: 'open', ang: 1.2}),
+};
+function ombre2(b, x, sol, U, k = 0){b.save();b.fillStyle = rg(b, x, sol, 0, lerp(1.5, 1.9, k) * U, [[0, 'rgba(0,0,0,0.42)'], [1, 'rgba(0,0,0,0)']]);b.beginPath();b.ellipse(x, sol - 0.04 * U, lerp(1.5, 1.9, k) * U, 0.32 * U, 0, 0, TAU);b.fill();b.restore();}
+/* personnage style 2.  k : 0 debout -> 1 accroupi.  o : {U, sol, who, turn, walk (phase), walkAmp, tr (tremblement), dip, lean, look, tilt,
+   ex:{eye,brow,mouth}, near/far : fonctions (x,y,U)->bras ou objets bras, tenir:{nom,s,ang,dx,dy}, tenirF, mirror, ombre:false} */
+function heros2(b, T, x, k = 0, o = {}){const U = o.U ?? S2.U, SOL = o.sol ?? S2.SOL, col = o.who || HEROS2, tr = o.tr || 0, amp = o.walk != null ? (o.walkAmp ?? 1) : 0;
+  BAL2 = o.walk != null ? o.walk * Math.PI * 2 * amp : 0;if(o.ombre !== false)ombre2(b, x + 0.02 * U, SOL, U, k);
+  const TT = o.turn ?? (o.walk != null ? 0.3 : 1);const yNeck = lerp(SOL - 6.35 * U, SOL - 3.4 * U, k) + 0.28 * U * tr + (o.dip || 0) * U;const ex = o.ex || {eye: 0.9, brow: 0.4, mouth: 0.2};
+  const lean = (lerp(0, 0.5, k) + (o.lean || 0)) * (1 - TT) + (o.leanF || 0) + Math.sin(T * 15) * 0.035 * tr + Math.sin(T * 6.3) * 0.02 * tr + (o.walk != null ? Math.sin(o.walk * Math.PI * 4) * 0.018 * amp : 0);
+  const arm = (a, def) => typeof a === 'function' ? a(x, yNeck, U) : (a || def(x, yNeck, U));
+  const nr = arm(o.near, G2.reposN), fr = arm(o.far, G2.reposF);
+  const after = (f, R) => {for(const [h, key] of [[o.tenir, 'near'], [o.tenirF, 'far']]){if(!h || !R || !R[key] || !R[key].W)continue;const Wp = R[key].W;f.save();f.translate(Wp[0] + (h.dx || 0) * U, Wp[1] + (h.dy ?? -0.15) * U);f.rotate(h.ang || 0);f.scale((h.s || 0.0055) * U, (h.s || 0.0055) * U);ICO[h.nom](f, T);f.restore();}};
+  const R = acteur(b, col, x, yNeck, U, {lean, look: o.look ?? 0.9, tilt: (o.tilt || 0) + Math.sin(T * 11) * 0.04 * tr + (o.walk != null ? Math.sin(o.walk * Math.PI * 2) * 0.05 * amp : 0) - (o.dip || 0) * 0.4, turn: TT,
+    ex, near: nr, far: fr, walk: o.walk, walkAmp: o.walkAmp, legs: true, sol: SOL, legsFront: k > 0.45, ecart: 0.55 * k * TT}, {mirror: o.mirror, after});
+  const kg = clamp((k - 0.4) / 0.5) * clamp((TT - 0.5) / 0.5);if(kg > 0){const pc = col.pants || [40, 46, 58];for(const s of [-1, 1]){const kx = x + s * 0.5 * U, ky = yNeck + lerp(3.4, 3.0, kg) * U;b.fillStyle = lg(b, kx - 0.4 * U, ky - 0.4 * U, kx + 0.3 * U, ky + 0.4 * U, [[0, rgb(pc, 1.15)], [1, rgb(pc, 0.8)]]);b.globalAlpha = kg;b.beginPath();b.ellipse(kx, ky, 0.46 * U, 0.4 * U, s * 0.25, 0, TAU);b.fill();b.globalAlpha = 1;}}
+  return {x, yNeck, U, R, tete: [x, yNeck - 0.75 * U], main: R && R.near ? R.near.W : null};}
+function pas2(x, x0, U = S2.U){return (x - x0) / (2.2 * U);}
+// repères visuels (repère monde, après camXf)
+function cible2(c, x, y, r, a, T){if(a <= 0)return;c.save();c.globalAlpha = a;c.strokeStyle = '#ffd84a';c.lineWidth = 10;c.setLineDash([22, 14]);c.lineDashOffset = -T * 60;c.beginPath();c.arc(x, y, r * (1 + 0.06 * Math.sin(T * 6)), 0, TAU);c.stroke();c.restore();}
+function fleche2(c, x1, y1, x2, y2, a, col = '#ffd84a'){if(a <= 0)return;c.save();c.globalAlpha = Math.min(1, a * 2);const k = eout(clamp(a)), X = lerp(x1, x2, k), Y = lerp(y1, y2, k), an = Math.atan2(y2 - y1, x2 - x1);c.strokeStyle = col;c.fillStyle = col;c.lineWidth = 16;c.lineCap = 'round';c.beginPath();c.moveTo(x1, y1);c.lineTo(X, Y);c.stroke();c.beginPath();c.moveTo(X + Math.cos(an) * 30, Y + Math.sin(an) * 30);c.lineTo(X + Math.cos(an + 2.4) * 40, Y + Math.sin(an + 2.4) * 40);c.lineTo(X + Math.cos(an - 2.4) * 40, Y + Math.sin(an - 2.4) * 40);c.closePath();c.fill();c.restore();}
+function croix2(c, x, y, s, a){if(a <= 0)return;c.save();c.globalAlpha = Math.min(1, a);const k = eout(clamp(a));c.strokeStyle = PAL.rouge;c.lineWidth = 18;c.lineCap = 'round';c.beginPath();c.moveTo(x - s * k, y - s * k);c.lineTo(x + s * k, y + s * k);c.moveTo(x + s * k, y - s * k);c.lineTo(x - s * k, y + s * k);c.stroke();c.restore();}
+// pictogramme-bulle à l'écran (objet ou info que le personnage ne peut pas montrer)
+function bulle2(c, nom, x, y, s, a, etat = '', leg = '', T = 0){if(a <= 0)return;picto(c, nom, x, y, s, a, etat, T);if(leg){c.save();c.globalAlpha = a;c.font = '800 38px M';c.textAlign = 'center';c.fillStyle = PAL.blanc;c.strokeStyle = 'rgba(8,11,16,0.85)';c.lineWidth = 8;c.lineJoin = 'round';c.strokeText(leg, x, y + 150 * s + 34);c.fillText(leg, x, y + 150 * s + 34);c.restore();}}
+// grand texte à l'écran (numéro, durée…)
+function gros2(c, txt, y, a, col = PAL.vert, fs = 84){if(a <= 0)return;c.save();c.globalAlpha = a;c.font = `900 ${fs}px M`;c.textAlign = 'center';c.lineWidth = 12;c.lineJoin = 'round';c.strokeStyle = 'rgba(8,11,16,0.85)';c.strokeText(txt, W / 2, y);c.fillStyle = col;c.fillText(txt, W / 2, y);c.restore();}
+// conducteur visible derrière la vitre avant d'une voiture() (même x, y, s que voiture)
+function dansVoiture(b, T, cx, cy, s, o = {}){b.save();b.translate(cx, cy);b.scale(s * (o.flip ? -1 : 1), s);b.beginPath();b.moveTo(10, -104);b.quadraticCurveTo(70, -100, 80, -96);b.lineTo(140, -36);b.lineTo(10, -36);b.closePath();b.clip();
+  b.fillStyle = 'rgba(30,40,55,0.9)';b.fillRect(0, -110, 150, 80);
+  figure(b, 62, -38, 30, {look: o.look ?? 0.9, turn: o.turn ?? 0.6, ex: o.ex || {eye: 0.9, brow: 0.4, mouth: 0.2}, near: o.near || {to: [62 + 50, -38 + 40], hand: 'grip'}, far: {bend: -1}}, o.who || HEROS2);
+  b.fillStyle = 'rgba(160,200,230,0.25)';b.fillRect(0, -110, 150, 80);b.restore();}

@@ -4,6 +4,7 @@
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
 /* EP018 — « Et si une crue éclair traversait ton quartier ? » — Texte repris mot pour mot de kits-90s-lot-18.json (EP064), placé en épisode 18 ; fin de la série « … pour plus de conseils ». */
+CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['torrent','débris','submergée','danger','mort'].forEach(w=>RED_W.add(w));
 ['limite','éloigné','évacuation','suis','indications','1722.be','112'].forEach(w=>GREEN_W.add(w));
 const AMB=b=>ambiance(b,[{x:1220,y:760,r:900,c:'rgba(255,220,160,0.6)'},LUNE(400,400),LAMPE(600,900,0.5,1000)],'#6a7080');
@@ -13,15 +14,39 @@ function rue(T,k,o={}){const B=buf('w',WB,H),b=B.getContext('2d');rueInondee(b,T
   AMB(b);return B;}
 ICO.fenetreAbri=c=>{ICO.maison(c);c.fillStyle='#e6c78a';c.fillRect(-46,-20,30,30);c.fillRect(16,-20,30,30);};
 ICO.site=c=>{c.fillStyle='#1a1e26';c.beginPath();c.roundRect(-96,-70,192,140,14);c.fill();c.fillStyle='#2a6fd0';c.fillRect(-84,-58,168,30);c.font='900 34px M';c.fillStyle=PAL.blanc;c.textAlign='center';c.textBaseline='middle';c.fillText('1722.be',0,18);};
+// perron surélevé devant la porte : le personnage y est à l'abri de l'eau
+const SOLR=1250,UR=100;
+function rue2(T,k,o={}){const B=buf('w',WB,H),b=B.getContext('2d');rueInondee(b,T,0);b.fillStyle='#6a6c70';b.fillRect(380,SOLR,460,H-SOLR);b.fillStyle='#86888c';b.fillRect(380,SOLR,460,18);for(let i=1;i<4;i++){b.fillStyle='#5a5c60';b.fillRect(380,SOLR+i*90,460,8);}
+  if(o.hero)o.hero(b);const y=1600-380*k;b.save();b.globalAlpha=0.9;b.fillStyle=lg(b,0,y,0,H,[[0,'rgba(150,125,85,0.95)'],[1,'rgba(90,75,50,1)']]);b.fillRect(0,y,WB,H-y);b.restore();
+  b.strokeStyle='rgba(220,210,180,0.45)';b.lineWidth=5;for(let i=0;i<8;i++){b.beginPath();for(let x=0;x<=WB;x+=40){const yy=y+20+i*36+Math.sin(x*0.015+T*4+i)*10;x?b.lineTo(x,yy):b.moveTo(x,yy);}b.stroke();}
+  for(let i=0;i<5;i++){const r=mulberry(i+70);const x=((r()*WB)+T*260)%(WB+200)-100;b.fillStyle=['#5a3a20','#3a3a3a','#6a4a2a'][i%3];b.save();b.translate(x,y+40+r()*120);b.rotate(T+i);b.fillRect(-50,-10,100,20);b.restore();}
+  if(o.car!=null){const yc=y+10;voiture(b,o.car,yc,0.8,'#d0d4d8',{phares:true});b.save();b.globalAlpha=0.55;b.fillStyle='rgba(120,100,70,1)';b.fillRect(0,yc+30,WB,H);b.restore();}
+  if(o.pluie!==false){b.strokeStyle='rgba(180,200,230,0.5)';b.lineWidth=3;for(let i=0;i<160;i++){const r=mulberry(i+9);const xx=(r()*WB+T*200)%WB,yy=(r()*H+T*1400*(0.8+r()*0.4))%H;b.beginPath();b.moveTo(xx,yy);b.lineTo(xx-8,yy+40);b.stroke();}}
+  AMB(b);return B;}
+const H2=(T,o)=>b=>heros2(b,T,o.x??610,o.k??0,{U:UR,sol:SOLR,...o});
 const SCENES=[
-(c,t,d)=>{const B=rue(t,ease(seg(t,0,d)));const s=shake(t,2);accroche(c,t,d,B,camAt(t,d,{x:620+s.x,y:1100,z:1.0},{x:620,y:1100,z:1.08}),['une crue éclair','traversait ton quartier ?']);},
-(c,t,d)=>{const B=rue(t,0.5+0.5*ease(seg(t,0,d)));show(c,B,{x:620,y:1200,z:1.0});grade(c,t);tag(c,'LA RUE DEVIENT UN TORRENT',T1,clamp((t-C('torrent',1.8))/0.3),'rouge',40);tag(c,'L’EAU TRANSPORTE DES DÉBRIS',T2,clamp((t-C('debris',3.6))/0.3),'rouge',38);},
-(c,t,d)=>{const B=rue(t,1,{fenetre:true});show(c,B,camAt(t,d,{x:620,y:1100,z:1.1},{x:580,y:900,z:1.6}));grade(c,t);tag(c,'LIMITE TES DÉPLACEMENTS',T1,clamp((t-C('limite',0.2))/0.3),'vert',42);tag(c,'RESTE LOIN DES ZONES DANGEREUSES',T2,clamp((t-C('eloigne',1.6))/0.3),'vert',36);},
-(c,t,d)=>{const k=ease(seg(t,0.2,d));const B=rue(t,0.8,{car:lerp(-200,500,k)});show(c,B,{x:620,y:1250,z:1.0});grade(c,t);c.save();camXf(c,{x:620,y:1250,z:1.0});xMark(c,620,1200,140,seg(t,C('traverser',1.2),C('traverser',1.2)+0.4));c.restore();
-  tag(c,'NE TRAVERSE PAS UNE ROUTE INONDÉE',T1,clamp((t-C('traverser',1.2))/0.3),'rouge',36);tag(c,'EN VOITURE',T2,clamp((t-C('voiture',2.4))/0.3),'rouge',46);},
-(c,t,d)=>{planche(c,t,t,[['porteVoix','',0.2,'les secours'],['point','oui',C('suis',1.6)-0.2,'suis leurs indications']],{kicker:'ÉVACUATION DEMANDÉE ?',y:860});},
-(c,t,d)=>{planche(c,t,t,[['site','oui',C('site',2.6)-0.2,'demande non urgente']],{kicker:'EN BELGIQUE',y:820,s:1.8});tag(c,'POMPIERS : 1722.BE',1250,clamp((t-C('site',2.6))/0.3),'vert',44);},
-(c,t,d)=>{planche(c,t,t,[['secours','oui',C('numero',1.6)-0.2,'danger de mort']],{kicker:'QUELQU’UN EST EN DANGER ?',y:820,s:1.8});tag(c,'APPELLE LE 112',1250,clamp((t-C('numero',1.6))/0.3),'vert',50);},
+// 0 : l'eau monte dans la rue, il recule sur le perron, choqué
+(c,t,d)=>{const k=ease(seg(t,0,d));const a=ease(seg(t,0.4,1.2));const B=rue2(t,0.75*k,{hero:H2(t,{tr:0.4*a,ex:{eye:1,brow:1.1*a,mouth:0.8*a},near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.visage(x,y,U),a)})});
+  accroche(c,t,d,B,secoue2(camAt(t,d,{x:640,y:820,z:1.0},{x:640,y:830,z:1.08}),t,2),['une crue éclair','traversait ton quartier ?']);},
+// 1 : la rue devient un torrent qui charrie des débris ; il montre l'eau
+(c,t,d)=>{const k=0.6+0.15*ease(seg(t,0,d));const p=ease(seg(t,C('debris',4.4)-0.8,C('debris',4.4)));const B=rue2(t,k,{hero:H2(t,{ex:{eye:1,brow:1,mouth:0.6},look:1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),{to:[x+1.8*U,y+1.6*U],hand:'point',ang:0.5},p)})});
+  vue2(c,B,{x:700,y:880,z:1.0},()=>{cible2(c,1150,1400,150,p,t);});tag(c,'LA RUE DEVIENT UN TORRENT',T1,clamp((t-C('torrent',2.3))/0.3),'rouge',40);tag(c,'L’EAU TRANSPORTE DES DÉBRIS',T2,clamp((t-C('debris',4.4))/0.3),'rouge',38);},
+// 2 : il recule vers la porte, geste stop : il ne s'aventure pas
+(c,t,d)=>{const r=ease(seg(t,0.3,1.4));const xx=lerp(640,560,r);const B=rue2(t,0.75,{hero:H2(t,{x:xx,walk:r>0&&r<1?pas2(xx,640,UR):null,walkAmp:0.6,ex:{eye:0.9,brow:0.8,mouth:0.2},near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.stop(x,y,U),seg(t,C('eloigne',2.1)-0.5,C('eloigne',2.1)))})});
+  vue2(c,B,{x:680,y:850,z:1.1},()=>{croix2(c,1050,1450,110,clamp((t-C('eloigne',2.1))/0.3));});tag(c,'LIMITE TES DÉPLACEMENTS',T1,clamp((t-C('limite',0.3))/0.3),'vert',42);tag(c,'RESTE LOIN DES ZONES DANGEREUSES',T2,clamp((t-C('eloigne',2.1))/0.3),'vert',36);},
+// 3 : une voiture s'engage dans l'eau : il lui fait signe de s'arrêter
+(c,t,d)=>{const k=ease(seg(t,0.2,d));const s=ease(seg(t,C('traverser',1.0)-0.4,C('traverser',1.0)+0.2));const B=rue2(t,0.6,{car:lerp(1700,1100,k),hero:H2(t,{x:560,ex:{eye:1,brow:1,mouth:0.7},look:1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.stop(x,y,U),s),far:(x,y,U)=>mix2(G2.reposF(x,y,U),G2.appel(x,y,U),s*0)})});
+  vue2(c,B,{x:800,y:900,z:1.0},()=>{croix2(c,lerp(1700,1100,k),1300,120,seg(t,C('traverser',1.0),C('traverser',1.0)+0.4));});tag(c,'NE TRAVERSE PAS UNE ROUTE INONDÉE',T1,clamp((t-C('traverser',1.0))/0.3),'rouge',36);tag(c,'EN VOITURE',T2,clamp((t-C('voiture',2.4))/0.3),'rouge',46);},
+// 4 : évacuation : il part avec son sac dans la direction indiquée
+(c,t,d)=>{const w=ease(seg(t,C('suis',2.4)-0.4,d));const xx=lerp(560,760,w);const B=rue2(t,0.55,{hero:H2(t,{x:xx,walk:w>0&&w<1?pas2(xx,560,UR):null,ex:{eye:0.9,brow:0.5,mouth:0.2},look:1,tenirF:{nom:'kitUrgence',s:0.005,dy:0.1},near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.pointe(x,y,U),seg(t,0.3,1.0)*(1-w))})});
+  vue2(c,B,{x:700,y:850,z:1.05},()=>{fleche2(c,860,800,1250,800,seg(t,C('suis',2.4)-0.2,C('suis',2.4)+0.5),PAL.vert);});bulle2(c,'porteVoix',W-200,700,0.7,clamp((t-0.3)/0.3),'','les secours');
+  tag(c,'ÉVACUATION DEMANDÉE ?',T1,clamp((t-0.2)/0.3),'sombre',40);tag(c,'SUIS LES INDICATIONS DES SECOURS',T2,clamp((t-C('suis',2.4))/0.3),'vert',36);},
+// 5 : non urgent : il remplit la demande sur 1722.be
+(c,t,d)=>{const kp=ease(seg(t,0.2,0.9));const B=rue2(t,0.35,{hero:H2(t,{ex:{eye:0.8,brow:0.3,mouth:0.1},look:0.2,tilt:0.1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.telDevant(x,y,U),kp),tenir:kp>0.5?{nom:'site',s:0.0045,ang:-0.2}:null})});
+  vue2(c,B,{x:660,y:780,z:1.2});gros2(c,'1722.be',1270,clamp((t-C('site',3.4))/0.3),PAL.vert,96);tag(c,'EN BELGIQUE, NON URGENT',T1,clamp((t-0.2)/0.3),'sombre',40);tag(c,'DEMANDE AUX POMPIERS',T2,clamp((t-C('site',3.4)-0.4)/0.3),'vert',42);},
+// 6 : quelqu'un est en danger : il appelle le 112
+(c,t,d)=>{const kp=ease(seg(t,0.4,1.1));const B=rue2(t,0.75,{hero:H2(t,{ex:{eye:1,brow:1,mouth:0.5},near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.tel(x,y,U),kp),tenir:kp>0.5?{nom:'smartphone',s:0.006,ang:-0.3}:null,far:(x,y,U)=>mix2(G2.reposF(x,y,U),G2.pointeF(x,y,U),0)})});
+  vue2(c,B,{x:660,y:820,z:1.1});gros2(c,'112',1270,clamp((t-C('numero',3.4))/0.3),PAL.vert,120);tag(c,'QUELQU’UN EST EN DANGER DE MORT ?',T1,clamp((t-0.2)/0.3),'rouge',34);tag(c,'APPELLE LE 112',T2,clamp((t-C('numero',3.4))/0.3),'vert',46);},
 (c,t,d)=>fin(c,t,d,[['Limite tes déplacements',PAL.vert],['Jamais en voiture dans l’eau',PAL.rouge],['Évacuation : suis les secours',PAL.vert],['Non urgent 1722.be · danger de mort 112',PAL.vert]]),
 ];
 

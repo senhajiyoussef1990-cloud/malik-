@@ -1,7 +1,6 @@
 // VERSION TEST : personnage qui agit, mains plus grandes, contour lumineux, t-shirt orange, gros plans, repères visuels, ralenti
-CONTOUR=6;MAIN=1.45;
+CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['secousses','tomber','fenêtres','répliques','flammes','endommagé'].forEach(w=>RED_W.add(w));['table','tête','torse','accroupis-toi','mur'].forEach(w=>GREEN_W.add(w));
-const HEROS2={...PERSOS.heros,shirt:[255,140,30],shirtD:[196,92,14]};
 const SOL=1640,U=140;
 function salon(T,chute){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',T,{nuit:false});if(chute>0){for(let i=0;i<5;i++){const r=mulberry(i+3);const ph=((T*0.9+r())%1);b.fillStyle=['#a0524a','#3c6e8f','#d9b25a','#6a8a4a','#c86a2a'][i];b.save();b.translate(580+i*60,640+ph*900*chute);b.rotate(ph*4);b.fillRect(-18,-50,36,100);b.restore();}}return [B,b];}
 const AMB=b=>ambiance(b,[LAMPE(700,300,1.15)],'#8e9298');
