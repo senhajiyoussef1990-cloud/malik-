@@ -93,7 +93,7 @@
    "ambiance": "tension",
    "voix": {
     "perso": "SARAH",
-    "texte": "Si la rambarde bouge, alors j'appelle le 112. Tout de suite. Sans hésiter.",
+    "texte": "Si la rambarde bouge, alors j'appelle les secours. Tout de suite. Sans hésiter.",
     "jeu": "[firm, clear]"
    }
   },
@@ -221,7 +221,7 @@
    "duree": 8.5,
    "heure": "23:59",
    "date": "samedi 9 janvier",
-   "expediteur": "Numéro masqué",
+   "expediteur": "Moi",
    "fond": "toitNuit",
    "message": "C'est exactement ce que tu avais dit.\nLa dernière fois.",
    "signature": "— Toi.",

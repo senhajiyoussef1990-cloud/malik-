@@ -86,7 +86,9 @@ def SOLO(id, decor, amb, voix, perso, expr, pose='repos', **k):
 def PSY(id, n, nom, points, texte, illu='mot', symbole='?'):
     return dict(id=id, plan='technique', ambiance='calme', etiquette='PSYCHO', numero=n, nom=nom, illustration=illu, symbole=symbole, pad=1.2, points=points, voix=N(texte, '[calm, explanatory]'))
 def MSG(id, j, heure, message, signature=None, fond='chambre', amb='menace', d=8.5):
-    return SMS(id, heure, date_j(j), message, signature or f'J-{j}', fond=fond, amb=amb, d=d)
+    m = SMS(id, heure, date_j(j), message, signature or f'J-{j}', fond=fond, amb=amb, d=d)
+    if signature == '— Toi.': m['expediteur'] = 'Moi'
+    return m
 def INDICE(id, n, j, texte, fond='chambre'): return MSG(id, j, '23:59', f"Indice n°{n} :\n{texte}", f'J-{j - 1}', fond=fond, d=9.0)
 def EP(j, titre, plans, suivant=None):
     n = 31 - j
@@ -406,7 +408,7 @@ def ep16():
 def ep17():
     j = 14; return EP(j, 'Le pari', [
     D2('p01', 'lycee', 'tension', V('NOAH', "Lucas. Ta story. Tu ne montes pas sur ce balcon.", '[serious, urgent]'), ('NOAH', 'determine', 'mainsPoches'), ('LUCAS', 'ruse', 'brasCroises')),
-    G('p02', 'lycee', 'LUCAS', 'ruse', 'tension', "Cinquante balles de pari, Noah. Et deux mille vues minimum.", '[cocky, smug]'),
+    G('p02', 'lycee', 'LUCAS', 'ruse', 'tension', "Cinquante euros de pari, Noah. Et deux mille vues, minimum.", '[cocky, smug]'),
     TITRE('p03', j),
     G('p04', 'lycee', 'NOAH', 'presse', 'tension', "La rambarde est pourrie. Morel l'a signalé quatre fois !", '[insistent, worried]'),
     G('p05', 'lycee', 'LUCAS', 'joie', 'tension', "Relax. Il m'arrivera rien. Ces trucs-là, ça arrive qu'aux autres.", '[laughing, careless]', cadrage='contre'),
@@ -523,7 +525,7 @@ def ep23():
     SOLO('p01', 'rue', 'menace', N("Ce soir-là, j'ai vu Lucas assis seul devant chez lui. Les yeux rouges. Lucas, qui ne pleurait jamais.", '[inner voice, surprised, soft]'), 'LUCAS', 'triste', 'assis'),
     TITRE('p02', j),
     D2('p03', 'rue', 'calme', V('NOAH', "Lucas ? Ça va ?", '[careful, gentle]'), ('NOAH', 'inquiet', 'mainsPoches'), ('LUCAS', 'sombre', 'assis')),
-    G('p04', 'rue', 'LUCAS', 'sombre', 'tension', "Casse-toi, Noah.", '[tired, hostile]'),
+    G('p04', 'rue', 'LUCAS', 'sombre', 'tension', "Laisse-moi tranquille, Noah.", "[tired, hostile]"),
     G('p05', 'rue', 'NOAH', 'neutre', 'calme', "D'accord. Mais je m'assois quand même.", '[calm, stubborn]', cadrage='contre'),
     G('p06', 'rue', 'LUCAS', 'triste', 'calme', "Mon grand frère. À la maison, c'est moi son punching-ball. Depuis toujours.", '[quiet, ashamed]'),
     G('p07', 'rue', 'LUCAS', 'honte', 'calme', "Alors au lycée, c'est moi qui… Ouais. Je sais.", '[ashamed, barely audible]'),
@@ -580,7 +582,7 @@ def ep26():
          photos=[['SARAH', 'determine', 'Sarah : secours'], ['JADE', 'determine', 'Jade : musique'], ['THEO', 'determine', 'Théo : Lucas'], ['ILYES', 'determine', 'Ilyès : vidéo'], ['MOREL', 'determine', 'Morel : barrières'], ['NOAH', 'determine', 'Noah : ?']],
          liens=[['SARAH', 'NOAH'], ['JADE', 'NOAH'], ['THEO', 'NOAH'], ['ILYES', 'NOAH'], ['MOREL', 'NOAH']], centre='LE 13'),
     TITRE('p02', j),
-    G('p03', 'toit', 'SARAH', 'determine', 'tension', "Si la rambarde bouge, alors j'appelle le 112. Tout de suite. Sans hésiter.", '[firm, clear]'),
+    G('p03', 'toit', 'SARAH', 'determine', 'tension', "Si la rambarde bouge, alors j'appelle les secours. Tout de suite. Sans hésiter.", '[firm, clear]'),
     G('p04', 'toit', 'JADE', 'determine', 'tension', "Si quelqu'un monte, alors je coupe la musique. Tout le monde regardera.", '[cool, decided]', cadrage='contre'),
     G('p05', 'toit', 'THEO', 'determine', 'tension', "Si Lucas s'approche de l'escalier, alors je fais le plus gros scandale de ma vie. Je suis doué pour ça.", '[determined, a little proud]'),
     G('p06', 'toit', 'ILYES', 'determine', 'tension', "Si ça dérape, alors je filme. Personne ne pourra dire qu'il ne savait pas.", '[calm, serious]', cadrage='contre'),
@@ -675,7 +677,7 @@ def ep30():
     MSG('p24', 0, '06:06', "Merci.\nTu l'as empêché.", '— Toi.', amb='calme'),
     D2('p25', 'lycee', 'calme', V('SARAH', "Alors ? Plus de messages ?", '[playful, light]'), ('NOAH', 'joie', 'mainsPoches'), ('SARAH', 'joie', 'repos')),
     G('p26', 'lycee', 'NOAH', 'joie', 'calme', "Plus jamais. C'est fini.", '[relieved, smiling]'),
-    MSG('p27', 30, '08:12', "Dans 30 jours, quelqu'un de ta classe va disparaître.\nToi seule peux l'empêcher.", 'J-30', fond='lycee', d=9.0),
+    dict(MSG('p27', 30, '08:12', "Dans 30 jours, quelqu'un de ta classe va disparaître.\nToi seule peux l'empêcher.", 'J-30', fond='lycee', d=9.0), date=date_j(0)),
     G('p28', 'lycee', 'SARAH', 'choc', 'choc', "Noah… Mon téléphone vient de vibrer.", '[whisper, frozen]', effet='focus', final=True, pad=2.4, sfx=[dict(nom='vibre', a=0)]),
     dict(FIN('p29', 'SARAH', 'choc', 0), grand='FIN', appel="Merci d'avoir suivi le compte à rebours · PsychoSaga")],
     suivant='Saison 2 · bientôt')
