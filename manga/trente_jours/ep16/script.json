@@ -1,0 +1,351 @@
+{
+ "serie": "30 JOURS",
+ "numero": 16,
+ "titre": "Mi-parcours",
+ "suivant": "Demain · Épisode 17 : J-14",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "06:06",
+   "date": "mercredi 30 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Quinze jours perdus à chercher un coupable.\nCherche une victime.",
+   "signature": "J-15",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La moitié. Déjà. Et je n'avais rien trouvé.",
+    "jeu": "[inner voice, panicked]",
+    "off": true
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 15,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "enquete",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Mon tableau. Quinze jours de suspects. Pas une seule victime.",
+    "jeu": "[inner voice, bitter]",
+    "off": true
+   },
+   "photos": [
+    [
+     "JADE",
+     "ruse",
+     "Jade"
+    ],
+    [
+     "LUCAS",
+     "sombre",
+     "Lucas"
+    ],
+    [
+     "ILYES",
+     "neutre",
+     "Ilyès"
+    ],
+    [
+     "THEO",
+     "joie",
+     "Théo"
+    ],
+    [
+     "MOREL",
+     "inquiet",
+     "M. Morel"
+    ],
+    [
+     "FAURE",
+     "sceptique",
+     "Mme Faure"
+    ]
+   ],
+   "liens": [
+    [
+     "JADE",
+     "LUCAS"
+    ],
+    [
+     "LUCAS",
+     "ILYES"
+    ],
+    [
+     "THEO",
+     "MOREL"
+    ]
+   ],
+   "barres": [
+    "JADE",
+    "ILYES",
+    "MOREL"
+   ],
+   "centre": "COUPABLE ?"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "J'avais regardé à travers un tuyau. Un seul. Celui du « qui ».",
+    "jeu": "[inner voice]",
+    "off": true
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 16,
+   "nom": "LA VISION TUNNEL",
+   "illustration": "loupe",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "Quand on se fixe sur un but, on ne voit plus rien autour.",
+    "Les enquêteurs aussi : ils trouvent un suspect… et ignorent tout le reste.",
+    "Se protéger : changer la question. « Et si je regardais le problème à l'envers ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la vision tunnel. Concentré sur une seule question, on ne voit plus rien d'autre. Moi, je cherchais qui allait faire du mal. Pas qui allait en subir.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Changement de question. Qui pourrait monter sur ce balcon ? Qui serait assez fou pour ça ?",
+    "jeu": "[determined, leading]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.0
+    ],
+    [
+     5,
+     540,
+     1050,
+     1.1
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "SARAH",
+     "expr": "neutre",
+     "x": 180,
+     "y": 1860,
+     "regard": 1
+    },
+    {
+     "perso": "NOAH",
+     "expr": "determine",
+     "x": 400,
+     "y": 1850,
+     "pose": "indexLeve",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "neutre",
+     "x": 640,
+     "y": 1840,
+     "pose": "brasCroises",
+     "regard": -1
+    },
+    {
+     "perso": "THEO",
+     "expr": "neutre",
+     "x": 880,
+     "y": 1860,
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "THEO",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Quelqu'un qui veut faire le malin. Devant tout le monde.",
+    "jeu": "[thoughtful, serious for once]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Quelqu'un qui a besoin qu'on le regarde.",
+    "jeu": "[quiet, sure]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Lucas.",
+    "jeu": "[certain, worried]"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p11",
+   "plan": "feed",
+   "ambiance": "choc",
+   "fond": "toit",
+   "perso": "LUCAS",
+   "compte": "@lucas.off",
+   "abonnes": [
+    2100,
+    2600
+   ],
+   "likes": 900,
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.3
+    }
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Et ce soir-là, Lucas a posté une story.",
+    "jeu": "[inner voice, dread]",
+    "off": true
+   },
+   "scene": {
+    "decor": "gymnase",
+    "cam": [
+     [
+      0,
+      540,
+      1000,
+      1.2
+     ]
+    ],
+    "acteurs": [
+     {
+      "perso": "LUCAS",
+      "expr": "ruse",
+      "x": 540,
+      "y": 1830,
+      "pose": "pointe"
+     }
+    ]
+   },
+   "commentaires": [
+    [
+     "@lucas.off",
+     "Soirée du 13 : je monte sur le balcon"
+    ],
+    [
+     "@lucas.off",
+     "Vidéo garantie 🔥"
+    ],
+    [
+     "@maxou",
+     "tu vas jamais oser"
+    ],
+    [
+     "@kenza_b",
+     "trop fort 😱"
+    ]
+   ]
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le 13. Le dernier jour. Lucas allait monter sur le balcon.",
+    "jeu": "[inner voice, horrified]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p13",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "LUCAS",
+   "expr": "ruse",
+   "grand": "J-14",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

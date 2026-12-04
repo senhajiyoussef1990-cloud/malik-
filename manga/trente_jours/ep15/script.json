@@ -1,0 +1,350 @@
+{
+ "serie": "30 JOURS",
+ "numero": 15,
+ "titre": "La photo floue",
+ "suivant": "Demain · Épisode 16 : J-15",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "photo",
+   "fond": "chambre",
+   "ambiance": "tension",
+   "duree": 5.5,
+   "legende": "Terminale B — photo de classe",
+   "figee": 1.0,
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La photo de classe. Je l'avais regardée cent fois. Mais jamais l'arrière-plan.",
+    "jeu": "[inner voice, curious]",
+    "off": true
+   },
+   "scene": {
+    "decor": "lycee",
+    "cam": [
+     [
+      0,
+      540,
+      1080,
+      1.0
+     ]
+    ],
+    "acteurs": [
+     {
+      "perso": "LUCAS",
+      "expr": "ruse",
+      "x": 160,
+      "y": 1830,
+      "pose": "brasCroises"
+     },
+     {
+      "perso": "SARAH",
+      "expr": "joie",
+      "x": 330,
+      "y": 1850
+     },
+     {
+      "perso": "NOAH",
+      "expr": "fatigue",
+      "x": 480,
+      "y": 1860,
+      "pose": "mainsPoches"
+     },
+     {
+      "perso": "THEO",
+      "expr": "joie",
+      "x": 630,
+      "y": 1850,
+      "pose": "brasLeves"
+     },
+     {
+      "perso": "JADE",
+      "expr": "neutre",
+      "x": 790,
+      "y": 1850,
+      "pose": "mainsPoches"
+     },
+     {
+      "perso": "ILYES",
+      "expr": "neutre",
+      "x": 950,
+      "y": 1840,
+      "pose": "mainsPoches"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 16,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Là ! Derrière la vitre du gymnase ! Une silhouette ! C'est un fantôme !",
+    "jeu": "[excited, spooked, loud]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "THEO",
+     "expr": "excite",
+     "x": 380,
+     "y": 1830,
+     "pose": "pointe",
+     "regard": 1
+    },
+    {
+     "perso": "NOAH",
+     "expr": "choc",
+     "x": 710,
+     "y": 1810,
+     "pose": "repos",
+     "regard": -1
+    }
+   ],
+   "onomato": "ゾク"
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "SARAH",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Théo, c'est un reflet. Ou une tache. Ou ton imagination.",
+    "jeu": "[amused, skeptical]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "THEO",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Mon imagination a une capuche, alors.",
+    "jeu": "[joking]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Trois taches. Deux yeux, une bouche. Mon cerveau voyait un visage. Comme toujours.",
+    "jeu": "[inner voice, doubtful]",
+    "off": true
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 15,
+   "nom": "LA PARÉIDOLIE",
+   "illustration": "mot",
+   "symbole": "☺",
+   "pad": 1.2,
+   "points": [
+    "Le cerveau voit des visages partout : une prise électrique, un nuage, une tache.",
+    "Pour nos ancêtres, mieux valait voir un ennemi en trop… qu'en moins.",
+    "Se protéger : zoomer. Vérifier. Une forme n'est pas une preuve."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la paréidolie. Le cerveau voit des visages partout. Dans une prise, dans un nuage. Pour nos ancêtres, mieux valait voir un ennemi en trop… qu'un ennemi en moins.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Donne. Je peux nettoyer l'image.",
+    "jeu": "[calm, focused]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "regardeTel",
+     "regard": 1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "determine",
+     "x": 710,
+     "y": 1810,
+     "pose": "regardeTel",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "ILYES",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Ce n'est pas une tache, Noah. Il y avait vraiment quelqu'un.",
+    "jeu": "[quiet, shocked]"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Un sweat gris. Une capuche. Des cordons blancs.",
+    "jeu": "[inner voice, slow, horrified]",
+    "off": true
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "SARAH",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah… C'est ton sweat. C'est exactement ton sweat.",
+    "jeu": "[stunned, whisper]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le jour de la photo, j'étais au premier rang. Pas derrière la vitre.",
+    "jeu": "[shaken, defensive]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "mardi 29 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°10 :\nil porte toujours le même sweat.",
+   "signature": "J-15",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le même sweat… Combien de garçons portent un sweat gris, au lycée ? Cent ? Deux cents ?",
+    "jeu": "[inner voice, in denial]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p15",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "grand": "J-15",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

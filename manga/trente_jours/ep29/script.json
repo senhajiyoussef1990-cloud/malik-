@@ -1,0 +1,254 @@
+{
+ "serie": "30 JOURS",
+ "numero": 29,
+ "titre": "Lettre à moi",
+ "suivant": "Demain · L'épisode final : J-1",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Si ton meilleur ami vivait tout ça, tu lui dirais quoi ?",
+    "jeu": "[gentle, thoughtful]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "fatigue",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "SARAH",
+     "expr": "sourireTriste",
+     "x": 710,
+     "y": 1810,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Mon meilleur ami, c'est toi.",
+    "jeu": "[soft, small smile]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 2,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Alors parle-toi comme tu me parlerais. Écris-toi une lettre. Au Noah d'il y a trente jours.",
+    "jeu": "[warm, encouraging]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p05",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Alors j'ai écrit. Pas comme on se parle à soi-même. Comme on parle à quelqu'un qu'on aime.",
+    "jeu": "[inner voice, tender]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "sourireTriste",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Salut. Tu ne dors pas, je sais. Tu crois que tu dois tout porter tout seul. Tu as tort.",
+    "jeu": "[inner voice, writing, gentle]",
+    "off": true
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Parle à Sarah. Écoute Jade. Laisse Ilyès s'asseoir. Et dis pardon à Lucas. Il en a besoin.",
+    "jeu": "[inner voice, warm, slow]",
+    "off": true,
+    "dit": "Parle à Sarah. Écoute Jade. Laisse Ilyèsse s'asseoir. Et dis pardon à Lucas. Il en a besoin."
+   },
+   "effet": "etoiles"
+  },
+  {
+   "id": "p08",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 29,
+   "nom": "LA DISTANCIATION",
+   "illustration": "mot",
+   "symbole": "✉",
+   "pad": 1.2,
+   "points": [
+    "On est souvent bien plus dur avec soi-même qu'avec un ami.",
+    "Se parler à la deuxième personne, ou par son prénom, aide à prendre du recul.",
+    "Se demander : « Qu'est-ce que je dirais à mon meilleur ami, à ma place ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la distanciation. On est bien plus dur avec soi qu'avec un ami. Se parler comme à quelqu'un qu'on aime aide à y voir clair. Et à se pardonner.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "sms",
+   "ambiance": "tension",
+   "duree": 9.0,
+   "heure": "01:12",
+   "date": "mardi 12 janvier",
+   "expediteur": "Programmer un message",
+   "fond": "chambre",
+   "message": "Programmer l'envoi ?\nDestinataire : Moi\nDate : 15 décembre, 03:12",
+   "signature": "ENVOYER",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le 15 décembre. Trois heures douze. La nuit du tout premier message.",
+    "jeu": "[inner voice, amazed whisper]",
+    "off": true
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Et j'ai appuyé sur « Envoyer ».",
+    "jeu": "[inner voice, calm, decided]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.2,
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.2
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "NOAH",
+   "expr": "determine",
+   "grand": "J-1",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

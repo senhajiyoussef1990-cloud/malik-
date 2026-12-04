@@ -3,6 +3,7 @@
 'use strict';
 const TAMPONS = [toile(), toile(), toile()];
 const ECLAIRAGE = {
+  gymnase: [.25, '255,230,180', 0], gymnaseNuit: [.45, '140,160,255', 0], gymnaseFete: [.5, '255,120,220', 0], gymnaseCasse: [.5, '255,120,220', 0],
   lycee: [.35, '255,200,130', .1], classe: [.3, '255,230,170', 0], couloir: [.25, '220,235,255', 0],
   pont: [.4, '255,170,100', .2], college: [.35, '255,200,130', .1], studio: [.5, '255,130,210', 0],
   cuisineSol: [.25, '255,200,140', 0], cuisineNuitSol: [.35, '120,140,255', 0],
@@ -296,6 +297,14 @@ function illustrationToutes(c, X) { // les neuf techniques de la saison, qui s'a
     c.fillStyle = '#fff'; c.font = '800 28px "Inter"'; decoupeLignes(c, nom, 250).forEach((l, j, L) => c.fillText(l, 6, 12 - (L.length - 1) * 16 + j * 32));
     c.restore();
   });
+}
+
+function illustrationMot(c, X) { // un grand symbole dans un cercle, avec des points qui tournent autour
+  const k = backOut(seg(X.k, .2, .6)), cx = 540, cy = 740;
+  c.save(); c.translate(cx, cy); c.scale(k, k);
+  c.fillStyle = '#262d55'; c.beginPath(); c.arc(0, 0, 170, 0, 7); c.fill(); trait(c, 6); c.stroke();
+  for (let i = 0; i < 10; i++) { const a = X.t * .8 + i * .628; c.fillStyle = i % 3 ? '#ffd25a' : '#d02a40'; c.beginPath(); c.arc(Math.cos(a) * 230, Math.sin(a) * 230 * .55, 12, 0, 7); c.fill(); }
+  c.fillStyle = '#fff'; c.font = '900 150px "Inter"'; c.textAlign = 'center'; c.textBaseline = 'middle'; const s = X.plan.symbole || '?'; const w = c.measureText(s).width; if (w > 280) c.scale(280 / w, 280 / w); c.fillText(s, 0, 8); c.restore();
 }
 
 function illustrationTemoin(c, X) { // une victime au centre, des témoins qui regardent… puis un seul qui agit
@@ -598,6 +607,26 @@ const PLANS = {
     vignette(c, .5);
   },
 
+  // tableau d'enquête : liège, polaroïds des suspects, ficelles rouges qui se tendent une à une
+  enquete(c, X) {
+    const p = X.plan, k = X.k;
+    c.fillStyle = '#b8864e'; c.fillRect(0, 0, W, H); const r = rng(5); for (let i = 0; i < 900; i++) { c.fillStyle = `rgba(${r() > .5 ? '90,50,20' : '230,190,130'},.35)`; c.fillRect(r() * W, r() * H, 3, 3); }
+    c.save(); const z = lerp(1, 1.08, easeInOut(seg(k, 0, X.d))); c.translate(540, 960); c.scale(z, z); c.translate(-540, -960);
+    const pos = {}, posI = []; (p.photos || []).forEach(([nom, expr, leg], i) => { const x = 220 + (i % 3) * 320, y = 400 + Math.floor(i / 3) * 560 + (i % 2) * 60; posI.push([x, y]); if (!pos[nom]) pos[nom] = [x, y]; });
+    const liens = p.liens || []; liens.forEach(([a, b], i) => { const e = seg(k, .8 + i * .45, 1.2 + i * .45); if (e <= 0 || !pos[a] || !pos[b]) return;
+      const [x0, y0] = pos[a], [x1, y1] = pos[b]; trait(c, 5, '#c81e2e'); c.beginPath(); c.moveTo(x0, y0 - 150); c.lineTo(lerp(x0, x1, e), lerp(y0 - 150, y1 - 150, e)); c.stroke(); });
+    (p.photos || []).forEach(([nom, expr, leg], i) => { const [x, y] = posI[i], e = backOut(seg(k, .1 + i * .12, .4 + i * .12)); if (e <= 0) return;
+      c.save(); c.translate(x, y); c.rotate(((i * 5) % 7 - 3) * .03); c.scale(e, e);
+      c.fillStyle = '#f8f6f0'; c.shadowColor = 'rgba(0,0,0,.4)'; c.shadowBlur = 16; c.fillRect(-130, -190, 260, 320); c.shadowBlur = 0;
+      c.fillStyle = '#2a2a3a'; c.fillRect(-112, -172, 224, 224); c.restore();
+      c.save(); c.translate(x, y); c.rotate(((i * 5) % 7 - 3) * .03); c.scale(e, e); avatar(c, nom, expr, 0, -60, 104, X.t);
+      c.fillStyle = '#2a2a3a'; c.font = '600 34px "Comic Sans MS", cursive'; c.textAlign = 'center'; c.fillText(leg || nom, 0, 100);
+      if ((p.barres || []).includes(nom) && k > 2.5) { trait(c, 12, 'rgba(200,20,40,.85)'); c.beginPath(); c.moveTo(-120, -170); c.lineTo(120, 110); c.moveTo(120, -170); c.lineTo(-120, 110); c.stroke(); }
+      c.fillStyle = '#d02a40'; c.beginPath(); c.arc(0, -190, 14, 0, 7); c.fill(); c.restore(); });
+    if (p.centre) { const e = backOut(seg(k, 2.2, 2.6)); c.save(); c.translate(540, 1720); c.scale(e, e); c.rotate(-.05); c.fillStyle = '#fff6a0'; c.fillRect(-300, -80, 600, 160); trait(c, 3); c.strokeRect(-300, -80, 600, 160);
+      c.fillStyle = '#c81e2e'; c.font = '900 52px "Comic Sans MS", cursive'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(p.centre, 0, 0); c.restore(); }
+    c.restore(); vignette(c, .45);
+  },
   technique(c, X) {
     const p = X.plan;
     c.fillStyle = '#f3efe6'; c.fillRect(0, 0, W, H); trame(c, .06);
@@ -610,7 +639,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'temoin') illustrationTemoin(c, X); else if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
+    if (p.illustration === 'temoin') illustrationTemoin(c, X); else if (p.illustration === 'mot') illustrationMot(c, X); else if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {

@@ -1,0 +1,608 @@
+{
+ "serie": "30 JOURS",
+ "numero": 30,
+ "titre": "Le dernier jour",
+ "suivant": "Saison 2 · bientôt",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "gymnaseFete",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le 13 janvier. La soirée. Musique, guirlandes, deux cents élèves. Et un balcon.",
+    "jeu": "[inner voice, tense]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.0
+    ],
+    [
+     5,
+     540,
+     1050,
+     1.1
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "THEO",
+     "expr": "joie",
+     "x": 160,
+     "y": 1870,
+     "pose": "brasLeves"
+    },
+    {
+     "perso": "SARAH",
+     "expr": "joie",
+     "x": 360,
+     "y": 1850
+    },
+    {
+     "perso": "NOAH",
+     "expr": "inquiet",
+     "x": 560,
+     "y": 1840,
+     "pose": "mainsPoches"
+    },
+    {
+     "perso": "JADE",
+     "expr": "neutre",
+     "x": 760,
+     "y": 1850,
+     "pose": "brasCroises"
+    },
+    {
+     "perso": "ILYES",
+     "expr": "neutre",
+     "x": 950,
+     "y": 1870,
+     "pose": "mainsPoches"
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 1,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "MOREL",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Barrières en place. Tapis en place. Personne ne passe.",
+    "jeu": "[low, focused]"
+   }
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "THEO",
+   "expr": "excite",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Agent Théo en position. Prêt pour le plus gros scandale du siècle.",
+    "jeu": "[whisper, excited]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pour la première fois de ma vie, j'étais à une soirée. Avec des amis.",
+    "jeu": "[inner voice, moved]",
+    "off": true
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "LUCAS",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Et puis ses potes ont scandé son nom. Lucas a regardé l'escalier.",
+    "jeu": "[inner voice, dread]",
+    "off": true
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "LUCAS",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Bon… Dix secondes. Juste une vidéo.",
+    "jeu": "[nervous, forcing himself]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "JADE",
+   "expr": "determine",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Musique coupée !",
+    "jeu": "[shouting, decisive]"
+   },
+   "onomato": "シーン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "THEO",
+   "expr": "presse",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Lucas ! Descends ! Tout le monde te regarde, c'est bon, t'as gagné !",
+    "jeu": "[shouting, desperate]"
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Il ne descendait pas. Bloqué. Le vertige, comme moi. Si Lucas monte… alors je monte.",
+    "jeu": "[inner voice, fast, scared but decided]",
+    "off": true
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Lucas. Regarde-moi. Donne-moi la main. On descend ensemble.",
+    "jeu": "[calm, shaking voice]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "LUCAS",
+   "expr": "triste",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "J'peux pas bouger, Noah…",
+    "jeu": "[terrified, small voice]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Si. Un pas. Puis un autre. Je suis là.",
+    "jeu": "[gentle, steady]"
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Lucas a atteint l'escalier. Et c'est là, sous mes pieds… que la rambarde a cédé.",
+    "jeu": "[inner voice, slow, dread]",
+    "off": true
+   }
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "gymnaseCasse",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ah… !",
+    "jeu": "[gasp, falling]"
+   },
+   "effet": "focus",
+   "onomato": "バキッ",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "plan": "scene",
+   "decor": "gymnaseCasse",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "On te tient ! Noah, on te tient !",
+    "jeu": "[screaming, desperate]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.0
+    ],
+    [
+     3,
+     540,
+     1050,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "SARAH",
+     "expr": "presse",
+     "x": 180,
+     "y": 1860,
+     "pose": "brasLeves",
+     "regard": 1
+    },
+    {
+     "perso": "LUCAS",
+     "expr": "presse",
+     "x": 380,
+     "y": 1840,
+     "pose": "brasLeves",
+     "regard": 1
+    },
+    {
+     "perso": "THEO",
+     "expr": "presse",
+     "x": 580,
+     "y": 1850,
+     "pose": "brasLeves"
+    },
+    {
+     "perso": "JADE",
+     "expr": "presse",
+     "x": 780,
+     "y": 1850,
+     "pose": "brasLeves",
+     "regard": -1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "presse",
+     "x": 960,
+     "y": 1870,
+     "pose": "brasLeves",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "plan": "gros",
+   "decor": "gymnaseCasse",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Cinq mains. Sarah, Jade, Théo, Ilyès. Et Lucas. Tous ceux qui n'étaient pas là… il y a trente jours.",
+    "jeu": "[inner voice, overwhelmed]",
+    "off": true,
+    "dit": "Cinq mains. Sarah, Jade, Théo, Ilyèsse. Et Lucas. Tous ceux qui n'étaient pas là… il y a trente jours."
+   }
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "gymnaseCasse",
+   "perso": "MOREL",
+   "expr": "presse",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Tirez ! Ensemble ! Maintenant !",
+    "jeu": "[shouting, commanding]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p19",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "NOAH",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ha… haha… Je suis vivant… Je suis vivant !",
+    "jeu": "[laughing, relieved, louder and louder]"
+   },
+   "effet": "etoiles",
+   "onomato": "ハハ"
+  },
+  {
+   "id": "p20",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "SARAH",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Tu ris ? Noah… tu ris !",
+    "jeu": "[laughing through tears]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p21",
+   "plan": "gros",
+   "decor": "gymnaseFete",
+   "perso": "NOAH",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Je riais. Plus fort que tous les autres. Celui qui allait disparaître… c'était le Noah d'avant. Le Noah tout seul.",
+    "jeu": "[inner voice, warm, emotional]",
+    "off": true
+   }
+  },
+  {
+   "id": "p22",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 30,
+   "nom": "L'EFFET PAPILLON",
+   "illustration": "mot",
+   "symbole": "∞",
+   "pad": 1.2,
+   "points": [
+    "Un tout petit changement peut transformer toute une histoire.",
+    "Un message, une main tendue, un « pardon »… et le dernier jour n'est plus le même.",
+    "Se rappeler : nos petits gestes comptent plus qu'on ne le croit."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'effet papillon. Un battement d'ailes peut changer la météo à l'autre bout du monde. Un message. Un pardon. Une main tendue. Et le dernier jour… n'est plus le même.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p23",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Cette nuit-là, j'ai dormi. Douze heures d'affilée.",
+    "jeu": "[inner voice, peaceful]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "fatigue",
+     "x": 540,
+     "y": 1830,
+     "pose": "teteBasse"
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "plan": "sms",
+   "ambiance": "calme",
+   "duree": 8.5,
+   "heure": "06:06",
+   "date": "jeudi 14 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Merci.\nTu l'as empêché.",
+   "signature": "— Toi.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "plan": "scene",
+   "decor": "lycee",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Alors ? Plus de messages ?",
+    "jeu": "[playful, light]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "joie",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "SARAH",
+     "expr": "joie",
+     "x": 710,
+     "y": 1810,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Plus jamais. C'est fini.",
+    "jeu": "[relieved, smiling]"
+   }
+  },
+  {
+   "id": "p27",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "08:12",
+   "date": "mardi 15 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "lycee",
+   "message": "Dans 30 jours, quelqu'un de ta classe va disparaître.\nToi seule peux l'empêcher.",
+   "signature": "J-30",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "SARAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah… Mon téléphone vient de vibrer.",
+    "jeu": "[whisper, frozen]"
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.4,
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "SARAH",
+   "expr": "choc",
+   "grand": "FIN",
+   "appel": "Merci d'avoir suivi le compte à rebours · PsychoSaga",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

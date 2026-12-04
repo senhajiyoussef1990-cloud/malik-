@@ -1,0 +1,353 @@
+{
+ "serie": "30 JOURS",
+ "numero": 12,
+ "titre": "Le premier qui bouge",
+ "suivant": "Demain · Épisode 13 : J-18",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "lycee",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Alors, le muet. On a un nouveau copain ? Le fou ?",
+    "jeu": "[mocking, cruel]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "ILYES",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "recule",
+     "regard": 1
+    },
+    {
+     "perso": "LUCAS",
+     "expr": "ruse",
+     "x": 710,
+     "y": 1810,
+     "pose": "mainsHanches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Ton carnet, il va voler. Comme tes petits oiseaux.",
+    "jeu": "[cruel, smiling]"
+   },
+   "onomato": "バッ",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 19,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "scene",
+   "decor": "lycee",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La cour entière regardait. Comme dans le couloir, le premier jour. Et moi… je ne bougeais pas.",
+    "jeu": "[inner voice, ashamed]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.0
+    ],
+    [
+     5,
+     540,
+     1060,
+     1.1
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "JADE",
+     "expr": "inquiet",
+     "x": 150,
+     "y": 1860,
+     "pose": "brasCroises",
+     "regard": 1
+    },
+    {
+     "perso": "NOAH",
+     "expr": "honte",
+     "x": 360,
+     "y": 1880,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "triste",
+     "x": 560,
+     "y": 1830,
+     "pose": "teteBasse"
+    },
+    {
+     "perso": "LUCAS",
+     "expr": "ruse",
+     "x": 760,
+     "y": 1800,
+     "pose": "brasCroises",
+     "regard": -1
+    },
+    {
+     "perso": "THEO",
+     "expr": "inquiet",
+     "x": 960,
+     "y": 1860,
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "plan": "scene",
+   "decor": "lycee",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Arrête, Lucas. Rends-lui son carnet.",
+    "jeu": "[firm, steady]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "SARAH",
+     "expr": "determine",
+     "x": 380,
+     "y": 1830,
+     "pose": "pointe",
+     "regard": 1
+    },
+    {
+     "perso": "LUCAS",
+     "expr": "sceptique",
+     "x": 710,
+     "y": 1810,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Sinon quoi, Sarah ?",
+    "jeu": "[sneering]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "JADE",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Sinon on sera deux.",
+    "jeu": "[cool, calm]"
+   },
+   "onomato": "キッ"
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "THEO",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Trois. Et j'ai une très grande bouche, Lucas. Tout le lycée va le savoir.",
+    "jeu": "[brave, joking but serious]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Quatre.",
+    "jeu": "[firm, finally]"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Vous êtes pathétiques.",
+    "jeu": "[annoyed, backing off]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Il est parti. Il avait suffi que Sarah fasse le premier pas.",
+    "jeu": "[inner voice, relieved]",
+    "off": true
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 12,
+   "nom": "LE PREMIER PAS",
+   "illustration": "temoin",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "Face à une injustice, chacun attend que quelqu'un d'autre réagisse.",
+    "Mais dès qu'une personne bouge, les autres suivent… très vite.",
+    "Le plus dur, c'est d'être le premier. C'est aussi ce qui compte le plus."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le premier jour, l'effet du témoin nous avait figés. Mais il a un remède : le premier pas. Dès que quelqu'un bouge, les autres suivent. Le plus dur, c'est d'être le premier.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "18:12",
+   "date": "samedi 26 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "lycee",
+   "message": "Bien.\nLa dernière fois, personne n'avait bougé.",
+   "signature": "J-19",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La dernière fois… personne n'avait bougé. Personne… pour qui ?",
+    "jeu": "[inner voice, chilled]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p15",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "SARAH",
+   "expr": "determine",
+   "grand": "J-18",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

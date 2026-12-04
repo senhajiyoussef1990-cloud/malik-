@@ -49,7 +49,7 @@ function dessiner(t) {
   const X = { t, k, d: p.duree, plan: p, parle: p.voix && p.voix.off ? 0 : ouvertureBouche(p, k) };
   c.save();
   // petit « punch » de caméra à chaque coupe
-  const pk = 1 - easeOut(seg(k, 0, .24)), vivant = !['technique', 'sms', 'feed', 'affiche', 'titre', 'fin', 'site404', 'appBanque', 'appGains'].includes(p.plan);
+  const pk = 1 - easeOut(seg(k, 0, .24)), vivant = !['technique', 'enquete', 'sms', 'feed', 'affiche', 'titre', 'fin', 'site404', 'appBanque', 'appGains'].includes(p.plan);
   c.translate(540, 960);
   if (pk > 0 && i > 0) { c.scale(1 + .09 * pk, 1 + .09 * pk); c.rotate((i % 2 ? 1 : -1) * .014 * pk); }
   // poussée continue de la caméra pendant tout le plan

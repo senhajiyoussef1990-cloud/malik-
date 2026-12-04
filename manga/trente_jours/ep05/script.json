@@ -1,0 +1,372 @@
+{
+ "serie": "30 JOURS",
+ "numero": 5,
+ "titre": "Le tableau",
+ "suivant": "Demain · Épisode 6 : J-25",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Vendredi soir. J'ai décroché mes posters. Et j'ai tout mis sur le mur.",
+    "jeu": "[inner voice, determined]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "determine",
+     "x": 540,
+     "y": 1830,
+     "pose": "brasCroises"
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 26,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "enquete",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Jade, arrivée le jour du message. Lucas, le café. Ilyès, le carnet. Théo, les blagues. Tout se tenait.",
+    "jeu": "[inner voice, quick, feverish]",
+    "off": true,
+    "dit": "Jade, arrivée le jour du message. Lucas, le café. Ilyèsse, le carnet. Théo, les blagues. Tout se tenait."
+   },
+   "photos": [
+    [
+     "JADE",
+     "ruse",
+     "Jade"
+    ],
+    [
+     "LUCAS",
+     "sombre",
+     "Lucas"
+    ],
+    [
+     "ILYES",
+     "neutre",
+     "Ilyès"
+    ],
+    [
+     "THEO",
+     "joie",
+     "Théo"
+    ],
+    [
+     "MOREL",
+     "inquiet",
+     "M. Morel"
+    ],
+    [
+     "FAURE",
+     "sceptique",
+     "Mme Faure"
+    ]
+   ],
+   "liens": [
+    [
+     "JADE",
+     "LUCAS"
+    ],
+    [
+     "LUCAS",
+     "ILYES"
+    ],
+    [
+     "ILYES",
+     "THEO"
+    ],
+    [
+     "THEO",
+     "MOREL"
+    ],
+    [
+     "MOREL",
+     "FAURE"
+    ]
+   ],
+   "centre": "QUI ?"
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "excite",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le café… dix heures douze… Lucas est passé devant Ilyès juste avant ! Ils sont liés !",
+    "jeu": "[excited, feverish]",
+    "dit": "Le café… dix heures douze… Lucas est passé devant Ilyèsse juste avant ! Ils sont liés !"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Chaque détail devenait un indice. Chaque hasard, une preuve.",
+    "jeu": "[inner voice]",
+    "off": true
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "SARAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah, t'as relié la cantine de mardi au bus de Théo ? Tu te rends compte ?",
+    "jeu": "[worried, on the phone]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "presse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Tout est lié, Sarah. Tout.",
+    "jeu": "[intense, fast]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "cuisineNuit",
+   "perso": "SARAH",
+   "expr": "triste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Non. Quand tout est lié… c'est que plus rien n'a de sens.",
+    "jeu": "[soft, sad, phone]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 5,
+   "nom": "L'APOPHÉNIE",
+   "illustration": "loupe",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "Le cerveau adore les liens. Il en voit même là où il n'y en a pas.",
+    "Des nuages qui forment un visage, des hasards qui deviennent un complot.",
+    "Se protéger : chercher ce qui contredit son idée, pas seulement ce qui la confirme."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'apophénie. Le cerveau voit des liens partout. Même entre des choses qui n'ont rien à voir. C'est comme ça que naissent les théories du complot.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Vers deux heures, je me suis endormi. Pour la première fois depuis lundi.",
+    "jeu": "[inner voice, soft, slow]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "fatigue",
+     "x": 540,
+     "y": 1830,
+     "pose": "teteBasse"
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Au réveil, il y avait une photo de plus sur le mur. Une photo que je n'avais pas mise.",
+    "jeu": "[inner voice, chilled]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "choc",
+     "x": 540,
+     "y": 1830,
+     "pose": "recule"
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.5
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "plan": "photo",
+   "fond": "chambre",
+   "ambiance": "choc",
+   "duree": 5.5,
+   "legende": "Le vieux gymnase",
+   "figee": 1.0,
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ],
+   "scene": {
+    "decor": "gymnaseNuit",
+    "cam": [
+     [
+      0,
+      540,
+      760,
+      1.25
+     ]
+    ],
+    "acteurs": []
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "samedi 19 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°5 :\nil a peur du noir. Depuis toujours.",
+   "signature": "J-25",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Quelqu'un était entré dans ma chambre. Pendant que je dormais.",
+    "jeu": "[terrified, whisper]"
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p15",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "NOAH",
+   "expr": "choc",
+   "grand": "J-25",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

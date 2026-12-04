@@ -1,0 +1,283 @@
+{
+ "serie": "30 JOURS",
+ "numero": 9,
+ "titre": "Bloqué",
+ "suivant": "Demain · Épisode 10 : J-21",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "gros",
+   "decor": "gymnaseNuit",
+   "perso": "MOREL",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Je vérifiais les fenêtres. Rentrez chez vous. Et pas un mot.",
+    "jeu": "[stern, nervous]"
+   }
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 22,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Rentré chez moi, j'ai bloqué les numéros masqués. Tous. Fini.",
+    "jeu": "[inner voice, determined]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "determine",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Voilà. C'est moi qui décide, maintenant.",
+    "jeu": "[satisfied, defiant]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "00:41",
+   "date": "mercredi 23 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Bloquer ne change rien.\nTu ne contrôles pas tout, Noah.",
+   "signature": "J-22",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Impossible… Je l'ai bloqué !",
+    "jeu": "[panicked]"
+   },
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Puis mon ordinateur s'est allumé tout seul. Le même message. Puis la télé du salon.",
+    "jeu": "[inner voice, terrified, quick]",
+    "off": true
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 9,
+   "nom": "L'ILLUSION DE CONTRÔLE",
+   "illustration": "ancre",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "On croit maîtriser des choses qui ne dépendent pas de nous.",
+    "Souffler sur les dés, appuyer dix fois sur le bouton de l'ascenseur…",
+    "Se protéger : trier ce qui dépend de nous… et ce qui n'en dépend pas."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'illusion de contrôle. On croit maîtriser ce qui nous échappe. Comme appuyer dix fois sur le bouton de l'ascenseur. Bloquer ce numéro, c'était mon bouton d'ascenseur.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "SARAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah, t'as une mine affreuse. Ça a recommencé ?",
+    "jeu": "[worried]"
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Il passe par tout. Mon téléphone, mon ordi, la télé. Il est partout.",
+    "jeu": "[exhausted, scared]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "SARAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Alors arrête de le fuir. Écoute ce qu'il essaie de te dire.",
+    "jeu": "[firm, caring]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Lui ? Il veut juste me faire peur.",
+    "jeu": "[bitter]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "SARAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Ou te prévenir. Ça, tu y as pensé ?",
+    "jeu": "[gentle, soft]"
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "mercredi 23 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°7 :\nil croit que tout dépend de lui.",
+   "signature": "J-21",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Demain, j'allais régler ça. Devant tout le monde.",
+    "jeu": "[inner voice, cold, decided]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p16",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "NOAH",
+   "expr": "determine",
+   "grand": "J-21",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

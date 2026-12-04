@@ -1,0 +1,316 @@
+{
+ "serie": "30 JOURS",
+ "numero": 8,
+ "titre": "Le gymnase fermé",
+ "suivant": "Demain · Épisode 9 : J-22",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "gymnase",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Je le répète : le vieux gymnase est interdit. Le balcon est dangereux. Personne n'y monte.",
+    "jeu": "[stern, serious]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.0
+    ],
+    [
+     5,
+     540,
+     1020,
+     1.15
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "MOREL",
+     "expr": "sombre",
+     "x": 540,
+     "y": 1790,
+     "pose": "indexLeve"
+    },
+    {
+     "perso": "THEO",
+     "expr": "joie",
+     "x": 200,
+     "y": 1880,
+     "regard": 1
+    },
+    {
+     "perso": "NOAH",
+     "expr": "neutre",
+     "x": 880,
+     "y": 1880,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "gymnase",
+   "perso": "THEO",
+   "expr": "excite",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Même pour une bataille de boules de neige, monsieur ?",
+    "jeu": "[cheeky, joking]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 23,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "gymnase",
+   "perso": "MOREL",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Personne, Théo. Je ne plaisante pas.",
+    "jeu": "[cold, firm, slow]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "gymnase",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le balcon. Comme dans l'histoire de Jade. Morel savait quelque chose.",
+    "jeu": "[inner voice, suspicious]",
+    "off": true
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "scene",
+   "decor": "toitNuit",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah, il est minuit. Pourquoi on regarde un gymnase vide ?",
+    "jeu": "[whispering, cold]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "determine",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "SARAH",
+     "expr": "fatigue",
+     "x": 710,
+     "y": 1810,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "toitNuit",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Là ! Une lumière ! Derrière la vitre du balcon !",
+    "jeu": "[urgent whisper]"
+   },
+   "effet": "focus",
+   "onomato": "ピカ"
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "toitNuit",
+   "perso": "SARAH",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Il y a quelqu'un… Il est fermé depuis des années !",
+    "jeu": "[scared whisper]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p09",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 8,
+   "nom": "L'EFFET ZEIGARNIK",
+   "illustration": "sablier",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "Une tâche inachevée reste coincée dans notre tête.",
+    "On oublie ce qui est fini. On ressasse ce qui ne l'est pas.",
+    "C'est le secret des séries : couper au pire moment… pour qu'on revienne."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'effet Zeigarnik. Ce qui n'est pas terminé nous obsède. C'est pour ça que les séries coupent toujours au pire moment. Comme… maintenant.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "scene",
+   "decor": "gymnaseNuit",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "On ne devrait pas être là…",
+    "jeu": "[scared whisper]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "SARAH",
+     "expr": "inquiet",
+     "x": 710,
+     "y": 1810,
+     "pose": "mainsBouche",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "gymnaseNuit",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La porte était ouverte. Comme si quelqu'un nous attendait.",
+    "jeu": "[inner voice, tense]",
+    "off": true
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "gymnaseNuit",
+   "perso": "MOREL",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Qu'est-ce que vous faites ici, tous les deux ?!",
+    "jeu": "[startled, angry, loud]"
+   },
+   "onomato": "ビク",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "gymnaseNuit",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Monsieur Morel. Seul. À minuit. Dans le gymnase interdit.",
+    "jeu": "[inner voice, shocked]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p14",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "MOREL",
+   "expr": "sombre",
+   "grand": "J-22",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

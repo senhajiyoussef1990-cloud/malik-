@@ -1,0 +1,269 @@
+{
+ "serie": "30 JOURS",
+ "numero": 13,
+ "titre": "Le carnet de Morel",
+ "suivant": "Demain · Épisode 14 : J-17",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "La salle des profs est vide jusqu'à dix heures. Cinq minutes, pas plus.",
+    "jeu": "[whisper, urgent]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "determine",
+     "x": 710,
+     "y": 1810,
+     "pose": "mainsHanches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 18,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le casier de Morel. Un dossier : « Gymnase. Balcon. » Quatre lettres à la mairie.",
+    "jeu": "[inner voice, reading, quick]",
+    "off": true
+   }
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "JADE",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Quatre signalements. « Rambarde instable. Risque de chute. » Et aucune réponse.",
+    "jeu": "[reading, shocked]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "MOREL",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Vous cherchez quelque chose ?",
+    "jeu": "[cold, calm]"
+   },
+   "onomato": "ゴゴゴ",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Monsieur… Vous saviez. Pour le balcon. Depuis le début.",
+    "jeu": "[nervous, accusing]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "MOREL",
+   "expr": "fatigue",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "J'ai écrit quatre fois. Quatre. À la mairie, au rectorat, à Mme Faure.",
+    "jeu": "[tired, bitter]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "MOREL",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Chacun a répondu que quelqu'un d'autre s'en occupait. Et personne ne s'en est occupé.",
+    "jeu": "[weary, sad]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 13,
+   "nom": "LA DILUTION DE RESPONSABILITÉ",
+   "illustration": "mot",
+   "symbole": "÷",
+   "pad": 1.2,
+   "points": [
+    "Plus il y a de responsables, moins chacun se sent responsable.",
+    "La mairie compte sur le rectorat, qui compte sur le lycée, qui compte sur la mairie…",
+    "Se protéger : demander « Qui, précisément, s'en occupe ? Et quand ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la dilution de responsabilité. Quand tout le monde est responsable… plus personne ne l'est. Chacun compte sur l'autre. Et le danger reste là.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "JADE",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Et la nuit ? La lumière dans le gymnase, c'était vous ?",
+    "jeu": "[suspicious]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "MOREL",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Je passe tous les soirs. Je vérifie que personne n'y monte. Parce que j'ai peur, Jade. Voilà.",
+    "jeu": "[honest, vulnerable]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Morel n'était pas un suspect. C'était le seul adulte qui avait essayé.",
+    "jeu": "[inner voice, warm]",
+    "off": true
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "dimanche 27 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°9 :\nil a peur de tomber.\nDepuis tout petit.",
+   "signature": "J-17",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Peur de tomber… Moi aussi, j'ai le vertige. Mais ça, personne ne le sait.",
+    "jeu": "[inner voice, uneasy]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p15",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "MOREL",
+   "expr": "fatigue",
+   "grand": "J-17",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

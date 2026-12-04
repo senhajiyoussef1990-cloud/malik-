@@ -1,0 +1,234 @@
+{
+ "serie": "30 JOURS",
+ "numero": 28,
+ "titre": "La liste",
+ "suivant": "Demain · Épisode 29 : J-2",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Minuit. J'ai relu tous les messages. Un par un.",
+    "jeu": "[inner voice, slow]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "fatigue",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 3,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "enquete",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Il ne dort plus. Il ment à ceux qui l'aiment. Personne ne le voit vraiment. Il a peur de tomber. Il porte toujours le même sweat.",
+    "jeu": "[inner voice, reading slowly, dread]",
+    "off": true
+   },
+   "photos": [
+    [
+     "NOAH",
+     "fatigue",
+     "Ne dort plus"
+    ],
+    [
+     "NOAH",
+     "honte",
+     "Ment à Sarah"
+    ],
+    [
+     "NOAH",
+     "triste",
+     "Invisible"
+    ],
+    [
+     "NOAH",
+     "inquiet",
+     "Vertige"
+    ],
+    [
+     "NOAH",
+     "sombre",
+     "Seul"
+    ],
+    [
+     "NOAH",
+     "neutre",
+     "Sweat gris"
+    ]
+   ],
+   "liens": [],
+   "centre": "MOI"
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "C'était moi. Chaque indice. Depuis le premier jour.",
+    "jeu": "[shocked, quiet]"
+   },
+   "effet": "focus",
+   "onomato": "ドクン"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "J'avais vu les défauts de tout le monde. Lucas, Jade, Morel, Ilyès. Jamais les miens.",
+    "jeu": "[inner voice, humbled]",
+    "off": true,
+    "dit": "J'avais vu les défauts de tout le monde. Lucas, Jade, Morel, Ilyèsse. Jamais les miens."
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 28,
+   "nom": "LA TACHE AVEUGLE",
+   "illustration": "mot",
+   "symbole": "●",
+   "pad": 1.2,
+   "points": [
+    "On repère facilement les biais… chez les autres.",
+    "Les nôtres restent invisibles, comme une tache au milieu de notre regard.",
+    "Se protéger : demander aux autres. Ils voient ce que nous ne voyons pas."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la tache aveugle. On voit les erreurs des autres en un clin d'œil. Les nôtres, jamais. Comme une tache au milieu de notre propre regard.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Sauf un. L'indice numéro un. « Il rit plus fort que tous les autres. »",
+    "jeu": "[thinking, uneasy]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Moi, je ne ris jamais. Ça, ça ne pouvait pas être moi.",
+    "jeu": "[bitter half smile]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 7.0,
+   "heure": "23:59",
+   "date": "lundi 11 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Pas encore.",
+   "signature": "— Toi.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pas encore… ?",
+    "jeu": "[whisper, stunned]"
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.2
+  },
+  {
+   "id": "p11",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "grand": "J-2",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

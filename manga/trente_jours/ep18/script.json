@@ -1,0 +1,263 @@
+{
+ "serie": "30 JOURS",
+ "numero": 18,
+ "titre": "Le clown",
+ "suivant": "Demain · Épisode 19 : J-12",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Théo, reste une minute. Ton devoir… c'est le meilleur de la classe.",
+    "jeu": "[warm, surprised]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "THEO",
+     "expr": "choc",
+     "x": 380,
+     "y": 1830,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "MOREL",
+     "expr": "joie",
+     "x": 710,
+     "y": 1810,
+     "pose": "presente",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "THEO",
+   "expr": "choc",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Le meilleur ? Moi ? Vous vous êtes trompé de copie, monsieur.",
+    "jeu": "[stunned, half joking]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 13,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "MOREL",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Tu remarques tout, Théo. Tu fais semblant de rien, mais tu vois tout.",
+    "jeu": "[kind, sincere]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "THEO",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Noah. Les messages. J'ai remarqué un truc. Ils écrivent comme toi.",
+    "jeu": "[serious, careful]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Comme moi ?",
+    "jeu": "[confused]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "THEO",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "« Pile. » « Ne perds plus de temps. » Et trois points partout. C'est tes mots, mec. Exactement tes mots.",
+    "jeu": "[analytical, uneasy]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 18,
+   "nom": "L'EFFET PYGMALION",
+   "illustration": "escalier",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "Quand on attend beaucoup de quelqu'un, il a tendance à progresser.",
+    "Quand on le prend pour un clown… il finit par jouer le clown.",
+    "Se rappeler : nos attentes sur les autres les changent. Et celles des autres nous changent."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'effet Pygmalion. Ce qu'on attend de quelqu'un le transforme. Tout le monde prenait Théo pour un clown. Il suffisait qu'un prof croie en lui.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pourquoi tu fais toujours le clown, Théo ? T'es plus malin que nous tous.",
+    "jeu": "[gentle, curious]"
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "THEO",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Quand tu fais rire, personne ne te demande comment tu vas. Chez moi, en ce moment… c'est compliqué.",
+    "jeu": "[quiet, honest]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "THEO",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Mais j'en ai parlé à Morel, t'inquiète. Ça va mieux. Vraiment.",
+    "jeu": "[reassuring, smiling]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le clown avait raison. Celui qui écrivait parlait exactement comme moi.",
+    "jeu": "[inner voice, uneasy]",
+    "off": true
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "vendredi 1 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°11 :\nil croit encore que ce n'est pas lui.",
+   "signature": "J-12",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pas lui… Je relisais la phrase. Elle me regardait.",
+    "jeu": "[inner voice, trembling]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p16",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "THEO",
+   "expr": "sourireTriste",
+   "grand": "J-12",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

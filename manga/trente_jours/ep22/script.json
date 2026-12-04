@@ -1,0 +1,292 @@
+{
+ "serie": "30 JOURS",
+ "numero": 22,
+ "titre": "Après les vacances",
+ "suivant": "Demain · Épisode 23 : J-8",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Madame Faure, ces élèves ont raison. Le balcon doit être fermé avant la soirée.",
+    "jeu": "[firm, respectful]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "MOREL",
+     "expr": "determine",
+     "x": 360,
+     "y": 1810,
+     "pose": "presente",
+     "regard": 1
+    },
+    {
+     "perso": "FAURE",
+     "expr": "sceptique",
+     "x": 720,
+     "y": 1800,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "FAURE",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "FAURE",
+    "texte": "Cette soirée a lieu depuis vingt ans, Monsieur Morel. Il n'y a jamais eu le moindre accident.",
+    "jeu": "[cold, dismissive]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 9,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "presse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Justement ! Jamais… jusqu'au jour où il y en aura un !",
+    "jeu": "[urgent, frustrated]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "FAURE",
+   "expr": "neutre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "FAURE",
+    "texte": "Nous verrons après les vacances. Les travaux coûtent cher. Les dossiers prennent du temps.",
+    "jeu": "[bureaucratic, flat]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "MOREL",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Après les vacances, la soirée aura déjà eu lieu.",
+    "jeu": "[bitter, quiet]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "FAURE",
+   "expr": "sceptique",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "FAURE",
+    "texte": "Vous dramatisez. Comme toujours. Bonne journée.",
+    "jeu": "[icy, final]"
+   },
+   "onomato": "ピシャ"
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "« On a toujours fait comme ça. » La phrase la plus dangereuse du monde.",
+    "jeu": "[inner voice, bitter]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 22,
+   "nom": "LE BIAIS DU STATU QUO",
+   "illustration": "mot",
+   "symbole": "=",
+   "pad": 1.2,
+   "points": [
+    "On préfère que rien ne change, même quand changer serait mieux.",
+    "« On a toujours fait comme ça » paraît plus sûr… même quand c'est faux.",
+    "Se demander : « Si on partait de zéro, choisirait-on encore ça ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle le biais du statu quo. On préfère que rien ne bouge, même quand ça devient dangereux. Changer fait peur. Ne rien faire a l'air plus sûr. Ça ne l'est pas.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "scene",
+   "decor": "couloir",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Elle ne bougera pas. Alors c'est nous qui bougerons. Je m'occupe des barrières.",
+    "jeu": "[decided, warm]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "choc",
+     "x": 380,
+     "y": 1830,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "MOREL",
+     "expr": "determine",
+     "x": 710,
+     "y": 1810,
+     "pose": "poingsSerres",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Vous êtes avec nous, monsieur ?",
+    "jeu": "[surprised, hopeful]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "MOREL",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "J'aurais dû l'être depuis le début.",
+    "jeu": "[regretful, sincere]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p13",
+   "plan": "sms",
+   "ambiance": "calme",
+   "duree": 8.5,
+   "heure": "23:59",
+   "date": "mardi 5 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Un adulte de plus.\nLa dernière fois, vous étiez seuls.",
+   "signature": "— Toi.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La dernière fois, on était seuls. Cette fois, non.",
+    "jeu": "[inner voice, determined]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p15",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "FAURE",
+   "expr": "sceptique",
+   "grand": "J-8",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

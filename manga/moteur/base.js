@@ -120,6 +120,10 @@ const AMBIANCES = {
   lycee: { lum: [1, -.6], rim: '255,214,150', ombre: '150,90,120', grade: '255,175,100', fort: .2, bloom: .45 },
   classe: { lum: [-1, -.5], rim: '255,236,190', ombre: '140,110,100', grade: '255,210,150', fort: .12, bloom: .4 },
   couloir: { lum: [0, -1], rim: '230,240,255', ombre: '60,70,110', grade: '170,200,230', fort: .14, bloom: .35 },
+  gymnase: { lum: [-.6, -1], rim: '255,230,180', ombre: '120,90,80', grade: '255,200,140', fort: .14, bloom: .35 },
+  gymnaseNuit: { lum: [.6, -1], rim: '200,210,255', ombre: '30,30,80', grade: '90,110,220', fort: .2, bloom: .35 },
+  gymnaseFete: { lum: [0, -1], rim: '255,120,220', ombre: '60,30,110', grade: '220,110,255', fort: .16, bloom: .6 },
+  gymnaseCasse: { lum: [0, -1], rim: '255,120,220', ombre: '60,30,110', grade: '220,110,255', fort: .16, bloom: .6 },
   chambre: { lum: [0, -1], rim: '160,190,255', ombre: '40,50,110', grade: '100,140,255', fort: .14, bloom: .3 },
 };
 let AMB = AMBIANCES.rue;

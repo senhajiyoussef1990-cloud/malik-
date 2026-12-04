@@ -1,0 +1,343 @@
+{
+ "serie": "30 JOURS",
+ "numero": 11,
+ "titre": "La rumeur",
+ "suivant": "Demain · Épisode 12 : J-19",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "feed",
+   "ambiance": "tension",
+   "fond": "chambre",
+   "perso": "LUCAS",
+   "compte": "@lucas.off",
+   "abonnes": [
+    340,
+    2100
+   ],
+   "likes": 1200,
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le lendemain, la vidéo tournait partout. Moi, en train de hurler en classe.",
+    "jeu": "[inner voice, sick]",
+    "off": true
+   },
+   "scene": {
+    "decor": "classe",
+    "cam": [
+     [
+      0,
+      540,
+      1040,
+      1.2
+     ]
+    ],
+    "acteurs": [
+     {
+      "perso": "NOAH",
+      "expr": "presse",
+      "x": 540,
+      "y": 1830,
+      "pose": "pointe"
+     }
+    ]
+   },
+   "commentaires": [
+    [
+     "@kenza_b",
+     "Noah le parano 😂"
+    ],
+    [
+     "@maxou",
+     "il parle à son mur le soir paraît"
+    ],
+    [
+     "@ines.l",
+     "il fait peur sérieux"
+    ],
+    [
+     "@tomtom",
+     "NOAH LE FOU"
+    ]
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 20,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "honte",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "« Noah le fou. » Le soir, tout le lycée le disait. Même ceux qui ne m'avaient jamais parlé.",
+    "jeu": "[inner voice, ashamed]",
+    "off": true
+   }
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "THEO",
+   "expr": "sourireTriste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Franchement, Noah… t'aurais vu ta tête. Même moi, j'ai pas osé faire de blague.",
+    "jeu": "[awkward, uneasy]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Merci, Théo. Ça me rassure.",
+    "jeu": "[sarcastic, tired]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "SARAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "C'est une vidéo de dix secondes, Noah. Dans une semaine, plus personne ne s'en souviendra.",
+    "jeu": "[firm, reassuring]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Sauf qu'à force de l'entendre, je commençais à y croire. Et si j'étais vraiment fou ?",
+    "jeu": "[inner voice, doubtful]",
+    "off": true
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 11,
+   "nom": "L'EFFET DE VÉRITÉ ILLUSOIRE",
+   "illustration": "mot",
+   "symbole": "∞",
+   "pad": 1.2,
+   "points": [
+    "Plus on entend une phrase, plus elle nous paraît vraie.",
+    "Même fausse. Même quand on savait au départ qu'elle était fausse.",
+    "Se protéger : se demander « Où est la preuve ? », pas « Combien de fois je l'ai entendu ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'effet de vérité illusoire. Plus une phrase est répétée, plus elle semble vraie. C'est comme ça que les rumeurs gagnent. À force, même moi, je me croyais fou.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "À la cantine, j'ai mangé seul. Personne ne voulait s'asseoir avec le fou.",
+    "jeu": "[inner voice, lonely]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "triste",
+     "x": 540,
+     "y": 1830,
+     "pose": "assis"
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Je peux ?",
+    "jeu": "[quiet, soft]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "triste",
+     "x": 380,
+     "y": 1830,
+     "pose": "assis",
+     "regard": 1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "neutre",
+     "x": 710,
+     "y": 1810,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Tu n'as pas peur du fou ?",
+    "jeu": "[bitter, tired]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "ILYES",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "On a dit de moi que j'étais muet pendant trois ans. Je sais ce que ça fait.",
+    "jeu": "[calm, gentle]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "ILYES",
+   "expr": "determine",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Et moi, je te crois.",
+    "jeu": "[simple, sincere]"
+   },
+   "effet": "etoiles"
+  },
+  {
+   "id": "p14",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "vendredi 25 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°8 :\ntout le monde parle de lui.\nPersonne ne lui parle.",
+   "signature": "J-19",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Personne ne lui parle… Sauf Ilyès. Aujourd'hui, quelqu'un m'avait parlé.",
+    "jeu": "[inner voice, moved, quiet]",
+    "off": true,
+    "dit": "Personne ne lui parle… Sauf Ilyèsse. Aujourd'hui, quelqu'un m'avait parlé."
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p16",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "ILYES",
+   "expr": "sourireTriste",
+   "grand": "J-19",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

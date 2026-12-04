@@ -1,0 +1,221 @@
+{
+ "serie": "30 JOURS",
+ "numero": 20,
+ "titre": "Le numéro",
+ "suivant": "Demain · Épisode 21 : J-10",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "ILYES",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Les messages viennent de ton numéro, Noah. Ton propre téléphone.",
+    "jeu": "[serious, slow]"
+   }
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 11,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "C'est un piratage. Quelqu'un utilise mon numéro.",
+    "jeu": "[defensive, quick]"
+   }
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "ILYES",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Et la date d'envoi… c'est le 13 janvier. Vingt-trois heures cinquante-neuf. Une date qui n'existe pas encore.",
+    "jeu": "[uneasy, careful]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "presse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Un bug. Une erreur d'horloge. N'importe quoi, mais pas… ça.",
+    "jeu": "[refusing, agitated]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "SARAH",
+   "expr": "triste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah. Tout ce qu'Ilyès te montre, tu le jettes. Tu ne gardes que ce qui t'arrange.",
+    "jeu": "[gentle but firm]",
+    "dit": "Noah. Tout ce qu'Ilyèsse te montre, tu le jettes. Tu ne gardes que ce qui t'arrange."
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 20,
+   "nom": "LE BIAIS DE CONFIRMATION",
+   "illustration": "loupe",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "On garde les preuves qui vont dans notre sens, on rejette les autres.",
+    "Plus une vérité nous fait peur, plus on trouve de raisons de ne pas y croire.",
+    "Se protéger : se demander « Qu'est-ce qui me ferait changer d'avis ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle le biais de confirmation. On ne garde que les preuves qui nous arrangent. Et plus la vérité fait peur, plus on trouve de raisons de la rejeter.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le soir, j'ai ouvert mes messages. Le fil était là. Avec un nom que je n'avais jamais enregistré.",
+    "jeu": "[inner voice, slow, dread]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "inquiet",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "dimanche 3 janvier",
+   "expediteur": "Moi",
+   "fond": "chambre",
+   "message": "Tu commences à comprendre.\nIl reste dix jours.",
+   "signature": "— Toi.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "« Moi. » Le contact s'appelait « Moi ». Et c'était signé : « Toi ».",
+    "jeu": "[inner voice, terrified whisper]",
+    "off": true
+   },
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Celui qui m'écrivait depuis trente jours… c'était moi.",
+    "jeu": "[stunned, barely audible]"
+   },
+   "final": true,
+   "pad": 2.4
+  },
+  {
+   "id": "p12",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "NOAH",
+   "expr": "choc",
+   "grand": "J-10",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

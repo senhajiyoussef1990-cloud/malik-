@@ -1,0 +1,262 @@
+{
+ "serie": "30 JOURS",
+ "numero": 17,
+ "titre": "Le pari",
+ "suivant": "Demain · Épisode 18 : J-13",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "lycee",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Lucas. Ta story. Tu ne montes pas sur ce balcon.",
+    "jeu": "[serious, urgent]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "determine",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "LUCAS",
+     "expr": "ruse",
+     "x": 710,
+     "y": 1810,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Cinquante balles de pari, Noah. Et deux mille vues minimum.",
+    "jeu": "[cocky, smug]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 14,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "presse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La rambarde est pourrie. Morel l'a signalé quatre fois !",
+    "jeu": "[insistent, worried]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "joie",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Relax. Il m'arrivera rien. Ces trucs-là, ça arrive qu'aux autres.",
+    "jeu": "[laughing, careless]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "« Ça n'arrive qu'aux autres. » La phrase que tout le monde se dit. Juste avant.",
+    "jeu": "[inner voice, grave]",
+    "off": true
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 17,
+   "nom": "LE BIAIS D'OPTIMISME",
+   "illustration": "mot",
+   "symbole": "☀",
+   "pad": 1.2,
+   "points": [
+    "On pense avoir moins de risques que les autres d'avoir un accident.",
+    "C'est pour ça qu'on roule trop vite, qu'on ne met pas son casque…",
+    "Se protéger : se dire « Si ça arrivait à quelqu'un… pourquoi pas à moi ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle le biais d'optimisme. On croit que les accidents, ça arrive aux autres. C'est ce qui fait qu'on roule trop vite. Ou qu'on monte sur un balcon pourri.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Et depuis quand t'as peur pour moi ? Après m'avoir fait virer trois jours ?",
+    "jeu": "[bitter, angry]"
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "honte",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Tu as raison. Je t'ai accusé sans preuve. Je suis désolé, Lucas.",
+    "jeu": "[sincere, ashamed]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "choc",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "… Personne ne m'a jamais dit pardon.",
+    "jeu": "[surprised, quiet]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pendant une seconde, il n'était plus le caïd. Juste un garçon. Puis ses potes sont arrivés.",
+    "jeu": "[inner voice, hopeful then sad]",
+    "off": true
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "LUCAS",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Le 13, je monte. Point.",
+    "jeu": "[hardened, for the others]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "20:14",
+   "date": "jeudi 31 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "lycee",
+   "message": "Il ne t'écoutera pas.\nPas encore.",
+   "signature": "J-14",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pas encore. Ça voulait dire qu'il restait une chance.",
+    "jeu": "[inner voice, determined]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p15",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "LUCAS",
+   "expr": "sombre",
+   "grand": "J-13",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "serie": "30 JOURS",
+ "numero": 19,
+ "titre": "Le message effacé",
+ "suivant": "Demain · Épisode 20 : J-11",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 7.0,
+   "heure": "13:13",
+   "date": "samedi 2 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "… ce n'est pas un accident …",
+   "signature": "J-12",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Le message s'est effacé tout seul. Je n'ai lu que ça : « Ce n'est pas un accident. »",
+    "jeu": "[inner voice, panicked]",
+    "off": true
+   },
+   "effet": "focus",
+   "onomato": "ドクン"
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 12,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "presse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Quelqu'un va le pousser ! Lucas, sur le balcon… Quelqu'un va le pousser, Sarah !",
+    "jeu": "[panicking, fast]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "SARAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Attends. Il y avait d'autres mots ? Tu as tout lu ?",
+    "jeu": "[calm, careful]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Non. Mais ces mots-là, c'est tout ce que je voyais.",
+    "jeu": "[inner voice, obsessed]",
+    "off": true
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 19,
+   "nom": "LE BIAIS DE NÉGATIVITÉ",
+   "illustration": "mot",
+   "symbole": "−",
+   "pad": 1.2,
+   "points": [
+    "Le cerveau retient le négatif bien plus fort que le positif.",
+    "Dix compliments et une critique ? On ne pense qu'à la critique.",
+    "Se protéger : chercher le reste du message. Le mauvais n'est jamais toute l'histoire."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle le biais de négativité. Le cerveau s'accroche au pire. Une critique efface dix compliments. Et trois mots inquiétants effacent tout le reste.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Un message effacé, ça laisse des traces. Donne-moi ton téléphone.",
+    "jeu": "[calm, technical]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "regardeTel",
+     "regard": 1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "determine",
+     "x": 710,
+     "y": 1810,
+     "pose": "presente",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "ILYES",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Voilà. Le message entier.",
+    "jeu": "[focused, quiet]"
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "sms",
+   "ambiance": "calme",
+   "duree": 10.0,
+   "heure": "13:13",
+   "date": "samedi 2 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "classe",
+   "message": "Ce n'est pas un accident si c'est toi qui reçois ces messages.\nTu as été choisi parce que tu peux l'empêcher.",
+   "signature": "J-12",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pas une menace. Une confiance. Je l'avais lu à l'envers.",
+    "jeu": "[inner voice, relieved, amazed]",
+    "off": true
+   },
+   "effet": "etoiles"
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "ILYES",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Noah… il y a autre chose. L'expéditeur. Ce n'est pas un numéro masqué.",
+    "jeu": "[worried, slow]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "C'est quoi, alors ?",
+    "jeu": "[tense whisper]"
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p14",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "ILYES",
+   "expr": "inquiet",
+   "grand": "J-11",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

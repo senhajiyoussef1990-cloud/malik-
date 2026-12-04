@@ -1,0 +1,298 @@
+{
+ "serie": "30 JOURS",
+ "numero": 21,
+ "titre": "L'équipe",
+ "suivant": "Demain · Épisode 22 : J-9",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Les messages viennent de moi. D'un moi… qui a déjà vécu ces trente jours.",
+    "jeu": "[serious, hesitant]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1080,
+     1.0
+    ],
+    [
+     5,
+     540,
+     1050,
+     1.1
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "SARAH",
+     "expr": "neutre",
+     "x": 130,
+     "y": 1870,
+     "regard": 1
+    },
+    {
+     "perso": "NOAH",
+     "expr": "sombre",
+     "x": 330,
+     "y": 1850,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "neutre",
+     "x": 540,
+     "y": 1830,
+     "pose": "brasCroises"
+    },
+    {
+     "perso": "THEO",
+     "expr": "neutre",
+     "x": 750,
+     "y": 1850,
+     "regard": -1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "neutre",
+     "x": 950,
+     "y": 1870,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "THEO",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Attends. Un toi du futur ? Genre… voyage dans le temps ?",
+    "jeu": "[stunned, half joking]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 10,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Je sais que c'est fou. Vous pouvez partir. Je comprendrais.",
+    "jeu": "[quiet, expecting rejection]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "On ne part pas.",
+    "jeu": "[firm, immediate]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Moi, j'ai changé de lycée pour ça. Je reste.",
+    "jeu": "[determined]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "ILYES",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Et moi, je n'avais rien d'autre de prévu.",
+    "jeu": "[dry humor, soft]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "THEO",
+   "expr": "excite",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Il nous faut un nom ! Les Gardiens du Balcon ! Les Chevaliers du Compte à Rebours !",
+    "jeu": "[excited, joking]"
+   },
+   "onomato": "ワッ"
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Les Trente. Simple. Ça me va.",
+    "jeu": "[amused, warm]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pour la première fois depuis longtemps, je faisais partie de quelque chose.",
+    "jeu": "[inner voice, moved]",
+    "off": true
+   },
+   "effet": "etoiles"
+  },
+  {
+   "id": "p11",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 21,
+   "nom": "L'IDENTITÉ DE GROUPE",
+   "illustration": "mot",
+   "symbole": "∪",
+   "pad": 1.2,
+   "points": [
+    "Appartenir à un groupe nous rend plus forts, plus courageux.",
+    "Mais un « nous » très fort crée vite un « eux » à rejeter.",
+    "Le bon groupe : celui qui accueille, pas celui qui exclut."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'identité de groupe. Un « nous » rend plus fort. Mais il crée vite un « eux ». Le piège, c'est d'oublier que les « eux » aussi peuvent avoir besoin d'aide.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Et Lucas ? On le met dans quelle case ? Les « eux » ?",
+    "jeu": "[pointed]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Non. Lucas, c'est celui qu'on doit protéger.",
+    "jeu": "[firm, clear]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p14",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "lundi 4 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "toitNuit",
+   "message": "Indice n°12 :\nil n'est plus seul.\nC'est un début.",
+   "signature": "J-9",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Plus seul. Pour une fois, un indice m'apportait une bonne nouvelle.",
+    "jeu": "[inner voice, warm smile]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p16",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "SARAH",
+   "expr": "joie",
+   "grand": "J-9",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

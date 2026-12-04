@@ -1,0 +1,402 @@
+{
+ "serie": "30 JOURS",
+ "numero": 2,
+ "titre": "10 h 12",
+ "suivant": "Demain · Épisode 3 : J-28",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.0,
+   "heure": "07:02",
+   "date": "mercredi 16 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Aujourd'hui, 10 h 12.\nLucas renversera son café sur Jade.\nRegarde bien.",
+   "signature": "J-29",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Une prédiction. À la minute près. Les voyants, eux, restent toujours vagues.",
+    "jeu": "[inner voice, uneasy]",
+    "off": true
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 29,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "scene",
+   "decor": "classe",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Bien. Contrôle surprise ! Sortez une feuille.",
+    "jeu": "[teacher, dry]"
+   },
+   "cam": [
+    [
+     0,
+     600,
+     1060,
+     1.1
+    ],
+    [
+     4,
+     600,
+     1030,
+     1.2
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "MOREL",
+     "expr": "neutre",
+     "x": 640,
+     "y": 1790,
+     "pose": "indexLeve"
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "THEO",
+   "expr": "excite",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Une feuille de quoi, monsieur ? De salade ?",
+    "jeu": "[joking, cheeky]"
+   },
+   "onomato": "ワッ"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "MOREL",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Très drôle, Théo. Une feuille double.",
+    "jeu": "[dry, weary]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "classe",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Dix heures dix. Dix heures onze. Je ne quittais plus l'horloge des yeux.",
+    "jeu": "[inner voice, tense, quick]",
+    "off": true
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p08",
+   "plan": "scene",
+   "decor": "couloir",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Pousse-toi, la nouvelle.",
+    "jeu": "[rude, bored]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "LUCAS",
+     "expr": "ruse",
+     "x": 380,
+     "y": 1830,
+     "pose": "telephone",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "neutre",
+     "x": 710,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "JADE",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Hé ! Mon pull !",
+    "jeu": "[shocked, angry]"
+   },
+   "onomato": "バシャ",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Dix heures douze. Pile.",
+    "jeu": "[inner voice, shocked, clearly]",
+    "off": true
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "LUCAS",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Oups. C'est pas ma faute si t'es dans le passage.",
+    "jeu": "[mocking, fake innocent]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "JADE",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "T'as fait exprès.",
+    "jeu": "[cold, low]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ce n'était pas un hasard. Quelqu'un savait. Avant que ça arrive.",
+    "jeu": "[inner voice, scared]",
+    "off": true
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 2,
+   "nom": "L'EFFET BARNUM",
+   "illustration": "mot",
+   "symbole": "☆",
+   "pad": 1.2,
+   "points": [
+    "Une phrase vague semble parler de chacun : « Tu doutes parfois de toi. »",
+    "C'est le truc des horoscopes : c'est nous qui y mettons le sens.",
+    "Pour tester : exiger du précis. Une heure, un nom, un fait vérifiable."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'effet Barnum. Une phrase floue, chacun s'y reconnaît. C'est le secret des horoscopes. Mais ce message-là n'était pas flou. Il donnait l'heure. Et le nom.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p15",
+   "plan": "scene",
+   "decor": "couloir",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Toi. Pourquoi tu me fixais, juste avant ?",
+    "jeu": "[suspicious, cold]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "inquiet",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "sceptique",
+     "x": 710,
+     "y": 1810,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Moi ? Je… je regardais l'heure.",
+    "jeu": "[nervous, caught]"
+   }
+  },
+  {
+   "id": "p17",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "JADE",
+   "expr": "ruse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Tout le monde regarde l'heure, Noah. Mais toi… tu l'attendais.",
+    "jeu": "[sly, quiet]"
+   },
+   "cadrage": "contre",
+   "onomato": "ニヤ"
+  },
+  {
+   "id": "p18",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "mercredi 16 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°2 :\nil ne dort plus.",
+   "signature": "J-28",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "fatigue",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Il ne dort plus… Ilyès ? Il avait des cernes énormes, ce matin.",
+    "jeu": "[inner voice, thinking, tense]",
+    "off": true,
+    "dit": "Il ne dort plus… Ilyèsse ? Il avait des cernes énormes, ce matin."
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p20",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "ILYES",
+   "expr": "neutre",
+   "grand": "J-28",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

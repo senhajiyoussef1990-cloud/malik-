@@ -1,0 +1,294 @@
+{
+ "serie": "30 JOURS",
+ "numero": 6,
+ "titre": "La nouvelle",
+ "suivant": "Demain · Épisode 7 : J-24",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "lycee",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Noah. Faut qu'on parle. Pas ici.",
+    "jeu": "[urgent, low]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "fatigue",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "sombre",
+     "x": 710,
+     "y": 1810,
+     "pose": "brasCroises",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 25,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Toi aussi, tu reçois des messages. Numéro masqué. Signés avec un compte à rebours.",
+    "jeu": "[quiet, serious]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "choc",
+     "x": 380,
+     "y": 1830,
+     "pose": "recule",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "sombre",
+     "x": 710,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Comment tu sais ça ?",
+    "jeu": "[shocked, defensive]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Dans mon ancien lycée, un garçon en recevait aussi. Il s'appelait Malo.",
+    "jeu": "[slow, heavy]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Et… il lui est arrivé quoi, à Malo ?",
+    "jeu": "[worried, quiet]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "triste",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Le dernier jour, il est tombé. Du balcon du gymnase.",
+    "jeu": "[sad, barely audible]"
+   },
+   "effet": "focus",
+   "onomato": "ゾク"
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Une nouvelle mystérieuse, qui sait tout, arrivée le jour même. J'aurais dû la croire. Mais je l'avais déjà jugée.",
+    "jeu": "[inner voice, regretful]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 6,
+   "nom": "L'EFFET DE HALO",
+   "illustration": "mot",
+   "symbole": "☼",
+   "pad": 1.2,
+   "points": [
+    "On juge une personne entière à partir d'un seul détail : un style, un regard.",
+    "Un look « mystérieux » ? On lui prête vite de mauvaises intentions.",
+    "Se protéger : séparer ce qu'on voit… de ce qu'on suppose."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'effet de halo. Un seul détail, et on juge toute la personne. Jade avait l'air mystérieuse. Alors pour moi, elle était forcément coupable.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Je ne suis pas venue ici par hasard. Je suis venue pour que ça n'arrive pas deux fois.",
+    "jeu": "[determined, firm]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Et si c'était toi, qui envoyais les messages ?",
+    "jeu": "[suspicious, cold]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "sourireTriste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Alors je m'en enverrais aussi. Regarde.",
+    "jeu": "[tired, bitter smile]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.5,
+   "heure": "17:05",
+   "date": "dimanche 20 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "toit",
+   "message": "Il ne te croit pas.\nC'est normal. La dernière fois, moi non plus, je ne t'ai pas crue.",
+   "signature": "J-25",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "« Moi non plus. » Celui qui écrivait… avait déjà vécu tout ça.",
+    "jeu": "[inner voice, stunned]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p15",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "JADE",
+   "expr": "sombre",
+   "grand": "J-24",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

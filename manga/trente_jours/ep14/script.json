@@ -1,0 +1,277 @@
+{
+ "serie": "30 JOURS",
+ "numero": 14,
+ "titre": "Le souvenir",
+ "suivant": "Demain · Épisode 15 : J-16",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Malo ? Il est tombé en mars. Il pleuvait. Il voulait récupérer un ballon.",
+    "jeu": "[quiet, remembering]"
+   }
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "En mars ? La semaine dernière, tu m'as dit en hiver. Et qu'il faisait nuit.",
+    "jeu": "[suspicious, sharp]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 17,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "J'ai dit ça, moi ?",
+    "jeu": "[confused, shaken]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "presse",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ton histoire change à chaque fois, Jade ! Tu mens !",
+    "jeu": "[angry, fast]"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "triste",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Je ne mens pas ! Je… je ne sais plus. Plus j'y pense, plus ça change.",
+    "jeu": "[crying, broken]"
+   },
+   "effet": "larmes"
+  },
+  {
+   "id": "p07",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Hé. Doucement. Personne ne se souvient parfaitement, Noah. Personne.",
+    "jeu": "[gentle, protective]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "SARAH",
+     "expr": "sourireTriste",
+     "x": 380,
+     "y": 1830,
+     "pose": "repos",
+     "regard": 1
+    },
+    {
+     "perso": "JADE",
+     "expr": "triste",
+     "x": 710,
+     "y": 1810,
+     "pose": "teteBasse",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 14,
+   "nom": "LA MÉMOIRE RECONSTRUCTIVE",
+   "illustration": "bulles",
+   "symbole": "?",
+   "pad": 1.2,
+   "points": [
+    "Un souvenir n'est pas une vidéo. Le cerveau le reconstruit à chaque fois.",
+    "À chaque récit, il comble les trous… avec ce qu'il imagine.",
+    "Se protéger : écrire les faits tôt. Et ne pas traiter de menteur celui qui se trompe."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la mémoire reconstructive. Un souvenir n'est pas un film. Le cerveau le refait à chaque fois. Jade ne mentait pas. Elle se souvenait… comme tout le monde.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "honte",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Pardon, Jade. J'avais besoin que quelqu'un soit coupable.",
+    "jeu": "[ashamed, soft]"
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Il y a un truc dont je suis sûre, par contre. J'ai l'article. Je le relis chaque soir.",
+    "jeu": "[softer, steady]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "photo",
+   "fond": "toit",
+   "ambiance": "choc",
+   "duree": 6.0,
+   "legende": "« Malo, 17 ans, rattrapé de justesse »",
+   "figee": 1.0,
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Malo, dix-sept ans. Rattrapé de justesse par un élève. Il s'en était sorti.",
+    "jeu": "[inner voice, reading, amazed]",
+    "off": true
+   },
+   "scene": {
+    "decor": "gymnase",
+    "cam": [
+     [
+      0,
+      540,
+      1000,
+      1.2
+     ]
+    ],
+    "acteurs": [
+     {
+      "perso": "NOAH",
+      "expr": "determine",
+      "x": 540,
+      "y": 1830,
+      "pose": "brasOuverts"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "19:30",
+   "date": "lundi 28 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "toit",
+   "message": "Malo s'en est sorti.\nGrâce à quelqu'un.\nCette fois, ce sera toi.",
+   "signature": "J-17",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ce sera moi. Celui qui rattrape… ou celui qui tombe ?",
+    "jeu": "[inner voice, tense]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p14",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "JADE",
+   "expr": "sourireTriste",
+   "grand": "J-16",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

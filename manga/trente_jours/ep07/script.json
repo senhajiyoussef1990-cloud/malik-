@@ -1,0 +1,351 @@
+{
+ "serie": "30 JOURS",
+ "numero": 7,
+ "titre": "Lucas",
+ "suivant": "Demain · Épisode 8 : J-23",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "couloir",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Ton carnet. Donne-le. Tout de suite.",
+    "jeu": "[threatening, low]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "ILYES",
+     "expr": "sombre",
+     "x": 380,
+     "y": 1830,
+     "pose": "brasCroises",
+     "regard": 1
+    },
+    {
+     "perso": "LUCAS",
+     "expr": "ruse",
+     "x": 710,
+     "y": 1810,
+     "pose": "pointe",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "ILYES",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Non.",
+    "jeu": "[calm, firm]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 24,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "LUCAS",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Non ? Vous avez entendu ? Le muet a parlé !",
+    "jeu": "[mocking, loud]"
+   },
+   "onomato": "ハハ"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Lucas. Le café, les menaces, les mensonges. C'était lui. Évidemment.",
+    "jeu": "[inner voice, certain]",
+    "off": true
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "scene",
+   "decor": "couloir",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Lâche-le, Lucas.",
+    "jeu": "[firm, nervous]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "determine",
+     "x": 300,
+     "y": 1830,
+     "pose": "poingsSerres",
+     "regard": 1
+    },
+    {
+     "perso": "LUCAS",
+     "expr": "sceptique",
+     "x": 620,
+     "y": 1810,
+     "pose": "brasCroises",
+     "regard": -1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "neutre",
+     "x": 880,
+     "y": 1840,
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "LUCAS",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "LUCAS",
+    "texte": "Sinon quoi, Noah ? Tu vas m'envoyer un SMS ?",
+    "jeu": "[sneering]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "couloir",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Un SMS. Il avait dit : un SMS.",
+    "jeu": "[inner voice, shocked]",
+    "off": true
+   },
+   "effet": "focus",
+   "onomato": "ドン",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 7,
+   "nom": "L'ERREUR D'ATTRIBUTION",
+   "illustration": "mot",
+   "symbole": "⚖",
+   "pad": 1.2,
+   "points": [
+    "Quand quelqu'un agit mal, on pense : « Il est comme ça. Il est méchant. »",
+    "Quand c'est nous, on accuse les circonstances : « J'étais fatigué. »",
+    "Se demander : qu'est-ce qui, dans sa vie, pourrait expliquer ça ?"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'erreur fondamentale d'attribution. Quand l'autre agit mal, c'est qu'il est mauvais. Quand c'est nous, c'est la faute des circonstances. Je ne me suis jamais demandé ce que vivait Lucas.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "scene",
+   "decor": "lycee",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Merci. Mais tu te trompes sur lui.",
+    "jeu": "[quiet, calm]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "sceptique",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "ILYES",
+     "expr": "neutre",
+     "x": 710,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Tu le défends ? Il voulait te prendre ton carnet !",
+    "jeu": "[incredulous]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "ILYES",
+   "expr": "sombre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Ceux qui frappent… ont souvent pris des coups avant.",
+    "jeu": "[slow, knowing]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Je n'ai pas écouté. J'avais trouvé mon coupable. C'était plus simple.",
+    "jeu": "[inner voice, regretful]",
+    "off": true
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "lundi 21 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "toitNuit",
+   "message": "Indice n°6 :\nil se croit seul. Il ne l'est pas.",
+   "signature": "J-23",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Lucas avait parlé de SMS. Il me fallait une preuve. Une seule.",
+    "jeu": "[inner voice, obsessed]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p16",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "LUCAS",
+   "expr": "sombre",
+   "grand": "J-23",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

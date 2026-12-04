@@ -1,0 +1,273 @@
+{
+ "serie": "30 JOURS",
+ "numero": 26,
+ "titre": "Le plan",
+ "suivant": "Demain · Épisode 27 : J-4",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "enquete",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Cinq jours. On a arrêté de chercher qui. On a décidé comment.",
+    "jeu": "[inner voice, determined]",
+    "off": true
+   },
+   "photos": [
+    [
+     "SARAH",
+     "determine",
+     "Sarah : secours"
+    ],
+    [
+     "JADE",
+     "determine",
+     "Jade : musique"
+    ],
+    [
+     "THEO",
+     "determine",
+     "Théo : Lucas"
+    ],
+    [
+     "ILYES",
+     "determine",
+     "Ilyès : vidéo"
+    ],
+    [
+     "MOREL",
+     "determine",
+     "Morel : barrières"
+    ],
+    [
+     "NOAH",
+     "determine",
+     "Noah : ?"
+    ]
+   ],
+   "liens": [
+    [
+     "SARAH",
+     "NOAH"
+    ],
+    [
+     "JADE",
+     "NOAH"
+    ],
+    [
+     "THEO",
+     "NOAH"
+    ],
+    [
+     "ILYES",
+     "NOAH"
+    ],
+    [
+     "MOREL",
+     "NOAH"
+    ]
+   ],
+   "centre": "LE 13"
+  },
+  {
+   "id": "p02",
+   "plan": "titre",
+   "jour": 5,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Si la rambarde bouge, alors j'appelle le 112. Tout de suite. Sans hésiter.",
+    "jeu": "[firm, clear]"
+   }
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "JADE",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Si quelqu'un monte, alors je coupe la musique. Tout le monde regardera.",
+    "jeu": "[cool, decided]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "THEO",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Si Lucas s'approche de l'escalier, alors je fais le plus gros scandale de ma vie. Je suis doué pour ça.",
+    "jeu": "[determined, a little proud]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "ILYES",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Si ça dérape, alors je filme. Personne ne pourra dire qu'il ne savait pas.",
+    "jeu": "[calm, serious]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "gymnase",
+   "perso": "MOREL",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "MOREL",
+    "texte": "Et moi, j'installe des barrières et des tapis sous le balcon. Avec ou sans l'accord de Mme Faure.",
+    "jeu": "[resolute]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 26,
+   "nom": "LE « SI… ALORS »",
+   "illustration": "mot",
+   "symbole": "⇒",
+   "pad": 1.2,
+   "points": [
+    "« Je ferai attention » ne marche presque jamais.",
+    "« Si telle chose arrive, alors je fais ça » marche beaucoup mieux.",
+    "Le cerveau a déjà la réponse : il n'a plus qu'à appuyer sur le bouton."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle l'intention de mise en œuvre. « Je ferai attention », ça ne marche pas. « Si ça arrive, alors je fais ça », ça marche. Le cerveau a déjà la réponse. Il n'hésite plus.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Et toi, Noah ? C'est quoi, ton « si… alors » ?",
+    "jeu": "[curious, worried]"
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Si Lucas monte sur le balcon… alors je monte le chercher.",
+    "jeu": "[quiet, certain]"
+   },
+   "cadrage": "contre",
+   "effet": "focus"
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah, non. Tu as le vertige !",
+    "jeu": "[alarmed]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "23:59",
+   "date": "samedi 9 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "toitNuit",
+   "message": "C'est exactement ce que tu avais dit.\nLa dernière fois.",
+   "signature": "— Toi.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "La dernière fois… j'avais dit la même chose. Mot pour mot.",
+    "jeu": "[inner voice, chilled]",
+    "off": true
+   },
+   "effet": "focus",
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p14",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "NOAH",
+   "expr": "determine",
+   "grand": "J-4",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "serie": "30 JOURS",
+ "numero": 3,
+ "titre": "Ne le dis à personne",
+ "suivant": "Demain · Épisode 4 : J-27",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Sarah. Faut que je te montre un truc. Mais tu le gardes pour toi.",
+    "jeu": "[serious, low]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "sombre",
+     "x": 380,
+     "y": 1830,
+     "pose": "regardeTel",
+     "regard": 1
+    },
+    {
+     "perso": "SARAH",
+     "expr": "neutre",
+     "x": 710,
+     "y": 1810,
+     "pose": "mainsPoches",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Promis. Croix de bois, croix de fer.",
+    "jeu": "[playful, warm]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 28,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "« Quelqu'un va disparaître » ? Noah… c'est Théo. C'est forcément une blague de Théo.",
+    "jeu": "[skeptical, half laughing]"
+   }
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Et le café sur Jade ? À la minute près ? Théo ne connaît pas l'avenir.",
+    "jeu": "[firm, intense]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "SARAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Et pourquoi il t'interdit d'en parler ?",
+    "jeu": "[worried, quiet]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Justement. Plus on m'interdisait de parler… plus j'avais envie de le faire.",
+    "jeu": "[inner voice]",
+    "off": true
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 3,
+   "nom": "LA RÉACTANCE",
+   "illustration": "mot",
+   "symbole": "✕",
+   "pad": 1.2,
+   "points": [
+    "Quand on nous interdit quelque chose, on le désire encore plus.",
+    "Le cerveau défend sa liberté : « Interdit ? Alors je veux. »",
+    "Se demander : « Est-ce que je le veux vraiment… ou est-ce juste interdit ? »"
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la réactance. Quand on nous interdit quelque chose, le cerveau se rebelle. Et on le fait… juste pour prouver qu'on est libre.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p09",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "D'accord. Alors on cherche ensemble. Mais ce soir, tu dors. Promis ?",
+    "jeu": "[warm, firm]"
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1060,
+     1.15
+    ],
+    [
+     4.5,
+     540,
+     1020,
+     1.3
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "fatigue",
+     "x": 380,
+     "y": 1830,
+     "pose": "mainsPoches",
+     "regard": 1
+    },
+    {
+     "perso": "SARAH",
+     "expr": "sourireTriste",
+     "x": 710,
+     "y": 1810,
+     "pose": "repos",
+     "regard": -1
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Promis.",
+    "jeu": "[soft, tired]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "16:40",
+   "date": "jeudi 17 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "toit",
+   "message": "Elle sait.\nTu viens de changer quelque chose.",
+   "signature": "J-28",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "NOAH",
+   "expr": "choc",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Changer quoi ? Je n'avais rien fait. Juste… parlé.",
+    "jeu": "[inner voice, shocked]",
+    "off": true
+   },
+   "effet": "focus",
+   "onomato": "ドクン"
+  },
+  {
+   "id": "p13",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ce soir-là, je n'ai pas dormi. J'avais promis à Sarah. J'ai menti.",
+    "jeu": "[inner voice, ashamed, quiet]",
+    "off": true
+   },
+   "cam": [
+    [
+     0,
+     540,
+     1040,
+     1.35
+    ],
+    [
+     5,
+     540,
+     1000,
+     1.6
+    ]
+   ],
+   "acteurs": [
+    {
+     "perso": "NOAH",
+     "expr": "honte",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 9.0,
+   "heure": "23:59",
+   "date": "jeudi 17 décembre",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Indice n°3 :\nil ment aux gens qui l'aiment.",
+   "signature": "J-27",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sombre",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Il ment… Lucas ment tout le temps. Ça ne pouvait être que lui.",
+    "jeu": "[inner voice, convinced]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p16",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "LUCAS",
+   "expr": "ruse",
+   "grand": "J-27",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

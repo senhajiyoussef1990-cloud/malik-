@@ -1,0 +1,230 @@
+{
+ "serie": "30 JOURS",
+ "numero": 25,
+ "titre": "Sarah",
+ "suivant": "Demain · Épisode 26 : J-5",
+ "rythme": 1.0,
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 8.5,
+   "heure": "07:40",
+   "date": "vendredi 8 janvier",
+   "expediteur": "Noah",
+   "fond": "lycee",
+   "message": "Prends soin de lui.\nIl ne te le dira pas, mais il a peur.",
+   "signature": "— Toi.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "SARAH",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Noah… J'ai reçu un message. De ton numéro.",
+    "jeu": "[shaken, quiet]"
+   }
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "jour": 6,
+   "duree": 3.4,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 1.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "SARAH",
+   "expr": "triste",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "« Il a peur. » Tu as peur, Noah ? Tu ne me l'as jamais dit.",
+    "jeu": "[crying, hurt]"
+   },
+   "effet": "larmes"
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Sarah pleurait. Puis Jade s'est mise à trembler. Théo ne faisait plus de blagues. La panique passait de l'un à l'autre.",
+    "jeu": "[inner voice, fast, anxious]",
+    "off": true
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "THEO",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "THEO",
+    "texte": "Si même Sarah reçoit des messages… on est tous fichus.",
+    "jeu": "[panicking]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "JADE",
+   "expr": "inquiet",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "JADE",
+    "texte": "Et si on ne pouvait rien empêcher ? Et si c'était écrit ?",
+    "jeu": "[anxious, fast]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "ILYES",
+   "expr": "neutre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "ILYES",
+    "texte": "Stop. Respirez. Tous. Inspirez… Expirez.",
+    "jeu": "[very calm, slow, steady]"
+   },
+   "effet": "etoiles"
+  },
+  {
+   "id": "p09",
+   "plan": "technique",
+   "ambiance": "calme",
+   "etiquette": "PSYCHO",
+   "numero": 25,
+   "nom": "LA CONTAGION ÉMOTIONNELLE",
+   "illustration": "mot",
+   "symbole": "♡",
+   "pad": 1.2,
+   "points": [
+    "Les émotions passent d'une personne à l'autre, comme un virus.",
+    "La panique se propage… mais le calme aussi.",
+    "Se protéger : ralentir sa respiration. Le calme d'une seule personne apaise tout un groupe."
+   ],
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Ça s'appelle la contagion émotionnelle. La peur passe de l'un à l'autre, comme un rhume. Mais le calme aussi. Il avait suffi qu'Ilyès respire lentement… pour que tout le monde respire.",
+    "jeu": "[calm, explanatory]",
+    "off": true,
+    "dit": "Ça s'appelle la contagion émotionnelle. La peur passe de l'un à l'autre, comme un rhume. Mais le calme aussi. Il avait suffi qu'Ilyèsse respire lentement… pour que tout le monde respire."
+   }
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "Oui, Sarah. J'ai peur. Depuis trente jours. Et depuis bien avant, en vrai.",
+    "jeu": "[honest, vulnerable]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "lycee",
+   "perso": "SARAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "SARAH",
+    "texte": "Enfin. Merci de me l'avoir dit.",
+    "jeu": "[relieved, tender]"
+   },
+   "cadrage": "contre"
+  },
+  {
+   "id": "p12",
+   "plan": "sms",
+   "ambiance": "calme",
+   "duree": 8.5,
+   "heure": "23:59",
+   "date": "vendredi 8 janvier",
+   "expediteur": "Numéro masqué",
+   "fond": "chambre",
+   "message": "Tu as dit la vérité.\nLa dernière fois, tu ne l'as jamais dite.",
+   "signature": "— Toi.",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    },
+    {
+     "nom": "vibre",
+     "a": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "NOAH",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NOAH",
+    "texte": "J'avais dit la vérité. Et le monde ne s'était pas écroulé.",
+    "jeu": "[inner voice, light]",
+    "off": true
+   },
+   "final": true,
+   "pad": 2.0
+  },
+  {
+   "id": "p14",
+   "plan": "fin",
+   "duree": 5,
+   "ambiance": "fin",
+   "perso": "SARAH",
+   "expr": "sourireTriste",
+   "grand": "J-5",
+   "appel": "Abonne-toi à PsychoSaga pour suivre le compte à rebours",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}
