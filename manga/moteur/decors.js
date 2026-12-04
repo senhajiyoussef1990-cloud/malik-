@@ -247,7 +247,7 @@ const DECORS = {
       trait(c, 4, '#f6ead8'); c.strokeRect(x + 4, y + 4, 102, 122); c.beginPath(); c.moveTo(x + 55, y + 4); c.lineTo(x + 55, y + 126); c.stroke(); }
     // fronton + nom
     c.fillStyle = '#2e5a6a'; c.beginPath(); c.roundRect(250, 930, 580, 90, 10); c.fill(); trait(c, 4, '#f6ead8'); c.stroke();
-    c.fillStyle = '#fff6e6'; c.font = '900 50px "Inter"'; c.textAlign = 'center'; c.fillText('COLLÈGE JEAN-MOULIN', 540, 992);
+    c.fillStyle = '#fff6e6'; c.font = '900 50px "Inter"'; c.textAlign = 'center'; c.fillText(o.nom || 'COLLÈGE JEAN-MOULIN', 540, 992);
     c.fillStyle = '#3a3040'; c.fillRect(380, 1040, 320, 220);
     // drapeaux
     for (const [x, col] of [[250, '#2a4aa0'], [290, '#f4f4f4'], [330, '#d02a40']]) { c.fillStyle = col; c.fillRect(x - 160, 860 + Math.sin(t * 3 + x) * 3, 34, 50); }
@@ -347,6 +347,52 @@ const DECORS = {
     }
     c.restore();
     pluieLumiere(c, t, 24, 4, 'rgba(255,210,120,.3)');
+  },
+  lycee(c, t, o = {}) { DECORS.college(c, t, { ...o, nom: 'LYCÉE CAMUS' }); },
+  // salle de classe : tableau vert, fenêtres à gauche, rangées de tables, horloge
+  classe(c, t, o = {}) {
+    const mur = c.createLinearGradient(0, 0, 0, 1400); mur.addColorStop(0, '#e9dcc4'); mur.addColorStop(1, '#cdb998'); c.fillStyle = mur; c.fillRect(-300, -300, W + 600, 1800);
+    c.fillStyle = '#b09a7a'; c.fillRect(-300, 1180, W + 600, 30);
+    for (let i = 0; i < 3; i++) { const x = -120 + i * 250, y = 260; c.fillStyle = '#9ec4e8'; c.fillRect(x, y, 200, 560);
+      const g = c.createLinearGradient(x, y, x + 200, y + 560); g.addColorStop(0, 'rgba(255,255,255,.7)'); g.addColorStop(1, 'rgba(255,240,200,.2)'); c.fillStyle = g; c.fillRect(x, y, 200, 560);
+      trait(c, 10, '#f4ede0'); c.strokeRect(x, y, 200, 560); c.beginPath(); c.moveTo(x + 100, y); c.lineTo(x + 100, y + 560); c.moveTo(x, y + 280); c.lineTo(x + 200, y + 280); c.stroke(); }
+    c.fillStyle = '#6a4a30'; c.fillRect(600, 300, 560, 420); c.fillStyle = '#23463a'; c.fillRect(616, 316, 528, 388);
+    c.fillStyle = 'rgba(255,255,255,.06)'; for (let i = 0; i < 6; i++) { c.beginPath(); c.ellipse(700 + i * 90, 420 + (i % 2) * 120, 80, 30, .3, 0, 7); c.fill(); }
+    c.fillStyle = 'rgba(240,240,230,.9)'; c.font = 'italic 600 38px "Inter"'; c.textAlign = 'left'; c.fillText(o.tableau || 'Lundi 15 décembre', 650, 380);
+    c.font = '500 32px "Inter"'; c.fillText('Philo : « Qui sommes-nous', 650, 450); c.fillText('quand personne ne regarde ? »', 650, 494);
+    c.fillStyle = '#8a6a4a'; c.fillRect(600, 716, 560, 16);
+    c.fillStyle = '#fff'; c.beginPath(); c.arc(860, 170, 58, 0, 7); c.fill(); trait(c, 7, '#3a3040'); c.stroke();
+    trait(c, 5, '#3a3040'); c.beginPath(); c.moveTo(860, 170); c.lineTo(860, 128); c.moveTo(860, 170); c.lineTo(860 + Math.cos(t * .2) * 40, 170 + Math.sin(t * .2) * 40); c.stroke();
+    for (const [x, y, col] of [[440, 330, '#d06a4a'], [470, 560, '#4a8ad0']]) { c.fillStyle = col; c.fillRect(x, y, 110, 150); c.fillStyle = 'rgba(255,255,255,.7)'; c.fillRect(x + 14, y + 20, 82, 10); c.fillRect(x + 14, y + 44, 60, 8); }
+    const sol = c.createLinearGradient(0, 1210, 0, H); sol.addColorStop(0, '#a88a6a'); sol.addColorStop(1, '#6a5040'); c.fillStyle = sol; c.fillRect(-300, 1210, W + 600, H);
+    trait(c, 2, 'rgba(60,40,30,.25)'); c.beginPath(); for (let i = -12; i <= 12; i++) { c.moveTo(540 + i * 50, 1210); c.lineTo(540 + i * 220, H + 40); } c.stroke();
+    for (let r = 0; r < 2; r++) for (let i = -1; i < 5; i++) { const y = 1200 + r * 110, s = 1 + r * .25, x = 80 + i * 250 * s - r * 60;
+      c.fillStyle = '#5a5a66'; c.fillRect(x + 10 * s, y, 8 * s, 90 * s); c.fillRect(x + 170 * s, y, 8 * s, 90 * s);
+      c.fillStyle = '#d8b88a'; c.fillRect(x, y - 14 * s, 190 * s, 20 * s); trait(c, 3); c.strokeRect(x, y - 14 * s, 190 * s, 20 * s); }
+    c.save(); c.globalCompositeOperation = 'screen'; for (let i = 0; i < 3; i++) { c.fillStyle = 'rgba(255,230,170,.16)'; c.beginPath(); c.moveTo(-120 + i * 250, 260); c.lineTo(80 + i * 250, 260); c.lineTo(500 + i * 300, H); c.lineTo(140 + i * 300, H); c.fill(); } c.restore();
+    const rp = rng(7); c.fillStyle = 'rgba(255,240,200,.5)'; for (let i = 0; i < 30; i++) { const x = (rp() * W + t * 8) % W, y = 300 + (rp() * 1300 + Math.sin(t + i) * 20); c.fillRect(x, y, 3, 3); }
+  },
+  // couloir : casiers en perspective, néons, carrelage brillant
+  couloir(c, t, o = {}) {
+    const fx = 540, fy = 900;
+    c.fillStyle = '#d8d4c8'; c.fillRect(-300, -300, W + 600, 2400);
+    c.fillStyle = '#eceae2'; c.beginPath(); c.moveTo(-300, -300); c.lineTo(W + 300, -300); c.lineTo(fx + 120, fy - 160); c.lineTo(fx - 120, fy - 160); c.fill();
+    c.fillStyle = '#fff6dc'; c.fillRect(fx - 120, fy - 160, 240, 300); c.fillStyle = 'rgba(255,250,230,.9)'; c.fillRect(fx - 90, fy - 130, 80, 250); c.fillRect(fx + 10, fy - 130, 80, 250);
+    for (const k of [-1, 1]) for (let i = 0; i < 9; i++) {
+      const a = i / 9, b = (i + 1) / 9, f = u => Math.pow(u, .55);
+      const x0 = fx + k * (120 + (1 - f(a)) * 900), x1 = fx + k * (120 + (1 - f(b)) * 900), h0 = 160 + (1 - f(a)) * 700, h1 = 160 + (1 - f(b)) * 700;
+      c.fillStyle = (i % 2) ? '#3a6a9a' : '#346090'; c.beginPath(); c.moveTo(x0, fy - h0 * .9); c.lineTo(x1, fy - h1 * .9); c.lineTo(x1, fy + 140 + (h1 - 160) * .6); c.lineTo(x0, fy + 140 + (h0 - 160) * .6); c.fill();
+      trait(c, 3, '#1a2a40'); c.stroke();
+      c.fillStyle = 'rgba(10,20,40,.5)'; for (let v = 0; v < 3; v++) { const xx = lerp(x0, x1, .3), yy = fy - h0 * .7 + v * 12 * (h0 / 400); c.fillRect(Math.min(xx, xx + (x1 - x0) * .4), yy, Math.abs(x1 - x0) * .4, 3); }
+      c.fillStyle = '#c0c8d0'; c.fillRect(lerp(x0, x1, .8) - 3, fy, 6, 20 * h0 / 400);
+    }
+    for (let i = 0; i < 5; i++) { const u = Math.pow(i / 5, .7), y = -200 + u * (fy - 140 + 200), w = 300 * (1 - u) + 40; const on = !(i === 2 && Math.sin(t * 23) > .7);
+      c.fillStyle = on ? '#fffef4' : '#8a8a80'; c.fillRect(fx - w / 2, y, w, 14 * (1 - u) + 4); if (on) { c.fillStyle = 'rgba(255,255,230,.12)'; c.beginPath(); c.ellipse(fx, y + 20, w, 60 * (1 - u) + 10, 0, 0, 7); c.fill(); } }
+    const sol = c.createLinearGradient(0, fy + 140, 0, H); sol.addColorStop(0, '#b8b0a0'); sol.addColorStop(1, '#7a7268'); c.fillStyle = sol;
+    c.beginPath(); c.moveTo(fx - 120, fy + 140); c.lineTo(fx + 120, fy + 140); c.lineTo(W + 400, H + 100); c.lineTo(-400, H + 100); c.fill();
+    trait(c, 2, 'rgba(60,50,40,.25)'); c.beginPath(); for (let i = -6; i <= 6; i++) { c.moveTo(fx + i * 20, fy + 140); c.lineTo(fx + i * 260, H + 100); } for (let k = 1; k < 9; k++) { const y = fy + 140 + Math.pow(k / 8, 1.8) * (H - fy); c.moveTo(-400, y); c.lineTo(W + 400, y); } c.stroke();
+    c.fillStyle = 'rgba(255,255,240,.18)'; c.beginPath(); c.moveTo(fx - 30, fy + 140); c.lineTo(fx + 30, fy + 140); c.lineTo(fx + 160, H); c.lineTo(fx - 160, H); c.fill();
+    c.fillStyle = '#c89a5a'; c.fillRect(fx + 160, fy - 120, 70, 90); c.fillStyle = '#fff'; c.fillRect(fx + 168, fy - 110, 26, 30); c.fillStyle = '#ffd25a'; c.fillRect(fx + 198, fy - 100, 24, 26);
   },
   chambre(c, t, o = {}) {
     c.fillStyle = '#10142a'; c.fillRect(0, 0, W, H);

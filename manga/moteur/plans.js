@@ -3,6 +3,7 @@
 'use strict';
 const TAMPONS = [toile(), toile(), toile()];
 const ECLAIRAGE = {
+  lycee: [.35, '255,200,130', .1], classe: [.3, '255,230,170', 0], couloir: [.25, '220,235,255', 0],
   pont: [.4, '255,170,100', .2], college: [.35, '255,200,130', .1], studio: [.5, '255,130,210', 0],
   cuisineSol: [.25, '255,200,140', 0], cuisineNuitSol: [.35, '120,140,255', 0],
   toit: [.6, '255,150,80', 1], toitNuit: [.5, '120,140,255', .55], seminaire: [.5, '255,205,120', 0],
@@ -297,6 +298,21 @@ function illustrationToutes(c, X) { // les neuf techniques de la saison, qui s'a
   });
 }
 
+function illustrationTemoin(c, X) { // une victime au centre, des témoins qui regardent… puis un seul qui agit
+  const cx = 540, cy = 760, k = X.k;
+  const v = easeOut(seg(k, .2, .5)); c.save(); c.translate(cx, cy + 40); c.scale(v, v);
+  c.fillStyle = '#d02a40'; c.beginPath(); c.arc(0, -70, 34, 0, 7); c.fill(); c.beginPath(); c.roundRect(-36, -30, 72, 100, 24); c.fill(); trait(c, 5); c.stroke(); c.restore();
+  for (let i = 0; i < 8; i++) {
+    const a = Math.PI * (1.08 + i * .12), x = cx + Math.cos(a) * 400, y = cy + 70 + Math.sin(a) * -170 * -1 - 60;
+    const e = easeOut(seg(k, .4 + i * .12, .7 + i * .12)); if (e <= 0) continue;
+    const agit = i === 5 && k > 3.2;
+    c.save(); c.translate(x, y + Math.sin(a) * 0); c.scale(e * .8, e * .8);
+    c.fillStyle = agit ? '#ffd25a' : '#5a5266'; c.beginPath(); c.arc(0, -70, 30, 0, 7); c.fill(); c.beginPath(); c.roundRect(-32, -34, 64, 90, 22); c.fill(); trait(c, 4); c.stroke();
+    c.fillStyle = '#fff'; c.beginPath(); c.ellipse(34, -130, 30, 26, 0, 0, 7); c.fill(); trait(c, 3); c.stroke();
+    c.fillStyle = agit ? '#d02a40' : '#5a5266'; c.font = '900 38px "Inter"'; c.textAlign = 'center'; c.fillText(agit ? '!' : '?', 34, -116); c.restore();
+  }
+}
+
 function toileAraignee(c, cx, cy, k, col) { // toile d'araignée qui se tisse (saison 2)
   c.save(); c.strokeStyle = col; c.lineWidth = 3; const n = 14, R = 1400;
   c.beginPath(); for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2 + .2; c.moveTo(cx, cy); c.lineTo(cx + Math.cos(a) * R * Math.min(1, k * 2), cy + Math.sin(a) * R * Math.min(1, k * 2)); } c.stroke();
@@ -588,13 +604,13 @@ const PLANS = {
     lignesFocus(c, 540, 420, 340, 90, 12, 'rgba(0,0,0,.07)');
     const a = easeOut(seg(X.k, 0, .35));
     c.save(); c.translate((1 - a) * -1100, 0); c.fillStyle = '#d02a40'; c.beginPath(); c.moveTo(0, 190); c.lineTo(760, 190); c.lineTo(700, 290); c.lineTo(0, 290); c.fill();
-    c.font = '900 56px "Inter", sans-serif'; c.fillStyle = '#fff'; c.textAlign = 'left'; c.fillText(`TECHNIQUE N°${p.numero}`, 60, 262); c.restore();
+    c.font = '900 56px "Inter", sans-serif'; c.fillStyle = '#fff'; c.textAlign = 'left'; c.fillText(`${p.etiquette || 'TECHNIQUE'} N°${p.numero}`, 60, 262); c.restore();
     const b = backOut(seg(X.k, .2, .55));
     c.save(); c.translate(540, 420); c.scale(b, b); c.rotate(-.04);
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
+    if (p.illustration === 'temoin') illustrationTemoin(c, X); else if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {
@@ -650,7 +666,7 @@ const PLANS = {
 
   sms(c, X) {
     const p = X.plan;
-    DECORS.chambre(c, X.t);
+    DECORS[p.fond || 'chambre'](c, X.t);
     c.save();
     const vib = (X.k > .6 && X.k < 1.0) || (X.k > 1.4 && X.k < 1.8);
     if (vib) c.translate(Math.sin(X.t * 120) * 10, 0);
@@ -678,6 +694,7 @@ const PLANS = {
   },
 
   titre(c, X) {
+    if (EPISODE.serie === '30 JOURS') return titre30(c, X);
     c.fillStyle = '#07050c'; c.fillRect(0, 0, W, H);
     lignesFocus(c, 540, 960, 380, 130, 8, 'rgba(255,255,255,.07)');
     const P_ = X.plan, coul = P_.couleur || '#d02a40';
@@ -715,6 +732,30 @@ const PLANS = {
     c.font = '600 36px "Inter"'; c.fillStyle = '#aaa'; c.fillText(X.plan.appel || 'Abonne-toi pour ne pas rater la suite', 540, 1450); c.globalAlpha = 1;
   },
 };
+
+// carton-titre de « 30 JOURS » : compte à rebours numérique rouge qui se fige sur le jour de l'épisode
+function titre30(c, X) {
+  const P_ = X.plan, j = P_.jour || 30, k = X.k;
+  c.fillStyle = '#05050a'; c.fillRect(0, 0, W, H);
+  lignesFocus(c, 540, 900, 380, 130, 8, 'rgba(255,60,80,.06)');
+  // chiffre qui défile puis se fige
+  const roule = k < .9 ? Math.floor(k * 40) % 30 + 1 : j;
+  const gl = k < 1.1 && Math.sin(X.t * 60) > .3;
+  c.save(); c.translate(540 + (gl ? Math.sin(X.t * 90) * 14 : 0), 720); c.textAlign = 'center'; c.textBaseline = 'middle';
+  c.font = '200 360px "Inter"'; c.shadowColor = '#ff2a40'; c.shadowBlur = 50; c.fillStyle = '#ff3a50'; c.fillText(`J-${roule}`, 0, 0);
+  if (gl) { c.globalCompositeOperation = 'screen'; c.fillStyle = 'rgba(60,200,255,.6)'; c.fillText(`J-${roule}`, 10, 0); }
+  c.restore();
+  const tk = backOut(seg(k, .9, 1.3));
+  c.save(); c.translate(540, 1110); c.scale(tk, tk); c.rotate(-.05); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
+  c.font = '900 190px "Inter Display", "Inter"'; c.lineWidth = 24; c.strokeStyle = '#05050a'; c.strokeText('30 JOURS', 0, 0); c.fillStyle = '#fff'; c.fillText('30 JOURS', 0, 0);
+  c.fillStyle = '#ff3a50'; c.fillRect(-420, 100, 840 * seg(k, 1.1, 1.8), 12); c.restore();
+  c.globalAlpha = seg(k, 1.4, 1.8);
+  onomato(c, P_.kanji || '三十日', 540, 1340, 100, 0, '#ff3a50', '#05050a');
+  c.font = '700 44px "Inter"'; c.textAlign = 'center'; c.fillStyle = '#ffb3c0';
+  c.fillText(P_.ligne || `ÉPISODE ${EPISODE.numero} · ${EPISODE.titre.toUpperCase()}`, 540, 1500);
+  c.font = '600 32px "Inter"'; c.fillStyle = '#888'; c.fillText('UNE SÉRIE PSYCHOSAGA', 540, 1570);
+  c.globalAlpha = 1; vignette(c, .5);
+}
 
 // ---------- écrans de téléphone ----------
 function telephone(c, X, fond, dessin) {
