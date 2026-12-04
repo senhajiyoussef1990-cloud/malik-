@@ -3,7 +3,7 @@
 </head><body><canvas id="c"></canvas>
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
-/* EP021 — « Et si un chien te mordait ? » — Texte repris mot pour mot de kits-90s-lot-03.json (EP011), placé en épisode 21 ; fin de la série « … pour plus de conseils ». */
+/* EP021 — « Et si un chien te mordait ? » — Texte repris mot pour mot de kits-90s-lot-03.json (EP011), placé en épisode 21 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute. */
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['profonds','beaucoup','visage','cou','profonde','main','articulation','rougeur','gonflement','fièvre','tétanos','rage'].forEach(w=>RED_W.add(w));
 ['lave','savon','rince','sèche','protège','pansement','pression','112','consulte','note','identifie'].forEach(w=>GREEN_W.add(w));
@@ -52,6 +52,12 @@ const SCENES=[
 (c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',t,{nuit:true});const f=ease(seg(t,C('fievre',2.7)-0.6,C('fievre',2.7)));const P=heros2(b,t,620,0,{ex:{eye:0.6,brow:0.7,mouth:0.2},near:mainBlessee,far:(x,y,U)=>mix2(tientPoignet(x,y,U),{to:[x+0.1*U,y-1.0*U],hand:'open',ang:-2.4,bend:-1},f)});
   if(P.main){b.fillStyle='rgba(220,40,40,0.35)';b.beginPath();b.arc(P.main[0],P.main[1],70*(1+0.05*Math.sin(t*4)),0,TAU);b.fill();}ambiance(b,[LAMPE(700,300,1.0)],'#6a6e7a');
   vue2(c,B,{x:740,y:1050,z:1.2});bulle2(c,'thermo',W-210,820,0.75,f,'','fièvre');tag(c,'ROUGEUR, GONFLEMENT, FIÈVRE ?',T1,clamp((t-C('rougeur',0.5))/0.3),'rouge',36);tag(c,'DEMANDE UN AVIS MÉDICAL',T2,clamp((t-C('fievre',2.7)+0.6)/0.3),'vert',40);},
+// + : deux chiens se battent : il garde les mains loin
+(c,t,d)=>{const [B,b]=jardin(t);chien(b,1000,1480,1.2,t,1);b.save();b.translate(1300,1480);b.scale(1.2,1.2);b.rotate(0.05*Math.sin(t*14));ICO.chien(b);b.restore();heros2(b,t,520,0,{ex:{eye:1,brow:0.8,mouth:0.4},look:1,near:(x,y,U)=>({to:[x+0.5*U,y+0.4*U],hand:'open',ang:-1.9}),far:(x,y,U)=>({to:[x-0.5*U,y+0.4*U],hand:'open',ang:-1.2,bend:-1})});SOLEIL(b);
+  vue2(c,B,{x:820,y:1120,z:1.0},()=>{croix2(c,1150,1420,120,clamp((t-C('separer',1.0))/0.3));});tag(c,'DEUX CHIENS SE BATTENT ?',T1,clamp((t-0.2)/0.3),'rouge',40);tag(c,'NE LES SÉPARE PAS À MAINS NUES',T2,clamp((t-C('separer',1.0))/0.3),'rouge',36);},
+// + : chien menaçant : il reste calme, ne court pas, ne le fixe pas
+(c,t,d)=>{const [B,b]=jardin(t);chien(b,1150,1480,1.4,t,1);heros2(b,t,520,0,{ex:{eye:0.6,brow:0.2,mouth:0.05},look:-0.5,tilt:0.08,near:G2.reposN,far:G2.reposF});SOLEIL(b);
+  vue2(c,B,{x:800,y:1120,z:1.0});tag(c,'RESTE CALME, NE COURS PAS',T1,clamp((t-C('calme',1.6))/0.3),'vert',40);tag(c,'ÉVITE DE LE FIXER DANS LES YEUX',T2,clamp((t-3.2)/0.3),'vert',36);},
 (c,t,d)=>fin(c,t,d,[['Eau et savon, puis pansement stérile',PAL.vert],['Saigne beaucoup : appuie et 112',PAL.vert],['Visage, cou : aide urgente',PAL.rouge],['Profonde, main, articulation : consulte',PAL.rouge]]),
 ];
 

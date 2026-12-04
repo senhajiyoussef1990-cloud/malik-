@@ -41,5 +41,19 @@ const SCENES=[
 // 6 : quelqu'un est en danger : il appelle le 112
 (c,t,d)=>{const kp=ease(seg(t,0.4,1.1));const B=rue2(t,0.75,{hero:H2(t,{ex:{eye:1,brow:1,mouth:0.5},near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.tel(x,y,U),kp),tenir:kp>0.5?{nom:'smartphone',s:0.006,ang:-0.3}:null,far:(x,y,U)=>mix2(G2.reposF(x,y,U),G2.pointeF(x,y,U),0)})});
   vue2(c,B,{x:660,y:820,z:1.1});gros2(c,'112',1270,clamp((t-C('numero',3.4))/0.3),PAL.vert,120);tag(c,'QUELQU’UN EST EN DANGER DE MORT ?',T1,clamp((t-0.2)/0.3),'rouge',34);tag(c,'APPELLE LE 112',T2,clamp((t-C('numero',3.4))/0.3),'vert',46);},
+// + : il ne descend pas dans l'eau qui coule : 15 cm suffisent
+(c,t,d)=>{const s=ease(seg(t,0.8,1.4));const B=rue2(t,0.75,{hero:H2(t,{x:700,ex:{eye:1,brow:0.8,mouth:0.3},look:1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.stop(x,y,U),s)})});
+  vue2(c,B,{x:700,y:850,z:1.05},()=>{croix2(c,1000,1420,110,clamp((t-1.2)/0.3));});gros2(c,'15 cm',1300,clamp((t-C('quinze',2.6))/0.3),PAL.rouge,110);tag(c,'NE MARCHE PAS DANS L’EAU QUI COULE',T1,clamp((t-0.2)/0.3),'rouge',34);tag(c,'ELLE PEUT TE FAIRE TOMBER',T2,clamp((t-C('quinze',2.6))/0.3),'rouge',40);},
+// + : sous l'eau : trous, égouts ouverts, câbles
+(c,t,d)=>{const B=rue2(t,0.6,{hero:H2(t,{x:560,ex:{eye:1,brow:0.8,mouth:0.3},look:1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),{to:[x+1.8*U,y+1.7*U],hand:'point',ang:0.5},seg(t,0.4,1.0))})});
+  vue2(c,B,{x:760,y:880,z:1.0},()=>{cible2(c,1000,1500,90,clamp((t-C('trous',1.0))/0.3),t);cible2(c,1250,1450,90,clamp((t-C('trous',1.0)-0.8)/0.3),t);cible2(c,1150,1600,90,clamp((t-C('trous',1.0)-1.6)/0.3),t);});
+  bulle2(c,'cable',W-190,640,0.6,clamp((t-C('trous',1.0)-1.6)/0.3),'','câbles');tag(c,'L’EAU CACHE DES DANGERS',T1,clamp((t-0.3)/0.3),'rouge',40);tag(c,'TROUS, ÉGOUTS OUVERTS, CÂBLES',T2,clamp((t-C('trous',1.0))/0.3),'rouge',36);},
+// + : l'eau entre : il monte à l'étage, sans toucher l'électricité
+(c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',t,{nuit:true});for(let i=0;i<7;i++){b.fillStyle=i%2?'#6a4a32':'#7a5a3c';b.fillRect(1000+i*70,1600-i*120,500,40);b.fillStyle='#4a3424';b.fillRect(1000+i*70,1640-i*120,500,80);}
+  const w=ease(seg(t,0.6,d-0.3));const xx=lerp(900,1250,w),so=lerp(1640,1640-5*120*0.85,w);heros2(b,t,xx,0,{U:120,sol:so,walk:w>0&&w<1?pas2(xx,900,120):null,ex:{eye:1,brow:0.7,mouth:0.3},look:1});eauMonte(b,lerp(1700,1560,ease(seg(t,0,d))),t,'rgba(120,100,70,0.85)');ambiance(b,[LAMPE(700,300,0.9)],'#5a5e6a');
+  vue2(c,B,{x:900,y:1050,z:1.0});bulle2(c,'interrupteur',W-200,760,0.7,clamp((t-3.4)/0.3),'non','électricité mouillée');tag(c,'L’EAU ENTRE CHEZ TOI ?',T1,clamp((t-0.2)/0.3),'rouge',40);tag(c,'MONTE À L’ÉTAGE',T2,clamp((t-C('etage',2.2))/0.3),'vert',44);},
+// + : il suit la situation sur BE-Alert et le site de la commune
+(c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'chambre',t);const k=ease(seg(t,0.2,0.9));heros2(b,t,620,0,{ex:{eye:0.9,brow:0.4,mouth:0.1},look:0.3,tilt:0.1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.telDevant(x,y,U),k),tenir:k>0.5?{nom:'beAlert',s:0.0065,ang:-0.2}:null});ambiance(b,[LAMPE(760,500,1.0)],'#6a6e7a');
+  vue2(c,B,{x:760,y:1050,z:1.15});bulle2(c,'beAlert',W-200,720,0.7,clamp((t-C('alert',3.4))/0.3),'oui','BE-Alert');bulle2(c,'commune',W-200,1060,0.7,clamp((t-C('alert',3.4)-0.6)/0.3),'oui','ta commune');tag(c,'SUIS LA SITUATION',T1,clamp((t-0.2)/0.3),'vert',44);tag(c,'PAR LES CANAUX OFFICIELS',T2,clamp((t-1.6)/0.3),'vert',42);},
 (c,t,d)=>fin(c,t,d,[['Limite tes déplacements',PAL.vert],['Jamais en voiture dans l’eau',PAL.rouge],['Évacuation : suis les secours',PAL.vert],['Non urgent 1722.be · danger de mort 112',PAL.vert]]),
 ];

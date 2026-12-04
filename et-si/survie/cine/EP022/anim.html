@@ -3,7 +3,7 @@
 </head><body><canvas id="c"></canvas>
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
-/* EP022 — « Et si une tique s’accrochait à ta peau ? » — Texte repris mot pour mot de kits-90s-lot-03.json (EP012), placé en épisode 22 ; fin de la série « … pour plus de conseils ». */
+/* EP022 — « Et si une tique s’accrochait à ta peau ? » — Texte repris mot pour mot de kits-90s-lot-03.json (EP012), placé en épisode 22 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute. */
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['tique','lyme','écraser','creuse','plaque','fièvre','douleurs','fatigue'].forEach(w=>RED_W.add(w));
 ['retire-la','tire-tique','crochet','traction','rotation','désinfecte','lave','surveille','consulte','professionnel'].forEach(w=>GREEN_W.add(w));
@@ -52,6 +52,12 @@ const SCENES=[
 // 9 : fièvre, douleurs, fatigue : il se sent mal et consulte
 (c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',t,{nuit:false});heros2(b,t,620,0,{ex:{eye:0.5,brow:0.7,mouth:0.15},tilt:0.12,near:(x,y,U)=>({to:[x+0.2*U,y-1.0*U],hand:'open',ang:-2.4}),far:(x,y,U)=>({to:[x-0.5*U,y+2.0*U],hand:'rest',ang:1.6,bend:-1})});ambiance(b,[LAMPE(700,300,1.0)],'#8a8e96');
   vue2(c,B,{x:760,y:1060,z:1.15});bulle2(c,'thermo',W-210,680,0.6,clamp((t-C('fievre',1.4))/0.3),'','fièvre');bulle2(c,'choc',W-210,960,0.6,clamp((t-C('fievre',1.4)-0.6)/0.3),'','douleurs');bulle2(c,'repos',W-210,1240,0.6,clamp((t-C('fatigue',3.0))/0.3),'','fatigue');tag(c,'CONSULTE AUSSI',T1,clamp((t-0.3)/0.3),'vert',44);},
+// + : avant la promenade : vêtements longs, couvrants et clairs
+(c,t,d)=>{const [B,b]=sentier(t);heros2(b,t,620,0,{U:UT,sol:SOLT,who:{...HEROS2,shirt:[236,228,210],shirtD:[190,182,164],pants:[214,204,180]},ex:{eye:0.9,brow:0.1,mouth:0.35},look:0.5});JOUR(b);
+  vue2(c,B,{x:760,y:1080,z:1.05});bulle2(c,'vetementClair',W-200,800,0.8,clamp((t-C('longs',2.0))/0.3),'oui','longs et clairs');tag(c,'AVANT UNE PROMENADE EN NATURE',T1,clamp((t-0.2)/0.3),'sombre',36);tag(c,'VÊTEMENTS LONGS, COUVRANTS, CLAIRS',T2,clamp((t-C('longs',2.0))/0.3),'vert',34);},
+// + : au retour, il inspecte tout son corps
+(c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',t,{nuit:false});const ph=seg(t,0.4,d-0.4);const a=ph<0.5?ease(ph*2):1-ease((ph-0.5)*2);const P=heros2(b,t,620,0,{ex:{eye:1,brow:0.4,mouth:0.1},look:ph<0.5?0.8:0.2,tilt:0.15,near:(x,y,U)=>mix2({to:[x+1.3*U,y+0.6*U],hand:'open',ang:-0.3},{to:[x+0.3*U,y-1.1*U],hand:'open',ang:-2.4},ph<0.5?0:1),far:(x,y,U)=>({to:[x-0.2*U,y+1.2*U],hand:'point',ang:-0.2,bend:-1})});ambiance(b,[LAMPE(700,300,1.1)],'#8a8e96');
+  vue2(c,B,{x:760,y:1000,z:1.2},()=>{if(ph<0.5)cible2(c,P.x+1.0*P.U,P.yNeck+0.7*P.U,90,clamp((t-C('inspecte',0.6))/0.3),t);else cible2(c,P.x,P.yNeck-1.0*P.U,90,1,t);});tag(c,'AU RETOUR, INSPECTE TOUT TON CORPS',T1,clamp((t-C('inspecte',0.6))/0.3),'vert',34);tag(c,'PLIS DE LA PEAU, CUIR CHEVELU',T2,clamp((t-2.6)/0.3),'vert',38);},
 (c,t,d)=>fin(c,t,d,[['Retire-la vite, au tire-tique',PAL.vert],['Aucun produit, ne l’écrase pas',PAL.rouge],['Désinfecte, lave tes mains',PAL.vert],['Plaque rouge ou fièvre : consulte',PAL.rouge]]),
 ];
 

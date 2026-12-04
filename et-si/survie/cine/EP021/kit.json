@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/morsures-griffures-piqures/morsure-chien-chat",
   "social": "Et si un chien te mordait ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-03.json (EP011), placé en épisode 21 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-03.json (EP011), placé en épisode 21 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si un chien te mordait ?"
@@ -41,6 +41,12 @@
   },
   {
    "voix": "Une rougeur croissante, un gonflement ou de la fièvre nécessitent un avis médical."
+  },
+  {
+   "voix": "N’essaie jamais de séparer deux chiens qui se battent avec tes mains."
+  },
+  {
+   "voix": "Face à un chien menaçant, reste calme, ne cours pas et évite de le fixer dans les yeux."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

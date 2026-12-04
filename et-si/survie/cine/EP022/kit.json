@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/morsures-griffures-piqures/morsure-tique-maladie-de-lyme-que-faire",
   "social": "Et si une tique s’accrochait à ta peau ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-03.json (EP012), placé en épisode 22 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-03.json (EP012), placé en épisode 22 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si une tique s’accrochait à ta peau ?"
@@ -41,6 +41,12 @@
   },
   {
    "voix": "Consulte également si une fièvre, des douleurs ou une fatigue inexpliquée apparaissent."
+  },
+  {
+   "voix": "Avant une promenade en nature, porte des vêtements longs et couvrants, de couleur claire."
+  },
+  {
+   "voix": "Au retour, inspecte tout ton corps, y compris les plis de la peau et le cuir chevelu."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

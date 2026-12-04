@@ -3,7 +3,7 @@
 </head><body><canvas id="c"></canvas>
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
-/* EP013 — « Et si ta voiture restait coincée sur des rails ? » — Texte repris mot pour mot de kits-90s-lot-13.json (EP041), placé en épisode 13 ; fin de la série « … pour plus de conseils ». */
+/* EP013 — « Et si ta voiture restait coincée sur des rails ? » — Texte repris mot pour mot de kits-90s-lot-13.json (EP041), placé en épisode 13 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute. */
 ['rouges','clignotent','barrières','referment','train','coincée'].forEach(w=>RED_W.add(w));
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['libre','avance','sortir','éloignez-vous','alerte','sécurité','attends'].forEach(w=>GREEN_W.add(w));
@@ -55,6 +55,15 @@ const SCENES=[
   heros2(b,t,620,0,{U:100,sol:1800,ex:{eye:1,brow:lerp(0.6,0.1,op),mouth:lerp(0.1,0.35,op)},look:-0.6,near:(x,y,U)=>mix2(G2.stop(x,y,U),G2.reposN(x,y,U),op)});
   vue2(c,B,{x:560,y:1300,z:1.2},()=>{cible2(c,180,990,90,clamp((t-C('extinction',3.5)+0.4)/0.3)*(1-op*0.5),t);});
   tag(c,'MÊME APRÈS LE PASSAGE DU TRAIN',T1,clamp((t-0.1)/0.3),'sombre',38);tag(c,'ATTENDS : BARRIÈRES OUVERTES, FEUX ÉTEINTS',T2,clamp((t-C('attends',2.0))/0.3),'vert',32);},
+// + : il ne retourne pas chercher un objet dans la voiture
+(c,t,d)=>{const [B,b]=pnV(t,{feux:true,barriere:1,car:760,warn:true,chauffeur:false});const w=ease(seg(t,0.3,1.3)),s=ease(seg(t,C('objet',1.6)-0.3,C('objet',1.6)+0.3));const xx=lerp(1300,1180,w*(1-s));
+  heros2(b,t,xx,0,{U:86,sol:1700,turn:s>0.5?1:0.3,mirror:s<0.5,walk:w>0&&w<1&&s<0.5?pas2(1300,xx,86):null,ex:{eye:1,brow:0.8,mouth:0.3},look:-1,far:(x,y,U)=>mix2(G2.reposF(x,y,U),G2.stopF(x,y,U),s)});
+  vue2(c,B,{x:960,y:1350,z:1.05},()=>{croix2(c,760,1380,150,clamp((t-C('objet',1.6))/0.3));});tag(c,'NE RETOURNE JAMAIS DANS LA VOITURE',T1,clamp((t-0.3)/0.3),'rouge',36);tag(c,'MÊME POUR UN OBJET',T2,clamp((t-C('objet',1.6))/0.3),'rouge',42);},
+// + : il tient l'enfant par la main en s'éloignant
+(c,t,d)=>{const [B,b]=pnV(t,{feux:true,barriere:1,car:760,warn:true,chauffeur:false});const w=ease(seg(t,0.2,d));const xh=lerp(900,1300,w),xe=xh+120;
+  acteur(b,'enfant',xe,1700-6.35*58,58,{walk:w>0&&w<1?pas2(xe,1020,58):null,legs:true,look:-0.5,turn:0.5,ex:{eye:0.9,brow:0.6,mouth:0.2},far:{to:[xh+0.95*86,1700-6.35*86+2.3*86],hand:'grip'}});
+  heros2(b,t,xh,0,{U:86,sol:1700,walk:w>0&&w<1?pas2(xh,900,86):null,ex:{eye:1,brow:0.6,mouth:0.3},look:0.6,near:(x,y,U)=>({to:[xe-0.3*58,1700-6.35*58+2.2*58],hand:'grip',ang:0.4})});
+  vue2(c,B,{x:1050,y:1380,z:1.15},()=>{cible2(c,xh+90,1700-6.35*86+2.4*86,70,clamp((t-C('enfants',0.3)-0.5)/0.3),t);});tag(c,'GARDE LES ENFANTS PRÈS DE TOI',T1,clamp((t-C('enfants',0.3))/0.3),'vert',38);tag(c,'TIENS-LES PAR LA MAIN',T2,clamp((t-2.2)/0.3),'vert',42);},
 (c,t,d)=>fin(c,t,d,[['Sortie libre avant de traverser',PAL.vert],['Feux rouges : reste avant',PAL.rouge],['Coincé : avance ou sors et éloigne-toi',PAL.vert],['En sécurité : alerte le numéro affiché',PAL.vert]]),
 ];
 

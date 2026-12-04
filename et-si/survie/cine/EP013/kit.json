@@ -13,7 +13,7 @@
   "description": "Simulation éducative. Source : https://www.securite-routiere.gouv.fr/sites/default/files/2024-10/depliant_les_passages_a_niveaux.pdf",
   "social": "Et si ta voiture restait coincée sur des rails ? #EtSi #SecuriteRoutiere"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-13.json (EP041), placé en épisode 13 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-13.json (EP041), placé en épisode 13 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si ta voiture restait coincée sur des rails ?"
@@ -44,6 +44,12 @@
   },
   {
    "voix": "Même après le passage d’un train, attends la réouverture complète et l’extinction du feu avant de traverser."
+  },
+  {
+   "voix": "Ne retourne jamais dans la voiture pour récupérer un objet, même si tu penses avoir le temps."
+  },
+  {
+   "voix": "Garde les enfants près de toi et tiens-les par la main pendant que vous vous éloignez."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

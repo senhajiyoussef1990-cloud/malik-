@@ -13,7 +13,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/themes/allergie/traitement-allergie",
   "social": "Et si tu faisais une réaction allergique grave ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-07.json (EP026), placé en épisode 14 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-07.json (EP026), placé en épisode 14 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu faisais une réaction allergique grave ?"
@@ -44,6 +44,12 @@
   },
   {
    "voix": "Apprends à utiliser ton dispositif et montre à tes proches comment t’aider."
+  },
+  {
+   "voix": "Si tu as du mal à respirer, reste assis ; sinon, allonge-toi et évite de te lever brusquement."
+  },
+  {
+   "voix": "Si les symptômes reviennent et que tu as un deuxième auto-injecteur, l’opérateur peut te dire de l’utiliser."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

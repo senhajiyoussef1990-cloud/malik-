@@ -56,5 +56,11 @@ const SCENES=[
 (c,t,d)=>{const [B,b]=piece(t);const km=ease(seg(t,C('montre',2.3)-0.5,C('montre',2.3)+0.3));heros2(b,t,520,0,{ex:{eye:0.9,brow:0.3,mouth:0.4},look:1,near:(x,y,U)=>mix2(G2.poitrine(x,y,U),{to:[x+1.5*U,y+1.2*U],hand:'grip',ang:-0.3},km),tenir:{nom:'stylo',s:0.0062,ang:0.4}});
   femme(b,t,980,{turn:0.6,look:-1,ex:{eye:1,brow:0.4,mouth:0.2}});heros2(b,t,1220,0,{who:PERSOS.enfant,U:95,turn:0.6,look:-1,ex:{eye:1,brow:0.3,mouth:0.2}});AMB(b);
   vue2(c,B,{x:840,y:1080,z:1.05});tag(c,'APPRENDS À UTILISER TON DISPOSITIF',T1,clamp((t-0.2)/0.3),'vert',36);tag(c,'ET MONTRE-LE À TES PROCHES',T2,clamp((t-C('montre',2.3))/0.3),'vert',38);},
+// + : il s'assoit au sol (respiration difficile) ; sinon on s'allonge
+(c,t,d)=>{const [B,b]=piece(t);const k=ease(seg(t,0.3,1.4));heros2(b,t,620,k,{ex:{eye:1,brow:0.8,mouth:0.6},near:(x,y,U)=>mix2(G2.reposN(x,y,U),{to:[x+0.2*U,y+1.2*U],hand:'open',ang:-2.6},k),far:(x,y,U)=>mix2(G2.reposF(x,y,U),{to:[x-0.9*U,y+3.0*U],hand:'open',ang:1.8,bend:-1},k)});AMB(b);
+  vue2(c,B,{x:760,y:1150,z:1.1});bulle2(c,'allonge',W-210,820,0.8,clamp((t-C('assis',1.8)-1.4)/0.3),'oui','sinon, allongé');tag(c,'DU MAL À RESPIRER ? RESTE ASSIS',T1,clamp((t-C('assis',1.8))/0.3),'vert',36);tag(c,'NE TE LÈVE PAS BRUSQUEMENT',T2,clamp((t-3.6)/0.3),'rouge',38);},
+// + : les symptômes reviennent : au téléphone, son 2e auto-injecteur en main
+(c,t,d)=>{const [B,b]=piece(t);heros2(b,t,620,0.6,{ex:{eye:1,brow:0.8,mouth:0.4},near:G2.tel,tenir:{nom:'smartphone',s:0.006,ang:-0.3},far:(x,y,U)=>({to:[x-0.7*U,y+1.3*U],hand:'grip',ang:-2.6,bend:-1}),tenirF:{nom:'stylo',s:0.0062,ang:-0.4}});AMB(b);
+  vue2(c,B,{x:760,y:1100,z:1.15});bulle2(c,'stylo',W-210,820,0.8,clamp((t-C('deuxieme',3.0))/0.3),'','2e auto-injecteur');tag(c,'LES SYMPTÔMES REVIENNENT ?',T1,clamp((t-0.3)/0.3),'rouge',38);tag(c,'L’OPÉRATEUR TE GUIDE',T2,clamp((t-C('deuxieme',3.0)+0.8)/0.3),'vert',42);},
 (c,t,d)=>fin(c,t,d,[['Langue qui gonfle, mal à respirer',PAL.rouge],['112 tout de suite',PAL.vert],['Auto-injecteur prescrit : sans attendre',PAL.vert],['Surveillance médicale même si ça va',PAL.vert]]),
 ];

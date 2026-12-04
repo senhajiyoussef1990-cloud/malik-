@@ -13,7 +13,7 @@
   "description": "Simulation éducative. Source : https://modules.securite-routiere.gouv.fr/7engagements/Fatigue/index.html",
   "social": "Et si tu commençais à t’endormir au volant ? #EtSi #SecuriteRoutiere"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-13.json (EP042), placé en épisode 16 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-13.json (EP042), placé en épisode 16 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu commençais à t’endormir au volant ?"
@@ -44,6 +44,15 @@
   },
   {
    "voix": "Anticipe aussi les trajets nocturnes et vérifie la compatibilité de tes médicaments avec la conduite."
+  },
+  {
+   "voix": "Baisser la vitre ou monter le son de la radio ne remplace pas une vraie pause."
+  },
+  {
+   "voix": "Si tu voyages accompagné, relayez-vous au volant avant que la fatigue ne s’installe."
+  },
+  {
+   "voix": "Avant un long trajet, essaie de bien dormir la nuit précédente."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

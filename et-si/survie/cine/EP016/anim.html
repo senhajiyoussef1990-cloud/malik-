@@ -3,7 +3,7 @@
 </head><body><canvas id="c"></canvas>
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
-/* EP016 — « Et si tu commençais à t’endormir au volant ? » — Texte repris mot pour mot de kits-90s-lot-13.json (EP042), placé en épisode 16 ; fin de la série « … pour plus de conseils ». */
+/* EP016 — « Et si tu commençais à t’endormir au volant ? » — Texte repris mot pour mot de kits-90s-lot-13.json (EP042), placé en épisode 16 ; fin de la série « … pour plus de conseils ». Ajout validé le 4/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute. */
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['paupières','lourdes','bâillements','picotent','vigilance','somnolent','coûte'].forEach(w=>RED_W.add(w));
 ['arrête-toi','repos','vingt','minutes','pauses','pause','anticipe','vérifie'].forEach(w=>GREEN_W.add(w));
@@ -55,6 +55,14 @@ const SCENES=[
 // trajets de nuit, médicaments : il lit la notice de sa boîte
 (c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',t,{nuit:true});const k=ease(seg(t,C('medicaments',3.6)-1.2,C('medicaments',3.6)-0.3));heros2(b,t,620,0,{ex:{eye:0.8,brow:0.6,mouth:0.1},look:0.3,tilt:0.1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.poitrine(x,y,U),k),far:(x,y,U)=>mix2(G2.reposF(x,y,U),G2.poitrineF(x,y,U),k),tenir:k>0.5?{nom:'notice',s:0.0075,dx:-0.3,dy:-0.4}:null});ambiance(b,[LAMPE(700,300,1.0)],'#5a5e6a');
   vue2(c,B,{x:760,y:1000,z:1.15});bulle2(c,'horloge',W-210,760,0.75,clamp((t-0.4)/0.3),'','trajets de nuit');bulle2(c,'pilule',W-210,1120,0.75,clamp((t-C('medicaments',3.6))/0.3),'','médicaments ?');tag(c,'ANTICIPE AUSSI',T1,clamp((t-0.2)/0.3),'vert',44);},
+// + : baisser la vitre, monter la radio : ce n'est pas une pause
+(c,t,d)=>{const [B,b]=cockpit2(t,0.5);vue2(c,B,{x:760,y:960,z:1.35});bulle2(c,'fenetre',W-200,760,0.7,clamp((t-C('vitre',0.6))/0.3),'non','vitre ouverte');bulle2(c,'radio',W-200,1100,0.7,clamp((t-C('vitre',0.6)+0.8)/0.3),'non','radio forte');tag(c,'ÇA NE REMPLACE PAS UNE VRAIE PAUSE',T1,clamp((t-2.6)/0.3),'rouge',34);},
+// + : à deux, ils se relaient : il tend les clés
+(c,t,d)=>{const [B,b]=aire2(t);const k=ease(seg(t,C('relayez',1.6)-0.4,C('relayez',1.6)+0.4));heros2(b,t,820,0,{U:105,sol:1520,ex:{eye:0.6,brow:0.2,mouth:0.25},look:1,near:(x,y,U)=>mix2(G2.reposN(x,y,U),{to:[x+1.2*U,y+1.5*U],hand:'grip',ang:-0.3},k),tenir:{nom:'cles',s:0.0045}});heros2(b,t,1110,0,{U:100,sol:1520,who:PERSOS.femme,turn:0.6,look:-1,ex:{eye:1,brow:0.1,mouth:0.3},near:(x,y,U)=>mix2(G2.reposN(x,y,U),{to:[x-1.1*U,y+1.5*U],hand:'open',ang:-0.3},k)});
+  vue2(c,B,{x:900,y:1080,z:1.1});tag(c,'TU VOYAGES ACCOMPAGNÉ ?',T1,clamp((t-0.2)/0.3),'sombre',40);tag(c,'RELAYEZ-VOUS AU VOLANT',T2,clamp((t-C('relayez',1.6))/0.3),'vert',42);},
+// + : la veille du départ : une bonne nuit de sommeil
+(c,t,d)=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'chambre',t);const k=ease(seg(t,0.3,1.0));heros2(b,t,560,0,{ex:{eye:0.5,brow:0,mouth:0.3},near:(x,y,U)=>mix2(G2.reposN(x,y,U),G2.pointe(x,y,U),k)});ambiance(b,[LUNE(400,400),LAMPE(760,500,0.6)],'#4a5060');
+  vue2(c,B,{x:760,y:1050,z:1.1});bulle2(c,'repos',W-200,800,0.8,clamp((t-C('dormir',2.2))/0.3),'oui','bien dormir');tag(c,'AVANT UN LONG TRAJET',T1,clamp((t-0.2)/0.3),'sombre',40);tag(c,'DORS BIEN LA VEILLE',T2,clamp((t-C('dormir',2.2))/0.3),'vert',42);},
 (c,t,d)=>fin(c,t,d,[['Bâillements, yeux lourds : danger',PAL.rouge],['Arrête-toi dans un endroit sûr',PAL.vert],['Au moins 20 minutes de repos',PAL.vert],['Une pause toutes les 2 heures',PAL.vert]]),
 ];
 

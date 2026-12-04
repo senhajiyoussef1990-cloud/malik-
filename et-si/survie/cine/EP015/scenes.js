@@ -44,5 +44,8 @@ const SCENES=[
 // 7 : avant d'entrer dans l'eau : ils s'organisent (il se désigne, elle approuve)
 (c,t,d)=>{const [B,b]=pool(t,{});const k=ease(seg(t,0.3,1.0));parent(b,t,560,{turn:0.6,look:-1,ex:{eye:0.9,brow:0.2,mouth:0.4},near:(x,y,U)=>mix2(G2.reposN(x,y,U),{to:[x+0.1*U,y+1.0*U],hand:'open',ang:-2.8},k)});amie(b,t,250,{look:1,ex:{eye:0.9,brow:0.1,mouth:0.35},near:(x,y,U)=>mix2(G2.reposN(x,y,U),{to:[x+1.2*U,y+0.3*U],hand:'open',ang:-1.2},k)});
   acteur(b,'enfant',840,SOLP-6.35*70,70,{legs:true,look:-0.6,turn:0.6,ex:{eye:0.9,brow:0,mouth:0.3}});AMB(b);vue2(c,B,{x:620,y:780,z:1.1});tag(c,'ORGANISE LA SURVEILLANCE',T1,clamp((t-0.3)/0.3),'vert',40);tag(c,'AVANT D’ENTRER DANS L’EAU',T2,clamp((t-1.6)/0.3),'vert',42);},
+// + : dans l'eau, l'enfant à portée de bras
+(c,t,d)=>{const [B,b]=pool(t,{});heros2(b,t,600,0,{U:150,sol:1150+3.4*150,ombre:false,look:0.6,ex:{eye:0.8,brow:0,mouth:0.35},near:(x,y,U)=>({to:[860,1120+Math.sin(t*2)*10],hand:'open',ang:-0.2})});acteur(b,'enfant',920,1150-2.0*100,100,{look:-0.5,ex:{eye:0.8,brow:0,mouth:0.4},turn:0.6},{mirror:true});eauDevant(b,t);AMB(b);
+  vue2(c,B,{x:780,y:1000,z:1.15},()=>{cible2(c,780,1000,260,clamp((t-C('portee',2.0))/0.3),t);});tag(c,'LES PLUS JEUNES ENFANTS',T1,clamp((t-0.3)/0.3),'sombre',40);tag(c,'TOUJOURS À PORTÉE DE BRAS',T2,clamp((t-C('portee',2.0))/0.3),'vert',40);},
 (c,t,d)=>fin(c,t,d,[['Ne le quitte jamais des yeux',PAL.rouge],['Un adulte désigné, toujours',PAL.vert],['Baigne-toi avec lui, lieu surveillé',PAL.vert],['Urgence : sauveteurs et 112',PAL.vert]]),
 ];
