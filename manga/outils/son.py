@@ -60,13 +60,64 @@ ACCORDS = {  # notes MIDI
     'seminaire': [[48, 55, 60, 64], [55, 62, 67, 71], [57, 64, 69, 72], [53, 60, 65, 69]],
     'choc': [[45, 52, 57, 60], [44, 51, 56, 59]], 'toile': [[50, 57, 62, 65], [46, 53, 58, 62], [43, 50, 55, 58], [45, 52, 57, 61]], 'menace': [[38, 45, 50, 53], [37, 44, 49, 53]], 'fin': [[45, 52, 57, 60, 64]],
 }
+
+# ---------- palette musicale de « 30 JOURS » : tic-tac qui accélère, nappes froides, cloches de verre, battement de cœur ----------
+def cloche(f, d=2.0, v=.3):
+    n = int(d * SR); x = np.arange(n) / SR
+    s = sum(np.sin(2 * np.pi * f * r * x) * a * np.exp(-x * (2.5 + 2 * r)) for r, a in ((1, 1), (2.76, .45), (5.4, .2), (8.9, .08)))
+    return s * env(n, .002, .05) * v
+def froid(fs, d, v=.1):  # nappe en sinus/triangle désaccordés, très filtrée
+    n = int(d * SR); x = np.arange(n) / SR; s = np.zeros(n)
+    for f in fs:
+        for det in (-.8, 0, .8): s += np.sin(2 * np.pi * (f + det) * x) + .3 * (2 * np.abs(2 * ((f + det) * x % 1) - 1) - 1)
+    s = filtre(s, 120, 1400) * (1 + .25 * np.sin(2 * np.pi * .3 * x))
+    return s * env(n, .6, .35) * v / len(fs)
+def tic(aigu=True, v=.12):
+    n = int(.03 * SR); x = np.arange(n) / SR; f = 2600 if aigu else 1700
+    return (np.sin(2 * np.pi * f * x) + filtre(rng.standard_normal(n), 2000, 7000) * .6) * np.exp(-x * 260) * v
+def coeur(v=.6):
+    n = int(.9 * SR); x = np.arange(n) / SR; s = np.zeros(n)
+    for t0, g in ((0, 1), (.24, .7)):
+        i = int(t0 * SR); y = x[:n - i]; s[i:] += np.sin(2 * np.pi * (48 + 30 * np.exp(-y * 25)) * y) * np.exp(-y * 11) * g
+    return s * v
+ACC30 = {'calme': [[50, 57, 62, 65], [46, 53, 57, 62], [43, 50, 55, 58], [45, 52, 57, 61]], 'famille': [[53, 57, 60, 65], [48, 55, 60, 64], [50, 57, 62, 65], [46, 53, 58, 62]],
+         'tension': [[50, 57, 62, 65], [49, 56, 61, 64], [46, 53, 58, 62], [45, 52, 57, 61]], 'menace': [[38, 45, 50, 53], [37, 44, 49, 52]], 'choc': [[45, 52, 57, 60], [44, 51, 56, 59]], 'fin': [[50, 57, 62, 65, 69]]}
+def musique30(a, d, num):
+    bpm = 80 + (num - 1) * 1.4  # le tic-tac accélère au fil des épisodes
+    b = 60 / bpm; mesure = 4 * b; acc = ACC30.get(a, ACC30['calme']); m = np.zeros(int((d + 4) * SR)); k = 0; t = 0.0
+    while t < d:
+        ch = acc[k % len(acc)]
+        place(m, froid([hz(n) for n in ch], mesure + 1.0, .14 if a != 'menace' else .18), t)
+        if a != 'choc':  # tic-tac de l'horloge, sur chaque temps
+            for j in range(4): place(m, tic(j % 2 == 0, .10 if a in ('calme', 'famille') else .14), t + j * b)
+        if a in ('calme', 'famille'):
+            mot = [ch[3] + 12, ch[2] + 12, ch[1] + 12, ch[2] + 12] if a == 'calme' else [ch[1] + 12, ch[2] + 12, ch[3] + 12, ch[3] + 19]
+            for j, n in enumerate(mot): place(m, cloche(hz(n), 2.2, .16), t + j * b)
+        if a == 'tension':
+            for j in range(16): place(m, basse(hz(ch[0] - 12), .18, .28 if j % 4 else .38), t + j * b / 4)
+            for j in (0, 3): place(m, cloche(hz(ch[3] + 24), 1.4, .09), t + j * b + b / 2)
+        if a == 'menace':
+            place(m, coeur(.75), t); place(m, coeur(.75), t + 2 * b)
+            place(m, filtre(rng.standard_normal(int(mesure * SR)), 60, 300) * env(int(mesure * SR), .5, .5) * .12, t)
+        if a in ('choc', 'fin') and k == 0:
+            place(m, tambour(1.4, 1.0), t); place(m, cloche(hz(ch[0] + 24), 4.0, .25), t + .05)
+            place(m, bruit(3.0, 30, 200) * np.exp(-np.arange(int(3.0 * SR)) / SR * 1.2) * .6, t)
+        if a == 'fin':
+            for j, n in enumerate([62, 65, 69, 74, 72, 69]): place(m, cloche(hz(n + 12), 2.5, .18), t + .8 + j * .45)
+        t += mesure; k += 1
+    return m
 segs = []
 for p in E['plans']:
     a = p.get('ambiance', 'calme')
     if segs and segs[-1][0] == a: segs[-1][2] = p['debut'] + p['duree']
     else: segs.append([a, p['debut'], p['debut'] + p['duree']])
+TRENTE = E.get('serie') == '30 JOURS'
 for a, t0, t1 in segs:
-    d = t1 - t0; acc = ACCORDS[a]; m = np.zeros(int((d + 3) * SR))
+    d = t1 - t0
+    if TRENTE:
+        m = musique30(a, d, E.get('numero', 1)); m = m[:int((d + .8) * SR)]; m *= np.minimum(1, np.minimum(np.arange(len(m)) / (.25 * SR), (len(m) - np.arange(len(m))) / (.8 * SR)))
+        place(musique, m, t0); continue
+    acc = ACCORDS[a]; m = np.zeros(int((d + 3) * SR))
     mesure = {'calme': 3.2, 'famille': 2.8, 'tension': 2.4, 'seminaire': 2.2, 'choc': 3.0, 'menace': 3.0, 'fin': 4.5, 'toile': 2.4}[a]
     k = 0; t = 0.0
     while t < d:
