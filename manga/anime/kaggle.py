@@ -10,7 +10,7 @@ cmd=sys.argv[1]
 if cmd=='push':
     d,slug=sys.argv[2],sys.argv[3]
     body=dict(slug=f'{U}/{slug}',newTitle=slug,text=open(os.path.join(d,'script.py')).read(),language='python',kernelType='script',
-      isPrivate=True,enableGpu=True,enableTpu=False,enableInternet=True,datasetDataSources=[],competitionDataSources=[],kernelDataSources=[],modelDataSources=[],categoryIds=[],machineShape='NvidiaTeslaT4')
+      isPrivate=True,enableGpu=True,enableTpu=False,enableInternet=True,datasetDataSources=[],competitionDataSources=[],kernelDataSources=[],modelDataSources=[],categoryIds=[],machineShape='NvidiaTeslaP100')
     print(req('/kernels/push',body))
 elif cmd=='status':
     print(req(f'/kernels/status?userName={U}&kernelSlug={sys.argv[2]}'))
