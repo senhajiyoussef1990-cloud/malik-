@@ -15,7 +15,7 @@ function assise(b,T,o={}){const x=540,y=1560,u=150;painted(b,f=>{f.save();f.tran
   if(o.isole){b.fillStyle='#3a5a8a';b.beginPath();b.roundRect(x-160,y+60,900,40,12);b.fill();}if(o.couv){b.fillStyle='rgba(106,127,168,0.95)';b.beginPath();b.roundRect(x-40,y-90,780,170,60);b.fill();b.strokeStyle='#8aa0c8';b.lineWidth=8;for(let k=0;k<6;k++){b.beginPath();b.moveTo(x+k*120,y-80);b.lineTo(x+k*120+20,y+70);b.stroke();}b.beginPath();b.fillStyle='#6a7fa8';b.arc(x-110,y-10,80,Math.PI*0.6,Math.PI*1.5);b.fill();}}
 function aidant(b,T,o={}){const x=o.x??1080,y=o.y??1060,u=160;return acteur(b,ANORAK,x,y,u,{lean:o.lean??-0.2,look:1,ex:o.ex||{eye:0.8,brow:0.5,mouth:0.2},near:o.near||{},far:{bend:-1},legs:false},{mirror:true,after:o.after});}
 const TEL=(t)=>{const x=1080,y=1060,u=160;return {near:{to:[x+1.45*u,y+0.6*u],hand:'grip',ang:-1.3},after:f=>phone(f,x+1.45*u+Math.cos(-1.3)*0.34*u,y+0.6*u+Math.sin(-1.3)*0.34*u,-0.12,t,1.0),ex:{eye:0.8,brow:0.6,mouth:0.4+0.2*Math.sin(t*8)}};};
-const E=T=>hiver(T);const R=o=>Object.assign({env:E,amb:FROID,who:ANORAK,x:1120,mirror:true,look:0.9,cam:{x:840,y:1250,z:1.1}},o);
+const E=T=>hiver(T);const R=o=>Object.assign({env:E,amb:FROID,who:ANORAK,x:980,mirror:true,look:0.9,cam:{x:840,y:1250,z:1.1}},o);
 const VIC=(b,T)=>victime(b,T,520,1000,170,1);
 const SCENES=[
 sc2(R({hook:['quelqu’un souffrait','d’hypothermie grave ?'],pre:(b,T)=>victime(b,T,520,1000,170,ease(seg(T,0.2,1.2))),ex:'inquiet',cam:{x:820,y:1080,z:1.0}})),

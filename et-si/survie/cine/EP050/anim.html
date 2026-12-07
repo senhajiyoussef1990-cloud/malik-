@@ -46,14 +46,14 @@ function cote2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');autorouteCote(
   if(o.trafic)voiture(b,(T*900)%(WB+800)-400,1230,0.7,'#8a8e94',{});const cx=o.cx??760,cy=o.cy??1530;
   voiture(b,cx,cy,0.95,o.col||'#3c8fd0',{warning:o.warn,T,phares:o.phares});dansVoiture(b,T,cx,cy,0.95,{ex:o.ex,look:o.look});
   if(o.post)o.post(b,T);ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');return [B,b];}
-function scS(o){return sc2(Object.assign({sans:true,x:760,yNeck:1300,cam:{x:760,y:1250,z:1.1},env:T=>cote2(T,typeof o.cv==='function'?o.cv(T):(o.cv||{}))},o));}
+function scS(o){return sc2(Object.assign({sans:true,x:760,yNeck:1300,cam:{x:760,y:1380,z:1.3},env:T=>cote2(T,typeof o.cv==='function'?o.cv(T):(o.cv||{}))},o));}
 // garage / allée : voiture garée, personnage debout à côté
 function garage2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T,{fleurs:false});b.fillStyle='#8a8e94';b.fillRect(0,1500,WB,420);
   voiture(b,o.cx??1000,1500,1.1,o.col||'#3c8fd0',{flip:o.flip});if(o.post)o.post(b,T);return [B,b];}
 const JOUR2=b=>ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');
 
 function salon2(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',T,{nuit:false});return [B,b];}const SAL=b=>ambiance(b,[LAMPE(700,300,1.1)],'#8a8e96');
-function hiverAllee(T){const [B,b]=garage2(T,{});b.fillStyle='rgba(235,242,250,0.55)';b.fillRect(0,0,WB,1500);b.fillStyle='rgba(225,238,248,0.9)';b.beginPath();b.roundRect(760,1150,420,170,30);b.fill();return [B,b];}
+function hiverAllee(T){const [B,b]=garage2(T,{});b.fillStyle='rgba(235,242,250,0.55)';b.fillRect(0,0,WB,1500);return [B,b];}
 const SCENES=[
 scC({hook:['la route','devenait verglacée ?'],ck:{ex:'inquiet',gris:true},cam:{x:760,y:1080,z:1.35}}),
 scP({v:{hiver:true,verglas:true,kmh:80},tags:[['LA ROUTE SEMBLE HUMIDE','sombre','humide',0.6],['C’EST PEUT-ÊTRE DE LA GLACE','rouge','glace',2.6]]}),

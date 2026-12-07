@@ -24,7 +24,7 @@ function cock2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');const nuit=o.n
     if(o.pAtt){b.strokeStyle='#15171b';b.lineWidth=26;b.lineCap='round';b.beginPath();b.moveTo(1290,1040);b.lineTo(1150,1400);b.stroke();}}
   const gN=o.g?geste2(o.g):null,gF=o.gF?geste2(o.gF):null;
   const ex=typeof o.ex==='string'?EX2[o.ex]:(o.ex||{eye:0.85,brow:0.2,mouth:0.1});
-  const P=heros2(b,T,x,0,{U,sol:1450+4.5*U,ombre:false,tilt:o.tilt||0,look:o.look??0,leanF:o.leanF||0,ex:o.parle?{...ex,mouth:0.3+0.25*Math.sin(T*9)}:ex,tr:o.tr||0,
+  const P=heros2(b,T,x,0,{U,sol:1450+4.5*U,ombre:false,who:o.who,tilt:o.tilt||0,look:o.look??0,leanF:o.leanF||0,ex:o.parle?{...ex,mouth:0.3+0.25*Math.sin(T*9)}:ex,tr:o.tr||0,
     near:gN?(xx,y,UU)=>mix2(VOL_N(xx,y,UU),gN(xx,y,UU),a):VOL_N,far:gF?(xx,y,UU)=>mix2(VOL_F(xx,y,UU),gF(xx,y,UU),a):VOL_F,tenir:o.tenir&&a>0.5?o.tenir:null});
   if(o.att!==false){b.strokeStyle='#15171b';b.lineWidth=30;b.lineCap='round';b.beginPath();b.moveTo(x+110,P.yNeck+40);b.lineTo(x-90,1420);b.stroke();}
   const rot=o.volant||0;b.save();b.translate(x,1430);b.rotate(rot);b.strokeStyle='#0c0d10';b.lineWidth=34;b.beginPath();b.ellipse(0,0,270,90,0,0,TAU);b.stroke();b.restore();b.fillStyle='#0c0d10';b.fillRect(x-30,1430,60,200);
@@ -46,7 +46,7 @@ function cote2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');autorouteCote(
   if(o.trafic)voiture(b,(T*900)%(WB+800)-400,1230,0.7,'#8a8e94',{});const cx=o.cx??760,cy=o.cy??1530;
   voiture(b,cx,cy,0.95,o.col||'#3c8fd0',{warning:o.warn,T,phares:o.phares});dansVoiture(b,T,cx,cy,0.95,{ex:o.ex,look:o.look});
   if(o.post)o.post(b,T);ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');return [B,b];}
-function scS(o){return sc2(Object.assign({sans:true,x:760,yNeck:1300,cam:{x:760,y:1250,z:1.1},env:T=>cote2(T,typeof o.cv==='function'?o.cv(T):(o.cv||{}))},o));}
+function scS(o){return sc2(Object.assign({sans:true,x:760,yNeck:1300,cam:{x:760,y:1380,z:1.3},env:T=>cote2(T,typeof o.cv==='function'?o.cv(T):(o.cv||{}))},o));}
 // garage / allée : voiture garée, personnage debout à côté
 function garage2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T,{fleurs:false});b.fillStyle='#8a8e94';b.fillRect(0,1500,WB,420);
   voiture(b,o.cx??1000,1500,1.1,o.col||'#3c8fd0',{flip:o.flip});if(o.post)o.post(b,T);return [B,b];}
@@ -77,7 +77,7 @@ scC({ck:{ex:'concentre',pluie:true,essuie:true,gris:true,look:0},tags:[['PLUIE O
 scP({v:{chantier:true,devant:0.4,kmh:80},tags:[['ALLURE ADAPTÉE','vert','allure',1.4],['JUSQU’À LA FIN DES TRAVAUX','vert','allure',2.6]]}),
 scP({v:{chantier:true,kmh:70,vitesse:1},pre:(b,T)=>ouvrier(b,T),cam:{x:WB/2+220,y:1000,z:1.35},cible:[[VX+(0.45*0.45*(H-VY))*1.25*1.25,VY+(H-VY)*0.2025-50],'xouvriers',0.6,60],tags:[['RESPECTE LES LIMITATIONS','vert','xouvriers',0.2],['DES OUVRIERS À QUELQUES MÈTRES','rouge','xouvriers',1.4]]}),
 scC({ck:T=>({ex:'concentre',look:T<C('xdistraire',1.0)+0.6?0.9:0}),tags:[['NE TE LAISSE PAS DISTRAIRE','rouge','xdistraire',0.4],['LES YEUX SUR LA ROUTE','vert','xdistraire',2.6]]}),
-sc2({sans:true,env:T=>tirette(T,clamp(T/4)),cam:{x:760,y:1000,z:1.0},tags:[['DEUX VOIES SE REJOIGNENT','sombre','xtour',0.2],['CHACUN SON TOUR, SANS FORCER','vert','xtour',1.6]]}),
+sc2({sans:true,env:T=>tirette(T,clamp(T/6)),cam:{x:760,y:1000,z:1.0},tags:[['DEUX VOIES SE REJOIGNENT','sombre','xtour',0.2],['CHACUN SON TOUR, SANS FORCER','vert','xtour',1.6]]}),
 (c,t,d)=>fin(c,t,d,[['Lis la signalisation temporaire',PAL.vert],['Ralentis tôt, change de voie tôt',PAL.vert],['Gyrophares : vigilance maximale',PAL.rouge],['Distances et allure jusqu’au bout',PAL.vert]]),
 ];
 
