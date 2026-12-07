@@ -14,7 +14,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/hypothermie",
   "social": "Et si quelqu’un souffrait d’hypothermie grave ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-12.json (EP040), placé en épisode 46 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-12.json (EP040), placé en épisode 46 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si quelqu’un souffrait d’hypothermie grave ?"
@@ -45,6 +45,12 @@
   },
   {
    "voix": "Attends les indications de l’opérateur et ne raccroche pas avant qu’il te le demande."
+  },
+  {
+   "voix": "Si elle ne réagit plus et ne respire pas normalement, commence la réanimation en suivant les consignes des secours."
+  },
+  {
+   "voix": "Reste près d’elle et surveille sa respiration jusqu’à l’arrivée des secours."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

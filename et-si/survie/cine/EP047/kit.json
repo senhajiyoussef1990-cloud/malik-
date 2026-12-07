@@ -13,7 +13,7 @@
   "description": "Simulation éducative. Source : https://validation.securite-routiere.gouv.fr/chaque-situation-sa-conduite/conduire-sur-routes-specifiques/conduire-aux-abords-des-chantiers",
   "social": "Et si tu arrivais trop vite sur un chantier autoroutier ? #EtSi #SecuriteRoutiere"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-13.json (EP043), placé en épisode 47 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-13.json (EP043), placé en épisode 47 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu arrivais trop vite sur un chantier autoroutier ?"
@@ -44,6 +44,15 @@
   },
   {
    "voix": "Maintiens une allure adaptée jusqu’à la fin de la zone de travaux."
+  },
+  {
+   "voix": "Respecte les limitations temporaires : des ouvriers travaillent parfois à quelques mètres des voies."
+  },
+  {
+   "voix": "Ne te laisse pas distraire par les engins ou les travaux en cours, garde les yeux sur la route."
+  },
+  {
+   "voix": "Quand deux voies se rejoignent, insère-toi chacun à son tour, sans forcer le passage."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

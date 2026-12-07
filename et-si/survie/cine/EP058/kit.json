@@ -13,7 +13,7 @@
   "description": "Prévention routière. Source : https://validation.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/equipement-de-la-voiture/conseils",
   "social": "Et si ton bébé voyageait devant un airbag actif ? #EtSi #SecuriteRoutiere"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-16.json (EP054), placé en épisode 58 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-16.json (EP054), placé en épisode 58 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 4 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si ton bébé voyageait devant un airbag actif ?"
@@ -38,6 +38,18 @@
   },
   {
    "voix": "L’airbag et le dispositif de retenue doivent être utilisés conformément à leurs instructions."
+  },
+  {
+   "voix": "Quand c’est possible, installe plutôt le siège à l’arrière du véhicule."
+  },
+  {
+   "voix": "Avant chaque trajet, vérifie le témoin de désactivation de l’airbag sur le tableau de bord."
+  },
+  {
+   "voix": "Pense à réactiver l’airbag quand un adulte reprend cette place."
+  },
+  {
+   "voix": "Attache le harnais de ton enfant sans laisser de jeu, même pour un court trajet."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

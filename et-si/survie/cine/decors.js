@@ -583,7 +583,7 @@ function sc2(o){return (c, t, d) => {const [B, b] = o.env(t);if(o.pre)o.pre(b, t
   const gN = geste2(o.g), gF = geste2(o.gF);
   const near = gN ? (xx, y, U) => mix2(G2.reposN(xx, y, U), gN(xx, y, U), ga) : null, far = gF ? (xx, y, U) => mix2(G2.reposF(xx, y, U), gF(xx, y, U), ga) : null;
   const ex = typeof o.ex === 'string' ? EX2[o.ex] : (o.ex || EX2.calme);
-  const P = heros2(b, t, x, kk, {U: o.U, sol: o.sol, who: o.who, near, far, tenir: o.tenir && (ga > 0.5 || !o.at) ? o.tenir : null, tenirF: o.tenirF && (ga > 0.5 || !o.at) ? o.tenirF : null,
+  const P = o.sans ? {x, yNeck: o.yNeck ?? 900, U: o.U ?? 150, main: o.main || null} : heros2(b, t, x, kk, {U: o.U, sol: o.sol, who: o.who, near, far, tenir: o.tenir && (ga > 0.5 || !o.at) ? o.tenir : null, tenirF: o.tenirF && (ga > 0.5 || !o.at) ? o.tenirF : null,
     ex: o.parle ? {...ex, mouth: 0.3 + 0.25 * Math.sin(t * 9)} : ex, look: o.look ?? 0.6, tilt: o.tilt || 0, tr: o.tr || 0, turn: o.turn ?? (walk != null ? 0.3 : undefined), walk, walkAmp: wa, mirror: o.mirror});
   if(o.post)o.post(b, t, P, d);if(o.amb)o.amb(b);
   const pt = w => w === 'main' ? (P.main || [P.x + 0.8 * P.U, P.yNeck + 1.2 * P.U]) : w === 'tete' ? [P.x, P.yNeck - 0.75 * P.U] : w === 'torse' ? [P.x, P.yNeck + 1.4 * P.U] : w === 'jambe' ? [P.x + 0.3 * P.U, (o.sol ?? S2.SOL) - 1.3 * P.U] : w;

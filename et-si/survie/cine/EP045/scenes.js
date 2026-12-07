@@ -1,3 +1,4 @@
+CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['blanchissent','picotements','sensibilité','endommager','cloques','frictionne','masse','sèche-cheveux','radiateur','empirent'].forEach(w=>RED_W.add(w));
 ['protège-toi','urgences','bagues','réchauffer','aisselles','protège','consulte'].forEach(w=>GREEN_W.add(w));
 function hiver(T){const B=buf('w',WB,H),b=B.getContext('2d');neige(b,T);return [B,b];}
@@ -5,18 +6,20 @@ const FROID=b=>ambiance(b,[{x:900,y:300,r:1800,c:'rgba(220,235,255,0.6)'}],'#b8c
 const ANORAK={...PERSOS.heros,shirt:[60,90,150],shirtD:[30,50,90]};
 function froidMains(b,T,x,y,u,k,o={}){const P=[x+0.8*u,y+0.8*u];acteur(b,ANORAK,x,y,u,{lean:0.06,look:0.95,tilt:0.15*k,ex:{eye:0.8,brow:0.6*k,mouth:0.2*k},near:o.near||{to:[P[0]+0.1*u,P[1]],hand:'open',ang:-0.6},far:o.far||{to:P,hand:'open',bend:-1},walk:o.walk});return P;}
 function givre(c,x,y,a){if(a<=0)return;c.save();c.globalAlpha=a;c.translate(x,y);c.scale(0.5,0.5);ICO.froid(c);c.restore();}
+function salon2(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',T,{nuit:false});return [B,b];}const SAL=b=>ambiance(b,[LAMPE(700,300,1.1)],'#8a8e96');const E=T=>hiver(T);const R=o=>Object.assign({env:E,amb:FROID,who:ANORAK},o);
+const mainsD=(x,y,U)=>({to:[x+0.45*U,y+1.2*U],hand:'open',ang:-0.6}),mainsF=(x,y,U)=>({to:[x+0.1*U,y+1.3*U],hand:'open',ang:-0.3,bend:-1});
 const SCENES=[
-(c,t,d)=>{const [B,b]=hiver(t);const k=ease(seg(t,0.3,1.2));const P=froidMains(b,t,760,1000,180,k,{walk:t<1?t*1.2:null});FROID(b);const cam=camAt(t,d,{x:820,y:960,z:1.0},{x:820,y:960,z:1.1});accroche(c,t,d,B,cam,['tes doigts','commençaient à geler ?']);c.save();camXf(c,cam);givre(c,P[0]+60,P[1]-60,k);c.restore();},
-(c,t,d)=>{const [B,b]=hiver(t);const P=froidMains(b,t,760,1000,180,1);FROID(b);const cam={x:P[0]-40,y:P[1]-180,z:1.6};show(c,B,cam);grade(c,t);c.save();camXf(c,cam);givre(c,P[0]+60,P[1]-60,1);c.restore();
-  tag(c,'TES DOIGTS BLANCHISSENT',T1,clamp((t-C('blanchissent',1.6))/0.3),'rouge',40);tag(c,'PICOTEMENTS… PUIS PLUS RIEN',T2,clamp((t-C('picotements',3.0))/0.3),'rouge',38);},
-(c,t,d)=>{planche(c,t,t,[['mainGel','',0.2,'plus de sensibilité']],{kicker:'C’EST UN AVERTISSEMENT',y:820,s:1.8});tag(c,'PROTÈGE-TOI DU FROID',1250,clamp((t-C('protege',3.4))/0.3),'vert',42);},
-(c,t,d)=>{planche(c,t,t,[['mainGel','',0.2,'tissus abîmés']],{kicker:'EXPOSITION PROLONGÉE',y:820,s:1.8});tag(c,'PARFOIS EN PROFONDEUR',1250,clamp((t-C('tissus',2.4))/0.3),'rouge',40);},
-(c,t,d)=>{planche(c,t,t,[['cloque','',C('cloques',0.6)-0.2,'cloques'],['hopital','oui',C('urgences',2.2)-0.3,'urgences directement']],{kicker:'SI DES CLOQUES APPARAISSENT',y:860});},
-(c,t,d)=>planche(c,t,t,[['bague','oui',C('bagues',1.6)-0.3,'retire les bagues'],['thermo','oui',C('rechauffer',3.0)-0.3,'réchauffe doucement']],{kicker:'ATTEINTE SUPERFICIELLE',y:860}),
-(c,t,d)=>{const [B,b]=hiver(t);const x=760,y=1000,u=180;froidMains(b,t,x,y,u,0.4,{near:{to:[x+0.05*u,y+0.85*u],hand:'open',ang:-2.6},far:{to:[x+0.3*u,y+0.75*u],hand:'open',bend:-1}});FROID(b);show(c,B,{x:820,y:960,z:1.25});grade(c,t);
-  tag(c,'SOUS TES AISSELLES',T1,clamp((t-C('aisselles',1.0))/0.3),'vert',42);tag(c,'NI FRICTION, NI MASSAGE',T2,clamp((t-C('frictionne',2.4))/0.3),'rouge',40);},
-(c,t,d)=>planche(c,t,t,[['secheCheveux','non',C('seche',0.6)-0.2,'sèche-cheveux'],['chaudiere','non',C('radiateur',1.6)-0.2,'radiateur soufflant']],{kicker:'ÉVITE',y:860}),
-(c,t,d)=>{planche(c,t,t,[['gant','oui',C('protege',1.4)-0.3,'protège tes mains']],{kicker:'UNE FOIS RÉCHAUFFÉES',y:820,s:1.8});tag(c,'PAS DE NOUVELLE EXPOSITION AU GEL',1250,clamp((t-2.2)/0.3),'vert',34);},
-(c,t,d)=>{planche(c,t,t,[['mainGel','',0.2,'ça empire'],['hopital','oui',C('consulte',1.8)-0.3,'consulte en urgence']],{kicker:'APRÈS LE RÉCHAUFFEMENT',y:860});},
+sc2(R({hook:['tes doigts','commençaient à geler ?'],g:mainsD,gF:mainsF,ex:'inquiet',tr:0.3,look:0.3,tilt:0.15,cam:{x:760,y:1100,z:1.0}})),
+sc2(R({g:mainsD,gF:mainsF,ex:'inquiet',look:0.3,tilt:0.15,cam:'main',zoom:[0.3,1.4],over:(c,t,P)=>givre(c,P.main[0]+40,P.main[1]-40,clamp((t-C('blanchissent',1.6))/0.4)),tags:[['TES DOIGTS BLANCHISSENT','rouge','blanchissent',1.6],['PICOTEMENTS… PUIS PLUS RIEN','rouge','picotements',3.0]]})),
+sc2(R({g:mainsD,gF:mainsF,ex:'inquiet',bul:[['mainGel','','plus de sensibilité','sensibilite',1.0]],tags:[['C’EST UN AVERTISSEMENT','rouge','sensibilite',1.0],['PROTÈGE-TOI DU FROID','vert','protege',3.4]]})),
+sc2(R({g:mainsD,gF:mainsF,ex:'malade',bul:[['mainGel','','tissus abîmés','tissus',2.4]],tags:[['EXPOSITION PROLONGÉE','sombre','saurais',0.2],['PARFOIS EN PROFONDEUR','rouge','tissus',2.4]]})),
+sc2(R({walk:[560,820,C('urgences',2.2)-0.3,C('urgences',2.2)+1.8],g:'pointe',at:['urgences',2.2],ex:'inquiet',look:1,bul:[['cloque','','cloques','cloques',0.6],['hopital','oui','urgences directement','urgences',2.2]],tags:[['DES CLOQUES ?','rouge','cloques',0.6],['DIRECTEMENT AUX URGENCES','vert','urgences',2.2]]})),
+sc2({env:salon2,amb:SAL,who:ANORAK,g:(x,y,U)=>({to:[x+0.35*U+Math.sin(TNOW*3)*0.05*U,y+1.25*U],hand:'grip',ang:-0.4}),gF:mainsF,ex:'concentre',look:0.3,tilt:0.15,cam:'main',zoom:[0.2,1.2],bul:[['bague','oui','retire les bagues','bagues',1.6],['thermo','oui','réchauffe doucement','rechauffer',3.0]],tags:[['ATTEINTE SUPERFICIELLE','sombre','saurais',0.2],['RÉCHAUFFE PROGRESSIVEMENT','vert','rechauffer',3.0]]}),
+sc2({env:salon2,amb:SAL,who:ANORAK,g:(x,y,U)=>({to:[x-0.3*U,y+0.85*U],hand:'open',ang:-2.6}),gF:(x,y,U)=>({to:[x+0.3*U,y+0.85*U],hand:'open',ang:-0.5,bend:-1}),ex:'calme',look:0.2,cam:{x:760,y:1000,z:1.25},bul:[['aisselle','oui','sous les aisselles','aisselles',1.0],['retenir','non','pas de friction','frictionne',2.4]],tags:[['SOUS TES AISSELLES','vert','aisselles',1.0],['NI FRICTION, NI MASSAGE','rouge','frictionne',2.4]]}),
+sc2({env:salon2,amb:SAL,who:ANORAK,g:'stop',at:['seche',0.6],ex:'calme',bul:[['secheCheveux','non','sèche-cheveux','seche',0.6],['chaudiere','non','radiateur soufflant','radiateur',1.6]],tags:[['ÉVITE LES SOURCES DE CHALEUR','rouge','seche',0.4],['ELLES AGGRAVENT LES LÉSIONS','rouge','radiateur',2.6]]}),
+sc2(R({g:mainsD,gF:mainsF,ex:'rassure',post:(b,T,P)=>{if(!P.main)return;b.fillStyle='#2a3a6a';b.beginPath();b.arc(P.main[0],P.main[1],0.22*P.U,0,TAU);b.fill();},bul:[['gant','oui','gants chauds','protege',1.4]],tags:[['UNE FOIS RÉCHAUFFÉES','sombre','saurais',0.2],['PROTÈGE TES MAINS DU GEL','vert','protege',1.4]]})),
+sc2({env:salon2,amb:SAL,who:ANORAK,g:mainsD,gF:mainsF,ex:'malade',bul:[['mainGel','','ça empire','empirent',1.0],['hopital','oui','consulte en urgence','consulte',2.0]],tags:[['APRÈS LE RÉCHAUFFEMENT','sombre','saurais',0.2],['ÇA EMPIRE ? CONSULTE EN URGENCE','vert','consulte',2.0]]}),
+sc2(R({g:'stop',at:['xgeler',0.8],ex:'concentre',bul:[['froid','','risque de regel','xgeler',0.8],['maison','oui','d’abord à l’abri','xgeler',2.4]],tags:[['RISQUE DE REGEL ?','rouge','xgeler',0.6],['ATTENDS D’ÊTRE À L’ABRI','vert','xgeler',2.4]]})),
+sc2({env:salon2,amb:SAL,who:ANORAK,g:'poitrine',tenir:{nom:'cafe',s:0.005},ex:'rassure',look:0.4,bul:[['cafe','oui','boisson chaude et sucrée','xboisson',0.6],['alcool','non','jamais d’alcool','xboisson',2.4]],tags:[['UNE BOISSON CHAUDE','vert','xboisson',0.6],['JAMAIS D’ALCOOL','rouge','xboisson',2.4]]}),
 (c,t,d)=>fin(c,t,d,[['Doigts blancs, insensibles : alerte',PAL.rouge],['Cloques : urgences directement',PAL.rouge],['Bagues retirées, sous les aisselles',PAL.vert],['Ni friction, ni sèche-cheveux',PAL.rouge]]),
 ];

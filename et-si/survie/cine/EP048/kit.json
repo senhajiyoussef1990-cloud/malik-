@@ -16,7 +16,7 @@
   "description": "Prévention routière. Sources : https://validation.securite-routiere.gouv.fr/chaque-situation-sa-conduite https://www.securite-routiere.gouv.fr/sites/default/files/press-kits/3702-dp_20_12_2004_3dossierdepresse_2.pdf https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2023-10/Bilan%202022%20de%20la%20s%C3%A9curit%C3%A9%20routi%C3%A8re%20version%20site%20internet.pdf",
   "social": "Et si une pluie torrentielle réduisait ta visibilité ? #EtSi #SecuriteRoutiere"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-14.json (EP044), placé en épisode 48 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-14.json (EP044), placé en épisode 48 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si une pluie torrentielle réduisait ta visibilité ?"
@@ -41,6 +41,12 @@
   },
   {
    "voix": "Si les intempéries rendent le trajet trop dangereux, interromps-le dans un endroit autorisé et sûr."
+  },
+  {
+   "voix": "Allume tes feux de croisement pour voir et être vu."
+  },
+  {
+   "voix": "Si la voiture glisse sur une nappe d’eau, ne freine pas brusquement : lève le pied et tiens fermement le volant."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."
