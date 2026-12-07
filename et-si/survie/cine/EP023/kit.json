@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/morsures-griffures-piqures/piqures-guepes-abeilles-frelons-bourdons",
   "social": "Et si une guêpe te piquait ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-04.json (EP013), placé en épisode 23 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-04.json (EP013), placé en épisode 23 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si une guêpe te piquait ?"
@@ -41,6 +41,12 @@
   },
   {
    "voix": "Si la zone reste très douloureuse, rouge et gonflée après vingt-quatre heures, consulte."
+  },
+  {
+   "voix": "Si un dard est resté planté, comme après une piqûre d’abeille, gratte-le avec une carte, sans le pincer."
+  },
+  {
+   "voix": "Si tu sais que tu es allergique, garde toujours ton traitement d’urgence avec toi."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

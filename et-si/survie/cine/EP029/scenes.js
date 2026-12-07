@@ -1,3 +1,4 @@
+CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['rates','tourne','douleur','craquement','impossible','persistante','glace'].forEach(w=>RED_W.add(w));
 ['repos','froide','tissu','bande','surélève','consulter','rééducation'].forEach(w=>GREEN_W.add(w));
 function escalier(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'couloir',T);
@@ -7,16 +8,20 @@ const AMB=b=>ambiance(b,[LAMPE(710,200,1.2),LAMPE(400,900,0.6,900)],'#8a8e96');
 // pied tordu : appui sur une marche, main vers la cheville
 function tordu(b,T,x,y,u,k){const A=[x+0.3*u,y+5.5*u];acteur(b,'heros',x,y,u,{lean:0.25*k,look:0.9,tilt:0.2*k,ex:{eye:lerp(0.8,0.3,k),brow:0.95*k,mouth:0.5*k},near:k>0.3?{to:[A[0]+0.25*u,A[1]-1.1*u],hand:'open',ang:1.6}:{},far:{bend:-1}});return A;}
 function douleur(c,x,y,a,T){if(a<=0)return;for(let i=0;i<3;i++){const ph=(T*1.3+i/3)%1;c.strokeStyle=`rgba(229,57,53,${a*(1-ph)})`;c.lineWidth=7;c.beginPath();c.arc(x,y,24+ph*90,0,TAU);c.stroke();}}
+const E=T=>escalier(T),A=b=>AMB(b);
+const cheville=(x,y,U)=>({to:[x+0.3*U,y+5.2*U],hand:'open',ang:1.5});
 const SCENES=[
-(c,t,d)=>{const [B,b]=escalier(t);const k=ease(seg(t,0.4,1.0));const A=tordu(b,t,560,820,170,k);AMB(b);const cam=camAt(t,d,{x:700,y:1120,z:1.0},{x:700,y:1140,z:1.08});accroche(c,t,d,B,cam,['tu te tordais','la cheville ?']);c.save();camXf(c,cam);douleur(c,A[0],A[1],k,t);c.restore();},
-(c,t,d)=>{const [B,b]=escalier(t);const k=ease(seg(t,C('tourne',1.4)-0.2,C('tourne',1.4)+0.3));const A=tordu(b,t,560,820,170,k);AMB(b);const cam=camAt(t,d,{x:700,y:1060,z:1.0},{x:A[0]+60,y:A[1]-300,z:1.5});show(c,B,cam);grade(c,t);c.save();camXf(c,cam);douleur(c,A[0],A[1],k,t);c.restore();
-  tag(c,'TU RATES UNE MARCHE',T1,clamp((t-C('rates',0.4))/0.3),'sombre',42);tag(c,'LE PIED TOURNE BRUSQUEMENT',T2,clamp((t-C('tourne',1.4))/0.3),'rouge',40);},
-(c,t,d)=>{planche(c,t,t,[['repos','oui',0.4,'cheville au repos']],{kicker:'NE CONTINUE PAS TON ACTIVITÉ',y:820,s:1.8});tag(c,'LA DOULEUR NE VA PAS « PASSER »',1250,clamp((t-1.0)/0.3),'rouge',36);},
-(c,t,d)=>planche(c,t,t,[['poche','oui',C('froide',1.0)-0.3,'poche froide'],['minuterie','oui',C('vingt',3.0)-0.3,'environ 20 minutes']],{kicker:'APPLIQUE DU FROID',y:860}),
-(c,t,d)=>planche(c,t,t,[['linge','oui',C('tissu',0.4)-0.2,'dans un tissu'],['glace','non',C('glace',2.4)-0.2,'pas directement']],{kicker:'PROTÈGE TA PEAU',y:860}),
-(c,t,d)=>{planche(c,t,t,[['bande','oui',C('bande',0.4)-0.2,'bande de maintien']],{kicker:'ÇA PEUT AIDER',y:820,s:1.8});tag(c,'SANS SERRER EXCESSIVEMENT',1250,clamp((t-C('serrer',2.6))/0.3),'jaune',40);},
-(c,t,d)=>{planche(c,t,t,[['jambeHaut','oui',C('sureleve',0.2)-0.1,'jambe surélevée']],{kicker:'AU REPOS',y:820,s:1.8});tag(c,'LIMITE LE GONFLEMENT',1250,clamp((t-1.8)/0.3),'vert',42);},
-(c,t,d)=>{planche(c,t,t,[['choc','',0.2,'forte douleur'],['craque','',C('craquement',1.6)-0.2,'craquement'],['cheville','',C('appui',2.6)-0.2,'pas d’appui']],{kicker:'SIGNES À SURVEILLER',cols:3,s:0.95,y:880});tag(c,'CONSULTE DANS LES 24 HEURES',1250,clamp((t-C('consulter',3.6))/0.3),'vert',38);},
-(c,t,d)=>{planche(c,t,t,[['imagerie','oui',C('reeducation',2.0)-1.0,'examen'],['cheville','oui',C('reeducation',2.0)-0.3,'rééducation']],{kicker:'MÊME UNE ENTORSE',y:860});tag(c,'NE NÉGLIGE PAS UNE DOULEUR QUI DURE',1250,clamp((t-C('persistante',3.8)+0.3)/0.3),'rouge',34);},
+sc2({env:E,amb:A,hook:['tu te tordais','la cheville ?'],k:t=>ease(seg(t,0.4,1.0))*0.5,g:cheville,at:['saurais',0.6],ex:'douleur',tr:0.3,cam:{x:740,y:1100,z:1.0},over:(c,t,P)=>douleur(c,P.x+0.3*P.U,S2.SOL-0.4*P.U,clamp((t-0.5)/0.5),t)}),
+sc2({env:E,amb:A,k:t=>ease(seg(t,C('tourne',1.4)-0.2,C('tourne',1.4)+0.4))*0.5,g:cheville,at:['tourne',1.4],ex:'douleur',tr:0.3,cam:'jambe',zoom:[1.0,2.2],over:(c,t,P)=>douleur(c,P.x+0.3*P.U,S2.SOL-0.4*P.U,clamp((t-C('tourne',1.4))/0.4),t),tags:[['TU RATES UNE MARCHE','sombre','rates',0.4],['LE PIED TOURNE BRUSQUEMENT','rouge','tourne',1.4]]}),
+sc2({env:E,amb:A,k:0.9,ex:'douleur',bul:[['repos','oui','cheville au repos','repos',3.0]],tags:[['NE CONTINUE PAS TON ACTIVITÉ','rouge','douleur',0.4],['METS LA CHEVILLE AU REPOS','vert','repos',3.0]]}),
+sc2({env:E,amb:A,k:0.9,g:(x,y,U)=>({to:[x+0.5*U,y+3.0*U],hand:'grip',ang:1.2}),tenir:{nom:'poche',s:0.005},ex:'calme',cam:'jambe',zoom:[0.3,1.3],bul:[['minuterie','oui','environ 20 minutes','vingt',2.6]],tags:[['APPLIQUE DU FROID','vert','froide',0.6],['ENVIRON 20 MINUTES','vert','vingt',2.6]]}),
+sc2({env:E,amb:A,k:0.9,g:(x,y,U)=>({to:[x+0.5*U,y+3.0*U],hand:'grip',ang:1.2}),tenir:{nom:'linge',s:0.005},ex:'calme',cam:'jambe',bul:[['glace','non','pas directement','glace',2.0]],tags:[['ENVELOPPÉE DANS UN TISSU','vert','tissu',0.6],['JAMAIS LA GLACE SUR LA PEAU','rouge','glace',2.0]]}),
+sc2({env:E,amb:A,k:0.9,g:(x,y,U)=>({to:[x+0.5*U+Math.sin(TNOW*4)*0.1*U,y+3.0*U],hand:'grip',ang:1.2}),tenir:{nom:'bande',s:0.005},ex:'concentre',cam:'jambe',tags:[['UNE BANDE DE MAINTIEN','vert','bande',0.6],['SANS SERRER EXCESSIVEMENT','jaune','serrer',2.6]]}),
+sc2({env:E,amb:A,k:1,ex:'rassure',bul:[['jambeHaut','oui','jambe surélevée','sureleve',0.4]],tags:[['SURÉLÈVE LA JAMBE','vert','sureleve',0.4],['LIMITE LE GONFLEMENT','vert','sureleve',1.8]]}),
+sc2({env:E,amb:A,k:0.9,g:cheville,ex:'douleur',bul:[['choc','','forte douleur','craquement',0.4],['craque','','craquement','craquement',1.6],['cheville','','appui impossible','appui',2.6]],tags:[['SIGNES À SURVEILLER','rouge','craquement',0.3],['CONSULTE DANS LES 24 HEURES','vert','consulter',3.6]]}),
+sc2({env:T=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'hopital',T);return [B,b];},amb:b=>ambiance(b,[LAMPE(760,300,1.2)],'#a8b0b8'),ex:'calme',bul:[['imagerie','oui','examen','reeducation',1.0],['cheville','oui','rééducation','reeducation',2.0]],tags:[['MÊME UNE ENTORSE','sombre','saurais',0.2],['NE NÉGLIGE PAS UNE DOULEUR QUI DURE','rouge','persistante',3.6]]}),
+sc2({env:E,amb:A,walk:[560,700,0.3,3.0],ex:'concentre',g:'stop',at:['xforcer',1.0],bul:[['cheville','oui','limite la marche','xforcer',1.0]],tags:[['LES PREMIERS JOURS','sombre','xforcer',0.2],['NE FORCE PAS SUR TA CHEVILLE','vert','xforcer',1.0]]}),
+sc2({env:E,amb:A,k:1,g:'stop',at:['xchaleur',0.6],ex:'calme',bul:[['bouillotte','non','pas de chaleur','xchaleur',0.6]],tags:[['PAS DE CHALEUR SUR LA ZONE','rouge','xchaleur',0.6],['LES PREMIERS JOURS','jaune','xchaleur',2.2]]}),
+sc2({env:T=>{const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'terrain',T);return [B,b];},amb:b=>ambiance(b,[{x:1300,y:200,r:1800,c:'rgba(255,240,210,0.65)'}],'#c4c4c8'),walk:[500,900,0.3,3.4],ex:'rassure',look:1,bul:[['horloge','oui','reprise progressive','xsport',1.6]],tags:[['AVANT DE REPRENDRE LE SPORT','sombre','xsport',0.2],['ATTENDS, PUIS REPRENDS PROGRESSIVEMENT','vert','xsport',1.6]]}),
 (c,t,d)=>fin(c,t,d,[['Arrête-toi, cheville au repos',PAL.vert],['Froid dans un tissu, 20 min',PAL.vert],['Jambe surélevée, bande pas trop serrée',PAL.vert],['Craquement ou appui impossible : consulte',PAL.rouge]]),
 ];

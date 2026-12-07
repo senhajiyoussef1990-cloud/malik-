@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/traumatisme-dentaire",
   "social": "Et si tu perdais une dent définitive après un choc ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-05.json (EP020), placé en épisode 30 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-05.json (EP020), placé en épisode 30 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu perdais une dent définitive après un choc ?"
@@ -38,6 +38,15 @@
   },
   {
    "voix": "Après un choc violent à la tête, une perte de connaissance ou des vomissements, appelle le 112."
+  },
+  {
+   "voix": "Si tu as replacé la dent, mords doucement dans une compresse propre pour la maintenir."
+  },
+  {
+   "voix": "Plus tu agis vite, plus la dent a de chances d’être sauvée : idéalement dans l’heure."
+  },
+  {
+   "voix": "Pour les sports de contact, porte un protège-dents."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

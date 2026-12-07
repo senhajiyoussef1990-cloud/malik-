@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/corps-etrangers/peau",
   "social": "Et si un fragment de verre restait profondément sous ta peau ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-09.json (EP033), placé en épisode 39 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-09.json (EP033), placé en épisode 39 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si un fragment de verre restait profondément sous ta peau ?"
@@ -41,6 +41,15 @@
   },
   {
    "voix": "Si elle ne l’est pas, consulte dans les quarante-huit heures."
+  },
+  {
+   "voix": "Si ça saigne beaucoup, appuie autour de l’éclat avec un linge propre, jamais directement dessus."
+  },
+  {
+   "voix": "Ne retire pas un gros fragment planté profondément : il peut limiter le saignement."
+  },
+  {
+   "voix": "Pour ramasser du verre cassé, utilise un balai ou des gants épais, jamais tes mains nues."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

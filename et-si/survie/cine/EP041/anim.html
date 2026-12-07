@@ -3,7 +3,8 @@
 </head><body><canvas id="c"></canvas>
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
-/* EP041 — « Et si quelqu’un faisait un coup de chaleur devant toi ? » — Texte repris mot pour mot de kits-90s-lot-10.json (EP035), placé en épisode 41 ; fin de la série « … pour plus de conseils ». */
+/* EP041 — « Et si quelqu’un faisait un coup de chaleur devant toi ? » — Texte repris mot pour mot de kits-90s-lot-10.json (EP035), placé en épisode 41 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute. */
+CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['vertiges','nausées','confusion','chaude','sèche','température','conscience','urgence','soif'].forEach(w=>RED_W.add(w));
 ['112','décris','refroidissement','consignes','évite'].forEach(w=>GREEN_W.add(w));
 function jardin(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T);b.save();b.translate(1250,230);b.scale(1.4,1.4);ICO.soleil(b);b.restore();return [B,b];}
@@ -12,20 +13,22 @@ function victime(b,T,x,y,u,k){return acteur(b,'ami',x,y,u,{lean:0.08*k+Math.sin(
 function chaleur(c,x,y,a,T){if(a<=0)return;c.save();c.globalAlpha=a;c.strokeStyle='rgba(255,140,80,0.8)';c.lineWidth=6;for(let i=0;i<3;i++){const ph=(T*0.8+i/3)%1;c.beginPath();c.moveTo(x-40+i*40,y-ph*80);c.quadraticCurveTo(x-24+i*40,y-30-ph*80,x-40+i*40,y-60-ph*80);c.stroke();}c.restore();}
 function temoin(b,T,x,y,u,o={}){return acteur(b,'heros',x,y,u,{look:1,ex:o.ex||{eye:1,brow:0.8,mouth:0.3},near:o.near||{},far:{bend:-1}},{mirror:true,after:o.after});}
 const TEL=(x,y,u,T)=>({near:{to:[x+1.45*u,y+0.6*u],hand:'grip',ang:-1.3},after:f=>phone(f,x+1.45*u+Math.cos(-1.3)*0.34*u,y+0.6*u+Math.sin(-1.3)*0.34*u,-0.12,T,1.0),ex:{eye:0.8,brow:0.6,mouth:0.4+0.2*Math.sin(T*8)}});
+const E=T=>jardin(T),A=b=>SOLEIL(b);const R=o=>Object.assign({env:E,amb:A,x:560},o);
+const VICT={...PERSOS.ami,shirt:[70,120,180],shirtD:[34,64,108]};
+const vic=(k=0,o={})=>(b,T)=>heros2(b,T,o.x??1020,k,{who:VICT,U:132,turn:0.6,look:-0.4,tilt:0.15+Math.sin(T*1.3)*0.05,ex:o.ex||{eye:0.4,brow:0.3,mouth:0.3},near:o.near,ombre:true});
 const SCENES=[
-(c,t,d)=>{const [B,b]=jardin(t);const k=ease(seg(t,0.2,1.4));victime(b,t,600,1000,180,k);temoin(b,t,1120,1000,180,{});SOLEIL(b);const cam=camAt(t,d,{x:820,y:960,z:1.0},{x:820,y:960,z:1.08});accroche(c,t,d,B,cam,['quelqu’un faisait','un coup de chaleur','devant toi ?']);c.save();camXf(c,cam);chaleur(c,760,820,k,t);c.restore();},
-(c,t,d)=>{const [B,b]=jardin(t);const k=ease(seg(t,C('bizarrement',2.6)-0.6,C('bizarrement',2.6)+0.4));victime(b,t,600,1000,180,k);temoin(b,t,1120,1000,180,{});SOLEIL(b);show(c,B,{x:820,y:960,z:1.1});grade(c,t);
-  tag(c,'UNE JOURNÉE TRÈS CHAUDE',T1,clamp((t-C('chaude',1.0))/0.3),'rouge',40);tag(c,'UN COMPORTEMENT BIZARRE',T2,clamp((t-C('bizarrement',2.6))/0.3),'rouge',40);},
-(c,t,d)=>planche(c,t,t,[['vertige','',C('vertiges',0.4)-0.2,'vertiges'],['nausee2','',C('nausees',1.2)-0.2,'nausées'],['confusion','',C('confusion',2.0)-0.2,'confusion']],{kicker:'SIGNES D’ALERTE',cols:3,s:0.95,y:880}),
-(c,t,d)=>planche(c,t,t,[['thermo','',C('chaude',1.0)-0.2,'peau chaude'],['goutte','',C('humide',2.6)-0.3,'sèche ou en sueur']],{kicker:'SA PEAU',y:860}),
-(c,t,d)=>{planche(c,t,t,[['thermo','',0.2,'très chaud'],['confusion','',C('conscience',3.4)-0.4,'conscience altérée']],{kicker:'TRÈS ALARMANT',y:860});},
-(c,t,d)=>{const [B,b]=jardin(t);victime(b,t,600,1000,180,1);temoin(b,t,1120,1000,180,TEL(1120,1000,180,t));SOLEIL(b);show(c,B,{x:840,y:960,z:1.1});grade(c,t);
-  tag(c,'C’EST UNE URGENCE MÉDICALE',T1,clamp((t-C('urgence',1.0))/0.3),'rouge',38);tag(c,'APPELLE LE 112 SANS ATTENDRE',T2,clamp((t-C('appelle',2.4))/0.3),'vert',38);},
-(c,t,d)=>{const [B,b]=jardin(t);victime(b,t,600,1000,180,1);temoin(b,t,1120,1000,180,TEL(1120,1000,180,t));SOLEIL(b);show(c,B,{x:840,y:960,z:1.1});grade(c,t);bubble(c,W/2+40,1220,'IL A PASSÉ 3 H AU SOLEIL',clamp((t-C('decris',0.2)-0.4)/0.3));
-  tag(c,'DÉCRIS SYMPTÔMES ET CIRCONSTANCES',T1,clamp((t-C('decris',0.2))/0.3),'vert',34);},
-(c,t,d)=>{planche(c,t,t,[['gorgee','non',0.3,'pas « juste soif »']],{kicker:'NE CONFONDS PAS',y:820,s:1.8});tag(c,'CE N’EST PAS UNE SIMPLE SOIF',1250,clamp((t-C('soif',2.6))/0.3),'rouge',38);},
-(c,t,d)=>{planche(c,t,t,[['secours','oui',0.2,'consignes des secours'],['froid','oui',C('refroidissement',1.8)-0.3,'refroidissement']],{kicker:'SUIS IMMÉDIATEMENT',y:860});},
-(c,t,d)=>planche(c,t,t,[['soleil','non',C('evite',1.0)-0.2,'exposition prolongée'],['ombre','oui',C('evite',1.0)+0.8,'à l’ombre']],{kicker:'POUR PRÉVENIR',y:860}),
+sc2(R({hook:['quelqu’un faisait','un coup de chaleur','devant toi ?'],g:'visage',at:['saurais',0.6],ex:'peur',look:1,pre:vic(),cam:{x:800,y:1060,z:1.0},over:(c,t)=>chaleur(c,1020,600,1,t)})),
+sc2(R({g:'stopF',ex:'inquiet',look:1,pre:vic(),cam:{x:800,y:1060,z:1.0},tags:[['UNE JOURNÉE TRÈS CHAUDE','sombre','chaude',0.4],['IL SE COMPORTE BIZARREMENT','rouge','bizarrement',2.6]]})),
+sc2(R({ex:'inquiet',look:1,pre:vic(),cam:{x:800,y:1060,z:1.0},bul:[['vertige','','vertiges','vertiges',0.4],['vomir','','nausées','nausees',1.2],['confusion','','confusion','confusion',2.2]],tags:[['ÇA PEUT ANNONCER UN COUP DE CHALEUR','rouge','confusion',2.6,32]]})),
+sc2(R({g:(x,y,U)=>({to:[1020-0.1*132,1640-6.35*132-0.7*132],hand:'open',ang:-0.4}),ex:'concentre',look:1,pre:vic(),cam:{x:880,y:900,z:1.3},bul:[['thermo','','peau chaude','chaude',0.4],['goutte','','sèche ou humide','seche',1.4]],tags:[['SA PEAU PEUT ÊTRE','sombre','chaude',0.3]]})),
+sc2(R({ex:'inquiet',look:1,pre:vic(0.5,{ex:{eye:0.2,brow:0.2,mouth:0.2}}),cam:{x:800,y:1100,z:1.0},bul:[['thermo','','température très élevée','temperature',1.0],['confusion','','troubles de la conscience','conscience',2.6]],tags:[['TRÈS ALARMANT','rouge','temperature',1.0]]})),
+sc2(R({g:'tel',at:['appelle',1.8],tenir:{nom:'smartphone',s:0.006,ang:-0.3},ex:'peur',look:1,pre:vic(0.5),big:['112',PAL.vert,'appelle',1.8,120],tags:[['URGENCE MÉDICALE','rouge','urgence',0.6],['APPELLE LE 112 SANS ATTENDRE','vert','appelle',1.8]]})),
+sc2(R({g:'tel',tenir:{nom:'smartphone',s:0.006,ang:-0.3},ex:'parle',parle:true,look:1,pre:vic(0.5),tags:[['DÉCRIS LES SYMPTÔMES','vert','decris',0.4],['ET L’EXPOSITION À LA CHALEUR','vert','decris',1.8]]})),
+sc2(R({g:'stop',at:['soif',1.0],ex:'calme',look:1,pre:vic(0.5),bul:[['verre','non','pas juste la soif','soif',1.0]],tags:[['CE N’EST PAS UNE SIMPLE SOIF','rouge','soif',1.0]]})),
+sc2(R({g:'tel',tenir:{nom:'smartphone',s:0.006,ang:-0.3},ex:'concentre',look:1,pre:vic(0.5),bul:[['froid','oui','refroidissement','refroidissement',1.6]],tags:[['SUIS LES CONSIGNES DE REFROIDISSEMENT','vert','refroidissement',1.6]]})),
+sc2(R({who:{...HEROS2,shirt:[236,228,210],shirtD:[190,182,164]},ex:'rassure',bul:[['soleil','non','évite les fortes chaleurs','evite',0.8]],tags:[['POUR PRÉVENIR','sombre','evite',0.2],['ÉVITE LES LONGUES EXPOSITIONS','vert','evite',0.8]]})),
+sc2(R({x:560,k:0.6,turn:0.7,look:1,g:(x,y,U)=>({to:[1000,1300],hand:'open',ang:-0.3}),ex:'concentre',pre:(b,T)=>{b.save();b.translate(1050,1020);b.scale(1.3,1.3);ICO.ombre(b);b.restore();heros2(b,T,1020,1,{who:VICT,U:132,turn:0.6,look:-0.4,ex:{eye:0.4,brow:0.3,mouth:0.3}});},cam:{x:800,y:1120,z:1.05},tags:[['EN ATTENDANT LES SECOURS','sombre','xombre',0.2],['À L’OMBRE OU AU FRAIS','vert','xombre',1.0]]})),
+sc2(R({x:640,k:0.6,turn:0.7,look:1,g:(x,y,U)=>({to:[1000,1180+Math.sin(TNOW*3)*30],hand:'grip',ang:-0.3}),tenir:{nom:'linge',s:0.0045},ex:'concentre',pre:(b,T)=>heros2(b,T,1020,1,{who:VICT,U:132,turn:0.6,look:-0.4,ex:{eye:0.5,brow:0.2,mouth:0.2}}),cam:{x:820,y:1120,z:1.1},tags:[['RETIRE LES VÊTEMENTS SUPERFLUS','vert','xhumidifie',0.4],['HUMIDIFIE SA PEAU','vert','xhumidifie',1.8]]})),
 (c,t,d)=>fin(c,t,d,[['Vertiges, confusion, peau brûlante',PAL.rouge],['Urgence : 112 sans attendre',PAL.vert],['Décris les symptômes et la chaleur',PAL.vert],['Suis les consignes de refroidissement',PAL.vert]]),
 ];
 ICO.nausee2=ICO.nausee2||(c=>{_tete(c);c.fillStyle='#222';c.beginPath();c.arc(-24,4,7,0,TAU);c.arc(24,4,7,0,TAU);c.fill();c.strokeStyle='#5a9a3a';c.lineWidth=7;c.beginPath();c.moveTo(-26,36);c.quadraticCurveTo(-13,26,0,36);c.quadraticCurveTo(13,46,26,36);c.stroke();c.fillStyle='rgba(120,180,90,0.35)';c.beginPath();c.arc(0,10,72,0,TAU);c.fill();});

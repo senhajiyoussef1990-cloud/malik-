@@ -13,7 +13,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/morsures-griffures-piqures/morsure-serpent",
   "social": "Et si un serpent te mordait pendant une randonnée ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-10.json (EP034), placé en épisode 40 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-10.json (EP034), placé en épisode 40 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 4 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si un serpent te mordait pendant une randonnée ?"
@@ -44,6 +44,18 @@
   },
   {
    "voix": "Reste avec la victime et suis les instructions des secours jusqu’à leur arrivée."
+  },
+  {
+   "voix": "Note l’heure de la morsure et l’aspect du serpent, sans t’en approcher."
+  },
+  {
+   "voix": "Ne donne ni alcool, ni médicament à la victime sans l’avis des secours."
+  },
+  {
+   "voix": "Rassure la victime et aide-la à rester calme et immobile."
+  },
+  {
+   "voix": "En randonnée, porte des chaussures montantes et regarde où tu poses les pieds et les mains."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

@@ -566,3 +566,34 @@ function dansVoiture(b, T, cx, cy, s, o = {}){b.save();b.translate(cx, cy);b.sca
   b.fillStyle = 'rgba(30,40,55,0.9)';b.fillRect(0, -110, 150, 80);
   figure(b, 62, -38, 30, {look: o.look ?? 0.9, turn: o.turn ?? 0.6, ex: o.ex || {eye: 0.9, brow: 0.4, mouth: 0.2}, near: o.near || {to: [62 + 50, -38 + 40], hand: 'grip'}, far: {bend: -1}}, o.who || HEROS2);
   b.fillStyle = 'rgba(160,200,230,0.25)';b.fillRect(0, -110, 150, 80);b.restore();}
+/* ---------- STYLE 2 : scène décrite par des données ----------
+   sc2({env, amb, x, k, U, sol, who, g, gF, at, tenir, tenirF, ex, look, tilt, tr, turn, walk:[x0,x1,t0,t1],
+        cam:{x,y,z} | 'tete' | 'main' | 'jambe', zoom:[t0,t1], cible:['main'|'tete'|'torse'|'jambe'|[x,y], cle, def],
+        croix:[x,y,cle,def], bul:[[ico,etat,leg,cle,def],...], tags:[[txt,kind,cle,def,size],...], big:[txt,col,cle,def],
+        pre:(b,T,t)=>{}, post:(b,T,t,P)=>{}, over:(c,t,P)=>{} (repère monde), hud:(c,t,P)=>{} (écran)})
+   g / gF : nom d'un geste G2 (ou fonction) ; at : [cle, défaut] moment où le geste se met en place (sinon dès le début) */
+const EX2 = {peur: {eye: 1, brow: 1.1, mouth: 0.8}, douleur: {eye: 0.6, brow: 1.0, mouth: 0.5}, calme: {eye: 0.9, brow: 0.3, mouth: 0.15}, concentre: {eye: 0.8, brow: 0.6, mouth: 0.05},
+  rassure: {eye: 0.85, brow: 0.1, mouth: 0.4}, malade: {eye: 0.5, brow: 0.8, mouth: 0.3}, inquiet: {eye: 1, brow: 0.8, mouth: 0.3}, parle: {eye: 0.9, brow: 0.4, mouth: 0.45}};
+function geste2(g){return typeof g === 'function' ? g : (G2[g] || null);}
+function sc2(o){return (c, t, d) => {const [B, b] = o.env(t);if(o.pre)o.pre(b, t, d);
+  const kk = typeof o.k === 'function' ? o.k(t, d) : (o.k || 0);
+  const ta = o.at ? clamp((t - (C(o.at[0], o.at[1]) - 0.5)) / 0.5) : 1, ga = ease(ta);
+  let x = o.x ?? 620, walk = null, wa = 1;
+  if(o.walk){const [x0, x1, t0, t1] = o.walk, w = ease(seg(t, t0, t1));x = lerp(x0, x1, w);if(w > 0 && w < 1){walk = pas2(x, x0, o.U ?? S2.U);wa = Math.sin(Math.PI * w);}}
+  const gN = geste2(o.g), gF = geste2(o.gF);
+  const near = gN ? (xx, y, U) => mix2(G2.reposN(xx, y, U), gN(xx, y, U), ga) : null, far = gF ? (xx, y, U) => mix2(G2.reposF(xx, y, U), gF(xx, y, U), ga) : null;
+  const ex = typeof o.ex === 'string' ? EX2[o.ex] : (o.ex || EX2.calme);
+  const P = heros2(b, t, x, kk, {U: o.U, sol: o.sol, who: o.who, near, far, tenir: o.tenir && (ga > 0.5 || !o.at) ? o.tenir : null, tenirF: o.tenirF && (ga > 0.5 || !o.at) ? o.tenirF : null,
+    ex: o.parle ? {...ex, mouth: 0.3 + 0.25 * Math.sin(t * 9)} : ex, look: o.look ?? 0.6, tilt: o.tilt || 0, tr: o.tr || 0, turn: o.turn ?? (walk != null ? 0.3 : undefined), walk, walkAmp: wa, mirror: o.mirror});
+  if(o.post)o.post(b, t, P, d);if(o.amb)o.amb(b);
+  const pt = w => w === 'main' ? (P.main || [P.x + 0.8 * P.U, P.yNeck + 1.2 * P.U]) : w === 'tete' ? [P.x, P.yNeck - 0.75 * P.U] : w === 'torse' ? [P.x, P.yNeck + 1.4 * P.U] : w === 'jambe' ? [P.x + 0.3 * P.U, (o.sol ?? S2.SOL) - 1.3 * P.U] : w;
+  let cam = o.cam || {x: 760, y: 1060, z: 1.1};
+  if(typeof cam === 'string'){const q = pt(cam);cam = {x: q[0], y: q[1] + (cam === 'tete' ? 120 : 0), z: 2.0};}
+  if(o.zoom){const z = ease(seg(t, o.zoom[0], o.zoom[1]));const base = o.camBase || {x: 760, y: 1060, z: 1.1};cam = camAt(z, 1, base, cam, ease);}
+  if(o.hook){accroche(c, t, d, B, o.tr ? secoue2(cam, t, 3 * o.tr) : cam, o.hook);return;}
+  vue2(c, B, cam, () => {if(o.cible){const q = pt(o.cible[0]);cible2(c, q[0], q[1], o.cible[3] || 100, clamp((t - C(o.cible[1], o.cible[2])) / 0.3), t);}
+    if(o.croix)croix2(c, o.croix[0], o.croix[1], o.croix[4] || 100, clamp((t - C(o.croix[2], o.croix[3])) / 0.3));if(o.over)o.over(c, t, P);});
+  (o.bul || []).forEach(([ico, etat, leg, cle, def], i) => {const n = (o.bul || []).length;bulle2(c, ico, W - 200, n === 1 ? 820 : 620 + i * (n > 2 ? 300 : 380), n > 2 ? 0.62 : 0.78, clamp((t - C(cle, def)) / 0.3), etat, leg, t);});
+  if(o.big)gros2(c, o.big[0], 1290, clamp((t - C(o.big[2], o.big[3])) / 0.3), o.big[1] || PAL.vert, o.big[4] || 100);
+  (o.tags || []).forEach(([txt, kind, cle, def, size], i) => tag(c, txt, i ? T2 : T1, clamp((t - C(cle, def)) / 0.3), kind || 'vert', size || (txt.length > 26 ? 34 : 40)));
+  if(o.hud)o.hud(c, t, P);};}

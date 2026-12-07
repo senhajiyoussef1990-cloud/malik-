@@ -16,7 +16,7 @@
   "description": "Simulation éducative. Sources : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/fiches-pratiques/risques/les-principaux-risques-sanitaires/envenimations-terrestres-et-marines https://www.croix-rouge.fr/les-gestes-de-premiers-secours/les-piqures-dinsectes-danimaux-marins-ou-morsures https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/pour-un-ete-sans-soucis/article/pendant-l-ete-gare-aux-piqures-et-aux-morsures https://www.service-public.gouv.fr/particuliers/vosdroits/F33954?lang=fr",
   "social": "Et si une méduse te piquait pendant une baignade ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-11.json (EP036), placé en épisode 42 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-11.json (EP036), placé en épisode 42 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 1 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si une méduse te piquait pendant une baignade ?"
@@ -47,6 +47,9 @@
   },
   {
    "voix": "Pour éviter un nouvel accident, renonce à la baignade lorsque les méduses sont nombreuses."
+  },
+  {
+   "voix": "Sur une plage surveillée, demande aux sauveteurs s’il y a des méduses avant de te baigner."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

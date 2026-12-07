@@ -12,7 +12,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/themes/epilepsie/symptomes-diagnostic",
   "social": "Et si quelqu’un faisait une crise convulsive devant toi ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-07.json (EP025), placé en épisode 33 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-07.json (EP025), placé en épisode 33 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si quelqu’un faisait une crise convulsive devant toi ?"
@@ -43,6 +43,12 @@
   },
   {
    "voix": "Si elle respire normalement, les secours peuvent te guider pour la placer sur le côté."
+  },
+  {
+   "voix": "Desserre ce qui gêne autour de son cou, comme une cravate ou un col serré."
+  },
+  {
+   "voix": "Après la crise, la personne peut être confuse : parle-lui calmement et rassure-la."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

@@ -3,7 +3,8 @@
 </head><body><canvas id="c"></canvas>
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
-/* EP024 — « Et si un produit chimique éclaboussait ton œil ? » — Texte repris mot pour mot de kits-90s-lot-04.json (EP014), placé en épisode 24 ; fin de la série « … pour plus de conseils ». */
+/* EP024 — « Et si un produit chimique éclaboussait ton œil ? » — Texte repris mot pour mot de kits-90s-lot-04.json (EP014), placé en épisode 24 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute. */
+CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['éclaboussure','lésions','frotte','bandage','recouvre'].forEach(w=>RED_W.add(w));
 ['lave','lentilles','rinçage','tiède','paupières','aide','quinze','urgences','indique','produit'].forEach(w=>GREEN_W.add(w));
 function sdb(T,eau){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'sdb',T,{eau,eauY:1030});return [B,b];}
@@ -16,20 +17,23 @@ function oeilAnime(c,cx,cy,s,T,o={}){c.save();c.translate(cx,cy);c.scale(s,s);c.
   const lx=o.look?Math.sin(T*1.7)*90:0,ly=o.look?Math.cos(T*1.1)*40:0;c.fillStyle='#5a7a4a';c.beginPath();c.arc(lx,ly,76,0,TAU);c.fill();c.fillStyle='#111';c.beginPath();c.arc(lx,ly,36,0,TAU);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(lx+20,ly-20,14,0,TAU);c.fill();
   if(o.eau){c.fillStyle='rgba(140,200,255,0.35)';c.fillRect(-200,-160,400,320);}c.restore();c.strokeStyle='#3a2a22';c.lineWidth=14;c.beginPath();c.moveTo(-200,0);c.quadraticCurveTo(0,-160,200,0);c.quadraticCurveTo(0,160,-200,0);c.stroke();
   if(o.eau){c.fillStyle='rgba(140,200,255,0.9)';for(let i=0;i<5;i++){const y=((T*300+i*80)%400)-260;c.beginPath();c.arc(-120+i*10,y,10,0,TAU);c.fill();}c.fillStyle='#c8ced4';c.fillRect(-180,-330,140,40);c.fillStyle='rgba(140,200,255,0.9)';c.fillRect(-140,-290,24,150);}c.restore();}
+const E=T=>sdb(T,TNOW>0&&ROBI),A=b=>ambiance(b,[LAMPE(760,300,1.15),LAMPE(500,1000,0.5,900)],'#6a6e74');let ROBI=false;
+const oeil=(x,y,U)=>({to:[x+0.35*U,y-0.75*U],hand:'open',ang:-2.2}),lavabo=(x,y,U)=>({to:[800,1050],hand:'open',ang:0.5}),lavaboF=(x,y,U)=>({to:[760,1060],hand:'open',ang:0.2,bend:-1});
+const R=(o)=>Object.assign({env:T=>{ROBI=!!o.robi;return sdb(T,ROBI);},amb:A,U:150,sol:1700},o);
 const SCENES=[
-(c,t,d)=>{const [B,b]=sdb(t,false);const k=ease(seg(t,0.4,1.0));const E=oeilMal(b,t,420,760,200,k);LUM(b);const cam=camAt(t,d,{x:600,y:960,z:1.1},{x:620,y:940,z:1.2});accroche(c,t,d,B,cam,['un produit chimique','éclaboussait ton œil ?']);c.save();camXf(c,cam);gicle(c,E,seg(t,0,0.5),t);c.restore();},
-(c,t,d)=>{const [B,b]=sdb(t,false);const k=ease(seg(t,C('eclab',1.6)-0.1,C('eclab',1.6)+0.4));const E=oeilMal(b,t,420,760,200,k);LUM(b);const cam={x:620,y:800,z:1.35};show(c,B,cam);grade(c,t);c.save();camXf(c,cam);gicle(c,E,seg(t,C('eclab',1.6)-0.6,C('eclab',1.6)+0.1),t);c.restore();
-  tag(c,'EN FAISANT LE MÉNAGE',T1,clamp((t-0.1)/0.3),'sombre',40);tag(c,'UNE ÉCLABOUSSURE DANS L’ŒIL',T2,clamp((t-C('eclab',1.6))/0.3),'rouge',38);},
-(c,t,d)=>{planche(c,t,t,[['flacon','',0.2,'liquides ménagers'],['horloge','',C('minutes',2.6)-0.4,'en quelques minutes']],{kicker:'DES LÉSIONS RAPIDES',y:860});},
-(c,t,d)=>planche(c,t,t,[['oeil','non',C('frotte',0.2)-0.1,'ne frotte pas'],['savon','oui',C('frotte',0.2)+1.0,'mains lavées'],['lentille','oui',C('lentilles',2.4)-0.2,'sans lentilles']],{kicker:'D’ABORD',cols:3,s:0.95,y:880}),
-(c,t,d)=>{darkBg(c);kicker(c,'IMMÉDIATEMENT',300,1);oeilAnime(c,W/2,900,1.6,t,{eau:t>C('rincage',1.6)-0.4});grade(c,t,{vig:0.45});
-  tag(c,'RINÇAGE ABONDANT ET DOUX',1250,clamp((t-C('rincage',1.6))/0.3),'vert',40);tag(c,'À L’EAU TIÈDE',1340,clamp((t-C('tiede',3.0))/0.3),'vert',44);},
-(c,t,d)=>planche(c,t,t,[['oeil','oui',C('paupieres',0.8)-0.3,'paupières ouvertes'],['famille','oui',C('aide',2.6)-0.3,'demande de l’aide']],{kicker:'PENDANT LE RINÇAGE',y:860}),
-(c,t,d)=>{darkBg(c);kicker(c,'AU MOINS 15 MINUTES',300,1);oeilAnime(c,W/2,900,1.6,t,{eau:true,look:t>C('directions',3.0)-0.5});picto(c,'minuterie',W/2+330,620,0.6,clamp((t-C('quinze',1.0))/0.3),'oui');grade(c,t,{vig:0.45});
-  tag(c,'REGARDE DANS DIFFÉRENTES DIRECTIONS',1250,clamp((t-C('directions',3.0))/0.3),'vert',34);},
-(c,t,d)=>{planche(c,t,t,[['bandage','non',0.3,'pas de bandage']],{kicker:'APRÈS LE RINÇAGE',y:820,s:1.8});tag(c,'NE RECOUVRE PAS TON ŒIL',1250,clamp((t-C('bandage',1.4))/0.3),'rouge',40);},
-(c,t,d)=>{planche(c,t,t,[['hopital','oui',C('urgences',2.0)-0.3,'urgences ophtalmologiques']],{kicker:'ENSUITE, SANS ATTENDRE',y:820,s:1.8});tag(c,'RENDS-TOI AUX URGENCES',1250,clamp((t-C('urgences',2.0))/0.3),'vert',42);},
-(c,t,d)=>{planche(c,t,t,[['flacon','oui',C('produit',1.6)-0.3,'le produit projeté']],{kicker:'AU MÉDECIN',y:820,s:1.8});tag(c,'DIS QUEL PRODUIT C’ÉTAIT',1250,clamp((t-C('produit',1.6))/0.3),'vert',42);},
+sc2(R({hook:['un produit chimique','éclaboussait ton œil ?'],g:'visage',at:['saurais',0.6],ex:{eye:0.2,brow:1.1,mouth:0.8},tr:0.5,tenirF:{nom:'flacon',s:0.005},gF:'poitrineF',cam:{x:740,y:1000,z:1.0}})),
+sc2(R({g:'visage',ex:{eye:0.2,brow:1.1,mouth:0.7},tr:0.4,tenirF:{nom:'flacon',s:0.005},gF:'poitrineF',cam:'tete',zoom:[0.3,1.4],cible:['tete','eclab',0.6,110],tags:[['UNE ÉCLABOUSSURE DANS L’ŒIL','rouge','eclab',0.6]]})),
+sc2(R({g:'visage',ex:{eye:0.3,brow:1.0,mouth:0.5},bul:[['flacon','','liquides ménagers','minutes',1.0],['horloge','','en quelques minutes','minutes',2.0]],tags:[['DES LÉSIONS RAPIDES','rouge','minutes',1.2]]})),
+sc2(R({g:(x,y,U)=>({to:[x+0.4*U,y+1.6*U],hand:'open',ang:-0.6}),gF:(x,y,U)=>({to:[x-0.4*U,y+1.6*U],hand:'open',ang:-2.5,bend:-1}),ex:{eye:0.3,brow:0.8,mouth:0.2},tilt:0.1,cam:{x:740,y:1000,z:1.2},bul:[['oeil','non','ne frotte pas','frotte',0.3],['savon','oui','mains lavées','lentilles',1.8],['lentille','oui','retire tes lentilles','lentilles',2.6]],tags:[['D’ABORD','sombre','frotte',0.2]]})),
+sc2(R({robi:true,g:lavabo,gF:lavaboF,ex:{eye:0.3,brow:0.6,mouth:0.1},look:0.4,tilt:0.3,cam:{x:740,y:960,z:1.25},tags:[['RINÇAGE ABONDANT ET DOUX','vert','rincage',0.6],['À L’EAU TIÈDE','vert','tiede',2.0]]})),
+sc2(R({robi:true,g:lavabo,gF:oeil,ex:{eye:0.8,brow:0.6,mouth:0.1},look:0.4,tilt:0.3,cam:'tete',zoom:[0.2,1.0],cible:['tete','paupieres',0.8,100],bul:[['famille','oui','demande de l’aide','aide',2.6]],tags:[['MAINTIENS LES PAUPIÈRES OUVERTES','vert','paupieres',0.8]]})),
+sc2(R({robi:true,g:lavabo,gF:oeil,ex:{eye:0.8,brow:0.5,mouth:0.1},look:0,tilt:0.3,cam:{x:740,y:960,z:1.25},bul:[['minuterie','oui','au moins 15 minutes','quinze',1.6]],hud:(c,t)=>{},tags:[['AU MOINS 15 MINUTES','vert','quinze',1.6],['REGARDE DANS DIFFÉRENTES DIRECTIONS','vert','directions',3.4]]})),
+sc2(R({g:'stop',at:['bandage',1.0],ex:'calme',bul:[['bandage','non','pas de bandage','bandage',1.0]],tags:[['APRÈS LE RINÇAGE','sombre','saurais',0.2],['NE RECOUVRE PAS TON ŒIL','rouge','bandage',1.0]]})),
+sc2(R({walk:[560,820,0.6,2.4],g:'pointe',at:['urgences',2.0],ex:'inquiet',look:1,cam:{x:760,y:1000,z:1.05},bul:[['hopital','oui','urgences ophtalmo','urgences',2.0]],tags:[['ENSUITE, SANS ATTENDRE','sombre','urgences',1.0],['RENDS-TOI AUX URGENCES','vert','urgences',2.0]]})),
+sc2(R({g:'telDevant',gF:'poitrineF',tenir:{nom:'flacon',s:0.0055},tenirF:null,ex:'parle',parle:true,cam:{x:740,y:1000,z:1.2},cible:['main','produit',1.4,80],tags:[['AU MÉDECIN','sombre','saurais',0.2],['DIS QUEL PRODUIT C’ÉTAIT','vert','produit',1.4]]})),
+sc2(R({robi:true,k:0.25,g:lavabo,gF:(x,y,U)=>({to:[x+0.2*U,y-0.4*U],hand:'open',ang:-2.0}),ex:{eye:0.4,brow:0.6,mouth:0.1},look:0.6,tilt:0.55,cam:{x:740,y:980,z:1.25},bul:[['oeil','oui','œil touché vers le bas','xseul',1.4]],tags:[['TU ES SEUL ?','sombre','xseul',0.3],['L’ŒIL TOUCHÉ VERS LE BAS','vert','xseul',2.4]]})),
+sc2(R({g:'stop',at:['xcollyre',0.8],ex:'calme',bul:[['goutte','non','pas de collyre','xcollyre',0.8]],tags:[['AUCUN PRODUIT DANS L’ŒIL','rouge','xcollyre',0.8],['SANS AVIS MÉDICAL','jaune','xcollyre',2.2]]})),
+sc2(R({g:'poitrine',tenir:{nom:'flacon',s:0.0055},ex:'calme',post:(b,T,P)=>{b.save();b.strokeStyle='#cfe8f6';b.lineWidth=7;b.fillStyle='rgba(200,230,250,0.35)';const y=P.yNeck-0.78*P.U;b.beginPath();b.roundRect(P.x-0.62*P.U,y-0.18*P.U,1.24*P.U,0.36*P.U,0.15*P.U);b.fill();b.stroke();b.restore();},cam:{x:740,y:980,z:1.25},bul:[['lunettes','oui','lunettes de protection','xlunettes',1.0]],tags:[['POUR ÉVITER L’ACCIDENT','sombre','xlunettes',0.3],['PORTE DES LUNETTES DE PROTECTION','vert','xlunettes',1.4]]})),
 (c,t,d)=>fin(c,t,d,[['Ne frotte pas, retire tes lentilles',PAL.rouge],['Rince à l’eau tiède, 15 min minimum',PAL.vert],['Pas de bandage sur l’œil',PAL.rouge],['Urgences ophtalmo + nom du produit',PAL.vert]]),
 ];
 

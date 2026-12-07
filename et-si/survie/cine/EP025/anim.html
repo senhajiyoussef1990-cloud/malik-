@@ -3,7 +3,8 @@
 </head><body><canvas id="c"></canvas>
 <script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
 <script>
-/* EP025 — « Et si tu recevais une capsule de lave-vaisselle dans la bouche ? » — Texte repris mot pour mot de kits-90s-lot-04.json (EP015), placé en épisode 25 ; fin de la série « … pour plus de conseils ». */
+/* EP025 — « Et si tu recevais une capsule de lave-vaisselle dans la bouche ? » — Texte repris mot pour mot de kits-90s-lot-04.json (EP015), placé en épisode 25 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute. */
+CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['irritante','vomir','détresse','convulsions','connaissance'].forEach(w=>RED_W.add(w));
 ['nettoie','gant','gorgées','centre','antipoisons','070','245','prépare','112','portée'].forEach(w=>GREEN_W.add(w));
 function cuisine(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'cuisine',T,{plaques:false});
@@ -12,18 +13,21 @@ function cuisine(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'cuisine'
 const AMB=b=>ambiance(b,[LAMPE(735,500,1.1),LAMPE(500,900,0.6,900)],'#6a6a72');
 function capsule(b,x,y,s){b.save();b.translate(x,y);b.scale(s,s);ICO.capsule(b);b.restore();}
 function enfant(b,T,x,y,u,k){const M=[x+0.95*u,y-0.25*u];acteur(b,'enfant',x,y,u,{look:0.8,ex:{eye:0.9,brow:0.1,mouth:0.3},near:{to:[lerp(x+1.1*u,M[0],k),lerp(y+0.9*u,M[1],k)],hand:'grip',ang:-1.2},far:{bend:-1}});return [lerp(x+1.15*u,M[0]+0.12*u,k),lerp(y+0.85*u,M[1]-0.05*u,k)];}
+const E=T=>cuisine(T),A=b=>AMB(b);
+function petit(b,T,x,k=0,o={}){return heros2(b,T,x,k,{who:PERSOS.enfant,U:78,turn:0.7,look:-0.8,ex:o.ex||{eye:0.9,brow:0.5,mouth:0.3},ombre:true});}
 const SCENES=[
-(c,t,d)=>{const [B,b]=cuisine(t);const k=ease(seg(t,0.3,1.2));const H=enfant(b,t,640,1180,120,k);capsule(b,H[0],H[1],0.3);AMB(b);accroche(c,t,d,B,camAt(t,d,{x:600,y:980,z:1.15},{x:620,y:1010,z:1.25}),['tu recevais une capsule','de lave-vaisselle','dans la bouche ?']);},
-(c,t,d)=>{planche(c,t,t,[['capsule','',0.2,'détergent concentré']],{kicker:'UNE CAPSULE DE LAVE-VAISSELLE',y:820,s:1.8});tag(c,'TRÈS IRRITANTE',1250,clamp((t-C('irritante',2.6))/0.3),'rouge',46);},
-(c,t,d)=>{planche(c,t,t,[['vomir','non',0.3,'ne le fais pas vomir']],{kicker:'S’IL EN A AVALÉ',y:820,s:1.8});tag(c,'NE CHERCHE PAS À LE FAIRE VOMIR',1250,clamp((t-C('vomir',1.8))/0.3),'rouge',36);},
-(c,t,d)=>planche(c,t,t,[['bouche','oui',C('bouche',1.0)-0.3,'sa bouche'],['gant','oui',C('gant',3.0)-0.3,'gant humide']],{kicker:'NETTOIE SOIGNEUSEMENT',y:860}),
-(c,t,d)=>{planche(c,t,t,[['gorgee','oui',C('gorgees',3.0)-0.4,'1 ou 2 petites gorgées']],{kicker:'CONSCIENT ET AVALE NORMALEMENT ?',y:820,s:1.8});},
-(c,t,d)=>planche(c,t,t,[['pharmacien','oui',0.2,'un médecin'],['antipoison','oui',C('centre',1.6)-0.3,'Centre Antipoisons']],{kicker:'CONTACTE',y:860}),
-(c,t,d)=>{planche(c,t,t,[['antipoison','oui',0.2,'Centre Antipoisons']],{kicker:'EN BELGIQUE',y:820,s:1.8});c.save();c.font='900 84px M';c.fillStyle=PAL.etsi;c.textAlign='center';c.globalAlpha=clamp((t-C('numero',1.4))/0.3);c.fillText('070 245 245',W/2,1250);c.restore();},
-(c,t,d)=>planche(c,t,t,[['capsule','oui',C('nom',0.8)-0.2,'nom du produit'],['gorgee','oui',C('quantite',2.4)-0.3,'quantité avalée']],{kicker:'PRÉPARE',y:860}),
-(c,t,d)=>{planche(c,t,t,[['poumons','',C('respiratoire',1.4)-0.3,'respiration'],['vertige','',2.4,'convulsions'],['bebeKO','',3.2,'inconscience']],{kicker:'SIGNES GRAVES',cols:3,s:0.95,y:880});tag(c,'APPELLE LE 112',1250,clamp((t-C('appelle',4.6))/0.3),'vert',46);},
-(c,t,d)=>{const [B,b]=cuisine(t);const k=ease(seg(t,0.2,1.2));const P=[lerp(880,1000,k),lerp(1000,560,k)];acteur(b,'heros',640,760,200,{look:0.9,ex:{eye:0.8,brow:0.2,mouth:0.1},near:{to:P,hand:'grip',ang:-1.4},far:{bend:-1}});capsule(b,P[0]+20,P[1]-30,0.45);AMB(b);
-  show(c,B,{x:800,y:900,z:1.1});grade(c,t);tag(c,'RANGE LES CAPSULES EN HAUT',T1,clamp((t-0.4)/0.3),'vert',38);tag(c,'HORS DE PORTÉE DES ENFANTS',T2,clamp((t-C('portee',2.2))/0.3),'vert',38);},
+sc2({env:E,amb:A,hook:['tu recevais une capsule','de lave-vaisselle','dans la bouche ?'],g:'visage',at:['saurais',0.8],ex:'peur',tr:0.3,post:(b,T)=>petit(b,T,980,0,{ex:{eye:0.9,brow:0.8,mouth:0.6}}),pre:(b)=>capsule(b,1150,1150,1),cam:{x:800,y:1060,z:1.0}}),
+sc2({env:E,amb:A,g:'poitrine',tenir:{nom:'capsule',s:0.0055},ex:'inquiet',cam:{x:740,y:1000,z:1.25},cible:['main','irritante',1.4,80],tags:[['DÉTERGENT CONCENTRÉ','sombre','saurais',0.2],['TRÈS IRRITANT','rouge','irritante',1.4]]}),
+sc2({env:E,amb:A,x:560,g:'stop',at:['vomir',1.2],ex:'inquiet',look:1,post:(b,T)=>petit(b,T,960),cam:{x:760,y:1080,z:1.1},bul:[['vomir','non','ne le fais pas vomir','vomir',1.2]],tags:[['S’IL EN A AVALÉ','sombre','saurais',0.2],['NE CHERCHE PAS À LE FAIRE VOMIR','rouge','vomir',1.2]]}),
+sc2({env:E,amb:A,x:620,k:0.6,g:(x,y,U)=>({to:[x+1.4*U,y+0.9*U+Math.sin(TNOW*5)*0.05*U],hand:'grip',ang:-0.3}),tenir:{nom:'gant',s:0.0045},ex:'concentre',look:1,post:(b,T)=>petit(b,T,900),cam:{x:760,y:1150,z:1.2},bul:[['gant','oui','gant humide','gant',2.4]],tags:[['NETTOIE SOIGNEUSEMENT SA BOUCHE','vert','bouche',0.6]]}),
+sc2({env:E,amb:A,x:620,k:0.6,g:(x,y,U)=>({to:[x+1.4*U,y+0.8*U],hand:'grip',ang:-0.6}),tenir:{nom:'gorgee',s:0.0045},ex:'rassure',look:1,post:(b,T)=>petit(b,T,900,0,{ex:{eye:0.9,brow:0.2,mouth:0.2}}),cam:{x:760,y:1150,z:1.2},bul:[['gorgee','oui','1 ou 2 petites gorgées','gorgees',2.4]],tags:[['CONSCIENT ET AVALE NORMALEMENT ?','sombre','saurais',0.2],['QUELQUES GORGÉES D’EAU','vert','gorgees',2.4]]}),
+sc2({env:E,amb:A,g:'tel',at:['saurais',0.3],tenir:{nom:'smartphone',s:0.006,ang:-0.3},ex:'parle',parle:true,post:(b,T)=>petit(b,T,980),bul:[['pharmacien','oui','un médecin','saurais',0.6],['antipoison','oui','Centre Antipoisons','centre',1.6]],tags:[['CONTACTE','vert','saurais',0.2]]}),
+sc2({env:E,amb:A,g:'tel',tenir:{nom:'smartphone',s:0.006,ang:-0.3},ex:'parle',parle:true,big:['070 245 245',PAL.vert,'numero',1.8,96],tags:[['EN BELGIQUE','sombre','saurais',0.2],['CENTRE ANTIPOISONS','vert','numero',1.8]]}),
+sc2({env:E,amb:A,g:'tel',tenir:{nom:'smartphone',s:0.006,ang:-0.3},gF:'poitrineF',tenirF:{nom:'capsule',s:0.005},ex:'parle',parle:true,cam:{x:740,y:1000,z:1.2},bul:[['capsule','oui','nom du produit','nom',1.0],['balance','oui','quantité avalée','quantite',2.0]],tags:[['PRÉPARE CES INFOS','vert','nom',0.8]]}),
+sc2({env:E,amb:A,g:'tel',at:['appelle',3.4],tenir:{nom:'smartphone',s:0.006,ang:-0.3},ex:'peur',tr:0.3,post:(b,T)=>petit(b,T,980,0,{ex:{eye:0.2,brow:0.8,mouth:0.4}}),bul:[['poumons','','détresse respiratoire','respiratoire',0.6],['vertige','','convulsions','respiratoire',1.6],['bebeKO','','inconscience','respiratoire',2.6]],big:['112',PAL.vert,'appelle',3.4,120],tags:[['SIGNES GRAVES','rouge','respiratoire',0.4]]}),
+sc2({env:E,amb:A,pre:(b,T)=>{b.fillStyle='#8a6a4a';b.fillRect(900,380,320,260);b.fillStyle='#6a4a32';b.fillRect(910,390,300,240);},x:760,g:(x,y,U)=>({to:[980,520],hand:'grip',ang:-0.6}),at:['portee',1.0],tenir:{nom:'capsule',s:0.005},ex:'calme',look:1,post:(b,T)=>petit(b,T,1180),cam:{x:860,y:960,z:1.05},cible:[[1060,510],'portee',1.4,160],tags:[['HORS DE PORTÉE DES ENFANTS','vert','portee',1.0]]}),
+sc2({env:E,amb:A,x:620,k:0.6,g:(x,y,U)=>({to:[x+1.4*U,y+0.3*U],hand:'grip',ang:-1.2}),tenir:{nom:'rincage',s:0.004},ex:'concentre',look:1,post:(b,T)=>petit(b,T,900,0,{ex:{eye:0.2,brow:0.6,mouth:0.3}}),cam:{x:760,y:1120,z:1.2},bul:[['minuterie','oui','15 minutes','xyeux',2.0]],tags:[['ÇA A TOUCHÉ SES YEUX ?','sombre','xyeux',0.3],['RINCE À L’EAU TIÈDE, 15 MIN','vert','xyeux',2.0]]}),
+sc2({env:E,amb:A,pre:(b,T)=>{b.fillStyle='#8a6a4a';b.fillRect(900,380,320,260);b.fillStyle='#6a4a32';b.fillRect(910,390,300,240);},x:760,g:(x,y,U)=>({to:[980,520],hand:'grip',ang:-0.6}),at:['xboite',0.6],tenir:{nom:'emballage',s:0.0055},ex:'calme',look:1,cam:{x:860,y:980,z:1.05},croix:[1150,1150,'xboite',2.6,90],tags:[['BOÎTE FERMÉE, EN HAUTEUR','vert','xboite',0.6],['JAMAIS SUR LE PLAN DE TRAVAIL','rouge','xboite',2.6]]}),
 (c,t,d)=>fin(c,t,d,[['Ne le fais pas vomir',PAL.rouge],['Bouche nettoyée, 1-2 gorgées d’eau',PAL.vert],['Antipoisons : 070 245 245',PAL.vert],['Détresse, convulsions, inconscience : 112',PAL.rouge]]),
 ];
 

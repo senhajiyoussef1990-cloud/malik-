@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/pathologies/deshydratation",
   "social": "Et si tu te déshydratais gravement ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-08.json (EP029), placé en épisode 35 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-08.json (EP029), placé en épisode 35 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu te déshydratais gravement ?"
@@ -41,6 +41,15 @@
   },
   {
    "voix": "Sois particulièrement vigilant auprès des personnes âgées et des jeunes enfants."
+  },
+  {
+   "voix": "Bois par petites gorgées régulières plutôt qu’une grande quantité d’un coup."
+  },
+  {
+   "voix": "Évite l’alcool, qui accentue la perte d’eau."
+  },
+  {
+   "voix": "Lors d’efforts par forte chaleur, prévois de l’eau et fais des pauses à l’ombre."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

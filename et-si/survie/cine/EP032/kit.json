@@ -12,7 +12,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/themes/asthme-adulte/asthme-traitement/asthme-exacerbation",
   "social": "Et si ta crise d’asthme devenait grave ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-06.json (EP024), placé en épisode 32 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-06.json (EP024), placé en épisode 32 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si ta crise d’asthme devenait grave ?"
@@ -43,6 +43,12 @@
   },
   {
    "voix": "Demande à ton médecin un plan écrit et vérifie régulièrement ta technique d’inhalation."
+  },
+  {
+   "voix": "Assieds-toi bien droit et essaie de respirer calmement ; ne t’allonge pas."
+  },
+  {
+   "voix": "Évite ce qui déclenche tes crises, comme la fumée de tabac."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

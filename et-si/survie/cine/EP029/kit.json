@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/themes/entorse-cheville/bons-reflexes-que-faire",
   "social": "Et si tu te tordais la cheville ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-05.json (EP019), placé en épisode 29 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-05.json (EP019), placé en épisode 29 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu te tordais la cheville ?"
@@ -38,6 +38,15 @@
   },
   {
    "voix": "Même une entorse peut nécessiter un examen et une rééducation. Ne néglige pas une douleur persistante."
+  },
+  {
+   "voix": "Les premiers jours, évite de forcer sur ta cheville et limite la marche."
+  },
+  {
+   "voix": "N’applique pas de chaleur sur la zone gonflée pendant les premiers jours."
+  },
+  {
+   "voix": "Avant de reprendre le sport, attends que la douleur ait disparu et reprends progressivement."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

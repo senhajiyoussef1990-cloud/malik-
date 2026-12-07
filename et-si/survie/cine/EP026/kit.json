@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.centreantipoisons.be/sites/default/files/imce/AGC%20folder%20FR%20DEF.pdf",
   "social": "Et si ton enfant avalait un produit toxique ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-04.json (EP016), placé en épisode 26 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-04.json (EP016), placé en épisode 26 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si ton enfant avalait un produit toxique ?"
@@ -41,6 +41,12 @@
   },
   {
    "voix": "Si l’enfant présente des signes graves comme une perte de connaissance, appelle le 112."
+  },
+  {
+   "voix": "Retire doucement de sa bouche ce qu’il reste du produit, sans le faire vomir."
+  },
+  {
+   "voix": "Range les produits ménagers en hauteur, dans leur emballage d’origine, jamais dans une bouteille de boisson."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

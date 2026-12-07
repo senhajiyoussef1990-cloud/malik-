@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/urgence/pathologies/surdite-soudaine-que-faire",
   "social": "Et si tu perdais soudainement l’audition ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-09.json (EP032), placé en épisode 38 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-09.json (EP032), placé en épisode 38 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 4 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu perdais soudainement l’audition ?"
@@ -41,6 +41,18 @@
   },
   {
    "voix": "Une prise en charge précoce est importante car certaines pertes auditives peuvent devenir définitives."
+  },
+  {
+   "voix": "N’introduis aucun objet dans ton oreille, comme un coton-tige, pour essayer de la déboucher."
+  },
+  {
+   "voix": "Ne mets pas de gouttes dans ton oreille sans avis médical."
+  },
+  {
+   "voix": "En attendant la consultation, évite les endroits très bruyants."
+  },
+  {
+   "voix": "Note l’heure du début des symptômes pour la signaler au médecin."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

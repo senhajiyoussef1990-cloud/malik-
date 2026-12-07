@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.centreantipoisons.be/tox-infos/tablettes-pour-le-lave-vaisselle/",
   "social": "Et si tu recevais une capsule de lave-vaisselle dans la bouche ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-04.json (EP015), placé en épisode 25 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-04.json (EP015), placé en épisode 25 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si tu recevais une capsule de lave-vaisselle dans la bouche ?"
@@ -41,6 +41,12 @@
   },
   {
    "voix": "Conserve les capsules hors de portée des enfants."
+  },
+  {
+   "voix": "Si le produit a touché ses yeux, rince-les abondamment à l’eau tiède pendant quinze minutes."
+  },
+  {
+   "voix": "Range les capsules dans leur boîte fermée, en hauteur, et n’en laisse jamais traîner une sur le plan de travail."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."

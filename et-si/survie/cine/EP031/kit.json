@@ -10,7 +10,7 @@
   "description": "Simulation éducative. Source : https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/que-faire-quand-consulter",
   "social": "Et si ton bébé avait une diarrhée importante ? #EtSi #Prevention"
  },
- "note": "Texte repris mot pour mot de kits-90s-lot-05.json (EP021), placé en épisode 31 ; fin de la série « … pour plus de conseils ».",
+ "note": "Texte repris mot pour mot de kits-90s-lot-05.json (EP021), placé en épisode 31 ; fin de la série « … pour plus de conseils ». Ajout validé le 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute.",
  "scenes": [
   {
    "voix": "Et si ton bébé avait une diarrhée importante ?"
@@ -38,6 +38,12 @@
   },
   {
    "voix": "N’attends pas si son état se dégrade. Appelle le 112 en cas de signes graves."
+  },
+  {
+   "voix": "Ne donne pas de médicament contre la diarrhée à un bébé sans avis médical."
+  },
+  {
+   "voix": "Lave-toi soigneusement les mains après chaque change."
   },
   {
    "voix": "Maintenant, tu sais quoi faire. Mais tes proches le savent-ils ? Partage cette vidéo et abonne-toi pour plus de conseils."
