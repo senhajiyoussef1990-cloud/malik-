@@ -6,7 +6,7 @@ const D = __dirname, FPS = 30, args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
 const ep = path.resolve(D, opt('--ep', '../ep01_les_immortels')), nomEp = path.basename(ep);
 const stills = opt('--images') ? opt('--images').split(',').map(Number) : null, NP = +opt('--pages', 3);
-const SCRIPTS = ['commun.js', 'tardigrade.js', 'decor_mousse.js', 'axolotl.js', 'decor_canal.js', 'grenouille.js', 'decor_foret.js', 'rat_taupe.js', 'decor_tunnel.js', 'requin.js', 'decor_arctique.js', 'meduse.js', 'decor_nuit.js', 'mise_en_scene.js', 'gags.js', 'ouverture.js', 'kevin_intro.js', 'episode1.js'];
+const SCRIPTS = ['commun.js', 'tardigrade.js', 'decor_mousse.js', 'axolotl.js', 'decor_canal.js', 'grenouille.js', 'decor_foret.js', 'rat_taupe.js', 'decor_tunnel.js', 'requin.js', 'decor_arctique.js', 'meduse.js', 'decor_nuit.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'ouverture.js', 'kevin_intro.js', 'episode1.js'];
 const EPJ = fs.readFileSync(path.join(ep, 'voix/episode.json'), 'utf8');
 const police = fs.readFileSync(path.join(D, 'fonts/Montserrat.ttf')).toString('base64');
 async function page(b) {

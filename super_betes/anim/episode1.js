@@ -110,6 +110,16 @@ function secSandrine() {
   const cam = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.masque - .2, ...tete], [T.cambr + .6, ...moyen], [D('s6_01'), ...LARGE], [T.etS, ...moyen], [T.gele, ...proche],
   [D('s6_02') + .5, ...moyen], [T.glacon, ...tete], [D('s6_03'), ...proche], [T.sorbet, ...moyen], [D('s6_04'), ...LARGE], [T.printemps, 0, 0, 1.1], [T.battre, ...tete], [T.saute - .3, ...LARGE],
   [T.cafes, ...moyen], [D('s6_06'), ...V(FX - 200, FY - 200, 1.35)], [D('s6_07'), ...proche], [T.six, ...moyen]];
+  const JEU = [
+    ...actions('s6_00', [['numero', .8, 'take'], ['sandrine', 1.6, 'fier', { e: 'eclair' }], ['grenouille', 1.2, 'oui'], ['alaska', 1.4, 'tremble', { e: 'froid' }], ['masque', 1.4, 'penche', { a: .14 }], ['cambrioleuse', 1.4, 'regarde', { r: [.6, -.1], e: 'sueur' }], ['cambriole', 1.6, 'non'], ['look', 1.8, 'danse']]),
+    ...actions('s6_01', [['hiver', 1.5, 'tremble', { e: 'froid' }], ['oiseaux', 1.8, 'regarde', { r: [.4, -.6] }], ['soleil', 1, 'hop'], ['ours', .8, 'take', { e: '?' }], ['dormir', 1.6, 'dort'], ['sandrine', 1, 'take', { e: '?' }, 1], ['feuilles', 1.6, 'retrecit', { regard: [0, -.6] }]]),
+    ...actions('s6_02', [['non', 1.2, 'non'], ['vrai', 1.4, 'tremble'], ['opinions', 2.4, 'boude']]),
+    ...actions('s6_03', [['astuce', 1.2, 'emote', { e: '?' }], ['sucre', 2, 'regarde', { r: [0, -.6], e: 'coeurs' }], ['sorbet', 1.6, 'emote', { e: 'eclair' }], ['rancunier', 2, 'boude']]),
+    ...actions('s6_04', [['mois', 2.2, 'dort'], ['printemps', 1.5, 'emote', { e: 'notes' }]]),
+    ...actions('s6_05', [['coeur', 1.2, 'take'], ['seul', 1.4, 'emote', { e: 'coeurs' }], ['respire', 1.4, 'gonfle'], ['cligne', .5, 'clin'], ['amoureux', 2.2, 'danse', { e: 'coeurs' }], ['rancune', 1.4, 'fier'], ['sequelle', 1, 'oui'], ['toi', 1, 'regarde', { r: [-.12, .25] }], ['cafes', 2.4, 'rire']]),
+    ...actions('s6_06', [['pouvoir', 1.2, 'emote', { e: '?' }], ['congelerais', 1.4, 'tremble', { e: 'froid' }], ['reveillerais', 1.2, 'hop'], ['froid', 1, 'non'], ['chauffage', 1.6, 'danse'], ['noel', 1.4, 'non'], ['avoue', 1, 'clin'], ['reve', 1.6, 'fier', { e: 'eclair' }]]),
+    ...actions('s6_07', [['quelques', 2.2, 'triste'], ['6', 1.2, 'oui'], ['joli', 1.2, 'fier'], ['fort', 1, 'take', { e: '?' }]]),
+  ];
   const mois = ['NOV.', 'DÉC.', 'JANV.', 'FÉV.', 'MARS'];
   return (c, t) => {
     const gel = clamp(sstep(T.gele, T.gele + 1.6, t) - sstep(T.printemps, T.printemps + 2.5, t));
@@ -120,10 +130,10 @@ function secSandrine() {
     for (const s of sauts) { const d = t - s; if (d > 0 && d < .8) { sy = Math.sin(d / .8 * Math.PI) * 260; det = Math.sin(d / .8 * Math.PI); } }
     x += clamp((t - T.saute) / 3.6) * 0 + Math.sin(clamp((t - T.saute) / 3.6) * Math.PI) * 220;
     const clin = fenetre(t, T.cligne, T.cligne + .25, .1) + fenetre(t, T.avoue + .2, T.avoue + .7, .12);
-    const ferme = Math.max(gel * (1 - ouvreOeil * .55), clignement(t, 11), clin);
+    const ferme = Math.max(gel * (.45 - ouvreOeil * .3), clignement(t, 11), clin);
     const cam2 = plans(t, cam);
     sceneForet(c, t, cam2, (c) => {
-      grenouille(c, x, FY - sy, FS, { ferme, regard: t > T.etS && t < T.gele ? [-.1, .2] : [.5, 0], sourire: .7 - grognon * 1.1 + fenetre(t, T.amour, T.cafes, .3) * .6, gel, respire: (1 - gel) * t * 2, saut: det });
+      jouer(c, 'grenouille', x, FY - sy, FS, t, JEU, { ferme, sourire: .7 - grognon * 1.1 + fenetre(t, T.amour, T.cafes, .3) * .6, regard: null }, (o) => grenouille(c, x, FY - sy, FS, { ferme: o.ferme, regard: o.regard, sourire: o.sourire, gel, respire: (1 - gel) * t * 2, saut: det }), 6);
       // feuilles mortes qui la recouvrent
       for (let i = 0; i < 3; i++) {
         const t0 = T.feuilles + i * .45, d = t - t0, k = 1 - sstep(T.printemps, T.printemps + 1.2, t); if (d < 0 || k <= 0) continue;
@@ -187,6 +197,14 @@ function secKevin() {
   C.mot(T.boulot, 'ÇA, C\'EST NOTRE BOULOT', 'protéger son habitat', '#7dffb0', F('s5_05') + .5);
   C.note(T.note - .3, 7, 'KÉVIN', T.vieillit - .1);
   C.eti(T.vieillit, 'IL VIEILLIT QUAND MÊME', W * .5, 150, F('s5_06') + .6);
+  const JEU = [
+    ...actions('s5_01', [['talent', 1.4, 'fier', { e: 'eclair' }], ['perd', 1, 'take'], ['fiche', 1.6, 'penche', { a: -.12, e: 'notes' }], ['refait', 1.4, 'fier'], ['os', 1, 'oui'], ['muscles', 1.4, 'gonfle'], ['nerfs', 1, 'oui'], ['semaines', 2, 'danse']]),
+    ...actions('s5_02', [['queue', 1.4, 'tourne'], ['refait', 1, 'oui', {}, 1], ['moelle', 1.2, 'emote', { e: '?' }], ['refait', 1, 'oui', {}, 2], ['cerveau', 1.2, 'take'], ['refait', 1, 'fier', {}, 3], ['magasin', 2, 'danse'], ['sept', 1.6, 'fier', { e: 'eclair' }]]),
+    ...actions('s5_03', [['doigt', 1.4, 'retrecit', { e: 'sueur' }], ['cicatrice', 1.4, 'non', {}, 2], ['histoire', 1.6, 'emote', { e: '?' }, 2], ['defaut', 2, 'triste']]),
+    ...actions('s5_04', [['scientifiques', 1.2, 'take'], ['comprendre', 2.2, 'tremble', { e: 'sueur' }], ['pouvoir', 1.4, 'fier'], ['medecine', 1.8, 'fier', { e: 'eclair' }]]),
+    ...actions('s5_05', [['eteints', 2, 'triste'], ['mexico', 1.4, 'regarde', { r: [.6, -.2] }], ['pollues', 2, 'retrecit', { e: 'sueur' }], ['reparer', 1.2, 'oui'], ['lac', 2, 'triste'], ['boulot', 2, 'take', { e: 'coeurs' }]]),
+    ...actions('s5_06', [['sept', 1.2, 'oui'], ['repare', 1.2, 'fier'], ['vieillit', 1.2, 'take'], ['desole', 1.8, 'triste']]),
+  ];
   const proche = V(AX + 60, AY - 40, 1.7), moyen = V(AX, AY, 1.25), patte = V(AX - 60, AY + 120, 2);
   const cam = [[S.debut + KEV_DUREE, ...moyen], [T.perd - .3, ...patte], [T.os - .3, ...V(AX + 160, AY + 60, 1.4)], [D('s5_02'), ...moyen], [T.magasin, ...LARGE], [D('s5_03'), ...proche],
   [T.defaut, ...moyen], [D('s5_04'), ...LARGE], [T.med, ...moyen], [D('s5_05'), ...LARGE], [T.lac, ...proche], [D('s5_06'), ...moyen], [T.desole, ...proche]];
@@ -200,7 +218,7 @@ function secKevin() {
     for (let i = 0; i < 14; i++) { const n = Math.floor(u / 1.9) - i, t0 = n * 1.9 + hash(n) * .8, d = u - t0; if (d > 0 && d < 6) bulles.push([ax + 70 + Math.sin(d * 3 + n) * 12 + hash(n + 3) * 40, ay - 120 - d * 110, 5 + hash(n + 1) * 9]); }
     const triste = fenetre(t, T.eteints, T.boulot + 1, .5) + fenetre(t, T.desole, F('s5_06') + .5, .2) * .6;
     sceneCanal(c, u + 30, plans(t, cam), (c) => {
-      axolotl(c, ax, ay, .85, { t: u * 1.5, nage: .45, ferme: Math.max(clignement(u, 5), fenetre(t, T.desole, T.desole + .4, .12)), regard: [-.1, .15], sourire: 1.3 - triste * .9, pattes: u * 1.2, croissance: croiss });
+      jouer(c, 'axo', ax, ay, .85, t, JEU, { ferme: clignement(u, 5), sourire: 1.3 - triste * .9 }, (o) => axolotl(c, ax, ay, .85, { t: u * 1.5, nage: .45, ferme: o.ferme, regard: o.regard, sourire: o.sourire, pattes: u * 1.2, croissance: croiss }), 5);
       // petit nuage de « pouf » quand la patte disparaît
       const dp = t - T.perd - .3; if (dp > 0 && dp < .8) for (let i = 0; i < 9; i++) { const an = i / 9 * 6.28; rond(c, ax - 40 + Math.cos(an) * dp * 140, ay + 120 + Math.sin(an) * dp * 90, 16 * (1 - dp), `rgba(255,255,255,${.8 * (1 - dp / .8)})`); }
       // déchets qui flottent
@@ -264,6 +282,15 @@ function secBernard() {
   const cam = [[S.debut, ...LARGE], [T.prenom - .3, ...moyen], [T.saucisse, ...tete], [T.poils, ...moyen], [T.dents - .2, ...V(HX + 70, HY + 40, 2.6)], [D('s4_01'), ...moyen], [T.heros, ...proche],
   [D('s4_02'), ...LARGE], [T.gp, ...V(1000, TSOL - 150, 1.2)], [D('s4_03'), ...proche], [D('s4_04'), ...LARGE], [T.dixhuit, ...moyen], [T.ralentit, ...tete], [D('s4_05'), ...moyen], [T.tete, ...V(HX + 40, HY, 2.6)],
   [D('s4_06'), ...proche], [T.miroir, ...tete]];
+  const JEU = [
+    ...actions('s4_00', [['numero', .8, 'take'], ['bernard', 1.4, 'fier'], ['bon', 1.2, 'penche', { a: -.1 }], ['mentir', 1, 'emote', { e: 'sueur' }], ['saucisse', 1, 'take'], ['fantome', 1.6, 'tremble', { e: 'sueur' }], ['poils', 1.4, 'retrecit'], ['fripe', 1.4, 'oui'], ['dents', 1.8, 'fier', { e: 'eclair' }], ['levres', 2, 'oui'], ['terre', 1.4, 'emote', { e: '?' }]]),
+    ...actions('s4_01', [['concours', 1.8, 'triste'], ['fiche', 1.4, 'non'], ['pouvoirs', 2.2, 'fier', { e: 'eclair' }]]),
+    ...actions('s4_02', [['souris', 1.4, 'emote', { e: '?' }], ['bernard', 1.2, 'take', {}, 1], ['30', 1.6, 'fier'], ['record', 1.8, 'danse'], ['vieillit', 1.4, 'fier', { e: 'eclair' }], ['coeur', 1.4, 'oui'], ['slip', 1.6, 'take', { e: 'sueur' }]]),
+    ...actions('s4_03', [['cancer', 1.6, 'fier', { e: 'eclair' }], ['milliers', 1.4, 'oui'], ['rare', 1.4, 'danse']]),
+    ...actions('s4_04', [['meilleur', 1.2, 'take'], ['collegues', 1.6, 'regarde', { r: [-.5, 0] }], ['entasses', 1.8, 'retrecit'], ['air', 1.6, 'emote', { e: 'sueur' }], ['open', 1.6, 'boude'], ['astuce', 1, 'take'], ['prive', 3.4, 'gonfle', { e: 'sueur' }], ['carburant', 1.6, 'emote', { e: 'eclair' }], ['ralentit', 3, 'dort']]),
+    ...actions('s4_05', [['forme', 1.4, 'hop', { n: 2, h: 70 }], ['plongeur', 1.8, 'gonfle'], ['tete', 1.2, 'take'], ['reflechis', 2, 'boude']]),
+    ...actions('s4_06', [['sept', 1.2, 'oui'], ['courage', 1.6, 'fier'], ['miroir', 2.2, 'tremble', { e: 'sueur' }]]),
+  ];
   const foule = [[300, .8, 1], [1600, .75, -1], [520, .6, -1], [1380, .62, 1], [1800, .55, 1], [120, .58, -1]];
   return (c, t) => {
     const course = fenetre(t, T.gp, F('s4_02') + .2, .3);
@@ -273,7 +300,8 @@ function secBernard() {
     const nf = clamp((t - T.collegues) / 1.5) * (1 - sstep(F('s4_04'), F('s4_04') + .5, t));
     sceneTunnel(c, t, plans(t, cam), (c) => {
       if (nf > 0) foule.forEach(([x, s, dir], i) => { c.save(); c.globalAlpha = clamp(nf * 2 - i * .25); c.translate(x, 0); c.scale(dir, 1); ratTaupe(c, 0, TSOL - 10, s * BS * .55, { marche: t * 3 + i, ferme: clignement(t, i), regard: [.4, 0], sourire: .5, mache: t * 4 + i }); c.restore(); });
-      ratTaupe(c, BX, TSOL, BS, { marche: t * (course > .5 ? 14 : 0) + (course > .5 ? 0 : 0), ferme, regard: [-.1, .2], sourire: .6 + fenetre(t, T.fiche, T.heros + 2, .3) * .6 - fenetre(t, T.tete, F('s4_05'), .3) * .5, lunettes: lun, mache: fenetre(t, T.dents, T.levres + 2, .3) * t * 5 });
+      const bx = BX + Math.sin((t - S.debut) * .21) * 60, marche = course > .5 ? t * 14 : t * 2.6;
+      jouer(c, 'rat', bx, TSOL, BS, t, JEU, { ferme, sourire: .6 + fenetre(t, T.fiche, T.heros + 2, .3) * .6 - fenetre(t, T.tete, F('s4_05'), .3) * .5 }, (o) => ratTaupe(c, bx, TSOL, BS, { marche, ferme: o.ferme, regard: o.regard, sourire: o.sourire, lunettes: lun, mache: fenetre(t, T.dents, T.levres + 2, .3) * t * 5 }), 4);
     }, { co2 });
     // lignes de vitesse pendant la course
     if (course > 0) { c.save(); c.globalAlpha = course * .7; c.strokeStyle = '#fff6dc'; c.lineWidth = 6; c.lineCap = 'round'; for (let i = 0; i < 10; i++) { const y = 500 + hash(i) * 400, x = ((-t * 2400 + hash(i + 4) * W) % W + W) % W; c.beginPath(); c.moveTo(x, y); c.lineTo(x + 180, y); c.stroke(); } c.restore(); }
@@ -322,6 +350,16 @@ function secPapy() {
   C.eti(T.lentement, 'LENT = LONGTEMPS', W * .5, 150, F('s3_06') + .5);
   C.note(T.huit - .3, 8, 'PAPY JEAN-CLAUDE', T.mieux - 1.2);
   C.eti(T.mieux - .9, 'QUI FAIT MIEUX ?', W * .5, 150, F('s3_07') + .6);
+  const JEU = [
+    ...actions('s3_00', [['fonce', 2.4, 'tremble', { e: 'sueur' }], ['kilometre', 2, 'fier', { e: 'eclair' }]]),
+    ...actions('s3_01', [['papy', 1.4, 'fier'], ['lent', 1.4, 'oui'], ['excuse', 1.2, 'emote', { e: '?' }], ['presse', 1.8, 'dort'], ['vie', 1.6, 'fier', {}, 1], ['long', 2.4, 'dort']]),
+    ...actions('s3_02', [['scientifiques', 1.4, 'emote', { e: '?' }], ['cristallin', 1.6, 'penche', { a: .08 }], ['270', 1.2, 'take'], ['400', 2, 'fier', { e: 'etoiles' }]]),
+    ...actions('s3_03', [['louis', 1.8, 'fier', { e: 'eclair' }], ['electricite', 1.2, 'emote', { e: '?' }], ['tele', 1.2, 'non'], ['internet', 1.4, 'non'], ['franchement', 2, 'rire'], ['vertebre', 2, 'fier', { e: 'etoiles' }]]),
+    ...actions('s3_04', [['rapide', 1.6, 'dort'], ['150', 1.2, 'take'], ['adolescence', 2, 'boude'], ['crise', 1.6, 'boude'], ['parents', 1.8, 'emote', { e: 'sueur' }]]),
+    ...actions('s3_05', [['parasite', 1.2, 'take'], ['abime', 1.6, 'tremble'], ['vieux', 1, 'oui'], ['lent', 1, 'dort', {}, 1], ['mal', 1.2, 'emote', { e: '?' }], ['toujours', 1.8, 'fier', { e: 'eclair' }], ['respect', 2, 'emote', { e: 'coeurs' }]]),
+    ...actions('s3_06', [['secret', 1.2, 'emote', { e: '?' }], ['froid', 1.6, 'tremble', { e: 'froid' }], ['ralenti', 2, 'dort'], ['centimetre', 1.2, 'oui'], ['longtemps', 1.8, 'fier']]),
+    ...actions('s3_07', [['huit', 1.2, 'oui'], ['ira', 2, 'triste'], ['mieux', 1.4, 'emote', { e: '?' }]]),
+  ];
   const cam = [[S.debut, 0, 0, 1], [T.enorme, ...V(1000, 520, 1.4)], [T.km, ...LARGE], [D('s3_01'), ...V(900, 500, 1.25)], [T.papy - .3, ...V(1150, 470, 1.6)], [T.lent, ...V(900, 520, 1.15)], [D('s3_02'), ...V(1000, 520, 1.3)],
   [T.crist, ...V(1300, 470, 2.4)], [T.resultat, ...V(900, 520, 1.2)], [D('s3_03'), 0, -60, 1.05], [D('s3_04'), ...V(1100, 480, 1.5)], [D('s3_05'), ...V(1300, 470, 2.4)], [T.recap, ...V(900, 520, 1.25)],
   [T.respect, ...V(1150, 470, 1.6)], [D('s3_06'), ...LARGE], [T.cm, ...V(950, 520, 1.3)], [D('s3_07'), ...V(1150, 480, 1.5)]];
@@ -329,7 +367,7 @@ function secPapy() {
     const u = t - S.debut, x = 600 + u * 3.2, y = 520 + Math.sin(u * .4) * 18;
     const sombre = 1 - sstep(T.vitesse, T.km + .3, t);
     sceneArctique(c, t, plans(t, cam), (c) => {
-      requin(c, x, y, .95, { t: u, ferme: Math.max(clignement(u, 31, 5), fenetre(t, T.vie, T.long + 1, .3) * .5), regard: t > T.papy ? [-.1, .2] : [.4, 0], sourire: t > T.km ? .6 : 0, bouquet: fenetre(t, T.respect, F('s3_05') + .3, .3), parasite: t > T.parasite ? 1 : 0 });
+      jouer(c, 'requin', x, y, .95, t, JEU, { ferme: clignement(u, 31, 5), sourire: t > T.km ? .6 : 0, regard: t < T.papy ? [.4, 0] : null }, (o) => requin(c, x, y, .95, { t: u, ferme: o.ferme, regard: o.regard, sourire: o.sourire, bouquet: fenetre(t, T.respect, F('s3_05') + .3, .3), parasite: t > T.parasite ? 1 : 0 }), 3);
       const de = t - T.km - 1.2; if (de > 0 && de < 9) escargot(c, -200 + de * 300, 1010, 1.3, t);
     });
     if (sombre > 0) { c.save(); c.fillStyle = `rgba(0,6,14,${sombre * .65})`; c.fillRect(0, 0, W, H); c.restore(); }
@@ -393,6 +431,17 @@ function secGerard() {
   C.eti(T.pauseF, 'PAUSE ≠ IMMORTEL', W * .5, 150, T.rembob - .3);
   C.add((c, t) => vhs(c, t, T.rembob, S.fin)); son('rembobinage', T.rembob, .5);
   // déplacements : il marche sur la branche quand il n'est pas en tonnelet
+  const JEU = [
+    ...actions('s2_00', [['numero', .8, 'take'], ['reconnais', 1.4, 'fier'], ['ourson', 1.6, 'danse'], ['millimetre', 1.4, 'retrecit'], ['mousses', .8, 'hop', { h: 60 }], ['mer', .8, 'hop', { h: 60 }], ['montagne', .8, 'hop', { h: 60 }], ['glace', 1.2, 'tremble', { e: 'froid' }], ['partout', 1.6, 'fier', { e: 'eclair' }], ['jardin', 1.6, 'penche'], ['regarde', 2.2, 'regarde', { r: [-.12, .25] }]]),
+    ...actions('s2_01', [['lentement', 2, 'oui'], ['champion', 1.8, 'fier', { e: 'eclair' }], ['presses', 1.6, 'non']]),
+    ...actions('s2_02', [['sec', 1.8, 'tremble', { e: 'sueur' }], ['incroyable', 1.2, 'take'], ['deranger', 2, 'dort']]),
+    ...actions('s2_03', [['mange', 4, 'dort'], ['pause', 2, 'dort']]),
+    ...actions('s2_04', [['indestructible', 1.8, 'fier', { e: 'eclair' }], ['survit', 1, 'hop', { h: 60 }, 1], ['survit', 1, 'hop', { h: 60 }, 2], ['survit', 1, 'hop', { h: 60 }, 3], ['evidemment', 1.8, 'fier', { e: 'etoiles' }]]),
+    ...actions('s2_05', [['bebes', 2.2, 'danse', { e: 'coeurs' }], ['famille', 2, 'fier', { e: 'coeurs' }]]),
+    ...actions('s2_06', [['regonfle', 1.2, 'take'], ['pattes', 1, 'hop'], ['tranquillement', 1.8, 'oui', { e: 'notes' }], ['sieste', 1.8, 'dort', {}, 2], ['humeur', 2, 'rire'], ['dimanche', 1.6, 'danse']]),
+    ...actions('s2_07', [['pouvoir', 1.2, 'emote', { e: '?' }], ['fini', 1.4, 'hop', { n: 2, h: 80 }], ['espace', 1.6, 'fier', {}, 1], ['combinaison', 1.6, 'fier', { e: 'eclair' }], ['sel', 1.6, 'retrecit']]),
+    ...actions('s2_08', [['neuf', 1.2, 'oui'], ['mourir', 2, 'triste'], ['pause', 1.4, 'dort'], ['rembobiner', 1.2, 'take']]),
+  ];
   const pos = (t) => 700 + clamp((t - S.debut) / (T.sec - S.debut)) * 500 + clamp((t - T.eau2 - 1) / (F('s2_07') - T.eau2)) * 400;
   const marchant = (t) => (t < T.sec - .5) || (t > T.eau2 + 1 && !(t > T.maths && t < T.fini + .6));
   const shot = (t0, dx, dy, z) => [t0, ...VM(pos(t0) + dx, solY(pos(t0)) + dy, z)];
@@ -413,7 +462,7 @@ function secGerard() {
       sceneEspace(c, t, (c) => { c.save(); c.translate(W * .45 + d * 20, H * .45 + Math.sin(d) * 30); c.rotate(Math.sin(d * .6) * .3); tardigrade(c, 0, 120, .9, { marche: d * 2, casque: 1, ferme: .4 + .3 * Math.sin(d), sourire: .4 }); c.restore(); });
     } else {
       sceneMousse(c, t, camv, (c) => {
-        tardigrade(c, tx, solY(tx), 1, { marche: marchant(t) ? t * 3.2 : 0, regard, ferme: Math.max(clignement(t, 3), mefiant * .5, joie * .4), sourire: .7 - mefiant * .9 + joie * .7, bouche: joie * .5, salut: fenetre(t, T.salut, T.salut + 1.6, .3), respire: t * 2, tonne, casque });
+        jouer(c, 'tardi', tx, solY(tx), 1, t, tonne > .5 ? JEU.filter(a => a[2] === 'dort' || a[2] === 'fier' || a[2] === 'hop') : JEU, { ferme: Math.max(clignement(t, 3), mefiant * .5, joie * .4), sourire: .7 - mefiant * .9 + joie * .7, regard: (t > T.regardent - .3 && t < F('s2_00')) ? [-.15, .25] : null }, (o) => tardigrade(c, tx, solY(tx), 1, { marche: marchant(t) ? t * 3.2 : 0, regard: o.regard, ferme: o.ferme, sourire: o.sourire, bouche: joie * .5 + fenetre(t, T.ourson, T.ourson + 1.6, .3) * .4, salut: fenetre(t, T.salut, T.salut + 1.6, .3), respire: t * 2, tonne, casque }), 2);
         // bébés tardigrades de retour de l'espace
         for (let i = 0; i < 3; i++) { const k = clamp((t - T.bebes - .2 - i * .3) / .3) * (1 - sstep(F('s2_05') + .2, F('s2_05') + .6, t)); if (k > 0) { const bx = tx - 260 - i * 130; c.save(); c.globalAlpha = k; tardigrade(c, bx, solY(bx), .32 * (.6 + .4 * k), { marche: t * 5 + i, regard: [.6, 0], sourire: 1.2 }); c.restore(); } }
         pancarte(c, tx + 40, solY(tx) - 130, 'NE PAS\nDÉRANGER', fenetre(t, T.deranger + .1, F('s2_03') + .3, .3), t);
@@ -463,6 +512,15 @@ function secJosiane() {
   C.note(T.dix - .3, 10, 'JOSIANE', T.reine + 1.2);
   C.add((c, t) => confettis(c, t, T.dix + 1.5, S.fin)); son('scintille', T.dix + 1.6, .4);
   C.mot(T.legende, 'UNE LÉGENDE', 'sans cerveau, mais immortelle', JAUNE, F('s1_06') + .9);
+  const JEU = [
+    ...actions('s1_00', [['numero', .8, 'take'], ['petite', 1.4, 'retrecit'], ['cerveau', 1.2, 'emote', { e: '?' }], ['coeur', 1.2, 'non'], ['os', 1.6, 'danse'], ['josiane', 1.6, 'fier', { e: 'eclair' }], ['jamais', 2, 'fier', { e: 'etoiles' }], ['aide', 2, 'rire']]),
+    ...actions('s1_01', [['nagent', 1.6, 'danse'], ['bebes', 1.2, 'emote', { e: 'coeurs' }], ['meurent', 1.8, 'triste']]),
+    ...actions('s1_02', [['vieille', 1.4, 'tremble', { e: 'sueur' }], ['frigo', 1.4, 'emote', { e: '?' }], ['meurt', 1.4, 'non'], ['remonte', 1.6, 'emote', { e: 'etoiles' }]]),
+    ...actions('s1_03', [['papillon', 1.2, 'emote', { e: '?' }], ['joues', 2, 'rire'], ['encore', .8, 'hop', { h: 60 }, 1], ['encore', .8, 'hop', { h: 60 }, 2], ['limite', 2, 'fier', { e: 'eclair' }]]),
+    ...actions('s1_04', [['reprogramment', 2, 'tremble', { e: 'eclair' }], ['immortelle', 2.4, 'fier', { e: 'etoiles' }]]),
+    ...actions('s1_05', [['attention', 1.2, 'take'], ['invincible', 1.6, 'non'], ['tortue', 1.4, 'take'], ['mange', 1.4, 'tremble', { e: 'sueur' }, 1], ['malade', 1.6, 'triste'], ['vieillesse', 1.6, 'non'], ['connait', 1.8, 'fier', { e: 'eclair' }]]),
+    ...actions('s1_06', [['dix', 2.4, 'danse', { e: 'coeurs' }], ['reine', 1.8, 'fier', { e: 'etoiles' }], ['gelee', 1.4, 'boude'], ['legende', 2.4, 'fier', { e: 'eclair' }]]),
+  ];
   const proche = V(JX, JY - 40, 1.6), moyen = V(JX, JY + 80, 1.2);
   const cam = [[S.debut, ...V(JX, JY, 1.1)], [T.cerveau, ...moyen], [T.prenom, ...proche], [T.sans, ...V(JX, JY - 60, 2)], [D('s1_01'), ...LARGE], [D('s1_02'), ...moyen], [T.coule, ...V(JX, 760, 1.4)],
   [T.remonte, ...V(JX, 820, 1.7)], [D('s1_03'), ...LARGE], [D('s1_04'), ...proche], [D('s1_05'), ...LARGE], [T.malade, ...moyen], [D('s1_06'), ...proche], [T.legende, ...moyen]];
@@ -486,7 +544,7 @@ function secJosiane() {
       if (!mangee) {
         c.save(); c.globalAlpha = Math.min(1 - reduit * .85, t > T.malade - .4 ? retour : 1);
         const s = 1.6 * (1 - reduit * .7) * (1 - enCycle * .45);
-        meduse(c, jx, jy, s, { t, ferme: Math.max(clignement(t, 41), age * .4), regard: [-.05, .25], sourire: .9 - age * .5, pulse: t * 2.4, age, brille: .6 + fenetre(t, T.immortelle, F('s1_04') + .5, .4) * .6 + fenetre(t, T.dix, S.fin, .4) * .5 });
+        jouer(c, 'meduse', jx, jy, s, t, JEU, { ferme: Math.max(clignement(t, 41), age * .4), sourire: .9 - age * .5 }, (o) => meduse(c, jx, jy, s, { t, ferme: o.ferme, regard: o.regard, sourire: o.sourire, pulse: t * 2.4, age, brille: .6 + fenetre(t, T.immortelle, F('s1_04') + .5, .4) * .6 + fenetre(t, T.dix, S.fin, .4) * .5 }), 1);
         c.restore();
       }
       if (reduit > .3) { c.save(); c.globalAlpha = clamp((reduit - .3) / .5) * (1 - sstep(F('s1_02') + .2, F('s1_02') + 1, t)); polype(c, jx, 1010, 1.4, t); c.restore(); }
@@ -546,8 +604,11 @@ function secConclusion() {
       (x, y, s) => meduse(c, x, y - 190 + Math.sin(t * 1.2) * 10, .6 * s, { t, pulse: t * 2.4, regard: [0, .25], brille: .8 }),
     ];
     for (let i = 0; i < 6; i++) {
-      const a = accent(t, i), x = 200 + i * 304, y = 760 - a * 30 - Math.abs(Math.sin(clamp(a) * Math.PI)) * 0;
-      c.save(); dessins[i](x, y, 1 + a * .25); c.restore();
+      const a = accent(t, i), x = 200 + i * 304;
+      let hop = 0; for (const ct of cites[i]) { const d = t - ct; if (d > 0 && d < 1) hop += Math.abs(Math.sin(d / .5 * Math.PI)) * 70; }
+      const fete = fenetre(t, T.champions, F('sconclusion_01') + 1.5, .4) + fenetre(t, T.abonne + 1.3, S.fin, .4), dz = Math.sin(t * 8 + i * 1.3);
+      const y = 760 - a * 30 - hop - Math.abs(dz) * 35 * fete;
+      c.save(); c.translate(x, y); c.rotate(dz * .12 * fete + Math.sin(t * 1.5 + i) * .02); c.translate(-x, -y); dessins[i](x, y, 1 + a * .25); c.restore();
       titre(c, noms[i], x, 900, 40 + a * 10, { couleur: a > .5 ? JAUNE : CREME, contour: BRUN });
     }
   };
