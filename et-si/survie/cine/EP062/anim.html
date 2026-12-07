@@ -9,9 +9,9 @@ CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 function route(T){const B=buf('w',WB,H),b=B.getContext('2d');autorouteCote(b,T,{});return [B,b];}
 const JOUR=b=>ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');
 function scene(b,T,k){voiture(b,lerp(1250,1050,k),1500,0.9,'#3a7ad0',{flip:true});grand(b,'moto',lerp(150,420,k),1520,2.2);}
-function casqueSur(b,P,fele){b.save();b.translate(P.x,P.yNeck-0.78*P.U);b.scale(0.0075*P.U,0.0075*P.U);ICO[fele?'casqueFele':'casque'](b);b.restore();}
+function casqueSur(b,P,fele){b.save();b.translate(P.x,P.yNeck-0.78*P.U);b.scale(0.0075*P.U,0.0075*P.U);b.beginPath();b.rect(-300,-300,600,280);b.clip();ICO[fele?'casqueFele':'casque'](b);b.restore();}
 const MOT2={...PERSOS.heros,shirt:[40,40,46],shirtD:[20,20,24]};const VIS={...MOT2,shirt:[230,240,60],shirtD:[160,170,30]};
-const R=o=>Object.assign({env:T=>{const [B,b]=route(T);grand(b,'moto',1080,1600,2.6);return [B,b];},amb:JOUR,x:560,who:MOT2,look:0.6,cam:{x:780,y:1150,z:1.05},post:(b,T,P)=>casqueSur(b,P)},o);
+const R=o=>Object.assign({env:T=>{const [B,b]=route(T);grand(b,'moto',1080,1600,2.6);return [B,b];},amb:JOUR,x:560,who:MOT2,look:0.6,cam:{x:780,y:1150,z:1.05}},o);
 const SC=o=>Object.assign({sans:true,x:760,yNeck:1200,env:T=>{const [B,b]=route(T);scene(b,T,ease(seg(T,0,4)));return [B,b];},amb:JOUR,cam:{x:760,y:1250,z:1.15}},o);
 const SCENES=[
 sc2(SC({hook:['un automobiliste','ne te voyait pas','à moto ?']})),
