@@ -9,8 +9,9 @@ function noir(c, a) { if (a > 0) { c.fillStyle = `rgba(0,0,0,${clamp(a)})`; c.fi
 function motCle(c, t, txt, a, b, coul, sous) {
   const k = fenetre(t, a, b, .3); if (k <= 0) return;
   const e = 1 + (1 - easeOut((t - a) / .4)) * .35 + (t - a) * .02;
+  c.font = '900 120px Montserrat'; const larg = c.measureText(txt).width + txt.length * 8, ajuste = Math.min(1, 1650 / larg);
   c.save(); c.shadowColor = coul; c.shadowBlur = 60;
-  titre(c, txt, W / 2, H * .2, 120, { couleur: '#ffffff', contour: 'rgba(10,20,40,.9)', alpha: k, echelle: e, espace: 8 });
+  titre(c, txt, W / 2, H * .2, 120, { couleur: '#ffffff', contour: 'rgba(10,20,40,.9)', alpha: k, echelle: e * ajuste, espace: 8 });
   if (sous) titre(c, sous, W / 2, H * .2 + 100, 40, { couleur: coul, contour: 'rgba(10,20,40,.9)', poids: 700, alpha: k, espace: 6 });
   c.restore();
 }

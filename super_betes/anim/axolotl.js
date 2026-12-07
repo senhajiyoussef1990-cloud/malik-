@@ -2,7 +2,7 @@
 // o : { t: temps (ondulation), nage: 0..1 amplitude, ferme, regard, sourire: 0..1, pattes: phase }
 const AXO = { peau: '#f7b9c6', ventre: '#fde0e6', fonce: '#d98aa0', trait: '#8c3d56', branchie: '#ec5f7c', branchieClaire: '#ff9fb0' };
 function axolotl(c, x, y, s, o = {}) {
-  const { t = 0, nage = .5, ferme = 0, regard = [.4, 0], sourire = 1, pattes = 0 } = o;
+  const { t = 0, nage = .5, ferme = 0, regard = [.4, 0], sourire = 1, pattes = 0, croissance = 1 } = o;
   const A = AXO;
   c.save(); c.translate(x, y); c.scale(s, s);
   // colonne vertébrale : du cou jusqu'au bout de la queue, avec ondulation qui grandit vers la queue
@@ -20,10 +20,11 @@ function axolotl(c, x, y, s, o = {}) {
   const pos = (k) => { const i = Math.round(k * N); return [ep[i], normale(i)]; };
 
   // pattes (loin = derrière le corps, plus sombres)
-  const patte = (k, avant, loin) => {
+  const patte = (k, avant, loin, g = 1) => {
     const [[px, py], [nx, ny]] = pos(k), ph = pattes + (avant ? 0 : 1.7) + (loin ? Math.PI : 0);
+    if (g < .04) { const [[qx, qy]] = pos(k); rond(c, qx, qy + hCorps(k) * .55, 18, AXO.fonce); return; }
     const ax = px + (loin ? 20 : 0), ay = py + hCorps(k) * .55;
-    const a = (avant ? .9 : 1.25) + Math.sin(ph) * .35, Lp = avant ? 105 : 115;
+    const a = (avant ? .9 : 1.25) + Math.sin(ph) * .35, Lp = (avant ? 105 : 115) * g;
     const gx = ax + Math.cos(a) * Lp * .55, gy = ay + Math.sin(a) * Lp * .55 + 10;
     const mx = gx + Math.cos(a + (avant ? .9 : -.5)) * Lp * .5, my = gy + Math.sin(a + (avant ? .9 : -.5)) * Lp * .5;
     const col = loin ? '#e39aac' : A.peau;
@@ -34,7 +35,7 @@ function axolotl(c, x, y, s, o = {}) {
     // doigts écartés
     const nd = avant ? 4 : 5;
     for (let d = 0; d < nd; d++) {
-      const da = a + (avant ? .9 : -.5) + (d - (nd - 1) / 2) * .42, dl = 30 + (d % 2) * 6;
+      const da = a + (avant ? .9 : -.5) + (d - (nd - 1) / 2) * .42, dl = (30 + (d % 2) * 6) * Math.min(1, g * 1.2);
       const ex = mx + Math.cos(da) * dl, ey = my + Math.sin(da) * dl;
       c.strokeStyle = A.trait; c.lineWidth = 16; c.beginPath(); c.moveTo(mx, my); c.lineTo(ex, ey); c.stroke();
       c.strokeStyle = col; c.lineWidth = 9; c.stroke();
@@ -91,7 +92,7 @@ function axolotl(c, x, y, s, o = {}) {
   c.strokeStyle = 'rgba(190,100,125,.4)'; c.lineWidth = 4;
   for (let i = 4; i < 15; i += 1.2) { const j = Math.round(i), [px, py] = ep[j], [nx, ny] = normale(j); c.beginPath(); c.moveTo(px - nx * 50, py - ny * 50); c.quadraticCurveTo(px + 6, py, px + nx * 40, py + ny * 40); c.stroke(); }
   c.restore();
-  patte(.05, true, false); patte(.43, false, false);
+  patte(.05, true, false, croissance); patte(.43, false, false);
   for (let i = 0; i < 3; i++) branchie(i, false);
 
   // visage : grand sourire, petit œil brillant, narine, joues

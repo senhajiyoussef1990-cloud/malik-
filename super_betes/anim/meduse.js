@@ -48,3 +48,15 @@ function meduse(c, x, y, s, o = {}) {
   }
   c.restore();
 }
+
+// Polype : petite tige fixée au fond, couronne de tentacules. Origine : au sol.
+function polype(c, x, y, s, t = 0) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.strokeStyle = 'rgba(255,190,170,.9)'; c.lineWidth = 14; c.lineCap = 'round';
+  c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(12 + Math.sin(t) * 6, -70, 0, -140); c.stroke();
+  c.fillStyle = 'rgba(255,170,150,.95)'; c.beginPath(); c.ellipse(0, -150, 26, 20, 0, 0, 7); c.fill();
+  c.strokeStyle = 'rgba(255,220,210,.9)'; c.lineWidth = 4;
+  for (let i = 0; i < 12; i++) { const a = -Math.PI + i / 11 * Math.PI; c.beginPath(); c.moveTo(Math.cos(a) * 20, -156 + Math.sin(a) * 10); c.quadraticCurveTo(Math.cos(a) * 50, -170 + Math.sin(a) * 40 + Math.sin(t * 2 + i) * 6, Math.cos(a) * 62, -150 + Math.sin(a) * 60); c.stroke(); }
+  rond(c, -8, -154, 4, '#3a6a8a'); rond(c, 8, -154, 4, '#3a6a8a');
+  c.restore();
+}

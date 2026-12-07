@@ -7,7 +7,7 @@ const D = __dirname, FPS = 30, args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
 const stills = opt('--images') ? opt('--images').split(',').map(Number) : null;
 const scene = opt('--scene') || 'scene_proto.js';
-const SCRIPTS = ['commun.js', 'tardigrade.js', 'decor_mousse.js', 'axolotl.js', 'decor_canal.js', 'grenouille.js', 'decor_foret.js', 'rat_taupe.js', 'decor_tunnel.js', 'requin.js', 'decor_arctique.js', 'meduse.js', 'decor_nuit.js', 'mise_en_scene.js', scene];
+const SCRIPTS = ['commun.js', 'tardigrade.js', 'decor_mousse.js', 'axolotl.js', 'decor_canal.js', 'grenouille.js', 'decor_foret.js', 'rat_taupe.js', 'decor_tunnel.js', 'requin.js', 'decor_arctique.js', 'meduse.js', 'decor_nuit.js', 'mise_en_scene.js', 'ouverture.js', 'kevin_intro.js', 'gags.js', scene];
 (async () => {
   fs.mkdirSync(path.join(D, 'travail'), { recursive: true }); fs.mkdirSync(path.join(D, 'sortie'), { recursive: true });
   const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 1920, height: 1080 } });
