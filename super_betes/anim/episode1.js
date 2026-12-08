@@ -58,7 +58,7 @@ for (const [id, r] of Object.entries(TL.R)) PISTES.push([VOIX + id + '.mp3', r.t
 const son = (nom, t, vol = .4) => PISTES.push([`sons/${nom}.wav`, t, vol]);
 
 // ---------- caméra : plans enchaînés [[t, x, y, z]] avec mouvement de .8 s et léger travelling avant ----------
-const derive = (z, d) => z * (1 + .035 * ease(d / 10));
+const derive = (z, d) => z * (1 + .025 * ease(d / 10));
 function plans(t, L) {
   let i = 0; while (i + 1 < L.length && t >= L[i + 1][0]) i++;
   const [t0, ...a] = L[i], cur = [a[0], a[1], derive(a[2], t - t0)];
@@ -67,9 +67,11 @@ function plans(t, L) {
   return { x: lerp(prev[0], cur[0], k), y: lerp(prev[1], cur[1], k), z: lerp(prev[2], cur[2], k) };
 }
 // visée d'un point écran (décors en coordonnées écran), bornée pour ne jamais sortir du décor
-function V(px, py, z = 1) { const mx = W / 2 * (1 - 1 / z), my = H / 2 * (1 - 1 / z); return [clamp(px - W / 2, -mx, mx), clamp(py - H / 2, -my, my), z]; }
+// zoom adouci : les gros plans restent lisibles (avant : jusqu'à ×2,7)
+const doux = (z) => 1 + (z - 1) * .6;
+function V(px, py, z = 1) { z = doux(z); const mx = W / 2 * (1 - 1 / z), my = H / 2 * (1 - 1 / z); return [clamp(px - W / 2, -mx, mx), clamp(py - H / 2, -my, my), z]; }
 // visée dans le monde de la mousse
-function VM(px, py, z = 1) { const hx = W / 2 / z, hy = H / 2 / z; return [clamp(px, hx, MW - hx), clamp(py, hy, MH - hy), z]; }
+function VM(px, py, z = 1) { z = Math.max(1.05, doux(z)); const hx = W / 2 / z, hy = H / 2 / z; return [clamp(px, hx, MW - hx), clamp(py, hy, MH - hy), z]; }
 const LARGE = [0, 0, 1];
 
 // ---------- calques de gags (déclarés une fois, sons enregistrés automatiquement) ----------
@@ -552,7 +554,7 @@ function secGerard() {
     ins([a, b], '#f0e6c8', (c, d) => { const tt = a + d, pause = tt > pz && tt < fi; bonhomme(c, 960, 820, 1.2, { yeux: pause ? 'fermes' : tt > fi ? 'ronds' : 'ouverts', bouche: tt > fi ? 'grand' : pause ? 'sourire' : 'triste', brasG: tt > fi ? 2.6 : .4, brasD: tt > fi ? -2.6 : -.4, sueur: !pause && tt < fi ? 1 : 0 }); pupitre(c, 960, 860, 1.2, d); if (pause) { iconePause(c, tt, pz, fi, 1500, 360); emote(c, 'zzz', 1000, 320, 150, d, 1); } });
   }
   ins(P('s2_07', 'sel'), '#ffffff', (c, d) => { plein(c, '#f4f4f8', '#9aa4ae', 8); c.beginPath(); c.roundRect(W / 2 - 180, H / 2 - 160, 360, 360, 30); remplir(c); tardigrade(c, W / 2 + 420, H / 2 + 200, .18, { marche: d * 6, regard: [-.1, .2], sourire: 1.2 }); fleche(c, W / 2 + 700, H / 2 - 100, W / 2 + 480, H / 2 + 110, 1, ROUGE); titre(c, 'UN GRAIN DE SEL', W / 2, 170, 64, { couleur: BRUN, contour: '#fff' }); titre(c, 'GÉRARD', W / 2 + 720, H / 2 - 160, 50, { couleur: ROUGE, contour: '#fff' }); });
-  const pos = (t) => 700 + clamp((t - S.debut) / (T.sec - S.debut)) * 500 + clamp((t - T.eau2 - 1) / (F('s2_07') - T.eau2)) * 400;
+  const pos = (t) => 700 + clamp((t - S.debut) / (T.sec - S.debut)) * 500 + clamp((t - T.eau2 - 1) / (F('s2_07') - T.eau2)) * 250;
   const marchant = (t) => (t < T.sec - .5) || (t > T.eau2 + 1 && !(t > T.maths && t < T.fini + .6));
   const shot = (t0, dx, dy, z) => [t0, ...VM(pos(t0) + dx, solY(pos(t0)) + dy, z)];
   const cam0 = [shot(S.debut, 0, -200, 1.4), shot(T.prenom - .2, 110, -210, 2.1), shot(T.ourson, 40, -180, 1.5), shot(T.mousses, 300, -260, 1.2), shot(T.jardin, 110, -200, 1.6), shot(T.regardent, 180, -230, 2.6),

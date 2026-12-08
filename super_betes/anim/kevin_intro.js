@@ -5,7 +5,7 @@ const K = { proche: 6.3, loin: 10.2, poisson: 11.2, sala: 13.6, jamais: 15.6, co
 function plan2(c, u, fondu = true) {
   const ax = cle(u, [[0, -250], [4.6, 860], [KEV_DUREE, 980]]), ay = cle(u, [[0, 600], [4.6, 520], [KEV_DUREE, 500]]) + Math.sin(u * 1.3) * 10;
   const proche = (u > K.proche && u < K.loin) || u > K.cousin;
-  const cam = proche ? { x: (ax + 60) - W / 2, y: (ay - 60) - H / 2, z: u > K.cousin ? cle(u, [[K.cousin, 1.5], [KEV_DUREE, 1.7]]) : cle(u, [[K.proche, 1.6], [K.loin, 1.8]]) }
+  const cam = proche ? { x: (ax + 60) - W / 2, y: (ay - 60) - H / 2, z: u > K.cousin ? cle(u, [[K.cousin, 1.3], [KEV_DUREE, 1.42]]) : cle(u, [[K.proche, 1.35], [K.loin, 1.48]]) }
     : { x: cle(u, [[0, -150], [4.6, 0], [K.loin, 60], [K.cousin, 120]]), y: 0, z: cle(u, [[K.loin, 1.15], [K.cousin, 1.25]]) };
   const nage = cle(u, [[0, .9], [4.6, .55], [6.5, .4]]);
   const regard = proche ? [-.1, .15] : [.6, 0];

@@ -142,7 +142,7 @@ function sceneMousse(c, t, cam, dessinActeurs, o = {}) {
   const { nuit = 0 } = o;
   const vue = (k) => { c.translate(W / 2, H / 2); c.scale(cam.z, cam.z); c.translate(-(MW / 2 + (cam.x - MW / 2) * k), -(MH / 2 + (cam.y - MH / 2) * k)); };
   c.save(); vue(.35); c.drawImage(MOUSSE.fond, 0, 0); c.restore();
-  c.save(); vue(1); c.drawImage(MOUSSE.branche, 0, 0); goutte(c, 1520, 120, t); dessinActeurs(c); c.restore();
+  c.save(); vue(1); c.drawImage(MOUSSE.branche, 0, 0); goutte(c, 2060, 110, t); dessinActeurs(c); c.restore();
   lumiere(c, t, 1 - nuit * .7);
   c.save(); vue(1.5); c.drawImage(MOUSSE.avant, 0, 0); c.restore();
   poussieres(c, t, cam, 1 - nuit * .5);

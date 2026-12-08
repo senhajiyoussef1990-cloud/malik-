@@ -6,9 +6,9 @@ function plan1(c, t) {
   const marcheT = Math.min(t, G.revele) + Math.min(Math.max(0, t - G.recul), 5);
   const tx = 640 + marcheT * 26, marche = marcheT * 3.6;
   const gros = t >= G.revele && t < G.recul;
-  const cam = gros ? { x: tx + 110, y: solY(tx) - 210, z: cle(t, [[G.revele, 2.05], [G.recul, 2.3]]) }
+  const cam = gros ? { x: tx + 110, y: solY(tx) - 210, z: cle(t, [[G.revele, 1.6], [G.recul, 1.75]]) }
     : t < G.revele ? { x: cle(t, [[0, 940], [G.revele, 1040]]), y: cle(t, [[0, 600], [G.revele, 650]]), z: cle(t, [[0, 1.0], [G.revele, 1.3]]) }
-      : { x: cle(t, [[G.recul, tx + 150], [G.recul + 3, 1150]]), y: cle(t, [[G.recul, 650], [G.recul + 3, 600]]), z: cle(t, [[G.recul, 1.5], [G.recul + 3.2, 1.12]]) };
+      : { x: cle(t, [[G.recul, tx + 150], [G.recul + 3, 1150]]), y: cle(t, [[G.recul, 650], [G.recul + 3, 600]]), z: cle(t, [[G.recul, 1.4], [G.recul + 3.2, 1.1]]) };
   const nuit = t < G.revele ? cle(t, [[0, 1], [10, .85]]) : 0;
   // regard : vers l'avant, puis vers la caméra quand on dit son prénom
   const regard = gros ? cle(t, [[G.revele, [.6, 0]], [G.revele + .8, [-.15, .25]]]) : t > G.titre ? [-.1, .2] : [.6, .05];
