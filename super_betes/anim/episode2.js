@@ -172,7 +172,7 @@ function secGilbert() {
   ];
   const ins = C.ins;
   ins(P('s6_00', 'marsupial'), '#ffb070', (c, d) => { sol(c, 940, '#c8a070'); opossum(c, 760, 940, 1.2, { regard: [-.1, .2], sourire: 1 }); for (let i = 0; i < 4; i++) { const k = clamp((d - .3 - i * .25) / .3); c.save(); c.globalAlpha = k; opossum(c, 640 + i * 95, 860 - k * 30, .22, { regard: [-.1, .3], sourire: 1 }); c.restore(); } titre(c, 'MARSUPIAL', W / 2 + 300, 260, 100, { couleur: CREME, contour: BRUN }); titre(c, 'comme le kangourou', W / 2 + 300, 360, 44, { couleur: '#fff', contour: BRUN, poids: 800 }); });
-  ins(P('s6_02', 'evanouissement'), '#c8a0e0', (c, d) => { sol(c, 900, '#8a6a9a'); c.save(); c.translate(W / 2 - 300, 880); c.rotate(-Math.PI / 2 * easeOut(clamp(d / .5))); bonhomme(c, 0, 0, 1.3, { yeux: 'fermes', bouche: 'o', brasG: 1, brasD: -1, haut: '#e0a030' }); c.restore(); emote(c, 'etoiles', W / 2 - 100, 760, 160, d, 1); titre(c, 'AUTOMATIQUE', W / 2 + 300, 260, 90, { couleur: CREME, contour: BRUN }); });
+  ins(P('s6_02', 'evanouissement'), '#c8a0e0', (c, d) => { sol(c, 900, '#8a6a9a'); c.save(); c.translate(W / 2 - 300, 880); c.rotate(-Math.PI / 2 * easeOut(clamp(d / .5))); bonhomme(c, 0, 0, 1.3, { animal: 'chien', yeux: 'fermes', bouche: 'o', brasG: 1, brasD: -1, haut: '#e0a030' }); c.restore(); emote(c, 'etoiles', W / 2 - 100, 760, 160, d, 1); titre(c, 'AUTOMATIQUE', W / 2 + 300, 260, 90, { couleur: CREME, contour: BRUN }); });
   ins(P('s6_04', 'predateurs'), '#8ad04a', (c, d) => { plein(c, '#f4f0ea'); c.beginPath(); c.ellipse(W / 2, H / 2 + 120, 380, 90, 0, 0, 7); remplir(c); plein(c, '#7a8a3a'); c.beginPath(); c.ellipse(W / 2, H / 2 + 60, 240, 110, .1, 0, 7); remplir(c); bouffee(c, W / 2, H / 2 - 20, 260, d); croix(c, W / 2, H / 2, 300, clamp((d - .6) / .3)); titre(c, 'BEURK', W / 2, 160, 110, { couleur: '#c8ff7a', contour: BRUN }); });
   const proche = V(GX + 220, GY - 230, 1.6), moyen = V(GX + 200, GY - 200, 1.25), duo = V(1150, GY - 250, 1.15), tete = V(GX + 260, GY - 200, 2);
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.tete - .2, ...tete], [T.marsu, ...moyen], [D('s6_01'), ...proche], [T.renard - .2, ...duo], [T.sort, ...tete], [T.envie, ...duo],
@@ -239,7 +239,7 @@ function secDede() {
   ];
   const ins = C.ins;
   ins([T.jamais - .25, T.foncent - .15], '#7ad0ff', (c, d) => { aigle(c, W / 2, H / 2, 2, d); croix(c, W / 2, H / 2, 300, clamp((d - .5) / .25)); });
-  ins(P('s5_03', 'frites'), '#ffd23f', (c, d) => { sol(c, 940, '#c8904a'); bonhomme(c, 700, 1010, 1.3, { haut: '#3a7bd5', bouche: d > 1 ? 'o' : 'sourire', yeux: d > 1 ? 'ronds' : 'ouverts', brasD: -.6 }); bonhomme(c, 1250, 1010, 1.3, { haut: '#1d1f2a', bouche: 'grand', brasG: 2.4, cheveux: 'court', couleurCheveux: '#111' }); frites(c, lerp(880, 1130, easeOut(clamp((d - .5) / .5))), 640, 1.2); titre(c, 'TON « AMI »', 1250, 220, 70, { couleur: CREME, contour: BRUN }); });
+  ins(P('s5_03', 'frites'), '#ffd23f', (c, d) => { sol(c, 940, '#c8904a'); bonhomme(c, 700, 1010, 1.3, { animal: 'cochon', haut: '#3a7bd5', bouche: d > 1 ? 'o' : 'sourire', yeux: d > 1 ? 'ronds' : 'ouverts', brasD: -.6 }); bonhomme(c, 1250, 1010, 1.3, { haut: '#1d1f2a', bouche: 'grand', brasG: 2.4, cheveux: 'court', couleurCheveux: '#111' }); frites(c, lerp(880, 1130, easeOut(clamp((d - .5) / .5))), 640, 1.2); titre(c, 'TON « AMI »', 1250, 220, 70, { couleur: CREME, contour: BRUN }); });
   ins(P('s5_04', 'imite'), '#e0a060', (c, d) => { const bulles = [[460, 380, (c) => suricate(c, 0, 120, .5, { regard: [0, 0] })], [960, 330, (c) => oiseauPerche(c, -20, 120, .45, 'rousserolle', {})], [1460, 380, (c) => oiseauPerche(c, -20, 120, .45, 'coucou', {})]]; bulles.forEach(([x, y, f], i) => { const k = clamp((d - i * .35) / .3); if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); plein(c, '#fff'); c.beginPath(); c.ellipse(0, 0, 200, 170, 0, 0, 7); remplir(c); c.save(); c.beginPath(); c.ellipse(0, 0, 190, 160, 0, 0, 7); c.clip(); f(c); c.restore(); c.restore(); }); oiseauPerche(c, W / 2, 1060, .9, 'drongo', { bec: Math.abs(Math.sin(d * 9)), regard: [-.1, .2] }); });
   const proche = V(BX + 80, BY - 240, 1.7), moyen = V(BX + 40, BY - 160, 1.3), sur = V(1090, KSOL - 200, 1.35), duo = V(840, 600, 1.05);
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.rouges - .2, ...proche], [T.kalahari, ...LARGE], [T.idee, ...proche], [D('s5_01'), ...moyen], [T.regarde, ...sur],
@@ -576,6 +576,7 @@ function secConclusion() {
 }
 
 // ---------- assemblage ----------
+const VIGS = Calques(); vignettes2(VIGS);
 const SECTIONS = { s0: secOuverture(), s6: secGilbert(), s5: secDede(), s4: secVanessa(), s3: secJessica(), s2: secJeanMichel(), s1: secMireille(), sconclusion: secConclusion() };
 TL.S.sconclusion.fin += 2.5;
 const DUREE_FINALE = TL.S.sconclusion.fin;
@@ -584,6 +585,7 @@ function frame(c, t) {
   if (amp > .01) { c.translate(W / 2, H / 2); c.scale(1 + .035 * amp, 1 + .035 * amp); c.rotate(Math.sin(t * 90) * .008 * amp); c.translate(-W / 2 + Math.sin(t * 97) * 16 * amp, -H / 2 + Math.cos(t * 83) * 12 * amp); }
   for (const s of TL.ordre) if (t < s.fin || s === TL.ordre[TL.ordre.length - 1]) { SECTIONS[s.id](c, t); break; }
   c.setTransform(1, 0, 0, 1, 0, 0);
+  if (!INSERTS.some(([x, d]) => t > x - .6 && t < x - .6 + d)) VIGS.dessine(c, t);
   for (let i = 0; i < TL.ordre.length - 1; i++) { const d = t - TL.ordre[i].fin; if (Math.abs(d) < .55) dossier(c, (d + .55) / 1.1, TITRES_DOSSIER[TL.ordre[i + 1].id]); }
 }
 const TITRES_DOSSIER = { s6: ['N°6', 'GILBERT'], s5: ['N°5', 'DÉDÉ'], s4: ['N°4', 'VANESSA'], s3: ['N°3', 'JESSICA'], s2: ['N°2', 'JEAN-MICHEL'], s1: ['N°1', 'MIREILLE'], sconclusion: ['', 'LES SUSPECTS'] };
