@@ -86,7 +86,7 @@ function note(c, t, a, b, val, prenom) {
   c.save(); c.fillStyle = `rgba(10,10,20,${k * .45})`; c.fillRect(0, 0, W, H);
   c.globalAlpha = k; c.translate(W / 2, H * .5 + lerp(80, 0, easeOut((t - a) / .4)));
   c.fillStyle = CREME; c.strokeStyle = BRUN; c.lineWidth = 10; c.beginPath(); c.roundRect(-560, -230, 1120, 460, 40); c.fill(); c.stroke();
-  titre(c, 'IMMORTALITÉ-MÈTRE', 0, -165, 52, { couleur: BRUN, contour: CREME, ombre: false, espace: 4 });
+  titre(c, (typeof NOTE_TITRE !== 'undefined' ? NOTE_TITRE : 'IMMORTALITÉ-MÈTRE'), 0, -165, 52, { couleur: BRUN, contour: CREME, ombre: false, espace: 4 });
   for (let i = 0; i < 10; i++) {
     const x0 = -470 + i * 94, f = clamp(p - i);
     c.fillStyle = 'rgba(58,29,12,.12)'; c.beginPath(); c.roundRect(x0, -95, 82, 120, 16); c.fill();

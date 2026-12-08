@@ -3,7 +3,7 @@
 // jouer() déforme l'animal (saut, écrasement, frisson, penché, fierté…) autour de son point d'origine,
 // lui donne une expression (yeux, sourire, regard) et dessine les symboles d'émotion.
 // Ancres : position de l'œil dans le repère de l'animal, et taille de référence des symboles (unités de l'animal).
-const ANCRES = { grenouille: [140, -172, 43], rat: [206, -118, 47], requin: [362, -50, 95], tardi: [206, -168, 90], axo: [112, -50, 105], meduse: [0, -105, 60] };
+const ANCRES = { grenouille: [140, -172, 43], rat: [206, -118, 47], requin: [362, -50, 95], tardi: [206, -168, 90], axo: [112, -50, 105], meduse: [0, -105, 60], opossum: [205, -160, 45], drongo: [80, -262, 45], coucou: [92, -300, 50], rousserolle: [60, -196, 35], luciole: [132, -6, 55], mante: [115, -300, 45], pieuvre: [10, -60, 70], suricate: [54, -318, 40] };
 
 // enveloppe d'une action : monte en .18 s, redescend sur .25 s
 const env = (t, a, d) => fenetre(t, a, a + d, Math.min(.25, d / 3));
