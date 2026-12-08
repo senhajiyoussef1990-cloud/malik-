@@ -57,7 +57,7 @@ function prepPelage() {
   const g = q.createLinearGradient(0, PESOL - 20, 0, H); g.addColorStop(0, '#f0c0a8'); g.addColorStop(1, '#d89a88'); q.fillStyle = g; q.beginPath(); q.moveTo(0, H); for (let x = 0; x <= W; x += 40) q.lineTo(x, PESOL - 10 + Math.sin(x / 140) * 8); q.lineTo(W, H); q.fill();
   for (let i = 0; i < 300; i++) rond(q, r() * W, PESOL + r() * 180, 2 + r() * 3, 'rgba(180,100,90,.25)');
   for (let i = 0; i < 26; i++) { const x = r() * W; poil(q, x, PESOL + 10 + r() * 60, 360 + r() * 300, 30, (r() - .4) * 200, r() < .5 ? '#f2cc98' : '#c87a3a', r() < .5 ? '#d8a060' : '#8a4a20'); }
-  D.sol = s; D.avant = Array.from({ length: 8 }, () => [r() * W, 300 + r() * 400, (r() - .5) * 300, r() < .5]);
+  D.sol = s; D.avant = Array.from({ length: 6 }, (_, i) => [i % 2 ? W - 40 - r() * 200 : 40 + r() * 200, 300 + r() * 400, (i % 2 ? 1 : -1) * (40 + r() * 120), r() < .5]); // seulement sur les bords : Ginette reste visible
 }
 function scenePelage(c, t, cam, acteurs, o = {}) {
   prepPelage(); const D = DEC3.pel;
