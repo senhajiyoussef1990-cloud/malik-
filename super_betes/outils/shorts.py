@@ -29,9 +29,9 @@ TOUS = {
         {"id": "mireille_mille_visages", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE PIEUVRE A", "MILLE VISAGES"], "sous": "(elle imite ses ennemis)"},
     ]),
     "ep03_les_costauds": ("LES COSTAUDS", [
-        {"id": "roger_six_autobus", "repliques": ["s3_03", "s3_04"], "titre": ["CE SCARABÉE TIRE", "6 AUTOBUS"], "sous": "(à condition de manger sa bouse)"},
-        {"id": "mimi_bat_roger", "repliques": ["s2_02", "s2_03"], "titre": ["PLUS FORT QUE", "L'INSECTE LE PLUS FORT"], "sous": "(et grand comme un point)"},
-        {"id": "rocky_poing_80kmh", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE CREVETTE", "BOXE À 80 KM/H"], "sous": "(et frappe deux fois)"},
+        {"id": "roger_six_autobus", "repliques": ["s3_03", "s3_04"], "titre": ["CE SCARABÉE TIRE", "6 AUTOBUS"], "sous": "(à condition de manger sa bouse)", "plein": True},
+        {"id": "mimi_bat_roger", "repliques": ["s2_02", "s2_03"], "titre": ["PLUS FORT QUE", "L'INSECTE LE PLUS FORT"], "sous": "(et grand comme un point)", "plein": True},
+        {"id": "rocky_poing_80kmh", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE CREVETTE", "BOXE À 80 KM/H"], "sous": "(et frappe deux fois)", "plein": True},
     ]),
 }
 EPISODE, SHORTS = TOUS[nom]
