@@ -122,6 +122,127 @@ function ring(c, x, y, w, k) {
 }
 function graine(c, x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); trace(c, ell(0, 0, 70, 46, .2), '#d8b060', 7); c.strokeStyle = 'rgba(120,80,30,.5)'; c.lineWidth = 4; c.beginPath(); c.moveTo(-50, -6); c.quadraticCurveTo(0, -20, 50, 6); c.stroke(); c.restore(); }
 
+
+// ===================================================================== VIGNETTES : une petite case animée illustre chaque phrase
+function vig(C, r, fond, dessin, cote = 'g', legende = null) {
+  const [a, b] = r; son('pop', a + .05, .3);
+  C.add((c, t) => {
+    if (t < a || t > b) return; const d = t - a, kin = easeOut(clamp(d / .3)), kout = sstep(b - .25, b, t);
+    const w = 640, h = 420, x0 = cote === 'd' ? W - 60 - w : cote === 'c' ? (W - w) / 2 : 60, y0 = cote === 'c' ? 120 : 190;
+    c.save(); c.translate(x0 + w / 2, y0 + h / 2); const e = lerp(.3, 1, kin) * (1 - kout * .6); c.scale(e, e);
+    c.rotate((1 - kin) * (cote === 'd' ? .25 : -.25) + (cote === 'd' ? .025 : cote === 'c' ? 0 : -.025)); c.globalAlpha = 1 - kout; c.translate(-w / 2, -h / 2);
+    c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.roundRect(14, 16, w, h, 26); c.fill();
+    c.fillStyle = '#fff'; c.beginPath(); c.roundRect(-10, -10, w + 20, h + 20, 30); c.fill(); c.strokeStyle = BRUN; c.lineWidth = 8; c.stroke();
+    c.save(); c.beginPath(); c.roundRect(0, 0, w, h, 22); c.clip(); c.fillStyle = fond; c.fillRect(0, 0, w, h); dessin(c, d, t);
+    if (legende) { const L = typeof legende === 'function' ? legende(d) : legende; if (L) { c.fillStyle = 'rgba(40,20,10,.85)'; c.fillRect(0, h - 62, w, 62); titre(c, L, w / 2, h - 30, 34, { couleur: JAUNE, contour: '#2a140a', ombre: false }); } }
+    c.restore(); c.restore();
+  });
+}
+const vsol = (c, y, col) => { c.fillStyle = col; c.fillRect(0, y, 640, 420 - y); c.strokeStyle = BRUN; c.lineWidth = 5; c.beginPath(); c.moveTo(0, y); c.lineTo(640, y); c.stroke(); };
+const X = (c, x, y, r, k = 1) => { if (k <= 0) return; c.save(); c.strokeStyle = ROUGE; c.lineWidth = 22; c.lineCap = 'round'; const q = r * easeOut(clamp(k)); c.beginPath(); c.moveTo(x - q, y - q); c.lineTo(x + q, y + q); c.moveTo(x + q, y - q); c.lineTo(x - q, y + q); c.stroke(); c.restore(); };
+const OK = (c, x, y, r, k = 1) => { if (k <= 0) return; c.save(); c.strokeStyle = '#2aa84a'; c.lineWidth = 24; c.lineCap = 'round'; c.lineJoin = 'round'; const q = easeOut(clamp(k)); c.beginPath(); c.moveTo(x - r, y); c.lineTo(x - r * .3, y + r * .7 * q); c.lineTo(x + r, y - r * .8 * q); c.stroke(); c.restore(); };
+const bulleTxt = (c, x, y, txt, taille = 40, col = BRUN) => titre(c, txt, x, y, taille, { couleur: '#fff', contour: col });
+const chevron = (c, d) => { for (let i = 0; i < 3; i++) { c.fillStyle = `rgba(255,255,255,${.12 + .1 * i})`; c.fillRect(0, ((d * 400 + i * 140) % 560) - 70, 640, 16); } };
+const grub = (c, x, y, s, d) => { c.save(); c.translate(x, y + Math.sin(d * 6) * 4); c.scale(s, s); c.strokeStyle = BRUN; c.lineWidth = 34; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, 40, .6, 4.2); c.stroke(); c.strokeStyle = '#f4ead0'; c.lineWidth = 24; c.stroke(); rond(c, -36, -22, 14, '#c88a3a'); c.restore(); };
+const ballePunch = (c, x, y, s) => { c.save(); c.translate(x, y); c.scale(s, s); plein(c, ROUGE); c.beginPath(); c.ellipse(0, 0, 60, 50, 0, 0, 7); remplir(c); c.fillStyle = 'rgba(255,255,255,.5)'; c.beginPath(); c.ellipse(-18, -18, 18, 10, -.4, 0, 7); c.fill(); c.restore(); };
+const eclair = (c, x, y, s) => { c.save(); c.translate(x, y); c.scale(s, s); plein(c, JAUNE); c.beginPath(); c.moveTo(20, -120); c.lineTo(-40, 10); c.lineTo(5, 10); c.lineTo(-20, 120); c.lineTo(50, -20); c.lineTo(5, -20); c.closePath(); remplir(c); c.restore(); };
+
+function sonsScene() {
+  son('ding', M('s0_00', 'impressionnant'), .4); son('whoosh', M('s6_01', 'glisse') - .1, .4); son('pop', M('s6_04', 'rien') - .2, .5); son('ding', M('s6_06', 'truc') + .2, .5);
+  son('ding', M('s5_03', 'force') - .2, .45); son('couine', M('s5_04', 'non'), .3); son('fanfare', M('s3_03', 'insecte') - .1, .3); son('ding', M('s3_05', 'champion'), .45);
+  son('whoosh', M('s2_00', 'mimi') - .1, .35); son('whoosh', M('s1_01', 'regardez'), .4); son('pop', M('s2_04', 'pourquoi'), .4);
+}
+sonsScene();
+function vignettes_s0(C) {
+  vig(C, P('s0_00', 'mesdames', 1, .1, .1), '#ffd890', (c, d) => { for (let i = 0; i < 10; i++) { const a = d * .8 + i * .63; c.fillStyle = 'rgba(255,255,255,.45)'; c.beginPath(); c.moveTo(320, 220); c.arc(320, 220, 600, a, a + .25); c.fill(); } trophee(c, 320, 340, .95, Math.sin(d * 3) * .06); for (let i = 0; i < 6; i++) etoile(c, 320 + Math.cos(d * 2 + i) * 210, 200 + Math.sin(d * 2 + i) * 110, 16, '#fff'); }, 'd', 'CHAMPIONNAT DU MONDE');
+  vig(C, P('s0_02', 'hui'), '#0e1a3a', (c, d) => { for (let i = 0; i < 40; i++) rond(c, hash(i) * 640, hash(i + 50) * 420, 2, '#fff'); planete(c, 320, 210, 110, d); const pops = [(x, y) => crocodile(c, x - 40, y, .07, {}), (x, y) => bousier(c, x, y, .17, {}), (x, y) => fourmi(c, x - 20, y, .13, {}), (x, y) => crevetteMante(c, x - 20, y, .13, {}), (x, y) => puce(c, x, y, .16, {}), (x, y) => acarien(c, x, y, .2, {})];
+    pops.forEach((f, i) => { const k = easeOut(clamp((d - .2 - i * .3) / .3)); if (k <= 0) return; const a = -2.6 + i * 1.04 + d * .3, x = 320 + Math.cos(a) * 230, y = 210 + Math.sin(a) * 150; c.save(); c.translate(x, y); c.scale(k, k); c.translate(-x, -y); f(x, y + 20); c.restore(); }); }, 'd', 'LES PLUS COSTAUDS DE LA PLANÈTE');
+}
+function vignettes_s6(C) {
+  vig(C, P('s6_00', 'puce'), '#f4ead8', (c, d) => { const k = easeOut(clamp((d - .2) / .6)); rond(c, 320, 300, 6, BRUN); c.save(); c.globalAlpha = k; puce(c, 320, 330, .5 * k + .02, { sourire: 1, regard: [-.1, .2] }); c.restore(); c.strokeStyle = '#6a4a2a'; c.lineWidth = 18; c.beginPath(); c.arc(320, 250, 60 + 110 * k, 0, 7); c.stroke(); c.lineWidth = 30; c.beginPath(); c.moveTo(320 + (60 + 110 * k) * .7, 250 + (60 + 110 * k) * .7); c.lineTo(320 + (60 + 110 * k) * 1.2, 250 + (60 + 110 * k) * 1.2); c.stroke(); }, 'g', 'UNE PUCE');
+  vig(C, P('s6_00', 'vit'), '#cfe8f8', (c, d) => { vsol(c, 380, '#9ad06a'); chat(c, 300, 390, .85, { t: d, ferme: clignement(d, 2) }); const h = Math.abs(Math.sin(d * 5)) * 40; puce(c, 260, 390 - 200 * .85 - h, .07, {}); fleche(c, 140, 70, 240, 180 - h, clamp(d / .4), ROUGE); titre(c, 'GINETTE', 120, 52, 30, { couleur: ROUGE, contour: '#fff' }); }, 'g', 'ADRESSE : SUR UN CHAT');
+  vig(C, [P('s6_01', 'plate')[0], P('s6_01', 'glisse')[1]], '#f4d8b0', (c, d) => { for (let i = 0; i < 9; i++) { c.fillStyle = i % 2 ? '#d8a060' : '#c08040'; c.fillRect(20 + i * 72, 0, 34, 420); } const y = ((d * 120) % 520) - 60; c.save(); c.translate(306, y); trace(c, ell(0, 0, 14, 70), '#9a4a22', 5); rond(c, 0, -52, 7, '#fff'); rond(c, 0, -52, 3.5, BRUN); c.restore(); }, 'g', 'VUE DE FACE : 0,2 MM');
+  vig(C, P('s6_02', 'talent'), '#ffe0a0', (c, d) => { vsol(c, 360, '#c89a5a'); c.fillStyle = '#e0303a'; c.fillRect(300, 230, 20, 130); c.fillRect(260, 230, 100, 16); const k = (d * .9) % 1, x = lerp(60, 580, k), y = 360 - Math.sin(k * Math.PI) * 300; puce(c, x, y, .22, { vol: 1, sourire: 1 }); }, 'g', 'SAUT EN HAUTEUR');
+  vig(C, P('s6_02', 'besoin'), '#e8f0ff', (c, d) => { vsol(c, 380, '#c8c8d0'); if (d < 1.7) { gorille(c, 320, 380, .55, { flechit: 1, sourire: 1, ceinture: 1 }); X(c, 320, 210, 140, (d - .8) / .3); } else { const k = (d - 1.7) * 3; ressort(c, 320, 370, 1, .5 + .5 * Math.sin(k * 2)); OK(c, 500, 140, 60, (d - 2) / .3); } }, 'g', (d) => d < 1.7 ? 'GROS MUSCLES ?' : 'UN RESSORT !');
+  vig(C, P('s6_04', 'violent'), '#2a2a4a', (c, d) => { for (let i = 0; i < 30; i++) rond(c, hash(i) * 640, (hash(i + 9) * 420 + d * 300) % 420, 2, '#fff'); fusee(c, 320 + Math.sin(d * 40) * 4, 400 - d * d * 120, .45, d); }, 'g', 'DÉCOLLAGE !');
+  vig(C, P('s6_04', 'decollage'), '#9ad0ff', (c, d) => { chevron(c, d * 3); c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 6; for (let i = 0; i < 7; i++) { const x = 80 + i * 80, y = ((d * 900 + i * 130) % 520) - 50; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + 90); c.stroke(); } c.save(); c.translate(320, 250); c.rotate(-Math.PI / 2); puce(c, 0, 80, .45, { joues: 1, vol: 1, ferme: .5 }); c.restore(); }, 'g', 'PLUS DE 100 G !');
+  vig(C, [P('s6_05', 'chat')[0] - .3, P('s6_05', 'toi')[1]], '#e0f0e0', (c, d) => { vsol(c, 360, '#c8b890'); chat(c, 90, 360, .3, { t: d }); chien(c, 300, 360, .3, { t: d }); canape(c, 510, 360, .35);
+    const pts = [[120, 280], [330, 270], [510, 300], [640, 120]], k = clamp(d / 2.6) * 3, i = Math.min(2, Math.floor(k)), f = k - i, [x0, y0] = pts[i], [x1, y1] = pts[i + 1]; puce(c, lerp(x0, x1, f), lerp(y0, y1, f) - Math.sin(f * Math.PI) * 140, .09, { vol: 1 }); }, 'g', 'DÉMÉNAGEMENTS : ILLIMITÉS');
+  vig(C, P('s6_05', 'paie'), '#f0e0c8', (c, d) => { vsol(c, 370, '#b08a5a'); const k = (d * .5) % 1, x = lerp(-60, 700, k), y = 370 - Math.abs(Math.sin(d * 5)) * 120; carton(c, x + 10, y - 70, .4, Math.sin(d * 5) * .1); puce(c, x, y, .18, { sourire: 1, vol: 1 }); }, 'g', 'DÉMÉNAGE TOUTE SEULE');
+}
+function vignettes_s5(C) {
+  vig(C, P('s5_00', 'fourmi'), '#d8ecc8', (c, d) => { vsol(c, 370, '#9a7a4a'); fourmi(c, 300, 370, .42, { marche: d, sourire: 1, regard: [-.1, .2] }); casque(c, 300 + 240 * .42, 370 - 205 * .42, .4); }, 'g', 'UNE FOURMI');
+  vig(C, P('s5_01', 'monde'), '#e8f4d8', (c, d) => { vsol(c, 360, '#9a7a4a'); for (let i = 0; i < 3; i++) { const x = ((i * 240 + d * 90) % 900) - 150; fourmi(c, x, 360, .2, { marche: d + i, porte: 1 }); feuille(c, x + 70, 300, 1.4, -.4 + i, ['#6ab840', '#c0642a', '#e0b040'][i]); } }, 'g', 'COSTAUDES, LES FOURMIS');
+  vig(C, P('s5_01', 'demenage'), '#f0e0c8', (c, d) => { vsol(c, 370, '#b08a5a'); fourmi(c, 260, 370, .3, { marche: d, porte: 1 }); for (let i = 0; i < 5; i++) carton(c, 340 + Math.sin(d * 4 + i) * 6, 330 - i * 46, .3, Math.sin(d * 3 + i) * .05); }, 'g', 'DÉMÉNAGEUR PRO');
+  vig(C, P('s5_02', 'ingenieurs'), '#e0e8f0', (c, d) => { vsol(c, 370, '#c8ccd8'); suricate(c, 170, 370, .45, { regard: [.5, -.1] }); microscope(c, 430, 370, .55); const k = Math.sin(d * 4) * 8; titre(c, '?', 320, 110 + k, 110, { couleur: ROUGE, contour: '#fff' }); }, 'g', 'LES INGÉNIEURS');
+  vig(C, [M('s5_03', 'cou') - .3, M('s5_03', 'encore', 2) + 1.2], '#e8eef4', (c, d, t) => { centrifugeuse(c, 230, 240, .5, d * d * 6, d); const marks = [M('s5_03', 'cou'), M('s5_03', 'encore'), M('s5_03', 'encore', 2)], n = marks.filter(m => t > m).length; for (let i = 0; i < n; i++) titre(c, ['TENU', 'ENCORE', 'ENCORE !'][i], 500, 90 + i * 90, 46 - i * 0, { couleur: i === 2 ? ROUGE : BRUN, contour: '#fff' }); }, 'g');
+  [M('s5_03', 'cou'), M('s5_03', 'encore'), M('s5_03', 'encore', 2)].forEach(m => son('ding', m, .45));
+  vig(C, P('s5_05', 'salle'), '#f0e6f0', (c, d) => { vsol(c, 380, '#b8b0c0'); const b = .7 + .3 * Math.sin(d * 5); gorille(c, 200, 380, .42, { bras: b, sueur: 1, bouche: 'o' }); haltere(c, 200, 380 - 600 * .42 * b - 20, .35, 'disques'); X(c, 200, 220, 120, (d - .7) / .3); fourmi(c, 470, 380, .2, { marche: d, porte: 1, sourire: 1 }); graine(c, 470 + 72, 380 - 40, .5); }, 'g', 'LA SALLE DE SPORT ? NON.');
+  vig(C, P('s5_05', 'articulation'), '#1e4a8a', (c, d) => { c.strokeStyle = 'rgba(255,255,255,.18)'; c.lineWidth = 2; for (let x = 0; x < 640; x += 32) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 420); c.stroke(); } for (let y = 0; y < 420; y += 32) { c.beginPath(); c.moveTo(0, y); c.lineTo(640, y); c.stroke(); }
+    const k = clamp(d / 1.4); c.strokeStyle = '#fff'; c.lineWidth = 6; c.setLineDash([900 * k, 2000]); c.beginPath(); c.ellipse(170, 210, 110, 70, 0, 0, 7); c.stroke(); c.beginPath(); c.ellipse(470, 190, 90, 80, 0, 0, 7); c.stroke(); c.setLineDash([]);
+    c.save(); c.translate(320, 200); c.rotate(d * 2); c.strokeStyle = JAUNE; c.lineWidth = 8; c.beginPath(); for (let i = 0; i < 16; i++) { const r = i % 2 ? 46 : 34, a = i / 16 * 6.283; c.lineTo(Math.cos(a) * r, Math.sin(a) * r); } c.closePath(); c.stroke(); c.restore(); titre(c, 'COU', 320, 290, 34, { couleur: JAUNE, contour: '#1e4a8a', ombre: false }); }, 'g', 'PLAN D\'INGÉNIEUR');
+}
+function vignettes_s4(C) {
+  vig(C, [P('s4_00', 'petit')[0], P('s4_00', 'costaud', 2)[1]], '#d8f0d0', (c, d) => { vsol(c, 340, '#7a9a5a'); if (d < 1.5) { crocodile(c, 280, 340, .12, { sourire: .8 }); X(c, 330, 300, 80, (d - .7) / .3); } else { const k = easeOut(clamp((d - 1.5) / .5)); crocodile(c, 230, 340, .12 + .2 * k, { gueule: .3, sourire: 1 }); } }, 'g', (d) => d < 1.5 ? 'UN PETIT COSTAUD ?' : 'UN COSTAUD. POINT.');
+  vig(C, P('s4_01', 'traverser'), '#5ab0e0', (c, d) => { vagues(c, 0, d, 'rgba(255,255,255,.2)'); for (const [x, w] of [[40, 160], [600, 160]]) { c.fillStyle = '#e8d090'; c.beginPath(); c.ellipse(x, 260, w, 70, 0, 0, 7); c.fill(); c.fillStyle = '#5ab84a'; c.beginPath(); c.ellipse(x, 240, w * .7, 50, 0, 0, 7); c.fill(); } c.setLineDash([16, 12]); c.strokeStyle = '#fff'; c.lineWidth = 5; c.beginPath(); c.moveTo(150, 280); c.quadraticCurveTo(320, 360, 490, 280); c.stroke(); c.setLineDash([]); const k = clamp(d / 2.2), x = lerp(150, 470, k); crocodile(c, x - 60, 330 - Math.sin(k * Math.PI) * 30, .1, {}); }, 'g', 'TRAVERSÉE EN SOLO');
+  vig(C, P('s4_02', '2012'), '#f4ecd8', (c, d) => { vsol(c, 370, '#c8b890'); c.save(); c.translate(470, 150); plein(c, '#fff'); c.beginPath(); c.roundRect(-90, -80, 180, 170, 12); remplir(c); c.fillStyle = ROUGE; c.fillRect(-88, -78, 176, 44); titre(c, '2012', 0, 30, 54, { couleur: BRUN, contour: '#fff', ombre: false }); c.restore(); suricate(c, 200, 370, .45, { regard: [.6, 0] }); c.strokeStyle = '#7a5a3a'; c.lineWidth = 10; c.beginPath(); c.moveTo(230, 260); c.lineTo(380, 300 + Math.sin(d * 4) * 10); c.stroke(); plein(c, '#d0d8e8'); c.beginPath(); c.roundRect(370, 280 + Math.sin(d * 4) * 10, 60, 40, 8); remplir(c); }, 'g', 'LES CHERCHEURS');
+  vig(C, P('s4_02', 'puissante'), '#ffd890', (c, d) => { for (let i = 0; i < 10; i++) { const a = d * .6 + i * .63; c.fillStyle = 'rgba(255,255,255,.4)'; c.beginPath(); c.moveTo(320, 220); c.arc(320, 220, 600, a, a + .25); c.fill(); } crocodile(c, -40, 400, .45, { gueule: Math.abs(Math.sin(d * 4)) * .8 }); trophee(c, 480, 380, .9); }, 'g', 'RECORD DU MONDE');
+  vig(C, P('s4_03', 'comparer', 2), '#fff0d0', (c, d) => { tartine(c, 320, 210, 1.2); c.fillStyle = '#fff0d0'; c.beginPath(); c.arc(320 + 156, 150, 26, 0, 7); c.arc(320 + 156, 190, 22, 0, 7); c.fill(); titre(c, 'TA MORSURE ↗', 260, 380, 38, { couleur: BRUN, contour: '#fff' }); }, 'g');
+  vig(C, P('s4_04', 'secret'), '#f4e8d0', (c, d) => { dossierSecret(c, 320 + Math.sin(d * 30) * 3, 200, .95); }, 'g', 'CHUT…');
+  vig(C, [P('s4_04', 'muscles')[0], P('s4_04', 'ouvrent')[1]], '#f8e8e0', (c, d, t) => { const ouvre = t > M('s4_04', 'ouvrent') - .2; crocodile(c, -76, 470, .9, { gueule: ouvre ? .08 + Math.abs(Math.sin(d * 9)) * .05 : 0, sourire: ouvre ? -.6 : .8 }); const p = 1 + Math.sin(d * 6) * .08;
+    if (!ouvre) { c.save(); c.globalAlpha = .85; plein(c, '#e0303a'); c.beginPath(); c.ellipse(185, 325, 80 * p, 42 * p, -.1, 0, 7); remplir(c); c.restore(); titre(c, 'FERMER : ÉNORME', 320, 60, 44, { couleur: ROUGE, contour: '#fff' }); }
+    else { plein(c, '#3a8ae0'); c.beginPath(); c.ellipse(215, 392, 16, 9, 0, 0, 7); remplir(c); fleche(c, 90, 250, 200, 380, 1, '#3a8ae0'); titre(c, 'OUVRIR : MINUSCULE', 320, 60, 44, { couleur: '#2a6ad0', contour: '#fff' }); } }, 'g');
+  vig(C, P('s4_05', 'taille'), '#d8f0d0', (c, d) => { vsol(c, 300, '#7a9a5a'); crocodile(c, 300, 300, .26, { sourire: 1 }); regle(c, 40, 320, 560, clamp(d / 1)); titre(c, '5 M', 320, 395, 40, { couleur: BRUN, contour: '#fff', alpha: clamp(d - .8) }); }, 'g');
+}
+function vignettes_s3(C) {
+  const vu = P('s3_00', 'vu', 1, .1, .5); son('rembobinage', vu[0], .4);
+  vig(C, vu, '#8a1a2a', (c, d) => { for (let i = 0; i < 9; i++) { c.fillStyle = i % 2 ? '#a02030' : '#7a1020'; c.fillRect(i * 72, 0, 72, 330); } vsol(c, 330, '#c89a5a'); const k = Math.abs(Math.sin(d * 3)); haltere(c, 360, 330 - 40 - k * 120, .32, 'bus'); bousier(c, 320, 335, .35, { pousse: 1, sourire: 1 }); c.fillStyle = 'rgba(255,255,255,.15)'; c.fillRect(0, ((d * 600) % 460) - 20, 640, 22); titre(c, '◀◀', 70, 50, 50, { couleur: '#fff', contour: '#000' }); }, 'g', 'TOUT À L\'HEURE…');
+  vig(C, P('s3_01', 'boules'), '#cfe8a8', (c, d) => { vsol(c, 360, '#9a8a5a'); const x = 120 + (d * 70) % 300; c.save(); c.translate(x + 200, 300); c.rotate(d * 3); trace(c, ell(0, 0, 70, 70), '#6a4a2a', 6); c.strokeStyle = 'rgba(0,0,0,.3)'; c.lineWidth = 5; c.beginPath(); c.moveTo(-50, 0); c.lineTo(50, 0); c.stroke(); c.restore(); bousier(c, x, 362, .3, { pousse: 1, marche: d }); }, 'g', 'LES COUSINS : BOULES');
+  vig(C, P('s3_01', 'madame'), '#6a4a2a', (c, d) => { c.fillStyle = '#3a2410'; c.beginPath(); c.ellipse(320, 230, 270, 150, 0, 0, 7); c.fill(); const n = Math.min(3, Math.floor(d / .5)); for (let i = 0; i < 3; i++) { if (d < 2.4 && i < n) oeuf(c, 210 + i * 110, 290, .5, '#f4ead0', '#e0d0a0', i); if (d >= 2.4) grub(c, 210 + i * 110, 270, .8, d + i); } bouse(c, 320, 80, .7, d); if (d > 2.8) titre(c, 'MIAM !', 470, 150, 44, { couleur: JAUNE, contour: BRUN }); }, 'g', (d) => d < 2.4 ? 'LES ŒUFS' : 'LES BÉBÉS AU BUFFET');
+  vig(C, P('s3_02', 'tunnel'), '#cfe8a8', (c, d) => { vsol(c, 340, '#9a8a5a'); c.fillStyle = '#2a1a0a'; c.beginPath(); c.ellipse(420, 340, 110, 90, 0, Math.PI, 0); c.fill(); const k = easeOut(clamp(d / .5)); c.save(); c.translate(180, 340 - (1 - k) * 300); c.strokeStyle = '#7a5a3a'; c.lineWidth = 14; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -130); c.stroke(); plein(c, '#e8d0a0'); c.beginPath(); c.roundRect(-110, -230, 220, 110, 10); remplir(c); titre(c, 'PRIVÉ !', 0, -175, 48, { couleur: ROUGE, contour: '#e8d0a0', ombre: false }); c.restore(); bousier(c, 420, 345, .26, { sourire: -.5, regard: [-.4, .1] }); }, 'g', 'DÉFENSE D\'ENTRER');
+  vig(C, P('s3_03', 'chercheurs'), '#e8eef4', (c, d) => { vsol(c, 340, '#c8ccd8'); suricate(c, 160, 360, .42, { regard: [.6, .1] }); plein(c, '#fff'); c.beginPath(); c.roundRect(210, 230, 70, 90, 6); remplir(c); for (let i = 0; i < 4; i++) { c.fillStyle = BRUN; c.fillRect(222, 248 + i * 16, 46 * clamp(d - i * .3), 5); } bousier(c, 450, 340, .3, { sourire: .2 }); c.strokeStyle = BRUN; c.lineWidth = 3; c.beginPath(); c.moveTo(420, 320); c.lineTo(600, 320); c.stroke(); }, 'g', 'LE LABO');
+  vig(C, P('s3_04', 'uniquement'), '#f4ecd8', (c, d) => { plein(c, '#fff'); c.beginPath(); c.ellipse(420, 300, 170, 50, 0, 0, 7); remplir(c); bouse(c, 420, 300, .5, d); c.strokeStyle = '#a0a0a8'; c.lineWidth = 10; c.beginPath(); c.moveTo(600, 180); c.lineTo(600, 330); c.stroke(); bousier(c, 160, 370, .4, { muscles: .5 + .5 * Math.sin(d * 4), sourire: 1, regard: [.6, .2] }); }, 'g', 'MENU DU CHAMPION');
+  vig(C, P('s3_05', 'tire'), '#cfe8f8', (c, d) => { vsol(c, 360, '#9ad06a'); const x = 560 - (d * 30) % 60; c.save(); c.translate(-(d * 40) % 100, 0); c.restore(); for (let i = 0; i < 3; i++) bus(c, 140 - i * 170 + d * 25, 360, .22); c.strokeStyle = BRUN; c.lineWidth = 5; c.beginPath(); c.moveTo(220 + d * 25, 320); c.lineTo(x, 330); c.stroke(); bousier(c, x + 40, 365, .3, { pousse: 1, marche: d, sourire: -.3 }); }, 'g', '+ DE 1 000 FOIS SON POIDS');
+  vig(C, P('s3_05', 'defend'), '#6a4a2a', (c, d) => { c.fillStyle = '#cfe8f8'; c.fillRect(0, 0, 640, 120); bouse(c, 320, 150, .9, d); c.fillStyle = '#3a2410'; c.beginPath(); c.ellipse(360, 320, 220, 80, 0, 0, 7); c.fill(); for (let i = 0; i < 3; i++) grub(c, 330 + i * 90, 320, .55, d + i); bousier(c, 150, 350, .3, { sourire: -.4, regard: [.6, 0] }); }, 'g', 'PAPA ROGER VEILLE');
+}
+function vignettes_s2(C) {
+  C.add((c, t) => loupe(c, t, M('s2_00', 'mimi') - .1, M('s2_00', 'acarien') - .3, W / 2, H * .62));
+  vig(C, P('s2_00', 'mesure'), '#f4f0e0', (c, d) => { c.save(); c.scale(3, 3); regle(c, 10, 60, 200, 1); c.restore(); c.fillStyle = 'rgba(224,48,58,.35)'; c.fillRect(30 + 60 * 0, 180, 60, 120); acarien(c, 60, 180, .05, {}); fleche(c, 200, 110, 80, 170, clamp(d / .4), ROUGE); titre(c, '1 MM', 260, 90, 50, { couleur: ROUGE, contour: '#fff' }); }, 'g');
+  vig(C, P('s2_01', 'terre'), '#7a5a3a', (c, d) => { c.fillStyle = '#cfe8f8'; c.fillRect(0, 0, 640, 140); for (let i = 0; i < 14; i++) { c.fillStyle = i % 2 ? '#5aa040' : '#4a8a30'; c.beginPath(); c.arc(i * 50, 150, 44, Math.PI, 0); c.fill(); } for (let i = 0; i < 25; i++) rond(c, hash(i) * 640, 200 + hash(i + 3) * 220, 5 + hash(i + 7) * 8, '#5a3a20'); acarien(c, 100 + (d * 60) % 440, 260, .12, { marche: d }); }, 'g', 'TERRE + MOUSSE');
+  vig(C, P('s2_01', 'croiser'), '#cfe8f8', (c, d) => { vsol(c, 380, '#7ab84a'); gorille(c, 760 - d * 160, 560, 1.1, { marche: d }); acarien(c, 250, 382, .1, { sourire: 1 }); c.strokeStyle = BRUN; c.lineWidth = 4; c.beginPath(); c.moveTo(250, 340); c.lineTo(250, 300); c.stroke(); titre(c, 'COUCOU !', 250, 280, 30, { couleur: BRUN, contour: '#fff' }); }, 'g', 'PERSONNE NE LA VOIT');
+  vig(C, P('s2_02', '2007'), '#f4ecd8', (c, d) => { [['#1a1a1a', 0], ['#d0202a', 1], ['#f2c020', 2]].forEach(([col, i]) => { c.fillStyle = col; c.fillRect(0, i * 24, 640, 24); }); vsol(c, 370, '#c8b890'); suricate(c, 190, 380, .45, { regard: [.6, .1] }); plein(c, '#d0d8e8'); c.beginPath(); c.roundRect(360, 240, 120, 80, 10); remplir(c); cadran(c, 420, 170, 50, clamp(d / 2), '', d); acarien(c, 500, 320, .14, { agrippe: 1 }); }, 'g', 'ALLEMAGNE, 2007');
+  vig(C, P('s2_03', 'techniquement'), '#fff4d8', (c, d) => { fourmi(c, 120, 230, .2, {}); X(c, 170, 190, 70, (d - .4) / .3); titre(c, '6 PATTES', 160, 300, 40, { couleur: BRUN, contour: '#fff' }); acarien(c, 470, 230, .28, { sourire: 1 }); OK(c, 520, 120, 40, (d - .9) / .3); titre(c, '8 PATTES', 470, 300, 40, { couleur: '#2a8a3a', contour: '#fff' }); }, 'g', 'PAS UN INSECTE');
+  vig(C, P('s2_03', 'cousine'), '#e8dff0', (c, d) => { vsol(c, 360, '#c8b8d0'); araignee(c, 210, 360, .8, d); acarien(c, 440, 360, .4, { sourire: 1, regard: [-.4, .1] }); coeurForme(c, 330, 140 - Math.abs(Math.sin(d * 3)) * 20, 40); }, 'g', 'LA FAMILLE');
+  vig(C, P('s2_04', 'accroche'), '#5aa040', (c, d) => { c.fillStyle = '#3a7a2a'; c.fillRect(280, 0, 80, 420); c.strokeStyle = 'rgba(255,255,255,.6)'; c.lineWidth = 5; for (let i = 0; i < 6; i++) { const y = ((d * 700 + i * 90) % 500) - 40; c.beginPath(); c.moveTo(0, y); c.lineTo(200, y + 10); c.stroke(); } const tr = Math.sin(d * 40) * 4; for (const y of [140, 280]) { c.save(); c.translate(tr, y); c.strokeStyle = BRUN; c.lineWidth = 34; c.lineCap = 'round'; c.beginPath(); c.moveTo(120, 0); c.lineTo(270, 0); c.stroke(); c.strokeStyle = '#8a4a20'; c.lineWidth = 22; c.stroke(); c.strokeStyle = '#2a1a0a'; c.lineWidth = 14; c.beginPath(); c.arc(300, 20, 30, -2.6, 1.2); c.stroke(); c.restore(); } }, 'g', 'TRÈS, TRÈS FORT');
+  vig(C, P('s2_05', 'celebre'), '#3a1a3a', (c, d) => { c.fillStyle = '#c0202a'; c.beginPath(); c.moveTo(220, 420); c.lineTo(420, 420); c.lineTo(360, 200); c.lineTo(280, 200); c.fill(); lion(c, 320, 210, .55, d); for (let i = 0; i < 4; i++) { if (hash(i + Math.floor(d * 6)) > .6) { c.fillStyle = 'rgba(255,255,255,.9)'; c.beginPath(); c.arc(80 + i * 160, 80 + (i % 2) * 60, 30, 0, 7); c.fill(); } } acarien(c, 560, 380, .07, {}); titre(c, '…', 560, 340, 30, { couleur: '#fff', contour: '#000' }); }, 'g', 'LES STARS, C\'EST LES AUTRES');
+  vig(C, P('s2_05', 'films'), '#202030', (c, d) => { clap(c, 320, 230, 1, Math.abs(Math.sin(d * 4))); X(c, 320, 200, 150, (d - 1) / .3); }, 'g', 'BUDGET : 0 €');
+  vig(C, P('s2_05', 'pourtant'), '#ffe0a0', (c, d) => { vsol(c, 370, '#5aa040'); const k = Math.abs(Math.sin(d * 3)); haltere(c, 320, 370 - 90 - k * 90, .28, 'disques'); acarien(c, 320, 372, .45, { sourire: 1, couronne: 1, regard: [0, -.3] }); }, 'g', 'POIDS PLUME, FORCE MAX');
+}
+function vignettes_s1(C) {
+  vig(C, P('s1_00', 'crevette'), '#d8f0f8', (c, d) => { vsol(c, 380, '#d8c890'); paonQueue(c, 320, 380, .9, easeOut(clamp(d / .6))); crevetteMante(c, 240, 390, .3, { sourire: 1, t: d }); }, 'g', 'CREVETTE + MANTE + PAON');
+  vig(C, P('s1_02', 'mange'), '#fff4e0', (c, d) => { titre(c, 'MENU', 320, 60, 54, { couleur: ROUGE, contour: '#fff' }); if (d > .3) crabe(c, 180, 330, .33, { t: d }); if (d > 1.1) escargot(c, 460, 320, .9, d); }, 'g', 'CRABES ET ESCARGOTS');
+  vig(C, P('s1_02', 'proies'), '#d8e8f0', (c, d) => { vsol(c, 370, '#d8c890'); crabe(c, 260, 370, .45, { t: d, fier: 1 }); bouclier(c, 480, 250, .55 + Math.sin(d * 4) * .02, d); }, 'g', 'BLINDÉS');
+  vig(C, P('s1_02', 'rapides'), '#ffd23f', (c, d) => { chevron(c, d * 4); const k = (d * 2) % 1; ballePunch(c, lerp(-40, 700, k), 210, 1); c.strokeStyle = BRUN; c.lineWidth = 8; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(lerp(-40, 700, k) - 80 - i * 40, 180 + i * 20); c.lineTo(lerp(-40, 700, k) - 200 - i * 40, 180 + i * 20); c.stroke(); } eclair(c, 540, 120, .7); }, 'g', 'PLUS RAPIDE QUE L\'ÉCLAIR');
+  C.add((c, t) => vhs(c, t, ...P('s1_03', 'fou'))); son('ralenti', P('s1_03', 'fou')[0], .4);
+  vig(C, P('s1_03', 'si'), '#2a7ab0', (c, d) => { const k = clamp((d % 1.6) / .5), x = lerp(60, 520, k); c.fillStyle = '#8ad0f0'; c.beginPath(); c.moveTo(0, 140); for (let xx = 0; xx <= 640; xx += 20) c.lineTo(xx, 140 + Math.sin(xx * .05 + d * 4) * 8); c.lineTo(640, 300); c.lineTo(0, 300); c.fill(); c.fillStyle = '#ffffff'; c.beginPath(); c.ellipse((60 + x) / 2, 220, Math.max(10, (x - 60) / 2), 40 * (1 - clamp((d % 1.6 - .5) / 1)), 0, 0, 7); c.fill(); ballePunch(c, x, 220, .9); }, 'g', 'L\'EAU N\'A PAS LE TEMPS');
+  vig(C, P('s1_03', 'deux'), '#1e5a7a', (c, d) => { crabe(c, 420, 340, .45, { casse: d > 1.2 ? 1 : 0, t: d }); for (const [tt, n, x] of [[.3, '1', 300], [1.1, '2', 470]]) { const k = fenetre(d, tt, tt + 1.4, .1); if (k > 0) { c.save(); c.globalAlpha = k; etoile(c, x, 200, 80, '#fff8a0'); titre(c, n, x, 205, 70, { couleur: ROUGE, contour: '#fff' }); c.restore(); } } }, 'g', '1 COUP = 2 CHOCS');
+  [.3, 1.1].forEach(x => son('poing', P('s1_03', 'deux')[0] + x, .4));
+  vig(C, P('s1_05', 'yeux'), '#e8f8e8', (c, d) => { oeil(c, 200, 210, 110, { iris: '#3a8a6a', rx: Math.sin(d * 2.3) * .7, ry: Math.cos(d * 1.7) * .6, trait: BRUN }); oeil(c, 440, 210, 110, { iris: '#3a8a6a', rx: Math.sin(d * 3.1 + 2) * .7, ry: Math.sin(d * 2.2) * .6, trait: BRUN }); }, 'g', 'CHACUN SA ROUTE');
+  vig(C, P('s1_05', 'poing'), '#ffd890', (c, d) => { trophee(c, 180, 380, .75); ballePunch(c, 180, 220 - Math.abs(Math.sin(d * 3)) * 10, .7); trophee(c, 460, 380, .75); oeil(c, 460, 220, 40, { iris: '#3a8a6a', rx: Math.sin(d * 2) * .6, trait: BRUN }); }, 'g', 'DOUBLE CHAMPIONNE');
+}
+function vignettes_conclusion(C) {
+  const rec = [['ginette', (c, d) => { vsol(c, 360, '#f4d8b0'); const k = (d * 1.1) % 1; puce(c, lerp(80, 560, k), 360 - Math.sin(k * Math.PI) * 280, .2, { vol: 1 }); }, '× 100 SA TAILLE'],
+    ['fabrice', (c, d) => { vsol(c, 360, '#9a7a4a'); fourmi(c, 300, 360, .45, { cou: .5 + .5 * Math.sin(d * 4), sourire: 1 }); }, 'LE COU D\'ACIER'],
+    ['bruno', (c, d) => { crocodile(c, -40, 400, .45, { gueule: Math.abs(Math.sin(d * 4)) * .8 }); }, '16 414 NEWTONS'],
+    ['roger', (c, d) => { vsol(c, 360, '#9ad06a'); for (let i = 0; i < 3; i++) bus(c, 120 - i * 170 + d * 25, 360, .22); bousier(c, 520, 365, .3, { pousse: 1, marche: d }); }, '6 AUTOBUS'],
+    ['mimi', (c, d) => { rond(c, 320, 200, 20 + Math.abs(Math.sin(d * 3)) * 10, BRUN); acarien(c, 320, 360, .2, { couronne: 1, sourire: 1 }); }, 'LA TAILLE D\'UN POINT'],
+    ['rocky', (c, d) => { c.fillStyle = '#2a7ab0'; c.fillRect(0, 0, 640, 420); crevetteMante(c, 200, 380, .38, { frappe: (d % 1) < .3 ? 1 : 0, gants: 1, t: d }); }, '80 KM/H']];
+  rec.forEach(([n, f, l]) => vig(C, P('sconclusion_00', n), '#ffe8b0', f, 'c', l));
+  vig(C, P('sconclusion_01', 'gros'), '#e8f0ff', (c, d) => { vsol(c, 380, '#c8c8d0'); gorille(c, 320, 380, .55, { flechit: d < 1.2 ? 1 : 0, sueur: 1, sourire: d < 1.2 ? 1 : -1, bouche: d < 1.2 ? null : 'o' }); X(c, 320, 200, 140, (d - 1.2) / .3); }, 'c', 'ÊTRE GROS ? ÇA NE SUFFIT PAS');
+  vig(C, [P('sconclusion_02', 'bras')[0], P('sconclusion_02', 'mimi')[1]], '#f4e0c0', (c, d) => { plein(c, '#8a5a32'); c.beginPath(); c.rect(120, 330, 400, 30); remplir(c); const k = Math.sin(d * 3) * 30; bousier(c, 200 + k, 330, .32, { pousse: 1, sourire: -.5, ferme: .3 }); c.save(); c.translate(440 + k, 330); c.scale(-1, 1); acarien(c, 0, 0, .3, { sourire: 1, agrippe: 1 }); c.restore(); rond(c, 320 + k, 270, 22, '#5a3a20'); titre(c, 'ROGER', 160, 60, 40, { couleur: '#cfd6e0', contour: BRUN }); titre(c, 'MIMI', 480, 60, 40, { couleur: JAUNE, contour: BRUN }); titre(c, 'VS', 320, 60, 36, { couleur: '#fff', contour: BRUN }); }, 'c', 'BRAS DE FER');
+  vig(C, P('sconclusion_03', 'sinon'), '#f0e0c8', (c, d) => { vsol(c, 400, '#a08060'); porte(c, 320 + Math.sin(d * 30) * (d % 1 < .4 ? 5 : 0), 400, .85, 1); if (d % 1 < .4) titre(c, 'TOC TOC', 500, 100, 54, { couleur: ROUGE, contour: '#fff' }); }, 'c', 'C\'EST ROCKY…');
+}
+
 // ===================================================================== OUVERTURE : le championnat
 function secOuverture() {
   const S = TL.S.s0, C = Calques(), HX = 720, RX = 1320;
@@ -129,7 +250,7 @@ function secOuverture() {
     roger: M('s0_01', 'roger'), bousier: M('s0_01', 'bousier'), taille: M('s0_01', 'taille'), six: M('s0_01', 'six'), echauf: M('s0_01', 'echauffement'),
     parle: M('s0_02', 'parle'), costauds: M('s0_02', 'costauds'), previens: M('s0_02', 'previens'), gros: M('s0_02', 'gros'), gagner: M('s0_02', 'gagner'), bienvenue: M('s0_02', 'bienvenue'), episode: M('s0_02', 'episode') };
   const entre = F('s0_00') + .1, leve = D('s0_01') - .3;
-  son('tension', 0, .3); ambiance('public', 0, S.fin, .2); son('foule', T.soul + .6, .35); son('klaxon', leve - .1, .55); son('ressort', leve, .3);
+  vignettes_s0(C); son('tension', 0, .3); ambiance('public', 0, S.fin, .2); son('foule', T.soul + .6, .35); son('klaxon', leve - .1, .55); son('ressort', leve, .3);
   C.eti(T.kilos, '120 KG DE MUSCLES', W * .32, 170, T.deux - .1, .04);
   C.cpt(T.deux - .1, 0, 2, '× SON POIDS', W * .28, 330, 120, 'impressionnant', D('s0_01') - .4);
   C.carton(T.roger, T.roger + 4.5, 'N°3', 'ROGER', 'bousier  ·  un centimètre  ·  pas d\'échauffement');
@@ -142,8 +263,10 @@ function secOuverture() {
     sceneArene(c, t, cam, (c) => {
       // le culturiste
       const tr = choc ? Math.sin(t * 30) * 2 : Math.sin(t * 40) * 4 * lHum;
-      bonhomme(c, HX + tr, ASOL - 40, 1.25, { slip: 1, brasG: lerp(.3, 2.9, lHum), brasD: lerp(-.3, -2.9, lHum), yeux: choc ? 'ronds' : lHum > .5 ? 'fermes' : 'ouverts', bouche: choc ? 'o' : 'sourire', sueur: lHum });
-      const by = lerp(ASOL - 60, ASOL - 40 - 600 * 1.25, lHum) + (choc ? (t - leve) * 0 : 0);
+      const flex = fen(t, T.voici - .2, T.soul - .4, .3), triste = sstep(T.gros - .2, T.gros + .3, t) * (1 - sstep(T.bienvenue - .3, T.bienvenue, t));
+      gorille(c, HX + tr, ASOL - 40, 1.05, { bras: lHum, flechit: flex, bouche: choc && t < T.parle ? 'o' : null, sourire: lerp(.8, -1, triste), ferme: lHum > .5 && !choc ? .6 : 0, sueur: lHum, regard: choc ? [.6, 0] : [0, .1] });
+      if (fen(t, T.impr - .1, T.impr + 1.2, .1) > 0) for (let i = 0; i < 8; i++) { const a = i * .785 + t, r = 260 + (t - T.impr) * 200; etoile(c, HX + Math.cos(a) * r, ASOL - 450 + Math.sin(a) * r * .6, 26, JAUNE); }
+      const by = lerp(ASOL - 60, ASOL - 40 - 600 * 1.05, lHum);
       haltere(c, HX + tr, choc ? ASOL - 50 : by, .7, 'disques');
       // Roger
       if (t > entre) {
@@ -176,7 +299,7 @@ function secGinette() {
     bond: M('s6_05', 'bond'), chat2: M('s6_05', 'chat'), chien: M('s6_05', 'chien'), canape: M('s6_05', 'canape', 2), toi: M('s6_05', 'toi'), demenage: M('s6_05', 'demenage'),
     forte: M('s6_06', 'forte'), truc: M('s6_06', 'truc'), ressort2: M('s6_06', 'ressort'),
   };
-  C.num(T.num, 6);
+  C.num(T.num, 6); vignettes_s6(C);
   C.carton(T.prenom, T.prenom + 5, 'N°6', 'GINETTE', 'puce du chat  ·  partout  ·  saut en hauteur');
   C.cpt(T.mm - .2, 0, 3, ' MM', W * .74, 300, 140, 'taille adulte', T.ailes - .2);
   C.tam(T.ailes + .2, 'SANS AILES', W * .7, H * .3, T.probleme + 1, '#2a6ad0');
@@ -200,8 +323,8 @@ function secGinette() {
     ...actions('s6_06', [['forte', 1.2, 'non'], ['ressort', 1.6, 'fier', { e: 'eclair' }]]),
   ];
   const ins = C.ins;
-  ins(P('s6_03', 'immeuble'), '#8fd0ff', (c, d) => { sol(c, 940, '#7ac04a'); immeuble(c, W / 2 + 120, 940, 760, 300); const k = clamp(d / 1.4), x = lerp(500, 1450, k), y = 940 - Math.sin(k * Math.PI) * 900; c.save(); c.translate(x, y); c.rotate((k - .5) * .6); bonhomme(c, 0, 0, .5, { brasG: 2.4, brasD: -2.4, yeux: 'ronds', bouche: 'o' }); c.restore(); titre(c, '50 ÉTAGES', 320, 220, 90, { couleur: CREME, contour: BRUN }); titre(c, '… pour aller chercher le pain', 420, 320, 40, { couleur: '#fff', contour: BRUN, poids: 800 }); });
-  ins(P('s6_04', 'pilote'), '#9ab0d0', (c, d) => { c.fillStyle = '#3a4a6a'; c.fillRect(0, 0, W, H); bonhomme(c, W / 2 - 300, 900, 1.2, { yeux: d > .8 ? 'fermes' : 'ronds', bouche: 'o', haut: '#6a7a4a', sueur: 1 }); cadran(c, W / 2 + 350, H / 2, 220, clamp(d / 1.2) * .6, '9 G', d); titre(c, 'BORD DU MALAISE', W / 2 + 350, 180, 70, { couleur: '#ffb070', contour: BRUN }); });
+  ins(P('s6_03', 'immeuble'), '#8fd0ff', (c, d) => { sol(c, 940, '#7ac04a'); immeuble(c, W / 2 + 120, 940, 760, 300); const k = clamp(d / 1.4), x = lerp(500, 1450, k), y = 940 - Math.sin(k * Math.PI) * 900; c.save(); c.translate(x, y); c.rotate((k - .5) * .6); gorille(c, 0, 0, .4, { bras: 1, bouche: 'o' }); baguette(c, 0, -260, .6, .3); c.restore(); titre(c, '50 ÉTAGES', 320, 220, 90, { couleur: CREME, contour: BRUN }); titre(c, '… pour aller chercher le pain', 420, 320, 40, { couleur: '#fff', contour: BRUN, poids: 800 }); });
+  ins(P('s6_04', 'pilote'), '#9ab0d0', (c, d) => { c.fillStyle = '#3a4a6a'; c.fillRect(0, 0, W, H); aigle(c, W / 2 - 330, 620 + Math.sin(d * 20) * 6, 1.6, d); lunettesSoleil(c, W / 2 - 300, 520, 1.2); cadran(c, W / 2 + 350, H / 2, 220, clamp(d / 1.2) * .6, '9 G', d); titre(c, 'BORD DU MALAISE', W / 2 + 350, 180, 70, { couleur: '#ffb070', contour: BRUN }); });
   const proche = V(GX + 150, GY - 160, 1.9), moyen = V(GX + 60, GY - 150, 1.35), large = V(GX, GY - 250, 1.05), haut = V(GX, GY - 650, 1.2);
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.puce, ...proche], [T.chat, ...large], [T.ailes, ...proche], [D('s6_01'), ...moyen], [T.gratte - .2, ...large], [T.promene, ...moyen],
     [D('s6_02'), ...moyen], [T.ressort, ...proche], [T.comprime, ...moyen], [T.libere - .1, ...large], [T.envole + .2, ...haut], [T.libere + 1.8, ...moyen], [D('s6_04'), ...moyen], [T.rien, ...proche], [D('s6_05'), ...large], [D('s6_06'), ...moyen], [T.ressort2, ...proche]];
@@ -217,7 +340,11 @@ function secGinette() {
     scenePelage(c, t, plans(t, cam), (c) => {
       // trait de vitesse pendant le saut
       if (v1 >= 0 && monte < 1) { c.save(); c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.moveTo(GX, GY - 100); c.lineTo(GX, GY - 100 + yVol); c.stroke(); c.restore(); }
+      const gl = sstep(M('s6_01', 'glisse') - .2, M('s6_01', 'glisse') + 1.2, t) * (1 - sstep(M('s6_01', 'gratte'), M('s6_01', 'gratte') + .8, t)) * 260; c.save(); c.translate(gl, 0);
       jouer(c, 'puce', GX, GY + yVol - bond2, GS, t, JEU, { ferme: clignement(t, 6), sourire: .6 }, (o) => puce(c, GX, GY + yVol - bond2, GS, { ...o, accroupi: acc, vol: enVol, joues: fen(t, T.gravite - .4, T.rien, .3) }), 6);
+      const lun = fen(t, T.rien - .3, F('s6_04') + .8, .2); if (lun > 0) lunettesSoleil(c, GX + 165 * GS, GY + yVol - 122 * GS - (1 - easeOut(lun)) * 300, 1.05);
+      const amp = fen(t, T.truc - .2, F('s6_06') + .6, .2); if (amp > 0) { c.save(); c.globalAlpha = amp; ampoule(c, GX + 120 * GS, GY - 330 * GS, .8, t > T.truc + .2); c.restore(); }
+      c.restore();
       if (acc > .05) ressort(c, GX - 260, GY - 20, .9, acc);
     });
     if (griffe > 0) griffeChat(c, gx, -60, 2.2, .3);
@@ -237,7 +364,7 @@ function secFabrice() {
     solide: M('s5_04', 'solide'), grue: M('s5_04', 'grue'), camion2: M('s5_04', 'camion'), tester: M('s5_04', 'tester'), demande: M('s5_04', 'demande'),
     salle: M('s5_05', 'salle'), articulation: M('s5_05', 'articulation'), robots: M('s5_05', 'robots'), rentrer: M('s5_05', 'rentrer'), graine: M('s5_05', 'graine'),
   };
-  C.num(T.num, 5);
+  C.num(T.num, 5); vignettes_s5(C);
   C.carton(T.prenom, T.prenom + 5, 'N°5', 'FABRICE', 'fourmi des bois  ·  Amérique du Nord  ·  résistance du cou');
   C.eti(T.milliers, 'DES MILLIERS DE COLLÈGUES', W * .5, 150, T.transport - .1);
   C.tam(T.camion, 'SANS CAMION', W * .7, H * .3, F('s5_00') + .6, '#2a6ad0');
@@ -259,7 +386,7 @@ function secFabrice() {
   ];
   const ins = C.ins;
   ins(P('s5_02', 'centrifugeuse'), '#c8d8e8', (c, d) => { c.fillStyle = '#e8eef4'; c.fillRect(0, 0, W, H); centrifugeuse(c, W / 2 - 200, H / 2 + 40, 1.1, d * d * 6, d); cadran(c, W - 380, H / 2, 170, clamp(d / 3), '× POIDS', d); titre(c, 'CENTRIFUGEUSE', W / 2 - 200, 120, 70, { couleur: '#3a5a8a', contour: '#fff' }); });
-  ins(P('s5_04', 'grue'), '#ffd080', (c, d) => { sol(c, 980, '#9a9a9a'); grue(c, 400, 980, 1); const k = clamp((d - .3) / .8), yb = 420 + k * 0; c.strokeStyle = BRUN; c.lineWidth = 6; c.beginPath(); c.moveTo(1000, 420); c.lineTo(1000, 440); c.stroke(); c.save(); c.translate(1000, 440); c.rotate(Math.PI); bonhomme(c, 0, -520, .9, { yeux: 'ronds', bouche: 'o', brasG: .8, brasD: -.8 }); c.restore(); c.strokeStyle = BRUN; c.lineWidth = 6; c.beginPath(); c.moveTo(1000, 900); c.lineTo(1000, 930); c.stroke(); camion(c, 1000, 930 + Math.sin(d * 3) * 6, .5 + k * .1); titre(c, 'SUSPENDU PAR LE COU', 1400, 220, 60, { couleur: CREME, contour: BRUN }); });
+  ins(P('s5_04', 'grue'), '#ffd080', (c, d) => { sol(c, 980, '#9a9a9a'); grue(c, 400, 980, 1); const k = clamp((d - .3) / .8), yb = 420 + k * 0; c.strokeStyle = BRUN; c.lineWidth = 6; c.beginPath(); c.moveTo(1000, 420); c.lineTo(1000, 440); c.stroke(); c.save(); c.translate(1000, 440); c.rotate(Math.PI); gorille(c, 0, -520, .75, { bouche: 'o', regard: [0, -.3] }); c.restore(); c.strokeStyle = BRUN; c.lineWidth = 6; c.beginPath(); c.moveTo(1000, 900); c.lineTo(1000, 930); c.stroke(); camion(c, 1000, 930 + Math.sin(d * 3) * 6, .5 + k * .1); titre(c, 'SUSPENDU PAR LE COU', 1400, 220, 60, { couleur: CREME, contour: BRUN }); });
   const proche = V(FX + 220, FY - 180, 1.9), moyen = V(FX + 100, FY - 160, 1.35), large = V(FX - 200, FY - 300, 1.05), cou = V(FX + 180, FY - 180, 2.3);
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.fourmi, ...proche], [T.dome, ...large], [T.transport, ...moyen], [D('s5_01'), ...large], [T.graines, ...moyen], [T.dix, ...proche],
     [D('s5_02'), ...moyen], [T.cou, ...cou], [D('s5_03'), ...cou], [T.force, ...moyen], [T.attache, ...cou], [D('s5_04'), ...moyen], [T.tester, ...proche], [D('s5_05'), ...moyen], [T.robots, ...large], [T.rentrer, ...proche]];
@@ -271,6 +398,9 @@ function secFabrice() {
       jouer(c, 'fourmi', fx, FY, FS, t, JEU, { ferme: clignement(t, 5), sourire: .6 }, (o) => {
         fourmi(c, fx, FY, FS, { ...o, marche, porte, cou: tire });
         if (porte) graine(c, fx + (360 + tire * 50) * FS, FY - 150 * FS - porte * 40, 1.1);
+        const cq = sstep(T.transport - .3, T.transport + .2, t); if (cq > 0) casque(c, fx + (250 + tire * 60) * FS, FY - (205 + 40 * (1 - cq)) * FS, .55);
+        if (fen(t, M('s5_04', 'non') - .2, F('s5_04') + .3, .2) > 0) etoilesTete(c, fx + 250 * FS, FY - 250 * FS, 90, t);
+        const nk = fen(t, T.force - .3, T.force + 1.8, .2); if (nk > 0) { c.save(); c.globalAlpha = nk; c.strokeStyle = ROUGE; c.lineWidth = 10; c.beginPath(); c.arc(fx + 175 * FS, FY - 130 * FS, 70 + Math.sin(t * 8) * 8, 0, 7); c.stroke(); fleche(c, fx + 380 * FS, FY - 420 * FS, fx + 210 * FS, FY - 180 * FS, nk, ROUGE); c.restore(); }
       }, 5);
       if (tire > 0) { c.save(); c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 6; for (const sg of [-1, 1]) { c.beginPath(); c.moveTo(fx + 170 * FS, FY - 128 * FS + sg * 40); c.lineTo(fx + 170 * FS + sg * 0 + 60, FY - 128 * FS + sg * 60); c.stroke(); } c.restore(); }
     });
@@ -290,7 +420,7 @@ function secBruno() {
     secret: M('s4_04', 'secret'), honteux: M('s4_04', 'honteux'), ferment: M('s4_04', 'ferment'), enormes: M('s4_04', 'enormes'), ouvrent: M('s4_04', 'ouvrent'), petits: M('s4_04', 'petits'), adhesif: M('s4_04', 'adhesif'), scotch: M('s4_04', 'scotch'),
     quatrieme: M('s4_05', 'quatrieme'), enorme: M('s4_05', 'enorme'), ecrase: M('s4_05', 'ecrase'), forts: M('s4_05', 'forts'),
   };
-  C.num(T.num, 4);
+  C.num(T.num, 4); vignettes_s4(C);
   C.carton(T.prenom, T.prenom + 5, 'N°4', 'BRUNO', 'crocodile marin  ·  Australie et Asie  ·  morsure');
   C.mot(T.reptile, 'LE PLUS GRAND REPTILE', 'vivant', '#a8ff6a', T.cinq - .2);
   C.lst(T.cinq - .2, [['+ DE 5 MÈTRES', T.cinq, true], ['+ D\'UNE TONNE', T.tonne, true]], W - 470, 170, 'FICHE TECHNIQUE', T.point - .2);
@@ -307,7 +437,8 @@ function secBruno() {
   const JEU = [
     ...actions('s4_00', [['bruno', 1.6, 'fier', { e: 'eclair' }], ['tonne', 1.4, 'gonfle'], ['point', 1.4, 'fier']]),
     ...actions('s4_01', [['vacances', 1.6, 'danse'], ['peur', 1.4, 'rire']]),
-    ...actions('s4_03', [['tartine', 1.6, 'rire']]),
+    ...actions('s4_03', [['tartine', 1.6, 'rire'], ['comparer', 1.6, 'rire', {}, 2]]),
+    ...actions('s4_04', [['secret', 1.4, 'tremble', { e: 'sueur' }]]),
     ...actions('s4_04', [['honteux', 1.6, 'retrecit'], ['scotch', 2, 'boude']]),
     ...actions('s4_05', [['fort', 1.4, 'fier'], ['ecrase', 1.6, 'take', { e: '?' }]]),
   ];
@@ -345,7 +476,7 @@ function secRoger() {
     regime: M('s3_04', 'regime'), faibles: M('s3_04', 'faibles'), mange: M('s3_04', 'mange'), legumes: M('s3_04', 'legumes'),
     champion: M('s3_05', 'champion'), famille: M('s3_05', 'famille'), troisieme: M('s3_05', 'troisieme'), petit: M('s3_05', 'petit'),
   };
-  C.num(T.num, 3);
+  C.num(T.num, 3); vignettes_s3(C);
   C.carton(T.prenom, T.prenom + 5, 'N°3', 'ROGER', 'bousier taureau  ·  Europe  ·  traction');
   C.lst(T.cm - .2, [['1 CENTIMÈTRE', T.cm, true], ['2 CORNES', T.cornes, true], ['ADRESSE : UNE BOUSE', T.bouses, true]], W - 520, 170, 'SIGNALEMENT', T.volont + .4);
   C.tam(T.volont + .1, 'VOLONTAIREMENT', W * .7, H * .3, F('s3_00') + .6, '#7a5228');
@@ -379,6 +510,9 @@ function secRoger() {
       bouse(c, BOX, BSOL + 30, 1.3, t);
       for (let i = 0; i < 5; i++) { const ph = t * 2 + i * 1.6; c.fillStyle = '#222'; c.beginPath(); c.ellipse(BOX + Math.cos(ph) * 200, BSOL - 250 + Math.sin(ph * 1.3) * 60, 9, 6, 0, 0, 7); c.fill(); }
       jouer(c, 'bousier', RX, RY, RS, t, JEU, { ferme: clignement(t, 3), sourire: .6 }, (o) => bousier(c, RX, RY, RS, { ...o, muscles, regard: mange > 0 ? [-.6, .2] : o.regard }), 3);
+      if (t > T.insecte && t < D('s3_04')) confettis(c, t, T.insecte, D('s3_04'));
+      const med = fen(t, T.insecte - .2, D('s3_04') + .2, .2); if (med > 0) medaille(c, RX + 40, RY - 150 * RS + (1 - easeOut(med)) * -300, .9);
+      const ce = fen(t, T.champion - .2, F('s3_05') + .6, .2); if (ce > 0) ceintureChampion(c, RX - 30, RY - 90 * RS - (1 - easeOut(ce)) * 200, .7);
       if (t > T.regime && t < T.mange) { c.save(); c.globalAlpha = fen(t, T.regime, T.mange, .3); plein(c, '#8ad04a'); c.beginPath(); c.ellipse(RX + 420, RY - 40, 80, 40, -.3, 0, 7); remplir(c); c.restore(); }
     });
     C.dessine(c, t);
@@ -397,7 +531,7 @@ function secMimi() {
     goutte: M('s2_04', 'goutte'), piscine: M('s2_04', 'piscine'), vent: M('s2_04', 'vent'), tornade: M('s2_04', 'tornade'), accroche: M('s2_04', 'accroche'), assurance: M('s2_04', 'assurance'),
     celebre: M('s2_05', 'celebre'), film: M('s2_05', 'film'), forts: M('s2_05', 'forts'), respecte: M('s2_05', 'respecte'),
   };
-  C.num(T.num, 2);
+  C.num(T.num, 2); vignettes_s2(C);
   C.carton(T.acarien - .2, T.acarien + 4.5, 'N°2', 'MIMI', 'acarien des mousses  ·  tropiques  ·  force pure');
   C.eti(T.voyez, 'MIMI ?', W * .5, 160, T.acarien - .3);
   C.lst(T.champignons - .2, [['CHAMPIGNONS', T.champignons, true], ['ALGUES', T.algues, true]], W - 450, 170, 'AU MENU', T.pique - .1);
@@ -416,6 +550,7 @@ function secMimi() {
     ...actions('s2_00', [['acarien', 1.6, 'fier', { e: 'eclair' }], ['point', 1.4, 'emote', { e: 'coeurs' }]]),
     ...actions('s2_01', [['pique', 1, 'non'], ['gene', 1.2, 'oui'], ['monstre', 1.6, 'gonfle', { e: 'eclair' }]]),
     ...actions('s2_02', [['resiste', 1.6, 'fier', { e: 'eclair' }]]),
+    ...actions('s2_04', [['pourquoi', 1.4, 'take', { e: '?' }]]),
     ...actions('s2_03', [['poussiere', 1.6, 'danse'], ['huit', 1.4, 'clin']]),
     ...actions('s2_05', [['celebre', 1.4, 'triste'], ['forts', 1.6, 'fier', { e: 'eclair' }]]),
   ];
@@ -454,7 +589,7 @@ function secRocky() {
     yeux: M('s1_05', 'yeux'), cote: M('s1_05', 'cote'), lumiere: M('s1_05', 'lumiere'), poing: M('s1_05', 'poing'), ring: M('s1_05', 'ring'), injuste: M('s1_05', 'injuste'),
     grande: M('s1_06', 'grande'), lourde: M('s1_06', 'lourde'), vitesse: M('s1_06', 'vitesse'), championne: M('s1_06', 'championne'), main: M('s1_06', 'main'),
   };
-  C.num(T.num, 1);
+  C.num(T.num, 1); vignettes_s1(C);
   C.carton(T.prenom, T.prenom + 5, 'N°1', 'ROCKY', 'crevette-mante paon  ·  océans Indien et Pacifique  ·  coup de poing');
   C.eti(T.champion, 'CHAMPION TOUTES CATÉGORIES', W * .5, 150, T.prenom - .1);
   C.cpt(T.quinzaine - .2, 0, 15, ' CM', W * .74, 300, 140, 'poids plume', T.couleurs - .1);
@@ -471,7 +606,7 @@ function secRocky() {
   C.mot(T.vitesse, 'LA VITESSE', 'la vraie formule de la force', JAUNE, T.championne - .1);
   C.add((c, t) => confettis(c, t, T.championne + .1, S.fin));
   C.carte(F('s1_06') - 1.4, S.fin, 'ROCKY', 'N°1', 'COUP DE POING', (c) => crevetteMante(c, -60, 80, .42, { regard: [-.1, .2], sourire: .9, gants: 1, t: 1 }), 'CHAMPIONNE');
-  ambiance('sousmarin', S.debut, S.fin, .14); son('cloche', T.prenom - .3, .5); son('fanfare', T.prenom + .2, .3); son('poing', T.frappe + .15, .7); son('crunch', T.frappe + .25, .5); son('poing', T.deux + .1, .5); son('verre', T.vitre + .2, .6); son('foule', T.championne, .5); son('cloche', T.main + .5, .4);
+  ambiance('sousmarin', S.debut, S.fin, .14); son('cloche', T.prenom - .3, .5); son('cloche', T.boxer, .35); son('fanfare', T.prenom + .2, .3); son('poing', T.frappe + .15, .7); son('crunch', T.frappe + .25, .5); son('poing', T.deux + .1, .5); son('verre', T.vitre + .2, .6); son('foule', T.championne, .5); son('cloche', T.main + .5, .4);
   SECOUSSES.push(T.frappe + .15, T.explose + .1);
   const JEU = [
     ...actions('s1_00', [['champion', 1, 'take'], ['rocky', 1.8, 'fier', { e: 'eclair' }], ['couleurs', 1.6, 'danse']]),
@@ -482,7 +617,7 @@ function secRocky() {
   ];
   const ins = C.ins;
   ins(P('s1_03', 'bulle'), '#1e5a7a', (c, d) => { c.fillStyle = '#1e5a7a'; c.fillRect(0, 0, W, H); crevetteMante(c, 520, 760, 1.6, { frappe: 1, t: d, regard: [.6, 0], sourire: .8 }); const k = clamp((d - .3) / 1.6); bulleCavitation(c, 1300, 640, k); crabe(c, 1520, 820, .8, { casse: d > 1.6 ? 1 : 0 }); titre(c, 'AU RALENTI', W / 2, 140, 70, { couleur: '#9fe0ff', contour: '#0e2a3a' }); });
-  ins(P('s1_04', 'aquarium'), '#9ad0f0', (c, d) => { c.fillStyle = '#f0e6d6'; c.fillRect(0, 0, W, H); aquarium(c, 780, 900, 900, 600, d > 1 ? 1 : 0, d); c.save(); c.beginPath(); c.rect(330, 300, 900, 600); c.clip(); crevetteMante(c, 760, 830, .9, { frappe: d > .9 && d < 1.3 ? 1 : 0, t: d, regard: [.6, 0] }); c.restore(); bonhomme(c, 1520, 980, 1.1, { haut: '#8ab0e0', bas: '#8ab0e0', yeux: d > 1 ? 'ronds' : 'ouverts', bouche: d > 1 ? 'o' : 'sourire', brasG: d > 1 ? 2.6 : .3, brasD: d > 1 ? -2.6 : -.3 }); titre(c, 'L\'AQUARIOPHILE', 1520, 360, 50, { couleur: BRUN, contour: '#fff' }); });
+  ins(P('s1_04', 'aquarium'), '#9ad0f0', (c, d) => { c.fillStyle = '#f0e6d6'; c.fillRect(0, 0, W, H); aquarium(c, 780, 900, 900, 600, d > 1 ? 1 : 0, d); c.save(); c.beginPath(); c.rect(330, 300, 900, 600); c.clip(); crevetteMante(c, 760, 830, .9, { frappe: d > .9 && d < 1.3 ? 1 : 0, t: d, regard: [.6, 0] }); c.restore(); gorille(c, 1520, 980, .9, { bras: d > 1 ? 1 : 0, bouche: d > 1 ? 'o' : null, regard: [-.6, 0], sueur: d > 1 ? 1 : 0, ceinture: 0 }); titre(c, 'LE PROPRIÉTAIRE', 1520, 360, 50, { couleur: BRUN, contour: '#fff' }); });
   const proche = V(RX + 330, RY - 220, 1.9), moyen = V(RX + 150, RY - 180, 1.35), large = V(RX + 200, RY - 300, 1.05), yeux = V(RX + 390, RY - 320, 2.4);
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.crevette, ...proche], [T.couleurs, ...large], [D('s1_01'), ...moyen], [T.tete, ...proche], [T.boxer, ...moyen], [D('s1_02'), ...large], [T.frappe - .1, ...V(RX + 600, RY - 200, 1.5)], [T.km, ...moyen],
     [D('s1_03'), ...moyen], [D('s1_05'), ...yeux], [T.poing, ...moyen], [T.injuste, ...proche], [D('s1_06'), ...large], [T.championne, ...moyen], [T.main, ...proche]];
@@ -494,6 +629,7 @@ function secRocky() {
       ring(c, RX + 300, RY + 40, 1300, ringK);
       if (crabVis) crabe(c, crabX, RY, .8, { casse, t, fier: t < T.frappe ? 1 : 0 });
       jouer(c, 'crevette', RX, RY, RS, t, JEU, { ferme: clignement(t, 1), sourire: .7 }, (o) => crevetteMante(c, RX, RY, RS, { ...o, frappe, gants, t, ceinture: fen(t, T.championne, S.fin, .3) }), 1);
+      const reg = fen(t, M('s1_01', 'regardez') - .1, T.massues + 1.5, .2); if (reg > 0) { c.save(); c.globalAlpha = reg; c.strokeStyle = JAUNE; c.lineWidth = 10; c.beginPath(); c.arc(RX + 185 * RS, RY - 20 * RS, 100 + Math.sin(t * 8) * 10, 0, 7); c.stroke(); fleche(c, RX + 520 * RS, RY - 330 * RS, RX + 250 * RS, RY - 80 * RS, reg, JAUNE); c.restore(); }
       if (frappe > 0) { c.save(); c.globalCompositeOperation = 'screen'; const g = c.createRadialGradient(RX + 620 * RS, RY - 80 * RS, 0, RX + 620 * RS, RY - 80 * RS, 300); g.addColorStop(0, 'rgba(255,255,220,.9)'); g.addColorStop(1, 'rgba(255,255,200,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore(); }
       if (fen(t, T.explose, T.explose + .5, .05) > 0) bulleCavitation(c, RX + 600 * RS, RY - 100 * RS, clamp((t - T.explose + .3) / .8));
     });
@@ -511,7 +647,7 @@ function secConclusion() {
     bras: M('sconclusion_02', 'bras'), r2: M('sconclusion_02', 'roger'), m2: M('sconclusion_02', 'mimi'), comm: M('sconclusion_02', 'commentaire'), b2: M('sconclusion_02', 'bruno'), ecoute: M('sconclusion_02', 'ecoute'),
     abonne: M('sconclusion_03', 'abonne'), rocky2: M('sconclusion_03', 'rocky'), porte: M('sconclusion_03', 'porte'), frappe: M('sconclusion_03', 'frappe', 2),
   };
-  C.mot(T.petits, 'LES PETITS', 'les vrais costauds', JAUNE, F('sconclusion_01') + .6); son('fanfare', T.petits, .4);
+  vignettes_conclusion(C); C.mot(T.petits, 'LES PETITS', 'les vrais costauds', JAUNE, F('sconclusion_01') + .6); son('fanfare', T.petits, .4);
   C.add((c, t) => confettis(c, t, T.petits + .1, F('sconclusion_01') + 1.5));
   C.add((c, t) => boiteCommentaire(c, t, T.comm - .3, T.b2 - .2, W * .5, 220, 'Mimi. Elle s\'accroche à la table et Roger peut rentrer chez lui.'));
   C.eti(T.ecoute, 'TU N\'AS RIEN ÉCOUTÉ.', W * .5, 160, F('sconclusion_02') + .5);

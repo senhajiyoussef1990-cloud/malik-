@@ -272,3 +272,103 @@ function centrifugeuse(c, x, y, s, ang, d = 0) {
 }
 function ceintureChampion(c, x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#2a2a30'; c.strokeStyle = T2; c.lineWidth = 6; c.beginPath(); c.roundRect(-260, -40, 520, 80, 20); c.fill(); c.stroke(); c.fillStyle = '#e0b020'; c.beginPath(); c.ellipse(0, 0, 110, 80, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#ffe070'; c.beginPath(); c.ellipse(0, 0, 80, 56, 0, 0, 7); c.fill(); titre(c, 'CHAMPION', 0, 0, 30, { couleur: ROUGE, contour: '#ffe070', ombre: false }); c.restore(); }
 function rouleauScotch(c, x, y, s, ang = 0) { c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s); trace(c, ell(0, 0, 80, 80), '#d8d8d0', 8); trace(c, ell(0, 0, 40, 40), '#b08a5a', 6); c.fillStyle = 'rgba(220,220,210,.8)'; c.fillRect(60, -20, 120, 40); c.restore(); }
+
+// ---------------------------------------------------------------- GORILLE culturiste (de face, debout) : remplace tout humain
+// o : { bras 0 (pendants) .. 1 (levés au-dessus de la tête), ferme, regard, sourire, bouche 'o', sueur 0..1, marche, ceinture 0/1, flechit 0..1 (biceps) }
+function gorille(c, x, y, s, o = {}) {
+  const { bras = 0, ferme = 0, regard = [0, .1], sourire = .5, bouche: bo = null, sueur = 0, marche = 0, ceinture = 1, flechit = 0 } = o;
+  const poil = '#33323a', gris = '#5c5b66', peau = '#4a3e3c', T = T2;
+  c.save(); c.translate(x, y); c.scale(s, s); ombreSol(c, 190);
+  // jambes
+  for (const sg of [-1, 1]) { const ph = Math.sin(marche * 7 + (sg > 0 ? 0 : Math.PI)) * 14; c.save(); c.translate(sg * 60, -150 + Math.max(0, ph) * -.5); trace(c, lisse([[-40, 0], [40, 0], [44, 120], [70, 150], [-40, 150], [-44, 120]]), poil); trace(c, ell(sg * 14, 146, 58, 18), peau, 6); c.restore(); }
+  // bras (derrière le torse quand levés)
+  const brasD = (sg) => {
+    const a0 = sg * lerp(.35, 2.85, bras) + (flechit ? sg * .2 : 0), sx = sg * 120, sy = -330;
+    const ex = sx + Math.sin(a0) * 120, ey = sy + Math.cos(a0) * 120 * (bras > .5 ? -1 : 1) * (bras > .5 ? 1 : 1);
+    const ang = lerp(lerp(sg * .35, sg * 2.95, bras), sg * 1.6, flechit), ex2 = sx + Math.sin(ang) * 120, ey2 = sy + Math.cos(ang) * 120;
+    const ang2 = lerp(ang - sg * lerp(.15, -.1, bras), Math.PI * sg, flechit), hx = ex2 + Math.sin(ang2) * 110, hy = ey2 + Math.cos(ang2) * 110;
+    c.lineCap = 'round'; c.strokeStyle = T; c.lineWidth = 92; c.beginPath(); c.moveTo(sx, sy); c.lineTo(ex2, ey2); c.lineTo(hx, hy); c.stroke();
+    c.strokeStyle = poil; c.lineWidth = 78; c.stroke();
+    if (flechit > .5) { trace(c, ell(sx + sg * 70, sy - 40, 52, 42), gris, 6); }
+    trace(c, ell(hx, hy, 44, 40), peau, 7); return [hx, hy];
+  };
+  const mains = bras > .5 || flechit > .5 ? [brasD(-1), brasD(1)] : null;
+  // torse
+  trace(c, lisse([[-150, -330], [-120, -390], [120, -390], [150, -330], [130, -190], [90, -140], [-90, -140], [-130, -190]]), poil);
+  for (const sg of [-1, 1]) trace(c, ell(sg * 58, -300, 62, 46, sg * .15), gris, 6);
+  trace(c, ell(0, -205, 70, 55), gris, 6);
+  if (ceinture) { plein(c, ROUGE); c.beginPath(); c.roundRect(-112, -175, 224, 42, 10); remplir(c); plein(c, '#ffd23f'); c.beginPath(); c.roundRect(-30, -172, 60, 36, 6); remplir(c); }
+  const mainsAvant = !mains ? [brasD(-1), brasD(1)] : null;
+  // tête
+  c.save(); c.translate(0, -440);
+  trace(c, lisse([[-80, 20], [-85, -40], [-50, -95], [0, -112], [50, -95], [85, -40], [80, 20], [40, 50], [-40, 50]]), poil);
+  trace(c, lisse([[-62, -28], [62, -28], [70, 20], [40, 48], [-40, 48], [-70, 20]]), peau, 7);
+  c.fillStyle = '#2a2224'; c.beginPath(); c.roundRect(-66, -52, 132, 26, 13); c.fill();
+  for (const sg of [-1, 1]) oeil(c, sg * 30, -30, 17, { iris: '#5a3010', ferme, rx: regard[0], ry: regard[1], trait: T, paupiere: poil });
+  c.fillStyle = '#2a2224'; for (const sg of [-1, 1]) { c.beginPath(); c.ellipse(sg * 12, 4, 9, 6, 0, 0, 7); c.fill(); }
+  if (bo === 'o') { c.fillStyle = '#2a1010'; c.beginPath(); c.ellipse(0, 30, 18, 14, 0, 0, 7); c.fill(); } else bouche(c, -30, 26, 30, 26, sourire, 6);
+  if (sueur > .05) { c.globalAlpha = sueur; for (const [dx, dy] of [[78, -60], [-86, -30], [70, 0]]) { c.fillStyle = '#9fdcff'; c.beginPath(); c.moveTo(dx, dy - 14); c.quadraticCurveTo(dx + 10, dy + 4, dx, dy + 8); c.quadraticCurveTo(dx - 10, dy + 4, dx, dy - 14); c.fill(); } c.globalAlpha = 1; }
+  c.restore();
+  c.restore();
+  return mains || mainsAvant;
+}
+
+// ---------------------------------------------------------------- petits accessoires et figurants des vignettes
+function chat(c, x, y, s, o = {}) {
+  const { t = 0, gratte = 0, ferme = 0, couleur = '#e8a050' } = o;
+  c.save(); c.translate(x, y); c.scale(s, s); ombreSol(c, 200);
+  const q = Math.sin(t * 3) * .3; c.strokeStyle = T2; c.lineWidth = 40; c.lineCap = 'round'; c.beginPath(); c.moveTo(-170, -130); c.quadraticCurveTo(-300, -200 + q * 60, -260, -330); c.stroke(); c.strokeStyle = couleur; c.lineWidth = 28; c.stroke();
+  for (const px of [-120, -60, 80, 140]) trace(c, lisse([[px - 20, -80], [px + 20, -80], [px + 18, 0], [px - 22, 0]]), couleur, 6);
+  trace(c, ell(0, -140, 190, 90), couleur);
+  c.save(); c.fillStyle = 'rgba(160,80,20,.5)'; for (const xx of [-120, -60, 0, 60]) { c.beginPath(); c.ellipse(xx, -200, 14, 30, .2, 0, 7); c.fill(); } c.restore();
+  c.save(); c.translate(190, -220); c.rotate(gratte ? Math.sin(t * 25) * .12 : 0);
+  for (const sg of [-1, 1]) trace(c, lisse([[sg * 30 - 20, -60], [sg * 60, -130], [sg * 75, -50]]), couleur, 6);
+  trace(c, ell(0, 0, 90, 80), couleur);
+  for (const sg of [-1, 1]) oeil(c, sg * 32, -10, 18, { iris: '#6ab020', ferme, trait: T2, paupiere: couleur });
+  c.fillStyle = '#e06a7a'; c.beginPath(); c.moveTo(-10, 20); c.lineTo(10, 20); c.lineTo(0, 32); c.fill();
+  c.strokeStyle = T2; c.lineWidth = 3; for (const sg of [-1, 1]) for (const k of [-1, 1]) { c.beginPath(); c.moveTo(sg * 30, 30 + k * 6); c.lineTo(sg * 110, 26 + k * 16); c.stroke(); }
+  c.restore();
+  if (gratte) { c.save(); c.translate(80, -60); c.rotate(Math.sin(t * 30) * .6 - .8); trace(c, lisse([[-16, 0], [16, 0], [14, -110], [-14, -110]]), couleur, 6); c.restore(); }
+  c.restore();
+}
+function chien(c, x, y, s, o = {}) {
+  const { t = 0, ferme = 0 } = o, col = '#b07a4a';
+  c.save(); c.translate(x, y); c.scale(s, s); ombreSol(c, 210);
+  c.strokeStyle = T2; c.lineWidth = 30; c.lineCap = 'round'; c.beginPath(); c.moveTo(-180, -170); c.lineTo(-250, -240 + Math.sin(t * 14) * 30); c.stroke(); c.strokeStyle = col; c.lineWidth = 18; c.stroke();
+  for (const px of [-130, -70, 90, 150]) trace(c, lisse([[px - 22, -90], [px + 22, -90], [px + 20, 0], [px - 24, 0]]), col, 6);
+  trace(c, ell(0, -160, 200, 90), col); trace(c, ell(-40, -170, 70, 50), '#f2e2c8', 5);
+  c.save(); c.translate(200, -250); trace(c, ell(0, 0, 85, 75), col); trace(c, ell(70, 25, 55, 38), '#f2e2c8', 5); rond(c, 118, 12, 14, '#2a1a10');
+  oeil(c, 10, -15, 17, { iris: '#5a3010', ferme, trait: T2, paupiere: col }); trace(c, lisse([[-50, -50], [-90, -10], [-70, 70], [-30, 20]]), '#7a4a2a', 6);
+  c.fillStyle = '#e06a7a'; c.beginPath(); c.ellipse(90, 62, 14, 22, .3, 0, 7); c.fill(); c.restore();
+  c.restore();
+}
+function trophee(c, x, y, s, ang = 0) {
+  c.save(); c.translate(x, y); c.scale(s, s); c.rotate(ang);
+  plein(c, '#8a5a32'); c.beginPath(); c.roundRect(-70, -50, 140, 50, 6); remplir(c);
+  plein(c, '#f2c94c'); c.beginPath(); c.rect(-18, -110, 36, 60); remplir(c);
+  c.beginPath(); c.moveTo(-90, -260); c.lineTo(90, -260); c.quadraticCurveTo(90, -120, 0, -110); c.quadraticCurveTo(-90, -120, -90, -260); remplir(c);
+  c.lineWidth = 14; c.strokeStyle = '#f2c94c'; for (const sg of [-1, 1]) { c.beginPath(); c.arc(sg * 100, -210, 34, sg > 0 ? -1.6 : 1.6, sg > 0 ? 1.6 : 4.7, sg < 0 ? false : false); c.stroke(); }
+  c.fillStyle = 'rgba(255,255,255,.6)'; c.beginPath(); c.ellipse(-40, -210, 12, 34, .2, 0, 7); c.fill();
+  c.restore();
+}
+function medaille(c, x, y, s, txt = '1') { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#2a6ad0'; c.beginPath(); c.moveTo(-40, -150); c.lineTo(0, -40); c.lineTo(40, -150); c.lineTo(20, -150); c.lineTo(0, -90); c.lineTo(-20, -150); c.fill(); plein(c, '#f2c94c'); c.beginPath(); c.arc(0, 0, 55, 0, 7); remplir(c); titre(c, txt, 0, 4, 54, { couleur: '#a07010', contour: '#f2c94c', ombre: false }); c.restore(); }
+function carton(c, x, y, s, ang = 0) { c.save(); c.translate(x, y); c.scale(s, s); c.rotate(ang); plein(c, '#c8945a'); c.beginPath(); c.rect(-90, -150, 180, 150); remplir(c); c.fillStyle = '#e0b070'; c.fillRect(-14, -150, 28, 150); titre(c, 'FRAGILE', 0, -70, 28, { couleur: ROUGE, contour: '#c8945a', ombre: false }); c.restore(); }
+function baguette(c, x, y, s, ang = 0) { c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s); plein(c, '#e0a050'); c.beginPath(); c.roundRect(-150, -22, 300, 44, 22); remplir(c); c.strokeStyle = '#a06020'; c.lineWidth = 5; for (let i = -100; i <= 100; i += 50) { c.beginPath(); c.moveTo(i - 14, -12); c.lineTo(i + 14, 10); c.stroke(); } c.restore(); }
+function araignee(c, x, y, s, t = 0) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  for (let i = 0; i < 4; i++) for (const sg of [-1, 1]) { const a = (i - 1.5) * .35, w = Math.sin(t * 8 + i) * 6; patte(c, [[sg * 30, -60], [sg * 120, -130 + i * 30 + w], [sg * 170, -10 + i * 4]], '#3a2a3a', 10); }
+  trace(c, ell(0, -70, 70, 60), '#4a3a4a'); trace(c, ell(0, -140, 45, 40), '#4a3a4a');
+  for (const sg of [-1, 1]) oeil(c, sg * 16, -146, 12, { iris: '#3a2010', trait: T2, paupiere: '#4a3a4a' });
+  c.restore();
+}
+function paonQueue(c, x, y, s, k = 1) {
+  c.save(); c.translate(x, y); c.scale(s * k, s * k);
+  for (let i = 0; i < 11; i++) { const a = -Math.PI + .15 + i * (Math.PI - .3) / 10; c.save(); c.rotate(a); c.fillStyle = '#2a8a6a'; c.strokeStyle = T2; c.lineWidth = 5; c.beginPath(); c.ellipse(130, 0, 130, 34, 0, 0, 7); c.fill(); c.stroke(); rond(c, 220, 0, 22, '#3a6ad0'); rond(c, 220, 0, 11, '#1a2a5a'); c.restore(); }
+  c.restore();
+}
+function clap(c, x, y, s, ouvre) { c.save(); c.translate(x, y); c.scale(s, s); plein(c, '#2a2a2a'); c.beginPath(); c.rect(-140, -100, 280, 170); remplir(c); c.save(); c.translate(-140, -100); c.rotate(-ouvre * .5); plein(c, '#2a2a2a'); c.beginPath(); c.rect(0, -44, 280, 44); remplir(c); c.fillStyle = '#fff'; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(20 + i * 56, -44); c.lineTo(46 + i * 56, -44); c.lineTo(30 + i * 56, 0); c.lineTo(4 + i * 56, 0); c.fill(); } c.restore(); titre(c, 'MIMI : LE FILM', 0, -10, 30, { couleur: '#fff', contour: '#2a2a2a', ombre: false }); c.restore(); }
+function dossierSecret(c, x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); plein(c, '#e0b060'); c.beginPath(); c.roundRect(-160, -110, 320, 220, 12); remplir(c); c.save(); c.rotate(-.15); c.strokeStyle = ROUGE; c.lineWidth = 8; c.strokeRect(-130, -36, 260, 72); titre(c, 'TOP SECRET', 0, 0, 40, { couleur: ROUGE, contour: '#e0b060', ombre: false }); c.restore(); c.restore(); }
+function lunettesSoleil(c, x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#151520'; c.strokeStyle = '#151520'; c.lineWidth = 8; for (const sg of [-1, 1]) { c.beginPath(); c.roundRect(sg * 50 - 40, -26, 80, 52, 18); c.fill(); } c.beginPath(); c.moveTo(-12, -8); c.lineTo(12, -8); c.stroke(); c.fillStyle = 'rgba(255,255,255,.4)'; c.fillRect(-70, -16, 20, 8); c.restore(); }
+function casque(c, x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); plein(c, '#ffc020'); c.beginPath(); c.arc(0, 0, 70, Math.PI, 0); c.closePath(); remplir(c); c.beginPath(); c.roundRect(-90, -8, 180, 20, 8); remplir(c); c.restore(); }
+function etoilesTete(c, x, y, r, t) { for (let i = 0; i < 4; i++) { const a = t * 4 + i * 1.57; etoile(c, x + Math.cos(a) * r, y + Math.sin(a) * r * .35, 18, '#ffd23f'); } }
+function regle(c, x, y, w, k = 1) { c.save(); c.translate(x, y); plein(c, '#f2d27a'); c.beginPath(); c.rect(0, 0, w * k, 60); remplir(c); c.strokeStyle = BRUN; c.lineWidth = 3; for (let i = 0; i * 20 < w * k; i++) { c.beginPath(); c.moveTo(i * 20, 0); c.lineTo(i * 20, i % 5 ? 18 : 34); c.stroke(); } c.restore(); }
