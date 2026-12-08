@@ -29,6 +29,13 @@ INFOS = {
         "tags": ["animaux", "animaux incroyables", "opossum", "faire le mort", "drongo", "suricate", "luciole", "mante orchidée", "coucou", "pieuvre mimétique", "camouflage", "mimétisme", "documentaire animalier", "dessin animé", "science", "nature", "Super-Bêtes"],
         "sources": "Francq 1969 ; Gabrielsen & Smith 1985 (opossum) · Flower 2011 ; Flower, Gribble & Ridley, Science 2014 (drongo) · Lloyd 1965, 1975 ; Eisner et al., PNAS 1997 (Photuris) · O'Hanlon et al., The American Naturalist 2014 (mante orchidée) · Davies, Cuckoo 2015 (coucou) · Norman, Finn & Tregenza, Proc. R. Soc. B 2001 (pieuvre mimétique)",
     },
+    "ep03_les_costauds": {
+        "titre": "Les animaux les plus FORTS du monde 💪 (le n°1 boxe à 80 km/h) | Super-Bêtes #3",
+        "accroche": "Une puce qui saute 100 fois sa taille, une fourmi au cou d'acier, le crocodile à la morsure record, un bousier qui tire 1141 fois son poids… battu par un acarien grand comme un point. Et Rocky, la crevette-mante qui boxe plus fort que tout le monde. Bienvenue au championnat des costauds !",
+        "chapitres": {"s0": "Le championnat des costauds", "s6": "N°6 · Ginette, la puce", "s5": "N°5 · Fabrice, la fourmi", "s4": "N°4 · Bruno, le crocodile marin", "s3": "N°3 · Roger, le bousier", "s2": "N°2 · Mimi, l'acarien", "s1": "N°1 · Rocky, la crevette-mante paon", "sconclusion": "Le podium (et ton bras de fer)"},
+        "tags": ["animaux", "animaux incroyables", "animal le plus fort", "puce", "fourmi", "crocodile marin", "morsure", "bousier", "acarien", "crevette-mante", "squille", "force", "documentaire animalier", "dessin animé", "science", "nature", "Super-Bêtes"],
+        "sources": "Bennet-Clark & Alder 1967 ; Sutton & Burrows, J. Exp. Biol. 2011 (puce) · Nguyen et al., J. Biomech. 2014 (cou de la fourmi) · Erickson et al., PLoS ONE 2012 (morsure du crocodile marin) · Knell & Webberley, Proc. R. Soc. B 2004 (Onthophagus taurus) · Heethoff & Koerner, J. Exp. Biol. 2007 (Archegozetes longisetosus) · Patek et al., Nature 2004 ; Patek & Caldwell, J. Exp. Biol. 2005 (crevette-mante)",
+    },
 }
 info = INFOS[nom]
 hms = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"

@@ -24,6 +24,20 @@ BRUITAGES = {
     "fusee": ("Rocket launch roaring and taking off, fading into the distance", 4.0, False),
     "foule": ("Small crowd cheering and applauding enthusiastically", 3.0, False),
     "ronfle": ("A tiny cute creature snoring softly, cartoon", 2.5, False),
+    # --- épisode 3
+    "public": ("Large indoor sports arena crowd murmuring with anticipation, ambience, no music", 12, True),
+    "ronronne": ("A cat purring loudly and steadily, close up, ambience", 12, True),
+    "foret_jour": ("Forest floor ambience in daytime, birds in the distance, light breeze in leaves, no music", 12, True),
+    "mangrove": ("Hot tropical mangrove swamp ambience, water lapping, insects buzzing, distant birds, no music", 12, True),
+    "prairie": ("Sunny countryside meadow ambience, birds singing, a cow mooing far away, flies buzzing, no music", 12, True),
+    "cloche": ("Boxing ring bell ringing three times", 2.0, False),
+    "poing": ("A powerful cartoon punch impact, heavy whoosh and smack", 1.2, False),
+    "verre": ("Thick glass cracking sharply", 1.5, False),
+    "vent": ("A strong gust of wind blowing hard, whoosh", 3.0, False),
+    "centrifugeuse": ("Laboratory centrifuge machine spinning up faster and faster, whirring", 4.0, False),
+    "plouf": ("A big crocodile splashing in water", 1.5, False),
+    "machoire": ("Huge jaws snapping shut with a loud clack", 1.0, False),
+    "ressort": ("A cartoon metal spring being compressed slowly, creaking", 1.5, False),
 }
 
 def genere(nom):
