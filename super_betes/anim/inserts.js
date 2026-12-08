@@ -196,7 +196,7 @@ function aigle(c, x, y, s, d) {
   c.beginPath(); c.ellipse(0, 30, 50, 80, 0, 0, 7); remplir(c); plein(c, '#fff'); c.beginPath(); c.arc(0, -60, 50, 0, 7); remplir(c); plein(c, JAUNE); c.beginPath(); c.moveTo(30, -70); c.quadraticCurveTo(80, -60, 50, -30); c.lineTo(30, -45); c.closePath(); remplir(c); rond(c, 10, -70, 8, BRUN); c.restore();
 }
 function plongeur(c, x, y, s, d) {
-  c.save(); c.translate(x, y); c.rotate(-1.3); bonhomme(c, 0, 0, s, { haut: '#1a1a1a', bas: '#1a1a1a', jambes: d * 6, brasG: 2.8, brasD: 2.6, bouche: 'o', yeux: 'ronds', lunettes: 1 }); c.restore();
+  c.save(); c.translate(x, y); c.rotate(-1.3); bonhomme(c, 0, 0, s, { animal: 'loutre', haut: '#1a1a1a', bas: '#1a1a1a', jambes: d * 6, brasG: 2.8, brasD: 2.6, bouche: 'o', yeux: 'ronds', lunettes: 1 }); c.restore();
   for (let i = 0; i < 6; i++) { const q = (d * .7 + i / 6) % 1; c.globalAlpha = 1 - q; bulle(c, x + 140 + Math.sin(d * 3 + i) * 20, y - 120 - q * 400, 10 + i * 3); c.globalAlpha = 1; }
 }
 function porte(c, x, y, s, ferme) { c.save(); c.translate(x, y); c.scale(s, s); plein(c, '#8a5a32'); c.beginPath(); c.rect(-130, -400, 260, 400); remplir(c); c.save(); c.translate(-130, 0); c.scale(lerp(.25, 1, ferme), 1); plein(c, '#b87a42'); c.beginPath(); c.rect(0, -390, 250, 390); remplir(c); rond(c, 215, -190, 14, JAUNE); c.restore(); c.restore(); }

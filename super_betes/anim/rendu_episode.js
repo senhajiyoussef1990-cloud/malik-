@@ -8,7 +8,7 @@ const ep = path.resolve(D, opt('--ep', '../ep01_les_immortels')), nomEp = path.b
 const stills = opt('--images') ? opt('--images').split(',').map(Number) : null, NP = +opt('--pages', 3);
 const SCRIPTS = ['commun.js', 'tardigrade.js', 'decor_mousse.js', 'axolotl.js', 'decor_canal.js', 'grenouille.js', 'decor_foret.js', 'rat_taupe.js', 'decor_tunnel.js', 'requin.js', 'decor_arctique.js', 'meduse.js', 'decor_nuit.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep3_animaux.js', 'vignettes.js', 'sans_humains.js', 'vignettes_ep1.js', 'ouverture.js', 'kevin_intro.js', 'episode1.js'];
 if (nomEp.startsWith('ep02')) SCRIPTS.splice(0, SCRIPTS.length, 'commun.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'episode2.js');
-if (nomEp.startsWith('ep03')) SCRIPTS.splice(0, SCRIPTS.length, 'commun.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'ep3_decors.js', 'vignettes.js', 'episode3.js');
+if (nomEp.startsWith('ep03')) SCRIPTS.splice(0, SCRIPTS.length, 'commun.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'ep3_decors.js', 'vignettes.js', 'sans_humains.js', 'episode3.js');
 const EPJ = fs.readFileSync(path.join(ep, 'voix/episode.json'), 'utf8');
 const police = fs.readFileSync(path.join(D, 'fonts/Montserrat.ttf')).toString('base64');
 async function page(b) {
