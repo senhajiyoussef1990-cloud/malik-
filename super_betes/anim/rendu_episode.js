@@ -27,6 +27,9 @@ async function page(b) {
   const b = await chromium.launch(); const p0 = await page(b);
   const manque = await p0.evaluate(() => [...new Set(MANQUE)]); if (manque.length) console.log('mots introuvables :', manque.join(', '));
   const T = await p0.evaluate(() => DUREE_FINALE), PISTES = await p0.evaluate(() => PISTES);
+  fs.writeFileSync(path.join(D, 'travail', `tl_${nomEp}.json`), JSON.stringify(await p0.evaluate(() => ({ S: TL.S, R: TL.R, duree: DUREE_FINALE }))));
+  if (fs.existsSync(path.join(ep, 'musique/fond.wav'))) PISTES.push([path.relative(D, path.join(ep, 'musique/fond.wav')), 0, .9]);
+  if (args.includes('--tl')) { await b.close(); return; }
   console.log('durée', T.toFixed(1), 's', 'pistes', PISTES.length);
   if (args.includes('--inserts')) { const L = await p0.evaluate(() => INSERTS); console.log(L.length, 'inserts', JSON.stringify(L.map(x => x[0]))); }
   if (stills) {
@@ -52,7 +55,7 @@ async function page(b) {
   const muet = path.join(trav, 'muet_ep.mp4');
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(trav, 'segments.txt'), '-c', 'copy', muet]);
   // audio : pistes décalées de « de »
-  const pj = path.join(trav, 'pistes.json'); fs.writeFileSync(pj, JSON.stringify(PISTES.filter(([, t]) => t < a).map(([f, t, v]) => [path.join(D, f), t - de, v])));
+  const pj = path.join(trav, 'pistes.json'); fs.writeFileSync(pj, JSON.stringify(PISTES.filter(([, t]) => t < a).map(([f, t, v, d]) => d ? [path.join(D, f), t - de, v, d] : [path.join(D, f), t - de, v])));
   const wav = path.join(trav, 'mix.wav');
   execFileSync('/root/venvs/cb/bin/python', [path.join(D, '../outils/mixage.py'), pj, String(a - de), wav], { stdio: 'inherit' });
   const out = path.join(sortie, de === 0 && a === T ? `${nomEp}.mp4` : `${nomEp}_${de}-${a}.mp4`);

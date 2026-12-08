@@ -6,36 +6,34 @@
 Pour chaque Short de SHORTS : découpe les répliques choisies dans sortie/<ep>.mp4,
 met l'image 16:9 au centre sur un fond flouté, ajoute le titre accrocheur en haut,
 des sous-titres mot à mot (minutage Scribe) et une carte de fin de 3 s qui renvoie vers l'épisode.
-Le minutage reprend exactement celui d'anim/episode1.js (PAUSE, OUV_DUREE, KEV_DUREE).
+Le minutage vient d'anim/travail/tl_<ep>.json (rendu_episode.js --tl).
 """
 import json, os, subprocess, sys
 
 ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.dirname(ICI)
 ep = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(RACINE, "ep01_les_immortels")); nom = os.path.basename(ep)
-E = json.load(open(os.path.join(ep, "voix", "episode.json")))
-PAUSE, OUV, KEV, FIN = .55, 34.4, 23.6, 3.0
+FIN = 3.0
 SORTIE = os.path.join(RACINE, "anim", "sortie")
 VIDEO = os.environ.get("VIDEO") or os.path.join(SORTIE, nom + ".mp4")
 TRAVAIL = os.path.join(SORTIE, "shorts"); os.makedirs(TRAVAIL, exist_ok=True)
 
-SHORTS = [
-    {"id": "gerard_espace", "repliques": ["s2_04", "s2_05"], "titre": ["CET ANIMAL A SURVÉCU", "DANS L'ESPACE"], "sous": "(sans combinaison)"},
-    {"id": "josiane_immortelle", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE MÉDUSE", "NE MEURT JAMAIS"], "sous": "(elle remonte le temps)"},
-    {"id": "papy_400_ans", "repliques": ["s3_01", "s3_02"], "titre": ["CE REQUIN A", "PEUT-ÊTRE 400 ANS"], "sous": "(et il nage à 1 km/h)"},
-]
-EPISODE = {"ep01_les_immortels": "LES IMMORTELS"}.get(nom, nom)
+TOUS = {
+    "ep01_les_immortels": ("LES IMMORTELS", [
+        {"id": "gerard_espace", "repliques": ["s2_04", "s2_05"], "titre": ["CET ANIMAL A SURVÉCU", "DANS L'ESPACE"], "sous": "(sans combinaison)"},
+        {"id": "josiane_immortelle", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE MÉDUSE", "NE MEURT JAMAIS"], "sous": "(elle remonte le temps)"},
+        {"id": "papy_400_ans", "repliques": ["s3_01", "s3_02"], "titre": ["CE REQUIN A", "PEUT-ÊTRE 400 ANS"], "sous": "(et il nage à 1 km/h)"},
+    ]),
+    "ep02_les_arnaqueurs": ("LES ARNAQUEURS", [
+        {"id": "gilbert_fait_le_mort", "repliques": ["s6_02", "s6_03"], "titre": ["CET ANIMAL", "FAIT LE MORT"], "sous": "(et il sent le cadavre)"},
+        {"id": "vanessa_femme_fatale", "repliques": ["s4_02", "s4_03", "s4_04"], "titre": ["LA LUCIOLE", "FEMME FATALE"], "sous": "(premier rendez-vous… et dernier)"},
+        {"id": "mireille_mille_visages", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE PIEUVRE A", "MILLE VISAGES"], "sous": "(elle imite ses ennemis)"},
+    ]),
+}
+EPISODE, SHORTS = TOUS[nom]
 
-# minutage absolu de chaque réplique dans l'épisode (même calcul que TL dans episode1.js)
-R, t = {}, 0.0
-for s in E["sections"]:
-    if s["id"] == "s0":
-        for p, r in zip([.5, 10.8, 20.8], s["repliques"]): R[r] = p
-        t = OUV; continue
-    u = t + 1.0
-    for i, r in enumerate(s["repliques"]):
-        if s["id"] == "s5" and i == 0: R[r] = t + .6; u = t + KEV + .3; continue
-        R[r] = u; u += E["repliques"][r]["duree"] + PAUSE
-    t = u + .9
+# minutage absolu de chaque réplique : celui du rendu (anim/travail/tl_<ep>.json, écrit par rendu_episode.js)
+TL = json.load(open(os.path.join(RACINE, "anim", "travail", f"tl_{nom}.json")))["R"]
+R = {k: v["t"] for k, v in TL.items()}
 
 def ass_temps(x):
     x = max(0, x); h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60
@@ -45,7 +43,7 @@ def sous_titres(sh, debut, fin, fichier):
     """Sous-titres façon karaoké : 3 mots max par bloc, le mot prononcé en jaune et un peu plus gros."""
     mots = []
     for r in sh["repliques"]:
-        for a, b, m in E["repliques"][r]["mots"]: mots.append([R[r] + a - debut, R[r] + b - debut, m])
+        for a, b, m in TL[r]["mots"]: mots.append([R[r] + a - debut, R[r] + b - debut, m])
     blocs, cur = [], []
     for w in mots:
         cur.append(w)
@@ -77,7 +75,7 @@ subprocess.run(["node", os.path.join(RACINE, "anim", "habillage_short.js"), os.p
 
 for sh in SHORTS:
     debut = R[sh["repliques"][0]] - .35
-    dern = sh["repliques"][-1]; fin = R[dern] + E["repliques"][dern]["duree"] + .45
+    dern = sh["repliques"][-1]; fin = R[dern] + TL[dern]["d"] + .45
     d = fin - debut; ass = os.path.join(TRAVAIL, sh["id"] + ".ass"); sous_titres(sh, debut, fin, ass)
     tit, carte = os.path.join(TRAVAIL, f"titre_{sh['id']}.png"), os.path.join(TRAVAIL, f"fin_{sh['id']}.png")
     sortie = os.path.join(SORTIE, f"short_{sh['id']}.mp4")

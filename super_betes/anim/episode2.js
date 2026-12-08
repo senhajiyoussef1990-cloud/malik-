@@ -44,6 +44,7 @@ const D = (id) => TL.R[id].t, F = (id) => TL.R[id].t + TL.R[id].d;
 const PISTES = [];
 for (const [id, r] of Object.entries(TL.R)) PISTES.push([VOIX + id + '.mp3', r.t, 1]);
 const son = (nom, t, vol = .4) => PISTES.push([`sons/${nom}.wav`, t, vol]);
+const ambiance = (nom, a, b, vol = .12) => PISTES.push([`sons/${nom}.wav`, a, vol, b - a]);
 const derive = (z, d) => z * (1 + .025 * ease(d / 10));
 function plans(t, L) {
   let i = 0; while (i + 1 < L.length && t >= L[i + 1][0]) i++;
@@ -97,7 +98,7 @@ function secOuverture() {
     gilbert: M('s0_01', 'gilbert'), oui: M('s0_01', 'oui'), pasMort: M('s0_01', 'mort'), flemme: M('s0_01', 'flemme'),
     mentent: M('s0_02', 'mentent'), trichent: M('s0_02', 'trichent'), volent: M('s0_02', 'volent'), amateur: M('s0_02', 'amateur'), bienvenue: M('s0_02', 'bienvenue'), episode: M('s0_02', 'episode') };
   const leve = D('s0_01') - .2;
-  son('tension', 0, .35); son('klaxon', D('s0_01') - .15, .55);
+  son('tension', 0, .35); son('klaxon', D('s0_01') - .15, .55); ambiance('pluie', 0, T.oui + 1.5, .22); son('sirene', .2, .25);
   C.add((c, t) => { const k = fen(t, T.h - .2, T.victime, .25); if (k > 0) titre(c, '22 H 40', W * .5, H * .2, 140, { couleur: '#fff', contour: '#111', alpha: k, espace: 10 }); });
   C.eti(T.victime, 'UNE VICTIME', W * .3, 160, T.pouls - .2, .05);
   C.eti(T.pouls, 'PAS DE POULS', W * .7, 170, T.odeur - .1, -.05);
@@ -162,7 +163,7 @@ function secGilbert() {
   C.mot(T.millions, 'DES DIZAINES DE MILLIONS D\'ANNÉES', 'de faux décès', JAUNE, T.preuve - .1);
   C.eti(T.courage, 'COURAGE : FACULTATIF', W * .4, 160, F('s6_06') + .4, .04);
   C.fiche(F('s6_06') - 1.6, S.fin, 'GILBERT', 'N°6', 'FAUX DÉCÈS', (c) => opossum(c, -20, 60, .32, { regard: [-.1, .2], sourire: .9 }), 'SANS SUITE');
-  son('crunch', T.meurt, .3); son('gloup', T.bave, .4); son('ralenti', T.coeur, .3); son('bulles', T.liquide, .4); son('boing', T.releve, .4);
+  ambiance('foret_route', S.debut, S.fin, .1); son('renard', T.renifle, .5); son('pet', T.liquide, .45); son('crunch', T.meurt, .3); son('gloup', T.bave, .4); son('ralenti', T.coeur, .3); son('bulles', T.liquide, .4); son('boing', T.releve, .4);
   const JEU = [
     ...actions('s6_00', [['numero', .8, 'take'], ['gilbert', 1.6, 'fier', { e: 'eclair' }], ['tete', 1.2, 'penche'], ['rat', 1.2, 'non', {}, 3], ['marsupial', 1.4, 'fier'], ['poche', 1.6, 'emote', { e: 'coeurs' }]]),
     ...actions('s6_01', [['50', 1.4, 'fier'], ['renard', 1, 'take', { e: '!' }], ['servir', 1.6, 'tremble', { e: 'sueur' }]]),
@@ -225,7 +226,7 @@ function secDede() {
   C.mot(T.gestion, 'C\'EST DE LA GESTION', 'presque', JAUNE, F('s5_05') + .5);
   C.eti(T.morale, 'MORALE : 0', W * .66, 160, F('s5_06') + .4, .05);
   C.fiche(F('s5_06') - .4, S.fin, 'DÉDÉ', 'N°5', 'FAUSSES ALERTES', (c) => oiseauPerche(c, -20, 100, .55, 'drongo', { regard: [-.1, .2] }), 'RÉCIDIVISTE');
-  son('klaxon', T.attention, .5); son('whoosh', T.foncent, .5); son('crunch', T.ramasse + .4, .5);
+  ambiance('savane', S.debut, S.fin, .12); son('sirene', T.attention, .45); son('klaxon', T.jamais, .35); son('whoosh', T.foncent, .5); son('crunch', T.ramasse + .4, .5);
   [T.imite, T.oiseaux].forEach(a => son('boing', a, .35));
   const JEU = [
     ...actions('s5_00', [['numero', .8, 'take'], ['dede', 1.6, 'fier', { e: 'eclair' }], ['rouges', 1.2, 'regarde', { r: [-.12, .25] }], ['idee', 1.4, 'emote', { e: '!' }], ['rarement', 1.6, 'clin']]),
@@ -289,7 +290,7 @@ function secVanessa() {
   C.tam(T.spray, 'ANTI-AGRESSION', W * .7, H * .3, F('s4_05') + .5, '#8a3ab8');
   C.mot(T.mefiez, 'MÉFIEZ-VOUS', 'c\'est peut-être Vanessa', '#ff7aa0', F('s4_06') + .5);
   C.fiche(F('s4_06') - .3, S.fin, 'VANESSA', 'N°4', 'FAUX RENDEZ-VOUS', (c) => luciole(c, 0, -20, .6, { lumiere: .7, lunettes: 1, sourire: .8 }), 'DANGEREUSE');
-  son('scintille', T.allume, .35); son('crunch', T.mange, .7); SECOUSSES.push(T.mange); son('coeur', T.descend, .4);
+  ambiance('grillons', S.debut, S.fin, .14); son('flash', T.allume, .4); son('flash', T.repond, .4); son('flash', T.femelle, .35); son('crunch', T.mange, .7); SECOUSSES.push(T.mange); son('coeur', T.descend, .4);
   const JEU = [
     ...actions('s4_00', [['numero', .8, 'take'], ['vanessa', 1.6, 'fier', { e: 'coeurs' }], ['mignon', 1.2, 'oui'], ['piege', 1.6, 'clin']]),
     ...actions('s4_02', [['grande', 1.4, 'gonfle'], ['amour', 1.2, 'non'], ['diner', 1.8, 'rire']]),
@@ -313,7 +314,7 @@ function secVanessa() {
     const mx = cle(t, [[S.debut, 1400], [T.descend - .3, 1350], [T.pose, VX + 330]]), my = cle(t, [[S.debut, 380], [T.descend - .3, 420], [T.pose, VY - 20]]) + Math.sin(t * 2) * 20 * (t < T.pose ? 1 : 0);
     const lumV = t > T.repond && t < T.descend ? (Math.sin(t * 6) > .6 ? 1 : .25) : t > T.femelle && t < T.applis ? (((t - T.femelle) % 2.4) > 1.2 && ((t - T.femelle) % 2.4) < 1.45 ? 1 : .2) : .3 + .2 * Math.sin(t * 2);
     scenePrairie(c, t, plans(t, cam), (c) => {
-      if (!mangé) luciole(c, mx, my, .7, { lumiere: t > T.code && t < T.descend ? flashM(t) : .6, vole: t < T.pose ? 1 : 0, t, regard: [-.6, .3], coeur: fen(t, T.vie - .2, T.mange, .2), sourire: 1, ferme: clignement(t, 8) });
+      if (!mangé) luciole(c, mx, my, .6, { male: 1, lumiere: t > T.code && t < T.descend ? flashM(t) : .6, vole: t < T.pose ? 1 : 0, t, regard: [-.6, .3], coeur: fen(t, T.vie - .2, T.mange, .2), sourire: 1, ferme: clignement(t, 8) });
       jouer(c, 'luciole', VX, VY, VS, t, JEU, { ferme: clignement(t, 4), sourire: .6 }, (o) => luciole(c, VX, VY, VS, { ...o, lumiere: lumV, t, lunettes: sstep(T.grande - .3, T.grande, t) - sstep(T.connait - .2, T.connait, t) + sstep(T.messieurs, T.messieurs + .3, t) }), 4);
       if (t > T.mange && t < T.mange + 3) { const d = t - T.mange; c.save(); c.translate(VX + 320 + Math.sin(d * 4) * 60, VY - 300 + d * 120); c.rotate(d * 3); c.globalAlpha = 1 - d / 3; c.fillStyle = 'rgba(220,240,255,.8)'; c.strokeStyle = 'rgba(60,80,110,.9)'; c.lineWidth = 3; const a = ell(0, 0, 60, 18); c.fill(a); c.stroke(a); c.restore(); }
     });
@@ -353,7 +354,7 @@ function secJessica() {
   C.lst(T.court - .2, [['COURIR', T.court, false], ['CHASSER', T.chasse, false], ['ÊTRE JOLIE', T.jolie, true]], W - 450, 170, 'TECHNIQUE DE CHASSE', T.reve - .2);
   C.eti(T.reve, 'LE RÊVE, HONNÊTEMENT', W * .5, 150, F('s3_05') + .4);
   C.fiche(F('s3_05') - .5, S.fin, 'JESSICA', 'N°3', 'FAUSSE FLEUR', (c) => mante(c, -40, 160, .5, { regard: [-.1, .2], sourire: .9 }), 'TROP JOLIE');
-  son('scintille', T.brillante, .4); son('scintille', T.filtre, .4); son('crunch', T.referme, .6); SECOUSSES.push(T.referme);
+  son('abeille', T.abeille - .4, .35); son('abeille', T.experience, .25); son('clac', T.referme, .6); son('scintille', T.brillante, .4); son('scintille', T.filtre, .4); son('crunch', T.referme, .6); SECOUSSES.push(T.referme);
   const JEU = [
     ...actions('s3_00', [['bien', 1.6, 'tourne'], ['mante', 1.6, 'fier', { e: 'eclair' }]]),
     ...actions('s3_01', [['brillante', 1.6, 'fier'], ['filtre', 1.4, 'clin', {}, 2]]),
@@ -414,7 +415,7 @@ function secJeanMichel() {
   C.mot(T.quatre, '1 BÉBÉ = 4 BOUCHES', 'à lui tout seul', '#ffb040', F('s2_06') + .5);
   C.mot(T.course, 'COURSE AUX ARMEMENTS', 'depuis des millions d\'années', '#8fd0ff', T.afrique - .1);
   C.fiche(F('s2_07') - 1.2, S.fin, 'JEAN-MICHEL', 'N°2', 'ABANDON D\'ENFANT', (c) => oiseauPerche(c, -20, 120, .48, 'coucou', { regard: [-.1, .2], lunettes: 1 }), 'EN FUITE');
-  son('pop', T.pond, .6); son('fissure', T.eclot, .5); son('crunch', T.eclot + .3, .3); son('fanfare', T.course, .25);
+  ambiance('roseaux', S.debut, S.fin, .12); son('piaille', T.secret, .4); son('piaille', T.insectes, .3); son('eclosion', T.eclot - .2, .5); son('pop', T.pond, .6); son('fissure', T.eclot, .3); son('crunch', T.eclot + .3, .3); son('fanfare', T.course, .25);
   const JEU = [
     ...actions('s2_00', [['numero', .8, 'take'], ['jean', 1.6, 'fier'], ['coucou', 1.2, 'oui'], ['responsabilites', 1.8, 'clin']]),
     ...actions('s2_01', [['enfants', 1.6, 'fier'], ['demander', 1.6, 'rire']]),
@@ -489,7 +490,7 @@ function secMireille() {
   C.lst(T.coquille - .2, [['COQUILLE', T.coquille, false], ['DENTS', T.dents, false], ['ÉPINES', T.epines2, false], ['POISON', T.poison, false]], W - 450, 150, 'ARMES', T.cerveau - .1);
   C.mot(T.cerveau, 'UN CERVEAU', 'et un talent d\'acteur incroyable', '#8fd0ff', T.photo - .2);
   C.eti(T.sol, '… OU UNE SOLE ?', W * .5, 160, F('s1_06') + .6);
-  son('bulles', T.rascasse, .5); son('bulles', T.plat, .5); son('bulles', T.serpent, .5); son('whoosh', T.freine, .5); son('fanfare', T.casting, .3);
+  ambiance('sousmarin', S.debut, S.fin, .15); son('pouf', T.rascasse - .2, .5); son('pouf', T.plat - .2, .5); son('pouf', T.trou - .1, .5); son('pouf', T.sol - .2, .4); son('photo', P('s1_05', 'photo')[0] + .3, .5); son('whoosh', T.freine, .5); son('fanfare', T.casting, .3);
   const JEU = [
     ...actions('s1_00', [['pieuvre', 1.6, 'fier', { e: 'eclair' }], ['passer', 1.6, 'clin']]),
     ...actions('s1_01', [['molle', 1.4, 'gonfle'], ['delicieuse', 1.4, 'fier'], ['poisson', 1.2, 'take', { e: '!' }], ['calamar', 1.6, 'tremble', { e: 'sueur' }]]),
@@ -551,8 +552,8 @@ function secConclusion() {
     const dessins = [
       (x, y, s) => opossum(c, x - 40, y, .5 * s, { mort: t < T.g2 ? 1 : 0, langue: t < T.g2 ? 1 : 0, regard: [-.1, .2], sourire: .9, ferme: clignement(t, 1) }),
       (x, y, s) => oiseauPerche(c, x - 10, y, 1.05 * s, 'drongo', { regard: [-.1, .2], ferme: clignement(t, 2), bec: fen(t, T.aigle, T.aigle + 1, .1) * Math.abs(Math.sin(t * 14)) }),
-      (x, y, s) => luciole(c, x + 20, y - 200, .95 * s, { lumiere: .5 + .5 * Math.sin(t * 3), lunettes: 1, t, sourire: .8 }),
-      (x, y, s) => mante(c, x - 60, y, .95 * s, { regard: [-.1, .2], eclat: accent(t, 3), t, sourire: .8 }),
+      (x, y, s) => luciole(c, x + 10, y - 230, .8 * s, { lumiere: .5 + .5 * Math.sin(t * 3), lunettes: 1, t, sourire: .8 }),
+      (x, y, s) => mante(c, x - 40, y, .85 * s, { regard: [-.1, .2], eclat: accent(t, 3), t, sourire: .8 }),
       (x, y, s) => oiseauPerche(c, x - 10, y, .95 * s, 'coucou', { regard: [-.1, .2], lunettes: 1, ferme: clignement(t, 4) }),
       (x, y, s) => pieuvre(c, x, y - 60, .62 * s, { mode: t > T.deguisee && t < T.deguisee + 3 ? 'sole' : 'normal', t, regard: [-.1, .2], ferme: clignement(t, 5) }),
     ];
@@ -581,5 +582,23 @@ const DUREE_FINALE = TL.S.sconclusion.fin;
 function frame(c, t) {
   let amp = 0; for (const a of SECOUSSES) if (t > a && t < a + .6) amp += Math.exp(-(t - a) * 7);
   if (amp > .01) { c.translate(W / 2, H / 2); c.scale(1 + .035 * amp, 1 + .035 * amp); c.rotate(Math.sin(t * 90) * .008 * amp); c.translate(-W / 2 + Math.sin(t * 97) * 16 * amp, -H / 2 + Math.cos(t * 83) * 12 * amp); }
-  for (const s of TL.ordre) if (t < s.fin || s === TL.ordre[TL.ordre.length - 1]) return SECTIONS[s.id](c, t);
+  for (const s of TL.ordre) if (t < s.fin || s === TL.ordre[TL.ordre.length - 1]) { SECTIONS[s.id](c, t); break; }
+  c.setTransform(1, 0, 0, 1, 0, 0);
+  for (let i = 0; i < TL.ordre.length - 1; i++) { const d = t - TL.ordre[i].fin; if (Math.abs(d) < .55) dossier(c, (d + .55) / 1.1, TITRES_DOSSIER[TL.ordre[i + 1].id]); }
+}
+const TITRES_DOSSIER = { s6: ['N°6', 'GILBERT'], s5: ['N°5', 'DÉDÉ'], s4: ['N°4', 'VANESSA'], s3: ['N°3', 'JESSICA'], s2: ['N°2', 'JEAN-MICHEL'], s1: ['N°1', 'MIREILLE'], sconclusion: ['', 'LES SUSPECTS'] };
+for (let i = 0; i < TL.ordre.length - 1; i++) son('whoosh', TL.ordre[i].fin - .45, .5);
+// dossier de police qui traverse l'écran (de droite à gauche) ; k = 0..1
+function dossier(c, k, [num, nom]) {
+  const L = lerp(W, -1.4 * W, ease(k)), w = 1.3 * W;
+  c.save(); c.translate(L, 0); c.rotate(-.02);
+  c.fillStyle = 'rgba(0,0,0,.35)'; c.fillRect(-30, -40, w, H + 80);
+  c.fillStyle = '#d8b878'; c.fillRect(0, -40, w, H + 80); c.fillStyle = '#c8a462'; c.fillRect(0, -40, 60, H + 80);
+  c.fillStyle = '#d8b878'; c.beginPath(); c.roundRect(-140, 120, 160, 120, 20); c.fill();
+  const r = rng(3); for (let i = 0; i < 400; i++) rond(c, r() * w, r() * H, 1 + r() * 2, 'rgba(120,80,30,.15)');
+  c.translate(W * .62, H / 2);
+  titre(c, 'DOSSIER ' + num, 0, -110, 70, { couleur: BRUN, contour: '#d8b878', ombre: false, espace: 6 });
+  titre(c, nom, 0, 20, 150, { couleur: BRUN, contour: '#d8b878', ombre: false });
+  c.rotate(-.12); c.strokeStyle = ROUGE; c.lineWidth = 10; c.strokeRect(-260, 110, 520, 110); titre(c, 'CONFIDENTIEL', 0, 165, 64, { couleur: ROUGE, contour: '#d8b878', ombre: false });
+  c.restore();
 }

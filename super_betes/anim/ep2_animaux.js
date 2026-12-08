@@ -115,7 +115,7 @@ function suricate(c, x, y, s, o = {}) {
 // ---------------------------------------------------------------- VANESSA, la luciole — origine au centre du corps
 // o : { lumiere 0..1, vole 0..1, t, ferme, regard, sourire, lunettes, grande }
 function luciole(c, x, y, s, o = {}) {
-  const { lumiere = 0, vole = 0, t = 0, ferme = 0, regard = [.5, 0], sourire = .4, lunettes = 0, coeur = 0 } = o;
+  const { lumiere = 0, vole = 0, t = 0, ferme = 0, regard = [.5, 0], sourire = .4, lunettes = 0, coeur = 0, male = 0 } = o;
   c.save(); c.translate(x, y); c.scale(s, s);
   // halo lumineux
   if (lumiere > 0) { c.save(); c.globalCompositeOperation = 'screen'; const g = c.createRadialGradient(-120, 20, 0, -120, 20, 260 * (.6 + lumiere * .4)); g.addColorStop(0, `rgba(230,255,120,${.85 * lumiere})`); g.addColorStop(.3, `rgba(200,255,80,${.35 * lumiere})`); g.addColorStop(1, 'rgba(200,255,80,0)'); c.fillStyle = g; c.fillRect(-420, -280, 600, 600); c.restore(); }
@@ -131,13 +131,14 @@ function luciole(c, x, y, s, o = {}) {
   // élytres noirs bordés de jaune
   const ely = lisse([[40, -55], [-40, -70], [-150, -55], [-180, -20], [-120, -10], [20, -12]]); trace(c, ely, '#2a2622'); c.save(); c.clip(ely); c.strokeStyle = '#d8b040'; c.lineWidth = 10; c.stroke(ely); c.restore(); volume(c, ely, -70, -10, 'rgba(255,255,255,.25)');
   // bouclier (pronotum) rose-orangé avec deux taches
-  const pro = lisse([[30, -60], [90, -70], [120, -40], [100, -5], [30, -8]]); trace(c, pro, '#f0a060'); rond(c, 75, -38, 12, '#c03030'); rond(c, 95, -30, 8, '#2a1a10');
+  const pro = lisse([[30, -60], [90, -70], [120, -40], [100, -5], [30, -8]]); trace(c, pro, male ? '#f6d850' : '#f0a060'); rond(c, 75, -38, 12, '#c03030'); rond(c, 95, -30, 8, '#2a1a10');
   // tête
   const tete = ell(120, 0, 52, 44); trace(c, tete, '#3a2c22');
   c.strokeStyle = T2; c.lineWidth = 6; c.beginPath(); c.moveTo(140, -36); c.quadraticCurveTo(170, -110, 230, -120); c.moveTo(150, -30); c.quadraticCurveTo(200, -80, 250, -70); c.stroke();
-  oeil(c, 132, -6, 26, { iris: '#2a6a30', ferme, rx: regard[0], ry: regard[1], trait: T2, paupiere: '#3a2c22' });
+  oeil(c, 132, -6, 26, { iris: male ? '#3a6ad0' : '#2a6a30', ferme, rx: regard[0], ry: regard[1], trait: T2, paupiere: '#3a2c22' });
   bouche(c, 150, 26, 126, 30, sourire, 4);
   if (lunettes) { c.save(); c.globalAlpha = lunettes; c.fillStyle = '#0c0c0c'; c.beginPath(); c.roundRect(100, -30, 74, 42, 12); c.fill(); c.strokeStyle = '#d02060'; c.lineWidth = 4; c.stroke(); c.restore(); }
+  if (male) { c.save(); c.translate(110, 44); c.fillStyle = '#d02040'; c.strokeStyle = T2; c.lineWidth = 4; c.beginPath(); c.moveTo(0, 0); c.lineTo(-26, -16); c.lineTo(-26, 16); c.closePath(); c.moveTo(0, 0); c.lineTo(26, -16); c.lineTo(26, 16); c.closePath(); c.fill(); c.stroke(); rond(c, 0, 0, 7, '#a01030'); c.restore(); }
   if (coeur > 0) { c.save(); c.globalAlpha = coeur; coeurForme(c, 132, -6, 18, '#ff4a6a'); c.restore(); }
   c.restore();
 }
@@ -231,7 +232,7 @@ function pieuvre(c, x, y, s, o = {}) {
   };
   const yeux = (ex, ey, k = 1) => { for (const dx of [-26, 26]) { trace(c, ell(ex + dx, ey, 22 * k, 26 * k), '#8a5a3a', 6); oeil(c, ex + dx, ey - 2, 16 * k, { iris: '#c8901a', ferme, rx: regard[0], ry: regard[1], trait: T2, paupiere: '#8a5a3a' }); } };
   if (mode === 'normal') {
-    for (let i = 0; i < 8; i++) { const a = Math.PI * (1.05 + i * .13) - Math.PI; brasRaye(c, courbeBras(-40 + i * 12, -30, Math.PI - a + (i < 4 ? 0 : 0), 240 + (i % 3) * 30, .1, t, i), 26, 8); }
+    for (let i = 0; i < 8; i++) { const cote = i < 4 ? -1 : 1, k = i % 4, ang = cote < 0 ? Math.PI - .15 - k * .32 : .15 + k * .32; const p = courbeBras(cote * 20, -40, ang, 230 + k * 25, cote * .045, t * .8, i, 16); brasRaye(c, p, 28, 7); }
     manteau(0, -20, 1, 1); yeux(10, -40); bouche(c, -14, -6, 30, -6, sourire, 5);
   } else if (mode === 'rascasse') {
     for (let i = 0; i < 8; i++) { const a = -Math.PI * .95 + i * (Math.PI * .9 / 7) + Math.sin(t * 2 + i) * .04; const p = courbeBras(0, -60, a, 320, .02, t, i, 10); brasRaye(c, p, 30, 12, '#6a2a18', '#f6e2c6');
@@ -257,19 +258,30 @@ function pieuvre(c, x, y, s, o = {}) {
 // ---------------------------------------------------------------- figurants : renard, poisson prédateur, petite demoiselle, rascasse et serpent de mer « vrais »
 function renard(c, x, y, s, o = {}) {
   const { ferme = 0, regard = [.4, 0], sourire = .3, nez = 0, marche = 0, sens = -1 } = o;
-  c.save(); c.translate(x, y); c.scale(s * sens, s); ombreSol(c, 280);
-  const roux = '#e0782a', blanc = '#fbf1e2', pas = (i) => Math.sin(marche * 6 + i * Math.PI) * 18;
-  const q = lisse([[-170, -170], [-280, -180], [-380, -120], [-360, -90], [-260, -120], [-170, -130]]); trace(c, q, roux); c.save(); c.clip(q); rond(c, -370, -110, 50, blanc); c.restore();
-  for (const [px, i] of [[-120, 1], [110, 0]]) trace(c, lisse([[px - 16, -100], [px + 16, -100], [px + 12 + pas(i), 0], [px - 12 + pas(i), 0]]), '#3a2418', 7);
-  const corps = lisse([[150, -210], [40, -220], [-120, -210], [-190, -160], [-160, -100], [-40, -90], [120, -110]]); trace(c, corps, roux); volume(c, corps, -220, -90);
-  for (const [px, i] of [[-80, 0], [140, 1]]) trace(c, lisse([[px - 18, -110], [px + 18, -110], [px + 14 + pas(i), 0], [px - 14 + pas(i), 0]]), '#3a2418', 7);
-  const tete = lisse([[120, -230], [170, -300], [190, -250], [220, -290], [240, -220], [330, -170], [320, -150], [240, -140], [150, -150]]); trace(c, tete, roux);
-  c.save(); c.clip(tete); c.fillStyle = blanc; c.beginPath(); c.ellipse(260, -140, 90, 34, -.2, 0, 7); c.fill(); c.restore();
-  rond(c, 326, -164, 11, '#1a1010');
-  oeil(c, 228, -204, 16, { iris: '#c87a10', ferme, rx: regard[0], ry: regard[1], trait: T2, paupiere: roux });
-  if (nez > 0) { c.save(); c.globalAlpha = nez; trace(c, lisse([[300, -190], [330, -175], [340, -150], [310, -150]]), '#3a2418', 5); c.restore(); }
-  bouche(c, 316, -150, 270, -146, sourire, 5);
-  c.restore();
+  const roux = '#e3772a', clair = '#f6a65a', blanc = '#fbf1e2', noir = '#2a1a14', pas = (i) => Math.sin(marche * 6 + i * Math.PI) * 20;
+  c.save(); c.translate(x, y); c.scale(s * sens, s); ombreSol(c, 300);
+  // grosse queue en panache, bout blanc
+  const q = lisse([[-150, -190], [-260, -230], [-370, -200], [-430, -130], [-400, -100], [-320, -130], [-220, -140], [-150, -140]]); trace(c, q, roux);
+  c.save(); c.clip(q); rond(c, -420, -125, 55, blanc); ombrer(c, q, 0, -230, 0, -100, [[0, 'rgba(255,220,170,.4)'], [1, 'rgba(120,40,0,.3)']]); c.restore();
+  // pattes lointaines (chaussettes noires)
+  for (const [px, i] of [[-110, 1], [100, 0]]) trace(c, lisse([[px - 18, -120], [px + 18, -120], [px + 12 + pas(i), -6], [px + 22 + pas(i), 0], [px - 14 + pas(i), 0]]), '#3a2418', 7);
+  // corps
+  const corps = lisse([[160, -230], [40, -240], [-120, -225], [-180, -170], [-150, -110], [-40, -100], [100, -105], [175, -150]]); trace(c, corps, roux);
+  volume(c, corps, -240, -100, 'rgba(255,220,170,.4)', 'rgba(120,40,0,.3)');
+  c.save(); c.clip(corps); c.fillStyle = blanc; c.beginPath(); c.ellipse(150, -140, 50, 70, .3, 0, 7); c.fill(); c.restore();
+  // pattes proches
+  for (const [px, i] of [[-70, 0], [130, 1]]) { trace(c, lisse([[px - 22, -130], [px + 22, -130], [px + 14 + pas(i), -40], [px - 14 + pas(i), -40]]), roux, 7); trace(c, lisse([[px - 15 + pas(i), -50], [px + 15 + pas(i), -50], [px + 14 + pas(i), -6], [px + 28 + pas(i), 0], [px - 16 + pas(i), 0]]), noir, 7); }
+  // tête : crâne rond, long museau fin, joues blanches
+  c.save(); c.translate(180, -250);
+  for (const [ox, k] of [[-10, .9], [40, 1]]) { const e = lisse([[ox - 28, 0], [ox - 10, -95 * k], [ox + 30, 0]]); trace(c, e, roux, 7); c.save(); c.clip(e); c.fillStyle = noir; c.beginPath(); c.moveTo(ox - 30, -60 * k); c.lineTo(ox - 10, -100 * k); c.lineTo(ox + 30, -60 * k); c.fill(); c.fillStyle = 'rgba(255,240,220,.7)'; c.beginPath(); c.ellipse(ox, -25, 10, 30 * k, 0, 0, 7); c.fill(); c.restore(); }
+  const tete = lisse([[-40, -10], [10, -50], [70, -40], [110, 10], [190, 50], [200, 68], [150, 85], [60, 95], [-10, 80], [-50, 40]]); trace(c, tete, roux);
+  c.save(); c.clip(tete); c.fillStyle = blanc; c.beginPath(); c.moveTo(210, 70); c.quadraticCurveTo(100, 40, 40, 60); c.quadraticCurveTo(-10, 80, -20, 130); c.lineTo(210, 130); c.closePath(); c.fill(); c.restore();
+  volume(c, tete, -50, 95, 'rgba(255,220,170,.4)', 'rgba(120,40,0,.25)');
+  rond(c, 198, 60, 13, noir); rond(c, 194, 55, 4, 'rgba(255,255,255,.6)');
+  oeil(c, 75, 10, 18, { iris: '#c87a10', ferme, rx: regard[0], ry: regard[1], trait: T2, paupiere: roux });
+  bouche(c, 190, 76, 130, 82, sourire, 5);
+  if (nez > 0) { c.save(); c.globalAlpha = nez; c.strokeStyle = T2; c.lineWidth = 30; c.lineCap = 'round'; c.beginPath(); c.moveTo(150, 130); c.quadraticCurveTo(190, 110, 205, 70); c.stroke(); c.strokeStyle = '#3a2418'; c.lineWidth = 20; c.stroke(); c.restore(); }
+  c.restore(); c.restore();
 }
 function poisson(c, x, y, s, o = {}) {
   const { t = 0, couleur = '#6a8aa0', sens = 1, bouche: b = 0, ferme = 0, regard = [.5, 0], sourire = 0, salive = 0 } = o;
