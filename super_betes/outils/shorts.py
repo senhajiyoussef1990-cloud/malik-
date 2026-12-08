@@ -24,7 +24,7 @@ TOUS = {
         {"id": "papy_400_ans", "repliques": ["s3_01", "s3_02"], "titre": ["CE REQUIN A", "PEUT-ÊTRE 400 ANS"], "sous": "(et il nage à 1 km/h)"},
     ]),
     "ep02_les_arnaqueurs": ("LES ARNAQUEURS", [
-        {"id": "gilbert_fait_le_mort", "repliques": ["s6_02", "s6_03"], "titre": ["CET ANIMAL", "FAIT LE MORT"], "sous": "(et il sent le cadavre)"},
+        {"id": "gilbert_fait_le_mort", "repliques": ["s6_02", "s6_03"], "titre": ["CET ANIMAL", "FAIT LE MORT"], "sous": "(et il sent le cadavre)", "plein": True},
         {"id": "vanessa_femme_fatale", "repliques": ["s4_02", "s4_03", "s4_04"], "titre": ["LA LUCIOLE", "FEMME FATALE"], "sous": "(premier rendez-vous… et dernier)"},
         {"id": "mireille_mille_visages", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE PIEUVRE A", "MILLE VISAGES"], "sous": "(elle imite ses ennemis)"},
     ]),
@@ -82,8 +82,8 @@ for sh in SHORTS:
     filtre = (
         f"[0:v]tpad=stop_mode=clone:stop_duration={FIN},split[a][b];"
         "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=28,eq=brightness=-0.18:saturation=1.2[fond];"
-        "[b]crop=1500:1080:210:0,scale=1080:778[img];"
-        "[fond][img]overlay=0:540[v1];"
+        + ("[b]scale=1080:608[img];[fond][img]overlay=0:625[v1];" if sh.get("plein") else  # scène large : image entière
+           "[b]crop=1500:1080:210:0,scale=1080:778[img];[fond][img]overlay=0:540[v1];") +
         f"[v1][1:v]overlay=0:0:enable='lt(t,{d:.2f})'[v2];"
         f"[v2]ass={ass}:fontsdir=/usr/share/fonts[v3];"
         f"[2:v]format=rgba,fade=in:st=0:d=0.3:alpha=1,setpts=PTS+{d:.2f}/TB[carte];"
