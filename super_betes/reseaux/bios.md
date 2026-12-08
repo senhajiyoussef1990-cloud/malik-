@@ -3,7 +3,7 @@
 ## Visuels
 | Fichier | Usage |
 |---|---|
-| `photo_profil.png` (1080×1080) | Photo de profil partout (pensée pour être recadrée en rond) |
+| `photo_profil.png` (1080×1080) | Photo de profil partout : écusson « SB », sans animal, pensé pour être recadré en rond |
 | `banniere_youtube.png` (2560×1440) | Bannière YouTube : titre dans la zone mobile, personnages sur la bande ordinateur, invités en plus sur TV |
 | `couverture_1500x500.png` | Couverture X (Twitter), Facebook, LinkedIn… |
 
