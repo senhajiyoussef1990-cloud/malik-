@@ -56,6 +56,7 @@ const D = (id) => TL.R[id].t, F = (id) => TL.R[id].t + TL.R[id].d;
 const PISTES = [];
 for (const [id, r] of Object.entries(TL.R)) PISTES.push([VOIX + id + '.mp3', r.t, 1]);
 const son = (nom, t, vol = .4) => PISTES.push([`sons/${nom}.wav`, t, vol]);
+const ambiance = (nom, a, b, vol = .12) => PISTES.push([`sons/${nom}.wav`, a, vol, b - a]);
 
 // ---------- caméra : plans enchaînés [[t, x, y, z]] avec mouvement de .8 s et léger travelling avant ----------
 const derive = (z, d) => z * (1 + .025 * ease(d / 10));
@@ -749,6 +750,20 @@ function secConclusion() {
     noir(c, Math.max(1 - (t - S.debut) / .45, fin * 0));
   };
 }
+
+
+// ---------- ambiances de fond et bruitages réalistes (outils/bruitages_elevenlabs.py) ----------
+(() => {
+  const S = TL.S;
+  ambiance('hiver', S.s6.debut, M('s6_04', 'printemps') + 1, .16); son('croa', M('s6_05', 'cligne') + .3, .5); son('croa', M('s6_05', 'saute') + .2, .35);
+  ambiance('lac', S.s5.debut, S.s5.fin, .13);
+  ambiance('terrier', S.s4.debut, S.s4.fin, .15); son('couine', M('s4_00', 'bernard') + .4, .4); son('couine', M('s4_04', 'collegues') + .3, .35);
+  ambiance('abysses', S.s3.debut, S.s3.fin, .18);
+  ambiance('mousse', S.s2.debut, M('s2_05', 'espace') - .2, .14); son('ronfle', M('s2_02', 'deranger') + .6, .35); son('fusee', M('s2_05', 'espace') - .3, .45);
+  ambiance('mousse', M('s2_05', 'revenus'), S.s2.fin, .12);
+  ambiance('ocean', S.s1.debut, S.s1.fin, .14);
+  son('foule', M('sconclusion_01', 'champions') + .2, .35);
+})();
 
 // ---------- assemblage ----------
 const SECTIONS = { s0: null, s6: secSandrine(), s5: secKevin(), s4: secBernard(), s3: secPapy(), s2: secGerard(), s1: secJosiane(), sconclusion: secConclusion() };
