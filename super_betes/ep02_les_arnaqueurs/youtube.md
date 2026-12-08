@@ -8,6 +8,8 @@ Un opossum qui joue le cadavre, un oiseau qui crie « au loup » pour voler ton 
 
 Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les plus forts) de la planète. Abonne-toi pour ne rater aucun épisode !
 
+▶️ Épisode précédent · Les Immortels : https://youtu.be/-Kgr2-d_TwA
+
 ⏱️ Chapitres
 0:00 La « victime »
 0:37 N°6 · Gilbert, l'opossum qui fait le mort
