@@ -1,7 +1,7 @@
 // Présentation de Kévin (voix calée à 0,6 s), partagée par le prototype et l'épisode complet.
 // ---------- Plan 2 : Kévin ----------
-const KEV_DUREE = 22.8;
-const K = { proche: 6.3, loin: 10.2, poisson: 11.2, sala: 13.6, jamais: 15.6, cousin: 18.9 };
+const KEV_DUREE = 23.6;
+const K = { proche: 7.1, loin: 10.9, poisson: 11.9, sala: 14.3, jamais: 16.3, cousin: 19.6 };
 function plan2(c, u, fondu = true) {
   const ax = cle(u, [[0, -250], [4.6, 860], [KEV_DUREE, 980]]), ay = cle(u, [[0, 600], [4.6, 520], [KEV_DUREE, 500]]) + Math.sin(u * 1.3) * 10;
   const proche = (u > K.proche && u < K.loin) || u > K.cousin;

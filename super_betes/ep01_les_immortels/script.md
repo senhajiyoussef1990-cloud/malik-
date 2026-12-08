@@ -82,7 +82,7 @@ Légende :
 🎵 Ukulélé mignon.
 🏷️ **N°5 · KÉVIN** — axolotl · Ambystoma mexicanum · Mexique
 
-🗨️ [amused] Numéro cinq. Je vous présente Kévin. … Kévin est un axolotl. Oui, il sourit tout le temps. Non, il ne sait pas pourquoi. [chuckles] Et non, ce n'est pas un poisson. [deadpan] C'est une salamandre. Qui a décidé, un jour, de ne jamais grandir. [sarcastic] Comme ton cousin de trente-cinq ans qui vit encore chez sa mère.
+🗨️ [amused] Numéro cinq. Je vous présente Kévin. … Kévin est un aksolotl. Oui, il sourit tout le temps. Non, il ne sait pas pourquoi. [chuckles] Et non, ce n'est pas un poisson. [deadpan] C'est une salamandre. Qui a décidé, un jour, de ne jamais grandir. [sarcastic] Comme ton cousin de trente-cinq ans qui vit encore chez sa mère.
 
 🎬 Un autre axolotl, un peu brute, croque la patte de Kévin. *Crunch.* Kévin regarde son moignon, puis hausse les épaules.
 
