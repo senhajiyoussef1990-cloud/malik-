@@ -19,9 +19,9 @@ TRAVAIL = os.path.join(SORTIE, "shorts"); os.makedirs(TRAVAIL, exist_ok=True)
 
 TOUS = {
     "ep01_les_immortels": ("LES IMMORTELS", [
-        {"id": "gerard_espace", "repliques": ["s2_04", "s2_05"], "titre": ["CET ANIMAL A SURVÉCU", "DANS L'ESPACE"], "sous": "(sans combinaison)"},
-        {"id": "josiane_immortelle", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE MÉDUSE", "NE MEURT JAMAIS"], "sous": "(elle remonte le temps)"},
-        {"id": "papy_400_ans", "repliques": ["s3_01", "s3_02"], "titre": ["CE REQUIN A", "PEUT-ÊTRE 400 ANS"], "sous": "(et il nage à 1 km/h)"},
+        {"id": "gerard_espace", "repliques": ["s2_04", "s2_05"], "titre": ["CET ANIMAL A SURVÉCU", "DANS L'ESPACE"], "sous": "(sans combinaison)", "plein": True},
+        {"id": "josiane_immortelle", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE MÉDUSE", "NE MEURT JAMAIS"], "sous": "(elle remonte le temps)", "plein": True},
+        {"id": "papy_400_ans", "repliques": ["s3_01", "s3_02"], "titre": ["CE REQUIN A", "PEUT-ÊTRE 400 ANS"], "sous": "(et il nage à 1 km/h)", "plein": True},
     ]),
     "ep02_les_arnaqueurs": ("LES ARNAQUEURS", [
         {"id": "gilbert_fait_le_mort", "repliques": ["s6_02", "s6_03"], "titre": ["CET ANIMAL", "FAIT LE MORT"], "sous": "(et il sent le cadavre)", "plein": True},

@@ -37,12 +37,23 @@ def normal(t):
     t = unicodedata.normalize("NFD", t); t = "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
     t = re.sub(r"[^a-z0-9 ]+", " ", t)
     for a, b in [("trente cinq", "35"), ("un", "1")]: pass
+    t = t.replace("roje", "roger")
     return t.split()
 
 def score(attendu, obtenu):
     return difflib.SequenceMatcher(None, normal(attendu), normal(obtenu)).ratio()
 
+# orthographe phonétique envoyée à la voix seulement (le texte, les sous-titres et le minutage gardent le vrai nom)
+PRONONCE = {"Roger": "Rojé"}
+def pour_voix(t):
+    for a, b in PRONONCE.items(): t = t.replace(a, b)
+    return t
+def vrai_nom(m):
+    for a, b in PRONONCE.items(): m = m.replace(b, a)
+    return m
+
 def tts(texte, mp3):
+    texte = pour_voix(texte)
     corps = json.dumps({"text": texte, "model_id": "eleven_v3", "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}).encode()
     brut = requete(f"{API}/text-to-speech/{VOIX}", corps, {"Content-Type": "application/json"}, brut=True)
     tmp = mp3 + ".brut.mp3"; open(tmp, "wb").write(brut)
@@ -72,13 +83,13 @@ for s in secs:
             r = stt(mp3); sc = score(texte, r.get("text", ""))
             if sc >= .85:
                 etat[rid] = {"id": rid, "section": s["id"], "texte": texte, "fichier": rid + ".mp3", "duree": round(duree(mp3), 3), "score": round(sc, 3), "transcription": r.get("text", ""),
-                             "mots": [[round(w["start"], 3), round(w["end"], 3), w["text"]] for w in r.get("words", []) if w.get("type") == "word"], "evenements": [w["text"] for w in r.get("words", []) if w.get("type") == "audio_event"]}
+                             "mots": [[round(w["start"], 3), round(w["end"], 3), vrai_nom(w["text"])] for w in r.get("words", []) if w.get("type") == "word"], "evenements": [w["text"] for w in r.get("words", []) if w.get("type") == "audio_event"]}
                 print(f"{rid} réutilisé, score {sc:.2f}", flush=True); json.dump(etat, open(sortie, "w"), ensure_ascii=False, indent=1); continue
         for essai in range(3):
             tts(texte, mp3); total += len(texte)
             r = stt(mp3); sc = score(texte, r.get("text", ""))
             evenements = [w["text"] for w in r.get("words", []) if w.get("type") == "audio_event"]
-            mots = [[round(w["start"], 3), round(w["end"], 3), w["text"]] for w in r.get("words", []) if w.get("type") == "word"]
+            mots = [[round(w["start"], 3), round(w["end"], 3), vrai_nom(w["text"])] for w in r.get("words", []) if w.get("type") == "word"]
             info = {"id": rid, "section": s["id"], "texte": texte, "fichier": rid + ".mp3", "duree": round(duree(mp3), 3), "mots": mots, "score": round(sc, 3), "transcription": r.get("text", ""), "evenements": evenements}
             print(f"{rid} essai {essai + 1} score {sc:.2f} {info['duree']:.1f}s {evenements if evenements else ''}", flush=True)
             if meilleur is None or sc > meilleur["score"]: meilleur = info; os.replace(mp3, mp3 + ".garde")

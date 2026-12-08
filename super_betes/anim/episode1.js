@@ -425,7 +425,7 @@ function secPapy() {
   const ins = C.ins;
   ins(P('s3_00', 'cinq'), '#1a3a5a', (c, d) => { requin(c, 900, 560, .75 * easeOut(clamp(d / .6)), { t: d, regard: [.3, 0], sourire: 0 }); bonhomme(c, 1580, 900, .55, { haut: '#e0a030', yeux: 'ronds', bouche: 'o', sueur: 1 }); c.strokeStyle = JAUNE; c.lineWidth = 10; c.beginPath(); c.moveTo(380, 860); c.lineTo(1420, 860); c.moveTo(380, 830); c.lineTo(380, 890); c.moveTo(1420, 830); c.lineTo(1420, 890); c.stroke(); titre(c, '5 MÈTRES', 900, 930, 70, { couleur: JAUNE, contour: BRUN }); titre(c, '1,80 M', 1580, 960, 40, { couleur: CREME, contour: BRUN }); });
   ins(P('s3_02', 'cristallin'), '#f6e6c8', (c, d) => { oeilCoupe(c, W / 2, H / 2 + 20, 340, d); titre(c, 'COMME LES CERNES D\'UN ARBRE', W / 2, 120, 60, { couleur: BRUN, contour: CREME }); });
-  ins(P('s3_03', 'louis'), '#c8a0ff', (c, d) => { sol(c, 900, '#8a5ac8'); bonhomme(c, 700, 980, 1.4, { cheveux: 'perruque', couleurCheveux: '#5a3a1a', haut: '#3a4ad5', bas: ROUGE, bouche: 'sourire', brasD: 1.6 }); couronne(c, 700, 330, 1.1); requin(c, 1350, 620, .32, { t: d, regard: [-.2, .2], sourire: .8 }); titre(c, 'LOUIS XIV', 700, 170, 80, { couleur: JAUNE, contour: BRUN }); titre(c, 'BÉBÉ PAPY', 1350, 470, 50, { couleur: CREME, contour: BRUN }); });
+  ins(P('s3_03', 'louis'), '#c8a0ff', (c, d) => { sol(c, 900, '#8a5ac8'); bonhomme(c, 700, 980, 1.4, { cheveux: 'perruque', couleurCheveux: '#5a3a1a', haut: '#3a4ad5', bas: ROUGE, bouche: 'sourire', brasD: 1.6 }); couronne(c, 700, 388, 1.1); requin(c, 1350, 620, .32, { t: d, regard: [-.2, .2], sourire: .8 }); titre(c, 'LOUIS XIV', 700, 170, 80, { couleur: JAUNE, contour: BRUN }); titre(c, 'BÉBÉ PAPY', 1350, 470, 50, { couleur: CREME, contour: BRUN }); });
   { const [a, b] = P('s3_03', 'electricite'), te = M('s3_03', 'tele'), it = M('s3_03', 'internet');
     ins([a, b], '#ffd23f', (c, d) => { const tt = a + d; ampoule(c, 480, 620, 1.7, true); if (tt > te - .1) tele(c, W / 2, 640, 1.2, d); if (tt > it - .1) ordi(c, 1440, 700, 1.1); croix(c, W / 2, H / 2 + 40, 520, clamp((d - (b - a) + 1.0) / .3)); titre(c, 'TOUT ÇA, IL L\'A RATÉ', W / 2, 140, 64, { couleur: BRUN, contour: CREME }); });
   }
@@ -765,6 +765,7 @@ function secConclusion() {
   son('foule', M('sconclusion_01', 'champions') + .2, .35);
 })();
 
+const VIGS = Calques(); vignettes1(VIGS);
 // ---------- assemblage ----------
 const SECTIONS = { s0: null, s6: secSandrine(), s5: secKevin(), s4: secBernard(), s3: secPapy(), s2: secGerard(), s1: secJosiane(), sconclusion: secConclusion() };
 TL.S.sconclusion.fin += 2.5; // carton final tenu après la dernière phrase
@@ -773,7 +774,8 @@ function frame(c, t) {
   let amp = 0; for (const a of SECOUSSES) if (t > a && t < a + .6) amp += Math.exp(-(t - a) * 7);
   if (amp > .01) { c.translate(W / 2, H / 2); c.scale(1 + .035 * amp, 1 + .035 * amp); c.rotate(Math.sin(t * 90) * .008 * amp); c.translate(-W / 2 + Math.sin(t * 97) * 16 * amp, -H / 2 + Math.cos(t * 83) * 12 * amp); }
   for (const s of TL.ordre) if (t < s.fin || s === TL.ordre[TL.ordre.length - 1]) {
-    if (s.id === 's0') return plan1(c, t);
-    return SECTIONS[s.id](c, t);
+    if (s.id === 's0') plan1(c, t); else SECTIONS[s.id](c, t);
+    if (!INSERTS.some(([x, d]) => t > x - .6 && t < x - .6 + d)) VIGS.dessine(c, t);
+    return;
   }
 }
