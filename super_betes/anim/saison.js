@@ -152,6 +152,9 @@ function sectionAnimal(cfg) {
   const cam = rythme(cam0, cfg.sid, [() => large, () => moyen, () => proche, () => moyen]);
   // jeu : actions explicites + une petite réaction automatique au début de chaque phrase sans action
   const JEU = []; for (const [rid, mot, d, type, o = {}, n = 1] of cfg.jeu || []) JEU.push([M(rid, mot, n), d, type, o]);
+  // tacles du narrateur : l'animal visé réagit (double take, bouderie, colère, regard caméra)
+  const reac = [['take', {}], ['boude', {}], ['regarde', { r: [0, .15] }], ['colere', {}], ['non', {}], ['triste', {}]]; let it = cfg.num;
+  for (const rid of reps) { const n = TACLES[rid]; if (!n) continue; const m = TL.R[rid].mots; if (m.length < n) continue; const [ty, o] = reac[it++ % reac.length]; JEU.push([TL.R[rid].t + m[m.length - n][0] + .1, 1.8, ty, o]); }
   const auto = ['oui', 'penche', 'fier', 'regarde', 'hop', 'rire']; let ia = 0;
   for (const ts of debutsPhrases(cfg.sid)) if (!JEU.some(([a]) => Math.abs(a - ts) < 1.5)) { const ty = auto[ia++ % auto.length]; JEU.push([ts + .2, ty === 'hop' ? .8 : 1.2, ty, ty === 'regarde' ? { r: [-.12, .25] } : {}]); }
   const FIG_S = cfg.figurants ?? FIGURANTS[cfg.sid];

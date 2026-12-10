@@ -34,9 +34,9 @@ Légende :
 🎬 Un point tombe du ciel, à la verticale. Un oiseau gris, ailes repliées, passe devant le radar en sifflant. *FLASH.* Le radar affiche « 389 », fume et s'éteint. Le chien enlève ses lunettes.
 🎵 La guitare s'arrête. Un sifflement d'obus.
 
-🗨️ [amused] Et lui, c'est Frédéric. [chuckles] Un faucon pèlerin. Pas de moteur, pas d'essence. Il plie les ailes et il se laisse tomber. Trois cent quatre-vingt-neuf kilomètres heure.
+🗨️ [amused] Et lui, c'est Frédéric. [chuckles] Un faucon pèlerin. Pas de moteur, pas d'essence. Il plie les ailes et il se laisse tomber. Trois cent quatre-vingt-neuf kilomètres heure. [deadpan] Le radar a fait une petite crise existentielle.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus rapides de la planète. Et je vous préviens, l'un d'eux a menti sur son CV. [excited] Bienvenue dans Super-Bêtes ! Épisode six : les Rapides.
+🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus rapides de la planète. Et je vous préviens, l'un d'eux a menti sur son CV. [excited] Bienvenue dans Super-Bêtes ! Épisode six : les Rapides. [whispers] Je ne dirai pas qui. Enfin si, dans deux minutes.
 
 ---
 
@@ -46,15 +46,15 @@ Légende :
 🎵 Musique de héros, trompettes.
 🏷️ **N°6 · HUGO** — voilier de l'Indo-Pacifique · océans chauds · *110 km/h… (déclarés)*
 
-🗨️ [amused] Numéro six. Je vous présente Hugo. … Hugo est un voilier, un grand poisson de plus de deux mètres, avec un bec en forme d'épée et une nageoire sur le dos comme une voile de bateau. [deadpan] Il est beau, il est bleu, et il le sait.
+🗨️ [amused] Numéro six. Je vous présente Hugo. … Hugo est un voilier, un grand poisson de plus de deux mètres, avec un bec en forme d'épée et une nageoire sur le dos comme une voile de bateau. [deadpan] Il est beau, il est bleu, et il le sait. [sarcastic] Le genre de poisson qui a un miroir dans sa salle de bain. Sous l'eau.
 
 🎬 Un vieux livre « Records du monde » s'ouvre. Une photo d'Hugo, et le chiffre « 110 km/h » avec des étoiles. Hugo pose fièrement à côté.
 
-🗨️ Pendant longtemps, on a dit qu'Hugo était le poisson le plus rapide du monde. Cent dix kilomètres heure. [chuckles] On le lisait dans les livres, dans les quiz, sur les paquets de céréales.
+🗨️ Pendant longtemps, on a dit qu'Hugo était le poisson le plus rapide du monde. Cent dix kilomètres heure. [chuckles] On le lisait dans les livres, dans les quiz, sur les paquets de céréales. [deadpan] Et lui, il n'a jamais corrigé. Bizarre.
 
 🎬 Des chercheurs, des dauphins avec des chronomètres, filment Hugo qui chasse. Le chiffre « 110 » se fissure et tombe. Un nouveau chiffre : « environ 35 ». Hugo baisse les yeux.
 
-🗨️ [sarcastic] Sauf qu'en 2015, des chercheurs ont filmé et mesuré des voiliers en train de chasser. Et le résultat est tombé : environ trente-cinq kilomètres heure. [deadpan] Trois fois moins. D'après leurs calculs, ses muscles ne pourraient même pas aller beaucoup plus vite. Hugo a menti sur son CV.
+🗨️ [sarcastic] Sauf qu'en 2015, des chercheurs ont filmé et mesuré des voiliers en train de chasser. Et le résultat est tombé : environ trente-cinq kilomètres heure. [deadpan] Trois fois moins. D'après leurs calculs, ses muscles ne pourraient même pas aller beaucoup plus vite. Hugo a menti sur son CV. [sarcastic] Mon grand. Trente-cinq. C'est la vitesse d'un vélo électrique.
 
 🎬 Un banc de sardines en boule. Plusieurs voiliers tournent autour, voiles dressées. Hugo glisse son bec dans le banc et donne un coup sec, très rapide. Des sardines sont blessées.
 
@@ -72,11 +72,11 @@ Légende :
 🎵 Musique de compétition, tambours.
 🏷️ **N°5 · GASTON** — guépard · savanes d'Afrique · *93 km/h*
 
-🗨️ [amused] Numéro cinq. Voici Gaston. … Gaston est un guépard. Le plus rapide des animaux terrestres. Fin, léger, des jambes interminables. [deadpan] Et deux traits noirs sous les yeux, comme s'il avait pleuré devant un film triste.
+🗨️ [amused] Numéro cinq. Voici Gaston. … Gaston est un guépard. Le plus rapide des animaux terrestres. Fin, léger, des jambes interminables. [deadpan] Et deux traits noirs sous les yeux, comme s'il avait pleuré devant un film triste. [whispers] Probablement en lisant ses propres statistiques.
 
 🎬 *FLASH.* Gaston part comme une flèche derrière une gazelle. Le radar affiche « 93 km/h ». Des traits de vitesse.
 
-🗨️ [dramatic] Quand Gaston démarre, c'est violent. Des chercheurs lui ont posé un collier avec un GPS : il a atteint quatre-vingt-treize kilomètres heure. Et surtout, il accélère, freine et tourne mieux que n'importe quel cheval de course.
+🗨️ [dramatic] Quand Gaston démarre, c'est violent. Des chercheurs lui ont posé un collier avec un GPS : il a atteint quatre-vingt-treize kilomètres heure. Et surtout, il accélère, freine et tourne mieux que n'importe quel cheval de course. [sarcastic] Le seul athlète de la savane qui accepte de porter un bracelet électronique.
 
 🎬 Ralenti : les griffes de Gaston sortent comme des crampons de foot. Sa longue queue sert de gouvernail dans un virage.
 
@@ -88,7 +88,7 @@ Légende :
 
 🎬 Gaston, haletant, à côté de sa proie. Un lion arrive tranquillement et emporte le repas. Gaston le regarde partir, résigné.
 
-🗨️ [deadpan] Et pendant qu'il reprend son souffle… les lions et les hyènes arrivent et lui volent son repas. Gaston ne se bat pas, il est trop fragile. Il regarde son dîner partir.
+🗨️ [deadpan] Et pendant qu'il reprend son souffle… les lions et les hyènes arrivent et lui volent son repas. Gaston ne se bat pas, il est trop fragile. Il regarde son dîner partir. [deadpan] Il court comme un champion, et il mange comme un stagiaire : en dernier.
 
 🎬 Gaston, assis, ouvre la bouche pour rugir… et il en sort un tout petit « piou ».
 
@@ -102,7 +102,7 @@ Légende :
 🎵 Musique de course de petites voitures, synthé rapide.
 🏷️ **N°4 · THIBAULT** — cicindèle, ou scarabée-tigre · plages et chemins du monde entier · *170 fois sa taille par seconde*
 
-🗨️ [amused] Numéro quatre. Je vous présente Thibault. … Thibault est une cicindèle, qu'on appelle aussi scarabée-tigre. Un petit scarabée vert brillant, avec de grosses mâchoires. [deadpan] Il a une tête de voiture de sport. Et un caractère de chasseur.
+🗨️ [amused] Numéro quatre. Je vous présente Thibault. … Thibault est une cicindèle, qu'on appelle aussi scarabée-tigre. Un petit scarabée vert brillant, avec de grosses mâchoires. [deadpan] Il a une tête de voiture de sport. Et un caractère de chasseur. [sarcastic] Un tigre. De deux centimètres. On fait avec ce qu'on a.
 
 🎬 *FLASH.* Thibault traverse l'écran, si vite qu'on ne voit qu'un trait vert. Une règle : « 1 cm ». Un compteur : « 170 corps par seconde ».
 
@@ -110,7 +110,7 @@ Légende :
 
 🎬 Thibault court vers une fourmi. Soudain, l'écran devient flou, tout blanc. Thibault s'arrête net, regarde à gauche, à droite.
 
-🗨️ [chuckles] Mais il y a un petit souci. Quand Thibault court à fond, ses yeux n'arrivent plus à suivre. Il ne capte plus assez de lumière, et il ne voit plus rien. [deadpan] Thibault court si vite… qu'il devient aveugle.
+🗨️ [chuckles] Mais il y a un petit souci. Quand Thibault court à fond, ses yeux n'arrivent plus à suivre. Il ne capte plus assez de lumière, et il ne voit plus rien. [deadpan] Thibault court si vite… qu'il devient aveugle. [deadpan] Je ne suis pas ingénieur, mais ça ressemble à un défaut de fabrication.
 
 🎬 Thibault s'arrête, regarde, repart. S'arrête, regarde, repart. Des petits arrêts saccadés, comme un dessin animé qui saute des images.
 
@@ -118,7 +118,7 @@ Légende :
 
 🎬 Thibault court, ses deux antennes tendues droit devant comme des cannes blanches. Il évite un caillou de justesse.
 
-🗨️ [amused] Et pour ne pas se cogner pendant qu'il ne voit rien, Thibault tient ses antennes tendues droit devant lui. Comme des cannes. [warmly] Des chercheurs lui ont coupé le bout des antennes… et il s'est pris les obstacles. Thibault n'est pas maladroit. Il est juste trop rapide pour ses propres yeux.
+🗨️ [amused] Et pour ne pas se cogner pendant qu'il ne voit rien, Thibault tient ses antennes tendues droit devant lui. Comme des cannes. [warmly] Des chercheurs lui ont coupé le bout des antennes… et il s'est pris les obstacles. Thibault n'est pas maladroit. Il est juste trop rapide pour ses propres yeux. [whispers] Les chercheurs lui doivent des excuses. Et des antennes.
 
 ---
 
@@ -132,7 +132,7 @@ Légende :
 
 🎬 Gros plan : entre les mâchoires, de petits poils sensibles. Un petit insecte touche un poil. *CLAC.* Les mâchoires se referment en un éclair.
 
-🗨️ Entre ses mâchoires, il y a des petits poils, comme des détentes. Si une proie les touche… *clac*. [dramatic] Les mâchoires se ferment à plus de deux cents kilomètres heure. En à peine plus d'un dix-millième de seconde. C'est l'un des mouvements les plus rapides du monde animal.
+🗨️ Entre ses mâchoires, il y a des petits poils, comme des détentes. Si une proie les touche… *clac*. [dramatic] Les mâchoires se ferment à plus de deux cents kilomètres heure. En à peine plus d'un dix-millième de seconde. C'est l'un des mouvements les plus rapides du monde animal. [deadpan] Et moi qui suis fier quand j'attrape une miette au vol.
 
 🎬 Un clignement d'œil très lent, en comparaison. Pendant ce temps, Odile a eu le temps de claquer des centaines de fois.
 
@@ -154,15 +154,15 @@ Légende :
 🎵 Musique aérienne, violons rapides.
 🏷️ **N°2 · MARTINE** — martinet noir · Europe et Afrique · *10 mois sans se poser*
 
-🗨️ [amused] Numéro deux. Je vous présente Martine. … Martine est un martinet noir. On la voit en été dans le ciel des villes, en bande, en train de crier. [deadpan] C'est elle qui hurle sous ta fenêtre à neuf heures du soir. Elle ne fait pas exprès. C'est son style.
+🗨️ [amused] Numéro deux. Je vous présente Martine. … Martine est un martinet noir. On la voit en été dans le ciel des villes, en bande, en train de crier. [deadpan] C'est elle qui hurle sous ta fenêtre à neuf heures du soir. Elle ne fait pas exprès. C'est son style. [sarcastic] Martine n'a pas de voisins. Elle a des victimes.
 
 🎬 *FLASH.* Martine passe en trombe, ailes serrées, avec ses copines. Le radar affiche « 111 km/h ».
 
-🗨️ [dramatic] Martine est l'un des oiseaux les plus rapides en vol normal, sans piquer. Des chercheurs l'ont mesurée à plus de cent dix kilomètres heure. [chuckles] Rien qu'en battant des ailes. Sans tomber.
+🗨️ [dramatic] Martine est l'un des oiseaux les plus rapides en vol normal, sans piquer. Des chercheurs l'ont mesurée à plus de cent dix kilomètres heure. [chuckles] Rien qu'en battant des ailes. Sans tomber. [deadpan] Comme un pigeon. Mais avec de l'ambition.
 
 🎬 Un calendrier défile : août, septembre, octobre… mai. Martine vole au-dessus de l'Afrique, de la mer, de la forêt. Elle ne se pose jamais.
 
-🗨️ Mais le vrai record de Martine, ce n'est pas la vitesse. C'est la durée. Des chercheurs ont équipé des martinets d'une minuscule balise. [dramatic] Et certains sont restés en l'air dix mois d'affilée. Sans jamais se poser.
+🗨️ Mais le vrai record de Martine, ce n'est pas la vitesse. C'est la durée. Des chercheurs ont équipé des martinets d'une minuscule balise. [dramatic] Et certains sont restés en l'air dix mois d'affilée. Sans jamais se poser. [whispers] Dix mois. Moi, je ne tiens pas dix minutes debout dans le bus.
 
 🎬 Martine mange des moucherons en plein vol, bouche ouverte, puis boit une goutte de pluie en volant. Elle porte un petit masque de nuit sur les yeux.
 
@@ -170,7 +170,7 @@ Légende :
 
 🎬 Martine essaie de se poser par terre. Ses petites pattes ne la portent pas. Elle se tortille, l'air gêné. Puis elle se jette d'un toit et s'envole.
 
-🗨️ [chuckles] Et c'est tant mieux, parce que Martine est nulle par terre. Ses pattes sont minuscules. Elle peut s'accrocher à un mur, mais marcher, c'est compliqué. [deadpan] Le seul moment où elle se pose vraiment, c'est pour faire son nid. Et encore, sous un toit.
+🗨️ [chuckles] Et c'est tant mieux, parce que Martine est nulle par terre. Ses pattes sont minuscules. Elle peut s'accrocher à un mur, mais marcher, c'est compliqué. [deadpan] Le seul moment où elle se pose vraiment, c'est pour faire son nid. Et encore, sous un toit. [sarcastic] Une championne du ciel… incapable d'aller à pied jusqu'à la boulangerie.
 
 🗨️ [warmly] Un jeune martinet qui quitte le nid peut voler pendant des mois avant de se poser pour la première fois. [amused] Martine apprend à voler, et elle ne redescend presque plus. Moi, quand j'ai appris le vélo, je suis tombé au bout de trois mètres.
 
@@ -182,7 +182,7 @@ Légende :
 🎵 Musique de film d'espionnage, cuivres.
 🏷️ **N°1 · FRÉDÉRIC** — faucon pèlerin · partout sur Terre · *389 km/h*
 
-🗨️ [excited] Et numéro un. L'animal le plus rapide du monde. Je vous présente… Frédéric ! [amused] Frédéric est un faucon pèlerin. Gris-bleu, une petite moustache noire, et l'air de quelqu'un qui n'a jamais douté de rien. [deadpan] Il vit sur tous les continents sauf l'Antarctique. Même en pleine ville, sur les cathédrales et les tours.
+🗨️ [excited] Et numéro un. L'animal le plus rapide du monde. Je vous présente… Frédéric ! [amused] Frédéric est un faucon pèlerin. Gris-bleu, une petite moustache noire, et l'air de quelqu'un qui n'a jamais douté de rien. [deadpan] Il vit sur tous les continents sauf l'Antarctique. Même en pleine ville, sur les cathédrales et les tours. [whispers] Il a vraiment la tête de quelqu'un qui double par la droite.
 
 🎬 Frédéric repère un pigeon loin en dessous. Il monte très haut, puis replie les ailes et plonge comme une goutte d'eau. Des traits de vitesse.
 
@@ -190,7 +190,7 @@ Légende :
 
 🎬 *FLASH.* Le radar affiche « 389 km/h », puis fume. Une image d'archive : un faucon d'élevage et un parachutiste, une loutre en combinaison, qui tombent ensemble.
 
-🗨️ [chuckles] Le record mesuré, c'est trois cent quatre-vingt-neuf kilomètres heure. Un faucon dressé, qui plongeait à côté d'un parachutiste. [sarcastic] Le parachutiste tombait. Frédéric, lui, le dépassait.
+🗨️ [chuckles] Le record mesuré, c'est trois cent quatre-vingt-neuf kilomètres heure. Un faucon dressé, qui plongeait à côté d'un parachutiste. [sarcastic] Le parachutiste tombait. Frédéric, lui, le dépassait. [deadpan] Le parachutiste a eu l'air un peu bête. Et il le sait.
 
 🎬 Gros plan sur le bec de Frédéric : dans ses narines, de petits cônes. Puis sur ses yeux : une paupière transparente glisse comme un essuie-glace.
 
@@ -211,7 +211,7 @@ Légende :
 🎬 La ligne d'arrivée d'une course. Six couloirs : Hugo (qui triche avec une petite voile), Gaston (essoufflé), Thibault (qui s'arrête pour regarder), Odile (qui décolle avec ses mâchoires), Martine (qui ne se pose jamais) et Frédéric (qui tombe du ciel et gagne).
 🎵 Thème de la série, version course de voitures.
 
-🗨️ [amused] Alors, récapitulons. Hugo a menti sur sa vitesse, mais son bec est un éclair. Gaston court à quatre-vingt-treize kilomètres heure et se fait voler son déjeuner. Thibault court tellement vite qu'il devient aveugle. [chuckles] Odile s'éjecte avec ses mâchoires. Martine reste dix mois en l'air. Et Frédéric tombe du ciel à trois cent quatre-vingt-neuf kilomètres heure.
+🗨️ [amused] Alors, récapitulons. Hugo a menti sur sa vitesse, mais son bec est un éclair. Gaston court à quatre-vingt-treize kilomètres heure et se fait voler son déjeuner. Thibault court tellement vite qu'il devient aveugle. [chuckles] Odile s'éjecte avec ses mâchoires. Martine reste dix mois en l'air. Et Frédéric tombe du ciel à trois cent quatre-vingt-neuf kilomètres heure. [deadpan] Et le radar a demandé sa mutation.
 
 🗨️ [warmly] La leçon de l'épisode ? La vitesse, ce n'est pas tout. Il faut savoir s'arrêter, regarder où on va… et parfois, juste se laisser tomber au bon moment.
 

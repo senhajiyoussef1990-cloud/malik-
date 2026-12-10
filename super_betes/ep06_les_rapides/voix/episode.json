@@ -217,8 +217,8 @@
   "s0_01": {
    "id": "s0_01",
    "section": "s0",
-   "texte": "[amused] Et lui, c'est Frédéric. [chuckles] Un faucon pèlerin. Pas de moteur, pas d'essence. Il plie les ailes et il se laisse tomber. Trois cent quatre-vingt-neuf kilomètres heure.",
-   "duree": 11.262,
+   "texte": "[amused] Et lui, c'est Frédéric. [chuckles] Un faucon pèlerin. Pas de moteur, pas d'essence. Il plie les ailes et il se laisse tomber. Trois cent quatre-vingt-neuf kilomètres heure. [deadpan] Le radar a fait une petite crise existentielle.",
+   "duree": 14.41,
    "mots": [
     [
      0.116,
@@ -349,6 +349,46 @@
      10.48,
      10.797,
      "heure."
+    ],
+    [
+     11.184,
+     11.358,
+     "Le"
+    ],
+    [
+     11.396,
+     11.714,
+     "radar"
+    ],
+    [
+     11.752,
+     11.878,
+     "a"
+    ],
+    [
+     11.917,
+     12.186,
+     "fait"
+    ],
+    [
+     12.225,
+     12.446,
+     "une"
+    ],
+    [
+     12.485,
+     12.85,
+     "petite"
+    ],
+    [
+     12.889,
+     13.206,
+     "crise"
+    ],
+    [
+     13.245,
+     13.946,
+     "existentielle."
     ]
    ],
    "maquette": true
@@ -356,8 +396,8 @@
   "s0_02": {
    "id": "s0_02",
    "section": "s0",
-   "texte": "[sarcastic] Aujourd'hui, on parle des animaux les plus rapides de la planète. Et je vous préviens, l'un d'eux a menti sur son CV. [excited] Bienvenue dans Super-Bêtes ! Épisode six : les Rapides.",
-   "duree": 11.249,
+   "texte": "[sarcastic] Aujourd'hui, on parle des animaux les plus rapides de la planète. Et je vous préviens, l'un d'eux a menti sur son CV. [excited] Bienvenue dans Super-Bêtes ! Épisode six : les Rapides. [whispers] Je ne dirai pas qui. Enfin si, dans deux minutes.",
+   "duree": 15.037,
    "mots": [
     [
      0.116,
@@ -503,6 +543,56 @@
      10.372,
      10.785,
      "Rapides."
+    ],
+    [
+     11.172,
+     11.345,
+     "Je"
+    ],
+    [
+     11.384,
+     11.557,
+     "ne"
+    ],
+    [
+     11.596,
+     11.913,
+     "dirai"
+    ],
+    [
+     11.952,
+     12.173,
+     "pas"
+    ],
+    [
+     12.212,
+     12.434,
+     "qui."
+    ],
+    [
+     12.821,
+     13.138,
+     "Enfin"
+    ],
+    [
+     13.177,
+     13.35,
+     "si,"
+    ],
+    [
+     13.543,
+     13.813,
+     "dans"
+    ],
+    [
+     13.852,
+     14.121,
+     "deux"
+    ],
+    [
+     14.16,
+     14.573,
+     "minutes."
     ]
    ],
    "maquette": true
@@ -510,8 +600,8 @@
   "s6_00": {
    "id": "s6_00",
    "section": "s6",
-   "texte": "[amused] Numéro six. Je vous présente Hugo. … Hugo est un voilier, un grand poisson de plus de deux mètres, avec un bec en forme d'épée et une nageoire sur le dos comme une voile de bateau. [deadpan] Il est beau, il est bleu, et il le sait.",
-   "duree": 15.783,
+   "texte": "[amused] Numéro six. Je vous présente Hugo. … Hugo est un voilier, un grand poisson de plus de deux mètres, avec un bec en forme d'épée et une nageoire sur le dos comme une voile de bateau. [deadpan] Il est beau, il est bleu, et il le sait. [sarcastic] Le genre de poisson qui a un miroir dans sa salle de bain. Sous l'eau.",
+   "duree": 20.765,
    "mots": [
     [
      0.116,
@@ -737,6 +827,81 @@
      15.05,
      15.319,
      "sait."
+    ],
+    [
+     15.706,
+     15.879,
+     "Le"
+    ],
+    [
+     15.918,
+     16.235,
+     "genre"
+    ],
+    [
+     16.274,
+     16.448,
+     "de"
+    ],
+    [
+     16.486,
+     16.9,
+     "poisson"
+    ],
+    [
+     16.938,
+     17.16,
+     "qui"
+    ],
+    [
+     17.198,
+     17.324,
+     "a"
+    ],
+    [
+     17.362,
+     17.536,
+     "un"
+    ],
+    [
+     17.574,
+     17.94,
+     "miroir"
+    ],
+    [
+     17.978,
+     18.248,
+     "dans"
+    ],
+    [
+     18.287,
+     18.46,
+     "sa"
+    ],
+    [
+     18.499,
+     18.816,
+     "salle"
+    ],
+    [
+     18.855,
+     19.028,
+     "de"
+    ],
+    [
+     19.067,
+     19.336,
+     "bain."
+    ],
+    [
+     19.723,
+     19.992,
+     "Sous"
+    ],
+    [
+     20.031,
+     20.3,
+     "l'eau."
     ]
    ],
    "maquette": true
@@ -744,8 +909,8 @@
   "s6_01": {
    "id": "s6_01",
    "section": "s6",
-   "texte": "Pendant longtemps, on a dit qu'Hugo était le poisson le plus rapide du monde. Cent dix kilomètres heure. [chuckles] On le lisait dans les livres, dans les quiz, sur les paquets de céréales.",
-   "duree": 12.136,
+   "texte": "Pendant longtemps, on a dit qu'Hugo était le poisson le plus rapide du monde. Cent dix kilomètres heure. [chuckles] On le lisait dans les livres, dans les quiz, sur les paquets de céréales. [deadpan] Et lui, il n'a jamais corrigé. Bizarre.",
+   "duree": 15.192,
    "mots": [
     [
      0.116,
@@ -906,6 +1071,41 @@
      11.211,
      11.672,
      "céréales."
+    ],
+    [
+     12.059,
+     12.232,
+     "Et"
+    ],
+    [
+     12.271,
+     12.492,
+     "lui,"
+    ],
+    [
+     12.686,
+     12.859,
+     "il"
+    ],
+    [
+     12.898,
+     13.071,
+     "n'a"
+    ],
+    [
+     13.11,
+     13.475,
+     "jamais"
+    ],
+    [
+     13.514,
+     13.927,
+     "corrigé."
+    ],
+    [
+     14.314,
+     14.728,
+     "Bizarre."
     ]
    ],
    "maquette": true
@@ -913,8 +1113,8 @@
   "s6_02": {
    "id": "s6_02",
    "section": "s6",
-   "texte": "[sarcastic] Sauf qu'en 2015, des chercheurs ont filmé et mesuré des voiliers en train de chasser. Et le résultat est tombé : environ trente-cinq kilomètres heure. [deadpan] Trois fois moins. D'après leurs calculs, ses muscles ne pourraient même pas aller beaucoup plus vite. Hugo a menti sur son CV.",
-   "duree": 18.143,
+   "texte": "[sarcastic] Sauf qu'en 2015, des chercheurs ont filmé et mesuré des voiliers en train de chasser. Et le résultat est tombé : environ trente-cinq kilomètres heure. [deadpan] Trois fois moins. D'après leurs calculs, ses muscles ne pourraient même pas aller beaucoup plus vite. Hugo a menti sur son CV. [sarcastic] Mon grand. Trente-cinq. C'est la vitesse d'un vélo électrique.",
+   "duree": 22.536,
    "mots": [
     [
      0.116,
@@ -1145,6 +1345,51 @@
      17.505,
      17.678,
      "CV."
+    ],
+    [
+     18.065,
+     18.287,
+     "Mon"
+    ],
+    [
+     18.325,
+     18.643,
+     "grand."
+    ],
+    [
+     19.03,
+     19.587,
+     "Trente-cinq."
+    ],
+    [
+     19.974,
+     20.243,
+     "C'est"
+    ],
+    [
+     20.282,
+     20.455,
+     "la"
+    ],
+    [
+     20.494,
+     20.907,
+     "vitesse"
+    ],
+    [
+     20.946,
+     21.167,
+     "d'un"
+    ],
+    [
+     21.206,
+     21.475,
+     "vélo"
+    ],
+    [
+     21.514,
+     22.071,
+     "électrique."
     ]
    ],
    "maquette": true
@@ -1690,8 +1935,8 @@
   "s5_00": {
    "id": "s5_00",
    "section": "s5",
-   "texte": "[amused] Numéro cinq. Voici Gaston. … Gaston est un guépard. Le plus rapide des animaux terrestres. Fin, léger, des jambes interminables. [deadpan] Et deux traits noirs sous les yeux, comme s'il avait pleuré devant un film triste.",
-   "duree": 15.048,
+   "texte": "[amused] Numéro cinq. Voici Gaston. … Gaston est un guépard. Le plus rapide des animaux terrestres. Fin, léger, des jambes interminables. [deadpan] Et deux traits noirs sous les yeux, comme s'il avait pleuré devant un film triste. [whispers] Probablement en lisant ses propres statistiques.",
+   "duree": 18.109,
    "mots": [
     [
      0.116,
@@ -1862,6 +2107,36 @@
      14.218,
      14.584,
      "triste."
+    ],
+    [
+     14.971,
+     15.624,
+     "Probablement"
+    ],
+    [
+     15.663,
+     15.836,
+     "en"
+    ],
+    [
+     15.875,
+     16.24,
+     "lisant"
+    ],
+    [
+     16.279,
+     16.5,
+     "ses"
+    ],
+    [
+     16.539,
+     16.952,
+     "propres"
+    ],
+    [
+     16.991,
+     17.644,
+     "statistiques."
     ]
    ],
    "maquette": true
@@ -1869,8 +2144,8 @@
   "s5_01": {
    "id": "s5_01",
    "section": "s5",
-   "texte": "[dramatic] Quand Gaston démarre, c'est violent. Des chercheurs lui ont posé un collier avec un GPS : il a atteint quatre-vingt-treize kilomètres heure. Et surtout, il accélère, freine et tourne mieux que n'importe quel cheval de course.",
-   "duree": 14.356,
+   "texte": "[dramatic] Quand Gaston démarre, c'est violent. Des chercheurs lui ont posé un collier avec un GPS : il a atteint quatre-vingt-treize kilomètres heure. Et surtout, il accélère, freine et tourne mieux que n'importe quel cheval de course. [sarcastic] Le seul athlète de la savane qui accepte de porter un bracelet électronique.",
+   "duree": 19.237,
    "mots": [
     [
      0.116,
@@ -2046,6 +2321,71 @@
      13.526,
      13.892,
      "course."
+    ],
+    [
+     14.279,
+     14.452,
+     "Le"
+    ],
+    [
+     14.491,
+     14.76,
+     "seul"
+    ],
+    [
+     14.799,
+     15.212,
+     "athlète"
+    ],
+    [
+     15.251,
+     15.424,
+     "de"
+    ],
+    [
+     15.463,
+     15.636,
+     "la"
+    ],
+    [
+     15.675,
+     16.04,
+     "savane"
+    ],
+    [
+     16.079,
+     16.3,
+     "qui"
+    ],
+    [
+     16.339,
+     16.752,
+     "accepte"
+    ],
+    [
+     16.791,
+     16.965,
+     "de"
+    ],
+    [
+     17.003,
+     17.369,
+     "porter"
+    ],
+    [
+     17.407,
+     17.581,
+     "un"
+    ],
+    [
+     17.619,
+     18.081,
+     "bracelet"
+    ],
+    [
+     18.119,
+     18.773,
+     "électronique."
     ]
    ],
    "maquette": true
@@ -2401,8 +2741,8 @@
   "s5_04": {
    "id": "s5_04",
    "section": "s5",
-   "texte": "[deadpan] Et pendant qu'il reprend son souffle… les lions et les hyènes arrivent et lui volent son repas. Gaston ne se bat pas, il est trop fragile. Il regarde son dîner partir.",
-   "duree": 11.627,
+   "texte": "[deadpan] Et pendant qu'il reprend son souffle… les lions et les hyènes arrivent et lui volent son repas. Gaston ne se bat pas, il est trop fragile. Il regarde son dîner partir. [deadpan] Il court comme un champion, et il mange comme un stagiaire : en dernier.",
+   "duree": 16.327,
    "mots": [
     [
      0.116,
@@ -2558,6 +2898,71 @@
      10.797,
      11.163,
      "partir."
+    ],
+    [
+     11.55,
+     11.723,
+     "Il"
+    ],
+    [
+     11.762,
+     12.079,
+     "court"
+    ],
+    [
+     12.118,
+     12.435,
+     "comme"
+    ],
+    [
+     12.474,
+     12.647,
+     "un"
+    ],
+    [
+     12.686,
+     13.147,
+     "champion,"
+    ],
+    [
+     13.341,
+     13.514,
+     "et"
+    ],
+    [
+     13.553,
+     13.726,
+     "il"
+    ],
+    [
+     13.765,
+     14.082,
+     "mange"
+    ],
+    [
+     14.121,
+     14.438,
+     "comme"
+    ],
+    [
+     14.477,
+     14.65,
+     "un"
+    ],
+    [
+     14.689,
+     15.198,
+     "stagiaire"
+    ],
+    [
+     15.237,
+     15.41,
+     "en"
+    ],
+    [
+     15.449,
+     15.862,
+     "dernier."
     ]
    ],
    "maquette": true
@@ -2764,8 +3169,8 @@
   "s4_00": {
    "id": "s4_00",
    "section": "s4",
-   "texte": "[amused] Numéro quatre. Je vous présente Thibault. … Thibault est une cicindèle, qu'on appelle aussi scarabée-tigre. Un petit scarabée vert brillant, avec de grosses mâchoires. [deadpan] Il a une tête de voiture de sport. Et un caractère de chasseur.",
-   "duree": 15.989,
+   "texte": "[amused] Numéro quatre. Je vous présente Thibault. … Thibault est une cicindèle, qu'on appelle aussi scarabée-tigre. Un petit scarabée vert brillant, avec de grosses mâchoires. [deadpan] Il a une tête de voiture de sport. Et un caractère de chasseur. [sarcastic] Un tigre. De deux centimètres. On fait avec ce qu'on a.",
+   "duree": 20.279,
    "mots": [
     [
      0.116,
@@ -2946,6 +3351,61 @@
      15.064,
      15.525,
      "chasseur."
+    ],
+    [
+     15.912,
+     16.085,
+     "Un"
+    ],
+    [
+     16.124,
+     16.441,
+     "tigre."
+    ],
+    [
+     16.828,
+     17.002,
+     "De"
+    ],
+    [
+     17.04,
+     17.31,
+     "deux"
+    ],
+    [
+     17.348,
+     17.954,
+     "centimètres."
+    ],
+    [
+     18.341,
+     18.514,
+     "On"
+    ],
+    [
+     18.553,
+     18.822,
+     "fait"
+    ],
+    [
+     18.861,
+     19.13,
+     "avec"
+    ],
+    [
+     19.169,
+     19.342,
+     "ce"
+    ],
+    [
+     19.381,
+     19.65,
+     "qu'on"
+    ],
+    [
+     19.689,
+     19.814,
+     "a."
     ]
    ],
    "maquette": true
@@ -3202,8 +3662,8 @@
   "s4_02": {
    "id": "s4_02",
    "section": "s4",
-   "texte": "[chuckles] Mais il y a un petit souci. Quand Thibault court à fond, ses yeux n'arrivent plus à suivre. Il ne capte plus assez de lumière, et il ne voit plus rien. [deadpan] Thibault court si vite… qu'il devient aveugle.",
-   "duree": 13.951,
+   "texte": "[chuckles] Mais il y a un petit souci. Quand Thibault court à fond, ses yeux n'arrivent plus à suivre. Il ne capte plus assez de lumière, et il ne voit plus rien. [deadpan] Thibault court si vite… qu'il devient aveugle. [deadpan] Je ne suis pas ingénieur, mais ça ressemble à un défaut de fabrication.",
+   "duree": 18.698,
    "mots": [
     [
      0.116,
@@ -3394,6 +3854,71 @@
      13.073,
      13.486,
      "aveugle."
+    ],
+    [
+     13.873,
+     14.047,
+     "Je"
+    ],
+    [
+     14.085,
+     14.259,
+     "ne"
+    ],
+    [
+     14.297,
+     14.567,
+     "suis"
+    ],
+    [
+     14.605,
+     14.827,
+     "pas"
+    ],
+    [
+     14.865,
+     15.375,
+     "ingénieur,"
+    ],
+    [
+     15.568,
+     15.838,
+     "mais"
+    ],
+    [
+     15.876,
+     16.05,
+     "ça"
+    ],
+    [
+     16.088,
+     16.598,
+     "ressemble"
+    ],
+    [
+     16.636,
+     16.762,
+     "à"
+    ],
+    [
+     16.8,
+     16.974,
+     "un"
+    ],
+    [
+     17.013,
+     17.378,
+     "défaut"
+    ],
+    [
+     17.417,
+     17.59,
+     "de"
+    ],
+    [
+     17.629,
+     18.234,
+     "fabrication."
     ]
    ],
    "maquette": true
@@ -3605,8 +4130,8 @@
   "s4_04": {
    "id": "s4_04",
    "section": "s4",
-   "texte": "[amused] Et pour ne pas se cogner pendant qu'il ne voit rien, Thibault tient ses antennes tendues droit devant lui. Comme des cannes. [warmly] Des chercheurs lui ont coupé le bout des antennes… et il s'est pris les obstacles. Thibault n'est pas maladroit. Il est juste trop rapide pour ses propres yeux.",
-   "duree": 19.088,
+   "texte": "[amused] Et pour ne pas se cogner pendant qu'il ne voit rien, Thibault tient ses antennes tendues droit devant lui. Comme des cannes. [warmly] Des chercheurs lui ont coupé le bout des antennes… et il s'est pris les obstacles. Thibault n'est pas maladroit. Il est juste trop rapide pour ses propres yeux. [whispers] Les chercheurs lui doivent des excuses. Et des antennes.",
+   "duree": 23.037,
    "mots": [
     [
      0.116,
@@ -3857,6 +4382,51 @@
      18.355,
      18.624,
      "yeux."
+    ],
+    [
+     19.011,
+     19.232,
+     "Les"
+    ],
+    [
+     19.271,
+     19.828,
+     "chercheurs"
+    ],
+    [
+     19.867,
+     20.088,
+     "lui"
+    ],
+    [
+     20.127,
+     20.54,
+     "doivent"
+    ],
+    [
+     20.579,
+     20.8,
+     "des"
+    ],
+    [
+     20.839,
+     21.252,
+     "excuses."
+    ],
+    [
+     21.639,
+     21.813,
+     "Et"
+    ],
+    [
+     21.852,
+     22.073,
+     "des"
+    ],
+    [
+     22.112,
+     22.573,
+     "antennes."
     ]
    ],
    "maquette": true
@@ -4093,8 +4663,8 @@
   "s3_01": {
    "id": "s3_01",
    "section": "s3",
-   "texte": "Entre ses mâchoires, il y a des petits poils, comme des détentes. Si une proie les touche… clac. [dramatic] Les mâchoires se ferment à plus de deux cents kilomètres heure. En à peine plus d'un dix-millième de seconde. C'est l'un des mouvements les plus rapides du monde animal.",
-   "duree": 18.031,
+   "texte": "Entre ses mâchoires, il y a des petits poils, comme des détentes. Si une proie les touche… clac. [dramatic] Les mâchoires se ferment à plus de deux cents kilomètres heure. En à peine plus d'un dix-millième de seconde. C'est l'un des mouvements les plus rapides du monde animal. [deadpan] Et moi qui suis fier quand j'attrape une miette au vol.",
+   "duree": 21.72,
    "mots": [
     [
      0.116,
@@ -4330,6 +4900,61 @@
      17.201,
      17.567,
      "animal."
+    ],
+    [
+     17.954,
+     18.127,
+     "Et"
+    ],
+    [
+     18.166,
+     18.387,
+     "moi"
+    ],
+    [
+     18.426,
+     18.647,
+     "qui"
+    ],
+    [
+     18.686,
+     18.955,
+     "suis"
+    ],
+    [
+     18.994,
+     19.263,
+     "fier"
+    ],
+    [
+     19.302,
+     19.619,
+     "quand"
+    ],
+    [
+     19.658,
+     20.119,
+     "j'attrape"
+    ],
+    [
+     20.158,
+     20.379,
+     "une"
+    ],
+    [
+     20.418,
+     20.783,
+     "miette"
+    ],
+    [
+     20.822,
+     20.996,
+     "au"
+    ],
+    [
+     21.034,
+     21.256,
+     "vol."
     ]
    ],
    "maquette": true
@@ -5039,8 +5664,8 @@
   "s2_00": {
    "id": "s2_00",
    "section": "s2",
-   "texte": "[amused] Numéro deux. Je vous présente Martine. … Martine est un martinet noir. On la voit en été dans le ciel des villes, en bande, en train de crier. [deadpan] C'est elle qui hurle sous ta fenêtre à neuf heures du soir. Elle ne fait pas exprès. C'est son style.",
-   "duree": 17.663,
+   "texte": "[amused] Numéro deux. Je vous présente Martine. … Martine est un martinet noir. On la voit en été dans le ciel des villes, en bande, en train de crier. [deadpan] C'est elle qui hurle sous ta fenêtre à neuf heures du soir. Elle ne fait pas exprès. C'est son style. [sarcastic] Martine n'a pas de voisins. Elle a des victimes.",
+   "duree": 21.18,
    "mots": [
     [
      0.116,
@@ -5276,6 +5901,51 @@
      16.881,
      17.198,
      "style."
+    ],
+    [
+     17.585,
+     17.999,
+     "Martine"
+    ],
+    [
+     18.037,
+     18.211,
+     "n'a"
+    ],
+    [
+     18.249,
+     18.471,
+     "pas"
+    ],
+    [
+     18.509,
+     18.683,
+     "de"
+    ],
+    [
+     18.722,
+     19.135,
+     "voisins."
+    ],
+    [
+     19.522,
+     19.791,
+     "Elle"
+    ],
+    [
+     19.83,
+     19.955,
+     "a"
+    ],
+    [
+     19.994,
+     20.215,
+     "des"
+    ],
+    [
+     20.254,
+     20.715,
+     "victimes."
     ]
    ],
    "maquette": true
@@ -5283,8 +5953,8 @@
   "s2_01": {
    "id": "s2_01",
    "section": "s2",
-   "texte": "[dramatic] Martine est l'un des oiseaux les plus rapides en vol normal, sans piquer. Des chercheurs l'ont mesurée à plus de cent dix kilomètres heure. [chuckles] Rien qu'en battant des ailes. Sans tomber.",
-   "duree": 12.251,
+   "texte": "[dramatic] Martine est l'un des oiseaux les plus rapides en vol normal, sans piquer. Des chercheurs l'ont mesurée à plus de cent dix kilomètres heure. [chuckles] Rien qu'en battant des ailes. Sans tomber. [deadpan] Comme un pigeon. Mais avec de l'ambition.",
+   "duree": 15.296,
    "mots": [
     [
      0.116,
@@ -5440,6 +6110,41 @@
      11.421,
      11.786,
      "tomber."
+    ],
+    [
+     12.173,
+     12.491,
+     "Comme"
+    ],
+    [
+     12.53,
+     12.703,
+     "un"
+    ],
+    [
+     12.742,
+     13.107,
+     "pigeon."
+    ],
+    [
+     13.494,
+     13.763,
+     "Mais"
+    ],
+    [
+     13.802,
+     14.071,
+     "avec"
+    ],
+    [
+     14.11,
+     14.283,
+     "de"
+    ],
+    [
+     14.322,
+     14.831,
+     "l'ambition."
     ]
    ],
    "maquette": true
@@ -5447,8 +6152,8 @@
   "s2_02": {
    "id": "s2_02",
    "section": "s2",
-   "texte": "Mais le vrai record de Martine, ce n'est pas la vitesse. C'est la durée. Des chercheurs ont équipé des martinets d'une minuscule balise. [dramatic] Et certains sont restés en l'air dix mois d'affilée. Sans jamais se poser.",
-   "duree": 14.187,
+   "texte": "Mais le vrai record de Martine, ce n'est pas la vitesse. C'est la durée. Des chercheurs ont équipé des martinets d'une minuscule balise. [dramatic] Et certains sont restés en l'air dix mois d'affilée. Sans jamais se poser. [whispers] Dix mois. Moi, je ne tiens pas dix minutes debout dans le bus.",
+   "duree": 18.804,
    "mots": [
     [
      0.116,
@@ -5629,6 +6334,71 @@
      13.406,
      13.723,
      "poser."
+    ],
+    [
+     14.11,
+     14.331,
+     "Dix"
+    ],
+    [
+     14.37,
+     14.639,
+     "mois."
+    ],
+    [
+     15.026,
+     15.248,
+     "Moi,"
+    ],
+    [
+     15.441,
+     15.615,
+     "je"
+    ],
+    [
+     15.653,
+     15.827,
+     "ne"
+    ],
+    [
+     15.865,
+     16.183,
+     "tiens"
+    ],
+    [
+     16.221,
+     16.443,
+     "pas"
+    ],
+    [
+     16.482,
+     16.703,
+     "dix"
+    ],
+    [
+     16.742,
+     17.155,
+     "minutes"
+    ],
+    [
+     17.194,
+     17.559,
+     "debout"
+    ],
+    [
+     17.598,
+     17.867,
+     "dans"
+    ],
+    [
+     17.906,
+     18.079,
+     "le"
+    ],
+    [
+     18.118,
+     18.339,
+     "bus."
     ]
    ],
    "maquette": true
@@ -5825,8 +6595,8 @@
   "s2_04": {
    "id": "s2_04",
    "section": "s2",
-   "texte": "[chuckles] Et c'est tant mieux, parce que Martine est nulle par terre. Ses pattes sont minuscules. Elle peut s'accrocher à un mur, mais marcher, c'est compliqué. [deadpan] Le seul moment où elle se pose vraiment, c'est pour faire son nid. Et encore, sous un toit.",
-   "duree": 16.627,
+   "texte": "[chuckles] Et c'est tant mieux, parce que Martine est nulle par terre. Ses pattes sont minuscules. Elle peut s'accrocher à un mur, mais marcher, c'est compliqué. [deadpan] Le seul moment où elle se pose vraiment, c'est pour faire son nid. Et encore, sous un toit. [sarcastic] Une championne du ciel… incapable d'aller à pied jusqu'à la boulangerie.",
+   "duree": 21.384,
    "mots": [
     [
      0.116,
@@ -6042,6 +6812,61 @@
      15.893,
      16.163,
      "toit."
+    ],
+    [
+     16.55,
+     16.771,
+     "Une"
+    ],
+    [
+     16.81,
+     17.367,
+     "championne"
+    ],
+    [
+     17.406,
+     17.579,
+     "du"
+    ],
+    [
+     17.618,
+     17.887,
+     "ciel…"
+    ],
+    [
+     18.274,
+     18.783,
+     "incapable"
+    ],
+    [
+     18.822,
+     19.187,
+     "d'aller"
+    ],
+    [
+     19.226,
+     19.352,
+     "à"
+    ],
+    [
+     19.39,
+     19.66,
+     "pied"
+    ],
+    [
+     19.698,
+     20.064,
+     "jusqu'à"
+    ],
+    [
+     20.102,
+     20.276,
+     "la"
+    ],
+    [
+     20.314,
+     20.92,
+     "boulangerie."
     ]
    ],
    "maquette": true
@@ -6278,8 +7103,8 @@
   "s1_00": {
    "id": "s1_00",
    "section": "s1",
-   "texte": "[excited] Et numéro un. L'animal le plus rapide du monde. Je vous présente… Frédéric ! [amused] Frédéric est un faucon pèlerin. Gris-bleu, une petite moustache noire, et l'air de quelqu'un qui n'a jamais douté de rien. [deadpan] Il vit sur tous les continents sauf l'Antarctique. Même en pleine ville, sur les cathédrales et les tours.",
-   "duree": 20.438,
+   "texte": "[excited] Et numéro un. L'animal le plus rapide du monde. Je vous présente… Frédéric ! [amused] Frédéric est un faucon pèlerin. Gris-bleu, une petite moustache noire, et l'air de quelqu'un qui n'a jamais douté de rien. [deadpan] Il vit sur tous les continents sauf l'Antarctique. Même en pleine ville, sur les cathédrales et les tours. [whispers] Il a vraiment la tête de quelqu'un qui double par la droite.",
+   "duree": 24.435,
    "mots": [
     [
      0.116,
@@ -6535,6 +7360,66 @@
      19.657,
      19.974,
      "tours."
+    ],
+    [
+     20.361,
+     20.534,
+     "Il"
+    ],
+    [
+     20.573,
+     20.698,
+     "a"
+    ],
+    [
+     20.737,
+     21.198,
+     "vraiment"
+    ],
+    [
+     21.237,
+     21.41,
+     "la"
+    ],
+    [
+     21.449,
+     21.718,
+     "tête"
+    ],
+    [
+     21.757,
+     21.931,
+     "de"
+    ],
+    [
+     21.969,
+     22.431,
+     "quelqu'un"
+    ],
+    [
+     22.469,
+     22.691,
+     "qui"
+    ],
+    [
+     22.729,
+     23.095,
+     "double"
+    ],
+    [
+     23.133,
+     23.355,
+     "par"
+    ],
+    [
+     23.393,
+     23.567,
+     "la"
+    ],
+    [
+     23.605,
+     23.971,
+     "droite."
     ]
    ],
    "maquette": true
@@ -6776,8 +7661,8 @@
   "s1_02": {
    "id": "s1_02",
    "section": "s1",
-   "texte": "[chuckles] Le record mesuré, c'est trois cent quatre-vingt-neuf kilomètres heure. Un faucon dressé, qui plongeait à côté d'un parachutiste. [sarcastic] Le parachutiste tombait. Frédéric, lui, le dépassait.",
-   "duree": 12.115,
+   "texte": "[chuckles] Le record mesuré, c'est trois cent quatre-vingt-neuf kilomètres heure. Un faucon dressé, qui plongeait à côté d'un parachutiste. [sarcastic] Le parachutiste tombait. Frédéric, lui, le dépassait. [deadpan] Le parachutiste a eu l'air un peu bête. Et il le sait.",
+   "duree": 16.124,
    "mots": [
     [
      0.116,
@@ -6903,6 +7788,66 @@
      11.141,
      11.65,
      "dépassait."
+    ],
+    [
+     12.037,
+     12.211,
+     "Le"
+    ],
+    [
+     12.249,
+     12.903,
+     "parachutiste"
+    ],
+    [
+     12.941,
+     13.067,
+     "a"
+    ],
+    [
+     13.105,
+     13.279,
+     "eu"
+    ],
+    [
+     13.317,
+     13.587,
+     "l'air"
+    ],
+    [
+     13.625,
+     13.799,
+     "un"
+    ],
+    [
+     13.838,
+     14.059,
+     "peu"
+    ],
+    [
+     14.098,
+     14.367,
+     "bête."
+    ],
+    [
+     14.754,
+     14.927,
+     "Et"
+    ],
+    [
+     14.966,
+     15.139,
+     "il"
+    ],
+    [
+     15.178,
+     15.352,
+     "le"
+    ],
+    [
+     15.39,
+     15.66,
+     "sait."
     ]
    ],
    "maquette": true
@@ -7482,8 +8427,8 @@
   "sconclusion_00": {
    "id": "sconclusion_00",
    "section": "sconclusion",
-   "texte": "[amused] Alors, récapitulons. Hugo a menti sur sa vitesse, mais son bec est un éclair. Gaston court à quatre-vingt-treize kilomètres heure et se fait voler son déjeuner. Thibault court tellement vite qu'il devient aveugle. [chuckles] Odile s'éjecte avec ses mâchoires. Martine reste dix mois en l'air. Et Frédéric tombe du ciel à trois cent quatre-vingt-neuf kilomètres heure.",
-   "duree": 23.051,
+   "texte": "[amused] Alors, récapitulons. Hugo a menti sur sa vitesse, mais son bec est un éclair. Gaston court à quatre-vingt-treize kilomètres heure et se fait voler son déjeuner. Thibault court tellement vite qu'il devient aveugle. [chuckles] Odile s'éjecte avec ses mâchoires. Martine reste dix mois en l'air. Et Frédéric tombe du ciel à trois cent quatre-vingt-neuf kilomètres heure. [deadpan] Et le radar a demandé sa mutation.",
+   "duree": 25.508,
    "mots": [
     [
      0.116,
@@ -7759,6 +8704,41 @@
      22.27,
      22.587,
      "heure."
+    ],
+    [
+     22.974,
+     23.147,
+     "Et"
+    ],
+    [
+     23.186,
+     23.359,
+     "le"
+    ],
+    [
+     23.398,
+     23.715,
+     "radar"
+    ],
+    [
+     23.754,
+     23.879,
+     "a"
+    ],
+    [
+     23.918,
+     24.331,
+     "demandé"
+    ],
+    [
+     24.37,
+     24.544,
+     "sa"
+    ],
+    [
+     24.582,
+     25.044,
+     "mutation."
     ]
    ],
    "maquette": true

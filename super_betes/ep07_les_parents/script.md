@@ -34,7 +34,7 @@ Légende :
 🎬 Changement d'image : les grands fonds, tout noirs, à mille quatre cents mètres. Une pieuvre violette pâle est collée à un rocher, enroulée autour d'une grappe d'œufs. Un compteur de jours défile : 100, 500, 1000… 1600.
 🎵 La boîte à musique s'arrête. Un son grave, très calme.
 
-🗨️ [amused] Et elle, c'est Odette. [warmly] Une pieuvre des grands fonds. Elle garde ses œufs, accrochée à son rocher. Sans partir. Sans manger. Pendant quatre ans et demi.
+🗨️ [amused] Et elle, c'est Odette. [warmly] Une pieuvre des grands fonds. Elle garde ses œufs, accrochée à son rocher. Sans partir. Sans manger. Pendant quatre ans et demi. [deadpan] Et elle, elle n'a même pas de café.
 
 🗨️ [sarcastic] Aujourd'hui, on parle des parents les plus extrêmes de la nature. Et je vous préviens, après cet épisode, vous allez appeler vos parents pour vous excuser. [excited] Bienvenue dans Super-Bêtes ! Épisode sept : les Parents.
 
@@ -46,11 +46,11 @@ Légende :
 🎵 Musique de nuit, clarinette guillerette.
 🏷️ **N°6 · BRIGITTE** — kiwi brun · Nouvelle-Zélande · *L'œuf géant*
 
-🗨️ [amused] Numéro six. Je vous présente Brigitte. … Brigitte est un kiwi. Un oiseau de Nouvelle-Zélande qui ne vole pas. Elle a des plumes qui ressemblent à des poils, presque pas d'ailes… [deadpan] et ses narines au bout du bec. Elle cherche son dîner à l'odeur, comme un aspirateur qui renifle.
+🗨️ [amused] Numéro six. Je vous présente Brigitte. … Brigitte est un kiwi. Un oiseau de Nouvelle-Zélande qui ne vole pas. Elle a des plumes qui ressemblent à des poils, presque pas d'ailes… [deadpan] et ses narines au bout du bec. Elle cherche son dîner à l'odeur, comme un aspirateur qui renifle. [sarcastic] Brigitte, c'est un oiseau qui a décoché toutes les options de l'oiseau.
 
 🎬 Une radiographie de Brigitte : à l'intérieur, un œuf énorme qui prend presque toute la place. Brigitte a l'air très, très gênée.
 
-🗨️ [dramatic] Et puis un jour, Brigitte pond. Un œuf. Mais quel œuf. Il pèse environ un cinquième de son poids. [chuckles] Pour une maman humaine, ce serait comme accoucher d'un enfant de quatre ans.
+🗨️ [dramatic] Et puis un jour, Brigitte pond. Un œuf. Mais quel œuf. Il pèse environ un cinquième de son poids. [chuckles] Pour une maman humaine, ce serait comme accoucher d'un enfant de quatre ans. [whispers] Je répète. Un enfant de quatre ans. Avec son cartable.
 
 🎬 Brigitte devient de plus en plus ronde. Elle ne peut presque plus manger. Elle prend un bain froid, dans une flaque, pour se soulager.
 
@@ -58,11 +58,11 @@ Légende :
 
 🎬 Le papa kiwi, un peu plus petit, s'installe sur l'œuf. Brigitte s'en va, soulagée. Un compteur : « 80 jours ».
 
-🗨️ Ensuite, c'est surtout le papa qui couve. Pendant près de trois mois. [amused] Brigitte a fait l'œuf. Il fait le reste. C'est équitable.
+🗨️ Ensuite, c'est surtout le papa qui couve. Pendant près de trois mois. [amused] Brigitte a fait l'œuf. Il fait le reste. C'est équitable. [sarcastic] Trois mois assis sur un œuf. Le papa kiwi mérite une médaille. Ou un coussin.
 
 🎬 Le poussin sort, déjà couvert de plumes, l'air d'un mini-adulte. Il regarde autour de lui. Ses parents ne lui apportent rien. Il part seul, avec un petit sac à dos.
 
-🗨️ [deadpan] Et quand le poussin sort de l'œuf… personne ne le nourrit. Il vit sur les réserves de l'œuf géant, et au bout de quelques jours, il part chercher sa nourriture tout seul. [warmly] Brigitte a mis toute son énergie dans un seul œuf. Ses petits n'ont pas besoin de biberon. Ils ont eu un très, très gros goûter avant de naître.
+🗨️ [deadpan] Et quand le poussin sort de l'œuf… personne ne le nourrit. Il vit sur les réserves de l'œuf géant, et au bout de quelques jours, il part chercher sa nourriture tout seul. [warmly] Brigitte a mis toute son énergie dans un seul œuf. Ses petits n'ont pas besoin de biberon. Ils ont eu un très, très gros goûter avant de naître. [deadpan] Elle appelle ça de l'autonomie. Moi, j'appelle ça partir en vacances.
 
 ---
 
@@ -84,7 +84,7 @@ Légende :
 
 🎬 Une balance : Sabine maigrit un peu. Les bébés grossissent à vue d'œil. Ils font la queue avec des serviettes.
 
-🗨️ Ça ne lui fait pas mal : c'est une couche de peau prévue pour ça. Mais Sabine maigrit, et les bébés grandissent très vite. [sarcastic] Les bébés de Sabine ne demandent pas « qu'est-ce qu'on mange ce soir ? ». Ils demandent « où est maman ? »… et c'est la même question.
+🗨️ Ça ne lui fait pas mal : c'est une couche de peau prévue pour ça. Mais Sabine maigrit, et les bébés grandissent très vite. [sarcastic] Les bébés de Sabine ne demandent pas « qu'est-ce qu'on mange ce soir ? ». Ils demandent « où est maman ? »… et c'est la même question. [deadpan] Je ne vous conseille pas de jouer à cache-cache avec eux.
 
 🗨️ [warmly] Et on a découvert récemment que chez une cousine de Sabine, les mamans fabriquent même une sorte de lait pour leurs petits. [chuckles] Sabine, c'est la maman qui donne vraiment tout. Même sa peau.
 
@@ -100,7 +100,7 @@ Légende :
 
 🎬 Sous l'eau, Pascale et un mâle font des saltos ensemble. À chaque salto, des œufs roulent et viennent se coller sur le dos de Pascale.
 
-🗨️ Pour pondre, Pascale et le papa font des saltos sous l'eau, ensemble. À chaque salto, quelques œufs se déposent… [chuckles] sur le dos de Pascale. C'est un ballet aquatique. Avec des œufs en guise de confettis.
+🗨️ Pour pondre, Pascale et le papa font des saltos sous l'eau, ensemble. À chaque salto, quelques œufs se déposent… [chuckles] sur le dos de Pascale. C'est un ballet aquatique. Avec des œufs en guise de confettis. [deadpan] Personne ne sait qui a eu l'idée. Et personne n'ose demander.
 
 🎬 La peau du dos de Pascale gonfle et recouvre les œufs. On voit des dizaines de petites bosses, comme du papier bulle.
 
@@ -108,11 +108,11 @@ Légende :
 
 🎬 Un calendrier défile : des semaines. Sur le dos de Pascale, les bosses bougent. Des petits bras dépassent.
 
-🗨️ [dramatic] Et pendant des semaines, les bébés grandissent dans le dos de leur mère. Pas en têtards : directement en petits crapauds. [amused] Et un jour… ils sortent. Par le dos.
+🗨️ [dramatic] Et pendant des semaines, les bébés grandissent dans le dos de leur mère. Pas en têtards : directement en petits crapauds. [amused] Et un jour… ils sortent. Par le dos. [whispers] Oui. Par le dos. Je vous avais prévenus, cet épisode est bizarre.
 
 🎬 Des dizaines de petits crapauds sortent du dos de Pascale en poussant leur couvercle, comme des bouchons. Ils nagent dans tous les sens. Pascale a l'air soulagée.
 
-🗨️ Des dizaines de bébés crapauds sortent de la peau de son dos, comme des bouchons qui sautent. [deadpan] C'est l'une des scènes les plus bizarres de la nature. Et, pour beaucoup de gens, l'une des plus dégoûtantes. [warmly] Mais Pascale a gardé ses bébés à l'abri, dans la mare pleine de prédateurs. Son dos, c'est la crèche la plus sûre de l'Amazonie.
+🗨️ Des dizaines de bébés crapauds sortent de la peau de son dos, comme des bouchons qui sautent. [deadpan] C'est l'une des scènes les plus bizarres de la nature. Et, pour beaucoup de gens, l'une des plus dégoûtantes. [warmly] Mais Pascale a gardé ses bébés à l'abri, dans la mare pleine de prédateurs. Son dos, c'est la crèche la plus sûre de l'Amazonie. [sarcastic] Une crèche avec une sortie de secours dans le dos.
 
 ---
 
@@ -126,11 +126,11 @@ Légende :
 
 🎬 La maman pond un œuf et le fait rouler doucement sur les pieds de Marcel. Puis elle part vers la mer, en se dandinant, avec une petite valise.
 
-🗨️ La maman pond un seul œuf. Elle le fait rouler sur les pieds de Marcel, très délicatement, parce que s'il touche la glace, il gèle. [chuckles] Et puis elle part en mer, pour manger. Pendant deux mois. Marcel reste seul avec l'œuf.
+🗨️ La maman pond un seul œuf. Elle le fait rouler sur les pieds de Marcel, très délicatement, parce que s'il touche la glace, il gèle. [chuckles] Et puis elle part en mer, pour manger. Pendant deux mois. Marcel reste seul avec l'œuf. [sarcastic] Elle part au restaurant. Lui, il garde l'œuf. Sur ses pieds. Dans le blizzard.
 
 🎬 Un thermomètre : « −40 °C ». Le vent souffle. Marcel, l'œuf sur les pieds, ne bouge pas. Un compteur : « 2 mois sans manger ».
 
-🗨️ [dramatic] Pendant environ deux mois, Marcel garde l'œuf sur ses pieds. Par des températures qui peuvent descendre sous moins quarante degrés, avec des vents terribles. Et pendant tout ce temps, il ne mange rien. [deadpan] Rien. Il était déjà au régime depuis des semaines avant.
+🗨️ [dramatic] Pendant environ deux mois, Marcel garde l'œuf sur ses pieds. Par des températures qui peuvent descendre sous moins quarante degrés, avec des vents terribles. Et pendant tout ce temps, il ne mange rien. [deadpan] Rien. Il était déjà au régime depuis des semaines avant. [whispers] Moi, je ne tiens pas jusqu'au goûter.
 
 🎬 Vue de dessus : la tortue des manchots, une immense spirale qui tourne lentement. Ceux du bord passent au milieu, puis ressortent.
 
@@ -152,7 +152,7 @@ Légende :
 🎵 Musique douce, piano et vagues.
 🏷️ **N°2 · HIPPOLYTE** — hippocampe · mers chaudes et tempérées · *Le papa enceint*
 
-🗨️ [amused] Numéro deux. Je vous présente Hippolyte. … Hippolyte est un hippocampe. Une tête de cheval, une queue de singe, et il nage debout. [deadpan] Il est très lent. Il est le plus lent des poissons. Il s'accroche aux algues pour ne pas être emporté par le courant.
+🗨️ [amused] Numéro deux. Je vous présente Hippolyte. … Hippolyte est un hippocampe. Une tête de cheval, une queue de singe, et il nage debout. [deadpan] Il est très lent. Il est le plus lent des poissons. Il s'accroche aux algues pour ne pas être emporté par le courant. [deadpan] Un poisson monté avec les pièces détachées des autres.
 
 🎬 Hippolyte et sa compagne se retrouvent le matin. Ils changent de couleur et dansent ensemble, queues entrelacées.
 
@@ -164,7 +164,7 @@ Légende :
 
 🎬 Une coupe de la poche : les petits grandissent, avec de l'oxygène et une nourriture qui passent dans le liquide. Un calendrier : deux à quatre semaines.
 
-🗨️ Dans sa poche, Hippolyte apporte de l'oxygène aux petits, il règle le liquide autour d'eux, il les protège. Pendant deux à quatre semaines. [sarcastic] Pendant ce temps, la maman passe juste lui dire bonjour le matin.
+🗨️ Dans sa poche, Hippolyte apporte de l'oxygène aux petits, il règle le liquide autour d'eux, il les protège. Pendant deux à quatre semaines. [sarcastic] Pendant ce temps, la maman passe juste lui dire bonjour le matin. [deadpan] Elle passe, elle dit bonjour, elle repart. Le rêve.
 
 🎬 Hippolyte se plie et se déplie, avec des contractions. Des centaines de minuscules hippocampes jaillissent de sa poche, comme un feu d'artifice.
 
@@ -180,11 +180,11 @@ Légende :
 🎵 Musique grave et belle, violoncelle.
 🏷️ **N°1 · ODETTE** — pieuvre des grands fonds · Pacifique Nord · *Quatre ans et demi de garde*
 
-🗨️ [excited] Et numéro un. La mère la plus dévouée de la planète. Je vous présente… Odette ! [warmly] Odette est une pieuvre des grands fonds, au large de la Californie. Elle vit à mille quatre cents mètres de profondeur, dans le noir, à trois degrés. [deadpan] Le genre d'endroit où personne ne vient sonner.
+🗨️ [excited] Et numéro un. La mère la plus dévouée de la planète. Je vous présente… Odette ! [warmly] Odette est une pieuvre des grands fonds, au large de la Californie. Elle vit à mille quatre cents mètres de profondeur, dans le noir, à trois degrés. [deadpan] Le genre d'endroit où personne ne vient sonner. [whispers] Même pas le livreur.
 
 🎬 Le robot sous-marin d'une équipe de chercheurs, avec des phares, s'approche. Il prend une photo d'Odette, avec la date « mai 2007 ».
 
-🗨️ En mai 2007, des chercheurs pilotent un robot sous-marin dans un canyon de Californie. Ils voient une pieuvre qui s'installe sur un rocher. [amused] Ils la reconnaissent grâce à des cicatrices sur ses bras. Et ils décident de revenir la voir. Souvent.
+🗨️ En mai 2007, des chercheurs pilotent un robot sous-marin dans un canyon de Californie. Ils voient une pieuvre qui s'installe sur un rocher. [amused] Ils la reconnaissent grâce à des cicatrices sur ses bras. Et ils décident de revenir la voir. Souvent. [deadpan] Dans les rapports, c'est « la pieuvre du rocher ». Moi, je l'appelle Odette. C'est mon émission.
 
 🎬 Des photos qui se succèdent, avec des dates : 2008, 2009, 2010, 2011. Odette est toujours là. Elle pâlit, elle maigrit. Ses œufs grossissent.
 
@@ -196,7 +196,7 @@ Légende :
 
 🎬 Les œufs éclosent. Des petites pieuvres sortent, déjà bien formées, comme des adultes miniatures. Elles s'éloignent dans le noir.
 
-🗨️ [amused] Et pourquoi si longtemps ? Parce qu'au froid, tout va très lentement. Les bébés ont eu le temps de grandir énormément dans leur œuf. Ils sortent déjà prêts, comme de petits adultes. [chuckles] Les bébés d'Odette n'ont pas besoin d'apprendre à marcher. Ils savent déjà tout faire.
+🗨️ [amused] Et pourquoi si longtemps ? Parce qu'au froid, tout va très lentement. Les bébés ont eu le temps de grandir énormément dans leur œuf. Ils sortent déjà prêts, comme de petits adultes. [chuckles] Les bébés d'Odette n'ont pas besoin d'apprendre à marcher. Ils savent déjà tout faire. [sarcastic] Pas de crise d'ado, pas de chambre à ranger. Le rêve de tous les parents.
 
 🎬 Le rocher vide. Juste les coquilles d'œufs ouvertes. Le robot éclaire la place vide, puis s'éloigne doucement.
 
@@ -209,7 +209,7 @@ Légende :
 🎬 La remise des prix, sur une scène avec des rideaux rouges. Six bulletins de notes. Devant chacun, l'animal : Brigitte (avec son œuf géant), Sabine (et ses bébés), Pascale (le dos plein de bébés), Marcel (l'œuf sur les pieds), Hippolyte (le ventre rond) et Odette, au centre, avec un trophée « 20/20 ».
 🎵 Thème de la série, version fête de fin d'année.
 
-🗨️ [amused] Alors, récapitulons. Brigitte a pondu un œuf de la taille d'un enfant de quatre ans. Sabine donne sa peau à manger. Pascale élève ses bébés dans son dos. [chuckles] Marcel a couvé deux mois dans le blizzard sans manger. Hippolyte est un papa enceint. Et Odette a gardé ses œufs pendant quatre ans et demi.
+🗨️ [amused] Alors, récapitulons. Brigitte a pondu un œuf de la taille d'un enfant de quatre ans. Sabine donne sa peau à manger. Pascale élève ses bébés dans son dos. [chuckles] Marcel a couvé deux mois dans le blizzard sans manger. Hippolyte est un papa enceint. Et Odette a gardé ses œufs pendant quatre ans et demi. [deadpan] Et moi, j'ai oublié l'anniversaire de ma mère. Deux fois.
 
 🗨️ [warmly] La leçon de l'épisode ? Il n'y a pas une seule bonne façon d'être parent. Il y a des papas qui couvent, des mamans qui se font manger… mais il y a toujours quelqu'un qui donne beaucoup. Pense à dire merci à tes parents ce soir.
 

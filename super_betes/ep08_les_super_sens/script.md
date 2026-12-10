@@ -34,7 +34,7 @@ Légende :
 🎬 Changement d'image : une plage, la nuit. Une grosse tortue sort de la mer, rampe sur le sable, creuse un trou. Une carte de l'océan s'affiche, avec un trajet immense en boucle qui revient exactement sur cette plage. Un compteur : « 25 ans ».
 🎵 Le thème d'ascenseur s'arrête. Des vagues, et un accord lumineux.
 
-🗨️ [amused] Et elle, c'est Colette. [warmly] Une tortue de mer. Elle est née sur cette plage. Elle a traversé l'océan, pendant des années… et elle est revenue pondre ici. Sans carte. Sans GPS. Sans demander son chemin.
+🗨️ [amused] Et elle, c'est Colette. [warmly] Une tortue de mer. Elle est née sur cette plage. Elle a traversé l'océan, pendant des années… et elle est revenue pondre ici. Sans carte. Sans GPS. Sans demander son chemin. [sarcastic] Moi, avec un GPS, je me perds dans un parking.
 
 🗨️ [sarcastic] Aujourd'hui, c'est le dernier épisode de la saison. On parle des animaux qui ont des super-sens. Et je vous préviens, à côté d'eux, vous êtes tous un peu aveugles et un peu sourds. [excited] Bienvenue dans Super-Bêtes ! Épisode huit : les Super-Sens.
 
@@ -50,15 +50,15 @@ Légende :
 
 🎬 Une ruche. Dans les cadres de cire, des petites chenilles blanches creusent des tunnels. Une abeille en colère, les poings sur les hanches.
 
-🗨️ [chuckles] Et en plus, Mélanie a une mauvaise réputation. Ses chenilles vivent dans les ruches, et elles mangent la cire des abeilles. [sarcastic] Les apiculteurs la détestent. Pour eux, Mélanie, c'est la squatteuse qui mange les murs.
+🗨️ [chuckles] Et en plus, Mélanie a une mauvaise réputation. Ses chenilles vivent dans les ruches, et elles mangent la cire des abeilles. [sarcastic] Les apiculteurs la détestent. Pour eux, Mélanie, c'est la squatteuse qui mange les murs. [deadpan] Elle ne paie pas de loyer, et elle mange les murs. La pire locataire du monde.
 
 🎬 Un graphique de sons. Une barre pour l'humain, toute petite : « 20 000 Hz ». Le chien : un peu plus. La chauve-souris : très haut, « 212 000 Hz ». Et Mélanie : la barre sort de l'écran, « 300 000 Hz ».
 
-🗨️ [dramatic] Mais Mélanie a un super-pouvoir. Elle entend des sons très, très aigus. Nous, on entend jusqu'à vingt mille vibrations par seconde. Mélanie entend jusqu'à près de trois cent mille. C'est le record de tout le monde animal.
+🗨️ [dramatic] Mais Mélanie a un super-pouvoir. Elle entend des sons très, très aigus. Nous, on entend jusqu'à vingt mille vibrations par seconde. Mélanie entend jusqu'à près de trois cent mille. C'est le record de tout le monde animal. [whispers] Elle entend sûrement ce que tu penses d'elle. Fais attention.
 
 🎬 La nuit. Une chauve-souris approche en lançant des cris visibles en ondes. Mélanie dresse la tête, et plonge au sol au dernier moment. La chauve-souris passe à côté.
 
-🗨️ Pourquoi entendre si haut ? Sans doute à cause des chauves-souris. Elles chassent dans le noir en lançant des cris très aigus, et elles écoutent l'écho. [amused] Mélanie entend tout, même ce qu'elles crient le plus aigu. Et dès qu'elle entend une chauve-souris approcher… elle se laisse tomber.
+🗨️ Pourquoi entendre si haut ? Sans doute à cause des chauves-souris. Elles chassent dans le noir en lançant des cris très aigus, et elles écoutent l'écho. [amused] Mélanie entend tout, même ce qu'elles crient le plus aigu. Et dès qu'elle entend une chauve-souris approcher… elle se laisse tomber. [deadpan] Son plan d'urgence, c'est : tomber. Simple. Efficace. Un peu humiliant.
 
 🎬 Mélanie, avec des écouteurs sur les oreilles, l'air satisfait, devant une ruche. Le tampon « RECRUTÉE » tombe.
 
@@ -80,7 +80,7 @@ Légende :
 
 🎬 Gros plan sur la tête de Raymond : entre l'œil et la narine, un petit trou. Une loupe se pose dessus.
 
-🗨️ Mais regardez sa tête. Entre l'œil et la narine, il y a un petit trou de chaque côté. Ce ne sont pas des oreilles. Ce sont des fossettes. [dramatic] Et ces fossettes voient… la chaleur.
+🗨️ Mais regardez sa tête. Entre l'œil et la narine, il y a un petit trou de chaque côté. Ce ne sont pas des oreilles. Ce sont des fossettes. [dramatic] Et ces fossettes voient… la chaleur. [deadpan] Des fossettes. Le serpent le plus mignon du désert. Sur le papier.
 
 🎬 Changement d'image : la vue de Raymond. Tout est bleu et noir, sauf une souris qui brille en orange et jaune, comme dans une caméra thermique.
 
@@ -98,7 +98,7 @@ Légende :
 🎵 Musique majestueuse, grands tambours sourds.
 🏷️ **N°4 · ÉLÉONORE** — éléphant d'Afrique · savanes d'Afrique · *Écouter avec les pieds*
 
-🗨️ [amused] Numéro quatre. Je vous présente Éléonore. … Éléonore est une éléphante d'Afrique. Six tonnes, des oreilles géantes, et une trompe qui sait tout faire. [deadpan] Ici, elle lève une patte et ne bouge plus. Ce n'est pas de la danse classique. Elle écoute.
+🗨️ [amused] Numéro quatre. Je vous présente Éléonore. … Éléonore est une éléphante d'Afrique. Six tonnes, des oreilles géantes, et une trompe qui sait tout faire. [deadpan] Ici, elle lève une patte et ne bouge plus. Ce n'est pas de la danse classique. Elle écoute. [whispers] Six tonnes en équilibre sur trois pattes. Ne la dérangez pas.
 
 🎬 Une coupe du sol : des ondes partent au loin, sous la terre, comme des vagues. Au loin, un autre troupeau émet un grondement sourd.
 
@@ -106,7 +106,7 @@ Légende :
 
 🎬 Gros plan sur la patte d'Éléonore : un coussin épais, avec des petites antennes sensibles. Les ondes remontent dans sa patte jusqu'à ses oreilles.
 
-🗨️ Sous ses pieds, il y a un coussin plein de petits capteurs, très sensibles aux vibrations. [amused] Pour mieux écouter, Éléonore appuie fort sur ses pattes de devant, et elle se penche. [chuckles] Pendant que tu mets tes écouteurs, Éléonore met ses chaussures.
+🗨️ Sous ses pieds, il y a un coussin plein de petits capteurs, très sensibles aux vibrations. [amused] Pour mieux écouter, Éléonore appuie fort sur ses pattes de devant, et elle se penche. [chuckles] Pendant que tu mets tes écouteurs, Éléonore met ses chaussures. [deadpan] Donc ne lui marchez pas sur les pieds. C'est impoli. Et ce sont ses oreilles.
 
 🎬 Un arbre à côté d'Éléonore. Elle renifle, sa trompe se tend vers un point lointain. Une barre de gènes de l'odorat : celle d'Éléonore est la plus longue, celle du chien plus courte, celle de l'humain minuscule.
 
@@ -114,7 +114,7 @@ Légende :
 
 🎬 Un orage gronde au loin, très loin. Éléonore lève la trompe, fait demi-tour, et emmène tout le troupeau dans cette direction.
 
-🗨️ [warmly] Certains chercheurs pensent même que les éléphants peuvent percevoir un orage lointain, et marcher vers la pluie. [amused] Éléonore n'a pas d'application météo. Elle a des pieds et une trompe. Et elle a souvent raison.
+🗨️ [warmly] Certains chercheurs pensent même que les éléphants peuvent percevoir un orage lointain, et marcher vers la pluie. [amused] Éléonore n'a pas d'application météo. Elle a des pieds et une trompe. Et elle a souvent raison. [sarcastic] Contrairement à la météo de la télé.
 
 ---
 
@@ -128,15 +128,15 @@ Légende :
 
 🎬 Le visage d'Hector, en gros plan. Le disque de plumes se dessine comme une antenne parabolique. Des ondes sonores entrent et convergent vers ses oreilles.
 
-🗨️ Son visage en forme de cœur n'est pas là pour être joli. C'est une antenne. Les plumes renvoient les sons vers ses oreilles, comme une antenne parabolique. [chuckles] Hector a un visage-oreille. Il entend avec sa figure.
+🗨️ Son visage en forme de cœur n'est pas là pour être joli. C'est une antenne. Les plumes renvoient les sons vers ses oreilles, comme une antenne parabolique. [chuckles] Hector a un visage-oreille. Il entend avec sa figure. [deadpan] Une tête de cœur, et un cœur de chasseur. C'est trompeur.
 
 🎬 Une radiographie du crâne d'Hector : une oreille plus haute que l'autre. Une petite flèche, et un « point » qui se situe en 3D.
 
-🗨️ [dramatic] Et ses deux oreilles ne sont pas à la même hauteur. L'une est plus haute que l'autre. Comme ça, le son n'arrive pas pareil des deux côtés, et Hector peut savoir exactement d'où il vient. À gauche, à droite… et aussi en haut ou en bas.
+🗨️ [dramatic] Et ses deux oreilles ne sont pas à la même hauteur. L'une est plus haute que l'autre. Comme ça, le son n'arrive pas pareil des deux côtés, et Hector peut savoir exactement d'où il vient. À gauche, à droite… et aussi en haut ou en bas. [sarcastic] Les oreilles de travers, et c'est son super-pouvoir. Il y a de l'espoir pour tout le monde.
 
 🎬 Tout l'écran devient noir. On n'entend qu'un petit grattement. Puis un point lumineux sur une carte de la grange. Hector fond dessus. Une souris dans ses serres.
 
-🗨️ [dramatic] Des chercheurs ont mis des chouettes effraies dans une pièce plongée dans le noir total. Et elles attrapaient quand même les souris. [amused] Juste avec le bruit de leurs petits pas dans la paille. Hector ne voit pas la souris. Il l'entend marcher.
+🗨️ [dramatic] Des chercheurs ont mis des chouettes effraies dans une pièce plongée dans le noir total. Et elles attrapaient quand même les souris. [amused] Juste avec le bruit de leurs petits pas dans la paille. Hector ne voit pas la souris. Il l'entend marcher. [sarcastic] La souris marche sur la pointe des pieds. Ça ne sert à rien.
 
 🎬 Le vol d'Hector, au ralenti. Le bord de ses plumes est frangé comme un peigne. Un sonomètre reste à zéro.
 
@@ -150,11 +150,11 @@ Légende :
 🎵 Musique de film de science-fiction, synthétiseur bizarre.
 🏷️ **N°2 · ÉTIENNE** — condylure étoilé · marais d'Amérique du Nord · *Super-toucher*
 
-🗨️ [amused] Numéro deux. Je vous présente Étienne. … Étienne est une taupe. Mais pas n'importe laquelle. Au bout de son nez, il a une étoile rose. [deadpan] Vingt-deux petits doigts roses, qui gigotent tout le temps. Il a la tête d'un monstre de film. Et il fait la taille d'une souris.
+🗨️ [amused] Numéro deux. Je vous présente Étienne. … Étienne est une taupe. Mais pas n'importe laquelle. Au bout de son nez, il a une étoile rose. [deadpan] Vingt-deux petits doigts roses, qui gigotent tout le temps. Il a la tête d'un monstre de film. Et il fait la taille d'une souris. [whispers] De face, honnêtement, il fait un peu peur.
 
 🎬 Gros plan sur l'étoile : des milliers de petits points, comme des boutons. Un compteur : « 25 000 capteurs ».
 
-🗨️ Cette étoile, ce n'est pas un nez, c'est une main. Elle est couverte de vingt-cinq mille minuscules capteurs du toucher. [dramatic] C'est l'un des organes du toucher les plus sensibles de tout le monde animal. Plus de cinq fois plus sensible que ta main.
+🗨️ Cette étoile, ce n'est pas un nez, c'est une main. Elle est couverte de vingt-cinq mille minuscules capteurs du toucher. [dramatic] C'est l'un des organes du toucher les plus sensibles de tout le monde animal. Plus de cinq fois plus sensible que ta main. [deadpan] Pourquoi un nez qui touche ? Aucune idée. Personne n'a pensé à lui demander.
 
 🎬 Étienne touche le sol, à toute vitesse : tap-tap-tap-tap. Des petits flashs à chaque contact. Un compteur : « 13 touches par seconde ».
 
@@ -176,7 +176,7 @@ Légende :
 🎵 Musique d'aventure, cordes et flûte.
 🏷️ **N°1 · COLETTE** — tortue caouanne · océans du monde entier · *GPS magnétique*
 
-🗨️ [excited] Et numéro un. Le super-sens le plus mystérieux de la saison. Je vous présente… Colette ! [warmly] Colette est une tortue caouanne. Quand elle sort de son œuf, elle fait la taille d'un biscuit. [amused] Et elle commence sa vie… par un sprint jusqu'à la mer, en pleine nuit, en essayant de ne pas se faire manger par les crabes.
+🗨️ [excited] Et numéro un. Le super-sens le plus mystérieux de la saison. Je vous présente… Colette ! [warmly] Colette est une tortue caouanne. Quand elle sort de son œuf, elle fait la taille d'un biscuit. [amused] Et elle commence sa vie… par un sprint jusqu'à la mer, en pleine nuit, en essayant de ne pas se faire manger par les crabes. [deadpan] Premier jour de sa vie, et déjà un marathon. Bienvenue au monde.
 
 🎬 Les bébés tortues courent vers l'horizon éclairé. Une seule se trompe et va vers les lampadaires de la ville. Un panneau « ÉTEIGNEZ LES LUMIÈRES ».
 
@@ -184,7 +184,7 @@ Légende :
 
 🎬 Colette nage dans le grand océan. Une carte du monde : une boucle immense autour de l'Atlantique. Des lignes de champ magnétique apparaissent, comme des fils.
 
-🗨️ [dramatic] Ensuite, Colette fait le tour de l'océan. Des milliers de kilomètres. Pendant des années. Et pour ne pas se perdre, elle utilise un sens que nous n'avons pas : elle sent le champ magnétique de la Terre.
+🗨️ [dramatic] Ensuite, Colette fait le tour de l'océan. Des milliers de kilomètres. Pendant des années. Et pour ne pas se perdre, elle utilise un sens que nous n'avons pas : elle sent le champ magnétique de la Terre. [sarcastic] Nous, on a des applis. Elle, elle a la planète entière dans la tête.
 
 🎬 Une boussole et une carte s'affichent dans la tête de Colette. Les lignes magnétiques ont des couleurs différentes selon les endroits.
 
@@ -192,7 +192,7 @@ Légende :
 
 🎬 Une expérience : des bébés tortues dans un bassin, des bobines électriques autour. On change le champ magnétique, et les tortues changent toutes de direction en même temps.
 
-🗨️ [chuckles] Pour le prouver, des chercheurs ont mis des bébés tortues dans un bassin, entouré de grosses bobines électriques. Ils ont imité le champ magnétique de différents endroits de l'océan. [dramatic] Et à chaque fois, les bébés nageaient dans la bonne direction, comme s'ils y étaient vraiment.
+🗨️ [chuckles] Pour le prouver, des chercheurs ont mis des bébés tortues dans un bassin, entouré de grosses bobines électriques. Ils ont imité le champ magnétique de différents endroits de l'océan. [dramatic] Et à chaque fois, les bébés nageaient dans la bonne direction, comme s'ils y étaient vraiment. [whispers] Les bébés tortues n'ont jamais su que c'était un bassin. Personne ne leur a dit. C'était plus drôle.
 
 🎬 Colette, adulte et énorme, revient vers la plage de sa naissance, vingt ans plus tard. Le trajet sur la carte se referme. Elle sort de l'eau et creuse son nid.
 

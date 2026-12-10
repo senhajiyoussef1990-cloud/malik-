@@ -291,8 +291,8 @@
   "s0_01": {
    "id": "s0_01",
    "section": "s0",
-   "texte": "[amused] Et elle, c'est Colette. [warmly] Une tortue de mer. Elle est née sur cette plage. Elle a traversé l'océan, pendant des années… et elle est revenue pondre ici. Sans carte. Sans GPS. Sans demander son chemin.",
-   "duree": 14.599,
+   "texte": "[amused] Et elle, c'est Colette. [warmly] Une tortue de mer. Elle est née sur cette plage. Elle a traversé l'océan, pendant des années… et elle est revenue pondre ici. Sans carte. Sans GPS. Sans demander son chemin. [sarcastic] Moi, avec un GPS, je me perds dans un parking.",
+   "duree": 18.05,
    "mots": [
     [
      0.116,
@@ -468,6 +468,56 @@
      13.769,
      14.135,
      "chemin."
+    ],
+    [
+     14.522,
+     14.743,
+     "Moi,"
+    ],
+    [
+     14.937,
+     15.206,
+     "avec"
+    ],
+    [
+     15.245,
+     15.418,
+     "un"
+    ],
+    [
+     15.457,
+     15.678,
+     "GPS,"
+    ],
+    [
+     15.872,
+     16.045,
+     "je"
+    ],
+    [
+     16.084,
+     16.257,
+     "me"
+    ],
+    [
+     16.296,
+     16.613,
+     "perds"
+    ],
+    [
+     16.652,
+     16.921,
+     "dans"
+    ],
+    [
+     16.96,
+     17.133,
+     "un"
+    ],
+    [
+     17.172,
+     17.585,
+     "parking."
     ]
    ],
    "maquette": true
@@ -913,8 +963,8 @@
   "s6_01": {
    "id": "s6_01",
    "section": "s6",
-   "texte": "[chuckles] Et en plus, Mélanie a une mauvaise réputation. Ses chenilles vivent dans les ruches, et elles mangent la cire des abeilles. [sarcastic] Les apiculteurs la détestent. Pour eux, Mélanie, c'est la squatteuse qui mange les murs.",
-   "duree": 14.379,
+   "texte": "[chuckles] Et en plus, Mélanie a une mauvaise réputation. Ses chenilles vivent dans les ruches, et elles mangent la cire des abeilles. [sarcastic] Les apiculteurs la détestent. Pour eux, Mélanie, c'est la squatteuse qui mange les murs. [deadpan] Elle ne paie pas de loyer, et elle mange les murs. La pire locataire du monde.",
+   "duree": 19.968,
    "mots": [
     [
      0.116,
@@ -1090,6 +1140,86 @@
      13.646,
      13.915,
      "murs."
+    ],
+    [
+     14.302,
+     14.571,
+     "Elle"
+    ],
+    [
+     14.61,
+     14.783,
+     "ne"
+    ],
+    [
+     14.822,
+     15.091,
+     "paie"
+    ],
+    [
+     15.13,
+     15.352,
+     "pas"
+    ],
+    [
+     15.39,
+     15.564,
+     "de"
+    ],
+    [
+     15.602,
+     15.92,
+     "loyer,"
+    ],
+    [
+     16.113,
+     16.287,
+     "et"
+    ],
+    [
+     16.325,
+     16.595,
+     "elle"
+    ],
+    [
+     16.633,
+     16.951,
+     "mange"
+    ],
+    [
+     16.989,
+     17.211,
+     "les"
+    ],
+    [
+     17.249,
+     17.519,
+     "murs."
+    ],
+    [
+     17.906,
+     18.079,
+     "La"
+    ],
+    [
+     18.118,
+     18.387,
+     "pire"
+    ],
+    [
+     18.426,
+     18.935,
+     "locataire"
+    ],
+    [
+     18.974,
+     19.147,
+     "du"
+    ],
+    [
+     19.186,
+     19.503,
+     "monde."
     ]
    ],
    "maquette": true
@@ -1097,8 +1227,8 @@
   "s6_02": {
    "id": "s6_02",
    "section": "s6",
-   "texte": "[dramatic] Mais Mélanie a un super-pouvoir. Elle entend des sons très, très aigus. Nous, on entend jusqu'à vingt mille vibrations par seconde. Mélanie entend jusqu'à près de trois cent mille. C'est le record de tout le monde animal.",
-   "duree": 14.89,
+   "texte": "[dramatic] Mais Mélanie a un super-pouvoir. Elle entend des sons très, très aigus. Nous, on entend jusqu'à vingt mille vibrations par seconde. Mélanie entend jusqu'à près de trois cent mille. C'est le record de tout le monde animal. [whispers] Elle entend sûrement ce que tu penses d'elle. Fais attention.",
+   "duree": 19.099,
    "mots": [
     [
      0.116,
@@ -1284,6 +1414,56 @@
      14.06,
      14.426,
      "animal."
+    ],
+    [
+     14.813,
+     15.082,
+     "Elle"
+    ],
+    [
+     15.121,
+     15.486,
+     "entend"
+    ],
+    [
+     15.525,
+     15.986,
+     "sûrement"
+    ],
+    [
+     16.025,
+     16.198,
+     "ce"
+    ],
+    [
+     16.237,
+     16.458,
+     "que"
+    ],
+    [
+     16.497,
+     16.67,
+     "tu"
+    ],
+    [
+     16.709,
+     17.074,
+     "penses"
+    ],
+    [
+     17.113,
+     17.43,
+     "d'elle."
+    ],
+    [
+     17.817,
+     18.087,
+     "Fais"
+    ],
+    [
+     18.126,
+     18.635,
+     "attention."
     ]
    ],
    "maquette": true
@@ -1291,8 +1471,8 @@
   "s6_03": {
    "id": "s6_03",
    "section": "s6",
-   "texte": "Pourquoi entendre si haut ? Sans doute à cause des chauves-souris. Elles chassent dans le noir en lançant des cris très aigus, et elles écoutent l'écho. [amused] Mélanie entend tout, même ce qu'elles crient le plus aigu. Et dès qu'elle entend une chauve-souris approcher… elle se laisse tomber.",
-   "duree": 18.43,
+   "texte": "Pourquoi entendre si haut ? Sans doute à cause des chauves-souris. Elles chassent dans le noir en lançant des cris très aigus, et elles écoutent l'écho. [amused] Mélanie entend tout, même ce qu'elles crient le plus aigu. Et dès qu'elle entend une chauve-souris approcher… elle se laisse tomber. [deadpan] Son plan d'urgence, c'est : tomber. Simple. Efficace. Un peu humiliant.",
+   "duree": 23.683,
    "mots": [
     [
      0.116,
@@ -1523,6 +1703,56 @@
      17.601,
      17.966,
      "tomber."
+    ],
+    [
+     18.353,
+     18.574,
+     "Son"
+    ],
+    [
+     18.613,
+     18.883,
+     "plan"
+    ],
+    [
+     18.921,
+     19.383,
+     "d'urgence,"
+    ],
+    [
+     19.576,
+     19.845,
+     "c'est"
+    ],
+    [
+     19.884,
+     20.249,
+     "tomber."
+    ],
+    [
+     20.636,
+     21.002,
+     "Simple."
+    ],
+    [
+     21.389,
+     21.85,
+     "Efficace."
+    ],
+    [
+     22.237,
+     22.41,
+     "Un"
+    ],
+    [
+     22.449,
+     22.67,
+     "peu"
+    ],
+    [
+     22.709,
+     23.218,
+     "humiliant."
     ]
    ],
    "maquette": true
@@ -2227,8 +2457,8 @@
   "s5_02": {
    "id": "s5_02",
    "section": "s5",
-   "texte": "Mais regardez sa tête. Entre l'œil et la narine, il y a un petit trou de chaque côté. Ce ne sont pas des oreilles. Ce sont des fossettes. [dramatic] Et ces fossettes voient… la chaleur.",
-   "duree": 12.768,
+   "texte": "Mais regardez sa tête. Entre l'œil et la narine, il y a un petit trou de chaque côté. Ce ne sont pas des oreilles. Ce sont des fossettes. [dramatic] Et ces fossettes voient… la chaleur. [deadpan] Des fossettes. Le serpent le plus mignon du désert. Sur le papier.",
+   "duree": 17.701,
    "mots": [
     [
      0.116,
@@ -2399,6 +2629,66 @@
      11.89,
      12.304,
      "chaleur."
+    ],
+    [
+     12.691,
+     12.912,
+     "Des"
+    ],
+    [
+     12.951,
+     13.46,
+     "fossettes."
+    ],
+    [
+     13.847,
+     14.02,
+     "Le"
+    ],
+    [
+     14.059,
+     14.472,
+     "serpent"
+    ],
+    [
+     14.511,
+     14.684,
+     "le"
+    ],
+    [
+     14.723,
+     14.992,
+     "plus"
+    ],
+    [
+     15.031,
+     15.396,
+     "mignon"
+    ],
+    [
+     15.435,
+     15.608,
+     "du"
+    ],
+    [
+     15.647,
+     16.013,
+     "désert."
+    ],
+    [
+     16.4,
+     16.621,
+     "Sur"
+    ],
+    [
+     16.66,
+     16.833,
+     "le"
+    ],
+    [
+     16.872,
+     17.237,
+     "papier."
     ]
    ],
    "maquette": true
@@ -2889,8 +3179,8 @@
   "s4_00": {
    "id": "s4_00",
    "section": "s4",
-   "texte": "[amused] Numéro quatre. Je vous présente Éléonore. … Éléonore est une éléphante d'Afrique. Six tonnes, des oreilles géantes, et une trompe qui sait tout faire. [deadpan] Ici, elle lève une patte et ne bouge plus. Ce n'est pas de la danse classique. Elle écoute.",
-   "duree": 17.265,
+   "texte": "[amused] Numéro quatre. Je vous présente Éléonore. … Éléonore est une éléphante d'Afrique. Six tonnes, des oreilles géantes, et une trompe qui sait tout faire. [deadpan] Ici, elle lève une patte et ne bouge plus. Ce n'est pas de la danse classique. Elle écoute. [whispers] Six tonnes en équilibre sur trois pattes. Ne la dérangez pas.",
+   "duree": 21.59,
    "mots": [
     [
      0.116,
@@ -3096,6 +3386,61 @@
      16.435,
      16.8,
      "écoute."
+    ],
+    [
+     17.187,
+     17.409,
+     "Six"
+    ],
+    [
+     17.448,
+     17.813,
+     "tonnes"
+    ],
+    [
+     17.852,
+     18.025,
+     "en"
+    ],
+    [
+     18.064,
+     18.573,
+     "équilibre"
+    ],
+    [
+     18.612,
+     18.833,
+     "sur"
+    ],
+    [
+     18.872,
+     19.189,
+     "trois"
+    ],
+    [
+     19.228,
+     19.593,
+     "pattes."
+    ],
+    [
+     19.98,
+     20.153,
+     "Ne"
+    ],
+    [
+     20.192,
+     20.365,
+     "la"
+    ],
+    [
+     20.404,
+     20.865,
+     "dérangez"
+    ],
+    [
+     20.904,
+     21.126,
+     "pas."
     ]
    ],
    "maquette": true
@@ -3302,8 +3647,8 @@
   "s4_02": {
    "id": "s4_02",
    "section": "s4",
-   "texte": "Sous ses pieds, il y a un coussin plein de petits capteurs, très sensibles aux vibrations. [amused] Pour mieux écouter, Éléonore appuie fort sur ses pattes de devant, et elle se penche. [chuckles] Pendant que tu mets tes écouteurs, Éléonore met ses chaussures.",
-   "duree": 15.986,
+   "texte": "Sous ses pieds, il y a un coussin plein de petits capteurs, très sensibles aux vibrations. [amused] Pour mieux écouter, Éléonore appuie fort sur ses pattes de devant, et elle se penche. [chuckles] Pendant que tu mets tes écouteurs, Éléonore met ses chaussures. [deadpan] Donc ne lui marchez pas sur les pieds. C'est impoli. Et ce sont ses oreilles.",
+   "duree": 21.604,
    "mots": [
     [
      0.116,
@@ -3509,6 +3854,81 @@
      14.965,
      15.522,
      "chaussures."
+    ],
+    [
+     15.909,
+     16.178,
+     "Donc"
+    ],
+    [
+     16.217,
+     16.39,
+     "ne"
+    ],
+    [
+     16.429,
+     16.65,
+     "lui"
+    ],
+    [
+     16.689,
+     17.102,
+     "marchez"
+    ],
+    [
+     17.141,
+     17.362,
+     "pas"
+    ],
+    [
+     17.401,
+     17.622,
+     "sur"
+    ],
+    [
+     17.661,
+     17.882,
+     "les"
+    ],
+    [
+     17.921,
+     18.239,
+     "pieds."
+    ],
+    [
+     18.626,
+     18.895,
+     "C'est"
+    ],
+    [
+     18.934,
+     19.299,
+     "impoli."
+    ],
+    [
+     19.686,
+     19.859,
+     "Et"
+    ],
+    [
+     19.898,
+     20.071,
+     "ce"
+    ],
+    [
+     20.11,
+     20.379,
+     "sont"
+    ],
+    [
+     20.418,
+     20.639,
+     "ses"
+    ],
+    [
+     20.678,
+     21.139,
+     "oreilles."
     ]
    ],
    "maquette": true
@@ -3765,8 +4185,8 @@
   "s4_04": {
    "id": "s4_04",
    "section": "s4",
-   "texte": "[warmly] Certains chercheurs pensent même que les éléphants peuvent percevoir un orage lointain, et marcher vers la pluie. [amused] Éléonore n'a pas d'application météo. Elle a des pieds et une trompe. Et elle a souvent raison.",
-   "duree": 13.799,
+   "texte": "[warmly] Certains chercheurs pensent même que les éléphants peuvent percevoir un orage lointain, et marcher vers la pluie. [amused] Éléonore n'a pas d'application météo. Elle a des pieds et une trompe. Et elle a souvent raison. [sarcastic] Contrairement à la météo de la télé.",
+   "duree": 16.352,
    "mots": [
     [
      0.116,
@@ -3937,6 +4357,41 @@
      12.969,
      13.334,
      "raison."
+    ],
+    [
+     13.721,
+     14.423,
+     "Contrairement"
+    ],
+    [
+     14.461,
+     14.587,
+     "à"
+    ],
+    [
+     14.626,
+     14.799,
+     "la"
+    ],
+    [
+     14.838,
+     15.155,
+     "météo"
+    ],
+    [
+     15.194,
+     15.367,
+     "de"
+    ],
+    [
+     15.406,
+     15.579,
+     "la"
+    ],
+    [
+     15.618,
+     15.887,
+     "télé."
     ]
    ],
    "maquette": true
@@ -4218,8 +4673,8 @@
   "s3_01": {
    "id": "s3_01",
    "section": "s3",
-   "texte": "Son visage en forme de cœur n'est pas là pour être joli. C'est une antenne. Les plumes renvoient les sons vers ses oreilles, comme une antenne parabolique. [chuckles] Hector a un visage-oreille. Il entend avec sa figure.",
-   "duree": 14.187,
+   "texte": "Son visage en forme de cœur n'est pas là pour être joli. C'est une antenne. Les plumes renvoient les sons vers ses oreilles, comme une antenne parabolique. [chuckles] Hector a un visage-oreille. Il entend avec sa figure. [deadpan] Une tête de cœur, et un cœur de chasseur. C'est trompeur.",
+   "duree": 18.379,
    "mots": [
     [
      0.116,
@@ -4400,6 +4855,61 @@
      13.358,
      13.723,
      "figure."
+    ],
+    [
+     14.11,
+     14.331,
+     "Une"
+    ],
+    [
+     14.37,
+     14.639,
+     "tête"
+    ],
+    [
+     14.678,
+     14.852,
+     "de"
+    ],
+    [
+     14.89,
+     15.16,
+     "cœur,"
+    ],
+    [
+     15.353,
+     15.526,
+     "et"
+    ],
+    [
+     15.565,
+     15.739,
+     "un"
+    ],
+    [
+     15.777,
+     16.047,
+     "cœur"
+    ],
+    [
+     16.085,
+     16.259,
+     "de"
+    ],
+    [
+     16.297,
+     16.759,
+     "chasseur."
+    ],
+    [
+     17.146,
+     17.415,
+     "C'est"
+    ],
+    [
+     17.454,
+     17.915,
+     "trompeur."
     ]
    ],
    "maquette": true
@@ -4407,8 +4917,8 @@
   "s3_02": {
    "id": "s3_02",
    "section": "s3",
-   "texte": "[dramatic] Et ses deux oreilles ne sont pas à la même hauteur. L'une est plus haute que l'autre. Comme ça, le son n'arrive pas pareil des deux côtés, et Hector peut savoir exactement d'où il vient. À gauche, à droite… et aussi en haut ou en bas.",
-   "duree": 16.234,
+   "texte": "[dramatic] Et ses deux oreilles ne sont pas à la même hauteur. L'une est plus haute que l'autre. Comme ça, le son n'arrive pas pareil des deux côtés, et Hector peut savoir exactement d'où il vient. À gauche, à droite… et aussi en haut ou en bas. [sarcastic] Les oreilles de travers, et c'est son super-pouvoir. Il y a de l'espoir pour tout le monde.",
+   "duree": 22.37,
    "mots": [
     [
      0.116,
@@ -4639,6 +5149,91 @@
      15.548,
      15.769,
      "bas."
+    ],
+    [
+     16.156,
+     16.378,
+     "Les"
+    ],
+    [
+     16.417,
+     16.878,
+     "oreilles"
+    ],
+    [
+     16.917,
+     17.09,
+     "de"
+    ],
+    [
+     17.129,
+     17.542,
+     "travers,"
+    ],
+    [
+     17.735,
+     17.909,
+     "et"
+    ],
+    [
+     17.948,
+     18.217,
+     "c'est"
+    ],
+    [
+     18.256,
+     18.477,
+     "son"
+    ],
+    [
+     18.516,
+     19.169,
+     "super-pouvoir."
+    ],
+    [
+     19.556,
+     19.729,
+     "Il"
+    ],
+    [
+     19.768,
+     19.893,
+     "y"
+    ],
+    [
+     19.932,
+     20.057,
+     "a"
+    ],
+    [
+     20.096,
+     20.27,
+     "de"
+    ],
+    [
+     20.308,
+     20.722,
+     "l'espoir"
+    ],
+    [
+     20.76,
+     21.03,
+     "pour"
+    ],
+    [
+     21.068,
+     21.338,
+     "tout"
+    ],
+    [
+     21.376,
+     21.55,
+     "le"
+    ],
+    [
+     21.588,
+     21.906,
+     "monde."
     ]
    ],
    "maquette": true
@@ -4646,8 +5241,8 @@
   "s3_03": {
    "id": "s3_03",
    "section": "s3",
-   "texte": "[dramatic] Des chercheurs ont mis des chouettes effraies dans une pièce plongée dans le noir total. Et elles attrapaient quand même les souris. [amused] Juste avec le bruit de leurs petits pas dans la paille. Hector ne voit pas la souris. Il l'entend marcher.",
-   "duree": 16.025,
+   "texte": "[dramatic] Des chercheurs ont mis des chouettes effraies dans une pièce plongée dans le noir total. Et elles attrapaient quand même les souris. [amused] Juste avec le bruit de leurs petits pas dans la paille. Hector ne voit pas la souris. Il l'entend marcher. [sarcastic] La souris marche sur la pointe des pieds. Ça ne sert à rien.",
+   "duree": 20.438,
    "mots": [
     [
      0.116,
@@ -4858,6 +5453,71 @@
      15.147,
      15.56,
      "marcher."
+    ],
+    [
+     15.947,
+     16.121,
+     "La"
+    ],
+    [
+     16.16,
+     16.525,
+     "souris"
+    ],
+    [
+     16.564,
+     16.929,
+     "marche"
+    ],
+    [
+     16.968,
+     17.189,
+     "sur"
+    ],
+    [
+     17.228,
+     17.401,
+     "la"
+    ],
+    [
+     17.44,
+     17.805,
+     "pointe"
+    ],
+    [
+     17.844,
+     18.065,
+     "des"
+    ],
+    [
+     18.104,
+     18.421,
+     "pieds."
+    ],
+    [
+     18.808,
+     18.982,
+     "Ça"
+    ],
+    [
+     19.02,
+     19.194,
+     "ne"
+    ],
+    [
+     19.232,
+     19.502,
+     "sert"
+    ],
+    [
+     19.54,
+     19.666,
+     "à"
+    ],
+    [
+     19.704,
+     19.974,
+     "rien."
     ]
    ],
    "maquette": true
@@ -5104,8 +5764,8 @@
   "s2_00": {
    "id": "s2_00",
    "section": "s2",
-   "texte": "[amused] Numéro deux. Je vous présente Étienne. … Étienne est une taupe. Mais pas n'importe laquelle. Au bout de son nez, il a une étoile rose. [deadpan] Vingt-deux petits doigts roses, qui gigotent tout le temps. Il a la tête d'un monstre de film. Et il fait la taille d'une souris.",
-   "duree": 18.895,
+   "texte": "[amused] Numéro deux. Je vous présente Étienne. … Étienne est une taupe. Mais pas n'importe laquelle. Au bout de son nez, il a une étoile rose. [deadpan] Vingt-deux petits doigts roses, qui gigotent tout le temps. Il a la tête d'un monstre de film. Et il fait la taille d'une souris. [whispers] De face, honnêtement, il fait un peu peur.",
+   "duree": 22.017,
    "mots": [
     [
      0.116,
@@ -5346,6 +6006,46 @@
      18.065,
      18.43,
      "souris."
+    ],
+    [
+     18.817,
+     18.991,
+     "De"
+    ],
+    [
+     19.03,
+     19.299,
+     "face,"
+    ],
+    [
+     19.492,
+     20.098,
+     "honnêtement,"
+    ],
+    [
+     20.291,
+     20.465,
+     "il"
+    ],
+    [
+     20.503,
+     20.773,
+     "fait"
+    ],
+    [
+     20.811,
+     20.985,
+     "un"
+    ],
+    [
+     21.023,
+     21.245,
+     "peu"
+    ],
+    [
+     21.283,
+     21.553,
+     "peur."
     ]
    ],
    "maquette": true
@@ -5353,8 +6053,8 @@
   "s2_01": {
    "id": "s2_01",
    "section": "s2",
-   "texte": "Cette étoile, ce n'est pas un nez, c'est une main. Elle est couverte de vingt-cinq mille minuscules capteurs du toucher. [dramatic] C'est l'un des organes du toucher les plus sensibles de tout le monde animal. Plus de cinq fois plus sensible que ta main.",
-   "duree": 16.006,
+   "texte": "Cette étoile, ce n'est pas un nez, c'est une main. Elle est couverte de vingt-cinq mille minuscules capteurs du toucher. [dramatic] C'est l'un des organes du toucher les plus sensibles de tout le monde animal. Plus de cinq fois plus sensible que ta main. [deadpan] Pourquoi un nez qui touche ? Aucune idée. Personne n'a pensé à lui demander.",
+   "duree": 21.044,
    "mots": [
     [
      0.116,
@@ -5570,6 +6270,71 @@
      15.273,
      15.542,
      "main."
+    ],
+    [
+     15.929,
+     16.39,
+     "Pourquoi"
+    ],
+    [
+     16.429,
+     16.602,
+     "un"
+    ],
+    [
+     16.641,
+     16.862,
+     "nez"
+    ],
+    [
+     16.901,
+     17.122,
+     "qui"
+    ],
+    [
+     17.161,
+     17.526,
+     "touche"
+    ],
+    [
+     17.565,
+     17.93,
+     "Aucune"
+    ],
+    [
+     17.969,
+     18.239,
+     "idée."
+    ],
+    [
+     18.626,
+     19.087,
+     "Personne"
+    ],
+    [
+     19.126,
+     19.299,
+     "n'a"
+    ],
+    [
+     19.338,
+     19.655,
+     "pensé"
+    ],
+    [
+     19.694,
+     19.819,
+     "à"
+    ],
+    [
+     19.858,
+     20.079,
+     "lui"
+    ],
+    [
+     20.118,
+     20.579,
+     "demander."
     ]
    ],
    "maquette": true
@@ -6354,8 +7119,8 @@
   "s1_00": {
    "id": "s1_00",
    "section": "s1",
-   "texte": "[excited] Et numéro un. Le super-sens le plus mystérieux de la saison. Je vous présente… Colette ! [warmly] Colette est une tortue caouanne. Quand elle sort de son œuf, elle fait la taille d'un biscuit. [amused] Et elle commence sa vie… par un sprint jusqu'à la mer, en pleine nuit, en essayant de ne pas se faire manger par les crabes.",
-   "duree": 21.087,
+   "texte": "[excited] Et numéro un. Le super-sens le plus mystérieux de la saison. Je vous présente… Colette ! [warmly] Colette est une tortue caouanne. Quand elle sort de son œuf, elle fait la taille d'un biscuit. [amused] Et elle commence sa vie… par un sprint jusqu'à la mer, en pleine nuit, en essayant de ne pas se faire manger par les crabes. [deadpan] Premier jour de sa vie, et déjà un marathon. Bienvenue au monde.",
+   "duree": 25.731,
    "mots": [
     [
      0.116,
@@ -6641,6 +7406,66 @@
      20.257,
      20.622,
      "crabes."
+    ],
+    [
+     21.009,
+     21.423,
+     "Premier"
+    ],
+    [
+     21.461,
+     21.731,
+     "jour"
+    ],
+    [
+     21.77,
+     21.943,
+     "de"
+    ],
+    [
+     21.982,
+     22.155,
+     "sa"
+    ],
+    [
+     22.194,
+     22.415,
+     "vie,"
+    ],
+    [
+     22.609,
+     22.782,
+     "et"
+    ],
+    [
+     22.821,
+     23.09,
+     "déjà"
+    ],
+    [
+     23.129,
+     23.302,
+     "un"
+    ],
+    [
+     23.341,
+     23.802,
+     "marathon."
+    ],
+    [
+     24.189,
+     24.698,
+     "Bienvenue"
+    ],
+    [
+     24.737,
+     24.91,
+     "au"
+    ],
+    [
+     24.949,
+     25.266,
+     "monde."
     ]
    ],
    "maquette": true
@@ -6942,8 +7767,8 @@
   "s1_02": {
    "id": "s1_02",
    "section": "s1",
-   "texte": "[dramatic] Ensuite, Colette fait le tour de l'océan. Des milliers de kilomètres. Pendant des années. Et pour ne pas se perdre, elle utilise un sens que nous n'avons pas : elle sent le champ magnétique de la Terre.",
-   "duree": 13.61,
+   "texte": "[dramatic] Ensuite, Colette fait le tour de l'océan. Des milliers de kilomètres. Pendant des années. Et pour ne pas se perdre, elle utilise un sens que nous n'avons pas : elle sent le champ magnétique de la Terre. [sarcastic] Nous, on a des applis. Elle, elle a la planète entière dans la tête.",
+   "duree": 18.689,
    "mots": [
     [
      0.116,
@@ -7124,6 +7949,76 @@
      12.828,
      13.146,
      "Terre."
+    ],
+    [
+     13.533,
+     13.802,
+     "Nous,"
+    ],
+    [
+     13.995,
+     14.169,
+     "on"
+    ],
+    [
+     14.208,
+     14.333,
+     "a"
+    ],
+    [
+     14.372,
+     14.593,
+     "des"
+    ],
+    [
+     14.632,
+     14.997,
+     "applis."
+    ],
+    [
+     15.384,
+     15.653,
+     "Elle,"
+    ],
+    [
+     15.847,
+     16.116,
+     "elle"
+    ],
+    [
+     16.155,
+     16.28,
+     "a"
+    ],
+    [
+     16.319,
+     16.492,
+     "la"
+    ],
+    [
+     16.531,
+     16.944,
+     "planète"
+    ],
+    [
+     16.983,
+     17.396,
+     "entière"
+    ],
+    [
+     17.435,
+     17.704,
+     "dans"
+    ],
+    [
+     17.743,
+     17.917,
+     "la"
+    ],
+    [
+     17.955,
+     18.225,
+     "tête."
     ]
    ],
    "maquette": true
@@ -7350,8 +8245,8 @@
   "s1_04": {
    "id": "s1_04",
    "section": "s1",
-   "texte": "[chuckles] Pour le prouver, des chercheurs ont mis des bébés tortues dans un bassin, entouré de grosses bobines électriques. Ils ont imité le champ magnétique de différents endroits de l'océan. [dramatic] Et à chaque fois, les bébés nageaient dans la bonne direction, comme s'ils y étaient vraiment.",
-   "duree": 17.831,
+   "texte": "[chuckles] Pour le prouver, des chercheurs ont mis des bébés tortues dans un bassin, entouré de grosses bobines électriques. Ils ont imité le champ magnétique de différents endroits de l'océan. [dramatic] Et à chaque fois, les bébés nageaient dans la bonne direction, comme s'ils y étaient vraiment. [whispers] Les bébés tortues n'ont jamais su que c'était un bassin. Personne ne leur a dit. C'était plus drôle.",
+   "duree": 24.661,
    "mots": [
     [
      0.116,
@@ -7577,6 +8472,96 @@
      16.906,
      17.367,
      "vraiment."
+    ],
+    [
+     17.754,
+     17.975,
+     "Les"
+    ],
+    [
+     18.014,
+     18.331,
+     "bébés"
+    ],
+    [
+     18.37,
+     18.783,
+     "tortues"
+    ],
+    [
+     18.822,
+     19.091,
+     "n'ont"
+    ],
+    [
+     19.13,
+     19.496,
+     "jamais"
+    ],
+    [
+     19.534,
+     19.708,
+     "su"
+    ],
+    [
+     19.746,
+     19.968,
+     "que"
+    ],
+    [
+     20.006,
+     20.372,
+     "c'était"
+    ],
+    [
+     20.41,
+     20.584,
+     "un"
+    ],
+    [
+     20.622,
+     20.988,
+     "bassin."
+    ],
+    [
+     21.375,
+     21.836,
+     "Personne"
+    ],
+    [
+     21.875,
+     22.048,
+     "ne"
+    ],
+    [
+     22.087,
+     22.356,
+     "leur"
+    ],
+    [
+     22.395,
+     22.52,
+     "a"
+    ],
+    [
+     22.559,
+     22.78,
+     "dit."
+    ],
+    [
+     23.167,
+     23.533,
+     "C'était"
+    ],
+    [
+     23.571,
+     23.841,
+     "plus"
+    ],
+    [
+     23.879,
+     24.197,
+     "drôle."
     ]
    ],
    "maquette": true

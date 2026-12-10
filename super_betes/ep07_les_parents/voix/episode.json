@@ -242,8 +242,8 @@
   "s0_01": {
    "id": "s0_01",
    "section": "s0",
-   "texte": "[amused] Et elle, c'est Odette. [warmly] Une pieuvre des grands fonds. Elle garde ses œufs, accrochée à son rocher. Sans partir. Sans manger. Pendant quatre ans et demi.",
-   "duree": 11.226,
+   "texte": "[amused] Et elle, c'est Odette. [warmly] Une pieuvre des grands fonds. Elle garde ses œufs, accrochée à son rocher. Sans partir. Sans manger. Pendant quatre ans et demi. [deadpan] Et elle, elle n'a même pas de café.",
+   "duree": 13.858,
    "mots": [
     [
      0.116,
@@ -374,6 +374,46 @@
      10.492,
      10.762,
      "demi."
+    ],
+    [
+     11.149,
+     11.322,
+     "Et"
+    ],
+    [
+     11.361,
+     11.63,
+     "elle,"
+    ],
+    [
+     11.824,
+     12.093,
+     "elle"
+    ],
+    [
+     12.132,
+     12.305,
+     "n'a"
+    ],
+    [
+     12.344,
+     12.613,
+     "même"
+    ],
+    [
+     12.652,
+     12.873,
+     "pas"
+    ],
+    [
+     12.912,
+     13.085,
+     "de"
+    ],
+    [
+     13.124,
+     13.393,
+     "café."
     ]
    ],
    "maquette": true
@@ -555,8 +595,8 @@
   "s6_00": {
    "id": "s6_00",
    "section": "s6",
-   "texte": "[amused] Numéro six. Je vous présente Brigitte. … Brigitte est un kiwi. Un oiseau de Nouvelle-Zélande qui ne vole pas. Elle a des plumes qui ressemblent à des poils, presque pas d'ailes… [deadpan] et ses narines au bout du bec. Elle cherche son dîner à l'odeur, comme un aspirateur qui renifle.",
-   "duree": 19.17,
+   "texte": "[amused] Numéro six. Je vous présente Brigitte. … Brigitte est un kiwi. Un oiseau de Nouvelle-Zélande qui ne vole pas. Elle a des plumes qui ressemblent à des poils, presque pas d'ailes… [deadpan] et ses narines au bout du bec. Elle cherche son dîner à l'odeur, comme un aspirateur qui renifle. [sarcastic] Brigitte, c'est un oiseau qui a décoché toutes les options de l'oiseau.",
+   "duree": 23.754,
    "mots": [
     [
      0.116,
@@ -797,6 +837,66 @@
      18.293,
      18.706,
      "renifle."
+    ],
+    [
+     19.093,
+     19.554,
+     "Brigitte,"
+    ],
+    [
+     19.748,
+     20.017,
+     "c'est"
+    ],
+    [
+     20.056,
+     20.229,
+     "un"
+    ],
+    [
+     20.268,
+     20.633,
+     "oiseau"
+    ],
+    [
+     20.672,
+     20.893,
+     "qui"
+    ],
+    [
+     20.932,
+     21.057,
+     "a"
+    ],
+    [
+     21.096,
+     21.509,
+     "décoché"
+    ],
+    [
+     21.548,
+     21.913,
+     "toutes"
+    ],
+    [
+     21.952,
+     22.174,
+     "les"
+    ],
+    [
+     22.212,
+     22.626,
+     "options"
+    ],
+    [
+     22.664,
+     22.838,
+     "de"
+    ],
+    [
+     22.876,
+     23.29,
+     "l'oiseau."
     ]
    ],
    "maquette": true
@@ -804,8 +904,8 @@
   "s6_01": {
    "id": "s6_01",
    "section": "s6",
-   "texte": "[dramatic] Et puis un jour, Brigitte pond. Un œuf. Mais quel œuf. Il pèse environ un cinquième de son poids. [chuckles] Pour une maman humaine, ce serait comme accoucher d'un enfant de quatre ans.",
-   "duree": 12.438,
+   "texte": "[dramatic] Et puis un jour, Brigitte pond. Un œuf. Mais quel œuf. Il pèse environ un cinquième de son poids. [chuckles] Pour une maman humaine, ce serait comme accoucher d'un enfant de quatre ans. [whispers] Je répète. Un enfant de quatre ans. Avec son cartable.",
+   "duree": 16.66,
    "mots": [
     [
      0.116,
@@ -966,6 +1066,56 @@
      11.752,
      11.974,
      "ans."
+    ],
+    [
+     12.361,
+     12.534,
+     "Je"
+    ],
+    [
+     12.573,
+     12.938,
+     "répète."
+    ],
+    [
+     13.325,
+     13.499,
+     "Un"
+    ],
+    [
+     13.537,
+     13.903,
+     "enfant"
+    ],
+    [
+     13.941,
+     14.115,
+     "de"
+    ],
+    [
+     14.153,
+     14.519,
+     "quatre"
+    ],
+    [
+     14.557,
+     14.779,
+     "ans."
+    ],
+    [
+     15.166,
+     15.435,
+     "Avec"
+    ],
+    [
+     15.474,
+     15.695,
+     "son"
+    ],
+    [
+     15.734,
+     16.195,
+     "cartable."
     ]
    ],
    "maquette": true
@@ -1147,8 +1297,8 @@
   "s6_03": {
    "id": "s6_03",
    "section": "s6",
-   "texte": "Ensuite, c'est surtout le papa qui couve. Pendant près de trois mois. [amused] Brigitte a fait l'œuf. Il fait le reste. C'est équitable.",
-   "duree": 9.299,
+   "texte": "Ensuite, c'est surtout le papa qui couve. Pendant près de trois mois. [amused] Brigitte a fait l'œuf. Il fait le reste. C'est équitable. [sarcastic] Trois mois assis sur un œuf. Le papa kiwi mérite une médaille. Ou un coussin.",
+   "duree": 14.965,
    "mots": [
     [
      0.116,
@@ -1259,6 +1409,81 @@
      8.325,
      8.834,
      "équitable."
+    ],
+    [
+     9.221,
+     9.539,
+     "Trois"
+    ],
+    [
+     9.577,
+     9.847,
+     "mois"
+    ],
+    [
+     9.886,
+     10.203,
+     "assis"
+    ],
+    [
+     10.242,
+     10.463,
+     "sur"
+    ],
+    [
+     10.502,
+     10.675,
+     "un"
+    ],
+    [
+     10.714,
+     10.935,
+     "œuf."
+    ],
+    [
+     11.322,
+     11.495,
+     "Le"
+    ],
+    [
+     11.534,
+     11.804,
+     "papa"
+    ],
+    [
+     11.842,
+     12.112,
+     "kiwi"
+    ],
+    [
+     12.15,
+     12.516,
+     "mérite"
+    ],
+    [
+     12.554,
+     12.776,
+     "une"
+    ],
+    [
+     12.814,
+     13.276,
+     "médaille."
+    ],
+    [
+     13.663,
+     13.836,
+     "Ou"
+    ],
+    [
+     13.875,
+     14.048,
+     "un"
+    ],
+    [
+     14.087,
+     14.5,
+     "coussin."
     ]
    ],
    "maquette": true
@@ -1266,8 +1491,8 @@
   "s6_04": {
    "id": "s6_04",
    "section": "s6",
-   "texte": "[deadpan] Et quand le poussin sort de l'œuf… personne ne le nourrit. Il vit sur les réserves de l'œuf géant, et au bout de quelques jours, il part chercher sa nourriture tout seul. [warmly] Brigitte a mis toute son énergie dans un seul œuf. Ses petits n'ont pas besoin de biberon. Ils ont eu un très, très gros goûter avant de naître.",
-   "duree": 21.423,
+   "texte": "[deadpan] Et quand le poussin sort de l'œuf… personne ne le nourrit. Il vit sur les réserves de l'œuf géant, et au bout de quelques jours, il part chercher sa nourriture tout seul. [warmly] Brigitte a mis toute son énergie dans un seul œuf. Ses petits n'ont pas besoin de biberon. Ils ont eu un très, très gros goûter avant de naître. [deadpan] Elle appelle ça de l'autonomie. Moi, j'appelle ça partir en vacances.",
+   "duree": 26.143,
    "mots": [
     [
      0.116,
@@ -1568,6 +1793,61 @@
      20.593,
      20.958,
      "naître."
+    ],
+    [
+     21.345,
+     21.615,
+     "Elle"
+    ],
+    [
+     21.653,
+     22.067,
+     "appelle"
+    ],
+    [
+     22.105,
+     22.279,
+     "ça"
+    ],
+    [
+     22.318,
+     22.491,
+     "de"
+    ],
+    [
+     22.53,
+     23.087,
+     "l'autonomie."
+    ],
+    [
+     23.474,
+     23.695,
+     "Moi,"
+    ],
+    [
+     23.889,
+     24.35,
+     "j'appelle"
+    ],
+    [
+     24.389,
+     24.562,
+     "ça"
+    ],
+    [
+     24.601,
+     24.966,
+     "partir"
+    ],
+    [
+     25.005,
+     25.178,
+     "en"
+    ],
+    [
+     25.217,
+     25.678,
+     "vacances."
     ]
    ],
    "maquette": true
@@ -2247,8 +2527,8 @@
   "s5_03": {
    "id": "s5_03",
    "section": "s5",
-   "texte": "Ça ne lui fait pas mal : c'est une couche de peau prévue pour ça. Mais Sabine maigrit, et les bébés grandissent très vite. [sarcastic] Les bébés de Sabine ne demandent pas « qu'est-ce qu'on mange ce soir ? ». Ils demandent « où est maman ? »… et c'est la même question.",
-   "duree": 16.026,
+   "texte": "Ça ne lui fait pas mal : c'est une couche de peau prévue pour ça. Mais Sabine maigrit, et les bébés grandissent très vite. [sarcastic] Les bébés de Sabine ne demandent pas « qu'est-ce qu'on mange ce soir ? ». Ils demandent « où est maman ? »… et c'est la même question. [deadpan] Je ne vous conseille pas de jouer à cache-cache avec eux.",
+   "duree": 19.811,
    "mots": [
     [
      0.116,
@@ -2474,6 +2754,61 @@
      15.101,
      15.562,
      "question."
+    ],
+    [
+     15.949,
+     16.122,
+     "Je"
+    ],
+    [
+     16.161,
+     16.334,
+     "ne"
+    ],
+    [
+     16.373,
+     16.643,
+     "vous"
+    ],
+    [
+     16.681,
+     17.191,
+     "conseille"
+    ],
+    [
+     17.229,
+     17.451,
+     "pas"
+    ],
+    [
+     17.489,
+     17.663,
+     "de"
+    ],
+    [
+     17.701,
+     18.019,
+     "jouer"
+    ],
+    [
+     18.057,
+     18.183,
+     "à"
+    ],
+    [
+     18.222,
+     18.779,
+     "cache-cache"
+    ],
+    [
+     18.817,
+     19.087,
+     "avec"
+    ],
+    [
+     19.126,
+     19.347,
+     "eux."
     ]
    ],
    "maquette": true
@@ -2869,8 +3204,8 @@
   "s4_01": {
    "id": "s4_01",
    "section": "s4",
-   "texte": "Pour pondre, Pascale et le papa font des saltos sous l'eau, ensemble. À chaque salto, quelques œufs se déposent… [chuckles] sur le dos de Pascale. C'est un ballet aquatique. Avec des œufs en guise de confettis.",
-   "duree": 13.901,
+   "texte": "Pour pondre, Pascale et le papa font des saltos sous l'eau, ensemble. À chaque salto, quelques œufs se déposent… [chuckles] sur le dos de Pascale. C'est un ballet aquatique. Avec des œufs en guise de confettis. [deadpan] Personne ne sait qui a eu l'idée. Et personne n'ose demander.",
+   "duree": 18.13,
    "mots": [
     [
      0.116,
@@ -3046,6 +3381,61 @@
      12.927,
      13.437,
      "confettis."
+    ],
+    [
+     13.824,
+     14.285,
+     "Personne"
+    ],
+    [
+     14.324,
+     14.497,
+     "ne"
+    ],
+    [
+     14.536,
+     14.805,
+     "sait"
+    ],
+    [
+     14.844,
+     15.065,
+     "qui"
+    ],
+    [
+     15.104,
+     15.229,
+     "a"
+    ],
+    [
+     15.268,
+     15.441,
+     "eu"
+    ],
+    [
+     15.48,
+     15.797,
+     "l'idée."
+    ],
+    [
+     16.184,
+     16.358,
+     "Et"
+    ],
+    [
+     16.396,
+     16.858,
+     "personne"
+    ],
+    [
+     16.896,
+     17.166,
+     "n'ose"
+    ],
+    [
+     17.204,
+     17.666,
+     "demander."
     ]
    ],
    "maquette": true
@@ -3282,8 +3672,8 @@
   "s4_03": {
    "id": "s4_03",
    "section": "s4",
-   "texte": "[dramatic] Et pendant des semaines, les bébés grandissent dans le dos de leur mère. Pas en têtards : directement en petits crapauds. [amused] Et un jour… ils sortent. Par le dos.",
-   "duree": 11.243,
+   "texte": "[dramatic] Et pendant des semaines, les bébés grandissent dans le dos de leur mère. Pas en têtards : directement en petits crapauds. [amused] Et un jour… ils sortent. Par le dos. [whispers] Oui. Par le dos. Je vous avais prévenus, cet épisode est bizarre.",
+   "duree": 16.235,
    "mots": [
     [
      0.116,
@@ -3424,6 +3814,66 @@
      10.557,
      10.779,
      "dos."
+    ],
+    [
+     11.166,
+     11.387,
+     "Oui."
+    ],
+    [
+     11.774,
+     11.995,
+     "Par"
+    ],
+    [
+     12.034,
+     12.208,
+     "le"
+    ],
+    [
+     12.246,
+     12.468,
+     "dos."
+    ],
+    [
+     12.855,
+     13.028,
+     "Je"
+    ],
+    [
+     13.067,
+     13.336,
+     "vous"
+    ],
+    [
+     13.375,
+     13.692,
+     "avais"
+    ],
+    [
+     13.731,
+     14.192,
+     "prévenus,"
+    ],
+    [
+     14.386,
+     14.607,
+     "cet"
+    ],
+    [
+     14.646,
+     15.059,
+     "épisode"
+    ],
+    [
+     15.098,
+     15.319,
+     "est"
+    ],
+    [
+     15.358,
+     15.771,
+     "bizarre."
     ]
    ],
    "maquette": true
@@ -3431,8 +3881,8 @@
   "s4_04": {
    "id": "s4_04",
    "section": "s4",
-   "texte": "Des dizaines de bébés crapauds sortent de la peau de son dos, comme des bouchons qui sautent. [deadpan] C'est l'une des scènes les plus bizarres de la nature. Et, pour beaucoup de gens, l'une des plus dégoûtantes. [warmly] Mais Pascale a gardé ses bébés à l'abri, dans la mare pleine de prédateurs. Son dos, c'est la crèche la plus sûre de l'Amazonie.",
-   "duree": 22.008,
+   "texte": "Des dizaines de bébés crapauds sortent de la peau de son dos, comme des bouchons qui sautent. [deadpan] C'est l'une des scènes les plus bizarres de la nature. Et, pour beaucoup de gens, l'une des plus dégoûtantes. [warmly] Mais Pascale a gardé ses bébés à l'abri, dans la mare pleine de prédateurs. Son dos, c'est la crèche la plus sûre de l'Amazonie. [sarcastic] Une crèche avec une sortie de secours dans le dos.",
+   "duree": 25.437,
    "mots": [
     [
      0.116,
@@ -3733,6 +4183,56 @@
      21.034,
      21.544,
      "l'Amazonie."
+    ],
+    [
+     21.931,
+     22.152,
+     "Une"
+    ],
+    [
+     22.191,
+     22.556,
+     "crèche"
+    ],
+    [
+     22.595,
+     22.864,
+     "avec"
+    ],
+    [
+     22.903,
+     23.124,
+     "une"
+    ],
+    [
+     23.163,
+     23.528,
+     "sortie"
+    ],
+    [
+     23.567,
+     23.74,
+     "de"
+    ],
+    [
+     23.779,
+     24.192,
+     "secours"
+    ],
+    [
+     24.231,
+     24.5,
+     "dans"
+    ],
+    [
+     24.539,
+     24.712,
+     "le"
+    ],
+    [
+     24.751,
+     24.972,
+     "dos."
     ]
    ],
    "maquette": true
@@ -3929,8 +4429,8 @@
   "s3_01": {
    "id": "s3_01",
    "section": "s3",
-   "texte": "La maman pond un seul œuf. Elle le fait rouler sur les pieds de Marcel, très délicatement, parce que s'il touche la glace, il gèle. [chuckles] Et puis elle part en mer, pour manger. Pendant deux mois. Marcel reste seul avec l'œuf.",
-   "duree": 15.376,
+   "texte": "La maman pond un seul œuf. Elle le fait rouler sur les pieds de Marcel, très délicatement, parce que s'il touche la glace, il gèle. [chuckles] Et puis elle part en mer, pour manger. Pendant deux mois. Marcel reste seul avec l'œuf. [sarcastic] Elle part au restaurant. Lui, il garde l'œuf. Sur ses pieds. Dans le blizzard.",
+   "duree": 21.381,
    "mots": [
     [
      0.116,
@@ -4136,6 +4636,76 @@
      14.643,
      14.912,
      "l'œuf."
+    ],
+    [
+     15.299,
+     15.568,
+     "Elle"
+    ],
+    [
+     15.607,
+     15.876,
+     "part"
+    ],
+    [
+     15.915,
+     16.088,
+     "au"
+    ],
+    [
+     16.127,
+     16.684,
+     "restaurant."
+    ],
+    [
+     17.071,
+     17.293,
+     "Lui,"
+    ],
+    [
+     17.486,
+     17.66,
+     "il"
+    ],
+    [
+     17.698,
+     18.016,
+     "garde"
+    ],
+    [
+     18.054,
+     18.324,
+     "l'œuf."
+    ],
+    [
+     18.711,
+     18.932,
+     "Sur"
+    ],
+    [
+     18.971,
+     19.192,
+     "ses"
+    ],
+    [
+     19.231,
+     19.548,
+     "pieds."
+    ],
+    [
+     19.935,
+     20.204,
+     "Dans"
+    ],
+    [
+     20.243,
+     20.417,
+     "le"
+    ],
+    [
+     20.455,
+     20.917,
+     "blizzard."
     ]
    ],
    "maquette": true
@@ -4143,8 +4713,8 @@
   "s3_02": {
    "id": "s3_02",
    "section": "s3",
-   "texte": "[dramatic] Pendant environ deux mois, Marcel garde l'œuf sur ses pieds. Par des températures qui peuvent descendre sous moins quarante degrés, avec des vents terribles. Et pendant tout ce temps, il ne mange rien. [deadpan] Rien. Il était déjà au régime depuis des semaines avant.",
-   "duree": 17.325,
+   "texte": "[dramatic] Pendant environ deux mois, Marcel garde l'œuf sur ses pieds. Par des températures qui peuvent descendre sous moins quarante degrés, avec des vents terribles. Et pendant tout ce temps, il ne mange rien. [deadpan] Rien. Il était déjà au régime depuis des semaines avant. [whispers] Moi, je ne tiens pas jusqu'au goûter.",
+   "duree": 19.985,
    "mots": [
     [
      0.116,
@@ -4360,6 +4930,41 @@
      16.543,
      16.861,
      "avant."
+    ],
+    [
+     17.248,
+     17.469,
+     "Moi,"
+    ],
+    [
+     17.663,
+     17.836,
+     "je"
+    ],
+    [
+     17.875,
+     18.048,
+     "ne"
+    ],
+    [
+     18.087,
+     18.404,
+     "tiens"
+    ],
+    [
+     18.443,
+     18.664,
+     "pas"
+    ],
+    [
+     18.703,
+     19.116,
+     "jusqu'au"
+    ],
+    [
+     19.155,
+     19.52,
+     "goûter."
     ]
    ],
    "maquette": true
@@ -5199,8 +5804,8 @@
   "s2_00": {
    "id": "s2_00",
    "section": "s2",
-   "texte": "[amused] Numéro deux. Je vous présente Hippolyte. … Hippolyte est un hippocampe. Une tête de cheval, une queue de singe, et il nage debout. [deadpan] Il est très lent. Il est le plus lent des poissons. Il s'accroche aux algues pour ne pas être emporté par le courant.",
-   "duree": 17.766,
+   "texte": "[amused] Numéro deux. Je vous présente Hippolyte. … Hippolyte est un hippocampe. Une tête de cheval, une queue de singe, et il nage debout. [deadpan] Il est très lent. Il est le plus lent des poissons. Il s'accroche aux algues pour ne pas être emporté par le courant. [deadpan] Un poisson monté avec les pièces détachées des autres.",
+   "duree": 21.319,
    "mots": [
     [
      0.116,
@@ -5426,6 +6031,51 @@
      16.889,
      17.302,
      "courant."
+    ],
+    [
+     17.689,
+     17.862,
+     "Un"
+    ],
+    [
+     17.901,
+     18.314,
+     "poisson"
+    ],
+    [
+     18.353,
+     18.67,
+     "monté"
+    ],
+    [
+     18.709,
+     18.978,
+     "avec"
+    ],
+    [
+     19.017,
+     19.239,
+     "les"
+    ],
+    [
+     19.277,
+     19.643,
+     "pièces"
+    ],
+    [
+     19.681,
+     20.191,
+     "détachées"
+    ],
+    [
+     20.229,
+     20.451,
+     "des"
+    ],
+    [
+     20.489,
+     20.855,
+     "autres."
     ]
    ],
    "maquette": true
@@ -5801,8 +6451,8 @@
   "s2_03": {
    "id": "s2_03",
    "section": "s2",
-   "texte": "Dans sa poche, Hippolyte apporte de l'oxygène aux petits, il règle le liquide autour d'eux, il les protège. Pendant deux à quatre semaines. [sarcastic] Pendant ce temps, la maman passe juste lui dire bonjour le matin.",
-   "duree": 13.695,
+   "texte": "Dans sa poche, Hippolyte apporte de l'oxygène aux petits, il règle le liquide autour d'eux, il les protège. Pendant deux à quatre semaines. [sarcastic] Pendant ce temps, la maman passe juste lui dire bonjour le matin. [deadpan] Elle passe, elle dit bonjour, elle repart. Le rêve.",
+   "duree": 17.618,
    "mots": [
     [
      0.116,
@@ -5978,6 +6628,51 @@
      12.913,
      13.231,
      "matin."
+    ],
+    [
+     13.618,
+     13.887,
+     "Elle"
+    ],
+    [
+     13.926,
+     14.243,
+     "passe,"
+    ],
+    [
+     14.437,
+     14.706,
+     "elle"
+    ],
+    [
+     14.745,
+     14.966,
+     "dit"
+    ],
+    [
+     15.005,
+     15.418,
+     "bonjour,"
+    ],
+    [
+     15.612,
+     15.881,
+     "elle"
+    ],
+    [
+     15.92,
+     16.285,
+     "repart."
+    ],
+    [
+     16.672,
+     16.845,
+     "Le"
+    ],
+    [
+     16.884,
+     17.153,
+     "rêve."
     ]
    ],
    "maquette": true
@@ -6308,8 +7003,8 @@
   "s1_00": {
    "id": "s1_00",
    "section": "s1",
-   "texte": "[excited] Et numéro un. La mère la plus dévouée de la planète. Je vous présente… Odette ! [warmly] Odette est une pieuvre des grands fonds, au large de la Californie. Elle vit à mille quatre cents mètres de profondeur, dans le noir, à trois degrés. [deadpan] Le genre d'endroit où personne ne vient sonner.",
-   "duree": 18.918,
+   "texte": "[excited] Et numéro un. La mère la plus dévouée de la planète. Je vous présente… Odette ! [warmly] Odette est une pieuvre des grands fonds, au large de la Californie. Elle vit à mille quatre cents mètres de profondeur, dans le noir, à trois degrés. [deadpan] Le genre d'endroit où personne ne vient sonner. [whispers] Même pas le livreur.",
+   "duree": 20.499,
    "mots": [
     [
      0.116,
@@ -6560,6 +7255,26 @@
      18.088,
      18.454,
      "sonner."
+    ],
+    [
+     18.841,
+     19.11,
+     "Même"
+    ],
+    [
+     19.149,
+     19.37,
+     "pas"
+    ],
+    [
+     19.409,
+     19.582,
+     "le"
+    ],
+    [
+     19.621,
+     20.034,
+     "livreur."
     ]
    ],
    "maquette": true
@@ -6567,8 +7282,8 @@
   "s1_01": {
    "id": "s1_01",
    "section": "s1",
-   "texte": "En mai 2007, des chercheurs pilotent un robot sous-marin dans un canyon de Californie. Ils voient une pieuvre qui s'installe sur un rocher. [amused] Ils la reconnaissent grâce à des cicatrices sur ses bras. Et ils décident de revenir la voir. Souvent.",
-   "duree": 16.16,
+   "texte": "En mai 2007, des chercheurs pilotent un robot sous-marin dans un canyon de Californie. Ils voient une pieuvre qui s'installe sur un rocher. [amused] Ils la reconnaissent grâce à des cicatrices sur ses bras. Et ils décident de revenir la voir. Souvent. [deadpan] Dans les rapports, c'est « la pieuvre du rocher ». Moi, je l'appelle Odette. C'est mon émission.",
+   "duree": 22.266,
    "mots": [
     [
      0.116,
@@ -6774,6 +7489,81 @@
      15.282,
      15.695,
      "Souvent."
+    ],
+    [
+     16.082,
+     16.352,
+     "Dans"
+    ],
+    [
+     16.39,
+     16.612,
+     "les"
+    ],
+    [
+     16.65,
+     17.112,
+     "rapports,"
+    ],
+    [
+     17.305,
+     17.574,
+     "c'est"
+    ],
+    [
+     17.613,
+     17.787,
+     "la"
+    ],
+    [
+     17.825,
+     18.239,
+     "pieuvre"
+    ],
+    [
+     18.277,
+     18.451,
+     "du"
+    ],
+    [
+     18.489,
+     18.855,
+     "rocher"
+    ],
+    [
+     18.893,
+     19.115,
+     "Moi,"
+    ],
+    [
+     19.308,
+     19.482,
+     "je"
+    ],
+    [
+     19.52,
+     19.982,
+     "l'appelle"
+    ],
+    [
+     20.02,
+     20.386,
+     "Odette."
+    ],
+    [
+     20.773,
+     21.042,
+     "C'est"
+    ],
+    [
+     21.081,
+     21.302,
+     "mon"
+    ],
+    [
+     21.341,
+     21.802,
+     "émission."
     ]
    ],
    "maquette": true
@@ -7274,8 +8064,8 @@
   "s1_04": {
    "id": "s1_04",
    "section": "s1",
-   "texte": "[amused] Et pourquoi si longtemps ? Parce qu'au froid, tout va très lentement. Les bébés ont eu le temps de grandir énormément dans leur œuf. Ils sortent déjà prêts, comme de petits adultes. [chuckles] Les bébés d'Odette n'ont pas besoin d'apprendre à marcher. Ils savent déjà tout faire.",
-   "duree": 17.595,
+   "texte": "[amused] Et pourquoi si longtemps ? Parce qu'au froid, tout va très lentement. Les bébés ont eu le temps de grandir énormément dans leur œuf. Ils sortent déjà prêts, comme de petits adultes. [chuckles] Les bébés d'Odette n'ont pas besoin d'apprendre à marcher. Ils savent déjà tout faire. [sarcastic] Pas de crise d'ado, pas de chambre à ranger. Le rêve de tous les parents.",
+   "duree": 22.827,
    "mots": [
     [
      0.116,
@@ -7501,6 +8291,81 @@
      16.813,
      17.13,
      "faire."
+    ],
+    [
+     17.517,
+     17.739,
+     "Pas"
+    ],
+    [
+     17.777,
+     17.951,
+     "de"
+    ],
+    [
+     17.989,
+     18.307,
+     "crise"
+    ],
+    [
+     18.345,
+     18.615,
+     "d'ado,"
+    ],
+    [
+     18.808,
+     19.03,
+     "pas"
+    ],
+    [
+     19.068,
+     19.242,
+     "de"
+    ],
+    [
+     19.28,
+     19.694,
+     "chambre"
+    ],
+    [
+     19.732,
+     19.858,
+     "à"
+    ],
+    [
+     19.896,
+     20.262,
+     "ranger."
+    ],
+    [
+     20.649,
+     20.822,
+     "Le"
+    ],
+    [
+     20.861,
+     21.13,
+     "rêve"
+    ],
+    [
+     21.169,
+     21.342,
+     "de"
+    ],
+    [
+     21.381,
+     21.65,
+     "tous"
+    ],
+    [
+     21.689,
+     21.91,
+     "les"
+    ],
+    [
+     21.949,
+     22.362,
+     "parents."
     ]
    ],
    "maquette": true
@@ -7737,8 +8602,8 @@
   "sconclusion_00": {
    "id": "sconclusion_00",
    "section": "sconclusion",
-   "texte": "[amused] Alors, récapitulons. Brigitte a pondu un œuf de la taille d'un enfant de quatre ans. Sabine donne sa peau à manger. Pascale élève ses bébés dans son dos. [chuckles] Marcel a couvé deux mois dans le blizzard sans manger. Hippolyte est un papa enceint. Et Odette a gardé ses œufs pendant quatre ans et demi.",
-   "duree": 20.189,
+   "texte": "[amused] Alors, récapitulons. Brigitte a pondu un œuf de la taille d'un enfant de quatre ans. Sabine donne sa peau à manger. Pascale élève ses bébés dans son dos. [chuckles] Marcel a couvé deux mois dans le blizzard sans manger. Hippolyte est un papa enceint. Et Odette a gardé ses œufs pendant quatre ans et demi. [deadpan] Et moi, j'ai oublié l'anniversaire de ma mère. Deux fois.",
+   "duree": 24.265,
    "mots": [
     [
      0.116,
@@ -8009,6 +8874,56 @@
      19.455,
      19.725,
      "demi."
+    ],
+    [
+     20.112,
+     20.285,
+     "Et"
+    ],
+    [
+     20.324,
+     20.545,
+     "moi,"
+    ],
+    [
+     20.739,
+     20.96,
+     "j'ai"
+    ],
+    [
+     20.999,
+     21.364,
+     "oublié"
+    ],
+    [
+     21.403,
+     22.104,
+     "l'anniversaire"
+    ],
+    [
+     22.143,
+     22.316,
+     "de"
+    ],
+    [
+     22.355,
+     22.528,
+     "ma"
+    ],
+    [
+     22.567,
+     22.836,
+     "mère."
+    ],
+    [
+     23.223,
+     23.492,
+     "Deux"
+    ],
+    [
+     23.531,
+     23.8,
+     "fois."
     ]
    ],
    "maquette": true

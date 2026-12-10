@@ -34,9 +34,9 @@ Légende :
 🎬 La boîte à musique grince et s'arrête. Une jauge de têtes de mort se remplit, de un à cinq. Sous la grenouille, une étiquette rouge : « DANGER ».
 🎵 Accord grave, coup de gong.
 
-🗨️ [amused] Elle, c'est Dorothée. [chuckles] Elle n'a pas de crocs, pas de griffes, pas de dard. Elle n'a même pas besoin de bouger. Sa peau est si toxique qu'elle pourrait tuer une dizaine d'humains adultes.
+🗨️ [amused] Elle, c'est Dorothée. [chuckles] Elle n'a pas de crocs, pas de griffes, pas de dard. Elle n'a même pas besoin de bouger. Sa peau est si toxique qu'elle pourrait tuer une dizaine d'humains adultes. [deadpan] Elle se contente d'exister. Et c'est déjà beaucoup trop.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus toxiques de la planète. Et je vous préviens, les plus dangereux ne sont pas ceux qui ont l'air méchants. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs.
+🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus toxiques de la planète. Et je vous préviens, les plus dangereux ne sont pas ceux qui ont l'air méchants. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs. [whispers] Pendant cet épisode, ne léchez pas votre écran. On ne sait jamais.
 
 ---
 
@@ -50,11 +50,11 @@ Légende :
 
 🎬 Laurent lève les bras au-dessus de la tête. Sur un écran de téléphone, une vidéo « trop mignon, il veut des chatouilles ! », avec des cœurs. Un gros « FAUX » tombe dessus.
 
-🗨️ Sur internet, on voit des vidéos de loris qui lèvent les bras. Tout le monde croit qu'ils demandent des chatouilles. [sarcastic] En fait, Laurent n'a pas envie de chatouilles. Il a peur. Et il se prépare à mordre.
+🗨️ Sur internet, on voit des vidéos de loris qui lèvent les bras. Tout le monde croit qu'ils demandent des chatouilles. [sarcastic] En fait, Laurent n'a pas envie de chatouilles. Il a peur. Et il se prépare à mordre. [deadpan] Il ne veut pas un câlin. Il veut que tu partes. Comme mon chat.
 
 🎬 Gros plan : sous le bras de Laurent, au creux du coude, une petite glande qui brille. Laurent lèche son coude, puis montre les dents.
 
-🗨️ Parce que Laurent a un secret. Au creux de son coude, il a une glande qui fabrique une huile. Quand il se sent menacé, il lèche son coude… [chuckles] et l'huile se mélange à sa salive. Ça devient du venin. [deadpan] Laurent est l'un des seuls primates venimeux du monde. Le seul animal qui doit se lécher le coude pour être dangereux.
+🗨️ Parce que Laurent a un secret. Au creux de son coude, il a une glande qui fabrique une huile. Quand il se sent menacé, il lèche son coude… [chuckles] et l'huile se mélange à sa salive. Ça devient du venin. [deadpan] Laurent est l'un des seuls primates venimeux du monde. Le seul animal qui doit se lécher le coude pour être dangereux. [whispers] Essaie de te lécher le coude. Voilà. Tu vois pourquoi c'est impressionnant.
 
 🎬 Deux loris se disputent une branche. Morsure. L'autre repart avec un pansement géant.
 
@@ -70,7 +70,7 @@ Légende :
 🎵 Musique d'oiseau innocent, flûte.
 🏷️ **N°5 · PIERROT** — pitohui bicolore · Nouvelle-Guinée · *Plumes toxiques* · ☠☠☠
 
-🗨️ [amused] Numéro cinq. Voici Pierrot. … Pierrot est un pitohui, un oiseau de Nouvelle-Guinée. Orange et noir, la taille d'un merle. [deadpan] Il chante bien, il est joli, et il est toxique. Ce qui, chez un oiseau, est très rare.
+🗨️ [amused] Numéro cinq. Voici Pierrot. … Pierrot est un pitohui, un oiseau de Nouvelle-Guinée. Orange et noir, la taille d'un merle. [deadpan] Il chante bien, il est joli, et il est toxique. Ce qui, chez un oiseau, est très rare. [deadpan] Le seul oiseau qu'on ne peut pas mettre dans un dessin animé pour enfants. Enfin… à part ici.
 
 🎬 Un jeune chercheur, une loutre avec un chapeau d'explorateur, démêle Pierrot d'un filet. Pierrot lui griffe la main. La loutre met son doigt dans sa bouche. Ses lèvres deviennent rouges et piquent.
 
@@ -78,11 +78,11 @@ Légende :
 
 🎬 Une plume de Pierrot sous une loupe, avec une étiquette « BATRACHOTOXINE ». À côté, une petite grenouille jaune qui fait coucou : Dorothée.
 
-🗨️ [dramatic] Ses plumes et sa peau contiennent un poison très puissant. Le même genre de poison que celui des grenouilles les plus toxiques du monde. [amused] Où est-ce qu'il le trouve ? Sans doute dans de petits coléoptères qu'il mange. Pierrot ne fabrique pas son poison. Il le collectionne.
+🗨️ [dramatic] Ses plumes et sa peau contiennent un poison très puissant. Le même genre de poison que celui des grenouilles les plus toxiques du monde. [amused] Où est-ce qu'il le trouve ? Sans doute dans de petits coléoptères qu'il mange. Pierrot ne fabrique pas son poison. Il le collectionne. [sarcastic] Comme des timbres. Mais des timbres qui piquent.
 
 🎬 Un villageois, un sanglier avec un panier, regarde Pierrot et fait la grimace. Une étiquette : « OISEAU POUBELLE ».
 
-🗨️ [chuckles] Et les habitants de Nouvelle-Guinée le savaient depuis toujours. Ils appellent cet oiseau « l'oiseau poubelle », parce qu'il a mauvais goût. [deadpan] Les scientifiques ont mis des siècles à comprendre ce que tout le village savait déjà.
+🗨️ [chuckles] Et les habitants de Nouvelle-Guinée le savaient depuis toujours. Ils appellent cet oiseau « l'oiseau poubelle », parce qu'il a mauvais goût. [deadpan] Les scientifiques ont mis des siècles à comprendre ce que tout le village savait déjà. [deadpan] Désolé, Pierrot. Le village a parlé.
 
 🗨️ [warmly] Pierrot n'est pas assez toxique pour tuer quelqu'un qui le touche. Mais ses plumes piquent, et il a un goût atroce. [sarcastic] Les serpents et les rapaces qui essaient de le manger ne recommencent pas. Pierrot n'est pas dangereux. Il est juste immangeable. Comme certains gâteaux d'anniversaire.
 
@@ -94,7 +94,7 @@ Légende :
 🎵 Musique de cirque un peu bancale.
 🏷️ **N°4 · PATRICE** — ornithorynque · Australie · *Éperon venimeux* · ☠☠☠
 
-🗨️ [amused] Numéro quatre. Je vous présente Patrice. … Patrice est un ornithorynque. Un bec de canard, une queue de castor, des pattes palmées et de la fourrure. [deadpan] Quand les premiers savants européens l'ont vu, ils ont cru à une farce. Quelqu'un avait cousu un canard sur une peluche.
+🗨️ [amused] Numéro quatre. Je vous présente Patrice. … Patrice est un ornithorynque. Un bec de canard, une queue de castor, des pattes palmées et de la fourrure. [deadpan] Quand les premiers savants européens l'ont vu, ils ont cru à une farce. Quelqu'un avait cousu un canard sur une peluche. [sarcastic] Honnêtement, je les comprends. Moi aussi, je crois encore que c'est une farce.
 
 🎬 Un œuf blanc apparaît, avec un panneau « MAMMIFÈRE ». Patrice hausse les épaules.
 
@@ -102,15 +102,15 @@ Légende :
 
 🎬 Gros plan sur la patte arrière de Patrice : un petit éperon pointu, comme une épine. Une goutte brille au bout.
 
-🗨️ Mais regardez ses pattes arrière. Les mâles ont un éperon, une petite épine pointue. Et cette épine est reliée à une glande à venin. [dramatic] Patrice est l'un des très rares mammifères venimeux.
+🗨️ Mais regardez ses pattes arrière. Les mâles ont un éperon, une petite épine pointue. Et cette épine est reliée à une glande à venin. [dramatic] Patrice est l'un des très rares mammifères venimeux. [deadpan] Pour résumer : il pond, il a un bec, et il est venimeux. Il a fait ses courses sans liste.
 
 🎬 Une jauge de douleur explose. Une boîte de médicaments « contre la douleur » ne fait rien : la jauge reste au maximum. Un calendrier défile, des semaines.
 
-🗨️ [dramatic] Le venin ne tue pas un humain. Mais la douleur est terrible. Elle peut durer des jours, et parfois des semaines. [deadpan] Et même les médicaments les plus forts contre la douleur ne marchent pas très bien dessus.
+🗨️ [dramatic] Le venin ne tue pas un humain. Mais la douleur est terrible. Elle peut durer des jours, et parfois des semaines. [deadpan] Et même les médicaments les plus forts contre la douleur ne marchent pas très bien dessus. [whispers] Même les médecins disent : « Ah, un ornithorynque ? Bon courage. »
 
 🎬 Deux ornithorynques mâles se poursuivent dans l'eau, éperons en avant. Des petits cœurs flottent autour d'une femelle.
 
-🗨️ [amused] Pourquoi un mâle aurait-il du venin ? Parce que Patrice en fabrique surtout pendant la saison des amours. Il s'en sert contre les autres mâles, pour garder son territoire. [sarcastic] Patrice ne se bat pas pour manger. Il se bat pour avoir une copine.
+🗨️ [amused] Pourquoi un mâle aurait-il du venin ? Parce que Patrice en fabrique surtout pendant la saison des amours. Il s'en sert contre les autres mâles, pour garder son territoire. [sarcastic] Patrice ne se bat pas pour manger. Il se bat pour avoir une copine. [sarcastic] Draguer à coups de pied empoisonnés. Ne faites pas ça chez vous.
 
 🗨️ [warmly] Patrice est timide, il vit la nuit, et il ne va pas t'attaquer. Mais si un jour tu trouves un ornithorynque mâle… [chuckles] admire son bec. Prends une photo. Et laisse ses pattes tranquilles.
 
@@ -122,15 +122,15 @@ Légende :
 🎵 Musique de western, harmonica.
 🏷️ **N°3 · BERTRAND** — coléoptère bombardier · Japon et Corée · *Jet bouillant* · ☠☠
 
-🗨️ [amused] Numéro trois. Voici Bertrand. … Bertrand est un coléoptère bombardier. Deux centimètres, orange et noir. [deadpan] Il a l'air d'un scarabée normal. C'est son plus gros mensonge.
+🗨️ [amused] Numéro trois. Voici Bertrand. … Bertrand est un coléoptère bombardier. Deux centimètres, orange et noir. [deadpan] Il a l'air d'un scarabée normal. C'est son plus gros mensonge. [sarcastic] Bertrand, c'est un scarabée avec un canon dans le derrière. Je n'ai pas de façon plus élégante de le dire.
 
 🎬 Coupe du derrière de Bertrand : deux réservoirs, une petite chambre de mélange. Des bulles. Un compte à rebours.
 
-🗨️ Dans son derrière, Bertrand a deux réservoirs. Dans l'un, il garde deux produits chimiques. Dans l'autre, des enzymes. [chuckles] Quand il a peur, il mélange tout ça dans une petite chambre… et ça explose.
+🗨️ Dans son derrière, Bertrand a deux réservoirs. Dans l'un, il garde deux produits chimiques. Dans l'autre, des enzymes. [chuckles] Quand il a peur, il mélange tout ça dans une petite chambre… et ça explose. [deadpan] Oui. Ça explose. Par là. Non, ne visualisez pas.
 
 🎬 *PSCHHHT.* Un jet brûlant sort de son derrière, en rafale. Un thermomètre grimpe : « 100 °C ». Une fourmi s'enfuit en toussant.
 
-🗨️ [dramatic] Le jet sort à environ cent degrés. La température de l'eau qui bout. Et il ne sort pas d'un coup : il sort en centaines de petites explosions par seconde, comme une mitraillette. [amused] Et Bertrand peut viser. Il tourne le bout de son ventre dans toutes les directions.
+🗨️ [dramatic] Le jet sort à environ cent degrés. La température de l'eau qui bout. Et il ne sort pas d'un coup : il sort en centaines de petites explosions par seconde, comme une mitraillette. [amused] Et Bertrand peut viser. Il tourne le bout de son ventre dans toutes les directions. [whispers] Le seul insecte avec un mode rafale.
 
 🎬 Le crapaud gobe Bertrand. Silence. Le crapaud fait une drôle de tête. Dans son ventre, on entend des petits « pouf ».
 
@@ -148,19 +148,19 @@ Légende :
 🎵 Musique de plage, ukulélé.
 🏷️ **N°2 · CORINNE** — cône géographique · océans Indien et Pacifique · *Harpon* · ☠☠☠☠
 
-🗨️ [amused] Numéro deux. Je vous présente Corinne. … Corinne est un escargot de mer. Une belle coquille, avec des motifs comme une vieille carte du monde. [deadpan] Le genre de coquillage qu'on a envie de ramasser. C'est exactement le problème.
+🗨️ [amused] Numéro deux. Je vous présente Corinne. … Corinne est un escargot de mer. Une belle coquille, avec des motifs comme une vieille carte du monde. [deadpan] Le genre de coquillage qu'on a envie de ramasser. C'est exactement le problème. [deadpan] À cause d'elle, je ne ramasse plus rien sur la plage. Même pas mes clés.
 
 🎬 Corinne se déplace lentement. Le compteur de vitesse indique « 0,01 km/h ». Un poisson passe, rapide, en se moquant.
 
-🗨️ Corinne est un escargot. Elle est lente. Très lente. [sarcastic] Et elle mange… des poissons. Des poissons qui nagent beaucoup plus vite qu'elle. Sur le papier, Corinne devrait mourir de faim.
+🗨️ Corinne est un escargot. Elle est lente. Très lente. [sarcastic] Et elle mange… des poissons. Des poissons qui nagent beaucoup plus vite qu'elle. Sur le papier, Corinne devrait mourir de faim. [sarcastic] Un escargot qui chasse le poisson. C'est une tortue qui veut attraper un train.
 
 🎬 La nuit. Corinne ouvre une grande bouche en forme d'entonnoir, comme un filet. Un nuage invisible flotte vers un petit groupe de poissons, qui deviennent tout mous, les yeux en spirale.
 
-🗨️ [dramatic] Alors Corinne triche. La nuit, elle s'approche des poissons endormis et elle libère dans l'eau un mélange chimique. Dedans, il y a de l'insuline : ça fait chuter le sucre dans le sang des poissons. [amused] Les poissons deviennent tout mous, tout lents. Corinne ouvre sa bouche comme un filet… et elle les avale.
+🗨️ [dramatic] Alors Corinne triche. La nuit, elle s'approche des poissons endormis et elle libère dans l'eau un mélange chimique. Dedans, il y a de l'insuline : ça fait chuter le sucre dans le sang des poissons. [amused] Les poissons deviennent tout mous, tout lents. Corinne ouvre sa bouche comme un filet… et elle les avale. [deadpan] Elle endort ses proies. Comme certains narrateurs. Je ne citerai personne.
 
 🎬 Gros plan au ralenti : une dent creuse, en forme de harpon, sort de la bouche de Corinne et se plante dans un poisson.
 
-🗨️ Et si un poisson résiste, Corinne a un harpon. Une dent creuse, pointue, qu'elle plante dans sa proie pour y injecter son venin. [dramatic] Ce venin est l'un des plus puissants de la mer. Il paralyse en quelques secondes.
+🗨️ Et si un poisson résiste, Corinne a un harpon. Une dent creuse, pointue, qu'elle plante dans sa proie pour y injecter son venin. [dramatic] Ce venin est l'un des plus puissants de la mer. Il paralyse en quelques secondes. [whispers] Celui qui a dessiné la nature, ce jour-là, il s'ennuyait.
 
 🎬 Une main de collectionneur, une patte de raton laveur, approche du coquillage. Un gros « STOP » rouge. Le raton laveur recule doucement.
 
@@ -176,7 +176,7 @@ Légende :
 🎵 Musique de film d'horreur… jouée au xylophone.
 🏷️ **N°1 · DOROTHÉE** — grenouille dorée · forêts de Colombie · *Peau mortelle* · ☠☠☠☠☠
 
-🗨️ [excited] Et numéro un. La plus dangereuse de l'épisode. Je vous présente… Dorothée ! [amused] Dorothée est une grenouille dorée, de la forêt de Colombie. Cinq centimètres. [deadpan] On l'appelle aussi « la terrible ». Ce n'est pas un surnom. C'est son vrai nom scientifique.
+🗨️ [excited] Et numéro un. La plus dangereuse de l'épisode. Je vous présente… Dorothée ! [amused] Dorothée est une grenouille dorée, de la forêt de Colombie. Cinq centimètres. [deadpan] On l'appelle aussi « la terrible ». Ce n'est pas un surnom. C'est son vrai nom scientifique. [deadpan] Même les savants n'ont pas osé lui trouver un petit nom mignon.
 
 🎬 Dorothée saute tranquillement en plein jour, sur une feuille bien en vue. Les autres grenouilles se cachent sous les feuilles. Un panneau clignotant au-dessus d'elle : « ATTENTION ».
 
@@ -184,11 +184,11 @@ Légende :
 
 🎬 Une fléchette se fait frotter doucement sur le dos de Dorothée. Une étiquette : « Les Emberá ».
 
-🗨️ [dramatic] Sa peau contient de la batrachotoxine, l'un des poisons naturels les plus puissants connus. Une seule Dorothée en a assez pour tuer une dizaine d'humains. En Colombie, le peuple Emberá frottait la pointe de ses fléchettes de chasse sur le dos de ces grenouilles. [deadpan] Une fléchette, frottée une fois sur Dorothée, pouvait rester mortelle pendant des mois.
+🗨️ [dramatic] Sa peau contient de la batrachotoxine, l'un des poisons naturels les plus puissants connus. Une seule Dorothée en a assez pour tuer une dizaine d'humains. En Colombie, le peuple Emberá frottait la pointe de ses fléchettes de chasse sur le dos de ces grenouilles. [deadpan] Une fléchette, frottée une fois sur Dorothée, pouvait rester mortelle pendant des mois. [whispers] Je répète : on ne lèche pas Dorothée.
 
 🎬 Dorothée mange des fourmis et de petits insectes, un par un, avec une petite serviette autour du cou.
 
-🗨️ Et d'où vient ce poison ? Pas de Dorothée elle-même. [chuckles] Il vient de ce qu'elle mange : des petits insectes de la forêt, qui contiennent les ingrédients du poison. Dorothée les avale, et elle stocke le poison dans sa peau.
+🗨️ Et d'où vient ce poison ? Pas de Dorothée elle-même. [chuckles] Il vient de ce qu'elle mange : des petits insectes de la forêt, qui contiennent les ingrédients du poison. Dorothée les avale, et elle stocke le poison dans sa peau. [sarcastic] Elle n'invente rien, elle recycle. C'est une écolo. Une écolo mortelle.
 
 🎬 Dans un terrarium de zoo, une Dorothée sage mange des grillons. La jauge de têtes de mort se vide. Elle a l'air vexée.
 
@@ -205,7 +205,7 @@ Légende :
 🎬 Une étagère d'armoire à pharmacie, avec six flacons étiquetés. Dans chaque flacon, un animal : Laurent (qui se lèche le coude), Pierrot, Patrice (éperon en avant), Bertrand (qui fume), Corinne, et Dorothée, toute jaune, au centre, dans un flacon plus grand.
 🎵 Thème de la série, version boîte à musique inquiétante.
 
-🗨️ [amused] Alors, récapitulons. Laurent se lèche le coude pour mordre. Pierrot empoisonne ses plumes. Patrice a une épine venimeuse pour séduire. Bertrand tire à cent degrés, même depuis l'intérieur d'un crapaud. [chuckles] Corinne endort les poissons à l'insuline. Et Dorothée peut tuer dix humains… à condition de bien manger.
+🗨️ [amused] Alors, récapitulons. Laurent se lèche le coude pour mordre. Pierrot empoisonne ses plumes. Patrice a une épine venimeuse pour séduire. Bertrand tire à cent degrés, même depuis l'intérieur d'un crapaud. [chuckles] Corinne endort les poissons à l'insuline. Et Dorothée peut tuer dix humains… à condition de bien manger. [deadpan] Et moi, je garde mes gants. Toute la soirée.
 
 🗨️ [warmly] La leçon de l'épisode ? Dans la nature, le poison, c'est rarement pour attaquer. C'est surtout pour qu'on les laisse tranquilles. Quand on est petit, lent ou mignon… il faut bien se défendre.
 

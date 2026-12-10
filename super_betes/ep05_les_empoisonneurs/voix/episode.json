@@ -257,8 +257,8 @@
   "s0_01": {
    "id": "s0_01",
    "section": "s0",
-   "texte": "[amused] Elle, c'est Dorothée. [chuckles] Elle n'a pas de crocs, pas de griffes, pas de dard. Elle n'a même pas besoin de bouger. Sa peau est si toxique qu'elle pourrait tuer une dizaine d'humains adultes.",
-   "duree": 12.649,
+   "texte": "[amused] Elle, c'est Dorothée. [chuckles] Elle n'a pas de crocs, pas de griffes, pas de dard. Elle n'a même pas besoin de bouger. Sa peau est si toxique qu'elle pourrait tuer une dizaine d'humains adultes. [deadpan] Elle se contente d'exister. Et c'est déjà beaucoup trop.",
+   "duree": 16.502,
    "mots": [
     [
      0.116,
@@ -424,6 +424,51 @@
      11.771,
      12.184,
      "adultes."
+    ],
+    [
+     12.571,
+     12.841,
+     "Elle"
+    ],
+    [
+     12.879,
+     13.053,
+     "se"
+    ],
+    [
+     13.091,
+     13.553,
+     "contente"
+    ],
+    [
+     13.591,
+     14.053,
+     "d'exister."
+    ],
+    [
+     14.44,
+     14.613,
+     "Et"
+    ],
+    [
+     14.652,
+     14.921,
+     "c'est"
+    ],
+    [
+     14.96,
+     15.229,
+     "déjà"
+    ],
+    [
+     15.268,
+     15.729,
+     "beaucoup"
+    ],
+    [
+     15.768,
+     16.037,
+     "trop."
     ]
    ],
    "maquette": true
@@ -431,8 +476,8 @@
   "s0_02": {
    "id": "s0_02",
    "section": "s0",
-   "texte": "[sarcastic] Aujourd'hui, on parle des animaux les plus toxiques de la planète. Et je vous préviens, les plus dangereux ne sont pas ceux qui ont l'air méchants. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs.",
-   "duree": 13.345,
+   "texte": "[sarcastic] Aujourd'hui, on parle des animaux les plus toxiques de la planète. Et je vous préviens, les plus dangereux ne sont pas ceux qui ont l'air méchants. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs. [whispers] Pendant cet épisode, ne léchez pas votre écran. On ne sait jamais.",
+   "duree": 18.085,
    "mots": [
     [
      0.116,
@@ -598,6 +643,66 @@
      12.18,
      12.881,
      "Empoisonneurs."
+    ],
+    [
+     13.268,
+     13.681,
+     "Pendant"
+    ],
+    [
+     13.72,
+     13.941,
+     "cet"
+    ],
+    [
+     13.98,
+     14.393,
+     "épisode,"
+    ],
+    [
+     14.587,
+     14.76,
+     "ne"
+    ],
+    [
+     14.799,
+     15.164,
+     "léchez"
+    ],
+    [
+     15.203,
+     15.424,
+     "pas"
+    ],
+    [
+     15.463,
+     15.78,
+     "votre"
+    ],
+    [
+     15.819,
+     16.136,
+     "écran."
+    ],
+    [
+     16.523,
+     16.697,
+     "On"
+    ],
+    [
+     16.735,
+     16.909,
+     "ne"
+    ],
+    [
+     16.948,
+     17.217,
+     "sait"
+    ],
+    [
+     17.256,
+     17.621,
+     "jamais."
     ]
    ],
    "maquette": true
@@ -789,8 +894,8 @@
   "s6_01": {
    "id": "s6_01",
    "section": "s6",
-   "texte": "Sur internet, on voit des vidéos de loris qui lèvent les bras. Tout le monde croit qu'ils demandent des chatouilles. [sarcastic] En fait, Laurent n'a pas envie de chatouilles. Il a peur. Et il se prépare à mordre.",
-   "duree": 14.026,
+   "texte": "Sur internet, on voit des vidéos de loris qui lèvent les bras. Tout le monde croit qu'ils demandent des chatouilles. [sarcastic] En fait, Laurent n'a pas envie de chatouilles. Il a peur. Et il se prépare à mordre. [deadpan] Il ne veut pas un câlin. Il veut que tu partes. Comme mon chat.",
+   "duree": 18.952,
    "mots": [
     [
      0.116,
@@ -976,6 +1081,76 @@
      13.197,
      13.562,
      "mordre."
+    ],
+    [
+     13.949,
+     14.122,
+     "Il"
+    ],
+    [
+     14.161,
+     14.334,
+     "ne"
+    ],
+    [
+     14.373,
+     14.643,
+     "veut"
+    ],
+    [
+     14.681,
+     14.903,
+     "pas"
+    ],
+    [
+     14.941,
+     15.115,
+     "un"
+    ],
+    [
+     15.153,
+     15.471,
+     "câlin."
+    ],
+    [
+     15.858,
+     16.031,
+     "Il"
+    ],
+    [
+     16.07,
+     16.339,
+     "veut"
+    ],
+    [
+     16.378,
+     16.599,
+     "que"
+    ],
+    [
+     16.638,
+     16.811,
+     "tu"
+    ],
+    [
+     16.85,
+     17.215,
+     "partes."
+    ],
+    [
+     17.602,
+     17.92,
+     "Comme"
+    ],
+    [
+     17.958,
+     18.18,
+     "mon"
+    ],
+    [
+     18.218,
+     18.488,
+     "chat."
     ]
    ],
    "maquette": true
@@ -983,8 +1158,8 @@
   "s6_02": {
    "id": "s6_02",
    "section": "s6",
-   "texte": "Parce que Laurent a un secret. Au creux de son coude, il a une glande qui fabrique une huile. Quand il se sent menacé, il lèche son coude… [chuckles] et l'huile se mélange à sa salive. Ça devient du venin. [deadpan] Laurent est l'un des seuls primates venimeux du monde. Le seul animal qui doit se lécher le coude pour être dangereux.",
-   "duree": 21.568,
+   "texte": "Parce que Laurent a un secret. Au creux de son coude, il a une glande qui fabrique une huile. Quand il se sent menacé, il lèche son coude… [chuckles] et l'huile se mélange à sa salive. Ça devient du venin. [deadpan] Laurent est l'un des seuls primates venimeux du monde. Le seul animal qui doit se lécher le coude pour être dangereux. [whispers] Essaie de te lécher le coude. Voilà. Tu vois pourquoi c'est impressionnant.",
+   "duree": 26.886,
    "mots": [
     [
      0.116,
@@ -1285,6 +1460,66 @@
      20.595,
      21.104,
      "dangereux."
+    ],
+    [
+     21.491,
+     21.856,
+     "Essaie"
+    ],
+    [
+     21.895,
+     22.068,
+     "de"
+    ],
+    [
+     22.107,
+     22.28,
+     "te"
+    ],
+    [
+     22.319,
+     22.684,
+     "lécher"
+    ],
+    [
+     22.723,
+     22.896,
+     "le"
+    ],
+    [
+     22.935,
+     23.253,
+     "coude."
+    ],
+    [
+     23.64,
+     23.957,
+     "Voilà."
+    ],
+    [
+     24.344,
+     24.517,
+     "Tu"
+    ],
+    [
+     24.556,
+     24.825,
+     "vois"
+    ],
+    [
+     24.864,
+     25.325,
+     "pourquoi"
+    ],
+    [
+     25.364,
+     25.633,
+     "c'est"
+    ],
+    [
+     25.672,
+     26.421,
+     "impressionnant."
     ]
    ],
    "maquette": true
@@ -1790,8 +2025,8 @@
   "s5_00": {
    "id": "s5_00",
    "section": "s5",
-   "texte": "[amused] Numéro cinq. Voici Pierrot. … Pierrot est un pitohui, un oiseau de Nouvelle-Guinée. Orange et noir, la taille d'un merle. [deadpan] Il chante bien, il est joli, et il est toxique. Ce qui, chez un oiseau, est très rare.",
-   "duree": 15.381,
+   "texte": "[amused] Numéro cinq. Voici Pierrot. … Pierrot est un pitohui, un oiseau de Nouvelle-Guinée. Orange et noir, la taille d'un merle. [deadpan] Il chante bien, il est joli, et il est toxique. Ce qui, chez un oiseau, est très rare. [deadpan] Le seul oiseau qu'on ne peut pas mettre dans un dessin animé pour enfants. Enfin… à part ici.",
+   "duree": 21.971,
    "mots": [
     [
      0.116,
@@ -1977,6 +2212,96 @@
      14.647,
      14.917,
      "rare."
+    ],
+    [
+     15.304,
+     15.477,
+     "Le"
+    ],
+    [
+     15.516,
+     15.785,
+     "seul"
+    ],
+    [
+     15.824,
+     16.189,
+     "oiseau"
+    ],
+    [
+     16.228,
+     16.497,
+     "qu'on"
+    ],
+    [
+     16.536,
+     16.709,
+     "ne"
+    ],
+    [
+     16.748,
+     17.017,
+     "peut"
+    ],
+    [
+     17.056,
+     17.277,
+     "pas"
+    ],
+    [
+     17.316,
+     17.681,
+     "mettre"
+    ],
+    [
+     17.72,
+     17.989,
+     "dans"
+    ],
+    [
+     18.028,
+     18.201,
+     "un"
+    ],
+    [
+     18.24,
+     18.605,
+     "dessin"
+    ],
+    [
+     18.644,
+     18.961,
+     "animé"
+    ],
+    [
+     19.0,
+     19.27,
+     "pour"
+    ],
+    [
+     19.308,
+     19.722,
+     "enfants."
+    ],
+    [
+     20.109,
+     20.426,
+     "Enfin…"
+    ],
+    [
+     20.813,
+     20.938,
+     "à"
+    ],
+    [
+     20.977,
+     21.246,
+     "part"
+    ],
+    [
+     21.285,
+     21.506,
+     "ici."
     ]
    ],
    "maquette": true
@@ -2263,8 +2588,8 @@
   "s5_02": {
    "id": "s5_02",
    "section": "s5",
-   "texte": "[dramatic] Ses plumes et sa peau contiennent un poison très puissant. Le même genre de poison que celui des grenouilles les plus toxiques du monde. [amused] Où est-ce qu'il le trouve ? Sans doute dans de petits coléoptères qu'il mange. Pierrot ne fabrique pas son poison. Il le collectionne.",
-   "duree": 17.641,
+   "texte": "[dramatic] Ses plumes et sa peau contiennent un poison très puissant. Le même genre de poison que celui des grenouilles les plus toxiques du monde. [amused] Où est-ce qu'il le trouve ? Sans doute dans de petits coléoptères qu'il mange. Pierrot ne fabrique pas son poison. Il le collectionne. [sarcastic] Comme des timbres. Mais des timbres qui piquent.",
+   "duree": 21.138,
    "mots": [
     [
      0.116,
@@ -2495,6 +2820,46 @@
      16.523,
      17.177,
      "collectionne."
+    ],
+    [
+     17.564,
+     17.881,
+     "Comme"
+    ],
+    [
+     17.92,
+     18.141,
+     "des"
+    ],
+    [
+     18.18,
+     18.593,
+     "timbres."
+    ],
+    [
+     18.98,
+     19.249,
+     "Mais"
+    ],
+    [
+     19.288,
+     19.509,
+     "des"
+    ],
+    [
+     19.548,
+     19.961,
+     "timbres"
+    ],
+    [
+     20.0,
+     20.222,
+     "qui"
+    ],
+    [
+     20.26,
+     20.674,
+     "piquent."
     ]
    ],
    "maquette": true
@@ -2502,8 +2867,8 @@
   "s5_03": {
    "id": "s5_03",
    "section": "s5",
-   "texte": "[chuckles] Et les habitants de Nouvelle-Guinée le savaient depuis toujours. Ils appellent cet oiseau « l'oiseau poubelle », parce qu'il a mauvais goût. [deadpan] Les scientifiques ont mis des siècles à comprendre ce que tout le village savait déjà.",
-   "duree": 14.036,
+   "texte": "[chuckles] Et les habitants de Nouvelle-Guinée le savaient depuis toujours. Ils appellent cet oiseau « l'oiseau poubelle », parce qu'il a mauvais goût. [deadpan] Les scientifiques ont mis des siècles à comprendre ce que tout le village savait déjà. [deadpan] Désolé, Pierrot. Le village a parlé.",
+   "duree": 16.927,
    "mots": [
     [
      0.116,
@@ -2679,6 +3044,36 @@
      13.302,
      13.571,
      "déjà."
+    ],
+    [
+     13.958,
+     14.324,
+     "Désolé,"
+    ],
+    [
+     14.517,
+     14.93,
+     "Pierrot."
+    ],
+    [
+     15.317,
+     15.491,
+     "Le"
+    ],
+    [
+     15.53,
+     15.943,
+     "village"
+    ],
+    [
+     15.982,
+     16.107,
+     "a"
+    ],
+    [
+     16.146,
+     16.463,
+     "parlé."
     ]
    ],
    "maquette": true
@@ -2925,8 +3320,8 @@
   "s4_00": {
    "id": "s4_00",
    "section": "s4",
-   "texte": "[amused] Numéro quatre. Je vous présente Patrice. … Patrice est un ornithorynque. Un bec de canard, une queue de castor, des pattes palmées et de la fourrure. [deadpan] Quand les premiers savants européens l'ont vu, ils ont cru à une farce. Quelqu'un avait cousu un canard sur une peluche.",
-   "duree": 18.649,
+   "texte": "[amused] Numéro quatre. Je vous présente Patrice. … Patrice est un ornithorynque. Un bec de canard, une queue de castor, des pattes palmées et de la fourrure. [deadpan] Quand les premiers savants européens l'ont vu, ils ont cru à une farce. Quelqu'un avait cousu un canard sur une peluche. [sarcastic] Honnêtement, je les comprends. Moi aussi, je crois encore que c'est une farce.",
+   "duree": 24.092,
    "mots": [
     [
      0.116,
@@ -3157,6 +3552,71 @@
      17.771,
      18.184,
      "peluche."
+    ],
+    [
+     18.571,
+     19.177,
+     "Honnêtement,"
+    ],
+    [
+     19.37,
+     19.543,
+     "je"
+    ],
+    [
+     19.582,
+     19.804,
+     "les"
+    ],
+    [
+     19.842,
+     20.352,
+     "comprends."
+    ],
+    [
+     20.739,
+     20.96,
+     "Moi"
+    ],
+    [
+     20.999,
+     21.316,
+     "aussi,"
+    ],
+    [
+     21.509,
+     21.683,
+     "je"
+    ],
+    [
+     21.722,
+     22.039,
+     "crois"
+    ],
+    [
+     22.078,
+     22.443,
+     "encore"
+    ],
+    [
+     22.482,
+     22.703,
+     "que"
+    ],
+    [
+     22.742,
+     23.011,
+     "c'est"
+    ],
+    [
+     23.05,
+     23.271,
+     "une"
+    ],
+    [
+     23.31,
+     23.627,
+     "farce."
     ]
    ],
    "maquette": true
@@ -3383,8 +3843,8 @@
   "s4_02": {
    "id": "s4_02",
    "section": "s4",
-   "texte": "Mais regardez ses pattes arrière. Les mâles ont un éperon, une petite épine pointue. Et cette épine est reliée à une glande à venin. [dramatic] Patrice est l'un des très rares mammifères venimeux.",
-   "duree": 12.559,
+   "texte": "Mais regardez ses pattes arrière. Les mâles ont un éperon, une petite épine pointue. Et cette épine est reliée à une glande à venin. [dramatic] Patrice est l'un des très rares mammifères venimeux. [deadpan] Pour résumer : il pond, il a un bec, et il est venimeux. Il a fait ses courses sans liste.",
+   "duree": 18.938,
    "mots": [
     [
      0.116,
@@ -3545,6 +4005,101 @@
      11.633,
      12.095,
      "venimeux."
+    ],
+    [
+     12.482,
+     12.751,
+     "Pour"
+    ],
+    [
+     12.79,
+     13.203,
+     "résumer"
+    ],
+    [
+     13.242,
+     13.415,
+     "il"
+    ],
+    [
+     13.454,
+     13.723,
+     "pond,"
+    ],
+    [
+     13.917,
+     14.09,
+     "il"
+    ],
+    [
+     14.129,
+     14.254,
+     "a"
+    ],
+    [
+     14.293,
+     14.466,
+     "un"
+    ],
+    [
+     14.505,
+     14.726,
+     "bec,"
+    ],
+    [
+     14.92,
+     15.093,
+     "et"
+    ],
+    [
+     15.132,
+     15.305,
+     "il"
+    ],
+    [
+     15.344,
+     15.565,
+     "est"
+    ],
+    [
+     15.604,
+     16.065,
+     "venimeux."
+    ],
+    [
+     16.452,
+     16.626,
+     "Il"
+    ],
+    [
+     16.664,
+     16.79,
+     "a"
+    ],
+    [
+     16.828,
+     17.098,
+     "fait"
+    ],
+    [
+     17.136,
+     17.358,
+     "ses"
+    ],
+    [
+     17.396,
+     17.81,
+     "courses"
+    ],
+    [
+     17.848,
+     18.118,
+     "sans"
+    ],
+    [
+     18.156,
+     18.474,
+     "liste."
     ]
    ],
    "maquette": true
@@ -3552,8 +4107,8 @@
   "s4_03": {
    "id": "s4_03",
    "section": "s4",
-   "texte": "[dramatic] Le venin ne tue pas un humain. Mais la douleur est terrible. Elle peut durer des jours, et parfois des semaines. [deadpan] Et même les médicaments les plus forts contre la douleur ne marchent pas très bien dessus.",
-   "duree": 13.811,
+   "texte": "[dramatic] Le venin ne tue pas un humain. Mais la douleur est terrible. Elle peut durer des jours, et parfois des semaines. [deadpan] Et même les médicaments les plus forts contre la douleur ne marchent pas très bien dessus. [whispers] Même les médecins disent : « Ah, un ornithorynque ? Bon courage. »",
+   "duree": 17.663,
    "mots": [
     [
      0.116,
@@ -3739,6 +4294,51 @@
      12.982,
      13.347,
      "dessus."
+    ],
+    [
+     13.734,
+     14.003,
+     "Même"
+    ],
+    [
+     14.042,
+     14.263,
+     "les"
+    ],
+    [
+     14.302,
+     14.763,
+     "médecins"
+    ],
+    [
+     14.802,
+     15.167,
+     "disent"
+    ],
+    [
+     15.206,
+     15.379,
+     "Ah,"
+    ],
+    [
+     15.573,
+     15.746,
+     "un"
+    ],
+    [
+     15.785,
+     16.486,
+     "ornithorynque"
+    ],
+    [
+     16.525,
+     16.746,
+     "Bon"
+    ],
+    [
+     16.785,
+     17.198,
+     "courage."
     ]
    ],
    "maquette": true
@@ -3746,8 +4346,8 @@
   "s4_04": {
    "id": "s4_04",
    "section": "s4",
-   "texte": "[amused] Pourquoi un mâle aurait-il du venin ? Parce que Patrice en fabrique surtout pendant la saison des amours. Il s'en sert contre les autres mâles, pour garder son territoire. [sarcastic] Patrice ne se bat pas pour manger. Il se bat pour avoir une copine.",
-   "duree": 15.687,
+   "texte": "[amused] Pourquoi un mâle aurait-il du venin ? Parce que Patrice en fabrique surtout pendant la saison des amours. Il s'en sert contre les autres mâles, pour garder son territoire. [sarcastic] Patrice ne se bat pas pour manger. Il se bat pour avoir une copine. [sarcastic] Draguer à coups de pied empoisonnés. Ne faites pas ça chez vous.",
+   "duree": 20.225,
    "mots": [
     [
      0.116,
@@ -3958,6 +4558,66 @@
      14.858,
      15.223,
      "copine."
+    ],
+    [
+     15.61,
+     16.023,
+     "Draguer"
+    ],
+    [
+     16.062,
+     16.187,
+     "à"
+    ],
+    [
+     16.226,
+     16.543,
+     "coups"
+    ],
+    [
+     16.582,
+     16.756,
+     "de"
+    ],
+    [
+     16.794,
+     17.064,
+     "pied"
+    ],
+    [
+     17.102,
+     17.708,
+     "empoisonnés."
+    ],
+    [
+     18.095,
+     18.268,
+     "Ne"
+    ],
+    [
+     18.307,
+     18.672,
+     "faites"
+    ],
+    [
+     18.711,
+     18.932,
+     "pas"
+    ],
+    [
+     18.971,
+     19.144,
+     "ça"
+    ],
+    [
+     19.183,
+     19.452,
+     "chez"
+    ],
+    [
+     19.491,
+     19.76,
+     "vous."
     ]
    ],
    "maquette": true
@@ -4139,8 +4799,8 @@
   "s3_00": {
    "id": "s3_00",
    "section": "s3",
-   "texte": "[amused] Numéro trois. Voici Bertrand. … Bertrand est un coléoptère bombardier. Deux centimètres, orange et noir. [deadpan] Il a l'air d'un scarabée normal. C'est son plus gros mensonge.",
-   "duree": 12.014,
+   "texte": "[amused] Numéro trois. Voici Bertrand. … Bertrand est un coléoptère bombardier. Deux centimètres, orange et noir. [deadpan] Il a l'air d'un scarabée normal. C'est son plus gros mensonge. [sarcastic] Bertrand, c'est un scarabée avec un canon dans le derrière. Je n'ai pas de façon plus élégante de le dire.",
+   "duree": 19.122,
    "mots": [
     [
      0.116,
@@ -4266,6 +4926,106 @@
      11.088,
      11.55,
      "mensonge."
+    ],
+    [
+     11.937,
+     12.398,
+     "Bertrand,"
+    ],
+    [
+     12.591,
+     12.861,
+     "c'est"
+    ],
+    [
+     12.899,
+     13.073,
+     "un"
+    ],
+    [
+     13.112,
+     13.573,
+     "scarabée"
+    ],
+    [
+     13.612,
+     13.881,
+     "avec"
+    ],
+    [
+     13.92,
+     14.093,
+     "un"
+    ],
+    [
+     14.132,
+     14.449,
+     "canon"
+    ],
+    [
+     14.488,
+     14.757,
+     "dans"
+    ],
+    [
+     14.796,
+     14.969,
+     "le"
+    ],
+    [
+     15.008,
+     15.469,
+     "derrière."
+    ],
+    [
+     15.856,
+     16.03,
+     "Je"
+    ],
+    [
+     16.068,
+     16.29,
+     "n'ai"
+    ],
+    [
+     16.328,
+     16.55,
+     "pas"
+    ],
+    [
+     16.588,
+     16.762,
+     "de"
+    ],
+    [
+     16.8,
+     17.118,
+     "façon"
+    ],
+    [
+     17.156,
+     17.426,
+     "plus"
+    ],
+    [
+     17.465,
+     17.926,
+     "élégante"
+    ],
+    [
+     17.965,
+     18.138,
+     "de"
+    ],
+    [
+     18.177,
+     18.35,
+     "le"
+    ],
+    [
+     18.389,
+     18.658,
+     "dire."
     ]
    ],
    "maquette": true
@@ -4273,8 +5033,8 @@
   "s3_01": {
    "id": "s3_01",
    "section": "s3",
-   "texte": "Dans son derrière, Bertrand a deux réservoirs. Dans l'un, il garde deux produits chimiques. Dans l'autre, des enzymes. [chuckles] Quand il a peur, il mélange tout ça dans une petite chambre… et ça explose.",
-   "duree": 13.632,
+   "texte": "Dans son derrière, Bertrand a deux réservoirs. Dans l'un, il garde deux produits chimiques. Dans l'autre, des enzymes. [chuckles] Quand il a peur, il mélange tout ça dans une petite chambre… et ça explose. [deadpan] Oui. Ça explose. Par là. Non, ne visualisez pas.",
+   "duree": 17.904,
    "mots": [
     [
      0.116,
@@ -4440,6 +5200,51 @@
      12.754,
      13.167,
      "explose."
+    ],
+    [
+     13.554,
+     13.776,
+     "Oui."
+    ],
+    [
+     14.163,
+     14.336,
+     "Ça"
+    ],
+    [
+     14.375,
+     14.788,
+     "explose."
+    ],
+    [
+     15.175,
+     15.396,
+     "Par"
+    ],
+    [
+     15.435,
+     15.608,
+     "là."
+    ],
+    [
+     15.995,
+     16.217,
+     "Non,"
+    ],
+    [
+     16.41,
+     16.584,
+     "ne"
+    ],
+    [
+     16.622,
+     17.18,
+     "visualisez"
+    ],
+    [
+     17.218,
+     17.44,
+     "pas."
     ]
    ],
    "maquette": true
@@ -4447,8 +5252,8 @@
   "s3_02": {
    "id": "s3_02",
    "section": "s3",
-   "texte": "[dramatic] Le jet sort à environ cent degrés. La température de l'eau qui bout. Et il ne sort pas d'un coup : il sort en centaines de petites explosions par seconde, comme une mitraillette. [amused] Et Bertrand peut viser. Il tourne le bout de son ventre dans toutes les directions.",
-   "duree": 17.432,
+   "texte": "[dramatic] Le jet sort à environ cent degrés. La température de l'eau qui bout. Et il ne sort pas d'un coup : il sort en centaines de petites explosions par seconde, comme une mitraillette. [amused] Et Bertrand peut viser. Il tourne le bout de son ventre dans toutes les directions. [whispers] Le seul insecte avec un mode rafale.",
+   "duree": 19.985,
    "mots": [
     [
      0.116,
@@ -4684,6 +5489,41 @@
      16.41,
      16.968,
      "directions."
+    ],
+    [
+     17.355,
+     17.528,
+     "Le"
+    ],
+    [
+     17.567,
+     17.836,
+     "seul"
+    ],
+    [
+     17.875,
+     18.288,
+     "insecte"
+    ],
+    [
+     18.327,
+     18.596,
+     "avec"
+    ],
+    [
+     18.635,
+     18.808,
+     "un"
+    ],
+    [
+     18.847,
+     19.116,
+     "mode"
+    ],
+    [
+     19.155,
+     19.52,
+     "rafale."
     ]
    ],
    "maquette": true
@@ -5079,8 +5919,8 @@
   "s2_00": {
    "id": "s2_00",
    "section": "s2",
-   "texte": "[amused] Numéro deux. Je vous présente Corinne. … Corinne est un escargot de mer. Une belle coquille, avec des motifs comme une vieille carte du monde. [deadpan] Le genre de coquillage qu'on a envie de ramasser. C'est exactement le problème.",
-   "duree": 15.519,
+   "texte": "[amused] Numéro deux. Je vous présente Corinne. … Corinne est un escargot de mer. Une belle coquille, avec des motifs comme une vieille carte du monde. [deadpan] Le genre de coquillage qu'on a envie de ramasser. C'est exactement le problème. [deadpan] À cause d'elle, je ne ramasse plus rien sur la plage. Même pas mes clés.",
+   "duree": 20.703,
    "mots": [
     [
      0.116,
@@ -5266,6 +6106,81 @@
      14.593,
      15.054,
      "problème."
+    ],
+    [
+     15.441,
+     15.567,
+     "À"
+    ],
+    [
+     15.605,
+     15.923,
+     "cause"
+    ],
+    [
+     15.961,
+     16.279,
+     "d'elle,"
+    ],
+    [
+     16.472,
+     16.646,
+     "je"
+    ],
+    [
+     16.684,
+     16.858,
+     "ne"
+    ],
+    [
+     16.896,
+     17.31,
+     "ramasse"
+    ],
+    [
+     17.348,
+     17.618,
+     "plus"
+    ],
+    [
+     17.656,
+     17.926,
+     "rien"
+    ],
+    [
+     17.965,
+     18.186,
+     "sur"
+    ],
+    [
+     18.225,
+     18.398,
+     "la"
+    ],
+    [
+     18.437,
+     18.754,
+     "plage."
+    ],
+    [
+     19.141,
+     19.41,
+     "Même"
+    ],
+    [
+     19.449,
+     19.67,
+     "pas"
+    ],
+    [
+     19.709,
+     19.931,
+     "mes"
+    ],
+    [
+     19.969,
+     20.239,
+     "clés."
     ]
    ],
    "maquette": true
@@ -5273,8 +6188,8 @@
   "s2_01": {
    "id": "s2_01",
    "section": "s2",
-   "texte": "Corinne est un escargot. Elle est lente. Très lente. [sarcastic] Et elle mange… des poissons. Des poissons qui nagent beaucoup plus vite qu'elle. Sur le papier, Corinne devrait mourir de faim.",
-   "duree": 13.084,
+   "texte": "Corinne est un escargot. Elle est lente. Très lente. [sarcastic] Et elle mange… des poissons. Des poissons qui nagent beaucoup plus vite qu'elle. Sur le papier, Corinne devrait mourir de faim. [sarcastic] Un escargot qui chasse le poisson. C'est une tortue qui veut attraper un train.",
+   "duree": 18.429,
    "mots": [
     [
      0.116,
@@ -5425,6 +6340,76 @@
      12.35,
      12.619,
      "faim."
+    ],
+    [
+     13.006,
+     13.18,
+     "Un"
+    ],
+    [
+     13.218,
+     13.68,
+     "escargot"
+    ],
+    [
+     13.718,
+     13.94,
+     "qui"
+    ],
+    [
+     13.978,
+     14.344,
+     "chasse"
+    ],
+    [
+     14.382,
+     14.556,
+     "le"
+    ],
+    [
+     14.595,
+     15.008,
+     "poisson."
+    ],
+    [
+     15.395,
+     15.664,
+     "C'est"
+    ],
+    [
+     15.703,
+     15.924,
+     "une"
+    ],
+    [
+     15.963,
+     16.328,
+     "tortue"
+    ],
+    [
+     16.367,
+     16.588,
+     "qui"
+    ],
+    [
+     16.627,
+     16.896,
+     "veut"
+    ],
+    [
+     16.935,
+     17.396,
+     "attraper"
+    ],
+    [
+     17.435,
+     17.608,
+     "un"
+    ],
+    [
+     17.647,
+     17.965,
+     "train."
     ]
    ],
    "maquette": true
@@ -5432,8 +6417,8 @@
   "s2_02": {
    "id": "s2_02",
    "section": "s2",
-   "texte": "[dramatic] Alors Corinne triche. La nuit, elle s'approche des poissons endormis et elle libère dans l'eau un mélange chimique. Dedans, il y a de l'insuline : ça fait chuter le sucre dans le sang des poissons. [amused] Les poissons deviennent tout mous, tout lents. Corinne ouvre sa bouche comme un filet… et elle les avale.",
-   "duree": 20.206,
+   "texte": "[dramatic] Alors Corinne triche. La nuit, elle s'approche des poissons endormis et elle libère dans l'eau un mélange chimique. Dedans, il y a de l'insuline : ça fait chuter le sucre dans le sang des poissons. [amused] Les poissons deviennent tout mous, tout lents. Corinne ouvre sa bouche comme un filet… et elle les avale. [deadpan] Elle endort ses proies. Comme certains narrateurs. Je ne citerai personne.",
+   "duree": 25.455,
    "mots": [
     [
      0.116,
@@ -5694,6 +6679,61 @@
      19.424,
      19.742,
      "avale."
+    ],
+    [
+     20.129,
+     20.398,
+     "Elle"
+    ],
+    [
+     20.437,
+     20.802,
+     "endort"
+    ],
+    [
+     20.841,
+     21.062,
+     "ses"
+    ],
+    [
+     21.101,
+     21.466,
+     "proies."
+    ],
+    [
+     21.853,
+     22.17,
+     "Comme"
+    ],
+    [
+     22.209,
+     22.67,
+     "certains"
+    ],
+    [
+     22.709,
+     23.266,
+     "narrateurs."
+    ],
+    [
+     23.653,
+     23.827,
+     "Je"
+    ],
+    [
+     23.866,
+     24.039,
+     "ne"
+    ],
+    [
+     24.078,
+     24.491,
+     "citerai"
+    ],
+    [
+     24.53,
+     24.991,
+     "personne."
     ]
    ],
    "maquette": true
@@ -5701,8 +6741,8 @@
   "s2_03": {
    "id": "s2_03",
    "section": "s2",
-   "texte": "Et si un poisson résiste, Corinne a un harpon. Une dent creuse, pointue, qu'elle plante dans sa proie pour y injecter son venin. [dramatic] Ce venin est l'un des plus puissants de la mer. Il paralyse en quelques secondes.",
-   "duree": 14.333,
+   "texte": "Et si un poisson résiste, Corinne a un harpon. Une dent creuse, pointue, qu'elle plante dans sa proie pour y injecter son venin. [dramatic] Ce venin est l'un des plus puissants de la mer. Il paralyse en quelques secondes. [whispers] Celui qui a dessiné la nature, ce jour-là, il s'ennuyait.",
+   "duree": 18.215,
    "mots": [
     [
      0.116,
@@ -5893,6 +6933,56 @@
      13.407,
      13.869,
      "secondes."
+    ],
+    [
+     14.256,
+     14.573,
+     "Celui"
+    ],
+    [
+     14.612,
+     14.833,
+     "qui"
+    ],
+    [
+     14.872,
+     14.997,
+     "a"
+    ],
+    [
+     15.036,
+     15.449,
+     "dessiné"
+    ],
+    [
+     15.488,
+     15.661,
+     "la"
+    ],
+    [
+     15.7,
+     16.065,
+     "nature,"
+    ],
+    [
+     16.259,
+     16.432,
+     "ce"
+    ],
+    [
+     16.471,
+     16.836,
+     "jour-là,"
+    ],
+    [
+     17.03,
+     17.203,
+     "il"
+    ],
+    [
+     17.242,
+     17.751,
+     "s'ennuyait."
     ]
    ],
    "maquette": true
@@ -6318,8 +7408,8 @@
   "s1_00": {
    "id": "s1_00",
    "section": "s1",
-   "texte": "[excited] Et numéro un. La plus dangereuse de l'épisode. Je vous présente… Dorothée ! [amused] Dorothée est une grenouille dorée, de la forêt de Colombie. Cinq centimètres. [deadpan] On l'appelle aussi « la terrible ». Ce n'est pas un surnom. C'est son vrai nom scientifique.",
-   "duree": 16.384,
+   "texte": "[excited] Et numéro un. La plus dangereuse de l'épisode. Je vous présente… Dorothée ! [amused] Dorothée est une grenouille dorée, de la forêt de Colombie. Cinq centimètres. [deadpan] On l'appelle aussi « la terrible ». Ce n'est pas un surnom. C'est son vrai nom scientifique. [deadpan] Même les savants n'ont pas osé lui trouver un petit nom mignon.",
+   "duree": 20.525,
    "mots": [
     [
      0.116,
@@ -6515,6 +7605,66 @@
      15.266,
      15.92,
      "scientifique."
+    ],
+    [
+     16.307,
+     16.576,
+     "Même"
+    ],
+    [
+     16.615,
+     16.836,
+     "les"
+    ],
+    [
+     16.875,
+     17.288,
+     "savants"
+    ],
+    [
+     17.327,
+     17.596,
+     "n'ont"
+    ],
+    [
+     17.635,
+     17.856,
+     "pas"
+    ],
+    [
+     17.895,
+     18.116,
+     "osé"
+    ],
+    [
+     18.155,
+     18.376,
+     "lui"
+    ],
+    [
+     18.415,
+     18.828,
+     "trouver"
+    ],
+    [
+     18.867,
+     19.04,
+     "un"
+    ],
+    [
+     19.079,
+     19.396,
+     "petit"
+    ],
+    [
+     19.435,
+     19.657,
+     "nom"
+    ],
+    [
+     19.695,
+     20.061,
+     "mignon."
     ]
    ],
    "maquette": true
@@ -6691,8 +7841,8 @@
   "s1_02": {
    "id": "s1_02",
    "section": "s1",
-   "texte": "[dramatic] Sa peau contient de la batrachotoxine, l'un des poisons naturels les plus puissants connus. Une seule Dorothée en a assez pour tuer une dizaine d'humains. En Colombie, le peuple Emberá frottait la pointe de ses fléchettes de chasse sur le dos de ces grenouilles. [deadpan] Une fléchette, frottée une fois sur Dorothée, pouvait rester mortelle pendant des mois.",
-   "duree": 22.452,
+   "texte": "[dramatic] Sa peau contient de la batrachotoxine, l'un des poisons naturels les plus puissants connus. Une seule Dorothée en a assez pour tuer une dizaine d'humains. En Colombie, le peuple Emberá frottait la pointe de ses fléchettes de chasse sur le dos de ces grenouilles. [deadpan] Une fléchette, frottée une fois sur Dorothée, pouvait rester mortelle pendant des mois. [whispers] Je répète : on ne lèche pas Dorothée.",
+   "duree": 24.957,
    "mots": [
     [
      0.116,
@@ -6978,6 +8128,41 @@
      21.718,
      21.988,
      "mois."
+    ],
+    [
+     22.375,
+     22.548,
+     "Je"
+    ],
+    [
+     22.587,
+     22.952,
+     "répète"
+    ],
+    [
+     22.991,
+     23.164,
+     "on"
+    ],
+    [
+     23.203,
+     23.376,
+     "ne"
+    ],
+    [
+     23.415,
+     23.732,
+     "lèche"
+    ],
+    [
+     23.771,
+     23.992,
+     "pas"
+    ],
+    [
+     24.031,
+     24.492,
+     "Dorothée."
     ]
    ],
    "maquette": true
@@ -6985,8 +8170,8 @@
   "s1_03": {
    "id": "s1_03",
    "section": "s1",
-   "texte": "Et d'où vient ce poison ? Pas de Dorothée elle-même. [chuckles] Il vient de ce qu'elle mange : des petits insectes de la forêt, qui contiennent les ingrédients du poison. Dorothée les avale, et elle stocke le poison dans sa peau.",
-   "duree": 14.07,
+   "texte": "Et d'où vient ce poison ? Pas de Dorothée elle-même. [chuckles] Il vient de ce qu'elle mange : des petits insectes de la forêt, qui contiennent les ingrédients du poison. Dorothée les avale, et elle stocke le poison dans sa peau. [sarcastic] Elle n'invente rien, elle recycle. C'est une écolo. Une écolo mortelle.",
+   "duree": 19.186,
    "mots": [
     [
      0.116,
@@ -7177,6 +8362,61 @@
      13.336,
      13.605,
      "peau."
+    ],
+    [
+     13.992,
+     14.262,
+     "Elle"
+    ],
+    [
+     14.3,
+     14.762,
+     "n'invente"
+    ],
+    [
+     14.8,
+     15.07,
+     "rien,"
+    ],
+    [
+     15.263,
+     15.533,
+     "elle"
+    ],
+    [
+     15.571,
+     15.985,
+     "recycle."
+    ],
+    [
+     16.372,
+     16.641,
+     "C'est"
+    ],
+    [
+     16.68,
+     16.901,
+     "une"
+    ],
+    [
+     16.94,
+     17.257,
+     "écolo."
+    ],
+    [
+     17.644,
+     17.865,
+     "Une"
+    ],
+    [
+     17.904,
+     18.222,
+     "écolo"
+    ],
+    [
+     18.26,
+     18.722,
+     "mortelle."
     ]
    ],
    "maquette": true
@@ -7642,8 +8882,8 @@
   "sconclusion_00": {
    "id": "sconclusion_00",
    "section": "sconclusion",
-   "texte": "[amused] Alors, récapitulons. Laurent se lèche le coude pour mordre. Pierrot empoisonne ses plumes. Patrice a une épine venimeuse pour séduire. Bertrand tire à cent degrés, même depuis l'intérieur d'un crapaud. [chuckles] Corinne endort les poissons à l'insuline. Et Dorothée peut tuer dix humains… à condition de bien manger.",
-   "duree": 20.599,
+   "texte": "[amused] Alors, récapitulons. Laurent se lèche le coude pour mordre. Pierrot empoisonne ses plumes. Patrice a une épine venimeuse pour séduire. Bertrand tire à cent degrés, même depuis l'intérieur d'un crapaud. [chuckles] Corinne endort les poissons à l'insuline. Et Dorothée peut tuer dix humains… à condition de bien manger. [deadpan] Et moi, je garde mes gants. Toute la soirée.",
+   "duree": 24.079,
    "mots": [
     [
      0.116,
@@ -7879,6 +9119,51 @@
      19.77,
      20.135,
      "manger."
+    ],
+    [
+     20.522,
+     20.695,
+     "Et"
+    ],
+    [
+     20.734,
+     20.955,
+     "moi,"
+    ],
+    [
+     21.149,
+     21.322,
+     "je"
+    ],
+    [
+     21.361,
+     21.678,
+     "garde"
+    ],
+    [
+     21.717,
+     21.938,
+     "mes"
+    ],
+    [
+     21.977,
+     22.294,
+     "gants."
+    ],
+    [
+     22.681,
+     22.999,
+     "Toute"
+    ],
+    [
+     23.037,
+     23.211,
+     "la"
+    ],
+    [
+     23.249,
+     23.615,
+     "soirée."
     ]
    ],
    "maquette": true

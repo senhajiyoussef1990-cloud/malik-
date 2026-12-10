@@ -95,8 +95,8 @@
   "s0_00": {
    "id": "s0_00",
    "section": "s0",
-   "texte": "[dramatic] Mesdames et messieurs, bienvenue chez Super-Bêtes Immobilier. Aujourd'hui, je vous propose ce charmant studio. Neuf mètres carrés. Sixième étage sans ascenseur. Le lit est dans la cuisine. … Une affaire.",
-   "duree": 14.169,
+   "texte": "[dramatic] Mesdames et messieurs, bienvenue chez Super-Bêtes Immobilier. Aujourd'hui, je vous propose ce charmant studio. Neuf mètres carrés. Sixième étage sans ascenseur. Le lit est dans la cuisine. … Une affaire. [deadpan] Oui, je fais aussi agent immobilier. Les fins de mois sont dures.",
+   "duree": 18.861,
    "mots": [
     [
      0.116,
@@ -242,6 +242,66 @@
      13.291,
      13.704,
      "affaire."
+    ],
+    [
+     14.091,
+     14.313,
+     "Oui,"
+    ],
+    [
+     14.506,
+     14.68,
+     "je"
+    ],
+    [
+     14.718,
+     14.988,
+     "fais"
+    ],
+    [
+     15.026,
+     15.344,
+     "aussi"
+    ],
+    [
+     15.382,
+     15.7,
+     "agent"
+    ],
+    [
+     15.739,
+     16.296,
+     "immobilier."
+    ],
+    [
+     16.683,
+     16.904,
+     "Les"
+    ],
+    [
+     16.943,
+     17.212,
+     "fins"
+    ],
+    [
+     17.251,
+     17.424,
+     "de"
+    ],
+    [
+     17.463,
+     17.732,
+     "mois"
+    ],
+    [
+     17.771,
+     18.04,
+     "sont"
+    ],
+    [
+     18.079,
+     18.396,
+     "dures."
     ]
    ],
    "maquette": true
@@ -249,8 +309,8 @@
   "s0_01": {
    "id": "s0_01",
    "section": "s0",
-   "texte": "[amused] Et lui, c'est Hervé. [chuckles] Un poisson de douze centimètres. Sans mains, sans règle, sans architecte. Avec ses nageoires, il dessine ça. Dans le sable. En une semaine.",
-   "duree": 11.94,
+   "texte": "[amused] Et lui, c'est Hervé. [chuckles] Un poisson de douze centimètres. Sans mains, sans règle, sans architecte. Avec ses nageoires, il dessine ça. Dans le sable. En une semaine. [sarcastic] Moi, en une semaine, j'ai réussi à ouvrir un pot de confiture. Presque.",
+   "duree": 17.047,
    "mots": [
     [
      0.116,
@@ -386,6 +446,71 @@
      11.062,
      11.475,
      "semaine."
+    ],
+    [
+     11.862,
+     12.084,
+     "Moi,"
+    ],
+    [
+     12.277,
+     12.451,
+     "en"
+    ],
+    [
+     12.489,
+     12.711,
+     "une"
+    ],
+    [
+     12.749,
+     13.163,
+     "semaine,"
+    ],
+    [
+     13.356,
+     13.578,
+     "j'ai"
+    ],
+    [
+     13.616,
+     13.982,
+     "réussi"
+    ],
+    [
+     14.02,
+     14.146,
+     "à"
+    ],
+    [
+     14.184,
+     14.55,
+     "ouvrir"
+    ],
+    [
+     14.588,
+     14.762,
+     "un"
+    ],
+    [
+     14.8,
+     15.022,
+     "pot"
+    ],
+    [
+     15.06,
+     15.234,
+     "de"
+    ],
+    [
+     15.273,
+     15.782,
+     "confiture."
+    ],
+    [
+     16.169,
+     16.582,
+     "Presque."
     ]
    ],
    "maquette": true
@@ -393,8 +518,8 @@
   "s0_02": {
    "id": "s0_02",
    "section": "s0",
-   "texte": "[sarcastic] Aujourd'hui, on parle des animaux qui construisent mieux que nous. Et je vous préviens, aucun n'a de permis de construire. [excited] Bienvenue dans Super-Bêtes ! Épisode quatre : les Bâtisseurs.",
-   "duree": 11.689,
+   "texte": "[sarcastic] Aujourd'hui, on parle des animaux qui construisent mieux que nous. Et je vous préviens, aucun n'a de permis de construire. [excited] Bienvenue dans Super-Bêtes ! Épisode quatre : les Bâtisseurs. [whispers] Ni d'assurance. Ni de diplôme. Ni de dignité, pour certains. On va voir lesquels.",
+   "duree": 17.838,
    "mots": [
     [
      0.116,
@@ -530,6 +655,76 @@
      10.667,
      11.225,
      "Bâtisseurs."
+    ],
+    [
+     11.612,
+     11.785,
+     "Ni"
+    ],
+    [
+     11.824,
+     12.381,
+     "d'assurance."
+    ],
+    [
+     12.768,
+     12.941,
+     "Ni"
+    ],
+    [
+     12.98,
+     13.153,
+     "de"
+    ],
+    [
+     13.192,
+     13.605,
+     "diplôme."
+    ],
+    [
+     13.992,
+     14.166,
+     "Ni"
+    ],
+    [
+     14.204,
+     14.378,
+     "de"
+    ],
+    [
+     14.417,
+     14.83,
+     "dignité,"
+    ],
+    [
+     15.023,
+     15.293,
+     "pour"
+    ],
+    [
+     15.331,
+     15.793,
+     "certains."
+    ],
+    [
+     16.18,
+     16.353,
+     "On"
+    ],
+    [
+     16.392,
+     16.565,
+     "va"
+    ],
+    [
+     16.604,
+     16.873,
+     "voir"
+    ],
+    [
+     16.912,
+     17.373,
+     "lesquels."
     ]
    ],
    "maquette": true
@@ -537,8 +732,8 @@
   "s6_00": {
    "id": "s6_00",
    "section": "s6",
-   "texte": "[amused] Numéro six. Je vous présente Didier. … Didier est un castor. Il pèse une vingtaine de kilos, il a une queue en forme de raquette… [deadpan] et des dents orange. Ce n'est pas un manque d'hygiène. Il y a du fer dans ses dents, ça les rend plus solides.",
-   "duree": 17.471,
+   "texte": "[amused] Numéro six. Je vous présente Didier. … Didier est un castor. Il pèse une vingtaine de kilos, il a une queue en forme de raquette… [deadpan] et des dents orange. Ce n'est pas un manque d'hygiène. Il y a du fer dans ses dents, ça les rend plus solides. [sarcastic] Un sourire en métal et une queue de raquette. Didier a été dessiné par un comité.",
+   "duree": 23.096,
    "mots": [
     [
      0.116,
@@ -774,6 +969,86 @@
      16.593,
      17.006,
      "solides."
+    ],
+    [
+     17.393,
+     17.567,
+     "Un"
+    ],
+    [
+     17.605,
+     18.019,
+     "sourire"
+    ],
+    [
+     18.057,
+     18.231,
+     "en"
+    ],
+    [
+     18.269,
+     18.587,
+     "métal"
+    ],
+    [
+     18.626,
+     18.799,
+     "et"
+    ],
+    [
+     18.838,
+     19.059,
+     "une"
+    ],
+    [
+     19.098,
+     19.415,
+     "queue"
+    ],
+    [
+     19.454,
+     19.627,
+     "de"
+    ],
+    [
+     19.666,
+     20.127,
+     "raquette."
+    ],
+    [
+     20.514,
+     20.879,
+     "Didier"
+    ],
+    [
+     20.918,
+     21.044,
+     "a"
+    ],
+    [
+     21.082,
+     21.304,
+     "été"
+    ],
+    [
+     21.342,
+     21.756,
+     "dessiné"
+    ],
+    [
+     21.794,
+     22.016,
+     "par"
+    ],
+    [
+     22.054,
+     22.228,
+     "un"
+    ],
+    [
+     22.266,
+     22.632,
+     "comité."
     ]
    ],
    "maquette": true
@@ -781,8 +1056,8 @@
   "s6_01": {
    "id": "s6_01",
    "section": "s6",
-   "texte": "Le métier de Didier, c'est de bloquer les rivières. Il coupe des arbres avec ses dents, il les traîne dans l'eau, et il colle le tout avec de la boue. [sarcastic] Pas de plan, pas de devis, pas d'assurance. Et le chantier n'est jamais fini.",
-   "duree": 15.723,
+   "texte": "Le métier de Didier, c'est de bloquer les rivières. Il coupe des arbres avec ses dents, il les traîne dans l'eau, et il colle le tout avec de la boue. [sarcastic] Pas de plan, pas de devis, pas d'assurance. Et le chantier n'est jamais fini. [whispers] Comme ma cuisine. Mais lui, au moins, il travaille.",
+   "duree": 19.646,
    "mots": [
     [
      0.116,
@@ -1003,6 +1278,51 @@
      14.989,
      15.259,
      "fini."
+    ],
+    [
+     15.646,
+     15.963,
+     "Comme"
+    ],
+    [
+     16.002,
+     16.175,
+     "ma"
+    ],
+    [
+     16.214,
+     16.627,
+     "cuisine."
+    ],
+    [
+     17.014,
+     17.283,
+     "Mais"
+    ],
+    [
+     17.322,
+     17.543,
+     "lui,"
+    ],
+    [
+     17.737,
+     17.91,
+     "au"
+    ],
+    [
+     17.949,
+     18.266,
+     "moins,"
+    ],
+    [
+     18.46,
+     18.633,
+     "il"
+    ],
+    [
+     18.672,
+     19.181,
+     "travaille."
     ]
    ],
    "maquette": true
@@ -1010,8 +1330,8 @@
   "s6_02": {
    "id": "s6_02",
    "section": "s6",
-   "texte": "[chuckles] Son vrai moteur, c'est le bruit de l'eau qui coule. Des chercheurs ont caché un haut-parleur qui jouait un bruit de ruisseau. Le castor l'a recouvert de branches et de boue. [deadpan] Didier ne supporte pas les fuites. Même quand c'est une enceinte.",
-   "duree": 15.94,
+   "texte": "[chuckles] Son vrai moteur, c'est le bruit de l'eau qui coule. Des chercheurs ont caché un haut-parleur qui jouait un bruit de ruisseau. Le castor l'a recouvert de branches et de boue. [deadpan] Didier ne supporte pas les fuites. Même quand c'est une enceinte. [deadpan] Didier, si tu nous regardes : c'était une enceinte. Tu as attaqué une enceinte.",
+   "duree": 21.228,
    "mots": [
     [
      0.116,
@@ -1222,6 +1542,71 @@
      15.014,
      15.475,
      "enceinte."
+    ],
+    [
+     15.862,
+     16.228,
+     "Didier,"
+    ],
+    [
+     16.421,
+     16.595,
+     "si"
+    ],
+    [
+     16.633,
+     16.807,
+     "tu"
+    ],
+    [
+     16.845,
+     17.115,
+     "nous"
+    ],
+    [
+     17.153,
+     17.615,
+     "regardes"
+    ],
+    [
+     17.653,
+     18.019,
+     "c'était"
+    ],
+    [
+     18.057,
+     18.279,
+     "une"
+    ],
+    [
+     18.317,
+     18.779,
+     "enceinte."
+    ],
+    [
+     19.166,
+     19.339,
+     "Tu"
+    ],
+    [
+     19.378,
+     19.551,
+     "as"
+    ],
+    [
+     19.59,
+     20.003,
+     "attaqué"
+    ],
+    [
+     20.042,
+     20.263,
+     "une"
+    ],
+    [
+     20.302,
+     20.763,
+     "enceinte."
     ]
    ],
    "maquette": true
@@ -1229,8 +1614,8 @@
   "s6_03": {
    "id": "s6_03",
    "section": "s6",
-   "texte": "Pourquoi tout ce travail ? Parce que le barrage crée un lac. Et au milieu du lac, Didier construit sa maison, la hutte. L'entrée est sous l'eau. [amused] Les loups peuvent frapper, personne n'ouvre.",
-   "duree": 12.773,
+   "texte": "Pourquoi tout ce travail ? Parce que le barrage crée un lac. Et au milieu du lac, Didier construit sa maison, la hutte. L'entrée est sous l'eau. [amused] Les loups peuvent frapper, personne n'ouvre. [sarcastic] Didier a une maison avec piscine. Le problème, c'est que la piscine est dans l'entrée.",
+   "duree": 18.581,
    "mots": [
     [
      0.116,
@@ -1391,6 +1776,81 @@
      11.943,
      12.308,
      "n'ouvre."
+    ],
+    [
+     12.695,
+     13.06,
+     "Didier"
+    ],
+    [
+     13.099,
+     13.225,
+     "a"
+    ],
+    [
+     13.263,
+     13.485,
+     "une"
+    ],
+    [
+     13.523,
+     13.889,
+     "maison"
+    ],
+    [
+     13.927,
+     14.197,
+     "avec"
+    ],
+    [
+     14.235,
+     14.649,
+     "piscine."
+    ],
+    [
+     15.036,
+     15.209,
+     "Le"
+    ],
+    [
+     15.248,
+     15.709,
+     "problème,"
+    ],
+    [
+     15.903,
+     16.172,
+     "c'est"
+    ],
+    [
+     16.211,
+     16.432,
+     "que"
+    ],
+    [
+     16.471,
+     16.644,
+     "la"
+    ],
+    [
+     16.683,
+     17.096,
+     "piscine"
+    ],
+    [
+     17.135,
+     17.356,
+     "est"
+    ],
+    [
+     17.395,
+     17.664,
+     "dans"
+    ],
+    [
+     17.703,
+     18.116,
+     "l'entrée."
     ]
    ],
    "maquette": true
@@ -1398,8 +1858,8 @@
   "s6_04": {
    "id": "s6_04",
    "section": "s6",
-   "texte": "[dramatic] Et parfois, ça va trop loin. Au Canada, des familles de castors ont construit un barrage de huit cent cinquante mètres de long. On l'a découvert… grâce à des images satellites. [sarcastic] Il a fallu des satellites pour retrouver le chantier de Didier.",
-   "duree": 16.287,
+   "texte": "[dramatic] Et parfois, ça va trop loin. Au Canada, des familles de castors ont construit un barrage de huit cent cinquante mètres de long. On l'a découvert… grâce à des images satellites. [sarcastic] Il a fallu des satellites pour retrouver le chantier de Didier. [deadpan] Et au fait, Didier, ton permis de construire, on ne l'a toujours pas reçu.",
+   "duree": 21.412,
    "mots": [
     [
      0.116,
@@ -1610,6 +2070,76 @@
      15.457,
      15.822,
      "Didier."
+    ],
+    [
+     16.209,
+     16.382,
+     "Et"
+    ],
+    [
+     16.421,
+     16.595,
+     "au"
+    ],
+    [
+     16.633,
+     16.903,
+     "fait,"
+    ],
+    [
+     17.096,
+     17.461,
+     "Didier,"
+    ],
+    [
+     17.655,
+     17.876,
+     "ton"
+    ],
+    [
+     17.915,
+     18.28,
+     "permis"
+    ],
+    [
+     18.319,
+     18.492,
+     "de"
+    ],
+    [
+     18.531,
+     19.088,
+     "construire,"
+    ],
+    [
+     19.282,
+     19.455,
+     "on"
+    ],
+    [
+     19.494,
+     19.667,
+     "ne"
+    ],
+    [
+     19.706,
+     19.879,
+     "l'a"
+    ],
+    [
+     19.918,
+     20.379,
+     "toujours"
+    ],
+    [
+     20.418,
+     20.639,
+     "pas"
+    ],
+    [
+     20.678,
+     20.948,
+     "reçu."
     ]
    ],
    "maquette": true
@@ -1617,8 +2147,8 @@
   "s6_05": {
    "id": "s6_05",
    "section": "s6",
-   "texte": "[warmly] Didier n'est pas un génie. Il réagit juste au bruit de l'eau. Mais en faisant ça, il crée des lacs, des marais, et des maisons pour des centaines d'autres espèces. [amused] Il est venu pour avoir la paix. Il a construit un village.",
-   "duree": 15.434,
+   "texte": "[warmly] Didier n'est pas un génie. Il réagit juste au bruit de l'eau. Mais en faisant ça, il crée des lacs, des marais, et des maisons pour des centaines d'autres espèces. [amused] Il est venu pour avoir la paix. Il a construit un village. [sarcastic] Il voulait juste couper le bruit. C'est ça, l'ambition.",
+   "duree": 19.345,
    "mots": [
     [
      0.116,
@@ -1829,6 +2359,51 @@
      14.556,
      14.969,
      "village."
+    ],
+    [
+     15.356,
+     15.53,
+     "Il"
+    ],
+    [
+     15.568,
+     15.982,
+     "voulait"
+    ],
+    [
+     16.02,
+     16.338,
+     "juste"
+    ],
+    [
+     16.376,
+     16.742,
+     "couper"
+    ],
+    [
+     16.78,
+     16.954,
+     "le"
+    ],
+    [
+     16.992,
+     17.31,
+     "bruit."
+    ],
+    [
+     17.697,
+     17.966,
+     "C'est"
+    ],
+    [
+     18.005,
+     18.178,
+     "ça,"
+    ],
+    [
+     18.372,
+     18.881,
+     "l'ambition."
     ]
    ],
    "maquette": true
@@ -1836,8 +2411,8 @@
   "s5_00": {
    "id": "s5_00",
    "section": "s5",
-   "texte": "[amused] Numéro cinq. Voici Monique. … Monique est un tisserin républicain. Un petit oiseau brun de quinze centimètres. [deadpan] Tout seul, Monique ne ressemble à rien. Mais Monique n'est jamais seule.",
-   "duree": 13.082,
+   "texte": "[amused] Numéro cinq. Voici Monique. … Monique est un tisserin républicain. Un petit oiseau brun de quinze centimètres. [deadpan] Tout seul, Monique ne ressemble à rien. Mais Monique n'est jamais seule. [whispers] Je ne dis pas qu'elle est banale. Je dis que même les cailloux la trouvent banale.",
+   "duree": 18.708,
    "mots": [
     [
      0.116,
@@ -1978,6 +2553,86 @@
      12.3,
      12.618,
      "seule."
+    ],
+    [
+     13.005,
+     13.178,
+     "Je"
+    ],
+    [
+     13.217,
+     13.39,
+     "ne"
+    ],
+    [
+     13.429,
+     13.65,
+     "dis"
+    ],
+    [
+     13.689,
+     13.91,
+     "pas"
+    ],
+    [
+     13.949,
+     14.314,
+     "qu'elle"
+    ],
+    [
+     14.353,
+     14.574,
+     "est"
+    ],
+    [
+     14.613,
+     14.978,
+     "banale."
+    ],
+    [
+     15.365,
+     15.539,
+     "Je"
+    ],
+    [
+     15.578,
+     15.799,
+     "dis"
+    ],
+    [
+     15.838,
+     16.059,
+     "que"
+    ],
+    [
+     16.098,
+     16.367,
+     "même"
+    ],
+    [
+     16.406,
+     16.627,
+     "les"
+    ],
+    [
+     16.666,
+     17.127,
+     "cailloux"
+    ],
+    [
+     17.166,
+     17.339,
+     "la"
+    ],
+    [
+     17.378,
+     17.839,
+     "trouvent"
+    ],
+    [
+     17.878,
+     18.243,
+     "banale."
     ]
    ],
    "maquette": true
@@ -1985,8 +2640,8 @@
   "s5_01": {
    "id": "s5_01",
    "section": "s5",
-   "texte": "Monique vit en colonie. Avec ses voisins, elle construit le plus grand nid d'oiseaux du monde : un immeuble de paille, avec des dizaines d'appartements. Chaque couple a sa chambre. [sarcastic] Et tout le monde partage le toit. Les réunions de copropriété doivent être longues.",
-   "duree": 17.362,
+   "texte": "Monique vit en colonie. Avec ses voisins, elle construit le plus grand nid d'oiseaux du monde : un immeuble de paille, avec des dizaines d'appartements. Chaque couple a sa chambre. [sarcastic] Et tout le monde partage le toit. Les réunions de copropriété doivent être longues. [deadpan] Point numéro un : qui a encore laissé traîner des brindilles dans l'escalier ?",
+   "duree": 21.731,
    "mots": [
     [
      0.116,
@@ -2202,6 +2857,66 @@
      16.485,
      16.898,
      "longues."
+    ],
+    [
+     17.285,
+     17.602,
+     "Point"
+    ],
+    [
+     17.641,
+     18.006,
+     "numéro"
+    ],
+    [
+     18.045,
+     18.218,
+     "un"
+    ],
+    [
+     18.257,
+     18.478,
+     "qui"
+    ],
+    [
+     18.517,
+     18.643,
+     "a"
+    ],
+    [
+     18.681,
+     19.047,
+     "encore"
+    ],
+    [
+     19.085,
+     19.451,
+     "laissé"
+    ],
+    [
+     19.489,
+     19.903,
+     "traîner"
+    ],
+    [
+     19.941,
+     20.163,
+     "des"
+    ],
+    [
+     20.201,
+     20.759,
+     "brindilles"
+    ],
+    [
+     20.797,
+     21.067,
+     "dans"
+    ],
+    [
+     21.105,
+     21.615,
+     "l'escalier"
     ]
    ],
    "maquette": true
@@ -2209,8 +2924,8 @@
   "s5_02": {
    "id": "s5_02",
    "section": "s5",
-   "texte": "Dans le désert, il fait brûlant le jour et très froid la nuit. [amused] Mais à l'intérieur de l'immeuble, la paille fait isolation. Il fait plus frais le jour, plus doux la nuit. Monique a la climatisation… sans facture d'électricité.",
-   "duree": 15.373,
+   "texte": "Dans le désert, il fait brûlant le jour et très froid la nuit. [amused] Mais à l'intérieur de l'immeuble, la paille fait isolation. Il fait plus frais le jour, plus doux la nuit. Monique a la climatisation… sans facture d'électricité. [sarcastic] D'ailleurs, elle ne paie rien du tout. Je me demande comment elle fait.",
+   "duree": 20.373,
    "mots": [
     [
      0.116,
@@ -2406,6 +3121,71 @@
      14.256,
      14.909,
      "d'électricité."
+    ],
+    [
+     15.296,
+     15.805,
+     "D'ailleurs,"
+    ],
+    [
+     15.999,
+     16.268,
+     "elle"
+    ],
+    [
+     16.307,
+     16.48,
+     "ne"
+    ],
+    [
+     16.519,
+     16.788,
+     "paie"
+    ],
+    [
+     16.827,
+     17.096,
+     "rien"
+    ],
+    [
+     17.135,
+     17.308,
+     "du"
+    ],
+    [
+     17.347,
+     17.616,
+     "tout."
+    ],
+    [
+     18.003,
+     18.177,
+     "Je"
+    ],
+    [
+     18.215,
+     18.389,
+     "me"
+    ],
+    [
+     18.427,
+     18.841,
+     "demande"
+    ],
+    [
+     18.879,
+     19.293,
+     "comment"
+    ],
+    [
+     19.331,
+     19.601,
+     "elle"
+    ],
+    [
+     19.639,
+     19.909,
+     "fait."
     ]
    ],
    "maquette": true
@@ -2413,8 +3193,8 @@
   "s5_03": {
    "id": "s5_03",
    "section": "s5",
-   "texte": "[chuckles] Il y a même un locataire bizarre : le fauconnet d'Afrique, un tout petit faucon. Il s'installe dans les appartements… et ne construit rien. [deadpan] Il paraît qu'il mange parfois les bébés des voisins. Mais il est là depuis des années, alors personne n'ose rien dire.",
-   "duree": 17.047,
+   "texte": "[chuckles] Il y a même un locataire bizarre : le fauconnet d'Afrique, un tout petit faucon. Il s'installe dans les appartements… et ne construit rien. [deadpan] Il paraît qu'il mange parfois les bébés des voisins. Mais il est là depuis des années, alors personne n'ose rien dire. [deadpan] Ma chérie. Il mange tes voisins. Il faut appeler quelqu'un.",
+   "duree": 21.46,
    "mots": [
     [
      0.116,
@@ -2635,6 +3415,56 @@
      16.313,
      16.582,
      "dire."
+    ],
+    [
+     16.969,
+     17.143,
+     "Ma"
+    ],
+    [
+     17.181,
+     17.547,
+     "chérie."
+    ],
+    [
+     17.934,
+     18.107,
+     "Il"
+    ],
+    [
+     18.146,
+     18.463,
+     "mange"
+    ],
+    [
+     18.502,
+     18.723,
+     "tes"
+    ],
+    [
+     18.762,
+     19.175,
+     "voisins."
+    ],
+    [
+     19.562,
+     19.735,
+     "Il"
+    ],
+    [
+     19.774,
+     20.044,
+     "faut"
+    ],
+    [
+     20.082,
+     20.496,
+     "appeler"
+    ],
+    [
+     20.534,
+     20.996,
+     "quelqu'un."
     ]
    ],
    "maquette": true
@@ -2642,8 +3472,8 @@
   "s5_04": {
    "id": "s5_04",
    "section": "s5",
-   "texte": "[dramatic] Certains de ces nids sont habités depuis plus de cent ans. Les générations passent, la paille se renouvelle, et l'immeuble reste. [warmly] Monique n'est pas une grande architecte. Mais elle a compris une chose : seul, on construit une chambre. À plusieurs, on construit un immeuble.",
-   "duree": 18.076,
+   "texte": "[dramatic] Certains de ces nids sont habités depuis plus de cent ans. Les générations passent, la paille se renouvelle, et l'immeuble reste. [warmly] Monique n'est pas une grande architecte. Mais elle a compris une chose : seul, on construit une chambre. À plusieurs, on construit un immeuble. [whispers] Et toujours pas d'ascenseur.",
+   "duree": 19.992,
    "mots": [
     [
      0.116,
@@ -2864,6 +3694,26 @@
      17.15,
      17.612,
      "immeuble."
+    ],
+    [
+     17.999,
+     18.172,
+     "Et"
+    ],
+    [
+     18.211,
+     18.672,
+     "toujours"
+    ],
+    [
+     18.711,
+     18.932,
+     "pas"
+    ],
+    [
+     18.971,
+     19.528,
+     "d'ascenseur."
     ]
    ],
    "maquette": true
@@ -2871,8 +3721,8 @@
   "s4_00": {
    "id": "s4_00",
    "section": "s4",
-   "texte": "[amused] Numéro quatre. Je vous présente Nadine. … Nadine est une araignée de Madagascar. Elle mesure deux centimètres, elle est brune, elle ressemble à un bout d'écorce. [deadpan] Pas de quoi crier. Sauf si vous êtes un moustique.",
-   "duree": 15.057,
+   "texte": "[amused] Numéro quatre. Je vous présente Nadine. … Nadine est une araignée de Madagascar. Elle mesure deux centimètres, elle est brune, elle ressemble à un bout d'écorce. [deadpan] Pas de quoi crier. Sauf si vous êtes un moustique. [sarcastic] Ou si vous êtes moi. Moi, je crie pour les araignées. C'est un choix de vie.",
+   "duree": 20.802,
    "mots": [
     [
      0.116,
@@ -3048,6 +3898,86 @@
      14.084,
      14.593,
      "moustique."
+    ],
+    [
+     14.98,
+     15.153,
+     "Ou"
+    ],
+    [
+     15.192,
+     15.365,
+     "si"
+    ],
+    [
+     15.404,
+     15.674,
+     "vous"
+    ],
+    [
+     15.712,
+     15.982,
+     "êtes"
+    ],
+    [
+     16.02,
+     16.242,
+     "moi."
+    ],
+    [
+     16.629,
+     16.85,
+     "Moi,"
+    ],
+    [
+     17.043,
+     17.217,
+     "je"
+    ],
+    [
+     17.256,
+     17.525,
+     "crie"
+    ],
+    [
+     17.564,
+     17.833,
+     "pour"
+    ],
+    [
+     17.872,
+     18.093,
+     "les"
+    ],
+    [
+     18.132,
+     18.641,
+     "araignées."
+    ],
+    [
+     19.028,
+     19.297,
+     "C'est"
+    ],
+    [
+     19.336,
+     19.509,
+     "un"
+    ],
+    [
+     19.548,
+     19.865,
+     "choix"
+    ],
+    [
+     19.904,
+     20.078,
+     "de"
+    ],
+    [
+     20.116,
+     20.338,
+     "vie."
     ]
    ],
    "maquette": true
@@ -3055,8 +3985,8 @@
   "s4_01": {
    "id": "s4_01",
    "section": "s4",
-   "texte": "Nadine tisse des toiles au-dessus des rivières. Pour traverser, elle ne nage pas, elle ne vole pas. [chuckles] Elle lance un fil dans le vent… et elle attend qu'il s'accroche quelque part en face. C'est de la pêche à la ligne, mais à l'envers.",
-   "duree": 15.886,
+   "texte": "Nadine tisse des toiles au-dessus des rivières. Pour traverser, elle ne nage pas, elle ne vole pas. [chuckles] Elle lance un fil dans le vent… et elle attend qu'il s'accroche quelque part en face. C'est de la pêche à la ligne, mais à l'envers. [deadpan] Son plan pour traverser une rivière, c'est : espérer. Et ça marche. C'est vexant.",
+   "duree": 21.522,
    "mots": [
     [
      0.116,
@@ -3272,6 +4202,71 @@
      15.008,
      15.421,
      "l'envers."
+    ],
+    [
+     15.808,
+     16.03,
+     "Son"
+    ],
+    [
+     16.068,
+     16.338,
+     "plan"
+    ],
+    [
+     16.376,
+     16.646,
+     "pour"
+    ],
+    [
+     16.684,
+     17.194,
+     "traverser"
+    ],
+    [
+     17.232,
+     17.454,
+     "une"
+    ],
+    [
+     17.492,
+     17.906,
+     "rivière,"
+    ],
+    [
+     18.099,
+     18.369,
+     "c'est"
+    ],
+    [
+     18.407,
+     18.821,
+     "espérer."
+    ],
+    [
+     19.208,
+     19.381,
+     "Et"
+    ],
+    [
+     19.42,
+     19.593,
+     "ça"
+    ],
+    [
+     19.632,
+     19.997,
+     "marche."
+    ],
+    [
+     20.384,
+     20.653,
+     "C'est"
+    ],
+    [
+     20.692,
+     21.057,
+     "vexant."
     ]
    ],
    "maquette": true
@@ -3279,8 +4274,8 @@
   "s4_02": {
    "id": "s4_02",
    "section": "s4",
-   "texte": "[dramatic] Le fil qui tient sa toile peut traverser une rivière entière. Vingt-cinq mètres. La plus grande toile d'araignée connue, pour une araignée de deux centimètres. [sarcastic] Nous, on met trois semaines à poser une étagère.",
-   "duree": 13.858,
+   "texte": "[dramatic] Le fil qui tient sa toile peut traverser une rivière entière. Vingt-cinq mètres. La plus grande toile d'araignée connue, pour une araignée de deux centimètres. [sarcastic] Nous, on met trois semaines à poser une étagère. [whispers] À l'envers, en plus.",
+   "duree": 15.497,
    "mots": [
     [
      0.116,
@@ -3451,6 +4446,26 @@
      12.98,
      13.393,
      "étagère."
+    ],
+    [
+     13.78,
+     13.906,
+     "À"
+    ],
+    [
+     13.944,
+     14.358,
+     "l'envers,"
+    ],
+    [
+     14.551,
+     14.725,
+     "en"
+    ],
+    [
+     14.763,
+     15.033,
+     "plus."
     ]
    ],
    "maquette": true
@@ -3458,8 +4473,8 @@
   "s4_03": {
    "id": "s4_03",
    "section": "s4",
-   "texte": "Et la soie de Nadine est la plus résistante jamais mesurée. Elle encaisse plus d'énergie que l'acier, et même que le kevlar, le matériau des gilets pare-balles. [amused] Si on fabriquait un gilet en soie de Nadine… il faudrait juste trouver beaucoup de Nadine.",
-   "duree": 16.486,
+   "texte": "Et la soie de Nadine est la plus résistante jamais mesurée. Elle encaisse plus d'énergie que l'acier, et même que le kevlar, le matériau des gilets pare-balles. [amused] Si on fabriquait un gilet en soie de Nadine… il faudrait juste trouver beaucoup de Nadine. [deadpan] Et beaucoup de courage pour aller les chercher.",
+   "duree": 19.635,
    "mots": [
     [
      0.116,
@@ -3675,6 +4690,46 @@
      15.656,
      16.022,
      "Nadine."
+    ],
+    [
+     16.409,
+     16.582,
+     "Et"
+    ],
+    [
+     16.621,
+     17.082,
+     "beaucoup"
+    ],
+    [
+     17.121,
+     17.294,
+     "de"
+    ],
+    [
+     17.333,
+     17.746,
+     "courage"
+    ],
+    [
+     17.785,
+     18.054,
+     "pour"
+    ],
+    [
+     18.093,
+     18.41,
+     "aller"
+    ],
+    [
+     18.449,
+     18.67,
+     "les"
+    ],
+    [
+     18.709,
+     19.17,
+     "chercher."
     ]
    ],
    "maquette": true
@@ -3682,8 +4737,8 @@
   "s4_04": {
    "id": "s4_04",
    "section": "s4",
-   "texte": "[chuckles] Pourquoi au-dessus de l'eau ? Parce que c'est l'autoroute des insectes. Libellules, éphémères, moucherons… tout le monde passe par là. [deadpan] Nadine a installé son restaurant au milieu du péage.",
-   "duree": 12.249,
+   "texte": "[chuckles] Pourquoi au-dessus de l'eau ? Parce que c'est l'autoroute des insectes. Libellules, éphémères, moucherons… tout le monde passe par là. [deadpan] Nadine a installé son restaurant au milieu du péage. [sarcastic] Les moucherons appellent ça un pont. Elle, elle appelle ça un plateau-repas.",
+   "duree": 17.421,
    "mots": [
     [
      0.116,
@@ -3824,6 +4879,66 @@
      11.468,
      11.785,
      "péage."
+    ],
+    [
+     12.172,
+     12.393,
+     "Les"
+    ],
+    [
+     12.432,
+     12.989,
+     "moucherons"
+    ],
+    [
+     13.028,
+     13.537,
+     "appellent"
+    ],
+    [
+     13.576,
+     13.749,
+     "ça"
+    ],
+    [
+     13.788,
+     13.961,
+     "un"
+    ],
+    [
+     14.0,
+     14.269,
+     "pont."
+    ],
+    [
+     14.656,
+     14.926,
+     "Elle,"
+    ],
+    [
+     15.119,
+     15.389,
+     "elle"
+    ],
+    [
+     15.427,
+     15.841,
+     "appelle"
+    ],
+    [
+     15.879,
+     16.053,
+     "ça"
+    ],
+    [
+     16.091,
+     16.265,
+     "un"
+    ],
+    [
+     16.304,
+     16.957,
+     "plateau-repas."
     ]
    ],
    "maquette": true
@@ -3831,8 +4946,8 @@
   "s4_05": {
    "id": "s4_05",
    "section": "s4",
-   "texte": "[warmly] On l'a découverte seulement en 2009. Elle porte le nom de Charles Darwin, parce qu'elle a été décrite cent cinquante ans après son grand livre. [sarcastic] Pendant des siècles, elle a tendu des ponts au-dessus des rivières… et personne n'avait levé la tête.",
-   "duree": 16.082,
+   "texte": "[warmly] On l'a découverte seulement en 2009. Elle porte le nom de Charles Darwin, parce qu'elle a été décrite cent cinquante ans après son grand livre. [sarcastic] Pendant des siècles, elle a tendu des ponts au-dessus des rivières… et personne n'avait levé la tête. [deadpan] Deux centimètres, vingt-cinq mètres de pont. Et vous, vous avez fait quoi, cette semaine ?",
+   "duree": 21.879,
    "mots": [
     [
      0.116,
@@ -4043,6 +5158,76 @@
      15.348,
      15.618,
      "tête."
+    ],
+    [
+     16.005,
+     16.274,
+     "Deux"
+    ],
+    [
+     16.313,
+     16.918,
+     "centimètres,"
+    ],
+    [
+     17.112,
+     17.621,
+     "vingt-cinq"
+    ],
+    [
+     17.66,
+     18.025,
+     "mètres"
+    ],
+    [
+     18.064,
+     18.237,
+     "de"
+    ],
+    [
+     18.276,
+     18.545,
+     "pont."
+    ],
+    [
+     18.932,
+     19.105,
+     "Et"
+    ],
+    [
+     19.144,
+     19.413,
+     "vous,"
+    ],
+    [
+     19.607,
+     19.876,
+     "vous"
+    ],
+    [
+     19.915,
+     20.184,
+     "avez"
+    ],
+    [
+     20.223,
+     20.492,
+     "fait"
+    ],
+    [
+     20.531,
+     20.8,
+     "quoi,"
+    ],
+    [
+     20.994,
+     21.311,
+     "cette"
+    ],
+    [
+     21.35,
+     21.763,
+     "semaine"
     ]
    ],
    "maquette": true
@@ -4050,8 +5235,8 @@
   "s3_00": {
    "id": "s3_00",
    "section": "s3",
-   "texte": "[amused] Numéro trois. Je vous présente Paulette. … Paulette est une termite ouvrière. Elle est blanche, toute molle, elle mesure quelques millimètres. [deadpan] Et elle est aveugle. Ce qui, pour une architecte, est un point de départ original.",
-   "duree": 15.943,
+   "texte": "[amused] Numéro trois. Je vous présente Paulette. … Paulette est une termite ouvrière. Elle est blanche, toute molle, elle mesure quelques millimètres. [deadpan] Et elle est aveugle. Ce qui, pour une architecte, est un point de départ original. [whispers] Je ne juge pas. Enfin, si. Un peu.",
+   "duree": 19.175,
    "mots": [
     [
      0.116,
@@ -4227,6 +5412,46 @@
      15.017,
      15.478,
      "original."
+    ],
+    [
+     15.865,
+     16.039,
+     "Je"
+    ],
+    [
+     16.078,
+     16.251,
+     "ne"
+    ],
+    [
+     16.29,
+     16.559,
+     "juge"
+    ],
+    [
+     16.598,
+     16.819,
+     "pas."
+    ],
+    [
+     17.206,
+     17.523,
+     "Enfin,"
+    ],
+    [
+     17.717,
+     17.89,
+     "si."
+    ],
+    [
+     18.277,
+     18.451,
+     "Un"
+    ],
+    [
+     18.489,
+     18.711,
+     "peu."
     ]
    ],
    "maquette": true
@@ -4234,8 +5459,8 @@
   "s3_01": {
    "id": "s3_01",
    "section": "s3",
-   "texte": "Paulette n'est pas seule : elles sont des millions. Avec de la terre et de la salive, elles construisent des tours qui dépassent souvent la taille d'une girafe. [sarcastic] Sans plan, sans chef de chantier, sans même se voir. Chacune pose sa boulette… et ça finit en gratte-ciel.",
-   "duree": 17.769,
+   "texte": "Paulette n'est pas seule : elles sont des millions. Avec de la terre et de la salive, elles construisent des tours qui dépassent souvent la taille d'une girafe. [sarcastic] Sans plan, sans chef de chantier, sans même se voir. Chacune pose sa boulette… et ça finit en gratte-ciel. [deadpan] Moi, quand on me laisse sans plan, je me perds dans un supermarché.",
+   "duree": 22.432,
    "mots": [
     [
      0.116,
@@ -4466,6 +5691,71 @@
      16.748,
      17.305,
      "gratte-ciel."
+    ],
+    [
+     17.692,
+     17.913,
+     "Moi,"
+    ],
+    [
+     18.107,
+     18.424,
+     "quand"
+    ],
+    [
+     18.463,
+     18.636,
+     "on"
+    ],
+    [
+     18.675,
+     18.848,
+     "me"
+    ],
+    [
+     18.887,
+     19.252,
+     "laisse"
+    ],
+    [
+     19.291,
+     19.561,
+     "sans"
+    ],
+    [
+     19.599,
+     19.869,
+     "plan,"
+    ],
+    [
+     20.062,
+     20.235,
+     "je"
+    ],
+    [
+     20.274,
+     20.448,
+     "me"
+    ],
+    [
+     20.486,
+     20.804,
+     "perds"
+    ],
+    [
+     20.842,
+     21.112,
+     "dans"
+    ],
+    [
+     21.15,
+     21.324,
+     "un"
+    ],
+    [
+     21.362,
+     21.968,
+     "supermarché."
     ]
    ],
    "maquette": true
@@ -4473,8 +5763,8 @@
   "s3_02": {
    "id": "s3_02",
    "section": "s3",
-   "texte": "Et le plus fort, c'est l'intérieur. La tour est pleine de tunnels qui font circuler l'air. Le vent et la chaleur du soleil font respirer le nid. [amused] Paulette a la ventilation intégrée. Elle a inventé l'immeuble qui respire, avant l'invention du ventilateur.",
-   "duree": 16.718,
+   "texte": "Et le plus fort, c'est l'intérieur. La tour est pleine de tunnels qui font circuler l'air. Le vent et la chaleur du soleil font respirer le nid. [amused] Paulette a la ventilation intégrée. Elle a inventé l'immeuble qui respire, avant l'invention du ventilateur. [sarcastic] La seule ouvrière du bâtiment qui a pensé aux fenêtres. Enfin, aux trous.",
+   "duree": 21.862,
    "mots": [
     [
      0.116,
@@ -4685,6 +5975,71 @@
      15.649,
      16.254,
      "ventilateur."
+    ],
+    [
+     16.641,
+     16.814,
+     "La"
+    ],
+    [
+     16.853,
+     17.17,
+     "seule"
+    ],
+    [
+     17.209,
+     17.67,
+     "ouvrière"
+    ],
+    [
+     17.709,
+     17.882,
+     "du"
+    ],
+    [
+     17.921,
+     18.383,
+     "bâtiment"
+    ],
+    [
+     18.421,
+     18.643,
+     "qui"
+    ],
+    [
+     18.681,
+     18.807,
+     "a"
+    ],
+    [
+     18.845,
+     19.163,
+     "pensé"
+    ],
+    [
+     19.201,
+     19.423,
+     "aux"
+    ],
+    [
+     19.461,
+     19.923,
+     "fenêtres."
+    ],
+    [
+     20.31,
+     20.627,
+     "Enfin,"
+    ],
+    [
+     20.821,
+     21.042,
+     "aux"
+    ],
+    [
+     21.081,
+     21.398,
+     "trous."
     ]
    ],
    "maquette": true
@@ -4692,8 +6047,8 @@
   "s3_03": {
    "id": "s3_03",
    "section": "s3",
-   "texte": "[chuckles] Pourquoi autant d'efforts ? Pour le jardin. Au cœur de la tour, Paulette cultive des champignons. Elle les nourrit avec du bois mâché. Les champignons digèrent le bois, et les termites mangent les champignons. [deadpan] Paulette est agricultrice. Depuis des millions d'années. Sans tracteur.",
-   "duree": 18.711,
+   "texte": "[chuckles] Pourquoi autant d'efforts ? Pour le jardin. Au cœur de la tour, Paulette cultive des champignons. Elle les nourrit avec du bois mâché. Les champignons digèrent le bois, et les termites mangent les champignons. [deadpan] Paulette est agricultrice. Depuis des millions d'années. Sans tracteur. [whispers] Et sans jamais se plaindre du prix de l'essence.",
+   "duree": 21.927,
    "mots": [
     [
      0.116,
@@ -4904,6 +6259,51 @@
      17.785,
      18.246,
      "tracteur."
+    ],
+    [
+     18.633,
+     18.807,
+     "Et"
+    ],
+    [
+     18.845,
+     19.115,
+     "sans"
+    ],
+    [
+     19.153,
+     19.519,
+     "jamais"
+    ],
+    [
+     19.557,
+     19.731,
+     "se"
+    ],
+    [
+     19.77,
+     20.231,
+     "plaindre"
+    ],
+    [
+     20.27,
+     20.443,
+     "du"
+    ],
+    [
+     20.482,
+     20.751,
+     "prix"
+    ],
+    [
+     20.79,
+     20.963,
+     "de"
+    ],
+    [
+     21.002,
+     21.463,
+     "l'essence."
     ]
    ],
    "maquette": true
@@ -4911,8 +6311,8 @@
   "s3_04": {
    "id": "s3_04",
    "section": "s3",
-   "texte": "[dramatic] Et tout en bas, il y a la reine. Énorme, immobile, gonflée comme un saucisson. Elle pond des milliers d'œufs par jour, pendant des années. [sarcastic] Paulette construit la tour, cultive le jardin, nourrit la reine… et la reine, elle, ne se lève jamais.",
-   "duree": 17.043,
+   "texte": "[dramatic] Et tout en bas, il y a la reine. Énorme, immobile, gonflée comme un saucisson. Elle pond des milliers d'œufs par jour, pendant des années. [sarcastic] Paulette construit la tour, cultive le jardin, nourrit la reine… et la reine, elle, ne se lève jamais. [deadpan] Je ne dirai pas à qui ça me fait penser. Mon producteur regarde peut-être.",
+   "duree": 22.149,
    "mots": [
     [
      0.116,
@@ -5128,6 +6528,76 @@
      16.214,
      16.579,
      "jamais."
+    ],
+    [
+     16.966,
+     17.139,
+     "Je"
+    ],
+    [
+     17.178,
+     17.352,
+     "ne"
+    ],
+    [
+     17.39,
+     17.708,
+     "dirai"
+    ],
+    [
+     17.746,
+     17.968,
+     "pas"
+    ],
+    [
+     18.006,
+     18.132,
+     "à"
+    ],
+    [
+     18.17,
+     18.392,
+     "qui"
+    ],
+    [
+     18.43,
+     18.604,
+     "ça"
+    ],
+    [
+     18.643,
+     18.816,
+     "me"
+    ],
+    [
+     18.855,
+     19.124,
+     "fait"
+    ],
+    [
+     19.163,
+     19.528,
+     "penser."
+    ],
+    [
+     19.915,
+     20.136,
+     "Mon"
+    ],
+    [
+     20.175,
+     20.732,
+     "producteur"
+    ],
+    [
+     20.771,
+     21.184,
+     "regarde"
+    ],
+    [
+     21.223,
+     21.684,
+     "peut-être."
     ]
    ],
    "maquette": true
@@ -5135,8 +6605,8 @@
   "s3_05": {
    "id": "s3_05",
    "section": "s3",
-   "texte": "[warmly] Des architectes humains se sont inspirés de ces tours pour aérer leurs bâtiments sans climatisation. Paulette n'a jamais vu son chef-d'œuvre. [amused] Mais elle a donné des cours à des ingénieurs. Gratuitement.",
-   "duree": 13.056,
+   "texte": "[warmly] Des architectes humains se sont inspirés de ces tours pour aérer leurs bâtiments sans climatisation. Paulette n'a jamais vu son chef-d'œuvre. [amused] Mais elle a donné des cours à des ingénieurs. Gratuitement. [sarcastic] Les ingénieurs, eux, ont envoyé la facture.",
+   "duree": 16.158,
    "mots": [
     [
      0.116,
@@ -5292,6 +6762,41 @@
      11.938,
      12.591,
      "Gratuitement."
+    ],
+    [
+     12.978,
+     13.2,
+     "Les"
+    ],
+    [
+     13.238,
+     13.796,
+     "ingénieurs,"
+    ],
+    [
+     13.989,
+     14.211,
+     "eux,"
+    ],
+    [
+     14.404,
+     14.626,
+     "ont"
+    ],
+    [
+     14.664,
+     15.03,
+     "envoyé"
+    ],
+    [
+     15.068,
+     15.242,
+     "la"
+    ],
+    [
+     15.28,
+     15.694,
+     "facture."
     ]
    ],
    "maquette": true
@@ -5299,8 +6804,8 @@
   "s2_00": {
    "id": "s2_00",
    "section": "s2",
-   "texte": "[amused] Numéro deux. Voici Thierry. … Thierry est un jardinier satiné, un oiseau d'Australie. Il est noir, avec des reflets bleus, et des yeux violets. [deadpan] Il le sait. Et il compte bien s'en servir.",
-   "duree": 13.664,
+   "texte": "[amused] Numéro deux. Voici Thierry. … Thierry est un jardinier satiné, un oiseau d'Australie. Il est noir, avec des reflets bleus, et des yeux violets. [deadpan] Il le sait. Et il compte bien s'en servir. [whispers] C'est le genre d'oiseau qui se recoiffe dans les flaques.",
+   "duree": 17.333,
    "mots": [
     [
      0.116,
@@ -5461,6 +6966,56 @@
      12.834,
      13.2,
      "servir."
+    ],
+    [
+     13.587,
+     13.856,
+     "C'est"
+    ],
+    [
+     13.895,
+     14.068,
+     "le"
+    ],
+    [
+     14.107,
+     14.424,
+     "genre"
+    ],
+    [
+     14.463,
+     14.876,
+     "d'oiseau"
+    ],
+    [
+     14.915,
+     15.136,
+     "qui"
+    ],
+    [
+     15.175,
+     15.348,
+     "se"
+    ],
+    [
+     15.387,
+     15.848,
+     "recoiffe"
+    ],
+    [
+     15.887,
+     16.156,
+     "dans"
+    ],
+    [
+     16.195,
+     16.417,
+     "les"
+    ],
+    [
+     16.455,
+     16.869,
+     "flaques."
     ]
    ],
    "maquette": true
@@ -5468,8 +7023,8 @@
   "s2_01": {
    "id": "s2_01",
    "section": "s2",
-   "texte": "Thierry construit une allée : deux murets de brindilles, bien droits. [sarcastic] Ce n'est pas une maison. Personne ne va y vivre. Ce n'est pas un nid non plus. C'est… une garçonnière. Une installation pour séduire les dames.",
-   "duree": 14.884,
+   "texte": "Thierry construit une allée : deux murets de brindilles, bien droits. [sarcastic] Ce n'est pas une maison. Personne ne va y vivre. Ce n'est pas un nid non plus. C'est… une garçonnière. Une installation pour séduire les dames. [deadpan] Oui, on parle de ça dans une émission pour toute la famille. Restez calmes.",
+   "duree": 20.192,
    "mots": [
     [
      0.116,
@@ -5650,6 +7205,76 @@
      14.102,
      14.42,
      "dames."
+    ],
+    [
+     14.807,
+     15.028,
+     "Oui,"
+    ],
+    [
+     15.221,
+     15.395,
+     "on"
+    ],
+    [
+     15.434,
+     15.751,
+     "parle"
+    ],
+    [
+     15.79,
+     15.963,
+     "de"
+    ],
+    [
+     16.002,
+     16.175,
+     "ça"
+    ],
+    [
+     16.214,
+     16.483,
+     "dans"
+    ],
+    [
+     16.522,
+     16.743,
+     "une"
+    ],
+    [
+     16.782,
+     17.243,
+     "émission"
+    ],
+    [
+     17.282,
+     17.551,
+     "pour"
+    ],
+    [
+     17.59,
+     17.907,
+     "toute"
+    ],
+    [
+     17.946,
+     18.119,
+     "la"
+    ],
+    [
+     18.158,
+     18.571,
+     "famille."
+    ],
+    [
+     18.958,
+     19.324,
+     "Restez"
+    ],
+    [
+     19.362,
+     19.728,
+     "calmes."
     ]
    ],
    "maquette": true
@@ -5926,8 +7551,8 @@
   "s2_03": {
    "id": "s2_03",
    "section": "s2",
-   "texte": "Il fait même de la peinture. Il mâche des fruits, il prend un bout d'écorce dans le bec comme un pinceau, et il repeint ses murs. [deadpan] C'est l'un des très rares oiseaux qui utilise un outil… pour la décoration intérieure.",
-   "duree": 14.602,
+   "texte": "Il fait même de la peinture. Il mâche des fruits, il prend un bout d'écorce dans le bec comme un pinceau, et il repeint ses murs. [deadpan] C'est l'un des très rares oiseaux qui utilise un outil… pour la décoration intérieure. [sarcastic] Pas de mains, pas de nid… mais un nuancier.",
+   "duree": 18.034,
    "mots": [
     [
      0.116,
@@ -6128,6 +7753,51 @@
      13.581,
      14.138,
      "intérieure."
+    ],
+    [
+     14.525,
+     14.746,
+     "Pas"
+    ],
+    [
+     14.785,
+     14.958,
+     "de"
+    ],
+    [
+     14.997,
+     15.314,
+     "mains,"
+    ],
+    [
+     15.508,
+     15.729,
+     "pas"
+    ],
+    [
+     15.768,
+     15.941,
+     "de"
+    ],
+    [
+     15.98,
+     16.201,
+     "nid…"
+    ],
+    [
+     16.588,
+     16.858,
+     "mais"
+    ],
+    [
+     16.896,
+     17.07,
+     "un"
+    ],
+    [
+     17.108,
+     17.57,
+     "nuancier."
     ]
    ],
    "maquette": true
@@ -6135,8 +7805,8 @@
   "s2_04": {
    "id": "s2_04",
    "section": "s2",
-   "texte": "[sarcastic] Mais Thierry a un côté sombre. Quand le voisin a une plus belle allée… il va la saboter. Il vole ses décorations bleues, il démolit ses murs. [chuckles] Le concours de déco, chez les jardiniers, c'est sans pitié.",
-   "duree": 14.181,
+   "texte": "[sarcastic] Mais Thierry a un côté sombre. Quand le voisin a une plus belle allée… il va la saboter. Il vole ses décorations bleues, il démolit ses murs. [chuckles] Le concours de déco, chez les jardiniers, c'est sans pitié. [deadpan] Un oiseau magnifique, avec la mentalité du voisin qui coupe ta haie pendant la nuit.",
+   "duree": 19.689,
    "mots": [
     [
      0.116,
@@ -6322,6 +7992,81 @@
      13.399,
      13.717,
      "pitié."
+    ],
+    [
+     14.104,
+     14.277,
+     "Un"
+    ],
+    [
+     14.316,
+     14.681,
+     "oiseau"
+    ],
+    [
+     14.72,
+     15.277,
+     "magnifique,"
+    ],
+    [
+     15.471,
+     15.74,
+     "avec"
+    ],
+    [
+     15.779,
+     15.952,
+     "la"
+    ],
+    [
+     15.991,
+     16.5,
+     "mentalité"
+    ],
+    [
+     16.539,
+     16.712,
+     "du"
+    ],
+    [
+     16.751,
+     17.116,
+     "voisin"
+    ],
+    [
+     17.155,
+     17.376,
+     "qui"
+    ],
+    [
+     17.415,
+     17.732,
+     "coupe"
+    ],
+    [
+     17.771,
+     17.944,
+     "ta"
+    ],
+    [
+     17.983,
+     18.252,
+     "haie"
+    ],
+    [
+     18.291,
+     18.704,
+     "pendant"
+    ],
+    [
+     18.743,
+     18.917,
+     "la"
+    ],
+    [
+     18.955,
+     19.225,
+     "nuit."
     ]
    ],
    "maquette": true
@@ -6329,8 +8074,8 @@
   "s2_05": {
    "id": "s2_05",
    "section": "s2",
-   "texte": "[amused] Et le moment venu, une femelle passe. Elle inspecte. Elle observe la danse. Et très souvent… elle s'en va visiter l'allée suivante. [warmly] Thierry recommencera demain. Il a le temps, il a du goût… et il a encore plein de bouchons.",
-   "duree": 16.187,
+   "texte": "[amused] Et le moment venu, une femelle passe. Elle inspecte. Elle observe la danse. Et très souvent… elle s'en va visiter l'allée suivante. [warmly] Thierry recommencera demain. Il a le temps, il a du goût… et il a encore plein de bouchons. [whispers] Thierry, si tu nous regardes : ce n'est peut-être pas la déco. C'est peut-être toi.",
+   "duree": 21.592,
    "mots": [
     [
      0.116,
@@ -6531,6 +8276,76 @@
      15.262,
      15.723,
      "bouchons."
+    ],
+    [
+     16.11,
+     16.523,
+     "Thierry,"
+    ],
+    [
+     16.717,
+     16.89,
+     "si"
+    ],
+    [
+     16.929,
+     17.102,
+     "tu"
+    ],
+    [
+     17.141,
+     17.41,
+     "nous"
+    ],
+    [
+     17.449,
+     17.91,
+     "regardes"
+    ],
+    [
+     17.949,
+     18.122,
+     "ce"
+    ],
+    [
+     18.161,
+     18.43,
+     "n'est"
+    ],
+    [
+     18.469,
+     18.93,
+     "peut-être"
+    ],
+    [
+     18.969,
+     19.191,
+     "pas"
+    ],
+    [
+     19.229,
+     19.403,
+     "la"
+    ],
+    [
+     19.441,
+     19.711,
+     "déco."
+    ],
+    [
+     20.098,
+     20.367,
+     "C'est"
+    ],
+    [
+     20.406,
+     20.867,
+     "peut-être"
+    ],
+    [
+     20.906,
+     21.127,
+     "toi."
     ]
    ],
    "maquette": true
@@ -6538,8 +8353,8 @@
   "s1_00": {
    "id": "s1_00",
    "section": "s1",
-   "texte": "[excited] Et numéro un. Le chef-d'œuvre de l'épisode. Je vous présente… Hervé ! [amused] Hervé est un poisson-globe. Douze centimètres, gris, des taches blanches. [deadpan] À première vue, Hervé est le moins impressionnant de l'épisode. C'est exprès.",
-   "duree": 15.133,
+   "texte": "[excited] Et numéro un. Le chef-d'œuvre de l'épisode. Je vous présente… Hervé ! [amused] Hervé est un poisson-globe. Douze centimètres, gris, des taches blanches. [deadpan] À première vue, Hervé est le moins impressionnant de l'épisode. C'est exprès. [sarcastic] Oui, le petit poisson gris. Faites-moi confiance. Pour une fois.",
+   "duree": 19.893,
    "mots": [
     [
      0.116,
@@ -6705,6 +8520,56 @@
      14.304,
      14.669,
      "exprès."
+    ],
+    [
+     15.056,
+     15.277,
+     "Oui,"
+    ],
+    [
+     15.471,
+     15.644,
+     "le"
+    ],
+    [
+     15.683,
+     16.0,
+     "petit"
+    ],
+    [
+     16.039,
+     16.452,
+     "poisson"
+    ],
+    [
+     16.491,
+     16.76,
+     "gris."
+    ],
+    [
+     17.147,
+     17.656,
+     "Faites-moi"
+    ],
+    [
+     17.695,
+     18.204,
+     "confiance."
+    ],
+    [
+     18.591,
+     18.861,
+     "Pour"
+    ],
+    [
+     18.9,
+     19.121,
+     "une"
+    ],
+    [
+     19.16,
+     19.429,
+     "fois."
     ]
    ],
    "maquette": true
@@ -6712,8 +8577,8 @@
   "s1_01": {
    "id": "s1_01",
    "section": "s1",
-   "texte": "Hervé n'a ni mains, ni pattes, ni outils. Il a juste son ventre et ses nageoires. Il se couche sur le sable… et il nage en ligne droite, en battant des nageoires. Ça creuse un sillon. [chuckles] Puis il recommence. Des dizaines de fois. Dans toutes les directions.",
-   "duree": 18.259,
+   "texte": "Hervé n'a ni mains, ni pattes, ni outils. Il a juste son ventre et ses nageoires. Il se couche sur le sable… et il nage en ligne droite, en battant des nageoires. Ça creuse un sillon. [chuckles] Puis il recommence. Des dizaines de fois. Dans toutes les directions. [deadpan] Vu de loin, on dirait qu'il fait n'importe quoi. Vu de près aussi.",
+   "duree": 22.971,
    "mots": [
     [
      0.116,
@@ -6949,6 +8814,71 @@
      17.237,
      17.794,
      "directions."
+    ],
+    [
+     18.181,
+     18.355,
+     "Vu"
+    ],
+    [
+     18.393,
+     18.567,
+     "de"
+    ],
+    [
+     18.605,
+     18.875,
+     "loin,"
+    ],
+    [
+     19.068,
+     19.242,
+     "on"
+    ],
+    [
+     19.28,
+     19.646,
+     "dirait"
+    ],
+    [
+     19.684,
+     19.954,
+     "qu'il"
+    ],
+    [
+     19.992,
+     20.262,
+     "fait"
+    ],
+    [
+     20.3,
+     20.762,
+     "n'importe"
+    ],
+    [
+     20.8,
+     21.07,
+     "quoi."
+    ],
+    [
+     21.457,
+     21.63,
+     "Vu"
+    ],
+    [
+     21.669,
+     21.842,
+     "de"
+    ],
+    [
+     21.881,
+     22.15,
+     "près"
+    ],
+    [
+     22.189,
+     22.506,
+     "aussi."
     ]
    ],
    "maquette": true
@@ -6956,8 +8886,8 @@
   "s1_02": {
    "id": "s1_02",
    "section": "s1",
-   "texte": "[dramatic] Au bout d'une semaine, ça donne ça. Une rosace parfaite de deux mètres de large. Des cercles, des rayons, des motifs réguliers. [sarcastic] Pendant des années, les plongeurs ont cru à des extraterrestres. C'était Hervé.",
-   "duree": 14.324,
+   "texte": "[dramatic] Au bout d'une semaine, ça donne ça. Une rosace parfaite de deux mètres de large. Des cercles, des rayons, des motifs réguliers. [sarcastic] Pendant des années, les plongeurs ont cru à des extraterrestres. C'était Hervé. [whispers] Les extraterrestres sont un peu vexés, d'ailleurs.",
+   "duree": 17.607,
    "mots": [
     [
      0.116,
@@ -7128,6 +9058,41 @@
      13.542,
      13.859,
      "Hervé."
+    ],
+    [
+     14.246,
+     14.468,
+     "Les"
+    ],
+    [
+     14.506,
+     15.304,
+     "extraterrestres"
+    ],
+    [
+     15.342,
+     15.612,
+     "sont"
+    ],
+    [
+     15.65,
+     15.824,
+     "un"
+    ],
+    [
+     15.862,
+     16.084,
+     "peu"
+    ],
+    [
+     16.122,
+     16.44,
+     "vexés,"
+    ],
+    [
+     16.633,
+     17.143,
+     "d'ailleurs."
     ]
    ],
    "maquette": true
@@ -7359,8 +9324,8 @@
   "s1_04": {
    "id": "s1_04",
    "section": "s1",
-   "texte": "[chuckles] Évidemment, c'est pour une femelle. Elle vient, elle inspecte, et si l'œuvre lui plaît, elle pond au centre. [warmly] Ensuite, elle s'en va. Et Hervé reste seul, pour garder les œufs.",
-   "duree": 12.333,
+   "texte": "[chuckles] Évidemment, c'est pour une femelle. Elle vient, elle inspecte, et si l'œuvre lui plaît, elle pond au centre. [warmly] Ensuite, elle s'en va. Et Hervé reste seul, pour garder les œufs. [sarcastic] Elle prend l'œuvre, elle laisse l'artiste. Classique.",
+   "duree": 16.013,
    "mots": [
     [
      0.116,
@@ -7511,6 +9476,41 @@
      11.599,
      11.869,
      "œufs."
+    ],
+    [
+     12.256,
+     12.525,
+     "Elle"
+    ],
+    [
+     12.564,
+     12.881,
+     "prend"
+    ],
+    [
+     12.92,
+     13.285,
+     "l'œuvre,"
+    ],
+    [
+     13.478,
+     13.748,
+     "elle"
+    ],
+    [
+     13.786,
+     14.152,
+     "laisse"
+    ],
+    [
+     14.191,
+     14.652,
+     "l'artiste."
+    ],
+    [
+     15.039,
+     15.548,
+     "Classique."
     ]
    ],
    "maquette": true
@@ -7737,8 +9737,8 @@
   "sconclusion_00": {
    "id": "sconclusion_00",
    "section": "sconclusion",
-   "texte": "[amused] Alors, récapitulons. Didier bouche les rivières parce qu'il déteste les fuites. Monique vit dans un immeuble centenaire. Nadine tend des ponts de vingt-cinq mètres. Paulette climatise une tour… sans la voir. Thierry décore sa garçonnière avec des bouchons. Et Hervé dessine des rosaces avec son ventre.",
-   "duree": 20.28,
+   "texte": "[amused] Alors, récapitulons. Didier bouche les rivières parce qu'il déteste les fuites. Monique vit dans un immeuble centenaire. Nadine tend des ponts de vingt-cinq mètres. Paulette climatise une tour… sans la voir. Thierry décore sa garçonnière avec des bouchons. Et Hervé dessine des rosaces avec son ventre. [deadpan] Aucun n'a de diplôme. Et ils construisent tous mieux que moi.",
+   "duree": 24.557,
    "mots": [
     [
      0.116,
@@ -7969,6 +9969,61 @@
      19.451,
      19.816,
      "ventre."
+    ],
+    [
+     20.203,
+     20.52,
+     "Aucun"
+    ],
+    [
+     20.559,
+     20.732,
+     "n'a"
+    ],
+    [
+     20.771,
+     20.944,
+     "de"
+    ],
+    [
+     20.983,
+     21.396,
+     "diplôme."
+    ],
+    [
+     21.783,
+     21.957,
+     "Et"
+    ],
+    [
+     21.996,
+     22.217,
+     "ils"
+    ],
+    [
+     22.256,
+     22.909,
+     "construisent"
+    ],
+    [
+     22.948,
+     23.217,
+     "tous"
+    ],
+    [
+     23.256,
+     23.573,
+     "mieux"
+    ],
+    [
+     23.612,
+     23.833,
+     "que"
+    ],
+    [
+     23.872,
+     24.093,
+     "moi."
     ]
    ],
    "maquette": true
@@ -8324,8 +10379,8 @@
   "sconclusion_03": {
    "id": "sconclusion_03",
    "section": "sconclusion",
-   "texte": "[sarcastic] Abonne-toi pour ne rater aucun épisode de Super-Bêtes. La semaine prochaine, on parle des empoisonneurs. [dramatic] Et je te conseille de ne toucher à rien.",
-   "duree": 9.746,
+   "texte": "[sarcastic] Abonne-toi pour ne rater aucun épisode de Super-Bêtes. La semaine prochaine, on parle des empoisonneurs. [dramatic] Et je te conseille de ne toucher à rien. [whispers] Sérieusement. Rien. Même pas la télécommande.",
+   "duree": 13.263,
    "mots": [
     [
      0.116,
@@ -8446,6 +10501,36 @@
      9.012,
      9.282,
      "rien."
+    ],
+    [
+     9.669,
+     10.322,
+     "Sérieusement."
+    ],
+    [
+     10.709,
+     10.978,
+     "Rien."
+    ],
+    [
+     11.365,
+     11.635,
+     "Même"
+    ],
+    [
+     11.673,
+     11.895,
+     "pas"
+    ],
+    [
+     11.934,
+     12.107,
+     "la"
+    ],
+    [
+     12.146,
+     12.799,
+     "télécommande."
     ]
    ],
    "maquette": true
