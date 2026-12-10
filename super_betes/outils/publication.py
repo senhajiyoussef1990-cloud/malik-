@@ -23,7 +23,7 @@ INFOS = {
         "sources": "Storey ; Larson et al. 2014 (grenouille des bois) · UICN (axolotl) · Buffenstein ; Park et al., Science 2017 (rat-taupe nu) · Nielsen et al., Science 2016 (requin du Groenland) · Jönsson et al. 2008 ; Tsujimoto et al. 2016 (tardigrade) · Piraino et al. 1996 (Turritopsis dohrnii)",
     },
     "ep02_les_arnaqueurs": {
-        "avant": "▶️ Épisode précédent · Les Immortels : https://youtu.be/-Kgr2-d_TwA\n\n",
+        "avant": "▶️ Épisode précédent · Les Immortels : https://youtu.be/whgYGUA4m9s\n\n",
         "titre": "Les PIRES arnaqueurs de la nature 🕵️ (il fait le mort… et ça marche) | Super-Bêtes #2",
         "accroche": "Un opossum qui joue le cadavre, un oiseau qui crie « au loup » pour voler ton repas, une luciole femme fatale, une mante qui fait plus de vues qu'une fleur, un coucou qui fait garder ses enfants… et Mireille, la pieuvre aux mille visages. Enquête sur les plus grands escrocs du règne animal !",
         "chapitres": {"s0": "La « victime »", "s6": "N°6 · Gilbert, l'opossum qui fait le mort", "s5": "N°5 · Dédé, le drongo menteur", "s4": "N°4 · Vanessa, la luciole femme fatale", "s3": "N°3 · Jessica, la mante orchidée", "s2": "N°2 · Jean-Michel, le coucou", "s1": "N°1 · Mireille, la pieuvre mimétique", "sconclusion": "Les suspects (et ton avocat préféré)"},
@@ -31,7 +31,7 @@ INFOS = {
         "sources": "Francq 1969 ; Gabrielsen & Smith 1985 (opossum) · Flower 2011 ; Flower, Gribble & Ridley, Science 2014 (drongo) · Lloyd 1965, 1975 ; Eisner et al., PNAS 1997 (Photuris) · O'Hanlon et al., The American Naturalist 2014 (mante orchidée) · Davies, Cuckoo 2015 (coucou) · Norman, Finn & Tregenza, Proc. R. Soc. B 2001 (pieuvre mimétique)",
     },
     "ep03_les_costauds": {
-        "avant": "▶️ Épisode 1 · Les Immortels : https://youtu.be/-Kgr2-d_TwA\n\n",
+        "avant": "▶️ Épisode 1 · Les Immortels : https://youtu.be/whgYGUA4m9s\n\n",
         "titre": "Les animaux les plus FORTS du monde 💪 (le n°1 boxe à 80 km/h) | Super-Bêtes #3",
         "accroche": "Une puce qui saute 100 fois sa taille, une fourmi au cou d'acier, le crocodile à la morsure record, un bousier qui tire 1141 fois son poids… battu par un acarien grand comme un point. Et Rocky, la crevette-mante qui boxe plus fort que tout le monde. Bienvenue au championnat des costauds !",
         "chapitres": {"s0": "Le championnat des costauds", "s6": "N°6 · Ginette, la puce", "s5": "N°5 · Fabrice, la fourmi", "s4": "N°4 · Bruno, le crocodile marin", "s3": "N°3 · Roger, le bousier", "s2": "N°2 · Mimi, l'acarien", "s1": "N°1 · Rocky, la crevette-mante paon", "sconclusion": "Le podium (et ton bras de fer)"},

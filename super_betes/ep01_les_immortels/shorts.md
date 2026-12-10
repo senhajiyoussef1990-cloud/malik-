@@ -12,7 +12,7 @@ Cet animal a survécu dans l'ESPACE 🚀 (sans combinaison) #Shorts
 **Description YouTube**
 En 2007, des tardigrades ont été envoyés dans l'espace… sans aucune protection. Et certains sont revenus vivants. Voici Gérard, l'animal le plus increvable de la planète.
 
-🎬 L'épisode complet : https://youtu.be/-Kgr2-d_TwA
+🎬 L'épisode complet : https://youtu.be/whgYGUA4m9s
 #tardigrade #animaux #espace #science #superbetes #shorts
 
 **Légende TikTok / Instagram**
@@ -28,7 +28,7 @@ Cette méduse ne meurt JAMAIS 🪼 (elle remonte le temps) #Shorts
 **Description YouTube**
 Quand elle vieillit ou se blesse, Josiane redevient bébé… et recommence sa vie. Turritopsis dohrnii, la méduse immortelle.
 
-🎬 L'épisode complet : https://youtu.be/-Kgr2-d_TwA
+🎬 L'épisode complet : https://youtu.be/whgYGUA4m9s
 #meduse #immortelle #animaux #science #superbetes #shorts
 
 **Légende TikTok / Instagram**
@@ -44,7 +44,7 @@ Ce requin a peut-être 400 ANS 🦈 (et il nage à 1 km/h) #Shorts
 **Description YouTube**
 Le requin du Groenland est le vertébré qui vit le plus longtemps : environ 400 ans. Papy Jean-Claude était peut-être déjà né sous Louis XIII.
 
-🎬 L'épisode complet : https://youtu.be/-Kgr2-d_TwA
+🎬 L'épisode complet : https://youtu.be/whgYGUA4m9s
 #requin #requindugroenland #animaux #science #superbetes #shorts
 
 **Légende TikTok / Instagram**
