@@ -9,6 +9,8 @@ const stills = opt('--images') ? opt('--images').split(',').map(Number) : null, 
 const SCRIPTS = ['commun.js', 'tardigrade.js', 'decor_mousse.js', 'axolotl.js', 'decor_canal.js', 'grenouille.js', 'decor_foret.js', 'rat_taupe.js', 'decor_tunnel.js', 'requin.js', 'decor_arctique.js', 'meduse.js', 'decor_nuit.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep3_animaux.js', 'vignettes.js', 'sans_humains.js', 'vignettes_ep1.js', 'ouverture.js', 'kevin_intro.js', 'episode1.js'];
 if (nomEp.startsWith('ep02')) SCRIPTS.splice(0, SCRIPTS.length, 'commun.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'vignettes.js', 'sans_humains.js', 'vignettes_ep2.js', 'episode2.js');
 if (nomEp.startsWith('ep03')) SCRIPTS.splice(0, SCRIPTS.length, 'commun.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'ep3_decors.js', 'vignettes.js', 'sans_humains.js', 'episode3.js');
+const SAISON = ['commun.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'ep3_decors.js', 'vignettes.js', 'sans_humains.js', 'ep4_animaux.js', 'ep5_animaux.js', 'ep6_animaux.js', 'ep7_animaux.js', 'ep8_animaux.js', 'saison.js'];
+const NUM = +nomEp.slice(2, 4); if (NUM >= 4) SCRIPTS.splice(0, SCRIPTS.length, ...SAISON, ...(NUM === 8 ? ['tardigrade.js', 'meduse.js'] : []), `episode${NUM}.js`);
 const EPJ = fs.readFileSync(path.join(ep, 'voix/episode.json'), 'utf8');
 const police = fs.readFileSync(path.join(D, 'fonts/Montserrat.ttf')).toString('base64');
 async function page(b) {
@@ -16,7 +18,7 @@ async function page(b) {
   const errs = []; pg.on('pageerror', e => errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
   await pg.setContent(`<style>@font-face{font-family:Montserrat;src:url(data:font/ttf;base64,${police}) format('truetype');font-weight:100 900}body{margin:0}</style><canvas id="c" width="1920" height="1080"></canvas><span style="font:900 20px Montserrat">a</span>`);
   await pg.evaluate(() => document.fonts.ready);
-  await pg.addScriptTag({ content: `const EP = ${EPJ};` });
+  await pg.addScriptTag({ content: `const EP = ${EPJ}; const EP_NOM = ${JSON.stringify(nomEp)};` });
   for (const s of SCRIPTS) await pg.addScriptTag({ path: path.join(D, s) });
   if (errs.length) { console.error('ERREURS', errs); process.exit(1); }
   pg.errs = errs;
