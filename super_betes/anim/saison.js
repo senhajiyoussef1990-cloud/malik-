@@ -154,15 +154,53 @@ function sectionAnimal(cfg) {
   const JEU = []; for (const [rid, mot, d, type, o = {}, n = 1] of cfg.jeu || []) JEU.push([M(rid, mot, n), d, type, o]);
   const auto = ['oui', 'penche', 'fier', 'regarde', 'hop', 'rire']; let ia = 0;
   for (const ts of debutsPhrases(cfg.sid)) if (!JEU.some(([a]) => Math.abs(a - ts) < 1.5)) { const ty = auto[ia++ % auto.length]; JEU.push([ts + .2, ty === 'hop' ? .8 : 1.2, ty, ty === 'regarde' ? { r: [-.12, .25] } : {}]); }
+  const FIG_S = cfg.figurants ?? FIGURANTS[cfg.sid];
   return (c, t) => {
     scene(c, t, plans(t, cam), cfg.decor[0], cfg.decor[1], (c) => {
       if (cfg.monde) cfg.monde(c, t, T);
+      figurants(c, t, FIG_S);
       jouer(c, cfg.ancre, X, Y, Sc, t, JEU, { ferme: clignement(t, cfg.num), sourire: .7, ...(cfg.base || {}) }, (o) => cfg.dessin(c, X, Y, Sc, o, t, T), cfg.num);
+      figurants(c, t, FIG_S, 1);
       if (cfg.avant) cfg.avant(c, t, T);
     });
     C.dessine(c, t);
     fondus(c, t, S);
   };
+}
+
+
+// ===================================================================== figurants
+// Petite faune qui vit autour de la star, cohérente avec le décor. Tous les dessins regardent à droite, les pieds en (0, 0).
+// liste : [[type, x, y, s, o]] ; o : { d: -1 retourne, va: [x0, x1] aller-retour, passe: [x0, x1] traversée en boucle,
+//   v: vitesse px/s, vol: amplitude verticale, f: fréquence, saute: hauteur des sauts, ph: phase, ang: inclinaison, de/a: fenêtre de temps,
+//   avant: 1 (devant la star), o: options propres au dessin }
+const cligne = (t, ph) => ((t * .37 + ph * .71) % 1) < .04 ? 1 : 0;
+const FIG = {
+  oiseau: (c, s, t) => oiseau(c, 0, 0, s, t), escargot: (c, s, t) => escargot(c, 0, 0, s, t), tortue: (c, s, t) => tortue(c, 0, 0, s, t),
+  papillon: (c, s, t) => papillon(c, 0, 0, s, t), chenille: (c, s, t) => chenille(c, 0, 0, s, t), coccinelle: (c, s, t) => coccinelle(c, 0, 0, s, t),
+  souris: (c, s, t) => souris(c, 0, 0, s, t), abeille: (c, s, t, m, o) => abeille(c, 0, 0, s, t, o), sardine: (c, s, t) => sardine(c, 0, 0, s, Math.sin(t * 3) * .1),
+  bebeHippo: (c, s, t) => bebeHippo(c, 0, 0, s, Math.sin(t * 2) * .2), chauveSouris: (c, s, t) => chauveSouris(c, 0, 0, s, t), araignee: (c, s, t) => { c.strokeStyle = 'rgba(230,230,230,.7)'; c.lineWidth = 2; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -1400); c.stroke(); araignee(c, 0, 0, s, t); },
+  lion: (c, s, t) => lion(c, 0, 0, s, t), aigle: (c, s, t) => aigle(c, 0, 0, s, t), ours: (c, s, t) => ours(c, 0, 0, s, t),
+  drongo: (c, s, t, m, o) => oiseauPerche(c, 0, 0, s, 'drongo', o), coucou: (c, s, t, m, o) => oiseauPerche(c, 0, 0, s, 'coucou', o), rousserolle: (c, s, t, m, o) => oiseauPerche(c, 0, 0, s, 'rousserolle', o),
+  bonhomme: (c, s, t, m, o) => bonhomme(c, 0, 0, s, { jambes: m ? t * 8 : null, ...o }),
+};
+for (const n of ['opossum', 'suricate', 'luciole', 'mante', 'pieuvre', 'renard', 'poisson', 'puce', 'fourmi', 'crocodile', 'bousier', 'acarien', 'crevetteMante', 'crabe', 'chat', 'chien',
+  'castor', 'tisserin', 'araigneeDarwin', 'termite', 'jardinier', 'jardiniere', 'poissonGlobe', 'loris', 'pitohui', 'ornithorynque', 'bombardier', 'crapaud', 'cone', 'grenouilleDoree',
+  'voilier', 'guepard', 'cicindele', 'fourmiPiege', 'martinet', 'faucon', 'kiwi', 'cecilie', 'pipa', 'manchot', 'hippocampe', 'pieuvreFonds', 'teigne', 'crotale', 'elephant', 'effraie', 'condylure', 'caouanne'])
+  FIG[n] = ((f) => (c, s, t, m, o) => f(c, 0, 0, s, { t, marche: m ? t * 6 : 0, phase: t * 6, course: m ? .5 : 0, ...o }))(eval(n));
+function figurants(c, t, liste, avant = 0) {
+  if (!liste) return;
+  liste.forEach(([ty, x, y, s, o = {}], i) => {
+    if (!o.avant !== !avant || (o.de && t < o.de) || (o.a && t > o.a)) return;
+    const ph = o.ph ?? i * .37; let px = x, py = y, d = o.d || 1, m = 0;
+    if (o.va) { const [x0, x1] = o.va, L = Math.abs(x1 - x0), sg = Math.sign(x1 - x0), p = ((t + ph * 40) * (o.v || 60)) % (2 * L), aller = p < L; px = x0 + sg * (aller ? p : 2 * L - p); d = aller ? sg : -sg; m = 1; }
+    if (o.passe) { const [x0, x1] = o.passe, L = Math.abs(x1 - x0), sg = Math.sign(x1 - x0); px = x0 + sg * (((t + ph * 40) * (o.v || 120)) % L); d = sg; m = 1; }
+    if (o.vol) py += Math.sin(t * (o.f || 2) + ph * 6) * o.vol;
+    if (o.saute) py -= Math.abs(Math.sin(t * (o.f || 3) + ph * 5)) * o.saute;
+    c.save(); c.translate(px, py); if (o.ang) c.rotate(o.ang); c.scale(d, 1);
+    FIG[ty](c, s, t + ph * 3, m, { ferme: cligne(t, ph), regard: [.3, 0], ...(o.o || {}) });
+    c.restore();
+  });
 }
 
 // ===================================================================== transitions, ouverture, conclusion
@@ -205,6 +243,8 @@ function conclusionType(cfg) {
   return (c, t) => {
     scene(c, t, { x: 0, y: 40, z: 1.04 }, cfg.decor[0], cfg.decor[1], (c) => {
       if (cfg.fond) cfg.fond(c, t, T);
+      figurants(c, t, cfg.figurants ?? FIGURANTS.sconclusion);
+      figurants(c, t, cfg.figurants ?? FIGURANTS.sconclusion, 1);
       const n = cfg.dessins.length;
       for (let i = 0; i < n; i++) {
         const a = accent(t, i), x = W / 2 + (i - (n - 1) / 2) * cfg.pas;

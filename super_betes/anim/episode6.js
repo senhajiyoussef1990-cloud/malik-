@@ -25,7 +25,7 @@ function secOuverture() {
     radar(c, 1500, 790, 1.1, fl, aff, fen(t, T.record + .3, S.fin, .5), t);
     if (t < T.fred) { const k = clamp((t - T.voiture + 1.5) / 3); voitureCourse(c, lerp(-500, 2400, k), 900, 1, t); }
     if (t > T.fred - .5) { const p = clamp((t - T.plie) / (T.record - T.plie)); if (t < T.plie) faucon(c, 900, 520 + Math.sin(t * 2) * 10, .9, { t, sourire: .9, gonfle: .5 }); else { const y = lerp(-200, 1400, p); faucon(c, 1400, y, .9, { t, pique: 1, membrane: 1 }); for (let i = 0; i < 6; i++) { c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 6; c.beginPath(); c.moveTo(1320 + i * 30, y - 200 - i * 40); c.lineTo(1320 + i * 30, y - 500 - i * 40); c.stroke(); } } }
-    C.dessine(c, t);
+    figurants(c, t, FIGURANTS.s0); C.dessine(c, t);
     if (t > T.impr && t < T.fred) bonhomme(c, 300, 960, .9, { animal: 'chien', haut: '#1a2a5a', bas: '#1a2a5a', brasD: -.8, bouche: 'sourire', lunettes: 1 });
     noir(c, 1 - t / .6);
   };

@@ -32,7 +32,7 @@ function secOuverture() {
       const k = clamp((t - T.traverse) / (T.revenue - T.traverse + 1));
       if (t < T.traverse) caouanne(c, 960, 900, .5, { t, bebe: 1, nage: 0, sable: 1 }); else if (k < 1) caouanne(c, 300 + k * 1300, 640, .4, { t, nage: 1, bebe: 1 - k }); else caouanne(c, 960, 920, .9, { t, nage: 0, sable: 1 });
     }
-    C.dessine(c, t);
+    figurants(c, t, FIGURANTS.s0); C.dessine(c, t);
     noir(c, 1 - t / .6);
   };
 }

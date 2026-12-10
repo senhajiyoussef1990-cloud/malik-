@@ -34,7 +34,7 @@ function secOuverture() {
     plein(c, '#c89a6a'); c.beginPath(); c.rect(1620, 420, 220, 460); remplir(c); c.fillStyle = '#9fd4f4'; c.fillRect(1640, 440, 180, 420); for (let i = 0; i < 12; i++) rond(c, 1660 + (i % 4) * 46, 470 + Math.floor(i / 4) * 30 + (t * 120 % 30), 4, '#fff');
     bonhomme(c, 600, 900, .95, { animal: 'lapin', haut: '#2a3a5a', bas: '#2a3a5a', brasD: -1.2 - Math.sin(t * 3) * .2, bouche: 'sourire' });
     bonhomme(c, 330, 900, .8, { animal: 'chat', haut: '#c04a7a', bas: '#3a3a5a', brasG: .2, yeux: t > T.lit ? 'ronds' : 'ouverts', bouche: t > T.lit ? 'o' : 'sourire' });
-    bonhomme(c, 180, 900, .75, { animal: 'chat', haut: '#4a8a5a', bas: '#3a3a5a', couleur: 1, yeux: t > T.carres ? 'ronds' : 'ouverts', sueur: t > T.etage ? 1 : 0 });
+    bonhomme(c, 180, 900, .75, { animal: 'renard', haut: '#4a8a5a', bas: '#3a3a5a', couleur: 1, yeux: t > T.carres ? 'ronds' : 'ouverts', sueur: t > T.etage ? 1 : 0 });
   };
   const fond = (c, t, d) => { c.fillStyle = '#e8dcb8'; c.fillRect(0, 0, W, H); const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(40,120,180,.55)'); g.addColorStop(1, 'rgba(40,120,180,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
     rosace(c, W / 2, 700, 720, clamp((t - T.herve + .5) / (T.semaine - T.herve + .5)), .42);
@@ -42,7 +42,7 @@ function secOuverture() {
     poissonGlobe(c, W / 2 + Math.cos(a) * rr * .9, 720 + Math.sin(a) * rr * .35, .55, { t, nage: 1, regard: [.5, .2] }); };
   return (c, t) => {
     if (t < T.herve - .5) studio(c, t); else fond(c, t);
-    C.dessine(c, t);
+    figurants(c, t, FIGURANTS.s0); C.dessine(c, t);
     noir(c, 1 - t / .6);
   };
 }
