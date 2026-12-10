@@ -13,6 +13,8 @@ const ANIMAUX = {
   hibou:   { poil: '#9a7048', clair: '#f2e4c8', oreilles: 'plumes', museau: 'bec', grandsYeux: 1 },
   tortue:  { poil: '#8ac060', clair: '#cfe8a0', oreilles: 'aucune', museau: 'court' },
   loutre:  { poil: '#7a5236', clair: '#d8b896', oreilles: 'petites', museau: 'chien' },
+  sanglier: { poil: '#6a4a32', clair: '#a8886a', oreilles: 'pointues', museau: 'cochon', interieur: '#3a2418' },
+  raton:   { poil: '#9a9aa2', clair: '#e8e8ee', oreilles: 'pointues', museau: 'chien', interieur: '#3a3a40', masque: '#2a2a30' },
 };
 function teteAnimale(c, a, yeux, bouche, lunettes, cheveux, sueur) {
   const A = ANIMAUX[a] || ANIMAUX.chien, P = A.poil;

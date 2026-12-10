@@ -222,6 +222,13 @@ function conclusionType(cfg) {
     noir(c, 1 - (t - S.debut) / .45);
   };
 }
+// petits outils de dessin communs aux épisodes
+const lbl = (c, txt, x, y, t = 34, col = BRUN, fond = '#fff') => titre(c, txt, x, y, t, { couleur: col, contour: fond, ombre: false });
+const eauV = (c, y, col = '#5ab0e0') => { c.fillStyle = col; c.fillRect(0, y, 640, 420 - y); c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 3; for (let i = 0; i < 8; i++) { c.beginPath(); c.moveTo(40 + i * 80, y + 20 + (i % 3) * 30); c.lineTo(80 + i * 80, y + 20 + (i % 3) * 30); c.stroke(); } };
+const ciel = (c, h = '#bfe4ff', b = '#eef8ff') => { const g = c.createLinearGradient(0, 0, 0, 420); g.addColorStop(0, h); g.addColorStop(1, b); c.fillStyle = g; c.fillRect(0, 0, 640, 420); };
+const pop = (d, a = 0, dur = .35) => easeOut(clamp((d - a) / dur));
+const S_fin = (sid) => TL.S[sid].fin;
+const emo = (c, e, x, y, u, d) => emote(c, e, x - 60 * u / 100 * 1.6, y + 160 * u / 100 * 1.6, u, d, 1);
 // vignette sur la phrase qui contient le mot : v(C, 's6_00', 'dents', fond, dessin, cote, legende, n)
 const v = (C, rid, mot, fond, dessin, cote = 'g', legende = null, n = 1) => vig(C, P(rid, mot, n), fond, dessin, cote, legende);
 // assemblage : SECTIONS = { s0: ..., s6: ..., ... } ; TITRES_AFFICHE = { s6: ['N°6', 'DIDIER'], ... }

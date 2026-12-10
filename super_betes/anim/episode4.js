@@ -13,11 +13,6 @@ function FICHE(c, x, y, s, f, tampon) {
   if (tampon) { c.save(); c.translate(10, -30); c.rotate(-.22); c.strokeStyle = ROUGE; c.lineWidth = 9; c.strokeRect(-140, -40, 280, 80); titre(c, f.tampon, 0, 0, f.tampon.length > 8 ? 34 : 48, { couleur: ROUGE, contour: '#fbf8f0', ombre: false }); c.restore(); }
   c.restore();
 }
-const lbl = (c, txt, x, y, t = 34, col = BRUN, fond = '#fff') => titre(c, txt, x, y, t, { couleur: col, contour: fond, ombre: false });
-const eauV = (c, y, col = '#5ab0e0') => { c.fillStyle = col; c.fillRect(0, y, 640, 420 - y); c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 3; for (let i = 0; i < 8; i++) { c.beginPath(); c.moveTo(40 + i * 80, y + 20 + (i % 3) * 30); c.lineTo(80 + i * 80, y + 20 + (i % 3) * 30); c.stroke(); } };
-const ciel = (c, h = '#bfe4ff', b = '#eef8ff') => { const g = c.createLinearGradient(0, 0, 0, 420); g.addColorStop(0, h); g.addColorStop(1, b); c.fillStyle = g; c.fillRect(0, 0, 640, 420); };
-const pop = (d, a = 0, dur = .35) => easeOut(clamp((d - a) / dur));
-const portraitDe = (f) => (c) => f(c);
 
 // ===================================================================== OUVERTURE : le studio, puis Hervé et sa rosace
 function secOuverture() {
@@ -233,8 +228,6 @@ function secHerve() {
     fiche: { prenom: 'HERVÉ', bien: 'ŒUVRE D\'ART (ÉPHÉMÈRE)', tampon: 'CHEF-D\'ŒUVRE', portrait: (c) => { c.fillStyle = '#e8dcb0'; c.fillRect(-130, -128, 260, 170); rosace(c, 0, -10, 140, 1, .5); poissonGlobe(c, 0, 20, .3, { sourire: 1 }); } },
   });
 }
-const S_fin = (sid) => TL.S[sid].fin;
-const emo = (c, e, x, y, u, d) => emote(c, e, x - 60 * u / 100 * 1.6, y + 160 * u / 100 * 1.6, u, d, 1);
 
 // ===================================================================== CONCLUSION : la vitrine de l'agence
 function secConclusion() {
@@ -246,7 +239,7 @@ function secConclusion() {
     dessins: [(c, x, y, s, t, o) => castor(c, x - 20, y, .42 * s, o), (c, x, y, s, t, o) => tisserin(c, x - 20, y, .6 * s, o), (c, x, y, s, t, o) => { filSoie(c, x - 150, y - 260, x + 150, y - 260, 1, 0, 0); araigneeDarwin(c, x, y - 120, .4 * s, o); }, (c, x, y, s, t, o) => termite(c, x - 20, y, .55 * s, o), (c, x, y, s, t, o) => jardinier(c, x - 20, y, .5 * s, { ...o, objet: 'bouchon' }), (c, x, y, s, t, o) => { rosace(c, x, y + 20, 130, 1, .35); poissonGlobe(c, x, y, .5 * s, o); }],
     noms: ['Didier', 'Monique', 'Nadine', 'Paulette', 'Thierry', 'Hervé'], y: 900, pas: 300, echelles: [1.15, 1.25, 1.2, 1.15, 1.2, 1.25],
     commentaire: 'La hutte de Didier. Entrée sous l\'eau, zéro démarcheur.', tampon: 'LA GARÇONNIÈRE ? UN PIÈGE.',
-    gags: (C, T, S) => { C.tam(M('sconclusion_03', 'empoisonneurs'), 'PROCHAINEMENT : LES EMPOISONNEURS', W * .5, H * .7, S.fin, '#6a3aa0', -.06, 60); },
+    gags: (C, T, S) => { C.tam(M('sconclusion_03', 'empoisonneurs'), 'PROCHAINEMENT : LES EMPOISONNEURS', W * .5, H * .42, S.fin, '#6a3aa0', -.06, 60); },
     final: (c, t, T, S) => { const a = M('sconclusion_03', 'rien') + .3; if (t > a) { const k = fen(t, a, S.fin + 3, .1); c.save(); c.globalAlpha = k; c.translate(W / 2, H / 2); c.rotate(-.2); c.strokeStyle = ROUGE; c.lineWidth = 16; c.strokeRect(-330, -100, 660, 200); titre(c, 'VENDU', 0, 0, 140, { couleur: ROUGE, contour: CREME }); c.restore(); } },
   });
 }
