@@ -12,13 +12,13 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 
 ⏱️ Chapitres
 0:00 La « victime »
-0:37 N°6 · Gilbert, l'opossum qui fait le mort
-2:26 N°5 · Dédé, le drongo menteur
-4:16 N°4 · Vanessa, la luciole femme fatale
-5:57 N°3 · Jessica, la mante orchidée
-7:21 N°2 · Jean-Michel, le coucou
-9:59 N°1 · Mireille, la pieuvre mimétique
-11:56 Les suspects (et ton avocat préféré)
+0:45 N°6 · Gilbert, l'opossum qui fait le mort
+2:59 N°5 · Dédé, le drongo menteur
+5:06 N°4 · Vanessa, la luciole femme fatale
+6:59 N°3 · Jessica, la mante orchidée
+8:28 N°2 · Jean-Michel, le coucou
+11:12 N°1 · Mireille, la pieuvre mimétique
+13:27 Les suspects (et ton avocat préféré)
 
 📚 Sources scientifiques
 Francq 1969 ; Gabrielsen & Smith 1985 (opossum) · Flower 2011 ; Flower, Gribble & Ridley, Science 2014 (drongo) · Lloyd 1965, 1975 ; Eisner et al., PNAS 1997 (Photuris) · O'Hanlon et al., The American Naturalist 2014 (mante orchidée) · Davies, Cuckoo 2015 (coucou) · Norman, Finn & Tregenza, Proc. R. Soc. B 2001 (pieuvre mimétique)
