@@ -34,9 +34,9 @@ Légende :
 🎬 Un œil s'ouvre. Il vérifie à gauche, à droite. Le corps se relève, s'époussette, et repart tranquillement en trottinant.
 🎵 La musique s'arrête net. *Klaxon de vélo.*
 
-🗨️ [amused] Et il s'appelle Gilbert. [chuckles] Oui. Gilbert. Il n'est pas mort. Il n'a jamais été mort. Il fait juste ça… quand il a la flemme de se battre.
+🗨️ [amused] Et il s'appelle Gilbert. [chuckles] Oui. Gilbert. Il n'est pas mort. Il n'a jamais été mort. Il fait juste ça… quand il a la flemme de se battre. [whispers] Gilbert, on te voit respirer.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux qui mentent, qui trichent et qui volent. Et croyez-moi, à côté d'eux, Gilbert est un amateur. [excited] Bienvenue dans Super-Bêtes ! Épisode deux : les Arnaqueurs.
+🗨️ [sarcastic] Aujourd'hui, on parle des animaux qui mentent, qui trichent et qui volent. Et croyez-moi, à côté d'eux, Gilbert est un amateur. [excited] Bienvenue dans Super-Bêtes ! Épisode deux : les Arnaqueurs. [whispers] Gardez une main sur votre portefeuille pendant tout l'épisode.
 
 ---
 
@@ -46,15 +46,15 @@ Légende :
 🎵 Banjo tranquille.
 🏷️ **N°6 · GILBERT** — opossum de Virginie · Amérique du Nord · *Faux décès*
 
-🗨️ [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés.
+🗨️ [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. [deadpan] Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.
 
 🎬 Un renard surgit. Gilbert ouvre la gueule et montre ses dents (il en a cinquante). Le renard ne bouge pas. Gilbert sue.
 
-🗨️ Gilbert a cinquante dents. C'est plus que n'importe quel autre mammifère d'Amérique du Nord. [sarcastic] Alors quand un renard l'attaque, il sort ses cinquante dents… et il se rend compte qu'il n'a aucune envie de s'en servir.
+🗨️ Gilbert a cinquante dents. C'est plus que n'importe quel autre mammifère d'Amérique du Nord. [sarcastic] Alors quand un renard l'attaque, il sort ses cinquante dents… et il se rend compte qu'il n'a aucune envie de s'en servir. [deadpan] Cinquante dents. Zéro courage. C'est un record aussi.
 
 🎬 Gilbert s'effondre en arrière, raide, comme dans un vieux western. Langue pendante, yeux vitreux, une petite croix sur chaque œil.
 
-🗨️ [deadpan] Alors il meurt. … Enfin, il fait semblant. Il tombe sur le côté, la bouche ouverte, la langue dehors. Il bave. Son cœur ralentit. [chuckles] Et le plus fort, c'est qu'il ne le décide même pas : son corps le fait tout seul, comme un évanouissement.
+🗨️ [deadpan] Alors il meurt. … Enfin, il fait semblant. Il tombe sur le côté, la bouche ouverte, la langue dehors. Il bave. Son cœur ralentit. [chuckles] Et le plus fort, c'est qu'il ne le décide même pas : son corps le fait tout seul, comme un évanouissement. [whispers] Même son corps abandonne avant lui.
 
 🎬 Un nuage verdâtre sort de derrière Gilbert. Le renard se pince le nez et recule. Des mouches tombent en vol.
 
@@ -62,7 +62,7 @@ Légende :
 
 🎬 Le renard renifle, fait une grimace et s'en va. Gilbert reste raide. Un chronomètre s'emballe : 10 min… 1 h… 3 h…
 
-🗨️ Beaucoup de prédateurs n'aiment pas la viande avariée. Alors le renard renifle, hésite… et s'en va. [sarcastic] Et Gilbert reste allongé. Quelques minutes. Parfois plusieurs heures. Juste au cas où.
+🗨️ Beaucoup de prédateurs n'aiment pas la viande avariée. Alors le renard renifle, hésite… et s'en va. [sarcastic] Et Gilbert reste allongé. Quelques minutes. Parfois plusieurs heures. Juste au cas où. [deadpan] Gilbert reste mort par politesse. Au cas où le renard reviendrait pour un rappel.
 
 🎬 Gilbert se relève, se craque le dos, regarde la caméra d'un air digne.
 
@@ -84,11 +84,11 @@ Légende :
 
 🎬 Un suricate sort un gros scarabée du sable. Dédé le fixe. Gros plan sur ses yeux rouges. Un panneau « miam » clignote au-dessus du scarabée.
 
-🗨️ Dédé, il a un rêve simple : manger. Mais chercher des insectes, ça fatigue. [sarcastic] Alors Dédé a trouvé un métier beaucoup plus reposant : il regarde les suricates travailler.
+🗨️ Dédé, il a un rêve simple : manger. Mais chercher des insectes, ça fatigue. [sarcastic] Alors Dédé a trouvé un métier beaucoup plus reposant : il regarde les suricates travailler. [sarcastic] Dédé n'a pas de métier. Il a des collègues qui travaillent pour lui.
 
 🎬 Dédé lance un cri. Une sirène et un gyrophare apparaissent au-dessus de lui. Les suricates paniquent et plongent dans leur terrier. Le scarabée reste seul.
 
-🗨️ [dramatic] Et dès qu'un suricate trouve un gros morceau… Dédé crie : « Attention, un aigle ! » … [deadpan] Il n'y a pas d'aigle. Il n'y a jamais d'aigle. Les suricates foncent dans leur terrier. Et Dédé descend… et ramasse le repas.
+🗨️ [dramatic] Et dès qu'un suricate trouve un gros morceau… Dédé crie : « Attention, un aigle ! » … [deadpan] Il n'y a pas d'aigle. Il n'y a jamais d'aigle. Les suricates foncent dans leur terrier. Et Dédé descend… et ramasse le repas. [whispers] Les suricates, si vous nous regardez : il n'y a jamais d'aigle.
 
 🎬 Dédé vole le scarabée et l'avale d'un coup. Il se recoiffe une plume.
 
@@ -102,7 +102,7 @@ Légende :
 
 🗨️ [deadpan] Et ça rapporte. Une bonne partie de ce que Dédé mange, ce sont des repas volés. [warmly] Mais attention : s'il ment trop souvent, personne ne le croit plus. Alors Dédé dose. Il ment juste assez. … C'est presque de la gestion.
 
-🗨️ [amused] Dédé, c'est la preuve qu'on n'a pas besoin d'être fort quand on a une bonne voix. Et zéro morale.
+🗨️ [amused] Dédé, c'est la preuve qu'on n'a pas besoin d'être fort quand on a une bonne voix. Et zéro morale. [deadpan] Dédé, si tu nous regardes : on a enregistré tous tes cris. Les avocats sont prévenus.
 
 ---
 
@@ -116,11 +116,11 @@ Légende :
 
 🎬 Explication en code Morse : un mâle clignote « bip — bip-bip ». Dans l'herbe, une femelle répond « bip ». Un petit cœur s'allume.
 
-🗨️ Chez les lucioles, on drague en clignotant. Chaque espèce a son code : un nombre précis de flashs, à un rythme précis. Le mâle envoie son message en volant. Et si une femelle de son espèce est intéressée, elle répond depuis l'herbe. [chuckles] C'est l'ancêtre des applis de rencontre.
+🗨️ Chez les lucioles, on drague en clignotant. Chaque espèce a son code : un nombre précis de flashs, à un rythme précis. Le mâle envoie son message en volant. Et si une femelle de son espèce est intéressée, elle répond depuis l'herbe. [chuckles] C'est l'ancêtre des applis de rencontre. [sarcastic] Avec moins de fautes d'orthographe.
 
 🎬 Vanessa, plus grande, est cachée dans l'herbe avec des lunettes noires. Elle regarde un mâle d'une autre espèce passer au-dessus d'elle.
 
-🗨️ [sarcastic] Sauf que Vanessa est un peu plus grande que les autres. Et elle ne cherche pas l'amour. Elle cherche… un dîner.
+🗨️ [sarcastic] Sauf que Vanessa est un peu plus grande que les autres. Et elle ne cherche pas l'amour. Elle cherche… un dîner. [deadpan] Le profil est très honnête. C'est le contenu qui pose problème.
 
 🎬 Vanessa copie le code du mâle : « bip ». Le mâle fait demi-tour en flottant, les yeux en cœur. Bande dessinée : « Salut toi ».
 
@@ -132,7 +132,7 @@ Légende :
 
 🎬 Vue rayons X : des petites bulles toxiques passent du mâle à Vanessa. Une araignée s'approche de Vanessa, goûte, et recrache.
 
-🗨️ Et en plus, elle y gagne une arme. Ses victimes contiennent des produits chimiques au goût horrible. Vanessa les récupère en les mangeant. Résultat : les araignées n'osent plus la croquer. [amused] Elle mange ses prétendants… et elle s'en sert comme spray anti-agression.
+🗨️ Et en plus, elle y gagne une arme. Ses victimes contiennent des produits chimiques au goût horrible. Vanessa les récupère en les mangeant. Résultat : les araignées n'osent plus la croquer. [amused] Elle mange ses prétendants… et elle s'en sert comme spray anti-agression. [whispers] Recycler ses ex. Elle est très en avance sur son temps.
 
 🎬 Fiche de police de Vanessa. Tampon : « EXTRÊMEMENT DANGEREUSE ». Elle fait un clin d'œil.
 
@@ -154,7 +154,7 @@ Légende :
 
 🎬 Une abeille arrive en volant, attirée par Jessica, avec des cœurs autour de la tête.
 
-🗨️ Pendant longtemps, on pensait qu'elle se cachait parmi les orchidées. Mais des chercheurs ont regardé de plus près. Et ils ont découvert que Jessica ne se cache pas du tout. Elle se montre. [chuckles] Elle n'imite pas une fleur en particulier : elle ressemble à l'idée parfaite d'une fleur.
+🗨️ Pendant longtemps, on pensait qu'elle se cachait parmi les orchidées. Mais des chercheurs ont regardé de plus près. Et ils ont découvert que Jessica ne se cache pas du tout. Elle se montre. [chuckles] Elle n'imite pas une fleur en particulier : elle ressemble à l'idée parfaite d'une fleur. [sarcastic] Les vraies fleurs sont furieuses. Elles ont porté plainte.
 
 🎬 Écran partagé : une vraie fleur à gauche, Jessica à droite. Un compteur d'abeilles : la fleur a 2 visiteurs, Jessica en a 6. Graphique qui monte.
 
@@ -178,7 +178,7 @@ Légende :
 
 🎬 Une pancarte « famille » barrée. Jean-Michel est en transat.
 
-🗨️ Chez les coucous, on ne construit pas de nid. On ne couve pas les œufs. On ne nourrit pas les petits. [sarcastic] On fait des enfants… et on les dépose chez quelqu'un d'autre. Sans demander.
+🗨️ Chez les coucous, on ne construit pas de nid. On ne couve pas les œufs. On ne nourrit pas les petits. [sarcastic] On fait des enfants… et on les dépose chez quelqu'un d'autre. Sans demander. [whispers] Chez les coucous, on appelle ça de la délégation.
 
 🎬 En fait c'est Mme Coucou qui agit (on garde le prénom, le narrateur se corrige). La rousserolle part chercher à manger. Chronomètre : 10 secondes. La coucou se pose, pond un œuf, prend un œuf de la rousserolle dans son bec, et s'envole.
 
@@ -190,11 +190,11 @@ Légende :
 
 🎬 Le bébé coucou sort de l'œuf, tout rose, sans plumes, aveugle. Musique d'horreur. Il pousse les autres œufs un par un hors du nid avec son dos.
 
-🗨️ [deadpan] Mais le pire, c'est le bébé. Le petit coucou éclot souvent en premier. Il est rose, tout nu, il ne voit rien… et quelques heures plus tard, il fait un truc terrible. Il pousse les autres œufs hors du nid. Un par un. Avec son dos. [sarcastic] Il a un jour de vie, et il a déjà viré tous ses colocataires.
+🗨️ [deadpan] Mais le pire, c'est le bébé. Le petit coucou éclot souvent en premier. Il est rose, tout nu, il ne voit rien… et quelques heures plus tard, il fait un truc terrible. Il pousse les autres œufs hors du nid. Un par un. Avec son dos. [sarcastic] Il a un jour de vie, et il a déjà viré tous ses colocataires. [deadpan] Moi, à un jour, je ne savais même pas tenir ma tête.
 
 🎬 La rousserolle nourrit un bébé coucou devenu énorme. Il déborde du nid. Elle doit se poser sur sa tête pour lui donner à manger.
 
-🗨️ Et la rousserolle… le nourrit. Elle lui apporte des insectes du matin au soir. Le bébé grossit, grossit… et devient beaucoup plus gros que sa « maman ». [chuckles] À la fin, elle doit presque se percher sur sa tête pour lui donner la becquée. Et elle ne se pose aucune question.
+🗨️ Et la rousserolle… le nourrit. Elle lui apporte des insectes du matin au soir. Le bébé grossit, grossit… et devient beaucoup plus gros que sa « maman ». [chuckles] À la fin, elle doit presque se percher sur sa tête pour lui donner la becquée. Et elle ne se pose aucune question. [sarcastic] Et personne n'a le courage de lui dire.
 
 🎬 Un bébé coucou ouvre un bec énorme, orange vif. Un panneau « J'AI FAIM » géant clignote.
 
@@ -214,11 +214,11 @@ Légende :
 
 🎬 Mireille sort de son trou : brun et blanc à rayures, longs bras fins. Pas de cachette autour d'elle. Elle regarde à gauche, à droite.
 
-🗨️ Le problème de Mireille, c'est qu'elle vit sur du sable. Pas de rocher. Pas de corail. Nulle part où se cacher. Et elle est molle, et délicieuse. [sarcastic] Pour un poisson affamé, Mireille, c'est un calamar à volonté.
+🗨️ Le problème de Mireille, c'est qu'elle vit sur du sable. Pas de rocher. Pas de corail. Nulle part où se cacher. Et elle est molle, et délicieuse. [sarcastic] Pour un poisson affamé, Mireille, c'est un calamar à volonté. [deadpan] Sans coquille, sans dents, sans cachette. Franchement, Mireille, tu as un peu raté ta création de personnage.
 
 🎬 Un poisson s'approche en salivant. Mireille déploie ses bras en éventail, rayés : elle devient une rascasse volante, avec des épines. Le poisson freine et part en marche arrière.
 
-🗨️ [dramatic] Alors Mireille a un plan. Quand un poisson s'approche… elle étale ses bras rayés tout autour d'elle. Et elle devient une rascasse volante. Un poisson couvert d'épines venimeuses. [amused] Le poisson freine d'un coup. Personne n'a envie de croquer un cactus.
+🗨️ [dramatic] Alors Mireille a un plan. Quand un poisson s'approche… elle étale ses bras rayés tout autour d'elle. Et elle devient une rascasse volante. Un poisson couvert d'épines venimeuses. [amused] Le poisson freine d'un coup. Personne n'a envie de croquer un cactus. [whispers] Elle n'a même pas d'épines. Elle bluffe. Comme au poker.
 
 🎬 Changement de scène. Elle colle ses bras ensemble et ondule à plat sur le sable : elle devient une sole. Puis elle glisse dans un trou, ne laisse dépasser que deux bras rayés qui ondulent en sens opposé : un serpent de mer.
 
@@ -226,7 +226,7 @@ Légende :
 
 🎬 Une demoiselle agaçante l'embête. Mireille sort ses deux bras « serpent ». La demoiselle s'enfuit. Liste : rascasse, sole, serpent de mer. Tampons qui s'enchaînent.
 
-🗨️ [amused] Et elle choisit son rôle selon le public. Si c'est un petit poisson qui l'embête, elle joue le serpent de mer, son pire ennemi. [deadpan] Ce n'est plus du camouflage. C'est du casting.
+🗨️ [amused] Et elle choisit son rôle selon le public. Si c'est un petit poisson qui l'embête, elle joue le serpent de mer, son pire ennemi. [deadpan] Ce n'est plus du camouflage. C'est du casting. [sarcastic] À la cérémonie des récompenses, elle viendra déguisée en trophée.
 
 🎬 Le tableau de liège d'enquêteur : toutes les photos de suspects sont reliées par des fils rouges… à Mireille. Elle porte un chapeau et un imperméable.
 
@@ -241,7 +241,7 @@ Légende :
 🎬 Une salle d'identification de police. Les six suspects alignés devant une toise : Gilbert (allongé, faisant le mort), Dédé, Vanessa (lunettes noires), Jessica (pose de mannequin), Jean-Michel (sifflote), et une place vide… sur laquelle on devine Mireille en sole.
 🎵 Thème de la série, version polar.
 
-🗨️ [amused] Alors, récapitulons. Gilbert fait le mort. Dédé crie au loup. Vanessa drague pour dîner. Jessica fait plus de vues qu'une vraie fleur. Jean-Michel fait garder ses enfants gratuitement. [chuckles] Et Mireille… est sûrement dans la pièce, mais déguisée.
+🗨️ [amused] Alors, récapitulons. Gilbert fait le mort. Dédé crie au loup. Vanessa drague pour dîner. Jessica fait plus de vues qu'une vraie fleur. Jean-Michel fait garder ses enfants gratuitement. [chuckles] Et Mireille… est sûrement dans la pièce, mais déguisée. [deadpan] Et moi, je vérifie mes poches.
 
 🗨️ [warmly] Dans la nature, on n'a pas toujours des griffes ou des crocs. Alors certains ont choisi une autre arme : la ruse. Et franchement… ça marche drôlement bien.
 

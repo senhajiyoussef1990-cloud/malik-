@@ -29,14 +29,14 @@ Légende :
 🎬 Une scène de championnat d'haltérophilie. Projecteurs, public. Un culturiste énorme soulève une barre en tremblant. Le public applaudit.
 🎵 Musique de compétition, roulement de tambour.
 
-🗨️ [dramatic] Mesdames et messieurs, bienvenue au championnat du monde de force ! Voici notre champion. Cent vingt kilos de muscles. Il soulève deux fois son poids. … Impressionnant.
+🗨️ [dramatic] Mesdames et messieurs, bienvenue au championnat du monde de force ! Voici notre champion. Cent vingt kilos de muscles. Il soulève deux fois son poids. … Impressionnant. [whispers] Il est très gentil. Il ne le sait pas encore, mais il va perdre.
 
 🎬 Un tout petit scarabée noir à cornes entre sur scène. Il pousse le culturiste, attrape une barre chargée de six autobus à impériale… et la soulève. Silence. Une mouche passe.
 🎵 Le tambour s'arrête net. *Klaxon de vélo.*
 
-🗨️ [amused] Et lui, c'est Roger. [chuckles] Un bousier. Si Roger faisait ta taille… il tirerait six autobus. Avec ses pattes. Sans échauffement.
+🗨️ [amused] Et lui, c'est Roger. [chuckles] Un bousier. Si Roger faisait ta taille… il tirerait six autobus. Avec ses pattes. Sans échauffement. [deadpan] Je ne vous ai pas dit ce qu'il tire, d'habitude. On y viendra.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus costauds de la planète. Et je vous préviens, les gros bras ne vont pas gagner. [excited] Bienvenue dans Super-Bêtes ! Épisode trois : les Costauds.
+🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus costauds de la planète. Et je vous préviens, les gros bras ne vont pas gagner. [excited] Bienvenue dans Super-Bêtes ! Épisode trois : les Costauds. [sarcastic] Les gros bras regardent depuis les tribunes. En pleurant.
 
 ---
 
@@ -54,7 +54,7 @@ Légende :
 
 🎬 Ginette se prépare : elle se replie, un petit ressort apparaît dans son dos et se comprime, avec un bruit de ressort qu'on remonte.
 
-🗨️ Mais son vrai talent, c'est le saut. Ginette n'a pas besoin de gros muscles. Elle a un ressort. [chuckles] Dans son corps, il y a une sorte de caoutchouc naturel, la résiline. Elle le comprime doucement… et elle le bloque, comme un piège à souris armé.
+🗨️ Mais son vrai talent, c'est le saut. Ginette n'a pas besoin de gros muscles. Elle a un ressort. [chuckles] Dans son corps, il y a une sorte de caoutchouc naturel, la résiline. Elle le comprime doucement… et elle le bloque, comme un piège à souris armé. [deadpan] Ginette n'a pas de muscles. Elle a de la mécanique. C'est encore plus vexant.
 
 🎬 *BOING.* Ginette disparaît vers le haut, dans un trait. Un compteur affiche : « 100 × sa taille ». Un humain à côté saute au-dessus d'un immeuble.
 
@@ -78,7 +78,7 @@ Légende :
 🎵 Musique de chantier, marche militaire.
 🏷️ **N°5 · FABRICE** — fourmi des bois · Amérique du Nord · *Résistance du cou*
 
-🗨️ [amused] Numéro cinq. Je vous présente Fabrice. … Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme, avec des milliers de collègues. [deadpan] Fabrice travaille dans le transport. Sans camion.
+🗨️ [amused] Numéro cinq. Je vous présente Fabrice. … Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme, avec des milliers de collègues. [deadpan] Fabrice travaille dans le transport. Sans camion. [sarcastic] Pas de permis, pas de pause déjeuner, et pas de syndicat.
 
 🎬 Fabrice soulève une graine énorme avec ses mandibules. Petit panneau : « Fragile ».
 
@@ -86,7 +86,7 @@ Légende :
 
 🎬 Une blouse blanche, des lunettes : des chercheurs mettent Fabrice dans une petite centrifugeuse. Il tourne de plus en plus vite. Un compteur « × poids » s'affole.
 
-🗨️ Alors, des ingénieurs ont voulu savoir où était le secret. Et ils ont fait une expérience un peu… cruelle. Ils ont fait tourner des fourmis dans une centrifugeuse, de plus en plus vite, pour tirer sur leur cou.
+🗨️ Alors, des ingénieurs ont voulu savoir où était le secret. Et ils ont fait une expérience un peu… cruelle. Ils ont fait tourner des fourmis dans une centrifugeuse, de plus en plus vite, pour tirer sur leur cou. [whispers] Je n'invente rien. C'était pour la science. La fourmi n'a rien signé.
 
 🎬 Gros plan au microscope sur le cou de Fabrice : une articulation qui s'emboîte, couverte de petits picots. Une étiquette « Secret de fabrication ».
 
@@ -106,7 +106,7 @@ Légende :
 🎵 Musique de film de requins, version marécage.
 🏷️ **N°4 · BRUNO** — crocodile marin · Australie et Asie du Sud-Est · *Morsure*
 
-🗨️ [amused] Numéro quatre. Je vous présente Bruno. … Bruno est un crocodile marin. Le plus grand reptile vivant de la planète. [deadpan] Les gros mâles dépassent cinq mètres. Et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Point.
+🗨️ [amused] Numéro quatre. Je vous présente Bruno. … Bruno est un crocodile marin. Le plus grand reptile vivant de la planète. [deadpan] Les gros mâles dépassent cinq mètres. Et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Point. [deadpan] Bruno ne fait pas de régime. Les régimes ont peur de lui.
 
 🎬 Bruno sort la tête de l'eau, sourit de toutes ses dents. Elles brillent.
 
@@ -114,7 +114,7 @@ Légende :
 
 🎬 Des scientifiques en blouse tendent un capteur au bout d'un long bâton. *CLAC.* Le capteur est plié. L'aiguille d'un cadran explose.
 
-🗨️ [dramatic] En 2012, des chercheurs ont voulu mesurer la force de sa morsure. Ils ont tendu un capteur à des crocodiles. Et ils ont mesuré… plus de seize mille newtons. [amused] C'est la morsure la plus puissante jamais mesurée chez un animal vivant.
+🗨️ [dramatic] En 2012, des chercheurs ont voulu mesurer la force de sa morsure. Ils ont tendu un capteur à des crocodiles. Et ils ont mesuré… plus de seize mille newtons. [amused] C'est la morsure la plus puissante jamais mesurée chez un animal vivant. [whispers] Je ne sais pas qui tenait le capteur. Mais je respecte son courage.
 
 🎬 Une petite voiture apparaît, posée sur la mâchoire de Bruno, avec la flèche « 1,7 tonne ».
 
@@ -134,7 +134,7 @@ Légende :
 🎵 Musique de western.
 🏷️ **N°3 · ROGER** — bousier taureau · Europe · *Traction*
 
-🗨️ [amused] Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. … Roger est un bousier. Un scarabée noir d'un centimètre, avec deux cornes sur la tête. [deadpan] Et Roger vit… dans les bouses de vache. Oui. Volontairement.
+🗨️ [amused] Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. … Roger est un bousier. Un scarabée noir d'un centimètre, avec deux cornes sur la tête. [deadpan] Et Roger vit… dans les bouses de vache. Oui. Volontairement. [sarcastic] Personne ne l'a forcé. Il a choisi. Il a même choisi la plus fraîche.
 
 🎬 Coupe de la bouse : en dessous, des tunnels. Roger y installe sa famille, avec un petit papier peint.
 
@@ -142,7 +142,7 @@ Légende :
 
 🎬 Un autre mâle à cornes entre dans le tunnel. Les deux se poussent, cornes contre cornes, comme des sumos.
 
-🗨️ [dramatic] Mais un tunnel, ça se défend. Quand un rival entre, Roger le pousse, cornes contre cornes. Le combat se passe sous terre. Et le perdant se fait éjecter dehors.
+🗨️ [dramatic] Mais un tunnel, ça se défend. Quand un rival entre, Roger le pousse, cornes contre cornes. Le combat se passe sous terre. Et le perdant se fait éjecter dehors. [deadpan] C'est le seul combat de catch qui se passe entièrement sous une bouse.
 
 🎬 Des chercheurs attachent un petit fil au dos de Roger. Au bout du fil, des poids qui s'empilent. Compteur : 100… 500… 1141 !
 
@@ -162,7 +162,7 @@ Légende :
 🎵 Musique de boîte à musique, toute fine.
 🏷️ **N°2 · MIMI** — acarien des mousses · régions tropicales · *Force pure (à sa taille)*
 
-🗨️ [warmly] Numéro deux. Je vous présente Mimi. … Mimi, vous la voyez ? … Non ? C'est normal. [amused] Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point. Là.
+🗨️ [warmly] Numéro deux. Je vous présente Mimi. … Mimi, vous la voyez ? … Non ? C'est normal. [amused] Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point. Là. [whispers] Non, ce n'est pas une saleté sur ton écran. C'est elle. Ne l'essuie pas.
 
 🎬 Un point en fin de phrase grossit et devient Mimi : ronde, marron, brillante, huit pattes, comme une petite noisette vernie.
 
@@ -174,7 +174,7 @@ Légende :
 
 🎬 Écran partagé : Roger et son « 1141 », Mimi et son « 1180 ». Roger a l'air dégoûté. Une petite couronne se pose sur Mimi.
 
-🗨️ [sarcastic] Mille cent quatre-vingts. Contre mille cent quarante et un pour Roger. Roger, le plus fort des insectes… battu par une poussière. [chuckles] Et techniquement, ce n'est même pas un insecte. Elle a huit pattes. C'est une cousine des araignées.
+🗨️ [sarcastic] Mille cent quatre-vingts. Contre mille cent quarante et un pour Roger. Roger, le plus fort des insectes… battu par une poussière. [chuckles] Et techniquement, ce n'est même pas un insecte. Elle a huit pattes. C'est une cousine des araignées. [sarcastic] Roger, si tu nous regardes : on est désolés. Enfin, pas tant que ça.
 
 🎬 Mimi s'agrippe à une feuille de mousse pendant une tempête de vent. Tout s'envole autour d'elle. Elle ne bouge pas.
 
@@ -194,11 +194,11 @@ Légende :
 
 🎬 Rocky montre ses deux bras repliés sous sa tête : deux massues, comme des poings fermés. Des gants de boxe apparaissent dessus.
 
-🗨️ Ce n'est ni une crevette, ni une mante. C'est un cousin des crabes. [sarcastic] Le nom, c'est déjà une arnaque. Mais regardez sous sa tête. Ces deux petits bras repliés… ce sont des massues. Et Rocky s'en sert pour boxer.
+🗨️ Ce n'est ni une crevette, ni une mante. C'est un cousin des crabes. [sarcastic] Le nom, c'est déjà une arnaque. Mais regardez sous sa tête. Ces deux petits bras repliés… ce sont des massues. Et Rocky s'en sert pour boxer. [deadpan] Le nom d'un autre, les couleurs d'un perroquet, et le caractère d'un videur de boîte.
 
 🎬 Un crabe passe, sûr de lui, carapace solide. Rocky arme son bras. Ralenti extrême. *POW.* La carapace éclate.
 
-🗨️ [dramatic] Rocky mange des crabes et des escargots. Des proies avec une armure. Alors Rocky frappe. Son coup part à plus de quatre-vingts kilomètres heure… dans l'eau. Et il accélère avec une force de plus de dix mille fois la gravité. [amused] C'est l'un des coups les plus rapides de tout le monde animal.
+🗨️ [dramatic] Rocky mange des crabes et des escargots. Des proies avec une armure. Alors Rocky frappe. Son coup part à plus de quatre-vingts kilomètres heure… dans l'eau. Et il accélère avec une force de plus de dix mille fois la gravité. [amused] C'est l'un des coups les plus rapides de tout le monde animal. [whispers] Les crabes appellent ça le lundi.
 
 🎬 Ralenti : derrière le poing, une petite bulle se forme, puis s'effondre avec un minuscule flash.
 
@@ -223,7 +223,7 @@ Légende :
 🎬 Un podium de championnat. Sur les marches, de gauche à droite : Ginette, Fabrice, Bruno (qui prend toute la place), Roger, Mimi (minuscule, avec une loupe au-dessus d'elle), et Rocky sur la plus haute marche, avec la ceinture.
 🎵 Thème de la série, version fanfare de stade.
 
-🗨️ [amused] Alors, récapitulons. Ginette saute cent fois sa taille. Fabrice a le cou le plus solide de la forêt. Bruno mord plus fort que n'importe qui. Roger tire six autobus. [chuckles] Mimi l'a battu en faisant la taille d'un point. Et Rocky boxe à quatre-vingts kilomètres heure… sous l'eau.
+🗨️ [amused] Alors, récapitulons. Ginette saute cent fois sa taille. Fabrice a le cou le plus solide de la forêt. Bruno mord plus fort que n'importe qui. Roger tire six autobus. [chuckles] Mimi l'a battu en faisant la taille d'un point. Et Rocky boxe à quatre-vingts kilomètres heure… sous l'eau. [deadpan] Et moi, je me suis fait un claquage en ouvrant une bouteille d'eau.
 
 🗨️ [warmly] La leçon de l'épisode ? Dans la nature, être gros, ça ne suffit pas. Les vrais costauds, ce sont souvent les petits. Ceux qui ont un ressort, une bonne articulation… ou un sacré coup de poing.
 
