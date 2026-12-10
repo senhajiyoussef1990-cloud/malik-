@@ -174,6 +174,15 @@ def plan_ep03(S, R, mot):
         (s("s3"), f("s3"), "banjo", 1.0), (s("s2"), f("s2"), "slow80", 1.0), (s("s1"), f("s1"), "electro", .9),
         (s("sconclusion"), f("sconclusion") + 3, "theme", 1.0),
     ]
+def plan_ep04(S, R, mot):
+    s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
+    return [
+        (0, mot("s0_02", "bienvenue") - .1, "jazz", .7),        # la vitrine de l'agence
+        (mot("s0_02", "bienvenue") - .1, f("s0") + .5, "fanfare", 1.1),
+        (s("s6"), f("s6"), "banjo", 1.0), (s("s5"), f("s5"), "polar", .9), (s("s4"), f("s4"), "espion", .95),
+        (s("s3"), f("s3"), "electro", .85), (s("s2"), f("s2"), "slow80", 1.0), (s("s1"), f("s1"), "jazz", 1.0),
+        (s("sconclusion"), f("sconclusion") + 3, "theme", 1.0),
+    ]
 def plan_ep01(S, R, mot):
     s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
     return [
@@ -193,7 +202,7 @@ if __name__ == "__main__":
         for a, _, m in R[rid]["mots"]:
             if n(m).strip(".,!?«» :").startswith(n(w)): return R[rid]["t"] + a
         return R[rid]["t"]
-    plan = (plan_ep03 if nom.startswith("ep03") else plan_ep02 if nom.startswith("ep02") else plan_ep01)(S, R, mot)
+    plan = {"ep02": plan_ep02, "ep03": plan_ep03, "ep04": plan_ep04}.get(nom[:4], plan_ep01)(S, R, mot)
     N = int((duree + 1) * SR); fond = np.zeros((N, 2), np.float32)
     for a, b, amb, vol in plan:
         x = joue(amb, b - a + 2); n = min(int((b - a) * SR), len(x)); i0 = int(a * SR)
