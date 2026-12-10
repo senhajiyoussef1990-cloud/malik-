@@ -154,7 +154,7 @@ function sensometre(c, x, y, r, vals, k = 1) {
   c.save(); c.translate(x, y); const n = 5, labels = ['VUE', 'OUÏE', 'ODORAT', 'TOUCHER', '6e SENS'];
   c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 2; for (const f of [.33, .66, 1]) { c.beginPath(); for (let i = 0; i <= n; i++) { const a = -Math.PI / 2 + i / n * 6.283; c.lineTo(Math.cos(a) * r * f, Math.sin(a) * r * f); } c.stroke(); }
   c.fillStyle = 'rgba(255,210,63,.6)'; c.strokeStyle = JAUNE; c.lineWidth = 5; c.beginPath(); for (let i = 0; i <= n; i++) { const a = -Math.PI / 2 + i / n * 6.283, v = Math.min(1.6, vals[i % n]) * k; c.lineTo(Math.cos(a) * r * v, Math.sin(a) * r * v); } c.fill(); c.stroke();
-  for (let i = 0; i < n; i++) { const a = -Math.PI / 2 + i / n * 6.283; titre(c, labels[i], Math.cos(a) * (r + 46), Math.sin(a) * (r + 30), 20, { couleur: '#fff', contour: '#1a1a3a', ombre: false }); }
+  for (let i = 0; i < n; i++) { const a = -Math.PI / 2 + i / n * 6.283; titre(c, labels[i], Math.cos(a) * (r + 40), Math.sin(a) * (r + 24), 17, { couleur: '#fff', contour: '#1a1a3a', ombre: false }); }
   c.restore();
 }
 function ficheHeros(c, x, y, s, prenom, pouvoir, vals, k = 1, ang = .03, recrute = false) {
@@ -164,7 +164,7 @@ function ficheHeros(c, x, y, s, prenom, pouvoir, vals, k = 1, ang = .03, recrute
   c.fillStyle = ROUGE; c.beginPath(); c.roundRect(-160, -200, 320, 60, [16, 16, 0, 0]); c.fill(); titre(c, 'LIGUE DES SUPER-BÊTES', 0, -170, 22, { couleur: '#fff', contour: '#8a1010', ombre: false });
   titre(c, prenom, 0, -100, 46, { couleur: CREME, contour: '#0e0e2a' });
   titre(c, pouvoir, 0, -50, pouvoir.length > 20 ? 18 : 24, { couleur: '#9fe0ff', contour: '#0e0e2a', poids: 800 });
-  sensometre(c, 0, 95, 90, vals, k);
+  sensometre(c, 0, 100, 74, vals, k);
   if (recrute) { c.save(); c.translate(30, 40); c.rotate(-.2); c.strokeStyle = '#3ad06a'; c.lineWidth = 8; c.strokeRect(-140, -36, 280, 72); titre(c, 'RECRUTÉ', 0, 0, 46, { couleur: '#3ad06a', contour: '#14143a', ombre: false }); c.restore(); }
   c.restore();
 }
