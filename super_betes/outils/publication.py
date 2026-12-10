@@ -39,6 +39,8 @@ INFOS = {
         "sources": "Bennet-Clark & Alder 1967 ; Sutton & Burrows, J. Exp. Biol. 2011 (puce) · Nguyen et al., J. Biomech. 2014 (cou de la fourmi) · Erickson et al., PLoS ONE 2012 (morsure du crocodile marin) · Knell & Webberley, Proc. R. Soc. B 2004 (Onthophagus taurus) · Heethoff & Koerner, J. Exp. Biol. 2007 (Archegozetes longisetosus) · Patek et al., Nature 2004 ; Patek & Caldwell, J. Exp. Biol. 2005 (crevette-mante)",
     },
 }
+import textes_saison1
+INFOS.update(textes_saison1.INFOS)
 info = INFOS[nom]
 hms = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
 chap = [f"{hms(0 if s['id'] == 's0' else tl['S'][s['id']]['debut'] + .5)} {info['chapitres'][s['id']]}" for s in E["sections"]]

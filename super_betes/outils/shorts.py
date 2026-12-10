@@ -34,6 +34,8 @@ TOUS = {
         {"id": "rocky_poing_80kmh", "repliques": ["s1_02", "s1_03"], "titre": ["CETTE CREVETTE", "BOXE À 80 KM/H"], "sous": "(et frappe deux fois)", "plein": True},
     ]),
 }
+import textes_saison1
+TOUS.update(textes_saison1.TOUS)
 EPISODE, SHORTS = TOUS[nom]
 
 # minutage absolu de chaque réplique : celui du rendu (anim/travail/tl_<ep>.json, écrit par rendu_episode.js)
