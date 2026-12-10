@@ -11,15 +11,14 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 ▶️ Épisode 1 · Les Immortels : https://youtu.be/whgYGUA4m9s
 
 ⏱️ Chapitres
-(à minuter après la narration : python publication.py ../ep04_les_batisseurs)
-Super-Bêtes Immobilier
-N°6 · Didier, le castor
-N°5 · Monique, le tisserin républicain
-N°4 · Nadine, l'araignée de Darwin
-N°3 · Paulette, la termite
-N°2 · Thierry, le jardinier satiné
-N°1 · Hervé, le poisson-globe
-La vitrine (et ta maison de rêve)
+0:00 Super-Bêtes Immobilier
+0:55 N°6 · Didier, le castor
+2:56 N°5 · Monique, le tisserin républicain
+4:57 N°4 · Nadine, l'araignée de Darwin
+7:04 N°3 · Paulette, la termite
+9:16 N°2 · Thierry, le jardinier satiné
+11:27 N°1 · Hervé, le poisson-globe
+13:26 La vitrine (et ta maison de rêve)
 
 📚 Sources scientifiques
 Müller-Schwarze, The Beaver 2011 ; Gordon et al., Nature Communications 2020 ; Parcs Canada (castor) · Maclean 1973 ; Lowney et al., Frontiers in Ecology and Evolution 2020 (tisserin républicain) · Agnarsson, Kuntner & Blackledge, PLOS ONE 2010 (araignée de Darwin) · Turner 2000 ; King, Ocko & Mahadevan, PNAS 2015 (termites) · Borgia 1985 ; Bravery et al., Animal Behaviour 2006 (jardinier satiné) · Kawase, Okata & Ito, Scientific Reports 2013 ; Matsuura 2015 (Torquigener albomaculosus)
@@ -33,7 +32,7 @@ animaux, animaux incroyables, animaux bâtisseurs, castor, barrage, tisserin ré
 
 ## Réglages conseillés
 - Catégorie : Science et technologie (ou Éducation)
-- Langue de la vidéo et des sous-titres : français ; importer `sous_titres.srt` (après la narration)
+- Langue de la vidéo et des sous-titres : français ; importer `sous_titres.srt`
 - Miniature : `anim/sortie/miniature_ep04.jpg`
 - Écran de fin : les 20 dernières secondes ; « S'abonner » + l'autre épisode
 - Contenu modifié ou synthétique : cocher « oui » uniquement si YouTube le demande pour la voix de synthèse réaliste
