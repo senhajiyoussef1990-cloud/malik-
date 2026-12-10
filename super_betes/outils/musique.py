@@ -209,12 +209,12 @@ if __name__ == "__main__":
         env = np.ones(n, np.float32); fi, fo = int(.4 * SR), int(1.0 * SR)
         env[:fi] = np.linspace(0, 1, fi)[:n]; env[-fo:] *= np.linspace(1, 0, min(fo, n))
         seg = x[:n] * env[:, None] * vol; fond[i0:i0 + n] += seg[:max(0, min(n, N - i0))]
-    # ducking : la musique descend de ~9 dB quand le narrateur parle (fenêtres de mots, adoucies)
+    # ducking : la musique descend de ~14 dB quand le narrateur parle (fenêtres de mots, adoucies)
     voix = np.zeros(N, np.float32)
     for r in R.values():
         for a, b, _ in r["mots"]: voix[int((r["t"] + a) * SR):int((r["t"] + b) * SR)] = 1
     pas = 480; v = np.convolve(voix[::pas], np.ones(12) / 12, mode="same")
-    v = np.clip(v * 2, 0, 1); gain = np.interp(np.arange(N), np.arange(len(v)) * pas, 1 - .65 * v).astype(np.float32)
+    v = np.clip(v * 2, 0, 1); gain = np.interp(np.arange(N), np.arange(len(v)) * pas, 1 - .8 * v).astype(np.float32)
     fond *= gain[:, None]
     os.makedirs(os.path.join(ep, "musique"), exist_ok=True)
     out = os.path.join(ep, "musique", "fond.wav")

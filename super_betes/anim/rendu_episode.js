@@ -31,7 +31,7 @@ async function page(b) {
   const manque = await p0.evaluate(() => [...new Set(MANQUE)]); if (manque.length) console.log('mots introuvables :', manque.join(', '));
   const T = await p0.evaluate(() => DUREE_FINALE), PISTES = await p0.evaluate(() => PISTES);
   fs.writeFileSync(path.join(D, 'travail', `tl_${nomEp}.json`), JSON.stringify(await p0.evaluate(() => ({ S: TL.S, R: TL.R, duree: DUREE_FINALE }))));
-  if (fs.existsSync(path.join(ep, 'musique/fond.wav'))) PISTES.push([path.relative(D, path.join(ep, 'musique/fond.wav')), 0, .9]);
+  if (fs.existsSync(path.join(ep, 'musique/fond.wav'))) PISTES.push([path.relative(D, path.join(ep, 'musique/fond.wav')), 0, .5]);
   if (args.includes('--tl')) { fs.writeFileSync(path.join(D, 'travail', `ev_${nomEp}.json`), JSON.stringify(await p0.evaluate(() => ({ P: PISTES, I: INSERTS })))); await b.close(); return; }
   console.log('durée', T.toFixed(1), 's', 'pistes', PISTES.length);
   if (args.includes('--inserts')) { const L = await p0.evaluate(() => INSERTS); console.log(L.length, 'inserts', JSON.stringify(L.map(x => x[0]))); }

@@ -42,7 +42,7 @@ function secOuverture() {
     poissonGlobe(c, W / 2 + Math.cos(a) * rr * .9, 720 + Math.sin(a) * rr * .35, .55, { t, nage: 1, regard: [.5, .2] }); };
   return (c, t) => {
     if (t < T.herve - .5) studio(c, t); else fond(c, t);
-    figurants(c, t, FIGURANTS.s0); C.dessine(c, t);
+    if (t < T.herve - .5) figurants(c, t, FIGURANTS.s0); C.dessine(c, t);
     noir(c, 1 - t / .6);
   };
 }

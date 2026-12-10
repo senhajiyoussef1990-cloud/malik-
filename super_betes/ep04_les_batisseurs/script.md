@@ -29,14 +29,14 @@ Légende :
 🎬 Un tout petit studio sous les toits. Un lapin en costume, clé à la main, fait visiter à un couple de chats. Le lit est dans la cuisine. La douche est dans le placard. Une annonce s'affiche : « 9 m² · 6e sans ascenseur · 900 € ».
 🎵 Musique d'agence, petit piano jazzy.
 
-🗨️ [dramatic] Mesdames et messieurs, bienvenue chez Super-Bêtes Immobilier. Aujourd'hui, je vous propose ce charmant studio. Neuf mètres carrés. Sixième étage sans ascenseur. Le lit est dans la cuisine. … Une affaire. [deadpan] Oui, je fais aussi agent immobilier. Les fins de mois sont dures.
+🗨️ [dramatic] Mesdames et messieurs, bienvenue chez Super-Bêtes Immobilier. Ce charmant studio : neuf mètres carrés, sixième étage sans ascenseur, le lit dans la cuisine. … Une affaire.
 
 🎬 Changement d'image : le fond de la mer, du sable blanc. Un petit poisson gris dessine avec ses nageoires une immense rosace parfaite de deux mètres. Il pose un coquillage au centre, recule et admire.
 🎵 Le piano s'arrête net. Une harpe.
 
-🗨️ [amused] Et lui, c'est Hervé. [chuckles] Un poisson de douze centimètres. Sans mains, sans règle, sans architecte. Avec ses nageoires, il dessine ça. Dans le sable. En une semaine. [sarcastic] Moi, en une semaine, j'ai réussi à ouvrir un pot de confiture. Presque.
+🗨️ [amused] Et lui, c'est Hervé. Un poisson de douze centimètres, sans mains. Avec ses nageoires, il dessine ça. En une semaine. [sarcastic] Moi, en une semaine, j'ai réussi à ouvrir un pot de confiture. Presque.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux qui construisent mieux que nous. Et je vous préviens, aucun n'a de permis de construire. [excited] Bienvenue dans Super-Bêtes ! Épisode quatre : les Bâtisseurs. [whispers] Ni d'assurance. Ni de diplôme. Ni de dignité, pour certains. On va voir lesquels.
+🗨️ [sarcastic] Aujourd'hui : les animaux qui construisent mieux que nous. Sans permis de construire. [excited] Bienvenue dans Super-Bêtes ! Épisode quatre : les Bâtisseurs.
 
 ---
 
