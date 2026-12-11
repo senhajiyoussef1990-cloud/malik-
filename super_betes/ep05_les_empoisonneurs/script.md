@@ -29,14 +29,14 @@ Légende :
 🎬 Une forêt tropicale, des feuilles géantes, des gouttes de pluie. Sur une feuille, une toute petite grenouille jaune vif, brillante comme un bonbon. Elle cligne des yeux. Des cœurs flottent autour d'elle.
 🎵 Musique toute douce, boîte à musique.
 
-🗨️ [warmly] Mesdames et messieurs, regardez-moi cette merveille. Une petite grenouille jaune. Cinq centimètres. Elle brille comme un bonbon au citron. Elle tient sur un pouce. … [deadpan] Ne la mettez pas sur votre pouce.
+🗨️ [warmly] Mesdames et messieurs, regardez-moi cette merveille. Cinq centimètres, jaune comme un bonbon au citron. Elle tient sur un pouce. … [deadpan] Ne la mettez pas sur votre pouce.
 
 🎬 La boîte à musique grince et s'arrête. Une jauge de têtes de mort se remplit, de un à cinq. Sous la grenouille, une étiquette rouge : « DANGER ».
 🎵 Accord grave, coup de gong.
 
-🗨️ [amused] Elle, c'est Dorothée. [chuckles] Elle n'a pas de crocs, pas de griffes, pas de dard. Elle n'a même pas besoin de bouger. Sa peau est si toxique qu'elle pourrait tuer une dizaine d'humains adultes. [deadpan] Elle se contente d'exister. Et c'est déjà beaucoup trop.
+🗨️ [amused] Elle, c'est Dorothée. Pas de crocs, pas de griffes, pas de dard. Elle n'a même pas besoin de bouger : sa peau peut tuer une dizaine d'humains. [deadpan] Elle se contente d'exister. C'est déjà beaucoup trop.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus toxiques de la planète. Et je vous préviens, les plus dangereux ne sont pas ceux qui ont l'air méchants. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs. [whispers] Pendant cet épisode, ne léchez pas votre écran. On ne sait jamais.
+🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus toxiques de la planète. Et les plus dangereux n'ont pas l'air méchants. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs.
 
 ---
 
