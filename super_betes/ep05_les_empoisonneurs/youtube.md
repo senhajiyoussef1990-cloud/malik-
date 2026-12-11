@@ -11,15 +11,14 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 ▶️ Épisode 1 · Les Immortels : https://youtu.be/whgYGUA4m9s
 
 ⏱️ Chapitres
-(à minuter après la narration : python publication.py ../ep05_les_empoisonneurs)
-Le centre antipoison
-N°6 · Laurent, le loris lent
-N°5 · Pierrot, le pitohui
-N°4 · Patrice, l'ornithorynque
-N°3 · Bertrand, le coléoptère bombardier
-N°2 · Corinne, le cône géographique
-N°1 · Dorothée, la grenouille dorée
-L'armoire à poisons (et ta plus grande peur)
+0:00 Le centre antipoison
+0:35 N°6 · Laurent, le loris lent
+2:08 N°5 · Pierrot, le pitohui
+4:01 N°4 · Patrice, l'ornithorynque
+6:01 N°3 · Bertrand, le coléoptère bombardier
+7:42 N°2 · Corinne, le cône géographique
+9:50 N°1 · Dorothée, la grenouille dorée
+11:54 L'armoire à poisons (et ta plus grande peur)
 
 📚 Sources scientifiques
 Nekaris et al., J. Venom. Anim. Toxins 2013 ; Fuller et al., Toxins 2018 (loris lent) · Dumbacher et al., Science 1992 (pitohui) · Fenner et al., Med. J. Aust. 1992 ; Whittington & Belov, Toxins 2014 (ornithorynque) · Aneshansley et al., Science 1969 ; Sugiura & Sato, Biology Letters 2018 (bombardier) · Safavi-Hemami et al., PNAS 2015 (cône géographique) · Myers, Daly & Malkin 1978 ; Tarvin et al., Science 2017 (Phyllobates terribilis)
@@ -33,7 +32,7 @@ animaux, animaux incroyables, animaux venimeux, animaux toxiques, loris lent, pi
 
 ## Réglages conseillés
 - Catégorie : Science et technologie (ou Éducation)
-- Langue de la vidéo et des sous-titres : français ; importer `sous_titres.srt` (après la narration)
+- Langue de la vidéo et des sous-titres : français ; importer `sous_titres.srt`
 - Miniature : `anim/sortie/miniature_ep05.jpg`
 - Écran de fin : les 20 dernières secondes ; « S'abonner » + l'autre épisode
 - Contenu modifié ou synthétique : cocher « oui » uniquement si YouTube le demande pour la voix de synthèse réaliste
