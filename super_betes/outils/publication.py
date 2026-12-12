@@ -44,6 +44,8 @@ INFOS.update(textes_saison1.INFOS)
 info = INFOS[nom]
 hms = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
 chap = [f"{hms(0 if s['id'] == 's0' else tl['S'][s['id']]['debut'] + .5)} {info['chapitres'][s['id']]}" for s in E["sections"]]
+_cm = os.path.join(ep, "musique", "credits.json")
+credits_musique = (f"Animation originale. Musique : {', '.join(chr(171) + ' ' + t + ' ' + chr(187) for t in json.load(open(_cm)))} de Kevin MacLeod (incompetech.com), licence Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/).\n" if os.path.exists(_cm) else "Animation et musique originales. ")
 md = f"""# Mise en ligne YouTube — {nom}
 
 ## Titre
@@ -60,7 +62,7 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 📚 Sources scientifiques
 {info['sources']}
 
-Animation et musique originales. Narration : voix de synthèse (ElevenLabs).
+{credits_musique}Narration : voix de synthèse (ElevenLabs).
 
 #animaux #science #superbetes
 

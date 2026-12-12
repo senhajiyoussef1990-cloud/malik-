@@ -140,6 +140,36 @@ def theme(m, mesures):        # thème de la série, version héroïque et enjou
         for k in range(4): m.n(9, KICK if k % 2 == 0 else SNARE, t + k, .2, 65); m.n(9, HAT, t + k + .5, .1, 40)
 
 AMB = {f.__name__: f for f in (polar, fanfare, banjo, jazz, slow80, electro, casse, espion, theme)}
+
+# ---------------------------------------------------------------- musiques libres de droit (Kevin MacLeod, incompetech.com, CC BY 4.0)
+BIBLIO = os.path.join(RACINE, "musique_libre")
+LIBRE = {
+    "polar": ["Investigations", "Spy Glass", "Mining by Moonlight", "Overcast"],
+    "fanfare": ["Monkeys Spinning Monkeys", "Fluffing a Duck"],
+    "banjo": ["Hillbilly Swing", "Thatched Villagers"],
+    "jazz": ["Hep Cats", "Fig Leaf Rag", "Bossa Antigua"],
+    "slow80": ["Smooth Lovin", "Local Forecast - Elevator"],
+    "electro": ["Pixelland", "Run Amok", "Pamgaea"],
+    "casse": ["Scheming Weasel faster", "Sneaky Adventure"],
+    "espion": ["Sneaky Snitch", "Quirky Dog"],
+    "theme": ["Carefree", "Merry Go", "Wallpaper"],
+}
+UTILISES = []
+def libre(nom, duree, graine):
+    """morceau de la bibliothèque pour l'ambiance `nom` (choisi selon l'épisode), bouclé avec fondu, niveau normalisé"""
+    titre = LIBRE[nom][graine % len(LIBRE[nom])]
+    if titre not in UTILISES: UTILISES.append(titre)
+    f = os.path.join(CACHE, f"libre_{titre}.f32")
+    if not os.path.exists(f):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(BIBLIO, titre + ".mp3"), "-ac", "2", "-ar", str(SR), "-f", "f32le", f], check=True)
+    x = np.fromfile(f, np.float32).reshape(-1, 2)
+    x = x * (.06 / max(1e-4, float(np.sqrt(np.mean(x ** 2)))))
+    n = int((duree + 1) * SR); xf = int(2 * SR); out = x.copy()
+    while len(out) < n:   # boucle avec fondu enchaîné de 2 s
+        r = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+        out = np.concatenate([out[:-xf], out[-xf:] * (1 - r) + x[:xf] * r, x[xf:]])
+    return out[:n]
+
 def joue(nom, duree):
     """rend l'ambiance `nom` sur au moins `duree` s, renvoie un tableau stéréo float32"""
     f = os.path.join(CACHE, f"{nom}_{int(duree)}.wav")
@@ -213,8 +243,9 @@ if __name__ == "__main__":
         return R[rid]["t"]
     plan = {"ep02": plan_ep02, "ep03": plan_ep03, "ep04": plan_ep04, "ep05": plan_ep05}.get(nom[:4], plan_ep01)(S, R, mot)
     N = int((duree + 1) * SR); fond = np.zeros((N, 2), np.float32)
-    for a, b, amb, vol in plan:
-        x = joue(amb, b - a + 2); n = min(int((b - a) * SR), len(x)); i0 = int(a * SR)
+    numero = int(nom[2:4]) if nom[2:4].isdigit() else 1
+    for k, (a, b, amb, vol) in enumerate(plan):
+        x = libre(amb, b - a + 2, numero + k) if os.environ.get("MUSIQUE") != "synth" else joue(amb, b - a + 2); n = min(int((b - a) * SR), len(x)); i0 = int(a * SR)
         env = np.ones(n, np.float32); fi, fo = int(.4 * SR), int(1.0 * SR)
         env[:fi] = np.linspace(0, 1, fi)[:n]; env[-fo:] *= np.linspace(1, 0, min(fo, n))
         seg = x[:n] * env[:, None] * vol; fond[i0:i0 + n] += seg[:max(0, min(n, N - i0))]
@@ -229,5 +260,6 @@ if __name__ == "__main__":
     out = os.path.join(ep, "musique", "fond.wav")
     pcm = (np.clip(fond, -1, 1) * 32767).astype(np.int16)
     import wave
+    json.dump(UTILISES, open(os.path.join(ep, "musique", "credits.json"), "w"), ensure_ascii=False)
     with wave.open(out, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
     print("musique :", out, f"{duree:.1f} s", len(plan), "ambiances")
