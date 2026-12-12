@@ -27,7 +27,7 @@ MUETS = {
   's1': ('gonfle', "Hervé ! Dégonfle-toi. On t'a dit que c'était une émission sur l'architecture, pas sur les ballons."),
  },
  'ep05_les_empoisonneurs': {
-  's6': ('dort', 'Voici Laurent en pleine action. … Et encore, la vidéo est accélérée.'),
+  's6': ('immobile', 'Voici Laurent en pleine action. … Et encore, la vidéo est accélérée.'),
   's5': ('fier', 'Pierrot est très fier de son plumage orange. [deadpan] Pierrot, tu sais ce que veut dire orange, dans la nature ? Danger.'),
   's4': ('tourne', 'Un bec de canard, une queue de castor, des pattes de loutre. … Patrice, tu as été fabriqué avec les restes.'),
   's3': ('gonfle', "Bertrand a l'air calme. … Ne lui faites pas peur. Et surtout, ne vous mettez pas derrière lui."),
