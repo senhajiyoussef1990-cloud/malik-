@@ -181,8 +181,10 @@ function secGilbert() {
   [D('s6_05'), ...moyen], [T.annule, ...proche], [D('s6_06'), ...LARGE], [T.courage, ...proche]];
   const cam = rythme(cam0, 's6', [() => moyen, () => proche, () => duo, () => tete]);
   return (c, t) => {
-    const mort = sstep(T.meurt - .1, T.meurt + .4, t) - sstep(T.releve - .2, T.releve + .5, t);
-    const dents = fen(t, T.sort, T.envie, .2), langue = sstep(T.langue - .2, T.langue + .3, t) * mort;
+    const r0 = TL.R.s6_00, ig = r0.mots.findIndex(([, , m]) => norm(m).startsWith('gratter')), finMuet = r0.t + (ig >= 0 ? r0.mots[ig][0] : 0);
+    const muetMort = typeof MUET !== 'undefined' && MUET.s6 === 'mort' ? sstep(S.debut, S.debut + .3, t) - sstep(finMuet - .1, finMuet + .5, t) : 0;
+    const mort = Math.max(muetMort, sstep(T.meurt - .1, T.meurt + .4, t) - sstep(T.releve - .2, T.releve + .5, t));
+    const dents = fen(t, T.sort, T.envie, .2), langue = Math.max(muetMort, sstep(T.langue - .2, T.langue + .3, t) * mort);
     const renardX = cle(t, [[T.renard - .5, 2300], [T.renard + .8, 1700], [T.va, 1700], [T.va + 2.5, 2500]]), renMarche = t > T.renard - .5 && t < T.renard + .8 || t > T.va ? t : 0;
     const nez = fen(t, T.cadavre - .3, T.va + .5, .3), renifle = fen(t, T.renifle - .1, T.renifle + 1.4, .2);
     sceneRoute(c, t, plans(t, cam), (c) => {
