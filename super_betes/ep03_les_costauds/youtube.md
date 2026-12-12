@@ -12,18 +12,19 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 
 ⏱️ Chapitres
 0:00 Le championnat des costauds
-0:49 N°6 · Ginette, la puce
-2:47 N°5 · Fabrice, la fourmi
-4:21 N°4 · Bruno, le crocodile marin
-6:06 N°3 · Roger, le bousier
-7:55 N°2 · Mimi, l'acarien
-9:53 N°1 · Rocky, la crevette-mante paon
-11:51 Le podium (et ton bras de fer)
+0:36 N°6 · Ginette, la puce
+2:49 N°5 · Fabrice, la fourmi
+4:37 N°4 · Bruno, le crocodile marin
+6:30 N°3 · Roger, le bousier
+8:30 N°2 · Mimi, l'acarien
+10:45 N°1 · Rocky, la crevette-mante paon
+12:57 Le podium (et ton bras de fer)
 
 📚 Sources scientifiques
 Bennet-Clark & Alder 1967 ; Sutton & Burrows, J. Exp. Biol. 2011 (puce) · Nguyen et al., J. Biomech. 2014 (cou de la fourmi) · Erickson et al., PLoS ONE 2012 (morsure du crocodile marin) · Knell & Webberley, Proc. R. Soc. B 2004 (Onthophagus taurus) · Heethoff & Koerner, J. Exp. Biol. 2007 (Archegozetes longisetosus) · Patek et al., Nature 2004 ; Patek & Caldwell, J. Exp. Biol. 2005 (crevette-mante)
 
-Animation et musique originales. Narration : voix de synthèse (ElevenLabs).
+Animation originale. Musique : « Overcast », « Sneaky Snitch », « Fluffing a Duck », « Hep Cats », « Sneaky Adventure », « Thatched Villagers », « Smooth Lovin », « Pamgaea », « Carefree » de Kevin MacLeod (incompetech.com), licence Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
+Narration : voix de synthèse (ElevenLabs).
 
 #animaux #science #superbetes
 

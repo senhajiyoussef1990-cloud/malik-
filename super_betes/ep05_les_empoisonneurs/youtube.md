@@ -12,18 +12,19 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 
 ⏱️ Chapitres
 0:00 Le centre antipoison
-0:35 N°6 · Laurent, le loris lent
-2:08 N°5 · Pierrot, le pitohui
-4:01 N°4 · Patrice, l'ornithorynque
-6:01 N°3 · Bertrand, le coléoptère bombardier
-7:42 N°2 · Corinne, le cône géographique
-9:50 N°1 · Dorothée, la grenouille dorée
-11:54 L'armoire à poisons (et ta plus grande peur)
+0:39 N°6 · Laurent, le loris lent
+2:21 N°5 · Pierrot, le pitohui
+4:28 N°4 · Patrice, l'ornithorynque
+6:48 N°3 · Bertrand, le coléoptère bombardier
+8:42 N°2 · Corinne, le cône géographique
+11:02 N°1 · Dorothée, la grenouille dorée
+13:17 L'armoire à poisons (et ta plus grande peur)
 
 📚 Sources scientifiques
 Nekaris et al., J. Venom. Anim. Toxins 2013 ; Fuller et al., Toxins 2018 (loris lent) · Dumbacher et al., Science 1992 (pitohui) · Fenner et al., Med. J. Aust. 1992 ; Whittington & Belov, Toxins 2014 (ornithorynque) · Aneshansley et al., Science 1969 ; Sugiura & Sato, Biology Letters 2018 (bombardier) · Safavi-Hemami et al., PNAS 2015 (cône géographique) · Myers, Daly & Malkin 1978 ; Tarvin et al., Science 2017 (Phyllobates terribilis)
 
-Animation et musique originales. Narration : voix de synthèse (ElevenLabs).
+Animation originale. Musique : « Quirky Dog », « Monkeys Spinning Monkeys », « Fig Leaf Rag », « Hillbilly Swing », « Sneaky Adventure », « Run Amok », « Overcast », « Sneaky Snitch », « Merry Go » de Kevin MacLeod (incompetech.com), licence Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
+Narration : voix de synthèse (ElevenLabs).
 
 #animaux #science #superbetes
 
