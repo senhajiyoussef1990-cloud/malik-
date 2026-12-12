@@ -29,14 +29,14 @@ Légende :
 🎬 Une chambre de bébé, la nuit. Un réveil indique 3 h 12. Une maman panda, les cernes jusqu'au menton, berce un bébé qui pleure. Sur la table, une tasse de café géante.
 🎵 Berceuse fatiguée, boîte à musique qui ralentit.
 
-🗨️ [dramatic] Mesdames et messieurs, voici une maman courageuse. Son bébé l'a réveillée trois fois cette nuit. Elle a dormi quatre heures. Elle n'a pas pu finir son café. … Respect.
+🗨️ [dramatic] Cette maman croit qu'elle a passé une nuit difficile. Son bébé l'a réveillée trois fois. Elle a dormi quatre heures. Elle n'a pas pu finir son café. … Respect.
 
 🎬 Changement d'image : les grands fonds, tout noirs, à mille quatre cents mètres. Une pieuvre violette pâle est collée à un rocher, enroulée autour d'une grappe d'œufs. Un compteur de jours défile : 100, 500, 1000… 1600.
 🎵 La boîte à musique s'arrête. Un son grave, très calme.
 
-🗨️ [amused] Et elle, c'est Odette. [warmly] Une pieuvre des grands fonds. Elle garde ses œufs, accrochée à son rocher. Sans partir. Sans manger. Pendant quatre ans et demi. [deadpan] Et elle, elle n'a même pas de café.
+🗨️ [amused] Odette, elle, est une pieuvre des grands fonds. [warmly] Elle garde ses œufs, accrochée à son rocher. Sans partir. Sans manger. Pendant quatre ans et demi. [deadpan] Et elle n'a même pas de café.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des parents les plus extrêmes de la nature. Et je vous préviens, après cet épisode, vous allez appeler vos parents pour vous excuser. [excited] Bienvenue dans Super-Bêtes ! Épisode sept : les Parents.
+🗨️ [sarcastic] Les parents les plus extrêmes de la nature. Après cet épisode, vous allez appeler les vôtres pour vous excuser. [excited] Bienvenue dans Super-Bêtes ! Épisode sept : les Parents.
 
 ---
 

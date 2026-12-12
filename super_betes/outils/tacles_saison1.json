@@ -1,6 +1,5 @@
 {
  "ep04_les_batisseurs": {
-  "s0_01": "[sarcastic] Moi, en une semaine, j'ai réussi à ouvrir un pot de confiture. Presque.",
   "s6_00": "[sarcastic] Un sourire en métal et une queue de raquette. Didier a été dessiné par un comité.",
   "s6_01": "[whispers] Comme ma cuisine. Mais lui, au moins, il travaille.",
   "s6_02": "[deadpan] Didier, si tu nous regardes : c'était une enceinte. Tu as attaqué une enceinte.",
@@ -34,7 +33,8 @@
   "s1_02": "[whispers] Les extraterrestres sont un peu vexés, d'ailleurs.",
   "s1_04": "[sarcastic] Elle prend l'œuvre, elle laisse l'artiste. Classique.",
   "sconclusion_00": "[deadpan] Aucun n'a de diplôme. Et ils construisent tous mieux que moi.",
-  "sconclusion_03": "[whispers] Sérieusement. Rien. Même pas la télécommande."
+  "sconclusion_03": "[whispers] Sérieusement. Rien. Même pas la télécommande.",
+  "s0_01": "[sarcastic] Moi, en une semaine, j'ai réussi à ouvrir un pot de confiture. Presque."
  },
  "ep05_les_empoisonneurs": {
   "s0_01": "[deadpan] Elle se contente d'exister. C'est déjà beaucoup trop.",
@@ -57,11 +57,10 @@
   "s1_00": "[deadpan] Même les savants n'ont pas osé lui trouver un petit nom mignon.",
   "s1_02": "[whispers] Je répète : on ne lèche pas Dorothée.",
   "s1_03": "[sarcastic] Elle n'invente rien, elle recycle. C'est une écolo. Une écolo mortelle.",
-  "sconclusion_00": "[deadpan] Et moi, je garde mes gants. Toute la soirée."
+  "sconclusion_00": "[deadpan] Et moi, je garde mes gants. Toute la soirée.",
+  "s0_00": "[deadpan] Ne la mettez pas sur votre pouce."
  },
  "ep06_les_rapides": {
-  "s0_01": "[deadpan] Le radar a fait une petite crise existentielle.",
-  "s0_02": "[whispers] Je ne dirai pas qui. Enfin si, dans deux minutes.",
   "s6_00": "[sarcastic] Le genre de poisson qui a un miroir dans sa salle de bain. Sous l'eau.",
   "s6_01": "[deadpan] Et lui, il n'a jamais corrigé. Bizarre.",
   "s6_02": "[sarcastic] Mon grand. Trente-cinq. C'est la vitesse d'un vélo électrique.",
@@ -78,10 +77,11 @@
   "s2_04": "[sarcastic] Une championne du ciel… incapable d'aller à pied jusqu'à la boulangerie.",
   "s1_00": "[whispers] Il a vraiment la tête de quelqu'un qui double par la droite.",
   "s1_02": "[deadpan] Le parachutiste a eu l'air un peu bête. Et il le sait.",
-  "sconclusion_00": "[deadpan] Et le radar a demandé sa mutation."
+  "sconclusion_00": "[deadpan] Et le radar a demandé sa mutation.",
+  "s0_01": "[deadpan] Le radar a fait une petite crise existentielle.",
+  "s0_02": "[whispers] Je dirai qui. Dans deux minutes."
  },
  "ep07_les_parents": {
-  "s0_01": "[deadpan] Et elle, elle n'a même pas de café.",
   "s6_00": "[sarcastic] Brigitte, c'est un oiseau qui a décoché toutes les options de l'oiseau.",
   "s6_01": "[whispers] Je répète. Un enfant de quatre ans. Avec son cartable.",
   "s6_03": "[sarcastic] Trois mois assis sur un œuf. Le papa kiwi mérite une médaille. Ou un coussin.",
@@ -97,10 +97,10 @@
   "s6_04": "[deadpan] Elle appelle ça de l'autonomie. Moi, j'appelle ça partir en vacances.",
   "s4_04": "[sarcastic] Une crèche avec une sortie de secours dans le dos.",
   "s3_02": "[whispers] Moi, je ne tiens pas jusqu'au goûter.",
-  "s5_03": "[deadpan] Je ne vous conseille pas de jouer à cache-cache avec eux."
+  "s5_03": "[deadpan] Je ne vous conseille pas de jouer à cache-cache avec eux.",
+  "s0_01": "[deadpan] Et elle n'a même pas de café."
  },
  "ep08_les_super_sens": {
-  "s0_01": "[sarcastic] Moi, avec un GPS, je me perds dans un parking.",
   "s6_01": "[deadpan] Elle ne paie pas de loyer, et elle mange les murs. La pire locataire du monde.",
   "s6_02": "[whispers] Elle entend sûrement ce que tu penses d'elle. Fais attention.",
   "s6_03": "[deadpan] Son plan d'urgence, c'est : tomber. Simple. Efficace. Un peu humiliant.",
@@ -115,7 +115,8 @@
   "s4_02": "[deadpan] Donc ne lui marchez pas sur les pieds. C'est impoli. Et ce sont ses oreilles.",
   "s3_03": "[sarcastic] La souris marche sur la pointe des pieds. Ça ne sert à rien.",
   "s5_02": "[deadpan] Des fossettes. Le serpent le plus mignon du désert. Sur le papier.",
-  "s2_00": "[whispers] De face, honnêtement, il fait un peu peur."
+  "s2_00": "[whispers] De face, honnêtement, il fait un peu peur.",
+  "s0_01": "[sarcastic] Moi, avec un GPS, je me perds dans un parking."
  },
  "ep02_les_arnaqueurs": {
   "s0_01": "[whispers] Gilbert, on te voit respirer.",
@@ -140,9 +141,6 @@
   "sconclusion_00": "[deadpan] Et moi, je vérifie mes poches."
  },
  "ep03_les_costauds": {
-  "s0_00": "[whispers] Il est très gentil. Il ne le sait pas encore, mais il va perdre.",
-  "s0_01": "[deadpan] Je ne vous ai pas dit ce qu'il tire, d'habitude. On y viendra.",
-  "s0_02": "[sarcastic] Les gros bras regardent depuis les tribunes. En pleurant.",
   "s6_02": "[deadpan] Ginette n'a pas de muscles. Elle a de la mécanique. C'est encore plus vexant.",
   "s5_00": "[sarcastic] Pas de permis, pas de pause déjeuner, et pas de syndicat.",
   "s5_02": "[whispers] Je n'invente rien. C'était pour la science. La fourmi n'a rien signé.",
@@ -154,6 +152,8 @@
   "s2_03": "[sarcastic] Roger, si tu nous regardes : on est désolés. Enfin, pas tant que ça.",
   "s1_01": "[deadpan] Le nom d'un autre, les couleurs d'un perroquet, et le caractère d'un videur de boîte.",
   "s1_02": "[whispers] Les crabes appellent ça le lundi.",
-  "sconclusion_00": "[deadpan] Et moi, je me suis fait un claquage en ouvrant une bouteille d'eau."
+  "sconclusion_00": "[deadpan] Et moi, je me suis fait un claquage en ouvrant une bouteille d'eau.",
+  "s0_00": "[whispers] Il ne le sait pas encore, mais il va perdre.",
+  "s0_01": "[deadpan] Et ce qu'il tire d'habitude… on y viendra."
  }
 }

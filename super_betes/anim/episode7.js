@@ -13,7 +13,7 @@ function secOuverture() {
   C.cpt(T.quatre, 0, 4, ' H', W * .72, 260, 130, 'de sommeil', T.cafe - .1);
   C.tam(T.respect, 'RESPECT', W * .72, H * .3, T.odette - .5, '#2a8a3a');
   C.lst(M('s0_01', 'partir') - .1, [['PARTIR', M('s0_01', 'partir'), false], ['MANGER', T.manger, false]], 420, 200, 'LE PLANNING D\'ODETTE', T.ans - .1);
-  C.cpt(T.ans, 0, 4, ' ANS ½', W * .5, 280, 160, 'à garder ses œufs', M('s0_02', 'parle') - .2);
+  C.cpt(T.ans, 0, 4, ' ANS ½', W * .5, 280, 160, 'à garder ses œufs', M('s0_02', 'parents') - .2);
   C.eti(T.excuser - .5, 'APPELLE TES PARENTS. MAINTENANT.', W * .5, 150, T.bienvenue - .2);
   C.add((c, t) => titreEpisode(c, t, T.bienvenue, S.fin, 7, 'LES PARENTS', '#9ae0a0'), true);
   son('couine', T.trois - .3, .4); son('couine', T.trois + .3, .4); son('ronfle', T.quatre, .4); son('whoosh', T.odette - .5, .5); son('abysses', T.odette, .3); son('fanfare', T.bienvenue, .45);

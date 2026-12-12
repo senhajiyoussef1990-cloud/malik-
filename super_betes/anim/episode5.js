@@ -21,7 +21,7 @@ function secOuverture() {
   const S = TL.S.s0, C = Calques();
   const T = { merveille: M('s0_00', 'merveille'), bonbon: M('s0_00', 'bonbon'), pouce: M('s0_00', 'pouce'), mettez: M('s0_00', 'mettez'), doro: M('s0_01', 'dorothee'), crocs: M('s0_01', 'crocs'), griffes: M('s0_01', 'griffes'), dard: M('s0_01', 'dard'), bouger: M('s0_01', 'bouger'), dizaine: M('s0_01', 'dizaine'), mechants: M('s0_02', 'mechants'), bienvenue: M('s0_02', 'bienvenue') };
   C.lst(T.crocs - .1, [['CROCS', T.crocs, false], ['GRIFFES', T.griffes, false], ['DARD', T.dard, false]], 120, 200, "L'ARSENAL DE DOROTHÉE", T.dizaine - .2);
-  C.add((c, t) => { const k = fen(t, T.dizaine - .1, M('s0_02', 'parle') - .2, .3); if (k <= 0) return; c.save(); c.globalAlpha = k; cranes(c, W * .5, 200, 10, clamp((t - T.dizaine) / 1.5), 52); c.restore(); });
+  C.add((c, t) => { const k = fen(t, T.dizaine - .1, M('s0_02', 'toxiques') - .2, .3); if (k <= 0) return; c.save(); c.globalAlpha = k; cranes(c, W * .5, 200, 10, clamp((t - T.dizaine) / 1.5), 52); c.restore(); });
   C.eti(T.mechants - .6, "LES PLUS DANGEREUX N'ONT PAS L'AIR MÉCHANTS", W * .5, 150, T.bienvenue - .2);
   C.add((c, t) => titreEpisode(c, t, T.bienvenue, S.fin, 5, 'LES EMPOISONNEURS', '#c8a0ff'), true);
   son('scintille', T.merveille, .45); son('ding', T.bonbon, .4); son('sirene', T.mettez, .35); son('tampon', T.dizaine, .4); son('fanfare', T.bienvenue, .45);

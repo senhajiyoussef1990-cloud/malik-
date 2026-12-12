@@ -29,14 +29,14 @@ Légende :
 🎬 Une autoroute au soleil. Un radar au bord de la route. Une voiture de course rouge arrive, conduite par un chien en casque. *FLASH.* L'écran du radar affiche « 250 km/h ».
 🎵 Musique de course, guitare électrique.
 
-🗨️ [dramatic] Mesdames et messieurs, voici une voiture de course. Moteur de six cents chevaux. Deux cent cinquante kilomètres heure. Flashée par notre radar. … Impressionnant.
+🗨️ [dramatic] Cette voiture de course va se faire humilier par un oiseau. Six cents chevaux. Deux cent cinquante kilomètres heure. Flashée par notre radar. … Impressionnant.
 
 🎬 Un point tombe du ciel, à la verticale. Un oiseau gris, ailes repliées, passe devant le radar en sifflant. *FLASH.* Le radar affiche « 389 », fume et s'éteint. Le chien enlève ses lunettes.
 🎵 La guitare s'arrête. Un sifflement d'obus.
 
-🗨️ [amused] Et lui, c'est Frédéric. [chuckles] Un faucon pèlerin. Pas de moteur, pas d'essence. Il plie les ailes et il se laisse tomber. Trois cent quatre-vingt-neuf kilomètres heure. [deadpan] Le radar a fait une petite crise existentielle.
+🗨️ [amused] Lui, c'est Frédéric. [chuckles] Un faucon pèlerin. Pas de moteur, pas d'essence. Il plie les ailes et il se laisse tomber. Trois cent quatre-vingt-neuf kilomètres heure. [deadpan] Le radar a fait une petite crise existentielle.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus rapides de la planète. Et je vous préviens, l'un d'eux a menti sur son CV. [excited] Bienvenue dans Super-Bêtes ! Épisode six : les Rapides. [whispers] Je ne dirai pas qui. Enfin si, dans deux minutes.
+🗨️ [sarcastic] Les animaux les plus rapides de la planète. Et l'un d'eux a menti sur son CV. [excited] Bienvenue dans Super-Bêtes ! Épisode six : les Rapides. [whispers] Je dirai qui. Dans deux minutes.
 
 ---
 

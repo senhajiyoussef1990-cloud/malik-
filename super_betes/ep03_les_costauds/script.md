@@ -29,14 +29,14 @@ Légende :
 🎬 Une scène de championnat d'haltérophilie. Projecteurs, public. Un culturiste énorme soulève une barre en tremblant. Le public applaudit.
 🎵 Musique de compétition, roulement de tambour.
 
-🗨️ [dramatic] Mesdames et messieurs, bienvenue au championnat du monde de force ! Voici notre champion. Cent vingt kilos de muscles. Il soulève deux fois son poids. … Impressionnant. [whispers] Il est très gentil. Il ne le sait pas encore, mais il va perdre.
+🗨️ [dramatic] Un insecte va battre ce champion du monde de force. Cent vingt kilos de muscles. Il soulève deux fois son poids. … Impressionnant. [whispers] Il ne le sait pas encore, mais il va perdre.
 
 🎬 Un tout petit scarabée noir à cornes entre sur scène. Il pousse le culturiste, attrape une barre chargée de six autobus à impériale… et la soulève. Silence. Une mouche passe.
 🎵 Le tambour s'arrête net. *Klaxon de vélo.*
 
-🗨️ [amused] Et lui, c'est Roger. [chuckles] Un bousier. Si Roger faisait ta taille… il tirerait six autobus. Avec ses pattes. Sans échauffement. [deadpan] Je ne vous ai pas dit ce qu'il tire, d'habitude. On y viendra.
+🗨️ [amused] Lui, c'est Roger. [chuckles] Un bousier. À ta taille, il tirerait six autobus. Avec ses pattes. Sans échauffement. [deadpan] Et ce qu'il tire d'habitude… on y viendra.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus costauds de la planète. Et je vous préviens, les gros bras ne vont pas gagner. [excited] Bienvenue dans Super-Bêtes ! Épisode trois : les Costauds. [sarcastic] Les gros bras regardent depuis les tribunes. En pleurant.
+🗨️ [sarcastic] Les animaux les plus forts de la planète ne sont pas ceux que vous croyez. Les gros bras, eux, ne vont rien gagner. [excited] Bienvenue dans Super-Bêtes ! Épisode trois : les Costauds.
 
 ---
 

@@ -29,14 +29,14 @@ Légende :
 🎬 Un cabinet d'ophtalmologue. Un chien en blouse montre un tableau de lettres. Un candidat, un hérisson en cape de super-héros, plisse les yeux, met un casque audio. Les résultats s'affichent : « Vue : normale. Ouïe : normale. Odorat : bof. »
 🎵 Musique de bureau, petit thème d'ascenseur.
 
-🗨️ [dramatic] Mesdames et messieurs, bienvenue aux recrutements de la Ligue des Super-Bêtes. Voici notre premier candidat. Il lit la troisième ligne du tableau. Il entend un téléphone qui sonne. Il sent quand le gâteau brûle. … Merci, on vous rappellera.
+🗨️ [dramatic] Vos sens sont nuls. Je vais vous le prouver. Voici le candidat humain de la Ligue des Super-Bêtes. Il lit la troisième ligne du tableau. Il entend un téléphone qui sonne. Il sent quand le gâteau brûle. … Merci, on vous rappellera.
 
 🎬 Changement d'image : une plage, la nuit. Une grosse tortue sort de la mer, rampe sur le sable, creuse un trou. Une carte de l'océan s'affiche, avec un trajet immense en boucle qui revient exactement sur cette plage. Un compteur : « 25 ans ».
 🎵 Le thème d'ascenseur s'arrête. Des vagues, et un accord lumineux.
 
 🗨️ [amused] Et elle, c'est Colette. [warmly] Une tortue de mer. Elle est née sur cette plage. Elle a traversé l'océan, pendant des années… et elle est revenue pondre ici. Sans carte. Sans GPS. Sans demander son chemin. [sarcastic] Moi, avec un GPS, je me perds dans un parking.
 
-🗨️ [sarcastic] Aujourd'hui, c'est le dernier épisode de la saison. On parle des animaux qui ont des super-sens. Et je vous préviens, à côté d'eux, vous êtes tous un peu aveugles et un peu sourds. [excited] Bienvenue dans Super-Bêtes ! Épisode huit : les Super-Sens.
+🗨️ [sarcastic] Le dernier épisode de la saison : les animaux aux super-sens. À côté d'eux, vous êtes tous un peu aveugles et un peu sourds. [excited] Bienvenue dans Super-Bêtes ! Épisode huit : les Super-Sens.
 
 ---
 

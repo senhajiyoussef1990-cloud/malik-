@@ -29,14 +29,14 @@ Légende :
 🎬 Une forêt tropicale, des feuilles géantes, des gouttes de pluie. Sur une feuille, une toute petite grenouille jaune vif, brillante comme un bonbon. Elle cligne des yeux. Des cœurs flottent autour d'elle.
 🎵 Musique toute douce, boîte à musique.
 
-🗨️ [warmly] Mesdames et messieurs, regardez-moi cette merveille. Cinq centimètres, jaune comme un bonbon au citron. Elle tient sur un pouce. … [deadpan] Ne la mettez pas sur votre pouce.
+🗨️ [dramatic] La chose la plus mortelle de cette forêt tient dans la main. Regardez-moi cette merveille : cinq centimètres, jaune comme un bonbon au citron. Elle tient sur un pouce. … [deadpan] Ne la mettez pas sur votre pouce.
 
 🎬 La boîte à musique grince et s'arrête. Une jauge de têtes de mort se remplit, de un à cinq. Sous la grenouille, une étiquette rouge : « DANGER ».
 🎵 Accord grave, coup de gong.
 
 🗨️ [amused] Elle, c'est Dorothée. Pas de crocs, pas de griffes, pas de dard. Elle n'a même pas besoin de bouger : sa peau peut tuer une dizaine d'humains. [deadpan] Elle se contente d'exister. C'est déjà beaucoup trop.
 
-🗨️ [sarcastic] Aujourd'hui, on parle des animaux les plus toxiques de la planète. Et les plus dangereux n'ont pas l'air méchants. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs.
+🗨️ [sarcastic] Les animaux les plus toxiques de la planète n'ont pas l'air méchants. Et c'est bien le problème. [excited] Bienvenue dans Super-Bêtes ! Épisode cinq : les Empoisonneurs.
 
 ---
 

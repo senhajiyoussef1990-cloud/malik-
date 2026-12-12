@@ -29,14 +29,14 @@ Légende :
 🎬 Un tout petit studio sous les toits. Un lapin en costume, clé à la main, fait visiter à un couple de chats. Le lit est dans la cuisine. La douche est dans le placard. Une annonce s'affiche : « 9 m² · 6e sans ascenseur · 900 € ».
 🎵 Musique d'agence, petit piano jazzy.
 
-🗨️ [dramatic] Mesdames et messieurs, bienvenue chez Super-Bêtes Immobilier. Ce charmant studio : neuf mètres carrés, sixième étage sans ascenseur, le lit dans la cuisine. … Une affaire.
+🗨️ [dramatic] Un poisson sans mains construit mieux que vous. Preuve à l'appui. Ça, c'est un studio humain : neuf mètres carrés, sixième étage sans ascenseur, le lit dans la cuisine. … Une affaire.
 
 🎬 Changement d'image : le fond de la mer, du sable blanc. Un petit poisson gris dessine avec ses nageoires une immense rosace parfaite de deux mètres. Il pose un coquillage au centre, recule et admire.
 🎵 Le piano s'arrête net. Une harpe.
 
-🗨️ [amused] Et lui, c'est Hervé. Un poisson de douze centimètres, sans mains. Avec ses nageoires, il dessine ça. En une semaine. [sarcastic] Moi, en une semaine, j'ai réussi à ouvrir un pot de confiture. Presque.
+🗨️ [amused] Et ça, c'est Hervé qui l'a fait. Un poisson de douze centimètres. Avec ses nageoires. En une semaine. [sarcastic] Moi, en une semaine, j'ai réussi à ouvrir un pot de confiture. Presque.
 
-🗨️ [sarcastic] Aujourd'hui : les animaux qui construisent mieux que nous. Sans permis de construire. [excited] Bienvenue dans Super-Bêtes ! Épisode quatre : les Bâtisseurs.
+🗨️ [sarcastic] Les animaux qui construisent mieux que nous, sans permis de construire. [excited] Bienvenue dans Super-Bêtes ! Épisode quatre : les Bâtisseurs.
 
 ---
 

@@ -130,8 +130,8 @@ function sonsScene() {
 }
 sonsScene();
 function vignettes_s0(C) {
-  vig(C, P('s0_00', 'mesdames', 1, .1, .1), '#ffd890', (c, d) => { for (let i = 0; i < 10; i++) { const a = d * .8 + i * .63; c.fillStyle = 'rgba(255,255,255,.45)'; c.beginPath(); c.moveTo(320, 220); c.arc(320, 220, 600, a, a + .25); c.fill(); } trophee(c, 320, 340, .95, Math.sin(d * 3) * .06); for (let i = 0; i < 6; i++) etoile(c, 320 + Math.cos(d * 2 + i) * 210, 200 + Math.sin(d * 2 + i) * 110, 16, '#fff'); }, 'd', 'CHAMPIONNAT DU MONDE');
-  vig(C, P('s0_02', 'hui'), '#0e1a3a', (c, d) => { for (let i = 0; i < 40; i++) rond(c, hash(i) * 640, hash(i + 50) * 420, 2, '#fff'); planete(c, 320, 210, 110, d); const pops = [(x, y) => crocodile(c, x - 40, y, .07, {}), (x, y) => bousier(c, x, y, .17, {}), (x, y) => fourmi(c, x - 20, y, .13, {}), (x, y) => crevetteMante(c, x - 20, y, .13, {}), (x, y) => puce(c, x, y, .16, {}), (x, y) => acarien(c, x, y, .2, {})];
+  vig(C, P('s0_00', 'insecte', 1, .1, .1), '#ffd890', (c, d) => { for (let i = 0; i < 10; i++) { const a = d * .8 + i * .63; c.fillStyle = 'rgba(255,255,255,.45)'; c.beginPath(); c.moveTo(320, 220); c.arc(320, 220, 600, a, a + .25); c.fill(); } trophee(c, 320, 340, .95, Math.sin(d * 3) * .06); for (let i = 0; i < 6; i++) etoile(c, 320 + Math.cos(d * 2 + i) * 210, 200 + Math.sin(d * 2 + i) * 110, 16, '#fff'); }, 'd', 'CHAMPIONNAT DU MONDE');
+  vig(C, P('s0_02', 'animaux'), '#0e1a3a', (c, d) => { for (let i = 0; i < 40; i++) rond(c, hash(i) * 640, hash(i + 50) * 420, 2, '#fff'); planete(c, 320, 210, 110, d); const pops = [(x, y) => crocodile(c, x - 40, y, .07, {}), (x, y) => bousier(c, x, y, .17, {}), (x, y) => fourmi(c, x - 20, y, .13, {}), (x, y) => crevetteMante(c, x - 20, y, .13, {}), (x, y) => puce(c, x, y, .16, {}), (x, y) => acarien(c, x, y, .2, {})];
     pops.forEach((f, i) => { const k = easeOut(clamp((d - .2 - i * .3) / .3)); if (k <= 0) return; const a = -2.6 + i * 1.04 + d * .3, x = 320 + Math.cos(a) * 230, y = 210 + Math.sin(a) * 150; c.save(); c.translate(x, y); c.scale(k, k); c.translate(-x, -y); f(x, y + 20); c.restore(); }); }, 'd', 'LES PLUS COSTAUDS DE LA PLANÈTE');
 }
 function vignettes_s6(C) {
@@ -222,9 +222,9 @@ function vignettes_conclusion(C) {
 // ===================================================================== OUVERTURE : le championnat
 function secOuverture() {
   const S = TL.S.s0, C = Calques(), HX = 720, RX = 1320;
-  const T = { champion: M('s0_00', 'championnat'), voici: M('s0_00', 'voici'), kilos: M('s0_00', '120'), soul: M('s0_00', 'soul'), deux: M('s0_00', 'deux'), impr: M('s0_00', 'impressionnant'),
+  const T = { champion: M('s0_00', 'champion'), voici: M('s0_00', 'champion'), kilos: M('s0_00', '120'), soul: M('s0_00', 'soul'), deux: M('s0_00', 'deux'), impr: M('s0_00', 'impressionnant'),
     roger: M('s0_01', 'roger'), bousier: M('s0_01', 'bousier'), taille: M('s0_01', 'taille'), six: M('s0_01', 'six'), echauf: M('s0_01', 'echauffement'),
-    parle: M('s0_02', 'parle'), costauds: M('s0_02', 'costauds'), previens: M('s0_02', 'previens'), gros: M('s0_02', 'gros'), gagner: M('s0_02', 'gagner'), bienvenue: M('s0_02', 'bienvenue'), episode: M('s0_02', 'episode') };
+    parle: M('s0_02', 'forts'), costauds: M('s0_02', 'costauds'), previens: M('s0_02', 'croyez'), gros: M('s0_02', 'gros'), gagner: M('s0_02', 'gagner'), bienvenue: M('s0_02', 'bienvenue'), episode: M('s0_02', 'episode') };
   const entre = F('s0_00') + .1, leve = D('s0_01') - .3;
   vignettes_s0(C); son('tension', 0, .3); ambiance('public', 0, S.fin, .2); son('foule', T.soul + .6, .35); son('klaxon', leve - .1, .55); son('ressort', leve, .3);
   C.eti(T.kilos, '120 KG DE MUSCLES', W * .32, 170, T.deux - .1, .04);

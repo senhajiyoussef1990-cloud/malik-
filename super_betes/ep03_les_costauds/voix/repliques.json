@@ -2,435 +2,360 @@
  "s0_00": {
   "id": "s0_00",
   "section": "s0",
-  "texte": "[dramatic] Mesdames et messieurs, bienvenue au championnat du monde de force ! Voici notre champion. Cent vingt kilos de muscles. Il soulève deux fois son poids. … Impressionnant. [whispers] Il est très gentil. Il ne le sait pas encore, mais il va perdre.",
+  "texte": "[dramatic] Un insecte va battre ce champion du monde de force. Cent vingt kilos de muscles. Il soulève deux fois son poids. … Impressionnant. [whispers] Il ne le sait pas encore, mais il va perdre.",
   "fichier": "s0_00.mp3",
-  "duree": 17.58,
+  "duree": 10.292,
   "mots": [
    [
-    0.1,
-    0.46,
-    "Mesdames"
+    0.14,
+    0.3,
+    "Un"
    ],
    [
-    0.48,
-    0.52,
-    "et"
+    0.36,
+    0.92,
+    "insecte"
    ],
    [
-    0.56,
-    0.96,
-    "messieurs,"
-   ],
-   [
-    1.42,
-    1.94,
-    "bienvenue"
-   ],
-   [
-    2.08,
-    2.16,
-    "au"
-   ],
-   [
-    2.28,
-    2.74,
-    "championnat"
-   ],
-   [
-    2.78,
-    2.84,
-    "du"
-   ],
-   [
-    2.9,
-    3.12,
-    "monde"
-   ],
-   [
-    3.16,
-    3.22,
-    "de"
-   ],
-   [
-    3.38,
-    3.84,
-    "force."
-   ],
-   [
-    4.6,
-    4.94,
-    "Voici"
-   ],
-   [
-    4.98,
-    5.22,
-    "notre"
-   ],
-   [
-    5.26,
-    5.7,
-    "champion,"
-   ],
-   [
-    6.24,
-    6.58,
-    "120"
-   ],
-   [
-    6.64,
-    6.84,
-    "kilos"
-   ],
-   [
-    6.86,
-    6.94,
-    "de"
-   ],
-   [
-    7.0,
-    7.44,
-    "muscles."
-   ],
-   [
-    7.82,
-    7.92,
-    "Il"
-   ],
-   [
-    8.02,
-    8.38,
-    "soulève"
-   ],
-   [
-    8.7,
-    8.9,
-    "deux"
-   ],
-   [
-    8.96,
-    9.18,
-    "fois"
-   ],
-   [
-    9.48,
-    9.62,
-    "son"
-   ],
-   [
-    9.68,
-    9.92,
-    "poids."
-   ],
-   [
-    10.92,
-    11.86,
-    "Impressionnant."
-   ],
-   [
-    12.94,
-    13.0,
-    "Il"
-   ],
-   [
-    13.04,
-    13.14,
-    "est"
-   ],
-   [
-    13.2,
-    13.38,
-    "très"
-   ],
-   [
-    13.44,
-    13.88,
-    "gentil."
-   ],
-   [
-    14.66,
-    14.8,
-    "Il"
-   ],
-   [
-    14.86,
-    14.92,
-    "ne"
-   ],
-   [
-    14.96,
-    15.02,
-    "le"
-   ],
-   [
-    15.06,
-    15.18,
-    "sait"
-   ],
-   [
-    15.2,
-    15.32,
-    "pas"
-   ],
-   [
-    15.36,
-    15.82,
-    "encore,"
-   ],
-   [
-    16.5,
-    16.66,
-    "mais"
-   ],
-   [
-    16.7,
-    16.8,
-    "il"
-   ],
-   [
-    16.84,
-    16.92,
+    0.98,
+    1.04,
     "va"
    ],
    [
-    17.04,
-    17.46,
+    1.1,
+    1.38,
+    "battre"
+   ],
+   [
+    1.42,
+    1.54,
+    "ce"
+   ],
+   [
+    1.6,
+    1.96,
+    "champion"
+   ],
+   [
+    2.0,
+    2.06,
+    "du"
+   ],
+   [
+    2.12,
+    2.26,
+    "monde"
+   ],
+   [
+    2.3,
+    2.38,
+    "de"
+   ],
+   [
+    2.5,
+    2.9,
+    "force."
+   ],
+   [
+    3.3,
+    3.7,
+    "120"
+   ],
+   [
+    3.74,
+    3.94,
+    "kilos"
+   ],
+   [
+    3.98,
+    4.04,
+    "de"
+   ],
+   [
+    4.08,
+    4.42,
+    "muscles,"
+   ],
+   [
+    4.68,
+    4.76,
+    "il"
+   ],
+   [
+    4.84,
+    5.16,
+    "soulève"
+   ],
+   [
+    5.28,
+    5.44,
+    "deux"
+   ],
+   [
+    5.5,
+    5.66,
+    "fois"
+   ],
+   [
+    5.72,
+    5.86,
+    "son"
+   ],
+   [
+    5.92,
+    6.14,
+    "poids."
+   ],
+   [
+    6.6,
+    7.36,
+    "Impressionnant."
+   ],
+   [
+    7.76,
+    7.86,
+    "Il"
+   ],
+   [
+    7.9,
+    7.96,
+    "ne"
+   ],
+   [
+    8.0,
+    8.06,
+    "le"
+   ],
+   [
+    8.119,
+    8.26,
+    "sait"
+   ],
+   [
+    8.3,
+    8.4,
+    "pas"
+   ],
+   [
+    8.44,
+    8.9,
+    "encore,"
+   ],
+   [
+    9.28,
+    9.4,
+    "mais"
+   ],
+   [
+    9.44,
+    9.54,
+    "il"
+   ],
+   [
+    9.6,
+    9.66,
+    "va"
+   ],
+   [
+    9.78,
+    10.18,
     "perdre."
    ]
   ],
-  "score": 0.961,
-  "transcription": "Mesdames et messieurs, bienvenue au championnat du monde de force. Voici notre champion, 120 kilos de muscles. Il soulève deux fois son poids. Impressionnant. Il est très gentil. Il ne le sait pas encore, mais il va perdre.",
+  "score": 0.952,
+  "transcription": "Un insecte va battre ce champion du monde de force. 120 kilos de muscles, il soulève deux fois son poids. Impressionnant. Il ne le sait pas encore, mais il va perdre.",
   "evenements": []
  },
  "s0_02": {
   "id": "s0_02",
   "section": "s0",
-  "texte": "[sarcastic] Aujourd'hui, on parle des animaux les plus costauds de la planète. Et je vous préviens, les gros bras ne vont pas gagner. [excited] Bienvenue dans Super-Bêtes ! Épisode trois : les Costauds. [sarcastic] Les gros bras regardent depuis les tribunes. En pleurant.",
+  "texte": "[sarcastic] Les animaux les plus forts de la planète ne sont pas ceux que vous croyez. Les gros bras, eux, ne vont rien gagner. [excited] Bienvenue dans Super-Bêtes ! Épisode trois : les Costauds.",
   "fichier": "s0_02.mp3",
-  "duree": 15.073,
+  "duree": 9.848,
   "mots": [
    [
-    0.14,
+    0.16,
+    0.3,
+    "Les"
+   ],
+   [
+    0.34,
     0.62,
-    "Aujourd'hui,"
-   ],
-   [
-    0.92,
-    1.0,
-    "on"
-   ],
-   [
-    1.08,
-    1.26,
-    "parle"
-   ],
-   [
-    1.34,
-    1.46,
-    "des"
-   ],
-   [
-    1.52,
-    1.82,
     "animaux"
    ],
    [
-    1.84,
-    1.96,
+    0.64,
+    0.74,
     "les"
    ],
    [
-    2.0,
-    2.12,
+    0.78,
+    0.92,
     "plus"
    ],
    [
-    2.3,
-    2.68,
-    "costauds"
+    1.02,
+    1.28,
+    "forts"
    ],
    [
-    2.72,
-    2.76,
+    1.34,
+    1.4,
     "de"
    ],
    [
-    2.8,
-    2.86,
+    1.44,
+    1.5,
     "la"
    ],
    [
-    2.94,
-    3.38,
-    "planète."
+    1.58,
+    1.98,
+    "planète"
    ],
    [
-    3.84,
-    3.98,
-    "Et"
-   ],
-   [
-    4.04,
-    4.12,
-    "je"
-   ],
-   [
-    4.16,
-    4.26,
-    "vous"
-   ],
-   [
-    4.3,
-    4.68,
-    "préviens,"
-   ],
-   [
-    4.96,
-    5.08,
-    "les"
-   ],
-   [
-    5.14,
-    5.36,
-    "gros"
-   ],
-   [
-    5.42,
-    5.62,
-    "bras"
-   ],
-   [
-    5.74,
-    5.84,
+    2.28,
+    2.36,
     "ne"
    ],
    [
-    5.9,
-    6.06,
-    "vont"
+    2.46,
+    2.6,
+    "sont"
    ],
    [
-    6.1,
-    6.2,
+    2.62,
+    2.74,
     "pas"
    ],
    [
-    6.24,
-    6.6,
-    "gagner."
+    2.78,
+    2.9,
+    "ceux"
    ],
    [
-    7.16,
-    7.58,
-    "Bienvenue"
+    2.94,
+    3.04,
+    "que"
    ],
    [
-    7.66,
-    7.82,
-    "dans"
+    3.08,
+    3.18,
+    "vous"
    ],
    [
-    7.86,
-    7.86,
-    "«"
+    3.2,
+    3.6,
+    "croyez."
    ],
    [
-    7.9,
-    8.18,
-    "Super"
-   ],
-   [
-    8.24,
-    8.48,
-    "bêtes"
-   ],
-   [
-    8.64,
-    8.64,
-    "»,"
-   ],
-   [
-    8.7,
-    9.1,
-    "épisode"
-   ],
-   [
-    9.16,
-    9.42,
-    "3"
-   ],
-   [
-    9.6,
-    9.6,
-    ":"
-   ],
-   [
-    9.62,
-    9.62,
-    "«"
-   ],
-   [
-    9.66,
-    9.76,
+    4.04,
+    4.14,
     "Les"
    ],
    [
-    9.86,
-    10.34,
-    "costauds"
-   ],
-   [
-    10.34,
-    10.34,
-    "»."
-   ],
-   [
-    11.1,
-    11.22,
-    "Les"
-   ],
-   [
-    11.32,
-    11.5,
+    4.18,
+    4.34,
     "gros"
    ],
    [
-    11.54,
-    11.74,
-    "bras"
+    4.38,
+    4.58,
+    "bras,"
    ],
    [
-    11.82,
-    12.24,
-    "regardent"
+    4.8,
+    4.94,
+    "eux,"
    ],
    [
-    12.3,
-    12.52,
-    "depuis"
+    5.22,
+    5.3,
+    "ne"
    ],
    [
-    12.54,
-    12.64,
-    "les"
+    5.38,
+    5.5,
+    "vont"
    ],
    [
-    12.68,
-    13.12,
-    "tribunes,"
+    5.56,
+    5.74,
+    "rien"
    ],
    [
-    13.62,
-    13.68,
-    "en"
+    5.8,
+    6.12,
+    "gagner."
    ],
    [
-    13.8,
-    14.22,
-    "pleurant."
+    6.66,
+    7.08,
+    "Bienvenue"
+   ],
+   [
+    7.14,
+    7.32,
+    "dans"
+   ],
+   [
+    7.38,
+    7.38,
+    "«"
+   ],
+   [
+    7.42,
+    7.68,
+    "Super"
+   ],
+   [
+    7.74,
+    8.0,
+    "bêtes"
+   ],
+   [
+    8.24,
+    8.24,
+    "»,"
+   ],
+   [
+    8.3,
+    8.66,
+    "épisode"
+   ],
+   [
+    8.76,
+    8.98,
+    "3"
+   ],
+   [
+    9.2,
+    9.2,
+    ":"
+   ],
+   [
+    9.22,
+    9.22,
+    "«"
+   ],
+   [
+    9.24,
+    9.34,
+    "Les"
+   ],
+   [
+    9.42,
+    9.78,
+    "costauds"
+   ],
+   [
+    9.78,
+    9.78,
+    "»."
    ]
   ],
-  "score": 0.975,
-  "transcription": "Aujourd'hui, on parle des animaux les plus costauds de la planète. Et je vous préviens, les gros bras ne vont pas gagner. Bienvenue dans « Super bêtes », épisode 3 : « Les costauds ». Les gros bras regardent depuis les tribunes, en pleurant.",
+  "score": 0.968,
+  "transcription": "Les animaux les plus forts de la planète ne sont pas ceux que vous croyez. Les gros bras, eux, ne vont rien gagner. Bienvenue dans « Super bêtes », épisode 3 : « Les costauds ».",
   "evenements": []
  },
  "s6_00": {
@@ -7828,174 +7753,146 @@
  "s0_01": {
   "id": "s0_01",
   "section": "s0",
-  "texte": "[amused] Et lui, c'est Roger. [chuckles] Un bousier. Si Roger faisait ta taille… il tirerait six autobus. Avec ses pattes. Sans échauffement. [deadpan] Je ne vous ai pas dit ce qu'il tire, d'habitude. On y viendra.",
+  "texte": "[amused] Lui, c'est Roger. [chuckles] Un bousier. À ta taille, il tirerait six autobus. Avec ses pattes. Sans échauffement. [deadpan] Et ce qu'il tire d'habitude… on y viendra.",
   "fichier": "s0_01.mp3",
-  "duree": 11.416,
+  "duree": 10.371,
   "mots": [
    [
-    0.28,
-    0.5,
+    0.2,
+    0.42,
     "Lui,"
    ],
    [
-    0.76,
-    0.9,
+    0.74,
+    0.88,
     "c'est"
    ],
    [
-    0.92,
-    1.22,
+    0.9,
+    1.28,
     "Roger,"
    ],
    [
-    1.86,
-    1.96,
+    1.98,
+    2.06,
     "un"
    ],
    [
-    2.06,
-    2.52,
+    2.22,
+    2.64,
     "bousier."
    ],
    [
-    2.86,
-    2.96,
-    "Si"
-   ],
-   [
+    3.02,
     3.06,
-    3.34,
-    "Roger"
+    "À"
    ],
    [
-    3.4,
-    3.62,
-    "faisait"
-   ],
-   [
-    3.66,
-    3.74,
+    3.1,
+    3.18,
     "ta"
    ],
    [
-    3.78,
-    4.08,
+    3.24,
+    3.48,
     "taille,"
    ],
    [
-    4.32,
-    4.4,
+    3.64,
+    3.74,
     "il"
    ],
    [
-    4.48,
-    4.96,
+    3.84,
+    4.26,
     "tirerait"
    ],
    [
-    5.18,
-    5.4,
+    4.34,
+    4.52,
     "six"
    ],
    [
-    5.44,
-    5.98,
+    4.56,
+    5.08,
     "autobus"
    ],
    [
-    6.36,
-    6.52,
+    5.4,
+    5.54,
     "avec"
    ],
    [
-    6.56,
-    6.68,
+    5.58,
+    5.68,
     "ses"
    ],
    [
-    6.72,
-    6.96,
+    5.72,
+    5.94,
     "pattes,"
    ],
    [
-    7.42,
-    7.62,
+    6.38,
+    6.56,
     "sans"
    ],
    [
-    7.68,
-    8.16,
+    6.6,
+    7.08,
     "échauffement."
    ],
    [
-    8.6,
-    8.66,
-    "Je"
+    7.6,
+    7.76,
+    "Et"
    ],
    [
-    8.7,
-    8.74,
-    "ne"
-   ],
-   [
-    8.78,
-    8.86,
-    "vous"
-   ],
-   [
-    8.9,
-    8.96,
-    "ai"
-   ],
-   [
-    8.98,
-    9.06,
-    "pas"
-   ],
-   [
-    9.1,
-    9.18,
-    "dit"
-   ],
-   [
-    9.22,
-    9.26,
+    7.84,
+    7.9,
     "ce"
    ],
    [
-    9.3,
-    9.44,
+    7.94,
+    8.1,
     "qu'il"
    ],
    [
-    9.52,
-    9.74,
+    8.2,
+    8.4,
     "tire"
    ],
    [
-    9.76,
-    10.28,
-    "d'habitude."
+    8.44,
+    9.0,
+    "d'habitude,"
    ],
    [
-    10.76,
-    10.84,
-    "On"
+    9.72,
+    9.8,
+    "on"
    ],
    [
-    10.88,
-    10.94,
+    9.86,
+    9.92,
     "y"
    ],
    [
-    10.96,
-    11.3,
-    "viendra."
+    9.96,
+    10.1,
+    "vient"
+   ],
+   [
+    10.12,
+    10.28,
+    "voir."
    ]
   ],
-  "score": 0.986,
-  "transcription": "Lui, c'est Roger, un bousier. Si Roger faisait ta taille, il tirerait six autobus avec ses pattes, sans échauffement. Je ne vous ai pas dit ce qu'il tire d'habitude. On y viendra.",
-  "evenements": []
+  "score": 0.947,
+  "transcription": "Lui, c'est Roger, [rire] un bousier. À ta taille, il tirerait six autobus avec ses pattes, sans échauffement. Et ce qu'il tire d'habitude, on y vient voir.",
+  "evenements": [
+   "[rire]"
+  ]
  },
  "s3_00": {
   "id": "s3_00",
