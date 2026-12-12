@@ -54,10 +54,14 @@ function regardVivant(t, graine = 1, defaut = [.5, 0]) {
 function muetJeu(sid) {
   if (typeof MUET === 'undefined' || !MUET[sid] || !TL.S[sid]) return [];
   const a = TL.S[sid].debut + .7, d = MUET_D - .5, sec = EP.sections.find((x) => x.id === sid), r = TL.R[sec.repliques[0]];
-  const pris = r.t + (r.mots[0] ? r.mots[0][0] : 0);
+  // l'animal est « pris sur le fait » au début de la dernière phrase de l'approche (avant « Numéro… »)
+  const fin = Math.max(1, r.saute || 1); let j = fin - 1; while (j > 0 && !/[.!?…]$/.test(r.mots[j - 1][2])) j--;
+  const pris = r.t + (r.mots[j] ? r.mots[j][0] : 0);
   const R = {
     danse: [[a, d, 'danse', { e: 'notes' }]],
     dort: [[a, d + .3, 'dort']],
+    mort: [[a, d + .3, 'dort', { e: '_' }]],
+    immobile: [],
     fier: [[a, 1.1, 'fier', { e: 'etoiles' }], [a + 1.4, 1.1, 'fier'], [a + 2.8, 1.1, 'fier', { e: 'coeurs' }]],
     hop: [[a, d, 'hop', { n: 5, h: 80 }]],
     tourne: [[a, .9, 'tourne'], [a + 1.2, .9, 'tourne'], [a + 2.4, .9, 'tourne'], [a + 3.1, 1, 'emote', { e: '?' }]],
