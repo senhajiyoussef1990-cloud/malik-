@@ -46,7 +46,7 @@ Légende :
 🎵 Musique de nuit, petites notes de célesta.
 🏷️ **N°6 · MÉLANIE** — fausse teigne de la cire · partout dans le monde · *Super-ouïe*
 
-🗨️ [amused] Numéro six. Je vous présente Mélanie. … Mélanie est un petit papillon de nuit. Gris, beige, un centimètre et demi. [deadpan] Si elle se posait sur ton pull, tu croirais que c'est une peluche de laine. Personne ne l'a jamais trouvée jolie. Même pas sa mère.
+🗨️ [surprised] Mélanie ? Qu'est-ce que tu fais ? … Tu danses ? Il n'y a pas de musique. Ah si. Tu l'entends, toi. [amused] Numéro six. Je vous présente Mélanie. … Mélanie est un petit papillon de nuit. Gris, beige, un centimètre et demi. [deadpan] Si elle se posait sur ton pull, tu croirais que c'est une peluche de laine. Personne ne l'a jamais trouvée jolie. Même pas sa mère.
 
 🎬 Une ruche. Dans les cadres de cire, des petites chenilles blanches creusent des tunnels. Une abeille en colère, les poings sur les hanches.
 
@@ -72,7 +72,7 @@ Légende :
 🎵 Musique de western nocturne, guitare grave.
 🏷️ **N°5 · RAYMOND** — crotale · déserts d'Amérique · *Vision de la chaleur*
 
-🗨️ [amused] Numéro cinq. Voici Raymond. … Raymond est un crotale, un serpent à sonnette. Au bout de sa queue, il a une sonnette qui fait *tchk-tchk*. [deadpan] C'est le seul animal qui prévient avant de mordre. Ce qui est poli. Mais un peu inquiétant.
+🗨️ [whispers] Raymond ? … Tu dors ? [deadpan] Non. Tu fais semblant. Tu nous vois très bien. [amused] Numéro cinq. Voici Raymond. … Raymond est un crotale, un serpent à sonnette. Au bout de sa queue, il a une sonnette qui fait tchk-tchk. [deadpan] C'est le seul animal qui prévient avant de mordre. Ce qui est poli. Mais un peu inquiétant.
 
 🎬 La sonnette de Raymond, en coupe : des anneaux emboîtés. Un compteur « âge » qui clignote « FAUX ».
 
@@ -98,7 +98,7 @@ Légende :
 🎵 Musique majestueuse, grands tambours sourds.
 🏷️ **N°4 · ÉLÉONORE** — éléphant d'Afrique · savanes d'Afrique · *Écouter avec les pieds*
 
-🗨️ [amused] Numéro quatre. Je vous présente Éléonore. … Éléonore est une éléphante d'Afrique. Six tonnes, des oreilles géantes, et une trompe qui sait tout faire. [deadpan] Ici, elle lève une patte et ne bouge plus. Ce n'est pas de la danse classique. Elle écoute. [whispers] Six tonnes en équilibre sur trois pattes. Ne la dérangez pas.
+🗨️ [confused] Éléonore ? Qu'est-ce que tu fais ? … Tu tapes du pied ? Tu attends un coup de fil ? [amused] Numéro quatre. Je vous présente Éléonore. … Éléonore est une éléphante d'Afrique. Six tonnes, des oreilles géantes, et une trompe qui sait tout faire. [deadpan] Ici, elle lève une patte et ne bouge plus. Ce n'est pas de la danse classique. Elle écoute. [whispers] Six tonnes en équilibre sur trois pattes. Ne la dérangez pas.
 
 🎬 Une coupe du sol : des ondes partent au loin, sous la terre, comme des vagues. Au loin, un autre troupeau émet un grondement sourd.
 
@@ -124,7 +124,7 @@ Légende :
 🎵 Musique de nuit mystérieuse, harpe et contrebasse.
 🏷️ **N°3 · HECTOR** — chouette effraie · presque partout dans le monde · *Chasser dans le noir total*
 
-🗨️ [amused] Numéro trois. Voici Hector. … Hector est une chouette effraie. Il est blanc et doré, et il a une tête en forme de cœur. [deadpan] Il peut tourner la tête de trois quarts de tour. Ce qui est très pratique pour savoir qui marche derrière lui. Et très gênant pour ceux qui marchent derrière lui.
+🗨️ [surprised] Hector ? Qu'est-ce que tu fais ? … Tu tournes la tête dans tous les sens ? Tu entends quoi ? [amused] Numéro trois. Voici Hector. … Hector est une chouette effraie. Il est blanc et doré, et il a une tête en forme de cœur. [deadpan] Il peut tourner la tête de trois quarts de tour. Ce qui est très pratique pour savoir qui marche derrière lui. Et très gênant pour ceux qui marchent derrière lui.
 
 🎬 Le visage d'Hector, en gros plan. Le disque de plumes se dessine comme une antenne parabolique. Des ondes sonores entrent et convergent vers ses oreilles.
 
@@ -150,7 +150,7 @@ Légende :
 🎵 Musique de film de science-fiction, synthétiseur bizarre.
 🏷️ **N°2 · ÉTIENNE** — condylure étoilé · marais d'Amérique du Nord · *Super-toucher*
 
-🗨️ [amused] Numéro deux. Je vous présente Étienne. … Étienne est une taupe. Mais pas n'importe laquelle. Au bout de son nez, il a une étoile rose. [deadpan] Vingt-deux petits doigts roses, qui gigotent tout le temps. Il a la tête d'un monstre de film. Et il fait la taille d'une souris. [whispers] De face, honnêtement, il fait un peu peur.
+🗨️ [confused] Étienne ? Qu'est-ce que tu fais ? … Tu prends la pose ? Avec ce nez ? [amused] Numéro deux. Je vous présente Étienne. … Étienne est une taupe. Mais pas n'importe laquelle. Au bout de son nez, il a une étoile rose. [deadpan] Vingt-deux petits doigts roses, qui gigotent tout le temps. Il a la tête d'un monstre de film. Et il fait la taille d'une souris. [whispers] De face, honnêtement, il fait un peu peur.
 
 🎬 Gros plan sur l'étoile : des milliers de petits points, comme des boutons. Un compteur : « 25 000 capteurs ».
 
@@ -176,7 +176,7 @@ Légende :
 🎵 Musique d'aventure, cordes et flûte.
 🏷️ **N°1 · COLETTE** — tortue caouanne · océans du monde entier · *GPS magnétique*
 
-🗨️ [excited] Et numéro un. Le super-sens le plus mystérieux de la saison. Je vous présente… Colette ! [warmly] Colette est une tortue caouanne. Quand elle sort de son œuf, elle fait la taille d'un biscuit. [amused] Et elle commence sa vie… par un sprint jusqu'à la mer, en pleine nuit, en essayant de ne pas se faire manger par les crabes. [deadpan] Premier jour de sa vie, et déjà un marathon. Bienvenue au monde.
+🗨️ [whispers] Colette ? … Tu fais la sieste sur la plage ? [deadpan] Tu as traversé un océan, tu as le droit. [excited] Et numéro un. Le super-sens le plus mystérieux de la saison. Je vous présente… Colette ! [warmly] Colette est une tortue caouanne. Quand elle sort de son œuf, elle fait la taille d'un biscuit. [amused] Et elle commence sa vie… par un sprint jusqu'à la mer, en pleine nuit, en essayant de ne pas se faire manger par les crabes. [deadpan] Premier jour de sa vie, et déjà un marathon. Bienvenue au monde.
 
 🎬 Les bébés tortues courent vers l'horizon éclairé. Une seule se trompe et va vers les lampadaires de la ville. Un panneau « ÉTEIGNEZ LES LUMIÈRES ».
 

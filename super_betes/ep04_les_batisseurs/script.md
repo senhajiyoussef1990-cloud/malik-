@@ -46,7 +46,7 @@ Légende :
 🎵 Musique de chantier, banjo.
 🏷️ **N°6 · DIDIER** — castor du Canada · Amérique du Nord · *Barrage avec vue sur lac*
 
-🗨️ [amused] Numéro six. Je vous présente Didier. … Didier est un castor. Il pèse une vingtaine de kilos, il a une queue en forme de raquette… [deadpan] et des dents orange. Ce n'est pas un manque d'hygiène. Il y a du fer dans ses dents, ça les rend plus solides. [sarcastic] Un sourire en métal et une queue de raquette. Didier a été dessiné par un comité.
+🗨️ [surprised] Didier ? Mais qu'est-ce que tu fais ? … Tu danses sur ton chantier ? [amused] Numéro six. Je vous présente Didier. … Didier est un castor. Il pèse une vingtaine de kilos, il a une queue en forme de raquette… [deadpan] et des dents orange. Ce n'est pas un manque d'hygiène. Il y a du fer dans ses dents, ça les rend plus solides. [sarcastic] Un sourire en métal et une queue de raquette. Didier a été dessiné par un comité.
 
 🎬 Didier empile des branches, de la boue, des cailloux en travers de la rivière. Un casque de chantier apparaît sur sa tête.
 
@@ -76,7 +76,7 @@ Légende :
 🎵 Musique de quartier animé, accordéon.
 🏷️ **N°5 · MONIQUE** — tisserin républicain · désert du Kalahari · *Immeuble collectif*
 
-🗨️ [amused] Numéro cinq. Voici Monique. … Monique est un tisserin républicain. Un petit oiseau brun de quinze centimètres. [deadpan] Tout seul, Monique ne ressemble à rien. Mais Monique n'est jamais seule. [whispers] Je ne dis pas qu'elle est banale. Je dis que même les cailloux la trouvent banale.
+🗨️ [confused] Monique ? Qu'est-ce que tu fais ? … Tu sautes pour vérifier que le toit tient ? [amused] Numéro cinq. Voici Monique. … Monique est un tisserin républicain. Un petit oiseau brun de quinze centimètres. [deadpan] Tout seul, Monique ne ressemble à rien. Mais Monique n'est jamais seule. [whispers] Je ne dis pas qu'elle est banale. Je dis que même les cailloux la trouvent banale.
 
 🎬 Zoom arrière : le nid entier, comme un immeuble en paille posé sur l'arbre. Des étiquettes « appartement » apparaissent sur chaque trou.
 
@@ -102,7 +102,7 @@ Légende :
 🎵 Musique de film d'aventure, cordes tendues.
 🏷️ **N°4 · NADINE** — araignée de Darwin · Madagascar · *Pont suspendu*
 
-🗨️ [amused] Numéro quatre. Je vous présente Nadine. … Nadine est une araignée de Madagascar. Elle mesure deux centimètres, elle est brune, elle ressemble à un bout d'écorce. [deadpan] Pas de quoi crier. Sauf si vous êtes un moustique. [sarcastic] Ou si vous êtes moi. Moi, je crie pour les araignées. C'est un choix de vie.
+🗨️ [surprised] Nadine ? Qu'est-ce que tu fais ? … Tu tournes en rond depuis tout à l'heure. [amused] Numéro quatre. Je vous présente Nadine. … Nadine est une araignée de Madagascar. Elle mesure deux centimètres, elle est brune, elle ressemble à un bout d'écorce. [deadpan] Pas de quoi crier. Sauf si vous êtes un moustique. [sarcastic] Ou si vous êtes moi. Moi, je crie pour les araignées. C'est un choix de vie.
 
 🎬 Nadine lâche un long fil de soie dans le vent. Le fil flotte au-dessus de la rivière, très loin, jusqu'à l'autre rive. Il s'accroche.
 
@@ -130,7 +130,7 @@ Légende :
 🎵 Musique de grand chantier, percussions.
 🏷️ **N°3 · PAULETTE** — termite champignonniste · savane africaine · *Tour climatisée*
 
-🗨️ [amused] Numéro trois. Je vous présente Paulette. … Paulette est une termite ouvrière. Elle est blanche, toute molle, elle mesure quelques millimètres. [deadpan] Et elle est aveugle. Ce qui, pour une architecte, est un point de départ original. [whispers] Je ne juge pas. Enfin, si. Un peu.
+🗨️ [confused] Paulette ? Qu'est-ce que tu fais ? … Tu prends la pose devant ta tour ? [amused] Numéro trois. Je vous présente Paulette. … Paulette est une termite ouvrière. Elle est blanche, toute molle, elle mesure quelques millimètres. [deadpan] Et elle est aveugle. Ce qui, pour une architecte, est un point de départ original. [whispers] Je ne juge pas. Enfin, si. Un peu.
 
 🎬 Des millions de termites portent des boulettes de terre et de salive. La tour monte, monte. Un homme-repère apparaît : un éléphant en casque de chantier, plus petit que la tour.
 
@@ -158,7 +158,7 @@ Légende :
 🎵 Musique de séduction, saxophone.
 🏷️ **N°2 · THIERRY** — jardinier satiné · Australie · *Garçonnière décorée*
 
-🗨️ [amused] Numéro deux. Voici Thierry. … Thierry est un jardinier satiné, un oiseau d'Australie. Il est noir, avec des reflets bleus, et des yeux violets. [deadpan] Il le sait. Et il compte bien s'en servir. [whispers] C'est le genre d'oiseau qui se recoiffe dans les flaques.
+🗨️ [surprised] Thierry ? Mais qu'est-ce que tu fais ? … [deadpan] Ah. Tu fais ta danse de séduction. Devant personne. [amused] Numéro deux. Voici Thierry. … Thierry est un jardinier satiné, un oiseau d'Australie. Il est noir, avec des reflets bleus, et des yeux violets. [deadpan] Il le sait. Et il compte bien s'en servir. [whispers] C'est le genre d'oiseau qui se recoiffe dans les flaques.
 
 🎬 Thierry plante des brindilles une par une pour faire un petit couloir. Il recule, penche la tête, en déplace une.
 
@@ -188,7 +188,7 @@ Légende :
 🎵 Musique de musée, harpe et piano.
 🏷️ **N°1 · HERVÉ** — poisson-globe à taches blanches · mers du Japon · *Œuvre d'art*
 
-🗨️ [excited] Et numéro un. Le chef-d'œuvre de l'épisode. Je vous présente… Hervé ! [amused] Hervé est un poisson-globe. Douze centimètres, gris, des taches blanches. [deadpan] À première vue, Hervé est le moins impressionnant de l'épisode. C'est exprès. [sarcastic] Oui, le petit poisson gris. Faites-moi confiance. Pour une fois.
+🗨️ [surprised] Hervé ? Qu'est-ce que tu fais ? … Ne gonfle pas comme ça, tu vas faire peur aux gens. [excited] Et numéro un. Le chef-d'œuvre de l'épisode. Je vous présente… Hervé ! [amused] Hervé est un poisson-globe. Douze centimètres, gris, des taches blanches. [deadpan] À première vue, Hervé est le moins impressionnant de l'épisode. C'est exprès. [sarcastic] Oui, le petit poisson gris. Faites-moi confiance. Pour une fois.
 
 🎬 Hervé nage en ligne droite, ventre contre le sable, en battant des nageoires. Il trace un sillon. Puis un autre, en étoile.
 

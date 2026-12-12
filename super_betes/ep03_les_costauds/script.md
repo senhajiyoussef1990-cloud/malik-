@@ -46,7 +46,7 @@ Légende :
 🎵 Musique d'aventure, cuivres.
 🏷️ **N°6 · GINETTE** — puce du chat · partout dans le monde · *Saut en hauteur*
 
-🗨️ [amused] Numéro six. Je vous présente Ginette. … Ginette est une puce. Elle vit sur un chat. Elle mesure deux ou trois millimètres. [deadpan] Et elle n'a pas d'ailes. Ce qui, quand on habite sur un animal qui bouge tout le temps, est un vrai problème.
+🗨️ [surprised] Ginette ? Mais qu'est-ce que tu fais ? … Tu ne peux pas rester en place deux secondes ? [amused] Numéro six. Je vous présente Ginette. … Ginette est une puce. Elle vit sur un chat. Elle mesure deux ou trois millimètres. [deadpan] Et elle n'a pas d'ailes. Ce qui, quand on habite sur un animal qui bouge tout le temps, est un vrai problème.
 
 🎬 Ginette est toute plate, vue de face : on dirait une lame. Elle se faufile entre les poils sans effort. Une griffe de chat géante passe et la rate.
 
@@ -78,7 +78,7 @@ Légende :
 🎵 Musique de chantier, marche militaire.
 🏷️ **N°5 · FABRICE** — fourmi des bois · Amérique du Nord · *Résistance du cou*
 
-🗨️ [amused] Numéro cinq. Je vous présente Fabrice. … Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme, avec des milliers de collègues. [deadpan] Fabrice travaille dans le transport. Sans camion. [sarcastic] Pas de permis, pas de pause déjeuner, et pas de syndicat.
+🗨️ [confused] Fabrice ? Qu'est-ce que tu fais ? … Tu montres tes muscles ? À qui ? [amused] Numéro cinq. Je vous présente Fabrice. … Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme, avec des milliers de collègues. [deadpan] Fabrice travaille dans le transport. Sans camion. [sarcastic] Pas de permis, pas de pause déjeuner, et pas de syndicat.
 
 🎬 Fabrice soulève une graine énorme avec ses mandibules. Petit panneau : « Fragile ».
 
@@ -106,7 +106,7 @@ Légende :
 🎵 Musique de film de requins, version marécage.
 🏷️ **N°4 · BRUNO** — crocodile marin · Australie et Asie du Sud-Est · *Morsure*
 
-🗨️ [amused] Numéro quatre. Je vous présente Bruno. … Bruno est un crocodile marin. Le plus grand reptile vivant de la planète. [deadpan] Les gros mâles dépassent cinq mètres. Et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Point. [deadpan] Bruno ne fait pas de régime. Les régimes ont peur de lui.
+🗨️ [whispers] Bruno ? … Tu dors ? [deadpan] Avec les yeux à moitié ouverts. Ça ne rassure personne. [amused] Numéro quatre. Je vous présente Bruno. … Bruno est un crocodile marin. Le plus grand reptile vivant de la planète. [deadpan] Les gros mâles dépassent cinq mètres. Et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Point. [deadpan] Bruno ne fait pas de régime. Les régimes ont peur de lui.
 
 🎬 Bruno sort la tête de l'eau, sourit de toutes ses dents. Elles brillent.
 
@@ -134,7 +134,7 @@ Légende :
 🎵 Musique de western.
 🏷️ **N°3 · ROGER** — bousier taureau · Europe · *Traction*
 
-🗨️ [amused] Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. … Roger est un bousier. Un scarabée noir d'un centimètre, avec deux cornes sur la tête. [deadpan] Et Roger vit… dans les bouses de vache. Oui. Volontairement. [sarcastic] Personne ne l'a forcé. Il a choisi. Il a même choisi la plus fraîche.
+🗨️ [surprised] Roger ? Qu'est-ce que tu fais ? … Tu danses sur ta bouse ? [amused] Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. … Roger est un bousier. Un scarabée noir d'un centimètre, avec deux cornes sur la tête. [deadpan] Et Roger vit… dans les bouses de vache. Oui. Volontairement. [sarcastic] Personne ne l'a forcé. Il a choisi. Il a même choisi la plus fraîche.
 
 🎬 Coupe de la bouse : en dessous, des tunnels. Roger y installe sa famille, avec un petit papier peint.
 
@@ -162,7 +162,7 @@ Légende :
 🎵 Musique de boîte à musique, toute fine.
 🏷️ **N°2 · MIMI** — acarien des mousses · régions tropicales · *Force pure (à sa taille)*
 
-🗨️ [warmly] Numéro deux. Je vous présente Mimi. … Mimi, vous la voyez ? … Non ? C'est normal. [amused] Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point. Là. [whispers] Non, ce n'est pas une saleté sur ton écran. C'est elle. Ne l'essuie pas.
+🗨️ [confused] Mimi ? Qu'est-ce que tu fais ? … On ne te voit pas, mais on sait que tu fais quelque chose. [warmly] Numéro deux. Je vous présente Mimi. … Mimi, vous la voyez ? … Non ? C'est normal. [amused] Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point. Là. [whispers] Non, ce n'est pas une saleté sur ton écran. C'est elle. Ne l'essuie pas.
 
 🎬 Un point en fin de phrase grossit et devient Mimi : ronde, marron, brillante, huit pattes, comme une petite noisette vernie.
 
@@ -190,7 +190,7 @@ Légende :
 🎵 Musique de film de boxe, trompettes.
 🏷️ **N°1 · ROCKY** — crevette-mante paon · océans Indien et Pacifique · *Coup de poing*
 
-🗨️ [excited] Et numéro un. Le champion toutes catégories. Je vous présente… Rocky ! [amused] Rocky est une crevette-mante paon. Elle fait une quinzaine de centimètres. Et elle a plus de couleurs qu'une boîte de feutres neuve.
+🗨️ [surprised] Rocky ? Qu'est-ce que tu fais ? … Tu t'échauffes ? [deadpan] Contre personne ? [excited] Et numéro un. Le champion toutes catégories. Je vous présente… Rocky ! [amused] Rocky est une crevette-mante paon. Elle fait une quinzaine de centimètres. Et elle a plus de couleurs qu'une boîte de feutres neuve.
 
 🎬 Rocky montre ses deux bras repliés sous sa tête : deux massues, comme des poings fermés. Des gants de boxe apparaissent dessus.
 

@@ -1,0 +1,61 @@
+"""Ouverture muette de chaque animal : 4,5 s où l'animal fait son numéro en musique, sans voix,
+puis le narrateur le surprend (texte ajouté au DÉBUT de sa première réplique).
+routine : danse, dort, fier, hop, tourne, gonfle (voir muetJeu dans acteur.js)."""
+MUETS = {
+ "ep02_les_arnaqueurs": {
+  "s6": ("dort", "[whispers] Gilbert ? … Tu dors ? [deadpan] Ah non. Tu fais le mort. Évidemment."),
+  "s5": ("hop", "[surprised] Dédé ? Qu'est-ce que tu fais ? … Arrête de sauter partout, on t'a vu."),
+  "s4": ("danse", "[surprised] Vanessa ? Mais qu'est-ce que tu fais ? … Tu clignotes en dansant ? [deadpan] Ça ne présage rien de bon."),
+  "s3": ("fier", "[confused] Jessica ? Qu'est-ce que tu fais ? … Tu fais encore la fleur ?"),
+  "s2": ("dort", "[whispers] Jean-Michel ? … Tu fais la sieste ? [deadpan] Dans le nid de quelqu'un d'autre ?"),
+  "s1": ("tourne", "[confused] Mireille ? Qu'est-ce que tu fais ? … Tu essaies des costumes ?"),
+ },
+ "ep03_les_costauds": {
+  "s6": ("hop", "[surprised] Ginette ? Mais qu'est-ce que tu fais ? … Tu ne peux pas rester en place deux secondes ?"),
+  "s5": ("fier", "[confused] Fabrice ? Qu'est-ce que tu fais ? … Tu montres tes muscles ? À qui ?"),
+  "s4": ("dort", "[whispers] Bruno ? … Tu dors ? [deadpan] Avec les yeux à moitié ouverts. Ça ne rassure personne."),
+  "s3": ("danse", "[surprised] Roger ? Qu'est-ce que tu fais ? … Tu danses sur ta bouse ?"),
+  "s2": ("hop", "[confused] Mimi ? Qu'est-ce que tu fais ? … On ne te voit pas, mais on sait que tu fais quelque chose."),
+  "s1": ("danse", "[surprised] Rocky ? Qu'est-ce que tu fais ? … Tu t'échauffes ? [deadpan] Contre personne ?"),
+ },
+ "ep04_les_batisseurs": {
+  "s6": ("danse", "[surprised] Didier ? Mais qu'est-ce que tu fais ? … Tu danses sur ton chantier ?"),
+  "s5": ("hop", "[confused] Monique ? Qu'est-ce que tu fais ? … Tu sautes pour vérifier que le toit tient ?"),
+  "s4": ("tourne", "[surprised] Nadine ? Qu'est-ce que tu fais ? … Tu tournes en rond depuis tout à l'heure."),
+  "s3": ("fier", "[confused] Paulette ? Qu'est-ce que tu fais ? … Tu prends la pose devant ta tour ?"),
+  "s2": ("danse", "[surprised] Thierry ? Mais qu'est-ce que tu fais ? … [deadpan] Ah. Tu fais ta danse de séduction. Devant personne."),
+  "s1": ("gonfle", "[surprised] Hervé ? Qu'est-ce que tu fais ? … Ne gonfle pas comme ça, tu vas faire peur aux gens."),
+ },
+ "ep05_les_empoisonneurs": {
+  "s6": ("dort", "[whispers] Laurent ? … Tu dors ? [deadpan] Ou tu bouges juste très, très lentement ?"),
+  "s5": ("fier", "[confused] Pierrot ? Qu'est-ce que tu fais ? … Tu bombes le torse ? Tu sais que personne ne veut te manger ?"),
+  "s4": ("tourne", "[surprised] Patrice ? Qu'est-ce que tu fais ? … Tu essaies de savoir ce que tu es ? Nous aussi."),
+  "s3": ("gonfle", "[nervous] Bertrand ? Qu'est-ce que tu fais ? … Pourquoi tu gonfles ? Bertrand, ne fais pas ça ici."),
+  "s2": ("dort", "[whispers] Corinne ? … Tu dors ? [deadpan] Avec un harpon chargé. Rassurant."),
+  "s1": ("fier", "[surprised] Dorothée ? Qu'est-ce que tu fais ? … Tu prends la pose ? [deadpan] Personne ne viendra te faire un câlin."),
+ },
+ "ep06_les_rapides": {
+  "s6": ("hop", "[surprised] Hugo ? Mais qu'est-ce que tu fais ? … Tu sautes hors de l'eau pour qu'on te prenne en photo ?"),
+  "s5": ("dort", "[whispers] Gaston ? … Tu dors ? [deadpan] Le plus rapide du monde, en pleine sieste."),
+  "s4": ("tourne", "[confused] Thibault ? Qu'est-ce que tu fais ? … Tu as perdu quelque chose ? Toi-même, peut-être ?"),
+  "s3": ("hop", "[surprised] Odile ? Qu'est-ce que tu fais ? … Tu rebondis ? Avec ta bouche ?"),
+  "s2": ("danse", "[surprised] Martine ? Qu'est-ce que tu fais ? … Tu ne te poses jamais, toi ?"),
+  "s1": ("fier", "[confused] Frédéric ? Qu'est-ce que tu fais ? … Tu prends la pose pour le radar ?"),
+ },
+ "ep07_les_parents": {
+  "s6": ("gonfle", "[surprised] Brigitte ? Qu'est-ce que tu fais ? … Tu as avalé un ballon ? [deadpan] Ah non. C'est l'œuf."),
+  "s5": ("tourne", "[confused] Sabine ? Qu'est-ce que tu fais ? … Tu tournes sur toi-même ? Tu n'as même pas d'yeux."),
+  "s4": ("dort", "[whispers] Pascale ? … Tu dors ? [deadpan] Avec tous tes bébés dans le dos ?"),
+  "s3": ("danse", "[surprised] Marcel ? Qu'est-ce que tu fais ? … Tu danses avec un œuf sur les pieds ? Fais attention."),
+  "s2": ("gonfle", "[surprised] Hippolyte ? Qu'est-ce que tu fais ? … Pourquoi tu as ce ventre ? Hippolyte, tu es enceint ?"),
+  "s1": ("dort", "[whispers] Odette ? … Tu dors ? [deadpan] Ça fait combien de temps que tu n'as pas bougé ?"),
+ },
+ "ep08_les_super_sens": {
+  "s6": ("danse", "[surprised] Mélanie ? Qu'est-ce que tu fais ? … Tu danses ? Il n'y a pas de musique. Ah si. Tu l'entends, toi."),
+  "s5": ("dort", "[whispers] Raymond ? … Tu dors ? [deadpan] Non. Tu fais semblant. Tu nous vois très bien."),
+  "s4": ("hop", "[confused] Éléonore ? Qu'est-ce que tu fais ? … Tu tapes du pied ? Tu attends un coup de fil ?"),
+  "s3": ("tourne", "[surprised] Hector ? Qu'est-ce que tu fais ? … Tu tournes la tête dans tous les sens ? Tu entends quoi ?"),
+  "s2": ("fier", "[confused] Étienne ? Qu'est-ce que tu fais ? … Tu prends la pose ? Avec ce nez ?"),
+  "s1": ("dort", "[whispers] Colette ? … Tu fais la sieste sur la plage ? [deadpan] Tu as traversé un océan, tu as le droit."),
+ },
+}

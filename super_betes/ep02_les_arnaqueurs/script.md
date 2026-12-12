@@ -46,7 +46,7 @@ Légende :
 🎵 Banjo tranquille.
 🏷️ **N°6 · GILBERT** — opossum de Virginie · Amérique du Nord · *Faux décès*
 
-🗨️ [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. [deadpan] Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.
+🗨️ [whispers] Gilbert ? … Tu dors ? [deadpan] Ah non. Tu fais le mort. Évidemment. [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. [deadpan] Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.
 
 🎬 Un renard surgit. Gilbert ouvre la gueule et montre ses dents (il en a cinquante). Le renard ne bouge pas. Gilbert sue.
 
@@ -80,7 +80,7 @@ Légende :
 🎵 Musique de film d'arnaque, jazzy.
 🏷️ **N°5 · DÉDÉ** — drongo brillant · Kalahari · *Fausses alertes et vol en série*
 
-🗨️ [amused] Numéro cinq. Je vous présente Dédé. … Dédé est un drongo. Un petit oiseau noir, aux yeux rouges, qui vit dans le désert du Kalahari. [deadpan] Il a la tête d'un oiseau qui a une idée. Et c'est rarement une bonne idée.
+🗨️ [surprised] Dédé ? Qu'est-ce que tu fais ? … Arrête de sauter partout, on t'a vu. [amused] Numéro cinq. Je vous présente Dédé. … Dédé est un drongo. Un petit oiseau noir, aux yeux rouges, qui vit dans le désert du Kalahari. [deadpan] Il a la tête d'un oiseau qui a une idée. Et c'est rarement une bonne idée.
 
 🎬 Un suricate sort un gros scarabée du sable. Dédé le fixe. Gros plan sur ses yeux rouges. Un panneau « miam » clignote au-dessus du scarabée.
 
@@ -112,7 +112,7 @@ Légende :
 🎵 Slow romantique des années 80, avec saxophone.
 🏷️ **N°4 · VANESSA** — luciole *Photuris* · Amérique du Nord · *Faux rendez-vous galants*
 
-🗨️ [warmly] Numéro quatre. Je vous présente Vanessa. … Vanessa est une luciole. Un petit insecte dont le ventre s'allume la nuit. [amused] C'est mignon. C'est poétique. C'est… un piège.
+🗨️ [surprised] Vanessa ? Mais qu'est-ce que tu fais ? … Tu clignotes en dansant ? [deadpan] Ça ne présage rien de bon. [warmly] Numéro quatre. Je vous présente Vanessa. … Vanessa est une luciole. Un petit insecte dont le ventre s'allume la nuit. [amused] C'est mignon. C'est poétique. C'est… un piège.
 
 🎬 Explication en code Morse : un mâle clignote « bip — bip-bip ». Dans l'herbe, une femelle répond « bip ». Un petit cœur s'allume.
 
@@ -146,7 +146,7 @@ Légende :
 🎵 Musique de défilé de mode, électro.
 🏷️ **N°3 · JESSICA** — mante orchidée · Asie du Sud-Est · *Usurpation d'identité florale*
 
-🗨️ [amused] Numéro trois. Je vous présente Jessica. … Ah non, pardon, ça, c'est une fleur. [deadpan] … Non. En fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.
+🗨️ [confused] Jessica ? Qu'est-ce que tu fais ? … Tu fais encore la fleur ? [amused] Numéro trois. Je vous présente Jessica. … Ah non, pardon, ça, c'est une fleur. [deadpan] … Non. En fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.
 
 🎬 Zoom avant : ses pattes sont des pétales, son corps est rose nacré. Des étincelles et un ring light apparaissent autour d'elle.
 
@@ -174,7 +174,7 @@ Légende :
 🎵 Musique de film de casse.
 🏷️ **N°2 · JEAN-MICHEL** — coucou gris · Europe · *Abandon d'enfant… chez les voisins*
 
-🗨️ [amused] Numéro deux. Je vous présente Jean-Michel. … Jean-Michel est un coucou. Oui, comme l'horloge. [deadpan] Il a d'ailleurs le même sens des responsabilités qu'une horloge.
+🗨️ [whispers] Jean-Michel ? … Tu fais la sieste ? [deadpan] Dans le nid de quelqu'un d'autre ? [amused] Numéro deux. Je vous présente Jean-Michel. … Jean-Michel est un coucou. Oui, comme l'horloge. [deadpan] Il a d'ailleurs le même sens des responsabilités qu'une horloge.
 
 🎬 Une pancarte « famille » barrée. Jean-Michel est en transat.
 
@@ -210,7 +210,7 @@ Légende :
 🎵 Musique d'espionnage.
 🏷️ **N°1 · MIREILLE** — pieuvre mimétique · Indonésie · *Usurpation de TOUTES les identités*
 
-🗨️ [amused] Et numéro un. L'ennemie publique numéro un. Je vous présente… [deadpan] … Mireille. … Mireille ? … Elle est là, quelque part. Mireille est une pieuvre mimétique. Elle vit dans les fonds sableux d'Indonésie. Et on ne l'a découverte qu'en 1998. [chuckles] Normal : elle passe sa vie à se faire passer pour quelqu'un d'autre.
+🗨️ [confused] Mireille ? Qu'est-ce que tu fais ? … Tu essaies des costumes ? [amused] Et numéro un. L'ennemie publique numéro un. Je vous présente… [deadpan] … Mireille. … Mireille ? … Elle est là, quelque part. Mireille est une pieuvre mimétique. Elle vit dans les fonds sableux d'Indonésie. Et on ne l'a découverte qu'en 1998. [chuckles] Normal : elle passe sa vie à se faire passer pour quelqu'un d'autre.
 
 🎬 Mireille sort de son trou : brun et blanc à rayures, longs bras fins. Pas de cachette autour d'elle. Elle regarde à gauche, à droite.
 

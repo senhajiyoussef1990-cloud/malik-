@@ -7,10 +7,11 @@ const TL = (() => {
   for (const s of EP.sections) {
     const sec = { id: s.id, debut: t };
     const dur = (r) => EP.repliques[r].duree, mots = (r) => EP.repliques[r].mots;
-    let u = s.id === 's0' ? .6 : t + 1.0;
+    let u = s.id === 's0' ? .6 : t + 1.0 + (typeof MUET !== 'undefined' && MUET[s.id] ? MUET_D : 0);
     s.repliques.forEach((r, i) => { R[r] = { t: u, d: dur(r), mots: mots(r) }; u += dur(r) + (s.id === 's0' ? .7 : PAUSE); });
     t = u + (s.id === 's0' ? 2.6 : .9);
     sec.fin = t; S[s.id] = sec; ordre.push(sec);
+    if (typeof MUET !== 'undefined' && MUET[s.id]) { const r = R[s.repliques[0]], nm = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); const i = r.mots.findIndex(([, , m]) => nm(m).startsWith('numero')); r.saute = i > 0 && nm(r.mots[i - 1][2]).startsWith('et') ? i - 1 : Math.max(0, i); }
   }
   return { R, S, ordre, duree: t };
 })();
@@ -18,12 +19,12 @@ const DUREE = TL.duree;
 const norm = (s) => s.replace(/œ/g, 'oe').replace(/Œ/g, 'OE').replace(/^.*['’]/, '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
 function M(id, mot, n = 1, frac = .5) {
   const r = TL.R[id], w = norm(mot); let k = 0;
-  for (const [a, , m] of r.mots) if (norm(m).startsWith(w) && ++k === n) return r.t + a;
+  for (const [j, [a, , m]] of r.mots.entries()) if (j >= (r.saute || 0) && norm(m).startsWith(w) && ++k === n) return r.t + a;
   MANQUE.push(`${id}:${mot}`); return r.t + r.d * frac;
 }
 function P(id, mot, n = 1, avant = .12, apres = .3) {
   const r = TL.R[id], w = norm(mot); let k = 0, i = -1;
-  r.mots.forEach(([, , m], j) => { if (i < 0 && norm(m).startsWith(w) && ++k === n) i = j; });
+  r.mots.forEach(([, , m], j) => { if (i < 0 && j >= (r.saute || 0) && norm(m).startsWith(w) && ++k === n) i = j; });
   if (i < 0) { MANQUE.push(`${id}:${mot}`); return [r.t, r.t + r.d]; }
   let a = i; while (a > 0 && !/[.!?…]$/.test(r.mots[a - 1][2])) a--;
   let e = i; while (e < r.mots.length - 1 && !/[.!?…]$/.test(r.mots[e][2])) e++;

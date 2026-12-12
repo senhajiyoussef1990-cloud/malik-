@@ -60,8 +60,16 @@ TL = json.load(open(os.path.join(RACINE, "anim", "travail", f"tl_{nom}.json")))[
 R = {k: v["t"] for k, v in TL.items()}
 
 def phrases(rid):
+    """phrases de la réplique ; pour une 1re réplique d'animal, l'interpellation ajoutée avant « Numéro… » est ignorée"""
+    import unicodedata
     m = TL[rid]["mots"]; out, cur = [], []
+    nm = lambda x: "".join(c for c in unicodedata.normalize("NFD", x.lower()) if unicodedata.category(c) != "Mn")
+    saute = 0
+    if rid.endswith("_00") and rid != "s0_00":
+        i = next((j for j, w in enumerate(m) if nm(w[2]).startswith("numero")), 0)
+        saute = i - 1 if i > 0 and nm(m[i - 1][2]).startswith("et") else i
     for i, w in enumerate(m):
+        if i < saute: continue
         cur.append(i)
         if w[2][-1] in ".!?…" or i == len(m) - 1: out.append(cur); cur = []
     return out

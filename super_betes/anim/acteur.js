@@ -50,11 +50,27 @@ function regardVivant(t, graine = 1, defaut = [.5, 0]) {
 
 // dessine un animal avec son jeu ; dessin(o) reçoit l'expression calculée (regard, ferme, sourire)
 // base = { ferme, sourire, regard } de la scène ; renvoie le jeu pour d'éventuels besoins
+// ouverture muette d'un animal : son petit numéro en musique, puis il se fait surprendre par le narrateur
+function muetJeu(sid) {
+  if (typeof MUET === 'undefined' || !MUET[sid] || !TL.S[sid]) return [];
+  const a = TL.S[sid].debut + .7, d = MUET_D - .5, sec = EP.sections.find((x) => x.id === sid), r = TL.R[sec.repliques[0]];
+  const pris = r.t + (r.mots[0] ? r.mots[0][0] : 0);
+  const R = {
+    danse: [[a, d, 'danse', { e: 'notes' }]],
+    dort: [[a, d + .3, 'dort']],
+    fier: [[a, 1.1, 'fier', { e: 'etoiles' }], [a + 1.4, 1.1, 'fier'], [a + 2.8, 1.1, 'fier', { e: 'coeurs' }]],
+    hop: [[a, d, 'hop', { n: 5, h: 80 }]],
+    tourne: [[a, .9, 'tourne'], [a + 1.2, .9, 'tourne'], [a + 2.4, .9, 'tourne'], [a + 3.1, 1, 'emote', { e: '?' }]],
+    gonfle: [[a, 1.6, 'gonfle'], [a + 2.1, 1.6, 'gonfle']],
+  }[MUET[sid]] || [];
+  return [...R, [pris, 1.1, 'take']];
+}
 // réactions aux tacles du narrateur (ép. 2-3 ; les ép. 4+ passent par sectionAnimal)
 let TACLE_JEU = null;
 function tacleJeu() {
   if (TACLE_JEU) return TACLE_JEU; TACLE_JEU = [];
   if (typeof TACLES_AUTO === 'undefined' || !TACLES_AUTO) return TACLE_JEU;
+  for (const sec of EP.sections) TACLE_JEU.push(...muetJeu(sec.id));
   const reac = [['take', {}], ['boude', {}], ['regarde', { r: [0, .15] }], ['colere', {}], ['non', {}], ['triste', {}]]; let i = 0;
   for (const rid of Object.keys(TACLES)) { const r = TL.R[rid], n = TACLES[rid]; if (!r || r.mots.length < n) continue; const [ty, o] = reac[i++ % reac.length]; TACLE_JEU.push([r.t + r.mots[r.mots.length - n][0] + .1, 1.8, ty, o]); }
   return TACLE_JEU;
