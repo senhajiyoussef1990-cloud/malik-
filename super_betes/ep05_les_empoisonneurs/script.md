@@ -46,7 +46,7 @@ Légende :
 🎵 Musique attendrissante, xylophone.
 🏷️ **N°6 · LAURENT** — loris lent · forêts d'Asie du Sud-Est · *Morsure (après léchage du coude)* · ☠☠
 
-🗨️ [whispers] Laurent ? … Tu dors ? [deadpan] Ou tu bouges juste très, très lentement ? [amused] Numéro six. Je vous présente Laurent. … Laurent est un loris lent. Une petite boule de poils, des yeux énormes, une tête de peluche. [deadpan] Et il se déplace à la vitesse d'une mise à jour d'ordinateur.
+🗨️ Voici Laurent en pleine action. … Et encore, la vidéo est accélérée. [amused] Numéro six. Je vous présente Laurent. … Laurent est un loris lent. Une petite boule de poils, des yeux énormes, une tête de peluche. [deadpan] Et il se déplace à la vitesse d'une mise à jour d'ordinateur.
 
 🎬 Laurent lève les bras au-dessus de la tête. Sur un écran de téléphone, une vidéo « trop mignon, il veut des chatouilles ! », avec des cœurs. Un gros « FAUX » tombe dessus.
 
@@ -70,7 +70,7 @@ Légende :
 🎵 Musique d'oiseau innocent, flûte.
 🏷️ **N°5 · PIERROT** — pitohui bicolore · Nouvelle-Guinée · *Plumes toxiques* · ☠☠☠
 
-🗨️ [confused] Pierrot ? Qu'est-ce que tu fais ? … Tu bombes le torse ? Tu sais que personne ne veut te manger ? [amused] Numéro cinq. Voici Pierrot. … Pierrot est un pitohui, un oiseau de Nouvelle-Guinée. Orange et noir, la taille d'un merle. [deadpan] Il chante bien, il est joli, et il est toxique. Ce qui, chez un oiseau, est très rare. [deadpan] Le seul oiseau qu'on ne peut pas mettre dans un dessin animé pour enfants. Enfin… à part ici.
+🗨️ Pierrot est très fier de son plumage orange. [deadpan] Pierrot, tu sais ce que veut dire orange, dans la nature ? Danger. [amused] Numéro cinq. Voici Pierrot. … Pierrot est un pitohui, un oiseau de Nouvelle-Guinée. Orange et noir, la taille d'un merle. [deadpan] Il chante bien, il est joli, et il est toxique. Ce qui, chez un oiseau, est très rare. [deadpan] Le seul oiseau qu'on ne peut pas mettre dans un dessin animé pour enfants. Enfin… à part ici.
 
 🎬 Un jeune chercheur, une loutre avec un chapeau d'explorateur, démêle Pierrot d'un filet. Pierrot lui griffe la main. La loutre met son doigt dans sa bouche. Ses lèvres deviennent rouges et piquent.
 
@@ -94,7 +94,7 @@ Légende :
 🎵 Musique de cirque un peu bancale.
 🏷️ **N°4 · PATRICE** — ornithorynque · Australie · *Éperon venimeux* · ☠☠☠
 
-🗨️ [surprised] Patrice ? Qu'est-ce que tu fais ? … Tu essaies de savoir ce que tu es ? Nous aussi. [amused] Numéro quatre. Je vous présente Patrice. … Patrice est un ornithorynque. Un bec de canard, une queue de castor, des pattes palmées et de la fourrure. [deadpan] Quand les premiers savants européens l'ont vu, ils ont cru à une farce. Quelqu'un avait cousu un canard sur une peluche. [sarcastic] Honnêtement, je les comprends. Moi aussi, je crois encore que c'est une farce.
+🗨️ Un bec de canard, une queue de castor, des pattes de loutre. … Patrice, tu as été fabriqué avec les restes. [amused] Numéro quatre. Je vous présente Patrice. … Patrice est un ornithorynque. Un bec de canard, une queue de castor, des pattes palmées et de la fourrure. [deadpan] Quand les premiers savants européens l'ont vu, ils ont cru à une farce. Quelqu'un avait cousu un canard sur une peluche. [sarcastic] Honnêtement, je les comprends. Moi aussi, je crois encore que c'est une farce.
 
 🎬 Un œuf blanc apparaît, avec un panneau « MAMMIFÈRE ». Patrice hausse les épaules.
 
@@ -122,7 +122,7 @@ Légende :
 🎵 Musique de western, harmonica.
 🏷️ **N°3 · BERTRAND** — coléoptère bombardier · Japon et Corée · *Jet bouillant* · ☠☠
 
-🗨️ [nervous] Bertrand ? Qu'est-ce que tu fais ? … Pourquoi tu gonfles ? Bertrand, ne fais pas ça ici. [amused] Numéro trois. Voici Bertrand. … Bertrand est un coléoptère bombardier. Deux centimètres, orange et noir. [deadpan] Il a l'air d'un scarabée normal. C'est son plus gros mensonge. [sarcastic] Bertrand, c'est un scarabée avec un canon dans le derrière. Je n'ai pas de façon plus élégante de le dire.
+🗨️ Bertrand a l'air calme. … Ne lui faites pas peur. Et surtout, ne vous mettez pas derrière lui. [amused] Numéro trois. Voici Bertrand. … Bertrand est un coléoptère bombardier. Deux centimètres, orange et noir. [deadpan] Il a l'air d'un scarabée normal. C'est son plus gros mensonge. [sarcastic] Bertrand, c'est un scarabée avec un canon dans le derrière. Je n'ai pas de façon plus élégante de le dire.
 
 🎬 Coupe du derrière de Bertrand : deux réservoirs, une petite chambre de mélange. Des bulles. Un compte à rebours.
 
@@ -148,7 +148,7 @@ Légende :
 🎵 Musique de plage, ukulélé.
 🏷️ **N°2 · CORINNE** — cône géographique · océans Indien et Pacifique · *Harpon* · ☠☠☠☠
 
-🗨️ [whispers] Corinne ? … Tu dors ? [deadpan] Avec un harpon chargé. Rassurant. [amused] Numéro deux. Je vous présente Corinne. … Corinne est un escargot de mer. Une belle coquille, avec des motifs comme une vieille carte du monde. [deadpan] Le genre de coquillage qu'on a envie de ramasser. C'est exactement le problème. [deadpan] À cause d'elle, je ne ramasse plus rien sur la plage. Même pas mes clés.
+🗨️ Regardez ce joli coquillage. Vous avez envie de le ramasser ? … Ne le ramassez pas. [amused] Numéro deux. Je vous présente Corinne. … Corinne est un escargot de mer. Une belle coquille, avec des motifs comme une vieille carte du monde. [deadpan] Le genre de coquillage qu'on a envie de ramasser. C'est exactement le problème. [deadpan] À cause d'elle, je ne ramasse plus rien sur la plage. Même pas mes clés.
 
 🎬 Corinne se déplace lentement. Le compteur de vitesse indique « 0,01 km/h ». Un poisson passe, rapide, en se moquant.
 
@@ -176,7 +176,7 @@ Légende :
 🎵 Musique de film d'horreur… jouée au xylophone.
 🏷️ **N°1 · DOROTHÉE** — grenouille dorée · forêts de Colombie · *Peau mortelle* · ☠☠☠☠☠
 
-🗨️ [surprised] Dorothée ? Qu'est-ce que tu fais ? … Tu prends la pose ? [deadpan] Personne ne viendra te faire un câlin. [excited] Et numéro un. La plus dangereuse de l'épisode. Je vous présente… Dorothée ! [amused] Dorothée est une grenouille dorée, de la forêt de Colombie. Cinq centimètres. [deadpan] On l'appelle aussi « la terrible ». Ce n'est pas un surnom. C'est son vrai nom scientifique. [deadpan] Même les savants n'ont pas osé lui trouver un petit nom mignon.
+🗨️ Dorothée a fait du jaune fluo un style de vie. Et ce n'est pas pour la mode. C'est un avertissement. [excited] Et numéro un. La plus dangereuse de l'épisode. Je vous présente… Dorothée ! [amused] Dorothée est une grenouille dorée, de la forêt de Colombie. Cinq centimètres. [deadpan] On l'appelle aussi « la terrible ». Ce n'est pas un surnom. C'est son vrai nom scientifique. [deadpan] Même les savants n'ont pas osé lui trouver un petit nom mignon.
 
 🎬 Dorothée saute tranquillement en plein jour, sur une feuille bien en vue. Les autres grenouilles se cachent sous les feuilles. Un panneau clignotant au-dessus d'elle : « ATTENTION ».
 

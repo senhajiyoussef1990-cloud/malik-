@@ -46,7 +46,7 @@ Légende :
 🎵 Musique de nuit, clarinette guillerette.
 🏷️ **N°6 · BRIGITTE** — kiwi brun · Nouvelle-Zélande · *L'œuf géant*
 
-🗨️ [surprised] Brigitte ? Qu'est-ce que tu fais ? … Tu as avalé un ballon ? [deadpan] Ah non. C'est l'œuf. [amused] Numéro six. Je vous présente Brigitte. … Brigitte est un kiwi. Un oiseau de Nouvelle-Zélande qui ne vole pas. Elle a des plumes qui ressemblent à des poils, presque pas d'ailes… [deadpan] et ses narines au bout du bec. Elle cherche son dîner à l'odeur, comme un aspirateur qui renifle. [sarcastic] Brigitte, c'est un oiseau qui a décoché toutes les options de l'oiseau.
+🗨️ Brigitte ne se sent pas très bien. Elle porte un œuf. Un très, très gros œuf. [amused] Numéro six. Je vous présente Brigitte. … Brigitte est un kiwi. Un oiseau de Nouvelle-Zélande qui ne vole pas. Elle a des plumes qui ressemblent à des poils, presque pas d'ailes… [deadpan] et ses narines au bout du bec. Elle cherche son dîner à l'odeur, comme un aspirateur qui renifle. [sarcastic] Brigitte, c'est un oiseau qui a décoché toutes les options de l'oiseau.
 
 🎬 Une radiographie de Brigitte : à l'intérieur, un œuf énorme qui prend presque toute la place. Brigitte a l'air très, très gênée.
 
@@ -72,7 +72,7 @@ Légende :
 🎵 Musique de cuisine, petits pizzicati.
 🏷️ **N°5 · SABINE** — cécilie de Taita · collines de Taita, Kenya · *La maman buffet*
 
-🗨️ [confused] Sabine ? Qu'est-ce que tu fais ? … Tu tournes sur toi-même ? Tu n'as même pas d'yeux. [amused] Numéro cinq. Voici Sabine. … Sabine est une cécilie. Elle n'a pas de pattes, presque pas d'yeux, et elle vit sous terre. [deadpan] On dirait un ver de terre. Ce n'est pas un ver. C'est un amphibien, comme les grenouilles. Personne ne sait vraiment pourquoi elle s'est mis ça en tête.
+🗨️ Ceci n'est pas un ver de terre. Ni un serpent. Et ce que mangent ses bébés… vous ne voulez pas le savoir. Si, vous voulez. [amused] Numéro cinq. Voici Sabine. … Sabine est une cécilie. Elle n'a pas de pattes, presque pas d'yeux, et elle vit sous terre. [deadpan] On dirait un ver de terre. Ce n'est pas un ver. C'est un amphibien, comme les grenouilles. Personne ne sait vraiment pourquoi elle s'est mis ça en tête.
 
 🎬 La peau de Sabine change : elle devient plus pâle, plus épaisse. Une étiquette de nappe de restaurant apparaît : « MENU DU JOUR ».
 
@@ -96,7 +96,7 @@ Légende :
 🎵 Musique de marécage, contrebasse.
 🏷️ **N°4 · PASCALE** — pipa américain · Amazonie · *Les bébés dans le dos*
 
-🗨️ [whispers] Pascale ? … Tu dors ? [deadpan] Avec tous tes bébés dans le dos ? [amused] Numéro quatre. Je vous présente Pascale. … Pascale est un pipa, un crapaud d'Amazonie. Il est plat. Vraiment plat. [deadpan] On dirait un crapaud qui s'est fait écraser par un rouleau à pâtisserie, et qui a décidé de continuer sa vie comme ça.
+🗨️ On dirait une feuille morte au fond de l'eau. C'est Pascale. Et elle porte ses bébés dans le dos. Littéralement. [amused] Numéro quatre. Je vous présente Pascale. … Pascale est un pipa, un crapaud d'Amazonie. Il est plat. Vraiment plat. [deadpan] On dirait un crapaud qui s'est fait écraser par un rouleau à pâtisserie, et qui a décidé de continuer sa vie comme ça.
 
 🎬 Sous l'eau, Pascale et un mâle font des saltos ensemble. À chaque salto, des œufs roulent et viennent se coller sur le dos de Pascale.
 
@@ -122,7 +122,7 @@ Légende :
 🎵 Musique de vent, chœur grave.
 🏷️ **N°3 · MARCEL** — manchot empereur · Antarctique · *Le papa couveuse*
 
-🗨️ [surprised] Marcel ? Qu'est-ce que tu fais ? … Tu danses avec un œuf sur les pieds ? Fais attention. [amused] Numéro trois. Voici Marcel. … Marcel est un manchot empereur, le plus grand des manchots. Plus d'un mètre de haut. [deadpan] Et il a choisi de faire ses enfants pendant l'hiver. En Antarctique. Personne ne lui a demandé.
+🗨️ Moins quarante degrés. Du vent. La nuit polaire. Et Marcel danse d'un pied sur l'autre. Il a ses raisons. [amused] Numéro trois. Voici Marcel. … Marcel est un manchot empereur, le plus grand des manchots. Plus d'un mètre de haut. [deadpan] Et il a choisi de faire ses enfants pendant l'hiver. En Antarctique. Personne ne lui a demandé.
 
 🎬 La maman pond un œuf et le fait rouler doucement sur les pieds de Marcel. Puis elle part vers la mer, en se dandinant, avec une petite valise.
 
@@ -152,7 +152,7 @@ Légende :
 🎵 Musique douce, piano et vagues.
 🏷️ **N°2 · HIPPOLYTE** — hippocampe · mers chaudes et tempérées · *Le papa enceint*
 
-🗨️ [surprised] Hippolyte ? Qu'est-ce que tu fais ? … Pourquoi tu as ce ventre ? Hippolyte, tu es enceint ? [amused] Numéro deux. Je vous présente Hippolyte. … Hippolyte est un hippocampe. Une tête de cheval, une queue de singe, et il nage debout. [deadpan] Il est très lent. Il est le plus lent des poissons. Il s'accroche aux algues pour ne pas être emporté par le courant. [deadpan] Un poisson monté avec les pièces détachées des autres.
+🗨️ Hippolyte a pris un peu de ventre. Ce n'est pas la bière. C'est un bébé. … Enfin, mille. [amused] Numéro deux. Je vous présente Hippolyte. … Hippolyte est un hippocampe. Une tête de cheval, une queue de singe, et il nage debout. [deadpan] Il est très lent. Il est le plus lent des poissons. Il s'accroche aux algues pour ne pas être emporté par le courant. [deadpan] Un poisson monté avec les pièces détachées des autres.
 
 🎬 Hippolyte et sa compagne se retrouvent le matin. Ils changent de couleur et dansent ensemble, queues entrelacées.
 
@@ -180,7 +180,7 @@ Légende :
 🎵 Musique grave et belle, violoncelle.
 🏷️ **N°1 · ODETTE** — pieuvre des grands fonds · Pacifique Nord · *Quatre ans et demi de garde*
 
-🗨️ [whispers] Odette ? … Tu dors ? [deadpan] Ça fait combien de temps que tu n'as pas bougé ? [excited] Et numéro un. La mère la plus dévouée de la planète. Je vous présente… Odette ! [warmly] Odette est une pieuvre des grands fonds, au large de la Californie. Elle vit à mille quatre cents mètres de profondeur, dans le noir, à trois degrés. [deadpan] Le genre d'endroit où personne ne vient sonner. [whispers] Même pas le livreur.
+🗨️ Odette n'a pas bougé depuis des années. Non, ce n'est pas un arrêt sur image. [excited] Et numéro un. La mère la plus dévouée de la planète. Je vous présente… Odette ! [warmly] Odette est une pieuvre des grands fonds, au large de la Californie. Elle vit à mille quatre cents mètres de profondeur, dans le noir, à trois degrés. [deadpan] Le genre d'endroit où personne ne vient sonner. [whispers] Même pas le livreur.
 
 🎬 Le robot sous-marin d'une équipe de chercheurs, avec des phares, s'approche. Il prend une photo d'Odette, avec la date « mai 2007 ».
 

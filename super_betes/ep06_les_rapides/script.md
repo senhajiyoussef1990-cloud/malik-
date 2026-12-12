@@ -46,7 +46,7 @@ Légende :
 🎵 Musique de héros, trompettes.
 🏷️ **N°6 · HUGO** — voilier de l'Indo-Pacifique · océans chauds · *110 km/h… (déclarés)*
 
-🗨️ [surprised] Hugo ? Mais qu'est-ce que tu fais ? … Tu sautes hors de l'eau pour qu'on te prenne en photo ? [amused] Numéro six. Je vous présente Hugo. … Hugo est un voilier, un grand poisson de plus de deux mètres, avec un bec en forme d'épée et une nageoire sur le dos comme une voile de bateau. [deadpan] Il est beau, il est bleu, et il le sait. [sarcastic] Le genre de poisson qui a un miroir dans sa salle de bain. Sous l'eau.
+🗨️ Hugo saute hors de l'eau pour la photo. Il soigne son image. On va bientôt comprendre pourquoi. [amused] Numéro six. Je vous présente Hugo. … Hugo est un voilier, un grand poisson de plus de deux mètres, avec un bec en forme d'épée et une nageoire sur le dos comme une voile de bateau. [deadpan] Il est beau, il est bleu, et il le sait. [sarcastic] Le genre de poisson qui a un miroir dans sa salle de bain. Sous l'eau.
 
 🎬 Un vieux livre « Records du monde » s'ouvre. Une photo d'Hugo, et le chiffre « 110 km/h » avec des étoiles. Hugo pose fièrement à côté.
 
@@ -72,7 +72,7 @@ Légende :
 🎵 Musique de compétition, tambours.
 🏷️ **N°5 · GASTON** — guépard · savanes d'Afrique · *93 km/h*
 
-🗨️ [whispers] Gaston ? … Tu dors ? [deadpan] Le plus rapide du monde, en pleine sieste. [amused] Numéro cinq. Voici Gaston. … Gaston est un guépard. Le plus rapide des animaux terrestres. Fin, léger, des jambes interminables. [deadpan] Et deux traits noirs sous les yeux, comme s'il avait pleuré devant un film triste. [whispers] Probablement en lisant ses propres statistiques.
+🗨️ Voici l'animal terrestre le plus rapide du monde… en pleine sieste. La quatrième de la journée. [amused] Numéro cinq. Voici Gaston. … Gaston est un guépard. Le plus rapide des animaux terrestres. Fin, léger, des jambes interminables. [deadpan] Et deux traits noirs sous les yeux, comme s'il avait pleuré devant un film triste. [whispers] Probablement en lisant ses propres statistiques.
 
 🎬 *FLASH.* Gaston part comme une flèche derrière une gazelle. Le radar affiche « 93 km/h ». Des traits de vitesse.
 
@@ -102,7 +102,7 @@ Légende :
 🎵 Musique de course de petites voitures, synthé rapide.
 🏷️ **N°4 · THIBAULT** — cicindèle, ou scarabée-tigre · plages et chemins du monde entier · *170 fois sa taille par seconde*
 
-🗨️ [confused] Thibault ? Qu'est-ce que tu fais ? … Tu as perdu quelque chose ? Toi-même, peut-être ? [amused] Numéro quatre. Je vous présente Thibault. … Thibault est une cicindèle, qu'on appelle aussi scarabée-tigre. Un petit scarabée vert brillant, avec de grosses mâchoires. [deadpan] Il a une tête de voiture de sport. Et un caractère de chasseur. [sarcastic] Un tigre. De deux centimètres. On fait avec ce qu'on a.
+🗨️ Thibault court. Thibault s'arrête. Thibault court. Thibault s'arrête. … Thibault, tout va bien ? [amused] Numéro quatre. Je vous présente Thibault. … Thibault est une cicindèle, qu'on appelle aussi scarabée-tigre. Un petit scarabée vert brillant, avec de grosses mâchoires. [deadpan] Il a une tête de voiture de sport. Et un caractère de chasseur. [sarcastic] Un tigre. De deux centimètres. On fait avec ce qu'on a.
 
 🎬 *FLASH.* Thibault traverse l'écran, si vite qu'on ne voit qu'un trait vert. Une règle : « 1 cm ». Un compteur : « 170 corps par seconde ».
 
@@ -128,7 +128,7 @@ Légende :
 🎵 Musique de suspense, tic-tac.
 🏷️ **N°3 · ODILE** — fourmi à mâchoires-piège · forêts d'Amérique tropicale · *Mâchoires à 230 km/h*
 
-🗨️ [surprised] Odile ? Qu'est-ce que tu fais ? … Tu rebondis ? Avec ta bouche ? [amused] Numéro trois. Voici Odile. … Odile est une fourmi d'Amérique tropicale. Elle a une particularité : ses mâchoires s'ouvrent en grand, presque à plat, et elles restent bloquées comme ça. [deadpan] Odile se promène toute la journée la bouche grande ouverte. Comme quelqu'un qui attend son train.
+🗨️ Cette fourmi vient de sauter. Avec sa bouche. On reviendra là-dessus. [amused] Numéro trois. Voici Odile. … Odile est une fourmi d'Amérique tropicale. Elle a une particularité : ses mâchoires s'ouvrent en grand, presque à plat, et elles restent bloquées comme ça. [deadpan] Odile se promène toute la journée la bouche grande ouverte. Comme quelqu'un qui attend son train.
 
 🎬 Gros plan : entre les mâchoires, de petits poils sensibles. Un petit insecte touche un poil. *CLAC.* Les mâchoires se referment en un éclair.
 
@@ -154,7 +154,7 @@ Légende :
 🎵 Musique aérienne, violons rapides.
 🏷️ **N°2 · MARTINE** — martinet noir · Europe et Afrique · *10 mois sans se poser*
 
-🗨️ [surprised] Martine ? Qu'est-ce que tu fais ? … Tu ne te poses jamais, toi ? [amused] Numéro deux. Je vous présente Martine. … Martine est un martinet noir. On la voit en été dans le ciel des villes, en bande, en train de crier. [deadpan] C'est elle qui hurle sous ta fenêtre à neuf heures du soir. Elle ne fait pas exprès. C'est son style. [sarcastic] Martine n'a pas de voisins. Elle a des victimes.
+🗨️ Martine, ça fait combien de temps que tu ne t'es pas posée ? … Dix mois. Elle répond dix mois. [amused] Numéro deux. Je vous présente Martine. … Martine est un martinet noir. On la voit en été dans le ciel des villes, en bande, en train de crier. [deadpan] C'est elle qui hurle sous ta fenêtre à neuf heures du soir. Elle ne fait pas exprès. C'est son style. [sarcastic] Martine n'a pas de voisins. Elle a des victimes.
 
 🎬 *FLASH.* Martine passe en trombe, ailes serrées, avec ses copines. Le radar affiche « 111 km/h ».
 
@@ -182,7 +182,7 @@ Légende :
 🎵 Musique de film d'espionnage, cuivres.
 🏷️ **N°1 · FRÉDÉRIC** — faucon pèlerin · partout sur Terre · *389 km/h*
 
-🗨️ [confused] Frédéric ? Qu'est-ce que tu fais ? … Tu prends la pose pour le radar ? [excited] Et numéro un. L'animal le plus rapide du monde. Je vous présente… Frédéric ! [amused] Frédéric est un faucon pèlerin. Gris-bleu, une petite moustache noire, et l'air de quelqu'un qui n'a jamais douté de rien. [deadpan] Il vit sur tous les continents sauf l'Antarctique. Même en pleine ville, sur les cathédrales et les tours. [whispers] Il a vraiment la tête de quelqu'un qui double par la droite.
+🗨️ Frédéric est perché tout là-haut. Il a vu quelque chose. … Accrochez-vous. [excited] Et numéro un. L'animal le plus rapide du monde. Je vous présente… Frédéric ! [amused] Frédéric est un faucon pèlerin. Gris-bleu, une petite moustache noire, et l'air de quelqu'un qui n'a jamais douté de rien. [deadpan] Il vit sur tous les continents sauf l'Antarctique. Même en pleine ville, sur les cathédrales et les tours. [whispers] Il a vraiment la tête de quelqu'un qui double par la droite.
 
 🎬 Frédéric repère un pigeon loin en dessous. Il monte très haut, puis replie les ailes et plonge comme une goutte d'eau. Des traits de vitesse.
 
