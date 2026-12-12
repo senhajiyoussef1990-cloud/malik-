@@ -508,373 +508,438 @@
  "s6_00": {
   "id": "s6_00",
   "section": "s6",
-  "texte": "[whispers] Gilbert ? … Tu dors ? [deadpan] Ah non. Tu fais le mort. Évidemment. [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. [deadpan] Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.",
+  "texte": "[whispers] Chut. On a trouvé un opossum mort au bord de la route. … Il vient de se gratter le nez. Gilbert, on t'a vu. [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. [deadpan] Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.",
   "fichier": "s6_00.mp3",
-  "duree": 31.425,
+  "duree": 28.291,
   "mots": [
    [
-    0.1,
+    0.2,
     0.58,
-    "Gilbert,"
+    "Chut"
    ],
    [
-    1.36,
-    1.44,
-    "tu"
+    0.98,
+    0.98,
+    "!"
    ],
    [
+    1.02,
+    1.1,
+    "On"
+   ],
+   [
+    1.14,
+    1.2,
+    "a"
+   ],
+   [
+    1.24,
     1.52,
-    1.78,
-    "dors"
+    "trouvé"
    ],
    [
-    1.8,
-    1.8,
-    "?"
+    1.56,
+    1.66,
+    "un"
    ],
    [
-    2.6,
+    1.72,
+    2.28,
+    "opossum"
+   ],
+   [
+    2.52,
+    2.78,
+    "mort"
+   ],
+   [
+    2.8,
     2.86,
-    "Ah"
+    "au"
    ],
    [
-    3.02,
-    3.26,
-    "non,"
+    2.92,
+    3.08,
+    "bord"
    ],
    [
-    4.14,
-    4.26,
-    "tu"
+    3.12,
+    3.18,
+    "de"
+   ],
+   [
+    3.22,
+    3.28,
+    "la"
+   ],
+   [
+    3.34,
+    3.66,
+    "route."
+   ],
+   [
+    4.18,
+    4.28,
+    "Il"
    ],
    [
     4.34,
-    4.46,
-    "fais"
+    4.48,
+    "vient"
    ],
    [
     4.5,
+    4.54,
+    "de"
+   ],
+   [
     4.58,
+    4.66,
+    "se"
+   ],
+   [
+    4.7,
+    4.96,
+    "gratter"
+   ],
+   [
+    5.0,
+    5.04,
     "le"
    ],
    [
-    4.66,
-    4.98,
-    "mort,"
+    5.08,
+    5.22,
+    "nez."
    ],
    [
-    5.58,
-    6.12,
-    "évidemment."
+    5.64,
+    6.2,
+    "Gilbert,"
    ],
    [
-    6.88,
-    7.22,
+    6.36,
+    6.44,
+    "on"
+   ],
+   [
+    6.48,
+    6.62,
+    "t'a"
+   ],
+   [
+    6.66,
+    6.86,
+    "vu."
+   ],
+   [
+    7.38,
+    7.7,
     "Numéro"
    ],
    [
-    7.3,
-    7.62,
+    7.8,
+    8.119,
     "6."
    ],
    [
-    8.24,
-    8.32,
+    8.58,
+    8.66,
     "Je"
    ],
    [
-    8.36,
-    8.46,
+    8.7,
+    8.8,
     "vous"
    ],
    [
-    8.5,
-    8.96,
+    8.84,
+    9.2,
     "présente"
    ],
    [
     9.4,
-    10.08,
+    9.98,
     "Gilbert."
    ],
    [
-    10.66,
-    11.22,
+    10.78,
+    11.3,
     "Gilbert"
    ],
    [
-    11.28,
-    11.38,
+    11.36,
+    11.48,
     "est"
    ],
    [
-    11.44,
     11.54,
+    11.68,
     "un"
    ],
    [
-    11.64,
-    12.3,
+    11.74,
+    12.36,
     "opossum."
    ],
    [
-    12.92,
-    13.02,
+    12.74,
+    12.84,
     "Il"
    ],
    [
-    13.06,
-    13.2,
+    12.88,
+    13.0,
     "vit"
    ],
    [
-    13.24,
-    13.32,
+    13.04,
+    13.12,
     "en"
    ],
    [
-    13.38,
-    13.7,
+    13.18,
+    13.48,
     "Amérique"
    ],
    [
-    13.74,
-    13.84,
+    13.52,
+    13.62,
     "du"
    ],
    [
-    13.9,
-    14.24,
+    13.66,
+    13.98,
     "Nord."
    ],
    [
-    14.96,
-    15.02,
+    14.46,
+    14.52,
     "Il"
    ],
    [
-    15.06,
-    15.12,
+    14.56,
+    14.62,
     "a"
    ],
    [
-    15.16,
-    15.3,
+    14.66,
+    14.78,
     "une"
    ],
    [
-    15.34,
-    15.54,
+    14.82,
+    14.98,
     "tête"
    ],
    [
-    15.6,
-    15.7,
+    15.02,
+    15.12,
     "de"
    ],
    [
-    15.78,
-    15.96,
+    15.18,
+    15.34,
     "rat,"
    ],
    [
-    16.42,
-    16.62,
+    15.8,
+    16.04,
     "une"
    ],
    [
-    16.68,
-    16.82,
+    16.1,
+    16.239,
     "queue"
    ],
    [
-    16.88,
-    16.98,
+    16.3,
+    16.42,
     "de"
    ],
    [
-    17.04,
-    17.22,
+    16.48,
+    16.66,
     "rat"
    ],
    [
-    17.8,
-    17.96,
+    17.18,
+    17.3,
     "et"
    ],
    [
-    18.04,
-    18.12,
+    17.36,
+    17.46,
     "ce"
    ],
    [
-    18.16,
-    18.26,
+    17.5,
+    17.6,
     "n'est"
    ],
    [
-    18.3,
-    18.44,
+    17.64,
+    17.82,
     "pas"
    ],
    [
-    18.48,
-    18.58,
+    17.86,
+    17.96,
     "un"
    ],
    [
-    18.64,
-    18.8,
-    "rat,"
+    18.02,
+    18.16,
+    "rat."
    ],
    [
-    19.38,
-    19.52,
-    "c'est"
+    18.6,
+    18.78,
+    "C'est"
    ],
    [
-    19.56,
-    19.66,
+    18.82,
+    18.96,
     "un"
    ],
    [
-    19.7,
-    20.36,
-    "marsupial,"
+    19.02,
+    19.76,
+    "marsupial"
    ],
    [
-    20.94,
-    21.1,
+    20.16,
+    20.32,
     "comme"
    ],
    [
-    21.14,
-    21.22,
+    20.36,
+    20.42,
     "le"
    ],
    [
-    21.24,
-    21.7,
+    20.46,
+    20.9,
     "kangourou."
    ],
    [
-    22.5,
-    22.68,
+    21.26,
+    21.38,
     "Oui,"
    ],
    [
-    23.12,
-    23.26,
+    21.74,
+    21.86,
     "lui"
    ],
    [
-    23.3,
-    23.6,
+    21.9,
+    22.22,
     "aussi,"
    ],
    [
-    23.88,
-    23.94,
+    22.38,
+    22.44,
     "il"
    ],
    [
-    23.98,
-    24.04,
+    22.5,
+    22.54,
     "a"
    ],
    [
-    24.08,
-    24.2,
+    22.58,
+    22.7,
     "une"
    ],
    [
-    24.24,
-    24.46,
+    22.74,
+    22.96,
     "poche"
    ],
    [
-    24.5,
-    24.62,
+    23.0,
+    23.12,
     "pour"
    ],
    [
-    24.66,
-    24.76,
+    23.18,
+    23.28,
     "ses"
    ],
    [
-    24.8,
-    25.06,
+    23.32,
+    23.58,
     "bébés."
    ],
    [
-    26.38,
-    26.84,
+    24.26,
+    24.68,
     "Gilbert,"
    ],
    [
-    27.22,
-    27.38,
+    24.96,
+    25.12,
     "c'est"
    ],
    [
-    27.42,
-    27.54,
+    25.16,
+    25.28,
     "un"
    ],
    [
-    27.62,
-    27.86,
+    25.36,
+    25.5,
     "rat"
    ],
    [
-    27.92,
-    28.02,
+    25.68,
+    25.74,
     "qui"
    ],
    [
-    28.06,
-    28.12,
+    25.78,
+    25.84,
     "a"
    ],
    [
-    28.16,
-    28.26,
+    25.88,
+    25.96,
     "lu"
    ],
    [
-    28.32,
-    28.4,
+    26.02,
+    26.1,
     "la"
    ],
    [
-    28.46,
-    28.88,
+    26.16,
+    26.5,
     "notice"
    ],
    [
-    28.94,
-    29.04,
+    26.54,
+    26.6,
     "du"
    ],
    [
-    29.1,
-    29.64,
+    26.66,
+    27.16,
     "kangourou"
    ],
    [
-    30.6,
-    30.7,
+    27.56,
+    27.64,
     "en"
    ],
    [
-    30.74,
-    31.3,
+    27.7,
+    28.22,
     "diagonale."
    ]
   ],
-  "score": 0.986,
-  "transcription": "Gilbert, tu dors ? Ah non, tu fais le mort, évidemment. Numéro 6. Je vous présente Gilbert. Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat et ce n'est pas un rat, c'est un marsupial, comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. Gilbert, c'est un rat qui a lu la notice du kangourou en diagonale.",
+  "score": 0.989,
+  "transcription": "Chut ! On a trouvé un opossum mort au bord de la route. Il vient de se gratter le nez. Gilbert, on t'a vu. Numéro 6. Je vous présente Gilbert. Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat et ce n'est pas un rat. C'est un marsupial comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. Gilbert, c'est un rat qui a lu la notice du kangourou en diagonale.",
   "evenements": []
  },
  "s6_01": {
@@ -2077,278 +2142,328 @@
  "s5_00": {
   "id": "s5_00",
   "section": "s5",
-  "texte": "[surprised] Dédé ? Qu'est-ce que tu fais ? … Arrête de sauter partout, on t'a vu. [amused] Numéro cinq. Je vous présente Dédé. … Dédé est un drongo. Un petit oiseau noir, aux yeux rouges, qui vit dans le désert du Kalahari. [deadpan] Il a la tête d'un oiseau qui a une idée. Et c'est rarement une bonne idée.",
+  "texte": "Voici le drongo dans son habitat naturel : en train de crier « Au loup ! »… alors qu'il n'y a pas de loup. [amused] Numéro cinq. Je vous présente Dédé. … Dédé est un drongo. Un petit oiseau noir, aux yeux rouges, qui vit dans le désert du Kalahari. [deadpan] Il a la tête d'un oiseau qui a une idée. Et c'est rarement une bonne idée.",
   "fichier": "s5_00.mp3",
-  "duree": 19.592,
+  "duree": 22.021,
   "mots": [
    [
-    0.14,
-    0.42,
-    "Dédé,"
+    0.06,
+    0.44,
+    "Voici"
    ],
    [
-    0.98,
-    1.14,
-    "qu'est-ce"
-   ],
-   [
-    1.16,
-    1.24,
-    "que"
-   ],
-   [
-    1.28,
-    1.36,
-    "tu"
-   ],
-   [
-    1.44,
-    1.6,
-    "fais"
-   ],
-   [
-    2.26,
-    2.26,
-    "?"
-   ],
-   [
-    2.32,
-    2.58,
-    "Arrête"
-   ],
-   [
-    2.62,
-    2.68,
-    "de"
-   ],
-   [
-    2.72,
-    2.96,
-    "sauter"
-   ],
-   [
-    3.0,
-    3.38,
-    "partout,"
-   ],
-   [
-    3.54,
-    3.62,
-    "on"
-   ],
-   [
-    3.66,
-    3.78,
-    "t'a"
-   ],
-   [
-    3.82,
-    4.019,
-    "vu."
-   ],
-   [
-    4.88,
-    5.18,
-    "Numéro"
-   ],
-   [
-    5.24,
-    5.54,
-    "cinq,"
-   ],
-   [
-    6.02,
-    6.12,
-    "je"
-   ],
-   [
-    6.16,
-    6.24,
-    "vous"
-   ],
-   [
-    6.28,
-    6.74,
-    "présente"
-   ],
-   [
-    6.96,
-    7.24,
-    "Dédé."
-   ],
-   [
-    8.26,
-    8.6,
-    "Dédé"
-   ],
-   [
-    8.84,
-    9.0,
-    "est"
-   ],
-   [
-    9.04,
-    9.16,
-    "un"
-   ],
-   [
-    9.22,
-    9.68,
-    "drongo,"
-   ],
-   [
-    10.36,
-    10.44,
-    "un"
-   ],
-   [
-    10.54,
-    10.78,
-    "petit"
-   ],
-   [
-    10.82,
-    11.06,
-    "oiseau"
-   ],
-   [
-    11.12,
-    11.48,
-    "noir"
-   ],
-   [
-    11.64,
-    11.8,
-    "aux"
-   ],
-   [
-    11.84,
-    11.96,
-    "yeux"
-   ],
-   [
-    12.02,
-    12.36,
-    "rouges"
-   ],
-   [
-    12.72,
-    12.86,
-    "qui"
-   ],
-   [
-    12.92,
-    13.04,
-    "vit"
-   ],
-   [
-    13.1,
-    13.18,
-    "dans"
-   ],
-   [
-    13.22,
-    13.28,
+    0.5,
+    0.56,
     "le"
    ],
    [
-    13.32,
-    13.62,
-    "désert"
+    0.64,
+    1.06,
+    "drongo"
    ],
    [
-    13.64,
-    13.72,
-    "du"
+    1.38,
+    1.5,
+    "dans"
    ],
    [
-    13.76,
-    14.3,
-    "Kalahari."
+    1.56,
+    1.66,
+    "son"
    ],
    [
-    15.18,
-    15.22,
-    "Il"
+    1.7,
+    2.0,
+    "habitat"
    ],
    [
-    15.26,
-    15.3,
+    2.04,
+    2.58,
+    "naturel,"
+   ],
+   [
+    3.04,
+    3.14,
+    "en"
+   ],
+   [
+    3.18,
+    3.36,
+    "train"
+   ],
+   [
+    3.4,
+    3.48,
+    "de"
+   ],
+   [
+    3.54,
+    3.96,
+    "crier"
+   ],
+   [
+    4.22,
+    4.22,
+    "«"
+   ],
+   [
+    4.26,
+    4.34,
+    "Au"
+   ],
+   [
+    4.42,
+    4.74,
+    "loup"
+   ],
+   [
+    4.74,
+    4.74,
+    "!"
+   ],
+   [
+    5.36,
+    5.36,
+    "»"
+   ],
+   [
+    5.44,
+    5.66,
+    "alors"
+   ],
+   [
+    5.7,
+    5.8,
+    "qu'il"
+   ],
+   [
+    5.86,
+    5.94,
+    "n'y"
+   ],
+   [
+    5.96,
+    5.98,
     "a"
    ],
    [
-    15.34,
-    15.42,
-    "la"
+    6.06,
+    6.16,
+    "pas"
    ],
    [
-    15.46,
-    15.68,
-    "tête"
+    6.2,
+    6.28,
+    "de"
    ],
    [
-    15.72,
-    15.86,
-    "d'un"
+    6.32,
+    6.54,
+    "loup."
    ],
    [
-    15.92,
-    16.2,
+    7.74,
+    8.039,
+    "Numéro"
+   ],
+   [
+    8.119,
+    8.38,
+    "5,"
+   ],
+   [
+    8.64,
+    8.72,
+    "je"
+   ],
+   [
+    8.76,
+    8.86,
+    "vous"
+   ],
+   [
+    8.9,
+    9.32,
+    "présente"
+   ],
+   [
+    9.54,
+    9.94,
+    "Dédé."
+   ],
+   [
+    10.68,
+    11.06,
+    "Dédé"
+   ],
+   [
+    11.12,
+    11.26,
+    "est"
+   ],
+   [
+    11.3,
+    11.42,
+    "un"
+   ],
+   [
+    11.48,
+    11.9,
+    "drongo,"
+   ],
+   [
+    12.52,
+    12.66,
+    "un"
+   ],
+   [
+    12.72,
+    12.96,
+    "petit"
+   ],
+   [
+    13.02,
+    13.3,
     "oiseau"
    ],
    [
-    16.28,
-    16.379,
+    13.38,
+    13.78,
+    "noir"
+   ],
+   [
+    13.98,
+    14.16,
+    "aux"
+   ],
+   [
+    14.18,
+    14.36,
+    "yeux"
+   ],
+   [
+    14.46,
+    14.8,
+    "rouges"
+   ],
+   [
+    15.22,
+    15.36,
     "qui"
    ],
    [
-    16.46,
-    16.54,
+    15.4,
+    15.52,
+    "vit"
+   ],
+   [
+    15.56,
+    15.66,
+    "dans"
+   ],
+   [
+    15.68,
+    15.74,
+    "le"
+   ],
+   [
+    15.78,
+    16.12,
+    "désert"
+   ],
+   [
+    16.16,
+    16.26,
+    "du"
+   ],
+   [
+    16.3,
+    16.94,
+    "Kalahari."
+   ],
+   [
+    17.76,
+    17.84,
+    "Il"
+   ],
+   [
+    17.86,
+    17.92,
     "a"
    ],
    [
-    16.58,
-    16.7,
+    17.96,
+    18.04,
+    "la"
+   ],
+   [
+    18.1,
+    18.28,
+    "tête"
+   ],
+   [
+    18.32,
+    18.48,
+    "d'un"
+   ],
+   [
+    18.54,
+    18.88,
+    "oiseau"
+   ],
+   [
+    18.94,
+    19.02,
+    "qui"
+   ],
+   [
+    19.06,
+    19.14,
+    "a"
+   ],
+   [
+    19.2,
+    19.32,
     "une"
    ],
    [
-    16.76,
-    17.02,
+    19.38,
+    19.68,
     "idée"
    ],
    [
-    17.62,
-    17.78,
+    20.14,
+    20.22,
     "et"
    ],
    [
-    17.9,
-    18.06,
+    20.42,
+    20.58,
     "c'est"
    ],
    [
-    18.16,
-    18.74,
+    20.64,
+    21.18,
     "rarement"
    ],
    [
-    18.8,
-    18.94,
+    21.24,
+    21.4,
     "une"
    ],
    [
-    19.04,
-    19.22,
+    21.46,
+    21.64,
     "bonne"
    ],
    [
-    19.28,
-    19.52,
+    21.7,
+    21.96,
     "idée."
    ]
   ],
-  "score": 1.0,
-  "transcription": "Dédé, qu'est-ce que tu fais ? Arrête de sauter partout, on t'a vu. Numéro cinq, je vous présente Dédé. Dédé est un drongo, un petit oiseau noir aux yeux rouges qui vit dans le désert du Kalahari. Il a la tête d'un oiseau qui a une idée et c'est rarement une bonne idée.",
+  "score": 0.984,
+  "transcription": "Voici le drongo dans son habitat naturel, en train de crier « Au loup ! » alors qu'il n'y a pas de loup. Numéro 5, je vous présente Dédé. Dédé est un drongo, un petit oiseau noir aux yeux rouges qui vit dans le désert du Kalahari. Il a la tête d'un oiseau qui a une idée et c'est rarement une bonne idée.",
   "evenements": []
  },
  "s5_01": {
@@ -3753,243 +3868,218 @@
  "s4_00": {
   "id": "s4_00",
   "section": "s4",
-  "texte": "[surprised] Vanessa ? Mais qu'est-ce que tu fais ? … Tu clignotes en dansant ? [deadpan] Ça ne présage rien de bon. [warmly] Numéro quatre. Je vous présente Vanessa. … Vanessa est une luciole. Un petit insecte dont le ventre s'allume la nuit. [amused] C'est mignon. C'est poétique. C'est… un piège.",
+  "texte": "Vanessa ? Pourquoi tu te prends pour une guirlande de Noël ? On est en juin. [warmly] Numéro quatre. Je vous présente Vanessa. … Vanessa est une luciole. Un petit insecte dont le ventre s'allume la nuit. [amused] C'est mignon. C'est poétique. C'est… un piège.",
   "fichier": "s4_00.mp3",
-  "duree": 22.544,
+  "duree": 18.547,
   "mots": [
    [
-    0.2,
-    0.72,
-    "Vanessa"
+    0.1,
+    0.5,
+    "Vanessa,"
    ],
    [
-    0.74,
-    0.74,
-    "?"
+    1.08,
+    1.28,
+    "pourquoi"
+   ],
+   [
+    1.32,
+    1.4,
+    "tu"
    ],
    [
     1.44,
     1.56,
-    "Mais"
+    "te"
    ],
    [
     1.6,
-    1.82,
-    "qu'est-ce"
+    1.8,
+    "prends"
    ],
    [
     1.86,
-    1.92,
-    "que"
+    1.98,
+    "pour"
    ],
    [
-    1.96,
-    2.04,
-    "tu"
-   ],
-   [
-    2.14,
-    2.32,
-    "fais"
-   ],
-   [
-    2.32,
-    2.32,
-    "?"
-   ],
-   [
-    3.2,
-    3.28,
-    "Tu"
-   ],
-   [
-    3.44,
-    3.96,
-    "clignotes"
-   ],
-   [
-    3.98,
-    4.059,
-    "en"
-   ],
-   [
-    4.1,
-    4.5,
-    "dansant"
-   ],
-   [
-    4.54,
-    4.54,
-    "?"
-   ],
-   [
-    5.6,
-    5.7,
-    "Ça"
-   ],
-   [
-    5.76,
-    5.82,
-    "ne"
-   ],
-   [
-    5.86,
-    6.26,
-    "présage"
-   ],
-   [
-    6.38,
-    6.6,
-    "rien"
-   ],
-   [
-    6.64,
-    6.7,
-    "de"
-   ],
-   [
-    6.78,
-    7.04,
-    "bon."
-   ],
-   [
-    8.46,
-    8.76,
-    "Numéro"
-   ],
-   [
-    8.82,
-    9.1,
-    "quatre"
-   ],
-   [
-    9.12,
-    9.12,
-    ":"
-   ],
-   [
-    9.86,
-    9.94,
-    "je"
-   ],
-   [
-    9.98,
-    10.06,
-    "vous"
-   ],
-   [
-    10.1,
-    10.48,
-    "présente"
-   ],
-   [
-    10.68,
-    11.22,
-    "Vanessa."
-   ],
-   [
-    12.32,
-    12.66,
-    "Vanessa"
-   ],
-   [
-    12.7,
-    12.78,
-    "est"
-   ],
-   [
-    12.82,
-    12.94,
+    2.02,
+    2.12,
     "une"
    ],
    [
-    13.0,
-    13.5,
+    2.16,
+    2.6,
+    "guirlande"
+   ],
+   [
+    2.64,
+    2.7,
+    "de"
+   ],
+   [
+    2.76,
+    3.06,
+    "Noël"
+   ],
+   [
+    3.44,
+    3.44,
+    "?"
+   ],
+   [
+    3.5,
+    3.58,
+    "On"
+   ],
+   [
+    3.62,
+    3.7,
+    "est"
+   ],
+   [
+    3.72,
+    3.8,
+    "en"
+   ],
+   [
+    3.86,
+    4.04,
+    "juin."
+   ],
+   [
+    5.28,
+    5.58,
+    "Numéro"
+   ],
+   [
+    5.64,
+    5.98,
+    "quatre."
+   ],
+   [
+    6.54,
+    6.62,
+    "Je"
+   ],
+   [
+    6.66,
+    6.76,
+    "vous"
+   ],
+   [
+    6.8,
+    7.18,
+    "présente"
+   ],
+   [
+    7.34,
+    7.8,
+    "Vanessa."
+   ],
+   [
+    8.62,
+    9.02,
+    "Vanessa"
+   ],
+   [
+    9.04,
+    9.16,
+    "est"
+   ],
+   [
+    9.2,
+    9.32,
+    "une"
+   ],
+   [
+    9.36,
+    9.82,
     "luciole,"
    ],
    [
-    14.3,
-    14.38,
+    10.44,
+    10.52,
     "un"
    ],
    [
-    14.46,
-    14.7,
+    10.6,
+    10.84,
     "petit"
    ],
    [
-    14.76,
-    15.2,
+    10.9,
+    11.32,
     "insecte"
    ],
    [
-    15.34,
-    15.46,
+    11.74,
+    11.86,
     "dont"
    ],
    [
-    15.5,
-    15.58,
+    11.9,
+    11.98,
     "le"
    ],
    [
-    15.68,
-    16.079,
+    12.08,
+    12.4,
     "ventre"
    ],
    [
-    16.16,
-    16.56,
+    12.48,
+    12.8,
     "s'allume"
    ],
    [
-    16.62,
-    16.68,
+    12.86,
+    12.94,
     "la"
    ],
    [
-    16.76,
-    16.96,
+    12.98,
+    13.24,
     "nuit."
    ],
    [
-    18.04,
-    18.16,
+    14.02,
+    14.14,
     "C'est"
    ],
    [
-    18.2,
-    18.48,
+    14.18,
+    14.5,
     "mignon,"
    ],
    [
-    19.28,
-    19.4,
+    15.14,
+    15.26,
     "c'est"
    ],
    [
-    19.44,
-    19.86,
+    15.32,
+    15.84,
     "poétique,"
    ],
    [
-    20.86,
-    21.14,
+    16.88,
+    17.28,
     "c'est"
    ],
    [
-    21.96,
-    22.04,
+    17.68,
+    17.8,
     "un"
    ],
    [
-    22.1,
-    22.46,
+    17.86,
+    18.36,
     "piège."
    ]
   ],
   "score": 1.0,
-  "transcription": "Vanessa ? Mais qu'est-ce que tu fais ? Tu clignotes en dansant ? Ça ne présage rien de bon. Numéro quatre : je vous présente Vanessa. Vanessa est une luciole, un petit insecte dont le ventre s'allume la nuit. C'est mignon, c'est poétique, c'est un piège.",
+  "transcription": "Vanessa, pourquoi tu te prends pour une guirlande de Noël ? On est en juin. Numéro quatre. Je vous présente Vanessa. Vanessa est une luciole, un petit insecte dont le ventre s'allume la nuit. C'est mignon, c'est poétique, c'est un piège.",
   "evenements": []
  },
  "s4_01": {
@@ -5179,233 +5269,298 @@
  "s3_00": {
   "id": "s3_00",
   "section": "s3",
-  "texte": "[confused] Jessica ? Qu'est-ce que tu fais ? … Tu fais encore la fleur ? [amused] Numéro trois. Je vous présente Jessica. … Ah non, pardon, ça, c'est une fleur. [deadpan] … Non. En fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
+  "texte": "Voici Jessica, là-bas, sur la branche. … Enfin, elle est quelque part. Il faut la trouver. Indice : ce n'est pas la fleur. … Enfin si. [amused] Numéro trois. Je vous présente Jessica. … Ah non, pardon, ça, c'est une fleur. [deadpan] … Non. En fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
   "fichier": "s3_00.mp3",
-  "duree": 19.409,
+  "duree": 23.928,
   "mots": [
    [
-    0.24,
-    0.72,
+    0.08,
+    0.34,
+    "Voici"
+   ],
+   [
+    0.4,
+    0.82,
     "Jessica,"
    ],
    [
-    1.62,
-    1.76,
-    "qu'est-ce"
+    1.1,
+    1.38,
+    "là-bas,"
    ],
    [
-    1.78,
-    1.86,
-    "que"
+    1.6,
+    1.68,
+    "sur"
    ],
    [
-    1.9,
-    2.0,
-    "tu"
-   ],
-   [
-    2.1,
-    2.28,
-    "fais"
-   ],
-   [
-    2.3,
-    2.3,
-    "?"
-   ],
-   [
-    3.22,
-    3.3,
-    "Tu"
-   ],
-   [
-    3.36,
-    3.46,
-    "fais"
-   ],
-   [
-    3.48,
-    3.7,
-    "encore"
-   ],
-   [
-    3.74,
-    3.84,
+    1.74,
+    1.82,
     "la"
    ],
    [
-    3.88,
-    4.16,
-    "fleur"
+    1.86,
+    2.2,
+    "branche."
    ],
    [
-    4.18,
-    4.18,
-    "?"
+    3.04,
+    3.3,
+    "Enfin,"
    ],
    [
-    5.38,
-    5.64,
-    "Numéro"
+    3.42,
+    3.54,
+    "elle"
    ],
    [
-    5.7,
-    5.92,
-    "trois,"
-   ],
-   [
-    6.34,
-    6.44,
-    "je"
-   ],
-   [
-    6.46,
-    6.56,
-    "vous"
-   ],
-   [
-    6.58,
-    6.96,
-    "présente"
-   ],
-   [
-    7.16,
-    7.64,
-    "Jessica."
-   ],
-   [
-    7.94,
-    7.98,
-    "Ah"
-   ],
-   [
-    8.02,
-    8.1,
-    "non,"
-   ],
-   [
-    8.16,
-    8.4,
-    "pardon,"
-   ],
-   [
-    8.76,
-    8.84,
-    "ça,"
-   ],
-   [
-    8.9,
-    9.04,
-    "c'est"
-   ],
-   [
-    9.08,
-    9.2,
-    "une"
-   ],
-   [
-    9.24,
-    9.5,
-    "fleur."
-   ],
-   [
-    10.54,
-    10.74,
-    "Non,"
-   ],
-   [
-    11.16,
-    11.24,
-    "en"
-   ],
-   [
-    11.3,
-    11.54,
-    "fait,"
-   ],
-   [
-    12.18,
-    12.34,
-    "c'est"
-   ],
-   [
-    12.4,
-    12.66,
-    "bien"
-   ],
-   [
-    12.74,
-    13.26,
-    "Jessica."
-   ],
-   [
-    14.18,
-    14.66,
-    "Jessica"
-   ],
-   [
-    14.92,
-    15.02,
+    3.56,
+    3.62,
     "est"
    ],
    [
-    15.08,
-    15.22,
+    3.66,
+    3.92,
+    "quelque"
+   ],
+   [
+    3.96,
+    4.2,
+    "part."
+   ],
+   [
+    4.76,
+    4.86,
+    "Il"
+   ],
+   [
+    4.9,
+    5.0,
+    "faut"
+   ],
+   [
+    5.04,
+    5.1,
+    "la"
+   ],
+   [
+    5.14,
+    5.46,
+    "trouver."
+   ],
+   [
+    6.5,
+    6.9,
+    "Indice"
+   ],
+   [
+    6.9,
+    6.9,
+    ":"
+   ],
+   [
+    7.5,
+    7.56,
+    "ce"
+   ],
+   [
+    7.6,
+    7.7,
+    "n'est"
+   ],
+   [
+    7.74,
+    7.8,
+    "pas"
+   ],
+   [
+    7.84,
+    7.94,
+    "la"
+   ],
+   [
+    8.0,
+    8.36,
+    "fleur."
+   ],
+   [
+    9.26,
+    9.52,
+    "Enfin,"
+   ],
+   [
+    9.64,
+    9.82,
+    "si."
+   ],
+   [
+    10.7,
+    11.02,
+    "Numéro"
+   ],
+   [
+    11.06,
+    11.28,
+    "trois"
+   ],
+   [
+    11.3,
+    11.3,
+    ":"
+   ],
+   [
+    12.08,
+    12.14,
+    "je"
+   ],
+   [
+    12.18,
+    12.28,
+    "vous"
+   ],
+   [
+    12.32,
+    12.7,
+    "présente"
+   ],
+   [
+    12.76,
+    13.2,
+    "Jessica."
+   ],
+   [
+    13.86,
+    13.94,
+    "Ah"
+   ],
+   [
+    13.98,
+    14.06,
+    "non,"
+   ],
+   [
+    14.14,
+    14.44,
+    "pardon,"
+   ],
+   [
+    14.52,
+    14.58,
+    "ça,"
+   ],
+   [
+    14.66,
+    14.78,
+    "c'est"
+   ],
+   [
+    14.82,
+    14.92,
     "une"
    ],
    [
+    14.98,
     15.28,
-    15.62,
+    "fleur."
+   ],
+   [
+    16.48,
+    16.68,
+    "Non,"
+   ],
+   [
+    17.08,
+    17.16,
+    "en"
+   ],
+   [
+    17.24,
+    17.44,
+    "fait,"
+   ],
+   [
+    17.62,
+    17.74,
+    "c'est"
+   ],
+   [
+    17.78,
+    17.94,
+    "bien"
+   ],
+   [
+    18.0,
+    18.46,
+    "Jessica."
+   ],
+   [
+    19.56,
+    20.18,
+    "Jessica"
+   ],
+   [
+    20.24,
+    20.36,
+    "est"
+   ],
+   [
+    20.4,
+    20.58,
+    "une"
+   ],
+   [
+    20.66,
+    20.88,
     "mante"
    ],
    [
-    15.7,
-    16.18,
+    20.94,
+    21.4,
     "orchidée."
    ],
    [
-    17.28,
-    17.44,
+    22.06,
+    22.22,
     "Elle"
    ],
    [
-    17.48,
-    17.6,
+    22.26,
+    22.36,
     "vit"
    ],
    [
-    17.64,
-    17.74,
+    22.4,
+    22.48,
     "dans"
    ],
    [
-    17.76,
-    17.88,
+    22.5,
+    22.6,
     "les"
    ],
    [
-    17.96,
-    18.26,
+    22.66,
+    22.9,
     "forêts"
    ],
    [
-    18.28,
-    18.58,
+    22.92,
+    23.2,
     "d'Asie"
    ],
    [
-    18.64,
-    18.72,
+    23.24,
+    23.32,
     "du"
    ],
    [
-    18.78,
-    19.32,
+    23.38,
+    23.84,
     "Sud-Est."
    ]
   ],
   "score": 1.0,
-  "transcription": "Jessica, qu'est-ce que tu fais ? Tu fais encore la fleur ? Numéro trois, je vous présente Jessica. Ah non, pardon, ça, c'est une fleur. Non, en fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
+  "transcription": "Voici Jessica, là-bas, sur la branche. Enfin, elle est quelque part. Il faut la trouver. Indice : ce n'est pas la fleur. Enfin, si. Numéro trois : je vous présente Jessica. Ah non, pardon, ça, c'est une fleur. Non, en fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
   "evenements": []
  },
  "s3_01": {
@@ -6351,203 +6506,218 @@
  "s2_00": {
   "id": "s2_00",
   "section": "s2",
-  "texte": "[whispers] Jean-Michel ? … Tu fais la sieste ? [deadpan] Dans le nid de quelqu'un d'autre ? [amused] Numéro deux. Je vous présente Jean-Michel. … Jean-Michel est un coucou. Oui, comme l'horloge. [deadpan] Il a d'ailleurs le même sens des responsabilités qu'une horloge.",
+  "texte": "[whispers] Regardez ce nid. Des œufs, une maman, une famille heureuse. … Et Jean-Michel, qui n'a rien à faire là. [amused] Numéro deux. Je vous présente Jean-Michel. … Jean-Michel est un coucou. Oui, comme l'horloge. [deadpan] Il a d'ailleurs le même sens des responsabilités qu'une horloge.",
   "fichier": "s2_00.mp3",
-  "duree": 17.241,
+  "duree": 19.853,
   "mots": [
    [
-    0.1,
+    0.16,
     0.62,
-    "Jean-Michel"
+    "Regardez"
    ],
    [
-    0.64,
-    0.64,
-    "?"
+    0.66,
+    0.8,
+    "ce"
    ],
    [
-    1.38,
-    1.48,
-    "Tu"
-   ],
-   [
-    1.52,
-    1.62,
-    "fais"
-   ],
-   [
-    1.66,
-    1.74,
-    "la"
+    0.84,
+    1.08,
+    "nid."
    ],
    [
     1.78,
-    2.14,
-    "sieste"
+    1.98,
+    "Des"
    ],
    [
-    2.16,
-    2.16,
-    "?"
+    2.02,
+    2.18,
+    "œufs,"
    ],
    [
-    3.44,
-    3.54,
-    "Dans"
+    2.64,
+    2.78,
+    "une"
    ],
    [
-    3.58,
-    3.66,
-    "le"
+    2.82,
+    3.12,
+    "maman,"
    ],
    [
-    3.74,
-    3.88,
-    "nid"
+    3.8,
+    3.98,
+    "une"
    ],
    [
-    3.92,
-    4.1,
-    "de"
+    4.059,
+    4.34,
+    "famille"
    ],
    [
-    4.16,
-    4.44,
-    "quelqu'un"
+    4.36,
+    4.9,
+    "heureuse."
    ],
    [
-    4.48,
-    4.78,
-    "d'autre"
+    6.2,
+    6.36,
+    "Et"
    ],
    [
-    4.8,
-    4.8,
-    "?"
-   ],
-   [
-    6.08,
     6.4,
-    "Numéro"
-   ],
-   [
-    6.46,
-    6.6,
-    "deux"
-   ],
-   [
-    6.62,
-    6.62,
-    ":"
-   ],
-   [
-    7.3,
-    7.36,
-    "je"
-   ],
-   [
-    7.4,
-    7.5,
-    "vous"
-   ],
-   [
-    7.52,
-    7.96,
-    "présente"
-   ],
-   [
-    8.28,
-    8.98,
-    "Jean-Michel."
-   ],
-   [
-    10.12,
-    10.68,
+    6.98,
     "Jean-Michel"
    ],
    [
-    10.82,
-    10.98,
+    7.28,
+    7.42,
+    "qui"
+   ],
+   [
+    7.46,
+    7.64,
+    "n'a"
+   ],
+   [
+    7.68,
+    7.88,
+    "rien"
+   ],
+   [
+    7.92,
+    7.98,
+    "à"
+   ],
+   [
+    8.02,
+    8.18,
+    "faire"
+   ],
+   [
+    8.22,
+    8.44,
+    "là."
+   ],
+   [
+    9.62,
+    9.96,
+    "Numéro"
+   ],
+   [
+    10.02,
+    10.2,
+    "deux."
+   ],
+   [
+    10.84,
+    10.94,
+    "Je"
+   ],
+   [
+    10.96,
+    11.06,
+    "vous"
+   ],
+   [
+    11.1,
+    11.56,
+    "présente"
+   ],
+   [
+    11.82,
+    12.48,
+    "Jean-Michel."
+   ],
+   [
+    13.46,
+    13.9,
+    "Jean-Michel"
+   ],
+   [
+    13.94,
+    14.04,
     "est"
    ],
    [
-    11.02,
-    11.16,
+    14.08,
+    14.22,
     "un"
    ],
    [
-    11.22,
-    11.58,
+    14.28,
+    14.64,
     "coucou."
    ],
    [
-    12.12,
-    12.3,
+    15.14,
+    15.3,
     "Oui,"
    ],
    [
-    12.56,
-    12.74,
+    15.66,
+    15.82,
     "comme"
    ],
    [
-    12.76,
-    13.22,
+    15.84,
+    16.28,
     "l'horloge."
    ],
    [
-    14.38,
-    14.44,
+    17.08,
+    17.16,
     "Il"
    ],
    [
-    14.48,
-    14.52,
+    17.18,
+    17.22,
     "a"
    ],
    [
-    14.54,
-    14.84,
+    17.26,
+    17.54,
     "d'ailleurs"
    ],
    [
-    14.9,
-    14.98,
+    17.58,
+    17.68,
     "le"
    ],
    [
-    15.1,
-    15.28,
+    17.72,
+    17.94,
     "même"
    ],
    [
-    15.36,
-    15.6,
+    18.02,
+    18.26,
     "sens"
    ],
    [
-    15.64,
-    15.72,
+    18.3,
+    18.38,
     "des"
    ],
    [
-    15.76,
-    16.58,
+    18.42,
+    19.2,
     "responsabilités"
    ],
    [
-    16.6,
-    16.76,
+    19.24,
+    19.38,
     "qu'une"
    ],
    [
-    16.78,
-    17.16,
+    19.4,
+    19.78,
     "horloge."
    ]
   ],
   "score": 1.0,
-  "transcription": "Jean-Michel ? Tu fais la sieste ? Dans le nid de quelqu'un d'autre ? Numéro deux : je vous présente Jean-Michel. Jean-Michel est un coucou. Oui, comme l'horloge. Il a d'ailleurs le même sens des responsabilités qu'une horloge.",
+  "transcription": "Regardez ce nid. Des œufs, une maman, une famille heureuse. Et Jean-Michel qui n'a rien à faire là. Numéro deux. Je vous présente Jean-Michel. Jean-Michel est un coucou. Oui, comme l'horloge. Il a d'ailleurs le même sens des responsabilités qu'une horloge.",
   "evenements": []
  },
  "s2_01": {
@@ -8442,318 +8612,348 @@
  "s1_00": {
   "id": "s1_00",
   "section": "s1",
-  "texte": "[confused] Mireille ? Qu'est-ce que tu fais ? … Tu essaies des costumes ? [amused] Et numéro un. L'ennemie publique numéro un. Je vous présente… [deadpan] … Mireille. … Mireille ? … Elle est là, quelque part. Mireille est une pieuvre mimétique. Elle vit dans les fonds sableux d'Indonésie. Et on ne l'a découverte qu'en 1998. [chuckles] Normal : elle passe sa vie à se faire passer pour quelqu'un d'autre.",
+  "texte": "[whispers] On cherche Mireille. On sait qu'elle est dans ce plan. … Ce caillou ? Non. Ce poisson ? … Peut-être. [amused] Et numéro un. L'ennemie publique numéro un. Je vous présente… [deadpan] … Mireille. … Mireille ? … Elle est là, quelque part. Mireille est une pieuvre mimétique. Elle vit dans les fonds sableux d'Indonésie. Et on ne l'a découverte qu'en 1998. [chuckles] Normal : elle passe sa vie à se faire passer pour quelqu'un d'autre.",
   "fichier": "s1_00.mp3",
-  "duree": 29.858,
+  "duree": 35.762,
   "mots": [
    [
+    0.06,
     0.2,
-    0.62,
-    "Mireille"
+    "On"
    ],
    [
+    0.28,
     0.64,
-    0.64,
-    "?"
+    "cherche"
    ],
    [
-    1.48,
-    1.62,
-    "Qu'est-ce"
+    0.7,
+    1.2,
+    "Mireille,"
    ],
    [
-    1.64,
-    1.7,
-    "que"
-   ],
-   [
-    1.74,
-    1.82,
-    "tu"
-   ],
-   [
-    1.92,
-    2.1,
-    "fais"
-   ],
-   [
-    2.12,
-    2.12,
-    "?"
-   ],
-   [
-    3.24,
-    3.44,
-    "Tu"
-   ],
-   [
-    3.54,
-    3.78,
-    "essaies"
-   ],
-   [
-    3.8,
-    3.9,
-    "des"
-   ],
-   [
-    3.94,
-    4.52,
-    "costumes"
-   ],
-   [
-    4.54,
-    4.54,
-    "?"
-   ],
-   [
-    5.36,
-    5.48,
-    "Et"
-   ],
-   [
-    5.66,
-    6.06,
-    "numéro"
-   ],
-   [
-    6.22,
-    6.36,
-    "un,"
-   ],
-   [
-    7.02,
-    7.42,
-    "l'ennemi"
-   ],
-   [
-    7.5,
-    7.9,
-    "public"
-   ],
-   [
-    8.02,
-    8.4,
-    "numéro"
-   ],
-   [
-    8.5,
-    8.6,
-    "un,"
-   ],
-   [
-    9.22,
-    9.32,
-    "je"
-   ],
-   [
-    9.36,
-    9.46,
-    "vous"
-   ],
-   [
-    9.5,
-    10.22,
-    "présente"
-   ],
-   [
-    11.56,
-    12.1,
-    "Mireille."
-   ],
-   [
-    13.32,
-    13.74,
-    "Mireille"
-   ],
-   [
-    13.76,
-    13.76,
-    "?"
-   ],
-   [
-    15.06,
-    15.16,
-    "Elle"
-   ],
-   [
-    15.2,
-    15.26,
-    "est"
-   ],
-   [
-    15.3,
-    15.48,
-    "là"
-   ],
-   [
-    15.52,
-    15.76,
-    "quelque"
-   ],
-   [
-    15.86,
-    16.18,
-    "part."
-   ],
-   [
-    17.44,
-    17.82,
-    "Mireille"
-   ],
-   [
-    17.84,
-    17.94,
-    "est"
-   ],
-   [
-    17.98,
-    18.16,
-    "une"
-   ],
-   [
-    18.22,
-    18.56,
-    "pieuvre"
-   ],
-   [
-    18.7,
-    19.34,
-    "mimétique."
-   ],
-   [
-    20.24,
-    20.38,
-    "Elle"
-   ],
-   [
-    20.42,
-    20.5,
-    "vit"
-   ],
-   [
-    20.54,
-    20.64,
-    "dans"
-   ],
-   [
-    20.66,
-    20.76,
-    "les"
-   ],
-   [
-    20.82,
-    21.0,
-    "fonds"
-   ],
-   [
-    21.06,
-    21.4,
-    "sableux"
-   ],
-   [
-    21.44,
-    22.1,
-    "d'Indonésie"
-   ],
-   [
-    22.8,
-    22.88,
-    "et"
-   ],
-   [
-    22.9,
-    22.98,
+    1.56,
+    1.72,
     "on"
    ],
    [
-    23.0,
-    23.08,
+    1.84,
+    2.02,
+    "sait"
+   ],
+   [
+    2.06,
+    2.2,
+    "qu'elle"
+   ],
+   [
+    2.22,
+    2.26,
+    "est"
+   ],
+   [
+    2.3,
+    2.42,
+    "dans"
+   ],
+   [
+    2.46,
+    2.56,
+    "ce"
+   ],
+   [
+    2.62,
+    2.92,
+    "plan."
+   ],
+   [
+    4.12,
+    4.32,
+    "Ce"
+   ],
+   [
+    4.38,
+    4.68,
+    "caillou"
+   ],
+   [
+    4.68,
+    4.68,
+    "?"
+   ],
+   [
+    5.52,
+    5.74,
+    "Non."
+   ],
+   [
+    6.38,
+    6.58,
+    "Ce"
+   ],
+   [
+    6.64,
+    6.98,
+    "poisson"
+   ],
+   [
+    7.0,
+    7.0,
+    "?"
+   ],
+   [
+    8.38,
+    9.12,
+    "Peut-être."
+   ],
+   [
+    10.16,
+    10.38,
+    "Et"
+   ],
+   [
+    10.52,
+    11.0,
+    "numéro"
+   ],
+   [
+    11.1,
+    11.2,
+    "un,"
+   ],
+   [
+    11.98,
+    12.38,
+    "l'ennemi"
+   ],
+   [
+    12.44,
+    12.92,
+    "public"
+   ],
+   [
+    13.04,
+    13.46,
+    "numéro"
+   ],
+   [
+    13.58,
+    13.72,
+    "un,"
+   ],
+   [
+    14.52,
+    14.62,
+    "je"
+   ],
+   [
+    14.66,
+    14.76,
+    "vous"
+   ],
+   [
+    14.78,
+    15.44,
+    "présente"
+   ],
+   [
+    17.04,
+    17.58,
+    "Mireille."
+   ],
+   [
+    18.74,
+    19.18,
+    "Mireille"
+   ],
+   [
+    19.2,
+    19.2,
+    "?"
+   ],
+   [
+    20.26,
+    20.34,
+    "Elle"
+   ],
+   [
+    20.36,
+    20.44,
+    "est"
+   ],
+   [
+    20.48,
+    20.64,
+    "là,"
+   ],
+   [
+    20.74,
+    21.0,
+    "quelque"
+   ],
+   [
+    21.06,
+    21.38,
+    "part."
+   ],
+   [
+    22.56,
+    23.04,
+    "Mireille"
+   ],
+   [
+    23.1,
+    23.22,
+    "est"
+   ],
+   [
+    23.28,
+    23.4,
+    "une"
+   ],
+   [
+    23.46,
+    23.76,
+    "pieuvre"
+   ],
+   [
+    23.9,
+    24.5,
+    "mimétique."
+   ],
+   [
+    25.36,
+    25.52,
+    "Elle"
+   ],
+   [
+    25.56,
+    25.68,
+    "vit"
+   ],
+   [
+    25.72,
+    25.8,
+    "dans"
+   ],
+   [
+    25.84,
+    25.96,
+    "les"
+   ],
+   [
+    26.02,
+    26.18,
+    "fonds"
+   ],
+   [
+    26.26,
+    26.6,
+    "sableux"
+   ],
+   [
+    26.64,
+    27.28,
+    "d'Indonésie"
+   ],
+   [
+    28.0,
+    28.1,
+    "et"
+   ],
+   [
+    28.14,
+    28.2,
+    "on"
+   ],
+   [
+    28.24,
+    28.28,
     "ne"
    ],
    [
-    23.12,
-    23.18,
+    28.32,
+    28.4,
     "l'a"
    ],
    [
-    23.22,
-    23.72,
+    28.44,
+    28.94,
     "découverte"
    ],
    [
-    23.78,
-    23.98,
+    28.98,
+    29.16,
     "qu'en"
    ],
    [
-    24.04,
-    25.32,
+    29.24,
+    30.62,
     "1998."
    ],
    [
-    26.28,
-    26.68,
+    31.86,
+    32.299,
     "Normal,"
    ],
    [
-    27.38,
-    27.52,
+    33.0,
+    33.2,
     "elle"
    ],
    [
-    27.58,
-    27.76,
+    33.26,
+    33.48,
     "passe"
    ],
    [
-    27.8,
-    27.94,
+    33.56,
+    33.68,
     "sa"
    ],
    [
-    27.98,
-    28.12,
+    33.72,
+    34.06,
     "vie"
    ],
    [
-    28.18,
-    28.24,
+    34.14,
+    34.2,
     "à"
    ],
    [
-    28.28,
-    28.38,
+    34.24,
+    34.34,
     "se"
    ],
    [
-    28.44,
-    28.6,
+    34.4,
+    34.54,
     "faire"
    ],
    [
-    28.64,
-    28.98,
+    34.6,
+    34.88,
     "passer"
    ],
    [
-    29.02,
-    29.16,
+    34.92,
+    35.02,
     "pour"
    ],
    [
-    29.2,
-    29.48,
+    35.06,
+    35.34,
     "quelqu'un"
    ],
    [
-    29.52,
-    29.78,
+    35.36,
+    35.66,
     "d'autre."
    ]
   ],
-  "score": 0.969,
-  "transcription": "Mireille ? Qu'est-ce que tu fais ? Tu essaies des costumes ? Et numéro un, l'ennemi public numéro un, je vous présente Mireille. Mireille ? Elle est là quelque part. Mireille est une pieuvre mimétique. Elle vit dans les fonds sableux d'Indonésie et on ne l'a découverte qu'en 1998. Normal, elle passe sa vie à se faire passer pour quelqu'un d'autre.",
+  "score": 0.972,
+  "transcription": "On cherche Mireille, on sait qu'elle est dans ce plan. Ce caillou ? Non. Ce poisson ? Peut-être. Et numéro un, l'ennemi public numéro un, je vous présente Mireille. Mireille ? Elle est là, quelque part. Mireille est une pieuvre mimétique. Elle vit dans les fonds sableux d'Indonésie et on ne l'a découverte qu'en 1998. Normal, elle passe sa vie à se faire passer pour quelqu'un d'autre.",
   "evenements": []
  },
  "s1_01": {
