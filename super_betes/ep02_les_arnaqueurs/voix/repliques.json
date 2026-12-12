@@ -3753,148 +3753,243 @@
  "s4_00": {
   "id": "s4_00",
   "section": "s4",
-  "texte": "[warmly] Numéro quatre. Je vous présente Vanessa. … Vanessa est une luciole. Un petit insecte dont le ventre s'allume la nuit. [amused] C'est mignon. C'est poétique. C'est… un piège.",
+  "texte": "[surprised] Vanessa ? Mais qu'est-ce que tu fais ? … Tu clignotes en dansant ? [deadpan] Ça ne présage rien de bon. [warmly] Numéro quatre. Je vous présente Vanessa. … Vanessa est une luciole. Un petit insecte dont le ventre s'allume la nuit. [amused] C'est mignon. C'est poétique. C'est… un piège.",
   "fichier": "s4_00.mp3",
-  "duree": 16.379,
+  "duree": 22.544,
   "mots": [
    [
-    0.06,
-    0.36,
-    "Numéro"
-   ],
-   [
-    0.46,
-    0.8,
-    "quatre"
-   ],
-   [
-    0.8,
-    0.8,
-    ":"
-   ],
-   [
-    1.36,
-    1.44,
-    "je"
-   ],
-   [
-    1.5,
-    1.6,
-    "vous"
-   ],
-   [
-    1.64,
-    2.12,
-    "présente"
-   ],
-   [
-    2.44,
-    2.92,
-    "Vanessa."
-   ],
-   [
-    3.88,
-    4.4,
+    0.2,
+    0.72,
     "Vanessa"
    ],
    [
-    4.72,
-    4.86,
+    0.74,
+    0.74,
+    "?"
+   ],
+   [
+    1.44,
+    1.56,
+    "Mais"
+   ],
+   [
+    1.6,
+    1.82,
+    "qu'est-ce"
+   ],
+   [
+    1.86,
+    1.92,
+    "que"
+   ],
+   [
+    1.96,
+    2.04,
+    "tu"
+   ],
+   [
+    2.14,
+    2.32,
+    "fais"
+   ],
+   [
+    2.32,
+    2.32,
+    "?"
+   ],
+   [
+    3.2,
+    3.28,
+    "Tu"
+   ],
+   [
+    3.44,
+    3.96,
+    "clignotes"
+   ],
+   [
+    3.98,
+    4.059,
+    "en"
+   ],
+   [
+    4.1,
+    4.5,
+    "dansant"
+   ],
+   [
+    4.54,
+    4.54,
+    "?"
+   ],
+   [
+    5.6,
+    5.7,
+    "Ça"
+   ],
+   [
+    5.76,
+    5.82,
+    "ne"
+   ],
+   [
+    5.86,
+    6.26,
+    "présage"
+   ],
+   [
+    6.38,
+    6.6,
+    "rien"
+   ],
+   [
+    6.64,
+    6.7,
+    "de"
+   ],
+   [
+    6.78,
+    7.04,
+    "bon."
+   ],
+   [
+    8.46,
+    8.76,
+    "Numéro"
+   ],
+   [
+    8.82,
+    9.1,
+    "quatre"
+   ],
+   [
+    9.12,
+    9.12,
+    ":"
+   ],
+   [
+    9.86,
+    9.94,
+    "je"
+   ],
+   [
+    9.98,
+    10.06,
+    "vous"
+   ],
+   [
+    10.1,
+    10.48,
+    "présente"
+   ],
+   [
+    10.68,
+    11.22,
+    "Vanessa."
+   ],
+   [
+    12.32,
+    12.66,
+    "Vanessa"
+   ],
+   [
+    12.7,
+    12.78,
     "est"
    ],
    [
-    4.92,
-    5.12,
+    12.82,
+    12.94,
     "une"
    ],
    [
-    5.2,
-    5.86,
+    13.0,
+    13.5,
     "luciole,"
    ],
    [
-    6.74,
-    6.86,
+    14.3,
+    14.38,
     "un"
    ],
    [
-    6.98,
-    7.24,
+    14.46,
+    14.7,
     "petit"
    ],
    [
-    7.28,
-    7.76,
+    14.76,
+    15.2,
     "insecte"
    ],
    [
-    8.06,
-    8.16,
+    15.34,
+    15.46,
     "dont"
    ],
    [
-    8.22,
-    8.3,
+    15.5,
+    15.58,
     "le"
    ],
    [
-    8.4,
-    8.7,
+    15.68,
+    16.079,
     "ventre"
    ],
    [
-    8.96,
-    9.36,
+    16.16,
+    16.56,
     "s'allume"
    ],
    [
-    9.4,
-    9.48,
+    16.62,
+    16.68,
     "la"
    ],
    [
-    9.54,
-    9.8,
+    16.76,
+    16.96,
     "nuit."
    ],
    [
-    10.56,
-    10.68,
+    18.04,
+    18.16,
     "C'est"
    ],
    [
-    10.72,
-    11.02,
+    18.2,
+    18.48,
     "mignon,"
    ],
    [
-    11.84,
-    11.98,
+    19.28,
+    19.4,
     "c'est"
    ],
    [
-    12.02,
-    12.48,
+    19.44,
+    19.86,
     "poétique,"
    ],
    [
-    13.48,
-    13.92,
+    20.86,
+    21.14,
     "c'est"
    ],
    [
-    14.54,
-    14.66,
+    21.96,
+    22.04,
     "un"
    ],
    [
-    14.74,
-    15.38,
+    22.1,
+    22.46,
     "piège."
    ]
   ],
   "score": 1.0,
-  "transcription": "Numéro quatre : je vous présente Vanessa. Vanessa est une luciole, un petit insecte dont le ventre s'allume la nuit. C'est mignon, c'est poétique, c'est un piège.",
+  "transcription": "Vanessa ? Mais qu'est-ce que tu fais ? Tu clignotes en dansant ? Ça ne présage rien de bon. Numéro quatre : je vous présente Vanessa. Vanessa est une luciole, un petit insecte dont le ventre s'allume la nuit. C'est mignon, c'est poétique, c'est un piège.",
   "evenements": []
  },
  "s4_01": {
@@ -5084,173 +5179,233 @@
  "s3_00": {
   "id": "s3_00",
   "section": "s3",
-  "texte": "[amused] Numéro trois. Je vous présente Jessica. … Ah non, pardon, ça, c'est une fleur. [deadpan] … Non. En fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
+  "texte": "[confused] Jessica ? Qu'est-ce que tu fais ? … Tu fais encore la fleur ? [amused] Numéro trois. Je vous présente Jessica. … Ah non, pardon, ça, c'est une fleur. [deadpan] … Non. En fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
   "fichier": "s3_00.mp3",
-  "duree": 13.244,
+  "duree": 19.409,
   "mots": [
    [
-    0.12,
-    0.52,
-    "Numéro"
+    0.24,
+    0.72,
+    "Jessica,"
    ],
    [
-    0.6,
-    0.88,
-    "trois."
-   ],
-   [
-    1.54,
     1.62,
-    "Je"
-   ],
-   [
-    1.66,
     1.76,
-    "vous"
+    "qu'est-ce"
    ],
    [
     1.78,
-    2.2,
-    "présente"
+    1.86,
+    "que"
    ],
    [
-    2.46,
-    2.98,
-    "Jessica."
+    1.9,
+    2.0,
+    "tu"
    ],
    [
-    3.6,
-    3.66,
-    "Ah"
+    2.1,
+    2.28,
+    "fais"
    ],
    [
+    2.3,
+    2.3,
+    "?"
+   ],
+   [
+    3.22,
+    3.3,
+    "Tu"
+   ],
+   [
+    3.36,
+    3.46,
+    "fais"
+   ],
+   [
+    3.48,
     3.7,
-    3.8,
-    "non,"
+    "encore"
+   ],
+   [
+    3.74,
+    3.84,
+    "la"
    ],
    [
     3.88,
     4.16,
-    "pardon,"
+    "fleur"
    ],
    [
-    4.3,
-    4.36,
-    "ça,"
+    4.18,
+    4.18,
+    "?"
    ],
    [
-    4.44,
-    4.52,
-    "c'est"
+    5.38,
+    5.64,
+    "Numéro"
    ],
    [
-    4.52,
-    4.64,
-    "une"
-   ],
-   [
-    4.68,
-    4.96,
-    "fleur."
-   ],
-   [
+    5.7,
     5.92,
-    6.04,
-    "Non,"
+    "trois,"
    ],
    [
-    6.3,
-    6.36,
-    "en"
-   ],
-   [
+    6.34,
     6.44,
-    6.62,
-    "fait,"
+    "je"
    ],
    [
-    6.88,
-    7.04,
-    "c'est"
+    6.46,
+    6.56,
+    "vous"
    ],
    [
-    7.12,
-    7.3,
-    "bien"
+    6.58,
+    6.96,
+    "présente"
    ],
    [
-    7.34,
-    7.82,
+    7.16,
+    7.64,
     "Jessica."
    ],
    [
-    8.7,
-    9.12,
-    "Jessica"
+    7.94,
+    7.98,
+    "Ah"
    ],
    [
-    9.28,
-    9.42,
-    "est"
+    8.02,
+    8.1,
+    "non,"
    ],
    [
-    9.46,
-    9.58,
+    8.16,
+    8.4,
+    "pardon,"
+   ],
+   [
+    8.76,
+    8.84,
+    "ça,"
+   ],
+   [
+    8.9,
+    9.04,
+    "c'est"
+   ],
+   [
+    9.08,
+    9.2,
     "une"
    ],
    [
-    9.64,
-    9.88,
-    "mante"
+    9.24,
+    9.5,
+    "fleur."
    ],
    [
-    10.04,
     10.54,
-    "orchidée."
+    10.74,
+    "Non,"
+   ],
+   [
+    11.16,
+    11.24,
+    "en"
    ],
    [
     11.3,
-    11.42,
-    "Elle"
-   ],
-   [
-    11.46,
-    11.58,
-    "vit"
-   ],
-   [
-    11.62,
-    11.7,
-    "dans"
-   ],
-   [
-    11.72,
-    11.82,
-    "les"
-   ],
-   [
-    11.88,
-    12.16,
-    "forêts"
+    11.54,
+    "fait,"
    ],
    [
     12.18,
-    12.46,
+    12.34,
+    "c'est"
+   ],
+   [
+    12.4,
+    12.66,
+    "bien"
+   ],
+   [
+    12.74,
+    13.26,
+    "Jessica."
+   ],
+   [
+    14.18,
+    14.66,
+    "Jessica"
+   ],
+   [
+    14.92,
+    15.02,
+    "est"
+   ],
+   [
+    15.08,
+    15.22,
+    "une"
+   ],
+   [
+    15.28,
+    15.62,
+    "mante"
+   ],
+   [
+    15.7,
+    16.18,
+    "orchidée."
+   ],
+   [
+    17.28,
+    17.44,
+    "Elle"
+   ],
+   [
+    17.48,
+    17.6,
+    "vit"
+   ],
+   [
+    17.64,
+    17.74,
+    "dans"
+   ],
+   [
+    17.76,
+    17.88,
+    "les"
+   ],
+   [
+    17.96,
+    18.26,
+    "forêts"
+   ],
+   [
+    18.28,
+    18.58,
     "d'Asie"
    ],
    [
-    12.5,
-    12.58,
+    18.64,
+    18.72,
     "du"
    ],
    [
-    12.64,
-    13.12,
+    18.78,
+    19.32,
     "Sud-Est."
    ]
   ],
   "score": 1.0,
-  "transcription": "Numéro trois. Je vous présente Jessica. Ah non, pardon, ça, c'est une fleur. Non, en fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
+  "transcription": "Jessica, qu'est-ce que tu fais ? Tu fais encore la fleur ? Numéro trois, je vous présente Jessica. Ah non, pardon, ça, c'est une fleur. Non, en fait, c'est bien Jessica. Jessica est une mante orchidée. Elle vit dans les forêts d'Asie du Sud-Est.",
   "evenements": []
  },
  "s3_01": {
