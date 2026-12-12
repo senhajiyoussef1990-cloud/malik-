@@ -38,19 +38,56 @@ import textes_saison1
 TOUS.update(textes_saison1.TOUS)
 EPISODE, SHORTS = TOUS[nom]
 
+# Montage « accroche » : chaque Short enchaîne des phrases choisies dans l'épisode (réplique, 1re phrase, dernière phrase),
+# pas forcément à la suite : l'accroche la plus forte d'abord, puis la présentation de l'animal, puis la chute.
+SEGMENTS = {
+    "gilbert_fait_le_mort": [["s6_02", 2, 4], ["s6_00", 1, 2], ["s6_02", 5, 6], ["s6_03", 1, 2], ["s6_04", 1, 1], ["s6_05", 2, 3]],
+    "vanessa_femme_fatale": [["s4_00", 1, 2], ["s4_01", 0, 0], ["s4_03", 0, 4], ["s4_04", 0, 2]],
+    "mireille_mille_visages": [["s1_00", 3, 3], ["s1_00", 5, 5], ["s1_02", 1, 7], ["s1_03", 2, 3], ["s1_04", 2, 2]],
+    "roger_six_autobus": [["s3_03", 3, 4], ["s3_00", 3, 5], ["s3_03", 1, 2], ["s3_04", 0, 2]],
+    "mimi_bat_roger": [["s2_00", 1, 9], ["s2_02", 0, 2], ["s2_05", 2, 3]],
+    "rocky_poing_80kmh": [["s1_00", 2, 2], ["s1_01", 3, 4], ["s1_02", 2, 3], ["s1_03", 1, 2], ["s1_03", 4, 4], ["s1_04", 0, 1]],
+    "herve_artiste": [["s1_02", 1, 2], ["s1_00", 2, 2], ["s1_01", 0, 0], ["s1_01", 2, 4], ["s1_02", 0, 0], ["s1_05", 3, 3]],
+    "didier_vu_espace": [["s6_04", 1, 2], ["s6_01", 0, 2], ["s6_02", 0, 5]],
+    "thierry_garconniere": [["s2_01", 3, 3], ["s2_00", 1, 1], ["s2_02", 0, 1], ["s2_03", 1, 1], ["s2_04", 1, 2], ["s2_05", 4, 4]],
+    "dorothee_mortelle": [["s1_02", 1, 1], ["s1_00", 2, 2], ["s1_01", 0, 5], ["s1_02", 2, 4]],
+    "bertrand_crapaud": [["s3_00", 5, 5], ["s3_01", 3, 3], ["s3_02", 0, 0], ["s3_03", 1, 5], ["s3_04", 0, 3]],
+    "laurent_coude": [["s6_01", 0, 4], ["s6_02", 1, 4], ["s6_02", 5, 7]],
+}
+
 # minutage absolu de chaque réplique : celui du rendu (anim/travail/tl_<ep>.json, écrit par rendu_episode.js)
 TL = json.load(open(os.path.join(RACINE, "anim", "travail", f"tl_{nom}.json")))["R"]
 R = {k: v["t"] for k, v in TL.items()}
+
+def phrases(rid):
+    m = TL[rid]["mots"]; out, cur = [], []
+    for i, w in enumerate(m):
+        cur.append(i)
+        if w[2][-1] in ".!?…" or i == len(m) - 1: out.append(cur); cur = []
+    return out
+
+def morceaux(sh):
+    """[(début absolu, fin absolue, mots de la tranche)] : répliques entières, ou phrases choisies (SEGMENTS)."""
+    if sh["id"] not in SEGMENTS:
+        debut = R[sh["repliques"][0]] - .35; dern = sh["repliques"][-1]; fin = R[dern] + TL[dern]["d"] + .45
+        return [(debut, fin, [[R[r] + a, R[r] + b, m] for r in sh["repliques"] for a, b, m in TL[r]["mots"]])]
+    out = []
+    for rid, p0, p1 in SEGMENTS[sh["id"]]:
+        ph = phrases(rid); idx = [i for p in ph[p0:p1 + 1] for i in p]; m = TL[rid]["mots"]
+        a = R[rid] + m[idx[0]][0] - .2; b = R[rid] + m[idx[-1]][1] + .35
+        if idx[-1] + 1 < len(m): b = min(b, R[rid] + m[idx[-1] + 1][0] - .05)
+        out.append((a, b, [[R[rid] + m[i][0], R[rid] + m[i][1], m[i][2]] for i in idx]))
+    return out
 
 def ass_temps(x):
     x = max(0, x); h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60
     return f"{h}:{m:02d}:{s:05.2f}"
 
-def sous_titres(sh, debut, fin, fichier):
+def sous_titres(morc, fin, fichier):
     """Sous-titres façon karaoké : 3 mots max par bloc, le mot prononcé en jaune et un peu plus gros."""
-    mots = []
-    for r in sh["repliques"]:
-        for a, b, m in TL[r]["mots"]: mots.append([R[r] + a - debut, R[r] + b - debut, m])
+    mots, t0, debut = [], 0, 0
+    for a, b, ms in morc:
+        mots += [[x - a + t0, y - a + t0, m] for x, y, m in ms]; t0 += b - a
     blocs, cur = [], []
     for w in mots:
         cur.append(w)
@@ -81,25 +118,28 @@ json.dump([{"id": s["id"], "titre": s["titre"], "sous": s["sous"], "episode": EP
 subprocess.run(["node", os.path.join(RACINE, "anim", "habillage_short.js"), os.path.join(TRAVAIL, "spec.json"), TRAVAIL], check=True)
 
 for sh in SHORTS:
-    debut = R[sh["repliques"][0]] - .35
-    dern = sh["repliques"][-1]; fin = R[dern] + TL[dern]["d"] + .45
-    d = fin - debut; ass = os.path.join(TRAVAIL, sh["id"] + ".ass"); sous_titres(sh, debut, fin, ass)
+    morc = morceaux(sh); n = len(morc)
+    d = sum(b - a for a, b, _ in morc); ass = os.path.join(TRAVAIL, sh["id"] + ".ass"); sous_titres(morc, d, ass)
     tit, carte = os.path.join(TRAVAIL, f"titre_{sh['id']}.png"), os.path.join(TRAVAIL, f"fin_{sh['id']}.png")
     sortie = os.path.join(SORTIE, f"short_{sh['id']}.mp4")
+    entrees = []
+    for a, b, _ in morc: entrees += ["-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", VIDEO]
+    raccord = "".join(f"[{i}:v]setpts=PTS-STARTPTS[v{i}];[{i}:a]asetpts=PTS-STARTPTS,afade=in:d=0.04,afade=out:st={morc[i][1] - morc[i][0] - .06:.3f}:d=0.06[a{i}];" for i in range(n)) \
+        + "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[cv][ca];"
     filtre = (
-        f"[0:v]tpad=stop_mode=clone:stop_duration={FIN},split[a][b];"
+        raccord + f"[cv]tpad=stop_mode=clone:stop_duration={FIN},split[a][b];"
         "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=28,eq=brightness=-0.18:saturation=1.2[fond];"
         + ("[b]scale=1080:608[img];[fond][img]overlay=0:625[v1];" if sh.get("plein") else  # scène large : image entière
            "[b]crop=1500:1080:210:0,scale=1080:778[img];[fond][img]overlay=0:540[v1];") +
-        f"[v1][1:v]overlay=0:0:enable='lt(t,{d:.2f})'[v2];"
+        f"[v1][{n}:v]overlay=0:0:enable='lt(t,{d:.2f})'[v2];"
         f"[v2]ass={ass}:fontsdir=/usr/share/fonts[v3];"
-        f"[2:v]format=rgba,fade=in:st=0:d=0.3:alpha=1,setpts=PTS+{d:.2f}/TB[carte];"
+        f"[{n + 1}:v]format=rgba,fade=in:st=0:d=0.3:alpha=1,setpts=PTS+{d:.2f}/TB[carte];"
         f"[v3][carte]overlay=0:0:enable='gte(t,{d:.2f})'[v];"
-        f"[0:a]afade=out:st={d - .4:.2f}:d=0.4,apad=pad_dur={FIN}[aud]"
+        f"[ca]afade=out:st={d - .4:.2f}:d=0.4,apad=pad_dur={FIN}[aud]"
     )
-    subprocess.run(["ffmpeg", "-v", "warning", "-y", "-ss", f"{debut:.3f}", "-t", f"{d:.3f}", "-i", VIDEO,
+    subprocess.run(["ffmpeg", "-v", "warning", "-y", *entrees,
                     "-loop", "1", "-t", f"{d + FIN:.2f}", "-i", tit, "-loop", "1", "-t", f"{FIN:.2f}", "-i", carte,
                     "-filter_complex", filtre, "-map", "[v]", "-map", "[aud]", "-t", f"{d + FIN:.2f}",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", sortie], check=True)
-    print(f"{sortie}  {d + FIN:.1f} s")
+    print(f"{sortie}  {d + FIN:.1f} s  ({n} extraits)")
