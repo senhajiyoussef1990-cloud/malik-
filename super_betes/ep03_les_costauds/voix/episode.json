@@ -457,233 +457,318 @@
   "s6_00": {
    "id": "s6_00",
    "section": "s6",
-   "texte": "[amused] Numéro six. Je vous présente Ginette. … Ginette est une puce. Elle vit sur un chat. Elle mesure deux ou trois millimètres. [deadpan] Et elle n'a pas d'ailes. Ce qui, quand on habite sur un animal qui bouge tout le temps, est un vrai problème.",
+   "texte": "[surprised] Ginette ? Mais qu'est-ce que tu fais ? … Tu ne peux pas rester en place deux secondes ? [amused] Numéro six. Je vous présente Ginette. … Ginette est une puce. Elle vit sur un chat. Elle mesure deux ou trois millimètres. [deadpan] Et elle n'a pas d'ailes. Ce qui, quand on habite sur un animal qui bouge tout le temps, est un vrai problème.",
    "fichier": "s6_00.mp3",
-   "duree": 14.89,
+   "duree": 24.633,
    "mots": [
     [
-     0.06,
-     0.36,
-     "Numéro"
+     0.2,
+     0.66,
+     "Ginette"
     ],
     [
-     0.46,
-     0.76,
-     "6"
-    ],
-    [
-     0.78,
-     0.78,
-     ":"
-    ],
-    [
-     1.26,
-     1.34,
-     "je"
+     0.68,
+     0.68,
+     "?"
     ],
     [
      1.38,
      1.48,
-     "vous"
+     "Mais"
     ],
     [
-     1.52,
-     1.9,
-     "présente"
+     1.5,
+     1.66,
+     "qu'est-ce"
     ],
     [
-     1.98,
-     2.5,
-     "Ginette."
+     1.68,
+     1.74,
+     "que"
     ],
     [
-     3.22,
-     3.6,
-     "Ginette"
+     1.78,
+     1.88,
+     "tu"
     ],
     [
-     3.7,
-     3.82,
-     "est"
+     1.96,
+     2.1,
+     "fais"
     ],
     [
-     3.86,
-     3.98,
-     "une"
+     2.12,
+     2.12,
+     "?"
     ],
     [
-     4.059,
-     4.42,
-     "puce."
+     3.0,
+     3.06,
+     "Tu"
     ],
     [
-     5.0,
-     5.14,
-     "Elle"
+     3.1,
+     3.16,
+     "ne"
     ],
     [
-     5.18,
-     5.3,
-     "vit"
+     3.18,
+     3.28,
+     "peux"
     ],
     [
-     5.38,
-     5.5,
-     "sur"
-    ],
-    [
-     5.54,
-     5.66,
-     "un"
-    ],
-    [
-     5.76,
-     5.98,
-     "chat."
-    ],
-    [
-     6.56,
-     6.68,
-     "Elle"
-    ],
-    [
-     6.72,
-     7.1,
-     "mesure"
-    ],
-    [
-     7.36,
-     7.54,
-     "2"
-    ],
-    [
-     7.68,
-     7.74,
-     "ou"
-    ],
-    [
-     7.86,
-     8.119,
-     "3"
-    ],
-    [
-     8.16,
-     8.76,
-     "millimètres"
-    ],
-    [
-     9.5,
-     9.6,
-     "et"
-    ],
-    [
-     9.64,
-     9.78,
-     "elle"
-    ],
-    [
-     9.82,
-     9.9,
-     "n'a"
-    ],
-    [
-     9.94,
-     10.06,
+     3.32,
+     3.4,
      "pas"
     ],
     [
-     10.08,
-     10.34,
-     "d'ailes,"
+     3.44,
+     3.68,
+     "rester"
     ],
     [
-     10.94,
-     11.02,
-     "ce"
+     3.7,
+     3.78,
+     "en"
     ],
     [
-     11.1,
-     11.2,
-     "qui,"
+     3.82,
+     4.08,
+     "place"
     ],
     [
-     11.3,
-     11.5,
-     "quand"
+     4.14,
+     4.24,
+     "deux"
     ],
     [
-     11.54,
-     11.62,
-     "on"
+     4.3,
+     4.68,
+     "secondes"
     ],
     [
-     11.66,
-     11.9,
-     "habite"
+     4.7,
+     4.7,
+     "?"
     ],
     [
-     11.96,
-     12.08,
-     "sur"
+     6.36,
+     6.7,
+     "Numéro"
     ],
     [
-     12.12,
-     12.2,
-     "un"
+     6.76,
+     7.1,
+     "6."
     ],
     [
-     12.24,
-     12.56,
-     "animal"
+     7.96,
+     8.06,
+     "Je"
     ],
     [
-     12.6,
-     12.72,
-     "qui"
+     8.08,
+     8.18,
+     "vous"
     ],
     [
-     12.76,
-     12.96,
-     "bouge"
+     8.22,
+     8.64,
+     "présente"
     ],
     [
-     13.0,
-     13.14,
-     "tout"
+     8.94,
+     9.48,
+     "Ginette."
     ],
     [
-     13.14,
-     13.14,
-     "le"
+     10.84,
+     11.28,
+     "Ginette"
     ],
     [
-     13.22,
-     13.38,
-     "temps,"
-    ],
-    [
-     13.56,
-     13.72,
+     11.44,
+     11.56,
      "est"
     ],
     [
-     13.78,
-     13.92,
+     11.62,
+     11.8,
+     "une"
+    ],
+    [
+     11.86,
+     12.22,
+     "puce."
+    ],
+    [
+     13.08,
+     13.22,
+     "Elle"
+    ],
+    [
+     13.26,
+     13.36,
+     "vit"
+    ],
+    [
+     13.42,
+     13.54,
+     "sur"
+    ],
+    [
+     13.58,
+     13.68,
      "un"
     ],
     [
-     14.0,
-     14.22,
+     13.74,
+     13.98,
+     "chat."
+    ],
+    [
+     15.04,
+     15.16,
+     "Elle"
+    ],
+    [
+     15.2,
+     15.58,
+     "mesure"
+    ],
+    [
+     15.84,
+     16.079,
+     "deux"
+    ],
+    [
+     16.14,
+     16.2,
+     "ou"
+    ],
+    [
+     16.28,
+     16.48,
+     "trois"
+    ],
+    [
+     16.52,
+     17.02,
+     "millimètres"
+    ],
+    [
+     18.12,
+     18.2,
+     "et"
+    ],
+    [
+     18.24,
+     18.36,
+     "elle"
+    ],
+    [
+     18.38,
+     18.48,
+     "n'a"
+    ],
+    [
+     18.54,
+     18.66,
+     "pas"
+    ],
+    [
+     18.68,
+     18.98,
+     "d'ailes."
+    ],
+    [
+     19.94,
+     20.04,
+     "Ce"
+    ],
+    [
+     20.1,
+     20.2,
+     "qui,"
+    ],
+    [
+     20.4,
+     20.56,
+     "quand"
+    ],
+    [
+     20.6,
+     20.66,
+     "on"
+    ],
+    [
+     20.7,
+     20.96,
+     "habite"
+    ],
+    [
+     21.0,
+     21.14,
+     "sur"
+    ],
+    [
+     21.18,
+     21.26,
+     "un"
+    ],
+    [
+     21.32,
+     21.66,
+     "animal"
+    ],
+    [
+     21.7,
+     21.82,
+     "qui"
+    ],
+    [
+     21.88,
+     22.12,
+     "bouge"
+    ],
+    [
+     22.16,
+     22.26,
+     "tout"
+    ],
+    [
+     22.28,
+     22.34,
+     "le"
+    ],
+    [
+     22.4,
+     22.54,
+     "temps,"
+    ],
+    [
+     23.26,
+     23.38,
+     "est"
+    ],
+    [
+     23.44,
+     23.58,
+     "un"
+    ],
+    [
+     23.64,
+     23.86,
      "vrai"
     ],
     [
-     14.32,
-     14.8,
+     23.92,
+     24.48,
      "problème."
     ]
    ],
-   "score": 0.933,
-   "transcription": "Numéro 6 : je vous présente Ginette. Ginette est une puce. Elle vit sur un chat. Elle mesure 2 ou 3 millimètres et elle n'a pas d'ailes, ce qui, quand on habite sur un animal qui bouge tout le temps, est un vrai problème.",
+   "score": 0.984,
+   "transcription": "Ginette ? Mais qu'est-ce que tu fais ? Tu ne peux pas rester en place deux secondes ? Numéro 6. Je vous présente Ginette. Ginette est une puce. Elle vit sur un chat. Elle mesure deux ou trois millimètres et elle n'a pas d'ailes. Ce qui, quand on habite sur un animal qui bouge tout le temps, est un vrai problème.",
    "evenements": []
   },
   "s6_01": {
@@ -1749,223 +1834,293 @@
   "s5_00": {
    "id": "s5_00",
    "section": "s5",
-   "texte": "[amused] Numéro cinq. Je vous présente Fabrice. … Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme, avec des milliers de collègues. [deadpan] Fabrice travaille dans le transport. Sans camion. [sarcastic] Pas de permis, pas de pause déjeuner, et pas de syndicat.",
+   "texte": "[confused] Fabrice ? Qu'est-ce que tu fais ? … Tu montres tes muscles ? À qui ? [amused] Numéro cinq. Je vous présente Fabrice. … Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme, avec des milliers de collègues. [deadpan] Fabrice travaille dans le transport. Sans camion. [sarcastic] Pas de permis, pas de pause déjeuner, et pas de syndicat.",
    "fichier": "s5_00.mp3",
-   "duree": 17.868,
+   "duree": 27.402,
    "mots": [
     [
-     0.16,
-     0.52,
-     "Numéro"
+     0.14,
+     0.58,
+     "Fabrice,"
     ],
     [
-     0.62,
-     1.04,
-     "cinq."
+     1.6,
+     1.76,
+     "qu'est-ce"
     ],
     [
-     1.62,
-     1.7,
-     "Je"
+     1.78,
+     1.84,
+     "que"
     ],
     [
-     1.72,
-     1.82,
-     "vous"
+     1.88,
+     1.98,
+     "tu"
     ],
     [
-     1.86,
-     2.2,
-     "présente"
-    ],
-    [
+     2.08,
      2.26,
-     2.78,
-     "Fabrice."
+     "fais"
+    ],
+    [
+     2.28,
+     2.28,
+     "?"
+    ],
+    [
+     3.52,
+     3.68,
+     "Tu"
     ],
     [
      3.84,
-     4.38,
+     4.14,
+     "montres"
+    ],
+    [
+     4.18,
+     4.3,
+     "tes"
+    ],
+    [
+     4.34,
+     4.68,
+     "muscles"
+    ],
+    [
+     4.7,
+     4.7,
+     "?"
+    ],
+    [
+     5.48,
+     5.52,
+     "À"
+    ],
+    [
+     5.62,
+     5.78,
+     "qui"
+    ],
+    [
+     5.8,
+     5.8,
+     "?"
+    ],
+    [
+     6.94,
+     7.24,
+     "Numéro"
+    ],
+    [
+     7.32,
+     7.66,
+     "cinq."
+    ],
+    [
+     8.26,
+     8.34,
+     "Je"
+    ],
+    [
+     8.38,
+     8.48,
+     "vous"
+    ],
+    [
+     8.52,
+     8.92,
+     "présente"
+    ],
+    [
+     9.14,
+     9.66,
+     "Fabrice."
+    ],
+    [
+     10.96,
+     11.42,
      "Fabrice"
     ],
     [
-     4.44,
-     4.56,
+     11.64,
+     11.78,
      "est"
     ],
     [
-     4.6,
-     4.76,
+     11.82,
+     11.96,
      "une"
     ],
     [
-     4.86,
-     5.2,
+     12.14,
+     12.5,
      "fourmi."
     ],
     [
-     5.9,
-     6.02,
+     13.5,
+     13.64,
      "Il"
     ],
     [
-     6.06,
-     6.2,
+     13.68,
+     13.78,
      "vit"
     ],
     [
-     6.24,
-     6.38,
+     13.82,
+     13.96,
      "dans"
     ],
     [
-     6.42,
-     6.54,
+     14.0,
+     14.14,
      "une"
     ],
     [
-     6.6,
-     7.14,
+     14.18,
+     14.7,
      "fourmilière"
     ],
     [
-     7.18,
-     7.3,
+     14.74,
+     14.84,
      "en"
     ],
     [
-     7.38,
-     7.64,
+     14.9,
+     15.14,
      "forme"
     ],
     [
-     7.7,
-     7.78,
+     15.18,
+     15.26,
      "de"
     ],
     [
-     7.88,
-     8.2,
+     15.36,
+     15.68,
      "dôme"
     ],
     [
-     8.62,
-     8.84,
+     16.2,
+     16.4,
      "avec"
     ],
     [
-     8.88,
-     9.02,
+     16.46,
+     16.58,
      "des"
     ],
     [
-     9.1,
-     9.48,
+     16.66,
+     17.02,
      "milliers"
     ],
     [
-     9.52,
-     9.58,
+     17.06,
+     17.12,
      "de"
     ],
     [
-     9.64,
-     10.16,
+     17.2,
+     17.76,
      "collègues."
     ],
     [
-     11.02,
-     11.38,
+     19.06,
+     19.48,
      "Fabrice"
     ],
     [
-     11.42,
-     11.7,
+     19.52,
+     19.86,
      "travaille"
     ],
     [
-     11.74,
-     11.82,
+     19.9,
+     20.0,
      "dans"
     ],
     [
-     11.84,
-     11.9,
+     20.02,
+     20.06,
      "le"
     ],
     [
-     11.94,
-     12.56,
-     "transport,"
+     20.1,
+     20.72,
+     "transport."
     ],
     [
-     13.22,
-     13.36,
-     "sans"
+     21.88,
+     22.04,
+     "Sans"
     ],
     [
-     13.42,
-     13.72,
-     "camion,"
+     22.08,
+     22.42,
+     "camion."
     ],
     [
-     14.62,
-     14.7,
-     "pas"
+     23.72,
+     23.82,
+     "Pas"
     ],
     [
-     14.74,
-     14.78,
+     23.86,
+     23.9,
      "de"
     ],
     [
-     14.82,
-     15.14,
+     23.96,
+     24.34,
      "permis,"
     ],
     [
-     15.6,
-     15.68,
+     24.72,
+     24.82,
      "pas"
     ],
     [
-     15.72,
-     15.76,
+     24.86,
+     24.92,
      "de"
     ],
     [
-     15.8,
-     15.96,
+     24.96,
+     25.14,
      "pause"
     ],
     [
-     16.0,
-     16.4,
+     25.18,
+     25.62,
      "déjeuner"
     ],
     [
-     16.9,
-     17.06,
+     26.34,
+     26.54,
      "et"
     ],
     [
-     17.12,
-     17.2,
+     26.6,
+     26.68,
      "pas"
     ],
     [
-     17.24,
-     17.28,
+     26.72,
+     26.78,
      "de"
     ],
     [
-     17.34,
-     17.78,
+     26.84,
+     27.34,
      "syndicat."
     ]
    ],
    "score": 1.0,
-   "transcription": "Numéro cinq. Je vous présente Fabrice. Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme avec des milliers de collègues. Fabrice travaille dans le transport, sans camion, pas de permis, pas de pause déjeuner et pas de syndicat.",
+   "transcription": "Fabrice, qu'est-ce que tu fais ? Tu montres tes muscles ? À qui ? Numéro cinq. Je vous présente Fabrice. Fabrice est une fourmi. Il vit dans une fourmilière en forme de dôme avec des milliers de collègues. Fabrice travaille dans le transport. Sans camion. Pas de permis, pas de pause déjeuner et pas de syndicat.",
    "evenements": []
   },
   "s5_01": {
@@ -3016,268 +3171,338 @@
   "s4_00": {
    "id": "s4_00",
    "section": "s4",
-   "texte": "[amused] Numéro quatre. Je vous présente Bruno. … Bruno est un crocodile marin. Le plus grand reptile vivant de la planète. [deadpan] Les gros mâles dépassent cinq mètres. Et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Point. [deadpan] Bruno ne fait pas de régime. Les régimes ont peur de lui.",
+   "texte": "[whispers] Bruno ? … Tu dors ? [deadpan] Avec les yeux à moitié ouverts. Ça ne rassure personne. [amused] Numéro quatre. Je vous présente Bruno. … Bruno est un crocodile marin. Le plus grand reptile vivant de la planète. [deadpan] Les gros mâles dépassent cinq mètres. Et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Point. [deadpan] Bruno ne fait pas de régime. Les régimes ont peur de lui.",
    "fichier": "s4_00.mp3",
-   "duree": 24.216,
+   "duree": 31.843,
    "mots": [
     [
-     0.24,
-     0.58,
-     "Numéro"
+     0.06,
+     0.38,
+     "Bruno,"
     ],
     [
-     0.66,
-     1.08,
-     "quatre."
+     1.66,
+     1.76,
+     "tu"
     ],
     [
-     1.94,
-     2.02,
-     "Je"
+     1.8,
+     2.08,
+     "dors"
     ],
     [
-     2.06,
-     2.14,
-     "vous"
+     2.1,
+     2.1,
+     "?"
     ],
     [
-     2.16,
-     2.5,
-     "présente"
+     3.3,
+     3.48,
+     "Avec"
     ],
     [
-     2.6,
-     3.0,
-     "Bruno."
+     3.54,
+     3.66,
+     "les"
     ],
     [
-     3.74,
-     4.26,
-     "Bruno"
+     3.68,
+     3.8,
+     "yeux"
     ],
     [
-     4.32,
-     4.44,
-     "est"
+     3.86,
+     3.9,
+     "à"
     ],
     [
-     4.48,
-     4.58,
-     "un"
+     3.94,
+     4.2,
+     "moitié"
     ],
     [
+     4.22,
      4.62,
-     5.12,
-     "crocodile"
+     "ouverts,"
     ],
     [
-     5.2,
-     5.52,
-     "marin,"
+     5.28,
+     5.34,
+     "ça"
     ],
     [
-     6.36,
-     6.46,
-     "le"
-    ],
-    [
-     6.6,
-     6.78,
-     "plus"
-    ],
-    [
-     6.9,
-     7.26,
-     "grand"
-    ],
-    [
-     7.34,
-     7.82,
-     "reptile"
-    ],
-    [
-     7.88,
-     8.22,
-     "vivant"
-    ],
-    [
-     8.26,
-     8.32,
-     "de"
-    ],
-    [
-     8.36,
-     8.44,
-     "la"
-    ],
-    [
-     8.48,
-     8.94,
-     "planète."
-    ],
-    [
-     9.74,
-     9.86,
-     "Les"
-    ],
-    [
-     9.9,
-     10.06,
-     "gros"
-    ],
-    [
-     10.12,
-     10.5,
-     "mâles"
-    ],
-    [
-     10.58,
-     11.12,
-     "dépassent"
-    ],
-    [
-     11.28,
-     11.54,
-     "cinq"
-    ],
-    [
-     11.6,
-     11.94,
-     "mètres"
-    ],
-    [
-     12.64,
-     12.84,
-     "et"
-    ],
-    [
-     12.92,
-     13.08,
-     "une"
-    ],
-    [
-     13.16,
-     13.54,
-     "tonne."
-    ],
-    [
-     14.42,
-     14.8,
-     "Bruno"
-    ],
-    [
-     14.84,
-     15.02,
-     "n'est"
-    ],
-    [
-     15.08,
-     15.3,
-     "pas"
-    ],
-    [
-     15.34,
-     15.42,
-     "un"
-    ],
-    [
-     15.48,
-     15.68,
-     "petit"
-    ],
-    [
-     15.72,
-     16.14,
-     "costaud."
-    ],
-    [
-     16.74,
-     17.34,
-     "Bruno"
-    ],
-    [
-     17.42,
-     17.66,
-     "est"
-    ],
-    [
-     17.7,
-     17.8,
-     "un"
-    ],
-    [
-     17.86,
-     18.28,
-     "costaud."
-    ],
-    [
-     18.82,
-     19.08,
-     "Point."
-    ],
-    [
-     20.2,
-     20.56,
-     "Bruno"
-    ],
-    [
-     20.6,
-     20.68,
+     5.4,
+     5.44,
      "ne"
     ],
     [
-     20.72,
-     20.82,
-     "fait"
+     5.48,
+     5.8,
+     "rassure"
     ],
     [
-     20.86,
-     20.94,
-     "pas"
+     5.86,
+     6.32,
+     "personne."
     ],
     [
-     20.98,
-     21.02,
+     7.72,
+     8.039,
+     "Numéro"
+    ],
+    [
+     8.08,
+     8.4,
+     "quatre,"
+    ],
+    [
+     8.84,
+     8.92,
+     "je"
+    ],
+    [
+     8.94,
+     9.04,
+     "vous"
+    ],
+    [
+     9.1,
+     9.5,
+     "présente"
+    ],
+    [
+     9.68,
+     10.08,
+     "Bruno."
+    ],
+    [
+     11.04,
+     11.54,
+     "Bruno"
+    ],
+    [
+     11.6,
+     11.7,
+     "est"
+    ],
+    [
+     11.76,
+     11.84,
+     "un"
+    ],
+    [
+     11.88,
+     12.38,
+     "crocodile"
+    ],
+    [
+     12.46,
+     12.76,
+     "marin,"
+    ],
+    [
+     13.58,
+     13.72,
+     "le"
+    ],
+    [
+     13.78,
+     13.94,
+     "plus"
+    ],
+    [
+     14.02,
+     14.4,
+     "grand"
+    ],
+    [
+     14.48,
+     15.0,
+     "reptile"
+    ],
+    [
+     15.06,
+     15.36,
+     "vivant"
+    ],
+    [
+     15.42,
+     15.48,
      "de"
     ],
     [
-     21.06,
-     21.48,
-     "régime."
+     15.52,
+     15.58,
+     "la"
     ],
     [
-     22.12,
-     22.22,
+     15.64,
+     16.14,
+     "planète."
+    ],
+    [
+     17.18,
+     17.36,
      "Les"
     ],
     [
-     22.28,
-     22.86,
-     "régimes"
+     17.44,
+     17.62,
+     "gros"
     ],
     [
-     22.94,
-     23.16,
-     "ont"
+     17.7,
+     18.04,
+     "mâles"
     ],
     [
-     23.24,
-     23.5,
-     "peur"
+     18.1,
+     18.62,
+     "dépassent"
     ],
     [
+     18.74,
+     19.02,
+     "cinq"
+    ],
+    [
+     19.08,
+     19.42,
+     "mètres"
+    ],
+    [
+     20.24,
+     20.42,
+     "et"
+    ],
+    [
+     20.52,
+     20.72,
+     "une"
+    ],
+    [
+     20.8,
+     21.18,
+     "tonne."
+    ],
+    [
+     22.12,
+     22.4,
+     "Bruno"
+    ],
+    [
+     22.48,
+     22.6,
+     "n'est"
+    ],
+    [
+     22.64,
+     22.78,
+     "pas"
+    ],
+    [
+     22.8,
+     22.88,
+     "un"
+    ],
+    [
+     22.92,
+     23.1,
+     "petit"
+    ],
+    [
+     23.14,
      23.56,
-     23.62,
+     "costaud."
+    ],
+    [
+     24.38,
+     24.74,
+     "Bruno"
+    ],
+    [
+     24.78,
+     24.92,
+     "est"
+    ],
+    [
+     24.96,
+     25.16,
+     "un"
+    ],
+    [
+     25.24,
+     25.68,
+     "costaud."
+    ],
+    [
+     26.38,
+     26.62,
+     "Toi."
+    ],
+    [
+     28.1,
+     28.38,
+     "Bruno"
+    ],
+    [
+     28.42,
+     28.48,
+     "ne"
+    ],
+    [
+     28.52,
+     28.64,
+     "fait"
+    ],
+    [
+     28.66,
+     28.76,
+     "pas"
+    ],
+    [
+     28.78,
+     28.82,
      "de"
     ],
     [
-     23.68,
-     23.94,
+     28.86,
+     29.3,
+     "régime."
+    ],
+    [
+     29.9,
+     30.0,
+     "Les"
+    ],
+    [
+     30.06,
+     30.74,
+     "régimes"
+    ],
+    [
+     30.82,
+     31.04,
+     "ont"
+    ],
+    [
+     31.1,
+     31.34,
+     "peur"
+    ],
+    [
+     31.4,
+     31.48,
+     "de"
+    ],
+    [
+     31.52,
+     31.76,
      "lui."
     ]
    ],
-   "score": 1.0,
-   "transcription": "Numéro quatre. Je vous présente Bruno. Bruno est un crocodile marin, le plus grand reptile vivant de la planète. Les gros mâles dépassent cinq mètres et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Point. Bruno ne fait pas de régime. Les régimes ont peur de lui.",
+   "score": 0.985,
+   "transcription": "Bruno, tu dors ? Avec les yeux à moitié ouverts, ça ne rassure personne. Numéro quatre, je vous présente Bruno. Bruno est un crocodile marin, le plus grand reptile vivant de la planète. Les gros mâles dépassent cinq mètres et une tonne. Bruno n'est pas un petit costaud. Bruno est un costaud. Toi. Bruno ne fait pas de régime. Les régimes ont peur de lui.",
    "evenements": []
   },
   "s4_02": {
@@ -4405,253 +4630,353 @@
   "s2_00": {
    "id": "s2_00",
    "section": "s2",
-   "texte": "[warmly] Numéro deux. Je vous présente Mimi. … Mimi, vous la voyez ? … Non ? C'est normal. [amused] Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point. Là. [whispers] Non, ce n'est pas une saleté sur ton écran. C'est elle. Ne l'essuie pas.",
+   "texte": "[confused] Mimi ? Qu'est-ce que tu fais ? … On ne te voit pas, mais on sait que tu fais quelque chose. [warmly] Numéro deux. Je vous présente Mimi. … Mimi, vous la voyez ? … Non ? C'est normal. [amused] Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point. Là. [whispers] Non, ce n'est pas une saleté sur ton écran. C'est elle. Ne l'essuie pas.",
    "fichier": "s2_00.mp3",
-   "duree": 20.376,
+   "duree": 31.922,
    "mots": [
     [
-     0.14,
-     0.48,
-     "Numéro"
-    ],
-    [
-     0.54,
-     0.72,
-     "deux"
-    ],
-    [
-     0.74,
-     0.74,
-     ":"
-    ],
-    [
-     1.22,
-     1.3,
-     "je"
-    ],
-    [
-     1.34,
-     1.44,
-     "vous"
-    ],
-    [
-     1.48,
-     1.9,
-     "présente"
-    ],
-    [
-     2.28,
-     2.64,
-     "Mimi."
-    ],
-    [
-     3.58,
-     3.84,
-     "Mimi,"
-    ],
-    [
-     4.12,
-     4.2,
-     "vous"
-    ],
-    [
-     4.22,
-     4.28,
-     "la"
-    ],
-    [
-     4.32,
-     4.54,
-     "voyez"
-    ],
-    [
-     4.6,
-     4.6,
-     "?"
-    ],
-    [
-     5.48,
-     5.64,
-     "Non"
-    ],
-    [
-     5.64,
-     5.64,
-     "?"
-    ],
-    [
-     6.4,
-     6.52,
-     "C'est"
-    ],
-    [
-     6.56,
-     6.98,
-     "normal."
-    ],
-    [
-     7.62,
-     7.96,
+     0.12,
+     0.38,
      "Mimi"
     ],
     [
+     0.4,
+     0.4,
+     "?"
+    ],
+    [
+     1.32,
+     1.48,
+     "Qu'est-ce"
+    ],
+    [
+     1.5,
+     1.58,
+     "que"
+    ],
+    [
+     1.6,
+     1.72,
+     "tu"
+    ],
+    [
+     1.78,
+     1.96,
+     "fais"
+    ],
+    [
+     1.96,
+     1.96,
+     "?"
+    ],
+    [
+     3.04,
+     3.1,
+     "On"
+    ],
+    [
+     3.12,
+     3.16,
+     "ne"
+    ],
+    [
+     3.22,
+     3.3,
+     "te"
+    ],
+    [
+     3.34,
+     3.5,
+     "voit"
+    ],
+    [
+     3.54,
+     3.68,
+     "pas,"
+    ],
+    [
+     3.78,
+     3.98,
+     "mais"
+    ],
+    [
+     4.4,
+     4.52,
+     "on"
+    ],
+    [
+     4.6,
+     4.74,
+     "sait"
+    ],
+    [
+     4.78,
+     4.86,
+     "que"
+    ],
+    [
+     4.9,
+     5.0,
+     "tu"
+    ],
+    [
+     5.04,
+     5.16,
+     "fais"
+    ],
+    [
+     5.18,
+     5.44,
+     "quelque"
+    ],
+    [
+     5.48,
+     5.84,
+     "chose."
+    ],
+    [
+     7.14,
+     7.46,
+     "Numéro"
+    ],
+    [
+     7.52,
+     7.66,
+     "deux"
+    ],
+    [
+     7.68,
+     7.68,
+     ":"
+    ],
+    [
      8.22,
-     8.38,
-     "est"
+     8.3,
+     "je"
     ],
     [
+     8.34,
      8.44,
-     8.58,
-     "un"
+     "vous"
     ],
     [
-     8.64,
-     9.16,
-     "acarien."
+     8.48,
+     8.9,
+     "présente"
     ],
     [
-     9.7,
-     9.82,
-     "Elle"
+     9.24,
+     9.6,
+     "Mimi."
     ],
     [
-     9.88,
-     10.26,
-     "mesure"
+     10.78,
+     11.06,
+     "Mimi,"
     ],
     [
-     10.72,
-     10.9,
-     "un"
+     11.46,
+     11.54,
+     "vous"
     ],
     [
-     10.98,
-     11.56,
-     "millimètre."
-    ],
-    [
-     12.16,
-     12.32,
-     "C'est"
-    ],
-    [
-     12.36,
-     12.4,
-     "à"
-    ],
-    [
-     12.44,
-     12.52,
-     "peu"
-    ],
-    [
-     12.56,
-     12.7,
-     "près"
-    ],
-    [
-     12.74,
-     12.84,
+     11.58,
+     11.64,
      "la"
     ],
     [
-     12.88,
-     13.06,
-     "taille"
+     11.66,
+     11.9,
+     "voyez"
     ],
     [
-     13.1,
+     12.04,
+     12.04,
+     "?"
+    ],
+    [
+     13.12,
      13.24,
-     "de"
+     "Non"
     ],
     [
-     13.3,
-     13.44,
-     "ce"
+     13.34,
+     13.34,
+     "?"
     ],
     [
-     13.52,
-     13.7,
-     "point,"
-    ],
-    [
-     14.36,
-     14.56,
-     "là."
-    ],
-    [
-     15.46,
-     15.6,
-     "Non,"
-    ],
-    [
-     16.02,
-     16.1,
-     "ce"
-    ],
-    [
-     16.14,
-     16.26,
-     "n'est"
-    ],
-    [
-     16.3,
-     16.46,
-     "pas"
-    ],
-    [
-     16.5,
-     16.62,
-     "une"
-    ],
-    [
-     16.68,
-     16.98,
-     "saleté"
-    ],
-    [
-     17.04,
-     17.18,
-     "sur"
-    ],
-    [
-     17.22,
-     17.34,
-     "ton"
-    ],
-    [
-     17.4,
-     17.72,
-     "écran."
-    ],
-    [
-     18.38,
-     18.58,
+     14.24,
+     14.34,
      "C'est"
     ],
     [
-     18.66,
-     18.9,
+     14.4,
+     14.86,
+     "normal."
+    ],
+    [
+     16.239,
+     16.68,
+     "Mimi"
+    ],
+    [
+     16.76,
+     16.92,
+     "est"
+    ],
+    [
+     16.96,
+     17.14,
+     "un"
+    ],
+    [
+     17.22,
+     17.76,
+     "acarien."
+    ],
+    [
+     19.02,
+     19.14,
+     "Elle"
+    ],
+    [
+     19.2,
+     19.88,
+     "mesure"
+    ],
+    [
+     20.0,
+     20.14,
+     "un"
+    ],
+    [
+     20.2,
+     20.84,
+     "millimètre."
+    ],
+    [
+     21.84,
+     22.08,
+     "C'est"
+    ],
+    [
+     22.12,
+     22.16,
+     "à"
+    ],
+    [
+     22.2,
+     22.3,
+     "peu"
+    ],
+    [
+     22.34,
+     22.48,
+     "près"
+    ],
+    [
+     22.52,
+     22.62,
+     "la"
+    ],
+    [
+     22.68,
+     22.88,
+     "taille"
+    ],
+    [
+     22.92,
+     23.02,
+     "de"
+    ],
+    [
+     23.1,
+     23.26,
+     "ce"
+    ],
+    [
+     23.34,
+     23.62,
+     "point."
+    ],
+    [
+     24.82,
+     25.02,
+     "Là."
+    ],
+    [
+     26.36,
+     26.54,
+     "Non,"
+    ],
+    [
+     26.96,
+     27.06,
+     "ce"
+    ],
+    [
+     27.1,
+     27.24,
+     "n'est"
+    ],
+    [
+     27.3,
+     27.46,
+     "pas"
+    ],
+    [
+     27.52,
+     27.62,
+     "une"
+    ],
+    [
+     27.7,
+     28.04,
+     "saleté"
+    ],
+    [
+     28.12,
+     28.26,
+     "sur"
+    ],
+    [
+     28.3,
+     28.42,
+     "ton"
+    ],
+    [
+     28.5,
+     28.82,
+     "écran."
+    ],
+    [
+     29.56,
+     29.8,
+     "C'est"
+    ],
+    [
+     29.9,
+     30.18,
      "elle."
     ],
     [
-     19.72,
-     19.8,
+     31.14,
+     31.22,
      "Ne"
     ],
     [
-     19.82,
-     20.1,
+     31.24,
+     31.58,
      "l'essuie"
     ],
     [
-     20.16,
-     20.28,
+     31.64,
+     31.84,
      "pas."
     ]
    ],
    "score": 1.0,
-   "transcription": "Numéro deux : je vous présente Mimi. Mimi, vous la voyez ? Non ? C'est normal. Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point, là. Non, ce n'est pas une saleté sur ton écran. C'est elle. Ne l'essuie pas.",
+   "transcription": "Mimi ? Qu'est-ce que tu fais ? On ne te voit pas, mais on sait que tu fais quelque chose. Numéro deux : je vous présente Mimi. Mimi, vous la voyez ? Non ? C'est normal. Mimi est un acarien. Elle mesure un millimètre. C'est à peu près la taille de ce point. Là. Non, ce n'est pas une saleté sur ton écran. C'est elle. Ne l'essuie pas.",
    "evenements": []
   },
   "s2_01": {
@@ -5333,183 +5658,248 @@
   "s1_00": {
    "id": "s1_00",
    "section": "s1",
-   "texte": "[excited] Et numéro un. Le champion toutes catégories. Je vous présente… Rocky ! [amused] Rocky est une crevette-mante paon. Elle fait une quinzaine de centimètres. Et elle a plus de couleurs qu'une boîte de feutres neuve.",
+   "texte": "[surprised] Rocky ? Qu'est-ce que tu fais ? … Tu t'échauffes ? [deadpan] Contre personne ? [excited] Et numéro un. Le champion toutes catégories. Je vous présente… Rocky ! [amused] Rocky est une crevette-mante paon. Elle fait une quinzaine de centimètres. Et elle a plus de couleurs qu'une boîte de feutres neuve.",
    "fichier": "s1_00.mp3",
-   "duree": 12.904,
+   "duree": 23.589,
    "mots": [
     [
-     0.1,
-     0.18,
-     "Et"
-    ],
-    [
-     0.28,
-     0.72,
-     "numéro"
-    ],
-    [
-     0.88,
-     1.06,
-     "1,"
-    ],
-    [
-     1.44,
-     1.52,
-     "le"
-    ],
-    [
-     1.58,
-     2.06,
-     "champion"
-    ],
-    [
-     2.24,
-     2.44,
-     "toutes"
-    ],
-    [
-     2.48,
-     3.08,
-     "catégories."
-    ],
-    [
-     3.38,
-     3.48,
-     "Je"
-    ],
-    [
-     3.52,
-     3.6,
-     "vous"
-    ],
-    [
-     3.64,
-     4.18,
-     "présente"
-    ],
-    [
-     4.74,
-     5.22,
-     "Rocky."
-    ],
-    [
-     5.74,
-     6.1,
+     0.2,
+     0.54,
      "Rocky"
     ],
     [
-     6.24,
-     6.34,
-     "est"
+     0.56,
+     0.56,
+     "?"
     ],
     [
-     6.38,
-     6.5,
-     "une"
+     1.54,
+     1.72,
+     "Qu'est-ce"
     ],
     [
-     6.54,
-     6.9,
-     "crevette"
+     1.74,
+     1.8,
+     "que"
     ],
     [
-     7.02,
-     7.26,
-     "mante"
+     1.84,
+     1.94,
+     "tu"
     ],
     [
-     7.42,
-     7.58,
-     "paon."
+     2.0,
+     2.16,
+     "fais"
     ],
     [
-     8.08,
-     8.2,
-     "Elle"
+     2.16,
+     2.16,
+     "?"
     ],
     [
-     8.24,
-     8.36,
-     "fait"
+     3.06,
+     3.14,
+     "Tu"
+    ],
+    [
+     3.18,
+     3.6,
+     "t'échauffes"
+    ],
+    [
+     3.6,
+     3.6,
+     "?"
+    ],
+    [
+     4.72,
+     4.98,
+     "Contre"
+    ],
+    [
+     5.06,
+     5.48,
+     "personne"
+    ],
+    [
+     5.5,
+     5.5,
+     "?"
+    ],
+    [
+     6.96,
+     7.12,
+     "Et"
+    ],
+    [
+     7.22,
+     7.6,
+     "numéro"
+    ],
+    [
+     7.66,
+     7.76,
+     "un,"
     ],
     [
      8.42,
      8.52,
-     "une"
+     "le"
     ],
     [
-     8.56,
-     8.86,
-     "quinzaine"
-    ],
-    [
-     8.9,
-     8.96,
-     "de"
-    ],
-    [
+     8.58,
      9.02,
-     9.54,
-     "centimètres"
+     "champion"
     ],
     [
+     9.16,
+     9.34,
+     "toute"
+    ],
+    [
+     9.38,
      9.92,
-     10.0,
-     "et"
+     "catégorie,"
     ],
     [
-     10.04,
-     10.14,
-     "elle"
-    ],
-    [
-     10.18,
-     10.22,
-     "a"
-    ],
-    [
-     10.36,
-     10.6,
-     "plus"
-    ],
-    [
-     10.66,
-     10.72,
-     "de"
+     10.68,
+     10.76,
+     "je"
     ],
     [
      10.8,
-     11.16,
-     "couleurs"
+     10.92,
+     "vous"
     ],
     [
-     11.2,
-     11.4,
-     "qu'une"
+     10.96,
+     11.5,
+     "présente"
     ],
     [
-     11.46,
-     11.72,
-     "boîte"
+     12.36,
+     12.82,
+     "Rocky."
     ],
     [
-     11.78,
-     11.84,
+     14.6,
+     15.08,
+     "Rocky"
+    ],
+    [
+     15.14,
+     15.3,
+     "est"
+    ],
+    [
+     15.38,
+     15.58,
+     "une"
+    ],
+    [
+     15.66,
+     16.14,
+     "crevette"
+    ],
+    [
+     16.4,
+     16.68,
+     "mante"
+    ],
+    [
+     16.86,
+     17.1,
+     "pan."
+    ],
+    [
+     18.22,
+     18.34,
+     "Elle"
+    ],
+    [
+     18.4,
+     18.54,
+     "fait"
+    ],
+    [
+     18.6,
+     18.78,
+     "une"
+    ],
+    [
+     18.82,
+     19.24,
+     "quinzaine"
+    ],
+    [
+     19.28,
+     19.36,
      "de"
     ],
     [
-     11.92,
-     12.2,
+     19.4,
+     19.98,
+     "centimètres"
+    ],
+    [
+     20.92,
+     21.0,
+     "et"
+    ],
+    [
+     21.02,
+     21.12,
+     "elle"
+    ],
+    [
+     21.14,
+     21.26,
+     "a"
+    ],
+    [
+     21.32,
+     21.52,
+     "plus"
+    ],
+    [
+     21.58,
+     21.66,
+     "de"
+    ],
+    [
+     21.72,
+     22.06,
+     "couleurs"
+    ],
+    [
+     22.08,
+     22.3,
+     "qu'une"
+    ],
+    [
+     22.34,
+     22.6,
+     "boîte"
+    ],
+    [
+     22.64,
+     22.74,
+     "de"
+    ],
+    [
+     22.8,
+     23.1,
      "feutres"
     ],
     [
-     12.26,
-     12.58,
+     23.16,
+     23.48,
      "neuve."
     ]
    ],
-   "score": 0.943,
-   "transcription": "Et numéro 1, le champion toutes catégories. Je vous présente Rocky. Rocky est une crevette mante pan. Elle fait une quinzaine de centimètres et elle a plus de couleurs qu'une boîte de feutres neuve.",
+   "score": 0.936,
+   "transcription": "Rocky ? Qu'est-ce que tu fais ? Tu t'échauffes ? Contre personne ? Et numéro un, le champion toute catégorie, je vous présente Rocky. Rocky est une crevette mante pan. Elle fait une quinzaine de centimètres et elle a plus de couleurs qu'une boîte de feutres neuve.",
    "evenements": []
   },
   "s1_01": {
@@ -7993,258 +8383,318 @@
   "s3_00": {
    "id": "s3_00",
    "section": "s3",
-   "texte": "[amused] Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. … Roger est un bousier. Un scarabée noir d'un centimètre, avec deux cornes sur la tête. [deadpan] Et Roger vit… dans les bouses de vache. Oui. Volontairement. [sarcastic] Personne ne l'a forcé. Il a choisi. Il a même choisi la plus fraîche.",
+   "texte": "[surprised] Roger ? Qu'est-ce que tu fais ? … Tu danses sur ta bouse ? [amused] Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. … Roger est un bousier. Un scarabée noir d'un centimètre, avec deux cornes sur la tête. [deadpan] Et Roger vit… dans les bouses de vache. Oui. Volontairement. [sarcastic] Personne ne l'a forcé. Il a choisi. Il a même choisi la plus fraîche.",
    "fichier": "s3_00.mp3",
-   "duree": 21.864,
+   "duree": 29.231,
    "mots": [
     [
-     0.18,
-     0.54,
-     "Numéro"
+     0.16,
+     0.48,
+     "Roger,"
     ],
     [
-     0.62,
-     0.9,
-     "trois."
+     0.98,
+     1.18,
+     "qu'est-ce"
+    ],
+    [
+     1.2,
+     1.28,
+     "que"
     ],
     [
      1.32,
-     1.4,
-     "Vous"
-    ],
-    [
      1.42,
-     1.62,
-     "l'avez"
+     "tu"
     ],
     [
-     1.66,
-     1.9,
-     "déjà"
+     1.5,
+     1.64,
+     "fais"
     ],
     [
-     1.94,
-     2.12,
-     "vu."
+     2.22,
+     2.22,
+     "?"
     ],
     [
-     2.8,
-     2.88,
-     "Je"
+     2.3,
+     2.38,
+     "Tu"
     ],
     [
-     2.92,
-     3.04,
-     "vous"
+     2.5,
+     2.78,
+     "danses"
     ],
     [
-     3.08,
-     3.48,
-     "présente"
-    ],
-    [
-     3.8,
-     4.16,
-     "Roger."
-    ],
-    [
-     5.16,
-     5.5,
-     "Roger"
-    ],
-    [
-     5.76,
-     5.88,
-     "est"
-    ],
-    [
-     5.94,
-     6.06,
-     "un"
-    ],
-    [
-     6.14,
-     6.6,
-     "bousier,"
-    ],
-    [
-     7.4,
-     7.5,
-     "un"
-    ],
-    [
-     7.58,
-     8.02,
-     "scarabée"
-    ],
-    [
-     8.08,
-     8.4,
-     "noir"
-    ],
-    [
-     8.5,
-     8.66,
-     "d'un"
-    ],
-    [
-     8.7,
-     9.28,
-     "centimètre"
-    ],
-    [
-     9.66,
-     9.92,
-     "avec"
-    ],
-    [
-     10.0,
-     10.14,
-     "deux"
-    ],
-    [
-     10.2,
-     10.5,
-     "cornes"
-    ],
-    [
-     10.56,
-     10.66,
+     2.82,
+     2.96,
      "sur"
     ],
     [
-     10.7,
-     10.8,
-     "la"
+     3.02,
+     3.12,
+     "ta"
     ],
     [
-     10.86,
-     11.14,
-     "tête."
+     3.18,
+     3.38,
+     "bouse"
     ],
     [
-     12.14,
-     12.24,
-     "Et"
+     3.4,
+     3.4,
+     "?"
     ],
     [
-     12.3,
-     12.62,
+     4.42,
+     4.74,
+     "Numéro"
+    ],
+    [
+     4.8,
+     5.06,
+     "trois."
+    ],
+    [
+     5.62,
+     5.72,
+     "Vous"
+    ],
+    [
+     5.76,
+     5.92,
+     "l'avez"
+    ],
+    [
+     5.96,
+     6.16,
+     "déjà"
+    ],
+    [
+     6.2,
+     6.32,
+     "vu."
+    ],
+    [
+     7.06,
+     7.14,
+     "Je"
+    ],
+    [
+     7.16,
+     7.28,
+     "vous"
+    ],
+    [
+     7.32,
+     7.78,
+     "présente"
+    ],
+    [
+     8.2,
+     8.52,
+     "Roger."
+    ],
+    [
+     10.0,
+     10.46,
      "Roger"
     ],
     [
-     12.66,
+     10.52,
+     10.66,
+     "est"
+    ],
+    [
+     10.74,
+     10.86,
+     "un"
+    ],
+    [
+     10.94,
+     11.32,
+     "bousier,"
+    ],
+    [
+     12.24,
+     12.38,
+     "un"
+    ],
+    [
+     12.44,
      12.88,
-     "vit"
+     "scarabée"
     ],
     [
-     13.56,
-     13.68,
-     "dans"
+     12.94,
+     13.24,
+     "noir"
     ],
     [
-     13.72,
-     13.84,
-     "les"
+     13.28,
+     13.44,
+     "d'un"
     ],
     [
-     13.92,
-     14.14,
-     "bouses"
+     13.5,
+     14.06,
+     "centimètre"
     ],
     [
-     14.16,
-     14.24,
-     "de"
+     14.6,
+     14.88,
+     "avec"
     ],
     [
-     14.3,
-     14.72,
-     "vache."
+     14.96,
+     15.12,
+     "deux"
     ],
     [
-     15.42,
-     15.56,
-     "Oui,"
+     15.2,
+     15.54,
+     "cornes"
     ],
     [
-     16.219,
-     16.84,
-     "volontairement."
+     15.6,
+     15.72,
+     "sur"
     ],
     [
-     17.66,
-     18.02,
-     "Personne"
-    ],
-    [
-     18.04,
-     18.08,
-     "ne"
-    ],
-    [
-     18.12,
-     18.2,
-     "l'a"
-    ],
-    [
-     18.26,
-     18.6,
-     "forcé."
-    ],
-    [
-     19.1,
-     19.16,
-     "Il"
-    ],
-    [
-     19.2,
-     19.26,
-     "a"
-    ],
-    [
-     19.3,
-     19.7,
-     "choisi."
-    ],
-    [
-     20.36,
-     20.4,
-     "Il"
-    ],
-    [
-     20.44,
-     20.48,
-     "a"
-    ],
-    [
-     20.52,
-     20.66,
-     "même"
-    ],
-    [
-     20.68,
-     20.94,
-     "choisi"
-    ],
-    [
-     21.0,
-     21.12,
+     15.76,
+     15.86,
      "la"
     ],
     [
-     21.16,
-     21.32,
+     15.92,
+     16.2,
+     "tête."
+    ],
+    [
+     17.66,
+     17.82,
+     "Et"
+    ],
+    [
+     17.88,
+     18.24,
+     "Roger"
+    ],
+    [
+     18.32,
+     18.54,
+     "vit"
+    ],
+    [
+     19.54,
+     19.66,
+     "dans"
+    ],
+    [
+     19.72,
+     19.86,
+     "les"
+    ],
+    [
+     19.94,
+     20.14,
+     "bouses"
+    ],
+    [
+     20.18,
+     20.26,
+     "de"
+    ],
+    [
+     20.32,
+     20.72,
+     "vache."
+    ],
+    [
+     21.54,
+     21.72,
+     "Oui,"
+    ],
+    [
+     22.6,
+     23.22,
+     "volontairement."
+    ],
+    [
+     24.26,
+     24.62,
+     "Personne"
+    ],
+    [
+     24.66,
+     24.7,
+     "ne"
+    ],
+    [
+     24.74,
+     24.82,
+     "l'a"
+    ],
+    [
+     24.86,
+     25.26,
+     "forcé."
+    ],
+    [
+     25.96,
+     26.02,
+     "Il"
+    ],
+    [
+     26.06,
+     26.12,
+     "a"
+    ],
+    [
+     26.16,
+     26.54,
+     "choisi."
+    ],
+    [
+     27.48,
+     27.54,
+     "Il"
+    ],
+    [
+     27.58,
+     27.68,
+     "a"
+    ],
+    [
+     27.76,
+     27.96,
+     "même"
+    ],
+    [
+     28.0,
+     28.36,
+     "choisi"
+    ],
+    [
+     28.44,
+     28.54,
+     "la"
+    ],
+    [
+     28.58,
+     28.72,
      "plus"
     ],
     [
-     21.38,
-     21.76,
+     28.78,
+     29.14,
      "fraîche."
     ]
    ],
    "score": 1.0,
-   "transcription": "Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. Roger est un bousier, un scarabée noir d'un centimètre avec deux cornes sur la tête. Et Roger vit dans les bouses de vache. Oui, volontairement. Personne ne l'a forcé. Il a choisi. Il a même choisi la plus fraîche.",
+   "transcription": "Roger, qu'est-ce que tu fais ? Tu danses sur ta bouse ? Numéro trois. Vous l'avez déjà vu. Je vous présente Roger. Roger est un bousier, un scarabée noir d'un centimètre avec deux cornes sur la tête. Et Roger vit dans les bouses de vache. Oui, volontairement. Personne ne l'a forcé. Il a choisi. Il a même choisi la plus fraîche.",
    "evenements": []
   },
   "s3_01": {
