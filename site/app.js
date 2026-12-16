@@ -232,7 +232,7 @@
       window.SumUpCard.mount({
         id: "sumup-card",
         checkoutId: id,
-        locale: "fr-FR",
+        locale: "fr-BE",
         currency: "EUR",
         amount: "1.00",
         onResponse: async (type) => {
