@@ -1,6 +1,4 @@
-// Envoi du résultat par e-mail via Gmail (utilisé par netlify/functions/sumup.js).
-import nodemailer from "nodemailer";
-import { getStore } from "@netlify/blobs";
+// Envoi du résultat par e-mail via Resend (utilisé par netlify/functions/sumup.js).
 // Textes de l'e-mail, par langue.
 const M = {
   fr: {
@@ -64,42 +62,32 @@ function emailHtml({ lang, iq, pct, cats }, site) {
 }
 
 // Variables d'environnement Netlify :
-//   GMAIL_USER          votre adresse Gmail (ex. monqi.resultats@gmail.com)
-//   GMAIL_APP_PASSWORD  mot de passe d'application Google (16 lettres), PAS votre mot de passe Gmail
-//   SITE_URL            ex. "https://monqitest.com"
-let transport;
-function gmail() {
-  transport ??= nodemailer.createTransport({
-    service: "gmail",
-    auth: { user: process.env.GMAIL_USER, pass: (process.env.GMAIL_APP_PASSWORD || "").replace(/\s/g, "") },
-  });
-  return transport;
-}
+//   RESEND_API_KEY  clé API Resend (re_...), domaine monqitest.com vérifié dans Resend
+//   EMAIL_FROM      ex. "MonQI <resultats@monqitest.com>"
+//   SITE_URL        ex. "https://monqitest.com"
 
-// deps permet de remplacer Gmail et le registre pendant les tests.
+// deps.fetch permet de simuler Resend pendant les tests.
 export async function sendResultEmail({ to, ref, idempotencyKey }, deps = {}) {
   const result = parseRef(ref);
   if (!result || !to) return { ok: false, error: "données invalides" };
-  const mailer = deps.mailer || gmail();
-  const sent = deps.store || getStore("emails-envoyes");
-
-  // Un seul e-mail par paiement : SumUp et le site peuvent confirmer le même paiement.
-  const { modified } = await sent.set(idempotencyKey, to, { onlyIfNew: true });
-  if (!modified) return { ok: true, duplicate: true };
-
+  const L = M[result.lang];
   const site = (process.env.SITE_URL || "").replace(/\/$/, "");
-  try {
-    await mailer.sendMail({
-      from: { name: "MonQI", address: process.env.GMAIL_USER },
-      to,
-      subject: M[result.lang].subject(result.iq),
+  const r = await (deps.fetch || fetch)("https://api.resend.com/emails", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+      "Content-Type": "application/json",
+      // Un seul e-mail par paiement : SumUp et le site peuvent confirmer le même paiement.
+      "Idempotency-Key": idempotencyKey,
+    },
+    body: JSON.stringify({
+      from: process.env.EMAIL_FROM,
+      to: [to],
+      subject: L.subject(result.iq),
       html: emailHtml(result, site),
-      text: `${M[result.lang].textIq} ${result.iq}. ${M[result.lang].betterText(result.pct)}\n` +
+      text: `${L.textIq} ${result.iq}. ${L.betterText(result.pct)}\n` +
         result.cats.map(([n, ok, t]) => `${n} : ${ok}/${t}`).join("\n"),
-    });
-    return { ok: true };
-  } catch (e) {
-    await sent.delete(idempotencyKey); // permettra un nouvel essai
-    return { ok: false, error: e.message };
-  }
+    }),
+  });
+  return r.ok ? { ok: true } : { ok: false, error: await r.text() };
 }

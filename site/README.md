@@ -14,7 +14,7 @@ Parcours : accueil → genre → âge → consignes → 20 questions chronométr
 dans le formulaire SumUp affiché directement sur la page. Frais SumUp en ligne : 2,5 %, sans frais fixes.
 
 Après le paiement, `netlify/functions/sumup.js` vérifie auprès de SumUp que le paiement est bien
-de 1 € et payé, puis envoie le résultat par e-mail via **Gmail** (`lib/email.js`).
+de 1 € et payé, puis envoie le résultat par e-mail via **Resend** (`lib/email.js`).
 SumUp prévient aussi le site tout seul : l'e-mail part même si la personne ferme la page.
 Un seul e-mail par paiement.
 
@@ -22,11 +22,11 @@ Un seul e-mail par paiement.
 
 1. **SumUp** : Profil → Développeurs (ou developer.sumup.com) → créer une **clé API** (`sk_live_...`).
    Noter votre **code marchand** (ex. `MXXXXXXX`). Les paiements en ligne doivent être activés sur le compte.
-2. **Gmail** : voir « Envoi du résultat par e-mail » plus bas.
+2. **Resend** : voir « Envoi du résultat par e-mail » plus bas.
 3. **Netlify** → Site configuration → Environment variables :
    - `SUMUP_API_KEY` — `sk_live_...`
    - `SUMUP_MERCHANT_CODE` — `MXXXXXXX`
-   - `GMAIL_USER`, `GMAIL_APP_PASSWORD` — voir plus bas
+   - `RESEND_API_KEY`, `EMAIL_FROM` — voir plus bas
    - `SITE_URL` — ex. `https://monqitest.com`
 4. **Bancontact** : demander à SumUp (formulaire de contact développeurs) d'activer Bancontact
    pour le « Payment Widget ». Il apparaît alors tout seul dans le formulaire de paiement.
@@ -35,16 +35,16 @@ Un seul e-mail par paiement.
 
 Tant que `sumup` vaut `false`, le site est en **mode démo** : le résultat se débloque sans payer.
 
-## Envoi du résultat par e-mail (Gmail)
+## Envoi du résultat par e-mail (Resend, depuis resultats@monqitest.com)
 
-Après un paiement confirmé, `lib/email.js` envoie le résultat depuis votre adresse Gmail.
-Un registre (Netlify Blobs, store `emails-envoyes`) garantit un seul e-mail par paiement.
-Limite Gmail : environ 500 e-mails par jour.
+Après un paiement confirmé, `lib/email.js` envoie le résultat via l'API Resend, dans la langue du test.
+La clé d'idempotence (identifiant du paiement) garantit un seul e-mail par paiement.
 
-1. Utiliser (ou créer) une adresse Gmail dédiée, ex. `monqi.resultats@gmail.com`.
-2. Activer la **validation en deux étapes** sur ce compte Google (obligatoire pour l'étape 3).
-3. Aller sur https://myaccount.google.com/apppasswords, créer un mot de passe d'application nommé « MonQI »,
-   et copier les 16 lettres affichées.
-4. Variables d'environnement Netlify :
-   - `GMAIL_USER` — l'adresse Gmail
-   - `GMAIL_APP_PASSWORD` — les 16 lettres (secret)
+1. Créer un compte sur resend.com → **Domains → Add domain** → `monqitest.com` (région Europe).
+2. Resend affiche des enregistrements DNS (TXT pour SPF/DKIM, MX). Les ajouter dans Netlify :
+   **Domains → monqitest.com → DNS records → Add new record**, en recopiant type, nom et valeur.
+3. Dans Resend, cliquer sur **Verify** (quelques minutes à quelques heures).
+4. Resend → **API Keys → Create API key** (permission « Sending access »).
+5. Variables d'environnement Netlify :
+   - `RESEND_API_KEY` — `re_...` (secret)
+   - `EMAIL_FROM` — `MonQI <resultats@monqitest.com>`
