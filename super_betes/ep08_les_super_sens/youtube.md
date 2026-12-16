@@ -11,20 +11,20 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 ▶️ Épisode 1 · Les Immortels : https://youtu.be/whgYGUA4m9s
 
 ⏱️ Chapitres
-(à minuter après la narration : python publication.py ../ep08_les_super_sens)
-La Ligue des Super-Bêtes recrute
-N°6 · Mélanie, la fausse teigne
-N°5 · Raymond, le crotale
-N°4 · Éléonore, l'éléphante
-N°3 · Hector, la chouette effraie
-N°2 · Étienne, le condylure étoilé
-N°1 · Colette, la tortue caouanne
-La Ligue au complet (et le bilan de la saison)
+0:00 La Ligue des Super-Bêtes recrute
+0:48 N°6 · Mélanie, la fausse teigne
+2:43 N°5 · Raymond, le crotale
+4:37 N°4 · Éléonore, l'éléphante
+6:27 N°3 · Hector, la chouette effraie
+8:20 N°2 · Étienne, le condylure étoilé
+10:13 N°1 · Colette, la tortue caouanne
+12:44 La Ligue au complet (et le bilan de la saison)
 
 📚 Sources scientifiques
 Moir, Jackson & Windmill, Biology Letters 2013 (Galleria mellonella) · Gracheva et al., Nature 2010 (crotale) · O'Connell-Rodwell, Physiology 2007 (éléphant) · Payne, J. Exp. Biol. 1971 ; Konishi 1973 (chouette effraie) · Catania & Remple, Nature 2005 ; Catania, Nature 2006 (condylure étoilé) · Lohmann et al., Science 2004 ; Brothers & Lohmann, Current Biology 2015 (tortue caouanne)
 
-Animation et musique originales. Narration : voix de synthèse (ElevenLabs).
+Animation originale. Musique : « Bossa Antigua », « Fluffing a Duck », « Sneaky Snitch », « Overcast », « Smooth Lovin », « Sneaky Adventure », « Pamgaea », « Thatched Villagers », « Merry Go » de Kevin MacLeod (incompetech.com), licence Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
+Narration : voix de synthèse (ElevenLabs).
 
 #animaux #science #superbetes
 
@@ -33,7 +33,7 @@ animaux, animaux incroyables, super-pouvoirs, sens des animaux, fausse teigne, o
 
 ## Réglages conseillés
 - Catégorie : Science et technologie (ou Éducation)
-- Langue de la vidéo et des sous-titres : français ; importer `sous_titres.srt` (après la narration)
+- Langue de la vidéo et des sous-titres : français ; importer `sous_titres.srt`
 - Miniature : `anim/sortie/miniature_ep08.jpg`
 - Écran de fin : les 20 dernières secondes ; « S'abonner » + l'autre épisode
 - Contenu modifié ou synthétique : cocher « oui » uniquement si YouTube le demande pour la voix de synthèse réaliste
