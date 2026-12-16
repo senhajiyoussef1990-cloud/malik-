@@ -17,13 +17,15 @@ const TL = (() => {
 })();
 const DUREE = TL.duree;
 const norm = (s) => s.replace(/œ/g, 'oe').replace(/Œ/g, 'OE').replace(/^.*['’]/, '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+// prénoms que la transcription écrit autrement (même prononciation)
+const ALIAS = { thibault: 'thibaut', pascale: 'pascal' }, nk = (x) => { const n = norm(x); return ALIAS[n] || n; };
 function M(id, mot, n = 1, frac = .5) {
-  const r = TL.R[id], w = norm(mot); let k = 0;
+  const r = TL.R[id], w = nk(mot); let k = 0;
   for (const [j, [a, , m]] of r.mots.entries()) if (j >= (r.saute || 0) && norm(m).startsWith(w) && ++k === n) return r.t + a;
   MANQUE.push(`${id}:${mot}`); return r.t + r.d * frac;
 }
 function P(id, mot, n = 1, avant = .12, apres = .3) {
-  const r = TL.R[id], w = norm(mot); let k = 0, i = -1;
+  const r = TL.R[id], w = nk(mot); let k = 0, i = -1;
   r.mots.forEach(([, , m], j) => { if (i < 0 && j >= (r.saute || 0) && norm(m).startsWith(w) && ++k === n) i = j; });
   if (i < 0) { MANQUE.push(`${id}:${mot}`); return [r.t, r.t + r.d]; }
   let a = i; while (a > 0 && !/[.!?…]$/.test(r.mots[a - 1][2])) a--;
@@ -243,7 +245,7 @@ function conclusionType(cfg) {
   C.add((c, t) => boutonAbonne(c, t, T.abonne - .3, S.fin + 3, W * .5, H * .22, T.abonne + 1.3)); son('pop', T.abonne + 1.3, .6); son('ding', T.abonne + 1.4, .4);
   C.add((c, t) => confettis(c, t, T.lecon, T.lecon + 4));
   if (cfg.gags) cfg.gags(C, T, S);
-  const cites = cfg.noms.map(nm => { const out = []; for (const r of R) { let n = 1; for (;;) { const tm = TL.R[r].mots.filter(([, , m]) => norm(m).startsWith(norm(nm))); if (n > tm.length) break; out.push(TL.R[r].t + tm[n - 1][0]); n++; } } return out; });
+  const cites = cfg.noms.map(nm => { const out = []; for (const r of R) { let n = 1; for (;;) { const tm = TL.R[r].mots.filter(([, , m]) => norm(m).startsWith(nk(nm))); if (n > tm.length) break; out.push(TL.R[r].t + tm[n - 1][0]); n++; } } return out; });
   const accent = (t, i) => Math.max(0, ...cites[i].map(a => fen(t, a - .1, a + 2, .25)));
   return (c, t) => {
     scene(c, t, { x: 0, y: 40, z: 1.04 }, cfg.decor[0], cfg.decor[1], (c) => {

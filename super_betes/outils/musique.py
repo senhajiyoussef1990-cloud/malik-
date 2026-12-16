@@ -222,6 +222,33 @@ def plan_ep05(S, R, mot):
         (s("s3"), f("s3"), "electro", .85), (s("s2"), f("s2"), "polar", .95), (s("s1"), f("s1"), "espion", 1.0),
         (s("sconclusion"), f("sconclusion") + 3, "theme", 1.0),
     ]
+def plan_ep06(S, R, mot):
+    s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
+    return [
+        (0, mot("s0_02", "bienvenue") - .1, "electro", .7),     # le radar et la voiture de course
+        (mot("s0_02", "bienvenue") - .1, f("s0") + .5, "fanfare", 1.1),
+        (s("s6"), f("s6"), "espion", .95), (s("s5"), f("s5"), "electro", .85), (s("s4"), f("s4"), "banjo", 1.0),
+        (s("s3"), f("s3"), "casse", .9), (s("s2"), f("s2"), "slow80", 1.0), (s("s1"), f("s1"), "polar", .95),
+        (s("sconclusion"), f("sconclusion") + 3, "theme", 1.0),
+    ]
+def plan_ep07(S, R, mot):
+    s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
+    return [
+        (0, mot("s0_02", "bienvenue") - .1, "slow80", .7),      # la maman fatiguée, puis Odette
+        (mot("s0_02", "bienvenue") - .1, f("s0") + .5, "fanfare", 1.1),
+        (s("s6"), f("s6"), "jazz", 1.0), (s("s5"), f("s5"), "casse", .9), (s("s4"), f("s4"), "banjo", 1.0),
+        (s("s3"), f("s3"), "espion", .95), (s("s2"), f("s2"), "slow80", 1.0), (s("s1"), f("s1"), "polar", .9),
+        (s("sconclusion"), f("sconclusion") + 3, "theme", 1.0),
+    ]
+def plan_ep08(S, R, mot):
+    s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
+    return [
+        (0, mot("s0_02", "bienvenue") - .1, "jazz", .7),        # le candidat humain, puis Colette
+        (mot("s0_02", "bienvenue") - .1, f("s0") + .5, "fanfare", 1.1),
+        (s("s6"), f("s6"), "espion", .95), (s("s5"), f("s5"), "polar", .9), (s("s4"), f("s4"), "slow80", 1.0),
+        (s("s3"), f("s3"), "casse", .9), (s("s2"), f("s2"), "electro", .85), (s("s1"), f("s1"), "banjo", 1.0),
+        (s("sconclusion"), f("sconclusion") + 3, "theme", 1.0),
+    ]
 def plan_ep01(S, R, mot):
     s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
     return [
@@ -241,7 +268,7 @@ if __name__ == "__main__":
         for a, _, m in R[rid]["mots"]:
             if n(m).strip(".,!?«» :").startswith(n(w)): return R[rid]["t"] + a
         return R[rid]["t"]
-    plan = {"ep02": plan_ep02, "ep03": plan_ep03, "ep04": plan_ep04, "ep05": plan_ep05}.get(nom[:4], plan_ep01)(S, R, mot)
+    plan = {"ep02": plan_ep02, "ep03": plan_ep03, "ep04": plan_ep04, "ep05": plan_ep05, "ep06": plan_ep06, "ep07": plan_ep07, "ep08": plan_ep08}.get(nom[:4], plan_ep01)(S, R, mot)
     N = int((duree + 1) * SR); fond = np.zeros((N, 2), np.float32)
     numero = int(nom[2:4]) if nom[2:4].isdigit() else 1
     for k, (a, b, amb, vol) in enumerate(plan):
