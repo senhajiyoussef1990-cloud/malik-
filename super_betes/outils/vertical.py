@@ -25,7 +25,7 @@ numero_ep = int(nom[2:4]); titre_ep = EPISODES[nom]
 Y = 600                      # haut de la zone image (1080×608)
 MAX = 179.5                  # limite des Shorts (3 min)
 # passages retirés pour rester sous 3 min : répliques entières de la section (ids du script)
-COUPES = {}
+COUPES = {"gerard_espace": ["s2_01", "s2_07"]}
 
 def run(*a, **k): return subprocess.run(list(a), check=True, **k)
 def duree(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).decode())
@@ -85,7 +85,7 @@ def un_vertical(sid):
     cfg = SOLOS[nom][sid]; ident = cfg["id"]; n = 7 - int(sid[1:])
     src = os.path.join(SOLO, f"{n}_{ident}.mp4")
     p1, p2, p3 = (os.path.join(TRAV, f"{ident}_{i}.mp4") for i in (1, 2, 3))
-    da, db, df = duree(p1), duree(p2), duree(p3); T = duree(src)
+    da, db, df = duree(p1), duree(p2), duree(p3); T = T0 = duree(src)
     sec = S[sid]; a, b = sec["debut"] + .6, sec["fin"] - .6
     print(f"== {nom} {sid} {ident}  {da:.1f} + {db:.1f} + {df:.1f} = {T:.1f} s")
     # mots, sur le temps de la vidéo finale
@@ -96,7 +96,17 @@ def un_vertical(sid):
             if a <= t < b - .2: mots.append((t - a + da, r["t"] + y - a + da, m))
     mots += [(x + .4 + da + db, y + .4 + da + db, m) for x, y, m in mots_voix(ident + "_fin")]
     mots.sort()
+    # coupes (Shorts ≤ 3 min) : de juste avant la réplique à juste avant la suivante, sur le temps de la vidéo finale
+    trous = []
+    for rid in COUPES.get(ident, []):
+        suiv = min((r["t"] for r in R.values() if r["t"] > R[rid]["t"] + .1), default=b + a)
+        trous.append((R[rid]["t"] - .3 - a + da, min(suiv, b) - .3 - a + da))
+    def decale(x): return x - sum(max(0, min(x, y1) - y0) for y0, y1 in trous)
+    if trous:
+        mots = [(decale(x), decale(y), m) for x, y, m in mots if not any(y0 <= x < y1 for y0, y1 in trous)]
+        T = decale(T)
     ass = os.path.join(TRAV, f"{ident}_v.ass"); sous_titres(mots, ass, T)
+    garde = "not(" + "+".join(f"between(t,{y0:.3f},{y1:.3f})" for y0, y1 in trous) + ")" if trous else None
     # habillage
     spec = json.load(open(os.path.join(TRAV, f"{ident}_spec.json")))
     for s in spec: s["y_video"] = Y; s["titre_ep"] = titre_ep.upper()
@@ -111,14 +121,14 @@ def un_vertical(sid):
           f"[2:v]{FLOU}[b3];[4:v]format=rgba,fade=in:st=0:d=0.4:alpha=1[c3];[b3][c3]overlay=0:0,fade=out:st={df - .5:.2f}:d=0.5,setsar=1[v3];"
           f"[v1][v2][v3]concat=n=3:v=1:a=0,fps=30[vc];"
           f"[3:v]format=rgba,fade=in:st=0:d=0.3:alpha=1[h];[vc][h]overlay=0:0:enable='lt(t,{da + db:.3f})'[vh];"
-          f"[vh]ass={ass}:fontsdir={os.path.join(ANIM, 'fonts', 'statique')}[v]")
+          (f"[vh]select='{garde}',setpts=N/FRAME_RATE/TB[vs];[5:a]aselect='{garde}',asetpts=N/SR/TB[a];[vs]" if garde else "[vh]") + f"ass={ass}:fontsdir={os.path.join(ANIM, 'fonts', 'statique')}[v]")
     run("ffmpeg", "-v", "error", "-y",
         "-framerate", "30", "-loop", "1", "-t", f"{da:.3f}", "-i", img,
         "-i", p2,
         "-framerate", "30", "-loop", "1", "-t", f"{df:.3f}", "-i", fige,
-        "-framerate", "30", "-loop", "1", "-t", f"{T:.3f}", "-i", os.path.join(TRAV, f"haut_{ident}.png"),
+        "-framerate", "30", "-loop", "1", "-t", f"{T0:.3f}", "-i", os.path.join(TRAV, f"haut_{ident}.png"),
         "-framerate", "30", "-loop", "1", "-t", f"{df:.3f}", "-i", os.path.join(TRAV, f"finv_{ident}.png"),
-        "-i", src, "-filter_complex", fc, "-map", "[v]", "-map", "5:a", *ENC, "-c:a", "copy", "-t", f"{T:.3f}", "-movflags", "+faststart", out)
+        "-i", src, "-filter_complex", fc, "-map", "[v]", "-map", "[a]" if garde else "5:a", *ENC, *(["-c:a", "aac", "-b:a", "192k"] if garde else ["-c:a", "copy"]), "-t", f"{T:.3f}", "-movflags", "+faststart", out)
     os.replace(os.path.join(TRAV, f"miniature_v_{ident}.jpg"), os.path.join(SORTIE, f"couverture_{ident}.jpg"))
     # texte de publication court (Shorts / Reels / Facebook)
     md = open(os.path.join(SOLO, f"youtube_{ident}.md"), encoding="utf-8").read()
