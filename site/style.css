@@ -79,3 +79,5 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 .payform input{font:inherit;font-size:16px;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
 .payform input:focus{outline:none;border-color:var(--accent)}
 #sumup-card{max-width:440px;margin:0 auto}
+.payform .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--muted);cursor:pointer}
+.consent input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--accent)}
