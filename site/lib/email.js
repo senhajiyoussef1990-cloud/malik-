@@ -1,4 +1,6 @@
-// Envoi du résultat par e-mail via Resend (utilisé par netlify/functions/sumup.js).
+// Envoi du résultat par e-mail via Gmail (utilisé par netlify/functions/sumup.js).
+import nodemailer from "nodemailer";
+import { getStore } from "@netlify/blobs";
 // Référence du test = "<uuid>__<qi>_<percentile>_<m>-<mn>_<s>-<sn>_<l>-<ln>"
 export function parseRef(ref) {
   const m = /^[0-9a-f-]{36}__(\d{2,3})_(\d{1,3})_(\d+)-(\d+)_(\d+)-(\d+)_(\d+)-(\d+)$/.exec(ref || "");
@@ -35,25 +37,43 @@ function emailHtml({ iq, pct, cats }, site) {
 }
 
 
-export async function sendResultEmail({ to, ref, idempotencyKey }) {
+// Variables d'environnement Netlify :
+//   GMAIL_USER          votre adresse Gmail (ex. monqi.resultats@gmail.com)
+//   GMAIL_APP_PASSWORD  mot de passe d'application Google (16 lettres), PAS votre mot de passe Gmail
+//   SITE_URL            ex. "https://monqi-test.netlify.app"
+let transport;
+function gmail() {
+  transport ??= nodemailer.createTransport({
+    service: "gmail",
+    auth: { user: process.env.GMAIL_USER, pass: (process.env.GMAIL_APP_PASSWORD || "").replace(/\s/g, "") },
+  });
+  return transport;
+}
+
+// deps permet de remplacer Gmail et le registre pendant les tests.
+export async function sendResultEmail({ to, ref, idempotencyKey }, deps = {}) {
   const result = parseRef(ref);
   if (!result || !to) return { ok: false, error: "données invalides" };
+  const mailer = deps.mailer || gmail();
+  const sent = deps.store || getStore("emails-envoyes");
+
+  // Un seul e-mail par paiement : SumUp et le site peuvent confirmer le même paiement.
+  const { modified } = await sent.set(idempotencyKey, to, { onlyIfNew: true });
+  if (!modified) return { ok: true, duplicate: true };
+
   const site = (process.env.SITE_URL || "").replace(/\/$/, "");
-  const r = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
-      "Content-Type": "application/json",
-      "Idempotency-Key": idempotencyKey, // un seul e-mail par paiement
-    },
-    body: JSON.stringify({
-      from: process.env.EMAIL_FROM,
-      to: [to],
+  try {
+    await mailer.sendMail({
+      from: { name: "MonQI", address: process.env.GMAIL_USER },
+      to,
       subject: `Votre résultat au test de QI : ${result.iq}`,
       html: emailHtml(result, site),
       text: `Votre QI estimé : ${result.iq}. Vous faites mieux que ${result.pct} % de la population.\n` +
         result.cats.map(([n, ok, t]) => `${n} : ${ok}/${t}`).join("\n"),
-    }),
-  });
-  return r.ok ? { ok: true } : { ok: false, error: await r.text() };
+    });
+    return { ok: true };
+  } catch (e) {
+    await sent.delete(idempotencyKey); // permettra un nouvel essai
+    return { ok: false, error: e.message };
+  }
 }

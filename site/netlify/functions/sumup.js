@@ -3,7 +3,7 @@
 //   SUMUP_API_KEY        sk_live_... (SumUp → Développeurs → Clés API)
 //   SUMUP_MERCHANT_CODE  ex. "MXXXXXXX" (code marchand, visible dans le profil SumUp)
 //   SITE_URL             ex. "https://monqi-test.netlify.app"
-//   RESEND_API_KEY, EMAIL_FROM  (voir lib/email.js)
+//   GMAIL_USER, GMAIL_APP_PASSWORD  (voir lib/email.js)
 //
 // Appels :
 //   POST {action:"create", ref, email}  → crée le paiement, renvoie {id}
