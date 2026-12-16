@@ -306,19 +306,21 @@ function secGinette() {
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.puce, ...proche], [T.chat, ...large], [T.ailes, ...proche], [D('s6_01'), ...moyen], [T.gratte - .2, ...large], [T.promene, ...moyen],
     [D('s6_02'), ...moyen], [T.ressort, ...proche], [T.comprime, ...moyen], [T.libere - .1, ...large], [T.envole + .2, ...haut], [T.libere + 1.8, ...moyen], [D('s6_04'), ...moyen], [T.rien, ...proche], [D('s6_05'), ...large], [D('s6_06'), ...moyen], [T.ressort2, ...proche]];
   const cam = rythme(cam0, 's6', [() => moyen, () => proche, () => large]);
+  const ACT = activiteGinette(T, S, JEU);
   return (c, t) => {
     const acc = sstep(T.comprime - .2, T.comprime + .6, t) * (1 - sstep(T.libere - .05, T.libere + .05, t));
     // vol : départ à « libère », hors champ vers le haut, retombe à « décoiffé »
     const v1 = t > T.libere && t < T.libere + 2.1 ? (t - T.libere) : -1, monte = v1 >= 0 ? Math.min(1, v1 / .35) : 0, redescend = sstep(T.libere + 1.3, T.libere + 2, t);
     const yVol = v1 >= 0 ? lerp(0, -1400, easeOut(monte)) * (1 - redescend) : 0;
     const bond2 = fen(t, T.bond - .1, T.bond + .9, .1) * Math.sin(clamp((t - T.bond + .1) / 1) * Math.PI) * 500;
-    const enVol = Math.max(v1 >= 0 ? 1 - redescend : 0, bond2 > 10 ? 1 : 0);
+    const hop = ACT.saut(t), enVol = Math.max(v1 >= 0 ? 1 - redescend : 0, bond2 > 10 || hop > 10 ? 1 : 0);
     const griffe = fen(t, T.gratte - .3, T.leche, .2), gx = cle(t, [[T.gratte - .3, -400], [T.leche, 2300]]);
     scenePelage(c, t, plans(t, cam), (c) => {
       // trait de vitesse pendant le saut
       if (v1 >= 0 && monte < 1) { c.save(); c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.moveTo(GX, GY - 100); c.lineTo(GX, GY - 100 + yVol); c.stroke(); c.restore(); }
       const gl = sstep(M('s6_01', 'glisse') - .2, M('s6_01', 'glisse') + 1.2, t) * (1 - sstep(M('s6_01', 'gratte'), M('s6_01', 'gratte') + .8, t)) * 260; c.save(); c.translate(gl, 0);
-      jouer(c, 'puce', GX, GY + yVol - bond2, GS, t, JEU, { ferme: clignement(t, 6), sourire: .6 }, (o) => puce(c, GX, GY + yVol - bond2, GS, { ...o, accroupi: acc, vol: enVol, joues: fen(t, T.gravite - .4, T.rien, .3) }), 6);
+      jouer(c, 'puce', GX, GY + yVol - bond2 - hop, GS, t, JEU, { ferme: clignement(t, 6), sourire: .6 }, (o) => puce(c, GX, GY + yVol - bond2 - hop, GS, { ...o, accroupi: acc, vol: enVol, joues: fen(t, T.gravite - .4, T.rien, .3) }), 6);
+      if (hop < 5 && v1 < 0) ACT.dessine(c, t, GX, GY - bond2, GS, libre(t, JEU));
       const lun = fen(t, T.rien - .3, F('s6_04') + .8, .2); if (lun > 0) lunettesSoleil(c, GX + 165 * GS, GY + yVol - 122 * GS - (1 - easeOut(lun)) * 300, 1.05);
       const amp = fen(t, T.truc - .2, F('s6_06') + .6, .2); if (amp > 0) { c.save(); c.globalAlpha = amp; ampoule(c, GX + 120 * GS, GY - 330 * GS, .8, t > T.truc + .2); c.restore(); }
       c.restore();
@@ -368,13 +370,16 @@ function secFabrice() {
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.fourmi, ...proche], [T.dome, ...large], [T.transport, ...moyen], [D('s5_01'), ...large], [T.graines, ...moyen], [T.dix, ...proche],
     [D('s5_02'), ...moyen], [T.cou, ...cou], [D('s5_03'), ...cou], [T.force, ...moyen], [T.attache, ...cou], [D('s5_04'), ...moyen], [T.tester, ...proche], [D('s5_05'), ...moyen], [T.robots, ...large], [T.rentrer, ...proche]];
   const cam = rythme(cam0, 's5', [() => moyen, () => proche, () => large]);
+  const ACT = activiteFabrice(T, S, JEU);
   return (c, t) => {
     const porte = t < T.dix + 1 || t > T.graine - .5 ? 1 : 0, tire = fen(t, T.tenu - .2, T.lache + .6, .3) * (.5 + .5 * Math.abs(Math.sin(t * 3)));
     const marche = (t > T.transport && t < T.dix) || t > T.rentrer + .3 ? t : 0, fx = FX + (t > T.rentrer + .3 ? -(t - T.rentrer - .3) * 260 : 0);
     sceneForet3(c, t, plans(t, cam), (c) => {
+      ACT.dessineFond(c, t, FY - 260, FS);
+      const lv = porte ? ACT.leve(t, libre(t, JEU)) : 0;
       jouer(c, 'fourmi', fx, FY, FS, t, JEU, { ferme: clignement(t, 5), sourire: .6 }, (o) => {
-        fourmi(c, fx, FY, FS, { ...o, marche, porte, cou: tire });
-        if (porte) graine(c, fx + (360 + tire * 50) * FS, FY - 150 * FS - porte * 40, 1.1);
+        fourmi(c, fx, FY, FS, { ...o, marche, porte, cou: Math.max(tire, lv) });
+        if (porte) graine(c, fx + (360 + tire * 50 - lv * 120) * FS, FY - 150 * FS - porte * 40 - lv * 230 * FS, 1.1);
         const cq = sstep(T.transport - .3, T.transport + .2, t); if (cq > 0) casque(c, fx + (250 + tire * 60) * FS, FY - (205 + 40 * (1 - cq)) * FS, .55);
         if (fen(t, M('s5_04', 'non') - .2, F('s5_04') + .3, .2) > 0) etoilesTete(c, fx + 250 * FS, FY - 250 * FS, 90, t);
         const nk = fen(t, T.force - .3, T.force + 1.8, .2); if (nk > 0) { c.save(); c.globalAlpha = nk; c.strokeStyle = ROUGE; c.lineWidth = 10; c.beginPath(); c.arc(fx + 175 * FS, FY - 130 * FS, 70 + Math.sin(t * 8) * 8, 0, 7); c.stroke(); fleche(c, fx + 380 * FS, FY - 420 * FS, fx + 210 * FS, FY - 180 * FS, nk, ROUGE); c.restore(); }
@@ -426,13 +431,15 @@ function secBruno() {
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.croco, ...proche], [T.reptile, ...large], [T.point, ...proche], [D('s4_01'), ...large], [T.vacances, ...moyen],
     [D('s4_02'), ...moyen], [D('s4_03'), ...moyen], [T.tartine, ...proche], [D('s4_04'), ...moyen], [T.ferment, ...proche], [T.adhesif, ...moyen], [D('s4_05'), ...large], [T.ecrase, ...moyen]];
   const cam = rythme(cam0, 's4', [() => moyen, () => proche, () => large]);
+  const ACT = activiteBruno(T, S, JEU);
   return (c, t) => {
     const sort = sstep(T.prenom - .4, T.prenom + .4, t), y = lerp(surf + 40, EAU + 60, sort);
-    const sourit = fen(t, D('s4_01') - .2, T.vacances, .3), gueule = Math.max(fen(t, T.ferment - .3, T.ferment + .7, .2) * .8, fen(t, T.ouvrent - .1, T.petits + .3, .2) * .15 * (1 + Math.sin(t * 20)));
+    const sourit = fen(t, D('s4_01') - .2, T.vacances, .3), gueule = Math.max(ACT.gueule(t), fen(t, T.ferment - .3, T.ferment + .7, .2) * .8, fen(t, T.ouvrent - .1, T.petits + .3, .2) * .15 * (1 + Math.sin(t * 20)));
     const scotchK = sstep(T.adhesif, T.adhesif + .4, t), rx = cle(t, [[T.adhesif - .6, -300], [T.adhesif, BX + 560 * BS]]);
     const bx = BX + (t > T.vacances && t < T.peur + 1 ? Math.sin(t * 2) * 30 : 0);
     sceneMangrove(c, t, plans(t, cam), (c) => {
       jouer(c, 'croco', bx, y, BS, t, JEU, { ferme: clignement(t, 4), sourire: .5 + sourit * .8 }, (o) => crocodile(c, bx, y, BS, { ...o, gueule, scotch: scotchK }), 4);
+      if (sort > .9) ACT.dessine(c, t, bx, y, BS);
       if (t > T.adhesif - .6 && t < T.adhesif + .1) rouleauScotch(c, rx, y - 140 * BS, .8, t * 10);
       if (sourit > 0) for (let i = 0; i < 5; i++) etoile(c, bx + (340 + i * 60) * BS, y - (90 + (i % 2) * 20) * BS, 16 * sourit * (1 + Math.sin(t * 8 + i) * .4), '#fffbe0');
       if (t > T.vacances && t < T.peur + 1.5) { c.save(); c.globalAlpha = fen(t, T.vacances, T.peur + 1.5, .3); c.translate(bx + 100 * BS, y - 200 * BS); c.rotate(-.2); c.fillStyle = '#ff6a8a'; c.strokeStyle = BRUN; c.lineWidth = 5; c.beginPath(); c.ellipse(0, 0, 70, 22, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#1a1a1a'; for (const dx of [-30, 30]) { c.beginPath(); c.ellipse(dx + 280, 10, 34, 22, 0, 0, 7); c.fill(); } c.restore(); }
@@ -481,12 +488,15 @@ function secRoger() {
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.bousier, ...proche], [T.bouses, ...large], [T.volont, ...proche], [D('s3_01'), ...moyen], [T.frigo, ...large], [D('s3_02'), ...moyen],
     [D('s3_03'), ...moyen], [T.record, ...proche], [T.autobus, ...large], [D('s3_04'), ...moyen], [T.faibles, ...proche], [T.mange, ...large], [D('s3_05'), ...moyen], [T.petit, ...proche]];
   const cam = rythme(cam0, 's3', [() => moyen, () => proche, () => large]);
+  const ACT = activiteRoger(T, S, JEU);
   return (c, t) => {
     const muscles = 1 - fen(t, T.regime, T.mange - .1, .5), mange = fen(t, T.mange, T.legumes, .3);
     scenePre(c, t, plans(t, cam), (c) => {
       bouse(c, BOX, BSOL + 30, 1.3, t);
       for (let i = 0; i < 5; i++) { const ph = t * 2 + i * 1.6; c.fillStyle = '#222'; c.beginPath(); c.ellipse(BOX + Math.cos(ph) * 200, BSOL - 250 + Math.sin(ph * 1.3) * 60, 9, 6, 0, 0, 7); c.fill(); }
-      jouer(c, 'bousier', RX, RY, RS, t, JEU, { ferme: clignement(t, 3), sourire: .6 }, (o) => bousier(c, RX, RY, RS, { ...o, muscles, regard: mange > 0 ? [-.6, .2] : o.regard }), 3);
+      const kR = libre(t, JEU, .5) * muscles * (1 - mange), rx = RX + ACT.effort(t, kR);
+      jouer(c, 'bousier', rx, RY, RS, t, JEU, { ferme: clignement(t, 3), sourire: .6 }, (o) => bousier(c, rx, RY, RS, { ...o, muscles, pousse: kR, marche: kR > .5 ? t * 3 : 0, regard: mange > 0 ? [-.6, .2] : o.regard }), 3);
+      ACT.dessine(c, t, RX, RY, RS, kR);
       if (t > T.insecte && t < D('s3_04')) confettis(c, t, T.insecte, D('s3_04'));
       const med = fen(t, T.insecte - .2, D('s3_04') + .2, .2); if (med > 0) medaille(c, RX + 40, RY - 150 * RS + (1 - easeOut(med)) * -300, .9);
       const ce = fen(t, T.champion - .2, F('s3_05') + .6, .2); if (ce > 0) ceintureChampion(c, RX - 30, RY - 90 * RS - (1 - easeOut(ce)) * 200, .7);
@@ -537,6 +547,7 @@ function secMimi() {
   const cam0 = [[S.debut, 0, 0, 1.05], [T.acarien - .2, ...moyen], [T.point + .6, ...proche], [D('s2_01'), ...large], [T.champignons, ...moyen], [T.monstre, ...proche], [D('s2_02'), ...moyen], [T.resiste, ...proche],
     [D('s2_04'), ...large], [T.vent, ...moyen], [T.accroche, ...proche], [D('s2_05'), ...moyen], [T.respecte, ...large]];
   const cam = rythme(cam0, 's2', [() => moyen, () => proche, () => large]);
+  const ACT = activiteMimi(T, S, JEU);
   return (c, t) => {
     // invisible jusqu'à « acarien » : un tout petit point au centre ; à « point » un gros point devient Mimi
     const apparait = sstep(T.acarien - .5, T.acarien + .3, t), vent = fen(t, T.vent - .1, T.accroche + 1.5, .3), agrippe = fen(t, T.vent - .2, T.assurance + 1, .3);
@@ -544,6 +555,7 @@ function secMimi() {
       const s = lerp(.12, MS, apparait);
       if (apparait < .99) rond(c, MX, MY - 20, 7, '#5a2a14');
       if (apparait > 0) { c.save(); c.globalAlpha = apparait; jouer(c, 'acarien', MX + vent * Math.sin(t * 30) * 4, MY, s, t, JEU, { ferme: clignement(t, 2), sourire: .7 }, (o) => acarien(c, MX + vent * Math.sin(t * 30) * 4, MY, s, { ...o, agrippe, couronne: fen(t, T.poussiere, F('s2_03') + 1, .3) }), 2); c.restore(); }
+      if (apparait > .9) ACT.dessine(c, t, MX, MY, s, libre(t, JEU) * (1 - vent));
       if (vent > 0) for (let i = 0; i < 8; i++) { const q = ((t * 1.6 + i / 8) % 1); feuille(c, lerp(-100, W + 100, q), 200 + i * 80 + Math.sin(t * 5 + i) * 40, .6, t * 8 + i, '#6ab840'); }
     }, { vent });
     // le point de la phrase
@@ -599,12 +611,14 @@ function secRocky() {
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.crevette, ...proche], [T.couleurs, ...large], [D('s1_01'), ...moyen], [T.tete, ...proche], [T.boxer, ...moyen], [D('s1_02'), ...large], [T.frappe - .1, ...V(RX + 600, RY - 200, 1.5)], [T.km, ...moyen],
     [D('s1_03'), ...moyen], [D('s1_05'), ...yeux], [T.poing, ...moyen], [T.injuste, ...proche], [D('s1_06'), ...large], [T.championne, ...moyen], [T.main, ...proche]];
   const cam = rythme(cam0, 's1', [() => moyen, () => proche, () => large]);
+  const ACT = activiteRocky(T, S, JEU);
   return (c, t) => {
     const ringK = Math.max(fen(t, T.prenom - .4, T.feutres + .5, .4), fen(t, D('s1_06') - .2, S.fin, .4)), gants = Math.max(fen(t, T.boxer - .2, D('s1_02'), .3), fen(t, T.championne - .3, S.fin, .3));
-    const frappe = fen(t, T.frappe, T.frappe + .35, .05), crabX = cle(t, [[T.crabes - .4, 2300], [T.crabes + 1.2, RX + 760]]), casse = sstep(T.frappe + .1, T.frappe + .5, t), crabVis = t > T.crabes - .4 && t < T.frappe + 2;
+    const frappe = Math.max(fen(t, T.frappe, T.frappe + .35, .05), ACT.frappe(t)), crabX = cle(t, [[T.crabes - .4, 2300], [T.crabes + 1.2, RX + 760]]), casse = sstep(T.frappe + .1, T.frappe + .5, t), crabVis = t > T.crabes - .4 && t < T.frappe + 2;
     sceneRecif(c, t, plans(t, cam), (c) => {
       ring(c, RX + 300, RY + 40, 1300, ringK);
       if (crabVis) crabe(c, crabX, RY, .8, { casse, t, fier: t < T.frappe ? 1 : 0 });
+      ACT.dessine(c, t, RX, RY, RS);
       jouer(c, 'crevette', RX, RY, RS, t, JEU, { ferme: clignement(t, 1), sourire: .7 }, (o) => crevetteMante(c, RX, RY, RS, { ...o, frappe, gants, t, ceinture: fen(t, T.championne, S.fin, .3) }), 1);
       const reg = fen(t, M('s1_01', 'regardez') - .1, T.massues + 1.5, .2); if (reg > 0) { c.save(); c.globalAlpha = reg; c.strokeStyle = JAUNE; c.lineWidth = 10; c.beginPath(); c.arc(RX + 185 * RS, RY - 20 * RS, 100 + Math.sin(t * 8) * 10, 0, 7); c.stroke(); fleche(c, RX + 520 * RS, RY - 330 * RS, RX + 250 * RS, RY - 80 * RS, reg, JAUNE); c.restore(); }
       if (frappe > 0) { c.save(); c.globalCompositeOperation = 'screen'; const g = c.createRadialGradient(RX + 620 * RS, RY - 80 * RS, 0, RX + 620 * RS, RY - 80 * RS, 300); g.addColorStop(0, 'rgba(255,255,220,.9)'); g.addColorStop(1, 'rgba(255,255,200,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore(); }

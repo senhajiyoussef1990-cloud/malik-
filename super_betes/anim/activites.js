@@ -220,3 +220,71 @@ function activiteMireille(T, S, JEU) {
     teinte: (t, k) => t < d0 ? 0 : Math.sin((t - d0) * .7) * 45 * k,
   };
 }
+
+// ===================================================================== épisode 3
+function bouleBouse(c, x, y, r, ang) { c.save(); c.translate(x, y); c.rotate(ang); trace(c, ell(0, 0, r, r), '#6a4a26', 7); c.strokeStyle = 'rgba(40,25,10,.55)'; c.lineWidth = 5; for (let i = 0; i < 5; i++) { c.beginPath(); c.arc(0, 0, r * (.3 + i * .13), i, i + 1.6); c.stroke(); } c.fillStyle = 'rgba(160,120,60,.6)'; for (let i = 0; i < 6; i++) { c.beginPath(); c.ellipse(Math.cos(i * 2) * r * .6, Math.sin(i * 2) * r * .6, 6, 3, i, 0, 7); c.fill(); } c.restore(); }
+function coquillage(c, x, y, s, casse, t) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  if (casse < .5) { trace(c, ell(0, -40, 60, 44), '#e8c89a', 6); c.strokeStyle = '#a8784a'; c.lineWidth = 5; c.beginPath(); for (let a = 0; a < 12; a += .3) c.lineTo(Math.cos(a) * a * 4.4, -40 + Math.sin(a) * a * 3.2); c.stroke(); }
+  else for (let i = 0; i < 6; i++) { const an = i / 6 * 6.283, d = (casse - .5) * 2; c.save(); c.translate(Math.cos(an) * d * 120, -40 + Math.sin(an) * d * 80 + d * d * 60); c.rotate(d * 4 + i); trace(c, lisse([[-18, -10], [16, -14], [10, 14]], true), '#e8c89a', 5); c.restore(); }
+  c.restore();
+}
+// GINETTE : elle bondit sans arrêt dans les poils du chien, et entre deux sauts elle boit un coup.
+function activiteGinette(T, S, JEU) {
+  const d0 = apresMuet(S), sauts = [];
+  for (let a = d0; a < S.fin - 2; a += 3.4) if (libre(a, JEU, .2) > .99 && libre(a + .8, JEU, .2) > .99) sauts.push(a);
+  sauts.forEach(a => son('boing', a, .18));
+  return {
+    saut: (t) => { for (const a of sauts) { const d = t - a; if (d > 0 && d < .8) return Math.sin(d / .8 * Math.PI) * 380; } return 0; },
+    dessine: (c, t, x, y, s, k) => { if (t < d0 || k < .3) return; const [n, p] = cycle(t, 3.4, 1.2); if (p > .3 && p < .85) for (let i = 0; i < 2; i++) { const q = ((t * 1.5 + i / 2) % 1); rond(c, x + 215 * s, y - 30 * s - q * 40, 9 * (1 - q), '#d23a3a'); } },
+  };
+}
+// FABRICE : il soulève sa miette au-dessus de sa tête comme un haltérophile ; d'autres fourmis passent avec leur chargement.
+function activiteFabrice(T, S, JEU) {
+  const d0 = apresMuet(S);
+  return {
+    leve: (t, k) => t < d0 ? 0 : k * Math.max(0, Math.sin((t - d0) * 1.6)) ,
+    dessineFond: (c, t, y, s) => { if (t < d0) return; for (let i = 0; i < 4; i++) { const [n, p] = cycle(t - d0, 9, i * 2.25), x = lerp(-300, W + 300, p); c.save(); c.translate(x, y - 40); c.scale(.45, .45); fourmi(c, 0, 0, s, { marche: t * 6 + i, porte: 1, sourire: .5, regard: [.6, 0] }); graine(c, 360 * s, -190 * s, 1.1); c.restore(); } },
+  };
+}
+// BRUNO : des poissons sautent hors de l'eau, il claque des mâchoires.
+function activiteBruno(T, S, JEU) {
+  const d0 = apresMuet(S), prises = [];
+  for (let a = d0; a < S.fin - 2; a += 5.2) if (libre(a + 1, JEU, .4) > .99) prises.push(a);
+  prises.forEach(a => son('machoire', a + 1.05, .3));
+  return {
+    gueule: (t) => { let g = 0; for (const a of prises) { const d = t - a; if (d > .3 && d < 1.05) g = Math.max(g, sstep(.3, .8, d) * .9); } return g; },
+    dessine: (c, t, x, y, s) => prises.forEach((a, i) => { const d = t - a; if (d < 0 || d > 1.5) return;
+      if (d < 1.05) { const p = d / 1.05; poisson(c, x + (720 - p * 160) * s, y - 60 * s - Math.sin(p * Math.PI) * 220 * s, .5, { t, couleur: '#8ab0c0', regard: [-.5, .3], sourire: -1 }); }
+      else for (let j = 0; j < 8; j++) { const q = (d - 1.05) / .45, an = j / 8 * Math.PI; rond(c, x + 560 * s + Math.cos(an) * q * 160, y - 40 * s - Math.sin(an) * q * 140 + q * q * 120, 10 * (1 - q), 'rgba(220,240,255,.8)'); } }),
+  };
+}
+// ROGER : il pousse sa boule de bouse de toutes ses forces.
+function activiteRoger(T, S, JEU) {
+  const d0 = apresMuet(S);
+  return {
+    effort: (t, k) => t < d0 ? 0 : k * Math.sin(t * 2.2) * 18,
+    dessine: (c, t, x, y, s, k) => { if (t < d0) return; c.save(); c.globalAlpha = clamp(k * 3); bouleBouse(c, x + 330 * s + Math.sin(t * 2.2) * 18 * k, y - 95 * s, 95 * s, t * .8 * k); c.restore(); },
+  };
+}
+// MIMI : elle grignote des peaux mortes qui tombent comme de la neige.
+function activiteMimi(T, S, JEU) {
+  const d0 = apresMuet(S);
+  for (let a = d0; a < S.fin - 1; a += 2.2) son('crunch', a, .06);
+  return {
+    dessine: (c, t, x, y, s, k) => { if (t < d0 || k <= .05) return;
+      for (let i = 0; i < 9; i++) { const [n, p] = cycle(t, 2.6, i * .29), h = hash(n * 9 + i), x0 = x - 500 + h * 1100, x1 = x + 150 * s, y1 = y - 90 * s, q = sstep(.55, 1, p);
+        c.save(); c.globalAlpha = k * (1 - sstep(.92, 1, p)); c.translate(lerp(x0, x1, q) + Math.sin(p * 9 + i) * 30 * (1 - q), lerp(-60 + p * 700, y1, q)); c.rotate(p * 5 + i); c.fillStyle = 'rgba(245,232,210,.95)'; c.strokeStyle = 'rgba(150,120,90,.8)'; c.lineWidth = 2; c.beginPath(); c.moveTo(-18, -6); c.lineTo(10, -14); c.lineTo(20, 4); c.lineTo(-8, 12); c.closePath(); c.fill(); c.stroke(); c.restore(); } },
+  };
+}
+// ROCKY : elle casse des coquillages à coups de poing.
+function activiteRocky(T, S, JEU) {
+  const d0 = apresMuet(S), coups = [];
+  for (let a = d0; a < S.fin - 2; a += 4.5) if (libre(a + 1.6, JEU, .4) > .99) coups.push(a);
+  coups.forEach(a => son('poing', a + 1.6, .3));
+  return {
+    frappe: (t) => { let f = 0; for (const a of coups) f = Math.max(f, fenetre(t, a + 1.55, a + 1.9, .05)); return f; },
+    dessine: (c, t, x, y, s) => coups.forEach(a => { const d = t - a; if (d < 0 || d > 3) return; const arrive = easeOut(clamp(d / 1)), casse = clamp((d - 1.6) / .8);
+      c.save(); c.globalAlpha = 1 - sstep(2.5, 3, d); coquillage(c, lerp(x + 1100 * s, x + 600 * s, arrive), y, 1.1, casse, t); c.restore(); }),
+  };
+}
