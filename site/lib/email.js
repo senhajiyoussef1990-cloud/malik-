@@ -1,22 +1,6 @@
-// Webhook Stripe : à chaque paiement réussi, envoie le résultat du test par e-mail (via Resend).
-// Variables d'environnement Netlify :
-//   STRIPE_WEBHOOK_SECRET  whsec_...  (donné par Stripe quand on crée le webhook)
-//   RESEND_API_KEY         re_...     (compte Resend)
-//   EMAIL_FROM             ex. "Cortexa <resultats@votre-domaine.fr>" (domaine vérifié dans Resend)
-//   SITE_URL               ex. "https://votre-site.netlify.app"
-import { createHmac, timingSafeEqual } from "node:crypto";
-
-function validSignature(body, header, secret) {
-  const parts = Object.fromEntries((header || "").split(",").map((p) => p.split("=")));
-  const sigs = (header || "").split(",").filter((p) => p.startsWith("v1=")).map((p) => p.slice(3));
-  const t = Number(parts.t);
-  if (!t || Math.abs(Date.now() / 1000 - t) > 300) return false;
-  const expected = Buffer.from(createHmac("sha256", secret).update(`${t}.${body}`).digest("hex"));
-  return sigs.some((s) => s.length === expected.length && timingSafeEqual(Buffer.from(s), expected));
-}
-
-// client_reference_id = "<uuid>__<qi>_<percentile>_<m>-<mn>_<s>-<sn>_<l>-<ln>"
-function parseRef(ref) {
+// Envoi du résultat par e-mail via Resend (utilisé par netlify/functions/sumup.js).
+// Référence du test = "<uuid>__<qi>_<percentile>_<m>-<mn>_<s>-<sn>_<l>-<ln>"
+export function parseRef(ref) {
   const m = /^[0-9a-f-]{36}__(\d{2,3})_(\d{1,3})_(\d+)-(\d+)_(\d+)-(\d+)_(\d+)-(\d+)$/.exec(ref || "");
   if (!m) return null;
   const n = m.slice(1).map(Number);
@@ -50,27 +34,17 @@ function emailHtml({ iq, pct, cats }, site) {
   </table></td></tr></table></body></html>`;
 }
 
-export default async (req) => {
-  if (req.method !== "POST") return new Response("Method not allowed", { status: 405 });
-  const body = await req.text();
-  if (!validSignature(body, req.headers.get("stripe-signature"), process.env.STRIPE_WEBHOOK_SECRET)) {
-    return new Response("Bad signature", { status: 400 });
-  }
-  const event = JSON.parse(body);
-  if (event.type !== "checkout.session.completed") return new Response("ignored");
 
-  const s = event.data.object;
-  const to = s.customer_details?.email;
-  const result = parseRef(s.client_reference_id);
-  if (s.payment_status !== "paid" || !to || !result) return new Response("nothing to send");
-
+export async function sendResultEmail({ to, ref, idempotencyKey }) {
+  const result = parseRef(ref);
+  if (!result || !to) return { ok: false, error: "données invalides" };
   const site = (process.env.SITE_URL || "").replace(/\/$/, "");
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
       Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
       "Content-Type": "application/json",
-      "Idempotency-Key": s.id, // Stripe peut renvoyer l'événement : un seul e-mail par paiement
+      "Idempotency-Key": idempotencyKey, // un seul e-mail par paiement
     },
     body: JSON.stringify({
       from: process.env.EMAIL_FROM,
@@ -81,7 +55,5 @@ export default async (req) => {
         result.cats.map(([n, ok, t]) => `${n} : ${ok}/${t}`).join("\n"),
     }),
   });
-  // Une erreur 500 fait réessayer Stripe automatiquement.
-  if (!r.ok) return new Response(`Email error: ${await r.text()}`, { status: 500 });
-  return new Response("sent");
-};
+  return r.ok ? { ok: true } : { ok: false, error: await r.text() };
+}

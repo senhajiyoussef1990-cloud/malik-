@@ -181,30 +181,78 @@
     const pct = Math.round(50 * (1 + erf((iq - 100) / 15 / Math.SQRT2)));
 
     const id = crypto.randomUUID();
-    // Le résultat voyage dans client_reference_id (max 200 car.) pour que le webhook Stripe puisse l'envoyer par e-mail.
+    // Le résultat voyage dans la référence du paiement pour pouvoir l'envoyer par e-mail après coup.
     const ref = `${id}__${iq}_${pct}_${cats.matrix.join("-")}_${cats.series.join("-")}_${cats.logic.join("-")}`;
     const res = { id, ref, iq, pct, cats, paid: false };
     store.set(STORE_KEY, res);
     showPaywall(res);
   }
 
-  // ---------- Paiement unique (1 €) ----------
+  // ---------- Paiement unique (1 €) via SumUp ----------
   const STORE_KEY = "cortexa_result";
   const PAY = window.CORTEXA_PAYMENT || {};
+  const SUMUP_SDK = "https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js";
 
-  function showPaywall(res) {
-    $("payMsg").textContent = PAY.link ? "" : "Mode démo : aucun lien de paiement configuré (voir config.js), le résultat se débloque sans payer.";
+  function showPaywall() {
+    $("payMsg").textContent = PAY.sumup ? "" : "Mode démo : paiement SumUp non activé (voir config.js), le résultat se débloque sans payer.";
+    $("payForm").hidden = false;
+    $("sumup-card").innerHTML = "";
+    $("payBtn").disabled = false;
     show("paywall");
   }
 
-  $("payBtn").addEventListener("click", () => {
+  const api = (body) => fetch(PAY.api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+    .then((r) => r.json());
+
+  function loadSdk() {
+    return new Promise((ok, ko) => {
+      if (window.SumUpCard) return ok();
+      const sc = document.createElement("script");
+      sc.src = SUMUP_SDK; sc.onload = ok; sc.onerror = ko;
+      document.head.appendChild(sc);
+    });
+  }
+
+  $("payForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
     const res = store.get(STORE_KEY);
     if (!res) return show("home");
-    if (!PAY.link) return unlock(res);
+    const email = $("payEmail").value.trim();
+    if (!PAY.sumup) { res.email = ""; return unlock(res); }
     $("payBtn").disabled = true;
-    const url = new URL(PAY.link);
-    url.searchParams.set("client_reference_id", res.ref);
-    location.href = url.href;
+    $("payMsg").textContent = "Préparation du paiement…";
+    try {
+      const { id, error } = await api({ action: "create", ref: res.ref, email });
+      if (!id) throw new Error(error);
+      await loadSdk();
+      $("payForm").hidden = true;
+      $("payMsg").textContent = "";
+      window.SumUpCard.mount({
+        id: "sumup-card",
+        checkoutId: id,
+        locale: "fr-FR",
+        currency: "EUR",
+        amount: "1.00",
+        onResponse: async (type) => {
+          if (type !== "success") {
+            if (type === "error" || type === "fail") $("payMsg").textContent = "Le paiement a échoué. Vérifiez votre carte et réessayez.";
+            return;
+          }
+          $("payMsg").textContent = "Vérification du paiement…";
+          try {
+            const data = await api({ action: "confirm", id });
+            if (data.paid && data.ref === res.ref) {
+              res.email = data.emailSent ? data.email : "";
+              return unlock(res);
+            }
+          } catch { /* vérification impossible */ }
+          $("payMsg").textContent = "Le paiement n'a pas pu être confirmé. Si vous avez été débité, contactez-nous.";
+        },
+      });
+    } catch (err) {
+      $("payBtn").disabled = false;
+      $("payMsg").textContent = `Paiement indisponible pour le moment${err?.message ? ` (${err.message})` : ""}. Réessayez dans un instant.`;
+    }
   });
 
   function unlock(res) {
@@ -214,31 +262,12 @@
     renderResult(res);
   }
 
-  // Retour depuis Stripe : ?session_id=cs_...
-  (async () => {
-    const params = new URLSearchParams(location.search);
-    const sid = params.get("session_id");
-    const res = store.get(STORE_KEY);
-    if (sid && res) {
-      history.replaceState(null, "", location.pathname);
-      show("calc");
-      document.querySelector("#calc h2").textContent = "Vérification du paiement…";
-      try {
-        let ok = true;
-        if (PAY.verifyUrl) {
-          const r = await fetch(`${PAY.verifyUrl}?session_id=${encodeURIComponent(sid)}`);
-          const data = await r.json();
-          ok = data.paid && data.ref === res.ref;
-          if (ok) res.email = data.email;
-        }
-        if (ok) return unlock(res);
-      } catch { /* vérification impossible */ }
-      $("payMsg").textContent = "Le paiement n'a pas pu être confirmé. Si vous avez été débité, contactez-nous.";
-      show("paywall");
-    } else if (res && res.paid && !params.has("ref")) {
+  // Résultat déjà payé : on le réaffiche si la personne revient sur le site.
+  { const res = store.get(STORE_KEY);
+    if (res && res.paid && !new URLSearchParams(location.search).has("ref")) {
+      $("emailMsg").textContent = "";
       renderResult(res);
-    }
-  })();
+    } }
 
   function renderResult({ iq, pct, cats }) {
     $("iq").textContent = iq;

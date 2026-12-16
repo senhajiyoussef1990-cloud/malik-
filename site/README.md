@@ -8,34 +8,27 @@ Parcours : accueil → genre → âge → consignes → 20 questions chronométr
 - `app.js` : navigation, minuteur, calcul du score, partage.
 - `style.css` : thème.
 
-## Paiement : 1 € pour voir le résultat (paiement unique, sans abonnement)
+## Paiement : 1 € pour voir le résultat (SumUp, paiement unique, sans abonnement)
 
-À la fin du test, le score est flouté ; le bouton « Voir mon résultat — 1 € » ouvre un Payment Link Stripe.
+À la fin du test, le score est flouté. La personne saisit son e-mail, puis paie 1 € par carte
+dans le formulaire SumUp affiché directement sur la page. Frais SumUp en ligne : 2,5 %, sans frais fixes.
 
-1. Créer un compte Stripe, puis un produit « Résultat du test de QI » à **1,00 €, paiement unique**.
-2. Créer un **Payment Link** pour ce produit. Dans « Après le paiement » → « Rediriger vers votre site » :
-   `https://VOTRE-SITE/?session_id={CHECKOUT_SESSION_ID}`
-3. Coller le lien dans `config.js` (`link`).
-4. Déployer sur **Netlify** (dossier `site/`) et ajouter la variable d'environnement `STRIPE_SECRET_KEY`.
-   La fonction `netlify/functions/verify.js` vérifie auprès de Stripe que la session est payée et correspond bien au test.
+Après le paiement, `netlify/functions/sumup.js` vérifie auprès de SumUp que le paiement est bien
+de 1 € et payé, puis envoie le résultat par e-mail via **Resend** (`lib/email.js`).
+SumUp prévient aussi le site tout seul : l'e-mail part même si la personne ferme la page.
+Un seul e-mail par paiement.
 
-Sans lien configuré, le site fonctionne en **mode démo** (résultat débloqué sans payer).
-Tester d'abord avec les clés et le lien en mode test de Stripe (carte `4242 4242 4242 4242`).
+### Mise en route
 
-## Envoi du résultat par e-mail
-
-Stripe demande l'adresse e-mail au paiement. Quand le paiement réussit, Stripe appelle
-`netlify/functions/stripe-webhook.js`, qui envoie le résultat à cette adresse via **Resend**.
-
-1. Créer un compte sur resend.com, **vérifier votre nom de domaine** (ajout de lignes DNS), créer une clé API.
-2. Dans Stripe : Développeurs → Webhooks → Ajouter un endpoint
-   `https://VOTRE-SITE/.netlify/functions/stripe-webhook`, événement `checkout.session.completed`.
-   Copier le « secret de signature » (`whsec_...`).
-3. Variables d'environnement Netlify :
-   - `STRIPE_SECRET_KEY` — `sk_...`
-   - `STRIPE_WEBHOOK_SECRET` — `whsec_...`
+1. **SumUp** : Profil → Développeurs (ou developer.sumup.com) → créer une **clé API** (`sk_live_...`).
+   Noter votre **code marchand** (ex. `MXXXXXXX`). Les paiements en ligne doivent être activés sur le compte.
+2. **Resend** (resend.com) : vérifier votre nom de domaine, créer une clé API.
+3. **Netlify** → Site configuration → Environment variables :
+   - `SUMUP_API_KEY` — `sk_live_...`
+   - `SUMUP_MERCHANT_CODE` — `MXXXXXXX`
    - `RESEND_API_KEY` — `re_...`
    - `EMAIL_FROM` — ex. `Cortexa <resultats@votre-domaine.fr>`
-   - `SITE_URL` — ex. `https://votre-site.netlify.app`
+   - `SITE_URL` — ex. `https://cortexa-qi.netlify.app`
+4. Dans `config.js`, passer `sumup: true`, puis redéployer.
 
-Un seul e-mail par paiement, même si Stripe renvoie l'événement. Si l'envoi échoue, Stripe réessaie automatiquement.
+Tant que `sumup` vaut `false`, le site est en **mode démo** : le résultat se débloque sans payer.

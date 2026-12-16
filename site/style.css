@@ -74,3 +74,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 .blurred{filter:blur(10px);user-select:none}
 .perks{list-style:none;padding:0;margin:20px auto;max-width:440px;text-align:left}
 .perks li{margin:8px 0}.perks li::before{content:"✓ ";color:var(--ok);font-weight:800}
+.payform{display:grid;gap:10px;max-width:400px;margin:0 auto 12px;text-align:left}
+.payform label{font-weight:600;font-size:14px}
+.payform input{font:inherit;font-size:16px;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.payform input:focus{outline:none;border-color:var(--accent)}
+#sumup-card{max-width:440px;margin:0 auto}
