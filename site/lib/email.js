@@ -20,7 +20,7 @@ function emailHtml({ iq, pct, cats }, site) {
   return `<!DOCTYPE html><html><body style="margin:0;background:#f6f5fb;font-family:Arial,Helvetica,sans-serif;color:#1c1b29">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:32px 16px">
   <table role="presentation" width="100%" style="max-width:520px;background:#fff;border-radius:16px;padding:32px" cellpadding="0" cellspacing="0">
-    <tr><td style="font-size:20px;font-weight:800"><span style="color:#5b3df5">◆</span> Cortexa</td></tr>
+    <tr><td style="font-size:20px;font-weight:800"><span style="color:#5b3df5">◆</span> Mon<span style="color:#5b3df5">QI</span></td></tr>
     <tr><td style="padding-top:24px;text-align:center;color:#5b3df5;font-size:13px;font-weight:700;letter-spacing:1px">VOTRE RÉSULTAT</td></tr>
     <tr><td style="text-align:center;font-size:72px;font-weight:900;color:#5b3df5;line-height:1.1">${iq}</td></tr>
     <tr><td style="text-align:center;color:#6b6a7d;font-weight:600">QI estimé</td></tr>

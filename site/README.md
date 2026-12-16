@@ -1,4 +1,4 @@
-# Cortexa — test de QI en ligne
+# MonQI — test de QI en ligne
 
 Site statique (HTML/CSS/JS, sans dépendance). Ouvrir `index.html` dans un navigateur, ou le déployer tel quel (GitHub Pages, Netlify, Vercel…).
 
@@ -27,8 +27,8 @@ Un seul e-mail par paiement.
    - `SUMUP_API_KEY` — `sk_live_...`
    - `SUMUP_MERCHANT_CODE` — `MXXXXXXX`
    - `RESEND_API_KEY` — `re_...`
-   - `EMAIL_FROM` — ex. `Cortexa <resultats@votre-domaine.fr>`
-   - `SITE_URL` — ex. `https://cortexa-qi.netlify.app`
+   - `EMAIL_FROM` — ex. `MonQI <resultats@votre-domaine.fr>`
+   - `SITE_URL` — ex. `https://monqi-test.netlify.app`
 4. **Bancontact** : demander à SumUp (formulaire de contact développeurs) d'activer Bancontact
    pour le « Payment Widget ». Il apparaît alors tout seul dans le formulaire de paiement.
    Après validation dans l'appli bancaire, le client revient sur `/?paiement=retour` et le site vérifie le paiement.

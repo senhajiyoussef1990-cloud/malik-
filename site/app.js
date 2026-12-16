@@ -317,8 +317,8 @@
     const url = new URL(location.href);
     url.search = "?ref=invite";
     url.hash = "";
-    const text = `J'ai obtenu ${$("iq").textContent} au test de QI Cortexa. Et toi ?`;
-    try { await navigator.share({ title: "Cortexa", text, url: url.href }); return; } catch (e) { if (e.name === "AbortError") return; }
+    const text = `J'ai obtenu ${$("iq").textContent} au test MonQI. Et toi ?`;
+    try { await navigator.share({ title: "MonQI", text, url: url.href }); return; } catch (e) { if (e.name === "AbortError") return; }
     try { await navigator.clipboard.writeText(`${text} ${url.href}`); $("shareMsg").textContent = "Lien copié !"; }
     catch { $("shareMsg").textContent = `${text} ${url.href}`; }
   });
