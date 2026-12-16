@@ -56,7 +56,7 @@ function emailHtml({ lang, iq, pct, cats }, site) {
     <tr><td style="text-align:center;padding:16px 0;font-size:16px">${L.better(pct)} ${verdict(iq, L)}</td></tr>
     <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px">${rows}</table></td></tr>
     <tr><td style="padding-top:24px;text-align:center">
-      <a href="${site}/?ref=invite&amp;lang=${lang}" style="background:#5b3df5;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;display:inline-block">${L.cta}</a></td></tr>
+      <a href="${site}/${lang}/?ref=invite" style="background:#5b3df5;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;display:inline-block">${L.cta}</a></td></tr>
     <tr><td style="padding-top:24px;font-size:12px;color:#6b6a7d;text-align:center">${L.foot}</td></tr>
   </table></td></tr></table></body></html>`;
 }

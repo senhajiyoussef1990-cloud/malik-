@@ -13,7 +13,13 @@
 
   // ---------- Langue ----------
   const LANG_KEY = "monqi_lang";
+  // Adresses par langue sur le vrai site : /, /fr/, /nl/, /en/ (ailleurs, ex. aperçu, on ne touche pas à l'adresse).
+  const PATH_RE = /^\/(fr|nl|en)?\/?$/;
+  const onSitePath = PATH_RE.test(location.pathname);
+  const SITE = "https://www.monqitest.com";
   function pickLang() {
+    const fromPath = location.pathname.match(PATH_RE)?.[1];
+    if (fromPath) return fromPath;
     const q = new URLSearchParams(location.search).get("lang");
     if (LANGS.includes(q)) return q;
     const saved = store.get(LANG_KEY);
@@ -35,6 +41,9 @@
     document.documentElement.lang = lang;
     document.title = t("title");
     document.querySelector('meta[name="description"]').content = t("desc");
+    $("canonical").href = location.pathname === "/" ? `${SITE}/` : `${SITE}/${lang}/`;
+    document.querySelector('meta[property="og:title"]').content = t("title");
+    document.querySelector('meta[property="og:description"]').content = t("desc");
     document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
     document.querySelectorAll("[data-i18n-html]").forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); }); // textes internes uniquement
     document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
@@ -49,6 +58,7 @@
     if (!l || l === lang) return;
     lang = l;
     store.set(LANG_KEY, lang);
+    if (onSitePath) history.replaceState(null, "", `/${lang}/${location.search}${location.hash}`);
     applyLang();
   });
 
@@ -348,8 +358,8 @@
 
   // ---------- Partage ----------
   $("shareBtn").addEventListener("click", async () => {
-    const url = new URL(location.href);
-    url.search = `?ref=invite&lang=${lang}`;
+    const url = onSitePath ? new URL(`/${lang}/`, location.origin) : new URL(location.href);
+    url.search = onSitePath ? "?ref=invite" : `?ref=invite&lang=${lang}`;
     url.hash = "";
     const text = t("share.text", { iq: $("iq").textContent });
     try { await navigator.share({ title: "MonQI", text, url: url.href }); return; } catch (e) { if (e.name === "AbortError") return; }

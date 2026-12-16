@@ -4,3 +4,17 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# Une adresse par langue (/fr/, /nl/, /en/) servie par la même page ; la langue est lue dans l'adresse.
+[[redirects]]
+  from = "/fr/*"
+  to = "/:splat"
+  status = 200
+[[redirects]]
+  from = "/nl/*"
+  to = "/:splat"
+  status = 200
+[[redirects]]
+  from = "/en/*"
+  to = "/:splat"
+  status = 200
