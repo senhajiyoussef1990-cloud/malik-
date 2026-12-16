@@ -31,6 +31,7 @@ async function create({ ref, email }) {
       merchant_code: process.env.SUMUP_MERCHANT_CODE,
       description: `Test de QI${SEP}${email}`, // l'e-mail est gardé dans le paiement lui-même
       return_url: `${site}/.netlify/functions/sumup`, // SumUp y signale chaque changement de statut
+      redirect_url: `${site}/?paiement=retour`, // retour du client après Bancontact ou la validation 3D Secure
     }),
   });
   const data = await r.json();

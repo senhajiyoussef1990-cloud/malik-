@@ -224,6 +224,8 @@
     try {
       const { id, error } = await api({ action: "create", ref: res.ref, email });
       if (!id) throw new Error(error);
+      res.checkoutId = id; // gardé pour le retour depuis l'appli Bancontact
+      store.set(STORE_KEY, res);
       await loadSdk();
       $("payForm").hidden = true;
       $("payMsg").textContent = "";
@@ -234,19 +236,8 @@
         currency: "EUR",
         amount: "1.00",
         onResponse: async (type) => {
-          if (type !== "success") {
-            if (type === "error" || type === "fail") $("payMsg").textContent = "Le paiement a échoué. Vérifiez votre carte et réessayez.";
-            return;
-          }
-          $("payMsg").textContent = "Vérification du paiement…";
-          try {
-            const data = await api({ action: "confirm", id });
-            if (data.paid && data.ref === res.ref) {
-              res.email = data.emailSent ? data.email : "";
-              return unlock(res);
-            }
-          } catch { /* vérification impossible */ }
-          $("payMsg").textContent = "Le paiement n'a pas pu être confirmé. Si vous avez été débité, contactez-nous.";
+          if (type === "success") return confirmPayment(res, id);
+          if (type === "error" || type === "fail") $("payMsg").textContent = "Le paiement a échoué. Vérifiez votre moyen de paiement et réessayez.";
         },
       });
     } catch (err) {
@@ -255,6 +246,19 @@
     }
   });
 
+  async function confirmPayment(res, id) {
+    $("payMsg").textContent = "Vérification du paiement…";
+    try {
+      const data = await api({ action: "confirm", id });
+      if (data.paid && data.ref === res.ref) {
+        res.email = data.emailSent ? data.email : "";
+        return unlock(res);
+      }
+    } catch { /* vérification impossible */ }
+    $("payMsg").textContent = "Le paiement n'a pas pu être confirmé. Si vous avez été débité, contactez-nous.";
+    return false;
+  }
+
   function unlock(res) {
     res.paid = true;
     $("emailMsg").textContent = res.email ? `Une copie de votre résultat a été envoyée à ${res.email}.` : "";
@@ -262,12 +266,20 @@
     renderResult(res);
   }
 
-  // Résultat déjà payé : on le réaffiche si la personne revient sur le site.
-  { const res = store.get(STORE_KEY);
-    if (res && res.paid && !new URLSearchParams(location.search).has("ref")) {
-      $("emailMsg").textContent = "";
-      renderResult(res);
-    } }
+  // Retour sur le site : résultat déjà payé, ou retour depuis Bancontact (appli bancaire).
+  (async () => {
+    const params = new URLSearchParams(location.search);
+    const res = store.get(STORE_KEY);
+    if (!res || params.has("ref")) return;
+    if (res.paid) { $("emailMsg").textContent = ""; return renderResult(res); }
+    if (res.checkoutId && PAY.sumup) {
+      const back = params.has("paiement");
+      if (back) history.replaceState(null, "", location.pathname);
+      if (back) show("paywall");
+      const ok = await confirmPayment(res, res.checkoutId);
+      if (!ok && !back) $("payMsg").textContent = "";
+    }
+  })();
 
   function renderResult({ iq, pct, cats }) {
     $("iq").textContent = iq;

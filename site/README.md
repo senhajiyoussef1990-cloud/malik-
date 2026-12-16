@@ -29,6 +29,9 @@ Un seul e-mail par paiement.
    - `RESEND_API_KEY` — `re_...`
    - `EMAIL_FROM` — ex. `Cortexa <resultats@votre-domaine.fr>`
    - `SITE_URL` — ex. `https://cortexa-qi.netlify.app`
-4. Dans `config.js`, passer `sumup: true`, puis redéployer.
+4. **Bancontact** : demander à SumUp (formulaire de contact développeurs) d'activer Bancontact
+   pour le « Payment Widget ». Il apparaît alors tout seul dans le formulaire de paiement.
+   Après validation dans l'appli bancaire, le client revient sur `/?paiement=retour` et le site vérifie le paiement.
+5. Dans `config.js`, passer `sumup: true`, puis redéployer.
 
 Tant que `sumup` vaut `false`, le site est en **mode démo** : le résultat se débloque sans payer.
