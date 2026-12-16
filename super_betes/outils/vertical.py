@@ -121,7 +121,7 @@ def un_vertical(sid):
           f"[2:v]{FLOU}[b3];[4:v]format=rgba,fade=in:st=0:d=0.4:alpha=1[c3];[b3][c3]overlay=0:0,fade=out:st={df - .5:.2f}:d=0.5,setsar=1[v3];"
           f"[v1][v2][v3]concat=n=3:v=1:a=0,fps=30[vc];"
           f"[3:v]format=rgba,fade=in:st=0:d=0.3:alpha=1[h];[vc][h]overlay=0:0:enable='lt(t,{da + db:.3f})'[vh];"
-          (f"[vh]select='{garde}',setpts=N/FRAME_RATE/TB[vs];[5:a]aselect='{garde}',asetpts=N/SR/TB[a];[vs]" if garde else "[vh]") + f"ass={ass}:fontsdir={os.path.join(ANIM, 'fonts', 'statique')}[v]")
+          + (f"[vh]select='{garde}',setpts=N/FRAME_RATE/TB[vs];[5:a]aselect='{garde}',asetpts=N/SR/TB[a];[vs]" if garde else "[vh]") + f"ass={ass}:fontsdir={os.path.join(ANIM, 'fonts', 'statique')}[v]")
     run("ffmpeg", "-v", "error", "-y",
         "-framerate", "30", "-loop", "1", "-t", f"{da:.3f}", "-i", img,
         "-i", p2,
