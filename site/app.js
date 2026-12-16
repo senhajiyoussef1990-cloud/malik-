@@ -7,14 +7,56 @@
     mem: {},
   };
   const TOTAL_TIME = 20 * 60;
-  const state = { profile: {}, answers: {}, cur: 0, left: TOTAL_TIME, timer: null, started: 0 };
+  const state = { profile: {}, answers: {}, cur: 0, left: TOTAL_TIME, timer: null, started: 0, screen: "home", payMsg: "", result: null, showEmail: false };
   const items = ORDER.map((i) => QUESTIONS[i]);
   let uid = 0;
+
+  // ---------- Langue ----------
+  const LANG_KEY = "monqi_lang";
+  function pickLang() {
+    const q = new URLSearchParams(location.search).get("lang");
+    if (LANGS.includes(q)) return q;
+    const saved = store.get(LANG_KEY);
+    if (LANGS.includes(saved)) return saved;
+    for (const l of navigator.languages || [navigator.language || ""]) {
+      const code = (l || "").slice(0, 2).toLowerCase();
+      if (LANGS.includes(code)) return code;
+    }
+    return "fr";
+  }
+  let lang = pickLang();
+
+  // t("clé", {variable: valeur}) : texte traduit ; repli sur le français.
+  const t = (key, vars = {}) =>
+    (T[lang][key] ?? T.fr[key] ?? key).replace(/\{(\w+)\}/g, (_, v) => vars[v] ?? "");
+  const fmtNum = (n) => new Intl.NumberFormat(NUM_LOCALE[lang]).format(n);
+
+  function applyLang() {
+    document.documentElement.lang = lang;
+    document.title = t("title");
+    document.querySelector('meta[name="description"]').content = t("desc");
+    document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); }); // textes internes uniquement
+    document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
+    document.querySelectorAll("#langs button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    $("payMsg").textContent = state.payMsg ? t(state.payMsg) : "";
+    if (state.screen === "quiz") render();
+    if (state.screen === "result" && state.result) renderResult(state.result);
+  }
+
+  $("langs").addEventListener("click", (e) => {
+    const l = e.target.closest("button")?.dataset.lang;
+    if (!l || l === lang) return;
+    lang = l;
+    store.set(LANG_KEY, lang);
+    applyLang();
+  });
 
   $("year").textContent = new Date().getFullYear();
 
   // ---------- Navigation ----------
   function show(id) {
+    state.screen = id;
     document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("active", s.id === id));
     const inQuiz = id === "quiz";
     $("progressWrap").hidden = !inQuiz;
@@ -29,19 +71,14 @@
       btn.addEventListener("click", () => {
         group.querySelectorAll(".choice").forEach((b) => b.classList.remove("sel"));
         btn.classList.add("sel");
-        state.profile[group.dataset.field] = btn.textContent;
+        state.profile[group.dataset.field] = btn.dataset.v;
         setTimeout(() => show(group.dataset.next), 180);
       })
     )
   );
 
   // Lien d'invitation : petit message d'accueil
-  if (new URLSearchParams(location.search).has("ref")) {
-    const p = document.createElement("p");
-    p.className = "muted";
-    p.textContent = "Un ami vous a invité à relever le défi. Ferez-vous mieux ?";
-    document.querySelector(".hero .lead").after(p);
-  }
+  if (new URLSearchParams(location.search).has("ref")) $("invited").hidden = false;
 
   // ---------- Dessin des figures ----------
   const LAYOUT = {
@@ -75,17 +112,20 @@
 
   // ---------- Quiz ----------
   const shuffle = (a) => a.map((v) => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map((v) => v[1]);
-  // Options mélangées une seule fois par session.
+  // Options mélangées une seule fois par session ; le texte est choisi au moment de l'affichage (langue courante).
   items.forEach((q) => {
     q._opts = q.cat === "matrix"
       ? shuffle([{ v: q.answer, ok: true }, ...q.wrong.map((v) => ({ v, ok: false }))])
-      : shuffle(q.options.map((v) => ({ v, ok: v === q.answer })));
+      : shuffle((q.options || q.t.fr.o).map((_, i) => ({ i, ok: i === q.a })));
   });
+
+  const qText = (q) => (q.t ? (q.t[lang] || q.t.fr).q : t(q.tk));
+  const optLabel = (q, o) => (q.cat === "series" ? fmtNum(q.options[o.i]) : (q.t[lang] || q.t.fr).o[o.i]);
 
   function render() {
     const q = items[state.cur];
-    $("qnum").textContent = `Question ${state.cur + 1} sur ${items.length}`;
-    $("qtext").textContent = q.text;
+    $("qnum").textContent = t("quiz.num", { n: state.cur + 1, total: items.length });
+    $("qtext").textContent = qText(q);
     $("progressBar").style.width = `${(Object.keys(state.answers).length / items.length) * 100}%`;
 
     if (q.cat === "matrix") {
@@ -100,7 +140,8 @@
     q._opts.forEach((o, i) => {
       const b = document.createElement("button");
       b.className = "opt" + (q.cat === "matrix" ? " vis" : "") + (state.answers[state.cur] === i ? " sel" : "");
-      b.innerHTML = q.cat === "matrix" ? figure(o.v) : o.v;
+      if (q.cat === "matrix") b.innerHTML = figure(o.v);
+      else b.textContent = optLabel(q, o);
       b.addEventListener("click", () => pick(i));
       box.appendChild(b);
     });
@@ -152,6 +193,7 @@
   function finish() {
     clearInterval(state.timer);
     state.timer = null;
+    $("calcTitle").textContent = t("calc.h");
     show("calc");
     const steps = document.querySelectorAll("#calcSteps li");
     steps.forEach((li) => li.classList.remove("on"));
@@ -181,20 +223,25 @@
     const pct = Math.round(50 * (1 + erf((iq - 100) / 15 / Math.SQRT2)));
 
     const id = crypto.randomUUID();
-    // Le résultat voyage dans la référence du paiement pour pouvoir l'envoyer par e-mail après coup.
-    const ref = `${id}__${iq}_${pct}_${cats.matrix.join("-")}_${cats.series.join("-")}_${cats.logic.join("-")}`;
+    // Le résultat (et la langue) voyagent dans la référence du paiement pour l'envoyer par e-mail après coup.
+    const ref = `${id}__${iq}_${pct}_${cats.matrix.join("-")}_${cats.series.join("-")}_${cats.logic.join("-")}_${lang}`;
     const res = { id, ref, iq, pct, cats, paid: false };
     store.set(STORE_KEY, res);
     showPaywall(res);
   }
 
   // ---------- Paiement unique (1 €) via SumUp ----------
-  const STORE_KEY = "cortexa_result";
+  const STORE_KEY = "cortexa_result"; // nom gardé pour retrouver les résultats déjà enregistrés
   const PAY = window.CORTEXA_PAYMENT || {};
   const SUMUP_SDK = "https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js";
 
+  function setPayMsg(key) {
+    state.payMsg = key;
+    $("payMsg").textContent = key ? t(key) : "";
+  }
+
   function showPaywall() {
-    $("payMsg").textContent = PAY.sumup ? "" : "Mode démo : paiement SumUp non activé (voir config.js), le résultat se débloque sans payer.";
+    setPayMsg(PAY.sumup ? "" : "pay.demo");
     $("payForm").hidden = false;
     $("sumup-card").innerHTML = "";
     $("payBtn").disabled = false;
@@ -220,7 +267,7 @@
     const email = $("payEmail").value.trim();
     if (!PAY.sumup) { res.email = ""; return unlock(res); }
     $("payBtn").disabled = true;
-    $("payMsg").textContent = "Préparation du paiement…";
+    setPayMsg("pay.preparing");
     try {
       const { id, error } = await api({ action: "create", ref: res.ref, email });
       if (!id) throw new Error(error);
@@ -228,26 +275,26 @@
       store.set(STORE_KEY, res);
       await loadSdk();
       $("payForm").hidden = true;
-      $("payMsg").textContent = "";
+      setPayMsg("");
       window.SumUpCard.mount({
         id: "sumup-card",
         checkoutId: id,
-        locale: "fr-BE",
+        locale: SUMUP_LOCALE[lang],
         currency: "EUR",
         amount: "1.00",
         onResponse: async (type) => {
           if (type === "success") return confirmPayment(res, id);
-          if (type === "error" || type === "fail") $("payMsg").textContent = "Le paiement a échoué. Vérifiez votre moyen de paiement et réessayez.";
+          if (type === "error" || type === "fail") setPayMsg("pay.failed");
         },
       });
-    } catch (err) {
+    } catch {
       $("payBtn").disabled = false;
-      $("payMsg").textContent = `Paiement indisponible pour le moment${err?.message ? ` (${err.message})` : ""}. Réessayez dans un instant.`;
+      setPayMsg("pay.unavailable");
     }
   });
 
   async function confirmPayment(res, id) {
-    $("payMsg").textContent = "Vérification du paiement…";
+    setPayMsg("calc.verify");
     try {
       const data = await api({ action: "confirm", id });
       if (data.paid && data.ref === res.ref) {
@@ -255,44 +302,31 @@
         return unlock(res);
       }
     } catch { /* vérification impossible */ }
-    $("payMsg").textContent = "Le paiement n'a pas pu être confirmé. Si vous avez été débité, contactez-nous.";
+    setPayMsg("pay.unconfirmed");
     return false;
   }
 
   function unlock(res) {
     res.paid = true;
-    $("emailMsg").textContent = res.email ? `Une copie de votre résultat a été envoyée à ${res.email}.` : "";
     store.set(STORE_KEY, res);
+    setPayMsg("");
+    state.showEmail = true;
     renderResult(res);
   }
 
-  // Retour sur le site : résultat déjà payé, ou retour depuis Bancontact (appli bancaire).
-  (async () => {
-    const params = new URLSearchParams(location.search);
-    const res = store.get(STORE_KEY);
-    if (!res || params.has("ref")) return;
-    if (res.paid) { $("emailMsg").textContent = ""; return renderResult(res); }
-    if (res.checkoutId && PAY.sumup) {
-      const back = params.has("paiement");
-      if (back) history.replaceState(null, "", location.pathname);
-      if (back) show("paywall");
-      const ok = await confirmPayment(res, res.checkoutId);
-      if (!ok && !back) $("payMsg").textContent = "";
-    }
-  })();
-
-  function renderResult({ iq, pct, cats }) {
+  function renderResult(res) {
+    const { iq, pct, cats } = res;
+    state.result = res;
     $("iq").textContent = iq;
-    $("verdict").textContent =
-      `Vous faites mieux que ${pct} % de la population. ` +
-      (iq >= 130 ? "Résultat exceptionnel !" : iq >= 115 ? "Très bon raisonnement." : iq >= 85 ? "Dans la moyenne." : "Avec un peu d'entraînement, vous progresserez vite.");
+    $("verdict").textContent = `${t("res.better", { pct })} ` +
+      t(iq >= 130 ? "res.v130" : iq >= 115 ? "res.v115" : iq >= 85 ? "res.v85" : "res.vlow");
+    $("emailMsg").textContent = state.showEmail && res.email ? t("res.sent", { email: res.email }) : "";
 
-    const names = { matrix: "Matrices", series: "Suites logiques", logic: "Logique verbale" };
     $("breakdown").innerHTML = Object.entries(cats).map(([k, [ok, n]]) =>
-      `<div class="brow"><b>${names[k]}</b><div class="track"><div style="width:${(ok / n) * 100}%"></div></div><span>${ok}/${n}</span></div>`).join("");
+      `<div class="brow"><b>${t("cat." + k)}</b><div class="track"><div style="width:${(ok / n) * 100}%"></div></div><span>${ok}/${n}</span></div>`).join("");
 
     drawGauss(iq);
-    show("result");
+    if (state.screen !== "result") show("result");
   }
 
   function drawGauss(iq) {
@@ -304,23 +338,40 @@
     const area = `${d} L${W} ${H - 25} Z`;
     const mx = X(Math.min(hi, Math.max(lo, iq)));
     const labels = [70, 85, 100, 115, 130].map((v) => `<text x="${X(v)}" y="${H - 6}" text-anchor="middle" font-size="12" fill="#6b6a7d">${v}</text>`).join("");
-    $("gauss").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Position sur la courbe de Gauss">
+    $("gauss").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${t("res.gauss")}">
       <defs><clipPath id="clipL"><rect width="${mx}" height="${H}"/></clipPath></defs>
       <path d="${area}" fill="#e4e2ef"/><path d="${area}" fill="#c9bcff" clip-path="url(#clipL)"/>
       <path d="${d}" fill="none" stroke="#5b3df5" stroke-width="2"/>
       <line x1="${mx}" x2="${mx}" y1="8" y2="${H - 25}" stroke="#5b3df5" stroke-width="2" stroke-dasharray="4 3"/>
-      <text x="${mx}" y="12" text-anchor="middle" font-size="12" font-weight="700" fill="#5b3df5">Vous</text>${labels}</svg>`;
+      <text x="${mx}" y="12" text-anchor="middle" font-size="12" font-weight="700" fill="#5b3df5">${t("res.you")}</text>${labels}</svg>`;
   }
 
   // ---------- Partage ----------
   $("shareBtn").addEventListener("click", async () => {
     const url = new URL(location.href);
-    url.search = "?ref=invite";
+    url.search = `?ref=invite&lang=${lang}`;
     url.hash = "";
-    const text = `J'ai obtenu ${$("iq").textContent} au test MonQI. Et toi ?`;
+    const text = t("share.text", { iq: $("iq").textContent });
     try { await navigator.share({ title: "MonQI", text, url: url.href }); return; } catch (e) { if (e.name === "AbortError") return; }
-    try { await navigator.clipboard.writeText(`${text} ${url.href}`); $("shareMsg").textContent = "Lien copié !"; }
+    try { await navigator.clipboard.writeText(`${text} ${url.href}`); $("shareMsg").textContent = t("share.copied"); }
     catch { $("shareMsg").textContent = `${text} ${url.href}`; }
   });
-  $("retryBtn").addEventListener("click", () => { store.del(STORE_KEY); show("ready"); });
+  $("retryBtn").addEventListener("click", () => { store.del(STORE_KEY); state.result = null; show("ready"); });
+
+  applyLang();
+
+  // Retour sur le site : résultat déjà payé, ou retour depuis Bancontact (appli bancaire).
+  (async () => {
+    const params = new URLSearchParams(location.search);
+    const res = store.get(STORE_KEY);
+    if (!res || params.has("ref")) return;
+    if (res.paid) return renderResult(res);
+    if (res.checkoutId && PAY.sumup) {
+      const back = params.has("paiement");
+      if (back) history.replaceState(null, "", location.pathname);
+      if (back) show("paywall");
+      const ok = await confirmPayment(res, res.checkoutId);
+      if (!ok && !back) setPayMsg("");
+    }
+  })();
 })();

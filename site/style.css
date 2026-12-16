@@ -82,3 +82,9 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 .payform .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--muted);cursor:pointer}
 .consent input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--accent)}
 .brand em{font-style:normal;color:var(--accent)}
+.langs{display:flex;gap:2px;margin-left:auto;background:var(--bg);border-radius:10px;padding:3px}
+.langs button{font:inherit;font-size:13px;font-weight:700;border:0;background:transparent;color:var(--muted);padding:8px 10px;min-height:36px;border-radius:8px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--card);color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.langs button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.progress:not([hidden])+.timer:not([hidden])+.langs{margin-left:0}
+@media (max-width:520px){.top{flex-wrap:wrap;row-gap:10px}.progress{order:5;flex:1 0 100%}.timer{margin-left:auto}}
