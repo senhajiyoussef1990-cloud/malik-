@@ -27,7 +27,7 @@ Un seul e-mail par paiement.
    - `SUMUP_API_KEY` — `sk_live_...`
    - `SUMUP_MERCHANT_CODE` — `MXXXXXXX`
    - `GMAIL_USER`, `GMAIL_APP_PASSWORD` — voir plus bas
-   - `SITE_URL` — ex. `https://monqi-test.netlify.app`
+   - `SITE_URL` — ex. `https://monqitest.com`
 4. **Bancontact** : demander à SumUp (formulaire de contact développeurs) d'activer Bancontact
    pour le « Payment Widget ». Il apparaît alors tout seul dans le formulaire de paiement.
    Après validation dans l'appli bancaire, le client revient sur `/?paiement=retour` et le site vérifie le paiement.

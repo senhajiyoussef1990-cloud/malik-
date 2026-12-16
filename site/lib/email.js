@@ -66,7 +66,7 @@ function emailHtml({ lang, iq, pct, cats }, site) {
 // Variables d'environnement Netlify :
 //   GMAIL_USER          votre adresse Gmail (ex. monqi.resultats@gmail.com)
 //   GMAIL_APP_PASSWORD  mot de passe d'application Google (16 lettres), PAS votre mot de passe Gmail
-//   SITE_URL            ex. "https://monqi-test.netlify.app"
+//   SITE_URL            ex. "https://monqitest.com"
 let transport;
 function gmail() {
   transport ??= nodemailer.createTransport({
