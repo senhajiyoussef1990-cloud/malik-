@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MonQI">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <circle cx="21" cy="21" r="8" fill="#fff"/>
+  <path d="M43 13l9 15H34z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="13.5" y="35.5" width="15" height="15" rx="3" fill="#fff" fill-opacity=".55"/>
+  <path d="M43 33l3.2 6.8L53 43l-6.8 3.2L43 53l-3.2-6.8L33 43l6.8-3.2z" fill="#ffd23f"/>
+</svg>

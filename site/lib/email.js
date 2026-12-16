@@ -44,19 +44,19 @@ function emailHtml({ lang, iq, pct, cats }, site) {
   const rows = cats.map(([name, ok, n]) => `
     <tr><td style="padding:6px 0;font-weight:600;width:140px">${name}</td>
       <td style="padding:6px 8px"><div style="background:#e4e2ef;border-radius:99px;height:10px">
-        <div style="background:#8b5cf6;border-radius:99px;height:10px;width:${Math.round((ok / n) * 100)}%"></div></div></td>
+        <div style="background:#14b8a6;border-radius:99px;height:10px;width:${Math.round((ok / n) * 100)}%"></div></div></td>
       <td style="padding:6px 0;text-align:right;width:40px">${ok}/${n}</td></tr>`).join("");
   return `<!DOCTYPE html><html lang="${lang}"><body style="margin:0;background:#f6f5fb;font-family:Arial,Helvetica,sans-serif;color:#1c1b29">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:32px 16px">
   <table role="presentation" width="100%" style="max-width:520px;background:#fff;border-radius:16px;padding:32px" cellpadding="0" cellspacing="0">
-    <tr><td style="font-size:20px;font-weight:800"><span style="color:#5b3df5">◆</span> Mon<span style="color:#5b3df5">QI</span></td></tr>
-    <tr><td style="padding-top:24px;text-align:center;color:#5b3df5;font-size:13px;font-weight:700;letter-spacing:1px">${L.head}</td></tr>
-    <tr><td style="text-align:center;font-size:72px;font-weight:900;color:#5b3df5;line-height:1.1">${iq}</td></tr>
+    <tr><td style="font-size:20px;font-weight:800"><span style="color:#2f6bff">◆</span> Mon<span style="color:#2f6bff">QI</span></td></tr>
+    <tr><td style="padding-top:24px;text-align:center;color:#2f6bff;font-size:13px;font-weight:700;letter-spacing:1px">${L.head}</td></tr>
+    <tr><td style="text-align:center;font-size:72px;font-weight:900;color:#2f6bff;line-height:1.1">${iq}</td></tr>
     <tr><td style="text-align:center;color:#6b6a7d;font-weight:600">${L.iq}</td></tr>
     <tr><td style="text-align:center;padding:16px 0;font-size:16px">${L.better(pct)} ${verdict(iq, L)}</td></tr>
     <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px">${rows}</table></td></tr>
     <tr><td style="padding-top:24px;text-align:center">
-      <a href="${site}/${lang}/?ref=invite" style="background:#5b3df5;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;display:inline-block">${L.cta}</a></td></tr>
+      <a href="${site}/${lang}/?ref=invite" style="background:#2f6bff;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;display:inline-block">${L.cta}</a></td></tr>
     <tr><td style="padding-top:24px;font-size:12px;color:#6b6a7d;text-align:center">${L.foot}</td></tr>
   </table></td></tr></table></body></html>`;
 }

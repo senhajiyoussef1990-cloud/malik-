@@ -67,6 +67,7 @@
   // ---------- Navigation ----------
   function show(id) {
     state.screen = id;
+    document.body.dataset.screen = id;
     document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("active", s.id === id));
     const inQuiz = id === "quiz";
     $("progressWrap").hidden = !inQuiz;
@@ -100,7 +101,7 @@
   const SIZE = { 1: 26, 2: 15, 3: 14, 4: 14, 5: 11, 6: 11 };
 
   function shape(s, x, y, r, fill) {
-    const a = `fill="${fill}" stroke="#1c1b29" stroke-width="2.5" stroke-linejoin="round"`;
+    const a = `fill="${fill}" stroke="#1b2540" stroke-width="2.5" stroke-linejoin="round"`;
     const pts = (arr) => arr.map(([px, py]) => `${x + px},${y + py}`).join(" ");
     switch (s) {
       case "circle": return `<circle cx="${x}" cy="${y}" r="${r}" ${a}/>`;
@@ -113,10 +114,10 @@
 
   function figure(c) {
     const id = "g" + uid++;
-    const fill = c.f === "solid" ? "#5b3df5" : c.f === "empty" ? "#fff" : `url(#${id})`;
+    const fill = c.f === "solid" ? "#2f6bff" : c.f === "empty" ? "#fff" : `url(#${id})`;
     const body = LAYOUT[c.n].map(([x, y]) => shape(c.s, x, y, SIZE[c.n], fill)).join("");
     return `<svg viewBox="0 0 100 100" aria-hidden="true">
-      <defs><linearGradient id="${id}"><stop offset="50%" stop-color="#5b3df5"/><stop offset="50%" stop-color="#fff"/></linearGradient></defs>
+      <defs><linearGradient id="${id}"><stop offset="50%" stop-color="#2f6bff"/><stop offset="50%" stop-color="#fff"/></linearGradient></defs>
       <g transform="rotate(${c.r || 0} 50 50)">${body}</g></svg>`;
   }
 
@@ -347,13 +348,13 @@
     for (let v = lo; v <= hi; v++) d += ` L${X(v).toFixed(1)} ${Y(v).toFixed(1)}`;
     const area = `${d} L${W} ${H - 25} Z`;
     const mx = X(Math.min(hi, Math.max(lo, iq)));
-    const labels = [70, 85, 100, 115, 130].map((v) => `<text x="${X(v)}" y="${H - 6}" text-anchor="middle" font-size="12" fill="#6b6a7d">${v}</text>`).join("");
+    const labels = [70, 85, 100, 115, 130].map((v) => `<text x="${X(v)}" y="${H - 6}" text-anchor="middle" font-size="12" fill="#5d6b88">${v}</text>`).join("");
     $("gauss").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${t("res.gauss")}">
       <defs><clipPath id="clipL"><rect width="${mx}" height="${H}"/></clipPath></defs>
-      <path d="${area}" fill="#e4e2ef"/><path d="${area}" fill="#c9bcff" clip-path="url(#clipL)"/>
-      <path d="${d}" fill="none" stroke="#5b3df5" stroke-width="2"/>
-      <line x1="${mx}" x2="${mx}" y1="8" y2="${H - 25}" stroke="#5b3df5" stroke-width="2" stroke-dasharray="4 3"/>
-      <text x="${mx}" y="12" text-anchor="middle" font-size="12" font-weight="700" fill="#5b3df5">${t("res.you")}</text>${labels}</svg>`;
+      <path d="${area}" fill="#e3ebf7"/><path d="${area}" fill="#b9cfff" clip-path="url(#clipL)"/>
+      <path d="${d}" fill="none" stroke="#2f6bff" stroke-width="2"/>
+      <line x1="${mx}" x2="${mx}" y1="8" y2="${H - 25}" stroke="#2f6bff" stroke-width="2" stroke-dasharray="4 3"/>
+      <text x="${mx}" y="12" text-anchor="middle" font-size="12" font-weight="700" fill="#2f6bff">${t("res.you")}</text>${labels}</svg>`;
   }
 
   // ---------- Partage ----------
