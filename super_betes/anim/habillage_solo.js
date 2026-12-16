@@ -35,7 +35,7 @@ const police = fs.readFileSync(path.join(D, 'fonts/Montserrat.ttf')).toString('b
           titre(c, `épisode ${s.numero_ep} · sur la chaîne`, 960, 630, 54, { couleur: CREME, poids: 800 });
           boutonAbonne(c, 1, 0, 9, 960, 850, 99);
         } else {
-          const im = new Image(); im.src = img; await im.decode(); c.drawImage(im, 200, -54, 2150, 1210);
+          const im = new Image(); im.src = img; await im.decode(); c.drawImage(im, 0, -108, 2304, 1296);
           const d = c.createLinearGradient(0, 0, 1150, 0); d.addColorStop(0, 'rgba(0,0,0,.7)'); d.addColorStop(.6, 'rgba(0,0,0,.35)'); d.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = d; c.fillRect(0, 0, 1920, 1080);
           titre(c, s.l1, 520, 270, ajuste(s.l1, 140, 940), { couleur: CREME, contour: BRUN });
           titre(c, s.l2, 520, 450, ajuste(s.l2, 180, 960), { couleur: JAUNE, contour: BRUN });
