@@ -1,5 +1,11 @@
 (() => {
   const $ = (id) => document.getElementById(id);
+  const store = {
+    get(k) { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return store.mem[k] ?? null; } },
+    set(k, v) { store.mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+    del(k) { delete store.mem[k]; try { localStorage.removeItem(k); } catch {} },
+    mem: {},
+  };
   const TOTAL_TIME = 20 * 60;
   const state = { profile: {}, answers: {}, cur: 0, left: TOTAL_TIME, timer: null, started: 0 };
   const items = ORDER.map((i) => QUESTIONS[i]);
@@ -178,7 +184,7 @@
     // Le résultat voyage dans client_reference_id (max 200 car.) pour que le webhook Stripe puisse l'envoyer par e-mail.
     const ref = `${id}__${iq}_${pct}_${cats.matrix.join("-")}_${cats.series.join("-")}_${cats.logic.join("-")}`;
     const res = { id, ref, iq, pct, cats, paid: false };
-    localStorage.setItem(STORE_KEY, JSON.stringify(res));
+    store.set(STORE_KEY, res);
     showPaywall(res);
   }
 
@@ -192,7 +198,7 @@
   }
 
   $("payBtn").addEventListener("click", () => {
-    const res = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+    const res = store.get(STORE_KEY);
     if (!res) return show("home");
     if (!PAY.link) return unlock(res);
     $("payBtn").disabled = true;
@@ -204,7 +210,7 @@
   function unlock(res) {
     res.paid = true;
     $("emailMsg").textContent = res.email ? `Une copie de votre résultat a été envoyée à ${res.email}.` : "";
-    localStorage.setItem(STORE_KEY, JSON.stringify(res));
+    store.set(STORE_KEY, res);
     renderResult(res);
   }
 
@@ -212,7 +218,7 @@
   (async () => {
     const params = new URLSearchParams(location.search);
     const sid = params.get("session_id");
-    const res = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+    const res = store.get(STORE_KEY);
     if (sid && res) {
       history.replaceState(null, "", location.pathname);
       show("calc");
@@ -271,10 +277,9 @@
     url.search = "?ref=invite";
     url.hash = "";
     const text = `J'ai obtenu ${$("iq").textContent} au test de QI Cortexa. Et toi ?`;
-    try {
-      if (navigator.share) await navigator.share({ title: "Cortexa", text, url: url.href });
-      else { await navigator.clipboard.writeText(`${text} ${url.href}`); $("shareMsg").textContent = "Lien copié !"; }
-    } catch { /* partage annulé */ }
+    try { await navigator.share({ title: "Cortexa", text, url: url.href }); return; } catch (e) { if (e.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(`${text} ${url.href}`); $("shareMsg").textContent = "Lien copié !"; }
+    catch { $("shareMsg").textContent = `${text} ${url.href}`; }
   });
-  $("retryBtn").addEventListener("click", () => { localStorage.removeItem(STORE_KEY); show("ready"); });
+  $("retryBtn").addEventListener("click", () => { store.del(STORE_KEY); show("ready"); });
 })();
