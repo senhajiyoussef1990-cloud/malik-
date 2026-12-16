@@ -8,5 +8,9 @@ export default async (req) => {
   });
   if (!r.ok) return Response.json({ paid: false }, { status: 404 });
   const s = await r.json();
-  return Response.json({ paid: s.payment_status === "paid", ref: s.client_reference_id });
+  return Response.json({
+    paid: s.payment_status === "paid",
+    ref: s.client_reference_id,
+    email: s.customer_details?.email || null,
+  });
 };

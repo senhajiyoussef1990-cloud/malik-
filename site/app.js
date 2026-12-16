@@ -174,7 +174,10 @@
     const iq = Math.max(65, Math.min(150, Math.round(100 + 15 * ((raw - 0.5) / 0.18)) + bonus));
     const pct = Math.round(50 * (1 + erf((iq - 100) / 15 / Math.SQRT2)));
 
-    const res = { id: crypto.randomUUID(), iq, pct, cats, paid: false };
+    const id = crypto.randomUUID();
+    // Le résultat voyage dans client_reference_id (max 200 car.) pour que le webhook Stripe puisse l'envoyer par e-mail.
+    const ref = `${id}__${iq}_${pct}_${cats.matrix.join("-")}_${cats.series.join("-")}_${cats.logic.join("-")}`;
+    const res = { id, ref, iq, pct, cats, paid: false };
     localStorage.setItem(STORE_KEY, JSON.stringify(res));
     showPaywall(res);
   }
@@ -194,12 +197,13 @@
     if (!PAY.link) return unlock(res);
     $("payBtn").disabled = true;
     const url = new URL(PAY.link);
-    url.searchParams.set("client_reference_id", res.id);
+    url.searchParams.set("client_reference_id", res.ref);
     location.href = url.href;
   });
 
   function unlock(res) {
     res.paid = true;
+    $("emailMsg").textContent = res.email ? `Une copie de votre résultat a été envoyée à ${res.email}.` : "";
     localStorage.setItem(STORE_KEY, JSON.stringify(res));
     renderResult(res);
   }
@@ -218,7 +222,8 @@
         if (PAY.verifyUrl) {
           const r = await fetch(`${PAY.verifyUrl}?session_id=${encodeURIComponent(sid)}`);
           const data = await r.json();
-          ok = data.paid && data.ref === res.id;
+          ok = data.paid && data.ref === res.ref;
+          if (ok) res.email = data.email;
         }
         if (ok) return unlock(res);
       } catch { /* vérification impossible */ }

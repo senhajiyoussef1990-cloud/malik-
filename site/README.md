@@ -21,3 +21,21 @@ Parcours : accueil → genre → âge → consignes → 20 questions chronométr
 
 Sans lien configuré, le site fonctionne en **mode démo** (résultat débloqué sans payer).
 Tester d'abord avec les clés et le lien en mode test de Stripe (carte `4242 4242 4242 4242`).
+
+## Envoi du résultat par e-mail
+
+Stripe demande l'adresse e-mail au paiement. Quand le paiement réussit, Stripe appelle
+`netlify/functions/stripe-webhook.js`, qui envoie le résultat à cette adresse via **Resend**.
+
+1. Créer un compte sur resend.com, **vérifier votre nom de domaine** (ajout de lignes DNS), créer une clé API.
+2. Dans Stripe : Développeurs → Webhooks → Ajouter un endpoint
+   `https://VOTRE-SITE/.netlify/functions/stripe-webhook`, événement `checkout.session.completed`.
+   Copier le « secret de signature » (`whsec_...`).
+3. Variables d'environnement Netlify :
+   - `STRIPE_SECRET_KEY` — `sk_...`
+   - `STRIPE_WEBHOOK_SECRET` — `whsec_...`
+   - `RESEND_API_KEY` — `re_...`
+   - `EMAIL_FROM` — ex. `Cortexa <resultats@votre-domaine.fr>`
+   - `SITE_URL` — ex. `https://votre-site.netlify.app`
+
+Un seul e-mail par paiement, même si Stripe renvoie l'événement. Si l'envoi échoue, Stripe réessaie automatiquement.
