@@ -140,3 +140,83 @@ function activiteJosiane(T, S) {
     },
   };
 }
+
+// ===================================================================== épisode 2
+const apresMuet = (S) => S.debut + 6;
+function dechet(c, x, y, s, ang, k) {
+  c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s); c.strokeStyle = BRUN; c.lineWidth = 4;
+  if (k % 3 === 0) { c.fillStyle = '#f2d03a'; c.beginPath(); c.moveTo(-30, 0); c.quadraticCurveTo(0, -36, 30, 0); c.quadraticCurveTo(0, -14, -30, 0); c.fill(); c.stroke(); }          // peau de banane
+  else if (k % 3 === 1) { c.fillStyle = '#f4ecd0'; c.beginPath(); c.ellipse(0, 0, 14, 22, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#d23a2a'; c.beginPath(); c.ellipse(0, -22, 16, 7, 0, 0, 7); c.ellipse(0, 22, 16, 7, 0, 0, 7); c.fill(); c.stroke(); } // trognon
+  else { c.fillStyle = '#b8c4cc'; c.beginPath(); c.roundRect(-14, -24, 28, 48, 6); c.fill(); c.stroke(); c.fillStyle = ROUGE; c.fillRect(-14, -6, 28, 14); }  // canette
+  c.restore();
+}
+// GILBERT : il fouille une poubelle ; au moindre bruit (une canette qui tombe), il fait le mort.
+function activiteGilbert(T, S, JEU, GX, GY, GS) {
+  const d0 = apresMuet(S), lancers = [], peurs = [];
+  for (let a = d0; a < S.fin - 2; a += 1.7) lancers.push(a);
+  for (let a = d0 + 6; a < S.fin - 3; a += 11) if (libre(a, JEU, .6) > .99 && libre(a + 1.8, JEU, .6) > .99) peurs.push(a);
+  peurs.forEach(a => son('clac', a, .3));
+  const bx = GX + 430 * GS, by = GY;
+  return {
+    mort: (t) => { let m = 0; for (const a of peurs) m = Math.max(m, fenetre(t, a + .15, a + 1.9, .12)); return m; },
+    dessine: (c, t, k, mortK) => {
+      if (t < d0 - 1) return;
+      poubelle(c, bx, by, 1.3);
+      lancers.forEach((a, i) => { const d = t - a; if (d < 0 || d > 1.2 || mortK > .3) return; const p = d / 1.2;
+        c.save(); c.globalAlpha = k * (1 - p * p); dechet(c, bx - 40 - p * 420, by - 250 - Math.sin(p * Math.PI) * 220 + p * 230, 1.2, p * 9 + i, i); c.restore(); });
+      peurs.forEach((a, i) => { const d = t - a; if (d < -.3 || d > 2) return; dechet(c, bx + 120 + clamp(d / .3) * 40, by - 270 + clamp(d / .35) ** 2 * 250, 1.3, clamp(d / .35) * 2.4, 2); });
+    },
+  };
+}
+// DÉDÉ : sur sa branche, il imite les cris des autres (fausses alertes) en boucle.
+function activiteDede(T, S, JEU) {
+  const d0 = apresMuet(S), cris = [];
+  for (let a = d0; a < S.fin - 2; a += 2.6) cris.push(a);
+  return {
+    bec: (t, k) => { let b = 0; for (const a of cris) { const d = t - a; if (d > 0 && d < .9) b = Math.abs(Math.sin(d * 14)) * k; } return b; },
+    dessine: (c, t, x, y, k) => cris.forEach((a, i) => {
+      const d = t - a; if (d < 0 || d > 1.6 || k <= .05) return; const q = d / 1.6;
+      c.save(); c.globalAlpha = k * (1 - q); c.translate(x + 110 + q * 90, y - 290 - q * 120); c.rotate(Math.sin(d * 6) * .15); c.scale(1.7, 1.7);
+      if (i % 3 === 2) titre(c, '!', 0, 0, 70, { couleur: JAUNE, contour: BRUN }); else { c.fillStyle = ['#ff7a5a', '#7ad0ff', '#b48aff'][i % 3]; c.strokeStyle = BRUN; c.lineWidth = 4; c.beginPath(); c.ellipse(0, 0, 16, 12, -.3, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.moveTo(14, -2); c.lineTo(14, -52); c.lineTo(34, -42); c.stroke(); }
+      c.restore();
+    }),
+  };
+}
+// VANESSA : elle voltige au-dessus des herbes en clignotant.
+function activiteVanessa(T, S, JEU) {
+  const d0 = apresMuet(S);
+  return {
+    vol: (t, k) => t < d0 ? 0 : k,
+    dy: (t, k) => t < d0 ? 0 : -k * (90 + Math.sin(t * 1.7) * 40),
+    dx: (t, k) => t < d0 ? 0 : k * Math.sin(t * .6) * 120,
+    dessine: (c, t, x, y, k) => { if (t < d0 || k <= .05) return; for (let i = 0; i < 8; i++) { const [n, p] = cycle(t, 1.4, i * .175); plancton(c, x - 40 - p * 160 + Math.sin(n + i) * 30, y + 20 + Math.sin(p * 6 + i) * 30, 5, k * (1 - p), t + i); } },
+  };
+}
+// JESSICA : elle se balance comme une fleur dans le vent et attrape les mouches qui s'approchent.
+function activiteJessica(T, S, JEU, JX, JY, JS) {
+  const d0 = apresMuet(S), prises = [];
+  for (let a = d0; a < S.fin - 3; a += 6.5) if (libre(a + 2.2, JEU, .4) > .99) prises.push(a);
+  prises.forEach(a => son('clac', a + 2.2, .25));
+  return {
+    balance: (t, k) => t < d0 ? 0 : Math.sin(t * 1.3) * .045 * k,
+    frappe: (t) => { let f = 0; for (const a of prises) f = Math.max(f, fenetre(t, a + 2.1, a + 2.9, .08)); return f; },
+    dessine: (c, t) => prises.forEach((a, i) => { const d = t - a; if (d < 0 || d > 2.25) return; const q = easeOut(clamp(d / 2.1));
+      mouche(c, lerp(JX + 900, JX + 260 * JS * .8, q) + Math.sin(d * 9) * 30, lerp(JY - 700, JY - 330 * JS, q) + Math.cos(d * 7) * 25, 1.3, t); }),
+  };
+}
+// JEAN-MICHEL : caché dans les roseaux, il repère aux jumelles le prochain nid à squatter.
+function activiteJeanMichel(T, S, JEU) {
+  const d0 = apresMuet(S);
+  return {
+    jumelles: (t, k) => t < d0 ? 0 : k * clamp(sstep(.15, .3, ((t - d0) / 5) % 1) - sstep(.8, .95, ((t - d0) / 5) % 1)),
+    regard: (t) => [.3 + Math.sin(t * .9) * .5, .1],
+  };
+}
+// MIREILLE : elle rampe sur le sable en changeant de couleur.
+function activiteMireille(T, S, JEU) {
+  const d0 = apresMuet(S);
+  return {
+    dx: (t, k) => t < d0 ? 0 : Math.sin((t - d0) * .45) * 160 * k,
+    teinte: (t, k) => t < d0 ? 0 : Math.sin((t - d0) * .7) * 45 * k,
+  };
+}

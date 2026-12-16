@@ -180,15 +180,18 @@ function secGilbert() {
   [D('s6_02'), ...moyen], [T.langue - .2, ...tete], [T.coeur, ...moyen], [D('s6_03'), ...duo], [T.liquide, ...V(GX - 100, GY - 250, 1.3)], [T.cadavre, ...V(1500, GY - 300, 1.5)], [D('s6_04'), ...duo], [T.va, ...LARGE], [T.minutes, ...moyen],
   [D('s6_05'), ...moyen], [T.annule, ...proche], [D('s6_06'), ...LARGE], [T.courage, ...proche]];
   const cam = rythme(cam0, 's6', [() => moyen, () => proche, () => duo, () => tete]);
+  const ACT = activiteGilbert(T, S, JEU, GX, GY, GS);
   return (c, t) => {
     const r0 = TL.R.s6_00, ig = r0.mots.findIndex(([, , m]) => norm(m).startsWith('gratter')), finMuet = r0.t + (ig >= 0 ? r0.mots[ig][0] : 0);
     const muetMort = typeof MUET !== 'undefined' && MUET.s6 === 'mort' ? sstep(S.debut, S.debut + .3, t) - sstep(finMuet - .1, finMuet + .5, t) : 0;
-    const mort = Math.max(muetMort, sstep(T.meurt - .1, T.meurt + .4, t) - sstep(T.releve - .2, T.releve + .5, t));
+    const mort = Math.max(muetMort, sstep(T.meurt - .1, T.meurt + .4, t) - sstep(T.releve - .2, T.releve + .5, t), ACT.mort(t));
+    const kA = libre(t, JEU);
     const dents = fen(t, T.sort, T.envie, .2), langue = Math.max(muetMort, sstep(T.langue - .2, T.langue + .3, t) * mort);
     const renardX = cle(t, [[T.renard - .5, 2300], [T.renard + .8, 1700], [T.va, 1700], [T.va + 2.5, 2500]]), renMarche = t > T.renard - .5 && t < T.renard + .8 || t > T.va ? t : 0;
     const nez = fen(t, T.cadavre - .3, T.va + .5, .3), renifle = fen(t, T.renifle - .1, T.renifle + 1.4, .2);
     sceneRoute(c, t, plans(t, cam), (c) => {
       if (t > T.renard - .6 && t < T.va + 3) renard(c, renardX - renifle * 80, GY, .95, { sens: -1, marche: renMarche, nez, regard: [.6, .1], ferme: clignement(t, 4), sourire: -.3 * nez + .3 });
+      ACT.dessine(c, t, kA, mort);
       jouer(c, 'opossum', GX, GY, GS, t, JEU, { ferme: clignement(t, 6), sourire: .6 }, (o) => opossum(c, GX, GY, GS, { ...o, mort, langue, dents, ferme: mort > .5 ? 0 : o.ferme }), 6);
       if (mort > .5 && t > T.bave) for (let i = 0; i < 3; i++) { const q = ((t - T.bave) * .7 + i / 3) % 1; rond(c, GX + 300 * GS, GY - 60 + q * 50, 8 * (1 - q), 'rgba(220,240,255,.8)'); }
       if (t > T.liquide - .2 && t < T.va + 2) bouffee(c, GX - 260, GY - 100, 380, t);
@@ -250,6 +253,7 @@ function secDede() {
   const cam = rythme(cam0, 's5', [() => moyen, () => duo, () => proche, () => sur]);
   // trajet de Dédé : descend chercher le scarabée puis remonte
   const vol = (t) => { const a = T.descend - .2, b = T.ramasse + 1.3, c2 = b + 1.2; if (t < a || t > c2) return [BX, BY, 0]; const pts = [[a, [BX, BY]], [T.ramasse - .1, [SUR[0][0] + 60, KSOL + 20]], [b, [SUR[0][0] + 60, KSOL + 20]], [c2, [BX, BY]]]; const p = cle(t, pts); return [p[0], p[1] - Math.sin(clamp((t - a) / (c2 - a)) * Math.PI * 2) * 60, 1]; };
+  const ACT = activiteDede(T, S, JEU);
   return (c, t) => {
     const cache = sstep(T.foncent - .1, T.foncent + .5, t) - sstep(T.descend + 3, T.descend + 4.5, t) + (sstep(T.imite, T.imite + .5, t) - sstep(T.imite + 3, T.imite + 4, t));
     const ignore = fen(t, T.loup, T.voix, .4);
@@ -257,7 +261,8 @@ function secDede() {
     sceneKalahari(c, t, plans(t, cam), (c) => {
       if (t > T.morceau - .5 && t < T.ramasse + .4) scarabee(c, SUR[0][0] + 110, KSOL + 20, .9, t);
       SUR.forEach(([x, y], i) => { const k = clamp(cache - i * .1); c.save(); c.beginPath(); c.rect(x - 200, 0, 400, y + 2); c.clip(); suricate(c, x, y + k * 380, .85, { regard: i === 0 && t < T.foncent ? [.5, .4] : ignore > .3 ? [-.4, 0] : [-.7, -.4], ferme: clignement(t, 10 + i) + ignore * .5, peur: fen(t, T.attention, T.foncent + .5, .2) ? t : 0, sourire: i === 0 && t > T.morceau && t < T.attention ? 1 : .3 }); c.restore(); });
-      jouer(c, 'drongo', dx, dy, DS, t, JEU, { ferme: clignement(t, 5), sourire: .5 }, (o) => oiseauPerche(c, dx, dy, DS, 'drongo', { ...o, bec: crie * Math.abs(Math.sin(t * 14)), aile: vole * Math.abs(Math.sin(t * 16)) }), 5);
+      jouer(c, 'drongo', dx, dy, DS, t, JEU, { ferme: clignement(t, 5), sourire: .5 }, (o) => oiseauPerche(c, dx, dy, DS, 'drongo', { ...o, bec: Math.max(crie * Math.abs(Math.sin(t * 14)), ACT.bec(t, Math.max(.7, libre(t, JEU)) * (1 - vole))), aile: vole * Math.abs(Math.sin(t * 16)) }), 5);
+      ACT.dessine(c, t, dx, dy, Math.max(.7, libre(t, JEU)) * (1 - vole));
       if (t > T.ramasse && t < T.ramasse + 1.4) scarabee(c, dx + 110, dy - 240, .5 * (1 - clamp((t - T.ramasse - .3) / .4)), t);
       if (crie > 0 && t < T.aigle + 1) gyrophare(c, BX + 40, BY - 360, 1, t);
     });
@@ -312,13 +317,16 @@ function secVanessa() {
   const cam0 = [[S.debut, 0, 0, 1.05], [T.prenom - .3, ...moyen], [T.allume, ...proche], [T.mignon, ...moyen], [D('s4_01'), ...LARGE], [T.code, ...duo], [T.applis, ...moyen], [D('s4_02'), ...proche],
   [D('s4_03'), ...duo], [T.descend, ...V(1000, 650, 1.35)], [T.mange, ...proche], [T.fatale, ...moyen], [D('s4_05'), ...moyen], [D('s4_06'), ...proche]];
   const cam = rythme(cam0, 's4', [() => moyen, () => duo, () => proche]);
+  const ACT = activiteVanessa(T, S, JEU);
   return (c, t) => {
     const mangé = t > T.mange + .15;
     const mx = cle(t, [[S.debut, 1400], [T.descend - .3, 1350], [T.pose, VX + 330]]), my = cle(t, [[S.debut, 380], [T.descend - .3, 420], [T.pose, VY - 20]]) + Math.sin(t * 2) * 20 * (t < T.pose ? 1 : 0);
     const lumV = t > T.repond && t < T.descend ? (Math.sin(t * 6) > .6 ? 1 : .25) : t > T.femelle && t < T.applis ? (((t - T.femelle) % 2.4) > 1.2 && ((t - T.femelle) % 2.4) < 1.45 ? 1 : .2) : .3 + .2 * Math.sin(t * 2);
     scenePrairie(c, t, plans(t, cam), (c) => {
       if (!mangé) luciole(c, mx, my, .6, { male: 1, lumiere: t > T.code && t < T.descend ? flashM(t) : .6, vole: t < T.pose ? 1 : 0, t, regard: [-.6, .3], coeur: fen(t, T.vie - .2, T.mange, .2), sourire: 1, ferme: clignement(t, 8) });
-      jouer(c, 'luciole', VX, VY, VS, t, JEU, { ferme: clignement(t, 4), sourire: .6 }, (o) => luciole(c, VX, VY, VS, { ...o, lumiere: lumV, t, lunettes: sstep(T.grande - .3, T.grande, t) - sstep(T.connait - .2, T.connait, t) + sstep(T.messieurs, T.messieurs + .3, t) }), 4);
+      const kV = libre(t, JEU, .6), vx = VX + ACT.dx(t, kV), vy = VY + ACT.dy(t, kV);
+      ACT.dessine(c, t, vx, vy, kV);
+      jouer(c, 'luciole', vx, vy, VS, t, JEU, { ferme: clignement(t, 4), sourire: .6 }, (o) => luciole(c, vx, vy, VS, { ...o, lumiere: lumV, vole: ACT.vol(t, kV), t, lunettes: sstep(T.grande - .3, T.grande, t) - sstep(T.connait - .2, T.connait, t) + sstep(T.messieurs, T.messieurs + .3, t) }), 4);
       if (t > T.mange && t < T.mange + 3) { const d = t - T.mange; c.save(); c.translate(VX + 320 + Math.sin(d * 4) * 60, VY - 300 + d * 120); c.rotate(d * 3); c.globalAlpha = 1 - d / 3; c.fillStyle = 'rgba(220,240,255,.8)'; c.strokeStyle = 'rgba(60,80,110,.9)'; c.lineWidth = 3; const a = ell(0, 0, 60, 18); c.fill(a); c.stroke(a); c.restore(); }
     });
     // écran du code morse
@@ -372,12 +380,16 @@ function secJessica() {
   const cam0 = [[S.debut, ...fleur], [T.bien - .2, ...moyen], [T.asie, ...LARGE], [D('s3_01'), ...moyen], [T.filtre, ...proche], [D('s3_02'), ...LARGE], [T.montre, ...moyen], [D('s3_03'), ...moyen],
   [D('s3_04'), ...V(JX + 200, JY - 300, 1.15)], [T.pose, ...proche], [T.referme + .6, ...moyen], [D('s3_05'), ...LARGE], [T.jolie, ...proche]];
   const cam = rythme(cam0, 's3', [() => moyen, () => proche, () => LARGE]);
+  const ACT = activiteJessica(T, S, JEU, JX, JY, JS);
   return (c, t) => {
     const ab = t > T.abeille - .5 && t < T.referme + .15;
     const bx = cle(t, [[T.abeille - .5, -200], [T.pose, JX + 220]]), by = cle(t, [[T.abeille - .5, 300], [T.pose, JY - 330]]) + Math.sin(t * 5) * 30 * (t < T.pose ? 1 : 0);
-    const frappe = fen(t, T.referme - .05, T.referme + 1.6, .08), eclat = fen(t, T.brillante, T.filtre2 + 1.5, .3) + fen(t, T.vues, T.influenceuse + 1, .3);
+    const frappe = Math.max(fen(t, T.referme - .05, T.referme + 1.6, .08), ACT.frappe(t)), eclat = fen(t, T.brillante, T.filtre2 + 1.5, .3) + fen(t, T.vues, T.influenceuse + 1, .3);
     sceneJungle(c, t, plans(t, cam), (c) => {
+      ACT.dessine(c, t);
+      c.save(); c.translate(JX, JY); c.rotate(ACT.balance(t, libre(t, JEU))); c.translate(-JX, -JY);
       jouer(c, 'mante', JX, JY, JS, t, JEU, { ferme: clignement(t, 3), sourire: .7 }, (o) => mante(c, JX, JY, JS, { ...o, frappe, t, eclat }), 3);
+      c.restore();
       if (ab) abeille(c, bx, by, .75, t, { coeurs: fen(t, T.abeille, T.pose, .3), regard: [.5, .2] });
       // abeilles de l'expérience : elles préfèrent Jessica
       for (let i = 0; i < 4; i++) { const d = t - T.experience - i * .4; if (d < 0 || t > T.influenceuse + 1) continue; abeille(c, lerp(-100, JX + 120 + Math.cos(t * 2 + i * 1.6) * 260, easeOut(d / 1.2)), lerp(200 + i * 80, JY - 300 + Math.sin(t * 2.4 + i * 1.6) * 120, easeOut(d / 1.2)), .4, t + i, { coeurs: .7 }); }
@@ -433,6 +445,7 @@ function secJeanMichel() {
   const cam0 = [[S.debut, ...jm], [T.coucou, ...V(JX + 80, JY - 260, 1.9)], [T.horloge, ...jm], [D('s2_01'), ...LARGE], [D('s2_02'), ...LARGE], [T.absente - .3, ...vNid], [T.pond, ...proche], [T.madame, ...jm], [T.parti + .3, ...LARGE],
   [D('s2_03'), ...vNid], [T.compteOeufs, ...proche], [D('s2_04'), ...vNid], [T.eclot, ...proche], [T.pousse, ...vNid], [D('s2_05'), ...vNid], [T.grossit, ...V(NX, NY - 260, 1.3)], [D('s2_06'), ...V(NX + 60, NY - 260, 1.6)], [D('s2_07'), ...LARGE]];
   const cam = rythme(cam0, 's2', [() => vNid, () => proche, () => LARGE]);
+  const ACT = activiteJeanMichel(T, S, JEU);
   return (c, t) => {
     // rousserolle : sur le nid, s'absente, revient, nourrit, se perche sur la tête du bébé
     const roAbs = t > T.absente + .3 && t < T.revient - .3, roX = cle(t, [[T.absente, NX - 20], [T.absente + 1.4, 2200], [T.revient - 1.6, 2200], [T.revient, NX - 20], [T.grossit + 2, NX - 20], [T.percher, NX + 30]]);
@@ -459,7 +472,7 @@ function secJeanMichel() {
       if (t > T.pose - 1.2 && t < T.repart + 1.8) { oiseauPerche(c, maX, maY, .9, 'coucou', { aile: maVol ? Math.abs(Math.sin(t * 16)) : 0, regard: [.4, .2], ferme: clignement(t, 4) }); c.save(); c.fillStyle = '#ff5a8a'; c.translate(maX + 20, maY - 330); c.beginPath(); c.moveTo(0, 0); c.lineTo(-40, -24); c.lineTo(-40, 24); c.closePath(); c.moveTo(0, 0); c.lineTo(40, -24); c.lineTo(40, 24); c.closePath(); c.fill(); c.restore(); if (t > T.emporte) oeuf(c, maX + 160, maY - 240, .6, '#d8d0a8', '#7a6a4a', 5); }
       // Jean-Michel, aux jumelles dans les roseaux, puis parti avec sa valise
       const jx = cle(t, [[T.parti - .2, JX], [T.parti + 1.6, -400]]);
-      if (t < T.parti + 1.6) jouer(c, 'coucou', jx, JY, 1, t, JEU, { ferme: clignement(t, 5), sourire: .6 }, (o) => oiseauPerche(c, jx, JY, 1, 'coucou', { ...o, jumelles: fen(t, T.plan, T.madame, .3), lunettes: fen(t, T.parti - .5, T.parti + 2, .2), aile: t > T.parti ? Math.abs(Math.sin(t * 16)) : 0 }), 2);
+      if (t < T.parti + 1.6) jouer(c, 'coucou', jx, JY, 1, t, JEU, { ferme: clignement(t, 5), sourire: .6 }, (o) => oiseauPerche(c, jx, JY, 1, 'coucou', { ...o, jumelles: Math.max(fen(t, T.plan, T.madame, .3), ACT.jumelles(t, libre(t, JEU) * (t < T.parti - .5 ? 1 : 0))), lunettes: fen(t, T.parti - .5, T.parti + 2, .2), aile: t > T.parti ? Math.abs(Math.sin(t * 16)) : 0 }), 2);
     });
     C.dessine(c, t);
     fondus(c, t, S);
@@ -510,11 +523,12 @@ function secMireille() {
   const cam = rythme(cam0, 's1', [() => moyen, () => proche, () => duo]);
   const mode = (t) => t > T.rascasse - .2 && t < T.role ? 'rascasse' : t > T.plat - .2 && t < T.trou - .1 ? 'sole' : (t > T.trou - .1 && t < D('s1_04')) || (t > T.joue && t < T.camouflage + 1.5) ? 'serpent' : t > T.sol - .2 ? 'sole' : 'normal';
   const changements = [T.rascasse - .2, T.role, T.plat - .2, T.trou - .1, D('s1_04'), T.joue, T.camouflage + 1.5, T.sol - .2];
+  const ACT = activiteMireille(T, S, JEU);
   return (c, t) => {
     const cachee = 1 - sstep(T.pieuvre - .6, T.pieuvre + .2, t);
     const pX = cle(t, [[T.poisson - .6, -400], [T.poisson + .6, 380], [T.freine, 470], [T.freine + 1.5, -500]]), pVisible = t > T.poisson - .6 && t < T.freine + 1.5;
     const dX = cle(t, [[T.petit - .4, 1800], [T.petit + .6, 1300], [T.joue + .4, 1300], [T.joue + 1.4, 2300]]), dVisible = t > T.petit - .4 && t < T.joue + 1.4;
-    const solX = mode(t) === 'sole' ? MX + Math.sin(t * .8) * 120 : MX;
+    const solX = (mode(t) === 'sole' ? MX + Math.sin(t * .8) * 120 : MX) + ACT.dx(t, libre(t, JEU, .6));
     sceneSable(c, t, plans(t, cam), (c) => {
       if (pVisible) poisson(c, pX, 560, .9, { t, couleur: '#6a8aa0', sens: t > T.freine ? -1 : 1, bouche: t < T.freine ? .7 : 0, salive: t < T.rascasse ? 1 : 0, regard: [.6, .3], sourire: t > T.freine ? -1 : .4 });
       if (dVisible) poisson(c, dX, 620, .35, { t, couleur: '#f0c020', sens: t < T.joue + .4 ? -1 : 1, sourire: t < T.joue ? .8 : -1, regard: [.4, .4] });
@@ -522,7 +536,9 @@ function secMireille() {
       if (cachee < .99) { c.save(); c.globalAlpha = 1 - cachee; c.translate(0, cachee * 200);
         const m = mode(t);
         let pop = 1; for (const a of changements) { const d = t - a; if (d > 0 && d < .4) pop = 1 + Math.sin(d / .4 * Math.PI) * .12; }
+        c.save(); c.filter = `hue-rotate(${ACT.teinte(t, libre(t, JEU, .6)).toFixed(1)}deg)`;
         jouer(c, 'pieuvre', solX, MY, MS * pop, t, JEU, { ferme: clignement(t, 9), sourire: .6 }, (o) => pieuvre(c, solX, m === 'serpent' ? MY + 20 : MY, MS * pop, { ...o, mode: m, t, chapeau: fen(t, T.cerveau, F('s1_05'), .3) }), 9);
+        c.restore();
         for (const a of changements) { const d = t - a; if (d > 0 && d < .7) for (let i = 0; i < 10; i++) { const an = i / 10 * 6.283; rond(c, solX + Math.cos(an) * (80 + d * 400), MY - 150 + Math.sin(an) * (60 + d * 250), 16 * (1 - d / .7), 'rgba(30,20,40,.6)'); } }
         c.restore(); }
     });

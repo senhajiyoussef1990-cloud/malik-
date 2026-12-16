@@ -25,7 +25,7 @@ numero_ep = int(nom[2:4]); titre_ep = EPISODES[nom]
 Y = 600                      # haut de la zone image (1080×608)
 MAX = 179.5                  # limite des Shorts (3 min)
 # passages retirés pour rester sous 3 min : répliques entières de la section (ids du script)
-COUPES = {"gerard_espace": ["s2_01", "s2_07"]}
+COUPES = {"gerard_espace": ["s2_01", "s2_07"], "jean_michel_coucou": ["s2_06", "s2_07"]}
 
 def run(*a, **k): return subprocess.run(list(a), check=True, **k)
 def duree(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).decode())
