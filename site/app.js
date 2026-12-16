@@ -174,6 +174,62 @@
     const iq = Math.max(65, Math.min(150, Math.round(100 + 15 * ((raw - 0.5) / 0.18)) + bonus));
     const pct = Math.round(50 * (1 + erf((iq - 100) / 15 / Math.SQRT2)));
 
+    const res = { id: crypto.randomUUID(), iq, pct, cats, paid: false };
+    localStorage.setItem(STORE_KEY, JSON.stringify(res));
+    showPaywall(res);
+  }
+
+  // ---------- Paiement unique (1 €) ----------
+  const STORE_KEY = "cortexa_result";
+  const PAY = window.CORTEXA_PAYMENT || {};
+
+  function showPaywall(res) {
+    $("payMsg").textContent = PAY.link ? "" : "Mode démo : aucun lien de paiement configuré (voir config.js), le résultat se débloque sans payer.";
+    show("paywall");
+  }
+
+  $("payBtn").addEventListener("click", () => {
+    const res = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+    if (!res) return show("home");
+    if (!PAY.link) return unlock(res);
+    $("payBtn").disabled = true;
+    const url = new URL(PAY.link);
+    url.searchParams.set("client_reference_id", res.id);
+    location.href = url.href;
+  });
+
+  function unlock(res) {
+    res.paid = true;
+    localStorage.setItem(STORE_KEY, JSON.stringify(res));
+    renderResult(res);
+  }
+
+  // Retour depuis Stripe : ?session_id=cs_...
+  (async () => {
+    const params = new URLSearchParams(location.search);
+    const sid = params.get("session_id");
+    const res = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+    if (sid && res) {
+      history.replaceState(null, "", location.pathname);
+      show("calc");
+      document.querySelector("#calc h2").textContent = "Vérification du paiement…";
+      try {
+        let ok = true;
+        if (PAY.verifyUrl) {
+          const r = await fetch(`${PAY.verifyUrl}?session_id=${encodeURIComponent(sid)}`);
+          const data = await r.json();
+          ok = data.paid && data.ref === res.id;
+        }
+        if (ok) return unlock(res);
+      } catch { /* vérification impossible */ }
+      $("payMsg").textContent = "Le paiement n'a pas pu être confirmé. Si vous avez été débité, contactez-nous.";
+      show("paywall");
+    } else if (res && res.paid && !params.has("ref")) {
+      renderResult(res);
+    }
+  })();
+
+  function renderResult({ iq, pct, cats }) {
     $("iq").textContent = iq;
     $("verdict").textContent =
       `Vous faites mieux que ${pct} % de la population. ` +
@@ -215,5 +271,5 @@
       else { await navigator.clipboard.writeText(`${text} ${url.href}`); $("shareMsg").textContent = "Lien copié !"; }
     } catch { /* partage annulé */ }
   });
-  $("retryBtn").addEventListener("click", () => show("ready"));
+  $("retryBtn").addEventListener("click", () => { localStorage.removeItem(STORE_KEY); show("ready"); });
 })();

@@ -25,7 +25,7 @@
       <ul class="facts">
         <li><b>20</b> questions</li>
         <li><b>3</b> types de raisonnement</li>
-        <li><b>0 €</b> résultat gratuit</li>
+        <li><b>1 €</b> le résultat, sans abonnement</li>
       </ul>
     </div>
   </section>
@@ -90,6 +90,21 @@
     </ul>
   </section>
 
+  <!-- Paiement -->
+  <section class="screen" id="paywall">
+    <p class="eyebrow">Test terminé</p>
+    <h2>Votre résultat est prêt</h2>
+    <div class="score blurred" aria-hidden="true">1??<small>QI estimé</small></div>
+    <ul class="perks">
+      <li>Votre QI estimé et votre rang dans la population</li>
+      <li>Votre position sur la courbe de Gauss</li>
+      <li>Votre score en matrices, suites logiques et logique verbale</li>
+    </ul>
+    <button class="btn primary big" id="payBtn">Voir mon résultat — 1 €</button>
+    <p class="muted small"><b>Paiement unique de 1 €. Pas d'abonnement</b>, aucun prélèvement ultérieur. Paiement sécurisé par Stripe.</p>
+    <p class="muted small" id="payMsg"></p>
+  </section>
+
   <!-- Résultat -->
   <section class="screen" id="result">
     <p class="eyebrow">Votre résultat</p>
@@ -107,6 +122,7 @@
 </main>
 
 <footer>© <span id="year"></span> Cortexa · Test à visée de divertissement</footer>
+<script src="config.js"></script>
 <script src="questions.js"></script>
 <script src="app.js"></script>
 </body>

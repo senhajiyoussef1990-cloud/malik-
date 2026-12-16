@@ -70,3 +70,7 @@ svg{display:block;width:100%;height:auto;max-width:100px}
 .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 @media (max-width:520px){.grid2,.options{grid-template-columns:1fr}.options.visual{grid-template-columns:repeat(2,1fr)}.brow{grid-template-columns:110px 1fr 40px}.score{font-size:72px}}
+#paywall{text-align:center}
+.blurred{filter:blur(10px);user-select:none}
+.perks{list-style:none;padding:0;margin:20px auto;max-width:440px;text-align:left}
+.perks li{margin:8px 0}.perks li::before{content:"✓ ";color:var(--ok);font-weight:800}
