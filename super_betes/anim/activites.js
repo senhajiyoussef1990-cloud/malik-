@@ -406,3 +406,31 @@ function activiteHippolyte(c, t, k) { if (k <= .05) return; const { p } = etatHi
 function activiteOdette(c, t, k) { if (k <= .05) return; const x0 = 1150 + 70 * 1.05, y0 = GSOL - 20 - 200 * 1.05;
   for (let i = 0; i < 10; i++) { const [m, p] = cycle(t, 1.4, i * .14), h = hash(m * 3 + i); c.save(); c.globalAlpha = k * (1 - p) * .9; c.strokeStyle = 'rgba(220,245,255,.95)'; c.lineWidth = 4; c.beginPath(); c.arc(lerp(x0, 1150 - 140 + h * 300, p), lerp(y0, GSOL - 50, p) + Math.sin(p * 8) * 10, 9 + h * 9, 0, 7); c.stroke(); c.restore(); }
   for (let i = 0; i < 5; i++) { const [m, p] = cycle(t, 2.4, i * .48), h = hash(m * 5 + i); rond(c, 1150 - 140 + h * 300 + p * 160, GSOL - 50 - p * 120, 8 * (1 - p), `rgba(120,100,60,${k * (1 - p)})`); } }
+
+// ===================================================================== épisode 8
+function sourisD(c, x, y, s, dir = 1) { c.save(); c.translate(x, y); c.scale(dir, 1); souris(c, 0, 0, s); c.restore(); }
+function ondesSon(c, x, y, t, k, dir = -1, coul = '255,255,255') { for (let i = 0; i < 3; i++) { const q = (t * 2 + i / 3) % 1; c.save(); c.globalAlpha = k * (1 - q) * .8; c.strokeStyle = `rgba(${coul},1)`; c.lineWidth = 5; c.beginPath(); c.arc(x, y, 20 + q * 140, dir < 0 ? Math.PI - .6 : -.6, dir < 0 ? Math.PI + .6 : .6); c.stroke(); c.restore(); } }
+// Mélanie : une chauve-souris arrive en sonar… zigzag, ratée
+const etatMelanie = (t) => { const p = phase(t, 6.5), e = fenetre(p, .44, .9, .1), u = clamp((p - .44) / .46); return { dx: Math.sin(u * Math.PI * 3) * 90 * e, dy: Math.sin(u * Math.PI) * 170 * e, p }; };
+function activiteMelanie(c, t, k) { if (k <= .05) return; const { p } = etatMelanie(t); let bx, by;
+  if (p < .5) { const u = p / .5; bx = lerp(2150, 1220, u); by = lerp(380, 630, u); } else { const u = (p - .5) / .5; bx = lerp(1220, 300, u); by = lerp(630, 200, u) - Math.sin(u * 3) * 60; }
+  c.save(); c.globalAlpha = k; chauveSouris(c, bx, by, .7, t, 1); c.restore(); if (p < .5) ondesSon(c, bx - 60, by, t, k, -1, '200,220,255'); }
+// Raymond : une souris passe et repasse, il la suit, langue, sonnette
+const etatRaymond = (t) => { const p = phase(t, 8), mx = 1500 + Math.sin(p * Math.PI * 2) * 260; return { mx, dir: Math.cos(p * Math.PI * 2) > 0 ? 1 : -1, sonnette: fenetre(p, .2, .35, .05) + fenetre(p, .7, .85, .05) }; };
+function activiteRaymond(c, t, k) { if (k <= .05) return; const { mx, dir } = etatRaymond(t); c.save(); c.globalAlpha = k; sourisD(c, mx, GSOL + 10 + Math.abs(Math.sin(t * 14)) * -6, .32, dir); c.restore(); }
+// Éléonore : douche à la trompe, puis elle tape du pied
+const etatEleonore = (t) => { const p = phase(t, 9); return { trompe: fenetre(p, .05, .55, .1), patte: fenetre(p, .65, .75, .03) + fenetre(p, .82, .92, .03), p }; };
+function activiteEleonore(c, t, k) { if (k <= .05) return; const { p, trompe } = etatEleonore(t), tx = 900 + lerp(430, 560, trompe) * .8, ty = GSOL + 40 + lerp(-120, -560, trompe) * .8;
+  if (p > .15 && p < .5) for (let i = 0; i < 18; i++) { const [m, q] = cycle(t, .8, i * .8 / 18), h = hash(m * 3 + i); rond(c, tx - q * (140 + h * 260), ty - Math.sin(q * 2.4) * 120 + q * q * 200, 7 + h * 5, `rgba(140,200,255,${k * (1 - q * .6)})`); }
+  for (const [a, b] of [[.65, .75], [.82, .92]]) if (p > b && p < b + .1) { const u = (p - b) / .1; nuage(c, 900 + 280 * .8, GSOL + 40, 30 + u * 60, k * (1 - u), '210,180,130'); } }
+// Hector : il tourne la tête… repère une souris dans la paille, plonge, la rate
+const etatHector = (t) => { const p = phase(t, 12), u = clamp((p - .5) / .3); return { tourne: Math.sin(clamp((p - .08) / .3) * Math.PI) * 1.4, vol: fenetre(p, .5, .8, .03), dx: -Math.sin(u * Math.PI) * 480, dy: Math.sin(u * Math.PI) * 330, p, u }; };
+function activiteHector(c, t, k) { if (k <= .05) return; const { p, u } = etatHector(t), mx = 640 + (p > .62 ? (p - .62) * 1600 : 0); if (p < .95) { c.save(); c.globalAlpha = k; sourisD(c, mx, GSOL - 10, .26, p > .62 ? -1 : 1); c.restore(); }
+  if (p > .62 && p < .8) for (let i = 0; i < 8; i++) { const q = clamp((p - .62) / .18); c.save(); c.globalAlpha = k * (1 - q); c.translate(640 + (hash(i) - .5) * 260 * q, GSOL - 40 - Math.sin(q * 3) * 120 * hash(i + 3)); c.rotate(i + q * 5); c.fillStyle = '#e8c860'; c.fillRect(-18, -3, 36, 6); c.restore(); } }
+// Étienne : il tapote la terre avec son étoile et aspire un ver
+const etatEtienne = (t) => { const p = phase(t, 4.4); return { tapote: fenetre(p, .1, .55, .05), p }; };
+function activiteEtienne(c, t, k) { if (k <= .05) return; const { p } = etatEtienne(t), ex = 1050 + 262 * 1.6, ey = GSOL - 96 * 1.6;
+  if (p < .55) { c.save(); c.globalAlpha = k; ver(c, lerp(ex + 260, ex + 70, easeOut(p / .55)), ey + 60, 1.4, t); c.restore(); }
+  else if (p < .66) { const u = (p - .55) / .11; ver(c, lerp(ex + 70, ex + 10, u), ey + 20 * (1 - u), 1.4 * (1 - u), t * 2); } }
+// Colette : sur la plage de nuit, elle creuse son nid, le sable vole derrière elle
+function activiteColette(c, t, k) { if (k <= .05) return; sable(c, 1150 - 200, GSOL - 30, t, k, '220,200,150'); sable(c, 1150 - 120, GSOL - 20, t + .6, k * .8, '220,200,150'); }

@@ -4,7 +4,7 @@ function FICHE(c, x, y, s, f, tampon) { ficheHeros(c, x, y, s, f.prenom, f.pouvo
 const nuitV = (c) => ciel(c, '#0e1430', '#2a3a6a');
 const ondes = (c, x, y, d, col = 'rgba(160,220,255,', n = 4, r0 = 20, dr = 50) => { for (let i = 0; i < n; i++) { const q = (d * .8 + i / n) % 1; c.strokeStyle = col + (1 - q) + ')'; c.lineWidth = 5; c.beginPath(); c.arc(x, y, r0 + q * dr * n, -.7, .7); c.stroke(); } };
 const sourisT = (c, x, y, s, chaud = 0, t = 0) => { c.save(); c.translate(x, y); c.scale(s, s); if (chaud) { const g = c.createRadialGradient(0, -30, 5, 0, -30, 90); g.addColorStop(0, `rgba(255,240,120,${chaud})`); g.addColorStop(.5, `rgba(255,100,40,${chaud * .7})`); g.addColorStop(1, 'rgba(255,0,0,0)'); c.fillStyle = g; c.beginPath(); c.arc(0, -30, 90, 0, 7); c.fill(); } plein(c, chaud ? '#ffd040' : '#a8a8b4'); c.beginPath(); c.ellipse(0, -30, 50, 32, 0, 0, 7); remplir(c); c.beginPath(); c.arc(-30, -60, 16, 0, 7); remplir(c); rond(c, 46, -36, 5, BRUN); c.strokeStyle = BRUN; c.lineWidth = 4; c.beginPath(); c.moveTo(-50, -20); c.quadraticCurveTo(-90, -10 + Math.sin(t * 6) * 10, -110, -30); c.stroke(); c.restore(); };
-const ver = (c, x, y, s, t = 0) => { c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = '#e09090'; c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.moveTo(-40, 0); c.quadraticCurveTo(0, -20 + Math.sin(t * 5) * 10, 40, 0); c.stroke(); c.restore(); };
+const verTerre = (c, x, y, s, t = 0) => { c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = '#e09090'; c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.moveTo(-40, 0); c.quadraticCurveTo(0, -20 + Math.sin(t * 5) * 10, 40, 0); c.stroke(); c.restore(); };
 
 // ===================================================================== OUVERTURE : le candidat refusé, puis Colette
 function secOuverture() {
@@ -41,7 +41,8 @@ function secOuverture() {
 const DEC_JARDIN_NUIT = { ciel: ['#0e1430', '#2a3a6a'], horizon: 640, etoiles: 100, lune: [1550, 180], arbres: ['feuillu', 18, '#14281a'], collines: ['#14243a', 3], sol: ['#2a4a2a', '#14281a'], herbes: ['#2a5a2a', '#3a6a3a'], teinte: 'rgba(20,30,80,.15)' };
 function secMelanie() {
   return sectionAnimal({ sid: 's6', num: 6, prenom: 'Mélanie', espece: 'fausse teigne de la cire  ·  dans les ruches  ·  oreilles de légende', ancre: 'teigne', decor: ['jardinnuit', DEC_JARDIN_NUIT], X: 1150, Y: 640, S: 1.0, cote: 'g', ambiance: 'grillons',
-    dessin: (c, x, y, s, o, t, T) => { const ch = fen(t, T.tombe, T.tombe + 2, .1); teigne(c, x, y + ch * clamp((t - T.tombe) / .6) * 300, s, { ...o, t, ecouteurs: fen(t, T.pouvoir, T.pouvoir + 6, .3), tympan: fen(t, T.tympan, T.tympan + 4, .3), vol: 1 - ch }); },
+    dessin: (c, x, y, s, o, t, T) => { const ch = fen(t, T.tombe, T.tombe + 2, .1), M8 = etatMelanie(t); teigne(c, x + M8.dx * o.act, y + ch * clamp((t - T.tombe) / .6) * 300 + M8.dy * o.act, s, { ...o, t, ecouteurs: fen(t, T.pouvoir, T.pouvoir + 6, .3), tympan: fen(t, T.tympan, T.tympan + 4, .3), vol: 1 - ch }); },
+    activite: (c, t, T, k) => activiteMelanie(c, t, k),
     monde: (c, t, T) => { plein(c, '#d8b060'); c.beginPath(); c.roundRect(500, 680, 300, 260, 30); remplir(c); for (let i = 0; i < 4; i++) { c.strokeStyle = BRUN; c.lineWidth = 5; c.beginPath(); c.moveTo(500, 740 + i * 50); c.lineTo(800, 740 + i * 50); c.stroke(); } plein(c, '#1a1a1a'); c.beginPath(); c.ellipse(650, 900, 30, 14, 0, 0, 7); remplir(c);
       if (t > T.chauve - 1 && t < T.tombe + 2.5) { const k = clamp((t - T.chauve + 1) / 4); chauveSouris(c, lerp(2200, 1300, k), 420 + Math.sin(t * 3) * 40, 1, t, Math.sin(t * 8) > 0 ? 1 : 0); } },
     jeu: [['s6_00', 'mere', 1.6, 'triste'], ['s6_01', 'murs', 1.6, 'clin'], ['s6_02', 'record', 1.6, 'fier'], ['s6_04', 'ventre', 1.6, 'fier']],
@@ -65,7 +66,8 @@ function secMelanie() {
 const DEC_DESERT = { ciel: ['#e07a4a', '#f8d8a0'], horizon: 640, soleil: [1500, 560, 'rgba(255,190,120,.9)'], arbres: ['cactus', 10, '#4a8a4a'], collines: ['#c87a4a', 4], sol: ['#e8b880', '#b8804a'], rochers: 4 };
 function secRaymond() {
   return sectionAnimal({ sid: 's5', num: 5, prenom: 'Raymond', espece: 'crotale (serpent à sonnette)  ·  déserts d\'Amérique  ·  vision thermique', ancre: 'crotale', decor: ['desert', DEC_DESERT], X: 1050, Y: GSOL, S: 1.15, cote: 'g', ambiance: 'vent',
-    dessin: (c, x, y, s, o, t, T) => crotale(c, x, y, s, { ...o, t, sonnette: fen(t, T.sonnette, T.sonnette + 3, .2), fossette: fen(t, T.fossette, T.fossette + 5, .3), frappe: t > T.frappe && t < T.frappe + .8 ? Math.sin((t - T.frappe) / .8 * Math.PI) : 0, langue: Math.sin(t * 3) > .7 ? 1 : 0 }),
+    dessin: (c, x, y, s, o, t, T) => crotale(c, x, y, s, { ...o, t, sonnette: Math.max(fen(t, T.sonnette, T.sonnette + 3, .2), o.act * etatRaymond(t).sonnette), fossette: fen(t, T.fossette, T.fossette + 5, .3), frappe: t > T.frappe && t < T.frappe + .8 ? Math.sin((t - T.frappe) / .8 * Math.PI) : 0, langue: Math.sin(t * (o.act > .5 ? 6 : 3)) > .7 ? 1 : 0 }),
+    activite: (c, t, T, k) => activiteRaymond(c, t, k),
     avant: (c, t, T) => { const k = fen(t, T.noir, T.noir + 7, .4); if (k > 0) { c.save(); c.globalAlpha = k * .8; vueThermique(c, W, H, 0, 0, 1, t); c.restore(); } },
     jeu: [['s5_00', 'poli', 1.4, 'fier'], ['s5_01', 'vouloir', 1.6, 'clin'], ['s5_04', 'gratuitement', 1.6, 'fier']],
     gags: (C, T) => {
@@ -87,7 +89,8 @@ function secRaymond() {
 const DEC_SAVANE8 = { ciel: ['#e8a060', '#fff0c8'], horizon: 640, soleil: [500, 380, 'rgba(255,220,150,.85)'], arbres: ['acacia', 7, '#7a8a3a'], collines: ['#c8a060', 4], sol: ['#d8b070', '#a87a40'], herbes: ['#c8a050', '#d8b060'] };
 function secEleonore() {
   return sectionAnimal({ sid: 's4', num: 4, prenom: 'Éléonore', espece: 'éléphante d\'Afrique  ·  savane  ·  écoute avec les pieds', ancre: 'elephant', decor: ['savane8', DEC_SAVANE8], X: 900, Y: GSOL + 40, S: .8, cote: 'g', ambiance: 'savane',
-    dessin: (c, x, y, s, o, t, T) => elephant(c, x, y, s, { ...o, t, patte: fen(t, T.patte, T.patte + 6, .4) + fen(t, T.penche, T.penche + 4, .4), trompe: fen(t, T.odorat, T.odorat + 6, .4), ondes: fen(t, T.grond, T.grond + 8, .4) }),
+    dessin: (c, x, y, s, o, t, T) => elephant(c, x, y, s, { ...o, t, patte: fen(t, T.patte, T.patte + 6, .4) + fen(t, T.penche, T.penche + 4, .4) + o.act * etatEleonore(t).patte, trompe: Math.max(fen(t, T.odorat, T.odorat + 6, .4), o.act * etatEleonore(t).trompe), ondes: fen(t, T.grond, T.grond + 8, .4) }),
+    activite: (c, t, T, k) => activiteEleonore(c, t, k),
     avant: (c, t, T) => { const k = fen(t, T.orage, T.orage + 5, .5); if (k > 0) { c.save(); c.globalAlpha = k * .6; c.fillStyle = '#3a3a5a'; c.beginPath(); c.ellipse(1700, 200, 400, 120, 0, 0, 7); c.fill(); if (Math.sin(t * 7) > .9) { c.strokeStyle = '#ffe060'; c.lineWidth = 10; c.beginPath(); c.moveTo(1700, 260); c.lineTo(1660, 400); c.lineTo(1720, 400); c.lineTo(1680, 560); c.stroke(); } c.restore(); } },
     jeu: [['s4_00', 'ecoute', 1.6, 'fier'], ['s4_02', 'chaussures', 1.6, 'clin'], ['s4_03', 'devrait', 1.6, 'rire'], ['s4_04', 'raison', 1.8, 'fier']],
     gags: (C, T) => {
@@ -109,7 +112,8 @@ function secEleonore() {
 const DEC_GRANGE = { interieur: ['#3a2a3a', '#2a1a2a'], sol: ['#c8a050', '#8a6a2a'], teinte: 'rgba(30,20,60,.2)' };
 function secHector() {
   return sectionAnimal({ sid: 's3', num: 3, prenom: 'Hector', espece: 'chouette effraie  ·  granges du monde entier  ·  visage-antenne', ancre: 'effraie', decor: ['grange', DEC_GRANGE], X: 1150, Y: 600, S: 1.0, cote: 'g', ambiance: 'grillons',
-    dessin: (c, x, y, s, o, t, T) => { const vo = fen(t, T.fond, T.fond + 2.5, .2); effraie(c, x - vo * clamp((t - T.fond) / 1.5) * 500, y + vo * clamp((t - T.fond) / 1.5) * 280, s, { ...o, t, tourne: fen(t, T.tourne, T.tourne + 3, .5) * Math.sin(clamp((t - T.tourne) / 3) * Math.PI) * 1.4, disque: fen(t, T.antenne, T.antenne + 6, .3), vol: vo }); },
+    dessin: (c, x, y, s, o, t, T) => { const vo = fen(t, T.fond, T.fond + 2.5, .2), H8 = etatHector(t), a8 = vo > 0 ? 0 : o.act; effraie(c, x - vo * clamp((t - T.fond) / 1.5) * 500 + H8.dx * a8, y + vo * clamp((t - T.fond) / 1.5) * 280 + H8.dy * a8, s, { ...o, t, tourne: fen(t, T.tourne, T.tourne + 3, .5) * Math.sin(clamp((t - T.tourne) / 3) * Math.PI) * 1.4 + H8.tourne * a8, disque: fen(t, T.antenne, T.antenne + 6, .3), vol: Math.max(vo, H8.vol * a8) }); },
+    activite: (c, t, T, k) => activiteHector(c, t, k),
     monde: (c, t, T) => { for (let i = 0; i < 5; i++) { plein(c, '#5a3a24'); c.beginPath(); c.rect(200 + i * 400, 0, 50, 900); remplir(c); } plein(c, '#5a3a24'); c.beginPath(); c.rect(0, 600, W, 40); remplir(c); for (let i = 0; i < 6; i++) { plein(c, '#e0b850'); c.beginPath(); c.roundRect(100 + i * 300, 800, 240, 120, 20); remplir(c); }
       if (t > T.souris - 1) { const k = clamp((t - T.souris + 1) / 8); sourisT(c, 900 - k * 400, GSOL - 10, .8, 0, t); } },
     jeu: [['s3_00', 'gênant', 1.6, 'clin'], ['s3_01', 'figure', 1.6, 'fier'], ['s3_04', 'injuste', 1.4, 'clin'], ['s3_04', 'super', 1.8, 'fier']],
@@ -130,8 +134,9 @@ function secHector() {
 const DEC_TUNNEL = { interieur: ['#5a3a20', '#3a2410'], sol: ['#4a3018', '#2a1a0a'] };
 function secEtienne() {
   return sectionAnimal({ sid: 's2', num: 2, prenom: 'Étienne', espece: 'condylure étoilé  ·  marais d\'Amérique du Nord  ·  nez-main', ancre: 'condylure', decor: ['tunnel', DEC_TUNNEL], X: 1050, Y: GSOL, S: 1.6, cote: 'g', ambiance: 'terrier',
-    dessin: (c, x, y, s, o, t, T) => condylure(c, x, y, s, { ...o, t, tapote: fen(t, T.tapote, T.tapote + 5, .2), bulle: fen(t, T.bulle, T.bulle + 4, .3), etoile: 1 }),
-    monde: (c, t, T) => { for (let i = 0; i < 40; i++) { c.fillStyle = 'rgba(20,10,0,.25)'; c.beginPath(); c.ellipse(hash(i) * W, hash(i + 9) * 700, 10 + hash(i + 2) * 30, 6 + hash(i + 4) * 14, 0, 0, 7); c.fill(); } if (t > T.ver - .5 && t < T.ver + .4) ver(c, 1450, GSOL - 10, 1.2, t); },
+    dessin: (c, x, y, s, o, t, T) => condylure(c, x, y, s, { ...o, t, tapote: Math.max(fen(t, T.tapote, T.tapote + 5, .2), o.act * etatEtienne(t).tapote), bulle: fen(t, T.bulle, T.bulle + 4, .3), etoile: 1 }),
+    activite: (c, t, T, k) => activiteEtienne(c, t, k),
+    monde: (c, t, T) => { for (let i = 0; i < 40; i++) { c.fillStyle = 'rgba(20,10,0,.25)'; c.beginPath(); c.ellipse(hash(i) * W, hash(i + 9) * 700, 10 + hash(i + 2) * 30, 6 + hash(i + 4) * 14, 0, 0, 7); c.fill(); } if (t > T.ver - .5 && t < T.ver + .4) verTerre(c, 1450, GSOL - 10, 1.2, t); },
     jeu: [['s2_00', 'souris', 1.6, 'fier'], ['s2_02', 'lumiere', 1.6, 'fier'], ['s2_03', 'fois', 1.6, 'rire'], ['s2_04', 'unique', 2, 'fier']],
     gags: (C, T) => {
       T.tapote = M('s2_02', 'tapote'); T.ver = M('s2_03', 'ver'); T.bulle = M('s2_04', 'bulles');
@@ -140,7 +145,7 @@ function secEtienne() {
       C.cpt(M('s2_01', '25') - .1, 0, 25000, ' CAPTEURS', W * .3, 300, 120, 'sur 22 petits doigts', M('s2_01', 'organes') - .1);
       v(C, 's2_01', 'main', '#f4ecd8', (c, d) => { c.save(); c.translate(180, 240); plein(c, '#f0c8a0'); c.beginPath(); c.ellipse(0, 20, 60, 70, 0, 0, 7); remplir(c); for (let i = 0; i < 5; i++) { c.save(); c.rotate(-.8 + i * .4); plein(c, '#f0c8a0'); c.beginPath(); c.roundRect(-12, -140, 24, 90, 12); remplir(c); c.restore(); } c.restore(); lbl(c, '× 5', 340, 230, 60, ROUGE); c.save(); c.translate(500, 230); for (let i = 0; i < 22; i++) { c.save(); c.rotate(i / 22 * 6.283); plein(c, '#ff8aa0'); c.beginPath(); c.ellipse(40, 0, 30, 8, 0, 0, 7); remplir(c); c.restore(); } c.restore(); }, 'g', 'PLUS SENSIBLE QUE TA MAIN');
       v(C, 's2_02', 'doigts', '#f4ecd8', (c, d) => { const n = Math.floor(d * 10); lbl(c, n + ' TAPS', 200, 200, 50, '#e05a8a'); c.save(); c.translate(470, 220); c.rotate(Math.sin(d * 3) * .2); plein(c, '#f0c8a0'); c.beginPath(); c.ellipse(0, 0, 50, 60, 0, 0, 7); remplir(c); c.restore(); lbl(c, Math.floor(d * 3) + ' CLAQUES', 470, 340, 30); }, 'g', 'PLUS VITE QUE TES DOIGTS');
-      v(C, 's2_03', 'ralenti', '#2a2a2a', (c, d) => { plein(c, '#1a1a1a'); c.beginPath(); c.rect(0, 0, 640, 420); remplir(c); const k = clamp(d / 2.5); lbl(c, (k * .12).toFixed(3) + ' s', 470, 80, 40, '#3aff6a', '#1a1a1a'); condylure(c, 260, 350, .38, { t: d * .2, tapote: 1 }); if (k < .8) ver(c, 400, 340, .8, d); }, 'g', 'LE PLUS RAPIDE DU MONDE');
+      v(C, 's2_03', 'ralenti', '#2a2a2a', (c, d) => { plein(c, '#1a1a1a'); c.beginPath(); c.rect(0, 0, 640, 420); remplir(c); const k = clamp(d / 2.5); lbl(c, (k * .12).toFixed(3) + ' s', 470, 80, 40, '#3aff6a', '#1a1a1a'); condylure(c, 260, 350, .38, { t: d * .2, tapote: 1 }); if (k < .8) verTerre(c, 400, 340, .8, d); }, 'g', 'LE PLUS RAPIDE DU MONDE');
       C.tam(M('s2_03', 'appetit'), 'DÉJÀ FINI', W * .7, H * .3, F('s2_03') + .6, '#2a8a3a');
       v(C, 's2_04', 'bulles', '#3a7a9a', (c, d) => { eauV(c, 0, '#3a7a9a'); condylure(c, 260, 340, .4, { t: d, bulle: 1 }); for (let i = 0; i < 4; i++) { const q = (d * 1.2 + i / 4) % 1; c.strokeStyle = 'rgba(255,255,255,.9)'; c.lineWidth = 4; c.beginPath(); c.arc(400 + Math.sin(q * 6) * 10, 320 - q * 40, 10 + q * 14, 0, 7); c.stroke(); } lbl(c, 'SNIFF', 470, 120, 40, '#fff', '#2a5a7a'); }, 'g', 'IL RENIFLE SOUS L\'EAU');
     },
@@ -153,6 +158,7 @@ const DEC_PLAGE_NUIT = { ciel: ['#0e1a40', '#3a4a7a'], horizon: 600, etoiles: 12
 function secColette() {
   return sectionAnimal({ sid: 's1', num: 1, prenom: 'Colette', espece: 'tortue caouanne  ·  tous les océans chauds  ·  sens magnétique', ancre: 'caouanne', decor: ['plagenuit', DEC_PLAGE_NUIT], X: 1150, Y: GSOL, S: 1.0, cote: 'g', ambiance: 'ocean',
     dessin: (c, x, y, s, o, t, T) => caouanne(c, x, y, s, { ...o, t, nage: 0, sable: 1, bebe: t < T.adulte ? 1 - clamp((t - T.tour) / 4) : 0 }),
+    activite: (c, t, T, k) => activiteColette(c, t, k),
     monde: (c, t, T) => { if (t > T.lampadaires - .5 && t < T.eteins + 2) { const on = t < T.eteins; plein(c, '#3a3a4a'); c.beginPath(); c.rect(1780, 300, 24, 600); remplir(c); if (on) { const g = c.createRadialGradient(1790, 300, 10, 1790, 300, 400); g.addColorStop(0, 'rgba(255,230,140,.8)'); g.addColorStop(1, 'rgba(255,230,140,0)'); c.fillStyle = g; c.fillRect(1390, 0, 800, 800); } rond(c, 1792, 300, 26, on ? '#fff4a0' : '#555'); }
       if (t > T.sprint - .5 && t < T.sprint + 6) for (let i = 0; i < 6; i++) { const k = clamp((t - T.sprint - i * .3) / 5); caouanne(c, 500 + i * 120 - k * 200, GSOL + 40 - k * 200, .3, { t: t + i, nage: 0, bebe: 1, sable: 1 }); }
       if (t > T.crabes - .5 && t < T.crabes + 3) crabe(c, 600, GSOL + 30, .6, { t }); },
