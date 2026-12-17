@@ -341,3 +341,38 @@ const etatDorothee = (t) => { const [m, p] = cycle(t, 3.2); return { lg: fenetre
 function activiteDorothee(c, t, k) { if (k <= .05) return; const { p, lg } = etatDorothee(t), mx = 1250 + 206 * 1.25, my = GSOL - 96 * 1.25, ay = GSOL + 8;
   for (let i = 0; i < 5; i++) { const x = 1980 - ((t * 70 + i * 180) % 900); if (Math.abs(x - 1700) < 30 && p > .5 && p < .62) continue; fourmiPetite(c, x, ay, 1.6, t + i, -1); }
   langue(c, mx, my, 1700, ay - 12, lg); }
+
+// ===================================================================== épisode 6
+function pigeonVol(c, x, y, s, t, dir = 1) { c.save(); c.translate(x, y); c.scale(s * dir, s); const b = Math.sin(t * 14) * .7; c.strokeStyle = BRUN; c.lineWidth = 3;
+  c.fillStyle = '#8a94a4'; c.save(); c.rotate(-.3 - b); c.beginPath(); c.ellipse(-6, -30, 14, 34, -.2, 0, 7); c.fill(); c.stroke(); c.restore();
+  c.fillStyle = '#a8b0bc'; c.beginPath(); c.ellipse(0, 0, 40, 20, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#6a7484'; c.beginPath(); c.moveTo(-36, -4); c.lineTo(-64, -12); c.lineTo(-64, 10); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = '#7a8494'; c.beginPath(); c.arc(36, -10, 15, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#e8a040'; c.beginPath(); c.moveTo(49, -10); c.lineTo(60, -6); c.lineTo(49, -3); c.fill(); rond(c, 40, -14, 3, '#c03020'); c.restore(); }
+function plume(c, x, y, s, ang) { c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s); c.fillStyle = '#d8dce4'; c.strokeStyle = BRUN; c.lineWidth = 2; c.beginPath(); c.ellipse(0, 0, 16, 6, 0, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.moveTo(-18, 0); c.lineTo(16, 0); c.stroke(); c.restore(); }
+// Hugo : un banc de sardines tourne devant lui, coup d'épée, deux sardines sonnées
+const etatHugo = (t) => { const p = phase(t, 7); return { coup: Math.sin(clamp((p - .5) / .14) * Math.PI), p }; };
+function activiteHugo(c, t, k) { if (k <= .05) return; const { p } = etatHugo(t), cx = 1740, cy = 610, ser = p > .5 && p < .64 ? .55 : 1;
+  c.save(); c.globalAlpha = k; for (let i = 0; i < 16; i++) { const a = t * 1.6 + i * .39, r = (90 + hash(i) * 80) * ser; sardine(c, cx + Math.cos(a) * r * 1.4, cy + Math.sin(a) * r * .6, 1.25, a + Math.PI / 2); }
+  if (p > .6) { const u = (p - .6) / .4; for (let i = 0; i < 2; i++) { const x = 1640 + i * 90, y = 590 - u * 160 - i * 30; c.save(); c.globalAlpha = k * (1 - u); sardine(c, x, y, 1.3, Math.PI * .5 + u * 6 + i); etoile(c, x + Math.cos(t * 6 + i) * 34, y - 34, 11, '#ffd23f'); c.restore(); } }
+  c.restore(); }
+// Gaston : sprint aller-retour… puis il souffle, langue pendante
+const etatGaston = (t) => { const p = phase(t, 12); const run = fenetre(p, 0, .3, .03); return { course: run, dx: Math.sin(clamp(p / .3) * Math.PI * 2) * 380, epuise: fenetre(p, .34, .95, .05), p }; };
+function activiteGaston(c, t, k) { if (k <= .05) return; const { course, dx, epuise } = etatGaston(t); if (course > .1) sable(c, 1050 + dx * k - 220, GSOL - 20, t, k * course, '210,180,120');
+  if (epuise > .3) for (let i = 0; i < 2; i++) { const [m, q] = cycle(t, 1.1, i * .55); rond(c, 1050 + 250 + 70 + i * 20, GSOL - 300 - 40 + q * 90, 7 * (1 - q), `rgba(140,200,255,${k * (1 - q)})`); } }
+// Thibault : sprint, arrêt net (il ne voit plus rien), re-sprint
+const etatThibault = (t) => { const [m, p] = cycle(t, 3.4), run = fenetre(p, 0, .42, .03), u = easeOut(clamp(p / .42)), aller = m % 2 === 0; return { course: run, dx: aller ? u * 300 : 300 - u * 300, flip: !aller, stop: p > .45 }; };
+function activiteThibault(c, t, k) { if (k <= .05) return; const { course, dx, flip } = etatThibault(t); if (course > .1) sable(c, 1050 + dx * k + (flip ? 220 : -60), GSOL - 10, t, k * course); }
+// Odile : un moucheron passe entre ses mâchoires… CLAC, éjecté
+const etatOdile = (t) => { const p = phase(t, 4.2); return { ferme: fenetre(p, .5, .62, .01), p }; };
+function activiteOdile(c, t, k) { if (k <= .05) return; const { p } = etatOdile(t), jx = 1050 + 280 * 1.35, jy = GSOL - 134 * 1.35;
+  if (p < .5) mouche(c, lerp(1900, jx + 20, easeOut(p / .5)) + Math.sin(t * 7) * 30 * (1 - p * 2), jy - 120 * (1 - p * 2) + Math.sin(t * 9) * 16, 1.8, t);
+  else { const u = (p - .5) / .5; c.save(); c.translate(jx + u * 900, jy - Math.sin(u * Math.PI) * 420 - u * 200); c.rotate(u * 25); mouche(c, 0, 0, 1.8, t); c.restore(); if (u < .2) etoile(c, jx + 10, jy, 40 * (1 - u * 5), '#fff6b0'); } }
+// Martine : elle vole bouche ouverte dans un nuage de moucherons
+const etatMartine = (t) => { const p = phase(t, 2.6); return { bouche: fenetre(p, .4, .7, .06), p }; };
+function activiteMartine(c, t, k) { if (k <= .05) return; const { p } = etatMartine(t), mx = 1100 + Math.sin(t * .9) * 60 + 190 * 1.05, my = 460 + Math.sin(t * 1.4) * 40 - 6;
+  for (let i = 0; i < 9; i++) { const h = hash(i * 7); rond(c, 1500 + h * 400 + Math.sin(t * 3 + i) * 30, 300 + hash(i * 3) * 340 + Math.cos(t * 4 + i) * 20, 5, `rgba(40,30,30,${k * .8})`); }
+  if (p < .6) mouche(c, lerp(mx + 300, mx + 10, p / .6), my + Math.sin(t * 8) * 20 * (1 - p), 1.3, t); }
+// Frédéric : il plane, repère un pigeon plus bas, pique… le rate de peu, plumes
+const etatFrederic = (t) => { const p = phase(t, 11), u = clamp((p - .42) / .3); return { pique: fenetre(p, .42, .72, .02), dy: Math.sin(u * Math.PI) * 360, p, u }; };
+function activiteFrederic(c, t, k) { if (k <= .05) return; const { p, u } = etatFrederic(t), px = lerp(500, 1900, p) + (p > .57 ? (p - .57) * 1400 : 0);
+  pigeonVol(c, px, 1010 - (p > .57 ? (p - .57) * 300 : 0), 1.3, t * (p > .57 ? 2 : 1));
+  if (p > .55) { const q = clamp((p - .55) / .35); c.save(); c.globalAlpha = k * (1 - q); for (let i = 0; i < 6; i++) plume(c, 1200 + (hash(i) - .5) * 200 * q + 30, 990 + q * 120 + i * 10, 1.4, t * 2 + i); c.restore(); } }

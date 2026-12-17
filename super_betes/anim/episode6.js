@@ -35,7 +35,8 @@ function secOuverture() {
 const DEC_OCEAN = { mer: ['#3aa0e0', '#0a3a6a'], horizon: 520, teinte: 'rgba(30,120,200,.15)' };
 function secHugo() {
   return sectionAnimal({ sid: 's6', num: 6, prenom: 'Hugo', espece: 'voilier de l\'Indo-Pacifique  ·  océans chauds  ·  vitesse surestimée', ancre: 'voilier', decor: ['ocean', DEC_OCEAN], X: 1150, Y: 600, S: .8, cote: 'g', ambiance: 'ocean',
-    dessin: (c, x, y, s, o, t, T) => voilier(c, x + Math.sin(t * .7) * 30, y + Math.sin(t * 1.1) * 12, s, { ...o, t, rayures: fen(t, T.rayures, T.rayures + 6, .6), coup: t > T.coup && t < T.coup + 1 ? Math.sin((t - T.coup) * Math.PI) : 0 }),
+    dessin: (c, x, y, s, o, t, T) => voilier(c, x + Math.sin(t * .7) * 30, y + Math.sin(t * 1.1) * 12, s, { ...o, t, rayures: fen(t, T.rayures, T.rayures + 6, .6), coup: t > T.coup && t < T.coup + 1 ? Math.sin((t - T.coup) * Math.PI) : o.act * etatHugo(t).coup }),
+    activite: (c, t, T, k) => activiteHugo(c, t, k),
     monde: (c, t, T) => { if (t > T.sardines - 1) for (let i = 0; i < 40; i++) { const a = t * 1.5 + i * .5, r = 120 + (i % 5) * 20; sardine(c, 1650 + Math.cos(a) * r, 560 + Math.sin(a) * r * .6, .9, a + 1.6); } },
     jeu: [['s6_00', 'sait', 1.6, 'fier'], ['s6_02', 'cv', 1.6, 'boude'], ['s6_03', 'talent', 1.4, 'fier'], ['s6_04', 'equipe', 1.6, 'danse'], ['s6_04', 'verra', 1.4, 'clin']],
     gags: (C, T) => {
@@ -58,7 +59,8 @@ function secHugo() {
 const DEC_SAVANE6 = { ciel: ['#f0b860', '#fff0c8'], horizon: 620, soleil: [400, 280, 'rgba(255,230,160,.85)'], arbres: ['acacia', 6, '#7a8a3a'], collines: ['#d0a060', 3], sol: ['#e0b060', '#b08040'], herbes: ['#d8b060', '#c8a050'] };
 function secGaston() {
   return sectionAnimal({ sid: 's5', num: 5, prenom: 'Gaston', espece: 'guépard  ·  savanes d\'Afrique  ·  sprinter à petite batterie', ancre: 'guepard', decor: ['savane6', DEC_SAVANE6], X: 1050, Y: GSOL, S: 1.0, cote: 'g', ambiance: 'savane',
-    dessin: (c, x, y, s, o, t, T) => { const run = fen(t, T.demarre, T.demarre + 4, .3); guepard(c, x + Math.sin((t - T.demarre) * 1.5) * 300 * run, y, s, { ...o, t, course: run, phase: t * 9, epuise: fen(t, T.epuise, T.epuise + 9, .5), cri: fen(t, T.cri, T.cri + 2.5, .1) * (Math.sin(t * 10) > 0 ? 1 : 0) }); },
+    dessin: (c, x, y, s, o, t, T) => { const run = fen(t, T.demarre, T.demarre + 4, .3), G = etatGaston(t); guepard(c, x + Math.sin((t - T.demarre) * 1.5) * 300 * run + G.dx * o.act, y, s, { ...o, t, course: Math.max(run, G.course * o.act), phase: t * 9, epuise: Math.max(fen(t, T.epuise, T.epuise + 9, .5), G.epuise * o.act), cri: fen(t, T.cri, T.cri + 2.5, .1) * (Math.sin(t * 10) > 0 ? 1 : 0) }); },
+    activite: (c, t, T, k) => activiteGaston(c, t, k),
     monde: (c, t, T) => { if (t > T.repas - 2) plein(c, '#a03a2a'), c.beginPath(), c.ellipse(lerp(1550, 2300, clamp((t - T.vole) / 2.5)), GSOL + 10, 70, 30, 0, 0, 7), remplir(c);
       if (t > T.vole - .5 && t < T.vole + 4) { const k = clamp((t - T.vole + .5) / 2.5); bonhomme(c, lerp(2200, 1700, Math.min(1, k * 2)) + Math.max(0, k * 2 - 1) * 900, GSOL + 30, 1.1, { animal: 'lion', haut: '#2a2a2a', bas: '#2a2a2a', lunettes: 1, brasD: -.4, bouche: 'sourire' }); } },
     jeu: [['s5_00', 'triste', 1.6, 'triste'], ['s5_02', 'pointes', 1.6, 'fier'], ['s5_04', 'diner', 2, 'triste'], ['s5_05', 'quand', 1.6, 'rire']],
@@ -86,7 +88,8 @@ function secGaston() {
 const DEC_PLAGE = { ciel: ['#7ac0f0', '#e8f8ff'], horizon: 560, eau: [600, '#3a9ad0'], sol: ['#f4e0b0', '#d8c080'], rochers: 2 };
 function secThibault() {
   return sectionAnimal({ sid: 's4', num: 4, prenom: 'Thibault', espece: 'cicindèle (scarabée-tigre)  ·  plages et sentiers  ·  trop rapide pour ses yeux', ancre: 'cicindele', decor: ['plage', DEC_PLAGE], X: 1050, Y: GSOL, S: 1.35, cote: 'g', ambiance: 'ocean',
-    dessin: (c, x, y, s, o, t, T) => { const run = Math.max(fen(t, T.court, T.court + 3, .2), fen(t, T.stop, T.stop + 6, .2) * (Math.sin((t - T.stop) * 2.2) > 0 ? 1 : 0)); cicindele(c, x, y, s, { ...o, t, course: run, phase: t * 14, aveugle: Math.max(fen(t, T.aveugle, T.aveugle + 3, .3), run * fen(t, T.stop, T.stop + 6, .2)), antennes: fen(t, T.antennes, T.antennes + 5, .3) }); },
+    dessin: (c, x, y, s, o, t, T) => { const run = Math.max(fen(t, T.court, T.court + 3, .2), fen(t, T.stop, T.stop + 6, .2) * (Math.sin((t - T.stop) * 2.2) > 0 ? 1 : 0)); const C = etatThibault(t), lib = o.act > .5; c.save(); c.translate(x + (lib ? C.dx : 0), 0); if (lib && C.flip) c.scale(-1, 1); cicindele(c, 0, y, s, { ...o, t, course: Math.max(run, lib ? C.course : 0), phase: t * 14, aveugle: Math.max(fen(t, T.aveugle, T.aveugle + 3, .3), run * fen(t, T.stop, T.stop + 6, .2)), antennes: Math.max(fen(t, T.antennes, T.antennes + 5, .3), lib && C.stop ? 1 : 0) }); c.restore(); },
+    activite: (c, t, T, k) => activiteThibault(c, t, k),
     jeu: [['s4_00', 'sport', 1.4, 'fier'], ['s4_00', 'chasseur', 1.4, 'clin'], ['s4_04', 'maladroit', 1.6, 'boude']],
     gags: (C, T) => {
       T.court = M('s4_01', 'court'); T.aveugle = M('s4_02', 'aveugle'); T.stop = M('s4_03', 'court'); T.antennes = M('s4_04', 'antennes');
@@ -108,7 +111,8 @@ function secThibault() {
 const DEC_SOLFORET = { ciel: ['#6ab08a', '#d0ecd8'], horizon: 560, arbres: ['tropical', 40, '#2a6a3a'], collines: ['#3a7a4a', 5], sol: ['#7a5a32', '#4a3018'], herbes: ['#4a7a2a', '#6a9a3a'], brume: 'rgba(220,240,225,.4)' };
 function secOdile() {
   return sectionAnimal({ sid: 's3', num: 3, prenom: 'Odile', espece: 'fourmi à mâchoires-piège  ·  Amérique tropicale  ·  bouche la plus rapide', ancre: 'fourmiP', decor: ['solforet', DEC_SOLFORET], X: 1050, Y: GSOL, S: 1.35, cote: 'g', ambiance: 'foret_jour',
-    dessin: (c, x, y, s, o, t, T) => { const saut = fen(t, T.saut, T.saut + 1.4, .05), h = Math.sin(clamp((t - T.saut) / 1.2) * Math.PI) * 500 * saut; c.save(); c.translate(x, y - h); if (saut > 0) c.rotate((t - T.saut) * 12 * saut); fourmiPiege(c, 0, 0, s, { ...o, t, ouvert: 1 - Math.max(fen(t, T.clac, T.clac + .6, .02), fen(t, T.saut - .1, T.saut + .2, .02)), marche: t * 2 }); c.restore(); },
+    dessin: (c, x, y, s, o, t, T) => { const saut = fen(t, T.saut, T.saut + 1.4, .05), h = Math.sin(clamp((t - T.saut) / 1.2) * Math.PI) * 500 * saut; c.save(); c.translate(x, y - h); if (saut > 0) c.rotate((t - T.saut) * 12 * saut); fourmiPiege(c, 0, 0, s, { ...o, t, ouvert: 1 - Math.max(fen(t, T.clac, T.clac + .6, .02), fen(t, T.saut - .1, T.saut + .2, .02), o.act * etatOdile(t).ferme), marche: t * 2 }); c.restore(); },
+    activite: (c, t, T, k) => activiteOdile(c, t, k),
     jeu: [['s3_00', 'train', 2, 'dort'], ['s3_02', 'parler', 1.6, 'clin'], ['s3_04', 'ouest', 1.6, 'fier']],
     gags: (C, T) => {
       T.clac = M('s3_01', 'clac'); T.saut = M('s3_03', 'propulse');
@@ -132,7 +136,8 @@ function secOdile() {
 const DEC_VILLE_CIEL = { ciel: ['#5aa0e0', '#f8d8b0'], horizon: 820, ville: '#8a7a8a', sol: ['#9a8a7a', '#6a5a4a'] };
 function secMartine() {
   return sectionAnimal({ sid: 's2', num: 2, prenom: 'Martine', espece: 'martinet noir  ·  ciel de tes vacances  ·  10 mois sans se poser', ancre: 'martinet', decor: ['villeciel', DEC_VILLE_CIEL], X: 1100, Y: 460, S: 1.05, cote: 'g', ambiance: 'vent',
-    dessin: (c, x, y, s, o, t, T) => martinet(c, x + Math.sin(t * .9) * 60, y + Math.sin(t * 1.4) * 40, s, { ...o, t, bat: 1, bouche: fen(t, T.crie, T.crie + 2, .1) * (Math.sin(t * 12) > 0 ? 1 : 0), masque: fen(t, T.dort, T.dort + 3, .3) }),
+    dessin: (c, x, y, s, o, t, T) => martinet(c, x + Math.sin(t * .9) * 60, y + Math.sin(t * 1.4) * 40, s, { ...o, t, bat: 1, bouche: Math.max(fen(t, T.crie, T.crie + 2, .1) * (Math.sin(t * 12) > 0 ? 1 : 0), o.act * etatMartine(t).bouche), masque: fen(t, T.dort, T.dort + 3, .3) }),
+    activite: (c, t, T, k) => activiteMartine(c, t, k),
     monde: (c, t) => { for (let i = 0; i < 5; i++) { const a = t * .4 + i * 1.3; martinet(c, 600 + ((a * 300) % 1600), 300 + Math.sin(a * 2) * 120, .3, { t: t + i, bat: 1 }); } },
     jeu: [['s2_00', 'style', 1.6, 'fier'], ['s2_03', 'adresse', 1.6, 'fier'], ['s2_04', 'nulle', 1.4, 'boude']],
     gags: (C, T) => {
@@ -157,7 +162,8 @@ function secMartine() {
 const DEC_TOURS = { ciel: ['#4a90d8', '#e8f4ff'], horizon: 880, ville: '#7a8aa0', sol: ['#8a8a92', '#5a5a62'] };
 function secFrederic() {
   return sectionAnimal({ sid: 's1', num: 1, prenom: 'Frédéric', espece: 'faucon pèlerin  ·  partout sauf en Antarctique  ·  le plus rapide du monde', ancre: 'faucon', decor: ['tours', DEC_TOURS], X: 1200, Y: 640, S: 1.0, cote: 'g', ambiance: 'vent',
-    dessin: (c, x, y, s, o, t, T) => { const pq = fen(t, T.pique, T.pique + 3.5, .3), dy = pq > 0 ? ((t - T.pique) * 900) % 1600 - 900 : 0; faucon(c, x, y + dy * pq, s, { ...o, t, pique: pq, membrane: fen(t, T.membrane, T.membrane + 2.5, .2) * (Math.sin(t * 6) > 0 ? 1 : 0), gonfle: fen(t, T.prenom, T.prenom + 3, .4) }); },
+    dessin: (c, x, y, s, o, t, T) => { const pq = fen(t, T.pique, T.pique + 3.5, .3), dy = pq > 0 ? ((t - T.pique) * 900) % 1600 - 900 : 0, F6 = etatFrederic(t), lib = o.act > .5 && pq <= 0; faucon(c, x, y + dy * pq + (lib ? F6.dy : 0), s, { ...o, t, pique: Math.max(pq, lib ? F6.pique : 0), membrane: fen(t, T.membrane, T.membrane + 2.5, .2) * (Math.sin(t * 6) > 0 ? 1 : 0), gonfle: fen(t, T.prenom, T.prenom + 3, .4) }); },
+    activite: (c, t, T, k) => activiteFrederic(c, t, k),
     monde: (c, t) => { plein(c, '#a8a098'); c.beginPath(); c.rect(1050, 640, 380, 500); remplir(c); plein(c, '#8a8278'); c.beginPath(); c.rect(1020, 630, 440, 30); remplir(c); for (let i = 0; i < 3; i++) { c.fillStyle = '#4a5a7a'; c.beginPath(); c.roundRect(1100 + i * 110, 720, 60, 140, [30, 30, 0, 0]); c.fill(); } },
     jeu: [['s1_00', 'doute', 1.6, 'fier'], ['s1_02', 'depassait', 1.6, 'clin'], ['s1_04', 'disparaitre', 1.6, 'triste'], ['s1_04', 'revenus', 1.6, 'danse'], ['s1_05', 'diplome', 2, 'fier']],
     gags: (C, T) => {
