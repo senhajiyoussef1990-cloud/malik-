@@ -77,6 +77,7 @@ for s in secs:
     for i, texte in enumerate(s["repliques"]):
         rid = f"{s['id']}_{i:02d}"; mp3 = os.path.join(dossier, rid + ".mp3")
         old = etat.get(rid)
+        if old and old.get("provisoire"): old = None; os.path.exists(mp3) and os.remove(mp3)   # voix provisoire muette : on enregistre la vraie
         if old and old.get("texte") == texte and os.path.exists(mp3) and old.get("score", 0) >= .85: continue
         meilleur = None
         if not old and os.path.exists(mp3):   # audio déjà enregistré (réutilisé) : on le vérifie sans le régénérer

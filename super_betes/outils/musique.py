@@ -249,6 +249,25 @@ def plan_ep08(S, R, mot):
         (s("s3"), f("s3"), "casse", .9), (s("s2"), f("s2"), "electro", .85), (s("s1"), f("s1"), "banjo", 1.0),
         (s("sconclusion"), f("sconclusion") + 3, "theme", 1.0),
     ]
+
+# saison 2 : même trame pour tous les épisodes, ambiances choisies par épisode (ouverture, n°6 … n°1)
+AMB_S2 = {
+    "ep09": ["jazz", "slow80", "banjo", "casse", "polar", "electro", "slow80"],
+    "ep10": ["espion", "casse", "banjo", "espion", "polar", "slow80", "casse"],
+    "ep11": ["slow80", "slow80", "jazz", "banjo", "slow80", "casse", "polar"],
+    "ep12": ["electro", "banjo", "electro", "jazz", "slow80", "casse", "polar"],
+    "ep13": ["jazz", "banjo", "polar", "slow80", "electro", "espion", "slow80"],
+    "ep14": ["slow80", "electro", "banjo", "jazz", "electro", "slow80", "jazz"],
+    "ep15": ["banjo", "jazz", "slow80", "casse", "banjo", "polar", "slow80"],
+    "ep16": ["casse", "electro", "polar", "banjo", "casse", "espion", "slow80"],
+}
+def plan_s2(nom):
+    A = AMB_S2[nom]
+    def plan(S, R, mot):
+        s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
+        return [(0, mot("s0_02", "bienvenue") - .1, A[0], .7), (mot("s0_02", "bienvenue") - .1, f("s0") + .5, "fanfare", 1.1)] + \
+            [(s(k), f(k), A[i + 1], .9) for i, k in enumerate(["s6", "s5", "s4", "s3", "s2", "s1"])] + [(s("sconclusion"), f("sconclusion") + 3, "theme", 1.0)]
+    return plan
 def plan_ep01(S, R, mot):
     s = lambda i: S[i]["debut"]; f = lambda i: S[i]["fin"]
     return [
@@ -268,7 +287,7 @@ if __name__ == "__main__":
         for a, _, m in R[rid]["mots"]:
             if n(m).strip(".,!?«» :").startswith(n(w)): return R[rid]["t"] + a
         return R[rid]["t"]
-    plan = {"ep02": plan_ep02, "ep03": plan_ep03, "ep04": plan_ep04, "ep05": plan_ep05, "ep06": plan_ep06, "ep07": plan_ep07, "ep08": plan_ep08}.get(nom[:4], plan_ep01)(S, R, mot)
+    plan = {"ep02": plan_ep02, "ep03": plan_ep03, "ep04": plan_ep04, "ep05": plan_ep05, "ep06": plan_ep06, "ep07": plan_ep07, "ep08": plan_ep08, **{k: plan_s2(k) for k in AMB_S2}}.get(nom[:4], plan_ep01)(S, R, mot)
     N = int((duree + 1) * SR); fond = np.zeros((N, 2), np.float32)
     numero = int(nom[2:4]) if nom[2:4].isdigit() else 1
     for k, (a, b, amb, vol) in enumerate(plan):

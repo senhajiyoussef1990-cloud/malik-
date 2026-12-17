@@ -10,7 +10,7 @@ const SCRIPTS = ['commun.js', 'tardigrade.js', 'decor_mousse.js', 'axolotl.js', 
 if (nomEp.startsWith('ep02')) SCRIPTS.splice(0, SCRIPTS.length, 'commun.js', 'muets_saison.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'vignettes.js', 'sans_humains.js', 'vignettes_ep2.js', 'tacles_saison.js', 'activites.js', 'episode2.js');
 if (nomEp.startsWith('ep03')) SCRIPTS.splice(0, SCRIPTS.length, 'commun.js', 'muets_saison.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'ep3_decors.js', 'vignettes.js', 'sans_humains.js', 'tacles_saison.js', 'activites.js', 'episode3.js');
 const SAISON = ['commun.js', 'muets_saison.js', 'mise_en_scene.js', 'gags.js', 'acteur.js', 'inserts.js', 'ep2_animaux.js', 'ep2_decors.js', 'ep3_animaux.js', 'ep3_decors.js', 'vignettes.js', 'sans_humains.js', 'activites.js', 'ep4_animaux.js', 'ep5_animaux.js', 'ep6_animaux.js', 'ep7_animaux.js', 'ep8_animaux.js', 'saison.js', 'figurants_saison.js', 'tacles_saison.js'];
-const NUM = +nomEp.slice(2, 4); if (NUM >= 4) SCRIPTS.splice(0, SCRIPTS.length, ...SAISON, ...(NUM === 8 ? ['tardigrade.js', 'meduse.js'] : []), `episode${NUM}.js`);
+const NUM = +nomEp.slice(2, 4); if (NUM >= 4) SCRIPTS.splice(0, SCRIPTS.length, ...SAISON, ...(NUM === 8 ? ['tardigrade.js', 'meduse.js'] : []), ...(NUM >= 9 ? ['saison2.js', `ep${NUM}_animaux.js`] : []), `episode${NUM}.js`);
 const EPJ = fs.readFileSync(path.join(ep, 'voix/episode.json'), 'utf8');
 const police = fs.readFileSync(path.join(D, 'fonts/Montserrat.ttf')).toString('base64');
 async function page(b) {
