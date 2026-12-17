@@ -66,3 +66,19 @@ function grillon(c, x, y, s, t = 0) { c.save(); c.translate(x, y); c.scale(s, s)
 const sansSaute = (id, f) => { const r = TL.R[id], s = r.saute; r.saute = 0; const x = f(); r.saute = s; return x; };
 const M0 = (id, mot, n = 1) => sansSaute(id, () => M(id, mot, n));
 const v0 = (C, rid, mot, fond, dessin, cote = 'g', legende = null) => vig(C, sansSaute(rid, () => P(rid, mot)), fond, dessin, cote, legende);
+
+// décor et titres communs
+const plat = (c, x, y, s, contenu) => { c.save(); c.translate(x, y); c.scale(s, s); plein(c, '#fff'); c.beginPath(); c.ellipse(0, 0, 120, 30, 0, 0, 7); remplir(c); if (contenu) contenu(c); c.restore(); };
+const cloche = (c, x, y, s, k = 0) => { c.save(); c.translate(x, y - k * 80); c.scale(s, s); plein(c, '#d8dce4'); c.beginPath(); c.ellipse(0, 0, 100, 80, 0, Math.PI, 0); c.closePath(); remplir(c); rond(c, 0, -84, 12, '#d8dce4'); c.restore(); };
+const pancarteBuffet = (c, x, y, s, txt = 'BUFFET À VOLONTÉ') => { c.save(); c.translate(x, y); c.scale(s, s); plein(c, '#7a2a10'); const w = Math.max(600, txt.length * 34); c.beginPath(); c.roundRect(-w / 2, -70, w, 140, 20); remplir(c); titre(c, txt, 0, 0, 56, { couleur: JAUNE, contour: '#3a0a00', ombre: false }); c.restore(); };
+const horloge = (c, x, y, r, a) => { plein(c, '#fff'); c.beginPath(); c.arc(x, y, r, 0, 7); remplir(c); c.strokeStyle = BRUN; c.lineWidth = r * .08; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.sin(a) * r * .75, y - Math.cos(a) * r * .75); c.moveTo(x, y); c.lineTo(x + Math.sin(a / 12) * r * .5, y - Math.cos(a / 12) * r * .5); c.stroke(); };
+const balance = (c, x, y, s, pente) => { c.save(); c.translate(x, y); c.scale(s, s); plein(c, '#8a8a9a'); c.beginPath(); c.rect(-10, -200, 20, 200); remplir(c); c.rotate(pente); c.strokeStyle = BRUN; c.lineWidth = 10; c.beginPath(); c.moveTo(-200, -200); c.lineTo(200, -200); c.stroke(); for (const sg of [-1, 1]) { plein(c, '#d8d8e0'); c.beginPath(); c.ellipse(sg * 180, -170, 70, 14, 0, 0, 7); remplir(c); } c.restore(); };
+function titreS2(c, t, a, b, n, nom, coul) {
+  const k = fenetre(t, a, b, .4); if (k <= 0) return;
+  c.save(); c.globalAlpha = k; c.fillStyle = `rgba(10,5,20,${.55 * k})`; c.fillRect(0, 0, W, H); c.restore();
+  const e = 1 + (1 - easeOut((t - a) / .5)) * .4;
+  titre(c, 'SUPER-BÊTES', W / 2, H * .36, 150, { couleur: JAUNE, contour: BRUN, alpha: k, echelle: e });
+  titre(c, 'SAISON 2 · ÉPISODE ' + n, W / 2, H * .52, 56, { couleur: CREME, contour: BRUN, alpha: k, espace: 8 });
+  titre(c, nom, W / 2, H * .66, 120, { couleur: coul, contour: BRUN, alpha: k, echelle: e });
+}
+
