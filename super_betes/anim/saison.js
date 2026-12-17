@@ -166,7 +166,10 @@ function sectionAnimal(cfg) {
     scene(c, t, plans(t, cam), cfg.decor[0], cfg.decor[1], (c) => {
       if (cfg.monde) cfg.monde(c, t, T);
       figurants(c, t, FIG_S);
-      jouer(c, cfg.ancre, X, Y, Sc, t, JEU, { ferme: clignement(t, cfg.num), sourire: .7, ...(cfg.base || {}) }, (o) => cfg.dessin(c, X, Y, Sc, o, t, T), cfg.num);
+      const act = t > S.debut + 6 && t < S.fin - .8 ? libre(t, JEU) : 0;
+      if (cfg.activiteFond) cfg.activiteFond(c, t, T, act);
+      jouer(c, cfg.ancre, X, Y, Sc, t, JEU, { ferme: clignement(t, cfg.num), sourire: .7, ...(cfg.base || {}) }, (o) => cfg.dessin(c, X, Y, Sc, { ...o, act }, t, T), cfg.num);
+      if (cfg.activite) cfg.activite(c, t, T, act);
       figurants(c, t, FIG_S, 1);
       if (cfg.avant) cfg.avant(c, t, T);
     });

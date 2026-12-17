@@ -288,3 +288,20 @@ function activiteRocky(T, S, JEU) {
       c.save(); c.globalAlpha = 1 - sstep(2.5, 3, d); coquillage(c, lerp(x + 1100 * s, x + 600 * s, arrive), y, 1.1, casse, t); c.restore(); }),
   };
 }
+
+// ===================================================================== épisodes 4 à 8 (sectionAnimal : cfg.activite / cfg.activiteFond, o.act = 0..1 quand l'animal est libre)
+const pulse = (t, per, a, b, ph = 0) => { const [, p] = cycle(t, per, ph); return fenetre(p, a, b, .06); };
+function copeaux(c, x, y, t, k, coul = '#e8c48a', n = 8, per = .9) {
+  for (let i = 0; i < n; i++) { const [m, p] = cycle(t, per, i * per / n), h = hash(m * 11 + i);
+    c.save(); c.globalAlpha = k * (1 - p); c.translate(x - p * (120 + h * 220), y - Math.sin(p * Math.PI) * (120 + h * 120) + p * 80); c.rotate(p * 9 + i); c.fillStyle = coul; c.strokeStyle = BRUN; c.lineWidth = 2.5;
+    c.beginPath(); c.ellipse(0, 0, 13, 5, 0, 0, 7); c.fill(); c.stroke(); c.restore(); }
+}
+function souche(c, x, y, s, entaille) {
+  c.save(); c.translate(x, y); c.scale(s, s); const e = 18 + entaille * 30;
+  trace(c, lisse([[-55, 0], [-50, -110], [-e, -150], [-50, -190], [-48, -320], [48, -320], [50, -190], [e, -150], [50, -110], [55, 0]], true), '#9a6a3a', 7);
+  c.strokeStyle = 'rgba(60,35,15,.5)'; c.lineWidth = 4; for (const dx of [-25, 0, 25]) { c.beginPath(); c.moveTo(dx, -300); c.lineTo(dx, -200); c.moveTo(dx, -100); c.lineTo(dx, -10); c.stroke(); }
+  c.fillStyle = '#f0d49a'; c.beginPath(); c.ellipse(0, -150, e - 4, 22, 0, 0, 7); c.fill(); c.restore();
+}
+function fil(c, x0, y0, x1, y1, k, t) { c.save(); c.globalAlpha = k * (.6 + .3 * Math.sin(t * 5)); c.strokeStyle = '#fff'; c.lineWidth = 3; c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo((x0 + x1) / 2, (y0 + y1) / 2 + 40, x1, y1); c.stroke(); c.restore(); }
+function sable(c, x, y, t, k, coul = '230,215,170') { for (let i = 0; i < 7; i++) { const [m, p] = cycle(t, 1.2, i * .17), h = hash(m * 5 + i); nuage(c, x - p * (80 + h * 140), y - p * 60 - h * 30, 14 + p * 36, k * (1 - p) * .7, coul); } }
+function boulettes(c, x, y, n) { const rangs = [4, 3, 2, 1]; let k = 0; for (let r = 0; r < 4; r++) for (let i = 0; i < rangs[r]; i++) { if (k++ >= n) return; rond(c, x + (i - (rangs[r] - 1) / 2) * 34, y - 17 - r * 30, 18, (i + r) % 2 ? '#a86a3a' : '#b87a44'); c.strokeStyle = BRUN; c.lineWidth = 3; c.beginPath(); c.arc(x + (i - (rangs[r] - 1) / 2) * 34, y - 17 - r * 30, 18, 0, 7); c.stroke(); } }

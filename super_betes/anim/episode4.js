@@ -51,7 +51,8 @@ function secOuverture() {
 const DEC_RIVIERE = { ciel: ['#8fcdf2', '#e4f4ff'], horizon: 600, collines: ['#6a9a7a', 5], arbres: ['sapin', 34, '#2a6a3a'], sol: ['#7ab04a', '#4a7a2a'], herbes: ['#5a9a3a', '#7ac04a'], eau: [700, '#4a9ad0'] };
 function secDidier() {
   return sectionAnimal({ sid: 's6', num: 6, prenom: 'Didier', espece: 'castor du Canada  ·  Amérique du Nord  ·  barrage avec vue sur lac', ancre: 'castor', decor: ['riviere', DEC_RIVIERE], X: 1220, Y: GSOL, S: 1.15, cote: 'g', ambiance: 'lac',
-    dessin: (c, x, y, s, o, t, T) => castor(c, x, y, s, { ...o, t, casque: fen(t, T.metier, TL.S.s6.fin, .4), ronge: t > T.orange && t < T.orange + 3 ? 1 : 0 }),
+    dessin: (c, x, y, s, o, t, T) => castor(c, x, y, s, { ...o, t, casque: fen(t, T.metier, TL.S.s6.fin, .4), ronge: t > T.orange && t < T.orange + 3 || o.act > .4 ? 1 : 0 }),
+    activite: (c, t, T, k) => { const S6 = TL.S.s6, e = clamp((t - S6.debut - 6) / (S6.fin - S6.debut - 6)); if (t > S6.debut + 5) souche(c, 1220 + 420 * 1.15, GSOL + 10, 1.2, e); if (k > .05) copeaux(c, 1220 + 330 * 1.15, GSOL - 200 * 1.15, t, k); },
     monde: (c, t, T) => { barrage(c, 420, GSOL - 20, 700, 220, .3 + .7 * clamp((t - TL.S.s6.debut) / 60)); },
     jeu: [['s6_00', 'orange', 1.4, 'fier'], ['s6_00', 'hygiene', 1.3, 'boude'], ['s6_02', 'fuites', 1.4, 'boude'], ['s6_03', 'ouvre', 1.5, 'rire'], ['s6_04', 'loin', 1.2, 'take'], ['s6_05', 'genie', 1.2, 'triste'], ['s6_05', 'paix', 1.5, 'dort']],
     gags: (C, T) => {
@@ -84,7 +85,8 @@ function secDidier() {
 const DEC_KALAHARI = { ciel: ['#f4c070', '#ffe8b8'], horizon: 640, soleil: [1500, 300, 'rgba(255,230,150,.9)'], arbres: ['acacia', 8, '#6a8a3a'], sol: ['#e0b070', '#b87a40'], herbes: ['#c8a050', '#a8803a'], rochers: 4 };
 function secMonique() {
   return sectionAnimal({ sid: 's5', num: 5, prenom: 'Monique', espece: 'tisserin républicain  ·  désert du Kalahari  ·  immeuble collectif', ancre: 'tisserin', decor: ['kalahari', DEC_KALAHARI], X: 1430, Y: 560, S: 1.0, cote: 'g', ambiance: 'savane',
-    dessin: (c, x, y, s, o, t, T) => tisserin(c, x, y, s, { ...o, t, couverture: fen(t, T.climat, T.climat + 4, .3), brindille: t < T.climat - 1 ? 1 : 0 }),
+    dessin: (c, x, y, s, o, t, T) => tisserin(c, x, y, s, { ...o, t, couverture: fen(t, T.climat, T.climat + 4, .3), brindille: t < T.climat - 1 || o.act > .4 ? 1 : 0, vol: o.act * pulse(t, 4.2, .05, .35) }),
+    activite: (c, t, T, k) => { if (k > .05) for (let i = 0; i < 3; i++) { const [m, p] = cycle(t, 2.4, i * .8); c.save(); c.globalAlpha = k * (1 - p); c.translate(1430 + 120 + p * 40, 560 - 160 + p * 380); c.rotate(p * 6 + i); c.strokeStyle = '#d8c070'; c.lineWidth = 5; c.lineCap = 'round'; c.beginPath(); c.moveTo(-26, 0); c.lineTo(26, 4); c.stroke(); c.restore(); } },
     monde: (c, t, T) => { // acacia et grand nid colonial
       c.strokeStyle = BRUN; c.lineWidth = 60; c.lineCap = 'round'; c.beginPath(); c.moveTo(1150, GSOL + 40); c.quadraticCurveTo(1130, 600, 1200, 420); c.stroke(); c.strokeStyle = '#6a4a2a'; c.lineWidth = 44; c.stroke();
       c.strokeStyle = BRUN; c.lineWidth = 26; c.beginPath(); c.moveTo(1200, 430); c.quadraticCurveTo(1300, 360, 1560, 380); c.moveTo(1190, 440); c.quadraticCurveTo(1000, 380, 820, 400); c.stroke(); c.strokeStyle = '#6a4a2a'; c.lineWidth = 14; c.stroke();
@@ -120,6 +122,7 @@ const DEC_MADA = { ciel: ['#7ac0e0', '#d8f0e8'], horizon: 560, collines: ['#3a7a
 function secNadine() {
   return sectionAnimal({ sid: 's4', num: 4, prenom: 'Nadine', espece: 'araignée de Darwin  ·  Madagascar  ·  pont suspendu', ancre: 'araignee', decor: ['madagascar', DEC_MADA], X: 1380, Y: 420, S: .9, cote: 'g', ambiance: 'foret_jour',
     dessin: (c, x, y, s, o, t) => araigneeDarwin(c, x, y, s, { ...o, t, marche: t }),
+    activite: (c, t, T, k) => { if (k <= .05) return; const [m, p] = cycle(t, 3, 0), ax = 1380 - 260 - (m % 3) * 160, ay = 420 - 200 + (m % 2) * 120; fil(c, 1380, 420 + 30, lerp(1380, ax, easeOut(clamp(p / .7))), lerp(450, ay, easeOut(clamp(p / .7))), k, t); for (let i = 0; i < Math.min(m % 6, 5); i++) fil(c, 1380 - 200 - i * 70, 420 - 260 + i * 30, 1380 - 120 - i * 90, 420 - 120 + i * 40, k * .6, t + i); },
     monde: (c, t, T) => { // branche, fil tendu au-dessus de la rivière, toile
       c.strokeStyle = BRUN; c.lineWidth = 40; c.lineCap = 'round'; c.beginPath(); c.moveTo(1950, 300); c.quadraticCurveTo(1600, 330, 1300, 360); c.stroke(); c.strokeStyle = '#6a4a2a'; c.lineWidth = 28; c.stroke();
       filSoie(c, 1320, 360, -100, 330, clamp((t - T.lance) / 2.5), 1, t);
@@ -149,7 +152,8 @@ function secNadine() {
 const DEC_SAVANE = { ciel: ['#7ab8e8', '#f4e0b0'], horizon: 620, soleil: [400, 260, 'rgba(255,220,150,.8)'], arbres: ['acacia', 6, '#7a8a3a'], collines: ['#c89a5a', 3], sol: ['#d0904a', '#a0602a'], herbes: ['#c8a050', '#d8b060'] };
 function secPaulette() {
   return sectionAnimal({ sid: 's3', num: 3, prenom: 'Paulette', espece: 'termite champignonniste  ·  savane africaine  ·  tour climatisée', ancre: 'termite', decor: ['savane', DEC_SAVANE], X: 980, Y: GSOL, S: 1.25, cote: 'g', ambiance: 'savane',
-    dessin: (c, x, y, s, o, t, T) => termite(c, x, y, s, { ...o, t, lunettes: fen(t, T.aveugle, T.aveugle + 3.5, .3), boulette: t > T.boulette && t < T.boulette + 4 ? 1 : 0, tablier: fen(t, T.jardin, F('s3_03') + .5, .3) }),
+    dessin: (c, x, y, s, o, t, T) => termite(c, x, y, s, { ...o, t, lunettes: fen(t, T.aveugle, T.aveugle + 3.5, .3), boulette: t > T.boulette && t < T.boulette + 4 ? 1 : o.act * pulse(t, 3.2, .1, .65), marche: o.act > .4 ? t * 1.5 : 0, tablier: fen(t, T.jardin, F('s3_03') + .5, .3) }),
+    activite: (c, t, T, k) => { const S3 = TL.S.s3; if (t > S3.debut + 6) boulettes(c, 980 + 330 * 1.25, GSOL + 10, Math.min(10, Math.floor((t - S3.debut - 6) / 3.2) + 1)); },
     monde: (c, t, T) => { termitiere(c, 1650, GSOL + 20, .75, .5 + .5 * clamp((t - TL.S.s3.debut) / 18), fen(t, T.interieur, F('s3_02') + .3, .4), t); for (let i = 0; i < 8; i++) { const q = (t * .2 + i / 8) % 1; termite(c, 1500 + q * 300, GSOL + 30 - q * 260 * .75, .18, { boulette: 1, marche: t * 2 + i }); } },
     jeu: [['s3_00', 'molle', 1.2, 'gonfle'], ['s3_00', 'original', 1.5, 'fier'], ['s3_01', 'finit', 1.6, 'danse'], ['s3_03', 'tracteur', 1.4, 'fier'], ['s3_04', 'jamais', 1.6, 'boude'], ['s3_05', 'gratuitement', 1.6, 'triste']],
     gags: (C, T) => {
@@ -177,7 +181,7 @@ function secPaulette() {
 const DEC_AUSTRALIE = { ciel: ['#8acde8', '#e8f6e0'], horizon: 600, arbres: ['feuillu', 30, '#4a8a4a'], collines: ['#5a9a5a', 4], sol: ['#9ab05a', '#6a8a3a'], herbes: ['#7aa04a', '#9ac05a'] };
 function secThierry() {
   return sectionAnimal({ sid: 's2', num: 2, prenom: 'Thierry', espece: 'jardinier satiné  ·  Australie  ·  garçonnière décorée', ancre: 'jardinier', decor: ['australie', DEC_AUSTRALIE], X: 1420, Y: GSOL, S: 1.25, cote: 'g', ambiance: 'foret_jour',
-    dessin: (c, x, y, s, o, t, T) => jardinier(c, x, y, s, { ...o, t, objet: t > T.deco && t < T.peinture ? ['plume', 'bouchon', 'paille', 'stylo'][Math.floor((t - T.deco) / 2) % 4] : null, pinceau: fen(t, T.peinture, F('s2_03'), .3) ? 1 : 0, cagoule: fen(t, T.sombre, F('s2_04') + .3, .3), danse: fen(t, T.danse - .3, T.danse + 2.5, .3) }),
+    dessin: (c, x, y, s, o, t, T) => jardinier(c, x, y, s, { ...o, t, objet: t > T.deco && t < T.peinture || o.act > .5 ? ['plume', 'bouchon', 'paille', 'stylo'][Math.floor(Math.abs(t - T.deco) / 2.5) % 4] : null, pinceau: fen(t, T.peinture, F('s2_03'), .3) ? 1 : 0, cagoule: fen(t, T.sombre, F('s2_04') + .3, .3), danse: Math.max(fen(t, T.danse - .3, T.danse + 2.5, .3), o.act * pulse(t, 7, .55, .9)) }),
     monde: (c, t, T) => { allee(c, 1000, GSOL - 10, 1.3, clamp((t - TL.S.s2.debut) / 12), clamp((t - T.peinture) / 4)); decoBleue(c, 1000, GSOL + 40, 1.1, clamp((t - T.deco) / 6)); if (t > T.femelle - .5) { const k = clamp((t - T.femelle + .5) / 1.2), part = clamp((t - T.suivante) / 2); jardiniere(c, lerp(-200, 650, k) + part * -900, GSOL, 1.1, { t, regard: [.5, .1] }); } },
     jeu: [['s2_00', 'sait', 1.5, 'fier'], ['s2_01', 'garconniere', 1.5, 'clin'], ['s2_02', 'stylo', 1.4, 'penche'], ['s2_04', 'pitie', 1.5, 'rire'], ['s2_05', 'suivante', 1.8, 'triste'], ['s2_05', 'bouchons', 1.6, 'fier']],
     gags: (C, T) => {
@@ -203,6 +207,7 @@ const DEC_MERJAPON = { mer: ['#2a8ac0', '#0a3a5a'], horizon: 520, sol: ['#e8dcb0
 function secHerve() {
   return sectionAnimal({ sid: 's1', num: 1, prenom: 'Hervé', espece: 'poisson-globe à taches blanches  ·  mers du Japon  ·  œuvre d\'art', ancre: 'globe', decor: ['merjapon', DEC_MERJAPON], X: 1350, Y: GSOL - 60, S: 1.1, cote: 'g', ambiance: 'sousmarin',
     dessin: (c, x, y, s, o, t, T) => poissonGlobe(c, x + Math.sin(t * .8) * 30, y + Math.sin(t * 1.3) * 10, s, { ...o, t, nage: 1, gonfle: fen(t, T.prenom + .2, T.prenom + 2.2, .3), coquillage: fen(t, T.coquillage, T.coquillage + 3, .3) }),
+    activite: (c, t, T, k) => { if (k > .05) sable(c, 1350 + Math.sin(t * .8) * 30 - 120 * 1.1, GSOL - 60 + 40, t, k); },
     monde: (c, t, T) => { // la rosace grandit, puis le courant l'efface
       const k = clamp((t - T.sillon + .5) / (T.ca - T.sillon + 1)), efface = clamp((t - T.efface) / 3);
       c.save(); c.globalAlpha = 1 - efface; rosace(c, 760, GSOL - 20, 560, k, .3); c.restore();
