@@ -8,7 +8,7 @@
   };
   const TOTAL_TIME = 20 * 60;
   const state = { profile: {}, answers: {}, cur: 0, left: TOTAL_TIME, timer: null, started: 0, screen: "home", payMsg: "", result: null, showEmail: false };
-  const items = ORDER.map((i) => QUESTIONS[i]);
+  let items = drawTest();
   let uid = 0;
 
   // ---------- Langue ----------
@@ -126,11 +126,15 @@
   // ---------- Quiz ----------
   const shuffle = (a) => a.map((v) => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map((v) => v[1]);
   // Options mélangées une seule fois par session ; le texte est choisi au moment de l'affichage (langue courante).
-  items.forEach((q) => {
-    q._opts = q.cat === "matrix"
-      ? shuffle([{ v: q.answer, ok: true }, ...q.wrong.map((v) => ({ v, ok: false }))])
-      : shuffle((q.options || q.t.fr.o).map((_, i) => ({ i, ok: i === q.a })));
-  });
+  function prepare() {
+    items = drawTest(); // nouveau tirage de questions à chaque partie
+    items.forEach((q) => {
+      q._opts = q.cat === "matrix"
+        ? shuffle([{ v: q.answer, ok: true }, ...q.wrong.map((v) => ({ v, ok: false }))])
+        : shuffle((q.options || q.t.fr.o).map((_, i) => ({ i, ok: i === q.a })));
+    });
+  }
+  prepare();
 
   const qText = (q) => (q.t ? (q.t[lang] || q.t.fr).q : t(q.tk));
   const optLabel = (q, o) => (q.cat === "series" ? fmtNum(q.options[o.i]) : (q.t[lang] || q.t.fr).o[o.i]);
@@ -195,6 +199,7 @@
   }
 
   $("startBtn").addEventListener("click", () => {
+    prepare();
     Object.assign(state, { answers: {}, cur: 0, left: TOTAL_TIME, started: Date.now() });
     $("timer").textContent = "20:00";
     state.timer = setInterval(tick, 1000);
