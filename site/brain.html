@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test d'âge cérébral — MonQI</title>
+<meta name="claude:search" content="Test d'âge cérébral en ligne en quatre mini-épreuves : temps de réaction, mémoire des chiffres, attention (couleur de l'encre contre le mot) et recherche visuelle d'un intrus. On indique son âge, joue les quatre épreuves, puis débloque son âge cérébral estimé comparé à son âge réel. Fond bleu clair, illustration sur fond nuit.">
+<meta name="description" content="Quel âge a votre cerveau ? 4 épreuves de 5 minutes : réflexes, mémoire, attention et rapidité.">
+<link rel="canonical" id="canonical" href="https://www.monqitest.com/fr/age-cerebral/">
+<link rel="alternate" hreflang="fr" href="https://www.monqitest.com/fr/age-cerebral/">
+<link rel="alternate" hreflang="nl" href="https://www.monqitest.com/nl/hersenleeftijd/">
+<link rel="alternate" hreflang="en" href="https://www.monqitest.com/en/brain-age/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MonQI">
+<meta property="og:title" content="Test d'âge cérébral — MonQI">
+<meta property="og:description" content="Quel âge a votre cerveau ? 4 épreuves de 5 minutes : réflexes, mémoire, attention et rapidité.">
+<meta property="og:image" content="https://www.monqitest.com/og-brain.png">
+<meta name="theme-color" content="#2f6bff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body data-screen="home">
+<header class="top">
+  <a class="brand" id="brand" href="/" aria-label="MonQI"><img src="/logo.svg" alt="" width="36" height="36"> <span>Mon<em>QI</em></span></a>
+  <div class="progress" id="progressWrap" hidden><div class="bar" id="progressBar"></div></div>
+  <nav class="langs" id="langs" aria-label="Langue / Taal / Language">
+    <button type="button" data-lang="fr" lang="fr">FR</button>
+    <button type="button" data-lang="nl" lang="nl">NL</button>
+    <button type="button" data-lang="en" lang="en">EN</button>
+  </nav>
+</header>
+
+<main>
+  <!-- Accueil -->
+  <section class="screen active" id="home">
+    <div class="hero">
+      <div class="hero-text">
+        <p class="chip"><i></i><span data-i18n="b.chip">Test d'âge cérébral · 4 épreuves</span></p>
+        <h1 data-i18n-html="b.h1">Quel âge a <em>votre cerveau</em> ?</h1>
+        <p class="lead" data-i18n="b.lead">Réflexes, mémoire, attention et rapidité : quatre petites épreuves pour estimer l'âge de votre cerveau.</p>
+        <p class="invited" id="invited" data-i18n="b.invited" hidden></p>
+        <ul class="facts">
+          <li data-i18n-html="b.f1"><b>4</b> épreuves</li>
+          <li data-i18n-html="b.f2"><b>5</b> minutes environ</li>
+          <li data-i18n-html="b.f3">Résultat <b>immédiat</b></li>
+        </ul>
+        <button class="btn primary big" data-go="age"><span data-i18n="b.start">Commencer le test</span> <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg class="board" viewBox="0 0 420 360">
+          <defs>
+            <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2f6bff" stop-opacity=".55"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
+            <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3170"/><stop offset="1" stop-color="#132456"/></linearGradient>
+          </defs>
+          <rect width="420" height="360" fill="#0b1736"/>
+          <circle cx="210" cy="180" r="240" fill="url(#glow)"/>
+          <g fill="url(#tile)" stroke="#2c4a9a" stroke-width="1.5">
+            <rect x="40" y="36" width="160" height="134" rx="18"/><rect x="220" y="36" width="160" height="134" rx="18"/>
+            <rect x="40" y="190" width="160" height="134" rx="18"/><rect x="220" y="190" width="160" height="134" rx="18"/>
+          </g>
+          <circle cx="120" cy="103" r="44" fill="none" stroke="#22c55e" stroke-opacity=".25" stroke-width="10"/>
+          <circle cx="120" cy="103" r="28" fill="#22c55e"/>
+          <path d="M120 89v15l9 7" stroke="#0b1736" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <text x="300" y="118" text-anchor="middle" font-size="38" font-weight="800" fill="#fff" font-family="inherit" letter-spacing="6">7 3 9</text>
+          <rect x="262" y="132" width="76" height="6" rx="3" fill="#14b8a6"/>
+          <text x="120" y="268" text-anchor="middle" font-size="30" font-weight="800" fill="#ffd23f" font-family="inherit" data-i18n="b.c.blue">BLEU</text>
+          <g font-size="22" font-weight="800" font-family="inherit" fill="#9fb8f0" text-anchor="middle">
+            <text x="260" y="238">b</text><text x="300" y="238">b</text><text x="340" y="238">b</text>
+            <text x="260" y="272">b</text><text x="300" y="272" fill="#ffd23f">d</text><text x="340" y="272">b</text>
+            <text x="260" y="306">b</text><text x="300" y="306">b</text><text x="340" y="306">b</text>
+          </g>
+        </svg>
+        <div class="scorecard">
+          <p class="sc-k" data-i18n="b.sc">Âge cérébral</p>
+          <p class="sc-big">? <small data-i18n="b.unit">ans</small></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band">
+      <h2 data-i18n="b.kinds">Quatre épreuves</h2>
+      <div class="cards four">
+        <article class="card"><span class="ico" style="background:#dcfce7;color:#15803d">◉</span><h3 data-i18n="b.k1">Réflexes</h3><p data-i18n="b.k1t">Touchez l'écran dès qu'il devient vert.</p></article>
+        <article class="card"><span class="ico" style="background:#d5f3ee;color:#0b8574">739</span><h3 data-i18n="b.k2">Mémoire</h3><p data-i18n="b.k2t">Retenez une suite de chiffres de plus en plus longue.</p></article>
+        <article class="card"><span class="ico" style="background:#fff4cc;color:#b88600">Aa</span><h3 data-i18n="b.k3">Attention</h3><p data-i18n="b.k3t">Indiquez la couleur de l'encre, pas le mot écrit.</p></article>
+        <article class="card"><span class="ico" style="background:#e8f0ff;color:#2f6bff">bd</span><h3 data-i18n="b.k4">Rapidité</h3><p data-i18n="b.k4t">Trouvez le plus vite possible le caractère différent.</p></article>
+      </div>
+    </div>
+
+    <div class="band cta">
+      <h2 data-i18n="b.other">Envie d'un autre défi ?</h2>
+      <a class="btn light big" id="iqLink" href="/"><span data-i18n="b.otherBtn">Faire le test de QI</span> <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- Âge réel -->
+  <section class="screen" id="age">
+    <h2 data-i18n="b.age.h">Quel âge avez-vous ?</h2>
+    <p class="muted" data-i18n="b.age.note">Pour comparer votre âge cérébral à votre âge réel.</p>
+    <form id="ageForm" class="payform ageform">
+      <label for="ageInput" data-i18n="b.age.label">Votre âge</label>
+      <input id="ageInput" type="number" inputmode="numeric" min="10" max="99" required>
+      <p class="muted small" id="ageErr" role="alert"></p>
+      <button class="btn primary big" data-i18n="b.age.go">Continuer</button>
+    </form>
+  </section>
+
+  <!-- Consigne d'une épreuve -->
+  <section class="screen" id="brief">
+    <p class="qnum" id="briefStep"></p>
+    <h2 id="briefTitle"></h2>
+    <p class="lead" id="briefText"></p>
+    <button class="btn primary big" id="briefGo" data-i18n="b.go">Commencer l'épreuve</button>
+  </section>
+
+  <!-- Épreuve en cours -->
+  <section class="screen" id="game">
+    <div class="game-head"><p class="qnum" id="gameStep"></p><p class="muted" id="gameInfo"></p></div>
+    <div id="arena"></div>
+  </section>
+
+  <!-- Calcul -->
+  <section class="screen" id="calc">
+    <div class="spinner"></div>
+    <h2 data-i18n="b.calc.h">Calcul de votre âge cérébral…</h2>
+    <ul class="steps" id="calcSteps">
+      <li data-i18n="b.calc.s1">Analyse des réflexes</li>
+      <li data-i18n="b.calc.s2">Analyse de la mémoire et de l'attention</li>
+      <li data-i18n="b.calc.s3">Comparaison avec votre âge</li>
+    </ul>
+  </section>
+
+  <!-- Paiement -->
+  <section class="screen" id="paywall">
+    <p class="eyebrow" data-i18n="pay.eyebrow">Test terminé</p>
+    <h2 data-i18n="b.pay.h">Votre âge cérébral est prêt</h2>
+    <div class="score blurred" aria-hidden="true">??<small data-i18n="b.res.label">Âge cérébral estimé</small></div>
+    <ul class="perks">
+      <li data-i18n="b.p1">Votre âge cérébral comparé à votre âge réel</li>
+      <li data-i18n="b.p2">Votre résultat détaillé pour chaque épreuve</li>
+      <li data-i18n="b.p3">Un conseil adapté à votre résultat</li>
+    </ul>
+    <form id="payForm" class="payform">
+      <label for="payEmail" data-i18n="pay.email">Votre e-mail, pour recevoir le résultat</label>
+      <input id="payEmail" type="email" autocomplete="email" required data-i18n-ph="pay.ph" placeholder="vous@exemple.be">
+      <label class="consent"><input id="payConsent" type="checkbox" required>
+        <span data-i18n="pay.consent">Je demande l'accès immédiat à mon résultat et je reconnais perdre mon droit de rétractation de 14 jours dès qu'il m'est fourni.</span></label>
+      <button class="btn primary big" id="payBtn" data-i18n="pay.btn">Voir mon résultat — 1 €</button>
+    </form>
+    <div id="sumup-card"></div>
+    <p class="muted small" data-i18n-html="pay.note"></p>
+    <p class="muted small" id="payMsg"></p>
+  </section>
+
+  <!-- Résultat -->
+  <section class="screen" id="result">
+    <p class="eyebrow" data-i18n="res.eyebrow">Votre résultat</p>
+    <div class="score"><span id="bage">—</span> <span class="unit" data-i18n="b.unit">ans</span><small data-i18n="b.res.label">Âge cérébral estimé</small></div>
+    <p class="lead" id="verdict"></p>
+    <div class="agebar" id="agebar"></div>
+    <p class="tip" id="tip"></p>
+    <p class="muted" id="emailMsg"></p>
+    <div class="breakdown" id="breakdown"></div>
+    <p class="muted small" data-i18n="b.res.disclaimer">Estimation ludique à partir de vos performances. Ce test ne remplace pas un avis médical.</p>
+    <div class="actions">
+      <button class="btn primary" id="shareBtn" data-i18n="res.share">Inviter un ami</button>
+      <a class="btn ghost" id="iqLink2" href="/" data-i18n="b.otherBtn">Faire le test de QI</a>
+      <button class="btn ghost" id="retryBtn" data-i18n="res.retry">Refaire le test</button>
+    </div>
+    <p class="muted small" id="shareMsg"></p>
+  </section>
+</main>
+
+<footer><a class="brand" id="brand2" href="/"><img src="/logo.svg" alt="" width="28" height="28"> <span>Mon<em>QI</em></span></a><p>© <span id="year"></span> MonQI · <span data-i18n="footer">Test à visée de divertissement</span></p></footer>
+<script src="/config.js"></script>
+<script src="/i18n.js"></script>
+<script src="/brain.js"></script>
+</body>
+</html>

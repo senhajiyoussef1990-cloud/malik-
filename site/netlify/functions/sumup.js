@@ -9,7 +9,7 @@
 //   POST {action:"create", ref, email}  → crée le paiement, renvoie {id}
 //   POST {action:"confirm", id}         → vérifie auprès de SumUp, envoie l'e-mail, renvoie {paid, ref, email}
 //   POST {event_type, id}               → notification envoyée par SumUp (même traitement que confirm)
-import { parseRef, sendResultEmail } from "../../lib/email.js";
+import { parseRef, sendResultEmail, BRAIN_SLUG } from "../../lib/email.js";
 
 const API = "https://api.sumup.com/v0.1/checkouts";
 const PRICE = 1.0;
@@ -18,7 +18,9 @@ const auth = () => ({ Authorization: `Bearer ${process.env.SUMUP_API_KEY}`, "Con
 const json = (data, status = 200) => Response.json(data, { status });
 
 async function create({ ref, email }) {
-  if (!parseRef(ref)) return json({ error: "référence invalide" }, 400);
+  const result = parseRef(ref);
+  if (!result) return json({ error: "référence invalide" }, 400);
+  const brain = result.kind === "brain";
   if (!/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/i.test(email || "")) return json({ error: "e-mail invalide" }, 400);
   const site = (process.env.SITE_URL || "").replace(/\/$/, "");
   const r = await fetch(API, {
@@ -29,9 +31,9 @@ async function create({ ref, email }) {
       amount: PRICE,
       currency: "EUR",
       merchant_code: process.env.SUMUP_MERCHANT_CODE,
-      description: `Test de QI${SEP}${email}`, // l'e-mail est gardé dans le paiement lui-même
+      description: `${brain ? "Âge cérébral" : "Test de QI"}${SEP}${email}`, // l'e-mail est gardé dans le paiement lui-même
       return_url: `${site}/.netlify/functions/sumup`, // SumUp y signale chaque changement de statut
-      redirect_url: `${site}/?paiement=retour`, // retour du client après Bancontact ou la validation 3D Secure
+      redirect_url: brain ? `${site}/${result.lang}/${BRAIN_SLUG[result.lang]}/?paiement=retour` : `${site}/?paiement=retour`, // retour du client après Bancontact ou la validation 3D Secure
     }),
   });
   const data = await r.json();

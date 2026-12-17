@@ -21,4 +21,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.monqitest.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.monqitest.com/"/>
   </url>
+  <url>
+    <loc>https://www.monqitest.com/fr/age-cerebral/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.monqitest.com/fr/age-cerebral/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.monqitest.com/nl/hersenleeftijd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.monqitest.com/en/brain-age/"/>
+  </url>
+  <url>
+    <loc>https://www.monqitest.com/nl/hersenleeftijd/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.monqitest.com/fr/age-cerebral/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.monqitest.com/nl/hersenleeftijd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.monqitest.com/en/brain-age/"/>
+  </url>
+  <url>
+    <loc>https://www.monqitest.com/en/brain-age/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.monqitest.com/fr/age-cerebral/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.monqitest.com/nl/hersenleeftijd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.monqitest.com/en/brain-age/"/>
+  </url>
 </urlset>

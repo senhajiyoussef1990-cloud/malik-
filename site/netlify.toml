@@ -6,6 +6,19 @@
   node_bundler = "esbuild"
 
 # Une adresse par langue (/fr/, /nl/, /en/) servie par la même page ; la langue est lue dans l'adresse.
+# Test d'âge cérébral (avant les règles générales).
+[[redirects]]
+  from = "/fr/age-cerebral"
+  to = "/brain.html"
+  status = 200
+[[redirects]]
+  from = "/nl/hersenleeftijd"
+  to = "/brain.html"
+  status = 200
+[[redirects]]
+  from = "/en/brain-age"
+  to = "/brain.html"
+  status = 200
 [[redirects]]
   from = "/fr/*"
   to = "/:splat"

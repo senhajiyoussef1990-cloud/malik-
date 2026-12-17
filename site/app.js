@@ -17,6 +17,7 @@
   const PATH_RE = /^\/(fr|nl|en)?\/?$/;
   const onSitePath = PATH_RE.test(location.pathname);
   const SITE = "https://www.monqitest.com";
+  const BRAIN_SLUG = { fr: "age-cerebral", nl: "hersenleeftijd", en: "brain-age" };
   function pickLang() {
     const fromPath = location.pathname.match(PATH_RE)?.[1];
     if (fromPath) return fromPath;
@@ -44,6 +45,7 @@
     $("canonical").href = location.pathname === "/" ? `${SITE}/` : `${SITE}/${lang}/`;
     document.querySelector('meta[property="og:title"]').content = t("title");
     document.querySelector('meta[property="og:description"]').content = t("desc");
+    $("brainLink").href = onSitePath ? `/${lang}/${BRAIN_SLUG[lang]}/` : `brain.html?lang=${lang}`;
     document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
     document.querySelectorAll("[data-i18n-html]").forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); }); // textes internes uniquement
     document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
