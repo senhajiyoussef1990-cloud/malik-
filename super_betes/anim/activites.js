@@ -376,3 +376,33 @@ const etatFrederic = (t) => { const p = phase(t, 11), u = clamp((p - .42) / .3);
 function activiteFrederic(c, t, k) { if (k <= .05) return; const { p, u } = etatFrederic(t), px = lerp(500, 1900, p) + (p > .57 ? (p - .57) * 1400 : 0);
   pigeonVol(c, px, 1010 - (p > .57 ? (p - .57) * 300 : 0), 1.3, t * (p > .57 ? 2 : 1));
   if (p > .55) { const q = clamp((p - .55) / .35); c.save(); c.globalAlpha = k * (1 - q); for (let i = 0; i < 6; i++) plume(c, 1200 + (hash(i) - .5) * 200 * q + 30, 990 + q * 120 + i * 10, 1.4, t * 2 + i); c.restore(); } }
+
+// ===================================================================== épisode 7
+function bulles(c, x, y, t, k, n = 6, per = 2.2, h = 300) { for (let i = 0; i < n; i++) { const [m, p] = cycle(t, per, i * per / n), hh = hash(m * 7 + i); c.save(); c.globalAlpha = k * (1 - p) * .8; c.strokeStyle = 'rgba(230,250,255,.95)'; c.lineWidth = 3; c.beginPath(); c.arc(x + (hh - .5) * 60 + Math.sin(p * 9 + i) * 12, y - p * h, 6 + hh * 8, 0, 7); c.stroke(); c.restore(); } }
+function algue(c, x, y, hauteur, t, coul = '#3a8a4a') { c.save(); c.lineCap = 'round'; c.strokeStyle = BRUN; c.lineWidth = 26; c.beginPath(); c.moveTo(x, y); for (let i = 1; i <= 10; i++) c.lineTo(x + Math.sin(t * 1.3 + i * .6) * 14 * i / 10, y - hauteur * i / 10); c.stroke(); c.strokeStyle = coul; c.lineWidth = 16; c.stroke(); c.restore(); }
+// Brigitte : elle sonde la terre avec son long bec et en tire des vers
+const etatBrigitte = (t) => { const p = phase(t, 5); return { renifle: fenetre(p, .1, .5, .05) * (Math.sin(t * 14) > 0 ? 1 : .4), p }; };
+function activiteBrigitte(c, t, k) { if (k <= .05) return; const { p } = etatBrigitte(t), bx = 1100 + 356 * 1.2, by = GSOL - 42 * 1.2 + 30;
+  if (p > .1 && p < .5) for (let i = 0; i < 4; i++) { const [m, q] = cycle(t, .7, i * .17); motte(c, bx + 20 + q * (40 + hash(m + i) * 80), by - Math.sin(q * Math.PI) * 70, 9 * (1 - q * .5), q * 5, '#6a4426'); }
+  if (p > .5 && p < .8) { const u = (p - .5) / .3; c.save(); c.globalAlpha = k * (u < .8 ? 1 : (1 - u) * 5); c.translate(bx + 6, by + 10 - u * 30); c.rotate(1.4); ver(c, 0, 0, 1.3 * (1 - u * .6), t); c.restore(); } }
+// Sabine : elle creuse, ses bébés grignotent sa peau (vrai menu des bébés cécilies)
+function activiteSabine(c, t, k) { if (k <= .05) return; const hx = 600, hy = GSOL - 70;
+  for (let i = 0; i < 4; i++) { const [m, q] = cycle(t, .9, i * .22); motte(c, hx - 30 - q * (60 + hash(m + i) * 90), hy - Math.sin(q * Math.PI) * 80, 11, q * 5, '#5a3a22'); }
+  const bb = [[820, GSOL - 150, -1], [1010, GSOL - 160, 1], [1200, GSOL - 150, -1], [1390, GSOL - 160, 1]];
+  c.save(); c.globalAlpha = k; bb.forEach(([x, y, d], i) => { const n = Math.sin(t * 6 + i * 2) * 8; c.save(); c.translate(x + n * d, y); c.scale(d, 1); ver(c, 0, 0, .9, t + i, '#b8a0b8'); c.restore(); const [m, q] = cycle(t, 1.3, i * .3); rond(c, x + d * 40 + q * 20 * d, y - 6 - q * 20, 5 * (1 - q), '#f0e0d8'); }); c.restore(); }
+// Pascale : nage à plat et gobe les crevettes qui passent
+const etatPascale = (t) => { const p = phase(t, 5.5); return { dx: fenetre(p, .5, .62, .04) * 40, nage: Math.sin(t * 1.2) * 30, p }; };
+function activitePascale(c, t, k) { if (k <= .05) return; const { p, nage } = etatPascale(t), mx = 1050 + nage + 300 * 1.3, my = GSOL - 40 - 34 * 1.3; bulles(c, 1050 - 200, GSOL - 80, t, k * .7, 4);
+  if (p < .52) crevette(c, lerp(1900, mx + 30, easeOut(p / .52)), my - 30 + Math.sin(t * 5) * 20 * (1 - p), 1.8, t); else if (p < .6) crevette(c, mx + 10, my, 1.8 * (1 - (p - .52) / .08), t); }
+// Marcel : il se dandine dans le blizzard (et protège l'œuf quand il l'a)
+function activiteMarcel(c, t, k) { if (k <= .05) return; c.save(); c.globalAlpha = k; for (let i = 0; i < 40; i++) { const h = hash(i * 3), x = ((h * 2400 - t * (180 + h * 160)) % 2400 + 2400) % 2400 - 200, y = ((hash(i * 5) * 1200 + t * (90 + h * 80)) % 1200) - 60; rond(c, x, y, 3 + h * 5, 'rgba(255,255,255,.85)'); } c.restore(); }
+// Hippolyte : accroché à son algue, il aspire des crevettes
+const etatHippolyte = (t) => { const p = phase(t, 4.6); return { p }; };
+function activiteHippolyteFond(c, t, k) { algue(c, 1150 - 10, GSOL + 60, 380, t); algue(c, 1150 - 120, GSOL + 60, 300, t + 1, '#4a9a5a'); }
+function activiteHippolyte(c, t, k) { if (k <= .05) return; const { p } = etatHippolyte(t), mx = 1150 + 150, my = GSOL - 20 - 360;
+  if (p < .55) crevette(c, lerp(1750, mx + 34, easeOut(p / .55)), my + 60 * (1 - p * 1.8) + Math.sin(t * 4) * 16, 1.4, t);
+  else if (p < .62) { const u = (p - .55) / .07; crevette(c, lerp(mx + 34, mx + 6, u), my, 1.4 * (1 - u), t); for (let i = 0; i < 3; i++) rond(c, mx + 30 + i * 18, my - 10 + Math.sin(i) * 8, 4, 'rgba(230,250,255,.8)'); } }
+// Odette : elle souffle de l'eau propre sur ses œufs et les nettoie
+function activiteOdette(c, t, k) { if (k <= .05) return; const x0 = 1150 + 70 * 1.05, y0 = GSOL - 20 - 200 * 1.05;
+  for (let i = 0; i < 10; i++) { const [m, p] = cycle(t, 1.4, i * .14), h = hash(m * 3 + i); c.save(); c.globalAlpha = k * (1 - p) * .9; c.strokeStyle = 'rgba(220,245,255,.95)'; c.lineWidth = 4; c.beginPath(); c.arc(lerp(x0, 1150 - 140 + h * 300, p), lerp(y0, GSOL - 50, p) + Math.sin(p * 8) * 10, 9 + h * 9, 0, 7); c.stroke(); c.restore(); }
+  for (let i = 0; i < 5; i++) { const [m, p] = cycle(t, 2.4, i * .48), h = hash(m * 5 + i); rond(c, 1150 - 140 + h * 300 + p * 160, GSOL - 50 - p * 120, 8 * (1 - p), `rgba(120,100,60,${k * (1 - p)})`); } }

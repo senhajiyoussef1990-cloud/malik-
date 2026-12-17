@@ -41,7 +41,8 @@ function secOuverture() {
 const DEC_NZ = { ciel: ['#2a3a6a', '#7a8ac0'], horizon: 620, lune: [1600, 200], etoiles: 60, arbres: ['feuillu', 30, '#1a4a2a'], collines: ['#2a4a3a', 4], sol: ['#4a6a2a', '#2a3a1a'], herbes: ['#3a6a2a', '#5a8a3a'], teinte: 'rgba(30,40,90,.12)' };
 function secBrigitte() {
   return sectionAnimal({ sid: 's6', num: 6, prenom: 'Brigitte', espece: 'kiwi  ·  Nouvelle-Zélande  ·  œuf XXL', ancre: 'kiwi', decor: ['nz', DEC_NZ], X: 1100, Y: GSOL, S: 1.2, cote: 'g', ambiance: 'grillons',
-    dessin: (c, x, y, s, o, t, T) => kiwi(c, x, y, s, { ...o, t, renifle: fen(t, T.renifle, T.renifle + 3, .3) * (Math.sin(t * 10) > 0 ? 1 : .5), gonfle: fen(t, T.pond - 2, T.papa, .5), oeuf: fen(t, T.oeuf, T.papa, .3) }),
+    dessin: (c, x, y, s, o, t, T) => kiwi(c, x, y, s, { ...o, t, renifle: Math.max(fen(t, T.renifle, T.renifle + 3, .3) * (Math.sin(t * 10) > 0 ? 1 : .5), o.act * etatBrigitte(t).renifle), gonfle: fen(t, T.pond - 2, T.papa, .5), oeuf: fen(t, T.oeuf, T.papa, .3) }),
+    activite: (c, t, T, k) => activiteBrigitte(c, t, k),
     monde: (c, t, T) => { if (t > T.papa - .5) { const k = clamp((t - T.papa + .5) / 1.5); kiwi(c, lerp(2300, 1700, k), GSOL, 1.0, { t, papa: 1, oeuf: 1, regard: [-.5, .1], ferme: clignement(t, 9) }); } },
     jeu: [['s6_01', 'quel', 1.4, 'take'], ['s6_02', 'comprend', 1.6, 'triste'], ['s6_03', 'equitable', 1.6, 'fier'], ['s6_04', 'gouter', 1.6, 'rire']],
     gags: (C, T) => {
@@ -65,6 +66,7 @@ const DEC_TERRIER = { interieur: ['#6a4a2a', '#4a2a14'], sol: ['#5a3a1e', '#3a24
 function secSabine() {
   return sectionAnimal({ sid: 's5', num: 5, prenom: 'Sabine', espece: 'cécilie (Boulengerula taitana)  ·  Kenya, sous terre  ·  maman buffet', ancre: 'cecilie', decor: ['terrier', DEC_TERRIER], X: 1100, Y: GSOL, S: .85, cote: 'g', ambiance: 'terrier',
     dessin: (c, x, y, s, o, t, T) => cecilie(c, x, y, s, { ...o, t, peau: fen(t, T.peau, S_fin('s5'), .8), rampe: t * .5 }),
+    activite: (c, t, T, k) => activiteSabine(c, t, k),
     monde: (c, t, T) => { for (let i = 0; i < 40; i++) { c.fillStyle = 'rgba(30,15,5,.25)'; c.beginPath(); c.ellipse(hash(i) * W, hash(i + 9) * 700, 10 + hash(i + 2) * 30, 6 + hash(i + 4) * 14, 0, 0, 7); c.fill(); } for (let i = 0; i < 4; i++) { c.strokeStyle = '#3a2a14'; c.lineWidth = 6; c.beginPath(); c.moveTo(200 + i * 400, 0); c.quadraticCurveTo(240 + i * 400, 200, 180 + i * 400, 360); c.stroke(); }
       if (t > T.bebes) for (let i = 0; i < 6; i++) { const a = t * 1.2 + i * 1.05; bebeCecilie(c, 1150 + Math.cos(a) * 260, GSOL - 30 + Math.sin(a) * 40, .55, t + i, fen(t, T.grattent, T.grattent + 8, .3)); } },
     jeu: [['s5_00', 'ver', 1.4, 'boude'], ['s5_00', 'tete', 1.6, 'penche'], ['s5_01', 'repas', 1.8, 'fier'], ['s5_03', 'maman', 1.6, 'triste'], ['s5_04', 'tout', 1.6, 'fier']],
@@ -89,7 +91,8 @@ function secSabine() {
 const DEC_MARE = { mer: ['#6a7a3a', '#2a3a1a'], horizon: 520, sol: ['#5a4a2a', '#3a2a14'], rochers: 2, teinte: 'rgba(90,110,40,.2)' };
 function secPascale() {
   return sectionAnimal({ sid: 's4', num: 4, prenom: 'Pascale', espece: 'pipa (crapaud du Suriname)  ·  Amazonie  ·  dos-crèche', ancre: 'pipa', decor: ['mare', DEC_MARE], X: 1050, Y: GSOL - 40, S: 1.3, cote: 'g', ambiance: 'mangrove',
-    dessin: (c, x, y, s, o, t, T) => { const sal = fen(t, T.salto, T.salto + 3, .2); c.save(); c.translate(x, y - Math.sin((t - T.salto) * 2) * 160 * sal); c.rotate(sal * (t - T.salto) * 3); pipa(c, 0, 0, s, { ...o, t, bosses: fen(t, T.gonfle, S_fin('s4'), .8) * (1 - fen(t, T.sortent, S_fin('s4'), .5) * .5), sortie: fen(t, T.sortent, T.sortent + 6, .3) }); c.restore(); },
+    dessin: (c, x, y, s, o, t, T) => { const sal = fen(t, T.salto, T.salto + 3, .2); const P7 = etatPascale(t); c.save(); c.translate(x + (P7.nage + P7.dx) * o.act, y - Math.sin((t - T.salto) * 2) * 160 * sal); c.rotate(sal * (t - T.salto) * 3); pipa(c, 0, 0, s, { ...o, t, bosses: fen(t, T.gonfle, S_fin('s4'), .8) * (1 - fen(t, T.sortent, S_fin('s4'), .5) * .5), sortie: fen(t, T.sortent, T.sortent + 6, .3) }); c.restore(); },
+    activite: (c, t, T, k) => activitePascale(c, t, k),
     jeu: [['s4_00', 'plat', 1.4, 'retrecit'], ['s4_00', 'continuer', 1.6, 'fier'], ['s4_02', 'eclater', 1.6, 'tremble'], ['s4_04', 'amazonie', 1.8, 'fier']],
     gags: (C, T) => {
       T.salto = M('s4_01', 'saltos'); T.gonfle = M('s4_02', 'gonfle'); T.sortent = M('s4_03', 'sortent');
@@ -110,7 +113,8 @@ function secPascale() {
 const DEC_ANTARCTIQUE = { ciel: ['#8ab0d8', '#e8f0f8'], horizon: 640, collines: ['#d8e8f4', 5], sol: ['#f4f8ff', '#c8d8e8'], neige: 1, flocons: 1 };
 function secMarcel() {
   return sectionAnimal({ sid: 's3', num: 3, prenom: 'Marcel', espece: 'manchot empereur  ·  Antarctique  ·  papa couveuse', ancre: 'manchot', decor: ['antarctique', DEC_ANTARCTIQUE], X: 1150, Y: GSOL, S: .95, cote: 'g', ambiance: 'hiver',
-    dessin: (c, x, y, s, o, t, T) => manchot(c, x, y, s, { ...o, t, oeuf: fen(t, T.oeuf, T.poussin, .4), poussin: fen(t, T.poussin, S_fin('s3') + 1, .4), maigre: clamp((t - T.oeuf) / (T.revient - T.oeuf)) * (1 - fen(t, T.mange, T.mange + 9, 1)), givre: fen(t, T.froid, T.revient, 1) }),
+    dessin: (c, x, y, s, o, t, T) => { const da = o.act * Math.sin(t * 3.2) * .07; c.save(); c.translate(x + o.act * Math.sin(t * 1.6) * 40, y); c.rotate(da); manchot(c, 0, 0, s, { ...o, t, oeuf: fen(t, T.oeuf, T.poussin, .4), poussin: fen(t, T.poussin, S_fin('s3') + 1, .4), maigre: clamp((t - T.oeuf) / (T.revient - T.oeuf)) * (1 - fen(t, T.mange, T.mange + 9, 1)), givre: fen(t, T.froid, T.revient, 1) }); c.restore(); },
+    activite: (c, t, T, k) => activiteMarcel(c, t, k),
     monde: (c, t, T) => { if (t > T.part - 1 && t < T.part + 3) { const k = clamp((t - T.part) / 2.5); manchot(c, 1500 + k * 700, GSOL, .85, { t, valise: 1, regard: [.6, 0] }); } if (t > T.revient - 1) { const k = clamp((t - T.revient + 1) / 2); manchot(c, lerp(2200, 1500, k), GSOL, .85, { t, valise: 1, regard: [-.6, 0] }); }
       if (t > T.boule - .5 && t < T.boule + 9) for (let i = 0; i < 12; i++) { const a = (t - T.boule) * .3 + i / 12 * 6.283; manchot(c, 600 + Math.cos(a) * 200, GSOL - 30 + Math.sin(a) * 40, .45, { t: t + i, givre: Math.sin(a) < 0 ? 1 : 0 }); } },
     jeu: [['s3_00', 'demande', 1.6, 'boude'], ['s3_02', 'rien', 1.6, 'triste'], ['s3_03', 'attente', 1.6, 'fier'], ['s3_05', 'pieds', 2, 'fier']],
@@ -136,6 +140,8 @@ const DEC_HERBIER = { mer: ['#3ab0b0', '#0a4a5a'], horizon: 520, sol: ['#e8d8a8'
 function secHippolyte() {
   return sectionAnimal({ sid: 's2', num: 2, prenom: 'Hippolyte', espece: 'hippocampe  ·  herbiers marins  ·  papa enceint', ancre: 'hippo', decor: ['herbier', DEC_HERBIER], X: 1150, Y: GSOL - 20, S: 1.0, cote: 'g', ambiance: 'sousmarin',
     dessin: (c, x, y, s, o, t, T) => hippocampe(c, x, y, s, { ...o, t, ventre: fen(t, T.poche, T.accouche + 4, .8), contraction: fen(t, T.accouche, T.accouche + 4, .2) * (.5 + .5 * Math.sin(t * 5)), couleur: t > T.danse && t < T.danse + 4 ? lerpCouleur('#f0b830', '#f06a8a', .5 + .5 * Math.sin(t * 2)) : '#f0b830' }),
+    activiteFond: (c, t, T, k) => activiteHippolyteFond(c, t, k),
+    activite: (c, t, T, k) => activiteHippolyte(c, t, k),
     monde: (c, t, T) => { for (let i = 0; i < 10; i++) { c.strokeStyle = '#3a8a4a'; c.lineWidth = 14; c.lineCap = 'round'; c.beginPath(); c.moveTo(500 + i * 140, GSOL + 40); c.quadraticCurveTo(530 + i * 140 + Math.sin(t + i) * 30, GSOL - 200, 500 + i * 140 + Math.sin(t * 1.2 + i) * 40, GSOL - 420); c.stroke(); }
       if (t > T.danse - .5 && t < T.poche + 3) hippocampe(c, 1500, GSOL - 20, .95, { t, couleur: '#f08aa0', regard: [-.5, 0] });
       if (t > T.accouche + .8) for (let i = 0; i < 40; i++) { const q = clamp((t - T.accouche - .8 - i * .05) / 5); if (q > 0) bebeHippo(c, 1200 + Math.cos(i * 2.4) * q * 600, GSOL - 300 - q * 400 * hash(i), .8, Math.sin(t * 3 + i) * .3); } },
@@ -162,6 +168,7 @@ const DEC_ABYSSES = { mer: ['#0a1a3a', '#02060e'], horizon: 520, sol: ['#3a3a4a'
 function secOdette() {
   return sectionAnimal({ sid: 's1', num: 1, prenom: 'Odette', espece: 'pieuvre des grands fonds (Graneledone)  ·  Californie, −1 400 m  ·  53 mois', ancre: 'odette', decor: ['abysses', DEC_ABYSSES], X: 1150, Y: GSOL - 20, S: 1.05, cote: 'g', ambiance: 'abysses',
     dessin: (c, x, y, s, o, t, T) => { if (t > T.vide) return; pieuvreFonds(c, x, y, s, { ...o, t, pale: clamp((t - TL.S.s1.debut) / (T.vide - TL.S.s1.debut)), oeufs: 1 }); },
+    activite: (c, t, T, k) => { if (t < T.vide) activiteOdette(c, t, k); },
     monde: (c, t, T) => { plein(c, '#3a3a4a'); c.beginPath(); c.ellipse(1150, GSOL + 60, 420, 140, 0, Math.PI, 0); remplir(c);
       if (t > T.vide) for (let i = 0; i < 14; i++) { c.fillStyle = 'rgba(240,240,255,.5)'; c.strokeStyle = BRUN; c.lineWidth = 3; c.beginPath(); c.ellipse(1000 + (i % 7) * 50, GSOL - 60 + Math.floor(i / 7) * 30, 16, 22, 0, 0, 7); c.fill(); c.stroke(); }
       if (t > T.robot - 1 && t < T.robot + 12) { const k = clamp((t - T.robot + 1) / 2); robotSousMarin(c, lerp(-300, 450, k), 380 + Math.sin(t) * 20, .9, t, 1); }
