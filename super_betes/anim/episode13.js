@@ -84,7 +84,7 @@ function secAnnie() {
       C.cpt(M0('s5_00', 'vingt') - .1, 0, 20, ' ANS', W * .3, 300, 150, 'dans la même rivière', M('s5_00', 'numero'));
       v(C, 's5_01', 'sargasses', '#5aa0d8', (c, d) => { planisphere(c, -10, 0, 660, 440); trajet(c, -10, 0, 660, 440, [...ROUTES.anguille].reverse(), clamp(d / 2.5), '#e0e8f0', 7); c.fillStyle = 'rgba(200,160,40,.8)'; for (let i = 0; i < 8; i++) rond(c, 150 + (i % 4) * 10, 140 + Math.floor(i / 4) * 10, 5, '#c8a020'); }, 'g', 'NÉE DE L\'AUTRE CÔTÉ');
       v(C, 's5_01', 'feuille', '#1a4a6a', (c, d) => { c.save(); c.translate(320, 220); c.rotate(Math.sin(d * 2) * .2); c.fillStyle = 'rgba(220,240,255,.5)'; c.strokeStyle = '#fff'; c.lineWidth = 3; c.beginPath(); c.ellipse(0, 0, 200, 50, 0, 0, 7); c.fill(); c.stroke(); rond(c, 170, -6, 8, '#1a1a1a'); c.restore(); }, 'g', 'TRANSPARENTE COMME UNE FEUILLE');
-      v(C, 's5_02', 'manger', '#1a3a4a', (c, d) => { plat(c, 320, 300, 1, d); X(c, 320, 260, 100, pop(d, .6)); }, 'g', 'ELLE ARRÊTE DE MANGER');
+      v(C, 's5_02', 'manger', '#1a3a4a', (c, d) => { plat(c, 320, 300, 1); X(c, 320, 260, 100, pop(d, .6)); }, 'g', 'ELLE ARRÊTE DE MANGER');
       C.cpt(M('s5_02', 'milliers') - .1, 0, 6000, ' KM', W * .3, 300, 130, 'à la nage, sans manger', M('s5_02', 'aller') - .2);
       C.tam(M('s5_02', 'aller'), 'ALLER SIMPLE', W * .62, H * .4, F('s5_02') + .5, '#2a7ad8');
       v(C, 's5_03', 'pondre', '#0e2a4a', (c, d) => { titre(c, '?', 320, 230, 260, { couleur: JAUNE, contour: '#0e2a4a' }); for (let i = 0; i < 3; i++) { plein(c, '#e04a3a'); c.beginPath(); c.arc(120 + i * 200, 380, 20, Math.PI, 0); remplir(c); } }, 'g', 'PERSONNE NE L\'A JAMAIS VU');
@@ -131,7 +131,7 @@ function secBastien() {
       C.cpt(M('s3_00', 'trentaine') - .1, 0, 30, ' TONNES', W * .3, 300, 150, 'en l\'air', M('s3_00', 'ailes') + 1);
       v(C, 's3_01', 'froides', '#5aa0d8', (c, d) => { planisphere(c, -10, -30, 660, 440); trajet(c, -10, -30, 660, 440, ROUTES.bosse, clamp(d / 2.5), '#fff', 7); }, 'g', 'DU FROID AU CHAUD');
       v(C, 's3_01', 'residence', '#bfe4ff', (c, d) => { for (const [x, col, txt] of [[180, '#9ac8e0', 'ÉTÉ : MANGER'], [460, '#f8d870', 'HIVER : BÉBÉS']]) { plein(c, col); c.beginPath(); c.rect(x - 110, 160, 220, 160); c.moveTo(x - 130, 160); c.lineTo(x, 70); c.lineTo(x + 130, 160); remplir(c); lbl(c, txt, x, 370, 26); } }, 'g', 'DEUX RÉSIDENCES');
-      v(C, 's3_02', 'buffet', '#2aa0e0', (c, d) => { pancarteBuffet(c, 320, 120, .8, 'BUFFET FERMÉ'); plat(c, 320, 330, 1, d); }, 'g', 'EXPRÈS');
+      v(C, 's3_02', 'buffet', '#2aa0e0', (c, d) => { pancarteBuffet(c, 320, 120, .8, 'BUFFET FERMÉ'); plat(c, 320, 330, 1); }, 'g', 'EXPRÈS');
       v(C, 's3_03', 'chanson', '#0e3a6a', (c, d) => { for (let i = 0; i < 3; i++) baleineBosse(c, 160 + i * 170, 200 + i * 80, .14, { t: d + i, chante: 1 }); lbl(c, 'TOUS LA MÊME CHANSON', 320, 400, 28, '#fff', '#0e3a6a'); }, 'g', 'UNE CHORALE');
       v(C, 's3_03', 'tubes', '#2a1a4a', (c, d) => { plein(c, '#fff'); c.beginPath(); c.roundRect(120, 80, 400, 280, 16); remplir(c); lbl(c, 'TOP 3 DES BALEINES', 320, 130, 30, '#c03a7a'); ['1. OUOUOU-OU', '2. MMMM-OUÏ', '3. BLOUP'].forEach((w, i) => lbl(c, w, 320, 200 + i * 50, 28)); }, 'g', 'DES TUBES ET DES MODES');
     },
