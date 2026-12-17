@@ -47,7 +47,8 @@ function secOuverture() {
 const DEC_NUIT_ASIE = { ciel: ['#0a1430', '#24365e'], horizon: 640, etoiles: 120, lune: [1600, 180], arbres: ['tropical', 26, '#1a3a2a'], collines: ['#14283a', 4], sol: ['#2a4a2a', '#14281a'], herbes: ['#2a5a2a', '#3a6a3a'], teinte: 'rgba(20,30,80,.18)' };
 function secLaurent() {
   return sectionAnimal({ sid: 's6', num: 6, prenom: 'Laurent', espece: 'loris lent  ·  Asie du Sud-Est  ·  peluche armée', ancre: 'loris', decor: ['nuitasie', DEC_NUIT_ASIE], X: 1200, Y: 600, S: .95, cote: 'g', ambiance: 'grillons',
-    dessin: (c, x, y, s, o, t, T) => loris(c, x, y, s, { ...o, t, bras: fen(t, T.bras, T.bras + 7, .8), glande: fen(t, T.glande, T.glande + 6, .4), leche: fen(t, T.leche, T.leche + 2.5, .4), dents: fen(t, T.mordre, T.mordre + 1.5, .2) }),
+    dessin: (c, x, y, s, o, t, T) => loris(c, x, y, s, { ...o, t, bras: Math.max(fen(t, T.bras, T.bras + 7, .8), o.act * etatLaurent(t).bras), glande: fen(t, T.glande, T.glande + 6, .4), leche: Math.max(fen(t, T.leche, T.leche + 2.5, .4), o.act * etatLaurent(t).leche), dents: fen(t, T.mordre, T.mordre + 1.5, .2) }),
+    activite: (c, t, T, k) => activiteLaurent(c, t, k),
     monde: (c, t, T) => { c.strokeStyle = BRUN; c.lineWidth = 56; c.lineCap = 'round'; c.beginPath(); c.moveTo(1950, 560); c.quadraticCurveTo(1400, 640, 700, 580); c.stroke(); c.strokeStyle = '#5a3a24'; c.lineWidth = 40; c.stroke(); for (let i = 0; i < 6; i++) { c.fillStyle = '#2a5a3a'; c.beginPath(); c.ellipse(760 + i * 200, 560 - (i % 2) * 30, 60, 26, .4 * (i % 3 - 1), 0, 7); c.fill(); } },
     jeu: [['s6_00', 'ordinateur', 2.5, 'dort'], ['s6_01', 'peur', 1.4, 'tremble'], ['s6_03', 'hopital', 1.4, 'fier'], ['s6_04', 'timide', 1.6, 'boude'], ['s6_04', 'arriere', 1.4, 'clin']],
     gags: (C, T) => {
@@ -72,7 +73,8 @@ function secLaurent() {
 const DEC_GUINEE = { ciel: ['#7ac8d8', '#e0f4e8'], horizon: 600, collines: ['#3a7a4a', 6], arbres: ['tropical', 44, '#2a6a3a'], sol: ['#5a8a3a', '#3a5a2a'], herbes: ['#4a8a3a', '#6aaa4a'], brume: 'rgba(230,245,235,.4)' };
 function secPierrot() {
   return sectionAnimal({ sid: 's5', num: 5, prenom: 'Pierrot', espece: 'pitohui bicolore  ·  Nouvelle-Guinée  ·  plumes toxiques', ancre: 'pitohui', decor: ['guinee', DEC_GUINEE], X: 1300, Y: 560, S: 1.15, cote: 'g', ambiance: 'foret_jour',
-    dessin: (c, x, y, s, o, t, T) => pitohui(c, x, y, s, { ...o, t, chante: fen(t, T.chante, T.chante + 2, .2) }),
+    dessin: (c, x, y, s, o, t, T) => pitohui(c, x, y, s, { ...o, t, chante: Math.max(fen(t, T.chante, T.chante + 2, .2), o.act * etatPierrot(t).chante) }),
+    activite: (c, t, T, k) => activitePierrot(c, t, k),
     monde: (c, t) => { c.strokeStyle = BRUN; c.lineWidth = 40; c.lineCap = 'round'; c.beginPath(); c.moveTo(1950, 600); c.quadraticCurveTo(1500, 540, 1000, 600); c.stroke(); c.strokeStyle = '#6a4a2a'; c.lineWidth = 26; c.stroke(); },
     jeu: [['s5_00', 'joli', 1.4, 'fier'], ['s5_01', 'griffe', 1.2, 'take'], ['s5_02', 'collectionne', 1.6, 'fier'], ['s5_03', 'poubelle', 1.6, 'boude'], ['s5_04', 'immangeable', 1.6, 'rire']],
     gags: (C, T) => {
@@ -99,6 +101,7 @@ const DEC_RIVIERE_AUS = { ciel: ['#e88a5a', '#f8d8a0'], horizon: 600, soleil: [1
 function secPatrice() {
   return sectionAnimal({ sid: 's4', num: 4, prenom: 'Patrice', espece: 'ornithorynque  ·  Australie  ·  éperon venimeux', ancre: 'ornitho', decor: ['rivaus', DEC_RIVIERE_AUS], X: 1150, Y: GSOL, S: 1.25, cote: 'g', ambiance: 'roseaux',
     dessin: (c, x, y, s, o, t, T) => ornithorynque(c, x, y, s, { ...o, t, eperon: fen(t, T.eperon, T.eperon + 6, .4), goutte: fen(t, T.glande, T.glande + 4, .3) }),
+    activite: (c, t, T, k) => activitePatrice(c, t, k),
     monde: (c, t, T) => { if (t > T.oeufs && t < T.oeufs + 4) for (let i = 0; i < 2; i++) oeuf(c, 1550 + i * 60, GSOL + 10, .35, '#f4ecd0', 'rgba(0,0,0,0)'); },
     jeu: [['s4_00', 'farce', 1.6, 'boude'], ['s4_01', 'oeufs', 1.4, 'fier'], ['s4_01', 'cases', 1.6, 'danse'], ['s4_04', 'copine', 1.8, 'clin'], ['s4_05', 'timide', 1.4, 'penche']],
     gags: (C, T) => {
@@ -123,7 +126,8 @@ function secPatrice() {
 const DEC_SOUSBOIS = { ciel: ['#9ac89a', '#e4f0d0'], horizon: 560, arbres: ['feuillu', 30, '#3a6a3a'], collines: ['#4a7a4a', 4], sol: ['#8a6a3a', '#5a3a1a'], herbes: ['#5a8a3a', '#7aa04a'], rochers: 3 };
 function secBertrand() {
   return sectionAnimal({ sid: 's3', num: 3, prenom: 'Bertrand', espece: 'coléoptère bombardier  ·  Japon  ·  artillerie arrière', ancre: 'bombardier', decor: ['sousbois', DEC_SOUSBOIS], X: 1050, Y: GSOL, S: 1.9, cote: 'g', ambiance: 'foret_jour',
-    dessin: (c, x, y, s, o, t, T) => bombardier(c, x, y, s, { ...o, t, jet: Math.max(fen(t, T.explose, T.explose + 1.5, .1), fen(t, T.mitraille, T.mitraille + 2.5, .1) * (Math.sin(t * 40) > 0 ? 1 : .4)), angleJet: t > T.viser && t < T.viser + 3 ? Math.sin((t - T.viser) * 2) * .7 : 0, gluant: fen(t, T.ressortis, T.ressortis + 4, .3) }),
+    dessin: (c, x, y, s, o, t, T) => bombardier(c, x, y, s, { ...o, t, jet: Math.max(o.act * etatBertrand(t).jet, fen(t, T.explose, T.explose + 1.5, .1), fen(t, T.mitraille, T.mitraille + 2.5, .1) * (Math.sin(t * 40) > 0 ? 1 : .4)), angleJet: t > T.viser && t < T.viser + 3 ? Math.sin((t - T.viser) * 2) * .7 : 0, gluant: fen(t, T.ressortis, T.ressortis + 4, .3) }),
+    activite: (c, t, T, k) => activiteBertrand(c, t, k),
     monde: (c, t, T) => { for (let i = 0; i < 9; i++) { c.fillStyle = ['#a8602a', '#c88a3a', '#8a4a1a'][i % 3]; c.beginPath(); c.ellipse(400 + i * 170, GSOL + 30 + (i % 2) * 20, 60, 22, i, 0, 7); c.fill(); } },
     jeu: [['s3_00', 'mensonge', 1.6, 'clin'], ['s3_01', 'peur', 1.2, 'tremble'], ['s3_03', 'gober', 1.2, 'take'], ['s3_04', 'pied', 1.8, 'fier']],
     gags: (C, T) => {
@@ -149,7 +153,8 @@ function secBertrand() {
 const DEC_RECIF = { mer: ['#2aa0c8', '#0a3a5a'], horizon: 520, sol: ['#f0e0b0', '#d0b880'], rochers: 3, teinte: 'rgba(20,120,180,.2)' };
 function secCorinne() {
   return sectionAnimal({ sid: 's2', num: 2, prenom: 'Corinne', espece: 'cône géographique  ·  récifs de l\'Indo-Pacifique  ·  harpon intégré', ancre: 'cone', decor: ['recif', DEC_RECIF], X: 1150, Y: GSOL, S: 1.3, cote: 'g', ambiance: 'sousmarin',
-    dessin: (c, x, y, s, o, t, T) => cone(c, x, y, s, { ...o, t, entonnoir: fen(t, T.bouche, T.bouche + 3, .4), harpon: fen(t, T.harpon, T.harpon + 4, .2) }),
+    dessin: (c, x, y, s, o, t, T) => cone(c, x, y, s, { ...o, t, entonnoir: Math.max(fen(t, T.bouche, T.bouche + 3, .4), o.act * etatCorinne(t).entonnoir), harpon: Math.max(fen(t, T.harpon, T.harpon + 4, .2), o.act * etatCorinne(t).harpon) }),
+    activite: (c, t, T, k) => activiteCorinne(c, t, k),
     monde: (c, t, T) => { for (let i = 0; i < 4; i++) { const x = 600 + i * 260, y = 560 + (i % 2) * 80; if (t > T.mou && t < T.avale) { const k = clamp((t - T.mou) / 3); poisson(c, x + k * 200 + Math.sin(t + i) * 10, y + k * 60, .5, { t: t * (1 - k * .9), couleur: '#f0a040' }); } else if (t < T.mou) poisson(c, x + Math.sin(t * .8 + i) * 120, y, .5, { t, couleur: ['#f0a040', '#5ab0f0', '#f05a8a', '#f0d040'][i] }); }
       for (let i = 0; i < 6; i++) { c.fillStyle = ['#f06a8a', '#f0a040', '#a05ad0'][i % 3]; c.beginPath(); c.ellipse(200 + i * 330, GSOL - 40, 80, 120, 0, Math.PI, 0); c.fill(); } },
     jeu: [['s2_00', 'probleme', 1.4, 'clin'], ['s2_01', 'lente', 2, 'dort'], ['s2_01', 'faim', 1.4, 'triste'], ['s2_02', 'triche', 1.6, 'clin'], ['s2_04', 'coquille', 1.5, 'boude'], ['s2_05', 'complique', 1.6, 'penche']],
@@ -176,6 +181,7 @@ const DEC_COLOMBIE = { ciel: ['#6ab0a0', '#d8f0d8'], horizon: 560, collines: ['#
 function secDorothee() {
   return sectionAnimal({ sid: 's1', num: 1, prenom: 'Dorothée', espece: 'grenouille dorée (Phyllobates terribilis)  ·  Colombie  ·  5 cm', ancre: 'doree', decor: ['colombie', DEC_COLOMBIE], X: 1250, Y: GSOL, S: 1.25, cote: 'g', ambiance: 'foret_jour',
     dessin: (c, x, y, s, o, t, T) => grenouilleDoree(c, x, y, s, { ...o, t, serviette: fen(t, T.manger, T.manger + 5, .3), terne: fen(t, T.captivite, T.captivite + 6, 1) }),
+    activite: (c, t, T, k) => activiteDorothee(c, t, k),
     monde: (c, t) => { for (let i = 0; i < 5; i++) { c.fillStyle = '#2a7a3a'; c.strokeStyle = BRUN; c.lineWidth = 6; c.beginPath(); c.ellipse(600 + i * 300, GSOL + 20, 140, 40, (i % 2 - .5) * .3, 0, 7); c.fill(); c.stroke(); } },
     jeu: [['s1_00', 'terrible', 1.6, 'fier'], ['s1_01', 'fluo', 1.6, 'danse'], ['s1_01', 'dernier', 1.4, 'clin'], ['s1_04', 'bio', 1.6, 'fier'], ['s1_05', 'tranquille', 2, 'dort'], ['s1_05', 'reine', 2, 'fier']],
     gags: (C, T) => {

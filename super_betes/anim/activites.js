@@ -305,3 +305,39 @@ function souche(c, x, y, s, entaille) {
 function fil(c, x0, y0, x1, y1, k, t) { c.save(); c.globalAlpha = k * (.6 + .3 * Math.sin(t * 5)); c.strokeStyle = '#fff'; c.lineWidth = 3; c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo((x0 + x1) / 2, (y0 + y1) / 2 + 40, x1, y1); c.stroke(); c.restore(); }
 function sable(c, x, y, t, k, coul = '230,215,170') { for (let i = 0; i < 7; i++) { const [m, p] = cycle(t, 1.2, i * .17), h = hash(m * 5 + i); nuage(c, x - p * (80 + h * 140), y - p * 60 - h * 30, 14 + p * 36, k * (1 - p) * .7, coul); } }
 function boulettes(c, x, y, n) { const rangs = [4, 3, 2, 1]; let k = 0; for (let r = 0; r < 4; r++) for (let i = 0; i < rangs[r]; i++) { if (k++ >= n) return; rond(c, x + (i - (rangs[r] - 1) / 2) * 34, y - 17 - r * 30, 18, (i + r) % 2 ? '#a86a3a' : '#b87a44'); c.strokeStyle = BRUN; c.lineWidth = 3; c.beginPath(); c.arc(x + (i - (rangs[r] - 1) / 2) * 34, y - 17 - r * 30, 18, 0, 7); c.stroke(); } }
+
+// ===================================================================== épisode 5
+const phase = (t, per, ph = 0) => cycle(t, per, ph)[1];
+function langue(c, x0, y0, x1, y1, k, coul = '#e8708a') { if (k <= 0) return; const x = lerp(x0, x1, k), y = lerp(y0, y1, k); c.save(); c.lineCap = 'round'; c.strokeStyle = BRUN; c.lineWidth = 14; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x, y); c.stroke(); c.strokeStyle = coul; c.lineWidth = 8; c.stroke(); rond(c, x, y, 9, coul); c.restore(); }
+function papillon(c, x, y, s, t, coul = '#d8c8a0') { c.save(); c.translate(x, y); c.scale(s, s); const b = Math.abs(Math.sin(t * 18)); c.fillStyle = coul; c.strokeStyle = BRUN; c.lineWidth = 3; for (const sg of [-1, 1]) { c.beginPath(); c.ellipse(sg * 14 * b, -6, 18 * b + 3, 14, sg * .5, 0, 7); c.fill(); c.stroke(); } c.fillStyle = '#5a4030'; c.beginPath(); c.ellipse(0, 0, 5, 14, 0, 0, 7); c.fill(); c.restore(); }
+function coleo(c, x, y, s, t, ang = 0, vole = 0, dir = 1) { c.save(); c.translate(x, y); c.rotate(ang); c.scale(s * dir, s); c.strokeStyle = BRUN; c.lineWidth = 3;
+  if (vole) { c.fillStyle = 'rgba(220,240,255,.7)'; const b = Math.sin(t * 60) * .4; for (const sg of [-1, 1]) { c.save(); c.rotate(sg * (.7 + b)); c.beginPath(); c.ellipse(0, -18, 8, 18, 0, 0, 7); c.fill(); c.stroke(); c.restore(); } }
+  else for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(i * 8, 4); c.lineTo(i * 11 + Math.sin(t * 20 + i) * 3, 14); c.stroke(); }
+  c.fillStyle = '#2a6a4a'; c.beginPath(); c.ellipse(0, 0, 16, 11, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(15, 0, 6, 0, 7); c.fill(); c.fillStyle = 'rgba(255,255,255,.45)'; c.beginPath(); c.ellipse(-3, -4, 8, 3, 0, 0, 7); c.fill(); c.restore(); }
+function fourmiPetite(c, x, y, s, t, dir = 1, coul = '#3a2418', marche = 1) { c.save(); c.translate(x, y); c.scale(s * dir, s); c.strokeStyle = BRUN; c.lineWidth = 3;
+  for (let i = -1; i <= 1; i++) { const a = Math.sin(t * 22 * marche + i * 2) * 5; c.beginPath(); c.moveTo(i * 9, -8); c.lineTo(i * 12 + a, 4); c.stroke(); }
+  c.beginPath(); c.moveTo(30, -16); c.quadraticCurveTo(40, -32, 48, -28); c.stroke();
+  for (const [px, r] of [[-20, 11], [2, 8], [24, 9]]) { c.fillStyle = coul; c.beginPath(); c.arc(px, -12, r, 0, 7); c.fill(); c.stroke(); } c.restore(); }
+function crevette(c, x, y, s, t) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#f0a090'; c.strokeStyle = BRUN; c.lineWidth = 3; for (let i = 0; i < 4; i++) { c.beginPath(); c.ellipse(-i * 11, Math.sin(t * 8 + i) * 2 + i * 3, 9 - i, 7 - i, 0, 0, 7); c.fill(); c.stroke(); } c.beginPath(); c.moveTo(6, -4); c.lineTo(30, -16); c.stroke(); c.restore(); }
+// Laurent : un papillon de nuit approche, il lève lentement la patte, l'attrape… et se lèche
+const etatLaurent = (t) => { const p = phase(t, 8); return { bras: fenetre(p, .3, .66, .12), leche: fenetre(p, .7, .92, .05), p }; };
+function activiteLaurent(c, t, k) { if (k <= .05) return; const { p } = etatLaurent(t); if (p < .55) { const u = p / .55; papillon(c, lerp(1750, 1340, easeOut(u)) + Math.sin(t * 5) * 30 * (1 - u), 215 + Math.sin(t * 3.3) * 50 * (1 - u), 2.2, t); } }
+// Pierrot : des scarabées (sa source de poison) arrivent en vol, clac
+const etatPierrot = (t) => { const p = phase(t, 5.5); return { chante: fenetre(p, .5, .66, .04), p }; };
+function activitePierrot(c, t, k) { if (k <= .05) return; const { p } = etatPierrot(t); if (p < .58) { const u = p / .58; coleo(c, lerp(1880, 1525, u ** .8), 260 + Math.sin(u * 9) * 40 * (1 - u) + 76 * u, 2.3, t, 0, 1, -1); } else if (p < .66) coleo(c, 1520, 338, 2.3 * (1 - (p - .58) / .08), t, 0, 0, -1); }
+// Patrice : fouille la vase avec le bec, nuages de boue, petites proies gobées
+function activitePatrice(c, t, k) { if (k <= .05) return; const bx = 1150 + 330 * 1.25, by = GSOL - 20; for (let i = 0; i < 5; i++) { const [m, p] = cycle(t, 1.6, i * .32), h = hash(m * 3 + i); nuage(c, bx + 30 - p * (60 + h * 120), by - p * (40 + h * 50), 16 + p * 40, k * (1 - p) * .8, '120,90,60'); }
+  const [m, p] = cycle(t, 4.5); if (p < .5) crevette(c, bx + 200 - p * 340, by - 20 + Math.sin(p * 20) * 8, 2.2, t); else if (p < .58) crevette(c, bx + 30, by - 20, 2.2 * (1 - (p - .5) / .08), t); }
+// Bertrand : une fourmi s'approche par derrière… PSCHHHT, elle repart en fumant
+const etatBertrand = (t) => { const p = phase(t, 6.5); return { jet: fenetre(p, .5, .64, .02), p }; };
+function activiteBertrand(c, t, k) { if (k <= .05) return; const { p } = etatBertrand(t), y = GSOL + 4; if (p < .52) fourmiPetite(c, lerp(250, 610, easeOut(p / .52)), y, 2.6, t, 1); else { const u = (p - .52) / .48; fourmiPetite(c, lerp(610, -100, u ** 1.5), y, 2.6, t * 2, -1, u < .15 ? '#3a2418' : '#1a1a1a'); for (let i = 0; i < 3; i++) nuage(c, lerp(610, -100, u ** 1.5) + 40 + i * 30, y - 70 - i * 34 - Math.sin(t * 6 + i) * 6, 18 + i * 7, (1 - u) * .8, '200,200,200'); } }
+// Corinne : un poisson passe, entonnoir, harpon, aspiré
+const etatCorinne = (t) => { const p = phase(t, 9); return { entonnoir: fenetre(p, .36, .8, .06), harpon: fenetre(p, .52, .64, .02), p }; };
+function activiteCorinne(c, t, k) { if (k <= .05) return; const { p } = etatCorinne(t), hx = 1150 + 250 * 1.3, hy = GSOL - 10 * 1.3;
+  if (p < .55) poissonFin(c, lerp(2000, hx + 330, easeOut(p / .55)), hy - 40 + Math.sin(t * 4) * 20 * (1 - p), 2.4, Math.PI + Math.sin(t * 9) * .08, '#f4b040');
+  else if (p < .78) { const u = clamp((p - .64) / .14); poissonFin(c, lerp(hx + 330, hx + 40, u), hy - 40 + 30 * u, 2.4 * (1 - u * .7), Math.PI + .3, '#c8c0a0'); } }
+// Dorothée : une file de fourmis passe devant elle, la langue en attrape une toutes les 3 s
+const etatDorothee = (t) => { const [m, p] = cycle(t, 3.2); return { lg: fenetre(p, .45, .62, .07), p, m }; };
+function activiteDorothee(c, t, k) { if (k <= .05) return; const { p, lg } = etatDorothee(t), mx = 1250 + 206 * 1.25, my = GSOL - 96 * 1.25, ay = GSOL + 8;
+  for (let i = 0; i < 5; i++) { const x = 1980 - ((t * 70 + i * 180) % 900); if (Math.abs(x - 1700) < 30 && p > .5 && p < .62) continue; fourmiPetite(c, x, ay, 1.6, t + i, -1); }
+  langue(c, mx, my, 1700, ay - 12, lg); }
