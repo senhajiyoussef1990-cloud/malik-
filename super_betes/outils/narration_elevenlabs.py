@@ -73,6 +73,7 @@ def duree(f):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).decode())
 
 secs = sections_du_script(); total = 0
+BUDGET = int(os.environ.get("BUDGET", "10000000"))   # caractères maximum envoyés pendant ce lancement
 for s in secs:
     for i, texte in enumerate(s["repliques"]):
         rid = f"{s['id']}_{i:02d}"; mp3 = os.path.join(dossier, rid + ".mp3")
@@ -87,6 +88,9 @@ for s in secs:
                              "mots": [[round(w["start"], 3), round(w["end"], 3), vrai_nom(w["text"])] for w in r.get("words", []) if w.get("type") == "word"], "evenements": [w["text"] for w in r.get("words", []) if w.get("type") == "audio_event"]}
                 print(f"{rid} réutilisé, score {sc:.2f}", flush=True); json.dump(etat, open(sortie, "w"), ensure_ascii=False, indent=1); continue
         for essai in range(3):
+            if total + len(texte) > BUDGET:
+                if meilleur: break
+                print(f"budget atteint ({total} caractères) : arrêt avant {rid}", flush=True); json.dump(etat, open(sortie, "w"), ensure_ascii=False, indent=1); sys.exit(2)
             tts(texte, mp3); total += len(texte)
             r = stt(mp3); sc = score(texte, r.get("text", ""))
             evenements = [w["text"] for w in r.get("words", []) if w.get("type") == "audio_event"]
@@ -94,7 +98,7 @@ for s in secs:
             info = {"id": rid, "section": s["id"], "texte": texte, "fichier": rid + ".mp3", "duree": round(duree(mp3), 3), "mots": mots, "score": round(sc, 3), "transcription": r.get("text", ""), "evenements": evenements}
             print(f"{rid} essai {essai + 1} score {sc:.2f} {info['duree']:.1f}s {evenements if evenements else ''}", flush=True)
             if meilleur is None or sc > meilleur["score"]: meilleur = info; os.replace(mp3, mp3 + ".garde")
-            if sc >= .9: break
+            if sc >= .86: break
         os.replace(mp3 + ".garde", mp3); etat[rid] = meilleur
         json.dump(etat, open(sortie, "w"), ensure_ascii=False, indent=1)
 plan = [{"id": s["id"], "titre": s["titre"], "repliques": [f"{s['id']}_{i:02d}" for i in range(len(s["repliques"]))]} for s in secs]
