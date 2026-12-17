@@ -1,0 +1,65 @@
+{
+ "numero": 61,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: posities en voetbaltaal ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoe heet de speler die vooral doelpunten moet maken?",
+   "choix": [
+    "De verdediger",
+    "De doelman",
+    "De libero",
+    "De spits |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoe heet een schot vanuit de hoek van het veld?",
+   "choix": [
+    "Een inworp",
+    "Een strafschop",
+    "Een hoekschop",
+    "Een uittrap |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoe heet een doelpunt in je eigen doel?",
+   "choix": [
+    "Een hattrick",
+    "Een eigen doelpunt",
+    "Een winkelhaak",
+    "Een panna |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoe heet het als je de bal tussen de benen van een tegenstander speelt?",
+   "choix": [
+    "Een panna",
+    "Een hakje",
+    "Een roulette",
+    "Een sombrero |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat betekent „de bal in de winkelhaak schieten”?",
+   "choix": [
+    "Laag over de grond",
+    "Op de lat",
+    "Naast het veld",
+    "In de bovenhoek van het doel"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "De winkelhaak is de hoek tussen de paal en de lat."
+  }
+ ]
+}

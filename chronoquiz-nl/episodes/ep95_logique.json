@@ -1,0 +1,66 @@
+{
+ "numero": 95,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: raadsels van elke dag 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Wat wordt nat terwijl het droogt?",
+   "choix": [
+    "Een spons",
+    "Een handdoek",
+    "Een paraplu",
+    "Een stuk zeep"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Hij droogt je lichaam… en wordt zelf nat!"
+  },
+  {
+   "question": "Wat heeft wijzers maar wijst je nooit de weg?",
+   "choix": [
+    "Een horloge",
+    "Een egel",
+    "Een kerstboom",
+    "Een cactus |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat heeft een bedding maar slaapt nooit?",
+   "choix": [
+    "Een hotel",
+    "Een baby",
+    "Een ziekenhuis",
+    "Een rivier"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "De bedding van een rivier is waar het water stroomt."
+  },
+  {
+   "question": "Wat kan een kamer vullen zonder plaats in te nemen?",
+   "choix": [
+    "Water",
+    "Een meubel",
+    "Het licht",
+    "Een tapijt |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Ik ben altijd voor je, maar je kunt me nooit zien. Wat ben ik?",
+   "choix": [
+    "Je neus",
+    "De toekomst",
+    "De wind",
+    "Je schaduw |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

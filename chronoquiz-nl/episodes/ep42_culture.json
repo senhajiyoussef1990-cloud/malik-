@@ -1,0 +1,66 @@
+{
+ "numero": 42,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: records van de natuur 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de grootste warme woestijn ter wereld?",
+   "choix": [
+    "De Gobi",
+    "De Kalahari",
+    "De Sahara",
+    "De Atacama |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is het hoogste dier?",
+   "choix": [
+    "De olifant",
+    "De giraf",
+    "De kameel",
+    "De struisvogel |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is het grootste land van Afrika?",
+   "choix": [
+    "Algerije",
+    "Nigeria",
+    "Egypte",
+    "DR Congo |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is de grootste woestijn ter wereld?",
+   "choix": [
+    "De Sahara",
+    "De Gobi",
+    "Het Noordpoolgebied",
+    "Antarctica"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Een woestijn is een plek waar het bijna nooit regent: Antarctica is de grootste!"
+  },
+  {
+   "question": "Wat is het diepste meer ter wereld?",
+   "choix": [
+    "Het Tanganyikameer",
+    "Het Victoriameer",
+    "Het Baikalmeer",
+    "Het Bovenmeer"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Het ligt in Rusland en is meer dan 1600 meter diep."
+  }
+ ]
+}

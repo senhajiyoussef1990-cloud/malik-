@@ -1,0 +1,65 @@
+{
+ "numero": 66,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: monumenten van de wereld 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "In welke stad staat het Colosseum?",
+   "choix": [
+    "Athene",
+    "Parijs",
+    "Rome",
+    "Madrid |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk land staan de piramides van Gizeh?",
+   "choix": [
+    "Mexico",
+    "Egypte",
+    "Peru",
+    "Marokko |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welke stad staat het Vrijheidsbeeld?",
+   "choix": [
+    "New York",
+    "Washington",
+    "Parijs",
+    "Los Angeles"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Het is een geschenk van Frankrijk aan de Verenigde Staten."
+  },
+  {
+   "question": "In welk land staat de Taj Mahal?",
+   "choix": [
+    "Pakistan",
+    "Iran",
+    "Turkije",
+    "India |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welke stad staat de Sagrada Família?",
+   "choix": [
+    "Madrid",
+    "Sevilla",
+    "Barcelona",
+    "Lissabon |"
+   ],
+   "reponse": 2,
+   "niveau": "difficile"
+  }
+ ]
+}

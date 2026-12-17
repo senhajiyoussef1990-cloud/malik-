@@ -1,0 +1,66 @@
+{
+ "numero": 45,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: de dinosaurussen 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Leefden de dinosaurussen tegelijk met de mensen?",
+   "choix": [
+    "Ja",
+    "Alleen in het begin",
+    "Alleen op het einde",
+    "Nee"
+   ],
+   "reponse": 3,
+   "niveau": "facile",
+   "explication": "Ze verdwenen miljoenen jaren voor de mens er was."
+  },
+  {
+   "question": "Welke grote vleesetende dinosaurus had heel kleine armpjes?",
+   "choix": [
+    "De diplodocus",
+    "De triceratops",
+    "De tyrannosaurus",
+    "De stegosaurus |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke dinosaurus had drie hoorns op zijn kop?",
+   "choix": [
+    "De stegosaurus",
+    "De triceratops",
+    "De velociraptor",
+    "De brachiosaurus |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoe heten de wetenschappers die fossielen van dinosaurussen bestuderen?",
+   "choix": [
+    "Paleontologen",
+    "Archeologen",
+    "Geologen",
+    "Biologen"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Archeologen bestuderen de sporen van mensen."
+  },
+  {
+   "question": "Hoelang geleden verdwenen de dinosaurussen?",
+   "choix": [
+    "6000 jaar",
+    "66.000 jaar",
+    "6 miljard jaar",
+    "66 miljoen jaar |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

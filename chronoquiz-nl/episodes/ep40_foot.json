@@ -1,0 +1,66 @@
+{
+ "numero": 40,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: Premier League, clubs en steden ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "In welke stad spelen Arsenal en Chelsea?",
+   "choix": [
+    "Londen",
+    "Manchester",
+    "Liverpool",
+    "Birmingham |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk land wordt de Premier League gespeeld?",
+   "choix": [
+    "Schotland",
+    "Ierland",
+    "Verenigde Staten",
+    "Engeland |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke club speelt tegen Manchester United in de derby van Manchester?",
+   "choix": [
+    "Liverpool",
+    "Everton",
+    "Manchester City",
+    "Leeds United |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welke stad speelt Everton?",
+   "choix": [
+    "Manchester",
+    "Liverpool",
+    "Londen",
+    "Newcastle"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Everton is de grote rivaal van Liverpool, in dezelfde stad."
+  },
+  {
+   "question": "Welke club won de Premier League in 2004 zonder één match te verliezen?",
+   "choix": [
+    "Arsenal",
+    "Chelsea",
+    "Manchester United",
+    "Liverpool"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "Ze kregen de bijnaam „the Invincibles”, de Onverslaanbaren."
+  }
+ ]
+}

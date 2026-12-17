@@ -1,0 +1,64 @@
+{
+ "numero": 49,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: de Duitse Bundesliga ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "In welk land wordt de Bundesliga gespeeld?",
+   "choix": [
+    "Oostenrijk",
+    "Zwitserland",
+    "Nederland",
+    "Duitsland |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdkleur van het shirt van Bayern München?",
+   "choix": [
+    "Blauw",
+    "Geel",
+    "Rood",
+    "Groen |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat zijn de kleuren van Borussia Dortmund?",
+   "choix": [
+    "Rood en wit",
+    "Geel en zwart",
+    "Blauw en wit",
+    "Groen en wit |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Bij welke Duitse club speelde Franck Ribéry?",
+   "choix": [
+    "Bayern München",
+    "Borussia Dortmund",
+    "Schalke 04",
+    "Hamburger SV |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke grote Duitse speler had als bijnaam „der Kaiser”?",
+   "choix": [
+    "Gerd Müller",
+    "Lothar Matthäus",
+    "Oliver Kahn",
+    "Franz Beckenbauer |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

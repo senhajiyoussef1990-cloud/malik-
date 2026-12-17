@@ -1,0 +1,65 @@
+{
+ "numero": 4,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Ken jij voetbal echt? 5 vragen om het te bewijzen ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke kaart stuurt een speler van het veld?",
+   "choix": [
+    "Geel",
+    "Rood",
+    "Groen",
+    "Blauw |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel punten krijgt een ploeg voor een overwinning in de competitie?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk land speelt de club Bayern München?",
+   "choix": [
+    "Oostenrijk",
+    "Duitsland",
+    "Zwitserland",
+    "Nederland |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land organiseerde het WK van 2014?",
+   "choix": [
+    "Brazilië",
+    "Rusland",
+    "Duitsland",
+    "Zuid-Afrika |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land won het allereerste WK, in 1930?",
+   "choix": [
+    "Brazilië",
+    "Uruguay",
+    "Italië",
+    "Argentinië"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Uruguay won thuis, in 1930."
+  }
+ ]
+}

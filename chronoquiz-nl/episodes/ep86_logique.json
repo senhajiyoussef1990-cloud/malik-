@@ -1,0 +1,68 @@
+{
+ "numero": 86,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: dierenraadsels 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Hoeveel poten hebben 2 katten en 1 vogel samen?",
+   "choix": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "2 katten hebben 8 poten, plus 2 vogelpoten: 10."
+  },
+  {
+   "question": "Een spin heeft 8 poten. Hoeveel poten hebben 2 spinnen?",
+   "choix": [
+    "10",
+    "12",
+    "16",
+    "18 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wie loopt 's morgens op 4 poten, 's middags op 2 benen en 's avonds op 3?",
+   "choix": [
+    "De mens",
+    "De kat",
+    "De hond",
+    "De kangoeroe"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Als baby op handen en voeten, als volwassene op 2 benen, en op je oude dag met een stok."
+  },
+  {
+   "question": "Een hond zit vast aan een touw van 3 meter. Toch pakt hij een bot op 5 meter. Hoe?",
+   "choix": [
+    "Hij springt heel ver",
+    "Het touw breekt",
+    "Hij trekt de paal mee",
+    "Het touw zit nergens aan vast"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Het touw zit aan niets anders vast dan aan de hond!"
+  },
+  {
+   "question": "Twee eenden voor een eend, twee eenden achter een eend, en een eend in het midden. Hoeveel eenden?",
+   "choix": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "Drie eenden op een rij: de middelste heeft een eend voor zich en een achter zich."
+  }
+ ]
+}

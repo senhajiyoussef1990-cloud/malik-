@@ -1,0 +1,71 @@
+{
+ "numero": 96,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: Romeinse cijfers en rekenen 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk getal schrijf je als V in Romeinse cijfers?",
+   "choix": [
+    "1",
+    "5",
+    "10",
+    "50"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "voix": "Welk getal schrijf je met de letter vee, in Romeinse cijfers?"
+  },
+  {
+   "question": "Welk getal schrijf je als X in Romeinse cijfers?",
+   "choix": [
+    "5",
+    "10",
+    "20",
+    "100"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "voix": "Welk getal schrijf je met de letter iks, in Romeinse cijfers?"
+  },
+  {
+   "question": "Welk getal schrijf je als XII in Romeinse cijfers?",
+   "choix": [
+    "7",
+    "11",
+    "12",
+    "21"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "X is 10, en elke I telt er 1 bij: 12.",
+   "voix": "Welk getal schrijf je als iks, ie, ie, in Romeinse cijfers?"
+  },
+  {
+   "question": "Welk getal schrijf je als L in Romeinse cijfers?",
+   "choix": [
+    "5",
+    "50",
+    "100",
+    "500"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "voix": "Welk getal schrijf je met de letter el, in Romeinse cijfers?"
+  },
+  {
+   "question": "Welk getal schrijf je als MMXXVI in Romeinse cijfers?",
+   "choix": [
+    "1526",
+    "2016",
+    "2026",
+    "2106"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "M M is 2000, X X is 20, en V I is 6: 2026, dit jaar!",
+   "voix": "Welk getal schrijf je als em, em, iks, iks, vee, ie, in Romeinse cijfers?"
+  }
+ ]
+}

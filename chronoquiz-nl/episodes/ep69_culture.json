@@ -1,0 +1,65 @@
+{
+ "numero": 69,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: Griekse mythologie 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wie is de koning van de goden in de Griekse mythologie?",
+   "choix": [
+    "Apollo",
+    "Poseidon",
+    "Hades",
+    "Zeus |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Griekse god heerst over de zee?",
+   "choix": [
+    "Zeus",
+    "Ares",
+    "Poseidon",
+    "Hermes |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Griekse held moest 12 werken uitvoeren?",
+   "choix": [
+    "Odysseus",
+    "Herakles",
+    "Achilles",
+    "Perseus"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "De Romeinen noemden hem Hercules."
+  },
+  {
+   "question": "Welke Griekse held had maar één zwakke plek, aan zijn hiel?",
+   "choix": [
+    "Achilles",
+    "Odysseus",
+    "Herakles",
+    "Theseus |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk monster dat je met één blik in steen veranderde, werd verslagen door Perseus?",
+   "choix": [
+    "De Hydra",
+    "De Minotaurus",
+    "De Cycloop",
+    "Medusa |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

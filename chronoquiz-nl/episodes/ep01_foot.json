@@ -1,0 +1,11 @@
+{"numero": 1, "theme": "foot",
+ "accroche": "Maar 10% van de fans vindt alle 5 antwoorden!",
+ "titre_youtube": "Voetbalquiz: maar 10% van de fans vindt alle 5 antwoorden ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {"question": "Hoeveel spelers per ploeg staan er op het veld?", "choix": ["9", "10", "11", "12"], "reponse": 2, "niveau": "facile"},
+  {"question": "Hoelang duurt een wedstrijd, zonder verlengingen?", "choix": ["80 minuten", "90 minuten", "100 minuten", "120 minuten"], "reponse": 1, "niveau": "facile"},
+  {"question": "In welk jaar won Frankrijk zijn eerste WK?", "choix": ["1986", "1994", "1998", "2006"], "reponse": 2, "niveau": "moyen"},
+  {"question": "Welk land organiseerde het WK van 2018?", "choix": ["Qatar", "Rusland", "Brazilië", "Duitsland"], "reponse": 1, "niveau": "moyen"},
+  {"question": "Welke speler won de meeste Gouden Ballen?", "choix": ["Cristiano Ronaldo", "Lionel Messi", "Michel Platini", "Zinédine Zidane"], "reponse": 1, "niveau": "difficile", "explication": "Hij won er 8!"}
+ ]}

@@ -1,0 +1,69 @@
+{
+ "numero": 8,
+ "theme": "logique",
+ "accroche": "De laatste uitdaging is de moeilijkste van de reeks!",
+ "titre_youtube": "De moeilijkste logica-uitdaging van de reeks 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Welk getal komt hierna: 100, 90, 80, 70…?",
+   "choix": [
+    "50",
+    "60",
+    "65",
+    "75"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Er gaat telkens 10 af."
+  },
+  {
+   "question": "Hoeveel poten hebben 3 kippen?",
+   "choix": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Een kip heeft 2 poten: 3 keer 2 is 6."
+  },
+  {
+   "question": "Paul is groter dan Leo. Leo is groter dan Tom. Wie is de kleinste?",
+   "choix": [
+    "Paul",
+    "Leo",
+    "Tom",
+    "Dat weet je niet"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Paul is groter dan Leo, en Leo is groter dan Tom: Tom is de kleinste."
+  },
+  {
+   "question": "Welk getal komt hierna: 1, 3, 6, 10, 15…?",
+   "choix": [
+    "18",
+    "20",
+    "21",
+    "25"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Er komt 2 bij, dan 3, dan 4, dan 5… en nu 6: 15 plus 6 is 21."
+  },
+  {
+   "question": "Een slak zit onderin een put van 10 meter. Overdag klimt hij 3 meter, 's nachts glijdt hij 2 meter terug. Na hoeveel dagen is hij eruit?",
+   "choix": [
+    "5 dagen",
+    "7 dagen",
+    "8 dagen",
+    "10 dagen"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Na 7 dagen en 7 nachten zit hij op 7 meter. Op dag 8 klimt hij 3 meter en is hij eruit!"
+  }
+ ]
+}

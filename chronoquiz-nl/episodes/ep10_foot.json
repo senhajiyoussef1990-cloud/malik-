@@ -1,0 +1,65 @@
+{
+ "numero": 10,
+ "theme": "foot",
+ "accroche": "Deze quiz scheidt de fans van de experts!",
+ "titre_youtube": "Fan of expert? Deze voetbalquiz zegt het je ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoe heet de speler die het doel verdedigt?",
+   "choix": [
+    "De verdediger",
+    "De doelman",
+    "De aanvaller",
+    "De scheidsrechter |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Met welk lichaamsdeel mag een veldspeler de bal niet raken?",
+   "choix": [
+    "Het hoofd",
+    "De borst",
+    "De hand",
+    "De knie |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk land speelt de club Juventus?",
+   "choix": [
+    "Spanje",
+    "Italië",
+    "Portugal",
+    "Duitsland |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Fransman kopte twee keer raak in de WK-finale van 1998?",
+   "choix": [
+    "Thierry Henry",
+    "Zinédine Zidane",
+    "Emmanuel Petit",
+    "Didier Deschamps |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoeveel goals scoorde Kylian Mbappé in de WK-finale van 2022?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Een hattrick in de finale!"
+  }
+ ]
+}

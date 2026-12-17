@@ -1,0 +1,64 @@
+{
+ "numero": 84,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: de Olympische Spelen 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoeveel ringen staan er op de olympische vlag?",
+   "choix": [
+    "4",
+    "5",
+    "6",
+    "7 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke stad ontving de Olympische Zomerspelen van 2024?",
+   "choix": [
+    "Londen",
+    "Los Angeles",
+    "Tokio",
+    "Parijs |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Om de hoeveel jaar vinden de Olympische Zomerspelen plaats?",
+   "choix": [
+    "2 jaar",
+    "3 jaar",
+    "4 jaar",
+    "5 jaar |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welk land ontstonden de Olympische Spelen van de oudheid?",
+   "choix": [
+    "Italië",
+    "Griekenland",
+    "Egypte",
+    "Turkije |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Fransman blies de moderne Olympische Spelen nieuw leven in, in 1896?",
+   "choix": [
+    "Pierre de Coubertin",
+    "Jules Rimet",
+    "Gustave Eiffel",
+    "Louis Pasteur |"
+   ],
+   "reponse": 0,
+   "niveau": "difficile"
+  }
+ ]
+}

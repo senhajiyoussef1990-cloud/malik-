@@ -1,0 +1,65 @@
+{
+ "numero": 46,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: de Italiaanse Serie A ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "In welk land wordt de Serie A gespeeld?",
+   "choix": [
+    "Spanje",
+    "Portugal",
+    "Italië",
+    "Brazilië |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welke stad spelen AC Milan en Inter?",
+   "choix": [
+    "Rome",
+    "Milaan",
+    "Turijn",
+    "Napels |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welke stad speelt Juventus?",
+   "choix": [
+    "Turijn",
+    "Milaan",
+    "Rome",
+    "Napels |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Bij welke Italiaanse club speelde Diego Maradona?",
+   "choix": [
+    "Juventus",
+    "AC Milan",
+    "AS Roma",
+    "Napoli |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is de bijnaam van het Italiaanse elftal?",
+   "choix": [
+    "A Seleção",
+    "La Roja",
+    "La Squadra Azzurra",
+    "Die Mannschaft"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Azzurra betekent blauw, de kleur van hun shirt."
+  }
+ ]
+}

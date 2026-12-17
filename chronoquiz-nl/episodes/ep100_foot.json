@@ -1,0 +1,64 @@
+{
+ "numero": 100,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: speciaal voetbalexpert ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke Portugees hief als kapitein de Europese beker van 2016 op?",
+   "choix": [
+    "Cristiano Ronaldo",
+    "Nani",
+    "Pepe",
+    "Ricardo Quaresma |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk land organiseerde het WK van 2022?",
+   "choix": [
+    "Saudi-Arabië",
+    "Verenigde Arabische Emiraten",
+    "Rusland",
+    "Qatar |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke club won in 2025 de eerste Champions League uit zijn geschiedenis?",
+   "choix": [
+    "Arsenal",
+    "Inter Milaan",
+    "Paris Saint-Germain",
+    "Aston Villa |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke speler scoorde het winnende doelpunt van Spanje in de WK-finale van 2010?",
+   "choix": [
+    "Xavi",
+    "Andrés Iniesta",
+    "David Villa",
+    "Fernando Torres |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Nederlander scoorde een legendarische volley in de EK-finale van 1988?",
+   "choix": [
+    "Marco van Basten",
+    "Ruud Gullit",
+    "Frank Rijkaard",
+    "Ronald Koeman |"
+   ],
+   "reponse": 0,
+   "niveau": "difficile"
+  }
+ ]
+}

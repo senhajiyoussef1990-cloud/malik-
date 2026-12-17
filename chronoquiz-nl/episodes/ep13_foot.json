@@ -1,0 +1,65 @@
+{
+ "numero": 13,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: de spelregels ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "De bal gaat over de zijlijn. Wat volgt er?",
+   "choix": [
+    "Een inworp",
+    "Een hoekschop",
+    "Een strafschop",
+    "Een vrije trap |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel goals moet je in één match scoren voor een hattrick?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Op welke afstand van het doel ligt de penaltystip?",
+   "choix": [
+    "9 meter",
+    "11 meter",
+    "13 meter",
+    "16 meter |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoeveel gele kaarten in dezelfde match geven een rode kaart?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4 |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoelang duurt elke helft van de verlenging?",
+   "choix": [
+    "10 minuten",
+    "20 minuten",
+    "15 minuten",
+    "30 minuten"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Twee keer 15 minuten, dus 30 minuten in totaal."
+  }
+ ]
+}

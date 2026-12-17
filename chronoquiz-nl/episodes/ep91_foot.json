@@ -1,0 +1,64 @@
+{
+ "numero": 91,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: Zuid-Amerikaans voetbal ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Uit welk land komt Neymar?",
+   "choix": [
+    "Argentinië",
+    "Brazilië",
+    "Portugal",
+    "Colombia |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Uit welk land komt Luis Suárez?",
+   "choix": [
+    "Uruguay",
+    "Argentinië",
+    "Chili",
+    "Colombia |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoe heet het toernooi van de nationale ploegen van Zuid-Amerika?",
+   "choix": [
+    "Copa Libertadores",
+    "Gold Cup",
+    "Copa Sudamericana",
+    "Copa América |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoe heet het grote toernooi van de Zuid-Amerikaanse clubs?",
+   "choix": [
+    "Copa América",
+    "Gold Cup",
+    "Copa Libertadores",
+    "Copa del Rey |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Bij welke Argentijnse club brak Diego Maradona door?",
+   "choix": [
+    "Boca Juniors",
+    "Argentinos Juniors",
+    "River Plate",
+    "Racing Club |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

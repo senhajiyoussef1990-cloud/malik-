@@ -1,0 +1,69 @@
+{
+ "numero": 17,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: leesvalkuilen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Hoeveel dieren van elke soort nam Mozes mee in zijn ark?",
+   "choix": [
+    "1",
+    "2",
+    "Geen enkel",
+    "7"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "Geen enkel: Noach had een ark, niet Mozes!"
+  },
+  {
+   "question": "Een vliegtuig stort neer op de grens van twee landen. Waar begraaft men de overlevenden?",
+   "choix": [
+    "Nergens",
+    "In het 1e land",
+    "In het 2e land",
+    "Op de grens"
+   ],
+   "reponse": 0,
+   "niveau": "facile",
+   "explication": "Overlevenden begraaf je niet!"
+  },
+  {
+   "question": "Een haan legt een ei op een dak. Naar welke kant valt het ei?",
+   "choix": [
+    "Links",
+    "Rechts",
+    "In het midden",
+    "Een haan legt geen eieren"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Het zijn kippen die eieren leggen, geen hanen!"
+  },
+  {
+   "question": "In het donker heb je een kaars, een lamp en een lucifer. Wat steek je eerst aan?",
+   "choix": [
+    "De kaars",
+    "De lamp",
+    "De lucifer",
+    "Het licht"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Eerst moet je de lucifer aansteken!"
+  },
+  {
+   "question": "Een dokter heeft een broer, maar die broer heeft geen broer. Hoe kan dat?",
+   "choix": [
+    "Hij liegt",
+    "De dokter is een vrouw",
+    "Het zijn neven",
+    "De broer is geadopteerd"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "De dokter is zijn zus!"
+  }
+ ]
+}

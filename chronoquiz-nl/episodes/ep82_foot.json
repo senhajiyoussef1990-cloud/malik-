@@ -1,0 +1,65 @@
+{
+ "numero": 82,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: vrouwenvoetbal ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoeveel speelsters per ploeg staan er op het veld?",
+   "choix": [
+    "9",
+    "10",
+    "11",
+    "12 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk land won het WK voor vrouwen in 2023?",
+   "choix": [
+    "Engeland",
+    "Spanje",
+    "Verenigde Staten",
+    "Zweden |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke club won de meeste Champions Leagues voor vrouwen?",
+   "choix": [
+    "Olympique Lyon",
+    "Paris Saint-Germain",
+    "FC Barcelona",
+    "Wolfsburg"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Lyon won hem 8 keer!"
+  },
+  {
+   "question": "Welke Noorse speelster won de allereerste Gouden Bal voor vrouwen, in 2018?",
+   "choix": [
+    "Alexia Putellas",
+    "Megan Rapinoe",
+    "Marta",
+    "Ada Hegerberg |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Braziliaanse speelster scoorde 17 goals op WK's, een record?",
+   "choix": [
+    "Formiga",
+    "Cristiane",
+    "Marta",
+    "Debinha |"
+   ],
+   "reponse": 2,
+   "niveau": "difficile"
+  }
+ ]
+}

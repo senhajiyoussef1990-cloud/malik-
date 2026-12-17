@@ -1,0 +1,65 @@
+{
+ "numero": 52,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: de Europese kampioenen ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk land won het EK van 2016, in Frankrijk?",
+   "choix": [
+    "Portugal",
+    "Frankrijk",
+    "Duitsland",
+    "Spanje |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk land won het EK van 2000?",
+   "choix": [
+    "Italië",
+    "Portugal",
+    "Nederland",
+    "Frankrijk |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk land won tot ieders verrassing het EK van 2004?",
+   "choix": [
+    "Portugal",
+    "Tsjechië",
+    "Griekenland",
+    "Nederland |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land won het EK dat in 2021 gespeeld werd, tegen Engeland in de finale?",
+   "choix": [
+    "Engeland",
+    "Italië",
+    "Denemarken",
+    "Spanje |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land won het EK van 1992 terwijl het zich eerst niet had geplaatst?",
+   "choix": [
+    "Denemarken",
+    "Zweden",
+    "Duitsland",
+    "Nederland"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "Denemarken verving Joegoslavië op het laatste moment, en won!"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "numero": 78,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: munten van de wereld 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke munt gebruikt België?",
+   "choix": [
+    "De frank",
+    "De dollar",
+    "De euro",
+    "Het pond |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke munt gebruiken de Verenigde Staten?",
+   "choix": [
+    "De euro",
+    "De dollar",
+    "De peso",
+    "Het pond |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke munt gebruikt het Verenigd Koninkrijk?",
+   "choix": [
+    "Het pond sterling",
+    "De euro",
+    "De dollar",
+    "De frank |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke munt gebruikt Japan?",
+   "choix": [
+    "De yuan",
+    "De won",
+    "De roepie",
+    "De yen |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke munt gebruikt Marokko?",
+   "choix": [
+    "De dinar",
+    "De rial",
+    "De dirham",
+    "Het pond"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Niet de dinar, de munt van Algerije en Tunesië: het is de dirham."
+  }
+ ]
+}

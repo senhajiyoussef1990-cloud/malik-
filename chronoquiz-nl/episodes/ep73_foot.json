@@ -1,0 +1,65 @@
+{
+ "numero": 73,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: beroemde trainers ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wie was de bondscoach van Frankrijk bij de wereldtitel in 2018?",
+   "choix": [
+    "Aimé Jacquet",
+    "Laurent Blanc",
+    "Zinédine Zidane",
+    "Didier Deschamps |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wie was de bondscoach van Frankrijk bij de wereldtitel in 1998?",
+   "choix": [
+    "Michel Hidalgo",
+    "Roger Lemerre",
+    "Aimé Jacquet",
+    "Raymond Domenech |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Franse trainer won 3 Champions Leagues op rij met Real Madrid?",
+   "choix": [
+    "Didier Deschamps",
+    "Zinédine Zidane",
+    "Arsène Wenger",
+    "Rudi Garcia"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "In 2016, 2017 en 2018."
+  },
+  {
+   "question": "Welke Franse trainer bleef 22 jaar aan het roer bij Arsenal?",
+   "choix": [
+    "Arsène Wenger",
+    "Gérard Houllier",
+    "Claude Puel",
+    "Rudi Garcia |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Schotse trainer leidde Manchester United 26 jaar lang?",
+   "choix": [
+    "Matt Busby",
+    "Kenny Dalglish",
+    "David Moyes",
+    "Alex Ferguson |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

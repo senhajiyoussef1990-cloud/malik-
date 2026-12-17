@@ -1,0 +1,64 @@
+{
+ "numero": 57,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: schrijvers en boeken 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wie schreef „De Kleine Prins”?",
+   "choix": [
+    "Victor Hugo",
+    "Jules Verne",
+    "Molière",
+    "Antoine de Saint-Exupéry |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke schrijver bedacht „Twintigduizend mijlen onder zee”?",
+   "choix": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Jules Verne",
+    "Émile Zola |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wie schreef „De drie musketiers”?",
+   "choix": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Molière",
+    "Balzac |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Engelse schrijver schreef „Romeo en Julia”?",
+   "choix": [
+    "Shakespeare",
+    "Charles Dickens",
+    "Oscar Wilde",
+    "Jane Austen |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke toneelschrijver schreef „De ingebeelde zieke”?",
+   "choix": [
+    "Racine",
+    "Corneille",
+    "Marivaux",
+    "Molière |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

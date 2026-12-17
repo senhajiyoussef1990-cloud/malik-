@@ -1,0 +1,64 @@
+{
+ "numero": 63,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: film en tekenfilms 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoe heet de beroemdste muis van Disney?",
+   "choix": [
+    "Jerry",
+    "Mickey",
+    "Speedy",
+    "Stuart |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoe heet het leeuwenwelpje dat de held is in „De Leeuwenkoning”?",
+   "choix": [
+    "Simba",
+    "Mufasa",
+    "Scar",
+    "Nala |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk tekenfilmfiguurtje is een spons die onder de zee woont?",
+   "choix": [
+    "Patrick",
+    "Octo",
+    "Plankton",
+    "SpongeBob |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke groene oger woont in een moeras met een pratende ezel?",
+   "choix": [
+    "Hulk",
+    "De Grinch",
+    "Shrek",
+    "Fiona |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat was de allereerste lange film van Disney, in 1937?",
+   "choix": [
+    "Pinokkio",
+    "Sneeuwwitje",
+    "Assepoester",
+    "Bambi |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

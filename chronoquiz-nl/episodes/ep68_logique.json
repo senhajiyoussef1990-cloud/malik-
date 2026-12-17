@@ -1,0 +1,68 @@
+{
+ "numero": 68,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: even of oneven 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Is het getal 7 even of oneven?",
+   "choix": [
+    "Oneven",
+    "Even",
+    "Allebei",
+    "Geen van beide |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk van deze getallen is even?",
+   "choix": [
+    "13",
+    "21",
+    "24",
+    "35"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "Een even getal eindigt op 0, 2, 4, 6 of 8."
+  },
+  {
+   "question": "Een even getal plus een even getal geeft altijd een… getal?",
+   "choix": [
+    "Oneven",
+    "Dat hangt ervan af",
+    "Even",
+    "Priem"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Bijvoorbeeld: 2 plus 4 is 6."
+  },
+  {
+   "question": "Een oneven getal plus een oneven getal geeft altijd een… getal?",
+   "choix": [
+    "Oneven",
+    "Even",
+    "Dat hangt ervan af",
+    "Negatief"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Bijvoorbeeld: 3 plus 5 is 8, en dat is even!"
+  },
+  {
+   "question": "Hoeveel even getallen zijn er van 1 tot en met 20?",
+   "choix": [
+    "9",
+    "10",
+    "11",
+    "20"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "2, 4, 6, 8, 10, 12, 14, 16, 18 en 20: 10 getallen."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "numero": 56,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: woorden en letters 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Hoeveel letters heeft het woord ZONDAG?",
+   "choix": [
+    "5",
+    "6",
+    "7",
+    "8 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk woord lees je hetzelfde in beide richtingen?",
+   "choix": [
+    "BOOT",
+    "KANO",
+    "VLOT",
+    "KAJAK"
+   ],
+   "reponse": 3,
+   "niveau": "facile",
+   "explication": "K, A, J, A, K: van voor naar achter of omgekeerd, het is hetzelfde!"
+  },
+  {
+   "question": "Hoeveel klinkers heeft het woord AUTOBAAN?",
+   "choix": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "A, U, O, A en A: 5 klinkers."
+  },
+  {
+   "question": "Welk land kun je schrijven met de letters van het woord MAIL?",
+   "choix": [
+    "LIMA",
+    "MALI",
+    "OMAN",
+    "IRAN"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "M, A, I, L: je kunt MALI schrijven. Lima is een stad, geen land!"
+  },
+  {
+   "question": "Welk woord heeft precies dezelfde letters als SLANG?",
+   "choix": [
+    "GLANS",
+    "SLAAN",
+    "LAKEN",
+    "GANZEN"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "S, L, A, N, G: je kunt GLANS schrijven."
+  }
+ ]
+}

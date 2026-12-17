@@ -1,0 +1,68 @@
+{
+ "numero": 62,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: verdelen en breuken 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Je verdeelt 12 snoepjes over 3 vrienden. Hoeveel krijgt elk?",
+   "choix": [
+    "3",
+    "4",
+    "6",
+    "9"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "12 gedeeld door 3 is 4."
+  },
+  {
+   "question": "Wat is de helft van 50?",
+   "choix": [
+    "20",
+    "25",
+    "30",
+    "100 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Een pizza is in 8 stukken gesneden. Je eet er 2. Welk deel van de pizza blijft over?",
+   "choix": [
+    "Drie kwart",
+    "De helft",
+    "Een kwart",
+    "Twee derde"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Er blijven 6 van de 8 stukken over: drie kwart."
+  },
+  {
+   "question": "Hoeveel is de helft van de helft van 40?",
+   "choix": [
+    "5",
+    "10",
+    "20",
+    "80"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "De helft van 40 is 20, en de helft van 20 is 10."
+  },
+  {
+   "question": "Je geeft de helft van je knikkers aan Lea, dan de helft van de rest aan Tom. Je houdt er 5 over. Hoeveel had je er?",
+   "choix": [
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "20, dan 10 na Lea, dan 5 na Tom."
+  }
+ ]
+}

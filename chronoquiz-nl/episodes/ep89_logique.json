@@ -1,0 +1,68 @@
+{
+ "numero": 89,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: speciaal strikvragen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Een bus vertrekt met 10 passagiers. Er stappen er 3 af en 5 op. Hoeveel passagiers zijn er nu?",
+   "choix": [
+    "8",
+    "12",
+    "13",
+    "18"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "10 min 3 is 7, plus 5 is 12."
+  },
+  {
+   "question": "Welke kleur heeft het witte paard van koning Hendrik IV?",
+   "choix": [
+    "Zwart",
+    "Grijs",
+    "Wit",
+    "Bruin"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "Het antwoord zit in de vraag!"
+  },
+  {
+   "question": "Hoe vaak komt de letter A voor in het woord ABRACADABRA?",
+   "choix": [
+    "3",
+    "4",
+    "5",
+    "6 |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In een wedstrijd haal je de laatste in. Op welke plaats sta je dan?",
+   "choix": [
+    "Dat kan niet",
+    "Laatste",
+    "Voorlaatste",
+    "Eerste"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Je kunt de laatste niet inhalen: er zit niemand achter hem!"
+  },
+  {
+   "question": "Een dokter geeft je 3 pillen, een om het halfuur. Hoelang doe je ermee?",
+   "choix": [
+    "30 minuten",
+    "1 uur 30",
+    "2 uur",
+    "1 uur"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "De 1e meteen, de 2e na 30 minuten, de 3e na 1 uur."
+  }
+ ]
+}

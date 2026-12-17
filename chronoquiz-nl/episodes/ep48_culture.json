@@ -1,0 +1,65 @@
+{
+ "numero": 48,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: geschiedenis van Frankrijk 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "In welk jaar begon de Franse Revolutie?",
+   "choix": [
+    "1689",
+    "1789",
+    "1815",
+    "1848 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Franse keizer verloor de slag bij Waterloo?",
+   "choix": [
+    "Lodewijk XIV",
+    "Karel de Grote",
+    "Julius Caesar",
+    "Napoleon |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke koning had als bijnaam „de Zonnekoning”?",
+   "choix": [
+    "Lodewijk XVI",
+    "Hendrik IV",
+    "Lodewijk XIV",
+    "Frans I |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welke stad stierf Jeanne d'Arc?",
+   "choix": [
+    "Orléans",
+    "Rouen",
+    "Reims",
+    "Parijs"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Niet Orléans: ze werd in 1431 verbrand in Rouen."
+  },
+  {
+   "question": "Wie was de eerste president van de Vijfde Franse Republiek?",
+   "choix": [
+    "Charles de Gaulle",
+    "Georges Pompidou",
+    "François Mitterrand",
+    "Vincent Auriol |"
+   ],
+   "reponse": 0,
+   "niveau": "difficile"
+  }
+ ]
+}

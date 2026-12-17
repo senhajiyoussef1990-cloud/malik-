@@ -1,0 +1,69 @@
+{
+ "numero": 23,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: dagen en kalender 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Als het vandaag woensdag is, welke dag is het dan over 2 dagen?",
+   "choix": [
+    "Donderdag",
+    "Vrijdag",
+    "Zaterdag",
+    "Maandag"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Woensdag, dan donderdag, dan vrijdag."
+  },
+  {
+   "question": "Hoeveel dagen zitten er in 3 weken?",
+   "choix": [
+    "14",
+    "18",
+    "21",
+    "24"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "3 keer 7 is 21."
+  },
+  {
+   "question": "Hoeveel maanden van het jaar hebben 31 dagen?",
+   "choix": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Januari, maart, mei, juli, augustus, oktober en december: 7 maanden."
+  },
+  {
+   "question": "Als het eergisteren zaterdag was, welke dag is het dan vandaag?",
+   "choix": [
+    "Zondag",
+    "Dinsdag",
+    "Maandag",
+    "Vrijdag"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Eergisteren zaterdag, gisteren zondag, dus vandaag maandag."
+  },
+  {
+   "question": "Hoeveel maanden van het jaar hebben precies 30 dagen?",
+   "choix": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "April, juni, september en november: 4 maanden."
+  }
+ ]
+}

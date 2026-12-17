@@ -1,0 +1,68 @@
+{
+ "numero": 32,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: klokken en uren 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Hoeveel minuten zitten er in een uur?",
+   "choix": [
+    "30",
+    "60",
+    "90",
+    "100 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Het is 14 uur. Hoe laat is het over 3 uur?",
+   "choix": [
+    "15 u",
+    "16 u",
+    "17 u",
+    "18 u"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "14 plus 3 is 17."
+  },
+  {
+   "question": "Hoeveel minuten zitten er in vijf kwartier?",
+   "choix": [
+    "65",
+    "70",
+    "75",
+    "90"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "5 keer 15 minuten is 75."
+  },
+  {
+   "question": "Een film begint om 20.45 uur en duurt 1 uur en 30 minuten. Hoe laat is hij gedaan?",
+   "choix": [
+    "21.45 u",
+    "22.15 u",
+    "22.30 u",
+    "23.15 u"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "20.45 uur plus 1 uur is 21.45 uur, plus 30 minuten: 22.15 uur."
+  },
+  {
+   "question": "Hoe vaak liggen de wijzers van een klok over elkaar in 12 uur?",
+   "choix": [
+    "10",
+    "11",
+    "12",
+    "24"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Ze komen telkens iets meer dan een uur later samen: maar 11 keer in 12 uur."
+  }
+ ]
+}

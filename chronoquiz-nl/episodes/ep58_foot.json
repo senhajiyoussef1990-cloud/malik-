@@ -1,0 +1,64 @@
+{
+ "numero": 58,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: legendarische doelmannen ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke doelman was kapitein van Frankrijk bij de wereldtitel van 2018?",
+   "choix": [
+    "Steve Mandanda",
+    "Fabien Barthez",
+    "Hugo Lloris",
+    "Alphonse Areola |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke doelman werd in 1998 wereldkampioen met Frankrijk?",
+   "choix": [
+    "Bernard Lama",
+    "Fabien Barthez",
+    "Hugo Lloris",
+    "Grégory Coupet |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Italiaanse doelman won het WK van 2006?",
+   "choix": [
+    "Gianluigi Buffon",
+    "Dino Zoff",
+    "Walter Zenga",
+    "Gianluigi Donnarumma |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Spaanse doelman hief in 2010 als kapitein de wereldbeker op?",
+   "choix": [
+    "Víctor Valdés",
+    "Pepe Reina",
+    "David de Gea",
+    "Iker Casillas |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke doelman werd verkozen tot beste doelman van het WK 2014?",
+   "choix": [
+    "Keylor Navas",
+    "Tim Howard",
+    "Manuel Neuer",
+    "Sergio Romero |"
+   ],
+   "reponse": 2,
+   "niveau": "difficile"
+  }
+ ]
+}

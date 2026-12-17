@@ -1,0 +1,69 @@
+{
+ "numero": 35,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: wie liegt er? 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Leo zegt: „Ik heb een kat.” Zijn zus zegt: „Leo heeft geen enkel dier.” Kunnen ze allebei de waarheid spreken?",
+   "choix": [
+    "Ja",
+    "Nee",
+    "Alleen Leo",
+    "Alleen zijn zus"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Een kat is een dier: ze kunnen niet allebei gelijk hebben."
+  },
+  {
+   "question": "Een leugenaar liegt altijd. Hij zegt: „Het regent.” Wat voor weer is het?",
+   "choix": [
+    "Het regent niet",
+    "Het regent",
+    "Het sneeuwt zeker",
+    "Het onweert"
+   ],
+   "reponse": 0,
+   "niveau": "facile",
+   "explication": "Hij liegt, dus het regent niet."
+  },
+  {
+   "question": "Anna zegt: „Ben liegt.” Ben zegt: „Anna liegt.” Hoeveel van hen spreken de waarheid?",
+   "choix": [
+    "Geen van beiden",
+    "Allebei",
+    "Dat weet je niet",
+    "Maar één"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Als de ene de waarheid spreekt, liegt de andere zeker: maar één spreekt de waarheid."
+  },
+  {
+   "question": "Je vraagt aan een leugenaar: „Ben jij een leugenaar?” Wat antwoordt hij?",
+   "choix": [
+    "Ja",
+    "Hij antwoordt niet",
+    "Nee",
+    "Misschien"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Hij liegt altijd, dus hij zegt nee!"
+  },
+  {
+   "question": "Een ridder spreekt altijd de waarheid, een leugenaar liegt altijd. Max zegt: „Ik ben een leugenaar.” Kan dat?",
+   "choix": [
+    "Ja, hij is een leugenaar",
+    "Nee, dat kan niet",
+    "Ja, hij is een ridder",
+    "Dat weet je niet"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Een ridder zou niet liegen, en een leugenaar zou dan de waarheid spreken: dat kan dus niet!"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "numero": 36,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: de ruimte en de planeten 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke planeet staat het dichtst bij de zon?",
+   "choix": [
+    "Mercurius",
+    "Venus",
+    "Mars",
+    "De aarde |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de grootste planeet van ons zonnestelsel?",
+   "choix": [
+    "Saturnus",
+    "Neptunus",
+    "De aarde",
+    "Jupiter |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel planeten telt ons zonnestelsel?",
+   "choix": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Sinds 2006 wordt Pluto niet meer als planeet gezien."
+  },
+  {
+   "question": "Wat is de warmste planeet van ons zonnestelsel?",
+   "choix": [
+    "Mercurius",
+    "Venus",
+    "Mars",
+    "Jupiter"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Niet Mercurius: de dikke atmosfeer van Venus houdt de warmte vast."
+  },
+  {
+   "question": "Hoelang doet het licht van de zon erover om de aarde te bereiken?",
+   "choix": [
+    "8 minuten",
+    "8 seconden",
+    "8 uur",
+    "8 dagen"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "Ongeveer 8 minuten, voor 150 miljoen kilometer."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "numero": 25,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: beroemde stadions ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "In welk stadion speelt het Franse elftal vaak?",
+   "choix": [
+    "Parc des Princes",
+    "Vélodrome",
+    "Groupama Stadium",
+    "Stade de France |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welke stad ligt het Santiago Bernabéu-stadion?",
+   "choix": [
+    "Barcelona",
+    "Sevilla",
+    "Madrid",
+    "Valencia |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke club speelt in Camp Nou?",
+   "choix": [
+    "Real Madrid",
+    "FC Barcelona",
+    "Atlético Madrid",
+    "Valencia CF |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welke stad ligt het beroemde Maracanã-stadion?",
+   "choix": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasilia",
+    "Buenos Aires |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Engelse club speelt op Anfield?",
+   "choix": [
+    "Everton",
+    "Manchester City",
+    "Arsenal",
+    "Liverpool |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

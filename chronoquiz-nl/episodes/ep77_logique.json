@@ -1,0 +1,66 @@
+{
+ "numero": 77,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: hoeveel in totaal? 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Er staan 3 fietsen. Elke fiets heeft 2 wielen. Hoeveel wielen in totaal?",
+   "choix": [
+    "5",
+    "6",
+    "8",
+    "9 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Jij hebt 5 knikkers en je vriend heeft er 7. Hoeveel knikkers hebben jullie samen?",
+   "choix": [
+    "10",
+    "11",
+    "12",
+    "13 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Op een boerderij zijn er 3 kippen en 2 koeien. Hoeveel poten in totaal?",
+   "choix": [
+    "10",
+    "12",
+    "14",
+    "20"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "3 kippen hebben 6 poten, 2 koeien hebben 8 poten: samen 14."
+  },
+  {
+   "question": "Hoeveel dagen zijn 2 weken en 3 dagen?",
+   "choix": [
+    "14",
+    "15",
+    "17",
+    "23 |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoe vaak schrijf je het cijfer 9 als je alle getallen van 1 tot 100 opschrijft?",
+   "choix": [
+    "10",
+    "11",
+    "19",
+    "20"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "10 keer als laatste cijfer, en 10 keer in de getallen van 90 tot 99: 20 keer."
+  }
+ ]
+}

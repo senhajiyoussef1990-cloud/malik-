@@ -1,0 +1,65 @@
+{
+ "numero": 30,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: bergen en vulkanen 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de hoogste berg ter wereld?",
+   "choix": [
+    "De K2",
+    "De Mont Blanc",
+    "De Everest",
+    "De Kilimanjaro |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk gebergte ligt de Mont Blanc?",
+   "choix": [
+    "De Pyreneeën",
+    "De Alpen",
+    "De Vogezen",
+    "De Jura |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk land ligt de Kilimanjaro?",
+   "choix": [
+    "Tanzania",
+    "Kenia",
+    "Oeganda",
+    "Ethiopië |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "De Everest ligt op de grens tussen Nepal en welk land?",
+   "choix": [
+    "India",
+    "Pakistan",
+    "Bhutan",
+    "China"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Niet India: het is China!"
+  },
+  {
+   "question": "Welke vulkaan verwoestte de Romeinse stad Pompeï in het jaar 79?",
+   "choix": [
+    "De Etna",
+    "De Stromboli",
+    "De Vesuvius",
+    "De Fuji |"
+   ],
+   "reponse": 2,
+   "niveau": "difficile"
+  }
+ ]
+}

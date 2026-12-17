@@ -1,0 +1,65 @@
+{
+ "numero": 7,
+ "theme": "foot",
+ "accroche": "Alleen echte fans halen 5 op 5!",
+ "titre_youtube": "Alleen echte voetbalfans halen 5/5 ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoelang duurt een helft?",
+   "choix": [
+    "30 minuten",
+    "45 minuten",
+    "50 minuten",
+    "60 minuten |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke speler heeft als bijnaam „CR7”?",
+   "choix": [
+    "Neymar",
+    "Cristiano Ronaldo",
+    "Kylian Mbappé",
+    "Karim Benzema |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke club heeft als bijnaam „Barça”?",
+   "choix": [
+    "Real Madrid",
+    "FC Barcelona",
+    "Juventus",
+    "Paris Saint-Germain |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land won het WK van 2022?",
+   "choix": [
+    "Frankrijk",
+    "Argentinië",
+    "Kroatië",
+    "Marokko |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is het eerste Afrikaanse land dat een halve finale van een WK haalde?",
+   "choix": [
+    "Kameroen",
+    "Senegal",
+    "Ghana",
+    "Marokko"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "Marokko deed het in 2022, in Qatar."
+  }
+ ]
+}

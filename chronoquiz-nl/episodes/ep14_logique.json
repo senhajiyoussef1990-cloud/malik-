@@ -1,0 +1,69 @@
+{
+ "numero": 14,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: klassieke raadsels 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Wat gaat op en neer zonder ooit te bewegen?",
+   "choix": [
+    "Een lift",
+    "Een trap",
+    "Een bal",
+    "Een vogel"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "De trap gaat op en neer… maar beweegt niet!"
+  },
+  {
+   "question": "Wat heeft tanden maar bijt nooit?",
+   "choix": [
+    "Een kam",
+    "Een haai",
+    "Een hond",
+    "Een krokodil"
+   ],
+   "reponse": 0,
+   "niveau": "facile",
+   "explication": "Een kam heeft tanden, maar bijt niemand!"
+  },
+  {
+   "question": "Wat is van jou, maar gebruiken anderen meer dan jij?",
+   "choix": [
+    "Je auto",
+    "Je telefoon",
+    "Je huis",
+    "Je voornaam"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Je voornaam: vooral anderen zeggen hem!"
+  },
+  {
+   "question": "Wat heeft een hals maar geen hoofd?",
+   "choix": [
+    "Een giraf",
+    "Een slang",
+    "Een fles",
+    "Een trui"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Een fles heeft een hals, maar geen hoofd."
+  },
+  {
+   "question": "Ik zit vol gaten, maar ik hou water vast. Wat ben ik?",
+   "choix": [
+    "Een spons",
+    "Een net",
+    "Een vergiet",
+    "Een emmer"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "Een spons zit vol gaten en houdt toch water vast."
+  }
+ ]
+}

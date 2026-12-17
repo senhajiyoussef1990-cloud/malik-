@@ -1,0 +1,66 @@
+{
+ "numero": 92,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: rekenuitdagingen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Hoeveel is 8 keer 7?",
+   "choix": [
+    "48",
+    "54",
+    "56",
+    "63 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel is 100 min 37?",
+   "choix": [
+    "53",
+    "63",
+    "67",
+    "73 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel is 12 keer 12?",
+   "choix": [
+    "124",
+    "132",
+    "144",
+    "154 |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is een derde van 90?",
+   "choix": [
+    "20",
+    "30",
+    "45",
+    "60"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "90 gedeeld door 3 is 30."
+  },
+  {
+   "question": "Hoeveel is 1 plus 2 plus 3, en zo verder tot en met 10?",
+   "choix": [
+    "45",
+    "50",
+    "55",
+    "60"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "1 plus 10, 2 plus 9, 3 plus 8… 5 paren van 11: 55."
+  }
+ ]
+}

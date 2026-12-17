@@ -1,0 +1,66 @@
+{
+ "numero": 60,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: muziek 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoeveel snaren heeft een klassieke gitaar?",
+   "choix": [
+    "4",
+    "5",
+    "6",
+    "7 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel noten zitten er in de toonladder do, re, mi, fa, sol, la, si?",
+   "choix": [
+    "5",
+    "6",
+    "7",
+    "8 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk huidig land werd Mozart geboren?",
+   "choix": [
+    "Duitsland",
+    "Italië",
+    "Oostenrijk",
+    "Zwitserland"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Hij werd geboren in Salzburg, in Oostenrijk."
+  },
+  {
+   "question": "Hoeveel toetsen heeft een gewone piano?",
+   "choix": [
+    "52",
+    "76",
+    "88",
+    "100"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "52 witte en 36 zwarte: 88 toetsen."
+  },
+  {
+   "question": "Welk instrument van het orkest heeft 47 snaren?",
+   "choix": [
+    "De harp",
+    "De viool",
+    "De contrabas",
+    "De cello |"
+   ],
+   "reponse": 0,
+   "niveau": "difficile"
+  }
+ ]
+}

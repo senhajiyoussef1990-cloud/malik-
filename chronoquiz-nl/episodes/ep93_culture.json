@@ -1,0 +1,64 @@
+{
+ "numero": 93,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: weer en klimaat 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk instrument meet de temperatuur?",
+   "choix": [
+    "De barometer",
+    "De windmeter",
+    "De seismograaf",
+    "De thermometer |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoe heten de kleine ijsbolletjes die uit de lucht vallen?",
+   "choix": [
+    "Sneeuw",
+    "Regen",
+    "Hagel",
+    "Mist |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk instrument meet de windsnelheid?",
+   "choix": [
+    "De barometer",
+    "De windmeter",
+    "De thermometer",
+    "De vochtigheidsmeter |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welk seizoen zijn de dagen in België het langst?",
+   "choix": [
+    "De zomer",
+    "De lente",
+    "De herfst",
+    "De winter |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoe heet de koude wind die door het Rhônedal waait?",
+   "choix": [
+    "De tramontane",
+    "De sirocco",
+    "De föhn",
+    "De mistral |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

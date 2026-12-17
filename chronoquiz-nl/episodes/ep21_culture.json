@@ -1,0 +1,66 @@
+{
+ "numero": 21,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: hoofdsteden van Amerika 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de hoofdstad van de Verenigde Staten?",
+   "choix": [
+    "New York",
+    "Los Angeles",
+    "Chicago",
+    "Washington |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdstad van Mexico?",
+   "choix": [
+    "Cancún",
+    "Guadalajara",
+    "Mexico-Stad",
+    "Monterrey |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdstad van Canada?",
+   "choix": [
+    "Toronto",
+    "Ottawa",
+    "Montreal",
+    "Vancouver"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Niet Toronto en niet Montreal: het is Ottawa!"
+  },
+  {
+   "question": "Wat is de hoofdstad van Argentinië?",
+   "choix": [
+    "Buenos Aires",
+    "Córdoba",
+    "Rosario",
+    "Mendoza |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is de hoofdstad van Brazilië?",
+   "choix": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador",
+    "Brasilia"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "Niet Rio: het is Brasilia, gebouwd in 1960."
+  }
+ ]
+}

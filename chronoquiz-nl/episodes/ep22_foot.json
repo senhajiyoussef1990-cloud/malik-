@@ -1,0 +1,65 @@
+{
+ "numero": 22,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: clubs en bijnamen ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke Engelse club heeft als bijnaam „the Red Devils”?",
+   "choix": [
+    "Liverpool",
+    "Arsenal",
+    "Manchester United",
+    "Chelsea |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Londense club heeft als bijnaam „the Gunners”?",
+   "choix": [
+    "Chelsea",
+    "Arsenal",
+    "Tottenham",
+    "West Ham |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Italiaanse club heeft als bijnaam „de Oude Dame”?",
+   "choix": [
+    "Juventus",
+    "AC Milan",
+    "Inter Milaan",
+    "AS Roma |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Franse club heeft als bijnaam „les Verts”, de Groenen?",
+   "choix": [
+    "FC Nantes",
+    "OGC Nice",
+    "RC Lens",
+    "AS Saint-Étienne |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Franse club heeft als bijnaam „de Kanaries”?",
+   "choix": [
+    "RC Lens",
+    "Stade Brestois",
+    "FC Nantes",
+    "FC Sochaux"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "De Kanaries, door hun gele shirt."
+  }
+ ]
+}

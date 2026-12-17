@@ -1,0 +1,66 @@
+{
+ "numero": 12,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: hoofdsteden van Europa 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de hoofdstad van Portugal?",
+   "choix": [
+    "Porto",
+    "Lissabon",
+    "Madrid",
+    "Faro |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdstad van Duitsland?",
+   "choix": [
+    "München",
+    "Frankfurt",
+    "Berlijn",
+    "Hamburg |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdstad van Griekenland?",
+   "choix": [
+    "Athene",
+    "Sparta",
+    "Thessaloniki",
+    "Korinthe |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is de hoofdstad van Zwitserland?",
+   "choix": [
+    "Zürich",
+    "Genève",
+    "Bazel",
+    "Bern"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Niet Zürich en niet Genève: het is Bern!"
+  },
+  {
+   "question": "Wat is de hoofdstad van Hongarije?",
+   "choix": [
+    "Boekarest",
+    "Boedapest",
+    "Belgrado",
+    "Wenen"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Niet verwarren met Boekarest, de hoofdstad van Roemenië!"
+  }
+ ]
+}

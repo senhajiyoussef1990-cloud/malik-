@@ -1,0 +1,65 @@
+{
+ "numero": 28,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: geschiedenis van de Champions League ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke competitie brengt elk jaar de beste clubs van Europa samen?",
+   "choix": [
+    "Champions League",
+    "Wereldbeker",
+    "EK",
+    "Copa América |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Franse club won de Champions League in 1993?",
+   "choix": [
+    "Paris Saint-Germain",
+    "AS Monaco",
+    "Olympique Lyon",
+    "Olympique Marseille |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoe heette de Champions League vóór 1992?",
+   "choix": [
+    "UEFA-beker",
+    "Beker der Bekerwinnaars",
+    "Europacup I",
+    "Intertotobeker |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke club won de finale van 2005 na een 3-0 achterstand bij de rust?",
+   "choix": [
+    "Chelsea",
+    "Liverpool",
+    "Arsenal",
+    "Manchester United"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Liverpool kwam terug tot 3-3 tegen AC Milan en won na strafschoppen."
+  },
+  {
+   "question": "Welke club won de eerste 5 Europacups I, van 1956 tot 1960?",
+   "choix": [
+    "Real Madrid",
+    "Benfica",
+    "AC Milan",
+    "Ajax Amsterdam |"
+   ],
+   "reponse": 0,
+   "niveau": "difficile"
+  }
+ ]
+}

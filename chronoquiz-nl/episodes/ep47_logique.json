@@ -1,0 +1,67 @@
+{
+ "numero": 47,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: eenvoudige kansen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Je gooit een munt op. Hoe groot is de kans op munt?",
+   "choix": [
+    "1 op 3",
+    "1 op 2",
+    "1 op 4",
+    "1 op 6 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Je gooit een dobbelsteen met 6 vlakken. Hoe groot is de kans op een 6?",
+   "choix": [
+    "1 op 6",
+    "1 op 2",
+    "1 op 3",
+    "1 op 12 |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "In een zak zitten 3 rode knikkers en 1 blauwe. Welke kleur trek je het waarschijnlijkst?",
+   "choix": [
+    "Blauw",
+    "Even groot",
+    "Dat weet je niet",
+    "Rood"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Er zijn 3 rode voor 1 blauwe."
+  },
+  {
+   "question": "Je gooide 5 keer na elkaar munt. Hoe groot is de kans op munt bij de volgende worp?",
+   "choix": [
+    "Bijna nul",
+    "Bijna zeker",
+    "1 op 2",
+    "1 op 6"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Een munt heeft geen geheugen: het blijft 1 op 2."
+  },
+  {
+   "question": "In een lade liggen zwarte en witte sokken. Hoeveel moet je er in het donker nemen om zeker een paar te hebben?",
+   "choix": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Met 3 sokken en maar 2 kleuren hebben er zeker twee dezelfde kleur."
+  }
+ ]
+}

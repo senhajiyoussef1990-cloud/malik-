@@ -1,0 +1,66 @@
+{
+ "numero": 99,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: speciaal expert 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is het kleinste land ter wereld?",
+   "choix": [
+    "Monaco",
+    "Vaticaanstad",
+    "Malta",
+    "San Marino |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdstad van Australië?",
+   "choix": [
+    "Canberra",
+    "Sydney",
+    "Melbourne",
+    "Perth"
+   ],
+   "reponse": 0,
+   "niveau": "facile",
+   "explication": "Niet Sydney: het is Canberra!"
+  },
+  {
+   "question": "Wat is het lichtste chemische element?",
+   "choix": [
+    "Helium",
+    "Zuurstof",
+    "Koolstof",
+    "Waterstof |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welk jaar viel de Berlijnse Muur?",
+   "choix": [
+    "1979",
+    "1985",
+    "1989",
+    "1991 |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land heeft de meeste tijdzones, dankzij zijn overzeese gebieden?",
+   "choix": [
+    "Rusland",
+    "Frankrijk",
+    "Verenigde Staten",
+    "China"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Dankzij zijn overzeese gebieden heeft Frankrijk er meer dan Rusland of de Verenigde Staten!"
+  }
+ ]
+}

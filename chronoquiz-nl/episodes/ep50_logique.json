@@ -1,0 +1,69 @@
+{
+ "numero": 50,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: geheime codes (A = 1, B = 2…) 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Als A gelijk is aan 1, B aan 2, C aan 3… welke letter is dan 5?",
+   "choix": [
+    "D",
+    "F",
+    "E",
+    "G"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "A, B, C, D, E: de 5e letter is de E."
+  },
+  {
+   "question": "Als A gelijk is aan 1, B aan 2… welk getal is de letter J?",
+   "choix": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "J is de 10e letter van het alfabet."
+  },
+  {
+   "question": "Als A gelijk is aan 1, B aan 2… welk woord schrijf je als 12, 1, 11?",
+   "choix": [
+    "LAK",
+    "BAK",
+    "ZAK",
+    "DAK"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "12 is L, 1 is A en 11 is K: LAK."
+  },
+  {
+   "question": "Als A gelijk is aan 1, B aan 2… hoeveel is het woord BED?",
+   "choix": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "B is 2, E is 5 en D is 4: 2 plus 5 plus 4 is 11."
+  },
+  {
+   "question": "Geheime code: elke letter wordt de volgende, A wordt B. Wat wordt het woord BAL?",
+   "choix": [
+    "CAL",
+    "ABK",
+    "CBM",
+    "DCN"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "B wordt C, A wordt B en L wordt M."
+  }
+ ]
+}

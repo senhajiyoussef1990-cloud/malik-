@@ -1,0 +1,64 @@
+{
+ "numero": 67,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: beroemde derby's ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoe heet de match tussen PSG en OM?",
+   "choix": [
+    "De Derby van het Noorden",
+    "Le Classique",
+    "El Clásico",
+    "De Alpenderby |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke clubs spelen de Derby van het Noorden in Frankrijk?",
+   "choix": [
+    "Lens en Rijsel",
+    "Rijsel en Nantes",
+    "Lens en Lyon",
+    "Rijsel en Nice |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke club speelt tegen Inter in de derby van Milaan?",
+   "choix": [
+    "Juventus",
+    "AS Roma",
+    "Napoli",
+    "AC Milan |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke clubs spelen de Argentijnse Superclásico?",
+   "choix": [
+    "Boca en Racing",
+    "River en Independiente",
+    "Boca en River",
+    "Racing en Independiente |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welke stad wordt de derby tussen Celtic en Rangers gespeeld?",
+   "choix": [
+    "Edinburgh",
+    "Glasgow",
+    "Dublin",
+    "Belfast |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

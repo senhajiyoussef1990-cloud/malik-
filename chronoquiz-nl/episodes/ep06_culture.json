@@ -1,0 +1,65 @@
+{
+ "numero": 6,
+ "theme": "culture",
+ "accroche": "Test je algemene kennis in 1 minuut!",
+ "titre_youtube": "Test je algemene kennis in 1 minuut 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de hoofdstad van Spanje?",
+   "choix": [
+    "Barcelona",
+    "Madrid",
+    "Sevilla",
+    "Valencia |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel poten heeft een spin?",
+   "choix": [
+    "6",
+    "8",
+    "10",
+    "12 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de grootste oceaan ter wereld?",
+   "choix": [
+    "Atlantische",
+    "Indische",
+    "Stille",
+    "Noordelijke IJszee |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welk jaar liep de mens voor het eerst op de maan?",
+   "choix": [
+    "1959",
+    "1969",
+    "1979",
+    "1989 |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is het langste bot van het menselijk lichaam?",
+   "choix": [
+    "Het scheenbeen",
+    "Het dijbeen",
+    "Het opperarmbeen",
+    "Het spaakbeen"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Het dijbeen, het bot van je bovenbeen."
+  }
+ ]
+}

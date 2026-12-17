@@ -1,0 +1,66 @@
+{
+ "numero": 74,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: geld en munten 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Je betaalt een boek van 7 euro met een briefje van 10 euro. Hoeveel krijg je terug?",
+   "choix": [
+    "2 euro",
+    "3 euro",
+    "4 euro",
+    "7 euro |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel munten van 50 cent heb je nodig voor 2 euro?",
+   "choix": [
+    "2",
+    "4",
+    "5",
+    "10"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "2 munten van 50 cent zijn 1 euro, dus 4 voor 2 euro."
+  },
+  {
+   "question": "Een balpen kost 2 euro. Hoeveel kosten 6 balpennen?",
+   "choix": [
+    "8 euro",
+    "10 euro",
+    "12 euro",
+    "14 euro |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Een spel kost 40 euro. Het is aan halve prijs. Hoeveel kost het nu?",
+   "choix": [
+    "10 euro",
+    "20 euro",
+    "30 euro",
+    "35 euro |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Je koopt iets voor 10 euro en verkoopt het voor 15. Dan koop je het terug voor 20 en verkoop je het voor 25. Hoeveel heb je verdiend?",
+   "choix": [
+    "5 euro",
+    "10 euro",
+    "15 euro",
+    "20 euro"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "De eerste keer 5 euro, en de tweede keer nog eens 5 euro: 10 euro."
+  }
+ ]
+}

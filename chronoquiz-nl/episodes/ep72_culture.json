@@ -1,0 +1,65 @@
+{
+ "numero": 72,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: wetenschap en scheikunde 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de chemische formule van water?",
+   "choix": [
+    "H2O",
+    "CO2",
+    "O2",
+    "NaCl |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Bij welke temperatuur kookt water, op zeeniveau?",
+   "choix": [
+    "50 graden",
+    "80 graden",
+    "100 graden",
+    "120 graden |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk gas geven planten af dankzij het zonlicht?",
+   "choix": [
+    "Koolstofdioxide",
+    "Stikstof",
+    "Zuurstof",
+    "Helium |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk metaal is vloeibaar op kamertemperatuur?",
+   "choix": [
+    "IJzer",
+    "Kwik",
+    "Aluminium",
+    "Koper |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk gas zit het meest in de lucht die we inademen?",
+   "choix": [
+    "Stikstof",
+    "Zuurstof",
+    "Koolstofdioxide",
+    "Helium"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "Niet zuurstof: lucht bestaat voor ongeveer 78 procent uit stikstof!"
+  }
+ ]
+}

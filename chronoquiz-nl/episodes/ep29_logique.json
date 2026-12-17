@@ -1,0 +1,69 @@
+{
+ "numero": 29,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: letterreeksen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Welke letter komt hierna: A, B, C, D…?",
+   "choix": [
+    "F",
+    "G",
+    "H",
+    "E"
+   ],
+   "reponse": 3,
+   "niveau": "facile",
+   "explication": "Het is de volgorde van het alfabet."
+  },
+  {
+   "question": "Welke letter komt hierna: Z, Y, X, W…?",
+   "choix": [
+    "U",
+    "T",
+    "V",
+    "S"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "Het is het alfabet achterstevoren."
+  },
+  {
+   "question": "Welke letter komt hierna: A, D, G, J…?",
+   "choix": [
+    "K",
+    "M",
+    "L",
+    "N"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Je gaat telkens 3 letters verder."
+  },
+  {
+   "question": "Welke letter komt hierna: B, D, F, H…?",
+   "choix": [
+    "J",
+    "I",
+    "K",
+    "L"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Je slaat telkens een letter over."
+  },
+  {
+   "question": "Welke letter komt hierna: M, D, W, D, V, Z…?",
+   "choix": [
+    "M",
+    "A",
+    "W",
+    "Z"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "Het zijn de dagen van de week: maandag, dinsdag, woensdag… en zondag!"
+  }
+ ]
+}

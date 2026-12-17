@@ -1,0 +1,66 @@
+{
+ "numero": 24,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: aardrijkskunde van Frankrijk 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke rivier stroomt door Parijs?",
+   "choix": [
+    "De Seine",
+    "De Loire",
+    "De Rhône",
+    "De Garonne |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Aan welke zee ligt de stad Marseille?",
+   "choix": [
+    "Het Kanaal",
+    "De Atlantische Oceaan",
+    "De Noordzee",
+    "De Middellandse Zee |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke stad heeft als bijnaam „de Roze Stad”?",
+   "choix": [
+    "Lyon",
+    "Bordeaux",
+    "Toulouse",
+    "Nice |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Franse stad heeft na Parijs de meeste inwoners?",
+   "choix": [
+    "Lyon",
+    "Marseille",
+    "Toulouse",
+    "Rijsel"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Marseille heeft meer inwoners dan Lyon."
+  },
+  {
+   "question": "Met hoeveel landen heeft Europees Frankrijk een landgrens?",
+   "choix": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "België, Luxemburg, Duitsland, Zwitserland, Italië, Monaco, Andorra en Spanje."
+  }
+ ]
+}

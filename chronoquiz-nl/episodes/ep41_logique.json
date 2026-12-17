@@ -1,0 +1,67 @@
+{
+ "numero": 41,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: gewichten en maten 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Hoeveel centimeter zit er in een meter?",
+   "choix": [
+    "10",
+    "60",
+    "100",
+    "1000 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel gram zit er in een kilo?",
+   "choix": [
+    "10",
+    "100",
+    "500",
+    "1000 |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is langer: 1 kilometer of 1000 meter?",
+   "choix": [
+    "1 kilometer",
+    "Even lang",
+    "1000 meter",
+    "Dat hangt ervan af"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Een kilometer is precies 1000 meter."
+  },
+  {
+   "question": "Hoeveel liter is 4 flesjes van 50 centiliter?",
+   "choix": [
+    "1 liter",
+    "2 liter",
+    "4 liter",
+    "20 liter"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "50 centiliter is een halve liter: 4 halve liters is 2 liter."
+  },
+  {
+   "question": "Een baksteen weegt 1 kilo plus een halve baksteen. Hoeveel weegt de baksteen?",
+   "choix": [
+    "1 kilo",
+    "1,5 kilo",
+    "2 kilo",
+    "3 kilo"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Als de baksteen 2 kilo weegt, weegt de helft 1 kilo: 1 plus 1 is 2."
+  }
+ ]
+}

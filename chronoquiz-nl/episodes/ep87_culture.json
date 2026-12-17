@@ -1,0 +1,64 @@
+{
+ "numero": 87,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: landen van Afrika 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de langste rivier van Afrika?",
+   "choix": [
+    "De Kongo",
+    "De Nijl",
+    "De Niger",
+    "De Zambezi |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk land ligt de stad Marrakech?",
+   "choix": [
+    "Marokko",
+    "Algerije",
+    "Tunesië",
+    "Egypte |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is het Afrikaanse land met de meeste inwoners?",
+   "choix": [
+    "Egypte",
+    "Ethiopië",
+    "DR Congo",
+    "Nigeria |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welk Afrikaans land is Portugees de officiële taal?",
+   "choix": [
+    "Senegal",
+    "Kenia",
+    "Angola",
+    "Ghana |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land ligt helemaal binnen Zuid-Afrika?",
+   "choix": [
+    "Eswatini",
+    "Lesotho",
+    "Botswana",
+    "Namibië |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

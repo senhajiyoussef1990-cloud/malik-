@@ -1,0 +1,67 @@
+{
+ "numero": 44,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: vormen en figuren 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Hoeveel zijden heeft een driehoek?",
+   "choix": [
+    "2",
+    "3",
+    "4",
+    "5 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel hoeken heeft een vierkant?",
+   "choix": [
+    "3",
+    "4",
+    "5",
+    "8 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel vlakken heeft een kubus?",
+   "choix": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Zoals een dobbelsteen: 6 vlakken."
+  },
+  {
+   "question": "Hoeveel ribben heeft een kubus?",
+   "choix": [
+    "6",
+    "8",
+    "12",
+    "16"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "4 boven, 4 onder en 4 aan de zijkanten: 12."
+  },
+  {
+   "question": "Hoeveel diagonalen heeft een zeshoek?",
+   "choix": [
+    "6",
+    "8",
+    "9",
+    "12"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Elk hoekpunt heeft er 3: 6 keer 3 is 18, gedeeld door 2 omdat je elke diagonaal twee keer telt: 9."
+  }
+ ]
+}

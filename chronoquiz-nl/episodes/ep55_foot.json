@@ -1,0 +1,66 @@
+{
+ "numero": 55,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: de Afrika Cup ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „de Leeuwen van de Atlas”?",
+   "choix": [
+    "Algerije",
+    "Marokko",
+    "Tunesië",
+    "Senegal |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „de Ontembare Leeuwen”?",
+   "choix": [
+    "Kameroen",
+    "Senegal",
+    "Nigeria",
+    "Ghana |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „de Woestijnvossen”?",
+   "choix": [
+    "Marokko",
+    "Tunesië",
+    "Egypte",
+    "Algerije |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land won de Afrika Cup van 2021, in Kameroen?",
+   "choix": [
+    "Egypte",
+    "Kameroen",
+    "Senegal",
+    "Algerije"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "De eerste titel in hun geschiedenis, tegen Egypte in de finale."
+  },
+  {
+   "question": "Welk land won de meeste Afrika Cups?",
+   "choix": [
+    "Kameroen",
+    "Egypte",
+    "Ghana",
+    "Nigeria"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Egypte won hem 7 keer."
+  }
+ ]
+}

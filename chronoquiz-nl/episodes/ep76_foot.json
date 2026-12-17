@@ -1,0 +1,66 @@
+{
+ "numero": 76,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: het WK van 1998 ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "In welk land werd het WK van 1998 gespeeld?",
+   "choix": [
+    "Frankrijk",
+    "Italië",
+    "Verenigde Staten",
+    "Duitsland |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk stadion werd de WK-finale van 1998 gespeeld?",
+   "choix": [
+    "Parc des Princes",
+    "Vélodrome",
+    "Stade Gerland",
+    "Stade de France |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Franse verdediger scoorde 2 keer in de halve finale tegen Kroatië?",
+   "choix": [
+    "Laurent Blanc",
+    "Marcel Desailly",
+    "Lilian Thuram",
+    "Bixente Lizarazu"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "De enige twee goals van zijn carrière bij het Franse elftal!"
+  },
+  {
+   "question": "Welke Franse speler kreeg rood in de finale tegen Brazilië?",
+   "choix": [
+    "Laurent Blanc",
+    "Marcel Desailly",
+    "Lilian Thuram",
+    "Christian Karembeu |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke speler scoorde de golden goal tegen Paraguay, in de achtste finale?",
+   "choix": [
+    "Laurent Blanc",
+    "Thierry Henry",
+    "David Trezeguet",
+    "Youri Djorkaeff"
+   ],
+   "reponse": 0,
+   "niveau": "difficile",
+   "explication": "De eerste golden goal in de geschiedenis van het WK."
+  }
+ ]
+}

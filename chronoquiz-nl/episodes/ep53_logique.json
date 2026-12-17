@@ -1,0 +1,67 @@
+{
+ "numero": 53,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: rangschikken en afleiden 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "In een wedstrijd eindigt Ali voor Ben, en Ben voor Chris. Wie is laatste?",
+   "choix": [
+    "Ali",
+    "Ben",
+    "Dat weet je niet",
+    "Chris |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Marie is ouder dan Julie. Julie is ouder dan Sara. Wie is de oudste?",
+   "choix": [
+    "Julie",
+    "Sara",
+    "Marie",
+    "Dat weet je niet |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Het rode boek ligt onder het blauwe. Het groene ligt onder het rode. Welk boek ligt bovenaan?",
+   "choix": [
+    "Het rode",
+    "Het blauwe",
+    "Het groene",
+    "Dat weet je niet"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Van boven naar onder: blauw, rood, groen."
+  },
+  {
+   "question": "Anna staat 3e in een rij van 5 mensen. Hoeveel mensen staan er achter haar?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Er staan 2 mensen voor haar en 2 achter haar."
+  },
+  {
+   "question": "In een rij staat Tom 4e van voren en 4e van achteren. Hoeveel mensen staan er in de rij?",
+   "choix": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "3 mensen voor hem, 3 achter hem, plus Tom: 7, en niet 8!"
+  }
+ ]
+}

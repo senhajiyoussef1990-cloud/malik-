@@ -1,0 +1,65 @@
+{
+ "numero": 94,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: scheidsrechters en kaarten ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke kaart krijgt een speler als waarschuwing?",
+   "choix": [
+    "De rode kaart",
+    "De groene kaart",
+    "De gele kaart",
+    "De witte kaart |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Waarmee geeft de hoofdscheidsrechter een fout aan?",
+   "choix": [
+    "Een vlag",
+    "Een fluitje",
+    "Een bel",
+    "Een toeter |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke scheidsrechter loopt met een vlag langs de zijlijn?",
+   "choix": [
+    "De assistent-scheidsrechter",
+    "De hoofdscheidsrechter",
+    "De vierde official",
+    "De afgevaardigde |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat doet de scheidsrechter na een fout in het strafschopgebied?",
+   "choix": [
+    "Hij geeft een hoekschop",
+    "Hij fluit voor een inworp",
+    "Hij legt de match stil",
+    "Hij fluit voor een strafschop |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Kun je buitenspel staan bij een inworp?",
+   "choix": [
+    "Ja",
+    "Alleen in de finale",
+    "Nee",
+    "Alleen de doelman"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Bij een inworp is er nooit buitenspel."
+  }
+ ]
+}

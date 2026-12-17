@@ -1,0 +1,67 @@
+{
+ "numero": 65,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: snelheid en afstanden 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Een auto rijdt 60 kilometer per uur. Hoeveel kilometer legt hij af in 2 uur?",
+   "choix": [
+    "60 km",
+    "100 km",
+    "120 km",
+    "180 km"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "60 kilometer per uur, dus 120 in 2 uur."
+  },
+  {
+   "question": "Je wandelt 3 kilometer in 1 uur. Hoelang heb je nodig voor 6 kilometer?",
+   "choix": [
+    "1 uur",
+    "2 uur",
+    "3 uur",
+    "6 uur |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Een trein vertrekt om 10 uur en komt aan om 13.30 uur. Hoelang duurt de rit?",
+   "choix": [
+    "2 u 30",
+    "3 u 30",
+    "3 u",
+    "4 u |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Paul loopt 10 rondjes in 20 minuten. Hoelang doet hij over 1 rondje?",
+   "choix": [
+    "1 minuut",
+    "2 minuten",
+    "5 minuten",
+    "10 minuten"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "20 minuten gedeeld door 10 rondjes: 2 minuten per rondje."
+  },
+  {
+   "question": "Twee treinen op 100 kilometer van elkaar rijden naar elkaar toe, elk aan 50 kilometer per uur. Wanneer kruisen ze elkaar?",
+   "choix": [
+    "Na 30 minuten",
+    "Na 2 uur",
+    "Na 4 uur",
+    "Na 1 uur"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "Elke trein rijdt 50 kilometer in 1 uur: samen 100 kilometer."
+  }
+ ]
+}

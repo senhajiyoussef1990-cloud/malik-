@@ -1,0 +1,65 @@
+{
+ "numero": 33,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: het menselijk lichaam 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk orgaan pompt het bloed door het hele lichaam?",
+   "choix": [
+    "De lever",
+    "De longen",
+    "De hersenen",
+    "Het hart |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel vingers en tenen hebben we samen?",
+   "choix": [
+    "10",
+    "15",
+    "20",
+    "24 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel tanden heeft een volwassene, met de verstandskiezen?",
+   "choix": [
+    "28",
+    "30",
+    "32",
+    "36 |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is het grootste orgaan van het menselijk lichaam?",
+   "choix": [
+    "De huid",
+    "De lever",
+    "De longen",
+    "De darmen"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "De huid: ze bedekt je hele lichaam!"
+  },
+  {
+   "question": "Hoeveel botten heeft het lichaam van een volwassene ongeveer?",
+   "choix": [
+    "106",
+    "206",
+    "306",
+    "406 |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

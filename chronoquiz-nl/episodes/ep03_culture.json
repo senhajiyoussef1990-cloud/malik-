@@ -1,0 +1,65 @@
+{
+ "numero": 3,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Algemene kennis: maar 1 op de 10 heeft 5/5 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de hoofdstad van Italië?",
+   "choix": [
+    "Milaan",
+    "Rome",
+    "Venetië",
+    "Napels |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel dagen telt een gewoon jaar?",
+   "choix": [
+    "360",
+    "365",
+    "366",
+    "370 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke planeet wordt „de rode planeet” genoemd?",
+   "choix": [
+    "Venus",
+    "Jupiter",
+    "Mars",
+    "Saturnus |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wie schilderde de Mona Lisa?",
+   "choix": [
+    "Picasso",
+    "Van Gogh",
+    "Leonardo da Vinci",
+    "Claude Monet |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is de langste rivier van Frankrijk?",
+   "choix": [
+    "De Seine",
+    "De Rhône",
+    "De Loire",
+    "De Garonne"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "De Loire is meer dan 1000 kilometer lang!"
+  }
+ ]
+}

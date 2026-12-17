@@ -1,0 +1,65 @@
+{
+ "numero": 38,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: familiebanden 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "De broer van je vader is je…?",
+   "choix": [
+    "Neef",
+    "Grootvader",
+    "Oom",
+    "Kleinzoon |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "De moeder van je moeder is je…?",
+   "choix": [
+    "Tante",
+    "Grootmoeder",
+    "Nicht",
+    "Zus |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "De zoon van je oom is je…?",
+   "choix": [
+    "Neef",
+    "Broer",
+    "Kleinzoon",
+    "Oom |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Mijn zus heeft een zoon. Voor mij is dat mijn…?",
+   "choix": [
+    "Kleinzoon",
+    "Zoon",
+    "Oom",
+    "Neef |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Elk meisje heeft evenveel broers als zussen. Elke jongen heeft dubbel zoveel zussen als broers. Hoeveel kinderen zijn er?",
+   "choix": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "4 meisjes en 3 jongens: elk meisje heeft 3 zussen en 3 broers, elke jongen 4 zussen en 2 broers."
+  }
+ ]
+}

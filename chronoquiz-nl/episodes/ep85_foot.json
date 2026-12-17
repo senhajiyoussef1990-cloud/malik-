@@ -1,0 +1,65 @@
+{
+ "numero": 85,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: bijnamen van nationale ploegen ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „La Roja”?",
+   "choix": [
+    "Portugal",
+    "Italië",
+    "Mexico",
+    "Spanje |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „de Three Lions”?",
+   "choix": [
+    "Schotland",
+    "Wales",
+    "Engeland",
+    "Ierland |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „die Mannschaft”?",
+   "choix": [
+    "Oostenrijk",
+    "Duitsland",
+    "Zwitserland",
+    "Nederland |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „de Rode Duivels”?",
+   "choix": [
+    "België",
+    "Spanje",
+    "Zwitserland",
+    "Denemarken |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk nationaal elftal heeft als bijnaam „La Celeste”?",
+   "choix": [
+    "Argentinië",
+    "Griekenland",
+    "Italië",
+    "Uruguay"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "Door hun hemelsblauwe shirt."
+  }
+ ]
+}

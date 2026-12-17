@@ -1,0 +1,67 @@
+{
+ "numero": 71,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: recepten en verhoudingen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Een recept voor 2 personen vraagt 4 eieren. Hoeveel eieren voor 4 personen?",
+   "choix": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "Dubbel zoveel mensen, dus dubbel zoveel eieren."
+  },
+  {
+   "question": "Je hebt 2 citroenen nodig voor 1 liter limonade. Hoeveel citroenen voor 3 liter?",
+   "choix": [
+    "3",
+    "5",
+    "6",
+    "9 |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Een taart voor 6 personen vraagt 300 gram bloem. Hoeveel voor 2 personen?",
+   "choix": [
+    "50 gram",
+    "100 gram",
+    "150 gram",
+    "200 gram"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "2 personen is 3 keer minder: 300 gedeeld door 3 is 100."
+  },
+  {
+   "question": "Een pak pasta van 500 gram is genoeg voor 5 personen. Voor hoeveel personen zijn 2 pakken genoeg?",
+   "choix": [
+    "5",
+    "7",
+    "10",
+    "20 |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Een recept voor 4 personen vraagt 6 lepels suiker. Hoeveel lepels voor 6 personen?",
+   "choix": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Anderhalve lepel per persoon: 6 keer anderhalf is 9."
+  }
+ ]
+}

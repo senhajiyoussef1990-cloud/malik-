@@ -1,0 +1,65 @@
+{
+ "numero": 16,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: de wereldkampioenen ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk land won het WK van 2018?",
+   "choix": [
+    "Kroatië",
+    "België",
+    "Frankrijk",
+    "Engeland |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk land won het WK van 2010?",
+   "choix": [
+    "Nederland",
+    "Spanje",
+    "Duitsland",
+    "Brazilië |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk land won het WK van 2014?",
+   "choix": [
+    "Duitsland",
+    "Argentinië",
+    "Brazilië",
+    "Nederland |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land won het WK van 2006?",
+   "choix": [
+    "Frankrijk",
+    "Duitsland",
+    "Portugal",
+    "Italië |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welk land won het WK van 1966, op eigen bodem?",
+   "choix": [
+    "Duitsland",
+    "Brazilië",
+    "Engeland",
+    "Portugal"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Het is het enige WK dat Engeland ooit won."
+  }
+ ]
+}

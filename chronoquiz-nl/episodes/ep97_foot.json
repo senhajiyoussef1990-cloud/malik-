@@ -1,0 +1,65 @@
+{
+ "numero": 97,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: ballen en mascottes van het WK ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Hoe heette de mascotte van het WK van 1998, een blauwe haan?",
+   "choix": [
+    "Footy",
+    "Coco",
+    "Gallix",
+    "Footix |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk merk maakt sinds 1970 de officiële ballen van het WK?",
+   "choix": [
+    "Nike",
+    "Puma",
+    "Adidas",
+    "Umbro |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk dier was Goleo, de mascotte van het WK van 2006?",
+   "choix": [
+    "Een beer",
+    "Een leeuw",
+    "Een arend",
+    "Een wolf |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke beroemde zwart-witte bal verscheen op het WK van 1970?",
+   "choix": [
+    "De Telstar",
+    "De Tango",
+    "De Jabulani",
+    "De Brazuca |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke bal van het WK van 2010 kreeg veel kritiek van de doelmannen?",
+   "choix": [
+    "De Brazuca",
+    "De Telstar",
+    "De Tango",
+    "De Jabulani"
+   ],
+   "reponse": 3,
+   "niveau": "difficile",
+   "explication": "Zijn baan was onvoorspelbaar!"
+  }
+ ]
+}

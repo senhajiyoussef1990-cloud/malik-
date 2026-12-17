@@ -1,0 +1,66 @@
+{
+ "numero": 75,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: talen van de wereld 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke taal spreekt men in Brazilië?",
+   "choix": [
+    "Spaans",
+    "Portugees",
+    "Braziliaans",
+    "Italiaans"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Niet Spaans: het is Portugees!"
+  },
+  {
+   "question": "Welke taal spreekt men in Mexico?",
+   "choix": [
+    "Spaans",
+    "Portugees",
+    "Engels",
+    "Mexicaans |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel officiële talen heeft Zwitserland?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Duits, Frans, Italiaans en Reto-Romaans."
+  },
+  {
+   "question": "Wat betekent „gracias” in het Spaans?",
+   "choix": [
+    "Hallo",
+    "Tot ziens",
+    "Dank je",
+    "Alsjeblieft |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is de officiële taal van Egypte?",
+   "choix": [
+    "Egyptisch",
+    "Arabisch",
+    "Turks",
+    "Koptisch |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

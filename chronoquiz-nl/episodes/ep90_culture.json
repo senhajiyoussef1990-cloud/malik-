@@ -1,0 +1,65 @@
+{
+ "numero": 90,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: zeeën en eilanden 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welk Frans eiland ligt in de Middellandse Zee?",
+   "choix": [
+    "Réunion",
+    "Martinique",
+    "Corsica",
+    "Tahiti |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke zee ligt tussen Frankrijk en Engeland?",
+   "choix": [
+    "De Noordzee",
+    "Het Kanaal",
+    "De Middellandse Zee",
+    "De Oostzee |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is het grootste eiland ter wereld?",
+   "choix": [
+    "Groenland",
+    "Madagaskar",
+    "Borneo",
+    "Australië"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Australië wordt gezien als een continent, niet als een eiland."
+  },
+  {
+   "question": "In welke oceaan ligt het eiland Réunion?",
+   "choix": [
+    "De Atlantische",
+    "De Stille",
+    "De Noordelijke IJszee",
+    "De Indische Oceaan |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "In welke heel zoute zee kun je drijven zonder enige moeite?",
+   "choix": [
+    "De Rode Zee",
+    "De Zwarte Zee",
+    "De Dode Zee",
+    "De Kaspische Zee |"
+   ],
+   "reponse": 2,
+   "niveau": "difficile"
+  }
+ ]
+}

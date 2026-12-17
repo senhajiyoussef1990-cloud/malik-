@@ -1,0 +1,69 @@
+{
+ "numero": 59,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: strikvragen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Een elektrische trein rijdt naar het noorden. Naar welke kant gaat de rook?",
+   "choix": [
+    "Naar links",
+    "Er is geen rook",
+    "Naar rechts",
+    "Naar het zuiden"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Een elektrische trein maakt geen rook!"
+  },
+  {
+   "question": "Je hebt 10 vissen in een aquarium. Er verdrinken er 2. Hoeveel blijven er over?",
+   "choix": [
+    "2",
+    "8",
+    "10",
+    "12"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "Vissen verdrinken niet!"
+  },
+  {
+   "question": "Een boer heeft 5 hooibergen in het ene veld en 3 in het andere. Hij gooit ze allemaal samen. Hoeveel hooibergen heeft hij?",
+   "choix": [
+    "1",
+    "5",
+    "8",
+    "15"
+   ],
+   "reponse": 0,
+   "niveau": "moyen",
+   "explication": "Als hij ze allemaal samengooit, is het één grote hooiberg!"
+  },
+  {
+   "question": "Wat was de hoogste berg ter wereld voor hij ontdekt werd?",
+   "choix": [
+    "De K2",
+    "De Mont Blanc",
+    "De Everest",
+    "De Kilimanjaro"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Dat was al de Everest: we kenden hem gewoon nog niet!"
+  },
+  {
+   "question": "Alle 4 de muren van een huis kijken naar het zuiden. Er loopt een beer voorbij. Welke kleur heeft de beer?",
+   "choix": [
+    "Bruin",
+    "Wit",
+    "Zwart",
+    "Grijs"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Een huis met alle muren naar het zuiden staat op de Noordpool: het is een ijsbeer!"
+  }
+ ]
+}

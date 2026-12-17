@@ -1,0 +1,68 @@
+{
+ "numero": 98,
+ "theme": "logique",
+ "accroche": "Test je brein in 1 minuut!",
+ "titre_youtube": "Logicaquiz: speciaal logica-expert 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Welk getal komt hierna: 1, 4, 7, 10…?",
+   "choix": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "reponse": 2,
+   "niveau": "facile",
+   "explication": "Er komt telkens 3 bij."
+  },
+  {
+   "question": "2 potloden kosten 1 euro. Hoeveel kosten 10 potloden?",
+   "choix": [
+    "2 euro",
+    "5 euro",
+    "10 euro",
+    "20 euro |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk getal komt hierna: 2, 5, 11, 23…?",
+   "choix": [
+    "35",
+    "46",
+    "47",
+    "48"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Keer 2 en plus 1: 23 keer 2 is 46, plus 1 is 47."
+  },
+  {
+   "question": "Ik heb 2 munten die samen 30 cent zijn. Eén ervan is geen munt van 10. Welke zijn het?",
+   "choix": [
+    "10 en 10 cent",
+    "15 en 15 cent",
+    "20 en 10 cent",
+    "25 en 5 cent"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "Eén ervan is geen munt van 10… maar de andere wel!"
+  },
+  {
+   "question": "5 machines maken 5 voorwerpen in 5 minuten. Hoelang doen 100 machines over 100 voorwerpen?",
+   "choix": [
+    "1 minuut",
+    "5 minuten",
+    "20 minuten",
+    "100 minuten"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Elke machine maakt 1 voorwerp in 5 minuten, dus 100 machines maken 100 voorwerpen in 5 minuten."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "numero": 39,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: de dieren 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is het grootste dier ter wereld?",
+   "choix": [
+    "De olifant",
+    "De blauwe vinvis",
+    "De giraf",
+    "De walvishaai |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel poten heeft een insect?",
+   "choix": [
+    "4",
+    "6",
+    "8",
+    "10 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is het snelste landdier?",
+   "choix": [
+    "De leeuw",
+    "De windhond",
+    "De antilope",
+    "Het jachtluipaard |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoe heet het jong van een paard?",
+   "choix": [
+    "Het kalf",
+    "Het geitje",
+    "Het veulen",
+    "Het ezeltje |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Hoeveel harten heeft een octopus?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4 |"
+   ],
+   "reponse": 2,
+   "niveau": "difficile"
+  }
+ ]
+}

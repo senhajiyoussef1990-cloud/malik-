@@ -1,0 +1,64 @@
+{
+ "numero": 81,
+ "theme": "culture",
+ "accroche": "Maar 1 op de 10 mensen heeft alles juist!",
+ "titre_youtube": "Quiz algemene kennis: keukens van de wereld 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Uit welk land komt de pizza?",
+   "choix": [
+    "Frankrijk",
+    "Spanje",
+    "Griekenland",
+    "Italië |"
+   ],
+   "reponse": 3,
+   "niveau": "facile"
+  },
+  {
+   "question": "Uit welk land komt sushi?",
+   "choix": [
+    "China",
+    "Korea",
+    "Japan",
+    "Thailand |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk land eet men traditioneel paella?",
+   "choix": [
+    "Portugal",
+    "Spanje",
+    "Italië",
+    "Mexico |"
+   ],
+   "reponse": 1,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke kaas hoort op een echte pizza margherita?",
+   "choix": [
+    "Mozzarella",
+    "Emmentaler",
+    "Comté",
+    "Roquefort |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Uit welk land komt het gerecht goulash?",
+   "choix": [
+    "Polen",
+    "Oostenrijk",
+    "Roemenië",
+    "Hongarije |"
+   ],
+   "reponse": 3,
+   "niveau": "difficile"
+  }
+ ]
+}

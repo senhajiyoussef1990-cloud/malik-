@@ -1,0 +1,66 @@
+{
+ "numero": 18,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: hoofdsteden van Azië 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de hoofdstad van China?",
+   "choix": [
+    "Shanghai",
+    "Peking",
+    "Hongkong",
+    "Kanton |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdstad van Zuid-Korea?",
+   "choix": [
+    "Seoel",
+    "Busan",
+    "Pyongyang",
+    "Tokio |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is de hoofdstad van India?",
+   "choix": [
+    "Bombay",
+    "Calcutta",
+    "New Delhi",
+    "Bangalore |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is de hoofdstad van Turkije?",
+   "choix": [
+    "Istanboel",
+    "Izmir",
+    "Antalya",
+    "Ankara"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Niet Istanboel: het is Ankara!"
+  },
+  {
+   "question": "Wat is de hoofdstad van Vietnam?",
+   "choix": [
+    "Ho Chi Minhstad",
+    "Hanoi",
+    "Da Nang",
+    "Bangkok"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Hanoi, in het noorden van het land."
+  }
+ ]
+}

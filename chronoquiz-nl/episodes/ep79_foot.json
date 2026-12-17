@@ -1,0 +1,64 @@
+{
+ "numero": 79,
+ "theme": "foot",
+ "accroche": "Doe beter dan je vrienden: ga voor 5 op 5!",
+ "titre_youtube": "Voetbalquiz: het WK van 2018 ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke jonge Fransman scoorde in de WK-finale van 2018, op zijn 19e?",
+   "choix": [
+    "Ousmane Dembélé",
+    "Kylian Mbappé",
+    "Antoine Griezmann",
+    "Paul Pogba |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat was de score van de finale Frankrijk-Kroatië in 2018?",
+   "choix": [
+    "4-2",
+    "2-1",
+    "3-1",
+    "4-3 |"
+   ],
+   "reponse": 0,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Kroatische speler won de Gouden Bal van 2018?",
+   "choix": [
+    "Ivan Rakitić",
+    "Mario Mandžukić",
+    "Ivan Perišić",
+    "Luka Modrić |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Franse verdediger scoorde het winnende doelpunt in de halve finale tegen België?",
+   "choix": [
+    "Raphaël Varane",
+    "Benjamin Pavard",
+    "Samuel Umtiti",
+    "Lucas Hernández |"
+   ],
+   "reponse": 2,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Fransman scoorde een beroemde volley tegen Argentinië, in de achtste finale?",
+   "choix": [
+    "Lucas Hernández",
+    "Benjamin Pavard",
+    "Blaise Matuidi",
+    "Paul Pogba |"
+   ],
+   "reponse": 1,
+   "niveau": "difficile"
+  }
+ ]
+}

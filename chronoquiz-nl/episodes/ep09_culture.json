@@ -1,0 +1,65 @@
+{
+ "numero": 9,
+ "theme": "culture",
+ "accroche": "De laatste vraag is de moeilijkste!",
+ "titre_youtube": "Algemene kennis: de laatste vraag is de moeilijkste 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is de hoofdstad van Japan?",
+   "choix": [
+    "Peking",
+    "Seoel",
+    "Tokio",
+    "Bangkok |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel zijden heeft een zeshoek?",
+   "choix": [
+    "5",
+    "6",
+    "7",
+    "8 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Wat is het grootste land ter wereld?",
+   "choix": [
+    "China",
+    "Canada",
+    "Verenigde Staten",
+    "Rusland |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wie schreef „Les Misérables”?",
+   "choix": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Molière",
+    "Balzac |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Wat is het chemische symbool van goud?",
+   "choix": [
+    "Go",
+    "Au",
+    "Ag",
+    "Gd"
+   ],
+   "reponse": 1,
+   "niveau": "difficile",
+   "explication": "Au, van het Latijnse aurum."
+  }
+ ]
+}

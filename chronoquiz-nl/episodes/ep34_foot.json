@@ -1,0 +1,66 @@
+{
+ "numero": 34,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: legendes (Pelé, Maradona, Zidane…) ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Uit welk land kwam Pelé?",
+   "choix": [
+    "Argentinië",
+    "Portugal",
+    "Brazilië",
+    "Uruguay |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Uit welk land kwam Diego Maradona?",
+   "choix": [
+    "Brazilië",
+    "Argentinië",
+    "Uruguay",
+    "Spanje |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Hoeveel WK's won Pelé?",
+   "choix": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "reponse": 2,
+   "niveau": "moyen",
+   "explication": "In 1958, 1962 en 1970."
+  },
+  {
+   "question": "Welke speler scoorde het doelpunt van „de hand van God”, in 1986?",
+   "choix": [
+    "Pelé",
+    "Michel Platini",
+    "Zico",
+    "Diego Maradona |"
+   ],
+   "reponse": 3,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Met welke club won Johan Cruijff 3 Europacups I?",
+   "choix": [
+    "FC Barcelona",
+    "Feyenoord",
+    "Ajax Amsterdam",
+    "PSV Eindhoven"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Van 1971 tot 1973, drie keer op rij."
+  }
+ ]
+}

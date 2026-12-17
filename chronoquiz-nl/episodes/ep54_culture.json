@@ -1,0 +1,66 @@
+{
+ "numero": 54,
+ "theme": "culture",
+ "accroche": "Zelfs leraren vergissen zich bij vraag 4!",
+ "titre_youtube": "Quiz algemene kennis: beroemde schilders 🌍",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Welke schilder sneed een stuk van zijn oor af?",
+   "choix": [
+    "Picasso",
+    "Claude Monet",
+    "Van Gogh",
+    "Salvador Dalí |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "In welk museum in Parijs kun je de Mona Lisa zien?",
+   "choix": [
+    "Het Musée d'Orsay",
+    "Het Louvre",
+    "Het Centre Pompidou",
+    "Het Grand Palais |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Spaanse schilder schilderde „Guernica”?",
+   "choix": [
+    "Picasso",
+    "Salvador Dalí",
+    "Goya",
+    "Velázquez |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Uit welk land kwam de schilder Vincent van Gogh?",
+   "choix": [
+    "Frankrijk",
+    "België",
+    "Duitsland",
+    "Nederland"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Hij schilderde veel in Frankrijk, maar hij was Nederlander."
+  },
+  {
+   "question": "Welke schilder maakte „Impression, soleil levant”, dat het impressionisme zijn naam gaf?",
+   "choix": [
+    "Édouard Manet",
+    "Auguste Renoir",
+    "Claude Monet",
+    "Edgar Degas"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Niet verwarren: Monet en Manet!"
+  }
+ ]
+}

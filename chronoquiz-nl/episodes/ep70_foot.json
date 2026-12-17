@@ -1,0 +1,66 @@
+{
+ "numero": 70,
+ "theme": "foot",
+ "accroche": "Ken jij voetbal echt? Bewijs het!",
+ "titre_youtube": "Voetbalquiz: historische records ⚽",
+ "pause_par_question": false,
+ "questions": [
+  {
+   "question": "Wat is het enige land dat aan alle WK's heeft deelgenomen?",
+   "choix": [
+    "Duitsland",
+    "Italië",
+    "Brazilië",
+    "Argentinië |"
+   ],
+   "reponse": 2,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Argentijnse speler hief als kapitein de wereldbeker van 2022 op?",
+   "choix": [
+    "Ángel Di María",
+    "Lionel Messi",
+    "Sergio Agüero",
+    "Emiliano Martínez |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welke Fransman scoorde het allereerste doelpunt in de geschiedenis van het WK, in 1930?",
+   "choix": [
+    "Lucien Laurent",
+    "Just Fontaine",
+    "Raymond Kopa",
+    "Michel Platini |"
+   ],
+   "reponse": 0,
+   "niveau": "moyen"
+  },
+  {
+   "question": "Welke Fransman heeft het record van 13 goals op één WK?",
+   "choix": [
+    "Thierry Henry",
+    "Kylian Mbappé",
+    "Michel Platini",
+    "Just Fontaine"
+   ],
+   "reponse": 3,
+   "niveau": "moyen",
+   "explication": "Hij scoorde die 13 goals in 1958, in Zweden."
+  },
+  {
+   "question": "Welk land won in 1982 een WK-match met 10-1?",
+   "choix": [
+    "Duitsland",
+    "Brazilië",
+    "Hongarije",
+    "Spanje"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Tegen El Salvador: de grootste uitslag in de geschiedenis van het WK."
+  }
+ ]
+}

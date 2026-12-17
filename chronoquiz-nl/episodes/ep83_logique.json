@@ -1,0 +1,68 @@
+{
+ "numero": 83,
+ "theme": "logique",
+ "accroche": "Bijna niemand vindt de laatste!",
+ "titre_youtube": "Logicaquiz: gemengde reeksen 🧠",
+ "pause_par_question": true,
+ "questions": [
+  {
+   "question": "Welk getal komt hierna: 10, 20, 30, 40…?",
+   "choix": [
+    "45",
+    "50",
+    "60",
+    "80 |"
+   ],
+   "reponse": 1,
+   "niveau": "facile"
+  },
+  {
+   "question": "Welk getal komt hierna: 2, 4, 6, 8…?",
+   "choix": [
+    "9",
+    "10",
+    "12",
+    "16"
+   ],
+   "reponse": 1,
+   "niveau": "facile",
+   "explication": "Het zijn de even getallen: er komt 2 bij."
+  },
+  {
+   "question": "Welk getal komt hierna: 3, 5, 9, 15…?",
+   "choix": [
+    "21",
+    "23",
+    "25",
+    "27"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Er komt 2 bij, dan 4, dan 6… en nu 8: 15 plus 8 is 23."
+  },
+  {
+   "question": "Welk getal komt hierna: 81, 27, 9, 3…?",
+   "choix": [
+    "0",
+    "1",
+    "2",
+    "6"
+   ],
+   "reponse": 1,
+   "niveau": "moyen",
+   "explication": "Je deelt telkens door 3."
+  },
+  {
+   "question": "Welk getal komt hierna: 1, 2, 6, 24…?",
+   "choix": [
+    "48",
+    "96",
+    "120",
+    "144"
+   ],
+   "reponse": 2,
+   "niveau": "difficile",
+   "explication": "Keer 2, dan keer 3, dan keer 4… en nu keer 5: 24 keer 5 is 120."
+  }
+ ]
+}
