@@ -11,7 +11,24 @@
     Cache-Control = "public, max-age=604800"
 
 [[headers]]
-  for = "/commande.html"
+  for = "/*/commande.html"
   [headers.values]
     Referrer-Policy = "no-referrer"
     X-Robots-Tag = "noindex"
+
+# Anciennes adresses (site français uniquement) vers la version française
+[[redirects]]
+  from = "/lettres/*"
+  to = "/fr-fr/lettres/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/commande.html"
+  to = "/fr-fr/commande.html"
+  status = 301
+  query = {ref = ":ref"}
+
+[[redirects]]
+  from = "/cgv.html"
+  to = "/fr-fr/cgv.html"
+  status = 301

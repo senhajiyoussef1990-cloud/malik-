@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /commande.html
+Disallow: /*/commande.html
 Sitemap: https://ma-lettre-prete.netlify.app/sitemap.xml

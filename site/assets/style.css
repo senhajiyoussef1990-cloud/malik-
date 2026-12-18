@@ -140,3 +140,29 @@ legend { font-weight: 700; padding: 0 6px; }
 .org-choisie p { margin: 8px 0 4px; font-size: .8rem; color: var(--doux); }
 .lien { background: none; border: 0; padding: 0; margin-top: 6px; font: inherit; font-size: .85rem; color: var(--bleu); text-decoration: underline; cursor: pointer; }
 .lien[hidden] { display: none; }
+
+/* pays et langues */
+.entete .conteneur { flex-wrap: wrap; }
+.choix-langue { display: flex; align-items: center; gap: 4px; font-size: .85rem; }
+.choix-langue a { color: var(--doux); text-decoration: none; padding: 4px 7px; border-radius: 6px; }
+.choix-langue a:hover { background: var(--clair); }
+.choix-langue a.actif { background: var(--bleu); color: #fff; font-weight: 700; }
+.choix-langue .pays-actuel { font-size: 1.2rem; margin-right: 2px; }
+.choix-langue .sep { width: 1px; height: 18px; background: var(--bord); margin: 0 6px; }
+.pays-titre { font-weight: 700; color: var(--bleu); margin: 0 0 6px; }
+.langue-lettre label { display: inline-flex; gap: 6px; align-items: center; margin: 0 18px 8px 0; font-weight: 600; }
+.langue-lettre small { display: block; color: var(--doux); font-size: .82rem; margin-bottom: 8px; }
+.note-langue { background: #eff8ff; border: 1px solid #b2ddff; border-radius: 10px; padding: 10px 14px; font-size: .9rem; }
+.page-choix { background: linear-gradient(160deg, #eaf0f8, #fff); min-height: 100vh; }
+.choix { max-width: 900px; margin: 0 auto; padding: 56px 20px; text-align: center; }
+.choix .logo { display: inline-block; margin-bottom: 24px; }
+.choix h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 0 0 32px; }
+.choix h1 span { display: block; font-size: 1rem; font-weight: 500; color: var(--doux); margin-top: 8px; }
+.cartes-pays { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.carte-pays { background: #fff; border: 1px solid var(--bord); border-radius: 16px; padding: 28px; box-shadow: 0 8px 30px rgba(16, 24, 40, .06); }
+.carte-pays .drapeau { font-size: 3.2rem; line-height: 1; }
+.carte-pays h2 { font-size: 1.3rem; margin: 12px 0 18px; }
+.carte-pays .langues { display: grid; gap: 10px; }
+.btn-langue { padding: 12px; }
+#reprendre { margin-top: 24px; }
+@media (max-width: 700px) { .choix-langue { width: 100%; justify-content: flex-end; padding-bottom: 8px; } }

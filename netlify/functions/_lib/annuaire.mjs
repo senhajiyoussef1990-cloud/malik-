@@ -80,12 +80,50 @@ export async function chercherSieges(q, { delai = 4000 } = {}) {
     .filter((x) => x.adresse && x.cp && x.ville);
 }
 
-/** Suggestions pour un nom saisi : adresses de résiliation connues, puis sièges sociaux. */
-export async function rechercher(q) {
+// ------------------------------------------------------------------ Belgique : registre BCE (KBO)
+
+const entites = (s) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&apos;/g, "'")
+  .replace(/&quot;/g, '"').replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n));
+const texte = (h) => entites(h.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+
+/** Lit la page de résultats de la recherche par nom de la BCE (kbopub). */
+export function lireResultatsKbo(html) {
+  const corps = html.split('id="onderneminglistfonetisch"')[1]?.split("</table>")[0] || "";
+  const res = [];
+  for (const [, ligne] of corps.matchAll(/<tr class="(?:odd|even)">([\s\S]*?)<\/tr>/g)) {
+    const cases = [...ligne.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => m[1]);
+    if (cases.length < 6) continue;
+    const genre = texte(cases[1]);
+    if (!/ENT PM/.test(genre) || !/Actif|Actief/.test(genre)) continue; // sociétés actives uniquement
+    const [rue = "", cpVille = ""] = cases[5].split(/<br\s*\/?>/).map((x) => texte(x).replace(/\s*\([^)]*\)/g, ""));
+    const m = /^(\d{4})\s+(.+)$/.exec(cpVille);
+    if (!rue || !m || +m[1] < 1000 || /^[A-Z]{2}\s/.test(m[2])) continue; // adresses belges uniquement
+    res.push({
+      nom: texte(cases[4]), service: "", adresse: rue.replace(/([a-zé])(I{2,3}|IV)\b/g, "$1 $2").replace(/\s+/g, " "),
+      cp: m[1], ville: m[2], source: "siege", unites: +(/<strong>(\d+)<\/strong>/.exec(cases[3])?.[1] || 0),
+    });
+  }
+  return res.sort((a, b) => b.unites - a.unites).map(({ unites, ...r }) => r);
+}
+
+export async function chercherKbo(q, { delai = 5000 } = {}) {
+  const p = new URLSearchParams({
+    lang: "fr", searchWord: q, _oudeBenaming: "on", pstcdeNPRP: "", postgemeente1: "", ondNP: "true", _ondNP: "on",
+    ondRP: "true", _ondRP: "on", rechtsvormFonetic: "ALL", _vest: "on", filterEnkelActieve: "true", actionNPRP: "Rechercher",
+  });
+  const rep = await fetch(`https://kbopub.economie.fgov.be/kbopub/zoeknaamfonetischform.html?${p}`, {
+    signal: AbortSignal.timeout(delai), headers: { "User-Agent": "Mozilla/5.0 (generateur de lettres)", Accept: "text/html" },
+  });
+  if (!rep.ok) throw new Error(`kbo ${rep.status}`);
+  return lireResultatsKbo(await rep.text());
+}
+
+/** Suggestions pour un nom saisi : adresses de résiliation connues, puis sièges sociaux officiels. */
+export async function rechercher(q, pays = "fr") {
   q = String(q || "").replace(/[\u0000-\u001F]/g, "").trim().slice(0, 80);
   if (q.length < 2) return [];
-  const connues = dansAnnuaire(q);
+  const connues = pays === "fr" ? dansAnnuaire(q) : [];
   let sieges = [];
-  try { sieges = await chercherSieges(q); } catch (e) { console.error("annuaire", e.message); }
+  try { sieges = pays === "be" ? await chercherKbo(q) : await chercherSieges(q); } catch (e) { console.error("annuaire", pays, e.message); }
   return [...connues, ...sieges].slice(0, 7);
 }

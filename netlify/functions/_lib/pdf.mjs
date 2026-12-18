@@ -68,7 +68,7 @@ export async function lettreEnPdf(lettre, titre = "Lettre") {
 
   ecrire(lettre.lieuDate, { droite: true, apres: 18 });
   ecrire(lettre.envoi, { police: gras, taille: 9.5, apres: 4 });
-  ecrire(`Objet : ${lettre.objet}`, { police: gras, apres: 2 });
+  ecrire(`${lettre.libelles?.objet || "Objet :"} ${lettre.objet}`, { police: gras, apres: 2 });
   lettre.references.forEach((r) => ecrire(r, { taille: 9.5 }));
   y -= 16;
   ecrire(lettre.salutation, { apres: 8 });
@@ -77,12 +77,12 @@ export async function lettreEnPdf(lettre, titre = "Lettre") {
 
   nouvellePageSiBesoin(70);
   ecrire(lettre.signature, { x: A4[0] / 2 + 20, w: A4[0] / 2 - 20 - MARGE, police: gras });
-  page.drawText("Signature :", { x: A4[0] / 2 + 20, y: y - 9, size: 8.5, font: normal, color: rgb(0.5, 0.5, 0.5) });
+  page.drawText(lettre.libelles?.signature || "Signature :", { x: A4[0] / 2 + 20, y: y - 9, size: 8.5, font: normal, color: rgb(0.5, 0.5, 0.5) });
   y -= 60;
 
   if (lettre.pj.length) {
     nouvellePageSiBesoin(20 + lettre.pj.length * INTERLIGNE);
-    ecrire(`Pièce${lettre.pj.length > 1 ? "s" : ""} jointe${lettre.pj.length > 1 ? "s" : ""} :`, { police: gras, taille: 9.5 });
+    ecrire(lettre.langue === "nl" ? "Bijlage(n):" : `Pièce${lettre.pj.length > 1 ? "s" : ""} jointe${lettre.pj.length > 1 ? "s" : ""} :`, { police: gras, taille: 9.5 });
     lettre.pj.forEach((p) => ecrire(`– ${p}`, { taille: 9.5 }));
   }
   return doc.save();

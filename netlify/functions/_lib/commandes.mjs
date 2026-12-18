@@ -1,11 +1,13 @@
 // Logique commune : vérifier une commande auprès de SumUp et prévenir le client (une seule fois).
 import { envoyerLivraison } from "./email.mjs";
-import { PAR_ID } from "./modeles.mjs";
+import { PAR_ID, t } from "./modeles.mjs";
 import { commandes } from "./stockage.mjs";
 import { lirePaiement, paiementValide } from "./sumup.mjs";
 
 export const REF_OK = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 export const urlSite = (req) => process.env.URL || new URL(req.url).origin;
+/** Dossier des pages d'une commande, ex. « be-nl ». */
+export const dossier = (cmd) => `${PAR_ID[cmd.type]?.pays || "fr"}-${cmd.langue || "fr"}`;
 export const json = (corps, statut = 200) =>
   new Response(JSON.stringify(corps), {
     status: statut,
@@ -30,8 +32,9 @@ export async function verifierEtLivrer(ref, site) {
   if (!cmd.email_envoye) {
     const ok = await envoyerLivraison({
       email: cmd.email,
-      produit: PAR_ID[cmd.type]?.titre || "Votre lettre",
-      urlCommande: `${site}/commande.html?ref=${encodeURIComponent(ref)}`,
+      langue: cmd.langue || "fr",
+      produit: t(cmd.langue || "fr", PAR_ID[cmd.type]?.titre || "Votre lettre"),
+      urlCommande: `${site}/${dossier(cmd)}/commande.html?ref=${encodeURIComponent(ref)}`,
     }).catch((e) => (console.error(e), false));
     if (ok) {
       cmd.email_envoye = new Date().toISOString();

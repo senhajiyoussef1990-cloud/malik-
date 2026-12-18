@@ -8,6 +8,17 @@ Object.assign(process.env, {
   RESEND_API_KEY: "cle-resend-test", EMAIL_FROM: "Lettres <lettres@site.test>",
 });
 
+// ---- Fausse page de résultats de la BCE (même structure que kbopub)
+const ligneKbo = (classe, genre, unites, nom, adresse) => `<tr class="${classe}"><td>1</td><td>${genre}</td>
+  <td><a>0202.239.951</a></td><td><strong>${unites}</strong> unités</td><td>${nom}</td><td>${adresse}</td></tr>`;
+const FAUX_KBO = `<table id="onderneminglistfonetisch">
+  ${ligneKbo("odd", "ENT PM Actif", 3, "PETIT PROXIMUS", "Rue de la Gare 1<br/>5000 Namur")}
+  ${ligneKbo("even", "ENT PM Actif", 812, "Proximus", "Boulevard du Roi AlbertII 27<br/>1030 Schaerbeek")}
+  ${ligneKbo("odd", "ENT PM Arrêté", 9, "PROXIMUS FERMEE", "Rue X 1<br/>1000 Bruxelles")}
+  ${ligneKbo("even", "ENT PM Actif", 1, "PROXIMUS NL", "Straat 1<br/>2130 KC Hoofddorp")}
+  ${ligneKbo("odd", "ENT PP Actif", 1, "Jean Proximus", "Rue Y 2<br/>1000 Bruxelles")}
+</table>`;
+
 // ---- Faux SumUp + faux Resend
 const paiements = new Map();
 const emails = [];
@@ -24,6 +35,7 @@ globalThis.fetch = async (url, opts = {}) => {
         siege: { complement_adresse: "13 A 15", numero_voie: "13", type_voie: "AVENUE", libelle_voie: "DE LA REPUBLIQUE", code_postal: "79000", libelle_commune: "NIORT" } },
     ] });
   }
+  if (u.startsWith("https://kbopub.economie.fgov.be/")) return new Response(FAUX_KBO);
   assert.equal(opts.headers?.Authorization?.startsWith("Bearer "), true, "en-tête d'authentification");
   if (u === "https://api.sumup.com/v0.1/checkouts" && opts.method === "POST") {
     const b = JSON.parse(opts.body);
@@ -88,6 +100,36 @@ await etape(`les ${MODELES.length} modèles produisent une lettre et un PDF vali
     assert.equal(new TextDecoder().decode(pdf.slice(0, 5)), "%PDF-");
   }
 });
+await etape("les lettres belges existent en français et en néerlandais", async () => {
+  const belges = MODELES.filter((m) => m.pays === "be");
+  assert.ok(belges.length >= 8);
+  for (const m of belges) {
+    const { donnees } = valider(m, { ...remplir(m), cp: "1000", org_cp: "1030" });
+    const nl = rediger(m, donnees, "2026-12-18", { langue: "nl", ui: "nl" });
+    const fr = rediger(m, donnees, "2026-12-18", { langue: "fr", ui: "fr" });
+    assert.equal(nl.langue, "nl");
+    assert.notEqual(nl.paragraphes[0].t, fr.paragraphes[0].t, `${m.id} : paragraphe non traduit`);
+    assert.match(nl.envoi + nl.salutation, /Aangetekend|Geachte/, m.id);
+    for (const p of nl.paragraphes) assert.ok(!/undefined|NaN|\[object/.test(p.t), `${m.id} : ${p.t}`);
+    assert.equal(new TextDecoder().decode((await lettreEnPdf(nl, m.titre)).slice(0, 5)), "%PDF-");
+  }
+  const fr = MODELES.find((m) => m.pays === "fr");
+  assert.equal(rediger(fr, valider(fr, remplir(fr)).donnees, "2026-12-18", { langue: "nl", ui: "nl" }).langue, "fr",
+    "une lettre pour la France reste en français");
+});
+await etape("renon : préavis de 3 mois à partir du 1er du mois suivant", async () => {
+  const { preavisBail } = await import("../netlify/functions/_lib/modeles_be.mjs");
+  const p = preavisBail({ type_bail: "neuf", date_bail: "2024-06-01" }, "2026-12-18");
+  assert.equal(p.debut, "2027-01-01");
+  assert.equal(p.fin, "2027-03-31");
+  assert.equal(p.mois, 1, "bail qui finit pendant sa 3e année : 1 mois d'indemnité");
+});
+await etape("chaque texte du site a sa traduction néerlandaise et anglaise", async () => {
+  const { execFileSync } = await import("node:child_process");
+  const sortie = JSON.parse(execFileSync(process.execPath, ["outils/traductions.mjs", "--json"], { encoding: "utf8" })
+    .replace(/^[^{]*/, ""));
+  assert.deepEqual(sortie, { nl: [], en: [] });
+});
 await etape("les champs obligatoires vides sont signalés, le texte est nettoyé", async () => {
   const m = PAR_ID["box-internet"];
   const { erreurs } = valider(m, {});
@@ -109,6 +151,12 @@ await etape("le nom suffit : adresse de résiliation connue, sinon siège social
   assert.deepEqual(maif[0], { nom: "MUTUELLE ASSURANCE INSTITUTEUR FRANCE (MAIF)", service: "", adresse: "13 à 15 Avenue de la Republique",
     cp: "79000", ville: "Niort", source: "siege" }, "grandes entreprises en premier, adresse lisible");
   assert.deepEqual((await (await organismes(get("/api/organismes?q=a"))).json()).resultats, []);
+});
+await etape("Belgique : sièges de la BCE, sociétés actives et adresses belges uniquement", async () => {
+  const r = (await (await organismes(get("/api/organismes?q=proximus&pays=be"))).json()).resultats;
+  assert.deepEqual(r.map((x) => x.nom), ["Proximus", "PETIT PROXIMUS"], "la plus grande d'abord");
+  assert.deepEqual(r[0], { nom: "Proximus", service: "", adresse: "Boulevard du Roi Albert II 27", cp: "1030",
+    ville: "Schaerbeek", source: "siege" });
 });
 
 console.log("Aperçu gratuit :");
@@ -153,7 +201,7 @@ await etape("crée un paiement SumUp au prix fixé par le serveur", async () => 
   assert.equal(p.merchant_code, "MTEST123");
   assert.equal(p.hosted_checkout.enabled, true);
   ref = p.checkout_reference;
-  assert.equal(p.redirect_url, `${B}/commande.html?ref=${ref}`);
+  assert.equal(p.redirect_url, `${B}/fr-fr/commande.html?ref=${ref}`);
   assert.equal(p.return_url, `${B}/api/sumup-webhook`);
   const cmd = await commandes().get(ref, { type: "json" });
   assert.equal(cmd.email, "client@exemple.fr");
@@ -182,7 +230,7 @@ await etape("webhook inconnu ignoré ; webhook PAID : commande payée, un seul e
   await commande(get(`/api/commande?ref=${ref}`));
   assert.equal(emails.length, 1);
   assert.deepEqual(emails[0].to, ["client@exemple.fr"]);
-  assert.ok(emails[0].html.includes(`/commande.html?ref=${ref}`));
+  assert.ok(emails[0].html.includes(`/fr-fr/commande.html?ref=${ref}`));
 });
 
 await etape("page de commande : lien de téléchargement, e-mail masqué, pièces jointes", async () => {
@@ -219,14 +267,35 @@ await etape("paiement refusé : la page indique l'échec", async () => {
   assert.equal(res.type, m.id);
 });
 
+await etape("Belgique en néerlandais : retour sur /be-nl/, lettre en néerlandais, e-mail traduit", async () => {
+  const mb = PAR_ID["be-energie"];
+  const r = await acheter(post("/api/acheter", { type: mb.id, donnees: { ...remplir(mb), cp: "1000" }, email: "klant@voorbeeld.be",
+    accord: true, langue: "nl", langue_lettre: "nl" }));
+  assert.equal(r.status, 200);
+  const p = paiements.get((await r.json()).url.split("/").pop());
+  assert.match(p.redirect_url, /\/be-nl\/commande\.html\?ref=/);
+  const cmd = await commandes().get(p.checkout_reference, { type: "json" });
+  assert.equal(cmd.langue, "nl");
+  assert.equal(cmd.langue_lettre, "nl");
+  prochainEtat = { status: "PAID" };
+  await webhook(post("/api/sumup-webhook", { event_type: "CHECKOUT_STATUS_CHANGED", id: p.id }));
+  const mail = emails.at(-1);
+  assert.match(mail.subject, /Je brief is klaar/);
+  assert.ok(mail.html.includes(`/be-nl/commande.html?ref=${p.checkout_reference}`));
+  const pdf = await telecharger(get(`/api/telecharger?ref=${p.checkout_reference}`));
+  assert.equal(pdf.status, 200);
+  const res = await (await commande(get(`/api/commande?ref=${p.checkout_reference}&langue=nl`))).json();
+  assert.equal(res.statut, "payee");
+});
+
 console.log("Données personnelles :");
 await etape("purge : commandes payées effacées après 30 jours, impayées après 2 jours", async () => {
   const store = commandes();
   const avant = (await store.list()).blobs.length;
   assert.equal(await purger(Date.now() + 1 * 86400000), 0);
-  assert.equal(await purger(Date.now() + 3 * 86400000), avant - 1, "impayées effacées");
+  assert.equal(await purger(Date.now() + 3 * 86400000), avant - 2, "impayées effacées");
   assert.ok(await store.get(ref, { type: "json" }), "la commande payée reste");
-  assert.equal(await purger(Date.now() + 31 * 86400000), 1);
+  assert.equal(await purger(Date.now() + 31 * 86400000), 2);
   assert.equal((await store.list()).blobs.length, 0);
 });
 

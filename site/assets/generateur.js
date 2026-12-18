@@ -10,7 +10,10 @@
   const boiteAlertes = zone.querySelector(".alertes");
   const manque = zone.querySelector(".manque");
   const btnAchat = zone.querySelector(".btn-achat");
+  const langue = zone.dataset.langue || "fr";
+  const pays = zone.dataset.pays || "fr";
   const CLE = `lettre-${type}`;
+  const T = (s, v) => (window.TXT?.[s] || s).replace(/\{(\w+)\}/g, (m, k) => (v && k in v ? v[k] : m));
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
@@ -18,7 +21,7 @@
   function lire() {
     const d = {};
     for (const el of form.elements) {
-      if (!el.name) continue;
+      if (!el.name || el.name.startsWith("_")) continue;
       if (el.closest("[data-si]")?.hidden) continue;
       d[el.name] = el.type === "checkbox" ? el.checked : el.value;
     }
@@ -29,7 +32,7 @@
     try { d = JSON.parse(sessionStorage.getItem(CLE) || "null"); } catch { d = null; }
     if (!d) return;
     for (const el of form.elements) {
-      if (!el.name || !(el.name in d)) continue;
+      if (!el.name || el.name.startsWith("_") || !(el.name in d)) continue;
       if (el.type === "checkbox") el.checked = Boolean(d[el.name]); else el.value = d[el.name];
     }
   }
@@ -52,18 +55,18 @@
       <div class="l-dest">${bloc(l.destinataire)}</div>
       <div class="l-date">${esc(l.lieuDate)}</div>
       <p class="l-envoi"><b>${esc(l.envoi)}</b></p>
-      <p><b>Objet : ${esc(l.objet)}</b>${l.references.length ? "<br>" + bloc(l.references) : ""}</p>
+      <p><b>${esc(l.libelles?.objet || "Objet :")} ${esc(l.objet)}</b>${l.references.length ? "<br>" + bloc(l.references) : ""}</p>
       <p>${esc(l.salutation)}</p>
       ${paras}
       <p>${esc(l.formule)}</p>
-      <p class="l-sign">${esc(l.signature)}<br><span>Signature</span></p>
-      ${l.pj.length ? `<p class="l-pj"><b>Pièce(s) jointe(s) :</b><br>${l.pj.map((x) => "– " + esc(x)).join("<br>")}</p>` : ""}
-      ${l.paragraphes.some((p) => p.masque) ? '<div class="bandeau">La suite de la lettre (articles de loi, délais, demandes précises) apparaît en clair dans la version complète.</div>' : ""}`;
+      <p class="l-sign">${esc(l.signature)}<br><span>${esc((l.libelles?.signature || "Signature").replace(":", ""))}</span></p>
+      ${l.pj.length ? `<p class="l-pj"><b>${esc(l.libelles?.pj || "Pièce(s) jointe(s) :")}</b><br>${l.pj.map((x) => "– " + esc(x)).join("<br>")}</p>` : ""}
+      ${l.paragraphes.some((p) => p.masque) ? `<div class="bandeau">${esc(T("La suite de la lettre (articles de loi, délais, demandes précises) apparaît en clair dans la version complète."))}</div>` : ""}`;
     const liste = (titre, items) => `<b>${titre}</b><ul>${items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
     boiteInfos.hidden = !l.infos.length;
-    boiteInfos.innerHTML = l.infos.length ? liste("Bon à savoir", l.infos) : "";
+    boiteInfos.innerHTML = l.infos.length ? liste(esc(T("Bon à savoir")), l.infos) : "";
     boiteAlertes.hidden = !l.alertes.length;
-    boiteAlertes.innerHTML = l.alertes.length ? liste("Attention", l.alertes) : "";
+    boiteAlertes.innerHTML = l.alertes.length ? liste(esc(T("Attention")), l.alertes) : "";
   }
 
   let minuterie, numero = 0, derniereErreurs = ["…"];
@@ -74,18 +77,19 @@
     try {
       const r = await fetch("/api/apercu", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ type, donnees }),
+        body: JSON.stringify({ type, donnees, langue, langue_lettre: langueLettre() }),
       });
       const res = await r.json().catch(() => ({}));
       if (n !== numero) return; // une réponse plus récente arrive
-      if (!r.ok || !res.lettre) throw new Error(res.erreur || "Aperçu indisponible");
+      if (!r.ok || !res.lettre) throw new Error(res.erreur || "apercu");
       rendre(res.lettre);
       derniereErreurs = res.erreurs || [];
-      manque.textContent = derniereErreurs.length ? `À compléter : ${derniereErreurs.join(" · ")}` : "";
+      manque.textContent = derniereErreurs.length ? T("À compléter : {liste}", { liste: derniereErreurs.join(" · ") }) : "";
     } catch (e) {
-      if (n === numero) manque.textContent = "Aperçu momentanément indisponible. Réessayez dans un instant.";
+      if (n === numero) manque.textContent = T("Aperçu momentanément indisponible. Réessayez dans un instant.");
     }
   }
+  function langueLettre() { return form.querySelector("[name=_langue_lettre]:checked")?.value || ""; }
   const planifier = () => { clearTimeout(minuterie); minuterie = setTimeout(apercu, 350); };
   form.addEventListener("input", () => { conditions(); planifier(); });
   form.addEventListener("change", () => { conditions(); planifier(); });
@@ -106,7 +110,7 @@
     const manuel = document.createElement("button");
     manuel.type = "button";
     manuel.className = "lien";
-    manuel.textContent = "Je saisis l'adresse moi-même";
+    manuel.textContent = T("Je saisis l'adresse moi-même");
     org.insertBefore(manuel, carte);
 
     const montrerDetails = (oui) => { for (const d of details) d.hidden = !oui; manuel.hidden = oui || !auto; };
@@ -116,12 +120,12 @@
       const lignes = [el("org_service")?.value, el("org_adresse")?.value,
         `${el("org_cp")?.value || ""} ${el("org_ville")?.value || ""}`.trim()].filter(Boolean);
       const note = source === "resiliation"
-        ? "Adresse du service résiliation. Vérifiez-la sur votre facture ou votre contrat."
+        ? T("Adresse du service résiliation. Vérifiez-la sur votre facture ou votre contrat.")
         : source === "siege"
-          ? "Siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une adresse de résiliation différente, utilisez plutôt celle-ci."
+          ? T("Siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une adresse de résiliation différente, utilisez plutôt celle-ci.")
           : "";
       carte.innerHTML = `<div><b>📍 ${esc(champ.value)}</b><br>${lignes.map(esc).join("<br>")}</div>`
-        + (note ? `<p>${esc(note)}</p>` : "") + `<button type="button" class="lien">Modifier l'adresse</button>`;
+        + (note ? `<p>${esc(note)}</p>` : "") + `<button type="button" class="lien">${esc(T("Modifier l'adresse"))}</button>`;
       carte.hidden = false;
       manuel.hidden = true;
       carte.querySelector("button").addEventListener("click", () => { carte.hidden = true; montrerDetails(true); el("org_adresse")?.focus(); });
@@ -141,7 +145,7 @@
       if (!resultats.length) { fermerListe(); return; }
       liste.innerHTML = resultats.map((r, i) => `<li role="option" id="sug-${i}" class="${i === actif ? "actif" : ""}" aria-selected="${i === actif}">
         <b>${esc(r.nom)}</b><span>${esc([r.service, r.adresse, `${r.cp} ${r.ville}`].filter(Boolean).join(", "))}</span>
-        <em class="${r.source}">${r.source === "resiliation" ? "adresse de résiliation" : "siège social"}</em></li>`).join("");
+        <em class="${r.source}">${esc(r.source === "resiliation" ? T("adresse de résiliation") : T("siège social"))}</em></li>`).join("");
       liste.hidden = false;
       champ.setAttribute("aria-expanded", "true");
       liste.querySelectorAll("li").forEach((li, i) => li.addEventListener("mousedown", (e) => { e.preventDefault(); choisir(resultats[i]); }));
@@ -152,7 +156,7 @@
       const n = ++requete;
       if (q.length < 2) { resultats = []; rendreListe(); return; }
       try {
-        const r = await fetch(`/api/organismes?q=${encodeURIComponent(q)}`);
+        const r = await fetch(`/api/organismes?pays=${pays}&q=${encodeURIComponent(q)}`);
         const res = await r.json();
         if (n !== requete) return;
         resultats = res.resultats || [];
@@ -201,16 +205,16 @@
   modale.hidden = true;
   modale.innerHTML = `
     <form class="modale-boite" novalidate>
-      <button type="button" class="modale-x" aria-label="Fermer">×</button>
-      <h2>Recevoir ma lettre complète</h2>
-      <p>Votre lettre en PDF, prête à imprimer, avec tous les textes de loi. Le lien de téléchargement vous est aussi envoyé par e-mail.</p>
-      <label for="m-email">Votre adresse e-mail</label>
-      <input id="m-email" type="email" autocomplete="email" required placeholder="vous@exemple.fr">
+      <button type="button" class="modale-x" aria-label="${esc(T("Fermer"))}">×</button>
+      <h2>${esc(T("Recevoir ma lettre complète"))}</h2>
+      <p>${esc(T("Votre lettre en PDF, prête à imprimer, avec tous les textes de loi. Le lien de téléchargement vous est aussi envoyé par e-mail."))}</p>
+      <label for="m-email">${esc(T("Votre adresse e-mail"))}</label>
+      <input id="m-email" type="email" autocomplete="email" required placeholder="${esc(T("vous@exemple.fr"))}">
       <label class="modale-accord"><input type="checkbox" id="m-accord">
-        <span>J'accepte les <a href="/cgv.html" target="_blank">conditions générales de vente</a> et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.</span></label>
+        <span>${esc(T("J'accepte les conditions générales de vente et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.")).replace(esc(T("conditions générales de vente")), `<a href="/${zone.dataset.dossier}/cgv.html" target="_blank">${esc(T("conditions générales de vente"))}</a>`)}</span></label>
       <p class="modale-erreur" role="alert"></p>
-      <button class="btn" type="submit">Payer ${esc(prix)} par carte</button>
-      <p class="petit">Paiement sécurisé sur la page de SumUp. Nous ne voyons jamais vos coordonnées bancaires.</p>
+      <button class="btn" type="submit">${esc(T("Payer {prix} par carte", { prix }))}</button>
+      <p class="petit">${esc(T("Paiement sécurisé sur la page de SumUp. Nous ne voyons jamais vos coordonnées bancaires."))}</p>
     </form>`;
   document.body.appendChild(modale);
   const erreur = modale.querySelector(".modale-erreur");
@@ -239,18 +243,18 @@
     e.preventDefault();
     const email = modale.querySelector("#m-email").value.trim();
     const accord = modale.querySelector("#m-accord").checked;
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { erreur.textContent = "Indiquez une adresse e-mail valide."; return; }
-    if (!accord) { erreur.textContent = "Cochez la case pour continuer."; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { erreur.textContent = T("Indiquez une adresse e-mail valide."); return; }
+    if (!accord) { erreur.textContent = T("Cochez la case pour continuer."); return; }
     const bouton = modale.querySelector("button[type=submit]");
     bouton.disabled = true;
     erreur.textContent = "";
     try {
       const r = await fetch("/api/acheter", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ type, donnees: lire(), email, accord }),
+        body: JSON.stringify({ type, donnees: lire(), email, accord, langue, langue_lettre: langueLettre() }),
       });
       const res = await r.json().catch(() => ({}));
-      if (!r.ok || !res.url) throw new Error(res.erreur || "Le paiement est momentanément indisponible. Réessayez dans quelques minutes.");
+      if (!r.ok || !res.url) throw new Error(res.erreur || T("Le paiement est momentanément indisponible. Réessayez dans quelques minutes."));
       location.href = res.url;
     } catch (err) {
       erreur.textContent = err.message;
