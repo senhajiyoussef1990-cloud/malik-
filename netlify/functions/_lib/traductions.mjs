@@ -558,7 +558,7 @@ const D = {
   "Réessayer": ["Opnieuw proberen","Try again"],
   "Vos informations sont restées enregistrées dans ce navigateur.": ["Je gegevens zijn in deze browser bewaard gebleven.","Your information is still saved in this browser."],
   "Cela prend en général quelques secondes.": ["Dat duurt meestal enkele seconden.","This usually takes a few seconds."],
-  "Votre paiement n'est pas encore confirmé. Si vous avez payé, la confirmation arrive en général en quelques minutes : actualisez cette page. Vous recevrez aussi le lien par e-mail.": ["Je betaling is nog niet bevestigd. Heb je betaald, dan komt de bevestiging meestal binnen enkele minuten: vernieuw deze pagina. Je krijgt de link ook per e-mail.","Your payment is not confirmed yet. If you have paid, confirmation usually arrives within a few minutes: refresh this page. You will also receive the link by e-mail."],
+  "Votre paiement n'est pas encore confirmé. Si vous avez payé, la confirmation arrive en général en quelques minutes : actualisez cette page. Vous recevrez aussi le lien par e-mail. Pensez à vérifier vos courriers indésirables (spam).": ["Je betaling is nog niet bevestigd. Heb je betaald, dan komt de bevestiging meestal binnen enkele minuten: vernieuw deze pagina. Je krijgt de link ook per e-mail. Kijk ook in je map met ongewenste e-mail (spam).","Your payment is not confirmed yet. If you have paid, confirmation usually arrives within a few minutes: refresh this page. You will also receive the link by e-mail. Remember to check your spam folder."],
   "France": ["Frankrijk","France"],
   "Belgique": ["België","Belgium"],
   "Lettres de résiliation personnalisées pour la France": ["Gepersonaliseerde opzegbrieven voor Frankrijk","Personalised cancellation letters for France"],
@@ -773,6 +773,7 @@ const D = {
   "Envoyez-la en recommandé, ou laissez-nous l'envoyer par e-mail à l'entreprise pour {prix}, avec preuve d'envoi.": ["Verstuur hem aangetekend, of laat ons hem voor {prix} per e-mail naar het bedrijf sturen, met verzendbewijs.","Send it by registered post, or let us email it to the company for {prix}, with proof of sending."],
   "On l'envoie pour vous par e-mail — {prix}": ["Wij versturen hem per e-mail — {prix}","We email it for you — {prix}"],
   "Envoi à l'entreprise en votre nom, avec preuve d'envoi": ["Naar het bedrijf, in uw naam, met verzendbewijs","Sent to the company in your name, with proof of sending"],
+  "Vous ne trouvez pas l'e-mail ? Regardez dans vos courriers indésirables (spam) et marquez-le comme « non indésirable ».": ["Geen e-mail ontvangen? Kijk in je map met ongewenste e-mail (spam) en markeer het bericht als « geen spam ».","Can't find the email? Check your spam folder and mark it as \"not spam\"."],
 };
 
 export const TRADUCTIONS = { nl: {}, en: {} };

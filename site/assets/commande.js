@@ -35,6 +35,7 @@
         <p>${esc(T("Votre lettre « {titre} » est prête.", { titre: res.titre }))}</p>
         <p><a class="btn" href="${esc(res.lien)}">${esc(T("Télécharger ma lettre (PDF)"))}</a></p>
         <p>${esc(res.email_envoye ? T("Le lien vous a aussi été envoyé à {email}.", { email: res.email }) : T("Conservez cette page dans vos favoris : le lien reste valable 30 jours."))}</p>
+        ${res.email_envoye ? `<p class="petit">${esc(T("Vous ne trouvez pas l'e-mail ? Regardez dans vos courriers indésirables (spam) et marquez-le comme « non indésirable »."))}</p>` : ""}
         <h2>${esc(T("Et maintenant ?"))}</h2>
         <ol class="suite">
           <li>${esc(T("Relisez la lettre, imprimez-la et signez-la."))}</li>
@@ -54,7 +55,7 @@
       zone.innerHTML = `<p>${esc(T("Vérification de votre paiement…"))} <span class="roue"></span></p><p class="petit">${esc(T("Cela prend en général quelques secondes."))}</p>`;
       setTimeout(verifier, essais < 10 ? 2000 : 5000);
     } else {
-      zone.innerHTML = `<p>${esc(T("Votre paiement n'est pas encore confirmé. Si vous avez payé, la confirmation arrive en général en quelques minutes : actualisez cette page. Vous recevrez aussi le lien par e-mail."))}</p>`;
+      zone.innerHTML = `<p>${esc(T("Votre paiement n'est pas encore confirmé. Si vous avez payé, la confirmation arrive en général en quelques minutes : actualisez cette page. Vous recevrez aussi le lien par e-mail. Pensez à vérifier vos courriers indésirables (spam)."))}</p>`;
     }
   }
   function afficherEnvoi(res) {
@@ -73,6 +74,7 @@
       ${etat}
       ${e.numero ? `<p class="petit">${esc(T("Numéro d'envoi : {numero}", { numero: e.numero }))}</p>` : ""}
       ${res.email_envoye ? `<p>${esc(T("La preuve d'envoi et la lettre en PDF vous ont été envoyées à {email}.", { email: res.email }))}</p>` : ""}
+      ${res.email_envoye ? `<p class="petit">${esc(T("Vous ne trouvez pas l'e-mail ? Regardez dans vos courriers indésirables (spam) et marquez-le comme « non indésirable »."))}</p>` : ""}
       <p><a class="btn btn-second" href="${esc(res.lien)}">${esc(T("Télécharger la lettre envoyée (PDF)"))}</a></p>
       <h2>${esc(T("Et maintenant ?"))}</h2>
       <ol class="suite">
