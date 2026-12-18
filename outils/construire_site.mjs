@@ -157,6 +157,13 @@ ${corps}
 </footer>
 <script>
 document.getElementById("annee").textContent = new Date().getFullYear();
+// Mesure d'audience sans cookie : la page vue et le site d'où vient le visiteur, rien d'autre
+try {
+  if (!navigator.webdriver && location.hostname !== "localhost") {
+    var src = ""; try { var h = new URL(document.referrer).hostname; if (h !== location.hostname) src = h; } catch (x) {}
+    navigator.sendBeacon("/api/stat", JSON.stringify({ e: "vue", p: location.pathname, s: src }));
+  }
+} catch (x) {}
 // Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
 document.addEventListener("click", function (e) {
   var b = e.target.closest && e.target.closest("[data-choisir-pays]");
@@ -532,7 +539,8 @@ function pagesLegales(lg) {
     + h("Lecture de votre facture") + p("Si vous utilisez « Remplir avec ma facture », la photo ou le PDF est transmis à Anthropic, qui fournit l'intelligence artificielle Claude, uniquement pour en extraire les informations utiles à votre lettre. Le document n'est pas enregistré sur nos serveurs et Anthropic ne l'utilise pas pour entraîner ses modèles. Votre adresse IP n'est conservée que sous forme d'empreinte irréversible, deux jours au plus, pour limiter les abus.")
     + h("Envoi par e-mail") + p("Si vous choisissez l'envoi par e-mail, votre lettre (avec les informations qu'elle contient) et votre adresse e-mail sont transmises à l'entreprise destinataire, à l'adresse que vous indiquez, pour qu'elle puisse vous répondre.")
     + h("Vos droits") + p("Vous pouvez demander l'accès, la rectification ou l'effacement de vos données en écrivant à {email}. Vous pouvez aussi saisir l'Autorité de protection des données (autoriteprotectiondonnees.be) ou, si vous résidez en France, la CNIL (cnil.fr).", { email: e.email })
-    + p("Ce site n'utilise pas de cookies publicitaires ni de traceurs."));
+    + h("Mesure d'audience") + p("Pour savoir quelles pages sont utiles, nous comptons les pages vues et le site d'où vient le visiteur (par exemple google.com), sans cookie, sans adresse IP et sans rien qui permette de vous reconnaître. Ces comptages sont effacés après 90 jours.")
+    + p("Ce site n'utilise aucun cookie ni traceur publicitaire."));
 }
 
 // ---------------------------------------------------------------- construction

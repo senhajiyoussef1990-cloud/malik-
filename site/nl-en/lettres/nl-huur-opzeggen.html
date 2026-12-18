@@ -129,6 +129,13 @@
 </footer>
 <script>
 document.getElementById("annee").textContent = new Date().getFullYear();
+// Mesure d'audience sans cookie : la page vue et le site d'où vient le visiteur, rien d'autre
+try {
+  if (!navigator.webdriver && location.hostname !== "localhost") {
+    var src = ""; try { var h = new URL(document.referrer).hostname; if (h !== location.hostname) src = h; } catch (x) {}
+    navigator.sendBeacon("/api/stat", JSON.stringify({ e: "vue", p: location.pathname, s: src }));
+  }
+} catch (x) {}
 // Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
 document.addEventListener("click", function (e) {
   var b = e.target.closest && e.target.closest("[data-choisir-pays]");

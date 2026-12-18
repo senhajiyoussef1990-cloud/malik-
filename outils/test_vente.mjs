@@ -470,6 +470,32 @@ await etape("pas plus de 6 lectures par heure pour un même visiteur", async () 
   assert.ok(!cles.some((k) => k.includes(ip)), "l'adresse IP n'est pas stockée en clair");
 });
 
+console.log("Mesure d'audience :");
+await etape("statistiques : comptage sans donnée personnelle, accès protégé par mot de passe", async () => {
+  const { default: stat } = await import("../netlify/functions/stat.mjs");
+  const { default: stats } = await import("../netlify/functions/stats.mjs");
+  const { magasin } = await import("../netlify/functions/_lib/stockage.mjs");
+  const envoyer = (corps) => stat(new Request(B + "/api/stat", { method: "POST", body: JSON.stringify(corps) }));
+  assert.equal((await envoyer({ e: "vue", p: "/be-fr/lettres/be-telecom.html", s: "www.google.com" })).status, 204);
+  await envoyer({ e: "vue", p: "/", s: "" });
+  await envoyer({ e: "remplissage", p: "/be-fr/lettres/be-telecom.html" });
+  await envoyer({ e: "inconnu", p: "/" });                       // ignoré
+  await envoyer({ e: "paiement", p: "/x" });                     // seul le serveur compte les paiements
+  await envoyer({ e: "vue", p: "javascript:alert(1)", s: "<b>" }); // compté, mais sans les valeurs suspectes
+  assert.equal((await stat(new Request(B + "/api/stat", { method: "POST", body: "x".repeat(700) }))).status, 413);
+  const brut = await Promise.all((await magasin("stats").list()).blobs.map(async (b) => JSON.parse(await magasin("stats").get(b.key))));
+  assert.ok(brut.every((v) => Object.keys(v).join() === "e,p,s"), "rien d'autre que l'événement, la page et le site d'origine");
+  const demander = (cle) => stats(new Request(B + "/api/stats", { headers: { Authorization: `Bearer ${cle}` } }));
+  delete process.env.STATS_CLE;
+  assert.equal((await demander("")).status, 401, "fermé tant qu'aucun mot de passe n'est défini");
+  process.env.STATS_CLE = "un-mot-de-passe-long";
+  assert.equal((await demander("faux")).status, 401);
+  const d = await (await demander("un-mot-de-passe-long")).json();
+  assert.ok(d.total.vue >= 3 && d.total.remplissage === 1, JSON.stringify(d.total));
+  assert.ok(d.total.paiement >= 1, "le paiement de la commande de test est compté");
+  assert.deepEqual(d.sources, [["www.google.com", 1]]);
+});
+
 console.log("Données personnelles :");
 await etape("purge : commandes payées effacées après 30 jours, impayées après 2 jours", async () => {
   const store = commandes();
@@ -481,6 +507,9 @@ await etape("purge : commandes payées effacées après 30 jours, impayées apr�
   assert.equal((await store.list()).blobs.length, 0);
   const { magasin } = await import("../netlify/functions/_lib/stockage.mjs");
   assert.equal((await magasin("limites").list()).blobs.length, 0, "compteurs de lecture de factures effacés");
+  assert.ok((await magasin("stats").list()).blobs.length > 0, "statistiques gardées 90 jours");
+  await purger(Date.now() + 91 * 86400000);
+  assert.equal((await magasin("stats").list()).blobs.length, 0, "statistiques effacées après 90 jours");
 });
 
 console.log(`\n${ok} vérifications réussies.`);

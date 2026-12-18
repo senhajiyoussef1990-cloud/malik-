@@ -347,6 +347,16 @@
   modale.addEventListener("click", (e) => { if (e.target === modale) fermer(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") fermer(); });
 
+  // Mesure d'audience sans cookie : début du remplissage et clic sur « acheter », une fois par page
+  const deja = new Set();
+  const stat = (e) => {
+    if (deja.has(e) || navigator.webdriver || location.hostname === "localhost") return;
+    deja.add(e);
+    try { navigator.sendBeacon("/api/stat", JSON.stringify({ e, p: location.pathname })); } catch {}
+  };
+  form.addEventListener("input", () => stat("remplissage"));
+  btnAchat.addEventListener("click", () => stat("achat"));
+
   btnAchat.addEventListener("click", async () => {
     clearTimeout(minuterie);
     await apercu();

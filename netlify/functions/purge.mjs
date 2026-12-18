@@ -4,6 +4,7 @@
 // - compteurs anti-abus de la lecture de factures : effacés après 2 jours
 // La preuve de paiement (montant, date, référence) reste dans votre espace SumUp.
 import { commandes, CONSERVATION_JOURS, magasin } from "./_lib/stockage.mjs";
+import { STATS_JOURS } from "./_lib/stats.mjs";
 
 export async function purger(maintenant = Date.now()) {
   const store = commandes();
@@ -23,6 +24,12 @@ export async function purger(maintenant = Date.now()) {
   const hier = new Date(maintenant - 86400000).toISOString().slice(0, 10);
   for (const { key } of (await limites.list()).blobs) {
     if (key.slice(0, 10) < hier) await limites.delete(key);
+  }
+  // mesure d'audience (anonyme) : gardée STATS_JOURS jours
+  const stats = magasin("stats");
+  const limite = new Date(maintenant - STATS_JOURS * 86400000).toISOString().slice(0, 10);
+  for (const { key } of (await stats.list()).blobs) {
+    if (key.slice(0, 10) < limite) await stats.delete(key);
   }
   return effacees;
 }

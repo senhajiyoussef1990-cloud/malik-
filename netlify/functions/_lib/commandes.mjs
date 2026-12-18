@@ -1,6 +1,7 @@
 // Logique commune : vérifier une commande auprès de SumUp, envoyer la lettre à l'entreprise si le client
 // l'a demandé, et prévenir le client (une seule fois).
 import { envoyerAEntreprise, envoyerLivraison, envoyerPreuve } from "./email.mjs";
+import { noter } from "./stats.mjs";
 import { PAR_ID, rediger, t } from "./modeles.mjs";
 import { lettreEnPdf } from "./pdf.mjs";
 import { commandes } from "./stockage.mjs";
@@ -30,6 +31,7 @@ export async function verifierEtLivrer(ref, site) {
     cmd.payee_le = new Date().toISOString();
     cmd.transaction = paiement.transaction_code || paiement.transactions?.[0]?.transaction_code || null;
     await store.setJSON(ref, cmd);
+    try { await noter("paiement", `/${cmd.type}`); } catch { /* la mesure d'audience ne bloque jamais une vente */ }
   }
   if (cmd.envoi === "email" && !cmd.envoi_echec && !cmd.email_envoye) await envoyerParEmail(ref, cmd, site, store);
   if (!cmd.email_envoye && !(cmd.envoi === "email" && !cmd.envoi_echec)) {

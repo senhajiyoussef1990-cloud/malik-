@@ -521,7 +521,6 @@ const D = {
   "Hébergement : Netlify. Paiement : SumUp. Envoi de l'e-mail de livraison : Resend.": ["Hosting: Netlify. Betaling: SumUp. Verzending van de leveringsmail: Resend.","Hosting: Netlify. Payment: SumUp. Delivery e-mail: Resend."],
   "Vos droits": ["Je rechten","Your rights"],
   "Vous pouvez demander l'accès, la rectification ou l'effacement de vos données en écrivant à {email}. Vous pouvez aussi saisir l'Autorité de protection des données (autoriteprotectiondonnees.be) ou, si vous résidez en France, la CNIL (cnil.fr).": ["Je kunt inzage, verbetering of wissing van je gegevens vragen door te schrijven naar {email}. Je kunt ook terecht bij de Gegevensbeschermingsautoriteit (gegevensbeschermingsautoriteit.be) of, als je in Frankrijk woont, bij de CNIL (cnil.fr).","You can request access to, correction or deletion of your data by writing to {email}. You can also contact the Belgian Data Protection Authority (dataprotectionauthority.be) or, if you live in France, the CNIL (cnil.fr)."],
-  "Ce site n'utilise pas de cookies publicitaires ni de traceurs.": ["Deze website gebruikt geen advertentiecookies of trackers.","This website uses no advertising cookies or trackers."],
   "La suite de la lettre (articles de loi, délais, demandes précises) apparaît en clair dans la version complète.": ["De rest van de brief (wetsartikelen, termijnen, precieze vragen) staat leesbaar in de volledige versie.","The rest of the letter (legal articles, deadlines, specific requests) is shown in full in the complete version."],
   "Bon à savoir": ["Goed om te weten","Good to know"],
   "Attention": ["Let op","Warning"],
@@ -750,6 +749,9 @@ const D = {
   "{nom} : lettre de résiliation prête en 2 minutes": ["{nom} opzeggen: brief klaar in 2 minuten","Cancel {nom}: letter ready in 2 minutes"],
   "Voir un exemple de lettre complète (PDF)": ["Bekijk een voorbeeld van een volledige brief (pdf)","See an example of a complete letter (PDF)"],
   "{marque} est un service de {societe}, BCE {bce}, {adresse}.": ["{marque} is een dienst van {societe}, KBO {bce}, {adresse}.","{marque} is a service of {societe}, company no. {bce}, {adresse}."],
+  "Mesure d'audience": ["Bezoekersmeting","Audience measurement"],
+  "Pour savoir quelles pages sont utiles, nous comptons les pages vues et le site d'où vient le visiteur (par exemple google.com), sans cookie, sans adresse IP et sans rien qui permette de vous reconnaître. Ces comptages sont effacés après 90 jours.": ["Om te weten welke pagina's nuttig zijn, tellen we de bekeken pagina's en de site waarvandaan de bezoeker komt (bijvoorbeeld google.com), zonder cookies, zonder IP-adres en zonder iets waarmee je herkend kunt worden. Deze tellingen worden na 90 dagen gewist.","To know which pages are useful, we count page views and the site visitors come from (for example google.com), without cookies, without IP addresses and without anything that could identify you. These counts are deleted after 90 days."],
+  "Ce site n'utilise aucun cookie ni traceur publicitaire.": ["Deze site gebruikt geen cookies en geen advertentietrackers.","This site uses no cookies and no advertising trackers."],
 };
 
 export const TRADUCTIONS = { nl: {}, en: {} };
