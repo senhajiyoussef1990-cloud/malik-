@@ -85,7 +85,7 @@ ARTICLES = [
 <p>Notez chaque dépense au fil du mois, puis comparez le prévu et le réel en fin de mois. Vous verrez immédiatement où ajuster. Après deux ou trois mois, votre budget deviendra naturel.</p>
 <h2>Le petit plus : traquez vos abonnements</h2>
 <p>Streaming, applications, salle de sport inutilisée… Listez tous vos prélèvements et demandez-vous pour chacun : « Est-ce que je l'utilise vraiment ? » C'est souvent 30 à 50 € récupérés par mois.</p>
-""" + encart("planner-budget", "Notre <strong>Planner Budget</strong> contient toutes ces pages prêtes à imprimer : budget prévu / réel, suivi des dépenses, défi épargne en 100 cases, suivi des dettes, abonnements et bilan annuel.", "Planner Budget — 4,90 €"),
+""" + encart("planner-budget", "Le <strong>Planner Budget</strong> (39 pages) reprend cette méthode pas à pas. Il contient un exemple de budget entièrement rempli, 12 mois datés avec budget et suivi des dépenses, les défis des 100 cases, des 52 semaines et des 30 jours sans dépense, ainsi que des pages pour l'épargne par projet, les dettes, les abonnements et le patrimoine.", "Planner Budget — 4,90 €"),
     },
     {
         "fichier": "planifier-ses-repas-semaine.html",
@@ -109,7 +109,7 @@ ARTICLES = [
 <p>Rangez votre liste par rayon (fruits et légumes, frais, épicerie…) : vous traverserez le magasin une seule fois, sans oublier d'article ni tomber dans les promotions inutiles.</p>
 <h2>Étape 4 : le batch cooking</h2>
 <p>Une heure le dimanche suffit pour éplucher les légumes, cuire les féculents et préparer deux sauces. En semaine, il ne reste qu'à assembler.</p>
-""" + encart("planner-repas", "Le <strong>Planner Repas &amp; Courses</strong> réunit le menu de la semaine, la liste de courses par rayon, les fiches recettes et l'inventaire frigo et congélateur.", "Planner Repas — 3,90 €"),
+""" + encart("planner-repas", "Le <strong>Planner Repas &amp; Courses</strong> (24 pages) contient 4 semaines de menus déjà remplis, 50 idées de repas rapides, 8 recettes de base, le calendrier des fruits et légumes de saison, un guide de conservation, ainsi que les menus, listes de courses et inventaires à remplir.", "Planner Repas — 3,90 €"),
     },
     {
         "fichier": "tenir-ses-bonnes-resolutions.html",
@@ -135,7 +135,7 @@ ARTICLES = [
 <p>Une habitude a plus de sens quand elle sert un objectif clair. Découpez chaque objectif en étapes concrètes avec une date, anticipez les obstacles et prévoyez une récompense.</p>
 <h2>Et si je rate un jour ?</h2>
 <p>Ce n'est pas grave. La règle d'or : <strong>ne jamais rater deux fois de suite</strong>. Un jour manqué est un accident ; deux jours, c'est le début d'une nouvelle (mauvaise) habitude.</p>
-""" + encart("planner-habitudes", "Le <strong>Planner Habitudes &amp; Objectifs</strong> contient le suivi d'habitudes sur 31 jours, les objectifs par domaine de vie, un plan d'action, l'année en humeurs et le suivi lecture, eau et sommeil.", "Planner Habitudes — 4,90 €"),
+""" + encart("planner-habitudes", "Le <strong>Planner Habitudes &amp; Objectifs</strong> (27 pages) contient un guide complet, 50 idées d'habitudes, la roue de la vie, 12 suivis d'habitudes mensuels datés, des défis de 30 jours, une revue hebdomadaire et un journal de gratitude.", "Planner Habitudes — 4,90 €"),
     },
 ]
 

@@ -11,6 +11,8 @@ et l'argent arrive sur votre compte Gumroad (virement automatique vers votre ban
 | `site/` | Le site internet (HTML/CSS), publié tel quel sur Netlify |
 | `site/assets/config.js` | **Le seul fichier à modifier** : vos liens Gumroad |
 | `outils/generer_planners.py` | Crée les 5 PDF à vendre dans `produits/pdf/` (non publiés) |
+| `outils/planners/` | Contenu et mise en page de chaque planner |
+| `outils/generer_apercus.sh` | Crée les images d'aperçu du site |
 | `outils/construire_pages.py` | Crée le blog, les pages légales et le sitemap |
 
 > ⚠️ Le dépôt GitHub est public : les PDF payants **ne sont pas** enregistrés dans git
@@ -20,15 +22,19 @@ et l'argent arrive sur votre compte Gumroad (virement automatique vers votre ban
 
 ## Produits et prix
 
-| Produit | Fichier | Prix |
-|---|---|---|
-| Pack complet (30 pages) | `pack-complet.pdf` | 12,90 € |
-| Agenda 2027 (15 pages) | `agenda-2027.pdf` | 6,90 € |
-| Planner Budget (6 pages) | `planner-budget.pdf` | 4,90 € |
-| Habitudes & Objectifs (5 pages) | `planner-habitudes.pdf` | 4,90 € |
-| Repas & Courses (4 pages) | `planner-repas.pdf` | 3,90 € |
+| Produit | Fichier | Pages | Prix |
+|---|---|---|---|
+| Pack complet (les 4 réunis) | `pack-complet.pdf` | 172 | 12,90 € |
+| Agenda 2027 — 53 semaines datées, 12 mois, bilans | `agenda-2027.pdf` | 88 | 6,90 € |
+| Planner Budget — guide, exemple rempli, 12 mois, défis | `planner-budget.pdf` | 39 | 4,90 € |
+| Habitudes & Objectifs — guide, 50 idées, 12 suivis datés | `planner-habitudes.pdf` | 27 | 4,90 € |
+| Repas & Courses — menus remplis, recettes, saisons | `planner-repas.pdf` | 24 | 3,90 € |
 
-Échantillon gratuit (téléchargeable directement sur le site) : `site/gratuit/echantillon-gratuit.pdf`.
+Tous les PDF ont un sommaire cliquable (et des signets) pour une utilisation sur tablette.
+Échantillon gratuit (4 vraies pages, téléchargeable sur le site) : `site/gratuit/echantillon-gratuit.pdf`.
+
+**Régénérer :** `python3 outils/generer_planners.py` puis `bash outils/generer_apercus.sh`
+(images du site). Le contenu (textes, menus, recettes) est dans `outils/planners/`.
 
 ## Mise en route (≈ 1 heure, une seule fois)
 
@@ -55,4 +61,4 @@ et l'argent arrive sur votre compte Gumroad (virement automatique vers votre ban
 - **Blog** : chaque article répond à une recherche Google. Ajoutez-en dans `ARTICLES`
   (`outils/construire_pages.py`).
 - **Chaque automne** : générez l'agenda de l'année suivante en changeant `ANNEE` dans
-  `outils/generer_planners.py`.
+  `outils/planners/base.py`.
