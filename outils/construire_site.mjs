@@ -8,8 +8,9 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
-  LANGUES, MAJ_JURIDIQUE, MARQUE, modelesDu, PAYS, PRIX_ENVOI_EMAIL, PRIX_LETTRE, t,
+  LANGUES, MAJ_JURIDIQUE, MARQUE, MODELES, modelesDu, PAYS, PRIX_ENVOI_EMAIL, PRIX_LETTRE, t,
 } from "../netlify/functions/_lib/modeles.mjs";
+import { ENTREPRISES } from "../netlify/functions/_lib/entreprises.mjs";
 
 const ICI = dirname(fileURLToPath(import.meta.url));
 const RACINE = join(ICI, "..", "site");
@@ -74,6 +75,9 @@ const PAYS_DE = {};
 const COMBINAISONS = Object.entries(PAYS).flatMap(([pays, p]) => p.langues.map((langue) => ({ pays, langue, dossier: `${pays}-${langue}` })));
 for (const p of Object.keys(PAYS)) for (const m of modelesDu(p)) PAYS_DE[m.id] = p;
 /** Accueil d'une langue : /, /nl/, /en/ */
+const lienEntreprise = (pays, lg, id) => `/${pays}-${lg}/resilier/${id}.html`;
+const entreprisesDe = (pays, lettre) => ENTREPRISES.filter((e) => e.pays === pays && (!lettre || e.lettre === lettre));
+
 const accueilDe = (lg) => (lg === "fr" ? "/" : `/${lg}/`);
 /** Pays proposé par défaut tant que le visiteur n'a rien choisi. */
 const paysParDefaut = (lg) => (lg === "nl" ? "nl" : "fr");
@@ -284,6 +288,15 @@ function accueil(lg) {
     <ul class="garanties"><li>${esc(T("Belgique, France et Pays-Bas"))}</li><li>${esc(T("Textes de loi à jour"))}</li><li>${esc(T("Adresse trouvée automatiquement"))}</li><li>${esc(T("Données effacées après 30 jours"))}</li></ul>
   </div>
 </section>
+<section class="section entreprises" id="entreprises">
+  <div class="conteneur">
+    <h2>${esc(T("Lettre déjà remplie pour ces entreprises"))}</h2>
+    <div class="colonnes-entreprises">${Object.keys(PAYS).map((p) => `
+      <div><h3 class="categorie">${drapeau(p)} ${esc(T(PAYS[p].nom))}</h3>
+      <ul class="liste-entreprises">${entreprisesDe(p).map((x) => `<li><a href="${lienEntreprise(p, PAYS[p].langues.includes(lg) ? lg : PAYS[p].langues[0], x.id)}">${esc(x.titre)}</a></li>`).join("")}</ul></div>`).join("")}
+    </div>
+  </div>
+</section>
 <section class="section nuit" id="comment">
   <div class="conteneur">
     <h2>${esc(T("Comment ça marche ?"))}</h2>
@@ -378,7 +391,7 @@ function formulaire(c, m) {
         </fieldset>`).join("");
 }
 
-function pageLettre(c, m) {
+function pageLettre(c, m, e = null) {
   const T = (s, v) => t(c.langue, s, v);
   const P = prix(c.langue);
   const PE = prix(c.langue, PRIX_ENVOI_EMAIL);
@@ -392,25 +405,41 @@ function pageLettre(c, m) {
     [T("Quelle adresse utiliser ?"), c.pays === "nl"
       ? T("Indiquez l'adresse qui figure sur votre contrat ou vos factures : c'est souvent une adresse « Postbus » réservée au service clients.")
       : T("Le site propose l'adresse de la société dès que vous tapez son nom. Si votre contrat ou vos factures indiquent une adresse précise pour les résiliations, utilisez plutôt celle-là.")]];
-  const alternatives = Object.fromEntries(PAYS[c.pays].langues.map((lg) => [lg, lienLettre(c.pays, lg, m.id)]));
+  if (e) faq.unshift([T("Où envoyer ma lettre pour {nom} ?", { nom: e.titre }), [e.nom, e.service, e.adresse, `${e.cp} ${e.ville}`].filter(Boolean).join(", ") + ". "
+    + (e.source === "resiliation" ? T("C'est l'adresse indiquée par l'entreprise pour les résiliations.") : T("C'est le siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une autre adresse pour les résiliations, utilisez plutôt celle-là."))]);
+  const lien = (lg) => (e ? lienEntreprise(c.pays, lg, e.id) : lienLettre(c.pays, lg, m.id));
+  const chemin = lien(c.langue);
+  const alternatives = Object.fromEntries(PAYS[c.pays].langues.map((lg) => [lg, lien(lg)]));
   const pays = { actuel: c.pays, ...Object.fromEntries(Object.keys(PAYS).map((p) => [p, p === c.pays ? null
     : (equivalent(m.id, p) ? lienLettre(p, c.langue, equivalent(m.id, p)) : null)])) };
   const textesJs = Object.fromEntries([...new Set(TEXTES_JS)].map((k) => [k, T(k)]));
-  ecrire(`${c.dossier}/lettres/${m.id}.html`, gabarit({
-    c, alternatives, pays, chemin: `/${c.dossier}/lettres/${m.id}.html`, jsonld: faqJsonLd(faq),
-    titre: `${T(m.titre)} — ${MARQUE}`,
-    description: T(m.page.intro).slice(0, 155),
+  const titreH1 = e ? T("Résilier {nom}", { nom: e.titre }) : T(m.titre);
+  const intro = e ? `${T("Votre lettre pour {nom}, avec l'adresse déjà remplie.", { nom: e.titre })} ${T(m.page.intro)}` : T(m.page.intro);
+  const autres = e ? entreprisesDe(c.pays, m.id).filter((x) => x.id !== e.id) : entreprisesDe(c.pays, m.id);
+  const blocEntreprises = autres.length ? `
+<section class="section entreprises">
+  <div class="conteneur">
+    <h2>${esc(e ? T("Autres entreprises") : T("Lettre déjà remplie pour ces entreprises"))}</h2>
+    <ul class="liste-entreprises">${autres.map((x) => `<li><a href="${lienEntreprise(c.pays, c.langue, x.id)}">${esc(T("Résilier {nom}", { nom: x.titre }))}</a></li>`).join("")}</ul>
+    ${e ? `<p><a href="${lienLettre(c.pays, c.langue, m.id)}">${esc(T("Autre entreprise : lettre à compléter"))}</a></p>` : ""}
+  </div>
+</section>` : "";
+  const entreprise = e ? esc(JSON.stringify({ organisme: e.nom, org_service: e.service, org_adresse: e.adresse, org_cp: e.cp, org_ville: e.ville, source: e.source })) : "";
+  ecrire(chemin.slice(1), gabarit({
+    c, alternatives, pays, chemin, jsonld: faqJsonLd(faq),
+    titre: e ? `${T("{nom} : lettre de résiliation prête en 2 minutes", { nom: e.titre })} — ${MARQUE}` : `${T(m.titre)} — ${MARQUE}`,
+    description: intro.slice(0, 155),
     scripts: `<script>window.TXT = ${JSON.stringify(textesJs).replace(/</g, "\\u003c")};</script>\n<script src="/assets/generateur.js" defer></script>`,
     corps: `
 <section class="titre-page">
   <div class="conteneur">
-    <p class="fil"><a href="${accueilDe(c.langue)}">${esc(T("Accueil"))}</a> › ${esc(T(m.categorie))} › ${drapeau(c.pays)} ${esc(T(PAYS[c.pays].nom))}</p>
-    <h1>${esc(T(m.titre))}</h1>
-    <p class="intro">${esc(T(m.page.intro))}</p>
+    <p class="fil"><a href="${accueilDe(c.langue)}">${esc(T("Accueil"))}</a> › ${e ? `<a href="${lienLettre(c.pays, c.langue, m.id)}">${esc(T(m.titre))}</a>` : esc(T(m.categorie))} › ${drapeau(c.pays)} ${esc(T(PAYS[c.pays].nom))}</p>
+    <h1>${esc(titreH1)}</h1>
+    <p class="intro">${esc(intro)}</p>
   </div>
 </section>
 <section class="section generateur-zone">
-  <div class="conteneur generateur" data-type="${m.id}" data-prix="${esc(P)}" data-prix-email="${m.email ? esc(PE) : ""}" data-langue="${c.langue}" data-pays="${c.pays}" data-dossier="${c.dossier}" data-accueil="${accueilDe(c.langue)}">
+  <div class="conteneur generateur" data-type="${m.id}" data-prix="${esc(P)}" data-prix-email="${m.email ? esc(PE) : ""}" data-langue="${c.langue}" data-pays="${c.pays}" data-dossier="${c.dossier}" data-accueil="${accueilDe(c.langue)}"${e ? ` data-entreprise="${entreprise}"` : ""}>
     <form class="formulaire" novalidate autocomplete="on">
       ${formulaire(c, m)}
       <p class="mention-champs"><span class="requis">*</span> ${esc(T("champs obligatoires"))}</p>
@@ -429,6 +458,7 @@ function pageLettre(c, m) {
     </aside>
   </div>
 </section>
+${blocEntreprises}
 <section class="section clair">
   <div class="etroit">
     <h2>${esc(T("Ce qu'il faut savoir"))}</h2>
@@ -496,7 +526,7 @@ function pagesLegales(lg) {
 
 // ---------------------------------------------------------------- construction
 
-for (const d of ["fr-fr", "fr-nl", "fr-en", "be-fr", "be-nl", "be-en", "nl", "en", "lettres"]) rmSync(join(RACINE, d), { recursive: true, force: true });
+for (const d of ["fr-fr", "fr-nl", "fr-en", "be-fr", "be-nl", "be-en", "nl-nl", "nl-fr", "nl-en", "nl", "en", "lettres"]) rmSync(join(RACINE, d), { recursive: true, force: true });
 for (const f of ["index.html", "commande.html", "cgv.html", "mentions-legales.html", "confidentialite.html"]) rmSync(join(RACINE, f), { force: true });
 
 const urls = [];
@@ -507,8 +537,10 @@ for (const lg of Object.keys(LANGUES)) {
 }
 for (const c of COMBINAISONS) {
   for (const m of modelesDu(c.pays)) pageLettre(c, m);
+  for (const e of entreprisesDe(c.pays)) pageLettre(c, MODELES.find((m) => m.id === e.lettre), e);
   pageCommande(c);
   urls.push(...modelesDu(c.pays).map((m) => lienLettre(c.pays, c.langue, m.id)));
+  urls.push(...entreprisesDe(c.pays).map((e) => lienEntreprise(c.pays, c.langue, e.id)));
 }
 
 ecrire("404.html", gabarit({

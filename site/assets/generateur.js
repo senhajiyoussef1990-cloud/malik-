@@ -210,9 +210,9 @@
     manuel.addEventListener("click", () => { fermerListe(); montrerDetails(true); el("org_adresse")?.focus(); });
 
     return {
-      init() {
+      init(source = "") {
         const rempli = el("org_cp")?.value && el("org_ville")?.value;
-        if (rempli && auto) { choisi = true; montrerDetails(false); afficherCarte(""); }
+        if (rempli && auto) { choisi = true; montrerDetails(false); afficherCarte(source); }
         else montrerDetails(!auto || Boolean(rempli));
       },
       // après la lecture d'une facture : on montre l'adresse trouvée, ou les champs à compléter
@@ -405,7 +405,13 @@
   });
 
   restaurer();
+  // Page d'une entreprise (« Résilier Proximus ») : le destinataire est déjà connu
+  let entreprise = null;
+  try { entreprise = JSON.parse(zone.dataset.entreprise || "null"); } catch {}
+  if (entreprise) {
+    for (const k of ["organisme", "org_service", "org_adresse", "org_cp", "org_ville"]) if (form.elements[k]) form.elements[k].value = entreprise[k] || "";
+  }
   conditions();
-  orgApi.init();
+  orgApi.init(entreprise?.source || "");
   apercu();
 })();

@@ -739,6 +739,15 @@ const D = {
   "{n} champs remplis à partir de votre document. Vérifiez-les (surlignés en jaune) et complétez le reste.": ["{n} velden ingevuld op basis van je document. Controleer ze (geel gemarkeerd) en vul de rest aan.", "{n} fields filled in from your document. Check them (highlighted in yellow) and complete the rest."],
   "Préparez votre lettre de résiliation en ligne. On l'envoie pour vous.": ["Maak je opzegbrief online. Wij versturen hem voor je.","Write your cancellation letter online. We send it for you."],
   "Abonnement, assurance, logement, achat : choisissez votre lettre ci-dessous et remplissez quelques champs. Téléchargez-la en PDF pour {prix}, ou nous l'envoyons par e-mail à l'entreprise, avec preuve d'envoi, pour {prixEmail}.": ["Abonnement, verzekering, huur, aankoop: kies hieronder je brief en vul een paar velden in. Download hem als pdf voor {prix}, of wij mailen hem naar het bedrijf, met verzendbewijs, voor {prixEmail}.","Subscription, insurance, housing, purchase: choose your letter below and fill in a few fields. Download it as a PDF for {prix}, or we email it to the company, with proof of sending, for {prixEmail}."],
+  "Où envoyer ma lettre pour {nom} ?": ["Waar stuur ik mijn brief voor {nom} naartoe?","Where do I send my letter for {nom}?"],
+  "C'est l'adresse indiquée par l'entreprise pour les résiliations.": ["Dit is het adres dat het bedrijf zelf opgeeft voor opzeggingen.","This is the address the company gives for cancellations."],
+  "C'est le siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une autre adresse pour les résiliations, utilisez plutôt celle-là.": ["Dit is de officiële maatschappelijke zetel van het bedrijf. Staat er op je contract of factuur een ander adres voor opzeggingen, gebruik dan dat adres.","This is the company's official registered office. If your contract or invoice gives a different address for cancellations, use that one instead."],
+  "Résilier {nom}": ["{nom} opzeggen","Cancel {nom}"],
+  "Votre lettre pour {nom}, avec l'adresse déjà remplie.": ["Je brief voor {nom}, met het adres al ingevuld.","Your letter for {nom}, with the address already filled in."],
+  "Autres entreprises": ["Andere bedrijven","Other companies"],
+  "Lettre déjà remplie pour ces entreprises": ["Brief al ingevuld voor deze bedrijven","Letter already filled in for these companies"],
+  "Autre entreprise : lettre à compléter": ["Ander bedrijf: brief om zelf in te vullen","Another company: letter to fill in yourself"],
+  "{nom} : lettre de résiliation prête en 2 minutes": ["{nom} opzeggen: brief klaar in 2 minuten","Cancel {nom}: letter ready in 2 minutes"],
 };
 
 export const TRADUCTIONS = { nl: {}, en: {} };
