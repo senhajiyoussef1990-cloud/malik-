@@ -15,14 +15,14 @@ const ICI = dirname(fileURLToPath(import.meta.url));
 const RACINE = join(ICI, "..", "site");
 
 // ---------------------------------------------------------------- À PERSONNALISER
-const SITE_URL = process.env.SITE_URL || "https://stopcontract.netlify.app";
+const SITE_URL = process.env.SITE_URL || "https://stopcontract.net";
 // ⚠️ À COMPLÉTER avant d'ouvrir le site
 const EDITEUR = {
   nom: "SYOR & CO SRL",
   bce: "0805.346.062",
   rpm: "RPM Bruxelles",
   adresse: "Boulevard Léopold II 27, 1080 Molenbeek-Saint-Jean, Belgique",
-  email: "[votre adresse e-mail de contact]",
+  email: "contact@stopcontract.net",
   tva: "BE 0805.346.062",
 };
 // ----------------------------------------------------------------

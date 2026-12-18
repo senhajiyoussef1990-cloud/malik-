@@ -73,7 +73,7 @@ faites-les relire (surtout le néerlandais des lettres belges) avant d'en faire 
    | `SUMUP_MERCHANT_CODE` | votre code marchand |
    | `RESEND_API_KEY` *(optionnel)* | clé Resend : lien de téléchargement par e-mail et option « envoi par e-mail » |
    | `ANTHROPIC_API_KEY` *(optionnel)* | clé Anthropic pour « Remplir avec ma facture » |
-   | `EMAIL_FROM` *(optionnel)* | ex. `StopContract <lettres@votre-domaine.com>` (domaine vérifié chez Resend) |
+   | `EMAIL_FROM` *(optionnel)* | ex. `StopContract <envoi@stopcontract.net>` (domaine vérifié chez Resend) |
 
    Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande
    (l'option « envoi par e-mail » est alors refusée avec un message clair).
