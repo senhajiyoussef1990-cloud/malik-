@@ -12,12 +12,11 @@ export const MARQUE = "Ma Lettre Prête";
 const SITE_URL = process.env.SITE_URL || "https://ma-lettre-prete.netlify.app";
 // ⚠️ À COMPLÉTER avant d'ouvrir le site (obligatoire en France)
 const EDITEUR = {
-  nom: "[Nom de la société] SRL",
-  statut: "Numéro d'entreprise (BCE) : [BE 0xxx.xxx.xxx] — RPM [ville du tribunal de l'entreprise]",
-  adresse: "Siège : [adresse du siège social, Belgique]",
+  nom: "SYOR & CO SRL",
+  statut: "Numéro d'entreprise (BCE) : 0805.346.062 — RPM Bruxelles",
+  adresse: "Siège : boulevard Léopold II 27, 1080 Molenbeek-Saint-Jean, Belgique",
   email: "[votre adresse e-mail de contact]",
-  // Prix affichés TVA comprise. Mention à faire confirmer par votre comptable.
-  tva: "TVA : [BE 0xxx.xxx.xxx] — prix TVA comprise",
+  tva: "TVA BE 0805.346.062 — prix TVA comprise",
 };
 // ----------------------------------------------------------------
 
