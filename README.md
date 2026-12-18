@@ -1,4 +1,4 @@
-# Ma Lettre Prête : générateur de lettres de résiliation
+# StopContract : générateur de lettres de résiliation
 
 Le visiteur choisit une lettre (box internet, assurance, mutuelle, préavis de logement…) et remplit
 un formulaire simple. Il voit un **aperçu gratuit** dont la suite est floutée, paie **1,49 €** par carte
@@ -72,7 +72,7 @@ faites-les relire (surtout le néerlandais des lettres belges) avant d'en faire 
    | `SUMUP_API_KEY` | votre clé API SumUp (secrète, ne la donnez à personne) |
    | `SUMUP_MERCHANT_CODE` | votre code marchand |
    | `RESEND_API_KEY` *(optionnel)* | clé Resend pour envoyer le lien par e-mail |
-   | `EMAIL_FROM` *(optionnel)* | ex. `Ma Lettre Prête <lettres@votre-domaine.fr>` (domaine vérifié chez Resend) |
+   | `EMAIL_FROM` *(optionnel)* | ex. `StopContract <lettres@votre-domaine.com>` (domaine vérifié chez Resend) |
 
    Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande.
 4. **Premier essai** : achetez une lettre avec votre propre carte, vérifiez le PDF, puis

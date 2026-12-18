@@ -15,8 +15,8 @@ const ICI = dirname(fileURLToPath(import.meta.url));
 const RACINE = join(ICI, "..", "site");
 
 // ---------------------------------------------------------------- À PERSONNALISER
-export const MARQUE = "Ma Lettre Prête";
-const SITE_URL = process.env.SITE_URL || "https://ma-lettre-prete.netlify.app";
+export const MARQUE = "StopContract";
+const SITE_URL = process.env.SITE_URL || "https://stopcontract.netlify.app";
 // ⚠️ À COMPLÉTER avant d'ouvrir le site
 const EDITEUR = {
   nom: "SYOR & CO SRL",
