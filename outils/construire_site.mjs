@@ -345,7 +345,7 @@ function accueil(lg) {
     <h2>${esc(T("Lettre déjà remplie pour ces entreprises"))}</h2>
     <div class="colonnes-entreprises">${Object.keys(PAYS).map((p) => `
       <div><h3 class="categorie">${drapeau(p)} ${esc(T(PAYS[p].nom))}</h3>
-      <ul class="liste-entreprises">${entreprisesDe(p).map((x) => `<li><a href="${lienEntreprise(p, PAYS[p].langues.includes(lg) ? lg : PAYS[p].langues[0], x.id)}">${esc(x.titre)}</a></li>`).join("")}</ul></div>`).join("")}
+      <ul class="liste-entreprises">${entreprisesDe(p).slice().sort((x, y) => x.titre.localeCompare(y.titre, "fr")).map((x) => `<li><a href="${lienEntreprise(p, PAYS[p].langues.includes(lg) ? lg : PAYS[p].langues[0], x.id)}">${esc(x.titre)}</a></li>`).join("")}</ul></div>`).join("")}
     </div>
   </div>
 </section>
