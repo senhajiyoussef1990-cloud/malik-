@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://plume-et-planning.netlify.app/sitemap.xml
+Disallow: /commande.html
+Sitemap: https://ma-lettre-prete.netlify.app/sitemap.xml

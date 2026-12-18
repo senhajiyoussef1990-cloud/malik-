@@ -1,9 +1,6 @@
-// GET /api/commande?ref=...  ->  état de la commande et liens de téléchargement si payée
-import { CATALOGUE, VERSIONS } from "./_lib/catalogue.mjs";
-import { json, urlSite, verifierEtLivrer } from "./_lib/commandes.mjs";
-import { emailActif } from "./_lib/email.mjs";
-
-const REF_OK = /^[0-9a-f-]{36}$/;
+// GET /api/commande?ref=...  ->  état de la commande et lien de téléchargement si payée
+import { json, REF_OK, urlSite, verifierEtLivrer } from "./_lib/commandes.mjs";
+import { PAR_ID } from "./_lib/modeles.mjs";
 
 export default async (req) => {
   const ref = new URL(req.url).searchParams.get("ref") || "";
@@ -11,24 +8,20 @@ export default async (req) => {
   let cmd;
   try { cmd = await verifierEtLivrer(ref, urlSite(req)); } catch (e) {
     console.error("commande", e);
-    return json({ statut: "en_attente", message: "Vérification du paiement en cours…" });
+    return json({ statut: "en_attente" });
   }
-  if (!cmd) return json({ erreur: "Commande introuvable" }, 404);
-  const produit = CATALOGUE[cmd.produit]?.nom || cmd.produit;
+  if (!cmd) return json({ erreur: "Commande introuvable ou expirée (les lettres sont effacées après 30 jours)." }, 404);
+  const titre = PAR_ID[cmd.type]?.titre || "Votre lettre";
   if (cmd.statut !== "payee") {
-    const echec = ["FAILED", "EXPIRED"].includes(cmd.statut_sumup);
-    return json({ statut: echec ? "echec" : "en_attente", produit });
+    return json({ statut: ["FAILED", "EXPIRED"].includes(cmd.statut_sumup) ? "echec" : "en_attente", titre, type: cmd.type });
   }
   return json({
     statut: "payee",
-    produit,
+    titre,
     email: cmd.email.replace(/^(.).*(@.*)$/, "$1•••$2"),
     email_envoye: Boolean(cmd.email_envoye),
-    email_actif: emailActif(),
-    liens: Object.entries(VERSIONS).map(([v, info]) => ({
-      libelle: info.libelle,
-      url: `/api/telecharger?ref=${ref}&version=${v}`,
-    })),
+    lien: `/api/telecharger?ref=${ref}`,
+    pj: PAR_ID[cmd.type]?.pj?.(cmd.donnees, { date: cmd.donnees.date }) || [],
   });
 };
 

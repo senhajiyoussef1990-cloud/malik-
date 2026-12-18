@@ -1,11 +1,11 @@
-// Test du parcours d'achat complet, sans vrai paiement : SumUp et Resend sont simulés,
+// Test du parcours complet d'une lettre, sans vrai paiement : SumUp et Resend sont simulés,
 // le stockage est en mémoire.  Usage : npm test
 import assert from "node:assert/strict";
 
 globalThis.__STOCKAGE_TEST__ = {};
 Object.assign(process.env, {
-  SUMUP_API_KEY: "cle-de-test", SUMUP_MERCHANT_CODE: "MTEST123", URL: "https://boutique.test",
-  RESEND_API_KEY: "cle-resend-test", EMAIL_FROM: "Plume & Planning <commandes@boutique.test>",
+  SUMUP_API_KEY: "cle-de-test", SUMUP_MERCHANT_CODE: "MTEST123", URL: "https://site.test",
+  RESEND_API_KEY: "cle-resend-test", EMAIL_FROM: "Lettres <lettres@site.test>",
 });
 
 // ---- Faux SumUp + faux Resend
@@ -33,13 +33,17 @@ globalThis.fetch = async (url, opts = {}) => {
   throw new Error("URL inattendue : " + u);
 };
 
+const { MODELES, PAR_ID, valider, rediger, masquer } = await import("../netlify/functions/_lib/modeles.mjs");
+const { lettreEnPdf } = await import("../netlify/functions/_lib/pdf.mjs");
+const { default: apercu } = await import("../netlify/functions/apercu.mjs");
 const { default: acheter } = await import("../netlify/functions/acheter.mjs");
 const { default: commande } = await import("../netlify/functions/commande.mjs");
 const { default: webhook } = await import("../netlify/functions/sumup-webhook.mjs");
 const { default: telecharger } = await import("../netlify/functions/telecharger.mjs");
-const { fichiers } = await import("../netlify/functions/_lib/stockage.mjs");
+const { purger } = await import("../netlify/functions/purge.mjs");
+const { commandes } = await import("../netlify/functions/_lib/stockage.mjs");
 
-const B = "https://boutique.test";
+const B = "https://site.test";
 const post = (chemin, corps) => new Request(B + chemin, {
   method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps),
 });
@@ -47,97 +51,160 @@ const get = (chemin) => new Request(B + chemin);
 let ok = 0;
 const etape = async (nom, fn) => { await fn(); ok++; console.log("  ✔", nom); };
 
-await fichiers().set("pack-complet.pdf", new TextEncoder().encode("%PDF imprimable"));
-await fichiers().set("pack-complet-tablette.pdf", new TextEncoder().encode("%PDF tablette"));
+/** Remplit tous les champs d'un modèle avec des valeurs plausibles. */
+function remplir(m) {
+  const d = {};
+  for (const c of m.champs) {
+    const t = c.type || "text";
+    if (t === "checkbox") d[c.id] = true;
+    else if (t === "date") d[c.id] = "2026-06-15";
+    else if (t === "select") d[c.id] = c.options.find((o) => o.v)?.v ?? "";
+    else if (c.id === "cp" || c.id === "org_cp") d[c.id] = "75001";
+    else if (c.id === "montant") d[c.id] = "49,90";
+    else d[c.id] = `Valeur ${c.id}`;
+  }
+  return d;
+}
 
-console.log("Parcours d'achat :");
-await etape("refuse un produit inconnu, un e-mail invalide ou l'absence d'accord", async () => {
-  assert.equal((await acheter(post("/api/acheter", { produit: "x", email: "a@b.fr", accord: true }))).status, 400);
-  assert.equal((await acheter(post("/api/acheter", { produit: "pack-complet", email: "pasunemail", accord: true }))).status, 400);
-  assert.equal((await acheter(post("/api/acheter", { produit: "pack-complet", email: "a@b.fr" }))).status, 400);
-  assert.equal((await acheter(get("/api/acheter"))).status, 405);
+console.log("Modèles :");
+await etape(`les ${MODELES.length} modèles produisent une lettre et un PDF valides`, async () => {
+  for (const m of MODELES) {
+    const { donnees, erreurs } = valider(m, remplir(m));
+    assert.deepEqual(erreurs, [], `${m.id} : ${erreurs}`);
+    const l = rediger(m, donnees, "2026-12-18");
+    assert.ok(l.objet && l.paragraphes.length >= 2, m.id);
+    assert.ok(masquer(l).paragraphes.some((p) => p.masque), `${m.id} : rien n'est masqué dans l'aperçu`);
+    for (const p of l.paragraphes) assert.ok(!/undefined|NaN|\[object/.test(p.t), `${m.id} : ${p.t}`);
+    const pdf = await lettreEnPdf(l, m.titre);
+    assert.equal(new TextDecoder().decode(pdf.slice(0, 5)), "%PDF-");
+  }
+});
+await etape("les champs obligatoires vides sont signalés, le texte est nettoyé", async () => {
+  const m = PAR_ID["box-internet"];
+  const { erreurs } = valider(m, {});
+  assert.ok(erreurs.length >= 5);
+  const { donnees } = valider(m, { ...remplir(m), nom: "  Du\u0000pont \n  ", organisme: "x".repeat(500) });
+  assert.equal(donnees.nom, "Dupont");
+  assert.equal(donnees.organisme.length, 120);
 });
 
-let ref, idPaiement;
-await etape("crée un paiement SumUp au prix du catalogue (jamais celui du navigateur)", async () => {
-  const r = await acheter(post("/api/acheter", { produit: "pack-complet", email: "Client@Exemple.fr", accord: true, prix: 0.01 }));
+console.log("Aperçu gratuit :");
+const m = PAR_ID["box-internet"];
+const donnees = remplir(m);
+await etape("l'aperçu masque les paragraphes juridiques, sans laisser fuiter le texte", async () => {
+  const r = await apercu(post("/api/apercu", { type: m.id, donnees }));
   assert.equal(r.status, 200);
-  const d = await r.json();
-  assert.match(d.url, /^https:\/\/checkout\.sumup\.com\/pay\//);
-  const p = [...paiements.values()].at(-1);
-  idPaiement = p.id; ref = p.checkout_reference;
-  assert.equal(p.amount, 12.9);
+  const { lettre, erreurs } = await r.json();
+  assert.deepEqual(erreurs, []);
+  const vrai = rediger(m, valider(m, donnees).donnees);
+  const masques = lettre.paragraphes.filter((p) => p.masque);
+  assert.ok(masques.length > 0);
+  const texteApercu = JSON.stringify(lettre);
+  for (const p of vrai.paragraphes.filter((p) => p.juridique)) assert.ok(!texteApercu.includes(p.t));
+  assert.ok(!/L\d{3}-\d/.test(masques.map((p) => p.t).join(" ")), "aucun article de loi lisible");
+  assert.equal((await apercu(post("/api/apercu", { type: "inconnu", donnees }))).status, 400);
+});
+
+console.log("Achat :");
+await etape("refuse un type inconnu, un e-mail invalide, l'absence d'accord ou un formulaire incomplet", async () => {
+  const base = { type: m.id, donnees, email: "a@b.fr", accord: true };
+  assert.equal((await acheter(post("/api/acheter", { ...base, type: "x" }))).status, 400);
+  assert.equal((await acheter(post("/api/acheter", { ...base, email: "pasunemail" }))).status, 400);
+  assert.equal((await acheter(post("/api/acheter", { ...base, accord: "oui" }))).status, 400);
+  const r = await acheter(post("/api/acheter", { ...base, donnees: { nom: "X" } }));
+  assert.equal(r.status, 400);
+  assert.match((await r.json()).erreur, /Formulaire incomplet/);
+  assert.equal((await acheter(get("/api/acheter"))).status, 405);
+  assert.equal(paiements.size, 0, "aucun paiement créé");
+});
+
+let ref, chk;
+await etape("crée un paiement SumUp au prix fixé par le serveur (2,90 €)", async () => {
+  const r = await acheter(post("/api/acheter", { type: m.id, donnees, email: "Client@Exemple.fr", accord: true, montant: 0.01 }));
+  assert.equal(r.status, 200);
+  const { url } = await r.json();
+  chk = url.split("/").pop();
+  const p = paiements.get(chk);
+  assert.equal(p.amount, 2.9);
   assert.equal(p.currency, "EUR");
   assert.equal(p.merchant_code, "MTEST123");
-  assert.deepEqual(p.hosted_checkout, { enabled: true });
+  assert.equal(p.hosted_checkout.enabled, true);
+  ref = p.checkout_reference;
   assert.equal(p.redirect_url, `${B}/commande.html?ref=${ref}`);
   assert.equal(p.return_url, `${B}/api/sumup-webhook`);
+  const cmd = await commandes().get(ref, { type: "json" });
+  assert.equal(cmd.email, "client@exemple.fr");
+  assert.equal(cmd.donnees.date.length, 10, "date de la lettre figée");
 });
 
-await etape("avant paiement : commande en attente, téléchargement refusé", async () => {
-  const d = await (await commande(get(`/api/commande?ref=${ref}`))).json();
-  assert.equal(d.statut, "en_attente");
-  assert.equal((await telecharger(get(`/api/telecharger?ref=${ref}&version=imprimable`))).status, 404);
+await etape("avant paiement : en attente, et pas de téléchargement", async () => {
+  const r = await commande(get(`/api/commande?ref=${ref}`));
+  assert.equal((await r.json()).statut, "en_attente");
+  assert.equal((await telecharger(get(`/api/telecharger?ref=${ref}`))).status, 404);
 });
 
-await etape("ignore un paiement « PAID » d'un mauvais montant", async () => {
-  prochainEtat = { status: "PAID", amount: 1.0 };
-  const d = await (await commande(get(`/api/commande?ref=${ref}`))).json();
-  assert.equal(d.statut, "en_attente");
-  paiements.get(idPaiement).amount = 12.9;
-  paiements.get(idPaiement).status = "PENDING";
+await etape("un paiement PAID d'un mauvais montant est ignoré", async () => {
+  prochainEtat = { status: "PAID", amount: 0.5 };
+  const r = await commande(get(`/api/commande?ref=${ref}`));
+  assert.equal((await r.json()).statut, "en_attente");
+  paiements.get(chk).amount = 2.9;
+  paiements.get(chk).status = "PENDING";
 });
 
-await etape("notification SumUp non reconnue : ignorée sans erreur", async () => {
-  assert.equal((await webhook(post("/api/sumup-webhook", { event_type: "AUTRE", id: idPaiement }))).status, 204);
-  assert.equal(emails.length, 0);
-});
-
-await etape("notification SumUp « payé » : commande validée, e-mail de livraison envoyé", async () => {
-  prochainEtat = { status: "PAID", transaction_code: "TX123" };
-  const r = await webhook(post("/api/sumup-webhook", { event_type: "CHECKOUT_STATUS_CHANGED", id: idPaiement }));
-  assert.equal(r.status, 204);
+await etape("webhook inconnu ignoré ; webhook PAID : commande payée, un seul e-mail", async () => {
+  assert.equal((await webhook(post("/api/sumup-webhook", { event_type: "AUTRE", id: chk }))).status, 204);
+  prochainEtat = { status: "PAID", transaction_code: "TX1" };
+  assert.ok((await webhook(post("/api/sumup-webhook", { event_type: "CHECKOUT_STATUS_CHANGED", id: chk }))).status < 300);
+  await webhook(post("/api/sumup-webhook", { event_type: "CHECKOUT_STATUS_CHANGED", id: chk }));
+  await commande(get(`/api/commande?ref=${ref}`));
   assert.equal(emails.length, 1);
   assert.deepEqual(emails[0].to, ["client@exemple.fr"]);
-  assert.ok(emails[0].html.includes(`${B}/commande.html?ref=${ref}`));
+  assert.ok(emails[0].html.includes(`/commande.html?ref=${ref}`));
 });
 
-await etape("page de commande : 2 liens, pas de second e-mail", async () => {
-  const d = await (await commande(get(`/api/commande?ref=${ref}`))).json();
-  assert.equal(d.statut, "payee");
-  assert.equal(d.liens.length, 2);
-  assert.equal(d.email, "c•••@exemple.fr");
-  assert.equal(emails.length, 1);
+await etape("page de commande : lien de téléchargement, e-mail masqué, pièces jointes", async () => {
+  const res = await (await commande(get(`/api/commande?ref=${ref}`))).json();
+  assert.equal(res.statut, "payee");
+  assert.equal(res.email, "c•••@exemple.fr");
+  assert.equal(res.lien, `/api/telecharger?ref=${ref}`);
+  assert.ok(Array.isArray(res.pj));
 });
 
-await etape("téléchargement des deux versions", async () => {
-  const r1 = await telecharger(get(`/api/telecharger?ref=${ref}&version=imprimable`));
-  assert.equal(r1.status, 200);
-  assert.equal(r1.headers.get("Content-Type"), "application/pdf");
-  assert.equal(await r1.text(), "%PDF imprimable");
-  const r2 = await telecharger(get(`/api/telecharger?ref=${ref}&version=tablette`));
-  assert.equal(await r2.text(), "%PDF tablette");
-  assert.equal((await telecharger(get(`/api/telecharger?ref=${ref}&version=autre`))).status, 400);
-});
-
-await etape("refuse les références inventées", async () => {
-  assert.equal((await commande(get("/api/commande?ref=../../secret"))).status, 404);
-  assert.equal((await telecharger(get("/api/telecharger?ref=00000000-0000-0000-0000-000000000000&version=imprimable"))).status, 404);
-});
-
-await etape("limite le nombre de téléchargements", async () => {
-  for (let i = 0; i < 28; i++) await telecharger(get(`/api/telecharger?ref=${ref}&version=imprimable`));
-  assert.equal((await telecharger(get(`/api/telecharger?ref=${ref}&version=imprimable`))).status, 429);
-});
-
-await etape("paiement échoué : la page l'indique", async () => {
-  const r = await acheter(post("/api/acheter", { produit: "planner-repas", email: "b@exemple.fr", accord: true }));
+await etape("téléchargement : PDF complet", async () => {
+  const r = await telecharger(get(`/api/telecharger?ref=${ref}`));
   assert.equal(r.status, 200);
-  const p = [...paiements.values()].at(-1);
-  assert.equal(p.amount, 3.9);
-  prochainEtat = { status: "FAILED" };
-  const d = await (await commande(get(`/api/commande?ref=${p.checkout_reference}`))).json();
-  assert.equal(d.statut, "echec");
+  assert.equal(r.headers.get("Content-Type"), "application/pdf");
+  const octets = new Uint8Array(await r.arrayBuffer());
+  assert.equal(new TextDecoder().decode(octets.slice(0, 5)), "%PDF-");
+  assert.ok(octets.length > 1500);
 });
 
-console.log(`\n${ok} étapes réussies.`);
+await etape("références inventées rejetées ; limite de téléchargements", async () => {
+  assert.equal((await telecharger(get("/api/telecharger?ref=../../etc"))).status, 400);
+  assert.equal((await commande(get("/api/commande?ref=00000000-0000-4000-8000-000000000000"))).status, 404);
+  for (let i = 0; i < 9; i++) assert.equal((await telecharger(get(`/api/telecharger?ref=${ref}`))).status, 200);
+  assert.equal((await telecharger(get(`/api/telecharger?ref=${ref}`))).status, 429);
+});
+
+await etape("paiement refusé : la page indique l'échec", async () => {
+  const r = await acheter(post("/api/acheter", { type: m.id, donnees, email: "b@c.fr", accord: true }));
+  const id = (await r.json()).url.split("/").pop();
+  const ref2 = paiements.get(id).checkout_reference;
+  prochainEtat = { status: "FAILED" };
+  const res = await (await commande(get(`/api/commande?ref=${ref2}`))).json();
+  assert.equal(res.statut, "echec");
+  assert.equal(res.type, m.id);
+});
+
+console.log("Données personnelles :");
+await etape("purge : commandes payées effacées après 30 jours, impayées après 2 jours", async () => {
+  const store = commandes();
+  const avant = (await store.list()).blobs.length;
+  assert.equal(await purger(Date.now() + 1 * 86400000), 0);
+  assert.equal(await purger(Date.now() + 3 * 86400000), avant - 1, "impayées effacées");
+  assert.ok(await store.get(ref, { type: "json" }), "la commande payée reste");
+  assert.equal(await purger(Date.now() + 31 * 86400000), 1);
+  assert.equal((await store.list()).blobs.length, 0);
+});
+
+console.log(`\n${ok} vérifications réussies.`);

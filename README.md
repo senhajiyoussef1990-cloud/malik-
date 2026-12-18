@@ -1,54 +1,42 @@
-# Plume & Planning — boutique de planners PDF à imprimer
+# Ma Lettre Prête : générateur de lettres de résiliation
 
-Site de vente de produits numériques (planners PDF en français). Après la mise en place,
-les ventes se font sans intervention : le client paie par carte sur la page sécurisée **SumUp**,
-télécharge aussitôt ses deux PDF (imprimable + tablette) et reçoit le lien par e-mail.
-L'argent arrive sur votre compte SumUp.
+Le visiteur choisit une lettre (box internet, assurance, mutuelle, préavis de logement…) et remplit
+un formulaire simple. Il voit un **aperçu gratuit** dont la suite est floutée, paie **2,90 €** par carte
+sur la page sécurisée **SumUp**, puis télécharge aussitôt sa lettre personnalisée en PDF.
+Tout est automatique : vous n'intervenez pas, l'argent arrive sur votre compte SumUp.
 
 ## Ce qu'il y a dans le dépôt
 
-| Dossier | Contenu |
+| Fichier | Rôle |
 |---|---|
-| `site/` | Le site internet (HTML/CSS), publié tel quel sur Netlify |
-| `netlify/functions/` | La vente automatique : paiement SumUp, vérification, livraison, téléchargement |
-| `netlify/functions/_lib/catalogue.mjs` | **Les prix** (seule source de vérité) |
-| `outils/envoyer_fichiers.mjs` | Envoie les PDF payants dans le stockage privé de Netlify |
-| `outils/test_vente.mjs` | Test du parcours d'achat complet, sans vrai paiement (`npm test`) |
-| `outils/generer_planners.py` | Crée les 5 PDF à vendre dans `produits/pdf/` (non publiés) |
-| `outils/planners/` | Contenu et mise en page de chaque planner |
-| `outils/generer_apercus.sh` | Crée les images d'aperçu du site |
-| `outils/construire_pages.py` | Crée le blog, les pages légales et le sitemap |
+| `netlify/functions/_lib/modeles.mjs` | **Les 16 modèles de lettres** : champs du formulaire, texte, articles de loi, délais calculés, conseils. Le prix (`PRIX_LETTRE`) est défini ici aussi. |
+| `netlify/functions/_lib/pdf.mjs` | Met la lettre en page en PDF (A4, adresse placée pour enveloppe à fenêtre) |
+| `netlify/functions/` | `apercu` (aperçu flouté), `acheter`, `sumup-webhook`, `commande`, `telecharger`, `purge` (effacement quotidien des données) |
+| `outils/construire_site.mjs` | Crée toutes les pages du site (`site/`) à partir des modèles |
+| `outils/test_vente.mjs` | Teste les 16 modèles et le parcours d'achat complet, sans vrai paiement (`npm test`) |
+| `site/assets/` | Style, script du formulaire (`generateur.js`) et de la page de commande |
 
-> ⚠️ Le dépôt GitHub est public : les PDF payants **ne sont pas** enregistrés dans git
-> (voir `.gitignore`). Pour les recréer : `pip install reportlab python-dateutil` puis
-> `python3 outils/generer_planners.py`. Mieux encore : passez le dépôt en privé
-> (GitHub → Settings → Danger Zone → Change visibility).
+Après une modification des modèles ou du nom du site : `node outils/construire_site.mjs`, puis `npm test`.
 
-## Produits et prix
+## Les lettres
 
-| Produit | Fichier | Pages | Prix |
-|---|---|---|---|
-| Pack complet (les 4 réunis) | `pack-complet.pdf` | 172 | 12,90 € |
-| Agenda 2027 — 53 semaines datées, 12 mois, bilans | `agenda-2027.pdf` | 88 | 6,90 € |
-| Planner Budget — guide, exemple rempli, 12 mois, défis | `planner-budget.pdf` | 39 | 4,90 € |
-| Habitudes & Objectifs — guide, 50 idées, 12 suivis datés | `planner-habitudes.pdf` | 27 | 4,90 € |
-| Repas & Courses — menus remplis, recettes, saisons | `planner-repas.pdf` | 24 | 3,90 € |
+- **Abonnements** : box internet, forfait mobile, abonnement reconduit (loi Chatel), salle de sport, électricité/gaz, compte bancaire
+- **Assurances** : auto/habitation après 1 an (loi Hamon), à l'échéance, mutuelle, changement de situation, vente du véhicule
+- **Logement** : préavis du locataire (délai de 1 ou 3 mois calculé), restitution du dépôt de garantie
+- **Achats** : rétractation 14 jours, garantie légale de conformité, contestation d'un prélèvement
 
-Chaque produit existe en **deux versions, vendues ensemble** :
-- `produits/pdf/*.pdf` : à imprimer (A4) ;
-- `produits/pdf/tablette/*-tablette.pdf` : pour GoodNotes, Notability… avec onglets cliquables
-  sur le côté de chaque page.
-Échantillon gratuit (4 vraies pages, téléchargeable sur le site) : `site/gratuit/echantillon-gratuit.pdf`.
-
-**Régénérer :** `python3 outils/generer_planners.py` puis `bash outils/generer_apercus.sh`
-(images du site). Le contenu (textes, menus, recettes) est dans `outils/planners/`.
+Chaque page affiche les délais et les pièces à joindre, et alerte en cas de délai dépassé.
+⚠️ Ce sont des modèles, pas des conseils juridiques. Faites-les relire si possible, et revérifiez-les
+une fois par an (la date de mise à jour est `MAJ_JURIDIQUE` dans `modeles.mjs`).
 
 ## Mise en route
 
-1. **Statut** : déclarez une micro-entreprise sur autoentrepreneur.urssaf.fr (gratuit).
-2. **SumUp** : vérifiez que le paiement en ligne est activé, puis créez une clé API :
+1. **Nom et mentions légales** : dans `outils/construire_site.mjs`, complétez `EDITEUR` (nom, SIRET,
+   adresse, e-mail), le médiateur de la consommation dans les CGV, et éventuellement `MARQUE` et
+   `SITE_URL`. Puis lancez `node outils/construire_site.mjs`.
+2. **SumUp** : vérifiez que le paiement en ligne est activé, puis créez une clé API **dédiée à ce site** :
    me.sumup.com, puis profil, *Paramètres*, *Pour les développeurs*, *Toolkit*, *Clés API*, puis *Créer*.
-   Notez aussi votre **code marchand** (commence souvent par « M », visible dans votre profil).
+   Notez aussi votre **code marchand** (souvent il commence par « M », visible dans votre profil).
 3. **Netlify** : créez le site à partir de ce dépôt GitHub. Dans *Site configuration*, puis
    *Environment variables*, ajoutez :
 
@@ -56,32 +44,29 @@ Chaque produit existe en **deux versions, vendues ensemble** :
    |---|---|
    | `SUMUP_API_KEY` | votre clé API SumUp (secrète, ne la donnez à personne) |
    | `SUMUP_MERCHANT_CODE` | votre code marchand |
-   | `RESEND_API_KEY` *(optionnel)* | clé Resend pour l'e-mail de livraison |
-   | `EMAIL_FROM` *(optionnel)* | ex. `Plume & Planning <commandes@votre-domaine.fr>` (domaine vérifié chez Resend) |
+   | `RESEND_API_KEY` *(optionnel)* | clé Resend pour envoyer le lien par e-mail |
+   | `EMAIL_FROM` *(optionnel)* | ex. `Ma Lettre Prête <lettres@votre-domaine.fr>` (domaine vérifié chez Resend) |
 
    Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande.
-4. **Fichiers** : envoyez les PDF dans le stockage privé :
-   `NETLIFY_SITE_ID=… NETLIFY_AUTH_TOKEN=… node outils/envoyer_fichiers.mjs`
-5. **Mentions légales** : complétez `EDITEUR` dans `outils/construire_pages.py`, puis
-   `python3 outils/construire_pages.py`.
-6. **Premier essai** : achetez le planner le moins cher avec votre propre carte, vérifiez le
-   téléchargement, puis remboursez-vous depuis SumUp.
-7. **Google** : ajoutez le site dans Google Search Console et envoyez `sitemap.xml`.
+4. **Premier essai** : achetez une lettre avec votre propre carte, vérifiez le PDF, puis
+   remboursez-vous depuis SumUp.
+5. **Google** : ajoutez le site dans Google Search Console et envoyez `sitemap.xml`.
 
-### Fonctionnement de la vente
-1. Le client clique sur « Acheter », indique son e-mail et accepte les CGV (`/api/acheter`).
-2. Il paie sur la page SumUp, puis revient sur `commande.html`.
-3. SumUp prévient le site (`/api/sumup-webhook`). Le message n'étant pas signé, le site **relit toujours
+## Fonctionnement de la vente
+
+1. Pendant la saisie, `/api/apercu` renvoie la lettre avec tout sauf le premier paragraphe brouillé
+   (le texte n'est jamais envoyé en clair au navigateur avant paiement).
+2. « Obtenir ma lettre » : e-mail et accord CGV/renonciation à la rétractation, puis `/api/acheter`
+   vérifie le formulaire et crée le paiement SumUp au prix fixé par le serveur.
+3. SumUp prévient le site (`/api/sumup-webhook`). Ce message n'est pas signé, donc le site **relit toujours
    le paiement chez SumUp** et vérifie le statut, le montant et la référence avant de livrer.
-4. Le client télécharge ses 2 PDF (`/api/telecharger`, 30 téléchargements max., valable 1 an).
+4. Le client télécharge son PDF (`/api/telecharger`, 10 fois maximum, pendant 30 jours).
+5. Chaque nuit, `purge` efface les commandes payées depuis plus de 30 jours et les commandes
+   non payées depuis plus de 2 jours (RGPD).
 
-## Faire venir des visiteurs (le vrai levier des revenus)
+## Faire venir des visiteurs
 
-- **Pinterest** (le plus efficace pour les planners) : créez un compte pro et épinglez
-  les images d'aperçu avec un lien vers le site. Une épingle continue d'apporter des
-  visiteurs pendant des mois.
-- **Etsy** : publiez les mêmes PDF sur Etsy ; on y trouve beaucoup d'acheteurs de planners.
-- **Blog** : chaque article répond à une recherche Google. Ajoutez-en dans `ARTICLES`
-  (`outils/construire_pages.py`).
-- **Chaque automne** : générez l'agenda de l'année suivante en changeant `ANNEE` dans
-  `outils/planners/base.py`.
+Chaque lettre a sa propre page, optimisée pour les recherches du type « lettre résiliation box internet »
+ou « préavis logement 1 mois ». Pour gagner des visites : inscrivez le site dans Google Search Console,
+ajoutez de nouveaux modèles (un modèle de plus dans `modeles.mjs` donne une page de plus), et partagez
+les pages dans les forums et groupes d'entraide consommateurs.

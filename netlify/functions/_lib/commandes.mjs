@@ -1,9 +1,10 @@
-// Logique commune : vérifier une commande auprès de SumUp et la livrer (une seule fois).
-import { CATALOGUE } from "./catalogue.mjs";
+// Logique commune : vérifier une commande auprès de SumUp et prévenir le client (une seule fois).
 import { envoyerLivraison } from "./email.mjs";
+import { PAR_ID } from "./modeles.mjs";
 import { commandes } from "./stockage.mjs";
 import { lirePaiement, paiementValide } from "./sumup.mjs";
 
+export const REF_OK = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 export const urlSite = (req) => process.env.URL || new URL(req.url).origin;
 export const json = (corps, statut = 200) =>
   new Response(JSON.stringify(corps), {
@@ -29,7 +30,7 @@ export async function verifierEtLivrer(ref, site) {
   if (!cmd.email_envoye) {
     const ok = await envoyerLivraison({
       email: cmd.email,
-      produit: CATALOGUE[cmd.produit]?.nom || cmd.produit,
+      produit: PAR_ID[cmd.type]?.titre || "Votre lettre",
       urlCommande: `${site}/commande.html?ref=${encodeURIComponent(ref)}`,
     }).catch((e) => (console.error(e), false));
     if (ok) {
