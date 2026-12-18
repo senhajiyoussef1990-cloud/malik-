@@ -117,7 +117,7 @@
   // --- recherche du destinataire : on tape le nom, l'adresse se remplit
   const org = form.querySelector(".recherche-org");
   const orgApi = (() => {
-    if (!org) return { verifier: () => {}, init: () => {} };
+    if (!org) return { verifier: () => {}, init: () => {}, facture: () => {} };
     const champ = org.querySelector("input");
     const liste = org.querySelector(".suggestions");
     const carte = org.querySelector(".org-choisie");
@@ -140,6 +140,8 @@
         `${el("org_cp")?.value || ""} ${el("org_ville")?.value || ""}`.trim()].filter(Boolean);
       const note = source === "resiliation"
         ? T("Adresse du service résiliation. Vérifiez-la sur votre facture ou votre contrat.")
+        : source === "facture"
+          ? T("Adresse lue sur votre facture. Vérifiez-la.")
         : source === "siege"
           ? T("Siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une adresse de résiliation différente, utilisez plutôt celle-ci.")
           : "";
@@ -213,10 +215,88 @@
         if (rempli && auto) { choisi = true; montrerDetails(false); afficherCarte(""); }
         else montrerDetails(!auto || Boolean(rempli));
       },
+      // après la lecture d'une facture : on montre l'adresse trouvée, ou les champs à compléter
+      facture() {
+        fermerListe();
+        if (el("org_cp")?.value && el("org_ville")?.value) { choisi = true; montrerDetails(false); afficherCarte("facture"); }
+        else { carte.hidden = true; montrerDetails(true); }
+      },
       // avant l'achat : s'il manque l'adresse, on affiche les champs
       verifier() { if (!(el("org_cp")?.value && el("org_ville")?.value) && champ.value.trim()) { carte.hidden = true; montrerDetails(true); } },
     };
   })();
+
+  // --- « Remplir avec ma facture » : une IA lit la photo ou le PDF et remplit le formulaire
+  let emailEntreprise = ""; // trouvé sur la facture : proposé pour l'envoi par e-mail
+  const blocFacture = form.querySelector(".facture-bloc");
+  if (blocFacture) {
+    const entree = blocFacture.querySelector("input[type=file]");
+    const bouton = blocFacture.querySelector(".btn-facture");
+    const etat = blocFacture.querySelector(".facture-etat");
+    fetch("/api/lire-facture").then((r) => r.json()).then((r) => { blocFacture.hidden = !r.actif; }).catch(() => {});
+    bouton.addEventListener("click", () => entree.click());
+    // un champ corrigé à la main n'est plus surligné
+    form.addEventListener("input", (e) => e.target.closest?.(".auto-rempli")?.classList.remove("auto-rempli"));
+
+    const enBase64 = (blob) => new Promise((ok, ko) => {
+      const lecteur = new FileReader();
+      lecteur.onload = () => ok(String(lecteur.result).split(",")[1]);
+      lecteur.onerror = ko;
+      lecteur.readAsDataURL(blob);
+    });
+    // les photos de téléphone sont réduites avant l'envoi (plus rapide, et lisible quand même)
+    async function preparer(fichier) {
+      if (fichier.type === "application/pdf") {
+        if (fichier.size > 4_000_000) throw new Error(T("Fichier trop lourd (4 Mo maximum)."));
+        return { media_type: "application/pdf", data: await enBase64(fichier) };
+      }
+      let image;
+      try { image = await createImageBitmap(fichier); } catch { throw new Error(T("Format non pris en charge : envoyez une photo (JPEG, PNG) ou un PDF.")); }
+      const echelle = Math.min(1, 2000 / Math.max(image.width, image.height));
+      const toile = document.createElement("canvas");
+      toile.width = Math.round(image.width * echelle);
+      toile.height = Math.round(image.height * echelle);
+      toile.getContext("2d").drawImage(image, 0, 0, toile.width, toile.height);
+      const blob = await new Promise((ok) => toile.toBlob(ok, "image/jpeg", 0.85));
+      return { media_type: "image/jpeg", data: await enBase64(blob) };
+    }
+
+    entree.addEventListener("change", async () => {
+      const fichier = entree.files[0];
+      entree.value = "";
+      if (!fichier) return;
+      bouton.disabled = true;
+      etat.className = "facture-etat";
+      etat.innerHTML = `${esc(T("Lecture de votre facture…"))} <span class="roue"></span>`;
+      try {
+        const r = await fetch("/api/lire-facture", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ type, langue, fichier: await preparer(fichier) }),
+        });
+        const res = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(res.erreur || T("La lecture de la facture n'a pas abouti. Réessayez, ou remplissez le formulaire à la main."));
+        form.querySelectorAll(".auto-rempli").forEach((x) => x.classList.remove("auto-rempli"));
+        let n = 0;
+        for (const [k, v] of Object.entries(res.valeurs || {})) {
+          if (k === "org_email") { emailEntreprise = v; continue; }
+          const champ = form.elements[k];
+          if (!champ || champ.type === "checkbox") continue;
+          champ.value = v;
+          (champ.closest(".champ") || champ).classList.add("auto-rempli");
+          n++;
+        }
+        orgApi.facture();
+        form.dispatchEvent(new Event("change")); // conditions, mémorisation et aperçu
+        etat.classList.add("ok");
+        etat.textContent = `✓ ${T("{n} champs remplis à partir de votre document. Vérifiez-les (surlignés en jaune) et complétez le reste.", { n })}`;
+      } catch (err) {
+        etat.classList.add("erreur");
+        etat.textContent = err.message;
+      } finally {
+        bouton.disabled = false;
+      }
+    });
+  }
 
   // --- achat
   const modale = document.createElement("div");
@@ -279,6 +359,8 @@
       return;
     }
     erreur.textContent = "";
+    const dest = modale.querySelector("#m-dest");
+    if (emailEntreprise && !dest.value) dest.value = emailEntreprise;
     modale.hidden = false;
     modale.querySelector("#m-email").focus();
   });

@@ -6,6 +6,7 @@ globalThis.__STOCKAGE_TEST__ = {};
 Object.assign(process.env, {
   SUMUP_API_KEY: "cle-de-test", SUMUP_MERCHANT_CODE: "MTEST123", URL: "https://site.test",
   RESEND_API_KEY: "cle-resend-test", EMAIL_FROM: "Lettres <lettres@site.test>",
+  ANTHROPIC_API_KEY: "cle-anthropic-test",
 });
 
 // ---- Fausse page de résultats de la BCE (même structure que kbopub)
@@ -25,7 +26,9 @@ const emails = [];
 const clesResend = new Map();
 const etatsResend = {}; // id d'e-mail -> dernier événement Resend (delivered, bounced…)
 let resendEnPanne = false;
-let prochainEtat = null; // { status, amount? } appliqué à la prochaine lecture
+let prochainEtat = null;
+const appelsIa = [];
+let reponseIa = { json: {} }; // ce que la fausse IA répond à la prochaine lecture de facture // { status, amount? } appliqué à la prochaine lecture
 globalThis.fetch = async (url, opts = {}) => {
   const u = String(url);
   const rep = (corps, status = 200) => new Response(JSON.stringify(corps), { status });
@@ -39,6 +42,13 @@ globalThis.fetch = async (url, opts = {}) => {
     ] });
   }
   if (u.startsWith("https://kbopub.economie.fgov.be/")) return new Response(FAUX_KBO);
+  if (u.startsWith("https://api.anthropic.com/v1/messages")) {
+    const b = JSON.parse(opts.body);
+    appelsIa.push(b);
+    return new Response(JSON.stringify({ id: "msg_1", type: "message", role: "assistant", model: b.model,
+      stop_reason: reponseIa.stop || "end_turn", content: [{ type: "text", text: JSON.stringify(reponseIa.json) }],
+      usage: { input_tokens: 1500, output_tokens: 200 } }), { headers: { "Content-Type": "application/json" } });
+  }
   assert.equal(opts.headers?.Authorization?.startsWith("Bearer "), true, "en-tête d'authentification");
   if (u === "https://api.sumup.com/v0.1/checkouts" && opts.method === "POST") {
     const b = JSON.parse(opts.body);
@@ -402,6 +412,64 @@ await etape("Resend en panne : 3 essais, puis le client reçoit le lien de tél�
   assert.match(emails.at(-1).subject, /Je brief is klaar/);
 });
 
+console.log("Lecture de facture :");
+const { default: lireFactureApi } = await import("../netlify/functions/lire-facture.mjs");
+const envoiFacture = (corps, ip = "203.0.113.7") => lireFactureApi(post("/api/lire-facture", corps), { ip });
+const PHOTO = Buffer.from("faux jpeg").toString("base64");
+await etape("la lecture est annoncée comme active ; les mauvais fichiers sont refusés sans appeler l'IA", async () => {
+  assert.deepEqual(await (await lireFactureApi(get("/api/lire-facture"), {})).json(), { actif: true });
+  assert.equal((await envoiFacture({ type: "be-telecom", fichier: { media_type: "image/heic", data: PHOTO } })).status, 400);
+  assert.equal((await envoiFacture({ type: "be-telecom", fichier: { media_type: "image/jpeg", data: "pas du base64 !" } })).status, 400);
+  assert.equal((await envoiFacture({ type: "x", fichier: { media_type: "image/jpeg", data: PHOTO } })).status, 400);
+  assert.equal(appelsIa.length, 0);
+});
+await etape("une facture belge remplit le formulaire ; les valeurs douteuses sont écartées", async () => {
+  reponseIa = { json: { reconnu: true, civilite: "Madame", prenom: "Marie", nom: "Peeters", adresse: "Rue Haute 12", cp: "1000",
+    ville: "Bruxelles", organisme: "Telenet", org_adresse: "Liersesteenweg 4", org_cp: "2800", org_ville: "Mechelen",
+    service: "pas-une-option", num_client: "  123 456 789 ", num_ligne: "", date_debut: "2024-02-30", date_effet: "",
+    org_email: "Opzeg@Telenet.be" } };
+  const r = await envoiFacture({ type: "be-telecom", langue: "fr", fichier: { media_type: "image/jpeg", data: PHOTO } });
+  assert.equal(r.status, 200);
+  const { valeurs, reconnu } = await r.json();
+  assert.equal(reconnu, true);
+  assert.equal(valeurs.prenom, "Marie");
+  assert.equal(valeurs.org_ville, "Mechelen");
+  assert.equal(valeurs.num_client, "123 456 789");
+  assert.equal(valeurs.org_email, "opzeg@telenet.be");
+  assert.ok(!("service" in valeurs), "option inconnue écartée");
+  assert.ok(!("date_debut" in valeurs), "date impossible écartée");
+  assert.ok(!("num_ligne" in valeurs), "champ vide non renvoyé");
+  const appel = appelsIa.at(-1);
+  assert.equal(appel.model, "claude-opus-5-5");
+  assert.equal(appel.fallbacks, "default");
+  assert.equal(appel.messages[0].content[0].type, "image");
+  const schema = appel.output_config.format.schema;
+  assert.equal(schema.additionalProperties, false);
+  assert.ok(schema.properties.num_client && schema.properties.org_email && !schema.properties.lieu);
+  assert.ok(schema.properties.civilite.enum.includes("Monsieur"));
+});
+await etape("un PDF est envoyé comme document ; un document illisible est signalé", async () => {
+  reponseIa = { json: { reconnu: false } };
+  const r = await envoiFacture({ type: "nl-energie", langue: "nl", fichier: { media_type: "application/pdf", data: PHOTO } });
+  assert.equal(r.status, 422);
+  assert.match((await r.json()).erreur, /factuur|document/i);
+  assert.equal(appelsIa.at(-1).messages[0].content[0].type, "document");
+});
+await etape("refus de l'IA : message d'erreur, pas de plantage", async () => {
+  reponseIa = { json: {}, stop: "refusal" };
+  const r = await envoiFacture({ type: "be-telecom", fichier: { media_type: "image/png", data: PHOTO } }, "198.51.100.1");
+  assert.equal(r.status, 502);
+  reponseIa = { json: {} };
+});
+await etape("pas plus de 6 lectures par heure pour un même visiteur", async () => {
+  const ip = "192.0.2.50";
+  reponseIa = { json: { reconnu: true, nom: "X" } };
+  for (let i = 0; i < 6; i++) assert.equal((await envoiFacture({ type: "be-telecom", fichier: { media_type: "image/png", data: PHOTO } }, ip)).status, 200);
+  assert.equal((await envoiFacture({ type: "be-telecom", fichier: { media_type: "image/png", data: PHOTO } }, ip)).status, 429);
+  const cles = (await (await import("../netlify/functions/_lib/stockage.mjs")).magasin("limites").list()).blobs.map((b) => b.key);
+  assert.ok(!cles.some((k) => k.includes(ip)), "l'adresse IP n'est pas stockée en clair");
+});
+
 console.log("Données personnelles :");
 await etape("purge : commandes payées effacées après 30 jours, impayées après 2 jours", async () => {
   const store = commandes();
@@ -411,6 +479,8 @@ await etape("purge : commandes payées effacées après 30 jours, impayées apr�
   assert.ok(await store.get(ref, { type: "json" }), "la commande payée reste");
   assert.equal(await purger(Date.now() + 31 * 86400000), 4);
   assert.equal((await store.list()).blobs.length, 0);
+  const { magasin } = await import("../netlify/functions/_lib/stockage.mjs");
+  assert.equal((await magasin("limites").list()).blobs.length, 0, "compteurs de lecture de factures effacés");
 });
 
 console.log(`\n${ok} vérifications réussies.`);

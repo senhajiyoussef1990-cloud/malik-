@@ -72,10 +72,23 @@ faites-les relire (surtout le néerlandais des lettres belges) avant d'en faire 
    | `SUMUP_API_KEY` | votre clé API SumUp (secrète, ne la donnez à personne) |
    | `SUMUP_MERCHANT_CODE` | votre code marchand |
    | `RESEND_API_KEY` *(optionnel)* | clé Resend : lien de téléchargement par e-mail et option « envoi par e-mail » |
+   | `ANTHROPIC_API_KEY` *(optionnel)* | clé Anthropic pour « Remplir avec ma facture » |
    | `EMAIL_FROM` *(optionnel)* | ex. `StopContract <lettres@votre-domaine.com>` (domaine vérifié chez Resend) |
 
    Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande
    (l'option « envoi par e-mail » est alors refusée avec un message clair).
+
+### « Remplir avec ma facture » (lecture par IA)
+
+Sur chaque page de lettre, le client peut envoyer une photo ou un PDF de facture : Claude (Anthropic,
+modèle `claude-opus-5-5`) lit le document et remplit le formulaire (identité, adresse, entreprise,
+numéros de client/contrat, e-mail de l'entreprise pour l'option d'envoi). Voir `netlify/functions/lire-facture.mjs`
+et `netlify/functions/_lib/facture.mjs`.
+
+- Variable `ANTHROPIC_API_KEY` (console.anthropic.com) : sans elle, le bouton n'apparaît pas.
+- Coût : environ 2 centimes par facture lue. Limites anti-abus : 6 lectures par visiteur et par heure,
+  et `LIMITE_FACTURES_JOUR` (300 par défaut) pour tout le site.
+- La facture n'est jamais enregistrée ; l'adresse IP n'est gardée que hachée, 2 jours au plus.
 
 ### Option « envoi par e-mail » (2,49 €)
 

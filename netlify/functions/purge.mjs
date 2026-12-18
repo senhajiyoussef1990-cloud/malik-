@@ -1,8 +1,9 @@
 // Tâche planifiée (chaque nuit) : efface les données personnelles des commandes anciennes.
 // - commandes payées : effacées CONSERVATION_JOURS après le paiement
 // - commandes jamais payées : effacées après 2 jours
+// - compteurs anti-abus de la lecture de factures : effacés après 2 jours
 // La preuve de paiement (montant, date, référence) reste dans votre espace SumUp.
-import { commandes, CONSERVATION_JOURS } from "./_lib/stockage.mjs";
+import { commandes, CONSERVATION_JOURS, magasin } from "./_lib/stockage.mjs";
 
 export async function purger(maintenant = Date.now()) {
   const store = commandes();
@@ -16,6 +17,12 @@ export async function purger(maintenant = Date.now()) {
       await store.delete(key);
       effacees++;
     }
+  }
+  // compteurs de lectures de factures (clés « AAAA-MM-JJ… ») : gardés 2 jours
+  const limites = magasin("limites");
+  const hier = new Date(maintenant - 86400000).toISOString().slice(0, 10);
+  for (const { key } of (await limites.list()).blobs) {
+    if (key.slice(0, 10) < hier) await limites.delete(key);
   }
   return effacees;
 }

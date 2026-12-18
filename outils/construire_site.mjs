@@ -166,6 +166,7 @@ function faqGenerale(lg) {
   const T = (s, v) => t(lg, s, v);
   return [
     [T("Combien ça coûte ?"), T("L'aperçu est gratuit. Pour télécharger votre lettre complète en PDF, prête à imprimer, c'est {prix}, payés une seule fois. Pas d'abonnement, rien d'autre à payer.", { prix: prix(lg) })],
+    [T("Puis-je remplir le formulaire avec ma facture ?"), T("Oui : prenez en photo une facture ou votre contrat (ou envoyez le PDF). Notre assistant lit vos nom, adresse, numéro de client et les coordonnées de l'entreprise, et remplit le formulaire. Vous vérifiez avant de continuer. Le document n'est pas conservé.")],
     [T("Pouvez-vous envoyer la lettre pour moi ?"), T("Oui, pour la plupart des lettres : pour {prix}, nous l'envoyons par e-mail à l'entreprise, en votre nom, et vous recevez aussitôt la preuve d'envoi et le PDF. Pour les lettres qui doivent légalement partir en recommandé (préavis de location, par exemple), seul le téléchargement est proposé.", { prix: prix(lg, PRIX_ENVOI_EMAIL) })],
     [T("Pour quels pays ?"), T("La Belgique, la France et les Pays-Bas. Vous choisissez le pays en préparant votre lettre, et vous pouvez le changer à tout moment en haut à droite : la lettre suit alors la loi de ce pays.")],
     [T("Comment j'envoie ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la en recommandé : en Belgique par envoi recommandé bpost, en France en lettre recommandée avec avis de réception, aux Pays-Bas en envoi recommandé PostNL (aangetekend). Gardez la preuve de dépôt : c'est votre preuve.")],
@@ -318,6 +319,13 @@ function formulaire(c, m) {
       ? "Votre lettre sera rédigée en néerlandais : c'est la langue attendue par les entreprises néerlandaises."
       : "Votre lettre sera rédigée en français : c'est la langue attendue par les entreprises françaises."))}</p>`;
   }
+  html += `
+        <div class="facture-bloc" hidden>
+          <input type="file" accept="image/*,application/pdf" hidden>
+          <button type="button" class="btn-facture">📄 ${esc(T("Remplir avec ma facture"))}</button>
+          <small>${esc(T("Photo ou PDF d'une facture ou de votre contrat : nous remplissons le formulaire pour vous. Le document n'est pas conservé."))}</small>
+          <p class="facture-etat" role="status" aria-live="polite"></p>
+        </div>`;
   const groupes = [...new Set(m.champs.map((ch) => ch.groupe))];
   return html + groupes.map((g) => `
         <fieldset><legend>${esc(T(g))}</legend>
@@ -434,7 +442,8 @@ function pagesLegales(lg) {
     + h("Pourquoi") + p("Uniquement pour générer votre lettre et vous la transmettre (exécution du contrat). Elles ne sont jamais revendues ni utilisées à des fins publicitaires.")
     + h("Combien de temps") + p("Les informations de l'aperçu ne sont pas enregistrées. Celles d'une commande sont effacées automatiquement 30 jours après le paiement, ou 2 jours après si le paiement n'est pas finalisé. La preuve de paiement (date, montant, référence) est conservée par notre prestataire de paiement, conformément à ses obligations légales.")
     + h("Recherche d'adresse") + p("Le nom de société que vous tapez est envoyé à l'annuaire officiel des entreprises (France : recherche-entreprises.api.gouv.fr ; Belgique : Banque-Carrefour des Entreprises) pour trouver son adresse. Aucune donnée vous concernant n'est transmise.")
-    + h("Prestataires") + p("Hébergement : Netlify. Paiement : SumUp. Envoi des e-mails : Resend.")
+    + h("Prestataires") + p("Hébergement : Netlify. Paiement : SumUp. Envoi des e-mails : Resend. Lecture des factures : Anthropic (Claude).")
+    + h("Lecture de votre facture") + p("Si vous utilisez « Remplir avec ma facture », la photo ou le PDF est transmis à Anthropic, qui fournit l'intelligence artificielle Claude, uniquement pour en extraire les informations utiles à votre lettre. Le document n'est pas enregistré sur nos serveurs et Anthropic ne l'utilise pas pour entraîner ses modèles. Votre adresse IP n'est conservée que sous forme d'empreinte irréversible, deux jours au plus, pour limiter les abus.")
     + h("Envoi par e-mail") + p("Si vous choisissez l'envoi par e-mail, votre lettre (avec les informations qu'elle contient) et votre adresse e-mail sont transmises à l'entreprise destinataire, à l'adresse que vous indiquez, pour qu'elle puisse vous répondre.")
     + h("Vos droits") + p("Vous pouvez demander l'accès, la rectification ou l'effacement de vos données en écrivant à {email}. Vous pouvez aussi saisir l'Autorité de protection des données (autoriteprotectiondonnees.be) ou, si vous résidez en France, la CNIL (cnil.fr).", { email: e.email })
     + p("Ce site n'utilise pas de cookies publicitaires ni de traceurs."));

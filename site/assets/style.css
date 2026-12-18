@@ -207,3 +207,16 @@ legend { font-weight: 700; padding: 0 6px; }
 .alerte { background: #fff6ed; border: 1px solid #f9dbaf; color: var(--orange); border-radius: 12px; padding: 12px 14px; }
 .btn-second { background: #fff; color: var(--bleu); border: 2px solid var(--bleu); }
 .btn-second:hover { background: var(--clair); }
+
+/* « Remplir avec ma facture » */
+.facture-bloc { border: 2px dashed var(--bord); border-radius: 14px; padding: 14px 16px; margin: 0 0 18px; background: var(--clair); }
+.facture-bloc[hidden] { display: none; }
+.btn-facture { background: #fff; color: var(--bleu); border: 2px solid var(--bleu); border-radius: 10px; padding: 10px 16px; font: inherit; font-weight: 700; cursor: pointer; }
+.btn-facture:hover { background: #eef3fa; }
+.btn-facture:disabled { opacity: .6; cursor: wait; }
+.facture-bloc small { display: block; color: var(--doux); font-size: .84rem; margin-top: 8px; }
+.facture-etat { margin: 8px 0 0; font-size: .92rem; }
+.facture-etat:empty { display: none; }
+.facture-etat.ok { color: var(--vert); font-weight: 600; }
+.facture-etat.erreur { color: #c01048; }
+.champ.auto-rempli input, .champ.auto-rempli select { background: #fffbe6; border-color: #f5c84c; }
