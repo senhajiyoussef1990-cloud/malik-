@@ -282,3 +282,7 @@ SOLOS = {
                 fin="[excited] Colette, le super-sens le plus mystérieux de la saison. [amused] Les cinq autres sont dans l'épisode Les Super-Sens. Abonne-toi. Et ne te perds pas en route."),
     },
 }
+
+# saison 2
+from solos_saison2 import SOLOS2, EPISODES2
+SOLOS.update(SOLOS2); EPISODES.update(EPISODES2)

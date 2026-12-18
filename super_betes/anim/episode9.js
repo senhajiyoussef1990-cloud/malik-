@@ -59,18 +59,18 @@ function secPascal() {
     activite: (c, t, T, k) => activitePascal(c, t, k),
     monde: (c, t, T) => { for (let i = 0; i < 14; i++) bambou(c, 60 + i * 140 + (i % 3) * 30, GSOL - 120 - (i % 2) * 20, 700 + (i % 4) * 80, i % 2 ? '#7ab84a' : '#8ac858', (i % 3 - 1) * .04);
       const n = Math.min(14, 3 + Math.floor((t - TL.S.s6.debut) / 7)); for (let i = 0; i < n; i++) { c.save(); c.translate(560 + (i % 5) * 26, GSOL - 10 - Math.floor(i / 5) * 22); c.rotate(-1.57 + (i % 3) * .1); bambou(c, 0, 0, 160, '#c8d890'); c.restore(); } },
-    jeu: [['s6_00', 'gentil', 1.6, 'fier'], ['s6_01', 'quatorze', 1.4, 'oui'], ['s6_02', 'carnivore', 1.6, 'take'], ['s6_03', 'toilettes', 1.6, 'boude']],
+    jeu: [['s6_00', 'gentil', 1.6, 'fier'], ['s6_01', '14', 1.4, 'oui'], ['s6_02', 'carnivore', 1.6, 'take'], ['s6_03', 'toilettes', 1.6, 'boude']],
     gags: (C, T) => {
       T.ventre = M('s6_02', 'ventre'); T.zen = M('s6_04', 'zen'); for (const w of ['mange', 'bambou', 'macher']) son('crunch', M('s6_01', w), .3);
       v0(C, 's6_00', 'quatre', '#f4ecd8', (c, d) => { horloge(c, 320, 210, 150, d * 4); lbl(c, '16 H 00', 320, 390, 36, ROUGE); }, 'g', 'IL N\'A PAS FINI');
       v(C, 's6_00', 'salade', '#eef8e0', (c, d) => { for (let i = 0; i < Math.min(6, 1 + Math.floor(d * 2.5)); i++) plat(c, 120 + (i % 3) * 200, 160 + Math.floor(i / 3) * 160, .7, (k) => { k.fillStyle = '#6ac04a'; k.beginPath(); k.arc(0, -16, 40, Math.PI, 0); k.fill(); }); }, 'g', 'UNE SALADE… PUIS TOUTES');
-      C.cpt(M('s6_01', 'douze') - .1, 12, 38, ' KG', W * .3, 300, 140, 'de bambou par jour', M('s6_01', 'avaler') - .2);
+      C.cpt(M('s6_01', '12') - .1, 12, 38, ' KG', W * .3, 300, 140, 'de bambou par jour', M('s6_01', 'avaler') - .2);
       v(C, 's6_01', 'mâcher', '#f4ecd8', (c, d) => { horloge(c, 200, 210, 120, d * 25); panda(c, 470, 400, .35, { t: d, mache: 1 }); lbl(c, '14 H / JOUR', 320, 60, 36, ROUGE); }, 'g', 'IL MÂCHE');
       v(C, 's6_01', 'ecole', '#e8f0ff', (c, d) => { plein(c, '#2a5a3a'); c.beginPath(); c.rect(80, 60, 480, 260); remplir(c); lbl(c, 'ÉCOLE : 8 H', 320, 140, 40, '#fff', '#2a5a3a'); lbl(c, 'PASCAL : 14 H', 320, 230, 40, JAUNE, '#2a5a3a'); }, 'g', 'PLUS LONG QUE L\'ÉCOLE');
       v(C, 's6_02', 'carnivore', '#fff0e8', (c, d) => { plein(c, '#f4c0b0'); c.beginPath(); c.roundRect(120, 120, 400, 180, 90); remplir(c); c.strokeStyle = '#c86a6a'; c.lineWidth = 30; c.lineCap = 'round'; c.beginPath(); c.moveTo(180, 210); c.bezierCurveTo(280, 140, 360, 280, 460, 210); c.stroke(); const k = (d * .4) % 1; bambou(c, lerp(150, 480, k), 230, 50, '#8ac850', 1.57); lbl(c, 'CARNIVORE', 320, 360, 36, ROUGE); }, 'g', 'UN VENTRE D\'OURS');
       v(C, 's6_02', 'ressort', '#eef8e0', (c, d) => { const k = clamp(d / 1.5); bambou(c, 100 + k * 420, 260, 80, '#8ac850', 1.57); lbl(c, 'ENTRÉE', 110, 120, 30); lbl(c, 'SORTIE', 520, 120, 30); fleche(c, 160, 170, 480, 170, 1, BRUN); lbl(c, 'PRESQUE INTACT', 320, 300, 30, ROUGE); }, 'g', 'IL RESSORT PRESQUE INTACT');
       v(C, 's6_02', 'steak', '#fff4e8', (c, d) => { plat(c, 200, 260, 1, (k) => { k.fillStyle = '#6ac04a'; k.beginPath(); k.arc(0, -16, 50, Math.PI, 0); k.fill(); }); lbl(c, '≠', 320, 240, 80); plein(c, '#a03a2a'); c.beginPath(); c.ellipse(460, 240, 80, 50, .2, 0, 7); remplir(c); }, 'g', 'SALADE ≠ STEAK');
-      C.cpt(M('s6_03', 'quarante') - .1, 0, 40, '', W * .3, 300, 150, 'crottes par jour', M('s6_03', 'buffet') - .2);
+      C.cpt(M('s6_03', '40') - .1, 0, 40, '', W * .3, 300, 150, 'crottes par jour', M('s6_03', 'buffet') - .2);
       v(C, 's6_03', 'toilettes', '#e8f0f8', (c, d) => { plein(c, '#fff'); c.beginPath(); c.rect(360, 60, 200, 300); remplir(c); lbl(c, 'WC', 460, 120, 50, '#2a6ab0'); plein(c, '#7a4a2a'); c.beginPath(); c.rect(60, 260, 260, 30); remplir(c); lbl(c, 'RÉSERVÉ', 190, 230, 28, ROUGE); panda(c, 190, 400, .25, { t: d, mache: 1 }); }, 'g', 'TABLE RÉSERVÉE');
       v(C, 's6_04', 'plaint', '#eef8e0', (c, d) => { panda(c, 320, 390, .5, { t: d, mache: 1, sourire: 1, ferme: .5 }); emo(c, 'notes', 380, 120, 80, d); }, 'g', 'IL NE SE PLAINT JAMAIS');
     },
@@ -127,11 +127,11 @@ function secSuzanne() {
       T.coeur = M('s4_01', 'coeur'); T.bus = M('s4_01', 'bus'); T.saut = M('s4_04', 'insectes');
       v(C, 's4_00', 'euro', '#f4ecd8', (c, d) => { rond(c, 220, 220, 120, '#d8b040'); lbl(c, '1 €', 220, 220, 70, '#8a6a10', '#d8b040'); musaraigne(c, 420, 330, .5, { t: d }); lbl(c, '1,8 G', 450, 130, 40, ROUGE); }, 'g', 'PLUS LÉGÈRE QU\'UNE PIÈCE');
       v(C, 's4_00', 'lundi', '#fff0e0', (c, d) => { musaraigne(c, 300, 340, .6, { t: d, croque: 1 }); emo(c, 'colere', 360, 160, 90, d); lbl(c, 'J\'AI FAIM', 320, 60, 40, ROUGE); }, 'g', 'TOUJOURS AFFAMÉE');
-      C.cpt(M('s4_01', 'mille') - .1, 70, 1000, '', W * .3, 300, 150, 'battements par minute', M('s4_01', 'tien') - .1);
+      C.cpt(M('s4_01', '1') - .1, 70, 1000, '', W * .3, 300, 150, 'battements par minute', M('s4_01', 'tien') - .1);
       v(C, 's4_01', 'tien', '#fff0f0', (c, d) => { coeurForme(c, 180, 220, 70 + 6 * Math.abs(Math.sin(d * 3))); lbl(c, 'TOI : 70', 180, 360, 34); coeurForme(c, 470, 220, 50 + 10 * Math.abs(Math.sin(d * 40)), '#ff4a6a'); lbl(c, 'SUZANNE : 1000', 470, 360, 30, ROUGE); }, 'g', 'TOI CONTRE SUZANNE');
       v(C, 's4_01', 'bus', '#e8f0f8', (c, d) => { vsol(c, 340, '#9a9aa0'); plein(c, '#f0c030'); c.beginPath(); c.roundRect(380 - d * 60, 160, 240, 140, 16); remplir(c); rond(c, 420 - d * 60, 310, 26, '#2a2a2a'); rond(c, 570 - d * 60, 310, 26, '#2a2a2a'); musaraigne(c, 150 + d * 30, 340, .4, { t: d, course: d * 30 }); }, 'g', 'ELLE A RATÉ SON BUS');
       v(C, 's4_02', 'poids', '#f4ecd8', (c, d) => { balance(c, 320, 380, 1, Math.sin(d * 2) * .05); musaraigne(c, 140, 195, .3, { t: d }); for (let i = 0; i < 4; i++) grillon(c, 470 + (i % 2) * 40, 200 - Math.floor(i / 2) * 26, .5, d); lbl(c, 'CHAQUE JOUR', 320, 60, 36, ROUGE); }, 'g', 'SON POIDS EN INSECTES');
-      C.cpt(M('s4_02', 'quarante') - .1, 0, 40, ' KG', W * .3, 300, 150, 'pour toi, chaque jour', M('s4_02', 'mere') - .2);
+      C.cpt(M('s4_02', '40') - .1, 0, 40, ' KG', W * .3, 300, 150, 'pour toi, chaque jour', M('s4_02', 'mere') - .2);
       v(C, 's4_03', 'sieste', '#1a2040', (c, d) => { const ph = d % 1.6 < .8; musaraigne(c, 320, 330, .55, { t: d, ferme: ph ? 1 : 0, croque: ph ? 0 : 1 }); if (ph) emo(c, 'zzz', 380, 150, 80, d); else lbl(c, 'MIAM !', 470, 100, 40, JAUNE, '#1a2040'); }, 'g', 'MANGER, DORMIR, MANGER');
       v(C, 's4_03', 'heures', '#2a2a3a', (c, d) => { horloge(c, 320, 210, 140, d * 3); lbl(c, 'DANGER', 320, 380, 40, ROUGE, '#fff'); }, 'g', 'QUELQUES HEURES À JEUN');
       v(C, 's4_04', 'gros', '#f4ecd8', (c, d) => { vsol(c, 340, '#a8784a'); sauterelle(c, 420, 340, 1.4, d, 1); musaraigne(c, 170, 340, .5, { t: d, croque: 1 }); emo(c, 'eclair', 300, 200, 90, d); }, 'g', 'PRESQUE AUSSI GROSSE QU\'ELLE');
@@ -185,7 +185,7 @@ function secCoco() {
       v(C, 's2_00', 'piece', '#f4ecd8', (c, d) => { rond(c, 200, 230, 110, '#c8c8d0'); lbl(c, '2 G', 200, 230, 60, '#5a5a6a', '#c8c8d0'); colibri(c, 470, 230, .6, { t: d }); }, 'g', 'QUELQUES GRAMMES');
       v(C, 's2_00', 'arriere', '#e8f8ff', (c, d) => { colibri(c, 420 - (d * 100) % 300, 220, .7, { t: d }); fleche(c, 500, 360, 180, 360, 1, ROUGE); lbl(c, 'MARCHE ARRIÈRE', 320, 60, 36, ROUGE); }, 'g', 'IL VOLE EN ARRIÈRE');
       C.cpt(M('s2_01', 'dizaines') - .1, 0, 50, '', W * .3, 300, 150, 'battements d\'ailes / seconde', M('s2_01', 'moteurs') - .1);
-      C.cpt(M('s2_01', 'mille') - .1, 0, 1000, '', W * .3, 300, 150, 'battements de cœur / minute', M('s2_01', 'voiture') - .3);
+      C.cpt(M('s2_01', '1') - .1, 0, 1000, '', W * .3, 300, 150, 'battements de cœur / minute', M('s2_01', 'voiture') - .3);
       v(C, 's2_01', 'voiture', '#f4ecd8', (c, d) => { voiture(c, 320, 300, .9, d, false); plein(c, '#3a8a3a'); c.beginPath(); c.roundRect(400, 120, 90, 60, 10); remplir(c); lbl(c, 'RÉSERVOIR', 445, 90, 22); }, 'g', 'UNE VOITURE DE COURSE');
       v(C, 's2_02', 'sucree', '#fff0f4', (c, d) => { fleurRouge(c, 220, 200, 1, d); for (let i = 0; i < 4; i++) { const q = (d + i / 4) % 1; rond(c, 220, 200 + q * 100, 10, 'rgba(255,220,120,.9)'); } lbl(c, 'EAU + SUCRE', 460, 200, 40, '#c8302a'); }, 'g', 'LE NECTAR');
       C.cpt(M('s2_02', 'centaines') - .1, 0, 1000, ' FLEURS', W * .3, 300, 130, 'par jour', M('s2_02', 'dejeune') - .2);

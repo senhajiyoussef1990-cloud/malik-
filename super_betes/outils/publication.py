@@ -41,6 +41,8 @@ INFOS = {
 }
 import textes_saison1
 INFOS.update(textes_saison1.INFOS)
+import textes_saison2
+INFOS.update(textes_saison2.INFOS)
 info = INFOS[nom]
 hms = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
 chap = [f"{hms(0 if s['id'] == 's0' else tl['S'][s['id']]['debut'] + .5)} {info['chapitres'][s['id']]}" for s in E["sections"]]
