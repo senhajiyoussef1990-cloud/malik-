@@ -767,6 +767,12 @@ const D = {
   "Rappel par e-mail": ["Herinnering per e-mail","Email reminder"],
   "Si vous le demandez à l'achat, nous gardons votre adresse e-mail et votre langue pour vous envoyer un seul e-mail de rappel 11 mois plus tard. Elles sont effacées dès l'envoi du rappel, ou dès que vous l'annulez avec le lien reçu par e-mail.": ["Als je daar bij de aankoop om vraagt, bewaren we je e-mailadres en je taal om je 11 maanden later één herinneringsmail te sturen. Ze worden gewist zodra de herinnering is verstuurd, of zodra je ze annuleert met de link in je e-mail.","If you ask for it when buying, we keep your email address and language to send you a single reminder email 11 months later. They are deleted as soon as the reminder is sent, or as soon as you cancel it with the link you received by email."],
   "Facultatif : m'envoyer un seul e-mail de rappel dans 11 mois, pour vérifier mes contrats avant leur renouvellement.": ["Optioneel: stuur me over 11 maanden één herinneringsmail om mijn contracten te controleren voor ze worden verlengd.","Optional: send me a single reminder email in 11 months to check my contracts before they renew."],
+  "Rechercher une lettre ou une entreprise": ["Zoek een brief of een bedrijf","Search for a letter or a company"],
+  "Ex. : Proximus, salle de sport…": ["Bijv.: Proximus, sportschool…","E.g. Proximus, gym…"],
+  "Aucun résultat. Choisissez la lettre la plus proche ci-dessous : vous pourrez indiquer n'importe quelle entreprise.": ["Geen resultaten. Kies hieronder de brief die het best past: u kunt elk bedrijf invullen.","No results. Pick the closest letter below: you can enter any company."],
+  "Envoyez-la en recommandé, ou laissez-nous l'envoyer par e-mail à l'entreprise pour {prix}, avec preuve d'envoi.": ["Verstuur hem aangetekend, of laat ons hem voor {prix} per e-mail naar het bedrijf sturen, met verzendbewijs.","Send it by registered post, or let us email it to the company for {prix}, with proof of sending."],
+  "On l'envoie pour vous par e-mail — {prix}": ["Wij versturen hem per e-mail — {prix}","We email it for you — {prix}"],
+  "Envoi à l'entreprise en votre nom, avec preuve d'envoi": ["Naar het bedrijf, in uw naam, met verzendbewijs","Sent to the company in your name, with proof of sending"],
 };
 
 export const TRADUCTIONS = { nl: {}, en: {} };

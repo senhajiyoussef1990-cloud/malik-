@@ -61,32 +61,32 @@
           <small>A photo or PDF of an invoice or your contract: we fill in the form for you. The document is not kept.</small>
           <p class="facture-etat" role="status" aria-live="polite"></p>
         </div>
-        <fieldset><legend>Your details</legend>
+        <fieldset><legend>Your details</legend><div class="grille-champs">
           <div class="champ"><label for="f-civilite">Title</label><select id="f-civilite" name="civilite"><option value="">—</option><option value="Madame">Ms</option><option value="Monsieur">Mr</option></select></div>
-          <div class="champ"><label for="f-prenom">First name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
-          <div class="champ"><label for="f-nom">Last name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
+          <div class="champ demi"><label for="f-prenom">First name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
+          <div class="champ demi"><label for="f-nom">Last name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
           <div class="champ"><label for="f-adresse">Address <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-adresse" name="adresse" maxlength="120" required autocomplete="street-address"><small>Street and number</small></div>
-          <div class="champ"><label for="f-cp">Postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
-          <div class="champ"><label for="f-ville">Town / city <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
-        </fieldset>
-        <fieldset><legend>Recipient</legend>
+          <div class="champ demi"><label for="f-cp">Postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
+          <div class="champ demi"><label for="f-ville">Town / city <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
+        </div></fieldset>
+        <fieldset><legend>Recipient</legend><div class="grille-champs">
           <div class="champ recherche-org" data-annuaire="auto"><label for="f-organisme">Insurer <span class="requis" aria-hidden="true">*</span></label><input role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" type="text" id="f-organisme" name="organisme" maxlength="120" required><ul class="suggestions" role="listbox" hidden></ul><small>Type the name and pick from the list: the address fills in by itself.</small><div class="org-choisie" hidden></div></div>
           <div class="champ" data-detail><label for="f-org_service">Department (optional)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>E.g. Cancellations department</small></div>
           <div class="champ" data-detail><label for="f-org_adresse">Recipient&#39;s address</label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120"><small>Street, or PO box</small></div>
           <div class="champ" data-detail><label for="f-org_cp">Recipient&#39;s postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
           <div class="champ" data-detail><label for="f-org_ville">Recipient&#39;s town / city <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
-        </fieldset>
-        <fieldset><legend>Your contract</legend>
+        </div></fieldset>
+        <fieldset><legend>Your contract</legend><div class="grille-champs">
           <div class="champ"><label for="f-num_contrat">Contract number <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-num_contrat" name="num_contrat" maxlength="120" required></div>
           <div class="champ"><label for="f-type">Contract type (optional)</label><input type="text" id="f-type" name="type" maxlength="120"><small>E.g. car, school, pet insurance…</small></div>
-          <div class="champ"><label for="f-date_echeance">Contract expiry date <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_echeance" name="date_echeance" maxlength="120" required></div>
+          <div class="champ demi"><label for="f-date_echeance">Contract expiry date <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_echeance" name="date_echeance" maxlength="120" required></div>
           <div class="champ"><label for="f-avis">Renewal notice</label><select id="f-avis" name="avis"><option value="normal">Received in time (or I am respecting the notice period)</option><option value="tardif">Received less than 15 days before the deadline, or after</option><option value="absent">Never received, and the contract was renewed</option></select></div>
-          <div class="champ" data-si="avis" data-si-valeurs="tardif"><label for="f-date_avis">Date the renewal notice was sent</label><input type="date" id="f-date_avis" name="date_avis" maxlength="120"></div>
-        </fieldset>
-        <fieldset><legend>Signature</legend>
-          <div class="champ"><label for="f-lieu">Signed at (town)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Default: your town</small></div>
-          <div class="champ"><label for="f-date">Date of the letter</label><input type="date" id="f-date" name="date" maxlength="120"><small>Default: today</small></div>
-        </fieldset>
+          <div class="champ demi" data-si="avis" data-si-valeurs="tardif"><label for="f-date_avis">Date the renewal notice was sent</label><input type="date" id="f-date_avis" name="date_avis" maxlength="120"></div>
+        </div></fieldset>
+        <fieldset><legend>Signature</legend><div class="grille-champs">
+          <div class="champ demi"><label for="f-lieu">Signed at (town)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Default: your town</small></div>
+          <div class="champ demi"><label for="f-date">Date of the letter</label><input type="date" id="f-date" name="date" maxlength="120"><small>Default: today</small></div>
+        </div></fieldset>
       <p class="mention-champs"><span class="requis">*</span> required fields</p>
     </form>
     <aside class="apercu-zone">
@@ -98,8 +98,8 @@
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">Get my complete letter — €1.49</button>
         <p class="petit">Print-ready PDF · secure card payment · no subscription</p>
+        <button type="button" class="option-email"><b>We email it for you — €2.49</b><span>Sent to the company in your name, with proof of sending</span></button>
         <p class="petit"><a href="/assets/exemples/exemple-fr.pdf" target="_blank" rel="noopener">See an example of a complete letter (PDF)</a></p>
-        <p class="petit"><button type="button" class="option-email">Or sent to the company by email for you, with proof of sending: €2.49</button></p>
       </div>
     </aside>
   </div>

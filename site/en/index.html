@@ -44,6 +44,12 @@
     <div>
       <h1>Write your cancellation letter online. We send it for you.</h1>
       <p>Subscription, insurance, housing, purchase: choose your letter below and fill in a few fields. Download it as a PDF for €1.49, or we email it to the company, with proof of sending, for €2.49.</p>
+      <form class="recherche" role="search" onsubmit="return false">
+        <label for="q" class="visuel-cache">Search for a letter or a company</label>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <input id="q" type="search" autocomplete="off" placeholder="E.g. Proximus, gym…">
+      </form>
+      <p class="recherche-vide" hidden>No results. Pick the closest letter below: you can enter any company.</p>
     </div>
     <svg class="illus" viewBox="0 0 440 380" aria-hidden="true" focusable="false">
   <g transform="rotate(-6 210 190)">
@@ -164,7 +170,7 @@
     <div class="etapes">
       <div class="etape"><h3>Fill in</h3><p>Choose your letter and answer a few simple questions. The preview updates live.</p></div>
       <div class="etape"><h3>Download</h3><p>Pay €1.49 by card and instantly download your complete, print-ready letter as a PDF.</p></div>
-      <div class="etape"><h3>Send</h3><p>Sign it and send it by registered mail. Deadlines and documents to enclose are shown.</p></div>
+      <div class="etape"><h3>Send</h3><p>Send it by registered post, or let us email it to the company for €2.49, with proof of sending.</p></div>
     </div>
   </div>
 </section>
@@ -232,6 +238,33 @@ document.addEventListener("click", function (e) {
   appliquer(pays);
   document.querySelectorAll("[data-choisir-pays]").forEach(function (b) {
     b.addEventListener("click", function () { appliquer(b.dataset.choisirPays); });
+  });
+  // Recherche : filtre les lettres et les entreprises pendant la frappe
+  var q = document.getElementById("q"), vide = document.querySelector(".recherche-vide");
+  function norm(t) { return String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function filtrer() {
+    var mots = norm(q.value).split(/s+/).filter(Boolean), total = 0;
+    function ok(el) { var t = norm(el.textContent); return mots.every(function (m) { return t.indexOf(m) >= 0; }); }
+    [[".bloc-cat", ".carte-lettre"], [".colonnes-entreprises > div", "li"]].forEach(function (r) {
+      document.querySelectorAll(r[0]).forEach(function (bloc) {
+        var n = 0;
+        bloc.querySelectorAll(r[1]).forEach(function (el) { var v = ok(el); el.hidden = !v; if (v) n++; });
+        bloc.hidden = !n; total += n;
+      });
+    });
+    ["lettres", "entreprises"].forEach(function (id) {
+      var sec = document.getElementById(id);
+      sec.hidden = mots.length > 0 && !sec.querySelector(id === "lettres" ? ".carte-lettre:not([hidden])" : "li:not([hidden])");
+    });
+    document.getElementById("lettres").classList.toggle("en-recherche", mots.length > 0);
+    vide.hidden = !mots.length || total > 0;
+    if (!total && mots.length) document.getElementById("lettres").hidden = false, document.querySelectorAll(".bloc-cat, .carte-lettre").forEach(function (el) { el.hidden = false; });
+  }
+  q.addEventListener("input", filtrer);
+  q.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter") return;
+    var l = document.querySelector("#lettres:not([hidden]) .carte-lettre:not([hidden]), #entreprises:not([hidden]) li:not([hidden]) a");
+    if (l && q.value.trim()) location.href = l.href;
   });
 })();
 </script>

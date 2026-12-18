@@ -61,32 +61,32 @@
           <small>Photo ou PDF d&#39;une facture ou de votre contrat : nous remplissons le formulaire pour vous. Le document n&#39;est pas conservé.</small>
           <p class="facture-etat" role="status" aria-live="polite"></p>
         </div>
-        <fieldset><legend>Vous</legend>
+        <fieldset><legend>Vous</legend><div class="grille-champs">
           <div class="champ"><label for="f-civilite">Civilité</label><select id="f-civilite" name="civilite"><option value="">—</option><option value="Madame">Madame</option><option value="Monsieur">Monsieur</option></select></div>
-          <div class="champ"><label for="f-prenom">Prénom <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
-          <div class="champ"><label for="f-nom">Nom <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
+          <div class="champ demi"><label for="f-prenom">Prénom <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
+          <div class="champ demi"><label for="f-nom">Nom <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
           <div class="champ"><label for="f-adresse">Adresse <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-adresse" name="adresse" maxlength="120" required autocomplete="street-address"><small>Numéro et rue</small></div>
-          <div class="champ"><label for="f-cp">Code postal <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
-          <div class="champ"><label for="f-ville">Ville <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
-        </fieldset>
-        <fieldset><legend>Destinataire</legend>
+          <div class="champ demi"><label for="f-cp">Code postal <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
+          <div class="champ demi"><label for="f-ville">Ville <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
+        </div></fieldset>
+        <fieldset><legend>Destinataire</legend><div class="grille-champs">
           <div class="champ"><label for="f-organisme">Vendeur <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-organisme" name="organisme" maxlength="120" required><small>Le magasin ou site où vous avez acheté (pas le fabricant)</small></div>
           <div class="champ" data-detail><label for="f-org_service">Service (facultatif)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>Ex. : Service résiliation</small></div>
           <div class="champ" data-detail><label for="f-org_adresse">Adresse du destinataire</label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120"><small>Rue, ou boîte postale (TSA, BP, CS…)</small></div>
           <div class="champ" data-detail><label for="f-org_cp">Code postal du destinataire <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
           <div class="champ" data-detail><label for="f-org_ville">Ville du destinataire <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
-        </fieldset>
-        <fieldset><legend>Votre achat</legend>
+        </div></fieldset>
+        <fieldset><legend>Votre achat</legend><div class="grille-champs">
           <div class="champ"><label for="f-produit">Produit <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-produit" name="produit" maxlength="120" required><small>Marque et modèle</small></div>
           <div class="champ"><label for="f-num_commande">Numéro de commande ou de facture</label><input type="text" id="f-num_commande" name="num_commande" maxlength="120"></div>
-          <div class="champ"><label for="f-date_achat">Date d&#39;achat ou de livraison <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_achat" name="date_achat" maxlength="120" required></div>
+          <div class="champ demi"><label for="f-date_achat">Date d&#39;achat ou de livraison <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_achat" name="date_achat" maxlength="120" required></div>
           <div class="champ"><label for="f-defaut">Description du problème <span class="requis" aria-hidden="true">*</span></label><textarea id="f-defaut" name="defaut" rows="3" maxlength="600" required></textarea></div>
           <div class="champ"><label for="f-solution">Vous demandez</label><select id="f-solution" name="solution"><option value="reparation">La réparation</option><option value="remplacement">Le remplacement</option></select></div>
-        </fieldset>
-        <fieldset><legend>Signature</legend>
-          <div class="champ"><label for="f-lieu">Fait à (ville)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Par défaut : votre ville</small></div>
-          <div class="champ"><label for="f-date">Date de la lettre</label><input type="date" id="f-date" name="date" maxlength="120"><small>Par défaut : aujourd&#39;hui</small></div>
-        </fieldset>
+        </div></fieldset>
+        <fieldset><legend>Signature</legend><div class="grille-champs">
+          <div class="champ demi"><label for="f-lieu">Fait à (ville)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Par défaut : votre ville</small></div>
+          <div class="champ demi"><label for="f-date">Date de la lettre</label><input type="date" id="f-date" name="date" maxlength="120"><small>Par défaut : aujourd&#39;hui</small></div>
+        </div></fieldset>
       <p class="mention-champs"><span class="requis">*</span> champs obligatoires</p>
     </form>
     <aside class="apercu-zone">
@@ -98,8 +98,8 @@
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">Obtenir ma lettre complète — 1,49 €</button>
         <p class="petit">PDF prêt à imprimer · paiement sécurisé par carte · sans abonnement</p>
+        <button type="button" class="option-email"><b>On l&#39;envoie pour vous par e-mail — 2,49 €</b><span>Envoi à l&#39;entreprise en votre nom, avec preuve d&#39;envoi</span></button>
         <p class="petit"><a href="/assets/exemples/exemple-nl.pdf" target="_blank" rel="noopener">Voir un exemple de lettre complète (PDF)</a></p>
-        <p class="petit"><button type="button" class="option-email">Ou envoyée pour vous par e-mail à l&#39;entreprise, avec preuve d&#39;envoi : 2,49 €</button></p>
       </div>
     </aside>
   </div>

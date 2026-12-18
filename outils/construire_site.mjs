@@ -285,6 +285,33 @@ function accueil(lg) {
   document.querySelectorAll("[data-choisir-pays]").forEach(function (b) {
     b.addEventListener("click", function () { appliquer(b.dataset.choisirPays); });
   });
+  // Recherche : filtre les lettres et les entreprises pendant la frappe
+  var q = document.getElementById("q"), vide = document.querySelector(".recherche-vide");
+  function norm(t) { return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function filtrer() {
+    var mots = norm(q.value).split(/\s+/).filter(Boolean), total = 0;
+    function ok(el) { var t = norm(el.textContent); return mots.every(function (m) { return t.indexOf(m) >= 0; }); }
+    [[".bloc-cat", ".carte-lettre"], [".colonnes-entreprises > div", "li"]].forEach(function (r) {
+      document.querySelectorAll(r[0]).forEach(function (bloc) {
+        var n = 0;
+        bloc.querySelectorAll(r[1]).forEach(function (el) { var v = ok(el); el.hidden = !v; if (v) n++; });
+        bloc.hidden = !n; total += n;
+      });
+    });
+    ["lettres", "entreprises"].forEach(function (id) {
+      var sec = document.getElementById(id);
+      sec.hidden = mots.length > 0 && !sec.querySelector(id === "lettres" ? ".carte-lettre:not([hidden])" : "li:not([hidden])");
+    });
+    document.getElementById("lettres").classList.toggle("en-recherche", mots.length > 0);
+    vide.hidden = !mots.length || total > 0;
+    if (!total && mots.length) document.getElementById("lettres").hidden = false, document.querySelectorAll(".bloc-cat, .carte-lettre").forEach(function (el) { el.hidden = false; });
+  }
+  q.addEventListener("input", filtrer);
+  q.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter") return;
+    var l = document.querySelector("#lettres:not([hidden]) .carte-lettre:not([hidden]), #entreprises:not([hidden]) li:not([hidden]) a");
+    if (l && q.value.trim()) location.href = l.href;
+  });
 })();
 </script>`,
     corps: `
@@ -293,6 +320,12 @@ function accueil(lg) {
     <div>
       <h1>${esc(T("Préparez votre lettre de résiliation en ligne. On l'envoie pour vous."))}</h1>
       <p>${esc(T("Abonnement, assurance, logement, achat : choisissez votre lettre ci-dessous et remplissez quelques champs. Téléchargez-la en PDF pour {prix}, ou nous l'envoyons par e-mail à l'entreprise, avec preuve d'envoi, pour {prixEmail}.", { prix: P, prixEmail: prix(lg, PRIX_ENVOI_EMAIL) }))}</p>
+      <form class="recherche" role="search" onsubmit="return false">
+        <label for="q" class="visuel-cache">${esc(T("Rechercher une lettre ou une entreprise"))}</label>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <input id="q" type="search" autocomplete="off" placeholder="${esc(T("Ex. : Proximus, salle de sport…"))}">
+      </form>
+      <p class="recherche-vide" hidden>${esc(T("Aucun résultat. Choisissez la lettre la plus proche ci-dessous : vous pourrez indiquer n'importe quelle entreprise."))}</p>
     </div>
     ${ILLUSTRATION}
   </div>
@@ -320,7 +353,7 @@ function accueil(lg) {
     <div class="etapes">
       <div class="etape"><h3>${esc(T("Remplissez"))}</h3><p>${esc(T("Choisissez votre lettre et répondez à quelques questions simples. L'aperçu se met à jour en direct."))}</p></div>
       <div class="etape"><h3>${esc(T("Téléchargez"))}</h3><p>${esc(T("Payez {prix} par carte et téléchargez aussitôt votre lettre en PDF, complète et prête à imprimer.", { prix: P }))}</p></div>
-      <div class="etape"><h3>${esc(T("Envoyez"))}</h3><p>${esc(T("Signez-la et envoyez-la en recommandé. Les délais et les pièces à joindre sont indiqués."))}</p></div>
+      <div class="etape"><h3>${esc(T("Envoyez"))}</h3><p>${esc(T("Envoyez-la en recommandé, ou laissez-nous l'envoyer par e-mail à l'entreprise pour {prix}, avec preuve d'envoi.", { prix: prix(lg, PRIX_ENVOI_EMAIL) }))}</p></div>
     </div>
   </div>
 </section>
@@ -364,7 +397,8 @@ function champHtml(c, ch) {
       + `<ul class="suggestions" role="listbox" hidden></ul><small>${esc(conseil)}</small>`
       + `<div class="org-choisie" hidden></div></div>`;
   }
-  return `<div class="champ"${si}><label for="${id}">${esc(T(ch.label))}${etoile}</label>${input}${aide}</div>`;
+  const demi = ["prenom", "nom", "cp", "ville", "lieu"].includes(ch.id) || type === "date" ? " demi" : "";
+  return `<div class="champ${demi}"${si}><label for="${id}">${esc(T(ch.label))}${etoile}</label>${input}${aide}</div>`;
 }
 
 function formulaire(c, m) {
@@ -403,9 +437,9 @@ function formulaire(c, m) {
         </div>`;
   const groupes = [...new Set(m.champs.map((ch) => ch.groupe))];
   return html + groupes.map((g) => `
-        <fieldset><legend>${esc(T(g))}</legend>
+        <fieldset><legend>${esc(T(g))}</legend><div class="grille-champs">
           ${m.champs.filter((ch) => ch.groupe === g).map((ch) => champHtml(c, ch)).join("\n          ")}
-        </fieldset>`).join("");
+        </div></fieldset>`).join("");
 }
 
 function pageLettre(c, m, e = null) {
@@ -470,8 +504,8 @@ function pageLettre(c, m, e = null) {
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">${esc(T("Obtenir ma lettre complète — {prix}", { prix: P }))}</button>
         <p class="petit">${esc(T("PDF prêt à imprimer · paiement sécurisé par carte · sans abonnement"))}</p>
+        ${m.email ? `<button type="button" class="option-email"><b>${esc(T("On l'envoie pour vous par e-mail — {prix}", { prix: PE }))}</b><span>${esc(T("Envoi à l'entreprise en votre nom, avec preuve d'envoi"))}</span></button>` : ""}
         <p class="petit"><a href="/assets/exemples/exemple-${c.pays}.pdf" target="_blank" rel="noopener">${esc(T("Voir un exemple de lettre complète (PDF)"))}</a></p>
-        ${m.email ? `<p class="petit"><button type="button" class="option-email">${esc(T("Ou envoyée pour vous par e-mail à l'entreprise, avec preuve d'envoi : {prix}", { prix: PE }))}</button></p>` : ""}
       </div>
     </aside>
   </div>

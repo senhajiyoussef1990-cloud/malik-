@@ -61,34 +61,34 @@
           <small>A photo or PDF of an invoice or your contract: we fill in the form for you. The document is not kept.</small>
           <p class="facture-etat" role="status" aria-live="polite"></p>
         </div>
-        <fieldset><legend>Your details</legend>
+        <fieldset><legend>Your details</legend><div class="grille-champs">
           <div class="champ"><label for="f-civilite">Title</label><select id="f-civilite" name="civilite"><option value="">—</option><option value="Madame">Ms</option><option value="Monsieur">Mr</option></select></div>
-          <div class="champ"><label for="f-prenom">First name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
-          <div class="champ"><label for="f-nom">Last name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
+          <div class="champ demi"><label for="f-prenom">First name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
+          <div class="champ demi"><label for="f-nom">Last name <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
           <div class="champ"><label for="f-adresse">Address <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-adresse" name="adresse" maxlength="120" required autocomplete="street-address"><small>Street and number</small></div>
-          <div class="champ"><label for="f-cp">Postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
-          <div class="champ"><label for="f-ville">Town / city <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
-        </fieldset>
-        <fieldset><legend>Recipient</legend>
+          <div class="champ demi"><label for="f-cp">Postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
+          <div class="champ demi"><label for="f-ville">Town / city <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
+        </div></fieldset>
+        <fieldset><legend>Recipient</legend><div class="grille-champs">
           <div class="champ"><label for="f-organisme">Energy supplier <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-organisme" name="organisme" maxlength="120" required><small>E.g. Vattenfall, Eneco, Essent, Budget Energie…</small></div>
           <div class="champ" data-detail><label for="f-org_service">Department (optional)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>E.g. Cancellations department</small></div>
           <div class="champ" data-detail><label for="f-org_adresse">Recipient&#39;s address</label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120"><small>Street, or PO box</small></div>
           <div class="champ" data-detail><label for="f-org_cp">Recipient&#39;s postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
           <div class="champ" data-detail><label for="f-org_ville">Recipient&#39;s town / city <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
-        </fieldset>
-        <fieldset><legend>Your contract</legend>
+        </div></fieldset>
+        <fieldset><legend>Your contract</legend><div class="grille-champs">
           <div class="champ"><label for="f-num_client">Customer number <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-num_client" name="num_client" maxlength="120" required></div>
           <div class="champ"><label for="f-energie">Contract concerned</label><select id="f-energie" name="energie"><option value="elec">Electricity</option><option value="gaz">Gas</option><option value="les2">Electricity and gas</option></select></div>
           <div class="champ"><label for="f-motif">Reason</label><select id="f-motif" name="motif"><option value="demenagement">I am moving</option><option value="autre">I am cancelling without moving</option></select></div>
           <div class="champ"><label for="f-adresse_logement">Address of the property concerned</label><input type="text" id="f-adresse_logement" name="adresse_logement" maxlength="120"><small>If different from your current address</small></div>
           <div class="champ"><label for="f-ean">EAN code (optional)</label><input type="text" id="f-ean" name="ean" maxlength="120"><small>On your bill</small></div>
-          <div class="champ"><label for="f-date_effet">Requested cancellation date <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_effet" name="date_effet" maxlength="120" required></div>
+          <div class="champ demi"><label for="f-date_effet">Requested cancellation date <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_effet" name="date_effet" maxlength="120" required></div>
           <div class="champ"><label for="f-index">Meter readings (optional)</label><input type="text" id="f-index" name="index" maxlength="120"><small>Readings on the day you leave</small></div>
-        </fieldset>
-        <fieldset><legend>Signature</legend>
-          <div class="champ"><label for="f-lieu">Signed at (town)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Default: your town</small></div>
-          <div class="champ"><label for="f-date">Date of the letter</label><input type="date" id="f-date" name="date" maxlength="120"><small>Default: today</small></div>
-        </fieldset>
+        </div></fieldset>
+        <fieldset><legend>Signature</legend><div class="grille-champs">
+          <div class="champ demi"><label for="f-lieu">Signed at (town)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Default: your town</small></div>
+          <div class="champ demi"><label for="f-date">Date of the letter</label><input type="date" id="f-date" name="date" maxlength="120"><small>Default: today</small></div>
+        </div></fieldset>
       <p class="mention-champs"><span class="requis">*</span> required fields</p>
     </form>
     <aside class="apercu-zone">
@@ -100,8 +100,8 @@
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">Get my complete letter — €1.49</button>
         <p class="petit">Print-ready PDF · secure card payment · no subscription</p>
+        <button type="button" class="option-email"><b>We email it for you — €2.49</b><span>Sent to the company in your name, with proof of sending</span></button>
         <p class="petit"><a href="/assets/exemples/exemple-nl.pdf" target="_blank" rel="noopener">See an example of a complete letter (PDF)</a></p>
-        <p class="petit"><button type="button" class="option-email">Or sent to the company by email for you, with proof of sending: €2.49</button></p>
       </div>
     </aside>
   </div>

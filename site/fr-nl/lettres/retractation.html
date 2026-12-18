@@ -61,32 +61,32 @@
           <small>Foto of pdf van een factuur of je contract: wij vullen het formulier voor je in. Het document wordt niet bewaard.</small>
           <p class="facture-etat" role="status" aria-live="polite"></p>
         </div>
-        <fieldset><legend>Je gegevens</legend>
+        <fieldset><legend>Je gegevens</legend><div class="grille-champs">
           <div class="champ"><label for="f-civilite">Aanspreking</label><select id="f-civilite" name="civilite"><option value="">—</option><option value="Madame">Mevrouw</option><option value="Monsieur">De heer</option></select></div>
-          <div class="champ"><label for="f-prenom">Voornaam <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
-          <div class="champ"><label for="f-nom">Naam <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
+          <div class="champ demi"><label for="f-prenom">Voornaam <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-prenom" name="prenom" maxlength="120" required autocomplete="given-name"></div>
+          <div class="champ demi"><label for="f-nom">Naam <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-nom" name="nom" maxlength="120" required autocomplete="family-name"></div>
           <div class="champ"><label for="f-adresse">Adres <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-adresse" name="adresse" maxlength="120" required autocomplete="street-address"><small>Straat en huisnummer</small></div>
-          <div class="champ"><label for="f-cp">Postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
-          <div class="champ"><label for="f-ville">Gemeente <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
-        </fieldset>
-        <fieldset><legend>Geadresseerde</legend>
+          <div class="champ demi"><label for="f-cp">Postcode <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-cp" name="cp" maxlength="10" required autocomplete="postal-code"></div>
+          <div class="champ demi"><label for="f-ville">Gemeente <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
+        </div></fieldset>
+        <fieldset><legend>Geadresseerde</legend><div class="grille-champs">
           <div class="champ recherche-org" data-annuaire="auto"><label for="f-organisme">Verkoper / onderneming <span class="requis" aria-hidden="true">*</span></label><input role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" type="text" id="f-organisme" name="organisme" maxlength="120" required><ul class="suggestions" role="listbox" hidden></ul><small>Typ de naam en kies uit de lijst: het adres vult zich vanzelf in.</small><div class="org-choisie" hidden></div></div>
           <div class="champ" data-detail><label for="f-org_service">Dienst (optioneel)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>Bv.: Dienst opzeggingen</small></div>
           <div class="champ" data-detail><label for="f-org_adresse">Adres van de geadresseerde</label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120"><small>Straat, of postbus</small></div>
           <div class="champ" data-detail><label for="f-org_cp">Postcode van de geadresseerde <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
           <div class="champ" data-detail><label for="f-org_ville">Gemeente van de geadresseerde <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
-        </fieldset>
-        <fieldset><legend>Je aankoop</legend>
+        </div></fieldset>
+        <fieldset><legend>Je aankoop</legend><div class="grille-champs">
           <div class="champ"><label for="f-nature">Het gaat om</label><select id="f-nature" name="nature"><option value="bien">Een product</option><option value="service">Een dienst (abonnement, prestatie…)</option></select></div>
           <div class="champ"><label for="f-articles">Betrokken product(en) of dienst <span class="requis" aria-hidden="true">*</span></label><textarea id="f-articles" name="articles" rows="3" maxlength="400" required></textarea></div>
           <div class="champ"><label for="f-num_commande">Bestelnummer</label><input type="text" id="f-num_commande" name="num_commande" maxlength="120"></div>
-          <div class="champ"><label for="f-date_commande">Besteldatum <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_commande" name="date_commande" maxlength="120" required></div>
-          <div class="champ" data-si="nature" data-si-valeurs="bien"><label for="f-date_reception">Datum van ontvangst</label><input type="date" id="f-date_reception" name="date_reception" maxlength="120"></div>
-        </fieldset>
-        <fieldset><legend>Ondertekening</legend>
-          <div class="champ"><label for="f-lieu">Opgemaakt te (gemeente)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Standaard: je gemeente</small></div>
-          <div class="champ"><label for="f-date">Datum van de brief</label><input type="date" id="f-date" name="date" maxlength="120"><small>Standaard: vandaag</small></div>
-        </fieldset>
+          <div class="champ demi"><label for="f-date_commande">Besteldatum <span class="requis" aria-hidden="true">*</span></label><input type="date" id="f-date_commande" name="date_commande" maxlength="120" required></div>
+          <div class="champ demi" data-si="nature" data-si-valeurs="bien"><label for="f-date_reception">Datum van ontvangst</label><input type="date" id="f-date_reception" name="date_reception" maxlength="120"></div>
+        </div></fieldset>
+        <fieldset><legend>Ondertekening</legend><div class="grille-champs">
+          <div class="champ demi"><label for="f-lieu">Opgemaakt te (gemeente)</label><input type="text" id="f-lieu" name="lieu" maxlength="120"><small>Standaard: je gemeente</small></div>
+          <div class="champ demi"><label for="f-date">Datum van de brief</label><input type="date" id="f-date" name="date" maxlength="120"><small>Standaard: vandaag</small></div>
+        </div></fieldset>
       <p class="mention-champs"><span class="requis">*</span> verplichte velden</p>
     </form>
     <aside class="apercu-zone">
@@ -98,8 +98,8 @@
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">Mijn volledige brief — 1,49 €</button>
         <p class="petit">Pdf klaar om af te drukken · veilig betalen met kaart · geen abonnement</p>
+        <button type="button" class="option-email"><b>Wij versturen hem per e-mail — 2,49 €</b><span>Naar het bedrijf, in uw naam, met verzendbewijs</span></button>
         <p class="petit"><a href="/assets/exemples/exemple-fr.pdf" target="_blank" rel="noopener">Bekijk een voorbeeld van een volledige brief (pdf)</a></p>
-        <p class="petit"><button type="button" class="option-email">Of door ons per e-mail naar het bedrijf verstuurd, met bewijs van verzending: 2,49 €</button></p>
       </div>
     </aside>
   </div>

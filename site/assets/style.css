@@ -81,12 +81,14 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.3rem); margin: 0 0 1.4rem; }
 .grille-lettres { display: grid; }
 @media (max-width: 1000px) { .colonnes-lettres { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; } }
 @media (max-width: 600px) { .colonnes-lettres { grid-template-columns: 1fr; } }
-.carte-lettre { display: block; padding: 8px 0; border-bottom: 1px solid var(--bord); text-decoration: none; color: var(--encre); line-height: 1.3; }
+.carte-lettre { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--bord); text-decoration: none; color: var(--encre); line-height: 1.3; }
 .carte-lettre:last-child { border-bottom: 0; }
 .carte-lettre b { display: block; font-size: .98rem; }
 .carte-lettre small { color: var(--doux); font-size: .84rem; }
 .carte-lettre:hover { color: var(--encre); background: var(--pierre); box-shadow: -8px 0 0 var(--pierre), 8px 0 0 var(--pierre); }
 .carte-lettre:hover b { color: var(--rouge); }
+.carte-lettre::after, .liste-entreprises a::after { content: ""; flex: none; width: 7px; height: 7px; border-top: 2px solid var(--bord); border-right: 2px solid var(--bord); transform: rotate(45deg); margin-right: 3px; transition: transform .15s, border-color .15s; }
+.carte-lettre:hover::after, .liste-entreprises a:hover::after { border-color: var(--rouge); transform: translateX(3px) rotate(45deg); }
 .carte-lettre.autre-pays { opacity: .5; }
 .seul-pays { display: block; font-style: normal; font-size: .74rem; color: var(--doux); margin-top: 1px; }
 .garanties { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-weight: 600; font-size: .9rem; color: var(--vert); }
@@ -98,7 +100,9 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.3rem); margin: 0 0 1.4rem; }
 .etape { padding: 0 28px; border-left: 1px solid #4a4843; }
 .etape:first-child { padding-left: 0; border-left: 0; }
 .nuit h2 { margin-bottom: 2rem; }
+.etapes { counter-reset: etape; }
 .etape h3 { font-size: 1.9rem; margin: 0 0 10px; color: #fff; }
+.etape h3::before { counter-increment: etape; content: counter(etape); display: block; color: var(--rouge); font-size: 3.2rem; line-height: 1; margin-bottom: 8px; }
 .etape p { margin: 0; color: #d6d3cc; }
 @media (max-width: 820px) {
   .etapes { grid-template-columns: 1fr; gap: 24px; }
@@ -179,8 +183,11 @@ input[type=radio], input[type=checkbox] { accent-color: var(--rouge); }
 .bloc-dest { margin-top: 4px; }
 .bloc-dest > label:first-child { display: block; font-weight: 600; margin: 14px 0 4px; }
 .bloc-dest .aide { font-size: .82rem; color: var(--doux); margin: 4px 0 0; }
-.option-email { background: none; border: 0; padding: 0; font: inherit; color: var(--encre); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: left; }
-.option-email:hover { color: var(--rouge); }
+.option-email { display: block; width: 100%; margin: 4px 0 14px; background: #fff; border: 0; box-shadow: inset 0 0 0 2px var(--encre); border-radius: var(--rayon); padding: 12px 16px; font: inherit; color: var(--encre); cursor: pointer; text-align: center; }
+.option-email b { display: block; font-size: 1rem; }
+.option-email span { display: block; font-size: .84rem; color: var(--doux); margin-top: 2px; }
+.option-email:hover { background: var(--encre); color: #fff; }
+.option-email:hover span { color: #d6d3cc; }
 .modale-x { position: absolute; top: 8px; right: 12px; border: 0; background: none; font-size: 1.8rem; cursor: pointer; color: var(--doux); }
 
 /* commande & textes */
@@ -261,9 +268,24 @@ input[type=radio], input[type=checkbox] { accent-color: var(--rouge); }
 .entreprises { padding: 40px 0; border-top: 1px solid var(--bord); }
 .entreprises h2 { font-size: 1.4rem; margin-bottom: 14px; }
 .liste-entreprises { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0 28px; }
-.liste-entreprises a { display: block; padding: 8px 0; border-bottom: 1px solid var(--bord); text-decoration: none; font-weight: 600; }
+.liste-entreprises a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--bord); text-decoration: none; font-weight: 600; }
 .liste-entreprises a:hover { color: var(--rouge); }
 .colonnes-entreprises { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 28px; }
 .colonnes-entreprises .categorie { display: flex; align-items: center; gap: 8px; border-top: 3px solid var(--encre); padding-top: 10px; margin-bottom: 4px; }
 .colonnes-entreprises .liste-entreprises { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 @media (max-width: 820px) { .colonnes-entreprises { grid-template-columns: 1fr; } }
+
+[hidden] { display: none !important; }
+.visuel-cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* accueil : recherche dans le bandeau rouge */
+.recherche { position: relative; max-width: 640px; margin-top: 22px; }
+.recherche svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--doux); pointer-events: none; }
+.recherche input { width: 100%; border: 0; border-radius: var(--rayon); padding: 16px 16px 16px 50px; font: inherit; font-size: 1.08rem; color: var(--encre); background: #fff; box-shadow: 0 3px 0 var(--rouge-fonce); }
+.recherche input:focus { outline: 3px solid var(--encre); outline-offset: 0; }
+.recherche input::placeholder { color: #8a877f; }
+.heros p.recherche-vide { margin-top: 10px; font-size: .95rem; font-weight: 600; }
+/* formulaire : champs courts côte à côte */
+.grille-champs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; align-items: start; }
+.grille-champs > * { grid-column: 1 / -1; }
+.grille-champs > .demi { grid-column: auto; }
+@media (max-width: 340px) { .grille-champs > .demi { grid-column: 1 / -1; } }
