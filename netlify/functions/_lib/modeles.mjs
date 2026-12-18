@@ -4,7 +4,7 @@
 // Les textes juridiques citent uniquement des articles vérifiés. Quand une règle est décrite sans
 // numéro d'article, c'est volontaire. À faire relire par un professionnel du droit.
 
-export const PRIX_LETTRE = 2.9;
+export const PRIX_LETTRE = 1.49;
 export const MAJ_JURIDIQUE = "décembre 2026";
 
 // ------------------------------------------------------------------ dates

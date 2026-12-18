@@ -1,7 +1,7 @@
 # Ma Lettre Prête : générateur de lettres de résiliation
 
 Le visiteur choisit une lettre (box internet, assurance, mutuelle, préavis de logement…) et remplit
-un formulaire simple. Il voit un **aperçu gratuit** dont la suite est floutée, paie **2,90 €** par carte
+un formulaire simple. Il voit un **aperçu gratuit** dont la suite est floutée, paie **1,49 €** par carte
 sur la page sécurisée **SumUp**, puis télécharge aussitôt sa lettre personnalisée en PDF.
 Tout est automatique : vous n'intervenez pas, l'argent arrive sur votre compte SumUp.
 

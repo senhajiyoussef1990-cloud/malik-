@@ -33,7 +33,7 @@ globalThis.fetch = async (url, opts = {}) => {
   throw new Error("URL inattendue : " + u);
 };
 
-const { MODELES, PAR_ID, valider, rediger, masquer } = await import("../netlify/functions/_lib/modeles.mjs");
+const { MODELES, PAR_ID, PRIX_LETTRE, valider, rediger, masquer } = await import("../netlify/functions/_lib/modeles.mjs");
 const { lettreEnPdf } = await import("../netlify/functions/_lib/pdf.mjs");
 const { default: apercu } = await import("../netlify/functions/apercu.mjs");
 const { default: acheter } = await import("../netlify/functions/acheter.mjs");
@@ -119,13 +119,13 @@ await etape("refuse un type inconnu, un e-mail invalide, l'absence d'accord ou u
 });
 
 let ref, chk;
-await etape("crée un paiement SumUp au prix fixé par le serveur (2,90 €)", async () => {
+await etape("crée un paiement SumUp au prix fixé par le serveur", async () => {
   const r = await acheter(post("/api/acheter", { type: m.id, donnees, email: "Client@Exemple.fr", accord: true, montant: 0.01 }));
   assert.equal(r.status, 200);
   const { url } = await r.json();
   chk = url.split("/").pop();
   const p = paiements.get(chk);
-  assert.equal(p.amount, 2.9);
+  assert.equal(p.amount, PRIX_LETTRE);
   assert.equal(p.currency, "EUR");
   assert.equal(p.merchant_code, "MTEST123");
   assert.equal(p.hosted_checkout.enabled, true);
@@ -147,7 +147,7 @@ await etape("un paiement PAID d'un mauvais montant est ignoré", async () => {
   prochainEtat = { status: "PAID", amount: 0.5 };
   const r = await commande(get(`/api/commande?ref=${ref}`));
   assert.equal((await r.json()).statut, "en_attente");
-  paiements.get(chk).amount = 2.9;
+  paiements.get(chk).amount = PRIX_LETTRE;
   paiements.get(chk).status = "PENDING";
 });
 
