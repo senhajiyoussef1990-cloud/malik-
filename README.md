@@ -71,10 +71,25 @@ faites-les relire (surtout le néerlandais des lettres belges) avant d'en faire 
    |---|---|
    | `SUMUP_API_KEY` | votre clé API SumUp (secrète, ne la donnez à personne) |
    | `SUMUP_MERCHANT_CODE` | votre code marchand |
-   | `RESEND_API_KEY` *(optionnel)* | clé Resend pour envoyer le lien par e-mail |
+   | `RESEND_API_KEY` *(optionnel)* | clé Resend : lien de téléchargement par e-mail et option « envoi par e-mail » |
    | `EMAIL_FROM` *(optionnel)* | ex. `StopContract <lettres@votre-domaine.com>` (domaine vérifié chez Resend) |
 
-   Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande.
+   Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande
+   (l'option « envoi par e-mail » est alors refusée avec un message clair).
+
+### Option « envoi par e-mail » (2,49 €)
+
+Le client peut demander que StopContract envoie la lettre à l'entreprise :
+- la lettre (texte + PDF joint) part de `EMAIL_FROM` vers l'adresse de l'entreprise donnée par le client,
+  avec « Répondre à » = l'adresse du client : l'entreprise lui répond directement ;
+- le client reçoit aussitôt une preuve d'envoi (date, heure, destinataire, numéro d'envoi Resend) avec le PDF ;
+- la page de commande interroge Resend et affiche « remise confirmée » ou « adresse refusée » ;
+- si Resend échoue 3 fois, le client reçoit le lien de téléchargement à la place.
+
+Désactivée pour les lettres que la loi impose en recommandé (préavis et caution de location,
+résiliation d'assurance en Belgique) : liste `SANS_EMAIL` dans `netlify/functions/_lib/modeles.mjs`.
+Le domaine de `EMAIL_FROM` doit être vérifié chez Resend (enregistrements SPF/DKIM), sinon les e-mails
+risquent d'arriver en spam chez les entreprises.
 4. **Premier essai** : achetez une lettre avec votre propre carte, vérifiez le PDF, puis
    remboursez-vous depuis SumUp.
 5. **Google** : ajoutez le site dans Google Search Console et envoyez `sitemap.xml`.

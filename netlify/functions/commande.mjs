@@ -1,6 +1,8 @@
 // GET /api/commande?ref=...  ->  état de la commande et lien de téléchargement si payée
-import { json, REF_OK, urlSite, verifierEtLivrer } from "./_lib/commandes.mjs";
-import { PAR_ID, rediger, t } from "./_lib/modeles.mjs";
+import { json, lettreDe, REF_OK, urlSite, verifierEtLivrer } from "./_lib/commandes.mjs";
+import { etatEnvoi } from "./_lib/email.mjs";
+import { PAR_ID, t } from "./_lib/modeles.mjs";
+import { commandes } from "./_lib/stockage.mjs";
 
 export default async (req) => {
   const ref = new URL(req.url).searchParams.get("ref") || "";
@@ -17,13 +19,34 @@ export default async (req) => {
   if (cmd.statut !== "payee") {
     return json({ statut: ["FAILED", "EXPIRED"].includes(cmd.statut_sumup) ? "echec" : "en_attente", titre, type: cmd.type });
   }
+  // option « envoi par e-mail » : on demande à Resend si l'e-mail a été remis, jusqu'à ce qu'il le soit
+  let envoi = null;
+  if (cmd.envoi === "email") {
+    if (cmd.envoi_id && !cmd.envoi_remis && cmd.envoi_etat !== "refuse") {
+      const etat = await etatEnvoi(cmd.envoi_id).catch(() => null);
+      if (etat && etat !== cmd.envoi_etat) {
+        cmd.envoi_etat = etat;
+        if (etat === "remis") cmd.envoi_remis = new Date().toISOString();
+        await commandes().setJSON(ref, cmd);
+      }
+    }
+    envoi = {
+      etat: cmd.envoi_echec ? "echec" : !cmd.envoye_le ? "en_attente" : cmd.envoi_etat || "en_cours",
+      destinataire: cmd.email_dest,
+      organisme: cmd.donnees.organisme,
+      envoye_le: cmd.envoye_le || null,
+      remis_le: cmd.envoi_remis || null,
+      numero: cmd.envoi_id || null,
+    };
+  }
   return json({
     statut: "payee",
+    envoi,
     titre,
     email: cmd.email.replace(/^(.).*(@.*)$/, "$1•••$2"),
     email_envoye: Boolean(cmd.email_envoye),
     lien: `/api/telecharger?ref=${ref}`,
-    pj: modele ? rediger(modele, cmd.donnees, cmd.donnees.date, { langue: cmd.langue_lettre, ui: langue }).pj : [],
+    pj: modele ? lettreDe(cmd, langue).pj : [],
   });
 };
 

@@ -5,13 +5,23 @@ import { MODELES_BE } from "./modeles_be.mjs";
 import { MODELES_FR } from "./modeles_fr.mjs";
 import { MODELES_NL } from "./modeles_nl.mjs";
 
-export { MAJ_JURIDIQUE, PAYS, LANGUES, PRIX_LETTRE, t, dateEn, dateFr } from "./base.mjs";
+export { MAJ_JURIDIQUE, MARQUE, PAYS, LANGUES, PRIX_ENVOI_EMAIL, PRIX_LETTRE, t, dateEn, dateFr } from "./base.mjs";
+
+/**
+ * Lettres pour lesquelles la loi exige un recommandé (ou un huissier) : l'envoi par e-mail n'y est pas proposé.
+ * Préavis et caution de location en France, en Belgique et aux Pays-Bas ; résiliation d'assurance en Belgique.
+ */
+const SANS_EMAIL = new Set([
+  "conge-locataire", "depot-garantie",
+  "be-renon-bail", "be-garantie-locative", "be-assurance",
+  "nl-huur-opzeggen", "nl-borg",
+]);
 
 export const MODELES = [
   ...MODELES_FR.map((m) => ({ ...m, pays: "fr", langues: ["fr"] })),
   ...MODELES_BE.map((m) => ({ ...m, pays: "be", langues: ["fr", "nl"] })),
   ...MODELES_NL.map((m) => ({ ...m, pays: "nl", langues: ["nl"] })),
-];
+].map((m) => ({ ...m, email: !SANS_EMAIL.has(m.id) }));
 export const PAR_ID = Object.fromEntries(MODELES.map((m) => [m.id, m]));
 export const modelesDu = (pays) => MODELES.filter((m) => m.pays === pays);
 export const categoriesDu = (pays) => [...new Set(modelesDu(pays).map((m) => m.categorie))];
@@ -61,7 +71,8 @@ const CIVILITE = { nl: { Madame: "Mevrouw", Monsieur: "De heer" } };
 
 /**
  * Construit la lettre sous forme de blocs, utilisés pour l'aperçu et pour le PDF.
- * options.langue : langue de la lettre ; options.ui : langue des alertes et informations affichées.
+ * options.langue : langue de la lettre ; options.ui : langue des alertes et informations affichées ;
+ * options.parEmail : la lettre est transmise par e-mail (et non en recommandé).
  */
 export function rediger(modele, d, aujourdhui = aujourdhuiParis(), options = {}) {
   const langue = langueLettre(modele, options.langue);
@@ -82,7 +93,7 @@ export function rediger(modele, d, aujourdhui = aujourdhuiParis(), options = {})
     expediteur: nettoyer([`${civ}${nomComplet}`, d.adresse, `${d.cp} ${d.ville}`.trim()]),
     destinataire: nettoyer([d.organisme, d.org_service, d.org_adresse, `${d.org_cp} ${d.org_ville}`.trim()]),
     lieuDate: f.lieuDate(d.lieu || d.ville || f.villeVide, dateEn(langue, ctx.date)),
-    envoi: f.envoi,
+    envoi: options.parEmail ? f.envoiEmail : f.envoi,
     objet: modele.objet(d, ctx),
     // « Libellé : valeur » en français, « Label: value » en néerlandais
     references: nettoyer(modele.references?.(d, ctx))?.map((r) => (langue === "fr" ? r : r.replace(" : ", ": "))),

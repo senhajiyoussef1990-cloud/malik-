@@ -4,6 +4,7 @@
   if (!zone) return;
   const type = zone.dataset.type;
   const prix = zone.dataset.prix;
+  const prixEmail = zone.dataset.prixEmail || ""; // vide : l'envoi par e-mail n'est pas proposé pour cette lettre
   const form = zone.querySelector(".formulaire");
   const feuille = zone.querySelector(".feuille");
   const boiteInfos = zone.querySelector(".infos");
@@ -225,9 +226,23 @@
     <form class="modale-boite" novalidate>
       <button type="button" class="modale-x" aria-label="${esc(T("Fermer"))}">×</button>
       <h2>${esc(T("Recevoir ma lettre complète"))}</h2>
-      <p>${esc(T("Votre lettre en PDF, prête à imprimer, avec tous les textes de loi. Le lien de téléchargement vous est aussi envoyé par e-mail."))}</p>
+      ${prixEmail ? `
+      <fieldset class="choix-envoi">
+        <legend>${esc(T("Comment voulez-vous l'envoyer ?"))}</legend>
+        <label><input type="radio" name="m-envoi" value="pdf" checked>
+          <span><b>${esc(T("Je télécharge ma lettre"))} — ${esc(prix)}</b><small>${esc(T("PDF prêt à imprimer, à envoyer vous-même en recommandé."))}</small></span></label>
+        <label><input type="radio" name="m-envoi" value="email">
+          <span><b>${esc(T("Vous l'envoyez pour moi par e-mail"))} — ${esc(prixEmail)}</b><small>${esc(T("Nous l'envoyons à l'entreprise en votre nom. Vous recevez la preuve d'envoi et le PDF ; l'entreprise vous répond directement."))}</small></span></label>
+      </fieldset>` : `<p>${esc(T("Votre lettre en PDF, prête à imprimer, avec tous les textes de loi. Le lien de téléchargement vous est aussi envoyé par e-mail."))}</p>`}
       <label for="m-email">${esc(T("Votre adresse e-mail"))}</label>
       <input id="m-email" type="email" autocomplete="email" required placeholder="${esc(T("vous@exemple.fr"))}">
+      <div class="bloc-dest" hidden>
+        <label for="m-dest">${esc(T("Adresse e-mail de l'entreprise"))}</label>
+        <input id="m-dest" type="email" autocomplete="off" placeholder="${esc(T("resiliation@entreprise.com"))}">
+        <p class="aide">${esc(T("Elle figure sur votre contrat, vos factures ou dans votre espace client. Vérifiez-la bien : la lettre partira à cette adresse."))}</p>
+        <label class="modale-accord"><input type="checkbox" id="m-mandat">
+          <span>${esc(T("J'autorise StopContract à envoyer cette lettre en mon nom à cette adresse, avec mon adresse e-mail pour la réponse."))}</span></label>
+      </div>
       <label class="modale-accord"><input type="checkbox" id="m-accord">
         <span>${esc(T("J'accepte les conditions générales de vente et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.")).replace(esc(T("conditions générales de vente")), `<a href="${zone.dataset.accueil || "/"}cgv.html" target="_blank">${esc(T("conditions générales de vente"))}</a>`)}</span></label>
       <p class="modale-erreur" role="alert"></p>
@@ -236,6 +251,17 @@
     </form>`;
   document.body.appendChild(modale);
   const erreur = modale.querySelector(".modale-erreur");
+  const blocDest = modale.querySelector(".bloc-dest");
+  const envoiChoisi = () => modale.querySelector("input[name=m-envoi]:checked")?.value || "pdf";
+  const majEnvoi = () => {
+    const parEmail = envoiChoisi() === "email";
+    blocDest.hidden = !parEmail;
+    modale.querySelector("button[type=submit]").textContent = T("Payer {prix} par carte", { prix: parEmail ? prixEmail : prix });
+  };
+  modale.querySelectorAll("input[name=m-envoi]").forEach((r) => r.addEventListener("change", () => {
+    majEnvoi();
+    if (envoiChoisi() === "email") modale.querySelector("#m-dest").focus();
+  }));
   const fermer = () => { modale.hidden = true; };
   modale.querySelector(".modale-x").addEventListener("click", fermer);
   modale.addEventListener("click", (e) => { if (e.target === modale) fermer(); });
@@ -257,11 +283,26 @@
     modale.querySelector("#m-email").focus();
   });
 
+  // « Ou envoyée pour vous par e-mail… » : ouvre la même fenêtre, option e-mail déjà choisie
+  zone.querySelector(".option-email")?.addEventListener("click", () => {
+    const radio = modale.querySelector("input[name=m-envoi][value=email]");
+    if (radio) { radio.checked = true; majEnvoi(); }
+    btnAchat.click();
+  });
+
   modale.querySelector("form").addEventListener("submit", async (e) => {
     e.preventDefault();
     const email = modale.querySelector("#m-email").value.trim();
     const accord = modale.querySelector("#m-accord").checked;
+    const envoi = envoiChoisi();
+    const emailDest = modale.querySelector("#m-dest").value.trim();
+    const mandat = modale.querySelector("#m-mandat").checked;
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { erreur.textContent = T("Indiquez une adresse e-mail valide."); return; }
+    if (envoi === "email") {
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailDest)) { erreur.textContent = T("Indiquez l'adresse e-mail de l'entreprise."); modale.querySelector("#m-dest").focus(); return; }
+      if (emailDest.toLowerCase() === email.toLowerCase()) { erreur.textContent = T("L'adresse de l'entreprise doit être différente de la vôtre."); return; }
+      if (!mandat) { erreur.textContent = T("Cochez la case d'autorisation d'envoi pour continuer."); return; }
+    }
     if (!accord) { erreur.textContent = T("Cochez la case pour continuer."); return; }
     const bouton = modale.querySelector("button[type=submit]");
     bouton.disabled = true;
@@ -269,7 +310,8 @@
     try {
       const r = await fetch("/api/acheter", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ type, donnees: lire(), email, accord, langue, langue_lettre: langueLettre() }),
+        body: JSON.stringify({ type, donnees: lire(), email, accord, langue, langue_lettre: langueLettre(),
+          ...(envoi === "email" ? { envoi, email_dest: emailDest, mandat } : {}) }),
       });
       const res = await r.json().catch(() => ({}));
       if (!r.ok || !res.url) throw new Error(res.erreur || T("Le paiement est momentanément indisponible. Réessayez dans quelques minutes."));

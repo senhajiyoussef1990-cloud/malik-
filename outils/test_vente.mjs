@@ -22,6 +22,9 @@ const FAUX_KBO = `<table id="onderneminglistfonetisch">
 // ---- Faux SumUp + faux Resend
 const paiements = new Map();
 const emails = [];
+const clesResend = new Map();
+const etatsResend = {}; // id d'e-mail -> dernier événement Resend (delivered, bounced…)
+let resendEnPanne = false;
 let prochainEtat = null; // { status, amount? } appliqué à la prochaine lecture
 globalThis.fetch = async (url, opts = {}) => {
   const u = String(url);
@@ -50,11 +53,21 @@ globalThis.fetch = async (url, opts = {}) => {
     if (prochainEtat) { Object.assign(p, prochainEtat); prochainEtat = null; }
     return rep(p);
   }
-  if (u === "https://api.resend.com/emails") { emails.push(JSON.parse(opts.body)); return rep({ id: "e1" }); }
+  if (u === "https://api.resend.com/emails") {
+    if (resendEnPanne) return rep({ message: "panne" }, 500);
+    const cle = opts.headers["Idempotency-Key"];
+    if (cle && clesResend.has(cle)) return rep({ id: clesResend.get(cle) }); // même message : pas de doublon
+    const id = `em_${emails.length + 1}`;
+    if (cle) clesResend.set(cle, id);
+    emails.push({ ...JSON.parse(opts.body), id, cle });
+    return rep({ id });
+  }
+  const e = u.match(/^https:\/\/api\.resend\.com\/emails\/(.+)$/);
+  if (e) return rep({ id: e[1], last_event: etatsResend[e[1]] || "sent" });
   throw new Error("URL inattendue : " + u);
 };
 
-const { MODELES, PAR_ID, PRIX_LETTRE, valider, rediger, masquer } = await import("../netlify/functions/_lib/modeles.mjs");
+const { MODELES, PAR_ID, PRIX_ENVOI_EMAIL, PRIX_LETTRE, valider, rediger, masquer } = await import("../netlify/functions/_lib/modeles.mjs");
 const { lettreEnPdf } = await import("../netlify/functions/_lib/pdf.mjs");
 const { default: apercu } = await import("../netlify/functions/apercu.mjs");
 const { default: acheter } = await import("../netlify/functions/acheter.mjs");
@@ -303,14 +316,100 @@ await etape("Belgique en néerlandais : retour sur /be-nl/, lettre en néerlanda
   assert.equal(res.statut, "payee");
 });
 
+console.log("Envoi par e-mail à l'entreprise :");
+await etape("refusé pour un préavis de location, sans adresse de l'entreprise ou sans autorisation", async () => {
+  const bail = PAR_ID["be-renon-bail"];
+  assert.equal(bail.email, false);
+  assert.equal(PAR_ID["be-telecom"].email, true);
+  const n = paiements.size;
+  const r = await acheter(post("/api/acheter", { type: bail.id, donnees: remplir(bail), email: "a@b.be", accord: true,
+    envoi: "email", email_dest: "proprio@exemple.be", mandat: true }));
+  assert.equal(r.status, 400);
+  assert.match((await r.json()).erreur, /recommandé/);
+  const mt = PAR_ID["be-telecom"];
+  const base = { type: mt.id, donnees: remplir(mt), email: "a@b.be", accord: true, envoi: "email" };
+  assert.equal((await acheter(post("/api/acheter", { ...base, email_dest: "pas-une-adresse", mandat: true }))).status, 400);
+  assert.equal((await acheter(post("/api/acheter", { ...base, email_dest: "opzeg@telco.be" }))).status, 400);
+  assert.equal(paiements.size, n, "aucun paiement créé");
+});
+
+let refE, chkE;
+await etape("paiement au prix de l'option, lettre envoyée à l'entreprise au nom du client", async () => {
+  const mt = PAR_ID["be-telecom"];
+  const r = await acheter(post("/api/acheter", { type: mt.id, donnees: { ...remplir(mt), prenom: "Marie", nom: "Peeters" },
+    email: "Marie@Exemple.be", accord: true, langue: "fr", langue_lettre: "fr",
+    envoi: "email", email_dest: " Resiliation@Telco.be ", mandat: true }));
+  assert.equal(r.status, 200);
+  chkE = (await r.json()).url.split("/").pop();
+  assert.equal(paiements.get(chkE).amount, PRIX_ENVOI_EMAIL);
+  refE = paiements.get(chkE).checkout_reference;
+  const n = emails.length;
+  prochainEtat = { status: "PAID" };
+  await webhook(post("/api/sumup-webhook", { event_type: "CHECKOUT_STATUS_CHANGED", id: chkE }));
+  await commande(get(`/api/commande?ref=${refE}`)); // la page revérifie en même temps : pas de doublon
+  const nouveaux = emails.slice(n);
+  assert.equal(nouveaux.length, 2, "un e-mail à l'entreprise, un au client");
+  const [entreprise, preuve] = nouveaux;
+  assert.deepEqual(entreprise.to, ["resiliation@telco.be"]);
+  assert.equal(entreprise.reply_to, "marie@exemple.be", "l'entreprise répond directement au client");
+  assert.match(entreprise.subject, /Marie Peeters/);
+  assert.match(entreprise.html, /au nom et à la demande de Marie Peeters/);
+  assert.ok(!entreprise.html.includes("masque"), "lettre complète dans l'e-mail");
+  assert.equal(entreprise.attachments[0].filename, "lettre-be-telecom.pdf");
+  assert.equal(Buffer.from(entreprise.attachments[0].content, "base64").subarray(0, 5).toString(), "%PDF-");
+  assert.equal(entreprise.cle, `${refE}-entreprise`);
+  assert.deepEqual(preuve.to, ["marie@exemple.be"]);
+  assert.match(preuve.subject, /Preuve d'envoi/);
+  assert.ok(preuve.html.includes(entreprise.id), "numéro d'envoi dans la preuve");
+  assert.ok(preuve.html.includes("resiliation@telco.be"));
+  assert.equal(preuve.attachments.length, 1);
+});
+
+await etape("la lettre envoyée porte la mention « transmise par courrier électronique »", async () => {
+  const { lettreDe } = await import("../netlify/functions/_lib/commandes.mjs");
+  const cmd = await commandes().get(refE, { type: "json" });
+  assert.equal(lettreDe(cmd).envoi, "Lettre transmise par courrier électronique");
+  assert.equal((await telecharger(get(`/api/telecharger?ref=${refE}`))).status, 200);
+});
+
+await etape("page de commande : envoyé, puis remise confirmée par Resend", async () => {
+  let res = await (await commande(get(`/api/commande?ref=${refE}`))).json();
+  assert.equal(res.envoi.etat, "en_cours");
+  assert.equal(res.envoi.destinataire, "resiliation@telco.be");
+  assert.ok(res.envoi.envoye_le && res.envoi.numero);
+  assert.equal(res.email_envoye, true);
+  etatsResend[res.envoi.numero] = "delivered";
+  res = await (await commande(get(`/api/commande?ref=${refE}`))).json();
+  assert.equal(res.envoi.etat, "remis");
+  assert.ok(res.envoi.remis_le);
+});
+
+await etape("Resend en panne : 3 essais, puis le client reçoit le lien de téléchargement", async () => {
+  const mt = PAR_ID["nl-telecom"];
+  const r = await acheter(post("/api/acheter", { type: mt.id, donnees: remplir(mt), email: "jan@voorbeeld.nl", accord: true,
+    langue: "nl", envoi: "email", email_dest: "opzeggen@telco.nl", mandat: true }));
+  const id = (await r.json()).url.split("/").pop();
+  const ref3 = paiements.get(id).checkout_reference;
+  resendEnPanne = true;
+  prochainEtat = { status: "PAID" };
+  for (let i = 0; i < 3; i++) await commande(get(`/api/commande?ref=${ref3}`));
+  resendEnPanne = false;
+  const n = emails.length;
+  const res = await (await commande(get(`/api/commande?ref=${ref3}&langue=nl`))).json();
+  assert.equal(res.envoi.etat, "echec");
+  assert.equal(emails.length, n + 1);
+  assert.deepEqual(emails.at(-1).to, ["jan@voorbeeld.nl"], "seulement le lien au client, rien à l'entreprise");
+  assert.match(emails.at(-1).subject, /Je brief is klaar/);
+});
+
 console.log("Données personnelles :");
 await etape("purge : commandes payées effacées après 30 jours, impayées après 2 jours", async () => {
   const store = commandes();
   const avant = (await store.list()).blobs.length;
   assert.equal(await purger(Date.now() + 1 * 86400000), 0);
-  assert.equal(await purger(Date.now() + 3 * 86400000), avant - 2, "impayées effacées");
+  assert.equal(await purger(Date.now() + 3 * 86400000), avant - 4, "impayées effacées");
   assert.ok(await store.get(ref, { type: "json" }), "la commande payée reste");
-  assert.equal(await purger(Date.now() + 31 * 86400000), 2);
+  assert.equal(await purger(Date.now() + 31 * 86400000), 4);
   assert.equal((await store.list()).blobs.length, 0);
 });
 

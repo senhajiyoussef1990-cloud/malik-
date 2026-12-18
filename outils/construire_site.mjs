@@ -8,14 +8,13 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
-  LANGUES, MAJ_JURIDIQUE, modelesDu, PAYS, PRIX_LETTRE, t,
+  LANGUES, MAJ_JURIDIQUE, MARQUE, modelesDu, PAYS, PRIX_ENVOI_EMAIL, PRIX_LETTRE, t,
 } from "../netlify/functions/_lib/modeles.mjs";
 
 const ICI = dirname(fileURLToPath(import.meta.url));
 const RACINE = join(ICI, "..", "site");
 
 // ---------------------------------------------------------------- À PERSONNALISER
-export const MARQUE = "StopContract";
 const SITE_URL = process.env.SITE_URL || "https://stopcontract.netlify.app";
 // ⚠️ À COMPLÉTER avant d'ouvrir le site
 const EDITEUR = {
@@ -33,7 +32,8 @@ const TEXTES_JS = ["generateur.js", "commande.js"].flatMap((f) =>
   [...readFileSync(join(RACINE, "assets", f), "utf8").matchAll(/\bT\("((?:[^"\\]|\\.)*)"/g)].map((m) => JSON.parse(`"${m[1]}"`)));
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const prix = (lg) => (lg === "en" ? `€${PRIX_LETTRE.toFixed(2)}` : `${PRIX_LETTRE.toFixed(2).replace(".", ",")} €`);
+export { MARQUE };
+const prix = (lg, montant = PRIX_LETTRE) => (lg === "en" ? `€${montant.toFixed(2)}` : `${montant.toFixed(2).replace(".", ",")} €`);
 const mois = (lg) => { const [a, m] = MAJ_JURIDIQUE.split("-"); return t(lg, "{mois} {annee}", { mois: ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"].map((x) => t(lg, x))[+m - 1], annee: a }); };
 
 const ecrire = (chemin, html) => {
@@ -166,6 +166,7 @@ function faqGenerale(lg) {
   const T = (s, v) => t(lg, s, v);
   return [
     [T("Combien ça coûte ?"), T("L'aperçu est gratuit. Pour télécharger votre lettre complète en PDF, prête à imprimer, c'est {prix}, payés une seule fois. Pas d'abonnement, rien d'autre à payer.", { prix: prix(lg) })],
+    [T("Pouvez-vous envoyer la lettre pour moi ?"), T("Oui, pour la plupart des lettres : pour {prix}, nous l'envoyons par e-mail à l'entreprise, en votre nom, et vous recevez aussitôt la preuve d'envoi et le PDF. Pour les lettres qui doivent légalement partir en recommandé (préavis de location, par exemple), seul le téléchargement est proposé.", { prix: prix(lg, PRIX_ENVOI_EMAIL) })],
     [T("Pour quels pays ?"), T("La Belgique, la France et les Pays-Bas. Vous choisissez le pays en préparant votre lettre, et vous pouvez le changer à tout moment en haut à droite : la lettre suit alors la loi de ce pays.")],
     [T("Comment j'envoie ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la en recommandé : en Belgique par envoi recommandé bpost, en France en lettre recommandée avec avis de réception, aux Pays-Bas en envoi recommandé PostNL (aangetekend). Gardez la preuve de dépôt : c'est votre preuve.")],
     [T("Dans quelle langue est la lettre ?"), T("Pour la Belgique, en français ou en néerlandais, au choix. Pour la France, en français, et pour les Pays-Bas, en néerlandais : c'est la langue attendue par les entreprises de ces pays, quelle que soit la langue du site.")],
@@ -327,10 +328,14 @@ function formulaire(c, m) {
 function pageLettre(c, m) {
   const T = (s, v) => t(c.langue, s, v);
   const P = prix(c.langue);
+  const PE = prix(c.langue, PRIX_ENVOI_EMAIL);
+  const parEmail = m.email
+    ? [T("Pouvez-vous envoyer la lettre pour moi ?"), T("Oui : pour {prix}, nous envoyons la lettre par e-mail à l'adresse de l'entreprise que vous indiquez, en votre nom. Vous recevez aussitôt la preuve d'envoi (date, heure, destinataire) et la lettre en PDF, et l'entreprise vous répond directement. L'e-mail suffit pour la plupart des contrats ; si le vôtre exige un recommandé, choisissez plutôt le téléchargement.", { prix: PE })]
+    : [T("Pouvez-vous envoyer la lettre pour moi ?"), T("Pas pour cette lettre : la loi exige un envoi recommandé, un e-mail ne suffirait pas. Téléchargez-la, signez-la et envoyez-la en recommandé.")];
   const envoi = c.pays !== "fr"
     ? [T("Comment envoyer ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la par envoi recommandé. Gardez la preuve de dépôt.")]
     : [T("Comment envoyer ma lettre ?"), T("Imprimez-la, signez-la, et envoyez-la en recommandé avec avis de réception. Le délai commence en général à la date de réception par le destinataire : gardez précieusement l'avis de réception.")];
-  const faq = [...m.page.conseils.map(([q, r]) => [T(q), T(r)]), envoi,
+  const faq = [...m.page.conseils.map(([q, r]) => [T(q), T(r)]), envoi, parEmail,
     [T("Quelle adresse utiliser ?"), c.pays === "nl"
       ? T("Indiquez l'adresse qui figure sur votre contrat ou vos factures : c'est souvent une adresse « Postbus » réservée au service clients.")
       : T("Le site propose l'adresse de la société dès que vous tapez son nom. Si votre contrat ou vos factures indiquent une adresse précise pour les résiliations, utilisez plutôt celle-là.")]];
@@ -352,7 +357,7 @@ function pageLettre(c, m) {
   </div>
 </section>
 <section class="section generateur-zone">
-  <div class="conteneur generateur" data-type="${m.id}" data-prix="${esc(P)}" data-langue="${c.langue}" data-pays="${c.pays}" data-dossier="${c.dossier}" data-accueil="${accueilDe(c.langue)}">
+  <div class="conteneur generateur" data-type="${m.id}" data-prix="${esc(P)}" data-prix-email="${m.email ? esc(PE) : ""}" data-langue="${c.langue}" data-pays="${c.pays}" data-dossier="${c.dossier}" data-accueil="${accueilDe(c.langue)}">
     <form class="formulaire" novalidate autocomplete="on">
       ${formulaire(c, m)}
       <p class="mention-champs"><span class="requis">*</span> ${esc(T("champs obligatoires"))}</p>
@@ -366,6 +371,7 @@ function pageLettre(c, m) {
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">${esc(T("Obtenir ma lettre complète — {prix}", { prix: P }))}</button>
         <p class="petit">${esc(T("PDF prêt à imprimer · paiement sécurisé par carte · sans abonnement"))}</p>
+        ${m.email ? `<p class="petit"><button type="button" class="option-email">✉ ${esc(T("Ou envoyée pour vous par e-mail à l'entreprise, avec preuve d'envoi : {prix}", { prix: PE }))}</button></p>` : ""}
       </div>
     </aside>
   </div>
@@ -415,8 +421,9 @@ function pagesLegales(lg) {
 
   page("cgv.html", "Conditions générales de vente",
     h("Service") + p("{marque} permet de générer une lettre personnalisée au format PDF, à partir des informations saisies par l'utilisateur et de modèles rédigés par l'éditeur. L'aperçu est gratuit ; la lettre complète est payante.", { marque: MARQUE })
-    + h("Prix et paiement") + p("Le prix est de {prix} par lettre, TVA comprise. Le paiement s'effectue par carte bancaire sur la page sécurisée de SumUp.", { prix: P })
+    + h("Prix et paiement") + p("Le prix est de {prix} par lettre, TVA comprise, ou de {prixEmail} avec l'option d'envoi par e-mail. Le paiement s'effectue par carte bancaire sur la page sécurisée de SumUp.", { prix: P, prixEmail: prix(lg, PRIX_ENVOI_EMAIL) })
     + h("Fourniture") + p("La lettre est téléchargeable immédiatement après la confirmation du paiement, sur une page de commande personnelle dont le lien est aussi envoyé par e-mail. Le lien est valable 30 jours.")
+    + h("Envoi par e-mail") + p("Avec l'option d'envoi par e-mail, {marque} transmet la lettre, au nom et pour le compte de l'utilisateur, à l'adresse e-mail que celui-ci indique ; l'utilisateur est responsable de l'exactitude de cette adresse. Les réponses du destinataire sont adressées directement à l'utilisateur. {marque} fournit une preuve d'envoi (date, heure, destinataire, numéro d'envoi) et, lorsqu'elle est disponible, la confirmation de remise au serveur du destinataire. {marque} ne garantit pas que le destinataire lira le message ni qu'il acceptera une résiliation par e-mail lorsque son contrat impose un autre moyen. Si l'e-mail ne peut pas être remis, le supplément est remboursé sur demande.", { marque: MARQUE })
     + h("Droit de rétractation") + p("Le droit de rétractation ne s'applique pas à un contenu numérique fourni immédiatement avec l'accord exprès du consommateur, qui reconnaît ainsi perdre ce droit (article VI.53, 13° du Code de droit économique belge ; article L221-28 du Code de la consommation français). En validant sa commande, l'utilisateur demande la fourniture immédiate de la lettre et reconnaît perdre son droit de rétractation.")
     + h("Responsabilité") + p("Les modèles sont rédigés avec soin et mis à jour régulièrement, mais ne constituent pas un conseil juridique. L'utilisateur reste responsable des informations saisies, de l'adéquation de la lettre à sa situation et à son contrat, ainsi que de son envoi dans les délais. En cas de doute, il lui appartient de consulter un professionnel du droit.")
     + h("Réclamations") + p("Pour toute question ou réclamation : {email}. En cas de lettre inutilisable du fait d'une erreur du service, la commande est remboursée.", { email: e.email })
@@ -427,7 +434,8 @@ function pagesLegales(lg) {
     + h("Pourquoi") + p("Uniquement pour générer votre lettre et vous la transmettre (exécution du contrat). Elles ne sont jamais revendues ni utilisées à des fins publicitaires.")
     + h("Combien de temps") + p("Les informations de l'aperçu ne sont pas enregistrées. Celles d'une commande sont effacées automatiquement 30 jours après le paiement, ou 2 jours après si le paiement n'est pas finalisé. La preuve de paiement (date, montant, référence) est conservée par notre prestataire de paiement, conformément à ses obligations légales.")
     + h("Recherche d'adresse") + p("Le nom de société que vous tapez est envoyé à l'annuaire officiel des entreprises (France : recherche-entreprises.api.gouv.fr ; Belgique : Banque-Carrefour des Entreprises) pour trouver son adresse. Aucune donnée vous concernant n'est transmise.")
-    + h("Prestataires") + p("Hébergement : Netlify. Paiement : SumUp. Envoi de l'e-mail de livraison : Resend.")
+    + h("Prestataires") + p("Hébergement : Netlify. Paiement : SumUp. Envoi des e-mails : Resend.")
+    + h("Envoi par e-mail") + p("Si vous choisissez l'envoi par e-mail, votre lettre (avec les informations qu'elle contient) et votre adresse e-mail sont transmises à l'entreprise destinataire, à l'adresse que vous indiquez, pour qu'elle puisse vous répondre.")
     + h("Vos droits") + p("Vous pouvez demander l'accès, la rectification ou l'effacement de vos données en écrivant à {email}. Vous pouvez aussi saisir l'Autorité de protection des données (autoriteprotectiondonnees.be) ou, si vous résidez en France, la CNIL (cnil.fr).", { email: e.email })
     + p("Ce site n'utilise pas de cookies publicitaires ni de traceurs."));
 }

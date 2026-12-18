@@ -1,7 +1,10 @@
 // Outils communs aux modèles de lettres : dates, langues, champs du formulaire.
 import { TRADUCTIONS } from "./traductions.mjs";
 
+export const MARQUE = "StopContract";
 export const PRIX_LETTRE = 1.49;
+/** Prix avec l'option « StopContract envoie la lettre par e-mail à l'entreprise ». */
+export const PRIX_ENVOI_EMAIL = 2.49;
 export const MAJ_JURIDIQUE = "2026-12";
 
 // ------------------------------------------------------------------ pays et langues
@@ -122,6 +125,7 @@ export const FORMULES = {
     envoi: "Lettre recommandée avec avis de réception",
     salutation: "Madame, Monsieur,",
     formule: "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+    envoiEmail: "Lettre transmise par courrier électronique",
     objet: "Objet :", signature: "Signature :", pj: "Pièce(s) jointe(s) :",
     lieuDate: (lieu, date) => `À ${lieu}, le ${date}`, villeVide: "[ville]",
   },
@@ -129,6 +133,7 @@ export const FORMULES = {
     envoi: "Aangetekende zending",
     salutation: "Geachte mevrouw, geachte heer,",
     formule: "Met vriendelijke groeten,",
+    envoiEmail: "Verzonden per e-mail",
     objet: "Betreft:", signature: "Handtekening:", pj: "Bijlage(n):",
     lieuDate: (lieu, date) => `${lieu}, ${date}`, villeVide: "[gemeente]",
   },
