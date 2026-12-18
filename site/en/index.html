@@ -11,115 +11,148 @@
   <link rel="alternate" hreflang="en" href="https://stopcontract.net/en/">
   <meta property="og:title" content="StopContract — Personalised cancellation letters for Belgium, France and the Netherlands">
   <meta property="og:description" content="Create your personalised cancellation letter in 2 minutes: telecoms, energy, insurance, housing, purchases. Free preview, ready-to-send PDF for €1.49.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4c7e'/><path d='M22 32h56v40H22z' fill='none' stroke='white' stroke-width='7'/><path d='M22 32l28 22 28-22' fill='none' stroke='white' stroke-width='7'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23d1281f'/><rect x='20' y='41' width='60' height='18' fill='white'/></svg>">
+  <link rel="preload" href="/assets/polices/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"The preview is free. Downloading your complete letter as a print-ready PDF costs €1.49, paid once. No subscription, nothing else to pay."}},{"@type":"Question","name":"Can I fill in the form with my invoice?","acceptedAnswer":{"@type":"Answer","text":"Yes: take a photo of an invoice or your contract (or send the PDF). Our assistant reads your name, address, customer number and the company's details, and fills in the form. You check everything before continuing. The document is not kept."}},{"@type":"Question","name":"Can you send the letter for me?","acceptedAnswer":{"@type":"Answer","text":"Yes, for most letters: for €2.49, we email it to the company on your behalf, and you immediately receive the proof of sending and the PDF. For letters that must legally be sent by registered post (a tenancy notice, for example), only the download is available."}},{"@type":"Question","name":"Which countries?","acceptedAnswer":{"@type":"Answer","text":"Belgium, France and the Netherlands. You choose the country when preparing your letter, and you can change it at any time at the top right: the letter then follows that country's law."}},{"@type":"Question","name":"How do I send my letter?","acceptedAnswer":{"@type":"Answer","text":"Print it, sign it and send it by registered mail: in Belgium via bpost, in France as a registered letter with acknowledgement of receipt, in the Netherlands as PostNL registered mail (aangetekend). Keep the proof of posting: it is your evidence."}},{"@type":"Question","name":"What language is the letter in?","acceptedAnswer":{"@type":"Answer","text":"For Belgium, in French or Dutch, your choice. For France in French, and for the Netherlands in Dutch: it is the language companies there expect, whatever the language of the website."}},{"@type":"Question","name":"Is it legally valid?","acceptedAnswer":{"@type":"Answer","text":"Our templates cite the laws in force and are updated regularly. They remain templates: check that they fit your situation and contract. If in doubt or for a significant dispute, consult a legal professional or a consumer association."}},{"@type":"Question","name":"What do you do with my information?","acceptedAnswer":{"@type":"Answer","text":"It is used only to write your letter. It is automatically deleted from our servers 30 days after purchase (2 days if you do not complete the purchase). It is never sold."}},{"@type":"Question","name":"Is payment secure?","acceptedAnswer":{"@type":"Answer","text":"Yes: you pay by card on the secure page of our payment provider SumUp. We never see your bank details."}}]}</script>
 </head>
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/en/">✉ StopContract</a>
+    <a class="logo" href="/en/" aria-label="StopContract"><span class="logo-stop">Stop</span>Contract</a>
     <nav class="nav">
       <a href="/en/#lettres">All letters</a>
       <a href="/en/#faq">FAQ</a>
     </nav>
     <div class="reglages">
-      <div class="choix-pays" role="group" aria-label="Country of the letter"><button type="button" class="pays-btn" data-choisir-pays="fr" aria-pressed="false"><span aria-hidden="true">🇫🇷</span> <span class="nom-pays">France</span></button><button type="button" class="pays-btn" data-choisir-pays="be" aria-pressed="false"><span aria-hidden="true">🇧🇪</span> <span class="nom-pays">Belgium</span></button><button type="button" class="pays-btn" data-choisir-pays="nl" aria-pressed="false"><span aria-hidden="true">🇳🇱</span> <span class="nom-pays">Netherlands</span></button></div>
+      <div class="choix-pays" role="group" aria-label="Country of the letter"><button type="button" class="pays-btn" data-choisir-pays="fr" aria-pressed="false"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect x="0" y="0" width="1" height="2" fill="#0055a4"/><rect x="1" y="0" width="1" height="2" fill="#ffffff"/><rect x="2" y="0" width="1" height="2" fill="#ef4135"/></svg> <span class="nom-pays">France</span></button><button type="button" class="pays-btn" data-choisir-pays="be" aria-pressed="false"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect x="0" y="0" width="1" height="2" fill="#000000"/><rect x="1" y="0" width="1" height="2" fill="#fdda24"/><rect x="2" y="0" width="1" height="2" fill="#ef3340"/></svg> <span class="nom-pays">Belgium</span></button><button type="button" class="pays-btn" data-choisir-pays="nl" aria-pressed="false"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect x="0" y="0" width="3" height="0.6666666666666666" fill="#ae1c28"/><rect x="0" y="0.6666666666666666" width="3" height="0.6666666666666666" fill="#ffffff"/><rect x="0" y="1.3333333333333333" width="3" height="0.6666666666666666" fill="#21468b"/></svg> <span class="nom-pays">Netherlands</span></button></div>
       <div class="choix-langue" role="group" aria-label="Langue · Taal · Language"><a href="/" hreflang="fr">FR</a><a href="/nl/" hreflang="nl">NL</a><a href="/en/" hreflang="en" class="actif" aria-current="true">EN</a></div>
     </div>
   </div>
 </header>
 <main>
 
-<section class="heros heros-court" id="lettres">
+<section class="heros">
+  <div class="conteneur heros-grille">
+    <div>
+      <h1>Which letter do you want to send?</h1>
+      <p>Choose what you want to cancel: we find the company&#39;s address and write a clear letter, with the right legal articles and deadlines. Free preview, complete letter for €1.49.</p>
+      <ul class="garanties"><li>Belgium, France and the Netherlands</li><li>Up-to-date legal texts</li><li>Address found automatically</li><li>Data deleted after 30 days</li></ul>
+    </div>
+    <svg class="illus" viewBox="0 0 440 380" aria-hidden="true" focusable="false">
+  <g transform="rotate(-6 210 190)">
+    <rect x="96" y="22" width="250" height="330" fill="#000" opacity=".18" transform="translate(10 12)"/>
+    <rect x="96" y="22" width="250" height="330" fill="#fff"/>
+    <rect x="250" y="52" width="66" height="7" fill="#cfccc5"/><rect x="270" y="66" width="46" height="7" fill="#cfccc5"/>
+    <rect x="126" y="52" width="74" height="7" fill="#141414"/><rect x="126" y="66" width="56" height="7" fill="#cfccc5"/><rect x="126" y="80" width="64" height="7" fill="#cfccc5"/>
+    <rect x="216" y="114" width="100" height="7" fill="#141414"/><rect x="216" y="128" width="80" height="7" fill="#cfccc5"/><rect x="216" y="142" width="90" height="7" fill="#cfccc5"/>
+    <rect x="126" y="178" width="120" height="8" fill="#141414"/>
+    <rect x="126" y="202" width="190" height="6" fill="#cfccc5"/><rect x="126" y="216" width="176" height="6" fill="#cfccc5"/><rect x="126" y="230" width="186" height="6" fill="#cfccc5"/><rect x="126" y="244" width="120" height="6" fill="#cfccc5"/>
+    <rect x="126" y="266" width="190" height="6" fill="#cfccc5"/><rect x="126" y="280" width="150" height="6" fill="#cfccc5"/>
+    <path d="M128 318c10-14 18-16 20-6s-6 16 4 8 14-16 20-8 6 10 16 2 12-8 22-4" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(300 262) rotate(-14)" fill="none" stroke="#141414">
+    <rect x="-106" y="-48" width="212" height="96" rx="10" stroke-width="7"/>
+    <rect x="-92" y="-35" width="184" height="70" rx="5" stroke-width="2.5"/>
+    <text x="0" y="22" text-anchor="middle" fill="#141414" stroke="none" font-family="Archivo, sans-serif" font-size="54" font-weight="800" font-stretch="108%" letter-spacing="3">STOP</text>
+  </g>
+</svg>
+  </div>
+</section>
+<section class="section liste-lettres" id="lettres">
   <div class="conteneur">
-    <h1>Which letter do you want to send?</h1>
-    <p>Choose what you want to cancel: we find the company&#39;s address and write a clear letter, with the right legal articles and deadlines. Free preview, complete letter for €1.49.</p>
     
+    <div class="bloc-cat">
     <h3 class="categorie">Subscriptions</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/fr-en/lettres/box-internet.html" data-fr="/fr-en/lettres/box-internet.html" data-be="/be-en/lettres/be-telecom.html" data-nl="/nl-en/lettres/nl-telecom.html">
-        <span class="icone" aria-hidden="true">📡</span>
         <span><b>Internet, TV, landline</b><small>Box, decoder, landline</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/forfait-mobile.html" data-fr="/fr-en/lettres/forfait-mobile.html" data-be="/be-en/lettres/be-telecom.html" data-nl="/nl-en/lettres/nl-telecom.html">
-        <span class="icone" aria-hidden="true">📱</span>
         <span><b>Mobile plan</b><small>Mobile phone subscription</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/electricite-gaz.html" data-fr="/fr-en/lettres/electricite-gaz.html" data-be="/be-en/lettres/be-energie.html" data-nl="/nl-en/lettres/nl-energie.html">
-        <span class="icone" aria-hidden="true">⚡</span>
         <span><b>Electricity / gas</b><small>Energy contract, moving house</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/salle-de-sport.html" data-fr="/fr-en/lettres/salle-de-sport.html" data-be="/be-en/lettres/be-salle-de-sport.html" data-nl="/nl-en/lettres/nl-sportschool.html">
-        <span class="icone" aria-hidden="true">🏋️</span>
         <span><b>Gym</b><small>Fitness club, sports membership</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/abonnement.html" data-fr="/fr-en/lettres/abonnement.html" data-be="" data-nl="/nl-en/lettres/nl-abonnement.html">
-        <span class="icone" aria-hidden="true">🔁</span>
-        <span><b>Renewed subscription</b><small>Magazine, streaming, software…</small><em class="seul-pays">Available for: 🇫🇷 France, 🇳🇱 Netherlands</em></span>
+        <span><b>Renewed subscription</b><small>Magazine, streaming, software…</small><em class="seul-pays">Available for: France, Netherlands</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/compte-bancaire.html" data-fr="/fr-en/lettres/compte-bancaire.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">🏦</span>
-        <span><b>Bank account</b><small>Account closure</small><em class="seul-pays">Available for: 🇫🇷 France</em></span>
+        <span><b>Bank account</b><small>Account closure</small><em class="seul-pays">Available for: France</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
+    </div>
+    <div class="bloc-cat">
     <h3 class="categorie">Insurance</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/fr-en/lettres/assurance-echeance.html" data-fr="/fr-en/lettres/assurance-echeance.html" data-be="/be-en/lettres/be-assurance.html" data-nl="/nl-en/lettres/nl-verzekering.html">
-        <span class="icone" aria-hidden="true">📅</span>
         <span><b>Insurance at renewal</b><small>Car, home, family liability…</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/assurance-hamon.html" data-fr="/fr-en/lettres/assurance-hamon.html" data-be="" data-nl="/nl-en/lettres/nl-verzekering.html">
-        <span class="icone" aria-hidden="true">🚗</span>
-        <span><b>Car / home insurance after 1 year</b><small>Hamon law</small><em class="seul-pays">Available for: 🇫🇷 France, 🇳🇱 Netherlands</em></span>
+        <span><b>Car / home insurance after 1 year</b><small>Hamon law</small><em class="seul-pays">Available for: France, Netherlands</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/mutuelle.html" data-fr="/fr-en/lettres/mutuelle.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">🩺</span>
-        <span><b>Health insurance (mutuelle)</b><small>After one year of membership</small><em class="seul-pays">Available for: 🇫🇷 France</em></span>
+        <span><b>Health insurance (mutuelle)</b><small>After one year of membership</small><em class="seul-pays">Available for: France</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/assurance-situation.html" data-fr="/fr-en/lettres/assurance-situation.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">💍</span>
-        <span><b>Insurance: moving, marriage, retirement…</b><small>Change in circumstances</small><em class="seul-pays">Available for: 🇫🇷 France</em></span>
+        <span><b>Insurance: moving, marriage, retirement…</b><small>Change in circumstances</small><em class="seul-pays">Available for: France</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/assurance-vente-vehicule.html" data-fr="/fr-en/lettres/assurance-vente-vehicule.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">🔑</span>
-        <span><b>Car insurance after sale</b><small>Vehicle sold</small><em class="seul-pays">Available for: 🇫🇷 France</em></span>
+        <span><b>Car insurance after sale</b><small>Vehicle sold</small><em class="seul-pays">Available for: France</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
+    </div>
+    <div class="bloc-cat">
     <h3 class="categorie">Housing</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/fr-en/lettres/conge-locataire.html" data-fr="/fr-en/lettres/conge-locataire.html" data-be="/be-en/lettres/be-renon-bail.html" data-nl="/nl-en/lettres/nl-huur-opzeggen.html">
-        <span class="icone" aria-hidden="true">🏠</span>
         <span><b>Notice to leave your rental</b><small>Tenant&#39;s notice</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/depot-garantie.html" data-fr="/fr-en/lettres/depot-garantie.html" data-be="/be-en/lettres/be-garantie-locative.html" data-nl="/nl-en/lettres/nl-borg.html">
-        <span class="icone" aria-hidden="true">💶</span>
         <span><b>Rental deposit</b><small>Get your deposit back</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
+    </div>
+    <div class="bloc-cat">
     <h3 class="categorie">Purchases</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/fr-en/lettres/retractation.html" data-fr="/fr-en/lettres/retractation.html" data-be="/be-en/lettres/be-retractation.html" data-nl="/nl-en/lettres/nl-herroeping.html">
-        <span class="icone" aria-hidden="true">↩️</span>
         <span><b>Withdrawal (14 days)</b><small>Bought online or at your door</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/garantie-conformite.html" data-fr="/fr-en/lettres/garantie-conformite.html" data-be="/be-en/lettres/be-garantie-conformite.html" data-nl="/nl-en/lettres/nl-garantie.html">
-        <span class="icone" aria-hidden="true">🔧</span>
         <span><b>Faulty or broken product</b><small>2-year legal guarantee</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-en/lettres/contestation-prelevement.html" data-fr="/fr-en/lettres/contestation-prelevement.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">💳</span>
-        <span><b>Direct debit after cancellation</b><small>Dispute a direct debit</small><em class="seul-pays">Available for: 🇫🇷 France</em></span>
+        <span><b>Direct debit after cancellation</b><small>Dispute a direct debit</small><em class="seul-pays">Available for: France</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
-    <ul class="garanties"><li>✓ Belgium, France and the Netherlands</li><li>✓ Up-to-date legal texts</li><li>✓ Address found automatically</li><li>✓ Data deleted after 30 days</li></ul>
+    </div>
   </div>
 </section>
-<section class="section clair" id="comment">
+<section class="section nuit" id="comment">
   <div class="conteneur">
     <h2>How does it work?</h2>
     <div class="etapes">

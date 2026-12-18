@@ -145,7 +145,7 @@
         : source === "siege"
           ? T("Siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une adresse de résiliation différente, utilisez plutôt celle-ci.")
           : "";
-      carte.innerHTML = `<div><b>📍 ${esc(champ.value)}</b><br>${lignes.map(esc).join("<br>")}</div>`
+      carte.innerHTML = `<div><b>${esc(champ.value)}</b><br>${lignes.map(esc).join("<br>")}</div>`
         + (note ? `<p>${esc(note)}</p>` : "") + `<button type="button" class="lien">${esc(T("Modifier l'adresse"))}</button>`;
       carte.hidden = false;
       manuel.hidden = true;

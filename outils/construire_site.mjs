@@ -88,7 +88,7 @@ function gabarit({ c, titre, description, corps, chemin, alternatives, pays = nu
   const A = accueilDe(c.langue);
   const langues = Object.keys(LANGUES).map((lg) => `<a href="${alternatives?.[lg] || accueilDe(lg)}" hreflang="${lg}"${lg === c.langue ? ' class="actif" aria-current="true"' : ""}>${lg.toUpperCase()}</a>`).join("");
   const choixPays = Object.keys(PAYS).map((p) => {
-    const nom = `<span aria-hidden="true">${PAYS[p].drapeau}</span> <span class="nom-pays">${esc(T(PAYS[p].nom))}</span>`;
+    const nom = `${drapeau(p)} <span class="nom-pays">${esc(T(PAYS[p].nom))}</span>`;
     if (!pays) return `<button type="button" class="pays-btn" data-choisir-pays="${p}" aria-pressed="false">${nom}</button>`;
     if (p === pays.actuel) return `<span class="pays-btn actif" aria-current="true">${nom}</span>`;
     return pays[p] ? `<a class="pays-btn" href="${pays[p]}" data-choisir-pays="${p}">${nom}</a>`
@@ -108,14 +108,15 @@ function gabarit({ c, titre, description, corps, chemin, alternatives, pays = nu
   ${hreflang}
   <meta property="og:title" content="${esc(titre)}">
   <meta property="og:description" content="${esc(description)}">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4c7e'/><path d='M22 32h56v40H22z' fill='none' stroke='white' stroke-width='7'/><path d='M22 32l28 22 28-22' fill='none' stroke='white' stroke-width='7'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23d1281f'/><rect x='20' y='41' width='60' height='18' fill='white'/></svg>">
+  <link rel="preload" href="/assets/polices/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css">
   ${jsonld}
 </head>
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="${A}">✉ ${esc(MARQUE)}</a>
+    <a class="logo" href="${A}" aria-label="${esc(MARQUE)}"><span class="logo-stop">${esc(MARQUE.slice(0, 4))}</span>${esc(MARQUE.slice(4))}</a>
     <nav class="nav">
       <a href="${A}#lettres">${esc(T("Toutes les lettres"))}</a>
       <a href="${A}#faq">${esc(T("FAQ"))}</a>
@@ -154,6 +155,40 @@ ${scripts}
 `;
 }
 
+// Petits drapeaux dessinés (les drapeaux emoji ne s'affichent pas sous Windows)
+const COULEURS_DRAPEAU = {
+  fr: ["v", "#0055a4", "#ffffff", "#ef4135"],
+  be: ["v", "#000000", "#fdda24", "#ef3340"],
+  nl: ["h", "#ae1c28", "#ffffff", "#21468b"],
+};
+function drapeau(p) {
+  const [sens, ...c] = COULEURS_DRAPEAU[p];
+  const bandes = c.map((coul, i) => sens === "v"
+    ? `<rect x="${i}" y="0" width="1" height="2" fill="${coul}"/>`
+    : `<rect x="0" y="${(i * 2) / 3}" width="3" height="${2 / 3}" fill="${coul}"/>`).join("");
+  return `<svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false">${bandes}</svg>`;
+}
+
+// Illustration de l'accueil : une lettre tamponnée « STOP »
+const ILLUSTRATION = `<svg class="illus" viewBox="0 0 440 380" aria-hidden="true" focusable="false">
+  <g transform="rotate(-6 210 190)">
+    <rect x="96" y="22" width="250" height="330" fill="#000" opacity=".18" transform="translate(10 12)"/>
+    <rect x="96" y="22" width="250" height="330" fill="#fff"/>
+    <rect x="250" y="52" width="66" height="7" fill="#cfccc5"/><rect x="270" y="66" width="46" height="7" fill="#cfccc5"/>
+    <rect x="126" y="52" width="74" height="7" fill="#141414"/><rect x="126" y="66" width="56" height="7" fill="#cfccc5"/><rect x="126" y="80" width="64" height="7" fill="#cfccc5"/>
+    <rect x="216" y="114" width="100" height="7" fill="#141414"/><rect x="216" y="128" width="80" height="7" fill="#cfccc5"/><rect x="216" y="142" width="90" height="7" fill="#cfccc5"/>
+    <rect x="126" y="178" width="120" height="8" fill="#141414"/>
+    <rect x="126" y="202" width="190" height="6" fill="#cfccc5"/><rect x="126" y="216" width="176" height="6" fill="#cfccc5"/><rect x="126" y="230" width="186" height="6" fill="#cfccc5"/><rect x="126" y="244" width="120" height="6" fill="#cfccc5"/>
+    <rect x="126" y="266" width="190" height="6" fill="#cfccc5"/><rect x="126" y="280" width="150" height="6" fill="#cfccc5"/>
+    <path d="M128 318c10-14 18-16 20-6s-6 16 4 8 14-16 20-8 6 10 16 2 12-8 22-4" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(300 262) rotate(-14)" fill="none" stroke="#141414">
+    <rect x="-106" y="-48" width="212" height="96" rx="10" stroke-width="7"/>
+    <rect x="-92" y="-35" width="184" height="70" rx="5" stroke-width="2.5"/>
+    <text x="0" y="22" text-anchor="middle" fill="#141414" stroke="none" font-family="Archivo, sans-serif" font-size="54" font-weight="800" font-stretch="108%" letter-spacing="3">STOP</text>
+  </g>
+</svg>`;
+
 const faqHtml = (liste) => liste.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join("\n    ");
 const faqJsonLd = (liste) => `<script type="application/ld+json">${JSON.stringify({
   "@context": "https://schema.org", "@type": "FAQPage",
@@ -186,19 +221,21 @@ function accueil(lg) {
   const defaut = paysParDefaut(lg);
   const categories = [...new Set(SERVICES.map((s) => s.categorie))];
   const cartes = categories.map((cat) => `
+    <div class="bloc-cat">
     <h3 class="categorie">${esc(T(cat))}</h3>
     <div class="grille-lettres">
       ${SERVICES.filter((s) => s.categorie === cat).map((s) => {
         const liens = Object.fromEntries(Object.keys(PAYS).map((p) => [p, s[p] ? lienLettre(p, lg, s[p]) : ""]));
         const seul = Object.keys(PAYS).filter((p) => s[p]);
         const dispo = seul.length < Object.keys(PAYS).length
-          ? `<em class="seul-pays">${esc(T("Disponible pour : {pays}", { pays: seul.map((p) => `${PAYS[p].drapeau} ${T(PAYS[p].nom)}`).join(", ") }))}</em>` : "";
+          ? `<em class="seul-pays">${esc(T("Disponible pour : {pays}", { pays: seul.map((p) => T(PAYS[p].nom)).join(", ") }))}</em>` : "";
         return `
       <a class="carte-lettre" href="${liens[defaut] || liens[seul[0]]}" ${Object.entries(liens).map(([p, u]) => `data-${p}="${u}"`).join(" ")}>
-        <span class="icone" aria-hidden="true">${s.icone}</span>
         <span><b>${esc(T(s.court))}</b><small>${esc(T(s.desc))}</small>${dispo}</span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>`;
       }).join("")}
+    </div>
     </div>`).join("");
   const alternatives = Object.fromEntries(Object.keys(LANGUES).map((l) => [l, accueilDe(l)]));
   ecrire(`${accueilDe(lg).slice(1)}index.html`, gabarit({
@@ -231,15 +268,22 @@ function accueil(lg) {
 })();
 </script>`,
     corps: `
-<section class="heros heros-court" id="lettres">
-  <div class="conteneur">
-    <h1>${esc(T("Quelle lettre voulez-vous envoyer ?"))}</h1>
-    <p>${esc(T("Choisissez le service à résilier : nous trouvons l'adresse de la société et rédigeons une lettre claire, avec les bons articles de loi et les bons délais. Aperçu gratuit, lettre complète pour {prix}.", { prix: P }))}</p>
-    ${cartes}
-    <ul class="garanties"><li>✓ ${esc(T("Belgique, France et Pays-Bas"))}</li><li>✓ ${esc(T("Textes de loi à jour"))}</li><li>✓ ${esc(T("Adresse trouvée automatiquement"))}</li><li>✓ ${esc(T("Données effacées après 30 jours"))}</li></ul>
+<section class="heros">
+  <div class="conteneur heros-grille">
+    <div>
+      <h1>${esc(T("Quelle lettre voulez-vous envoyer ?"))}</h1>
+      <p>${esc(T("Choisissez le service à résilier : nous trouvons l'adresse de la société et rédigeons une lettre claire, avec les bons articles de loi et les bons délais. Aperçu gratuit, lettre complète pour {prix}.", { prix: P }))}</p>
+      <ul class="garanties"><li>${esc(T("Belgique, France et Pays-Bas"))}</li><li>${esc(T("Textes de loi à jour"))}</li><li>${esc(T("Adresse trouvée automatiquement"))}</li><li>${esc(T("Données effacées après 30 jours"))}</li></ul>
+    </div>
+    ${ILLUSTRATION}
   </div>
 </section>
-<section class="section clair" id="comment">
+<section class="section liste-lettres" id="lettres">
+  <div class="conteneur">
+    ${cartes}
+  </div>
+</section>
+<section class="section nuit" id="comment">
   <div class="conteneur">
     <h2>${esc(T("Comment ça marche ?"))}</h2>
     <div class="etapes">
@@ -295,7 +339,7 @@ function champHtml(c, ch) {
 function formulaire(c, m) {
   const T = (s, v) => t(c.langue, s, v);
   const autres = Object.keys(PAYS).map((p) => {
-    const nom = `${PAYS[p].drapeau} ${esc(T(PAYS[p].nom))}`;
+    const nom = `${drapeau(p)} ${esc(T(PAYS[p].nom))}`;
     if (p === c.pays) return `<button type="button" class="pays-btn actif" data-choisir-pays="${p}" aria-pressed="true">${nom}</button>`;
     const eq = equivalent(m.id, p);
     return eq ? `<a class="pays-btn" href="${lienLettre(p, c.langue, eq)}" data-choisir-pays="${p}">${nom}</a>`
@@ -315,14 +359,14 @@ function formulaire(c, m) {
           <small>${esc(T("Utilisez la langue de votre contrat ou de la région du destinataire."))}</small>
         </fieldset>`;
   } else if (c.langue !== m.langues[0]) {
-    html += `<p class="note-langue">ℹ️ ${esc(T(m.langues[0] === "nl"
+    html += `<p class="note-langue">${esc(T(m.langues[0] === "nl"
       ? "Votre lettre sera rédigée en néerlandais : c'est la langue attendue par les entreprises néerlandaises."
       : "Votre lettre sera rédigée en français : c'est la langue attendue par les entreprises françaises."))}</p>`;
   }
   html += `
         <div class="facture-bloc" hidden>
           <input type="file" accept="image/*,application/pdf" hidden>
-          <button type="button" class="btn-facture">📄 ${esc(T("Remplir avec ma facture"))}</button>
+          <button type="button" class="btn-facture"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 2h8l5 5v15H6z M14 2v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12.5 18v-7M9.5 14l3-3 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> ${esc(T("Remplir avec ma facture"))}</button>
           <small>${esc(T("Photo ou PDF d'une facture ou de votre contrat : nous remplissons le formulaire pour vous. Le document n'est pas conservé."))}</small>
           <p class="facture-etat" role="status" aria-live="polite"></p>
         </div>`;
@@ -359,8 +403,8 @@ function pageLettre(c, m) {
     corps: `
 <section class="titre-page">
   <div class="conteneur">
-    <p class="fil"><a href="${accueilDe(c.langue)}">${esc(T("Accueil"))}</a> › ${esc(T(m.categorie))} › ${PAYS[c.pays].drapeau} ${esc(T(PAYS[c.pays].nom))}</p>
-    <h1>${m.icone} ${esc(T(m.titre))}</h1>
+    <p class="fil"><a href="${accueilDe(c.langue)}">${esc(T("Accueil"))}</a> › ${esc(T(m.categorie))} › ${drapeau(c.pays)} ${esc(T(PAYS[c.pays].nom))}</p>
+    <h1>${esc(T(m.titre))}</h1>
     <p class="intro">${esc(T(m.page.intro))}</p>
   </div>
 </section>
@@ -379,7 +423,7 @@ function pageLettre(c, m) {
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">${esc(T("Obtenir ma lettre complète — {prix}", { prix: P }))}</button>
         <p class="petit">${esc(T("PDF prêt à imprimer · paiement sécurisé par carte · sans abonnement"))}</p>
-        ${m.email ? `<p class="petit"><button type="button" class="option-email">✉ ${esc(T("Ou envoyée pour vous par e-mail à l'entreprise, avec preuve d'envoi : {prix}", { prix: PE }))}</button></p>` : ""}
+        ${m.email ? `<p class="petit"><button type="button" class="option-email">${esc(T("Ou envoyée pour vous par e-mail à l'entreprise, avec preuve d'envoi : {prix}", { prix: PE }))}</button></p>` : ""}
       </div>
     </aside>
   </div>

@@ -11,115 +11,148 @@
   <link rel="alternate" hreflang="en" href="https://stopcontract.net/en/">
   <meta property="og:title" content="StopContract — Gepersonaliseerde opzegbrieven voor België, Frankrijk en Nederland">
   <meta property="og:description" content="Maak je persoonlijke opzegbrief in 2 minuten: telecom, energie, verzekering, wonen, aankopen. Gratis voorbeeld, pdf klaar om te versturen voor 1,49 €.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4c7e'/><path d='M22 32h56v40H22z' fill='none' stroke='white' stroke-width='7'/><path d='M22 32l28 22 28-22' fill='none' stroke='white' stroke-width='7'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23d1281f'/><rect x='20' y='41' width='60' height='18' fill='white'/></svg>">
+  <link rel="preload" href="/assets/polices/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wat kost het?","acceptedAnswer":{"@type":"Answer","text":"Het voorbeeld is gratis. Je volledige brief als pdf downloaden, klaar om af te drukken, kost 1,49 €, eenmalig. Geen abonnement, niets anders te betalen."}},{"@type":"Question","name":"Kan ik het formulier invullen met mijn factuur?","acceptedAnswer":{"@type":"Answer","text":"Ja: neem een foto van een factuur of je contract (of stuur de pdf). Onze assistent leest je naam, adres, klantnummer en de gegevens van het bedrijf, en vult het formulier in. Jij controleert alles voor je verdergaat. Het document wordt niet bewaard."}},{"@type":"Question","name":"Kunnen jullie de brief voor mij versturen?","acceptedAnswer":{"@type":"Answer","text":"Ja, voor de meeste brieven: voor 2,49 € sturen wij hem in jouw naam per e-mail naar het bedrijf, en je krijgt meteen het bewijs van verzending en de pdf. Voor brieven die wettelijk aangetekend moeten worden verstuurd (bijvoorbeeld een huuropzegging) is alleen downloaden mogelijk."}},{"@type":"Question","name":"Voor welke landen?","acceptedAnswer":{"@type":"Answer","text":"België, Frankrijk en Nederland. Je kiest het land wanneer je je brief opstelt, en je kunt het op elk moment rechtsboven wijzigen: de brief volgt dan de wet van dat land."}},{"@type":"Question","name":"Hoe verstuur ik mijn brief?","acceptedAnswer":{"@type":"Answer","text":"Druk hem af, onderteken hem en verstuur hem aangetekend: in België via bpost, in Frankrijk als aangetekende brief met ontvangstbewijs, in Nederland aangetekend via PostNL. Bewaar het verzendbewijs: dat is je bewijs."}},{"@type":"Question","name":"In welke taal is de brief?","acceptedAnswer":{"@type":"Answer","text":"Voor België in het Nederlands of het Frans, naar keuze. Voor Frankrijk in het Frans en voor Nederland in het Nederlands: dat is de taal die bedrijven in die landen verwachten, ongeacht de taal van de website."}},{"@type":"Question","name":"Is het juridisch geldig?","acceptedAnswer":{"@type":"Answer","text":"Onze modellen verwijzen naar de geldende wetteksten en worden regelmatig bijgewerkt. Het blijven modellen: controleer of ze bij je situatie en je contract passen. Bij twijfel of een belangrijk geschil raadpleeg je een jurist of een consumentenorganisatie."}},{"@type":"Question","name":"Wat doen jullie met mijn gegevens?","acceptedAnswer":{"@type":"Answer","text":"Ze dienen enkel om je brief op te stellen. Ze worden 30 dagen na de aankoop automatisch van onze servers gewist (2 dagen als je de aankoop niet afrondt). Ze worden nooit doorverkocht."}},{"@type":"Question","name":"Is de betaling veilig?","acceptedAnswer":{"@type":"Answer","text":"Ja: je betaalt met je kaart op de beveiligde pagina van onze betaaldienst SumUp. Wij zien je bankgegevens nooit."}}]}</script>
 </head>
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/nl/">✉ StopContract</a>
+    <a class="logo" href="/nl/" aria-label="StopContract"><span class="logo-stop">Stop</span>Contract</a>
     <nav class="nav">
       <a href="/nl/#lettres">Alle brieven</a>
       <a href="/nl/#faq">FAQ</a>
     </nav>
     <div class="reglages">
-      <div class="choix-pays" role="group" aria-label="Land van de brief"><button type="button" class="pays-btn" data-choisir-pays="fr" aria-pressed="false"><span aria-hidden="true">🇫🇷</span> <span class="nom-pays">Frankrijk</span></button><button type="button" class="pays-btn" data-choisir-pays="be" aria-pressed="false"><span aria-hidden="true">🇧🇪</span> <span class="nom-pays">België</span></button><button type="button" class="pays-btn" data-choisir-pays="nl" aria-pressed="false"><span aria-hidden="true">🇳🇱</span> <span class="nom-pays">Nederland</span></button></div>
+      <div class="choix-pays" role="group" aria-label="Land van de brief"><button type="button" class="pays-btn" data-choisir-pays="fr" aria-pressed="false"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect x="0" y="0" width="1" height="2" fill="#0055a4"/><rect x="1" y="0" width="1" height="2" fill="#ffffff"/><rect x="2" y="0" width="1" height="2" fill="#ef4135"/></svg> <span class="nom-pays">Frankrijk</span></button><button type="button" class="pays-btn" data-choisir-pays="be" aria-pressed="false"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect x="0" y="0" width="1" height="2" fill="#000000"/><rect x="1" y="0" width="1" height="2" fill="#fdda24"/><rect x="2" y="0" width="1" height="2" fill="#ef3340"/></svg> <span class="nom-pays">België</span></button><button type="button" class="pays-btn" data-choisir-pays="nl" aria-pressed="false"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect x="0" y="0" width="3" height="0.6666666666666666" fill="#ae1c28"/><rect x="0" y="0.6666666666666666" width="3" height="0.6666666666666666" fill="#ffffff"/><rect x="0" y="1.3333333333333333" width="3" height="0.6666666666666666" fill="#21468b"/></svg> <span class="nom-pays">Nederland</span></button></div>
       <div class="choix-langue" role="group" aria-label="Langue · Taal · Language"><a href="/" hreflang="fr">FR</a><a href="/nl/" hreflang="nl" class="actif" aria-current="true">NL</a><a href="/en/" hreflang="en">EN</a></div>
     </div>
   </div>
 </header>
 <main>
 
-<section class="heros heros-court" id="lettres">
+<section class="heros">
+  <div class="conteneur heros-grille">
+    <div>
+      <h1>Welke brief wil je versturen?</h1>
+      <p>Kies wat je wilt opzeggen: wij vinden het adres van de onderneming en stellen een duidelijke brief op, met de juiste wetsartikelen en termijnen. Gratis voorbeeld, volledige brief voor 1,49 €.</p>
+      <ul class="garanties"><li>België, Frankrijk en Nederland</li><li>Actuele wetteksten</li><li>Adres automatisch gevonden</li><li>Gegevens gewist na 30 dagen</li></ul>
+    </div>
+    <svg class="illus" viewBox="0 0 440 380" aria-hidden="true" focusable="false">
+  <g transform="rotate(-6 210 190)">
+    <rect x="96" y="22" width="250" height="330" fill="#000" opacity=".18" transform="translate(10 12)"/>
+    <rect x="96" y="22" width="250" height="330" fill="#fff"/>
+    <rect x="250" y="52" width="66" height="7" fill="#cfccc5"/><rect x="270" y="66" width="46" height="7" fill="#cfccc5"/>
+    <rect x="126" y="52" width="74" height="7" fill="#141414"/><rect x="126" y="66" width="56" height="7" fill="#cfccc5"/><rect x="126" y="80" width="64" height="7" fill="#cfccc5"/>
+    <rect x="216" y="114" width="100" height="7" fill="#141414"/><rect x="216" y="128" width="80" height="7" fill="#cfccc5"/><rect x="216" y="142" width="90" height="7" fill="#cfccc5"/>
+    <rect x="126" y="178" width="120" height="8" fill="#141414"/>
+    <rect x="126" y="202" width="190" height="6" fill="#cfccc5"/><rect x="126" y="216" width="176" height="6" fill="#cfccc5"/><rect x="126" y="230" width="186" height="6" fill="#cfccc5"/><rect x="126" y="244" width="120" height="6" fill="#cfccc5"/>
+    <rect x="126" y="266" width="190" height="6" fill="#cfccc5"/><rect x="126" y="280" width="150" height="6" fill="#cfccc5"/>
+    <path d="M128 318c10-14 18-16 20-6s-6 16 4 8 14-16 20-8 6 10 16 2 12-8 22-4" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(300 262) rotate(-14)" fill="none" stroke="#141414">
+    <rect x="-106" y="-48" width="212" height="96" rx="10" stroke-width="7"/>
+    <rect x="-92" y="-35" width="184" height="70" rx="5" stroke-width="2.5"/>
+    <text x="0" y="22" text-anchor="middle" fill="#141414" stroke="none" font-family="Archivo, sans-serif" font-size="54" font-weight="800" font-stretch="108%" letter-spacing="3">STOP</text>
+  </g>
+</svg>
+  </div>
+</section>
+<section class="section liste-lettres" id="lettres">
   <div class="conteneur">
-    <h1>Welke brief wil je versturen?</h1>
-    <p>Kies wat je wilt opzeggen: wij vinden het adres van de onderneming en stellen een duidelijke brief op, met de juiste wetsartikelen en termijnen. Gratis voorbeeld, volledige brief voor 1,49 €.</p>
     
+    <div class="bloc-cat">
     <h3 class="categorie">Abonnementen</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/nl-nl/lettres/nl-telecom.html" data-fr="/fr-nl/lettres/box-internet.html" data-be="/be-nl/lettres/be-telecom.html" data-nl="/nl-nl/lettres/nl-telecom.html">
-        <span class="icone" aria-hidden="true">📡</span>
         <span><b>Internet, tv, vaste telefoon</b><small>Box, decoder, vaste lijn</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/nl-nl/lettres/nl-telecom.html" data-fr="/fr-nl/lettres/forfait-mobile.html" data-be="/be-nl/lettres/be-telecom.html" data-nl="/nl-nl/lettres/nl-telecom.html">
-        <span class="icone" aria-hidden="true">📱</span>
         <span><b>Gsm-abonnement</b><small>Abonnement voor je mobiele telefoon</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/nl-nl/lettres/nl-energie.html" data-fr="/fr-nl/lettres/electricite-gaz.html" data-be="/be-nl/lettres/be-energie.html" data-nl="/nl-nl/lettres/nl-energie.html">
-        <span class="icone" aria-hidden="true">⚡</span>
         <span><b>Elektriciteit / gas</b><small>Energiecontract, verhuis</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/nl-nl/lettres/nl-sportschool.html" data-fr="/fr-nl/lettres/salle-de-sport.html" data-be="/be-nl/lettres/be-salle-de-sport.html" data-nl="/nl-nl/lettres/nl-sportschool.html">
-        <span class="icone" aria-hidden="true">🏋️</span>
         <span><b>Fitnesszaal</b><small>Fitnessclub, sportabonnement</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/nl-nl/lettres/nl-abonnement.html" data-fr="/fr-nl/lettres/abonnement.html" data-be="" data-nl="/nl-nl/lettres/nl-abonnement.html">
-        <span class="icone" aria-hidden="true">🔁</span>
-        <span><b>Verlengd abonnement</b><small>Tijdschrift, streaming, software…</small><em class="seul-pays">Beschikbaar voor: 🇫🇷 Frankrijk, 🇳🇱 Nederland</em></span>
+        <span><b>Verlengd abonnement</b><small>Tijdschrift, streaming, software…</small><em class="seul-pays">Beschikbaar voor: Frankrijk, Nederland</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-nl/lettres/compte-bancaire.html" data-fr="/fr-nl/lettres/compte-bancaire.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">🏦</span>
-        <span><b>Bankrekening</b><small>Rekening afsluiten</small><em class="seul-pays">Beschikbaar voor: 🇫🇷 Frankrijk</em></span>
+        <span><b>Bankrekening</b><small>Rekening afsluiten</small><em class="seul-pays">Beschikbaar voor: Frankrijk</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
+    </div>
+    <div class="bloc-cat">
     <h3 class="categorie">Verzekeringen</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/nl-nl/lettres/nl-verzekering.html" data-fr="/fr-nl/lettres/assurance-echeance.html" data-be="/be-nl/lettres/be-assurance.html" data-nl="/nl-nl/lettres/nl-verzekering.html">
-        <span class="icone" aria-hidden="true">📅</span>
         <span><b>Verzekering op de vervaldag</b><small>Auto, woning, familiale…</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/nl-nl/lettres/nl-verzekering.html" data-fr="/fr-nl/lettres/assurance-hamon.html" data-be="" data-nl="/nl-nl/lettres/nl-verzekering.html">
-        <span class="icone" aria-hidden="true">🚗</span>
-        <span><b>Auto- / woningverzekering na 1 jaar</b><small>Wet-Hamon</small><em class="seul-pays">Beschikbaar voor: 🇫🇷 Frankrijk, 🇳🇱 Nederland</em></span>
+        <span><b>Auto- / woningverzekering na 1 jaar</b><small>Wet-Hamon</small><em class="seul-pays">Beschikbaar voor: Frankrijk, Nederland</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-nl/lettres/mutuelle.html" data-fr="/fr-nl/lettres/mutuelle.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">🩺</span>
-        <span><b>Aanvullende ziekteverzekering</b><small>Na een jaar aansluiting</small><em class="seul-pays">Beschikbaar voor: 🇫🇷 Frankrijk</em></span>
+        <span><b>Aanvullende ziekteverzekering</b><small>Na een jaar aansluiting</small><em class="seul-pays">Beschikbaar voor: Frankrijk</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-nl/lettres/assurance-situation.html" data-fr="/fr-nl/lettres/assurance-situation.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">💍</span>
-        <span><b>Verzekering: verhuis, huwelijk, pensioen…</b><small>Gewijzigde situatie</small><em class="seul-pays">Beschikbaar voor: 🇫🇷 Frankrijk</em></span>
+        <span><b>Verzekering: verhuis, huwelijk, pensioen…</b><small>Gewijzigde situatie</small><em class="seul-pays">Beschikbaar voor: Frankrijk</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-nl/lettres/assurance-vente-vehicule.html" data-fr="/fr-nl/lettres/assurance-vente-vehicule.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">🔑</span>
-        <span><b>Autoverzekering na verkoop</b><small>Voertuig verkocht</small><em class="seul-pays">Beschikbaar voor: 🇫🇷 Frankrijk</em></span>
+        <span><b>Autoverzekering na verkoop</b><small>Voertuig verkocht</small><em class="seul-pays">Beschikbaar voor: Frankrijk</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
+    </div>
+    <div class="bloc-cat">
     <h3 class="categorie">Wonen</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/nl-nl/lettres/nl-huur-opzeggen.html" data-fr="/fr-nl/lettres/conge-locataire.html" data-be="/be-nl/lettres/be-renon-bail.html" data-nl="/nl-nl/lettres/nl-huur-opzeggen.html">
-        <span class="icone" aria-hidden="true">🏠</span>
         <span><b>Opzegging van de huurwoning</b><small>Opzegging door de huurder</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/nl-nl/lettres/nl-borg.html" data-fr="/fr-nl/lettres/depot-garantie.html" data-be="/be-nl/lettres/be-garantie-locative.html" data-nl="/nl-nl/lettres/nl-borg.html">
-        <span class="icone" aria-hidden="true">💶</span>
         <span><b>Huurwaarborg</b><small>Je waarborg terugkrijgen</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
+    </div>
+    <div class="bloc-cat">
     <h3 class="categorie">Aankopen</h3>
     <div class="grille-lettres">
       
       <a class="carte-lettre" href="/nl-nl/lettres/nl-herroeping.html" data-fr="/fr-nl/lettres/retractation.html" data-be="/be-nl/lettres/be-retractation.html" data-nl="/nl-nl/lettres/nl-herroeping.html">
-        <span class="icone" aria-hidden="true">↩️</span>
         <span><b>Herroeping (14 dagen)</b><small>Online of aan huis gekocht</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/nl-nl/lettres/nl-garantie.html" data-fr="/fr-nl/lettres/garantie-conformite.html" data-be="/be-nl/lettres/be-garantie-conformite.html" data-nl="/nl-nl/lettres/nl-garantie.html">
-        <span class="icone" aria-hidden="true">🔧</span>
         <span><b>Defect of kapot product</b><small>Wettelijke garantie van 2 jaar</small></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
       <a class="carte-lettre" href="/fr-nl/lettres/contestation-prelevement.html" data-fr="/fr-nl/lettres/contestation-prelevement.html" data-be="" data-nl="">
-        <span class="icone" aria-hidden="true">💳</span>
-        <span><b>Domiciliëring na opzegging</b><small>Een domiciliëring betwisten</small><em class="seul-pays">Beschikbaar voor: 🇫🇷 Frankrijk</em></span>
+        <span><b>Domiciliëring na opzegging</b><small>Een domiciliëring betwisten</small><em class="seul-pays">Beschikbaar voor: Frankrijk</em></span>
+        <span class="fleche" aria-hidden="true">→</span>
       </a>
     </div>
-    <ul class="garanties"><li>✓ België, Frankrijk en Nederland</li><li>✓ Actuele wetteksten</li><li>✓ Adres automatisch gevonden</li><li>✓ Gegevens gewist na 30 dagen</li></ul>
+    </div>
   </div>
 </section>
-<section class="section clair" id="comment">
+<section class="section nuit" id="comment">
   <div class="conteneur">
     <h2>Hoe werkt het?</h2>
     <div class="etapes">
