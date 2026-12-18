@@ -15,6 +15,19 @@
   const CLE = `lettre-${type}`;
   const T = (s, v) => (window.TXT?.[s] || s).replace(/\{(\w+)\}/g, (m, k) => (v && k in v ? v[k] : m));
 
+  // --- pays de la lettre : la question reste visible tant que le visiteur n'a pas choisi
+  const blocPays = form.querySelector(".pays-lettre");
+  if (blocPays) {
+    let choisi = null;
+    try { choisi = localStorage.getItem("pays"); } catch {}
+    if (choisi === pays) blocPays.classList.add("confirme");
+    blocPays.querySelector(".pays-btn.actif")?.addEventListener("click", () => {
+      try { localStorage.setItem("pays", pays); } catch {}
+      blocPays.classList.add("confirme");
+      form.querySelector("[name=prenom]")?.focus();
+    });
+  }
+
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
   // --- lecture / mémorisation du formulaire (dans ce navigateur seulement)
@@ -27,9 +40,11 @@
     }
     return d;
   }
+  // Vos coordonnées suivent d'une lettre à l'autre (par exemple quand vous changez de pays)
+  const IDENTITE = ["civilite", "prenom", "nom", "adresse", "cp", "ville", "lieu"];
   function restaurer() {
     let d;
-    try { d = JSON.parse(sessionStorage.getItem(CLE) || "null"); } catch { d = null; }
+    try { d = { ...JSON.parse(sessionStorage.getItem("identite") || "{}"), ...JSON.parse(sessionStorage.getItem(CLE) || "{}") }; } catch { d = null; }
     if (!d) return;
     for (const el of form.elements) {
       if (!el.name || el.name.startsWith("_") || !(el.name in d)) continue;
@@ -73,7 +88,10 @@
   async function apercu() {
     const n = ++numero;
     const donnees = lire();
-    try { sessionStorage.setItem(CLE, JSON.stringify(donnees)); } catch {}
+    try {
+      sessionStorage.setItem(CLE, JSON.stringify(donnees));
+      sessionStorage.setItem("identite", JSON.stringify(Object.fromEntries(IDENTITE.filter((k) => donnees[k]).map((k) => [k, donnees[k]]))));
+    } catch {}
     try {
       const r = await fetch("/api/apercu", {
         method: "POST", headers: { "Content-Type": "application/json" },
@@ -211,7 +229,7 @@
       <label for="m-email">${esc(T("Votre adresse e-mail"))}</label>
       <input id="m-email" type="email" autocomplete="email" required placeholder="${esc(T("vous@exemple.fr"))}">
       <label class="modale-accord"><input type="checkbox" id="m-accord">
-        <span>${esc(T("J'accepte les conditions générales de vente et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.")).replace(esc(T("conditions générales de vente")), `<a href="/${zone.dataset.dossier}/cgv.html" target="_blank">${esc(T("conditions générales de vente"))}</a>`)}</span></label>
+        <span>${esc(T("J'accepte les conditions générales de vente et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.")).replace(esc(T("conditions générales de vente")), `<a href="${zone.dataset.accueil || "/"}cgv.html" target="_blank">${esc(T("conditions générales de vente"))}</a>`)}</span></label>
       <p class="modale-erreur" role="alert"></p>
       <button class="btn" type="submit">${esc(T("Payer {prix} par carte", { prix }))}</button>
       <p class="petit">${esc(T("Paiement sécurisé sur la page de SumUp. Nous ne voyons jamais vos coordonnées bancaires."))}</p>

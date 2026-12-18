@@ -16,7 +16,40 @@
     Referrer-Policy = "no-referrer"
     X-Robots-Tag = "noindex"
 
-# Anciennes adresses (site français uniquement) vers la version française
+# Anciennes adresses : la page de choix du pays et les accueils par pays n'existent plus.
+# Sans "force", une redirection ne s'applique que si le fichier n'existe pas :
+# les lettres et les pages de commande de /be-nl/... restent servies normalement.
+[[redirects]]
+  from = "/fr-fr/*"
+  to = "/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/be-fr/*"
+  to = "/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/fr-nl/*"
+  to = "/nl/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/be-nl/*"
+  to = "/nl/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/fr-en/*"
+  to = "/en/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/be-en/*"
+  to = "/en/:splat"
+  status = 301
+
+# Toute première version du site (France uniquement)
 [[redirects]]
   from = "/lettres/*"
   to = "/fr-fr/lettres/:splat"
@@ -25,10 +58,4 @@
 [[redirects]]
   from = "/commande.html"
   to = "/fr-fr/commande.html"
-  status = 301
-  query = {ref = ":ref"}
-
-[[redirects]]
-  from = "/cgv.html"
-  to = "/fr-fr/cgv.html"
   status = 301

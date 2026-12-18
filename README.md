@@ -5,10 +5,12 @@ un formulaire simple. Il voit un **aperçu gratuit** dont la suite est floutée,
 sur la page sécurisée **SumUp**, puis télécharge aussitôt sa lettre personnalisée en PDF.
 Tout est automatique : vous n'intervenez pas, l'argent arrive sur votre compte SumUp.
 
-Le site couvre **la France et la Belgique**, en **français, néerlandais et anglais**. La page d'accueil
-fait choisir le pays puis la langue ; chaque combinaison a ses pages (`/fr-fr/`, `/fr-nl/`, `/fr-en/`,
-`/be-fr/`, `/be-nl/`, `/be-en/`). Les lettres pour la France sont toujours rédigées en français ;
-les lettres belges en français ou en néerlandais, au choix du client.
+Le site couvre **la France et la Belgique**, en **français, néerlandais et anglais**. L'accueil
+(`/`, `/nl/`, `/en/`) montre directement la liste des services à résilier. Le pays se choisit sur la
+page de la lettre et reste modifiable en haut à droite (le choix est retenu dans le navigateur).
+Les lettres pour la France sont toujours rédigées en français ; les lettres belges en français ou
+en néerlandais, au choix du client. La liste des services et leur lettre dans chaque pays est
+`SERVICES` dans `outils/construire_site.mjs`.
 
 ## Ce qu'il y a dans le dépôt
 

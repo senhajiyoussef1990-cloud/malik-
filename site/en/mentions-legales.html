@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Legal notice — Ma Lettre Prête</title>
   <meta name="description" content="Legal notice">
-  <link rel="canonical" href="https://ma-lettre-prete.netlify.app/be-en/mentions-legales.html">
-  <link rel="alternate" hreflang="fr-BE" href="https://ma-lettre-prete.netlify.app/be-fr/mentions-legales.html">
-  <link rel="alternate" hreflang="nl-BE" href="https://ma-lettre-prete.netlify.app/be-nl/mentions-legales.html">
-  <link rel="alternate" hreflang="en-BE" href="https://ma-lettre-prete.netlify.app/be-en/mentions-legales.html">
+  <link rel="canonical" href="https://ma-lettre-prete.netlify.app/en/mentions-legales.html">
+  <link rel="alternate" hreflang="fr" href="https://ma-lettre-prete.netlify.app/mentions-legales.html">
+  <link rel="alternate" hreflang="nl" href="https://ma-lettre-prete.netlify.app/nl/mentions-legales.html">
+  <link rel="alternate" hreflang="en" href="https://ma-lettre-prete.netlify.app/en/mentions-legales.html">
   <meta property="og:title" content="Legal notice — Ma Lettre Prête">
   <meta property="og:description" content="Legal notice">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4c7e'/><path d='M22 32h56v40H22z' fill='none' stroke='white' stroke-width='7'/><path d='M22 32l28 22 28-22' fill='none' stroke='white' stroke-width='7'/></svg>">
@@ -18,15 +18,14 @@
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/be-en/">✉ Ma Lettre Prête</a>
+    <a class="logo" href="/en/">✉ Ma Lettre Prête</a>
     <nav class="nav">
-      <a href="/be-en/#lettres">All letters</a>
-      <a href="/be-en/#faq">FAQ</a>
+      <a href="/en/#lettres">All letters</a>
+      <a href="/en/#faq">FAQ</a>
     </nav>
-    <div class="choix-langue">
-      <span class="pays-actuel" title="Belgium">🇧🇪</span>
-      <a href="/be-fr/mentions-legales.html" hreflang="fr">FR</a><a href="/be-nl/mentions-legales.html" hreflang="nl">NL</a><a href="/be-en/mentions-legales.html" hreflang="en" class="actif" aria-current="true">EN</a>
-      <span class="sep"></span><a href="/fr-en/">🇫🇷 France</a>
+    <div class="reglages">
+      <div class="choix-pays" role="group" aria-label="Country of the letter"><button type="button" class="pays-btn" data-choisir-pays="fr" aria-pressed="false">🇫🇷 France</button><button type="button" class="pays-btn" data-choisir-pays="be" aria-pressed="false">🇧🇪 Belgium</button></div>
+      <div class="choix-langue" role="group" aria-label="Langue · Taal · Language"><a href="/mentions-legales.html" hreflang="fr">FR</a><a href="/nl/mentions-legales.html" hreflang="nl">NL</a><a href="/en/mentions-legales.html" hreflang="en" class="actif" aria-current="true">EN</a></div>
     </div>
   </div>
 </header>
@@ -38,15 +37,20 @@
     <div>© <span id="annee"></span> Ma Lettre Prête — letter templates updated in December 2026.
       <br><small>Independent letter-writing service. We are not affiliated with any of the organisations mentioned and do not provide legal advice.</small></div>
     <div class="liens-pied">
-      <a href="/be-en/mentions-legales.html">Legal notice</a>
-      <a href="/be-en/cgv.html">Terms of sale</a>
-      <a href="/be-en/confidentialite.html">Privacy</a>
-      <a href="/">Change country or language</a>
+      <a href="/en/mentions-legales.html">Legal notice</a>
+      <a href="/en/cgv.html">Terms of sale</a>
+      <a href="/en/confidentialite.html">Privacy</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById("annee").textContent = new Date().getFullYear();
-try { localStorage.setItem("choix", "be-en"); } catch (e) {}</script>
+<script>
+document.getElementById("annee").textContent = new Date().getFullYear();
+// Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-choisir-pays]");
+  if (b) { try { localStorage.setItem("pays", b.dataset.choisirPays); } catch (x) {} }
+});
+</script>
 
 </body>
 </html>

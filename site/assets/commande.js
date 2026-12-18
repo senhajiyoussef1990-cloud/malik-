@@ -16,7 +16,7 @@
       const r = await fetch(`/api/commande?ref=${encodeURIComponent(ref)}&langue=${langue}`, { cache: "no-store" });
       res = await r.json().catch(() => ({}));
       if (r.status === 404) {
-        zone.innerHTML = `<p>${esc(res.erreur || T("Commande introuvable."))}</p><p><a class="btn" href="/${dossier}/">${esc(T("Retour à l'accueil"))}</a></p>`;
+        zone.innerHTML = `<p>${esc(res.erreur || T("Commande introuvable."))}</p><p><a class="btn" href="${langue === "fr" ? "/" : `/${langue}/`}">${esc(T("Retour à l'accueil"))}</a></p>`;
         return;
       }
     } catch { res = { statut: "en_attente" }; }

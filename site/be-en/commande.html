@@ -16,15 +16,14 @@
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/be-en/">✉ Ma Lettre Prête</a>
+    <a class="logo" href="/en/">✉ Ma Lettre Prête</a>
     <nav class="nav">
-      <a href="/be-en/#lettres">All letters</a>
-      <a href="/be-en/#faq">FAQ</a>
+      <a href="/en/#lettres">All letters</a>
+      <a href="/en/#faq">FAQ</a>
     </nav>
-    <div class="choix-langue">
-      <span class="pays-actuel" title="Belgium">🇧🇪</span>
-      <a href="/be-fr/" hreflang="fr">FR</a><a href="/be-nl/" hreflang="nl">NL</a><a href="/be-en/" hreflang="en" class="actif" aria-current="true">EN</a>
-      <span class="sep"></span><a href="/fr-en/">🇫🇷 France</a>
+    <div class="reglages">
+      <div class="choix-pays" role="group" aria-label="Country of the letter"><span class="pays-btn indispo" title="Not available for this country">🇫🇷 France</span><span class="pays-btn actif" aria-current="true">🇧🇪 Belgium</span></div>
+      <div class="choix-langue" role="group" aria-label="Langue · Taal · Language"><a href="/" hreflang="fr">FR</a><a href="/nl/" hreflang="nl">NL</a><a href="/en/" hreflang="en" class="actif" aria-current="true">EN</a></div>
     </div>
   </div>
 </header>
@@ -36,15 +35,20 @@
     <div>© <span id="annee"></span> Ma Lettre Prête — letter templates updated in December 2026.
       <br><small>Independent letter-writing service. We are not affiliated with any of the organisations mentioned and do not provide legal advice.</small></div>
     <div class="liens-pied">
-      <a href="/be-en/mentions-legales.html">Legal notice</a>
-      <a href="/be-en/cgv.html">Terms of sale</a>
-      <a href="/be-en/confidentialite.html">Privacy</a>
-      <a href="/">Change country or language</a>
+      <a href="/en/mentions-legales.html">Legal notice</a>
+      <a href="/en/cgv.html">Terms of sale</a>
+      <a href="/en/confidentialite.html">Privacy</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById("annee").textContent = new Date().getFullYear();
-try { localStorage.setItem("choix", "be-en"); } catch (e) {}</script>
+<script>
+document.getElementById("annee").textContent = new Date().getFullYear();
+// Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-choisir-pays]");
+  if (b) { try { localStorage.setItem("pays", b.dataset.choisirPays); } catch (x) {} }
+});
+</script>
 <script>window.TXT = {"La suite de la lettre (articles de loi, délais, demandes précises) apparaît en clair dans la version complète.":"The rest of the letter (legal articles, deadlines, specific requests) is shown in full in the complete version.","Bon à savoir":"Good to know","Attention":"Warning","À compléter : {liste}":"Still to fill in: {liste}","Aperçu momentanément indisponible. Réessayez dans un instant.":"Preview temporarily unavailable. Please try again shortly.","Je saisis l'adresse moi-même":"I'll enter the address myself","Adresse du service résiliation. Vérifiez-la sur votre facture ou votre contrat.":"Address of the cancellations department. Check it on your bill or contract.","Siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une adresse de résiliation différente, utilisez plutôt celle-ci.":"The company's official registered office. If your contract or bill gives a different address for cancellations, use that one instead.","Modifier l'adresse":"Edit the address","adresse de résiliation":"cancellation address","siège social":"registered office","Fermer":"Close","Recevoir ma lettre complète":"Get my complete letter","Votre lettre en PDF, prête à imprimer, avec tous les textes de loi. Le lien de téléchargement vous est aussi envoyé par e-mail.":"Your letter as a print-ready PDF, with all the legal texts. The download link is also sent to you by e-mail.","Votre adresse e-mail":"Your e-mail address","vous@exemple.fr":"you@example.com","J'accepte les conditions générales de vente et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.":"I accept the terms and conditions of sale and request immediate delivery of my letter: I acknowledge that I thereby lose my right of withdrawal.","conditions générales de vente":"terms and conditions of sale","Payer {prix} par carte":"Pay {prix} by card","Paiement sécurisé sur la page de SumUp. Nous ne voyons jamais vos coordonnées bancaires.":"Secure payment on SumUp's page. We never see your bank details.","Indiquez une adresse e-mail valide.":"Please enter a valid e-mail address.","Cochez la case pour continuer.":"Tick the box to continue.","Le paiement est momentanément indisponible. Réessayez dans quelques minutes.":"Payment is temporarily unavailable. Please try again in a few minutes.","Commande introuvable.":"Order not found.","Retour à l'accueil":"Back to home","Paiement confirmé. Merci !":"Payment confirmed. Thank you!","Votre lettre « {titre} » est prête.":"Your letter '{titre}' is ready.","Télécharger ma lettre (PDF)":"Download my letter (PDF)","Le lien vous a aussi été envoyé à {email}.":"The link has also been sent to {email}.","Conservez cette page dans vos favoris : le lien reste valable 30 jours.":"Bookmark this page: the link stays valid for 30 days.","Et maintenant ?":"What next?","Relisez la lettre, imprimez-la et signez-la.":"Read the letter again, print it and sign it.","Joignez : {liste}.":"Enclose: {liste}.","Envoyez-la en recommandé et gardez la preuve de dépôt.":"Send it by registered mail and keep the proof of posting.","Vos informations seront effacées automatiquement dans 30 jours.":"Your information will be deleted automatically in 30 days.","Le paiement n'a pas abouti. Aucun montant n'a été débité.":"The payment did not go through. Nothing has been charged.","Réessayer":"Try again","Vos informations sont restées enregistrées dans ce navigateur.":"Your information is still saved in this browser.","Vérification de votre paiement…":"Checking your payment…","Cela prend en général quelques secondes.":"This usually takes a few seconds.","Votre paiement n'est pas encore confirmé. Si vous avez payé, la confirmation arrive en général en quelques minutes : actualisez cette page. Vous recevrez aussi le lien par e-mail.":"Your payment is not confirmed yet. If you have paid, confirmation usually arrives within a few minutes: refresh this page. You will also receive the link by e-mail."};</script>
 <script src="/assets/commande.js" defer></script>
 </body>

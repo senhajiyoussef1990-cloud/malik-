@@ -16,15 +16,14 @@
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/fr-fr/">✉ Ma Lettre Prête</a>
+    <a class="logo" href="/">✉ Ma Lettre Prête</a>
     <nav class="nav">
-      <a href="/fr-fr/#lettres">Toutes les lettres</a>
-      <a href="/fr-fr/#faq">FAQ</a>
+      <a href="/#lettres">Toutes les lettres</a>
+      <a href="/#faq">FAQ</a>
     </nav>
-    <div class="choix-langue">
-      <span class="pays-actuel" title="France">🇫🇷</span>
-      <a href="/fr-fr/" hreflang="fr" class="actif" aria-current="true">FR</a><a href="/fr-nl/" hreflang="nl">NL</a><a href="/fr-en/" hreflang="en">EN</a>
-      <span class="sep"></span><a href="/be-fr/">🇧🇪 Belgique</a>
+    <div class="reglages">
+      <div class="choix-pays" role="group" aria-label="Pays de la lettre"><button type="button" class="pays-btn" data-choisir-pays="fr" aria-pressed="false">🇫🇷 France</button><button type="button" class="pays-btn" data-choisir-pays="be" aria-pressed="false">🇧🇪 Belgique</button></div>
+      <div class="choix-langue" role="group" aria-label="Langue · Taal · Language"><a href="/" hreflang="fr" class="actif" aria-current="true">FR</a><a href="/nl/" hreflang="nl">NL</a><a href="/en/" hreflang="en">EN</a></div>
     </div>
   </div>
 </header>
@@ -36,15 +35,20 @@
     <div>© <span id="annee"></span> Ma Lettre Prête — modèles de lettres mis à jour en décembre 2026.
       <br><small>Service indépendant de rédaction de lettres. Nous ne sommes affiliés à aucun des organismes cités et ne fournissons pas de conseil juridique.</small></div>
     <div class="liens-pied">
-      <a href="/fr-fr/mentions-legales.html">Mentions légales</a>
-      <a href="/fr-fr/cgv.html">CGV</a>
-      <a href="/fr-fr/confidentialite.html">Données personnelles</a>
-      <a href="/">Changer de pays ou de langue</a>
+      <a href="/mentions-legales.html">Mentions légales</a>
+      <a href="/cgv.html">CGV</a>
+      <a href="/confidentialite.html">Données personnelles</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById("annee").textContent = new Date().getFullYear();
-try { localStorage.setItem("choix", "fr-fr"); } catch (e) {}</script>
+<script>
+document.getElementById("annee").textContent = new Date().getFullYear();
+// Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-choisir-pays]");
+  if (b) { try { localStorage.setItem("pays", b.dataset.choisirPays); } catch (x) {} }
+});
+</script>
 
 </body>
 </html>

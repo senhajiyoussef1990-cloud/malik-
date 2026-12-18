@@ -1,11 +1,14 @@
 // Construit les pages HTML du site à partir des modèles de lettres, pour chaque pays et chaque langue.
 // Usage : node outils/construire_site.mjs
-// Pages produites : /  (choix du pays et de la langue), puis /fr-fr/, /fr-nl/, /fr-en/, /be-fr/, /be-nl/, /be-en/
+// Pages produites :
+//   /, /nl/, /en/            accueil (liste des services) et pages légales, une par langue
+//   /{pays}-{langue}/lettres/ une page par lettre ; le pays se choisit sur la page de la lettre
+//   /{pays}-{langue}/commande.html  page de commande après paiement
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
-  categoriesDu, LANGUES, MAJ_JURIDIQUE, modelesDu, PAYS, PRIX_LETTRE, t,
+  LANGUES, MAJ_JURIDIQUE, modelesDu, PAYS, PRIX_LETTRE, t,
 } from "../netlify/functions/_lib/modeles.mjs";
 
 const ICI = dirname(fileURLToPath(import.meta.url));
@@ -39,17 +42,60 @@ const ecrire = (chemin, html) => {
   writeFileSync(f, html);
 };
 
+/**
+ * Services proposés sur l'accueil, avec la lettre correspondante dans chaque pays.
+ * `proche` : lettre à proposer dans l'autre pays quand le service n'y existe pas.
+ */
+const SERVICES = [
+  { categorie: "Abonnements", icone: "📡", court: "Internet, TV, téléphone fixe", desc: "Box, décodeur, ligne fixe", fr: "box-internet", be: "be-telecom" },
+  { categorie: "Abonnements", icone: "📱", court: "Forfait mobile / GSM", desc: "Abonnement de téléphone mobile", fr: "forfait-mobile", be: "be-telecom" },
+  { categorie: "Abonnements", icone: "⚡", court: "Électricité / gaz", desc: "Contrat d'énergie, déménagement", fr: "electricite-gaz", be: "be-energie" },
+  { categorie: "Abonnements", icone: "🏋️", court: "Salle de sport", desc: "Club de fitness, abonnement sportif", fr: "salle-de-sport", be: "be-salle-de-sport" },
+  { categorie: "Abonnements", icone: "🔁", court: "Abonnement reconduit", desc: "Magazine, streaming, logiciel…", fr: "abonnement", be: null },
+  { categorie: "Abonnements", icone: "🏦", court: "Compte bancaire", desc: "Clôture de compte", fr: "compte-bancaire", be: null },
+  { categorie: "Assurances", icone: "📅", court: "Assurance à l'échéance", desc: "Auto, habitation, familiale…", fr: "assurance-echeance", be: "be-assurance" },
+  { categorie: "Assurances", icone: "🚗", court: "Assurance auto / habitation après 1 an", desc: "Loi Hamon", fr: "assurance-hamon", be: null, proche: { be: "be-assurance" } },
+  { categorie: "Assurances", icone: "🩺", court: "Mutuelle santé", desc: "Après un an d'adhésion", fr: "mutuelle", be: null },
+  { categorie: "Assurances", icone: "💍", court: "Assurance : déménagement, mariage, retraite…", desc: "Changement de situation", fr: "assurance-situation", be: null, proche: { be: "be-assurance" } },
+  { categorie: "Assurances", icone: "🔑", court: "Assurance auto après vente", desc: "Véhicule vendu", fr: "assurance-vente-vehicule", be: null, proche: { be: "be-assurance" } },
+  { categorie: "Logement", icone: "🏠", court: "Préavis de départ du logement", desc: "Congé ou renon du locataire", fr: "conge-locataire", be: "be-renon-bail" },
+  { categorie: "Logement", icone: "💶", court: "Dépôt / garantie locative", desc: "Récupérer votre garantie", fr: "depot-garantie", be: "be-garantie-locative" },
+  { categorie: "Achats", icone: "↩️", court: "Rétractation (14 jours)", desc: "Achat en ligne ou à domicile", fr: "retractation", be: "be-retractation" },
+  { categorie: "Achats", icone: "🔧", court: "Produit en panne ou défectueux", desc: "Garantie légale de 2 ans", fr: "garantie-conformite", be: "be-garantie-conformite" },
+  { categorie: "Achats", icone: "💳", court: "Prélèvement après résiliation", desc: "Contester un prélèvement", fr: "contestation-prelevement", be: null },
+];
+/** Lettre équivalente dans l'autre pays (ou null). */
+const equivalent = (id, pays) => {
+  const s = SERVICES.find((x) => x[PAYS_DE[id]] === id);
+  return s ? (s[pays] || s.proche?.[pays] || null) : null;
+};
+const PAYS_DE = {};
+
 const COMBINAISONS = Object.entries(PAYS).flatMap(([pays, p]) => p.langues.map((langue) => ({ pays, langue, dossier: `${pays}-${langue}` })));
+for (const p of Object.keys(PAYS)) for (const m of modelesDu(p)) PAYS_DE[m.id] = p;
+/** Accueil d'une langue : /, /nl/, /en/ */
+const accueilDe = (lg) => (lg === "fr" ? "/" : `/${lg}/`);
+/** Pays proposé par défaut tant que le visiteur n'a rien choisi. */
+const paysParDefaut = (lg) => (lg === "nl" ? "be" : "fr");
+const lienLettre = (pays, lg, id) => `/${pays}-${lg}/lettres/${id}.html`;
 
 // ---------------------------------------------------------------- gabarit
 
-function gabarit({ c, titre, description, corps, chemin, alternatives, noindex = false, scripts = "", jsonld = "" }) {
+function gabarit({ c, titre, description, corps, chemin, alternatives, pays = null, noindex = false, scripts = "", jsonld = "" }) {
+  // c.langue : langue de l'interface ; pays : pays de la page (lettre, commande) ou null (accueil, pages légales)
+  // alternatives : { langue: chemin } pour le choix de langue ; pays : { pays: chemin ou null } pour le choix du pays
   const T = (s, v) => t(c.langue, s, v);
-  const autreLangue = (lg) => alternatives?.[`${c.pays}-${lg}`] || `/${c.pays}-${lg}/`;
-  const autrePays = Object.keys(PAYS).filter((p) => p !== c.pays)
-    .map((p) => `<a href="/${p}-${c.langue}/">${PAYS[p].drapeau} ${esc(T(PAYS[p].nom))}</a>`).join("");
+  const A = accueilDe(c.langue);
+  const langues = Object.keys(LANGUES).map((lg) => `<a href="${alternatives?.[lg] || accueilDe(lg)}" hreflang="${lg}"${lg === c.langue ? ' class="actif" aria-current="true"' : ""}>${lg.toUpperCase()}</a>`).join("");
+  const choixPays = Object.keys(PAYS).map((p) => {
+    const nom = `${PAYS[p].drapeau} ${esc(T(PAYS[p].nom))}`;
+    if (!pays) return `<button type="button" class="pays-btn" data-choisir-pays="${p}" aria-pressed="false">${nom}</button>`;
+    if (p === pays.actuel) return `<span class="pays-btn actif" aria-current="true">${nom}</span>`;
+    return pays[p] ? `<a class="pays-btn" href="${pays[p]}" data-choisir-pays="${p}">${nom}</a>`
+      : `<span class="pays-btn indispo" title="${esc(T("Non disponible pour ce pays"))}">${nom}</span>`;
+  }).join("");
   const hreflang = alternatives
-    ? Object.entries(alternatives).map(([d, u]) => `<link rel="alternate" hreflang="${d.split("-")[1]}-${d.split("-")[0].toUpperCase()}" href="${SITE_URL}${u}">`).join("\n  ")
+    ? Object.entries(alternatives).map(([lg, u]) => `<link rel="alternate" hreflang="${lg}" href="${SITE_URL}${u}">`).join("\n  ")
     : "";
   return `<!DOCTYPE html>
 <html lang="${c.langue}">
@@ -69,15 +115,14 @@ function gabarit({ c, titre, description, corps, chemin, alternatives, noindex =
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/${c.dossier}/">✉ ${esc(MARQUE)}</a>
+    <a class="logo" href="${A}">✉ ${esc(MARQUE)}</a>
     <nav class="nav">
-      <a href="/${c.dossier}/#lettres">${esc(T("Toutes les lettres"))}</a>
-      <a href="/${c.dossier}/#faq">${esc(T("FAQ"))}</a>
+      <a href="${A}#lettres">${esc(T("Toutes les lettres"))}</a>
+      <a href="${A}#faq">${esc(T("FAQ"))}</a>
     </nav>
-    <div class="choix-langue">
-      <span class="pays-actuel" title="${esc(T(PAYS[c.pays].nom))}">${PAYS[c.pays].drapeau}</span>
-      ${PAYS[c.pays].langues.map((lg) => `<a href="${autreLangue(lg)}" hreflang="${lg}"${lg === c.langue ? ' class="actif" aria-current="true"' : ""}>${lg.toUpperCase()}</a>`).join("")}
-      <span class="sep"></span>${autrePays}
+    <div class="reglages">
+      <div class="choix-pays" role="group" aria-label="${esc(T("Pays de la lettre"))}">${choixPays}</div>
+      <div class="choix-langue" role="group" aria-label="Langue · Taal · Language">${langues}</div>
     </div>
   </div>
 </header>
@@ -89,15 +134,20 @@ ${corps}
     <div>© <span id="annee"></span> ${esc(MARQUE)} — ${esc(T("modèles de lettres mis à jour en {date}.", { date: mois(c.langue) }))}
       <br><small>${esc(T("Service indépendant de rédaction de lettres. Nous ne sommes affiliés à aucun des organismes cités et ne fournissons pas de conseil juridique."))}</small></div>
     <div class="liens-pied">
-      <a href="/${c.dossier}/mentions-legales.html">${esc(T("Mentions légales"))}</a>
-      <a href="/${c.dossier}/cgv.html">${esc(T("CGV"))}</a>
-      <a href="/${c.dossier}/confidentialite.html">${esc(T("Données personnelles"))}</a>
-      <a href="/">${esc(T("Changer de pays ou de langue"))}</a>
+      <a href="${A}mentions-legales.html">${esc(T("Mentions légales"))}</a>
+      <a href="${A}cgv.html">${esc(T("CGV"))}</a>
+      <a href="${A}confidentialite.html">${esc(T("Données personnelles"))}</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById("annee").textContent = new Date().getFullYear();
-try { localStorage.setItem("choix", ${JSON.stringify(c.dossier)}); } catch (e) {}</script>
+<script>
+document.getElementById("annee").textContent = new Date().getFullYear();
+// Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-choisir-pays]");
+  if (b) { try { localStorage.setItem("pays", b.dataset.choisirPays); } catch (x) {} }
+});
+</script>
 ${scripts}
 </body>
 </html>
@@ -112,57 +162,68 @@ const faqJsonLd = (liste) => `<script type="application/ld+json">${JSON.stringif
 
 // ---------------------------------------------------------------- textes par pays
 
-function faqGenerale(c) {
-  const T = (s, v) => t(c.langue, s, v);
-  const P = prix(c.langue);
+function faqGenerale(lg) {
+  const T = (s, v) => t(lg, s, v);
   return [
-    [T("Combien ça coûte ?"), T("L'aperçu est gratuit. Pour télécharger votre lettre complète en PDF, prête à imprimer, c'est {prix}, payés une seule fois. Pas d'abonnement, rien d'autre à payer.", { prix: P })],
-    [T("Comment j'envoie ma lettre ?"), c.pays === "be"
-      ? T("Imprimez-la, signez-la et envoyez-la par envoi recommandé (dans un bureau de poste ou un point poste bpost). Gardez la preuve de dépôt : c'est votre preuve.")
-      : T("Imprimez-la, signez-la et envoyez-la en lettre recommandée avec avis de réception (au bureau de poste ou en ligne sur le site de La Poste). Gardez la preuve de dépôt et l'avis de réception : ce sont vos preuves.")],
-    [T("Dans quelle langue est la lettre ?"), c.pays === "be"
-      ? T("En français ou en néerlandais, au choix : utilisez la langue de votre contrat ou de la région du destinataire.")
-      : T("En français : c'est la langue attendue par les entreprises et administrations françaises, quelle que soit la langue du site.")],
+    [T("Combien ça coûte ?"), T("L'aperçu est gratuit. Pour télécharger votre lettre complète en PDF, prête à imprimer, c'est {prix}, payés une seule fois. Pas d'abonnement, rien d'autre à payer.", { prix: prix(lg) })],
+    [T("Pour quels pays ?"), T("La Belgique et la France. Vous choisissez le pays en préparant votre lettre, et vous pouvez le changer à tout moment en haut à droite : la lettre suit alors la loi de ce pays.")],
+    [T("Comment j'envoie ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la en recommandé : en Belgique par envoi recommandé bpost, en France en lettre recommandée avec avis de réception. Gardez la preuve de dépôt : c'est votre preuve.")],
+    [T("Dans quelle langue est la lettre ?"), T("Pour la Belgique, en français ou en néerlandais, au choix. Pour la France, en français : c'est la langue attendue par les entreprises françaises, quelle que soit la langue du site.")],
     [T("Est-ce valable juridiquement ?"), T("Nos modèles citent les textes de loi en vigueur et sont mis à jour régulièrement. Ils restent des modèles : vérifiez qu'ils correspondent à votre situation et à votre contrat. En cas de doute ou de litige important, consultez un professionnel du droit ou une association de consommateurs.")],
     [T("Que faites-vous de mes informations ?"), T("Elles servent uniquement à rédiger votre lettre. Elles sont effacées automatiquement de nos serveurs 30 jours après l'achat (2 jours si vous ne finalisez pas l'achat). Elles ne sont jamais revendues.")],
     [T("Le paiement est-il sécurisé ?"), T("Oui : vous payez par carte sur la page sécurisée de notre prestataire de paiement SumUp. Nous ne voyons jamais vos coordonnées bancaires.")],
   ];
 }
 
-// ---------------------------------------------------------------- accueil d'un pays/langue
+// ---------------------------------------------------------------- accueil d'une langue : la liste des services
 
-function accueil(c) {
-  const T = (s, v) => t(c.langue, s, v);
-  const P = prix(c.langue);
-  const faq = faqGenerale(c);
-  const alternatives = Object.fromEntries(PAYS[c.pays].langues.map((lg) => [`${c.pays}-${lg}`, `/${c.pays}-${lg}/`]));
-  const cartes = categoriesDu(c.pays).map((cat) => `
+function accueil(lg) {
+  const T = (s, v) => t(lg, s, v);
+  const P = prix(lg);
+  const faq = faqGenerale(lg);
+  const defaut = paysParDefaut(lg);
+  const categories = [...new Set(SERVICES.map((s) => s.categorie))];
+  const cartes = categories.map((cat) => `
     <h3 class="categorie">${esc(T(cat))}</h3>
     <div class="grille-lettres">
-      ${modelesDu(c.pays).filter((m) => m.categorie === cat).map((m) => `
-      <a class="carte-lettre" href="/${c.dossier}/lettres/${m.id}.html">
-        <span class="icone" aria-hidden="true">${m.icone}</span>
-        <span><b>${esc(T(m.court))}</b><small>${esc(T(m.titre))}</small></span>
-      </a>`).join("")}
+      ${SERVICES.filter((s) => s.categorie === cat).map((s) => {
+        const liens = Object.fromEntries(Object.keys(PAYS).map((p) => [p, s[p] ? lienLettre(p, lg, s[p]) : ""]));
+        const seul = Object.keys(PAYS).filter((p) => s[p]);
+        return `
+      <a class="carte-lettre" href="${liens[defaut] || liens[seul[0]]}" ${Object.entries(liens).map(([p, u]) => `data-${p}="${u}"`).join(" ")}>
+        <span class="icone" aria-hidden="true">${s.icone}</span>
+        <span><b>${esc(T(s.court))}</b><small>${esc(T(s.desc))}</small>${seul.length === 1
+          ? `<em class="seul-pays">${PAYS[seul[0]].drapeau} ${esc(T(seul[0] === "fr" ? "France uniquement" : "Belgique uniquement"))}</em>` : ""}</span>
+      </a>`;
+      }).join("")}
     </div>`).join("");
-  ecrire(`${c.dossier}/index.html`, gabarit({
-    c, alternatives, chemin: `/${c.dossier}/`, jsonld: faqJsonLd(faq),
-    titre: `${MARQUE} — ${T(c.pays === "be" ? "Lettres de résiliation personnalisées pour la Belgique" : "Lettres de résiliation personnalisées pour la France")}`,
+  const alternatives = Object.fromEntries(Object.keys(LANGUES).map((l) => [l, accueilDe(l)]));
+  ecrire(`${accueilDe(lg).slice(1)}index.html`, gabarit({
+    c: { langue: lg }, alternatives, chemin: accueilDe(lg), jsonld: faqJsonLd(faq),
+    titre: `${MARQUE} — ${T("Lettres de résiliation personnalisées pour la Belgique et la France")}`,
     description: T("Générez votre lettre de résiliation personnalisée en 2 minutes : télécom, énergie, assurance, logement, achats. Aperçu gratuit, PDF prêt à envoyer pour {prix}.", { prix: P }),
+    scripts: `<script>
+(function () {
+  // Les cartes mènent à la lettre du pays choisi (France ou Belgique)
+  var defaut = ${JSON.stringify(defaut)}, pays;
+  try { pays = localStorage.getItem("pays"); } catch (e) {}
+  function appliquer(p) {
+    document.querySelectorAll("[data-choisir-pays]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.choisirPays === p)); });
+    document.querySelectorAll(".carte-lettre").forEach(function (a) { if (a.dataset[p]) a.href = a.dataset[p]; });
+  }
+  appliquer(pays === "fr" || pays === "be" ? pays : defaut);
+  document.querySelectorAll("[data-choisir-pays]").forEach(function (b) {
+    b.addEventListener("click", function () { appliquer(b.dataset.choisirPays); });
+  });
+})();
+</script>`,
     corps: `
-<section class="heros">
+<section class="heros heros-court" id="lettres">
   <div class="conteneur">
-    <p class="pays-titre">${PAYS[c.pays].drapeau} ${esc(T(PAYS[c.pays].nom))}</p>
-    <h1>${esc(T("Votre lettre de résiliation,"))}<br>${esc(T("prête en 2 minutes."))}</h1>
-    <p>${esc(T("Tapez le nom de la société : nous trouvons son adresse et rédigeons une lettre claire, avec les bons articles de loi et les bons délais. Aperçu gratuit, lettre complète pour {prix}.", { prix: P }))}</p>
-    <a class="btn" href="#lettres">${esc(T("Choisir ma lettre"))}</a>
-    <ul class="garanties"><li>✓ ${esc(T("Textes de loi à jour"))}</li><li>✓ ${esc(T("Adresse trouvée automatiquement"))}</li><li>✓ ${esc(T("Données effacées après 30 jours"))}</li></ul>
-  </div>
-</section>
-<section class="section" id="lettres">
-  <div class="conteneur">
-    <h2>${esc(T("Quelle lettre voulez-vous envoyer ?"))}</h2>
+    <h1>${esc(T("Quelle lettre voulez-vous envoyer ?"))}</h1>
+    <p>${esc(T("Choisissez le service à résilier : nous trouvons l'adresse de la société et rédigeons une lettre claire, avec les bons articles de loi et les bons délais. Aperçu gratuit, lettre complète pour {prix}.", { prix: P }))}</p>
     ${cartes}
+    <ul class="garanties"><li>✓ ${esc(T("Belgique et France"))}</li><li>✓ ${esc(T("Textes de loi à jour"))}</li><li>✓ ${esc(T("Adresse trouvée automatiquement"))}</li><li>✓ ${esc(T("Données effacées après 30 jours"))}</li></ul>
   </div>
 </section>
 <section class="section clair" id="comment">
@@ -220,7 +281,19 @@ function champHtml(c, ch) {
 
 function formulaire(c, m) {
   const T = (s, v) => t(c.langue, s, v);
-  let html = "";
+  const autres = Object.keys(PAYS).map((p) => {
+    const nom = `${PAYS[p].drapeau} ${esc(T(PAYS[p].nom))}`;
+    if (p === c.pays) return `<button type="button" class="pays-btn actif" data-choisir-pays="${p}" aria-pressed="true">${nom}</button>`;
+    const eq = equivalent(m.id, p);
+    return eq ? `<a class="pays-btn" href="${lienLettre(p, c.langue, eq)}" data-choisir-pays="${p}">${nom}</a>`
+      : `<span class="pays-btn indispo">${nom}<small>${esc(T("Non disponible pour ce pays"))}</small></span>`;
+  }).join("");
+  let html = `
+        <fieldset class="pays-lettre" data-pays="${c.pays}"><legend>${esc(T("Pays de la lettre"))}</legend>
+          <p class="question-pays">${esc(T("Pour quel pays est votre lettre ?"))}</p>
+          <div class="boutons-pays">${autres}</div>
+          <small>${esc(T("La lettre suit la loi du pays du destinataire. Vous pouvez aussi changer de pays en haut à droite."))}</small>
+        </fieldset>`;
   if (m.langues.length > 1) {
     const defaut = m.langues.includes(c.langue) ? c.langue : m.langues[0];
     html += `
@@ -246,23 +319,25 @@ function pageLettre(c, m) {
     : [T("Comment envoyer ma lettre ?"), T("Imprimez-la, signez-la, et envoyez-la en recommandé avec avis de réception. Le délai commence en général à la date de réception par le destinataire : gardez précieusement l'avis de réception.")];
   const faq = [...m.page.conseils.map(([q, r]) => [T(q), T(r)]), envoi,
     [T("Quelle adresse utiliser ?"), T("Le site propose l'adresse de la société dès que vous tapez son nom. Si votre contrat ou vos factures indiquent une adresse précise pour les résiliations, utilisez plutôt celle-là.")]];
-  const alternatives = Object.fromEntries(PAYS[c.pays].langues.map((lg) => [`${c.pays}-${lg}`, `/${c.pays}-${lg}/lettres/${m.id}.html`]));
+  const alternatives = Object.fromEntries(PAYS[c.pays].langues.map((lg) => [lg, lienLettre(c.pays, lg, m.id)]));
+  const pays = { actuel: c.pays, ...Object.fromEntries(Object.keys(PAYS).map((p) => [p, p === c.pays ? null
+    : (equivalent(m.id, p) ? lienLettre(p, c.langue, equivalent(m.id, p)) : null)])) };
   const textesJs = Object.fromEntries([...new Set(TEXTES_JS)].map((k) => [k, T(k)]));
   ecrire(`${c.dossier}/lettres/${m.id}.html`, gabarit({
-    c, alternatives, chemin: `/${c.dossier}/lettres/${m.id}.html`, jsonld: faqJsonLd(faq),
+    c, alternatives, pays, chemin: `/${c.dossier}/lettres/${m.id}.html`, jsonld: faqJsonLd(faq),
     titre: `${T(m.titre)} — ${MARQUE}`,
     description: T(m.page.intro).slice(0, 155),
     scripts: `<script>window.TXT = ${JSON.stringify(textesJs).replace(/</g, "\\u003c")};</script>\n<script src="/assets/generateur.js" defer></script>`,
     corps: `
 <section class="titre-page">
   <div class="conteneur">
-    <p class="fil"><a href="/${c.dossier}/">${esc(T("Accueil"))}</a> › ${esc(T(m.categorie))}</p>
+    <p class="fil"><a href="${accueilDe(c.langue)}">${esc(T("Accueil"))}</a> › ${esc(T(m.categorie))} › ${PAYS[c.pays].drapeau} ${esc(T(PAYS[c.pays].nom))}</p>
     <h1>${m.icone} ${esc(T(m.titre))}</h1>
     <p class="intro">${esc(T(m.page.intro))}</p>
   </div>
 </section>
 <section class="section generateur-zone">
-  <div class="conteneur generateur" data-type="${m.id}" data-prix="${esc(P)}" data-langue="${c.langue}" data-pays="${c.pays}" data-dossier="${c.dossier}">
+  <div class="conteneur generateur" data-type="${m.id}" data-prix="${esc(P)}" data-langue="${c.langue}" data-pays="${c.pays}" data-dossier="${c.dossier}" data-accueil="${accueilDe(c.langue)}">
     <form class="formulaire" novalidate autocomplete="on">
       ${formulaire(c, m)}
       <p class="mention-champs"><span class="requis">*</span> ${esc(T("champs obligatoires"))}</p>
@@ -292,21 +367,26 @@ function pageLettre(c, m) {
 
 // ---------------------------------------------------------------- commande et pages légales
 
-function pagesFixes(c) {
+function pageCommande(c) {
   const T = (s, v) => t(c.langue, s, v);
-  const P = prix(c.langue);
-  const e = EDITEUR;
   const textesJs = Object.fromEntries([...new Set(TEXTES_JS)].map((k) => [k, T(k)]));
-  const alt = (f) => Object.fromEntries(PAYS[c.pays].langues.map((lg) => [`${c.pays}-${lg}`, `/${c.pays}-${lg}/${f}`]));
-
   ecrire(`${c.dossier}/commande.html`, gabarit({
-    c, titre: `${T("Votre lettre")} — ${MARQUE}`, description: T("Votre lettre"), chemin: `/${c.dossier}/commande.html`, noindex: true,
+    c, pays: { actuel: c.pays }, titre: `${T("Votre lettre")} — ${MARQUE}`, description: T("Votre lettre"), chemin: `/${c.dossier}/commande.html`, noindex: true,
     scripts: `<script>window.TXT = ${JSON.stringify(textesJs).replace(/</g, "\\u003c")};</script>\n<script src="/assets/commande.js" defer></script>`,
     corps: `<section class="section"><div class="etroit" data-langue="${c.langue}" data-dossier="${c.dossier}"><h1>${esc(T("Votre lettre"))}</h1><div id="commande"><p>${esc(T("Vérification de votre paiement…"))}</p></div></div></section>`,
   }));
+}
 
-  const page = (fichier, titre, html) => ecrire(`${c.dossier}/${fichier}`, gabarit({
-    c, titre: `${T(titre)} — ${MARQUE}`, description: T(titre), chemin: `/${c.dossier}/${fichier}`, alternatives: alt(fichier),
+function pagesLegales(lg) {
+  const c = { langue: lg };
+  const T = (s, v) => t(lg, s, v);
+  const P = prix(lg);
+  const e = EDITEUR;
+  const A = accueilDe(lg);
+  const alt = (f) => Object.fromEntries(Object.keys(LANGUES).map((l) => [l, `${accueilDe(l)}${f}`]));
+
+  const page = (fichier, titre, html) => ecrire(`${A.slice(1)}${fichier}`, gabarit({
+    c, titre: `${T(titre)} — ${MARQUE}`, description: T(titre), chemin: `${A}${fichier}`, alternatives: alt(fichier),
     corps: `<section class="section"><div class="etroit texte"><h1>${esc(T(titre))}</h1>${html}</div></section>`,
   }));
   const p = (s, v) => `<p>${esc(T(s, v))}</p>`;
@@ -337,68 +417,25 @@ function pagesFixes(c) {
     + p("Ce site n'utilise pas de cookies publicitaires ni de traceurs."));
 }
 
-// ---------------------------------------------------------------- page de choix (racine)
-
-function racine() {
-  const blocs = Object.entries(PAYS).map(([pays, p]) => `
-      <div class="carte-pays">
-        <div class="drapeau" aria-hidden="true">${p.drapeau}</div>
-        <h2>${p.langues.map((lg) => esc(t(lg, p.nom))).filter((v, i, a) => a.indexOf(v) === i).join(" · ")}</h2>
-        <div class="langues">${p.langues.map((lg) => `<a class="btn btn-langue" href="/${pays}-${lg}/" hreflang="${lg}">${LANGUES[lg]}</a>`).join("")}</div>
-      </div>`).join("");
-  ecrire("index.html", `<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${esc(MARQUE)} — France · Belgique / België</title>
-  <meta name="description" content="Lettres de résiliation personnalisées — Gepersonaliseerde opzeggingsbrieven — Personalised cancellation letters. France, Belgique / België.">
-  <link rel="canonical" href="${SITE_URL}/">
-  ${COMBINAISONS.map((c) => `<link rel="alternate" hreflang="${c.langue}-${c.pays.toUpperCase()}" href="${SITE_URL}/${c.dossier}/">`).join("\n  ")}
-  <link rel="alternate" hreflang="x-default" href="${SITE_URL}/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4c7e'/><path d='M22 32h56v40H22z' fill='none' stroke='white' stroke-width='7'/><path d='M22 32l28 22 28-22' fill='none' stroke='white' stroke-width='7'/></svg>">
-  <link rel="stylesheet" href="/assets/style.css">
-</head>
-<body class="page-choix">
-<main class="choix">
-  <p class="logo">✉ ${esc(MARQUE)}</p>
-  <h1>Choisissez votre pays<span>Kies uw land · Choose your country</span></h1>
-  <div class="cartes-pays">${blocs}
-  </div>
-  <p class="petit" id="reprendre" hidden></p>
-</main>
-<script>
-(function () {
-  var choix; try { choix = localStorage.getItem("choix"); } catch (e) {}
-  if (choix && /^(fr|be)-(fr|nl|en)$/.test(choix)) {
-    var p = document.getElementById("reprendre");
-    p.innerHTML = '<a href="/' + choix + '/">→ ' + choix.toUpperCase().replace("-", " · ") + "</a>";
-    p.hidden = false;
-  }
-})();
-</script>
-</body>
-</html>
-`);
-}
-
 // ---------------------------------------------------------------- construction
 
-for (const d of ["fr-fr", "fr-nl", "fr-en", "be-fr", "be-nl", "be-en", "lettres"]) rmSync(join(RACINE, d), { recursive: true, force: true });
-for (const f of ["commande.html", "cgv.html", "mentions-legales.html", "confidentialite.html"]) rmSync(join(RACINE, f), { force: true });
+for (const d of ["fr-fr", "fr-nl", "fr-en", "be-fr", "be-nl", "be-en", "nl", "en", "lettres"]) rmSync(join(RACINE, d), { recursive: true, force: true });
+for (const f of ["index.html", "commande.html", "cgv.html", "mentions-legales.html", "confidentialite.html"]) rmSync(join(RACINE, f), { force: true });
 
-racine();
-const urls = ["/"];
+const urls = [];
+for (const lg of Object.keys(LANGUES)) {
+  accueil(lg);
+  pagesLegales(lg);
+  urls.push(accueilDe(lg), ...["cgv.html", "mentions-legales.html", "confidentialite.html"].map((f) => `${accueilDe(lg)}${f}`));
+}
 for (const c of COMBINAISONS) {
-  accueil(c);
   for (const m of modelesDu(c.pays)) pageLettre(c, m);
-  pagesFixes(c);
-  urls.push(`/${c.dossier}/`, ...modelesDu(c.pays).map((m) => `/${c.dossier}/lettres/${m.id}.html`),
-    ...["cgv.html", "mentions-legales.html", "confidentialite.html"].map((f) => `/${c.dossier}/${f}`));
+  pageCommande(c);
+  urls.push(...modelesDu(c.pays).map((m) => lienLettre(c.pays, c.langue, m.id)));
 }
 
 ecrire("404.html", gabarit({
-  c: { pays: "fr", langue: "fr", dossier: "fr-fr" }, titre: `Page introuvable — ${MARQUE}`, description: "404", chemin: "/404.html", noindex: true,
+  c: { langue: "fr" }, titre: `Page introuvable — ${MARQUE}`, description: "404", chemin: "/404.html", noindex: true,
   corps: `<section class="section"><div class="etroit"><h1>Page introuvable · Pagina niet gevonden · Page not found</h1><p><a class="btn" href="/">Accueil · Home</a></p></div></section>`,
 }));
 
@@ -409,4 +446,4 @@ ${urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc><lastmod>${jour}</lastmod></
 </urlset>
 `);
 ecrire("robots.txt", `User-agent: *\nAllow: /\nDisallow: /*/commande.html\nSitemap: ${SITE_URL}/sitemap.xml\n`);
-console.log(`✔ ${urls.length} pages (${COMBINAISONS.length} combinaisons pays/langue)`);
+console.log(`✔ ${urls.length} pages (accueil par langue, lettres pour ${Object.keys(PAYS).length} pays)`);

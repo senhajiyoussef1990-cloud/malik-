@@ -6,9 +6,9 @@
   <title>Je elektriciteits- of gascontract opzeggen — Ma Lettre Prête</title>
   <meta name="description" content="Verhuis je of stop je een energiecontract? In België is opzeggen op elk moment gratis, met een opzegtermijn van een maand. Maak je brief.">
   <link rel="canonical" href="https://ma-lettre-prete.netlify.app/be-nl/lettres/be-energie.html">
-  <link rel="alternate" hreflang="fr-BE" href="https://ma-lettre-prete.netlify.app/be-fr/lettres/be-energie.html">
-  <link rel="alternate" hreflang="nl-BE" href="https://ma-lettre-prete.netlify.app/be-nl/lettres/be-energie.html">
-  <link rel="alternate" hreflang="en-BE" href="https://ma-lettre-prete.netlify.app/be-en/lettres/be-energie.html">
+  <link rel="alternate" hreflang="fr" href="https://ma-lettre-prete.netlify.app/be-fr/lettres/be-energie.html">
+  <link rel="alternate" hreflang="nl" href="https://ma-lettre-prete.netlify.app/be-nl/lettres/be-energie.html">
+  <link rel="alternate" hreflang="en" href="https://ma-lettre-prete.netlify.app/be-en/lettres/be-energie.html">
   <meta property="og:title" content="Je elektriciteits- of gascontract opzeggen — Ma Lettre Prête">
   <meta property="og:description" content="Verhuis je of stop je een energiecontract? In België is opzeggen op elk moment gratis, met een opzegtermijn van een maand. Maak je brief.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4c7e'/><path d='M22 32h56v40H22z' fill='none' stroke='white' stroke-width='7'/><path d='M22 32l28 22 28-22' fill='none' stroke='white' stroke-width='7'/></svg>">
@@ -18,15 +18,14 @@
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/be-nl/">✉ Ma Lettre Prête</a>
+    <a class="logo" href="/nl/">✉ Ma Lettre Prête</a>
     <nav class="nav">
-      <a href="/be-nl/#lettres">Alle brieven</a>
-      <a href="/be-nl/#faq">FAQ</a>
+      <a href="/nl/#lettres">Alle brieven</a>
+      <a href="/nl/#faq">FAQ</a>
     </nav>
-    <div class="choix-langue">
-      <span class="pays-actuel" title="België">🇧🇪</span>
-      <a href="/be-fr/lettres/be-energie.html" hreflang="fr">FR</a><a href="/be-nl/lettres/be-energie.html" hreflang="nl" class="actif" aria-current="true">NL</a><a href="/be-en/lettres/be-energie.html" hreflang="en">EN</a>
-      <span class="sep"></span><a href="/fr-nl/">🇫🇷 Frankrijk</a>
+    <div class="reglages">
+      <div class="choix-pays" role="group" aria-label="Land van de brief"><a class="pays-btn" href="/fr-nl/lettres/electricite-gaz.html" data-choisir-pays="fr">🇫🇷 Frankrijk</a><span class="pays-btn actif" aria-current="true">🇧🇪 België</span></div>
+      <div class="choix-langue" role="group" aria-label="Langue · Taal · Language"><a href="/be-fr/lettres/be-energie.html" hreflang="fr">FR</a><a href="/be-nl/lettres/be-energie.html" hreflang="nl" class="actif" aria-current="true">NL</a><a href="/be-en/lettres/be-energie.html" hreflang="en">EN</a></div>
     </div>
   </div>
 </header>
@@ -34,15 +33,20 @@
 
 <section class="titre-page">
   <div class="conteneur">
-    <p class="fil"><a href="/be-nl/">Home</a> › Abonnementen</p>
+    <p class="fil"><a href="/nl/">Home</a> › Abonnementen › 🇧🇪 België</p>
     <h1>💡 Je elektriciteits- of gascontract opzeggen</h1>
     <p class="intro">Verhuis je of stop je een energiecontract? In België is opzeggen op elk moment gratis, met een opzegtermijn van een maand. Maak je brief.</p>
   </div>
 </section>
 <section class="section generateur-zone">
-  <div class="conteneur generateur" data-type="be-energie" data-prix="1,49 €" data-langue="nl" data-pays="be" data-dossier="be-nl">
+  <div class="conteneur generateur" data-type="be-energie" data-prix="1,49 €" data-langue="nl" data-pays="be" data-dossier="be-nl" data-accueil="/nl/">
     <form class="formulaire" novalidate autocomplete="on">
       
+        <fieldset class="pays-lettre" data-pays="be"><legend>Land van de brief</legend>
+          <p class="question-pays">Voor welk land is je brief?</p>
+          <div class="boutons-pays"><a class="pays-btn" href="/fr-nl/lettres/electricite-gaz.html" data-choisir-pays="fr">🇫🇷 Frankrijk</a><button type="button" class="pays-btn actif" data-choisir-pays="be" aria-pressed="true">🇧🇪 België</button></div>
+          <small>De brief volgt de wet van het land van de geadresseerde. Je kunt ook rechtsboven van land wisselen.</small>
+        </fieldset>
         <fieldset class="langue-lettre"><legend>Taal van de brief</legend>
           <label><input type="radio" name="_langue_lettre" value="fr"> Français</label>
           <label><input type="radio" name="_langue_lettre" value="nl" checked> Nederlands</label>
@@ -108,15 +112,20 @@
     <div>© <span id="annee"></span> Ma Lettre Prête — modelbrieven bijgewerkt in december 2026.
       <br><small>Onafhankelijke dienst voor het opstellen van brieven. We zijn niet verbonden aan de vermelde instellingen en geven geen juridisch advies.</small></div>
     <div class="liens-pied">
-      <a href="/be-nl/mentions-legales.html">Wettelijke vermeldingen</a>
-      <a href="/be-nl/cgv.html">Verkoopvoorwaarden</a>
-      <a href="/be-nl/confidentialite.html">Privacy</a>
-      <a href="/">Ander land of andere taal</a>
+      <a href="/nl/mentions-legales.html">Wettelijke vermeldingen</a>
+      <a href="/nl/cgv.html">Verkoopvoorwaarden</a>
+      <a href="/nl/confidentialite.html">Privacy</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById("annee").textContent = new Date().getFullYear();
-try { localStorage.setItem("choix", "be-nl"); } catch (e) {}</script>
+<script>
+document.getElementById("annee").textContent = new Date().getFullYear();
+// Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-choisir-pays]");
+  if (b) { try { localStorage.setItem("pays", b.dataset.choisirPays); } catch (x) {} }
+});
+</script>
 <script>window.TXT = {"La suite de la lettre (articles de loi, délais, demandes précises) apparaît en clair dans la version complète.":"De rest van de brief (wetsartikelen, termijnen, precieze vragen) staat leesbaar in de volledige versie.","Bon à savoir":"Goed om te weten","Attention":"Let op","À compléter : {liste}":"Nog in te vullen: {liste}","Aperçu momentanément indisponible. Réessayez dans un instant.":"Voorbeeld tijdelijk niet beschikbaar. Probeer het zo meteen opnieuw.","Je saisis l'adresse moi-même":"Ik vul het adres zelf in","Adresse du service résiliation. Vérifiez-la sur votre facture ou votre contrat.":"Adres van de dienst opzeggingen. Controleer het op je factuur of contract.","Siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une adresse de résiliation différente, utilisez plutôt celle-ci.":"Officiële maatschappelijke zetel van de onderneming. Vermeldt je contract of factuur een ander adres voor opzeggingen, gebruik dan liever dat.","Modifier l'adresse":"Adres wijzigen","adresse de résiliation":"adres voor opzeggingen","siège social":"maatschappelijke zetel","Fermer":"Sluiten","Recevoir ma lettre complète":"Mijn volledige brief ontvangen","Votre lettre en PDF, prête à imprimer, avec tous les textes de loi. Le lien de téléchargement vous est aussi envoyé par e-mail.":"Je brief als pdf, klaar om af te drukken, met alle wetteksten. De downloadlink wordt je ook per e-mail bezorgd.","Votre adresse e-mail":"Je e-mailadres","vous@exemple.fr":"jij@voorbeeld.be","J'accepte les conditions générales de vente et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.":"Ik aanvaard de algemene verkoopvoorwaarden en vraag de onmiddellijke levering van mijn brief: ik erken dat ik daarmee mijn herroepingsrecht verlies.","conditions générales de vente":"algemene verkoopvoorwaarden","Payer {prix} par carte":"{prix} betalen met kaart","Paiement sécurisé sur la page de SumUp. Nous ne voyons jamais vos coordonnées bancaires.":"Veilig betalen op de pagina van SumUp. Wij zien je bankgegevens nooit.","Indiquez une adresse e-mail valide.":"Geef een geldig e-mailadres op.","Cochez la case pour continuer.":"Vink het vakje aan om verder te gaan.","Le paiement est momentanément indisponible. Réessayez dans quelques minutes.":"Betalen is tijdelijk niet mogelijk. Probeer het over enkele minuten opnieuw.","Commande introuvable.":"Bestelling niet gevonden.","Retour à l'accueil":"Terug naar de startpagina","Paiement confirmé. Merci !":"Betaling bevestigd. Bedankt!","Votre lettre « {titre} » est prête.":"Je brief '{titre}' is klaar.","Télécharger ma lettre (PDF)":"Mijn brief downloaden (pdf)","Le lien vous a aussi été envoyé à {email}.":"De link werd ook naar {email} gestuurd.","Conservez cette page dans vos favoris : le lien reste valable 30 jours.":"Bewaar deze pagina bij je favorieten: de link blijft 30 dagen geldig.","Et maintenant ?":"En nu?","Relisez la lettre, imprimez-la et signez-la.":"Lees de brief na, druk hem af en onderteken hem.","Joignez : {liste}.":"Voeg toe: {liste}.","Envoyez-la en recommandé et gardez la preuve de dépôt.":"Verstuur hem aangetekend en bewaar het afgiftebewijs.","Vos informations seront effacées automatiquement dans 30 jours.":"Je gegevens worden over 30 dagen automatisch gewist.","Le paiement n'a pas abouti. Aucun montant n'a été débité.":"De betaling is niet gelukt. Er werd niets afgeschreven.","Réessayer":"Opnieuw proberen","Vos informations sont restées enregistrées dans ce navigateur.":"Je gegevens zijn in deze browser bewaard gebleven.","Vérification de votre paiement…":"Je betaling wordt gecontroleerd…","Cela prend en général quelques secondes.":"Dat duurt meestal enkele seconden.","Votre paiement n'est pas encore confirmé. Si vous avez payé, la confirmation arrive en général en quelques minutes : actualisez cette page. Vous recevrez aussi le lien par e-mail.":"Je betaling is nog niet bevestigd. Heb je betaald, dan komt de bevestiging meestal binnen enkele minuten: vernieuw deze pagina. Je krijgt de link ook per e-mail."};</script>
 <script src="/assets/generateur.js" defer></script>
 </body>

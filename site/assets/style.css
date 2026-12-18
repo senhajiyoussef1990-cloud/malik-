@@ -166,3 +166,26 @@ legend { font-weight: 700; padding: 0 6px; }
 .btn-langue { padding: 12px; }
 #reprendre { margin-top: 24px; }
 @media (max-width: 700px) { .choix-langue { width: 100%; justify-content: flex-end; padding-bottom: 8px; } }
+
+/* Choix du pays (en haut à droite et sur la page de la lettre) */
+.reglages { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+.choix-pays { display: flex; gap: 4px; }
+.pays-btn { font: inherit; font-size: .85rem; color: var(--doux); background: none; border: 1px solid var(--bord); border-radius: 999px; padding: 4px 10px; text-decoration: none; cursor: pointer; white-space: nowrap; }
+.pays-btn:hover { background: var(--clair); }
+.pays-btn.actif, .pays-btn[aria-pressed="true"] { background: var(--bleu); border-color: var(--bleu); color: #fff; font-weight: 700; }
+.pays-btn.indispo { opacity: .45; cursor: not-allowed; }
+.pays-lettre { border: 2px solid var(--bleu); background: #f3f7fc; }
+.pays-lettre .question-pays { margin: 0 0 10px; font-weight: 700; font-size: 1.05rem; }
+.pays-lettre .boutons-pays { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.pays-lettre .pays-btn { font-size: 1rem; padding: 10px 18px; border-radius: 10px; background: #fff; }
+.pays-lettre .pays-btn.actif { background: var(--bleu); color: #fff; }
+.pays-lettre .pays-btn small { display: block; font-size: .72rem; font-weight: 400; }
+.pays-lettre small { display: block; color: var(--doux); font-size: .82rem; }
+.pays-lettre.confirme { border: 1px solid var(--bord); background: none; }
+.pays-lettre.confirme .question-pays { display: none; }
+.heros-court { padding: 40px 0 48px; }
+.heros-court h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.heros-court .garanties { margin-top: 28px; }
+.seul-pays { display: block; font-style: normal; font-size: .75rem; color: var(--doux); margin-top: 2px; }
+@media (max-width: 700px) { .reglages { width: 100%; justify-content: space-between; padding-bottom: 8px; } }
+@media (max-width: 700px) { .reglages .choix-langue { width: auto; padding-bottom: 0; } .reglages { flex-wrap: nowrap; } .pays-btn { padding: 4px 8px; } }

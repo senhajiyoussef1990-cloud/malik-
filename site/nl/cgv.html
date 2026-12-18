@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Algemene verkoopvoorwaarden — Ma Lettre Prête</title>
   <meta name="description" content="Algemene verkoopvoorwaarden">
-  <link rel="canonical" href="https://ma-lettre-prete.netlify.app/fr-nl/cgv.html">
-  <link rel="alternate" hreflang="fr-FR" href="https://ma-lettre-prete.netlify.app/fr-fr/cgv.html">
-  <link rel="alternate" hreflang="nl-FR" href="https://ma-lettre-prete.netlify.app/fr-nl/cgv.html">
-  <link rel="alternate" hreflang="en-FR" href="https://ma-lettre-prete.netlify.app/fr-en/cgv.html">
+  <link rel="canonical" href="https://ma-lettre-prete.netlify.app/nl/cgv.html">
+  <link rel="alternate" hreflang="fr" href="https://ma-lettre-prete.netlify.app/cgv.html">
+  <link rel="alternate" hreflang="nl" href="https://ma-lettre-prete.netlify.app/nl/cgv.html">
+  <link rel="alternate" hreflang="en" href="https://ma-lettre-prete.netlify.app/en/cgv.html">
   <meta property="og:title" content="Algemene verkoopvoorwaarden — Ma Lettre Prête">
   <meta property="og:description" content="Algemene verkoopvoorwaarden">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4c7e'/><path d='M22 32h56v40H22z' fill='none' stroke='white' stroke-width='7'/><path d='M22 32l28 22 28-22' fill='none' stroke='white' stroke-width='7'/></svg>">
@@ -18,15 +18,14 @@
 <body>
 <header class="entete">
   <div class="conteneur">
-    <a class="logo" href="/fr-nl/">✉ Ma Lettre Prête</a>
+    <a class="logo" href="/nl/">✉ Ma Lettre Prête</a>
     <nav class="nav">
-      <a href="/fr-nl/#lettres">Alle brieven</a>
-      <a href="/fr-nl/#faq">FAQ</a>
+      <a href="/nl/#lettres">Alle brieven</a>
+      <a href="/nl/#faq">FAQ</a>
     </nav>
-    <div class="choix-langue">
-      <span class="pays-actuel" title="Frankrijk">🇫🇷</span>
-      <a href="/fr-fr/cgv.html" hreflang="fr">FR</a><a href="/fr-nl/cgv.html" hreflang="nl" class="actif" aria-current="true">NL</a><a href="/fr-en/cgv.html" hreflang="en">EN</a>
-      <span class="sep"></span><a href="/be-nl/">🇧🇪 België</a>
+    <div class="reglages">
+      <div class="choix-pays" role="group" aria-label="Land van de brief"><button type="button" class="pays-btn" data-choisir-pays="fr" aria-pressed="false">🇫🇷 Frankrijk</button><button type="button" class="pays-btn" data-choisir-pays="be" aria-pressed="false">🇧🇪 België</button></div>
+      <div class="choix-langue" role="group" aria-label="Langue · Taal · Language"><a href="/cgv.html" hreflang="fr">FR</a><a href="/nl/cgv.html" hreflang="nl" class="actif" aria-current="true">NL</a><a href="/en/cgv.html" hreflang="en">EN</a></div>
     </div>
   </div>
 </header>
@@ -38,15 +37,20 @@
     <div>© <span id="annee"></span> Ma Lettre Prête — modelbrieven bijgewerkt in december 2026.
       <br><small>Onafhankelijke dienst voor het opstellen van brieven. We zijn niet verbonden aan de vermelde instellingen en geven geen juridisch advies.</small></div>
     <div class="liens-pied">
-      <a href="/fr-nl/mentions-legales.html">Wettelijke vermeldingen</a>
-      <a href="/fr-nl/cgv.html">Verkoopvoorwaarden</a>
-      <a href="/fr-nl/confidentialite.html">Privacy</a>
-      <a href="/">Ander land of andere taal</a>
+      <a href="/nl/mentions-legales.html">Wettelijke vermeldingen</a>
+      <a href="/nl/cgv.html">Verkoopvoorwaarden</a>
+      <a href="/nl/confidentialite.html">Privacy</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById("annee").textContent = new Date().getFullYear();
-try { localStorage.setItem("choix", "fr-nl"); } catch (e) {}</script>
+<script>
+document.getElementById("annee").textContent = new Date().getFullYear();
+// Pays choisi par le visiteur : retenu dans ce navigateur, modifiable en haut à droite
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-choisir-pays]");
+  if (b) { try { localStorage.setItem("pays", b.dataset.choisirPays); } catch (x) {} }
+});
+</script>
 
 </body>
 </html>
