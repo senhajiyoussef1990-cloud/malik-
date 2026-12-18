@@ -16,6 +16,8 @@ EDITEUR = {
     "statut": "[Micro-entrepreneur — SIRET : à compléter]",
     "adresse": "[Votre adresse postale]",
     "email": "[votre adresse e-mail de contact]",
+    # Mention habituelle en micro-entreprise sous la franchise de TVA (à faire confirmer par l'URSSAF ou un comptable)
+    "tva": "TVA non applicable, article 293 B du CGI",
 }
 
 ENTETE = """<!DOCTYPE html>
@@ -52,7 +54,6 @@ PIED = """
     <div><a href="/blog/">Conseils</a><a href="/mentions-legales.html">Mentions légales</a><a href="/cgv.html">CGV</a></div>
   </div>
 </footer>
-<script src="/assets/config.js"></script>
 <script src="/assets/boutique.js"></script>
 </body>
 </html>
@@ -175,26 +176,29 @@ def main():
 <h2>Hébergement</h2>
 <p>Netlify, Inc. — 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis — netlify.com</p>
 <h2>Vente et paiement</h2>
-<p>Les paiements et la livraison des fichiers sont assurés par Gumroad, Inc., qui agit en tant que revendeur
-et collecte la TVA applicable.</p>
+<p>Les paiements par carte sont traités par SumUp, prestataire de paiement agréé. Aucune donnée bancaire
+ne transite par ce site ni n'y est conservée. {e['tva']}.</p>
 <h2>Propriété intellectuelle</h2>
 <p>Les planners, textes et visuels de ce site sont protégés. Toute reproduction, revente ou diffusion
 des fichiers est interdite. Les fichiers achetés sont réservés à un usage personnel.</p>
 <h2>Données personnelles</h2>
+<p>Lors d'un achat, votre adresse e-mail est utilisée pour vous livrer vos fichiers et pour le suivi de votre
+commande (factures, assistance). Elle est conservée pendant la durée légale de conservation des pièces comptables.</p>
 <p>Si vous vous inscrivez à la lettre d'information, votre adresse e-mail est utilisée uniquement pour vous
 prévenir des nouveaux planners. Elle n'est jamais revendue. Vous pouvez demander sa suppression à tout moment
 à l'adresse de contact ci-dessus. Le site n'utilise pas de cookies publicitaires.</p>
 """))
 
-    ecrire("cgv.html", page("Conditions générales de vente", "Conditions générales de vente de Plume & Planning.", """
+    ecrire("cgv.html", page("Conditions générales de vente", "Conditions générales de vente de Plume & Planning.", f"""
 <h2>Produits</h2>
 <p>Les produits vendus sont des fichiers numériques au format PDF : une version à imprimer soi-même (A4)
 et une version pour tablette. Aucun produit physique n'est expédié.</p>
 <h2>Prix et paiement</h2>
-<p>Les prix sont indiqués en euros, toutes taxes comprises. Le paiement s'effectue en ligne, de façon sécurisée,
-via la plateforme Gumroad (carte bancaire ou PayPal).</p>
+<p>Les prix sont indiqués en euros. {e['tva']}. Le paiement s'effectue en ligne par carte bancaire,
+sur la page de paiement sécurisée de notre prestataire SumUp.</p>
 <h2>Livraison</h2>
-<p>Le lien de téléchargement est fourni immédiatement après le paiement et envoyé par e-mail.</p>
+<p>Dès la confirmation du paiement, vos fichiers sont téléchargeables sur votre page de commande personnelle.
+Le lien est également envoyé à l'adresse e-mail indiquée lors de la commande. Il reste valable un an.</p>
 <h2>Droit de rétractation</h2>
 <p>Conformément à l'article L221-28 du Code de la consommation, le droit de rétractation ne peut être exercé
 pour un contenu numérique fourni sur un support immatériel dont l'exécution a commencé, avec l'accord du
@@ -203,7 +207,52 @@ immédiate du fichier et renoncez à ce droit. En cas de fichier défectueux, co
 <h2>Licence d'utilisation</h2>
 <p>L'achat donne droit à un usage personnel et non commercial : impression illimitée pour vous-même et votre foyer.
 La revente, le partage ou la diffusion du fichier, même gratuite, sont interdits.</p>
+<h2>Contact</h2>
+<p>{e['nom']} — {e['email']}</p>
 """))
+
+    ecrire("commande.html", page("Votre commande", "Téléchargez vos planners.", extra='<meta name="robots" content="noindex">', corps="""
+<div id="commande"><p>Vérification de votre paiement…</p></div>
+<script>
+(function () {
+  var zone = document.getElementById("commande");
+  var ref = new URLSearchParams(location.search).get("ref");
+  var essais = 0;
+  function afficher(html) { zone.innerHTML = html; }
+  function echapper(s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+  function verifier() {
+    if (!ref) { afficher("<p>Lien de commande incomplet. Utilisez le lien reçu par e-mail.</p>"); return; }
+    fetch("/api/commande?ref=" + encodeURIComponent(ref), { cache: "no-store" })
+      .then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (d) {
+        if (d.statut === "payee") {
+          var liens = d.liens.map(function (l) {
+            return '<p><a class="btn" href="' + l.url + '">⬇ ' + echapper(l.libelle) + '</a></p>';
+          }).join("");
+          afficher('<div class="encart"><p><b>Merci pour votre achat !</b> Votre commande <b>' + echapper(d.produit) +
+            '</b> est prête.</p>' + liens + '</div>' +
+            '<p><b>Gardez cette page dans vos favoris</b> : vos liens restent valables un an.' +
+            (d.email_envoye ? ' Un e-mail avec ce lien a aussi été envoyé à ' + echapper(d.email) + '.' : '') + '</p>' +
+            '<p>Sur tablette : ouvrez la version tablette avec GoodNotes, Notability, Noteshelf ou Samsung Notes ' +
+            '(bouton « Partager » puis « Ouvrir dans… »).</p>');
+        } else if (d.statut === "echec") {
+          afficher('<p>Le paiement n\'a pas abouti et vous n\'avez pas été débité(e). ' +
+            '<a href="/#planners">Réessayer</a></p>');
+        } else if (d.erreur) {
+          afficher("<p>" + echapper(d.erreur) + "</p>");
+        } else if (essais++ < 20) {
+          afficher("<p>Vérification de votre paiement… (cela peut prendre quelques secondes)</p>");
+          setTimeout(verifier, 3000);
+        } else {
+          afficher("<p>Votre paiement est encore en cours de confirmation. Revenez sur cette page dans " +
+            "quelques minutes (gardez-la dans vos favoris), ou contactez-nous si le problème persiste.</p>");
+        }
+      })
+      .catch(function () { if (essais++ < 20) setTimeout(verifier, 3000); });
+  }
+  verifier();
+})();
+</script>"""))
 
     ecrire("merci.html", page("Merci !", "Inscription confirmée.", """
 <p>Votre inscription est bien enregistrée. Vous serez prévenu(e) dès qu'un nouveau planner sera disponible.</p>

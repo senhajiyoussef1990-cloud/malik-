@@ -1,15 +1,19 @@
 # Plume & Planning — boutique de planners PDF à imprimer
 
 Site de vente de produits numériques (planners PDF en français). Après la mise en place,
-les ventes se font sans intervention : le client paie sur Gumroad, reçoit son PDF par e-mail,
-et l'argent arrive sur votre compte Gumroad (virement automatique vers votre banque).
+les ventes se font sans intervention : le client paie par carte sur la page sécurisée **SumUp**,
+télécharge aussitôt ses deux PDF (imprimable + tablette) et reçoit le lien par e-mail.
+L'argent arrive sur votre compte SumUp.
 
 ## Ce qu'il y a dans le dépôt
 
 | Dossier | Contenu |
 |---|---|
 | `site/` | Le site internet (HTML/CSS), publié tel quel sur Netlify |
-| `site/assets/config.js` | **Le seul fichier à modifier** : vos liens Gumroad |
+| `netlify/functions/` | La vente automatique : paiement SumUp, vérification, livraison, téléchargement |
+| `netlify/functions/_lib/catalogue.mjs` | **Les prix** (seule source de vérité) |
+| `outils/envoyer_fichiers.mjs` | Envoie les PDF payants dans le stockage privé de Netlify |
+| `outils/test_vente.mjs` | Test du parcours d'achat complet, sans vrai paiement (`npm test`) |
 | `outils/generer_planners.py` | Crée les 5 PDF à vendre dans `produits/pdf/` (non publiés) |
 | `outils/planners/` | Contenu et mise en page de chaque planner |
 | `outils/generer_apercus.sh` | Crée les images d'aperçu du site |
@@ -39,22 +43,37 @@ Chaque produit existe en **deux versions, vendues ensemble** :
 **Régénérer :** `python3 outils/generer_planners.py` puis `bash outils/generer_apercus.sh`
 (images du site). Le contenu (textes, menus, recettes) est dans `outils/planners/`.
 
-## Mise en route (≈ 1 heure, une seule fois)
+## Mise en route
 
-1. **Statut** : déclarez une micro-entreprise sur autoentrepreneur.urssaf.fr (gratuit),
-   obligatoire pour vendre régulièrement en France.
-2. **Gumroad** : créez un compte sur gumroad.com, puis pour chaque produit :
-   *New product → Digital product*, nom, prix, envoyez **les deux PDF** (imprimable + tablette)
-   et les images d'aperçu
-   (`site/assets/apercus/`). Renseignez vos coordonnées bancaires dans *Settings → Payments*.
-   Gumroad gère le paiement, la livraison du fichier **et la TVA européenne**.
-3. **Liens** : copiez l'adresse de chaque produit Gumroad dans `site/assets/config.js`.
-4. **Mentions légales** : complétez `EDITEUR` dans `outils/construire_pages.py`
-   (nom, SIRET, adresse, e-mail) puis lancez `python3 outils/construire_pages.py`.
-5. **Mise en ligne** : Netlify → *Add new site → Import from GitHub* → ce dépôt.
-   Le fichier `netlify.toml` configure tout. Chaque modification poussée sur GitHub
-   met le site à jour automatiquement.
-6. **Google** : ajoutez le site dans Google Search Console et envoyez `sitemap.xml`.
+1. **Statut** : déclarez une micro-entreprise sur autoentrepreneur.urssaf.fr (gratuit).
+2. **SumUp** : vérifiez que le paiement en ligne est activé, puis créez une clé API :
+   me.sumup.com, puis profil, *Paramètres*, *Pour les développeurs*, *Toolkit*, *Clés API*, puis *Créer*.
+   Notez aussi votre **code marchand** (commence souvent par « M », visible dans votre profil).
+3. **Netlify** : créez le site à partir de ce dépôt GitHub. Dans *Site configuration*, puis
+   *Environment variables*, ajoutez :
+
+   | Variable | Valeur |
+   |---|---|
+   | `SUMUP_API_KEY` | votre clé API SumUp (secrète, ne la donnez à personne) |
+   | `SUMUP_MERCHANT_CODE` | votre code marchand |
+   | `RESEND_API_KEY` *(optionnel)* | clé Resend pour l'e-mail de livraison |
+   | `EMAIL_FROM` *(optionnel)* | ex. `Plume & Planning <commandes@votre-domaine.fr>` (domaine vérifié chez Resend) |
+
+   Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande.
+4. **Fichiers** : envoyez les PDF dans le stockage privé :
+   `NETLIFY_SITE_ID=… NETLIFY_AUTH_TOKEN=… node outils/envoyer_fichiers.mjs`
+5. **Mentions légales** : complétez `EDITEUR` dans `outils/construire_pages.py`, puis
+   `python3 outils/construire_pages.py`.
+6. **Premier essai** : achetez le planner le moins cher avec votre propre carte, vérifiez le
+   téléchargement, puis remboursez-vous depuis SumUp.
+7. **Google** : ajoutez le site dans Google Search Console et envoyez `sitemap.xml`.
+
+### Fonctionnement de la vente
+1. Le client clique sur « Acheter », indique son e-mail et accepte les CGV (`/api/acheter`).
+2. Il paie sur la page SumUp, puis revient sur `commande.html`.
+3. SumUp prévient le site (`/api/sumup-webhook`). Le message n'étant pas signé, le site **relit toujours
+   le paiement chez SumUp** et vérifie le statut, le montant et la référence avant de livrer.
+4. Le client télécharge ses 2 PDF (`/api/telecharger`, 30 téléchargements max., valable 1 an).
 
 ## Faire venir des visiteurs (le vrai levier des revenus)
 

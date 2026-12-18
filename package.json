@@ -1,0 +1,12 @@
+{
+  "name": "plume-et-planning",
+  "private": true,
+  "type": "module",
+  "description": "Boutique de planners PDF — vente automatique via SumUp",
+  "scripts": {
+    "test": "node outils/test_vente.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

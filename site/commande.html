@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Votre commande — Plume &amp; Planning</title>
+  <meta name="description" content="Téléchargez vos planners.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%237c9a88'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia' font-style='italic'>P</text></svg>">
+  <link rel="stylesheet" href="/assets/style.css">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/">Plume <span>&amp;</span> Planning</a>
+    <nav class="nav">
+      <a href="/#planners">Planners</a>
+      <a href="/#gratuit">Gratuit</a>
+      <a href="/blog/">Conseils</a>
+      <a class="btn petit" href="/#planners">Voir les planners</a>
+    </nav>
+  </div>
+</header>
+<main class="section"><div class="etroit texte">
+<h1>Votre commande</h1>
+
+<div id="commande"><p>Vérification de votre paiement…</p></div>
+<script>
+(function () {
+  var zone = document.getElementById("commande");
+  var ref = new URLSearchParams(location.search).get("ref");
+  var essais = 0;
+  function afficher(html) { zone.innerHTML = html; }
+  function echapper(s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+  function verifier() {
+    if (!ref) { afficher("<p>Lien de commande incomplet. Utilisez le lien reçu par e-mail.</p>"); return; }
+    fetch("/api/commande?ref=" + encodeURIComponent(ref), { cache: "no-store" })
+      .then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (d) {
+        if (d.statut === "payee") {
+          var liens = d.liens.map(function (l) {
+            return '<p><a class="btn" href="' + l.url + '">⬇ ' + echapper(l.libelle) + '</a></p>';
+          }).join("");
+          afficher('<div class="encart"><p><b>Merci pour votre achat !</b> Votre commande <b>' + echapper(d.produit) +
+            '</b> est prête.</p>' + liens + '</div>' +
+            '<p><b>Gardez cette page dans vos favoris</b> : vos liens restent valables un an.' +
+            (d.email_envoye ? ' Un e-mail avec ce lien a aussi été envoyé à ' + echapper(d.email) + '.' : '') + '</p>' +
+            '<p>Sur tablette : ouvrez la version tablette avec GoodNotes, Notability, Noteshelf ou Samsung Notes ' +
+            '(bouton « Partager » puis « Ouvrir dans… »).</p>');
+        } else if (d.statut === "echec") {
+          afficher('<p>Le paiement n'a pas abouti et vous n'avez pas été débité(e). ' +
+            '<a href="/#planners">Réessayer</a></p>');
+        } else if (d.erreur) {
+          afficher("<p>" + echapper(d.erreur) + "</p>");
+        } else if (essais++ < 20) {
+          afficher("<p>Vérification de votre paiement… (cela peut prendre quelques secondes)</p>");
+          setTimeout(verifier, 3000);
+        } else {
+          afficher("<p>Votre paiement est encore en cours de confirmation. Revenez sur cette page dans " +
+            "quelques minutes (gardez-la dans vos favoris), ou contactez-nous si le problème persiste.</p>");
+        }
+      })
+      .catch(function () { if (essais++ < 20) setTimeout(verifier, 3000); });
+  }
+  verifier();
+})();
+</script>
+</div></main>
+<footer class="pied">
+  <div class="conteneur">
+    <div>© <span id="annee"></span> Plume &amp; Planning</div>
+    <div><a href="/blog/">Conseils</a><a href="/mentions-legales.html">Mentions légales</a><a href="/cgv.html">CGV</a></div>
+  </div>
+</footer>
+<script src="/assets/boutique.js"></script>
+</body>
+</html>
