@@ -326,6 +326,38 @@ await etape("Belgique en néerlandais : retour sur /be-nl/, lettre en néerlanda
   assert.equal(res.statut, "payee");
 });
 
+await etape("rappel dans 11 mois : seulement si demandé, annulable, un seul e-mail puis adresse effacée", async () => {
+  const { magasin } = await import("../netlify/functions/_lib/stockage.mjs");
+  const { envoyerRappelsDus } = await import("../netlify/functions/_lib/rappels.mjs");
+  const { default: rappel } = await import("../netlify/functions/rappel.mjs");
+  const acheterPayer = async (corps) => {
+    const r = await acheter(post("/api/acheter", { type: m.id, donnees, accord: true, ...corps }));
+    const p = paiements.get((await r.json()).url.split("/").pop());
+    prochainEtat = { status: "PAID" };
+    await webhook(post("/api/sumup-webhook", { event_type: "CHECKOUT_STATUS_CHANGED", id: p.id }));
+    return p.checkout_reference;
+  };
+  const sans = await acheterPayer({ email: "sans@rappel.fr" });
+  assert.ok(!emails.at(-1).html.includes("/api/rappel"), "pas de rappel sans demande");
+  const avec = await acheterPayer({ email: "avec@rappel.fr", rappel: true, langue: "nl" });
+  const lien = `${B}/api/rappel?ref=${avec}`;
+  assert.ok(emails.at(-1).html.includes(lien), "lien d'annulation dans l'e-mail de livraison");
+  const annule = await acheterPayer({ email: "annule@rappel.fr", rappel: true });
+  assert.equal((await magasin("rappels").list()).blobs.length, 2);
+  const pageAnnul = await (await rappel(get(`/api/rappel?ref=${annule}`))).text();
+  assert.match(pageAnnul, /method="post"/);
+  assert.ok(await magasin("rappels").get(annule), "ouvrir le lien n'annule rien (robots des messageries)");
+  await rappel(new Request(B + "/api/rappel", { method: "POST", body: `ref=${annule}`, headers: { "Content-Type": "application/x-www-form-urlencoded" } }));
+  assert.equal(await magasin("rappels").get(annule), null, "annulé : adresse effacée");
+  assert.equal(await envoyerRappelsDus(B, Date.now() + 300 * 86400000), 0, "pas avant 11 mois");
+  assert.equal(await envoyerRappelsDus(B, Date.now() + 331 * 86400000), 1);
+  const mail = emails.at(-1);
+  assert.deepEqual(mail.to, ["avec@rappel.fr"]);
+  assert.match(mail.subject, /Herinnering/);
+  assert.equal((await magasin("rappels").list()).blobs.length, 0, "adresse effacée après l'unique rappel");
+  for (const r of [sans, avec, annule]) await commandes().delete(r); // n'influence pas le test de la purge
+});
+
 console.log("Envoi par e-mail à l'entreprise :");
 await etape("refusé pour un préavis de location, sans adresse de l'entreprise ou sans autorisation", async () => {
   const bail = PAR_ID["be-renon-bail"];

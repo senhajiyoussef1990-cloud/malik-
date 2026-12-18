@@ -74,6 +74,7 @@ faites-les relire (surtout le néerlandais des lettres belges) avant d'en faire 
    | `RESEND_API_KEY` *(optionnel)* | clé Resend : lien de téléchargement par e-mail et option « envoi par e-mail » |
    | `ANTHROPIC_API_KEY` *(optionnel)* | clé Anthropic pour « Remplir avec ma facture » |
    | `STATS_CLE` *(optionnel)* | mot de passe de votre choix (12 caractères au moins) pour voir les statistiques sur `/stats.html` |
+   *(rappels)* | rien à régler : la tâche `rappels-envoi` envoie chaque jour les rappels demandés à l'achat (11 mois plus tard) |
    | `EMAIL_FROM` *(optionnel)* | ex. `StopContract <envoi@stopcontract.net>` (domaine vérifié chez Resend) |
 
    Sans `RESEND_API_KEY`, la vente fonctionne quand même : le client télécharge depuis sa page de commande

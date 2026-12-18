@@ -2,6 +2,7 @@
 // l'a demandé, et prévenir le client (une seule fois).
 import { envoyerAEntreprise, envoyerLivraison, envoyerPreuve } from "./email.mjs";
 import { noter } from "./stats.mjs";
+import { programmerRappel, urlAnnulerRappel } from "./rappels.mjs";
 import { PAR_ID, rediger, t } from "./modeles.mjs";
 import { lettreEnPdf } from "./pdf.mjs";
 import { commandes } from "./stockage.mjs";
@@ -33,6 +34,13 @@ export async function verifierEtLivrer(ref, site) {
     await store.setJSON(ref, cmd);
     try { await noter("paiement", `/${cmd.type}`); } catch { /* la mesure d'audience ne bloque jamais une vente */ }
   }
+  if (cmd.rappel && !cmd.rappel_programme) { // demandé par le client à l'achat
+    try {
+      await programmerRappel(ref, cmd);
+      cmd.rappel_programme = new Date().toISOString();
+      await store.setJSON(ref, cmd);
+    } catch (e) { console.error("rappel", e); }
+  }
   if (cmd.envoi === "email" && !cmd.envoi_echec && !cmd.email_envoye) await envoyerParEmail(ref, cmd, site, store);
   if (!cmd.email_envoye && !(cmd.envoi === "email" && !cmd.envoi_echec)) {
     const ok = await envoyerLivraison({
@@ -41,6 +49,7 @@ export async function verifierEtLivrer(ref, site) {
       langue: cmd.langue || "fr",
       produit: t(cmd.langue || "fr", PAR_ID[cmd.type]?.titre || "Votre lettre"),
       urlCommande: urlCommande(site, ref, cmd),
+      urlRappel: cmd.rappel_programme ? urlAnnulerRappel(site, ref) : "",
     }).catch((e) => (console.error(e), false));
     if (ok) {
       cmd.email_envoye = new Date().toISOString();
@@ -83,6 +92,7 @@ async function envoyerParEmail(ref, cmd, site, store) {
     ref, langue: cmd.langue || "fr", emailClient: cmd.email, emailDest: cmd.email_dest,
     organisme: cmd.donnees.organisme, produit: t(cmd.langue || "fr", modele.titre),
     envoyeLe: cmd.envoye_le, idEnvoi: cmd.envoi_id, pdf, nomFichier, urlCommande: urlCommande(site, ref, cmd),
+    urlRappel: cmd.rappel_programme ? urlAnnulerRappel(site, ref) : "",
   }).catch((e) => (console.error(e), false));
   if (ok) {
     cmd.email_envoye = new Date().toISOString();

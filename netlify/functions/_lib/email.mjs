@@ -9,7 +9,7 @@ export const emailActif = () => Boolean(process.env.RESEND_API_KEY && process.en
 
 const echapper = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const enBase64 = (octets) => Buffer.from(octets).toString("base64");
-const STYLE = "font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#1d2939;line-height:1.5";
+const STYLE = "font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#141414;line-height:1.5";
 
 /**
  * Envoie un e-mail. `cle` évite les doublons : Resend n'envoie qu'une fois le même message
@@ -40,16 +40,16 @@ export function dateHeure(iso, langue = "fr") {
 
 // ------------------------------------------------------------------ lettre à télécharger
 
-export async function envoyerLivraison({ email, produit, urlCommande, langue = "fr", ref }) {
+export async function envoyerLivraison({ email, produit, urlCommande, langue = "fr", ref, urlRappel = "" }) {
   const T = (x, v) => echapper(t(langue, x, v));
   const html = `
   <div style="${STYLE}">
     <h2 style="font-family:Georgia,serif">${T("Votre lettre est prête")}</h2>
     <p>${T("Merci ! Votre lettre « {produit} » est prête à être téléchargée, imprimée, signée et envoyée en recommandé.", { produit })}</p>
     <p style="text-align:center;margin:28px 0">
-      <a href="${urlCommande}" style="background:#2b4c7e;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:bold">
+      <a href="${urlCommande}" style="background:#d1281f;color:#fff;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold">
         ${T("Télécharger ma lettre (PDF)")}</a></p>
-    <p style="font-size:13px;color:#475467">${T("Le lien reste valable 30 jours. Passé ce délai, vos informations personnelles sont effacées de nos serveurs : pensez à enregistrer votre PDF.")}</p>
+    <p style="font-size:13px;color:#475467">${T("Le lien reste valable 30 jours. Passé ce délai, vos informations personnelles sont effacées de nos serveurs : pensez à enregistrer votre PDF.")}</p>${mentionRappel(langue, urlRappel)}
   </div>`;
   const r = await envoyer({
     to: [email],
@@ -104,7 +104,7 @@ export async function envoyerAEntreprise({ ref, lettre, pdf, nomFichier, emailCl
 }
 
 /** Envoie au client la preuve d'envoi, avec la lettre envoyée en PDF. */
-export async function envoyerPreuve({ ref, langue, emailClient, emailDest, organisme, produit, envoyeLe, idEnvoi, pdf, nomFichier, urlCommande }) {
+export async function envoyerPreuve({ ref, langue, emailClient, emailDest, organisme, produit, envoyeLe, idEnvoi, pdf, nomFichier, urlCommande, urlRappel = "" }) {
   const T = (x, v) => echapper(t(langue, x, v));
   const ligne = (k, v) => `<tr><td style="padding:6px 12px 6px 0;color:#475467;vertical-align:top">${k}</td><td style="padding:6px 0"><b>${echapper(v)}</b></td></tr>`;
   const html = `
@@ -119,9 +119,9 @@ export async function envoyerPreuve({ ref, langue, emailClient, emailDest, organ
     </table>
     <p>${T("La lettre envoyée est jointe à ce message (PDF). Si l'entreprise répond, sa réponse arrivera directement dans votre boîte e-mail.")}</p>
     <p style="text-align:center;margin:24px 0">
-      <a href="${urlCommande}" style="background:#2b4c7e;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:bold">
+      <a href="${urlCommande}" style="background:#d1281f;color:#fff;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold">
         ${T("Voir la confirmation de remise")}</a></p>
-    <p style="font-size:13px;color:#475467">${T("Conservez cet e-mail : c'est votre preuve d'envoi. Sans réponse de l'entreprise après 15 jours, relancez-la ou envoyez la même lettre en recommandé.")}</p>
+    <p style="font-size:13px;color:#475467">${T("Conservez cet e-mail : c'est votre preuve d'envoi. Sans réponse de l'entreprise après 15 jours, relancez-la ou envoyez la même lettre en recommandé.")}</p>${mentionRappel(langue, urlRappel)}
   </div>`;
   const r = await envoyer({
     to: [emailClient],
@@ -146,4 +146,29 @@ export async function etatEnvoi(id) {
   if (["delivered", "opened", "clicked", "complained"].includes(e)) return "remis";
   if (["bounced", "failed"].includes(e)) return "refuse";
   return e ? "en_cours" : null;
+}
+
+// ------------------------------------------------------------------ rappel (un seul e-mail, avec l'accord du client)
+
+function mentionRappel(langue, url) {
+  if (!url) return "";
+  return `<p style="font-size:13px;color:#475467">${echapper(t(langue, "Comme demandé, nous vous enverrons un seul e-mail de rappel dans 11 mois pour vérifier vos contrats."))}
+    <a href="${url}" style="color:#475467">${echapper(t(langue, "Annuler le rappel"))}</a></p>`;
+}
+
+/** Le rappel, 11 mois après l'achat. Un seul e-mail : l'adresse est effacée juste après. */
+export async function envoyerRappel({ id, email, langue = "fr", urlSite }) {
+  const T = (x, v) => echapper(t(langue, x, v));
+  const html = `
+  <div style="${STYLE}">
+    <h2 style="font-family:Georgia,serif">${T("Vos contrats se renouvellent bientôt ?")}</h2>
+    <p>${T("Il y a 11 mois, vous avez préparé une lettre avec StopContract et vous nous avez demandé ce rappel.")}</p>
+    <p>${T("Beaucoup d'abonnements et d'assurances se renouvellent automatiquement chaque année. C'est le bon moment pour vérifier les vôtres et, si vous voulez en changer, envoyer votre lettre à temps.")}</p>
+    <p style="text-align:center;margin:28px 0">
+      <a href="${urlSite}" style="background:#d1281f;color:#fff;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold">
+        ${T("Préparer une lettre")}</a></p>
+    <p style="font-size:13px;color:#475467">${T("C'est le seul rappel que vous recevrez : votre adresse e-mail est maintenant effacée de nos serveurs.")}</p>
+  </div>`;
+  const r = await envoyer({ to: [email], subject: t(langue, "Rappel : vérifiez vos contrats avant leur renouvellement"), html }, `${id}-rappel`);
+  return r.ok;
 }

@@ -1,4 +1,4 @@
-// POST /api/acheter  {type, donnees, email, accord, langue, langue_lettre, envoi?, email_dest?, mandat?}
+// POST /api/acheter  {type, donnees, email, accord, langue, langue_lettre, envoi?, email_dest?, mandat?, rappel?}
 //   ->  {url} de la page de paiement SumUp
 // envoi = "email" : StopContract envoie aussi la lettre à l'entreprise (email_dest), au nom du client (mandat).
 import { randomUUID } from "node:crypto";
@@ -48,6 +48,7 @@ export default async (req) => {
     await commandes().setJSON(ref, {
       ref, type: modele.id, donnees, email, langue: ui, langue_lettre: lettre, montant, checkout_id: p.id,
       ...(parEmail ? { envoi: "email", email_dest: emailDest, mandat_envoi: new Date().toISOString() } : { envoi: "pdf" }),
+      ...(d.rappel === true ? { rappel: true } : {}),
       statut: "en_attente", cree: new Date().toISOString(),
       accord_cgv_et_renonciation: new Date().toISOString(), telechargements: 0,
     });

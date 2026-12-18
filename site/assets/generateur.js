@@ -325,6 +325,8 @@
       </div>
       <label class="modale-accord"><input type="checkbox" id="m-accord">
         <span>${esc(T("J'accepte les conditions générales de vente et je demande la fourniture immédiate de ma lettre : je reconnais perdre ainsi mon droit de rétractation.")).replace(esc(T("conditions générales de vente")), `<a href="${zone.dataset.accueil || "/"}cgv.html" target="_blank">${esc(T("conditions générales de vente"))}</a>`)}</span></label>
+      <label class="modale-accord"><input type="checkbox" id="m-rappel">
+        <span>${esc(T("Facultatif : m'envoyer un seul e-mail de rappel dans 11 mois, pour vérifier mes contrats avant leur renouvellement."))}</span></label>
       <p class="modale-erreur" role="alert"></p>
       <button class="btn" type="submit">${esc(T("Payer {prix} par carte", { prix }))}</button>
       <p class="petit">${esc(T("Paiement sécurisé sur la page de SumUp. Nous ne voyons jamais vos coordonnées bancaires."))}</p>
@@ -403,6 +405,7 @@
       const r = await fetch("/api/acheter", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ type, donnees: lire(), email, accord, langue, langue_lettre: langueLettre(),
+          rappel: modale.querySelector("#m-rappel").checked,
           ...(envoi === "email" ? { envoi, email_dest: emailDest, mandat } : {}) }),
       });
       const res = await r.json().catch(() => ({}));
