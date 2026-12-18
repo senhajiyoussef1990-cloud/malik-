@@ -188,8 +188,8 @@ prévenir des nouveaux planners. Elle n'est jamais revendue. Vous pouvez demande
 
     ecrire("cgv.html", page("Conditions générales de vente", "Conditions générales de vente de Plume & Planning.", """
 <h2>Produits</h2>
-<p>Les produits vendus sont des fichiers numériques au format PDF, à télécharger et imprimer soi-même.
-Aucun produit physique n'est expédié.</p>
+<p>Les produits vendus sont des fichiers numériques au format PDF : une version à imprimer soi-même (A4)
+et une version pour tablette. Aucun produit physique n'est expédié.</p>
 <h2>Prix et paiement</h2>
 <p>Les prix sont indiqués en euros, toutes taxes comprises. Le paiement s'effectue en ligne, de façon sécurisée,
 via la plateforme Gumroad (carte bancaire ou PayPal).</p>

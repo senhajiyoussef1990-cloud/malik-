@@ -30,6 +30,8 @@ repas-couverture    produits/pdf/planner-repas.pdf      1
 repas-menus         produits/pdf/planner-repas.pdf      4
 repas-saisons       produits/pdf/planner-repas.pdf      9
 repas-recette       produits/pdf/planner-repas.pdf      16
+tablette-agenda     produits/pdf/tablette/agenda-2027-tablette.pdf 12
+tablette-recette    produits/pdf/tablette/planner-repas-tablette.pdf 16
 echantillon-semaine site/gratuit/echantillon-gratuit.pdf 3
 echantillon-menus   site/gratuit/echantillon-gratuit.pdf 5
 LISTE

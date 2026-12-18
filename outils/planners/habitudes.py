@@ -406,3 +406,8 @@ INFO = {
                "Roue de la vie, vision, objectifs, plan d'action", "12 suivis d'habitudes mensuels datés",
                "Revue hebdo, routines, défis de 30 jours", "Humeurs, gratitude, lecture, sommeil"],
 }
+
+MOIS_COURTS = ["JAN", "FÉV", "MARS", "AVR", "MAI", "JUIN", "JUIL", "AOÛT", "SEPT", "OCT", "NOV", "DÉC"]
+ONGLETS = ([("Sommaire", "sommaire"), ("Guide", "guide"), ("Objectifs", "objectifs")]
+           + [(MOIS_COURTS[m], f"suivi-{m + 1}") for m in range(12)]
+           + [("Défis", "defis"), ("Journal", "gratitude")])

@@ -67,6 +67,7 @@ class Ctx:
     prefixe = ""
     pied = ""
     liens = True  # False pour l'échantillon (pages isolées, cibles absentes)
+    tablette = False  # version tablette (GoodNotes…) avec onglets latéraux
 
 
 def ancre(cle):
@@ -295,6 +296,8 @@ def couverture(c, titre, sous_titre, contenu, etiquette=None):
     c.setFont("Helvetica", 7.5)
     c.setFillColor(GRIS)
     c.drawRightString(W - M, 14 * mm,
+                      "Version tablette — GoodNotes, Notability, Noteshelf, Samsung Notes — onglets cliquables"
+                      if Ctx.tablette else
                       "A4 — imprimable à volonté pour votre usage personnel — sommaire cliquable sur tablette")
     c.showPage()
 

@@ -455,3 +455,7 @@ INFO = {
                "50 idées de repas rapides", "8 recettes de base détaillées",
                "Calendrier des fruits et légumes de saison", "Conservation, équivalences, placard de base"],
 }
+
+ONGLETS = [("Sommaire", "sommaire"), ("Guide", "guide"), ("Menus", "menu-0"), ("Idées", "rapides"),
+           ("Saisons", "saisons"), ("Recettes", "recette-0"), ("Ma semaine", "menu"),
+           ("Courses", "courses"), ("Stock", "inventaire")]

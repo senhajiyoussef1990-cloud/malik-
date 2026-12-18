@@ -30,7 +30,10 @@ et l'argent arrive sur votre compte Gumroad (virement automatique vers votre ban
 | Habitudes & Objectifs — guide, 50 idées, 12 suivis datés | `planner-habitudes.pdf` | 27 | 4,90 € |
 | Repas & Courses — menus remplis, recettes, saisons | `planner-repas.pdf` | 24 | 3,90 € |
 
-Tous les PDF ont un sommaire cliquable (et des signets) pour une utilisation sur tablette.
+Chaque produit existe en **deux versions, vendues ensemble** :
+- `produits/pdf/*.pdf` : à imprimer (A4) ;
+- `produits/pdf/tablette/*-tablette.pdf` : pour GoodNotes, Notability… avec onglets cliquables
+  sur le côté de chaque page.
 Échantillon gratuit (4 vraies pages, téléchargeable sur le site) : `site/gratuit/echantillon-gratuit.pdf`.
 
 **Régénérer :** `python3 outils/generer_planners.py` puis `bash outils/generer_apercus.sh`
@@ -41,7 +44,8 @@ Tous les PDF ont un sommaire cliquable (et des signets) pour une utilisation sur
 1. **Statut** : déclarez une micro-entreprise sur autoentrepreneur.urssaf.fr (gratuit),
    obligatoire pour vendre régulièrement en France.
 2. **Gumroad** : créez un compte sur gumroad.com, puis pour chaque produit :
-   *New product → Digital product*, nom, prix, envoyez le PDF et les images d'aperçu
+   *New product → Digital product*, nom, prix, envoyez **les deux PDF** (imprimable + tablette)
+   et les images d'aperçu
    (`site/assets/apercus/`). Renseignez vos coordonnées bancaires dans *Settings → Payments*.
    Gumroad gère le paiement, la livraison du fichier **et la TVA européenne**.
 3. **Liens** : copiez l'adresse de chaque produit Gumroad dans `site/assets/config.js`.

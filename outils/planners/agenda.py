@@ -327,3 +327,7 @@ INFO = {
                "53 pages semaine datées (n° de semaine)", "12 pages « Bilan du mois »",
                "Objectifs, anniversaires, santé, contacts", "Sommaire et calendrier cliquables"],
 }
+
+MOIS_COURTS = ["JAN", "FÉV", "MARS", "AVR", "MAI", "JUIN", "JUIL", "AOÛT", "SEPT", "OCT", "NOV", "DÉC"]
+ONGLETS = ([("Sommaire", "sommaire")] + [(MOIS_COURTS[m], f"mois-{m + 1}") for m in range(12)]
+           + [("Objectifs", "objectifs"), ("Notes", "notes")])

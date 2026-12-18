@@ -335,3 +335,8 @@ INFO = {
                "12 mois datés : budget + suivi des dépenses", "3 défis : 100 cases, 52 semaines, 30 jours",
                "Épargne par projet, dépenses irrégulières", "Dettes, abonnements, patrimoine, bilan annuel"],
 }
+
+MOIS_COURTS = ["JAN", "FÉV", "MARS", "AVR", "MAI", "JUIN", "JUIL", "AOÛT", "SEPT", "OCT", "NOV", "DÉC"]
+ONGLETS = ([("Sommaire", "sommaire"), ("Guide", "guide")]
+           + [(MOIS_COURTS[m], f"budget-{m + 1}") for m in range(12)]
+           + [("Défis", "d100"), ("Épargne", "projets"), ("Bilan", "bilan")])
