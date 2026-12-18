@@ -5,11 +5,11 @@ un formulaire simple. Il voit un **aperçu gratuit** dont la suite est floutée,
 sur la page sécurisée **SumUp**, puis télécharge aussitôt sa lettre personnalisée en PDF.
 Tout est automatique : vous n'intervenez pas, l'argent arrive sur votre compte SumUp.
 
-Le site couvre **la France et la Belgique**, en **français, néerlandais et anglais**. L'accueil
+Le site couvre **la Belgique, la France et les Pays-Bas**, en **français, néerlandais et anglais**. L'accueil
 (`/`, `/nl/`, `/en/`) montre directement la liste des services à résilier. Le pays se choisit sur la
 page de la lettre et reste modifiable en haut à droite (le choix est retenu dans le navigateur).
-Les lettres pour la France sont toujours rédigées en français ; les lettres belges en français ou
-en néerlandais, au choix du client. La liste des services et leur lettre dans chaque pays est
+Les lettres pour la France sont rédigées en français, celles pour les Pays-Bas en néerlandais ;
+les lettres belges en français ou en néerlandais, au choix du client. La liste des services et leur lettre dans chaque pays est
 `SERVICES` dans `outils/construire_site.mjs`.
 
 ## Ce qu'il y a dans le dépôt
@@ -18,6 +18,7 @@ en néerlandais, au choix du client. La liste des services et leur lettre dans c
 |---|---|
 | `netlify/functions/_lib/modeles_fr.mjs` | **Les 16 lettres françaises** : champs du formulaire, texte, articles de loi, délais calculés, conseils |
 | `netlify/functions/_lib/modeles_be.mjs` | **Les 8 lettres belges**, chacune en français et en néerlandais |
+| `netlify/functions/_lib/modeles_nl.mjs` | **Les 9 lettres néerlandaises**, rédigées en néerlandais. Pas d'annuaire gratuit des entreprises aux Pays-Bas (l'API de la KVK est payante) : le client saisit l'adresse. |
 | `netlify/functions/_lib/base.mjs` | Prix (`PRIX_LETTRE`), pays, langues, dates, formules de politesse |
 | `netlify/functions/_lib/traductions.mjs` | **Traductions** néerlandais et anglais de tous les textes du site (clé : le texte français). `node outils/traductions.mjs` liste ceux qui manquent. |
 | `netlify/functions/_lib/modeles.mjs` | Registre des lettres, validation du formulaire, rédaction de la lettre |
@@ -25,7 +26,7 @@ en néerlandais, au choix du client. La liste des services et leur lettre dans c
 | `netlify/functions/_lib/pdf.mjs` | Met la lettre en page en PDF (A4, adresse placée pour enveloppe à fenêtre) |
 | `netlify/functions/` | `apercu` (aperçu flouté), `acheter`, `sumup-webhook`, `commande`, `telecharger`, `purge` (effacement quotidien des données) |
 | `outils/construire_site.mjs` | Crée toutes les pages du site (`site/`) à partir des modèles |
-| `outils/test_vente.mjs` | Teste les 24 modèles (FR, et NL pour la Belgique), les traductions, l'annuaire et le parcours d'achat complet, sans vrai paiement (`npm test`) |
+| `outils/test_vente.mjs` | Teste les 33 modèles (France, Belgique en FR et NL, Pays-Bas), les traductions, l'annuaire et le parcours d'achat complet, sans vrai paiement (`npm test`) |
 | `site/assets/` | Style, script du formulaire (`generateur.js`) et de la page de commande |
 
 Après une modification des modèles ou du nom du site : `node outils/construire_site.mjs`, puis `npm test`.
@@ -38,6 +39,11 @@ Après une modification des modèles ou du nom du site : `node outils/construire
 - **Assurances** : auto/habitation après 1 an (loi Hamon), à l'échéance, mutuelle, changement de situation, vente du véhicule
 - **Logement** : préavis du locataire (délai de 1 ou 3 mois calculé), restitution du dépôt de garantie
 - **Achats** : rétractation 14 jours, garantie légale de conformité, contestation d'un prélèvement
+
+### Pays-Bas
+- Internet, TV, mobile ; électricité/gaz ; salle de sport ; abonnement reconduit ; assurance après la 1re année
+- Préavis du locataire (date de fin calculée) ; restitution de la caution (14 ou 30 jours, Wet goed verhuurderschap)
+- Rétractation 14 jours ; garantie légale (conformité)
 
 ### Belgique
 - Internet, télévision, GSM (loi du 13 juin 2005) ; électricité/gaz ; salle de sport ; assurance à l'échéance (loi du 4 avril 2014, art. 85)

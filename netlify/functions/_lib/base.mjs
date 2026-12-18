@@ -9,6 +9,7 @@ export const MAJ_JURIDIQUE = "2026-12";
 export const PAYS = {
   fr: { nom: "France", drapeau: "🇫🇷", langues: ["fr", "nl", "en"], lettre: ["fr"] },
   be: { nom: "Belgique", drapeau: "🇧🇪", langues: ["fr", "nl", "en"], lettre: ["fr", "nl"] },
+  nl: { nom: "Pays-Bas", drapeau: "🇳🇱", langues: ["fr", "nl", "en"], lettre: ["nl"] },
 };
 export const LANGUES = { fr: "Français", nl: "Nederlands", en: "English" };
 
@@ -108,6 +109,12 @@ export const ref = (libelle, v) => (v ? `${libelle} : ${v}` : null);
 
 /** Choisit le texte dans la langue de la lettre : L(ctx, { fr: "…", nl: "…" }). */
 export const L = (ctx, textes) => textes[ctx.langue] ?? textes.fr;
+
+/** Variantes propres à un pays (pays → langue → formules), appliquées par-dessus FORMULES. */
+export const FORMULES_PAYS = {
+  be: { fr: { envoi: "Envoi recommandé" } },
+  nl: { nl: { envoi: "Aangetekend", salutation: "Geachte heer, mevrouw," } },
+};
 
 /** Formules propres à chaque langue de lettre. */
 export const FORMULES = {

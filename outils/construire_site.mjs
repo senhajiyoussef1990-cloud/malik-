@@ -47,22 +47,22 @@ const ecrire = (chemin, html) => {
  * `proche` : lettre à proposer dans l'autre pays quand le service n'y existe pas.
  */
 const SERVICES = [
-  { categorie: "Abonnements", icone: "📡", court: "Internet, TV, téléphone fixe", desc: "Box, décodeur, ligne fixe", fr: "box-internet", be: "be-telecom" },
-  { categorie: "Abonnements", icone: "📱", court: "Forfait mobile / GSM", desc: "Abonnement de téléphone mobile", fr: "forfait-mobile", be: "be-telecom" },
-  { categorie: "Abonnements", icone: "⚡", court: "Électricité / gaz", desc: "Contrat d'énergie, déménagement", fr: "electricite-gaz", be: "be-energie" },
-  { categorie: "Abonnements", icone: "🏋️", court: "Salle de sport", desc: "Club de fitness, abonnement sportif", fr: "salle-de-sport", be: "be-salle-de-sport" },
-  { categorie: "Abonnements", icone: "🔁", court: "Abonnement reconduit", desc: "Magazine, streaming, logiciel…", fr: "abonnement", be: null },
-  { categorie: "Abonnements", icone: "🏦", court: "Compte bancaire", desc: "Clôture de compte", fr: "compte-bancaire", be: null },
-  { categorie: "Assurances", icone: "📅", court: "Assurance à l'échéance", desc: "Auto, habitation, familiale…", fr: "assurance-echeance", be: "be-assurance" },
-  { categorie: "Assurances", icone: "🚗", court: "Assurance auto / habitation après 1 an", desc: "Loi Hamon", fr: "assurance-hamon", be: null, proche: { be: "be-assurance" } },
-  { categorie: "Assurances", icone: "🩺", court: "Mutuelle santé", desc: "Après un an d'adhésion", fr: "mutuelle", be: null },
-  { categorie: "Assurances", icone: "💍", court: "Assurance : déménagement, mariage, retraite…", desc: "Changement de situation", fr: "assurance-situation", be: null, proche: { be: "be-assurance" } },
-  { categorie: "Assurances", icone: "🔑", court: "Assurance auto après vente", desc: "Véhicule vendu", fr: "assurance-vente-vehicule", be: null, proche: { be: "be-assurance" } },
-  { categorie: "Logement", icone: "🏠", court: "Préavis de départ du logement", desc: "Congé ou renon du locataire", fr: "conge-locataire", be: "be-renon-bail" },
-  { categorie: "Logement", icone: "💶", court: "Dépôt / garantie locative", desc: "Récupérer votre garantie", fr: "depot-garantie", be: "be-garantie-locative" },
-  { categorie: "Achats", icone: "↩️", court: "Rétractation (14 jours)", desc: "Achat en ligne ou à domicile", fr: "retractation", be: "be-retractation" },
-  { categorie: "Achats", icone: "🔧", court: "Produit en panne ou défectueux", desc: "Garantie légale de 2 ans", fr: "garantie-conformite", be: "be-garantie-conformite" },
-  { categorie: "Achats", icone: "💳", court: "Prélèvement après résiliation", desc: "Contester un prélèvement", fr: "contestation-prelevement", be: null },
+  { categorie: "Abonnements", icone: "📡", court: "Internet, TV, téléphone fixe", desc: "Box, décodeur, ligne fixe", fr: "box-internet", be: "be-telecom", nl: "nl-telecom" },
+  { categorie: "Abonnements", icone: "📱", court: "Forfait mobile / GSM", desc: "Abonnement de téléphone mobile", fr: "forfait-mobile", be: "be-telecom", nl: "nl-telecom" },
+  { categorie: "Abonnements", icone: "⚡", court: "Électricité / gaz", desc: "Contrat d'énergie, déménagement", fr: "electricite-gaz", be: "be-energie", nl: "nl-energie" },
+  { categorie: "Abonnements", icone: "🏋️", court: "Salle de sport", desc: "Club de fitness, abonnement sportif", fr: "salle-de-sport", be: "be-salle-de-sport", nl: "nl-sportschool" },
+  { categorie: "Abonnements", icone: "🔁", court: "Abonnement reconduit", desc: "Magazine, streaming, logiciel…", fr: "abonnement", be: null, nl: "nl-abonnement" },
+  { categorie: "Abonnements", icone: "🏦", court: "Compte bancaire", desc: "Clôture de compte", fr: "compte-bancaire", be: null, nl: null },
+  { categorie: "Assurances", icone: "📅", court: "Assurance à l'échéance", desc: "Auto, habitation, familiale…", fr: "assurance-echeance", be: "be-assurance", nl: "nl-verzekering" },
+  { categorie: "Assurances", icone: "🚗", court: "Assurance auto / habitation après 1 an", desc: "Loi Hamon", fr: "assurance-hamon", be: null, nl: "nl-verzekering", proche: { be: "be-assurance" } },
+  { categorie: "Assurances", icone: "🩺", court: "Mutuelle santé", desc: "Après un an d'adhésion", fr: "mutuelle", be: null, nl: null },
+  { categorie: "Assurances", icone: "💍", court: "Assurance : déménagement, mariage, retraite…", desc: "Changement de situation", fr: "assurance-situation", be: null, nl: null, proche: { be: "be-assurance", nl: "nl-verzekering" } },
+  { categorie: "Assurances", icone: "🔑", court: "Assurance auto après vente", desc: "Véhicule vendu", fr: "assurance-vente-vehicule", be: null, nl: null, proche: { be: "be-assurance", nl: "nl-verzekering" } },
+  { categorie: "Logement", icone: "🏠", court: "Préavis de départ du logement", desc: "Congé ou renon du locataire", fr: "conge-locataire", be: "be-renon-bail", nl: "nl-huur-opzeggen" },
+  { categorie: "Logement", icone: "💶", court: "Dépôt / garantie locative", desc: "Récupérer votre garantie", fr: "depot-garantie", be: "be-garantie-locative", nl: "nl-borg" },
+  { categorie: "Achats", icone: "↩️", court: "Rétractation (14 jours)", desc: "Achat en ligne ou à domicile", fr: "retractation", be: "be-retractation", nl: "nl-herroeping" },
+  { categorie: "Achats", icone: "🔧", court: "Produit en panne ou défectueux", desc: "Garantie légale de 2 ans", fr: "garantie-conformite", be: "be-garantie-conformite", nl: "nl-garantie" },
+  { categorie: "Achats", icone: "💳", court: "Prélèvement après résiliation", desc: "Contester un prélèvement", fr: "contestation-prelevement", be: null, nl: null },
 ];
 /** Lettre équivalente dans l'autre pays (ou null). */
 const equivalent = (id, pays) => {
@@ -76,7 +76,7 @@ for (const p of Object.keys(PAYS)) for (const m of modelesDu(p)) PAYS_DE[m.id] =
 /** Accueil d'une langue : /, /nl/, /en/ */
 const accueilDe = (lg) => (lg === "fr" ? "/" : `/${lg}/`);
 /** Pays proposé par défaut tant que le visiteur n'a rien choisi. */
-const paysParDefaut = (lg) => (lg === "nl" ? "be" : "fr");
+const paysParDefaut = (lg) => (lg === "nl" ? "nl" : "fr");
 const lienLettre = (pays, lg, id) => `/${pays}-${lg}/lettres/${id}.html`;
 
 // ---------------------------------------------------------------- gabarit
@@ -88,7 +88,7 @@ function gabarit({ c, titre, description, corps, chemin, alternatives, pays = nu
   const A = accueilDe(c.langue);
   const langues = Object.keys(LANGUES).map((lg) => `<a href="${alternatives?.[lg] || accueilDe(lg)}" hreflang="${lg}"${lg === c.langue ? ' class="actif" aria-current="true"' : ""}>${lg.toUpperCase()}</a>`).join("");
   const choixPays = Object.keys(PAYS).map((p) => {
-    const nom = `${PAYS[p].drapeau} ${esc(T(PAYS[p].nom))}`;
+    const nom = `<span aria-hidden="true">${PAYS[p].drapeau}</span> <span class="nom-pays">${esc(T(PAYS[p].nom))}</span>`;
     if (!pays) return `<button type="button" class="pays-btn" data-choisir-pays="${p}" aria-pressed="false">${nom}</button>`;
     if (p === pays.actuel) return `<span class="pays-btn actif" aria-current="true">${nom}</span>`;
     return pays[p] ? `<a class="pays-btn" href="${pays[p]}" data-choisir-pays="${p}">${nom}</a>`
@@ -166,9 +166,9 @@ function faqGenerale(lg) {
   const T = (s, v) => t(lg, s, v);
   return [
     [T("Combien ça coûte ?"), T("L'aperçu est gratuit. Pour télécharger votre lettre complète en PDF, prête à imprimer, c'est {prix}, payés une seule fois. Pas d'abonnement, rien d'autre à payer.", { prix: prix(lg) })],
-    [T("Pour quels pays ?"), T("La Belgique et la France. Vous choisissez le pays en préparant votre lettre, et vous pouvez le changer à tout moment en haut à droite : la lettre suit alors la loi de ce pays.")],
-    [T("Comment j'envoie ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la en recommandé : en Belgique par envoi recommandé bpost, en France en lettre recommandée avec avis de réception. Gardez la preuve de dépôt : c'est votre preuve.")],
-    [T("Dans quelle langue est la lettre ?"), T("Pour la Belgique, en français ou en néerlandais, au choix. Pour la France, en français : c'est la langue attendue par les entreprises françaises, quelle que soit la langue du site.")],
+    [T("Pour quels pays ?"), T("La Belgique, la France et les Pays-Bas. Vous choisissez le pays en préparant votre lettre, et vous pouvez le changer à tout moment en haut à droite : la lettre suit alors la loi de ce pays.")],
+    [T("Comment j'envoie ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la en recommandé : en Belgique par envoi recommandé bpost, en France en lettre recommandée avec avis de réception, aux Pays-Bas en envoi recommandé PostNL (aangetekend). Gardez la preuve de dépôt : c'est votre preuve.")],
+    [T("Dans quelle langue est la lettre ?"), T("Pour la Belgique, en français ou en néerlandais, au choix. Pour la France, en français, et pour les Pays-Bas, en néerlandais : c'est la langue attendue par les entreprises de ces pays, quelle que soit la langue du site.")],
     [T("Est-ce valable juridiquement ?"), T("Nos modèles citent les textes de loi en vigueur et sont mis à jour régulièrement. Ils restent des modèles : vérifiez qu'ils correspondent à votre situation et à votre contrat. En cas de doute ou de litige important, consultez un professionnel du droit ou une association de consommateurs.")],
     [T("Que faites-vous de mes informations ?"), T("Elles servent uniquement à rédiger votre lettre. Elles sont effacées automatiquement de nos serveurs 30 jours après l'achat (2 jours si vous ne finalisez pas l'achat). Elles ne sont jamais revendues.")],
     [T("Le paiement est-il sécurisé ?"), T("Oui : vous payez par carte sur la page sécurisée de notre prestataire de paiement SumUp. Nous ne voyons jamais vos coordonnées bancaires.")],
@@ -189,29 +189,40 @@ function accueil(lg) {
       ${SERVICES.filter((s) => s.categorie === cat).map((s) => {
         const liens = Object.fromEntries(Object.keys(PAYS).map((p) => [p, s[p] ? lienLettre(p, lg, s[p]) : ""]));
         const seul = Object.keys(PAYS).filter((p) => s[p]);
+        const dispo = seul.length < Object.keys(PAYS).length
+          ? `<em class="seul-pays">${esc(T("Disponible pour : {pays}", { pays: seul.map((p) => `${PAYS[p].drapeau} ${T(PAYS[p].nom)}`).join(", ") }))}</em>` : "";
         return `
       <a class="carte-lettre" href="${liens[defaut] || liens[seul[0]]}" ${Object.entries(liens).map(([p, u]) => `data-${p}="${u}"`).join(" ")}>
         <span class="icone" aria-hidden="true">${s.icone}</span>
-        <span><b>${esc(T(s.court))}</b><small>${esc(T(s.desc))}</small>${seul.length === 1
-          ? `<em class="seul-pays">${PAYS[seul[0]].drapeau} ${esc(T(seul[0] === "fr" ? "France uniquement" : "Belgique uniquement"))}</em>` : ""}</span>
+        <span><b>${esc(T(s.court))}</b><small>${esc(T(s.desc))}</small>${dispo}</span>
       </a>`;
       }).join("")}
     </div>`).join("");
   const alternatives = Object.fromEntries(Object.keys(LANGUES).map((l) => [l, accueilDe(l)]));
   ecrire(`${accueilDe(lg).slice(1)}index.html`, gabarit({
     c: { langue: lg }, alternatives, chemin: accueilDe(lg), jsonld: faqJsonLd(faq),
-    titre: `${MARQUE} — ${T("Lettres de résiliation personnalisées pour la Belgique et la France")}`,
+    titre: `${MARQUE} — ${T("Lettres de résiliation personnalisées pour la Belgique, la France et les Pays-Bas")}`,
     description: T("Générez votre lettre de résiliation personnalisée en 2 minutes : télécom, énergie, assurance, logement, achats. Aperçu gratuit, PDF prêt à envoyer pour {prix}.", { prix: P }),
     scripts: `<script>
 (function () {
   // Les cartes mènent à la lettre du pays choisi (France ou Belgique)
-  var defaut = ${JSON.stringify(defaut)}, pays;
+  var PAYS = ${JSON.stringify(Object.keys(PAYS))}, defaut = ${JSON.stringify(defaut)}, pays;
   try { pays = localStorage.getItem("pays"); } catch (e) {}
+  if (PAYS.indexOf(pays) < 0) { // pas encore choisi : on devine d'après la langue du navigateur (fr-BE, nl-NL…)
+    pays = defaut;
+    (navigator.languages || [navigator.language || ""]).some(function (l) {
+      var r = String(l).split("-")[1]; r = r && r.toLowerCase();
+      if (PAYS.indexOf(r) >= 0) { pays = r; return true; }
+    });
+  }
   function appliquer(p) {
     document.querySelectorAll("[data-choisir-pays]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.choisirPays === p)); });
-    document.querySelectorAll(".carte-lettre").forEach(function (a) { if (a.dataset[p]) a.href = a.dataset[p]; });
+    document.querySelectorAll(".carte-lettre").forEach(function (a) {
+      if (a.dataset[p]) a.href = a.dataset[p];
+      a.classList.toggle("autre-pays", !a.dataset[p]);
+    });
   }
-  appliquer(pays === "fr" || pays === "be" ? pays : defaut);
+  appliquer(pays);
   document.querySelectorAll("[data-choisir-pays]").forEach(function (b) {
     b.addEventListener("click", function () { appliquer(b.dataset.choisirPays); });
   });
@@ -223,7 +234,7 @@ function accueil(lg) {
     <h1>${esc(T("Quelle lettre voulez-vous envoyer ?"))}</h1>
     <p>${esc(T("Choisissez le service à résilier : nous trouvons l'adresse de la société et rédigeons une lettre claire, avec les bons articles de loi et les bons délais. Aperçu gratuit, lettre complète pour {prix}.", { prix: P }))}</p>
     ${cartes}
-    <ul class="garanties"><li>✓ ${esc(T("Belgique et France"))}</li><li>✓ ${esc(T("Textes de loi à jour"))}</li><li>✓ ${esc(T("Adresse trouvée automatiquement"))}</li><li>✓ ${esc(T("Données effacées après 30 jours"))}</li></ul>
+    <ul class="garanties"><li>✓ ${esc(T("Belgique, France et Pays-Bas"))}</li><li>✓ ${esc(T("Textes de loi à jour"))}</li><li>✓ ${esc(T("Adresse trouvée automatiquement"))}</li><li>✓ ${esc(T("Données effacées après 30 jours"))}</li></ul>
   </div>
 </section>
 <section class="section clair" id="comment">
@@ -302,7 +313,9 @@ function formulaire(c, m) {
           <small>${esc(T("Utilisez la langue de votre contrat ou de la région du destinataire."))}</small>
         </fieldset>`;
   } else if (c.langue !== m.langues[0]) {
-    html += `<p class="note-langue">ℹ️ ${esc(T("Votre lettre sera rédigée en français : c'est la langue attendue par les entreprises françaises."))}</p>`;
+    html += `<p class="note-langue">ℹ️ ${esc(T(m.langues[0] === "nl"
+      ? "Votre lettre sera rédigée en néerlandais : c'est la langue attendue par les entreprises néerlandaises."
+      : "Votre lettre sera rédigée en français : c'est la langue attendue par les entreprises françaises."))}</p>`;
   }
   const groupes = [...new Set(m.champs.map((ch) => ch.groupe))];
   return html + groupes.map((g) => `
@@ -314,11 +327,13 @@ function formulaire(c, m) {
 function pageLettre(c, m) {
   const T = (s, v) => t(c.langue, s, v);
   const P = prix(c.langue);
-  const envoi = c.pays === "be"
+  const envoi = c.pays !== "fr"
     ? [T("Comment envoyer ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la par envoi recommandé. Gardez la preuve de dépôt.")]
     : [T("Comment envoyer ma lettre ?"), T("Imprimez-la, signez-la, et envoyez-la en recommandé avec avis de réception. Le délai commence en général à la date de réception par le destinataire : gardez précieusement l'avis de réception.")];
   const faq = [...m.page.conseils.map(([q, r]) => [T(q), T(r)]), envoi,
-    [T("Quelle adresse utiliser ?"), T("Le site propose l'adresse de la société dès que vous tapez son nom. Si votre contrat ou vos factures indiquent une adresse précise pour les résiliations, utilisez plutôt celle-là.")]];
+    [T("Quelle adresse utiliser ?"), c.pays === "nl"
+      ? T("Indiquez l'adresse qui figure sur votre contrat ou vos factures : c'est souvent une adresse « Postbus » réservée au service clients.")
+      : T("Le site propose l'adresse de la société dès que vous tapez son nom. Si votre contrat ou vos factures indiquent une adresse précise pour les résiliations, utilisez plutôt celle-là.")]];
   const alternatives = Object.fromEntries(PAYS[c.pays].langues.map((lg) => [lg, lienLettre(c.pays, lg, m.id)]));
   const pays = { actuel: c.pays, ...Object.fromEntries(Object.keys(PAYS).map((p) => [p, p === c.pays ? null
     : (equivalent(m.id, p) ? lienLettre(p, c.langue, equivalent(m.id, p)) : null)])) };
@@ -396,7 +411,7 @@ function pagesLegales(lg) {
     h("Éditeur du site") + `<p>${esc(e.nom)}<br>${esc(T("Numéro d'entreprise (BCE)"))} : ${esc(e.bce)} — ${esc(e.rpm)}<br>${esc(T("Siège"))} : ${esc(e.adresse)}<br>${esc(T("TVA"))} : ${esc(e.tva)}<br>${esc(T("Contact"))} : ${esc(e.email)}</p>`
     + h("Hébergement") + "<p>Netlify, Inc. — 512 2nd Street, Suite 200, San Francisco, CA 94107, USA.</p>"
     + h("Paiement") + p("Les paiements par carte sont traités par SumUp, prestataire de paiement agréé. Aucune donnée bancaire ne transite par ce site.")
-    + h("Nature du service") + p("{marque} est un service de génération de lettres à partir de modèles fondés sur le droit français ou sur le droit belge, selon le pays choisi. Il ne fournit pas de conseil juridique et n'est affilié à aucun des organismes, entreprises ou administrations cités.", { marque: MARQUE }));
+    + h("Nature du service") + p("{marque} est un service de génération de lettres à partir de modèles fondés sur le droit belge, français ou néerlandais, selon le pays choisi. Il ne fournit pas de conseil juridique et n'est affilié à aucun des organismes, entreprises ou administrations cités.", { marque: MARQUE }));
 
   page("cgv.html", "Conditions générales de vente",
     h("Service") + p("{marque} permet de générer une lettre personnalisée au format PDF, à partir des informations saisies par l'utilisateur et de modèles rédigés par l'éditeur. L'aperçu est gratuit ; la lettre complète est payante.", { marque: MARQUE })

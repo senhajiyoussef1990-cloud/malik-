@@ -121,7 +121,7 @@ export async function chercherKbo(q, { delai = 5000 } = {}) {
 /** Suggestions pour un nom saisi : adresses de résiliation connues, puis sièges sociaux officiels. */
 export async function rechercher(q, pays = "fr") {
   q = String(q || "").replace(/[\u0000-\u001F]/g, "").trim().slice(0, 80);
-  if (q.length < 2) return [];
+  if (q.length < 2 || pays === "nl") return []; // Pays-Bas : pas d'annuaire gratuit, saisie manuelle
   const connues = pays === "fr" ? dansAnnuaire(q) : [];
   let sieges = [];
   try { sieges = pays === "be" ? await chercherKbo(q) : await chercherSieges(q); } catch (e) { console.error("annuaire", pays, e.message); }

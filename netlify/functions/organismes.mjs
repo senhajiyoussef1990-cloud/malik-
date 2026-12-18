@@ -4,7 +4,7 @@ import { rechercher } from "./_lib/annuaire.mjs";
 
 export default async (req) => {
   const url = new URL(req.url);
-  const pays = url.searchParams.get("pays") === "be" ? "be" : "fr";
+  const pays = ["be", "nl"].includes(url.searchParams.get("pays")) ? url.searchParams.get("pays") : "fr";
   const resultats = await rechercher(url.searchParams.get("q") || "", pays);
   return new Response(JSON.stringify({ resultats }), {
     headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=86400" },

@@ -117,6 +117,21 @@ await etape("les lettres belges existent en français et en néerlandais", async
   assert.equal(rediger(fr, valider(fr, remplir(fr)).donnees, "2026-12-18", { langue: "nl", ui: "nl" }).langue, "fr",
     "une lettre pour la France reste en français");
 });
+await etape("Pays-Bas : lettres en néerlandais, formules néerlandaises, pas d'annuaire", async () => {
+  const nl = MODELES.filter((m) => m.pays === "nl");
+  assert.ok(nl.length >= 9);
+  for (const m of nl) {
+    const l = rediger(m, valider(m, remplir(m)).donnees, "2026-12-18", { langue: "fr", ui: "fr" });
+    assert.equal(l.langue, "nl", `${m.id} : une lettre néerlandaise reste en néerlandais`);
+    assert.equal(l.envoi, "Aangetekend");
+    assert.equal(l.salutation, "Geachte heer, mevrouw,");
+  }
+  const { einddatumHuur } = await import("../netlify/functions/_lib/modeles_nl.mjs");
+  assert.deepEqual(einddatumHuur("2026-12-18"), { recu: "2026-12-21", fin: "2027-01-31" });
+  assert.equal(einddatumHuur("2026-12-18", "2027-03-31").fin, "2027-03-31", "date plus tardive choisie");
+  const { default: organismes } = await import("../netlify/functions/organismes.mjs");
+  assert.deepEqual((await (await organismes(get("/api/organismes?q=kpn&pays=nl"))).json()).resultats, []);
+});
 await etape("renon : préavis de 3 mois à partir du 1er du mois suivant", async () => {
   const { preavisBail } = await import("../netlify/functions/_lib/modeles_be.mjs");
   const p = preavisBail({ type_bail: "neuf", date_bail: "2024-06-01" }, "2026-12-18");

@@ -1,14 +1,16 @@
-// Registre des modèles de lettres (France et Belgique), validation et rédaction.
+// Registre des modèles de lettres (France, Belgique, Pays-Bas), validation et rédaction.
 // Fichier partagé par le serveur (aperçu, PDF) et par le script qui construit les pages du site.
-import { dateEn, FORMULES, lireDate, t } from "./base.mjs";
+import { dateEn, FORMULES, FORMULES_PAYS, lireDate, t } from "./base.mjs";
 import { MODELES_BE } from "./modeles_be.mjs";
 import { MODELES_FR } from "./modeles_fr.mjs";
+import { MODELES_NL } from "./modeles_nl.mjs";
 
 export { MAJ_JURIDIQUE, PAYS, LANGUES, PRIX_LETTRE, t, dateEn, dateFr } from "./base.mjs";
 
 export const MODELES = [
   ...MODELES_FR.map((m) => ({ ...m, pays: "fr", langues: ["fr"] })),
   ...MODELES_BE.map((m) => ({ ...m, pays: "be", langues: ["fr", "nl"] })),
+  ...MODELES_NL.map((m) => ({ ...m, pays: "nl", langues: ["nl"] })),
 ];
 export const PAR_ID = Object.fromEntries(MODELES.map((m) => [m.id, m]));
 export const modelesDu = (pays) => MODELES.filter((m) => m.pays === pays);
@@ -70,7 +72,7 @@ export function rediger(modele, d, aujourdhui = aujourdhuiParis(), options = {})
     u: (texte, vars) => t(ui, texte, vars),
     du: (iso) => dateEn(ui, iso),
   };
-  const f = FORMULES[langue];
+  const f = { ...FORMULES[langue], ...FORMULES_PAYS[modele.pays]?.[langue] };
   const nomComplet = [d.prenom, d.nom].filter(Boolean).join(" ");
   const civ = d.civilite && d.civilite !== "—" ? `${CIVILITE[langue]?.[d.civilite] || d.civilite} ` : "";
   const nettoyer = (l) => (l || []).filter(Boolean);
@@ -80,7 +82,7 @@ export function rediger(modele, d, aujourdhui = aujourdhuiParis(), options = {})
     expediteur: nettoyer([`${civ}${nomComplet}`, d.adresse, `${d.cp} ${d.ville}`.trim()]),
     destinataire: nettoyer([d.organisme, d.org_service, d.org_adresse, `${d.org_cp} ${d.org_ville}`.trim()]),
     lieuDate: f.lieuDate(d.lieu || d.ville || f.villeVide, dateEn(langue, ctx.date)),
-    envoi: modele.pays === "be" && langue === "fr" ? "Envoi recommandé" : f.envoi,
+    envoi: f.envoi,
     objet: modele.objet(d, ctx),
     // « Libellé : valeur » en français, « Label: value » en néerlandais
     references: nettoyer(modele.references?.(d, ctx))?.map((r) => (langue === "fr" ? r : r.replace(" : ", ": "))),

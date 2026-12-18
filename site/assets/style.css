@@ -189,3 +189,5 @@ legend { font-weight: 700; padding: 0 6px; }
 .seul-pays { display: block; font-style: normal; font-size: .75rem; color: var(--doux); margin-top: 2px; }
 @media (max-width: 700px) { .reglages { width: 100%; justify-content: space-between; padding-bottom: 8px; } }
 @media (max-width: 700px) { .reglages .choix-langue { width: auto; padding-bottom: 0; } .reglages { flex-wrap: nowrap; } .pays-btn { padding: 4px 8px; } }
+.carte-lettre.autre-pays { opacity: .55; }
+@media (max-width: 700px) { .choix-pays .nom-pays { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .choix-pays .pays-btn { font-size: 1.1rem; padding: 2px 8px; } }
