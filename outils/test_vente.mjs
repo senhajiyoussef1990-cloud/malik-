@@ -15,6 +15,15 @@ let prochainEtat = null; // { status, amount? } appliqué à la prochaine lectur
 globalThis.fetch = async (url, opts = {}) => {
   const u = String(url);
   const rep = (corps, status = 200) => new Response(JSON.stringify(corps), { status });
+  if (u.startsWith("https://recherche-entreprises.api.gouv.fr/search")) {
+    return rep({ results: [
+      { nom_complet: "SOCIETE FERMEE", etat_administratif: "C", siege: { code_postal: "75001", libelle_commune: "PARIS", libelle_voie: "X" } },
+      { nom_complet: "PETITE MAIF", etat_administratif: "A", categorie_entreprise: "PME",
+        siege: { numero_voie: "55", type_voie: "RUE", libelle_voie: "PAUL VAILLANT COUTURIER", code_postal: "62232", libelle_commune: "ANNEZIN" } },
+      { nom_complet: "MUTUELLE ASSURANCE INSTITUTEUR FRANCE (MAIF)", etat_administratif: "A", categorie_entreprise: "GE",
+        siege: { complement_adresse: "13 A 15", numero_voie: "13", type_voie: "AVENUE", libelle_voie: "DE LA REPUBLIQUE", code_postal: "79000", libelle_commune: "NIORT" } },
+    ] });
+  }
   assert.equal(opts.headers?.Authorization?.startsWith("Bearer "), true, "en-tête d'authentification");
   if (u === "https://api.sumup.com/v0.1/checkouts" && opts.method === "POST") {
     const b = JSON.parse(opts.body);
@@ -86,6 +95,20 @@ await etape("les champs obligatoires vides sont signalés, le texte est nettoyé
   const { donnees } = valider(m, { ...remplir(m), nom: "  Du\u0000pont \n  ", organisme: "x".repeat(500) });
   assert.equal(donnees.nom, "Dupont");
   assert.equal(donnees.organisme.length, 120);
+});
+
+console.log("Recherche du destinataire :");
+const { default: organismes } = await import("../netlify/functions/organismes.mjs");
+await etape("le nom suffit : adresse de résiliation connue, sinon siège social officiel", async () => {
+  const bouygues = (await (await organismes(get("/api/organismes?q=bbox"))).json()).resultats;
+  assert.equal(bouygues[0].nom, "Bouygues Telecom");
+  assert.equal(bouygues[0].source, "resiliation");
+  assert.equal(bouygues[0].cp, "60643");
+  const maif = (await (await organismes(get("/api/organismes?q=maif"))).json()).resultats;
+  assert.equal(maif.length, 2, "les sociétés fermées sont écartées");
+  assert.deepEqual(maif[0], { nom: "MUTUELLE ASSURANCE INSTITUTEUR FRANCE (MAIF)", service: "", adresse: "13 à 15 Avenue de la Republique",
+    cp: "79000", ville: "Niort", source: "siege" }, "grandes entreprises en premier, adresse lisible");
+  assert.deepEqual((await (await organismes(get("/api/organismes?q=a"))).json()).resultats, []);
 });
 
 console.log("Aperçu gratuit :");

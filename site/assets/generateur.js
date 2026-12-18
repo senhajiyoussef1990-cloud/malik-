@@ -91,6 +91,110 @@
   form.addEventListener("change", () => { conditions(); planifier(); });
   form.addEventListener("submit", (e) => e.preventDefault());
 
+  // --- recherche du destinataire : on tape le nom, l'adresse se remplit
+  const org = form.querySelector(".recherche-org");
+  const orgApi = (() => {
+    if (!org) return { verifier: () => {}, init: () => {} };
+    const champ = org.querySelector("input");
+    const liste = org.querySelector(".suggestions");
+    const carte = org.querySelector(".org-choisie");
+    const details = [...form.querySelectorAll("[data-detail]")];
+    const auto = org.dataset.annuaire === "auto";
+    const el = (n) => form.elements[n];
+    let resultats = [], actif = -1, choisi = false, minuterieOrg, requete = 0;
+
+    const manuel = document.createElement("button");
+    manuel.type = "button";
+    manuel.className = "lien";
+    manuel.textContent = "Je saisis l'adresse moi-même";
+    org.insertBefore(manuel, carte);
+
+    const montrerDetails = (oui) => { for (const d of details) d.hidden = !oui; manuel.hidden = oui || !auto; };
+    const fermerListe = () => { liste.hidden = true; champ.setAttribute("aria-expanded", "false"); actif = -1; };
+
+    function afficherCarte(source) {
+      const lignes = [el("org_service")?.value, el("org_adresse")?.value,
+        `${el("org_cp")?.value || ""} ${el("org_ville")?.value || ""}`.trim()].filter(Boolean);
+      const note = source === "resiliation"
+        ? "Adresse du service résiliation. Vérifiez-la sur votre facture ou votre contrat."
+        : source === "siege"
+          ? "Siège social officiel de l'entreprise. Si votre contrat ou votre facture indique une adresse de résiliation différente, utilisez plutôt celle-ci."
+          : "";
+      carte.innerHTML = `<div><b>📍 ${esc(champ.value)}</b><br>${lignes.map(esc).join("<br>")}</div>`
+        + (note ? `<p>${esc(note)}</p>` : "") + `<button type="button" class="lien">Modifier l'adresse</button>`;
+      carte.hidden = false;
+      manuel.hidden = true;
+      carte.querySelector("button").addEventListener("click", () => { carte.hidden = true; montrerDetails(true); el("org_adresse")?.focus(); });
+    }
+
+    function choisir(r) {
+      champ.value = r.nom;
+      for (const [k, v] of [["org_service", r.service], ["org_adresse", r.adresse], ["org_cp", r.cp], ["org_ville", r.ville]]) if (el(k)) el(k).value = v || "";
+      choisi = true;
+      fermerListe();
+      montrerDetails(false);
+      afficherCarte(r.source);
+      planifier();
+    }
+
+    function rendreListe() {
+      if (!resultats.length) { fermerListe(); return; }
+      liste.innerHTML = resultats.map((r, i) => `<li role="option" id="sug-${i}" class="${i === actif ? "actif" : ""}" aria-selected="${i === actif}">
+        <b>${esc(r.nom)}</b><span>${esc([r.service, r.adresse, `${r.cp} ${r.ville}`].filter(Boolean).join(", "))}</span>
+        <em class="${r.source}">${r.source === "resiliation" ? "adresse de résiliation" : "siège social"}</em></li>`).join("");
+      liste.hidden = false;
+      champ.setAttribute("aria-expanded", "true");
+      liste.querySelectorAll("li").forEach((li, i) => li.addEventListener("mousedown", (e) => { e.preventDefault(); choisir(resultats[i]); }));
+    }
+
+    async function chercher() {
+      const q = champ.value.trim();
+      const n = ++requete;
+      if (q.length < 2) { resultats = []; rendreListe(); return; }
+      try {
+        const r = await fetch(`/api/organismes?q=${encodeURIComponent(q)}`);
+        const res = await r.json();
+        if (n !== requete) return;
+        resultats = res.resultats || [];
+        actif = -1;
+        rendreListe();
+      } catch { /* recherche indisponible : saisie manuelle */ }
+    }
+
+    champ.addEventListener("input", () => {
+      if (choisi) { // le nom change : l'adresse précédente ne vaut plus
+        choisi = false;
+        carte.hidden = true;
+        for (const k of ["org_service", "org_adresse", "org_cp", "org_ville"]) if (el(k)) el(k).value = "";
+        montrerDetails(!auto);
+      }
+      clearTimeout(minuterieOrg);
+      minuterieOrg = setTimeout(chercher, 250);
+    });
+    champ.addEventListener("keydown", (e) => {
+      if (liste.hidden) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        actif = (actif + (e.key === "ArrowDown" ? 1 : -1) + resultats.length) % resultats.length;
+        rendreListe();
+        champ.setAttribute("aria-activedescendant", `sug-${actif}`);
+      } else if (e.key === "Enter" && actif >= 0) { e.preventDefault(); choisir(resultats[actif]); }
+      else if (e.key === "Escape") { e.stopPropagation(); fermerListe(); }
+    });
+    champ.addEventListener("blur", () => setTimeout(fermerListe, 150));
+    manuel.addEventListener("click", () => { fermerListe(); montrerDetails(true); el("org_adresse")?.focus(); });
+
+    return {
+      init() {
+        const rempli = el("org_cp")?.value && el("org_ville")?.value;
+        if (rempli && auto) { choisi = true; montrerDetails(false); afficherCarte(""); }
+        else montrerDetails(!auto || Boolean(rempli));
+      },
+      // avant l'achat : s'il manque l'adresse, on affiche les champs
+      verifier() { if (!(el("org_cp")?.value && el("org_ville")?.value) && champ.value.trim()) { carte.hidden = true; montrerDetails(true); } },
+    };
+  })();
+
   // --- achat
   const modale = document.createElement("div");
   modale.className = "modale";
@@ -119,6 +223,7 @@
     clearTimeout(minuterie);
     await apercu();
     if (derniereErreurs.length) {
+      orgApi.verifier();
       const premier = form.querySelector(":invalid") || form.querySelector("input,select,textarea");
       premier?.focus();
       manque.classList.add("secoue");
@@ -155,5 +260,6 @@
 
   restaurer();
   conditions();
+  orgApi.init();
   apercu();
 })();

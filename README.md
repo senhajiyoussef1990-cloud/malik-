@@ -10,6 +10,7 @@ Tout est automatique : vous n'intervenez pas, l'argent arrive sur votre compte S
 | Fichier | Rôle |
 |---|---|
 | `netlify/functions/_lib/modeles.mjs` | **Les 16 modèles de lettres** : champs du formulaire, texte, articles de loi, délais calculés, conseils. Le prix (`PRIX_LETTRE`) est défini ici aussi. |
+| `netlify/functions/_lib/annuaire.mjs` | **Recherche du destinataire** : le client tape le nom de la société, l'adresse se remplit. Adresses de résiliation connues (liste courte, à revérifier chaque année), sinon siège social officiel via l'annuaire des entreprises de l'État (recherche-entreprises.api.gouv.fr, gratuit, sans clé). |
 | `netlify/functions/_lib/pdf.mjs` | Met la lettre en page en PDF (A4, adresse placée pour enveloppe à fenêtre) |
 | `netlify/functions/` | `apercu` (aperçu flouté), `acheter`, `sumup-webhook`, `commande`, `telecharger`, `purge` (effacement quotidien des données) |
 | `outils/construire_site.mjs` | Crée toutes les pages du site (`site/`) à partir des modèles |

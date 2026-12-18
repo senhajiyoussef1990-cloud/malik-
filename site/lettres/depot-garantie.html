@@ -45,11 +45,11 @@
           <div class="champ"><label for="f-ville">Ville <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
         </fieldset>
         <fieldset><legend>Destinataire</legend>
-          <div class="champ"><label for="f-organisme">Propriétaire ou agence <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-organisme" name="organisme" maxlength="120" required><small>Nom du bailleur ou de l&#39;agence</small></div>
-          <div class="champ"><label for="f-org_service">Service (facultatif)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>Ex. : Service résiliation</small></div>
-          <div class="champ"><label for="f-org_adresse">Adresse <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120" required><small>Indiquée sur votre contrat ou vos factures</small></div>
-          <div class="champ"><label for="f-org_cp">Code postal <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
-          <div class="champ"><label for="f-org_ville">Ville <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
+          <div class="champ recherche-org" data-annuaire="manuel"><label for="f-organisme">Propriétaire ou agence <span class="requis" aria-hidden="true">*</span></label><input role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" type="text" id="f-organisme" name="organisme" maxlength="120" required><ul class="suggestions" role="listbox" hidden></ul><small>Nom du bailleur ou de l&#39;agence — pour une agence ou une société, choisissez-la dans la liste pour remplir l&#39;adresse.</small><div class="org-choisie" hidden></div></div>
+          <div class="champ" data-detail><label for="f-org_service">Service (facultatif)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>Ex. : Service résiliation</small></div>
+          <div class="champ" data-detail><label for="f-org_adresse">Adresse du destinataire</label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120"><small>Rue, ou boîte postale (TSA, BP, CS…)</small></div>
+          <div class="champ" data-detail><label for="f-org_cp">Code postal du destinataire <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
+          <div class="champ" data-detail><label for="f-org_ville">Ville du destinataire <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
         </fieldset>
         <fieldset><legend>Le logement</legend>
           <div class="champ"><label for="f-adresse_logement">Adresse du logement quitté <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-adresse_logement" name="adresse_logement" maxlength="120" required></div>

@@ -54,13 +54,15 @@ const EXPEDITEUR = [
   { id: "ville", label: "Ville", requis: true, groupe: "Vous" },
 ];
 
-const destinataire = (label, exemple) => [
-  { id: "organisme", label, requis: true, groupe: "Destinataire", aide: exemple },
-  { id: "org_service", label: "Service (facultatif)", groupe: "Destinataire", aide: "Ex. : Service résiliation" },
-  { id: "org_adresse", label: "Adresse", requis: true, groupe: "Destinataire",
-    aide: "Indiquée sur votre contrat ou vos factures" },
-  { id: "org_cp", label: "Code postal", requis: true, max: 10, groupe: "Destinataire" },
-  { id: "org_ville", label: "Ville", requis: true, groupe: "Destinataire" },
+// annuaire : "auto" = on cherche l'adresse à partir du nom ; "manuel" = particulier (propriétaire…),
+// la recherche reste proposée mais les champs d'adresse sont affichés d'emblée.
+const destinataire = (label, exemple, annuaire = "auto") => [
+  { id: "organisme", label, requis: true, groupe: "Destinataire", aide: exemple, annuaire },
+  { id: "org_service", label: "Service (facultatif)", groupe: "Destinataire", aide: "Ex. : Service résiliation", detail: true },
+  { id: "org_adresse", label: "Adresse du destinataire", groupe: "Destinataire",
+    aide: "Rue, ou boîte postale (TSA, BP, CS…)", detail: true },
+  { id: "org_cp", label: "Code postal du destinataire", requis: true, max: 10, groupe: "Destinataire", detail: true },
+  { id: "org_ville", label: "Ville du destinataire", requis: true, groupe: "Destinataire", detail: true },
 ];
 
 const FIN = [
@@ -507,7 +509,7 @@ export const MODELES = [
     destinataireLabel: "Propriétaire",
     champs: [
       ...EXPEDITEUR.map((c) => (c.id === "adresse" ? { ...c, aide: "Adresse du logement que vous quittez" } : c)),
-      ...destinataire("Propriétaire ou agence", "Nom du bailleur ou de l'agence qui gère le logement"),
+      ...destinataire("Propriétaire ou agence", "Nom du bailleur ou de l'agence qui gère le logement", "manuel"),
       { id: "type_bail", label: "Type de location", type: "select", groupe: "Votre location",
         options: opt(["vide", "Logement vide (non meublé)"], ["meuble", "Logement meublé"]) },
       { id: "date_bail", label: "Date de début du bail (facultatif)", type: "date", groupe: "Votre location" },
@@ -575,7 +577,7 @@ export const MODELES = [
     destinataireLabel: "Propriétaire",
     champs: [
       ...EXPEDITEUR.map((c) => (c.id === "adresse" ? { ...c, aide: "Votre NOUVELLE adresse" } : c)),
-      ...destinataire("Propriétaire ou agence", "Nom du bailleur ou de l'agence"),
+      ...destinataire("Propriétaire ou agence", "Nom du bailleur ou de l'agence", "manuel"),
       { id: "adresse_logement", label: "Adresse du logement quitté", requis: true, groupe: "Le logement" },
       { id: "date_cles", label: "Date de remise des clés", type: "date", requis: true, groupe: "Le logement" },
       { id: "montant", label: "Montant du dépôt de garantie (€)", requis: true, max: 12, groupe: "Le logement" },

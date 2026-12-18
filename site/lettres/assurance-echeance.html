@@ -45,11 +45,11 @@
           <div class="champ"><label for="f-ville">Ville <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-ville" name="ville" maxlength="120" required autocomplete="address-level2"></div>
         </fieldset>
         <fieldset><legend>Destinataire</legend>
-          <div class="champ"><label for="f-organisme">Assureur <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-organisme" name="organisme" maxlength="120" required><small>Nom de votre assureur</small></div>
-          <div class="champ"><label for="f-org_service">Service (facultatif)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>Ex. : Service résiliation</small></div>
-          <div class="champ"><label for="f-org_adresse">Adresse <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120" required><small>Indiquée sur votre contrat ou vos factures</small></div>
-          <div class="champ"><label for="f-org_cp">Code postal <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
-          <div class="champ"><label for="f-org_ville">Ville <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
+          <div class="champ recherche-org" data-annuaire="auto"><label for="f-organisme">Assureur <span class="requis" aria-hidden="true">*</span></label><input role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" type="text" id="f-organisme" name="organisme" maxlength="120" required><ul class="suggestions" role="listbox" hidden></ul><small>Tapez le nom puis choisissez dans la liste : l&#39;adresse se remplit toute seule.</small><div class="org-choisie" hidden></div></div>
+          <div class="champ" data-detail><label for="f-org_service">Service (facultatif)</label><input type="text" id="f-org_service" name="org_service" maxlength="120"><small>Ex. : Service résiliation</small></div>
+          <div class="champ" data-detail><label for="f-org_adresse">Adresse du destinataire</label><input type="text" id="f-org_adresse" name="org_adresse" maxlength="120"><small>Rue, ou boîte postale (TSA, BP, CS…)</small></div>
+          <div class="champ" data-detail><label for="f-org_cp">Code postal du destinataire <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_cp" name="org_cp" maxlength="10" required></div>
+          <div class="champ" data-detail><label for="f-org_ville">Ville du destinataire <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-org_ville" name="org_ville" maxlength="120" required></div>
         </fieldset>
         <fieldset><legend>Votre contrat</legend>
           <div class="champ"><label for="f-num_contrat">Numéro de contrat <span class="requis" aria-hidden="true">*</span></label><input type="text" id="f-num_contrat" name="num_contrat" maxlength="120" required></div>

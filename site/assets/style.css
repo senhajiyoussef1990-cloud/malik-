@@ -125,3 +125,18 @@ legend { font-weight: 700; padding: 0 6px; }
 .roue { display: inline-block; width: 16px; height: 16px; border: 3px solid var(--bord); border-top-color: var(--bleu); border-radius: 50%; animation: tourne 1s linear infinite; vertical-align: middle; }
 @keyframes tourne { to { transform: rotate(360deg); } }
 .texte h2 { font-size: 1.2rem; margin-top: 28px; }
+
+/* recherche du destinataire */
+.recherche-org { position: relative; }
+.suggestions { position: absolute; z-index: 20; left: 0; right: 0; top: 74px; margin: 0; padding: 4px; list-style: none; background: #fff; border: 1px solid var(--bord); border-radius: 10px; box-shadow: 0 12px 30px rgba(16, 24, 40, .15); max-height: 340px; overflow: auto; }
+.suggestions[hidden] { display: none; }
+.suggestions li { padding: 9px 10px; border-radius: 8px; cursor: pointer; display: grid; gap: 2px; font-size: .9rem; }
+.suggestions li span { color: var(--doux); font-size: .82rem; }
+.suggestions li em { font-style: normal; font-size: .72rem; font-weight: 700; justify-self: start; padding: 1px 8px; border-radius: 99px; background: #eef2f6; color: var(--doux); }
+.suggestions li em.resiliation { background: #dcfae6; color: var(--vert); }
+.suggestions li:hover, .suggestions li.actif { background: var(--clair); }
+.org-choisie { margin-top: 10px; background: var(--clair); border: 1px solid var(--bord); border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+.org-choisie[hidden] { display: none; }
+.org-choisie p { margin: 8px 0 4px; font-size: .8rem; color: var(--doux); }
+.lien { background: none; border: 0; padding: 0; margin-top: 6px; font: inherit; font-size: .85rem; color: var(--bleu); text-decoration: underline; cursor: pointer; }
+.lien[hidden] { display: none; }

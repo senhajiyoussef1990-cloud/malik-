@@ -144,7 +144,8 @@ ecrire("index.html", gabarit({
 
 function champHtml(c) {
   const id = `f-${c.id}`;
-  const si = c.si ? ` data-si="${c.si.champ}" data-si-valeurs="${esc(c.si.valeurs.join("|"))}"` : "";
+  const si = (c.si ? ` data-si="${c.si.champ}" data-si-valeurs="${esc(c.si.valeurs.join("|"))}"` : "")
+    + (c.detail ? " data-detail" : "");
   const req = c.requis ? " required" : "";
   const aide = c.aide ? `<small>${esc(c.aide)}</small>` : "";
   const etoile = c.requis ? ' <span class="requis" aria-hidden="true">*</span>' : "";
@@ -160,6 +161,15 @@ function champHtml(c) {
   } else {
     const ac = { prenom: "given-name", nom: "family-name", adresse: "street-address", cp: "postal-code", ville: "address-level2" }[c.id];
     input = `<input type="${type === "date" ? "date" : "text"}" id="${id}" name="${c.id}" maxlength="${c.max || 120}"${req}${ac ? ` autocomplete="${ac}"` : ""}>`;
+  }
+  if (c.annuaire) {
+    const conseil = c.annuaire === "auto"
+      ? "Tapez le nom puis choisissez dans la liste : l'adresse se remplit toute seule."
+      : `${c.aide} — pour une agence ou une société, choisissez-la dans la liste pour remplir l'adresse.`;
+    return `<div class="champ recherche-org" data-annuaire="${c.annuaire}"><label for="${id}">${esc(c.label)}${etoile}</label>`
+      + input.replace("<input ", '<input role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" ')
+      + `<ul class="suggestions" role="listbox" hidden></ul><small>${esc(conseil)}</small>`
+      + `<div class="org-choisie" hidden></div></div>`;
   }
   return `<div class="champ"${si}><label for="${id}">${esc(c.label)}${etoile}</label>${input}${aide}</div>`;
 }
