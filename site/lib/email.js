@@ -7,7 +7,7 @@ const M = {
     head: "VOTRE RÉSULTAT", iq: "QI estimé", better: (p) => `Vous faites mieux que <b>${p} %</b> de la population.`,
     betterText: (p) => `Vous faites mieux que ${p} % de la population.`,
     cta: "Défier un ami", subject: (iq) => `Votre résultat au test de QI : ${iq}`, textIq: "Votre QI estimé :",
-    foot: "Score indicatif, à visée de divertissement : il ne remplace pas une évaluation par un·e psychologue.<br>Paiement unique de 1 €, sans abonnement. Vous ne serez plus débité·e.",
+    foot: "Score indicatif, à visée de divertissement : il ne remplace pas une évaluation par un·e psychologue.<br>Paiement unique de 0,99 €, sans abonnement. Vous ne serez plus débité·e.",
   },
   nl: {
     cats: ["Matrices", "Getallenreeksen", "Verbale logica"],
@@ -15,7 +15,7 @@ const M = {
     head: "JE RESULTAAT", iq: "Geschat IQ", better: (p) => `Je doet het beter dan <b>${p} %</b> van de bevolking.`,
     betterText: (p) => `Je doet het beter dan ${p} % van de bevolking.`,
     cta: "Daag een vriend uit", subject: (iq) => `Je resultaat van de IQ-test: ${iq}`, textIq: "Je geschatte IQ:",
-    foot: "Indicatieve score, bedoeld als ontspanning: dit vervangt geen evaluatie door een psycholoog.<br>Eenmalige betaling van 1 €, geen abonnement. Er wordt niets meer afgeschreven.",
+    foot: "Indicatieve score, bedoeld als ontspanning: dit vervangt geen evaluatie door een psycholoog.<br>Eenmalige betaling van € 0,99, geen abonnement. Er wordt niets meer afgeschreven.",
   },
   en: {
     cats: ["Matrices", "Number series", "Verbal logic"],
@@ -23,7 +23,7 @@ const M = {
     head: "YOUR RESULT", iq: "Estimated IQ", better: (p) => `You did better than <b>${p}%</b> of the population.`,
     betterText: (p) => `You did better than ${p}% of the population.`,
     cta: "Challenge a friend", subject: (iq) => `Your IQ test result: ${iq}`, textIq: "Your estimated IQ:",
-    foot: "Indicative score, for entertainment purposes: it does not replace an assessment by a psychologist.<br>One-time payment of €1, no subscription. You will not be charged again.",
+    foot: "Indicative score, for entertainment purposes: it does not replace an assessment by a psychologist.<br>One-time payment of €0.99, no subscription. You will not be charged again.",
   },
 };
 
@@ -49,7 +49,7 @@ const B = {
     same: (a) => `Votre cerveau a à peu près votre âge (${a} ans).`,
     digits: "chiffres", approx: (a) => `≈ ${a} ans`, cta: "Défier un ami", textAge: "Votre âge cérébral estimé :",
     subject: (b) => `Votre âge cérébral : ${b} ans`,
-    foot: "Estimation ludique à partir de vos performances : elle ne remplace pas un avis médical.<br>Paiement unique de 1 €, sans abonnement. Vous ne serez plus débité·e.",
+    foot: "Estimation ludique à partir de vos performances : elle ne remplace pas un avis médical.<br>Paiement unique de 0,99 €, sans abonnement. Vous ne serez plus débité·e.",
   },
   nl: {
     tests: ["Reflexen", "Geheugen", "Aandacht", "Snelheid"], unit: "jaar", head: "JE HERSENLEEFTIJD", label: "Geschatte hersenleeftijd",
@@ -58,7 +58,7 @@ const B = {
     same: (a) => `Je brein is ongeveer even oud als jij (${a} jaar).`,
     digits: "cijfers", approx: (a) => `≈ ${a} jaar`, cta: "Daag een vriend uit", textAge: "Je geschatte hersenleeftijd:",
     subject: (b) => `Je hersenleeftijd: ${b} jaar`,
-    foot: "Speelse schatting op basis van je prestaties: dit vervangt geen medisch advies.<br>Eenmalige betaling van 1 €, geen abonnement. Er wordt niets meer afgeschreven.",
+    foot: "Speelse schatting op basis van je prestaties: dit vervangt geen medisch advies.<br>Eenmalige betaling van € 0,99, geen abonnement. Er wordt niets meer afgeschreven.",
   },
   en: {
     tests: ["Reflexes", "Memory", "Attention", "Speed"], unit: "years", head: "YOUR BRAIN AGE", label: "Estimated brain age",
@@ -67,7 +67,7 @@ const B = {
     same: (a) => `Your brain is about your age (${a}).`,
     digits: "digits", approx: (a) => `≈ ${a} years`, cta: "Challenge a friend", textAge: "Your estimated brain age:",
     subject: (b) => `Your brain age: ${b} years`,
-    foot: "A playful estimate based on your performance: it does not replace medical advice.<br>One-time payment of €1, no subscription. You will not be charged again.",
+    foot: "A playful estimate based on your performance: it does not replace medical advice.<br>One-time payment of €0.99, no subscription. You will not be charged again.",
   },
 };
 export const BRAIN_SLUG = { fr: "age-cerebral", nl: "hersenleeftijd", en: "brain-age" };

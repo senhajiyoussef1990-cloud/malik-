@@ -1,4 +1,4 @@
-// Paiement SumUp (1 €) + envoi du résultat par e-mail.
+// Paiement SumUp (0,99 €) + envoi du résultat par e-mail.
 // Variables d'environnement Netlify :
 //   SUMUP_API_KEY        sk_live_... (SumUp → Développeurs → Clés API)
 //   SUMUP_MERCHANT_CODE  ex. "MXXXXXXX" (code marchand, visible dans le profil SumUp)
@@ -13,7 +13,7 @@ import { parseRef, sendResultEmail, BRAIN_SLUG } from "../../lib/email.js";
 import { noter } from "../../lib/stats.mjs";
 
 const API = "https://api.sumup.com/v0.1/checkouts";
-const PRICE = 1.0;
+const PRICE = 0.99;
 const SEP = " – ";
 const auth = () => ({ Authorization: `Bearer ${process.env.SUMUP_API_KEY}`, "Content-Type": "application/json" });
 const json = (data, status = 200) => Response.json(data, { status });

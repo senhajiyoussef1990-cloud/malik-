@@ -8,13 +8,13 @@ Parcours : accueil → genre → âge → consignes → 20 questions chronométr
 - `app.js` : navigation, minuteur, calcul du score, partage.
 - `style.css` : thème.
 
-## Paiement : 1 € pour voir le résultat (SumUp, paiement unique, sans abonnement)
+## Paiement : 0,99 € pour voir le résultat (SumUp, paiement unique, sans abonnement)
 
-À la fin du test, le score est flouté. La personne saisit son e-mail, puis paie 1 € par carte
+À la fin du test, le score est flouté. La personne saisit son e-mail, puis paie 0,99 € par carte
 dans le formulaire SumUp affiché directement sur la page. Frais SumUp en ligne : 2,5 %, sans frais fixes.
 
 Après le paiement, `netlify/functions/sumup.js` vérifie auprès de SumUp que le paiement est bien
-de 1 € et payé, puis envoie le résultat par e-mail via **Resend** (`lib/email.js`).
+de 0,99 € et payé, puis envoie le résultat par e-mail via **Resend** (`lib/email.js`).
 SumUp prévient aussi le site tout seul : l'e-mail part même si la personne ferme la page.
 Un seul e-mail par paiement.
 

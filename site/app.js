@@ -249,7 +249,7 @@
     showPaywall(res);
   }
 
-  // ---------- Paiement unique (1 €) via SumUp ----------
+  // ---------- Paiement unique (0,99 €) via SumUp ----------
   const STORE_KEY = "cortexa_result"; // nom gardé pour retrouver les résultats déjà enregistrés
   const PAY = window.CORTEXA_PAYMENT || {};
   const SUMUP_SDK = "https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js";
@@ -301,7 +301,7 @@
         checkoutId: id,
         locale: SUMUP_LOCALE[lang],
         currency: "EUR",
-        amount: "1.00",
+        amount: "0.99",
         onResponse: async (type) => {
           if (type === "success") return confirmPayment(res, id);
           if (type === "error" || type === "fail") setPayMsg("pay.failed");

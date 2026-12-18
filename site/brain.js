@@ -1,4 +1,4 @@
-// Test d'âge cérébral : 4 épreuves (réflexes, mémoire, attention, rapidité), paiement unique de 1 €.
+// Test d'âge cérébral : 4 épreuves (réflexes, mémoire, attention, rapidité), paiement unique de 0,99 €.
 (() => {
   const $ = (id) => document.getElementById(id);
   const store = {
@@ -315,7 +315,7 @@
     setTimeout(() => showPaywall(res), 2900);
   }
 
-  // ---------- Paiement unique (1 €) via SumUp ----------
+  // ---------- Paiement unique (0,99 €) via SumUp ----------
   const PAY = window.CORTEXA_PAYMENT || {};
   const SUMUP_SDK = "https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js";
   function setPayMsg(key) { state.payMsg = key; $("payMsg").textContent = key ? t(key) : ""; }
@@ -353,7 +353,7 @@
       $("payForm").hidden = true;
       setPayMsg("");
       window.SumUpCard.mount({
-        id: "sumup-card", checkoutId: id, locale: SUMUP_LOCALE[lang], currency: "EUR", amount: "1.00",
+        id: "sumup-card", checkoutId: id, locale: SUMUP_LOCALE[lang], currency: "EUR", amount: "0.99",
         onResponse: async (type) => {
           if (type === "success") return confirmPayment(res, id);
           if (type === "error" || type === "fail") setPayMsg("pay.failed");
