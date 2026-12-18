@@ -1,0 +1,4 @@
+# Les PDF payants ne doivent PAS être publiés (dépôt public) :
+# ils se régénèrent avec  python3 outils/generer_planners.py
+produits/pdf/
+__pycache__/
