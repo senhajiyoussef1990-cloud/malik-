@@ -8,9 +8,11 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
-  LANGUES, MAJ_JURIDIQUE, MARQUE, MODELES, modelesDu, PAYS, PRIX_ENVOI_EMAIL, PRIX_LETTRE, t,
+  LANGUES, MAJ_JURIDIQUE, MARQUE, MODELES, modelesDu, PAR_ID, PAYS, PRIX_ENVOI_EMAIL, PRIX_LETTRE, rediger, t, valider,
 } from "../netlify/functions/_lib/modeles.mjs";
 import { ENTREPRISES } from "../netlify/functions/_lib/entreprises.mjs";
+import { lettreEnPdf } from "../netlify/functions/_lib/pdf.mjs";
+import { degrees, PDFDocument, rgb, StandardFonts } from "pdf-lib";
 
 const ICI = dirname(fileURLToPath(import.meta.url));
 const RACINE = join(ICI, "..", "site");
@@ -112,6 +114,13 @@ function gabarit({ c, titre, description, corps, chemin, alternatives, pays = nu
   ${hreflang}
   <meta property="og:title" content="${esc(titre)}">
   <meta property="og:description" content="${esc(description)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="${esc(MARQUE)}">
+  <meta property="og:image" content="${SITE_URL}/assets/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  ${noindex ? "" : `<meta property="og:url" content="${SITE_URL}${chemin}">`}
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23d1281f'/><rect x='20' y='41' width='60' height='18' fill='white'/></svg>">
   <link rel="preload" href="/assets/polices/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css">
@@ -137,6 +146,7 @@ ${corps}
 <footer class="pied">
   <div class="conteneur">
     <div>© <span id="annee"></span> ${esc(MARQUE)} — ${esc(T("modèles de lettres mis à jour en {date}.", { date: mois(c.langue) }))}
+      <br><small>${esc(T("{marque} est un service de {societe}, BCE {bce}, {adresse}.", { marque: MARQUE, societe: EDITEUR.nom, bce: EDITEUR.bce, adresse: EDITEUR.adresse }))} <a href="mailto:${EDITEUR.email}">${EDITEUR.email}</a></small>
       <br><small>${esc(T("Service indépendant de rédaction de lettres. Nous ne sommes affiliés à aucun des organismes cités et ne fournissons pas de conseil juridique."))}</small></div>
     <div class="liens-pied">
       <a href="${A}mentions-legales.html">${esc(T("Mentions légales"))}</a>
@@ -453,6 +463,7 @@ function pageLettre(c, m, e = null) {
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">${esc(T("Obtenir ma lettre complète — {prix}", { prix: P }))}</button>
         <p class="petit">${esc(T("PDF prêt à imprimer · paiement sécurisé par carte · sans abonnement"))}</p>
+        <p class="petit"><a href="/assets/exemples/exemple-${c.pays}.pdf" target="_blank" rel="noopener">${esc(T("Voir un exemple de lettre complète (PDF)"))}</a></p>
         ${m.email ? `<p class="petit"><button type="button" class="option-email">${esc(T("Ou envoyée pour vous par e-mail à l'entreprise, avec preuve d'envoi : {prix}", { prix: PE }))}</button></p>` : ""}
       </div>
     </aside>
@@ -547,6 +558,47 @@ ecrire("404.html", gabarit({
   c: { langue: "fr" }, titre: `Page introuvable — ${MARQUE}`, description: "404", chemin: "/404.html", noindex: true,
   corps: `<section class="section"><div class="etroit"><h1>Page introuvable · Pagina niet gevonden · Page not found</h1><p><a class="btn" href="/">Accueil · Home</a></p></div></section>`,
 }));
+
+// ---------------------------------------------------------------- exemples de lettre complète (un par pays)
+// Données fictives, filigrane « EXEMPLE » : le visiteur voit la qualité de la lettre finale.
+const EXEMPLES = {
+  fr: { modele: "box-internet", entreprise: "free-box", ville: "Lyon", cp: "69003", adresse: "12 rue des Exemples",
+    lieu: "Lyon", textes: { engagement: "" } },
+  be: { modele: "be-telecom", entreprise: "proximus", ville: "Namur", cp: "5000", adresse: "Rue de l'Exemple 12" , lieu: "Namur", textes: {} },
+  nl: { modele: "nl-telecom", entreprise: "kpn", ville: "Utrecht", cp: "3511 AB", adresse: "Voorbeeldstraat 12", lieu: "Utrecht", textes: {} },
+};
+async function exemples() {
+  for (const [pays, x] of Object.entries(EXEMPLES)) {
+    const m = PAR_ID[x.modele];
+    const e = ENTREPRISES.find((y) => y.id === x.entreprise);
+    const brut = {};
+    for (const ch of m.champs) {
+      if (ch.type === "select") brut[ch.id] = ch.options.find((o) => o.v)?.v ?? "";
+      else if (ch.type === "checkbox") brut[ch.id] = false;
+    }
+    Object.assign(brut, {
+      civilite: brut.civilite, prenom: pays === "nl" ? "Sanne" : "Marie", nom: pays === "nl" ? "de Vries" : "Exemple",
+      adresse: x.adresse, cp: x.cp, ville: x.ville, organisme: e.nom, org_service: e.service, org_adresse: e.adresse,
+      org_cp: e.cp, org_ville: e.ville, num_client: "123456789", num_ligne: "", lieu: x.lieu, date: "2026-12-01", date_debut: "2024-03-01",
+      ...x.textes,
+    });
+    const { donnees, erreurs } = valider(m, brut);
+    if (erreurs.length) throw new Error(`exemple ${pays} : ${erreurs.join(", ")}`);
+    const lettre = rediger(m, donnees, "2026-12-01");
+    const doc = await PDFDocument.load(await lettreEnPdf(lettre, `${MARQUE} — exemple`));
+    const police = await doc.embedFont(StandardFonts.HelveticaBold);
+    for (const page of doc.getPages()) {
+      page.drawText(pays === "nl" ? "VOORBEELD" : "EXEMPLE", { x: 120, y: 260, size: 90, font: police, color: rgb(0.82, 0.16, 0.12), opacity: 0.13, rotate: degrees(40) });
+    }
+    const fixe = new Date(`${MAJ_JURIDIQUE}-01T00:00:00Z`);
+    doc.setCreationDate(fixe);
+    doc.setModificationDate(fixe);
+    const chemin = join(RACINE, "assets", "exemples", `exemple-${pays}.pdf`);
+    mkdirSync(dirname(chemin), { recursive: true });
+    writeFileSync(chemin, await doc.save());
+  }
+}
+await exemples();
 
 const jour = new Date().toISOString().slice(0, 10);
 ecrire("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>

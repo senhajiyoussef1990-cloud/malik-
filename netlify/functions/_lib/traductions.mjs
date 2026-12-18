@@ -748,6 +748,8 @@ const D = {
   "Lettre déjà remplie pour ces entreprises": ["Brief al ingevuld voor deze bedrijven","Letter already filled in for these companies"],
   "Autre entreprise : lettre à compléter": ["Ander bedrijf: brief om zelf in te vullen","Another company: letter to fill in yourself"],
   "{nom} : lettre de résiliation prête en 2 minutes": ["{nom} opzeggen: brief klaar in 2 minuten","Cancel {nom}: letter ready in 2 minutes"],
+  "Voir un exemple de lettre complète (PDF)": ["Bekijk een voorbeeld van een volledige brief (pdf)","See an example of a complete letter (PDF)"],
+  "{marque} est un service de {societe}, BCE {bce}, {adresse}.": ["{marque} is een dienst van {societe}, KBO {bce}, {adresse}.","{marque} is a service of {societe}, company no. {bce}, {adresse}."],
 };
 
 export const TRADUCTIONS = { nl: {}, en: {} };
