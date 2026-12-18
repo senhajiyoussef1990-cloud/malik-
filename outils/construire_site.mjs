@@ -224,6 +224,8 @@ function faqGenerale(lg) {
   const T = (s, v) => t(lg, s, v);
   return [
     [T("Combien ça coûte ?"), T("L'aperçu est gratuit. Pour télécharger votre lettre complète en PDF, prête à imprimer, c'est {prix}, payés une seule fois. Pas d'abonnement, rien d'autre à payer.", { prix: prix(lg) })],
+    [T("Est-ce un abonnement ?"), T("Non. Vous payez une seule fois, {prix} ou {prixEmail} selon l'option choisie, et c'est tout. Nous n'enregistrons pas votre carte bancaire : nous ne pouvons rien prélever d'autre, ni maintenant ni plus tard.", { prix: prix(lg), prixEmail: prix(lg, PRIX_ENVOI_EMAIL) })],
+    [T("Puis-je résilier gratuitement moi-même ?"), T("Oui. Vous pouvez écrire vous-même à l'entreprise, ou résilier depuis votre espace client quand elle le permet. En Belgique, si vous changez d'opérateur internet ou télé, Easy Switch permet au nouvel opérateur de résilier l'ancien contrat pour vous, gratuitement. StopContract vous fait gagner du temps : une lettre complète qui cite les bons textes de loi, l'adresse de l'entreprise trouvée pour vous, et si vous le souhaitez l'envoi par e-mail avec preuve d'envoi.")],
     [T("Puis-je remplir le formulaire avec ma facture ?"), T("Oui : prenez en photo une facture ou votre contrat (ou envoyez le PDF). Notre assistant lit vos nom, adresse, numéro de client et les coordonnées de l'entreprise, et remplit le formulaire. Vous vérifiez avant de continuer. Le document n'est pas conservé.")],
     [T("Pouvez-vous envoyer la lettre pour moi ?"), T("Oui, pour la plupart des lettres : pour {prix}, nous l'envoyons par e-mail à l'entreprise, en votre nom, et vous recevez aussitôt la preuve d'envoi et le PDF. Pour les lettres qui doivent légalement partir en recommandé (préavis de location, par exemple), seul le téléchargement est proposé.", { prix: prix(lg, PRIX_ENVOI_EMAIL) })],
     [T("Pour quels pays ?"), T("La Belgique, la France et les Pays-Bas. Vous choisissez le pays en préparant votre lettre, et vous pouvez le changer à tout moment en haut à droite : la lettre suit alors la loi de ce pays.")],
@@ -322,6 +324,7 @@ function accueil(lg) {
     <div>
       <h1>${esc(T("Préparez votre lettre de résiliation en ligne. On l'envoie pour vous."))}</h1>
       <p>${esc(T("Abonnement, assurance, logement, achat : choisissez votre lettre ci-dessous et remplissez quelques champs. Téléchargez-la en PDF pour {prix}, ou nous l'envoyons par e-mail à l'entreprise, avec preuve d'envoi, pour {prixEmail}.", { prix: P, prixEmail: prix(lg, PRIX_ENVOI_EMAIL) }))}</p>
+      <p class="sans-abo">${esc(T("Paiement unique. Aucun abonnement, aucune carte enregistrée."))}</p>
       <form class="recherche" role="search" onsubmit="return false">
         <label for="q" class="visuel-cache">${esc(T("Rechercher une lettre ou une entreprise"))}</label>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
@@ -455,6 +458,9 @@ function pageLettre(c, m, e = null) {
     ? [T("Comment envoyer ma lettre ?"), T("Imprimez-la, signez-la et envoyez-la par envoi recommandé. Gardez la preuve de dépôt.")]
     : [T("Comment envoyer ma lettre ?"), T("Imprimez-la, signez-la, et envoyez-la en recommandé avec avis de réception. Le délai commence en général à la date de réception par le destinataire : gardez précieusement l'avis de réception.")];
   const faq = [...m.page.conseils.map(([q, r]) => [T(q), T(r)]), envoi, parEmail,
+    [T("Est-ce un abonnement ?"), m.email
+      ? T("Non. Vous payez une seule fois, {prix} ou {prixEmail} selon l'option choisie, et c'est tout. Nous n'enregistrons pas votre carte bancaire : nous ne pouvons rien prélever d'autre, ni maintenant ni plus tard.", { prix: P, prixEmail: PE })
+      : T("Non. Vous payez une seule fois {prix}, et c'est tout. Nous n'enregistrons pas votre carte bancaire : nous ne pouvons rien prélever d'autre, ni maintenant ni plus tard.", { prix: P })],
     [T("Quelle adresse utiliser ?"), c.pays === "nl"
       ? T("Indiquez l'adresse qui figure sur votre contrat ou vos factures : c'est souvent une adresse « Postbus » réservée au service clients.")
       : T("Le site propose l'adresse de la société dès que vous tapez son nom. Si votre contrat ou vos factures indiquent une adresse précise pour les résiliations, utilisez plutôt celle-là.")]];
@@ -505,7 +511,8 @@ function pageLettre(c, m, e = null) {
       <div class="achat">
         <p class="manque"></p>
         <button class="btn btn-achat" type="button">${esc(T("Obtenir ma lettre complète — {prix}", { prix: P }))}</button>
-        <p class="petit">${esc(T("PDF prêt à imprimer · paiement sécurisé par carte · sans abonnement"))}</p>
+        <p class="sans-abo">${esc(T("Paiement unique. Aucun abonnement, aucune carte enregistrée."))}</p>
+        <p class="petit">${esc(T("PDF prêt à imprimer · paiement sécurisé par carte"))}</p>
         ${m.email ? `<button type="button" class="option-email"><b>${esc(T("On l'envoie pour vous par e-mail — {prix}", { prix: PE }))}</b><span>${esc(T("Envoi à l'entreprise en votre nom, avec preuve d'envoi"))}</span></button>` : ""}
         <p class="petit"><a href="/assets/exemples/exemple-${c.pays}.pdf" target="_blank" rel="noopener">${esc(T("Voir un exemple de lettre complète (PDF)"))}</a></p>
       </div>

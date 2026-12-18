@@ -294,3 +294,8 @@ input[type=radio], input[type=checkbox] { accent-color: var(--rouge); }
 .infos-legales summary { cursor: pointer; color: #fff; font-size: .85rem; width: fit-content; }
 .infos-legales summary:hover { color: #ff8a80; }
 .infos-legales small { display: block; margin-top: 6px; max-width: 760px; }
+/* rassurer : pas d'abonnement caché */
+.sans-abo { font-weight: 700; }
+.heros p.sans-abo { margin-top: 12px; font-size: 1.05rem; display: inline-flex; align-items: center; gap: 8px; background: #fff; color: var(--encre); padding: 6px 12px; border-radius: var(--rayon); }
+.heros p.sans-abo::before, .achat .sans-abo::before { content: ""; width: 7px; height: 12px; border: solid var(--vert); border-width: 0 3px 3px 0; transform: rotate(45deg); margin: -3px 4px 0 2px; display: inline-block; }
+.achat .sans-abo { color: var(--vert); margin: 10px 0 2px; font-size: .95rem; }
