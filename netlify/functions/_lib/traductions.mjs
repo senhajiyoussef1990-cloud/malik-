@@ -737,6 +737,8 @@ const D = {
   "Adresse lue sur votre facture. Vérifiez-la.": ["Adres gelezen op je factuur. Controleer het.", "Address read from your invoice. Please check it."],
   "Lecture de votre facture…": ["Je factuur wordt ingelezen…", "Reading your invoice…"],
   "{n} champs remplis à partir de votre document. Vérifiez-les (surlignés en jaune) et complétez le reste.": ["{n} velden ingevuld op basis van je document. Controleer ze (geel gemarkeerd) en vul de rest aan.", "{n} fields filled in from your document. Check them (highlighted in yellow) and complete the rest."],
+  "Préparez votre lettre de résiliation en ligne. On l'envoie pour vous.": ["Maak je opzegbrief online. Wij versturen hem voor je.","Write your cancellation letter online. We send it for you."],
+  "Abonnement, assurance, logement, achat : choisissez votre lettre ci-dessous et remplissez quelques champs. Téléchargez-la en PDF pour {prix}, ou nous l'envoyons par e-mail à l'entreprise, avec preuve d'envoi, pour {prixEmail}.": ["Abonnement, verzekering, huur, aankoop: kies hieronder je brief en vul een paar velden in. Download hem als pdf voor {prix}, of wij mailen hem naar het bedrijf, met verzendbewijs, voor {prixEmail}.","Subscription, insurance, housing, purchase: choose your letter below and fill in a few fields. Download it as a PDF for {prix}, or we email it to the company, with proof of sending, for {prixEmail}."],
 };
 
 export const TRADUCTIONS = { nl: {}, en: {} };

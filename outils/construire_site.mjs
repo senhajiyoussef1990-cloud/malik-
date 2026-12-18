@@ -232,7 +232,6 @@ function accueil(lg) {
         return `
       <a class="carte-lettre" href="${liens[defaut] || liens[seul[0]]}" ${Object.entries(liens).map(([p, u]) => `data-${p}="${u}"`).join(" ")}>
         <span><b>${esc(T(s.court))}</b><small>${esc(T(s.desc))}</small>${dispo}</span>
-        <span class="fleche" aria-hidden="true">→</span>
       </a>`;
       }).join("")}
     </div>
@@ -271,16 +270,18 @@ function accueil(lg) {
 <section class="heros">
   <div class="conteneur heros-grille">
     <div>
-      <h1>${esc(T("Quelle lettre voulez-vous envoyer ?"))}</h1>
-      <p>${esc(T("Choisissez le service à résilier : nous trouvons l'adresse de la société et rédigeons une lettre claire, avec les bons articles de loi et les bons délais. Aperçu gratuit, lettre complète pour {prix}.", { prix: P }))}</p>
-      <ul class="garanties"><li>${esc(T("Belgique, France et Pays-Bas"))}</li><li>${esc(T("Textes de loi à jour"))}</li><li>${esc(T("Adresse trouvée automatiquement"))}</li><li>${esc(T("Données effacées après 30 jours"))}</li></ul>
+      <h1>${esc(T("Préparez votre lettre de résiliation en ligne. On l'envoie pour vous."))}</h1>
+      <p>${esc(T("Abonnement, assurance, logement, achat : choisissez votre lettre ci-dessous et remplissez quelques champs. Téléchargez-la en PDF pour {prix}, ou nous l'envoyons par e-mail à l'entreprise, avec preuve d'envoi, pour {prixEmail}.", { prix: P, prixEmail: prix(lg, PRIX_ENVOI_EMAIL) }))}</p>
     </div>
     ${ILLUSTRATION}
   </div>
 </section>
-<section class="section liste-lettres" id="lettres">
+<section class="liste-lettres" id="lettres">
   <div class="conteneur">
-    ${cartes}
+    <h2>${esc(T("Quelle lettre voulez-vous envoyer ?"))}</h2>
+    <div class="colonnes-lettres">${cartes}
+    </div>
+    <ul class="garanties"><li>${esc(T("Belgique, France et Pays-Bas"))}</li><li>${esc(T("Textes de loi à jour"))}</li><li>${esc(T("Adresse trouvée automatiquement"))}</li><li>${esc(T("Données effacées après 30 jours"))}</li></ul>
   </div>
 </section>
 <section class="section nuit" id="comment">
