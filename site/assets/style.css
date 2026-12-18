@@ -112,6 +112,7 @@ legend { font-weight: 700; padding: 0 6px; }
 .modale-boite { position: relative; background: #fff; border-radius: 16px; padding: 28px; max-width: 460px; width: 100%; }
 .modale-boite h2 { margin: 0 0 8px; font-size: 1.35rem; }
 .modale-boite > label { display: block; font-weight: 600; margin: 14px 0 4px; }
+.modale-boite > .modale-accord { font-weight: 400; }
 .modale-accord { display: flex; gap: 10px; align-items: flex-start; font-size: .88rem; margin: 16px 0 8px; }
 .modale-accord input { margin-top: 4px; }
 .modale-erreur { color: #c01048; min-height: 1.2em; font-size: .9rem; margin: 4px 0 10px; }
