@@ -12,12 +12,12 @@ export const MARQUE = "Ma Lettre Prête";
 const SITE_URL = process.env.SITE_URL || "https://ma-lettre-prete.netlify.app";
 // ⚠️ À COMPLÉTER avant d'ouvrir le site (obligatoire en France)
 const EDITEUR = {
-  nom: "[Votre nom et prénom]",
-  statut: "[Indépendant — numéro d'entreprise (BCE) : à compléter]",
-  adresse: "[Votre adresse postale, Belgique]",
+  nom: "[Nom de la société] SRL",
+  statut: "Numéro d'entreprise (BCE) : [BE 0xxx.xxx.xxx] — RPM [ville du tribunal de l'entreprise]",
+  adresse: "Siège : [adresse du siège social, Belgique]",
   email: "[votre adresse e-mail de contact]",
-  // À faire confirmer par votre comptable (franchise de TVA belge, OSS au-delà de 10 000 €/an de ventes UE)
-  tva: "[Mention TVA à compléter — ex. « Régime de la franchise des petites entreprises » ou n° de TVA BE…]",
+  // Prix affichés TVA comprise. Mention à faire confirmer par votre comptable.
+  tva: "TVA : [BE 0xxx.xxx.xxx] — prix TVA comprise",
 };
 // ----------------------------------------------------------------
 
