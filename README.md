@@ -31,8 +31,8 @@ une fois par an (la date de mise à jour est `MAJ_JURIDIQUE` dans `modeles.mjs`)
 
 ## Mise en route
 
-1. **Nom et mentions légales** : dans `outils/construire_site.mjs`, complétez `EDITEUR` (nom, SIRET,
-   adresse, e-mail), le médiateur de la consommation dans les CGV, et éventuellement `MARQUE` et
+1. **Nom et mentions légales** : dans `outils/construire_site.mjs`, complétez `EDITEUR` (nom, numéro d'entreprise BCE,
+   adresse, e-mail, mention TVA validée par votre comptable), et éventuellement `MARQUE` et
    `SITE_URL`. Puis lancez `node outils/construire_site.mjs`.
 2. **SumUp** : vérifiez que le paiement en ligne est activé, puis créez une clé API **dédiée à ce site** :
    me.sumup.com, puis profil, *Paramètres*, *Pour les développeurs*, *Toolkit*, *Clés API*, puis *Créer*.

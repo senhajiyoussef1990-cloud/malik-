@@ -13,10 +13,11 @@ const SITE_URL = process.env.SITE_URL || "https://ma-lettre-prete.netlify.app";
 // ⚠️ À COMPLÉTER avant d'ouvrir le site (obligatoire en France)
 const EDITEUR = {
   nom: "[Votre nom et prénom]",
-  statut: "[Micro-entrepreneur — SIRET : à compléter]",
-  adresse: "[Votre adresse postale]",
+  statut: "[Indépendant — numéro d'entreprise (BCE) : à compléter]",
+  adresse: "[Votre adresse postale, Belgique]",
   email: "[votre adresse e-mail de contact]",
-  tva: "TVA non applicable, article 293 B du CGI", // mention habituelle en franchise de TVA : à faire confirmer
+  // À faire confirmer par votre comptable (franchise de TVA belge, OSS au-delà de 10 000 €/an de ventes UE)
+  tva: "[Mention TVA à compléter — ex. « Régime de la franchise des petites entreprises » ou n° de TVA BE…]",
 };
 // ----------------------------------------------------------------
 
@@ -240,23 +241,23 @@ pageTexte("mentions-legales.html", "Mentions légales", `
 <h2>Éditeur du site</h2><p>${e.nom}<br>${e.statut}<br>${e.adresse}<br>Contact : ${e.email}</p>
 <h2>Hébergement</h2><p>Netlify, Inc. — 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.</p>
 <h2>Paiement</h2><p>Les paiements par carte sont traités par SumUp, prestataire de paiement agréé. Aucune donnée bancaire ne transite par ce site. ${e.tva}.</p>
-<h2>Nature du service</h2><p>${MARQUE} est un service de génération de lettres à partir de modèles. Il ne fournit pas de conseil juridique et n'est affilié à aucun des organismes, entreprises ou administrations cités.</p>`);
+<h2>Nature du service</h2><p>${MARQUE} est un service de génération de lettres à partir de modèles fondés sur le droit français, destinés aux contrats soumis au droit français. Il ne fournit pas de conseil juridique et n'est affilié à aucun des organismes, entreprises ou administrations cités.</p>`);
 
 pageTexte("cgv.html", "Conditions générales de vente", `
 <h2>Service</h2><p>${MARQUE} permet de générer une lettre personnalisée au format PDF, à partir des informations saisies par l'utilisateur et de modèles rédigés par l'éditeur. L'aperçu est gratuit ; la lettre complète est payante.</p>
 <h2>Prix et paiement</h2><p>Le prix est de ${PRIX} par lettre. ${e.tva}. Le paiement s'effectue par carte bancaire sur la page sécurisée de SumUp.</p>
 <h2>Fourniture</h2><p>La lettre est téléchargeable immédiatement après la confirmation du paiement, sur une page de commande personnelle dont le lien est aussi envoyé par e-mail. Le lien est valable 30 jours.</p>
-<h2>Droit de rétractation</h2><p>Conformément à l'article L221-28 du Code de la consommation, le droit de rétractation ne peut être exercé pour un contenu numérique fourni sur un support immatériel dont l'exécution a commencé, avec l'accord exprès du consommateur, avant la fin du délai de rétractation. En validant sa commande, l'utilisateur demande la fourniture immédiate de la lettre et reconnaît perdre son droit de rétractation.</p>
+<h2>Droit de rétractation</h2><p>Conformément à l'article VI.53, 13° du Code de droit économique belge et à l'article L221-28 du Code de la consommation français, le droit de rétractation ne peut être exercé pour un contenu numérique fourni sur un support immatériel dont l'exécution a commencé, avec l'accord exprès du consommateur, avant la fin du délai de rétractation. En validant sa commande, l'utilisateur demande la fourniture immédiate de la lettre et reconnaît perdre son droit de rétractation.</p>
 <h2>Responsabilité</h2><p>Les modèles sont rédigés avec soin et mis à jour régulièrement, mais ne constituent pas un conseil juridique. L'utilisateur reste responsable des informations saisies, de l'adéquation de la lettre à sa situation et à son contrat, ainsi que de son envoi dans les délais. En cas de doute, il lui appartient de consulter un professionnel du droit.</p>
 <h2>Réclamations</h2><p>Pour toute question ou réclamation : ${e.email}. En cas de lettre inutilisable du fait d'une erreur du service, la commande est remboursée.</p>
-<h2>Médiation</h2><p>[À compléter : coordonnées du médiateur de la consommation auquel vous adhérez — obligatoire pour les professionnels vendant à des particuliers.]</p>`);
+<h2>Médiation</h2><p>En cas de litige non résolu, le consommateur peut s'adresser gratuitement au Service de Médiation pour le Consommateur (mediationconsommateur.be) ou, s'il réside dans un autre pays de l'Union européenne, au Centre Européen des Consommateurs de son pays.</p>`);
 
 pageTexte("confidentialite.html", "Données personnelles", `
 <h2>Données collectées</h2><p>Pour rédiger votre lettre : vos nom, prénom, adresse, les coordonnées du destinataire et les informations du contrat que vous saisissez. Pour vous livrer : votre adresse e-mail. Nous ne collectons aucune donnée bancaire (le paiement est traité par SumUp).</p>
 <h2>Pourquoi</h2><p>Uniquement pour générer votre lettre et vous la transmettre (exécution du contrat). Elles ne sont jamais revendues ni utilisées à des fins publicitaires.</p>
 <h2>Combien de temps</h2><p>Les informations de l'aperçu ne sont pas enregistrées. Celles d'une commande sont effacées automatiquement 30 jours après le paiement, ou 2 jours après si le paiement n'est pas finalisé. La preuve de paiement (date, montant, référence) est conservée par notre prestataire de paiement, conformément à ses obligations légales.</p>
 <h2>Prestataires</h2><p>Hébergement : Netlify. Paiement : SumUp. Envoi de l'e-mail de livraison : Resend.</p>
-<h2>Vos droits</h2><p>Vous pouvez demander l'accès, la rectification ou l'effacement de vos données en écrivant à ${e.email}. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+<h2>Vos droits</h2><p>Vous pouvez demander l'accès, la rectification ou l'effacement de vos données en écrivant à ${e.email}. Vous pouvez aussi saisir l'Autorité de protection des données (autoriteprotectiondonnees.be) ou, si vous résidez en France, la CNIL (cnil.fr).</p>
 <p>Ce site n'utilise pas de cookies publicitaires ni de traceurs.</p>`);
 
 ecrire("404.html", gabarit({
