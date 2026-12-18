@@ -10,6 +10,7 @@
 //   POST {action:"confirm", id}         → vérifie auprès de SumUp, envoie l'e-mail, renvoie {paid, ref, email}
 //   POST {event_type, id}               → notification envoyée par SumUp (même traitement que confirm)
 import { parseRef, sendResultEmail, BRAIN_SLUG } from "../../lib/email.js";
+import { noter } from "../../lib/stats.mjs";
 
 const API = "https://api.sumup.com/v0.1/checkouts";
 const PRICE = 1.0;
@@ -50,6 +51,8 @@ async function confirm(id) {
     c.merchant_code === process.env.SUMUP_MERCHANT_CODE;
   const email = (c.description || "").split(SEP).pop();
   if (!paid) return json({ paid: false });
+  // compté une seule fois par paiement, même si le client et SumUp confirment tous les deux
+  try { await noter("paiement", parseRef(c.checkout_reference)?.kind === "brain" ? "/age-cerebral" : "/qi", "", `paiement-${c.id}`); } catch { /* sans effet sur le paiement */ }
   const sent = await sendResultEmail({ to: email, ref: c.checkout_reference, idempotencyKey: `sumup-${c.id}` });
   // En cas d'échec d'envoi, on renvoie 500 pour que SumUp réessaie sa notification.
   return json({ paid: true, ref: c.checkout_reference, email, emailSent: sent.ok }, sent.ok ? 200 : 500);

@@ -199,6 +199,7 @@
   }
 
   $("startBtn").addEventListener("click", () => {
+    window.monqiStat?.("debut", true);
     prepare();
     Object.assign(state, { answers: {}, cur: 0, left: TOTAL_TIME, started: Date.now() });
     $("timer").textContent = "20:00";
@@ -259,6 +260,7 @@
   }
 
   function showPaywall() {
+    window.monqiStat?.("fin", true);
     setPayMsg(PAY.sumup ? "" : "pay.demo");
     $("payForm").hidden = false;
     $("sumup-card").innerHTML = "";

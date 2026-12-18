@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Statistiques — MonQI</title>
+  <link rel="icon" href="/favicon.svg">
+  <style>
+    body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #eef5fd; color: #1b2540; }
+    main { max-width: 960px; margin: 0 auto; padding: 32px 20px 60px; }
+    h1 { font-size: 1.7rem; margin: 0 0 20px; } h2 { font-size: 1.15rem; margin: 28px 0 10px; }
+    table { border-collapse: collapse; width: 100%; background: #fff; border-radius: 12px; overflow: hidden; font-size: .92rem; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #dbe5f3; }
+    td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+    .chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+    .chiffres div { background: #fff; border-radius: 12px; padding: 14px 16px; }
+    .chiffres b { display: block; font-size: 2rem; color: #2f6bff; }
+    input { width: 100%; max-width: 340px; padding: 11px 12px; font: inherit; border: 1px solid #b9c6dc; border-radius: 10px; }
+    button { background: #2f6bff; color: #fff; border: 0; border-radius: 10px; padding: 12px 22px; font: inherit; font-weight: 700; cursor: pointer; }
+    #erreur { color: #b42318; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>MonQI — statistiques des 30 derniers jours</h1>
+  <form id="acces">
+    <p><label for="cle">Mot de passe (variable STATS_CLE de Netlify)</label><br>
+    <input id="cle" type="password" autocomplete="current-password" required></p>
+    <p><button type="submit">Afficher</button></p>
+    <p id="erreur"></p>
+  </form>
+  <div id="resultats" hidden></div>
+</main>
+<script>
+(function () {
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); };
+  var NOMS = { vue: "Pages vues", debut: "Tests commencés", fin: "Tests terminés", paiement: "Paiements" };
+  function table(titre, entetes, lignes) {
+    return "<h2>" + esc(titre) + "</h2><table><tr>" + entetes.map(function (h, i) { return "<th" + (i ? ' class="n"' : "") + ">" + esc(h) + "</th>"; }).join("") + "</tr>"
+      + (lignes.length ? lignes.map(function (l) { return "<tr>" + l.map(function (c, i) { return "<td" + (i ? ' class="n"' : "") + ">" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("")
+        : '<tr><td colspan="' + entetes.length + '">Rien pour l\'instant.</td></tr>') + "</table>";
+  }
+  document.getElementById("acces").addEventListener("submit", async function (ev) {
+    ev.preventDefault();
+    var erreur = document.getElementById("erreur"); erreur.textContent = "";
+    try {
+      var r = await fetch("/api/stats", { headers: { Authorization: "Bearer " + document.getElementById("cle").value } });
+      var d = await r.json();
+      if (!r.ok) throw new Error(d.erreur || "Erreur");
+      var cles = Object.keys(NOMS);
+      var html = '<div class="chiffres">' + cles.map(function (k) { return "<div><b>" + d.total[k] + "</b>" + NOMS[k] + "</div>"; }).join("") + "</div>";
+      html += table("Par jour", ["Jour"].concat(cles.map(function (k) { return NOMS[k]; })), d.parJour.slice().reverse().map(function (j) { return [j[0]].concat(cles.map(function (k) { return j[1][k]; })); }));
+      html += table("D'où viennent les visiteurs", ["Site", "Visites"], d.sources);
+      html += table("Pages vues", ["Page", "Nombre"], d.pages);
+      var zone = document.getElementById("resultats"); zone.innerHTML = html; zone.hidden = false;
+      document.getElementById("acces").hidden = true;
+    } catch (e) { erreur.textContent = e.message; }
+  });
+})();
+</script>
+</body>
+</html>

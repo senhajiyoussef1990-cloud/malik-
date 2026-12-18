@@ -98,7 +98,7 @@
     $("briefText").textContent = t(`b.k${n}i`);
     $("progressBar").style.width = `${(state.step / 4) * 100}%`;
   }
-  $("briefGo").addEventListener("click", () => { show("game"); startGame(); });
+  $("briefGo").addEventListener("click", () => { if (state.step === 0) window.monqiStat?.("debut", true); show("game"); startGame(); });
 
   function startGame() {
     const run = ++state.run; // toute épreuve précédente s'arrête dès que run change
@@ -320,6 +320,7 @@
   const SUMUP_SDK = "https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js";
   function setPayMsg(key) { state.payMsg = key; $("payMsg").textContent = key ? t(key) : ""; }
   function showPaywall() {
+    window.monqiStat?.("fin", true);
     setPayMsg(PAY.sumup ? "" : "pay.demo");
     $("payForm").hidden = false;
     $("sumup-card").innerHTML = "";
