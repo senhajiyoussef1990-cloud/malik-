@@ -289,3 +289,8 @@ input[type=radio], input[type=checkbox] { accent-color: var(--rouge); }
 .grille-champs > * { grid-column: 1 / -1; }
 .grille-champs > .demi { grid-column: auto; }
 @media (max-width: 340px) { .grille-champs > .demi { grid-column: 1 / -1; } }
+.pied .infos-legales { margin-top: 10px; border: 0; padding: 0; }
+.infos-legales summary { padding: 0; }
+.infos-legales summary { cursor: pointer; color: #fff; font-size: .85rem; width: fit-content; }
+.infos-legales summary:hover { color: #ff8a80; }
+.infos-legales small { display: block; margin-top: 6px; max-width: 760px; }

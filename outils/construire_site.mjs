@@ -146,8 +146,10 @@ ${corps}
 <footer class="pied">
   <div class="conteneur">
     <div>© <span id="annee"></span> ${esc(MARQUE)} — ${esc(T("modèles de lettres mis à jour en {date}.", { date: mois(c.langue) }))}
-      <br><small>${esc(T("{marque} est un service de {societe}, BCE {bce}, {adresse}.", { marque: MARQUE, societe: EDITEUR.nom, bce: EDITEUR.bce, adresse: EDITEUR.adresse }))} <a href="mailto:${EDITEUR.email}">${EDITEUR.email}</a></small>
-      <br><small>${esc(T("Service indépendant de rédaction de lettres. Nous ne sommes affiliés à aucun des organismes cités et ne fournissons pas de conseil juridique."))}</small></div>
+      <details class="infos-legales"><summary>${esc(T("Informations légales"))}</summary>
+        <small>${esc(T("{marque} est un service de {societe}, BCE {bce}, {adresse}.", { marque: MARQUE, societe: EDITEUR.nom, bce: EDITEUR.bce, adresse: EDITEUR.adresse }))} <a href="mailto:${EDITEUR.email}">${EDITEUR.email}</a></small>
+        <small>${esc(T("Service indépendant de rédaction de lettres. Nous ne sommes affiliés à aucun des organismes cités et ne fournissons pas de conseil juridique."))}</small>
+      </details></div>
     <div class="liens-pied">
       <a href="${A}mentions-legales.html">${esc(T("Mentions légales"))}</a>
       <a href="${A}cgv.html">${esc(T("CGV"))}</a>

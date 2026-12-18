@@ -774,6 +774,7 @@ const D = {
   "On l'envoie pour vous par e-mail — {prix}": ["Wij versturen hem per e-mail — {prix}","We email it for you — {prix}"],
   "Envoi à l'entreprise en votre nom, avec preuve d'envoi": ["Naar het bedrijf, in uw naam, met verzendbewijs","Sent to the company in your name, with proof of sending"],
   "Vous ne trouvez pas l'e-mail ? Regardez dans vos courriers indésirables (spam) et marquez-le comme « non indésirable ».": ["Geen e-mail ontvangen? Kijk in je map met ongewenste e-mail (spam) en markeer het bericht als « geen spam ».","Can't find the email? Check your spam folder and mark it as \"not spam\"."],
+  "Informations légales": ["Juridische informatie","Legal information"],
 };
 
 export const TRADUCTIONS = { nl: {}, en: {} };
