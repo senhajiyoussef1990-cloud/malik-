@@ -10,7 +10,7 @@ const algueS = (c, x, y, h, t, col = '#4a9a5a') => { c.strokeStyle = BRUN; c.lin
 // ===================================================================== OUVERTURE : les candidats normaux, puis Simone
 function secOuverture() {
   const S = TL.S.s0, C = Calques();
-  const T = { elephant: M('s0_00', 'elephant'), girafe: M('s0_00', 'girafe'), trouves: M('s0_00', 'trouves'), elimines: M('s0_00', 'elimines'), simone: M('s0_01', 'simone'), vue: M('s0_01', 'vue'), bienvenue: M('s0_02', 'bienvenue') };
+  const T = { elephant: M('s0_00', 'elephant'), girafe: M('s0_00', 'girafe'), trouves: M('s0_00', 'trouve'), elimines: M('s0_00', 'elimine'), simone: M('s0_01', 'simone'), vue: M('s0_01', 'vue'), bienvenue: M('s0_02', 'bienvenue') };
   C.tam(T.elimines, 'ÉLIMINÉS', W * .7, H * .3, T.simone - .8, ROUGE);
   C.eti(M('s0_01', 'debut'), 'ELLE ÉTAIT LÀ DEPUIS LE DÉBUT', W * .5, 150, M('s0_01', 'vue') - .2);
   C.eti(M('s0_02', 'halloween') - .3, 'MIEUX DÉGUISÉS QUE TOI À HALLOWEEN', W * .5, 150, T.bienvenue - .2);
@@ -53,14 +53,14 @@ function secPhilippe() {
       if (t < T.trouve) { const k = (t - TL.S.s6.debut) * .4; loupeM(c, 900 + Math.sin(k) * 600, 500 + Math.cos(k * 1.3) * 120, 90); } },
     jeu: [['s6_00', 'humour', 1.6, 'clin'], ['s6_01', 'dejeuner', 1.4, 'fier'], ['s6_03', 'brindille', 1.6, 'fier']],
     gags: (C, T) => {
-      T.trouve = M('s6_00', 'numero'); T.balance = M('s6_02', 'balance'); T.long = M('s6_03', 'soixante');
+      T.trouve = M('s6_00', 'numero'); T.balance = M('s6_02', 'balance'); T.long = M('s6_03', '60');
       C.eti(M0('s6_00', 'pattes') - .3, 'LA BRINDILLE QUI A DES PATTES', W * .5, 160, T.trouve);
       v(C, 's6_00', 'fantome', '#e8e8f8', (c, d) => { plein(c, '#fff'); c.beginPath(); c.moveTo(220, 340); c.lineTo(220, 160); c.quadraticCurveTo(320, 40, 420, 160); c.lineTo(420, 340); for (let i = 0; i < 4; i++) c.lineTo(395 - i * 50, 320 + (i % 2) * 20); c.closePath(); remplir(c); rond(c, 290, 180, 14, BRUN); rond(c, 350, 180, 14, BRUN); lbl(c, 'PHASMA = FANTÔME', 320, 390, 30, '#6a3aa0'); }, 'g', 'UN NOM DE FANTÔME');
       v(C, 's6_01', 'noeuds', '#c8e8b0', (c, d) => { c.save(); c.translate(320, 220); c.scale(2.4, 2.4); phasme(c, -60, 30, .4, { t: d }); c.restore(); c.strokeStyle = ROUGE; c.lineWidth = 5; for (const px of [150, 260, 380]) { c.beginPath(); c.arc(px, 200, 34, 0, 7); c.stroke(); } }, 'g', 'DES NŒUDS DE BOIS');
       v(C, 's6_01', 'oiseaux', '#c8e8b0', (c, d) => { plein(c, '#6a4a2a'); c.beginPath(); c.rect(0, 300, 640, 20); remplir(c); phasme(c, 260, 300, .45, { t: d }); oiseau(c, 200 + d * 120, 120, 1.5, d); emote(c, '?', 260 + d * 120, 80, 40, d, 1); }, 'g', 'L\'OISEAU NE VOIT RIEN');
       v(C, 's6_01', 'dejeuner', '#f4ecd8', (c, d) => { plat(c, 320, 280, 1.4, (k) => { for (let i = 0; i < 3; i++) { k.save(); k.rotate(-.2 + i * .2); k.fillStyle = '#8a6a3a'; k.fillRect(-90, -20 - i * 10, 180, 12); k.restore(); } }); X(c, 320, 230, 110, pop(d, .8)); }, 'g', 'PERSONNE NE MANGE DU BOIS');
       v(C, 's6_02', 'slow', '#2a1a3a', (c, d) => { for (let i = 0; i < 12; i++) rond(c, hash(i) * 640, hash(i + 2) * 200, 5, ['#ff5a7a', '#5ad0ff', JAUNE][i % 3]); c.save(); c.translate(320, 300); c.rotate(Math.sin(d * 2) * .1); phasme(c, -60, 0, .5, { t: d, balance: 1 }); c.restore(); emo(c, 'coeurs', 360, 140, 70, d); }, 'g', 'UN SLOW AVEC LA FORÊT');
-      C.cpt(M('s6_03', 'soixante') - .1, 0, 60, ' CM', W * .3, 300, 150, 'le plus long insecte du monde', M('s6_03', 'brindille') - .2);
+      C.cpt(M('s6_03', '60') - .1, 0, 60, ' CM', W * .3, 300, 150, 'le plus long insecte du monde', M('s6_03', 'brindille') - .2);
       v(C, 's6_03', 'bois', '#f4ecd8', (c, d) => { for (let i = 0; i < 5; i++) { c.save(); c.translate(160 + i * 60, 300 - i * 18); c.rotate(-.3 + i * .15); plein(c, '#8a6a3a'); c.beginPath(); c.rect(-120, -10, 240, 20); remplir(c); c.restore(); } if (d > 1) { oeil(c, 420, 220, 14, { iris: '#1a1008' }); lbl(c, '!', 470, 150, 60, ROUGE); } }, 'g', 'LE BOIS MORT…');
       C.tam(M('s6_04', 'rate'), 'INTROUVABLE', W * .62, H * .55, F('s6_04') + .5, '#2a7a3a', .2, 64);
     },
@@ -163,7 +163,7 @@ function secNicole() {
       v(C, 's2_02', 'fentes', '#f4ecd8', (c, d) => { c.save(); c.translate(320, 230); c.scale(3, 3); plein(c, '#8a8478'); c.beginPath(); c.ellipse(0, 0, 60, 40, 0, 0, 7); remplir(c); c.strokeStyle = T2; c.lineWidth = 3; c.beginPath(); c.moveTo(-40, 0); c.lineTo(40, 0); c.stroke(); for (const px of [-14, 14]) rond(c, px + Math.sin(d * 2) * 6, 0, 3, '#f8d020'); c.restore(); }, 'g', 'DES FENTES DANS LES PAUPIÈRES');
       v(C, 's2_02', 'perturbant', '#1a2040', (c, d) => { ibijau(c, 320, 400, .9, { t: d, regard: [-.2, .3] }); emo(c, '!', 380, 150, 60, d); }, 'g', 'ELLE TE REGARDE QUAND MÊME');
       v(C, 's2_03', 'fantome', '#0e1430', (c, d) => { for (let i = 0; i < 5; i++) { const q = ((d * .5 + i / 5) % 1); c.save(); c.globalAlpha = 1 - q; titre(c, '♪', 200 + i * 60, 300 - q * 200, 50, { couleur: '#cfe6ff', contour: '#2a3a5a' }); c.restore(); } ibijau(c, 480, 400, .6, { t: d, yeux: 1, gueule: .5 }); lbl(c, 'HOUUU-HOU-HOU', 280, 70, 32, '#cfe6ff', '#0e1430'); }, 'g', 'UN CHANT DE FANTÔME');
-      C.tam(M('s2_04', 'branche', 2), 'INTROUVABLE', W * .66, H * .42, F('s2_04') + .4, '#2a7a3a', .1);
+      C.tam(M('s2_04', 'bout'), 'INTROUVABLE', W * .66, H * .42, F('s2_04') + .4, '#2a7a3a', .1);
     },
     fiche: { prenom: 'NICOLE', ligne: 'UNE BRANCHE CASSÉE\n(QUI TE REGARDE)', val: 1.05 },
   });
@@ -205,7 +205,7 @@ function secConclusion() {
     commentaire: 'Moi : en narrateur !', tampon: 'ÇA NE COMPTE PAS. ON TE VERRAIT.',
     gags: (C, T, S) => {
       C.tam(M('sconclusion_00', 'personne'), 'PERSONNE TROUVÉ', W * .5, H * .4, M('sconclusion_01', 'lecon') - .2, ROUGE);
-      C.mot(M('sconclusion_01', 'voie'), 'PAS VU, PAS PRIS', 'parfois, il suffit qu\'on ne vous voie pas', '#9fe0ff', F('sconclusion_01') + .3);
+      C.mot(M('sconclusion_01', 'voi'), 'PAS VU, PAS PRIS', 'parfois, il suffit qu\'on ne vous voie pas', '#9fe0ff', F('sconclusion_01') + .3);
       C.tam(M('sconclusion_03', 'semaine'), 'À SUIVRE : LES DORMEURS', W * .5, H * .42, S.fin, '#6a3aa0', -.06, 56);
     },
   });

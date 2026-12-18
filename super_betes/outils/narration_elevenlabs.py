@@ -48,8 +48,11 @@ PRONONCE = {"Roger": "Rojé"}
 def pour_voix(t):
     for a, b in PRONONCE.items(): t = t.replace(a, b)
     return t
+# graphies que la transcription (Scribe) donne pour nos prénoms : remises à l'orthographe du script
+ORTHO = {"Jackie": "Jacky", "Basil": "Basile", "mobilette": "mobylette"}
 def vrai_nom(m):
     for a, b in PRONONCE.items(): m = m.replace(b, a)
+    for a, b in ORTHO.items(): m = re.sub(r"\b" + a + r"\b", b, m)
     return m
 
 def tts(texte, mp3):

@@ -121,7 +121,7 @@ function secKarine() {
       T.dort = M0('s3_00', 'demain'); T.mache = M('s3_02', 'eucalyptus'); T.fete = M('s3_03', 'drogues'); T.faux = M('s3_03', 'faux'); T.gratte = M('s3_04', 'bouger');
       C.eti(M0('s3_00', 'demain') - .1, 'À FAIRE : DEMAIN', W * .5, 160, M('s3_00', 'numero'));
       v(C, 's3_00', 'peluche', '#f4ecf8', (c, d) => { koala(c, 220, 380, .5, { t: d, ferme: 1 }); c.save(); c.translate(460, 380); c.scale(.4, .4); koala(c, 0, 0, 1, { t: 0 }); c.restore(); lbl(c, 'VRAI', 220, 60, 30); lbl(c, 'PELUCHE', 460, 60, 30); emo(c, '?', 340, 200, 60, d); }, 'g', 'LEQUEL EST LA PELUCHE ?');
-      v(C, 's3_01', 'vingt', '#2a2a4a', (c, d) => { horloge24(c, 320, 210, 160, 4 / 24); }, 'g', '20 HEURES DE SOMMEIL');
+      v(C, 's3_01', '20', '#2a2a4a', (c, d) => { horloge24(c, 320, 210, 160, 4 / 24); }, 'g', '20 HEURES DE SOMMEIL');
       v(C, 's3_01', 'gratter', '#f4ecd8', (c, d) => { ['MANGER', 'SE DÉPLACER', 'SE GRATTER'].forEach((w, i) => { lbl(c, w, 320, 100 + i * 100, 40, i === 1 ? '#8a8a8a' : BRUN); if (i === 1) X(c, 320, 200, 50, pop(d, .8)); }); }, 'g', '4 HEURES POUR TOUT LE RESTE');
       v(C, 's3_02', 'toxiques', '#f0f8f0', (c, d) => { for (let i = 0; i < 3; i++) { c.save(); c.translate(160 + i * 160, 200); c.rotate(.3); trace(c, ell(0, 0, 70, 22), '#7aa08a', 5); c.restore(); } plein(c, JAUNE); c.beginPath(); c.moveTo(320, 260); c.lineTo(400, 390); c.lineTo(240, 390); c.closePath(); remplir(c); lbl(c, '!', 320, 350, 50); }, 'g', 'DES FEUILLES TOXIQUES');
       v(C, 's3_02', 'digerer', '#f4ecd8', (c, d) => { horloge(c, 200, 210, 120, d * 6); koala(c, 470, 380, .35, { t: d, mache: 1 }); }, 'g', 'DES HEURES DE DIGESTION');
@@ -173,7 +173,7 @@ function secBasile() {
     gags: (C, T) => {
       T.chasse = M('s1_02', 'chasse'); T.pieds = M('s1_03', 'pieds'); T.hiver = M('s1_04', 'hiver'); T.bonnet = M('s1_05', 'travaille');
       v(C, 's1_00', 'euros', '#f4ecd8', (c, d) => { rond(c, 200, 220, 120, '#d8b040'); lbl(c, '2 €', 200, 220, 70, '#8a6a10', '#d8b040'); pipistrelle(c, 470, 60, .9, { t: d, ferme: 1 }); }, 'g', 'PLUS LÉGER QU\'UNE PIÈCE');
-      v(C, 's1_01', 'vingt', '#2a2a4a', (c, d) => { horloge24(c, 320, 210, 160, 4 / 24, 'ZZZ', 'CHASSE'); }, 'g', 'VINGT HEURES PAR JOUR');
+      v(C, 's1_01', '20', '#2a2a4a', (c, d) => { horloge24(c, 320, 210, 160, 4 / 24, 'ZZZ', 'CHASSE'); }, 'g', 'VINGT HEURES PAR JOUR');
       v(C, 's1_01', 'dimanche', '#f4ecd8', (c, d) => { canape(c, 320, 360, .9); bonhomme(c, 320, 330, .3, { animal: 'chat', haut: '#3a8ad8', bas: '#2a2a3a', yeux: 'fermes' }); lbl(c, 'DIMANCHE : 12 H', 320, 70, 34, '#3a4a9a'); lbl(c, 'BASILE : 20 H', 320, 140, 34, ROUGE); }, 'g', 'MÊME TOI, LE DIMANCHE');
       C.cpt(M('s1_02', 'centaines') - .1, 0, 600, ' INSECTES', W * .3, 300, 120, 'en une soirée', M('s1_02', 'travaille') - .1);
       v(C, 's1_03', 'tendons', '#f4ecd8', (c, d) => { c.save(); c.translate(320, 120); c.scale(3, 3); c.strokeStyle = T2; c.lineWidth = 4; for (const dx of [-14, 14]) { c.beginPath(); c.moveTo(dx, 0); c.lineTo(dx, 40); c.stroke(); c.beginPath(); c.arc(dx, 6, 9, Math.PI, Math.PI + Math.PI * clamp(d / 1.2)); c.stroke(); } c.restore(); lbl(c, 'VERROUILLÉ', 320, 360, 40, '#2a8a3a'); }, 'g', 'DES PIEDS QUI SE VERROUILLENT');
