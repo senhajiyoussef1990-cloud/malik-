@@ -20,14 +20,14 @@ class Bouche:
         if any(q in A for q in ('smil', 'smirk', 'grin', 'laugh')): s.creux = max(s.creux, .05 if s.ouvert else .035)
         elif any(q in A for q in ('cry', 'tear', 'sad', 'sob', 'worr', 'scared', 'desper', 'guilt', 'asham')): s.creux = min(s.creux, -.045)
         else: s.creux = min(s.creux, -.01)
-        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.decale = opt.get('decale', 0); s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F, .27 * F)) * opt.get('taille', 1)
+        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.seuil = opt.get('seuil', 45); s.decale = opt.get('decale', 0); s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F, .27 * F)) * opt.get('taille', 1)
         s.peau = s.teinte(); s.fond = s.efface()
     def grille(s):
         y, x = np.mgrid[0:s.im.shape[0], 0:s.im.shape[1]].astype(np.float32); d = np.stack([x - s.c[0], y - s.c[1]], -1); return d @ s.ex, d @ s.ey
     def teinte(s):   # couleur de peau juste autour de la bouche
         u, v = s.grille(); hb = max(s.bas, 0); r = ((u / (.5 * s.L + .05 * s.F)) ** 2 + ((v - hb / 2) / (hb / 2 + .06 * s.F)) ** 2); z = (r > 1) & (r < 1.8); p = s.im[z]; m = np.median(p, 0); s.peaux = [m]
         if len(p) > 200:   # visage à moitié dans l'ombre : deux couleurs de peau
-            _, et, C = cv2.kmeans(p.astype(np.float32), 3, None, (3, 20, 1.), 2, cv2.KMEANS_PP_CENTERS); s.peaux += [C[i] for i in range(3) if (et == i).mean() > .2 and .42 < C[i].max() / m.max() < 1.6 and C[i][0] >= C[i][2] - 25]
+            cv2.setRNGSeed(7); _, et, C = cv2.kmeans(p.astype(np.float32), 3, None, (3, 20, 1.), 2, cv2.KMEANS_PP_CENTERS); s.peaux += [C[i] for i in range(3) if (et == i).mean() > .14 and .42 < C[i].max() / m.max() < 2.2 and C[i][0] >= C[i][2] - 25]
         q = p[np.abs(p - m).sum(1) < 60]; return np.median(q, 0) if len(q) > 50 else m
     def efface(s):
         u, v = s.grille(); im = s.im.astype(np.uint8); F, L = s.F, s.L
@@ -36,11 +36,14 @@ class Bouche:
             E = L / 2 * np.where(u < 0, s.etire[0], s.etire[1]); hh = max(-s.haut, .02 * F); bb = max(s.bas, .02 * F); cy = (s.haut + s.bas) / 2; b = (s.bas - s.haut) / 2   # coins à v = 0 ; l'ovale centré couvre les bouches grandes ouvertes
             r = lambda mu, mv: ((u / (E + mu * F)) ** 2 + (v / (np.where(v < 0, hh, bb) + mv * F)) ** 2 < 1) | ((s.forme != 'D') & ((u / (E + mu * F)) ** 2 + ((v - cy) / (b + mv * F)) ** 2 < 1))
             m = cv2.dilate((r(.0, .01) | (r(.02, .05) & (ecart > 36))).astype(np.uint8), np.ones((5, 5), np.uint8)); m &= r(.022, .055).astype(np.uint8)
-            n, C = cv2.connectedComponents(m); garde = np.unique(C[r(-.03, -.0)]); m = (np.isin(C, garde) & (C > 0)).astype(np.uint8); source = cv2.dilate((ecart > 45).astype(np.uint8), np.ones((9, 9), np.uint8))
+            n, C = cv2.connectedComponents(m); garde = np.unique(C[r(-.03, -.0)]); m = (np.isin(C, garde) & (C > 0)).astype(np.uint8); source = cv2.dilate((ecart > s.seuil).astype(np.uint8), np.ones((9, 9), np.uint8))
         else:   # trait de la bouche et petite ombre sous la lèvre : tout ce qui se détache de la peau lissée, sans toucher au contour du visage
             k = int(.075 * F) | 1; lisse = cv2.medianBlur(im, min(k, 99)); e = np.abs(s.im - lisse).sum(-1) > 16; y = s.ligne * L * (1 - np.clip(2 * u / L, -1, 1) ** 2)
             z = (np.abs(u) < L / 2 + .045 * F) & (v > min(s.haut, s.bas, 0) - .035 * F) & (v < max(s.haut, s.bas, 0) + .085 * F); bord = z & ~cv2.erode(z.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
-            n, C, _, G = cv2.connectedComponentsWithStats((z & e).astype(np.uint8)); touche = np.concatenate([np.unique(C[bord]), [i for i in range(n) if abs((G[i] - s.c) @ s.ex) > .42 * L]]); libre = z & e & ~np.isin(C, touche); trait = e & (np.abs(u) < L / 2 + .012 * F) & (np.abs(v - y) < .03 * F)
+            n, C, _, G = cv2.connectedComponentsWithStats((z & e).astype(np.uint8)); touche = np.concatenate([np.unique(C[bord]), [i for i in range(n) if abs((G[i] - s.c) @ s.ex) > .42 * L]])
+            for i in np.unique(C[z & e]):   # un bout du contour de la mâchoire n'est pas une bouche : autour, ce n'est pas de la peau
+                q = (C == i).astype(np.uint8); an = (cv2.dilate(q, np.ones((13, 13), np.uint8)) > 0) & (q == 0)
+                if i and (ecart[an] > 70).mean() > .12: touche = np.append(touche, i); libre = z & e & ~np.isin(C, touche); trait = e & (np.abs(u) < L / 2 + .012 * F) & (np.abs(v - y) < .03 * F)
             m = cv2.dilate((libre | trait).astype(np.uint8), np.ones((9, 9), np.uint8))
             if s.decale: m &= ((u * np.sign(s.decale) > -L / 2 - .004 * F) & (cv2.erode((ecart < 60).astype(np.uint8), np.ones((3, 3), np.uint8)) | (np.abs(v - y) < .012 * F))).astype(np.uint8); source = cv2.dilate((ecart > 45).astype(np.uint8), np.ones((7, 7), np.uint8))   # profil : on ne touche pas au contour
         bon = (np.maximum(m, source) == 0).astype(np.float32); f = np.zeros_like(s.im); reste = np.ones(m.shape, np.float32)   # moyenne pondérée de la peau voisine, de plus en plus loin : aucun contour fantôme
