@@ -31,5 +31,13 @@
 "ep08:p29": {"coins": [[462, 1032], [764, 1058]], "haut": [610, 1046], "bas": [620, 1092], "ouvert": true, "taille": 1.15, "etire": [1.04, 1.08]},
 "ep08:p12d": {"coins": [[472, 876], [800, 914]], "haut": [640, 906], "ouvert": false, "sourire": 0.05},
 "ep08:p27": {"coins": [[222, 706], [292, 706]], "haut": [257, 698], "bas": [257, 712], "ouvert": false, "trait": 6},
-"ep08:p22": {"coins": [[612, 700], [728, 733]], "haut": [675, 724], "ouvert": false, "sourire": 0.05}
+"ep08:p22": {"coins": [[612, 700], [728, 733]], "haut": [675, 724], "ouvert": false, "sourire": 0.05},
+"ep09:p21": {"coins": [[624, 1072], [708, 1063]], "haut": [666, 1062], "ouvert": false, "lacet": -0.2, "trait": 8},
+"ep09:p24b": {"coins": [[532, 1004], [640, 968]], "haut": [588, 973], "ouvert": false, "lacet": -0.35, "trait": 8},
+"ep09:p28": {"coins": [[482, 846], [752, 966]], "haut": [615, 880], "bas": [600, 925], "ouvert": true, "etire": [1.05, 1.05], "sourire": 0.05, "taille": 1.1},
+"ep09:p29": {"coins": [[588, 606], [752, 526]], "haut": [674, 552], "bas": [684, 590], "ouvert": true, "etire": [1.12, 1.06], "sourire": 0.06, "taille": 1.1, "decale": 0, "part": 0.02},
+"ep09:p23": {"coins": [[213, 769], [292, 768]], "haut": [252, 766], "ouvert": false, "trait": 8},
+"ep09:p14": {"taille": 1.35},
+"ep09:p01": {"coins": [[578, 742], [695, 733]], "haut": [642, 723], "bas": [640, 797], "ouvert": true, "sourire": 0.05},
+"ep09:p19b": {"coins": [[492, 906], [798, 918]], "haut": [640, 912], "ouvert": false, "sourire": 0.05}
 }
