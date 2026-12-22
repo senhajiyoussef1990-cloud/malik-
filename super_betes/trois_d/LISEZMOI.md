@@ -10,3 +10,5 @@ Installation : `python3 -m venv v && v/bin/pip install bpy==5.3.1 scikit-image o
 
 Première version mesurée sur 4 cœurs sans carte graphique : 46 min pour 13,6 s (3 plans).
 `panda3d.py` est le premier essai, plus « jouet », caméra mobile (30 s par image).
+
+Version 2 (marche, fourrure fine) : 1 h 14 pour 19,2 s (4 plans).
