@@ -8,6 +8,10 @@ const P3 = {
   ami: {skin:[238,190,158], skinD:[196,132,102], hair:[122,70,36], haut:'veste', top:[58,104,168], topD:[36,68,118], in:[238,234,226], pants:[62,62,72], pantsD:[40,40,50], shoe:[150,60,48], coiffe:'boucle', barbe:true, iris:[70,110,120]},
   femme: {skin:[132,84,58], skinD:[92,54,36], hair:[30,20,20], haut:'pull', top:[46,150,104], topD:[26,104,72], in:[240,236,228], pants:[44,48,66], pantsD:[28,30,44], shoe:[236,190,90], coiffe:'long', iris:[60,36,22], cils:true},
 };
+// variantes : même personne, autre tenue
+P3.baigneur = {...P3.heros, haut:'tee', top:[34,170,186], topD:[16,112,132], bande:[250,246,236], short:true, pants:[240,96,72], pantsD:[176,56,42]};
+P3.sauveteuse = {...P3.femme, haut:'tee', top:[255,206,54], topD:[206,146,22], sifflet:true, short:true, pants:[222,52,46], pantsD:[156,28,30]};
+P3.sauveteur = {...P3.ami, haut:'tee', top:[255,206,54], topD:[206,146,22], sifflet:true, short:true, pants:[222,52,46], pantsD:[156,28,30]};
 const EX3 = {
   neutre:{brow:0, ang:0, eye:1, low:0, curve:.15, open:0, wide:0}, sourire:{brow:.25, ang:.05, eye:.95, low:.35, curve:.9, open:0, wide:.35}, rire:{brow:.4, ang:.1, eye:.75, low:.7, curve:1, open:.7, wide:.5},
   inquiet:{brow:.45, ang:.7, eye:1.12, low:0, curve:-.45, open:.08, wide:-.2}, choc:{brow:1, ang:.4, eye:1.3, low:0, curve:-.2, open:.75, wide:-.35}, ferme:{brow:-.35, ang:-.45, eye:.92, low:.15, curve:-.25, open:0, wide:0},
@@ -63,13 +67,17 @@ function bras3(c, S0, a, u, col, side){let q = pose3(S0, a.to, a.ang, side);
   if(JOINTS3)JOINTS3.push({side, epaule:th/RAD, poignet:dv/RAD, voulu:dv0/RAD, av:l/L2B, E:[(E[0]-S0[0])/u, (E[1]-S0[1])/u], W:[(W[0]-S0[0])/u, (W[1]-S0[1])/u], hors:q.hors});
   const r = {E, W, fa};const td = c3(col.topD, .72);
   const pli = Math.abs(((r.fa-Math.atan2(r.E[1]-S[1], r.E[0]-S[0])+Math.PI*3)%TAU)-Math.PI);const P = tube3([S[0], S[1]], r.E, [r.W[0]-Math.cos(r.fa)*.1*u, r.W[1]-Math.sin(r.fa)*.1*u], .42*u, .33*u, .25*u);const ct = c3(col.top, side > 0 ? 1 : .94);
-  trace3(c, P, td, .036*u, 15);trace3(c, P, ct, 0);
-  const M = [(S[0]+r.W[0])/2, (S[1]+r.W[1])/2], md = Math.atan2(M[1]-r.E[1], M[0]-r.E[0]);if(pli > .5){c.strokeStyle = c3(col.topD, .85, .75);c.lineWidth = .02*u;for(const k of [-.32, .32]){const a0 = md+k;c.beginPath();c.moveTo(r.E[0]+Math.cos(a0)*.1*u, r.E[1]+Math.sin(a0)*.1*u);c.lineTo(r.E[0]-Math.cos(a0-k*2)*.05*u, r.E[1]-Math.sin(a0-k*2)*.05*u);c.stroke();}}
+  const nu = col.haut === 'tee';if(nu){const sk = side > 0 ? 1 : .96;const P2 = P.map(q => [q[0], q[1], q[2]*.84]);trace3(c, P2, c3(col.skinD, .82), .034*u, 15);trace3(c, P2, c3(col.skin, sk), 0);
+    const n = 25, M2 = P.slice(0, n+1).map((q, i) => [q[0], q[1], q[2]*(1+.1*i/n)]), bord = (st, dw, i0) => {c.strokeStyle = st;for(let i = i0;i < n;i++){c.lineCap = i < n-2 ? 'round' : 'butt';c.lineWidth = M2[i][2]+dw;c.beginPath();c.moveTo(M2[i][0], M2[i][1]);c.lineTo(M2[i+1][0], M2[i+1][1]);c.stroke();}};bord(td, .036*u, 12);bord(ct, 0, 0);
+    const a = Math.atan2(M2[n][1]-M2[n-2][1], M2[n][0]-M2[n-2][0])+Math.PI/2, h = M2[n][2]/2;c.lineCap = 'butt';c.strokeStyle = td;c.lineWidth = .02*u;for(const [d, w] of [[0, .018], [-.07, 0]]){const x = M2[n][0]+Math.cos(a-Math.PI/2)*d*u, y = M2[n][1]+Math.sin(a-Math.PI/2)*d*u;c.globalAlpha = d ? .5 : 1;c.beginPath();c.moveTo(x-Math.cos(a)*(h+w*u), y-Math.sin(a)*(h+w*u));c.lineTo(x+Math.cos(a)*(h+w*u), y+Math.sin(a)*(h+w*u));c.stroke();}c.globalAlpha = 1;}
+  else{trace3(c, P, td, .036*u, 15);trace3(c, P, ct, 0);}
+  const M = [(S[0]+r.W[0])/2, (S[1]+r.W[1])/2], md = Math.atan2(M[1]-r.E[1], M[0]-r.E[0]);if(pli > .5 && !nu){c.strokeStyle = c3(col.topD, .85, .75);c.lineWidth = .02*u;for(const k of [-.32, .32]){const a0 = md+k;c.beginPath();c.moveTo(r.E[0]+Math.cos(a0)*.1*u, r.E[1]+Math.sin(a0)*.1*u);c.lineTo(r.E[0]-Math.cos(a0-k*2)*.05*u, r.E[1]-Math.sin(a0-k*2)*.05*u);c.stroke();}}
   const mp = [r.W[0]+Math.cos(ang)*.17*u, r.W[1]+Math.sin(ang)*.17*u];
   if(a.objet)a.objet(c, mp, ang, u);
   main3(c, r.W[0]+Math.cos(ang)*.02*u, r.W[1]+Math.sin(ang)*.02*u, ang, u, a.hand || 'rest', col, cote);
   // poignet
-  const q0 = [r.W[0]-Math.cos(r.fa)*.1*u, r.W[1]-Math.sin(r.fa)*.1*u], q1 = [r.W[0]+Math.cos(r.fa)*.045*u, r.W[1]+Math.sin(r.fa)*.045*u];c.lineCap = 'butt';for(const [st, w, e] of [[td, .315, .016], [c3(col.topD, 1.05), .28, 0]]){c.strokeStyle = st;c.lineWidth = w*u;c.beginPath();c.moveTo(q0[0]-Math.cos(r.fa)*e*u, q0[1]-Math.sin(r.fa)*e*u);c.lineTo(q1[0]+Math.cos(r.fa)*e*u, q1[1]+Math.sin(r.fa)*e*u);c.stroke();}c.lineCap = 'round';
+  if(!nu){const q0 = [r.W[0]-Math.cos(r.fa)*.1*u, r.W[1]-Math.sin(r.fa)*.1*u], q1 = [r.W[0]+Math.cos(r.fa)*.045*u, r.W[1]+Math.sin(r.fa)*.045*u];c.lineCap = 'butt';for(const [st, w, e] of [[td, .315, .016], [c3(col.topD, 1.05), .28, 0]]){c.strokeStyle = st;c.lineWidth = w*u;c.beginPath();c.moveTo(q0[0]-Math.cos(r.fa)*e*u, q0[1]-Math.sin(r.fa)*e*u);c.lineTo(q1[0]+Math.cos(r.fa)*e*u, q1[1]+Math.sin(r.fa)*e*u);c.stroke();}c.lineCap = 'round';}
+  else{const e = [r.W[0]-Math.cos(r.fa)*.12*u, r.W[1]-Math.sin(r.fa)*.12*u];c.strokeStyle = c3(col.skin, side > 0 ? 1 : .96);c.lineWidth = .185*u;c.lineCap = 'butt';c.beginPath();c.moveTo(...e);c.lineTo(r.W[0]+Math.cos(r.fa)*.03*u, r.W[1]+Math.sin(r.fa)*.03*u);c.stroke();c.lineCap = 'round';}
   if(a.objetApres)a.objetApres(c, mp, ang, u);return {W:r.W, E:r.E, ang, fa:r.fa, main:mp};}
 function vie3(o){const t = TNOW, sd = (o.who.top[0]*7+o.who.skin[1]*3)%97/97;const per = 2.9+sd*1.7, ph = (t+sd*per)%per;return {br:Math.sin(t*2*Math.PI/3.4+sd*6), blink:ph < .14 ? 1-Math.abs(ph-.07)/.07 : 0, nod:Math.sin(t*1.1+sd*5)*.022+Math.sin(t*2.7+sd*3)*.01, sway:Math.sin(t*.8+sd*4)*.02};}
 function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.who = typeof o.who === 'string' ? P3[o.who] : o.who;const col = o.who, u = o.u, V = vie3(o);const td = c3(col.topD, .72), lw = .018*u;
@@ -85,8 +93,8 @@ function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.
       // de face, le genou plie vers nous : la jambe reste droite, à peine ouverte quand le corps descend
       if(wk == null){const g = Math.min(.03+o.dip*.35, .3);k.E = [(h[0]+f[0])/2+s*g*u, (h[1]+f[1])/2];}
       const sh = new Path2D(), d = wk != null || Math.abs(o.turn) > .45 ? Math.sign(o.turn) : s*.45;sh.moveTo(f[0]-.15*u, f[1]-.02*u);sh.lineTo(f[0]+.15*u, f[1]-.02*u);sh.bezierCurveTo(f[0]+(.17+.2*Math.max(0, d))*u, f[1]+.02*u, f[0]+(.18+.24*Math.max(0, d))*u, f[1]+.1*u, f[0]+(.17+.24*Math.max(0, d))*u, f[1]+.17*u);sh.lineTo(f[0]-(.17+.24*Math.max(0, -d))*u, f[1]+.17*u);sh.bezierCurveTo(f[0]-(.18+.24*Math.max(0, -d))*u, f[1]+.1*u, f[0]-(.17+.2*Math.max(0, -d))*u, f[1]+.02*u, f[0]-.15*u, f[1]-.02*u);sh.closePath();
-      forme(c, sh, c3(col.shoe), c3(col.shoe, .5), lw);c.fillStyle = c3(col.shoe, .72);c.save();c.clip(sh);c.fillRect(f[0]-.6*u, f[1]+.115*u, 1.2*u, .1*u);c.restore();
-      const P = tube3(h, k.E, [f[0], f[1]-.15*u], .5*u, .4*u, .32*u, .3);trace3(c, P, c3(col.pantsD, .7), .036*u, 5);trace3(c, P, c3(col.pants, s > 0 ? 1 : .9), 0);
+      forme(c, sh, c3(col.short ? col.skin : col.shoe), c3(col.short ? col.skinD : col.shoe, col.short ? .8 : .5), lw);c.fillStyle = col.short ? 'rgba(0,0,0,0)' : c3(col.shoe, .72);c.save();c.clip(sh);c.fillRect(f[0]-.6*u, f[1]+.115*u, 1.2*u, .1*u);c.restore();
+      const P = tube3(h, k.E, [f[0], f[1]-.15*u], .5*u, .4*u, .32*u, .3);if(col.short){const P2 = P.map(q => [q[0], q[1], q[2]*.76]);trace3(c, P2, c3(col.skinD, .82), .034*u, 5);trace3(c, P2, c3(col.skin, s > 0 ? 1 : .95), 0);trace3(c, P.slice(0, 34), c3(col.pantsD, .7), .05*u, 5);trace3(c, P.slice(0, 34), c3(col.pants, s > 0 ? 1 : .9), .014*u);continue;}trace3(c, P, c3(col.pantsD, .7), .036*u, 5);trace3(c, P, c3(col.pants, s > 0 ? 1 : .9), 0);
       c.lineCap = 'butt';for(const [st, w, e] of [[c3(col.pantsD, .7), .4, .016], [c3(col.pants, 1.25), .365, 0]]){c.strokeStyle = st;c.lineWidth = w*u;c.beginPath();c.moveTo(f[0], f[1]-(.12+e)*u);c.lineTo(f[0], f[1]+(.03+e)*u);c.stroke();}c.lineCap = 'round';
       c.strokeStyle = c3(col.pantsD, .9, .6);c.lineWidth = .02*u;for(const q of [-.06, .06]){c.beginPath();c.moveTo(k.E[0]-.14*u, k.E[1]+q*u);c.quadraticCurveTo(k.E[0], k.E[1]+(q+.05)*u, k.E[0]+.1*u, k.E[1]+q*u);c.stroke();}}
     const ba = new Path2D();ba.moveTo(hip[0]-.45*u, hip[1]-.25*u);ba.lineTo(hip[0]+.45*u, hip[1]-.25*u);ba.lineTo(hip[0]+.46*u, hip[1]+.14*u);ba.quadraticCurveTo(hip[0], hip[1]+.34*u, hip[0]-.46*u, hip[1]+.14*u);ba.closePath();c.fillStyle = c3(col.pants, .95);c.fill(ba);}
@@ -116,6 +124,9 @@ function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.
       c.strokeStyle = c3([214, 160, 90], 1, .85);c.lineWidth = .012;c.setLineDash([.03, .022]);c.beginPath();c.moveTo(s*.2+m, N+.42);c.lineTo(s*.2+m, 0);c.stroke();c.strokeRect(s*.36+m*.8-.11, N+.55, .22, .24);c.setLineDash([]);
       c.fillStyle = c3([214, 176, 110]);for(let i = 0;i < 4;i++){if(s < 0)continue;c.beginPath();c.arc(.235+m, N+.52+i*.3, .02, 0, TAU);c.fill();}}
     c.fillStyle = c3(col.topD, 1);c.fillRect(-.7, -.1, .53+m, .3);c.fillRect(.17+m, -.1, .6, .3);}
+  else if(col.haut === 'tee'){c.fillStyle = c3(col.topD, 1, .8);c.fillRect(-.7, -.05, 1.4, .02);if(col.bande){c.fillStyle = c3(col.bande);c.fillRect(-.8, N+.62, 1.6, .2);c.fillStyle = c3(col.topD, 1);c.fillRect(-.8, N+.86, 1.6, .05);}
+    const cl = new Path2D();cl.ellipse(m*.4, N-.02, .23, .17, 0, 0, TAU);forme(c, cl, c3(col.skinD, 1.1), c3(col.topD, .95), .05);
+    if(col.sifflet){c.strokeStyle = '#e23b3b';c.lineWidth = .026;c.beginPath();c.moveTo(-.2+m*.4, N+.08);c.quadraticCurveTo(-.1+m, N+.6, m+Math.sin(TNOW*2)*.01, N+.72);c.quadraticCurveTo(.12+m, N+.6, .2+m*.4, N+.08);c.stroke();c.fillStyle = '#39404f';c.beginPath();c.roundRect(-.09+m, N+.71, .16, .075, .02);c.arc(.03+m, N+.78, .06, 0, TAU);c.fill();c.fillStyle = '#c9ced8';c.beginPath();c.arc(.03+m, N+.78, .025, 0, TAU);c.fill();}}
   else{c.fillStyle = c3(col.topD, 1);c.fillRect(-.7, -.11, 1.4, .3);c.strokeStyle = c3(col.topD, 1, .35);c.lineWidth = .014;for(let i = -7;i < 8;i++){c.beginPath();c.moveTo(i*.08+m*.4, N+.2);c.quadraticCurveTo(i*.085+m, -.8, i*.075, -.1);c.stroke();}
     const cr = new Path2D();cr.roundRect(-.2, N-.16, .4, .26, .08);forme(c, cr, c3(col.top, 1.05), td, .016);}
   // ombre portée de la tête et plis de taille
