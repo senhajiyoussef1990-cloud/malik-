@@ -38,17 +38,36 @@ function main3(c, x, y, ang, u, type, col, cote = 1){const s = u*.98;c.save();c.
   c.strokeStyle = c3(col.skinD, 1, .75);c.lineWidth = .013;for(const q of sep){c.beginPath();c.moveTo(q[0], q[1]);c.lineTo(q[2], q[3]);c.stroke();}
   if(type === 'paume' || type === 'open'){c.lineWidth = .012;c.strokeStyle = c3(col.skinD, 1, .55);c.beginPath();c.moveTo(.03, -.05);c.quadraticCurveTo(.1, 0, .05, .08);c.moveTo(.17, -.06);c.quadraticCurveTo(.12, .01, .16, .08);c.stroke();}
   c.restore();}
-function bras3(c, S, a, u, col, side){const L1 = .86, L2 = .8;const to = a.to, T = [S[0]+(to[0]-S[2])*u, S[1]+(to[1]-S[3])*u];
-  let bend = a.bend;if(!bend){const e = b => {const E = ik([S[0], S[1]], T, L1*u, L2*u, b).E;return E[1]*1+side*(E[0]-S[0])*.32;};bend = e(1) >= e(-1) ? 1 : -1;}
-  const r = ik([S[0], S[1]], T, L1*u, L2*u, bend);const ang = a.ang ?? r.fa;const td = c3(col.topD, .72);
-  // la main part du bout de la manche
-  const mp = [r.W[0]+Math.cos(ang)*.17*u, r.W[1]+Math.sin(ang)*.17*u];
-  const pli = Math.abs(((r.fa-Math.atan2(r.E[1]-S[1], r.E[0]-S[0])+Math.PI*3)%TAU)-Math.PI);const P = tube3([S[0], S[1]], r.E, [r.W[0]-Math.cos(r.fa)*.1*u, r.W[1]-Math.sin(r.fa)*.1*u], .42*u, .33*u, .25*u);const nx = Math.cos(r.fa+1.57), ny = Math.sin(r.fa+1.57);const ct = c3(col.top, side > 0 ? 1 : .94);
+/* ANATOMIE DU BRAS (vue de face). L'épaule s'écarte le moins possible (angle th : 0 = bras le long du corps, 90° = à l'horizontale, 170° = levé) ;
+   le coude reste donc en bas ou vers l'extérieur, jamais plié à l'envers. L'avant-bras peut venir vers nous (raccourci), pas s'allonger.
+   Le poignet ne casse pas à plus de 50°. JOINTS3 garde les angles pour le contrôle automatique. */
+const L1B = .86, L2B = .8, RAD = Math.PI/180;let JOINTS3 = null;
+function epaule3(dx, dy, side){ // cible relative à l'épaule, en u ; renvoie l'angle d'écartement (rad)
+  let best = null, bc = 1e9;const X = dx*side;for(let d = -24;d <= 170;d += 1){const th = d*RAD, ex = L1B*Math.sin(th), ey = L1B*Math.cos(th), fx = X-ex, fy = dy-ey, l = Math.hypot(fx, fy);
+    let k = Math.abs(d-10)/60;if(l > L2B)k += (l-L2B)*60;if(l < .4)k += (.4-l)*8;
+    // avant-bras vers le bas : il prolonge le bras ou rentre vers le corps, il ne part pas vers l'extérieur
+    const up = Math.atan2(ex, ey), fo = Math.atan2(fx, fy);let ou = fo-up;if(ou > Math.PI)ou -= TAU;if(ou < -Math.PI)ou += TAU;if(fy > -.1 && ou > .12)k += (ou-.12)*2.2*clamp((fy+.1)/.3);
+    if(k < bc){bc = k;best = th;}}
+  return best;}
+function pose3(S0, to, ang, side){let dx = to[0]-S0[2], dy = to[1]-S0[3];const dm = Math.hypot(dx, dy);if(dm < .5){const q = .5/(dm||1);dx = dm ? dx*q : side*.3;dy = dm ? dy*q : .4;}
+  const th = epaule3(dx, dy, side), ex = side*Math.sin(th)*L1B, ey = Math.cos(th)*L1B, l = Math.hypot(dx-ex, dy-ey), fa = Math.atan2(dy-ey, dx-ex);let dv = (ang ?? fa)-fa;while(dv > Math.PI)dv -= TAU;while(dv < -Math.PI)dv += TAU;
+  return {th, l:Math.min(l, L2B), hors:Math.max(0, l-L2B), fa, dv:clamp(dv, -50*RAD, 50*RAD), dv0:dv};}
+// a.mix = {de:[x,y,ang], k} : on passe d'une pose à l'autre en faisant tourner l'épaule et le coude, jamais en déplaçant la main en ligne droite
+function bras3(c, S0, a, u, col, side){let q = pose3(S0, a.to, a.ang, side);
+  if(a.mix && a.mix.k < 1){const p = pose3(S0, a.mix.de, a.mix.de[2], side), k = a.mix.k;let d = q.fa-p.fa;while(d > Math.PI)d -= TAU;while(d < -Math.PI)d += TAU;if(Math.abs(d) > 2.5 && d*side > 0)d -= TAU*side; // de bas en haut : l'avant-bras passe par l'extérieur
+    q = {th:lerp(p.th, q.th, k), l:lerp(p.l, q.l, k), fa:p.fa+d*k, dv:lerp(p.dv, q.dv, k), dv0:q.dv0, hors:q.hors};}
+  const th = q.th, l = q.l, fa = q.fa, dv = q.dv, dv0 = q.dv0;const haus = clamp((th/RAD-70)/90)*.1;const S = [S0[0]-side*haus*.3*u, S0[1]-haus*u];const E = [S[0]+side*Math.sin(th)*L1B*u, S[1]+Math.cos(th)*L1B*u];
+  const W = [E[0]+Math.cos(fa)*l*u, E[1]+Math.sin(fa)*l*u];const ang = fa+dv;
+  // pouce : vers le haut ou vers le milieu du corps (rotation douce de l'avant-bras)
+  const pd = Math.sin(ang)*-side*.6+Math.cos(ang)*.8, cote = a.cote ?? (pd < 0 ? -1 : 1)*Math.max(.35, Math.min(1, Math.abs(pd)*3.2));
+  if(JOINTS3)JOINTS3.push({side, epaule:th/RAD, poignet:dv/RAD, voulu:dv0/RAD, av:l/L2B, E:[(E[0]-S0[0])/u, (E[1]-S0[1])/u], W:[(W[0]-S0[0])/u, (W[1]-S0[1])/u], hors:q.hors});
+  const r = {E, W, fa};const td = c3(col.topD, .72);
+  const pli = Math.abs(((r.fa-Math.atan2(r.E[1]-S[1], r.E[0]-S[0])+Math.PI*3)%TAU)-Math.PI);const P = tube3([S[0], S[1]], r.E, [r.W[0]-Math.cos(r.fa)*.1*u, r.W[1]-Math.sin(r.fa)*.1*u], .42*u, .33*u, .25*u);const ct = c3(col.top, side > 0 ? 1 : .94);
   trace3(c, P, td, .036*u, 15);trace3(c, P, ct, 0);
-  // plis au creux du coude
   const M = [(S[0]+r.W[0])/2, (S[1]+r.W[1])/2], md = Math.atan2(M[1]-r.E[1], M[0]-r.E[0]);if(pli > .5){c.strokeStyle = c3(col.topD, .85, .75);c.lineWidth = .02*u;for(const k of [-.32, .32]){const a0 = md+k;c.beginPath();c.moveTo(r.E[0]+Math.cos(a0)*.1*u, r.E[1]+Math.sin(a0)*.1*u);c.lineTo(r.E[0]-Math.cos(a0-k*2)*.05*u, r.E[1]-Math.sin(a0-k*2)*.05*u);c.stroke();}}
+  const mp = [r.W[0]+Math.cos(ang)*.17*u, r.W[1]+Math.sin(ang)*.17*u];
   if(a.objet)a.objet(c, mp, ang, u);
-  main3(c, r.W[0]+Math.cos(ang)*.02*u, r.W[1]+Math.sin(ang)*.02*u, ang, u, a.hand || 'rest', col, a.cote ?? (side > 0 ? 1 : -1));
+  main3(c, r.W[0]+Math.cos(ang)*.02*u, r.W[1]+Math.sin(ang)*.02*u, ang, u, a.hand || 'rest', col, cote);
   // poignet
   const q0 = [r.W[0]-Math.cos(r.fa)*.1*u, r.W[1]-Math.sin(r.fa)*.1*u], q1 = [r.W[0]+Math.cos(r.fa)*.045*u, r.W[1]+Math.sin(r.fa)*.045*u];c.lineCap = 'butt';for(const [st, w, e] of [[td, .315, .016], [c3(col.topD, 1.05), .28, 0]]){c.strokeStyle = st;c.lineWidth = w*u;c.beginPath();c.moveTo(q0[0]-Math.cos(r.fa)*e*u, q0[1]-Math.sin(r.fa)*e*u);c.lineTo(q1[0]+Math.cos(r.fa)*e*u, q1[1]+Math.sin(r.fa)*e*u);c.stroke();}c.lineCap = 'round';
   if(a.objetApres)a.objetApres(c, mp, ang, u);return {W:r.W, E:r.E, ang, fa:r.fa, main:mp};}
@@ -63,6 +82,8 @@ function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.
   // jambes
   if(!o.sansJambes){for(const s of [-1, 1]){const ph = wk != null ? wk+(s > 0 ? 0 : Math.PI) : 0;const h = [hip[0]+s*.21*u, hip[1]+.02*u];let f = [o.x+s*.27*u, o.sol-.17*u];if(wk != null){f[0] = o.x+s*.12*u+Math.sin(ph)*.5*u*Math.sign(o.turn||1);f[1] -= Math.max(0, Math.cos(ph))*.24*u;}
       const k = ik(h, f, 1.18*u, 1.165*u, wk != null ? (o.turn >= 0 ? -1 : 1) : -s);
+      // de face, le genou plie vers nous : la jambe reste droite, à peine ouverte quand le corps descend
+      if(wk == null){const g = Math.min(.03+o.dip*.35, .3);k.E = [(h[0]+f[0])/2+s*g*u, (h[1]+f[1])/2];}
       const sh = new Path2D(), d = wk != null || Math.abs(o.turn) > .45 ? Math.sign(o.turn) : s*.45;sh.moveTo(f[0]-.15*u, f[1]-.02*u);sh.lineTo(f[0]+.15*u, f[1]-.02*u);sh.bezierCurveTo(f[0]+(.17+.2*Math.max(0, d))*u, f[1]+.02*u, f[0]+(.18+.24*Math.max(0, d))*u, f[1]+.1*u, f[0]+(.17+.24*Math.max(0, d))*u, f[1]+.17*u);sh.lineTo(f[0]-(.17+.24*Math.max(0, -d))*u, f[1]+.17*u);sh.bezierCurveTo(f[0]-(.18+.24*Math.max(0, -d))*u, f[1]+.1*u, f[0]-(.17+.2*Math.max(0, -d))*u, f[1]+.02*u, f[0]-.15*u, f[1]-.02*u);sh.closePath();
       forme(c, sh, c3(col.shoe), c3(col.shoe, .5), lw);c.fillStyle = c3(col.shoe, .72);c.save();c.clip(sh);c.fillRect(f[0]-.6*u, f[1]+.115*u, 1.2*u, .1*u);c.restore();
       const P = tube3(h, k.E, [f[0], f[1]-.15*u], .5*u, .4*u, .32*u, .3);trace3(c, P, c3(col.pantsD, .7), .036*u, 5);trace3(c, P, c3(col.pants, s > 0 ? 1 : .9), 0);
