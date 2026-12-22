@@ -16,19 +16,11 @@ function couvre(c, im, cx, cy, w, h, z = 1, fx = .5, fy = .4, levre = null) {
 const MOUV = [ // [zoom début, zoom fin, fx début, fx fin, fy début, fy fin]
   [1.0, 1.14, .5, .5, .3, .2], [1.16, 1.02, .5, .5, .2, .3], [1.12, 1.12, .4, .6, .2, .2], [1.12, 1.12, .6, .4, .2, .2], [1.12, 1.16, .5, .5, .62, .2],
 ];
-// bouche dessinée à montrer : cadence anime (12 images/s), trois positions, retour au dessin d'origine dans les silences
-const BOUCHES = {};
+// bouche dessinée à montrer : cadence anime (12 images/s) ; la suite des positions vient de l'analyse de la voix (levres.py)
+const BOUCHES = {}, PISTES = {};
 function levreDe(cle, X) {
-  const b = BOUCHES[cle], p = X.plan; if (!b || !p.voix || p.voix.off) return null;
-  const k = Math.floor(X.k * 12) / 12; if (k < p.voixDebut - .04 || k > p.voixDebut + p.voixDuree) return null;
-  // une même position ne tient jamais plus de 2 temps : la bouche bat au rythme des syllabes
-  let e = 'f', tenue = 0;
-  for (let n = Math.ceil((p.voixDebut - .04) * 12), N = Math.round(k * 12); n <= N; n++) {
-    const v = ouvertureBouche(p, n / 12); let s = v < .12 ? 'f' : v < .42 ? 'm' : 'o';
-    if (s !== 'f' && s === e && tenue >= 2) s = s === 'o' ? 'm' : v > .27 ? 'o' : 'f';
-    tenue = s === e ? tenue + 1 : 1; e = s;
-  }
-  return e === b[4] ? null : { im: IMAGES[`bouche_${cle}_${e}`], b };
+  const b = BOUCHES[cle], p = X.plan, s = PISTES[p.id]; if (!b || !s) return null;
+  const e = s[Math.floor((X.k - p.voixDebut) * 12)]; return !e || e === b[4] ? null : { im: IMAGES[`bouche_${cle}_${e}`], b };
 }
 function plein(c, X, cles, p) {
   const n = cles.length, m = Math.min(n - 1, Math.floor(X.k / X.d * n)), d = X.d / n, k = X.k - m * d, im = IMAGES[cles[m]];
@@ -79,7 +71,7 @@ cadreCases = function (c, X, L) {
     return { ...k, dessin: e => { couvre(e, im, 540, (Math.max(...b) + Math.min(...b)) / 2, Math.max(...a) - Math.min(...a) + 20, Math.max(...b) - Math.min(...b) + 20, 1.02 + .1 * easeInOut(seg(X.k, 0, X.d)), .5, .4);
       if (X.plan.plan === 'signature') { onomato(e, 'ドキ', 880, 300, 120, .15, '#000', '#fff'); onomato(e, 'ドキ', 190, 740, 90, -.15, '#000', '#fff'); } } }; }));
 };
-window.chargerImages = chargerImages; window.chargerBouches = b => Object.assign(BOUCHES, b);
+window.chargerImages = chargerImages; window.chargerBouches = (b, p) => { Object.assign(BOUCHES, b); Object.assign(PISTES, p); };
 // étalonnage allégé : les illustrations ont déjà leur lumière
 const etalAvant = etalonnage;
 etalonnage = function (c, cv) { const A = AMB; AMB = { ...A, bloom: A.bloom * .2, fort: A.fort * .4 }; etalAvant(c, cv); AMB = A; };

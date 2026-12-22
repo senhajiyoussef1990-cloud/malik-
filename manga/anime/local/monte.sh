@@ -1,7 +1,8 @@
 #!/bin/bash
-# monte.sh NN : netteté, rendu vidéo (2 moitiés en parallèle) et son d'origine
+# monte.sh NN : netteté, bouches, rendu vidéo (2 moitiés en parallèle) et son d'origine
 cd /home/user/malik-/manga/anime/local; e=$1; E=../../le_manipulateur/ep$e; T=../ep$e/travail; mkdir -p $T
 /tmp/claude-0/venv-img/bin/python nettete.py ep$e
+HF_HUB_DISABLE_XET=1 /tmp/claude-0/venv-img/bin/python levres.py ep$e 2>&1 | grep -v Warn || exit 1
 D=$(python3 -c "import json;print(json.load(open('$E/travail/episode.json'))['duree'])"); M=$(python3 -c "print(int($D/2))")
 /tmp/claude-0/venv-img/bin/python ../musique/mixe.py $e
 node ../../outils/rendu.js $E --anime ../ep$e --sortie $T/a.mp4 --de 0 --a $M & node ../../outils/rendu.js $E --anime ../ep$e --sortie $T/b.mp4 --de $M & wait

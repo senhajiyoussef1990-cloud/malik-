@@ -20,8 +20,8 @@ const arg = n => { const i = process.argv.indexOf(n); return i > 0 ? process.arg
     for (const f of fs.readdirSync(o)) if (f.endsWith('_portrait.png')) urls['fiche_' + f.slice(0, -13)] = 'data:image/png;base64,' + fs.readFileSync(path.join(o, f)).toString('base64');
     await page.addScriptTag({ path: path.join(__dirname, '..', 'moteur', 'anime.js') });
     const bd = path.resolve(arg('--anime'), 'bouches'), bj = path.join(bd, 'bouches.json');   // bouches animées
-    if (fs.existsSync(bj)) { const B = JSON.parse(fs.readFileSync(bj)); for (const k in B) if (B[k]) for (const s of 'fmo') if (s !== B[k][4]) urls[`bouche_${k}_${s}`] = 'data:image/png;base64,' + fs.readFileSync(path.join(bd + '_n', `${k}_${s}.png`)).toString('base64');
-      await page.evaluate(b => chargerBouches(b), B); }
+    if (fs.existsSync(bj)) { const B = JSON.parse(fs.readFileSync(bj)); for (const k in B) if (B[k]) for (const s of 'fmeou') if (s !== B[k][4]) urls[`bouche_${k}_${s}`] = 'data:image/png;base64,' + fs.readFileSync(path.join(bd + '_n', `${k}_${s}.png`)).toString('base64');
+      await page.evaluate(([b, p]) => chargerBouches(b, p), [B, JSON.parse(fs.readFileSync(path.join(bd, 'pistes.json')))]); }
     await page.evaluate(u => chargerImages(u), urls);
   }
   const capture = t => page.evaluate(t => { dessiner(t); return document.getElementById('c').toDataURL('image/jpeg', .92); }, t).then(u => Buffer.from(u.split(',')[1], 'base64'));
