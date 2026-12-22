@@ -9,5 +9,10 @@
 "ep03:p25": {"ouvert": true, "forme": "D", "etire": [1.15, 1.15]},
 "ep02:p26": {"seuil": 95},
 "ep02:p12": {"decale": 0},
-"ep02:p11": "non"
+"ep02:p11": "non",
+"ep04:p14": "non",
+"ep04:p11c": {"coins": [[872, 976], [926, 952]], "haut": [899, 964], "ouvert": false},
+"ep04:p21": "non",
+"ep04:p19c": {"coins": [[862, 1118], [1106, 1172]], "haut": [985, 1172], "ouvert": false, "decale": 0, "lacet": 0.3, "peaux": [[1080, 1120]], "part": 0.01},
+"ep04:p22b": {"decale": 1}
 }

@@ -13,7 +13,7 @@ class Bouche:
     def __init__(s, im, pts, F, opt, v):   # im RVB float 0..255, pts coins gauche/droite + haut + bas, F largeur du visage, v les 28 points du visage
         s.im = im; G, H, D, B = [np.asarray(p, float) for p in pts]; s.F = F; v = np.asarray(v, float); s.v = v
         a = v[17:23].mean(0) - v[11:17].mean(0); a = a if np.linalg.norm(a) > .15 * F else v[4] - v[0]; a = a / (np.linalg.norm(a) + 1e-6); a = a * (np.sign(a[0]) or 1)   # inclinaison de la tête
-        tour = lambda p, i, j: float(np.clip(((p - v[i]) @ a - (v[j] - p) @ a) / (abs((v[j] - v[i]) @ a) + 1e-6), -1, 1)); s.lacet = max(tour(v[23], 0, 4), tour((G + D) / 2, 1, 3), key=abs)   # -1 de profil vers la gauche, 0 de face, 1 vers la droite
+        tour = lambda p, i, j: float(np.clip(((p - v[i]) @ a - (v[j] - p) @ a) / (abs((v[j] - v[i]) @ a) + 1e-6), -1, 1)); s.lacet = opt.get('lacet', max(tour(v[23], 0, 4), tour((G + D) / 2, 1, 3), key=abs))   # -1 de profil vers la gauche, 0 de face, 1 vers la droite
         if 'coins' not in opt and np.linalg.norm(D - G) < .1 * F: m = (G + D) / 2; G, D = m - a * .075 * F, m + a * .075 * F; H = B = m; opt = {'ouvert': False, **opt}   # bouche minuscule : la pente mesurée ne vaut rien
         s.G, s.D = G, D; L = np.linalg.norm(D - G); s.ex = (D - G) / L; s.ey = np.array([-s.ex[1], s.ex[0]]); s.L = L
         s.c = (G + D) / 2; s.t = float(np.clip((((H + B) / 2 - s.c) @ s.ex) / L, -.28, .28)); s.ouvert = opt.get('ouvert', (B - H) @ s.ey > .19 * L)
@@ -23,20 +23,26 @@ class Bouche:
         if any(q in A for q in ('smil', 'smirk', 'grin', 'laugh')): s.creux = max(s.creux, .05 if s.ouvert else .035)
         elif any(q in A for q in ('cry', 'tear', 'sad', 'sob', 'worr', 'scared', 'desper', 'guilt', 'asham')): s.creux = min(s.creux, -.045)
         else: s.creux = min(s.creux, -.01)
-        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.seuil = opt.get('seuil', 45);  s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F * (1 - .3 * abs(s.lacet)), .27 * F * (1 - .15 * abs(s.lacet)))) * opt.get('taille', 1)
+        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.seuil = opt.get('seuil', 45); s.part = opt.get('part', .1); s.plus = opt.get('peaux', []);  s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F * (1 - .3 * abs(s.lacet)), .27 * F * (1 - .15 * abs(s.lacet)))) * opt.get('taille', 1)
         s.p0 = s.t * L; g = int(g); s.decale = -g if abs(s.lacet) > .3 and s.contour(0, g) - L / 2 < .17 * F else 0   # coin de la bouche tout près du bord du visage
         s.decale = opt.get('decale', s.decale); s.peau = s.teinte(); u, v = s.grille(); joue = np.median(s.im[(-g * u > .1 * L) & (-g * u < .8 * L) & (np.abs(v) < .1 * F)], 0); s.ecart = np.abs(s.im - joue).sum(-1) if s.decale else np.min([np.abs(s.im - q).sum(-1) for q in s.peaux], 0); s.ecart = cv2.morphologyEx((s.ecart > 80).astype(np.uint8), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
         s.fond = s.efface(); s.ecart = np.abs(s.fond - joue).sum(-1) if s.decale else np.min([np.abs(s.fond - q).sum(-1) for q in s.peaux], 0); s.ecart = cv2.morphologyEx((s.ecart > 75).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
     def contour(s, y, g):   # distance du milieu de la bouche au contour du visage (repères), à la hauteur y, côté g
         q = np.array([[(p - s.c) @ s.ex, (p - s.c) @ s.ey] for p in (s.v[[0, 1, 2]] if g < 0 else s.v[[4, 3, 2]])]); o = np.argsort(q[:, 1]); return g * float(np.interp(y, q[o, 1], q[o, 0]))
-    def bord(s, y, g, vertical=False):   # distance au bord réel (couleur), contrôlée par les repères
+    def bord(s, y, g, vertical=False, brut=False):   # distance au bord réel (couleur), contrôlée par les repères
         m = 1.2 * s.F; d = 0; h, w = s.ecart.shape
         while d < m:
             p = s.pt(s.p0, d) if vertical else s.pt(s.p0 + g * d, y); x, z = int(p[0]), int(p[1])
             if not (0 <= x < w and 0 <= z < h) or s.ecart[z, x]: break
             d += 1
         if vertical: return d if d > .1 * s.F else m
-        c = s.contour(y, g) - g * s.p0; return d if (.3 * s.L < d < c + .1 * s.F if s.decale else abs(d - c) < .1 * s.F) else .93 * c
+        c = s.contour(y, g) - g * s.p0
+        if brut: return d if .3 * s.L < d < c + .1 * s.F else np.nan
+        return d if (.3 * s.L < d < c + .1 * s.F if s.decale else abs(d - c) < .1 * s.F) else .93 * c
+    def limite(s, v, k, e):   # position du bord du visage à chaque hauteur ; les hauteurs où l'ancienne bouche le cache sont déduites des voisines
+        Y = np.arange(-e, e + .005, .01) * s.F; X = np.array([s.bord(q, k, brut=True) for q in Y]); ok = ~np.isnan(X)
+        if not ok.any(): X = np.array([.93 * (s.contour(q, k) - k * s.p0) for q in Y]); ok[:] = True
+        X = np.interp(Y, Y[ok], X[ok]); X = np.minimum(np.minimum(X, np.append(X[1:], X[-1])), np.append(X[0], X[:-1])); return k * s.p0 + np.interp(v, Y, X) - .014 * s.F
     def largeurs(s, l, haut, bas):   # (demi-largeur gauche, droite, décalage) : la bouche suit le côté du visage et ne dépasse jamais
         n = [l * (1 + 2 * s.tb), l * (1 - 2 * s.tb)]; c = s.p0; marge = .022 * s.F; Y = np.linspace(haut, bas, 5)
         for i, g in enumerate((-1, 1)):
@@ -51,6 +57,7 @@ class Bouche:
         peau = lambda c: not (c.max() < m.max() and sat(c) < sat(m) - .2) and not (c[1] / (c[0] + 1e-6) < min(.3, m[1] / (m[0] + 1e-6) - .22))   # ni fond gris sombre, ni écharpe rouge
         if len(p) > 200:   # visage à moitié dans l'ombre : deux couleurs de peau
             cv2.setRNGSeed(7); _, et, C = cv2.kmeans(p.astype(np.float32), 3, None, (3, 20, 1.), 2, cv2.KMEANS_PP_CENTERS); s.peaux += [C[i] for i in range(3) if (et == i).mean() > .14 and .42 < C[i].max() / m.max() < 2.2 and C[i][0] >= C[i][2] - 25 and peau(C[i])]
+        s.peaux += [np.median(s.im[int(y) - 4:int(y) + 5, int(x) - 4:int(x) + 5].reshape(-1, 3), 0) for x, y in s.plus]   # couleurs de peau indiquées à la main
         q = p[np.abs(p - m).sum(1) < 60]; return np.median(q, 0) if len(q) > 50 else m
     def efface(s):
         u, v = s.grille(); im = s.im.astype(np.uint8); F, L = s.F, s.L
@@ -59,7 +66,9 @@ class Bouche:
             E = L / 2 * np.where(u < 0, s.etire[0], s.etire[1]); hh = max(-s.haut, .02 * F); bb = max(s.bas, .02 * F); cy = (s.haut + s.bas) / 2; b = (s.bas - s.haut) / 2   # coins à v = 0 ; l'ovale centré couvre les bouches grandes ouvertes
             r = lambda mu, mv: ((u / (E + mu * F)) ** 2 + (v / (np.where(v < 0, hh, bb) + mv * F)) ** 2 < 1) | ((s.forme != 'D') & ((u / (E + mu * F)) ** 2 + ((v - cy) / (b + mv * F)) ** 2 < 1))
             m = cv2.dilate((r(.0, .01) | (r(.02, .05) & (ecart > 36))).astype(np.uint8), np.ones((5, 5), np.uint8)); m &= r(.022, .055).astype(np.uint8)
-            n, C = cv2.connectedComponents(m); garde = np.unique(C[r(-.03, -.0)]); m = (np.isin(C, garde) & (C > 0)).astype(np.uint8); source = cv2.dilate((ecart > s.seuil).astype(np.uint8), np.ones((9, 9), np.uint8))
+            n, C = cv2.connectedComponents(m); garde = np.unique(C[r(-.03, -.0)]); m = (np.isin(C, garde) & (C > 0)).astype(np.uint8)
+            if s.decale: k = -int(np.sign(s.decale)); m &= (u * k < s.limite(v, k, .25)).astype(np.uint8)
+            source = cv2.dilate((ecart > s.seuil).astype(np.uint8), np.ones((9, 9), np.uint8))
         else:   # trait de la bouche et petite ombre sous la lèvre : tout ce qui se détache de la peau lissée, sans toucher au contour du visage
             k = int(.075 * F) | 1; lisse = cv2.medianBlur(im, min(k, 99)); e = np.abs(s.im - lisse).sum(-1) > 16; y = s.ligne * L * (1 - np.clip(2 * u / L, -1, 1) ** 2)
             z = (np.abs(u) < L / 2 + .045 * F) & (v > min(s.haut, s.bas, 0) - .035 * F) & (v < max(s.haut, s.bas, 0) + .085 * F); bord = z & ~cv2.erode(z.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
@@ -70,10 +79,10 @@ class Bouche:
             libre = z & e & ~np.isin(C, touche); trait = e & (np.abs(u) < L / 2 + .012 * F) & (np.abs(v - y) < .03 * F)
             m = cv2.dilate((libre | trait).astype(np.uint8), np.ones((9, 9), np.uint8))
             if s.decale:   # profil : l'effacement s'arrête au vrai bord du visage, lu juste au-dessus et juste au-dessous du trait
-                k = -int(np.sign(s.decale)); Y = np.arange(-.09, .1, .01) * F; X = np.array([s.bord(q, k) for q in Y]); X = np.minimum(np.minimum(X, np.roll(X, 1)), np.roll(X, -1)); limite = k * s.p0 + np.interp(v, Y, X) - .014 * F
+                k = -int(np.sign(s.decale)); limite = s.limite(v, k, .09)
                 m &= ((u * k < limite) & (cv2.erode((ecart < 60).astype(np.uint8), np.ones((3, 3), np.uint8)) | (np.abs(v - y) < .012 * F))).astype(np.uint8); source = cv2.dilate((ecart > 45).astype(np.uint8), np.ones((7, 7), np.uint8))   # profil : on ne touche pas au contour
         n, C = cv2.connectedComponents((np.maximum(m, source) == 0).astype(np.uint8)); N = np.bincount(C[s.tour], minlength=n).astype(float); N[0] = 0
-        garde = np.flatnonzero((N > .1 * N.sum()) | (N == N.max())) if N.sum() else np.arange(1, n)   # seulement la peau qui touche la bouche : ni le décor derrière le contour, ni les vêtements
+        garde = np.flatnonzero((N > s.part * N.sum()) | (N == N.max())) if N.sum() else np.arange(1, n)   # seulement la peau qui touche la bouche : ni le décor derrière le contour, ni les vêtements
         bon = np.isin(C, garde[garde > 0]).astype(np.float32); f = np.zeros_like(s.im); reste = np.ones(m.shape, np.float32)   # moyenne pondérée de la peau voisine, de plus en plus loin : aucun contour fantôme
         x0, y0 = np.maximum((s.c - .9 * F).astype(int), 0); x1, y1 = (s.c + .9 * F).astype(int); Z = np.s_[y0:y1, x0:x1]; fz = np.zeros_like(s.im[Z]); rz = np.ones(m[Z].shape, np.float32)
         for q in ((.012, .025, .05, .1) if s.ouvert else (.008, .016, .032, .064)):
@@ -162,6 +171,7 @@ def une(a):
     if 'coins' in o: P = [o['coins'][0], o.get('haut', np.mean(o['coins'], 0)), o['coins'][1], o.get('bas', o.get('haut', np.mean(o['coins'], 0)))]
     if P[0][0] > P[2][0]: P[0], P[2] = P[2], P[0]
     v = np.asarray(q['v'], float) * e; P = [np.asarray(p, float) * e for p in P]; FV = q['F'] * e; W, H = im.size; X, Y = np.maximum((np.mean(P, 0) - 1.1 * FV).astype(int), 0); im = im.crop((X, Y, min(W, int(X + 2.2 * FV)), min(H, int(Y + 2.2 * FV))))   # on ne travaille que sur le visage
+    if 'peaux' in o: o = {**o, 'peaux': [np.asarray(p, float) * e - [X, Y] for p in o['peaux']]}
     B = Bouche(np.asarray(im, np.float32), [p - [X, Y] for p in P], FV, o, v - [X, Y]); base = 'o' if B.ouvert else 'f'
     for e in 'fmeou':
         if e != base: n, m, (x0, y0, x1, y1) = B.dessine(e); Image.fromarray(np.dstack([n, (m * 255).astype(np.uint8)])[y0:y1, x0:x1]).save(f'{R}/bouches_n/{cle}_{e}.png')
