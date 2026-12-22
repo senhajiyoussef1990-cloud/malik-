@@ -6,14 +6,30 @@ async function chargerImages(urls) {
 }
 // couvre un rectangle centré (cx, cy, w, h) avec l'image ; z zoom, fx/fy point visé (0..1)
 const borne = (v, a, b) => Math.min(b, Math.max(a, v));
-function couvre(c, im, cx, cy, w, h, z = 1, fx = .5, fy = .4) {
+function couvre(c, im, cx, cy, w, h, z = 1, fx = .5, fy = .4, levre = null) {
     const s = Math.max(w / im.width, h / im.height) * z, iw = im.width * s, ih = im.height * s;
     c.imageSmoothingQuality = 'high';
-    c.drawImage(im, borne(cx - iw * fx, cx + w / 2 - iw, cx - w / 2), borne(cy - ih * fy, cy + h / 2 - ih, cy - h / 2), iw, ih);
+    const x = borne(cx - iw * fx, cx + w / 2 - iw, cx - w / 2), y = borne(cy - ih * fy, cy + h / 2 - ih, cy - h / 2);
+    c.drawImage(im, x, y, iw, ih);
+    if (levre) c.drawImage(levre.im, x + levre.b[0] * iw, y + levre.b[1] * ih, levre.b[2] * iw, levre.b[3] * ih);
 }
 const MOUV = [ // [zoom début, zoom fin, fx début, fx fin, fy début, fy fin]
   [1.0, 1.14, .5, .5, .3, .2], [1.16, 1.02, .5, .5, .2, .3], [1.12, 1.12, .4, .6, .2, .2], [1.12, 1.12, .6, .4, .2, .2], [1.12, 1.16, .5, .5, .62, .2],
 ];
+// bouche dessinée à montrer : cadence anime (12 images/s), trois positions, retour au dessin d'origine dans les silences
+const BOUCHES = {};
+function levreDe(cle, X) {
+  const b = BOUCHES[cle], p = X.plan; if (!b || !p.voix || p.voix.off) return null;
+  const k = Math.floor(X.k * 12) / 12; if (k < p.voixDebut - .04 || k > p.voixDebut + p.voixDuree) return null;
+  // une même position ne tient jamais plus de 2 temps : la bouche bat au rythme des syllabes
+  let e = 'f', tenue = 0;
+  for (let n = Math.ceil((p.voixDebut - .04) * 12), N = Math.round(k * 12); n <= N; n++) {
+    const v = ouvertureBouche(p, n / 12); let s = v < .12 ? 'f' : v < .42 ? 'm' : 'o';
+    if (s !== 'f' && s === e && tenue >= 2) s = s === 'o' ? 'm' : v > .27 ? 'o' : 'f';
+    tenue = s === e ? tenue + 1 : 1; e = s;
+  }
+  return e === b[4] ? null : { im: IMAGES[`bouche_${cle}_${e}`], b };
+}
 function plein(c, X, cles, p) {
   const n = cles.length, m = Math.min(n - 1, Math.floor(X.k / X.d * n)), d = X.d / n, k = X.k - m * d, im = IMAGES[cles[m]];
   const M = MOUV[(hachage(p.id) + m * 2) % MOUV.length], u = easeInOut(seg(k, 0, d));
@@ -21,7 +37,7 @@ function plein(c, X, cles, p) {
   if (p.effet === 'focus' || p.final || p.secousse) secousse(c, p.secousse || 3, X.t);
   // coupe interne : petit choc de zoom ; la voix fait très légèrement « respirer » l'image
   const coupe = m > 0 ? .07 * (1 - easeOut(seg(k, 0, .22))) : 0;
-  couvre(c, im, 540 + bruit(X.t * .7, 11) * 5, 960 + bruit(X.t * .6, 23) * 4, W + 24, H + 24, lerp(M[0], M[1], u) + coupe + .008 * X.parle, lerp(M[2], M[3], u), lerp(M[4], M[5], u));
+  couvre(c, im, 540 + bruit(X.t * .7, 11) * 5, 960 + bruit(X.t * .6, 23) * 4, W + 24, H + 24, lerp(M[0], M[1], u) + coupe + .008 * X.parle, lerp(M[2], M[3], u), lerp(M[4], M[5], u), levreDe(cles[m], X));
   c.restore();
   // poussières de lumière au premier plan : donne de la profondeur
   const R = rng(hachage(p.id)); c.save(); c.globalCompositeOperation = 'screen';
@@ -63,7 +79,7 @@ cadreCases = function (c, X, L) {
     return { ...k, dessin: e => { couvre(e, im, 540, (Math.max(...b) + Math.min(...b)) / 2, Math.max(...a) - Math.min(...a) + 20, Math.max(...b) - Math.min(...b) + 20, 1.02 + .1 * easeInOut(seg(X.k, 0, X.d)), .5, .4);
       if (X.plan.plan === 'signature') { onomato(e, 'ドキ', 880, 300, 120, .15, '#000', '#fff'); onomato(e, 'ドキ', 190, 740, 90, -.15, '#000', '#fff'); } } }; }));
 };
-window.chargerImages = chargerImages;
+window.chargerImages = chargerImages; window.chargerBouches = b => Object.assign(BOUCHES, b);
 // étalonnage allégé : les illustrations ont déjà leur lumière
 const etalAvant = etalonnage;
 etalonnage = function (c, cv) { const A = AMB; AMB = { ...A, bloom: A.bloom * .2, fort: A.fort * .4 }; etalAvant(c, cv); AMB = A; };
