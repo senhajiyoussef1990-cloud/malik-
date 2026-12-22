@@ -7,6 +7,7 @@
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['alcool','bu','altérer','pression'].forEach(w=>RED_W.add(w));
 ['monte','organise','boira','sobre','retour','préparation'].forEach(w=>GREEN_W.add(w));
+excCouleur('Ne monte pas','monte');
 function soiree(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'dehors',T);return [B,b];}
 const NUIT=b=>ambiance(b,[{x:1220,y:700,r:900,c:'rgba(255,220,160,0.8)'},{x:600,y:900,r:1200,c:'rgba(160,180,230,0.35)'}],'#3a3e4a');
 function ami(b,T,x,y,u,o={}){acteur(b,'ami',x,y,u,{lean:0.05+Math.sin(T*1.5)*0.03,look:0.9,ex:{eye:0.55,brow:0,mouth:0.4},near:o.near||{to:[x+1.0*u,y+0.3*u],hand:'grip',ang:-1.4},far:{bend:-1}},{after:o.cles?f=>{f.save();f.translate(x+1.1*u,y+0.2*u);f.scale(0.35,0.35);ICO.cles(f);f.restore();}:null});}

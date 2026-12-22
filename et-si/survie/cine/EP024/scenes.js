@@ -1,6 +1,7 @@
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['éclaboussure','lésions','frotte','bandage','recouvre'].forEach(w=>RED_W.add(w));
 ['lave','lentilles','rinçage','tiède','paupières','aide','quinze','urgences','indique','produit'].forEach(w=>GREEN_W.add(w));
+excCouleur('ni autre produit','produit');
 function sdb(T,eau){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'sdb',T,{eau,eauY:1030});return [B,b];}
 const LUM=b=>ambiance(b,[LAMPE(760,300,1.1),LAMPE(500,1000,0.5,900)],'#7a7e84');
 function spray(b,x,y,s){b.save();b.translate(x,y);b.scale(s,s);b.fillStyle='#3aa0e0';b.beginPath();b.roundRect(-34,-30,68,120,14);b.fill();b.fillStyle='#f4f4f4';b.fillRect(-20,-70,40,42);b.fillRect(14,-70,40,16);b.fillStyle='#fff';b.beginPath();b.roundRect(-24,10,48,50,6);b.fill();b.restore();}

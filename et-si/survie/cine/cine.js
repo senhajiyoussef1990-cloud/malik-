@@ -225,10 +225,15 @@ function tag(c,s,y,a,kind='rouge',size=40){if(a<=0)return;const bg={rouge:'rgba(
 function title(c,kicker,lines,a,y=330,fs=78){if(a<=0)return;c.save();c.globalAlpha=a;c.textAlign='center';c.textBaseline='middle';c.font='900 58px M';c.letterSpacing='10px';c.fillStyle=PAL.etsi;c.shadowColor='rgba(0,0,0,0.75)';c.shadowBlur=18;c.fillText(kicker,W/2+5,y-14);c.shadowBlur=0;c.letterSpacing='0px';
   c.fillStyle=PAL.rouge;c.fillRect(W/2-46,y+42,92,6);c.font=`800 ${fs}px M`;c.fillStyle=PAL.blanc;c.shadowColor='rgba(0,0,0,0.8)';c.shadowBlur=24;lines.forEach((l,i)=>c.fillText(l,W/2,y+135+i*fs*1.18));c.restore();}
 const RED_W=new Set(['feu','fumer','fumer…','flammes','jamais','eau','boule','danger']),GREEN_W=new Set(['coupe','sors','112','couvercle']);
+// exceptions de couleur : un mot « vert » employé dans une interdiction (« ne sors pas ») doit s'afficher en rouge.
+// excCouleur('ne sors pas','sors') : le mot est rouge dans cette suite de mots seulement
+const EXC=[];const nuBare=s=>s.toLowerCase().replace(/[^a-zàâçéèêëîïôûùüÿ0-9…]/g,'');
+function excCouleur(suite,mot,col){const p=suite.split(' ').map(nuBare);EXC.push({p,i:p.indexOf(nuBare(mot)),col:col||PAL.rouge});}
+let EXC_MAP=null;function excDe(tk){if(!EXC.length)return null;if(!EXC_MAP){EXC_MAP=new Map();const all=CAPS.flatMap(x=>x.toks),b=all.map(k=>nuBare(k.w));for(const e of EXC)for(let i=0;i+e.p.length<=b.length;i++)if(e.p.every((q,j)=>q===b[i+j]))EXC_MAP.set(all[i+e.i],e.col);}return EXC_MAP.get(tk)||null;}
 function captions(c,T){const cp=CAPS.find(x=>T>=x.s&&T<x.e);if(!cp)return;const k=clamp((T-cp.s)/0.12);c.save();c.globalAlpha=k;c.font='800 60px M';c.textBaseline='middle';c.lineJoin='round';
-  const sp=c.measureText(' ').width;const lines=[[]];let lw=0;for(const tk of cp.toks){const w=c.measureText(tk.w).width;if(lw+w>860&&lines[lines.length-1].length){lines.push([]);lw=0;}lines[lines.length-1].push({w:tk.w,width:w});lw+=w+sp;}
+  const sp=c.measureText(' ').width;const lines=[[]];let lw=0;for(const tk of cp.toks){const w=c.measureText(tk.w).width;if(lw+w>860&&lines[lines.length-1].length){lines.push([]);lw=0;}lines[lines.length-1].push({w:tk.w,width:w,exc:excDe(tk)});lw+=w+sp;}
   lines.slice(0,2).forEach((ln,i,arr)=>{const tot=ln.reduce((s,x)=>s+x.width,0)+sp*(ln.length-1);let x=W/2-tot/2;const y=1520+(i-(arr.length-1)/2)*76;
-    for(const tk of ln){const bare=tk.w.toLowerCase().replace(/[^a-zàâçéèêëîïôûùüÿ0-9…]/g,'');const col=RED_W.has(bare)?PAL.rouge:GREEN_W.has(bare)?PAL.vert:PAL.blanc;c.textAlign='left';c.lineWidth=12;c.strokeStyle='rgba(0,0,0,0.92)';c.strokeText(tk.w,x,y);c.fillStyle=col;c.fillText(tk.w,x,y);x+=tk.width+sp;}});c.restore();}
+    for(const tk of ln){const bare=tk.w.toLowerCase().replace(/[^a-zàâçéèêëîïôûùüÿ0-9…]/g,'');const col=tk.exc||(RED_W.has(bare)?PAL.rouge:GREEN_W.has(bare)?PAL.vert:PAL.blanc);c.textAlign='left';c.lineWidth=12;c.strokeStyle='rgba(0,0,0,0.92)';c.strokeText(tk.w,x,y);c.fillStyle=col;c.fillText(tk.w,x,y);x+=tk.width+sp;}});c.restore();}
 // rendu d'une image : SCENES[si](c, t local, durée, T global)
 let TNOW=0;
 function render(T,si,lt,dur){TNOW=T;ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.filter='none';ctx.clearRect(0,0,W,H);

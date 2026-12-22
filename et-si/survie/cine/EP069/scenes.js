@@ -1,4 +1,5 @@
 ['trembler','bloquer','câbles'].forEach(w=>RED_W.add(w));['arrêter','demeure','radio','attends','secours'].forEach(w=>GREEN_W.add(w));
+excCouleur('ne sors pas','sors');
 function route(T,o={}){return vueConducteur(T,{vitesse:o.v??1,mains:true,kmh:o.kmh});}
 function secoue(t,a){const s=shake(t,a);return {x:W*0.7+s.x,y:H/2+s.y,z:1.0};}
 const SCENES=[

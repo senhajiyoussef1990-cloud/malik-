@@ -7,6 +7,7 @@
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['maladroite','somnolente','difficilement','grave','cesser','ralentir','mouillés','bouillotte','chauffante','masse'].forEach(w=>RED_W.add(w));
 ['112','lieu','protège','secs','couverture','contact','opérateur'].forEach(w=>GREEN_W.add(w));
+excCouleur('de couverture chauffante','couverture');
 function hiver(T){const B=buf('w',WB,H),b=B.getContext('2d');neige(b,T);return [B,b];}
 const FROID=b=>ambiance(b,[{x:900,y:300,r:1800,c:'rgba(220,235,255,0.6)'}],'#b8c0cc');
 const ANORAK={...PERSOS.heros,shirt:[60,90,150],shirtD:[30,50,90]};

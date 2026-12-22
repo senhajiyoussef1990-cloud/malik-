@@ -7,6 +7,7 @@
 CONTOUR=6;MAIN=1.45;SIG_Y=1300;
 ['choc','expulse','racine','frotter','forcer','jamais','sécher','glace','violent','connaissance','vomissements'].forEach(w=>RED_W.add(w));
 ['dentiste','visible','rince-la','replacée','doucement','lait','sérum','physiologique','pars','112'].forEach(w=>GREEN_W.add(w));
+excCouleur('une dent de lait','lait');
 function terrain(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'terrain',T);return [B,b];}
 const JOUR=b=>ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.6)'}],'#c4c4c8');
 const SPORT={...PERSOS.heros,shirt:[210,60,60],shirtD:[140,30,30]};
