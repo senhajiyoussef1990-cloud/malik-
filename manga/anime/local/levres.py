@@ -41,7 +41,7 @@ class Bouche:
             k = int(.075 * F) | 1; lisse = cv2.medianBlur(im, min(k, 99)); e = np.abs(s.im - lisse).sum(-1) > 16; y = s.ligne * L * (1 - np.clip(2 * u / L, -1, 1) ** 2)
             z = (np.abs(u) < L / 2 + .045 * F) & (v > min(s.haut, s.bas, 0) - .035 * F) & (v < max(s.haut, s.bas, 0) + .085 * F); bord = z & ~cv2.erode(z.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
             n, C, _, G = cv2.connectedComponentsWithStats((z & e).astype(np.uint8)); touche = np.concatenate([np.unique(C[bord]), [i for i in range(n) if abs((G[i] - s.c) @ s.ex) > .42 * L]]); libre = z & e & ~np.isin(C, touche); trait = e & (np.abs(u) < L / 2 + .012 * F) & (np.abs(v - y) < .03 * F)
-            m = cv2.dilate((libre | trait).astype(np.uint8), np.ones((7, 7), np.uint8))
+            m = cv2.dilate((libre | trait).astype(np.uint8), np.ones((9, 9), np.uint8))
             if s.decale: m &= ((u * np.sign(s.decale) > -L / 2 - .004 * F) & (cv2.erode((ecart < 60).astype(np.uint8), np.ones((3, 3), np.uint8)) | (np.abs(v - y) < .012 * F))).astype(np.uint8); source = cv2.dilate((ecart > 45).astype(np.uint8), np.ones((7, 7), np.uint8))   # profil : on ne touche pas au contour
         bon = (np.maximum(m, source) == 0).astype(np.float32); f = np.zeros_like(s.im); reste = np.ones(m.shape, np.float32)   # moyenne pondérée de la peau voisine, de plus en plus loin : aucun contour fantôme
         x0, y0 = np.maximum((s.c - .9 * F).astype(int), 0); x1, y1 = (s.c + .9 * F).astype(int); Z = np.s_[y0:y1, x0:x1]; fz = np.zeros_like(s.im[Z]); rz = np.ones(m[Z].shape, np.float32)
@@ -55,7 +55,7 @@ class Bouche:
         k = 4; f = s.fond.copy(); p = s.peau; lum = p.max() / 255; trait = p * np.array([.36, .24, .24]); W = s.W; t = s.t * W
         r = int(.6 * max(W, s.L) + .25 * s.F); x0, y0 = np.maximum((s.c - r).astype(int), 0); x1, y1 = np.minimum((s.c + r).astype(int), [f.shape[1], f.shape[0]]); z = f[y0:y1, x0:x1]; h, w = z.shape[:2]
         O = cv2.resize(z, (w * k, h * k), interpolation=cv2.INTER_CUBIC); P = lambda c: np.round((np.array([s.pt(*q) for q in c]) - [x0, y0] + .5) * k * 16).astype(np.int32)
-        ep = max(1.6, .0075 * s.F)
+        ep = max(2.1, .0075 * s.F)
         def plume(c, e0, e1=.25, coul=trait):   # trait plein au milieu, effilé aux bouts
             q = P(c); n = len(q)
             for i in range(n - 1): a = np.sin(np.pi * (i + .5) / n) ** .6; cv2.line(O, tuple(map(int, q[i])), tuple(map(int, q[i + 1])), coul.tolist(), max(1, round(e0 * k * (e1 + (1 - e1) * a))), cv2.LINE_AA, 4)
@@ -71,7 +71,7 @@ class Bouche:
             A = np.zeros_like(M); yl = b - ht * lg; q = courbe([(c - l, b - ht * .1), (c - l * .5, yl), (c + l * .5, yl), (c + l, b - ht * .1)]); cv2.fillPoly(A, [P(np.concatenate([q, [(c + l, b + ht), (c - l, b + ht)]]))], 255, cv2.LINE_AA, 4); a = A[..., None] / 255; I = I * (1 - a) + langue * a
             if de: A[:] = 0; n = H.copy(); n[:, 1] += ht * de * np.sin(th) ** .5; cv2.fillPoly(A, [P(np.concatenate([H, n[::-1]]))], 255, cv2.LINE_AA, 4); a = A[..., None] / 255; I = I * (1 - a) + dents * a
             O = O * (1 - m) + I * m; O = np.ascontiguousarray(O.astype(np.float32)); plume(B, ep * .7, .5, p * np.array([.55, .38, .36])); plume(H, ep * 1.15, .45)
-        n = cv2.resize(O, (w, h), interpolation=cv2.INTER_AREA); n = gaussian_filter(n, (.6, .6, 0)); neuf = f.copy(); neuf[y0:y1, x0:x1] = np.where(np.abs(n - z).sum(-1, keepdims=True) > 1.5, n, z)
+        n = cv2.resize(O, (w, h), interpolation=cv2.INTER_AREA); n = gaussian_filter(n, (.8, .8, 0)); neuf = f.copy(); neuf[y0:y1, x0:x1] = np.where(np.abs(n - z).sum(-1, keepdims=True) > 1.5, n, z)
         d = (np.abs(neuf - s.im).sum(-1) > 1).astype(np.uint8); d = cv2.dilate(d, np.ones((5, 5), np.uint8)); a = np.maximum(gaussian_filter(d.astype(np.float32), 1.5) * 1.0, 0); a[cv2.erode(d, np.ones((3, 3), np.uint8)) > 0] = 1
         return np.clip(neuf, 0, 255).astype(np.uint8), a, (x0, y0, x1, y1)
 S = None
@@ -127,13 +127,14 @@ def pistes(ep):   # {plan: 'ffmoe…'} : position de la bouche 12 fois par secon
 def une(a):
     ep, cle, k, q, o = a; R = f'../{ep}'
     if o == 'non' or 'p' not in q: return cle, None, 'fixe'
-    im = Image.open(f'{R}/nettes/{cle}.jpg').convert('RGB'); P = [q['p'][i] for i in (0, 1, 2, 3)]
+    im = Image.open(f'{R}/nettes/{cle}.jpg').convert('RGB'); P = [q['p'][i] for i in (0, 1, 2, 3)]; e = im.width / Image.open(f'{R}/images/{cle}.jpg').width / 1.5   # points notés à l'échelle 1,5
     if 'coins' in o: P = [o['coins'][0], o.get('haut', np.mean(o['coins'], 0)), o['coins'][1], o.get('bas', o.get('haut', np.mean(o['coins'], 0)))]
     if P[0][0] > P[2][0]: P[0], P[2] = P[2], P[0]
-    B = Bouche(np.asarray(im, np.float32), P, q['F'], o); base = 'o' if B.ouvert else 'f'; W, H = im.size
+    P = [np.asarray(p, float) * e for p in P]; FV = q['F'] * e; W, H = im.size; X, Y = np.maximum((np.mean(P, 0) - 1.1 * FV).astype(int), 0); im = im.crop((X, Y, min(W, int(X + 2.2 * FV)), min(H, int(Y + 2.2 * FV))))   # on ne travaille que sur le visage
+    B = Bouche(np.asarray(im, np.float32), [p - [X, Y] for p in P], FV, o); base = 'o' if B.ouvert else 'f'
     for e in 'fmeou':
         if e != base: n, m, (x0, y0, x1, y1) = B.dessine(e); Image.fromarray(np.dstack([n, (m * 255).astype(np.uint8)])[y0:y1, x0:x1]).save(f'{R}/bouches_n/{cle}_{e}.png')
-    return cle, [float(x0 / W), float(y0 / H), float((x1 - x0) / W), float((y1 - y0) / H), base], f'{base} sourire {B.creux:.2f} confiance {q["s"]}'
+    return cle, [float((X + x0) / W), float((Y + y0) / H), float((x1 - x0) / W), float((y1 - y0) / H), base], f'{base} sourire {B.creux:.2f} confiance {q["s"]}'
 if __name__ == '__main__':
     from multiprocessing import get_context
     OPT = json.load(open('levres_opt.json')) if os.path.exists('levres_opt.json') else {}
