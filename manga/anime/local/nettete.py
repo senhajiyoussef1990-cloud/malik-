@@ -25,12 +25,24 @@ def cases(im, n):   # image à plusieurs personnages : séparation nette et penc
         for q, coul in ((g + b, (14, 12, 18)), (g, (246, 243, 238))): d.polygon([(k * (m + p - q), 0), (k * (m + p + q), 0), (k * (m - p + q), k * H), (k * (m - p - q), k * H)], fill=coul)
         im.paste(z.resize((w, H), Image.LANCZOS), (x0, 0))
     return im
+def recadre(f, n):   # plan à plusieurs personnages plus large que la vidéo : chaque case est recadrée sur le visage de son personnage, pour qu'aucun visage ne soit coupé par le bord
+    from levres import visages
+    im = Image.open(f).convert('RGB'); W, H = im.size; w = round(H * 9 / 16 / n)
+    if w * n >= W - 8: return
+    V = visages(im); s = Image.new('RGB', (w * n, H))
+    for i in range(n):
+        a, b = W * i / n, W * (i + 1) / n; F = [v for v in V if a < (v[0] + v[2]) / 2 < b]; c = (F[0][0] + F[0][2]) / 2 if F else (a + b) / 2
+        x = round(min(max(c - w / 2, a), b - w)); s.paste(im.crop((x, 0, x + w, H)), (w * i, 0))
+    s.save(f, quality=95); print(os.path.basename(f), 'recadré sur les', n, 'visages', flush=True)
 def a_faire(f):
     o = f.replace('/images/', '/nettes/')
     if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f): return True
     return Image.open(o).width != Image.open(f).width * K
 if __name__ == '__main__':
-    R = f'../{sys.argv[1]}'; os.makedirs(f'{R}/nettes', exist_ok=True); DUO = {q['cle']: len(q['duo']) for q in json.load(open(f'{R}/images.json')) if q.get('duo')}; L = [f for f in sorted(glob.glob(f'{R}/images/*.jpg')) if (len(sys.argv) < 3 or os.path.basename(f)[:-4] in sys.argv[2].split(',')) and a_faire(f)]
+    R = f'../{sys.argv[1]}'; os.makedirs(f'{R}/nettes', exist_ok=True); DUO = {q['cle']: len(q['duo']) for q in json.load(open(f'{R}/images.json')) if q.get('duo')}
+    for c, n in DUO.items():
+        if '_c' not in c and (len(sys.argv) < 3 or c in sys.argv[2].split(',')) and os.path.exists(f'{R}/images/{c}.jpg'): recadre(f'{R}/images/{c}.jpg', n)
+    L = [f for f in sorted(glob.glob(f'{R}/images/*.jpg')) if (len(sys.argv) < 3 or os.path.basename(f)[:-4] in sys.argv[2].split(',')) and a_faire(f)]
     if L:
         import torch; from agrandit import charge, agrandit; from levres import visages; torch.set_num_threads(os.cpu_count()); r = charge('grand'); t = time.time()
         for f in L:

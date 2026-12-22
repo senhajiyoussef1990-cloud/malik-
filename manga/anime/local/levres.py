@@ -24,7 +24,7 @@ class Bouche:
         if any(q in A for q in ('smil', 'smirk', 'grin', 'laugh')): s.creux = max(s.creux, .05 if s.ouvert else .035)
         elif any(q in A for q in ('cry', 'tear', 'sad', 'sob', 'worr', 'scared', 'desper', 'guilt', 'asham')): s.creux = min(s.creux, -.045)
         else: s.creux = min(s.creux, -.01)
-        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.seuil = opt.get('seuil', 45); s.part = opt.get('part', .1); s.plus = opt.get('peaux', []); s.libre = opt.get('libre', False);  s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F * (1 - .3 * abs(s.lacet)), .27 * F * (1 - .15 * abs(s.lacet)))) * opt.get('taille', 1)
+        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.seuil = opt.get('seuil', 45); s.part = opt.get('part', .1); s.fin = opt.get('trait', 16); s.plus = opt.get('peaux', []); s.libre = opt.get('libre', False);  s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F * (1 - .3 * abs(s.lacet)), .27 * F * (1 - .15 * abs(s.lacet)))) * opt.get('taille', 1)
         s.p0 = s.t * L; g = int(g); s.decale = -g if abs(s.lacet) > .3 and s.contour(0, g) - L / 2 < .17 * F else 0   # coin de la bouche tout près du bord du visage
         s.decale = opt.get('decale', s.decale); s.peau = s.teinte(); u, v = s.grille(); joue = np.median(s.im[(-g * u > .1 * L) & (-g * u < .8 * L) & (np.abs(v) < .1 * F)], 0); s.ecart = np.abs(s.im - joue).sum(-1) if s.decale else np.min([np.abs(s.im - q).sum(-1) for q in s.peaux], 0); s.ecart = cv2.morphologyEx((s.ecart > 80).astype(np.uint8), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
         s.fond = s.efface(); s.ecart = np.abs(s.fond - joue).sum(-1) if s.decale else np.min([np.abs(s.fond - q).sum(-1) for q in s.peaux], 0); s.ecart = cv2.morphologyEx((s.ecart > 75).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
@@ -71,7 +71,7 @@ class Bouche:
             if s.decale: k = -int(np.sign(s.decale)); m &= (u * k < s.limite(v, k, .25)).astype(np.uint8)
             source = cv2.dilate((ecart > s.seuil).astype(np.uint8), np.ones((9, 9), np.uint8))
         else:   # trait de la bouche et petite ombre sous la lèvre : tout ce qui se détache de la peau lissée, sans toucher au contour du visage
-            k = int(.075 * F) | 1; lisse = cv2.medianBlur(im, min(k, 99)); e = np.abs(s.im - lisse).sum(-1) > 16; y = s.ligne * L * (1 - np.clip(2 * u / L, -1, 1) ** 2)
+            k = int(.075 * F) | 1; lisse = cv2.medianBlur(im, min(k, 99)); e = np.abs(s.im - lisse).sum(-1) > s.fin; y = s.ligne * L * (1 - np.clip(2 * u / L, -1, 1) ** 2)
             z = (np.abs(u) < L / 2 + .045 * F) & (v > min(s.haut, s.bas, 0) - .035 * F) & (v < max(s.haut, s.bas, 0) + .085 * F); bord = z & ~cv2.erode(z.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
             n, C, _, G = cv2.connectedComponentsWithStats((z & e).astype(np.uint8)); touche = np.concatenate([np.unique(C[bord]), [i for i in range(n) if abs((G[i] - s.c) @ s.ex) > .42 * L]])
             for i in np.unique(C[z & e]):   # un bout du contour de la mâchoire n'est pas une bouche : autour, ce n'est pas de la peau
