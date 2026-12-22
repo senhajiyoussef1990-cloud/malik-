@@ -29,7 +29,7 @@ P3.ainee = {...P3.femme, skin:[236,196,168], skinD:[194,146,118], hair:[206,206,
 const EX3 = {
   neutre:{brow:0, ang:0, eye:1, low:0, curve:.15, open:0, wide:0}, sourire:{brow:.25, ang:.05, eye:.95, low:.35, curve:.9, open:0, wide:.35}, rire:{brow:.4, ang:.1, eye:.75, low:.7, curve:1, open:.7, wide:.5},
   inquiet:{brow:.45, ang:.7, eye:1.12, low:0, curve:-.45, open:.08, wide:-.2}, choc:{brow:1, ang:.4, eye:1.3, low:0, curve:-.2, open:.75, wide:-.35}, ferme:{brow:-.35, ang:-.45, eye:.92, low:.15, curve:-.25, open:0, wide:0},
-  ivre:{brow:.35, ang:.3, eye:.52, low:.3, curve:.75, open:.15, wide:.3, rouge:1}, doute:{brow:.2, ang:.35, eye:.8, low:.1, curve:-.3, open:0, wide:-.15}, dort:{brow:.1, ang:.2, eye:0, low:0, curve:.3, open:0, wide:-.1},
+  ivre:{brow:.35, ang:.3, eye:.52, low:.3, curve:.75, open:.15, wide:.3, rouge:1}, doute:{brow:.2, ang:.35, eye:.8, low:.1, curve:-.3, open:0, wide:-.15}, peur:{brow:.85, ang:.75, eye:1.25, low:0, curve:-.5, open:.32, wide:-.1}, mal:{brow:.3, ang:.75, eye:.4, low:.2, curve:-.65, open:.12, wide:-.05}, tousse:{brow:.4, ang:.6, eye:.35, low:.3, curve:-.3, open:.45, wide:-.4}, dort:{brow:.1, ang:.2, eye:0, low:0, curve:.3, open:0, wide:-.1},
 };
 function mixEx(a, b, k){a = typeof a === 'string' ? EX3[a] : a;b = typeof b === 'string' ? EX3[b] : b;k = clamp(k);const r = {};for(const q of ['brow','ang','eye','low','curve','open','wide','rouge'])r[q] = lerp(a[q]||0, b[q]||0, k);return r;}
 // forme pleine avec contour de la même teinte, plus sombre
@@ -95,18 +95,20 @@ function bras3(c, S0, a, u, col, side){let q = pose3(S0, a.to, a.ang, side);
   if(a.objetApres)a.objetApres(c, mp, ang, u);return {W:r.W, E:r.E, ang, fa:r.fa, main:mp};}
 function vie3(o){const t = TNOW, sd = (o.who.top[0]*7+o.who.skin[1]*3)%97/97;const per = 2.9+sd*1.7, ph = (t+sd*per)%per;return {br:Math.sin(t*2*Math.PI/3.4+sd*6), blink:ph < .14 ? 1-Math.abs(ph-.07)/.07 : 0, nod:Math.sin(t*1.1+sd*5)*.022+Math.sin(t*2.7+sd*3)*.01, sway:Math.sin(t*.8+sd*4)*.02};}
 function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.who = typeof o.who === 'string' ? P3[o.who] : o.who;const col = o.who, u = o.u, V = vie3(o);const td = c3(col.topD, .72), lw = .018*u;
-  const wk = o.walk != null ? o.walk*Math.PI*2 : null, bob = wk != null ? Math.abs(Math.sin(wk))*.06 : 0;
+  // marche de face (|turn| < .5) : on lève un pied puis l'autre vers nous ; de profil : les jambes balancent
+  const wk = o.walk != null ? o.walk*Math.PI*2 : null, wf = wk != null && Math.abs(o.turn) < .5, bob = wk != null ? Math.abs(Math.sin(wk))*.06 : 0;
   const hip = [o.x+(o.hx+V.sway)*u, o.sol-(2.52-o.dip-bob)*u-.0*u];const lean = o.lean+V.sway*.4;
   const rot = (dx, dy) => [hip[0]+(dx*Math.cos(lean)-dy*Math.sin(lean))*u, hip[1]+(dx*Math.sin(lean)+dy*Math.cos(lean))*u];
   const NY = -1.72-V.br*.012;   // base du cou
   const nk = rot(0, NY), bt = clamp(o.turn, -1, 1)*.5;
   c.save();c.lineJoin = 'round';
   // jambes
-  if(!o.sansJambes){for(const s of [-1, 1]){const ph = wk != null ? wk+(s > 0 ? 0 : Math.PI) : 0;const h = [hip[0]+s*.21*u, hip[1]+.02*u];let f = [o.x+s*.27*u, o.sol-.17*u];if(wk != null){f[0] = o.x+s*.12*u+Math.sin(ph)*.5*u*Math.sign(o.turn||1);f[1] -= Math.max(0, Math.cos(ph))*.24*u;}
+  if(!o.sansJambes){for(const s of [-1, 1]){const ph = wk != null ? wk+(s > 0 ? 0 : Math.PI) : 0;const h = [hip[0]+s*.21*u, hip[1]+.02*u];let f = [o.x+s*.27*u, o.sol-.17*u];if(wf){const lv = Math.max(0, Math.sin(ph));f[0] = o.x+(s*(.23-.05*lv)+o.hx)*u;f[1] += (Math.cos(ph)*.045-lv*.3)*u;}else if(wk != null){f[0] = o.x+s*.12*u+Math.sin(ph)*.5*u*Math.sign(o.turn||1);f[1] -= Math.max(0, Math.cos(ph))*.24*u;}
       const k = ik(h, f, 1.18*u, 1.165*u, wk != null ? (o.turn >= 0 ? -1 : 1) : -s);
+      if(wf){const lv = Math.max(0, Math.sin(ph));k.E = [(h[0]+f[0])/2+s*.035*u, lerp((h[1]+f[1])/2, h[1]+.92*u, lv*.55)];}
       // de face, le genou plie vers nous : la jambe reste droite, à peine ouverte quand le corps descend
       if(wk == null){const g = Math.min(.03+o.dip*.35, .3);k.E = [(h[0]+f[0])/2+s*g*u, (h[1]+f[1])/2];}
-      const sh = new Path2D(), d = wk != null || Math.abs(o.turn) > .45 ? Math.sign(o.turn) : s*.45;sh.moveTo(f[0]-.15*u, f[1]-.02*u);sh.lineTo(f[0]+.15*u, f[1]-.02*u);sh.bezierCurveTo(f[0]+(.17+.2*Math.max(0, d))*u, f[1]+.02*u, f[0]+(.18+.24*Math.max(0, d))*u, f[1]+.1*u, f[0]+(.17+.24*Math.max(0, d))*u, f[1]+.17*u);sh.lineTo(f[0]-(.17+.24*Math.max(0, -d))*u, f[1]+.17*u);sh.bezierCurveTo(f[0]-(.18+.24*Math.max(0, -d))*u, f[1]+.1*u, f[0]-(.17+.2*Math.max(0, -d))*u, f[1]+.02*u, f[0]-.15*u, f[1]-.02*u);sh.closePath();
+      const sh = new Path2D(), d = (wk != null && !wf) || Math.abs(o.turn) > .45 ? Math.sign(o.turn) : s*.45;sh.moveTo(f[0]-.15*u, f[1]-.02*u);sh.lineTo(f[0]+.15*u, f[1]-.02*u);sh.bezierCurveTo(f[0]+(.17+.2*Math.max(0, d))*u, f[1]+.02*u, f[0]+(.18+.24*Math.max(0, d))*u, f[1]+.1*u, f[0]+(.17+.24*Math.max(0, d))*u, f[1]+.17*u);sh.lineTo(f[0]-(.17+.24*Math.max(0, -d))*u, f[1]+.17*u);sh.bezierCurveTo(f[0]-(.18+.24*Math.max(0, -d))*u, f[1]+.1*u, f[0]-(.17+.2*Math.max(0, -d))*u, f[1]+.02*u, f[0]-.15*u, f[1]-.02*u);sh.closePath();
       forme(c, sh, c3(col.short ? col.skin : col.shoe), c3(col.short ? col.skinD : col.shoe, col.short ? .8 : .5), lw);c.fillStyle = col.short ? 'rgba(0,0,0,0)' : c3(col.shoe, .72);c.save();c.clip(sh);c.fillRect(f[0]-.6*u, f[1]+.115*u, 1.2*u, .1*u);c.restore();
       const P = tube3(h, k.E, [f[0], f[1]-.15*u], .5*u, .4*u, .32*u, .3);if(col.short){const P2 = P.map(q => [q[0], q[1], q[2]*.76]);trace3(c, P2, c3(col.skinD, .82), .034*u, 5);trace3(c, P2, c3(col.skin, s > 0 ? 1 : .95), 0);for(const [st, dw, i0] of [[c3(col.pantsD, .7), .05*u, 5], [c3(col.pants, s > 0 ? 1 : .9), .014*u, 0]]){c.strokeStyle = st;for(let i = i0;i < 34;i++){c.lineCap = i < 24 ? 'round' : 'butt';c.lineWidth = P[i][2]+dw;c.beginPath();c.moveTo(P[i][0], P[i][1]);c.lineTo(P[i+1][0], P[i+1][1]+.01*u);c.stroke();}}c.strokeStyle = c3(col.pantsD, .7);c.lineWidth = .024*u;c.beginPath();c.moveTo(P[34][0]-P[34][2]*.52, P[34][1]);c.lineTo(P[34][0]+P[34][2]*.52, P[34][1]);c.stroke();c.lineCap = 'round';continue;}trace3(c, P, c3(col.pantsD, .7), .036*u, 5);trace3(c, P, c3(col.pants, s > 0 ? 1 : .9), 0);
       c.lineCap = 'butt';for(const [st, w, e] of [[c3(col.pantsD, .7), .4, .016], [c3(col.pants, 1.25), .365, 0]]){c.strokeStyle = st;c.lineWidth = w*u;c.beginPath();c.moveTo(f[0], f[1]-(.12+e)*u);c.lineTo(f[0], f[1]+(.03+e)*u);c.stroke();}c.lineCap = 'round';
@@ -118,7 +120,7 @@ function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.
   if(col.haut === 'hoodie'){const h = new Path2D();h.ellipse(nk[0]-o.turn*.05*u, nk[1]+.02*u, .47*u, .25*u, lean, 0, TAU);forme(c, h, c3(col.topD, .92), td, lw);}
   const wR = .6-Math.abs(bt)*.1, off = bt*.06;const sR = [...rot(wR+off-.05, NY+.3), wR+off-.05, .3], sL = [...rot(-wR+off+.05, NY+.3), -wR+off+.05, .3];
   const RA = o.R || {to:[.7, 1.88], hand:'rest', ang:1.5}, LA = o.L || {to:[-.7, 1.88], hand:'rest', ang:1.64};
-  const bal = wk != null ? Math.sin(wk)*.3 : 0;const rA = o.R ? RA : {...RA, to:[RA.to[0]+bal, RA.to[1]-Math.abs(bal)*.2+V.br*.01]}, lA = o.L ? LA : {...LA, to:[LA.to[0]-bal, LA.to[1]-Math.abs(bal)*.2+V.br*.01]};
+  const bal = wk != null ? Math.sin(wk)*.3 : 0, bf = wf ? Math.sin(wk) : 0;const rA = o.R ? RA : wf ? {...RA, to:[RA.to[0]-.07*Math.max(0, -bf)+.03, RA.to[1]-.2*Math.max(0, -bf)+.02*bf]} : {...RA, to:[RA.to[0]+bal, RA.to[1]-Math.abs(bal)*.2+V.br*.01]}, lA = o.L ? LA : wf ? {...LA, to:[LA.to[0]+.07*Math.max(0, bf)-.03, LA.to[1]-.2*Math.max(0, bf)-.02*bf]} : {...LA, to:[LA.to[0]-bal, LA.to[1]-Math.abs(bal)*.2+V.br*.01]};
   const out = {u, tete:hd, cou:nk, tilt, turn:o.turn};
   if(RA.back)out.R = bras3(c, sR, rA, u, col, 1);if(LA.back)out.L = bras3(c, sL, lA, u, col, -1);
   // torse
