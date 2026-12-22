@@ -16,6 +16,8 @@ const arg = n => { const i = process.argv.indexOf(n); return i > 0 ? process.arg
   if (arg('--anime')) { // illustrations anime : --anime anime/ep01 (images/*.jpg)
     const n = path.resolve(arg('--anime'), 'nettes'), d = fs.existsSync(n) ? n : path.resolve(arg('--anime'), 'images'), urls = {};
     for (const f of fs.readdirSync(d)) if (f.endsWith('.jpg')) urls[f.slice(0, -4)] = 'data:image/jpeg;base64,' + fs.readFileSync(path.join(d, f)).toString('base64');
+    const o = path.resolve(arg('--anime'), '..', 'fiches', 'officielles');
+    for (const f of fs.readdirSync(o)) if (f.endsWith('_portrait.png')) urls['fiche_' + f.slice(0, -13)] = 'data:image/png;base64,' + fs.readFileSync(path.join(o, f)).toString('base64');
     await page.addScriptTag({ path: path.join(__dirname, '..', 'moteur', 'anime.js') });
     await page.evaluate(u => chargerImages(u), urls);
   }

@@ -12,7 +12,7 @@ function couvre(c, im, cx, cy, w, h, z = 1, fx = .5, fy = .4) {
     c.drawImage(im, borne(cx - iw * fx, cx + w / 2 - iw, cx - w / 2), borne(cy - ih * fy, cy + h / 2 - ih, cy - h / 2), iw, ih);
 }
 const MOUV = [ // [zoom début, zoom fin, fx début, fx fin, fy début, fy fin]
-  [1.0, 1.16, .5, .5, .5, .34], [1.18, 1.02, .5, .5, .32, .5], [1.14, 1.14, .38, .62, .4, .4], [1.14, 1.14, .62, .38, .4, .4], [1.12, 1.2, .5, .5, .62, .36],
+  [1.0, 1.14, .5, .5, .3, .2], [1.16, 1.02, .5, .5, .2, .3], [1.12, 1.12, .4, .6, .2, .2], [1.12, 1.12, .6, .4, .2, .2], [1.12, 1.16, .5, .5, .62, .2],
 ];
 function plein(c, X, cles, p) {
   const n = cles.length, m = Math.min(n - 1, Math.floor(X.k / X.d * n)), d = X.d / n, k = X.k - m * d, im = IMAGES[cles[m]];
@@ -67,3 +67,10 @@ window.chargerImages = chargerImages;
 // étalonnage allégé : les illustrations ont déjà leur lumière
 const etalAvant = etalonnage;
 etalonnage = function (c, cv) { const A = AMB; AMB = { ...A, bloom: A.bloom * .2, fort: A.fort * .4 }; etalAvant(c, cv); AMB = A; };
+// carton « À suivre » : le portrait officiel du personnage dans l'ombre
+const finAvant = PLANS.fin;
+PLANS.fin = (c, X) => {
+  const im = IMAGES['fiche_' + (X.plan.perso || 'VICTOR')]; if (!im) return finAvant(c, X);
+  const garde = tete; tete = c => { c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'brightness(.62) contrast(1.35) saturate(.7)'; couvre(c, im, 540, 960, W, H, 1.02 + .08 * seg(X.k, 0, X.d), .5, .2); c.filter = 'none'; vignette(c, .85, '5,3,10'); };
+  finAvant(c, X); tete = garde;
+};
