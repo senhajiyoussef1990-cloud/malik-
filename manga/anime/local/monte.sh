@@ -3,6 +3,7 @@
 cd /home/user/malik-/manga/anime/local; e=$1; E=../../le_manipulateur/ep$e; T=../ep$e/travail; mkdir -p $T
 /tmp/claude-0/venv-img/bin/python nettete.py ep$e
 D=$(python3 -c "import json;print(json.load(open('$E/travail/episode.json'))['duree'])"); M=$(python3 -c "print(int($D/2))")
+/tmp/claude-0/venv-img/bin/python ../musique/mixe.py $e
 node ../../outils/rendu.js $E --anime ../ep$e --sortie $T/a.mp4 --de 0 --a $M & node ../../outils/rendu.js $E --anime ../ep$e --sortie $T/b.mp4 --de $M & wait
 printf "file a.mp4\nfile b.mp4\n" > $T/l.txt
-ffmpeg -y -loglevel error -f concat -i $T/l.txt -i $E/travail/son.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4 && ls -la ../ep$e/*.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4
+ffmpeg -y -loglevel error -f concat -i $T/l.txt -i $T/son.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4 && ls -la ../ep$e/*.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4
