@@ -21,5 +21,9 @@
 "ep05:p20": {"coins": [[560, 922], [836, 932]], "haut": [703, 905], "bas": [703, 935], "ouvert": false, "sourire": -0.04},
 "ep05:p04": {"part": 0.3},
 "ep05:p18": "non",
-"ep05:p25": "non"
+"ep05:p25": "non",
+"ep06:p01": {"coins": [[556, 388], [655, 436]], "haut": [609, 404], "bas": [607, 433], "ouvert": true, "etire": [1.15, 1.2], "sourire": 0.06},
+"ep06:p02b": {"coins": [[446, 948], [698, 944]], "haut": [570, 914], "ouvert": false, "sourire": -0.04},
+"ep06:p05b": {"coins": [[693, 985], [893, 1002]], "haut": [800, 972], "ouvert": false, "sourire": -0.04},
+"ep06:p10b": "non"
 }
