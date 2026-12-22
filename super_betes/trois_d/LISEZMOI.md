@@ -4,8 +4,9 @@ Installation : `python3 -m venv v && v/bin/pip install bpy==5.3.1 scikit-image o
 
 1. Décor de chaque plan (une seule image) : `ECHELLE=1 v/bin/python reportage.py rep/large/decor large decor 40`
 2. Animal, image par image : `ECHELLE=1 v/bin/python reportage.py rep/large/animal large animal 0-103`
-   (plans `moyen` 0-108 et `gros` 0-117 avec `ECHELLE=.75`) ; une image déjà faite n'est pas recalculée.
+   Plans : `marche` 0-120 et `large` 0-96 (ECHELLE=1), `moyen` 0-108 et `gros` 0-139 (ECHELLE=.75).
+   Une image déjà faite n'est pas recalculée ; le .txt à côté donne sa place dans le décor.
 3. Son : `python3 son_reportage.py rep.wav` ; montage : `v/bin/python montage_reportage.py rep image.mp4 [plan]`, puis assembler les deux avec ffmpeg.
 
-Temps mesuré sur 4 cœurs sans carte graphique : 46 min pour 13,6 s (3 plans).
+Première version mesurée sur 4 cœurs sans carte graphique : 46 min pour 13,6 s (3 plans).
 `panda3d.py` est le premier essai, plus « jouet », caméra mobile (30 s par image).
