@@ -14,5 +14,12 @@
 "ep04:p11c": {"coins": [[872, 976], [926, 952]], "haut": [899, 964], "ouvert": false},
 "ep04:p21": "non",
 "ep04:p19c": {"coins": [[862, 1118], [1106, 1172]], "haut": [985, 1172], "ouvert": false, "decale": 0, "lacet": 0.3, "peaux": [[1080, 1120]], "part": 0.01},
-"ep04:p22b": {"decale": 1}
+"ep04:p22b": {"decale": 1},
+"ep05:p01": {"coins": [[550, 1158], [752, 1052]], "haut": [653, 1105], "ouvert": false, "sourire": 0.05},
+"ep05:p13b": {"coins": [[583, 1217], [726, 1270]], "haut": [655, 1227], "ouvert": false, "sourire": -0.05, "bas": [650, 1275]},
+"ep05:p02c": {"coins": [[478, 790], [646, 840]], "haut": [560, 827], "ouvert": false, "sourire": 0.05},
+"ep05:p20": {"coins": [[560, 922], [836, 932]], "haut": [703, 905], "bas": [703, 935], "ouvert": false, "sourire": -0.04},
+"ep05:p04": {"part": 0.3},
+"ep05:p18": "non",
+"ep05:p25": "non"
 }
