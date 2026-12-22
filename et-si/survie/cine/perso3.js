@@ -119,7 +119,7 @@ function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.
   const wR = .6-Math.abs(bt)*.1, off = bt*.06;const sR = [...rot(wR+off-.05, NY+.3), wR+off-.05, .3], sL = [...rot(-wR+off+.05, NY+.3), -wR+off+.05, .3];
   const RA = o.R || {to:[.7, 1.88], hand:'rest', ang:1.5}, LA = o.L || {to:[-.7, 1.88], hand:'rest', ang:1.64};
   const bal = wk != null ? Math.sin(wk)*.3 : 0;const rA = o.R ? RA : {...RA, to:[RA.to[0]+bal, RA.to[1]-Math.abs(bal)*.2+V.br*.01]}, lA = o.L ? LA : {...LA, to:[LA.to[0]-bal, LA.to[1]-Math.abs(bal)*.2+V.br*.01]};
-  const out = {u, tete:hd, cou:nk};
+  const out = {u, tete:hd, cou:nk, tilt, turn:o.turn};
   if(RA.back)out.R = bras3(c, sR, rA, u, col, 1);if(LA.back)out.L = bras3(c, sL, lA, u, col, -1);
   // torse
   c.save();c.translate(hip[0], hip[1]);c.rotate(lean);c.scale(u, u);const N = NY, lx = lw/u;
@@ -145,6 +145,7 @@ function perso3(c, o0){const o = {turn:0, lean:0, tilt:0, hx:0, dip:0, ...o0};o.
     const cr = new Path2D();cr.roundRect(-.2, N-.16, .4, .26, .08);forme(c, cr, c3(col.top, 1.05), td, .016);}
   if(col.steto){c.strokeStyle = '#2b3448';c.lineWidth = .034;c.lineCap = 'round';c.beginPath();c.moveTo(-.2+m*.4, N+.02);c.quadraticCurveTo(-.24+m, N+.42, -.06+m, N+.62);c.quadraticCurveTo(.14+m, N+.42, .2+m*.4, N+.02);c.moveTo(-.06+m, N+.62);c.quadraticCurveTo(-.02+m, N+.86, .18+m, N+.84);c.stroke();c.fillStyle = '#c9d2dc';c.beginPath();c.arc(.24+m, N+.83, .062, 0, TAU);c.fill();c.fillStyle = '#6b7788';c.beginPath();c.arc(.24+m, N+.83, .034, 0, TAU);c.fill();}
   if(col.gilet){c.fillStyle = '#d8f03a';for(const q of [-1, 1]){c.beginPath();c.moveTo(q*.2+m*.4, N-.04);c.lineTo(q*.52, N+.02);c.lineTo(q*.62, .1);c.lineTo(q*.03+m, .1);c.lineTo(q*.03+m, N+.42);c.closePath();c.fill();}c.fillStyle = '#eef3f6';for(const y of [N+.72, N+1.12])c.fillRect(-.7, y, 1.4, .13);for(const q of [-1, 1])c.fillRect(q*.36-.06, N-.02, .12, .74);c.strokeStyle = 'rgba(120,140,20,.8)';c.lineWidth = .014;c.beginPath();c.moveTo(m, N+.42);c.lineTo(m, .1);c.stroke();}
+  if(col.moto){const k = c3(col.moto);c.fillStyle = k;c.beginPath();c.moveTo(-.7, N+.5);c.lineTo(m-.02, N+.62);c.lineTo(m+.02, N+.62);c.lineTo(.7, N+.5);c.lineTo(.7, N+.68);c.lineTo(m, N+.8);c.lineTo(-.7, N+.68);c.fill();for(const q of [-1, 1]){const e = new Path2D();e.ellipse(q*.53+m*.3, N+.2, .15, .19, q*.35, 0, TAU);forme(c, e, c3(col.topD, 1.5), td, .018);}c.strokeStyle = c3(col.topD, .7);c.lineWidth = .045;c.beginPath();c.moveTo(m*.4, N+.1);c.lineTo(m, .1);c.stroke();c.strokeStyle = '#aeb8c8';c.lineWidth = .016;c.setLineDash([.02, .016]);c.stroke();c.setLineDash([]);}
   if(col.bandes){c.fillStyle = '#e9f03a';c.fillRect(-.7, N+.78, 1.4, .13);c.fillStyle = '#eef3f6';c.fillRect(-.7, N+.82, 1.4, .05);}
   // ombre portée de la tête et plis de taille
   c.fillStyle = 'rgba(30,14,30,.2)';c.beginPath();c.ellipse(o.turn*.06, N+.02, .34, .2, 0, 0, TAU);c.fill();c.strokeStyle = c3(col.topD, .9, .55);c.lineWidth = .02;c.lineCap = 'round';c.beginPath();c.moveTo(-.46, -.5);c.quadraticCurveTo(-.3, -.44, -.22, -.5);c.moveTo(.47, -.66);c.quadraticCurveTo(.34, -.58, .28, -.62);c.stroke();
