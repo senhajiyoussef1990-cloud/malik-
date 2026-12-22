@@ -21,4 +21,4 @@ Version 2 (marche, fourrure fine) : 1 h 14 pour 19,2 s (4 plans).
 
 ## Temps mesuré (séquence complète de Pascal)
 
-87,6 s, 15 plans, 1 640 images calculées environ, sur 4 cœurs sans carte graphique : calcul des plans de 17 h à 21 h 39 UTC, puis montage et son en 9 min.
+87,6 s, 15 plans, 1 750 images calculées, sur 4 cœurs sans carte graphique : calcul des plans de 17 h à 21 h 39 UTC, puis montage et son en 9 min.
