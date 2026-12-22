@@ -9,4 +9,4 @@ rm -f $T/a.mp4 $T/b.mp4   # jamais d'anciens morceaux si le rendu échoue
 node ../../outils/rendu.js $E --anime ../ep$e --sortie $T/a.mp4 --de 0 --a $M & p=$!; node ../../outils/rendu.js $E --anime ../ep$e --sortie $T/b.mp4 --de $M & q=$!
 wait $p && wait $q || { echo "RENDU RATÉ $e"; exit 1; }
 printf "file a.mp4\nfile b.mp4\n" > $T/l.txt
-ffmpeg -y -loglevel error -f concat -i $T/l.txt -i $T/son.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4 && ls -la ../ep$e/*.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4
+ffmpeg -y -loglevel error -f concat -i $T/l.txt -i $T/son.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -aac_tns 0 -shortest ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4 && ls -la ../ep$e/*.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 ../ep$e/LE_MANIPULATEUR_ANIME_EP$e.mp4
