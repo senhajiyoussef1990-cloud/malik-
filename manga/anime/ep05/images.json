@@ -55,12 +55,22 @@
 },
 {
 "cle": "p02",
-"perso": "RAYAN",
-"action": "upper body, facing viewer, worried, sweatdrop, wide eyes, another person's hand resting on his shoulder, grey suit sleeve",
+"perso": "",
+"action": "2boys, side by side, upper body",
 "decor": "luxurious conference hall, purple stage lights, dark background",
-"w": 768,
-"h": 1344,
-"graine": 25739
+"w": 896,
+"h": 1152,
+"graine": 25739,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, worried, sweatdrop, nervous"
+],
+[
+"VICTOR",
+"upper body, facing viewer, charming smile"
+]
+]
 },
 {
 "cle": "p02_2",

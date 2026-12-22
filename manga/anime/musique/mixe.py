@@ -111,5 +111,5 @@ for i, p in enumerate(P):
     if p['plan'] in ('titre', 'fin'): pose(fxb, impact(), p['debut'] + .3); pose(fxb, montee(1.2), p['debut'] - .9)
 mix = voix * 1.15 + mus * .85 + amb * 1.3 + fxb * .8; mix = mix[:N]; mix[-SR // 3:] *= np.linspace(1, 0, SR // 3)[:, None]
 sf.write(OUT / 'mix.wav', mix * .5, SR, subtype='FLOAT')
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', OUT / 'mix.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=9', '-ar', '48000', OUT / 'son.wav'], check=True); (OUT / 'mix.wav').unlink()
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', OUT / 'mix.wav', '-af', 'loudnorm=I=-14:TP=-3:LRA=9,alimiter=limit=0.72:level=false', '-ar', '48000', OUT / 'son.wav'], check=True); (OUT / 'mix.wav').unlink()
 on = act[:N] > 0; print(f'ep{n_} son ok', round(N / SR, 1), 's | voix/musique dB', round(20 * np.log10(rms(voix[:N][on] * 1.15) / rms(mus[:N][on] * .85)), 1), '| musique hors voix dB', round(20 * np.log10(rms(mus[:N][~on] * .85) / rms(voix[:N][on] * 1.15)), 1), '| effets', round(20 * np.log10(rms(fxb[:N]) / rms(voix[:N][on])), 1), 'amb', round(20 * np.log10(rms(amb[:N] * 1.3) / rms(voix[:N][on])), 1), [(a, round(t1 - t0)) for a, t0, t1 in seg])

@@ -334,12 +334,22 @@
 },
 {
 "cle": "p19",
-"perso": "NADIA",
-"action": "upper body, three-quarter view, happy, bright smile, open mouth, hands over own mouth",
+"perso": "",
+"action": "2girls, side by side, upper body",
 "decor": "small apartment kitchen, indoors, warm evening light, window",
-"w": 768,
-"h": 1344,
-"graine": 42949
+"w": 896,
+"h": 1152,
+"graine": 42949,
+"duo": [
+[
+"NADIA",
+"upper body, facing viewer, laughing, happy"
+],
+[
+"INES",
+"upper body, facing viewer, laughing, happy"
+]
+]
 },
 {
 "cle": "p19_2",

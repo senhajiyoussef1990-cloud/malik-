@@ -91,12 +91,22 @@
 },
 {
 "cle": "p05",
-"perso": "VICTOR",
-"action": "cowboy shot, happy, bright smile, open mouth, walking",
+"perso": "",
+"action": "1boy, 1girl, side by side, upper body",
 "decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
-"w": 768,
-"h": 1344,
-"graine": 76565
+"w": 896,
+"h": 1152,
+"graine": 76565,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, serious"
+],
+[
+"NADIA",
+"upper body, facing viewer, worried"
+]
+]
 },
 {
 "cle": "p05_2",
@@ -244,12 +254,22 @@
 },
 {
 "cle": "p15",
-"perso": "VICTOR",
-"action": "cowboy shot, facing viewer, charming warm smile, talking, reaching out hand",
+"perso": "",
+"action": "2boys, side by side, upper body",
 "decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
-"w": 768,
-"h": 1344,
-"graine": 81042
+"w": 896,
+"h": 1152,
+"graine": 81042,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, worried, sweatdrop"
+],
+[
+"VICTOR",
+"upper body, facing viewer, charming smile"
+]
+]
 },
 {
 "cle": "p16",
@@ -334,12 +354,22 @@
 },
 {
 "cle": "p23",
-"perso": "RAYAN",
-"action": "cowboy shot, facing viewer, sad expression, teary eyes, looking down, spread arms",
+"perso": "",
+"action": "2boys, side by side, upper body",
 "decor": "luxurious conference hall, purple stage lights, dark background",
-"w": 768,
-"h": 1344,
-"graine": 50273
+"w": 896,
+"h": 1152,
+"graine": 50273,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, sad, teary eyes"
+],
+[
+"YANIS",
+"upper body, facing viewer, cold, serious, grim"
+]
+]
 },
 {
 "cle": "p24",

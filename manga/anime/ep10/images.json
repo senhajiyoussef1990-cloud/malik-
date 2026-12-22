@@ -200,12 +200,22 @@
 },
 {
 "cle": "p13",
-"perso": "LEA",
-"action": "cowboy shot, facing viewer, sly smirk, narrowed eyes, sinister, talking, walking",
+"perso": "",
+"action": "1boy, 1girl, side by side, upper body",
 "decor": "luxurious conference hall, purple stage lights, dark background",
-"w": 768,
-"h": 1344,
-"graine": 55411
+"w": 896,
+"h": 1152,
+"graine": 55411,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, confident smile"
+],
+[
+"LEA",
+"upper body, facing viewer, smirk"
+]
+]
 },
 {
 "cle": "p13_2",
@@ -409,12 +419,22 @@
 },
 {
 "cle": "p27",
-"perso": "YANIS",
-"action": "cowboy shot, facing viewer, happy, bright smile, open mouth, hands in pockets",
+"perso": "",
+"action": "2boys, side by side, upper body",
 "decor": "city rooftop, orange sunset sky, city skyline",
-"w": 768,
-"h": 1344,
-"graine": 48864
+"w": 896,
+"h": 1152,
+"graine": 48864,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, laughing, happy"
+],
+[
+"YANIS",
+"upper body, facing viewer, laughing, big grin"
+]
+]
 },
 {
 "cle": "p28",

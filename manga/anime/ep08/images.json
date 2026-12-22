@@ -325,12 +325,22 @@
 },
 {
 "cle": "p23",
-"perso": "YANIS",
-"action": "cowboy shot, facing viewer, gentle sad smile, soft eyes, open hand gesture, presenting",
+"perso": "",
+"action": "2boys, side by side, upper body",
 "decor": "city rooftop, orange sunset sky, city skyline",
-"w": 768,
-"h": 1344,
-"graine": 50273
+"w": 896,
+"h": 1152,
+"graine": 50273,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, happy smile"
+],
+[
+"YANIS",
+"upper body, facing viewer, gentle sad smile"
+]
+]
 },
 {
 "cle": "p23b",
@@ -361,12 +371,22 @@
 },
 {
 "cle": "p27",
-"perso": "YANIS",
-"action": "cowboy shot, from below, serious expression, frown, intense stare, walking",
+"perso": "",
+"action": "2boys, side by side, upper body",
 "decor": "luxurious conference hall, purple stage lights, dark background",
-"w": 768,
-"h": 1344,
-"graine": 48864
+"w": 896,
+"h": 1152,
+"graine": 48864,
+"duo": [
+[
+"YANIS",
+"upper body, facing viewer, serious, grim"
+],
+[
+"VICTOR",
+"upper body, facing viewer, cold expression"
+]
+]
 },
 {
 "cle": "p28",
