@@ -5,6 +5,9 @@ const TABLE=(dessin)=>(c,t)=>peint3(c,f=>{dr(f,-100,1330,1300,1000,'#a56e44');dr
 const MALADE=(o={})=>PE('ami',540,310,690,{ex:'mal',R:{to:[.24,1.2],hand:'rest',ang:-2.9},L:{to:[-.24,1.32],hand:'rest',ang:-.24},...o});
 const TELO=(who)=>({R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3[who],1);}});
 const CARTE=(L,o={})=>gros({fond:'salon',flou:9,lum:'jour',cam:[{z:1},{z:1.05}],...o},(c,t)=>{L.forEach(([x,y,t0,f],i)=>{const k=eout(clamp((t-V3(t0))/.4));if(k<=0)return;ob3(c,x,y,k,0,()=>{const p=new Path2D();p.arc(0,0,200,0,TAU);c.save();c.shadowColor='rgba(40,20,10,.35)';c.shadowBlur=36;c.shadowOffsetY=14;c.fillStyle='#fffdf6';c.fill(p);c.restore();c.strokeStyle='#e6d3b4';c.lineWidth=10;c.stroke(p);f(c,t);});});});
+// >>> ajouts
+[].forEach(w=>RED_W.add(w));["garde", "restes"].forEach(w=>GREEN_W.add(w));
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,gros({fond:'cuisine',flou:8,lum:'jour',cam:[{z:1},{z:1.07}]},(c,t)=>{TABLE()(c,t);assiette3(c,540,1330,1.35);})],
@@ -34,6 +37,11 @@ plans3([[0,gTel('salon','070 245 245',{lum:'jour'})],[K('danger6',6.3,-.3),gTel(
 plans3([[0,gros({fond:'foret',flou:7,lum:'jour',cam:[{z:1},{z:1.06}]},(c,t)=>{champi3(c,400,1180,2.4,-.05,'#c98a5a');loupe3(c,430,1000,190);})],
  [K('montage7',3.7,-.25),plan3({fond:'foret',flou:3,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('docteure',400,275,730,{ex:'ferme',R:{to:[.8,.35],hand:'open',ang:-1.35}})],devant:c=>panier3(c,800,1400,.72),hud:(c,t)=>tampon3(c,800,1130,120,'non',t-.8)})]],
  tags([['NE CONFONDS PAS','alerte',.3,K('montage7',3.7,-.25)],['CETTE VIDÉO N’EST PAS UN GUIDE DE RECONNAISSANCE','alerte',K('montage7',3.7,-.1)]])),
+// >>> ajouts
+// garder les restes
+plans3([[0,gros({fond:'cuisine',flou:8,lum:'jour',cam:[{z:1},{z:1.07}],marque:'oui',mx:860,my:600,tm:1.7},(c,t)=>{TABLE()(c,t);const k=ease(clamp((t-.6)/.6));boiteH3(c,350,1220,1.0,c=>assiette3(c,0,90,.62),k);boiteH3(c,770,1240,.86,c=>{champi3(c,-110,100,.95,-.15,'#c98a5a');champi3(c,20,104,1.1,.05,'#b9705a');champi3(c,130,100,.8,.2,'#d8b25a');},ease(clamp((t-1.0)/.6)));})]],
+ tags([['GARDE LES RESTES','oui',.25]])),
+// <<< ajouts
 // 8. fin
 fin3('femme',{fond:'cuisine',lum:'jour'},[['Malade après des champignons : appelle','alerte'],['Centre Antipoisons : 070 245 245','oui'],['Espèces, quantité, lieu, symptômes','oui'],['Danger vital : 112','oui']]),
 ];

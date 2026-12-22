@@ -11,6 +11,9 @@ const R3=(o={})=>PE('rando',540,310,690,o),COLF=(c,x,y,s,o={})=>fumee3(c,x,y,s,{
 const marche=(v=1.6)=>({walk:(TNOW*v)%1});
 // lisière : la colonne de fumée au-dessus des arbres
 const LIS=(o={})=>plan3({par:1,vig:.3,flou:o.flou,cam:o.cam||[{x:540,y:900,z:1.02},{x:540,y:880,z:1.1}],fond:(c,t)=>{c.save();if(o.fl)c.filter=`blur(${o.fl}px)`;c.fillStyle=lg(c,0,0,0,1300,[[0,'#6fb4e6'],[1,'#dff0f2']]);c.fillRect(-200,-200,1500,2400);halo3b(c,640,1010,420,'255,120,40',.55);COLF(c,640,560,1.12);c.fillStyle=lg(c,0,1300,0,1950,[[0,'#6fae5c'],[1,'#3c7a42']]);c.fillRect(-200,1250,1500,1000);plg3(c,[[500,1260],[600,1260],[1000,2100],[60,2100]],'#dcc18a');for(const [k,y,r] of [['#5f9f6c',1090,86],['#3f8452',1180,104],['#2c6a42',1270,100]])for(let i=-1;i<10;i++){const s=mulberry(i+y);boule3(c,i*132+s()*50,y+s()*50,r+s()*30,k,c3mel(k,1.18));}c.restore();},persos:o.persos,hud:o.hud,devant:o.devant});
+// >>> ajouts
+["risque", "incendie"].forEach(w=>RED_W.add(w));["tissu", "sol", "renseigne-toi"].forEach(w=>GREEN_W.add(w));
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,LIS()],[2.3,LIS({fl:7,persos:[t=>R3({ex:'peur',gaze:[.6,-.7]})],cam:[{z:1},{z:1.07}]})]],
@@ -41,6 +44,16 @@ plans3([[0,gEcran('foret',ecranReseau,{lum:'jour'})],
  [K('aide',3.45,-.35),plan3({fond:'foret',flou:2,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>R3({x:320,u:250,haut:740,ex:'inquiet',gaze:[.7,0],turn:.25,R:{to:[.6,.3],hand:'open',ang:-1.1}}),t=>PE('randoF',780,245,750,{ex:'neutre',gaze:[-.7,0],turn:-.25})]})],
  [K('retourne6',5.5,-.2),plan3({fond:'foret',flou:1,lum:'jour',cam:[{z:1.02},{z:1.08}],devant:(c)=>{barriere3(c,540,1440,330);},derriere:c=>COLF(c,560,420,.7,{h:500,w:420}),hud:(c,t)=>tampon3(c,860,620,120,'non',t-.4)})]],
  tags([['PLUS DE RÉSEAU ?','alerte',.3,K('continue6',2.0,-.1)]])),
+// >>> ajouts
+// nez et bouche couverts, près du sol
+plans3([[0,plan3({fond:'foret',flou:4,lum:'chaud',cam:[{z:1},{z:1.06}],derriere:c=>fumee3(c,540,520,1.1,{w:1000,h:420,n:30,col:['#5b5f66','#7d828a','#a3a8b0'],al:.85}),persos:[t=>R3({ex:'tousse',gaze:[.3,-.3],R:leve(t,Kv('b1',2.4,-1.3),{to:[.1,-.1],hand:'rest',ang:-2.55,av:.45,objet:(c,p,an,u)=>ob3(c,p[0]-.1*u,p[1]-.06*u,.0025*u,.05,()=>{const q=P2('M-130 -76 Q0 -110 130 -76 L112 70 Q0 118 -112 70 Z');forme(c,q,'#dff2fb','#5ba3c4',10);c.strokeStyle='#9fd2e8';c.lineWidth=8;for(const Y of [-30,14]){c.beginPath();c.moveTo(-96,Y);c.quadraticCurveTo(0,Y-22,96,Y);c.stroke();}})},false,.45),apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'rest',P3.rando,1);}})],hud:(c,t)=>{c.fillStyle='rgba(150,150,150,.16)';c.fillRect(0,0,1080,1920);}})],
+ [K('b2',3.1,-.1),plan3({fond:'foret',flou:3,lum:'chaud',cam:[{z:1},{z:1.05}],persos:[t=>accroupi3('rando',540,1560,215,{ex:'inquiet',gaze:[.4*Math.sin(t*3),.2],L:{to:[-.5,1.0],hand:'rest',ang:-.6},R:{to:[.1,-.1],hand:'rest',ang:-2.55,av:.45,objet:(c,p,an,u)=>ob3(c,p[0]-.1*u,p[1]-.06*u,.0025*u,.05,()=>{const q=P2('M-130 -76 Q0 -110 130 -76 L112 70 Q0 118 -112 70 Z');forme(c,q,'#dff2fb','#5ba3c4',10);})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'rest',P3.rando,1);}})],devant:c=>fumee3(c,540,560,1.15,{w:1050,h:420,n:32,col:['#5b5f66','#7d828a','#a3a8b0']}),hud:(c,t)=>tampon3(c,860,1010,105,'oui',t-.6)})]],
+ tags([['COUVRE TON NEZ ET TA BOUCHE','oui',.25,K('b2',3.1,-.1)],['RESTE PRÈS DU SOL','oui',K('b2',3.1,0)]])),
+// le risque d'incendie du jour
+plans3([[0,plan3({fond:'quartier',flou:4,lum:'jour',cam:[{z:1},{z:1.06}],derriere:c=>sacD3(c,540,1330,.95,'#2f8fe0'),persos:[t=>R3({ex:'sourire',gaze:[.2,.5]})]})],
+ [K('b3',1.4,-.15),gEcran('foret',ecranRisque(t=>lerp(.1,.82,ease(clamp((t-.3)/1.1)))+.012*Math.sin(TNOW*5)),{lum:'jour'})]],
+ tags([['AVANT DE PARTIR EN RANDONNÉE','oui',.25,K('b3',1.4,-.15)],['LE RISQUE D’INCENDIE DU JOUR','alerte',K('b3',1.4,-.05)]])),
+// <<< ajouts
 // 7. fin
 fin3('rando',{fond:'quartier',lum:'jour'},[['Ne filme pas : pars','non'],['Éloigne-toi, perpendiculaire au vent','oui'],['Vise une route ou une zone habitée','oui'],['112 avec des repères précis','oui']]),
 ];

@@ -10,6 +10,9 @@ fonds3(['foretgris','foret','salon','jardin','jardingris']);
 const FE=(o={},u=300,h=660)=>PE('femme',540,u,h,o),marche=()=>({walk:(TNOW*1.4)%1});
 // clairière par temps d'orage : grand arbre isolé
 const CHAMP=(d,o={})=>plan3({par:1,vig:.3,cam:[{z:1},{z:1.06}],...o,fond:(c,t)=>{monde3Champ(c);if(o.orage!==false)orage3(o.per||1.5,{y:900,x:o.ex})(c,t);},devant:(c,t,dd)=>peint3(c,f=>d(f,t,dd),LUM3.aube,380)});
+// >>> ajouts
+["éclair", "tonnerre", "dangereusement"].forEach(w=>RED_W.add(w));["terre", "ferme", "accroupis-toi"].forEach(w=>GREEN_W.add(w));fonds3(["mer", "plage"]);
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,CHAMP((c,t)=>{perso3(c,{...FE({},150),sol:1420,x:540,...marche(),ex:'inquiet',haut:undefined});arbreV3(c,170,1330,1.1,.1*Math.sin(TNOW*5));arbreV3(c,960,1360,.9,.1*Math.sin(TNOW*5+1));},{per:1.15,hud:pluie3(50)})],
@@ -40,6 +43,21 @@ plans3([[0,CHAMP((c,t)=>{pylone3(c,800,1330,.95);grille3(c,700,1470,.75);const x
 plans3([[0,gros({fond:'salon',flou:6,lum:'jour',cam:[{z:1},{z:1.06}]},(c,t)=>{const k=ease(clamp((t-.7)/1));fenetre3(c,540,860,1.3,{k:1,ciel:[[0,k>.5?'#3f9fe8':'#3f4d63'],[1,k>.5?'#cdeefb':'#9aabbc']],dehors:f=>{f.save();f.globalAlpha=1-k;f.scale(.42,.42);f.translate(-540,-900);pluie3(80)(f,t);f.restore();f.save();f.globalAlpha=k;f.fillStyle='#ffd35c';f.beginPath();f.arc(110,-170,54,0,TAU);f.fill();f.restore();arbreV3(f,-90,330,.55,0);}});})],
  [K('reprendre7',2.1,-.1),plan3({fond:'foret',flou:3,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>FE({...marche(),ex:'sourire'},250,760)],hud:(c,t)=>tampon3(c,850,600,110,'oui',t-.5)})]],
  tags([['AVANT DE REPARTIR','oui',.3]])),
+// >>> ajouts
+// dix secondes entre l'éclair et le tonnerre
+plans3([[0,CHAMP((c,t)=>{arbreV3(c,140,1330,.8,.05);if(t<.5)zig3(c,760,-20,700,900,7,t<.12?1:Math.max(0,1-(t-.12)/.38));},{orage:false,hud:(c,t)=>{const k=t<.1?1:Math.max(0,1-(t-.1)/.3);c.fillStyle=`rgba(230,240,255,${k*.7})`;c.fillRect(0,0,1080,1920);if(t>.35){const q=clamp((t-.35)/2.1);chrono3(c,540,900,230*ressort(clamp((t-.35)/.4)),q,String(Math.round(q*10)),'#ff9a2e');}}})],
+ [K('b1',2.8,-.1),CHAMP((c,t)=>{arbreV3(c,140,1330,.8,.1*Math.sin(TNOW*5));perso3(c,{who:'femme',x:600,sol:1640,u:200,ex:'peur',gaze:[-.3,-.8]});},{per:.7,hud:pluie3(80,1.2)})]],
+ tags([['DIX SECONDES OU MOINS','alerte',.3]])),
+// sortir de l'eau
+plans3([[0,plan3({fond:'mer',flou:2,lum:'aube',voile:'rgba(24,34,62,.62)',cam:[{z:1},{z:1.05}],persos:[t=>PE('baigneuse',540,250,860+10*Math.sin(TNOW*2),{ex:mixEx('sourire','peur',seg(t,.6,1)),gaze:[.4,-.8],R:{to:[.95,.75],hand:'open',ang:-.35},L:{to:[-.95,.75],hand:'open',ang:-2.79}})],devant:(c,t)=>eau3(c,TNOW,1200),hud:(c,t)=>{orage3(1.2,{y:560})(c,t);tampon3(c,850,620,115,'non',t-1.3);}})],
+ [K('b2',2.6,-.1),plan3({fond:'plage',flou:2,lum:'aube',voile:'rgba(24,34,62,.56)',cam:[{z:1},{z:1.06}],persos:[t=>PE('baigneuse',540,lerp(200,250,clamp(t/2.6)),lerp(830,760,clamp(t/2.6)),{...marche(),ex:'inquiet'})],hud:(c,t)=>{orage3(1.7,{y:460})(c,t);tampon3(c,850,620,110,'oui',t-1.1);}})]],
+ tags([['SI TU TE BAIGNES','alerte',.25,K('b2',2.6,-.1)],['REJOINS LA TERRE FERME','oui',K('b2',2.6,0)]])),
+// aucun abri : accroupi, pas allongé
+plans3([[0,CHAMP((c,t)=>{arbreV3(c,110,1290,.62,.08*Math.sin(TNOW*5));arbreV3(c,990,1280,.55,.08*Math.sin(TNOW*5+1));perso3(c,{who:'femme',x:540,sol:1560,u:190,ex:'peur',gaze:[.8*Math.sin(t*4),-.3],turn:.4*Math.sin(t*4)});},{per:1.2,hud:pluie3(80,1.2)})],
+ [K('b3',1.7,-.1),CHAMP((c,t)=>{arbreV3(c,90,1290,.5,.08*Math.sin(TNOW*5));perso3(c,accroupi3('femme',600,1580,215,{ex:'peur',gaze:[0,.4]}));},{per:1.2,hud:(c,t)=>{pluie3(80,1.2)(c,t);tampon3(c,850,620,110,'oui',t-.5);}})],
+ [K('b4',3.6,-.1),CHAMP((c,t)=>{couche3(c,540,1350,150,'femme',{ex:'peur'},1,'aube');},{per:1.0,hud:(c,t)=>{pluie3(80,1.2)(c,t);tampon3(c,850,900,125,'non',t-.35);}})]],
+ tags([['AUCUN ABRI ?','alerte',.2,K('b3',1.7,-.1)],['ACCROUPIS-TOI LOIN DES ARBRES','oui',K('b3',1.7,0),K('b4',3.6,-.1)],['SANS T’ALLONGER AU SOL','non',K('b4',3.6,0)]])),
+// <<< ajouts
 // 8. fin
 fin3('femme',{fond:'foret',lum:'jour'},[['Consulte les alertes avant de partir','oui'],['Abrite-toi dans un bâtiment','oui'],['Jamais sous un arbre, loin du métal','alerte'],['Attends que le danger soit passé','oui']]),
 ];

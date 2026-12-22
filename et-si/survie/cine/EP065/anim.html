@@ -9,6 +9,9 @@
 fonds3(['jardingris','jardin','salon','routejour']);
 const J=(dessin,o={})=>gros({fond:'jardingris',flou:3,lum:'aube',cam:[{z:1},{z:1.07}],...o},dessin);
 const vit=(c,t)=>{c.fillStyle='#dfe8f2';};
+// >>> ajouts
+["coupure", "toit", "tuile"].forEach(w=>RED_W.add(w));["lampe", "chargé"].forEach(w=>GREEN_W.add(w));
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,maisonC3({temps:'orage',persos:[t=>({who:'heros',x:430,sol:1374,ex:'inquiet'}),t=>({who:'femme',x:640,sol:974,ex:'inquiet'})],ciel:orage3(1.3),hud:vent3(1.4)})],
@@ -44,6 +47,16 @@ plans3([[0,gros({fond:'jardingris',flou:3,lum:'aube',cam:[{z:1},{z:1.05}]},(c,t)
  [K('vie7',5.4,-.25),maisonC3({temps:'orage',cam:[{x:540,y:1100,z:1.25},{x:480,y:1200,z:1.5}],persos:[t=>({who:'heros',x:560,sol:1374,ex:'peur',L:{to:[-.8,.7],hand:'open',ang:-2.5}})],sur:(c,t)=>{c.save();c.translate(330,1354);c.rotate(-Math.PI/2);perso3(c,{who:'ainee',x:0,sol:120,u:52,ex:'mal'});c.restore();},escalier:true,hud:vent3(.8)})],
  [K('appelle',7.16,-.2),gEcran('salon',ecran112('112'))]],
  tags([['EN BELGIQUE','info',.2,K('vie7',5.4,-.25)]])),
+// >>> ajouts
+// lampe et téléphone chargé ; coupure de courant
+plans3([[0,gros({fond:'salon',flou:9,lum:'jour',cam:[{z:1},{z:1.06}]},(c,t)=>{dr(c,-100,1390,1300,900,'#a56e44');dr(c,-100,1390,1300,34,'#c98d5e');lampe3(c,340,1310,1.05,-.04,0);tel3(c,790,1060+(1-eout(clamp(t/.4)))*300,960,.06,ecranBat(()=>clamp(.3+t*.35)));tampon3(c,300,760,105,'oui',t-1.6);})],
+ [K('b1',3.2,-.15),plan3({fond:'salon',flou:4,lum:'nuit',cam:[{z:1},{z:1.05}],derriere:c=>{c.fillStyle='rgba(10,14,34,.74)';c.fillRect(-200,-200,1500,2400);},persos:[t=>PE('heros',430,300,690,{ex:t<.4?'inquiet':'neutre',R:{to:[.72,.75],hand:'grip',ang:-.75,objet:(c,p,an,u)=>lampe3(c,p[0]+.05*u,p[1]-.02*u,.0021*u,-.35,t>.35?1:0)},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.heros,1);}})],hud:(c,t)=>{if(t>.35)halo3b(c,860,1010,430,'255,236,150',.45);}})]],
+ tags([['À PORTÉE DE MAIN','oui',.3,K('b1',3.2,-.15)],['COUPURE DE COURANT','alerte',K('b1',3.2,-.05)]])),
+// jamais sur le toit
+plans3([[0,plan3({par:1,vig:.32,cam:[{x:540,y:900,z:1},{x:560,y:860,z:1.06}],fond:c=>{const w=TEMPS3.orage;c.fillStyle=lg(c,0,-100,0,1300,[[0,w.ciel[0]],[1,w.ciel[1]]]);c.fillRect(-300,-300,1700,2500);},devant:(c,t)=>{orage3(1.5)(c,t);peint3(c,f=>{toit3(f);echelle3(f,250,1900,330,1130+8*Math.sin(TNOW*7),130);},LUM3.aube,420);},hud:(c,t)=>{vent3(1.3)(c,t);pluie3(60)(c,t);tampon3(c,840,600,130,'non',t-.6);}})],
+ [K('b2',3.4,-.7),J((c,t)=>{const q=(t*.8)%1.6;ob3(c,540+30*Math.sin(TNOW*5),900,1.9,.15*Math.sin(TNOW*4),()=>{const p=P2('M-150 -120 L150 -120 L150 70 Q0 170 -150 70 Z');forme(c,p,'#cf6348','#6e2a1a',14);c.strokeStyle='#3a1510';c.lineWidth=9;c.beginPath();c.moveTo(-40,-116);c.lineTo(10,-30);c.lineTo(-30,30);c.lineTo(20,118);c.stroke();});},{hud:(c,t)=>{vent3(1.4)(c,t);tampon3(c,840,600,130,'non',.6);}})]],
+ tags([['NE MONTE PAS SUR LE TOIT','non',.25]])),
+// <<< ajouts
 // 8. fin
 fin3('heros',{fond:'salon',lum:'chaud'},[['Avant : rentre ou fixe les objets','oui'],['Pendant : reste à l’intérieur, ferme tout','oui'],['Loin des arbres et des câbles tombés','alerte'],['1722.be non urgent · 112 si vie menacée','oui']]),
 ];

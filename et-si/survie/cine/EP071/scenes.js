@@ -2,6 +2,9 @@
 ['chaleur','chaud','intenses','soif'].forEach(w=>RED_W.add(w));['frais','bois','eau','légers','rafraîchis','ombragées','emporte'].forEach(w=>GREEN_W.add(w));RED_W.delete('eau');
 fonds3(['salon','jardin','cuisine','quartier','foret','routejour']);
 const HE=(o={})=>PE('ete3',540,330,690,o),SU=(n=4)=>(c,R)=>sueur3(c,R.cou[0],R.cou[1]-.7*R.u,R.u*1.25,n);
+// >>> ajouts
+["jamais", "garée", "confuse", "connaissance"].forEach(w=>RED_W.add(w));["volets", "aère", "nuit", "nouvelles", "appelle", "112"].forEach(w=>GREEN_W.add(w));
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,gros({fond:'salon',flou:7,lum:'chaud',cam:[{z:1},{z:1.07}],hud:chaud3(.9)},(c,t)=>{thermo3(c,540,1010,1.5,lerp(.45,1,ease(clamp((t-.2)/1.8))));})],
@@ -33,6 +36,25 @@ plans3([[0,plan3({fond:'jardin',flou:1,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t
 plans3([[0,plan3({fond:'salon',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>HE({ex:'sourire',R:{to:[.52,.5],hand:'grip',ang:-1.75,objet:(c,p,an,u)=>eauB3(c,p[0],p[1]+.42*u,.0027*u,1)}})]})],
  [K('deplacement7',2.4,-.35),profil({temps:'jour',sol:1200,v:14,ech:205,d:(c,t,Y,E)=>autoPr3(c,540,Y+60,E,'bleu',{rot:ROT(14)}),hud:(c,t)=>{soleil3(c,860,560,80);}})]],
  tags([['LONG DÉPLACEMENT','info',.25]])),
+// >>> ajouts
+// volets le jour, aérer la nuit
+plans3([[0,gros({fond:'salon',flou:7,lum:'jour',cam:[{z:1},{z:1.06}]},(c,t)=>fenetre3(c,540,880,1.3,{k:ease(clamp((t-.3)/.5)),v:ease(clamp((t-.9)/.8)),ciel:[[0,'#3f9fe8'],[1,'#ffe0a0']],dehors:f=>soleil3(f,60,-140,56)}))],
+ [K('b1',2.8,-.2),gros({fond:'salon',flou:7,lum:'nuit',voile:'rgba(14,18,46,.6)',cam:[{z:1},{z:1.06}],marque:'oui',mx:870,my:560,tm:1.1},(c,t)=>fenetre3(c,540,880,1.3,{k:1-ease(clamp((t-.15)/.6)),v:0,ciel:[[0,'#0f1633'],[1,'#3a4a80']],dehors:f=>{for(let i=0;i<14;i++){const r=mulberry(i+4);f.fillStyle='#fff';f.beginPath();f.arc(-200+r()*400,-270+r()*420,3+r()*3,0,TAU);f.fill();}picto3(f,'lune',70,-150,56,'#fff3c4');}}))]],
+ tags([['FERME LES VOLETS LA JOURNÉE','oui',.25,K('b1',2.8,-.2)],['AÈRE LA NUIT','oui',K('b1',2.8,-.1)]])),
+// prendre des nouvelles
+plans3([[0,plan3({fond:'salon',flou:6,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>HE({u:300,ex:'sourire',R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.ete3,1);}})]})],
+ [K('b2',1.8,-.3),plan3({fond:'cuisine',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('ainee',540,290,700,{ex:'sourire',R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.ainee,1);}})],hud:(c,t)=>tampon3(c,860,620,105,'oui',t-.8)})]],
+ tags([['PRENDS CHAQUE JOUR DES NOUVELLES','oui',.25]])),
+// jamais dans une voiture garée
+plans3([[0,plan3({fond:'quartier',flou:3,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('enfant',400,220,850,{ex:'neutre'})],devant:c=>peint3(c,f=>chien3(f,760,1690,.95,{miroir:1}),LUM3.jour,400),hud:chaud3(.6)})],
+ [K('b3',2.1,-.2),profil({temps:'jour',sol:1200,v:0,ech:215,glissiere:false,d:(c,t,Y,E)=>autoPr3(c,540,Y+60,E,'rouge',{}),hud:(c,t)=>{chaud3(.9)(c,t);soleil3(c,230,560,95);thermo3(c,900,900,.72,lerp(.5,1,clamp(t/1.6)));tampon3(c,540,860,125,'non',t-.8);}})]],
+ tags([['JAMAIS DANS UNE VOITURE GARÉE','non',.25]])),
+// confuse ou inconsciente : 112
+plans3([[0,plan3({fond:'salon',flou:5,lum:'chaud',cam:[{z:1},{z:1.06}],persos:[t=>PE('ainee',540+14*Math.sin(t*2),300,690,{ex:'mal',tilt:.08*Math.sin(t*1.7),gaze:[.5*Math.sin(t*1.9),.1],apres:(c,R)=>sueur3(c,R.cou[0],R.cou[1]-.7*R.u,R.u*1.25,4)})],hud:chaud3(.6)})],
+ [K('b4',1.7,-.1),plan3({fond:'salon',flou:4,lum:'jour',cam:[{x:540,y:1100,z:1.02},{x:540,y:1120,z:1.08}],devant:(c,t)=>{c.fillStyle='rgba(40,20,20,.3)';c.beginPath();c.ellipse(550,1480,560,80,0,0,TAU);c.fill();const m=new Path2D();m.roundRect(24,1290,1040,180,40);forme(c,m,'#4f8f86','#265048',10);couche3(c,556,1340,165,'ainee',{ex:EX3.dort,tilt:.02},1,'jour');}})],
+ [K('b5',3.1,-.15),gTel('salon','112',{lum:'jour'})]],
+ tags([['CONFUSE OU SANS CONNAISSANCE','alerte',.25,K('b5',3.1,-.15)],['APPELLE LE 112','oui',K('b5',3.1,-.05)]])),
+// <<< ajouts
 // 8. fin
 fin3('ete3',{fond:'jardin',lum:'jour'},[['Trop chaud chez toi : va au frais','oui'],['Bois sans attendre la soif','oui'],['Pas d’effort aux heures chaudes','alerte'],['Vêtements légers, ombre, eau','oui']]),
 ];

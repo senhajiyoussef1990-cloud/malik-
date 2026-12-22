@@ -9,6 +9,9 @@
 fonds3(['jardin','salon']);
 const J=(o={})=>plan3({fond:'jardin',lum:'jour',flou:2,cam:[{z:1},{z:1.06}],...o}),GP=(dessin,o={})=>gros({fond:'jardin',flou:8,lum:'jour',cam:[{z:1},{z:1.07}],...o},dessin);
 const MAINA=(o)=>(c,R)=>{for(const [g,A] of [[1,'R'],[-1,'L']]){const h=R[A];if(h&&(o||'RL').includes(A))main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3[R.qui||'enfant'],g);}};
+// >>> ajouts
+["vomir"].forEach(w=>RED_W.add(w));["médical"].forEach(w=>GREEN_W.add(w));fonds3(["cabinet"]);
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,J({flou:1,derriere:c=>buissonB3(c,790,1330,.95),persos:[t=>PE('enfant',390,225,830,{ex:'sourire',gaze:[.7,.3],turn:.3,R:{to:[.85,.75],hand:'open',ang:-.4}})]})],
@@ -37,6 +40,13 @@ plans3([[0,gTel('salon','070 245 245',{lum:'jour'})],[K('danger6',5.6,-.3),gTel(
 plans3([[0,GP((c,t)=>{pot3(c,540,1400,2.1);etiqPl3(c,770,1010,1.15,.08);})],
  [K('surveille',3.6,-.3),J({persos:[t=>PE('enfant',340,205,870,{ex:'sourire',gaze:[.4,.2]}),t=>PE('femme',740,245,740,{ex:'sourire',gaze:[-.7,.4],turn:-.2})],hud:(c,t)=>tampon3(c,900,600,95,'oui',t-1.1)})]],
  tags([['POUR LA SUITE','info',.25]])),
+// >>> ajouts
+// ni vomir, ni boire sans avis
+plans3([[0,J({flou:4,persos:[t=>PE('enfant',340,215,850,{ex:'mal',R:{to:[.24,1.1],hand:'rest',ang:-2.9},L:{to:[-.24,1.2],hand:'rest',ang:-.24}}),t=>PE('femme',760,245,730,{ex:'inquiet',gaze:[-.7,.5],turn:-.25})],hud:(c,t)=>tampon3(c,340,640,105,'non',t-.55)})],
+ [K('b1',1.3,-.1),GP((c,t)=>verre3(c,540,1330,1.9,.75),{marque:'non',mx:820,my:640,tm:.4})],
+ [K('b2',2.6,-.15),plan3({fond:'cabinet',flou:3,lum:'jour',cam:[{z:1},{z:1.05}],persos:[t=>PE('docteure',540,300,690,{ex:'neutre',R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.docteure,1);}})],hud:(c,t)=>tampon3(c,220,620,105,'oui',t-.5)})]],
+ tags([['NE LE FAIS PAS VOMIR','non',.2,K('b1',1.3,-.1)],['NE LUI DONNE RIEN À BOIRE','non',K('b1',1.3,0),K('b2',2.6,-.15)],['AVIS MÉDICAL','oui',K('b2',2.6,-.1)]])),
+// <<< ajouts
 // 8. fin
 fin3('femme',{fond:'jardin',lum:'jour'},[['Retire les restes de sa bouche','oui'],['Centre Antipoisons : 070 245 245','oui'],['Photographie la plante','oui'],['L’aspect ne dit rien de la toxicité','alerte']]),
 ];

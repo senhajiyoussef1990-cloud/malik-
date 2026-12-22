@@ -3,6 +3,9 @@
 fonds3(['quartier','salon','piece','cuisine']);
 const TOX=['#5f6650','#7d8462','#a3a878'],marche=()=>({walk:(TNOW*1.6)%1});
 const nuage3=(c,x,y,s,o={})=>fumee3(c,x,y,s,{col:TOX,w:1000,h:420,n:34,...o});
+// >>> ajouts
+["filmer"].forEach(w=>RED_W.add(w));["école", "secours"].forEach(w=>GREEN_W.add(w));
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,plan3({fond:'quartier',cam:[{x:540,y:900,z:1.02},{x:540,y:880,z:1.1}],devant:(c,t)=>{nuage3(c,lerp(-420,80,clamp(t/2.8)),560,1.05);}})],
@@ -34,6 +37,19 @@ plans3([[0,plan3({fond:'piece',flou:4,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=
  [K('indiqueront7',2.6,-.15),gEcran('piece',ecranAlerte('#1fb45c'),{lum:'jour'})],
  [K('sortir7',3.75,-.2),plan3({fond:'quartier',flou:3,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('ami',540,250,730,{...marche(),ex:'sourire'})]})]],
  tags([['RESTE ATTENTIF','oui',.25]])),
+// >>> ajouts
+// les enfants sont à l'abri à l'école
+plans3([[0,plan3({fond:'salon',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('ami',540,310,690,{ex:'inquiet',gaze:[.7*Math.sin(t*2.6),0],R:{...CLES(),to:[.62,.55]}})],hud:(c,t)=>tampon3(c,850,620,115,'non',t-.8)})],
+ [K('b1',2.6,-.95),gros({fond:'quartier',flou:3,lum:'jour',cam:[{z:1},{z:1.06}],marque:'oui',mx:860,my:600,tm:.9},(c,t)=>ecole3(c,540,1420,1.05))]],
+ tags([['TES ENFANTS À L’ÉCOLE','info',.25,K('b1',2.6,-.95)],['ILS Y SONT MIS À L’ABRI','oui',K('b1',2.6,-.85)]])),
+// laisser les lignes libres
+plans3([[0,plan3({fond:'salon',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('ami',540,300,690,{ex:'neutre',gaze:[-.4,-.2],R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.ami,1);}})],hud:(c,t)=>tampon3(c,850,620,115,'non',t-.7)})],
+ [K('b2',2.1,-.1),plan3({fond:'quartier',flou:3,lum:'jour',cam:[{z:1},{z:1.06}],derriere:c=>halo3b(c,Math.sin(TNOW*12)>0?160:920,760,360,'95,180,255',.55),persos:[t=>PE('pompier',540,270,720,{ex:'ferme',R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.pompier,1);}})],hud:(c,t)=>tampon3(c,860,640,105,'oui',t-.7)})]],
+ tags([['ÉVITE DE TÉLÉPHONER SANS URGENCE','alerte',.25,K('b2',2.1,-.1)],['LES LIGNES LIBRES AUX SECOURS','oui',K('b2',2.1,0)]])),
+// ne pas s'approcher pour filmer
+plans3([[0,plan3({fond:'quartier',cam:[{x:540,y:900,z:1.04},{x:540,y:900,z:1.12}],devant:c=>nuage3(c,240,560,1.1),hud:(c,t)=>{tel3(c,560,1060+(1-eout(clamp(t/.4)))*400,1050,-.05,e=>{e.shadowColor='transparent';e.save();e.scale(.001,.001);e.fillStyle='#9ecdf0';e.fillRect(-200,-400,400,800);nuage3(e,-10,-120,.32);for(const [X,k] of [[-120,'#c9604a'],[20,'#8a5a8c'],[150,'#3c8f8a']]){dr(e,X-60,150,120,130,'#ffe3bd');plg3(e,[[X-76,152],[X,70],[X+76,152]],k);}dr(e,-200,270,400,130,'#6fae50');e.fillStyle='#e8373d';e.beginPath();e.arc(0,330,34+3*Math.sin(TNOW*6),0,TAU);e.fill();e.restore();});tampon3(c,860,600,130,'non',t-.9);}})]],
+ tags([['NE CHERCHE PAS À T’APPROCHER','non',.25]])),
+// <<< ajouts
 // 8. fin
 fin3('ami',{fond:'piece',lum:'jour'},[['Rejoins vite un bâtiment','oui'],['Ferme portes et fenêtres','oui'],['Coupe la ventilation','oui'],['Attends les consignes pour sortir','oui']]),
 ];

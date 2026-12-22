@@ -26,7 +26,7 @@ def fait(ep, brut, lot, out, mots):
         mini = 3.6 if si == 0 else 5.5 if si == ns-1 else 2.8; sc.append({'us': [] if si == 0 else us, 'rep': rep, 'dv': len(a)/SR, 'd': max(mini, .25+len(a)/SR+(2.2 if si == ns-1 else .35)), 'f': f.name})
     manque = 61.5-sum(s['d'] for s in sc)  # un peu d'air réparti sur les scènes plutôt qu'une fin interminable
     if manque > 0:
-        aj = min(.55, manque/ns)
+        aj = min(.95, manque/ns)
         for s in sc: s['d'] += aj
     T, caps, cues, scenes = 0.0, [], {}, []
     for si, s in enumerate(sc):

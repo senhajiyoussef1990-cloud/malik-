@@ -3,6 +3,9 @@
 fonds3(['garage','cuisine','salon','cabinet']);
 const GG=(fond,dessin,o={})=>gros({fond,flou:9,lum:'jour',cam:[{z:1},{z:1.06}],...o},dessin);
 const TELO=(who)=>({R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3[who],1);}});
+// >>> ajouts
+["œil", "paupières", "force", "acétone", "dissolvant"].forEach(w=>RED_W.add(w));["médical"].forEach(w=>GREEN_W.add(w));
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,GG('garage',(c,t)=>{mainColle3(c,470,1150,1.25,'heros');colle3(c,880,1240,.95,.12);})],
@@ -35,6 +38,17 @@ plans3([[0,GG('garage',(c,t)=>{const q=ease(clamp((t-.4)/.8));colle3(c,lerp(260,
 plans3([[0,plan3({fond:'salon',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('heros',540,300,690,{ex:'inquiet',gaze:[.5,.3],R:{to:[.62,.2],hand:'paume',ang:-1.6}})]})],
  [K('contacte7',1.9,-.15),gTel('salon','070 245 245',{lum:'jour'})]],
  tags([['EXPOSITION INQUIÉTANTE ?','alerte',.3,K('070',3.83,-.1)],['070 245 245','oui',K('070',3.83,-.05)]])),
+// >>> ajouts
+// colle dans l'œil
+plans3([[0,GG('salon',(c,t)=>{const T=P3.heros;dr(c,-300,-300,1800,2600,c3(T.skin));oeil3(c,540,960,1.35,'heros',{rouge:clamp(t/.8),ferme:t>1.6?.5+.5*Math.abs(Math.sin(TNOW*2.4)):0});},{flou:18})],
+ [K('b1',2.9,-.25),plan3({fond:'salon',flou:6,lum:'jour',cam:[{z:1.1},{z:1.16}],persos:[t=>PE('heros',540,320,690,{ex:'mal',R:{to:[.34,-.42],hand:'rest',ang:-2.25,av:.15},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'rest',P3.heros,1);}})],hud:(c,t)=>tampon3(c,850,620,115,'non',t-.3)})],
+ [K('b2',3.6,-.1),plan3({fond:'cabinet',flou:3,lum:'jour',cam:[{z:1},{z:1.05}],persos:[t=>PE('medecin',540,300,690,{ex:'neutre',...TELO('medecin')})],hud:(c,t)=>tampon3(c,220,620,105,'oui',t-.6)})]],
+ tags([['LA COLLE TOUCHE L’ŒIL','alerte',.25,K('b1',2.9,-.25)],['NE FORCE PAS','non',K('b1',2.9,-.15),K('b2',3.6,-.1)],['DEMANDE VITE UN AVIS MÉDICAL','oui',K('b2',3.6,0)]])),
+// ni acétone ni dissolvant près du visage
+plans3([[0,GG('salon',(c,t)=>{const E=(k)=>c=>{c.strokeStyle='#e8373d';c.lineWidth=12;c.beginPath();c.moveTo(0,-52);c.lineTo(66,62);c.lineTo(-66,62);c.closePath();c.stroke();dr(c,-7,-14,14,42,'#16203a',5);dr(c,-7,38,14,14,'#16203a',5);};flacon3(c,320,1010,1.55,{col:'#7fc4e8',trait:'#2d6f94',etiq:E()});flacon3(c,770,1010,1.55,{col:'#f29ac0',trait:'#a03c6c',etiq:E()});tampon3(c,540,700,125,'non',t-.6);})],
+ [K('b3',2.0,-.2),plan3({fond:'salon',flou:6,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>PE('heros',470,310,690,{ex:'peur',gaze:[.8,.3],turn:-.15})],devant:(c,t)=>peint3(c,f=>flacon3(f,890,1010,.95,{col:'#7fc4e8',trait:'#2d6f94',a:-.25,etiq:()=>{}}),LUM3.jour,400),hud:(c,t)=>tampon3(c,860,640,110,'non',t-.35)})]],
+ tags([['NI ACÉTONE NI DISSOLVANT','non',.25]])),
+// <<< ajouts
 // 8. fin
 fin3('heros',{fond:'cuisine',lum:'jour'},[['Ne tire pas sur les doigts collés','non'],['Trempe dans l’eau tiède savonneuse','oui'],['Pas décollé : demande un avis','oui'],['Colle + coton : risque de brûlure','alerte']]),
 ];

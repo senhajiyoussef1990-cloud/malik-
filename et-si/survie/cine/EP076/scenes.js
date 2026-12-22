@@ -2,6 +2,9 @@
 ['évacué','danger','retarde'].forEach(w=>RED_W.add(w));['indications','éteints','fenêtres','instructions','retour'].forEach(w=>GREEN_W.add(w));
 fonds3(['salon','quartier','cuisine','piece','jardingris','jardin']);
 const EF=(o={})=>PE('femme',540,310,690,o),SAC=(x,y,s)=>c=>sacD3(c,x,y,s,'#e5484d');
+// >>> ajouts
+[].forEach(w=>RED_W.add(w));["papiers", "médicaments", "chargeur", "chauds", "préviens"].forEach(w=>GREEN_W.add(w));
+// <<< ajouts
 const SCENES=[
 // 1. accroche
 plans3([[0,gEcran('salon',ecranAlerte())],[2.3,plan3({fond:'salon',flou:7,lum:'jour',cam:[{z:1},{z:1.07}],persos:[t=>EF({ex:'peur',gaze:[.3,-.2]})]})]],
@@ -27,6 +30,15 @@ plans3([[0,plan3({fond:'salon',flou:4,lum:'chaud',cam:[{z:1},{z:1.06}],derriere:
 plans3([[0,plan3({fond:'quartier',flou:1,lum:'jour',cam:[{x:540,y:1000,z:1.02},{x:540,y:1000,z:1.08}],devant:c=>barriere3(c,540,1500,400),hud:(c,t)=>tampon3(c,540,860,140,'non',t-1.4)})],
  [K('annonce6',3.6,-.3),gEcran('jardin',ecranAlerte('#1fb45c'),{lum:'jour',plus:(c,t)=>tampon3(c,850,560,100,'oui',t-1.0)})]],
  tags([['UNE FOIS PARTI','info',.25]])),
+// >>> ajouts
+// ce qu'il faut emporter
+plans3([[0,gros({fond:'salon',flou:9,lum:'jour',cam:[{z:1},{z:1.05}]},(c,t)=>{const P=(t0,x,y,f)=>{const k=eout(clamp((t-t0)/.35));if(k<=0)return;c.save();c.translate(x,y+(1-k)*-160);c.globalAlpha=k;f();c.restore();};P(.15,290,800,()=>docs3(c,0,0,1.0,-.06));P(Kv('b1',1.2,-.1),760,790,()=>plaquette3(c,0,0,.78,.08));P(Kv('b2',2.2,-.1),370,1240,()=>chargeur3(c,0,0,.95,0));P(Kv('b3',3.1,-.1),770,1230,()=>pull3(c,0,0,.95));if(t>Kv('b3',3.1,.8))tampon3(c,540,1010,100,'oui',t-Kv('b3',3.1,.8));})]],
+ tags([['EMPORTE','oui',.25]])),
+// prévenir un proche
+plans3([[0,plan3({fond:'salon',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>EF({u:300,ex:'neutre',R:{to:[.46,-.3],hand:'grip',ang:-1.85,av:.4,objet:(c,p,an,u)=>tel3(c,p[0]-.03*u,p[1]-.05*u,.95*u,.1,()=>{})},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.femme,1);}})]})],
+ [K('b4',1.2,-.15),gEcran('salon',(e)=>{e.shadowColor='transparent';e.save();e.scale(.001,.001);e.fillStyle='#e9eedd';e.fillRect(-200,-400,400,800);e.strokeStyle='#fff';e.lineWidth=36;for(const [a,b,c2,d] of [[-200,-160,200,-60],[-200,180,200,90],[-90,-400,-20,400],[120,-400,90,400]]){e.beginPath();e.moveTo(a,b);e.lineTo(c2,d);e.stroke();}for(const [X,Y] of [[-150,-270],[40,-250],[-150,20],[30,20],[150,-20],[-140,280],[40,260]])dr(e,X-34,Y-34,68,68,'#c9d2de',10);const b=Math.abs(Math.sin(TNOW*4))*16;picto3(e,'lieu',36,-30-b,104,'#e8373d');e.restore();},{lum:'jour',plus:(c,t)=>tampon3(c,850,560,100,'oui',t-.8)})]],
+ tags([['PRÉVIENS UN PROCHE','oui',.25]])),
+// <<< ajouts
 // 7. fin
 fin3('femme',{fond:'quartier',lum:'jour'},[['Suis les indications des secours','oui'],['Si possible : appareils éteints, fenêtres fermées','oui'],['Danger immédiat : pars sans attendre','alerte'],['Ne reviens pas avant l’autorisation','non']]),
 ];
