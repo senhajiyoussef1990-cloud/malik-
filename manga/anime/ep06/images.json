@@ -1,0 +1,425 @@
+[
+{
+"cle": "r01_c0",
+"perso": "VICTOR",
+"action": "portrait, face, charming warm smile, talking, open hand gesture, presenting",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1216,
+"h": 832,
+"graine": 3781
+},
+{
+"cle": "r01_c1",
+"perso": "VICTOR",
+"action": "cowboy shot, confident smile, talking, open mouth, index finger raised",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1216,
+"h": 832,
+"graine": 71433
+},
+{
+"cle": "r01_c2",
+"perso": "RAYAN",
+"action": "upper body, amazed, wide sparkling eyes, parted lips",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1216,
+"h": 832,
+"graine": 66896
+},
+{
+"cle": "r02_c0",
+"perso": "FERRAND",
+"action": "portrait, face, serious expression, frown, intense stare, holding smartphone, looking at phone",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1024,
+"h": 1024,
+"graine": 88215
+},
+{
+"cle": "r02_c1",
+"perso": "FERRAND",
+"action": "cowboy shot, sly smirk, narrowed eyes, sinister, talking",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1024,
+"h": 1024,
+"graine": 13898
+},
+{
+"cle": "p01",
+"perso": "VICTOR",
+"action": "cowboy shot, from below, sly smirk, narrowed eyes, sinister, talking, holding smartphone, looking at phone",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 768,
+"h": 1344,
+"graine": 39112
+},
+{
+"cle": "p01_2",
+"perso": "RAYAN",
+"action": "cowboy shot, worried expression, raised eyebrows, sweatdrop, hands in pockets",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 768,
+"h": 1344,
+"graine": 17036
+},
+{
+"cle": "p02",
+"perso": "VICTOR",
+"action": "portrait, head and shoulders, from below, sly smirk, narrowed eyes, sinister, talking",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 25739
+},
+{
+"cle": "p02b",
+"perso": "FERRAND",
+"action": "portrait, head and shoulders, three-quarter view, serious expression, frown, intense stare",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 99800
+},
+{
+"cle": "p02c",
+"perso": "RAYAN",
+"action": "upper body, facing viewer, worried expression, raised eyebrows, sweatdrop",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 16374
+},
+{
+"cle": "p04",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, facing viewer, determined expression, sharp glare, intense eyes",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 76824
+},
+{
+"cle": "p05",
+"perso": "RAYAN",
+"action": "upper body, from side, looking to the side, serious expression, frown, intense stare",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 76565
+},
+{
+"cle": "p05b",
+"perso": "FERRAND",
+"action": "portrait, head and shoulders, three-quarter view, serious expression, frown, intense stare",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 61812
+},
+{
+"cle": "p05c",
+"perso": "VICTOR",
+"action": "upper body, facing viewer, sly smirk, narrowed eyes, sinister, talking",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 50197
+},
+{
+"cle": "p06",
+"perso": "VICTOR",
+"action": "portrait, head and shoulders, three-quarter view, skeptical, raised eyebrow, frown",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 690
+},
+{
+"cle": "p07",
+"perso": "RAYAN",
+"action": "upper body, from side, looking to the side, determined expression, sharp glare, intense eyes",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 16405
+},
+{
+"cle": "p08",
+"perso": "VICTOR",
+"action": "cowboy shot, from side, happy, bright smile, open mouth, open hand gesture, presenting",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 768,
+"h": 1344,
+"graine": 6746
+},
+{
+"cle": "p08_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from below, worried expression, raised eyebrows, sweatdrop, hands in pockets",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 768,
+"h": 1344,
+"graine": 14078
+},
+{
+"cle": "p08_3",
+"perso": "FERRAND",
+"action": "cowboy shot, serious expression, frown, intense stare, crossed arms",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 768,
+"h": 1344,
+"graine": 82253
+},
+{
+"cle": "p08b",
+"perso": "VICTOR",
+"action": "upper body, three-quarter view, from above, sly smirk, narrowed eyes, sinister, talking",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 8746
+},
+{
+"cle": "p09",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, from above, ashamed, crying, tears, head down, clenched teeth",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 91509
+},
+{
+"cle": "p10",
+"perso": "RAYAN",
+"action": "cowboy shot, serious expression, frown, intense stare, writing with a pen, paper",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 768,
+"h": 1344,
+"graine": 50086
+},
+{
+"cle": "p10b",
+"perso": "FERRAND",
+"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 97521
+},
+{
+"cle": "p11",
+"perso": "LEA",
+"action": "cowboy shot, from side, determined expression, sharp glare, intense eyes, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 75280
+},
+{
+"cle": "p12",
+"perso": "RAYAN",
+"action": "upper body, from side, looking to the side, worried expression, raised eyebrows, sweatdrop",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 81464
+},
+{
+"cle": "p13",
+"perso": "LEA",
+"action": "portrait, head and shoulders, from below, serious expression, frown, intense stare",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 55411
+},
+{
+"cle": "p13b",
+"perso": "LEA",
+"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 7393
+},
+{
+"cle": "p14",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, from above, skeptical, raised eyebrow, frown",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 1124
+},
+{
+"cle": "p15",
+"perso": "LEA",
+"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 81042
+},
+{
+"cle": "p15b",
+"perso": "LEA",
+"action": "portrait, head and shoulders, three-quarter view, sad expression, teary eyes, looking down",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 34047
+},
+{
+"cle": "p15c",
+"perso": "RAYAN",
+"action": "upper body, facing viewer, determined expression, sharp glare, intense eyes",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 8044
+},
+{
+"cle": "p15d",
+"perso": "LEA",
+"action": "cowboy shot, calm expression, closed mouth, open hand gesture, presenting",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 40813
+},
+{
+"cle": "p15d_2",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, determined expression, sharp glare, intense eyes, reaching out hand",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 1567
+},
+{
+"cle": "p17",
+"perso": "NADIA",
+"action": "cowboy shot, gentle sad smile, soft eyes, hands on own hips",
+"decor": "small apartment kitchen, indoors, warm evening light, window",
+"w": 768,
+"h": 1344,
+"graine": 79484
+},
+{
+"cle": "p17_2",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, calm expression, closed mouth, hands in pockets",
+"decor": "small apartment kitchen, indoors, warm evening light, window",
+"w": 768,
+"h": 1344,
+"graine": 53672
+},
+{
+"cle": "p18",
+"perso": "INES",
+"action": "portrait, head and shoulders, from below, happy, bright smile, open mouth",
+"decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 91282
+},
+{
+"cle": "p18b",
+"perso": "NADIA",
+"action": "upper body, facing viewer, happy, bright smile, open mouth",
+"decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 78579
+},
+{
+"cle": "p19",
+"perso": "NADIA",
+"action": "upper body, three-quarter view, happy, bright smile, open mouth, hands over own mouth",
+"decor": "small apartment kitchen, indoors, warm evening light, window",
+"w": 768,
+"h": 1344,
+"graine": 42949
+},
+{
+"cle": "p19_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, happy, bright smile, open mouth, reaching out hand",
+"decor": "small apartment kitchen, indoors, warm evening light, window",
+"w": 768,
+"h": 1344,
+"graine": 77705
+},
+{
+"cle": "p19b",
+"perso": "RAYAN",
+"action": "cowboy shot, worried expression, raised eyebrows, sweatdrop, holding smartphone, looking at phone",
+"decor": "small bedroom, indoors, night, desk, blue light",
+"w": 768,
+"h": 1344,
+"graine": 11898
+},
+{
+"cle": "p21",
+"perso": "VICTOR",
+"action": "cowboy shot, from side, charming warm smile, talking, hands in pockets",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 768,
+"h": 1344,
+"graine": 32734
+},
+{
+"cle": "p21_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from below, calm expression, closed mouth, walking",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 768,
+"h": 1344,
+"graine": 44529
+},
+{
+"cle": "p22",
+"perso": "VICTOR",
+"action": "portrait, head and shoulders, from below, charming warm smile, talking",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 82118
+},
+{
+"cle": "p23",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, from below, shocked, wide eyes, open mouth, pale face",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 50273
+},
+{
+"cle": "p23b",
+"perso": "RAYAN",
+"action": "upper body, from side, looking to the side, determined expression, sharp glare, intense eyes",
+"decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 64692
+},
+{
+"cle": "p23c",
+"perso": "VICTOR",
+"action": "portrait, head and shoulders, facing viewer, sly smirk, narrowed eyes, sinister, talking",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 191
+},
+{
+"cle": "p24",
+"perso": "VICTOR",
+"action": "upper body, from side, looking to the side, sly smirk, narrowed eyes, sinister, talking",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 45236
+}
+]

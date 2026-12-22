@@ -1,0 +1,479 @@
+[
+{
+"cle": "r01_c0",
+"perso": "YANIS",
+"action": "upper body, confident smile, talking, open mouth, open hand gesture, presenting",
+"decor": "european city street, buildings, golden hour",
+"w": 1216,
+"h": 832,
+"graine": 3781
+},
+{
+"cle": "r01_c1",
+"perso": "VICTOR",
+"action": "portrait, face, charming warm smile, talking, spread arms",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1216,
+"h": 832,
+"graine": 71433
+},
+{
+"cle": "r01_c2",
+"perso": "RAYAN",
+"action": "cowboy shot, amazed, wide sparkling eyes, parted lips, writing with a pen, paper",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1216,
+"h": 832,
+"graine": 66896
+},
+{
+"cle": "r02_c0",
+"perso": "NADIA",
+"action": "cowboy shot, sad expression, teary eyes, looking down, hands over own mouth",
+"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
+"w": 1024,
+"h": 1024,
+"graine": 88215
+},
+{
+"cle": "r02_c1",
+"perso": "RAYAN",
+"action": "upper body, shocked, wide eyes, open mouth, pale face, holding smartphone, looking at phone",
+"decor": "small bedroom, indoors, night, desk, blue light",
+"w": 1024,
+"h": 1024,
+"graine": 13898
+},
+{
+"cle": "p01",
+"perso": "RAYAN",
+"action": "cowboy shot, serious expression, frown, intense stare, walking",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 39112
+},
+{
+"cle": "p02",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, worried expression, raised eyebrows, sweatdrop, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 25739
+},
+{
+"cle": "p02b",
+"perso": "RAYAN",
+"action": "cowboy shot, from below, worried expression, raised eyebrows, sweatdrop, hands in pockets",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 99800
+},
+{
+"cle": "p04",
+"perso": "LEA",
+"action": "cowboy shot, from below, calm expression, closed mouth, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 76824
+},
+{
+"cle": "p04b",
+"perso": "LEA",
+"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 14881
+},
+{
+"cle": "p04c",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, facing viewer, skeptical, raised eyebrow, frown",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 96946
+},
+{
+"cle": "p04d",
+"perso": "LEA",
+"action": "portrait, head and shoulders, from below, sly smirk, narrowed eyes, sinister, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 76657
+},
+{
+"cle": "p05",
+"perso": "RAYAN",
+"action": "upper body, from side, looking to the side, skeptical, raised eyebrow, frown",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 76565
+},
+{
+"cle": "p06",
+"perso": "LEA",
+"action": "upper body, facing viewer, calm expression, closed mouth",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 690
+},
+{
+"cle": "p07",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, determined expression, sharp glare, intense eyes, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 16405
+},
+{
+"cle": "p08",
+"perso": "LEA",
+"action": "portrait, head and shoulders, facing viewer, sad expression, teary eyes, looking down",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 6746
+},
+{
+"cle": "p08b",
+"perso": "LEA",
+"action": "cowboy shot, from below, sad expression, teary eyes, looking down, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 8746
+},
+{
+"cle": "p08b_2",
+"perso": "RAYAN",
+"action": "cowboy shot, worried expression, raised eyebrows, sweatdrop, hands in pockets",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 33946
+},
+{
+"cle": "p08c",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, facing viewer, skeptical, raised eyebrow, frown",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 87001
+},
+{
+"cle": "p08d",
+"perso": "LEA",
+"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 28742
+},
+{
+"cle": "p09_c0",
+"perso": "VICTOR",
+"action": "portrait, face, charming warm smile, talking, spread arms",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1216,
+"h": 832,
+"graine": 24097
+},
+{
+"cle": "p09_c1",
+"perso": "LEA",
+"action": "cowboy shot, charming warm smile, talking, open hand gesture, presenting",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1216,
+"h": 832,
+"graine": 47082
+},
+{
+"cle": "p09_c2",
+"perso": "LEA",
+"action": "upper body, sly smirk, narrowed eyes, sinister, talking",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1216,
+"h": 832,
+"graine": 22179
+},
+{
+"cle": "p10",
+"perso": "LEA",
+"action": "upper body, three-quarter view, calm expression, closed mouth, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 50086
+},
+{
+"cle": "p10_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, skeptical, raised eyebrow, frown, hands in pockets",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 16919
+},
+{
+"cle": "p11",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, three-quarter view, sad expression, teary eyes, looking down",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 75280
+},
+{
+"cle": "p12",
+"perso": "LEA",
+"action": "upper body, three-quarter view, from above, confident smile, talking, open mouth",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 81464
+},
+{
+"cle": "p13_c0",
+"perso": "YANIS",
+"action": "portrait, face, confident smile, talking, open mouth, open hand gesture, presenting",
+"decor": "european city street, buildings, golden hour",
+"w": 1216,
+"h": 832,
+"graine": 54300
+},
+{
+"cle": "p13_c1",
+"perso": "RAYAN",
+"action": "cowboy shot, worried expression, raised eyebrows, sweatdrop, index finger raised",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1216,
+"h": 832,
+"graine": 38375
+},
+{
+"cle": "p13_c2",
+"perso": "RAYAN",
+"action": "upper body, ashamed, crying, tears, head down, clenched teeth, writing with a pen, paper",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1216,
+"h": 832,
+"graine": 18256
+},
+{
+"cle": "p13b",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, facing viewer, sad expression, teary eyes, looking down",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 7393
+},
+{
+"cle": "p14",
+"perso": "LEA",
+"action": "portrait, head and shoulders, from below, sly smirk, narrowed eyes, sinister, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 1124
+},
+{
+"cle": "p16",
+"perso": "LEA",
+"action": "cowboy shot, from below, charming warm smile, talking, open hand gesture, presenting",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 5
+},
+{
+"cle": "p17",
+"perso": "LEA",
+"action": "cowboy shot, from side, charming warm smile, talking, hands on own hips",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 79484
+},
+{
+"cle": "p17_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from below, calm expression, closed mouth, holding smartphone, looking at phone",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 53672
+},
+{
+"cle": "p17b",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, calm expression, closed mouth, reaching out hand",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 55496
+},
+{
+"cle": "p18",
+"perso": "LEA",
+"action": "upper body, from side, looking to the side, charming warm smile, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 91282
+},
+{
+"cle": "p19",
+"perso": "RAYAN",
+"action": "upper body, facing viewer, shocked, wide eyes, open mouth, pale face",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 42949
+},
+{
+"cle": "p20",
+"perso": "LEA",
+"action": "cowboy shot, from below, charming warm smile, talking, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 20761
+},
+{
+"cle": "p20_2",
+"perso": "RAYAN",
+"action": "cowboy shot, sad expression, teary eyes, looking down, head down",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 81943
+},
+{
+"cle": "p20b",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, three-quarter view, skeptical, raised eyebrow, frown",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 37953
+},
+{
+"cle": "p20c",
+"perso": "LEA",
+"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 87581
+},
+{
+"cle": "p21",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, determined expression, sharp glare, intense eyes, raised fist",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 32734
+},
+{
+"cle": "p21_2",
+"perso": "LEA",
+"action": "cowboy shot, from side, calm expression, closed mouth, crossed arms",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 44529
+},
+{
+"cle": "p21b",
+"perso": "LEA",
+"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 78573
+},
+{
+"cle": "p21c",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, three-quarter view, determined expression, sharp glare, intense eyes",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 56155
+},
+{
+"cle": "p22",
+"perso": "LEA",
+"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 82118
+},
+{
+"cle": "p23",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, from below, skeptical, raised eyebrow, frown",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 50273
+},
+{
+"cle": "p24",
+"perso": "LEA",
+"action": "cowboy shot, from below, sly smirk, narrowed eyes, sinister, talking, open hand gesture, presenting",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 45236
+},
+{
+"cle": "p24b",
+"perso": "LEA",
+"action": "cowboy shot, sly smirk, narrowed eyes, sinister, talking, open hand gesture, presenting",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 36963
+},
+{
+"cle": "p25_c0",
+"perso": "VICTOR",
+"action": "cowboy shot, charming warm smile, talking, reaching out hand",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1024,
+"h": 1024,
+"graine": 17744
+},
+{
+"cle": "p25b",
+"perso": "LEA",
+"action": "upper body, from side, looking to the side, serious expression, frown, intense stare",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 78342
+},
+{
+"cle": "p26",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, from below, shocked, wide eyes, open mouth, pale face",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 53837
+}
+]

@@ -1,0 +1,488 @@
+[
+{
+"cle": "r01_c0",
+"perso": "LEA",
+"action": "cowboy shot, calm expression, closed mouth, crossed arms",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 1216,
+"h": 832,
+"graine": 3781
+},
+{
+"cle": "r01_c1",
+"perso": "LEA",
+"action": "upper body, charming warm smile, talking, open hand gesture, presenting",
+"decor": "luxurious conference hall, purple stage lights, dark background",
+"w": 1216,
+"h": 832,
+"graine": 71433
+},
+{
+"cle": "r01_c2",
+"perso": "LEA",
+"action": "portrait, face, sly smirk, narrowed eyes, sinister, talking, index finger raised",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 1216,
+"h": 832,
+"graine": 66896
+},
+{
+"cle": "r02_c0",
+"perso": "VICTOR",
+"action": "cowboy shot, charming warm smile, talking, reaching out hand",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1024,
+"h": 1024,
+"graine": 88215
+},
+{
+"cle": "r02_c1",
+"perso": "RAYAN",
+"action": "upper body, shocked, wide eyes, open mouth, pale face",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 1024,
+"h": 1024,
+"graine": 13898
+},
+{
+"cle": "p01",
+"perso": "RAYAN",
+"action": "cowboy shot, serious expression, frown, intense stare, walking",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 39112
+},
+{
+"cle": "p04",
+"perso": "RAYAN",
+"action": "cowboy shot, from below, skeptical, raised eyebrow, frown, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 76824
+},
+{
+"cle": "p05",
+"perso": "LEA",
+"action": "portrait, head and shoulders, from below, sly smirk, narrowed eyes, sinister, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 76565
+},
+{
+"cle": "p06",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, from above, skeptical, raised eyebrow, frown",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 690
+},
+{
+"cle": "p06b",
+"perso": "LEA",
+"action": "upper body, facing viewer, charming warm smile, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 64141
+},
+{
+"cle": "p07",
+"perso": "LEA",
+"action": "cowboy shot, confident smile, talking, open mouth, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 16405
+},
+{
+"cle": "p07_2",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, calm expression, closed mouth, hands in pockets",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 52041
+},
+{
+"cle": "p08",
+"perso": "LEA",
+"action": "upper body, from side, looking to the side, serious expression, frown, intense stare",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 6746
+},
+{
+"cle": "p09_c0",
+"perso": "VICTOR",
+"action": "cowboy shot, charming warm smile, talking, open hand gesture, presenting",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1216,
+"h": 832,
+"graine": 24097
+},
+{
+"cle": "p09_c1",
+"perso": "VICTOR",
+"action": "upper body, charming warm smile, talking, reaching out hand",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1216,
+"h": 832,
+"graine": 47082
+},
+{
+"cle": "p09_c2",
+"perso": "VICTOR",
+"action": "portrait, face, sly smirk, narrowed eyes, sinister, talking",
+"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"w": 1216,
+"h": 832,
+"graine": 22179
+},
+{
+"cle": "p10",
+"perso": "RAYAN",
+"action": "upper body, from side, looking to the side, shocked, wide eyes, open mouth, pale face",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 50086
+},
+{
+"cle": "p11b",
+"perso": "LEA",
+"action": "upper body, three-quarter view, serious expression, frown, intense stare, walking",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 71081
+},
+{
+"cle": "p11b_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, skeptical, raised eyebrow, frown, crossed arms",
+"decor": "under a concrete bridge, riverside, pillars, dusk",
+"w": 768,
+"h": 1344,
+"graine": 20594
+},
+{
+"cle": "p11c",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, three-quarter view, worried expression, raised eyebrows, sweatdrop",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 7504
+},
+{
+"cle": "p11d",
+"perso": "LEA",
+"action": "portrait, head and shoulders, facing viewer, sly smirk, narrowed eyes, sinister, talking",
+"decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 27931
+},
+{
+"cle": "p11e_c0",
+"perso": "RAYAN",
+"action": "cowboy shot, determined expression, sharp glare, intense eyes, holding smartphone, looking at phone",
+"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
+"w": 1216,
+"h": 832,
+"graine": 6205
+},
+{
+"cle": "p11e_c1",
+"perso": "RAYAN",
+"action": "upper body, exhausted, tired eyes, faint sad smile",
+"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
+"w": 1024,
+"h": 1024,
+"graine": 11056
+},
+{
+"cle": "p11f",
+"perso": "INES",
+"action": "upper body, three-quarter view, happy, bright smile, open mouth, walking",
+"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
+"w": 768,
+"h": 1344,
+"graine": 56305
+},
+{
+"cle": "p11f_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, exhausted, tired eyes, faint sad smile, holding smartphone, looking at phone",
+"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
+"w": 768,
+"h": 1344,
+"graine": 67291
+},
+{
+"cle": "p11g",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, three-quarter view, gentle sad smile, soft eyes",
+"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 72056
+},
+{
+"cle": "p11h",
+"perso": "INES",
+"action": "upper body, from side, looking to the side, skeptical, raised eyebrow, frown",
+"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 41469
+},
+{
+"cle": "p12",
+"perso": "YANIS",
+"action": "cowboy shot, from side, exhausted, tired eyes, faint sad smile, hands in pockets",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 81464
+},
+{
+"cle": "p12_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from below, calm expression, closed mouth, walking",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 41761
+},
+{
+"cle": "p13",
+"perso": "RAYAN",
+"action": "cowboy shot, from below, happy, bright smile, open mouth, open hand gesture, presenting",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 55411
+},
+{
+"cle": "p13c",
+"perso": "YANIS",
+"action": "upper body, three-quarter view, happy, bright smile, open mouth, hands over own mouth",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 2130
+},
+{
+"cle": "p13c_2",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, gentle sad smile, soft eyes, hands in pockets",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 61341
+},
+{
+"cle": "p14",
+"perso": "YANIS",
+"action": "portrait, head and shoulders, facing viewer, happy, bright smile, open mouth",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 1124
+},
+{
+"cle": "p14b",
+"perso": "YANIS",
+"action": "portrait, head and shoulders, three-quarter view, gentle sad smile, soft eyes",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 30720
+},
+{
+"cle": "p15",
+"perso": "RAYAN",
+"action": "cowboy shot, from side, calm expression, closed mouth, hands in pockets",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 81042
+},
+{
+"cle": "p16",
+"perso": "YANIS",
+"action": "upper body, facing viewer, confident smile, talking, open mouth",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 5
+},
+{
+"cle": "p16b",
+"perso": "RAYAN",
+"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 904
+},
+{
+"cle": "p17",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, from below, calm expression, closed mouth",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 79484
+},
+{
+"cle": "p18",
+"perso": "YANIS",
+"action": "portrait, head and shoulders, from below, excited, big grin, sparkling eyes, open mouth",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 91282
+},
+{
+"cle": "p19",
+"perso": "YANIS",
+"action": "upper body, three-quarter view, happy, bright smile, open mouth, writing with a pen, paper, walking",
+"decor": "european city street, buildings, golden hour",
+"w": 768,
+"h": 1344,
+"graine": 42949
+},
+{
+"cle": "p19b",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, facing viewer, sad expression, teary eyes, looking down",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 11898
+},
+{
+"cle": "p19c",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 87493
+},
+{
+"cle": "p21",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, from above, worried expression, raised eyebrows, sweatdrop",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 32734
+},
+{
+"cle": "p21b",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, from below, worried expression, raised eyebrows, sweatdrop",
+"decor": "european city street, buildings, golden hour, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 78573
+},
+{
+"cle": "p22",
+"perso": "INES",
+"action": "upper body, three-quarter view, happy, bright smile, open mouth, running",
+"decor": "in front of a school building, school gate, daytime",
+"w": 768,
+"h": 1344,
+"graine": 82118
+},
+{
+"cle": "p23",
+"perso": "INES",
+"action": "cowboy shot, from side, calm expression, closed mouth, pointing at viewer",
+"decor": "in front of a school building, school gate, daytime",
+"w": 768,
+"h": 1344,
+"graine": 50273
+},
+{
+"cle": "p24",
+"perso": "YANIS",
+"action": "upper body, three-quarter view, charming warm smile, talking, reaching out hand",
+"decor": "in front of a school building, school gate, daytime",
+"w": 768,
+"h": 1344,
+"graine": 45236
+},
+{
+"cle": "p24b",
+"perso": "YANIS",
+"action": "portrait, head and shoulders, from below, shocked, wide eyes, open mouth, pale face",
+"decor": "in front of a school building, school gate, daytime, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 36963
+},
+{
+"cle": "p24c",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, from below, serious expression, frown, intense stare",
+"decor": "in front of a school building, school gate, daytime, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 96792
+},
+{
+"cle": "p24d",
+"perso": "YANIS",
+"action": "portrait, head and shoulders, facing viewer, confident smile, talking, open mouth",
+"decor": "in front of a school building, school gate, daytime, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 29323
+},
+{
+"cle": "p25",
+"perso": "RAYAN",
+"action": "upper body, three-quarter view, from above, shocked, wide eyes, open mouth, pale face",
+"decor": "in front of a school building, school gate, daytime, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 13477
+},
+{
+"cle": "p26",
+"perso": "INES",
+"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"decor": "in front of a school building, school gate, daytime, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 53837
+},
+{
+"cle": "p26b",
+"perso": "INES",
+"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"decor": "in front of a school building, school gate, daytime, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 33151
+},
+{
+"cle": "p27",
+"perso": "RAYAN",
+"action": "portrait, head and shoulders, three-quarter view, shocked, wide eyes, open mouth, pale face",
+"decor": "in front of a school building, school gate, daytime, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 48864
+}
+]
