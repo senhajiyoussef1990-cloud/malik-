@@ -26,5 +26,9 @@
 "ep07:p13c": {"taille": 0.78},
 "ep07:p25": {"coins": [[543, 1002], [664, 1025]], "haut": [620, 1001], "bas": [600, 1043], "ouvert": true, "decale": 0, "lacet": -0.35},
 "ep07:p12": {"coins": [[474, 1178], [652, 1108]], "haut": [565, 1058], "bas": [500, 1194], "ouvert": true},
-"ep07:p23b": {"coins": [[538, 1226], [794, 1226]], "haut": [660, 1200], "bas": [660, 1234], "taille": 1.25, "ouvert": false, "sourire": -0.05}
+"ep07:p23b": {"coins": [[538, 1226], [794, 1226]], "haut": [660, 1200], "bas": [660, 1234], "taille": 1.25, "ouvert": false, "sourire": -0.05},
+"ep08:p01": "non",
+"ep08:p29": {"coins": [[462, 1032], [764, 1058]], "haut": [610, 1046], "bas": [620, 1092], "ouvert": true, "taille": 1.15, "etire": [1.04, 1.08]},
+"ep08:p12d": {"coins": [[472, 876], [800, 914]], "haut": [640, 906], "ouvert": false, "sourire": 0.05},
+"ep08:p22": {"coins": [[612, 700], [728, 733]], "haut": [675, 724], "ouvert": false, "sourire": 0.05}
 }
