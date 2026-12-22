@@ -22,7 +22,9 @@ const arg = n => { const i = process.argv.indexOf(n); return i > 0 ? process.arg
     const bd = path.resolve(arg('--anime'), 'bouches'), bj = path.join(bd, 'bouches.json');   // bouches animées
     if (fs.existsSync(bj)) { const B = JSON.parse(fs.readFileSync(bj)); for (const k in B) if (B[k]) for (const s of 'fmeou') if (s !== B[k][4]) urls[`bouche_${k}_${s}`] = 'data:image/png;base64,' + fs.readFileSync(path.join(bd + '_n', `${k}_${s}.png`)).toString('base64');
       await page.evaluate(([b, p]) => chargerBouches(b, p), [B, JSON.parse(fs.readFileSync(path.join(bd, 'pistes.json')))]); }
-    await page.evaluate(u => chargerImages(u), urls);
+    let lot = {}, poids = 0; const envoie = async () => { await page.evaluate(u => chargerImages(u), lot); lot = {}; poids = 0; };   // par paquets : tout d'un coup fait tomber le navigateur
+    for (const k in urls) { lot[k] = urls[k]; poids += urls[k].length; if (poids > 2e7) await envoie(); }
+    if (poids) await envoie();
   }
   const capture = t => page.evaluate(t => { dessiner(t); return document.getElementById('c').toDataURL('image/jpeg', .92); }, t).then(u => Buffer.from(u.split(',')[1], 'base64'));
   if (arg('--images')) {
