@@ -146,11 +146,11 @@
 {
 "cle": "p08b",
 "perso": "LEA",
-"action": "cowboy shot, from below, sad expression, teary eyes, looking down, walking",
+"action": "cowboy shot, standing, facing viewer, serious, black pants",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
-"graine": 43
+"graine": 47
 },
 {
 "cle": "p08b_2",
@@ -452,11 +452,21 @@
 {
 "cle": "p25_c0",
 "perso": "",
-"action": "2boys, side by side, looking at viewer, smiling. left: elderly gentleman, white hair, slicked back white hair, glasses, grey suit, red necktie. right: teenage boy, orange messy hair, backwards black baseball cap, green hoodie, grin, no glasses",
+"action": "2boys, side by side, smiling, group photo",
 "decor": "luxurious conference hall, warm light",
 "w": 1024,
 "h": 1024,
-"graine": 41
+"graine": 41,
+"duo": [
+[
+"VICTOR",
+"upper body, facing viewer, friendly smile"
+],
+[
+"YANIS",
+"upper body, facing viewer, big grin, happy"
+]
+]
 },
 {
 "cle": "p25b",

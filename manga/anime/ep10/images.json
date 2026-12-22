@@ -164,11 +164,21 @@
 {
 "cle": "p10_c0",
 "perso": "",
-"action": "1girl and 1boy, mature woman with brown hair in a bun, light blue scrubs, frightened, facing mature male with white slicked back hair, glasses, grey suit, red necktie, sly smirk, side by side, upper body",
+"action": "1girl, 1boy, side by side",
 "decor": "conference hall, giant screen, purple light",
 "w": 1024,
 "h": 1024,
-"graine": 27515
+"graine": 27515,
+"duo": [
+[
+"NADIA",
+"upper body, facing viewer, frightened, worried"
+],
+[
+"VICTOR",
+"upper body, facing viewer, sly smirk"
+]
+]
 },
 {
 "cle": "p11",
@@ -290,11 +300,21 @@
 {
 "cle": "p22",
 "perso": "",
-"action": "1boy and 1girl, young man with messy black hair, red scarf, burgundy coat, hugging mature woman with brown hair in a bun, light blue scrubs, mother and son, crying tears of relief, gentle smile, upper body",
+"action": "1boy, 1girl, side by side, close together, tears, relief",
 "decor": "night, red and blue police lights, blurry background",
-"w": 768,
-"h": 1344,
-"graine": 82118
+"w": 896,
+"h": 1152,
+"graine": 82118,
+"duo": [
+[
+"RAYAN",
+"upper body, facing viewer, crying tears of joy, gentle smile, looking to the side"
+],
+[
+"NADIA",
+"upper body, facing viewer, crying tears of joy, relieved, looking to the side"
+]
+]
 },
 {
 "cle": "p23",
@@ -335,11 +355,21 @@
 {
 "cle": "p26",
 "perso": "",
-"action": "family portrait, young man with messy black hair, red scarf, burgundy coat in the middle, mature woman with brown hair in a bun, light blue scrubs, little girl with brown twintails, yellow hoodie, happy, laughing together, upper body",
+"action": "2girls, mother and daughter, side by side, laughing",
 "decor": "small apartment kitchen, warm evening light",
-"w": 768,
-"h": 1344,
-"graine": 53837
+"w": 896,
+"h": 1152,
+"graine": 53837,
+"duo": [
+[
+"NADIA",
+"upper body, facing viewer, laughing, happy"
+],
+[
+"INES",
+"upper body, facing viewer, laughing, happy, arms up"
+]
+]
 },
 {
 "cle": "p26_2",

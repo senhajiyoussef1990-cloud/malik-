@@ -1,2 +1,35 @@
-{"p25_c0":{"perso":"","action":"2boys, side by side, looking at viewer, smiling. left: elderly gentleman, white hair, slicked back white hair, glasses, grey suit, red necktie. right: teenage boy, orange messy hair, backwards black baseball cap, green hoodie, grin, no glasses","decor":"luxurious conference hall, warm light","w":1024,"h":1024,"graine":41},
-"p06":{"graine":42},"p08b":{"graine":43},"p14":{"graine":44,"action":"upper body, facing viewer, smirk, confident, eye level"},"p26":{"graine":45,"action":"close-up, face focus, facing viewer, shocked, wide eyes, open mouth, bright rim light"}}
+{
+"p25_c0": {
+"perso": "",
+"action": "2boys, side by side, smiling, group photo",
+"decor": "luxurious conference hall, warm light",
+"w": 1024,
+"h": 1024,
+"graine": 41,
+"duo": [
+[
+"VICTOR",
+"upper body, facing viewer, friendly smile"
+],
+[
+"YANIS",
+"upper body, facing viewer, big grin, happy"
+]
+]
+},
+"p06": {
+"graine": 42
+},
+"p08b": {
+"graine": 47,
+"action": "cowboy shot, standing, facing viewer, serious, black pants"
+},
+"p14": {
+"graine": 44,
+"action": "upper body, facing viewer, smirk, confident, eye level"
+},
+"p26": {
+"graine": 45,
+"action": "close-up, face focus, facing viewer, shocked, wide eyes, open mouth, bright rim light"
+}
+}
