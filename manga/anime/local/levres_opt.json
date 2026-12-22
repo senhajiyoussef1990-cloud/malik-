@@ -6,7 +6,8 @@
 "ep01:p23b": "non",
 "ep02:p10": {"decale": 0.22, "taille": 0.85},
 "ep02:p11": "non",
-"ep02:p21b": {"decale": 0.25, "taille": 0.85},
+"ep02:p21b": {"coins": [[445, 787], [497, 809]], "haut": [472, 795], "ouvert": false, "decale": 0.25, "taille": 0.85},
 "ep03:p06": {"coins": [[530, 828], [590, 853]], "haut": [562, 836], "ouvert": false},
-"ep03:p11g": {"decale": 0.25, "taille": 0.9}
+"ep03:p11g": {"decale": 0.25, "taille": 0.9},
+"ep03:p25": {"ouvert": true, "forme": "D", "etire": [1.15, 1.15]}
 }

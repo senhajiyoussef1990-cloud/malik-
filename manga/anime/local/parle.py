@@ -1,6 +1,6 @@
 """parle.py NN OUT : pour chaque plan parlé, 8 temps consécutifs de la vraie vidéo (zone du visage), pris au milieu de la réplique"""
 import sys,json,cv2,numpy as np,types
-sys.path.insert(0,'/home/user/malik-/manga/anime/local');import os;os.chdir('/home/user/malik-/manga/anime/local')
+sys.path.insert(0,'/home/user/malik-/manga/anime/local');import os;os.chdir('/home/user/malik-/manga/anime/local');cv2.setNumThreads(2)
 from levres import visages
 from PIL import Image,ImageDraw
 n,o=sys.argv[1:3];E=json.load(open(f'../../le_manipulateur/ep{n}/travail/episode.json'));B=json.load(open(f'../ep{n}/bouches/bouches.json'));T=json.load(open(f'../ep{n}/bouches/pistes.json'))
@@ -10,7 +10,10 @@ c=112;S=Image.new('RGB',(2*(8*c+10),-(-len(L)//2)*c))
 for i,p in enumerate(L):
     s=T[p['id']];k=max(range(max(1,len(s)-8)),key=lambda q:len(set(s[q:q+8]))-.01*q);t0=p['debut']+p['voixDebut'];box=None
     for q in range(8):
-        v.set(1,round((t0+(k+q+.5)/12)*f));ok,a=v.read()
+        n0=round((t0+(k+q+.5)/12)*f)
+        if q==0: v.set(1,n0)   # une seule recherche par plan, puis lecture suivie
+        else: [v.grab() for _ in range(n0-n1-1)]
+        ok,a=v.read();n1=n0
         if not ok: break
         im=Image.fromarray(a[:,:,::-1])
         if box is None:
