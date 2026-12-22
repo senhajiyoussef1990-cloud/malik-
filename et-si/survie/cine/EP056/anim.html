@@ -1,74 +1,72 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:M;src:url("../../../moteur/fonts/Montserrat[wght].ttf");font-weight:100 900}html,body{margin:0;background:#000}</style>
 </head><body><canvas id="c"></canvas>
-<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
+<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script>
 <script>
 /* EP056 — « Et si la voiture devant toi freinait brutalement ? » — Texte repris mot pour mot de kits-90s-lot-16.json (EP052), placé en épisode 56 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 4 phrase(s) avant la conclusion pour dépasser 1 minute. */
-CONTOUR=6;MAIN=1.45;SIG_Y=1300;
+/* STYLE3 OUTILS3 */
 ['brusquement','vite','colle'].forEach(w=>RED_W.add(w));
 ['deux','secondes','écart','adapte'].forEach(w=>GREEN_W.add(w));
-function vue(c,t,o,cam){const [B]=vueConducteur(t,o);show(c,B,cam||{x:WB/2,y:H/2,z:1});grade(c,t);}
-function bandeDist(c,t,a,r,f,lab){darkBg(c);kicker(c,lab,300,1);const x0=120,x1=960,y=900;c.save();c.font='800 34px M';c.textAlign='center';c.fillStyle='#22C55E';
-  c.fillRect(x0,y,(x1-x0)*r*a,60);c.fillStyle='#E53935';c.fillRect(x0+(x1-x0)*r*a,y,(x1-x0)*f*clamp(a*2-1),60);c.fillStyle='#fff';if(a>0.2)c.fillText('réaction',x0+(x1-x0)*r/2,y+110);if(a>0.7)c.fillText('freinage',x0+(x1-x0)*(r+f/2),y+110);
-  c.save();c.translate(x0-40,y+30);c.scale(0.25,0.25);voiture(c,0,0,1,'#3c8fd0');c.restore();c.restore();grade(c,t,{vig:0.45});}
-
-// ---- bibliothèque route, style 2 ----
-const VICT2={...PERSOS.ami,shirt:[70,120,180],shirtD:[34,64,108]};
-const VOL_N=(x,y,U)=>({to:[x+230,1370],hand:'grip',ang:-0.4}),VOL_F=(x,y,U)=>({to:[x-230,1370],hand:'grip',ang:Math.PI+0.4,bend:-1});
-const BOUTON=(x,y,U)=>({to:[x+330,1250],hand:'point',ang:-0.2});
-// conducteur vu de face à travers le pare-brise. o : g/gF (geste), a (0..1), ex, look, tilt, tenir, parle, nuit, gris, pluie, brouillard, essuie, arret, givre, passager (who), pAtt
-function cock2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');const nuit=o.nuit,ci=nuit?['#0a0e18','#141a26']:o.gris||o.pluie||o.brouillard?['#56606c','#8a949e']:['#78b8e8','#d4ecf8'];
-  b.fillStyle=lg(b,0,0,0,H,[[0,ci[0]],[1,ci[1]]]);b.fillRect(0,0,WB,H);
-  b.fillStyle=nuit?'#1c212c':'#3a404c';b.fillRect(200,560,1100,1000);
-  const x=o.x??620,U=150,a=o.a??1;
-  // siège conducteur + passager
-  b.fillStyle=nuit?'#262c38':'#2a303c';b.beginPath();b.roundRect(x-150,700,300,760,50);b.roundRect(1060,700,300,760,50);b.fill();
-  if(o.passager){heros2(b,T,1210,0,{U:130,sol:1450+4.5*130,ombre:false,who:o.passager,look:o.pLook??-0.6,ex:o.pEx||{eye:0.85,brow:0.2,mouth:0.2},near:o.pNear,far:o.pFar||(()=>({to:[1210-0.4*130,1430],hand:'rest',bend:-1}))});
-    if(o.pAtt){b.strokeStyle='#15171b';b.lineWidth=26;b.lineCap='round';b.beginPath();b.moveTo(1290,1040);b.lineTo(1150,1400);b.stroke();}}
-  const gN=o.g?geste2(o.g):null,gF=o.gF?geste2(o.gF):null;
-  const ex=typeof o.ex==='string'?EX2[o.ex]:(o.ex||{eye:0.85,brow:0.2,mouth:0.1});
-  const P=heros2(b,T,x,0,{U,sol:1450+4.5*U,ombre:false,who:o.who,tilt:o.tilt||0,look:o.look??0,leanF:o.leanF||0,ex:o.parle?{...ex,mouth:0.3+0.25*Math.sin(T*9)}:ex,tr:o.tr||0,
-    near:gN?(xx,y,UU)=>mix2(VOL_N(xx,y,UU),gN(xx,y,UU),a):VOL_N,far:gF?(xx,y,UU)=>mix2(VOL_F(xx,y,UU),gF(xx,y,UU),a):VOL_F,tenir:o.tenir&&a>0.5?o.tenir:null});
-  if(o.att!==false){b.strokeStyle='#15171b';b.lineWidth=30;b.lineCap='round';b.beginPath();b.moveTo(x+110,P.yNeck+40);b.lineTo(x-90,1420);b.stroke();}
-  const rot=o.volant||0;b.save();b.translate(x,1430);b.rotate(rot);b.strokeStyle='#0c0d10';b.lineWidth=34;b.beginPath();b.ellipse(0,0,270,90,0,0,TAU);b.stroke();b.restore();b.fillStyle='#0c0d10';b.fillRect(x-30,1430,60,200);
-  b.fillStyle=lg(b,0,1460,0,H,[[0,'#23262c'],[1,'#0d0f12']]);b.fillRect(0,1460,WB,H-1460);
-  if(!o.arret){b.save();b.globalCompositeOperation='lighter';for(let i=0;i<4;i++){const ph=(T*0.6+i/4)%1;b.fillStyle=`rgba(255,240,200,${0.07*(1-ph)})`;b.fillRect(200+ph*1100,400,60,1060);}b.restore();}
-  if(o.givre){b.fillStyle=`rgba(225,238,248,${0.85*o.givre})`;b.fillRect(190,330,WB-380,1130);}
-  if(o.pluie){b.save();for(let i=0;i<160;i++){const r=mulberry(i*5+2);const px=200+r()*1120,py=340+((r()*1120+T*(80+r()*200))%1120);b.fillStyle='rgba(210,225,240,0.45)';b.beginPath();b.ellipse(px,py,4+r()*5,7+r()*10,0,0,TAU);b.fill();}b.restore();b.fillStyle='rgba(90,105,125,0.25)';b.fillRect(190,330,WB-380,1130);}
-  if(o.brouillard){b.fillStyle=`rgba(215,220,226,${0.45*o.brouillard})`;b.fillRect(0,0,WB,H);}
-  if(o.essuie){const ang=-0.2-1.2*Math.abs(Math.sin(T*2.4));for(const px of [420,900]){b.save();b.translate(px,1460);b.rotate(ang);b.fillStyle='#0b0c0e';b.fillRect(0,-8,520,16);b.restore();}}
-  b.fillStyle='#05070a';b.fillRect(0,0,WB,330);b.fillRect(0,0,190,H);b.fillRect(WB-190,0,190,H);
-  ambiance(b,[{x:760,y:900,r:1100,c:nuit?'rgba(170,190,240,0.8)':'rgba(255,245,225,0.9)'},LAMPE(760,1500,0.6,800)],nuit?'#6a7288':'#9aa2b0');return [B,b];}
-// scène cockpit pilotée par données : o.ck = options cock2 (+ at:[cle,def] pour le geste) ; reste = options sc2 (tags, bul, big, cible, croix, cam…)
-function scC(o){const ck0=typeof o.ck==='function'?{}:(o.ck||{});return sc2(Object.assign({sans:true,x:ck0.x??620,yNeck:940,U:150,cam:{x:760,y:1120,z:1.5},
-  env:T=>{const ck=typeof o.ck==='function'?o.ck(T):(o.ck||{});const a=ck.at?ease(clamp((T-(C(ck.at[0],ck.at[1])-0.5))/0.5)):1;return cock2(T,{...ck,a});}},o));}
-// vue conducteur (route devant)
-function scP(o){return sc2(Object.assign({sans:true,x:760,yNeck:900,cam:{x:WB/2,y:H/2,z:1},env:T=>vueConducteur(T,typeof o.v==='function'?o.v(T):(o.v||{}))},o));}
-// vue de côté : autoroute + voiture + conducteur visible
-function cote2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');autorouteCote(b,T,{vitesse:o.v??900});
-  if(o.trafic)voiture(b,(T*900)%(WB+800)-400,1230,0.7,'#8a8e94',{});const cx=o.cx??760,cy=o.cy??1530;
-  voiture(b,cx,cy,0.95,o.col||'#3c8fd0',{warning:o.warn,T,phares:o.phares});dansVoiture(b,T,cx,cy,0.95,{ex:o.ex,look:o.look});
-  if(o.post)o.post(b,T);ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');return [B,b];}
-function scS(o){return sc2(Object.assign({sans:true,x:760,yNeck:1300,cam:{x:760,y:1380,z:1.3},env:T=>cote2(T,typeof o.cv==='function'?o.cv(T):(o.cv||{}))},o));}
-// garage / allée : voiture garée, personnage debout à côté
-function garage2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T,{fleurs:false});b.fillStyle='#8a8e94';b.fillRect(0,1500,WB,420);
-  voiture(b,o.cx??1000,1500,1.1,o.col||'#3c8fd0',{flip:o.flip});if(o.post)o.post(b,T);return [B,b];}
-const JOUR2=b=>ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');
-
+fonds3(['routejour']);
+const COL='bleu',OR3='#ff9a2e',RO3='#ef4444';
+const auto=(x,z,col,o={})=>({x,z:typeof z==='function'?z:()=>z,d:(c,X,y,s)=>autoAr3(c,X,y,s,col,typeof o==='function'?o():o)});
+const AMI=(o={})=>({who:'ami',x:540,u:350,haut:575,...o});
+const DE=(o)=>dessus3({v:0,voies:[0],L:[-3.9,3.9],ech:104,cam:[{z:1},{z:1.03}],...o});
 const SCENES=[
-scC({hook:['la voiture devant toi','freinait brutalement ?'],ck:{ex:'peur'},tr:0.3,cam:{x:760,y:1080,z:1.35}}),
-scP({v:T=>({devant:lerp(0.45,0.7,ease(seg(T,C('freinage',2.0),C('freinage',2.0)+1.5))),frein:T>C('freinage',2.0)-0.2,kmh:90}),tags:[['SES FEUX STOP S’ALLUMENT','rouge','freinage',2.0]]}),
-scC({ck:T=>({ex:T>1.2?'peur':'calme',leanF:T>1.2?0.05:0}),bul:[['horloge','','temps de réaction','reaction',1.4]],tags:[['AVANT MÊME DE FREINER','rouge','saurais',0.4],['TU AVANCES ENCORE','rouge','reaction',2.4]]}),
-(c,t,d)=>{bandeDist(c,t,1,0.35,0.45*ease(clamp(t/2)),'PUIS LA DISTANCE DE FREINAGE');},
-(c,t,d)=>{const s=1+0.5*ease(clamp(t/2.5));bandeDist(c,t,1,0.3*s*0.6,0.4*s*s*0.6,'PLUS TU ROULES VITE');tag(c,'PLUS IL FAUT DE DISTANCE',1250,clamp((t-C('vite',1.6))/0.3),'rouge',40);},
-scP({v:{devant:0.3,kmh:90},big:['2 s',PAL.vert,'deux',1.0,120],tags:[['AU MOINS 2 SECONDES D’ÉCART','vert','deux',1.0]]}),
-scC({ck:{ex:'concentre',pluie:true,essuie:true,gris:true},tags:[['ADAPTE TA VITESSE','vert','saurais',0.3],['À LA CHAUSSÉE ET À LA MÉTÉO','vert','meteorologiques',2.6]]}),
-scP({v:{devant:0.78,kmh:110},over:(c,t)=>croix2(c,WB/2,1150,130,clamp((t-C('colle',0.4))/0.3)),tags:[['NE COLLE JAMAIS','rouge','colle',0.4],['POUR GAGNER DU TEMPS','rouge','colle',1.8]]}),
-scC({ck:{ex:'concentre',tilt:-0.06},bul:[['yeux','oui','regarde loin','xregard',0.6]],tags:[['PORTE TON REGARD LOIN DEVANT','vert','xregard',0.4],['REPÈRE LES RALENTISSEMENTS','vert','xregard',2.2]]}),
-scP({v:{devant:0.25,pluie:true,kmh:70},tags:[['SOUS LA PLUIE','sombre','xpluie',0.2],['ENCORE PLUS DE DISTANCE','vert','xpluie',1.2]]}),
-scC({ck:T=>({ex:'concentre',look:T<2.4?0.6:0,tilt:T<2.4?-0.08:0}),tags:[['ON TE SUIT DE TROP PRÈS ?','rouge','xdouceur',0.4],['GARDE PLUS D’ESPACE DEVANT','vert','xdouceur',2.4]]}),
-scC({ck:{ex:{eye:0.35,brow:0,mouth:0.3}},bul:[['pause','','fatigue','xfatigue',0.6],['smartphone','','distractions','xfatigue',1.6]],tags:[['FATIGUE ET DISTRACTIONS','rouge','xfatigue',0.6],['TU RÉAGIS PLUS LENTEMENT','rouge','xfatigue',2.4]]}),
-(c,t,d)=>fin(c,t,d,[['Réaction + freinage = distance d’arrêt',PAL.rouge],['Plus vite = beaucoup plus long',PAL.rouge],['Au moins 2 secondes d’écart',PAL.vert],['Vitesse adaptée à la météo',PAL.vert]]),
+// 1. accroche
+plans3([[0,auVolant({who:'ami',retro:false,vit:.5,cam:[{x:540,y:960,z:1.0},{x:540,y:860,z:1.2}],monde:t=>({v:Math.max(6,22-t*8),objets:[auto(0,()=>Math.max(4.2,14-Math.max(0,t-.5)*7),'jaune',()=>({stop:t>.5}))]})})],
+ [2.3,cabine({v:16,col:COL,persos:[AMI({u:315,haut:690,ex:'choc'})],cam:[{x:540,y:960,z:1},{x:540,y:1000,z:1.07}],yc:1640})]],
+ (c,t)=>accroche3(c,t,['la voiture devant toi','freinait brutalement ?'])),
+// 2. ses feux de freinage s'allument
+plans3([[0,auVolant({who:'ami',vit:.45,monde:t=>({v:22,objets:[auto(0,()=>11,'jaune',()=>({stop:t>V3(K('freinage',1.75,-.25))}))]})})],
+ [K('sallument',2.2,-.1),poursuite({col:'jaune',z:3.6,cam:[{x:540,y:1000,z:1},{x:540,y:1040,z:1.16}],monde:{v:8},etat:{stop:1}})]],
+ tags([['SES FEUX STOP S’ALLUMENT','alerte',K('freinage',1.75,-.2)]])),
+// 3. la distance de réaction
+plans3([[0,cabine({v:20,col:COL,persos:[t=>AMI({ex:mixEx('neutre','choc',seg(t,.5,.7))})],cam:[{z:1.02},{x:540,y:860,z:1.16}],devant2:0,sur:(c,t)=>{if(t>.45){c.save();c.globalCompositeOperation='screen';c.fillStyle=rg(c,540,1500,60,1100,[[0,'rgba(255,50,40,.34)'],[1,'rgba(255,50,40,0)']]);c.fillRect(-100,0,1300,2000);c.restore();}}})],
+ [K('parcours',1.6,-.2),DE({d:(c,t,M,E,d)=>{const y0=4.3,q=clamp(t/2.4)*6.2;ruban3(c,M(1.9,0)[0],M(0,y0+2.2)[1],M(0,y0+2.2-q)[1],120,OR3);autoDe3(c,...M(1.9,y0-q),E*.94,0,COL);autoDe3(c,...M(1.9,-6.6),E*.94,0,'jaune',{stop:1});},hud:(c,t)=>chrono3(c,250,700,120,clamp(t/2.4),'',OR3)})]],
+ tags([['AVANT MÊME DE FREINER','alerte',.4,K('reaction',3.9,-1.3)],['TU AVANCES ENCORE','alerte',K('reaction',3.9,-1.2)]])),
+// 4. + la distance de freinage
+plans3([[0,pied({who:'ami',k:t=>.25+.75*ease(clamp((t-.2)/.3))})],
+ [K('ensuite',1.6,-.2),DE({d:(c,t,M,E)=>{const y0=4.3,q=5.6,b=4.6*eout(clamp(t/1.6)),X=M(1.9,0)[0];ruban3(c,X,M(0,y0+2.2)[1],M(0,y0+2.2-q)[1],120,OR3);ruban3(c,X,M(0,y0+2.2-q)[1]-6,M(0,y0+2.2-q-b)[1],120,RO3);autoDe3(c,...M(1.9,y0-q-b),E*.94,0,COL,{stop:1});}})]],
+ ()=>{}),
+// 5. plus vite, plus long
+plans3([[0,ralentir({de:.3,a:.85,lim:.5,dur:1.1})],
+ [K('distance5',2.0,-.2),DE({d:(c,t,M,E)=>{const y0=4.4;for(const [x,k,r,f] of [[-1.9,'blanc',2.0,1.6],[1.9,COL,4.0,5.3]]){const q=eout(clamp(t/1.7))*(r+f),a=Math.min(q,r),b=Math.max(0,q-r),X=M(x,0)[0];ruban3(c,X,M(0,y0+2.2)[1],M(0,y0+2.2-a)[1],116,OR3);ruban3(c,X,M(0,y0+2.2-a)[1]-6,M(0,y0+2.2-a-b)[1],116,RO3);autoDe3(c,...M(x,y0-q),E*.94,0,k,{stop:1});}for(const [x,v] of [[-1.9,.28],[1.9,.75]])compteur3(c,M(x,0)[0],1330,104,v,{lim:.5});}})]],
+ ()=>{}),
+// 6. deux secondes d'écart
+plans3([[0,DE({v:12,d:(c,t,M,E)=>{const q=ease(clamp((t-.5)/1.3)),y0=lerp(-.7,-5.6,q);autoDe3(c,...M(1.9,y0),E*.94,0,'jaune');autoDe3(c,...M(1.9,4.1),E*.94,0,COL);if(t>.5)cote3(c,M(1.9,0)[0],M(0,1.8)[1],M(0,y0+2.4)[1],1,'#4ade80');},hud:(c,t)=>chrono3(c,280,860,150,clamp((t-.5)/1.3),t>1.75?'2 s':t>1.1?'1 s':'0 s','#1fb45c')})],
+ [K('ecart6',2.6,0),auVolant({who:'ami',vit:.4,monde:t=>({v:20,objets:[auto(0,()=>20,'jaune',{feux:1})]}),hud:(c,t)=>tampon3(c,540,560,120,'oui',t-.25)})]],
+ tags([['AU MOINS 2 SECONDES D’ÉCART','oui',K('deux',1.06,-.2)]])),
+// 7. adapter sa vitesse
+plans3([[0,ralentir({de:.62,a:.36,lim:.45,dur:1.1})],
+ [K('chaussee7',1.7,-.2),poursuite({col:COL,z:4.8,monde:{temps:'verglas',v:10},etat:{feux:1}})],
+ [K('meteorologiques',2.73,-.25),poursuite({col:COL,z:4.8,monde:{temps:'pluie',v:12},etat:{feux:1}})],
+ [3.6,poursuite({col:COL,z:4.4,monde:{temps:'brouillard',v:9},etat:{feux:1}})]],
+ tags([['ADAPTE TA VITESSE','oui',.1,K('chaussee7',1.7,-.2)],['À LA CHAUSSÉE ET À LA MÉTÉO','oui',K('chaussee7',1.7,-.05)]])),
+// 8. ne jamais coller
+plans3([[0,auVolant({who:'ami',retro:false,vit:.6,monde:t=>({v:26,objets:[auto(0,()=>lerp(5.6,4.1,ease(clamp(t/1.2))),'jaune',{})]}),hud:(c,t)=>tampon3(c,850,560,130,'non',t-.4)})],
+ [K('gagner',2.2,-.4),DE({v:16,d:(c,t,M,E)=>{autoDe3(c,...M(1.9,-1.2),E*.94,0,'jaune');autoDe3(c,...M(1.9,3.25+.25*Math.sin(t*3)),E*.94,0,COL);for(const [i,k] of [[0,'rouge'],[1,'gris']])autoDe3(c,...M(-1.9,-4+i*8+t*.5),E*.94,Math.PI,k);},hud:(c,t)=>tampon3(c,300,760,130,'non',t-.3)})]],
+ tags([['NE COLLE JAMAIS','non',.1,K('gagner',2.2,-.4)],['POUR GAGNER DU TEMPS','non',K('gagner',2.2,-.25)]])),
+// 9. porter son regard loin
+plans3([[0,cabine({v:18,col:COL,persos:[AMI({ex:'ferme',gaze:[0,-.25]})],cam:[{z:1.05},{x:540,y:800,z:1.3}]})],
+ [K('reperer',1.9,-.3),auVolant({who:'ami',vit:t=>.45-.05*t,monde:t=>({v:18-t*2,objets:[auto(0,()=>17-t,'jaune',{}),auto(0,()=>38-t*5,'rouge',{stop:1}),auto(-3.7,()=>42-t*5,'gris',{stop:1}),auto(3.7,()=>34-t*4,'noir',{stop:1})]}),hud:(c,t)=>{const k=ressort((t-.3)/.4);if(t<.3)return;const p=1+.05*Math.sin(TNOW*6);c.save();c.lineWidth=14;for(const [s,w] of [['rgba(14,8,34,.55)',26],['#4ade80',13]]){c.strokeStyle=s;c.lineWidth=w;c.beginPath();c.ellipse(540,815,330*k*p,96*k*p,0,0,TAU);c.stroke();}c.restore();}})]],
+ tags([['PORTE TON REGARD LOIN DEVANT','oui',.15,K('reperer',1.9,-.3)],['REPÈRE LES RALENTISSEMENTS','oui',K('reperer',1.9,-.15)]])),
+// 10. sous la pluie
+plans3([[0,auVolant({who:'ami',vit:.38,monde:t=>({temps:'pluie',v:14,objets:[auto(0,()=>12+t*2,'jaune',{feux:1})]})})],
+ [K('augmente',1.3,-.15),DE({temps:'pluie',v:9,d:(c,t,M,E)=>{const q=ease(clamp((t-.2)/1.3)),y0=lerp(-1.8,-6.6,q);autoDe3(c,...M(1.9,y0),E*.94,0,'jaune');autoDe3(c,...M(1.9,4.6),E*.94,0,COL);cote3(c,M(1.9,0)[0],M(0,2.3)[1],M(0,y0+2.4)[1],1,'#4ade80');}})]],
+ tags([['SOUS LA PLUIE','info',.1,K('augmente',1.3,-.15)],['ENCORE PLUS DE DISTANCE','oui',K('augmente',1.3)]])),
+// 11. on te suit de trop près
+plans3([[0,auVolant({who:'ami',vit:.42,cam:[{x:540,y:760,z:1.3},{x:540,y:560,z:1.8}],monde:{},retroCiel:'#a9d8f2',retroD:(c,t)=>{autoAv3(c,0,64,72*(1+.12*Math.sin(TNOW*1.6)),'rouge',{phares:.6,conduit:'#d69c76'});}})],
+ [K('laisse11',2.2,-.2),DE({v:12,d:(c,t,M,E)=>{const q=ease(clamp((t-.3)/1.3)),y0=lerp(-3,-6.4,q);autoDe3(c,...M(1.9,y0),E*.94,0,'jaune');autoDe3(c,...M(1.9,2.4),E*.94,0,COL);autoDe3(c,...M(1.9,6.9+.12*Math.sin(t*4)),E*.94,0,'rouge');cote3(c,M(1.9,0)[0],M(0,.1)[1],M(0,y0+2.4)[1],1,'#4ade80');}})],
+ [K('xdouceur',4.1,-.4),pied({who:'ami',k:t=>.2+.35*ease(clamp(t/1.1)),marque:'oui',tm:.35})]],
+ tags([['ON TE SUIT DE TROP PRÈS ?','alerte',.2,K('laisse11',2.2,-.2)],['GARDE PLUS D’ESPACE DEVANT','oui',K('laisse11',2.2,-.05)]])),
+// 12. fatigue et distractions
+plans3([[0,cabine({v:16,temps:'soir',col:COL,persos:[t=>AMI({ex:mixEx('neutre','dort',seg(t,.35,.75)),tilt:.12*seg(t,.4,1)})],cam:[{z:1.02},{x:540,y:860,z:1.16}]})],
+ [K('distractions',.9,-.05),cabine({v:16,col:COL,persos:[AMI({turn:.25,tilt:.06,gaze:[.4,.95],R:{to:[.52,.75],hand:'grip',ang:-1.95,...TEL(null,-.1)}})],cam:[{z:1.02},{x:560,y:880,z:1.14}]})],
+ [K('temps12',2.6,-.4),DE({d:(c,t,M,E)=>{const y0=4.3,q=clamp(t/1.2)*9;ruban3(c,M(1.9,0)[0],M(0,y0+2.2)[1],M(0,y0+2.2-q)[1],120,OR3);autoDe3(c,...M(1.9,y0-q),E*.94,0,COL);},hud:(c,t)=>chrono3(c,250,700,120,clamp(t/1.2),'',OR3)})]],
+ tags([['FATIGUE ET DISTRACTIONS','alerte',.1,K('allongent',1.8,-.2)],['TU RÉAGIS PLUS LENTEMENT','alerte',K('allongent',1.8,-.05)]])),
+// 13. fin
+fin3('ami',{fond:'routejour',lum:'jour'},[['Réaction + freinage = distance d’arrêt','alerte'],['Plus vite = beaucoup plus long','alerte'],['Au moins 2 secondes d’écart','oui'],['Vitesse adaptée à la météo','oui']]),
 ];
 
 </script></body></html>
