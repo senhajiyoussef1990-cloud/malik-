@@ -7,6 +7,7 @@ from PIL import Image
 from scipy.ndimage import gaussian_filter
 #        largeur, hauteur, dents, langue, carrure
 FORMES = {'m': (.60, .17, 0, .30, 1), 'e': (.84, .27, .40, .30, .8), 'o': (.72, .52, .20, .42, .85), 'u': (.36, .38, 0, .28, 1)}
+PERSO = {'FERRAND': {'taille': 1.5, 'libre': True}}   # visage large et barbe : bouche plus grande, qui s'ouvre jusqu'à la barbe
 def courbe(P, n=40):   # Bézier cubique
     t = np.linspace(0, 1, n)[:, None]; P = [np.asarray(p, float) for p in P]; return (1 - t) ** 3 * P[0] + 3 * (1 - t) ** 2 * t * P[1] + 3 * (1 - t) * t ** 2 * P[2] + t ** 3 * P[3]
 class Bouche:
@@ -23,7 +24,7 @@ class Bouche:
         if any(q in A for q in ('smil', 'smirk', 'grin', 'laugh')): s.creux = max(s.creux, .05 if s.ouvert else .035)
         elif any(q in A for q in ('cry', 'tear', 'sad', 'sob', 'worr', 'scared', 'desper', 'guilt', 'asham')): s.creux = min(s.creux, -.045)
         else: s.creux = min(s.creux, -.01)
-        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.seuil = opt.get('seuil', 45); s.part = opt.get('part', .1); s.plus = opt.get('peaux', []);  s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F * (1 - .3 * abs(s.lacet)), .27 * F * (1 - .15 * abs(s.lacet)))) * opt.get('taille', 1)
+        s.creux = opt.get('sourire', s.creux); s.etire = opt.get('etire', [1.18, 1.18] if (B - H) @ s.ey > .7 * L else [1, 1]); s.forme = opt.get('forme'); s.seuil = opt.get('seuil', 45); s.part = opt.get('part', .1); s.plus = opt.get('peaux', []); s.libre = opt.get('libre', False);  s.haut, s.bas = (H - s.c) @ s.ey, (B - s.c) @ s.ey; s.W = float(np.clip(L, .19 * F * (1 - .3 * abs(s.lacet)), .27 * F * (1 - .15 * abs(s.lacet)))) * opt.get('taille', 1)
         s.p0 = s.t * L; g = int(g); s.decale = -g if abs(s.lacet) > .3 and s.contour(0, g) - L / 2 < .17 * F else 0   # coin de la bouche tout près du bord du visage
         s.decale = opt.get('decale', s.decale); s.peau = s.teinte(); u, v = s.grille(); joue = np.median(s.im[(-g * u > .1 * L) & (-g * u < .8 * L) & (np.abs(v) < .1 * F)], 0); s.ecart = np.abs(s.im - joue).sum(-1) if s.decale else np.min([np.abs(s.im - q).sum(-1) for q in s.peaux], 0); s.ecart = cv2.morphologyEx((s.ecart > 80).astype(np.uint8), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
         s.fond = s.efface(); s.ecart = np.abs(s.fond - joue).sum(-1) if s.decale else np.min([np.abs(s.fond - q).sum(-1) for q in s.peaux], 0); s.ecart = cv2.morphologyEx((s.ecart > 75).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
@@ -44,7 +45,7 @@ class Bouche:
         if not ok.any(): X = np.array([.93 * (s.contour(q, k) - k * s.p0) for q in Y]); ok[:] = True
         X = np.interp(Y, Y[ok], X[ok]); X = np.minimum(np.minimum(X, np.append(X[1:], X[-1])), np.append(X[0], X[:-1])); return k * s.p0 + np.interp(v, Y, X) - .014 * s.F
     def largeurs(s, l, haut, bas):   # (demi-largeur gauche, droite, décalage) : la bouche suit le côté du visage et ne dépasse jamais
-        n = [l * (1 + 2 * s.tb), l * (1 - 2 * s.tb)]; c = s.p0; marge = .022 * s.F; Y = np.linspace(haut, bas, 5)
+        n = [l * (1 + 2 * s.tb), l * (1 - 2 * s.tb)]; c = s.p0; marge = .022 * s.F; Y = np.linspace(haut, 0 if s.libre else bas, 5)
         for i, g in enumerate((-1, 1)):
             place = min(s.bord(y, g) for y in Y) - marge; trop = n[i] - place
             if trop > 0:   # d'abord on raccourcit ce côté (jusqu'à 45 %), puis on recule la bouche vers l'intérieur
@@ -102,7 +103,7 @@ class Bouche:
         if e == 'f':
             g, d, c = s.largeurs(.46 * W, -.02 * W, .02 * W); y = s.creux * W * 1.3; plume(courbe([(c - g, 0), (c - g * .45, y), (c + d * .45, y), (c + d, 0)]), ep)
         else:
-            la, ht, de, lg, q = FORMES[e]; l = la * W / 2; g = float(np.clip(s.creux / .07, -1, 1)) * (e != 'u'); ht *= W; ht = min(ht, max(.5 * ht, (s.bord(0, 0, True) - .05 * s.F) / .8)); hu = ht * (.36 - .30 * g if g > 0 else .36 - .22 * g); hb = ht - hu; cr = s.creux * W * la; lg_, ld_, c = s.largeurs(l, -hu * .7, hb * .8 + cr)
+            la, ht, de, lg, q = FORMES[e]; l = la * W / 2; g = float(np.clip(s.creux / .07, -1, 1)) * (e != 'u'); ht *= W; ht = ht if s.libre else min(ht, max(.5 * ht, (s.bord(0, 0, True) - .05 * s.F) / .8)); hu = ht * (.36 - .30 * g if g > 0 else .36 - .22 * g); hb = ht - hu; cr = s.creux * W * la; lg_, ld_, c = s.largeurs(l, -hu * .7, hb * .8 + cr)
             th = np.linspace(np.pi, 0, 60); xs = np.cos(th); co = 1 - xs ** 2; xs = np.where(xs < 0, xs * lg_, xs * ld_)
             H = np.stack([c + xs, cr * co - hu * np.sin(th) ** q + .10 * ht], -1); B = np.stack([c + xs, cr * co + hb * np.sin(th) ** q + .10 * ht], -1); T = np.concatenate([H, B[::-1]]); b = hb + cr + .10 * ht; ha = cr - hu + .10 * ht
             M = np.zeros(O.shape[:2], np.uint8); cv2.fillPoly(M, [P(T)], 255, cv2.LINE_AA, 4); m = M[..., None] / 255
@@ -183,6 +184,6 @@ if __name__ == '__main__':
         ep, _, c = a.partition(':'); R = f'../{ep}'; os.makedirs(f'{R}/bouches', exist_ok=True); os.makedirs(f'{R}/bouches_n', exist_ok=True); L = parlants(ep); Q = points(ep, L); F = f'{R}/bouches/bouches.json'
         J = json.load(open(F)) if c and os.path.exists(F) else {}
         with get_context('spawn').Pool(3) as p:
-            for cle, v, info in p.imap(une, [(ep, cle, k, Q[cle], o if o == 'non' else {'action': act, **o}) for cle, k, _, act in L for o in [OPT.get(f'{ep}:{cle}', {})] if not c or cle in c.split(',')]): J[cle] = v; print(ep, cle, info, flush=True)
+            for cle, v, info in p.imap(une, [(ep, cle, k, Q[cle], o if o == 'non' else {'action': act, **PERSO.get(k, {}), **o}) for cle, k, _, act in L for o in [OPT.get(f'{ep}:{cle}', {})] if not c or cle in c.split(',')]): J[cle] = v; print(ep, cle, info, flush=True)
         json.dump(J, open(F, 'w')); json.dump(pistes(ep), open(f'{R}/bouches/pistes.json', 'w'), indent=0)
     print('LEVRES OK')
