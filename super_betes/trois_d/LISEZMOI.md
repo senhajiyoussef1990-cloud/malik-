@@ -18,3 +18,7 @@ Version 2 (marche, fourrure fine) : 1 h 14 pour 19,2 s (4 plans).
 - `plan_montage.py` : découpage, heure du jour, cadrages, textes. `montage_pascal3d.py` et `son_pascal3d.py` le lisent.
 - Les plans `jour`, `tas`, `mache`, `steak` sont des boucles de 104 images, réutilisées sous plusieurs lumières.
 - Échelles utilisées : jour, tas, crottes, dos = 1 ; marche = 1.3 ; wc = 1.5 ; les autres = .75.
+
+## Temps mesuré (séquence complète de Pascal)
+
+87,6 s, 15 plans, 1 640 images calculées environ, sur 4 cœurs sans carte graphique : calcul des plans de 17 h à 21 h 39 UTC, puis montage et son en 9 min.
