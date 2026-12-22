@@ -1,21 +1,44 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:M;src:url("../../../moteur/fonts/Montserrat[wght].ttf");font-weight:100 900}html,body{margin:0;background:#000}</style>
 </head><body><canvas id="c"></canvas>
-<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
+<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script><script src="../bebe3.js"></script><script src="../moto3.js"></script><script src="../risque3.js"></script>
 <script>
 /* EP078 — « Et si ton enfant avalait des baies inconnues ? » — Texte repris mot pour mot de kits-90s-lot-20.json (EP075), placé en épisode 78 ; fin de la série « … pour plus de conseils ». */
+/* STYLE3 OUTILS3 */
 ['baies','bouche','toxicité','innocuité'].forEach(w=>RED_W.add(w));['retire','antipoisons','plante','photographies','070','112','étiquettes','surveille'].forEach(w=>GREEN_W.add(w));
-function jardin(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T);b.fillStyle='#3e6a32';for(const [x,y,r] of [[1080,1330,120],[1180,1300,110],[1130,1250,100]]){b.beginPath();b.arc(x,y,r,0,TAU);b.fill();}b.fillStyle='#c0203a';for(let i=0;i<22;i++){const r=mulberry(i+9);b.beginPath();b.arc(1010+r()*240,1200+r()*200,11,0,TAU);b.fill();}return [B,b];}
-function scene(b,T,k){role(b,'enfant',840,1290,120,{look:0.9,eye:1,mouth:0.4,near:{to:[840+0.6*120,1290-0.2*120],hand:'grip'}});role(b,'femme',380,1000,175,{look:0.95,eye:lerp(0.8,1,k),brow:0.8*k,mouth:0.4*k,near:k>0.4?{to:[380+1.0*175,1000+0.6*175],hand:'open',ang:-0.4}:{}});}
+fonds3(['jardin','salon']);
+const J=(o={})=>plan3({fond:'jardin',lum:'jour',flou:2,cam:[{z:1},{z:1.06}],...o}),GP=(dessin,o={})=>gros({fond:'jardin',flou:8,lum:'jour',cam:[{z:1},{z:1.07}],...o},dessin);
+const MAINA=(o)=>(c,R)=>{for(const [g,A] of [[1,'R'],[-1,'L']]){const h=R[A];if(h&&(o||'RL').includes(A))main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3[R.qui||'enfant'],g);}};
 const SCENES=[
-(c,t,d)=>{const [B,b]=jardin(t);scene(b,t,ease(seg(t,0.4,1)));accroche(c,t,d,B,camAt(t,d,{x:760,y:1100,z:1.0},{x:760,y:1110,z:1.08}),['ton enfant avalait','des baies inconnues ?']);},
-(c,t,d)=>{const [B,b]=jardin(t);scene(b,t,1);show(c,B,camAt(t,d,{x:760,y:1110,z:1.08},{x:860,y:1250,z:1.35}));grade(c,t);tag(c,'DE PETITES BAIES COLORÉES',T1,clamp((t-C('baies',2.0))/0.3),'rouge',40);tag(c,'IL EN A MIS EN BOUCHE',T2,clamp((t-C('bouche',4.4))/0.3),'rouge',42);},
-(c,t,d)=>planche(c,t,t,[['bouche','oui',C('retire',0.3),'retire les restes'],['antipoison','oui',C('antipoisons',2.8)-0.3,'Antipoisons']],{kicker:'TOUT DE SUITE',y:860}),
-(c,t,d)=>planche(c,t,t,[['etiquette','oui',C('plante',1.6)-0.3,'nom de la plante'],['photo','oui',C('photographies',2.6)-0.3,'photos']],{kicker:'IDENTIFIE-LA',y:860}),
-(c,t,d)=>{planche(c,t,t,[['baies','',C('toxicite',0.4)-0.2,'l’apparence ne dit rien']],{kicker:'LA TOXICITÉ VARIE',y:820,s:1.8});tag(c,'NE TE FIE PAS À L’ASPECT',1250,clamp((t-C('apparence',4.0))/0.3),'rouge',40);},
-(c,t,d)=>{planche(c,t,t,[['antipoison','oui',C('070',1.0)-0.3,'Antipoisons'],['secours','oui',C('urgence',3.8)-0.3,'danger vital']],{kicker:'EN BELGIQUE',y:860});c.save();c.font='900 56px M';c.textAlign='center';c.globalAlpha=clamp((t-C('070',1.0))/0.3);c.fillStyle=PAL.vert;c.fillText('070 245 245',W/2-225,1270);c.globalAlpha=clamp((t-C('urgence',3.8))/0.3);c.fillStyle=PAL.rouge;c.fillText('112',W/2+225,1270);c.restore();},
-(c,t,d)=>planche(c,t,t,[['etiquette','oui',C('etiquettes',1.8)-0.3,'étiquettes'],['yeux','oui',C('surveille',3.6)-0.3,'surveillance']],{kicker:'POUR LA SUITE',y:860}),
-(c,t,d)=>fin(c,t,d,[['Retire les restes de sa bouche',PAL.vert],['Centre Antipoisons : 070 245 245',PAL.vert],['Photographie la plante',PAL.vert],['L’aspect ne dit rien de la toxicité',PAL.rouge]]),
+// 1. accroche
+plans3([[0,J({flou:1,derriere:c=>buissonB3(c,790,1330,.95),persos:[t=>PE('enfant',390,225,830,{ex:'sourire',gaze:[.7,.3],turn:.3,R:{to:[.85,.75],hand:'open',ang:-.4}})]})],
+ [2.0,J({flou:6,persos:[t=>PE('femme',540,330,690,{ex:'peur',gaze:[-.4,.5]})]})]],
+ (c,t)=>accroche3(c,t,['ton enfant avalait','des baies inconnues ?'])),
+// 2. baies colorées ; à la bouche
+plans3([[0,GP((c,t)=>buissonB3(c,540,1390,1.35))],
+ [K('parent2',3.55,-.25),J({persos:[t=>PE('enfant',540,265,740,{ex:'neutre',gaze:[0,.2],R:leve(t,.35,{to:[.2,.06],hand:'grip',ang:-2.1,av:.4,objet:(c,p,an,u)=>{for(const [x,y] of [[-.12,-.02],[-.05,-.12]])baie3(c,p[0]+x*u,p[1]+y*u,.075*u);}},false,.6),apres:MAINA('R')})],hud:(c,t)=>tampon3(c,850,620,115,'non',t-1.5)})]],
+ tags([['DE PETITES BAIES COLORÉES','info',.4,K('parent2',3.55,-.25)],['IL EN A MIS EN BOUCHE','alerte',K('bouche',5.29,-.7)]])),
+// 3. retirer les restes ; antipoisons
+plans3([[0,J({flou:3,cam:[{x:540,y:900,z:1.1},{x:540,y:880,z:1.18}],persos:[t=>PE('enfant',540,330,650,{ex:'inquiet',apres:(c,R)=>{const q=ease(clamp((t-.5)/.5)),r=ease(clamp((t-1.5)/.7)),X=R.cou[0]+.14*R.u,Y=R.cou[1]-.33*R.u;const x=lerp(1250,X,q)+r*230,y=lerp(1250,Y,q)+r*150;if(r>0)for(const [a,b] of [[-22,-6],[4,-22]])baie3(c,x+a,y+b,17);mainB3(c,x+46,y+44,-2.35,270,'grip',P3.femme,{manche:P3.femme.top,L:1100,cote:-1});}})]})],
+ [K('contacte3',3.0,-.1),gTel('salon','070 245 245',{lum:'jour'})]],
+ tags([['TOUT DE SUITE','oui',.25]])),
+// 4. identifier la plante, photographier
+plans3([[0,GP((c,t)=>{ob3(c,540,1000,1.25,.02*Math.sin(TNOW*1.6),()=>rameau3(c,0,0,1));})],
+ [K('photographies',2.595,-.45),plan3({fond:'jardin',flou:9,lum:'jour',cam:[{z:1},{z:1.06}],hud:(c,t)=>{tel3(c,540,940+(1-eout(clamp(t/.4)))*400,1230,-.03,e=>ecranPhoto(f=>rameau3(f,0,-10,.4))(e,t));tampon3(c,850,560,105,'oui',t-2.2);}})]],
+ tags([['IDENTIFIE-LA','oui',.3]])),
+// 5. la toxicité varie ; l'apparence ne dit rien
+plans3([[0,GP((c,t)=>{for(const [i,x,y,col] of [[0,270,800,'#e0304a'],[1,800,820,'#5a3fb0'],[2,540,1240,'#ffb020']]){const k=eout(clamp((t-i*.35)/.4));if(k<=0)continue;ob3(c,x,y,k*1.0,0,()=>{c.fillStyle='rgba(255,255,255,.93)';c.beginPath();c.arc(0,0,205,0,TAU);c.fill();c.strokeStyle='#d6dee8';c.lineWidth=9;c.stroke();c.save();c.beginPath();c.arc(0,0,196,0,TAU);c.clip();rameau3(c,-14,-20,.46,0,col);c.restore();});}})],
+ [K('apparence',5.085,-2.0),J({flou:4,persos:[t=>PE('femme',540,320,690,{ex:'inquiet',gaze:[.3,.5],R:{to:[.42,.6],hand:'open',ang:-1.9,objet:(c,p,an,u)=>{for(const [x,y] of [[-.16,-.14],[-.02,-.18],[-.09,-.26]])baie3(c,p[0]+x*u,p[1]+y*u,.075*u);}}})],hud:(c,t)=>tampon3(c,850,620,120,'non',t-1.0)})]],
+ tags([['LA TOXICITÉ VARIE','alerte',.2,K('apparence',5.085,-2.0)],['NE TE FIE PAS À L’ASPECT','non',K('apparence',5.085,-1.9)]])),
+// 6. numéros belges
+plans3([[0,gTel('salon','070 245 245',{lum:'jour'})],[K('danger6',5.6,-.3),gTel('jardin','112',{lum:'jour'})]],
+ tags([['EN BELGIQUE','info',.3,K('070',1.52,-.1)],['070 245 245','oui',K('070',1.52,-.05),K('danger6',5.6,-.3)]])),
+// 7. étiquettes et surveillance
+plans3([[0,GP((c,t)=>{pot3(c,540,1400,2.1);etiqPl3(c,770,1010,1.15,.08);})],
+ [K('surveille',3.6,-.3),J({persos:[t=>PE('enfant',340,205,870,{ex:'sourire',gaze:[.4,.2]}),t=>PE('femme',740,245,740,{ex:'sourire',gaze:[-.7,.4],turn:-.2})],hud:(c,t)=>tampon3(c,900,600,95,'oui',t-1.1)})]],
+ tags([['POUR LA SUITE','info',.25]])),
+// 8. fin
+fin3('femme',{fond:'jardin',lum:'jour'},[['Retire les restes de sa bouche','oui'],['Centre Antipoisons : 070 245 245','oui'],['Photographie la plante','oui'],['L’aspect ne dit rien de la toxicité','alerte']]),
 ];
 
 </script></body></html>

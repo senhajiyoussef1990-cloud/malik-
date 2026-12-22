@@ -60,21 +60,22 @@ function main3(c, x, y, ang, u, type, col, cote = 1){const s = u*.98;c.save();c.
    le coude reste donc en bas ou vers l'extérieur, jamais plié à l'envers. L'avant-bras peut venir vers nous (raccourci), pas s'allonger.
    Le poignet ne casse pas à plus de 50°. JOINTS3 garde les angles pour le contrôle automatique. */
 const L1B = .86, L2B = .8, RAD = Math.PI/180;let JOINTS3 = null;
-function epaule3(dx, dy, side){ // cible relative à l'épaule, en u ; renvoie l'angle d'écartement (rad)
-  let best = null, bc = 1e9;const X = dx*side;for(let d = -24;d <= 170;d += 1){const th = d*RAD, ex = L1B*Math.sin(th), ey = L1B*Math.cos(th), fx = X-ex, fy = dy-ey, l = Math.hypot(fx, fy);
+function epaule3(dx, dy, side, av = 1){ // cible relative à l'épaule, en u ; renvoie l'angle d'écartement (rad)
+  let best = null, bc = 1e9;const X = dx*side;for(let d = -24;d <= 170;d += 1){const th = d*RAD, ex = av*L1B*Math.sin(th), ey = av*L1B*Math.cos(th), fx = X-ex, fy = dy-ey, l = Math.hypot(fx, fy);
     let k = Math.abs(d-10)/60;if(l > L2B)k += (l-L2B)*60;if(l < .4)k += (.4-l)*8;
     // avant-bras vers le bas : il prolonge le bras ou rentre vers le corps, il ne part pas vers l'extérieur
     const up = Math.atan2(ex, ey), fo = Math.atan2(fx, fy);let ou = fo-up;if(ou > Math.PI)ou -= TAU;if(ou < -Math.PI)ou += TAU;if(fy > -.1 && ou > .12)k += (ou-.12)*2.2*clamp((fy+.1)/.3);
     if(k < bc){bc = k;best = th;}}
   return best;}
-function pose3(S0, to, ang, side){let dx = to[0]-S0[2], dy = to[1]-S0[3];const dm = Math.hypot(dx, dy);if(dm < .5){const q = .5/(dm||1);dx = dm ? dx*q : side*.3;dy = dm ? dy*q : .4;}
-  const th = epaule3(dx, dy, side), ex = side*Math.sin(th)*L1B, ey = Math.cos(th)*L1B, l = Math.hypot(dx-ex, dy-ey), fa = Math.atan2(dy-ey, dx-ex);let dv = (ang ?? fa)-fa;while(dv > Math.PI)dv -= TAU;while(dv < -Math.PI)dv += TAU;
+function pose3(S0, to, ang, side, av = 1){let dx = to[0]-S0[2], dy = to[1]-S0[3];const dm = Math.hypot(dx, dy);if(dm < .5){const q = .5/(dm||1);dx = dm ? dx*q : side*.3;dy = dm ? dy*q : .4;}
+  const th = epaule3(dx, dy, side, av), ex = side*Math.sin(th)*L1B*av, ey = Math.cos(th)*L1B*av, l = Math.hypot(dx-ex, dy-ey), fa = Math.atan2(dy-ey, dx-ex);let dv = (ang ?? fa)-fa;while(dv > Math.PI)dv -= TAU;while(dv < -Math.PI)dv += TAU;
   return {th, l:Math.min(l, L2B), hors:Math.max(0, l-L2B), fa, dv:clamp(dv, -50*RAD, 50*RAD), dv0:dv};}
 // a.mix = {de:[x,y,ang], k} : on passe d'une pose à l'autre en faisant tourner l'épaule et le coude, jamais en déplaçant la main en ligne droite
-function bras3(c, S0, a, u, col, side){let q = pose3(S0, a.to, a.ang, side);
+// a.av (0 à 1) : coude porté vers l'avant, bras vu en raccourci (boire, téléphoner, s'éponger le cou)
+function bras3(c, S0, a, u, col, side){let av = a.av ?? 1, q = pose3(S0, a.to, a.ang, side, av);
   if(a.mix && a.mix.k < 1){const p = pose3(S0, a.mix.de, a.mix.de[2], side), k = a.mix.k;let d = q.fa-p.fa;while(d > Math.PI)d -= TAU;while(d < -Math.PI)d += TAU;if(Math.abs(d) > 2.5 && d*side > 0)d -= TAU*side; // de bas en haut : l'avant-bras passe par l'extérieur
-    q = {th:lerp(p.th, q.th, k), l:lerp(p.l, q.l, k), fa:p.fa+d*k, dv:lerp(p.dv, q.dv, k), dv0:q.dv0, hors:q.hors};}
-  const th = q.th, l = q.l, fa = q.fa, dv = q.dv, dv0 = q.dv0;const haus = clamp((th/RAD-70)/90)*.1;const S = [S0[0]-side*haus*.3*u, S0[1]-haus*u];const E = [S[0]+side*Math.sin(th)*L1B*u, S[1]+Math.cos(th)*L1B*u];
+    q = {th:lerp(p.th, q.th, k), l:lerp(p.l, q.l, k), fa:p.fa+d*k, dv:lerp(p.dv, q.dv, k), dv0:q.dv0, hors:q.hors};av = lerp(1, av, k);}
+  const th = q.th, l = q.l, fa = q.fa, dv = q.dv, dv0 = q.dv0;const haus = clamp((th/RAD-70)/90)*.1;const S = [S0[0]-side*haus*.3*u, S0[1]-haus*u];const E = [S[0]+side*Math.sin(th)*L1B*av*u, S[1]+Math.cos(th)*L1B*av*u];
   const W = [E[0]+Math.cos(fa)*l*u, E[1]+Math.sin(fa)*l*u];const ang = fa+dv;
   // pouce : vers le haut ou vers le milieu du corps (rotation douce de l'avant-bras)
   const pd = Math.sin(ang)*-side*.6+Math.cos(ang)*.8, cote = a.cote ?? (pd < 0 ? -1 : 1)*Math.max(.35, Math.min(1, Math.abs(pd)*3.2));

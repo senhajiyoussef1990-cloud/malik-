@@ -8,6 +8,8 @@ const leve=(t,t0,b,g=false,dur=.55)=>{const q=clamp((t-t0)/dur);return vers(g?RE
 const insert=(fond,o={})=>plan3({fond,cam:o.cam||[{z:1.04},{z:1.16}],par:1,vig:.3,bokeh:o.bokeh,devant:o.devant,hud:(c,t,d)=>{if(o.marque)tampon3(c,o.mx||800,o.my||760,150,o.marque,t-V3(o.tm??.25));if(o.hud)o.hud(c,t,d);},fz:o.fz,fx:o.fx,fy:o.fy,fond2:null});
 // étiquettes : [texte, genre, début, fin] ou [texte, genre, y, début, fin] ; les débuts et fins peuvent être des repères K()
 const K=(n,def=1,dx=-.12)=>()=>Math.max(0,C(n,def)+dx);
+// Kv : valeur d'un repère lue pendant le dessin (K() renvoie une fonction, à réserver aux listes de plans et d'étiquettes)
+const Kv=(n,def=1,dx=-.12)=>V3(K(n,def,dx));
 const tags=L=>(c,t)=>L.forEach(a=>{const [s,k,y,t0,t1]=typeof a[2]==='number'&&a[2]>60?a:[a[0],a[1],322,a[2],a[3]],f=V3(t1);if(f==null||t<f)etiq3(c,s,k,y,t-V3(t0));});
 const vapeur=(x,y,s)=>(c,t)=>{c.save();c.globalCompositeOperation='screen';c.filter='blur(14px)';c.lineCap='round';for(let i=0;i<4;i++){c.strokeStyle=`rgba(255,240,230,${.16-.02*i})`;c.lineWidth=34*s;c.beginPath();for(let k=0;k<=14;k++){const q=k/14,yy=y-q*420*s,xx=x+(i-1.5)*46*s+Math.sin(q*5+TNOW*1.7+i*1.6)*42*q*s;k?c.lineTo(xx,yy):c.moveTo(xx,yy);}c.stroke();}c.restore();};
 // personnage : pose courte (x, taille, haut du crâne)

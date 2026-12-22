@@ -1,21 +1,42 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:M;src:url("../../../moteur/fonts/Montserrat[wght].ttf");font-weight:100 900}html,body{margin:0;background:#000}</style>
 </head><body><canvas id="c"></canvas>
-<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
+<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script><script src="../bebe3.js"></script><script src="../moto3.js"></script><script src="../risque3.js"></script>
 <script>
 /* EP075 — « Et si une alerte nucléaire arrivait sur ton téléphone ? » — Texte repris mot pour mot de kits-90s-lot-19.json (EP072), placé en épisode 75 ; fin de la série « … pour plus de conseils ». */
+/* STYLE3 OUTILS3 */
 ['nucléaire','spontanément','jamais','initiative'].forEach(w=>RED_W.add(w));['instructions','bâtiment','rester','ferme','arrête','annonces','iode'].forEach(w=>GREEN_W.add(w));
-function salon(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',T,{nuit:false});return [B,b];}
-const AMB=b=>ambiance(b,[LAMPE(700,300,1.0)],'#7a7e88');
-function scene(b,T,k){role(b,'heros',560,1000,180,{look:0.9,eye:lerp(0.8,1,k),brow:0.7*k,mouth:0.3*k,near:{to:[560+0.9*180,1000+0.4*180],hand:'grip'},after:tenir('beAlert',0.0065)});}
+fonds3(['salon','quartier','piece','cuisine','cabinet']);
+const HO=(o={})=>PE('heros',540,310,690,o),LIT=(o={})=>HO({R:{to:[.3,.62],hand:'grip',ang:-2.2,objet:(c,p,an,u)=>tel3(c,p[0]-.12*u,p[1]-.16*u,1.15*u,-.12,ecranNuc)},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.heros,1);},...o});
 const SCENES=[
-(c,t,d)=>{const [B,b]=salon(t);const k=ease(seg(t,0.3,1));scene(b,t,k);AMB(b);accroche(c,t,d,B,camAt(t,d,{x:760,y:1000,z:1.05},{x:760,y:1010,z:1.12}),['une alerte nucléaire','arrivait sur','ton téléphone ?']);},
-(c,t,d)=>{const [B,b]=salon(t);scene(b,t,1);AMB(b);show(c,B,camAt(t,d,{x:760,y:1010,z:1.12},{x:860,y:1100,z:1.5}));grade(c,t);tag(c,'UNE ALERTE OFFICIELLE',T1,clamp((t-C('alerte',1.0))/0.3),'rouge',42);tag(c,'LIS D’ABORD LES INSTRUCTIONS',T2,clamp((t-C('instructions',6.0))/0.3),'vert',38);},
-(c,t,d)=>planche(c,t,t,[['batiment','oui',C('batiment',1.6)-0.3,'reste à l’abri'],['voiture','non',C('voiture',4.6)-0.3,'pas en voiture']],{kicker:'LA PRIORITÉ',y:860}),
-(c,t,d)=>planche(c,t,t,[['fenetre','oui',C('ouvertures',0.6)-0.2,'ferme tout'],['ventilation','non',2.0,'coupe la ventilation']],{kicker:'MISE À L’ABRI',y:860}),
-(c,t,d)=>{planche(c,t,t,[['iode','non',C('jamais',4.0)-0.3,'jamais de ta propre initiative']],{kicker:'COMPRIMÉS D’IODE EN PHARMACIE',y:820,s:1.8});tag(c,'SEULEMENT SUR CONSIGNE',1250,clamp((t-C('jamais',4.0))/0.3),'rouge',42);},
-(c,t,d)=>planche(c,t,t,[['radio','oui',C('annonces',1.0)-0.3,'annonces'],['carrefour','oui',3.6,'zones à risque']],{kicker:'SUIS ET PRÉPARE-TOI',y:860}),
-(c,t,d)=>fin(c,t,d,[['Lis d’abord les instructions',PAL.vert],['Entre dans un bâtiment et restes-y',PAL.vert],['Ne pars pas en voiture spontanément',PAL.rouge],['Iode : jamais sans consigne',PAL.rouge]]),
+// 1. accroche
+plans3([[0,gEcran('salon',ecranNuc)],[2.6,plan3({fond:'salon',flou:7,lum:'jour',cam:[{z:1},{z:1.07}],persos:[t=>LIT({ex:'peur',gaze:[.1,.6]})]})]],
+ (c,t)=>accroche3(c,t,['une alerte nucléaire','arrivait sur ton téléphone ?'])),
+// 2. comprendre les instructions avant tout déplacement
+plans3([[0,plan3({fond:'quartier',flou:3,lum:'jour',cam:[{x:540,y:900,z:1.02},{x:540,y:880,z:1.08}],derriere:c=>centrale3(c,470,1170,.95)})],
+ [K('avant2',4.3,-.1),plan3({fond:'salon',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>HO({ex:'inquiet',gaze:[.7*Math.sin(t*2.6),0],R:{...CLES(),to:[.62,.55]}})],hud:(c,t)=>tampon3(c,850,620,115,'non',t-1.2)})],
+ [K('instructions',7.15,-.35),gEcran('salon',ecranAlerte('#2f8fe0'))]],
+ tags([['UNE ALERTE OFFICIELLE','alerte',.4,K('avant2',4.3,-.1)],['LIS D’ABORD LES INSTRUCTIONS','oui',K('instructions',7.15,-.3)]])),
+// 3. rejoindre un bâtiment et y rester
+plans3([[0,maisonC3({persos:[t=>({who:'heros',x:lerp(-40,470,ease(clamp((t-.3)/2.2))),sol:1374,turn:t<2.5?.6:0,...(t<2.5&&t>.3?{walk:(TNOW*1.6)%1}:{})})],hud:(c,t)=>tampon3(c,870,560,105,'oui',t-2.7)})],
+ [K('voiture',4.94,-.95),profil({temps:'jour',sol:1200,v:14,ech:205,d:(c,t,Y,E)=>autoPr3(c,540,Y+60,E,'orange',{rot:ROT(14)}),hud:(c,t)=>tampon3(c,850,620,125,'non',t-.7)})]],
+ tags([['LA PRIORITÉ','info',.25,K('voiture',4.94,-.95)]])),
+// 4. fermer et arrêter
+plans3([[0,maisonC3({ferm:t=>clamp((t-.5)/.7),persos:[t=>({who:'heros',x:520,sol:1374})]})],
+ [K('dispositifs4',1.9,-.1),gros({fond:'cuisine',flou:9,lum:'jour',cam:[{z:1},{z:1.06}]},(c,t)=>{const k=clamp((t-1.1)/.8),a=9*(t<1.1?t:1.1+(k-k*k/2)*.8);ventil3(c,350,820,.95,{a});interr3(c,800,900,.9,t<1.1?1:0);mainB3(c,830+(1-eout(clamp((t-.4)/.4)))*200,lerp(1500,1010,eout(clamp((t-.45)/.4))),-1.9,420,'point',P3.heros,{manche:P3.heros.top,L:1000,cote:1});})],
+ [K('conformement4',4.9,-.2),plan3({fond:'piece',flou:2,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>HO({u:285,ex:'neutre'})],hud:(c,t)=>tampon3(c,850,610,110,'oui',t-.5)})]],
+ tags([['MISE À L’ABRI','oui',.3]])),
+// 5. iode
+plans3([[0,gros({fond:'cabinet',flou:9,lum:'jour',cam:[{z:1},{z:1.06}]},(c,t)=>{croixPh3(c,540,640,130);plaquette3(c,540,1080,1.15,-.06);})],
+ [K('attention5',3.7,-.1),plan3({fond:'cuisine',flou:5,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>HO({ex:'inquiet',gaze:[.2,.6],R:{to:[.42,.66],hand:'grip',ang:-2.0,objet:(c,p,an,u)=>plaquette3(c,p[0]-.12*u,p[1]-.2*u,.0019*u,-.2)},apres:(c,R)=>{const h=R.R;if(h)main3(c,h.W[0],h.W[1],h.ang,R.u,'grip',P3.heros,1);}})],hud:(c,t)=>tampon3(c,850,620,125,'non',t-Kv('jamais',4.89,0)+Kv('attention5',3.7,-.1))})]],
+ tags([['COMPRIMÉS D’IODE EN PHARMACIE','info',.35,K('attention5',3.7,-.1)],['SEULEMENT SUR CONSIGNE','alerte',K('jamais',4.89,-.1)]])),
+// 6. suivre les annonces ; zones de planification
+plans3([[0,plan3({fond:'piece',flou:4,lum:'jour',cam:[{z:1},{z:1.06}],persos:[t=>HO({x:600,u:285,ex:'neutre',gaze:[-.6,.6],turn:-.3})],devant:(c,t)=>peint3(c,f=>{dr(f,-100,1430,800,40,'#8a5a3a');dr(f,-100,1470,800,700,'#a56e44');radio3(f,280,1290,.75);},LUM3.jour,400)})],
+ [K('sortir6',3.4,-.35),gEcran('piece',ecranAlerte('#1fb45c'),{lum:'jour'})],
+ [K('prepare6',4.4,-.1),gEcran('salon',ecranZones,{lum:'jour',plus:(c,t)=>tampon3(c,850,560,105,'oui',t-3.4)})]],
+ tags([['SUIS ET PRÉPARE-TOI','oui',.3]])),
+// 7. fin
+fin3('heros',{fond:'piece',lum:'jour'},[['Lis d’abord les instructions','oui'],['Entre dans un bâtiment et restes-y','oui'],['Ne pars pas en voiture spontanément','non'],['Iode : jamais sans consigne','non']]),
 ];
 
 </script></body></html>
