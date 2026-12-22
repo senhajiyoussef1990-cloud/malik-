@@ -326,21 +326,22 @@
 {
 "cle": "p23",
 "perso": "",
-"action": "2boys, side by side, upper body",
+"action": "2boys, side by side, upper body, black hair, red scarf, orange hair, brown eyes, black backwards hat, green hoodie, smile, closed mouth",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 896,
 "h": 1152,
-"graine": 50273,
+"graine": 821,
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, happy smile"
+"upper body, facing viewer, happy smile, closed mouth"
 ],
 [
 "YANIS",
-"upper body, facing viewer, gentle sad smile"
+"upper body, facing viewer, gentle smile, closed mouth"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p23b",
@@ -354,11 +355,11 @@
 {
 "cle": "p25",
 "perso": "RAYAN",
-"action": "cowboy shot, determined expression, sharp glare, intense eyes, raised fist",
+"action": "cowboy shot, facing viewer, hopeful determined smile, confident, hands in pockets",
 "decor": "small bedroom, indoors, night, desk, blue light",
 "w": 768,
 "h": 1344,
-"graine": 13477
+"graine": 832
 },
 {
 "cle": "p26",
@@ -372,21 +373,22 @@
 {
 "cle": "p27",
 "perso": "",
-"action": "2boys, side by side, upper body",
+"action": "2boys, side by side, upper body, orange hair, brown eyes, black backwards hat, green hoodie, white hair, glasses, grey suit, closed mouth",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 896,
 "h": 1152,
-"graine": 48864,
+"graine": 811,
 "duo": [
 [
 "YANIS",
-"upper body, facing viewer, serious, grim"
+"upper body, facing viewer, serious, grim, closed mouth"
 ],
 [
 "VICTOR",
 "upper body, facing viewer, cold expression"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p28",

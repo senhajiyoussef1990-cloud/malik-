@@ -4,37 +4,45 @@
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, happy smile"
+"upper body, facing viewer, happy smile, closed mouth"
 ],
 [
 "YANIS",
-"upper body, facing viewer, gentle sad smile"
+"upper body, facing viewer, gentle smile, closed mouth"
 ]
 ],
-"action": "2boys, side by side, upper body",
+"action": "2boys, side by side, upper body, black hair, red scarf, orange hair, brown eyes, black backwards hat, green hoodie, smile, closed mouth",
 "w": 896,
-"h": 1152
+"h": 1152,
+"graine": 821,
+"force": 0.32
 },
 "p27": {
 "perso": "",
 "duo": [
 [
 "YANIS",
-"upper body, facing viewer, serious, grim"
+"upper body, facing viewer, serious, grim, closed mouth"
 ],
 [
 "VICTOR",
 "upper body, facing viewer, cold expression"
 ]
 ],
-"action": "2boys, side by side, upper body",
+"action": "2boys, side by side, upper body, orange hair, brown eyes, black backwards hat, green hoodie, white hair, glasses, grey suit, closed mouth",
 "w": 896,
-"h": 1152
+"h": 1152,
+"graine": 811,
+"force": 0.32
 },
 "p11": {
 "action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, closed mouth, full face visible, bright even front lighting on face, no shadow on face"
 },
 "p12d": {
 "action": "portrait, head and shoulders, facing viewer, sly smirk, narrowed eyes, sinister, closed mouth, full face visible, bright even front lighting on face, no shadow on face"
+},
+"p25": {
+"action": "cowboy shot, facing viewer, hopeful determined smile, confident, hands in pockets",
+"graine": 832
 }
 }
