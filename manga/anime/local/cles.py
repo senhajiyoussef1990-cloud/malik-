@@ -6,7 +6,7 @@ PERSOS={
 "RAYAN": "1boy, young man, 19 years old, tan skin, black hair, messy hair, swept bangs, amber eyes, small scar on left eyebrow, burgundy coat, red scarf, black t-shirt, dark jeans",
 "NADIA": "1girl, mature female, 44 years old, tan skin, brown hair, hair bun, hazel eyes, tired eyes, light blue nurse scrubs",
 "INES": "1girl, little girl, 12 years old, tan skin, brown hair, twintails, brown eyes, yellow hoodie, jeans",
-"YANIS": "1boy, young man, 19 years old, light brown skin, orange hair, messy hair, black backwards baseball cap, brown eyes, green hoodie, grey sweatpants",
+"YANIS": "1boy, young man, 19 years old, light brown skin, orange hair, messy hair, plain black backwards hat, hair tuft through hat, brown eyes, green hoodie, grey sweatpants",
 "VICTOR": "1boy, mature male, 47 years old, pale skin, white hair, slicked back hair, golden eyes, thin rectangular glasses, clean-shaven, grey suit, dark red necktie, white shirt",
 "LEA": "1girl, young woman, 22 years old, pale skin, long black hair, hair over one eye, purple eyes, single red earring, black leather jacket, black turtleneck",
 "FERRAND": "1boy, mature male, 50 years old, tan skin, black hair, slicked back hair, grey eyes, short black beard, square jaw, black suit, black necktie",
