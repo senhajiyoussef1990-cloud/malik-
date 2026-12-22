@@ -20,7 +20,7 @@ function peint3(c, fn, L, sc, o = {}){const F = buf('3f'), f = F.getContext('2d'
 // haut = y du sommet du crâne : plus lisible que la position des pieds pour cadrer
 const HT3 = 5.05;
 function acteur3(c, o, L){const u = o.u, sol = o.sol ?? (o.haut+HT3*u);let R;const z = c.getTransform().a;
-  if(sol < H+60){c.save();c.fillStyle = rg(c, o.x, 0, 0, 1.25*u, [[0, 'rgba(12,8,30,.5)'], [1, 'rgba(12,8,30,0)']]);c.translate(0, sol+.02*u);c.scale(1, .16);c.fillRect(o.x-1.4*u, -1.4*u, 2.8*u, 2.8*u);c.restore();}
+  if(sol < H+60 && !o.sansJambes){c.save();c.fillStyle = rg(c, o.x, 0, 0, 1.25*u, [[0, 'rgba(12,8,30,.5)'], [1, 'rgba(12,8,30,0)']]);c.translate(0, sol+.02*u);c.scale(1, .16);c.fillRect(o.x-1.4*u, -1.4*u, 2.8*u, 2.8*u);c.restore();}
   peint3(c, f => {R = perso3(f, {...o, sol});if(o.apres)o.apres(f, R);}, {...(LUM3[L] || L)}, u*z, o);return R;}
 function cam3(c, cam, k, p = 1){if(!cam)return;const a = cam[0], b = cam[1] || a, z = lerp(a.z ?? 1, b.z ?? 1, k), x = lerp(a.x ?? 540, b.x ?? 540, k), y = lerp(a.y ?? 960, b.y ?? 960, k), Z = 1+(z-1)*p, X = 540+(x-540)*p, Y = 960+(y-960)*p;c.translate(540, 960);c.scale(Z, Z);c.translate(-X, -Y);}
 function plan3(o){return (c, t, d) => {const k = ease(clamp(t/d))*.35+clamp(t/d)*.65, T = TNOW;const v = {x:(vnoise(T*.35, 3)-.5)*10, y:(vnoise(T*.35, 9)-.5)*8};
@@ -29,7 +29,9 @@ function plan3(o){return (c, t, d) => {const k = ease(clamp(t/d))*.35+clamp(t/d)
   if(o.voile){c.fillStyle = o.voile;c.fillRect(0, 0, W, H);}
   c.save();cam3(c, o.cam || [{z:1.02}, {z:1.07}], k, 1);c.translate(v.x, v.y);const P = [];if(o.derriere)o.derriere(c, t, d);for(const p of o.persos || []){const q = p(t, d);if(q)P.push(acteur3(c, q, q.lum || o.lum || 'nuit'));}if(o.devant)o.devant(c, t, d, P);c.restore();
   if(o.bokeh)bokeh3(c, T, o.bokeh);grade3(c, T, o.vig);if(o.hud)o.hud(c, t, d, P);};}
-function plans3(L, hud){return (c, t, d) => {let i = 0;while(i < L.length-1 && t >= L[i+1][0])i++;const t0 = L[i][0], t1 = L[i+1] ? L[i+1][0] : d;c.save();const q = t-t0;if(i && q < .2){const z = 1+.045*Math.pow(1-q/.2, 2);c.translate(540, 960);c.scale(z, z);c.translate(-540, -960);}L[i][1](c, q, t1-t0);c.restore();if(hud)hud(c, t, d);};}
+// un début de plan peut être une fonction (repère de la voix) : K('mot', secours, décalage)
+const V3 = x => typeof x === 'function' ? x() : x;
+function plans3(L, hud){return (c, t, d) => {let i = 0;while(i < L.length-1 && t >= V3(L[i+1][0]))i++;const t0 = V3(L[i][0]), t1 = L[i+1] ? V3(L[i+1][0]) : d;c.save();const q = t-t0;if(i && q < .2){const z = 1+.045*Math.pow(1-q/.2, 2);c.translate(540, 960);c.scale(z, z);c.translate(-540, -960);}L[i][1](c, q, t1-t0);c.restore();if(hud)hud(c, t, d);};}
 function bokeh3(c, T, col){c.save();c.globalCompositeOperation = 'screen';for(let i = 0;i < 11;i++){const r = mulberry(i*31+7), x = r()*W+Math.sin(T*.25+i)*26, y = r()*H*.8+Math.cos(T*.2+i*2)*20, q = 26+r()*58, a = (.05+.07*r())*(.8+.2*Math.sin(T*.9+i));c.fillStyle = rg(c, x, y, q*.55, q, [[0, `rgba(${col},${a})`], [1, `rgba(${col},0)`]]);c.beginPath();c.arc(x, y, q, 0, TAU);c.fill();}c.restore();}
 function grade3(c, t, vig = .34){c.fillStyle = rg(c, W/2, H*.47, H*.3, H*.74, [[0, 'rgba(10,6,24,0)'], [1, `rgba(10,6,24,${vig})`]]);c.fillRect(0, 0, W, H);c.fillStyle = lg(c, 0, 0, 0, 520, [[0, 'rgba(10,8,24,.5)'], [1, 'rgba(10,8,24,0)']]);c.fillRect(0, 0, W, 520);c.fillStyle = lg(c, 0, 1250, 0, H, [[0, 'rgba(10,8,24,0)'], [.45, 'rgba(10,8,24,.42)'], [1, 'rgba(10,8,24,.66)']]);c.fillRect(0, 1250, W, H-1250);texFill(c, GRAIN, .035, 'overlay', 0, 0, W, H, (t*997%512)|0, (t*613%512)|0);}
 const ressort = x => {x = clamp(x);return x === 0 || x === 1 ? x : 1-Math.pow(2, -9*x)*Math.cos(x*TAU*1.4);};
