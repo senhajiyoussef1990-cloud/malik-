@@ -1,7 +1,7 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:M;src:url("../../../moteur/fonts/Montserrat[wght].ttf");font-weight:100 900}html,body{margin:0;background:#000}</style>
 </head><body><canvas id="c"></canvas>
-<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script>
+<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script><script src="../bebe3.js"></script><script src="../moto3.js"></script><script src="../risque3.js"></script>
 <script>
 /* EP056 — « Et si la voiture devant toi freinait brutalement ? » — Texte repris mot pour mot de kits-90s-lot-16.json (EP052), placé en épisode 56 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 4 phrase(s) avant la conclusion pour dépasser 1 minute. */
 /* STYLE3 OUTILS3 */
@@ -31,7 +31,7 @@ plans3([[0,pied({who:'ami',k:t=>.25+.75*ease(clamp((t-.2)/.3))})],
  ()=>{}),
 // 5. plus vite, plus long
 plans3([[0,ralentir({de:.3,a:.85,lim:.5,dur:1.1})],
- [K('distance5',2.0,-.2),DE({d:(c,t,M,E)=>{const y0=4.4;for(const [x,k,r,f] of [[-1.9,'blanc',2.0,1.6],[1.9,COL,4.0,5.3]]){const q=eout(clamp(t/1.7))*(r+f),a=Math.min(q,r),b=Math.max(0,q-r),X=M(x,0)[0];ruban3(c,X,M(0,y0+2.2)[1],M(0,y0+2.2-a)[1],116,OR3);ruban3(c,X,M(0,y0+2.2-a)[1]-6,M(0,y0+2.2-a-b)[1],116,RO3);autoDe3(c,...M(x,y0-q),E*.94,0,k,{stop:1});}for(const [x,v] of [[-1.9,.28],[1.9,.75]])compteur3(c,M(x,0)[0],1330,104,v,{lim:.5});}})]],
+ [K('distance5',2.0,-.2),DE({d:(c,t,M,E)=>{const y0=4.4;for(const [x,k,r,f] of [[-1.9,'blanc',2.0,1.6],[1.9,COL,4.0,5.3]]){const q=eout(clamp(t/1.7))*(r+f),a=Math.min(q,r),b=Math.max(0,q-r),X=M(x,0)[0];ruban3(c,X,M(0,y0+2.2)[1],M(0,y0+2.2-a)[1],116,OR3);ruban3(c,X,M(0,y0+2.2-a)[1]-6,M(0,y0+2.2-a-b)[1],116,RO3);autoDe3(c,...M(x,y0-q),E*.94,0,k,{stop:1});}for(const [x,v] of [[-1.9,.28],[1.9,.75]])compteur3(c,M(x-1.22,0)[0],1290,92,v,{lim:.5});}})]],
  ()=>{}),
 // 6. deux secondes d'écart
 plans3([[0,DE({v:12,d:(c,t,M,E)=>{const q=ease(clamp((t-.5)/1.3)),y0=lerp(-.7,-5.6,q);autoDe3(c,...M(1.9,y0),E*.94,0,'jaune');autoDe3(c,...M(1.9,4.1),E*.94,0,COL);if(t>.5)cote3(c,M(1.9,0)[0],M(0,1.8)[1],M(0,y0+2.4)[1],1,'#4ade80');},hud:(c,t)=>chrono3(c,280,860,150,clamp((t-.5)/1.3),t>1.75?'2 s':t>1.1?'1 s':'0 s','#1fb45c')})],

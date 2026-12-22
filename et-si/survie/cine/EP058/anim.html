@@ -1,7 +1,7 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:M;src:url("../../../moteur/fonts/Montserrat[wght].ttf");font-weight:100 900}html,body{margin:0;background:#000}</style>
 </head><body><canvas id="c"></canvas>
-<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script><script src="../bebe3.js"></script>
+<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script><script src="../bebe3.js"></script><script src="../moto3.js"></script><script src="../risque3.js"></script>
 <script>
 /* EP058 — « Et si ton bébé voyageait devant un airbag actif ? » — Texte repris mot pour mot de kits-90s-lot-16.json (EP054), placé en épisode 58 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 4 phrase(s) avant la conclusion pour dépasser 1 minute. */
 /* STYLE3 OUTILS3 */
@@ -33,7 +33,7 @@ plans3([[0,gros({fond:'salon',flou:12,lum:'jour',cam:[{z:1},{z:1.07}]},(c,t)=>{c
  tags([['LIS LES DEUX NOTICES','oui',.3]])),
 // 6. un doute : faire vérifier
 plans3([[0,plan3({fond:'quartier',flou:9,lum:'jour',cam:[{z:1},{z:1.07}],persos:[t=>PE('femme',540,380,600,{ex:'doute',turn:.15,gaze:[.4,.5],tilt:.06,R:leve(t,.1,{to:[.72,.55],hand:'open',ang:-1.2})})]})],
- [K('verifier',.4,.45),plan3({fond:'garage',flou:5,lum:'jour',cam:[{z:1},{z:1.07}],persos:[t=>PE('meca',330,250,700,{ex:'ferme',turn:.4,gaze:[.6,.7],R:{to:[.9,1.15],hand:'open',ang:-.2}}),t=>PE('femme',830,240,720,{ex:'neutre',turn:-.4,gaze:[-.6,.6]})],devant:(c,t)=>{peint3(c,f=>{dr(f,220,1330,680,40,'#8a5a3a',10);dr(f,260,1370,36,700,'#6b4430');dr(f,820,1370,36,700,'#6b4430');coque3(f,570,1140,.8,{bebe:false});},{...LUM3.jour,rk:.3},420);},hud:(c,t)=>tampon3(c,560,720,110,'oui',t-.7)})]],
+ [K('verifier',.4,.45),plan3({fond:'garage',flou:5,lum:'jour',cam:[{z:1},{z:1.07}],persos:[t=>PE('meca',330,250,700,{ex:'ferme',turn:.4,gaze:[.6,.7],R:{to:[.9,1.15],hand:'open',ang:1.1}}),t=>PE('femme',830,240,720,{ex:'neutre',turn:-.4,gaze:[-.6,.6]})],devant:(c,t)=>{peint3(c,f=>{dr(f,220,1330,680,40,'#8a5a3a',10);dr(f,260,1370,36,700,'#6b4430');dr(f,820,1370,36,700,'#6b4430');coque3(f,570,1140,.8,{bebe:false});},{...LUM3.jour,rk:.3},420);},hud:(c,t)=>tampon3(c,560,720,110,'oui',t-.7)})]],
  tags([['UN DOUTE ?','info',.15,K('verifier',.4,.45)],['FAIS VÉRIFIER LE MONTAGE','oui',K('verifier',.4,.6)]])),
 // 7. ne pars pas si tu ignores
 plans3([[0,cabine({v:0,col:COL,volant:0,persos:[t=>FE({ex:'doute',turn:.2,gaze:[.6,.3]})],cam:[{z:1.02},{x:540,y:880,z:1.12}]})],
