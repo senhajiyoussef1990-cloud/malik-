@@ -22,3 +22,14 @@ Version 2 (marche, fourrure fine) : 1 h 14 pour 19,2 s (4 plans).
 ## Temps mesuré (séquence complète de Pascal)
 
 87,6 s, 15 plans, 1 750 images calculées, sur 4 cœurs sans carte graphique : calcul des plans de 17 h à 21 h 39 UTC, puis montage et son en 9 min.
+
+## Épisode 2 : les animaux d'abord (dossier `ep02/`)
+
+Règle : on valide chaque animal sur une planche avant de calculer un épisode. Ils doivent ressembler au vrai animal, avec des poses et des mouvements naturels.
+
+- `studio.py` : outils communs (sculpture, fourrure, lumière, rendu). `oiseaux.py` : plumes, ailes articulées, bec, serres.
+- `gilbert.py` + `gilbert_scene.py` : opossum de Virginie et renard. `dede.py` + `suricate.py` : drongo brillant et suricates.
+- `vanessa.py` : luciole Photuris et araignée. `jessica.py` : mante orchidée et abeille.
+- `jeanmichel.py` : coucou gris, jeune coucou, rousserolle. `mireille.py` : pieuvre mimétique (rascasse, sole, serpent) et demoiselle.
+- `bash essai.sh plan:image …` (brouillon, `SC=script.py`), `bash fiche.sh script.py planche.png plan:image x4` (planche propre), `bash mouv.sh` (essai de mouvement).
+- `plan_gilbert.py`, `montage.py`, `lance.sh` : séquence complète de Gilbert, à reprendre après validation. Les plans assis datent de la première version et doivent être revus.

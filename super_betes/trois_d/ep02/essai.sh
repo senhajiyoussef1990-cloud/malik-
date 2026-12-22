@@ -1,0 +1,4 @@
+# bash essai.sh plan:image ...   -> pl.png (brouillon rapide)
+export REFAIRE=1; n=0; f=""; l=""; i=()
+for a in "$@"; do p=${a%%:*}; fr=${a##*:}; rm -f t/$p/*; ECHELLE=${EC:-.4} DENS=${DN:-.35} SPP=${SP:-6} timeout 170 ../v/bin/python ${SC:-gilbert.py} t/$p $p ${MO:-tout} $fr 2>&1 | grep -v "Deprec\|WARN" | grep "Error\|line" | sed "s/^/$p /" & i+=(-i t/$p/$(printf %04d $fr).png); f+="[$n:v]scale=960:-1[a$n];"; l+="[a$n]"; n=$((n+1)); done; wait
+case $n in 1) ffmpeg -v error -y "${i[@]}" -frames:v 1 pl.png;; 2) ffmpeg -v error -y "${i[@]}" -filter_complex "$f${l}hstack=2" -frames:v 1 pl.png;; 3) ffmpeg -v error -y "${i[@]}" -filter_complex "$f${l}xstack=inputs=3:layout=0_0|w0_0|0_h0" -frames:v 1 pl.png;; *) ffmpeg -v error -y "${i[@]}" -filter_complex "$f${l}xstack=inputs=4:layout=0_0|w0_0|0_h0|w0_h0" -frames:v 1 pl.png;; esac
