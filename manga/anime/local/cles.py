@@ -3,12 +3,15 @@ import torch, time, sys, json, os
 from diffusers import StableDiffusionXLPipeline, LCMScheduler
 torch.set_num_threads(os.cpu_count())
 PERSOS={
-'RAYAN':'1boy, young man, tan skin, black hair, messy hair, swept bangs, amber eyes, scar on eyebrow, burgundy coat, red scarf',
-'NADIA':'1girl, mature female, brown hair, hair bun, hazel eyes, light blue nurse uniform',
-'INES':'1girl, little girl, brown hair, twintails, yellow hoodie',
-'YANIS':'1boy, young man, dark skin, orange hair, messy hair, backwards baseball cap, green hoodie',
-'VICTOR':'1boy, mature male, old man, white hair, slicked back hair, golden eyes, thin glasses, grey suit, dark red necktie',
-'LEA':'1girl, young woman, long black hair, hair over one eye, purple eyes, red earring, black coat',
+"RAYAN": "1boy, young man, 19 years old, tan skin, black hair, messy hair, swept bangs, amber eyes, small scar on left eyebrow, burgundy coat, red scarf, black t-shirt, dark jeans",
+"NADIA": "1girl, mature female, 44 years old, tan skin, brown hair, hair bun, hazel eyes, tired eyes, light blue nurse scrubs",
+"INES": "1girl, little girl, 12 years old, tan skin, brown hair, twintails, brown eyes, yellow hoodie, jeans",
+"YANIS": "1boy, young man, 19 years old, light brown skin, orange hair, messy hair, black backwards baseball cap, brown eyes, green hoodie, grey sweatpants",
+"VICTOR": "1boy, mature male, 47 years old, pale skin, white hair, slicked back hair, golden eyes, thin rectangular glasses, clean-shaven, grey suit, dark red necktie, white shirt",
+"LEA": "1girl, young woman, 22 years old, pale skin, long black hair, hair over one eye, purple eyes, single red earring, black leather jacket, black turtleneck",
+"FERRAND": "1boy, mature male, 50 years old, tan skin, black hair, slicked back hair, grey eyes, short black beard, square jaw, black suit, black necktie",
+"SYLVIE": "1girl, mature female, 40 years old, fair skin, blonde hair, bob cut, blue eyes, pink blouse",
+"DURAND": "1girl, mature female, 45 years old, fair skin, red hair, bob cut, green eyes, beige business suit"
 }
 Q=', anime screencap, cel shading, clean lineart, cinematic lighting, masterpiece, high score, great score, absurdres'
 plans=json.load(open(sys.argv[1])); D=sys.argv[2]; N=int(sys.argv[3]) if len(sys.argv)>3 else 3
