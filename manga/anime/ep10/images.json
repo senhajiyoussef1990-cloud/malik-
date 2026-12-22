@@ -11,7 +11,7 @@
 {
 "cle": "r01_c1",
 "perso": "RAYAN",
-"action": "upper body, shocked, wide eyes, open mouth, pale face",
+"action": "upper body, shocked, wide eyes, open mouth, pale face, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 1216,
 "h": 832,
@@ -29,7 +29,7 @@
 {
 "cle": "r02_c0",
 "perso": "YANIS",
-"action": "upper body, serious expression, frown, intense stare",
+"action": "upper body, serious expression, frown, intense stare, plain solid black cap",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 1024,
 "h": 1024,
@@ -56,7 +56,7 @@
 {
 "cle": "p01_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from below, serious expression, frown, intense stare, hands in pockets",
+"action": "cowboy shot, from below, serious expression, frown, intense stare, hands in pockets, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 768,
 "h": 1344,
@@ -65,7 +65,7 @@
 {
 "cle": "p02",
 "perso": "RAYAN",
-"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare",
+"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -74,7 +74,7 @@
 {
 "cle": "p03",
 "perso": "YANIS",
-"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking",
+"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking, plain solid black cap",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -83,7 +83,7 @@
 {
 "cle": "p05_c0",
 "perso": "RAYAN",
-"action": "upper body, sly smirk, narrowed eyes, sinister, talking, index finger raised",
+"action": "upper body, sly smirk, narrowed eyes, sinister, talking, index finger raised, plain dark red coat",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 1024,
 "h": 1024,
@@ -92,7 +92,7 @@
 {
 "cle": "p05_c1",
 "perso": "YANIS",
-"action": "portrait, face, serious expression, frown, intense stare",
+"action": "portrait, face, serious expression, frown, intense stare, plain solid black cap",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 1024,
 "h": 1024,
@@ -101,7 +101,7 @@
 {
 "cle": "p06_c0",
 "perso": "YANIS",
-"action": "cowboy shot, sly smirk, narrowed eyes, sinister, talking, index finger raised",
+"action": "cowboy shot, sly smirk, narrowed eyes, sinister, talking, index finger raised, plain solid black cap",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 1024,
 "h": 1024,
@@ -110,7 +110,7 @@
 {
 "cle": "p06_c1",
 "perso": "RAYAN",
-"action": "upper body, happy, bright smile, open mouth",
+"action": "upper body, happy, bright smile, open mouth, plain dark red coat",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 1024,
 "h": 1024,
@@ -119,7 +119,7 @@
 {
 "cle": "p07",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking",
+"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -137,7 +137,7 @@
 {
 "cle": "p09",
 "perso": "YANIS",
-"action": "upper body, facing viewer, happy, bright smile, open mouth",
+"action": "upper body, facing viewer, happy, bright smile, open mouth, plain solid black cap",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -155,7 +155,7 @@
 {
 "cle": "p09c",
 "perso": "YANIS",
-"action": "portrait, head and shoulders, from below, determined expression, sharp glare, intense eyes",
+"action": "portrait, head and shoulders, from below, determined expression, sharp glare, intense eyes, plain solid black cap",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -164,7 +164,7 @@
 {
 "cle": "p10_c0",
 "perso": "",
-"action": "1girl, 1boy, side by side, brown hair, brown eyes, light blue scrubs, white hair, glasses, grey suit, red necktie",
+"action": "1girl, 1boy, side by side, brown hair, brown eyes, light blue v-neck shirt, plain clothes, white hair, glasses, grey suit, red necktie",
 "decor": "conference hall, giant screen, purple light",
 "w": 1024,
 "h": 1024,
@@ -179,7 +179,7 @@
 "upper body, facing viewer, sly smirk"
 ]
 ],
-"force": 0.32
+"force": 0.34
 },
 {
 "cle": "p11",
@@ -193,7 +193,7 @@
 {
 "cle": "p12",
 "perso": "RAYAN",
-"action": "upper body, three-quarter view, from above, determined expression, sharp glare, intense eyes",
+"action": "upper body, three-quarter view, from above, determined expression, sharp glare, intense eyes, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -202,7 +202,7 @@
 {
 "cle": "p13",
 "perso": "",
-"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, black hair, purple eyes, hair over one eye, black leather jacket, red earrings",
+"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, black hair, purple eyes, hair over one eye, black leather jacket, red earrings",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 896,
 "h": 1152,
@@ -217,12 +217,12 @@
 "upper body, facing viewer, smirk"
 ]
 ],
-"force": 0.32
+"force": 0.34
 },
 {
 "cle": "p13_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from below, happy, bright smile, open mouth",
+"action": "cowboy shot, from below, happy, bright smile, open mouth, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 768,
 "h": 1344,
@@ -240,11 +240,11 @@
 {
 "cle": "p15",
 "perso": "FERRAND",
-"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, closed mouth, full face visible, bright even front lighting on face, no shadow on face",
+"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, closed mouth, goatee, chin beard, clean-shaven upper lip, plain black suit jacket, full face visible, bright even front lighting on face, no shadow on face",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 81042
+"graine": 75280
 },
 {
 "cle": "p16",
@@ -276,7 +276,7 @@
 {
 "cle": "p18",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, three-quarter view, determined expression, sharp glare, intense eyes",
+"action": "portrait, head and shoulders, three-quarter view, determined expression, sharp glare, intense eyes, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -312,7 +312,7 @@
 {
 "cle": "p22",
 "perso": "",
-"action": "1boy, 1girl, side by side, close together, tears, relief, black hair, brown eyes, red scarf, dark red coat, brown hair, brown eyes, light blue scrubs",
+"action": "1boy, 1girl, side by side, close together, tears, relief, black hair, brown eyes, red scarf, plain dark red coat, brown hair, brown eyes, light blue v-neck shirt, plain clothes",
 "decor": "night, red and blue police lights, blurry background",
 "w": 896,
 "h": 1152,
@@ -327,7 +327,7 @@
 "upper body, facing viewer, crying tears of joy, relieved, looking to the side"
 ]
 ],
-"force": 0.32
+"force": 0.34
 },
 {
 "cle": "p23",
@@ -341,7 +341,7 @@
 {
 "cle": "p23_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from below, happy, bright smile, open mouth, hands in pockets",
+"action": "cowboy shot, from below, happy, bright smile, open mouth, hands in pockets, plain dark red coat",
 "decor": "small apartment kitchen, indoors, warm evening light, window",
 "w": 768,
 "h": 1344,
@@ -368,7 +368,7 @@
 {
 "cle": "p26",
 "perso": "",
-"action": "2girls, mother and daughter, side by side, laughing, brown hair, brown eyes, light blue scrubs, brown hair, brown eyes, twintails, yellow hoodie",
+"action": "2girls, mother and daughter, side by side, laughing, brown hair, brown eyes, light blue v-neck shirt, plain clothes, brown hair, brown eyes, twintails, yellow hoodie",
 "decor": "small apartment kitchen, warm evening light",
 "w": 896,
 "h": 1152,
@@ -383,7 +383,7 @@
 "upper body, facing viewer, laughing, happy, arms up"
 ]
 ],
-"force": 0.32
+"force": 0.34
 },
 {
 "cle": "p26_2",
@@ -415,7 +415,7 @@
 {
 "cle": "p26c",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, from below, gentle sad smile, soft eyes",
+"action": "portrait, head and shoulders, from below, gentle sad smile, soft eyes, plain dark red coat",
 "decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
 "w": 768,
 "h": 1344,
@@ -424,7 +424,7 @@
 {
 "cle": "p27",
 "perso": "",
-"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, orange hair, brown eyes, black backwards hat, green hoodie",
+"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 896,
 "h": 1152,
@@ -439,12 +439,12 @@
 "upper body, facing viewer, laughing, big grin"
 ]
 ],
-"force": 0.32
+"force": 0.34
 },
 {
 "cle": "p28",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, facing viewer, happy, bright smile, open mouth",
+"action": "portrait, head and shoulders, facing viewer, happy, bright smile, open mouth, plain dark red coat",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
@@ -453,7 +453,7 @@
 {
 "cle": "p29",
 "perso": "YANIS",
-"action": "portrait, head and shoulders, three-quarter view, happy, bright smile, open mouth",
+"action": "portrait, head and shoulders, three-quarter view, happy, bright smile, open mouth, plain solid black cap",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
@@ -471,7 +471,7 @@
 {
 "cle": "p30_2",
 "perso": "RAYAN",
-"action": "cowboy shot, facing viewer, worried expression, raised eyebrows, sweatdrop, hands in pockets",
+"action": "cowboy shot, facing viewer, worried expression, raised eyebrows, sweatdrop, hands in pockets, plain dark red coat",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -480,7 +480,7 @@
 {
 "cle": "p31",
 "perso": "RAYAN",
-"action": "upper body, three-quarter view, from above, worried expression, raised eyebrows, sweatdrop",
+"action": "upper body, three-quarter view, from above, worried expression, raised eyebrows, sweatdrop, plain dark red coat",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -498,7 +498,7 @@
 {
 "cle": "p33",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, three-quarter view, skeptical, raised eyebrow, frown",
+"action": "portrait, head and shoulders, three-quarter view, skeptical, raised eyebrow, frown, plain dark red coat",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -525,7 +525,7 @@
 {
 "cle": "p36_2",
 "perso": "RAYAN",
-"action": "cowboy shot, facing viewer, determined expression, sharp glare, intense eyes, hands in pockets",
+"action": "cowboy shot, facing viewer, determined expression, sharp glare, intense eyes, hands in pockets, plain dark red coat",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -534,7 +534,7 @@
 {
 "cle": "p37",
 "perso": "RAYAN",
-"action": "upper body, facing viewer, determined expression, sharp glare, intense eyes",
+"action": "upper body, facing viewer, determined expression, sharp glare, intense eyes, plain dark red coat",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,

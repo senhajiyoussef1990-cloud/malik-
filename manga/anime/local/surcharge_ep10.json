@@ -1,7 +1,7 @@
 {
 "p10_c0": {
 "perso": "",
-"action": "1girl, 1boy, side by side, brown hair, brown eyes, light blue scrubs, white hair, glasses, grey suit, red necktie",
+"action": "1girl, 1boy, side by side, brown hair, brown eyes, light blue v-neck shirt, plain clothes, white hair, glasses, grey suit, red necktie",
 "decor": "conference hall, giant screen, purple light",
 "w": 1024,
 "h": 1024,
@@ -15,7 +15,8 @@
 "upper body, facing viewer, sly smirk"
 ]
 ],
-"force": 0.32
+"force": 0.34,
+"graine": 27515
 },
 "p20": {
 "perso": "VICTOR",
@@ -27,7 +28,7 @@
 },
 "p22": {
 "perso": "",
-"action": "1boy, 1girl, side by side, close together, tears, relief, black hair, brown eyes, red scarf, dark red coat, brown hair, brown eyes, light blue scrubs",
+"action": "1boy, 1girl, side by side, close together, tears, relief, black hair, brown eyes, red scarf, plain dark red coat, brown hair, brown eyes, light blue v-neck shirt, plain clothes",
 "decor": "night, red and blue police lights, blurry background",
 "duo": [
 [
@@ -41,11 +42,12 @@
 ],
 "w": 896,
 "h": 1152,
-"force": 0.32
+"force": 0.34,
+"graine": 82118
 },
 "p26": {
 "perso": "",
-"action": "2girls, mother and daughter, side by side, laughing, brown hair, brown eyes, light blue scrubs, brown hair, brown eyes, twintails, yellow hoodie",
+"action": "2girls, mother and daughter, side by side, laughing, brown hair, brown eyes, light blue v-neck shirt, plain clothes, brown hair, brown eyes, twintails, yellow hoodie",
 "decor": "small apartment kitchen, warm evening light",
 "duo": [
 [
@@ -59,7 +61,8 @@
 ],
 "w": 896,
 "h": 1152,
-"force": 0.32
+"force": 0.34,
+"graine": 53837
 },
 "p13": {
 "perso": "",
@@ -73,10 +76,11 @@
 "upper body, facing viewer, smirk"
 ]
 ],
-"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, black hair, purple eyes, hair over one eye, black leather jacket, red earrings",
+"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, black hair, purple eyes, hair over one eye, black leather jacket, red earrings",
 "w": 896,
 "h": 1152,
-"force": 0.32
+"force": 0.34,
+"graine": 55411
 },
 "p27": {
 "perso": "",
@@ -90,12 +94,110 @@
 "upper body, facing viewer, laughing, big grin"
 ]
 ],
-"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, orange hair, brown eyes, black backwards hat, green hoodie",
+"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie",
 "w": 896,
 "h": 1152,
-"force": 0.32
+"force": 0.34,
+"graine": 48864
 },
 "p15": {
-"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, closed mouth, full face visible, bright even front lighting on face, no shadow on face"
+"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, closed mouth, goatee, chin beard, clean-shaven upper lip, plain black suit jacket, full face visible, bright even front lighting on face, no shadow on face",
+"graine": 75280
+},
+"r01_c1": {
+"action": "upper body, shocked, wide eyes, open mouth, pale face, plain dark red coat",
+"graine": 71433
+},
+"r02_c0": {
+"action": "upper body, serious expression, frown, intense stare, plain solid black cap",
+"graine": 88215
+},
+"p01_2": {
+"action": "cowboy shot, from below, serious expression, frown, intense stare, hands in pockets, plain dark red coat",
+"graine": 17036
+},
+"p02": {
+"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare, plain dark red coat",
+"graine": 25739
+},
+"p03": {
+"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking, plain solid black cap",
+"graine": 40668
+},
+"p05_c0": {
+"action": "upper body, sly smirk, narrowed eyes, sinister, talking, index finger raised, plain dark red coat",
+"graine": 62849
+},
+"p05_c1": {
+"action": "portrait, face, serious expression, frown, intense stare, plain solid black cap",
+"graine": 93344
+},
+"p06_c0": {
+"action": "cowboy shot, sly smirk, narrowed eyes, sinister, talking, index finger raised, plain solid black cap",
+"graine": 65738
+},
+"p06_c1": {
+"action": "upper body, happy, bright smile, open mouth, plain dark red coat",
+"graine": 90602
+},
+"p07": {
+"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking, plain dark red coat",
+"graine": 16405
+},
+"p09": {
+"action": "upper body, facing viewer, happy, bright smile, open mouth, plain solid black cap",
+"graine": 91509
+},
+"p09c": {
+"action": "portrait, head and shoulders, from below, determined expression, sharp glare, intense eyes, plain solid black cap",
+"graine": 84155
+},
+"p12": {
+"action": "upper body, three-quarter view, from above, determined expression, sharp glare, intense eyes, plain dark red coat",
+"graine": 81464
+},
+"p13_2": {
+"action": "cowboy shot, from below, happy, bright smile, open mouth, plain dark red coat",
+"graine": 21372
+},
+"p18": {
+"action": "portrait, head and shoulders, three-quarter view, determined expression, sharp glare, intense eyes, plain dark red coat",
+"graine": 91282
+},
+"p23_2": {
+"action": "cowboy shot, from below, happy, bright smile, open mouth, hands in pockets, plain dark red coat",
+"graine": 53994
+},
+"p26c": {
+"action": "portrait, head and shoulders, from below, gentle sad smile, soft eyes, plain dark red coat",
+"graine": 12654
+},
+"p28": {
+"action": "portrait, head and shoulders, facing viewer, happy, bright smile, open mouth, plain dark red coat",
+"graine": 30314
+},
+"p29": {
+"action": "portrait, head and shoulders, three-quarter view, happy, bright smile, open mouth, plain solid black cap",
+"graine": 92805
+},
+"p30_2": {
+"action": "cowboy shot, facing viewer, worried expression, raised eyebrows, sweatdrop, hands in pockets, plain dark red coat",
+"graine": 61715
+},
+"p31": {
+"action": "upper body, three-quarter view, from above, worried expression, raised eyebrows, sweatdrop, plain dark red coat",
+"graine": 29189
+},
+"p33": {
+"action": "portrait, head and shoulders, three-quarter view, skeptical, raised eyebrow, frown, plain dark red coat",
+"graine": 10946
+},
+"p36_2": {
+"action": "cowboy shot, facing viewer, determined expression, sharp glare, intense eyes, hands in pockets, plain dark red coat",
+"graine": 37853
+},
+"p37": {
+"action": "upper body, facing viewer, determined expression, sharp glare, intense eyes, plain dark red coat",
+"graine": 55055
 }
 }
