@@ -92,7 +92,7 @@
 {
 "cle": "p05",
 "perso": "",
-"action": "1boy, 1girl, side by side, upper body",
+"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, brown hair, brown eyes, light blue scrubs",
 "decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 896,
 "h": 1152,
@@ -106,7 +106,8 @@
 "NADIA",
 "upper body, facing viewer, worried"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p05_2",
@@ -255,7 +256,7 @@
 {
 "cle": "p15",
 "perso": "",
-"action": "2boys, side by side, upper body",
+"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, white hair, glasses, grey suit, red necktie",
 "decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 896,
 "h": 1152,
@@ -269,7 +270,8 @@
 "VICTOR",
 "upper body, facing viewer, charming smile"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p16",
@@ -355,7 +357,7 @@
 {
 "cle": "p23",
 "perso": "",
-"action": "2boys, side by side, upper body",
+"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, orange hair, brown eyes, black backwards hat, green hoodie",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 896,
 "h": 1152,
@@ -369,7 +371,8 @@
 "YANIS",
 "upper body, facing viewer, cold, serious, grim"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p24",

@@ -164,7 +164,7 @@
 {
 "cle": "p10_c0",
 "perso": "",
-"action": "1girl, 1boy, side by side",
+"action": "1girl, 1boy, side by side, brown hair, brown eyes, light blue scrubs, white hair, glasses, grey suit, red necktie",
 "decor": "conference hall, giant screen, purple light",
 "w": 1024,
 "h": 1024,
@@ -178,7 +178,8 @@
 "VICTOR",
 "upper body, facing viewer, sly smirk"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p11",
@@ -201,7 +202,7 @@
 {
 "cle": "p13",
 "perso": "",
-"action": "1boy, 1girl, side by side, upper body",
+"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, black hair, purple eyes, hair over one eye, black leather jacket, red earrings",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 896,
 "h": 1152,
@@ -215,7 +216,8 @@
 "LEA",
 "upper body, facing viewer, smirk"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p13_2",
@@ -310,7 +312,7 @@
 {
 "cle": "p22",
 "perso": "",
-"action": "1boy, 1girl, side by side, close together, tears, relief",
+"action": "1boy, 1girl, side by side, close together, tears, relief, black hair, brown eyes, red scarf, dark red coat, brown hair, brown eyes, light blue scrubs",
 "decor": "night, red and blue police lights, blurry background",
 "w": 896,
 "h": 1152,
@@ -324,7 +326,8 @@
 "NADIA",
 "upper body, facing viewer, crying tears of joy, relieved, looking to the side"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p23",
@@ -365,7 +368,7 @@
 {
 "cle": "p26",
 "perso": "",
-"action": "2girls, mother and daughter, side by side, laughing",
+"action": "2girls, mother and daughter, side by side, laughing, brown hair, brown eyes, light blue scrubs, brown hair, brown eyes, twintails, yellow hoodie",
 "decor": "small apartment kitchen, warm evening light",
 "w": 896,
 "h": 1152,
@@ -379,7 +382,8 @@
 "INES",
 "upper body, facing viewer, laughing, happy, arms up"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p26_2",
@@ -420,7 +424,7 @@
 {
 "cle": "p27",
 "perso": "",
-"action": "2boys, side by side, upper body",
+"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, orange hair, brown eyes, black backwards hat, green hoodie",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 896,
 "h": 1152,
@@ -434,7 +438,8 @@
 "YANIS",
 "upper body, facing viewer, laughing, big grin"
 ]
-]
+],
+"force": 0.32
 },
 {
 "cle": "p28",
