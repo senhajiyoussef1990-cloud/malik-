@@ -12,7 +12,7 @@
 "cle": "r01_c1",
 "perso": "VICTOR",
 "action": "portrait, face, charming warm smile, talking, spread arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 71433
@@ -83,7 +83,7 @@
 {
 "cle": "p04b",
 "perso": "LEA",
-"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"action": "upper body, looking to the side, face visible, calm expression, closed mouth",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -110,7 +110,7 @@
 {
 "cle": "p05",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, skeptical, raised eyebrow, frown",
+"action": "upper body, looking to the side, face visible, skeptical, raised eyebrow, frown",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -128,7 +128,7 @@
 {
 "cle": "p07",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, determined expression, sharp glare, intense eyes, walking",
+"action": "cowboy shot, facing viewer, determined expression, sharp glare, intense eyes, walking",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -183,7 +183,7 @@
 "cle": "p09_c0",
 "perso": "VICTOR",
 "action": "portrait, face, charming warm smile, talking, spread arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 24097
@@ -218,7 +218,7 @@
 {
 "cle": "p10_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, skeptical, raised eyebrow, frown, hands in pockets",
+"action": "cowboy shot, facing viewer, skeptical, raised eyebrow, frown, hands in pockets",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -299,7 +299,7 @@
 {
 "cle": "p17",
 "perso": "LEA",
-"action": "cowboy shot, from side, charming warm smile, talking, hands on own hips",
+"action": "cowboy shot, facing viewer, charming warm smile, talking, hands on own hips",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -317,7 +317,7 @@
 {
 "cle": "p17b",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, calm expression, closed mouth, reaching out hand",
+"action": "cowboy shot, facing viewer, calm expression, closed mouth, reaching out hand",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -326,7 +326,7 @@
 {
 "cle": "p18",
 "perso": "LEA",
-"action": "upper body, from side, looking to the side, charming warm smile, talking",
+"action": "upper body, looking to the side, face visible, charming warm smile, talking",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -389,7 +389,7 @@
 {
 "cle": "p21_2",
 "perso": "LEA",
-"action": "cowboy shot, from side, calm expression, closed mouth, crossed arms",
+"action": "cowboy shot, facing viewer, calm expression, closed mouth, crossed arms",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -451,9 +451,9 @@
 },
 {
 "cle": "p25_c0",
-"perso": "VICTOR",
-"action": "cowboy shot, charming warm smile, talking, reaching out hand",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"perso": "",
+"action": "2boys, mature male with white slicked back hair, glasses, grey suit, red necktie, shaking hands with young man with orange messy hair, backwards black cap, green hoodie, both smiling, side by side, upper body",
+"decor": "luxurious conference hall, warm light",
 "w": 1024,
 "h": 1024,
 "graine": 17744
@@ -461,7 +461,7 @@
 {
 "cle": "p25b",
 "perso": "LEA",
-"action": "upper body, from side, looking to the side, serious expression, frown, intense stare",
+"action": "upper body, looking to the side, face visible, serious expression, frown, intense stare",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,

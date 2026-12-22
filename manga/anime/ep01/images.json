@@ -56,7 +56,7 @@
 {
 "cle": "p07",
 "perso": "INES",
-"action": "cowboy shot, from side, happy, bright smile, open mouth, running",
+"action": "cowboy shot, facing viewer, happy, bright smile, open mouth, running",
 "decor": "small apartment kitchen, indoors, warm evening light, window",
 "w": 768,
 "h": 1344,
@@ -128,7 +128,7 @@
 {
 "cle": "p11",
 "perso": "YANIS",
-"action": "cowboy shot, from side, confident smile, talking, open mouth, reaching out hand",
+"action": "cowboy shot, facing viewer, confident smile, talking, open mouth, reaching out hand",
 "decor": "european city street, buildings, golden hour",
 "w": 768,
 "h": 1344,
@@ -137,11 +137,11 @@
 {
 "cle": "p11_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from below, skeptical, raised eyebrow, frown, crossed arms",
+"action": "upper body, facing viewer, skeptical, raised eyebrow, crossed arms",
 "decor": "european city street, buildings, golden hour",
 "w": 768,
 "h": 1344,
-"graine": 26351
+"graine": 20
 },
 {
 "cle": "p11b",
@@ -165,7 +165,7 @@
 "cle": "p13",
 "perso": "VICTOR",
 "action": "cowboy shot, charming warm smile, holding microphone, talking, looking at viewer",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
 "graine": 55411
@@ -174,7 +174,7 @@
 "cle": "p13b",
 "perso": "VICTOR",
 "action": "upper body, three-quarter view, charming warm smile, talking, spread arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
 "graine": 7393
@@ -183,7 +183,7 @@
 "cle": "p13c_c0",
 "perso": "VICTOR",
 "action": "upper body, charming warm smile, talking, spread arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1024,
 "h": 1024,
 "graine": 92609
@@ -201,19 +201,19 @@
 "cle": "p14",
 "perso": "VICTOR",
 "action": "cowboy shot, from below, sly smirk, narrowed eyes, sinister, talking, pointing at viewer",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
-"graine": 1124
+"graine": 14
 },
 {
 "cle": "p17",
 "perso": "VICTOR",
 "action": "portrait, head and shoulders, from below, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 79484
+"graine": 13
 },
 {
 "cle": "p17b",
@@ -227,8 +227,8 @@
 {
 "cle": "p17c",
 "perso": "VICTOR",
-"action": "upper body, from side, looking to the side, charming warm smile, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"action": "upper body, looking to the side, face visible, charming warm smile, talking",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 14122
@@ -236,20 +236,20 @@
 {
 "cle": "p18",
 "perso": "YANIS",
-"action": "portrait, head and shoulders, from below, urgent expression, shouting, open mouth",
+"action": "portrait, head and shoulders, facing viewer, urgent expression, shouting, open mouth",
 "decor": "conference hall seats, blurry crowd behind, purple stage lights",
 "w": 768,
 "h": 1344,
-"graine": 91282
+"graine": 21
 },
 {
 "cle": "p19b",
 "perso": "YANIS",
-"action": "cowboy shot, from below, happy, bright smile, open mouth, reaching out hand",
+"action": "cowboy shot, facing viewer, happy, bright smile, arms up, cheering, confetti",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 768,
 "h": 1344,
-"graine": 11898
+"graine": 16
 },
 {
 "cle": "p19c",
@@ -272,11 +272,11 @@
 {
 "cle": "p20d",
 "perso": "NADIA",
-"action": "upper body, from side, looking to the side, gentle sad smile, soft eyes",
+"action": "upper body, looking to the side, face visible, gentle sad smile, soft eyes",
 "decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 20713
+"graine": 11
 },
 {
 "cle": "p21b",
@@ -290,11 +290,11 @@
 {
 "cle": "p22",
 "perso": "NADIA",
-"action": "cowboy shot, from side, shocked, wide eyes, open mouth, pale face, hands over own mouth",
-"decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
+"action": "upper body, facing viewer, shocked, wide eyes, open mouth, holding smartphone",
+"decor": "small apartment kitchen, night, warm lamp light on face",
 "w": 768,
 "h": 1344,
-"graine": 82118
+"graine": 22
 },
 {
 "cle": "p22_2",
@@ -335,7 +335,7 @@
 {
 "cle": "p23b",
 "perso": "INES",
-"action": "cowboy shot, from side, sad expression, teary eyes, looking down, walking",
+"action": "cowboy shot, facing viewer, sad expression, teary eyes, looking down, walking",
 "decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
 "w": 768,
 "h": 1344,
@@ -353,11 +353,11 @@
 {
 "cle": "p23c",
 "perso": "NADIA",
-"action": "upper body, facing viewer, sad expression, teary eyes, looking down",
+"action": "portrait, head and shoulders, facing viewer, crying, tears, sad expression",
 "decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 191
+"graine": 12
 },
 {
 "cle": "p25",
@@ -371,11 +371,11 @@
 {
 "cle": "p26",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, three-quarter view, determined expression, sharp glare, intense eyes",
+"action": "portrait, head and shoulders, facing viewer, looking at viewer, determined expression, sharp glare, glowing eyes, wind, moonlight on face",
 "decor": "city rooftop, night sky, city lights, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 53837
+"graine": 18
 },
 {
 "cle": "p01",
@@ -389,11 +389,11 @@
 {
 "cle": "p12",
 "perso": "",
-"action": "wide shot, no humans close, large audience from behind, silhouettes of crowd, man in grey suit with white hair on stage far away, spotlight",
+"action": "wide shot, stage seen from the audience, back of many heads, crowd silhouettes in foreground, one man in grey suit standing on stage, spotlight",
 "decor": "luxurious conference hall, purple stage lights, giant screen",
 "w": 768,
 "h": 1344,
-"graine": 33649
+"graine": 19
 },
 {
 "cle": "p15",

@@ -39,7 +39,7 @@
 "cle": "r02_c1",
 "perso": "VICTOR",
 "action": "cowboy shot, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1024,
 "h": 1024,
 "graine": 13898
@@ -101,8 +101,8 @@
 {
 "cle": "p05_c0",
 "perso": "LEA",
-"action": "upper body, sad expression, teary eyes, looking down, head down",
-"decor": "european city street, buildings, golden hour",
+"action": "upper body, sad, teary eyes, looking down, rain, wet hair, night",
+"decor": "dark city street, rain, streetlight",
 "w": 1024,
 "h": 1024,
 "graine": 62849
@@ -110,8 +110,8 @@
 {
 "cle": "p05_c1",
 "perso": "LEA",
-"action": "portrait, face, exhausted, tired eyes, faint sad smile, kneeling on floor",
-"decor": "european city street, buildings, golden hour",
+"action": "sitting on ground, hugging own knees, lonely, exhausted",
+"decor": "dark subway station corridor at night",
 "w": 1024,
 "h": 1024,
 "graine": 93344
@@ -138,7 +138,7 @@
 "cle": "p06_c2",
 "perso": "VICTOR",
 "action": "cowboy shot, happy, bright smile, open mouth, spread arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 69221
@@ -147,7 +147,7 @@
 "cle": "p07_c0",
 "perso": "VICTOR",
 "action": "portrait, face, charming warm smile, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1024,
 "h": 1024,
 "graine": 91873
@@ -218,7 +218,7 @@
 {
 "cle": "p13",
 "perso": "LEA",
-"action": "upper body, from side, looking to the side, confident smile, talking, open mouth",
+"action": "upper body, looking to the side, face visible, confident smile, talking, open mouth",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -272,7 +272,7 @@
 {
 "cle": "p16b",
 "perso": "SYLVIE",
-"action": "upper body, from side, looking to the side, happy, bright smile, open mouth",
+"action": "upper body, looking to the side, face visible, happy, bright smile, open mouth",
 "decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
 "w": 768,
 "h": 1344,
@@ -299,7 +299,7 @@
 {
 "cle": "p18_2",
 "perso": "SYLVIE",
-"action": "cowboy shot, from side, worried expression, raised eyebrows, sweatdrop, hands over own mouth",
+"action": "cowboy shot, facing viewer, worried expression, raised eyebrows, sweatdrop, hands over own mouth",
 "decor": "small apartment kitchen, indoors, warm evening light, window",
 "w": 768,
 "h": 1344,
@@ -308,7 +308,7 @@
 {
 "cle": "p19",
 "perso": "SYLVIE",
-"action": "upper body, from side, looking to the side, worried expression, raised eyebrows, sweatdrop",
+"action": "upper body, looking to the side, face visible, worried expression, raised eyebrows, sweatdrop",
 "decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
 "w": 768,
 "h": 1344,
@@ -317,7 +317,7 @@
 {
 "cle": "p20",
 "perso": "NADIA",
-"action": "upper body, from side, looking to the side, serious expression, frown, intense stare",
+"action": "upper body, looking to the side, face visible, serious expression, frown, intense stare",
 "decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
 "w": 768,
 "h": 1344,
@@ -345,7 +345,7 @@
 "cle": "p22",
 "perso": "VICTOR",
 "action": "cowboy shot, charming warm smile, talking, hands in pockets",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
 "graine": 82118
@@ -372,7 +372,7 @@
 "cle": "p24",
 "perso": "VICTOR",
 "action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 45236
@@ -389,7 +389,7 @@
 {
 "cle": "p26",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, shocked, wide eyes, open mouth, pale face, kneeling on floor",
+"action": "cowboy shot, facing viewer, shocked, wide eyes, open mouth, pale face, kneeling on floor",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -457,5 +457,14 @@
 "w": 768,
 "h": 1344,
 "graine": 10946
+},
+{
+"cle": "p26_2",
+"perso": "",
+"action": "close-up of a single red crystal earring lying on wet concrete ground, no humans, dramatic light",
+"decor": "under a bridge, night",
+"w": 768,
+"h": 1344,
+"graine": 19689
 }
 ]

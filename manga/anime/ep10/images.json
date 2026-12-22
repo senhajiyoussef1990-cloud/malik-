@@ -3,7 +3,7 @@
 "cle": "r01_c0",
 "perso": "VICTOR",
 "action": "cowboy shot, happy, bright smile, open mouth, spread arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 3781
@@ -39,7 +39,7 @@
 "cle": "r02_c1",
 "perso": "VICTOR",
 "action": "portrait, face, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1024,
 "h": 1024,
 "graine": 13898
@@ -47,8 +47,8 @@
 {
 "cle": "p01",
 "perso": "VICTOR",
-"action": "cowboy shot, from side, sly smirk, narrowed eyes, sinister, talking, hands in pockets",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"action": "cowboy shot, facing viewer, sly smirk, narrowed eyes, sinister, talking, hands in pockets",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
 "graine": 39112
@@ -129,7 +129,7 @@
 "cle": "p08",
 "perso": "VICTOR",
 "action": "portrait, head and shoulders, from below, skeptical, raised eyebrow, frown",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 6746
@@ -147,7 +147,7 @@
 "cle": "p09b",
 "perso": "VICTOR",
 "action": "upper body, facing viewer, shocked, wide eyes, open mouth, pale face",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 1232
@@ -163,9 +163,9 @@
 },
 {
 "cle": "p10_c0",
-"perso": "NADIA",
-"action": "cowboy shot, worried expression, raised eyebrows, sweatdrop, hands over own mouth",
-"decor": "luxurious conference hall, purple stage lights, dark background",
+"perso": "",
+"action": "1girl and 1boy, mature woman with brown hair in a bun, light blue scrubs, frightened, facing mature male with white slicked back hair, glasses, grey suit, red necktie, sly smirk, side by side, upper body",
+"decor": "conference hall, giant screen, purple light",
 "w": 1024,
 "h": 1024,
 "graine": 27515
@@ -174,7 +174,7 @@
 "cle": "p11",
 "perso": "VICTOR",
 "action": "upper body, three-quarter view, shocked, wide eyes, open mouth, pale face, spread arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
 "graine": 75280
@@ -191,7 +191,7 @@
 {
 "cle": "p13",
 "perso": "LEA",
-"action": "cowboy shot, from side, sly smirk, narrowed eyes, sinister, talking, walking",
+"action": "cowboy shot, facing viewer, sly smirk, narrowed eyes, sinister, talking, walking",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 768,
 "h": 1344,
@@ -227,8 +227,8 @@
 {
 "cle": "p16",
 "perso": "VICTOR",
-"action": "cowboy shot, from side, shocked, wide eyes, open mouth, pale face",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"action": "cowboy shot, facing viewer, shocked, wide eyes, open mouth, pale face",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
 "graine": 5
@@ -246,7 +246,7 @@
 "cle": "p17",
 "perso": "VICTOR",
 "action": "upper body, three-quarter view, from above, serious expression, frown, intense stare",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 79484
@@ -263,7 +263,7 @@
 {
 "cle": "p18b",
 "perso": "LEA",
-"action": "upper body, from side, looking to the side, gentle sad smile, soft eyes",
+"action": "upper body, looking to the side, face visible, gentle sad smile, soft eyes",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -272,8 +272,8 @@
 {
 "cle": "p20",
 "perso": "VICTOR",
-"action": "cowboy shot, from below, ashamed, crying, tears, head down, clenched teeth, head down, walking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"action": "cowboy shot, walking, head down, defeated, handcuffs, arrested",
+"decor": "in front of building entrance, night, red and blue police lights",
 "w": 768,
 "h": 1344,
 "graine": 20761
@@ -282,16 +282,16 @@
 "cle": "p21",
 "perso": "VICTOR",
 "action": "upper body, facing viewer, serious expression, frown, intense stare",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "night, red and blue police lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 32734
 },
 {
 "cle": "p22",
-"perso": "NADIA",
-"action": "upper body, three-quarter view, sad expression, teary eyes, looking down, hugging, arms around",
-"decor": "luxurious conference hall, purple stage lights, dark background",
+"perso": "",
+"action": "1boy and 1girl, young man with messy black hair, red scarf, burgundy coat, hugging mature woman with brown hair in a bun, light blue scrubs, mother and son, crying tears of relief, gentle smile, upper body",
+"decor": "night, red and blue police lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 82118
@@ -299,7 +299,7 @@
 {
 "cle": "p23",
 "perso": "NADIA",
-"action": "cowboy shot, from side, happy, bright smile, open mouth, open hand gesture, presenting",
+"action": "cowboy shot, facing viewer, happy, bright smile, open mouth, open hand gesture, presenting",
 "decor": "small apartment kitchen, indoors, warm evening light, window",
 "w": 768,
 "h": 1344,
@@ -334,9 +334,9 @@
 },
 {
 "cle": "p26",
-"perso": "RAYAN",
-"action": "upper body, three-quarter view, happy, bright smile, open mouth, reaching out hand",
-"decor": "small apartment kitchen, indoors, warm evening light, window",
+"perso": "",
+"action": "family portrait, young man with messy black hair, red scarf, burgundy coat in the middle, mature woman with brown hair in a bun, light blue scrubs, little girl with brown twintails, yellow hoodie, happy, laughing together, upper body",
+"decor": "small apartment kitchen, warm evening light",
 "w": 768,
 "h": 1344,
 "graine": 53837
@@ -344,7 +344,7 @@
 {
 "cle": "p26_2",
 "perso": "NADIA",
-"action": "cowboy shot, from side, happy, bright smile, open mouth, reaching out hand",
+"action": "cowboy shot, facing viewer, happy, bright smile, open mouth, reaching out hand",
 "decor": "small apartment kitchen, indoors, warm evening light, window",
 "w": 768,
 "h": 1344,
@@ -380,7 +380,7 @@
 {
 "cle": "p27",
 "perso": "YANIS",
-"action": "cowboy shot, from side, happy, bright smile, open mouth, hands in pockets",
+"action": "cowboy shot, facing viewer, happy, bright smile, open mouth, hands in pockets",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 768,
 "h": 1344,
@@ -416,7 +416,7 @@
 {
 "cle": "p30_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, worried expression, raised eyebrows, sweatdrop, hands in pockets",
+"action": "cowboy shot, facing viewer, worried expression, raised eyebrows, sweatdrop, hands in pockets",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -470,7 +470,7 @@
 {
 "cle": "p36_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, determined expression, sharp glare, intense eyes, hands in pockets",
+"action": "cowboy shot, facing viewer, determined expression, sharp glare, intense eyes, hands in pockets",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,

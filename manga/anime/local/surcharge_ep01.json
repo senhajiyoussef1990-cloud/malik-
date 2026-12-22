@@ -1,14 +1,94 @@
 {
-"p02":{"action":"cowboy shot, serious expression, frown, melancholic, hands in pockets, looking away, wind"},
-"p01":{"perso":"RAYAN","action":"from behind, back view, full body, standing at edge, wind, floating scarf, wide shot","decor":"city rooftop, huge orange sunset sky, city skyline, cherry blossom petals"},
-"p12":{"perso":"","action":"wide shot, no humans close, large audience from behind, silhouettes of crowd, man in grey suit with white hair on stage far away, spotlight","decor":"luxurious conference hall, purple stage lights, giant screen"},
-"p15":{"perso":"DURAND","action":"cowboy shot, standing up in the audience, excited, big smile, open mouth, arm raised, spotlight","decor":"conference hall seats, clapping crowd, purple stage lights"},
-"p16_c0":{"perso":"RAYAN","action":"extreme close-up of eyes, amazed, wide sparkling eyes, reflection of light","decor":"dark background","w":1216,"h":832},
-"p16_c1":{"perso":"","action":"many hands clapping, applause, close-up of hands, crowd","decor":"conference hall, dark purple light","w":1216,"h":832},
-"p16_c2":{"perso":"YANIS","action":"upper body, clapping hands, excited, big grin","decor":"conference hall seats, crowd","w":1216,"h":832},
-"p19_c0":{"perso":"RAYAN","action":"upper body, nervous, heavy sweating, looking down at table, trembling","decor":"conference hall, dark purple light","w":1216,"h":832},
-"p13":{"action":"cowboy shot, charming warm smile, holding microphone, talking, looking at viewer"},
-"p17b":{"decor":"sitting in audience, conference hall seats, blurry crowd behind, purple stage lights"},
-"p18":{"decor":"conference hall seats, blurry crowd behind, purple stage lights"},
-"p21b":{"action":"cowboy shot, shocked, wide eyes, panting, sweat, standing in front of empty abandoned shop"}
+"p02": {
+"action": "cowboy shot, serious expression, frown, melancholic, hands in pockets, looking away, wind"
+},
+"p01": {
+"perso": "RAYAN",
+"action": "from behind, back view, full body, standing at edge, wind, floating scarf, wide shot",
+"decor": "city rooftop, huge orange sunset sky, city skyline, cherry blossom petals"
+},
+"p12": {
+"perso": "",
+"action": "wide shot, stage seen from the audience, back of many heads, crowd silhouettes in foreground, one man in grey suit standing on stage, spotlight",
+"decor": "luxurious conference hall, purple stage lights, giant screen",
+"graine": 19
+},
+"p15": {
+"perso": "DURAND",
+"action": "cowboy shot, standing up in the audience, excited, big smile, open mouth, arm raised, spotlight",
+"decor": "conference hall seats, clapping crowd, purple stage lights"
+},
+"p16_c0": {
+"perso": "RAYAN",
+"action": "extreme close-up of eyes, amazed, wide sparkling eyes, reflection of light",
+"decor": "dark background",
+"w": 1216,
+"h": 832
+},
+"p16_c1": {
+"perso": "",
+"action": "many hands clapping, applause, close-up of hands, crowd",
+"decor": "conference hall, dark purple light",
+"w": 1216,
+"h": 832
+},
+"p16_c2": {
+"perso": "YANIS",
+"action": "upper body, clapping hands, excited, big grin",
+"decor": "conference hall seats, crowd",
+"w": 1216,
+"h": 832
+},
+"p19_c0": {
+"perso": "RAYAN",
+"action": "upper body, nervous, heavy sweating, looking down at table, trembling",
+"decor": "conference hall, dark purple light",
+"w": 1216,
+"h": 832
+},
+"p13": {
+"action": "cowboy shot, charming warm smile, holding microphone, talking, looking at viewer"
+},
+"p17b": {
+"decor": "sitting in audience, conference hall seats, blurry crowd behind, purple stage lights"
+},
+"p18": {
+"decor": "conference hall seats, blurry crowd behind, purple stage lights",
+"graine": 21,
+"action": "portrait, head and shoulders, facing viewer, urgent expression, shouting, open mouth"
+},
+"p21b": {
+"action": "cowboy shot, shocked, wide eyes, panting, sweat, standing in front of empty abandoned shop"
+},
+"p20d": {
+"graine": 11
+},
+"p23c": {
+"graine": 12,
+"action": "portrait, head and shoulders, facing viewer, crying, tears, sad expression"
+},
+"p17": {
+"graine": 13,
+"action": "portrait, head and shoulders, from below, sly smirk, narrowed eyes, sinister, talking"
+},
+"p14": {
+"graine": 14
+},
+"p19b": {
+"graine": 16,
+"action": "cowboy shot, facing viewer, happy, bright smile, arms up, cheering, confetti"
+},
+"p22": {
+"graine": 22,
+"action": "upper body, facing viewer, shocked, wide eyes, open mouth, holding smartphone",
+"decor": "small apartment kitchen, night, warm lamp light on face"
+},
+"p26": {
+"graine": 18,
+"action": "portrait, head and shoulders, facing viewer, looking at viewer, determined expression, sharp glare, glowing eyes, wind, moonlight on face"
+},
+"p11_2": {
+"graine": 20,
+"action": "upper body, facing viewer, skeptical, raised eyebrow, crossed arms"
+}
 }

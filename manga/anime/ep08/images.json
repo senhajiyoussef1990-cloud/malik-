@@ -3,7 +3,7 @@
 "cle": "r01_c0",
 "perso": "VICTOR",
 "action": "cowboy shot, charming warm smile, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 3781
@@ -137,7 +137,7 @@
 {
 "cle": "p08",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, determined expression, sharp glare, intense eyes, open hand gesture, presenting",
+"action": "cowboy shot, facing viewer, determined expression, sharp glare, intense eyes, open hand gesture, presenting",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 768,
 "h": 1344,
@@ -147,7 +147,7 @@
 "cle": "p08_2",
 "perso": "VICTOR",
 "action": "cowboy shot, from below, skeptical, raised eyebrow, frown, crossed arms",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 768,
 "h": 1344,
 "graine": 14078
@@ -156,7 +156,7 @@
 "cle": "p09",
 "perso": "VICTOR",
 "action": "portrait, head and shoulders, three-quarter view, skeptical, raised eyebrow, frown",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 91509
@@ -173,7 +173,7 @@
 {
 "cle": "p10b",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, determined expression, sharp glare, intense eyes",
+"action": "upper body, looking to the side, face visible, determined expression, sharp glare, intense eyes",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -191,8 +191,8 @@
 {
 "cle": "p12",
 "perso": "VICTOR",
-"action": "upper body, from side, looking to the side, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"action": "upper body, looking to the side, face visible, sly smirk, narrowed eyes, sinister, talking",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 81464
@@ -201,7 +201,7 @@
 "cle": "p12b",
 "perso": "VICTOR",
 "action": "portrait, head and shoulders, facing viewer, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 57954
@@ -209,7 +209,7 @@
 {
 "cle": "p12c",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"action": "upper body, looking to the side, face visible, calm expression, closed mouth",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
@@ -245,7 +245,7 @@
 {
 "cle": "p16",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, determined expression, sharp glare, intense eyes",
+"action": "upper body, looking to the side, face visible, determined expression, sharp glare, intense eyes",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
@@ -254,7 +254,7 @@
 {
 "cle": "p16b",
 "perso": "YANIS",
-"action": "upper body, from side, looking to the side, skeptical, raised eyebrow, frown",
+"action": "upper body, looking to the side, face visible, skeptical, raised eyebrow, frown",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
@@ -263,7 +263,7 @@
 {
 "cle": "p17",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, serious expression, frown, intense stare",
+"action": "upper body, looking to the side, face visible, serious expression, frown, intense stare",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
@@ -317,7 +317,7 @@
 {
 "cle": "p22",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, sly smirk, narrowed eyes, sinister, talking",
+"action": "upper body, looking to the side, face visible, sly smirk, narrowed eyes, sinister, talking",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
@@ -326,7 +326,7 @@
 {
 "cle": "p23",
 "perso": "YANIS",
-"action": "cowboy shot, from side, gentle sad smile, soft eyes, open hand gesture, presenting",
+"action": "cowboy shot, facing viewer, gentle sad smile, soft eyes, open hand gesture, presenting",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 768,
 "h": 1344,
@@ -381,7 +381,7 @@
 "cle": "p29",
 "perso": "VICTOR",
 "action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 92805
@@ -389,8 +389,8 @@
 {
 "cle": "p30",
 "perso": "VICTOR",
-"action": "upper body, from side, looking to the side, charming warm smile, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights, blurry background",
+"action": "upper body, looking to the side, face visible, charming warm smile, talking",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights, blurry background",
 "w": 768,
 "h": 1344,
 "graine": 28342

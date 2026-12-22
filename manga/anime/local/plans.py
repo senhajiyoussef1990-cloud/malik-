@@ -8,7 +8,7 @@ DECOR={
 'seminaire':'luxurious conference hall, purple stage lights, dark background','pont':'under a concrete bridge, riverside, pillars, dusk',
 'college':'in front of a school building, school gate, daytime'}
 DECOR['cuisineSol']=DECOR['cuisine'];DECOR['cuisineNuitSol']=DECOR['cuisineNuit']
-SCENE='standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights'
+SCENE='standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights'
 SALLE='sitting in audience, conference hall seats, blurry crowd behind, purple stage lights'
 EXPR={'neutre':'calm expression, closed mouth','sombre':'serious expression, frown, intense stare','fatigue':'exhausted, tired eyes, faint sad smile','inquiet':'worried expression, raised eyebrows, sweatdrop',
 'sourireTriste':'gentle sad smile, soft eyes','joie':'happy, bright smile, open mouth','triste':'sad expression, teary eyes, looking down','sceptique':'skeptical, raised eyebrow, frown',
@@ -17,8 +17,8 @@ EXPR={'neutre':'calm expression, closed mouth','sombre':'serious expression, fro
 POSE={'mainsPoches':'hands in pockets','teteBasse':'head down','regardeTel':'holding smartphone, looking at phone','brasOuverts':'spread arms','brasCroises':'crossed arms','presente':'open hand gesture, presenting','brasLeves':'arms up, cheering',
 'mainsBouche':'hands over own mouth','genoux':'kneeling on floor','accroupie':'squatting','signe':'writing with a pen, paper','sursaut':'startled, stepping back','indexLeve':'index finger raised','mainsHanches':'hands on own hips','poingLeve':'raised fist',
 'poingsSerres':'clenched fists','recule':'stepping back','saute':'jumping','telephone':'talking on phone, phone to ear','course':'running','pointe':'pointing at viewer','marche':'walking'}
-CAD_GROS=['portrait, head and shoulders, facing viewer','portrait, head and shoulders, three-quarter view','upper body, from side, looking to the side','upper body, facing viewer','portrait, head and shoulders, from below','upper body, three-quarter view, from above']
-CAD_SCENE=['cowboy shot','upper body, three-quarter view','cowboy shot, from side','cowboy shot, from below']
+CAD_GROS=['portrait, head and shoulders, facing viewer','portrait, head and shoulders, three-quarter view','upper body, looking to the side, face visible','upper body, facing viewer','portrait, head and shoulders, from below','upper body, three-quarter view, from above']
+CAD_SCENE=['cowboy shot','upper body, three-quarter view','cowboy shot, facing viewer','cowboy shot, from below']
 h=lambda s:int(hashlib.md5(s.encode()).hexdigest()[:6],16)
 der=lambda e:e if isinstance(e,str) else e[-1][1]
 def pose(a):

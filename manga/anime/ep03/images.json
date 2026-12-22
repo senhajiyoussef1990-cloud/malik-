@@ -30,7 +30,7 @@
 "cle": "r02_c0",
 "perso": "VICTOR",
 "action": "cowboy shot, charming warm smile, talking, reaching out hand",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1024,
 "h": 1024,
 "graine": 88215
@@ -110,7 +110,7 @@
 {
 "cle": "p08",
 "perso": "LEA",
-"action": "upper body, from side, looking to the side, serious expression, frown, intense stare",
+"action": "upper body, looking to the side, face visible, serious expression, frown, intense stare",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -120,7 +120,7 @@
 "cle": "p09_c0",
 "perso": "VICTOR",
 "action": "cowboy shot, charming warm smile, talking, open hand gesture, presenting",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 24097
@@ -129,7 +129,7 @@
 "cle": "p09_c1",
 "perso": "VICTOR",
 "action": "upper body, charming warm smile, talking, reaching out hand",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 47082
@@ -138,7 +138,7 @@
 "cle": "p09_c2",
 "perso": "VICTOR",
 "action": "portrait, face, sly smirk, narrowed eyes, sinister, talking",
-"decor": "standing on stage, spotlight, giant screen, luxurious conference hall, purple stage lights",
+"decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 1216,
 "h": 832,
 "graine": 22179
@@ -146,7 +146,7 @@
 {
 "cle": "p10",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, shocked, wide eyes, open mouth, pale face",
+"action": "upper body, looking to the side, face visible, shocked, wide eyes, open mouth, pale face",
 "decor": "under a concrete bridge, riverside, pillars, dusk, blurry background",
 "w": 768,
 "h": 1344,
@@ -164,7 +164,7 @@
 {
 "cle": "p11b_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, skeptical, raised eyebrow, frown, crossed arms",
+"action": "cowboy shot, facing viewer, skeptical, raised eyebrow, frown, crossed arms",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
 "w": 768,
 "h": 1344,
@@ -218,7 +218,7 @@
 {
 "cle": "p11f_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, exhausted, tired eyes, faint sad smile, holding smartphone, looking at phone",
+"action": "cowboy shot, facing viewer, exhausted, tired eyes, faint sad smile, holding smartphone, looking at phone",
 "decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight",
 "w": 768,
 "h": 1344,
@@ -236,7 +236,7 @@
 {
 "cle": "p11h",
 "perso": "INES",
-"action": "upper body, from side, looking to the side, skeptical, raised eyebrow, frown",
+"action": "upper body, looking to the side, face visible, skeptical, raised eyebrow, frown",
 "decor": "small apartment kitchen, indoors, night, dark, dim blue moonlight, blurry background",
 "w": 768,
 "h": 1344,
@@ -245,7 +245,7 @@
 {
 "cle": "p12",
 "perso": "YANIS",
-"action": "cowboy shot, from side, exhausted, tired eyes, faint sad smile, hands in pockets",
+"action": "cowboy shot, facing viewer, exhausted, tired eyes, faint sad smile, hands in pockets",
 "decor": "european city street, buildings, golden hour",
 "w": 768,
 "h": 1344,
@@ -281,7 +281,7 @@
 {
 "cle": "p13c_2",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, gentle sad smile, soft eyes, hands in pockets",
+"action": "cowboy shot, facing viewer, gentle sad smile, soft eyes, hands in pockets",
 "decor": "european city street, buildings, golden hour",
 "w": 768,
 "h": 1344,
@@ -308,7 +308,7 @@
 {
 "cle": "p15",
 "perso": "RAYAN",
-"action": "cowboy shot, from side, calm expression, closed mouth, hands in pockets",
+"action": "cowboy shot, facing viewer, calm expression, closed mouth, hands in pockets",
 "decor": "european city street, buildings, golden hour",
 "w": 768,
 "h": 1344,
@@ -326,7 +326,7 @@
 {
 "cle": "p16b",
 "perso": "RAYAN",
-"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"action": "upper body, looking to the side, face visible, calm expression, closed mouth",
 "decor": "european city street, buildings, golden hour, blurry background",
 "w": 768,
 "h": 1344,
@@ -407,7 +407,7 @@
 {
 "cle": "p23",
 "perso": "INES",
-"action": "cowboy shot, from side, calm expression, closed mouth, pointing at viewer",
+"action": "cowboy shot, facing viewer, calm expression, closed mouth, pointing at viewer",
 "decor": "in front of a school building, school gate, daytime",
 "w": 768,
 "h": 1344,
@@ -461,7 +461,7 @@
 {
 "cle": "p26",
 "perso": "INES",
-"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"action": "upper body, looking to the side, face visible, calm expression, closed mouth",
 "decor": "in front of a school building, school gate, daytime, blurry background",
 "w": 768,
 "h": 1344,
@@ -470,7 +470,7 @@
 {
 "cle": "p26b",
 "perso": "INES",
-"action": "upper body, from side, looking to the side, calm expression, closed mouth",
+"action": "upper body, looking to the side, face visible, calm expression, closed mouth",
 "decor": "in front of a school building, school gate, daytime, blurry background",
 "w": 768,
 "h": 1344,
