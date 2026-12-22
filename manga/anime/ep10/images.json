@@ -65,11 +65,11 @@
 {
 "cle": "p02",
 "perso": "RAYAN",
-"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare, plain dark red coat",
+"action": "portrait, head and shoulders, facing viewer, centered, determined expression, sharp glare, intense eyes, closed mouth, full face visible, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 25739
+"graine": 1022
 },
 {
 "cle": "p03",
@@ -231,11 +231,11 @@
 {
 "cle": "p14",
 "perso": "LEA",
-"action": "upper body, three-quarter view, from above, sly smirk, narrowed eyes, sinister, talking",
+"action": "upper body, facing viewer, sly smirk, narrowed eyes, closed mouth, face visible, bright light on face",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 1124
+"graine": 1041
 },
 {
 "cle": "p15",
@@ -276,11 +276,11 @@
 {
 "cle": "p18",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, three-quarter view, determined expression, sharp glare, intense eyes, plain dark red coat",
+"action": "portrait, head and shoulders, facing viewer, centered, determined expression, sharp glare, intense eyes, closed mouth, full face visible, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 91282
+"graine": 1021
 },
 {
 "cle": "p18b",
@@ -294,11 +294,11 @@
 {
 "cle": "p20",
 "perso": "VICTOR",
-"action": "cowboy shot, walking, head down, defeated, handcuffs, arrested",
+"action": "cowboy shot, facing viewer, head down, defeated, hands together in front, handcuffs, chain, metal cuffs on wrists, arrested",
 "decor": "in front of building entrance, night, red and blue police lights",
 "w": 768,
 "h": 1344,
-"graine": 20761
+"graine": 1062
 },
 {
 "cle": "p21",
@@ -312,19 +312,19 @@
 {
 "cle": "p22",
 "perso": "",
-"action": "1boy, 1girl, side by side, close together, tears, relief, black hair, brown eyes, red scarf, plain dark red coat, brown hair, brown eyes, light blue v-neck shirt, plain clothes",
+"action": "1boy, 1girl, side by side, upper body, crying, tears streaming down face, relieved smile, black hair, brown eyes, red scarf, plain dark red coat, brown hair, hair bun, light blue v-neck shirt, plain clothes",
 "decor": "night, red and blue police lights, blurry background",
 "w": 896,
 "h": 1152,
-"graine": 82118,
+"graine": 1003,
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, crying tears of joy, gentle smile, looking to the side"
+"portrait, facing viewer, crying, teary eyes, tears on cheeks, gentle smile, closed mouth"
 ],
 [
 "NADIA",
-"upper body, facing viewer, crying tears of joy, relieved, looking to the side"
+"portrait, facing viewer, crying, teary eyes, tears on cheeks, relieved gentle smile, closed mouth, hair bun"
 ]
 ],
 "force": 0.34
@@ -406,11 +406,11 @@
 {
 "cle": "p26b",
 "perso": "NADIA",
-"action": "upper body, three-quarter view, from above, gentle sad smile, soft eyes",
+"action": "upper body, facing viewer, gentle smile, soft eyes, closed mouth, tan skin, loose clothes",
 "decor": "small apartment kitchen, indoors, warm evening light, window, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 33151
+"graine": 1051
 },
 {
 "cle": "p26c",
@@ -424,19 +424,19 @@
 {
 "cle": "p27",
 "perso": "",
-"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie",
+"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie, happy, grin, closed mouth",
 "decor": "city rooftop, orange sunset sky, city skyline",
 "w": 896,
 "h": 1152,
-"graine": 48864,
+"graine": 1012,
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, laughing, happy"
+"upper body, facing viewer, happy smile, closed mouth"
 ],
 [
 "YANIS",
-"upper body, facing viewer, laughing, big grin"
+"upper body, facing viewer, happy grin, plain solid black hat, orange hair"
 ]
 ],
 "force": 0.34

@@ -20,30 +20,31 @@
 },
 "p20": {
 "perso": "VICTOR",
-"action": "cowboy shot, walking, head down, defeated, handcuffs, arrested",
-"decor": "in front of building entrance, night, red and blue police lights"
+"action": "cowboy shot, facing viewer, head down, defeated, hands together in front, handcuffs, chain, metal cuffs on wrists, arrested",
+"decor": "in front of building entrance, night, red and blue police lights",
+"graine": 1062
 },
 "p21": {
 "decor": "night, red and blue police lights, blurry background"
 },
 "p22": {
 "perso": "",
-"action": "1boy, 1girl, side by side, close together, tears, relief, black hair, brown eyes, red scarf, plain dark red coat, brown hair, brown eyes, light blue v-neck shirt, plain clothes",
+"action": "1boy, 1girl, side by side, upper body, crying, tears streaming down face, relieved smile, black hair, brown eyes, red scarf, plain dark red coat, brown hair, hair bun, light blue v-neck shirt, plain clothes",
 "decor": "night, red and blue police lights, blurry background",
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, crying tears of joy, gentle smile, looking to the side"
+"portrait, facing viewer, crying, teary eyes, tears on cheeks, gentle smile, closed mouth"
 ],
 [
 "NADIA",
-"upper body, facing viewer, crying tears of joy, relieved, looking to the side"
+"portrait, facing viewer, crying, teary eyes, tears on cheeks, relieved gentle smile, closed mouth, hair bun"
 ]
 ],
 "w": 896,
 "h": 1152,
 "force": 0.34,
-"graine": 82118
+"graine": 1003
 },
 "p26": {
 "perso": "",
@@ -87,18 +88,18 @@
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, laughing, happy"
+"upper body, facing viewer, happy smile, closed mouth"
 ],
 [
 "YANIS",
-"upper body, facing viewer, laughing, big grin"
+"upper body, facing viewer, happy grin, plain solid black hat, orange hair"
 ]
 ],
-"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie",
+"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie, happy, grin, closed mouth",
 "w": 896,
 "h": 1152,
 "force": 0.34,
-"graine": 48864
+"graine": 1012
 },
 "p15": {
 "action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, closed mouth, goatee, chin beard, clean-shaven upper lip, plain black suit jacket, full face visible, bright even front lighting on face, no shadow on face",
@@ -117,8 +118,8 @@
 "graine": 17036
 },
 "p02": {
-"action": "upper body, three-quarter view, from above, serious expression, frown, intense stare, plain dark red coat",
-"graine": 25739
+"action": "portrait, head and shoulders, facing viewer, centered, determined expression, sharp glare, intense eyes, closed mouth, full face visible, plain dark red coat",
+"graine": 1022
 },
 "p03": {
 "action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, talking, plain solid black cap",
@@ -161,8 +162,8 @@
 "graine": 21372
 },
 "p18": {
-"action": "portrait, head and shoulders, three-quarter view, determined expression, sharp glare, intense eyes, plain dark red coat",
-"graine": 91282
+"action": "portrait, head and shoulders, facing viewer, centered, determined expression, sharp glare, intense eyes, closed mouth, full face visible, plain dark red coat",
+"graine": 1021
 },
 "p23_2": {
 "action": "cowboy shot, from below, happy, bright smile, open mouth, hands in pockets, plain dark red coat",
@@ -199,5 +200,13 @@
 "p37": {
 "action": "upper body, facing viewer, determined expression, sharp glare, intense eyes, plain dark red coat",
 "graine": 55055
+},
+"p14": {
+"action": "upper body, facing viewer, sly smirk, narrowed eyes, closed mouth, face visible, bright light on face",
+"graine": 1041
+},
+"p26b": {
+"action": "upper body, facing viewer, gentle smile, soft eyes, closed mouth, tan skin, loose clothes",
+"graine": 1051
 }
 }
