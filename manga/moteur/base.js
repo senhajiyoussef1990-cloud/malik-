@@ -87,15 +87,16 @@ function pluieLumiere(c, t, n, seed, col) { // poussière / bokeh
   c.restore();
 }
 // texte multiligne centré, renvoie la hauteur
+const colle = s => String(s).replace(/ ([!?:;»€%])/g, '\u00a0$1').replace(/« /g, '«\u00a0');   // ponctuation française : jamais seule en début de ligne
 function texteBloc(c, txt, x, y, largeurMax, taille, interligne = 1.25) {
-  const mots = txt.split(' '), lignes = []; let l = '';
+  const mots = colle(txt).split(' '), lignes = []; let l = '';
   for (const m of mots) { const e = l ? l + ' ' + m : m; if (c.measureText(e).width > largeurMax && l) { lignes.push(l); l = m; } else l = e; }
   if (l) lignes.push(l);
   lignes.forEach((li, i) => { const yy = y + i * taille * interligne; if (c.lineWidth > 0 && c.__contour) c.strokeText(li, x, yy); c.fillText(li, x, yy); });
   return lignes.length * taille * interligne;
 }
 function decoupeLignes(c, txt, largeurMax) {
-  const mots = txt.split(' '), lignes = []; let l = '';
+  const mots = colle(txt).split(' '), lignes = []; let l = '';
   for (const m of mots) { const e = l ? l + ' ' + m : m; if (c.measureText(e).width > largeurMax && l) { lignes.push(l); l = m; } else l = e; }
   if (l) lignes.push(l); return lignes;
 }
