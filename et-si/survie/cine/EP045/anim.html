@@ -1,7 +1,7 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:M;src:url("../../../moteur/fonts/Montserrat[wght].ttf");font-weight:100 900}html,body{margin:0;background:#000}</style>
 </head><body><canvas id="c"></canvas>
-<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script>
+<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script>
 <script>
 /* EP045 — « Et si tes doigts commençaient à geler ? » — Texte repris mot pour mot de kits-90s-lot-12.json (EP039), placé en épisode 45 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 2 phrase(s) avant la conclusion pour dépasser 1 minute. */
 /* STYLE3 OUTILS3 */
@@ -31,7 +31,7 @@ plans3([[0,mains({k:1,cam:[{x:560,y:900,z:1.1},{x:560,y:860,z:1.22}],sur:(c,t)=>
  tags([['C’EST UN AVERTISSEMENT','alerte',K('avertissement',1.6,-.2),K('protege',3.9)],['PROTÈGE-TOI DU FROID','oui',K('protege',3.9,.05)]])),
 // 4. exposition prolongée
 plans3([[0,plan3({fond:'hiver',lum:'aube',voile:'rgba(30,50,110,.3)',cam:[{z:1},{x:540,y:1000,z:1.07}],persos:[(t)=>HI(540,230,850,{turn:-.2,ex:'inquiet',tilt:.03*Math.sin(t*20),R:{to:[.35,.75],hand:'rest',ang:-2.6,teinte:GEL},L:{to:[-.35,.9],hand:'rest',ang:-.6,teinte:GEL}})],devant:neige3(120,1.6)})],
- [K('tissus',2.3,-.5),mains({k:1,sur:(c,t)=>{const k=clamp(t/1.6);for(const x of [330,770]){c.fillStyle=rg(c,x,760,30,300,[[0,`rgba(60,70,150,${.5*k})`],[1,'rgba(60,70,150,0)']]);c.fillRect(x-300,460,600,600);}}})]],
+ [K('tissus',2.3,-.5),mains({k:1,sur:(c,t)=>{const k=clamp(t/1.6);for(const x of [330,770]){c.fillStyle=rg(c,x,1010,30,260,[[0,`rgba(60,70,150,${.5*k})`],[1,'rgba(60,70,150,0)']]);c.fillRect(x-300,710,600,600);}}})]],
  tags([['EXPOSITION PROLONGÉE','info',.2,K('tissus',2.3,-.5)],['PARFOIS EN PROFONDEUR','alerte',K('parfois',3.0,-.2)]])),
 // 5. cloques : urgences
 plans3([[0,mains({k:.35,cloques:CL,cloques2:CL2,fond:'refuge',cam:[{x:540,y:880,z:1.05},{x:540,y:820,z:1.2}]})],
@@ -48,7 +48,7 @@ plans3([[0,plan3({fond:'refuge',flou:4,lum:'chaud',cam:[{z:1},{x:540,y:1020,z:1.
 // 8. pas de sèche-cheveux ni de radiateur soufflant
 plans3([[0,gros({fond:'refuge',flou:13,lum:J,marque:'non',mx:800,my:560,tm:.5,cam:[{z:1},{z:1.08}]},(c,t)=>seche3(c,620,900,1.5,.05,TNOW))],
  [K('radiateur',1.8,-.2),gros({fond:'refuge',flou:13,lum:J,marque:'non',mx:830,my:640,tm:.35,cam:[{z:1},{z:1.08}]},(c,t)=>radiateur3(c,540,1010,1.45,TNOW))],
- [K('aggraver',3.4,-.2),mains({k:.2,fond:'refuge',cloques:CL,cloques2:CL2,sur:(c,t)=>{for(const x of [330,770]){c.fillStyle=rg(c,x,760,20,260,[[0,`rgba(230,50,30,${.35+.2*Math.sin(t*6)})`],[1,'rgba(230,50,30,0)']]);c.fillRect(x-280,480,560,560);}}})]],
+ [K('aggraver',3.4,-.2),mains({k:.2,fond:'refuge',cloques:CL,cloques2:CL2,sur:(c,t)=>{for(const x of [330,770]){c.fillStyle=rg(c,x,1010,20,240,[[0,`rgba(230,50,30,${.35+.2*Math.sin(t*6)})`],[1,'rgba(230,50,30,0)']]);c.fillRect(x-280,730,560,560);}}})]],
  tags([['ÉVITE LES SOURCES DE CHALEUR','non',.25,K('aggraver',3.4,-.2)],['ELLES AGGRAVENT LES LÉSIONS','alerte',K('aggraver',3.4,-.1)]])),
 // 9. protéger d'un nouveau gel
 plans3([[0,plan3({fond:'refuge',flou:4,lum:'chaud',cam:[{z:1},{x:540,y:1000,z:1.06}],persos:[(t)=>HI(500,380,680,{turn:.15,ex:'sourire',gaze:[.2,.8],R:{to:[.62,.85],hand:'open',ang:-1.2},L:{to:[-.62,.85],hand:'open',ang:-1.94}})]})],

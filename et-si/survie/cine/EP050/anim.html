@@ -1,72 +1,71 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:M;src:url("../../../moteur/fonts/Montserrat[wght].ttf");font-weight:100 900}html,body{margin:0;background:#000}</style>
 </head><body><canvas id="c"></canvas>
-<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script>
+<script src="../cine.js"></script><script src="../perso.js"></script><script src="../commun.js"></script><script src="../decors.js"></script><script src="../perso3.js"></script><script src="../style3.js"></script><script src="../outils3.js"></script><script src="../objets3.js"></script><script src="../route3.js"></script>
 <script>
 /* EP050 — « Et si la route devenait verglacée ? » — Texte repris mot pour mot de kits-90s-lot-14.json (EP046), placé en épisode 50 ; fin de la série « … pour plus de conseils ». Ajout du 7/12/2026 : 3 phrase(s) avant la conclusion pour dépasser 1 minute. */
-CONTOUR=6;MAIN=1.45;SIG_Y=1300;
+/* STYLE3 OUTILS3 */
 ['glace','verglas','brusques','brutaux','contrôle'].forEach(w=>RED_W.add(w));
 ['modère','distance','prépare','reporter'].forEach(w=>GREEN_W.add(w));
-function vue(c,t,o,cam){const [B]=vueConducteur(t,o);show(c,B,cam||{x:WB/2,y:H/2,z:1});grade(c,t);}
-
-// ---- bibliothèque route, style 2 ----
-const VICT2={...PERSOS.ami,shirt:[70,120,180],shirtD:[34,64,108]};
-const VOL_N=(x,y,U)=>({to:[x+230,1370],hand:'grip',ang:-0.4}),VOL_F=(x,y,U)=>({to:[x-230,1370],hand:'grip',ang:Math.PI+0.4,bend:-1});
-const BOUTON=(x,y,U)=>({to:[x+330,1250],hand:'point',ang:-0.2});
-// conducteur vu de face à travers le pare-brise. o : g/gF (geste), a (0..1), ex, look, tilt, tenir, parle, nuit, gris, pluie, brouillard, essuie, arret, givre, passager (who), pAtt
-function cock2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');const nuit=o.nuit,ci=nuit?['#0a0e18','#141a26']:o.gris||o.pluie||o.brouillard?['#56606c','#8a949e']:['#78b8e8','#d4ecf8'];
-  b.fillStyle=lg(b,0,0,0,H,[[0,ci[0]],[1,ci[1]]]);b.fillRect(0,0,WB,H);
-  b.fillStyle=nuit?'#1c212c':'#3a404c';b.fillRect(200,560,1100,1000);
-  const x=o.x??620,U=150,a=o.a??1;
-  // siège conducteur + passager
-  b.fillStyle=nuit?'#262c38':'#2a303c';b.beginPath();b.roundRect(x-150,700,300,760,50);b.roundRect(1060,700,300,760,50);b.fill();
-  if(o.passager){heros2(b,T,1210,0,{U:130,sol:1450+4.5*130,ombre:false,who:o.passager,look:o.pLook??-0.6,ex:o.pEx||{eye:0.85,brow:0.2,mouth:0.2},near:o.pNear,far:o.pFar||(()=>({to:[1210-0.4*130,1430],hand:'rest',bend:-1}))});
-    if(o.pAtt){b.strokeStyle='#15171b';b.lineWidth=26;b.lineCap='round';b.beginPath();b.moveTo(1290,1040);b.lineTo(1150,1400);b.stroke();}}
-  const gN=o.g?geste2(o.g):null,gF=o.gF?geste2(o.gF):null;
-  const ex=typeof o.ex==='string'?EX2[o.ex]:(o.ex||{eye:0.85,brow:0.2,mouth:0.1});
-  const P=heros2(b,T,x,0,{U,sol:1450+4.5*U,ombre:false,who:o.who,tilt:o.tilt||0,look:o.look??0,leanF:o.leanF||0,ex:o.parle?{...ex,mouth:0.3+0.25*Math.sin(T*9)}:ex,tr:o.tr||0,
-    near:gN?(xx,y,UU)=>mix2(VOL_N(xx,y,UU),gN(xx,y,UU),a):VOL_N,far:gF?(xx,y,UU)=>mix2(VOL_F(xx,y,UU),gF(xx,y,UU),a):VOL_F,tenir:o.tenir&&a>0.5?o.tenir:null});
-  if(o.att!==false){b.strokeStyle='#15171b';b.lineWidth=30;b.lineCap='round';b.beginPath();b.moveTo(x+110,P.yNeck+40);b.lineTo(x-90,1420);b.stroke();}
-  const rot=o.volant||0;b.save();b.translate(x,1430);b.rotate(rot);b.strokeStyle='#0c0d10';b.lineWidth=34;b.beginPath();b.ellipse(0,0,270,90,0,0,TAU);b.stroke();b.restore();b.fillStyle='#0c0d10';b.fillRect(x-30,1430,60,200);
-  b.fillStyle=lg(b,0,1460,0,H,[[0,'#23262c'],[1,'#0d0f12']]);b.fillRect(0,1460,WB,H-1460);
-  if(!o.arret){b.save();b.globalCompositeOperation='lighter';for(let i=0;i<4;i++){const ph=(T*0.6+i/4)%1;b.fillStyle=`rgba(255,240,200,${0.07*(1-ph)})`;b.fillRect(200+ph*1100,400,60,1060);}b.restore();}
-  if(o.givre){b.fillStyle=`rgba(225,238,248,${0.85*o.givre})`;b.fillRect(190,330,WB-380,1130);}
-  if(o.pluie){b.save();for(let i=0;i<160;i++){const r=mulberry(i*5+2);const px=200+r()*1120,py=340+((r()*1120+T*(80+r()*200))%1120);b.fillStyle='rgba(210,225,240,0.45)';b.beginPath();b.ellipse(px,py,4+r()*5,7+r()*10,0,0,TAU);b.fill();}b.restore();b.fillStyle='rgba(90,105,125,0.25)';b.fillRect(190,330,WB-380,1130);}
-  if(o.brouillard){b.fillStyle=`rgba(215,220,226,${0.45*o.brouillard})`;b.fillRect(0,0,WB,H);}
-  if(o.essuie){const ang=-0.2-1.2*Math.abs(Math.sin(T*2.4));for(const px of [420,900]){b.save();b.translate(px,1460);b.rotate(ang);b.fillStyle='#0b0c0e';b.fillRect(0,-8,520,16);b.restore();}}
-  b.fillStyle='#05070a';b.fillRect(0,0,WB,330);b.fillRect(0,0,190,H);b.fillRect(WB-190,0,190,H);
-  ambiance(b,[{x:760,y:900,r:1100,c:nuit?'rgba(170,190,240,0.8)':'rgba(255,245,225,0.9)'},LAMPE(760,1500,0.6,800)],nuit?'#6a7288':'#9aa2b0');return [B,b];}
-// scène cockpit pilotée par données : o.ck = options cock2 (+ at:[cle,def] pour le geste) ; reste = options sc2 (tags, bul, big, cible, croix, cam…)
-function scC(o){const ck0=typeof o.ck==='function'?{}:(o.ck||{});return sc2(Object.assign({sans:true,x:ck0.x??620,yNeck:940,U:150,cam:{x:760,y:1120,z:1.5},
-  env:T=>{const ck=typeof o.ck==='function'?o.ck(T):(o.ck||{});const a=ck.at?ease(clamp((T-(C(ck.at[0],ck.at[1])-0.5))/0.5)):1;return cock2(T,{...ck,a});}},o));}
-// vue conducteur (route devant)
-function scP(o){return sc2(Object.assign({sans:true,x:760,yNeck:900,cam:{x:WB/2,y:H/2,z:1},env:T=>vueConducteur(T,typeof o.v==='function'?o.v(T):(o.v||{}))},o));}
-// vue de côté : autoroute + voiture + conducteur visible
-function cote2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');autorouteCote(b,T,{vitesse:o.v??900});
-  if(o.trafic)voiture(b,(T*900)%(WB+800)-400,1230,0.7,'#8a8e94',{});const cx=o.cx??760,cy=o.cy??1530;
-  voiture(b,cx,cy,0.95,o.col||'#3c8fd0',{warning:o.warn,T,phares:o.phares});dansVoiture(b,T,cx,cy,0.95,{ex:o.ex,look:o.look});
-  if(o.post)o.post(b,T);ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');return [B,b];}
-function scS(o){return sc2(Object.assign({sans:true,x:760,yNeck:1300,cam:{x:760,y:1380,z:1.3},env:T=>cote2(T,typeof o.cv==='function'?o.cv(T):(o.cv||{}))},o));}
-// garage / allée : voiture garée, personnage debout à côté
-function garage2(T,o={}){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'jardin',T,{fleurs:false});b.fillStyle='#8a8e94';b.fillRect(0,1500,WB,420);
-  voiture(b,o.cx??1000,1500,1.1,o.col||'#3c8fd0',{flip:o.flip});if(o.post)o.post(b,T);return [B,b];}
-const JOUR2=b=>ambiance(b,[{x:1200,y:200,r:1900,c:'rgba(255,240,210,0.55)'}],'#c8c8cc');
-
-function salon2(T){const B=buf('w',WB,H),b=B.getContext('2d');decor(b,'salon',T,{nuit:false});return [B,b];}const SAL=b=>ambiance(b,[LAMPE(700,300,1.1)],'#8a8e96');
-function hiverAllee(T){const [B,b]=garage2(T,{});b.fillStyle='rgba(235,242,250,0.55)';b.fillRect(0,0,WB,1500);return [B,b];}
+fonds3(['route','salon','hiver']);
+const G='verglas',auto=(x,z,col,o={})=>({x,z:typeof z==='function'?z:()=>z,d:(c,X,y,s)=>autoAr3(c,X,y,s,col,o)});
+const HI=(o={})=>({who:'hiver',x:540,u:350,haut:575,...o});
+// plaque de glace en gros plan sur le bitume
+const glaceGros=(k=1)=>(c,t)=>{const P=new Path2D();P.moveTo(130,900);P.bezierCurveTo(230,700,480,740,620,700);P.bezierCurveTo(860,650,1010,820,960,980);P.bezierCurveTo(920,1160,680,1140,520,1190);P.bezierCurveTo(330,1230,60,1120,130,900);c.save();c.globalAlpha=k;forme(c,P,lg(c,0,680,0,1200,[[0,'#eaf7ff'],[1,'#a9d4ee']]),'rgba(255,255,255,.95)',14);c.save();c.clip(P);c.strokeStyle='rgba(90,150,195,.65)';c.lineWidth=7;c.lineCap='round';for(const L of [[[300,860],[430,900],[520,1010],[640,1040]],[[430,900],[560,850],[700,870],[830,800]],[[520,1010],[430,1090]],[[700,870],[760,980],[880,1010]]]){c.beginPath();L.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.stroke();}c.fillStyle='rgba(255,255,255,.7)';const x=-300+((TNOW*420)%2200);c.beginPath();c.moveTo(x,600);c.lineTo(x+90,600);c.lineTo(x-120,1300);c.lineTo(x-210,1300);c.fill();c.restore();c.restore();};
+const bitume=(c,t)=>{c.fillStyle=lg(c,0,0,0,1920,[[0,'#6d7a90'],[1,'#3d4558']]);c.fillRect(-200,-200,1500,2400);for(let i=0;i<260;i++){const r=mulberry(i+9);c.fillStyle=r()<.5?'rgba(255,255,255,.09)':'rgba(10,14,28,.16)';c.beginPath();c.arc(r()*1400-150,r()*2100-80,3+r()*9,0,TAU);c.fill();}c.fillStyle='rgba(240,246,252,.9)';c.save();c.translate(870,900);c.rotate(.12);c.fillRect(60,-1300,90,2600);c.restore();};
+// pont vu de profil
+const pont=(c,t,Y,E,d,D)=>{};
 const SCENES=[
-scC({hook:['la route','devenait verglacée ?'],ck:{ex:'inquiet',gris:true},cam:{x:760,y:1080,z:1.35}}),
-scP({v:{hiver:true,verglas:true,kmh:80},tags:[['LA ROUTE SEMBLE HUMIDE','sombre','humide',0.6],['C’EST PEUT-ÊTRE DE LA GLACE','rouge','glace',2.6]]}),
-scP({v:{hiver:true,verglas:true,pont:true,kmh:80},bul:[['verglasIco','','ponts','ponts',0.6],['arbreIco','','zones ombragées','ombrages',1.6]],tags:[['ATTENTION PARTICULIÈRE','rouge','ponts',0.4]]}),
-scP({v:T=>{const k=ease(seg(T,C('modere',0.2),C('modere',0.2)+2.4));return {hiver:true,verglas:true,kmh:Math.round(lerp(90,50,k)),vitesse:lerp(1.4,0.7,k)};},cam:{x:WB/2,y:1100,z:1.1},tags:[['MODÈRE TON ALLURE','vert','modere',0.2],['AVANT CES ZONES','vert','modere',1.4]]}),
-scP({v:T=>({hiver:true,verglas:true,devant:lerp(0.55,0.3,ease(seg(T,0.3,2.6))),kmh:50}),tags:[['PLUS DE DISTANCE','vert','distance',0.6],['ANTICIPE LEUR RALENTISSEMENT','vert','distance',2.2]]}),
-scC({ck:{ex:'concentre',gris:true},croix:[760,1440,'volant',0.8,120],tags:[['PAS DE COUP DE VOLANT','rouge','volant',0.6],['NI ACCÉLÉRATION, NI FREINAGE BRUTAL','rouge','brutaux',1.6]]}),
-scP({v:T=>({hiver:true,verglas:true,kmh:40,volant:-0.12*Math.sin(clamp(T/3)*Math.PI)}),tags:[['PRÉPARE-TOI TÔT','vert','saurais',0.3],['SURTOUT AVANT LES VIRAGES','vert','virages',1.6]]}),
-sc2({env:salon2,amb:SAL,g:'stop',at:['reporter',1.4],ex:'calme',bul:[['calendrier','oui','reporte le voyage','reporter',1.4]],tags:[['CONDITIONS EXTRÊMES ?','rouge','saurais',0.2],['REPORTE LE VOYAGE','vert','reporter',1.4]]}),
-sc2({env:salon2,amb:SAL,g:'telDevant',tenir:{nom:'smartphone',s:0.006,ang:-0.2},ex:'concentre',tilt:0.1,bul:[['meteoAlerte','oui','météo','xmeteo',0.6],['route','oui','état des routes','xmeteo',1.6]],tags:[['AVANT DE PARTIR','sombre','xmeteo',0.2],['CONSULTE LA MÉTÉO','vert','xmeteo',0.8]]}),
-sc2({env:hiverAllee,amb:JOUR2,x:620,g:(x,y,U)=>({to:[x+1.25*U+Math.sin(TNOW*6)*0.25*U,y+0.7*U],hand:'grip',ang:-0.4}),tenir:{nom:'carteBancaire',s:0.004},ex:'concentre',look:1,cam:{x:860,y:1150,z:1.1},bul:[['essuieGlace','oui','vitres dégagées','xgivre',1.2]],tags:[['DÉGAGE TOUT LE GIVRE','vert','xgivre',0.4],['VITRES ET RÉTROVISEURS','vert','xgivre',2.0]]}),
-scC({ck:T=>({ex:'concentre',gris:true,volant:Math.sin(T*5)*0.06}),tags:[['LA VOITURE GLISSE ?','rouge','xglisser',0.4],['GARDE TON CALME, FREINE EN DOUCEUR','vert','xglisser',1.8]]}),
-(c,t,d)=>fin(c,t,d,[['Humide + froid : pense au verglas',PAL.rouge],['Ponts et zones d’ombre : ralentis',PAL.vert],['Distance doublée, gestes doux',PAL.vert],['Conditions extrêmes : reporte',PAL.vert]]),
+// 1. accroche
+plans3([[0,poursuite({col:'rouge',z:4.8,x:t=>.55*Math.sin(t*3.2),lacet:t=>1.2*Math.cos(t*3.2),monde:{temps:G,v:16},etat:{feux:1,stop:1}})],
+ [1.6,cabine({temps:G,col:'rouge',yc:1640,persos:[{who:'hiver',x:540,u:310,haut:705,ex:'inquiet'}],cam:[{z:1},{x:540,y:960,z:1.06}]})]],
+ (c,t)=>accroche3(c,t,['la route devenait','verglacée ?'])),
+// 2. humide ? non, de la glace
+plans3([[0,auVolant({who:'hiver',vit:.5,monde:t=>({temps:G,v:18,objets:[auto(0,()=>24,'gris',{feux:1})]})})],
+ [K('pourtant',2.6,-.2),plan3({par:1,vig:.3,cam:[{z:1},{z:1.1}],fond:(c,t)=>bitume(c,t),devant:(c,t)=>glaceGros(ease(clamp((t-.7)/1)))(c,t),hud:null})]],
+ tags([['LA ROUTE SEMBLE HUMIDE','info',K('humide',2.0,-1.1),K('pourtant',2.6,-.1)],['C’EST PEUT-ÊTRE DE LA GLACE','alerte',K('pourtant',2.6,.7)]])),
+// 3. ponts et zones d'ombre
+plans3([[0,profil({temps:G,sol:960,ech:150,v:7,glissiere:false,cam:[{z:1},{x:540,y:980,z:1.06}],d:(c,t,Y,E)=>{const y=Y+150;c.fillStyle='#8fb0cf';c.fillRect(-300,y,1800,1100);c.fillStyle='#c9dcec';for(let i=0;i<10;i++){c.beginPath();c.ellipse(i*170-100,y+330+(i%4)*70,90,11,0,0,TAU);c.fill();}for(let i=0;i<4;i++){const x=MD(i*560-TNOW*7*E,2240)-450;const p=new Path2D();p.rect(x,y+70,110,700);forme(c,p,'#aab4c2','#6d7888',10);dr(c,x-60,y+60,230,54,'#97a3b2',10);}const p=new Path2D();p.rect(-320,y-14,1840,92);forme(c,p,'#b9c3cf','#6d7888',10);dr(c,-320,y-24,1840,18,'#fff');for(let i=0;i<26;i++){const x=i*74-280;pol(c,[[x,y+78],[x+20,y+78],[x+10,y+78+24+(i*37%5)*9]],'rgba(225,243,255,.95)');}autoPr3(c,540,Y+92,E*1.05,'rouge',{rot:ROT(7)});c.strokeStyle='#8a95a4';c.lineWidth=12;c.beginPath();c.moveTo(-300,Y+20);c.lineTo(1500,Y+20);c.stroke();for(let i=0;i<14;i++)dr(c,MD(i*150-TNOW*7*E,2100)-400,Y+20,12,120,'#8a95a4');}})],
+ [K('ombrages',1.15,-.15),auVolant({who:'hiver',vit:.45,monde:t=>({temps:G,v:13,sol:(c,{bande,X,Y,D})=>{c.fillStyle='rgba(30,44,86,.42)';for(let i=0;i<8;i++){const z0=i*9-(D%9)+1.4;const a=Math.max(1.3,z0),b=Math.max(1.3,z0+6);if(b<=1.3)continue;c.beginPath();c.moveTo(X(-7,a),Y(a));c.lineTo(X(4,a),Y(a));c.lineTo(X(4,b),Y(b));c.lineTo(X(-7,b),Y(b));c.fill();}},repete:[{pas:4,n:16,x:(z,i)=>i%2?5.6:-9,d:(c,x,y,s,i)=>arbre3(c,x,y,s*1.25,TEMPS3.verglas,i)}]})})],
+ [K('verglas3',3.7,-.25),signal([{k:'neige',x:540,y:800,s:420}],{temps:G,monde:{}})]],
+ tags([['ATTENTION PARTICULIÈRE','alerte',K('ponts',.38,-.2)]])),
+// 4. modérer avant ces zones
+plans3([[0,ralentir({temps:G,monde:{},de:.6,a:.26,lim:.4,dur:1.3})],
+ [K('avant4',1.0,.35),auVolant({who:'hiver',vit:t=>.34-.04*t,monde:t=>({temps:G,v:9,objets:[fixe(5,t,2,6,9,panneau('neige')),auto(0,()=>26,'gris',{feux:1})]})})],
+ [K('adherence',3.2,-.3),poursuite({col:'rouge',z:4.6,x:t=>.5*Math.sin(t*3.4),lacet:t=>1.2*Math.cos(t*3.4),monde:{temps:G,v:14},etat:{feux:1,stop:1}})]],
+ tags([['MODÈRE TON ALLURE','oui',.1,K('avant4',1.0,.35)],['AVANT CES ZONES','oui',K('avant4',1.0,.45),K('adherence',3.2,-.3)]])),
+// 5. plus de distance
+plans3([[0,dessus3({temps:G,v:7,voies:[0],L:[-3.9,3.9],ech:100,d:(c,t,M,E)=>{const q=ease(clamp((t-.4)/1.6)),y0=lerp(-.9,-6.1,q);autoDe3(c,...M(1.9,y0),E*.94,0,'gris');autoDe3(c,...M(1.9,4),E*.94,0,'rouge');if(t>.4)cote3(c,M(1.9,0)[0],M(0,1.75)[1],M(0,y0+2.3)[1],1,'#22a95a');}})],
+ [K('anticiper5',2.7,-.3),auVolant({who:'hiver',vit:.32,monde:t=>({temps:G,v:9,objets:[auto(0,()=>19-t*1.4,'gris',{stop:t>.4,feux:1})]})})]],
+ tags([['PLUS DE DISTANCE','oui',K('distance',1.08,-.4),K('anticiper5',2.7,-.3)],['ANTICIPE LEUR RALENTISSEMENT','oui',K('anticiper5',2.7,-.15)]])),
+// 6. pas de geste brutal
+plans3([[0,auVolant({who:'hiver',vit:.4,retro:false,cam:[{x:540,y:1240,z:1.1},{x:540,y:1280,z:1.2}],volant:t=>.75*Math.sin(t*5.5)*clamp(t*3),roulis:t=>.022*Math.sin(t*5.5-.5),monde:t=>({temps:G,v:13,cx:.6*Math.sin(t*5.5-.7)}),hud:(c,t)=>tampon3(c,540,640,140,'non',t-V3(K('volant',1.5,-.3)))})],
+ [K('accelerations',2.0,-.15),pied({who:'hiver',k:t=>.2+.8*clamp((t-.2)/.18),marque:'non',tm:.4})],
+ [K('freinages',3.4,-.2),poursuite({col:'rouge',z:4.6,x:t=>.7*Math.sin(t*2.6),lacet:t=>2.2*Math.cos(t*2.6),monde:{temps:G,v:12},etat:{stop:1,feux:1},hud:(c,t)=>tampon3(c,840,640,130,'non',t-.35)})]],
+ tags([['PAS DE COUP DE VOLANT','non',K('volant',1.5,-.9),K('accelerations',2.0,-.15)],['NI ACCÉLÉRATION, NI FREINAGE BRUTAL','non',K('accelerations',2.0)]])),
+// 7. préparer tôt, surtout avant les virages
+plans3([[0,pied({who:'hiver',k:.6,leve:t=>ease(clamp((t-.3)/.9))})],
+ [K('notamment',2.4,-.3),auVolant({who:'hiver',vit:t=>.34-.05*t,volant:t=>.3*ease(clamp((t-.4)/1.3)),monde:t=>({temps:G,v:9,courbe:lerp(1.2,3.4,clamp(t/1.6)),objets:[fixe(-6.2,t,2.4,6,9,panneau('fleches',{sens:1,mat:1.5})),fixe(-6.2,t,3.5,6,9,panneau('fleches',{sens:1,mat:1.5}))]})})]],
+ tags([['PRÉPARE-TOI TÔT','oui',.2,K('notamment',2.4,-.3)],['SURTOUT AVANT LES VIRAGES','oui',K('notamment',2.4,-.15)]])),
+// 8. reporter le voyage
+plans3([[0,plan3({fond:'hiver',lum:'aube',flou:2,cam:[{z:1},{x:540,y:1000,z:1.08}],devant:(c,t)=>{peint3(c,f=>{autoPr3(f,540,1290,215,'rouge',{});const n=P2('M-1.62 -1.36 Q-1.5 -1.72 -1.2 -1.68 L-.1 -1.7 Q.2 -1.68 .4 -1.34 Q-.6 -1.5 -1.62 -1.36 Z');f.save();f.translate(540,1290);f.scale(215,215);f.fillStyle='#fff';f.fill(n);f.fill(P2('M.8 -.98 Q1.3 -1.1 1.9 -.84 Q1.3 -.9 .8 -.92 Z'));f.restore();},LUM3.aube,420);neige3(150,2)(c,t);}})],
+ [K('decision',2.0,-.2),plan3({fond:'salon',flou:4,lum:'jour',cam:[{z:1},{x:540,y:1000,z:1.09}],persos:[(t)=>PE('heros',540,335,560,{ex:mixEx('neutre','sourire',seg(t,.8,1.6)),turn:-.1,R:leve(t,.3,{to:[.62,.3],hand:'grip',ang:-1.9,...TEL(null,-.25)})})]})]],
+ tags([['CONDITIONS EXTRÊMES ?','alerte',.2,K('decision',2.0,-.2)],['REPORTE LE VOYAGE','oui',K('reporter',3.9,-.7)]])),
+// 9. météo et état des routes
+plans3([[0,plan3({fond:'salon',flou:4,lum:'jour',cam:[{z:1},{x:540,y:1000,z:1.08}],persos:[(t)=>PE('heros',540,335,560,{ex:'neutre',gaze:[.5,.7],turn:.12,tilt:.05,R:{to:[.62,1.0],hand:'grip',ang:-1.6,...TEL(null,-.1)}})]})],
+ [K('consulte',1.0,-.1),gTel('salon','',{ecran:(e,t)=>{e.shadowColor='transparent';e.fillStyle='#1c3f7a';e.fillRect(-.2,-.4,.4,.8);e.save();e.scale(.001,.001);e.fillStyle='#fff';e.beginPath();for(const [x,y,r] of [[-60,-190,44],[0,-222,62],[62,-190,46],[0,-176,44]]){e.moveTo(x+r,y);e.arc(x,y,r,0,TAU);}e.fill();for(let i=0;i<5;i++){const q=MD(t*.7+i*.31,1);e.globalAlpha=1-q;flocon3(e,-80+i*40,-120+q*110,15,t);e.globalAlpha=1;}const on=clamp((t-V3(()=>1.0))/.25);e.fillStyle='rgba(255,255,255,.14)';e.beginPath();e.roundRect(-130,20,260,260,30);e.fill();pol(e,[[-86,270],[-22,60],[22,60],[86,270]],'#6b7280');e.fillStyle='#fff';for(const [y,h,w] of [[80,28,6],[130,38,9],[196,54,12]])e.fillRect(-w/2,y,w,h);e.save();e.translate(70,80);e.scale(on*62,on*62);signe3(e,0,0,1,'neige',{mat:0});e.restore();e.restore();}})]],
+ tags([['AVANT DE PARTIR','info',.15,K('consulte',1.0,-.1)],['CONSULTE LA MÉTÉO','oui',K('consulte',1.0)]])),
+// 10. dégager le givre
+plans3([[0,gros({fond:'hiver',flou:13,lum:'jour',cam:[{z:1},{z:1.07}]},(c,t)=>{const P=new Path2D();P.moveTo(60,1240);P.lineTo(210,640);P.quadraticCurveTo(540,570,870,640);P.lineTo(1020,1240);P.quadraticCurveTo(540,1140,60,1240);P.closePath();forme(c,P,lg(c,0,600,0,1240,[[0,'#51709a'],[1,'#2b3f5e']]),'#1c2130',30);const q=clamp((t-.3)/2.2),G2=buf('givre3'),g=G2.getContext('2d');g.setTransform(c.getTransform());g.save();g.clip(P);g.fillStyle='#e9f5fd';g.fillRect(0,500,1080,800);for(let i=0;i<150;i++){const r=mulberry(i+4);g.strokeStyle=`rgba(150,195,225,${.35+.4*r()})`;g.lineWidth=4;const x=r()*1080,y=560+r()*700,a=r()*6;g.beginPath();for(let k=0;k<3;k++){g.moveTo(x-Math.cos(a+k*1.05)*22,y-Math.sin(a+k*1.05)*22);g.lineTo(x+Math.cos(a+k*1.05)*22,y+Math.sin(a+k*1.05)*22);}g.stroke();}g.restore();g.globalCompositeOperation='destination-out';g.lineWidth=170;g.lineCap='butt';g.lineJoin='round';const N=6,pos=u=>{const n=Math.min(N-1,Math.floor(u*N)),f=u*N-n,x=210+n*132,d=n%2?1-f:f;return [x-(d*40)*(1-n/2.5),lerp(1170,690,d)];};g.beginPath();for(let i=0;i<=80*q;i++){const p=pos(i/80);i?g.lineTo(...p):g.moveTo(...p);}g.stroke();g.globalCompositeOperation='source-over';g.setTransform(1,0,0,1,0,0);c.save();c.setTransform(1,0,0,1,0,0);c.drawImage(G2,0,0);c.restore();const p=pos(q);c.save();c.translate(p[0],p[1]);const s=new Path2D();s.roundRect(-96,-30,192,58,14);forme(c,s,'#ff8a3c','#b4501a',9);dr(c,-22,20,44,150,'#39404f',14);c.restore();mainB3(c,p[0]+8,p[1]+236,-1.5,560,'grip',{...P3.hiver,skin:P3.hiver.gants,skinD:[34,40,58]},{manche:P3.hiver.top,L:900,cote:1});})],
+ [K('retroviseurs',1.9,-.25),gros({fond:'hiver',flou:13,lum:'jour',marque:'oui',mx:850,my:560,tm:.6,cam:[{z:1},{z:1.08}]},(c,t)=>{c.save();c.translate(520,900);dr(c,-420,60,260,120,CAR3.rouge[1],40);const m=new Path2D();m.roundRect(-300,-230,660,440,110);forme(c,m,CAR3.rouge[0],CAR3.rouge[1],18);const g=new Path2D();g.roundRect(-240,-176,540,332,76);forme(c,g,lg(c,0,-176,0,156,[[0,'#bfe0f5'],[.55,'#e8f4fb'],[.56,'#8593a6'],[1,'#667386']]),'#1c2130',12);c.save();c.clip(g);const q=ease(clamp(t/.7));c.fillStyle='#eaf6fd';c.fillRect(-240+560*q,-200,600,400);c.fillStyle='rgba(255,255,255,.4)';c.beginPath();c.moveTo(-160,-190);c.lineTo(-80,-190);c.lineTo(-190,170);c.lineTo(-270,170);c.fill();c.restore();c.restore();const x=520-240+560*ease(clamp(t/.7));if(t<1.0)mainB3(c,x+60,1030,-1.9,560,'open',{...P3.hiver,skin:P3.hiver.gants,skinD:[34,40,58]},{manche:P3.hiver.top,L:900,cote:1});})]],
+ tags([['DÉGAGE TOUT LE GIVRE','oui',K('xgivre',1.17,-.6),K('retroviseurs',1.9,-.25)],['VITRES ET RÉTROVISEURS','oui',K('retroviseurs',1.9,-.1)]])),
+// 11. la voiture glisse : calme, freiner en douceur
+plans3([[0,poursuite({col:'rouge',z:4.6,x:t=>.5*Math.sin(t*2.8),lacet:t=>1.3*Math.cos(t*2.8),monde:{temps:G,v:12},etat:{feux:1}})],
+ [K('garde',1.8,-.2),cabine({temps:G,col:'rouge',v:9,persos:[t=>HI({ex:mixEx('inquiet','neutre',seg(t,.2,.8))})],cam:[{z:1.02},{x:540,y:900,z:1.14}],volant:.05})],
+ [K('evite',2.8,-.2),pied({who:'hiver',k:t=>.12+.3*ease(clamp(t/1.6)),marque:'oui',tm:.9})]],
+ tags([['LA VOITURE GLISSE ?','alerte',K('xglisser',1.3,-.8),K('garde',1.8,-.2)],['GARDE TON CALME, FREINE EN DOUCEUR','oui',K('garde',1.8,-.05)]])),
+// 12. fin
+fin3('hiver',{fond:'hiver',lum:'jour'},[['Humide + froid : pense au verglas','alerte'],['Ponts et zones d’ombre : ralentis','oui'],['Distance doublée, gestes doux','oui'],['Conditions extrêmes : reporte','oui']]),
 ];
 
 </script></body></html>
