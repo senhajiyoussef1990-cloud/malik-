@@ -92,22 +92,22 @@
 {
 "cle": "p05",
 "perso": "",
-"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, brown hair, brown eyes, light blue scrubs",
+"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, brown hair, hair bun, light blue v-neck shirt, plain clothes, closed mouth",
 "decor": "standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights",
 "w": 896,
 "h": 1152,
-"graine": 76565,
+"graine": 942,
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, serious"
+"upper body, facing viewer, serious, closed mouth, plain coat"
 ],
 [
 "NADIA",
-"upper body, facing viewer, worried"
+"upper body, facing viewer, worried, closed mouth, plain light blue scrubs"
 ]
 ],
-"force": 0.32
+"force": 0.34
 },
 {
 "cle": "p05_2",
@@ -157,11 +157,11 @@
 {
 "cle": "p08",
 "perso": "RAYAN",
-"action": "upper body, three-quarter view, from above, happy, bright smile, open mouth",
+"action": "upper body, facing viewer, confident smile, closed mouth, looking at viewer, plain dark red coat",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 6746
+"graine": 952
 },
 {
 "cle": "p09",

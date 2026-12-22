@@ -4,17 +4,18 @@
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, serious"
+"upper body, facing viewer, serious, closed mouth, plain coat"
 ],
 [
 "NADIA",
-"upper body, facing viewer, worried"
+"upper body, facing viewer, worried, closed mouth, plain light blue scrubs"
 ]
 ],
-"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, brown hair, brown eyes, light blue scrubs",
+"action": "1boy, 1girl, side by side, upper body, black hair, brown eyes, red scarf, plain dark red coat, brown hair, hair bun, light blue v-neck shirt, plain clothes, closed mouth",
 "w": 896,
 "h": 1152,
-"force": 0.32
+"force": 0.34,
+"graine": 942
 },
 "p15": {
 "perso": "",
@@ -52,5 +53,9 @@
 },
 "p19b": {
 "action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, closed mouth, full face visible, bright even front lighting on face, no shadow on face"
+},
+"p08": {
+"action": "upper body, facing viewer, confident smile, closed mouth, looking at viewer, plain dark red coat",
+"graine": 952
 }
 }
