@@ -39,23 +39,33 @@
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, sad, teary eyes"
+"upper body, facing viewer, sad, teary eyes, closed mouth"
 ],
 [
 "YANIS",
-"upper body, facing viewer, cold, serious, grim"
+"upper body, facing viewer, cold, serious, grim, closed mouth, plain solid black hat"
 ]
 ],
-"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, orange hair, brown eyes, black backwards hat, green hoodie",
+"action": "2boys, side by side, upper body, black hair, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie, closed mouth",
 "w": 896,
 "h": 1152,
-"force": 0.32
+"force": 0.34,
+"graine": 991
 },
 "p19b": {
-"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, closed mouth, full face visible, bright even front lighting on face, no shadow on face"
+"action": "portrait, head and shoulders, facing viewer, slight smirk, cold eyes, closed mouth, goatee, chin beard, clean-shaven upper lip, plain black suit jacket, full face visible, bright even front lighting on face, no shadow on face",
+"graine": 75280
 },
 "p08": {
 "action": "upper body, facing viewer, confident smile, closed mouth, looking at viewer, plain dark red coat",
 "graine": 952
+},
+"p19": {
+"action": "upper body, looking to the side, face visible, shocked, wide eyes, open mouth, pale face, plain dark red coat, dark red lapels",
+"graine": 971
+},
+"p24": {
+"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, plain solid black cap",
+"graine": 981
 }
 }

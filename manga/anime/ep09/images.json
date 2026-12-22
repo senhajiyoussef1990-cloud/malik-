@@ -303,20 +303,20 @@
 {
 "cle": "p19",
 "perso": "RAYAN",
-"action": "upper body, looking to the side, face visible, shocked, wide eyes, open mouth, pale face",
+"action": "upper body, looking to the side, face visible, shocked, wide eyes, open mouth, pale face, plain dark red coat, dark red lapels",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 42949
+"graine": 971
 },
 {
 "cle": "p19b",
 "perso": "FERRAND",
-"action": "portrait, head and shoulders, three-quarter view, sly smirk, narrowed eyes, sinister, closed mouth, full face visible, bright even front lighting on face, no shadow on face",
+"action": "portrait, head and shoulders, facing viewer, slight smirk, cold eyes, closed mouth, goatee, chin beard, clean-shaven upper lip, plain black suit jacket, full face visible, bright even front lighting on face, no shadow on face",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 11898
+"graine": 75280
 },
 {
 "cle": "p20",
@@ -357,31 +357,31 @@
 {
 "cle": "p23",
 "perso": "",
-"action": "2boys, side by side, upper body, black hair, brown eyes, red scarf, dark red coat, orange hair, brown eyes, black backwards hat, green hoodie",
+"action": "2boys, side by side, upper body, black hair, red scarf, plain dark red coat, orange hair, brown eyes, plain solid black backwards hat, green hoodie, closed mouth",
 "decor": "luxurious conference hall, purple stage lights, dark background",
 "w": 896,
 "h": 1152,
-"graine": 50273,
+"graine": 991,
 "duo": [
 [
 "RAYAN",
-"upper body, facing viewer, sad, teary eyes"
+"upper body, facing viewer, sad, teary eyes, closed mouth"
 ],
 [
 "YANIS",
-"upper body, facing viewer, cold, serious, grim"
+"upper body, facing viewer, cold, serious, grim, closed mouth, plain solid black hat"
 ]
 ],
-"force": 0.32
+"force": 0.34
 },
 {
 "cle": "p24",
 "perso": "YANIS",
-"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare",
+"action": "portrait, head and shoulders, facing viewer, serious expression, frown, intense stare, plain solid black cap",
 "decor": "luxurious conference hall, purple stage lights, dark background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 45236
+"graine": 981
 },
 {
 "cle": "p24b",
