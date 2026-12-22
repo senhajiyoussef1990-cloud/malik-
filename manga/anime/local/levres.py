@@ -48,7 +48,7 @@ class Bouche:
         y, x = np.mgrid[0:s.im.shape[0], 0:s.im.shape[1]].astype(np.float32); d = np.stack([x - s.c[0], y - s.c[1]], -1); return d @ s.ex, d @ s.ey
     def teinte(s):   # couleur de peau juste autour de la bouche
         u, v = s.grille(); hb = max(s.bas, 0); r = ((u / (.5 * s.L + .05 * s.F)) ** 2 + ((v - hb / 2) / (hb / 2 + .06 * s.F)) ** 2); z = (r > 1) & (r < 1.8); p = s.im[z]; m = np.median(p, 0); s.peaux = [m]; s.tour = z; sat = lambda c: 1 - c.min() / (c.max() + 1e-6)
-        peau = lambda c: not (c.max() < m.max() and sat(c) < sat(m) - .2) and not (c[1] / (c[0] + 1e-6) < m[1] / (m[0] + 1e-6) - .22)   # ni fond gris sombre, ni écharpe rouge
+        peau = lambda c: not (c.max() < m.max() and sat(c) < sat(m) - .2) and not (c[1] / (c[0] + 1e-6) < min(.3, m[1] / (m[0] + 1e-6) - .22))   # ni fond gris sombre, ni écharpe rouge
         if len(p) > 200:   # visage à moitié dans l'ombre : deux couleurs de peau
             cv2.setRNGSeed(7); _, et, C = cv2.kmeans(p.astype(np.float32), 3, None, (3, 20, 1.), 2, cv2.KMEANS_PP_CENTERS); s.peaux += [C[i] for i in range(3) if (et == i).mean() > .14 and .42 < C[i].max() / m.max() < 2.2 and C[i][0] >= C[i][2] - 25 and peau(C[i])]
         q = p[np.abs(p - m).sum(1) < 60]; return np.median(q, 0) if len(q) > 50 else m
@@ -73,7 +73,7 @@ class Bouche:
                 k = -int(np.sign(s.decale)); Y = np.arange(-.09, .1, .01) * F; X = np.array([s.bord(q, k) for q in Y]); X = np.minimum(np.minimum(X, np.roll(X, 1)), np.roll(X, -1)); limite = k * s.p0 + np.interp(v, Y, X) - .014 * F
                 m &= ((u * k < limite) & (cv2.erode((ecart < 60).astype(np.uint8), np.ones((3, 3), np.uint8)) | (np.abs(v - y) < .012 * F))).astype(np.uint8); source = cv2.dilate((ecart > 45).astype(np.uint8), np.ones((7, 7), np.uint8))   # profil : on ne touche pas au contour
         n, C = cv2.connectedComponents((np.maximum(m, source) == 0).astype(np.uint8)); N = np.bincount(C[s.tour], minlength=n).astype(float); N[0] = 0
-        garde = np.flatnonzero((N > .25 * N.sum()) | (N == N.max())) if N.sum() else np.arange(1, n)   # seulement la peau qui touche la bouche : ni le décor derrière le contour, ni les vêtements
+        garde = np.flatnonzero((N > .1 * N.sum()) | (N == N.max())) if N.sum() else np.arange(1, n)   # seulement la peau qui touche la bouche : ni le décor derrière le contour, ni les vêtements
         bon = np.isin(C, garde[garde > 0]).astype(np.float32); f = np.zeros_like(s.im); reste = np.ones(m.shape, np.float32)   # moyenne pondérée de la peau voisine, de plus en plus loin : aucun contour fantôme
         x0, y0 = np.maximum((s.c - .9 * F).astype(int), 0); x1, y1 = (s.c + .9 * F).astype(int); Z = np.s_[y0:y1, x0:x1]; fz = np.zeros_like(s.im[Z]); rz = np.ones(m[Z].shape, np.float32)
         for q in ((.012, .025, .05, .1) if s.ouvert else (.008, .016, .032, .064)):
