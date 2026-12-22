@@ -25,7 +25,7 @@ glob = 0
 for plan, n, (x0, x1, y0, y1) in PLANS:
     if SEUL and plan != SEUL: glob += n; continue
     fond = cv2.imread(f'{REP}/{plan}/decor/0040.png'); h, w = fond.shape[:2]; X0, Y0 = int(x0 * w), int((1 - y1) * h); fond = fond.astype(np.float32)
-    amp = dict(large=3.2, moyen=5.5, gros=9)[plan]; sx, sy, sr = doux(n, amp, 1 + len(plan)), doux(n, amp * .8, 7 + len(plan)), doux(n, .05 if plan == 'large' else .08, 3)
+    amp = dict(large=3.0, moyen=4.4, gros=5.5)[plan]; sx, sy, sr = doux(n, amp, 1 + len(plan)), doux(n, amp * .8, 7 + len(plan)), doux(n, .05 if plan == 'large' else .08, 3)
     for i in range(n):
         f = f'{REP}/{plan}/animal/{i:04d}.png'
         if not os.path.exists(f): break
@@ -43,7 +43,7 @@ for plan, n, (x0, x1, y0, y1) in PLANS:
         cal = np.zeros((H // 2, W // 2), np.float32)
         for j in range(NB): px, py = (PX[j] + 22 * t * PZ[j] + 30 * np.sin(t * .7 + PV[j, 0])) % W, (PY[j] + 9 * t + 26 * np.sin(t * .5 + PV[j, 1])) % H; cv2.circle(cal, (int(px / 2 * 16), int(py / 2 * 16)), int(PZ[j] * 1.6 * 16), .30 / PZ[j] * (.6 + .4 * np.sin(t * 2 + j)), -1, cv2.LINE_AA, 4)
         im = im + cv2.resize(cv2.GaussianBlur(cal, (0, 0), 1.3), (W, H))[..., None] * np.array([150, 215, 235], np.float32)
-        x = np.clip(im / 255, 0, 1); x = x + .10 * (x - .5) * (1 - np.abs(2 * x - 1)); x = x * np.array([1.03, 1.08, 1.12]); im = x * 255 * vign; im = im + cv2.resize(grains[(glob + i) % 8], (W, H))[..., None] * 2.4
+        x = np.clip(im / 255, 0, 1); x = x + .10 * (x - .5) * (1 - np.abs(2 * x - 1)); x = x * np.array([1.09, 1.14, 1.19]); im = x * 255 * vign; im = im + cv2.resize(grains[(glob + i) % 8], (W, H))[..., None] * 2.4
         if plan == 'large': kt = np.clip((i - 16) / 12, 0, 1) * np.clip((n - 6 - i) / 9, 0, 1); kt = kt * kt * (3 - 2 * kt)
         if plan == 'large' and kt > 0: C, a = titre(kt); im = im * (1 - a) + C * a
         im = im * (1 - LO[1]) + LO[0] * LO[1]
