@@ -16,7 +16,7 @@ RAYS = np.zeros((H_, W * 2), np.float32); rr = np.random.default_rng(12); y2, x2
 for k in range(18): c0 = W * 2 * (k + .5) / 18 + rr.normal() * 60; la = 26 + rr.random() * 70; RAYS += (.35 + .65 * rr.random()) * np.exp(-((x2 + y2 * .42 - c0 - 200) / la) ** 2)
 RAYS = cv2.GaussianBlur(RAYS, (0, 0), 14) * np.clip(1.05 - y2 / H_ * 1.05, 0, 1) ** .8
 # lumière selon l'heure : gain (B, V, R), brume (B, V, R) et force, rayons (B, V, R)
-JOUR = dict(matin=((1.13, 1.05, .97), (196, 198, 184), 1.5, (20, 26, 27)), midi=((1.12, 1.15, 1.17), (176, 192, 180), 1.0, (18, 27, 30)), aprem=((1.02, 1.12, 1.22), (150, 190, 205), 1.1, (17, 32, 40)), soir=((.80, .98, 1.24), (96, 150, 215), 1.35, (10, 27, 46)), nuit=((.74, .50, .36), (92, 62, 44), 1.0, (8, 6, 4)))
+JOUR = dict(matin=((1.13, 1.05, .97), (196, 198, 184), 1.5, (20, 26, 27)), midi=((1.12, 1.15, 1.17), (176, 192, 180), 1.0, (18, 27, 30)), aprem=((1.08, 1.13, 1.18), (150, 190, 205), 1.1, (17, 32, 40)), soir=((.80, .98, 1.24), (96, 150, 215), 1.35, (10, 27, 46)), nuit=((.74, .50, .36), (92, 62, 44), 1.0, (8, 6, 4)))
 def lumiere(a, b, k):
     ordre = ['matin', 'midi', 'aprem', 'soir', 'nuit']; i, j = ordre.index(a), ordre.index(b); x = i + (j - i) * k; p = min(int(x), 3); f = x - p; A, B = JOUR[ordre[p]], JOUR[ordre[p + 1]]; return [np.array(u, np.float32) * (1 - f) + np.array(v, np.float32) * f for u, v in zip(A, B)]
 dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST)
@@ -29,7 +29,7 @@ def calque(cle, f):
     if cle not in MEM: im = Image.new('RGBA', (W, H_)); f(ImageDraw.Draw(im)); z = np.array(im).astype(np.float32); MEM[cle] = z[..., 2::-1], z[..., 3:] / 255
     return MEM[cle]
 def ombre(d, xy, t, f, **k): d.text((xy[0] + 2, xy[1] + 3), t, font=f, fill=(0, 0, 0, 90), **k); d.text(xy, t, font=f, fill=(255, 255, 255, 255), **k)
-def titre(g, s): return calque(('t', g, s), lambda d: (d.rectangle((120, 838, 127, 956), fill=(236, 196, 70, 255)), ombre(d, (154, 830 if s else 846), g, police('Black', 66 if s else 84)), s and ombre(d, (156, 910), s, police('SemiBold', 32))))
+def titre(g, s): X = 120 if s else 1500; return calque(('t', g, s), lambda d: (d.rectangle((X, 838, X + 7, 956), fill=(236, 196, 70, 255)), ombre(d, (X + 34, 830 if s else 838), g, police('Black', 66 if s else 96)), s and ombre(d, (X + 36, 910), s, police('SemiBold', 32))))
 F_H = police('Black', 62)
 def horloge(m): return calque(('h', m), lambda d: (d.rectangle((120, 74, 127, 136), fill=(236, 196, 70, 255)), [ombre(d, (178 + 46 * i - (8 if i > 1 else 0) - (14 if i > 2 else 0), 105), c, F_H, anchor='mm') for i, c in enumerate(f'{m // 60:02d}:{m % 60:02d}')]))
 LO = calque('logo', lambda d: d.text((W - 90, 62), 'SUPER-BÊTES', font=police('Black', 30), fill=(255, 255, 255, 150), anchor='ra'))
