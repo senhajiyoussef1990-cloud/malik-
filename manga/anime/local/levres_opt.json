@@ -39,5 +39,6 @@
 "ep09:p23": {"coins": [[213, 769], [292, 768]], "haut": [252, 766], "ouvert": false, "trait": 8},
 "ep09:p14": {"taille": 1.35},
 "ep09:p01": {"coins": [[578, 742], [695, 733]], "haut": [642, 723], "bas": [640, 797], "ouvert": true, "sourire": 0.05},
-"ep09:p19b": {"coins": [[492, 906], [798, 918]], "haut": [640, 912], "ouvert": false, "sourire": 0.05}
+"ep09:p19b": {"coins": [[492, 906], [798, 918]], "haut": [640, 912], "ouvert": false, "sourire": 0.05},
+"ep10:p28": {"coins": [[492, 1038], [760, 1003]], "haut": [620, 1032], "bas": [618, 1102], "ouvert": true, "etire": [1.08, 1.08], "sourire": 0.08, "taille": 1.1}
 }
