@@ -43,7 +43,8 @@ def lucioles(im, p, t, masque):   # lucioles lointaines, floues, qui clignotent 
 class Plan:   # décor fixe + zone animée
     def __init__(s, p):
         d = f'{REP}/{p}'; s.d = d; s.p = p; s.soir = p in SOIR; s.fond = lit(d + '/decor/0040.png'); s.fond = ciel_soir(s.fond, 0, len(s.fond)) if s.soir else s.fond; s.h, s.w = s.fond.shape[:2]; f = s.fond; v = np.clip((f[..., 1] - np.maximum(f[..., 2], f[..., 0]) * 1.02) / 10, 0, 1).astype(np.float32); s.vert = cv2.GaussianBlur(v, (0, 0), s.w * .006); s.yy, s.xx = np.mgrid[0:s.h, 0:s.w].astype(np.float32); s.haut = np.clip(1.15 - s.yy / s.h, .12, 1); s.N = max(int(x[:4]) for x in os.listdir(d + '/animal') if x.endswith(('.png', '.webp'))); s.vu = {}
-    def animal(s, i): z = [float(v) for v in open(f'{s.d}/animal/{i:04d}.txt').read().split()]; f_ = f'{s.d}/animal/{i:04d}'; a_ = lit(f_ + ('.png' if os.path.exists(f_ + '.png') else '.webp')); return (ciel_soir(a_, int(round((1 - z[3]) * s.h)), s.h) if s.soir else a_), int(round(z[0] * s.w)), int(round((1 - z[3]) * s.h))
+    def animal_(s, i): z = [float(v) for v in open(f'{s.d}/animal/{i:04d}.txt').read().split()]; f_ = f'{s.d}/animal/{i:04d}'; a_ = lit(f_ + ('.png' if os.path.exists(f_ + '.png') else '.webp')); return (ciel_soir(a_, int(round((1 - z[3]) * s.h)), s.h) if s.soir else a_), int(round(z[0] * s.w)), int(round((1 - z[3]) * s.h))
+    def animal(s, i): z, X, Y = s.animal_(i); X, Y = max(0, X), max(0, Y); return z[:s.h - Y, :s.w - X], X, Y   # arrondi : jamais un pixel hors du décor
     def sur(s, a): c = s.fond.copy(); z, X, Y = a; c[Y:Y + z.shape[0], X:X + z.shape[1]] = z; return c
     def image(s, a, su, t):
         a, su = min(a, s.N), min(su, s.N)
