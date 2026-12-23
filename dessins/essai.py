@@ -9,7 +9,7 @@ BRUT = os.environ.get("BRUT", os.path.join(os.path.dirname(os.path.abspath(__fil
 lire = lambda f: cv2.imread(f)
 TETE = {"mouton": (190, 10, 512, 512), "renard": (200, 0, 416, 416)}
 BOUCHE = {"mouton": (215, 345, 470, 500), "renard": (320, 200, 545, 315)}
-YEUX = {"mouton": (285, 225, 480, 365), "renard": (360, 120, 525, 225)}
+YEUX = {"mouton": (262, 222, 488, 372), "renard": (360, 120, 525, 225)}
 BASE = {"mouton": "mouton_presente", "renard": "renard_croise"}
 PIED = {"mouton": ((480, 1150), [(500, 1000)], 1060), "renard": ((430, 1185), [(420, 900)], 1080)}
 OBJET = {"demi": (230, 400, 256), "doute": (250, 430, 256)}
@@ -32,7 +32,7 @@ def dessin(nom, bouche="base", yeux="base"):
     for var, zone in ((bouche, BOUCHE[q]), (yeux, YEUX[q])):
         if var == "base": continue
         f = f"{BRUT}/{nom}_tete_{var}.png"
-        if not os.path.exists(f) and nom.split("_")[1] in ("demi", "doigt", "tendu"): f = f"{BRUT}/{BASE[q]}_tete_{var}.png"
+        if not os.path.exists(f) and nom.split("_")[1] in ("demi", "doigt", "tendu", "paume"): f = f"{BRUT}/{BASE[q]}_tete_{var}.png"
         if var == "o" and not os.path.exists(f): f = f.replace("_o.png", "_mi.png")
         if not os.path.exists(f): print("manque", nom, var); continue
         v = d.copy(); v[y:y + h, x:x + l] = cv2.resize(lire(f), (l, h), interpolation=cv2.INTER_AREA); d = change(d, v, zone)

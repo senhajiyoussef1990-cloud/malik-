@@ -6,12 +6,13 @@ ARGS = sys.argv[1:]; sys.argv = sys.argv[:1]
 import essai as E
 from essai import *
 from dessin_vivant import *
+CAM.update({1: (1.62, 758, 1100), 5: (1.62, 352, 960)})                    # plus large : mains et grille-pain dans le cadre
 FPS = 30; B1 = f"{ICI}/brut"
 E.BOUCHE["mouton"] = (215, 340, 492, 500)
 COU = {"mouton": (462, 470), "renard": (418, 296)}
 OREILLES = [((296, 312), "g"), ((530, 296), "d")]                        # articulations des oreilles du mouton
-COUDE = {"mouton": ((352, 604), 40), "renard": ((566, 500), 42)}
-AVANT = {"mouton": [(352, 556), (300, 574), (262, 520), (262, 440), (225, 365), (95, 365), (75, 600), (110, 640), (230, 640), (262, 668), (352, 668)],
+COUDE = {"mouton": ((398, 535), 0), "renard": ((566, 500), 42)}          # mouton : épaule (cachée derrière le gilet) ; renard : coude
+AVANT = {"mouton": [(383, 470), (379, 500), (377, 560), (380, 596), (352, 672), (60, 672), (60, 355), (262, 355), (268, 440), (330, 480)],
          "renard": [(566, 458), (640, 420), (690, 330), (770, 330), (770, 480), (690, 505), (570, 552), (545, 530), (545, 470)]}
 
 def plein(b, h=1216): v = np.full((h, 832, 3), 255, np.uint8); v[:b.shape[0], :b.shape[1]] = b; return v
@@ -41,7 +42,10 @@ def corps(q, pose, coupe=False):
     """calques du corps : (corps, avant-bras ou None)"""
     s, _ = sans(q, pose); p, t, sol = PIED[q]; c = detoure(s, t, sol)
     if not coupe: return c, None
-    pol = polygone(s.shape, AVANT[q]); dis = disque(s.shape, COUDE[q][0], COUDE[q][1]); return calque(c, ~pol | dis), calque(c, pol | (dis & pol))
+    pol = polygone(s.shape, AVANT[q])
+    if q == "mouton":                                                    # la manche continue un peu sous le gilet : pas de vide quand le bras tourne
+        br = calque(c, pol, .4); y0, y1 = 486, 566; br[y0:y1, 373:400] = np.median(br[y0:y1, 365:371], 1, keepdims=True); return calque(c, ~pol, .4), br
+    dis = disque(s.shape, COUDE[q][0], COUDE[q][1]); return calque(c, ~pol | dis), calque(c, pol | (dis & pol))
 
 @functools.lru_cache(None)
 def tete(q, pose, bouche="base", yeux="base"):
@@ -56,6 +60,7 @@ def oreille(i): return calque(detoure(cle("mouton_presente"), PIED["mouton"][1],
 def perso(im, m, z, q, pose, x, y, k, bouche="base", yeux="base", corp=0., tet=0., bras=None, org=0., ord_=0.):
     """angles en degrés (sens horaire) : corp = tout le corps autour des pieds, tet = tête, bras = avant-bras, org/ord_ = oreilles"""
     X, Y = m(x, y); G = place(X, Y, k * z, PIED[q][0]) @ rot(PIED[q][0], corp); c, a = corps(q, pose, bras is not None)
+    if a is not None and q == "mouton": pose_calque(im, a, G @ rot(COUDE[q][0], bras))
     pose_calque(im, c, G)
     T = G @ rot(COU[q], tet)
     if q == "mouton":
@@ -63,7 +68,7 @@ def perso(im, m, z, q, pose, x, y, k, bouche="base", yeux="base", corp=0., tet=0
             if i == 0: pose_calque(im, oreille(0), T @ rot(b, org))         # l'oreille du fond passe derrière la laine
     pose_calque(im, tete(q, pose, bouche, yeux), T)
     if q == "mouton": pose_calque(im, oreille(1), T @ rot(OREILLES[1][0], ord_))
-    if a is not None: pose_calque(im, a, G @ rot(COUDE[q][0], bras))
+    if a is not None and q == "renard": pose_calque(im, a, G @ rot(COUDE[q][0], bras))
 
 VA, VB = voix(f"{R}/neuf99/voix/s02a.mp3"), voix(f"{R}/neuf99/voix/s02b.mp3")
 va, vb = lambda t: lire_env(VA, t - A), lambda t: lire_env(VB, t - B)
@@ -74,7 +79,7 @@ a = lambda x: A + x; b = lambda x: B + x
 def tete1(t): return cles(t, (0, 3), (a(.02), 3), (a(.22), -4), (a(.55), 1.5), (a(.84), 4), (a(1.02), -3), (a(1.3), -4), (a(1.62), 2), (a(1.86), 3), (a(2.06), -3), (a(2.34), -5), (a(2.7), 1)) - 1.6 * va(t)
 def corps1(t): return cles(t, (0, .9), (a(.25), -.7), (a(.85), .7), (a(1.2), -.8), (a(1.75), .8), (a(2.3), -1.0), (a(2.8), .2))
 def bras1(t): return cles(t, (a(1.74), 26), (a(1.86), 0), (a(1.96), -4), (a(2.1), 4), (a(2.24), 0), (a(2.4), 7), (a(2.75), 2))
-def geste1(t): return "leve" if t < a(1.74) else "tendu" if a(2.0) <= t < a(2.2) or a(2.32) <= t < a(2.56) else "presente"
+def geste1(t): return "leve" if t < a(1.72) else "tendu" if t < a(1.88) else "presente"
 def corps2(t): return cles(t, (P2, 0), (P2 + .2, -1.0), (P2 + .5, 1.6), (P2 + .8, -1.6), (P2 + 1.1, 1.6), (P2 + 1.4, -1.4), (P2 + 1.7, 1.0), (P2 + 2, 0))
 def tete2(t): return cles(t, (P2, 0), (P2 + .3, -2.4), (P2 + .6, 2.4), (P2 + .9, -2.4), (P2 + 1.2, 2.4), (P2 + 1.5, -2), (P2 + 1.9, 1))
 def renard2(t): return cles(t, (P2, -1), (P2 + .5, 0), (P2 + .95, 5), (P2 + 1.5, 5), (P2 + 1.85, 1))
