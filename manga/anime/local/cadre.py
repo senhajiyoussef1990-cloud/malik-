@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageFont
 from serie import dossier
 ICI = Path(__file__).resolve().parent; n = sys.argv[1]; E = json.loads((dossier(n) / 'travail/episode.json').read_text()); R = ICI.parent / f'ep{n}'
-B = json.loads((R / 'bouches/bouches.json').read_text()); CAD = ICI / 'cadrages.json'; C = json.loads(CAD.read_text()); D = C.setdefault(n, {})
+B = {k: v for k, v in json.loads((R / "bouches/bouches.json").read_text()).items() if v}; CAD = ICI / 'cadrages.json'; C = json.loads(CAD.read_text()); D = C.setdefault(n, {})
 for k in [k for k, v in D.items() if v.get('auto')]: del D[k]
 MOUV = [[1.0, 1.14, .5, .5, .3, .2], [1.16, 1.02, .5, .5, .2, .3], [1.12, 1.12, .4, .6, .2, .2], [1.12, 1.12, .6, .4, .2, .2], [1.12, 1.16, .5, .5, .62, .2]]   # les mêmes que dans moteur/anime.js
 def hachage(s):

@@ -168,6 +168,7 @@ def pistes(ep):   # {plan: 'ffmoe…'} : position de la bouche 12 fois par secon
 def une(a):
     ep, cle, k, q, o = a; R = f'../{ep}'
     if o == 'non' or 'p' not in q: return cle, None, 'fixe'
+    if ep.startswith('epJ') and q['s'] < .25 and 'coins' not in o: return cle, None, 'fixe : bouche introuvable (profil)'
     im = Image.open(f'{R}/nettes/{cle}.jpg').convert('RGB'); P = [q['p'][i] for i in (0, 1, 2, 3)]; e = im.width / Image.open(f'{R}/images/{cle}.jpg').width / 1.5   # points notés à l'échelle 1,5
     if 'coins' in o: P = [o['coins'][0], o.get('haut', np.mean(o['coins'], 0)), o['coins'][1], o.get('bas', o.get('haut', np.mean(o['coins'], 0)))]
     if P[0][0] > P[2][0]: P[0], P[2] = P[2], P[0]
