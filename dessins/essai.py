@@ -1,9 +1,10 @@
-"""Scène d'essai « vrai dessin animé » (grille-pain, 9 s) : dessins successifs, AUCUNE déformation, pieds fixes, plans coupés net, pas d’ombre sous les personnages (demandes de l’utilisateur).
-usage : /root/venvs/img/bin/python essai.py [--images t1,t2,...]   -> dessins/sortie/ESSAI_dessin_anime.mp4 (1080x1350, 30 i/s)"""
+"""Scène d'essai « vrai dessin animé » (grille-pain, 10 s, vertical plein écran) : dessins successifs, AUCUNE déformation, pieds fixes, plans coupés net, pas d’ombre sous les personnages (demandes de l’utilisateur).
+usage : /root/venvs/img/bin/python essai.py [--images t1,t2,...]   -> dessins/sortie/ESSAI_dessin_anime.mp4 (1080x1920, 30 i/s)"""
 import sys, os, subprocess, functools, cv2, numpy as np
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(ICI, "../outils_commun"))
 from dessin_anime import *
 from PIL import Image, ImageDraw, ImageFont
+H = 1920; taille(H)
 BRUT = os.environ.get("BRUT", "/tmp/claude-0/s/045238460676/scratchpad/brut"); R = os.path.dirname(ICI)
 lire = lambda f: cv2.imread(f)
 TETE = {"mouton": (190, 10, 512, 512), "renard": (200, 0, 416, 416)}
@@ -34,9 +35,8 @@ def dessin(nom, bouche="base", yeux="base"):
     p, t, s = PIED[q]; return Pose(d, p, trous=t, sol=s)
 
 # --------------------------------------------------------------- son : quand chaque réplique commence
-APERCU = os.environ.get("APERCU")                                        # début seulement, avec les dessins déjà prêts
-A, B, FIN = .30, 5.10, 5.0 if APERCU else 9.00
-P2, P3, P4 = A + 2.80, B - .10, B + 2.42                                # coupes : gros plan mouton | plan large | renard | mouton inquiet
+A, B, FIN = .30, 5.05, 10.0
+P2, P3, P4, P5 = A + 2.80, B - .10, B + 2.42, B + 3.95                   # coupes : mouton | plan large | renard | mouton inquiet | renard sourcil levé
 # bouches calées sur les syllabes : (instant dans la réplique, forme)
 BA = [(0, "o"), (.16, "o"), (.30, "mi"), (.40, "o"), (.52, "mi"), (.60, "base"), (.76, "mi"), (.84, "base"), (1.02, "mi"), (1.20, "o"), (1.50, "mi"), (1.66, "ferme"),
       (1.84, "o"), (1.98, "mi"), (2.12, "o"), (2.24, "ferme"), (2.32, "base"), (2.62, "ferme"), (2.90, "ferme"), (2.98, "base"), (3.20, "ferme"), (3.28, "base"), (3.48, "mi"), (3.72, "o"), (3.98, "mi"), (4.08, "base")]
@@ -55,37 +55,46 @@ def suite(t, *ds):
     return ds[-1][1]
 cligne = lambda t, *q: any(a <= t < a + .13 for a in q)
 
-decor = lire(f"{ICI}/cles/decor_salon.png").astype(np.float32); decor = 255 * (decor / 255) ** .80
+DY = 379                                                                 # le salon d'origine commence à cette hauteur dans l'image verticale
+def monte_decor():
+    """décor prolongé (plafond, sol) + salon d'origine net au milieu"""
+    f = f"{ICI}/cles/decor_vertical.png"
+    if not os.path.exists(f):
+        g = f"{BRUT}/decor_haut.png"; o = cv2.resize(lire(f"{ICI}/cles/decor_salon.png"), (W, 1350), interpolation=cv2.INTER_AREA)
+        if not os.path.exists(g): v = cv2.copyMakeBorder(o, DY, H - DY - 1350, 0, 0, cv2.BORDER_REPLICATE); return v
+        v = cv2.resize(lire(g), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); m = np.zeros((H, 1, 1), np.float32); m[DY + 40:DY + 1310] = 1
+        m = cv2.GaussianBlur(m[:, :, 0], (1, 61), 14)[..., None]; c = np.zeros_like(v); c[DY:DY + 1350] = o[:H - DY]; cv2.imwrite(f, (v * (1 - m) + c * m).clip(0, 255).astype(np.uint8))
+    return lire(f)
+decor = 255 * (monte_decor().astype(np.float32) / 255) ** .80
 def cadre(z, cx, cy):
     """plan de caméra fixe : fond agrandi ; renvoie l'image et la fonction monde -> écran"""
-    k = W / decor.shape[1]
-    im = cv2.warpAffine(decor, np.float32([[k * z, 0, W / 2 - cx * z], [0, k * z, H / 2 - cy * z]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    im = cv2.warpAffine(decor, np.float32([[z, 0, W / 2 - cx * z], [0, z, H / 2 - cy * z]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
     if z > 1.3: im = cv2.GaussianBlur(im, (0, 0), 1.1 * z)              # profondeur de champ en gros plan
     return np.clip(im, 0, 255), lambda x, y: ((x - cx) * z + W / 2, (y - cy) * z + H / 2)
-XM, YM, KM, XR, YR, KR = 790, 1262, .80, 335, 1222, .90
+XM, YM, KM, XR, YR, KR = 790, 1262 + DY, .80, 335, 1222 + DY, .90
+CAM = {1: (1.72, 700, 1115), 2: (1., 540, 960), 3: (1.85, 400, 885), 4: (1.85, 770, 1090), 5: (1.85, 400, 885)}   # zoom, centre
 def pose(im, m, z, nom, x, y, k, **o):
     X, Y = m(x, y); rendre(im, dessin(nom, **o), x=X, y=Y, k=k * z)
 
 @functools.lru_cache(None)
-def fond(plan): return cadre(*{1: (1.5, 705, 775), 2: (1., 540, 675), 3: (1.72, 395, 523), 4: (1.6, 760, 752)}[plan])
+def fond(plan): return cadre(*CAM[plan])
 
 def image(t):
     t = int(t * 15 + 1e-6) / 15                                          # dessins « par deux » : 15 dessins par seconde
-    plan = 1 if t < P2 else 2 if t < P3 else 3 if t < P4 else 4
-    im, m = fond(plan); im = im.copy(); z = {1: 1.5, 2: 1., 3: 1.72, 4: 1.6}[plan]
+    plan = 1 + sum(t >= p - 1e-6 for p in (P2, P3, P4, P5)); im, m = fond(plan); im = im.copy(); z = CAM[plan][0]
     if plan == 1:
         pose(im, m, z, "mouton_presente", XM, YM, KM, bouche=bouche(BA, t - A) or "ferme", yeux="yeux" if cligne(t, A + 1.68) else "base")
     elif plan == 2:
         n = suite(t - P2, (.14, "mouton_demi"), (9, "mouton_serre"))
-        if APERCU: n = "mouton_presente" if t < A + 3.74 else "mouton_serre"
         pose(im, m, z, "renard_croise", XR, YR, KR, yeux="yeux" if cligne(t, P2 + .95) else "base")
-        b = bouche(BA, t - A) if n == "mouton_serre" and not APERCU or n == "mouton_presente" else "base"
-        pose(im, m, z, n, XM, YM, KM, bouche=b)
+        pose(im, m, z, n, XM, YM, KM, bouche=bouche(BA, t - A) if n == "mouton_serre" else "base")
     elif plan == 3:
         n = suite(t - P3, (.42, "renard_croise"), (.14, "renard_demi"), (9, "renard_doigt"))
         pose(im, m, z, n, XR, YR, KR, bouche=bouche(BB, t - B) or "base", yeux="yeux" if cligne(t, B + 1.04) else "base")
-    else:
+    elif plan == 4:
         pose(im, m, z, "mouton_doute", XM, YM, KM, yeux="yeux" if cligne(t, P4 + .45, P4 + .72) else "base")
+    else:
+        pose(im, m, z, "renard_croise", XR, YR, KR, yeux="sourcil" if t > P5 + .25 else "base")
     return im
 
 # --------------------------------------------------------------- sous-titres (mot dit en jaune)
@@ -99,19 +108,27 @@ def texte(i, actif):
     x = (W - sum(d.textlength(w, font=F) + e for w, e in zip(mots, esp)) + esp[-1]) / 2
     for j, w in enumerate(mots): d.text((x, 14), w, font=F, fill=(255, 212, 59) if j == actif else "white", stroke_width=7, stroke_fill=(18, 14, 20)); x += d.textlength(w, font=F) + esp[j]
     a = np.asarray(im, np.float32); return a[..., 2::-1], a[..., 3:] / 255
+YS = 1400                                                                # au-dessus de la zone couverte par les boutons de TikTok / Reels
+@functools.lru_cache(None)
+def titre():
+    im = Image.new("RGBA", (W, 330)); d = ImageDraw.Draw(im); y = 96
+    for txt, sz, col in (("LE PRIX EN 99", 104, (255, 212, 59)), ("9,99 €… moins de 10 € ?", 58, "white")):
+        f = ImageFont.truetype(f"{R}/neuf99/fonts/oswald-latin-700-normal.ttf", sz); d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=col, stroke_width=8, stroke_fill=(18, 14, 20)); y += sz * 1.22
+    a = np.asarray(im, np.float32); return a[..., 2::-1], a[..., 3:] / 255
 def sous_titre(im, t):
+    c, a = titre(); im[:330] = im[:330] * (1 - a) + c * a
     for i, (o, ms) in enumerate(ST):
         if o + ms[0][1] <= t < o + ms[-1][2]:
-            j = max(k for k, m in enumerate(ms) if t >= o + m[1]); c, a = texte(i, j); im[1165:1315] = im[1165:1315] * (1 - a) + c * a
+            j = max(k for k, m in enumerate(ms) if t >= o + m[1]); c, a = texte(i, j); im[YS:YS + 150] = im[YS:YS + 150] * (1 - a) + c * a
     return im
 
 if __name__ == "__main__":
     os.makedirs(f"{ICI}/sortie", exist_ok=True)
     if len(sys.argv) > 2:
-        ts = [float(x) for x in sys.argv[2].split(",")]; vs = [cv2.resize(sous_titre(image(t), t).clip(0, 255).astype(np.uint8), None, fx=.42, fy=.42, interpolation=cv2.INTER_AREA) for t in ts]
-        n = 4; vs += [np.zeros_like(vs[0])] * (-len(vs) % n); cv2.imwrite(sys.argv[3], np.vstack([np.hstack(vs[i:i + n]) for i in range(0, len(vs), n)])); sys.exit()
+        ts = [float(x) for x in sys.argv[2].split(",")]; vs = [cv2.resize(sous_titre(image(t), t).clip(0, 255).astype(np.uint8), None, fx=.3, fy=.3, interpolation=cv2.INTER_AREA) for t in ts]
+        n = 6; vs += [np.zeros_like(vs[0])] * (-len(vs) % n); cv2.imwrite(sys.argv[3], np.vstack([np.hstack(vs[i:i + n]) for i in range(0, len(vs), n)])); sys.exit()
     SX = f"{R}/neuf99/audio"; out = f"{ICI}/sortie/ESSAI_dessin_anime.mp4"
-    son = [(f"{R}/neuf99/voix/s02a.mp3", A, 1.), (f"{R}/neuf99/voix/s02b.mp3", B, 1.), (f"{SX}/sfx_ding.wav", .02, .22), (f"{SX}/sfx_swish.wav", P2 - .02, .30), (f"{SX}/sfx_swish.wav", P3 + .38, .22), (f"{SX}/sfx_boing.wav", P4 + .02, .35)]
+    son = [(f"{R}/neuf99/voix/s02a.mp3", A, 1.), (f"{R}/neuf99/voix/s02b.mp3", B, 1.), (f"{SX}/sfx_ding.wav", .02, .22), (f"{SX}/sfx_swish.wav", P2 - .02, .30), (f"{SX}/sfx_swish.wav", P3 + .38, .22), (f"{SX}/sfx_boing.wav", P4 + .02, .35), (f"{SX}/sfx_ding.wav", P5 + .25, .30)]
     son = [x for x in son if x[1] < FIN]; e = []; f = ""
     for i, (p, d, v) in enumerate(son): e += ["-i", p]; f += f"[{i + 1}:a]aresample=48000,volume={v},adelay={int(d * 1000)}:all=1[a{i}];"
     f += "".join(f"[a{i}]" for i in range(len(son))) + f"amix=inputs={len(son)}:normalize=0,alimiter=limit=.95,apad,atrim=0:{FIN}[a]"

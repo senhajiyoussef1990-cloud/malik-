@@ -7,6 +7,9 @@ import cv2, numpy as np, math
 from scipy import ndimage as ndi
 
 W, H = 1080, 1350
+def taille(h):
+    """hauteur de l'image (1350 = 4:5, 1920 = plein écran vertical)"""
+    global H; H = h
 
 def detoure(img, trous=(), sol=None, tol=22):
     """img BGR uint8 -> BGRA float prémultiplié. trous = points (x, y) à vider aussi ; sol = y sous lequel le gris clair (ombre) part avec le fond."""

@@ -16,6 +16,8 @@ DECOR = "Painted background for a hand-drawn 2D animated cartoon, no characters,
 L = [{"nom": n, "refs": [r], "prompt": p, "l": 832, "h": 1216, "ref_h": 1024, "graine": 2} for n, r, p in D]
 L.append({"nom": "decor_salon", "refs": [], "prompt": DECOR, "l": 1088, "h": 1360, "graine": 3})
 
+L.append({"nom": "decor_haut", "refs": [f"{os.path.dirname(os.path.abspath(__file__))}/zones/decor_haut.png"], "l": 832, "h": 1472, "ref_h": 1136, "graine": 1, "prompt":
+  "Extend this picture vertically. Keep the room in the middle exactly identical, same position, same size, same colors. Fill the white area at the top: the back wall ceiling continues upward as a plain warm beige plaster ceiling with wooden crown moulding at the sides, and a small old brass chandelier hanging from the ceiling. Fill the white area at the bottom: the dark wooden floor planks continue toward the viewer. No white area left, no characters, no text. Same hand-drawn cartoon style, clean dark outlines."})
 # --- 2. dessins suivants : on redessine SEULEMENT une zone du dessin clé (le reste ne bouge pas d'un pixel)
 # zones (x, y, l, h) dans le dessin clé -> taille de travail
 from PIL import Image
