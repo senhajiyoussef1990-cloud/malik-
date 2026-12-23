@@ -1,5 +1,5 @@
 # mouv1.sh plan début-pas-fin [taille] : planche de mouvement rapide -> nt/m_plan.png
-p=$1; rm -rf nt/mv_$p; LEGER=1 ECHELLE=${EC:-.26} DENS=.12 SPP=2 REFAIRE=1 OMP_NUM_THREADS=2 timeout 280 ../v/bin/python ${SC:-gilbert}.py nt/mv_$p $p tout $2 2>&1 | grep "Error\|line [0-9]" | grep -v "CUEW\|line 84"
+p=$1; rm -rf nt/mv_$p; LEGER=1 ECHELLE=${EC:-.26} DENS=.12 SPP=2 REFAIRE=1 OMP_NUM_THREADS=1 timeout 280 ../v/bin/python ${SC:-gilbert}.py nt/mv_$p $p tout $2 2>&1 | grep "Error\|line [0-9]" | grep -v "CUEW\|line 84"
 ../v/bin/python - $p <<'P'
 import sys,glob,math
 from PIL import Image

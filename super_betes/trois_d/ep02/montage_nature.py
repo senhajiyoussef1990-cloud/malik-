@@ -57,7 +57,7 @@ for ns in SEULS:
         if f > 0 and j + 1 < len(PL): im = im * (1 - f) + PL[j + 1].image(a, su, t) * f
         h, w = PL[0].h, PL[0].w; ke = k * k * (3 - 2 * k) * .5 + k * .5; c = [u * (1 - ke) + v * ke for u, v in zip(c0, c1)]; c = (min(max(c[0], c[2] / 2 + .005), .995 - c[2] / 2), min(max(c[1], c[2] / 2 + .005), .995 - c[2] / 2), c[2]); ec = W / (c[2] * w); A = cv2.getRotationMatrix2D((c[0] * w, c[1] * h), sr[i], ec); A[0, 2] += W / 2 - c[0] * w + sx[i]; A[1, 2] += H_ / 2 - c[1] * h + sy[i]; im = cv2.warpAffine(im, A, (W, H_), flags=cv2.INTER_AREA if ec < .9 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         im = im + (im - cv2.GaussianBlur(im, (0, 0), 1.2)) * (.45 if ec > 1.2 else .22)
-        if not any(x in ('n_route', 'n_nez', 'n_routeg', 'n_mortn') for x in [p.p for p in PL]):   # poussière et pollen dans la lumière
+        if not any(x in ('n_route', 'n_nez', 'n_routeg', 'n_mortn') or x in getattr(D_, 'SANS_POUSSIERE', ()) for x in [p.p for p in PL]):   # poussière et pollen dans la lumière
             cal = np.zeros((H_ // 2, W // 2), np.float32)
             for u in range(NB): px, py = (PX[u] + 14 * t * PZ[u] + 26 * np.sin(t * .6 + PV[u, 0])) % W, (PY[u] + 6 * t + 22 * np.sin(t * .45 + PV[u, 1])) % H_; cv2.circle(cal, (int(px / 2 * 16), int(py / 2 * 16)), int(PZ[u] * 1.5 * 16), .16 / PZ[u] * (.5 + .5 * np.sin(t * 1.4 + u)), -1, cv2.LINE_AA, 4)
             im = im + cv2.resize(cv2.GaussianBlur(cal, (0, 0), 1.6), (W, H_))[..., None] * np.array([170, 215, 232], np.float32)

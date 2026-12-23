@@ -52,12 +52,12 @@ class Oiseau:
         if y > yy: rr = max(.045, rr * (1 - .75 * min(1, (y - yy) / .45)))
         return np.array([0, y, z0]) + (rr + off) * u, u
     def plis(s):   # aile repliée : chaque plume est couchée sur le corps, de sa base à sa pointe
-        A = s.sp['aile']; R, B = [], []; np_, ns = A['np'], A['ns']; r_ = math.radians; y0 = A.get('y0', -.30); av = lambda b, t, n, L: (b, (t - b) / np.linalg.norm(t - b), n, L)
+        A = s.sp['aile']; R, B = [], []; np_, ns = A['np'], A['ns']; r_ = math.radians; y0 = A.get('y0', -.30); ras = A.get('ras', 0.); av = lambda b, t, n, L: (b, (t - b) / np.linalg.norm(t - b), n, L)   # ras : enfonce la base des plumes sous celles de l'épaule
         for j in range(np_): f = j / (np_ - 1); L = A['Lp'](f); b, n = s.surf(y0 + .26 + .10 * f, r_(82 + 14 * f), .012 + .0025 * (np_ - j)); t, n2 = s.surf(b[1] + L * .97, r_(38 + 16 * f), .012 + .0025 * (np_ - j)); R.append(av(b, t, n + n2, L))
-        for j in range(ns): f = j / (ns - 1); L = A['Ls'](f); b, n = s.surf(y0 + .08 + .16 * f, r_(28 + 54 * f), .045 + .0035 * (ns - j)); t, n2 = s.surf(b[1] + L * .97, r_(16 + 24 * f), .045 + .0035 * (ns - j)); R.append(av(b, t, n + n2, L))
+        for j in range(ns): f = j / (ns - 1); L = A['Ls'](f); b, n = s.surf(y0 + .08 + .16 * f, r_(28 + 54 * f), .045 + .0035 * (ns - j) - .6 * ras); t, n2 = s.surf(b[1] + L * .97, r_(16 + 24 * f), .045 + .0035 * (ns - j)); R.append(av(b, t, n + n2, L))
         nc = len(A['couv']) // 2
         for q in range(2):
-            for j in range(nc): f = j / (nc - 1); L = A['Lc'] * (.62 + .30 * q); b, n = s.surf(y0 - .10 + .13 * q + .10 * f, r_(24 + 74 * f), .078 + .014 * (1 - q) + .001 * (nc - j)); t, n2 = s.surf(b[1] + L * .97, r_(22 + 56 * f), .072 + .014 * (1 - q) + .001 * (nc - j)); B.append(av(b, t, n + n2, L))
+            for j in range(nc): f = j / (nc - 1); L = A['Lc'] * (.62 + .30 * q); b, n = s.surf(y0 - .10 + .13 * q + .10 * f, r_(24 + 74 * f), .078 + .014 * (1 - q) + .001 * (nc - j) - ras * (1.25 - .35 * q)); t, n2 = s.surf(b[1] + L * .97, r_(22 + 56 * f), .072 + .014 * (1 - q) + .001 * (nc - j) - ras * .25); B.append(av(b, t, n + n2, L))
         s.pli = (R, B)
     def bec(s, b, T):   # mandibules : coques effilées, crochet au bout
         def coque(haut):

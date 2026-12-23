@@ -1,0 +1,12 @@
+# Dédé, drongo brillant : réglages du corps, du bec, des ailes et de la queue
+M_N = matiere_attr('plume_noire', .42, Coat_Weight=.0, Specular_IOR_Level=.30)
+def noir(P, t, u, W): k = (.5 + .5 * np.sin(W @ np.array([3.1, 2.2, 4.0]) + 1.2))[:, None]; return np.array([.0035, .006, .011]) * (1 - k) + np.array([.006, .007, .008]) * k + np.array([.0015, .004, .008]) * lisse(.5, 1, t)[:, None]
+te_l = lambda t, u: np.tile(np.array([.005, .006, .008]), (len(t), 1)) * (1 + .5 * lisse(.0, .9, t))[:, None] + np.array([.006, .005, .004]) * (np.abs(u) < .1)[:, None]
+fy = lambda j, n: (j / (n - 1) - .5) * 2
+DEDE = dict(mat=M_N, f=lambda P: smin(smin(ell(P, (0, .02, 0), (.275, .60, .285)), ell(P, (0, -.38, .10), (.215, .34, .235)), .15), ell(P, (0, .50, .035), (.15, .42, .115)), .14), boite=((-.5, -.95, -.5), (.5, 1.0, .6)), pas=.035, tc=noir, nc=4200, Lc=lambda P: .075 + .15 * lisse(-.62, .2, P[:, 1]), lc=.36, fond=(.004, .004, .005), leve=.045,
+ cou=(0, -.635, .255), rt=.21, ft=lambda P: smin(smin(ell(P, (0, .02, 0), (.185, .235, .178)), ell(P, (0, -.17, -.02), (.105, .14, .085)), .08), ell(P, (0, .15, -.13), (.150, .17, .17)), .1), boite_t=((-.35, -.4, -.35), (.35, .5, .35)), tt=noir, nt=4200, Lt=lambda P: .036 + .05 * lisse(-.15, .2, P[:, 1]), fond_t=(.004, .004, .005),
+ oeil=((.112, -.122, .036), .042), lacet=1.12, iris=m_iris('iris_d', (.36, .030, .012), (.12, .008, .005), pup=.62, blanc=(.02, .01, .01)), cercle=matiere('cercle', (.012, .012, .013), .5), paup=matiere('paup', (.016, .016, .018), .6),
+ bec=dict(p=(0, -.235, -.022), L=.250, l=.068, h=.062, crochet=.22, fuse=.60, coul=((.012, .012, .013), (.020, .020, .022)), mat=matiere_attr('bec', .30, Coat_Weight=.3), soies=16),
+ aile=dict(ras=.062, plie=((.20, -.36, .13), (.285, .04, .02), (.275, -.30, -.03), (.285, -.10, -.05)), ouvert=((.18, -.30, .16), (.55, -.12, .20), (.98, -.38, .20), (1.30, -.18, .18)), ev=(.12, 1.30), pente=.07, np=10, ns=9, Lp=lambda f: .86 + .30 * math.sin(math.pi * min(1, f * .85 + .1)) , Ls=lambda f: .66 + .10 * f, Lc=.38, rem=[(.072, 'pointe' if j < 10 else 'ronde', .10, .02, te_l) for j in range(19)], couv=[(.066, 'ronde', 0, 0, te_l) for _ in range(20)]),
+ queue=dict(p=(0, .60, .06), defs=[(.072, 'pointe', 0, .16 * np.sign(fy(j, 10)) * abs(fy(j, 10)) ** 2, te_l) for j in range(10)], ouv=.16, L=lambda a: .92 + .34 * a ** 1.6),
+ hanche=(.10, .10, -.20), tarse=.021, doigts=((-.42, .13), (0, .16), (.42, .13), (math.pi, .13)), m_patte=matiere('patte', (.016, .015, .015), .5), m_griffe=matiere('ongle', (.02, .018, .018), .35), gr=.62)
