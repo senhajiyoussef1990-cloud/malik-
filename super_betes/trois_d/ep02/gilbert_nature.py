@@ -79,7 +79,7 @@ MOU = dict(sortie=(-.02, -.20, -.13), langue=1.5, ouvre=.24, vitreux=1, clig=.36
 def bave(t, per=2.6):   # un filet de salive s'allonge, une goutte tombe
     bpy.context.view_layer.update(); M = GQ['T'].matrix_world; b = np.array(M @ Vector(GQ['bout'])); k = (t % per) / per; L = .02 + .10 * lisse(0, .74, k); z0 = float(relief(b[0], b[1])) + .03; q_ = max(0, (k - .76) * per); z = b[2] - L - 4.5 * q_ * q_; GF.location = (b[0], b[1], z) if z > z0 else (0, 0, -5); e = V3(b[0], b[1], max(z0, b[2] - L * (1 - lisse(.76, .86, k)) - .01)); bouge(FIL, tuyau([b, (b + e) / 2 + V3(.002, 0, 0), e], ([0, .5, 1], [.010, .004, .007]), 16, 8, up=(0, 1, 0)))
 def pose(t):
-    w = 2 * math.pi * t / SP_G['cycle']; P = PLAN[2:]
+    w = 2 * math.pi * t / SP_G['cycle']; P = {'dessusn': 'dessus', 'grosn': 'gros', 'degoutn': 'degout'}.get(PLAN[2:], PLAN[2:])
     if P == 'marche': quatre(t, PC['dep'], PC['cap'], 1.05, tl=(.015 * math.sin(w), -1.10, .72 + .02 * math.sin(2 * w - .5)), rot=(.26 + .03 * math.sin(2 * w - .8), .05 * math.sin(w), .06 * math.sin(w)), clig=cli(t, 1.1, 3.6), oreille=oreilles(t, 2.2), lat=.3 * math.sin(9 * t))
     elif P == 'portrait': s_ = math.sin(wv(.30, t)) * E(t, (.4, 0), (.7, 1), (1.7, 1), (2.0, .15), (3.0, .15), (3.2, 1)); quatre(t, PC['dep'], PC['cap'], 0, tl=(0, -1.12, .83 + .008 * s_), rot=(.02 + .015 * s_ + .04 * math.sin(1.1 * t), .04 * math.sin(.8 * t), -.26 + E(t, (1.9, 0), (2.25, .30), (3.6, .30), (4.0, 0))), clig=cli(t, 1.9, 3.7), lat=.30 * s_, plisse=.06 + .07 * s_, oreille=oreilles(t, 1.0, 2.9))
     elif P in ('mort', 'morts', 'mortn', 'route', 'flanc', 'dessus', 'arriere', 'mouches'): allonge(t, 1., (0, 0), PC.get('lac', 0.), .7, **MOU)
