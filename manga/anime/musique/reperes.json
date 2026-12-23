@@ -1,0 +1,13 @@
+{
+ "01": {"p01": "adieu~p01", "p04": "auto", "p09": "strategie@21.82", "p12": "seminaire", "p17": "strategie^p19", "p20": "calme", "p20b": "famille", "p21": "adieu~p22", "p24": "strategie^p26"},
+ "02": {"r01": "strategie@7.27", "p01": "strategie@0", "p04": "strategie^p08", "p08": "auto", "p13": "strategie^p15", "p15": "calme", "p19": "silence", "p20": "calme", "p21": "action@9.6", "p22": "strategie^p25"},
+ "03": {"r01": "strategie@7.27", "p04": "calme", "p08": "seminaire", "p10": "silence", "p11": "calme", "p11b": "strategie@21.82", "p11e": "famille", "p16": "strategie^p18", "p19": "adieu~p19b", "p20": "strategie@0", "p22": "famille", "p24": "strategie^p25"},
+ "04": {"r01": "strategie@7.27", "p01": "adieu~p02b", "p04": "strategie@21.82", "p07": "silence", "p08": "strategie^p10", "p12": "adieu^p13c", "p15": "calme", "p18": "strategie^p19c", "p20": "famille", "p21": "silence", "p22": "adieu@7.8", "p24": "seminaire", "p26": "strategie^p28"},
+ "05": {"r01": "strategie@7.27", "p01": "strategie@0", "p04": "strategie^p06", "p08": "seminaire", "p12": "strategie>p13b", "p14b": "seminaire", "p15": "strategie@21.82", "p16d": "tension", "p17": "calme", "p18": "strategie^p24"},
+ "06": {"r01": "strategie@7.27", "p01": "strategie@0", "p04": "strategie^p07", "p11": "strategie^p13b", "p15b": "adieu@7.8", "p16": "calme", "p17": "famille", "p19b": "calme", "p20": "strategie^p23"},
+ "07": {"r01": "strategie@7.27", "p04": "adieu~p05", "p07": "strategie@0", "p09": "adieu^p10", "p11": "strategie^p12", "p13": "strategie@21.82", "p14": "calme", "p15": "famille", "p17": "action^p21", "p22": "strategie@0", "p25": "strategie@21.82", "p28": "silence", "p30": "strategie^p31"},
+ "08": {"r01": "strategie@7.27", "p02": "adieu~p02c", "p04": "action@9.6", "p08": "strategie^p12b", "p14": "calme", "p15": "strategie@21.82", "p18": "adieu@0", "p21": "action^p23b", "p26": "strategie^p28"},
+ "09": {"r01": "strategie@7.27", "p01": "famille", "p04": "seminaire", "p05b": "strategie@0", "p07": "action@0", "p12": "strategie@21.82", "p13": "calme", "p14": "seminaire", "p19": "silence", "p19b": "strategie^p20", "p23": "adieu~p24", "p26": "strategie^p29"},
+ "10": {"r01": "strategie@7.27", "p01": "strategie@21.82", "p05": "strategie@0", "p09": "action^p10", "p18": "silence", "p18b": "calme", "p20": "strategie@0", "p22": "adieu^p26b", "p27": "famille", "p30": "adieu@7.8", "p32": "strategie^p35"},
+ "S2": {"t01": "adieu~t01", "t01b": "auto", "t06": "strategie^t07", "t10": "action^t10b", "t11": "suite", "t12": "auto"}
+}

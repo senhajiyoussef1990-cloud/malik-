@@ -43,8 +43,19 @@ def prend(nom, d):  # suite du thème là où il s'était arrêté, bouclé en f
         if fin and m == len(q) and len(q) > f: k += len(q) - f; pos = 0
         else: pos = (pos + m) % len(x); break
     TH[nom][1] = pos; return s
-FORCE = {'01': {'p26': 'heros'}, '07': {'p17': 'heros', 'p21b': 'famille'}, '08': {'p20': 'heros', 'p20b': 'heros', 'p21': 'heros', 'p22': 'heros', 'p23': 'heros', 'p23b': 'heros', 'p25': 'heros'},
-         '10': {**{k: 'heros' for k in 'p03 p05 p06 p07 p08 p09 p09b p09c p10 p12 p13 p14'.split()}, 'p20': 'choc', 'p22': 'famille', 'p37': 'heros'}}.get(n_, {})
+# --- repères : à partir de tel plan, telle musique, jusqu'au repère suivant (reperes.json)
+# 'theme@12.5' : entre à 12,5 s ; 'theme^p10' : son sommet tombe sur p10 ; 'theme~p23' : sa mélodie commence sur p23 ; '>' : la batterie entre ; 'auto' : ambiance du plan
+MARQUES = {'^': {'strategie': 36.36, 'action': 28.8, 'adieu': 39.26, 'priere': 42.16, 'souvenir': 45.59}, '~': {'adieu': 7.8, 'priere': 8.43, 'souvenir': 15.2}, '>': {'strategie': 7.27}}
+REP = json.loads((ICI / 'reperes.json').read_text()).get(n_, {}); DEB = {p['id']: p['debut'] for p in P}; FORCE = {}; cle = 'auto'
+assert set(REP) <= set(DEB), set(REP) - set(DEB)
+for p in P:
+    suite = REP.get(p['id']) == 'suite'   # la musique passe par-dessus le titre
+    if p['id'] in REP and not suite:
+        cle = REP[p['id']]; m = re.fullmatch(r'(\w+)([\^~>])(\w+)', cle)
+        if m:
+            t = MARQUES[m[2]][m[1]] - (DEB[m[3]] - p['debut']); cle = f'{m[1]}@{max(0, t):.2f}'
+            if t < -.5: print('repère trop loin', n_, p['id'], round(t, 1))
+    if cle != 'auto' and (suite or p['plan'] not in ('titre', 'fin')): FORCE[p['id']] = cle
 if len(sys.argv) > 3: FORCE = {**FORCE, **json.loads(Path(sys.argv[2]).read_text())}
 seg = []
 for i, p in enumerate(P):
@@ -53,16 +64,18 @@ for i, p in enumerate(P):
     else: seg.append([a, t0, t1])
 i = 1
 while i < len(seg):  # pas de changement de musique pour moins de 4 s
-    if seg[i][2] - seg[i][1] < 4 and seg[i][0] not in ('choc', 'fin'): seg[i - 1][2] = seg[i][2]; seg.pop(i)
+    if seg[i][2] - seg[i][1] < 4 and seg[i][0] not in ('choc', 'fin', 'silence'): seg[i - 1][2] = seg[i][2]; seg.pop(i)
     elif seg[i][0] == seg[i - 1][0]: seg[i - 1][2] = seg[i][2]; seg.pop(i)
     else: i += 1
 nt = 0
 for a, t0, t1 in seg:
     d = t1 - t0; nom = a
-    if a == 'fin': pose(mus, prend('menace', d) * bords(int(d * SR), .05, 2.5), t0, 1.2); continue
+    if a == 'fin':   # le thème en cours s'éteint sur l'écran de fin
+        av = seg[len(seg) - 2][0]; s = prend(av if '@' in av else 'menace', d); pose(mus, s * bords(len(s), .05, 2.8), t0, 1.0 if '@' in av else 1.2); continue
+    if a == 'silence': continue
     if a == 'choc' and d < 5: continue  # silence : seul l'impact résonne
     if a == 'tension': nom = ('tension', 'tension2')[nt % 2]; nt += 1
-    s = prend(nom, d + 1.0); pose(mus, s * bords(len(s), .5 if t0 else .05, 1.2), t0, 1.4 if nom.split('@')[0] in ('adieu', 'priere', 'souvenir') else 1)   # les thèmes intimes passent un peu devant
+    suite = seg[-1][0] == 'fin' and t1 == seg[-1][1] and '@' in a; s = prend(nom, d if suite else d + 1.0); pose(mus, s * bords(len(s), .5 if t0 else .05, .001 if suite else 1.2), t0, 1.4 if nom.split('@')[0] in ('adieu', 'priere', 'souvenir') else 1)   # les thèmes intimes passent un peu devant
 k = int(.3 * SR); c = np.concatenate([[0], np.cumsum(act)]); q = np.arange(len(act)) - k // 2; L = len(act)
 duck = 1 - .62 * (c[np.clip(q + k, 0, L)] - c[np.clip(q, 0, L)]) / k; mus *= duck[:, None]
 # --- ambiance du lieu
