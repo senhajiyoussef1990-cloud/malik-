@@ -285,6 +285,19 @@ function illustrationLoupe(c, X) { // on ne voit que ce qui confirme ce qu'on cr
   c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 8; c.beginPath(); c.arc(0, 0, R - 30, 3.6, 4.4); c.stroke(); c.restore();
   if (X.k > 2.4) { c.save(); c.globalAlpha = seg(X.k, 2.4, 2.7); c.fillStyle = '#d02a40'; c.font = '900 40px "Inter"'; c.textAlign = 'center'; c.translate(540, 520); c.rotate(-.03); c.fillText('ON NE VOIT QUE CE QU\'ON CROIT DÉJÀ', 0, 0); c.restore(); }
 }
+function coeur(c, x, y, r, coul) { c.save(); c.translate(x, y); c.scale(r / 50, r / 50); c.fillStyle = coul; c.beginPath(); c.moveTo(0, 42); c.bezierCurveTo(-80, -12, -44, -66, 0, -26); c.bezierCurveTo(44, -66, 80, -12, 0, 42); c.fill(); c.restore(); }
+function illustrationCoeurs(c, X) { // une pluie de cœurs, la jauge monte… puis plus rien : la personne s'éteint
+  const coupe = X.d * .62, plein = seg(X.k, .4, coupe - .4), vide = seg(X.k, coupe, coupe + .5), r = rng(21), gris = vide > .5;
+  c.save(); c.translate(540, 900); const s = 1 + .05 * Math.sin(X.t * 5) * (1 - vide), y = 26 * vide; c.scale(s, s);
+  c.fillStyle = gris ? '#8a8796' : '#e8b420'; c.beginPath(); c.arc(0, -150 + y, 74, 0, 7); c.fill(); trait(c, 6); c.stroke(); c.beginPath(); c.moveTo(-120, 70); c.quadraticCurveTo(-112, -70 + y, 0, -74 + y); c.quadraticCurveTo(112, -70 + y, 120, 70); c.closePath(); c.fill(); c.stroke();
+  trait(c, 7); for (const q of [-1, 1]) { c.beginPath(); gris ? (c.moveTo(q * 40, -150 + y), c.lineTo(q * 16, -156 + y)) : c.arc(q * 28, -152 + y, 12, Math.PI, 0); c.stroke(); }
+  c.beginPath(); c.arc(0, (gris ? -98 : -132) + y, 20, gris ? Math.PI + .5 : .4, gris ? -.5 : Math.PI - .4); c.stroke(); c.restore();
+  for (let i = 0; i < 34; i++) { const a = r() * 6.28, v = .5 + r() * .6, d0 = r(), t = 32 + r() * 34, nait = .3 + i / 34 * (coupe - 1.2); if (X.k < nait || X.k > coupe + .35) continue;
+    const k = ((X.k - nait) * v + d0 * .2) % 1, R = lerp(560, 120, k); c.globalAlpha = Math.min(1, k * 4) * (1 - vide); coeur(c, 540 + Math.cos(a) * R, 740 + Math.sin(a) * R * .42, t * (1 - k * .35), ['#ff3b7a', '#ff8ac0', '#e0408a'][i % 3]); }
+  c.globalAlpha = 1; const h = 380 * plein * (1 - vide);   // jauge d'affection
+  c.fillStyle = '#fff'; c.beginPath(); c.roundRect(906, 560, 64, 400, 32); c.fill(); c.save(); c.beginPath(); c.roundRect(906, 560, 64, 400, 32); c.clip(); c.fillStyle = '#ff3b7a'; c.fillRect(906, 960 - h, 64, h); c.restore(); trait(c, 6); c.beginPath(); c.roundRect(906, 560, 64, 400, 32); c.stroke(); coeur(c, 938, 520, 34, gris ? '#8a8796' : '#ff3b7a');
+  c.fillStyle = gris ? '#3a3346' : '#d02a40'; c.font = '900 42px "Inter"'; c.textAlign = 'left'; c.save(); c.translate(80, 560); c.rotate(-.05); c.fillText(gris ? 'PUIS… PLUS RIEN.' : 'TROP. TROP VITE.', 0, 0); c.restore();
+}
 function illustrationToutes(c, X) { // les neuf techniques de la saison, qui s'allument une à une
   const noms = ['PREUVE SOCIALE', 'PIED DANS LA PORTE', 'RÉCIPROCITÉ', 'DISSONANCE', 'ANCRAGE', 'ESCALADE', 'RECADRAGE', 'RARETÉ', 'BIAIS DE CONFIRMATION'];
   const lk = seg(X.k, 2.4, 3.4); if (lk > 0) { trait(c, 6, '#ffd25a'); c.setLineDash([14, 10]); c.beginPath(); for (let i = 0; i < 9 * lk; i++) { const x = 210 + (i % 3) * 330, y = 560 + Math.floor(i / 3) * 150; i ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); c.setLineDash([]); }
@@ -551,6 +564,19 @@ const PLANS = {
     vignette(c, .7);
   },
 
+  // petite carte cadeau rose, écrite à la main ; la signature arrive en dernier et la toile apparaît
+  carte(c, X) {
+    const p = X.plan, a = easeOut(seg(X.k, 0, .5)), z = lerp(.8, 1, a) * lerp(1, 1.1, easeInOut(seg(X.k, .5, X.d))), L = p.lignes || [], fs = X.d * .55, sg = seg(X.k, fs, fs + .35);
+    const f = c.createRadialGradient(540, 900, 100, 540, 900, 1200); f.addColorStop(0, '#5a2348'); f.addColorStop(1, '#12060f'); c.fillStyle = f; c.fillRect(0, 0, W, H);
+    c.save(); c.translate(540, 920 + (1 - a) * 500); c.rotate(lerp(.2, -.05, a)); c.scale(z, z);
+    c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 50; c.fillStyle = '#ffe3ef'; c.beginPath(); c.roundRect(-430, -430, 860, 860, 34); c.fill(); c.shadowBlur = 0;
+    c.save(); c.beginPath(); c.roundRect(-430, -430, 860, 860, 34); c.clip(); toileAraignee(c, 430, -430, seg(X.k, fs, fs + 1.2), 'rgba(200,40,120,.38)'); c.restore();
+    trait(c, 6, '#e0408a'); c.beginPath(); c.roundRect(-400, -400, 800, 800, 22); c.stroke(); c.textAlign = 'center'; c.fillStyle = '#b02868'; c.font = 'italic 700 84px "Comic Sans MS", cursive'; c.fillText(p.titre || '', -30, -240); coeur(c, 230, -268, 44, '#ff3b7a');
+    c.fillStyle = '#3a1a2c'; c.font = '600 88px "Comic Sans MS", cursive'; L.forEach((l, i) => { const d = .45 + i * (fs - .5) / Math.max(1, L.length); c.fillText(l.slice(0, Math.ceil(l.length * seg(X.k, d, d + .5))), 0, -50 + i * 120); });
+    if (sg > 0) { c.save(); c.translate(210, 300); c.scale(lerp(2.2, 1, easeOut(sg)), lerp(2.2, 1, easeOut(sg))); c.globalAlpha = sg; c.rotate(-.1); c.fillStyle = '#d02a40'; c.font = 'italic 900 190px "Comic Sans MS", cursive'; c.fillText(p.signature || '', 0, 0); c.restore(); }
+    c.restore(); vignette(c, .6);
+  },
+
   // un réseau social dans un téléphone : vidéo en direct, cœurs, commentaires, compteur d'abonnés
   feed(c, X) {
     const p = X.plan;
@@ -639,7 +665,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'temoin') illustrationTemoin(c, X); else if (p.illustration === 'mot') illustrationMot(c, X); else if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
+    if (p.illustration === 'coeurs') illustrationCoeurs(c, X); else if (p.illustration === 'temoin') illustrationTemoin(c, X); else if (p.illustration === 'mot') illustrationMot(c, X); else if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {

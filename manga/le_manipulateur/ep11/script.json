@@ -1,0 +1,1003 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "saison": 2,
+ "rythme": 1.18,
+ "numero": 1,
+ "titre": "Ici, tu es chez toi",
+ "suivant": "Épisode 2 : La porte fermée",
+ "plans": [
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ma petite sœur a disparu. Pourtant, elle est dans sa chambre.",
+    "jeu": "[inner voice, low, haunted]",
+    "off": true
+   },
+   "acteurs": [
+    {
+     "perso": "INES",
+     "expr": "ebloui",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "INES",
+   "expr": "joie",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Elle a douze ans. Et quelqu'un est en train de me la voler.",
+    "jeu": "[inner voice, tense]",
+    "off": true
+   },
+   "pad": 0.8
+  },
+  {
+   "id": "p03",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ],
+   "ligne": "SAISON 2 · ÉPISODE 1",
+   "toile": true,
+   "couleur": "#e0408a",
+   "yeux": "#ff8ad0",
+   "yeuxHalo": "#ff4fb0",
+   "kanji": "蜘蛛の巣"
+  },
+  {
+   "id": "p04",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Ça tourne, frère ! Trois, deux, un… Vas-y !",
+    "jeu": "[excited, playful]"
+   },
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "excite",
+     "x": 540,
+     "y": 1830,
+     "pose": "pointe"
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "joie",
+     "x": 540,
+     "y": 1830,
+     "pose": "mainsPoches"
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Salut, moi, c'est Rayan. Un homme nous a volé dix-huit mille euros. Et je vais vous montrer comment.",
+    "jeu": "[confident, to camera]"
+   }
+  },
+  {
+   "id": "p06",
+   "plan": "planche",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Victor en prison, Léa partie avec son carnet… Yanis et moi, on avait ouvert une chaîne. Pour que plus personne ne se fasse avoir.",
+    "jeu": "[calm, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "prison",
+      "acteurs": [
+       {
+        "perso": "VICTOR",
+        "expr": "sombre",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.3,
+     "scene": {
+      "decor": "pont",
+      "acteurs": [
+       {
+        "perso": "LEA",
+        "expr": "neutre",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.6,
+     "scene": {
+      "decor": "toit",
+      "acteurs": [
+       {
+        "perso": "YANIS",
+        "expr": "joie",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "YANIS",
+   "expr": "excite",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Cent mille abonnés, Rayan ! Cent mille ! On est des stars !",
+    "jeu": "[overjoyed, shouting]"
+   }
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "RAYAN",
+   "expr": "sourireTriste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "J'apprenais aux autres à se protéger. Et je n'ai rien vu chez moi.",
+    "jeu": "[inner voice, regretful]",
+    "off": true
+   },
+   "pad": 0.7
+  },
+  {
+   "id": "p09",
+   "plan": "scene",
+   "decor": "cuisine",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Inès, pose ce téléphone. On mange.",
+    "jeu": "[gentle, tired]"
+   },
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "neutre",
+     "x": 540,
+     "y": 1830
+    },
+    {
+     "perso": "INES",
+     "expr": "neutre",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "INES",
+   "expr": "neutre",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "INES",
+    "texte": "Deux minutes, maman. C'est important.",
+    "jeu": "[distracted]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "RAYAN",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Plus important que les pâtes de maman ? Impossible.",
+    "jeu": "[teasing, warm]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "INES",
+   "expr": "sombre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "INES",
+    "texte": "De toute façon, vous ne comprenez jamais rien.",
+    "jeu": "[annoyed, hurt]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "scene",
+   "decor": "cuisine",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Avant, elle me racontait tout.",
+    "jeu": "[sad, quiet]"
+   },
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "triste",
+     "x": 540,
+     "y": 1830
+    }
+   ],
+   "pad": 0.9
+  },
+  {
+   "id": "p14",
+   "plan": "scene",
+   "decor": "couloir",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Cette nuit-là, il y avait de la lumière sous sa porte. Et une voix. Une voix que je ne connaissais pas.",
+    "jeu": "[inner voice, whispering, suspense]",
+    "off": true
+   },
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "feed",
+   "ambiance": "toile",
+   "fond": "chambre",
+   "fondImage": "p01",
+   "basCom": 1335,
+   "compte": "@maelle.ardent",
+   "abonnes": [
+    2013400,
+    2013900
+   ],
+   "likes": 126000,
+   "commentaires": [
+    [
+     "@lilou.13",
+     "Tu es ma lumière 💖"
+    ],
+    [
+     "@noa_",
+     "Je me sens moins seul ici"
+    ],
+    [
+     "@ines.b",
+     "Coucou Maëlle !! 🌟"
+    ]
+   ],
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.2
+    }
+   ],
+   "scene": {
+    "decor": "studio",
+    "acteurs": [
+     {
+      "perso": "MAELLE",
+      "expr": "joie",
+      "x": 540,
+      "y": 1740
+     }
+    ]
+   },
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Coucou, mes étoiles ! Ici, personne ne te juge. Ici, tu es chez toi.",
+    "jeu": "[soft, warm, smiling, intimate]"
+   }
+  },
+  {
+   "id": "p16",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "MAELLE",
+   "expr": "joie",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Oh ! Inès est là ! Ma petite étoile ! Tu m'as manqué !",
+    "jeu": "[delighted, affectionate]"
+   }
+  },
+  {
+   "id": "p17",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "INES",
+   "expr": "ebloui",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "INES",
+    "texte": "Elle a dit mon prénom… Devant tout le monde !",
+    "jeu": "[amazed, breathless]"
+   }
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "MAELLE",
+   "expr": "charme",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Toi, tu n'es pas comme les autres. Je l'ai vu tout de suite.",
+    "jeu": "[gentle, slow, intimate]"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "planche",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "En dix secondes, elle a reçu deux cents cœurs. Deux cents inconnus, pour lui dire qu'elle était géniale.",
+    "jeu": "[uneasy, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       180
+      ],
+      [
+       1050,
+       180
+      ],
+      [
+       1050,
+       700
+      ],
+      [
+       30,
+       800
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "chambre",
+      "acteurs": [
+       {
+        "perso": "INES",
+        "expr": "joie",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       30,
+       840
+      ],
+      [
+       1050,
+       740
+      ],
+      [
+       1050,
+       1260
+      ],
+      [
+       30,
+       1300
+      ]
+     ],
+     "debut": 1.2,
+     "scene": {
+      "decor": "studio",
+      "acteurs": [
+       {
+        "perso": "MAELLE",
+        "expr": "joie",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       1340
+      ],
+      [
+       1050,
+       1300
+      ],
+      [
+       1050,
+       1880
+      ],
+      [
+       30,
+       1880
+      ]
+     ],
+     "debut": 2.6,
+     "scene": {
+      "decor": "chambre",
+      "acteurs": [
+       {
+        "perso": "INES",
+        "expr": "ebloui",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Inès ? À qui tu parles ?",
+    "jeu": "[worried]"
+   },
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "inquiet",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "INES",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "INES",
+    "texte": "À Maëlle. Elle, au moins, elle m'écoute.",
+    "jeu": "[defensive]"
+   }
+  },
+  {
+   "id": "p22",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Maëlle qui ?",
+    "jeu": "[suspicious]"
+   }
+  },
+  {
+   "id": "p23",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "INES",
+   "expr": "joie",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "INES",
+    "texte": "Maëlle Ardent ! Deux millions d'abonnés. Et c'est moi qu'elle a choisie.",
+    "jeu": "[proud, dreamy]"
+   }
+  },
+  {
+   "id": "p24",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Choisie. C'était le mot de Victor.",
+    "jeu": "[inner voice, chilled]",
+    "off": true
+   },
+   "effet": "focus",
+   "onomato": "ゴゴゴ",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 0.8
+  },
+  {
+   "id": "p25",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "J'ai tout regardé, frère. Elle ne dit que des gentillesses. C'est quoi, le problème ?",
+    "jeu": "[puzzled]"
+   },
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "sceptique",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    },
+    {
+     "perso": "RAYAN",
+     "expr": "sombre",
+     "x": 540,
+     "y": 1830,
+     "pose": "brasCroises"
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Justement. C'est trop. Trop gentil, trop vite, pour quelqu'un qu'elle n'a jamais vu.",
+    "jeu": "[serious]"
+   }
+  },
+  {
+   "id": "p27",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 11,
+   "nom": "LE LOVE BOMBING",
+   "illustration": "coeurs",
+   "pad": 1.4,
+   "points": [
+    "On te noie de compliments, très vite et très fort.",
+    "Tu t'y habitues… puis on te les retire, pour que tu obéisses.",
+    "Se protéger : un vrai lien prend du temps. Trop, trop vite : méfie-toi."
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle le love bombing : le bombardement d'amour. On te couvre de compliments, très vite, très fort. Et le jour où tu ne peux plus t'en passer… on te les retire.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p28",
+   "plan": "scene",
+   "decor": "chambre",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le lendemain, Maëlle n'a pas répondu. Pas un cœur. Pas un mot.",
+    "jeu": "[inner voice, sad]",
+    "off": true
+   },
+   "acteurs": [
+    {
+     "perso": "INES",
+     "expr": "triste",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "INES",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "INES",
+    "texte": "J'ai dû dire quelque chose de mal…",
+    "jeu": "[crying softly]"
+   },
+   "effet": "larmes"
+  },
+  {
+   "id": "p30",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Inès, regarde-moi. Tu n'as rien fait.",
+    "jeu": "[gentle, worried]"
+   }
+  },
+  {
+   "id": "p31",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "INES",
+   "expr": "honte",
+   "ambiance": "choc",
+   "voix": {
+    "perso": "INES",
+    "texte": "Si ! C'est à cause de toi ! Elle dit que tu es jaloux !",
+    "jeu": "[angry, crying]"
+   }
+  },
+  {
+   "id": "p32",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Elle t'a parlé… de moi ?",
+    "jeu": "[stunned, low]"
+   },
+   "pad": 0.7
+  },
+  {
+   "id": "p33",
+   "plan": "sms",
+   "ambiance": "menace",
+   "duree": 7.4,
+   "heure": "22:14",
+   "date": "jeudi 11 mars",
+   "expediteur": "Maëlle ♥",
+   "message": "Je te pardonne, mon étoile.\nMais n'en parle pas à ton frère.\nC'est notre secret.",
+   "signature": "♥",
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.6
+    }
+   ]
+  },
+  {
+   "id": "p34",
+   "plan": "gros",
+   "decor": "chambre",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Un adulte qui demande un secret à un enfant, ce n'est jamais un cadeau.",
+    "jeu": "[inner voice, firm]",
+    "off": true
+   }
+  },
+  {
+   "id": "p35",
+   "plan": "scene",
+   "decor": "cuisine",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Inès ? Il y a un colis pour toi.",
+    "jeu": "[surprised]"
+   },
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "neutre",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p36",
+   "plan": "scene",
+   "decor": "cuisine",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "INES",
+    "texte": "Des boucles d'oreilles en cœur ! Les mêmes que Maëlle !",
+    "jeu": "[overjoyed]"
+   },
+   "acteurs": [
+    {
+     "perso": "INES",
+     "expr": "joie",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p37",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Qui lui a donné notre adresse ?",
+    "jeu": "[alarmed]"
+   }
+  },
+  {
+   "id": "p38",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "INES",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "INES",
+    "texte": "Personne… Je te jure, maman.",
+    "jeu": "[small voice, scared]"
+   }
+  },
+  {
+   "id": "p39",
+   "plan": "carte",
+   "ambiance": "menace",
+   "titre": "Pour Inès",
+   "lignes": [
+    "Bienvenue",
+    "à la maison."
+   ],
+   "signature": "M.",
+   "pad": 1.6,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Dans la boîte, une carte. Signée d'une seule lettre.",
+    "jeu": "[inner voice, tense]",
+    "off": true
+   }
+  },
+  {
+   "id": "p40",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "M… Comme dans le carnet de Léa.",
+    "jeu": "[realizing, breathless]"
+   },
+   "effet": "focus",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p41",
+   "plan": "carnet",
+   "ambiance": "menace",
+   "titre": "Le Cercle",
+   "entoure": 1,
+   "onomato": "ゴゴゴ",
+   "pad": 0.8,
+   "lignes": [
+    "V. Sorel — Paris — arrêté.",
+    "M. — Lyon — 40 recrues.",
+    "K. — Marseille — 65 recrues.",
+    "Tout en haut : ???"
+   ],
+   "reprise": "ep10/voix/p34.wav",
+   "voix": {
+    "perso": "LEA",
+    "texte": "Victor n'était qu'un étage, Rayan. Il y en a d'autres. Dans d'autres villes.",
+    "jeu": "[low, serious]",
+    "off": true
+   }
+  },
+  {
+   "id": "p42",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le Cercle n'a pas disparu. Il a changé de visage.",
+    "jeu": "[low, determined]"
+   },
+   "pad": 0.8
+  },
+  {
+   "id": "p43",
+   "plan": "scene",
+   "decor": "studio",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "C'est bien elle ? La sœur de Rayan ?",
+    "jeu": "[calm, cold, quiet]"
+   },
+   "acteurs": [
+    {
+     "perso": "MAELLE",
+     "expr": "neutre",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p44",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "FERRAND",
+   "expr": "ruse",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "FERRAND",
+    "texte": "C'est elle. Et lui, il viendra la chercher.",
+    "jeu": "[cold, low, sure]"
+   },
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p45",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "MAELLE",
+   "expr": "ruse",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Parfait. C'est lui que je veux.",
+    "jeu": "[soft, sweet, menacing]"
+   },
+   "effet": "focus",
+   "onomato": "ゾクッ",
+   "final": true,
+   "pad": 2.6
+  },
+  {
+   "id": "p46",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "perso": "MAELLE",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

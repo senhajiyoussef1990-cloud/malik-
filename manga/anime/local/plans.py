@@ -6,6 +6,7 @@ DECOR={
 'cuisine':'small apartment kitchen, indoors, warm evening light, window','cuisineNuit':'small apartment kitchen, indoors, night, dark, dim blue moonlight',
 'chambre':'small bedroom, indoors, night, desk, blue light','rue':'european city street, buildings, golden hour',
 'seminaire':'luxurious conference hall, purple stage lights, dark background','pont':'under a concrete bridge, riverside, pillars, dusk',
+'couloir':'dark apartment hallway, indoors, night, closed door with pink light under the door','studio':'influencer livestream studio, pink neon lights, ring light, purple room, bokeh','prison':'dark prison cell, concrete wall, cold light from above',
 'college':'in front of a school building, school gate, daytime'}
 DECOR['cuisineSol']=DECOR['cuisine'];DECOR['cuisineNuitSol']=DECOR['cuisineNuit']
 SCENE='standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights'

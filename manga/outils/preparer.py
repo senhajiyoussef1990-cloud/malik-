@@ -13,13 +13,18 @@ def lire(f, sr=16000):
 def rogner(x, sr=16000, seuil=.012):  # silences en début/fin
     a = np.where(np.abs(x) > seuil)[0]
     return (a[0] / sr, a[-1] / sr) if len(a) else (0, len(x) / sr)
-t = 0.0; plans = []
+# voix pas encore enregistrée : durée estimée d'après les 400 répliques de la saison 1 (longueur du texte, ponctuation, débit du personnage)
+DEBIT = dict(RAYAN=.93, YANIS=.79, INES=.95, NADIA=1.12, LEA=1.22, VICTOR=1.13, MAELLE=1.25)
+def estime(v): t = v['texte']; return max(.6, (.037 * len(t) + .406 * sum(t.count(c) for c in '.!?…,:') - .25) * DEBIT.get(v['perso'], 1) * 1.18 / RYTHME)
+manque = []; t = 0.0; plans = []
 for p in S['plans']:
     q = dict(p)
     if 'voix' not in p and RYTHME != 1 and p['plan'] not in ('fin', 'titre'): q['duree'] = round(p['duree'] * .7, 3)
     if 'voix' in p:
         f = ep / 'voix' / f"{p['id']}.wav"
-        x = lire(f); d0, d1 = rogner(x)
+        if f.exists(): x = lire(f)
+        else: manque.append(p['id']); x = np.full(int(estime(p['voix']) * 16000), .1, np.float32)
+        d0, d1 = rogner(x)
         x = x[int(d0 * 16000):int(d1 * 16000)]
         n = int(len(x) / 16000 * FPS) + 1
         env = np.array([np.sqrt(np.mean(x[int(i * 16000 / FPS):int((i + 1) * 16000 / FPS)] ** 2) + 1e-9) for i in range(n)])
@@ -30,4 +35,5 @@ for p in S['plans']:
 E = {k: S[k] for k in ('serie', 'numero', 'titre', 'suivant')}; E['rythme'] = RYTHME
 E.update(fps=FPS, duree=round(t, 3), plans=plans)
 (ep / 'travail' / 'episode.json').write_text(json.dumps(E, ensure_ascii=False))
+if manque: print(f"PROVISOIRE : {len(manque)} voix manquantes, durées estimées")
 print(f"durée totale : {int(t // 60)} min {t % 60:.1f} s ({len(plans)} plans)")
