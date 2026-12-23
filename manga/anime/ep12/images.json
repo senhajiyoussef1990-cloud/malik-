@@ -29,11 +29,11 @@
 {
 "cle": "p01",
 "perso": "RAYAN",
-"action": "upper body, facing viewer, centered, knocking on door, raised fist, worried expression, raised eyebrows, plain dark red coat",
-"decor": "dark apartment hallway, indoors, night, soft pink light",
+"action": "portrait, head and shoulders, facing viewer, centered, worried expression, raised eyebrows, gentle eyes, closed mouth, bright face, plain dark red coat",
+"decor": "apartment hallway, indoors, night, soft warm light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 39112
+"graine": 301
 },
 {
 "cle": "p02",
@@ -74,11 +74,11 @@
 {
 "cle": "p06",
 "perso": "NADIA",
-"action": "portrait, head and shoulders, facing viewer, centered, determined expression, firm look, closed mouth",
+"action": "portrait, head and shoulders, facing viewer, centered, determined expression, firm look, closed mouth, single hair bun on top of head, hair up",
 "decor": "small apartment kitchen, indoors, night, ceiling lamp light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 690
+"graine": 306
 },
 {
 "cle": "p07",
@@ -164,11 +164,11 @@
 {
 "cle": "p19",
 "perso": "RAYAN",
-"action": "upper body, facing viewer, centered, standing in the dark, suspicious, wide eyes, pink light from below, closed mouth, plain dark red coat",
-"decor": "dark apartment hallway, indoors, night",
+"action": "portrait, head and shoulders, facing viewer, centered, suspicious, wide eyes, raised eyebrows, closed mouth, bright face, pink light on face, plain dark red coat",
+"decor": "apartment hallway, indoors, night, soft pink light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 42949
+"graine": 319
 },
 {
 "cle": "p20",
@@ -218,11 +218,11 @@
 {
 "cle": "p25",
 "perso": "INES",
-"action": "portrait, head and shoulders, facing viewer, centered, annoyed, frown, looking back, pink heart earrings, pink light on face, closed mouth",
+"action": "portrait, head and shoulders, facing viewer, centered, annoyed, frown, looking at viewer, pink heart earrings, pink light on face, closed mouth",
 "decor": "small bedroom, indoors, night, pink light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 13477
+"graine": 325
 },
 {
 "cle": "p26",
@@ -290,11 +290,11 @@
 {
 "cle": "p33",
 "perso": "INES",
-"action": "upper body, facing viewer, centered, sitting on floor, back against door, hugging knees, teary eyes, nostalgic sad smile, pink heart earrings",
-"decor": "small bedroom, indoors, night, wooden door behind, soft blue light",
+"action": "upper body, facing viewer, centered, sitting on floor, hugging knees, teary eyes, nostalgic sad smile, plain bright yellow hoodie, pink heart earrings",
+"decor": "small bedroom, indoors, night, wooden door behind, soft warm light",
 "w": 768,
 "h": 1344,
-"graine": 10946
+"graine": 333
 },
 {
 "cle": "p34",
@@ -317,11 +317,11 @@
 {
 "cle": "p36",
 "perso": "RAYAN",
-"action": "upper body, facing viewer, centered, laughing softly, eyes closed, happy, moved, plain dark red coat",
-"decor": "apartment hallway, indoors, night, soft warm light, blurry background",
+"action": "portrait, head and shoulders, facing viewer, centered, happy, moved, soft laugh, teary eyes, bright face, plain dark red coat",
+"decor": "apartment hallway, indoors, soft warm lamp light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 32763
+"graine": 336
 },
 {
 "cle": "p38",
@@ -344,11 +344,11 @@
 {
 "cle": "p41",
 "perso": "INES",
-"action": "portrait, face, facing viewer, centered, crying, tears streaming down face, eyes closed, pink heart earrings, pink light on face",
+"action": "portrait, face, facing viewer, centered, sobbing, sad, tears streaming down cheeks, looking down, trembling lips, furrowed brow, pink heart earrings",
 "decor": "small bedroom, indoors, night, dark room, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 33504
+"graine": 341
 },
 {
 "cle": "p42",
@@ -371,8 +371,8 @@
 {
 "cle": "p03_2",
 "perso": "",
-"action": "no humans, scenery, front view of a closed wooden bedroom door with a small handmade paper sign and star stickers, pink light glowing under the door",
-"decor": "dark hallway, indoors, night",
+"action": "(porte de p19_2, retouchée par porte.py)",
+"decor": "",
 "w": 768,
 "h": 1344,
 "graine": 87943
@@ -407,11 +407,11 @@
 {
 "cle": "p17_2",
 "perso": "MAELLE",
-"action": "upper body, facing viewer, centered, brushing hair with fingers, soft smile, looking at viewer, closed mouth",
+"action": "portrait, head and shoulders, facing viewer, centered, soft smile, tilted head, looking at viewer, closed mouth",
 "decor": "pink neon lights, glowing ring light behind, purple room, bokeh, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 82687
+"graine": 317
 },
 {
 "cle": "p19_2",
@@ -425,28 +425,37 @@
 {
 "cle": "p31_2",
 "perso": "INES",
-"action": "upper body, facing viewer, laughing, eyes closed, holding pink smartphone, pink heart earrings, pink glow on face",
+"action": "upper body, facing viewer, centered, sitting on bed, laughing, open mouth, happy, plain bright yellow hoodie, pink heart earrings, pink light on face",
 "decor": "small bedroom, indoors, night, dark room, pink light",
 "w": 768,
 "h": 1344,
-"graine": 6834
+"graine": 331
 },
 {
 "cle": "p32_2",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, facing viewer, centered, gentle soft eyes, tender smile, closed mouth, plain dark red coat",
-"decor": "dark apartment hallway, indoors, night, wooden door, soft warm light, blurry background",
+"action": "portrait, head and shoulders, facing viewer, centered, gentle soft eyes, tender smile, closed mouth, bright face, plain dark red coat",
+"decor": "apartment hallway, indoors, soft warm lamp light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 99899
+"graine": 332
 },
 {
 "cle": "p43_2",
 "perso": "",
-"action": "no humans, scenery, front view of a closed wooden bedroom door in darkness, no light, abandoned, ominous",
-"decor": "very dark hallway, indoors, night, faint blue moonlight",
+"action": "(porte de p19_2, retouchée par porte.py)",
+"decor": "",
 "w": 768,
 "h": 1344,
 "graine": 84345
+},
+{
+"cle": "p43_3",
+"perso": "",
+"action": "(porte de p19_2, retouchée par porte.py)",
+"decor": "",
+"w": 768,
+"h": 1344,
+"graine": 77121
 }
 ]

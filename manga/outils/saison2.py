@@ -121,7 +121,7 @@ E['12'] = dict(numero=2, titre='La porte fermée', suivant='Épisode 3 : La coac
  dict(id='p40', plan='contacts', ambiance='menace', duree=9.2, noms=['Lina 🌻', 'Rayan', 'Maman ♥'], reste='Maëlle ♥', sfx=[dict(nom='impact', a=1.09), dict(nom='impact', a=2.06), dict(nom='impact', a=3.54)]),
  gros('p41', 'chambre', 'INES', 'honte', v('INES', "Pardon, maman…", 'crying, whispering'), 'calme', effet='larmes'),
  scene('p42', 'couloir', [('RAYAN', 'inquiet')], v('RAYAN', "Inès ? Tu es toujours là ?", 'worried, soft'), 'calme', pad=1),
- gros('p43', 'couloir', 'RAYAN', 'choc', v('RAYAN', "Elle n'a pas répondu. Et sous la porte… la lumière s'est éteinte.", 'inner voice, haunted', True), 'menace', final=True, onomato='シーン', pad=2.6),
+ gros('p43', 'couloir', 'RAYAN', 'choc', v('RAYAN', "Elle n'a pas répondu. Et sous la porte… la lumière s'est éteinte.", 'inner voice, haunted', True), 'menace', final=True, onomato='シーン', coupes=[1.9, 3.1], mouv=[None, [1.02, 1.07, .5, .5, .5, .5], [1.07, 1.14, .5, .5, .5, .5]], pad=4.2),
  dict(id='p44', plan='fin', duree=4.5, ambiance='fin', perso='INES', expr='triste', sfx=IMP)])
 if __name__ == '__main__':
     for n in sys.argv[1:]:
