@@ -100,3 +100,12 @@ No LoRA keys associated to CLIPTextModelWithProjection found with the prefix='te
 The config attributes {'skip_prk_steps': True} were passed to LCMScheduler, but are not expected and will be ignored. Please verify your scheduler_config.json configuration file.
 There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
 epMAELLE buste_0 MAELLE 32
+epMAELLE buste_1 MAELLE 28
+epMAELLE buste_2 MAELLE 27
+epMAELLE buste_3 MAELLE 26
+epMAELLE buste_4 MAELLE 26
+epMAELLE pied_0 MAELLE 29
+epMAELLE pied_1 MAELLE 34
+epMAELLE pied_2 MAELLE 26
+epMAELLE pied_3 MAELLE 27
+epS2 t01 RAYAN 31
