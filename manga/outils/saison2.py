@@ -68,6 +68,61 @@ E['11'] = dict(numero=1, titre='Ici, tu es chez toi', suivant='Épisode 2 : La p
  gros('p44', 'studio', 'FERRAND', 'ruse', v('FERRAND', "C'est elle. Et lui, il viendra la chercher.", 'cold, low, sure'), 'toile', sfx=IMP),
  gros('p45', 'studio', 'MAELLE', 'ruse', v('MAELLE', "Parfait. C'est lui que je veux.", 'soft, sweet, menacing'), 'toile', effet='focus', onomato='ゾクッ', final=True, pad=2.6),
  dict(id='p46', plan='fin', duree=4.5, ambiance='fin', perso='MAELLE', sfx=IMP)])
+E['12'] = dict(numero=2, titre='La porte fermée', suivant='Épisode 3 : La coach', plans=[
+ planche('r01', [('studio', 'MAELLE', 'joie'), ('chambre', 'INES', 'ebloui'), ('cuisine', 'RAYAN', 'choc')], v('RAYAN', "Maëlle a choisi ma petite sœur. Et sa lettre est dans le carnet noir : M.", 'calm, quick, narrating', True), [0, 1.2, 2.6], 'tension', decor='studio', recap=True, pad=2, sfx=[dict(nom='glitch', a=0)]),
+ # --- accroche
+ scene('p01', 'couloir', [('RAYAN', 'inquiet')], v('RAYAN', "Inès, ouvre. S'il te plaît.", 'soft, worried'), 'calme'),
+ gros('p02', 'chambre', 'INES', 'sombre', v('INES', "Laisse-moi tranquille !", 'shouting, angry'), 'calme'),
+ gros('p03', 'couloir', 'RAYAN', 'sourireTriste', v('RAYAN', "Toute sa vie, ma sœur a rêvé d'une porte qui ferme. Maintenant qu'elle l'a, elle la ferme sur nous.", 'inner voice, sad', True), 'calme', pad=.8),
+ dict(id='p04', plan='titre', duree=3.2, ambiance='choc', sfx=[dict(nom='impact', a=.1)], ligne='SAISON 2 · ÉPISODE 2', **ROSE),
+ # --- l'interdiction
+ scene('p05', 'cuisine', [('RAYAN', 'determine'), ('NADIA', 'inquiet')], v('RAYAN', "Maman, cette femme est dangereuse. Elle fait partie du Cercle.", 'urgent, serious'), 'tension'),
+ gros('p06', 'cuisine', 'NADIA', 'determine', v('NADIA', "Alors c'est simple. Je lui prends son téléphone.", 'firm'), 'tension'),
+ gros('p07', 'cuisine', 'RAYAN', 'sombre', v('RAYAN', "On croyait la protéger. C'était exactement ce que Maëlle attendait.", 'inner voice, ominous', True), 'tension', pad=.7),
+ scene('p08', 'chambre', [('NADIA', 'determine')], v('NADIA', "Donne-moi ça, Inès. C'est pour ton bien.", 'firm, tired'), 'calme'),
+ gros('p09', 'chambre', 'INES', 'honte', v('INES', "Elle avait raison ! Elle m'avait dit que vous feriez ça !", 'crying, shouting'), 'choc'),
+ gros('p10', 'chambre', 'RAYAN', 'choc', v('RAYAN', "Elle t'avait dit quoi ?", 'shocked, low'), 'menace'),
+ dict(id='p11', plan='feed', ambiance='toile', fond='chambre', fondImage='p02', basCom=1335, compte='@maelle.ardent', abonnes=[2041200, 2041600], likes=141000, commentaires=[['@noa_', 'Ma famille, c\'est vous 💖'], ['@lilou.13', 'Tellement vrai 😭'], ['@ines.b', 'Je ne partirai jamais 🌟']],
+      scene=dict(decor='studio', acteurs=[dict(perso='MAELLE', expr='triste', x=540, y=1740)]), voix=v('MAELLE', "Un jour, ta famille voudra nous séparer, ma petite étoile. Ce jour-là, tu sauras qui t'aime vraiment.", 'soft, sad, intimate')),
+ gros('p12', 'chambre', 'RAYAN', 'sombre', v('RAYAN', "Elle avait tout prévu. Chaque fois qu'on protégeait Inès, on lui donnait raison.", 'inner voice, chilled', True), 'menace', effet='focus', sfx=IMP),
+ # --- les amies
+ scene('p13', 'cuisineNuit', [('RAYAN', 'inquiet', 'regardeTel')], v('RAYAN', "Cette nuit-là, son téléphone a vibré dans le tiroir de la cuisine.", 'inner voice, quiet', True), 'calme'),
+ dict(id='p14', plan='sms', ambiance='calme', duree=7.4, fond='cuisineNuit', heure='23:06', date='mercredi 17 mars', expediteur='Lina 🌻', message="Inès ? C'est mon 14e message.\nJ'ai fait quelque chose ?\nTu me manques…", signature='💔', doux=True, sfx=[dict(nom='vibre', a=.6)]),
+ scene('p15', 'toit', [('YANIS', 'inquiet')], v('YANIS', "Lina ? Mais c'est sa meilleure amie depuis la maternelle !", 'surprised'), 'calme'),
+ gros('p16', 'toit', 'RAYAN', 'sombre', v('RAYAN', "Elle ne lui répond plus depuis trois semaines. Ni à Lina, ni à personne.", 'low, worried'), 'calme'),
+ gros('p17', 'studio', 'MAELLE', 'charme', v('MAELLE', "Une vraie amie comprendrait, Inès. Les autres… elles sont juste jalouses de ta lumière.", 'gentle, slow, sweet'), 'toile'),
+ dict(id='p18', plan='technique', ambiance='calme', numero=12, nom="L'ISOLEMENT", illustration='fils', pad=1.4, points=["On te répète que les autres ne te comprennent pas.", "Tu t'éloignes d'eux… et il ne reste qu'une seule voix.", "Se protéger : qui t'aime ne te demande jamais de choisir."],
+      voix=v('RAYAN', "Ça s'appelle l'isolement. On coupe les fils, un par un. Les amis. Le frère. La mère. Et quand tu es seul… tu n'écoutes plus qu'une seule voix.", 'calm, explanatory', True)),
+ # --- le deuxième téléphone
+ scene('p19', 'couloir', [('RAYAN', 'inquiet')], v('RAYAN', "On avait pris son téléphone. Pourtant, la lumière rose est revenue sous sa porte.", 'inner voice, suspense', True), 'toile'),
+ scene('p20', 'chambre', [('INES', 'ebloui', 'regardeTel')], v('RAYAN', "Dans le colis, il n'y avait pas que des boucles d'oreilles.", 'inner voice, realizing', True), 'toile', effet='focus', sfx=IMP, pad=.8),
+ # --- l'anniversaire
+ scene('p21', 'cuisine', [('NADIA', 'joie')], v('RAYAN', "Le samedi, c'était l'anniversaire de maman.", 'inner voice, tender', True), 'famille'),
+ gros('p22', 'cuisine', 'YANIS', 'excite', v('YANIS', "Joyeux anniversaire, Nadia ! Il a l'air trop bon, ce gâteau !", 'cheerful, loud'), 'famille'),
+ gros('p23', 'cuisine', 'NADIA', 'sourireTriste', v('NADIA', "On attend encore un peu. Elle va venir.", 'hopeful, soft'), 'famille'),
+ scene('p24', 'couloir', [('RAYAN', 'inquiet')], v('RAYAN', "Inès ? Maman va souffler ses bougies.", 'gentle, through a door'), 'calme'),
+ gros('p25', 'chambre', 'INES', 'sombre', v('INES', "Chut ! Je suis en live !", 'whispering, annoyed'), 'toile'),
+ gros('p26', 'couloir', 'RAYAN', 'triste', v('RAYAN', "C'est son anniversaire, Inès.", 'quiet, hurt'), 'calme'),
+ gros('p27', 'chambre', 'INES', 'choc', v('INES', "C'est… aujourd'hui ?", 'small voice, shocked'), 'calme', pad=.7),
+ gros('p28', 'studio', 'MAELLE', 'ruse', v('MAELLE', "Inès, ma puce ? Tu nous quittes ? Maintenant ?", 'sweet, hurt, manipulative'), 'toile'),
+ gros('p29', 'chambre', 'INES', 'triste', v('INES', "Non… Non, je reste.", 'torn, very quiet'), 'toile', pad=.8),
+ scene('p30', 'cuisine', [('NADIA', 'triste')], v('NADIA', "Ce n'est pas grave, mon chéri. Ce n'est pas grave.", 'holding back tears, tender'), 'calme'),
+ scene('p31', 'cuisineNuit', [('NADIA', 'triste')], v('RAYAN', "Elle a soufflé ses bougies sans elle. Et de l'autre côté du mur, ma sœur riait.", 'inner voice, heartbroken', True), 'calme', effet='larmes', pad=1),
+ # --- derrière la porte
+ scene('p32', 'couloir', [('RAYAN', 'triste')], v('RAYAN', "Je ne viens pas te gronder. Je reste là, c'est tout. Même si tu ne dis rien.", 'very gentle, sitting against a door'), 'calme', pad=1),
+ gros('p33', 'chambre', 'INES', 'triste', v('INES', "Rayan… Tu te souviens, quand on dormait tous dans la même chambre ?", 'small voice, nostalgic'), 'calme'),
+ gros('p34', 'couloir', 'RAYAN', 'sourireTriste', v('RAYAN', "Bien sûr. Tu ronflais.", 'smiling, tender'), 'famille'),
+ gros('p35', 'chambre', 'INES', 'joie', v('INES', "C'est toi qui ronflais !", 'laughing through tears'), 'famille'),
+ gros('p36', 'couloir', 'RAYAN', 'joie', v('RAYAN', "Pendant une minute, j'ai retrouvé ma sœur.", 'inner voice, moved', True), 'famille', pad=.9),
+ # --- la chute
+ dict(id='p37', plan='sms', ambiance='menace', duree=7.4, fond='chambre', heure='21:48', date='samedi 20 mars', expediteur='Maëlle ♥', message="Il est derrière ta porte, hein ?\nC'est comme ça qu'ils font.\nEux ou nous, mon étoile.", signature='♥', sfx=[dict(nom='vibre', a=.6)]),
+ gros('p38', 'chambre', 'INES', 'inquiet', v('INES', "Mais… c'est ma famille.", 'trembling, whispering'), 'menace'),
+ gros('p39', 'studio', 'MAELLE', 'joie', v('MAELLE', "Non, Inès. Ta famille, c'est nous.", 'soft, warm, chilling'), 'toile'),
+ dict(id='p40', plan='contacts', ambiance='menace', duree=9.2, noms=['Lina 🌻', 'Rayan', 'Maman ♥'], reste='Maëlle ♥', sfx=[dict(nom='impact', a=1.09), dict(nom='impact', a=2.06), dict(nom='impact', a=3.54)]),
+ gros('p41', 'chambre', 'INES', 'honte', v('INES', "Pardon, maman…", 'crying, whispering'), 'calme', effet='larmes'),
+ scene('p42', 'couloir', [('RAYAN', 'inquiet')], v('RAYAN', "Inès ? Tu es toujours là ?", 'worried, soft'), 'calme', pad=1),
+ gros('p43', 'couloir', 'RAYAN', 'choc', v('RAYAN', "Elle n'a pas répondu. Et sous la porte… la lumière s'est éteinte.", 'inner voice, haunted', True), 'menace', final=True, onomato='シーン', pad=2.6),
+ dict(id='p44', plan='fin', duree=4.5, ambiance='fin', perso='INES', expr='triste', sfx=IMP)])
 if __name__ == '__main__':
     for n in sys.argv[1:]:
         S = dict(serie='LE MANIPULATEUR', saison=2, rythme=1.18, **E[n]); D = R / f'ep{n}'; (D / 'voix').mkdir(parents=True, exist_ok=True)

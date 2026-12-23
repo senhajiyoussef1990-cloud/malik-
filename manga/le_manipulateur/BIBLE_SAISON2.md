@@ -13,6 +13,7 @@
 - **Maëlle Ardent** (« M. — Lyon »), 26 ans : cheveux roses ondulés, yeux roses, boucles d'oreilles en cœur, veste blanche. Douce, lumineuse, jamais un mot plus haut que l'autre. Ses abonnés sont ses « étoiles ».
 - **Inès**, 12 ans : la cible. Drôle et lucide en saison 1, elle s'éteint peu à peu.
 - **Rayan et Yanis** : ils tiennent une chaîne qui explique les techniques de manipulation (100 000 abonnés).
+- **Lina** 🌻 : la meilleure amie d'Inès depuis la maternelle, abandonnée sans explication (on ne la voit que par ses messages).
 - **Nadia** : elle perd sa fille sans comprendre comment.
 - **Ferrand** : il travaille pour « Tout en haut » depuis toujours. Il surveillait Victor, il surveille Maëlle.
 - **Victor**, en prison : il propose son aide. À quel prix ?
@@ -22,7 +23,7 @@
 | Ép. | Fichier | Titre | Technique | Dernière image |
 |---|---|---|---|---|
 | 1 | ep11 | Ici, tu es chez toi | Le love bombing | Ferrand est derrière Maëlle : « C'est lui que je veux. » |
-| 2 | ep12 | La porte fermée | L'isolement | Inès efface sa famille de son téléphone. |
+| 2 | ep12 | La porte fermée | L'isolement | Inès efface Lina, Rayan et sa mère de son téléphone. La lumière s'éteint sous sa porte. |
 | 3 | ep13 | La coach | L'autorité | Le collège d'Inès invite Maëlle à parler aux élèves. |
 | 4 | ep14 | Tout le monde l'aime | L'effet de halo | Rayan entre dans le studio : « Bonjour, ambassadeur. » |
 | 5 | ep15 | C'est ta faute | La culpabilisation | Léa est de retour : « Maëlle était ma meilleure amie. » |
