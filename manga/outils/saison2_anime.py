@@ -8,11 +8,12 @@ for f in (A / 'voix').glob('*.wav'):
     if f.stem != 't06': shutil.copy(f, B / 'voix' / f.name)
 for nom, a, b in (('t06', 0, 1.05), ('t06b', 1.15, 4.8)):   # « Celle de Lyon. » sur le carnet, la suite sur le visage de Léa
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(a), '-to', str(b), '-i', A / 'voix/t06.wav', B / 'voix' / f'{nom}.wav'], check=True)
-P['t01'].update(coupes=[1.45, 2.53], sfx=[])
+P['t01'].update(coupes=[1.45, 2.53], sfx=[], mouv=[None, None, [1.0, 1.04, .5, .5, .3, .3]])
 P['t02'].update(fondImage='t01b', basCom=1335)
 P['t06']['voix']['texte'] = 'Celle de Lyon.'; P['t06'].update(avant=1.55, pad=1.5, onomato_a=2.3)
 P['t07'].update(coupes=[2.2, 4.85], decor='prison')
 P['t10']['cases'][2]['scene'].update(decor='chambre', acteurs=[dict(perso='INES', expr='ebloui', x=540, y=1810)])
+P['t10']['cases'][1]['fy'] = .5; P['t10']['cases'][2]['fy'] = .62
 P['t11'].update(ambiance='toile')
 neufs = {
  't01': dict(id='t01b', plan='scene', decor='chambre', ambiance='toile', duree=3.1, sfx=[dict(nom='vibre', a=.15), dict(nom='glitch', a=1.7)], acteurs=[dict(perso='INES', expr='ebloui', x=540, y=1860)]),
