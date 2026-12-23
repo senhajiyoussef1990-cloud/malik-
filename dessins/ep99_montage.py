@@ -32,11 +32,11 @@ def video():
     open(f"{TMP}/l.txt", "w").write("".join(f"file '{j:02d}.mp4'\n" for j in range(J)))
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-i", f"{TMP}/l.txt", "-i", f"{SO}/ep99.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-t", str(TOTAL), *AAC, f"{SO}/{NOM}.mp4"])
 def youtube():
-    """même vidéo + écran « Abonne-toi » (6 s), cloche au clic"""
-    c = TOTAL - .45; n = 6.; O = f"{R}/outils_commun/fin_abonne.mp4"
-    fc = (f"[0:v]trim=0:{c},setpts=PTS-STARTPTS,fps=60,format=yuv420p[v0];[0:v]trim=start={TOTAL - .9}:duration=0.02,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={n},fps=60,boxblur=14[fo];[1:v]fps=60,setsar=1[ca];[fo][ca]overlay=0:555:shortest=1,format=yuv420p,trim=0:{n},setpts=PTS-STARTPTS[v1];[v0][v1]concat=n=2:v=1:a=0[v];"
-          f"[0:a]atrim=0:{c},asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo:sample_rates=48000[a0];[2:a]volume=.5,adelay=2050|2050,apad,atrim=0:{n},aformat=channel_layouts=stereo:sample_rates=48000[a1];[a0][a1]concat=n=2:v=0:a=1[a]")
-    run(["ffmpeg", "-y", "-v", "error", "-i", f"{SO}/{NOM}.mp4", "-i", O, "-i", f"{R}/neuf99/audio/sfx_ding.wav", "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18M", "-pix_fmt", "yuv420p", *AAC, f"{SO}/{NOM}_YouTube.mp4"])
+    """même vidéo + écran « Abonne-toi » en dessin animé (6 s, fin_abonne.py), cloche au clic"""
+    c = TOTAL - .45; O = f"{R}/outils_commun/fin_abonne_da.mp4"; X = f"{R}/neuf99/audio/sfx_"; st = "aformat=channel_layouts=stereo:sample_rates=48000"
+    fc = (f"[0:v]trim=0:{c},setpts=PTS-STARTPTS,fps=60,format=yuv420p,setsar=1[v0];[1:v]fps=60,format=yuv420p,setsar=1[v1];[v0][v1]concat=n=2:v=1:a=0[v];[0:a]atrim=0:{c},asetpts=PTS-STARTPTS,{st}[a0];"
+          f"[2:a]volume=.5,adelay=2050:all=1,{st}[d];[3:a]volume=.35,adelay=100:all=1,{st}[s];[d][s]amix=inputs=2:normalize=0,apad,atrim=0:6[a1];[a0][a1]concat=n=2:v=0:a=1[a]")
+    run(["ffmpeg", "-y", "-v", "error", "-i", f"{SO}/{NOM}.mp4", "-i", O, "-i", X + "ding.wav", "-i", X + "swish.wav", "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18M", "-pix_fmt", "yuv420p", *AAC, f"{SO}/{NOM}_YouTube.mp4"])
 if __name__ == "__main__":
     if A_[0] == "--part": rendre(int(A_[1]))
     else: [globals()[x]() for x in A_]
