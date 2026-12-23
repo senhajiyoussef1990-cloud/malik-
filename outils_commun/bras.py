@@ -35,14 +35,18 @@ def pli(taille, a, b, creux, ep):
         c = a + d * t + n * creux * 4 * t * (1 - t); w = ep * (1 - t) ** .8 * min(1, .35 + t * 5); u = n / (np.linalg.norm(n) + 1e-6); H.append(c + u * w / 2); B.append(c - u * w / 2)
     return poly(taille, H + B[::-1])
 
-def manche(im, M, st, S, E, W, plis=1.):
-    """dessine la manche et le poignet dans l'image (float32 BGR) ; M : repère du dessin → image"""
+def manche(im, M, st, S, E, W, plis=1., avant=False):
+    """dessine la manche et le poignet dans l'image (float32 BGR) ; M : repère du dessin → image.
+    avant : ne dessine que l'avant-bras (quand il passe devant la veste)"""
     k = math.hypot(M[0, 0], M[1, 0]); q = 2; S, E, W = (applique(M, p) for p in (S, E, W)); g = (max(st.r) + st.ep + st.l_man + 6) * k; Q = np.array([S, E, W])
     x0, y0 = np.floor(Q.min(0) - g).astype(int); x1, y1 = np.ceil(Q.max(0) + g).astype(int); x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(im.shape[1], x1), min(im.shape[0], y1)
     if x1 <= x0 or y1 <= y0: return
     o = pt((x0, y0)); s = k * q; T = ((y1 - y0) * q, (x1 - x0) * q); S, E, W = ((p - o) * q for p in (S, E, W)); u = (W - E) / (np.linalg.norm(W - E) + 1e-6); n = pt((-u[1], u[0]))
     P, U = ligne(S, E, W); R = np.interp(U, [0, 1, 2], st.r) * s; yy, xx = np.mgrid[0:T[0], 0:T[1]].astype(np.float32); av = (xx - W[0]) * u[0] + (yy - W[1]) * u[1]
-    F = boudin(T, P, R) * np.clip(.5 - av, 0, 1); O = boudin(T, P, R + st.ep * s) * np.clip(.5 - av + st.ep * s, 0, 1)
+    i = int(np.searchsorted(U, 1.62)); D = lambda e, c: np.maximum(boudin(T, P[:i], R[:i] + e), boudin(T, P[i - 1:], R[i - 1:] + e) * np.clip(.5 - av + c, 0, 1))      # bout plat, sans entamer le haut du bras replié
+    F = D(0, 0); O = D(st.ep * s, st.ep * s)
+    if avant:
+        j = int(np.searchsorted(U, 1.02)); O = np.minimum(O, boudin(T, P[j:], R[j:] + st.ep * s))
     c = np.empty(T + (3,), np.float32); c[:] = st.clair
     if st.tissu is not None:                                             # tissu : chaque moitié suit la direction de son segment
         t = st.tissu; bi = (S - E) / (np.linalg.norm(S - E) + 1e-6) - u * -1 * -1; cote = (xx - E[0]) * ((W - E) / (np.linalg.norm(W - E) + 1e-6) - (S - E) / (np.linalg.norm(S - E) + 1e-6))[0] + (yy - E[1]) * ((W - E) / (np.linalg.norm(W - E) + 1e-6) - (S - E) / (np.linalg.norm(S - E) + 1e-6))[1]

@@ -8,9 +8,10 @@ from essai2 import *
 import bras as AR
 from mains import main, tissu_renard
 FPS = 60
+V.CAM[3] = (V.CAM[3][0] * .97, V.CAM[3][1] + 12, V.CAM[3][2]); V.CAM[5] = (1.43, 392, 975)
 CR = AR.Style((206, 235, 250), (146, 179, 223), (232, 246, 254), (29, 38, 62), (44, 46, 38), 5, ((214, 239, 252), (160, 190, 228)), 37, 30, 11)
 BR = AR.Style((36, 50, 91), (22, 31, 57), (60, 80, 130), (14, 16, 24), (35, 36, 31), 4.4, ((236, 243, 245), (190, 205, 212)), 27, 6, 11, tissu=tissu_renard())
-EPAULE = {"mouton": ((395, 520), (572, 503)), "renard": ((292, 374), (538, 384))}      # épaules gauche / droite (à l'écran)
+EPAULE = {"mouton": ((395, 520), (572, 503)), "renard": ((295, 384), (520, 384))}      # épaules gauche / droite (à l'écran)
 
 @functools.lru_cache(None)
 def nu(q):
@@ -19,31 +20,54 @@ def nu(q):
     if q == "renard":
         d = cle("renard_doigt")[:768]; s = accorde(d, s); n, m = sans("renard", "croise"); a = cv2.GaussianBlur(ndi.binary_dilation(m, iterations=2).astype(np.float32), (0, 0), 1.2)[:768, :, None]; s = (s * (1 - a) + n[:768] * a).astype(np.uint8)
     else: s = accorde(sans("mouton", "presente")[0][:768], s)
-    base[:h] = s[:h]; p, t, sol = PIED[q]; return detoure(base, t, sol)
+    base[:h] = s[:h]; p, t, sol = PIED[q]; c = detoure(base, t, sol)
+    def vide(y0, y1, x0, x1, f):                                         # emmanchure vidée jusqu'au bord de la veste : la manche passe derrière
+        z = base[y0:y1, x0:x1].astype(int); d = ndi.binary_opening(f(z)); L = np.array([x0 + np.where(l)[0].max() if l.any() else -1 for l in d]); ok = L > 0; Y = np.arange(y0, y1)
+        L = ndi.gaussian_filter1d(ndi.median_filter(np.interp(Y, Y[ok], L[ok]), 9), 3); m = np.ones(c.shape[:2], bool); a, b = Y[ok].min() - 9, Y[ok].max() + 9
+        for y in range(a, b): m[y, :int(L[min(max(y, Y[0]), Y[-1]) - y0]) + 2] = False
+        n = calque(c, m, .7); al = n[..., 3]; al = al / 255 if al.max() > 1.5 else al; o = ndi.binary_opening(al > .5, np.ones((3, 3)), iterations=4)      # pointes de trait restées seules
+        k = np.ones(c.shape[:2], bool); zz = (slice(a - 14, b + 14), slice(x0 - 60, x1 + 14)); k[zz] = ndi.binary_dilation(o, iterations=2)[zz]; return calque(n, k, .7)
+    if q == "renard": c = vide(340, 455, 280, 326, lambda z: (z[..., 2] - z[..., 0] > 105) & (z[..., 2] > 150))
+    else: c = vide(440, 580, 345, 392, lambda z: (z.min(-1) > 150) & (z[..., 2] < 254) & (z[..., 2] - z[..., 0] > 12))
+    return c
+
+SOUS = {"mouton": ((240, 330), [(200, 262), (232, 274), (335, 363), (400, 375), (470, 376), (512, 364), (640, 232), (655, 223), (700, 223), (760, 212), (900, 212), (900, 700), (0, 700), (0, 262)]),
+        "renard": ((240, 180), [(285, 284), (318, 284), (324, 294), (390, 320), (450, 354), (475, 354), (508, 304), (530, 300), (900, 300), (900, 600), (0, 600), (0, 284)])}      # col et veste restés collés sous le menton
+@functools.lru_cache(None)
+def tete_nette(q, bouche, yeux):
+    c = tete(q, {"mouton": "presente", "renard": "croise"}[q], bouche, yeux); (x, y), P = SOUS[q]; return calque(c, ~polygone(c.shape, [(x + a * .4, y + b * .4) for a, b in P]), .7)
 
 def canal(t, K, retard=(0, 0, .025, .025, .055)):
     """angles et longueurs du bras à l'instant t ; l'avant-bras puis la main suivent avec un léger retard"""
     return [cles(t - r, *[(u, v[i]) for u, v in K]) for i, r in enumerate(retard)]
-def bras_(im, G, st, S, c, nom, mir=False, ph=0., t=0.):
-    a1, l1, a2, l2, ah = c; a1 += .7 * math.sin(4.1 * t + ph); a2 += 1.1 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); AR.manche(im, G, st, *q)
+def main_(*a, **o): bras_(*a, **o, manche=False)
+def bras_(im, G, st, S, c, nom, mir=False, ph=0., t=0., avant=False, seul=False, manche=True):
+    a1, l1, a2, l2, ah = c; a1 += .7 * math.sin(4.1 * t + ph); a2 += 1.1 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2)
+    if manche: AR.manche(im, G, st, *q, avant=avant)
+    if seul: return
     k, an, di = main(nom); pose_calque(im, k, G @ AR.cale(an, di, q[2] + AR.dirige(a2) * (st.l_man - 3), ah, 1, mir))
 
 def acteur(im, m, z, q, x, y, k, t, L, R, bouche="base", yeux="base", corp=0., tet=0., org=0., ord_=0., hausse=0.):
     """personnage articulé ; L, R = (angles, main, miroir)"""
-    X, Y = m(x, y); G = place(X, Y, k * z, PIED[q][0]) @ rot(PIED[q][0], corp); T = G @ rot(COU[q], tet); sl, sr = ((a, b - hausse) for a, b in EPAULE[q]); h = tete(q, {"mouton": "presente", "renard": "croise"}[q], bouche, yeux)
+    X, Y = m(x, y); G = place(X, Y, k * z, PIED[q][0]) @ rot(PIED[q][0], corp); T = G @ rot(COU[q], tet); sl, sr = ((a, b - hausse) for a, b in EPAULE[q]); h = tete_nette(q, bouche, yeux)
     if q == "mouton":
         pose_calque(im, oreille(0), T @ rot(OREILLES[0][0], org)); bras_(im, G, CR, sl, *L, ph=0, t=t); pose_calque(im, nu(q), G)
         pose_calque(im, h, T); pose_calque(im, oreille(1), T @ rot(OREILLES[1][0], ord_)); bras_(im, G, CR, sr, *R, ph=2, t=t)
-    else: pose_calque(im, nu(q), G); bras_(im, G, BR, sl, *L, ph=0, t=t); bras_(im, G, BR, sr, *R, ph=2, t=t); pose_calque(im, h, T)
+    else:                                                                # la manche sort de sous la veste, l'avant-bras passe devant
+        for s_, c, ph in ((sl, L, 0), (sr, R, 2)): bras_(im, G, BR, s_, *c, ph=ph, t=t, seul=True)
+        pose_calque(im, nu(q), G)
+        for s_, c, ph, dv in ((sl, L, 0, L[0][2] < 76 or L[0][2] > 255), (sr, R, 2, 104 < R[0][2] < 285)):
+            bras_(im, G, BR, s_, *c, ph=ph, t=t, avant=True) if dv else main_(im, G, BR, s_, *c, ph=ph, t=t)
+        pose_calque(im, h, T)
 
 # --------------------------------------------------------------- gestes : (instant, (bras, longueur, avant-bras, longueur, main))
-GL = [(0, (220, 112, 246, 128, 195)), (a(.12), (227, 112, 257, 128, 203)), (a(.42), (213, 112, 237, 128, 187)), (a(.78), (227, 112, 258, 128, 203)), (a(1.12), (214, 112, 239, 128, 188)), (a(1.4), (222, 112, 250, 128, 198)), (a(1.64), (232, 114, 262, 130, 206)),
+GL = [(0, (220, 112, 239, 128, 195)), (a(.12), (227, 112, 250, 128, 203)), (a(.42), (213, 112, 230, 128, 187)), (a(.78), (227, 112, 251, 128, 203)), (a(1.12), (214, 112, 232, 128, 188)), (a(1.4), (222, 112, 243, 128, 198)), (a(1.64), (232, 114, 255, 130, 206)),
       (a(1.98), (111, 132, 216, 86, 185)), (a(2.14), (121, 130, 205, 80, 198)), (a(2.26), (126, 130, 211, 82, 199)), (a(2.42), (116, 130, 204, 80, 193)), (a(2.6), (122, 130, 209, 81, 198)), (a(2.8), (119, 130, 206, 80, 195))]
 GR = [(0, (22, 108, 292, 90, 304)), (a(.12), (17, 108, 280, 90, 290)), (a(.42), (27, 108, 302, 90, 318)), (a(.78), (17, 108, 279, 90, 289)), (a(1.12), (26, 108, 300, 90, 315)), (a(1.4), (20, 108, 287, 90, 299)), (a(1.68), (11, 108, 302, 92, 320)),
-      (a(2.02), (61, 117, 171, 90, 180)), (a(2.17), (53, 117, 180, 86, 191)), (a(2.28), (57, 117, 184, 96, 195)), (a(2.44), (51, 117, 176, 80, 187)), (a(2.6), (56, 117, 182, 94, 193)), (a(2.8), (54, 117, 179, 87, 190))]
+      (a(2.02), (61, 117, 171, 100, 178)), (a(2.17), (53, 117, 180, 97, 187)), (a(2.28), (57, 117, 184, 107, 191)), (a(2.44), (51, 117, 177, 91, 184)), (a(2.6), (56, 117, 182, 105, 189)), (a(2.8), (54, 117, 180, 98, 187))]
 R0, L0 = (75, 125, 183, 150, 186), (102, 131, 6, 150, 8)                 # bras croisés du renard
 FR = [(b(.28), R0), (b(.38), (81, 125, 172, 150, 174)), (b(.63), (68, 130, 341, 114, 338)), (b(.78), (77, 130, 327, 107, 322)), (b(.90), (79, 130, 317, 107, 306)), (b(1.04), (75, 130, 334, 107, 334)), (b(1.20), (78, 130, 320, 107, 312)),
-      (b(1.36), (74, 130, 336, 107, 336)), (b(1.50), (80, 130, 314, 107, 305)), (b(1.72), (70, 130, 362, 108, 366)), (b(1.88), (75, 130, 350, 104, 350)), (b(2.06), (72, 130, 359, 106, 361)), (b(2.4), (75, 130, 354, 104, 354))]
+      (b(1.36), (74, 130, 336, 107, 336)), (b(1.50), (80, 130, 314, 107, 305)), (b(1.72), (74, 130, 350, 102, 356)), (b(1.88), (80, 130, 336, 98, 338)), (b(2.06), (77, 130, 345, 100, 350)), (b(2.4), (80, 130, 340, 98, 343))]
 FL = [(b(.28), L0), (b(.38), (105, 131, -3, 150, -2)), (b(.66), (92, 156, 106, 138, 112)), (b(.82), (97, 156, 90, 138, 88)), (b(1.0), (95, 156, 94, 138, 93)), (b(1.7), (97, 156, 90, 138, 89)), (b(2.4), (95, 156, 94, 138, 93))]
 HR = [(P5 + .16, R0), (P5 + .28, (72, 125, 191, 150, 194)), (P5 + .54, (64, 132, -18, 110, -16)), (P5 + .70, (74, 132, -2, 104, 4)), (P5 + .86, (71, 132, -7, 105, -3)), (P5 + 1, (72, 132, -5, 104, -1))]
 HL = [(u, (177 - v[0], v[1], 180 - v[2], v[3], 180 - v[4])) for u, v in HR]; HL[0] = (HR[0][0], L0)
@@ -69,19 +93,15 @@ def image3(t):
         r = retard(tete2, t, g=3.2); perso(im, m, z, "mouton", "serre", XM, YM, KM, bouche(BA, t - A), "joie" if t > a(4.0) else "base", corps2(t), tete2(t) * .6, None, r, r)
     elif plan == 3:
         y = "yeux" if cligne(t, b(1.04)) else "base"; o = bouche(BB3, t - B) or "base"
-        if t < b(.28): perso(im, m, z, "renard", "croise", XR, YR, KR, o, y, corps3(t), tete3(t))
-        else:
-            R = canal(t, FR); n = "r_repos" if R[2] < 250 and t < b(.6) else "r_doigt" if t < b(1.61) else "r_paume"
-            acteur(im, m, z, "renard", XR, YR, KR, t, (canal(t, FL), "r_repos"), (R, n), o, y, corps3(t), tete3(t))
+        R = canal(t, FR); n = "r_repos" if R[2] < 250 and t < b(.6) else "r_doigt" if t < b(1.61) else "r_paume"
+        acteur(im, m, z, "renard", XR, YR, KR, t, (canal(t, FL), "r_repos"), (R, n), o, y, corps3(t), tete3(t))
     elif plan == 4:
         d = tombe(t); r = retard(tete4, t); p = paupiere(t, P4 + .60)
         perso(im, m, z, "mouton", "doute", XM, YM, KM, yeux=p or ("regard" if t > P4 + .95 else "base"), corp=cles(t, (P4, 0), (P4 + .4, 1.0), (P4 + 1.5, .6)), tet=tete4(t), org=-d + r, ord_=d + r)
     else:
-        y = "sourcil" if t > P5 + .22 else "base"; c = cles(t, (P5, 0), (P5 + .28, .8), (P5 + .55, -.9), (P5 + 1, .2)); x = XR + 47
-        if t < P5 + .16: perso(im, m, z, "renard", "croise", x, YR, KR, yeux=y, corp=c, tet=tete5(t))
-        else:
-            R, L = canal(t, HR), canal(t, HL); n = "r_repos" if R[2] > 80 else "r_paume"
-            acteur(im, m, z, "renard", x, YR, KR, t, (L, n, True), (R, n), yeux=y, corp=c, tet=tete5(t), hausse=cles(t, (P5 + .28, -3), (P5 + .55, 9), (P5 + .8, 6)))
+        y = "sourcil" if t > P5 + .22 else "base"; c = cles(t, (P5, 0), (P5 + .28, .8), (P5 + .55, -.9), (P5 + 1, .2)); x = XR + 62
+        R, L = canal(t, HR), canal(t, HL); n = "r_repos" if R[2] > 80 else "r_paume"
+        acteur(im, m, z, "renard", x, YR, KR, t, (L, n, n == "r_paume"), (R, n), yeux=y, corp=c, tet=tete5(t), hausse=cles(t, (P5 + .28, -3), (P5 + .55, 9), (P5 + .8, 6)))
     return im
 
 if __name__ == "__main__":
