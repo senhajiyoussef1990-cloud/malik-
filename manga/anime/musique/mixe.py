@@ -62,7 +62,7 @@ for a, t0, t1 in seg:
     if a == 'fin': pose(mus, prend('menace', d) * bords(int(d * SR), .05, 2.5), t0, 1.2); continue
     if a == 'choc' and d < 5: continue  # silence : seul l'impact résonne
     if a == 'tension': nom = ('tension', 'tension2')[nt % 2]; nt += 1
-    s = prend(nom, d + 1.0); pose(mus, s * bords(len(s), .5 if t0 else .05, 1.2), t0)
+    s = prend(nom, d + 1.0); pose(mus, s * bords(len(s), .5 if t0 else .05, 1.2), t0, 1.4 if nom.split('@')[0] in ('adieu', 'priere', 'souvenir') else 1)   # les thèmes intimes passent un peu devant
 k = int(.3 * SR); c = np.concatenate([[0], np.cumsum(act)]); q = np.arange(len(act)) - k // 2; L = len(act)
 duck = 1 - .62 * (c[np.clip(q + k, 0, L)] - c[np.clip(q, 0, L)]) / k; mus *= duck[:, None]
 # --- ambiance du lieu
