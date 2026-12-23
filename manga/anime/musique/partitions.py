@@ -42,8 +42,12 @@ def basse(acs, t, lo, rythme, v=90, tr=0, bat=4):     # rythme : [(temps, durée
 def frappe(txt, n, t, mes=1, v=95, pas=.25):           # 'x..x' : x fort, o doux
     return [(t + m * len(txt) * pas + i * pas, .2, n, v if c == 'x' else int(v * .62)) for m in range(mes) for i, c in enumerate(txt) if c in 'xo']
 def oct_(L, k=12, dv=0): return L + [(a, b, n + k, v + dv) for a, b, n, v in L]
-def midi(notes, bpm, prog, tambour, chemin, jeu):
-    F = mido.MidiFile(ticks_per_beat=480); T = mido.MidiTrack(); F.tracks.append(T); c = 9 if tambour else 0; ev = [(0, 0, mido.MetaMessage('set_tempo', tempo=mido.bpm2tempo(bpm))), (0, 0, mido.Message('program_change', channel=c, program=prog))]
+def allure(bpm, rub, b):   # tempo au temps b ; rub = (force, longueur de phrase en temps)
+    if not rub: return bpm
+    f, L = rub; x = (b % L) / L; return bpm * (1 + f * .5 * np.sin(np.pi * x) - f * 1.6 * max(0, x - .8) / .2)
+def duree(bpm, rub, b): return sum(60 / allure(bpm, rub, k) for k in range(int(b))) + (b - int(b)) * 60 / allure(bpm, rub, int(b))
+def midi(notes, bpm, prog, tambour, chemin, jeu, rub=None):
+    F = mido.MidiFile(ticks_per_beat=480); T = mido.MidiTrack(); F.tracks.append(T); c = 9 if tambour else 0; ev = [(480 * k, -1, mido.MetaMessage('set_tempo', tempo=mido.bpm2tempo(allure(bpm, rub, k)))) for k in range(int(max(n[0] + n[1] for n in notes)) + 2 if rub else 1)] + [(0, 0, mido.Message('program_change', channel=c, program=prog))]
     for t, d, n, v in notes:
         h = rng.normal(0, .008) if jeu != 'fixe' else 0; a = max(0, int((t + h) * 480)); b = a + max(20, int(d * 480)); v = int(np.clip(v + rng.normal(0, 4), 12, 127))
         ev += [(a, 2, mido.Message('note_on', channel=c, note=int(n), velocity=v)), (b, 1, mido.Message('note_off', channel=c, note=int(n)))]
@@ -63,14 +67,14 @@ def actif(x):   # niveau quand la piste joue
     w = SR // 10; e = np.sqrt(np.mean(x[:len(x) // w * w].reshape(-1, w, 2) ** 2, (1, 2)) + 1e-14); return np.sqrt(np.mean(np.sort(e)[-max(1, int((e > e.max() * .12).sum())):] ** 2))
 def ampli(x): m = filt(x, 110, None); m = np.tanh(m / actif(m) * 2.6); m = filt(filt(m, 90, 4600, 2), None, 5200); return m
 class Morceau:
-    def __init__(s, bpm, mesures, salle_=2.4): s.bpm, s.d, s.p, s.r = bpm, mesures * 4 * 60 / bpm, [], salle_
+    def __init__(s, bpm, mesures, salle_=2.4, rub=None): s.bpm, s.d, s.p, s.r, s.rub = bpm, duree(bpm, rub, mesures * 4), [], salle_, rub
     def piste(s, notes, prog, db, pan=0, rev=.25, tambour=False, jeu='', banque=0, amp=False, echo=0, lo=None, hi=None): s.p.append((notes, prog, db, pan, rev, tambour, jeu, banque, amp, echo, lo, hi))
     def rend(s, sortie):
         N = int((s.d + 5) * SR); sec, env = np.zeros((N, 2)), np.zeros((N, 2))
         with tempfile.TemporaryDirectory() as D:
             def joue(i):   # seuls les instruments utiles sont chargés, quatre pistes à la fois
                 q = s.p[i]; subprocess.run(['fluidsynth', '-ni', '-q', '-R', '0', '-C', '0', '-g', '0.6', '-o', 'synth.dynamic-sample-loading=1', '-r', str(SR), '-F', f'{D}/{i}.wav', SF[q[7]], f'{D}/{i}.mid'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
-            for i, q in enumerate(s.p): midi(q[0], s.bpm, q[1], q[5], f'{D}/{i}.mid', q[6])
+            for i, q in enumerate(s.p): midi(q[0], s.bpm, q[1], q[5], f'{D}/{i}.mid', q[6], s.rub)
             with ThreadPoolExecutor(4) as X: list(X.map(joue, range(len(s.p))))
             for i, (notes, prog, db, pan, rev, tb, jeu, bq, amp, echo, lo, hi) in enumerate(s.p):
                 x, _ = sf.read(f'{D}/{i}.wav', always_2d=True); x = x[:N]; x = np.pad(x, ((0, N - len(x)), (0, 0)))
@@ -133,6 +137,38 @@ def larmes():
     M.piste(tenu(C, 40, 60, 66), 53, -5, 0, .7, jeu='archet')
     M.piste([(t, 3, 81, 50) for t in (0, 8, 24, 72)] + [(40, 3, 84, 62), (56, 3, 88, 66)], 14, -12, .4, .9)
     M.piste([(38 + k * .125, .125, 45, 30 + 4 * k) for k in range(16)] + [(40, 2, 41, 84), (56, 2, 41, 92), (68, 2, 45, 84)], 47, -7, 0, .6)
+    return M
+
+# --- trois façons de pleurer : peu de notes, un seul instrument qui chante, de l'espace
+def adieu():   # flûte seule et guitare
+    M = Morceau(60, 18, 4.0, (.09, 16)); I = 'Dm Dm'.split(); A = 'Dm Dm Bbmaj7 C Dm F Gm Am'.split(); C = 'Bb C Am Dm Gm Am Bb Dm'.split()
+    a = chant('A4:2 D5:1 E5:1 F5:3 E5:.5 D5:.5 D5:1.5 C5:.5 A4:2 G4:3 r:1 A4:2 D5:1 F5:1 A5:3 G5:.5 F5:.5 G5:1.5 F5:.5 D5:2 E5:3 r:1', 8, 84)
+    b = chant('F5:1 A5:1 D6:2 C6:1.5 Bb5:.5 G5:2 A5:1 C6:1 E6:1.5 D6:.5 D6:3 r:1 Bb5:1.5 A5:.5 G5:1 D5:1 A5:1.5 G5:.5 E5:2 F5:1.5 E5:.5 D5:1 C5:1 D5:4', 40, 98)
+    M.piste(motif(I + A, 0, 50, [0, 2, 3, 4, None, 3, 2, None], .5, 62, tenue=2.6) + motif(C[:-1], 40, 50, [0, 2, 3, 4, 5, 4, 3, 2], .5, 70, tenue=2.4) + [(68 + k * .25, 4, n, 58) for k, n in enumerate((38, 45, 50, 53, 57, 62))], 24, -1, -.15, .45)
+    M.piste(a + [(x, d, n - 12, v) for x, d, n, v in b if x >= 56] , 77, 2.5, .05, .65, jeu='souffle')
+    M.piste(b, 48, 1.5, -.1, .6, jeu='archet'); M.piste([(x, d, n - 12, v) for x, d, n, v in b], 42, -3, .2, .5, jeu='archet')
+    M.piste(tenu(A[4:], 24, 53, 40) + tenu(C, 40, 53, 62), 48, -6.5, .25, .6, jeu='archet'); M.piste(basse(C, 40, 36, [(0, 3.9, 0)], 66), 43, -6, 0, .35, jeu='archet')
+    return M
+def priere():   # valse lente, voix sans paroles, piano, puis tout l'orchestre à cordes
+    M = Morceau(84, 24, 3.8, (.08, 12)); I = 'Em Cmaj7 G D'.split(); A = 'Em D Cmaj7 G Am Em B B7'.split(); C = 'C D Bm Em C D G Em Am B7 Em Em'.split()
+    a = chant('E5:2 F#5:1 G5:2 F#5:.5 E5:.5 B4:3 D5:2 B4:1 C5:2 E5:1 G5:1.5 F#5:.5 E5:1 F#5:3 D#5:2 r:1', 12, 80); a2 = chant('E5:2 F#5:1 G5:2 A5:1 B5:2 G5:1 A5:1.5 G5:.5 D5:1 E5:1 G5:1 C6:1 B5:2 G5:1 F#5:2 A5:1 B5:2 r:1', 36, 90)
+    c = chant('G5:1 C6:1 E6:1 D6:2 A5:1 B5:1 D6:1 F#6:1 E6:3 E6:1.5 D6:.5 C6:1 D6:1.5 C6:.5 A5:1 B5:2 D6:1 B5:3 C6:1.5 B5:.5 A5:1 F#5:1 A5:1 D#5:1 E5:6', 60, 104)
+    ar = [0, 2, 3, 4, 3, 2]
+    M.piste(motif(I + A + A, 0, 45, ar, .5, 58, bat=3, tenue=2.4) + motif(C[:-1], 60, 40, ar, .5, 72, bat=3, tenue=2.4) + [(93, 3, n, 50) for n in (40, 47, 52, 55, 59)], 0, 0, -.1, .4, hi=5200)
+    M.piste(a + a2, 53, 1.5, 0, .7, jeu='archet'); M.piste(c, 52, -2, 0, .7, jeu='archet')
+    M.piste(chant('B5:1.5 A5:.5 G5:1 E5:3 r:3 D5:1 E5:.5 G5:.5 F#5:1', 0, 74), 77, -1, .3, .7, jeu='souffle')
+    M.piste(c, 48, 2, -.15, .55, jeu='archet'); M.piste([(x, d, n - 12, v - 6) for x, d, n, v in c], 40, -3, .1, .5, jeu='archet')
+    M.piste(chant('B3:3 A3:3 G3:3 B3:3 C4:3 B3:3 A3:3 F#3:3', 36, 66) + chant('E4:3 F#4:3 D4:3 G4:3 G4:3 F#4:3 D4:3 E4:3 E4:3 D#4:3 E3:6', 60, 84), 42, -3, .3, .5, jeu='archet')
+    M.piste(tenu(A, 36, 55, 46, bat=3) + tenu(C, 60, 55, 72, bat=3), 48, -5, .25, .6, jeu='archet'); M.piste(basse(C, 60, 28, [(0, 2.9, 0)], 76, bat=3), 43, -5, 0, .35, jeu='archet')
+    M.piste([(60 + 6 * k, 2, 41, 62) for k in range(5)], 116, -9, 0, .8)
+    return M
+def souvenir():   # piano feutré, violoncelle, violon
+    M = Morceau(62, 20, 3.6, (.1, 16)); I = 'Fmaj7 G Em Am'.split(); A = 'Fmaj7 G Em Am Dm G C E'.split(); C = 'F G Em Am Dm E'.split()
+    p = chant('E5:2 C5:1 D5:1 D5:2 B4:2 B4:1 D5:1 G5:1.5 E5:.5 E5:3 r:1', 0, 70); vc = chant('A3:2 C4:1 E4:1 D4:3 B3:1 G3:1 B3:1 E4:1.5 D4:.5 C4:3 r:1 D4:1 F4:1 A4:1.5 G4:.5 F4:1 D4:1 B3:1 D4:1 E4:2 G4:1 E4:1 E4:2 G#4:2', 16, 88)
+    v = chant('C6:1.5 B5:.5 A5:1 C6:1 D6:2 B5:1 G5:1 B5:1 G5:1 E6:2 C6:1 B5:.5 A5:.5 E5:2 F5:1 A5:1 D6:1.5 C6:.5 B5:2 G#5:2 A5:4', 48, 100); f = chant('r:1 E5:1 C5:1 B4:1 A4:4', 72, 58)
+    M.piste(motif(I + A, 0, 41, [0, 1, 3, 4, None, 3, None, None], .5, 52, tenue=3.4) + motif(C, 48, 41, [0, 1, 3, 4, 5, 4, 3, 1], .5, 64, tenue=2.6) + [(72, 7, n, 46) for n in (45, 52, 57)] + p + f, 0, 1, 0, .4, hi=4200)
+    M.piste(vc + chant('A3:2 C4:2 B3:2 D4:2 G3:2 B3:2 C4:2 A3:2 D4:2 F4:2 E4:2 D4:2 C4:4', 48, 76), 42, 1.5, .15, .5, jeu='archet'); M.piste(v, 40, 1.5, -.15, .55, jeu='archet')
+    M.piste(tenu(A[4:], 32, 55, 40) + tenu(C, 48, 55, 60) + tenu(['Am'], 72, 57, 40), 48, -6, .2, .6, jeu='archet')
     return M
 
 def action():
