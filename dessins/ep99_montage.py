@@ -44,13 +44,13 @@ def son():
 AAC = ["-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart"]
 def video():
     open(f"{TMP}/l.txt", "w").write("".join(f"file '{j:02d}.mp4'\n" for j in range(J)))
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-i", f"{TMP}/l.txt", "-i", f"{SO}/ep99.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-t", str(TOTAL), *AAC, f"{SO}/{NOM}.mp4"])
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-i", f"{TMP}/l.txt", "-i", f"{SO}/ep99.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "6200k", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-t", str(TOTAL), *AAC, f"{SO}/{NOM}.mp4"])
 def youtube():
     """même vidéo + écran « Abonne-toi » en dessin animé (6 s, fin_abonne.py), petit « pop » au clic"""
     c = TOTAL - .45; O = f"{R}/outils_commun/fin_abonne_da.mp4"; X = f"{R}/neuf99/audio/sfx_"; st = "aformat=channel_layouts=stereo:sample_rates=48000"
     fc = (f"[0:v]trim=0:{c},setpts=PTS-STARTPTS,fps=60,format=yuv420p,setsar=1[v0];[1:v]fps=60,format=yuv420p,setsar=1[v1];[v0][v1]concat=n=2:v=1:a=0[v];[0:a]atrim=0:{c},asetpts=PTS-STARTPTS,{st}[a0];"
           f"[2:a]volume=.5,adelay=2050:all=1,{st}[d];[3:a]volume=.35,adelay=100:all=1,{st}[s];[d][s]amix=inputs=2:normalize=0,apad,atrim=0:6[a1];[a0][a1]concat=n=2:v=0:a=1[a]")
-    run(["ffmpeg", "-y", "-v", "error", "-i", f"{SO}/{NOM}.mp4", "-i", O, "-i", f"{R}/outils_commun/sfx_pop.wav", "-i", X + "swish.wav", "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18M", "-pix_fmt", "yuv420p", *AAC, f"{SO}/{NOM}_YouTube.mp4"])
+    run(["ffmpeg", "-y", "-v", "error", "-i", f"{SO}/{NOM}.mp4", "-i", O, "-i", f"{R}/outils_commun/sfx_pop.wav", "-i", X + "swish.wav", "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "6200k", "-bufsize", "12M", "-pix_fmt", "yuv420p", *AAC, f"{SO}/{NOM}_YouTube.mp4"])
 if __name__ == "__main__":
     if A_[0] == "--part": rendre([int(x) for x in A_[1].split(",")])
     else: [globals()[x]() for x in A_]
