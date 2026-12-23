@@ -12,6 +12,13 @@ T = {  # nom : (description, bpm, tonalité, secondes, graine)
  'menace':    ("villain theme anime soundtrack, low cello, dark brass, ominous choir, slow taiko drums, elegant and sinister, cinematic, instrumental", 80, 'D minor', 60, 16),
  'choc':      ("tragic emotional anime soundtrack, dramatic piano and soaring violins, heartbreak, betrayal revealed, swelling orchestra, instrumental", 76, 'D minor', 60, 17),
  'heros':     ("epic heroic anime soundtrack, determined rising strings, electric guitar, powerful drums, comeback, resolve, hopeful, instrumental", 140, 'D minor', 60, 18),
+ # thèmes demandés pour les moments forts : morceaux originaux, deux versions chacun
+ 'strategie1': ("dark gothic psychological thriller anime soundtrack, solemn low latin choir, pipe organ, harpsichord ostinato, staccato strings, driving electric bass and rock drums, genius mind game, sinister, dramatic, instrumental", 126, 'C minor', 90, 31),
+ 'strategie2': ("suspenseful gothic anime score, solo piano motif with ticking clock, cold string quartet, whispering choir, church bell, creeping distorted bass, tense intellectual duel, mysterious, instrumental", 96, 'E minor', 90, 32),
+ 'larmes1':   ("heartbreaking emotional anime soundtrack, solo shakuhachi bamboo flute melody, gentle piano, slow warm strings, sorrow, loneliness, memories, nostalgic japanese, instrumental, no drums", 66, 'A minor', 90, 33),
+ 'larmes2':   ("tragic beautiful japanese anime soundtrack, koto and piano, soft wordless female vocalise, weeping erhu, soaring strings, sacrifice, tears, farewell, cinematic, instrumental, no drums", 70, 'D minor', 90, 34),
+ 'action1':   ("epic triumphant anime battle soundtrack, huge taiko drums, tribal percussion, heroic brass fanfare, soaring strings, choir, slow build then explosive climax, the hero strikes back, adventurous, instrumental", 100, 'D minor', 90, 35),
+ 'action2':   ("powerful hype anime comeback soundtrack, pounding war drums, bold french horns, fast staccato strings, electric guitar, epic choir, unstoppable, victory is near, cinematic trailer, instrumental", 140, 'E minor', 90, 36),
 }
 D = Path(__file__).parent / 'themes'; D.mkdir(exist_ok=True)
 noms = [n for n in (sys.argv[1:] or T) if not (D / f'{n}.flac').exists()]
