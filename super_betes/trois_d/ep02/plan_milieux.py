@@ -1,7 +1,7 @@
 # Séquence de présentation des 6 animaux de l'épisode 2 dans leur milieu (muette) : pour validation avant l'épisode
 DOSSIER = 'ep02_les_arnaqueurs'; MUSIQUES = []; V = []
-MA, MI, A, SO = ('matin', 'matin'), ('midi', 'midi'), ('aprem', 'aprem'), ('soir', 'soir'); NU = dict(propre=(1.10, 1.08, 1.05)); ME = dict(propre=(1.10, 1.08, 1.10))
-P_ = [('gilbert_marche', 4., 0, 0, .75, A, (.42, .54, .84), (.56, .54, .80), {}),
+MA, MI, A, SO = ('matin', 'matin'), ('midi', 'midi'), ('aprem', 'aprem'), ('soir', 'soir'); NU = dict(propre=(1.10, 1.08, 1.05), fondu=.045); ME = dict(propre=(1.10, 1.08, 1.10))
+P_ = [('gilbert_marche', 3.3, 0, 0, .75, A, (.40, .54, .80), (.61, .53, .76), {}),
       ('dede_perche', 2.2, 0, 0, 1, A, (.50, .50, .95), (.48, .48, .84), {}), ('dede_suri', 3., 0, 0, .75, A, (.50, .50, .92), (.47, .48, .80), {}), ('dede_vol', 1.9, 0, 1, 1, A, (.50, .50, .95), (.48, .48, .88), {}),
       ('jeanmichel_perche', 2.2, 0, 0, 1, MI, (.50, .50, .94), (.48, .46, .82), {}), ('jeanmichel_nid', 3.2, 0, 0, .75, MI, (.50, .50, .95), (.46, .50, .82), {}),
       ('vanessa_pose', 3.2, 0, 0, .75, MI, (.50, .50, .95), (.52, .50, .80), NU), ('jessica_frappe', 2.8, 0, 0, .75, MI, (.50, .50, .94), (.44, .46, .84), {}),

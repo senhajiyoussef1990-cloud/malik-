@@ -1,0 +1,17 @@
+# Mousse géante vue à l'échelle d'un animal microscopique : SOL_ (feuille où il marche), zf(x, y) sa hauteur
+from base1 import *
+SEC = False
+def m_cellules(nom, ech, trans):   # parois des cellules visibles
+    m = m_vegetal(nom, .30, trans); n = m.node_tree; b = n.nodes['Principled BSDF']; b.inputs['Coat Weight'].default_value = .06 if not SEC else 0; b.inputs['Roughness'].default_value = .60 if not SEC else .8; tc = n.nodes.new('ShaderNodeTexCoord'); mp = n.nodes.new('ShaderNodeVectorMath'); mp.operation = 'MULTIPLY'; mp.inputs[1].default_value = (1.5, .8, 1); v = n.nodes.new('ShaderNodeTexVoronoi'); v.feature = 'DISTANCE_TO_EDGE'; v.inputs['Scale'].default_value = ech; r = n.nodes.new('ShaderNodeMapRange'); r.inputs[1].default_value, r.inputs[2].default_value, r.inputs[3].default_value, r.inputs[4].default_value = .0, .16, .42, 1.12; mu = n.nodes.new('ShaderNodeVectorMath'); mu.operation = 'SCALE'; at = [x for x in n.nodes if x.type == 'ATTRIBUTE'][0]; L = n.links.new; L(tc.outputs['Object'], mp.inputs[0]); L(mp.outputs[0], v.inputs['Vector']); L(v.outputs['Distance'], r.inputs[0]); L(at.outputs['Color'], mu.inputs[0]); L(r.outputs[0], mu.inputs['Scale'])
+    for l in [l for l in n.links if l.from_node == at and l.to_node != mu]: q = l.to_socket; n.links.remove(l); L(mu.outputs[0], q)
+    bp = n.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = .28; bp.inputs['Distance'].default_value = .03; L(r.outputs[0], bp.inputs['Height']); L(bp.outputs[0], b.inputs['Normal']); return m
+rq = np.random.default_rng(9); M_MO = m_cellules('mousse', 6.5, .42); TA = [(.075, .175, .020), (.115, .225, .030), (.160, .245, .045)] if not SEC else [(.20, .125, .045), (.26, .175, .070), (.15, .105, .045)]
+def fmousse(rq, L, l, tr, tm, coul):   # feuille en pointe, nervure centrale, creusée en gouttière
+    n, m = 60, 17; t = np.linspace(0, 1, n); u = np.linspace(-1, 1, m); w = l * np.clip(np.minimum(t * 5 + .35, 1.05 * (1 - t) ** .62), 0, 1); x = w[:, None] * u; z = tr * x ** 2 / l + tm * L * (t[:, None] - .15) ** 2 + .10 * l * np.exp(-(x / (.05 * l)) ** 2) * (1 - t[:, None]) + .03 * l * np.sin(9 * t[:, None] + 2 * u); V = np.stack([x, np.tile(L * t[:, None], (1, m)), z], -1).reshape(-1, 3); c = np.tile(np.array(coul, float), (len(V), 1)) * (1 + .22 * bruit(V, 1.2, rq.random() * 9))[:, None]; ne = np.exp(-(x.ravel() / (.06 * l)) ** 2)[:, None]; c = c * (1 - .35 * ne); return maille_c('fmousse', V, [(i * m + j, i * m + j + 1, (i + 1) * m + j + 1, (i + 1) * m + j) for i in range(n - 1) for j in range(m - 1)], c, M_MO)
+SOL_ = fmousse(rq, 17, 4.4, .035, -.012, TA[0]); o = inst(SOL_, (.5, -7.0, 0), (0, 0, .10), 1.); bpy.context.view_layer.update(); Mi = np.array(o.matrix_world); PS = np.array([v.co for v in SOL_.vertices]) @ Mi[:3, :3].T + Mi[:3, 3]
+def zf(x, y): return float(PS[np.argmin((PS[:, 0] - x) ** 2 + (PS[:, 1] - y) ** 2), 2])
+FE = [fmousse(rq, 11, 2.1, .5, .035 * (i % 3), TA[i % 3]) for i in range(6)]
+for i in range(46):   # tiges voisines : feuilles en rosette autour d'axes dressés
+    y = 5 + 24 * rq.random() ** 1.1; x = (rq.random() - .5) * (10 + y * 1.2); h = -4 + 9 * rq.random(); a = 6.28 * rq.random()
+    for j in range(5): inst(FE[rq.integers(6)], (x, y, h + .7 * j), (.95 - .10 * j + .2 * rq.normal(), 0, a + 2.4 * j), .55 + .45 * rq.random())
+for i in range(9): x, y = (-1) ** i * (3.3 + 2.5 * rq.random()), -2 + 7 * rq.random(); inst(FE[rq.integers(6)], (x, y, -2.4), (.8 + .4 * rq.random(), 0, 6.28 * rq.random()), .6)

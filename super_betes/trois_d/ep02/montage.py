@@ -74,7 +74,7 @@ for ns in SEULS:
             if su != a: zh, zw = z.shape[:2]; z = file_mouvement(pose_sur(fond, (z, X0, Y0)), pose_sur(fond, animal(su)))[Y0:Y0 + zh, X0:X0 + zw]
             if len(vu) > 60: vu.clear()
             vu[a] = (su, z, X0, Y0)
-        _, z, X0, Y0 = vu[a]; zh, zw = z.shape[:2]; m[Y0:Y0 + zh, X0:X0 + zw] = 1; b = int(w * .014); lim = np.zeros_like(m); lim[(Y0 + b if Y0 > 2 else 0):(Y0 + zh - b if Y0 + zh < h - 2 else h), (X0 + b if X0 > 2 else 0):(X0 + zw - b if X0 + zw < w - 2 else w)] = 1; m = np.minimum(m, cv2.GaussianBlur(lim, (0, 0), b * .5))
+        _, z, X0, Y0 = vu[a]; zh, zw = z.shape[:2]; m[Y0:Y0 + zh, X0:X0 + zw] = 1; b = int(w * op.get('fondu', .014)); lim = np.zeros_like(m); lim[(Y0 + b if Y0 > 2 else 0):(Y0 + zh - b if Y0 + zh < h - 2 else h), (X0 + b if X0 > 2 else 0):(X0 + zw - b if X0 + zw < w - 2 else w)] = 1; m = np.minimum(m, cv2.GaussianBlur(lim, (0, 0), b * .5))
         loin = np.clip(cv2.GaussianBlur(1 - cv2.dilate(m, np.ones((5, 5))), (0, 0), w * .02) * 1.6 - .6, 0, 1) * vert
         d = w / 1280 * loin * haut * (2.6 * np.sin(tv * 1.15 + xx / w * 7) + 1.4 * np.sin(tv * 2.3 + xx / w * 19 + yy / h * 3)); e = w / 1280 * loin * .8 * np.sin(tv * 1.7 + xx / w * 13); im = cv2.remap(fond, xx + d, yy + e, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         c = im.copy(); c[Y0:Y0 + zh, X0:X0 + zw] = z; im = im * (1 - m[..., None]) + c * m[..., None]

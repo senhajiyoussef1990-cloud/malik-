@@ -133,7 +133,7 @@ def brume(mat, d0, d1, coul, fmax=.85):
     n.links.new(cd.outputs['View Distance'], mr.inputs[0]); n.links.new(mr.outputs[0], mx.inputs[0]); n.links.new(s, mx.inputs[1]); n.links.new(em.outputs[0], mx.inputs[2]); n.links.new(mx.outputs[0], out.inputs[0])
 BR = (.27, .35, .23); BRUMES = []
 _br = brume
-def brume(mat, *_): _br(mat, 0, 1, BR, .88); BRUMES.append([n for n in mat.node_tree.nodes if n.type == 'MAP_RANGE'][0])
+def brume(mat, *_): _br(mat, 0, 1, BR, .88); BRUMES.append([n for n in mat.node_tree.nodes if n.type == 'MAP_RANGE'][-1])
 def inst(me, p, rot, sc3): o = bpy.data.objects.new('i', me); col.objects.link(o); o.location = p; o.rotation_euler = rot; o.scale = sc3 if hasattr(sc3, '__len__') else (sc3,) * 3; return o
 def planche(nom, l, p, h, loc, rot=(0, 0, 0), parent=None, mat=None):   # planche aux bords irréguliers
     o = maille(nom, np.array([(x * l / 2, y * p / 2, z * h / 2) for x in (-1, 1) for y in (-1, 1) for z in (-1, 1)]), [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)], mat); o.data.polygons.foreach_set('use_smooth', [False] * 6); b = o.modifiers.new('b', 'BEVEL'); b.width = .012; b.segments = 2; o.location = loc; o.rotation_euler = rot; o.parent = parent; return o
