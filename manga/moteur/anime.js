@@ -89,7 +89,7 @@ AMBIANCES.prison = AMBIANCES.cuisineNuit; if (EPISODE.serie !== '30 JOURS') AMBI
 const avatarAvant = avatar;
 avatar = function (c, nom, expr, x, y, r, t) {
   const im = IMAGES['fiche_' + nom]; if (!im) return avatarAvant(c, nom, expr, x, y, r, t);
-  c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip(); couvre(c, im, x, y, r * 2, r * 2, 1.05, .5, .3); c.restore(); trait(c, 4, '#ff6ab8'); c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
+  c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip(); couvre(c, im, x, y, r * 2, r * 2, 1.05, .5, .3); c.restore(); trait(c, 4, EPISODE.serie === '30 JOURS' ? '#e8ecf4' : '#ff6ab8'); c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
 };
 const feedAvant = PLANS.feed;
 PLANS.feed = (c, X) => {   // derrière le téléphone : la chambre de celui qui regarde
