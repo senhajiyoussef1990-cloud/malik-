@@ -104,7 +104,7 @@ def image9(t, st=True):
     if n == "ouverture": im = image3(t); c, a_ = E.titre(); im[:330] = im[:330] * (1 - a_) + c * a_
     else: im = SCENES[n](t) if n in SCENES else np.zeros((H, W, 3), np.float32)
     if n in NB.FILM: im = HB.film(im, t)
-    if st and n != "fin": ST9.pose(im, t)
+    if st and not (n == "fin" and t > TOTAL - .6): ST9.pose(im, t)
     return im
 if __name__ == "__main__":
     if ARGS9[:1] == ["--images"]:

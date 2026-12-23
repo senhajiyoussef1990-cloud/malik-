@@ -30,7 +30,7 @@ def p_cliente(t):
         for i in (0, 2, 1):
             u = (t - s(VOL[i][0])) / (VOL[i][1] - VOL[i][0]); x1, y1 = ar[i]
             if u < 0: continue
-            v = min(1, u); x = 640 + (x1 - 640) * v; y = 430 + (y1 - 430) * v - 4 * 330 * v * (1 - v); q = 360 * (1 - v) * (1.2 if i % 2 else -1) + (-7, 4, 9)[i]
+            v = min(1, u); x = 660 + (x1 - 660) * v; y = 600 + (y1 - 600) * v - 4 * 165 * v * (1 - v); q = 360 * (1 - v) * (1.2 if i % 2 else -1) + (-7, 4, 9)[i]
             rb = max(0, math.sin(math.pi * min(1, (t - s(VOL[i][1])) / .16))) * 16 if u >= 1 else 0; P = G @ np.array([x, y - rb, 1.]); HB.tourne(im, boite(i), P[0], P[1], kc * z, q)
         pose_calque(im, panier(), G)
     humain(im, m, z, "cliente", xc, yc, kc, t, dit_h("s04a", t), "yeux" if paupiere(t, c + .1, s(1.30)) == "yeux" else "base", cles(t, (c, 0), (s(.2), .9), (s(.8), -.4), (s(1.6), .3), (s(2), -.8), (s(2.5), 0)), g(t), None, ((478, 458), Rb, "doigt", False), devant=boites)
@@ -50,8 +50,8 @@ def p_cerveau(t):
     # le prix : « ,99 » se décroche et tombe, il ne reste que 9 €
     ty = 215; k0 = HB.ressort(seg(t, c, c + .4)); e, px, my = HB.etiquette("9,99 €", ty, fond=GRIS["fond"], encre=GRIS["fond"]); ox = 540 - e.shape[1] / 2; HB.tourne(im, e, 540, 440, k0)
     gl = lambda txt, x, y, q=0., k=1., op=1.: HB.tourne(im, HB.texte(txt, ty, (20, 20, 20), 0), 540 + (x - 540) * k0, 440 + (y - 440) * k0, k * k0, q, op)
-    u = max(0., t - ca); xm = ox + (px[1] + px[4]) / 2; xe = ox + px[5]; tre = 5 * math.sin(t * 60) * seg(t, s(2.02), ca) * (t < ca); gl(",99", xm + tre + 130 * u, my + 440 - e.shape[0] / 2 - 380 * u + 2600 * u * u, 260 * u) if u < 1.1 else None
-    v = ss(seg(t, ca + .10, ca + .36)); x9 = xe * (1 - v) + (ox + px[1] + 70) * v; g = ss(seg(t, s(2.60), s(2.86))); yp = my + 440 - e.shape[0] / 2; kg = 1 + .28 * g; dx = 78 * g; gl("9", ox + (px[0] + px[1]) / 2 + dx, yp, 0, kg); gl("€", x9 + ty * .24 + dx + 26 * g, yp, 0, kg)
+    u = max(0., t - ca); xm = ox + (px[1] + px[4]) / 2; xe = ox + px[5]; tre = 5 * math.sin(t * 60) * seg(t, s(2.02), ca) * (t < ca); gl(",99", xm + tre + 130 * u, my + 440 - e.shape[0] / 2 - 380 * u + 2600 * u * u, 150 * u) if u < 1.1 else None
+    v = ss(seg(t, ca + .20, ca + .44)); x9 = xe * (1 - v) + (ox + px[1] + 70) * v; g = ss(seg(t, s(2.66), s(2.90))); yp = my + 440 - e.shape[0] / 2; kg = 1 + .28 * g; dx = 78 * g; gl("9", ox + (px[0] + px[1]) / 2 + dx, yp, 0, kg); gl("€", x9 + ty * .24 + dx + 26 * g, yp, 0, kg)
     f = lambda v: cles(v, (c, -2), (s(.3), 2), (s(.9), -2), (s(1.5), 2), (s(1.9), -3), (s(2.3), 2), (s(2.7), -3), (s(3.0), 3), (s(3.45), -3), (s(3.75), 3), (s(4.1), 0)); Y0 = 1690; X, Y = m(560, Y0); G = place(X, Y, .92 * z, (415, 1150)) @ rot((415, 1140), f(t) * .5)
     L = canal(t, [(c, (150, 120, 232, 110, 236)), (s(1.8), (150, 120, 232, 110, 236)), (s(2.2), (160, 120, 262, 110, 268)), (s(2.6), (152, 120, 240, 110, 246)), (s(3.4), (150, 120, 236, 110, 240)), (s(3.6), (166, 120, 268, 110, 275)), (s(3.8), (150, 120, 250, 110, 252)), (s(4), (162, 120, 268, 110, 274))])
     Rb = canal(t, [(c, (30, 118, -50, 100, -52)), (s(.8), (34, 118, -44, 100, -45)), (s(1.6), (30, 118, -52, 100, -54)), (s(2.2), (-6, 112, -118, 112, -120)), (s(2.7), (-4, 112, -114, 112, -116)), (s(3.3), (-6, 112, -117, 112, -119)), (s(3.6), (24, 118, -40, 100, -42)), (s(4), (28, 118, -46, 100, -47))])
@@ -59,5 +59,80 @@ def p_cerveau(t):
     pose_calque(im, cerveau("_yeux" if paupiere(t, c + .5, s(1.7), s(3.4)) == "yeux" else "_ouvert" if ok <= t < s(3.25) or t > s(3.66) else ""), G)
     if t > s(3.40): q = HB.ressort(seg(t, s(3.42), s(3.75))); HB.tourne(im, prix_nb("10 €", 110), 850, 760, q, 7); w = ss(seg(t, s(3.68), s(3.84))); P = lambda x, y: (int((850 + x) * 16), int((760 + y) * 16)); [cv2.line(im, P(-150 * sg, -80), P(-150 * sg + 300 * sg * w, -80 + 160 * w), v_, ep, cv2.LINE_AA, 4) for sg in ((1, -1) if w > 0 else ()) for v_, ep in (((245, 245, 245), 34), ((18, 18, 18), 20))]
     return im
-SCENES = {"vendeur": p_vendeur, "epicier": p_epicier, "cliente": p_cliente, "cerveau": p_cerveau}
+
+# --------------------------------------------------------------- la même robe à deux prix
+@functools.lru_cache(None)
+def vitrine():
+    """vitrine : la robe de droite est la copie exacte de celle de gauche ; renvoie aussi la petite robe découpée"""
+    b = lire(f"{B1}/nb_vitrine.png").copy(); x0, x1, y0, y1, d = 158, 408, 436, 1212, 278; p = b[y0:y1, x0:x1].astype(np.float32); a = np.zeros(p.shape[:2], np.float32); a[10:-6, 10:-10] = 1; a = cv2.GaussianBlur(a, (0, 0), 4)[..., None]; z = b[y0:y1, x0 + d:x1 + d]; z[:] = (z * (1 - a) + p * a).clip(0, 255)
+    P = [(228, 440), (308, 440), (314, 470), (366, 494), (398, 706), (368, 716), (358, 712), (400, 1048), (380, 1064), (284, 1074), (190, 1064), (168, 1046), (212, 712), (166, 712), (200, 494), (252, 470)]; m = polygone(b.shape[:2], P); r = np.dstack([b.astype(np.float32), np.full(b.shape[:2], 255.)])[430:1080, 160:406]; m = cv2.GaussianBlur(m[430:1080, 160:406].astype(np.float32), (0, 0), .8)
+    r = r * m[..., None]; r = cv2.copyMakeBorder(r, 8, 8, 8, 8, cv2.BORDER_CONSTANT); o = cv2.dilate(r[..., 3], np.ones((9, 9))); r[..., 3] = np.maximum(r[..., 3], o); b2 = cv2.resize(b.astype(np.float32), None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC); return (b2.clip(0, 255), 2 * 832 / 1085.), HB.pre(r) if False else r
+@functools.lru_cache(4)
+def petite_robe(h): r = vitrine()[1]; return cv2.resize(r, (int(r.shape[1] * h / r.shape[0]), h), interpolation=cv2.INTER_AREA)
+@functools.lru_cache(None)
+def rideau():
+    """moitié gauche du rideau de scène"""
+    l = 700; x = np.arange(l); v = 22 + 20 * (np.sin(x / 21.) * .5 + .5) ** 2 + 10 * np.sin(x / 57.); v[(x % 66) < 5] = 6; v[-9:] = 4; return np.repeat(np.repeat(v[None, :, None], H, 0), 3, 2).astype(np.float32)
+def p_robes(t):
+    c = C["robes"]; s = lambda x: T["s07a"] + x; im, m, z = vue_nb(vitrine()[0], 1.0, 486, 960, t, c, 5.6, .04)
+    o = ss(seg(t, c + .02, c + .62)); r = rideau(); w = int(560 * (1 - o))
+    for x, i, txt, t0 in ((368, 3, "34 $", 1.60), (730, 4, "39 $", 2.98)):
+        e = seg(t, s(t0 - .02), s(t0 + .38)); X, Y = m(x, 752)
+        if e > 0: HB.tourne(im, prix_nb(txt, 92), X - 6, Y, z * HB.ressort(e), (-4 if i == 3 else 4) * (1 + math.exp(-3 * (t - s(t0))) * math.sin((t - s(t0)) * 14)))
+        for j in range(i):                                               # robes vendues : un tiers de plus à 39 $
+            e = seg(t, s(3.86 + .13 * j + (.18 if j == 3 else 0)), s(4.12 + .13 * j + (.22 if j == 3 else 0)))
+            if e > 0: X, Y = m(x - (10 if i == 4 else 0) + (j - (i - 1) / 2) * 72, 378); HB.tourne(im, petite_robe(186), X, Y, z * HB.ressort(e), 0)
+    if t > s(3.72): X, Y = m(549, 236); HB.tourne(im, HB.carte(330, 74, (("ROBES VENDUES", 42, HB.ENCRE, 36),), (244, 244, 244), 5, 14), X, Y, HB.ressort(seg(t, s(3.72), s(4.05))))
+    if t > s(4.52): X, Y = m(715, 532); HB.tourne(im, HB.texte("MIEUX !", 120, (255, 255, 255), 12), X, Y, HB.ressort(seg(t, s(4.55), s(4.9))), -5 + math.sin(t * 5))
+    f = lambda v: cles(v, (c, -3), (s(.6), -4), (s(1.6), -7), (s(2.2), -5), (s(2.9), 1), (s(3.3), 4), (s(3.8), 6), (s(4.2), 2), (s(4.6), 6), (s(5.2), 4))
+    Rb = canal(t, [(c, (62, 110, 40, 100, 42)), (s(2.86), (62, 110, 40, 100, 42)), (s(2.98), (68, 110, 52, 100, 54)), (s(3.26), (6, 110, -74, 100, -74)), (s(3.46), (13, 110, -60, 100, -58)), (s(3.8), (6, 110, -72, 100, -72)), (s(4.1), (14, 110, -58, 100, -56)), (s(4.5), (4, 110, -78, 100, -80)), (s(4.8), (12, 110, -62, 100, -60)), (s(5.3), (8, 110, -70, 100, -70))])
+    humain(im, m, z, "cliente", 150, 1800, .80, t, "ferme" if t < s(1.3) else "o" if t < s(1.62) else "base" if t > s(3.0) else "mi" if t < s(1.9) else "ferme", "yeux" if paupiere(t, c + .7, s(2.7), s(4.35)) == "yeux" else "base", cles(t, (c, 0), (s(1.6), -.6), (s(3.2), .8), (s(5), .2)), f(t), None, ((478, 458), Rb, "doigt", False))
+    if w > 2: im[:, :w] = r[:, 700 - w:]; im[:, W - w:] = r[:, ::-1][:, :w]
+    return im
+SCENES = {"vendeur": p_vendeur, "epicier": p_epicier, "cliente": p_cliente, "cerveau": p_cerveau, "robes": p_robes}
 FILM = {"vendeur", "epicier", "cliente", "cerveau", "robes"}
+
+# --------------------------------------------------------------- la télé vue de face (en couleur)
+ECRAN = (165, 411, 647, 772)                                              # écran dans le dessin (x0, y0, x1, y1)
+KT = 1085. / 832
+@functools.lru_cache(None)
+def tele():
+    f = f"{B1}/tele_face.png"; b = lire(f).astype(np.float32) if os.path.exists(f) else np.full((1472, 832, 3), 60, np.float32); b = 255 * (b / 255) ** .92; return cv2.resize(b, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC).clip(0, 255), 2 / KT
+def verre(l, h, r):
+    """forme bombée de l'écran"""
+    yy, xx = np.mgrid[0:h, 0:l].astype(np.float32); u, v = np.abs(xx / l * 2 - 1), np.abs(yy / h * 2 - 1); d = (u ** r + v ** r) ** (1 / r); return np.clip((1 - d) * min(l, h) * .5, 0, 1)
+def dans_ecran(im, m, z, contenu, k, ouvre=0.):
+    """pose une image 1080x1920 dans l'écran ; k : son échelle ; ouvre : l'écran s'agrandit jusqu'au plein cadre"""
+    x0, y0 = m(ECRAN[0] * KT, ECRAN[1] * KT); x1, y1 = m(ECRAN[2] * KT, ECRAN[3] * KT); cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    c = cv2.warpAffine(contenu, np.float32([[k, 0, cx - W / 2 * k], [0, k, cy - H / 2 * k]]), (W, H), flags=cv2.INTER_AREA if k < 1 else cv2.INTER_LINEAR); L = lambda a_, b_: a_ * (1 - ouvre) + b_ * ouvre
+    x0, x1, y0, y1 = L(x0, -30), L(x1, W + 30), L(y0, -60), L(y1, H + 60); yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); u, v = np.abs((xx - x0) / (x1 - x0) * 2 - 1), np.abs((yy - y0) / (y1 - y0) * 2 - 1); r = L(ARRONDI, 24); d = (np.clip(u, 0, 3) ** r + np.clip(v, 0, 3) ** r) ** (1 / r); a_ = np.clip((1 - d) * min(x1 - x0, y1 - y0) * .5 + .5, 0, 1)[..., None]
+    return im * (1 - a_) + c * a_
+ARRONDI = 4.4
+def neige(t): g = np.random.default_rng(int(t * 30)); n = cv2.resize(g.uniform(40, 235, (H // 6, W // 6)).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST); return np.repeat(n[..., None], 3, 2)
+@functools.lru_cache(1)
+def premiere(): return HB.film(p_vendeur(C["vendeur"]), C["vendeur"])
+def p_tele(t):
+    c = C["tele"]; u = t - c; ex, ey = (ECRAN[0] + ECRAN[2]) / 2 * KT, (ECRAN[1] + ECRAN[3]) / 2 * KT; z1 = W / ((ECRAN[2] - ECRAN[0]) * KT); p = ss(seg(u, .42, .88)); z = z1 ** p * (1 + .02 * u); cx, cy = 540 + (ex - 540) * p, 960 + (ey - 960) * p; im, m = cadre_nb(tele(), z, cx, cy)
+    if u < .07: return im
+    if u < .20: k = seg(u, .07, .20); n = np.full((H, W, 3), 26, np.float32); yy = np.abs(np.arange(H) - 960); n[yy < 6 + 900 * k ** 3] = 250; return dans_ecran(im, m, z, n, z / z1)
+    if u < .36: return dans_ecran(im, m, z, neige(t), z / z1)
+    return dans_ecran(im, m, z, premiere(), z / z1, ss(seg(u, .76, 1.)))
+@functools.lru_cache(1)
+def logo():
+    im = np.zeros((H, W, 4), np.float32); im = im[..., :3]
+    return [(HB.texte("NE SUIS PAS", 138, (250, 250, 250), 14), -235), (HB.texte("LES MOUTONS", 138, (250, 250, 250), 14), -62)]
+def p_fin(t):
+    c = C["fin"]; s = lambda x: T["s16a"] + x; im, m = cadre_nb(tele(), 1.0 + .012 * (t - c), 540, 930); z = 1.0 + .012 * (t - c); n = rayons(t, 12, 214, 150, .16)
+    n[:] = n * .92
+    for (l, y), d in zip(logo(), (.10, .24)): HB.tourne(n, l, 540, 960 + y, HB.ressort(seg(t, c + d, c + d + .4)), -2)
+    im = dans_ecran(im, m, z, HB.film(n, t), z * (ECRAN[2] - ECRAN[0]) * KT / 1080 * 1.08)
+    g = lambda v: cles(v, (c, 0), (s(.6), -3), (s(1.0), -8), (s(1.6), -6), (s(2.0), 3), (s(2.6), 5), (s(3.2), 1), (s(3.6), 5), (s(4.3), 3)); o = retard(g, t); hon = cles(t, (s(.7), 0), (s(1.05), 13), (s(1.7), 11), (s(2.0), 0))
+    acteur(im, m, z, "mouton", 838, 1985, .92, t, (canal(t, [(c, (119, 130, 206, 80, 195)), (s(1), (112, 130, 200, 80, 189)), (s(1.8), (112, 130, 200, 80, 189)), (s(2.1), (124, 130, 210, 80, 199)), (s(4.5), (119, 130, 206, 80, 195))]), "m_grille"), (canal(t, [(c, (70, 117, 120, 88, 118)), (s(1.9), (70, 117, 120, 88, 118)), (s(2.15), (22, 108, 290, 90, 302)), (s(2.5), (28, 108, 304, 90, 320)), (s(2.8), (21, 108, 290, 90, 302)), (s(3.1), (26, 108, 300, 90, 314)), (s(4.5), (23, 108, 295, 90, 307))]), "m_ouverte"), "ferme" if t < s(1.85) else "sourire", paupiere(t, c + .3, s(1.5), s(2.9)) or "base", cles(t, (c, 0), (s(1), .8), (s(2.1), -.5), (s(4), .2)), g(t), -hon + o, hon + o)
+    f = lambda v: cles(v, (c, 0), (s(.1), -3), (s(.5), 3), (s(1.0), -2), (s(1.5), 1), (s(1.8), -3), (s(2.1), 4), (s(2.6), 1), (s(2.8), 5), (s(3.2), 7), (s(3.6), 5), (s(4.4), 6)) + .8 * fort("s16a", v)
+    Rb = canal(t, [(c, R0), (s(.02), R0), (s(.12), (81, 125, 172, 150, 174)), (s(.36), (62, 130, 304, 107, 300)), (s(.62), (70, 130, 282, 112, 274)), (s(.86), (60, 130, 310, 107, 308)), (s(1.1), (68, 130, 288, 112, 282)), (s(1.55), (66, 130, 292, 110, 286)), (s(1.95), (74, 126, 192, 128, 196)), (s(2.5), (72, 126, 190, 130, 194)), (s(2.64), (74, 126, 206, 126, 208)), (s(2.90), (56, 130, 303, 116, 296)), (s(3.06), (64, 130, 290, 109, 280)), (s(3.24), (59, 130, 300, 113, 293)), (s(3.5), (62, 130, 294, 111, 286)), (s(4.6), (60, 130, 297, 112, 289))]); Lb = canal(t, [(s(.02), L0), (s(.12), (105, 131, -3, 150, -2)), (s(.42), (92, 156, 106, 138, 112)), (s(.6), (97, 156, 90, 138, 88)), (s(4), (95, 156, 94, 138, 93))])
+    y = "clin" if s(3.42) < t < s(4.02) else paupiere(t, c + .12, s(1.65)) and "yeux" or "camera"; main_n = "r_repos" if t < s(.24) or s(1.78) < t < s(2.72) else "r_doigt"
+    acteur(im, m, z, "renard", 262, 2010, .98, t, (Lb, "r_repos"), (Rb, main_n), "base" if t < T["s16a"] else "base", y, cles(t, (c, 0), (s(.5), .8), (s(2), -.6), (s(3), .8), (s(4.4), .4)), f(t))
+    if t > TOTAL - .42:                                                   # fermeture à l'iris, comme dans les vieux dessins animés
+        r = 1500 * (1 - ss(seg(t, TOTAL - .42, TOTAL - .06))); X, Y = m(300, 1180); yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); im *= np.clip(r - np.hypot(xx - X, yy - Y), 0, 1)[..., None]
+    return im
+SCENES.update(tele=p_tele, fin=p_fin)
