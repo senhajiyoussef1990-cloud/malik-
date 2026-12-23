@@ -10,6 +10,11 @@ T = {
  'adieu':     ("sad lonely japanese anime soundtrack, solo bamboo flute, nylon guitar arpeggio, sparse, slow, melancholic, childhood memories at sunset, soft strings, live recording, intimate, instrumental, no drums", 60, 'D minor'),
  'priere':    ("heartbreaking japanese anime ballad soundtrack, tender female vocalise, soft piano, swelling violins, shakuhachi, tears, farewell to the family, live string orchestra, instrumental, no drums", 84, 'E minor'),
  'souvenir':  ("very sad intimate anime soundtrack, felt piano, expressive solo cello, crying solo violin, rain, regret, close microphone, live recording, instrumental, no drums", 62, 'A minor'),
+ 'horloge':   ("dark suspense anime soundtrack, detective investigation, ticking clock, pizzicato strings, harpsichord, solemn choir, church organ, tense violins, picked bass, live rock drums, distorted guitar, dramatic, japanese anime score, studio recording, instrumental", 120, 'G minor'),
+ 'masque':    ("eerie psychological thriller anime soundtrack, detuned music box, celesta, heartbeat drum, tremolo strings, ominous choir, church organ, tubular bells, someone is watching, dark and elegant, japanese anime score, studio recording, instrumental", 92, 'C minor'),
+ 'course':    ("intense heroic anime action soundtrack, race against time, galloping staccato strings, thunderous taiko drums, bold french horns and trumpets, distorted electric guitar, live rock drums, choir, japanese anime score, studio recording, instrumental", 152, 'E minor'),
+ 'pluie':     ("sad lonely japanese anime soundtrack, expressive shakuhachi bamboo flute, koto, felt piano, crying solo violin, cello, rain, regret, sparse, slow, melancholic, intimate, live recording, instrumental, no drums", 56, 'G minor'),
+ 'trente':    ("warm hopeful anime soundtrack, friendship, acoustic guitar arpeggio, gentle flute, piano, soaring strings, sunset on the school rooftop, tender, uplifting, japanese anime score, live recording, instrumental", 92, 'D major'),
  'action':    ("epic heroic shonen anime battle soundtrack, thunderous taiko and war drums, bold french horns and trumpets, galloping strings, choir, triumphant, live orchestra, studio recording, instrumental", 100, 'D minor')}
 PAS = [1.0, .9545, .9, .8333, .75, .6429, .5, .3]   # les huit pas du modèle
 torch.set_num_threads(4)

@@ -12,6 +12,7 @@ T = {  # nom : (description, bpm, tonalité, secondes, graine)
  'menace':    ("villain theme anime soundtrack, low cello, dark brass, ominous choir, slow taiko drums, elegant and sinister, cinematic, instrumental", 80, 'D minor', 60, 16),
  'choc':      ("tragic emotional anime soundtrack, dramatic piano and soaring violins, heartbreak, betrayal revealed, swelling orchestra, instrumental", 76, 'D minor', 60, 17),
  'heros':     ("epic heroic anime soundtrack, determined rising strings, electric guitar, powerful drums, comeback, resolve, hopeful, instrumental", 140, 'D minor', 60, 18),
+ 'calme2':    ("curious thoughtful anime soundtrack, soft marimba and felt piano, light pizzicato strings, gentle upright bass, brushed percussion, intelligent, explaining a mystery, warm, cinematic, instrumental", 88, 'G minor', 60, 41),
  # thèmes demandés pour les moments forts : morceaux originaux, deux versions chacun
  'strategie1': ("dark gothic psychological thriller anime soundtrack, solemn low latin choir, pipe organ, harpsichord ostinato, staccato strings, driving electric bass and rock drums, genius mind game, sinister, dramatic, instrumental", 126, 'C minor', 90, 31),
  'strategie2': ("suspenseful gothic anime score, solo piano motif with ticking clock, cold string quartet, whispering choir, church bell, creeping distorted bass, tense intellectual duel, mysterious, instrumental", 96, 'E minor', 90, 32),

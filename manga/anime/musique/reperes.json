@@ -183,138 +183,138 @@
  },
  "J02": {
   "p01": "silence",
-  "p02": "strategie@0",
+  "p02": "masque@0",
   "p04": "famille",
-  "p07": "strategie^p10",
+  "p07": "horloge^p10",
   "p14": "calme",
   "p15": "tension",
-  "p18": "strategie^p19"
+  "p18": "masque^p19"
  },
  "J03": {
-  "p01": "calme",
+  "p01": "trente@0",
   "p04": "tension",
-  "p07": "strategie@0",
+  "p07": "horloge@8",
   "p08": "calme",
-  "p09": "adieu~p09",
-  "p11": "strategie@0",
-  "p13": "adieu~p13",
+  "p09": "pluie~p09",
+  "p11": "masque@0",
+  "p13": "pluie~p13",
   "p14": "strategie^p15"
  },
  "J04": {
-  "p01": "strategie@0",
+  "p01": "horloge@0",
   "p03": "famille",
   "p04": "tension",
   "p08": "adieu~p08",
   "p11": "calme",
-  "p12": "famille",
+  "p12": "trente@5.1",
   "p13": "tension",
-  "p15": "adieu~p15",
-  "p17": "strategie^p18"
+  "p15": "pluie~p15",
+  "p17": "masque^p18"
  },
  "J05": {
-  "p01": "strategie@0",
-  "p04": "strategie@21.82",
+  "p01": "horloge@8",
+  "p03": "horloge^p05",
   "p06": "tension",
   "p08": "adieu~p08",
   "p09": "calme",
-  "p11": "strategie@0",
+  "p11": "masque@10.4",
   "p12": "silence",
   "p13": "strategie^p14"
  },
  "J06": {
-  "p01": "calme",
-  "p03": "strategie@0",
-  "p05": "adieu~p05",
+  "p01": "tension",
+  "p03": "masque@10.4",
+  "p05": "pluie~p05",
   "p08": "tension",
   "p09": "calme",
   "p10": "strategie@21.82",
-  "p13": "strategie^p14"
+  "p13": "masque^p14"
  },
  "J07": {
-  "p01": "action@0",
-  "p05": "strategie@7.27",
+  "p01": "course@0",
+  "p05": "horloge@8",
   "p08": "silence",
   "p09": "calme",
-  "p11": "adieu~p12",
+  "p11": "pluie~p12",
   "p14": "strategie^p15"
  },
  "J08": {
-  "p01": "strategie@0",
+  "p01": "horloge@0",
   "p02": "famille",
   "p05": "tension",
   "p07": "strategie@7.27",
   "p09": "calme",
   "p10": "silence",
-  "p11": "strategie^p13"
+  "p11": "masque^p13"
  },
  "J09": {
   "p01": "tension",
   "p03": "famille",
-  "p05": "strategie^p07",
+  "p05": "masque^p07",
   "p08": "calme",
   "p09": "adieu~p10",
-  "p14": "strategie^p15"
+  "p14": "horloge^p15"
  },
  "J10": {
   "p01": "action@7",
   "p05": "calme",
-  "p07": "adieu~p08",
+  "p07": "pluie~p08",
   "p10": "strategie@21.82",
   "p11": "calme",
-  "p12": "strategie^p13"
+  "p12": "masque^p13"
  },
  "J11": {
   "p01": "tension",
-  "p03": "adieu~p03",
+  "p03": "pluie~p03",
   "p06": "calme",
-  "p07": "strategie@0",
+  "p07": "masque@0",
   "p08": "calme",
   "p09": "adieu~p10",
-  "p14": "strategie@0",
-  "p15": "adieu@39.26"
+  "p14": "masque@10.4",
+  "p15": "trente@5.1"
  },
  "J12": {
   "p01": "tension",
   "p04": "strategie@0",
-  "p05": "action^p09",
+  "p05": "course^p09",
   "p10": "adieu~p11",
   "p12": "calme",
-  "p13": "strategie^p14"
+  "p13": "horloge^p14"
  },
  "J13": {
-  "p01": "strategie@0",
+  "p01": "horloge@8",
   "p05": "silence",
-  "p06": "adieu~p07",
+  "p06": "pluie~p07",
   "p09": "calme",
   "p10": "tension",
   "p11": "adieu~p11",
-  "p13": "strategie^p14"
+  "p13": "masque^p14"
  },
  "J14": {
-  "p01": "adieu~p01",
+  "p01": "pluie~p01",
   "p02": "tension",
   "p04": "strategie@21.82",
   "p06": "adieu~p06",
   "p08": "calme",
-  "p09": "adieu^p11",
-  "p12": "strategie@0",
-  "p13": "strategie@36.36"
+  "p09": "pluie^p11",
+  "p12": "masque@0",
+  "p13": "horloge@40"
  },
  "J15": {
   "p01": "calme",
   "p03": "famille",
   "p06": "tension",
   "p07": "calme",
-  "p08": "strategie^p11",
+  "p08": "horloge^p11",
   "p13": "silence",
-  "p14": "strategie@7.27"
+  "p14": "masque@10.4"
  },
  "J16": {
   "p01": "silence",
   "p02": "adieu~p02",
-  "p04": "strategie@0",
+  "p04": "horloge@8",
   "p06": "calme",
-  "p07": "strategie^p12"
+  "p07": "horloge^p12"
  },
  "J17": {
   "p01": "tension",
@@ -322,26 +322,26 @@
   "p06": "adieu~p06",
   "p07": "calme",
   "p08": "tension",
-  "p09": "adieu^p11",
+  "p09": "pluie^p11",
   "p12": "strategie@21.82",
   "p13": "silence",
-  "p14": "strategie@7.27"
+  "p14": "trente@5.1"
  },
  "J18": {
-  "p01": "famille",
-  "p05": "strategie@0",
+  "p01": "trente@0",
+  "p05": "horloge@0",
   "p08": "calme",
-  "p09": "adieu^p10",
+  "p09": "pluie^p10",
   "p12": "tension",
-  "p14": "strategie^p15"
+  "p14": "masque^p15"
  },
  "J19": {
   "p01": "silence",
-  "p02": "strategie@0",
-  "p04": "action@14",
+  "p02": "masque@10.4",
+  "p04": "course@6.3",
   "p07": "calme",
-  "p08": "strategie@0",
-  "p10": "adieu^p11",
+  "p08": "horloge@8",
+  "p10": "trente^p11",
   "p12": "strategie^p13"
  },
  "J20": {
@@ -349,98 +349,98 @@
   "p05": "tension",
   "p06": "adieu~p06",
   "p07": "calme",
-  "p08": "strategie@7.27",
+  "p08": "masque@10.4",
   "p09": "silence",
-  "p10": "strategie^p11"
+  "p10": "horloge^p11"
  },
  "J21": {
   "p01": "tension",
   "p04": "adieu~p04",
   "p08": "famille",
-  "p09": "adieu~p10",
+  "p09": "trente~p10",
   "p11": "calme",
-  "p12": "strategie@7.27",
-  "p14": "adieu@0"
+  "p12": "horloge@8",
+  "p14": "trente^p15"
  },
  "J22": {
   "p01": "tension",
   "p04": "strategie@7.27",
-  "p07": "adieu~p08",
+  "p07": "pluie~p08",
   "p09": "calme",
   "p10": "action^p12",
-  "p13": "strategie^p14"
+  "p13": "trente^p14"
  },
  "J23": {
-  "p01": "adieu~p01",
+  "p01": "pluie~p01",
   "p04": "tension",
-  "p06": "adieu^p08",
+  "p06": "pluie^p08",
   "p09": "calme",
   "p10": "adieu~p10",
-  "p14": "strategie@0",
-  "p15": "adieu@39.26"
+  "p14": "masque@0",
+  "p15": "trente@25.8"
  },
  "J24": {
   "p01": "famille",
   "p04": "tension",
-  "p06": "strategie@0",
+  "p06": "horloge@0",
   "p07": "calme",
-  "p08": "strategie^p10",
+  "p08": "course^p10",
   "p11": "silence",
-  "p12": "strategie@7.27"
+  "p12": "masque@10.4"
  },
  "J25": {
   "p01": "silence",
-  "p02": "strategie@0",
+  "p02": "masque@10.4",
   "p04": "adieu~p04",
   "p06": "tension",
   "p08": "calme",
-  "p10": "adieu^p11",
-  "p12": "strategie@0",
-  "p13": "adieu@39.26"
+  "p10": "pluie^p11",
+  "p12": "masque@0",
+  "p13": "trente@5.1"
  },
  "J26": {
-  "p01": "strategie@0",
+  "p01": "horloge@0",
   "p03": "action^p07",
   "p08": "calme",
-  "p09": "strategie^p10",
+  "p09": "course^p10",
   "p12": "silence",
   "p13": "strategie@36.36"
  },
  "J27": {
   "p01": "silence",
   "p02": "strategie@21.82",
-  "p04": "adieu~p04",
+  "p04": "pluie~p04",
   "p06": "calme",
   "p07": "tension",
-  "p09": "strategie^p11",
+  "p09": "masque^p11",
   "p12": "silence",
-  "p13": "strategie@7.27"
+  "p13": "horloge@8"
  },
  "J28": {
-  "p01": "tension",
-  "p03": "strategie^p04",
+  "p01": "masque@0",
+  "p03": "horloge^p04",
   "p05": "adieu~p05",
   "p06": "calme",
-  "p07": "strategie^p10"
+  "p07": "masque^p10"
  },
  "J29": {
   "p01": "calme",
-  "p02": "famille",
+  "p02": "trente@5.1",
   "p05": "adieu~p06",
   "p08": "calme",
-  "p09": "silence",
-  "p10": "action^p11"
+  "p09": "masque@0",
+  "p10": "horloge^p11"
  },
  "J30": {
-  "p01": "famille",
-  "p06": "strategie@21.82",
+  "p01": "trente@0",
+  "p06": "horloge@8",
   "p10": "action^p14",
   "p15": "silence",
-  "p16": "action@28.8",
-  "p19": "adieu^p21",
+  "p16": "course@31.6",
+  "p19": "trente^p21",
   "p22": "calme",
   "p23": "adieu~p23",
-  "p25": "famille",
+  "p25": "trente@5.1",
   "p27": "silence",
   "p28": "strategie@36.36"
  }
