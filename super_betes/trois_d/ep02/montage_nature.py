@@ -16,6 +16,11 @@ def file_mouvement(im, suiv):   # obturateur à 180°
     h, w = im.shape[:2]; q = 960 / max(w, 960); s_ = (max(64, int(w * q)), max(64, int(h * q))); g0, g1 = [cv2.resize(cv2.cvtColor(np.clip(x, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY), s_, interpolation=cv2.INTER_AREA) for x in (im, suiv)]; fl = np.clip(cv2.resize(cv2.GaussianBlur(dis.calc(g0, g1, None), (0, 0), 3), (w, h)) * (w / s_[0]), -46, 46)
     if np.abs(fl).max() < .8: return im
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); return sum(cv2.remap(im, xx + fl[..., 0] * k, yy + fl[..., 1] * k, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) for k in (-.25, -.15, -.05, .05, .15, .25)) / 6
+SOIR = ('n_gros', 'n_dessus', 'n_fouille', 'n_loin', 'n_vient', 'n_oeil', 'n_morts')
+def ciel_soir(im):   # trouées de ciel bleu entre les feuilles : ramenées à la couleur de la brume du soir
+    k = np.clip((im[..., 0] - im[..., 2] - 4) / 14, 0, 1) * np.clip((im.max(2) - 60) / 40, 0, 1)
+    if k.max() < .05: return im
+    k = cv2.GaussianBlur(cv2.dilate(k.astype(np.float32), np.ones((3, 3))), (0, 0), 1.2)[..., None]; l = im.mean(2, keepdims=True); return im * (1 - k) + (np.array([102, 146, 190], np.float32) * (.55 + .45 * l / 140)) * k
 MEM = {}
 def calque(cle, f):
     if cle not in MEM: im = Image.new('RGBA', (W, H_)); f(im); z = np.array(im).astype(np.float32); MEM[cle] = z[..., 2::-1], z[..., 3:] / 255
@@ -29,8 +34,8 @@ LO = calque('logo', lambda im: ecrit(im, (W - 84, 58), 'SUPER-BÊTES', police('B
 def pose_calque(im, C, k): return im * (1 - C[1] * k) + C[0] * C[1] * k
 class Plan:   # décor fixe + zone animée
     def __init__(s, p):
-        d = f'{REP}/{p}'; s.d = d; s.p = p; s.fond = lit(d + '/decor/0040.png'); s.h, s.w = s.fond.shape[:2]; f = s.fond; v = np.clip((f[..., 1] - np.maximum(f[..., 2], f[..., 0]) * 1.02) / 10, 0, 1).astype(np.float32); s.vert = cv2.GaussianBlur(v, (0, 0), s.w * .006); s.yy, s.xx = np.mgrid[0:s.h, 0:s.w].astype(np.float32); s.haut = np.clip(1.15 - s.yy / s.h, .12, 1); s.N = max(int(x[:4]) for x in os.listdir(d + '/animal') if x.endswith('.png')); s.vu = {}
-    def animal(s, i): z = [float(v) for v in open(f'{s.d}/animal/{i:04d}.txt').read().split()]; return lit(f'{s.d}/animal/{i:04d}.png'), int(round(z[0] * s.w)), int(round((1 - z[3]) * s.h))
+        d = f'{REP}/{p}'; s.d = d; s.p = p; s.soir = p in SOIR; s.fond = lit(d + '/decor/0040.png'); s.fond = ciel_soir(s.fond) if s.soir else s.fond; s.h, s.w = s.fond.shape[:2]; f = s.fond; v = np.clip((f[..., 1] - np.maximum(f[..., 2], f[..., 0]) * 1.02) / 10, 0, 1).astype(np.float32); s.vert = cv2.GaussianBlur(v, (0, 0), s.w * .006); s.yy, s.xx = np.mgrid[0:s.h, 0:s.w].astype(np.float32); s.haut = np.clip(1.15 - s.yy / s.h, .12, 1); s.N = max(int(x[:4]) for x in os.listdir(d + '/animal') if x.endswith('.png')); s.vu = {}
+    def animal(s, i): z = [float(v) for v in open(f'{s.d}/animal/{i:04d}.txt').read().split()]; a_ = lit(f'{s.d}/animal/{i:04d}.png'); return (ciel_soir(a_) if s.soir else a_), int(round(z[0] * s.w)), int(round((1 - z[3]) * s.h))
     def sur(s, a): c = s.fond.copy(); z, X, Y = a; c[Y:Y + z.shape[0], X:X + z.shape[1]] = z; return c
     def image(s, a, su, t):
         a, su = min(a, s.N), min(su, s.N)
@@ -39,7 +44,7 @@ class Plan:   # décor fixe + zone animée
             if su != a: zh, zw = z.shape[:2]; z = file_mouvement(z, s.sur(s.animal(su))[Y:Y + zh, X:X + zw])
             s.vu = dict(cle=(a, su), A=(z, X, Y))
         z, X, Y = s.vu['A']; zh, zw = z.shape[:2]; h, w = s.h, s.w; b = int(w * .012); m = np.zeros((h, w), np.float32); m[(Y + b if Y > 2 else 0):(Y + zh - b if Y + zh < h - 2 else h), (X + b if X > 2 else 0):(X + zw - b if X + zw < w - 2 else w)] = 1; m = cv2.GaussianBlur(m, (0, 0), b * .4); cad = np.zeros_like(m); cad[Y:Y + zh, X:X + zw] = 1; m = np.minimum(m, cad)
-        raf = .55 + .45 * np.sin(t * .5) * np.sin(t * .23 + 1); d = w / 1280 * (1 - m) * s.vert * s.haut * raf; im = cv2.remap(s.fond, s.xx + d * (2.0 * np.sin(t * 1.3 + s.xx / w * 8) + 1.0 * np.sin(t * 2.7 + s.xx / w * 23 + s.yy / h * 5)), s.yy + d * .7 * np.sin(t * 1.9 + s.xx / w * 15), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        raf = float(.55 + .45 * np.sin(t * .5) * np.sin(t * .23 + 1)); d = w / 1280 * (1 - m) * s.vert * s.haut * raf; im = cv2.remap(s.fond, s.xx + d * (2.0 * np.sin(t * 1.3 + s.xx / w * 8) + 1.0 * np.sin(t * 2.7 + s.xx / w * 23 + s.yy / h * 5)), s.yy + d * .7 * np.sin(t * 1.9 + s.xx / w * 15), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         c = im.copy(); c[Y:Y + zh, X:X + zw] = z; return im * (1 - m[..., None]) + c * m[..., None]
 ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H_}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-threads', '3', '-crf', '15', '-preset', 'medium', '-tune', 'grain' if PAS == 1 else 'film', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', SORTIE], stdin=subprocess.PIPE)
 for ns in SEULS:
