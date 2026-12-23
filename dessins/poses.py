@@ -30,11 +30,38 @@ V = [
  ("mouton_presente", "tete", "yeux", "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking."),
  ("mouton_presente", "buste", "tendu", "Change only the arm on the right: he now stretches this arm forward and his index finger almost touches the toaster."),
  ("mouton_presente", "buste", "serre", "Change the arms: he now hugs the toaster tightly against his chest with both arms, big proud happy open-mouth smile. Same head position, same legs."),
+ ("mouton_presente", "buste", "demi", "Change the arms: he is bringing the toaster back toward himself, now holding it with both hands halfway in front of his chest, arms half bent, happy smile. Same head position, same legs."),
  ("mouton_presente", "buste", "doute", "Change the expression and the arms: he now holds the toaster with both hands close to his belly, eyes very wide open with tiny pupils, small worried wobbly closed mouth, ears drooping down, one drop of sweat on his cheek. Same head position, same legs."),
+ ("mouton_serre", "tete", "ferme", "Change only the mouth: his mouth is now closed in a big proud smile."),
+ ("mouton_serre", "tete", "mi", "Change only the mouth: his smiling mouth is now only slightly open, showing a little of the upper teeth."),
+ ("mouton_serre", "tete", "o", "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'."),
+ ("mouton_doute", "tete", "yeux", "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking."),
+ ("renard_croise", "tete", "ouvert", "Change only the mouth: his mouth is now open, talking, lower jaw down, showing a bit of tongue."),
+ ("renard_croise", "tete", "mi", "Change only the mouth: his mouth is now only slightly open, talking."),
+ ("renard_croise", "tete", "o", "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'."),
+ ("renard_croise", "tete", "yeux", "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking."),
+ ("renard_croise", "tete", "sourcil", "Change only the eyebrows and eyes: one eyebrow is now raised very high in doubt, the eyes look toward the right side of the picture."),
+ ("renard_croise", "buste", "demi", "Change only the arms: he is uncrossing his arms, one forearm half raised in front of his chest with a relaxed hand, the other arm going down along his body. Same head, same legs."),
+ ("renard_croise", "buste", "doigt", "Change only the arms: he now raises one hand beside his face with the index finger pointing up, the other hand is in his trouser pocket. Same head, same legs."),
 ]
+# --- dessins clés tirés d'un autre dessin (buste collé sur les mêmes jambes) : (nouveau, base, variante)
+DERIVES = [("mouton_serre", "mouton_presente", "serre"), ("mouton_doute", "mouton_presente", "doute")]
+BRUT = os.environ.get("BRUT", "/tmp/claude-0/s/045238460676/scratchpad/brut")
+import numpy as np
+def fondu_bas(base, var, y0, y1):
+    """Garde les jambes de la base : la variante remplace le haut, avec un fondu entre y0 et y1."""
+    b, v = np.asarray(base, np.float32), np.asarray(base, np.float32).copy(); a = np.asarray(var, np.float32); v[:a.shape[0], :a.shape[1]] = a
+    m = np.clip((y1 - np.arange(b.shape[0])) / (y1 - y0), 0, 1)[:, None, None]; return Image.fromarray((b * (1 - m) + v * m).clip(0, 255).astype(np.uint8))
+Z["mouton_serre"] = Z["mouton_doute"] = {"tete": Z["mouton_presente"]["tete"]}
+Z["renard_croise"] = {"tete": ((200, 0, 416, 416), (640, 640)), "buste": ((0, 0, 832, 832), (832, 832))}
+for n, b, v in DERIVES:
+    f = f"{BRUT}/{b}_buste_{v}.png"
+    if os.path.exists(f) and not os.path.exists(f"{ICI}/cles/{n}.png"):
+        fondu_bas(Image.open(f"{ICI}/cles/{b}.png").convert("RGB"), Image.open(f).convert("RGB"), 690, 750).save(f"{ICI}/cles/{n}.png")
 for b, z, n, p in V:
+    if not os.path.exists(f"{ICI}/cles/{b}.png"): continue
     (x, y, l, h), (tl, th) = Z[b][z]; f = f"{ICI}/zones/{b}_{z}.png"
     if not os.path.exists(f): Image.open(f"{ICI}/cles/{b}.png").convert("RGB").crop((x, y, x + l, y + h)).resize((tl, th), Image.LANCZOS).save(f)
     L.append({"nom": f"{b}_{z}_{n}", "refs": [f], "prompt": f"{p} {GARDE}", "l": tl, "h": th, "ref_h": th, "graine": 1})
 json.dump(L, open(f"{ICI}/poses.json", "w"), ensure_ascii=False, indent=1)
-print(len(L))
+if __name__ == "__main__": print(len(L), [d["nom"] for d in L if not os.path.exists(f"{BRUT}/{d['nom']}.png")])

@@ -67,3 +67,20 @@ def ombre(img, x, y, l, f=.28):
 
 def trait(img, pts, l, col=(24, 22, 30)):
     cv2.polylines(img, [np.round(np.array(pts) * 8).astype(np.int32)], False, tuple(float(c) for c in col), int(l), cv2.LINE_AA, 3)
+
+def accorde(base, var, seuil=30):
+    """Ramène les couleurs de la variante sur celles de la base (mesurées là où le dessin n'a pas changé)."""
+    b, v = base.astype(np.float32), var.astype(np.float32); m = (np.abs(b - v).max(2) < seuil) & (b.min(2) < 235)
+    for c in range(3):
+        p = np.polyfit(v[..., c][m], b[..., c][m], 1); v[..., c] = v[..., c] * p[0] + p[1]
+    v[var.min(2) > 246] = 255; return np.clip(v, 0, 255).astype(np.uint8)
+
+def change(base, var, zone=None, seuil=16, marge=4, flou=2.2):
+    """Ne garde de la variante QUE ce qui a vraiment changé (dans la zone) : tout le reste reste le dessin de base, au pixel près."""
+    v = accorde(base, var); d = cv2.GaussianBlur(np.abs(base.astype(np.float32) - v).max(2), (0, 0), 1.2) > seuil
+    if zone: z = np.zeros_like(d); x0, y0, x1, y1 = zone; z[y0:y1, x0:x1] = True; d &= z
+    d = ndi.binary_opening(d); lab, n = ndi.label(ndi.binary_dilation(d, iterations=marge))
+    if n:
+        t = ndi.sum(d, lab, range(1, n + 1)); d = np.isin(lab, 1 + np.where(t > 60)[0])
+    m = cv2.GaussianBlur(ndi.binary_fill_holes(d).astype(np.float32), (0, 0), flou)[..., None]
+    return (base * (1 - m) + v * m).astype(np.uint8)

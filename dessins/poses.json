@@ -85,6 +85,17 @@
   "graine": 1
  },
  {
+  "nom": "mouton_presente_buste_demi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Change the arms: he is bringing the toaster back toward himself, now holding it with both hands halfway in front of his chest, arms half bent, happy smile. Same head position, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
   "nom": "mouton_presente_buste_doute",
   "refs": [
    "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
@@ -93,6 +104,116 @@
   "l": 832,
   "h": 768,
   "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_serre_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_serre_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now closed in a big proud smile. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_serre_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_serre_tete.png"
+  ],
+  "prompt": "Change only the mouth: his smiling mouth is now only slightly open, showing a little of the upper teeth. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_serre_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_serre_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_tete_ouvert",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now open, talking, lower jaw down, showing a bit of tongue. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, talking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_tete_sourcil",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_tete.png"
+  ],
+  "prompt": "Change only the eyebrows and eyes: one eyebrow is now raised very high in doubt, the eyes look toward the right side of the picture. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_buste_demi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_buste.png"
+  ],
+  "prompt": "Change only the arms: he is uncrossing his arms, one forearm half raised in front of his chest with a relaxed hand, the other arm going down along his body. Same head, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_buste_doigt",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_buste.png"
+  ],
+  "prompt": "Change only the arms: he now raises one hand beside his face with the index finger pointing up, the other hand is in his trouser pocket. Same head, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
   "graine": 1
  }
 ]
