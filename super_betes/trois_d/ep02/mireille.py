@@ -1,6 +1,7 @@
 # Mireille la pieuvre mimétique (Thaumoctopus mimicus) et la demoiselle : python mireille.py sortie/ plan mode images
 from oiseaux import *
 from nature import *
+from vraipeau import *
 import studio
 studio.BR = (.035, .135, .150)
 PLANS = dict(
@@ -11,8 +12,8 @@ PLANS = dict(
  serpent=dict(cl='moyen', p=(-.6, -10.5, 1.9), c=(.0, 0, .66), f=72, d=.05, fl=(0, -.1, .5), s=7))
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; D = np.random.default_rng(51); A3 = lambda *c: np.array(c, float); mx = lambda a, b, k: a * (1 - k[:, None]) + b * k[:, None]; T1 = lambda c, n: np.tile(np.asarray(c, float), (n, 1)); fz = np.array
 BRU, BLA = A3(.070, .026, .014), A3(.62, .53, .41)
-M_PO = matiere_attr('peau_p', .50, Subsurface_Weight=.30, Subsurface_Radius=(.07, .035, .02), Subsurface_Scale=.5, Coat_Weight=.15, Coat_Roughness=.35); grain(M_PO, 42, .75); M_VE = matiere('ventouse', (.74, .64, .54), .4, Subsurface_Weight=.3, Subsurface_Radius=(.05, .03, .02))
-def peau(nom, V, F, c, parent=None, mat=None): o = maille_np(nom, np.asarray(V, float), np.asarray(F), mat or M_PO, parent); couleurs(o, c); return o
+M_PO = matiere_attr('peau_p', .50, Subsurface_Weight=.30, Subsurface_Radius=(.07, .035, .02), Subsurface_Scale=.5, Coat_Weight=.15, Coat_Roughness=.35); realiste(M_PO, 7, 34, 46, .34, .85, rug=.50); M_VE = matiere('ventouse', (.74, .64, .54), .4, Subsurface_Weight=.3, Subsurface_Radius=(.05, .03, .02))
+def peau(nom, V, F, c, parent=None, mat=None): o = maille_np(nom, np.asarray(V, float), np.asarray(F), mat or M_PO, parent); couleurs(o, c); return repos(o, V, (NA, MA) if nom == 'bras' else None)
 NA, MA = 150, 16; FA = np.array(f_tuyau(NA, MA)[:(NA - 1) * MA]); SU = 46
 class Pieuvre:
     """tête et manteau sculptés, deux yeux sur pédoncules avec « cornes », huit bras fins à bandes brunes et blanches, ventouses"""
@@ -46,9 +47,9 @@ class Pieuvre:
 # ---------------------------------------------------------------- demoiselle (petit poisson)
 class Demoiselle:   # demoiselle : corps haut et plat, écailles fines, nageoires à rayons
     def __init__(s, k=.55):
-        r = s.r = vide('poisson'); r.rotation_mode = 'QUATERNION'; r.scale = (k,) * 3; M_EC = matiere_attr('ecaille', .52, Coat_Weight=0., Specular_IOR_Level=.35); s.V0, F = sculpte(lambda P: smin(smin(ell(P, (0, 0, 0), (.105, .43, .255)), ell(P, (0, -.30, -.02), (.080, .17, .13)), .10), ell(P, (0, .44, .0), (.030, .19, .085)), .12), (-.25, -.62, -.4), (.25, .8, .4), .012); V = s.V0
+        r = s.r = vide('poisson'); r.rotation_mode = 'QUATERNION'; r.scale = (k,) * 3; M_EC = realiste(matiere_attr('ecaille', .46, Specular_IOR_Level=.4), 7, 40, 90, .30, .30); s.V0, F = sculpte(lambda P: smin(smin(ell(P, (0, 0, 0), (.105, .43, .255)), ell(P, (0, -.30, -.02), (.080, .17, .13)), .10), ell(P, (0, .44, .0), (.030, .19, .085)), .12), (-.25, -.62, -.4), (.25, .8, .4), .012); V = s.V0
         c = mx(T1((.050, .058, .062), len(V)), T1((.42, .34, .14), len(V)), lisse(.12, .50, V[:, 1] - V[:, 2] * .7)); c = mx(c, T1((.26, .25, .21), len(V)), .7 * lisse(.02, -.20, V[:, 2]) * lisse(.35, -.1, V[:, 1])); rg = V[:, 2] / .034; co_ = V[:, 1] / .040 + .5 * (np.floor(rg) % 2); e_ = np.hypot(co_ - np.floor(co_) - .35, (rg - np.floor(rg) - .5) * .9); ec = lisse(.62, .30, e_) * lisse(-.26, -.16, V[:, 1]); c = c * (.55 + .75 * ec)[:, None] * (1 + .12 * bruit(V, 5, 3))[:, None]
-        op = np.exp(-((np.hypot(V[:, 1] + .17, V[:, 2] * .8 - .01) - .11) / .010) ** 2) * (V[:, 1] > -.18); c = c * (1 - .55 * op)[:, None]; s.B = peau('poisson', V, F, c, r, M_EC); M_NA = matiere_attr('nageoire', .45, Subsurface_Weight=.25, Alpha=.82); s.N = []
+        op = np.exp(-((np.hypot(V[:, 1] + .17, V[:, 2] * .8 - .01) - .11) / .010) ** 2) * (V[:, 1] > -.18); c = c * (1 - .55 * op)[:, None]; s.B = peau('poisson', V, F, c, r, M_EC); M_NA = matiere_attr('nageoire', .45, Subsurface_Weight=.25, Alpha=.70); s.N = []
         def nag(nom, base, bout, coul, nr, par=None, x=0.):   # membrane entre la base et le bord, plissée par les rayons
             m, h = nr * 6 + 1, 9; u = np.linspace(0, 1, m); f2 = lambda P: np.stack([np.interp(u, np.linspace(0, 1, len(P)), np.array(P)[:, k_]) for k_ in (0, 1)], 1); lb = lambda A: np.stack([np.convolve(np.pad(A[:, k_], 6, 'edge'), np.ones(13) / 13, 'valid') for k_ in (0, 1)], 1); a, b = lb(f2(base)), lb(f2(bout)); ra = .5 + .5 * np.cos(2 * np.pi * u * nr); v = np.linspace(0, 1, h)[:, None, None]; P = a + (b - a) * v * (1 - .07 * (1 - ra))[:, None]; V = np.c_[(x + .007 * (ra - .5) * np.sin(np.pi * np.linspace(0, 1, h))[:, None]).ravel(), P.reshape(-1, 2)]; F = [(i * m + j, i * m + j + 1, (i + 1) * m + j + 1, (i + 1) * m + j) for i in range(h - 1) for j in range(m - 1)]; w = np.tile(ra, h)[:, None]; vv = np.repeat(np.linspace(0, 1, h), m)[:, None]; cc = np.array(coul) * (.55 + .75 * w) * (1.05 - .35 * vv); return peau(nom, V, fz(F), cc, par or r, M_NA), V
         s.N += [nag('dos', [(-.20, .20), (.05, .235), (.40, .075)], [(-.16, .31), (.02, .37), (.22, .40), (.42, .34), (.50, .16)], (.075, .080, .075), 15), nag('anal', [(.05, -.225), (.40, -.065)], [(.10, -.32), (.26, -.36), (.42, -.28), (.49, -.13)], (.30, .25, .11), 10), nag('caud', [(.58, .062), (.60, 0), (.58, -.062)], [(.90, .27), (.84, .13), (.78, 0), (.84, -.13), (.90, -.27)], (.46, .38, .17), 14)]

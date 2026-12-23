@@ -2,9 +2,11 @@
 from oiseaux import *
 from nature import *
 import studio
+from vraipeau import *
 A3 = lambda *c: np.array(c, float); mx = lambda a, b, k: a * (1 - k[:, None]) + b * k[:, None]; T1 = lambda c, n: np.tile(np.asarray(c, float), (n, 1))
 qx = lambda a: Matrix.Rotation(a, 3, 'X').to_quaternion(); qy = lambda a: Matrix.Rotation(a, 3, 'Y').to_quaternion(); qz = lambda a: Matrix.Rotation(a, 3, 'Z').to_quaternion()
-def peau(nom, V, F, c, parent=None, mat=None): o = maille_np(nom, np.asarray(V, float), np.asarray(F), mat, parent); couleurs(o, c); return o
+def peau(nom, V, F, c, parent=None, mat=None):   # 'repos' : position au repos, pour que le grain de la peau suive les mouvements
+    V = np.asarray(V, float); o = maille_np(nom, V, np.asarray(F), mat, parent); couleurs(o, c); repos(o, V); return o
 def maj(o, V): o.data.vertices.foreach_set('co', np.asarray(V, float).ravel().astype(np.float32)); o.data.update()
 def teinte(o, c): couleurs(o, c)
 class Tuyaux:   # plusieurs tubes dans un seul maillage : membres et doigts, recalculés à chaque image

@@ -6,7 +6,7 @@ PLANS = dict(
  gros=dict(cl='gros', p=(-2.6, -6.6, 1.05), c=(-.02, -.70, .42), f=128, d=.050, fl=(-.05, -1.0, .4), s=4),
  nage=dict(cl='moyen', p=(-7.8, -4.8, 1.7), c=(0, .15, 1.02), f=80, d=.050, fl=(0, -.3, 1.0), s=5))
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']
-M_AX = matiere_attr('peau_a', .36, Subsurface_Weight=.35 if ROSE else .2, Subsurface_Radius=(.10, .04, .03), Subsurface_Scale=.5, Coat_Weight=.25, Coat_Roughness=.3); grain(M_AX, 120, .22)
+M_AX = matiere_attr('peau_a', .36, Subsurface_Weight=.35 if ROSE else .2, Subsurface_Radius=(.10, .04, .03), Subsurface_Scale=.5, Coat_Weight=.12, Coat_Roughness=.35); realiste(M_AX, 9, 42, 120, .42, .30, rug=.44)
 M_NA = matiere_attr('voile_a', .40, Subsurface_Weight=.3, Alpha=.80); M_BR = matiere_attr('branchie', .45, Subsurface_Weight=.3, Subsurface_Radius=(.06, .02, .02))
 FONC, OLIV, CREM = (A3(.60, .33, .29), A3(.72, .44, .38), A3(.78, .55, .48)) if ROSE else (A3(.040, .034, .018), A3(.115, .098, .045), A3(.24, .20, .10)); BRA = (A3(.42, .050, .060), A3(.66, .13, .13)) if ROSE else (A3(.060, .022, .018), A3(.150, .048, .036))
 class Axolotl:
@@ -29,11 +29,11 @@ class Axolotl:
         s.G = []; rq = np.random.default_rng(5); ft, ff = np.array(f_tuyau(12, 7)), np.array(f_tuyau(6, 4))
         for c in (-1, 1):
             for i, (ya, za, lg, inc) in enumerate(((-.80, .060, .42, .95), (-.70, .050, .52, .55), (-.60, .025, .48, .15))):
-                e = vide('branchie', r); e.location = (c * (.235 - .02 * i), ya, za); dr = V3(c * .80, .62, inc); dr /= np.linalg.norm(dr); P = [(0, 0, 0), tuple(dr * lg * .5 + V3(0, 0, .035)), tuple(dr * lg + V3(0, .10, -.02))]; V = [tuyau(P, ([0, .5, 1], [.036, .024, .006]), 12, 7)]; F = [ft]; C = [T1(OLIV if not ROSE else CREM, len(V[0]))]; k = len(V[0]); ax = bezier(P, 40); up = np.cross(dr, V3(0, 1, .2)); up /= np.linalg.norm(up)
-                for q in range(84): u = .10 + .88 * rq.random(); b = ax[int(u * 39)]; sg = 1 if q % 2 else -1; d = sg * up * .9 + dr * (.35 + .5 * rq.random()) + rq.normal(size=3) * .30 + V3(0, .25, 0); d /= np.linalg.norm(d); l = (.125 - .06 * abs(u - .45)) * (.7 + .5 * rq.random()); w = tuyau([tuple(b), tuple(b + d * l * .5), tuple(b + d * l + V3(0, .03, -.02))], ([0, 1], [.0085, .0035]), 6, 4); V.append(w); F.append(ff + k); k += len(w); C.append(T1(BRA[0] * (1 - u) + BRA[1] * u, len(w)) * (.75 + .5 * rq.random()))
+                e = vide('branchie', r); e.location = (c * (.235 - .02 * i), ya, za); dr = V3(c * .80, .62, inc); dr /= np.linalg.norm(dr); P = [(0, 0, 0), tuple(dr * lg * .5 + V3(0, 0, .035)), tuple(dr * lg + V3(0, .10, -.02))]; V = [tuyau(P, ([0, .5, 1], [.030, .017, .005]), 12, 7)]; F = [ft]; C = [T1(OLIV * .45 if not ROSE else CREM * .8, len(V[0]))]; k = len(V[0]); ax = bezier(P, 40); up = np.cross(dr, V3(0, 1, .2)); up /= np.linalg.norm(up)
+                for q in range(150): u = .10 + .88 * rq.random(); b = ax[int(u * 39)]; sg = 1 if q % 2 else -1; d = sg * up * .9 + (V3(0, 0, .5) if q % 5 == 0 else 0) + dr * (.35 + .5 * rq.random()) + rq.normal(size=3) * .30 + V3(0, .25, 0); d /= np.linalg.norm(d); l = (.125 - .06 * abs(u - .45)) * (.7 + .5 * rq.random()); w = tuyau([tuple(b), tuple(b + d * l * .5), tuple(b + d * l + V3(0, .03, -.02))], ([0, 1], [.0085, .0035]), 6, 4); V.append(w); F.append(ff + k); k += len(w); C.append(T1(BRA[0] * (1 - u) + BRA[1] * u, len(w)) * (.75 + .5 * rq.random()))
                 peau('branchie', np.concatenate(V), np.concatenate(F), np.concatenate(C), e, M_BR); s.G.append((e, c, i))
-        MO = matiere('oeil_n', (.004, .004, .005), .05, Coat_Weight=1.); MI = matiere('iris_a', (.30, .22, .06) if not ROSE else (.42, .20, .18), .2, Metallic=.3)
-        for c in (-1, 1): bosse('iris', (.026, .040, .040), MI, r, (c * .214, -1.085, .100), (0, c * -.45, c * .35)); bosse('oeil', (.027, .030, .030), MO, r, (c * .2175, -1.088, .102), (0, c * -.45, c * .35)); bosse('narine', (.007, .006, .006), MO, r, (c * .085, -1.283, .020))
+        MO = matiere('oeil_n', (.004, .004, .005), .05, Coat_Weight=1.); MI = matiere('iris_a', (.19, .135, .035) if not ROSE else (.42, .20, .18), .2, Metallic=.3)
+        for c in (-1, 1): bosse('iris', (.017, .032, .032), MI, r, (c * .208, -1.085, .098), (0, c * -.45, c * .35)); bosse('oeil', (.017, .025, .025), MO, r, (c * .2115, -1.088, .100), (0, c * -.45, c * .35)); bosse('narine', (.007, .006, .006), MO, r, (c * .085, -1.283, .020))
         s.T = Tuyaux(r, M_AX, 26, 12)
     def onde(s, V, y0, t, f, A, ph=0.): return A * np.clip((y0 + .75) / 2.5, 0, 1) ** 1.6 * np.sin(2 * np.pi * f * t - 3.3 * y0 + ph)
     def pose(s, t, q=qz(0), pos=(0, 0, 0), f=.25, A=.05, nage=0., pas=None, gorge=0., bouffee=0.):   # pas : phase de marche ; bouffee : battement des branchies

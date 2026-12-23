@@ -6,7 +6,7 @@ PLANS = dict(
  gros=dict(cl='gros', p=(-4.4, -6.6, 1.75), c=(-.12, -1.95, 1.98), f=72, d=.045, fl=(-.35, -2.1, 2.0), s=4),
  dessous=dict(cl='moyen', p=(-4.2, -8.8, .55), c=(0, -.3, 2.75), f=38, d=.045, fl=(0, -1.2, 2.7), s=5))
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; ZN = 2.75 if PLAN == 'dessous' else 2.05
-M_RQ = matiere_attr('peau_r', .62, Specular_IOR_Level=.30); grain(M_RQ, 95, .35)
+M_RQ = matiere_attr('peau_r', .62, Specular_IOR_Level=.30); realiste(M_RQ, 4.5, 30, 110, .38, .40, rug=.64)
 G1, G2, G3 = A3(.072, .066, .058), A3(.165, .152, .132), A3(.36, .355, .34)
 class Requin:
     """corps lourd en cigare, museau court et arrondi, toutes petites nageoires, peau grise marbrée et balafrée, oeil voilé avec son parasite ; avant = -Y, 5 unités"""
@@ -30,9 +30,9 @@ class Requin:
         nag('dos1', [(0, -.15, .40), (0, .06, .56), (0, .24, .64)], [(0, .26, .37), (0, .30, .50), (0, .36, .61)], (1, 0, 0), .028); nag('dos2', [(0, 1.18, .24), (0, 1.32, .35), (0, 1.44, .40)], [(0, 1.46, .16), (0, 1.48, .27), (0, 1.54, .37)], (1, 0, 0), .020)
         nag('cauh', [(0, 2.02, .02), (0, 2.36, .28), (0, 2.68, .62)], [(0, 2.30, .02), (0, 2.58, .20), (0, 2.80, .54)], (1, 0, 0), .034); nag('caub', [(0, 2.02, .06), (0, 2.22, -.16), (0, 2.38, -.38)], [(0, 2.32, .10), (0, 2.42, -.08), (0, 2.46, -.32)], (1, 0, 0), .032)
         # oeil laiteux et copépode Ommatokoita accroché à la cornée
-        MO = matiere('oeil_r', (.10, .17, .16), .16, Coat_Weight=.8, Subsurface_Weight=.2); MP = matiere('pup_r', (.010, .020, .022), .2, Coat_Weight=.6); MK = matiere('copepode', (.62, .56, .40), .5, Subsurface_Weight=.4, Subsurface_Radius=(.06, .05, .03)); MB = matiere('bord_r', (.035, .033, .032), .6); s.K = []
+        MO = matiere('oeil_r', (.045, .075, .062), .16, Coat_Weight=.8, Subsurface_Weight=.2); MP = matiere('pup_r', (.010, .020, .022), .2, Coat_Weight=.6); MK = matiere('copepode', (.62, .56, .40), .5, Subsurface_Weight=.4, Subsurface_Radius=(.06, .05, .03)); MB = matiere('bord_r', (.035, .033, .032), .6); s.K = []
         for c_ in (-1, 1):
-            xo = np.abs(V[(np.hypot(y + 2.18, z - .085) < .04)][:, 0]).max(); bosse('bord', (.020, .060, .048), MB, r, (c_ * (xo - .010), -2.18, .085), (0, 0, c_ * .25)); bosse('oeil', (.032, .046, .037), MO, r, (c_ * (xo - .006), -2.18, .085), (0, 0, c_ * .25)); bosse('pup', (.016, .020, .017), MP, r, (c_ * (xo + .013), -2.185, .086), (0, 0, c_ * .25)); bosse('event', (.012, .020, .014), MB, r, (c_ * (xo - .055), -1.95, .235))
+            xo = np.abs(V[(np.hypot(y + 2.18, z - .085) < .04)][:, 0]).max(); bosse('bord', (.020, .050, .041), MB, r, (c_ * (xo - .010), -2.18, .085), (0, 0, c_ * .25)); bosse('oeil', (.030, .040, .033), MO, r, (c_ * (xo - .006), -2.18, .085), (0, 0, c_ * .25)); bosse('pup', (.016, .020, .017), MP, r, (c_ * (xo + .013), -2.185, .086), (0, 0, c_ * .25)); bosse('event', (.012, .020, .014), MB, r, (c_ * (xo - .055), -1.95, .235))
             e = vide('cop', r); e.location = (c_ * (xo + .022), -2.176, .082); P = [(0, 0, 0), (c_ * .035, .05, -.02), (c_ * .040, .13, -.055), (c_ * .030, .20, -.075)]; w = tuyau(P, ([0, .2, .45, .7, 1], [.004, .007, .017, .020, .010]), 26, 9); peau('cop', w, np.array(f_tuyau(26, 9)), T1((.6, .55, .4), len(w)), e, MK)
             for sg in (-1, 1): w = tuyau([P[-1], (c_ * .032 + sg * .012, .27, -.10), (c_ * .03 + sg * .018, .36, -.13)], ([0, .3, 1], [.007, .010, .005]), 14, 7); peau('oeufs', w, np.array(f_tuyau(14, 7)), T1((.6, .55, .4), len(w)), e, MK)
             s.K.append((e, c_)); bosse('narine', (.018, .022, .010), MB, r, (c_ * .135, -2.545, -.055), (0, 0, c_ * .6))

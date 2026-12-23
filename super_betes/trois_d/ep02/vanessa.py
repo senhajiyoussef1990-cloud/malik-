@@ -1,6 +1,7 @@
 # Vanessa la luciole Photuris, un mâle, l'araignée : python vanessa.py sortie/ plan mode images  (prairie, la nuit)
 from oiseaux import *
 from nature import *
+from vraipeau import *
 import studio
 studio.BR = (.020, .045, .070)
 PLANS = dict(
@@ -9,8 +10,8 @@ PLANS = dict(
  vol=dict(cl='moyen', p=(-.8, -9.2, 2.4), c=(0, 0, 2.80), f=84, d=.05, fl=(0, -.2, 2.8), s=5),
  araignee=dict(cl='moyen', p=(-.7, -8.2, 3.9), c=(-.08, 0, 2.38), f=80, d=.045, fl=(0, -.3, 2.5), s=6))
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; D = np.random.default_rng(41); A3 = lambda *c: np.array(c, float); mx = lambda a, b, k: a * (1 - k[:, None]) + b * k[:, None]; fz = np.array; T1 = lambda c, n: np.tile(np.asarray(c, float), (n, 1))
-M_CH = matiere_attr('chitine', .38, Coat_Weight=.35, Coat_Roughness=.22, Sheen_Weight=.15); grain(M_CH, 60, .25); M_PT = matiere('patte_l', (.105, .058, .026), .38, Coat_Weight=.2)
-def peau(nom, V, F, c, parent=None, mat=None): o = maille_np(nom, np.asarray(V, float), np.asarray(F), mat or M_CH, parent); couleurs(o, c); return o
+M_CH = matiere_attr('chitine', .38, Coat_Weight=.35, Coat_Roughness=.22, Sheen_Weight=.15); realiste(M_CH, 9, 55, 110, .34, .50, rug=.42); M_PT = matiere('patte_l', (.105, .058, .026), .38, Coat_Weight=.2)
+def peau(nom, V, F, c, parent=None, mat=None): o = maille_np(nom, np.asarray(V, float), np.asarray(F), mat or M_CH, parent); couleurs(o, c); return repos(o, V)
 def lueur(nom):   # lanterne : cire pâle qui s'allume en vert-jaune
     m = matiere_attr(nom, .35, Subsurface_Weight=.3, Subsurface_Radius=(.05, .05, .02)); b = m.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value = (.55, 1., .10, 1); return m, b.inputs['Emission Strength']
 FT = f_tuyau(30, 12); FT3 = np.array([g for a in FT if len(a) == 4 for g in ((a[0], a[1], a[2]), (a[0], a[2], a[3]))]); BRUN, CREM, ROU, ORA = A3(.050, .030, .020), A3(.62, .47, .22), A3(.42, .055, .025), A3(.62, .24, .04)

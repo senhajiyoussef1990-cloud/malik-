@@ -7,21 +7,21 @@ PLANS = dict(
  saut=dict(cl='moyen', p=(-6.8, -5.2, 1.3), c=(.0, -.9, .80), f=74, d=.045, fl=(0, -.9, .6), s=5),
  gel=dict(cl='moyen', p=(-3.0, -6.8, 1.9), c=(.05, .05, .34), f=112, d=.055, fl=(-.05, -.35, .45), s=6))
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; D = np.random.default_rng(21)
-M_GR = matiere_attr('peau_g', .40, Subsurface_Weight=.22, Subsurface_Radius=(.05, .03, .015), Subsurface_Scale=.4, Coat_Weight=.40 if not GEL else .1, Coat_Roughness=.22); grain(M_GR, 150, .30)
-BRUN, CLAIR, MASQ, VENT = A3(.225, .118, .050), A3(.40, .25, .125), A3(.022, .014, .009), A3(.60, .54, .42)
+M_GR = matiere_attr('peau_g', .40, Subsurface_Weight=.22, Subsurface_Radius=(.05, .03, .015), Subsurface_Scale=.4, Coat_Weight=.28 if not GEL else .1, Coat_Roughness=.28); realiste(M_GR, 6, 34, 95, .30, .45, rug=.42)
+BRUN, CLAIR, MASQ, VENT = A3(.165, .092, .042), A3(.285, .180, .092), A3(.020, .013, .009), A3(.50, .45, .34)
 class Grenouille:
     """corps trapu à museau pointu, deux plis le long du dos, masque noir de l'oeil à l'épaule, lèvre blanche, cuisses rayées ; avant = -Y"""
     def __init__(s):
         r = s.r = vide('grenouille'); r.rotation_mode = 'QUATERNION'; s.b = vide('buste', r); s.b.rotation_mode = 'QUATERNION'
         def f(P):
             d = smin(ell(P, (0, .10, 0), (.285, .47, .20)), ell(P, (0, -.36, .015), (.245, .27, .150)), .12); d = smin(d, ell(P, (0, -.60, -.010), (.115, .125, .072)), .11); d = smin(d, ell(P, (0, .46, .02), (.13, .18, .10)), .12)
-            for c in (-1, 1): d = smin(d, ell(P, (c * .150, -.415, .115), (.085, .095, .075)), .05); d = smin(d, ell(P, (c * .175, .02, .125), (.030, .42, .040)), .035)
+            for c in (-1, 1): d = smin(d, ell(P, (c * .150, -.415, .115), (.085, .095, .075)), .05); d = smin(d, ell(P, (c * .175, .02, .125), (.026, .42, .046)), .022)
             return d - .008 * np.exp(-((np.hypot((np.abs(P[..., 0]) - .235) * .6, P[..., 1] + .255, P[..., 2] * 0) ) / .05) ** 2)
         s.V0, F = sculpte(f, (-.45, -.85, -.35), (.45, .75, .35), .014); V = s.V0; x, y, z = np.abs(V[:, 0]), V[:, 1], V[:, 2]; n = len(V); s.N = normales(V, F)
         c = mx(T1(BRUN, n), T1(CLAIR, n), .5 + .5 * bruit(V, 3.2, 2)); c = mx(c, T1(CLAIR * 1.25, n), .75 * np.exp(-((x - .175) / .026) ** 2) * lisse(.02, .10, z) * lisse(-.36, -.24, y)); ta = lisse(.45, .72, bruit(V, 7.5, 5)) * lisse(.02, .1, z); c = mx(c, T1(MASQ * 2, n), .75 * ta)
         c = mx(c, T1(VENT, n), lisse(-.015, -.085, z + .05 * bruit(V, 6, 3))); lig = .075 + .20 * (y + .45) * (y > -.45); ma = lisse(.05, .035, np.abs(z - (.060 - .02 * lisse(-.25, 0, y)))) * lisse(-.02, -.10, y) * lisse(-.72, -.64, y) * lisse(.03, .075, x); ma = np.maximum(ma, lisse(.085, .065, np.hypot(y + .24, z - .050)) * lisse(.15, .2, x)); c = mx(c, T1(MASQ, n), ma); lev = lisse(.018, .010, np.abs(z + .012 - .01 * np.sin(y * 4))) * lisse(-.10, -.18, y); c = mx(c, T1((.66, .60, .46), n), lev); bo = lisse(.007, .003, np.abs(z + .036)) * lisse(-.20, -.26, y); c = mx(c, T1(MASQ, n), .85 * bo); V[:] -= s.N * (.012 * bo)[:, None]
         ty = np.hypot(y + .245, z - .045); c = mx(c, T1(BRUN * .35, n), .8 * lisse(.050, .042, ty) * lisse(.028, .036, ty) * lisse(.18, .21, x)); s.c = c; s.B = peau('corps', V, F, c if not GEL else mx(c, T1((.62, .68, .74), n), np.clip(.45 * lisse(-.1, .5, s.N[:, 2]) + .55 * lisse(.1, .6, bruit(V, 14, 3)) * lisse(-.2, .4, s.N[:, 2]), 0, .85)), s.b, M_GR); s.go = lisse(-.02, -.10, z) * np.exp(-((y + .40) / .20) ** 2) * lisse(.24, .10, x); s.fl = lisse(.12, .24, x) * np.exp(-((y - .12) / .22) ** 2)
-        MI = matiere('iris_g', (.30, .165, .045), .10, Coat_Weight=1., Coat_Roughness=.02); MP = matiere('pup', (.002, .002, .002), .05, Coat_Weight=1.); s.Y = []; ML = matiere_attr('paup_g', .42, Coat_Weight=.3)
+        MI = matiere('iris_g', (.30, .165, .045), .10, Coat_Weight=1., Coat_Roughness=.02); MP = matiere('pup', (.002, .002, .002), .05, Coat_Weight=1.); s.Y = []; ML = realiste(matiere_attr('paup_g', .42, Coat_Weight=.3), 14, 60, 120, .35, .45)
         for c_ in (-1, 1):
             e = vide('oeil', s.b); e.location = (c_ * .172, -.425, .138); bosse('globe', (.074,) * 3, MI, e, (0, 0, 0)); bosse('pupille', (.030, .040, .026), MP, e, (c_ * .048, -.016, .004), (0, 0, c_ * -.30)); Vc, Fc = calotte(.0785, 26, 12, 1.42); p = peau('paup', Vc, Fc, T1(BRUN * 1.25, len(Vc)) * (1 + .2 * bruit(Vc, 30, 2))[:, None], e, ML); s.Y.append((e, p, c_))
         for c_ in (-1, 1): bosse('narine', (.007, .010, .006), MP, s.b, (c_ * .052, -.690, .022))

@@ -1,6 +1,7 @@
 # Jessica la mante orchidée (Hymenopus coronatus) et l'abeille : python jessica.py sortie/ plan mode images
 from oiseaux import *
 from nature import *
+from vraipeau import *
 import studio
 studio.BR = (.20, .31, .17)
 PLANS = dict(
@@ -10,8 +11,8 @@ PLANS = dict(
  frappe=dict(cl='moyen', p=(-1.0, -8.2, 2.9), c=(-.55, 0, 2.72), f=98, d=.05, fl=(-.4, -.4, 2.8), s=6))
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; D = np.random.default_rng(31); A3 = lambda *c: np.array(c, float); mx = lambda a, b, k: a * (1 - k[:, None]) + b * k[:, None]
 BLA, ROS, MAG, VER = A3(.84, .70, .71), A3(.80, .32, .43), A3(.62, .12, .27), A3(.17, .24, .05)
-M_CIR = matiere_attr('cire', .36, Subsurface_Weight=.45, Subsurface_Radius=(.09, .045, .045), Subsurface_Scale=.6, Coat_Weight=.12, Coat_Roughness=.3); M_AIL = matiere_attr('aile_m', .42, Subsurface_Weight=.2, Subsurface_Radius=(.05, .03, .03), Coat_Weight=.15)
-def peau(nom, V, F, c, parent=None, mat=None): o = maille_np(nom, np.asarray(V, float), np.array(F) if not isinstance(F, np.ndarray) else F, mat or M_CIR, parent); couleurs(o, c); return o
+M_CIR = matiere_attr('cire', .36, Subsurface_Weight=.45, Subsurface_Radius=(.09, .045, .045), Subsurface_Scale=.6, Coat_Weight=.08, Coat_Roughness=.35); realiste(M_CIR, 9, 48, 130, .16, .30, rug=.44); M_AIL = realiste(matiere_attr('aile_m', .46, Subsurface_Weight=.2, Subsurface_Radius=(.05, .03, .03), Coat_Weight=.06), 8, 60, 75, .20, .40)
+def peau(nom, V, F, c, parent=None, mat=None): o = maille_np(nom, np.asarray(V, float), np.array(F) if not isinstance(F, np.ndarray) else F, mat or M_CIR, parent); couleurs(o, c); return repos(o, V)
 def rosit(P, k=1., s=0): return mx(np.tile(BLA, (len(P), 1)), np.tile(ROS, (len(P), 1)), np.clip(k * (.62 + .5 * bruit(P, 2.6, s)), 0, 1))
 FT = f_tuyau(40, 14); fz = np.array
 def seg(nom, r, coul, parent=None, mat=None): V = tuyau([(0, 0, 0), (0, 0, .5), (0, 0, 1)], r, 40, 14); u = np.repeat(np.linspace(0, 1, 40), 14); a = np.tile(np.linspace(0, 1, 14), 40); o = peau(nom, V, fz(FT), coul(u, a), parent, mat); return o

@@ -6,8 +6,8 @@ PLANS = dict(
  gros=dict(cl='gros', p=(-2.5, -5.8, 1.15), c=(-.02, -.62, .58), f=108, d=.055, fl=(-.05, -1.0, .55), s=4),
  tonnelet=dict(cl='moyen', p=(-3.4, -6.6, 2.1), c=(0, 0, .34), f=108, d=.05, fl=(-.1, -.35, .35), s=5))
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']
-M_CU = matiere_attr('cuticule', .34, Subsurface_Weight=.60, Subsurface_Radius=(.22, .14, .06), Subsurface_Scale=.7, Coat_Weight=.30, Coat_Roughness=.25); grain(M_CU, 70, .28); M_GF = matiere('griffe_t', (.13, .070, .025), .25, Coat_Weight=.6)
-CL, AM, BR_ = A3(.46, .36, .21), A3(.27, .175, .080), A3(.19, .115, .050)
+M_CU = matiere_attr('cuticule', .34, Subsurface_Weight=.45, Subsurface_Radius=(.13, .11, .075), Subsurface_Scale=.6, Coat_Weight=.30, Coat_Roughness=.25); realiste(M_CU, 8, 40, 60, .26, .32, rug=.40); M_GF = matiere('griffe_t', (.13, .070, .025), .25, Coat_Weight=.6)
+CL, AM, BR_ = A3(.44, .375, .27), A3(.25, .185, .110), A3(.19, .115, .050)
 class Tardigrade:
     """corps dodu plissé en segments, bouche en tuyau, deux points noirs pour yeux, huit pattes courtes à quatre griffes ; avant = -Y"""
     def __init__(s):
@@ -52,7 +52,7 @@ if not SEC:   # gouttes et film d'eau
     for x, y, k in ((-1.35, .9, .30), (1.75, .75, .42), (1.05, 1.9, .24), (-2.2, 2.3, .5), (2.1, -1.6, .20), (-1.5, -1.9, .13), (.95, -1.5, .09), (-.9, 1.7, .10), (2.6, 2.4, .6), (-.95, -1.1, .06), (1.2, -.7, .07)): bosse('goutte', (k, k, k * .80), M_GO, None, (x, y, zf(x, y) + k * .55))
 M_DB = mat_nu(m_mele('debris', (.10, .055, .025), (.30, .20, .10)), .8)
 for i in range(70): x, y = rq.normal() * 1.9, rq.normal() * 2.4; k = .012 + .040 * rq.random() ** 2; (math.hypot(x, y) > .75) and rocher(x, y, zf(x, y) + k * .5, k, M_DB, i, (1.4, 1, .8))
-neige(120, (9, 10, 5), (-4.5, -5, .4), .004, .012, (.45, .50, .30), rq); ciel((.030, .050, .012), (.62, .80, .40) if not SEC else (.80, .66, .44), .90); lampe((-3.5, -5, 5), (0, 0, .5), 2.2, 260, (1, .97, .86)); lampe((3, 4.2, 3.4), (0, 0, .5), 1.5, 620, (1, .95, .62)); lampe((0, 2, -4), (0, 0, 0), 3, 500, (.9, 1, .6)); camera(PC, (1.0, 19)); cadre(FE, rq, PC['f'], dict(marche=[(1.25, -1.25, 1)], gros=[(1.3, -1.2, 1)], tonnelet=[(-1.3, -1.25, 1)])[PLAN], .16)
+neige(120, (9, 10, 5), (-4.5, -5, .4), .004, .012, (.45, .50, .30), rq); ciel((.030, .050, .012), (.62, .80, .40) if not SEC else (.80, .66, .44), .90); lampe((-3.5, -5, 5), (0, 0, .5), 2.2, 260, (1, .97, .86)); lampe((3, 4.2, 3.4), (0, 0, .5), 1.5, 420, (1, .97, .82)); lampe((0, 2, -4), (0, 0, 0), 3, 240, (.9, 1, .75)); camera(PC, (1.0, 19)); cadre(FE, rq, PC['f'], dict(marche=[(1.25, -1.25, 1)], gros=[(1.3, -1.2, 1)], tonnelet=[(-1.3, -1.25, 1)])[PLAN], .16)
 AVANT = set(o.name for o in bpy.data.objects); T_ = Tardigrade(); T_.pose(0); ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
 def pose(t):
     if PLAN == 'tonnelet': k = E(t, (.1, .0), (1.9, 1)); T_.pose(t, qz(.45), (0, 0, zf(0, 0) + .555 * (1 - k) + .30 * k), pas=.25 * min(t, .4), sec=k); return
