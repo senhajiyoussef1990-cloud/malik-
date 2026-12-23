@@ -3,7 +3,8 @@ usage : python ep99.py --images t1,t2,... sortie.jpg [colonnes] | --part w | (ri
 import sys, os
 ARGS9 = sys.argv[1:]
 from ep99_base import *
-import ep99_nb as NB
+import ep99_plus as NB
+from ep99_plus import globe
 # --------------------------------------------------------------- salon, en couleur
 def p_trois(t):
     c = C["trois"]; k = T["s04b"]; u = t - k; im, m, z = vue(1.55, 752, 1062, t, c, 2.8); s = lambda x: k + x
@@ -15,8 +16,8 @@ def p_trois(t):
     e = HB.ressort(seg(u, 1.02, 1.42)); HB.tourne(im, HB.texte("1 CENTIME ?!", 150), 540, 215, e, -3 + .6 * math.sin(t * 5)); return im
 
 def renard_parle(t, k, y="camera"):
-    return dit("renard", k, t), paupiere(t, *PAUP.get(k, ())) and "yeux" or y
-PAUP = {"s05a": (24.95,), "s06a": (32.35, 34.3), "s08b": (48.75, 50.65), "s09a": (53.05, 54.6)}
+    return dit("renard", k, t), paupiere(t - T[k], *PAUP.get(k, ())) and "yeux" or y
+PAUP = {"s05a": (.60,), "s06a": (1.90, 3.85), "s08b": (.70, 2.60), "s09a": (.80, 2.35), "o08a": (.62, 2.1), "o11b": (1.25,)}   # après le début de la réplique
 def p_question(t):
     c = C["question"]; s = lambda x: T["s05a"] + x; im, m, z = vue(1.92, 402, 872, t, c, 1.3)
     Rb = canal(t, [(c, (75, 125, 183, 150, 186)), (s(-.02), (75, 125, 183, 150, 186)), (s(.08), (80, 125, 174, 150, 176)), (s(.34), (70, 130, 338, 112, 334)), (s(.50), (78, 130, 322, 106, 314)), (s(.72), (75, 130, 332, 107, 330)), (s(1.1), (78, 130, 324, 107, 318))]); Lb = canal(t, [(s(-.02), L0), (s(.08), (105, 131, -3, 150, -2)), (s(.36), (92, 156, 106, 138, 112)), (s(.54), (97, 156, 90, 138, 88)), (s(1), (95, 156, 94, 138, 93))])
@@ -42,13 +43,6 @@ def p_quiz(t):
 @functools.lru_cache(8)
 def rond(txt):
     im, d, k = HB.toile(190, 190); d.ellipse([10 * k, 10 * k, 180 * k, 180 * k], fill=HB.JAUNE + (255,), outline=HB.ENCRE + (255,), width=8 * k); d.text((95 * k, 92 * k), txt, font=HB.police(HB.OSW, 112 * k), fill=HB.ENCRE + (255,), anchor="mm"); return HB.fini(im)
-@functools.lru_cache(4)
-def globe():
-    """œil qui lit (blanc bombé, sans pupille) et sa pupille"""
-    im, d, k = HB.toile(250, 190); d.ellipse([10 * k, 14 * k, 240 * k, 176 * k], fill=(255, 255, 255, 255), outline=HB.ENCRE + (255,), width=8 * k); p, e, k = HB.toile(96, 96); e.ellipse([4 * k, 4 * k, 92 * k, 92 * k], fill=(126, 74, 36, 255), outline=HB.ENCRE + (255,), width=6 * k); e.ellipse([26 * k, 26 * k, 70 * k, 70 * k], fill=HB.ENCRE + (255,)); e.ellipse([28 * k, 22 * k, 48 * k, 42 * k], fill=(255, 255, 255, 255)); return HB.fini(im), HB.fini(p)
-@functools.lru_cache(4)
-def cils(ouv):
-    im, d, k = HB.toile(270, 230); d.pieslice([10 * k, 34 * k, 240 * k, 196 * k], 180, 360, fill=(236, 190, 150, 255), outline=HB.ENCRE + (255,), width=8 * k); return HB.fini(im)
 def p_oeil(t):
     """« L'œil lit de gauche à droite… et s'arrête au premier chiffre »"""
     c = C["oeil"]; s = lambda x: T["s06a"] + x; im, m, z = vue(1.42, 462, 770, t, c, 3.6, .025); f = lambda v: cles(v, (c, 0), (s(1.3), -3), (s(1.7), 1), (s(2.1), 4), (s(2.5), 2), (s(2.9), -2), (s(3.3), 3), (s(3.6), 5), (s(4.1), 1), (s(4.6), 3)) + 1.2 * fort("s06a", v)
@@ -101,12 +95,12 @@ def acteur9(im, m, z, q, x, y, k, t, L, R, bouche="base", yeux="base", corp=0., 
     pose_calque(im, oreille(0), T_ @ rot(OREILLES[0][0], org)); bras_(im, G, CR, sl, *L, ph=0, t=t); pose_calque(im, nu(q), G); pose_calque(im, laine, T_); pose_calque(im, h, T_)
     pose_calque(im, oreille(1), T_ @ rot(OREILLES[1][0], ord_)); pose_calque(im, cq, T_ @ D @ rot((px, py), saut * .16)); bras_(im, G, CR, sr, *R, ph=2, t=t)
 SCENES = {"trois": p_trois, "question": p_question, "quiz": p_quiz, "oeil": p_oeil, "donc": p_donc, "arrondis": p_arrondis, "toi": p_toi, **NB.SCENES}
-ST9 = HB.SousTitres([(T[k], MOTS[k]) for k in MOTS])
-def plan_de(t): return [n for n, a in PLANS if t >= a - 1e-6][-1] if t >= 10 - 1e-6 else "ouverture"
+ST9 = HB.SousTitres([(T[k], MOTS[k]) for k in sorted(MOTS, key=T.get)])
+def plan_de(t): return [n for n, a in PLANS if t >= a - 1e-6][-1]
 def image9(t, st=True):
     n = plan_de(t)
-    if n == "ouverture": im = image3(t); c, a_ = E.titre(); im[:330] = im[:330] * (1 - a_) + c * a_
-    else: im = SCENES[n](t) if n in SCENES else np.zeros((H, W, 3), np.float32)
+    im = image3(t) if n == "ouverture" else SCENES[n](t) if n in SCENES else np.zeros((H, W, 3), np.float32)
+    if t < C["allons"] + .35: c, a_ = E.titre(); a_ = a_ * (1 - ss(seg(t, C["allons"], C["allons"] + .35))); im[:330] = im[:330] * (1 - a_) + c * a_
     if n in NB.FILM: im = HB.film(im, t)
     if st and not (n == "fin" and t > TOTAL - .6): ST9.pose(im, t)
     return im
