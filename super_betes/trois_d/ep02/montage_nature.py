@@ -17,10 +17,10 @@ def file_mouvement(im, suiv):   # obturateur à 180°
     if np.abs(fl).max() < .8: return im
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); return sum(cv2.remap(im, xx + fl[..., 0] * k, yy + fl[..., 1] * k, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) for k in (-.25, -.15, -.05, .05, .15, .25)) / 6
 SOIR = ('n_gros', 'n_dessus', 'n_fouille', 'n_loin', 'n_vient', 'n_oeil', 'n_morts')
-def ciel_soir(im):   # trouées de ciel bleu entre les feuilles : ramenées à la couleur de la brume du soir
-    k = np.clip((im[..., 0] - im[..., 2] - 4) / 14, 0, 1) * np.clip((im.max(2) - 60) / 40, 0, 1)
+def ciel_soir(im, y0=0, H=1080):   # trouées de ciel gris-bleu en haut de l'image : ramenées à la couleur de la brume du soir
+    y = (y0 + np.arange(im.shape[0], dtype=np.float32))[:, None] / H; k = np.clip((im[..., 0] / (im[..., 2] + 1) - .64) / .12, 0, 1) * np.clip((im.max(2) - 60) / 30, 0, 1) * np.clip((.40 - y) / .06, 0, 1)
     if k.max() < .05: return im
-    k = cv2.GaussianBlur(cv2.dilate(k.astype(np.float32), np.ones((3, 3))), (0, 0), 1.2)[..., None]; l = im.mean(2, keepdims=True); return im * (1 - k) + (np.array([102, 146, 190], np.float32) * (.55 + .45 * l / 140)) * k
+    k = cv2.GaussianBlur(cv2.dilate(k.astype(np.float32), np.ones((5, 5))), (0, 0), 1.2)[..., None]; l = im.mean(2, keepdims=True); return im * (1 - k) + np.array([92, 138, 178], np.float32) * (.45 + .55 * l / 103) * k
 MEM = {}
 def calque(cle, f):
     if cle not in MEM: im = Image.new('RGBA', (W, H_)); f(im); z = np.array(im).astype(np.float32); MEM[cle] = z[..., 2::-1], z[..., 3:] / 255
@@ -34,8 +34,8 @@ LO = calque('logo', lambda im: ecrit(im, (W - 84, 58), 'SUPER-BÊTES', police('B
 def pose_calque(im, C, k): return im * (1 - C[1] * k) + C[0] * C[1] * k
 class Plan:   # décor fixe + zone animée
     def __init__(s, p):
-        d = f'{REP}/{p}'; s.d = d; s.p = p; s.soir = p in SOIR; s.fond = lit(d + '/decor/0040.png'); s.fond = ciel_soir(s.fond) if s.soir else s.fond; s.h, s.w = s.fond.shape[:2]; f = s.fond; v = np.clip((f[..., 1] - np.maximum(f[..., 2], f[..., 0]) * 1.02) / 10, 0, 1).astype(np.float32); s.vert = cv2.GaussianBlur(v, (0, 0), s.w * .006); s.yy, s.xx = np.mgrid[0:s.h, 0:s.w].astype(np.float32); s.haut = np.clip(1.15 - s.yy / s.h, .12, 1); s.N = max(int(x[:4]) for x in os.listdir(d + '/animal') if x.endswith('.png')); s.vu = {}
-    def animal(s, i): z = [float(v) for v in open(f'{s.d}/animal/{i:04d}.txt').read().split()]; a_ = lit(f'{s.d}/animal/{i:04d}.png'); return (ciel_soir(a_) if s.soir else a_), int(round(z[0] * s.w)), int(round((1 - z[3]) * s.h))
+        d = f'{REP}/{p}'; s.d = d; s.p = p; s.soir = p in SOIR; s.fond = lit(d + '/decor/0040.png'); s.fond = ciel_soir(s.fond, 0, len(s.fond)) if s.soir else s.fond; s.h, s.w = s.fond.shape[:2]; f = s.fond; v = np.clip((f[..., 1] - np.maximum(f[..., 2], f[..., 0]) * 1.02) / 10, 0, 1).astype(np.float32); s.vert = cv2.GaussianBlur(v, (0, 0), s.w * .006); s.yy, s.xx = np.mgrid[0:s.h, 0:s.w].astype(np.float32); s.haut = np.clip(1.15 - s.yy / s.h, .12, 1); s.N = max(int(x[:4]) for x in os.listdir(d + '/animal') if x.endswith('.png')); s.vu = {}
+    def animal(s, i): z = [float(v) for v in open(f'{s.d}/animal/{i:04d}.txt').read().split()]; a_ = lit(f'{s.d}/animal/{i:04d}.png'); return (ciel_soir(a_, int(round((1 - z[3]) * s.h)), s.h) if s.soir else a_), int(round(z[0] * s.w)), int(round((1 - z[3]) * s.h))
     def sur(s, a): c = s.fond.copy(); z, X, Y = a; c[Y:Y + z.shape[0], X:X + z.shape[1]] = z; return c
     def image(s, a, su, t):
         a, su = min(a, s.N), min(su, s.N)
