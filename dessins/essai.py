@@ -5,7 +5,7 @@ ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.joi
 from dessin_anime import *
 from PIL import Image, ImageDraw, ImageFont
 H = 1920; taille(H)
-BRUT = os.environ.get("BRUT", "/tmp/claude-0/s/045238460676/scratchpad/brut"); R = os.path.dirname(ICI)
+BRUT = os.environ.get("BRUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "brut")); R = os.path.dirname(ICI)
 lire = lambda f: cv2.imread(f)
 TETE = {"mouton": (190, 10, 512, 512), "renard": (200, 0, 416, 416)}
 BOUCHE = {"mouton": (215, 345, 470, 500), "renard": (320, 200, 545, 315)}
@@ -66,8 +66,15 @@ def monte_decor():
     if not os.path.exists(f):
         g = f"{BRUT}/decor_haut.png"; o = cv2.resize(lire(f"{ICI}/cles/decor_salon.png"), (W, 1350), interpolation=cv2.INTER_AREA)
         if not os.path.exists(g): v = cv2.copyMakeBorder(o, DY, H - DY - 1350, 0, 0, cv2.BORDER_REPLICATE); return v
-        v = cv2.resize(lire(g), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32); m = np.zeros((H, 1, 1), np.float32); m[DY + 40:DY + 1310] = 1
-        m = cv2.GaussianBlur(m[:, :, 0], (1, 61), 14)[..., None]; c = np.zeros_like(v); c[DY:DY + 1350] = o[:H - DY]; cv2.imwrite(f, (v * (1 - m) + c * m).clip(0, 255).astype(np.uint8))
+        v = cv2.resize(lire(g), (W, H), interpolation=cv2.INTER_CUBIC); c = cv2.copyMakeBorder(o, DY, H - DY - 1350, 0, 0, cv2.BORDER_REPLICATE)
+        M = np.eye(2, 3, dtype=np.float32); mk = np.zeros((H, W), np.uint8); mk[DY + 60:DY + 1290] = 255; gr = lambda i: cv2.cvtColor(i, cv2.COLOR_BGR2GRAY)
+        _, M = cv2.findTransformECC(gr(c), gr(v), M, cv2.MOTION_AFFINE, (3, 120, 1e-6), mk, 7)          # le salon prolongé s'aligne sur l'original
+        v = cv2.warpAffine(v, M, (W, H), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+        x0, x1 = 400, 700; u = np.linspace(0, 1, x1 - x0)[None, :, None]; gau = cv2.GaussianBlur(v[:DY + 90, x0 - 12:x0], (0, 0), 6).mean(1, keepdims=True); dro = cv2.GaussianBlur(v[:DY + 90, x1:x1 + 12], (0, 0), 6).mean(1, keepdims=True)
+        v[:DY + 90, x0:x1] = gau * (1 - u) + dro * u                      # sans le lustre (il passerait derrière le titre)
+        m = np.zeros((H, W), np.float32); m[DY + 45:DY + 1300] = 1; m = cv2.GaussianBlur(m, (0, 0), 12)[..., None]
+        for k in range(3): z = m[..., 0] > .98; v[..., k] *= c[..., k][z].mean() / v[..., k][z].mean()
+        cv2.imwrite(f, (v * (1 - m) + c * m).clip(0, 255).astype(np.uint8))
     return lire(f)
 decor = 255 * (monte_decor().astype(np.float32) / 255) ** .80
 def cadre(z, cx, cy):
@@ -76,7 +83,7 @@ def cadre(z, cx, cy):
     if z > 1.3: im = cv2.GaussianBlur(im, (0, 0), 1.1 * z)              # profondeur de champ en gros plan
     return np.clip(im, 0, 255), lambda x, y: ((x - cx) * z + W / 2, (y - cy) * z + H / 2)
 XM, YM, KM, XR, YR, KR = 790, 1262 + DY, .80, 335, 1222 + DY, .90
-CAM = {1: (1.72, 700, 1115), 2: (1.12, 560, 1000), 3: (2.05, 365, 862), 4: (2.1, 758, 1060), 5: (2.05, 365, 862)}   # zoom, centre
+CAM = {1: (1.72, 700, 1115), 2: (1.12, 560, 1000), 3: (2.05, 398, 862), 4: (2.1, 758, 1060), 5: (2.05, 398, 862)}   # zoom, centre
 def pose(im, m, z, nom, x, y, k, **o):
     X, Y = m(x, y); rendre(im, dessin(nom, **o), x=X, y=Y, k=k * z)
 
@@ -103,7 +110,7 @@ def image(t):
 
 # --------------------------------------------------------------- sous-titres (mot dit en jaune)
 F = ImageFont.truetype(f"{R}/neuf99/fonts/oswald-latin-700-normal.ttf", 74)
-ST = [(A, [("Neuf", 0, .26), ("euros", .26, .56)]), (A, [("quatre-vingt-", .56, 1.02), ("dix-neuf,", 1.02, 1.8)]), (A, [("ce", 1.84, 1.96), ("grille-pain !", 1.96, 2.85)]),
+ST = [(A, [("Neuf", 0, .26), ("euros", .26, .56)]), (A, [("quatre-vingt-", .56, 1.02), ("dix-neuf,", 1.02, 1.8)]), (A, [("ce", 1.84, 1.96), ("grille-pain !", 1.96, 2.79)]),
       (A, [("Même", 2.88, 3.2), ("pas", 3.2, 3.48)]), (A, [("dix", 3.48, 3.72), ("euros !", 3.72, 4.5)]), (B, [("Ah,", 0, .38)]), (B, [("tu", .38, .47), ("crois", .47, .66), ("vraiment", .66, .92)]),
       (B, [("qu’il", .92, 1.1), ("coûte", 1.1, 1.34)]), (B, [("moins", 1.34, 1.48), ("de", 1.48, 1.63), ("dix", 1.63, 1.82), ("euros ?", 1.82, 2.4)])]
 @functools.lru_cache(None)

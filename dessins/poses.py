@@ -48,7 +48,7 @@ V = [
 ]
 # --- dessins clés tirés d'un autre dessin (buste collé sur les mêmes jambes) : (nouveau, base, variante)
 DERIVES = [("mouton_serre", "mouton_presente", "serre"), ("mouton_doute", "mouton_presente", "doute")]
-BRUT = os.environ.get("BRUT", "/tmp/claude-0/s/045238460676/scratchpad/brut")
+BRUT = os.environ.get("BRUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "brut"))
 import numpy as np
 def fondu_bas(base, var, y0, y1):
     """Garde les jambes de la base : la variante remplace le haut, avec un fondu entre y0 et y1."""
