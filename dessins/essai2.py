@@ -85,11 +85,12 @@ def perso(im, m, z, q, pose, x, y, k, bouche="base", yeux="base", corp=0., tet=0
     c, a = corps(q, pose, bras is not None)
     if a is not None and q == "mouton": pose_calque(im, a, G @ rot(COUDE[q][0], bras))
     if pose == "doute": pose_calque(im, cou_doute(), G)
-    pose_calque(im, c, G)
     T = G @ rot(COU[q], tet)
+    if pose == "leve": pose_calque(im, oreille(0), T @ rot(OREILLES[0][0], org))          # bras levé : l'oreille du fond passe derrière la manche
+    pose_calque(im, c, G)
     if q == "mouton":
         for i, (b, _) in enumerate(OREILLES):
-            if i == 0: pose_calque(im, oreille(0), T @ rot(b, org))         # l'oreille du fond passe derrière la laine
+            if i == 0 and pose != "leve": pose_calque(im, oreille(0), T @ rot(b, org))         # l'oreille du fond passe derrière la laine
     pose_calque(im, tete(q, pose, bouche, yeux), T)
     if q == "mouton": pose_calque(im, oreille(1), T @ rot(OREILLES[1][0], ord_))
     if pose == "doute": pose_calque(im, devant(), G)
