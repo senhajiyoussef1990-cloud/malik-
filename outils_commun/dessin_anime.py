@@ -18,7 +18,7 @@ def detoure(img, trous=(), sol=None, tol=22):
     lab, n = ndi.label(clair); bord = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     for x, y in trous:
         if lab[y, x]: bord.add(lab[y, x])
-    fond = np.isin(lab, list(bord)); fond = ndi.binary_opening(fond, iterations=1) | (fond & ndi.binary_erosion(fond))
+    fond = np.isin(lab, list(bord))
     alpha = np.where(fond, 0., 1.)
     bande = ndi.binary_dilation(fond, iterations=3) & ~fond            # bord : mélange trait noir / fond blanc
     lum = img.astype(np.float32).mean(2) / 255.
@@ -61,6 +61,7 @@ def rendre(img, pose, vue="base", x=540, y=1250, k=1., miroir=False):
     r = np.clip(r, 0, 255); img *= 1 - r[..., 3:] / 255.; img += r[..., :3]; return img
 
 def ombre(img, x, y, l, f=.28):
+    if y - l * .3 >= H - 2: return img                                  # pieds hors cadre
     m = np.zeros((H, W), np.float32); cv2.ellipse(m, (int(x), int(y)), (max(2, int(l)), max(2, int(l * .13))), 0, 0, 360, f, -1, cv2.LINE_AA)
     y0, y1 = max(0, int(y - l * .3)), min(H, int(y + l * .3)); m[y0:y1] = cv2.GaussianBlur(m[y0:y1], (0, 0), 5)
     img[y0:y1] *= (1 - m[y0:y1, :, None]); return img
