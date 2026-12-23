@@ -112,7 +112,7 @@ def neige(t): g = np.random.default_rng(int(t * 30)); n = cv2.resize(g.uniform(4
 @functools.lru_cache(1)
 def premiere(): return HB.film(p_vendeur(C["vendeur"]), C["vendeur"])
 def p_tele(t):
-    c = C["tele"]; u = t - c; ex, ey = (ECRAN[0] + ECRAN[2]) / 2 * KT, (ECRAN[1] + ECRAN[3]) / 2 * KT; z1 = W / ((ECRAN[2] - ECRAN[0]) * KT); p = ss(seg(u, .42, .88)); z = z1 ** p * (1 + .02 * u); cx, cy = 540 + (ex - 540) * p, 960 + (ey - 960) * p; im, m = cadre_nb(tele(), z, cx, cy)
+    c = C["tele"]; u = t - c; ex, ey = (ECRAN[0] + ECRAN[2]) / 2 * KT, (ECRAN[1] + ECRAN[3]) / 2 * KT; z1 = W / ((ECRAN[2] - ECRAN[0]) * KT); p = ss(seg(u, .42, .88)); z = z1 ** p * (1 + .02 * u * (1 - p)); cx, cy = 540 + (ex - 540) * p, 960 + (ey - 960) * p; im, m = cadre_nb(tele(), z, cx, cy)
     if u < .07: return im
     if u < .20: k = seg(u, .07, .20); n = np.full((H, W, 3), 26, np.float32); yy = np.abs(np.arange(H) - 960); n[yy < 6 + 900 * k ** 3] = 250; return dans_ecran(im, m, z, n, z / z1)
     if u < .36: return dans_ecran(im, m, z, neige(t), z / z1)
