@@ -1,11 +1,11 @@
 """Nouvelle bande-son : voix d'origine + thèmes composés + ambiances de lieu + bruitages.
-usage : mixe.py NN -> anime/epNN/travail/son.wav
+usage : mixe.py NN [--sans-voix] -> anime/epNN/travail/son.wav
 essai : mixe.py NN essai.json sortie.wav, avec {"plan": "theme"} qui remplace la musique de ces plans, sans toucher à son.wav"""
 import json, re, sys, subprocess
 from pathlib import Path
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
-SR = 48000; ICI = Path(__file__).resolve().parent; n_ = sys.argv[1]; EP = ICI.parent.parent / 'le_manipulateur' / f'ep{n_}'
+SR = 48000; ICI = Path(__file__).resolve().parent; MUET = '--sans-voix' in sys.argv; sys.argv = [a for a in sys.argv if a != '--sans-voix']; n_ = sys.argv[1]; EP = ICI.parent.parent / 'le_manipulateur' / f'ep{n_}'
 E = json.loads((EP / 'travail/episode.json').read_text()); R = E.get('rythme', 1); N = int(E['duree'] * SR); rng = np.random.default_rng(int(re.sub(r'\D', '', n_)))
 OUT = ICI.parent / f'ep{n_}' / 'travail'; OUT.mkdir(parents=True, exist_ok=True)
 Z = lambda: np.zeros((N + 4 * SR, 2)); voix, mus, amb, fxb = Z(), Z(), Z(), Z()
@@ -24,7 +24,7 @@ P = E['plans']
 # --- voix d'origine
 act = np.zeros(len(voix))
 for p in P:
-    if 'voix' not in p: continue
+    if 'voix' not in p or MUET: continue
     raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(EP / 'voix' / f"{p['id']}.wav"), '-af', f'atempo={R}', '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'])
     x = np.frombuffer(raw, np.int16) / 32768; a, b = p['voixCoupe']; x = x[int(a * SR):int(b * SR)]; x = filt(x, 80) ; x = x / rms(x) * .09
     t = p['debut'] + p['voixDebut']; pose(voix, rev(x, PT, .16 if p['voix'].get('off') else .05), t); i = int(t * SR); act[i:i + len(x)] = 1
@@ -132,4 +132,5 @@ mix = voix * 1.15 + mus * .85 + amb * 1.3 + fxb * .8; mix = mix[:N]; mix[-SR // 
 SON = Path(sys.argv[3]) if len(sys.argv) > 3 else OUT / 'son.wav'; BRUT = SON.with_suffix('.brut.wav')
 sf.write(BRUT, mix * .5, SR, subtype='FLOAT')
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', BRUT, '-af', 'loudnorm=I=-14:TP=-3:LRA=9,alimiter=limit=0.72:level=false', '-ar', '48000', SON], check=True); (BRUT).unlink()
+if MUET: print(f'ep{n_} son sans voix ok', round(N / SR, 1), 's'); sys.exit()
 on = act[:N] > 0; print(f'ep{n_} son ok', round(N / SR, 1), 's | voix/musique dB', round(20 * np.log10(rms(voix[:N][on] * 1.15) / rms(mus[:N][on] * .85)), 1), '| musique hors voix dB', round(20 * np.log10(rms(mus[:N][~on] * .85) / rms(voix[:N][on] * 1.15)), 1), '| effets', round(20 * np.log10(rms(fxb[:N]) / rms(voix[:N][on])), 1), 'amb', round(20 * np.log10(rms(amb[:N] * 1.3) / rms(voix[:N][on])), 1), [(a, round(t1 - t0)) for a, t0, t1 in seg])
