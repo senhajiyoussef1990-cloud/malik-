@@ -1,0 +1,887 @@
+{
+ "serie": "LE MANIPULATEUR",
+ "saison": 2,
+ "rythme": 1.18,
+ "numero": 3,
+ "titre": "La coach",
+ "suivant": "Épisode 4 : Tout le monde l'aime",
+ "plans": [
+  {
+   "id": "r01",
+   "plan": "planche",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Inès a effacé nos noms. Dans son téléphone, il ne restait plus que Maëlle.",
+    "jeu": "[calm, quick, narrating]",
+    "off": true
+   },
+   "cases": [
+    {
+     "poly": [
+      [
+       30,
+       130
+      ],
+      [
+       555,
+       130
+      ],
+      [
+       505,
+       810
+      ],
+      [
+       30,
+       810
+      ]
+     ],
+     "debut": 0,
+     "scene": {
+      "decor": "studio",
+      "acteurs": [
+       {
+        "perso": "MAELLE",
+        "expr": "ruse",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": -1
+    },
+    {
+     "poly": [
+      [
+       590,
+       130
+      ],
+      [
+       1050,
+       130
+      ],
+      [
+       1050,
+       810
+      ],
+      [
+       540,
+       810
+      ]
+     ],
+     "debut": 1.2,
+     "scene": {
+      "decor": "chambre",
+      "acteurs": [
+       {
+        "perso": "INES",
+        "expr": "honte",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dx": 1
+    },
+    {
+     "poly": [
+      [
+       30,
+       845
+      ],
+      [
+       1050,
+       845
+      ],
+      [
+       1050,
+       1390
+      ],
+      [
+       30,
+       1390
+      ]
+     ],
+     "debut": 2.6,
+     "scene": {
+      "decor": "couloir",
+      "acteurs": [
+       {
+        "perso": "RAYAN",
+        "expr": "triste",
+        "x": 540,
+        "y": 1800
+       }
+      ]
+     },
+     "dy": 1
+    }
+   ],
+   "decor": "studio",
+   "recap": true,
+   "pad": 2,
+   "sfx": [
+    {
+     "nom": "glitch",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "plan": "scene",
+   "decor": "scene",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Bonjour, mes étoiles !",
+    "jeu": "[bright, on stage, into a microphone]"
+   },
+   "acteurs": [
+    {
+     "perso": "MAELLE",
+     "expr": "joie",
+     "x": 540,
+     "y": 1830,
+     "pose": "brasOuverts"
+    }
+   ],
+   "sfx": [
+    {
+     "nom": "applaudissements",
+     "a": 0.6
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "plan": "scene",
+   "decor": "scene",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Six cents élèves se sont levés pour l'applaudir. Dans le collège de ma sœur.",
+    "jeu": "[inner voice, low]",
+    "off": true
+   },
+   "acteurs": [
+    {
+     "perso": "INES",
+     "expr": "ebloui",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "RAYAN",
+   "expr": "sombre",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et c'est l'école qui l'avait invitée.",
+    "jeu": "[inner voice, bitter]",
+    "off": true
+   },
+   "pad": 0.8
+  },
+  {
+   "id": "p04",
+   "plan": "titre",
+   "duree": 3.2,
+   "ambiance": "choc",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0.1
+    }
+   ],
+   "ligne": "SAISON 2 · ÉPISODE 3",
+   "toile": true,
+   "couleur": "#e0408a",
+   "yeux": "#ff8ad0",
+   "yeuxHalo": "#ff4fb0",
+   "kanji": "蜘蛛の巣"
+  },
+  {
+   "id": "p05",
+   "plan": "scene",
+   "decor": "cuisine",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Regarde, Rayan. Le collège organise une journée contre le harcèlement.",
+    "jeu": "[hopeful, reading a letter]"
+   },
+   "acteurs": [
+    {
+     "perso": "NADIA",
+     "expr": "neutre",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "RAYAN",
+   "expr": "joie",
+   "ambiance": "famille",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "C'est bien, ça. Qui vient parler ?",
+    "jeu": "[light, interested]"
+   }
+  },
+  {
+   "id": "p07",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "NADIA",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Une experte du bien-être des adolescents. Maëlle… Ardent.",
+    "jeu": "[reading, slowing down, realizing]"
+   },
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "plan": "gros",
+   "decor": "cuisine",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Experte de quoi ?!",
+    "jeu": "[shocked, loud]"
+   },
+   "effet": "focus"
+  },
+  {
+   "id": "p09",
+   "plan": "scene",
+   "decor": "toit",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Coach certifiée, frère. Elle a un diplôme. Regarde, il y a même un tampon doré !",
+    "jeu": "[reading aloud, impressed]"
+   },
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "sceptique",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "RAYAN",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Délivré par qui ?",
+    "jeu": "[sharp, suspicious]"
+   }
+  },
+  {
+   "id": "p11",
+   "plan": "diplome",
+   "ambiance": "tension",
+   "nom": "Maëlle Ardent",
+   "titre_": "Coach certifiée",
+   "par": "Institut Étoile",
+   "directrice": "Maëlle Ardent",
+   "pad": 2,
+   "voix": {
+    "perso": "YANIS",
+    "texte": "L'Institut Étoile. Fondé par… attends. Par elle !",
+    "jeu": "[reading, then stunned]"
+   }
+  },
+  {
+   "id": "p12",
+   "plan": "gros",
+   "decor": "toit",
+   "perso": "YANIS",
+   "expr": "choc",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Elle s'est donné son propre diplôme ?!",
+    "jeu": "[outraged, almost laughing]"
+   }
+  },
+  {
+   "id": "p13",
+   "plan": "technique",
+   "ambiance": "calme",
+   "numero": 13,
+   "nom": "L'AUTORITÉ",
+   "illustration": "titres",
+   "pad": 1.4,
+   "points": [
+    "Un titre, un micro, une belle veste… et on y croit.",
+    "On ne vérifie plus ce qui est dit, juste qui le dit.",
+    "Se protéger : demande toujours qui a donné ce titre."
+   ],
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ça s'appelle l'argument d'autorité. Un titre, un micro, une belle veste… et on arrête de réfléchir. On ne vérifie plus. On obéit.",
+    "jeu": "[calm, explanatory]",
+    "off": true
+   }
+  },
+  {
+   "id": "p14",
+   "plan": "scene",
+   "decor": "bureau",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Madame Vasseur, annulez cette conférence. Son diplôme, c'est elle qui l'a signé !",
+    "jeu": "[urgent, respectful]"
+   },
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "determine",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "plan": "gros",
+   "decor": "bureau",
+   "perso": "VASSEUR",
+   "expr": "sceptique",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "VASSEUR",
+    "texte": "Deux millions de personnes l'écoutent, jeune homme. Et vous, vous êtes qui ?",
+    "jeu": "[cold, condescending]"
+   },
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "plan": "gros",
+   "decor": "bureau",
+   "perso": "RAYAN",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Elle avait un titre et un micro. Moi, j'avais juste la vérité.",
+    "jeu": "[inner voice, defeated]",
+    "off": true
+   },
+   "pad": 1
+  },
+  {
+   "id": "p16b",
+   "plan": "scene",
+   "decor": "college",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Et maintenant ? Personne ne nous croit.",
+    "jeu": "[discouraged]"
+   },
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "inquiet",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p16c",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Alors je le dirai devant tout le monde.",
+    "jeu": "[determined, low]"
+   },
+   "pad": 0.7
+  },
+  {
+   "id": "p17",
+   "plan": "scene",
+   "decor": "scene",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Quand vous souffrez, les adultes ne voient rien. Moi… je vous vois.",
+    "jeu": "[soft, intimate, into a microphone]"
+   },
+   "acteurs": [
+    {
+     "perso": "MAELLE",
+     "expr": "charme",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "NADIA",
+   "expr": "sourireTriste",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "NADIA",
+    "texte": "Elle parle bien… On dirait qu'elle les comprend vraiment.",
+    "jeu": "[touched, whispering]"
+   }
+  },
+  {
+   "id": "p19",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "RAYAN",
+   "expr": "inquiet",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Maman… Pas toi.",
+    "jeu": "[whispering, alarmed]"
+   }
+  },
+  {
+   "id": "p20",
+   "plan": "scene",
+   "decor": "scene",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "J'aimerais faire monter une élève très courageuse. Inès ? Viens, ma puce !",
+    "jeu": "[warm, inviting, into a microphone]"
+   },
+   "acteurs": [
+    {
+     "perso": "MAELLE",
+     "expr": "joie",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "INES",
+   "expr": "ebloui",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "INES",
+    "texte": "Moi ?",
+    "jeu": "[breathless, amazed]"
+   },
+   "sfx": [
+    {
+     "nom": "applaudissements",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "MAELLE",
+   "expr": "charme",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Dis-leur. Qui était là pour toi, quand tu étais toute seule ?",
+    "jeu": "[gentle, leading]"
+   }
+  },
+  {
+   "id": "p23",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "INES",
+   "expr": "joie",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "INES",
+    "texte": "C'est toi, Maëlle. Grâce à toi… je n'ai plus besoin de personne.",
+    "jeu": "[proud, moved, into a microphone]"
+   },
+   "pad": 0.9
+  },
+  {
+   "id": "p24",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "NADIA",
+   "expr": "triste",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Ma mère était assise au troisième rang.",
+    "jeu": "[inner voice, heartbroken]",
+    "off": true
+   },
+   "effet": "larmes",
+   "pad": 1
+  },
+  {
+   "id": "p25",
+   "plan": "scene",
+   "decor": "scene",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "C'est faux ! Son diplôme est faux ! Elle l'a signé elle-même !",
+    "jeu": "[shouting, desperate]"
+   },
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "presse",
+     "x": 540,
+     "y": 1830,
+     "pose": "pointe"
+    }
+   ],
+   "effet": "focus",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "plan": "scene",
+   "decor": "scene",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "VASSEUR",
+    "texte": "Rayan Benali ! Sortez immédiatement !",
+    "jeu": "[furious, authoritative]"
+   },
+   "acteurs": [
+    {
+     "perso": "VASSEUR",
+     "expr": "choc",
+     "x": 540,
+     "y": 1830
+    }
+   ],
+   "onomato": "ザワ"
+  },
+  {
+   "id": "p27",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "MAELLE",
+   "expr": "neutre",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Non, laissez-le. C'est son grand frère. Il a beaucoup souffert. On ne lui en veut pas… n'est-ce pas ?",
+    "jeu": "[calm, compassionate, perfectly sweet]"
+   }
+  },
+  {
+   "id": "p28",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Six cents regards sur moi. Et dans tous, la même chose. De la pitié.",
+    "jeu": "[inner voice, crushed]",
+    "off": true
+   }
+  },
+  {
+   "id": "p29",
+   "plan": "gros",
+   "decor": "scene",
+   "perso": "INES",
+   "expr": "honte",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "INES",
+    "texte": "Tu me fais honte, Rayan.",
+    "jeu": "[quiet, trembling, hurt]"
+   },
+   "pad": 1.2
+  },
+  {
+   "id": "p30",
+   "plan": "scene",
+   "decor": "college",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "J'avais raison. Et j'avais tout perdu.",
+    "jeu": "[inner voice, empty]",
+    "off": true
+   },
+   "acteurs": [
+    {
+     "perso": "RAYAN",
+     "expr": "triste",
+     "x": 540,
+     "y": 1830,
+     "pose": "teteBasse"
+    }
+   ],
+   "pad": 0.7
+  },
+  {
+   "id": "p31",
+   "plan": "scene",
+   "decor": "college",
+   "ambiance": "tension",
+   "voix": {
+    "perso": "YANIS",
+    "texte": "Frère… Ils ont tout filmé. Regarde notre chaîne.",
+    "jeu": "[worried, out of breath]"
+   },
+   "acteurs": [
+    {
+     "perso": "YANIS",
+     "expr": "inquiet",
+     "x": 540,
+     "y": 1830,
+     "pose": "regardeTel"
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "plan": "chaine",
+   "ambiance": "tension",
+   "duree": 8.4,
+   "compte": "Rayan & Yanis",
+   "abonnes": [
+    100412,
+    79630
+   ],
+   "avis": [
+    [
+     "@noa_",
+     "Tu es juste jaloux d'elle"
+    ],
+    [
+     "@lilou.13",
+     "Laisse Maëlle tranquille !!"
+    ],
+    [
+     "@tom.d",
+     "Je me désabonne."
+    ],
+    [
+     "@ines.b",
+     "Ce n'est plus mon frère."
+    ]
+   ],
+   "sfx": [
+    {
+     "nom": "vibre",
+     "a": 0.4
+    },
+    {
+     "nom": "impact",
+     "a": 4.3
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "plan": "gros",
+   "decor": "college",
+   "perso": "RAYAN",
+   "expr": "choc",
+   "ambiance": "calme",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Le dernier message… c'était elle.",
+    "jeu": "[inner voice, broken]",
+    "off": true
+   },
+   "pad": 1
+  },
+  {
+   "id": "p34",
+   "plan": "scene",
+   "decor": "couloirCollege",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Tu as du courage, Rayan. J'aime les gens courageux.",
+    "jeu": "[soft, amused, close]"
+   },
+   "acteurs": [
+    {
+     "perso": "MAELLE",
+     "expr": "charme",
+     "x": 540,
+     "y": 1830
+    }
+   ]
+  },
+  {
+   "id": "p35",
+   "plan": "gros",
+   "decor": "couloirCollege",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Rendez-moi ma sœur.",
+    "jeu": "[low, furious]"
+   }
+  },
+  {
+   "id": "p36",
+   "plan": "gros",
+   "decor": "couloirCollege",
+   "perso": "MAELLE",
+   "expr": "ruse",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Alors viens la chercher. Demain. Dans mon studio.",
+    "jeu": "[whispering, playful, dangerous]"
+   }
+  },
+  {
+   "id": "p37",
+   "plan": "carte",
+   "ambiance": "menace",
+   "titre": "Pour Rayan",
+   "lignes": [
+    "Je t'attends",
+    "depuis longtemps."
+   ],
+   "signature": "M.",
+   "pad": 1.4,
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Un piège. Elle le savait. Je le savais.",
+    "jeu": "[inner voice, tense]",
+    "off": true
+   }
+  },
+  {
+   "id": "p38",
+   "plan": "gros",
+   "decor": "couloirCollege",
+   "perso": "RAYAN",
+   "expr": "determine",
+   "ambiance": "menace",
+   "voix": {
+    "perso": "RAYAN",
+    "texte": "Et j'allais y aller quand même.",
+    "jeu": "[inner voice, determined]",
+    "off": true
+   },
+   "effet": "focus",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ],
+   "pad": 0.8
+  },
+  {
+   "id": "p39",
+   "plan": "scene",
+   "decor": "studio",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Prépare les caméras, Ferrand. Il vient.",
+    "jeu": "[on the phone, cold, satisfied]"
+   },
+   "acteurs": [
+    {
+     "perso": "MAELLE",
+     "expr": "neutre",
+     "x": 540,
+     "y": 1830,
+     "pose": "telephone"
+    }
+   ]
+  },
+  {
+   "id": "p40",
+   "plan": "gros",
+   "decor": "studio",
+   "perso": "MAELLE",
+   "expr": "ruse",
+   "ambiance": "toile",
+   "voix": {
+    "perso": "MAELLE",
+    "texte": "Demain, tout le monde va l'adorer. Presque autant que moi.",
+    "jeu": "[soft, sweet, menacing]"
+   },
+   "effet": "focus",
+   "onomato": "ゾクッ",
+   "final": true,
+   "pad": 2.6
+  },
+  {
+   "id": "p41",
+   "plan": "fin",
+   "duree": 4.5,
+   "ambiance": "fin",
+   "perso": "MAELLE",
+   "sfx": [
+    {
+     "nom": "impact",
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

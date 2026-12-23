@@ -13,6 +13,7 @@
 - **Maëlle Ardent** (« M. — Lyon »), 26 ans : cheveux roses ondulés, yeux roses, boucles d'oreilles en cœur, veste blanche. Douce, lumineuse, jamais un mot plus haut que l'autre. Ses abonnés sont ses « étoiles ».
 - **Inès**, 12 ans : la cible. Drôle et lucide en saison 1, elle s'éteint peu à peu.
 - **Rayan et Yanis** : ils tiennent une chaîne qui explique les techniques de manipulation (100 000 abonnés).
+- **Mme Vasseur** : principale du collège d'Inès (épisode 3). Stricte, impressionnée par les titres et les chiffres. Ce n'est pas une complice : elle est piégée elle aussi.
 - **Lina** 🌻 : la meilleure amie d'Inès depuis la maternelle, abandonnée sans explication (on ne la voit que par ses messages).
 - **Nadia** : elle perd sa fille sans comprendre comment.
 - **Ferrand** : il travaille pour « Tout en haut » depuis toujours. Il surveillait Victor, il surveille Maëlle.

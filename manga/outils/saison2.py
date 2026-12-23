@@ -123,6 +123,59 @@ E['12'] = dict(numero=2, titre='La porte fermée', suivant='Épisode 3 : La coac
  scene('p42', 'couloir', [('RAYAN', 'inquiet')], v('RAYAN', "Inès ? Tu es toujours là ?", 'worried, soft'), 'calme', pad=1),
  gros('p43', 'couloir', 'RAYAN', 'choc', v('RAYAN', "Elle n'a pas répondu. Et sous la porte… la lumière s'est éteinte.", 'inner voice, haunted', True), 'menace', final=True, onomato='シーン', coupes=[1.9, 3.1], mouv=[None, [1.0, 1.03, .5, .5, .5, .5], [1.03, 1.06, .5, .5, .5, .5]], pad=4.2),
  dict(id='p44', plan='fin', duree=4.5, ambiance='fin', perso='INES', expr='triste', sfx=IMP)])
+E['13'] = dict(numero=3, titre='La coach', suivant="Épisode 4 : Tout le monde l'aime", plans=[
+ planche('r01', [('studio', 'MAELLE', 'ruse'), ('chambre', 'INES', 'honte'), ('couloir', 'RAYAN', 'triste')], v('RAYAN', "Inès a effacé nos noms. Dans son téléphone, il ne restait plus que Maëlle.", 'calm, quick, narrating', True), [0, 1.2, 2.6], 'tension', decor='studio', recap=True, pad=2, sfx=[dict(nom='glitch', a=0)]),
+ # --- accroche
+ scene('p01', 'scene', [('MAELLE', 'joie', 'brasOuverts')], v('MAELLE', "Bonjour, mes étoiles !", 'bright, on stage, into a microphone'), 'toile', sfx=[dict(nom='applaudissements', a=.6)]),
+ scene('p02', 'scene', [('INES', 'ebloui')], v('RAYAN', "Six cents élèves se sont levés pour l'applaudir. Dans le collège de ma sœur.", 'inner voice, low', True), 'toile'),
+ gros('p03', 'scene', 'RAYAN', 'sombre', v('RAYAN', "Et c'est l'école qui l'avait invitée.", 'inner voice, bitter', True), 'menace', pad=.8),
+ dict(id='p04', plan='titre', duree=3.2, ambiance='choc', sfx=[dict(nom='impact', a=.1)], ligne='SAISON 2 · ÉPISODE 3', **ROSE),
+ # --- trois jours plus tôt
+ scene('p05', 'cuisine', [('NADIA', 'neutre')], v('NADIA', "Regarde, Rayan. Le collège organise une journée contre le harcèlement.", 'hopeful, reading a letter'), 'famille'),
+ gros('p06', 'cuisine', 'RAYAN', 'joie', v('RAYAN', "C'est bien, ça. Qui vient parler ?", 'light, interested'), 'famille'),
+ gros('p07', 'cuisine', 'NADIA', 'inquiet', v('NADIA', "Une experte du bien-être des adolescents. Maëlle… Ardent.", 'reading, slowing down, realizing'), 'menace', sfx=IMP),
+ gros('p08', 'cuisine', 'RAYAN', 'choc', v('RAYAN', "Experte de quoi ?!", 'shocked, loud'), 'menace', effet='focus'),
+ scene('p09', 'toit', [('YANIS', 'sceptique', 'regardeTel')], v('YANIS', "Coach certifiée, frère. Elle a un diplôme. Regarde, il y a même un tampon doré !", 'reading aloud, impressed'), 'calme'),
+ gros('p10', 'toit', 'RAYAN', 'sceptique', v('RAYAN', "Délivré par qui ?", 'sharp, suspicious'), 'tension'),
+ dict(id='p11', plan='diplome', ambiance='tension', nom='Maëlle Ardent', titre_='Coach certifiée', par='Institut Étoile', directrice='Maëlle Ardent', pad=2, voix=v('YANIS', "L'Institut Étoile. Fondé par… attends. Par elle !", 'reading, then stunned')),
+ gros('p12', 'toit', 'YANIS', 'choc', v('YANIS', "Elle s'est donné son propre diplôme ?!", 'outraged, almost laughing'), 'tension'),
+ dict(id='p13', plan='technique', ambiance='calme', numero=13, nom="L'AUTORITÉ", illustration='titres', pad=1.4, points=["Un titre, un micro, une belle veste… et on y croit.", "On ne vérifie plus ce qui est dit, juste qui le dit.", "Se protéger : demande toujours qui a donné ce titre."],
+      voix=v('RAYAN', "Ça s'appelle l'argument d'autorité. Un titre, un micro, une belle veste… et on arrête de réfléchir. On ne vérifie plus. On obéit.", 'calm, explanatory', True)),
+ # --- la principale
+ scene('p14', 'bureau', [('RAYAN', 'determine')], v('RAYAN', "Madame Vasseur, annulez cette conférence. Son diplôme, c'est elle qui l'a signé !", 'urgent, respectful'), 'tension'),
+ gros('p15', 'bureau', 'VASSEUR', 'sceptique', v('VASSEUR', "Deux millions de personnes l'écoutent, jeune homme. Et vous, vous êtes qui ?", 'cold, condescending'), 'tension', sfx=IMP),
+ gros('p16', 'bureau', 'RAYAN', 'triste', v('RAYAN', "Elle avait un titre et un micro. Moi, j'avais juste la vérité.", 'inner voice, defeated', True), 'calme', pad=1),
+ scene('p16b', 'college', [('YANIS', 'inquiet')], v('YANIS', "Et maintenant ? Personne ne nous croit.", 'discouraged'), 'calme'),
+ gros('p16c', 'college', 'RAYAN', 'determine', v('RAYAN', "Alors je le dirai devant tout le monde.", 'determined, low'), 'tension', pad=.7),
+ # --- la conférence
+ scene('p17', 'scene', [('MAELLE', 'charme')], v('MAELLE', "Quand vous souffrez, les adultes ne voient rien. Moi… je vous vois.", 'soft, intimate, into a microphone'), 'toile'),
+ gros('p18', 'scene', 'NADIA', 'sourireTriste', v('NADIA', "Elle parle bien… On dirait qu'elle les comprend vraiment.", 'touched, whispering'), 'toile'),
+ gros('p19', 'scene', 'RAYAN', 'inquiet', v('RAYAN', "Maman… Pas toi.", 'whispering, alarmed'), 'menace'),
+ scene('p20', 'scene', [('MAELLE', 'joie')], v('MAELLE', "J'aimerais faire monter une élève très courageuse. Inès ? Viens, ma puce !", 'warm, inviting, into a microphone'), 'toile'),
+ gros('p21', 'scene', 'INES', 'ebloui', v('INES', "Moi ?", 'breathless, amazed'), 'toile', sfx=[dict(nom='applaudissements', a=.2)]),
+ gros('p22', 'scene', 'MAELLE', 'charme', v('MAELLE', "Dis-leur. Qui était là pour toi, quand tu étais toute seule ?", 'gentle, leading'), 'toile'),
+ gros('p23', 'scene', 'INES', 'joie', v('INES', "C'est toi, Maëlle. Grâce à toi… je n'ai plus besoin de personne.", 'proud, moved, into a microphone'), 'toile', pad=.9),
+ gros('p24', 'scene', 'NADIA', 'triste', v('RAYAN', "Ma mère était assise au troisième rang.", 'inner voice, heartbroken', True), 'calme', effet='larmes', pad=1),
+ # --- Rayan se lève
+ scene('p25', 'scene', [('RAYAN', 'presse', 'pointe')], v('RAYAN', "C'est faux ! Son diplôme est faux ! Elle l'a signé elle-même !", 'shouting, desperate'), 'tension', effet='focus', sfx=IMP),
+ scene('p26', 'scene', [('VASSEUR', 'choc')], v('VASSEUR', "Rayan Benali ! Sortez immédiatement !", 'furious, authoritative'), 'tension', onomato='ザワ'),
+ gros('p27', 'scene', 'MAELLE', 'neutre', v('MAELLE', "Non, laissez-le. C'est son grand frère. Il a beaucoup souffert. On ne lui en veut pas… n'est-ce pas ?", 'calm, compassionate, perfectly sweet'), 'toile'),
+ gros('p28', 'scene', 'RAYAN', 'choc', v('RAYAN', "Six cents regards sur moi. Et dans tous, la même chose. De la pitié.", 'inner voice, crushed', True), 'calme'),
+ gros('p29', 'scene', 'INES', 'honte', v('INES', "Tu me fais honte, Rayan.", 'quiet, trembling, hurt'), 'calme', pad=1.2),
+ # --- après
+ scene('p30', 'college', [('RAYAN', 'triste', 'teteBasse')], v('RAYAN', "J'avais raison. Et j'avais tout perdu.", 'inner voice, empty', True), 'calme', pad=.7),
+ scene('p31', 'college', [('YANIS', 'inquiet', 'regardeTel')], v('YANIS', "Frère… Ils ont tout filmé. Regarde notre chaîne.", 'worried, out of breath'), 'tension'),
+ dict(id='p32', plan='chaine', ambiance='tension', duree=8.4, compte='Rayan & Yanis', abonnes=[100412, 79630], avis=[['@noa_', 'Tu es juste jaloux d\'elle'], ['@lilou.13', 'Laisse Maëlle tranquille !!'], ['@tom.d', 'Je me désabonne.'], ['@ines.b', 'Ce n\'est plus mon frère.']], sfx=[dict(nom='vibre', a=.4), dict(nom='impact', a=4.3)]),
+ gros('p33', 'college', 'RAYAN', 'choc', v('RAYAN', "Le dernier message… c'était elle.", 'inner voice, broken', True), 'calme', pad=1),
+ # --- l'invitation
+ scene('p34', 'couloirCollege', [('MAELLE', 'charme')], v('MAELLE', "Tu as du courage, Rayan. J'aime les gens courageux.", 'soft, amused, close'), 'toile'),
+ gros('p35', 'couloirCollege', 'RAYAN', 'determine', v('RAYAN', "Rendez-moi ma sœur.", 'low, furious'), 'menace'),
+ gros('p36', 'couloirCollege', 'MAELLE', 'ruse', v('MAELLE', "Alors viens la chercher. Demain. Dans mon studio.", 'whispering, playful, dangerous'), 'menace'),
+ dict(id='p37', plan='carte', ambiance='menace', titre='Pour Rayan', lignes=['Je t\'attends', 'depuis longtemps.'], signature='M.', pad=1.4, voix=v('RAYAN', "Un piège. Elle le savait. Je le savais.", 'inner voice, tense', True)),
+ gros('p38', 'couloirCollege', 'RAYAN', 'determine', v('RAYAN', "Et j'allais y aller quand même.", 'inner voice, determined', True), 'menace', effet='focus', sfx=IMP, pad=.8),
+ scene('p39', 'studio', [('MAELLE', 'neutre', 'telephone')], v('MAELLE', "Prépare les caméras, Ferrand. Il vient.", 'on the phone, cold, satisfied'), 'toile'),
+ gros('p40', 'studio', 'MAELLE', 'ruse', v('MAELLE', "Demain, tout le monde va l'adorer. Presque autant que moi.", 'soft, sweet, menacing'), 'toile', effet='focus', onomato='ゾクッ', final=True, pad=2.6),
+ dict(id='p41', plan='fin', duree=4.5, ambiance='fin', perso='MAELLE', sfx=IMP)])
 if __name__ == '__main__':
     for n in sys.argv[1:]:
         S = dict(serie='LE MANIPULATEUR', saison=2, rythme=1.18, **E[n]); D = R / f'ep{n}'; (D / 'voix').mkdir(parents=True, exist_ok=True)
