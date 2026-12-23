@@ -5,7 +5,7 @@ import json, re, sys, subprocess
 from pathlib import Path
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
-SR = 48000; ICI = Path(__file__).resolve().parent; MUET = '--sans-voix' in sys.argv; sys.argv = [a for a in sys.argv if a != '--sans-voix']; n_ = sys.argv[1]; EP = ICI.parent.parent / 'le_manipulateur' / f'ep{n_}'
+SR = 48000; ICI = Path(__file__).resolve().parent; MUET = '--sans-voix' in sys.argv; sys.argv = [a for a in sys.argv if a != '--sans-voix']; n_ = sys.argv[1]; sys.path.insert(0, str(ICI.parent / 'local')); from serie import dossier; EP = dossier(n_)
 E = json.loads((EP / 'travail/episode.json').read_text()); R = E.get('rythme', 1); N = int(E['duree'] * SR); rng = np.random.default_rng(int(re.sub(r'\D', '', n_)))
 OUT = ICI.parent / f'ep{n_}' / 'travail'; OUT.mkdir(parents=True, exist_ok=True)
 Z = lambda: np.zeros((N + 4 * SR, 2)); voix, mus, amb, fxb = Z(), Z(), Z(), Z()

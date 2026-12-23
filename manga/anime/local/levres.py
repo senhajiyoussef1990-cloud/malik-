@@ -1,7 +1,7 @@
 """Bouches dessinées au trait : efface entièrement la bouche du dessin puis pose une bouche d'anime nette, sans toucher au reste du visage.
 usage : levres.py epNN ... -> anime/epNN/bouches/bouches.json (positions) + anime/epNN/bouches_n/cle_{f,m,e,o,u}.png (collées sur nettes/)
 f fermée, m entrouverte, e étirée (é, i), o ouverte (a), u ronde (o, ou). levres_opt.json : 'epNN:cle' -> 'non' ou {coins:[[x,y],[x,y]], haut:[x,y], bas:[x,y], ouvert:bool, taille:1, sourire:0} (pixels de nettes/)"""
-import sys, json, os, types; os.environ["HF_HUB_DISABLE_XET"] = "1"; sys.modules.setdefault('torchvision', types.ModuleType('torchvision'))   # seuls les points du visage servent
+import sys, json, os, types; from serie import dossier; os.environ["HF_HUB_DISABLE_XET"] = "1"; sys.modules.setdefault('torchvision', types.ModuleType('torchvision'))   # seuls les points du visage servent
 import cv2, numpy as np
 from PIL import Image
 from scipy.ndimage import gaussian_filter
@@ -127,7 +127,7 @@ def visages(im, seuil=.35):
     return R
 def parlants(ep):   # images où l'on voit celui qui parle : [cle, perso, rang du visage ou None]
     J = {j['cle']: j for j in json.load(open(f'../{ep}/images.json'))}; L = []
-    for p in json.load(open(f'../../le_manipulateur/{ep}/script.json'))['plans']:
+    for p in json.load(open(f'{dossier(ep)}/script.json'))['plans']:
         v = p.get('voix')
         if not v or v.get('off') and p['plan'] != 'feed' or p['plan'] == 'planche': continue
         for c in (p['id'], p['id'] + '_2', p['id'] + '_3', *([p['id'] + '_c0'] if p['plan'] == 'feed' else [])):   # feed : live vu dans un téléphone
@@ -148,7 +148,7 @@ def points(ep, L):   # {cle: [largeur du visage, 4 points de la bouche, confianc
         json.dump(P, open(F, 'w'))
     return P
 def pistes(ep):   # {plan: 'ffmoe…'} : position de la bouche 12 fois par seconde, d'après la voix (force du son + timbre des voyelles)
-    import subprocess; R = f'../../le_manipulateur/{ep}'; E = json.load(open(f'{R}/travail/episode.json')); O = {}; sr = 16000
+    import subprocess; R = dossier(ep); E = json.load(open(f'{R}/travail/episode.json')); O = {}; sr = 16000
     for p in E['plans']:
         if not p.get('voix') or p['voix'].get('off') and p['plan'] != 'feed': continue
         x = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f"{R}/voix/{p['id']}.wav", '-af', f"atempo={E['rythme']}", '-ac', '1', '-ar', str(sr), '-f', 's16le', '-']), np.int16) / 32768; a, b = p['voixCoupe']; x = x[int(a * sr):int(b * sr)]

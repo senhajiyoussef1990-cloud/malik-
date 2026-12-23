@@ -3,8 +3,8 @@ import sys,json,cv2,numpy as np,types
 sys.path.insert(0,'/home/user/malik-/manga/anime/local');import os;os.chdir('/home/user/malik-/manga/anime/local');cv2.setNumThreads(2)
 from levres import visages
 from PIL import Image,ImageDraw
-n,o=sys.argv[1:3];E=json.load(open(f'../../le_manipulateur/ep{n}/travail/episode.json'));B=json.load(open(f'../ep{n}/bouches/bouches.json'));T=json.load(open(f'../ep{n}/bouches/pistes.json'))
-v=cv2.VideoCapture(f'../ep{n}/LE_MANIPULATEUR_ANIME_EP{n}.mp4');f=v.get(5);L=[p for p in E['plans'] if B.get(p['id']) and p['id'] in T]
+from serie import dossier,video;n,o=sys.argv[1:3];E=json.load(open(f'{dossier(n)}/travail/episode.json'));B=json.load(open(f'../ep{n}/bouches/bouches.json'));T=json.load(open(f'../ep{n}/bouches/pistes.json'))
+v=cv2.VideoCapture(f'../ep{n}/{video(n)}.mp4');f=v.get(5);L=[p for p in E['plans'] if B.get(p['id']) and p['id'] in T]
 if len(sys.argv)>3: L=[p for p in L if p['id'] in sys.argv[3].split(',')]
 c=112;S=Image.new('RGB',(2*(8*c+10),-(-len(L)//2)*c))
 for i,p in enumerate(L):

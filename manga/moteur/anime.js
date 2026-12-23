@@ -85,7 +85,7 @@ PLANS.fin = (c, X) => {
   finAvant(c, X); tete = garde;
 };
 // saison 2 : prison, live et affiche
-AMBIANCES.prison = AMBIANCES.couloir = AMBIANCES.cuisineNuit; AMBIANCES.scene = AMBIANCES.seminaire; AMBIANCES.bureau = AMBIANCES.couloirCollege = AMBIANCES.college || AMBIANCES.rue;
+AMBIANCES.prison = AMBIANCES.cuisineNuit; if (EPISODE.serie !== '30 JOURS') AMBIANCES.couloir = AMBIANCES.cuisineNuit; AMBIANCES.scene = AMBIANCES.seminaire; AMBIANCES.bureau = AMBIANCES.couloirCollege = AMBIANCES.college || AMBIANCES.rue;
 const avatarAvant = avatar;
 avatar = function (c, nom, expr, x, y, r, t) {
   const im = IMAGES['fiche_' + nom]; if (!im) return avatarAvant(c, nom, expr, x, y, r, t);

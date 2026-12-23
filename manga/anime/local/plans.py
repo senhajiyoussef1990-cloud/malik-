@@ -1,6 +1,6 @@
 # Transforme script.json en liste d'images à dessiner. plans.py 1 2 … -> ../epNN/images.json
 import json, os, sys, hashlib
-R='../../le_manipulateur'
+from serie import dossier
 DECOR={
 'toit':'city rooftop, orange sunset sky, city skyline','toitNuit':'city rooftop, night sky, city lights',
 'cuisine':'small apartment kitchen, indoors, warm evening light, window','cuisineNuit':'small apartment kitchen, indoors, night, dark, dim blue moonlight',
@@ -9,6 +9,11 @@ DECOR={
 'scene':'school auditorium, theater stage, spotlights, red curtain','bureau':'school principal office, desk, bookshelves, window, daytime','couloirCollege':'school hallway, lockers, windows, afternoon light',
 'couloir':'dark apartment hallway, indoors, night, closed door with pink light under the door','studio':'influencer livestream studio, pink neon lights, ring light, purple room, bokeh','prison':'dark prison cell, concrete wall, cold light from above',
 'college':'in front of a school building, school gate, daytime'}
+# 30 JOURS : les mêmes noms de lieux désignent le lycée
+TRENTE={'classe':'high school classroom, school desks, green chalkboard, large windows, daylight','lycee':'in front of a high school building, school gate, trees, morning light','couloir':'high school hallway, lockers, windows, daylight',
+'chambre':'teenage bedroom, indoors, night, dark, desk lamp, dim blue moonlight, posters on wall','toit':'school rooftop, chain-link fence, orange sunset sky','toitNuit':'school rooftop, chain-link fence, night sky, city lights','rue':'european city street, evening, street lights',
+'gymnase':'high school gymnasium, indoors, wooden floor, high balcony, windows','gymnaseNuit':'dark empty gymnasium, indoors, night, moonlight through high windows, high balcony','gymnaseFete':'school gymnasium decorated for a party, string lights, colorful party lights, crowd in background, night',
+'gymnaseCasse':'school gymnasium, high balcony with broken railing, string lights, night, dramatic light','cuisineNuit':DECOR['cuisineNuit']}
 DECOR['cuisineSol']=DECOR['cuisine'];DECOR['cuisineNuitSol']=DECOR['cuisineNuit']
 SCENE='standing on stage, spotlight, red curtain, luxurious conference hall, purple stage lights'
 SALLE='sitting in audience, conference hall seats, blurry crowd behind, purple stage lights'
@@ -36,7 +41,7 @@ def lieu(d,perso,scene=False):
 def job(cle,perso,expr,cad,extra,decor,w=768,ht=1344):
     return dict(cle=cle,perso=perso,action=', '.join(x for x in [cad,EXPR.get(expr,''),extra] if x),decor=decor,w=w,h=ht,graine=h(cle)%100000)
 def construit(n):
-    ep=f'ep{n:02d}'; S=json.load(open(f'{R}/{ep}/script.json'))['plans']; T={p['id']:p for p in json.load(open(f'{R}/{ep}/travail/episode.json'))['plans']} if os.path.exists(f'{R}/{ep}/travail/episode.json') else {}
+    ep=f'ep{int(n):02d}' if n.isdigit() else f'ep{n}'; R=dossier(ep); ep[2]=='J' and DECOR.update(TRENTE); S=json.load(open(f'{R}/script.json'))['plans']; T={p['id']:p for p in json.load(open(f'{R}/travail/episode.json'))['plans']} if os.path.exists(f'{R}/travail/episode.json') else {}
     J=[]
     for p in S:
         i,v=p['id'],p.get('voix') or {}; k=f'{ep}/{i}'
@@ -65,4 +70,4 @@ def construit(n):
         J=list(par.values())
     os.makedirs(f'../{ep}',exist_ok=True); json.dump(J,open(f'../{ep}/images.json','w'),ensure_ascii=False,indent=0); return J
 if __name__=='__main__':
-    for n in map(int,sys.argv[1:]): print(n,len(construit(n)))
+    for n in sys.argv[1:]: print(n,len(construit(n)))
