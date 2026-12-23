@@ -1,0 +1,24 @@
+[
+ {
+  "nom": "main_dos_nb_1",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_epicier_buste.png"
+  ],
+  "prompt": "Draw only one single isolated cartoon hand, large, in the center of a plain pure white background, in the same drawing style as the reference picture: old black and white cartoon, thick clean black ink outline, white skin, chubby hand of an old grocer, no color. It is a relaxed hand hanging straight down, seen from the back: we see the smooth back of the hand and the knuckles, no palm, no palm lines. The bare wrist comes from the top of the picture, the four slightly curved fingers point straight down, close together, and the thumb hangs relaxed on the right side, clearly separated from the fingers. Exactly four fingers and one thumb. No body, no face, no clothes, no sleeve, no text.",
+  "l": 512,
+  "h": 512,
+  "ref_h": 512,
+  "graine": 1
+ },
+ {
+  "nom": "main_dos_mouton_1",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Draw only one single isolated cartoon hand, large, in the center of a plain pure white background, in the same drawing style as the reference picture: colored cartoon, dark brown ink outline, light peach skin, small chubby child hand. It is a relaxed hand hanging straight down, seen from the back: we see the smooth back of the hand and the knuckles, no palm, no palm lines. The bare wrist comes from the top of the picture, the four slightly curved fingers point straight down, close together, and the thumb hangs relaxed on the right side, clearly separated from the fingers. Exactly four fingers and one thumb. No body, no face, no clothes, no sleeve, no text.",
+  "l": 512,
+  "h": 512,
+  "ref_h": 512,
+  "graine": 1
+ }
+]

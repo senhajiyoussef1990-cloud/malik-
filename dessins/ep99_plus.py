@@ -109,9 +109,15 @@ PEAU = manche_nb(243, 204, 10, (40, 38, 25), 5, 25, 3); PEAU.man = [np.float32((
 TOILE_E = manche_nb(126, 92, 10, (54, 51, 47), 5.5, 52, 17); TOILE_E.man = [np.float32((140,) * 3), np.float32((104,) * 3)]
 SANS["epicier_bras"] = [(144, 343), (241, 367), (271, 391), (282, 452), (271, 504), (244, 534), (226, 569), (206, 592), (144, 592)]
 EP_G, EP_D = (262, 412), (532, 412)                                       # épaules : près de nous, puis l'autre
+@functools.lru_cache(None)
+def main_dos():
+    """main droite de l'épicier vue de dos (main_epicier.py), trait épaissi puis ramenée à l'échelle du personnage : (calque, poignet, direction)"""
+    b = cv2.imread(f"{ICI}/zones/main_epicier_dos.png", cv2.IMREAD_UNCHANGED).astype(np.float32); a, c = b[..., 3], b[..., :3]; e = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))
+    c = cv2.erode(np.where(a[..., None] > 128, c, 244), e); a = cv2.dilate(a, np.ones((3, 3))); a[:16] = 0; k = .42; h = np.dstack([c * a[..., None] / 255, a]); h = cv2.resize(h, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
+    return h, (249 * k, 48 * k), 90
 def bras_ep(im, G, S, c, nom, mir, t, ph=0., courte=True):
     """avant-bras nu, manche retroussée au coude"""
-    a1, l1, a2, l2, ah = c; a1 += .8 * math.sin(4.1 * t + ph); a2 += 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); AR.manche(im, G, PEAU, *q, plis=0); g, an, di = gant(nom); pose_calque(im, g, G @ AR.cale(an, di, q[2], ah, 1.12, mir))
+    a1, l1, a2, l2, ah = c; a1 += .8 * math.sin(4.1 * t + ph); a2 += 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); AR.manche(im, G, PEAU, *q, plis=0); g, an, di = main_dos() if nom == "dos" else gant(nom); pose_calque(im, g, G @ AR.cale(an, di, q[2], ah, 1. if nom == "dos" else 1.12, mir))
     if courte: AR.manche(im, G, TOILE_E, *AR.squelette(S, a1, l1 * .45, a1, l1 * .42), plis=0)
 @functools.lru_cache(None)
 def corps_ep():
@@ -122,6 +128,7 @@ def corps_ep():
 def epicier(im, m, z, x, y, k, t, bouche="base", yeux="base", corp=0., tet=0., L=None, Rr=None):
     """L, Rr = (angles, main, miroir) ; sans bras donnés : mains jointes (dessin d'origine)"""
     if L is None: return humain(im, m, z, "epicier", x, y, k, t, bouche, yeux, corp, tet)
+    L = (L[0], "dos" if L[0][4] < 135 else "paume", False)                # bras droit : vers le bas ou devant le tablier on voit le dos de la main ; bras écarté, la paume. Jamais de miroir (ce serait une main gauche)
     X, Y = m(x, y); G = place(X, Y, k * z, SOL_NB["epicier"]) @ rot(SOL_NB["epicier"], corp); bras_ep(im, G, EP_D, *Rr, t, 2.); pose_calque(im, corps_ep(), G); bras_ep(im, G, EP_G, *L, t, 0.); pose_calque(im, tete_nb("epicier", bouche, yeux), G @ rot(COU_NB["epicier"], tet)); return G
 def dit_e(k, t, joie=False): b = dit("epicier", k, t); return "rire" if joie and b in ("base", "ferme", "mi") else b
 MARTIN = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_martin", "CHEZ\nMARTIN", ENS_MARTIN, 230), z, cx, cy, t, c, d, zoom)
