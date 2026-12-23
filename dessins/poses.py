@@ -44,7 +44,7 @@ V = [
  ("renard_croise", "tete", "yeux", "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking."),
  ("renard_croise", "tete", "sourcil", "Change only the eyebrows and eyes: one eyebrow is now raised very high in doubt, the eyes look toward the right side of the picture."),
  ("renard_croise", "buste", "demi", "Change only the arms: he is uncrossing his arms, one forearm half raised in front of his chest with a relaxed hand, the other arm going down along his body. Same head, same legs."),
- ("renard_croise", "buste", "doigt", "Change only the arms: he now raises one hand beside his face with the index finger pointing up, the other hand is in his trouser pocket. Same head, same legs."),
+ ("renard_croise", "buste", "doigt", "Change only the arms: he now holds one forearm out to the right side of the picture, away from his body, hand at chest height, index finger raised pointing up, the hand is far from his face and does not touch or cover his head, neck or tie. The other arm hangs relaxed along his body. Same head, same legs."),
 ]
 # --- dessins clés tirés d'un autre dessin (buste collé sur les mêmes jambes) : (nouveau, base, variante)
 DERIVES = [("mouton_serre", "mouton_presente", "serre"), ("mouton_doute", "mouton_presente", "doute")]

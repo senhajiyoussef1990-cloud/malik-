@@ -21,11 +21,13 @@ def detoure(img, trous=(), sol=None, tol=22):
     lab, n = ndi.label(clair); bord = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     for x, y in trous:
         if lab[y, x]: bord.add(lab[y, x])
+    t = ndi.sum(clair, lab, range(1, n + 1)); bord |= {i + 1 for i in np.where(t > 2500)[0]}   # grands vides blancs enfermés (bras sur la hanche, jambes)
     fond = np.isin(lab, list(bord))
     alpha = np.where(fond, 0., 1.)
-    bande = ndi.binary_dilation(fond, iterations=3) & ~fond            # bord : mélange trait noir / fond blanc
+    bande = ndi.binary_dilation(fond, iterations=2) & ~fond            # bord : mélange trait noir / fond blanc
     lum = img.astype(np.float32).mean(2) / 255.
-    alpha[bande] = np.clip((1.02 - lum[bande]) * 1.35, 0, 1)
+    bande |= ndi.binary_dilation(fond, iterations=5) & ~fond & (lum > .62) & (a.max(2) - a.min(2) < 40)
+    alpha[bande] = np.clip((.97 - lum[bande]) * 1.12, 0, 1)
     f = img.astype(np.float32); al = alpha[..., None]
     f = np.where(bande[..., None], np.clip((f - 255. * (1 - al)), 0, 255 * al), f * al)
     lab, n = ndi.label(alpha > .3)                                      # miettes isolées

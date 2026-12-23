@@ -12,6 +12,7 @@ BOUCHE = {"mouton": (215, 345, 470, 500), "renard": (320, 200, 545, 315)}
 YEUX = {"mouton": (285, 225, 480, 365), "renard": (360, 120, 525, 225)}
 BASE = {"mouton": "mouton_presente", "renard": "renard_croise"}
 PIED = {"mouton": ((480, 1150), [(500, 1000)], 1060), "renard": ((430, 1185), [(420, 900)], 1080)}
+OBJET = {"demi": (230, 400, 256), "doute": (250, 430, 256)}
 QUI = lambda n: n.split("_")[0]
 
 @functools.lru_cache(None)
@@ -20,6 +21,9 @@ def cle(nom):
     f = f"{ICI}/cles/{nom}.png"
     if nom == BASE[QUI(nom)] or os.path.exists(f) and nom.split("_")[1] not in ("serre", "doute"): return lire(f)
     q = QUI(nom); b = lire(f"{ICI}/cles/{BASE[q]}.png"); v = b.copy(); a = lire(f"{BRUT}/{BASE[q]}_buste_{nom.split('_')[1]}.png")
+    o = f"{BRUT}/objet_{nom.split('_')[1]}.png"
+    if q == "mouton" and os.path.exists(o):                              # grille-pain retouché (tartines)
+        x, y, c = OBJET[nom.split("_")[1]]; e = a.copy(); e[y:y + c, x:x + c] = cv2.resize(lire(o), (c, c), interpolation=cv2.INTER_AREA); a = change(a, e, (x + 4, y + 4, x + c - 4, y + c - 4))
     v[:a.shape[0]] = a; return change(b, v, (0, 0, 832, a.shape[0] - 14), seuil=20)
 
 @functools.lru_cache(None)
@@ -72,7 +76,7 @@ def cadre(z, cx, cy):
     if z > 1.3: im = cv2.GaussianBlur(im, (0, 0), 1.1 * z)              # profondeur de champ en gros plan
     return np.clip(im, 0, 255), lambda x, y: ((x - cx) * z + W / 2, (y - cy) * z + H / 2)
 XM, YM, KM, XR, YR, KR = 790, 1262 + DY, .80, 335, 1222 + DY, .90
-CAM = {1: (1.72, 700, 1115), 2: (1., 540, 960), 3: (1.85, 400, 885), 4: (1.85, 770, 1090), 5: (1.85, 400, 885)}   # zoom, centre
+CAM = {1: (1.72, 700, 1115), 2: (1.12, 560, 1000), 3: (2.05, 365, 862), 4: (2.1, 758, 1060), 5: (2.05, 365, 862)}   # zoom, centre
 def pose(im, m, z, nom, x, y, k, **o):
     X, Y = m(x, y); rendre(im, dessin(nom, **o), x=X, y=Y, k=k * z)
 
