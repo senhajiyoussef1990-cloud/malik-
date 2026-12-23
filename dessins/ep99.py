@@ -10,7 +10,7 @@ def p_trois(t):
     L = canal(t, [(c, (119, 130, 206, 80, 195)), (s(-.02), (119, 130, 206, 80, 195)), (s(.05), (126, 130, 214, 80, 201)), (s(.20), (206, 116, 240, 120, 186)), (s(.36), (222, 112, 256, 126, 201)), (s(.52), (214, 112, 245, 126, 191)), (s(1.1), (219, 112, 251, 126, 197)), (s(1.7), (212, 112, 243, 126, 190)), (s(2.4), (217, 112, 248, 126, 194))])
     Rb = canal(t, [(c, (54, 117, 179, 98, 187)), (s(-.02), (54, 117, 179, 98, 187)), (s(.06), (62, 117, 196, 96, 200)), (s(.24), (14, 108, 288, 92, 296)), (s(.42), (24, 108, 304, 90, 320)), (s(.60), (19, 108, 293, 90, 306)), (s(.95), (24, 108, 300, 90, 316)), (s(1.3), (15, 108, 284, 90, 292)), (s(1.72), (25, 108, 303, 90, 320)), (s(2.05), (16, 108, 286, 90, 296)), (s(2.4), (20, 108, 294, 90, 306))])
     f = lambda v: cles(v, (c, 2), (s(0), 3), (s(.18), -5), (s(.42), 1), (s(.75), 3), (s(1.05), -3), (s(1.4), 3), (s(1.8), -3), (s(2.1), 2), (s(2.5), 0)) + 1.2 * fort("s04b", v); o = retard(f, t) - cles(t, (s(0), 0), (s(.18), 14), (s(.5), -4), (s(.8), 0))
-    b = dit("mouton", "s04b", t) if u < 2.45 else "o"; y = paupiere(t, c + .05, s(1.55)) or ("choc" if u > .03 else "base"); h = 62 * max(0., math.sin(math.pi * seg(u, .05, .50))) + 12 * max(0., math.sin(math.pi * seg(u, .50, .68)))
+    b = dit("mouton", "s04b", t) if u < 2.45 else "o"; y = paupiere(t, c + .05, s(1.55)) or ("choc" if u > .03 else "base"); h = 74 * max(0., math.sin(math.pi * seg(u, .05, .50))) + 12 * max(0., math.sin(math.pi * seg(u, .50, .68)))
     acteur9(im, m, z, "mouton", XM, YM, KM, t, (L, "m_grille"), (Rb, "m_doigt" if u < .13 else "m_ouverte", u < .13), b, y, cles(t, (c, 0), (s(.2), -1.2), (s(.6), .6), (s(1.4), -.8), (s(2.4), .5)), f(t), o, -o, saut=h)
     e = HB.ressort(seg(u, 1.02, 1.42)); HB.tourne(im, HB.texte("1 CENTIME ?!", 150), 540, 215, e, -3 + .6 * math.sin(t * 5)); return im
 
@@ -89,13 +89,17 @@ def p_toi(t):
     return im
 
 @functools.lru_cache(None)
-def sans_casquette(bouche, yeux):
-    """(tête sans casquette, casquette seule)"""
-    x, y, l, h = TETE["mouton"]; c = tete_nette("mouton", bouche, yeux); b = cle("mouton_presente")[y:y + h, x:x + l]; v = accorde(b, cv2.resize(lire(f"{B1}/mouton_presente_tete_sanscasquette.png"), (l, h), interpolation=cv2.INTER_AREA))
-    return c, None
+def casquette(bouche, yeux):
+    """boule de laine (cachée sous la casquette), tête sans casquette, casquette seule"""
+    x, y, l, h = TETE["mouton"]; f = l / 430; c = tete_nette("mouton", bouche, yeux); e = c[..., 3] > 128; o_ = e & (c[..., 2] - c[..., 0] > 78); o_[int(y + 200 * f):] = False; o_ = ndi.binary_opening(o_, iterations=1); lab, _ = ndi.label(ndi.binary_dilation(o_, iterations=5)); o_ &= lab == lab[int(y + 90 * f), int(x + 214 * f)]; o_ = ndi.binary_fill_holes(ndi.binary_closing(o_, iterations=6))      # le tissu orange, puis son trait
+    m = o_ | (ndi.binary_dilation(o_, iterations=7) & (c[..., :3].max(-1) < 125) & (c[..., 3] > 8)); m = ndi.binary_opening(ndi.binary_closing(m, iterations=1), iterations=2); v = cv2.resize(lire(f"{B1}/mouton_presente_tete_sanscasquette.png"), (l, h), interpolation=cv2.INTER_AREA)
+    d = detoure(v, [], None); d[int(200 * f):] = 0; g = np.zeros_like(c); k = .86; g = cv2.warpAffine(d, np.float32([[k, 0, x + 214 * f * (1 - k)], [0, k, y + 200 * f * (1 - k) + 14 * f]]), (c.shape[1], c.shape[0]), flags=cv2.INTER_AREA); return g, calque(c, ~ndi.binary_dilation(m, iterations=1), .7), calque(c, m, .7)
 def acteur9(im, m, z, q, x, y, k, t, L, R, bouche="base", yeux="base", corp=0., tet=0., org=0., ord_=0., saut=0.):
     """comme acteur(), avec la casquette qui saute"""
-    return acteur(im, m, z, q, x, y, k, t, L, R, bouche, yeux, corp, tet, org, ord_)
+    if saut < .5 or q != "mouton": return acteur(im, m, z, q, x, y, k, t, L, R, bouche, yeux, corp, tet, org, ord_)
+    X, Y = m(x, y); G = place(X, Y, k * z, PIED[q][0]) @ rot(PIED[q][0], corp); T_ = G @ rot(COU[q], tet); sl, sr = EPAULE[q]; laine, h, cq = casquette(bouche, yeux); px, py = TETE[q][0] + TETE[q][2] * .5, TETE[q][1] + TETE[q][3] * .4; D = np.eye(3); D[1, 2] = -saut
+    pose_calque(im, oreille(0), T_ @ rot(OREILLES[0][0], org)); bras_(im, G, CR, sl, *L, ph=0, t=t); pose_calque(im, nu(q), G); pose_calque(im, laine, T_); pose_calque(im, h, T_)
+    pose_calque(im, oreille(1), T_ @ rot(OREILLES[1][0], ord_)); pose_calque(im, cq, T_ @ D @ rot((px, py), saut * .16)); bras_(im, G, CR, sr, *R, ph=2, t=t)
 SCENES = {"trois": p_trois, "question": p_question, "quiz": p_quiz, "oeil": p_oeil, "donc": p_donc, "arrondis": p_arrondis, "toi": p_toi, **NB.SCENES}
 ST9 = HB.SousTitres([(T[k], MOTS[k]) for k in MOTS])
 def plan_de(t): return [n for n, a in PLANS if t >= a - 1e-6][-1] if t >= 10 - 1e-6 else "ouverture"

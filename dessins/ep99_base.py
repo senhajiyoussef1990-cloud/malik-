@@ -26,7 +26,7 @@ T = {"s02a": A, "s02b": B, "s03a": 11.20, "s03b": 14.20, "s04a": 18.80, "s04b": 
 C = {"tele": 10.0, "vendeur": 11.0, "epicier": 13.98, "cliente": 18.55, "trois": 21.36, "question": 24.15, "quiz": 25.42, "oeil": 31.42, "cerveau": 35.05, "robes": 39.42, "donc": 45.05, "arrondis": 47.88, "toi": 52.10, "fin": 56.55}
 TOTAL = 61.6; PLANS = list(C.items())
 LEV = {k: PA.levres(v) for k, v in MOTS.items()}
-FORMES = {"mouton": dict(F="ferme", M="mi", I="mi", O="o", A="base", R="ferme"), "doute": dict(F="base", M="mi", I="mi", O="o", A="a", R="base"), "humain": dict(F="ferme", M="mi", I="mi", O="o", A="base", R="base"), "renard": dict(F="base", M="mi", I="i", O="o", A="ouvert", R="base")}
+FORMES = {"mouton": dict(F="ferme", M="mi", I="mi", O="o", A="base", R="ferme"), "doute": dict(F="base", M="mi", I="mi", O="o", A="mi", R="base"), "humain": dict(F="ferme", M="mi", I="mi", O="o", A="base", R="base"), "renard": dict(F="base", M="mi", I="i", O="o", A="ouvert", R="base")}
 def dit(q, k, t): f = PA.forme(LEV[k], t - T[k]); return FORMES[q][f or "R"]
 ENV = functools.lru_cache(None)(lambda k: voix(f"{R}/neuf99/voix/{k}.mp3"))
 fort = lambda k, t: lire_env(ENV(k), t - T[k])                           # force de la voix (0 à 1)
