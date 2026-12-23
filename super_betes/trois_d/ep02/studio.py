@@ -201,9 +201,13 @@ def rendu(pose, acteurs, ombre=.45, marge=.05):   # acteurs : objets recalculés
     try: cy.denoiser = 'OPENIMAGEDENOISE'; cy.denoising_input_passes = 'RGB_ALBEDO_NORMAL'; cy.denoising_quality = 'BALANCED'
     except Exception as e: print('denoise', e)
     cy.max_bounces = 3; cy.diffuse_bounces = 2; cy.glossy_bounces = 2; cy.transmission_bounces = 2; cy.transparent_max_bounces = 4; cy.caustics_reflective = cy.caustics_refractive = False; cy.sample_clamp_indirect = 4
-    r_ = sc.render; r_.use_persistent_data = True; r_.resolution_x, r_.resolution_y = LX, LY; r_.use_motion_blur = False; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = float(os.environ.get('EXPO', .25)); r_.image_settings.file_format = 'PNG'
+    r_ = sc.render; r_.use_persistent_data = True; r_.resolution_x, r_.resolution_y = LX, LY; r_.use_motion_blur = False; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = float(os.environ.get('EXPO', .25)); r_.image_settings.file_format = 'PNG'; r_.image_settings.color_depth = os.environ.get('BITS', '8')
     try: sc.cycles_curves.shape = 'RIBBONS'; sc.cycles_curves.subdivisions = 2
     except Exception as e: print(e)
+    if os.environ.get('QUALITE') == 'max':   # rendu final : plus de rebonds, poils en vrai volume, débruitage fin
+        cy.denoising_quality = 'HIGH'; cy.max_bounces = 8; cy.diffuse_bounces = 4; cy.glossy_bounces = 4; cy.transmission_bounces = 6; cy.transparent_max_bounces = max(16, cy.transparent_max_bounces); cy.sample_clamp_indirect = 8; cy.adaptive_threshold = float(os.environ.get('SEUIL', .025)); cy.adaptive_min_samples = 16
+        try: sc.cycles_curves.shape = 'THICK'; sc.cycles_curves.subdivisions = 3
+        except Exception as e: print(e)
     mailles = [o for o in acteurs if o.type == 'MESH' and len(o.data.vertices)]
     def zone():
         X = []

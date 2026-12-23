@@ -31,7 +31,43 @@ PLANS = dict(
  part=dict(g='AR', l='herbe', cl='large', p=(-1.6, -11.8, 1.2), c=(.35, .2, 1.45), f=44, d=.065, fl=(-1.0, -.4, .8), dev=((-1.05, -.95, 3.0, 9, .14, .5),), s=26, ren=(1.6, 1.7, 112), vit=1.45),
  rappel=dict(g='A', l='herbe', cl='gros', p=(-.4, -8.8, 1.0), c=(-1.30, -.3, .70), f=96, d=.08, fl=(-1.45, -.7, .7), dev=((-1.1, -.9, 2.8, 7, .13, .5),), s=27),
  digne=dict(g='A', l='herbe', cl='moyen', p=(-1.6, -9.0, 1.05), c=(0, 0, 1.42), f=66, d=.08, fl=(0, -.6, 1.6), dev=((1.05, -.95, 2.8, 8, .13, .5),), s=28))
-PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; ROUTE, BORD = PC['l'] == 'route', PC['l'] == 'bord'; ACT = PC['g']
+# plans naturels (gilbert_nature.py) : m moment, co couloirs dégagés (x, y, rayon), l lieu
+PLANS.update(
+ n_marche=dict(g='Q', l='bois', m='jour', cl='moyen', p=(.6, -9.6, 1.05), c=(.15, 0, .80), f=62, d=.050, fl=(.5, -.4, .7), co=((0, 0, 2.7), (2.4, .2, 1.6), (-2.4, 0, 1.6)), dev=((-1.05, -1.0, 2.6, 3, .12, .40),), s=31, cap=78, dep=(-1.6, .25)),
+ n_portrait=dict(g='Q', l='bois', m='matin', cl='gros', p=(2.0, -8.6, 1.10), c=(.30, -.8, .82), f=84, d=.055, fl=(.5, -1.5, .85), co=((.1, -.3, 2.2),), dev=((-1.08, -.9, 2.6, 3, .12, .45),), s=30, dep=(-.1, .2), cap=38),
+ n_mort=dict(g='Q', l='bois', m='jour', cl='moyen', p=(-.5, -9.4, 2.3), c=(-.15, -.1, .30), f=60, d=.055, fl=(-.6, -.5, .4), co=((0, -.1, 2.4),), dev=((1.05, -1.0, 2.6, 3, .12, .4),), s=33),
+ n_gros=dict(g='Q', l='bois', m='soir', cl='gros', p=(-2.3, -7.6, 1.15), c=(-1.25, -.35, .36), f=100, d=.060, fl=(-1.4, -.6, .4), co=((-.2, -.2, 2.3),), dev=(), s=34, bave=1),
+ n_route=dict(g='Q', l='route', m='nuit', cl='large', p=(1.0, -10.4, 2.6), c=(-.05, .2, .50), f=46, d=.050, fl=(-.4, -.5, .4), co=((0, 0, 2.2),), dev=(), s=35),
+ n_routeg=dict(g='Q', l='route', m='nuit', cl='gros', p=(-2.6, -7.8, 1.5), c=(-1.10, -.3, .40), f=88, d=.055, fl=(-1.3, -.6, .4), co=((0, 0, 2.2),), dev=(), s=35),
+ n_route2=dict(g='Q', l='route', m='nuit', cl='large', p=(-.6, -10.8, 1.5), c=(.1, .2, .85), f=46, d=.050, fl=(0, -.4, .7), co=((0, 0, 2.2),), dev=(), s=37, cap=84, dep=(-3.4, .1)),
+ n_flanc=dict(g='Q', l='bois', m='jour', cl='gros', p=(.7, -7.8, 1.9), c=(.18, -.1, .40), f=86, d=.055, fl=(.1, -.45, .45), co=((0, -.1, 2.4),), dev=((-1.1, -.95, 2.6, 3, .12, .4),), s=38),
+ n_dessus=dict(g='Q', l='bois', m='soir', cl='large', p=(.3, -5.4, 6.6), c=(.05, .1, .2), f=44, d=.050, fl=(0, 0, .4), co=((0, -.1, 2.4),), dev=(), s=39, lac=.35),
+ n_nez=dict(g='Q', l='route', m='nuit', cl='gros', p=(-2.0, -7.8, 1.5), c=(-.85, -.3, .42), f=80, d=.060, fl=(-1.2, -.6, .4), co=((-.2, -.2, 2.3),), dev=(), s=40),
+ n_profil=dict(g='Q', l='bois', m='matin', cl='gros', p=(.2, -8.6, 1.15), c=(1.25, 0, .92), f=98, d=.060, fl=(1.3, -.3, .9), co=((0, 0, 2.6),), dev=((1.1, .9, 2.6, 3, .12, .4),), s=41, dep=(-.2, .1), cap=78),
+ n_queue=dict(g='Q', l='bois', m='jour', cl='moyen', p=(-2.6, -7.2, .85), c=(-1.15, 0, .46), f=86, d=.055, fl=(-1.5, -.2, .35), co=((0, 0, 2.8), (2, 0, 1.6)), dev=((-1.05, -1.0, 2.6, 3, .12, .40),), s=42, cap=82, dep=(-.7, .1)),
+ n_fouille=dict(g='Q', l='bois', m='soir', cl='moyen', p=(2.4, -8.2, 1.35), c=(.45, -.75, .55), f=76, d=.055, fl=(.7, -1.4, .5), co=((0, -.1, 1.9),), dev=((-1.08, .95, 2.6, 3, .12, .4),), s=43, dep=(-.1, .3), cap=46),
+ n_gueule=dict(g='Q', l='bois', m='jour', cl='gros', p=(3.4, -8.2, 1.0), c=(.78, -.62, .86), f=104, d=.060, fl=(1.0, -1.2, .85), co=((0, 0, 2.4),), dev=((-1.1, -.9, 2.6, 3, .12, .4),), s=44, dep=(-.2, .1), cap=58, lace=-.05),
+ n_recule=dict(g='Q', l='bois', m='jour', cl='moyen', p=(1.4, -9.0, 1.2), c=(.1, -.1, .72), f=66, d=.055, fl=(.4, -.5, .7), co=((0, 0, 2.7), (-1.5, .3, 1.8)), dev=((1.06, -.95, 2.6, 3, .12, .4),), s=45, dep=(.5, -.1), cap=74),
+ n_chute=dict(g='Q', l='bois', m='jour', cl='moyen', p=(-.4, -10.2, 1.5), c=(-.10, 0, .62), f=58, d=.055, fl=(-.3, -.4, .6), co=((0, 0, 2.5),), dev=((1.06, -1.0, 2.6, 3, .12, .4),), s=36),
+ n_reveil=dict(g='Q', l='bois', m='matin', cl='moyen', p=(-1.0, -9.6, 1.45), c=(-.30, 0, .62), f=60, d=.055, fl=(-.7, -.4, .6), co=((0, 0, 2.5),), dev=((1.06, -1.0, 2.6, 3, .12, .4),), s=46),
+ n_loin=dict(g='Q', l='bois', m='soir', cl='large', p=(-1.2, -9.6, 1.3), c=(.6, 1.0, .85), f=44, d=.055, fl=(.4, 1.0, .7), co=((-.2, -.6, 2.0), (.5, 1.6, 1.7), (.9, 3.6, 1.6)), dev=((-1.05, -1.0, 2.6, 3, .12, .4),), s=47, cap=166, dep=(-.4, -1.6)))
+PLANS.update(
+ n_renard=dict(g='R', l='bois', m='jour', cl='large', p=(-1.0, -13.6, 1.9), c=(.2, .0, 1.55), f=50, d=.060, fl=(-.6, -.4, 1.6), co=((0, 0, 3.4),), dev=((-1.05, -1.0, 2.6, 3, .12, .4),), s=50, ren=(.1, .1, -62)),
+ n_renardg=dict(g='R', l='bois', m='jour', cl='gros', p=(-3.4, -9.6, 2.3), c=(-1.25, -1.1, 2.52), f=94, d=.070, fl=(-1.4, -1.6, 2.6), co=((0, 0, 3.0),), dev=((1.08, -.9, 2.6, 3, .12, .4),), s=51, ren=(0, .1, -46)))
+PLANS.update(
+ n_approche=dict(g='R', l='bois', m='jour', cl='large', p=(.8, -13.8, 1.6), c=(-.1, .0, 1.62), f=48, d=.060, fl=(.3, -.4, 1.5), co=((0, 0, 3.4), (3, .2, 2.2), (-3, 0, 2.2)), dev=((-1.05, -1.0, 2.6, 3, .12, .4),), s=52, ren=(4.6, .4, -82), vit=1.55),
+ n_face=dict(g='QR', l='bois', m='jour', cl='large', p=(-.6, -13.4, 1.5), c=(.55, .1, 1.45), f=48, d=.060, fl=(-.5, -.3, 1.0), co=((-1.6, 0, 2.4), (2.4, .2, 2.8)), dev=((-1.05, -1.0, 2.6, 3, .12, .4),), s=53, ren=(3.35, .35, -84), dep=(-1.9, -.05), cap=80),
+ n_degout=dict(g='R', l='bois', m='matin', cl='gros', p=(-3.6, -9.4, 1.9), c=(-1.15, -1.1, 2.12), f=88, d=.070, fl=(-1.4, -1.6, 2.1), co=((0, 0, 3.0),), dev=((1.06, -1.0, 2.6, 3, .12, .4),), s=54, ren=(0, .1, -50)),
+ n_renifle=dict(g='QR', l='bois', m='matin', cl='large', p=(-.4, -13.0, 1.7), c=(.75, .1, 1.18), f=50, d=.060, fl=(-.2, -.3, .8), co=((-.3, 0, 2.5), (3.4, .3, 2.6)), dev=((-1.05, -1.0, 2.6, 3, .12, .4),), s=55, ren=(3.05, .75, -86), dx=-.9),
+ n_part=dict(g='QR', l='bois', m='matin', cl='large', p=(-2.2, -12.4, 1.5), c=(.5, .5, 1.18), f=45, d=.060, fl=(-1.0, -.4, .6), co=((-.6, 0, 2.5), (3.0, 1.2, 2.4), (5.5, 2.6, 2)), dev=((-1.05, -1.0, 2.6, 3, .12, .4),), s=56, ren=(2.6, 1.0, 112), vit=1.50, dx=-1.1))
+PLANS.update(
+ n_vient=dict(g='Q', l='bois', m='soir', cl='moyen', p=(1.7, -10.4, .95), c=(.35, 0, .72), f=66, d=.055, fl=(.5, -.9, .75), co=((0, 1.0, 2.0), (.4, -1.2, 2.0), (.9, -3.2, 1.8)), dev=((-1.05, -1.0, 2.6, 3, .12, .4),), s=60, cap=17, dep=(-.55, 3.1)),
+ n_arriere=dict(g='Q', l='bois', m='matin', cl='moyen', p=(6.6, -6.2, 1.25), c=(.85, -.05, .42), f=72, d=.055, fl=(1.2, -.2, .4), co=((.2, -.1, 2.7),), dev=((1.06, -1.0, 2.6, 3, .12, .4),), s=61),
+ n_mouches=dict(g='Q', l='bois', m='matin', cl='moyen', p=(-1.6, -8.4, 1.5), c=(-.55, -.2, .44), f=74, d=.060, fl=(-.8, -.6, .45), co=((0, -.1, 2.4),), dev=((1.06, -1.0, 2.6, 3, .12, .4),), s=62, mouches=5),
+ n_oeil=dict(g='Q', l='bois', m='soir', cl='gros', p=(-2.5, -7.4, 1.35), c=(-1.38, -.35, .40), f=116, d=.065, fl=(-1.5, -.6, .4), co=((-.2, -.2, 2.3),), dev=(), s=34),
+ n_morts=dict(g='Q', l='bois', m='soir', cl='moyen', p=(-.5, -9.4, 2.3), c=(-.15, -.1, .30), f=60, d=.055, fl=(-.6, -.5, .4), co=((0, -.1, 2.4),), dev=((1.05, -1.0, 2.6, 3, .12, .4),), s=33),
+ n_mortn=dict(g='Q', l='bois', m='nuit', cl='moyen', p=(-.5, -9.4, 2.3), c=(-.15, -.1, .30), f=60, d=.055, fl=(-.6, -.5, .4), co=((0, -.1, 2.4),), dev=((1.05, -1.0, 2.6, 3, .12, .4),), s=33))
+PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; ROUTE, BORD = PC['l'] == 'route' and not PLAN.startswith('n_'), PC['l'] == 'bord'; ACT = PC['g']
 NUIT = ROUTE
 
 # ============================================================ GILBERT
@@ -45,7 +81,7 @@ M_QUEUE = matiere_attr('mq', .6, Specular_IOR_Level=.35); grain(M_QUEUE, 60, .5)
 def teinte_queue(o, n=48, m=16):
     u = np.repeat(np.linspace(0, 1, n), m); k = lisse(.26, .40, u + .03 * np.sin(np.tile(np.arange(m), n) * 2.1)); cc = np.array([[.040, .034, .034]]) * (1 - k[:, None]) + np.array([[.62, .40, .36]]) * k[:, None]; at = o.data.color_attributes.new('teinte', 'FLOAT_COLOR', 'POINT'); at.data.foreach_set('color', np.c_[cc, np.ones(len(u))].ravel().astype(np.float32)); return o
 M_NEZ = matiere('nez', (.78, .30, .30), .28, Coat_Weight=.6, Coat_Roughness=.15, Subsurface_Weight=.2, Subsurface_Radius=(.05, .02, .02)); grain(M_NEZ, 95, .3)
-M_LG = matiere('langue2', (.80, .24, .27), .25, Coat_Weight=.5, Coat_Roughness=.1, Subsurface_Weight=.3, Subsurface_Radius=(.05, .02, .02)); M_DT = matiere('dents', (.93, .90, .80), .2, Coat_Weight=.4)
+M_LG = matiere('langue2', (.72, .27, .27), .38, Coat_Weight=.45, Coat_Roughness=.18, Subsurface_Weight=.3, Subsurface_Radius=(.05, .02, .02)); grain(M_LG, 70, .45); M_DT = matiere('dents', (.93, .90, .80), .2, Coat_Weight=.4)
 M_BAVE = matiere('bave', (.93, .97, .98), .04, Coat_Weight=1., Transmission_Weight=.75, IOR=1.33)
 M_OG = m_iris('oeil_g', (.016, .009, .006), (.006, .004, .003), pup=.60, blanc=(.030, .020, .018))
 YE, RE = np.array([.205, -.40, .085]), .078
@@ -74,7 +110,7 @@ def dents(parent, pts, hauteur, sens):   # 25 dents : pointues, crocs devant
     return maille('dents', np.array(V), F, M_DT, parent)
 def arc_dents(y0, y1, w0, w1, z, n=25):
     s = np.linspace(-1, 1, n); a = np.abs(s); t = np.clip(a / .30, 0, 1); x = np.sign(s) * np.where(a < .30, w1 * np.sin(t * np.pi / 2), w1 + (w0 - w1) * ((a - .30) / .70) ** .85); y = np.where(a < .30, y1 + .07 * (1 - np.cos(t * np.pi / 2)), y1 + .07 + (y0 - y1 - .07) * (a - .30) / .70); return np.c_[x, y, np.full(n, z)]
-H_D = np.array([.050 + .012 * (k % 2) + (.062 if k in (9, 15) else 0) - (.014 if 10 <= k <= 14 else 0) for k in range(25)])
+H_D = np.array([(.050 if k in (0, 1, 23, 24) else .058) - .008 * (k % 2) + (.066 if k in (8, 16) else 0) - (.028 if 9 <= k <= 15 else 0) - (.010 if k in (7, 17) else 0) for k in range(25)])
 def tete_gilbert(racine):
     T = vide('tete', racine); V, F = sculpte(f_tete, (-.75, -1.25, -.6), (.75, .7, .65), .024)
     peau = Piece('tete_g', V, F, tc_tete, 62000, long_tete, sens_tete, T, chauve=lambda P: (pres(P, YE) < RE * 1.03) | (P[:, 1] < -1.075), meche=.6)
@@ -164,7 +200,7 @@ class Quad:
     def __init__(s, sp):
         s.sp = sp; s.q = vide('quad'); s.V, F = sculpte(sp['f'], *sp['boite'], sp['pas']); s.C = Piece('corps_q', s.V, F, sp['teinte'], sp['nb'], sp['long'], lambda P: np.c_[P[:, 0] * .4, np.full(len(P), .75), -.50 - .3 * (P[:, 2] < sp['zb'])], s.q, couche=.72, meche=1.15, sale=.35); s.J = []
         for x, y, z, ph, av in sp['hanches']:
-            J = Piece('patte_q', membre((x, y, z), (x, y + (.07 if av else -.10), z * .5), (x, y - .04, sp['zp']), sp['ra'] if av else sp['rr']), FM, sp['tp'], 9000, sp['lp'], (0, .35, -.7), s.q); s.J.append((J, sp['pied'](), x, y, z, ph, av))
+            J = Piece('patte_q', sp['jambe'](V3(x, y, z), V3(x, y - .04, sp['zp']), av) if 'jambe' in sp else membre((x, y, z), (x, y + (.07 if av else -.10), z * .5), (x, y - .04, sp['zp']), sp['ra'] if av else sp['rr']), FM, sp['tp'], 9000, sp['lp'], (0, .35, -.7), s.q); s.J.append((J, sp['pied'](), x, y, z, ph, av))
         s.tete = None
     def pose(s, t, dep, cap, vit, tete_l, bouge_corps=1.):
         sp = s.sp; CY, AP = sp['cycle'], .64; CAP = math.radians(cap); DIR = V3(math.sin(CAP), -math.cos(CAP), 0); q0 = V3(*dep, 0) + DIR * vit * t; ph = t / CY if vit else 0; w = 2 * math.pi * ph; k_ = 1 if vit else 0; sol = float(relief(q0[0], q0[1])); q0 = q0 + V3(0, 0, sol + sp['haut']); PAS = vit * CY
@@ -177,7 +213,7 @@ class Quad:
             if not k_: p = monde((x * .95, y - .03 + (.10 if x > 0 else -.05) * sp['ec'], 0), V3(*dep, 0)); lev = bas = 0
             elif k < AP: p = au_sol(n_); lev = 0; bas = lisse(.80 * AP, AP, k) * .55
             else: u = (k - AP) / (1 - AP); m_ = u * u * (3 - 2 * u); p = au_sol(n_) * (1 - m_) + au_sol(n_ + 1) * m_; lev = math.sin(math.pi * u) ** .9 * sp['lev']; bas = .55 * (1 - u) - .35 * math.sin(math.pi * u) * (1 - u)
-            p = p + V3(0, 0, float(relief(p[0], p[1])) + lev + .03 * bas); e_.location = p; e_.rotation_euler = (bas, 0, CAP); l = p - np.array(s.q.location); lo = V3(l[0] * cq - l[1] * sq, l[0] * sq + l[1] * cq, l[2]) + V3(0, .04, sp['zp']); a = V3(x, y, z); fl = lev * 1.1; mil = (a + lo) / 2 + V3(0, (sp['ec'] * .08 + fl) if av else -(sp['ec'] * .16 + fl), .02); J.pose(membre(a, mil, lo, sp['ra'] if av else sp['rr']))
+            p = p + V3(0, 0, float(relief(p[0], p[1])) + lev + .03 * bas); e_.location = p; e_.rotation_euler = (bas, 0, CAP); l = p - np.array(s.q.location); lo = V3(l[0] * cq - l[1] * sq, l[0] * sq + l[1] * cq, l[2]) + V3(0, .04, sp['zp']); a = V3(x, y, z); fl = lev * 1.1; mil = (a + lo) / 2 + V3(0, (sp['ec'] * .08 + fl) if av else -(sp['ec'] * .16 + fl), .02); J.pose(sp['jambe'](a, lo, av, bas, lev) if 'jambe' in sp else membre(a, mil, lo, sp['ra'] if av else sp['rr']))
         s.monde = lambda p: monde(p, q0 + V3(0, 0, haut)); s.w, s.CAP, s.lac = w, CAP, lac; s.tete_l = tete_l
 def pied_rose(ech):
     def f(): e = vide('pas'); m = main_rose(e, ech); m.location = (0, 0, .045); return e
@@ -227,4 +263,4 @@ class Renard(Quad):
 def cou(p0, p2, p1, ray, arr):   # cou du renard : le repère reste stable quand il baisse la tête
     u = U[:, None]; pc = 2 * p1 - (p0 + p2) / 2; pc = p1; C = (1 - u) ** 2 * p0 + 2 * u * (1 - u) * pc + u * u * p2; T_ = np.gradient(C, axis=0); T_ /= np.linalg.norm(T_, axis=1, keepdims=True); B = np.tile(arr / np.linalg.norm(arr), (NU, 1)); B -= (B * T_).sum(1, keepdims=True) * T_; B /= np.linalg.norm(B, axis=1, keepdims=True) + 1e-9; A = np.cross(T_, B); r = np.interp(U, *ray); r = np.maximum(r * np.sqrt(np.clip(1 - (np.clip(.10 - U, 0, 1) / .10) ** 2, 0, 1)) * np.sqrt(np.clip(1 - (np.clip(U - .9, 0, 1) / .1) ** 2, 0, 1)), .004); a = np.linspace(0, 2 * np.pi, NV, endpoint=False)
     return (C[:, None] + r[:, None, None] * (A[:, None] * np.cos(a)[None, :, None] + B[:, None] * np.sin(a)[None, :, None])).reshape(-1, 3)
-exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gilbert_scene.py')).read())
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gilbert_nature.py' if PLAN.startswith('n_') else 'gilbert_scene.py')).read())

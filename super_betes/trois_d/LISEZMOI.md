@@ -42,3 +42,14 @@ Chaque animal est montré comme dans la séquence du panda Pascal : un vrai repo
 - **Animal** : anatomie, pose et allure de l'espèce réelle.
 - **Finition** (`ep02/montage.py`) : grain, vignettage, caméra portée, flou de mouvement, nom + espèce + lieu.
 - **Ordre de travail** : les animaux d'abord (`plan_milieux.py` + `milieux.sh`), validation, et seulement ensuite l'épisode.
+
+## Règle depuis le 23 décembre 2026 : qualité maximale, réalisme maximal
+
+- Les 48 animaux de la saison 1 sont validés. Kévin reste brun-vert (sauvage), jamais rose.
+- Uniquement des comportements réels de l'animal : pas de gestes humains (saluer, lire, hausser les épaules).
+- `ep02/foret.py` : sous-bois réaliste (écorces sculptées, litière de chêne, d'érable et de hêtre, soleil filtré par la canopée ; `jour`, `matin`, `soir`, `nuit` ; lieu `bois` ou `route`).
+- `ep02/gilbert_nature.py` : plans `n_…` de Gilbert. Le même corps marche, tombe, reste couché, se relève.
+- `ep02/renard.py` : renard refait (coude, poignet, jarret, museau étroit).
+- `QUALITE=max` : poils en volume, plus de rebonds de lumière, débruitage fin.
+- `LEGER=1` : décor réduit, pour contrôler un mouvement en moins d'une minute (`mouv1.sh plan 0-6-90`).
+- `plan_gilbert_n.py` (découpage), `montage_nature.py` (montage), `son_gilbert.py` (son).
