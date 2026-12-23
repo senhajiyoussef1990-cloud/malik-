@@ -1,7 +1,8 @@
 # Dédé le drongo brillant, dans le Kalahari : python dede.py sortie/ plan decor|animal|tout images
 from oiseaux import *
+from nature import *
 import studio
-studio.BR = (.50, .40, .27)
+studio.BR = (.62, .46, .27)
 PLANS = dict(
  perche=dict(cl='moyen', p=(-1.6, -9.0, 2.7), c=(.10, 0, 2.75), f=88, d=.06, fl=(0, -.2, 2.9), s=3),
  gros=dict(cl='gros', p=(-4.6, -5.0, 3.22), c=(-.16, -.35, 3.24), f=150, d=.05, fl=(-.12, -.45, 3.35), s=4),
@@ -23,21 +24,27 @@ DEDE = dict(mat=M_N, f=lambda P: smin(smin(ell(P, (0, .02, 0), (.275, .60, .285)
  hanche=(.10, .10, -.20), tarse=.021, doigts=((-.42, .13), (0, .16), (.42, .13), (math.pi, .13)), m_patte=matiere('patte', (.016, .015, .015), .5), m_griffe=matiere('ongle', (.02, .018, .018), .35), gr=.62)
 # ---------------------------------------------------------------- le Kalahari
 def relief(x, y): return .10 * np.sin(x * .35 + y * .22) + .05 * np.sin(y * .9 - x * .4) + .25 * lisse(8, 40, y) * np.sin(x * .12)
-M_SA = mat_nu(m_mele('sable', (.36, .150, .055), (.50, .235, .095)), .95); grain(M_SA, 9, .35); brume(M_SA)
+M_SA = mat_nu(m_mele('sable', (.185, .090, .040), (.30, .165, .080)), .95); grain(M_SA, 9, .35); brume(M_SA)
 GN = 200; GX = np.linspace(-60, 60, GN); GY = np.concatenate([np.linspace(-14, 12, 130), np.linspace(12.5, 110, 70)]); X, Y = np.meshgrid(GX, GY, indexing='ij'); maille('sol', np.c_[X.ravel(), Y.ravel(), relief(X, Y).ravel()], [(i * GN + j, (i + 1) * GN + j, (i + 1) * GN + j + 1, i * GN + j + 1) for i in range(GN - 1) for j in range(GN - 1)], M_SA)
 M_HER = matiere_attr('herbe', .6); brume(M_HER); n = 60000; tx, ty = (D.random(900) - .5) * 60, -3 + 45 * D.random(900) ** 1.2; k = D.integers(900, size=n); x = tx[k] + D.normal(size=n) * .22; y = ty[k] + D.normal(size=n) * .22; L = (.5 + .9 * D.random(900))[k] * (.5 + .6 * D.random(n)); a = np.arctan2(y - ty[k], x - tx[k]) + D.normal(size=n) * .5; b = L * (.25 + .5 * D.random(n)); t = np.linspace(0, 1, 4)
 q = np.stack([x[:, None] + np.cos(a)[:, None] * b[:, None] * t ** 1.7, y[:, None] + np.sin(a)[:, None] * b[:, None] * t ** 1.7, relief(x, y)[:, None] + L[:, None] * t * (1 - .12 * t)], -1); h = bpy.data.hair_curves.new('herbe'); h.add_curves([4] * n); h.position_data.foreach_set('vector', q.ravel().astype(np.float32)); h.points.foreach_set('radius', np.tile(.011 * (1 - .85 * t), n).astype(np.float32)); r_ = D.random((n, 1)); ch = np.array([.42, .30, .12]) * (1 - r_) + np.array([.62, .50, .25]) * r_; at = h.attributes.new('teinte', 'FLOAT_COLOR', 'CURVE'); at.data.foreach_set('color', np.c_[ch, np.ones(n)].ravel().astype(np.float32)); h.materials.append(M_HER); col.objects.link(bpy.data.objects.new('herbe', h))
 M_EC = mat_nu(m_mele('ecorce', (.13, .095, .070), (.33, .275, .22)), .9); grain(M_EC, 14, .7); M_EL = mat_nu(m_mele('ecorce_loin', (.09, .06, .04), (.18, .13, .09)), .9); brume(M_EL); M_AC = [matiere(f'ac{i}', c, .6) for i, c in enumerate(((.10, .13, .035), (.17, .18, .055), (.25, .21, .07)))]; [brume(m) for m in M_AC]; MAC = feuilles(M_AC, .30)
 def branche(P, r0, r1, mat=None, n=60, bos=.10): V = tuyau(P, ([0, .5, 1], [r0, (r0 + r1) / 2 * 1.05, r1]), n, 18); C = np.repeat(bezier(P, n), 18, 0); d = V - C; V = C + d * (1 + bos * bruit(V, 3.2, r0 * 50) + .7 * bos * bruit(V, 9, 2))[:, None]; return maille('branche', V, f_tuyau(n, 18), mat or M_EC)
 brs = branche if PLAN != "suri" else (lambda *a, **k: None); DZ = 6 if PLAN == 'suri' else 0; PB = [(-3.4, .5, 1.55), (-1.9, .22, 2.02), (-.7, .02, 2.20), (.5, 0, 2.26), (1.6, .16, 2.42), (2.7, .4, 2.85)]; PB = [(x, y + 60 * (DZ > 0), z) for x, y, z in PB]; brs(PB, .15, .055); brs([(-1.9, .22, 2.02), (-2.2, .5, 2.7), (-2.1, .8, 3.4), (-2.4, 1.0, 4.0)], .075, .02); brs([(1.6, .16, 2.42), (2.1, -.2, 2.35), (2.8, -.35, 2.5)], .045, .012); brs([(-3.4, .5, 1.55), (-4.2, .7, .8), (-4.6, .8, -.3)], .20, .30); brs([(2.0, .24, 2.55), (2.1, .5, 3.1), (2.5, .7, 3.5)], .035, .010)
-for i in range(15):   # acacias au loin
-    y = 26 + 60 * D.random(); x = (D.random() - .5) * (30 + y * 1.3); H = 6 + 5 * D.random(); z0 = float(relief(x, y)); branche([(x, y, z0 - .3), (x + .4, y, z0 + H * .5), (x + D.normal() * .8, y, z0 + H)], .5, .22, M_EL, 14, .1)
-    for k in range(420): a = D.random() * 6.28; q_ = D.random() ** .5 * H * .75; inst(MAC[D.integers(3)], (x + q_ * math.cos(a), y + q_ * math.sin(a), z0 + H * (1.0 + .28 * D.random() - .14 * (q_ / H) ** 2)), D.random(3) * 6.28, .7 + .6 * D.random())
-ciel((.80, .70, .56), (.22, .45, .86), .95); lampe((-5, -5, 8), (0, 0, 2.6), 2.2, 640, (1, .93, .80)); lampe((4.5, 4.5, 7), (0, 0, 2.8), 1.6, 1300, (1, .84, .60)); lampe((-4, 4, 5), (0, 0, 2.8), 1.8, 420, (.80, .90, 1))
-for i in range(260): o_ = bosse('caillou', (.03 + .05 * D.random(),) * 3, M_EC, None, (D.normal() * 2.5, -5 + 2.2 * D.normal(), .0)); o_.scale = (1, .8, .55); o_.location[2] = float(relief(np.array(o_.location[0]), np.array(o_.location[1]))) + .005
+rq = np.random.default_rng(9); M_VG = m_vegetal('vg')
+if PLAN == 'suri':   # brindilles et herbes sèches autour d'eux
+    n = 1500; x = rq.normal(size=n) * 3; y = -5.6 + rq.normal(size=n) * 1.5; g = np.hypot(x, y + 5.1) > 0; x, y = x[g], y[g]; herbes(x, y, relief(x, y) + .004, .05 + .16 * rq.random(len(x)), [(.40, .30, .16), (.24, .16, .09)], M_HER, rq, .006, 3.5, 'paille'); k = rq.integers(26, size=5200); cx, cy = rq.normal(size=26) * 3.2, -5.2 + rq.normal(size=26) * 1.7; ok = (np.abs(cx) > 1.35) & (cy > -8); x = cx[k] + rq.normal(size=5200) * .11; y = cy[k] + rq.normal(size=5200) * .11; x, y = x[ok[k]], y[ok[k]]; herbes(x, y, relief(x, y), .18 + .38 * rq.random(len(x)), [(.46, .32, .13), (.62, .48, .24)], M_HER, rq, .007)
+TA = [(.13, .17, .045), (.20, .23, .07), (.30, .27, .09), (.10, .12, .04)]; RA = [rameau(M_VG, rq, TA, 22, 1., (.15, .040), (.28, .22, .16), .15, 1.05) for _ in range(5)]
+for x, y, H, R in ((-4.6, 11, 5.4, 3.0), (4.4, 13, 6.2, 3.4), (.4, 19, 6.6, 3.6), (-9.5, 18, 7.0, 4.0), (9.8, 21, 7.4, 4.2), (-4.5, 30, 7.5, 4.4), (5.5, 34, 8, 4.8), (-15, 34, 8, 4.8), (17, 38, 8.5, 5), (0, 48, 8.5, 5.5), (-10, 52, 9, 5.5), (12, 56, 9, 5.5)): arbre(x, y, float(relief(np.array(x), np.array(y))), H, R, RA, M_EL, rq, 620 if y < 25 else 300, .26, .17, 0, 8, .95 if y < 25 else 1.4)
+if PLAN == 'gros':   # le gros plan regarde vers la droite : arbres et buissons dans cet axe
+    for x, y, H, R in ((7.4, 9.2, 4.6, 2.4), (10.4, 9.6, 5.0, 2.6), (10.6, 14.0, 5.4, 2.8), (15.5, 15.5, 6.0, 3.2), (15, 19.5, 6.4, 3.4)): arbre(x, y, float(relief(np.array(x), np.array(y))), H, R, RA, M_EL, rq, 420, .42, .15, 0, 8, .9)
+for i in range(34): y = 6 + 38 * rq.random() ** 1.3; x = (rq.random() - .5) * (9 + y * 1.1); buisson(x, y, float(relief(np.array(x), np.array(y))), .8 + .7 * rq.random(), .7 + .9 * rq.random(), RA, rq, 46, .62, M_EL)
+n = 26000; k = rq.integers(520, size=n); cx, cy = (rq.random(520) - .5) * 15, 1.2 + 15 * rq.random(520) ** 1.4; x = cx[k] + rq.normal(size=n) * .16; y = cy[k] + rq.normal(size=n) * .16; herbes(x, y, relief(x, y), (.9 + 1.1 * rq.random(520))[k] * (.5 + .6 * rq.random(n)), [(.46, .32, .13), (.66, .52, .26), (.52, .42, .20)], M_HER, rq, .012)
+ciel((.92, .72, .48), (.42, .60, .86), .85); lampe((-5, -5, 8), (0, 0, 2.6), 2.2, 640, (1, .93, .80)); lampe((4.5, 5.5, 5.6), (0, 0, 2.8), 1.4, 2000, (1, .76, .46)); lampe((-4, 4, 5), (0, 0, 2.8), 1.8, 420, (.80, .90, 1))
+for i in range(70): o_ = bosse('caillou', (.012 + .03 * D.random() ** 2,) * 3, M_EC, None, (D.normal() * 2.5, -5 + 2.2 * D.normal(), .0)); o_.scale = (1, .8, .55); o_.location[2] = float(relief(np.array(o_.location[0]), np.array(o_.location[1]))) + .005
 if PLAN == 'suri':
-    for p_, c_ in (((-5, -10, 7), (1, .92, .78)), ((4.5, -1, 6), (1, .84, .60)), ((-4, -1, 4), (.8, .9, 1))): lampe(p_, (0, -5, 1), 2., 700, c_)
-camera(PC, (5, 75))
+    for p_, c_ in (((-5, -10, 7), (1, .92, .78)), ((4.5, -1, 6), (1, .84, .60)), ((-4, -1, 4), (.8, .9, 1))): lampe(p_, (0, -5, 1), 2., 420, c_)
+camera(PC, (4, 62)); cadre(RA, rq, PC['f'], dict(perche=[(-1.1, -1.0, 5), (1.12, .9, 4)], gros=[(1.1, -1.05, 4)], cri=[(-1.12, .95, 5), (1.1, -1.1, 4)], vol=[(-1.1, -1.05, 6)], suri=[(1.1, -1.02, 6), (-1.12, .98, 3)])[PLAN], .60)
 # ---------------------------------------------------------------- acteurs et jeu
 AVANT = set(o.name for o in bpy.data.objects); exec('from suricate import *\nSU = [Suricate(1.), Suricate(.90)]') if PLAN == 'suri' else exec('O_ = Oiseau(DEDE)'); ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
 qx = lambda a: Matrix.Rotation(a, 3, 'X').to_quaternion(); qy = lambda a: Matrix.Rotation(a, 3, 'Y').to_quaternion(); qzz = lambda a: Matrix.Rotation(a, 3, 'Z').to_quaternion()

@@ -1,7 +1,8 @@
 # Vanessa la luciole Photuris, un mâle, l'araignée : python vanessa.py sortie/ plan mode images  (prairie, la nuit)
 from oiseaux import *
+from nature import *
 import studio
-studio.BR = (.012, .028, .045)
+studio.BR = (.020, .045, .070)
 PLANS = dict(
  pose=dict(cl='moyen', p=(-2.0, -7.9, 4.6), c=(.0, 0, 2.28), f=96, d=.05, fl=(-.05, -.3, 2.45), s=3),
  gros=dict(cl='gros', p=(-3.3, -4.9, 3.35), c=(-.42, -.28, 2.38), f=125, d=.04, fl=(-.45, -.45, 2.4), s=4),
@@ -26,7 +27,7 @@ class Luciole:
             V, C = [], []
             for i in range(n):
                 t = i / (n - 1); w = .205 * (np.clip(1 - np.clip((t - .72) / .28, 0, 1) ** 2.2, 0, 1) ** .5) * (.86 + .30 * math.sin(math.pi * min(1, t * .9 + .05))) + .002
-                for j in range(m): u = j / (m - 1); x = c * w * u; h = .125 * (1 - (u * .96) ** 2.6) * (.75 + .35 * math.sin(math.pi * min(1, t + .12))) - .02 * t; V.append((x, 1.12 * t, h + .006 * math.cos(u * 21) * (1 - u)))
+                for j in range(m): u = j / (m - 1); x = c * w * u; h = .125 * (1 - (u * .96) ** 2.6) * (.75 + .35 * math.sin(math.pi * min(1, t + .12))) - .02 * t; h = h * (.62 + .38 * min(1, t / .16) ** .7) - .050 * u ** 3; V.append((x, 1.12 * t - .11 * (1 - t) ** 3, h + .006 * math.cos(u * 21) * (1 - u)))
             V = fz(V); t = np.repeat(np.linspace(0, 1, n), m); u = np.tile(np.linspace(0, 1, m), n); co = T1(BRUN, len(V)) * (1 + .25 * np.cos(u * 21))[:, None]; b = np.maximum(lisse(.88, .95, u), lisse(.10, .03, u)); st = lisse(.05, .02, np.abs(u - (.62 - .32 * t))) * lisse(.02, .1, t) * lisse(.78, .62, t); co = mx(co, T1(CREM, len(V)), np.maximum(b * .9, st * .75)); e = vide('elytre', r); e.location = (0, -.24, .055); o = peau('elytre', V, [(i * m + j, i * m + j + 1, (i + 1) * m + j + 1, (i + 1) * m + j) for i in range(n - 1) for j in range(m - 1)], co, e); o.modifiers.new('e', 'SOLIDIFY').thickness = .014; s.E.append((e, c))
         n_ = 3200; u = D.random(n_); t = D.random(n_)   # fin duvet doré
         # bouclier
@@ -92,9 +93,14 @@ def sol(x, y): i = int(np.argmin(np.abs(CF[:, 0] - x))); u = np.clip(y / wf[i], 
 for i in range(70):
     x = -2.4 + 4.6 * D.random(); y = (D.random() - .5) * 1.0
     if abs(x) > .95: k = .012 + .032 * D.random() ** 2; bosse('goutte', (k, k, k * .8), M_RO, None, sol(x, y) + V3(0, 0, k * .5))
+rq = np.random.default_rng(9); M_VG = m_vegetal('vg', .4, .3); TA = [(.05, .13, .03), (.09, .19, .045), (.13, .20, .06)]; RA = [rameau(M_VG, rq, TA, 13, 1., (.26, .075), (.10, .12, .04), .25, .95) for _ in range(4)]
+for i in range(70): y = 3 + 9 * rq.random(); buisson((rq.random() - .5) * (5 + y), y, -.6 + 1.8 * rq.random(), .55, .7, RA, rq, 12, .75)
+for i in range(46):   # épis de graminées et ombelles
+    x, y = (rq.random() - .5) * 11, 2.4 + 8 * rq.random(); H = 2.6 + 2.6 * rq.random(); a = rq.normal() * .5; P = [(x, y, -1), (x + .1 * a, y, H * .6), (x + a, y, H)]; o = maille('tige_e', tuyau(P, ([0, 1], [.020, .010]), 24, 6), f_tuyau(24, 6), M_HB[1]); nb = 26
+    for k in range(nb): f = k / nb; q = V3(x + a, y, H) + V3(a * .12, 0, -.05) * f * 4 * .3 + V3(rq.normal() * .035, rq.normal() * .035, .60 * f - .1); bosse('grain', (.020, .020, .050), M_HB[3], None, tuple(q), (rq.normal() * .5, rq.normal() * .5, 0))
 M_LL = matiere('loin', (0, 0, 0), .5); b_ = M_LL.node_tree.nodes['Principled BSDF']; b_.inputs['Emission Color'].default_value = (.60, 1, .15, 1); b_.inputs['Emission Strength'].default_value = 14
 for i in range(34): y = 3.5 + 12 * D.random(); bosse('loin', (.030,) * 3, M_LL, None, ((D.random() - .5) * (5 + y), y, .6 + 4.6 * D.random()))
-ciel((.006, .016, .024), (.030, .060, .115), .9); lampe((-3.5, 4.5, 7.5), (0, 0, 2.4), 1.3, 900, (.55, .74, 1)); lampe((-4.5, -5, 6), (0, 0, 2.4), 2.4, 170, (.62, .78, 1)); lampe((5, 2, 4), (0, 0, 2.4), 1.8, 210, (.45, .68, 1)); lampe((-1.5, -4.5, 6), (-.8, 0, 2.5), 1.6, 420 if PLAN == 'araignee' else 120, (.75, .86, 1)); camera(PC, (1.5, 13))
+ciel((.006, .016, .024), (.030, .060, .115), .9); lampe((-3.5, 4.5, 7.5), (0, 0, 2.4), 1.3, 900, (.55, .74, 1)); lampe((-4.5, -5, 6), (0, 0, 2.4), 2.4, 170, (.62, .78, 1)); lampe((5, 2, 4), (0, 0, 2.4), 1.8, 210, (.45, .68, 1)); lampe((-1.5, -4.5, 6), (-.8, 0, 2.5), 1.6, 420 if PLAN == 'araignee' else 120, (.75, .86, 1)); camera(PC, (1.4, 12)); cadre(RA, rq, PC['f'], dict(pose=[(-1.1, -1.05, 4), (1.12, .95, 3)], gros=[(1.12, -1.1, 3)], vol=[(1.1, -1.05, 5)], araignee=[(-1.12, .98, 4)])[PLAN], .55)
 # ---------------------------------------------------------------- jeu
 AVANT = set(o.name for o in bpy.data.objects); L_ = Luciole(); A_ = Araignee() if PLAN == 'araignee' else None; ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
 qx = lambda a: Matrix.Rotation(a, 3, 'X').to_quaternion(); qy = lambda a: Matrix.Rotation(a, 3, 'Y').to_quaternion(); qzz = lambda a: Matrix.Rotation(a, 3, 'Z').to_quaternion()

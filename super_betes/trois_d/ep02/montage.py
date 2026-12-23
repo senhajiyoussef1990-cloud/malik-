@@ -68,7 +68,7 @@ for ns in SEULS:
     v_ = np.clip((fond[..., 1] - np.maximum(fond[..., 2], fond[..., 0] * .9)) / 14, 0, 1).astype(np.float32); vert = cv2.GaussianBlur(v_, (0, 0), w * .006)   # seul le feuillage bouge, pas la clôture
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); haut = np.clip(1.1 - yy / h, .15, 1); vu = {}
     for i in range(0, n, PAS):
-        t = (i0 + i) / FPS; tv = t * (3.5 if op.get('accel') else 1); k = i / max(1, n - 1); a = num(i); su = num(i + 1); gain, cb, fb, cr = lumiere(ma, mb, k); m = np.zeros((h, w), np.float32)
+        t = (i0 + i) / FPS; tv = t * (3.5 if op.get('accel') else 1); k = i / max(1, n - 1); a = num(i); su = num(i + 1); gain, cb, fb, cr = lumiere(ma, mb, k) if not op.get('propre') else (np.array(op['propre'], np.float32), np.zeros(3, np.float32), 0., np.zeros(3, np.float32)); m = np.zeros((h, w), np.float32)
         if a not in vu or su != vu[a][0]:
             z, X0, Y0 = animal(a)
             if su != a: zh, zw = z.shape[:2]; z = file_mouvement(pose_sur(fond, (z, X0, Y0)), pose_sur(fond, animal(su)))[Y0:Y0 + zh, X0:X0 + zw]
@@ -87,9 +87,9 @@ for ns in SEULS:
         o = int(tv * 26) % (W * 2); im = im + (cb - im) * nuage[:, o:o + W, None] * bande * (.09 if gros else .15) * fb
         if 'nuage' in op: p_ = A @ np.array([op['nuage'][0] * w, op['nuage'][1] * h, 1]); im = fumee(im, p_[0] / W, p_[1] / H_, t, lis(0, 1.2, t - op.get('t0', t0)) * (.6 if op.get('leger') else 1), .55 * ec / 1.6)
         if op.get('mouches'): im = mouches(im, .52, .46, t)
-        if not op.get('pluie'): o = int((ns * 233) % (W * .9)) if not op.get('accel') else int(W * .9 * (1 - k)); im = im + (RAYS[:, o:o + W] * (.75 + .25 * np.sin(t * .6 + XX / 260)))[..., None] * cr * (.5 if gros else 1)
+        if not op.get('pluie') and not op.get('propre'): o = int((ns * 233) % (W * .9)) if not op.get('accel') else int(W * .9 * (1 - k)); im = im + (RAYS[:, o:o + W] * (.75 + .25 * np.sin(t * .6 + XX / 260)))[..., None] * cr * (.5 if gros else 1)
         cal = np.zeros((H_ // 2, W // 2), np.float32)
-        for j in range(0 if op.get('pluie') else NB): px, py = (PX[j] + 22 * t * PZ[j] + 30 * np.sin(t * .7 + PV[j, 0])) % W, (PY[j] + 9 * t + 26 * np.sin(t * .5 + PV[j, 1])) % H_; cv2.circle(cal, (int(px / 2 * 16), int(py / 2 * 16)), int(PZ[j] * 1.6 * 16), .30 / PZ[j] * (.6 + .4 * np.sin(t * 2 + j)), -1, cv2.LINE_AA, 4)
+        for j in range(0 if op.get('pluie') or op.get('propre') else NB): px, py = (PX[j] + 22 * t * PZ[j] + 30 * np.sin(t * .7 + PV[j, 0])) % W, (PY[j] + 9 * t + 26 * np.sin(t * .5 + PV[j, 1])) % H_; cv2.circle(cal, (int(px / 2 * 16), int(py / 2 * 16)), int(PZ[j] * 1.6 * 16), .30 / PZ[j] * (.6 + .4 * np.sin(t * 2 + j)), -1, cv2.LINE_AA, 4)
         im = im + cv2.resize(cv2.GaussianBlur(cal, (0, 0), 1.3), (W, H_))[..., None] * np.array([150, 215, 235], np.float32)
         x = np.clip(im / 255, 0, 1); x = x + .12 * (x - .5) * (1 - np.abs(2 * x - 1)); x = x * gain
         if ma == mb == 'nuit': x = x * np.array([1.20, 1.36, 1.42], np.float32) if op.get('pluie') else x * np.array([1.12, 1.22, 1.25], np.float32)   # nuit lisible

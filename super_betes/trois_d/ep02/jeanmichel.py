@@ -1,5 +1,6 @@
 # Jean-Michel le coucou gris, la rousserolle, le nid et le poussin géant : python jeanmichel.py sortie/ plan mode images
 from oiseaux import *
+from nature import *
 import studio
 studio.BR = (.42, .50, .36)
 PLANS = dict(
@@ -52,7 +53,9 @@ def roseau(x, y, H, r=.022, nf=5, pen=0):
     if H > 3.6 and D.random() < .5: n = 500; t = D.random(n); a = D.random(n) * 6.28; q = h + np.c_[np.cos(a) * .06 * (1 - t), np.sin(a) * .06 * (1 - t), t * .45]; e = q + np.c_[np.cos(a) * .10, np.sin(a) * .10, .10 + .05 * D.random(n)] * (1.1 - t)[:, None]; hh = bpy.data.hair_curves.new('plumeau'); hh.add_curves([2] * n); hh.position_data.foreach_set('vector', np.stack([q, e], 1).ravel().astype(np.float32)); hh.points.foreach_set('radius', np.tile([.006, .002], n).astype(np.float32)); at = hh.attributes.new('teinte', 'FLOAT_COLOR', 'CURVE'); at.data.foreach_set('color', np.tile([.26, .17, .11, 1], n).astype(np.float32)); hh.materials.append(M_TI); col.objects.link(bpy.data.objects.new('plumeau', hh))
 for i in range(150): y = 2.2 + 13 * D.random() ** 1.4; roseau((D.random() - .5) * (7 + y * 1.0), y, 3.2 + 2.2 * D.random(), nf=4, pen=.5 * D.normal())
 EAU = matiere('eau', (.02, .035, .03), .08, Specular_IOR_Level=.6); brume(EAU); maille('eau', np.array([(-60, -14, 0), (60, -14, 0), (60, 80, 0), (-60, 80, 0)], float), [(0, 1, 2, 3)], EAU)
-for i in range(700): y = 17 + 9 * D.random(); inst(MF[D.integers(4)], ((D.random() - .5) * 34, y, 1 + 9 * D.random()), D.random(3) * 6.28, 1.6 + 1.2 * D.random())
+rq = np.random.default_rng(9); M_VG = m_vegetal('vg'); TA = [(.10, .19, .035), (.17, .27, .06), (.26, .32, .09), (.07, .13, .03)]; RM = [rameau(M_VG, rq, TA, 20, 1., (.26, .034), (.22, .19, .10), .35, .75) for _ in range(5)]; M_EL = mat_nu(m_mele('ecorce_l', (.06, .05, .035), (.15, .13, .09)), .9); brume(M_EL)
+for x, y, H, R in ((-6.5, 15, 7.5, 3.6), (0.5, 18, 8.5, 4.0), (7.2, 16, 8, 3.8), (-12, 21, 9, 4.6), (13, 22, 9.5, 4.8), (-4, 25, 9.5, 4.6), (5, 27, 10, 5)): arbre(x, y, 0, H, R, RM, M_EL, rq, 460, .55, .26, .55, 9, 1.35)
+for i in range(16): y = 12 + 9 * rq.random(); buisson((rq.random() - .5) * 26, y, 0, 1.3 + rq.random(), 1.4 + 1.6 * rq.random(), RM, rq, 60, .95)
 if not NID:
     PB = [(-3.4, .5, 1.75), (-1.9, .22, 2.08), (-.7, .02, 2.20), (.5, 0, 2.26), (1.6, .16, 2.44), (2.7, .4, 2.95)]
     def branche(P, r0, r1, n=60): V = tuyau(P, ([0, .5, 1], [r0, (r0 + r1) / 2 * 1.05, r1]), n, 18); C = np.repeat(bezier(P, n), 18, 0); d = V - C; V = C + d * (1 + .12 * bruit(V, 3.2, r0 * 50) + .08 * bruit(V, 9, 2))[:, None]; return maille('branche', V, f_tuyau(n, 18), M_EC)
@@ -60,14 +63,14 @@ if not NID:
     for R_ in RA[1:]: branche(R_, .055, .014, 30)
     for R_ in RA:
         C = bezier(R_, 60)
-        for j in range(60):
-            q = C[D.integers(10, 60)]; a = D.random() * 6.28
-            if abs(q[0]) > 1.05 and q[0] > -2.2 or q[0] < -1.9: inst(MF[D.integers(3)], q + D.normal(size=3) * .05, (D.normal() * .6, D.normal() * .6 + .3, a), .26 + .20 * D.random())
+        for j in range(17):
+            q = C[D.integers(12, 60)]
+            if (q[0] > 1.05 or q[0] < -1.9): a = D.random() * 6.28; pose_r(RM[D.integers(5)], tuple(q), (math.cos(a), math.sin(a) * .7, .25 + .5 * D.random()), .42 + .25 * D.random(), D)
 else:   # coupe tressée accrochée à trois tiges
     for x, y in ((-.42, .10), (.44, .16), (.05, .46), (-1.35, .8), (1.3, .5), (1.75, 1.0), (-1.9, 1.2)): roseau(x, y, 4.2 + .6 * D.random(), .030, 4, .10 * D.normal())
     n = 5200; a = D.random(n) * 6.28; z = D.random(n) ** .8; r = .27 + .19 * z ** .55 + .055 * D.normal(size=n) * .7; t = np.linspace(-1, 1, 6); L = .35 + .55 * D.random(n); inc = D.normal(size=n) * .22; w = a[:, None] + L[:, None] * t; rr = r[:, None] + .018 * np.sin(w * 7 + a[:, None] * 9); q = np.stack([rr * np.cos(w), rr * np.sin(w), 1.62 + .50 * z[:, None] + inc[:, None] * .16 * t + .02 * np.sin(5 * w)], -1); h = bpy.data.hair_curves.new('nid'); h.add_curves([6] * n); h.position_data.foreach_set('vector', q.ravel().astype(np.float32)); h.points.foreach_set('radius', np.tile(.0085 * np.array([.4, 1, 1, 1, 1, .4]), n).astype(np.float32)); c = A3(.40, .29, .15) * (.5 + .9 * D.random((n, 1))) + A3(.02, .03, 0) * D.random((n, 1)); at = h.attributes.new('teinte', 'FLOAT_COLOR', 'CURVE'); at.data.foreach_set('color', np.c_[c, np.ones(n)].ravel().astype(np.float32)); h.materials.append(M_TI); col.objects.link(bpy.data.objects.new('nid', h)); bosse('fond', (.40, .40, .30), matiere('fond', (.10, .07, .04), .9), None, (0, 0, 1.86))
 if NID: POS_R = V3(-1.02, -.44, 2.95); PT = [(-2.6, -.3, 2.86), (-1.6, -.42, 2.73), (-1.02, -.44, 2.73), (-.82, -.44, 2.69)]; CT = bezier(PT, 200); PR_ = lambda dx: CT[np.argmin(np.abs(CT[:, 0] - POS_R[0] - dx))] + V3(0, 0, .030); o = maille('tige_c', tuyau(PT, ([0, 1], [.028, .022]), 40, 10), f_tuyau(40, 10), M_TI); couleurs(o, np.tile(A3(.30, .28, .09), (400, 1)))
-ciel((.42, .52, .30), (.70, .84, .95), .95); lampe((-5, -5, 8), (0, 0, 2.6), 2.2, 760, (1, .95, .84)); lampe((4.5, 4.5, 7), (0, 0, 2.8), 1.6, 1200, (1, .90, .70)); lampe((-4, 4, 5), (0, 0, 2.8), 1.8, 420, (.80, .92, 1)); camera(PC, (2.5, 24))
+ciel((.42, .52, .30), (.70, .84, .95), .95); lampe((-5, -5, 8), (0, 0, 2.6), 2.2, 760, (1, .95, .84)); lampe((4.5, 4.5, 7), (0, 0, 2.8), 1.6, 1200, (1, .90, .70)); lampe((-4, 4, 5), (0, 0, 2.8), 1.8, 420, (.80, .92, 1)); camera(PC, (2.0, 26)); cadre(RM, rq, PC['f'], dict(perche=[(-1.1, -1.0, 5), (1.12, -.95, 4)], gros=[(-1.12, -1.05, 4)], vol=[(1.1, -1.05, 6)], nid=[(1.12, .95, 4), (-1.1, -1.05, 6)])[PLAN], .55)
 # ---------------------------------------------------------------- jeu
 AVANT = set(o.name for o in bpy.data.objects)
 if NID:

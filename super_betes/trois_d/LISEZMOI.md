@@ -33,3 +33,12 @@ Règle : on valide chaque animal sur une planche avant de calculer un épisode. 
 - `jeanmichel.py` : coucou gris, jeune coucou, rousserolle. `mireille.py` : pieuvre mimétique (rascasse, sole, serpent) et demoiselle.
 - `bash essai.sh plan:image …` (brouillon, `SC=script.py`), `bash fiche.sh script.py planche.png plan:image x4` (planche propre), `bash mouv.sh` (essai de mouvement).
 - `plan_gilbert.py`, `montage.py`, `lance.sh` : séquence complète de Gilbert, à reprendre après validation. Les plans assis datent de la première version et doivent être revus.
+
+## Règle de style, valable pour TOUS les épisodes
+
+Chaque animal est montré comme dans la séquence du panda Pascal : un vrai reportage dans son milieu naturel.
+
+- **Milieu** (`ep02/nature.py`, à réutiliser partout) : plusieurs profondeurs de végétation (`rameau`, `fronde`, `arbre`, `buisson`, `fougere`, `herbes`), feuilles traversées par la lumière (`m_vegetal`), brume légère, premier plan flou (`cadre`). Jamais de fond vide.
+- **Animal** : anatomie, pose et allure de l'espèce réelle.
+- **Finition** (`ep02/montage.py`) : grain, vignettage, caméra portée, flou de mouvement, nom + espèce + lieu.
+- **Ordre de travail** : les animaux d'abord (`plan_milieux.py` + `milieux.sh`), validation, et seulement ensuite l'épisode.

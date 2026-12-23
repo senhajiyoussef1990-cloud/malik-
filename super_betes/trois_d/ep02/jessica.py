@@ -1,7 +1,8 @@
 # Jessica la mante orchidée (Hymenopus coronatus) et l'abeille : python jessica.py sortie/ plan mode images
 from oiseaux import *
+from nature import *
 import studio
-studio.BR = (.10, .20, .085)
+studio.BR = (.20, .31, .17)
 PLANS = dict(
  pose=dict(cl='moyen', p=(-1.5, -9.0, 2.75), c=(.10, 0, 2.42), f=86, d=.05, fl=(0, -.3, 2.6), s=3),
  gros=dict(cl='gros', p=(-2.6, -6.2, 3.35), c=(-.50, -.50, 2.98), f=135, d=.045, fl=(-.55, -.6, 3.0), s=4),
@@ -97,12 +98,18 @@ def fleur(p, ax, k, rz=0):
 PB = [(-3.2, .5, 1.55), (-1.7, .16, 1.92), (-.6, .02, 2.05), (.5, .0, 2.10), (1.6, .2, 2.30), (3.0, .6, 2.9)]; V = tuyau(PB, ([0, .5, 1], [.13, .095, .07]), 80, 18); C = np.repeat(bezier(PB, 80), 18, 0); d = V - C; maille('branche', C + d * (1 + .14 * bruit(V, 4, 3) + .10 * bruit(V, 11, 2))[:, None], f_tuyau(80, 18), M_EC); Cb = bezier(PB, 400)
 TGE = [(1.35, .16, 2.2), (1.55, .1, 3.0), (1.25, .0, 3.75), (.55, -.05, 4.05)]; tube('hampe', TGE, .028, M_TG, None)
 for p, ax, k, rz in (((1.62, -.10, 2.95), (-.2, -1, .1), .58, .2), ((1.35, -.12, 3.62), (-.35, -1, .0), .52, -.2), ((.80, -.12, 4.00), (-.3, -1, -.2), .42, .3), ((2.15, .35, 3.45), (.4, -1, .1), .5, .5), ((-1.95, .10, 2.35), (.3, -1, .2), .48, -.3)): fleur(V3(*p), ax, k, rz)
-for i in range(26):   # mousse et petites feuilles sur la branche
-    x = -2.6 + 5.2 * D.random()
-    if abs(x) > 1.25: q = Cb[np.argmin(np.abs(Cb[:, 0] - x))]; inst(MF[D.integers(3)], q + V3(0, .02, .05), (D.normal() * .6 + .3, D.normal() * .5, D.random() * 6.28), .38 + .35 * D.random())
+PEND = []
 n = 9000; i_ = D.integers(400, size=n); a = np.pi * D.random(n); rb = np.interp(i_ / 400, [0, .5, 1], [.13, .095, .07]); pm = bruit(np.c_[Cb[i_, 0], a, a * 0], 2.2, 4) > .05; p = Cb[i_] + np.c_[np.zeros(n), np.cos(a) * rb, np.sin(a) * rb]; e = p + np.c_[D.normal(size=n) * .02, np.cos(a) * .05, np.sin(a) * .06 + .01]; p, e = p[pm], e[pm]; n = len(p); h = bpy.data.hair_curves.new('mousse'); h.add_curves([2] * n); h.position_data.foreach_set('vector', np.stack([p, e], 1).ravel().astype(np.float32)); h.points.foreach_set('radius', np.tile([.007, .003], n).astype(np.float32)); M_MO = matiere('mousse', (.10, .17, .03), .8); h.materials.append(M_MO); col.objects.link(bpy.data.objects.new('mousse', h))
-for i in range(1500): y = 7 + 14 * D.random(); inst(MF[D.integers(3)], ((D.random() - .5) * (8 + y * 1.1), y, -1.5 + 10 * D.random()), (D.normal() * .7, D.normal() * .7, D.random() * 6.28), 1.0 + 1.3 * D.random())
-ciel((.10, .17, .06), (.62, .84, .62), .75); lampe((-4.5, -5, 7.5), (0, 0, 2.6), 1.8, 640, (1, .95, .86)); lampe((4, 4.5, 7), (0, 0, 2.8), 1.4, 1500, (1, .95, .72)); lampe((-4, 4, 4), (0, 0, 2.8), 1.8, 520, (.75, .95, .85)); camera(PC, (1.8, 17))
+rq = np.random.default_rng(9); M_VG = m_vegetal('vg', .32); TA = [(.035, .10, .018), (.06, .16, .03), (.11, .22, .05), (.025, .07, .016)]; RA = [rameau(M_VG, rq, TA, 11, 1., (.36, .105), (.10, .10, .04), .30, .95) for _ in range(5)]; FO = [fronde(M_VG, rq, TA, 26, 1., .26) for _ in range(4)]; PA = [fronde(M_VG, rq, TA, 22, 1., .30, .60, True) for _ in range(3)]; M_EL = mat_nu(m_mele('tronc_m', (.045, .055, .025), (.15, .135, .085)), .95); grain(M_EL, 9, .8); brume(M_EL)
+for x, y, r_ in ((-3.4, 6.5, .34), (3.0, 8.0, .42), (.6, 12, .5), (-6.5, 11, .55), (6.8, 13, .6), (-2.6, 16, .6), (3.8, 18, .7), (-9, 18, .7)): tronc_([(x, y, -3), (x + .2 * rq.normal(), y, 3), (x + .5 * rq.normal(), y, 10)], r_ * 1.15, r_ * .85, M_EL, 60, 22, .16)
+for i in range(13): x = (rq.random() - .5) * 11; y = 4.5 + 9 * rq.random(); tronc_([(x, y, 9), (x + .3 * rq.normal(), y, 5), (x + .8 * rq.normal(), y, 2 + 2 * rq.random()), (x + 1.5 * rq.normal(), y, 7)], .030, .022, M_EL, 40, 7, .05)
+for i in range(150): y = 4 + 15 * rq.random() ** 1.2; x = (rq.random() - .5) * (6 + y * .95); buisson(x, y, -1.8 + 7.2 * rq.random(), .8, .8, RA, rq, 15, .75 + .03 * y)
+for i in range(46): y = 3.4 + 10 * rq.random(); fougere((rq.random() - .5) * (6 + y), y, -.6 + 2.6 * rq.random(), 1.0 + .7 * rq.random(), FO, rq, 10)
+for i in range(16): y = 6 + 9 * rq.random(); fougere((rq.random() - .5) * (6 + y), y, 1 + 3 * rq.random(), 1.9 + rq.random(), PA, rq, 8)
+ciel((.12, .19, .08), (.72, .88, .66), .85); lampe((-4.5, -5, 7.5), (0, 0, 2.6), 1.8, 640, (1, .95, .86)); lampe((4, 4.5, 7), (0, 0, 2.8), 1.4, 1500, (1, .95, .72)); lampe((-4, 4, 4), (0, 0, 2.8), 1.8, 520, (.75, .95, .85)); camera(PC, (1.6, 15)); cadre(RA, rq, PC['f'], dict(pose=[(-1.1, -1.05, 5), (1.12, -.98, 4)], gros=[(-1.12, -1.0, 4)], abeille=[(1.1, -1.05, 5)], frappe=[(1.25, -1.25, 5)])[PLAN], .60)
+for i in range(16):
+    x = -2.7 + 5.4 * D.random()
+    if abs(x) > 1.35: pose_r((FO + RA)[D.integers(9)], tuple(Cb[np.argmin(np.abs(Cb[:, 0] - x))] + V3(0, .04, .03)), (D.normal(), .4 + .5 * D.random(), .5), .34 + .25 * D.random(), D)
 # ---------------------------------------------------------------- jeu
 AVANT = set(o.name for o in bpy.data.objects); J_ = Mante(); A_ = Abeille() if PLAN in ('abeille', 'frappe') else None; ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
 qx = lambda a: Matrix.Rotation(a, 3, 'X').to_quaternion(); qy = lambda a: Matrix.Rotation(a, 3, 'Y').to_quaternion(); qzz = lambda a: Matrix.Rotation(a, 3, 'Z').to_quaternion(); br = lambda x, y=0: Cb[np.argmin(np.abs(Cb[:, 0] - x))] + V3(0, y, .085)
