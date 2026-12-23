@@ -19,10 +19,12 @@ function sousTitre(c, p, k) {
   c.save();
   c.font = `${off ? 'italic ' : ''}800 50px "Inter", sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
   const base = p.plan === 'technique' ? 1760 : 1660;
-  const lignes = decoupeLignes(c, p.voix.texte, 900), y0 = base - (lignes.length - 1) * 62;
+  let t = 50, lignes = decoupeLignes(c, p.voix.texte, 900);
+  while (p.plan === 'technique' && t > 38 && base - (lignes.length - 1) * t * 1.24 - t * .6 < 1512) { t -= 2; c.font = c.font.replace(/\d+px/, t + 'px'); lignes = decoupeLignes(c, p.voix.texte, 900); }   // les trois encadrés restent dégagés
+  const pas = t * 1.24, y0 = base - (lignes.length - 1) * pas;
   lignes.forEach((l, i) => {
-    c.lineWidth = 12; c.strokeStyle = 'rgba(0,0,0,.92)'; c.strokeText(l, 540, y0 + i * 62);
-    c.fillStyle = off ? '#ffe9a8' : '#fff'; c.fillText(l, 540, y0 + i * 62);
+    c.lineWidth = 12; c.strokeStyle = 'rgba(0,0,0,.92)'; c.strokeText(l, 540, y0 + i * pas);
+    c.fillStyle = off ? '#ffe9a8' : '#fff'; c.fillText(l, 540, y0 + i * pas);
   });
   c.restore();
 }

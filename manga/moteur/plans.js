@@ -758,7 +758,8 @@ const PLANS = {
       c.fillStyle = der ? '#262d55' : '#fff'; c.beginPath(); c.roundRect(70, y, 940, 148, 22); c.fill(); trait(c, 5); c.stroke();
       c.fillStyle = der ? '#ffd25a' : '#d02a40'; c.font = '900 64px "Inter", sans-serif'; c.textAlign = 'center'; c.fillText(der ? '✓' : String(i + 1), 135, y + 96);
       c.fillStyle = der ? '#fff' : ENCRE; c.font = '700 40px "Inter", sans-serif'; c.textAlign = 'left';
-      decoupeLignes(c, txt, 800).forEach((l, j, L) => c.fillText(l, 190, y + 88 - (L.length - 1) * 24 + j * 50));
+      let L = decoupeLignes(c, txt, 800), pasL = 50; if (L.length > 2) { c.font = '700 36px "Inter", sans-serif'; pasL = 42; L = decoupeLignes(c, txt, 800); }   // un long texte reste dans sa case
+      L.forEach((l, j) => c.fillText(l, 190, y + 74 + (pasL === 50 ? 14 : 12) - (L.length - 1) * (pasL / 2 - (pasL === 50 ? 1 : 0)) + j * pasL));
       c.restore();
     });
   },
