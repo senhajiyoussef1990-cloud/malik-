@@ -208,6 +208,14 @@ def rendu(pose, acteurs, ombre=.45, marge=.05):   # acteurs : objets recalculés
         cy.denoising_quality = 'HIGH'; cy.max_bounces = 8; cy.diffuse_bounces = 4; cy.glossy_bounces = 4; cy.transmission_bounces = 6; cy.transparent_max_bounces = max(16, cy.transparent_max_bounces); cy.sample_clamp_indirect = 8; cy.adaptive_threshold = float(os.environ.get('SEUIL', .025)); cy.adaptive_min_samples = 16
         try: sc.cycles_curves.shape = 'THICK'; sc.cycles_curves.subdivisions = 3
         except Exception as e: print(e)
+    if os.environ.get('QUALITE') == 'film':   # réglage du film : lumière indirecte simplifiée après un rebond, bruit stable d'une image à l'autre
+        cy.denoising_quality = 'HIGH'; cy.use_fast_gi = True; cy.fast_gi_method = 'REPLACE'; cy.ao_bounces_render = 1; sc.world.light_settings.distance = 6; cy.use_animated_seed = False; cy.adaptive_min_samples = 4; cy.adaptive_threshold = float(os.environ.get('SEUIL', .05))
+    if 'ESSAI' in os.environ:   # mesures de vitesse
+        for z_ in os.environ['ESSAI'].split(','):
+            if z_ == 'uni': bpy.context.view_layer.material_override = matiere('uni', (.4, .4, .4), .8)
+            if z_ == 'gi': cy.use_fast_gi = True; cy.fast_gi_method = 'REPLACE'; cy.ao_bounces_render = 1; sc.world.light_settings.distance = 4
+            if z_ == 'net': cam_ = sc.camera.data; cam_.dof.use_dof = False
+            if z_ == 'tuile': cy.use_auto_tile = False
     mailles = [o for o in acteurs if o.type == 'MESH' and len(o.data.vertices)]
     def zone():
         X = []

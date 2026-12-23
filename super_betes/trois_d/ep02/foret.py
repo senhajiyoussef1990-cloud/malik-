@@ -7,7 +7,7 @@ LEG = 'LEGER' in os.environ   # aperçu de mouvement : décor réduit
 MO = dict(jour=dict(br=(.40, .45, .27), ciel=((.10, .12, .06), (.72, .84, .80), .80), sol=5.6, cs=(1, .87, .66), el=.86, az=.62, clef=(230, (1, .96, .88)), contre=(420, (1, .90, .70)), voile=(2.2, 30)),
           matin=dict(br=(.52, .55, .50), ciel=((.14, .15, .13), (.80, .88, .95), 1.0), sol=4.2, cs=(1, .82, .60), el=1.12, az=.75, clef=(240, (.95, .97, 1)), contre=(420, (1, .88, .70)), voile=(1.4, 21)),
           soir=dict(br=(.46, .27, .13), ciel=((.09, .065, .05), (.62, .50, .52), .62), sol=5.8, cs=(1, .56, .25), el=1.24, az=.70, clef=(200, (1, .88, .74)), contre=(420, (1, .62, .34)), voile=(2.0, 28)),
-          nuit=dict(br=(.010, .015, .024), ciel=((.004, .006, .010), (.020, .032, .058), .75), sol=.16, cs=(.55, .70, 1), el=.80, az=.55, clef=(330, (1, .95, .86)), contre=(260, (.50, .66, 1)), voile=(2.5, 20)))
+          nuit=dict(br=(.010, .015, .024), ciel=((.004, .006, .010), (.020, .032, .058), .75), sol=.16, cs=(.55, .70, 1), el=.80, az=.55, clef=(250, (1, .94, .84)), contre=(560, (.52, .68, 1)), voile=(2.5, 20)))
 def limbe_f(genre, rq):   # contour d'une vraie feuille : (V, F, nervure 0..1, u)
     if genre == 'erable':   # palmée, cinq lobes pointus
         na, nr = 120, 9; a = np.linspace(-np.pi * .93, np.pi * .93, na); r = np.zeros(na)
@@ -80,4 +80,6 @@ def decor(PC, lieu, moment, couloir, relief, rq, ouvert=False):
         if bruit(np.array([[u, v, 0.]]), .42, 6)[0] > .16 or (u * u + v * v < 1.7 ** 2 and rq.random() < .8): continue
         inst(FV[rq.integers(9)], tuple(ce + D * (21 + 5 * rq.random()) + e1 * u + e2 * v), rq.random(3) * 6.28, .9 + 1.3 * rq.random())
     P0 = V3(*PC['p']); cl = ce + (P0 - ce) * .62 - la * sg * 3.4 + V3(0, 0, 3.6); lampe(tuple(cl), tuple(ce), 2.6 if nuit else 4.2, m['clef'][0], m['clef'][1]); lp_ = [o for o in bpy.data.objects if o.type == 'LIGHT' and o.data.type == 'AREA'][-1]; lp_.visible_glossy = lieu != 'route'; lampe(tuple(ce + dc * 4.4 - la * sg * 3.4 + V3(0, 0, 4.4)), tuple(ce), 1.5, m['contre'][0] * .55, (.80, .92, 1.) if not nuit else m['contre'][1]); lampe(tuple(ce + dc * 4.6 + la * sg * 3.6 + V3(0, 0, 5.4)), tuple(ce), 1.3, m['contre'][0], m['contre'][1])
+    for o in bpy.data.objects:   # pas de reflet de projecteur sur la route mouillée, en plan large
+        if lieu == 'route' and PC['f'] < 60 and o.type == 'LIGHT' and o.data.type == 'AREA': o.visible_glossy = False
     camera(PC, m['voile']); return FV, FO, RA, dc, la, C0

@@ -117,13 +117,15 @@ def tete_gilbert(racine):
     nez = bosse('nez', (.064, .056, .050), M_NEZ, T, (0, -1.115, -.112), extra=f_nez); OR = []
     for c in (-1, 1):   # grandes oreilles nues, noires à pointe rose
         e = vide('oreille', T); e.location = (c * .27, .12, .27); Vo, Fo = sculpte(lambda P: np.maximum(smin(ell(P, (0, 0, .17), (.165, .048, .195)), ell(P, (0, .02, -.02), (.12, .08, .12)), .06), -ell(P, (0, -.085, .18), (.122, .070, .150))), (-.3, -.2, -.2), (.3, .2, .5), .016)
-        t_or = lambda P: mix(np.tile(np.array([.050, .036, .038]), (len(P), 1)), np.array([1.15, .72, .66]), lisse(.300, .345, P[:, 2] + .22 * np.abs(P[:, 0])) * .85) ; Piece('oreille_m', Vo, Fo, t_or, 5000, .014, lambda P: np.c_[P[:, 0], P[:, 0] * 0 + .2, P[:, 0] * 0 + .5], e, ray=.0018); OR.append((e, c))
+        t_or = lambda P: (1 + .45 * bruit(P, 11, 2) + .30 * bruit(P, 34, 5))[:, None] * mix(np.tile(np.array([.050, .036, .038]), (len(P), 1)), np.array([1.15, .72, .66]), lisse(.300, .345, P[:, 2] + .22 * np.abs(P[:, 0])) * .85) ; Piece('oreille_m', Vo, Fo, t_or, 5000, .014, lambda P: np.c_[P[:, 0], P[:, 0] * 0 + .2, P[:, 0] * 0 + .5], e, ray=.0018); OR.append((e, c))
     J = vide('machoire', T); J.location = (0, -.16, -.20)
     Vj, Fj = sculpte(lambda P: np.maximum(np.maximum(smin(ell(P, (0, -.38, -.05), (.132, .500, .068)), ell(P, (0, -.02, -.06), (.19, .24, .11)), .08), P[..., 2] + .012), -np.maximum(ell(P, (0, -.40, .0), (.115, .36, .045)), -.2 - P[..., 1] * 0 - 1)), (-.35, -.95, -.3), (.35, .3, .1), .017)
     def tj(P): k = lisse(-.040, -.018, P[:, 2]); return mix(np.tile(CREME * .95, (len(P), 1)), np.array([.55, .11, .11]), k)
     Piece('mach', Vj, Fj, tj, 15000, .036, (0, .6, -.4), J, chauve=lambda P: P[:, 2] > -.022)
     DH = dents(T, arc_dents(-.36, -1.035, .128, .058, -.190), H_D, -1); DB = dents(J, arc_dents(-.20, -.835, .115, .052, -.014), H_D * .92, 1)
-    gu = bosse('gueule', (.118, .44, .09), M_BOUCHE, T, (0, -.50, -.215)); lg = bosse('langue', (.066, .32, .022), M_LG, J, (0, -.36, -.010))
+    M_GO = matiere('gorge', (.20, .035, .035), .45, Coat_Weight=.4, Coat_Roughness=.2, Subsurface_Weight=.2, Subsurface_Radius=(.04, .01, .01)); grain(M_GO, 40, .5); gu = bosse('gueule', (.118, .44, .09), M_GO, T, (0, -.50, -.215)); lg = bosse('langue', (.070, .34, .024), M_LG, J, (0, -.38, -.004), extra=lambda V: np.c_[V[:, 0] * (1 - .25 * np.clip(-V[:, 1], 0, 1) ** 2), V[:, 1], V[:, 2] - .75 * np.exp(-(V[:, 0] / .16) ** 2) * (V[:, 2] > 0) + 1.6 * np.clip(-V[:, 1] - .55, 0, 1) ** 1.5])
+    M_GE = matiere('gencive', (.50, .17, .165), .34, Coat_Weight=.5, Coat_Roughness=.15, Subsurface_Weight=.2, Subsurface_Radius=(.04, .015, .012)); grain(M_GE, 60, .3)
+    for D_, A_, r_ in ((DH, arc_dents(-.30, -1.030, .124, .054, -.186, 25), .022), (DB, arc_dents(-.16, -.830, .112, .048, -.022, 25), .018)): maille('gencive', tuyau([tuple(p) for p in A_], ([0, .06, .94, 1], [.004, r_, r_, .004]), 70, 10), f_tuyau(70, 10), M_GE, D_)
     M = m_vibs(T); YX = [oeil(T, (c * YE[0], YE[1], YE[2]), RE, M_OG, c, .52, (.09, .08, .078), 1500, .014) for c in (-1, 1)]
     LD = maille('langue_pend', tuyau([(0, -.8, -.24), (0, -.9, -.27), (0, -.95, -.3), (0, -1, -.4)], ([0, 1], [.05, .05])), f_tuyau(), M_LG, T); LD.hide_render = True
     return dict(T=T, V=V, P=peau, nez=nez, OR=OR, J=J, gu=gu, lg=lg, YX=YX, LD=LD, DH=DH, DB=DB)
@@ -132,18 +134,20 @@ def m_vibs(T):
     rv = np.random.default_rng(9)
     for c in (-1, 1):
         for k in range(11): a0 = V3(c * (.10 + .06 * rv.random()), -.80 + .16 * rv.random(), -.12 - .05 * rv.random()); d0 = V3(c * (.9 + .3 * rv.random()), .10 + .5 * rv.random(), -.35 + .7 * rv.random()); l0 = .24 + .26 * rv.random(); tube('vib', [a0, a0 + d0 * l0 * .5, a0 + d0 * l0 + V3(0, .04, -.05)], .0010, M_VIB if k % 3 else M_LEVRE, T)
-def expression(G, t, ouvre=0, lat=0, joie=0, peur=0, clig=0, lx=0, lz=0, vitreux=0, langue=0, grav=(0, 0, -1), oreille=0, plisse=0, bave=0, gauche=None):
+def expression(G, t, sortie=(0, -.26, -.03), ouvre=0, lat=0, joie=0, peur=0, clig=0, lx=0, lz=0, vitreux=0, langue=0, grav=(0, 0, -1), oreille=0, plisse=0, bave=0, gauche=None):
     T, V0, YX = G['T'], G['V'], G['YX']; V = V0.copy(); s = np.sign(V[:, 0]); Q = np.abs(V[:, 0])
     g = np.exp(-(((Q - .21) / .14) ** 2 + ((V[:, 1] + .22) / .22) ** 2 + ((V[:, 2] + .12) / .14) ** 2)); V[:, 2] += g * .055 * joie; V[:, 0] += s * g * .035 * joie
     b = np.exp(-(((Q - .20) / .12) ** 2 + ((V[:, 2] - .20) / .08) ** 2)) * (V[:, 1] < 0); V[:, 2] += b * (.05 * peur - .045 * plisse); mu = lisse(-.35, -.9, V[:, 1]); V[:, 2] += mu * (.050 * ouvre + .02 * plisse); V[:, 0] += mu * .02 * lat; G['P'].pose(V)
-    G['nez'].location = (.02 * lat, -1.115, -.112 + .050 * ouvre + .02 * plisse); G['J'].rotation_euler = (-.028 + .65 * ouvre, 0, .05 * lat); G['gu'].scale = (1, 1, .5 + .9 * ouvre); G['gu'].location = (0, -.50, -.215 - .07 * ouvre)
+    G['nez'].location = (.02 * lat, -1.115, -.112 + .050 * ouvre + .02 * plisse); G['J'].rotation_euler = (-.028 + .65 * ouvre, 0, .05 * lat); G['gu'].scale = (1, 1 - .62 * ouvre, .5 + 1.1 * ouvre); G['gu'].location = (0, -.50 + .24 * ouvre, -.215 - .09 * ouvre)
     G['lg'].rotation_euler = (-.12 * ouvre, 0, 0); kd = .12 + .88 * float(lisse(.03, .20, ouvre))
     for o, z0 in ((G['DH'], -.200), (G['DB'], -.014)): o.scale = (1, 1, kd); o.location = (0, 0, z0 * (1 - kd))   # les dents ne sortent que gueule ouverte
+    G['DH'].rotation_euler = (-.058 * ouvre - .02 * plisse, 0, 0)   # la gencive suit le museau qui se relève
     for o, c in G['OR']: k = E(oreille, (0, 0), (.1, 1), (.22, -.3), (.35, .5), (.5, 0)) if oreille > 0 else 0; o.rotation_euler = (.10 + .25 * k - .55 * peur + .04 * math.sin(2.5133 * t + c), c * (.50 + .25 * peur), c * .42)
     for O in YX:
         c = O[3]; cl = clig if gauche is None or c > 0 else gauche; h = (1 + .10 * peur - .10 * joie - .45 * plisse) * (1 - cl); regard(O, lx - c * .10, lz + vitreux * .55, max(0, h * (1 - .30 * vitreux)), (1 - .34 * joie - .3 * plisse) * (1 - .55 * cl))
     if langue > .01:
-        gr = V3(*grav); p0 = V3(.03 * lat, -.72, -.215); sort = V3(0, -.26, -.03 - .10 * ouvre); lat_ = gr - V3(0, gr[1], 0); L = langue; tr = .02 * math.sin(2.5133 * t); P = [p0, p0 + sort * .55 * L + lat_ * .015, p0 + (sort + V3(tr, 0, 0)) * L + lat_ * .10 * L, p0 + (sort * 1.05) * L + lat_ * .24 * L + V3(0, tr, 0), p0 + sort * 1.0 * L + lat_ * .36 * L + V3(0, tr, 0)]
+        gr = V3(*grav); p0 = V3(.03 * lat, -.72, -.215); sort = V3(*sortie) - V3(0, 0, .10 * ouvre); lat_ = gr - V3(0, gr[1], 0); L = langue; tr = .02 * math.sin(2.5133 * t); P = [p0, p0 + sort * .55 * L + lat_ * .015, p0 + (sort + V3(tr, 0, 0)) * L + lat_ * .10 * L, p0 + (sort * 1.05) * L + lat_ * .24 * L + V3(0, tr, 0), p0 + sort * 1.0 * L + lat_ * .36 * L + V3(0, tr, 0)]
+        P = G['langue_sol'](P, L) if G.get('langue_sol') else P
         ax = np.cross(lat_, V3(0, -1, 0)); n_ = np.linalg.norm(ax); bouge(G['LD'], tuyau(P, ([0, .3, .75, .93, 1], [.045, .054, .058, .042, .01]), ecr=(1, .26), up=V3(0, -1, 0) * .4 + V3(*(-lat_)) * .9)); G['LD'].hide_render = False; G['lg'].hide_render = True; G['bout'] = P[-1]
     else: G['LD'].hide_render = True; G['lg'].hide_render = False
 

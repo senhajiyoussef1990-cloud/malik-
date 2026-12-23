@@ -10,6 +10,18 @@ def relief(x, y):
 rq = np.random.default_rng(PC['s']); FV_, FO_, RA_, dc_, la_, C0_ = foret.decor(PC, PC['l'], PC['m'], PC['co'], relief, rq)
 for u, v, d, n, R, t in PC.get('dev', ()): devant(u, v, d, n, R, t, FO_[:2] + RA_[:3], rq, PC['f'])
 
+main_rose_ = main_rose
+M_PR = foret.realiste(matiere_attr('peau_rose', .52, Subsurface_Weight=.18, Subsurface_Radius=(.05, .02, .015), Specular_IOR_Level=.4), 4, 34, 260, .16, .30, rug=.50)
+def main_rose(parent, taille=1., pied=False):   # peau rose nue : plis aux articulations, coussinets, teinte inégale
+    if 'main' not in SPH: SPH['main'] = main_rose_(parent, 1.) and SPH['main']
+    dg = [(-.075, -.02, -.75, .10), (-.045, -.085, -.28, .135), (0, -.10, 0, .145), (.045, -.085, .28, .135), (.075, -.02, .75, .10)]; V, F = SPH['main']; V = V.copy(); e = vide('main', parent); c = np.tile([.66, .315, .285], (len(V), 1)) * (1 + .22 * bruit(V, 26, 1) + .12 * bruit(V, 70, 3))[:, None]
+    for x, y, a, l in dg:   # deux plis par doigt, bout plus pâle
+        u = V3(math.sin(a), -math.cos(a), 0); p = (V - V3(x, y, 0)) @ u; q = np.linalg.norm((V - V3(x, y, 0))[:, :2] - p[:, None] * u[:2], axis=1); d = np.exp(-(q / .034) ** 2) * (p > .01)
+        for r in (.36, .44, .72, .80): k = d * np.exp(-((p - r * l) / .0045) ** 2); V[:, 2] -= .0045 * k * np.sign(V[:, 2] + 1e-6); c *= (1 - .35 * k)[:, None]
+        c = mix(c, np.array([.80, .50, .45]), .6 * d * lisse(.80 * l, 1.05 * l, p))
+    c = mix(c, np.array([.40, .22, .21]), .55 * lisse(.03, .13, V[:, 1])); foret.peau('main_m', V * taille, F, c, e, M_PR)
+    for x, y, a, l in dg: g = griffe(e); u = V3(math.sin(a), -math.cos(a), 0); g.location = (V3(x, y, 0) + u * (l + .012) + V3(0, 0, -.018)) * taille; g.rotation_euler = (.5, 0, a); g.scale = (.62 * taille,) * 3; g.data.materials[0] = M_OS
+    return e
 AVANT = set(o.name for o in bpy.data.objects); GQ = None
 if 'Q' in ACT:
     Q_ = Quad(SP_G); GQ = tete_gilbert(None); QT = maille('queue_g', tuyau([(0, .5, .2), (0, 1, .1), (1, 1, .1), (1, 0, .1)], ([0, 1], [.1, .03])), f_tuyau(), M_QUEUE); teinte_queue(QT)
@@ -37,7 +49,7 @@ M3 = lambda ax, a: np.array(Matrix.Rotation(a, 3, ax))
 def oreilles(t, *b):   # petits sursauts d'oreille, chacune à son tour
     return max([0] + [t - x for x in b if 0 <= t - x < .5])
 def quatre(t, dep, cap, vit, tl=(0, -1.10, .80), rot=(0, 0, 0), qh=.0, **ex):   # à quatre pattes
-    Q_.pose(t, dep, cap, vit, None); T = GQ['T']; w = Q_.w; T.scale = (.80,) * 3; T.location = Q_.monde(tl); T.rotation_mode = 'XYZ'; M = Euler((0, 0, Q_.CAP + Q_.lac)).to_matrix() @ Euler(rot).to_matrix(); T.rotation_euler = M.to_euler(); expression(GQ, t, **ex)
+    Q_.pose(t, dep, cap, vit, None); T = GQ['T']; w = Q_.w; T.scale = (.80,) * 3; T.location = Q_.monde(tl); T.rotation_mode = 'XYZ'; M = Euler((0, 0, Q_.CAP + Q_.lac)).to_matrix() @ Euler(rot).to_matrix(); T.rotation_euler = M.to_euler(); GQ['langue_sol'] = None; expression(GQ, t, **ex)
     b = 0 if vit else .35 * math.sin(.9 * t); P = [Q_.monde(p) for p in ((0, .92, .70), (.05 * math.sin(w), 1.30, .58), (.14 * math.sin(w - .7) + .12 * b, 1.75, .34 + qh), (.20 * math.sin(w - 1.4) + .28 * b, 2.25, .17 + 1.3 * qh), (.24 * math.sin(w - 2.1) + .42 * b, 2.72, .15 + 1.2 * qh))]; bouge(QT, tuyau(P, ([0, .1, .4, .75, 1], [.105, .092, .066, .040, .015])))
 def allonge(t, a, pos=(0, 0), lacet=0., souffle=1., amp=.030, tete=(0, 0, 0), dpos=(0, 0, 0), patte=None, affaisse=0., queue_=0., leve=0., rup=(0, 0, 0), **ex):
     """a = 0 debout (tête vers la gauche), a = 1 couché sur le flanc, ventre vers la caméra ; même squelette que la marche"""
@@ -54,11 +66,16 @@ def allonge(t, a, pos=(0, 0), lacet=0., souffle=1., amp=.030, tete=(0, 0, 0), dp
             h = V3(-.060 * k, -1.10, .80 - .22 * k - aff * .3) + V3(*dpos) + np.array(Euler(tuple(V3(.30, .85, .0) * k + V3(*tete))).to_matrix()) @ (V3(*patte[1]) * .80); u_ = h - V3(x, y, z); u_ *= min(1, 1.0 / np.linalg.norm(u_)); lo_ = lo_ * (1 - patte[2]) + (V3(x, y, z) + u_ - V3(0, .04, 0)) * patte[2] + V3(0, 0, -.16) * math.sin(math.pi * patte[2])
         lo = st * (1 - k) + lo_ * k; a_ = V3(x, y, z + float(courbe(np.array(y)))); mi = (a_ + lo) / 2 + (1 - k) * V3(0, sp['ec'] * .08 if av else -sp['ec'] * .16, .02) + k * V3(-.03, .13 if av else -.15, .02) + aff * V3(np.sign(x) * .22, 0, 0); lo2 = lo + V3(0, .04, sp['zp'] * (1 - k)); J.pose(membre(a_, mi, lo2, sp['ra'] if av else sp['rr'])); av_ = lo2 - mi; av_ /= np.linalg.norm(av_)
         d0 = V3(0, -1, 0) * (1 - k) + k * (av_ + V3(-.35, -.10, -.15)); up = V3(0, 0, 1) * (1 - k) + k * (V3(.25, -1., .25) if av else V3(.25, -.9, .35)); e_.rotation_mode = 'XYZ'; e_.rotation_euler = (Matrix(R) @ repere(d0, up)).to_euler(); p = W_(lo2 - V3(0, .04, sp['zp'] * (1 - k)) + k * av_ * .02); p[2] = max(p[2], float(relief(p[0], p[1])) + .055 * k); e_.location = p
-    T = GQ['T']; tl = V3(-.060 * k, -1.10, .80 - .22 * k - aff * .3) + V3(*dpos); T.scale = (.80,) * 3; T.location = W_(tl) + V3(0, 0, .006 * re); T.rotation_mode = 'XYZ'; M = Matrix(R) @ Euler(tuple(V3(.30, .85, .0) * k + V3(*tete))).to_matrix(); M = M.to_quaternion().slerp((Matrix(M3('Z', lacet - math.pi / 2)) @ Euler(rup).to_matrix()).to_quaternion(), leve).to_matrix() if leve > 0 else M; T.rotation_euler = M.to_euler(); gr = np.array(M.transposed() @ Vector((0, 0, -1))); expression(GQ, t, grav=gr, **ex)
+    T = GQ['T']; tl = V3(-.060 * k, -1.10, .80 - .22 * k - aff * .3) + V3(*dpos); T.scale = (.80,) * 3; T.location = W_(tl) + V3(0, 0, .006 * re); T.rotation_mode = 'XYZ'; M = Matrix(R) @ Euler(tuple(V3(.30, .85, .0) * k + V3(*tete))).to_matrix(); M = M.to_quaternion().slerp((Matrix(M3('Z', lacet - math.pi / 2)) @ Euler(rup).to_matrix()).to_quaternion(), leve).to_matrix() if leve > 0 else M; T.rotation_euler = M.to_euler(); gr = np.array(M.transposed() @ Vector((0, 0, -1))); Mn = np.array(M); loc_ = np.array(T.location)
+    def langue_sol(P, L):   # la langue sort par le côté de la gueule et se pose par terre
+        p0 = loc_ + Mn @ (V3(.0, -.66, -.205) * .80); D_ = Mn @ V3(0, -1, 0); D_ = V3(D_[0], D_[1], 0) * (1 - .72 * k) + V3(0, -1, 0) * .95 * k; D_ /= np.linalg.norm(D_); Q = [p0]
+        for i, (u, z) in enumerate(((.14, .025), (.27, .02), (.40, -.05), (.51, -.13))): q = p0 + D_ * u * L / 1.5 * 1.15 + V3(-.035 * i, 0, z + .006 * math.sin(2.618 * t)); q[2] = max(q[2], float(relief(q[0], q[1])) + .040 - .004 * i); Q.append(q)
+        return [Mn.T @ (q - loc_) / .80 for q in Q]
+    GQ['langue_sol'] = langue_sol if ex.get('langue', 0) > .01 else None; expression(GQ, t, grav=gr, **ex)
     P = [W_((0, .92, .70 - .10 * k)), W_((0, 1.28, .56 - .16 * k))]; b1 = P[1]; sens = R @ V3(0, 1, 0); la = R @ V3(0, 0, 1) * k + V3(0, 1, 0) * (1 - k); la[2] = 0
     for i, (u, v) in enumerate(((.42, -.10), (.92, -.05), (1.40, .16))): q = b1 + sens * u + la * (v - .55 * k * (i + 1) / 3 * u) * (1 + queue_); q[2] = float(relief(q[0], q[1])) + (.12 - .03 * i) * (1 - k) + .062 - .014 * i; P.append(q)
     P[1][2] = max(P[1][2], float(relief(P[1][0], P[1][1])) + .10); bouge(QT, tuyau(P, ([0, .1, .4, .75, 1], [.105, .092, .066, .040, .015]))); s.w = 0
-MOU = dict(langue=1.5, ouvre=.24, vitreux=1, clig=.36)
+MOU = dict(sortie=(-.02, -.20, -.13), langue=1.5, ouvre=.24, vitreux=1, clig=.36)
 def bave(t, per=2.6):   # un filet de salive s'allonge, une goutte tombe
     bpy.context.view_layer.update(); M = GQ['T'].matrix_world; b = np.array(M @ Vector(GQ['bout'])); k = (t % per) / per; L = .02 + .10 * lisse(0, .74, k); z0 = float(relief(b[0], b[1])) + .03; q_ = max(0, (k - .76) * per); z = b[2] - L - 4.5 * q_ * q_; GF.location = (b[0], b[1], z) if z > z0 else (0, 0, -5); e = V3(b[0], b[1], max(z0, b[2] - L * (1 - lisse(.76, .86, k)) - .01)); bouge(FIL, tuyau([b, (b + e) / 2 + V3(.002, 0, 0), e], ([0, .5, 1], [.010, .004, .007]), 16, 8, up=(0, 1, 0)))
 def pose(t):
@@ -68,7 +85,7 @@ def pose(t):
     elif P in ('mort', 'morts', 'mortn', 'route', 'flanc', 'dessus', 'arriere', 'mouches'): allonge(t, 1., (0, 0), PC.get('lac', 0.), .7, **MOU)
     elif P in ('gros', 'routeg'): allonge(t, 1., (0, 0), PC.get('lac', 0.), .7, oreille=oreilles(t, 2.0), **MOU); FIL and bave(t)
     elif P == 'nez':   # il est « mort »… son nez le démange : le museau frémit, il rentre la tête et le frotte deux fois de la patte, puis plus rien
-        g = E(t, (1.5, 0), (2.1, 1), (3.40, 1), (4.0, 0)); f = math.sin(wv(.64, t - 2.1)) * (2.1 < t < 3.38); fr = E(t, (.7, 0), (.95, 1), (1.6, 1), (2.0, .4), (3.3, .4), (3.6, 0)); allonge(t, 1., (0, 0), 0., .7, patte=((1, 1), (.10, -.74 + .16 * f, .02), g), tete=(.62 * g + .05 * f * g, -.15 * g, .012 * math.sin(38 * t) * fr), dpos=(.10 * g, .10 * g, -.02 * g), plisse=.45 * fr, lat=1.6 * math.sin(30 * t) * fr, oreille=oreilles(t, .8), **dict(MOU, langue=1.5 - 1.3 * g, vitreux=1 - .4 * g, clig=.36 + .5 * g))
+        g = E(t, (1.5, 0), (2.1, 1), (3.40, 1), (4.0, 0)); f = math.sin(wv(.64, t - 2.1)) * (2.1 < t < 3.38); fr = E(t, (.7, 0), (.95, 1), (1.6, 1), (2.0, .4), (3.3, .4), (3.6, 0)); allonge(t, 1., (0, 0), 0., .7, patte=((1, 1), (.10, -.74 + .16 * f, .02), g), tete=(.62 * g + .05 * f * g, -.15 * g, .012 * math.sin(38 * t) * fr), dpos=(.21 * g, .10 * g, -.02 * g), plisse=.45 * fr, lat=1.6 * math.sin(30 * t) * fr, oreille=oreilles(t, .8), **dict(MOU, langue=1.5 - 1.3 * g, vitreux=1 - .4 * g, clig=.36 + .5 * g))
     elif P == 'oeil':   # la voie est-elle libre ? l'œil bouge, l'oreille tourne ; non, on attend encore
         o_ = E(t, (.7, 0), (.95, 1), (3.2, 1), (3.5, 0)); allonge(t, 1., (0, 0), 0., .7, oreille=oreilles(t, .35, 1.7, 2.6), **dict(MOU, vitreux=1 - o_, clig=max(.36 - .16 * o_, cli(t, .72, 2.1)), lx=E(t, (1.0, 0), (1.15, .40), (1.75, .40), (1.9, -.35), (2.7, -.35), (2.85, 0)), lz=.10 * o_))
     elif P == 'profil':   # nez au vent
