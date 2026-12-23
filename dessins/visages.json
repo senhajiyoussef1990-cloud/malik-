@@ -1,0 +1,68 @@
+[
+ {
+  "nom": "mouton_presente_tete_sourire",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the mouth and the eyebrows: a big joyful open smile showing the upper teeth and the tongue, eyebrows raised happily. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_mipaupiere",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the eyes: both upper eyelids are now half lowered, covering the upper half of each eye, the pupils still visible below. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_i",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the mouth: he pronounces the sound 'ee', mouth stretched wide and thin, showing both rows of clenched teeth. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_a",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the mouth: he is speaking, mouth half open in a medium rounded shape, a bit of tongue visible, lower jaw slightly lowered. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_tete_i",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_tete.png"
+  ],
+  "prompt": "Change only the mouth: he pronounces the sound 'ee', mouth stretched, slightly open, showing a row of small teeth. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_doute_tete_mipaupiere",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_doute_tete.png"
+  ],
+  "prompt": "Change only the eyes: both upper eyelids are now half lowered, sad, covering the upper half of each eye, the pupils still visible below. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ }
+]

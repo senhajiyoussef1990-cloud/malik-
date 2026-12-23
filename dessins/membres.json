@@ -1,0 +1,24 @@
+[
+ {
+  "nom": "mouton_buste_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_sanstete_plein.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no toaster, no toast. Only the empty headless orange tweed vest with the white shirt collar, the red bow tie, all the buttons, the pockets and the trousers remain. The whole front of the vest is visible, closed by a complete dark ink outline on both sides and around both armholes. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "renard_buste_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_doigt_plein.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no cuffs. The fox now has no arms: only his head, neck, orange tie and the sleeveless body of his brown pinstripe suit jacket and vest remain, with the lapels, the white pocket square, the buttons, the pocket flaps and the gold chain, closed by a complete dark ink outline on both sides from the shoulders down to the hem. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ }
+]
