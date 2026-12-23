@@ -23,10 +23,10 @@ def detoure(img, trous=(), sol=None, tol=22):
         if lab[y, x]: bord.add(lab[y, x])
     t = ndi.sum(clair, lab, range(1, n + 1)); bord |= {i + 1 for i in np.where(t > 2500)[0]}   # grands vides blancs enfermés (bras sur la hanche, jambes)
     fond = np.isin(lab, list(bord))
+    fond |= ndi.binary_dilation(fond) & (a.min(2) > 205) & (a.max(2) - a.min(2) < 24)   # premier rang presque blanc
     alpha = np.where(fond, 0., 1.)
     bande = ndi.binary_dilation(fond, iterations=2) & ~fond            # bord : mélange trait noir / fond blanc
     lum = img.astype(np.float32).mean(2) / 255.
-    bande |= ndi.binary_dilation(fond, iterations=5) & ~fond & (lum > .62) & (a.max(2) - a.min(2) < 40)
     alpha[bande] = np.clip((.97 - lum[bande]) * 1.12, 0, 1)
     f = img.astype(np.float32); al = alpha[..., None]
     f = np.where(bande[..., None], np.clip((f - 255. * (1 - al)), 0, 255 * al), f * al)
