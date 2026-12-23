@@ -1,0 +1,98 @@
+[
+ {
+  "nom": "renard_croise",
+  "refs": [
+   "/home/user/malik-/anim_code/ref/renard_face.png"
+  ],
+  "prompt": "The exact same fox character as in the reference image, same face, same long pointed ears, same half-closed sly eyes and thick dark eyebrows, same dark brown pinstripe three-piece suit, orange tie, white pocket square, gold watch chain, brown leather shoes. He stands with his arms crossed on his chest. His head keeps the same shape as in the reference image and is only slightly turned toward the right side of the picture, both eyes fully visible, relaxed high arched eyebrows, half-closed sly eyes, charming amused closed-mouth smile. Keep exactly the same drawing style as the reference image: same line thickness, same soft shading, same colors, same fabric texture, same face design. Very expressive exaggerated cartoon pose with a strong line of action. Full body visible, plain pure white background, no shadow on the ground, no text.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1024,
+  "graine": 2
+ },
+ {
+  "nom": "decor_salon",
+  "refs": [],
+  "prompt": "Painted background for a hand-drawn 2D animated cartoon, no characters, no people, no animals, no text. A cozy retro 1930s living room seen from the front: deep teal patterned wallpaper, dark wood wainscoting, a big old wooden television set with rounded screen on legs at the far left, a floor lamp with a yellow fringed lampshade at the far right, red velvet curtains at the right edge, a round brass porthole mirror on the wall, a patterned red rug on a wooden floor. The center of the room is empty. Clean dark outlines, warm soft cel shading, warm evening light, wide empty floor in the foreground.",
+  "l": 1088,
+  "h": 1360,
+  "graine": 3
+ },
+ {
+  "nom": "mouton_presente_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now closed in a small proud smile. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_buste_tendu",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Change only the arm on the right: he now stretches this arm forward and his index finger almost touches the toaster. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_buste_serre",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Change the arms: he now hugs the toaster tightly against his chest with both arms, big proud happy open-mouth smile. Same head position, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_buste_doute",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Change the expression and the arms: he now holds the toaster with both hands close to his belly, eyes very wide open with tiny pupils, small worried wobbly closed mouth, ears drooping down, one drop of sweat on his cheek. Same head position, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ }
+]
