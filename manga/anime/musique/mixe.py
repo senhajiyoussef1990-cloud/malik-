@@ -1,5 +1,6 @@
 """Nouvelle bande-son : voix d'origine + thèmes composés + ambiances de lieu + bruitages.
-usage : mixe.py NN -> anime/epNN/travail/son.wav"""
+usage : mixe.py NN -> anime/epNN/travail/son.wav
+essai : mixe.py NN essai.json sortie.wav, avec {"plan": "theme"} qui remplace la musique de ces plans, sans toucher à son.wav"""
 import json, re, sys, subprocess
 from pathlib import Path
 import numpy as np, soundfile as sf
@@ -44,6 +45,7 @@ def prend(nom, d):  # suite du thème là où il s'était arrêté, bouclé en f
     TH[nom][1] = pos; return s
 FORCE = {'01': {'p26': 'heros'}, '07': {'p17': 'heros', 'p21b': 'famille'}, '08': {'p20': 'heros', 'p20b': 'heros', 'p21': 'heros', 'p22': 'heros', 'p23': 'heros', 'p23b': 'heros', 'p25': 'heros'},
          '10': {**{k: 'heros' for k in 'p03 p05 p06 p07 p08 p09 p09b p09c p10 p12 p13 p14'.split()}, 'p20': 'choc', 'p22': 'famille', 'p37': 'heros'}}.get(n_, {})
+if len(sys.argv) > 3: FORCE = {**FORCE, **json.loads(Path(sys.argv[2]).read_text())}
 seg = []
 for i, p in enumerate(P):
     a = FORCE.get(p['id']) or p.get('ambiance', 'calme'); t0 = p['debut']; t1 = P[i + 1]['debut'] if i + 1 < len(P) else E['duree']
@@ -114,6 +116,7 @@ for i, p in enumerate(P):
     if p['plan'] == 'planche' and i: pose(fxb, souffle(), p['debut'] - .15)
     if p['plan'] in ('titre', 'fin'): pose(fxb, impact(), p['debut'] + .3); pose(fxb, montee(1.2), p['debut'] - .9)
 mix = voix * 1.15 + mus * .85 + amb * 1.3 + fxb * .8; mix = mix[:N]; mix[-SR // 3:] *= np.linspace(1, 0, SR // 3)[:, None]
-sf.write(OUT / 'mix.wav', mix * .5, SR, subtype='FLOAT')
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', OUT / 'mix.wav', '-af', 'loudnorm=I=-14:TP=-3:LRA=9,alimiter=limit=0.72:level=false', '-ar', '48000', OUT / 'son.wav'], check=True); (OUT / 'mix.wav').unlink()
+SON = Path(sys.argv[3]) if len(sys.argv) > 3 else OUT / 'son.wav'; BRUT = SON.with_suffix('.brut.wav')
+sf.write(BRUT, mix * .5, SR, subtype='FLOAT')
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', BRUT, '-af', 'loudnorm=I=-14:TP=-3:LRA=9,alimiter=limit=0.72:level=false', '-ar', '48000', SON], check=True); (BRUT).unlink()
 on = act[:N] > 0; print(f'ep{n_} son ok', round(N / SR, 1), 's | voix/musique dB', round(20 * np.log10(rms(voix[:N][on] * 1.15) / rms(mus[:N][on] * .85)), 1), '| musique hors voix dB', round(20 * np.log10(rms(mus[:N][~on] * .85) / rms(voix[:N][on] * 1.15)), 1), '| effets', round(20 * np.log10(rms(fxb[:N]) / rms(voix[:N][on])), 1), 'amb', round(20 * np.log10(rms(amb[:N] * 1.3) / rms(voix[:N][on])), 1), [(a, round(t1 - t0)) for a, t0, t1 in seg])
