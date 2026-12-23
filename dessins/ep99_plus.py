@@ -104,7 +104,7 @@ def p_tete(t):
     acteur(im, m, z, "mouton", XM, YM, KM, t, (G, "m_grille"), (D, "m_doigt" if pr else "m_ouverte", pr), dit("mouton", q, t) if t < s(2.3) else "o", paupiere(t, s(.60), s(1.95)) or ("choc" if s(1.1) < t < s(1.9) else "base"), cles(t, (c, 0), (s(.3), -.8), (s(1.2), .6), (s(2.3), -.3)), f(t), o - 4, o + 4); return im
 
 # --------------------------------------------------------------- l'épicier animé (parle, s'étonne, se réjouit, bouge les bras)
-ZB["epicier"] = [(405, 292), (566, 292), (566, 384), (405, 384)]
+ZB["epicier"] = [(380, 274), (440, 266), (470, 256), (592, 262), (592, 385), (380, 385)]
 PEAU = manche_nb(243, 204, 10, (40, 38, 25), 5, 25, 3); PEAU.man = [np.float32((246,) * 3), np.float32((214,) * 3)]
 TOILE_E = manche_nb(126, 92, 10, (54, 51, 47), 5.5, 52, 17); TOILE_E.man = [np.float32((140,) * 3), np.float32((104,) * 3)]
 SANS["epicier_bras"] = [(144, 343), (241, 367), (271, 391), (282, 452), (271, 504), (244, 534), (226, 569), (206, 592), (144, 592)]
@@ -123,7 +123,7 @@ def epicier(im, m, z, x, y, k, t, bouche="base", yeux="base", corp=0., tet=0., L
     """L, Rr = (angles, main, miroir) ; sans bras donnés : mains jointes (dessin d'origine)"""
     if L is None: return humain(im, m, z, "epicier", x, y, k, t, bouche, yeux, corp, tet)
     X, Y = m(x, y); G = place(X, Y, k * z, SOL_NB["epicier"]) @ rot(SOL_NB["epicier"], corp); bras_ep(im, G, EP_D, *Rr, t, 2.); pose_calque(im, corps_ep(), G); bras_ep(im, G, EP_G, *L, t, 0.); pose_calque(im, tete_nb("epicier", bouche, yeux), G @ rot(COU_NB["epicier"], tet)); return G
-def dit_e(k, t, joie=False): b = dit("epicier", k, t); return "joie" if joie and b in ("base", "ferme") else b
+def dit_e(k, t, joie=False): b = dit("epicier", k, t); return "rire" if joie and b in ("base", "ferme", "mi") else b
 MARTIN = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_martin", "CHEZ\nMARTIN", ENS_MARTIN, 230), z, cx, cy, t, c, d, zoom)
 DUPONT = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_dupont", "CHEZ\nDUPONT", ENS_DUPONT, 230), z, cx, cy, t, c, d, zoom)
 BAS_L = (100, 165, 78, 150, 80); BAS_R = (72, 160, 96, 150, 96)          # bras le long du tablier
@@ -135,7 +135,7 @@ def p_ronds(t):
     D = canal(t, [(c, BAS_R), (s(1.90), BAS_R), (s(2.12), (18, 142, -52, 126, -46)), (s(2.45), (8, 142, -34, 132, -28)), (s(2.86), (10, 142, -32, 132, -26)), (s(3.06), (22, 142, -14, 136, -8)), (s(3.5), (20, 142, -16, 134, -11)), (s(3.72), (40, 142, 14, 136, 20)), (s(4.1), (36, 142, 10, 134, 14)), (s(4.6), (38, 142, 12, 134, 17))])
     G = canal(t, [(c, BAS_L), (s(.3), (104, 165, 70, 150, 72)), (s(.7), (126, 165, 24, 140, 20)), (s(1.1), (120, 165, 34, 142, 30)), (s(1.6), (127, 165, 22, 140, 18)), (s(2.2), (118, 165, 40, 142, 36)), (s(4.6), (122, 165, 32, 142, 28))])
     f = lambda v: cles(v, (c, 0), (c + 1.2, 3), (c + 2.2, -2), (s(.3), 2), (s(.8), -2), (s(1.5), 2), (s(2.2), -5), (s(2.7), -1), (s(3.1), 1), (s(3.4), 3), (s(3.75), 6), (s(4.4), 3))
-    epicier(im, m, z, 330, 1530, .80, t, "joie", "yeux" if paupiere(t, c + .9, c + 2.6, s(1.0), s(2.7)) == "yeux" else "joie", cles(t, (c, 0), (s(.6), -.6), (s(2.2), .6), (s(3.8), 1.0), (s(4.5), .5)), f(t), (G, "paume", True), (D, "doigt", False)); return im
+    epicier(im, m, z, 330, 1530, .80, t, "rire", "yeux" if paupiere(t, c + .9, c + 2.6, s(1.0), s(2.7)) == "yeux" else "rire", cles(t, (c, 0), (s(.6), -.6), (s(2.2), .6), (s(3.8), 1.0), (s(4.5), .5)), f(t), (G, "paume", True), (D, "doigt", False)); return im
 def p_curieux(t):
     """« Un jour, il remarque une chose curieuse chez son concurrent » : au premier plan, il voit la foule entrer chez Dupont"""
     c = C["curieux"]; s = lambda x: T["o04b"] + x; im, m, z = DUPONT(1.05, 560, 945, t, c, 3.4)
@@ -165,7 +165,7 @@ def p_etiq(t):
     D = canal(t, [(c, BAS_R), (s(.30), BAS_R), (s(.52), (4, 142, -46, 128, -40)), (s(.70), (12, 142, -30, 134, -24)), (s(.88), (18, 142, -20, 134, -14)), (s(1.06), (22, 142, -8, 136, -2)), (s(1.24), (34, 142, 8, 136, 14)), (s(1.42), (40, 142, 18, 136, 24)), (s(1.9), (52, 160, 50, 150, 50)), (s(2.2), (34, 150, -78, 146, -82)), (s(2.6), (40, 150, -66, 146, -69)), (s(3.0), (32, 150, -82, 146, -87)), (s(3.8), (37, 150, -72, 146, -76))])
     G = canal(t, [(c, BAS_L), (s(1.8), (104, 165, 72, 150, 74)), (s(1.98), (128, 158, 160, 140, 165)), (s(2.2), (150, 150, 266, 138, 262)), (s(2.6), (142, 150, 252, 138, 247)), (s(3.0), (153, 150, 271, 138, 268)), (s(3.8), (146, 150, 259, 138, 255))])
     f = lambda v: cles(v, (c, 0), (s(.3), 3), (s(.62), -5), (s(.95), -1), (s(1.3), 4), (s(1.8), 0), (s(2.2), -6), (s(2.6), 2), (s(3.0), -4), (s(3.5), 3)); j = t > s(1.7)
-    epicier(im, m, z, 330, 1530, .80, t, "ouvert" if s(2.1) < t < s(2.6) else "joie" if t > s(.4) else "base", "yeux" if paupiere(t, s(.12), s(1.62), s(3.1)) == "yeux" else "joie" if t > s(.2) else "base", cles(t, (c, 0), (s(.6), .7), (s(1.4), 1.0), (s(2.2), -1.0), (s(3.0), -.3)), f(t), (G, "paume", False), (D, "doigt" if t < s(1.9) else "paume", t >= s(1.9)))
+    epicier(im, m, z, 330, 1530, .80, t, "ouvert" if s(2.1) < t < s(2.6) else "rire" if t > s(.4) else "base", "yeux" if paupiere(t, s(.12), s(1.62), s(3.1)) == "yeux" else "rire" if t > s(.2) else "base", cles(t, (c, 0), (s(.6), .7), (s(1.4), 1.0), (s(2.2), -1.0), (s(3.0), -.3)), f(t), (G, "paume", False), (D, "doigt" if t < s(1.9) else "paume", t >= s(1.9)))
     for x, y, k, d, a_ in NEUFS: HB.tourne(im, HB.texte("9", int(k), (250, 250, 250), 12), x, y - 10 * math.sin(t * 3 + x), HB.ressort(seg(t, s(2.10 + d), s(2.48 + d))), a_ + 4 * math.sin(t * 4 + y))
     return im
 OBJETS = [(236, 905), (528, 868), (846, 742)]                            # étiquettes au-dessus du bocal, de la radio et du gramophone
@@ -193,7 +193,7 @@ def p_joyeux(t):
     D = canal(t, [(c, (52, 160, 60, 150, 58)), (s(-.02), (52, 160, 60, 150, 58)), (s(.22), (24, 158, -48, 150, -42)), (s(.46), (12, 158, -34, 156, -27)), (s(.75), (22, 158, -44, 152, -38)), (s(1.1), (16, 158, -36, 154, -30)), (s(1.36), (40, 158, 20, 150, 20)), (s(1.66), (10, 158, -56, 150, -60)), (s(2.0), (20, 158, -42, 150, -44)), (s(2.4), (10, 158, -58, 150, -62)), (s(2.7), (22, 158, -40, 150, -41)), (s(3.3), (14, 158, -52, 150, -55))])
     G = canal(t, [(c, (112, 165, 50, 146, 48)), (s(.3), (122, 165, 30, 142, 26)), (s(1.2), (116, 165, 42, 142, 38)), (s(1.48), (126, 158, 162, 140, 167)), (s(1.68), (149, 150, 264, 138, 260)), (s(2.0), (141, 150, 250, 138, 245)), (s(2.4), (151, 150, 268, 138, 265)), (s(3.3), (145, 150, 256, 138, 252))])
     f = lambda v: cles(v, (c, 0), (s(.1), 3), (s(.4), -5), (s(.8), 1), (s(1.3), 4), (s(1.7), -5), (s(2.1), 3), (s(2.45), -4), (s(2.8), 5), (s(3.3), 1)) + 1.2 * fort(q, v)
-    epicier(im, m, z, 320, 1560, .80, t, dit_e(q, t, True), "yeux" if paupiere(t, s(1.12), s(2.55)) == "yeux" else "joie", cles(t, (c, 0), (s(.4), .7), (s(1.7), -.9), (s(2.5), .5), (s(3.2), -.2)), f(t), (G, "paume", t < s(1.45)), (D, "doigt" if t < s(1.32) else "paume", t >= s(1.32)))
+    epicier(im, m, z, 320, 1560, .80, t, dit_e(q, t, True), "yeux" if paupiere(t, s(1.12), s(2.55)) == "yeux" else "rire", cles(t, (c, 0), (s(.4), .7), (s(1.7), -.9), (s(2.5), .5), (s(3.2), -.2)), f(t), (G, "paume", t < s(1.45)), (D, "doigt" if t < s(1.32) else "paume", t >= s(1.32)))
     return iris(im, t, s(3.02), C["magasin"], 380, 830, True)
 RAYON = ("4,99 €", "19,99 €", "1,99 €", "49,99 €", "799 €", "2,99 €", "9,99 €", "29,99 €", "0,99 €", "149 €")
 def p_magasin(t):
