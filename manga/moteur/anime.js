@@ -23,7 +23,8 @@ function levreDe(cle, X) {
   const e = s[Math.floor((X.k - p.voixDebut) * 12)]; return !e || e === b[4] ? null : { im: IMAGES[`bouche_${cle}_${e}`], b };
 }
 function plein(c, X, cles, p) {
-  const n = cles.length, m = Math.min(n - 1, Math.floor(X.k / X.d * n)), d = X.d / n, k = X.k - m * d, im = IMAGES[cles[m]];
+  const n = cles.length, T = p.coupes && p.coupes.length === n - 1 ? [0, ...p.coupes, X.d] : cles.concat(0).map((_, i) => i * X.d / n);   // coupes : instants choisis, sinon parts égales
+  let m = 0; while (m < n - 1 && X.k >= T[m + 1]) m++; const d = T[m + 1] - T[m], k = X.k - T[m], im = IMAGES[cles[m]];
   const M = MOUV[(hachage(p.id) + m * 2) % MOUV.length], u = easeInOut(seg(k, 0, d));
   c.save();
   if (p.effet === 'focus' || p.final || p.secousse) secousse(c, p.secousse || 3, X.t);
@@ -58,6 +59,7 @@ const dessineSceneAvant = dessineScene;
 dessineScene = function (c, p, X, enCase) {
   if (enCase) {
     const src = X.plan, L = src.cases ? src.cases.map(k => k.scene) : [src.scene], i = L.findIndex(s => s && s.acteurs === p.acteurs), im = IMAGES[`${src.id}_c${i}`];
+    if (im && src.plan === 'feed') { const u = easeInOut(seg(X.k, 0, X.d)); couvre(c, im, 540, 1008, 1040, 2300, 1.02 + .12 * u, .5, .4, levreDe(`${src.id}_c0`, X)); return; }
     if (im) { let w = 1080, h = 1080, cy = 960;
       if (src.cases) { const P = src.cases[i].poly, a = P.map(q => q[0]), b = P.map(q => q[1]); w = Math.max(...a) - Math.min(...a) + 60; h = Math.max(...b) - Math.min(...b); const moy = b.reduce((u, v) => u + v, 0) / b.length; cy = 960 + (Math.max(...b) + Math.min(...b)) / 2 - moy; h += 40; }
       const u = easeInOut(seg(X.k, 0, X.d)); couvre(c, im, 540, cy, w, h, 1.02 + .1 * (i % 2 ? 1 - u : u), .5, .36); return; }
@@ -81,4 +83,33 @@ PLANS.fin = (c, X) => {
   const im = IMAGES['fiche_' + (X.plan.perso || 'VICTOR')]; if (!im) return finAvant(c, X);
   const garde = tete; tete = c => { c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'brightness(.62) contrast(1.35) saturate(.7)'; couvre(c, im, 540, 960, W, H, 1.02 + .08 * seg(X.k, 0, X.d), .5, .2); c.filter = 'none'; vignette(c, .85, '5,3,10'); };
   finAvant(c, X); tete = garde;
+};
+// saison 2 : prison, live et affiche
+AMBIANCES.prison = AMBIANCES.cuisineNuit;
+const avatarAvant = avatar;
+avatar = function (c, nom, expr, x, y, r, t) {
+  const im = IMAGES['fiche_' + nom]; if (!im) return avatarAvant(c, nom, expr, x, y, r, t);
+  c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip(); couvre(c, im, x, y, r * 2, r * 2, 1.05, .5, .3); c.restore(); trait(c, 4, '#ff6ab8'); c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
+};
+const feedAvant = PLANS.feed;
+PLANS.feed = (c, X) => {   // derrière le téléphone : la chambre de celui qui regarde
+  const im = IMAGES[X.plan.fondImage]; if (!im) return feedAvant(c, X);
+  const garde = decorFlou; decorFlou = e => { e.save(); e.filter = 'blur(18px)'; couvre(e, im, 540, 960, W + 80, H + 80, 1.1, .5, .4); e.restore(); }; feedAvant(c, X); decorFlou = garde;
+};
+const afficheAvant = PLANS.affiche;
+PLANS.affiche = (c, X) => {
+  const i = X.plan.id, M = IMAGES[i], A = IMAGES[i + '_2'], B = IMAGES[i + '_3']; if (!M || !A || !B) return afficheAvant(c, X);
+  const z = lerp(1, 1.05, seg(X.k, 0, X.d)), NOIR = '#07030e';
+  c.fillStyle = NOIR; c.fillRect(0, 0, W, H); couvre(c, M, 540, 640, W + 20, 1340, 1.02 * z, .5, .3); toileAraignee(c, 540, 560, 1, 'rgba(255,170,225,.22)');
+  // en bas : Rayan et Inès dans deux cases penchées
+  const cas = (im, P, cx, fx) => { c.save(); c.beginPath(); P.forEach(([x, y], n) => n ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); c.save(); c.clip(); couvre(c, im, cx, 1210, 620, 640, 1.12 * z, fx, .3);
+    const g = c.createLinearGradient(0, 1150, 0, 1440); g.addColorStop(0, 'rgba(7,3,14,0)'); g.addColorStop(1, 'rgba(7,3,14,.85)'); c.fillStyle = g; c.fillRect(0, 900, W, 640); c.restore(); trait(c, 12, '#ff8ac8'); c.stroke(); c.restore(); };
+  cas(A, [[-20, 1010], [560, 950], [500, 1560], [-20, 1560]], 270, .5); cas(B, [[584, 948], [1100, 895], [1100, 1560], [524, 1560]], 810, .5);
+  const g = c.createLinearGradient(0, 1340, 0, 1560); g.addColorStop(0, 'rgba(7,3,14,0)'); g.addColorStop(1, NOIR); c.fillStyle = g; c.fillRect(0, 1340, W, 220); c.fillStyle = NOIR; c.fillRect(0, 1555, W, H);
+  c.save(); c.translate(540, 1470); c.rotate(-.06); c.fillStyle = '#e0408a'; c.beginPath(); c.moveTo(-620, -90); c.lineTo(620, -110); c.lineTo(600, 100); c.lineTo(-600, 90); c.fill();
+  c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.transform(1, 0, -.15, 1, 0, 0);
+  c.font = '900 52px "Inter"'; c.lineWidth = 12; c.strokeStyle = NOIR; c.strokeText('LE', -330, -95); c.fillStyle = '#fff'; c.fillText('LE', -330, -95);
+  c.font = '900 124px "Inter Display", "Inter"'; c.lineWidth = 20; c.strokeText('MANIPULATEUR', 0, 6); c.fillText('MANIPULATEUR', 0, 6); c.restore();
+  c.textAlign = 'center'; c.fillStyle = '#ffd0ea'; c.font = '900 64px "Inter"'; c.fillText('SAISON 2 · LA TOILE', 540, 1670);
+  c.fillStyle = '#fff'; c.font = 'italic 600 38px "Inter"'; c.fillText('« Elle ne veut pas ton argent.', 540, 1755); c.fillText('Elle veut ta place. »', 540, 1805); vignette(c, .4);
 };

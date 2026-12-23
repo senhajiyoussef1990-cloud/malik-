@@ -129,8 +129,8 @@ def parlants(ep):   # images où l'on voit celui qui parle : [cle, perso, rang d
     J = {j['cle']: j for j in json.load(open(f'../{ep}/images.json'))}; L = []
     for p in json.load(open(f'../../le_manipulateur/{ep}/script.json'))['plans']:
         v = p.get('voix')
-        if not v or v.get('off') or p['plan'] == 'planche': continue
-        for c in (p['id'], p['id'] + '_2', p['id'] + '_3'):
+        if not v or v.get('off') and p['plan'] != 'feed' or p['plan'] == 'planche': continue
+        for c in (p['id'], p['id'] + '_2', p['id'] + '_3', *([p['id'] + '_c0'] if p['plan'] == 'feed' else [])):   # feed : live vu dans un téléphone
             j = J.get(c)
             if not j: continue
             if j.get('duo'): r = [d[0] for d in j['duo']]; v['perso'] in r and L.append((c, v['perso'], (r.index(v['perso']) + .5) / len(r), j['duo'][r.index(v['perso'])][1]))
@@ -150,7 +150,7 @@ def points(ep, L):   # {cle: [largeur du visage, 4 points de la bouche, confianc
 def pistes(ep):   # {plan: 'ffmoe…'} : position de la bouche 12 fois par seconde, d'après la voix (force du son + timbre des voyelles)
     import subprocess; R = f'../../le_manipulateur/{ep}'; E = json.load(open(f'{R}/travail/episode.json')); O = {}; sr = 16000
     for p in E['plans']:
-        if not p.get('voix') or p['voix'].get('off'): continue
+        if not p.get('voix') or p['voix'].get('off') and p['plan'] != 'feed': continue
         x = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f"{R}/voix/{p['id']}.wav", '-af', f"atempo={E['rythme']}", '-ac', '1', '-ar', str(sr), '-f', 's16le', '-']), np.int16) / 32768; a, b = p['voixCoupe']; x = x[int(a * sr):int(b * sr)]
         n = int(np.ceil(len(x) / sr * 12)); x = np.pad(x, 1024); f = np.fft.rfftfreq(2048, 1 / sr); S = np.stack([np.abs(np.fft.rfft(x[int((i + .5) * sr / 12):][:2048] * np.hanning(len(x[int((i + .5) * sr / 12):][:2048])), 2048)) ** 2 for i in range(n)]) if n else np.zeros((0, 1025))
         B = lambda u, v: S[:, (f >= u) & (f < v)].sum(1) + 1e-9; am = np.sqrt(B(150, 4000)); am = am / np.percentile(am, 92); ouv = np.log(B(600, 1150) / B(200, 480)); cla = np.log(B(1700, 3200) / B(200, 1150)); forts = am > .3

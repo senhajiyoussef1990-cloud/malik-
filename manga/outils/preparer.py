@@ -24,8 +24,8 @@ for p in S['plans']:
         n = int(len(x) / 16000 * FPS) + 1
         env = np.array([np.sqrt(np.mean(x[int(i * 16000 / FPS):int((i + 1) * 16000 / FPS)] ** 2) + 1e-9) for i in range(n)])
         env = np.clip(env / (np.percentile(env, 95) + 1e-6), 0, 1)
-        q.update(voixDebut=AVANT, voixDuree=round(d1 - d0, 3), voixCoupe=[round(d0, 3), round(d1, 3)], env=[round(float(v), 2) for v in env])
-        q['duree'] = round(AVANT + (d1 - d0) + (p.get('pad', APRES) * (.4 if RYTHME != 1 else 1)), 3)
+        av = p.get('avant', AVANT); q.update(voixDebut=av, voixDuree=round(d1 - d0, 3), voixCoupe=[round(d0, 3), round(d1, 3)], env=[round(float(v), 2) for v in env])
+        q['duree'] = round(av + (d1 - d0) + (p.get('pad', APRES) * (.4 if RYTHME != 1 else 1)), 3)
     q['debut'] = round(t, 3); t += q['duree']; plans.append(q)
 E = {k: S[k] for k in ('serie', 'numero', 'titre', 'suivant')}; E['rythme'] = RYTHME
 E.update(fps=FPS, duree=round(t, 3), plans=plans)

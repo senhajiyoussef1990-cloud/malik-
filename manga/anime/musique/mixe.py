@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 SR = 48000; ICI = Path(__file__).resolve().parent; n_ = sys.argv[1]; EP = ICI.parent.parent / 'le_manipulateur' / f'ep{n_}'
-E = json.loads((EP / 'travail/episode.json').read_text()); R = E.get('rythme', 1); N = int(E['duree'] * SR); rng = np.random.default_rng(int(n_))
+E = json.loads((EP / 'travail/episode.json').read_text()); R = E.get('rythme', 1); N = int(E['duree'] * SR); rng = np.random.default_rng(int(re.sub(r'\D', '', n_)))
 OUT = ICI.parent / f'ep{n_}' / 'travail'; OUT.mkdir(parents=True, exist_ok=True)
 Z = lambda: np.zeros((N + 4 * SR, 2)); voix, mus, amb, fxb = Z(), Z(), Z(), Z()
 def filt(x, lo=None, hi=None, o=2):
@@ -60,7 +60,6 @@ for a, t0, t1 in seg:
     if a == 'fin': pose(mus, prend('menace', d) * bords(int(d * SR), .05, 2.5), t0, 1.2); continue
     if a == 'choc' and d < 5: continue  # silence : seul l'impact résonne
     if a == 'tension': nom = ('tension', 'tension2')[nt % 2]; nt += 1
-    if nom == 'toile': nom = 'tension2'
     s = prend(nom, d + 1.0); pose(mus, s * bords(len(s), .5 if t0 else .05, 1.2), t0)
 k = int(.3 * SR); c = np.concatenate([[0], np.cumsum(act)]); q = np.arange(len(act)) - k // 2; L = len(act)
 duck = 1 - .62 * (c[np.clip(q + k, 0, L)] - c[np.clip(q, 0, L)]) / k; mus *= duck[:, None]
@@ -68,6 +67,11 @@ duck = 1 - .62 * (c[np.clip(q + k, 0, L)] - c[np.clip(q, 0, L)]) / k; mus *= duc
 def lieu(nom, d):
     x = T_(d); o = lambda f, a=.4: (1 - a + a * np.sin(2 * np.pi * f * x + rng.uniform(0, 6)))[:, None]
     if 'toit' in nom: return filt(br(d), 150, 700) * o(.13) * o(.31, .3) * .10
+    if nom == 'prison':   # bourdonnement des néons et gouttes d'eau qui résonnent
+        s = filt(br(d), None, 160) * .07 + (np.sin(2 * np.pi * 100 * x) * .004 + np.sin(2 * np.pi * 200 * x) * .002)[:, None]
+        for t in np.arange(.7, d - .3, 1.9): y = T_(.09); g = rev(np.sin(2 * np.pi * (900 * y + 4500 * y ** 2)) * np.exp(-y * 45) * .05, g=.9); pose(s, g[:max(0, int((d - t) * SR))], t)
+        return s
+    if nom == 'studio': return filt(br(d), None, 180) * .05 + (np.sin(2 * np.pi * 120 * x) * (1 + .3 * np.sin(2 * np.pi * 7 * x)) * .004)[:, None]   # néon
     if nom == 'pont': return filt(br(d), 400, 2600) * o(.7, .25) * o(1.9, .15) * .022 + filt(br(d), None, 140) * .10
     if nom in ('rue', 'college'): return filt(br(d), None, 260) * o(.09) * .12 + filt(br(d), 500, 1800) * o(.17) * .012
     if nom == 'seminaire': return sum(filt(br(d), f, f * 1.5) * o(r, .5) for f, r in ((260, 2.3), (480, 3.1), (900, 3.9))) * .028

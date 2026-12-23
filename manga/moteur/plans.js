@@ -581,7 +581,7 @@ const PLANS = {
     L.forEach((txt, i) => {
       const deb = .7 + i * (X.d - 1.4) / Math.max(1, n), k2 = easeOut(seg(X.k, deb, deb + .3)); if (k2 <= 0) return;
       const rang = L.filter((_, j) => j > i && X.k >= .7 + j * (X.d - 1.4) / n).length; if (rang > 3) return;
-      const y = 1470 - rang * 92 + (1 - k2) * 60; c.globalAlpha = k2 * (1 - rang * .2);
+      const y = (p.basCom || 1470) - rang * 92 + (1 - k2) * 60; c.globalAlpha = k2 * (1 - rang * .2);
       c.fillStyle = 'rgba(0,0,0,.45)'; c.beginPath(); c.roundRect(244, y - 46, 520, 76, 20); c.fill();
       c.textAlign = 'left'; c.fillStyle = '#ffb0d8'; c.font = '700 24px "Inter"'; c.fillText(txt[0], 264, y - 18); c.fillStyle = '#fff'; c.font = '500 28px "Inter"'; c.fillText(txt[1], 264, y + 16); c.globalAlpha = 1;
     });

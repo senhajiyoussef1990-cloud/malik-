@@ -1,0 +1,102 @@
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+Loading weights:   0%|          | 0/520 [00:00<?, ?it/s]Loading weights:   2%|▏         | 9/520 [00:00<00:20, 25.10it/s]Loading weights:   4%|▎         | 19/520 [00:00<00:11, 42.12it/s]Loading weights:   5%|▍         | 25/520 [00:00<00:12, 39.30it/s]Loading weights:   6%|▌         | 30/520 [00:00<00:14, 33.76it/s]Loading weights:   7%|▋         | 34/520 [00:01<00:14, 32.49it/s]Loading weights:   7%|▋         | 38/520 [00:01<00:15, 31.47it/s]Loading weights:   8%|▊         | 42/520 [00:01<00:17, 27.30it/s]Loading weights:   9%|▊         | 45/520 [00:01<00:18, 25.56it/s]Loading weights:  10%|█         | 53/520 [00:01<00:19, 24.14it/s]Loading weights:  11%|█▏        | 59/520 [00:02<00:22, 20.28it/s]Loading weights:  13%|█▎        | 69/520 [00:02<00:14, 30.10it/s]Loading weights:  14%|█▍        | 73/520 [00:02<00:18, 24.74it/s]Loading weights:  16%|█▌        | 81/520 [00:02<00:15, 29.21it/s]Loading weights:  16%|█▋        | 85/520 [00:02<00:15, 28.67it/s]Loading weights:  17%|█▋        | 89/520 [00:03<00:15, 28.26it/s]Loading weights:  18%|█▊        | 96/520 [00:03<00:13, 31.18it/s]Loading weights:  19%|█▉        | 100/520 [00:03<00:12, 32.64it/s]Loading weights:  20%|██        | 104/520 [00:03<00:12, 32.48it/s]Loading weights:  21%|██        | 108/520 [00:03<00:17, 23.80it/s]Loading weights:  22%|██▏       | 115/520 [00:04<00:15, 25.88it/s]Loading weights:  23%|██▎       | 121/520 [00:04<00:14, 26.95it/s]Loading weights:  25%|██▍       | 129/520 [00:04<00:14, 26.79it/s]Loading weights:  27%|██▋       | 139/520 [00:04<00:13, 27.80it/s]Loading weights:  28%|██▊       | 147/520 [00:05<00:12, 29.30it/s]Loading weights:  29%|██▉       | 153/520 [00:05<00:12, 28.78it/s]Loading weights:  30%|███       | 156/520 [00:05<00:12, 28.49it/s]Loading weights:  31%|███       | 161/520 [00:05<00:11, 31.72it/s]Loading weights:  33%|███▎      | 171/520 [00:05<00:09, 36.55it/s]Loading weights:  34%|███▍      | 179/520 [00:06<00:10, 33.07it/s]Loading weights:  36%|███▌      | 187/520 [00:06<00:10, 32.10it/s]Loading weights:  38%|███▊      | 195/520 [00:06<00:08, 36.65it/s]Loading weights:  39%|███▊      | 201/520 [00:06<00:10, 30.62it/s]Loading weights:  40%|████      | 209/520 [00:07<00:10, 30.18it/s]Loading weights:  42%|████▏     | 217/520 [00:07<00:10, 29.47it/s]Loading weights:  43%|████▎     | 225/520 [00:07<00:10, 28.46it/s]Loading weights:  45%|████▌     | 235/520 [00:08<00:12, 23.68it/s]Loading weights:  48%|████▊     | 249/520 [00:08<00:09, 27.34it/s]Loading weights:  50%|█████     | 262/520 [00:08<00:07, 36.38it/s]Loading weights:  51%|█████▏    | 267/520 [00:09<00:09, 27.70it/s]Loading weights:  53%|█████▎    | 275/520 [00:09<00:08, 29.87it/s]Loading weights:  54%|█████▎    | 279/520 [00:09<00:07, 30.34it/s]Loading weights:  55%|█████▍    | 285/520 [00:09<00:07, 33.08it/s]Loading weights:  56%|█████▌    | 289/520 [00:09<00:09, 24.32it/s]Loading weights:  56%|█████▋    | 293/520 [00:10<00:08, 26.42it/s]Loading weights:  57%|█████▊    | 299/520 [00:10<00:08, 27.60it/s]Loading weights:  60%|█████▉    | 310/520 [00:10<00:05, 40.77it/s]Loading weights:  61%|██████    | 316/520 [00:10<00:08, 24.59it/s]Loading weights:  63%|██████▎   | 330/520 [00:11<00:04, 38.49it/s]Loading weights:  65%|██████▍   | 336/520 [00:11<00:05, 36.70it/s]Loading weights:  66%|██████▌   | 343/520 [00:11<00:05, 34.74it/s]Loading weights:  67%|██████▋   | 348/520 [00:11<00:06, 27.85it/s]Loading weights:  68%|██████▊   | 355/520 [00:11<00:05, 31.37it/s]Loading weights:  69%|██████▉   | 361/520 [00:12<00:05, 26.59it/s]Loading weights:  71%|███████   | 367/520 [00:12<00:05, 29.89it/s]Loading weights:  71%|███████▏  | 371/520 [00:12<00:04, 31.30it/s]Loading weights:  73%|███████▎  | 379/520 [00:12<00:03, 35.45it/s]Loading weights:  74%|███████▍  | 384/520 [00:12<00:03, 35.19it/s]Loading weights:  75%|███████▍  | 388/520 [00:13<00:04, 28.96it/s]Loading weights:  76%|███████▌  | 395/520 [00:13<00:04, 28.37it/s]Loading weights:  78%|███████▊  | 403/520 [00:13<00:03, 30.16it/s]Loading weights:  79%|███████▊  | 409/520 [00:13<00:03, 32.93it/s]Loading weights:  81%|████████  | 419/520 [00:13<00:02, 34.43it/s]Loading weights:  82%|████████▏ | 425/520 [00:14<00:02, 34.23it/s]Loading weights:  82%|████████▎ | 429/520 [00:14<00:02, 33.05it/s]Loading weights:  84%|████████▎ | 435/520 [00:14<00:02, 30.16it/s]Loading weights:  85%|████████▌ | 443/520 [00:14<00:02, 30.41it/s]Loading weights:  87%|████████▋ | 451/520 [00:14<00:01, 37.59it/s]Loading weights:  88%|████████▊ | 457/520 [00:15<00:02, 23.61it/s]Loading weights:  91%|█████████ | 472/520 [00:15<00:01, 39.55it/s]Loading weights:  92%|█████████▏| 479/520 [00:15<00:01, 39.06it/s]Loading weights:  93%|█████████▎| 485/520 [00:15<00:01, 32.02it/s]Loading weights:  94%|█████████▍| 491/520 [00:16<00:00, 29.53it/s]Loading weights:  95%|█████████▌| 495/520 [00:16<00:00, 28.35it/s]Loading weights:  97%|█████████▋| 502/520 [00:16<00:00, 29.63it/s]Loading weights:  97%|█████████▋| 506/520 [00:16<00:00, 28.82it/s]Loading weights:  98%|█████████▊| 511/520 [00:16<00:00, 32.51it/s]Loading weights: 100%|██████████| 520/520 [00:16<00:00, 30.87it/s]
+/tmp/claude-0/venv-img/lib/python3.13/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/cagliostrolab/animagine-xl-4.0: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'cagliostrolab/animagine-xl-4.0'.
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/cagliostrolab/animagine-xl-4.0/revision/main: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:04<00:24,  4.05s/it]Loading pipeline components...:  43%|████▎     | 3/7 [00:04<00:04,  1.15s/it]Loading pipeline components...:  71%|███████▏  | 5/7 [01:51<00:55, 28.00s/it]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights:   1%|          | 2/196 [00:00<01:07,  2.89it/s][A
+Loading weights:  18%|█▊        | 35/196 [00:00<00:02, 53.97it/s][A
+Loading weights:  24%|██▍       | 48/196 [00:01<00:02, 57.41it/s][A
+Loading weights:  30%|██▉       | 58/196 [00:01<00:02, 49.82it/s][A
+Loading weights:  36%|███▌      | 70/196 [00:01<00:02, 59.54it/s][A
+Loading weights:  40%|████      | 79/196 [00:01<00:01, 63.69it/s][A
+Loading weights:  45%|████▍     | 88/196 [00:01<00:01, 69.02it/s][A
+Loading weights:  49%|████▉     | 97/196 [00:01<00:01, 61.76it/s][A
+Loading weights:  54%|█████▎    | 105/196 [00:01<00:01, 65.00it/s][A
+Loading weights:  58%|█████▊    | 114/196 [00:02<00:01, 57.00it/s][A
+Loading weights:  64%|██████▍   | 125/196 [00:02<00:01, 65.92it/s][A
+Loading weights:  68%|██████▊   | 133/196 [00:02<00:01, 56.67it/s][A
+Loading weights:  71%|███████▏  | 140/196 [00:02<00:00, 58.69it/s][A
+Loading weights:  77%|███████▋  | 151/196 [00:02<00:00, 58.77it/s][A
+Loading weights:  86%|████████▌ | 169/196 [00:02<00:00, 82.75it/s][A
+Loading weights:  91%|█████████▏| 179/196 [00:02<00:00, 84.76it/s][A
+Loading weights:  96%|█████████▋| 189/196 [00:03<00:00, 80.02it/s][ALoading weights: 100%|██████████| 196/196 [00:03<00:00, 62.89it/s]
+Loading pipeline components...:  86%|████████▌ | 6/7 [01:54<00:21, 21.36s/it]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+Loading weights:   0%|          | 2/517 [00:01<07:45,  1.11it/s][A
+Loading weights:  10%|▉         | 50/517 [00:02<00:14, 32.05it/s][A
+Loading weights:  12%|█▏        | 61/517 [00:02<00:12, 37.76it/s][A
+Loading weights:  14%|█▎        | 71/517 [00:02<00:11, 39.07it/s][A
+Loading weights:  15%|█▌        | 79/517 [00:02<00:11, 36.50it/s][A
+Loading weights:  16%|█▋        | 85/517 [00:02<00:11, 37.77it/s][A
+Loading weights:  18%|█▊        | 91/517 [00:03<00:12, 34.53it/s][A
+Loading weights:  19%|█▉        | 98/517 [00:03<00:13, 31.12it/s][A
+Loading weights:  21%|██        | 109/517 [00:03<00:09, 42.17it/s][A
+Loading weights:  22%|██▏       | 116/517 [00:03<00:10, 37.18it/s][A
+Loading weights:  23%|██▎       | 121/517 [00:03<00:12, 32.07it/s][A
+Loading weights:  25%|██▌       | 130/517 [00:04<00:11, 33.86it/s][A
+Loading weights:  27%|██▋       | 138/517 [00:04<00:12, 30.15it/s][A
+Loading weights:  28%|██▊       | 146/517 [00:04<00:10, 34.06it/s][A
+Loading weights:  30%|██▉       | 154/517 [00:04<00:10, 36.22it/s][A
+Loading weights:  31%|███▏      | 162/517 [00:05<00:10, 33.39it/s][A
+Loading weights:  32%|███▏      | 166/517 [00:05<00:10, 34.07it/s][A
+Loading weights:  33%|███▎      | 173/517 [00:05<00:10, 32.10it/s][A
+Loading weights:  35%|███▌      | 183/517 [00:05<00:08, 37.48it/s][A
+Loading weights:  36%|███▌      | 187/517 [00:05<00:11, 29.19it/s][A
+Loading weights:  38%|███▊      | 194/517 [00:06<00:11, 27.53it/s][A
+Loading weights:  39%|███▉      | 202/517 [00:06<00:10, 28.67it/s][A
+Loading weights:  41%|████      | 210/517 [00:06<00:10, 28.01it/s][A
+Loading weights:  42%|████▏     | 219/517 [00:06<00:08, 35.23it/s][A
+Loading weights:  43%|████▎     | 224/517 [00:07<00:08, 36.07it/s][A
+Loading weights:  44%|████▍     | 229/517 [00:07<00:10, 28.44it/s][A
+Loading weights:  45%|████▌     | 233/517 [00:07<00:10, 28.24it/s][A
+Loading weights:  46%|████▋     | 240/517 [00:07<00:09, 28.72it/s][A
+Loading weights:  48%|████▊     | 250/517 [00:07<00:06, 40.19it/s][A
+Loading weights:  49%|████▉     | 255/517 [00:08<00:06, 39.16it/s][A
+Loading weights:  50%|█████     | 260/517 [00:08<00:06, 40.20it/s][A
+Loading weights:  51%|█████▏    | 265/517 [00:08<00:08, 31.29it/s][A
+Loading weights:  54%|█████▎    | 277/517 [00:08<00:06, 34.78it/s][A
+Loading weights:  54%|█████▍    | 281/517 [00:08<00:06, 35.34it/s][A
+Loading weights:  56%|█████▌    | 290/517 [00:09<00:07, 30.82it/s][A
+Loading weights:  58%|█████▊    | 298/517 [00:09<00:08, 24.34it/s][A
+Loading weights:  61%|██████    | 314/517 [00:09<00:06, 32.04it/s][A
+Loading weights:  64%|██████▍   | 330/517 [00:10<00:04, 42.07it/s][A
+Loading weights:  65%|██████▌   | 338/517 [00:10<00:04, 43.35it/s][A
+Loading weights:  66%|██████▋   | 343/517 [00:10<00:04, 41.45it/s][A
+Loading weights:  67%|██████▋   | 348/517 [00:10<00:04, 39.37it/s][A
+Loading weights:  68%|██████▊   | 353/517 [00:10<00:05, 31.25it/s][A
+Loading weights:  69%|██████▉   | 357/517 [00:11<00:04, 32.63it/s][A
+Loading weights:  70%|███████   | 362/517 [00:11<00:04, 34.33it/s][A
+Loading weights:  72%|███████▏  | 370/517 [00:11<00:04, 32.16it/s][A
+Loading weights:  73%|███████▎  | 378/517 [00:11<00:04, 29.97it/s][A
+Loading weights:  74%|███████▍  | 382/517 [00:11<00:04, 30.55it/s][A
+Loading weights:  76%|███████▌  | 394/517 [00:11<00:02, 44.65it/s][A
+Loading weights:  77%|███████▋  | 400/517 [00:12<00:02, 46.01it/s][A
+Loading weights:  79%|███████▊  | 407/517 [00:12<00:02, 44.16it/s][A
+Loading weights:  80%|███████▉  | 412/517 [00:12<00:03, 33.00it/s][A
+Loading weights:  81%|████████  | 418/517 [00:12<00:03, 30.26it/s][A
+Loading weights:  82%|████████▏ | 424/517 [00:12<00:02, 31.29it/s][A
+Loading weights:  84%|████████▎ | 432/517 [00:13<00:02, 31.75it/s][A
+Loading weights:  85%|████████▌ | 440/517 [00:13<00:02, 34.47it/s][A
+Loading weights:  86%|████████▋ | 446/517 [00:13<00:01, 38.76it/s][A
+Loading weights:  87%|████████▋ | 451/517 [00:13<00:01, 37.09it/s][A
+Loading weights:  88%|████████▊ | 456/517 [00:13<00:01, 36.75it/s][A
+Loading weights:  89%|████████▉ | 460/517 [00:13<00:01, 30.59it/s][A
+Loading weights:  90%|█████████ | 466/517 [00:14<00:01, 33.72it/s][A
+Loading weights:  91%|█████████ | 470/517 [00:14<00:01, 32.85it/s][A
+Loading weights:  92%|█████████▏| 474/517 [00:14<00:01, 30.01it/s][A
+Loading weights:  93%|█████████▎| 480/517 [00:14<00:01, 28.26it/s][A
+Loading weights:  95%|█████████▍| 490/517 [00:15<00:00, 31.51it/s][A
+Loading weights:  96%|█████████▋| 498/517 [00:15<00:00, 31.74it/s][A
+Loading weights:  97%|█████████▋| 504/517 [00:15<00:00, 34.94it/s][A
+Loading weights:  99%|█████████▉| 514/517 [00:15<00:00, 46.45it/s][ALoading weights: 100%|██████████| 517/517 [00:15<00:00, 33.57it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [02:10<00:00, 19.80s/it]Loading pipeline components...: 100%|██████████| 7/7 [02:10<00:00, 18.58s/it]
+No LoRA keys associated to CLIPTextModel found with the prefix='text_encoder'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModel related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
+No LoRA keys associated to CLIPTextModelWithProjection found with the prefix='text_encoder_2'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModelWithProjection related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
+The config attributes {'skip_prk_steps': True} were passed to LCMScheduler, but are not expected and will be ignored. Please verify your scheduler_config.json configuration file.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+epMAELLE buste_0 MAELLE 32
