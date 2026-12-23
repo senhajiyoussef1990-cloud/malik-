@@ -15,9 +15,27 @@ def bouton(fait):
     im, d, k = HB.toile(430, 120); d.rounded_rectangle([6 * k, 6 * k, 424 * k, 114 * k], 30 * k, fill=((46, 125, 80) if fait else (214, 34, 34)) + (255,), outline=HB.ENCRE + (255,), width=7 * k); d.text(((188 if fait else 215) * k, 58 * k), "ABONNÉ" if fait else "S’ABONNER", font=HB.police(HB.OSW, 70 * k), fill=(255, 255, 255, 255), anchor="mm")
     if fait: d.line([(322 * k, 60 * k), (344 * k, 82 * k), (384 * k, 36 * k)], fill=(255, 255, 255, 255), width=12 * k, joint="curve")
     return HB.fini(im)
+_acteur = acteur; POSE = {}
+def releve():
+    """pose des personnages à la dernière image du film (plan « fin » à RACC) : l'écran de fin en part"""
+    global acteur
+    import ep99_nb as N9; v = N9.acteur; N9.acteur = lambda im, m, z, q, x, y, k, t, L, R, b, e, *a: POSE.__setitem__(q, (L[0], R[0], a))
+    try: p_fin(RACC)
+    finally: N9.acteur = v
+RACC = TOTAL - .45; DEPART = {}
+def acteur(im, m, z, q, x, y, k, u, L, R, bouche, yeux, *a):
+    """même personnage, mais l'écart avec la pose finale du film s'efface en douceur (aucun saut au raccord)"""
+    if not POSE: releve()
+    if q not in DEPART:
+        if u: image_fin(0.)
+        else: DEPART[q] = (L[0], R[0], a)
+    e = math.exp(-5 * u) * (1 - ss(seg(u, .6, 1.2))); f = lambda v, p, d: tuple(i + (j - l) * e for i, j, l in zip(v, p, d)); P, D = POSE[q], DEPART[q]
+    _acteur(im, m, z, q, x, y, k, u, (f(L[0], P[0], D[0]), L[1]), (f(R[0], P[1], D[1]), R[1]), bouche, yeux, *f(a, P[2], D[2]))
 def image_fin(u):
-    im, m = cadre_nb(tele(), 1.06, 540, 930); z = 1.06; n = rayons(u + 60, 12, 200, 138, .16); im = dans_ecran(im, m, z, HB.film(n, u), z * (ECRAN[2] - ECRAN[0]) * KT / 1080 * 1.08); X, Y = m((ECRAN[0] + ECRAN[2]) / 2 * KT, (ECRAN[1] + ECRAN[3]) / 2 * KT); ok = u >= CLIC; r = u - CLIC
-    HB.tourne(im, HB.texte("ABONNE-TOI !", 104, HB.JAUNE, 12), X, Y - 150, HB.ressort(seg(u, .08, .48)), -2 + .8 * math.sin(u * 4)); k = HB.ressort(seg(u, .45, .85)) * (1 - .10 * math.sin(math.pi * seg(r, -.06, .16)) + .05 * math.sin(math.pi * seg(r, .16, .40))); dx = -44 * ss(seg(r, .02, .3)); HB.tourne(im, bouton(ok), X + dx, Y - 12, k)
+    z = 1 + .012 * (RACC - C["fin"]) + .01 * (1 - math.exp(-1.2 * u)); im, m = cadre_nb(tele(), z, 540, 930); n = rayons(u + RACC, 12, 214, 150, .16); n[:] = n * .92
+    if u < .16: [HB.tourne(n, l, 540, 960 + y, 1 - ss(seg(u, 0, .17)), -2) for l, y in logo()]
+    im = dans_ecran(im, m, z, HB.film(n, u + RACC), z * (ECRAN[2] - ECRAN[0]) * KT / 1080 * 1.08); X, Y = m((ECRAN[0] + ECRAN[2]) / 2 * KT, (ECRAN[1] + ECRAN[3]) / 2 * KT); ok = u >= CLIC; r = u - CLIC
+    HB.tourne(im, HB.texte("ABONNE-TOI !", 104, HB.JAUNE, 12), X, Y - 150, HB.ressort(seg(u, .12, .5)), -2 + .8 * math.sin(u * 4)); k = HB.ressort(seg(u, .45, .85)) * (1 - .10 * math.sin(math.pi * seg(r, -.06, .16)) + .05 * math.sin(math.pi * seg(r, .16, .40))); dx = -44 * ss(seg(r, .02, .3)); HB.tourne(im, bouton(ok), X + dx, Y - 12, k)
     if r > .12: HB.tourne(im, cloche(), X + 232, Y - 12, .92 * HB.ressort(seg(r, .12, .5)), 20 * math.sin((r - .3) * 26) * math.exp(-1.5 * max(0, r - .3)) if r > .3 else 0, 1, None)
     f = lambda v: cles(v, (0, 6), (.4, 1), (.9, 4), (1.5, 0), (CLIC, 2), (CLIC + .25, 7), (CLIC + .7, 3), (3.6, 5), (4.4, 1), (5.2, 5), (6, 3)); g = lambda v: cles(v, (0, 3), (.5, -4), (1.1, 2), (1.8, -4), (CLIC + .1, -5), (CLIC + .4, 6), (CLIC + .8, -3), (CLIC + 1.2, 5), (4, -2), (4.7, 4), (5.4, -2), (6, 3)); o = retard(g, u, g=3); w = 16 * math.sin(u * 8.4) * ss(seg(r, .1, .4))
     acteur(im, m, z, "mouton", 838, 1985, .92, u, (canal(u, [(0, (119, 130, 206, 80, 195)), (CLIC, (119, 130, 206, 80, 195)), (CLIC + .25, (130, 130, 218, 80, 205)), (CLIC + .5, (118, 130, 205, 80, 194)), (CLIC + .8, (128, 130, 215, 80, 203)), (4.0, (120, 130, 207, 80, 196)), (6, (122, 130, 208, 80, 197))]), "m_grille"), ((22 + w * .15, 108, 294 + w, 90, 306 + w * 1.4), "m_ouverte"), "sourire", paupiere(u, .7, 2.0, 3.7, 5.1) or "base", .7 * math.sin(u * 2.4), g(u), o, o)
