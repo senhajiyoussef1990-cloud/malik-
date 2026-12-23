@@ -107,7 +107,8 @@ def p_tete(t):
 ZB["epicier"] = [(405, 292), (566, 292), (566, 384), (405, 384)]
 PEAU = manche_nb(243, 204, 10, (40, 38, 25), 5, 25, 3); PEAU.man = [np.float32((246,) * 3), np.float32((214,) * 3)]
 TOILE_E = manche_nb(126, 92, 10, (54, 51, 47), 5.5, 52, 17); TOILE_E.man = [np.float32((140,) * 3), np.float32((104,) * 3)]
-EP_G, EP_D = (268, 398), (508, 392)                                       # épaules : près de nous, puis l'autre
+SANS["epicier_bras"] = [(144, 343), (241, 367), (271, 391), (282, 452), (271, 504), (244, 534), (226, 569), (206, 592), (144, 592)]
+EP_G, EP_D = (262, 412), (532, 412)                                       # épaules : près de nous, puis l'autre
 def bras_ep(im, G, S, c, nom, mir, t, ph=0.):
     """avant-bras nu, manche retroussée au coude"""
     a1, l1, a2, l2, ah = c; a1 += .8 * math.sin(4.1 * t + ph); a2 += 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); AR.manche(im, G, PEAU, *q, plis=0); g, an, di = gant(nom); pose_calque(im, g, G @ AR.cale(an, di, q[2], ah, 1.12, mir)); AR.manche(im, G, TOILE_E, *AR.squelette(S, a1, l1 * .45, a1, l1 * .42), plis=0)
@@ -116,7 +117,7 @@ def corps_ep():
     f = f"{B1}/nb_epicier_sansbras.png"; b = lire(f"{B1}/nb_epicier.png").copy()
     if os.path.exists(f): b[:768] = accorde(b[:768], lire(f))
     else: print("manque", f)
-    return net_im(b)
+    c = net_im(b); return calque(c, ~polygone(c.shape, SANS["epicier_bras"]), .6)
 def epicier(im, m, z, x, y, k, t, bouche="base", yeux="base", corp=0., tet=0., L=None, Rr=None):
     """L, Rr = (angles, main, miroir) ; sans bras donnés : mains jointes (dessin d'origine)"""
     if L is None: return humain(im, m, z, "epicier", x, y, k, t, bouche, yeux, corp, tet)
@@ -125,13 +126,12 @@ def dit_e(k, t, joie=False): b = dit("epicier", k, t); return "joie" if joie and
 MARTIN = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_martin", "CHEZ\nMARTIN", ENS_MARTIN, 230), z, cx, cy, t, c, d, zoom)
 DUPONT = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_dupont", "CHEZ\nDUPONT", ENS_DUPONT, 230), z, cx, cy, t, c, d, zoom)
 BAS_L = (100, 165, 78, 150, 80); BAS_R = (72, 160, 96, 150, 96)          # bras le long du tablier
-ETAGE = ((800, 640), (800, 860), (800, 1080)); RONDS_P = (("1 F", 2.16), ("2 F", 3.04), ("10 F", 3.72))
+ETAGE = ((850, 640), (850, 850), (850, 1060)); RONDS_P = (("1 F", 2.16), ("2 F", 3.04), ("10 F", 3.72))
 def p_ronds(t):
     """« L'épicier affiche des prix ronds : un franc, deux francs, dix francs. »"""
     c = C["ronds"]; s = lambda x: T["o04a"] + x; im, m, z = MARTIN(1.05, 545, 955, t, RONDS, 5.7)
-    for (x, y), (tx, d) in zip(ETAGE, RONDS_P): HB.tourne(im, prix_nb(tx, 142), x, y, HB.ressort(seg(t, s(d - .02), s(d + .38))), 4 + 1.2 * math.sin(t * 3 + y))
-    H = lambda a_: (a_ - 6, 158, a_ - 14, 158, a_ - 12)
-    D = canal(t, [(c, BAS_R), (s(1.90), BAS_R), (s(2.12), (18, 158, -52, 150, -46)), (s(2.45), (8, 158, -34, 156, -28)), (s(2.86), (10, 158, -32, 156, -26)), (s(3.06), (22, 158, -14, 160, -8)), (s(3.5), (20, 158, -16, 158, -11)), (s(3.72), (40, 158, 14, 160, 20)), (s(4.1), (36, 158, 10, 158, 14)), (s(4.6), (38, 158, 12, 158, 17))])
+    for (x, y), (tx, d) in zip(ETAGE, RONDS_P): HB.tourne(im, prix_nb(tx, 130), x, y, HB.ressort(seg(t, s(d - .02), s(d + .38))), 4 + 1.2 * math.sin(t * 3 + y))
+    D = canal(t, [(c, BAS_R), (s(1.90), BAS_R), (s(2.12), (18, 142, -52, 126, -46)), (s(2.45), (8, 142, -34, 132, -28)), (s(2.86), (10, 142, -32, 132, -26)), (s(3.06), (22, 142, -14, 136, -8)), (s(3.5), (20, 142, -16, 134, -11)), (s(3.72), (40, 142, 14, 136, 20)), (s(4.1), (36, 142, 10, 134, 14)), (s(4.6), (38, 142, 12, 134, 17))])
     G = canal(t, [(c, BAS_L), (s(.3), (104, 165, 70, 150, 72)), (s(.7), (126, 165, 24, 140, 20)), (s(1.1), (120, 165, 34, 142, 30)), (s(1.6), (127, 165, 22, 140, 18)), (s(2.2), (118, 165, 40, 142, 36)), (s(4.6), (122, 165, 32, 142, 28))])
     f = lambda v: cles(v, (c, 0), (c + 1.2, 3), (c + 2.2, -2), (s(.3), 2), (s(.8), -2), (s(1.5), 2), (s(2.2), -5), (s(2.7), -1), (s(3.1), 1), (s(3.4), 3), (s(3.75), 6), (s(4.4), 3))
     epicier(im, m, z, 330, 1530, .80, t, "joie", "yeux" if paupiere(t, c + .9, c + 2.6, s(1.0), s(2.7)) == "yeux" else "joie", cles(t, (c, 0), (s(.6), -.6), (s(2.2), .6), (s(3.8), 1.0), (s(4.5), .5)), f(t), (G, "paume", True), (D, "doigt", False)); return im
@@ -147,10 +147,10 @@ def p_curieux(t):
     return im
 def p_jaloux(t):
     """« Il écrit 99 centimes au lieu d'un franc… et il vend plus que moi ! »"""
-    c = C["jaloux"]; s = lambda x: T["o05a"] + x; im, m, z = MARTIN(1.62, 470, 905, t, c, 4.0); q = "o05a"
+    c = C["jaloux"]; s = lambda x: T["o05a"] + x; im, m, z = MARTIN(1.50, 420, 905, t, c, 4.0); q = "o05a"
     for tx, d, x, y in (("0,99 F", .40, 770, 330), ("1 F", 1.76, 800, 560)): HB.tourne(im, prix_nb(tx, 142 if d < 1 else 120), x, y, HB.ressort(seg(t, s(d), s(d + .38))) * (1 + .12 * math.sin(math.pi * seg(t, s(2.86), s(3.16))) if d < 1 else 1), -5 if d < 1 else 5 + 1.2 * math.sin(t * 3), 1 if d < 1 else 1 - .45 * ss(seg(t, s(2.7), s(3.0))))
     D = canal(t, [(c, BAS_R), (s(-.04), BAS_R), (s(.20), (20, 158, -56, 150, -50)), (s(.42), (6, 158, -38, 156, -30)), (s(.8), (16, 158, -48, 150, -42)), (s(1.2), (8, 158, -38, 156, -31)), (s(1.6), (14, 158, -44, 152, -38)), (s(1.8), (24, 158, -18, 156, -12)), (s(2.2), (20, 158, -24, 154, -18)), (s(2.6), (52, 160, 60, 150, 58)), (s(2.86), (10, 158, -58, 150, -62)), (s(3.1), (18, 158, -46, 150, -48)), (s(3.36), (6, 158, -64, 150, -70)), (s(3.9), (14, 158, -52, 150, -55))])
-    G = canal(t, [(c, BAS_L), (s(2.5), (104, 165, 74, 150, 76)), (s(2.86), (168, 160, 232, 146, 238)), (s(3.1), (158, 160, 220, 146, 224)), (s(3.36), (170, 160, 236, 146, 243)), (s(3.9), (162, 160, 226, 146, 231))])
+    G = canal(t, [(c, BAS_L), (s(2.5), (104, 165, 74, 150, 76)), (s(2.68), (128, 158, 160, 140, 165)), (s(2.88), (150, 150, 266, 138, 262)), (s(3.1), (142, 150, 252, 138, 247)), (s(3.36), (153, 150, 270, 138, 267)), (s(3.9), (146, 150, 258, 138, 254))])
     f = lambda v: cles(v, (c, 0), (s(.1), 3), (s(.4), -4), (s(.9), 2), (s(1.3), -2), (s(1.8), 4), (s(2.3), 6), (s(2.7), 1), (s(2.95), -6), (s(3.3), 3), (s(3.6), -5), (s(3.9), -3)) + 1.2 * fort(q, v)
     epicier(im, m, z, 330, 1530, .80, t, dit_e(q, t), "yeux" if paupiere(t, c + .1, s(1.62), s(2.42)) == "yeux" else "surpris" if t > s(2.66) else "base", cles(t, (c, 0), (s(.4), .6), (s(1.8), 1.0), (s(2.5), .2), (s(2.9), -1.0), (s(3.6), -.5)), f(t), (G, "paume", False), (D, "doigt" if t < s(2.56) else "paume", t >= s(2.56))); return im
 def retourne(im, t, t0, x, y, taille, a_, b_, deg):
@@ -160,9 +160,9 @@ NEUFS = tuple((float(x), float(y), float(k), float(d), float(a_)) for x, y, k, d
 def p_etiq(t):
     """« L'épicier change toutes ses étiquettes. Partout, des neuf apparaissent. »"""
     c = C["etiq"]; s = lambda x: T["o08b"] + x; im, m, z = MARTIN(1.05, 545, 955, t, c, 4.0)
-    for (x, y), a_, b_, d in zip(ETAGE, ("1 F", "2 F", "10 F"), ("0,99 F", "1,99 F", "9,99 F"), (.58, .92, 1.26)): retourne(im, t, s(d), x, y, 134, a_, b_, 4 + 1.2 * math.sin(t * 3 + y))
-    D = canal(t, [(c, BAS_R), (s(.30), BAS_R), (s(.52), (4, 158, -46, 152, -40)), (s(.70), (12, 158, -30, 158, -24)), (s(.88), (18, 158, -20, 158, -14)), (s(1.06), (22, 158, -8, 160, -2)), (s(1.24), (34, 158, 8, 160, 14)), (s(1.42), (40, 158, 18, 160, 24)), (s(1.9), (52, 160, 50, 150, 50)), (s(2.2), (12, 158, -62, 150, -66)), (s(2.6), (20, 158, -48, 150, -50)), (s(3.0), (8, 158, -66, 150, -71)), (s(3.8), (15, 158, -56, 150, -59))])
-    G = canal(t, [(c, BAS_L), (s(1.8), (104, 165, 72, 150, 74)), (s(2.2), (166, 160, 236, 146, 243)), (s(2.6), (157, 160, 222, 146, 227)), (s(3.0), (169, 160, 240, 146, 248)), (s(3.8), (161, 160, 229, 146, 235))])
+    for (x, y), a_, b_, d in zip(ETAGE, ("1 F", "2 F", "10 F"), ("0,99 F", "1,99 F", "9,99 F"), (.58, .92, 1.26)): retourne(im, t, s(d), x - (14 if t > s(d) + .16 else 0), y, 114, a_, b_, 4 + 1.2 * math.sin(t * 3 + y))
+    D = canal(t, [(c, BAS_R), (s(.30), BAS_R), (s(.52), (4, 142, -46, 128, -40)), (s(.70), (12, 142, -30, 134, -24)), (s(.88), (18, 142, -20, 134, -14)), (s(1.06), (22, 142, -8, 136, -2)), (s(1.24), (34, 142, 8, 136, 14)), (s(1.42), (40, 142, 18, 136, 24)), (s(1.9), (52, 160, 50, 150, 50)), (s(2.2), (34, 150, -78, 146, -82)), (s(2.6), (40, 150, -66, 146, -69)), (s(3.0), (32, 150, -82, 146, -87)), (s(3.8), (37, 150, -72, 146, -76))])
+    G = canal(t, [(c, BAS_L), (s(1.8), (104, 165, 72, 150, 74)), (s(1.98), (128, 158, 160, 140, 165)), (s(2.2), (150, 150, 266, 138, 262)), (s(2.6), (142, 150, 252, 138, 247)), (s(3.0), (153, 150, 271, 138, 268)), (s(3.8), (146, 150, 259, 138, 255))])
     f = lambda v: cles(v, (c, 0), (s(.3), 3), (s(.62), -5), (s(.95), -1), (s(1.3), 4), (s(1.8), 0), (s(2.2), -6), (s(2.6), 2), (s(3.0), -4), (s(3.5), 3)); j = t > s(1.7)
     epicier(im, m, z, 330, 1530, .80, t, "ouvert" if s(2.1) < t < s(2.6) else "joie" if t > s(.4) else "base", "yeux" if paupiere(t, s(.12), s(1.62), s(3.1)) == "yeux" else "joie" if t > s(.2) else "base", cles(t, (c, 0), (s(.6), .7), (s(1.4), 1.0), (s(2.2), -1.0), (s(3.0), -.3)), f(t), (G, "paume", False), (D, "doigt" if t < s(1.9) else "paume", t >= s(1.9)))
     for x, y, k, d, a_ in NEUFS: HB.tourne(im, HB.texte("9", int(k), (250, 250, 250), 12), x, y - 10 * math.sin(t * 3 + x), HB.ressort(seg(t, s(2.10 + d), s(2.48 + d))), a_ + 4 * math.sin(t * 4 + y))
@@ -183,11 +183,11 @@ def iris(im, t, t0, t1, x=540, y=900, ferme=False):
     return im
 def p_joyeux(t):
     """« Un centime de moins, et ils ont l'impression de faire une affaire ! »"""
-    c = C["joyeux"]; s = lambda x: T["o09b"] + x; q = "o09b"; im, m, z = MARTIN(1.30, 520, 960, t, c, 3.5)
+    c = C["joyeux"]; s = lambda x: T["o09b"] + x; q = "o09b"; im, m, z = MARTIN(1.30, 480, 960, t, c, 3.5)
     for w, x0, k, d, p_ in ((passante, 560, .76, 0., .84), (passant, 60, .82, .1, .92), (passante, -330, .74, .3, .80)): marche(im, m, z, w(), x0, 1600, k, t, c - d, p_)
     HB.tourne(im, prix_nb("0,99 F", 140), 780, 400, HB.ressort(seg(t, s(.10), s(.48))), 5 + 1.4 * math.sin(t * 3.4))
     D = canal(t, [(c, (52, 160, 60, 150, 58)), (s(-.02), (52, 160, 60, 150, 58)), (s(.22), (24, 158, -48, 150, -42)), (s(.46), (12, 158, -34, 156, -27)), (s(.75), (22, 158, -44, 152, -38)), (s(1.1), (16, 158, -36, 154, -30)), (s(1.36), (40, 158, 20, 150, 20)), (s(1.66), (10, 158, -56, 150, -60)), (s(2.0), (20, 158, -42, 150, -44)), (s(2.4), (10, 158, -58, 150, -62)), (s(2.7), (22, 158, -40, 150, -41)), (s(3.3), (14, 158, -52, 150, -55))])
-    G = canal(t, [(c, (112, 165, 50, 146, 48)), (s(.3), (122, 165, 30, 142, 26)), (s(1.2), (116, 165, 42, 142, 38)), (s(1.66), (160, 160, 228, 146, 234)), (s(2.0), (152, 160, 214, 146, 218)), (s(2.4), (163, 160, 231, 146, 238)), (s(3.3), (156, 160, 222, 146, 227))])
+    G = canal(t, [(c, (112, 165, 50, 146, 48)), (s(.3), (122, 165, 30, 142, 26)), (s(1.2), (116, 165, 42, 142, 38)), (s(1.48), (126, 158, 162, 140, 167)), (s(1.68), (149, 150, 264, 138, 260)), (s(2.0), (141, 150, 250, 138, 245)), (s(2.4), (151, 150, 268, 138, 265)), (s(3.3), (145, 150, 256, 138, 252))])
     f = lambda v: cles(v, (c, 0), (s(.1), 3), (s(.4), -5), (s(.8), 1), (s(1.3), 4), (s(1.7), -5), (s(2.1), 3), (s(2.45), -4), (s(2.8), 5), (s(3.3), 1)) + 1.2 * fort(q, v)
     epicier(im, m, z, 320, 1560, .80, t, dit_e(q, t, True), "yeux" if paupiere(t, s(1.12), s(2.55)) == "yeux" else "joie", cles(t, (c, 0), (s(.4), .7), (s(1.7), -.9), (s(2.5), .5), (s(3.2), -.2)), f(t), (G, "paume", t < s(1.45)), (D, "doigt" if t < s(1.32) else "paume", t >= s(1.32)))
     return iris(im, t, s(3.02), C["magasin"], 380, 830, True)
@@ -203,20 +203,20 @@ def p_milliers(t):
     """« Elle ne coûte rien au vendeur, et elle trompe notre œil des milliers de fois »"""
     c = C["milliers"]; s = lambda x: T["o10b"] + x; im = rayons(t, 16, 220, 172); m = lambda x, y: (x, y); z = 1.; e2 = seg(t, s(1.62), s(2.04)); v = ss(seg(t, s(1.50), s(1.84)))
     f = lambda v_: cles(v_, (c, -2), (s(.4), 4), (s(.8), -4), (s(1.2), 3), (s(1.8), -5), (s(2.6), -8), (s(3.6), -5))
-    humain(im, m, z, "vendeur", 540, 1880, .98, t, "ferme" if t < s(1.7) else "base", "yeux" if paupiere(t, s(.62), s(2.3)) == "yeux" else "base", .8 * math.sin(t * 2.6), f(t), ((338, 438), canal(t, [(c, (120, 118, 150, 101, 152)), (s(.3), (158, 118, 214, 101, 216)), (s(.9), (150, 118, 204, 101, 204)), (s(1.7), (160, 118, 226, 101, 229)), (s(2.4), (154, 118, 214, 101, 216)), (s(3.6), (161, 118, 226, 101, 230))]), "paume", False), ((532, 440), canal(t, [(c, (62, 118, 40, 101, 38)), (s(.3), (46, 118, -34, 101, -36)), (s(.9), (54, 118, -22, 101, -20)), (s(1.7), (44, 118, -46, 101, -48)), (s(2.4), (50, 118, -34, 101, -34)), (s(3.6), (43, 118, -46, 101, -50))]), "paume", True))
-    if v < 1: HB.tourne(im, HB.texte("COÛT", 120, (250, 250, 250), 12), 540, 330, HB.ressort(seg(t, s(.22), s(.6))), -3, 1 - v); HB.tourne(im, prix_nb("0 F", 190), 540, 530, HB.ressort(seg(t, s(.52), s(.92))) * (1 - .3 * v), 3 + 1.5 * math.sin(t * 4), 1 - v)
+    humain(im, m, z, "vendeur", 540, 1890, .86, t, "ferme" if t < s(1.7) else "base", "yeux" if paupiere(t, s(.62), s(2.3)) == "yeux" else "base", .8 * math.sin(t * 2.6), f(t), ((338, 438), canal(t, [(c, (120, 118, 150, 101, 152)), (s(.3), (158, 118, 214, 101, 216)), (s(.9), (150, 118, 204, 101, 204)), (s(1.7), (160, 118, 226, 101, 229)), (s(2.4), (154, 118, 214, 101, 216)), (s(3.6), (161, 118, 226, 101, 230))]), "paume", False), ((532, 440), canal(t, [(c, (62, 118, 40, 101, 38)), (s(.3), (46, 118, -34, 101, -36)), (s(.9), (54, 118, -22, 101, -20)), (s(1.7), (44, 118, -46, 101, -48)), (s(2.4), (50, 118, -34, 101, -34)), (s(3.6), (43, 118, -46, 101, -50))]), "paume", True))
+    if v < 1: HB.tourne(im, HB.texte("COÛT", 120, (250, 250, 250), 12), 540, 280, HB.ressort(seg(t, s(.22), s(.6))), -3, 1 - v); HB.tourne(im, prix_nb("0 F", 190), 540, 560, HB.ressort(seg(t, s(.52), s(.92))) * (1 - .3 * v), 3 + 1.5 * math.sin(t * 4), 1 - v)
     if e2 > 0:
-        a_ = (t - s(1.6)) * 2.5; q = HB.ressort(e2); O = [(math.sin(a_ + i * math.pi / 4), i, a_ + i * math.pi / 4) for i in range(8)]; tour = lambda pr: [HB.tourne(im, prix_nb(RAYON[i], 74), 540 + 400 * q * math.cos(w), 520 + 215 * q * sn, q * (.78 + .26 * sn), 5 * math.cos(w)) for sn, i, w in sorted(O) if (sn > 0) == pr]
-        tour(False); g, p = globe(); HB.tourne(im, g, 540, 520, 1.85 * q, 0); HB.tourne(im, p, 540 + 88 * q * math.cos(a_ * 1.5), 528 + 40 * q * math.sin(a_ * 1.5), 1.7 * q); tour(True)
+        a_ = (t - s(1.6)) * 2.5; q = HB.ressort(e2); O = [(math.sin(a_ + i * math.pi / 4), i, a_ + i * math.pi / 4) for i in range(8)]; tour = lambda pr: [HB.tourne(im, prix_nb(RAYON[i], 74), 540 + 400 * q * math.cos(w), 440 + 205 * q * sn, q * (.78 + .26 * sn), 5 * math.cos(w)) for sn, i, w in sorted(O) if (sn > 0) == pr]
+        tour(False); g, p = globe(); HB.tourne(im, g, 540, 440, 1.85 * q, 0); HB.tourne(im, p, 540 + 88 * q * math.cos(a_ * 1.5), 448 + 40 * q * math.sin(a_ * 1.5), 1.7 * q); tour(True)
         n = int(9999 * min(1, seg(t, s(2.30), s(3.35))) ** 1.6)
-        if n > 0: HB.tourne(im, HB.texte("× " + f"{n:,}".replace(",", " "), 150, (250, 250, 250), 13), 540, 945, HB.ressort(seg(t, s(2.28), s(2.62))), -3)
+        if n > 0: HB.tourne(im, HB.texte("× " + f"{n:,}".replace(",", " "), 150, (250, 250, 250), 13), 540, 800, HB.ressort(seg(t, s(2.28), s(2.62))), -3)
     return im
 def cerveau_nb(im, m, z, x, y, k, t, L, Rr, sorte="", tet=0.):
     X, Y = m(x, y); G = place(X, Y, k * z, (415, 1150)) @ rot((415, 1140), tet * .5); bras_nb(im, G, ST["cerveau"], (175, 560), L, "doigt", True, t, 0); bras_nb(im, G, ST["cerveau"], (690, 560), Rr, "paume", True, t, 2); pose_calque(im, cerveau(sorte), G)
 def p_effet(t):
     """« Les chercheurs appellent ça l'effet du chiffre de gauche. Il marche même quand on le connaît. Il faut juste prendre le temps d'arrondir. »"""
     c = C["effet"]; s = lambda x: T["o12a"] + x; r = lambda x: T["o12b"] + x; im = rayons(t); m = lambda x, y: (x, y); z = 1.
-    for tx, y, d in (("L’EFFET DU", 190, 1.40), ("CHIFFRE DE GAUCHE", 335, 1.84)): HB.tourne(im, HB.texte(tx, 128, (250, 250, 250), 13), 540, y, HB.ressort(seg(t, s(d), s(d + .38))), -2 + .6 * math.sin(t * 3))
+    for tx, y, d in (("L’EFFET DU", 190, 1.40), ("CHIFFRE DE GAUCHE", 335, 1.84)): HB.tourne(im, HB.texte(tx, 112, (250, 250, 250), 12), 540, y, HB.ressort(seg(t, s(d), s(d + .38))), -2 + .6 * math.sin(t * 3))
     ex, ey, ty = 540, 610, 165; e, px, my = HB.etiquette("9,99 €", ty, **GRIS); ox = ex - e.shape[1] / 2; k = HB.ressort(seg(t, c + .04, c + .44)); tr = r(2.22); pale = ss(seg(t, r(.14), r(.5))) * (1 - ss(seg(t, r(1.5), r(1.8))))
     if t < tr + .16:
         u = seg(t, tr, tr + .32); kx = max(.03, math.cos(math.pi * u)); q = lambda i: cv2.resize(i, (max(2, int(i.shape[1] * kx)), i.shape[0]), interpolation=cv2.INTER_AREA) if u > 0 else i; HB.tourne(im, q(e), ex, ey, k)

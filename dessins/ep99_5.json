@@ -1,0 +1,24 @@
+[
+ {
+  "nom": "nb_epicier_tete_rire",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_epicier_tete.png"
+  ],
+  "prompt": "Change only the expression of the face: he is now a very happy laughing man. His two white eyebrows are now two high round arches, raised far above the glasses, no worried wrinkles on the forehead. His eyes are wide open, cheerful, looking to the right. Under the moustache his mouth is a big open happy smile, curved upwards, with a row of white upper teeth. The big white moustache and the glasses stay exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 3
+ },
+ {
+  "nom": "nb_epicier_tete_sourire",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_epicier_tete.png"
+  ],
+  "prompt": "Change only the expression of the face: he is now a proud and cheerful man. His two white eyebrows are now two high round arches, raised far above the glasses, smooth forehead. Under the moustache his closed mouth is a wide simple smile line curved upwards, with small round smiling cheeks. The big white moustache and the glasses stay exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 5
+ }
+]
