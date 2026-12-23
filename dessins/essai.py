@@ -1,4 +1,4 @@
-"""Scène d'essai « vrai dessin animé » (grille-pain, 9 s) : dessins successifs, AUCUNE déformation, pieds fixes, plans coupés net.
+"""Scène d'essai « vrai dessin animé » (grille-pain, 9 s) : dessins successifs, AUCUNE déformation, pieds fixes, plans coupés net, pas d’ombre sous les personnages (demandes de l’utilisateur).
 usage : /root/venvs/img/bin/python essai.py [--images t1,t2,...]   -> dessins/sortie/ESSAI_dessin_anime.mp4 (1080x1350, 30 i/s)"""
 import sys, os, subprocess, functools, cv2, numpy as np
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(ICI, "../outils_commun"))
@@ -27,13 +27,15 @@ def dessin(nom, bouche="base", yeux="base"):
     for var, zone in ((bouche, BOUCHE[q]), (yeux, YEUX[q])):
         if var == "base": continue
         f = f"{BRUT}/{nom}_tete_{var}.png"
-        if not os.path.exists(f): f = f"{BRUT}/{BASE[q]}_tete_{var}.png"
+        if not os.path.exists(f) and nom.split("_")[1] in ("demi", "doigt", "tendu"): f = f"{BRUT}/{BASE[q]}_tete_{var}.png"
+        if var == "o" and not os.path.exists(f): f = f.replace("_o.png", "_mi.png")
         if not os.path.exists(f): print("manque", nom, var); continue
         v = d.copy(); v[y:y + h, x:x + l] = cv2.resize(lire(f), (l, h), interpolation=cv2.INTER_AREA); d = change(d, v, zone)
     p, t, s = PIED[q]; return Pose(d, p, trous=t, sol=s)
 
 # --------------------------------------------------------------- son : quand chaque réplique commence
-A, B, FIN = .30, 5.10, 9.00
+APERCU = os.environ.get("APERCU")                                        # début seulement, avec les dessins déjà prêts
+A, B, FIN = .30, 5.10, 5.0 if APERCU else 9.00
 P2, P3, P4 = A + 2.80, B - .10, B + 2.42                                # coupes : gros plan mouton | plan large | renard | mouton inquiet
 # bouches calées sur les syllabes : (instant dans la réplique, forme)
 BA = [(0, "o"), (.16, "o"), (.30, "mi"), (.40, "o"), (.52, "mi"), (.60, "base"), (.76, "mi"), (.84, "base"), (1.02, "mi"), (1.20, "o"), (1.50, "mi"), (1.66, "ferme"),
@@ -62,7 +64,7 @@ def cadre(z, cx, cy):
     return np.clip(im, 0, 255), lambda x, y: ((x - cx) * z + W / 2, (y - cy) * z + H / 2)
 XM, YM, KM, XR, YR, KR = 790, 1262, .80, 335, 1222, .90
 def pose(im, m, z, nom, x, y, k, **o):
-    X, Y = m(x, y); ombre(im, X + 5 * z, Y + 4 * z, 235 * k * z); rendre(im, dessin(nom, **o), x=X, y=Y, k=k * z)
+    X, Y = m(x, y); rendre(im, dessin(nom, **o), x=X, y=Y, k=k * z)
 
 @functools.lru_cache(None)
 def fond(plan): return cadre(*{1: (1.5, 705, 775), 2: (1., 540, 675), 3: (1.72, 395, 523), 4: (1.6, 760, 752)}[plan])
@@ -75,8 +77,9 @@ def image(t):
         pose(im, m, z, "mouton_presente", XM, YM, KM, bouche=bouche(BA, t - A) or "ferme", yeux="yeux" if cligne(t, A + 1.68) else "base")
     elif plan == 2:
         n = suite(t - P2, (.14, "mouton_demi"), (9, "mouton_serre"))
+        if APERCU: n = "mouton_presente" if t < A + 3.74 else "mouton_serre"
         pose(im, m, z, "renard_croise", XR, YR, KR, yeux="yeux" if cligne(t, P2 + .95) else "base")
-        b = bouche(BA, t - A) if n == "mouton_serre" else "base"
+        b = bouche(BA, t - A) if n == "mouton_serre" and not APERCU or n == "mouton_presente" else "base"
         pose(im, m, z, n, XM, YM, KM, bouche=b)
     elif plan == 3:
         n = suite(t - P3, (.42, "renard_croise"), (.14, "renard_demi"), (9, "renard_doigt"))
@@ -109,7 +112,7 @@ if __name__ == "__main__":
         n = 4; vs += [np.zeros_like(vs[0])] * (-len(vs) % n); cv2.imwrite(sys.argv[3], np.vstack([np.hstack(vs[i:i + n]) for i in range(0, len(vs), n)])); sys.exit()
     SX = f"{R}/neuf99/audio"; out = f"{ICI}/sortie/ESSAI_dessin_anime.mp4"
     son = [(f"{R}/neuf99/voix/s02a.mp3", A, 1.), (f"{R}/neuf99/voix/s02b.mp3", B, 1.), (f"{SX}/sfx_ding.wav", .02, .22), (f"{SX}/sfx_swish.wav", P2 - .02, .30), (f"{SX}/sfx_swish.wav", P3 + .38, .22), (f"{SX}/sfx_boing.wav", P4 + .02, .35)]
-    e = []; f = ""
+    son = [x for x in son if x[1] < FIN]; e = []; f = ""
     for i, (p, d, v) in enumerate(son): e += ["-i", p]; f += f"[{i + 1}:a]aresample=48000,volume={v},adelay={int(d * 1000)}:all=1[a{i}];"
     f += "".join(f"[a{i}]" for i in range(len(son))) + f"amix=inputs={len(son)}:normalize=0,alimiter=limit=.95,apad,atrim=0:{FIN}[a]"
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", *e, "-filter_complex", f, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium",
