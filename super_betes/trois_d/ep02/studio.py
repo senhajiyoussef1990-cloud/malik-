@@ -216,6 +216,10 @@ def rendu(pose, acteurs, ombre=.45, marge=.05):   # acteurs : objets recalculés
             if z_ == 'gi': cy.use_fast_gi = True; cy.fast_gi_method = 'REPLACE'; cy.ao_bounces_render = 1; sc.world.light_settings.distance = 4
             if z_ == 'net': cam_ = sc.camera.data; cam_.dof.use_dof = False
             if z_ == 'tuile': cy.use_auto_tile = False
+            if z_ == 'seul': [setattr(o, 'hide_render', True) for o in bpy.data.objects if o not in acteurs and o.type in ('MESH', 'CURVES')]
+            if z_ == 'sansact': [setattr(o, 'hide_render', True) for o in acteurs]
+            if z_ == 'plat': cy.max_bounces = cy.diffuse_bounces = cy.transmission_bounces = cy.glossy_bounces = 1
+            if z_ == 'transp': cy.transparent_max_bounces = 2
     mailles = [o for o in acteurs if o.type == 'MESH' and len(o.data.vertices)]
     def zone():
         X = []
