@@ -1,0 +1,156 @@
+[
+ {
+  "nom": "nb_vendeur_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no cuffs. Only his head, neck, bow tie and the sleeveless body of his striped suit jacket and vest remain, with the lapels, buttons and pocket flaps, closed by a complete dark ink outline on both sides from the shoulders down to the hem. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_vendeur_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_vendeur_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hair, no face, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. The bow tie stays. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cliente_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_cliente_buste.png"
+  ],
+  "prompt": "Remove only the raised arm on the right side of the picture: no sleeve, no cuff, no hand there. The dark jacket is closed on that side by a complete dark ink outline from the shoulder down to the hem. Plain white background where this arm was. The other arm with the basket stays. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cliente_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_cliente_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no feather, no hair, no face, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. The white collar stays. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_epicier_corps",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_epicier_buste.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hair, no face, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. The shirt collar, the apron and both arms stay. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_vendeur_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his smiling mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. The thin moustache stays. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_vendeur_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. The thin moustache stays. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_vendeur_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now closed in a wide cunning smile, lips together. The thin moustache stays. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_vendeur_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cliente_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_cliente_tete.png"
+  ],
+  "prompt": "Change only the mouth: her smiling mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cliente_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_cliente_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cliente_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_cliente_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now closed in a happy smile, lips together. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cliente_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_cliente_tete.png"
+  ],
+  "prompt": "Change only the eyes: both her eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_epicier_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_epicier_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed behind the glasses, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ }
+]
