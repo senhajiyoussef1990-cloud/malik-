@@ -42,7 +42,7 @@ def p_cliente(t):
 @functools.lru_cache(None)
 def cerveau(sorte=""):
     b = lire(f"{B1}/nb_cerveau.png").copy(); f = f"{B1}/nb_cerveau_corps{sorte}.png"
-    if os.path.exists(f): b[:832] = accorde(b[:832], lire(f))
+    if os.path.exists(f): b[:832] = accorde(b[:832], lire(f)); b[832:960, 575:] = 255      # reste de l'ancien gant
     else: print("manque", f)
     return net_im(b)
 def p_cerveau(t):
@@ -51,7 +51,7 @@ def p_cerveau(t):
     ty = 215; k0 = HB.ressort(seg(t, c, c + .4)); e, px, my = HB.etiquette("9,99 €", ty, fond=GRIS["fond"], encre=GRIS["fond"]); ox = 540 - e.shape[1] / 2; HB.tourne(im, e, 540, 440, k0)
     gl = lambda txt, x, y, q=0., k=1., op=1.: HB.tourne(im, HB.texte(txt, ty, (20, 20, 20), 0), 540 + (x - 540) * k0, 440 + (y - 440) * k0, k * k0, q, op)
     u = max(0., t - ca); xm = ox + (px[1] + px[4]) / 2; xe = ox + px[5]; tre = 5 * math.sin(t * 60) * seg(t, s(2.02), ca) * (t < ca); gl(",99", xm + tre + 130 * u, my + 440 - e.shape[0] / 2 - 380 * u + 2600 * u * u, 150 * u) if u < 1.1 else None
-    v = ss(seg(t, ca + .20, ca + .44)); x9 = xe * (1 - v) + (ox + px[1] + 70) * v; g = ss(seg(t, s(2.66), s(2.90))); yp = my + 440 - e.shape[0] / 2; kg = 1 + .28 * g; dx = 78 * g; gl("9", ox + (px[0] + px[1]) / 2 + dx, yp, 0, kg); gl("€", x9 + ty * .24 + dx + 26 * g, yp, 0, kg)
+    v = ss(seg(t, ca + .20, ca + .44)); x9 = xe * (1 - v) + (ox + px[1] + 70) * v; g = ss(seg(t, s(2.66), s(2.90))); yp = my + 440 - e.shape[0] / 2; kg = 1 + .28 * g; dx = 168 * g; gl("9", ox + (px[0] + px[1]) / 2 + dx, yp, 0, kg); gl("€", x9 + ty * .24 + dx + 26 * g, yp, 0, kg)
     f = lambda v: cles(v, (c, -2), (s(.3), 2), (s(.9), -2), (s(1.5), 2), (s(1.9), -3), (s(2.3), 2), (s(2.7), -3), (s(3.0), 3), (s(3.45), -3), (s(3.75), 3), (s(4.1), 0)); Y0 = 1690; X, Y = m(560, Y0); G = place(X, Y, .92 * z, (415, 1150)) @ rot((415, 1140), f(t) * .5)
     L = canal(t, [(c, (150, 120, 232, 110, 236)), (s(1.8), (150, 120, 232, 110, 236)), (s(2.2), (160, 120, 262, 110, 268)), (s(2.6), (152, 120, 240, 110, 246)), (s(3.4), (150, 120, 236, 110, 240)), (s(3.6), (166, 120, 268, 110, 275)), (s(3.8), (150, 120, 250, 110, 252)), (s(4), (162, 120, 268, 110, 274))])
     Rb = canal(t, [(c, (30, 118, -50, 100, -52)), (s(.8), (34, 118, -44, 100, -45)), (s(1.6), (30, 118, -52, 100, -54)), (s(2.2), (-6, 112, -118, 112, -120)), (s(2.7), (-4, 112, -114, 112, -116)), (s(3.3), (-6, 112, -117, 112, -119)), (s(3.6), (24, 118, -40, 100, -42)), (s(4), (28, 118, -46, 100, -47))])
