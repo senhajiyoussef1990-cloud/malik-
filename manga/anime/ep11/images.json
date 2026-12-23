@@ -2,11 +2,11 @@
 {
 "cle": "p01",
 "perso": "INES",
-"action": "wide shot, full body, facing viewer, sitting on bed, hugging knees, holding smartphone with both hands, looking down at phone, pink glow on face, faint smile, alone, messy room",
-"decor": "small bedroom, indoors, night, dark room, pink phone light, window, deep shadows",
+"action": "full body, facing viewer, twintails, sitting on bed, knees up, holding smartphone with both hands, looking down at phone, pink glow on face, faint smile, alone",
+"decor": "girl's bedroom, bed with pillows, indoors, night, dark room, window with night sky",
 "w": 768,
 "h": 1344,
-"graine": 39112
+"graine": 101
 },
 {
 "cle": "p02",
@@ -110,11 +110,11 @@
 {
 "cle": "p10",
 "perso": "INES",
-"action": "portrait, head and shoulders, three-quarter view, looking down at smartphone, absent expression, pink light on face",
+"action": "portrait, head and shoulders, facing viewer, looking down, absent expression, pink light on face, closed mouth",
 "decor": "small apartment kitchen, indoors, warm evening light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 50086
+"graine": 110
 },
 {
 "cle": "p11",
@@ -146,20 +146,20 @@
 {
 "cle": "p14",
 "perso": "RAYAN",
-"action": "upper body, from side, leaning toward door, listening, worried expression, closed mouth, pink light from below, plain dark red coat",
-"decor": "dark apartment hallway, indoors, night, closed door",
+"action": "upper body, facing viewer, standing in the dark, worried expression, looking to the side, closed mouth, pink light from below, plain dark red coat",
+"decor": "dark apartment hallway, indoors, night",
 "w": 768,
 "h": 1344,
-"graine": 1124
+"graine": 114
 },
 {
 "cle": "p16",
 "perso": "MAELLE",
-"action": "portrait, head and shoulders, facing viewer, looking at viewer, delighted, sparkling eyes, hands together near cheek, bright smile",
-"decor": "influencer livestream studio, pink neon lights, ring light, purple room, bokeh, blurry background",
+"action": "portrait, head and shoulders, facing viewer, centered, looking at viewer, delighted, sparkling eyes, hands together, bright smile",
+"decor": "pink neon lights, glowing ring light behind, purple room, bokeh, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 5
+"graine": 117
 },
 {
 "cle": "p17",
@@ -173,11 +173,11 @@
 {
 "cle": "p18",
 "perso": "MAELLE",
-"action": "portrait, face, close-up, facing viewer, looking at viewer, gentle intimate smile, half-closed eyes, soft light",
-"decor": "influencer livestream studio, pink neon lights, purple room, bokeh, blurry background",
+"action": "portrait, face, facing viewer, centered, looking at viewer, gentle intimate smile, half-closed eyes, soft light, closed mouth",
+"decor": "pink neon lights, purple room, bokeh, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 91282
+"graine": 119
 },
 {
 "cle": "p19_c0",
@@ -209,11 +209,11 @@
 {
 "cle": "p20",
 "perso": "RAYAN",
-"action": "cowboy shot, facing viewer, standing in doorway, hand on door, worried expression, backlighting, plain dark red coat",
-"decor": "bedroom doorway, dark hallway behind, night",
+"action": "upper body, facing viewer, centered, standing in doorway, hand on door frame, worried expression, raised eyebrows, plain dark red coat",
+"decor": "bedroom doorway, hallway behind, night, warm lamp light",
 "w": 768,
 "h": 1344,
-"graine": 20761
+"graine": 120
 },
 {
 "cle": "p21",
@@ -245,20 +245,20 @@
 {
 "cle": "p24",
 "perso": "RAYAN",
-"action": "portrait, face, close-up, facing viewer, shocked, wide eyes, small pupils, pale face, closed mouth, sweat, plain dark red coat",
-"decor": "dark background, purple shadow, blurry background",
+"action": "portrait, face, facing viewer, centered, full face visible, shocked, wide eyes, small pupils, sweat, closed mouth, plain dark red coat",
+"decor": "dark purple background, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 45236
+"graine": 124
 },
 {
 "cle": "p25",
 "perso": "YANIS",
-"action": "upper body, three-quarter view, holding smartphone, looking at phone, puzzled, scratching head, plain solid black cap",
+"action": "upper body, facing viewer, centered, holding smartphone, puzzled, one eyebrow raised, scratching head, plain solid black cap",
 "decor": "city rooftop, daytime, grey cloudy sky, city skyline",
 "w": 768,
 "h": 1344,
-"graine": 13477
+"graine": 125
 },
 {
 "cle": "p25_2",
@@ -272,20 +272,20 @@
 {
 "cle": "p26",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, three-quarter view, serious, sharp eyes, thinking, plain dark red coat",
+"action": "portrait, head and shoulders, facing viewer, centered, serious, thinking, closed mouth, bright face, plain dark red coat",
 "decor": "city rooftop, daytime, grey cloudy sky, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 53837
+"graine": 126
 },
 {
 "cle": "p28",
 "perso": "INES",
-"action": "upper body, facing viewer, lying on bed, holding smartphone above face, sad expression, teary eyes, closed mouth",
+"action": "upper body, facing viewer, sitting on bed, holding smartphone with both hands at chest, looking down at phone, sad expression, teary eyes, closed mouth",
 "decor": "small bedroom, indoors, daytime, grey light, curtains closed",
 "w": 768,
 "h": 1344,
-"graine": 30314
+"graine": 128
 },
 {
 "cle": "p29",
@@ -299,11 +299,11 @@
 {
 "cle": "p30",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, facing viewer, gentle worried eyes, leaning forward, plain dark red coat",
-"decor": "small bedroom, indoors, dim blue light, blurry background",
+"action": "portrait, head and shoulders, facing viewer, centered, gentle worried eyes, raised eyebrows, soft expression, closed mouth, bright face, plain dark red coat",
+"decor": "small bedroom, indoors, soft lamp light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 28342
+"graine": 130
 },
 {
 "cle": "p31",
@@ -335,11 +335,11 @@
 {
 "cle": "p35",
 "perso": "NADIA",
-"action": "upper body, facing viewer, holding a small cardboard box with pink ribbon, surprised, raised eyebrows",
+"action": "upper body, facing viewer, flat chest, loose shirt, holding a small pink gift box with ribbon, surprised, raised eyebrows",
 "decor": "small apartment kitchen, indoors, morning light, window",
 "w": 768,
 "h": 1344,
-"graine": 20176
+"graine": 135
 },
 {
 "cle": "p36",
@@ -371,29 +371,29 @@
 {
 "cle": "p40",
 "perso": "RAYAN",
-"action": "portrait, face, close-up, facing viewer, shocked, wide eyes, small pupils, sweat, holding a pink card, plain dark red coat",
+"action": "portrait, face, facing viewer, centered, full face visible, shocked, wide eyes, small pupils, sweat, closed mouth, plain dark red coat",
 "decor": "small apartment kitchen, indoors, dark shadow, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 6852
+"graine": 140
 },
 {
 "cle": "p42",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, facing viewer, looking at viewer, determined, sharp glare, shadow over half of face, plain dark red coat",
-"decor": "small apartment kitchen, indoors, dark, red light, blurry background",
+"action": "portrait, head and shoulders, facing viewer, centered, looking at viewer, determined, sharp glare, amber eyes, closed mouth, plain dark red coat",
+"decor": "small apartment kitchen, indoors, evening, dark, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 70395
+"graine": 142
 },
 {
 "cle": "p43",
 "perso": "MAELLE",
-"action": "upper body, facing viewer, sitting in chair, cold expression, no smile, expressionless, holding smartphone, pink light",
-"decor": "influencer livestream studio, neon lights turned off, dark room, ring light behind",
+"action": "upper body, facing viewer, centered, sitting in chair, crossed arms, cold expression, expressionless, closed mouth, pink light on face",
+"decor": "dark room, pink neon lights, glowing ring light behind",
 "w": 768,
 "h": 1344,
-"graine": 81314
+"graine": 143
 },
 {
 "cle": "p44",
@@ -416,47 +416,47 @@
 {
 "cle": "p02_2",
 "perso": "",
-"action": "close-up, smartphone held in small hands, screen glowing pink with heart symbols, no face, yellow sleeves",
+"action": "1girl, solo, close-up of hands, holding smartphone, big pink heart on screen, yellow sleeves, head out of frame",
 "decor": "dark bedroom, night, pink light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 45986
+"graine": 102
 },
 {
 "cle": "p05_2",
 "perso": "RAYAN",
-"action": "upper body, three-quarter view, looking at viewer, index finger raised, explaining, serious, plain dark red coat",
+"action": "upper body, facing viewer, centered, looking at viewer, confident smile, closed mouth, open hand gesture, plain dark red coat",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 29981
+"graine": 103
 },
 {
 "cle": "p14_2",
 "perso": "",
-"action": "no humans, scenery, closed wooden door at end of dark hallway, bright pink light leaking from under the door, light on floor, ominous",
-"decor": "dark apartment hallway, indoors, night",
+"action": "no humans, scenery, front view of a single closed white bedroom door, pink light glowing through the gap under the door, pink light on floor",
+"decor": "dark hallway, indoors, night, dark walls",
 "w": 768,
 "h": 1344,
-"graine": 16023
+"graine": 115
 },
 {
 "cle": "p15_c0",
 "perso": "MAELLE",
-"action": "upper body, facing viewer, looking at viewer, waving, warm bright smile, closed eyes smile",
-"decor": "influencer livestream studio, pink neon lights, ring light, purple room, bokeh, blurry background",
+"action": "upper body, facing viewer, centered, looking at viewer, waving hand, warm bright smile",
+"decor": "pink neon lights, glowing ring light behind, purple room, bokeh, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 16273
+"graine": 116
 },
 {
 "cle": "p16_2",
 "perso": "MAELLE",
-"action": "upper body, facing viewer, leaning toward viewer, reaching toward viewer, loving smile, tilted head, heart shaped light reflections in eyes",
-"decor": "influencer livestream studio, pink neon lights, ring light, purple room, bokeh, blurry background",
+"action": "upper body, facing viewer, centered, leaning forward, loving smile, tilted head, closed mouth",
+"decor": "pink neon lights, glowing ring light behind, purple room, bokeh, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 88001
+"graine": 118
 },
 {
 "cle": "p18_2",
@@ -479,11 +479,11 @@
 {
 "cle": "p26_2",
 "perso": "RAYAN",
-"action": "portrait, face, close-up, facing viewer, intense stare, determined expression, plain dark red coat",
+"action": "portrait, face, facing viewer, centered, full face visible, intense stare, determined expression, closed mouth, plain dark red coat",
 "decor": "city rooftop, daytime, grey cloudy sky, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 85284
+"graine": 127
 },
 {
 "cle": "p28_2",
@@ -506,10 +506,10 @@
 {
 "cle": "p45_2",
 "perso": "MAELLE",
-"action": "portrait, head and shoulders, facing viewer, chin resting on hand, evil gentle smile, glowing pink eyes, dark, spider web shadow",
-"decor": "dark livestream studio, pink neon light, blurry background",
+"action": "portrait, head and shoulders, facing viewer, centered, evil gentle smile, glowing pink eyes, closed mouth, shadow on face, white blazer",
+"decor": "dark room, pink neon light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 66886
+"graine": 145
 }
 ]
