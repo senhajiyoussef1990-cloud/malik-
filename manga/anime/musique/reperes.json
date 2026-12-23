@@ -277,7 +277,7 @@
   "p01": "tension",
   "p04": "strategie@0",
   "p05": "action^p09",
-  "p11": "adieu~p11",
+  "p10": "adieu~p11",
   "p12": "calme",
   "p13": "strategie^p14"
  },
@@ -293,7 +293,7 @@
  "J14": {
   "p01": "adieu~p01",
   "p02": "tension",
-  "p05": "strategie@21.82",
+  "p04": "strategie@21.82",
   "p06": "adieu~p06",
   "p08": "calme",
   "p09": "adieu^p11",
@@ -339,7 +339,6 @@
   "p01": "silence",
   "p02": "strategie@0",
   "p04": "action@14",
-  "p06": "tension",
   "p07": "calme",
   "p08": "strategie@0",
   "p10": "adieu^p11",
@@ -358,11 +357,10 @@
   "p01": "tension",
   "p04": "adieu~p04",
   "p08": "famille",
-  "p10": "adieu@39.26",
+  "p09": "adieu~p10",
   "p11": "calme",
-  "p12": "tension",
-  "p13": "action@14",
-  "p14": "adieu~p15"
+  "p12": "strategie@7.27",
+  "p14": "adieu@0"
  },
  "J22": {
   "p01": "tension",
@@ -423,10 +421,7 @@
   "p03": "strategie^p04",
   "p05": "adieu~p05",
   "p06": "calme",
-  "p07": "tension",
-  "p08": "adieu~p08",
-  "p09": "silence",
-  "p10": "strategie@36.36"
+  "p07": "strategie^p10"
  },
  "J29": {
   "p01": "calme",
@@ -434,8 +429,7 @@
   "p05": "adieu~p06",
   "p08": "calme",
   "p09": "silence",
-  "p10": "strategie@21.82",
-  "p11": "action@28.8"
+  "p10": "action^p11"
  },
  "J30": {
   "p01": "famille",
