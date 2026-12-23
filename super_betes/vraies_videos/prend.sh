@@ -1,0 +1,1 @@
+id=$1; [ -s clips/$id.mp4 ] && exit; for v in hd_1920_1080_25fps hd_1920_1080_30fps hd_1920_1080_24fps hd_1920_1080_50fps hd_1920_1080_60fps uhd_3840_2160_25fps uhd_3840_2160_30fps uhd_3840_2160_24fps; do curl -sf -m 60 -o clips/$id.mp4 https://videos.pexels.com/video-files/$id/$id-$v.mp4 && echo "$id $v" && exit; done; rm -f clips/$id.mp4; echo "$id absent"
