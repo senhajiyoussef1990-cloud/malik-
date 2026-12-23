@@ -32,9 +32,9 @@ for p in P:
 TH = {}
 def theme(nom):
     if nom not in TH:
-        x, _ = sf.read(ICI / 'themes' / f'{nom}.flac'); w = SR // 2; e = np.array([rms(x[i:i + w]) for i in range(0, len(x) - w, w)]); m = np.median(e)
-        d = int(np.argmax(e > .6 * m)) * w; f = len(e) - int(np.argmax(e[::-1] > .6 * m)); x = x[d:f * w]
-        TH[nom] = [x / rms(x) * .09, 0]
+        base, _, debut = nom.partition('@'); x, _ = sf.read(ICI / 'themes' / f'{base}.flac'); w = SR // 2; e = np.array([rms(x[i:i + w]) for i in range(0, len(x) - w, w)]); m = np.median(e)
+        d = int(np.argmax(e > .6 * m)) * w; f = len(e) - int(np.argmax(e[::-1] > .6 * m)); x = x[0 if debut else d:f * w]
+        TH[nom] = [x / rms(x) * .09, int(float(debut or 0) * SR)]   # 'action@18.6' : on entre à 18,6 s du thème
     return TH[nom]
 def prend(nom, d):  # suite du thème là où il s'était arrêté, bouclé en fondu
     x, pos = theme(nom); n = int(d * SR); s = np.zeros((n, 2)); k = 0; f = SR * 2
