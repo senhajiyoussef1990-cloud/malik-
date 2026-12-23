@@ -1,0 +1,90 @@
+[
+ {
+  "nom": "mouton_presente_buste_leve",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Change only the arms: he now lifts the toaster up high with the arm on the left, the toaster is higher than his cap at the left side of the picture, his other hand is open and raised with joy. Same head, same face, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_buste_tendu",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Change only the arm on the right: he now stretches this arm forward and his index finger almost touches the toaster. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_buste_sanstete",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "prompt": "Remove the head completely: no head, no cap, no ears, no wool, no face. Only the headless clothes and arms remain: an empty open shirt collar with the red bow tie, the vest, both arms and the toaster. Plain white background where the head was. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_buste_sanstete",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_buste.png"
+  ],
+  "prompt": "Remove the head completely: no head, no ears, no neck, no fur. Only the headless suit remains: an empty open shirt collar with the orange tie, the jacket and the crossed arms. Plain white background where the head was. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_sansoreilles",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Remove only the two ears: he has no ears any more, the cream curly wool continues where the ears were attached. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_doute_tete_regard",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_doute_tete.png"
+  ],
+  "prompt": "Change only the eyes: his pupils now look far to the left side of the picture and up, eyebrows even more worried. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_presente_tete_joie",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
+  ],
+  "prompt": "Change only the eyes and the mouth: his eyes are now closed with joy, curved like two happy arches, big open laughing mouth. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "renard_croise_buste_paume",
+  "refs": [
+   "/home/user/malik-/dessins/zones/renard_croise_buste.png"
+  ],
+  "prompt": "Change only the arms: he now shrugs, both forearms open on each side of his body at waist height, palms up, elbows close to the body. The hands do not touch or cover his head. Same head, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ }
+]
