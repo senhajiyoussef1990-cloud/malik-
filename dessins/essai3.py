@@ -106,17 +106,20 @@ def image3(t):
 
 if __name__ == "__main__":
     os.makedirs(f"{ICI}/sortie", exist_ok=True)
-    if ARGS3:
+    if ARGS3[:1] == ["--images"]:
         ts = [float(x) for x in ARGS3[1].split(",")]; n = 6; vs = [cv2.resize(sous_titre(image3(t), t).clip(0, 255).astype(np.uint8), None, fx=.3, fy=.3, interpolation=cv2.INTER_AREA) for t in ts]
         vs += [np.zeros_like(vs[0])] * (-len(vs) % n); cv2.imwrite(ARGS3[2], np.vstack([np.hstack(vs[i:i + n]) for i in range(0, len(vs), n)])); sys.exit()
-    from multiprocessing import Pool
     N = int(FIN * FPS); tmp = f"{ICI}/sortie/morceaux3"; os.makedirs(tmp, exist_ok=True); J = 12
     def morceau(j):
-        cv2.setNumThreads(1); d, f = N * j // J, N * (j + 1) // J
+        d, f = N * j // J, N * (j + 1) // J
         p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-qp", "8", "-pix_fmt", "yuv420p", "-threads", "1", f"{tmp}/{j}.mp4"], stdin=subprocess.PIPE)
         for i in range(d, f): t = i / FPS; p.stdin.write(sous_titre(image3(t), t).clip(0, 255).astype(np.uint8).tobytes())
         p.stdin.close(); p.wait(); return j
-    with Pool(4) as P: P.map(morceau, range(J), chunksize=1)
+    if ARGS3[:1] == ["--part"]:                                          # quatre programmes séparés (OpenCV se bloque si on duplique un processus déjà démarré)
+        cv2.setNumThreads(1)
+        for j in range(int(ARGS3[1]), J, 4): morceau(j); print("morceau", j, flush=True)
+        sys.exit()
+    ps = [subprocess.Popen([sys.executable, os.path.abspath(__file__), "--part", str(w)]) for w in range(4)]; assert not any([p.wait() for p in ps]), "un morceau a échoué"
     open(f"{tmp}/l.txt", "w").write("".join(f"file '{j}.mp4'\n" for j in range(J)))
     SX = f"{R}/neuf99/audio"; out = f"{ICI}/sortie/ESSAI_dessin_anime_v3.mp4"
     son = [(f"{R}/neuf99/voix/s02a.mp3", A, 1.), (f"{R}/neuf99/voix/s02b.mp3", B, 1.), (f"{SX}/sfx_ding.wav", .02, .22), (f"{SX}/sfx_swish.wav", a(1.70), .28), (f"{SX}/sfx_swish.wav", P2 - .02, .22), (f"{SX}/sfx_swish.wav", b(.36), .22), (f"{SX}/sfx_boing.wav", P4 + .05, .35), (f"{SX}/sfx_ding.wav", P5 + .40, .30)]
