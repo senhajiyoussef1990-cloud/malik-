@@ -27,7 +27,9 @@ def sans(q, pose):
     s = lire(f); r = cle(f"{q}_{ref}")[:s.shape[0]]; s = accorde(r, s); bas = {"mouton": 520, "renard": 345}[q]
     d = masque_diff(r, s); d[bas:] = False; lab, n = ndi.label(d); d = lab == 1 + np.argmax(ndi.sum(d, lab, range(1, n + 1)))
     if pose == "doute": d &= ~(polygone(d.shape, TARTINES[0]) | polygone(d.shape, TARTINES[1]))
-    m = pad(d); a = cv2.GaussianBlur(ndi.binary_dilation(m, iterations=2).astype(np.float32), (0, 0), 1.2)[..., None]
+    m = pad(d); g = m.copy()
+    if pose == "leve": g[:s.shape[0] - 16] = True                        # tête et bras se touchent : le buste vient tout entier du dessin sans tête
+    a = cv2.GaussianBlur(ndi.binary_dilation(g, iterations=2).astype(np.float32), (0, 0), 1.2)[..., None]
     return (p * (1 - a) + plein(s) * a).astype(np.uint8), m
 
 @functools.lru_cache(None)
@@ -61,7 +63,18 @@ def tete(q, pose, bouche="base", yeux="base"):
     d = dessin(f"{q}_{pose}", bouche, yeux).brut.copy(); _, m = sans(q, pose); p, t, sol = PIED[q]
     if q == "mouton":
         v, la = oreilles()[2:]; a = cv2.GaussianBlur(la.astype(np.float32), (0, 0), .8)[..., None]; d = (d * (1 - a) + v * a).astype(np.uint8)
+        if pose == "leve":                                               # tête complète dessinée sans le bras devant : oreille du fond et visière entières
+            x, y, l, h = TETE[q]; e = np.full(d.shape, 255, np.uint8); e[y:y + h, x:x + l] = cv2.resize(lire(f"{B1}/mouton_leve_tete_seule.png"), (l, h), interpolation=cv2.INTER_AREA)
+            z = np.zeros(m.shape, bool); z[:460, :330] = True; a = cv2.GaussianBlur(z.astype(np.float32), (0, 0), .8)[..., None]
+            d = (d * (1 - a) + e * a).astype(np.uint8); m = m.copy(); m[:, :330] = False; m[:444, :330] = True
     return calque(detoure(d, t, None), m)
+
+@functools.lru_cache(None)
+def tete_avant(bouche, yeux):
+    """pose « leve » : visage et laine, devant le bras (sans l'oreille du fond ni le bout de la visière, qui restent derrière)"""
+    c = tete("mouton", "leve", bouche, yeux); X = np.arange(832)[None, :]; Y = np.arange(c.shape[0])[:, None]
+    d = (X < 288) & (Y < 246) | polygone(c.shape, [(225, 246), (303, 262), (305, 279), (312, 289), (329, 293), (327, 318), (318, 332), (317, 352), (300, 362), (225, 362)])
+    return calque(c, ~d, .5)
 
 TARTINES = [[(317, 474), (322, 465), (334, 460), (362, 462), (374, 470), (377, 482), (385, 514), (330, 518)], [(378, 482), (381, 470), (392, 461), (414, 458), (430, 464), (437, 476), (434, 490), (426, 520), (382, 516)]]
 @functools.lru_cache(None)
@@ -86,12 +99,12 @@ def perso(im, m, z, q, pose, x, y, k, bouche="base", yeux="base", corp=0., tet=0
     if a is not None and q == "mouton": pose_calque(im, a, G @ rot(COUDE[q][0], bras))
     if pose == "doute": pose_calque(im, cou_doute(), G)
     T = G @ rot(COU[q], tet)
-    if pose == "leve": pose_calque(im, oreille(0), T @ rot(OREILLES[0][0], org))          # bras levé : l'oreille du fond passe derrière la manche
+    if pose == "leve": pose_calque(im, tete(q, pose, bouche, yeux), T)                     # bras levé devant la tête
     pose_calque(im, c, G)
     if q == "mouton":
         for i, (b, _) in enumerate(OREILLES):
             if i == 0 and pose != "leve": pose_calque(im, oreille(0), T @ rot(b, org))         # l'oreille du fond passe derrière la laine
-    pose_calque(im, tete(q, pose, bouche, yeux), T)
+    pose_calque(im, tete_avant(bouche, yeux) if pose == "leve" else tete(q, pose, bouche, yeux), T)
     if q == "mouton": pose_calque(im, oreille(1), T @ rot(OREILLES[1][0], ord_))
     if pose == "doute": pose_calque(im, devant(), G)
     if a is not None and q == "renard": pose_calque(im, a, G @ rot(COUDE[q][0], bras))
