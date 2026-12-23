@@ -174,6 +174,10 @@ def une(a):
     v = np.asarray(q['v'], float) * e; P = [np.asarray(p, float) * e for p in P]; FV = q['F'] * e; W, H = im.size; X, Y = np.maximum((np.mean(P, 0) - 1.1 * FV).astype(int), 0); im = im.crop((X, Y, min(W, int(X + 2.2 * FV)), min(H, int(Y + 2.2 * FV))))   # on ne travaille que sur le visage
     if 'peaux' in o: o = {**o, 'peaux': [np.asarray(p, float) * e - [X, Y] for p in o['peaux']]}
     B = Bouche(np.asarray(im, np.float32), [p - [X, Y] for p in P], FV, o, v - [X, Y]); base = 'o' if B.ouvert else 'f'
+    J = f'{R}/refaits.json'
+    if base == 'f' and os.path.exists(J) and json.load(open(J)).get(cle) is True:   # trait effacé puis réparé par nettete.py : on le redessine d'une plume nette, une fois
+        n, m, _ = B.dessine('f'); g = Image.open(f'{R}/nettes/{cle}.jpg').convert('RGB'); g.paste(Image.fromarray(n), (int(X), int(Y)), Image.fromarray((m * 255).astype(np.uint8))); g.save(f'{R}/nettes/{cle}.jpg', quality=95); print(ep, cle, 'trait redessiné', flush=True)
+        B = Bouche(np.asarray(g.crop((X, Y, X + im.width, Y + im.height)), np.float32), [p - [X, Y] for p in P], FV, {**o, 'ouvert': False}, v - [X, Y])
     for e in 'fmeou':
         if e != base: n, m, (x0, y0, x1, y1) = B.dessine(e); Image.fromarray(np.dstack([n, (m * 255).astype(np.uint8)])[y0:y1, x0:x1]).save(f'{R}/bouches_n/{cle}_{e}.png')
     return cle, [float((X + x0) / W), float((Y + y0) / H), float((x1 - x0) / W), float((y1 - y0) / H), base], f'{base} sourire {B.creux:.2f} confiance {q["s"]} côté {B.lacet:.2f}'
@@ -183,7 +187,7 @@ if __name__ == '__main__':
     for a in sys.argv[1:]:
         ep, _, c = a.partition(':'); R = f'../{ep}'; os.makedirs(f'{R}/bouches', exist_ok=True); os.makedirs(f'{R}/bouches_n', exist_ok=True); L = parlants(ep); Q = points(ep, L); F = f'{R}/bouches/bouches.json'
         J = json.load(open(F)) if c and os.path.exists(F) else {}
-        with get_context('spawn').Pool(3) as p:
+        with get_context("spawn").Pool(2) as p:
             for cle, v, info in p.imap(une, [(ep, cle, k, Q[cle], o if o == 'non' else {'action': act, **PERSO.get(k, {}), **o}) for cle, k, _, act in L for o in [OPT.get(f'{ep}:{cle}', {})] if not c or cle in c.split(',')]): J[cle] = v; print(ep, cle, info, flush=True)
         json.dump(J, open(F, 'w')); json.dump(pistes(ep), open(f'{R}/bouches/pistes.json', 'w'), indent=0)
     print('LEVRES OK')

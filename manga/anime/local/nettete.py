@@ -20,9 +20,10 @@ def traits(im, src, V):   # l'agrandissement efface parfois une bouche très fin
         creux = lambda z: cv2.morphologyEx(z, cv2.MORPH_BLACKHAT, e).astype(np.float32)
         m = np.clip(cv2.GaussianBlur(creux(g(O)) - creux(g(A)), (0, 0), 1.5), 0, 40); q, Z, C, _ = cv2.connectedComponentsWithStats((m > max(2.5, .3 * m.max())).astype(np.uint8))
         garde = np.isin(Z, [i for i in range(1, q) if C[i, 2] > .1 * w * k and C[i, 2] > 2.2 * C[i, 3] * .8]).astype(np.uint8)   # seulement les vrais traits allongés, pas le grain
+        im.refait = getattr(im, 'refait', False) or bool(garde.any())
         m *= cv2.GaussianBlur(cv2.dilate(garde, np.ones((7, 7), np.uint8)).astype(np.float32), (0, 0), 2); f = np.ones_like(m); t = max(4, n); f[:t] *= np.linspace(0, 1, t)[:, None]; f[-t:] *= np.linspace(1, 0, t)[:, None]; f[:, :t] *= np.linspace(0, 1, t)[None]; f[:, -t:] *= np.linspace(1, 0, t)[None]
         A[b:d, a:c] -= (3.2 * m * f)[..., None] * (A[b:d, a:c] / (A[b:d, a:c].mean(2, keepdims=True) + 1))
-    return Image.fromarray(A.clip(0, 255).astype(np.uint8))
+    s = Image.fromarray(A.clip(0, 255).astype(np.uint8)); s.refait = getattr(im, 'refait', False); return s
 def cases(im, n):   # image à plusieurs personnages : séparation nette et penchée, comme entre deux cases de manga
     W, H = im.size; k = 3; g = W * .011; p = W * .007; b = W * .0032
     for i in range(1, n):
@@ -50,7 +51,9 @@ if __name__ == '__main__':
     L = [f for f in sorted(glob.glob(f'{R}/images/*.jpg')) if (len(sys.argv) < 3 or os.path.basename(f)[:-4] in sys.argv[2].split(',')) and a_faire(f)]
     if L:
         import torch; from agrandit import charge, agrandit; from levres import visages; torch.set_num_threads(os.cpu_count()); r = charge('grand'); t = time.time()
+        J = f'{R}/refaits.json'; REF = json.load(open(J)) if os.path.exists(J) else {}
         for f in L:
             im = Image.open(f).convert('RGB'); V = visages(im); petit = not V or V[0][2] - V[0][0] < .24 * im.width   # visage petit dans l'image : on garde plus de détail
-            o = f.replace('/images/', '/nettes/'); cases(couleurs(traits(agrandit(r, im, (im.width * K, im.height * K), .7 if petit else .5), im, V)), DUO.get(os.path.basename(f)[:-4], 1)).save(o + '.tmp', 'JPEG', quality=93); os.replace(o + '.tmp', o)
-        print(sys.argv[1], len(L), 'images nettes', round(time.time() - t), 's', flush=True)
+            o = f.replace('/images/', '/nettes/'); T = traits(agrandit(r, im, (im.width * K, im.height * K), .7 if petit else .5), im, V); cle = os.path.basename(f)[:-4]; REF[cle] = T.refait   # bouche abîmée par l'agrandissement : levres.py la redessinera
+            cases(couleurs(T), DUO.get(os.path.basename(f)[:-4], 1)).save(o + '.tmp', 'JPEG', quality=93); os.replace(o + '.tmp', o)
+        json.dump(REF, open(J, 'w')); print(sys.argv[1], len(L), 'images nettes', round(time.time() - t), 's', flush=True)
