@@ -6,7 +6,7 @@ ARGS = sys.argv[1:]; sys.argv = sys.argv[:1]
 import essai as E
 from essai import *
 from dessin_vivant import *
-CAM.update({1: (1.62, 758, 1100), 5: (1.62, 352, 960)})                    # plus large : mains et grille-pain dans le cadre
+CAM.update({1: (1.62, 758, 1100), 5: (1.50, 380, 965)})                    # plus large : mains et grille-pain dans le cadre
 FPS = 30; B1 = f"{ICI}/brut"
 E.BOUCHE["mouton"] = (215, 340, 492, 500)
 COU = {"mouton": (462, 470), "renard": (418, 296)}
@@ -49,7 +49,11 @@ def corps(q, pose, coupe=False):
     if not coupe: return c, None
     pol = polygone(s.shape, AVANT[q])
     if q == "mouton":                                                    # la manche continue un peu sous le gilet : pas de vide quand le bras tourne
-        br = calque(c, pol, .4); y0, y1 = 486, 566; br[y0:y1, 373:400] = np.median(br[y0:y1, 365:371], 1, keepdims=True); return calque(c, ~pol, .4), br
+        br = calque(c, pol, .4); clair = np.median(br[496:512, 355:364].reshape(-1, 4), 0); fonce = np.median(br[566:592, 364:372].reshape(-1, 4), 0)
+        for X in range(374, 402):
+            y1 = int(603 - 1.25 * (X - 374)); y0 = 482; br[y0:min(558, y1), X] = clair; br[min(558, y1):y1, X] = fonce
+        cv2.line(br, (372, 606), (402, 568), (31, 42, 66, 255), 5, cv2.LINE_AA)          # le trait du dessous suit la même pente
+        return calque(c, ~pol, .4), br
     dis = disque(s.shape, COUDE[q][0], COUDE[q][1]); return calque(c, ~pol | dis), calque(c, pol | (dis & pol))
 
 @functools.lru_cache(None)
@@ -99,7 +103,7 @@ retard = lambda f, t, d=.10, g=2.4: g * (f(t - d) - f(t))                # l'ore
 a = lambda x: A + x; b = lambda x: B + x
 def tete1(t): return cles(t, (0, 3), (a(.02), 3), (a(.22), -4), (a(.55), 1.5), (a(.84), 4), (a(1.02), -3), (a(1.3), -4), (a(1.62), 2), (a(1.86), 3), (a(2.06), -3), (a(2.34), -5), (a(2.7), 1)) - 1.6 * va(t)
 def corps1(t): return cles(t, (0, .9), (a(.25), -.7), (a(.85), .7), (a(1.2), -.8), (a(1.75), .8), (a(2.3), -1.0), (a(2.8), .2))
-def bras1(t): return cles(t, (a(1.74), 26), (a(1.86), 0), (a(1.96), -4), (a(2.1), 4), (a(2.24), 0), (a(2.4), 7), (a(2.75), 2))
+def bras1(t): return cles(t, (a(1.72), 9), (a(1.84), 0), (a(1.96), -4), (a(2.1), 4), (a(2.24), 0), (a(2.4), 7), (a(2.75), 2))
 def geste1(t): return "leve" if t < a(1.72) else "tendu" if t < a(1.88) else "presente"
 def corps2(t): return cles(t, (P2, 0), (P2 + .2, -1.0), (P2 + .5, 1.6), (P2 + .8, -1.6), (P2 + 1.1, 1.6), (P2 + 1.4, -1.4), (P2 + 1.7, 1.0), (P2 + 2, 0))
 def tete2(t): return cles(t, (P2, 0), (P2 + .3, -2.4), (P2 + .6, 2.4), (P2 + .9, -2.4), (P2 + 1.2, 2.4), (P2 + 1.5, -2), (P2 + 1.9, 1))
@@ -131,7 +135,7 @@ def image(t):
         perso(im, m, z, "mouton", "doute", XM, YM, KM, yeux="yeux" if cligne(t, P4 + .62, P4 + .82) else "regard" if t > P4 + .95 else "base", corp=cles(t, (P4, 0), (P4 + .4, 1.0), (P4 + 1.5, .6)), tet=tete4(t), org=-d + r, ord_=d + r)
     else:
         n = suite(t - P5, (.30, "croise"), (9, "paume"))
-        perso(im, m, z, "renard", n, XR, YR, KR, yeux="sourcil" if t > P5 + .22 else "base", corp=cles(t, (P5, 0), (P5 + .4, -.8), (P5 + 1, .4)), tet=tete5(t))
+        perso(im, m, z, "renard", n, XR + 47, YR, KR, yeux="sourcil" if t > P5 + .22 else "base", corp=cles(t, (P5, 0), (P5 + .4, -.8), (P5 + 1, .4)), tet=tete5(t))
     return im
 
 if __name__ == "__main__":
