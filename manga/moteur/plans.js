@@ -360,6 +360,66 @@ function illustrationTemoin(c, X) { // une victime au centre, des témoins qui r
   }
 }
 
+// ---------- 30 JOURS : un schéma animé pour chaque « Psycho » qui n'a pas de symbole simple (zone libre : y 520 à 980) ----------
+function silhouette(c, x, y, e, coul, corne = 0) { // buste ; corne : 0 à 1, il se change en monstre
+  c.save(); c.translate(x, y); c.scale(e, e); c.fillStyle = coul; trait(c, 5);
+  if (corne > 0) for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 12, -155); c.quadraticCurveTo(s * 34, -165 - 18 * corne, s * 52, -150 - 62 * corne); c.quadraticCurveTo(s * 78, -160, s * 48, -122); c.closePath(); c.fill(); c.stroke(); }
+  c.beginPath(); c.arc(0, -110, 52, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.moveTo(-100, 70); c.quadraticCurveTo(-96, -44, 0, -50); c.quadraticCurveTo(96, -44, 100, 70); c.closePath(); c.fill(); c.stroke();
+  c.restore();
+}
+function pastille(c, x, y, txt, coul, k, rot = 0, taille = 42) { if (k <= 0) return; c.save(); c.translate(x, y); c.rotate(rot); c.scale(k, k); c.font = `900 ${taille}px "Inter"`; c.textAlign = 'center'; const w = c.measureText(txt).width + 50; c.fillStyle = coul; c.beginPath(); c.roundRect(-w / 2, -taille * .9, w, taille * 1.7, 16); c.fill(); trait(c, 5); c.stroke(); c.fillStyle = '#fff'; c.fillText(txt, 0, taille * .32); c.restore(); }
+const PSYCHO30 = {
+  8(c, X) { // Zeigarnik : l'épisode se fige juste avant la fin
+    const k = backOut(seg(X.k, .2, .6)), av = .94 * easeInOut(seg(X.k, .8, 3.6)), fige = X.k > 3.6; c.save(); c.translate(540, 745); c.scale(k, k);
+    c.fillStyle = '#15121d'; c.beginPath(); c.roundRect(-350, -215, 700, 430, 28); c.fill(); trait(c, 8); c.stroke();
+    c.save(); c.beginPath(); c.roundRect(-330, -195, 660, 300, 16); c.clip(); c.fillStyle = '#262d55'; c.fillRect(-330, -195, 660, 300);
+    const o = 26 + 60 * av; c.fillStyle = '#ffd25a'; c.beginPath(); c.moveTo(40, -150); c.lineTo(40 + o, -165); c.lineTo(40 + o, 110); c.lineTo(40, 105); c.fill(); c.globalAlpha = .25; c.beginPath(); c.moveTo(40, 105); c.lineTo(40 + o, 110); c.lineTo(-60 + o, 200); c.lineTo(-160, 200); c.fill(); c.globalAlpha = 1;   // une porte s'ouvre
+    silhouette(c, -150 + 90 * av, 60, .95, '#0c0a12'); c.restore();
+    c.fillStyle = '#4a4458'; c.beginPath(); c.roundRect(-320, 140, 640, 20, 10); c.fill(); c.fillStyle = '#d02a40'; c.beginPath(); c.roundRect(-320, 140, 640 * av, 20, 10); c.fill(); c.beginPath(); c.arc(-320 + 640 * av, 150, fige ? 18 + 5 * Math.sin(X.t * 8) : 16, 0, 7); c.fill();
+    c.restore(); if (fige) pastille(c, 540, 650, 'À SUIVRE…', '#d02a40', backOut(seg(X.k, 3.7, 4.1)), -.06, 74);
+  },
+  9(c, X) { // illusion de contrôle : on appuie dix fois, l'ascenseur ne vient pas plus vite
+    const k = easeOut(seg(X.k, .2, .6)), cad = .42, i = Math.floor((X.k - 1) / cad), n = clamp(i + 1, 0, 10), u = n < 10 && X.k > 1 ? ((X.k - 1) / cad) % 1 : 1, presse = X.k > 1 && X.k < 1 + 10 * cad && u < .45; c.save(); c.globalAlpha = k;
+    c.fillStyle = '#5a5266'; c.beginPath(); c.roundRect(130, 560, 400, 420, [14, 14, 0, 0]); c.fill(); trait(c, 7); c.stroke(); c.fillStyle = '#c9c4d2'; c.fillRect(165, 640, 162, 340); c.fillRect(333, 640, 162, 340); trait(c, 5); c.strokeRect(165, 640, 162, 340); c.strokeRect(333, 640, 162, 340);
+    c.fillStyle = '#15121d'; c.beginPath(); c.roundRect(250, 575, 160, 54, 10); c.fill(); c.fillStyle = '#ff5a5a'; c.font = '900 40px "Inter"'; c.textAlign = 'center'; c.fillText('4 ▲', 330, 617);   // il reste au 4e étage
+    c.fillStyle = '#fff'; c.beginPath(); c.roundRect(610, 660, 150, 210, 24); c.fill(); trait(c, 6); c.stroke(); c.fillStyle = X.k > 1 ? '#ffd25a' : '#e4dfd4'; c.beginPath(); c.arc(685, 765, presse ? 42 : 48, 0, 7); c.fill(); c.stroke(); c.fillStyle = ENCRE; c.font = '900 46px "Inter"'; c.fillText('▼', 685, 783);
+    const d = presse ? 0 : 34; c.save(); c.translate(722 + d, 800 + d); c.rotate(-.75); c.fillStyle = '#ffd9bd'; trait(c, 6); c.beginPath(); c.roundRect(-20, 0, 40, 130, 20); c.fill(); c.stroke(); c.fillStyle = '#262d55'; c.beginPath(); c.roundRect(-46, 112, 92, 110, 16); c.fill(); c.stroke(); c.restore();
+    c.restore(); if (n > 0) { c.save(); c.translate(885, 625); c.scale(1 + (presse ? .12 : 0), 1 + (presse ? .12 : 0)); c.fillStyle = '#d02a40'; c.font = '900 104px "Inter"'; c.textAlign = 'center'; c.fillText('×' + n, 0, 36); c.restore(); }
+    if (n >= 10 && X.k > 5.4) pastille(c, 330, 800, 'toujours au 4e', '#262d55', backOut(seg(X.k, 5.4, 5.8)), -.05, 40);
+  },
+  10(c, X) { // prophétie autoréalisatrice : on lui colle des étiquettes, il finit par leur ressembler
+    const e = seg(X.k, 4.4, 5.6), m = i => Math.round(lerp([0x5a, 0x52, 0x66][i], [0xb0, 0x18, 0x30][i], e)); const sec = e > 0 && e < 1 ? Math.sin(X.t * 60) * 7 : 0;
+    silhouette(c, 540 + sec, 880, 1.65 * easeOut(seg(X.k, .1, .5)), `rgb(${m(0)},${m(1)},${m(2)})`, e);
+    if (e > .4) { c.fillStyle = '#ffd25a'; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(540 + sec + s * 14, 700); c.lineTo(540 + sec + s * 58, 682); c.lineTo(540 + sec + s * 46, 712); c.closePath(); c.fill(); } }
+    pastille(c, 235, 660, 'méchant', '#3a3346', backOut(seg(X.k, 1, 1.3)), -.1, 48); pastille(c, 850, 640, 'violent', '#3a3346', backOut(seg(X.k, 2, 2.3)), .09, 48); pastille(c, 205, 860, 'menteur', '#3a3346', backOut(seg(X.k, 3, 3.3)), .07, 48); pastille(c, 865, 850, 'coupable', '#d02a40', backOut(seg(X.k, 3.8, 4.1)), -.08, 50);
+  },
+  14(c, X) { // mémoire reconstructive : à chaque récit, le même souvenir change
+    const T = Math.max(1.5, (X.d - 1.2) / 4), i = clamp(Math.floor(X.k / T), 0, 3), u = X.k - i * T, k = easeOut(seg(X.k, .1, .5)); c.save(); c.translate(540, 745); c.rotate(-.03 + .02 * (i % 2)); c.scale(k, k);
+    c.fillStyle = '#fff'; c.fillRect(-270, -225, 540, 450); trait(c, 6); c.strokeRect(-270, -225, 540, 450); c.save(); c.beginPath(); c.rect(-240, -195, 480, 320); c.clip();
+    c.fillStyle = ['#bfe0f5', '#f7c98a', '#2a3158', '#8f97ab'][i]; c.fillRect(-240, -195, 480, 320); c.fillStyle = ['#7fb36a', '#c59a5a', '#1c2240', '#5d6474'][i]; c.fillRect(-240, 60, 480, 70);
+    c.fillStyle = ['#ffd25a', '#ff8a4a', '#f3efe6', '#c9ced8'][i]; c.beginPath(); c.arc(150, -120, i === 3 ? 0 : 38, 0, 7); c.fill(); if (i === 3) { trait(c, 5, '#dfe6f2'); for (let j = 0; j < 16; j++) { const x = -230 + j * 31, y = -190 + ((X.t * 420 + j * 97) % 320); c.beginPath(); c.moveTo(x, y); c.lineTo(x - 10, y + 34); c.stroke(); } }
+    silhouette(c, [-20, -20, -90, -110][i], 80, .95, ['#2a8a5a', '#d02a40', '#d02a40', '#15121d'][i]); if (i >= 2) silhouette(c, 110, 80, i === 3 ? 1.15 : .9, i === 3 ? '#15121d' : '#262d55'); if (i === 3) { c.fillStyle = '#ff5a5a'; for (const s of [-1, 1]) { c.beginPath(); c.arc(110 + s * 20, -48, 8, 0, 7); c.fill(); } }
+    c.restore(); c.fillStyle = ENCRE; c.font = '900 46px "Inter"'; c.textAlign = 'center'; c.fillText(['ce qui s\'est passé', '1er récit', '2e récit', '3e récit'][i], 0, 190); if (i && u < .22) { c.fillStyle = `rgba(255,255,255,${1 - u / .22})`; c.fillRect(-270, -225, 540, 450); } c.restore();
+  },
+  16(c, X) { // vision tunnel : la lampe reste sur le suspect, l'appel à l'aide est dans le noir
+    const k = easeOut(seg(X.k, .1, .5)), R = lerp(520, 150, easeInOut(seg(X.k, .9, 2.4))); c.save(); c.globalAlpha = k; c.beginPath(); c.roundRect(80, 530, 920, 440, 28); c.clip(); c.fillStyle = '#d9d2e6'; c.fillRect(80, 530, 920, 440);
+    for (const [x, y] of [[180, 900], [360, 940], [720, 930]]) silhouette(c, x, y, .9, '#7a7290'); silhouette(c, 540, 900, 1.15, '#3a3346'); c.fillStyle = '#fff'; c.font = '900 80px "Inter"'; c.textAlign = 'center'; c.fillText('?', 540, 890); silhouette(c, 890, 920, .9, '#d02a40');
+    const g = c.createRadialGradient(540, 790, R * .85, 540, 790, R); g.addColorStop(0, 'rgba(10,8,18,0)'); g.addColorStop(1, 'rgba(10,8,18,.93)'); c.fillStyle = g; c.fillRect(80, 530, 920, 440); c.restore(); trait(c, 7); c.beginPath(); c.roundRect(80, 530, 920, 440, 28); c.stroke();
+    pastille(c, 540, 600, 'LE SUSPECT ?', '#262d55', backOut(seg(X.k, 2.4, 2.8)), -.03, 44);
+    if (X.k > 4) { c.save(); c.globalAlpha = .45 + .45 * Math.sin(X.t * 5); pastille(c, 890, 730, 'à l\'aide', '#d02a40', backOut(seg(X.k, 4, 4.4)), .06, 40); c.restore(); }
+  },
+  18(c, X) { // Pygmalion : le même élève, deux regards
+    const k = easeOut(seg(X.k, .1, .5)), g = easeInOut(seg(X.k, 2.6, 5.2)); trait(c, 6, '#b9b2a4'); c.setLineDash([16, 14]); c.beginPath(); c.moveTo(540, 540); c.lineTo(540, 970); c.stroke(); c.setLineDash([]);
+    silhouette(c, 290, 900, (1.45 - .4 * g) * k, '#7a7290'); if (X.k > 1.6) { c.fillStyle = '#d02a40'; c.beginPath(); c.arc(290, 900 - 100 * (1.45 - .4 * g), 17 * backOut(seg(X.k, 1.6, 1.9)), 0, 7); c.fill(); trait(c, 4); c.stroke(); }   // nez de clown
+    if (g > .2) for (let i = 0; i < 10; i++) { const a = X.t * .5 + i * .628; c.fillStyle = i % 2 ? '#ffd25a' : '#ffb03a'; c.save(); c.globalAlpha = g; c.translate(790 + Math.cos(a) * 190, 790 + Math.sin(a) * 150); c.rotate(a); c.fillRect(-9, -9, 18, 18); c.restore(); }
+    silhouette(c, 790, 900, (1.45 + .35 * g) * k, '#262d55'); pastille(c, 290, 580, '« un clown »', '#7a7290', backOut(seg(X.k, 1, 1.4)), -.05, 44); pastille(c, 790, 565, '« tu peux y arriver »', '#2a8a5a', backOut(seg(X.k, 2, 2.4)), .03, 38);
+  },
+  24(c, X) { // normalisation du danger : à chaque « ça passe », le panneau s'efface… et le danger reste
+    const n = 5, T = Math.max(.7, (X.d - 3.4) / n), fait = clamp((X.k - 1) / T, 0, n), fin = X.k > 1 + n * T + .3, vu = fin ? 1 : 1 - .17 * Math.floor(fait), k = backOut(seg(X.k, .1, .5)); c.save(); c.translate(540 + (fin && X.k < 1.8 + n * T ? Math.sin(X.t * 60) * 9 : 0), 690); c.scale(k, k); c.globalAlpha = Math.max(.12, vu);
+    c.fillStyle = fin ? '#d02a40' : '#ffd25a'; c.lineJoin = 'round'; trait(c, 12); c.beginPath(); c.moveTo(0, -160); c.lineTo(180, 130); c.lineTo(-180, 130); c.closePath(); c.fill(); c.stroke(); c.fillStyle = fin ? '#fff' : ENCRE; c.font = '900 200px "Inter"'; c.textAlign = 'center'; c.fillText('!', 0, 105); c.restore();
+    for (let i = 0; i <= n; i++) { const x = 165 + i * 150, ok = i < n && fait > i + .2; c.fillStyle = '#fff'; c.beginPath(); c.roundRect(x - 56, 855, 112, 112, 18); c.fill(); trait(c, 5); c.stroke(); c.font = '900 76px "Inter"'; c.textAlign = 'center'; if (ok) { c.fillStyle = '#2e9a52'; c.fillText('✓', x, 938); } if (i === n && fin) { c.fillStyle = '#d02a40'; c.fillText('✗', x, 938); } }
+  },
+};
 function toileAraignee(c, cx, cy, k, col) { // toile d'araignée qui se tisse (saison 2)
   c.save(); c.strokeStyle = col; c.lineWidth = 3; const n = 14, R = 1400;
   c.beginPath(); for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2 + .2; c.moveTo(cx, cy); c.lineTo(cx + Math.cos(a) * R * Math.min(1, k * 2), cy + Math.sin(a) * R * Math.min(1, k * 2)); } c.stroke();
@@ -734,7 +794,7 @@ const PLANS = {
     c.font = '900 92px "Inter Display", "Inter", sans-serif'; c.textAlign = 'center'; c.lineJoin = 'round';
     { const lw = c.measureText(p.nom).width; if (lw > 940) c.scale(940 / lw, 940 / lw); }
     c.lineWidth = 18; c.strokeStyle = '#fff'; c.strokeText(p.nom, 0, 0); c.fillStyle = ENCRE; c.fillText(p.nom, 0, 0); c.restore();
-    if (p.illustration === 'titres') illustrationTitres(c, X); else if (p.illustration === 'fils') illustrationFils(c, X); else if (p.illustration === 'coeurs') illustrationCoeurs(c, X); else if (p.illustration === 'temoin') illustrationTemoin(c, X); else if (p.illustration === 'mot') illustrationMot(c, X); else if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
+    if (p.etiquette === 'PSYCHO' && PSYCHO30[p.numero]) PSYCHO30[p.numero](c, X); else if (p.illustration === 'titres') illustrationTitres(c, X); else if (p.illustration === 'fils') illustrationFils(c, X); else if (p.illustration === 'coeurs') illustrationCoeurs(c, X); else if (p.illustration === 'temoin') illustrationTemoin(c, X); else if (p.illustration === 'mot') illustrationMot(c, X); else if (p.illustration === 'escalier') illustrationEscalier(c, X); else if (p.illustration === 'cadeau') illustrationCadeau(c, X); else if (p.illustration === 'bulles') illustrationBulles(c, X); else if (p.illustration === 'ancre') illustrationAncre(c, X); else if (p.illustration === 'escalade') illustrationEscalade(c, X); else if (p.illustration === 'cadre') illustrationCadre(c, X); else if (p.illustration === 'sablier') illustrationSablier(c, X); else if (p.illustration === 'loupe') illustrationLoupe(c, X); else if (p.illustration === 'toutes') illustrationToutes(c, X); else {
     // illustration : tout le monde lève la main… puis Rayan aussi
     const yb = 860;
     for (let i = 0; i < 7; i++) {

@@ -6,6 +6,7 @@
 },
 "p01_2": {
 "perso": "LUCAS",
+"graine": 9103,
 "action": "upper body, facing viewer, centered, shocked, wide eyes, stepping back, closed mouth",
 "decor": "high school classroom, school desks, windows, daylight, blurry background"
 },
@@ -26,12 +27,14 @@
 },
 "p05": {
 "perso": "THEO",
-"action": "upper body, facing viewer, centered, nervous smile, both palms raised in front of chest, sweatdrop, closed mouth",
+"graine": 9104,
+"action": "upper body, facing viewer, centered, nervous smile, worried, sweatdrop, hands in pocket, closed mouth",
 "decor": "high school classroom, school desks, windows, daylight, blurry background"
 },
 "p06": {
 "perso": "MOREL",
-"action": "upper body, facing viewer, centered, angry, stern, pointing to the side, closed mouth",
+"graine": 9105,
+"action": "portrait, head and shoulders, facing viewer, centered, angry, stern, furrowed brow, looking at viewer, closed mouth",
 "decor": "high school classroom, green chalkboard behind, daylight"
 },
 "p07": {
@@ -41,7 +44,8 @@
 },
 "p07_2": {
 "perso": "LUCAS",
-"action": "upper body, facing viewer, centered, angry, looking down, clenched fists, shadow on face, closed mouth",
+"graine": 9106,
+"action": "upper body, facing viewer, centered, angry, looking down, shadow on face, hands in pockets, closed mouth",
 "decor": "high school hallway, lockers, windows, daylight, blurry background"
 },
 "p07_3": {
@@ -66,7 +70,8 @@
 },
 "p09_2": {
 "perso": "LUCAS",
-"action": "from behind, upper body, walking away alone, dark hallway, light at the end",
+"graine": 9107,
+"action": "from behind, upper body, walking away alone, plain red jacket back, dark hallway, light at the end",
 "decor": "high school hallway, lockers, dark, dim light, blurry background"
 },
 "p10": {
