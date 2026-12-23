@@ -92,7 +92,7 @@ def bande(mp3, amb, graine, avant, apres, sortie):
     ecrit_wav(out, sortie); return n / SR
 
 # ------------------------------------------------------------------ montage
-ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
+ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
 LN = "loudnorm=I=-14:TP=-1.5:LRA=11"
 
 def sources(texte):

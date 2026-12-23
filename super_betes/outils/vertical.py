@@ -79,7 +79,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(lignes) + "\n")
 
 FLOU = "scale=-2:480,crop=270:480,boxblur=12:2,scale=1080:1920,eq=brightness=-0.14:saturation=1.1"
-ENC = ["-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30"]
+ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "30"]
 
 def un_vertical(sid):
     cfg = SOLOS[nom][sid]; ident = cfg["id"]; n = 7 - int(sid[1:])

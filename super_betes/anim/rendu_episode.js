@@ -45,7 +45,7 @@ async function page(b) {
   const tranche = Math.ceil((N1 - N0) / NP), t0 = Date.now(); let fait = 0;
   await Promise.all(pages.map(async (pg, k) => {
     const i0 = N0 + k * tranche, i1 = Math.min(N1, i0 + tranche);
-    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', path.join(trav, `seg_${k}.mp4`)], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', path.join(trav, `seg_${k}.mp4`)], { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let i = i0; i < i1; i++) {
       const d = await pg.img(i / FPS); if (!ff.stdin.write(Buffer.from(d.split(',')[1], 'base64'))) await new Promise(r => ff.stdin.once('drain', r));
       if (++fait % 300 === 0) { const s = (Date.now() - t0) / 1000; console.log(`${fait}/${N1 - N0} images, ${(fait / s).toFixed(1)} img/s, reste ~${((N1 - N0 - fait) / (fait / s) / 60).toFixed(0)} min`); }

@@ -46,7 +46,7 @@ Légende :
 🎵 Banjo tranquille.
 🏷️ **N°6 · GILBERT** — opossum de Virginie · Amérique du Nord · *Faux décès*
 
-🗨️ [whispers] Chut. On a trouvé un opossum mort au bord de la route. … Il vient de se gratter le nez. Gilbert, on t'a vu. [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. [deadpan] Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.
+🗨️ [whispers] Chut. On a trouvé un opossum mort au bord de la route. … Il vient de se gratter le nez. Gilbert, on t'a vu. [amused] Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… [deadpan] et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. [deadpan] Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.
 
 🎬 Un renard surgit. Gilbert ouvre la gueule et montre ses dents (il en a cinquante). Le renard ne bouge pas. Gilbert sue.
 

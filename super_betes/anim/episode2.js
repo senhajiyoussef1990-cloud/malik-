@@ -138,7 +138,7 @@ function secOuverture() {
 function secGilbert() {
   const S = TL.S.s6, C = Calques(), GX = 760, GY = RSOL + 30, GS = 1.15;
   const T = {
-    num: M('s6_00', 'numero'), prenom: M('s6_00', 'gilbert'), opossum: M('s6_00', 'opossum'), tete: M('s6_00', 'tete'), queue: M('s6_00', 'queue'), pasRat: M('s6_00', 'rat', 3), marsu: M('s6_00', 'marsupial'), poche: M('s6_00', 'poche'),
+    num: M('s6_00', 'numero'), prenom: M('s6_00', 'gilbert'), opossum: M('s6_00', 'opossum'), tete: M('s6_00', 'tete'), queue: M('s6_00', 'queue'), pasRat: M('s6_00', 'rat', 3), marsu: M('s6_00', 'marsupial'),
     dents: M('s6_01', '50'), mamm: M('s6_01', 'mammifere'), renard: M('s6_01', 'renard'), sort: M('s6_01', 'sort'), envie: M('s6_01', 'envie'),
     meurt: M('s6_02', 'meurt'), semblant: M('s6_02', 'semblant'), langue: M('s6_02', 'langue'), bave: M('s6_02', 'bave'), coeur: M('s6_02', 'coeur'), fort: M('s6_02', 'fort'), evan: M('s6_02', 'evanouissement'),
     atout: M('s6_03', 'atout'), liquide: M('s6_03', 'liquide'), cadavre: M('s6_03', 'cadavre'), trois: M('s6_03', 'trois'),
@@ -166,7 +166,7 @@ function secGilbert() {
   C.fiche(F('s6_06') - 1.6, S.fin, 'GILBERT', 'N°6', 'FAUX DÉCÈS', (c) => opossum(c, -20, 60, .32, { regard: [-.1, .2], sourire: .9 }), 'SANS SUITE');
   ambiance('foret_route', S.debut, S.fin, .1); son('renard', T.renifle, .5); son('pet', T.liquide, .45); son('crunch', T.meurt, .3); son('gloup', T.bave, .4); son('ralenti', T.coeur, .3); son('bulles', T.liquide, .4); son('boing', T.releve, .4);
   const JEU = [
-    ...actions('s6_00', [['numero', .8, 'take'], ['gilbert', 1.6, 'fier', { e: 'eclair' }], ['tete', 1.2, 'penche'], ['rat', 1.2, 'non', {}, 3], ['marsupial', 1.4, 'fier'], ['poche', 1.6, 'emote', { e: 'coeurs' }]]),
+    ...actions('s6_00', [['numero', .8, 'take'], ['gilbert', 1.6, 'fier', { e: 'eclair' }], ['tete', 1.2, 'penche'], ['rat', 1.2, 'non', {}, 3], ['marsupial', 1.4, 'fier']]),
     ...actions('s6_01', [['50', 1.4, 'fier'], ['renard', 1, 'take', { e: '!' }], ['servir', 1.6, 'tremble', { e: 'sueur' }]]),
     ...actions('s6_05', [['bobo', 1, 'non'], ['remords', 1.4, 'fier'], ['annule', 1.8, 'danse']]),
     ...actions('s6_06', [['millions', 1.6, 'fier', { e: 'eclair' }], ['courage', 1.6, 'clin']]),

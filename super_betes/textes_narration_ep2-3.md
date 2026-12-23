@@ -20,7 +20,7 @@ Aujourd'hui, on parle des animaux qui mentent, qui trichent et qui volent. Et cr
 
 ## 6. GILBERT, l'opossum — « Le faux mort » (0:35 – 2:30)
 
-Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. Oui, lui aussi, il a une poche pour ses bébés. **Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.**
+Numéro six. Je vous présente Gilbert. … Gilbert est un opossum. Il vit en Amérique du Nord. Il a une tête de rat, une queue de rat… et ce n'est pas un rat. C'est un marsupial. Comme le kangourou. **Gilbert, c'est un rat qui a lu la notice du kangourou. En diagonale.**
 
 Gilbert a cinquante dents. C'est plus que n'importe quel autre mammifère d'Amérique du Nord. Alors quand un renard l'attaque, il sort ses cinquante dents… et il se rend compte qu'il n'a aucune envie de s'en servir. **Cinquante dents. Zéro courage. C'est un record aussi.**
 
