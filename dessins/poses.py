@@ -32,7 +32,7 @@ V = [
  ("mouton_presente", "tete", "yeux", "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking."),
  ("mouton_presente", "buste", "tendu", "Change only the arm on the right: he now stretches this arm forward and his index finger almost touches the toaster."),
  ("mouton_presente", "buste", "serre", "Change the arms: he now hugs the toaster tightly against his chest with both arms, big proud happy open-mouth smile. Same head position, same legs."),
- ("mouton_presente", "buste", "demi", "Change the arms: he is bringing the toaster back toward himself, now holding it with both hands halfway in front of his chest, arms half bent, happy smile. Same head position, same legs."),
+ ("mouton_presente", "buste", "demi", "Change the arms: he is bringing the toaster back toward himself, now holding it with both hands halfway in front of his chest, arms half bent, happy smile. The two slices of golden toast are still sticking out of the top of the toaster. Same head position, same legs."),
  ("mouton_presente", "buste", "doute", "Change the expression and the arms: he now holds the toaster with both hands close to his belly, eyes very wide open with tiny pupils, small worried wobbly closed mouth, ears drooping down, one drop of sweat on his cheek. Same head position, same legs."),
  ("mouton_serre", "tete", "ferme", "Change only the mouth: his mouth is now closed in a big proud smile."),
  ("mouton_serre", "tete", "mi", "Change only the mouth: his smiling mouth is now only slightly open, showing a little of the upper teeth."),

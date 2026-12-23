@@ -19,6 +19,17 @@
   "graine": 3
  },
  {
+  "nom": "decor_haut",
+  "refs": [
+   "/home/user/malik-/dessins/zones/decor_haut.png"
+  ],
+  "l": 832,
+  "h": 1472,
+  "ref_h": 1136,
+  "graine": 1,
+  "prompt": "Extend this picture vertically. Keep the room in the middle exactly identical, same position, same size, same colors. Fill the white area at the top: the back wall ceiling continues upward as a plain warm beige plaster ceiling with wooden crown moulding at the sides, and a small old brass chandelier hanging from the ceiling. Fill the white area at the bottom: the dark wooden floor planks continue toward the viewer. No white area left, no characters, no text. Same hand-drawn cartoon style, clean dark outlines."
+ },
+ {
   "nom": "mouton_presente_tete_ferme",
   "refs": [
    "/home/user/malik-/dessins/zones/mouton_presente_tete.png"
@@ -89,7 +100,7 @@
   "refs": [
    "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
   ],
-  "prompt": "Change the arms: he is bringing the toaster back toward himself, now holding it with both hands halfway in front of his chest, arms half bent, happy smile. Same head position, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "prompt": "Change the arms: he is bringing the toaster back toward himself, now holding it with both hands halfway in front of his chest, arms half bent, happy smile. The two slices of golden toast are still sticking out of the top of the toaster. Same head position, same legs. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
   "l": 832,
   "h": 768,
   "ref_h": 768,
@@ -134,6 +145,17 @@
    "/home/user/malik-/dessins/zones/mouton_serre_tete.png"
   ],
   "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "mouton_doute_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_doute_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
   "l": 640,
   "h": 640,
   "ref_h": 640,

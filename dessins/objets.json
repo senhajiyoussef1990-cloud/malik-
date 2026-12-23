@@ -1,0 +1,24 @@
+[
+ {
+  "nom": "objet_demi",
+  "refs": [
+   "zones/objet_demi.png"
+  ],
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1,
+  "prompt": "Change only the top of the toaster: remove the handle, the toaster now has two big slices of golden toast bread sticking out of its top slots. Keep everything else exactly identical: same hands, same fingers, same toaster position and size, same bow tie, same line style, same colors, plain white background."
+ },
+ {
+  "nom": "objet_doute",
+  "refs": [
+   "zones/objet_doute.png"
+  ],
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1,
+  "prompt": "Change only the top of the toaster: remove the handle, the toaster now has two big slices of golden toast bread sticking out of its top slots. Keep everything else exactly identical: same hands, same fingers, same toaster position and size, same bow tie, same line style, same colors, plain white background."
+ }
+]
