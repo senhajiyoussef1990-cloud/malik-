@@ -96,6 +96,14 @@ PLANS.feed = (c, X) => {   // derrière le téléphone : la chambre de celui qui
   const im = IMAGES[X.plan.fondImage]; if (!im) return feedAvant(c, X);
   const garde = decorFlou; decorFlou = e => { e.save(); e.filter = 'blur(18px)'; couvre(e, im, 540, 960, W + 80, H + 80, 1.1, .5, .4); e.restore(); }; feedAvant(c, X); decorFlou = garde;
 };
+// 30 JOURS : derrière les SMS et les photos, l'image du plan voisin, floutée, au lieu de l'ancien décor
+if (EPISODE.serie === '30 JOURS') {
+  const FLOU = {}, fondDe = p => { const L = EPISODE.plans, i = L.indexOf(p); for (let e = 1; e < 8; e++) for (const q of [L[i - e], L[i + e]]) if (q && ['gros', 'scene'].includes(q.plan) && IMAGES[q.id]) return q.id; };
+  const flou = id => { if (!FLOU[id]) { const v = document.createElement('canvas'); v.width = W / 4; v.height = H / 4; const e = v.getContext('2d'); e.filter = 'blur(9px) brightness(.62) saturate(1.1)'; couvre(e, IMAGES[id], W / 8, H / 8, W / 4 + 60, H / 4 + 60, 1.25, .5, .4); FLOU[id] = v; } return FLOU[id]; };
+  for (const nom of ['sms', 'photo']) { const avantSms = PLANS[nom];
+    PLANS[nom] = (c, X) => { const id = fondDe(X.plan); if (!id) return avantSms(c, X); const peint = e => { e.save(); e.imageSmoothingQuality = 'high'; const z = 1.04 + .05 * seg(X.k, 0, X.d); e.drawImage(flou(id), 540 - 540 * z, 960 - 960 * z, W * z, H * z); e.restore(); };
+      const d = X.plan.fond || 'chambre', g1 = DECORS[d], g2 = decorFlou; DECORS[d] = peint; decorFlou = peint; avantSms(c, X); DECORS[d] = g1; decorFlou = g2; }; }
+}
 const afficheAvant = PLANS.affiche;
 PLANS.affiche = (c, X) => {
   const i = X.plan.id, M = IMAGES[i], A = IMAGES[i + '_2'], B = IMAGES[i + '_3']; if (!M || !A || !B) return afficheAvant(c, X);

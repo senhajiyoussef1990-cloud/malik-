@@ -7,6 +7,8 @@ FPS, AVANT, APRES = 30, .3, .5
 MUET = '--sans-voix' in sys.argv   # avant-première sans voix : le temps de lire les sous-titres, visages immobiles
 ep = Path(sys.argv[1]); (ep / 'travail').mkdir(exist_ok=True)
 S = json.loads((ep / 'script.json').read_text()); RYTHME = S.get('rythme', 1)
+CAD = Path(__file__).resolve().parents[1] / 'anime/local/cadrages.json'   # recadrages décidés après contrôle des images : {"J01": {"p06": {"mouv": [...]}}}
+for p in S['plans']: p.update((json.loads(CAD.read_text()) if CAD.exists() else {}).get(('J' if ep.resolve().parent.name == 'trente_jours' else '') + ep.name[2:], {}).get(p['id'], {}))
 AVANT, APRES = (AVANT, APRES) if RYTHME == 1 else (.08, .2)
 def lire(f, sr=16000):
     raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(f), '-af', f'atempo={RYTHME}', '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'])

@@ -2,9 +2,14 @@
 import sys, glob, os, time, json
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageOps
 K = 2
+def noirs(im, src):   # les cheveux noirs gardent leur matière : le contraste ne doit pas les écraser en tache
+    import numpy as np
+    A, O = np.asarray(im).astype(np.float32), np.asarray(src.resize(im.size, Image.BICUBIC)).astype(np.float32); L = np.asarray(src.resize(im.size, Image.BICUBIC).convert('L').filter(ImageFilter.GaussianBlur(6))).astype(np.float32)
+    return Image.fromarray(np.maximum(A, .9 * O * np.clip((62 - L) / 30, 0, 1)[..., None]).clip(0, 255).astype(np.uint8))
 def couleurs(im):
+    src = im
     im = im.filter(ImageFilter.UnsharpMask(60, 22, 0)).filter(ImageFilter.UnsharpMask(8, 38, 2)).filter(ImageFilter.UnsharpMask(1.5, 45, 2))   # voile, puis relief, puis trait
-    im = Image.blend(im, ImageOps.autocontrast(im, cutoff=.4, preserve_tone=True), .7); return ImageEnhance.Color(im).enhance(1.1)
+    im = Image.blend(im, ImageOps.autocontrast(im, cutoff=.4, preserve_tone=True), .7); return noirs(ImageEnhance.Color(im).enhance(1.1), src)
 def traits(im, src, V):   # l'agrandissement efface parfois une bouche très fine : on remet les traits sombres de l'original dans le bas du visage
     import cv2, numpy as np
     A = np.asarray(im).astype(np.float32); O = cv2.resize(np.asarray(src), im.size, interpolation=cv2.INTER_CUBIC); k = im.width / src.width
