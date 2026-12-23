@@ -1,0 +1,35 @@
+[
+ {
+  "nom": "nb_cerveau_corps",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_cerveau_buste.png"
+  ],
+  "prompt": "Remove both arms, all the hands and all the white gloves completely. The round brain body is complete, with its folds and a complete dark ink outline on both sides. The face, the bowler hat and the two legs stay. Plain white background where the arms and gloves were outside of the body. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cerveau_corps_ouvert",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_cerveau_corps.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now wide open in a big happy smile, showing the tongue, as if saying 'yes'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_cerveau_corps_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_cerveau_corps.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ }
+]

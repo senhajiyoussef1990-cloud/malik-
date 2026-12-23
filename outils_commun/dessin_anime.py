@@ -11,7 +11,7 @@ def taille(h):
     """hauteur de l'image (1350 = 4:5, 1920 = plein écran vertical)"""
     global H; H = h
 
-def detoure(img, trous=(), sol=None, tol=22):
+def detoure(img, trous=(), sol=None, tol=22, vides=True):
     """img BGR uint8 -> BGRA float prémultiplié. trous = points (x, y) à vider aussi ; sol = y sous lequel le gris clair (ombre) part avec le fond."""
     a = img.astype(np.int16); clair = a.min(2) >= 255 - tol
 
@@ -21,7 +21,7 @@ def detoure(img, trous=(), sol=None, tol=22):
     lab, n = ndi.label(clair); bord = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     for x, y in trous:
         if lab[y, x]: bord.add(lab[y, x])
-    t = ndi.sum(clair, lab, range(1, n + 1)); bord |= {i + 1 for i in np.where(t > 2500)[0]}   # grands vides blancs enfermés (bras sur la hanche, jambes)
+    if vides: t = ndi.sum(clair, lab, range(1, n + 1)); bord |= {i + 1 for i in np.where(t > 2500)[0]}   # grands vides blancs enfermés (bras sur la hanche, jambes)
     fond = np.isin(lab, list(bord))
     fond |= ndi.binary_dilation(fond) & (a.min(2) > 205) & (a.max(2) - a.min(2) < 24)   # premier rang presque blanc
     alpha = np.where(fond, 0., 1.)
