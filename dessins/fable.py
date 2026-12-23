@@ -62,7 +62,10 @@ def tete_nb(n, bouche="base", yeux="base"): c = net_im(visage(n, bouche, yeux));
 def corps_nb(n, sorte="corps"):
     b = lire(f"{B1}/nb_{n}.png").copy(); f = f"{B1}/nb_{n}_{sorte}.png"
     if os.path.exists(f): b[:768] = accorde(b[:768], lire(f))
-    return net_im(b)
+    c = net_im(b)
+    for P in SANS.get(n, ()): c = calque(c, ~polygone(c.shape, P), .6)
+    return c
+SANS = {"vendeur": ([(547, 401), (541, 412), (533, 426), (526, 444), (522, 466), (522, 482), (527, 496), (533, 504), (541, 509), (565, 509), (565, 401)], [(333, 397), (331, 421), (324, 446), (320, 466), (318, 473), (298, 473), (298, 397)])}      # emmanchures : la manche passe derrière la couture
 def humain(im, m, z, n, x, y, k, t, bouche="base", yeux="base", corp=0., tet=0., L=None, R=None, retourne=False, devant=None):
     """L, R = (épaule, angles, main, miroir) ; devant(im, G) : ce qui se dessine entre le corps et la tête"""
     X, Y = m(x, y); G = place(X, Y, k * z, SOL_NB[n]) @ rot(SOL_NB[n], corp)
