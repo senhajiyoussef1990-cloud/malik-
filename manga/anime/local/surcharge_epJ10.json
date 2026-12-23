@@ -1,7 +1,7 @@
 {
 "p01": {
 "perso": "NOAH",
-"action": "upper body, facing viewer, centered, angry, shouting, open mouth, pointing at viewer",
+"action": "upper body, facing viewer, centered, angry, pointing at viewer, closed mouth",
 "decor": "high school classroom, school desks, windows, daylight, blurry background"
 },
 "p01_2": {
@@ -16,12 +16,12 @@
 },
 "p04": {
 "perso": "NOAH",
-"action": "portrait, head and shoulders, facing viewer, centered, furious, shouting, open mouth, furrowed brow",
+"action": "portrait, head and shoulders, facing viewer, centered, furious, furrowed brow, closed mouth",
 "decor": "high school classroom, school desks, windows, daylight, blurry background"
 },
 "p04_2": {
 "perso": "NOAH",
-"action": "upper body, facing viewer, centered, furious, shouting, open mouth, clenched fists",
+"action": "upper body, facing viewer, centered, furious, clenched fists, closed mouth",
 "decor": "high school classroom, school desks, windows, daylight, blurry background"
 },
 "p05": {
@@ -51,7 +51,7 @@
 },
 "p08": {
 "perso": "LUCAS",
-"action": "portrait, head and shoulders, facing viewer, centered, angry, desperate, shouting, open mouth",
+"action": "portrait, head and shoulders, facing viewer, centered, angry, desperate, closed mouth",
 "decor": "high school hallway, lockers, windows, daylight, blurry background"
 },
 "p08_2": {
@@ -76,7 +76,7 @@
 },
 "p10_2": {
 "perso": "LUCAS",
-"action": "portrait, face, facing viewer, centered, full face visible, intense glare, dark shadows, clenched teeth",
+"action": "portrait, face, facing viewer, centered, full face visible, intense glare, dark shadows, closed mouth",
 "decor": "high school hallway, lockers, dark, dim light, blurry background"
 },
 "p13": {
