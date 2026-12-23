@@ -210,7 +210,8 @@
      },
      "dy": 1
     }
-   ]
+   ],
+   "decor": "toit"
   },
   {
    "id": "p07",
@@ -544,7 +545,8 @@
      },
      "dy": 1
     }
-   ]
+   ],
+   "decor": "chambre"
   },
   {
    "id": "p20",
@@ -676,13 +678,13 @@
    "illustration": "coeurs",
    "pad": 1.4,
    "points": [
-    "On te noie de compliments, très vite et très fort.",
-    "Tu t'y habitues… puis on te les retire, pour que tu obéisses.",
+    "Le « bombardement d'amour » : trop de compliments, trop vite.",
+    "Tu t'y habitues… puis on te les retire, pour te faire obéir.",
     "Se protéger : un vrai lien prend du temps. Trop, trop vite : méfie-toi."
    ],
    "voix": {
     "perso": "RAYAN",
-    "texte": "Ça s'appelle le love bombing : le bombardement d'amour. On te couvre de compliments, très vite, très fort. Et le jour où tu ne peux plus t'en passer… on te les retire.",
+    "texte": "Ça s'appelle le love bombing. On te couvre de compliments, très vite, très fort. Et quand tu ne peux plus t'en passer… on te les retire.",
     "jeu": "[calm, explanatory]",
     "off": true
    }

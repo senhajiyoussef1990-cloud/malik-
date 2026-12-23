@@ -18,7 +18,7 @@ E['11'] = dict(numero=1, titre='Ici, tu es chez toi', suivant='Épisode 2 : La p
  # --- la chaîne
  scene('p04', 'toit', [('YANIS', 'excite', 'pointe'), ('RAYAN', 'joie', 'mainsPoches')], v('YANIS', "Ça tourne, frère ! Trois, deux, un… Vas-y !", 'excited, playful'), 'famille'),
  gros('p05', 'toit', 'RAYAN', 'determine', v('RAYAN', "Salut, moi, c'est Rayan. Un homme nous a volé dix-huit mille euros. Et je vais vous montrer comment.", 'confident, to camera'), 'famille'),
- planche('p06', [('prison', 'VICTOR', 'sombre'), ('pont', 'LEA', 'neutre'), ('toit', 'YANIS', 'joie')], v('RAYAN', "Victor en prison, Léa partie avec son carnet… Yanis et moi, on avait ouvert une chaîne. Pour que plus personne ne se fasse avoir.", 'calm, narrating', True), [0, 1.3, 2.6], 'famille'),
+ planche('p06', [('prison', 'VICTOR', 'sombre'), ('pont', 'LEA', 'neutre'), ('toit', 'YANIS', 'joie')], v('RAYAN', "Victor en prison, Léa partie avec son carnet… Yanis et moi, on avait ouvert une chaîne. Pour que plus personne ne se fasse avoir.", 'calm, narrating', True), [0, 1.3, 2.6], 'famille', decor='toit'),
  gros('p07', 'toit', 'YANIS', 'excite', v('YANIS', "Cent mille abonnés, Rayan ! Cent mille ! On est des stars !", 'overjoyed, shouting'), 'famille'),
  gros('p08', 'toit', 'RAYAN', 'sourireTriste', v('RAYAN', "J'apprenais aux autres à se protéger. Et je n'ai rien vu chez moi.", 'inner voice, regretful', True), 'calme', pad=.7),
  # --- la maison
@@ -34,7 +34,7 @@ E['11'] = dict(numero=1, titre='Ici, tu es chez toi', suivant='Épisode 2 : La p
  gros('p16', 'studio', 'MAELLE', 'joie', v('MAELLE', "Oh ! Inès est là ! Ma petite étoile ! Tu m'as manqué !", 'delighted, affectionate'), 'toile'),
  gros('p17', 'chambre', 'INES', 'ebloui', v('INES', "Elle a dit mon prénom… Devant tout le monde !", 'amazed, breathless'), 'toile'),
  gros('p18', 'studio', 'MAELLE', 'charme', v('MAELLE', "Toi, tu n'es pas comme les autres. Je l'ai vu tout de suite.", 'gentle, slow, intimate'), 'toile'),
- planche('p19', [('chambre', 'INES', 'joie'), ('studio', 'MAELLE', 'joie'), ('chambre', 'INES', 'ebloui')], v('RAYAN', "En dix secondes, elle a reçu deux cents cœurs. Deux cents inconnus, pour lui dire qu'elle était géniale.", 'uneasy, narrating', True), [0, 1.2, 2.6], 'toile'),
+ planche('p19', [('chambre', 'INES', 'joie'), ('studio', 'MAELLE', 'joie'), ('chambre', 'INES', 'ebloui')], v('RAYAN', "En dix secondes, elle a reçu deux cents cœurs. Deux cents inconnus, pour lui dire qu'elle était géniale.", 'uneasy, narrating', True), [0, 1.2, 2.6], 'toile', decor='chambre'),
  # --- choisie
  scene('p20', 'chambre', [('RAYAN', 'inquiet')], v('RAYAN', "Inès ? À qui tu parles ?", 'worried'), 'calme'),
  gros('p21', 'chambre', 'INES', 'sceptique', v('INES', "À Maëlle. Elle, au moins, elle m'écoute.", 'defensive'), 'calme'),
@@ -44,8 +44,8 @@ E['11'] = dict(numero=1, titre='Ici, tu es chez toi', suivant='Épisode 2 : La p
  # --- la technique
  scene('p25', 'toit', [('YANIS', 'sceptique', 'regardeTel'), ('RAYAN', 'sombre', 'brasCroises')], v('YANIS', "J'ai tout regardé, frère. Elle ne dit que des gentillesses. C'est quoi, le problème ?", 'puzzled'), 'calme'),
  gros('p26', 'toit', 'RAYAN', 'determine', v('RAYAN', "Justement. C'est trop. Trop gentil, trop vite, pour quelqu'un qu'elle n'a jamais vu.", 'serious'), 'calme'),
- dict(id='p27', plan='technique', ambiance='calme', numero=11, nom='LE LOVE BOMBING', illustration='coeurs', pad=1.4, points=["On te noie de compliments, très vite et très fort.", "Tu t'y habitues… puis on te les retire, pour que tu obéisses.", "Se protéger : un vrai lien prend du temps. Trop, trop vite : méfie-toi."],
-      voix=v('RAYAN', "Ça s'appelle le love bombing : le bombardement d'amour. On te couvre de compliments, très vite, très fort. Et le jour où tu ne peux plus t'en passer… on te les retire.", 'calm, explanatory', True)),
+ dict(id='p27', plan='technique', ambiance='calme', numero=11, nom='LE LOVE BOMBING', illustration='coeurs', pad=1.4, points=["Le « bombardement d'amour » : trop de compliments, trop vite.", "Tu t'y habitues… puis on te les retire, pour te faire obéir.", "Se protéger : un vrai lien prend du temps. Trop, trop vite : méfie-toi."],
+      voix=v('RAYAN', "Ça s'appelle le love bombing. On te couvre de compliments, très vite, très fort. Et quand tu ne peux plus t'en passer… on te les retire.", 'calm, explanatory', True)),
  # --- le manque
  scene('p28', 'chambre', [('INES', 'triste', 'regardeTel')], v('RAYAN', "Le lendemain, Maëlle n'a pas répondu. Pas un cœur. Pas un mot.", 'inner voice, sad', True), 'calme'),
  gros('p29', 'chambre', 'INES', 'triste', v('INES', "J'ai dû dire quelque chose de mal…", 'crying softly'), 'calme', effet='larmes'),

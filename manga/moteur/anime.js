@@ -85,7 +85,7 @@ PLANS.fin = (c, X) => {
   finAvant(c, X); tete = garde;
 };
 // saison 2 : prison, live et affiche
-AMBIANCES.prison = AMBIANCES.cuisineNuit;
+AMBIANCES.prison = AMBIANCES.couloir = AMBIANCES.cuisineNuit;
 const avatarAvant = avatar;
 avatar = function (c, nom, expr, x, y, r, t) {
   const im = IMAGES['fiche_' + nom]; if (!im) return avatarAvant(c, nom, expr, x, y, r, t);
