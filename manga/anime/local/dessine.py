@@ -24,15 +24,19 @@ def duo(j):   # plusieurs personnages : chacun dessiné seul selon sa fiche, pui
         M=Image.new('L',x.size,255); b and M.paste(m.crop((0,0,b,H)),(0,0)); C.paste(x,(i*l-(x.width-l),0),M)
     e,pool=texte(j['action'],f"{j['decor']}, {Q}"); pipe.set_ip_adapter_scale(0.0)
     return colle(prompt_embeds=e,pooled_prompt_embeds=pool,ip_adapter_image=REF['RAYAN'],image=C,strength=j.get('force',.45),num_inference_steps=9,guidance_scale=0,generator=torch.Generator().manual_seed(j['graine'])).images[0]
-for n in sys.argv[1:]:
-    ep=f'ep{int(n):02d}' if n.isdigit() else f'ep{n}'; D=f'../{ep}/images'; os.makedirs(D,exist_ok=True)
-    for j in json.load(open(f'../{ep}/images.json')):
-        out=f"{D}/{j['cle']}.jpg"
-        if os.path.exists(out): continue
-        t=time.time(); k=j['perso']
-        if j.get('duo'): duo(j).save(out+'.tmp','JPEG',quality=94); os.replace(out+'.tmp',out); print(ep,j['cle'],'DUO',round(time.time()-t),flush=True); continue
-        e,pool=texte((f"solo, {P[k]['desc']}, " if k else '')+j['action'],f"{j['decor']}, {Q}")
-        pipe.set_ip_adapter_scale(P[k]['fiche'] if k else 0.0)
-        im=pipe(prompt_embeds=e,pooled_prompt_embeds=pool,ip_adapter_image=REF.get(k,REF['RAYAN']),width=j['w'],height=j['h'],num_inference_steps=4,guidance_scale=0,generator=torch.Generator().manual_seed(j['graine'])).images[0]
-        im.save(out+'.tmp','JPEG',quality=94); os.replace(out+'.tmp',out); print(ep,j['cle'],k,round(time.time()-t),flush=True)
+def suivante():   # relit la liste avant chaque dessin : une image effacée ou modifiée repasse en premier, sans relancer le programme
+    for n in sys.argv[1:]:
+        ep=f'ep{int(n):02d}' if n.isdigit() else f'ep{n}'; D=f'../{ep}/images'; os.makedirs(D,exist_ok=True)
+        for q in range(5):
+            try: L=json.load(open(f'../{ep}/images.json')); break
+            except ValueError: time.sleep(1)
+        for j in L:
+            if not os.path.exists(f"{D}/{j['cle']}.jpg"): return ep,D,j
+while (s:=suivante()):
+    ep,D,j=s; out=f"{D}/{j['cle']}.jpg"; t=time.time(); k=j['perso']
+    if j.get('duo'): duo(j).save(out+'.tmp','JPEG',quality=94); os.replace(out+'.tmp',out); print(ep,j['cle'],'DUO',round(time.time()-t),flush=True); continue
+    e,pool=texte((f"solo, {P[k]['desc']}, " if k else '')+j['action'],f"{j['decor']}, {Q}")
+    pipe.set_ip_adapter_scale(P[k]['fiche'] if k else 0.0)
+    im=pipe(prompt_embeds=e,pooled_prompt_embeds=pool,ip_adapter_image=REF.get(k,REF['RAYAN']),width=j['w'],height=j['h'],num_inference_steps=4,guidance_scale=0,generator=torch.Generator().manual_seed(j['graine'])).images[0]
+    im.save(out+'.tmp','JPEG',quality=94); os.replace(out+'.tmp',out); print(ep,j['cle'],k,round(time.time()-t),flush=True)
 print('TOUT DESSINE',flush=True)
