@@ -10,7 +10,8 @@ LIEU = {'CL': 'high school classroom, school desks, windows, daylight' + B, 'TB'
         'RT': 'school rooftop, chain-link fence, orange sunset sky' + B, 'TN': 'school rooftop, chain-link fence, night sky, city lights' + B, 'RJ': 'school rooftop, chain-link fence, blue sky, daylight' + B, 'KN': 'small apartment kitchen, indoors, night, warm lamp light' + B,
         'RU': 'european city street, evening, street lights' + B, 'GY': 'high school gymnasium, indoors, wooden floor, windows, daylight' + B, 'GN': 'dark empty gymnasium, indoors, night, moonlight through high windows',
         'GF': 'school gymnasium party, string lights, colorful party lights, night' + B, 'GC': 'school gymnasium, high balcony, string lights, night, dramatic light' + B, 'GYV': 'high school gymnasium, wooden floor, daylight', 'NUIT': 'night sky, trees, moonlight', 'CHV': 'teenage bedroom, night, dark', 'COV': 'high school hallway, lockers, windows, daylight', 'LYV': 'in front of a high school building, trees, daylight',
-        'CAN': 'high school cafeteria, tables, windows, daylight' + B, 'PROF': 'school teachers room, desks, shelves with folders, lockers, daylight' + B, 'NOIR': 'black background, dark shadows'}
+        'CAN': 'high school cafeteria, tables, windows, daylight' + B, 'PROF': 'school teachers room, desks, shelves with folders, lockers, daylight' + B, 'BU': 'school principal office, bookshelves, window, daylight' + B, 'CHL': 'teenage bedroom, indoors, night, warm desk lamp light' + B, 'GNV': 'dark gymnasium, night, dramatic backlight', 'GCV': 'gymnasium, string lights, night, dramatic light',
+        'FETE': 'school gymnasium, night', 'LYS': 'in front of a high school building, blue sky, bright sunlight' + B, 'NOIR': 'black background, dark shadows'}
 E = {}; ep = None
 for l in open('images_30jours.txt'):
     l = l.strip()
