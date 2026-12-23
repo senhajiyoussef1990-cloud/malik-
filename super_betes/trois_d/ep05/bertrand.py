@@ -48,7 +48,7 @@ if JET: VA = maille('vapeur', np.zeros((N1 * 140, 3)), np.concatenate([G1 + 140 
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
 def pose(t):
     if JET:
-        tir = E(t, (.5, 0), (.7, 1), (1.75, 1), (2.1, 0)); b = V3(*B_.pose(t, qx(-.06 * tir), (0, .012 * math.sin(60 * t) * tir, .02 * tir), 0, .10 * tir, 0, .30, tir, (-.35 * tir, .6 * tir))); D = V3(-.22, 1, .16); D /= np.linalg.norm(D); b = b + V3(0, 0, .06 * tir)
+        bpy.context.scene.cycles.transparent_max_bounces = 96; tir = E(t, (.5, 0), (.7, 1), (1.75, 1), (2.1, 0)); b = V3(*B_.pose(t, qx(-.06 * tir), (0, .012 * math.sin(60 * t) * tir, .02 * tir), 0, .10 * tir, 0, .30, tir, (-.35 * tir, .6 * tir))); D = V3(-.22, 1, .16); D /= np.linalg.norm(D); b = b + V3(0, 0, .06 * tir)
         for O, S, J, K, dur, L_, ec, r0, r1 in ((VA, S1, J1, K1, .55, 2.9, .26, .07, .46), (GO, S2, J2, K2, .28, 3.4, .16, .014, .006)):
             a = (t / dur + K) % 1; ne = t - a * dur; on = (ne > .68) & (ne < 1.75) & (np.sin(2 * np.pi * 11 * ne) > -.8); s = L_ * (1 - (1 - a) ** 2.2); C = b[None] + D[None] * s[:, None] + J * (ec * s ** .95)[:, None] * .34 + V3(0, 0, 1)[None] * ((.25 if O is VA else -.18) * a ** 2)[:, None]; R = np.where(on, r0 + (r1 - r0) * a, 0) * (.6 + .8 * ((K * 7.3) % 1)) * (1 if O is GO else np.clip((1 - a) * 4, 0, 1) ** .5); maj(O, (C[:, None] + S[None] * R[:, None, None]).reshape(-1, 3))
         return
