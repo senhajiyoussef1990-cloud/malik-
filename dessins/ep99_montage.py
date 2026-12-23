@@ -28,7 +28,7 @@ def son():
     f_("souffle", C["sortie1"] - .12, .40); f_("boing", T["s04b"] + .04, .50); f_("pop", T["s04b"] + 1.04, .32); f_("pop", T["o08a"], .30, .60, 2.62); f_("swish", T["o08a"] + 1.30, .24)
     f_("swish", C["quiz"] - .02, .28); f_("pas", q, .5, 0, 1, 2); f_("ding", T["s06a"] + .44, .42); f_("swish", T["s06a"] + 1.4, .20); f_("pop", T["s06a"] + 3.27, .32)
     f_("tele", C["entree2"] + .02, .30); f_("souffle", C["entree2"] + .10, .42); f_("swish", T["s06b"] + 2.24, .30); f_("boing", T["s06b"] + 2.62, .26); f_("swish", T["s06b"] + 3.68, .26)
-    f_("swish", T["o08b"], .24, .58, .92, 1.26); f_("pop", T["o08b"] + 2.10, .17, *[n[3] for n in NEUFS]); f_("pop", T["o09a"], .34, .03, 1.49, 2.59); f_("swish", T["o09a"], .18, 1.36, 2.42)
+    f_("swish", T["o08b"], .24, .58, .92, 1.26); f_("pop", T["o08b"] + 2.10, .17, *[n[3] for n in NEUFS]); f_("pop", T["o09a"], .34, .11, 1.53, 2.65); f_("swish", T["o09a"], .20, 1.18, 2.30)
     f_("pas", C["joyeux"], .14, *[.42 * i for i in range(7)]); f_("pop", T["o09b"] + .12, .30); f_("billets", T["o09b"] + 2.1, .30); f_("swish", C["magasin"] - .05, .24); f_("pop", C["magasin"] + .32, .13, *[.2 * i for i in range(8)])
     f_("pop", T["o10b"], .30, .24, .54); f_("boing", T["o10b"] + 1.64, .30); f_("swish", C["robes"], .28); f_("pas", T["s07a"], .5, 1.60, 2.98); f_("billets", T["s07a"] + 3.86, .30); f_("pop", T["s07a"] + 4.56, .34)
     f_("pop", T["o12a"], .32, 1.42, 1.86); f_("swish", T["o12b"] + 2.22, .28); f_("souffle", C["sortie2"] - .10, .40); f_("boing", T["s08a"] + 1.62, .30); f_("pop", T["o11b"] + .12, .28); f_("swish", T["o11b"] + 2.30, .22)

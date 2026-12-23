@@ -109,9 +109,10 @@ PEAU = manche_nb(243, 204, 10, (40, 38, 25), 5, 25, 3); PEAU.man = [np.float32((
 TOILE_E = manche_nb(126, 92, 10, (54, 51, 47), 5.5, 52, 17); TOILE_E.man = [np.float32((140,) * 3), np.float32((104,) * 3)]
 SANS["epicier_bras"] = [(144, 343), (241, 367), (271, 391), (282, 452), (271, 504), (244, 534), (226, 569), (206, 592), (144, 592)]
 EP_G, EP_D = (262, 412), (532, 412)                                       # épaules : près de nous, puis l'autre
-def bras_ep(im, G, S, c, nom, mir, t, ph=0.):
+def bras_ep(im, G, S, c, nom, mir, t, ph=0., courte=True):
     """avant-bras nu, manche retroussée au coude"""
-    a1, l1, a2, l2, ah = c; a1 += .8 * math.sin(4.1 * t + ph); a2 += 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); AR.manche(im, G, PEAU, *q, plis=0); g, an, di = gant(nom); pose_calque(im, g, G @ AR.cale(an, di, q[2], ah, 1.12, mir)); AR.manche(im, G, TOILE_E, *AR.squelette(S, a1, l1 * .45, a1, l1 * .42), plis=0)
+    a1, l1, a2, l2, ah = c; a1 += .8 * math.sin(4.1 * t + ph); a2 += 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); AR.manche(im, G, PEAU, *q, plis=0); g, an, di = gant(nom); pose_calque(im, g, G @ AR.cale(an, di, q[2], ah, 1.12, mir))
+    if courte: AR.manche(im, G, TOILE_E, *AR.squelette(S, a1, l1 * .45, a1, l1 * .42), plis=0)
 @functools.lru_cache(None)
 def corps_ep():
     f = f"{B1}/nb_epicier_sansbras.png"; b = lire(f"{B1}/nb_epicier.png").copy()
@@ -147,7 +148,7 @@ def p_curieux(t):
     return im
 def p_jaloux(t):
     """« Il écrit 99 centimes au lieu d'un franc… et il vend plus que moi ! »"""
-    c = C["jaloux"]; s = lambda x: T["o05a"] + x; im, m, z = MARTIN(1.50, 420, 905, t, c, 4.0); q = "o05a"
+    c = C["jaloux"]; s = lambda x: T["o05a"] + x; im, m, z = MARTIN(1.42, 384, 905, t, c, 4.0); q = "o05a"
     for tx, d, x, y in (("0,99 F", .40, 770, 330), ("1 F", 1.76, 800, 560)): HB.tourne(im, prix_nb(tx, 142 if d < 1 else 120), x, y, HB.ressort(seg(t, s(d), s(d + .38))) * (1 + .12 * math.sin(math.pi * seg(t, s(2.86), s(3.16))) if d < 1 else 1), -5 if d < 1 else 5 + 1.2 * math.sin(t * 3), 1 if d < 1 else 1 - .45 * ss(seg(t, s(2.7), s(3.0))))
     D = canal(t, [(c, BAS_R), (s(-.04), BAS_R), (s(.20), (20, 158, -56, 150, -50)), (s(.42), (6, 158, -38, 156, -30)), (s(.8), (16, 158, -48, 150, -42)), (s(1.2), (8, 158, -38, 156, -31)), (s(1.6), (14, 158, -44, 152, -38)), (s(1.8), (24, 158, -18, 156, -12)), (s(2.2), (20, 158, -24, 154, -18)), (s(2.6), (52, 160, 60, 150, 58)), (s(2.86), (10, 158, -58, 150, -62)), (s(3.1), (18, 158, -46, 150, -48)), (s(3.36), (6, 158, -64, 150, -70)), (s(3.9), (14, 158, -52, 150, -55))])
     G = canal(t, [(c, BAS_L), (s(2.5), (104, 165, 74, 150, 76)), (s(2.68), (128, 158, 160, 140, 165)), (s(2.88), (150, 150, 266, 138, 262)), (s(3.1), (142, 150, 252, 138, 247)), (s(3.36), (153, 150, 270, 138, 267)), (s(3.9), (146, 150, 258, 138, 254))])
@@ -167,15 +168,18 @@ def p_etiq(t):
     epicier(im, m, z, 330, 1530, .80, t, "ouvert" if s(2.1) < t < s(2.6) else "joie" if t > s(.4) else "base", "yeux" if paupiere(t, s(.12), s(1.62), s(3.1)) == "yeux" else "joie" if t > s(.2) else "base", cles(t, (c, 0), (s(.6), .7), (s(1.4), 1.0), (s(2.2), -1.0), (s(3.0), -.3)), f(t), (G, "paume", False), (D, "doigt" if t < s(1.9) else "paume", t >= s(1.9)))
     for x, y, k, d, a_ in NEUFS: HB.tourne(im, HB.texte("9", int(k), (250, 250, 250), 12), x, y - 10 * math.sin(t * 3 + x), HB.ressort(seg(t, s(2.10 + d), s(2.48 + d))), a_ + 4 * math.sin(t * 4 + y))
     return im
-OBJETS = [(210, 700), (540, 700), (850, 700)]                            # centre des trois étiquettes de la vitrine (recalé sur le dessin)
+OBJETS = [(236, 905), (528, 868), (846, 742)]                            # étiquettes au-dessus du bocal, de la radio et du gramophone
+def dirige_(deg): return np.array(AR.dirige(deg))
 def p_prix9(t):
     """« 9,99 F. 99 F. 999 F. » : une étiquette par objet, la caméra glisse de l'un à l'autre"""
-    c = C["prix9"]; s = lambda x: T["o09a"] + x; px = cles(t, (c, 330), (s(.6), 340), (s(1.35), 360), (s(1.8), 540), (s(2.4), 550), (s(2.85), 735), (s(4.2), 745)); im, m, z = vue_nb(decor_nb("nb_decor_objets"), 1.42, px, PY9, t, c, 4.4, .02)
-    for (x, y), tx, d, k in zip(OBJETS, ("9,99 F", "99 F", "999 F"), (.02, 1.48, 2.58), (104, 112, 122)):
-        e = seg(t, s(d), s(d + .38)); X, Y = m(x, y)
-        if e > 0: HB.tourne(im, prix_nb(tx, k), X, Y, z * .86 * HB.ressort(e), -4 * (1 + math.exp(-3 * (t - s(d))) * math.sin((t - s(d)) * 14)))
+    c = C["prix9"]; s = lambda x: T["o09a"] + x; px = cles(t, (c, 384), (s(.6), 386), (s(1.35), 392), (s(1.8), 535), (s(2.4), 545), (s(2.85), 690), (s(4.2), 700)); im, m, z = vue_nb(decor_nb("nb_decor_objets"), 1.42, px, PY9, t, c, 4.4, .02)
+    for (x, y), tx, d, k in zip(OBJETS, ("9,99 F", "99 F", "999 F"), (.10, 1.52, 2.64), (104, 112, 122)):
+        a_ = s(d); X, Y = m(x, y); v = 1 - ss(seg(t, a_ - .38, a_)); w = ss(seg(t, a_ + .10, a_ + .50)); X += 0; YT = Y - 900 * v          # la main descend l'étiquette, la lâche et remonte
+        if t > a_ - .38: HB.tourne(im, prix_nb(tx, k), X, YT, z * .86, -4 + (0 if t < a_ else 7 * math.exp(-3 * (t - a_)) * math.sin((t - a_) * 13)))
+        if a_ - .38 < t < a_ + .50:
+            q = 1.35; u = dirige_(112); P = np.array([(X + 34) / q, (YT - 232 - 900 * w) / q]); S0 = P - 330 * u; bras_ep(im, np.diag([q, q, 1.]), S0, (112, 165, 112, 165, 104), "doigt", False, t, 0., False); AR.manche(im, np.diag([q, q, 1.]), TOILE_E, *AR.squelette(S0 - 800 * u, 112, 440, 112, 436), plis=0)
     return im
-PY9 = 820
+PY9 = 930
 def iris(im, t, t0, t1, x=540, y=900, ferme=False):
     """fermeture ou ouverture en rond, comme dans les vieux dessins animés"""
     u = seg(t, t0, t1); r = 1300 * (1 - ss(u) if ferme else ss(u))
