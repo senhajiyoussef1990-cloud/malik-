@@ -238,5 +238,6 @@ def rendu(pose, acteurs, ombre=.45, marge=.05):   # acteurs : objets recalculés
         if MODE == 'decor':
             for o in acteurs: o.hide_render = True
         if MODE == 'animal':
-            z = zone(); z = (round(z[0] * LX) / LX, round(z[1] * LX) / LX, round(z[2] * LY) / LY, round(z[3] * LY) / LY); r_.border_min_x, r_.border_max_x, r_.border_min_y, r_.border_max_y = z; open(f[:-3] + 'txt', 'w').write(' '.join(map(str, z)))
+            z = zone(); mx, my = 16 / LX, 16 / LY; x0, y0 = min(max(z[0], 0), 1 - mx), min(max(z[2], 0), 1 - my)   # animal hors cadre : vignette minimale au bord
+            z = (x0, min(1, max(z[1], x0 + mx)), y0, min(1, max(z[3], y0 + my))); z = (round(z[0] * LX) / LX, round(z[1] * LX) / LX, round(z[2] * LY) / LY, round(z[3] * LY) / LY); r_.border_min_x, r_.border_max_x, r_.border_min_y, r_.border_max_y = z; open(f[:-3] + 'txt', 'w').write(' '.join(map(str, z)))
         t1 = time.time(); sc.render.filepath = f; bpy.ops.render.render(write_still=True); print(f'IMAGE {n} pose {t1 - t0:.1f}s rendu {time.time() - t1:.1f}s', flush=True)
