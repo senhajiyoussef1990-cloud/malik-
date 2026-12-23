@@ -1,6 +1,7 @@
 """Mouvement dessiné image par image à partir d'un dessin clé (modèle libre FastWan2.2-TI2V-5B, Apache 2.0, sur processeur).
 usage : /root/venvs/img/bin/python film.py <liste.json> <dossier> [noms…]
 liste : [{"nom", "image", "fin" (facultatif : dessin d'arrivée), "prompt", "n" (4k+1 images à 24 i/s), "l", "h" (multiples de 32), "graine"}]
+Avec "source" (dossier d'images 000.png…) et "pas" (1 = redessin léger, 2 = plus libre), le mouvement suit une animation existante, qui est redessinée.
 Étapes séparées (texte, image, mouvement, décodage) pour tenir dans 15 Go ; tout ce qui est déjà calculé est repris."""
 import sys, os, json, time, gc, hashlib, numpy as np, torch, cv2
 M = "/root/modeles/fastwan"; T = torch.bfloat16; PAS = (1000, 757, 522)
@@ -28,18 +29,23 @@ def latent(v, m, s, chemin, l, h, n=1):
     x = (torch.from_numpy(a).float() / 127.5 - 1).permute(2, 0, 1)[None, :, None].repeat(1, 1, n, 1, 1)
     return ((v.encode(x.to(T)).latent_dist.mode().float() - m) / s)
 
-def mouvement(tr, x, E, z0, z1):
+def latent_film(v, m, s, dossier, l, h, n):
+    a = np.stack([cv2.resize(cv2.imread(f"{dossier}/{i:03d}.png"), (l, h), interpolation=cv2.INTER_AREA)[..., ::-1] for i in range(n)])
+    return (v.encode((torch.from_numpy(a.copy()).float() / 127.5 - 1).permute(3, 0, 1, 2)[None].to(T)).latent_dist.mode().float() - m) / s
+
+def mouvement(tr, x, E, z0, z1, src=None):
     """3 passes ; la première tranche (dessin de départ) et, si demandé, la dernière (dessin d'arrivée) restent fixes"""
     l, h, n = x["l"], x["h"], x["n"]; F = (n - 1) // 4 + 1; g = torch.Generator().manual_seed(x.get("graine", 1))
     bruit = lambda: torch.randn(1, 48, F, h // 16, l // 16, generator=g)
     fixe = torch.zeros(1, 1, F, 1, 1); c = torch.zeros(1, 48, F, h // 16, l // 16); fixe[:, :, 0] = 1; c[:, :, :1] = z0
     if z1 is not None: fixe[:, :, -1] = 1; c[:, :, -1:] = z1
-    par = (h // 32) * (l // 32); y = bruit()
-    for i, t in enumerate(PAS):
+    par = (h // 32) * (l // 32); y = bruit(); P = PAS if src is None else PAS[3 - x.get("pas", 1):]
+    if src is not None: y = (1 - P[0] / 1000) * src + P[0] / 1000 * y
+    for i, t in enumerate(P):
         t0 = time.time(); y = y * (1 - fixe) + c * fixe; tt = (t * (1 - fixe[0, 0, :, 0, 0])).repeat_interleave(par)[None]
         v = tr(hidden_states=y.to(T), timestep=tt, encoder_hidden_states=E, return_dict=False)[0].float(); net = y - v * t / 1000
-        y = net if i == len(PAS) - 1 else (1 - PAS[i + 1] / 1000) * net + PAS[i + 1] / 1000 * bruit()
-        print(f"  passe {i + 1}/3 {time.time() - t0:.0f} s", flush=True)
+        y = net if i == len(P) - 1 else (1 - P[i + 1] / 1000) * net + P[i + 1] / 1000 * bruit()
+        print(f"  passe {i + 1}/{len(P)} {time.time() - t0:.0f} s", flush=True)
     return y * (1 - fixe) + c * fixe
 
 if __name__ == "__main__":
@@ -49,6 +55,8 @@ if __name__ == "__main__":
     if A:
         v, m, s = vae(); Z = {}
         for x in A:
+            if x.get("source"):
+                t0 = time.time(); w = latent_film(v, m, s, x["source"], x["l"], x["h"], x["n"]); Z[x["nom"]] = (w[:, :, :1], w[:, :, -1:] if x.get("ferme") else None, w); print("lecture", x["nom"], round(time.time() - t0), "s", flush=True); continue
             z0 = latent(v, m, s, x["image"], x["l"], x["h"]); z1 = latent(v, m, s, x["fin"], x["l"], x["h"], 9)[:, :, -1:] if x.get("fin") else None; Z[x["nom"]] = (z0, z1)
         del v; gc.collect(); from diffusers import WanTransformer3DModel
         t0 = time.time(); tr = WanTransformer3DModel.from_pretrained(f"{M}/transformer", torch_dtype=T, low_cpu_mem_usage=True).eval(); print("modèle", round(time.time() - t0), "s", flush=True)
