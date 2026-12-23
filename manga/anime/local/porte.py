@@ -1,6 +1,9 @@
 """La porte d'Inès : un seul dessin (p19_2 de l'épisode 12), lumière rose allumée puis éteinte -> p03_2, p19_2, p43_2 (allumée), p43_3 (éteinte)"""
 import cv2, numpy as np, os, sys
-D = '../ep12/images'; src = f'{D}/porte_brute.png'
+D = '../ep12/images'
+if sys.argv[1:] == ['nettes']:   # après nettete.py, qui éclaircit trop la porte éteinte : on lui rend sa noirceur
+    a, f = cv2.imread(f'{D}/p43_3.jpg').astype(np.float32), '../ep12/nettes/p43_3.jpg'; b = cv2.imread(f).astype(np.float32); cv2.imwrite(f, np.clip(b * 1.15 * a.mean() / b.mean(), 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 95]); sys.exit()
+src = f'{D}/porte_brute.png'
 if not os.path.exists(src): cv2.imwrite(src, cv2.imread(f'{D}/p19_2.jpg'))
 A = cv2.imread(src); H, W = A.shape[:2]; hsv = cv2.cvtColor(A, cv2.COLOR_BGR2HSV)
 m = np.zeros((H, W), np.uint8); cv2.ellipse(m, (int(.507 * W), int(.286 * H)), (int(.075 * W), int(.04 * H)), 0, 0, 360, 255, -1)   # pastille rose sur la porte
