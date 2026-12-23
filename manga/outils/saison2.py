@@ -6,7 +6,7 @@ R = Path(__file__).resolve().parent.parent / 'le_manipulateur'
 def v(perso, texte, jeu, off=False, **k): d = dict(perso=perso, texte=texte, jeu=f'[{jeu}]', **k); return {**d, 'off': True} if off else d
 def gros(id, decor, perso, expr, voix, amb='calme', **k): return dict(id=id, plan='gros', decor=decor, perso=perso, expr=expr, ambiance=amb, voix=voix, **k)
 def scene(id, decor, acteurs, voix, amb='calme', **k): return dict(id=id, plan='scene', decor=decor, ambiance=amb, voix=voix, acteurs=[dict(perso=p, expr=e, x=540, y=1830, **({'pose': q[0]} if q else {})) for p, e, *q in acteurs], **k)
-P3 = [[[30, 180], [1050, 180], [1050, 700], [30, 800]], [[30, 840], [1050, 740], [1050, 1260], [30, 1300]], [[30, 1340], [1050, 1300], [1050, 1880], [30, 1880]]]
+P3 = [[[30, 130], [555, 130], [505, 810], [30, 810]], [[590, 130], [1050, 130], [1050, 810], [540, 810]], [[30, 845], [1050, 845], [1050, 1390], [30, 1390]]]   # deux cases hautes, une large ; le sous-titre a le papier du bas pour lui
 def planche(id, cases, voix, debuts, amb='calme', **k): return dict(id=id, plan='planche', ambiance=amb, voix=voix, cases=[dict(poly=p, debut=d, scene=dict(decor=c[0], acteurs=[dict(perso=c[1], expr=c[2], x=540, y=1800)]), **({'dx': [-1, 1, 0][i]} if i < 2 else {'dy': 1})) for i, (p, c, d) in enumerate(zip(P3, cases, debuts))], **k)
 IMP = [dict(nom='impact', a=0)]; ROSE = dict(toile=True, couleur='#e0408a', yeux='#ff8ad0', yeuxHalo='#ff4fb0', kanji='蜘蛛の巣')
 E = {}
@@ -23,7 +23,7 @@ E['11'] = dict(numero=1, titre='Ici, tu es chez toi', suivant='Épisode 2 : La p
  gros('p08', 'toit', 'RAYAN', 'sourireTriste', v('RAYAN', "J'apprenais aux autres à se protéger. Et je n'ai rien vu chez moi.", 'inner voice, regretful', True), 'calme', pad=.7),
  # --- la maison
  scene('p09', 'cuisine', [('NADIA', 'neutre'), ('INES', 'neutre', 'regardeTel')], v('NADIA', "Inès, pose ce téléphone. On mange.", 'gentle, tired'), 'famille'),
- gros('p10', 'cuisine', 'INES', 'neutre', v('INES', "Deux minutes, maman. C'est important.", 'distracted'), 'famille'),
+ gros('p10', 'cuisine', 'INES', 'neutre', v('INES', "Deux minutes, maman. C'est important.", 'distracted'), 'famille', mouv=[[1.38, 1.46, .5, .5, .76, .74]]),
  gros('p11', 'cuisine', 'RAYAN', 'joie', v('RAYAN', "Plus important que les pâtes de maman ? Impossible.", 'teasing, warm'), 'famille'),
  gros('p12', 'cuisine', 'INES', 'sombre', v('INES', "De toute façon, vous ne comprenez jamais rien.", 'annoyed, hurt'), 'calme'),
  scene('p13', 'cuisine', [('NADIA', 'triste')], v('NADIA', "Avant, elle me racontait tout.", 'sad, quiet'), 'calme', pad=.9),
@@ -58,7 +58,7 @@ E['11'] = dict(numero=1, titre='Ici, tu es chez toi', suivant='Épisode 2 : La p
  scene('p35', 'cuisine', [('NADIA', 'neutre')], v('NADIA', "Inès ? Il y a un colis pour toi.", 'surprised'), 'famille'),
  scene('p36', 'cuisine', [('INES', 'joie')], v('INES', "Des boucles d'oreilles en cœur ! Les mêmes que Maëlle !", 'overjoyed'), 'famille'),
  gros('p37', 'cuisine', 'NADIA', 'inquiet', v('NADIA', "Qui lui a donné notre adresse ?", 'alarmed'), 'menace'),
- gros('p38', 'cuisine', 'INES', 'inquiet', v('INES', "Personne… Je te jure, maman.", 'small voice, scared'), 'menace'),
+ gros('p38', 'cuisine', 'INES', 'inquiet', v('INES', "Personne… Je te jure, maman.", 'small voice, scared'), 'menace', mouv=[[1.38, 1.46, .5, .5, .8, .78]]),
  dict(id='p39', plan='carte', ambiance='menace', titre='Pour Inès', lignes=['Bienvenue', 'à la maison.'], signature='M.', pad=1.6, voix=v('RAYAN', "Dans la boîte, une carte. Signée d'une seule lettre.", 'inner voice, tense', True)),
  gros('p40', 'cuisine', 'RAYAN', 'choc', v('RAYAN', "M… Comme dans le carnet de Léa.", 'realizing, breathless'), 'menace', effet='focus', sfx=IMP),
  dict(id='p41', plan='carnet', ambiance='menace', titre='Le Cercle', entoure=1, onomato='ゴゴゴ', pad=.8, lignes=['V. Sorel — Paris — arrêté.', 'M. — Lyon — 40 recrues.', 'K. — Marseille — 65 recrues.', 'Tout en haut : ???'], reprise='ep10/voix/p34.wav', voix=v('LEA', "Victor n'était qu'un étage, Rayan. Il y en a d'autres. Dans d'autres villes.", 'low, serious', True)),

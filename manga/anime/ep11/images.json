@@ -47,19 +47,19 @@
 {
 "cle": "p06_c0",
 "perso": "VICTOR",
-"action": "upper body, sitting, handcuffs, looking down, serious expression, shadow on eyes, closed mouth",
+"action": "portrait, facing viewer, centered, sitting, looking down, serious expression, shadow on eyes, closed mouth",
 "decor": "dark prison cell, concrete wall, cold light from above, prison bars",
-"w": 1216,
-"h": 832,
+"w": 832,
+"h": 1216,
 "graine": 65738
 },
 {
 "cle": "p06_c1",
 "perso": "LEA",
-"action": "upper body, from side, walking away, looking back over shoulder, holding a black notebook, calm expression, wind, closed mouth",
+"action": "upper body, three-quarter view, centered, looking back over shoulder, holding a black notebook, calm expression, wind, closed mouth",
 "decor": "under a concrete bridge, riverside, pillars, dusk",
-"w": 1216,
-"h": 832,
+"w": 832,
+"h": 1216,
 "graine": 90602
 },
 {
@@ -155,11 +155,11 @@
 {
 "cle": "p16",
 "perso": "MAELLE",
-"action": "portrait, head and shoulders, facing viewer, centered, looking at viewer, delighted, sparkling eyes, hands together, bright smile",
+"action": "portrait, head and shoulders, facing viewer, centered, looking at viewer, delighted, sparkling eyes, bright smile, tilted head",
 "decor": "pink neon lights, glowing ring light behind, purple room, bokeh, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 117
+"graine": 216
 },
 {
 "cle": "p17",
@@ -182,19 +182,19 @@
 {
 "cle": "p19_c0",
 "perso": "INES",
-"action": "upper body, facing viewer, happy, giggling, holding smartphone, pink light on face, floating pink hearts",
+"action": "portrait, head and shoulders, facing viewer, centered, happy smile, looking down at smartphone, pink light on face",
 "decor": "small bedroom, indoors, night, dark room",
-"w": 1216,
-"h": 832,
+"w": 832,
+"h": 1216,
 "graine": 59489
 },
 {
 "cle": "p19_c1",
 "perso": "MAELLE",
-"action": "upper body, facing viewer, heart hands, bright smile, looking at viewer",
+"action": "upper body, facing viewer, centered, heart hands in front of chest, bright smile, looking at viewer",
 "decor": "influencer livestream studio, pink neon lights, ring light",
-"w": 1216,
-"h": 832,
+"w": 832,
+"h": 1216,
 "graine": 43155
 },
 {
@@ -254,11 +254,11 @@
 {
 "cle": "p25",
 "perso": "YANIS",
-"action": "upper body, facing viewer, centered, holding smartphone, puzzled, one eyebrow raised, scratching head, plain solid black cap",
+"action": "upper body, facing viewer, centered, puzzled, one eyebrow raised, hand on back of head, plain solid black cap",
 "decor": "city rooftop, daytime, grey cloudy sky, city skyline",
 "w": 768,
 "h": 1344,
-"graine": 125
+"graine": 225
 },
 {
 "cle": "p25_2",
@@ -272,11 +272,11 @@
 {
 "cle": "p26",
 "perso": "RAYAN",
-"action": "portrait, head and shoulders, facing viewer, centered, serious, thinking, closed mouth, bright face, plain dark red coat",
-"decor": "city rooftop, daytime, grey cloudy sky, blurry background",
+"action": "upper body, facing viewer, centered, serious expression, closed mouth, clean face, plain dark red coat",
+"decor": "city rooftop, daytime, cloudy sky, soft daylight, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 126
+"graine": 326
 },
 {
 "cle": "p28",
@@ -414,22 +414,13 @@
 "graine": 89338
 },
 {
-"cle": "p02_2",
-"perso": "",
-"action": "1girl, solo, close-up of hands, holding smartphone, big pink heart on screen, yellow sleeves, head out of frame",
-"decor": "dark bedroom, night, pink light, blurry background",
-"w": 768,
-"h": 1344,
-"graine": 102
-},
-{
 "cle": "p05_2",
 "perso": "RAYAN",
-"action": "upper body, facing viewer, centered, looking at viewer, confident smile, closed mouth, open hand gesture, plain dark red coat",
+"action": "upper body, facing viewer, centered, looking at viewer, confident smile, closed mouth, plain black shirt, plain dark red coat, wind",
 "decor": "city rooftop, orange sunset sky, city skyline, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 103
+"graine": 305
 },
 {
 "cle": "p14_2",
