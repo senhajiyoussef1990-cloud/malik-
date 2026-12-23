@@ -78,6 +78,13 @@ for a, t0, t1 in seg:
     suite = seg[-1][0] == 'fin' and t1 == seg[-1][1] and '@' in a; s = prend(nom, d if suite else d + 1.0); pose(mus, s * bords(len(s), .5 if t0 else .05, .001 if suite else 1.2), t0, 1.4 if nom.split('@')[0] in ('adieu', 'priere', 'souvenir') else 1)   # les thèmes intimes passent un peu devant
 k = int(.3 * SR); c = np.concatenate([[0], np.cumsum(act)]); q = np.arange(len(act)) - k // 2; L = len(act)
 duck = 1 - .62 * (c[np.clip(q + k, 0, L)] - c[np.clip(q, 0, L)]) / k; mus *= duck[:, None]
+# --- 30 JOURS : le tic-tac du compte à rebours, sous les moments tendus ; il accélère d'épisode en épisode
+if n_[0] == 'J':
+    def tic(aigu): x = T_(.035); y = np.sin(2 * np.pi * (2500 if aigu else 1650) * x) + .7 * filt(br(.035), 1800, 7000)[:, 0]; return rev(y * np.exp(-x * 230), PT, .5)
+    pas = 60 / (76 + 1.5 * (int(n_[1:]) - 1)); TIC = [tic(True), tic(False)]
+    for a, t0, t1 in seg:
+        if not re.match('menace|tension|strategie|silence', a): continue
+        for i, t in enumerate(np.arange(t0 + .1, t1 - .1, pas)): pose(mus, TIC[i % 2], t, .16 * min(1, .35 + (t - t0) / 3) * duck[min(int(t * SR), len(duck) - 1)] ** .5)
 # --- ambiance du lieu
 def lieu(nom, d):
     x = T_(d); o = lambda f, a=.4: (1 - a + a * np.sin(2 * np.pi * f * x + rng.uniform(0, 6)))[:, None]
