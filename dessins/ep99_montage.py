@@ -4,17 +4,21 @@ import sys, os, json, subprocess
 ICI = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(ICI); SO = f"{ICI}/sortie"; TMP = f"{SO}/ep99long"; os.makedirs(TMP, exist_ok=True)
 A_ = sys.argv[1:]; sys.argv = sys.argv[:1]; FPS, TOTAL, J = 60, 116.57, 88; N = int(round(TOTAL * FPS)); NOM = "EP15_Le_prix_en_99"
 run = lambda c: subprocess.run(c, check=True)
-def rendre(w):
-    """morceaux w, w + 4, ... ; un morceau terminé n'est pas refait (l'effacer pour le refaire)"""
+def rendre(js):
+    """rend les morceaux js ; un morceau terminé n'est pas refait (l'effacer pour le refaire)"""
     import cv2, numpy as np, ep99 as E9; cv2.setNumThreads(1)
-    for j in range(w, J, 4):
+    for j in js:
         out = f"{TMP}/{j:02d}.mp4"
         if os.path.exists(out): continue
         p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-qp", "12", "-pix_fmt", "yuv420p", "-threads", "1", f"{TMP}/{j:02d}_.mp4"], stdin=subprocess.PIPE)
         for i in range(N * j // J, N * (j + 1) // J): p.stdin.write(E9.image9(i / FPS).clip(0, 255).astype(np.uint8).tobytes())
         p.stdin.close(); assert p.wait() == 0; os.rename(f"{TMP}/{j:02d}_.mp4", out); print("morceau", j, flush=True)
 def image():
-    ps = [subprocess.Popen([sys.executable, os.path.abspath(__file__), "--part", str(w)]) for w in range(4)]; assert not any([p.wait() for p in ps]), "un morceau a échoué"
+    """4 programmes à la fois, chacun pour 5 morceaux au plus : les dessins gardés en réserve sont ainsi rendus à la machine (sinon la mémoire se remplit)"""
+    from concurrent.futures import ThreadPoolExecutor
+    reste = [j for j in range(J) if not os.path.exists(f"{TMP}/{j:02d}.mp4")]; n = max(1, min(5, -(-len(reste) // 4))); lots = [reste[i:i + n] for i in range(0, len(reste), n)]
+    with ThreadPoolExecutor(4) as ex: codes = list(ex.map(lambda l: subprocess.run([sys.executable, os.path.abspath(__file__), "--part", ",".join(map(str, l))]).returncode, lots))
+    assert not any(codes), "un morceau a échoué"
 def son():
     """voix + bruitages, sans musique ; UNE seule cloche (« ding ») dans tout l'épisode : la bonne réponse du quiz"""
     from ep99_base import T, C, TOTAL as TB, VOIX, a, b, P2; from ep99_plus import NEUFS, PRIX_T, RONDS, CERV; assert abs(TB - TOTAL) < 1e-6
@@ -48,5 +52,5 @@ def youtube():
           f"[2:a]volume=.5,adelay=2050:all=1,{st}[d];[3:a]volume=.35,adelay=100:all=1,{st}[s];[d][s]amix=inputs=2:normalize=0,apad,atrim=0:6[a1];[a0][a1]concat=n=2:v=0:a=1[a]")
     run(["ffmpeg", "-y", "-v", "error", "-i", f"{SO}/{NOM}.mp4", "-i", O, "-i", f"{R}/outils_commun/sfx_pop.wav", "-i", X + "swish.wav", "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18M", "-pix_fmt", "yuv420p", *AAC, f"{SO}/{NOM}_YouTube.mp4"])
 if __name__ == "__main__":
-    if A_[0] == "--part": rendre(int(A_[1]))
+    if A_[0] == "--part": rendre([int(x) for x in A_[1].split(",")])
     else: [globals()[x]() for x in A_]
