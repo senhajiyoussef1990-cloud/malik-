@@ -28,7 +28,7 @@ def cellule(t):   # la glace se forme autour, le sucre reste dedans
     m, d = toile((26, 52, 78)); k = lis(.6, 2.6, t); import random; r = random.Random(4)
     for i in range(46):
         x, y = r.uniform(0, W), r.uniform(0, HI); s = r.uniform(12, 26) * k; a0 = r.uniform(0, 1)
-        if ((x - 260) / 170) ** 2 + ((y - 150) / 112) ** 2 < 1.25 or s < 2: continue
+        if ((x - 260) / 170) ** 2 + ((y - 150) / 112) ** 2 < 1.25 or s < 2 or (x < 125 and y < 66) or (320 < x < 450 and y > 236): continue
         for j in range(3): a = a0 + j * math.pi / 3; d.line(((x - s * math.cos(a)) * K, (y - s * math.sin(a)) * K, (x + s * math.cos(a)) * K, (y + s * math.sin(a)) * K), fill=(196, 230, 250), width=3 * K)
     d.ellipse((100 * K, 48 * K, 420 * K, 252 * K), fill=(196, 92, 84), outline=(246, 178, 160), width=5 * K); d.ellipse((222 * K, 112 * K, 298 * K, 188 * K), fill=(128, 48, 66))
     for i in range(16):

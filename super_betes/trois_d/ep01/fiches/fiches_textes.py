@@ -15,4 +15,7 @@ FICHES = dict(
          (91.25, 94.55, 30, 20, 'fenetre', '150 °C', 'Pendant quelques minutes', 'schema:chaud')],
  bernard=[(12.6, 15.85, 40, 40, 'fiche', 'Bernard', 'Heterocephalus glaber', [('POIDS', '30 à 80 g'), ('VIT', 'plus de 30 ans'), ('MANGE', 'racines, tubercules')]),
           (35.0, 39.35, 1370, 90, 'fenetre', 'QUI VIT LE PLUS LONGTEMPS ?', 'Presque la même taille', 'schema:ages'),
-          (77.0, 81.3, 40, 40, 'info', S, 'Une seule femelle, la reine, fait tous les petits.')])
+          (77.0, 81.3, 40, 40, 'info', S, 'Une seule femelle, la reine, fait tous les petits.')],
+ sandrine=[(9.75, 12.85, 40, 40, 'fiche', 'Sandrine', 'Lithobates sylvaticus', [('TAILLE', '4 à 7 cm'), ('VIT', '3 à 4 ans'), ('MANGE', 'insectes, araignées')]),
+           (51.0, 55.85, 30, 20, 'fenetre', 'L’ANTIGEL AU SUCRE', 'Dans une de ses cellules', 'schema:cellule'),
+           (83.5, 87.25, 40, 40, 'info', S, 'Ses têtards mangent surtout des algues.')])
