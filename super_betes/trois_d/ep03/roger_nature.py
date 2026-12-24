@@ -88,6 +88,9 @@ def brins_paille(n, f, L=(.10, .45), g=4):   # débris d'herbe non digérée
     r = np.random.default_rng(g); X = [(p, d / np.linalg.norm(d)) for p, d in (f(r) for _ in range(n))]; V = []; ff = np.array(f_tuyau(4, 4)); F = []
     for i, (p, d) in enumerate(X): l = L[0] + (L[1] - L[0]) * r.random() ** 2; V.append(tuyau([tuple(p - d * l / 2), tuple(p + r.normal(size=3) * .02), tuple(p + d * l / 2)], ([0, 1], [.012, .008]), 4, 4)); F.append(ff + i * 16)
     V = np.concatenate(V); return V, np.concatenate(F), np.repeat(np.array([(.30, .24, .10), (.20, .19, .06), (.42, .34, .17)])[r.integers(3, size=n)] * (.6 + .6 * r.random((n, 1))), 16, 0)
+from scipy.spatial import cKDTree as KDTree
+def colle(V2, V, c=(0, 0, 0)):   # chaque brin de paille épouse la surface réelle (anneaux de 4 points), rien ne flotte
+    c = np.array(c, float); S = V - c; R = np.linalg.norm(S, axis=1); a = KDTree(S / R[:, None]); W = (V2 - c).reshape(-1, 4, 3); m = W.mean(1); n = np.linalg.norm(m, axis=1); u = m / n[:, None]; k = a.query(u, 4)[1]; return (W + (u * (R[k].mean(1) + .004 - n)[:, None])[:, None]).reshape(-1, 3) + c
 def brin(rq): return ruban(rq, TA[:3] + [TA[3]] * (rq.random() < .3), M_VG, .013, 30, .05)
 BN = [brin(rq) for _ in range(12)]
 def trefle(mat, r):   # feuille de trèfle blanc : trois folioles en coeur renversé, chevron pâle
@@ -157,7 +160,7 @@ else:   # galerie en coupe : le terrain est ouvert du côté de la caméra
 def boule(c, r, g, ouverte=False, creux=None, pas=.034):   # boule de ponte : bouse tassée ; ouverte = coupée face à la caméra
     c, r = V3(*c), V3(*r); L_ = r * 1.25
     def f(P): d = ell(P, (0, 0, 0), r) + .05 * fb(P, 1.6, g).reshape(P.shape[:-1]) + .022 * fb(P, 5, g + 20).reshape(P.shape[:-1]); return d if not ouverte else np.maximum(np.maximum(d, -.42 * r[0] - P[..., 0] + .03 * bruit(P.reshape(-1, 3), 5, 2).reshape(P.shape[:-1])), -ell(P, creux[0], creux[1]))
-    V, F = sculpte(f, -L_, L_, pas); V = V + normales(V, F) * (.012 * fb(V, 14, g + 30))[:, None]; o = peau('boule', V + c, F, col_bo(V, .95), None, M_BO); V2, F2, c2 = brins_paille(90, lambda q: (lambda u: (c + (u / np.linalg.norm(u)) * r * 1.005, np.cross(u, q.normal(size=3))))((lambda u: V3(abs(u[0]) if ouverte else u[0], u[1], u[2]))(q.normal(size=3))), (.08, .34), g); peau('paille', V2, F2, c2, None, M_PAI); return o
+    V, F = sculpte(f, -L_, L_, pas); V = V + normales(V, F) * (.012 * fb(V, 14, g + 30))[:, None]; o = peau('boule', V + c, F, col_bo(V, .95), None, M_BO); V2, F2, c2 = brins_paille(90, lambda q: (lambda u: (c + (u / np.linalg.norm(u)) * r * 1.005, np.cross(u, q.normal(size=3))))((lambda u: V3(abs(u[0]) if ouverte else u[0], u[1], u[2]))(q.normal(size=3))), (.08, .34), g); peau('paille', colle(V2, V + c, c), F2, c2, None, M_PAI); return o
 if PLAN == 'r_oeuf':
     boule((.05, -1.55, .80), (.78, .98, .82), 3, True, ((-.42, 0, .22), (.42, .36, .42))); boule((.30, -3.35, .74), (.80, .92, .78), 7); M_OE = matiere('oeuf', (.86, .80, .66), .30, Subsurface_Weight=.5, Subsurface_Radius=(.2, .12, .06), Coat_Weight=.4); bosse('oeuf', (.155, .155, .30), M_OE, None, (-.40, -1.55, 1.00), (.10, .12, 0))
 if PLAN == 'r_larve': boule((.10, 0, 1.0), (1.55, 1.95, 1.65), 5, True, ((-.62, 0, 0), (.98, 1.20, 1.12)), .042)
@@ -166,7 +169,7 @@ AVANT = set(o.name for o in bpy.data.objects); R_ = Bousier(femelle=PLAN == 'r_o
 if ENV == 'pre' and 'tire' in PLAN:   # la charge : un énorme morceau de bouse
     CH = vide('charge'); r_ = V3(1.20, 1.18, 1.02)
     def f(P): p = P.reshape(-1, 3); return np.maximum(ell(P, (0, 0, 0), r_) + (.13 * fb(p, 1.0, 4) + .055 * fb(p, 3.2, 2) + .022 * fb(p, 8, 6)).reshape(P.shape[:-1]), -.80 - P[..., 2])
-    V, F = sculpte(f, (-1.5,) * 3, (1.5,) * 3, .036); peau('charge', V, F, col_bo(V), CH, M_BO); V2, F2, c2 = brins_paille(220, lambda q: (lambda u: (u / np.linalg.norm(u) * r_ * V3(1, 1, .98) * .99, np.cross(u, q.normal(size=3))))(q.normal(size=3) + V3(0, 0, .25)), (.10, .55), 8); peau('paille', V2, F2, c2, CH, M_PAI)
+    V, F = sculpte(f, (-1.5,) * 3, (1.5,) * 3, .036); peau('charge', V, F, col_bo(V), CH, M_BO); V2, F2, c2 = brins_paille(220, lambda q: (lambda u: (u / np.linalg.norm(u) * r_ * V3(1, 1, .98) * .99, np.cross(u, q.normal(size=3))))(q.normal(size=3) + V3(0, 0, .25)), (.10, .55), 8); peau('paille', colle(V2, V), F2, c2, CH, M_PAI)
 MT = []
 if PLAN in ('r_creuse', 'r_ejecte'): r9 = np.random.default_rng(4); MT = [(rocher(0, 0, 0, .035 + .085 * r9.random() ** 1.5, M_MO, i * 1.3, (1.1, 1, .85)), r9.random(6)) for i in range(34)]
 if PLAN == 'r_larve':
