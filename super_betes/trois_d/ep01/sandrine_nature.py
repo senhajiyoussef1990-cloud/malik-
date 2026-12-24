@@ -141,14 +141,29 @@ class Membres:   # une patte sculptée d'un bloc à chaque image : muscles fondu
         d = None
         for q in S: e = d1(G, q)[0]; d = e if d is None else smin(d, e, k)
         v, t, _, _ = marching_cubes(d.astype(np.float32), 0, spacing=(s.pas,) * 3); V = v + lo; F = t[:, ::-1]
-        R = [d1(V, q) for q in S]; W = np.exp(-np.stack([r[0] for r in R], 1) / .008); W /= W.sum(1, keepdims=True); U_ = np.stack([r[1] for r in R], 1); RP = 0
-        for i, (a, b, u_, r_, po) in enumerate(S): e1 = nrm(b - a); e2 = nrm(np.asarray(po) - e1 * (np.asarray(po) @ e1)); e3 = np.cross(e1, e2); w = V - a; RP = RP + W[:, i:i + 1] * (np.stack([w @ e2, w @ e1, w @ e3], 1) + A3(3. * i, 0, 0))
-        N = normales(V, F); C = coul(V, U_, W, N, RP)
+        R = [d1(V, q) for q in S]; W = np.exp(-np.stack([r[0] for r in R], 1) / .008); W /= W.sum(1, keepdims=True); U_ = np.stack([r[1] for r in R], 1); W2_ = np.exp(-np.stack([r[0] for r in R], 1) / .045); W2_ /= W2_.sum(1, keepdims=True); RP = 0
+        for i, (a, b, u_, r_, po) in enumerate(S): e1 = nrm(b - a); e2 = nrm(np.asarray(po) - e1 * (np.asarray(po) @ e1)); e3 = np.cross(e1, e2); w = V - a; RP = RP + W2_[:, i:i + 1] * (np.stack([w @ e2, w @ e1, w @ e3], 1) + A3(0, sum(np.linalg.norm(q[1] - q[0]) for q in S[:i]), 0))
+        RP = V.copy() if PLAN in FIXE and PLAN != 's_mare' else RP; N = normales(V, F); C = coul(V, U_, W, N, RP)
         if s.o is None: s.o = vide_maille(s.nom, s.par, M_GR)
         m = s.o.data; m.clear_geometry(); m.from_pydata(V.astype(np.float32), [], F) if 0 else remplit(m, V, F); at = m.color_attributes.new('teinte', 'FLOAT_COLOR', 'POINT'); at.data.foreach_set('color', np.c_[np.clip(C, 0, 1), np.ones(len(V))].ravel().astype(np.float32)); ar = m.attributes.new('repos', 'FLOAT_VECTOR', 'POINT'); ar.data.foreach_set('vector', RP.ravel().astype(np.float32)); m.update()
 def vide_maille(nom, parent, mat): m = bpy.data.meshes.new(nom); o = bpy.data.objects.new(nom, m); col.objects.link(o); o.parent = parent; m.materials.append(mat); return o
 def remplit(m, V, F):
     n = len(F); m.vertices.add(len(V)); m.vertices.foreach_set('co', V.ravel().astype(np.float32)); m.loops.add(3 * n); m.loops.foreach_set('vertex_index', F.ravel().astype(np.int32)); m.polygons.add(n); m.polygons.foreach_set('loop_start', np.arange(0, 3 * n, 3, dtype=np.int32)); m.polygons.foreach_set('use_smooth', np.ones(n, bool)); m.update(calc_edges=True)
+def soude(V, F, pas):   # points presque confondus réunis : sans cela, des triangles minuscules percent la peau quand elle respire
+    from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
+    E = np.concatenate([F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]]); E = E[np.linalg.norm(V[E[:, 0]] - V[E[:, 1]], axis=1) < .28 * pas]; n, g = connected_components(coo_matrix((np.ones(len(E)), (E[:, 0], E[:, 1])), shape=(len(V),) * 2), directed=False)
+    W = np.stack([np.bincount(g, V[:, k], n) for k in range(3)], 1) / np.bincount(g, minlength=n)[:, None]; F = g[F]; F = F[(F[:, 0] != F[:, 1]) & (F[:, 1] != F[:, 2]) & (F[:, 2] != F[:, 0])]; de = np.bincount(F.ravel(), minlength=n)[:, None] * 2.
+    for _ in range(8):   # les points glissent le long de la surface : triangles réguliers, forme inchangée
+        N = adoucit(normales(W, F), F, 1); S = np.zeros_like(W)
+        for i in range(3): np.add.at(S, F[:, i], W[F[:, (i + 1) % 3]] + W[F[:, (i + 2) % 3]])
+        d = S / np.maximum(de, 1) - W; W = W + .5 * (d - N * (d * N).sum(1, keepdims=True))
+    return W, F
+def adoucit(N, F, k=3):   # directions de gonflement régulières
+    for _ in range(k):
+        S = N.copy()
+        for i in range(3): np.add.at(S, F[:, i], N[F[:, (i + 1) % 3]] + N[F[:, (i + 2) % 3]])
+        N = S / (np.linalg.norm(S, axis=1, keepdims=True) + 1e-12)
+    return N
 class Grenouille:
     """corps trapu, bosse du bassin, deux plis dorés le long du dos, masque noir net du museau à l'épaule, lèvre crème, cuisses rayées ; avant = -Y"""
     def __init__(s, male=False):
@@ -158,7 +173,7 @@ class Grenouille:
             for c in (-1, 1): d = smin(d, ell(P, (c * .150, -.415, .112), (.082, .092, .072)), .05); d = smin(d, ell(P, (c * .168, -.01, .136), (.018, .36, .036)), .022); d = smin(d, ell(P, (c * .215, -.13, -.02), (.085, .13, .10)), .06)
             d = d + .010 * np.exp(-(np.hypot((x - .235) * .5, P[..., 1] + .262, P[..., 2] * 0) / .050) ** 4) * (np.abs(P[..., 2] - .045) < .09)   # tympan en léger creux
             return d
-        s.V0, F = sculpte(f, (-.45, -.85, -.35), (.45, .75, .35), pas); V = s.V0; x, y, z = np.abs(V[:, 0]), V[:, 1], V[:, 2]; n = len(V); s.F = F; s.N = normales(V, F); b = lambda e, g: bruit(V, e, g)
+        s.V0, F = soude(*sculpte(f, (-.45, -.85, -.35), (.45, .75, .35), pas), pas); V = s.V0; x, y, z = np.abs(V[:, 0]), V[:, 1], V[:, 2]; n = len(V); s.F = F; s.N = adoucit(normales(V, F), F); b = lambda e, g: bruit(V, e, g)
         fin = .5 + .5 * b(3.2, 2); c = mx(T1(BRUN, n), T1(CLAIR, n), .30 + .55 * fin); c = c * (1 + .16 * b(23, 4) + .10 * b(47, 1))[:, None]
         ta = lisse(.50, .64, b(6.5, 5) * .7 + .45 * b(13, 8)) * lisse(.03, .10, z) * lisse(.60, .3, y); c = mx(c, T1(FONCE, n), .55 * ta)   # taches sombres du dos
         bas = .012 + .035 * lisse(-.2, .4, y); ve = lisse(bas + .015, bas - .085, z + .030 * b(7, 3)); fl_ = mx(T1(CLAIR * 1.15, n), T1(CREME, n), lisse(.0, -.10, z)); c = mx(c, fl_, ve); c = mx(c, T1(FONCE * 1.5, n), .50 * lisse(.42, .60, b(10, 6) * .6 + .5 * b(19, 2)) * ve * lisse(-.16, -.02, z) * lisse(-.15, .02, y))   # flanc marbré
@@ -365,6 +380,19 @@ if PLAN in FIXE:
         P = np.concatenate(P); P = P[np.linspace(0, len(P) - 1, 900).astype(int)] if len(P) > 900 and not MARE else np.concatenate([P[np.linspace(0, len(P) - 41, 860).astype(int)], P[-40:]]) if MARE else np.resize(P, (900, 3)); ZO.data.vertices.foreach_set('co', P.ravel().astype(np.float32)); ZO.data.update()
 def pose(t): globals()['_' + PLAN](t); ZO and suit()
 if __name__ == '__main__':
+    if ZO and MODE == 'animal' and PLAN != 's_mare':   # plan posé : une image sur deux est calculée ; l'autre est reconstruite d'après le mouvement, sauf pendant un battement de paupières ou un geste de la tête
+        import cv2; from entre import milieu, toile
+        n0, n1 = (int(x) for x in studio.LISTE.split('-')); R_ = []; po = Grenouille.pose
+        def note(s, *a, clig=0., te=(.20, 0.), **k): R_.append((clig, *te))
+        Grenouille.pose = note; [R_.append((1., 0., 0.)) if GEL else globals()['_' + PLAN](i / FPS) for i in range(n0, n1 + 2)]; Grenouille.pose = po; R_ = np.array(R_, float); vif = lambda i: abs(R_[i + 1 - n0:i + 2 - n0, 0] - R_[i - 1 - n0, 0]).max() > .012 or abs(R_[i - n0, 0] - R_[i - 1 - n0, 0]) > .012 or np.abs(R_[i + 1 - n0, 1:] - R_[i - 1 - n0, 1:]).max() > .05
+        CALC = [i for i in range(n0, n1 + 1) if i % 2 == 0 or i in (n0, n1) or vif(i)]; studio.LISTE = ','.join(map(str, CALC)); print('IMAGE calculées', len(CALC), 'sur', n1 - n0 + 1, flush=True)
     if ZO:
         import inspect; src = inspect.getsource(studio.rendu).replace('W = np.concatenate([W, g])', 'W = W'); exec(src, studio.__dict__); studio.rendu(pose, [ZO], marge=.015)
+        if MODE == 'animal' and PLAN != 's_mare':
+            de = cv2.imread(f'{studio.OUT}/../decor/0040.png'); H_, W_ = de.shape[:2]
+            for i in range(n0, n1 + 1):
+                f = f'{studio.OUT}/{i:04d}'
+                if i in CALC or os.path.exists(f + '.png'): continue
+                (A, a), (B, b) = (toile(f'{studio.OUT}/{j:04d}', de) for j in (i - 1, i + 1)); x0, y0, x1, y1 = min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]); m, _ = milieu(A[y0:y1, x0:x1], B[y0:y1, x0:x1])
+                open(f + '.txt', 'w').write(f'{x0 / W_} {x1 / W_} {1 - y1 / H_} {1 - y0 / H_}'); cv2.imwrite(f + '.tmp.png', m); os.replace(f + '.tmp.png', f + '.png')
     else: rendu(pose, ACTEURS)
