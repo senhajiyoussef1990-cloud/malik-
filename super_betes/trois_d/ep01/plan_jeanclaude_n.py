@@ -6,7 +6,7 @@ S = [
  (0.0, 5.0, 'jc_surgit', 0, 0, 1, C, (.51, .47, .90), dict(noir=1)),
  (5.0, 8.5, 'jc_passe', 0, 0, 1, C, (.52, .47, .90), {}),   # un requin, énorme, plus de cinq mètres
  (8.5, 11.7, 'jc_proie', 0, 0, 1, C, (.47, .50, .92), {}),   # il fonce sur sa proie
- (11.7, 14.6, 'jc_proie', 77, 0, 1, (.58, .46, .66), (.62, .46, .60), {}),   # … un kilomètre à l'heure : la morue s'en va
+ (11.7, 14.6, 'jc_proie', 77, 0, 1, (.58, .47, .62), (.61, .44, .74), {}),   # … un kilomètre à l'heure : la morue s'en va
  (14.6, 18.0, 'jc_gros', 0, 0, 1, C, (.54, .46, .88), {}),   # je vous présente Papy Jean-Claude
  (18.0, 21.6, 'jc_banquise', 0, 0, 1, C, (.50, .48, .86), {}),
  (21.6, 24.2, 'jc_queue', 0, 0, 1, C, (.46, .47, .88), {}),
@@ -25,7 +25,7 @@ S = [
  (61.2, 65.7, 'jc_large', 0, 0, 1, (.47, .45, .72), (.55, .46, .82), {}),   # le vertébré qui vit le plus longtemps
  (65.7, 68.6, 'jc_dessus', 22, 0, 1, (.55, .42, .68), (.58, .38, .62), {}),
  (68.6, 72.4, 'jc_jeune', 0, 0, 1, C, (.50, .52, .90), {}),   # adulte vers 150 ans
- (72.4, 74.9, 'jc_jeune', 40, 0, 1, (.47, .58, .52), (.50, .58, .48), {}),   # 150 ans d'adolescence
+ (72.4, 74.9, 'jc_jeune', 8, 0, 1, (.50, .57, .56), (.68, .57, .52), {}),   # 150 ans d'adolescence
  (74.9, 77.7, 'jc_gros', 12, 0, 1, (.56, .44, .78), (.58, .43, .72), {}),   # imagine les parents
  (77.7, 80.5, 'jc_surgit', 52, 0, 1, (.54, .46, .74), (.60, .45, .64), {}),
  (80.5, 85.0, 'jc_oeil', 0, 0, 1, (.54, .46, .82), (.60, .38, .56), {}),   # un minuscule parasite accroché à l'œil

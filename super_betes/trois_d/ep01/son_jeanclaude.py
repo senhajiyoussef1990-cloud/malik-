@@ -26,7 +26,7 @@ for a, b, p, d, m, v, *_ in S:
 met(eau(.5, (120, 900)), 11.6, .16, pan=.35); met(eau(.4, (130, 1000)), 12.5, .11, pan=.45)   # la morue s'en va
 env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
 for nom, a, b, v in MUSIQUES: y = charge(f'{B_}musique_libre/{nom}.mp3')[:int((b - a) * sr)].copy(); k = int(1.2 * sr); y[:k] *= np.linspace(0, 1, k)[:, None]; y[-k:] *= np.linspace(1, 0, k)[:, None]; y *= .125 / rms(y); met(y, a, v / .08, mus)
-import action; mus = mus * .55; ACT = action.melange(ACTION, mus, env, charge)
+import action; mus = mus * .40; ACT = action.melange(ACTION, mus, env, charge)
 x = voix + fond * (1 - .30 * env) + ACT; f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(rms(z))
 for nom, i, j in (('ouverture', 0, 5), ('action', 8.6, 11.7), ('milieu', 34, 60), ('fin', 99, 121)): print(nom, 'voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(i * sr):int(j * sr)]) for z in (voix, fond, ACT)))
 w = wave.open(f'mix_{os.getpid()}.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'mix_{os.getpid()}.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True); os.remove(f'mix_{os.getpid()}.wav')

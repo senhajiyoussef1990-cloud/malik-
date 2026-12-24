@@ -31,6 +31,7 @@ def fond(PC, rq):   # C0 : zone du sujet ; blocs et vie répartis autour, le cou
     def cs(V): V = V + C0; c = LI(V, (.055, .053, .047), (.140, .133, .115), .5 + .55 * bruit3(V, .7, 1) + .2 * bruit(V, 7, 3)); c = mx(c, T1((.050, .050, .047), len(V)), .55 * lisse(.25, .6, bruit3(V, 1.5, 6))); return c * PC.get('sol_k', 1.)
     nc, nb, rc = (560, 80, 9.) if not LEG else (120, 30, 9.); gb = rc + (75 - rc) * (np.arange(1, nb + 1) / nb) ** 2.2; g = np.r_[-gb[::-1], np.linspace(-rc, rc, nc), gb]; X, Y = np.meshgrid(g, g, indexing='ij'); V = np.c_[X.ravel(), Y.ravel(), np.ravel(relief(X + C0[0], Y + C0[1]))]; ng = len(g); I = np.arange(ng * ng).reshape(ng, ng); o = peau('sol', V, np.stack([I[:-1, :-1], I[1:, :-1], I[1:, 1:], I[:-1, 1:]], -1).reshape(-1, 4), cs(V), None, M_S); o.location = tuple(C0)
     M_MT = realiste(matiere_attr('gravier', .85), 4, 26, 60, .3, .8); brume(M_MT); CO = [(.080, .076, .068), (.165, .155, .138), (.045, .043, .040), (.235, .215, .185), (.145, .090, .075)]
+    CO = [tuple(PC.get('sol_k', 1.) ** .8 * v for v in c) for c in CO]
     for n, d1, k0, k1 in ((3800, 9, .008, .030), (900, 13, .020, .13)): mottes(int(n * q_), tuple(C0[:2]), .05, d1, k0, k1, relief, CO, [.34, .24, .20, .12, .10], M_MT, rq, .8)
     M_B = realiste(matiere_attr('bloc', .9), 3, 20, 60, .35, 1.); brume(M_B); BL = []
     for i in range(6): V, FF, c = bloc(40 + i); o = peau('bloc', V, FF, c, None, M_B); o.location = (0, 0, -200); BL.append((o.data, V))
