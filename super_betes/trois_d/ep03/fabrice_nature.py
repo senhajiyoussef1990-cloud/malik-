@@ -44,7 +44,9 @@ def grille_h(C, R):   # carte des hauteurs : dessus des aiguilles, pour poser le
         for o in np.linspace(-1, 1, max(3, int(r / .025))): d = c[-1] - c[0]; l = V3(-d[1], d[0], 0) / (math.hypot(d[0], d[1]) + 1e-9); i, j = np.round((P[:, 0] + l[0] * o * r - X0) / RES).astype(int), np.round((P[:, 1] + l[1] * o * r - Y0) / RES).astype(int); g = (i >= 0) & (i < NX) & (j >= 0) & (j < NY); np.maximum.at(H, (i[g], j[g]), P[g, 2] + r * .8 * math.sqrt(max(0, 1 - o * o)))
     return H
 PAL = np.array([(.245, .125, .050), (.31, .175, .075), (.165, .082, .036), (.36, .235, .120), (.110, .062, .034), (.20, .13, .075), (.29, .26, .20)])
-M_BA = realiste(matiere_attr('batons', .62, Coat_Weight=.06), 3, 16, 60, .38, .45); studio.brume(M_BA); M_SO_ = realiste(matiere_attr('humus_f', .95), 3, 18, 30, .4, 1.)
+def m_leger(nom, rug, ech, det, contraste, relief_):   # une seule texture pour la couleur et le relief : trois fois plus rapide sur le sol, qui couvre toute l'image
+    m = matiere_attr(nom, rug, Specular_IOR_Level=.4); n = m.node_tree; L, N = n.links.new, n.nodes.new; b = n.nodes['Principled BSDF']; at = [x for x in n.nodes if x.type == 'ATTRIBUTE'][0]; r = N('ShaderNodeAttribute'); r.attribute_name = 'repos'; mp = N('ShaderNodeVectorMath'); mp.operation = 'MULTIPLY'; mp.inputs[1].default_value = (1, 1, 2); no = N('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = ech; no.inputs['Detail'].default_value = det; no.inputs['Roughness'].default_value = .72; mr = N('ShaderNodeMapRange'); [setattr(mr.inputs[i], 'default_value', v) for i, v in ((1, .30), (2, .70), (3, 1 - contraste), (4, 1 + contraste))]; mu = N('ShaderNodeVectorMath'); mu.operation = 'SCALE'; bp = N('ShaderNodeBump'); bp.inputs['Strength'].default_value = relief_; bp.inputs['Distance'].default_value = .02; L(r.outputs['Vector'], mp.inputs[0]); L(mp.outputs[0], no.inputs['Vector']); L(no.outputs[0], mr.inputs[0]); L(at.outputs['Color'], mu.inputs[0]); L(mr.outputs[0], mu.inputs['Scale']); L(mu.outputs[0], b.inputs['Base Color']); L(no.outputs[0], bp.inputs['Height']); L(bp.outputs[0], b.inputs['Normal']); return m
+M_BA = m_leger('batons', .60, 5.5, 4, .42, .50); studio.brume(M_BA); M_SO_ = realiste(matiere_attr('humus_f', .95), 3, 18, 30, .4, 1.)
 def pile(n, boite, Lm, Rm, ep, incl_, prof, teintes, m=6, garde=None, ax=None):
     x0, x1, y0, y1 = boite; x, y = x0 + (x1 - x0) * rq.random(n), y0 + (y1 - y0) * rq.random(n); a = 2 * PI * rq.random(n) if ax is None else ax + .35 * rq.normal(size=n)
     if garde is not None: g = garde(x, y); x, y, a = x[g], y[g], a[g]
@@ -191,5 +193,7 @@ elif PLAN == 'f_dome':
         if y < 27: P.append((droit(x, y, 2 * PI * rq.random() if rq.random() < .5 else math.atan2(-x, y - 24) + PI * (rq.random() < .5) + .3 * rq.normal(), .05 * rq.normal()), 2.2 + 3 * rq.random(), int(rq.integers(1, 3)) if rq.random() < .3 else 0))
     RF = {}
     def pose(t): [fo.pose(i, v * t, c, va, 1.2, .55) for i, (c, v, va) in enumerate(P)]
+pose(0.); bpy.context.view_layer.update()   # crée tout de suite pattes, antennes et cou : ils doivent compter parmi les acteurs
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT and not (DEC == 'tige' and o.name.split('.')[0] in ('tige', 'noeud', 'feuille_t'))]
+for m_ in bpy.data.materials: m_.cycles.emission_sampling = 'NONE'   # la brume n'éclaire pas : sans cela chaque triangle du décor compte comme une lampe
 rendu(pose, ACTEURS, marge=.10)
