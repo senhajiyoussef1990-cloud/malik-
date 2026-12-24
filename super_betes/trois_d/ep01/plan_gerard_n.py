@@ -67,7 +67,7 @@ S = [
  (169.9, 172.3, 'g_reveil', 20, (0, 60), 1, (0.46, 0.48, 0.76), (0.46, 0.48, 0.70), {}),
  (172.3, 175.7, 'g_loin', 0, 0, 1, (0.48, 0.56, 0.88), C, {})]
 T = [(3.9, 6.0, 'N° 2', ''), (7.4, 11.1, 'GÉRARD', 'Tardigrade, ou « ourson d’eau »  ·  presque partout'), (12.0, 14.2, 'MOINS D’UN MILLIMÈTRE', 'en général'), (27.3, 29.8, 'TARDIGRADE', '« celui qui marche lentement »'), (53.2, 55.5, 'TONNELET', 'le nom que lui donnent les scientifiques'), (85.4, 88.0, 'PRESQUE LE ZÉRO ABSOLU', 'il survit'), (106.2, 109.8, '2007', 'dehors, dans le vide spatial'), (139.6, 142.6, 'PLUS DE 30 ANS', 'congelés dans la mousse de l’Antarctique'), (158.8, 161.0, 'PLUS PETIT', 'qu’un grain de sel')]
-MUSIQUES = [('Carefree', 0.0, 35.6, .07), ('Sneaky Adventure', 36.0, 59.6, .08), ('Local Forecast - Elevator', 59.8, 81.0, .08), ('Fluffing a Duck', 117.0, 149.0, .07), ('Carefree', 149.4, 175.4, .07)]
+MUSIQUES = [('Carefree', 0.0, 35.6, .11), ('Sneaky Adventure', 36.0, 59.6, .10), ('Local Forecast - Elevator', 59.8, 81.0, .13), ('Fluffing a Duck', 117.0, 149.0, .08), ('Carefree', 149.4, 175.4, .11)]
 ACTION = [('Stormfront', 32, 81.1, 105.8, -21, 0), ('Volatile Reaction', 24, 105.7, 117.2, -21, 0)]
 OUVERTURE = dict(g_ouv1=83, g_ouv2=95)   # deux plans larges en plus, pour l'ouverture de l'épisode
 FIXES = ('g_grain', 'g_tun', 'g_tunh', 'g_tunf', 'g_jour', 'g_soir', 'g_nuit', 'g_gel', 'g_gelg', 'g_degel', 'g_chaud', 'g_uv', 'g_antar')   # tonnelet immobile : une seule image, la caméra bouge
