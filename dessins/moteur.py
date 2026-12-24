@@ -246,3 +246,12 @@ def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e
         L = lambda v: (v[0], v[1] * long, v[2], v[3] * long, v[4]); P = [(a_, L(table[q][0])) for a_, q in seq]; h = main_de(P, t, [table[q] for _, q in seq]); C_ = canal(t, suite_bras(P, k)); C_ = extra(i, C_) if extra else C_; bras_nb(im, G, ST[n], S, C_, h[1], h[2], t, i * 2.)
     b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet; o = "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else yeux(t) if callable(yeux) else yeux
     pose_calque(im, corps_nb(n), G); devant and devant(im, G); pose_calque(im, tete_nb(n, b, o), G @ rot(COU_NB[n], f(t))); return G
+MEUBLES = {"fauteuil": dict(ancre=(427, 760), k=1.16, y=1585), "pouf": dict(ancre=(322, 400), k=.86, y=1610)}
+@functools.lru_cache(None)
+def meuble_net(nom):
+    f = f"{ICI}/zones/meuble_{nom}.png"
+    if not os.path.exists(f): from corps_regle import decoupe; cv2.imwrite(f, decoupe(cv2.imread(f"{ICI}/brut/meuble_{nom}.png"), False))
+    c = cv2.imread(f, cv2.IMREAD_UNCHANGED).astype(np.float32); c[..., :3] *= c[..., 3:] / 255; return c
+def meuble(im, m, z, nom, x, y=None, k=None, sens=1):
+    """fauteuil ou pouf posé au sol en x"""
+    M = MEUBLES[nom]; X_, Y_ = m(x, M["y"] if y is None else y); G = place(X_, Y_, (M["k"] if k is None else k) * z, M["ancre"]); pose_calque(im, meuble_net(nom), G if sens > 0 else G @ np.array([[-1, 0, 2 * M["ancre"][0]], [0, 1, 0], [0, 0, 1.]]))

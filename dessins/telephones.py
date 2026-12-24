@@ -9,7 +9,11 @@ def ecran_raison(d, k):
     """conversation avec une IA qui flatte"""
     f = lambda s: HB.police(HB.OSW, int(s * k)); d.rectangle([0, 0, L_ * k, H_ * k], fill=(236, 240, 252, 255)); d.ellipse([56 * k, 14 * k, 111 * k, 69 * k], fill=(120, 92, 214, 255), outline=I, width=3 * k); d.ellipse([70 * k, 32 * k, 78 * k, 42 * k], fill=(255,) * 4); d.ellipse([89 * k, 32 * k, 97 * k, 42 * k], fill=(255,) * 4); d.arc([69 * k, 36 * k, 98 * k, 59 * k], 20, 160, fill=(255,) * 4, width=4 * k)
     bulle(d, k, 12, 86, 155, 178, (255, 255, 255)); d.text((83.5 * k, 113 * k), "TU AS", font=f(35), fill=I, anchor="mm"); d.text((83.5 * k, 151 * k), "RAISON !", font=f(35), fill=(28, 128, 60, 255), anchor="mm"); bulle(d, k, 44, 196, 155, 248, (120, 92, 214)); d.text((99.5 * k, 221 * k), "Merci !", font=f(29), fill=(255,) * 4, anchor="mm")
-ECRANS = {"raison": ecran_raison}
+def ecran_livraison(d, k):
+    """panier : la barre de la livraison offerte est pleine"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=I: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(255, 250, 238, 255)); T(83.5, 34, "PANIER", 34); T(83.5, 84, "35 €", 56)
+    d.rounded_rectangle([14 * k, 122 * k, 153 * k, 146 * k], 12 * k, fill=(46, 160, 84, 255), outline=I, width=3 * k); bulle(d, k, 12, 164, 155, 250, (46, 160, 84)); T(83.5, 189, "LIVRAISON", 32, (255,) * 4); T(83.5, 226, "OFFERTE", 36, (255, 226, 90, 255))
+ECRANS = {"raison": ecran_raison, "livraison": ecran_livraison}
 def fabrique(nom, inverse):
     b = cv2.imread(f"{ICI}/brut/main_mouton_tel_1.png").astype(np.float32); im, d, k = HB.toile(L_, H_); ECRANS[nom](d, k); c = HB.fini(im)[:H_, :L_, :3]
     if inverse: c = c[:, ::-1]

@@ -19,6 +19,9 @@ def ajoute_corps(q, nom, f, ancre, ep, pied, **o):
     c = COU[q]; P = lambda p: (c[0] + f * (p[0] - ancre[0]), c[1] + f * (p[1] - ancre[1])); CORPS[q][nom] = dict(cou=c, ep=tuple(P(p) for p in ep), pied=P(pied), **o)
 from corps_regle import REGLE
 ajoute_corps("mouton", "droit", *REGLE["droit"], ((322, 262), (512, 262)), (430, 1165))
+ajoute_corps("renard", "assis", *REGLE["r_assis"], ((272, 385), (510, 372)), (398, 752))       # posé au creux du siège
+ajoute_corps("renard", "appuye", *REGLE["r_appuye"], ((292, 318), (538, 310)), (400, 1180))
+ajoute_corps("mouton", "tailleur", *REGLE["tailleur"], ((318, 448), (542, 448)), (430, 1090))
 def image_corps(q, nom): return nu(q) if nom == "debout" else corps_dessine(q, nom)
 def main_juste(q, a, n):
     """choisit le dessin de main qui convient à la direction (jamais une main à l'envers) ; a : angle de la main, bras à droite de l'image"""

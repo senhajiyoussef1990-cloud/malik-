@@ -95,3 +95,37 @@ def couronne(l=200):
     h = l * .62; im, d, k = toile(int(l + 16), int(h + 16)); P = [(8 + l * a, 8 + h * b) for a, b in ((0, .22), (.24, .58), (.5, 0), (.76, .58), (1, .22), (.9, 1), (.1, 1))]; d.polygon([(x * k, y * k) for x, y in P], fill=(236, 236, 236, 255)); d.line([(x * k, y * k) for x, y in P + P[:2]], fill=I, width=int(max(4, l * .03) * k), joint="curve")
     for a, b in ((0, .22), (.5, 0), (1, .22)): r = l * .055; x, y = 8 + l * (.03 + .94 * a), 8 + h * (.06 + .94 * b); d.ellipse([(x - r) * k, (y - r) * k, (x + r) * k, (y + r) * k], fill=(250,) * 3 + (255,), outline=I, width=int(4 * k))
     d.line([(8 + l * .12) * k, (8 + h * .8) * k, (8 + l * .88) * k, (8 + h * .8) * k], fill=I, width=int(4 * k)); return fini(im)
+@functools.lru_cache(16)
+def eclat(r=50, coul=(255, 255, 255)):
+    """étincelle à quatre branches"""
+    im, d, k = toile(int(2 * r + 16), int(2 * r + 16)); c = r + 8; P = [((c + (r if i % 2 == 0 else r * .24) * math.cos(math.radians(45 * i))) * k, (c + (r if i % 2 == 0 else r * .24) * math.sin(math.radians(45 * i))) * k) for i in range(8)]; d.polygon(P, fill=tuple(coul) + (255,)); d.line(P + P[:2], fill=I, width=5 * k, joint="curve"); return fini(im)
+@functools.lru_cache(8)
+def goutte(h=46, coul=(226, 226, 226)):
+    im, d, k = toile(int(h * .8 + 10), int(h + 10)); x, y, r = h * .4 + 5, h * .64 + 5, h * .32; d.polygon([(a * k, b * k) for a, b in ((x, 5), (x + r * .95, y - r * .3), (x - r * .95, y - r * .3))], fill=I); d.ellipse([(x - r - 3) * k, (y - r - 3) * k, (x + r + 3) * k, (y + r + 3) * k], fill=I); d.polygon([(a * k, b * k) for a, b in ((x, 14), (x + r * .8, y - r * .3), (x - r * .8, y - r * .3))], fill=tuple(coul) + (255,)); d.ellipse([(x - r) * k, (y - r) * k, (x + r) * k, (y + r) * k], fill=tuple(coul) + (255,)); return fini(im)
+@functools.lru_cache(8)
+def feuillet(jour, l=260):
+    """feuille d'éphéméride"""
+    h = int(l * 1.1); im, d, k = toile(l + 16, h + 16); d.rounded_rectangle([8 * k, 8 * k, (l + 8) * k, (h + 8) * k], 16 * k, fill=(250, 250, 250, 255), outline=I, width=6 * k); d.rounded_rectangle([8 * k, 8 * k, (l + 8) * k, (8 + h * .30) * k], 16 * k, fill=(60, 60, 60, 255), outline=I, width=6 * k); _txt(d, k, 8 + l / 2, 8 + h * .15, jour, l * .20, (255, 255, 255))
+    _txt(d, k, 8 + l / 2, 8 + h * .66, "OUI !", l * .42, ENCRE); return fini(im)
+def fissure(im, m, z, P, e, ep=9, coul=12.):
+    """trait de fissure qui avance de 0 à 1 ; P : points de la scène ; épais au début, fin au bout"""
+    if e <= 0: return
+    Q = np.array([m(*p) for p in P], float); L_ = np.r_[0, np.cumsum(np.hypot(*np.diff(Q, axis=0).T))]; n = max(2, int(60 * e)); s = np.linspace(0, L_[-1] * e, n); X_, Y_ = np.interp(s, L_, Q[:, 0]), np.interp(s, L_, Q[:, 1])
+    for i in range(n - 1): cv2.line(im, (int(X_[i] * 8), int(Y_[i] * 8)), (int(X_[i + 1] * 8), int(Y_[i + 1] * 8)), (coul,) * 3, max(2, int(ep * z * (1 - .7 * s[i] / L_[-1]))), cv2.LINE_AA, 3)
+
+# --------------------------------------------------------------- livraison offerte (épisode 36)
+def barre_seuil(e, manque="12 €", l=940, nb=False):
+    """barre « plus que … pour la livraison offerte », remplie de 0 à 1"""
+    h = 230; im, d, k = toile(l + 20, h + 20, 2); o = 10; v = (110, 110, 110) if nb else (46, 160, 84); d.rounded_rectangle([o * k, o * k, (o + l) * k, (o + h) * k], 40 * k, fill=(255, 252, 244, 255), outline=I, width=6 * k)
+    _txt(d, k, o + l / 2, o + 68, "LIVRAISON OFFERTE !" if e >= 1 else f"PLUS QUE {manque} POUR LA LIVRAISON OFFERTE", 74 if e >= 1 else 50, v if e >= 1 else ENCRE); x0, x1, y0, y1 = o + 40, o + l - 40, o + 128, o + 192; d.rounded_rectangle([x0 * k, y0 * k, x1 * k, y1 * k], 30 * k, fill=(224, 220, 212, 255), outline=I, width=5 * k)
+    if e > .06: d.rounded_rectangle([x0 * k, y0 * k, (x0 + (x1 - x0) * min(1, e)) * k, y1 * k], 30 * k, fill=v + (255,), outline=I, width=5 * k)
+    return fini(im, 2)
+@functools.lru_cache(16)
+def ticket(lignes, total, l=440, coul=ENCRE):
+    """ticket de caisse : lignes ((texte, prix), …) et total"""
+    h = 96 + 64 * len(lignes) + 120; im, d, k = toile(l + 20, h + 30); o = 10; n = 11; P = [(o, o), (o + l, o), (o + l, o + h)] + [(o + l - l * (i + 1) / (2 * n), o + h + (14 if i % 2 == 0 else 0)) for i in range(2 * n)]; P = [(a * k, b * k) for a, b in P]; d.polygon(P, fill=(255, 255, 252, 255)); d.line(P + P[:2], fill=I, width=5 * k, joint="curve")
+    for i, (a, b) in enumerate(lignes): y = o + 56 + 64 * i; _txt(d, k, o + 28, y, a, 42, ENCRE, OSW, "lm"); _txt(d, k, o + l - 28, y, b, 42, ENCRE, OSW, "rm")
+    y = o + 56 + 64 * len(lignes); d.line([(o + 24) * k, (y - 14) * k, (o + l - 24) * k, (y - 14) * k], fill=I, width=5 * k); _txt(d, k, o + l / 2, y + 62, total, 104, coul); return fini(im)
+@functools.lru_cache(4)
+def bonhomme(h):
+    im, d, k = toile(h, h); f = lambda a_: a_ * h * k; d.pieslice([f(.12), f(.52), f(.88), f(1.3)], 180, 360, fill=(120, 120, 120, 255), outline=I, width=5 * k); d.ellipse([f(.28), f(.05), f(.72), f(.49)], fill=(240, 240, 240, 255), outline=I, width=5 * k); return fini(im)
