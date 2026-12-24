@@ -64,6 +64,7 @@ def place(me, p, rot, k, l_=.80):   # pose une feuille, sauf si elle cache Géra
     if me.name not in SOM: v = np.empty(len(me.vertices) * 3); me.vertices.foreach_get('co', v); SOM[me.name] = v.reshape(-1, 3)[::2]
     o = inst(me, p, rot, k); M_ = np.array(Matrix.LocRotScale(Vector(p), Euler(tuple(rot)), Vector((k,) * 3))); W = SOM[me.name] @ M_[:3, :3].T + M_[:3, 3]; R = W - CAM; pr = R @ AX; q = PC['f'] / 18 / np.maximum(pr, .05); X, Y = R @ DR * q, R @ HA * q * 16 / 9
     bad = ((np.hypot(W[:, 0], W[:, 1]) < 2.0) & (W[:, 2] > -.12)).any() or ((pr > .05) & (pr < np.linalg.norm(CIB - CAM) + 1.3) & (np.abs(X) < l_) & (np.abs(Y) < 1.)).any()
+    if not TERRE: a_, b_ = loc_(W[:, 0], W[:, 1]); bad = bad or ((np.abs(a_) < 2.75 * np.clip(1 - (np.abs(b_) / 13) ** 2.6, 0, 1) ** .7) & (np.abs(b_) < 11.5) & (np.abs(W[:, 2] - HS(W[:, 0], W[:, 1]) - .15) < .45)).any()   # ni ne traverse la grande feuille
     for L_ in (LK, LC_):
         a = np.array(L_); d = A3(0, 0, .5) - a; t = np.clip((W - a) @ d / (d @ d), 0, 1); bad = bad or (np.linalg.norm(W - a - t[:, None] * d, axis=1) < 1.15).any()
     if bad: bpy.data.objects.remove(o); return None
@@ -79,7 +80,7 @@ def m_cell(nom, trans, rug=.40, coat=.16, relief=.35, force=1., voile=True):   #
     k = mul(mul(mr(e.outputs['Distance'], .008, .075, 1 - .50 * force, 1.06), mr(c.outputs['Distance'], .22, .52, 1 + .20 * force, 1 - .22 * force)), mul(mr(se.outputs[0], 0, 1, .86, 1.14), mr(no.outputs[0], .32, .68, .74, 1.22))); mu = N('ShaderNodeVectorMath'); mu.operation = 'SCALE'; L(at.outputs['Color'], mu.inputs[0]); L(k, mu.inputs['Scale'])
     for l in [l for l in n.links if l.from_node == at and l.to_node != mu]: q = l.to_socket; n.links.remove(l); L(mu.outputs[0], q)
     bp = N('ShaderNodeBump'); bp.inputs['Strength'].default_value = relief; bp.inputs['Distance'].default_value = .035; L(mr(e.outputs['Distance'], 0, .17, 0, 1), bp.inputs['Height']); L(bp.outputs[0], b.inputs['Normal']); return m
-M_MO = m_cell('mousse', .46 if not SEC else .30, .40 if not SEC else .75, .16 if not (SEC or GEL) else 0, .40 if not SEC else .7); M_SO = m_cell('mousse_sol', .40 if not SEC else .22, .50 if not SEC else .78, .07 if not (SEC or GEL) else 0, .45 if not SEC else .8, 1. if not SEC else .7, voile=False)
+M_MO = m_cell('mousse', .46 if not SEC else .30, .40 if not SEC else .75, .16 if not (SEC or GEL) else 0, .40 if not SEC else .7); M_SO = m_cell('mousse_sol', .40 if not SEC else .22, .50 if not SEC else .78, .07 if not (SEC or GEL) else 0, .45 if not SEC else .8, 1. if not SEC else .7)
 TA = [(.060, .155, .012), (.100, .215, .020), (.155, .255, .030), (.215, .285, .045)]
 if SEC: TA = [(.235, .150, .055), (.300, .205, .085), (.165, .110, .045), (.255, .195, .070)]
 if GEL: TA = [(.26, .46, .56), (.38, .58, .70), (.20, .38, .42), (.50, .68, .82)]
@@ -117,7 +118,7 @@ def decor_mousse(nb=80):
     for i in range(18):   # feuilles sœurs, sous la grande feuille et derrière
         a = -2.5 + 9 * rq.random(); s = 1 if i % 2 else -1; b = s * (3.2 + 4.5 * rq.random()); p = ici(a, b, -3.4 + 1.2 * rq.random()); place(FE[rq.integers(5)], p, (.35 + .55 * rq.random(), 0, 6.28 * rq.random()), .75 + .5 * rq.random())
     for i in range(26): place(PO[rq.integers(4)], ici(-3 + 13 * rq.random(), (rq.random() - .5) * 16, -13 + 2 * rq.random()), (.3 * rq.normal(), .3 * rq.normal(), 6.28 * rq.random()), 1.)
-    bosse('fond', (70, 70, 1), matiere('terre', (.030, .034, .008) if ENV == 'vert' else (.05, .032, .015) if SEC else (.3, .4, .5), .9), None, (0, 0, -14))
+    bosse('fond', (70, 70, 1), brume_(matiere('terre', (.030, .034, .008) if ENV == 'vert' else (.05, .032, .015) if SEC else (.3, .4, .5), .9)), None, (0, 0, -14))
 def gouttes(L):
     M = matiere('goutte', (1, 1, 1), .0, Transmission_Weight=1., IOR=1.33)
     for x, y, k in L: setattr(bosse('goutte', (k, k * (1 + .06 * math.sin(9 * x)), k * .78), M, None, pose_sur(x, y, k * .50)), 'visible_shadow', False)
@@ -211,8 +212,15 @@ if ENV == 'esp':   # orbite basse : la Terre, le vide, le soleil cru
         p = CAM + ds / np.linalg.norm(ds) * 900; me = bpy.data.meshes.new('halo'); ta = 330; me.from_pydata([(-ta, -ta, 0), (ta, -ta, 0), (ta, ta, 0), (-ta, ta, 0)], [], [(0, 1, 2, 3)]); ho = bpy.data.objects.new('halo', me); col.objects.link(ho); ho.location = tuple(p); ho.rotation_euler = Vector(tuple(-ds)).to_track_quat('Z', 'Y').to_euler(); mh = bpy.data.materials.new('halo'); mh.use_nodes = True; k = mh.node_tree; tc = k.nodes.new('ShaderNodeTexCoord'); ln = k.nodes.new('ShaderNodeVectorMath'); ln.operation = 'LENGTH'; r = k.nodes.new('ShaderNodeMath'); r.operation = 'POWER'; r.inputs[1].default_value = -2.3; so2 = k.nodes.new('ShaderNodeMath'); so2.operation = 'SUBTRACT'; so2.use_clamp = True; so2.inputs[1].default_value = .00022; dv = k.nodes.new('ShaderNodeMath'); dv.operation = 'DIVIDE'; dv.inputs[1].default_value = ta * .0245; em = k.nodes.new('ShaderNodeEmission'); em.inputs[0].default_value = (1, .93, .82, 1); em.inputs[1].default_value = 14; tr = k.nodes.new('ShaderNodeBsdfTransparent'); x = k.nodes.new('ShaderNodeMixShader'); l = k.links.new; l(tc.outputs['Object'], ln.inputs[0]); l(ln.outputs['Value'], dv.inputs[0]); l(dv.outputs[0], r.inputs[0]); l(r.outputs[0], so2.inputs[0]); l(so2.outputs[0], x.inputs[0]); l(tr.outputs[0], x.inputs[1]); l(em.outputs[0], x.inputs[2]); l(x.outputs[0], k.nodes['Material Output'].inputs[0]); me.materials.append(mh); ho.visible_shadow = ho.visible_diffuse = ho.visible_glossy = False
 M_SO.node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = .14
 if ENV not in ('esp', 'chaud', 'mer', 'jard'): neige(90, (9, 10, 5), (-4.5, -5, .4), .004, .012, {'vert': (.45, .50, .30), 'sec': (.6, .48, .3), 'uv': (.3, .3, .8), 'gel': (.95, .97, 1.), 'mont': (.7, .7, .7)}[ENV], rq)
+def cadre_(mes, rq, f, coins, t=.2, dist=2.6):   # premier plan flou au bord de l'image, jamais devant Gérard
+    for u, v, n in coins:
+        for _ in range(60):
+            av_ = set(bpy.data.objects); devant(u, v, dist, n, .13, t, mes, rq, f); bpy.context.view_layer.update(); N_ = [o for o in bpy.data.objects if o not in av_]; Mi = np.array(sc.camera.matrix_world.inverted()); ok = True; vu = False
+            for o in N_: W = np.array([x.co for x in o.data.vertices]) @ np.array(o.matrix_world)[:3, :3].T + np.array(o.matrix_world)[:3, 3]; c = W @ Mi[:3, :3].T + Mi[:3, 3]; X, Y = c[:, 0] / -c[:, 2] * f / 18, c[:, 1] / -c[:, 2] * f / 18 * 16 / 9; ok &= bool((c[:, 2] < -.6).all() and ((np.abs(X) > .66) | (np.abs(Y) > .78)).all()); vu |= bool(((np.abs(X) < .97) & (np.abs(Y) < .97)).any())
+            if ok and vu: break
+            [bpy.data.objects.remove(o) for o in N_]
 camera(PC, dict(vert=(1.5, 21), jard=(12, 130), sec=(1.5, 19), uv=(.8, 14), gel=(1.5, 17), chaud=(1.5, 22), mer=(1.0, 13), mont=(9, 80), esp=(1, 9))[ENV]); bpy.data.cameras[0].clip_end = 5000
-if FE and ENV != 'jard' and PC['cl'] != 'gros': cadre(FE, rq, PC['f'], {'g_large': [(-1.10, -1.10, 1), (1.12, -1.0, 1)], 'g_ouv1': [(1.12, -1.05, 1), (-1.15, 1.0, 1)], 'g_ouv2': [(-1.12, -1.05, 1)], 'g_loin': [(1.12, -1.08, 1)], 'g_antar': [(-1.12, -1.10, 1)], 'g_marche': [(1.15, -1.12, 1)], 'g_famille': [(1.15, -1.12, 1)]}.get(P0, []), .16)
+if FE and ENV != 'jard' and PC['cl'] != 'gros': cadre_(FE, D, PC['f'], {'g_large': [(-1.10, -1.10, 1), (1.12, -1.0, 1)], 'g_ouv1': [(1.12, -1.05, 1), (-1.15, 1.0, 1)], 'g_ouv2': [(-1.12, -1.05, 1)], 'g_loin': [(1.12, -1.08, 1)], 'g_antar': [(-1.12, -1.10, 1)], 'g_marche': [(1.15, -1.12, 1)], 'g_famille': [(1.15, -1.12, 1)]}.get(P0, []), .16)
 # ---------------------------------------------------------------- extra par plan
 def sel(x, y, k):   # cristal de sel : cube à arêtes usées, limpide
     M = matiere('sel', (.96, .97, 1.), .07, Transmission_Weight=.90, IOR=1.45); n = M.node_tree; no = n.nodes.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = 1.6; no.inputs['Detail'].default_value = 8; tc = n.nodes.new('ShaderNodeTexCoord'); r = n.nodes.new('ShaderNodeMapRange'); r.inputs[1].default_value, r.inputs[2].default_value, r.inputs[3].default_value, r.inputs[4].default_value = .42, .66, .97, .50; n.links.new(tc.outputs['Object'], no.inputs['Vector']); n.links.new(no.outputs[0], r.inputs[0]); n.links.new(r.outputs[0], n.nodes['Principled BSDF'].inputs['Transmission Weight']); bp = n.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = .25; bp.inputs['Distance'].default_value = .05; n.links.new(no.outputs[0], bp.inputs['Height']); n.links.new(bp.outputs[0], n.nodes['Principled BSDF'].inputs['Normal'])
@@ -238,7 +246,7 @@ if P0 in SECS or P0 == 'g_regonfle':   # la peau change de couleur et ses replis
     def sechage(k): c = np.clip(G.c0 * (1 - k) + G.c1 * k, 0, 1); couleurs(G.B, c); kr = lisse(.35, .95, k); G.B.data.attributes['repos'].data.foreach_set('vector', (G.V0 * (1 - kr) + G.W * 1.5 * kr).ravel().astype(np.float32)); [setattr(M_CU.node_tree.nodes['Principled BSDF'].inputs[q], 'default_value', a * (1 - k) + b * k) for q, a, b in (('Coat Weight', .20, .03), ('Subsurface Weight', .50, .25))]
 if P0 == 'g_eau':
     M_EAU = matiere('eau', (1, 1, 1), .0, Transmission_Weight=1., IOR=1.33); GT = bosse('eau', (1, 1, 1), M_EAU, None, (0, 0, 5)); GT.visible_shadow = False
-if P0 == 'g_oeufs': OE = [oeuf(x, y, k, i) for i, (x, y, k) in enumerate([(.42, .28, .23), (-.02, .46, .22), (.46, -.22, .22), (-.44, .30, .23), (.86, .10, .22), (.20, .86, .21)])]; [o.name for o in OE]; AVANT |= set(o.name for o in OE)
+if P0 == 'g_oeufs': OE = [oeuf(x, y, k, i) for i, (x, y, k) in enumerate([(.42, .30, .23), (-.02, .50, .22), (.84, -.26, .22), (-.46, .34, .23), (.94, .30, .22), (.20, .92, .21)])]; [o.name for o in OE]; AVANT |= set(o.name for o in OE)
 if GEL and TUN:   # givre sur le dos
     for b in BE: w = tonneau(b.V0); n_ = normales(w, moule(PAS_M)[1]); n_ = n_ * np.sign((n_ * w).sum()); k_ = lisse(.15, .85, n_[:, 2] + .45 * bruit(w, 9, 3) + .25 * bruit(w, 24, 1)); couleurs(b.B, mx(b.c1, T1((.80, .90, .98), len(w)), .88 * k_))
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
@@ -276,9 +284,9 @@ def _g_esp(t):
 def _g_espg(t): G.pose(t, HS, st=1, sp=1, sc_=1, libre=(Matrix.Rotation(.30 * t + .3, 3, Vector((.55, .4, .7))).to_quaternion() @ qz(LC), A3(-.10 + .035 * t, 0, .02 * t)))
 def _g_esps(t): G.pose(t, HS, st=1, sp=1, sc_=1, libre=(Matrix.Rotation(-.32 * t + 1.2, 3, Vector((.3, .7, .5))).to_quaternion() @ qz(LC), A3(.25 - .04 * t, 0, -.10 + .03 * t)))
 def _g_retour(t):   # deux se réveillent, deux restent en tonnelet
-    M(t, -.15, .34); BE[1].pose(t, HS, (1.25, -.55), 1.3, 0, st=1, sp=1, sc_=1); BE[2].pose(t, HS, (-1.45, .85), -.4, 0, st=1, sp=1, sc_=1); k = E(t, (.6, 1), (3.4, .0)); BE[3].pose(t, HS, (1.15, 1.75), .9, .15 * t, tete=cherche(t, .2, 2) * (1 - k), st=k, sp=k, sc_=k)
+    M(t, -.15, .34); BE[1].pose(t, HS, (1.75, -.25), 1.3, 0, st=1, sp=1, sc_=1); BE[2].pose(t, HS, (-1.45, .85), -.4, 0, st=1, sp=1, sc_=1); k = E(t, (.6, 1), (3.4, .0)); BE[3].pose(t, HS, (1.15, 1.75), .9, .15 * t, tete=cherche(t, .2, 2) * (1 - k), st=k, sp=k, sc_=k)
 def _g_oeufs(t):
-    for i, (b, (x, y), l, v) in enumerate(zip(BE, [(-.20, -.12), (.22, .10)], (.45, -.9), (.55, .40))): p = v * t * 2 + .3 * i; d = PAS_ * b.k * v * 2 * t; b.pose(t, HS, (x + d * math.sin(l), y - d * math.cos(l)), l, p, tete=cherche(t, .35, 2 * i), leve=.10 + .10 * math.sin(1.4 * t + i), bouche=.4)
+    for i, (b, (x, y), l, v) in enumerate(zip(BE, [(-.12, -.16), (-.86, -.42)], (.45, .95), (.55, .40))): p = v * t * 2 + .3 * i; d = PAS_ * b.k * v * 2 * t; b.pose(t, HS, (x + d * math.sin(l), y - d * math.cos(l)), l, p, tete=cherche(t, .35, 2 * i), leve=.10 + .10 * math.sin(1.4 * t + i), bouche=.4)
 def _g_famille(t):
     M(t, -.35, .42)
     for i, (b, (x, y), l, v) in enumerate(zip(BE[1:], [(-1.05, -.55), (-.95, .95), (1.15, -.35)], (.35, .15, -.05), (.85, .95, .75))): p = v * t * 2 + .3 * i; d = PAS_ * b.k * v * 2 * t; b.pose(t, HS, (x + d * math.sin(l), y - d * math.cos(l)), l, p, tete=cherche(t, .30, 2 * i), leve=.08, bouche=.3)
@@ -300,6 +308,6 @@ def allege(m, trans=.35):   # les rayons indirects voient une matière simple (l
     else: r = n.nodes.new('ShaderNodeRGB'); r.outputs[0].default_value = n.nodes['Principled BSDF'].inputs['Base Color'].default_value; col_ = r.outputs[0]
     k = n.nodes.new('ShaderNodeVectorMath'); k.operation = 'SCALE'; k.inputs['Scale'].default_value = .82; L(col_, k.inputs[0]); d = n.nodes.new('ShaderNodeBsdfDiffuse'); L(k.outputs[0], d.inputs[0]); s_ = d.outputs[0]
     if trans: t = n.nodes.new('ShaderNodeBsdfTranslucent'); L(k.outputs[0], t.inputs[0]); x = n.nodes.new('ShaderNodeMixShader'); x.inputs[0].default_value = trans; L(s_, x.inputs[1]); L(t.outputs[0], x.inputs[2]); s_ = x.outputs[0]
-    lp = n.nodes.new('ShaderNodeLightPath'); mi = n.nodes.new('ShaderNodeMixShader'); L(lp.outputs['Is Camera Ray'], mi.inputs[0]); L(s_, mi.inputs[1]); L(plein, mi.inputs[2]); L(mi.outputs[0], so)
+    lp = n.nodes.new('ShaderNodeLightPath'); mi = n.nodes.new('ShaderNodeMixShader'); L(lp.outputs['Is Diffuse Ray'], mi.inputs[0]); L(plein, mi.inputs[1]); L(s_, mi.inputs[2]); L(mi.outputs[0], so)
 if 'PLEIN' not in os.environ: allege(M_SO, .45); allege(M_MO, .45); allege(M_CU, 0); allege(M_CS, 0)
 rendu(pose, ACTEURS, ombre=.28, marge=.085 if ENV not in ('esp',) else .16)
