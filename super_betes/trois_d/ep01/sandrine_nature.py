@@ -29,6 +29,7 @@ PLANS = dict(
  s_saute=P_('moyen', (-1.45, -3.0, .40), (.03, -.92, .20), 47, .014, (0, -.8, .2), 46, 'printemps', co=[(0, .1 - .22 * i, .30) for i in range(10)]),
  s_mare=P_('moyen', (-.95, -1.75, .60), (.17, .20, .04), 68, .015, (.05, .10, .10), 47, 'printemps', co=[(-.18, .05, .30)], mare=1),
  s_fin=P_('moyen', (1.45, -1.75, .34), (0, -.04, .15), 88, .013, (.03, -.12, .15), 53, 'printemps'))
+FIXE = {'s_face': .20, 's_masque': .12, 's_profil': .30, 's_fin': .20, 's_froid': -.05, 's_gele_a': .0, 's_degel_p': -.05, 's_givre': .0, 's_mare': .10, 's_gele_g': None, 's_gface': None, 's_degel_g': None, 's_gdessus': None, 's_glarge': None, 's_goeil': None}
 PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; SA = PC['sa']; GEL = SA == 'hiver'; MARE = PC.get('mare'); Z_EAU = -.045
 def relief(x, y):
     x_, y_ = np.asarray(x, float), np.asarray(y, float); B = W2(x_, y_); h = (.10 * bruit(B, .38, 3) + .020 * bruit(B, 1.6, 5)).reshape(x_.shape); plat = np.ones(x_.shape)
@@ -368,7 +369,6 @@ def _s_ciel(t):
         w = 2 * math.pi * 1.9 * t + g; b = V3(3.6 - 1.55 * t, 8.6, 12.5); u = nrm(V3(-1, .25, 0)); v_ = V3(-u[1], u[0], 0); e.location = b - u * d[1] + v_ * d[0] + V3(0, 0, d[2] + .05 * math.sin(w)); e.rotation_euler = (0, 0, math.atan2(u[1], u[0]) + math.pi / 2)
         for a, c in zip(A, (-1, 1)): a.rotation_euler = (.10 * math.cos(w), -c * (.12 + .55 * math.sin(w)), 0)
 # plans posés : l'animal est dans le décor, on ne recalcule que ce qui bouge (tête, gorge, flanc, ronds dans l'eau)
-FIXE = {'s_face': .20, 's_masque': .12, 's_profil': .30, 's_fin': .20, 's_froid': -.05, 's_gele_a': .0, 's_degel_p': -.05, 's_givre': .0, 's_mare': .10, 's_gele_g': None, 's_gface': None, 's_degel_g': None, 's_gdessus': None, 's_glarge': None, 's_goeil': None}
 ZO = None
 if PLAN in FIXE:
     lim = FIXE[PLAN]; q_ = lambda G: np.flatnonzero(G.V0[:, 1] < (lim if lim is not None else -.60))[::7]; ZO = maille('zone', np.zeros((900, 3)) + .01 * np.arange(900)[:, None], [], M_GR)
