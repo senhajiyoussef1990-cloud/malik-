@@ -254,3 +254,18 @@ def confettis(im, t, t0, n=70, nb=False, x0=0, x1=1080, y0=-60, graine=3, duree=
         x = x0 + (x1 - x0) * A_[i, 2] + 46 * math.sin(u * 9 + 6 * A_[i, 3]); y = y0 + 1500 * u; a = 720 * u * (A_[i, 4] - .5) + 360 * A_[i, 5]; w, h = 15, 9 + 14 * abs(math.cos(u * 16 + i)); c = (235 - 60 * (i % 3),) * 3 if nb else CONF_[i % 6][::-1]; o = 1 - max(0, (u - .85) / .15)
         P = np.int32([[(x + math.cos(math.radians(a)) * p - math.sin(math.radians(a)) * q) * 16, (y + math.sin(math.radians(a)) * p + math.cos(math.radians(a)) * q) * 16] for p, q in ((-w, -h), (w, -h), (w, h), (-w, h))])
         if o > .5: cv2.fillPoly(im, [P], c, cv2.LINE_AA, 4); cv2.polylines(im, [P], True, (20, 18, 24), 3, cv2.LINE_AA, 4)
+@functools.lru_cache(8)
+def cadeau(l=440, nb=False, ouvert=False):
+    """paquet cadeau : boîte, couvercle, ruban et nœud"""
+    h = int(l * 1.12); im, d, k = toile(l + 20, h + 20); w = int(l * .018 * k); B_, V_, R_ = ((236,) * 3, (250,) * 3, (70,) * 3) if nb else ((206, 44, 40), (226, 66, 58), (250, 200, 60)); r = lambda x0, y0, x1, y1, c, q=.02: d.rounded_rectangle([(10 + l * x0) * k, (10 + l * y0) * k, (10 + l * x1) * k, (10 + l * y1) * k], l * q * k, fill=c + (255,), outline=I, width=w)
+    r(.07, .46, .93, 1.10, B_); r(.42, .46, .58, 1.10, R_, .005); r(.02, .30, .98, .50, V_); r(.42, .30, .58, .50, R_, .005)
+    for s in (-1, 1):
+        P = [(10 + l * (.5 + s * x), 10 + l * y) for x, y in ((0, .26), (.10, .09), (.24, .02), (.33, .08), (.33, .18), (.22, .28), (.08, .30))]; T_ = np.linspace(0, 1, 12, endpoint=False); Q = []
+        for i in range(len(P)):
+            a, b, c, e = (np.array(P[(i + j) % len(P)]) for j in (-1, 0, 1, 2)); Q += [tuple((.5 * ((2 * b) + (c - a) * u + (2 * a - 5 * b + 4 * c - e) * u * u + (3 * b - a - 3 * c + e) * u ** 3)) * k) for u in T_]
+        d.polygon(Q, fill=R_ + (255,)); d.line(Q + Q[:2], fill=I, width=w, joint="curve"); x = lambda v: (10 + l * (.5 + s * v)) * k; d.line([(x(.05), (10 + l * .23) * k), (x(.17), (10 + l * .14) * k)], fill=I, width=int(w * .8))
+    d.ellipse([(10 + l * .43) * k, (10 + l * .20) * k, (10 + l * .57) * k, (10 + l * .34) * k], fill=R_ + (255,), outline=I, width=w); return fini(im)
+def colle(c, o, x, y):
+    """pose un calque prémultiplié sur un autre (centre en x, y), sur place"""
+    h, l = o.shape[:2]; x0, y0 = int(round(x - l / 2)), int(round(y - h / 2)); a, b, u, v = max(0, y0), min(c.shape[0], y0 + h), max(0, x0), min(c.shape[1], x0 + l)
+    if a < b and u < v: p = o[a - y0:b - y0, u - x0:v - x0]; z = c[a:b, u:v]; z[:] = z * (1 - p[..., 3:] / 255) + p

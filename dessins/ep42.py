@@ -10,7 +10,7 @@ charge("pourboire", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22),
 telephone_de("pourboire"); EP.update(num=42, nom="EP42_Le_pourboire_sur_l_ecran", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
 def pop(im, c, t, t0, x, y, deg=0., k=1., d=.4, op=1.): HB.tourne(im, c, x, y, k * r(seg(t, t0, t0 + d)), deg, op) if t > t0 else None
 XR_, XM_, XT = 292, 812, 548                                             # renard, mouton, guéridon
-CADRES.update({"table": (1.22, 550, 960), "m_table": (1.66, 780, 960), "m_serre": (1.92, 800, 890), "r_table": (1.72, 320, 930), "r_serre": (1.98, 312, 870), "quiz": (1.04, 545, 850), "deux": (1.04, 545, 850), "m_debout": (1.60, 790, 900)})
+CADRES.update({"table": (1.22, 550, 960), "m_table": (1.66, 780, 1010), "m_serre": (1.92, 800, 960), "r_table": (1.72, 330, 1010), "r_serre": (1.98, 322, 980), "quiz": (1.04, 545, 850), "deux": (1.04, 545, 850), "m_debout": (1.60, 790, 900)})
 def table(im, m, z): meuble(im, m, z, "gueridon", XT)
 def m_table(im, m, z, t, c, droite, gauche=None, **o): meuble(im, m, z, "pouf", XM_); mouton(im, m, z, t, c, droite, gauche, corps="assis", x=XM_, y=SIEGE["pouf"], **o)
 def r_table(im, m, z, t, c, seq, gauche=None, **o): meuble(im, m, z, "pouf", XR_); renard(im, m, z, t, c, seq, x=XR_, y=SIEGE["pouf"], corps="pouf", gauche=gauche or [(c, "genou")], **o)
@@ -117,7 +117,7 @@ def p_terminal(t):
     c = C["terminal"]; q = "s13a"; im = rayons(t, 16, 214, 166); te = mot(q, "terminal") - .3; u = ss(seg(t, te - .1, te + .3)); HB.tourne(im, ardoise(3, h=520), 540, 830, r(seg(t, c, c + .4)) * (1 - u), 0) if u < 1 else None; HB.tourne(im, X.terminal(l=600, nb=True), 540, 830, r(seg(t, te, te + .45)), TOUR(t, 1.2)) if t > te else None; return im
 def p_double(t):
     """« les paiements avec pourboire ont plus que doublé en France, entre 2023 et 2025. »"""
-    c = C["double"]; q = "s13b"; im = rayons(t, 16, 220, 172); d_ = mot(q, "doublé") - .4; B0 = 1275; H1 = 250; H2 = H1 * 9.54 / 4.19; e1 = ss(seg(t, T[q] + 1.0, T[q] + 1.6)); e2 = ss(seg(t, d_, d_ + .9)); pop(im, HB.carte(960, 220, (("PAIEMENTS AVEC POURBOIRE", 80, HB.ENCRE, 72), ("France, Lightspeed", 60, (90, 90, 90), 164)), (248, 248, 248)), t, c + .05, 540, 290, -1.5)
+    c = C["double"]; q = "s13b"; im = rayons(t, 16, 220, 172); d_ = mot(q, "doublé") - .4; B0 = 1275; H1 = 250; H2 = H1 * 9.54 / 4.19; e1 = ss(seg(t, T[q] + 1.0, T[q] + 1.6)); e2 = ss(seg(t, d_, d_ + .9)); pop(im, HB.carte(960, 220, (("PAIEMENTS AVEC POURBOIRE", 72, HB.ENCRE, 72), ("France, Lightspeed", 60, (90, 90, 90), 164)), (248, 248, 248)), t, c + .05, 540, 290, -1.5)
     if e1 > 0:
         cv2.line(im, (110, B0), (970, B0), (16, 16, 16), 10, cv2.LINE_AA)
         for x, hh, col, nom, v, e in ((320, H1 * e1, (206, 206, 206), "2023", "4,2 %", e1), (760, H2 * e2, (250, 250, 250), "2025", "9,5 %", e2)):

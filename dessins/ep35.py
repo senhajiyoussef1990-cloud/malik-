@@ -164,14 +164,17 @@ def p_dehors(t):
     if t < mi: pop(im, HB.texte("DEHORS !", 190, (250, 250, 250), 14), t, T[q] - .02, 560, 330, -5 + TOUR(t, 2, 14))
     else: pop(im, X.contour(mini_miroir(330), 7), t, mi + .1, 330, 480, -5 + TOUR(t, 2)); etincelles(im, 330, 480, t, mi + .2, 6, 200, 8)
     return im
+EK = .66; YK = YPONT + (YDER - YPONT) * (EK - .36) / .59            # le roi marche derrière le parapet, un peu plus loin que dans les plans rapprochés
 def p_traverse(t):
     """« Un matin, le roi traverse son pont. Et le pont s'écroule. »"""
-    c = C["traverse"]; q = "s11a"; tr = mot(q, "traverse"); ec = mot(q, "écroule") - .05; s = 0 if t < ec - .5 else 6 * math.sin(t * 60) * seg(t, ec - .5, ec) * (t < ec + .5); im, m, z = PONT(1.0 + .10 * ss(seg(t, PONT2, ec)), 540 + s, 960, t, PONT2, 6., .02, casse=t >= ec); u = seg(t, PONT2 - .3, ec - .5); x = 1080 + (XPONT - 1080) * u; pas = abs(math.sin((t - PONT2) * 8.5)) * (u < 1)
-    y = YPONT - 7 * pas; tb = t - ec - .12; chute = 0 if tb < 0 else 1500 * tb * tb; plouf = tb > 0 and YPONT + chute > YEAU
-    if not plouf: roi(im, m, z, t, c, [(c, "bas"), (tr + .2, "haut"), (ec - .5, "ouvre")], [(c, "hanche"), (ec - .5, "ouvre"), (ec, "haut")], x=x if u < 1 else XPONT, y=y + chute, e=.36, muet="base" if t < ec - .5 else "o", g=29, base=0, amp=1.5)
+    c = C["traverse"]; q = "s11a"; tr = mot(q, "traverse"); ec = mot(q, "écroule") - .05; s = 0 if t < ec - .5 else 6 * math.sin(t * 60) * seg(t, ec - .5, ec) * (t < ec + .5); im, m, z = PONT(1.0 + .10 * ss(seg(t, PONT2, ec)), 540 + s, 960, t, PONT2, 6., .02, casse=t >= ec); u = seg(t, PONT2 - .3, ec - .5); x = 1230 + (XPONT - 1230) * u; pas = abs(math.sin((t - PONT2) * 8.5)) * (u < 1)
+    y = YK - 7 * pas; tb = t - ec - .12; chute = 0 if tb < 0 else 1500 * tb * tb; plouf = tb > 0 and YK + chute - 780 * EK / .66 > YEAU + 40
+    if not plouf: roi(im, m, z, t, c, [(c, "bas"), (tr + .2, "haut"), (ec - .5, "ouvre")], [(c, "hanche"), (ec - .5, "ouvre"), (ec, "haut")], x=x if u < 1 else XPONT, y=y + chute, e=EK, muet="base" if t < ec - .5 else "o", g=29, base=0, amp=1.5)
     if t < ec: garde_corps(im, m, z); [X.fissure(im, m, z, P, ss(seg(t, ec - .75, ec - .05)), 12) for P in FISSURES]
-    else: blocs(im, m, z, t - ec)
-    tp = ec + .12 + math.sqrt(max(0, YEAU - YPONT) / 1500)
+    else:
+        if not plouf and tb > 0: f_, Y_ = PONT(1.0 + .10 * ss(seg(t, PONT2, ec)), 540 + s, 960, t, PONT2, 6., .02, casse=True)[0], int(m(0, YEAU + 40)[1]); im[Y_:] = f_[Y_:]          # il s'enfonce derrière la surface de l'eau
+        blocs(im, m, z, t - ec)
+    tp = ec + .12 + math.sqrt(max(0, YEAU + 40 - YK) / 1500)
     if t > tp: eclabousse(im, m, z, t - tp)
     if t > ec - .02: pop(im, HB.texte("CRAC !", 210, (250, 250, 250), 15), t, ec - .02, 540, 330, -6 + TOUR(t, 2, 12))
     return im
@@ -268,7 +271,7 @@ def bruits():
     F += [("toc", M("s03a", "miroir") - .12, .6), ("pop", M("s03a", "miroir", 1) - .02, .5), ("swish", t["excellente"], .16), ("pop", M("s05a", "magnifique") - .05, .5)] + [("pop", M("s06a", "lendemain") - .1, .4)] + [("pop", M("s06a", "tous") - .05 + .2 * i, .34) for i in range(6)] + [("pop", M("s06a", "oui") - .05, .55)]
     F += [("eboule", M("s07a", "fendu") - .3, .22), ("boing", T["s07b"] - .02, .24), ("pas", T["s07b"] + .3, .4), ("pop", M("s07b", "Mon"), .45), ("souffle", t["quoi"] + .05, .42), ("swish", t["ecoute"], .16), ("pop", M("s08b", "maçon") - .1, .45), ("pop", M("s08b", "miroir") - .1, .45)]
     F += [("swish", t["quiz"], .16), ("ding", T["s10a"] + .10, .42), ("pop", t["evite"] + .1, .4), ("toc", M("s10a", "évites") - .02, .5), ("pop", M("s10a", "Celui", 1), .4), ("toc", M("s10a", "reviens"), .5), ("tele", t["entree2"] + .02, .4), ("souffle", t["entree2"] + .3, .42)]
-    ec = M("s11a", "écroule") - .05; F += [("pas", M("s11a", "traverse"), .34), ("eboule", ec - .05, .95), ("plouf", ec + .12 + math.sqrt(max(0, YEAU - YPONT) / 1500), .8), ("swish", T["s12b"] - .12, .16), ("pop", M("s13a", "poche") - .1, .5), ("swish", M("s13a", "chercheurs") - .5, .22)] + [("pop", M("s13a", "onze") - .1 + .11 * i, .3) for i in range(6)]
+    ec = M("s11a", "écroule") - .05; F += [("pas", M("s11a", "traverse"), .34), ("eboule", ec - .05, .95), ("plouf", ec + .12 + math.sqrt(max(0, YEAU + 40 - YK) / 1500), .8), ("swish", T["s12b"] - .12, .16), ("pop", M("s13a", "poche") - .1, .5), ("swish", M("s13a", "chercheurs") - .5, .22)] + [("pop", M("s13a", "onze") - .1 + .11 * i, .3) for i in range(6)]
     F += [("swish", M("s13b", "50") - .1 if any("50" in w for w, *_ in MOTS["s13b"]) else M("s13b", "presque"), .3), ("pop", M("s13b", "presque") + .3, .5), ("pop", M("s14a", "sûrs"), .45), ("pop", M("s14a", "moins"), .45), ("swish", M("s14a", "excuser"), .3), ("souffle", t["sortie2"] + .05, .42), ("swish", t["ami"], .16), ("pop", M("s15b", "miroir") - .1, .5)]
     F += [("swish", t["servir"], .16), ("swish", t["change"], .16), ("pop", M("s16b", "donne-moi") - .15, .5), ("pop", M("s17a", "raconte") - .15, .45), ("swish", t["dispute"], .16), ("swish", t["appelle"], .16), ("vibre", T["s17c"] + .15, .5), ("pop", M("s17c", "non") - .05, .6), ("swish", t["toi"], .16), ("pop", t["toi"] + .25, .4), ("tele", t["fin"] + .3, .35)]; return F
 def couverture():

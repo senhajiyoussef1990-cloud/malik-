@@ -10,7 +10,7 @@ charge("roue", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22), ("s0
 telephone_de("roue"); EP.update(num=43, nom="EP43_La_roue_qui_te_fait_gagner", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
 def pop(im, c, t, t0, x, y, deg=0., k=1., d=.4, op=1.): HB.tourne(im, c, x, y, k * r(seg(t, t0, t0 + d)), deg, op) if t > t0 else None
 XG, XD = 330, 800
-CADRES.update({"joie": (1.46, 760, 960), "joie_serre": (1.74, 790, 890), "r_pas": (1.56, 372, 890), "r_pas_serre": (1.86, 372, 830), "mur": (1.62, 352, 880), "pots": (1.50, 760, 1180), "quiz": (1.04, 545, 850), "deux": (1.04, 545, 850)})
+CADRES.update({"joie": (1.46, 760, 960), "joie_g": (1.36, 640, 960), "joie_serre": (1.74, 790, 890), "r_pas": (1.56, 372, 890), "r_pas_serre": (1.86, 372, 830), "mur": (1.62, 352, 880), "pots": (1.50, 760, 1180), "quiz": (1.04, 545, 850), "deux": (1.04, 545, 850)})
 def m_joie(im, m, z, t, c, droite, gauche=None, **o): mouton(im, m, z, t, c, droite, gauche, corps="course", x=XD, **o)
 def m_pots(im, m, z, t, c, droite, gauche=None, **o):
     """assis par terre à côté de la pile de casseroles"""
@@ -26,12 +26,12 @@ def lance(t, t0, d, tours=4., fin_=22.):
 # --------------------------------------------------------------- salon : gagné !
 def p_gagne(t):
     """« J'ai gagné ! J'ai gagné ! La roue s'est arrêtée sur moins vingt pour cent ! »"""
-    c = C["gagne"]; q = "s01a"; im, m, z = salon(t, c, C["crois"] - c, "joie"); ro = mot(q, "roue") - .2; v_ = mot(q, "vingt") - .3; m_joie(im, m, z, t, c, [(c, "haut"), (c + .5, "ouvre"), (c + 1., "haut"), (ro, "montre"), (v_, "haut")], [(c, "tel_haut")], k=q, muet="sourire", amp=1.4, g=10, base=-1); X.confettis(im, t, -.6, 90); return im
+    c = C["gagne"]; q = "s01a"; im, m, z = salon(t, c, C["crois"] - c, "joie"); X.confettis(im, t, -.6, 70); ro = mot(q, "roue") - .2; v_ = mot(q, "vingt") - .3; m_joie(im, m, z, t, c, [(c, "haut"), (c + .5, "ouvre"), (c + 1., "haut"), (ro, "montre"), (v_, "haut")], [(c, "tel_haut")], k=q, muet="sourire", amp=1.4, g=10, base=-1); X.confettis(im, t, -.6, 22, graine=6); return im
 def p_crois(t):
     c = C["crois"]; q = "s01b"; im, m, z = salon(t, c, C["bam"] - c, "r_pas_serre"); r_pas(im, m, z, t, c, [(c, "menton"), (mot(q, "chance") - .4, "paume")], k=q, yeux=lambda v: "sourcil" if v < T[q] + .9 else "camera"); X.confettis(im, t, c - 1.6, 26, graine=5); return im
 def p_bam(t):
     """« J'ai tourné une seule fois, et bam ! Le gros lot ! »"""
-    c = C["bam"]; q = "s02a"; b_ = mot(q, "bam") - .05; im, m, z = salon(t, c, C["perd"] - c, "joie"); m_joie(im, m, z, t, c, [(c, "ouvre"), (b_, "haut")], [(c, "tel_haut")], k=q, muet="sourire", amp=1.3, g=11, base=-1); grande_roue(im, 300, 470, 480, lance(t, c + .2, max(.6, b_ - c - .2)), k=r(seg(t, c, c + .4))); X.confettis(im, t, b_, 90, graine=7) if t > b_ else None; return im
+    c = C["bam"]; q = "s02a"; b_ = mot(q, "bam") - .05; im, m, z = salon(t, c, C["perd"] - c, "joie_g"); X.confettis(im, t, b_, 60, graine=7) if t > b_ else None; m_joie(im, m, z, t, c, [(c, "ouvre"), (b_, "haut")], [(c, "tel_haut")], k=q, muet="sourire", amp=1.3, g=11, base=-1); grande_roue(im, 262, 470, 440, lance(t, c + .2, max(.6, b_ - c - .2)), k=r(seg(t, c, c + .4))); X.confettis(im, t, b_, 24, graine=8) if t > b_ else None; return im
 def p_perd(t):
     """« Et il y avait une case où l'on perd ? »"""
     c = C["perd"]; q = "s02b"; im, m, z = salon(t, c, C["allons"] - c, "r_pas"); p_ = mot(q, "perd") - .3; r_pas(im, m, z, t, c, [(c, "doigt"), (p_, "ouvre")], k=q, yeux=lambda v: "sourcil" if v > p_ else "camera", g=12); grande_roue(im, 820, 420, 460, 22 + 26 * ss(seg(t, c + .3, p_ + .6)), k=r(seg(t, c, c + .4))); return im
@@ -116,10 +116,10 @@ def p_adresse_(t):
     if t > k_: s = 600 - max(0, t - k_) * 3; pop(im, X.chrono(f"{int(s) // 60}:{int(s) % 60:02d}\nVITE !", 640, True), t, k_ + .15, 540, 800, TOUR(t, 2, 16))
     return im
 def formulaire(e, l=800):
-    n = int(e * 16); return _form(n, l)
+    n = int(e * 12); return _form(n, l)
 @functools.lru_cache(32)
 def _form(n, l=800):
-    im, d, k = HB.toile(l + 20, 260); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, 250 * k], 28 * k, fill=(248, 248, 248, 255), outline=X.I, width=7 * k); X._txt(d, k, l / 2 + 10, 64, "TON ADRESSE E-MAIL", 60, HB.ENCRE); d.rounded_rectangle([50 * k, 116 * k, (l - 30) * k, 222 * k], 16 * k, fill=(255, 255, 255, 255), outline=X.I, width=5 * k); X._txt(d, k, 78, 168, "mouton@laine.fr "[:n], 62, HB.ENCRE, HB.OSW, "lm"); return HB.fini(im)
+    im, d, k = HB.toile(l + 20, 260); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, 250 * k], 28 * k, fill=(248, 248, 248, 255), outline=X.I, width=7 * k); X._txt(d, k, l / 2 + 10, 64, "TON ADRESSE E-MAIL", 60, HB.ENCRE); d.rounded_rectangle([50 * k, 116 * k, (l - 30) * k, 222 * k], 16 * k, fill=(255, 255, 255, 255), outline=X.I, width=5 * k); X._txt(d, k, 78, 168, "mouton@mail "[:n], 62, HB.ENCRE, HB.OSW, "lm"); return HB.fini(im)
 def p_adresse(t):
     """« Le cadeau, ce n'est pas toi qui le reçois. C'est toi qui le donnes : ton adresse. »"""
     c = C["adresse"]; q = "s14a"; im = rayons(t, 16, 212, 164); d_ = mot(q, "donnes") - .3; pop(im, ep43_rig.cadeau(440), t, c, 540, 830, TOUR(t, 1.4)); pop(im, HB.texte("TON ADRESSE", 180, (250, 250, 250), 14), t, d_, 540, 380, -3 + TOUR(t)); return im
@@ -130,5 +130,24 @@ prepare([("gagne", 0., p_gagne), ("crois", T["s01b"] - .14, p_crois), ("bam", T[
          ("chance", T["s07a"] - .22, p_chance), ("quoi", T["s08a"] - .60, p_quoi), ("vraiment", mot("s08a", "vraiment") - .16, p_vraiment), ("suivant", T["s08b"] - .14, p_suivant), ("quiz", T["s09a"] - .30, p_quiz), ("cadeau", mot("s10a", "Une") - .10, p_cadeau), ("entree2", fin_de("s10a") + .10, p_entree2), ("derriere", SOIR, p_derriere), ("tous", T["s12a"] - .20, p_tous),
          ("ouvre", T["s13a"] - .25, p_ouvre), ("donnes", T["s13b"] - .20, p_adresse_), ("adresse", T["s14a"] - .20, p_adresse), ("sortie2", T["s15a"] - .62, p_sortie2), ("marche", T["s15b"] - .14, p_marche), ("affaire", T["s16a"] - .16, p_affaire), ("compare", T["s16b"] - .14, p_compare), ("presser", T["s17a"] - .14, p_presser), ("compteur", T["s17b"] - .16, p_compteur),
          ("demain", T["s17c"] - .14, p_demain), ("toi", T["s18a"] - .20, p_toi), ("fin", T["fin"] - .30, MO.fin)], {"ennui", "roue", "approchez", "gagnee", "chance", "derriere", "tous", "ouvre", "donnes", "adresse"})
+def crans(t0, d, tours=4., n=None):
+    """le « tac » de la roue à chaque case, de plus en plus lent"""
+    a = [t0 + d * k / 240 for k in range(241)]; r_ = []; k0 = None
+    for x in a:
+        k = int((lance(x, t0, d, tours) + 3600) // 45)
+        if k0 is not None and k != k0 and (not r_ or x - r_[-1] > .055): r_.append(x)
+        k0 = k
+    return [("toc", x, .2) for x in r_]
+def bruits():
+    """(nom, instant, volume) ; une seule cloche, sur la bonne réponse"""
+    t, M = C, mot; F = [("vibre", .02, .3), ("pop", .15, .4), ("swish", t["crois"], .16), ("swish", t["bam"], .16)] + crans(t["bam"] + .2, max(.6, M("s02a", "bam") - .25 - t["bam"])) + [("pop", M("s02a", "bam") - .05, .55), ("swish", t["perd"], .16), ("tele", t["allons"] + .15, .5), ("souffle", t["allons"] + .9, .42)]
+    F += [("toc", M("s04a", "roue") - .05, .6), ("pop", M("s04a", "gratuit") - .2, .45)] + [("toc", M("s05a", "Tournez") + .16 * i, .2) for i in range(14)] + [("pop", T["s06a"], .5), ("pop", M("s06a", "casserole") - .4, .4)] + [("toc", t["chance"] + .1 + .25 * i, .4) for i in range(4)] + [("pop", M("s07a", "passer") - .3, .45), ("souffle", t["quoi"] + .05, .42), ("swish", t["suivant"], .16)]
+    F += [("swish", t["quiz"], .16), ("ding", T["s10a"] + .10, .42), ("pop", M("s10a", "remise") - .2, .42), ("pop", M("s10a", "cadeau") - .2, .42), ("tele", t["entree2"] + .02, .4), ("souffle", t["entree2"] + .3, .42)] + [("pop", M("s11a", "Toutes") - .2 + .16 * i, .22) for i in range(8)] + [("pop", M("s12a", "Tout") - .1, .5), ("pop", t["ouvre"] + .1, .4), ("pop", T["s13a"] + 1.0, .45)]
+    F += [("toc", M("s13b", "adresse") - .4 + .09 * i, .16) for i in range(9)] + crans(M("s13b", "adresse") + .1, 1.6) + [("pop", M("s13b", "compteur") - .15, .5)] + [("toc", M("s13b", "compteur") + .4 + .5 * i, .24) for i in range(6)] + [("pop", t["adresse"] + .05, .42), ("pop", M("s14a", "donnes") - .25, .5), ("souffle", t["sortie2"] + .05, .42), ("swish", t["marche"], .16), ("pop", M("s15b", "tout") - .2, .45)]
+    return F + [("swish", t["affaire"], .16), ("swish", t["compare"], .16), ("pop", T["s16b"], .42), ("pop", M("s16b", "voulais") - .5, .42), ("swish", t["presser"], .16), ("pop", M("s17a", "non") - .2, .42), ("pop", M("s17a", "oui") - .2, .42), ("swish", t["compteur"], .16), ("pop", T["s17b"], .42), ("swish", t["demain"], .16), ("pop", M("s17c", "roue") - .3, .42), ("swish", t["toi"], .16), ("pop", t["toi"] + .25, .4), ("tele", t["fin"] + .3, .35)]
+def couverture():
+    """le mouton qui saute de joie devant la roue où toutes les cases sont pareilles"""
+    c = C["gagne"]; t = 1.2; im, m, z = salon(t, c, 4., "joie", 0); g = np.linspace(0, 1, H)[:, None, None]; grande_roue(im, 330, 520, 640, 22); m_joie(im, m, z, t, -3., [(-3., "haut")], [(-3., "tel_haut")], muet="sourire", amp=0); im *= 1 - .4 * np.clip((.16 - g) / .16, 0, 1); X.confettis(im, 1.6, -.6, 80)
+    HB.tourne(im, HB.texte("TOUT LE MONDE", 150, (255, 255, 255), 16), 540, 1420, 1, -3); HB.tourne(im, HB.texte("GAGNE ?!", 220, HB.JAUNE, 20), 540, 1580, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 43", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1765, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)

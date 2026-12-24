@@ -196,7 +196,7 @@ def _rond(txt):
     im, d, k = HB.toile(190, 190); d.ellipse([10 * k, 10 * k, 180 * k, 180 * k], fill=HB.JAUNE + (255,), outline=HB.ENCRE + (255,), width=8 * k); d.text((95 * k, 92 * k), txt, font=HB.police(HB.OSW, 112 * k), fill=HB.ENCRE + (255,), anchor="mm"); return HB.fini(im)
 def commentaire(t, c, k, persos=None, cadre_="deux"):
     """« Dis-le en commentaire ! » : renard face à nous, mouton qui salue"""
-    im, m, z = salon(t, c, fin_de(k) + .5 - c, cadre_, .02); t2 = mot(k, "Dis-le")
+    im, m, z = salon(t, c, fin_de(k) + .5 - c, cadre_, .02); t2 = mot(k, "Dis-le" if any(w[0].startswith("Dis") for w in MOTS[k]) else "Raconte-le")
     if persos: persos(im, m, z, t, c, t2)
     else:
         renard(im, m, z, t, c, [(c, "croise"), (T[k] - .02, "moi"), (t2 - .02, "paume")], k=k, x=XR - 46, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)

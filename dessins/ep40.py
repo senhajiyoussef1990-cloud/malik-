@@ -60,7 +60,7 @@ def p_devine(t):
     c = C["devine"]; q = "s17a"; im, m, z = salon(t, c, C["tous"] - c, "r_pas"); a_ = mot(q, "devine") - .2; b_ = mot(q, "tromper") - .4; r_pas(im, m, z, t, c, [(c, "ouvre"), (b_, "haut")], k=q, g=20, yeux=lambda v: "camera"); pop(im, X.montre(42, 270), t, a_, 830, 330, 4 + TOUR(t, 1.5)); pop(im, X.tampon("À PEU PRÈS", 110), t, b_, 560, 250, -9, d=.22); return im
 def p_tous(t): c = C["tous"]; q = "s17b"; im, m, z = salon(t, c, C["medecin"] - c, "m_debout"); m_leger(im, m, z, t, c, [(c, "joue"), (T[q] + .3, "ouvre")], [(c, "hanche")], k=q, muet="ferme", g=21, oreilles_=9); return im
 def p_medecin(t):
-    c = C["medecin"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_pas"); b_ = mot(q, "médecin") - .4; r_pas(im, m, z, t, c, [(c, "paume"), (b_, "haut")], k=q, g=22, yeux=lambda v: "camera"); pop(im, HB.carte(900, 240, (("FATIGUÉ TOUS LES JOURS ?", 82, HB.ENCRE, 72), ("PARLES-EN À UN MÉDECIN", 90, (46, 125, 80), 172))), t, b_, 540, 220, -1 + TOUR(t, .7)); return im
+    c = C["medecin"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_pas"); b_ = mot(q, "médecin") - .4; r_pas(im, m, z, t, c, [(c, "paume"), (b_, "haut")], k=q, g=22, yeux=lambda v: "camera"); pop(im, HB.carte(960, 240, (("FATIGUÉ TOUS LES JOURS ?", 80, HB.ENCRE, 72), ("PARLES-EN À UN MÉDECIN", 84, (46, 125, 80), 172))), t, b_, 540, 220, -1 + TOUR(t, .7)); return im
 def p_toi(t):
     def persos(im, m, z, t, c, t2):
         k = "s18a"; r_pas(im, m, z, t, c, [(c, "menton"), (T[k] - .02, "moi"), (t2 - .02, "ouvre")], k=k, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)

@@ -158,8 +158,8 @@ def p_file(t):
         k_ = int(np.clip((t - LENDEMAIN - .2 * i) / .3, 0, 3)); pile(im, m, z, x - 205 * e, y - 560 * e, k_, t, 110)
     passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre"), (al, "hanche"), (ch - .2, "haut"), (cin + .5, "ouvre")], g=31, amp=1.2); return im
 def p_cinq(t):
-    c = C["cinq"]; q = "s12a"; ci = mot(q, "cinq") - .12; im, m, z = FLEUVE(1.42, 430, 850, t, c, C["barre_tel"] - c, .04); plante(im, m, z, c + 99, c, 5, 660, 1500, .54); passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre"), (ci, "haut")], k=q, g=32, amp=1.4)
-    if t > ci: pop(im, HB.texte("5 !", 260, (250, 250, 250), 17), t, ci, 800, 330, -5 + TOUR(t, 2, 6))
+    c = C["cinq"]; q = "s12a"; ci = mot(q, "cinq") - .12; im, m, z = FLEUVE(1.16, 545, 1010, t, c, C["barre_tel"] - c, .04); plante(im, m, z, c + 99, c, 5, 800, 1610, .80); passeur(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre"), (ci, "haut")], k=q, g=32, amp=1.4, x=300)
+    if t > ci: pop(im, HB.texte("5 !", 260, (250, 250, 250), 17), t, ci, 790, 400, -5 + TOUR(t, 2, 6))
     return im
 
 # --------------------------------------------------------------- aujourd'hui

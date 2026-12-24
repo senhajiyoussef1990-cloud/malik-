@@ -110,12 +110,12 @@ def page_(trouve, v, l=600):
     c = HB.fini(im); return c
 def page(trouve, e):
     c = page_(trouve, 0).copy(); l = 600
-    if trouve: HB.tourne_carte(c, ep41_rig.portrait("violoniste", 330), 310, 330); n = max(1, int(round(100 * e))); HB.tourne_carte(c, HB.texte(f"N° {n}", 118, (30, 30, 30), 0), 310, 590)
+    if trouve: X.colle(c, ep41_rig.portrait("violoniste", 330), 310, 330); n = max(1, int(round(100 * e))); X.colle(c, HB.texte(f"N° {n}", 118, (30, 30, 30), 0), 310, 590)
     return c
 def p_banc(t):
     """« Au soixantième rendez-vous, l'horloger est épuisé. Il s'assoit sur un banc. À côté de lui, quelqu'un joue du violon. »"""
-    c = C["banc"]; q = "s11a"; vi = mot(q, "côté") - .4; ep = mot(q, "épuisé") - .3; im, m, z = PARC(1.04, 545, 950, t, PARC2, 6.); HB.tourne(im, objet_nb("nb_banc", 400), *m(720, 1530), z, 0); horlo(im, m, z, t, c, [(c, "bas"), (ep, "salut_") if False else (c + .01, "bas")], [(c, "bas"), (ep, "salut")], x=800, g=31, muet="ferme", base=5 if t > ep else 0)
-    pop(im, HB.texte("RENDEZ-VOUS N° 60", 126, (250, 250, 250), 12), t, T[q], 540, 330, -2 + TOUR(t), op=1 - ss(seg(t, vi - .2, vi))) if t < vi else None
+    c = C["banc"]; q = "s11a"; vi = mot(q, "côté") - .4; ep = mot(q, "épuisé") - .3; im, m, z = PARC(1.04, 545, 950, t, PARC2, 6.); HB.tourne(im, objet_nb("nb_banc", 400), *m(720, 1530), z, 0); horlo(im, m, z, t, c, [(c, "bas")], [(c, "bas"), (ep, "salut")], x=800, g=31, muet="ferme", base=5 if t > ep else 0)
+    pop(im, HB.texte("RENDEZ-VOUS N° 60", 112, (250, 250, 250), 12), t, T[q], 540, 330, -2 + TOUR(t), op=1 - ss(seg(t, vi - .2, vi))) if t < vi else None
     if t > vi: u = ss(seg(t, vi, vi + .5)); joue(im, m, z, t, c, x=-160 + 440 * u); notes(im, t, vi + .4, 330, 760)
     return im
 def joue(im, m, z, t, c, x=290, **o):
