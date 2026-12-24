@@ -213,7 +213,7 @@ if PLAN in ('m_vent', 'm_ventg'):   # ce que le vent emporte : spores, miettes, 
     q3 = np.random.default_rng(3); VO = [rocher(0, 0, 0, .014 + .045 * q3.random() ** 2, M_DB, i, (1.6, 1, .7)) for i in range(70)] + [bosse('spore', (.016,) * 3, M_HY, None, (0, 0, 0)) for _ in range(60)]; VQ = q3.random((len(VO), 5))
     def vole(t, f):
         for o, v in zip(VO, VQ): u = (v[0] + t * (.75 + .6 * v[3])) % 1; o.location = (-3.2 + 6.4 * v[1] + .3 * math.sin(7 * u + 9 * v[4]), -4.4 + 9.5 * u, .15 + 2.3 * v[2] ** 1.2 + .22 * math.sin(8 * u + 6 * v[3])); o.rotation_euler = (9 * t + 6 * v[1], 7 * t, 5 * t); o.scale = (max(.001, float(lisse(1.9, 2.6, np.linalg.norm(np.array(o.location) - CAM)))),) * 3   # rien contre l'objectif
-if PLAN == 'm_goutte': GG = goutte((2.05, .25, SOL(2.05, .25) + 1.06), 1.62, plat=.92, nom='grosse_goutte')
+if PLAN == 'm_goutte': GG = goutte((2.05, .25, SOL(2.05, .25) + .60), 1.62, plat=.92, nom='grosse_goutte')
 MV = globals()['_' + PLAN]; ACT_ = lambda: [o for o in bpy.data.objects if o.name not in AVANT]
 MV(0.); ACTEURS = ACT_()
 # ------------------------------------------------------------ lumière de sous-bois
@@ -222,6 +222,10 @@ else: ciel((.040, .040, .020), (.50, .55, .36), .80)
 neige(70, (11, 14, 6), (-5.5, -5, .3), .004, .011, (.55, .58, .40), rq)
 so = bpy.data.lights.new('soleil', 'SUN'); so.energy = 5.2 if MO == 'mousse' else 4.2; so.color = (1, .90, .70); so.angle = .05; ob = bpy.data.objects.new('soleil', so); col.objects.link(ob); ob.rotation_euler = (Vector((0, 0, 0)) - Vector((3.4, 5.0, 5.6))).to_track_quat('-Z', 'Y').to_euler()   # contre-jour
 lampe((-6, -7, 7), (0, 0, .4), 7, 330, (.93, 1, .90)); lampe((-1.5, -7, 2.2), (0, -.3, .5), 4, 70, (1, .97, .9))
+if PLAN == 'm_goutte':
+    SG = bpy.data.collections.new('sans_goutte'); SG.objects.link(GG); SG.collection_objects[0].light_linking.link_state = 'EXCLUDE'
+    for o in bpy.data.objects:
+        if o.type == 'LIGHT' and o.data.type == 'AREA': o.visible_transmission = False; o.light_linking.receiver_collection = SG   # pas de lampe vue dans l'eau
 camera(PC, (2.2, 30) if PLAN not in ('m_tapis',) else (12, 120)); studio.co.rotation_euler.rotate_axis('Z', PC.get('roll', 0))
 def pose(t):
     cy = sc.cycles
@@ -229,7 +233,7 @@ def pose(t):
     MV(t)
 # Vitesse : tout ce qui est loin de Mimi ne bouge pas. Le décor est calculé une 2e fois sans la feuille proche (fond.exr), puis sert de fond aux images de l'animal.
 bpy.context.view_layer.update(); FOND = os.path.join(OUT, 'fond.exr') if MODE == 'decor' else os.path.join(OUT, '..', 'decor', 'fond.exr')
-if MO == 'mousse': LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type == 'MESH' and o is not FO and (o.data.name.startswith(('pousse', 'grande')) or o.name.startswith(('seta', 'capsule', 'sol')))]
+if MO == 'mousse': LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type in ('MESH', 'CURVE') and o is not FO and (o.data.name.startswith(('pousse', 'grande')) or o.name.startswith(('seta', 'capsule', 'sol')))]
 else: LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type == 'MESH' and o.name != 'sol' and not o.name.startswith('sol.') and o.matrix_world.translation.y > 4]
 def fond_fixe():   # toile lointaine : chaque rayon lit le fond au point où il traverse le plan net, donc sans second flou
     im = bpy.data.images.load(os.path.abspath(FOND)); co_ = studio.co; Mw = co_.matrix_world; C = Mw.translation; X, Y, Z = (Vector(Mw.col[k][:3]).normalized() for k in range(3)); Z = -Z; ca = co_.data; F = ca.dof.focus_distance if not ca.dof.focus_object else (ca.dof.focus_object.matrix_world.translation - C).dot(Z); D = 260.; k = ca.lens / 18; w = D / k * 1.3
