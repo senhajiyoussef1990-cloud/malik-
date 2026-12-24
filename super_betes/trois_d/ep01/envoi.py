@@ -7,7 +7,7 @@ with tarfile.open(f_, 'w') as T:
     for f in sorted(glob.glob(f'{REP}/{P}/animal/*.png')): met('animal/' + os.path.basename(f)[:-3] + 'webp', cv2.imencode('.webp', cv2.imread(f), [cv2.IMWRITE_WEBP_QUALITY, 97])[1].tobytes()); met('animal/' + os.path.basename(f)[:-3] + 'txt', open(f[:-3] + 'txt', 'rb').read())
 mo = os.path.getsize(f_) / 1e6; parts = [f_]
 if mo > 90: subprocess.run(['split', '-b', '80M', f_, f_ + '.'], check=True); os.remove(f_); parts = sorted(glob.glob(f_ + '.*'))
-g('update-index', '--no-skip-worktree', '--no-assume-unchanged', *[os.path.relpath(x, DEPOT) for x in parts]); g('add', '-f', *parts); g('commit', '-q', '-m', f'Rendu temporaire : {P}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
+[g('update-index', o_, *[os.path.relpath(x, DEPOT) for x in parts]) for o_ in ('--no-skip-worktree', '--no-assume-unchanged')]; g('add', '-f', *parts); g('commit', '-q', '-m', f'Rendu temporaire : {P}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
 for k in range(6):
     r = g('push', '-u', 'origin', f'HEAD:{BR}')
     if r.returncode == 0: open(f'{REP}/{P}/envoye', 'w').write('ok'); print(f'envoyé {P} {mo:.0f} Mo'); [os.remove(x) for x in parts]; g('update-index', '--skip-worktree', *[os.path.relpath(x, DEPOT) for x in parts]); break
