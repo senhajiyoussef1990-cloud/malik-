@@ -355,7 +355,7 @@ p12_2 ILYES FA | hesitant, looking to the side, screen light on face @CL
 p13 NOAH PO | anxious, shocked, looking at viewer @CL
 ## 20
 p01 ILYES PO | grave, serious, looking at viewer @CL
-p01_2 NOAH FA | frozen, wide eyes, shadow on face @CL
+p01_2 NOAH FA | stunned, wide eyes, looking at viewer, shadow on face g=9204 @CL
 p03 NOAH PO | denial, frown, nervous, looking at viewer @CL
 p04 ILYES UP | worried, laptop, screen light on face, looking at viewer @CL
 p04_2 - xx | glowing laptop screen in a dark classroom, blue light, eerie, no humans, close-up, blurry screen @CD2
@@ -366,9 +366,9 @@ p06 SARAH PO | sad, teary eyes, looking at viewer @CL
 p06_2 SARAH UP | sad, arms at sides, sincere @CL
 p08 NOAH UP | sitting on bed, looking down at smartphone in hand, anxious, phone light on face @CH
 p08_2 NOAH FA | anxious, sweat, phone light on face @CH
-p08_3 NOAH CU | wide eyes, blue light @CH
+p08_3 NOAH PO | wide eyes, blue light on face, dark room, looking at viewer g=9202 @CH
 p10 NOAH PO | terrified, pale, wide eyes, phone light on face @CH
-p10_2 NOAH UP | dropping smartphone, stepping back, shocked @CH
+p10_2 NOAH UP | shocked, holding smartphone in front of chest, phone light on face g=9203 @CH
 p11 NOAH PO | shocked, realization, looking at viewer @CH
 p11_2 NOAH UP | looking at own reflection in a dark window at night, reflection, serious @CH
 ## 21
@@ -381,22 +381,22 @@ p04 NOAH PO | resigned, sad eyes, looking down @RT
 p05 SARAH PO | determined, sincere, looking at viewer @RT
 p06 JADE PO | determined, looking at viewer, wind @RT
 p07 ILYES PO | faint gentle smile, looking at viewer @RT
-p08 THEO UP | excited, smile, looking at viewer, closed mouth @RT
-p08_2 THEO UP | heroic pose, hands on own hips, big smile, closed mouth @RT
+p08 THEO UP | excited, smile, looking at viewer, closed mouth, arms at sides g=9211 @RT
+p08_2 THEO UP | heroic pose, hands on own hips, smile, closed mouth, looking at viewer g=9212 @RT
 p09 SARAH PO | bright smile, looking at viewer, closed mouth @RT
 p10 NOAH PO | touched, gentle smile, soft eyes, sunset light on face @RT
-p12 JADE PO | skeptical, serious, looking at viewer @RT
+p12 JADE PO | skeptical, serious, looking at viewer, light on face g=9213 @RT
 p12_2 LUCAS BK | standing alone in schoolyard, seen from above, long shadow @LYV
 p13 NOAH PO | determined, looking at viewer @RT
 p15 NOAH PO | happy, gentle smile, phone light on face @CH
 p15_2 NOAH LI | relieved, smile, half-closed eyes @CH
 ## 22
-p01 MOREL UP | determined, looking at viewer, arms at sides @BU
+p01 MOREL PO | determined, short hair, wearing gold-rimmed glasses, looking at viewer g=9224 @BU
 p01_2 FAURE UP | cold, sitting at a desk, looking at viewer @BU
 p02 FAURE PO | condescending, stern, looking at viewer @BU
 p02_2 FAURE UP | stern, crossed arms, sitting at a desk @BU
 p04 NOAH PO | outraged, furrowed brow, closed mouth @BU
-p05 FAURE PO | cold, indifferent, looking down @BU
+p05 FAURE PO | cold, indifferent, looking at viewer, closed mouth g=9223 @BU
 p05_2 FAURE UP | signing papers with a pen, sitting at a desk, indifferent @BU
 p06 MOREL PO | angry, restrained, serious, looking at viewer @BU
 p07 FAURE FA | cold stare, light reflection on glasses @BU
@@ -541,7 +541,7 @@ p06_2 - xx | 6+boys, multiple others, crowd cheering, fists raised, seen from be
 p07 LUCAS PO | nervous forced smile, sweat, looking at viewer @GF
 p08 JADE UP | determined, one arm raised, closed mouth @GF
 p09 THEO UP | both arms raised, worried, closed mouth @GF
-p09_2 LUCAS UP | frozen, terrified, holding onto a railing, looking down, sweat @GC
+p09_2 LUCAS UP | terrified, holding onto a railing, looking down, sweat @GC
 p10 NOAH PO | determined, looking up, sharp eyes @GF
 p10_2 NOAH FA | scared, sweat, determined, wide eyes @GC
 p10_3 NOAH BK | climbing stairs toward a bright light, dark stairs @GNV
