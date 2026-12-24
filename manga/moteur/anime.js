@@ -47,7 +47,7 @@ function plein(c, X, cles, p) {
 function anime(noms) {
   for (const nom of noms) {
     const avant = PLANS[nom];
-    PLANS[nom] = (c, X) => { const i = X.plan.id, L = [i, i + '_2', i + '_3'].filter(k => IMAGES[k]); if (!IMAGES[i]) return avant(c, X); plein(c, X, L, X.plan);
+    PLANS[nom] = (c, X) => { const i = X.plan.id, L = [i, ...[2, 3, 4, 5, 6, 7].map(n => i + '_' + n)].filter(k => IMAGES[k]); if (!IMAGES[i]) return avant(c, X); plein(c, X, L, X.plan);
       if (nom === 'toitLarge') { petales(c, X.t, 34, 5); c.fillStyle = '#000'; c.fillRect(0, 0, W, 150); c.fillRect(0, H - 150, W, 150); }
       if (nom === 'foule' && X.k > 1) { onomato(c, 'パチパチ', 250, 420, 90, -.15, '#fff', ENCRE); onomato(c, 'パチパチ', 850, 1250, 90, .12, '#fff', ENCRE); }
       if (nom === 'seminaireLarge') { onomato(c, 'ザワ', 860, 420, 110, .12, '#fff', ENCRE); onomato(c, 'ザワ', 200, 700, 90, -.1, '#fff', ENCRE); } };

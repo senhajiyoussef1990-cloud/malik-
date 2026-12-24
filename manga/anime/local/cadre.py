@@ -27,7 +27,7 @@ def ecran(im, M, mx, my):   # position à l'écran d'un point de l'image, au pir
 visages = None; fait = []
 for p in E['plans']:
     if 'voix' not in p or p['plan'] not in ('gros', 'scene') or p['id'] in D: continue
-    L = [k for k in (p['id'], p['id'] + '_2', p['id'] + '_3') if (R / f'images/{k}.jpg').exists()]
+    L = [k for k in (p['id'], *(f"{p['id']}_{n}" for n in range(2, 8))) if (R / f'images/{k}.jpg').exists()]
     if not L: continue
     haut = 1660 - (lignes(p['voix']['texte'], int(bool(p['voix'].get('off')))) - 1) * 62 - 36; N = []; change = False
     for m, k in enumerate(L):
