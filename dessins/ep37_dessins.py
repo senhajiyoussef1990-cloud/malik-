@@ -1,0 +1,15 @@
+"""Dessins de l'épisode 37 « La salle de sport de janvier » (le professeur de danse). usage : python ep37_dessins.py 1|2"""
+import json, os, sys
+from ep35_dessins import NB, PERSO, FOND, B, ICI
+from fable_dessins import serie
+O = f"{NB}One single object, full object visible, centered, plain pure white background, no shadow on the ground, no people, no text."
+def etape1():
+    P = [("nb_professeur", 832, 1216, 71, f"{NB}{PERSO} An elegant cunning ballroom dance teacher, a very tall slim man in his fifties: slicked-back dark hair with a middle parting, very thin pointed moustache, long nose, small sly half-closed eyes, one raised eyebrow, big open charming smile, black tailcoat with long tails, white shirt, white bow tie, light waistcoat, narrow black trousers, shiny black shoes. Three-quarter view, his face and body turned toward the right side of the picture. Both arms are spread wide away from his body, open white gloved hands."),
+         ("nb_danseuse", 832, 1216, 72, f"{NB}{PERSO} A young curious woman from the 1920s: short dark wavy bob hair, a light headband with one feather, big round astonished eyes with long eyelashes, small nose, small open mouth, a light knee-length dance dress with a fringe at the bottom, a long pearl necklace, light stockings, dark strap shoes. Three-quarter view, her face and body turned toward the left side of the picture. Both arms are spread wide away from her body, open white gloved hands."),
+         ("nb_decor_danse", 832, 1472, 73, FOND + "An old dance studio seen exactly from the front: light walls with a wooden bar fixed along the wall, two tall arched windows, a big plain empty rectangular board hanging on the wall in the center, a small upright piano at the far right edge, a crystal chandelier at the very top. The lower third of the picture is an empty clean polished wooden floor seen from the front."),
+         ("nb_decor_porte", 832, 1472, 74, FOND + "A small town street in front of a dance hall, seen exactly from the front: a light stone building with one big wide open double door in the center, dark inside, a big plain empty shop sign above the door, one lamp post on the left. The lower third of the picture is an empty cobblestone street."),
+         ("nb_foule", 1088, 640, 75, f"{NB}Plain pure white background, no shadow on the ground, no text. A dense funny crowd of twelve different cartoon townspeople in 1920s clothes, men with hats and moustaches, women with feathers and dresses, all dancing with their arms in the air, squeezed together shoulder to shoulder in one long row, big smiles, full bodies visible from head to shoes, seen from the front.")]
+    return [{"nom": n, "refs": [], "prompt": p, "l": l, "h": h, "graine": g} for n, l, h, g, p in P]
+if __name__ == "__main__":
+    n = sys.argv[1] if len(sys.argv) > 1 else "1"; L = etape1() if n == "1" else __import__("ep37_dessins2").etape2()
+    json.dump(L, open(f"{ICI}/ep37_{n}.json", "w"), ensure_ascii=False, indent=1); print(len(L), [d["nom"] for d in L if not os.path.exists(f"{B}/{d['nom']}.png")])

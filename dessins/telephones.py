@@ -13,7 +13,18 @@ def ecran_livraison(d, k):
     """panier : la barre de la livraison offerte est pleine"""
     f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=I: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(255, 250, 238, 255)); T(83.5, 34, "PANIER", 34); T(83.5, 84, "35 €", 56)
     d.rounded_rectangle([14 * k, 122 * k, 153 * k, 146 * k], 12 * k, fill=(46, 160, 84, 255), outline=I, width=3 * k); bulle(d, k, 12, 164, 155, 250, (46, 160, 84)); T(83.5, 189, "LIVRAISON", 32, (255,) * 4); T(83.5, 226, "OFFERTE", 36, (255, 226, 90, 255))
-ECRANS = {"raison": ecran_raison, "livraison": ecran_livraison}
+def ecran_salle(d, k):
+    """carte d'abonné de la salle de sport"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=I: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(255, 236, 214, 255)); T(83.5, 32, "MA SALLE", 32)
+    d.rounded_rectangle([44 * k, 82 * k, 123 * k, 94 * k], 5 * k, fill=(150, 154, 166, 255), outline=I, width=3 * k)
+    for x0, x1, h in ((26, 44, 27), (123, 141, 27), (15, 27, 17), (140, 152, 17)): d.rounded_rectangle([x0 * k, (88 - h) * k, x1 * k, (88 + h) * k], 5 * k, fill=(206, 44, 40, 255), outline=I, width=3 * k)
+    bulle(d, k, 12, 132, 155, 250, (46, 160, 84)); T(83.5, 161, "ABONNÉ", 38, (255,) * 4); T(83.5, 215, "1 AN", 58, (255, 226, 90, 255))
+def ecran_banque(d, k):
+    """appel entrant : « MA BANQUE »"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=(255,) * 4: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(28, 52, 96, 255)); T(83.5, 26, "APPEL", 28, (190, 206, 236, 255))
+    d.polygon([(a_ * k, b * k) for a_, b in ((83.5, 46), (126, 70), (41, 70))], fill=(255,) * 4); d.rectangle([42 * k, 74 * k, 125 * k, 80 * k], fill=(255,) * 4); [d.rectangle([x * k, 83 * k, (x + 11) * k, 108 * k], fill=(255,) * 4) for x in (48, 78, 108)]; d.rectangle([38 * k, 111 * k, 129 * k, 119 * k], fill=(255,) * 4)
+    T(83.5, 144, "MA", 34); T(83.5, 180, "BANQUE", 42); d.ellipse([20 * k, 206 * k, 72 * k, 258 * k], fill=(214, 44, 40, 255), outline=I, width=3 * k); d.ellipse([95 * k, 206 * k, 147 * k, 258 * k], fill=(46, 160, 84, 255), outline=I, width=3 * k)
+ECRANS = {"raison": ecran_raison, "livraison": ecran_livraison, "salle": ecran_salle, "banque": ecran_banque}
 def fabrique(nom, inverse):
     b = cv2.imread(f"{ICI}/brut/main_mouton_tel_1.png").astype(np.float32); im, d, k = HB.toile(L_, H_); ECRANS[nom](d, k); c = HB.fini(im)[:H_, :L_, :3]
     if inverse: c = c[:, ::-1]

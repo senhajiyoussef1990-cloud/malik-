@@ -46,13 +46,15 @@ CONTOUR_ = {"vendeur": [(200, 0), (600, 0), (600, 290), (512, 303), (494, 301), 
             "cliente": [(150, 0), (600, 0), (600, 330), (560, 350), (540, 380), (520, 387), (498, 392), (470, 404), (440, 406), (415, 398), (398, 390), (386, 382), (371, 372), (372, 385), (366, 394), (355, 398), (345, 403), (338, 409), (300, 409), (270, 396), (230, 386), (150, 386)],
             "epicier": [(240, 0), (700, 0), (700, 312), (556, 323), (541, 346), (527, 355), (510, 369), (484, 385), (455, 390), (428, 388), (398, 377), (362, 354), (341, 330), (328, 307), (324, 291), (323, 282), (300, 264), (240, 264)]}      # têtes découpées au ras du menton
 CONTOUR = {n: P for n, P in CONTOUR_.items() if os.path.exists(f"{B1}/nb_{n}_corps.png")}
+FERMES = {"macon", "passeur"}                                            # dessinés bouche fermée : la bouche ouverte vient de nb_<n>_tete_base
 @functools.lru_cache(None)
 def visage(n, bouche="base", yeux="base"):
     """dessin complet avec la bouche et les yeux voulus"""
     b = lire(f"{B1}/nb_{n}.png").copy(); x, y, l, h = TETE_NB[n]; o = b[y:y + h, x:x + l].copy(); r = b.astype(np.float32)
     for e, zone in ((bouche, ZB.get(n)), (yeux, ZY[n])):
         f = f"{B1}/nb_{n}_tete_{e}.png"
-        if e == "base": continue
+        if e == "base" and (zone is not ZB.get(n) or n not in FERMES): continue
+        if e == "ferme" and n in FERMES: continue
         if not os.path.exists(f): print("manque", n, e); continue
         v = accorde(o, cv2.resize(lire(f), (l, h), interpolation=cv2.INTER_AREA)); a = cv2.GaussianBlur(polygone(b.shape[:2], zone).astype(np.float32), (0, 0), 2.)[..., None]; p = r.copy(); p[y:y + h, x:x + l] = v; r = r * (1 - a) + p * a
     return r.clip(0, 255).astype(np.uint8)
@@ -61,7 +63,7 @@ def tete_nb(n, bouche="base", yeux="base"): c = net_im(visage(n, bouche, yeux));
 @functools.lru_cache(None)
 def corps_nb(n, sorte="corps"):
     b = lire(f"{B1}/nb_{n}.png").copy(); f = f"{B1}/nb_{n}_{sorte}.png"
-    if os.path.exists(f): b[:768] = accorde(b[:768], lire(f))
+    if os.path.exists(f): d_ = lire(f); b[:len(d_)] = accorde(b[:len(d_)], d_)
     c = net_im(b)
     for P in SANS.get(n, ()): c = calque(c, ~polygone(c.shape, P), .6)
     return c

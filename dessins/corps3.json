@@ -1,0 +1,51 @@
+[
+ {
+  "nom": "corps_mouton_fente",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nu_mouton.png"
+  ],
+  "prompt": "A tailor's display costume with no head, no neck, no arms and no hands, exactly like the reference image: orange herringbone vest without sleeves, empty cream shirt collar, red bow tie, orange herringbone trousers with rolled-up cuffs, brown leather lace-up shoes. The costume is now posed in a big side lunge like a gymnast stretching: one leg bent, the other leg stretched out straight to the side, both shoes flat on the ground, torso upright. Same hand-drawn cartoon style as the reference image, same clean dark outlines, same soft shading, same colors, same fabric. Full costume visible, plain pure white background, no shadow on the ground, no text.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1024,
+  "graine": 1
+ },
+ {
+  "nom": "corps_mouton_course",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nu_mouton.png"
+  ],
+  "prompt": "A tailor's display costume with no head, no neck, no arms and no hands, exactly like the reference image: orange herringbone vest without sleeves, empty cream shirt collar, red bow tie, orange herringbone trousers with rolled-up cuffs, brown leather lace-up shoes. The costume is now posed running in place, seen from the front in slight three-quarter view: one knee raised high in front with the foot in the air, the other leg straight standing on the ground, torso upright. Same hand-drawn cartoon style as the reference image, same clean dark outlines, same soft shading, same colors, same fabric. Full costume visible, plain pure white background, no shadow on the ground, no text.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1024,
+  "graine": 1
+ },
+ {
+  "nom": "corps_renard_tabouret",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nu_renard.png"
+  ],
+  "prompt": "A tailor's display costume with no head, no neck, no arms and no hands, exactly like the reference image: dark brown pinstripe three-piece suit without sleeves, white shirt collar, orange tie, white pocket square, gold watch chain, long trousers and brown leather shoes. The costume is now posed sitting on a tall narrow plain bright green box as high as a bar stool, seen from the front in slight three-quarter view, torso upright, one leg bent with the foot resting halfway up the box, the other leg stretched down with the shoe on the ground, relaxed elegant attitude. Same hand-drawn cartoon style as the reference image, same clean dark outlines, same soft shading, same colors, same fabric. Full costume visible, plain pure white background, no shadow on the ground, no text.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1024,
+  "graine": 1
+ },
+ {
+  "nom": "meuble_tabouret",
+  "refs": [],
+  "prompt": "A tall round wooden bar stool with a round burgundy leather seat, three or four dark wooden legs and a round foot ring. Hand-drawn 2D cartoon style, clean dark outlines, soft shading, warm colors, one single object centered, seen from the front, plain pure white background, no shadow on the ground, no people, no text.",
+  "l": 512,
+  "h": 832,
+  "graine": 3
+ },
+ {
+  "nom": "haltere",
+  "refs": [],
+  "prompt": "A small gym dumbbell seen exactly from the side, horizontal, two round dark red weights and a shiny steel handle in the middle. Hand-drawn 2D cartoon style, clean dark outlines, soft shading, warm colors, one single object centered, seen from the front, plain pure white background, no shadow on the ground, no people, no text.",
+  "l": 640,
+  "h": 384,
+  "graine": 3
+ }
+]

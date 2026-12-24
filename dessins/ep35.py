@@ -40,10 +40,14 @@ def p_ecoute(t):
     c = C["ecoute"]; q = "s08b"; im, m, z = salon(t, c, C["quiz"] - c, "appuye"); n = mot(q, "maçon") - .1; o = mot(q, "miroir") - .1; to = mot(q, "toi") - .3
     r_appuye(im, m, z, t, c, [(c, "bas"), (n - .1, "paume"), (o - .1, "ouvre"), (to, "doigt")], k=q, yeux=lambda v: "camera" if v > to else "base", g=14)
     HB.tourne(im, avis("macon"), 285, 270, r(seg(t, n, n + .4)), -3 + TOUR(t, 1)); HB.tourne(im, avis("miroir"), 795, 270, r(seg(t, o, o + .4)), 3 + TOUR(t + 1, 1)); return im
+def portrait(qui):
+    """tête seule du maçon, ou miroir entier"""
+    if qui == "miroir": return mini_miroir(900)
+    c = tete_nb("macon", "ferme"); ys, xs = np.where(c[..., 3] > 20); return c[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
 @functools.lru_cache(4)
 def avis(qui):
     """petit portrait et son avis : le maçon dit non, le miroir dit oui"""
-    non = qui == "macon"; im, d, k = HB.toile(470, 420); d.rounded_rectangle([10 * k, 10 * k, 460 * k, 410 * k], 36 * k, fill=HB.CREME + (255,), outline=X.I, width=6 * k); c = HB.fini(im); p = X.reduit(portrait(qui), 262); y0, x0 = 28, (470 - p.shape[1]) // 2; z_ = c[y0:y0 + p.shape[0], x0:x0 + p.shape[1]]; z_[:] = z_ * (1 - p[..., 3:] / 255) + p; HB.tourne(c, HB.texte("NON !" if non else "OUI !", 118, (206, 44, 40) if non else (46, 125, 80), 9), 235, 340); return c
+    non = qui == "macon"; im, d, k = HB.toile(470, 420); d.rounded_rectangle([10 * k, 10 * k, 460 * k, 410 * k], 36 * k, fill=HB.CREME + (255,), outline=X.I, width=6 * k); c = HB.fini(im); p = X.reduit(portrait(qui), 262); y0, x0 = 28, (470 - p.shape[1]) // 2; z_ = c[y0:y0 + p.shape[0], x0:x0 + p.shape[1]]; z_[:] = z_ * (1 - p[..., 3:] / 255) + p; p = HB.texte("NON !" if non else "OUI !", 100, (206, 44, 40) if non else (46, 125, 80), 9); y0, x0 = max(0, 346 - p.shape[0] // 2), max(0, 235 - p.shape[1] // 2); p = p[:420 - y0, :470 - x0]; z_ = c[y0:y0 + p.shape[0], x0:x0 + p.shape[1]]; z_[:] = z_ * (1 - p[..., 3:] / 255) + p; return c
 def p_quiz(t):
     c = C["quiz"]
     def persos(im, m, z, t, c, q0, r0, kR):
@@ -95,7 +99,20 @@ def p_toi(t):
 # --------------------------------------------------------------- la fable : le roi et le miroir flatteur
 TRONE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_trone"), z, cx, cy, t, c, d, zoom)
 PONT = lambda z, cx, cy, t, c, d, zoom=.03, casse=False: vue_nb(decor_nb("nb_decor_pont_casse" if casse else "nb_decor_pont"), z, cx, cy, t, c, d, zoom)
-XM_, YM_, EM_ = 285, 1690, 1.02                                          # le miroir, à gauche
+import ep35_rig                                                          # réglages des personnages
+PIED_MI = (323, 1032); VERRE = (172, 330, 474, 742); OVALE = (323, 536, 186, 338)      # pied du miroir, partie du verre montrée au téléphone, ovale du verre
+ZM_ = {"b": [(228, 566), (412, 566), (412, 672), (228, 672)], "y": [(162, 412), (478, 412), (478, 528), (162, 528)]}
+@functools.lru_cache(None)
+def verre(bouche="base", yeux="base", vide=False):
+    """dessin du miroir (calque) avec la bouche et les yeux voulus ; vide : le visage n'est pas encore apparu"""
+    b = lire(f"{B1}/nb_miroir.png").copy(); r_ = b.astype(np.float32)
+    def pose(nom, a): v = accorde(b, lire(f"{B1}/nb_miroir_{nom}.png")); return r_ * (1 - a) + v * a
+    if vide: e = np.zeros(b.shape[:2], np.float32); cv2.ellipse(e, OVALE[:2], OVALE[2:], 0, 0, 360, 1., -1, cv2.LINE_AA); r_ = pose("vide", cv2.GaussianBlur(e, (0, 0), 1.5)[..., None])
+    else:
+        for nom, z in (("o" if bouche == "o" else "mi" if bouche == "mi" else None, "b"), ("yeux" if yeux == "yeux" else None, "y")):
+            if nom: r_ = pose(nom, cv2.GaussianBlur(polygone(b.shape[:2], ZM_[z]).astype(np.float32), (0, 0), 2.)[..., None])
+    return net_im(r_.clip(0, 255).astype(np.uint8))
+XM_, YM_, EM_ = 248, 1690, .88                                          # le miroir, à gauche
 def roi(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.98, **o): return jeu_nb(im, m, z, "roi", t, c, gauche, droite, x=x, y=y, e=e, **o)
 def macon(im, m, z, t, c, gauche=None, droite=None, x=280, y=1705, e=.98, **o): return jeu_nb(im, m, z, "macon", t, c, gauche, droite, x=x, y=y, e=e, **o)
 def etincelles(im, x, y, t, t0, n=7, R0=330, g=1, op=1.):
@@ -114,14 +131,14 @@ def p_trone(t):
     c = C["trone"]; q = "s03a"; mi = mot(q, "miroir") - .12; pa = mot(q, "miroir", 1) - .05; im, m, z = TRONE(1.04, 545, 950, t, PLAN2, 6.); u = seg(t, mi - .34, mi); dy = -1500 * (1 - u * u) if t < mi else -26 * abs(math.sin(9 * (t - mi))) * math.exp(-7 * (t - mi))
     if t > mi - .34: G = miroir(im, m, z, t, mi, dort=pa, muet=lambda v: ("mi", "o", "mi", "base")[int((v - pa) * 7) % 4] if pa < v < pa + 1.0 else "base", dy=dy)
     roi(im, m, z, t, c, [(c, "bas"), (mi - .6, "haut"), (mi + .25, "ouvre"), (pa + .2, "tend")], [(c, "hanche"), (mi + .25, "ouvre"), (pa + .1, "salut")], muet=lambda v: "o" if mi < v < mi + .6 or v > pa + .2 else "base", g=21)
-    if t > pa: etincelles(im, *m(XM_, YM_ - 560), t, pa, g=3)
+    if t > pa: etincelles(im, *m(XM_, YM_ - 480), t, pa, g=3)
     return im
 def p_solide(t):
     c = C["solide"]; q = "s04a"; im, m, z = TRONE(1.46, 690, 830, t, c, C["excellente"] - c, .04); miroir(im, m, z, t, c); roi(im, m, z, t, c, [(c, "ouvre"), (mot(q, "pont") - .3, "doigt"), (mot(q, "solide") - .2, "ouvre")], [(c, "hanche")], k=q, g=22, amp=1.2); return im
 def p_excellente(t):
     """« Quelle excellente question, Majesté ! »"""
-    c = C["excellente"]; q = "s05a"; ma = mot(q, "magnifique"); im, m, z = TRONE(1.62, 400, 860, t, c, C["jours"] - c, .05); miroir(im, m, z, t, c, k=q); roi(im, m, z, t, c, [(c, "ouvre"), (ma - .1, "haut")], [(c, "hanche")], muet=lambda v: "o" if v > ma else "base", g=23)
-    etincelles(im, *m(XM_, YM_ - 560), t, c, 9, 330 * z * .8, 5); pop(im, HB.texte("MAGNIFIQUE !", 150, (250, 250, 250), 13), t, ma - .05, 540, 250, -4 + TOUR(t)); return im
+    c = C["excellente"]; q = "s05a"; ma = mot(q, "magnifique"); im, m, z = TRONE(1.62, 372, 1090, t, c, C["jours"] - c, .05); miroir(im, m, z, t, c, k=q); roi(im, m, z, t, c, [(c, "ouvre"), (ma - .1, "haut")], [(c, "hanche")], muet=lambda v: "o" if v > ma else "base", g=23)
+    etincelles(im, *m(XM_, YM_ - 480), t, c, 9, 290 * z * .8, 5); pop(im, HB.texte("MAGNIFIQUE !", 170, (250, 250, 250), 14), t, ma - .05, 540, 300, -4 + TOUR(t)); return im
 JOURS = ("LUNDI", "MARDI", "MERCREDI", "JEUDI", "VENDREDI", "SAMEDI", "DIMANCHE")
 def p_jours(t):
     """« Il revient le lendemain, et tous les jours suivants. Et le miroir dit toujours oui. »"""
@@ -130,7 +147,7 @@ def p_jours(t):
     for i in range(7):
         d = OUIS[i] - .05; u = seg(t, d, d + .22); w = seg(t, OUIS[i + 1] - .05, OUIS[i + 1] + .45) if i < 6 else 0
         if u > 0 and w < 1: HB.tourne(im, X.feuillet(JOURS[i], 300), 560 + 560 * w, 300 - 260 * w * (1 - w) * 2 + 420 * w * w, r(u) if u < 1 else 1, -4 + 70 * w, 1 - w ** 3)
-    if t > OUIS[7] - .02: pop(im, HB.texte("TOUJOURS OUI", 160, (250, 250, 250), 13), t, OUIS[7], 540, 560, -4 + TOUR(t)); etincelles(im, *m(XM_, YM_ - 560), t, OUIS[7], g=6)
+    if t > OUIS[7] - .02: pop(im, HB.texte("TOUJOURS OUI", 160, (250, 250, 250), 13), t, OUIS[7], 540, 560, -4 + TOUR(t)); etincelles(im, *m(XM_, YM_ - 480), t, OUIS[7], g=6)
     return im
 def p_fendu(t):
     """« Majesté, votre pont est fendu. Il faut le réparer ! »"""
@@ -187,13 +204,13 @@ def eclabousse(im, m, z, u):
     if u > .25: HB.tourne(im, X.couronne(120), X_ + 10, Y_ - 26 * z * r(seg(u, .25, .7)) + 7 * math.sin(u * 5), z, 9 * math.sin(u * 4))
 def p_trempe(t):
     """« Miroir ! Tu m'avais dit qu'il était magnifique ! » « Quelle excellente remarque, Majesté ! »"""
-    c = C["trempe"]; q, q2 = "s12a", "s12b"; a_ = T[q2] - .12; im, m, z = TRONE(1.08, 550, 940, t, c, a_ - c, .05) if t < a_ else TRONE(1.62, 400, 860, t, a_, C["poche"] - a_, .05)
+    c = C["trempe"]; q, q2 = "s12a", "s12b"; a_ = T[q2] - .12; im, m, z = TRONE(1.08, 550, 940, t, c, a_ - c, .05) if t < a_ else TRONE(1.62, 372, 1090, t, a_, C["poche"] - a_, .05)
     miroir(im, m, z, t, c, k=q2 if t >= a_ else None); roi(im, m, z, t, c, [(c, "haut"), (T[q] + .05, "tend"), (mot(q, "magnifique") - .3, "ouvre"), (a_ + .3, "bas")], [(c, "ouvre"), (T[q] + .1, "hanche"), (mot(q, "magnifique") - .3, "ouvre"), (a_ + .3, "bas")], k=q if t < a_ else None, muet="o", g=31, amp=1.4)
     for i in range(12):
         v = (t - c + h01(41, i) * .8) % .8; x = 790 + 330 * (h01(42, i) - .5); y0 = 980 + 420 * h01(43, i); y = y0 + 560 * v * v
         if y < 1690: HB.tourne(im, X.goutte(40, (246, 246, 246)), *m(x, y), z * min(1, v * 6), 0)
     cv2.ellipse(im, tuple(int(v) for v in m(800, 1712)), (int(250 * z * ss(seg(t, c - .2, c + 2.5))) + 4, int(26 * z)), 0, 0, 360, (232,) * 3, -1, cv2.LINE_AA) if False else None
-    if t > a_: etincelles(im, *m(XM_, YM_ - 560), t, a_, 9, 330 * z * .8, 9)
+    if t > a_: etincelles(im, *m(XM_, YM_ - 480), t, a_, 9, 290 * z * .8, 9)
     return im
 
 # --------------------------------------------------------------- aujourd'hui
@@ -212,22 +229,22 @@ def p_poche(t):
     if s > 0:
         dx = 1100 * (1 - s); HB.tourne(im, HB.carte(900, 240, (("ÉTUDE 2026", 104, HB.ENCRE, 76), ("revue Science", 62, (90, 90, 90), 178)), (248, 248, 248)), 540 + dx, 300, 1, -2)
         for i in range(11): x, y = GR[i]; pop(im, X.robot(190, i % 4, True), t, on + .055 * i, x, y, TOUR(t + i, 3)) if t > on + .055 * i else None
-        n = int(np.clip((t - on) / .055 + 1, 0, 11)); pop(im, HB.texte(f"{n} IA", 210, (250, 250, 250), 15), t, on, 540, 1560, -3)
+        n = int(np.clip((t - on) / .055 + 1, 0, 11)); pop(im, HB.texte(f"{n} IA", 210, (250, 250, 250), 15), t, on, 540, 1300, -3)
     return im
-GR = [(x, y) for y, n in ((640, 4), (900, 3), (1160, 4)) for x in np.linspace(540 - 125 * (n - 1), 540 + 125 * (n - 1), n)]
+GR = [(x, y) for y, n in ((580, 4), (825, 3), (1070, 4)) for x in np.linspace(540 - 125 * (n - 1), 540 + 125 * (n - 1), n)]
 def ecran_miroir(im, x, y, l, b, e, t, c):
     if e < .7: return
-    w, h_ = int(b[2] - b[0]), int(b[3] - b[1]); v = np.full((h_, w, 3), 232, np.float32); f = visage_miroir(int(w * .96), ("mi", "o", "mi", "base")[int(t * 6) % 4], "yeux" if bat(t, c, c + 9, 61) == "yeux" else "base"); fh = min(h_, f.shape[0]); y0 = (h_ - fh) // 2; x0 = (w - f.shape[1]) // 2; v[y0:y0 + fh, x0:x0 + f.shape[1]] = f[:fh]
+    w, h_ = int(b[2] - b[0]), int(b[3] - b[1]); v = np.full((h_, w, 3), 232, np.float32); f = visage_miroir(w, ("mi", "o", "mi", "base")[int(t * 6) % 4], "yeux" if bat(t, c, c + 9, 61) == "yeux" else "base"); f = f[:, :w]; fh = min(h_, f.shape[0]); y0 = (h_ - fh) // 2; v = cv2.copyMakeBorder(f[:fh], y0, h_ - fh - y0, 0, w - f.shape[1], cv2.BORDER_REPLICATE); g0 = cv2.GaussianBlur(v, (0, 0), 14); a0 = np.ones((h_, 1, 1), np.float32); a0[y0:y0 + fh] = 0; a0 = cv2.GaussianBlur(a0[..., 0], (1, 31), 9)[..., None]; v = v * (1 - a0) + g0 * a0
     from ep34_formes import arrondi
     g_ = arrondi(w, h_, int(l * .105)); HB.tourne(im, np.dstack([v * g_[..., None], g_ * 255]).astype(np.float32), x, y, e, TOUR(t, 1.2))
 def p_barres(t):
     """« Elles donnent raison aux gens presque 50 % plus souvent que d'autres humains. »"""
     c = C["barres"]; q = "s13b"; im = rayons(t, 16, 220, 174); h_ = mot(q, "Elles") + .15; a_ = mot(q, "50") - .3 if any("50" in w for w, *_ in MOTS[q]) else mot(q, "presque"); hu = mot(q, "humains") - .5; pop(im, HB.carte(960, 150, (("« TU AS RAISON »", 92, HB.ENCRE, 74),), (248, 248, 248)), t, c + .05, 540, 300, -1.5)
-    B0 = 1420; H1, H2 = 520, 520 * 1.49; e1, e2 = ss(seg(t, h_, h_ + .5)), ss(seg(t, a_ - .1, a_ + .7)); cv2.line(im, (110, B0), (970, B0), (16, 16, 16), 10, cv2.LINE_AA)
+    B0 = 1275; H1, H2 = 440, 440 * 1.49; e1, e2 = ss(seg(t, h_, h_ + .5)), ss(seg(t, a_ - .1, a_ + .7)); cv2.line(im, (110, B0), (970, B0), (16, 16, 16), 10, cv2.LINE_AA)
     for x, hh, col, nom in ((320, H1 * e1, (206, 206, 206), "HUMAINS"), (760, H1 * e1 + (H2 - H1) * e2, (250, 250, 250), "IA")):
         if e1 > 0: b_ = X.barre(hh, 280, col); HB.tourne(im, b_, x, B0 - b_.shape[0] / 2 + 6, 1); HB.tourne(im, HB.texte(nom, 96, (250, 250, 250), 11), x, B0 + 80, 1)
     if e1 > 0: HB.tourne(im, X.robot(170, 0, True), 760, B0 - (H1 * e1 + (H2 - H1) * e2) - 96, r(e1) if e1 < 1 else 1, TOUR(t, 3)); HB.tourne(im, X.bonhomme(190), 320, B0 - H1 * e1 - 100, r(e1) if e1 < 1 else 1, TOUR(t + 1, 2))
-    pop(im, HB.texte("+ 49 %", 170, (250, 250, 250), 15), t, a_ + .35, 760, B0 - 330, -5 + TOUR(t)); return im
+    pop(im, HB.texte("+ 49 %", 170, (250, 250, 250), 15), t, a_ + .35, 760, B0 - 300, -5 + TOUR(t)); return im
 def p_excuse(t):
     """« les gens sont plus sûrs d'avoir raison… et moins prêts à s'excuser. » : dos à dos"""
     c = C["excuse"]; q = "s14a"; im = rayons(t, 16, 218, 172); m = lambda x, y: (x, y); su = mot(q, "sûrs") - .15; mo = mot(q, "moins") - .15; ex = mot(q, "excuser")
