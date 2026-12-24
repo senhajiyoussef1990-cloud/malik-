@@ -1,0 +1,35 @@
+name: Fabriquer une vidéo de bruit blanc
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: Vidéo à fabriquer
+        type: choice
+        options: [lune-bebe, brun-adulte, pluie-adulte, cocon-bebe, vagues-adulte, ventilateur, rose-nuit, blanc-focus]
+      duree:
+        description: Durée (8h, 10h, 30m…, 11h maximum)
+        default: 8h
+permissions:
+  contents: read
+jobs:
+  fabriquer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-inter fonts-dejavu
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q numpy pillow
+      - env:
+          VIDEO: ${{ inputs.video }}
+          DUREE: ${{ inputs.duree }}
+        run: /tmp/v/bin/python bruits/fabriquer.py "$VIDEO" --duree "$DUREE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.video }}
+          path: sortie/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 5
