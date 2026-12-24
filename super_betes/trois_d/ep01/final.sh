@@ -1,5 +1,4 @@
 set -e; cd /tmp/claude-0/s/010040596427/scratchpad/b3d/ep1
-while pgrep -f "retouche.sh|vertical_3d.py (josiane|bernard|jeanclaude)" >/dev/null; do sleep 5; done
 for x in ouverture fin; do [ -f films/Ep01_${x}_3D_v2.mp4 ] && mv films/Ep01_${x}_3D_v2.mp4 films/Ep01_${x}_3D.mp4; done; echo RETOUCHES_POSEES
 if [ ! -f films/fiches/Ep01_n2_Gerard_3D.mp4 ]; then ../v/bin/python fiches.py films/Ep01_n2_Gerard_3D.mp4 gerard films/fiches/Ep01_n2_Gerard_3D.mp4; fi; echo GERARD_FICHES
 ../v/bin/python publie_3d.py

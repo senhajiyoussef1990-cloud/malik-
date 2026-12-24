@@ -8,7 +8,7 @@ Un primate qui lèche son coude pour mordre, un oiseau aux plumes toxiques, un o
 
 Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les plus forts) de la planète. Abonne-toi pour ne rater aucun épisode !
 
-▶️ Épisode 1 · Les Immortels : https://youtu.be/whgYGUA4m9s
+▶️ Épisode 1 · Les Immortels : [lien de l’épisode 1]
 
 ⏱️ Chapitres
 0:00 Le centre antipoison
