@@ -118,8 +118,8 @@ cl = ce + (P0 - ce) * .62 - la * sg * 2.4 + V3(0, 0, 2.6); lampe(tuple(cl), tupl
 camera(PC, SAI['voile']); studio.co.data.clip_start = .02
 for u, v, d_, n_, R_, t_ in PC.get('dev', ()): devant(u, v, d_, n_, R_, t_, FO[:2] + RA[:3], rq, PC['f'])
 # ================================================================ la grenouille
-M_GR = matiere_attr('peau_g', .40, Subsurface_Weight=.20, Subsurface_Radius=(.05, .028, .014), Subsurface_Scale=.10, Coat_Weight=.20 if not GEL else .10, Coat_Roughness=.24); realiste(M_GR, 6, 30, 88, .20, .50, rug=.42)
-M_GL = matiere_attr('lisse_g', .36, Subsurface_Weight=.20, Subsurface_Radius=(.05, .03, .015), Subsurface_Scale=.08, Coat_Weight=.20, Coat_Roughness=.2); realiste(M_GL, 14, 60, 150, .16, .22, rug=.38)
+M_GR = matiere_attr('peau_g', .40, Subsurface_Weight=.20, Subsurface_Radius=(.05, .028, .014), Subsurface_Scale=.10, Coat_Weight=.20 if not GEL else .10, Coat_Roughness=.24); realiste(M_GR, 6, 30, 125, .20, .27, rug=.40)
+M_GL = matiere_attr('lisse_g', .36, Subsurface_Weight=.20, Subsurface_Radius=(.05, .03, .015), Subsurface_Scale=.08, Coat_Weight=.20, Coat_Roughness=.2); realiste(M_GL, 14, 60, 170, .16, .15, rug=.38)
 for m_ in (M_GR, M_GL):
     for nd in m_.node_tree.nodes:
         if nd.type == 'BUMP': nd.inputs['Distance'].default_value = .0042
@@ -303,7 +303,7 @@ def pousse(k):   # k de 0 à 1 : les cristaux grandissent, chacun à son heure
 EAU = None
 if MARE:
     M_EA = matiere('eau', (.010, .011, .007), .035, Specular_IOR_Level=.75, IOR=1.33); grain(M_EA, 7, .10); n = 230; gx = np.linspace(-.6, 4.0, n); gy = np.linspace(-1.0, 3.0, 170); X, Y = np.meshgrid(gx, gy, indexing='ij'); EV = np.c_[X.ravel(), Y.ravel(), np.full(X.size, Z_EAU)]; EAU = maille_np('eau', EV, np.array([(i * 170 + j, (i + 1) * 170 + j, (i + 1) * 170 + j + 1, i * 170 + j + 1) for i in range(n - 1) for j in range(169)]), M_EA, None); MA = (.52, .52)
-    def onde(t, F): d = np.hypot(EV[:, 0] - MA[0], EV[:, 1] - MA[1]); z = .0012 * np.sin(9 * EV[:, 0] + 1.3 * 2 * math.pi * t / 3) + .0010 * np.sin(13 * EV[:, 1] - 4 * EV[:, 0] + 2 * 2 * math.pi * t / 3); return EV + np.c_[0 * d, 0 * d, z + sum(.0050 * np.sin(38 * (d - .42 * (t - a))) * np.exp(-((d - .42 * (t - a)) / .10) ** 2) * math.exp(-1.1 * (t - a)) * (t > a) for a in F)]
+    def onde(t, F): d = np.hypot(EV[:, 0] - MA[0], EV[:, 1] - MA[1]); z = .0011 * np.sin(9 * EV[:, 0]) + .0009 * np.sin(13 * EV[:, 1] - 4 * EV[:, 0]); return EV + np.c_[0 * d, 0 * d, z + lisse(.40, .24, d) * sum(.0050 * np.sin(38 * (d - .42 * (t - a))) * np.exp(-((d - .42 * (t - a)) / .10) ** 2) * math.exp(-1.1 * (t - a)) * (t > a) for a in F)]
 OIES = []
 if PLAN == 's_ciel':
     M_OI = matiere('oie', (.020, .017, .015), .9)
@@ -317,29 +317,29 @@ if PLAN == 's_ciel':
     for i in range(13):
         r = (i + 1) // 2; c = 1 if i % 2 else -1; e = vide('oie'); bosse('co', (.12, .42, .11), M_OI, e, (0, 0, 0)); bosse('cou', (.045, .30, .045), M_OI, e, (0, -.62, .02)); bosse('te', (.055, .10, .05), M_OI, e, (0, -.92, .03)); bosse('qu', (.09, .16, .03), M_OI, e, (0, .48, .0)); A = [peau('ai', *aile_o(k), T1((.03, .03, .03), 10), e, M_OI) for k in (-1, 1)]; [a.modifiers.new('s', 'SOLIDIFY').__setattr__('thickness', .02) for a in A]; OIES.append((e, A, V3(c * r * 1.5 + .08 * rg.normal(), r * .80 + .10 * rg.normal(), .1 * rg.normal()), rg.random() * 1.2))
 TOMB = []
-if PLAN in ('s_large', 's_marche'):
+if 0:   # feuilles qui tombent : trop coûteuses (toute l'image à recalculer)
     for i in range(5 if PLAN == 's_large' else 3): o = inst(FS[(4, 1, 7, 9, 3)[i]], (0, 0, 0), (0, 0, 0), .40 + .10 * rg.random()); o.data = o.data; TOMB.append((o, ((-.75, .9), (.65, .55), (1.1, 1.6), (-1.35, 1.9), (.1, 2.3))[i], (-.3, .5, 1.3, 2.0, 1.0)[i], rg.random(3) * 6.28))
 def tombent(t):
     for o, (x, y), t0, g in TOMB:   # chute en feuille morte, puis immobile au sol
         zg = zs(x, y) + .075; h = 1.9 - .62 * (t - t0); w = 2.6 * (t - t0) + g[0]; k = lisse(zg, zg + .35, h); o.location = (x + .16 * math.sin(w) * k, y + .10 * math.sin(w * .8 + 1) * k, max(zg, h)); o.rotation_euler = (.65 * math.cos(w) * k + .12, .55 * math.cos(w * .8 + 1) * k, g[2] + .8 * min(t - t0, 3.))
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT and o not in FEU3 and o.name.split('.')[0] not in ('givre',)]
 # ================================================================ jeu
-def assise(t, G=None, lace=0., clig=0., te=(0, 0), dz=0., **k): (G or G_).pose(t, (0, .008 * math.sin(.9 * t), .335 + dz + .004 * math.sin(2 * math.pi * 1.15 * t)), .42, te=(.20 + te[0], te[1]), gorge=soupir(t), clig=clig, **k)
+def assise(t, G=None, lace=0., clig=0., te=(0, 0), dz=0., **k): (G or G_).pose(t, (0, 0, .335), .42, te=(.20 + te[0], te[1]), gorge=soupir(t), clig=clig, **k)
 def _s_saut(t): saut(G_, t, .80)
 def _s_large(t): k = E(t, (1.5, 0), (1.75, 1)); G_.r.rotation_euler = (0, 0, .35); assise(t, clig=cli(t, .8, 2.6), te=(-.05 * k, .22 * k)); tombent(t)
 def _s_face(t): assise(t, clig=cli(t, 1.0, 1.32, 2.9), te=(-.02 + .03 * math.sin(.8 * t), .10 * E(t, (1.9, 0), (2.1, 1), (3.0, 1), (3.3, 0))))
 def _s_masque(t): assise(t, clig=E(t, (1.55, 0), (1.64, 1), (1.72, 1), (1.90, 0)) + E(t, (3.0, 0), (3.08, 1), (3.13, 1), (3.3, 0)), te=(.02 * math.sin(.9 * t), 0))
-def _s_profil(t): k = E(t, (1.2, 0), (1.45, 1), (2.8, 1), (3.1, 0)); assise(t, clig=cli(t, .7, 2.3), te=(-.10 * k, 0), dz=.02 * k)
+def _s_profil(t): k = E(t, (1.2, 0), (1.45, 1), (2.8, 1), (3.1, 0)); assise(t, clig=cli(t, .7, 2.3), te=(-.10 * k, 0), dz=0)
 def _s_marche(t): marche(G_, t, .42, dep=.75, clig=cli(t, 1.2, 3.0)); tombent(t)
 def _s_abri(t):   # elle recule en se dandinant sous les feuilles, puis se tasse
     T_ = 2.7; A, B = Prise(), Prise(); marche(A, min(t, T_), -.26, z=.235, tang=.15, T=.90, dep=-.70, te=(.10, 0), clig=max(cli(t, 1.4), cli(t, 3.6))); tapie(B, t, 1., gorge=.6 * soupir(t), clig=max(cli(t, 1.4), cli(t, 3.6))); fond(G_, A, B, lisse(T_ - .25, T_ + .35, t))
-def _s_gele_a(t): k = E(t, (.0, .72), (1.0, 1.)); f = E(t, (0, 1), (2.4, .2)); tapie(G_, t, k, gorge=soupir(t, 1.5) * f, flanc=f, clig=E(t, (.5, 0), (.9, .55), (1.15, .42), (1.8, 1)))
+def _s_gele_a(t): k = 1.; f = E(t, (0, 1), (2.4, .2)); tapie(G_, t, k, te=-.12 * (1 - E(t, (.3, 0), (1.5, 1))), gorge=soupir(t, 1.5) * f, flanc=f, clig=E(t, (.5, 0), (.9, .55), (1.15, .42), (1.8, 1)))
 def _s_froid(t): tapie(G_, t, 1., gorge=.7 * soupir(t, 1.6), flanc=1.3, clig=.30 + .70 * E(t, (1.1, 0), (1.3, 1), (1.45, 1), (1.75, 0)))   # le foie travaille : elle respire, paupières lourdes
 def _gel(t): tapie(G_, 0, 1., flanc=0., clig=1.); GSUR or LEG or (bpy.context.view_layer.update(), givre_sur(G_))
 def _s_givre(t): _gel(t); pousse(.06 + .94 * lisse(0, 3.8, t))
 _s_gele_g = _s_gface = _s_gdessus = _s_goeil = _s_glarge = _s_degel_g = _gel
 def _s_degel_p(t):   # le flanc bat, puis la gorge, puis les yeux s'ouvrent, elle redresse la tête
-    f = E(t, (1.05, 0), (1.6, 1.8), (3.6, 1.3)); g = E(t, (4.1, 0), (4.8, 1)); o = 1 - E(t, (5.3, 0), (5.65, .7), (5.9, .5), (6.15, 1)); h = E(t, (6.0, 0), (6.7, 1)); tapie(G_, t, 1 - .10 * h, flanc=f, gorge=max(g * soupir(t, 1.8), .42 * min(f, 1) * (1 - g) * max(0, math.sin(2 * math.pi * 1.15 * t)) ** 2), clig=max(o, cli(t, 6.55, 7.0)), te=-.12 * h)
+    f = E(t, (1.05, 0), (1.6, 1.8), (3.6, 1.3)); g = E(t, (4.1, 0), (4.8, 1)); o = 1 - E(t, (5.3, 0), (5.65, .7), (5.9, .5), (6.15, 1)); h = E(t, (6.0, 0), (6.7, 1)); tapie(G_, t, 1, flanc=f, gorge=max(g * soupir(t, 1.8), .42 * min(f, 1) * (1 - g) * max(0, math.sin(2 * math.pi * 1.15 * t)) ** 2), clig=max(o, cli(t, 6.55, 7.0)), te=-.12 * h)
 def _s_saute(t): G_.r.rotation_euler = (0, 0, -.10); saut(G_, t, .45, Tp=.22, Tf=.62)
 CH = (.35, .62, 1.55, 1.82)
 def _s_mare(t):
@@ -352,5 +352,19 @@ def _s_ciel(t):
     for e, A, d, g in OIES:
         w = 2 * math.pi * 1.9 * t + g; b = V3(3.6 - 1.55 * t, 8.6, 12.5); u = nrm(V3(-1, .25, 0)); v_ = V3(-u[1], u[0], 0); e.location = b - u * d[1] + v_ * d[0] + V3(0, 0, d[2] + .05 * math.sin(w)); e.rotation_euler = (0, 0, math.atan2(u[1], u[0]) + math.pi / 2)
         for a, c in zip(A, (-1, 1)): a.rotation_euler = (.10 * math.cos(w), -c * (.12 + .55 * math.sin(w)), 0)
-def pose(t): globals()['_' + PLAN](t)
-if __name__ == '__main__': rendu(pose, ACTEURS)
+# plans posés : l'animal est dans le décor, on ne recalcule que ce qui bouge (tête, gorge, flanc, ronds dans l'eau)
+FIXE = {'s_face': .20, 's_masque': .12, 's_profil': .30, 's_fin': .20, 's_froid': -.05, 's_gele_a': .0, 's_degel_p': -.05, 's_givre': .0, 's_mare': .10, 's_gele_g': None, 's_gface': None, 's_degel_g': None, 's_gdessus': None, 's_glarge': None, 's_goeil': None}
+ZO = None
+if PLAN in FIXE:
+    lim = FIXE[PLAN]; q_ = lambda G: np.flatnonzero(G.V0[:, 1] < (lim if lim is not None else -.60))[::7]; ZO = maille('zone', np.zeros((900, 3)) + .01 * np.arange(900)[:, None], [], M_GR)
+    def suit():   # sommets sans face : ne se voient pas, donnent seulement la zone à recalculer
+        bpy.context.view_layer.update(); P = []
+        for G in [G_] + ([G2] if G2 else []):
+            n = len(G.V0); V = np.empty(n * 3, np.float32); G.B.data.vertices.foreach_get('co', V); M = np.array(G.b.matrix_world); I = q_(G) if G is G_ else np.arange(0, n, 9); W = V.reshape(-1, 3)[I] @ M[:3, :3].T + M[:3, 3]; W = np.concatenate([W + d for d in (A3(0, 0, .015), A3(0, 0, -.012), A3(.015, 0, 0), A3(-.015, 0, 0))]); P.append(W)
+        if MARE: a = np.linspace(0, 6.28, 40); P.append(np.c_[MA[0] + .40 * np.cos(a), MA[1] + .40 * np.sin(a), np.full(40, Z_EAU)])
+        P = np.concatenate(P); P = P[np.linspace(0, len(P) - 1, 900).astype(int)] if len(P) > 900 and not MARE else np.concatenate([P[np.linspace(0, len(P) - 41, 860).astype(int)], P[-40:]]) if MARE else np.resize(P, (900, 3)); ZO.data.vertices.foreach_set('co', P.ravel().astype(np.float32)); ZO.data.update()
+def pose(t): globals()['_' + PLAN](t); ZO and suit()
+if __name__ == '__main__':
+    if ZO:
+        import inspect; src = inspect.getsource(studio.rendu).replace('W = np.concatenate([W, g])', 'W = W'); exec(src, studio.__dict__); studio.rendu(pose, [ZO], marge=.015)
+    else: rendu(pose, ACTEURS)
