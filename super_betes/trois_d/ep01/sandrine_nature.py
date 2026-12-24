@@ -338,6 +338,7 @@ if 0:   # feuilles qui tombent : trop coûteuses (toute l'image à recalculer)
 def tombent(t):
     for o, (x, y), t0, g in TOMB:   # chute en feuille morte, puis immobile au sol
         zg = zs(x, y) + .075; h = 1.9 - .62 * (t - t0); w = 2.6 * (t - t0) + g[0]; k = lisse(zg, zg + .35, h); o.location = (x + .16 * math.sin(w) * k, y + .10 * math.sin(w * .8 + 1) * k, max(zg, h)); o.rotation_euler = (.65 * math.cos(w) * k + .12, .55 * math.cos(w * .8 + 1) * k, g[2] + .8 * min(t - t0, 3.))
+if not GEL and not any(m.o for m in G_.J.values()): assise(0) if 'assise' in globals() else G_.pose(0.)   # les pattes naissent à la première pose : elles doivent exister avant la liste des acteurs
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT and o not in FEU3 and o.name.split('.')[0] not in ('givre',)]
 # ================================================================ jeu
 def assise(t, G=None, lace=0., clig=0., te=(0, 0), dz=0., **k): (G or G_).pose(t, (0, 0, .335), .42, te=(.20 + te[0], te[1]), gorge=soupir(t), clig=clig, **k)
