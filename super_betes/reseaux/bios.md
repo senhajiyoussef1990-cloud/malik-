@@ -3,7 +3,7 @@
 ## Visuels
 | Fichier | Usage |
 |---|---|
-| `3d/profil_*.png` (1024×1024) | Photo de profil partout : renard, Kévin, Mireille ou Gilbert (au choix) |
+| `3d/photo_profil_panda.png` (2048×2048) | Photo de profil partout : le panda surpris, avec le nom de la chaîne |
 | `3d/banniere_youtube_3D.jpg` (2560×1440) | Bannière YouTube |
 | `3d/couverture_facebook_3D.png` (1640×624) | Couverture Facebook |
 
