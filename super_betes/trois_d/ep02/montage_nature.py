@@ -66,6 +66,7 @@ for ns in SEULS:
         t = (i0 + i) / FPS; k = i / max(1, n - 1); a, su = num(i), num(i + 1); q = k * (len(PL) - 1); j = min(int(q), len(PL) - 1); f = lis(.15, .85, q - j); im = PL[j].image(a, su, t)
         if f > 0 and j + 1 < len(PL): im = im * (1 - f) + PL[j + 1].image(a, su, t) * f
         h, w = PL[0].h, PL[0].w; ke = k * k * (3 - 2 * k) * .5 + k * .5; c = [u * (1 - ke) + v * ke for u, v in zip(c0, c1)]; c = (min(max(c[0], c[2] / 2 + .005), .995 - c[2] / 2), min(max(c[1], c[2] / 2 + .005), .995 - c[2] / 2), c[2]); ec = W / (c[2] * w); A = cv2.getRotationMatrix2D((c[0] * w, c[1] * h), sr[i], ec); A[0, 2] += W / 2 - c[0] * w + sx[i]; A[1, 2] += H_ / 2 - c[1] * h + sy[i]; im = cv2.warpAffine(im, A, (W, H_), flags=cv2.INTER_AREA if ec < .9 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        if hasattr(D_, 'effet'): im = D_.effet(im, PL[0].p, t)   # effet propre à un plan (air brûlant…)
         im = im + (im - cv2.GaussianBlur(im, (0, 0), 1.2)) * (.45 if ec > 1.2 else .22)
         if not any(x in ('n_route', 'n_nez', 'n_routeg', 'n_mortn') or x in getattr(D_, 'SANS_POUSSIERE', ()) for x in [p.p for p in PL]):   # poussière et pollen dans la lumière
             cal = np.zeros((H_ // 2, W // 2), np.float32)
