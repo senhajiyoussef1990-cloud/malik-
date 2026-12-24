@@ -3,7 +3,7 @@
 ## Visuels
 | Fichier | Usage |
 |---|---|
-| `3d/photo_profil_3D.png` (1024×1024) | Photo de profil partout : le suricate |
+| `3d/profil_*.png` (1024×1024) | Photo de profil partout : renard, Kévin, Mireille ou Gilbert (au choix) |
 | `3d/banniere_youtube_3D.jpg` (2560×1440) | Bannière YouTube |
 | `3d/couverture_facebook_3D.png` (1640×624) | Couverture Facebook |
 
