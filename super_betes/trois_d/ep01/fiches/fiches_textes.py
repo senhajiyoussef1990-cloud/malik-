@@ -12,4 +12,7 @@ FICHES = dict(
  gerard=[(7.12, 9.98, 40, 40, 'fiche', 'Gérard', 'Tardigrade', [('TAILLE', '0,5 mm environ'), ('VIT', '2 ans, hors pause'), ('MANGE', 'plantes, bactéries')]),
          (21.15, 23.95, 40, 40, 'info', S, 'On connaît environ 1 300 espèces de tardigrades.'),
          (84.95, 88.05, 30, 20, 'fenetre', '−272 °C', 'Le froid le plus extrême', 'schema:froid'),
-         (91.25, 94.55, 30, 20, 'fenetre', '150 °C', 'Pendant quelques minutes', 'schema:chaud')])
+         (91.25, 94.55, 30, 20, 'fenetre', '150 °C', 'Pendant quelques minutes', 'schema:chaud')],
+ bernard=[(12.6, 15.85, 40, 40, 'fiche', 'Bernard', 'Heterocephalus glaber', [('POIDS', '30 à 80 g'), ('VIT', 'plus de 30 ans'), ('MANGE', 'racines, tubercules')]),
+          (35.0, 39.35, 1370, 90, 'fenetre', 'QUI VIT LE PLUS LONGTEMPS ?', 'Presque la même taille', 'schema:ages'),
+          (77.0, 81.3, 40, 40, 'info', S, 'Une seule femelle, la reine, fait tous les petits.')])
