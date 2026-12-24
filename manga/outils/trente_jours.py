@@ -530,7 +530,7 @@ def ep23():
     G('p06', 'rue', 'LUCAS', 'triste', 'calme', "Mon grand frère. À la maison, c'est moi son punching-ball. Depuis toujours.", '[quiet, ashamed]'),
     G('p07', 'rue', 'LUCAS', 'honte', 'calme', "Alors au lycée, c'est moi qui… Ouais. Je sais.", '[ashamed, barely audible]'),
     G('p08', 'rue', 'NOAH', 'sombre', 'calme', "Lucas cognait parce qu'on le cognait. Il passait la douleur au suivant. Comme un colis.", '[inner voice, understanding]', True),
-    PSY('p09', 23, "LE BOUC ÉMISSAIRE", ["Quand on souffre sans pouvoir se défendre, on reporte sa colère sur plus faible.", "Le harceleur est souvent… quelqu'un qui est harcelé ailleurs.", "Ça n'excuse rien, mais ça montre où aider. Harcèlement : 3020. En ligne : 3018."],
+    PSY('p09', 23, "LE BOUC ÉMISSAIRE", ["Quand on souffre sans pouvoir se défendre, on reporte sa colère sur plus faible.", "Le harceleur est souvent… quelqu'un qui est harcelé ailleurs.", "Ça n'excuse rien, mais ça montre où aider. Harcèlement : 3018, gratuit et anonyme."],
         "Ça s'appelle le bouc émissaire. Celui qui souffre sans pouvoir se défendre reporte sa colère sur plus faible. Ça n'excuse rien. Mais ça explique. Et ça montre où il faut aider.", symbole='→'),
     G('p10', 'rue', 'NOAH', 'sourireTriste', 'calme', "Ça ne t'excuse pas. Mais ça explique. Et il y a des gens à qui en parler. Morel, pour commencer.", '[gentle, firm]'),
     G('p11', 'rue', 'LUCAS', 'sceptique', 'calme', "Pourquoi tu m'aides, toi ? Je t'ai traité de fou devant tout le monde.", '[suspicious, softer]', cadrage='contre'),
