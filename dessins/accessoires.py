@@ -176,3 +176,24 @@ def _ecran_banque(l, h):
     """écran d'appel « MA BANQUE » en noir et blanc, aux coins arrondis"""
     im, d, k = HB.toile(l, h); u = l / 100; d.rounded_rectangle([0, 0, l * k, h * k], int(l * .105 * k), fill=(52, 52, 52, 255)); d.polygon([(a * u * k, b * u * k) for a, b in ((50, 24), (76, 40), (24, 40))], fill=(245,) * 3 + (255,)); [d.rectangle([x * u * k, 44 * u * k, (x + 7) * u * k, 62 * u * k], fill=(245,) * 3 + (255,)) for x in (29, 46.5, 64)]; d.rectangle([24 * u * k, 65 * u * k, 76 * u * k, 70 * u * k], fill=(245,) * 3 + (255,))
     _txt(d, k, l / 2, 88 * u, "MA", 21 * u, (250, 250, 250)); _txt(d, k, l / 2, 111 * u, "BANQUE", 25 * u, (250, 250, 250)); d.ellipse([12 * u * k, 146 * u * k, 40 * u * k, 174 * u * k], fill=(120,) * 3 + (255,), outline=(250,) * 3 + (255,), width=int(2 * u * k)); d.ellipse([60 * u * k, 146 * u * k, 88 * u * k, 174 * u * k], fill=(235,) * 3 + (255,), outline=(250,) * 3 + (255,), width=int(2 * u * k)); return HB.fini(im)
+# --------------------------------------------------------------- épisode 40 : la montre qui note le sommeil
+@functools.lru_cache(64)
+def montre(n, l=420, nb=False, sous="SOMMEIL", sur="/ 100"):
+    """montre connectée vue de face, avec sa note"""
+    im, d, k = toile(l + 20, int(l * 1.9)); cx, cy = l / 2 + 10, l * .95; b = (70, 70, 70) if nb else (38, 42, 66); r_ = lambda x0, y0, x1, y1, q, c, e=6: d.rounded_rectangle([x0 * k, y0 * k, x1 * k, y1 * k], q * k, fill=tuple(c) + (255,), outline=I, width=int(e * k))
+    r_(cx - l * .27, 8, cx + l * .27, l * 1.9 - 10, l * .07, (120,) * 3 if nb else (206, 96, 40)); r_(cx + l * .45, cy - l * .10, cx + l * .5, cy + l * .06, l * .02, (160,) * 3); r_(cx - l * .47, cy - l * .52, cx + l * .47, cy + l * .52, l * .20, (208,) * 3); r_(cx - l * .41, cy - l * .46, cx + l * .41, cy + l * .46, l * .16, b, 4)
+    c = (250,) * 3 if nb else ((232, 74, 60) if n < 60 else (70, 190, 110)); R_ = l * .33; bx = [(cx - R_) * k, (cy - R_) * k, (cx + R_) * k, (cy + R_) * k]; w = int(l * .052 * k); d.arc(bx, 0, 360, fill=((120,) * 3 if nb else (80, 86, 120)) + (255,), width=w); d.arc(bx, -90, -90 + 3.6 * n, fill=c + (255,), width=w)
+    _txt(d, k, cx, cy - l * .155, sous, l * .072, (220, 224, 240)); _txt(d, k, cx, cy + l * .01, str(n), l * .24, (255, 255, 255)); _txt(d, k, cx, cy + l * .175, sur, l * .08, (220, 224, 240)); return fini(im)
+@functools.lru_cache(16)
+def fiche_note(note, l=520, titre="NUIT N° 1", coul=ENCRE):
+    """page du carnet de l'inspecteur : une note sur dix"""
+    h = int(l * .82); im, d, k = toile(l + 20, h + 20); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, (h + 10) * k], 16 * k, fill=(248, 248, 246, 255), outline=I, width=6 * k); [d.line([(34 * k, y * k), ((l - 14) * k, y * k)], fill=(206, 206, 206, 255), width=3 * k) for y in range(int(h * .36), h, int(h * .13))]
+    _txt(d, k, l / 2 + 10, h * .19, titre, l * .115, (90, 90, 90)); _txt(d, k, l / 2 + 10, h * .62, note, l * .34, coul); return fini(im)
+@functools.lru_cache(16)
+def note_musique(h=110, coul=(250, 250, 250), double=False):
+    im, d, k = toile(int(h * (1.25 if double else .8)), h + 16); e = h * .07; P = [(h * .22, h * .82)] + ([(h * .82, h * .74)] if double else [])
+    for cz, w in ((I, e), (tuple(coul) + (255,), 0)):
+        for x, y in P: d.ellipse([(x - h * .17 - w) * k, (y - h * .12 - w) * k, (x + h * .17 + w) * k, (y + h * .12 + w) * k], fill=cz); d.line([((x + h * .13) * k, y * k), ((x + h * .13) * k, (y - h * .62) * k)], fill=cz, width=int((h * .07 + 2 * w) * k))
+        if double: d.line([((P[0][0] + h * .13) * k, (P[0][1] - h * .60) * k), ((P[1][0] + h * .13) * k, (P[1][1] - h * .60) * k)], fill=cz, width=int((h * .13 + 2 * w) * k))
+        else: d.line([((P[0][0] + h * .13) * k, (P[0][1] - h * .60) * k), ((P[0][0] + h * .38) * k, (P[0][1] - h * .38) * k)], fill=cz, width=int((h * .10 + 2 * w) * k))
+    return fini(im)
