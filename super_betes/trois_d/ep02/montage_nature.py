@@ -21,6 +21,12 @@ def ciel_soir(im, y0=0, H=1080):   # trouées de ciel gris-bleu en haut de l'ima
     y = (y0 + np.arange(im.shape[0], dtype=np.float32))[:, None] / H; k = np.clip((im[..., 0] / (im[..., 2] + 1) - .64) / .12, 0, 1) * np.clip((im.max(2) - 60) / 30, 0, 1) * np.clip((.40 - y) / .06, 0, 1)
     if k.max() < .05: return im
     k = cv2.GaussianBlur(cv2.dilate(k.astype(np.float32), np.ones((5, 5))), (0, 0), 1.2)[..., None]; l = im.mean(2, keepdims=True); return im * (1 - k) + np.array([92, 138, 178], np.float32) * (.45 + .55 * l / 103) * k
+if getattr(D_, 'EAU', 0): YE, XE = np.mgrid[0:270, 0:480].astype(np.float32) / 270; TRB_ = getattr(D_, 'TROUBLE', ())
+def eau_vive(im, t, trouble=0.):   # sous l'eau (EAU = 1 dans le plan) : rais de lumière qui dérivent, reflets des vagues qui dansent sur le fond et sur l'animal
+    x = XE + .42 * YE; r = np.sin(3.1 * x + .21 * t) * np.sin(7.3 * x - .33 * t + 1) + .6 * np.sin(13.7 * x + .52 * t) * np.sin(5.1 * x + .17 * t + 2); r = np.clip(r, 0, 1.2) ** 1.5 * np.clip(1.05 - YE, 0, 1) ** 1.3
+    u, v = XE * 1.0 + .06 * np.sin(5 * YE + .9 * t), YE * 2.1 + .06 * np.sin(6 * XE - .8 * t); q = np.sin(9 * u + .9 * t) + np.sin(7 * v - 1.1 * t + 2 * np.sin(3 * u)) + np.sin(6 * u + 8 * v + .7 * t) + np.sin(-8 * u + 5 * v - 1.3 * t); k = (np.exp(-np.abs(q) * 2.2) - .22) * np.clip(YE * 1.5 - .15, .10, 1)
+    r, k = [cv2.resize(cv2.GaussianBlur(z.astype(np.float32), (0, 0), 2.), (W, H_), interpolation=cv2.INTER_CUBIC)[..., None] for z in (r, k)]; l = 1 - .55 * trouble
+    return im * (1 + .17 * (1 - .75 * trouble) * k) + r * l * (np.array([26, 46, 34], np.float32) * (1 - trouble) + np.array([14, 32, 42], np.float32) * trouble)
 MEM = {}
 def calque(cle, f):
     if cle not in MEM: im = Image.new('RGBA', (W, H_)); f(im); z = np.array(im).astype(np.float32); MEM[cle] = z[..., 2::-1], z[..., 3:] / 255
@@ -66,6 +72,7 @@ for ns in SEULS:
         t = (i0 + i) / FPS; k = i / max(1, n - 1); a, su = num(i), num(i + 1); q = k * (len(PL) - 1); j = min(int(q), len(PL) - 1); f = lis(.15, .85, q - j); im = PL[j].image(a, su, t)
         if f > 0 and j + 1 < len(PL): im = im * (1 - f) + PL[j + 1].image(a, su, t) * f
         h, w = PL[0].h, PL[0].w; ke = k * k * (3 - 2 * k) * .5 + k * .5; c = [u * (1 - ke) + v * ke for u, v in zip(c0, c1)]; c = (min(max(c[0], c[2] / 2 + .005), .995 - c[2] / 2), min(max(c[1], c[2] / 2 + .005), .995 - c[2] / 2), c[2]); ec = W / (c[2] * w); A = cv2.getRotationMatrix2D((c[0] * w, c[1] * h), sr[i], ec); A[0, 2] += W / 2 - c[0] * w + sx[i]; A[1, 2] += H_ / 2 - c[1] * h + sy[i]; im = cv2.warpAffine(im, A, (W, H_), flags=cv2.INTER_AREA if ec < .9 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        if getattr(D_, 'EAU', 0): w_ = [float(p.p in TRB_) for p in PL]; im = eau_vive(im, t, w_[j] * (1 - f) + w_[min(j + 1, len(PL) - 1)] * f)
         im = im + (im - cv2.GaussianBlur(im, (0, 0), 1.2)) * (.45 if ec > 1.2 else .22)
         if not any(x in ('n_route', 'n_nez', 'n_routeg', 'n_mortn') or x in getattr(D_, 'SANS_POUSSIERE', ()) for x in [p.p for p in PL]):   # poussière et pollen dans la lumière
             cal = np.zeros((H_ // 2, W // 2), np.float32)

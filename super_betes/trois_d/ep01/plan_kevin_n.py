@@ -40,7 +40,7 @@ S = [
  (104.6, 107.0, 'k_profil', 4, 0, 1, (.52, .52, .92), (.54, .52, .84), {}),
  (107.0, 109.8, 'k_loin', 24, 0, 1, (.50, .55, .86), C, {})]
 T = [(4.0, 6.4, 'N° 5', ''), (7.3, 10.0, 'KÉVIN', 'Axolotl  ·  canaux de Xochimilco, Mexique'), (20.4, 22.7, 'NE JAMAIS GRANDIR', 'il garde ses branchies toute sa vie'), (37.0, 39.8, 'QUELQUES SEMAINES', 'les os, les muscles et les nerfs'), (85.9, 87.9, 'PRESQUE ÉTEINT', 'dans la nature'), (102.8, 104.5, '7 SUR 10', '')]
-MUSIQUES = [('Carefree', 0.0, 33.0, .075), ('Bossa Antigua', 41.0, 70.6, .08), ('Pamgaea', 70.8, 82.4, .075), ('Overcast', 82.6, 102.2, .09), ('Carefree', 102.4, 109.6, .075)]
+MUSIQUES = [('Carefree', 0.0, 33.0, .14), ('Bossa Antigua', 41.0, 70.6, .14), ('Pamgaea', 70.8, 82.4, .058), ('Overcast', 82.6, 102.2, .068), ('Carefree', 102.4, 109.6, .14)]
 BOUCLE = {}
 EAU = 1; TROUBLE = ('k_trouble', 'k_pollue')   # reflets mouvants et rais de lumière au montage
 def besoin():
