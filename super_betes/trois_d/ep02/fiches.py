@@ -35,7 +35,7 @@ def pose(im, x, C, t):   # t : temps depuis l'apparition ; glisse doucement depu
     dur = x[1] - x[0]; s = lis(dur - .45, dur, t); X = int(x[2] + (60 if x[2] > 900 else -60) * (1 - lis(0, .45, t))); Y = x[3]
     for t0, m in C:
         k = lis(t0, t0 + .4, t) * (1 - s)
-        if k > 0: h, w = m.shape[:2]; a = m[..., 3:] / 255 * k; z = im[Y:Y + h, X:X + w]; z[:] = z * (1 - a) + m[..., :3] * a
+        if k > 0: h, w = m.shape[:2]; X = max(0, min(X, 1920 - w)); a = m[..., 3:] / 255 * k; z = im[Y:Y + h, X:X + w]; z[:] = z * (1 - a) + m[..., :3] * a
 if __name__ == '__main__':
     film, animal, out = sys.argv[1:4]; deb, fin = (float(sys.argv[4]), float(sys.argv[5])) if len(sys.argv) > 5 else (0, None); F = [(x, carte(x)) for x in FICHES[animal]]; c = ['-ss', str(deb)] + (['-t', str(fin - deb)] if fin else [])
     E = subprocess.Popen(['ffmpeg', '-v', 'error', *c, '-i', film, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE); S = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080', '-r', '24', '-i', '-', *c, '-i', film, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '17', '-preset', 'fast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE); i = 0
@@ -48,4 +48,4 @@ if __name__ == '__main__':
             for x, q in A: pose(im, x, q, t - x[0])
             b = im.clip(0, 255).astype(np.uint8).tobytes()
         S.stdin.write(b)
-    S.stdin.close(); S.wait(); print('FICHES', out, i)
+    S.stdin.close(); r = S.wait(); assert r == 0 and i > 100, 'sortie incomplète'; print('FICHES', out, i)

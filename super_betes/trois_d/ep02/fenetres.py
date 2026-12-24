@@ -13,7 +13,7 @@ def masque():
     m = Image.new('L', (W * K, H * K)); ImageDraw.Draw(m).rounded_rectangle((8 * K, 8 * K, (W - 8) * K, HI * K), 13 * K, fill=255); return m
 def photo(nom, k, credit):   # léger zoom
     m = PH.setdefault(nom, Image.open(ICI + nom).convert('RGB')); r = W / HI; w, h = m.size; cw = min(w, h * r) / (1 + .1 * k); ch = cw / r
-    m = m.resize((W * K, HI * K), Image.LANCZOS, ((w - cw) / 2, (h - ch) / 2, (w + cw) / 2, (h + ch) / 2)); d = ImageDraw.Draw(m); f = police('SemiBold', 12 * K); d.text(((W - 18) * K, (HI - 10) * K), credit, font=f, fill=(255, 255, 255), anchor='rs', stroke_width=K, stroke_fill=(0, 0, 0)); return m
+    m = m.resize((W * K, HI * K), Image.LANCZOS, ((w - cw) / 2, (h - ch) / 2, (w + cw) / 2, (h + ch) / 2)); d = ImageDraw.Draw(m); f = police('SemiBold', 12 * K); d.text(((W - 18) * K, (HI - 6) * K), credit, font=f, fill=(255, 255, 255), anchor='rs', stroke_width=K, stroke_fill=(0, 0, 0)); return m
 PH = {}
 def codes(t):   # trois espèces, trois rythmes de flashs
     m = Image.new('RGB', (W * K, HI * K), (10, 18, 34)); d = ImageDraw.Draw(m); g = Image.new('L', m.size); e = ImageDraw.Draw(g)
@@ -36,7 +36,12 @@ def coeur(t):   # tracé du cœur : les battements s'espacent
         P.append((x * K, y * K))
     if len(P) > 1: d.line(P, fill=(120, 240, 140), width=4 * K, joint='curve'); x, y = P[-1]; d.ellipse((x - 7 * K, y - 7 * K, x + 7 * K, y + 7 * K), fill=(220, 255, 220))
     return m
-S = dict(codes=codes, coeur=coeur); M = None; CA = {}
+def oeufs(t):   # l'œuf du coucou s'entoure
+    m = PH.setdefault('nid', Image.open(ICI + 'nid.jpg').convert('RGB').resize((W * K, HI * K), Image.LANCZOS)).copy(); k = lis(.7, 1.2, t)
+    if k > 0: d = ImageDraw.Draw(m); d.arc((238 * K, 143 * K, 462 * K, 268 * K), -90, -90 + 360 * k, fill=OR[:3], width=5 * K)
+    if k > .9: d.text((350 * K, 128 * K), 'COUCOU', font=police('Black', 22 * K), fill=OR[:3], anchor='ms', stroke_width=2 * K, stroke_fill=(20, 24, 18))
+    return m
+S = dict(codes=codes, coeur=coeur, oeufs=oeufs); M = None; CA = {}
 def dessine(x, t):
     global M
     if M is None: M = masque()

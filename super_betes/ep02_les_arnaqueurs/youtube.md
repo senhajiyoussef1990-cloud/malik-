@@ -24,6 +24,7 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 Francq 1969 ; Gabrielsen & Smith 1985 (opossum) · Flower 2011 ; Flower, Gribble & Ridley, Science 2014 (drongo) · Lloyd 1965, 1975 ; Eisner et al., PNAS 1997 (Photuris) · O'Hanlon et al., The American Naturalist 2014 (mante orchidée) · Davies, Cuckoo 2015 (coucou) · Norman, Finn & Tregenza, Proc. R. Soc. B 2001 (pieuvre mimétique)
 
 Images 3D originales. Musique : « Bossa Antigua », « Carefree », « Chase », « Clash Defiant », « Fig Leaf Rag », « Hep Cats », « Hitman », « Investigations », « Local Forecast - Elevator », « Movement Proposition », « Quirky Dog », « Run Amok », « Smooth Lovin », « Sneaky Adventure », « Sneaky Snitch », « Spy Glass », « Stormfront », « Thatched Villagers », « Volatile Reaction » de Kevin MacLeod (incompetech.com), licence Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
+Photos des fenêtres (Wikimedia Commons, recadrées) : kangourou, Yu Chu Chin (CC BY 4.0) · rascasse, Raita Futo (CC BY 2.0) · serpent de mer, Q Phia (CC BY 2.0) · aigle martial, NH53 (CC BY 2.0) · poisson plat, Vsevolod (CC BY 4.0) · orchidée, sunoochi (CC BY 2.0). Licences : creativecommons.org/licenses/by/4.0 et /by/2.0.
 Narration : voix de synthèse (ElevenLabs).
 
 #animaux #science #superbetes
