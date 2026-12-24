@@ -1,0 +1,89 @@
+[
+ {
+  "nom": "main_mouton_tel_1",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "l": 512,
+  "h": 512,
+  "ref_h": 512,
+  "graine": 1,
+  "prompt": "Draw only one single isolated cartoon hand holding a smartphone, large, in the center of a plain pure white background, in the same drawing style as the reference picture: colored cartoon, dark brown ink outline, light peach skin, small chubby child hand. It is a right hand seen from the palm side, the wrist comes straight from the bottom of the picture. It holds up a modern black smartphone, upright, the plain empty light grey screen facing us. The thumb is on the right edge of the phone, the tips of the four fingers wrap around the left edge of the phone. No body, no face, no clothes, no sleeve, no text."
+ },
+ {
+  "nom": "main_mouton_tel_2",
+  "refs": [
+   "/home/user/malik-/dessins/zones/mouton_presente_buste.png"
+  ],
+  "l": 512,
+  "h": 512,
+  "ref_h": 512,
+  "graine": 2,
+  "prompt": "Draw only one single isolated cartoon hand holding a smartphone, large, in the center of a plain pure white background, in the same drawing style as the reference picture: colored cartoon, dark brown ink outline, light peach skin, small chubby child hand. It is a right hand seen from the palm side, the wrist comes straight from the bottom of the picture. It holds up a modern black smartphone, upright, the plain empty light grey screen facing us. The thumb is on the right edge of the phone, the tips of the four fingers wrap around the left edge of the phone. No body, no face, no clothes, no sleeve, no text."
+ },
+ {
+  "nom": "nb_vendeur_tete_facteur",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_tete.png"
+  ],
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1,
+  "prompt": "Add a hat: he now wears a 1930s French postman's peaked cap, well placed on his head: light grey soft round top, darker band, short shiny black visor above the forehead, and one big round plain white blank badge on the front. The cap completely hides the top of his hair. His ears, eyebrows, eyes, nose, moustache and smile stay visible and unchanged. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, same face, same mouth, same moustache, plain white background."
+ },
+ {
+  "nom": "nb_vendeur_tete_garde",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_tete.png"
+  ],
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1,
+  "prompt": "Add a hat: he now wears a tall stiff black village policeman's kepi, a cylinder with a flat top, a thick white braid around it, a short shiny black visor above the forehead, and one big white star on the front. The kepi completely hides the top of his hair. His ears, eyebrows, eyes, nose, moustache and smile stay visible and unchanged. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, same face, same mouth, same moustache, plain white background."
+ },
+ {
+  "nom": "nb_vendeur_tete_conseiller",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_vendeur_tete.png"
+  ],
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1,
+  "prompt": "Add a modern telephone headset on his head: a thin black band over his hair, one round black ear cushion on his ear, and a thin black microphone arm that comes in front of his cheek, ending near the mouth. Hair, eyebrows, eyes, nose, moustache and smile stay unchanged. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, same face, same mouth, same moustache, plain white background."
+ },
+ {
+  "nom": "nb_decor_maison",
+  "refs": [],
+  "l": 832,
+  "h": 1472,
+  "graine": 31,
+  "prompt": "Black and white hand-drawn 2D animated cartoon, 1930s theatrical short atmosphere, clean bold dark ink outlines of constant thickness, smooth grey cel shading, light fabric texture, very expressive appealing cartoon face with big round eyes. Strictly black, white and grey, no color. Painted background for an animated cartoon, no characters, no people, no animals, no text, no letters, no numbers. The front wall of a small cosy 1930s French village house, seen exactly from the front: on the left half of the picture a big closed plain wooden door with a round knob and one stone step, a small lantern on the wall above the door; on the right half a window with open shutters and flower pots. Light plaster wall, a bit of tiled roof at the very top. The lower third of the picture is an empty clean cobblestone street seen from the front."
+ },
+ {
+  "nom": "nb_cle",
+  "refs": [],
+  "l": 512,
+  "h": 512,
+  "graine": 3,
+  "prompt": "Black and white hand-drawn 2D animated cartoon prop, 1930s theatrical short, clean bold dark ink outlines, smooth grey cel shading. One single object, large, centered, plain pure white background, no shadow, no text, no character: a big old iron door key with a round ornate ring at the top and two teeth at the bottom, vertical."
+ },
+ {
+  "nom": "nb_coffre",
+  "refs": [],
+  "l": 512,
+  "h": 512,
+  "graine": 3,
+  "prompt": "Black and white hand-drawn 2D animated cartoon prop, 1930s theatrical short, clean bold dark ink outlines, smooth grey cel shading. One single object, large, centered, plain pure white background, no shadow, no text, no character: a small old wooden treasure chest with iron bands and a big keyhole, closed, seen from the front, slightly from the left."
+ },
+ {
+  "nom": "nb_paquet",
+  "refs": [],
+  "l": 512,
+  "h": 512,
+  "graine": 3,
+  "prompt": "Black and white hand-drawn 2D animated cartoon prop, 1930s theatrical short, clean bold dark ink outlines, smooth grey cel shading. One single object, large, centered, plain pure white background, no shadow, no text, no character: a brown paper parcel, a cube box tied with a string with a bow on top, one blank label, seen in three-quarter view."
+ }
+]
