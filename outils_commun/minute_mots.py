@@ -28,12 +28,26 @@ def aligne(texte, dit, W, a0, a1):
     for p, q in zip(out, out[1:]):
         p[2] = min(p[2], q[1]) if q[1] > p[1] + .04 else p[1] + .06; q[1] = max(q[1], p[2])
     return [[w, round(a, 2), round(max(b, a + .06), 2)] for w, a, b in out]
+def cale(J, a, sr=16000):
+    """un mot qui ouvre une phrase commence après le silence, pas avant : on le recale sur le son"""
+    e = np.sqrt(np.convolve(a ** 2, np.ones(480) / 480, "same"))[::160] > .012; J = [list(w) for w in J]
+    for i in range(1, len(J)):
+        if J[i - 1][0][-1] not in ".?!…:": continue
+        x, y = int(J[i][1] * 100), int((J[i + 1][1] if i + 1 < len(J) else J[i][2]) * 100); s = e[x:y]; z = np.where(~s)[0]
+        if len(z) < 18: continue
+        r = np.split(z, np.where(np.diff(z) > 1)[0] + 1); r = [q for q in r if len(q) >= 18 and x + q[-1] <= J[i][2] * 100 + 6]
+        if r and r[-1][-1] < len(s) - 1: d = x + r[-1][-1] + 1; J[i][1] = round(float(d / 100 - .02), 2); J[i][2] = round(max(J[i][2], J[i][1] + .1), 2); J[i - 1][2] = round(max(J[i - 1][2], (x + r[-1][0]) / 100), 2)
+    return J
 if __name__ == "__main__":
     R = os.path.abspath(sys.argv[1]); SEUL = sys.argv[2:]
     from faster_whisper import WhisperModel
     m = WhisperModel("small", device="cpu", compute_type="int8"); f = f"{R}/mots.json"; J = json.load(open(f)) if os.path.exists(f) else {}
     for L in json.load(open(f"{R}/lignes.json")):
         if SEUL and L["id"] not in SEUL or not os.path.exists(f"{R}/voix/{L['id']}.mp3"): continue
-        a = audio(f"{R}/voix/{L['id']}.mp3"); W = [(w.word, w.start, w.end) for s in m.transcribe(a, language="fr", word_timestamps=True, initial_prompt=L.get("dit", L["text"]))[0] for w in s.words]
-        J[L["id"]] = aligne(L["text"], L.get("dit", L["text"]), W, *bords(a)); print(L["id"], round(len(a) / 16000, 2), " ".join(f"{w}@{x}" for w, x, _ in J[L["id"]]), flush=True)
+        a = audio(f"{R}/voix/{L['id']}.mp3"); T_ = net(L.get("dit", L["text"])); E_ = []
+        for kw in (dict(initial_prompt=L.get("dit", L["text"])), {}, dict(beam_size=1), dict(initial_prompt=L.get("dit", L["text"]), vad_filter=True)):   # on garde l'écoute la plus proche du texte
+            W = [(w.word, w.start, w.end) for s in m.transcribe(a, language="fr", word_timestamps=True, **kw)[0] for w in s.words]; E_.append((sum(b.size for b in difflib.SequenceMatcher(None, T_, "".join(net(w[0]) for w in W), autojunk=False).get_matching_blocks()) / len(T_), W))
+            if E_[-1][0] > .88: break
+        W = max(E_, key=lambda x: x[0])[1]
+        J[L["id"]] = aligne(L["text"], L.get("dit", L["text"]), W, *bords(a)); J[L["id"]] = cale(J[L["id"]], a); print(L["id"], round(len(a) / 16000, 2), " ".join(f"{w}@{x}" for w, x, _ in J[L["id"]]), flush=True)
     json.dump(J, open(f, "w"), ensure_ascii=False, indent=0); json.dump({k: round(len(audio(f"{R}/voix/{k}.mp3")) / 16000, 3) for k in J if os.path.exists(f"{R}/voix/{k}.mp3")}, open(f"{R}/durees.json", "w"), indent=0)

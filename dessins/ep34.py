@@ -6,7 +6,11 @@ import moteur as MO, accessoires as X
 charge("colis", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22), ("s03a", 1.10), ("s04a", .40), ("s05a", 1.05), ("s06a", .40), ("s07a", .55), ("s07b", .30), ("s08a", .85), ("s08b", .25), ("s09a", .50), ("s10a", 3.12), ("s11a", 1.15),
                  ("s12a", .45), ("s13a", .55), ("s13b", .45), ("s14a", .45), ("s15a", .85), ("s15b", .22), ("s16a", .35), ("s16b", .22), ("s17a", .30), ("s17b", .30), ("s17c", .22), ("s18a", .45), ("fin", .80)], "LE COLIS BLOQUÉ", "1,99 €… et c’est réglé ?")
 EP.update(num=34, nom="EP34_Le_colis_bloque", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
-objet = functools.lru_cache(None)(lambda nom, h, e=7: X.contour(X.reduit(net(nom), h), e))
+@functools.lru_cache(None)
+def objet(nom, h, e=7):
+    c = net(nom).copy()
+    if nom == "nb_cle": z = c[:150]; z *= 1 - np.clip((z.min(2, keepdims=True) - 205) / 35, 0, 1)   # l'anneau est vide
+    return X.contour(X.reduit(c, h), e)
 def vole(im, c, t, t0, t1, a_, b_, haut=160, k=1., tours=1.):
     """objet lancé d'une main à l'autre"""
     if t0 <= t <= t1: u = seg(t, t0, t1); HB.tourne(im, c, a_[0] + (b_[0] - a_[0]) * u, a_[1] + (b_[1] - a_[1]) * u - 4 * haut * u * (1 - u), k, 360 * tours * u)
@@ -31,22 +35,19 @@ def p_allons(t):
 
 # --------------------------------------------------------------- la fable : une casquette suffit
 CHAP = functools.lru_cache(None)(lambda n: _chap(n))
-def cadre_chapeau(n):
-    """faute de contour précis : le rectangle du chapeau"""
-    x, y, l, h = TETE_NB["vendeur"]; q = tete_filou(n, "base", "base").shape[0] / lire(f"{B1}/nb_vendeur.png").shape[0]; ys, xs = np.where(MO.zone_chapeau(n) > .5); a_, b_, c_, d_ = xs.min() + x, ys.min() + y, xs.max() + x, ys.max() + y; return [(a_, b_), (c_, b_), (c_, d_), (a_, d_)]
 def _chap(n):
     """la casquette seule (découpée dans le dessin de la tête coiffée) et son centre dans le repère du personnage"""
-    c = tete_filou(n, "base", "base"); a_ = polygone(c.shape, MO.CASQ.get(n) or cadre_chapeau(n)); s = calque(c, a_, .6); ys, xs = np.where(s[..., 3] > 8); b = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1); return s[b[1]:b[3], b[0]:b[2]], ((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
+    c = tete_filou(n, "base", "base"); a_ = polygone(c.shape, MO.contour_casquette(n)); s = calque(c, a_, .6); ys, xs = np.where(s[..., 3] > 8); b = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1); return s[b[1]:b[3], b[0]:b[2]], ((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
 RUE_C = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_martin", "CHAPEAUX", ENS_MARTIN, 260), z, cx, cy, t, c, d, zoom)
 MAISON = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_maison"), z, cx, cy, t, c, d, zoom)
 def p_chapeau(t):
     """« un filou s'achète une casquette de facteur » : il la lève, puis se la pose sur la tête"""
     c = C["chapeau"]; q = "s03a"; im, m, z = RUE_C(1.12, 560, 930, t, PLAN2, 4.2); a_ = mot(q, "achète") - .15; po = mot(q, "casquette"); x, y, e = 640, 1720, 1.0; s, (cx, cy) = CHAP("facteur")
     G = filou(im, m, z, t, c, [(c, "bas"), (a_ - .35, "haut"), (po + .55, "ouvre")], [(c, "hanche"), (a_ + .1, "bas"), (po + .2, "salut"), (po + 1.3, "hanche")], chapeau="facteur" if t >= po + .12 else None, x=x, y=y, e=e, base=-1, g=21)
-    P = lambda a__, b__: (G @ np.array([a__, b__, 1.]))[:2]; tenu = np.array(P(150, 250)); tete_ = np.array(P(cx, cy)); boutique = np.array(m(395, 640))
+    P = lambda a__, b__: (G @ np.array([a__, b__, 1.]))[:2]; tenu = np.array(P(8, 318)); tete_ = np.array(P(cx, cy)); boutique = np.array(m(395, 640))
     if a_ - .45 < t < po + .12:
         u = ss(seg(t, a_ - .45, a_)); v = ss(seg(t, po - .32, po + .12)); p = boutique * (1 - u) + tenu * u; p = p * (1 - v) + tete_ * v - np.array([0, 190 * math.sin(math.pi * v)]); HB.tourne(im, s, p[0], p[1], e * z * (.35 + .65 * u), -14 * (1 - v) + TOUR(t, 4, 6) * (1 - v))
-    pop(im, HB.texte("FACTEUR ?", 170, (250, 250, 250), 13), t, mot(q, "facteur") - .05, 540, 330, -4 + TOUR(t)); return im
+    return im
 def feuille(im, m, z, u, D="nb_decor_maison"):
     """porte de la maison ouverte de u (0 à 1), vers l'intérieur, charnière à gauche"""
     if u <= 0: return
@@ -73,7 +74,6 @@ def p_portes(t):
     o = mot(q, "ouvrent"); im = trois_portes(t, b, lambda i: ss(seg(t, o - .42 + .20 * i, o - .10 + .20 * i)))
     for i in range(3): pop(im, HB.texte("!", 210, (250, 250, 250), 13), t, o - .05 + .20 * i, 174 + 366 * i, 380, 6 * (i - 1) + TOUR(t + i, 3, 6))
     return im
-MAIN_C, MAIN_F = (540, 1050), (560, 1035)
 def p_toc(t):
     """« Toc toc toc ! Votre paquet est bloqué au dépôt. Un sou, et il est à vous ! »"""
     c = C["toc"]; q = "s05a"; im, m, z = MAISON(1.10, 560, 940, t, c, C["maisons"] - c); v = mot(q, "Votre"); s = mot(q, "sou") - .28
@@ -90,32 +90,34 @@ def p_maisons(t):
     c = C["maisons"]; q = "s06a"; o = (T[q] + .25, mot(q, "même") - .1, mot(q, "chaque") - .1); a_ = mot(q, "toujours")
     def gens(i, im, m, z):
         X_, Y_ = PORTE_BAS; zf = z
-        if i == 0: epicier(im, m, zf, X_ - 6, Y_ + 170, .50, t, "base", "yeux" if bat(t, c, c + 9, 31) == "yeux" else "surpris" if t < o[0] + 1.2 else "base", 0, 9 * math.sin((t - o[0]) * 7) * seg(t, o[0] + .9, o[0] + 1.2) * (1 - seg(t, o[0] + 2.2, o[0] + 2.6)))
-        elif i == 1: humain(im, m, zf, "vendeur" if False else "cliente", X_, Y_ + 160, .50, t, "o" if t < a_ else "base", "yeux" if bat(t, c, c + 9, 32) == "yeux" else "base", 0, 5 * math.sin(t * (7 if t > a_ else 2)))
-        else: pose_calque(im, net("nb_passante"), place(*m(X_ - 14, Y_ + 150), .46 * zf, (430, 1150)) @ rot((430, 800), 2.5 * math.sin(t * 2.2)))
+        if i == 0: epicier(im, m, zf, X_ - 6, Y_ + 34, .60, t, "base", "yeux" if bat(t, c, c + 9, 31) == "yeux" else "surpris" if t < o[0] + 1.2 else "base", 0, 9 * math.sin((t - o[0]) * 7) * seg(t, o[0] + .9, o[0] + 1.2) * (1 - seg(t, o[0] + 2.2, o[0] + 2.6)))
+        elif i == 1: humain(im, m, zf, "cliente", X_, Y_ + 30, .60, t, "o" if t < a_ else "base", "yeux" if bat(t, c, c + 9, 32) == "yeux" else "base", 0, 5 * math.sin(t * (7 if t > a_ else 2)))
+        else: pose_calque(im, net("nb_passante"), place(*m(X_ - 40, Y_ + 34), .56 * zf, (430, 1150)) @ rot((430, 800), 2.5 * math.sin(t * 2.2)))
     im = trois_portes(t, c - .5, lambda i: ss(seg(t, o[i] - .1, o[i] + .2)), gens)
     for i in range(3):
         if t < a_ - .15 or i != 1: pop(im, X.bulle("PAQUET\nBLOQUÉ !", 62, 1), t, o[i] - .3, 174 + 366 * i, 470, TOUR(t + i, 1.5), 1 - .6 * ss(seg(t, a_ - .3, a_)), op=1 - .7 * ss(seg(t, a_ - .3, a_)))
     if t > a_ - .15: im[:, 348:366] = im[:, 714:732] = 16; f = np.ones((1, W, 1), np.float32); f[:, :348] = f[:, 732:] = 1 - .55 * ss(seg(t, a_ - .15, a_ + .15)); im *= f; pop(im, X.bulle("MON\nPAQUET !", 92, 1), t, a_, 540, 400, -3 + TOUR(t, 2, 5))
     return im
+MAIN_C = lambda G, h=0.: tuple(MO.creux(G, (478, 458), MO.CD["donne"][0], h=h)); MAIN_F = lambda G, h=0.: tuple(MO.creux(G, (338, 438), MO.FG["recoit"][0], h=h))
 def p_sou(t):
     """« Mon paquet ? Enfin ! Un sou ? Tenez, ce n'est rien ! »"""
     c = C["sou"]; q = "s07a"; te = mot(q, "Tenez"); im, m, z = MAISON(1.08, 560, 960, t, c, C["cle"] - c); feuille(im, m, z, 1)
-    filou(im, m, z, t, c, [(c, "bas"), (te - .45, "tend")], [(c, "hanche"), (te + .35, "salut")], x=850, y=1700, muet="base", g=24)
-    cliente(im, m, z, t, c, [(c, "coeur"), (mot(q, "Enfin") - .15, "haut"), (te - .30, "tend")], k=q, x=290, y=1710, amp=1.3); a_, b_ = m(545, 1040), m(600, 1010); p = X.piece(76)
-    if te - .1 < t < te + .12: HB.tourne(im, p, a_[0], a_[1] - 26, z * r(seg(t, te - .1, te + .12)))
-    vole(im, p, t, te + .12, te + .52, (a_[0], a_[1] - 26), (b_[0], b_[1] - 20), 230, z, 2)
-    if t > te + .52: HB.tourne(im, p, b_[0], b_[1] - 20 - 12 * math.exp(-6 * (t - te - .52)), z)
-    if t > te + .5: pop(im, HB.texte("1 SOU", 150, (250, 250, 250), 13), t, te + .5, 600, 380, -4 + TOUR(t))
+    GF = filou(im, m, z, t, c, [(c, "bas"), (te - .45, "recoit")], [(c, "hanche"), (te + .60, "salut")], x=868, y=1700, muet="base", g=24)
+    GC = cliente(im, m, z, t, c, [(c, "coeur"), (mot(q, "Enfin") - .15, "haut"), (te - .30, "donne")], k=q, x=282, y=1710, amp=1.3); p = X.piece(76); a_, b_ = MAIN_C(GC, 30), MAIN_F(GF, 30)
+    if te < t < te + .20: HB.tourne(im, p, *a_, z * r(seg(t, te, te + .20)))
+    vole(im, p, t, te + .20, te + .60, a_, b_, 230, z, 2)
+    if t > te + .60: HB.tourne(im, p, b_[0], b_[1] - 12 * math.exp(-6 * (t - te - .60)), z)
+    if t > te + .5: pop(im, HB.texte("1 SOU", 150, (250, 250, 250), 13), t, te + .6, 600, 380, -4 + TOUR(t))
     return im
 def p_cle(t):
     """« Merci ! Il me faut aussi la clé de votre coffre. C'est pour le dossier. »"""
-    c = C["cle"]; q = "s07b"; k = mot(q, "clé"); do = mot(q, "dossier"); im, m, z = MAISON(1.24, 610, 905, t, c, C["quoi"] + .9 - c, .04); feuille(im, m, z, 1)
-    filou(im, m, z, t, c, [(c, "tend"), (mot(q, "faut") - .2, "doigt"), (do - .55, "tend")], [(c, "salut"), (mot(q, "faut") - .2, "hanche"), (mot(q, "coffre") + .1, "ouvre")], k=q, x=850, y=1700, g=25)
-    cliente(im, m, z, t, c, [(c, "tend"), (c + .5, "bas"), (do - .35, "tend")], muet=lambda v: "o" if k < v < do else "ferme", x=290, y=1710, amp=.8); a_, b_ = m(545, 1010), m(600, 990); g = objet("nb_cle", 150)
-    if t < do + .1: pop(im, objet("nb_cle", 330), t, k - .1, 330, 400, 18 + TOUR(t, 5), max(.01, 1 - ss(seg(t, do - .25, do)))); pop(im, objet("nb_coffre", 270), t, mot(q, "coffre") - .1, 700, 420, TOUR(t, 2), max(.01, 1 - ss(seg(t, do - .25, do))))
-    if t > do: HB.tourne(im, g, a_[0], a_[1] - 40, z * r(seg(t, do, do + .25)) * (t < do + .32), 20)
-    vole(im, g, t, do + .32, do + .74, (a_[0], a_[1] - 40), (b_[0], b_[1] - 40), 240, z, 1); HB.tourne(im, g, b_[0], b_[1] - 40, z, 20) if t > do + .74 else None
+    c = C["cle"]; q = "s07b"; k = mot(q, "clé"); do = mot(q, "dossier"); w = mot(q, "pour") - .22; im, m, z = MAISON(1.45, 708, 880, t, c, w - c, .05) if t < w else MAISON(1.08, 560, 960, t, w, C["quoi"] + .9 - w, .03); feuille(im, m, z, 1)
+    GF = filou(im, m, z, t, c, [(c, "recoit"), (mot(q, "faut") - .2, "doigt"), (w - .25, "recoit")], [(c, "salut"), (mot(q, "faut") - .2, "hanche"), (mot(q, "coffre") + .1, "ouvre")], k=q, x=868, y=1700, g=25)
+    GC = cliente(im, m, z, t, c, [(c, "donne"), (c + .4, "bas"), (do - .35, "donne")], muet=lambda v: "o" if k < v < do else "ferme", x=282, y=1710, amp=.8); g = objet("nb_cle", 170); a_, b_ = MAIN_C(GC, 62), MAIN_F(GF, 62)
+    if t < c + .75: HB.tourne(im, X.piece(76), b_[0], b_[1] + 32 * z, z * (1 - ss(seg(t, c + .45, c + .75))))          # le sou file dans sa poche
+    if t < w: pop(im, objet("nb_cle", 360), t, k - .1, 215, 400, 18 + TOUR(t, 5)); pop(im, objet("nb_coffre", 280), t, mot(q, "coffre") - .1, 225, 760, TOUR(t, 2))
+    if t > do: HB.tourne(im, g, *a_, z * r(seg(t, do, do + .25)) * (t < do + .32), 20)
+    vole(im, g, t, do + .32, do + .74, a_, b_, 240, z, 1); HB.tourne(im, g, *b_, z, 20) if t > do + .74 else None
     return im
 def p_quoi(t):
     """retour au salon : « Quoi ? Elle lui donne la clé ? »"""
@@ -138,20 +140,20 @@ def nuit(im, m, z, k=.40):
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); X_, Y_ = m(*LANTERNE); d = np.hypot(xx - X_, (yy - Y_) * .85) / (620 * z); g = np.clip(1 - d, 0, 1) ** 1.6; im *= (k + (1.10 - k) * g)[..., None]; cv2.circle(im, (int(X_), int(Y_)), int(30 * z), (252, 252, 252), -1, cv2.LINE_AA)
 def p_garde(t):
     """« Le lendemain, on frappe encore. C'est le même filou… avec une autre casquette. »"""
-    c = C["garde"]; q = "s11a"; me = mot(q, "même") - .1; au = mot(q, "autre"); a_ = mot(q, "frappe"); s = ss(seg(t, me - .1, me + .55)); im, m, z = MAISON(1.10 + .42 * s, 560 + 130 * s, 940 - 170 * s, t, NUIT, 5.); nuit(im, m, z); fr = sum(16 * math.exp(-((t - x) / .055) ** 2) for x in (a_, a_ + .2, a_ + .4))
+    c = C["garde"]; q = "s11a"; me = mot(q, "même") - .1; au = mot(q, "autre"); a_ = mot(q, "encore") + .14; s = ss(seg(t, me - .1, me + .55)); im, m, z = MAISON(1.10 + .42 * s, 560 + 130 * s, 940 - 170 * s, t, NUIT, 5.); nuit(im, m, z); fr = sum(16 * math.exp(-((t - x) / .055) ** 2) for x in (a_, a_ + .2, a_ + .4))
     G = filou(im, m, z, t, c, [(c, "bas"), (a_ - .45, "toc"), (me + .1, "ouvre")], [(c, "bas"), (a_ - .3, "hanche"), (au - .35, "salut")], chapeau="garde" if t > au + .02 else None, x=760, y=1700, extra=lambda L: (L[0], L[1], L[2] - fr, L[3], L[4] - fr), base=1, g=26, muet="base"); im_ = im
     if t < au + .02: k_, (cx, cy) = CHAP("garde"); v = ss(seg(t, au - .38, au + .02)); p = (G @ np.array([cx, cy, 1.]))[:2]; HB.tourne(im, k_, p[0], p[1] - 900 * (1 - v), z * .96, -20 * (1 - v)) if v > 0 else None
-    if t < me - .15: [pop(im, HB.texte("TOC", 130, (250, 250, 250), 12), t, a_ + .2 * i - .04, 330 + 210 * i, 420 - 60 * (i % 2), -10 + 9 * i) for i in range(3)]
+    if t < mot(q, "filou") - .02: [pop(im, HB.texte("TOC", 130, (250, 250, 250), 12), t, a_ + .2 * i - .04, 330 + 210 * i, 420 - 60 * (i % 2), -10 + 9 * i) for i in range(3)]
     if t > au: pop(im, HB.texte("GARDE ?", 170, (250, 250, 250), 13), t, au + .2, 540, 300, -4 + TOUR(t))
     return im
 def p_alarme(t):
     """« Garde du village ! On a volé votre clé ! Vite, confiez-moi vos économies ! »"""
     c = C["alarme"]; q = "s12a"; vo = mot(q, "volé"); vi = mot(q, "Vite"); ec = mot(q, "économies"); im, m, z = MAISON(1.10, 560, 960, t, c, C["logo"] - c); feuille(im, m, z, 1); nuit(im, m, z, .5)
-    filou(im, m, z, t, c, [(c, "bas"), (T[q] + .55, "haut"), (vi - .1, "ouvre"), (ec - .2, "tend")], [(c, "salut"), (vo - .2, "ouvre"), (ec - .2, "ouvre")], k=q, chapeau="garde", x=850, y=1700, amp=1.3, g=27)
-    cliente(im, m, z, t, c, [(c, "bas"), (vo + .1, "coeur"), (ec, "tend")], muet=lambda v: "ferme" if v < vo else "o", x=290, y=1710, base=-2 if t > vo else 0)
+    GF = filou(im, m, z, t, c, [(c, "bas"), (T[q] + .55, "haut"), (vi - .1, "ouvre"), (ec - .2, "recoit")], [(c, "salut"), (vo - .2, "ouvre"), (ec - .2, "ouvre")], k=q, chapeau="garde", x=868, y=1700, amp=1.3, g=27)
+    GC = cliente(im, m, z, t, c, [(c, "bas"), (vo + .1, "coeur"), (ec - .35, "donne")], muet=lambda v: "ferme" if v < vo else "o", x=282, y=1710, base=-2 if t > vo else 0)
     if t < vi: pop(im, HB.texte("VOLÉE !", 180, (250, 250, 250), 14), t, vo - .02, 540, 370, -5 + TOUR(t, 2, 14)) if t > vo else None
-    k = objet("nb_coffre", 190); a_, b_ = m(470, 1040), m(640, 1010)
-    if t > ec - .15: u = ss(seg(t, ec + .35, ec + .8)); HB.tourne(im, k, a_[0] + (b_[0] - a_[0]) * u, a_[1] - 60 + (b_[1] - a_[1]) * u - 60 * math.sin(math.pi * u), z * r(seg(t, ec - .15, ec + .25)), TOUR(t, 2, 9))
+    k = objet("nb_coffre", 190); a_, b_ = MAIN_C(GC, 70), MAIN_F(GF, 70)
+    if t > ec - .15: u = ss(seg(t, ec + .35, ec + .8)); HB.tourne(im, k, a_[0] + (b_[0] - a_[0]) * u, a_[1] + (b_[1] - a_[1]) * u - 60 * math.sin(math.pi * u), z * r(seg(t, ec - .15, ec + .25)), TOUR(t, 2, 9))
     return im
 
 # --------------------------------------------------------------- aujourd'hui
@@ -175,12 +177,13 @@ GRILLE = [(x, y, k) for y, n, k in ((150, 6, .60), (370, 5, .72), (620, 4, .88),
 def p_milliers(t):
     """« Le message part à des milliers de gens. Et beaucoup attendent vraiment un colis. »"""
     c = C["milliers"]; q = "s13b"; im = rayons(t, 16, 214, 168); m = lambda x, y: (x, y); a_, at = mot(q, "part") - .15, mot(q, "beaucoup") - .1
-    filou(im, m, 1., t, c, [(c, "bas"), (a_ - .2, "haut"), (a_ + .5, "ouvre"), (a_ + 1., "haut"), (a_ + 1.5, "ouvre")], [(c, "bas"), (a_ + .05, "haut"), (a_ + .75, "ouvre"), (a_ + 1.25, "haut"), (at, "hanche")], x=540, y=2230, e=1.0, g=29); ph = X.telephone(150, nb=True)[0]; lg = _logo(84)
+    ph = X.telephone(150, nb=True)[0]; lg = _logo(84)
     for i, (x, y, k) in enumerate(GRILLE):
         d = a_ + .06 * i + .1; u = seg(t, d, d + .42); v = ss(u); att = i in (2, 7, 9, 12, 16)
         if u <= 0: continue
         px, py = 540 + (x - 540) * v, 1350 + (y - 1350) * v - 120 * math.sin(math.pi * v); g = ss(seg(t, at + .1 * (i % 5), at + .1 * (i % 5) + .2)); ko = k * (.3 + .7 * v) * (1 + .16 * g * att); op = 1 - .55 * g * (not att); HB.tourne(im, ph, px, py, ko, (i % 3 - 1) * 5 + 360 * (1 - v) + (4 * math.sin(t * 60) * (u >= 1 and t < d + .9)), op); HB.tourne(im, lg, px, py, ko, (i % 3 - 1) * 5, op * (u >= 1))
         if att and t > at: pop(im, X.bulle("Mon colis !", 50, (-1 if x > 540 else 1)), t, at + .1 * (i % 5) + .1, min(910, max(170, x + 10)), y - 118 * k, TOUR(t + i, 2))
+    filou(im, m, 1., t, c, [(c, "bas"), (a_ - .2, "haut"), (a_ + .5, "ouvre"), (a_ + 1., "haut"), (a_ + 1.5, "ouvre")], [(c, "bas"), (a_ + .05, "haut"), (a_ + .75, "ouvre"), (a_ + 1.25, "haut"), (at, "hanche")], x=540, y=2230, e=1.0, g=29)
     if t < at: n = int(9999 * seg(t, a_ + .4, at - .2) ** 1.5); HB.tourne(im, HB.texte("× " + f"{n:,}".replace(",", " "), 170, (250, 250, 250), 14), 540, 1690, r(seg(t, a_ + .4, a_ + .8)), -3)
     return im
 @functools.lru_cache(4)
@@ -193,7 +196,7 @@ def p_conseil(t):
     if s > 0:
         l = 640; ph, b = X.telephone(l, nb=True); e = r(seg(t, f, f + .45)); tr = 5 * math.sin(t * 62) * (f + .3 < t < ap + .1); x, y = 540 + tr, 830; HB.tourne(im, ph, x, y, e)
         if e > .75:
-            v = rayons(t, 10, 236, 208); filou(v, m, 1., t, c, [(c, "bas"), (ap - .4, "ouvre"), (re_, "tend")], [(c, "bas"), (ap - .2, "ouvre"), (re_, "ouvre")], chapeau="conseiller", x=540, y=2130, e=1.28, g=30, muet="base" if t > ap else "ferme")
+            v = rayons(t, 10, 236, 208); filou(v, m, 1., t, c, [(c, "bas"), (ap - .4, "ouvre"), (re_, "tend")], [(c, "bas"), (ap - .2, "ouvre"), (re_, "ouvre")], chapeau="conseiller", x=540, y=2130, e=1.28, g=30)
             hx, hy = (b[2] - b[0]) // 2, (b[3] - b[1]) // 2; g_ = arrondi(2 * hx, 2 * hy, int(l * .105)); HB.tourne(im, np.dstack([v[830 - hy:830 + hy, 540 - hx:540 + hx] * g_[..., None], g_ * 255]).astype(np.float32), x, y, e)
             HB.tourne(im, HB.carte(470, 118, (("« LA BANQUE »", 74, HB.ENCRE, 57),), (248, 248, 248), 6, 40), 540, 370, r(seg(t, f + .25, f + .6)), 0)
         for i in range(9):
@@ -205,7 +208,7 @@ def p_conseil(t):
 def p_sortie2(t):
     c = C["sortie2"]; return sort(t, c, lambda: HB.film(p_conseil(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "croise")], [(c, "joue"), (mot("s15a", "ne") - .1, "ouvre")], kM="s15a", muet="o", yeuxM="base", baseR=1))
 def p_compris(t):
-    c = C["compris"]; q = "s15a"; im, m, z = salon(t, c, C["appat"] - c, "mouton"); ca = mot(q, "carte") - .15; mouton(im, m, z, t, c, [(c, "ouvre"), (c + .1, "un"), (ca, "haut")], [(c, "tel_bas"), (ca, "tel_haut")], k=q, muet="o", yeux=lambda v: "choc" if v > ca else "base", amp=1.3, g=15, oreilles_=6)
+    c = C["compris"]; q = "s15a"; im, m, z = salon(t, c, C["appat"] - c, "mouton"); ca = mot(q, "carte") - .15; mouton(im, m, z, t, c, [(c, "ouvre"), (c + .1, "un"), (ca, "haut")], [(c, "tel_bas"), (ca, "tel")], k=q, muet="o", yeux=lambda v: "choc" if v > ca else "base", amp=1.3, g=15, oreilles_=6)
     pop(im, X.carte_bancaire(560), t, ca, 540, 265, -5 + TOUR(t, 2, 6)); return im
 def p_appat(t):
     c = C["appat"]; q = "s15b"; im, m, z = salon(t, c, C["attends"] - c, "renard_large"); a_ = mot(q, "petit") - .1; ap = mot(q, "appât"); renard(im, m, z, t, c, [(c, "croise"), (T[q] + .02, "haut"), (a_, "moi"), (ap - .3, "paume")], k=q, g=16)
@@ -236,8 +239,7 @@ def p_banque(t):
     HB.tourne(im, X.carte_bancaire(620), 540, 300, r(seg(t, c + .1, c + .5)), -5 + TOUR(t, 1.5)); pop(im, X.tampon("OPPOSITION", 124), t, o, 545, 310, -11, d=.22); return im
 
 # --------------------------------------------------------------- montage
-PORTE, LANTERNE, PORTE_BAS = (120, 640, 330, 1160), (300, 700), (293, 1512)
-if os.path.exists(f"{ICI}/ep34_reperes.json"): PORTE, LANTERNE, PORTE_BAS = (tuple(v) for v in json.load(open(f"{ICI}/ep34_reperes.json")))
+PORTE, LANTERNE, PORTE_BAS = (104, 450, 331, 1074), (269, 437), (283, 1401)      # porte : points du dessin ; lanterne et seuil : points de la scène
 PLAN2 = mot("s02b", "Allons") - .12 + 2.05; NUIT = fin_de("s10a") + .10 + 1.05
 prepare([("colis", 0., p_colis), ("crois", T["s01b"] - .14, p_crois), ("ecrit", T["s02a"] - .16, p_ecrit), ("piege", T["s02b"] - .14, p_piege), ("allons", mot("s02b", "Allons") - .12, p_allons), ("chapeau", PLAN2, p_chapeau), ("portes", T["s04a"] - .18, p_portes), ("toc", T["s05a"] - .95, p_toc),
          ("maisons", T["s06a"] - .18, p_maisons), ("sou", T["s07a"] - .22, p_sou), ("cle", T["s07b"] - .16, p_cle), ("quoi", T["s08a"] - .60, p_quoi), ("carte", T["s08b"] - .14, p_carte), ("quiz", T["s09a"] - .30, p_quiz), ("paie", mot("s10a", "Pour") - .10, p_paie), ("entree2", fin_de("s10a") + .10, p_entree2),
@@ -247,13 +249,13 @@ prepare([("colis", 0., p_colis), ("crois", T["s01b"] - .14, p_crois), ("ecrit", 
 def bruits():
     """(nom, instant, volume) ; une seule cloche, sur la bonne réponse"""
     t, M = C, mot; F = [("vibre", .02, .55), ("swish", t["crois"], .16), ("swish", t["ecrit"], .16), ("pop", M("s02a", "message") - .5, .5), ("swish", t["piege"], .16), ("boing", M("s02b", "piège") - .1, .28), ("tele", t["allons"] + .15, .5), ("souffle", t["allons"] + .9, .42)]
-    F += [("swish", M("s03a", "achète") - .5, .22), ("pop", M("s03a", "casquette") + .1, .6), ("boing", M("s04a", "aucun") - .05, .26)] + [("porte", M("s04a", "ouvrent") - .42 + .2 * i, .5) for i in range(3)]
+    F += [("swish", M("s03a", "achète") - .5, .22), ("pop", M("s03a", "casquette") + .1, .6), ("boing", M("s04a", "aucun") - .05, .26)] + [("porte", M("s04a", "ouvrent") - .30 + .2 * i, .13 if i < 2 else .2) for i in range(3)]
     F += [("toc", T["s05a"] - .66, .9), ("pop", M("s05a", "Votre"), .45), ("piece", M("s05a", "sou") - .25, .5)] + [("porte", x - .1, .32) for x in (T["s06a"] + .25, M("s06a", "même") - .1, M("s06a", "chaque") - .1)] + [("pop", M("s06a", "toujours"), .55)]
     F += [("piece", M("s07a", "Tenez") + .5, .7), ("pop", M("s07b", "clé") - .08, .5), ("pop", M("s07b", "coffre") - .08, .4), ("swish", M("s07b", "dossier") + .3, .22), ("souffle", t["quoi"] + .05, .42), ("swish", t["carte"], .16), ("swish", M("s08b", "numéro") - .1, .24)]
     F += [("swish", t["quiz"], .16), ("ding", T["s10a"] + .10, .42), ("boing", M("s10a", "réfléchit"), .2), ("piece", M("s10a", "paie") - .05, .55), ("tele", t["entree2"] + .02, .4), ("souffle", t["entree2"] + .3, .42)]
-    F += [("toc", M("s11a", "frappe") - .04, .8), ("pop", M("s11a", "autre") + .02, .6), ("pop", M("s12a", "volé") - .02, .5), ("swish", M("s12a", "économies") + .3, .22), ("pop", M("s13a", "logo") - .05, .45), ("porte", M("s13a", "porte") - .1, .35), ("vibre", M("s13a", "téléphone") - .05, .5)]
-    F += [("swish", M("s13b", "part") - .1, .3), ("vibre", M("s13b", "milliers"), .42), ("pop", M("s13b", "beaucoup"), .45), ("pop", M("s14a", "volée") - .05, .5), ("vibre", M("s14a", "faux") + .1, .6), ("piece", M("s14a", "prendre"), .5), ("piece", M("s14a", "reste"), .45)]
-    F += [("souffle", t["sortie2"] + .05, .42), ("pop", M("s15a", "carte") - .12, .5), ("swish", t["appat"], .16), ("boing", M("s15b", "appât") - .05, .28), ("swish", t["attends"], .16), ("swish", t["site"], .16), ("pop", M("s16b", "lien") - .3, .42), ("pop", M("s16b", "site") - .3, .42), ("pop", M("s16b", "tape") - .05, .42), ("pop", M("s17a", "33") - .15, .42)]
+    F += [("toc", M("s11a", "encore") + .10, .5), ("pop", M("s11a", "autre") + .02, .6), ("pop", M("s12a", "volé") - .02, .5), ("swish", M("s12a", "économies") + .3, .22), ("pop", M("s13a", "logo") - .05, .45), ("porte", M("s13a", "porte") - .1, .35), ("vibre", M("s13a", "téléphone") - .05, .5)]
+    F += [("swish", M("s13b", "part") - .1, .3), ("vibre", M("s13b", "gens") + .12, .36), ("pop", M("s13b", "beaucoup"), .45), ("pop", M("s14a", "volée") - .05, .5), ("vibre", M("s14a", "faux") + .1, .32), ("piece", M("s14a", "prendre"), .26), ("piece", M("s14a", "reste") + .45, .4)]
+    F += [("souffle", t["sortie2"] + .05, .42), ("pop", M("s15a", "carte") - .12, .5), ("swish", t["appat"], .16), ("boing", M("s15b", "appât") + .34, .22), ("swish", t["attends"], .16), ("swish", t["site"], .16), ("pop", M("s16b", "lien") - .3, .42), ("pop", M("s16b", "site") - .3, .42), ("pop", M("s16b", "tape") - .05, .42), ("pop", M("s17a", "33") - .15, .42)]
     return F + [("swish", t["deja"], .16), ("swish", t["banque"], .16), ("pop", M("s17c", "opposition") - .02, .6), ("swish", t["toi"], .16), ("pop", t["toi"] + .25, .4), ("tele", t["fin"] + .3, .35)]
 def couverture():
     """le mouton choqué, son téléphone, et le message en grand"""

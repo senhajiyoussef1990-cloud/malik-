@@ -1,0 +1,11 @@
+"""Découpe la main qui tient le téléphone (brut/main_mouton_tel_1.png) → zones/main_mouton_tel.png, avec le message affiché à l'écran."""
+import sys, cv2, numpy as np; sys.path.insert(0, "../outils_commun")
+import habillage as HB
+K = .46; b = cv2.imread("brut/main_mouton_tel_1.png").astype(np.float32); e = np.array([x.astype(np.float32) for x in [b]])[0]
+im, d, k = HB.toile(167, 272); I = HB.ENCRE + (255,); f = lambda s: HB.police(HB.OSW, int(s * k)); d.rectangle([0, 0, 167 * k, 272 * k], fill=(232, 240, 250, 255)); d.rounded_rectangle([44 * k, 18 * k, 123 * k, 97 * k], 18 * k, fill=(246, 166, 35, 255), outline=I, width=4 * k)
+P = lambda q: [(83.5 * k + x * k, 57 * k + y * k) for x, y in q]; d.polygon(P(((-24, -12), (0, -24), (24, -12), (24, 15), (0, 27), (-24, 15))), fill=(255, 246, 226, 255), outline=I); d.line(P(((-24, -12), (0, 0), (24, -12))), fill=I, width=3 * k); d.line(P(((0, 0), (0, 27))), fill=I, width=3 * k)
+d.text((83.5 * k, 128 * k), "BLOQUÉ !", font=f(38), fill=I, anchor="mm"); d.rounded_rectangle([14 * k, 168 * k, 153 * k, 236 * k], 14 * k, fill=(214, 34, 34, 255), outline=I, width=4 * k); d.text((83.5 * k, 200 * k), "1,99 €", font=f(44), fill=(255, 255, 255, 255), anchor="mm")
+c = HB.fini(im); gris = b[72:344, 176:343]; m = (np.abs(gris - np.median(gris, (0, 1))).max(2) < 26).astype(np.float32); m = cv2.erode(m, np.ones((3, 3)))[..., None]; m = cv2.GaussianBlur(m, (0, 0), .8)[..., None]; c = c[:272, :167, :3]; b[72:344, 176:343] = gris * (1 - m) + c * m
+g = np.zeros((514, 514), np.uint8); q = b.clip(0, 255).astype(np.uint8).copy(); cv2.floodFill(q, g, (2, 2), (0, 0, 255), (14,) * 3, (14,) * 3, cv2.FLOODFILL_FIXED_RANGE | (255 << 8) | cv2.FLOODFILL_MASK_ONLY); cv2.floodFill(q, g, (508, 2), 0, (14,) * 3, (14,) * 3, cv2.FLOODFILL_FIXED_RANGE | (255 << 8) | cv2.FLOODFILL_MASK_ONLY); f_ = g[1:-1, 1:-1] > 0
+a = cv2.GaussianBlur((~f_).astype(np.float32), (0, 0), .9); a[438:] = 0; r = np.clip((b - 255 * (1 - a[..., None])) / np.maximum(a[..., None], .05), 0, 255)
+p = np.dstack([r * a[..., None], a * 255]); p = cv2.resize(p[:446, 110:420], None, fx=K, fy=K, interpolation=cv2.INTER_AREA); o = p.copy(); o[..., :3] /= np.maximum(o[..., 3:] / 255, .02); cv2.imwrite("zones/main_mouton_tel.png", o.clip(0, 255).astype(np.uint8)); print(o.shape, "poignet", ((264 - 110) * K, 424 * K))

@@ -86,7 +86,7 @@ def renard(im, m, z, t, c, seq, k=None, x=None, y=None, e=None, yeux="camera", b
 # mouton : le téléphone dans une main, l'autre bras joue
 import mains as _M
 from PIL import ImageFilter
-_M.FICHIERS["m_tel"] = ("main_mouton_tel", (0, 0), 270)
+_M.FICHIERS["m_tel"] = ("main_mouton_tel", (70.8, 195), 270)
 def regle_tel(ancre, direction): _M.FICHIERS["m_tel"] = ("main_mouton_tel", ancre, direction)
 MG = {"tel": (122, 128, 226, 96, 262), "tel_haut": (150, 122, 246, 104, 268), "tel_bas": (108, 132, 200, 84, 236)}
 MD = {"haut": ((21, 108, 298, 90, 312), "m_ouverte"), "ouvre": ((30, 108, 318, 92, 334), "m_ouverte"), "montre": ((55, 117, 180, 99, 187), "m_doigt"), "joue": ((53, 112, 215, 98, 224), "m_doigt"), "bas": ((70, 117, 120, 88, 118), "m_ouverte"), "un": ((26, 108, 296, 90, 300), "m_doigt")}
@@ -97,28 +97,44 @@ def mouton(im, m, z, t, c, droite, gauche=None, k=None, x=None, y=None, e=None, 
 
 # --------------------------------------------------------------- le filou : le même homme, une casquette différente
 @functools.lru_cache(None)
+def dessin_chapeau(n):
+    """dessin de la tête coiffée ; un petit colis est ajouté sur l'insigne du facteur"""
+    b = lire(f"{B1}/nb_vendeur_tete_{n}.png").copy()
+    if n != "facteur": return b
+    f = 4; g = cv2.resize(b, None, fx=f, fy=f, interpolation=cv2.INTER_CUBIC); M_ = np.float32([[1, .03, 0], [-.05, 1, 0]]); P = lambda q: np.int32([(M_[:, :2] @ np.array(p) * f + np.array([251, 101]) * f) for p in q]); c = 25; A = P([(-c, -c * .5), (0, -c), (c, -c * .5), (c, c * .55), (0, c * 1.05), (-c, c * .55)]); cv2.fillPoly(g, [A], (150, 150, 150), cv2.LINE_AA)
+    cv2.fillPoly(g, [P([(-c, -c * .5), (0, -c), (c, -c * .5), (0, 0)])], (205, 205, 205), cv2.LINE_AA); [cv2.polylines(g, [q], z, (8, 8, 8), 4 * f, cv2.LINE_AA) for q, z in ((A, True), (P([(-c, -c * .5), (0, 0), (c, -c * .5)]), False), (P([(0, 0), (0, c * 1.05)]), False))]; return cv2.resize(g, b.shape[1::-1], interpolation=cv2.INTER_AREA)
+@functools.lru_cache(None)
 def visage_chapeau(chapeau, bouche="base", yeux="base"):
     r = visage("vendeur", bouche, yeux)
     if not chapeau: return r
-    x, y, l, h = TETE_NB["vendeur"]; o = lire(f"{B1}/nb_vendeur.png")[y:y + h, x:x + l]; v = accorde(o, cv2.resize(lire(f"{B1}/nb_vendeur_tete_{chapeau}.png"), (l, h), interpolation=cv2.INTER_AREA)); a = zone_chapeau(chapeau)[..., None]; r = r.copy(); z = r[y:y + h, x:x + l]; z[:] = (z * (1 - a) + v * a).clip(0, 255); return r
+    x, y, l, h = TETE_NB["vendeur"]; o = lire(f"{B1}/nb_vendeur.png")[y:y + h, x:x + l]; v = accorde(o, cv2.resize(dessin_chapeau(chapeau), (l, h), interpolation=cv2.INTER_AREA)); a = zone_chapeau(chapeau)[..., None]; r = r.copy(); z = r[y:y + h, x:x + l]; z[:] = (z * (1 - a) + v * a).clip(0, 255); return r
 @functools.lru_cache(None)
 def zone_chapeau(chapeau):
     """partie de la tête prise dans le dessin avec chapeau (le visage reste celui du vendeur, pour les lèvres)"""
-    x, y, l, h = TETE_NB["vendeur"]; o = lire(f"{B1}/nb_vendeur.png")[y:y + h, x:x + l]; v = accorde(o, cv2.resize(lire(f"{B1}/nb_vendeur_tete_{chapeau}.png"), (l, h), interpolation=cv2.INTER_AREA)); m = masque_diff(o, v, seuil=20, mini=300); m[BORD_CHAPEAU.get(chapeau, 150):] &= chapeau == "conseiller"
-    return cv2.GaussianBlur(m.astype(np.float32), (0, 0), 1.)
-BORD_CHAPEAU = {}
+    x, y, l, h = TETE_NB["vendeur"]
+    if chapeau in LIGNE: return cv2.GaussianBlur(cv2.resize(polygone((640, 640), [(0, 0), (0, LIGNE[chapeau][0][1]), *LIGNE[chapeau], (640, LIGNE[chapeau][-1][1]), (640, 0)]).astype(np.float32), (l, h), interpolation=cv2.INTER_AREA), (0, 0), .5)
+    z = np.ones((640, 640), np.float32); z[polygone((640, 640), [(152, 290), (240, 275), (300, 275), (400, 300), (404, 392), (340, 404), (262, 398), (225, 380), (205, 402), (160, 392)])] = 0; return cv2.GaussianBlur(cv2.resize(z, (l, h), interpolation=cv2.INTER_AREA), (0, 0), 1.2)   # conseiller (muet) : tout le dessin au casque, sauf les yeux qui clignent
+# bord inférieur du chapeau dans le dessin de 640 × 640, de gauche à droite ; tout ce qui est au-dessus vient du dessin coiffé, le visage reste celui du vendeur
+LIGNE = {"facteur": [(60, 246), (101, 246), (109, 257), (125, 259), (160, 257), (205, 253), (240, 251), (268, 250), (300, 245), (340, 231), (370, 218), (389, 211), (405, 204), (420, 207), (440, 221), (455, 239), (470, 259), (475, 272), (479, 278), (500, 270.5), (520, 253), (533, 227), (538, 205), (600, 200)],
+         "garde": [(60, 285), (120, 289), (127, 296), (150, 295), (170, 292.5), (200, 291), (240, 291), (280, 294), (305, 297.5), (330, 297), (360, 294), (385, 291), (408, 285), (430, 275), (438, 272), (446, 300), (452, 326), (462, 338), (478, 335), (487, 341), (492, 352), (600, 352)]}
+SEULE = {"garde": LIGNE["garde"][:14] + [(441, 267), (448, 275), (458, 277), (470, 291), (474, 303), (478, 308), (489, 298), (493, 277), (496, 258), (492, 243), (530, 215), (600, 200)]}   # contour de la casquette sans les cheveux
 CONTOUR_CHAPEAU = {}
-CASQ = {}                                                                # contour de la casquette seule, dans le dessin net du personnage
+def contour_casquette(n):
+    """la casquette seule, dans le dessin net du personnage"""
+    x, y, l, h = TETE_NB["vendeur"]; k = l / 640; return [(x + a_ * k, y + b_ * k) for a_, b_ in [(LIGNE[n][0][0], 0), *(SEULE.get(n) or LIGNE[n]), (600, 0)]]
 @functools.lru_cache(None)
 def tete_filou(chapeau, bouche, yeux): c = net_im(visage_chapeau(chapeau, bouche, yeux)); return calque(c, polygone(c.shape, CONTOUR_CHAPEAU.get(chapeau, CONTOUR["vendeur"])), .7)
+def creux(G, S, c, d=46, h=0.):
+    """creux de la main (point de l'image) : G place le personnage, S est l'épaule, c les angles du bras ; h : hauteur au-dessus"""
+    a1, l1, a2, l2, ah = c; D = lambda a, l: np.array([math.cos(math.radians(a)) * l, math.sin(math.radians(a)) * l]); p = np.array(S, float) + D(a1, l1) + D(a2, l2) + D(ah, d); return (G @ np.array([p[0], p[1] - h, 1.]))[:2]
 FD = {"ouvre": ((50, 118, -27, 101, -26), "paume", True), "hanche": ((64, 118, 143, 96, 149), "paume", True), "bas": ((82, 118, 70, 101, 72), "paume", True), "salut": ((-72, 118, 246, 92, 236), "paume", True), "haut": ((28, 118, -58, 101, -56), "paume", True)}
-FG = {"ouvre": ((150, 118, 205, 101, 203), "paume", False), "doigt": ((160, 118, 214, 104, 216), "doigt", True), "tend": ((148, 118, 192, 104, 192), "paume", False), "bas": ((100, 118, 112, 101, 110), "paume", False), "toc": ((146, 118, 196, 98, 200), "doigt", True), "haut": ((166, 118, 236, 104, 240), "doigt", True)}
+FG = {"ouvre": ((150, 118, 205, 101, 203), "paume", False), "doigt": ((160, 118, 214, 104, 216), "doigt", True), "tend": ((148, 118, 192, 104, 192), "paume", False), "recoit": ((110, 118, 192, 100, 190), "paume", False), "bas": ((100, 118, 112, 101, 110), "paume", False), "toc": ((146, 118, 196, 98, 200), "doigt", True), "haut": ((166, 118, 236, 104, 240), "doigt", True)}
 def filou(im, m, z, t, c, gauche, droite, k=None, chapeau="facteur", x=800, y=1690, e=.96, muet="base", amp=1., base=0., g=5, fin=None, extra=None, yeux=None):
     PG = [(a_, FG[n][0]) for a_, n in gauche]; PD = [(a_, FD[n][0]) for a_, n in droite]; ng = main_de(PG, t, [FG[n] for _, n in gauche]); nd = main_de(PD, t, [FD[n] for _, n in droite]); f = tete(k, c, amp, base, g); L = canal(t, suite_bras(PG, k)) if extra is None else extra(canal(t, suite_bras(PG, k)))
     X, Y = m(x, y); G = place(X, Y, e * z, SOL_NB["vendeur"]) @ rot(SOL_NB["vendeur"], buste(k, c)(t)); S = ST["vendeur"]
     bras_nb(im, G, S, (338, 438), L, ng[1], ng[2], t, 0.); bras_nb(im, G, S, (532, 440), canal(t, suite_bras(PD, k)), nd[1], nd[2], t, 2.)
     b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet; pose_calque(im, corps_nb("vendeur"), G); pose_calque(im, tete_filou(chapeau, b, "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else "base"), G @ rot(COU_NB["vendeur"], f(t))); return G
-CD = {"doigt": ((14, 110, -64, 100, -62), "doigt", False), "haut": ((8, 110, -78, 100, -80), "doigt", False), "tend": ((34, 110, -10, 100, -8), "paume", True), "bas": ((66, 110, 58, 100, 60), "paume", True), "coeur": ((70, 110, 196, 92, 200), "paume", True)}
+CD = {"doigt": ((14, 110, -64, 100, -62), "doigt", False), "haut": ((8, 110, -78, 100, -80), "doigt", False), "tend": ((34, 110, -10, 100, -8), "paume", True), "donne": ((74, 110, -16, 96, -12), "paume", True), "bas": ((66, 110, 58, 100, 60), "paume", True), "coeur": ((70, 110, 196, 92, 200), "paume", True)}
 def cliente(im, m, z, t, c, droite, k=None, x=330, y=1700, e=.94, muet="base", amp=1., base=0., g=9, fin=None, extra=None):
     P = [(a_, CD[n][0]) for a_, n in droite]; n = main_de(P, t, [CD[n] for _, n in droite]); f = tete(k, c, amp, base, g); b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet
     return humain(im, m, z, "cliente", x, y, e, t, b, "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else "base", buste(k, c)(t), f(t), None, ((478, 458), canal(t, suite_bras(P, k)), n[1], n[2]))
