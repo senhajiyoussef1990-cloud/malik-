@@ -180,7 +180,7 @@ if PLAN == 'g_grimpe':   # trois longs poils serrés, qu'elle remonte griffe apr
     AG = 1.02; qG = qx(-AG); RG = np.array(qG.to_matrix()); dG = RG @ V3(0, -1, 0); oG = V3(0, .85, 2.05); s_ = np.linspace(-3.4, 7.5, 24); XG = np.stack([(oG + RG @ V3(x_, 0, -.66 - .035 * abs(x_) * 9))[None] + dG[None] * s_[:, None] + np.stack([.05 * np.sin(s_ * .5 + k_), 0 * s_, 0 * s_], 1) * (np.abs(s_ - 1) / 4)[:, None] for k_, x_ in enumerate((-.13, .015, .15))]); te = np.array(FAUVE[2]); tt = np.linspace(0, 1, 24); CG = np.stack([np.interp(tt, [0, .3, .7, 1], te[:, j]) for j in range(3)], 1); Poils(XG, np.tile(.062 * (1 - .5 * tt ** 3), (3, 1)), np.stack([CG * k_ for k_ in (.75, 1.05, .85)]), M_PC, 'prises')
     ACTEURS = [o for o in ACTEURS]
 def _g_grimpe(t):
-    D = .72 * t; S = .46; PI = {}; m_ = lambda f: f * f * (3 - 2 * f)
+    D = .43 * t; S = .46; PI = {}; m_ = lambda f: f * f * (3 - 2 * f)
     for i in range(3):
         for c in (-1, 1):
             f = D / S + (.5 if (i + (c > 0)) % 2 else 0) + .06 * i; f -= math.floor(f); p = V3(c * .15, (-.92, .24, .80)[i], -.60); da, lv = ((.31 - f) * S, 0) if f < .62 else ((-.31 + .62 * m_((f - .62) / .38)) * S, .13 * math.sin(math.pi * (f - .62) / .38)); PI[(i, c)] = (p + V3(c * lv * .5, -da, lv), None, V3(c * .9, (-1., .5, .6)[i], .7))
