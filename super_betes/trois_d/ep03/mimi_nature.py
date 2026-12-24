@@ -1,6 +1,8 @@
 # Mimi, acarien des mousses (Archegozetes longisetosus), version documentaire : QUALITE=film python mimi_nature.py sortie plan mode images
 # 1 unité = 0,6 mm environ. Animal aveugle, une seule griffe par patte, longues soies ; mousse à larges feuilles (Plagiomnium) et litière. Avant = -Y.
 import os; os.environ.setdefault('EXPO', '.45')
+import sys, runpy
+if sys.argv[2].startswith('r_'): sys.argv[2] = sys.argv[2][2:]; sys.argv[0] = 'roger.py'; os.environ['EXPO'] = os.environ.get('EXPO_R', '.30'); runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'roger.py'), run_name='__main__'); sys.exit()   # Roger, le bousier cité par la voix : son propre décor
 from arthro import *
 from mathutils import Quaternion
 PLANS = dict(   # d : ouverture ; mo : décor
@@ -9,7 +11,7 @@ PLANS = dict(   # d : ouverture ; mo : décor
  m_approche=dict(cl='moyen', p=(-4.6, -9.6, 2.7), c=(.2, .3, .75), f=66, d=.12, fl=(-.1, .4, .6)),
  m_marche=dict(cl='moyen', p=(-7.6, -1.9, 1.75), c=(0, 0, .62), f=62, d=.10, fl=(-.35, 0, .55)),
  m_face=dict(cl='gros', p=(-1.25, -5.4, 1.0), c=(.04, -.6, .60), f=92, d=.060, fl=(-.04, -.95, .50)),
- m_dos=dict(cl='moyen', p=(-1.3, -2.6, 6.8), c=(.0, -.22, .3), f=57, d=.10, fl=(0, 0, .9)),
+ m_dos=dict(cl='moyen', p=(-.7, 2.1, 6.9), c=(-.35, -.12, .3), f=50, d=.10, fl=(0, 0, .9)),
  m_contre=dict(cl='gros', p=(-3.5, -4.9, .52), c=(.10, -.10, .84), f=82, d=.07, fl=(-.15, -.5, .6)),
  m_pattes=dict(cl='gros', p=(-5.0, -2.1, 1.35), c=(-.05, -.16, .36), f=68, d=.06, fl=(-.55, -.2, .3)),
  m_griffe=dict(cl='gros', p=(-2.15, -2.75, .55), c=(-.33, -1.05, .15), f=92, d=.034, fl=(-.36, -1.22, .06)),
@@ -47,7 +49,7 @@ XC, YB, LG, WG = 1.05, 11., 21., 4.3   # grande feuille où marche Mimi : nervur
 def G(x, y):
     X = np.asarray(x, float) - XC; y = np.asarray(y, float); return .021 * X ** 2 - .023 + .045 * np.sin(.8 * y + .5) - .022 + .030 * np.sin(1.5 * X + .7 * y) + .012 * np.sin(4.1 * X - 2.3 * y) + .13 * np.exp(-(X / .19) ** 2) - .0024 * np.clip(-y - 3, 0, None) ** 2.2
 def grande_feuille(teint, g0=0.):
-    n, m = 300, 121; t = np.linspace(0, 1, n); u = np.linspace(-1, 1, m); dent = 1 + .030 * np.abs(((t * 46) % 1) - .5) * 2 * (t > .12); w = WG * largeur(t) * dent; X = w[:, None] * u; Y = np.tile((YB - LG * t)[:, None], (1, m)); Z = G(X + XC, Y) + .10 * np.abs(u[None]) ** 14 + .16 * np.sin(5 * t[:, None] + 3 * np.sign(u)[None]) * np.abs(u[None]) ** 3
+    n, m = 300, 121; t = np.linspace(0, 1, n); u = np.linspace(-1, 1, m); dent = 1 + .016 * (.6 + .5 * np.sin(23 * t)) * np.abs(np.sin(150 * t + 2 * np.sin(17 * t))) * (t > .12); w = WG * largeur(t) * dent; X = w[:, None] * u; Y = np.tile((YB - LG * t)[:, None], (1, m)); Z = G(X + XC, Y) + .10 * np.abs(u[None]) ** 14 + .16 * np.sin(5 * t[:, None] + 3 * np.sign(u)[None]) * np.abs(u[None]) ** 3
     c = np.tile(np.array(teint, float), (n * m, 1)) * (1 + .20 * bruit(np.c_[X.ravel(), Y.ravel(), Z.ravel()], .7, 3 + g0))[:, None]; ne = np.exp(-(X.ravel() / .17) ** 2); c = mx(c, T1((.20, .26, .06), len(c)), .65 * ne); bo = np.tile(np.abs(u) ** 20, n); c = mx(c, T1((.24, .27, .07), len(c)), .6 * bo); V = np.stack([X + XC, Y, Z], -1).reshape(-1, 3); br = lisse(.45, .75, bruit(V, .55, 8 + g0)) * .55; c = mx(c, T1((.21, .17, .04), len(c)), br)
     return maille_c('grande', V, [(i * m + j, i * m + j + 1, (i + 1) * m + j + 1, (i + 1) * m + j) for i in range(n - 1) for j in range(m - 1)], c, M_F1)
 def pousse(rq, nf=24, H=15., L=8., W=2.0):   # tige rouge-brun, feuilles en spirale, rosette au sommet (z = 0 au sommet)
@@ -192,7 +194,7 @@ def _m_foret(t): marche(t, -.2, 1.6, -.10, .44)
 def _m_approche(t): marche(t, .15, 2.9, -.06, .62)
 def _m_marche(t): marche(t, 0, 1.15, .0, .52)
 def _m_face(t): e = .5 + .5 * math.sin(1.6 * t - 1.2); debout(t, .02, .05, .08 + .05 * math.sin(.9 * t), tang=-.03 + .03 * math.sin(1.3 * t), dec={(0, -1): (.03 * math.sin(3.1 * t), -.03 * e, .16 * max(0, math.sin(2.2 * t)) ** 1.5), (0, 1): (0, 0, .13 * max(0, math.sin(2.2 * t + 2.6)) ** 1.5)})
-def _m_dos(t): marche(t, .0, .42, .04, .24)
+def _m_dos(t): marche(t, .0, .20, .04, .16)
 def _m_contre(t): debout(t, 0, 0, .10 + .10 * math.sin(.8 * t), h=.05 * lisse(.2, 1.4, t), tang=-.05 * lisse(.2, 1.4, t) + .02 * math.sin(1.1 * t), dec={(0, -1): (0, -.02, .24 * max(0, math.sin(1.9 * t - .4)) ** 1.4)})
 def _m_pattes(t): marche(t, 0, .50, .0, .30)
 def _m_griffe(t):   # la patte avant tâte, la griffe se plante et tire
@@ -210,7 +212,7 @@ def _m_mange(t): debout(t, 0, -.03 + .025 * math.sin(2.4 * t), .02, h=-.10, tang
 if PLAN in ('m_vent', 'm_ventg'):   # ce que le vent emporte : spores, miettes, brins
     q3 = np.random.default_rng(3); VO = [rocher(0, 0, 0, .014 + .045 * q3.random() ** 2, M_DB, i, (1.6, 1, .7)) for i in range(70)] + [bosse('spore', (.016,) * 3, M_HY, None, (0, 0, 0)) for _ in range(60)]; VQ = q3.random((len(VO), 5))
     def vole(t, f):
-        for o, v in zip(VO, VQ): u = (v[0] + t * (.75 + .6 * v[3])) % 1; o.location = (-3.2 + 6.4 * v[1] + .3 * math.sin(7 * u + 9 * v[4]), -4.4 + 9.5 * u, .15 + 2.3 * v[2] ** 1.2 + .22 * math.sin(8 * u + 6 * v[3])); o.rotation_euler = (9 * t + 6 * v[1], 7 * t, 5 * t)
+        for o, v in zip(VO, VQ): u = (v[0] + t * (.75 + .6 * v[3])) % 1; o.location = (-3.2 + 6.4 * v[1] + .3 * math.sin(7 * u + 9 * v[4]), -4.4 + 9.5 * u, .15 + 2.3 * v[2] ** 1.2 + .22 * math.sin(8 * u + 6 * v[3])); o.rotation_euler = (9 * t + 6 * v[1], 7 * t, 5 * t); o.scale = (max(.001, float(lisse(1.9, 2.6, np.linalg.norm(np.array(o.location) - CAM)))),) * 3   # rien contre l'objectif
 if PLAN == 'm_goutte': GG = goutte((2.05, .25, SOL(2.05, .25) + 1.06), 1.62, plat=.92, nom='grosse_goutte')
 MV = globals()['_' + PLAN]; ACT_ = lambda: [o for o in bpy.data.objects if o.name not in AVANT]
 MV(0.); ACTEURS = ACT_()
