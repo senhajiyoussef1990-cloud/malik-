@@ -79,7 +79,7 @@ def monte_decor():
 decor = 255 * (monte_decor().astype(np.float32) / 255) ** .80
 def cadre(z, cx, cy):
     """plan de caméra fixe : fond agrandi ; renvoie l'image et la fonction monde -> écran"""
-    im = cv2.warpAffine(decor, np.float32([[z, 0, W / 2 - cx * z], [0, z, H / 2 - cy * z]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    im = cv2.warpAffine(decor, np.float32([[z, 0, W / 2 - cx * z], [0, z, H / 2 - cy * z]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
     if z > 1.3: im = cv2.GaussianBlur(im, (0, 0), 1.1 * z)              # profondeur de champ en gros plan
     return np.clip(im, 0, 255), lambda x, y: ((x - cx) * z + W / 2, (y - cy) * z + H / 2)
 XM, YM, KM, XR, YR, KR = 790, 1262 + DY, .80, 335, 1222 + DY, .90

@@ -142,7 +142,7 @@ def cliente(im, m, z, t, c, droite, k=None, x=330, y=1700, e=.94, muet="base", a
 # --------------------------------------------------------------- salon, télé, quiz, fin : plans communs
 def salon(t, c, d, qui, zoom=.03):
     """cadrages du salon : « mouton », « renard », « renard_large », « deux »"""
-    z, cx, cy = {"mouton": (1.55, 752, 1062), "mouton_serre": (1.75, 785, 975), "renard": (1.92, 402, 872), "renard_large": (1.42, 432, 770), "deux": (1.04, 574, 860), "quiz": (1.0, 540, 716)}[qui]; return vue(z, cx, cy, t, c, d, zoom)
+    z, cx, cy = {"mouton": (1.55, 784, 1062), "mouton_serre": (1.62, 814, 1000), "renard": (1.92, 402, 872), "renard_large": (1.42, 432, 770), "deux": (1.04, 574, 860), "quiz": (1.0, 540, 716)}[qui]; return vue(z, cx, cy, t, c, d, zoom)
 @functools.lru_cache(None)
 def titre_ep():
     im = Image.new("RGBA", (W, 330)); d = ImageDraw.Draw(im); y = 96
@@ -154,7 +154,7 @@ def entre(t, t0, t1, tv, contenu, persos):
     return traverse(ss(seg(t, t0, t1)), allume(t - tv, contenu), persos)
 def sort(t, c, contenu, persos, d=.86): return traverse(1 - ss(seg(t, c + .04, c + .04 + d)), contenu(), persos)
 def duo_tele(im, v, z, t, c, seqR, droite, kR=None, kM=None, muet="ferme", yeuxR="base", yeuxM="base", baseM=0., baseR=0., oreilles_=0.):
-    mouton(im, v(1), z, t, c, droite, k=kM, x=838, y=1985, e=.92, muet=muet, yeux=yeuxM, base=baseM, oreilles_=oreilles_); renard(im, v(-1), z, t, c, seqR, k=kR, x=262, y=2010, e=.98, yeux=yeuxR, base=baseR)
+    mouton(im, v(1), z, t, c, droite, k=kM, x=806, y=1985, e=.92, muet=muet, yeux=yeuxM, base=baseM, oreilles_=oreilles_); renard(im, v(-1), z, t, c, seqR, k=kR, x=262, y=2010, e=.98, yeux=yeuxR, base=baseR)
 def quiz(t, c, q, r, question, A_, B_, droite, attente=3., r0=None):
     """q : réplique de la question, r : « Réponse B. » ; trois secondes de réflexion"""
     q0 = fin_de(q) + .08; r0 = T[r]; im, m, z = salon(t, c, r0 + 2.2 - c, "quiz", .02); rep = t >= r0 + .42; kR = q if t < q0 else r if t >= r0 - .05 else None
@@ -172,8 +172,8 @@ def _rond(txt):
 def commentaire(t, c, k):
     """« Dis-le en commentaire ! » : renard face à nous, mouton qui salue"""
     im, m, z = salon(t, c, fin_de(k) + .5 - c, "deux", .02); t2 = mot(k, "Dis-le")
-    renard(im, m, z, t, c, [(c, "croise"), (T[k] - .02, "moi"), (t2 - .02, "paume")], k=k, x=XR - 30, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
-    mouton(im, m, z, t, c, [(c, "haut")] + [(c + .5 + .42 * i, ("ouvre", "haut")[i % 2]) for i in range(int((fin_de(k) + .4 - c - .5) / .42))], muet="sourire", x=XM + 6, g=8, amp=1.3)
+    renard(im, m, z, t, c, [(c, "croise"), (T[k] - .02, "moi"), (t2 - .02, "paume")], k=k, x=XR - 46, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
+    mouton(im, m, z, t, c, [(c, "haut")] + [(c + .5 + .42 * i, ("ouvre", "haut")[i % 2]) for i in range(int((fin_de(k) + .4 - c - .5) / .42))], muet="sourire", x=XM - 26, g=8, amp=1.3)
     e = HB.ressort(seg(t, t2 - .06, t2 + .4))
     if e > 0: HB.tourne(im, HB.carte(860, 150, (("DIS-LE EN COMMENTAIRE", 78, HB.ENCRE, 74),), HB.JAUNE), 540, 250, e, -1.5 + .8 * math.sin(t * 4)); HB.tourne(im, HB.fleche(110, 100, 90, (255, 255, 255)), 540, 400 + 14 * math.sin(t * 7), e)
     return im
@@ -199,5 +199,5 @@ def story(couv):
     """story : la couverture en vignette, titre et « lien en bio »"""
     n = f"ÉPISODE {EP['num']}"; s = Image.fromarray(couv[..., ::-1]); f = Image.blend(s.resize((1296, 2304)).crop((108, 192, 1188, 2112)).filter(ImageFilter.GaussianBlur(30)), Image.new("RGB", (W, H), (10, 8, 6)), .5); im = np.array(f)[..., ::-1].astype(np.float32)
     HB.tourne(im, HB.carte(420, 92, ((n, 62, (255, 255, 255), 45),), HB.ROUGE), 540, 185, 1); HB.tourne(im, HB.texte(EP["titre"], 132 if len(EP["titre"]) < 15 else 108, (255, 255, 255), 10), 540, 325, 1)
-    v = couv[60:1640, :]; v = cv2.copyMakeBorder(cv2.resize(v, (720, int(1580 * 720 / 1080)), interpolation=cv2.INTER_AREA), 14, 14, 14, 14, cv2.BORDER_CONSTANT, value=(255, 255, 255)); c = np.dstack([v.astype(np.float32), np.full(v.shape[:2], 255., np.float32)]); HB.tourne(im, c, 540, 1005, 1, 2.5)
+    v = couv[0:1640, :]; v = cv2.copyMakeBorder(cv2.resize(v, (720, int(1640 * 720 / 1080)), interpolation=cv2.INTER_AREA), 14, 14, 14, 14, cv2.BORDER_CONSTANT, value=(255, 255, 255)); c = np.dstack([v.astype(np.float32), np.full(v.shape[:2], 255., np.float32)]); HB.tourne(im, c, 540, 1005, 1, 2.5)
     HB.tourne(im, HB.carte(800, 118, (("NOUVEL ÉPISODE  ·  LIEN EN BIO", 54, HB.ENCRE, 58),), (255, 255, 255), 0, 58), 540, 1690, 1); return im

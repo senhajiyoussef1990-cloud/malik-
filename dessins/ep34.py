@@ -28,7 +28,7 @@ def p_ecrit(t):
     y0 = ss(seg(t, mot(q, "message") - .55, mot(q, "message") - .2)); HB.tourne(im, X.sms(), 540, 262 - 560 * (1 - y0), 1 + .05 * math.sin(math.pi * seg(t, mot(q, "deux") - .05, mot(q, "deux") + .35)), TOUR(t, .8, 3)); return im
 def p_piege(t):
     c = C["piege"]; q = "s02b"; im, m, z = salon(t, c, C["allons"] - c, "renard"); renard(im, m, z, t, c, [(c, "croise"), (mot(q, "justement") - .28, "haut")], k=q, yeux=lambda v: "camera" if v > mot(q, "justement") else "base", g=12)
-    pop(im, HB.texte("LE PIÈGE", 170), t, mot(q, "piège") - .12, 540, 270, -4 + TOUR(t)); return im
+    pop(im, HB.texte("LE PIÈGE", 170), t, mot(q, "piège") - .12, 540, 175, -4 + TOUR(t)); return im
 def p_allons(t):
     c = C["allons"]; q = "s02b"; t0, t1 = C["allons"] + .72, PLAN2
     return entre(t, t0, t1, c + .30, lambda: HB.film(p_chapeau(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "haut"), (c + .10, "tele")], [(c, "bas"), (c + .55, "haut")], kR=q, muet="o" if t > c + .6 else "ferme", yeuxM="choc" if .6 < t - c < 1.3 else "base", baseM=-3))
@@ -48,30 +48,33 @@ def p_chapeau(t):
     if a_ - .45 < t < po + .12:
         u = ss(seg(t, a_ - .45, a_)); v = ss(seg(t, po - .32, po + .12)); p = boutique * (1 - u) + tenu * u; p = p * (1 - v) + tete_ * v - np.array([0, 190 * math.sin(math.pi * v)]); HB.tourne(im, s, p[0], p[1], e * z * (.35 + .65 * u), -14 * (1 - v) + TOUR(t, 4, 6) * (1 - v))
     return im
-def feuille(im, m, z, u, D="nb_decor_maison"):
-    """porte de la maison ouverte de u (0 à 1), vers l'intérieur, charnière à gauche"""
+def feuille(im, m, z, u, D="nb_decor_maison", entre=None):
+    """porte de la maison ouverte de u (0 à 1), vers l'intérieur, charnière à gauche ; entre() : la personne derrière le battant"""
     if u <= 0: return
     b, q = decor_nb(D); x0, y0, x1, y1 = PORTE; S = 832 / 1085.; A = m(x0 / S, y0 / S); B_ = m(x1 / S, y1 / S); l, h = B_[0] - A[0], B_[1] - A[1]; X0, Y0, X1, Y1 = int(max(0, A[0])), int(max(0, A[1])), int(min(W, B_[0])), int(min(H, B_[1]))
     if X1 <= X0 or Y1 <= Y0: return
-    g = np.linspace(30, 74, Y1 - Y0, dtype=np.float32)[:, None, None]; im[Y0:Y1, X0:X1] = g; an = u * math.radians(74); w = l * math.cos(an); k = 1 - .20 * math.sin(an); f = 2.; p = b[int(y0 * f):int(y1 * f), int(x0 * f):int(x1 * f)] * (1 - .35 * u)
+    g = np.linspace(30, 74, Y1 - Y0, dtype=np.float32)[:, None, None]; im[Y0:Y1, X0:X1] = g; fd = im.copy() if entre else None; entre() if entre else None; an = u * math.radians(74); w = l * math.cos(an); k = 1 - .20 * math.sin(an); f = 2.; p = b[int(y0 * f):int(y1 * f), int(x0 * f):int(x1 * f)] * (1 - .35 * u)
     Q = np.float32([[A[0], A[1]], [A[0] + w, A[1] + h * (1 - k) * .55], [A[0] + w, B_[1] - h * (1 - k) * .45], [A[0], B_[1]]]) - np.float32([X0, Y0]); M = cv2.getPerspectiveTransform(np.float32([[0, 0], [p.shape[1], 0], [p.shape[1], p.shape[0]], [0, p.shape[0]]]), Q); r_ = cv2.warpPerspective(np.dstack([p, np.full(p.shape[:2], 255., np.float32)]), M, (X1 - X0, Y1 - Y0), flags=cv2.INTER_AREA); al = r_[..., 3:] / 255; im[Y0:Y1, X0:X1] = im[Y0:Y1, X0:X1] * (1 - al) + r_[..., :3] * al
+    if entre: q_ = im[Y0:Y1, X0:X1].copy(); im[:] = fd; im[Y0:Y1, X0:X1] = q_                                   # rien ne dépasse de l'embrasure
     x = int(A[0] + w); cv2.line(im, (x, int(Q[1][1] + Y0)), (x, int(Q[2][1] + Y0)), (14, 14, 14), max(2, int(4 * z)), cv2.LINE_AA)
-def trois_portes(t, c, ouv, gens=None):
+def trois_portes(t, c, ouv, gens=None, fond=None):
     """écran coupé en trois : la même porte, trois maisons"""
-    im = np.full((H, W, 3), 16, np.float32); S = 832 / 1085.; cx = (PORTE[0] + PORTE[2]) / 2 / S; k = 1.05
+    im = np.full((H, W, 3), 16, np.float32) if fond is None else fond; S = 832 / 1085.; cx = (PORTE[0] + PORTE[2]) / 2 / S; k = 1.05
     for i in range(3):
         e = ss(seg(t, c + .10 * i, c + .28 + .10 * i)); zz = k * (1 + .012 * (t - c)); v, mm = cadre_nb(decor_nb("nb_decor_maison"), zz, cx, 1920 - 962 / zz); X0 = 366 * i; dx = X0 + 174 - W / 2; m = lambda x, y: mm(x, y)
-        feuille(v, m, zz, ouv(i))
-        if gens and ouv(i) > .3: gens(i, v, m, zz)
-        w = np.float32([[1, 0, dx], [0, 1, (1 - e) * (H if i % 2 else -H)]]); f = cv2.warpAffine(v * (.90, 1., .95)[i], w, (W, H), borderValue=(16, 16, 16)); im[:, X0:X0 + 348] = f[:, X0:X0 + 348]
+        u = ouv(i); feuille(v, m, zz, u, entre=(lambda: gens(i, v, m, zz)) if gens and u < .85 else None)
+        if gens and u >= .85: gens(i, v, m, zz)
+        dy = int(round((1 - e) * (H if i % 2 else -H))); f = cv2.warpAffine(v * (.90, 1., .95)[i], np.float32([[1, 0, dx], [0, 1, 0]]), (W, H), borderValue=(16, 16, 16)); f[:, :X0] = f[:, X0 + 348:] = 16; A, B_ = max(0, X0 - 18), min(W, X0 + 366)
+        if dy < H and dy > -H: im[max(0, dy):min(H, H + dy), A:B_] = f[max(0, -dy):min(H, H - dy), A:B_]
     return im
 def p_portes(t):
     """« Il n'a aucun colis. Mais avec la casquette, toutes les portes s'ouvrent. »"""
     c = C["portes"]; q = "s04a"; b = mot(q, "toutes") - .12
-    if t < b:
+    if t < b + .5:
         im, m, z = MAISON(1.24, 640, 930, t, c, b - c); k = mot(q, "casquette"); filou(im, m, z, t, c, [(c, "bas"), (mot(q, "aucun") - .2, "ouvre")], [(c, "bas"), (mot(q, "aucun") - .2, "ouvre"), (k - .3, "salut")], x=650, y=1700, amp=1.3, base=-1, g=22, k=None)
-        a_ = mot(q, "aucun"); s = 1 - ss(seg(t, k - .5, k - .2)); pop(im, objet("nb_paquet", 250), t, a_ - .1, 330, 420, -4 + TOUR(t, 2), s); X.croix(im, 330, 420, 120 * s, seg(t, mot(q, "colis") + .05, mot(q, "colis") + .4) if s > .9 else 0, (30, 30, 30), 24); return im
-    o = mot(q, "ouvrent"); im = trois_portes(t, b, lambda i: ss(seg(t, o - .42 + .20 * i, o - .10 + .20 * i)))
+        a_ = mot(q, "aucun"); s = 1 - ss(seg(t, k - .5, k - .2)); pop(im, objet("nb_paquet", 250), t, a_ - .1, 330, 420, -4 + TOUR(t, 2), s); X.croix(im, 330, 420, 120 * s, seg(t, mot(q, "colis") + .05, mot(q, "colis") + .4) if s > .9 else 0, (30, 30, 30), 24)
+        if t < b: return im
+    o = mot(q, "ouvrent"); im = trois_portes(t, b, fond=im if t < b + .5 else None, ouv=lambda i: ss(seg(t, o - .42 + .20 * i, o - .10 + .20 * i)))
     for i in range(3): pop(im, HB.texte("!", 210, (250, 250, 250), 13), t, o - .05 + .20 * i, 174 + 366 * i, 380, 6 * (i - 1) + TOUR(t + i, 3, 6))
     return im
 def p_toc(t):
@@ -121,7 +124,7 @@ def p_cle(t):
     return im
 def p_quoi(t):
     """retour au salon : « Quoi ? Elle lui donne la clé ? »"""
-    c = C["quoi"]; return sort(t, c, lambda: HB.film(p_cle(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "croise")], [(c, "joue"), (T["s08a"] - .05, "ouvre"), (mot("s08a", "donne") - .1, "haut")], kM="s08a", muet="o", yeuxM="choc", baseR=2, oreilles_=0))
+    c = C["quoi"]; return sort(t, c, lambda: HB.film(p_cle(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "croise")], [(c, "joue"), (T["s08a"] - .05, "haut"), (mot("s08a", "donne") - .1, "joue")], kM="s08a", muet="o", yeuxM="choc", baseR=2, oreilles_=0))
 def p_carte(t):
     """« Et toi, tu allais lui donner le numéro de ta carte. » : la clé devient une carte bancaire"""
     c = C["carte"]; q = "s08b"; im, m, z = salon(t, c, C["quiz"] - c, "renard_large"); ca = mot(q, "numéro") - .1; renard(im, m, z, t, c, [(c, "croise"), (mot(q, "toi") - .3, "moi"), (ca - .15, "paume")], k=q, yeux=lambda v: "camera" if v > T[q] + .3 else "base", g=13)
@@ -134,7 +137,7 @@ def p_paie(t):
     d = ss(seg(t, s - .1, s + .2)); pop(im, HB.etiquette("100 F", 150)[0], t, c + .1, 330 - 0 * d, 220 - 40 * d, -4 + TOUR(t, 1.4), 1 - .25 * d, op=1 - .45 * d); pop(im, X.bulle("Hmm…", 84, -1), t, mot(q, "réfléchit") - .05, 800, 200 - 40 * d, TOUR(t, 2), 1 - .25 * d, op=1 - .45 * d)
     pop(im, HB.etiquette("1 SOU", 150)[0], t, s + .1, 350, 460, -4 + TOUR(t, 1.4)); pop(im, X.tampon("PAYÉ !", 130), t, mot(q, "paie") - .05, 800, 460, -9, d=.25); return im
 def p_entree2(t):
-    c = C["entree2"]; return entre(t, c + .14, NUIT, c - .12, lambda: HB.film(p_garde(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "ouvre"), (c + .02, "tele")], [(c, "joue")], muet="o", baseM=-4))
+    c = C["entree2"]; return entre(t, c + .14, NUIT, c - .12, lambda: HB.film(p_garde(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "haut"), (c + .02, "tele")], [(c, "joue")], muet="o", baseM=-4))
 def nuit(im, m, z, k=.40):
     """la même rue, la nuit : ombre, lanterne allumée"""
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); X_, Y_ = m(*LANTERNE); d = np.hypot(xx - X_, (yy - Y_) * .85) / (620 * z); g = np.clip(1 - d, 0, 1) ** 1.6; im *= (k + (1.10 - k) * g)[..., None]; cv2.circle(im, (int(X_), int(Y_)), int(30 * z), (252, 252, 252), -1, cv2.LINE_AA)
@@ -206,7 +209,7 @@ def p_conseil(t):
 
 # --------------------------------------------------------------- salon : que faire ?
 def p_sortie2(t):
-    c = C["sortie2"]; return sort(t, c, lambda: HB.film(p_conseil(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "croise")], [(c, "joue"), (mot("s15a", "ne") - .1, "ouvre")], kM="s15a", muet="o", yeuxM="base", baseR=1))
+    c = C["sortie2"]; return sort(t, c, lambda: HB.film(p_conseil(t), t), lambda im, v, z: duo_tele(im, v, z, t, c, [(c, "croise")], [(c, "joue"), (mot("s15a", "ne") - .1, "montre")], kM="s15a", muet="o", yeuxM="base", baseR=1))
 def p_compris(t):
     c = C["compris"]; q = "s15a"; im, m, z = salon(t, c, C["appat"] - c, "mouton"); ca = mot(q, "carte") - .15; mouton(im, m, z, t, c, [(c, "ouvre"), (c + .1, "un"), (ca, "haut")], [(c, "tel_bas"), (ca, "tel")], k=q, muet="o", yeux=lambda v: "choc" if v > ca else "base", amp=1.3, g=15, oreilles_=6)
     pop(im, X.carte_bancaire(560), t, ca, 540, 265, -5 + TOUR(t, 2, 6)); return im
