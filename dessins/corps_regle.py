@@ -27,16 +27,28 @@ def sans_manches(b, graines, cotes=None, q="mouton"):
     S = ndi.binary_closing(S, iterations=4); hsv = cv2.cvtColor(b, cv2.COLOR_BGR2HSV); orange = ndi.binary_opening((hsv[..., 1] > 60) & (hsv[..., 2] > 40) & (hsv[..., 2] < 135) & ((hsv[..., 0] < 14) | (hsv[..., 0] > 168)) if q == "renard" else (hsv[..., 0] > 3) & (hsv[..., 0] < 18) & (hsv[..., 1] > 150) & (hsv[..., 2] > 110), iterations=2); garde = ndi.binary_dilation(orange, iterations=9)
     v = b.copy(); v[(ndi.binary_dilation(S, iterations=11) & ~garde) | (S & ~ndi.binary_dilation(orange, iterations=2))] = 255
     if cotes:                                                              # bords du gilet tracés à la main : plus de miettes de manche
-        for x0, P in zip((0, b.shape[1]), cotes): z = np.zeros(b.shape[:2], np.uint8); cv2.fillPoly(z, [np.int32([(x0, P[0][1]), *P, (x0, P[-1][1])])], 1); v[z > 0] = 255
+        v = coupe_cotes(v, cotes)
+    return v
+def jambes_pleines(b):
+    """mouton en tailleur : la peau des anciens avant-bras, entre les jambes, devient du tissu (pris à côté, un peu plus sombre)"""
+    a = b.astype(np.float32); v = a.copy(); h = cv2.cvtColor(b, cv2.COLOR_BGR2HSV); peau = (h[..., 1] < 165) & (h[..., 2] > 95)
+    for P, dx, dy in (([(255, 760), (335, 775), (430, 870), (440, 914), (415, 905), (330, 830)], -128, 34), ([(415, 880), (430, 866), (470, 862), (560, 768), (585, 768), (545, 830), (480, 890), (445, 916), (415, 912)], 112, 14)):
+        z = np.zeros(b.shape[:2], np.uint8); cv2.fillPoly(z, [np.int32(P)], 1); z = ndi.binary_dilation((z > 0) & peau, iterations=1) & (z > 0); w = cv2.GaussianBlur(z.astype(np.float32), (0, 0), 1.)[..., None]; v = v * (1 - w) + np.roll(a, (-dy, -dx), (0, 1)) * .74 * w
+    return v.clip(0, 255).astype(np.uint8)
+def coupe_cotes(b, cotes):
+    v = b.copy()
+    for x0, P in zip((0, b.shape[1]), cotes): z = np.zeros(b.shape[:2], np.uint8); cv2.fillPoly(z, [np.int32([(x0, P[0][1]), *P, (x0, P[-1][1])])], 1); v[z > 0] = 255
     return v
 VIDES = {"corps_renard_assis_sb": [(262, 412), (518, 372)]}
-COTES = {"corps_mouton_debout": ([(304, 190), (303, 222), (299, 330), (304, 430), (301, 480), (297, 538)], [(528, 190), (529, 222), (528, 330), (526, 430), (533, 480), (543, 538)])}
+COTES = {"corps_mouton_tailleur_sb": ([(297, 380), (297, 408), (304, 480), (302, 560), (293, 608), (293, 645)], [(555, 380), (555, 408), (548, 480), (551, 560), (562, 608), (562, 645)]),
+         "corps_mouton_assis2": ([(311, 200), (311, 258), (305, 330), (304, 395), (312, 480), (312, 520), (299, 582), (298, 590), (270, 612), (238, 645), (212, 680), (198, 712)], [(541, 200), (541, 254), (546, 330), (549, 395), (545, 480), (548, 520), (566, 578), (570, 598), (598, 640), (622, 676), (638, 715)]),
+         "corps_mouton_debout": ([(304, 190), (303, 222), (299, 330), (304, 430), (301, 480), (297, 538)], [(528, 190), (529, 222), (528, 330), (526, 430), (533, 480), (543, 538)])}
 COU = {"mouton": (462, 470), "renard": (418, 296)}
 # taille du dessin (par rapport à la tête et aux bras) et point du dessin où tombe le pivot du cou
-REGLE = {"droit": (.86, (418, 212)), "r_assis": (.80, (386, 318)), "r_appuye": (.86, (408, 232)), "tailleur": (.72, (430, 392))}
+REGLE = {"droit": (.86, (418, 212)), "r_assis": (.80, (386, 318)), "r_appuye": (.86, (408, 232)), "tailleur": (.72, (430, 392)), "assis": (.84, (430, 250))}
 MANCHES = {"corps_renard_appuye_sb": [(280, 370), (545, 340), (560, 370), (265, 390), (290, 410)], "corps_mouton_debout": [(265, 400), (250, 600), (250, 645), (575, 400), (595, 580), (598, 645), (250, 677), (598, 677)]}
 if __name__ == "__main__":
-    q, n, f = sys.argv[1:4]; b = cv2.imread(f"{ICI}/brut/{f}.png"); b = sans_manches(b, MANCHES[f], COTES.get(f), q) if f in MANCHES else b; c = teinte(decoupe(b), q)
+    q, n, f = sys.argv[1:4]; b = cv2.imread(f"{ICI}/brut/{f}.png"); b = jambes_pleines(b) if "tailleur" in f else b; b = sans_manches(b, MANCHES[f], COTES.get(f), q) if f in MANCHES else coupe_cotes(b, COTES[f]) if f in COTES else b; c = teinte(decoupe(b), q)
     if f in VIDES: z = vide(b, VIDES[f]).astype(np.float32); c[..., 3] = (c[..., 3] * (1 - cv2.GaussianBlur(z, (0, 0), .8))).astype(np.uint8)
     f_, (ax, ay) = REGLE.get(n if q == "mouton" else "r_" + n, (1., COU[q])); cx, cy = COU[q]; c = c.astype(np.float32); c[..., :3] *= c[..., 3:] / 255; c = cv2.warpAffine(c, np.float32([[f_, 0, cx - f_ * ax], [0, f_, cy - f_ * ay]]), (960, 1440), flags=cv2.INTER_AREA); c[..., :3] /= np.maximum(c[..., 3:] / 255, .02); c = c.clip(0, 255).astype(np.uint8)
     cv2.imwrite(f"{ICI}/zones/corps_{q}_{n}.png", c); ys, xs = np.where(c[..., 3] > 128); print(q, n, "cadre", xs.min(), ys.min(), xs.max(), ys.max())

@@ -22,6 +22,7 @@ ajoute_corps("mouton", "droit", *REGLE["droit"], ((322, 262), (512, 262)), (430,
 ajoute_corps("renard", "assis", *REGLE["r_assis"], ((272, 385), (510, 372)), (398, 752))       # posé au creux du siège
 ajoute_corps("renard", "appuye", *REGLE["r_appuye"], ((292, 318), (538, 310)), (400, 1180))
 ajoute_corps("mouton", "tailleur", *REGLE["tailleur"], ((318, 448), (542, 448)), (430, 1090))
+ajoute_corps("mouton", "assis", *REGLE["assis"], ((328, 306), (526, 306)), (424, 708))        # posé sur le pouf
 def image_corps(q, nom): return nu(q) if nom == "debout" else corps_dessine(q, nom)
 def main_juste(q, a, n):
     """choisit le dessin de main qui convient à la direction (jamais une main à l'envers) ; a : angle de la main, bras à droite de l'image"""

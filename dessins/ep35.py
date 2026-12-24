@@ -8,10 +8,10 @@ charge("miroir", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22), ("
                   ("s12a", 1.9), ("s12b", .35), ("s13a", .55), ("s13b", .35), ("s14a", .45), ("s15a", .85), ("s15b", .22), ("s16a", .35), ("s16b", .22), ("s17a", .30), ("s17b", .30), ("s17c", .22), ("s18a", .45), ("fin", .80)], "L’IA TE DONNE RAISON", "et si c’était un piège ?")
 telephone_de("raison"); EP.update(num=35, nom="EP35_L_IA_qui_te_donne_raison", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
 def pop(im, c, t, t0, x, y, deg=0., k=1., d=.4, op=1.): HB.tourne(im, c, x, y, k * r(seg(t, t0, t0 + d)), deg, op) if t > t0 else None
-XG, XF, YSIEGE = 318, 806, 1315                                                        # le mouton à gauche, le fauteuil à droite
-CADRES.update({"quiz": (1.04, 560, 885), "deux": (1.04, 566, 850), "gauche": (1.52, XG + 10, 1010), "gauche_serre": (1.62, XG + 30, 975), "fauteuil": (1.50, XF - 40, 1060), "fauteuil_serre": (1.80, XF - 30, 960), "appuye": (1.40, 500, 830), "pouf": (1.60, XG + 40, 1130)})
+XG, XF, YSIEGE = 340, 806, 1315                                                        # le mouton à gauche, le fauteuil à droite
+CADRES.update({"quiz": (1.04, 560, 885), "deux": (1.04, 566, 850), "gauche": (1.52, XG + 10, 1010), "gauche_serre": (1.62, XG + 30, 975), "fauteuil": (1.50, XF - 40, 1060), "fauteuil_serre": (1.80, XF - 30, 960), "appuye": (1.40, 500, 830), "pouf": (1.54, XG + 14, 1100)})
 def m_gauche(im, m, z, t, c, droite, gauche=None, corps="droit", **o): mouton(im, m, z, t, c, droite, gauche, x=o.pop("x", XG), corps=corps, sens=-1, **o)
-def m_pouf(im, m, z, t, c, droite, gauche=None, **o): m_gauche(im, m, z, t, c, droite, gauche, corps="assis", **o)
+def m_pouf(im, m, z, t, c, droite, gauche=None, **o): meuble(im, m, z, "pouf", XG); m_gauche(im, m, z, t, c, droite, gauche, corps="assis", y=MO.SIEGE["pouf"], **o)
 def r_fauteuil(im, m, z, t, c, seq, gauche=None, **o): x = o.pop("x", XF); meuble(im, m, z, "fauteuil", x); renard(im, m, z, t, c, seq, x=x, y=YSIEGE, corps="assis", sens=-1, gauche=gauche or [(c, "accoudoir")], **o)
 def r_appuye(im, m, z, t, c, seq, gauche=None, x=322, **o): meuble(im, m, z, "fauteuil", XF + 40); renard(im, m, z, t, c, seq, x=x, corps="appuye", gauche=gauche or [(c, "poche")], **o)
 
@@ -68,7 +68,7 @@ def p_ami(t):
     c = C["ami"]; q = "s15b"; im, m, z = salon(t, c, C["servir"] - c, "appuye"); mi = mot(q, "miroir") - .3; r_appuye(im, m, z, t, c, [(c, "bas"), (mi, "tele"), (mot(q, "ami") - .3, "moi")], k=q, g=17, yeux="camera")
     pop(im, HB.carte(940, 250, (("UN MIROIR", 104, HB.ENCRE, 72), ("N’EST PAS UN AMI", 104, HB.ROUGE, 178))), t, mot(q, "miroir") - .1, 540, 210, -1.5 + TOUR(t, .6)); return im
 def p_servir(t):
-    c = C["servir"]; q = "s16a"; im, m, z = salon(t, c, C["change"] - c, "pouf"); meuble(im, m, z, "pouf", XG); m_pouf(im, m, z, t, c, [(c, "bas"), (T[q] + .1, "ouvre"), (mot(q, "servir") - .3, "joue")], [(c, "tel_bas"), (T[q] + .2, "tel")], k=q, muet="ferme", g=18, base=3, oreilles_=5); return im
+    c = C["servir"]; q = "s16a"; im, m, z = salon(t, c, C["change"] - c, "pouf"); m_pouf(im, m, z, t, c, [(c, "bas"), (T[q] + .1, "ouvre"), (mot(q, "servir") - .3, "joue")], [(c, "tel_bas"), (T[q] + .2, "tel")], k=q, muet="ferme", g=18, base=3, oreilles_=5); return im
 def p_change(t):
     """« Demande-lui : donne-moi trois raisons de penser que j'ai tort. »"""
     c = C["change"]; q = "s16b"; im, m, z = salon(t, c, C["autre"] - c, "fauteuil"); d = mot(q, "donne-moi") - .15; r_fauteuil(im, m, z, t, c, [(c, "accoudoir"), (T[q] + .05, "haut"), (d, "paume"), (mot(q, "tort") - .3, "doigt")], k=q, g=19)
@@ -77,7 +77,7 @@ def p_autre(t):
     c = C["autre"]; q = "s17a"; im, m, z = salon(t, c, C["dispute"] - c, "fauteuil_serre"); a_ = mot(q, "raconte") - .15; r_fauteuil(im, m, z, t, c, [(c, "doigt"), (a_, "ouvre"), (mot(q, "autre") - .2, "moi")], k=q, g=20)
     pop(im, X.question_moi("Voici l’histoire,\nvue par l’autre…", 860, 92), t, a_, 520, 210, TOUR(t, .8)); return im
 def p_dispute(t):
-    c = C["dispute"]; q = "s17b"; im, m, z = salon(t, c, C["appelle"] - c, "pouf"); meuble(im, m, z, "pouf", XG); m_pouf(im, m, z, t, c, [(c, "joue"), (T[q] + .05, "ouvre")], [(c, "tel")], k=q, muet="o", g=21, oreilles_=8); return im
+    c = C["dispute"]; q = "s17b"; im, m, z = salon(t, c, C["appelle"] - c, "pouf"); m_pouf(im, m, z, t, c, [(c, "joue"), (T[q] + .05, "ouvre")], [(c, "tel")], k=q, muet="o", g=21, oreilles_=8); return im
 def p_appelle(t):
     """« Appelle ton ami. Lui, il osera te dire non. »"""
     c = C["appelle"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "appuye"); n = mot(q, "non") - .05; r_appuye(im, m, z, t, c, [(c, "bas"), (T[q] - .0, "paume"), (mot(q, "Lui") - .1, "coeur"), (n - .25, "haut")], k=q, g=22)

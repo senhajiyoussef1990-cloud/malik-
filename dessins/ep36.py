@@ -8,7 +8,7 @@ charge("livraison", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22),
                      ("s12a", .40), ("s13a", .55), ("s13b", .45), ("s14a", .45), ("s15a", .85), ("s15b", .22), ("s16a", .35), ("s16b", .22), ("s17a", .30), ("s17b", .30), ("s17c", .22), ("s18a", .45), ("fin", .80)], "LIVRAISON OFFERTE", "dès 35 €… vraiment ?")
 telephone_de("livraison"); EP.update(num=36, nom="EP36_La_livraison_offerte", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
 def pop(im, c, t, t0, x, y, deg=0., k=1., d=.4, op=1.): HB.tourne(im, c, x, y, k * r(seg(t, t0, t0 + d)), deg, op) if t > t0 else None
-CADRES.update({"debout": (1.50, 780, 1040), "pouf": (1.60, 780, 1120), "pouf_serre": (1.85, 790, 1040), "r_gauche": (1.55, 372, 960), "r_serre": (1.92, 372, 872), "appuye": (1.42, 520, 800)})
+CADRES.update({"debout": (1.50, 780, 1040), "pouf": (1.60, 780, 1120), "pouf_serre": (1.85, 790, 1040), "quiz": (1.04, 566, 850), "deux": (1.04, 566, 850), "r_gauche": (1.55, 372, 890), "r_serre": (1.92, 372, 872), "appuye": (1.42, 520, 800)})
 objet = functools.lru_cache(None)(lambda nom, h, e=7: X.contour(X.reduit(decoupe_couleur(nom), h), e))
 @functools.lru_cache(None)
 def decoupe_couleur(nom):
@@ -17,7 +17,7 @@ def m_droit(im, m, z, t, c, droite, gauche=None, **o): mouton(im, m, z, t, c, dr
 def m_pouf(im, m, z, t, c, droite, gauche=None, **o): meuble(im, m, z, "pouf", XM + 4); mouton(im, m, z, t, c, droite, gauche, corps="assis", y=YPOUF, **o)
 def r_debout(im, m, z, t, c, seq, gauche=None, **o): renard(im, m, z, t, c, seq, gauche=gauche or [(c, "poche")], **o)
 def r_appuye(im, m, z, t, c, seq, gauche=None, x=560, **o): renard(im, m, z, t, c, seq, x=x, corps="appuye", gauche=gauche or [(c, "poche")], **o)
-YPOUF = 1420
+YPOUF = MO.SIEGE["pouf"]
 
 # --------------------------------------------------------------- salon : les chaussettes
 def p_eco(t):
@@ -34,7 +34,7 @@ def p_chauss(t):
 def p_quatre(t):
     """« Douze euros de chaussettes… pour ne pas payer quatre euros ? »"""
     c = C["quatre"]; q = "s02b"; im, m, z = salon(t, c, C["allons"] - c, "r_gauche"); p = mot(q, "payer") - .15; r_debout(im, m, z, t, c, [(c, "menton"), (p, "ouvre")], [(c, "poche"), (p, "ouvre")], k=q, yeux=lambda v: "sourcil" if v < p else "camera", g=12)
-    pop(im, HB.etiquette("12 €", 210)[0], t, T[q] + .05, 300, 220, -5 + TOUR(t)); pop(im, HB.etiquette("4 €", 130)[0], t, mot(q, "quatre") - .1, 820, 240, 5 + TOUR(t + 1)); return im
+    pop(im, HB.etiquette("12 €", 190)[0], t, T[q] + .05, 330, 170, -5 + TOUR(t)); pop(im, HB.etiquette("4 €", 130)[0], t, mot(q, "quatre") - .1, 830, 190, 5 + TOUR(t + 1)); return im
 def p_allons(t): c = C["allons"]; q = "s02b"; return entre(t, c + .72, PLAN2, c + .30, lambda: HB.film(p_fleuve(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kR=q))
 def p_quoi(t): c = C["quoi"]; return sort(t, c, lambda: HB.film(p_paie(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kM="s08a", g=42))
 def p_fromage(t):
@@ -47,7 +47,7 @@ def p_quiz(t):
     def persos(im, m, z, t, c, q0, r0, kR):
         r_debout(im, m, z, t, c, [(c, "dos"), (T["s09a"] + .02, "paume"), (q0 + .1, "menton"), (r0 - .05, "haut")], [(c, "dos"), (T["s09a"] + .3, "poche")], k=kR, yeux=lambda v: "camera" if v < q0 + 1.2 or v > r0 else "sourcil", amp=.8, g=3, fin=r0 + 3)
         m_pouf(im, m, z, t, c, [(c, "bas"), (q0, "joue"), (r0 + .5, "haut")], [(c, "tel_bas"), (r0 + .5, "tel")], muet="ferme" if t < r0 + .45 else "o" if t < r0 + .7 else "sourire", g=4, fin=r0 + 3, base=2 if q0 < t < r0 else 0)
-    return quiz(t, c, "s09a", "s10a", "Pourquoi la livraison n’est offerte qu’à partir d’une somme ?", ("Par", "gentillesse"), ("Pour que tu", "achètes plus"), None, persos=persos)
+    return quiz(t, c, "s09a", "s10a", "Pourquoi offerte à partir d’une somme ?", ("Par", "gentillesse"), ("Pour que tu", "achètes plus"), None, persos=persos)
 def p_barre(t):
     """« La barre est posée un peu plus haut que ce que tu allais dépenser. » : la barre recule devant le panier"""
     c = C["barre"]; q = "s10a"; im, m, z = salon(t, c, C["entree2"] - c, "r_gauche"); h_ = mot(q, "haut") - .1; al = mot(q, "allais") - .1; r_debout(im, m, z, t, c, [(c, "haut"), (h_, "ouvre"), (al, "moi")], k=q, g=15)
