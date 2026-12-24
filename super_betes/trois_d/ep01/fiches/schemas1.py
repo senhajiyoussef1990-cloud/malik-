@@ -42,7 +42,7 @@ def ages(t):   # durée de vie : souris / Bernard
         mot(d, 492, y - 34, f'{round(a * k)} ANS' + ('' if a < 9 else ' (RECORD)'), 20, c, 'rm')
     return m
 def frise(t):   # ce que Jean-Claude a peut-être traversé
-    m, d = toile((12, 30, 46)); k = lis(.2, 2.4, t); y = 158; d.line((30 * K, y * K, (30 + 460 * k) * K, y * K), fill=O, width=6 * K)
+    m, d = toile((12, 30, 46)); k = lis(.1, 1.4, t); y = 158; d.line((30 * K, y * K, (30 + 460 * k) * K, y * K), fill=O, width=6 * K)
     for i, (a, n) in enumerate(((1643, 'LOUIS XIV'), (1879, 'AMPOULE'), (1926, 'TÉLÉ'), (1991, 'WEB'))):
         x = 55 + (a - 1643) / 348 * 405
         if 30 + 460 * k < x: continue

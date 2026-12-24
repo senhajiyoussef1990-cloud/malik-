@@ -18,4 +18,7 @@ FICHES = dict(
           (77.0, 81.3, 40, 40, 'info', S, 'Une seule femelle, la reine, fait tous les petits.')],
  sandrine=[(9.75, 12.85, 40, 40, 'fiche', 'Sandrine', 'Lithobates sylvaticus', [('TAILLE', '4 à 7 cm'), ('VIT', '3 à 4 ans'), ('MANGE', 'insectes, araignées')]),
            (51.0, 55.85, 30, 20, 'fenetre', 'L’ANTIGEL AU SUCRE', 'Dans une de ses cellules', 'schema:cellule'),
-           (83.5, 87.25, 40, 40, 'info', S, 'Ses têtards mangent surtout des algues.')])
+           (83.5, 87.25, 40, 40, 'info', S, 'Ses têtards mangent surtout des algues.')],
+ jeanclaude=[(27.65, 31.6, 40, 40, 'fiche', 'Papy Jean-Claude', 'Somniosus microcephalus', [('TAILLE', '3,5 à 5 m'), ('VIT', '270 ans au moins'), ('MANGE', 'poissons, phoques')]),
+             (54.45, 57.55, 30, 20, 'fenetre', 'DÉJÀ LÀ SOUS LOUIS XIV ?', 'Une seule vie de requin', 'schema:frise'),
+             (98.65, 102.8, 40, 40, 'info', S, 'Sa chair fraîche est toxique pour nous.')])
