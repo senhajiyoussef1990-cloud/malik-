@@ -41,7 +41,7 @@ S = [
  (106.7, 109.7, 's_face', 26, 0, 1, (.50, .44, .76), (.50, .43, .66), {}),
  (109.7, 113.0, 's_saut', 12, 0, 1, (.52, .52, .92), C, {})]
 T = [(3.9, 6.6, 'N° 6', ''), (7.1, 10.6, 'SANDRINE', 'Grenouille des bois  ·  Amérique du Nord'), (38.7, 41.6, '2/3 DE SON EAU', 'se transforment en glace'), (49.6, 52.8, 'LE SUCRE', 'du glucose partout dans son corps'), (69.2, 70.9, 'DES MOIS', 'sans battement de cœur'), (107.2, 109.4, '6 / 10', '')]
-MUSIQUES = [('Carefree', 2.6, 31.6, .075), ('Mining by Moonlight', 35.6, 70.4, .080), ('Carefree', 84.0, 112.6, .075)]
+MUSIQUES = [('Carefree', 2.6, 31.6, .27), ('Mining by Moonlight', 35.6, 70.4, .145), ('Carefree', 84.0, 112.6, .27)]
 ACTION = [('Movement Proposition', 4, 0.0, 3.4, -21, 0), ('Stormfront', 32, 31.4, 36.6, -21, 0), ('Chase', 24, 79.8, 84.6, -21, 0)]
 BOUCLE = {}
 def besoin():
