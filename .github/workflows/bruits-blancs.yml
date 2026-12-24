@@ -5,7 +5,7 @@ on:
       video:
         description: Vidéo à fabriquer
         type: choice
-        options: [lune-bebe, brun-adulte, pluie-adulte, cocon-bebe, vagues-adulte, ventilateur, rose-nuit, blanc-focus]
+        options: [lune-bebe, brun-adulte, pluie-adulte, cocon-bebe, vagues-adulte, ventilateur, rose-nuit]
       duree:
         description: Durée (8h, 10h, 30m…, 11h maximum)
         default: 8h

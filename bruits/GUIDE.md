@@ -33,10 +33,10 @@ Deux vidéos par semaine pendant quatre semaines, en alternant les publics :
 |---|---|---|
 | 1 | lune-bebe | brun-adulte |
 | 2 | pluie-adulte | cocon-bebe |
-| 3 | vagues-adulte | ventilateur |
-| 4 | rose-nuit | blanc-focus |
+| 3 | vagues-adulte | sèche-cheveux (à créer) |
+| 4 | ventilateur | rose-nuit |
 
-Faire trois listes de lecture : « Bébé », « Dormir », « Se concentrer ».
+Faire quatre listes de lecture : « Bébé », « Dormir », « Nature », « Maison ».
 Ensuite, regarder dans YouTube Studio la durée moyenne de visionnage et les recherches qui amènent du monde, et développer les deux sons qui marchent le mieux.
 
 ## Trois points à surveiller

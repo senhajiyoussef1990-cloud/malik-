@@ -343,12 +343,13 @@ def miniature(v, sortie):
     im = Image.fromarray(a.clip(0, 255).astype(np.uint8)).resize((1280, 720), Image.LANCZOS)
     d = ImageDraw.Draw(im)
     lignes = v["miniature"]
-    t = 118
+    t = 270
     while max(d.textlength(l, font=police(t)) for l in lignes) > 760: t -= 4
     y = 360 - (len(lignes) * t * 1.08 + 100) / 2
     for l in lignes:
         d.text((64, y), l, font=police(t), fill="#ffffff"); y += t * 1.08
-    d.text((68, y + 22), v["sous_titre"], font=police(50, False), fill=v["couleurs"][2])
+    d.text((68, y + 22), v["sous_titre"], font=police(72, False), fill=v["couleurs"][2])
+    d.text((68, 640), "Lunora", font=police(34, False), fill="#ffffff")
     im.save(sortie, quality=92)
 
 
@@ -378,14 +379,15 @@ def main():
     if not o.video: a.error("indiquez une vidéo, ou --liste")
     if o.duree < 10: a.error("durée minimale : 10s")
     v = videos[o.video]
-    noir = secondes(v.get("noir", "1h")) if o.noir is None else o.noir
+    noir = secondes(v.get("noir", "5m")) if o.noir is None else o.noir
     tmp = o.sortie / f".travail-{v['id']}"; tmp.mkdir(exist_ok=True)
     print("1/4 son", flush=True); ecrire_son(v["son"], tmp / "son.wav")
     print("2/4 image (l'étape la plus longue)", flush=True); ecrire_images(v, tmp)
     print("3/4 montage", flush=True); monter(v, o.duree, noir, tmp, o.sortie / f"{v['id']}.mp4")
     print("4/4 miniature et textes", flush=True); miniature(v, o.sortie / f"{v['id']}.jpg")
     (o.sortie / f"{v['id']}.txt").write_text(
-        f"TITRE\n{v['titre']}\n\nDESCRIPTION\n{v['description']}\n\n{cat['pied'][v['public']]}\n\nTAGS\n{', '.join(v['tags'])}\n")
+        f"TITRE\n{v['titre']}\n\nDESCRIPTION\n{v['description']}\n\n{cat['pied'][v['public']]}\n\n"
+        f"TITRE (ANGLAIS)\n{v['titre_en']}\n\nDESCRIPTION (ANGLAIS)\n{v['description_en']}\n\n{cat['pied_en'][v['public']]}\n\nTAGS\n{', '.join(v['tags'])}\n")
     for f in tmp.iterdir(): f.unlink()
     tmp.rmdir()
     print("Terminé :", o.sortie / f"{v['id']}.mp4")
