@@ -4,7 +4,15 @@ import habillage as HB, marche as MA
 def modele(c, f=.16):
     """volume : bord droit et bas légèrement ombrés, blanc pur ramené à un blanc de papier"""
     al = c[..., 3] / 255; o = np.clip(al - AR.decale(al, -26, -20), 0, 1); o = cv2.GaussianBlur(o, (0, 0), 9) * al; v = c.copy(); v[..., :3] = np.minimum(v[..., :3], 243 * al[..., None]) * (1 - f * o[..., None]); return v
-def net_im(b, trous=()): return modele(detoure(b, list(trous), None, vides=False))
+def bouche_fuites(b, r=3):
+    """le fond n'entre pas dans le dessin par une ouverture du trait plus étroite que 2 r pixels : ces zones deviennent un blanc très légèrement gris, que le détourage garde"""
+    from scipy import ndimage as ndi
+    a = b.astype(np.int16); clair = (a.min(2) >= 233) & (a.max(2) - a.min(2) < 16); e = np.pad(clair, r + 1, constant_values=True); e = ndi.binary_erosion(e, iterations=r)[r + 1:-r - 1, r + 1:-r - 1]; lab, n = ndi.label(e); bord = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    fond = ndi.binary_dilation(np.isin(lab, list(bord)), iterations=r + 3, mask=clair); v = b.copy(); v[clair & ~fond] = 231; return v, clair & ~fond
+SERRE = set()                                                            # personnages au trait ouvert : détourage serré
+def net_im(b, trous=(), serre=False):
+    if not serre: return modele(detoure(b, list(trous), None, vides=False))
+    v, z = bouche_fuites(b); c = detoure(v, list(trous), None, vides=False); k = z & (c[..., 3] > 250); c[k, :3] = np.minimum(b[k], 250); return modele(c)
 @functools.lru_cache(None)
 def net(nom, trous=()):
     """dessin en gris sur fond blanc → calque (les visages blancs restent pleins)"""
@@ -59,12 +67,12 @@ def visage(n, bouche="base", yeux="base"):
         v = accorde(o, cv2.resize(lire(f), (l, h), interpolation=cv2.INTER_AREA)); a = cv2.GaussianBlur(polygone(b.shape[:2], zone).astype(np.float32), (0, 0), 2.)[..., None]; p = r.copy(); p[y:y + h, x:x + l] = v; r = r * (1 - a) + p * a
     return r.clip(0, 255).astype(np.uint8)
 @functools.lru_cache(None)
-def tete_nb(n, bouche="base", yeux="base"): c = net_im(visage(n, bouche, yeux)); return calque(c, polygone(c.shape, CONTOUR[n]), .7) if n in CONTOUR else c
+def tete_nb(n, bouche="base", yeux="base"): c = net_im(visage(n, bouche, yeux), serre=n in SERRE); return calque(c, polygone(c.shape, CONTOUR[n]), .7) if n in CONTOUR else c
 @functools.lru_cache(None)
 def corps_nb(n, sorte="corps"):
     b = lire(f"{B1}/nb_{n}.png").copy(); f = f"{B1}/nb_{n}_{sorte}.png"
     if os.path.exists(f): d_ = lire(f); b[:len(d_)] = accorde(b[:len(d_)], d_)
-    c = net_im(b)
+    c = net_im(b, serre=n in SERRE)
     for P in SANS.get(n, ()): c = calque(c, ~polygone(c.shape, P), .6)
     return c
 SANS = {"vendeur": ([(547, 401), (541, 412), (533, 426), (526, 444), (522, 466), (522, 482), (527, 496), (533, 504), (541, 509), (565, 509), (565, 401)], [(333, 397), (331, 421), (324, 446), (320, 466), (318, 473), (298, 473), (298, 397)])}      # emmanchures : la manche passe derrière la couture

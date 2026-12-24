@@ -10,7 +10,7 @@ charge("conseiller", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22)
 telephone_de("banque"); EP.update(num=38, nom="EP38_Le_faux_conseiller_bancaire", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
 def pop(im, c, t, t0, x, y, deg=0., k=1., d=.4, op=1.): HB.tourne(im, c, x, y, k * r(seg(t, t0, t0 + d)), deg, op) if t > t0 else None
 XG, XD, YTAB = 322, 800, ep38_rig.YTAB                                   # fauteuil à gauche, renard à droite
-CADRES.update({"cache": (1.50, 372, 830), "assis": (1.62, 372, 930), "assis_serre": (1.86, 372, 880), "r_droite": (1.62, 716, 880), "r_serre": (1.92, 748, 850), "quiz": (1.04, 550, 850), "deux": (1.04, 550, 850)})
+CADRES.update({"cache": (1.42, 372, 790), "assis": (1.62, 372, 930), "assis_serre": (1.86, 372, 880), "r_droite": (1.62, 716, 880), "r_serre": (1.92, 748, 850), "quiz": (1.04, 550, 850), "deux": (1.04, 550, 850)})
 def m_cache(im, m, z, t, c, droite, gauche=None, bas=0., **o):
     """debout derrière le fauteuil : seuls la tête et les bras dépassent ; bas : il se baisse"""
     mouton(im, m, z, t, c, droite, gauche, corps="droit", sens=-1, x=XG, y=ep38_rig.YCACHE + bas, **o); meuble(im, m, z, "fauteuil", XG)
@@ -35,7 +35,7 @@ def appelant(nom, sous="Appel entrant…", l=900, h=210, coul=(28, 52, 96)):
 def p_deguise(t):
     """« Un numéro, ça se déguise. Raccroche. »"""
     c = C["deguise"]; q = "s02b"; im, m, z = salon(t, c, C["allons"] - c, "r_droite"); d_ = mot(q, "déguise") - .15; ra = mot(q, "Raccroche") - .15; r_mur(im, m, z, t, c, [(c, "paume"), (d_, "ouvre"), (ra, "doigt")], k=q, yeux=lambda v: "sourcil" if v > d_ else "camera", g=12)
-    pop(im, appelant("MA BANQUE"), t, c + .05, 540, 230, TOUR(t, .8)); pop(im, X.tampon("DÉGUISÉ ?", 150), t, d_, 640, 250, -9, d=.22); return im
+    pop(im, appelant("MA BANQUE"), t, c + .05, 540, 230, TOUR(t, .8)); pop(im, X.tampon("DÉGUISÉ ?", 130), t, d_, 690, 345, -7, d=.22); return im
 def p_allons(t): c = C["allons"]; q = "s02b"; return entre(t, c + .72, PLAN2, c + .30, lambda: HB.film(p_coffre(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kR=q, inverse=True))
 def p_quoi(t): c = C["quoi"]; return sort(t, c, lambda: HB.film(p_disparu(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kM="s08a", inverse=True, g=42))
 def p_manteau(t):
