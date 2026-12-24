@@ -215,4 +215,6 @@ def tire(t, v, y0, cap=0.):
 def _r_tire(t): tire(t, .30, .15)
 def _r_tire2(t): tire(t, .26, -.05)
 def _r_faible(t): w = TAU / 3; R_.marche(t, 0, 0, .10, dz=-.075 + .012 * math.sin(w * t), pas=.31, amp=.02, tete=.20 + .035 * math.sin(w * t), cote=.03 * math.sin(w * t + 1), ecart=1.20, ant=.12, W=w)
+for _t in (0., 1.2, 2.4): globals()['_' + PLAN](_t)   # pattes et antennes ne naissent qu'à la première pose : on pose avant de lister ce qui bouge
+ACTEURS[:] = [o for o in bpy.data.objects if o.name not in AVANT]
 rendu(globals()['_' + PLAN], ACTEURS)
