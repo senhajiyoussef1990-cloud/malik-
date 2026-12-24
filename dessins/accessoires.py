@@ -197,3 +197,20 @@ def note_musique(h=110, coul=(250, 250, 250), double=False):
         if double: d.line([((P[0][0] + h * .13) * k, (P[0][1] - h * .60) * k), ((P[1][0] + h * .13) * k, (P[1][1] - h * .60) * k)], fill=cz, width=int((h * .13 + 2 * w) * k))
         else: d.line([((P[0][0] + h * .13) * k, (P[0][1] - h * .60) * k), ((P[0][0] + h * .38) * k, (P[0][1] - h * .38) * k)], fill=cz, width=int((h * .10 + 2 * w) * k))
     return fini(im)
+# --------------------------------------------------------------- épisode 41 : l'appli de rencontre
+@functools.lru_cache(32)
+def coeur(h=120, coul=(226, 60, 84), nb=False):
+    im, d, k = toile(int(h * 1.2), int(h * 1.15)); t = np.linspace(0, 2 * np.pi, 90); X_ = 16 * np.sin(t) ** 3; Y_ = -(13 * np.cos(t) - 5 * np.cos(2 * t) - 2 * np.cos(3 * t) - np.cos(4 * t)); s = h / 34; P = [((h * .6 + x * s) * k, (h * .53 + y * s) * k) for x, y in zip(X_, Y_)]
+    d.polygon(P, fill=((236,) * 3 if nb else coul) + (255,)); d.line(P + P[:2], fill=I, width=int(max(4, h * .05) * k), joint="curve"); return fini(im)
+@functools.lru_cache(64)
+def profil(i, l=360, nb=False):
+    """carte de profil inventée : une silhouette, un prénom, un cœur et une croix"""
+    h = int(l * 1.36); im, d, k = toile(l + 20, h + 20); F_ = ((196, 214, 240), (246, 214, 190), (206, 232, 206), (238, 206, 226), (250, 232, 176)); f = (lambda c: ((int(sum(c) / 3),) * 3 if nb else c) + (255,)); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, (h + 10) * k], l * .09 * k, fill=(250, 250, 250, 255), outline=I, width=6 * k); d.rounded_rectangle([(10 + l * .07) * k, (10 + l * .07) * k, (10 + l * .93) * k, (10 + l * .86) * k], l * .06 * k, fill=f(F_[i % 5]), outline=I, width=4 * k)
+    cx = 10 + l / 2; g = f(((92, 74, 66), (60, 60, 84), (150, 96, 56), (70, 92, 84), (120, 70, 90))[(i * 3) % 5]); d.pieslice([(cx - l * .27) * k, (10 + l * .56) * k, (cx + l * .27) * k, (10 + l * 1.16) * k], 180, 360, fill=g, outline=I, width=4 * k); d.ellipse([(cx - l * .145) * k, (10 + l * .19) * k, (cx + l * .145) * k, (10 + l * .53) * k], fill=f((250, 222, 200)), outline=I, width=4 * k)
+    d.chord([(cx - l * .155) * k, (10 + l * .16) * k, (cx + l * .155) * k, (10 + l * .44) * k], 180 + 12 * (i % 3), 360 - 10 * (i % 2), fill=g, outline=I, width=3 * k); y = 10 + l * 1.12; [d.ellipse([(x - l * .13) * k, (y - l * .13) * k, (x + l * .13) * k, (y + l * .13) * k], fill=f(c), outline=I, width=4 * k) for x, c in ((cx - l * .2, (240, 240, 240)), (cx + l * .2, (226, 60, 84)))]
+    q = l * .055; [d.line([((cx - l * .2 - q) * k, (y - q * s) * k), ((cx - l * .2 + q) * k, (y + q * s) * k)], fill=I, width=int(l * .03 * k)) for s in (1, -1)]; t = np.linspace(0, 2 * np.pi, 60); s = l * .0045; d.polygon([((cx + l * .2 + 16 * np.sin(a) ** 3 * s) * k, (y - (13 * np.cos(a) - 5 * np.cos(2 * a) - 2 * np.cos(3 * a) - np.cos(4 * a)) * s) * k) for a in t], fill=(255, 255, 255, 255)); return fini(im)
+@functools.lru_cache(16)
+def chrono(txt, l=330, nb=False):
+    """petit minuteur rond"""
+    im, d, k = toile(l + 20, l + 60); c = l / 2 + 10; y = l / 2 + 46; d.rounded_rectangle([(c - 26) * k, 8 * k, (c + 26) * k, 60 * k], 8 * k, fill=(180, 180, 180, 255), outline=I, width=5 * k); d.ellipse([12 * k, 48 * k, (l + 8) * k, (l + 44) * k], fill=((130,) * 3 if nb else (206, 44, 40)) + (255,), outline=I, width=7 * k); q = l * .10; d.ellipse([(12 + q) * k, (48 + q) * k, (l + 8 - q) * k, (l + 44 - q) * k], fill=(252, 252, 248, 255), outline=I, width=4 * k)
+    ls = txt.split("\n"); [_txt(d, k, c, y + (i - (len(ls) - 1) / 2) * l * .25, s, l * (.29 if i == 0 else .17), ENCRE) for i, s in enumerate(ls)]; return fini(im)

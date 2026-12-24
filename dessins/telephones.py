@@ -32,7 +32,21 @@ def ecran_montre(d, k):
     """note de sommeil : 42 / 100"""
     f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=(255,) * 4: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(24, 26, 48, 255)); T(83.5, 34, "SOMMEIL", 36, (178, 190, 255, 255))
     d.arc([24 * k, 70 * k, 143 * k, 189 * k], 0, 360, fill=(70, 74, 110, 255), width=13 * k); d.arc([24 * k, 70 * k, 143 * k, 189 * k], -90, 61, fill=(232, 74, 60, 255), width=13 * k); T(83.5, 128, "42", 66); T(83.5, 228, "SUR 100", 34, (255, 140, 124, 255))
-ECRANS = {"numero": ecran_numero, "montre": ecran_montre, "raison": ecran_raison, "livraison": ecran_livraison, "salle": ecran_salle, "banque": ecran_banque}
+def ecran_rencontre(d, k):
+    """un profil inventé, une croix et un cœur"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=I: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(255, 224, 230, 255)); T(83.5, 28, "RENCONTRE", 29, (206, 44, 74, 255)); d.rounded_rectangle([26 * k, 50 * k, 141 * k, 184 * k], 12 * k, fill=(196, 214, 240, 255), outline=I, width=3 * k)
+    d.pieslice([44 * k, 130 * k, 123 * k, 238 * k], 180, 360, fill=(92, 74, 66, 255), outline=I, width=3 * k); d.ellipse([61 * k, 72 * k, 106 * k, 126 * k], fill=(250, 222, 200, 255), outline=I, width=3 * k); d.chord([60 * k, 68 * k, 107 * k, 112 * k], 190, 350, fill=(92, 74, 66, 255), outline=I, width=3 * k)
+    d.rectangle([20 * k, 186 * k, 147 * k, 246 * k], fill=(255, 224, 230, 255)); [d.ellipse([(x - 27) * k, 194 * k, (x + 27) * k, 248 * k], fill=c, outline=I, width=3 * k) for x, c in ((50, (255,) * 4), (117, (226, 60, 84, 255)))]; [d.line([(39 * k, (221 - 11 * s_) * k), (61 * k, (221 + 11 * s_) * k)], fill=I, width=6 * k) for s_ in (1, -1)]
+    d.polygon([(117 * k, 236 * k), (101 * k, 218 * k), (103 * k, 208 * k), (111 * k, 206 * k), (117 * k, 213 * k), (123 * k, 206 * k), (131 * k, 208 * k), (133 * k, 218 * k)], fill=(255,) * 4)
+def ecran_pourboire(d, k):
+    """terminal : 10, 15, 20 %"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=I: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(236, 240, 246, 255)); T(83.5, 30, "POURBOIRE", 31)
+    for i, s in enumerate(("10 %", "15 %", "20 %")): d.rounded_rectangle([18 * k, (56 + 66 * i) * k, 149 * k, (114 + 66 * i) * k], 12 * k, fill=(46, 125, 80, 255), outline=I, width=3 * k); T(83.5, 84 + 66 * i, s, 42, (255,) * 4)
+def ecran_roue(d, k):
+    """« gagné ! − 20 % »"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=I: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(255, 226, 120, 255)); C_ = ((226, 60, 84), (250, 250, 250), (64, 132, 214), (250, 250, 250), (46, 160, 84), (250, 250, 250), (240, 150, 40), (250, 250, 250))
+    [d.pieslice([23 * k, 14 * k, 144 * k, 135 * k], 45 * i, 45 * i + 45, fill=c + (255,), outline=I, width=2 * k) for i, c in enumerate(C_)]; d.ellipse([70 * k, 61 * k, 97 * k, 88 * k], fill=I); d.polygon([(83.5 * k, 28 * k), (72 * k, 4 * k), (95 * k, 4 * k)], fill=I); T(83.5, 168, "GAGNÉ !", 46, (206, 44, 40, 255)); d.rounded_rectangle([16 * k, 196 * k, 151 * k, 252 * k], 10 * k, fill=(206, 44, 40, 255), outline=I, width=3 * k); T(83.5, 223, "− 20 %", 46, (255,) * 4)
+ECRANS = {"rencontre": ecran_rencontre, "pourboire": ecran_pourboire, "roue": ecran_roue, "numero": ecran_numero, "montre": ecran_montre, "raison": ecran_raison, "livraison": ecran_livraison, "salle": ecran_salle, "banque": ecran_banque}
 def fabrique(nom, inverse):
     b = cv2.imread(f"{ICI}/brut/main_mouton_tel_1.png").astype(np.float32); im, d, k = HB.toile(L_, H_); ECRANS[nom](d, k); c = HB.fini(im)[:H_, :L_, :3]
     if inverse: c = c[:, ::-1]
