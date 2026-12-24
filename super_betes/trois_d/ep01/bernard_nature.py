@@ -256,4 +256,4 @@ def _b_souris(t):
     for c in (-1, 1): L += patte(c * .105, -.27, .012, 1, c); L += patte(c * .235, .02, .012, 0, c)
     TU.pose(L, lambda V, u, k_: mx(T1(ROS * .92, len(V)), T1(A3(.26, .17, .135), len(V)), np.where(k_ == 0, .55 + .30 * np.cos(u * 190), .12 * (.5 + .5 * bruit(V, 30, 1)))))
 pose(0.); ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]   # pattes et queues naissent à la première pose
-rendu(pose, ACTEURS, ombre=.6, marge=.10)
+rendu(pose, ACTEURS, ombre=.6, marge=.55 if PLAN == 'b_file' else .10)   # galerie de face : l'ombre vient vers nous, zone large
