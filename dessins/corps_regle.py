@@ -1,0 +1,31 @@
+"""Découpe les nouveaux corps (brut/…) : fond blanc, ombre au sol et caisse verte effacés → zones/corps_<qui>_<nom>.png
+usage : python corps_regle.py <qui> <nom> <dessin brut> """
+import sys, cv2, numpy as np, os
+from scipy import ndimage as ndi
+ICI = os.path.dirname(os.path.abspath(__file__))
+def decoupe(b):
+    a = b.astype(int); h = cv2.cvtColor(b, cv2.COLOR_BGR2HSV); vert = (h[..., 0] > 36) & (h[..., 0] < 90) & (h[..., 1] > 60) & (h[..., 2] > 50); lab, n = ndi.label(vert); t = ndi.sum(vert, lab, range(1, n + 1)) if n else []; vert = np.isin(lab, 1 + np.where(np.array(t) > 400)[0]); vert = ndi.binary_dilation(vert, iterations=1)
+    clair = (a.min(2) > 150) & (a.max(2) - a.min(2) < 20)                 # papier et ombre grise
+    lab, n = ndi.label(clair | vert); bord = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}; v_ = set(np.unique(lab[vert])) - {0}; fond = np.isin(lab, list(bord | v_))
+    # les zones claires fermées (chemise, pochette, chaussettes) restent ; les arêtes de la caisse sont trop fines pour rester
+    o = ~fond; gros = ndi.binary_opening(o, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13)).astype(bool)); garde = o & ndi.binary_dilation(gros, iterations=4)
+    lab, n = ndi.label(garde); t = ndi.sum(garde, lab, range(1, n + 1)); garde = np.isin(lab, 1 + np.where(t > 900)[0]); garde = ndi.binary_fill_holes(garde) & ~fond
+    al = cv2.GaussianBlur(garde.astype(np.float32), (0, 0), .8); al = np.clip((al - .35) / .5, 0, 1)
+    r = b.astype(np.float32); bd = ndi.binary_dilation(~garde, iterations=3) & garde; g = r[..., 1] - np.maximum(r[..., 0], r[..., 2]); r[..., 1] -= np.clip(g, 0, 255) * bd        # reflet vert ou blanc du bord ramené au trait
+    s = np.clip((r.mean(2) - 110) / 60, 0, 1) * (ndi.binary_dilation(~garde, iterations=2) & garde); al = al * (1 - .9 * s); return np.dstack([r, al * 255]).clip(0, 255).astype(np.uint8)
+def sans_manches(b, graines, cotes=None):
+    """retire les manches crème du mouton : zone claire partie des points donnés, et son trait extérieur ; le trait qui borde le gilet reste"""
+    a = b.astype(int); creme = (a.min(2) > 118) & (a[..., 2] - a[..., 0] < 75); lab, n = ndi.label(creme); S = np.isin(lab, [lab[y, x] for x, y in graines]); assert S.sum() < 150000, "les points tombent dans le fond"
+    S = ndi.binary_closing(S, iterations=4); hsv = cv2.cvtColor(b, cv2.COLOR_BGR2HSV); orange = ndi.binary_opening((hsv[..., 0] > 3) & (hsv[..., 0] < 18) & (hsv[..., 1] > 150) & (hsv[..., 2] > 110), iterations=2); garde = ndi.binary_dilation(orange, iterations=9)
+    v = b.copy(); v[(ndi.binary_dilation(S, iterations=11) & ~garde) | (S & ~ndi.binary_dilation(orange, iterations=2))] = 255
+    if cotes:                                                              # bords du gilet tracés à la main : plus de miettes de manche
+        for x0, P in zip((0, b.shape[1]), cotes): z = np.zeros(b.shape[:2], np.uint8); cv2.fillPoly(z, [np.int32([(x0, P[0][1]), *P, (x0, P[-1][1])])], 1); v[z > 0] = 255
+    return v
+COTES = {"corps_mouton_debout": ([(304, 190), (303, 222), (299, 330), (304, 430), (301, 480), (297, 538)], [(528, 190), (529, 222), (528, 330), (526, 430), (533, 480), (543, 538)])}
+COU = {"mouton": (462, 470), "renard": (418, 296)}
+# taille du dessin (par rapport à la tête et aux bras) et point du dessin où tombe le pivot du cou
+REGLE = {"droit": (.86, (418, 212))}
+MANCHES = {"corps_mouton_debout": [(265, 400), (250, 600), (250, 645), (575, 400), (595, 580), (598, 645), (250, 677), (598, 677)]}
+if __name__ == "__main__":
+    q, n, f = sys.argv[1:4]; b = cv2.imread(f"{ICI}/brut/{f}.png"); b = sans_manches(b, MANCHES[f], COTES.get(f)) if f in MANCHES else b; c = decoupe(b); f_, (ax, ay) = REGLE.get(n if q == "mouton" else "r_" + n, (1., COU[q])); cx, cy = COU[q]; c = c.astype(np.float32); c[..., :3] *= c[..., 3:] / 255; c = cv2.warpAffine(c, np.float32([[f_, 0, cx - f_ * ax], [0, f_, cy - f_ * ay]]), (960, 1440), flags=cv2.INTER_AREA); c[..., :3] /= np.maximum(c[..., 3:] / 255, .02); c = c.clip(0, 255).astype(np.uint8)
+    cv2.imwrite(f"{ICI}/zones/corps_{q}_{n}.png", c); ys, xs = np.where(c[..., 3] > 128); print(q, n, "cadre", xs.min(), ys.min(), xs.max(), ys.max())

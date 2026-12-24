@@ -5,6 +5,8 @@ sys.argv = sys.argv[:1]
 from ep99_plus import *
 import ep99_base as _B
 from ep99 import acteur9
+from pantins import pantin, CORPS
+import pantins
 MOTS, T, C, PLANS, LEV, CLE = {}, {}, {}, [], {}, {}
 EP = {}                                                                  # réglages de l'épisode : dossier, titre, sous-titre, TOTAL…
 
@@ -79,21 +81,40 @@ def gauche_renard(seq, t):
         if a_ == "croise" != b_: K += [(t0, L0), (t0 + .10, (105, 131, -3, 150, -2)), (t0 + .40, (92, 156, 106, 138, 112)), (t0 + .58, (97, 156, 90, 138, 88)), (t0 + 1.0, (95, 156, 94, 138, 93))]
         elif b_ == "croise" != a_: K += [(t0, (95, 156, 94, 138, 93)), (t0 + .16, (92, 156, 106, 138, 112)), (t0 + .44, (105, 131, -3, 150, -2)), (t0 + .60, L0)]
     return canal(t, K)
-def renard(im, m, z, t, c, seq, k=None, x=None, y=None, e=None, yeux="camera", base=0., amp=1., g=1, fin=None, clin=None):
-    """seq : [(instant, nom de pose)] ; k : réplique dite (None : il écoute)"""
+# gestes en plus : mains sur les hanches, dans le dos, bras gauche indépendant (RG), assis dans le fauteuil
+RD.update({"hanche": ((48, 128, 140, 112, 130), "r_repos"), "dos": ((68, 140, 116, 120, 120), None, "derriere")})
+RG = {"corps": ((95, 156, 94, 138, 93), "r_repos"), "croise": (L0, "r_repos"), "hanche": ((132, 128, 40, 112, 50), "r_repos", False), "dos": ((112, 140, 64, 120, 60), None, "derriere"), "ouvre": ((118, 130, 210, 110, 202), "r_paume", True), "paume": ((102, 130, 204, 99, 201), "r_paume", True)}
+RD.update({"menton": ((80, 72, 231, 128, 264), "r_doigt"), "accoudoir": ((60, 124, 98, 72, 94), "r_repos"), "poche": ((78, 138, 112, 112, 100), None)})
+RG.update({"accoudoir": ((120, 124, 82, 72, 86), "r_repos"), "poche": ((102, 138, 68, 112, 80), None), "haut": ((121, 130, 237, 111, 241), "r_paume", True)})
+def main_pose(seq, t, table):
+    """(main, miroir, derrière) de la pose visée"""
+    return main_de([(a_, None) for a_, _ in seq], t, [table[n][1:] for _, n in seq])
+def renard(im, m, z, t, c, seq, k=None, x=None, y=None, e=None, yeux="camera", base=0., amp=1., g=1, fin=None, clin=None, corps="debout", sens=1, gauche=None, devant=None):
+    """seq : [(instant, nom de pose)] pour le bras à droite du dessin, gauche : idem pour l'autre bras (sinon il suit) ; k : réplique dite (None : il écoute) ; corps : voir pantins.CORPS ; sens=-1 : il regarde vers la gauche"""
     P = [(a_, RD[n][0]) for a_, n in seq]; Rb = canal(t, suite_bras(P, k)); f = tete(k, c, amp, base, g); y_ = "clin" if clin and clin[0] < t < clin[1] else bat(t, c, fin or c + 9, g) and "yeux" or (yeux(t) if callable(yeux) else yeux)
-    acteur(im, m, z, "renard", XR if x is None else x, YR if y is None else y, KR if e is None else e, t, (gauche_renard(seq, t), "r_repos"), (Rb, main_de(P, t, [RD[n][1] for _, n in seq])), dit("renard", k, t) if k else "base", y_, buste(k, c)(t), f(t))
+    G_ = (canal(t, suite_bras([(a_, RG[n][0]) for a_, n in gauche], k, (3, 1, 5, 2, 6))), *main_pose(gauche, t, RG)) if gauche else (gauche_renard(seq, t), "r_repos")
+    return pantin(im, m, z, "renard", corps, XR if x is None else x, YR if y is None else y, KR if e is None else e, t, G_, (Rb, *main_pose(seq, t, RD)), dit("renard", k, t) if k else "base", y_, buste(k, c)(t), f(t), sens=sens, devant=devant)
 # mouton : le téléphone dans une main, l'autre bras joue
 import mains as _M
 from PIL import ImageFilter
 _M.FICHIERS["m_tel"] = ("main_mouton_tel", (70.8, 195), 270)
-def regle_tel(ancre, direction): _M.FICHIERS["m_tel"] = ("main_mouton_tel", ancre, direction)
+_M.FICHIERS["m_tel_inv"] = ("main_mouton_tel_inv", (70.8, 195), 270)
+def telephone_de(nom):
+    """écran du téléphone de l'épisode : zones/main_mouton_tel_<nom>.png (et _inv, à l'endroit quand le mouton est retourné)"""
+    _M.FICHIERS["m_tel"] = (f"main_mouton_tel_{nom}", (70.8, 195), 270); _M.FICHIERS["m_tel_inv"] = (f"main_mouton_tel_{nom}_inv", (70.8, 195), 270)
 MG = {"tel": (122, 128, 226, 96, 262), "tel_haut": (150, 122, 246, 104, 268), "tel_bas": (108, 132, 200, 84, 236)}
 MD = {"haut": ((21, 108, 298, 90, 312), "m_ouverte"), "ouvre": ((30, 108, 318, 92, 334), "m_ouverte"), "montre": ((55, 117, 180, 99, 187), "m_doigt"), "joue": ((53, 112, 215, 98, 224), "m_doigt"), "bas": ((70, 117, 120, 88, 118), "m_ouverte"), "un": ((26, 108, 296, 90, 300), "m_doigt")}
-def mouton(im, m, z, t, c, droite, gauche=None, k=None, x=None, y=None, e=None, yeux="base", muet="ferme", base=0., amp=1., g=2, fin=None, oreilles_=0., saut=0., ecran=None):
-    """droite / gauche : [(instant, nom)] ; muet : bouche au repos ; oreilles_ : degrés vers le bas"""
-    gauche = gauche or [(c, "tel")]; P = [(a_, MD[n][0]) for a_, n in droite]; G = [(a_, MG[n]) for a_, n in gauche]; Rb = canal(t, suite_bras(P, k)); Lb = canal(t, suite_bras(G, k, (3, 1, 5, 2, 6))); f = tete(k, c, amp, base, g); o = retard(f, t); b = dit("mouton", k, t) if k and T[k] - .02 <= t < fin_de(k) else muet(t) if callable(muet) else muet
-    acteur9(im, m, z, "mouton", XM if x is None else x, YM if y is None else y, KM if e is None else e, t, (Lb, "m_tel"), (Rb, main_de(P, t, [MD[n][1] for _, n in droite])), b, bat(t, c, fin or c + 9, g) or (yeux(t) if callable(yeux) else yeux), buste(k, c, .8)(t), f(t), o - oreilles_, o + oreilles_, saut)
+MG_ = lambda n: (MG[n], "m_tel") if isinstance(MG[n][0], (int, float)) else MG[n]
+MG.update({"tete": ((150, 122, 246, 104, 300), "m_ouverte", True), "hanche": ((130, 118, 40, 96, 60), "m_dos"), "bas": ((108, 122, 78, 96, 80), "m_dos"), "ouvre": ((150, 108, 222, 92, 206), "m_ouverte", True), "haut": ((159, 108, 242, 90, 228), "m_ouverte", True)})
+MD.update({"tete": ((21, 108, 298, 90, 240), "m_ouverte"), "hanche": ((50, 108, 140, 92, 120), "m_ouverte")})
+MD.update({"cote": ((80, 116, 90, 92, 90), "m_dos", True), "coeur": ((74, 112, 197, 92, 203), "m_dos", True), "genou": ((74, 112, 118, 88, 112), "m_dos", True)})
+MG.update({"cote": ((100, 116, 90, 92, 90), "m_dos"), "genou": ((106, 112, 64, 88, 70), "m_dos"), "coeur": ((106, 112, -17, 92, -23), "m_dos")})
+def mouton(im, m, z, t, c, droite, gauche=None, k=None, x=None, y=None, e=None, yeux="base", muet="ferme", base=0., amp=1., g=2, fin=None, oreilles_=0., saut=0., ecran=None, corps="debout", sens=1, devant=None):
+    """droite / gauche : [(instant, nom)] ; muet : bouche au repos ; oreilles_ : degrés vers le bas ; corps, sens : voir renard()"""
+    gauche = gauche or [(c, "tel")]; P = [(a_, MD[n][0]) for a_, n in droite]; G = [(a_, MG_(n)[0]) for a_, n in gauche]; Rb = canal(t, suite_bras(P, k)); Lb = canal(t, suite_bras(G, k, (3, 1, 5, 2, 6))); f = tete(k, c, amp, base, g); o = retard(f, t); b = dit("mouton", k, t) if k and T[k] - .02 <= t < fin_de(k) else muet(t) if callable(muet) else muet
+    ye = bat(t, c, fin or c + 9, g) or (yeux(t) if callable(yeux) else yeux); XX, YY, EE = XM if x is None else x, YM if y is None else y, KM if e is None else e; mg = main_de(G, t, [MG_(n)[1:] for _, n in gauche]); md = main_de(P, t, [MD[n][1:] for _, n in droite])
+    if saut > .5 and corps == "debout" and sens > 0: return acteur9(im, m, z, "mouton", XX, YY, EE, t, (Lb, *mg), (Rb, *md), b, ye, buste(k, c, .8)(t), f(t), o - oreilles_, o + oreilles_, saut)
+    return pantin(im, m, z, "mouton", corps, XX, YY, EE, t, (Lb, *mg), (Rb, *md), b, ye, buste(k, c, .8)(t), f(t), o - oreilles_, o + oreilles_, sens=sens, devant=devant)
 
 # --------------------------------------------------------------- le filou : le même homme, une casquette différente
 @functools.lru_cache(None)
@@ -140,9 +161,10 @@ def cliente(im, m, z, t, c, droite, k=None, x=330, y=1700, e=.94, muet="base", a
     return humain(im, m, z, "cliente", x, y, e, t, b, "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else "base", buste(k, c)(t), f(t), None, ((478, 458), canal(t, suite_bras(P, k)), n[1], n[2]))
 
 # --------------------------------------------------------------- salon, télé, quiz, fin : plans communs
+CADRES = {}                                                              # cadrages propres à l'épisode : nom → (zoom, x, y)
 def salon(t, c, d, qui, zoom=.03):
     """cadrages du salon : « mouton », « renard », « renard_large », « deux »"""
-    z, cx, cy = {"mouton": (1.55, 784, 1062), "mouton_serre": (1.62, 814, 1000), "renard": (1.92, 402, 872), "renard_large": (1.42, 432, 770), "deux": (1.04, 574, 860), "quiz": (1.0, 540, 716)}[qui]; return vue(z, cx, cy, t, c, d, zoom)
+    z, cx, cy = {"mouton": (1.55, 784, 1062), "mouton_serre": (1.62, 814, 1000), "renard": (1.92, 402, 872), "renard_large": (1.42, 432, 770), "deux": (1.04, 574, 860), "quiz": (1.0, 540, 716), **CADRES}[qui]; return vue(z, cx, cy, t, c, d, zoom)
 @functools.lru_cache(None)
 def titre_ep():
     im = Image.new("RGBA", (W, 330)); d = ImageDraw.Draw(im); y = 96
@@ -155,12 +177,14 @@ def entre(t, t0, t1, tv, contenu, persos):
 def sort(t, c, contenu, persos, d=.86): return traverse(1 - ss(seg(t, c + .04, c + .04 + d)), contenu(), persos)
 def duo_tele(im, v, z, t, c, seqR, droite, kR=None, kM=None, muet="ferme", yeuxR="base", yeuxM="base", baseM=0., baseR=0., oreilles_=0.):
     mouton(im, v(1), z, t, c, droite, k=kM, x=806, y=1985, e=.92, muet=muet, yeux=yeuxM, base=baseM, oreilles_=oreilles_); renard(im, v(-1), z, t, c, seqR, k=kR, x=262, y=2010, e=.98, yeux=yeuxR, base=baseR)
-def quiz(t, c, q, r, question, A_, B_, droite, attente=3., r0=None):
+def quiz(t, c, q, r, question, A_, B_, droite, attente=3., r0=None, persos=None):
     """q : réplique de la question, r : « Réponse B. » ; trois secondes de réflexion"""
     q0 = fin_de(q) + .08; r0 = T[r]; im, m, z = salon(t, c, r0 + 2.2 - c, "quiz", .02); rep = t >= r0 + .42; kR = q if t < q0 else r if t >= r0 - .05 else None
-    seq = [(c, "doigt"), (q0 + .1, "croise"), (r0 - .05, "haut")] if T[q] < c else [(c, "croise"), (T[q] + .02, "doigt"), (q0 + .1, "croise"), (r0 - .05, "haut")]
-    renard(im, m, z, t, c, seq, k=kR, yeux=lambda v: "camera" if v < q0 + 1.2 or v > r0 else "sourcil", amp=.8, g=3, fin=r0 + 3)
-    mouton(im, m, z, t, c, droite, muet="ferme" if t < r0 + .45 else "o" if t < r0 + .7 else "sourire", g=4, fin=r0 + 3, base=2 if q0 < t < r0 else 0)
+    if persos: persos(im, m, z, t, c, q0, r0, kR)                          # mise en scène propre à l'épisode
+    else:
+        seq = [(c, "doigt"), (q0 + .1, "croise"), (r0 - .05, "haut")] if T[q] < c else [(c, "croise"), (T[q] + .02, "doigt"), (q0 + .1, "croise"), (r0 - .05, "haut")]
+        renard(im, m, z, t, c, seq, k=kR, yeux=lambda v: "camera" if v < q0 + 1.2 or v > r0 else "sourcil", amp=.8, g=3, fin=r0 + 3)
+        mouton(im, m, z, t, c, droite, muet="ferme" if t < r0 + .45 else "o" if t < r0 + .7 else "sourire", g=4, fin=r0 + 3, base=2 if q0 < t < r0 else 0)
     HB.tourne(im, HB.carte(930, 200, (("À TON AVIS ?", 84, HB.ROUGE, 62), (question, 46, HB.ENCRE, 142))), 540, 175 - 330 * (1 - ss(seg(t, c, c + .28))), 1)
     for i, (le, li, d) in enumerate((("A", A_, .55), ("B", B_, .85))):
         e = HB.ressort(seg(t, c + d, c + d + .4)); juste = rep and le == "B"; k = e * (1 + (.10 * math.sin(math.pi * seg(t, r0 + .42, r0 + .72)) if le == "B" else 0)); op = 1 - .62 * ss(seg(t, r0 + .42, r0 + .7)) if le == "A" else 1; HB.tourne(im, HB.reponse(690, 168, le, li, 52, juste), 540, 390 + i * 188, k, 0, op)
@@ -169,11 +193,13 @@ def quiz(t, c, q, r, question, A_, B_, droite, attente=3., r0=None):
 @functools.lru_cache(8)
 def _rond(txt):
     im, d, k = HB.toile(190, 190); d.ellipse([10 * k, 10 * k, 180 * k, 180 * k], fill=HB.JAUNE + (255,), outline=HB.ENCRE + (255,), width=8 * k); d.text((95 * k, 92 * k), txt, font=HB.police(HB.OSW, 112 * k), fill=HB.ENCRE + (255,), anchor="mm"); return HB.fini(im)
-def commentaire(t, c, k):
+def commentaire(t, c, k, persos=None, cadre_="deux"):
     """« Dis-le en commentaire ! » : renard face à nous, mouton qui salue"""
-    im, m, z = salon(t, c, fin_de(k) + .5 - c, "deux", .02); t2 = mot(k, "Dis-le")
-    renard(im, m, z, t, c, [(c, "croise"), (T[k] - .02, "moi"), (t2 - .02, "paume")], k=k, x=XR - 46, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
-    mouton(im, m, z, t, c, [(c, "haut")] + [(c + .5 + .42 * i, ("ouvre", "haut")[i % 2]) for i in range(int((fin_de(k) + .4 - c - .5) / .42))], muet="sourire", x=XM - 26, g=8, amp=1.3)
+    im, m, z = salon(t, c, fin_de(k) + .5 - c, cadre_, .02); t2 = mot(k, "Dis-le")
+    if persos: persos(im, m, z, t, c, t2)
+    else:
+        renard(im, m, z, t, c, [(c, "croise"), (T[k] - .02, "moi"), (t2 - .02, "paume")], k=k, x=XR - 46, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
+        mouton(im, m, z, t, c, [(c, "haut")] + [(c + .5 + .42 * i, ("ouvre", "haut")[i % 2]) for i in range(int((fin_de(k) + .4 - c - .5) / .42))], muet="sourire", x=XM - 26, g=8, amp=1.3)
     e = HB.ressort(seg(t, t2 - .06, t2 + .4))
     if e > 0: HB.tourne(im, HB.carte(860, 150, (("DIS-LE EN COMMENTAIRE", 78, HB.ENCRE, 74),), HB.JAUNE), 540, 250, e, -1.5 + .8 * math.sin(t * 4)); HB.tourne(im, HB.fleche(110, 100, 90, (255, 255, 255)), 540, 400 + 14 * math.sin(t * 7), e)
     return im
@@ -201,3 +227,22 @@ def story(couv):
     HB.tourne(im, HB.carte(420, 92, ((n, 62, (255, 255, 255), 45),), HB.ROUGE), 540, 185, 1); HB.tourne(im, HB.texte(EP["titre"], 132 if len(EP["titre"]) < 15 else 108, (255, 255, 255), 10), 540, 325, 1)
     v = couv[0:1640, :]; v = cv2.copyMakeBorder(cv2.resize(v, (720, int(1640 * 720 / 1080)), interpolation=cv2.INTER_AREA), 14, 14, 14, 14, cv2.BORDER_CONSTANT, value=(255, 255, 255)); c = np.dstack([v.astype(np.float32), np.full(v.shape[:2], 255., np.float32)]); HB.tourne(im, c, 540, 1005, 1, 2.5)
     HB.tourne(im, HB.carte(800, 118, (("NOUVEL ÉPISODE  ·  LIEN EN BIO", 54, HB.ENCRE, 58),), (255, 255, 255), 0, 58), 540, 1690, 1); return im
+
+# --------------------------------------------------------------- plans variés (épisode 35 et suivants)
+def dos_tele(im, v, z, t, c, kR=None, kM=None, g=40, inverse=False, echelle=1.):
+    """tous deux vus de dos, devant la télé ; celui qui parle marque les mots de la tête ; inverse : le mouton à gauche"""
+    a, b = (278, 792) if inverse else (806, 262); fm = tete(kM, c, 1.1, 0, g); fr = tete(kR, c, .9, 0, g + 1)
+    pantins.de_dos(im, v(-1 if inverse else 1), z, "mouton", a, 1985, .92 * echelle, t, fm(t) + (2.5 if inverse else -2.5), sens=1); pantins.de_dos(im, v(1 if inverse else -1), z, "renard", b, 2030, 1.0 * echelle, t, fr(t) + (-2 if inverse else 2))
+
+# --------------------------------------------------------------- personnages de la fable : même jeu automatique pour tous
+EP_NB = {"vendeur": ((338, 438), (532, 440)), "cliente": ((338, 462), (478, 458))}      # épaules (à gauche, à droite de l'image)
+def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.95, muet="base", amp=1., base=0., g=50, fin=None, sens=1, yeux="base", extra=None, corp=None, devant=None, long=1.):
+    """personnage dessiné sans bras (dessins nb_<n>_corps, nb_<n>_tete_*) ; gauche / droite : [(instant, pose de FG / FD)] ; sens=-1 : retourné en entier"""
+    f = tete(k, c, amp, base, g); X, Y = m(x, y); p0 = SOL_NB[n]; G = place(X, Y, e * z, p0)
+    if sens < 0: G = G @ np.array([[-1, 0, 2 * p0[0]], [0, 1, 0], [0, 0, 1.]])
+    G = G @ rot(p0, buste(k, c)(t) if corp is None else corp)
+    for i, (seq, table, S) in enumerate(((gauche, FG, EP_NB[n][0]), (droite, FD, EP_NB[n][1]))):
+        if not seq: continue
+        L = lambda v: (v[0], v[1] * long, v[2], v[3] * long, v[4]); P = [(a_, L(table[q][0])) for a_, q in seq]; h = main_de(P, t, [table[q] for _, q in seq]); C_ = canal(t, suite_bras(P, k)); C_ = extra(i, C_) if extra else C_; bras_nb(im, G, ST[n], S, C_, h[1], h[2], t, i * 2.)
+    b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet; o = "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else yeux(t) if callable(yeux) else yeux
+    pose_calque(im, corps_nb(n), G); devant and devant(im, G); pose_calque(im, tete_nb(n, b, o), G @ rot(COU_NB[n], f(t))); return G

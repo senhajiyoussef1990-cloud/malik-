@@ -54,3 +54,44 @@ def contour(c, e=7, coul=(255, 255, 255)):
     c = cv2.copyMakeBorder(c, e + 2, e + 2, e + 2, e + 2, cv2.BORDER_CONSTANT); a = cv2.GaussianBlur(cv2.dilate(c[..., 3], cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * e + 1,) * 2)), (0, 0), .8); f = np.dstack([np.full(a.shape, v, np.float32) * a / 255 for v in coul] + [a]); r = f * (1 - c[..., 3:] / 255) + c; r[..., 3] = np.maximum(a, c[..., 3]); return r
 def reduit(c, h):
     ys, xs = np.where(c[..., 3] > 8); c = c[ys.min():ys.max() + 1, xs.min():xs.max() + 1]; return cv2.resize(c, (max(2, int(c.shape[1] * h / c.shape[0])), int(h)), interpolation=cv2.INTER_AREA)
+
+# --------------------------------------------------------------- intelligence artificielle (épisode 35) : visages inventés, aucune marque
+VIOLET = (120, 92, 214)
+def _sourire(d, k, x, y, r, nb=False, forme=0, coul=VIOLET):
+    """petit visage de robot souriant ; forme : 0 rond, 1 carré arrondi, 2 hexagone, 3 bulle, 4 losange arrondi"""
+    c = ((96 + 22 * (forme % 4),) * 3 if nb else coul) + (255,); b = [(x - r) * k, (y - r) * k, (x + r) * k, (y + r) * k]; w = int(max(3, r * .09) * k)
+    if forme == 1: d.rounded_rectangle(b, r * .45 * k, fill=c, outline=I, width=w)
+    elif forme == 2:
+        P = [((x + 1.1 * r * math.cos(math.radians(60 * i + 30))) * k, (y + 1.1 * r * math.sin(math.radians(60 * i + 30))) * k) for i in range(7)]; d.polygon(P, fill=c); d.line(P + P[1:2], fill=I, width=w, joint="curve")
+    elif forme == 3: d.polygon([((x + dx * r) * k, (y + dy * r) * k) for dx, dy in ((-.5, .6), (-.85, 1.35), (.2, .9))], fill=c, outline=I); d.ellipse(b, fill=c, outline=I, width=w); d.polygon([((x + dx * r) * k, (y + dy * r) * k) for dx, dy in ((-.45, .6), (-.7, 1.15), (.1, .82))], fill=c)
+    else: d.ellipse(b, fill=c, outline=I, width=w)
+    for s in (-1, 1): d.ellipse([(x + s * r * .36 - r * .13) * k, (y - r * .32) * k, (x + s * r * .36 + r * .13) * k, (y + r * .04) * k], fill=(255,) * 4)
+    d.arc([(x - r * .5) * k, (y - r * .3) * k, (x + r * .5) * k, (y + r * .56) * k], 22, 158, fill=(255,) * 4, width=int(r * .13 * k))
+@functools.lru_cache(32)
+def robot(d_=150, forme=0, nb=False):
+    r = d_ / 2; im, d, k = toile(int(d_ * 1.3), int(d_ * 1.45)); _sourire(d, k, d_ * .65, d_ * .65, r, nb, forme); return fini(im)
+@functools.lru_cache(16)
+def message_ia(lignes, l=900, taille=78, vert=None):
+    """bulle de conversation écrite par l'IA (visage à gauche) ; vert : numéro de la ligne en couleur"""
+    ls = lignes.split("\n"); h = int(56 + len(ls) * taille * 1.22); im, d, k = toile(l + 20, h + 20); o = 10; x0 = o + 150
+    d.rounded_rectangle([x0 * k, o * k, (o + l) * k, (o + h) * k], 42 * k, fill=(255, 255, 255, 255), outline=I, width=6 * k); d.polygon([(a * k, b * k) for a, b in ((x0 + 4, o + h - 88), (x0 - 34, o + h - 30), (x0 + 40, o + h - 44))], fill=(255, 255, 255, 255)); d.line([(a * k, b * k) for a, b in ((x0 + 3, o + h - 88), (x0 - 34, o + h - 30), (x0 + 3, o + h - 37))], fill=I, width=6 * k, joint="curve"); d.rectangle([(x0 + 3) * k, (o + h - 86) * k, (x0 + 30) * k, (o + h - 42) * k], fill=(255, 255, 255, 255))
+    _sourire(d, k, o + 58, o + h - 62, 54)
+    for i, s in enumerate(ls):
+        w = police(OSW, taille * k).getlength(s) / k; T_ = min(1., (l - 150 - 60) / w); _txt(d, k, x0 + (l - 150) / 2, o + 28 + taille * 1.22 * (i + .5), s, taille * T_, (28, 128, 60) if vert == i else ENCRE)
+    return fini(im)
+@functools.lru_cache(16)
+def question_moi(lignes, l=900, taille=74):
+    """bulle que l'on écrit soi-même à l'IA (violette, à droite)"""
+    ls = lignes.split("\n"); h = int(52 + len(ls) * taille * 1.22); im, d, k = toile(l + 50, h + 20); o = 10
+    d.rounded_rectangle([o * k, o * k, (o + l) * k, (o + h) * k], 42 * k, fill=VIOLET + (255,), outline=I, width=6 * k); d.polygon([(a * k, b * k) for a, b in ((o + l - 4, o + h - 88), (o + l + 34, o + h - 26), (o + l - 40, o + h - 44))], fill=VIOLET + (255,)); d.line([(a * k, b * k) for a, b in ((o + l - 3, o + h - 88), (o + l + 34, o + h - 28), (o + l - 3, o + h - 36))], fill=I, width=6 * k, joint="curve"); d.rectangle([(o + l - 32) * k, (o + h - 86) * k, (o + l - 3) * k, (o + h - 42) * k], fill=VIOLET + (255,))
+    for i, s in enumerate(ls): w = police(OSW, taille * k).getlength(s) / k; T_ = min(1., (l - 70) / w); _txt(d, k, o + l / 2, o + 26 + taille * 1.22 * (i + .5), s, taille * T_, (255, 255, 255))
+    return fini(im)
+def barre(h, l=230, coul=(214, 214, 214), nb=True):
+    """barre d'un graphique, coin arrondi en haut ; redessinée à chaque hauteur (rien n'est étiré)"""
+    h = max(14, int(h)); im, d, k = toile(l + 12, h + 12, 2); d.rounded_rectangle([6 * k, 6 * k, (6 + l) * k, (6 + h + 40) * k], 22 * k, fill=tuple(coul) + (255,), outline=I, width=6 * k); d.line([6 * k, (h + 8) * k, (6 + l) * k, (h + 8) * k], fill=I, width=6 * k); return fini(im, 2)
+@functools.lru_cache(8)
+def couronne(l=200):
+    """petite couronne dessinée"""
+    h = l * .62; im, d, k = toile(int(l + 16), int(h + 16)); P = [(8 + l * a, 8 + h * b) for a, b in ((0, .22), (.24, .58), (.5, 0), (.76, .58), (1, .22), (.9, 1), (.1, 1))]; d.polygon([(x * k, y * k) for x, y in P], fill=(236, 236, 236, 255)); d.line([(x * k, y * k) for x, y in P + P[:2]], fill=I, width=int(max(4, l * .03) * k), joint="curve")
+    for a, b in ((0, .22), (.5, 0), (1, .22)): r = l * .055; x, y = 8 + l * (.03 + .94 * a), 8 + h * (.06 + .94 * b); d.ellipse([(x - r) * k, (y - r) * k, (x + r) * k, (y + r) * k], fill=(250,) * 3 + (255,), outline=I, width=int(4 * k))
+    d.line([(8 + l * .12) * k, (8 + h * .8) * k, (8 + l * .88) * k, (8 + h * .8) * k], fill=I, width=int(4 * k)); return fini(im)

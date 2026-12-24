@@ -1,0 +1,22 @@
+"""Écrans du téléphone que tient le mouton, un par épisode → zones/main_mouton_tel_<nom>.png et …_inv.png (texte à l'endroit quand le mouton est retourné).
+usage : python telephones.py [nom …]"""
+import sys, cv2, numpy as np, os
+ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, f"{ICI}/../outils_commun")
+import habillage as HB
+K = .46; L_, H_ = 167, 272; I = HB.ENCRE + (255,)
+def bulle(d, k, x0, y0, x1, y1, col, trait=3): d.rounded_rectangle([x0 * k, y0 * k, x1 * k, y1 * k], 13 * k, fill=col + (255,), outline=I, width=int(trait * k))
+def ecran_raison(d, k):
+    """conversation avec une IA qui flatte"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); d.rectangle([0, 0, L_ * k, H_ * k], fill=(236, 240, 252, 255)); d.ellipse([56 * k, 14 * k, 111 * k, 69 * k], fill=(120, 92, 214, 255), outline=I, width=3 * k); d.ellipse([70 * k, 32 * k, 78 * k, 42 * k], fill=(255,) * 4); d.ellipse([89 * k, 32 * k, 97 * k, 42 * k], fill=(255,) * 4); d.arc([69 * k, 36 * k, 98 * k, 59 * k], 20, 160, fill=(255,) * 4, width=4 * k)
+    bulle(d, k, 12, 86, 155, 178, (255, 255, 255)); d.text((83.5 * k, 113 * k), "TU AS", font=f(35), fill=I, anchor="mm"); d.text((83.5 * k, 151 * k), "RAISON !", font=f(35), fill=(28, 128, 60, 255), anchor="mm"); bulle(d, k, 44, 196, 155, 248, (120, 92, 214)); d.text((99.5 * k, 221 * k), "Merci !", font=f(29), fill=(255,) * 4, anchor="mm")
+ECRANS = {"raison": ecran_raison}
+def fabrique(nom, inverse):
+    b = cv2.imread(f"{ICI}/brut/main_mouton_tel_1.png").astype(np.float32); im, d, k = HB.toile(L_, H_); ECRANS[nom](d, k); c = HB.fini(im)[:H_, :L_, :3]
+    if inverse: c = c[:, ::-1]
+    gris = b[72:344, 176:343]; m = (np.abs(gris - np.median(gris, (0, 1))).max(2) < 26).astype(np.float32); m = cv2.GaussianBlur(cv2.erode(m, np.ones((3, 3))), (0, 0), .8)[..., None]; b[72:344, 176:343] = gris * (1 - m) + c * m
+    g = np.zeros((514, 514), np.uint8); q = b.clip(0, 255).astype(np.uint8).copy(); fl = cv2.FLOODFILL_FIXED_RANGE | (255 << 8) | cv2.FLOODFILL_MASK_ONLY
+    for p in ((2, 2), (508, 2)): cv2.floodFill(q, g, p, 0, (14,) * 3, (14,) * 3, fl)
+    a = cv2.GaussianBlur((g[1:-1, 1:-1] == 0).astype(np.float32), (0, 0), .9); a[438:] = 0; r = np.clip((b - 255 * (1 - a[..., None])) / np.maximum(a[..., None], .05), 0, 255); p = np.dstack([r * a[..., None], a * 255])
+    p = cv2.resize(p[:446, 110:420], None, fx=K, fy=K, interpolation=cv2.INTER_AREA); p[..., :3] /= np.maximum(p[..., 3:] / 255, .02); f = f"{ICI}/zones/main_mouton_tel_{nom}{'_inv' if inverse else ''}.png"; cv2.imwrite(f, p.clip(0, 255).astype(np.uint8)); return f
+if __name__ == "__main__":
+    for n in sys.argv[1:] or ECRANS: print(fabrique(n, False), fabrique(n, True))
