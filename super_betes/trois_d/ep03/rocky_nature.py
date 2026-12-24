@@ -184,7 +184,7 @@ class Bulle:
     def pose(s, t, p, r, ecl=0., apres=-1.):   # r : rayon ; ecl : éclair 0..1 ; apres : secondes depuis l'effondrement
         W = s.W; q = 1 + .10 * bruit(W, 2.3, 3 + 2.2 * t) + .05 * bruit(W, 6, 5 * t); maj(s.B, np.asarray(p) + W * A3(1.05, .72, 1.08) * (max(r, 1e-4) * q)[:, None]); s.B.hide_render = bool(r < .004); s.f.location = tuple(p); s.f.scale = (max(1e-4, .013 * ecl),) * 3; s.f.hide_render = bool(ecl <= 0); s.l.location = tuple(np.asarray(p) + V3(-.12, -.02, .05)); s.l.data.energy = 2.2 * ecl
         for o, d, h in s.G:
-            if apres < 0: k = r * (1.0 + .22 * h[0]); x = np.asarray(p) + d * A3(1.05, .72, 1.08) * k; e = (.010 + .030 * h[1] ** 3) * min(1, r / .12) * (r > .02)
+            if apres < 0: k = r * (1.0 + .22 * h[0]); x = np.asarray(p) + d * A3(1.05, .72, 1.08) * k; e = (.006 + .022 * h[1] ** 3) * min(1, r / .12) * (r > .02)
             else: e = (.005 + .020 * h[1] ** 3) * min(1, apres / .08) * max(0, 1 - apres / (1.6 + 2.5 * h[2])); w = (1 - math.exp(-3.5 * apres)) * (.12 + .45 * h[0]); x = np.asarray(p) + d * w + V3(.05 * math.sin(3 * apres + 6 * h[3]), 0, (.10 + .22 * h[1]) * apres)
             o.location = tuple(x); o.scale = (max(e, 1e-4),) * 3; o.hide_render = bool(e < 2e-4)
 # ---------------------------------------------------------------- scènes
