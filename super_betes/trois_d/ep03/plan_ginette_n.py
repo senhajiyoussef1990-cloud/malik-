@@ -3,9 +3,9 @@ DOSSIER = 'ep03_les_costauds'; FIN = 132.6
 V = [('s6_00', 3.4), ('s6_01', 30.2), ('s6_02', 49.3), ('s6_03', 79.3), ('s6_04', 94.5), ('s6_05', 110.0), ('s6_06', 124.1)]
 C = (.5, .5, .985)
 S = [
- (0.0, 2.2, 'g_saut', 0, 0, 1, C, (.48, .52, .92), {}),                              # elle disparaît d'un bond
- (2.2, 6.2, 'g_large', 0, 0, 1, C, (.51, .47, .92), {}),                             # objet volant non identifié
- (6.2, 9.1, 'g_vol', 0, 0, 1, C, (.50, .49, .88), {}),                               # ah non, c'est Ginette
+ (0.0, 2.5, 'g_saut', 0, 0, 1, C, (.48, .52, .92), {}),                              # elle disparaît d'un bond
+ (2.5, 6.0, 'g_large', 7, 0, 1, C, (.51, .47, .92), {}),                             # objet volant non identifié
+ (6.0, 9.1, 'g_vol', 0, 0, 1, C, (.50, .49, .88), {}),                               # ah non, c'est Ginette
  (9.1, 11.3, 'g_detente', 20, 0, 1, C, (.48, .46, .92), {}),                         # elle saute, c'est tout
  (11.3, 14.3, 'g_tete', 0, 0, 1, C, (.52, .50, .88), {}),                            # numéro 6
  (14.3, 17.4, 'g_marche', 0, 0, 1, C, C, {}),                                        # Ginette est une puce
@@ -35,7 +35,7 @@ S = [
  (79.1, 80.9, 'g_arme', 66, (66, 103), 1, (.62, .56, .66), (.63, .56, .56), {}),     # quand elle libère le ressort
  (80.9, 83.5, 'g_detente', 13, 0, 1, C, (.49, .47, .94), {}),                        # elle s'envole
  (83.5, 87.3, 'g_vol', 6, 0, 1, C, (.50, .50, .90), {}),                             # cent fois sa taille
- (87.3, 90.6, 'g_large', 14, 0, 1, (.50, .48, .88), (.51, .46, .82), {}),            # un immeuble de 50 étages
+ (87.3, 90.6, 'g_large', 4, 0, 1, (.50, .48, .88), (.51, .46, .82), {}),            # un immeuble de 50 étages
  (90.6, 92.5, 'g_vol', 52, 0, 1, (.50, .50, .74), (.50, .50, .66), {}),              # 50 étages
  (92.5, 94.3, 'g_glisse', 18, 0, 1, (.47, .50, .80), (.48, .47, .76), {}),           # pour aller chercher le pain
  (94.3, 96.0, 'g_saut', 20, 0, 1, (.48, .54, .74), (.48, .50, .80), {}),             # le départ est violent
