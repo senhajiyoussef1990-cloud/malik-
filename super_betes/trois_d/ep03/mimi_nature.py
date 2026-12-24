@@ -233,8 +233,8 @@ def pose(t):
     MV(t)
 # Vitesse : tout ce qui est loin de Mimi ne bouge pas. Le décor est calculé une 2e fois sans la feuille proche (fond.exr), puis sert de fond aux images de l'animal.
 bpy.context.view_layer.update(); FOND = os.path.join(OUT, 'fond.exr') if MODE == 'decor' else os.path.join(OUT, '..', 'decor', 'fond.exr')
-if MO == 'mousse': LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type in ('MESH', 'CURVE') and o is not FO and (o.data.name.startswith(('pousse', 'grande')) or o.name.startswith(('seta', 'capsule', 'sol')))]
-else: LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type == 'MESH' and o.name != 'sol' and not o.name.startswith('sol.') and o.matrix_world.translation.y > 4]
+if MO == 'mousse': LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type in (('MESH',) if PLAN == 'm_tire' else ('MESH', 'CURVE')) and o is not FO and (o.data.name.startswith(('pousse', 'grande')) or o.name.startswith(('seta', 'capsule', 'sol')))]
+else: LOIN = []   # sur la terre, le sol proche cacherait la toile : calcul complet
 def fond_fixe():   # toile lointaine : chaque rayon lit le fond au point où il traverse le plan net, donc sans second flou
     im = bpy.data.images.load(os.path.abspath(FOND)); co_ = studio.co; Mw = co_.matrix_world; C = Mw.translation; X, Y, Z = (Vector(Mw.col[k][:3]).normalized() for k in range(3)); Z = -Z; ca = co_.data; F = ca.dof.focus_distance if not ca.dof.focus_object else (ca.dof.focus_object.matrix_world.translation - C).dot(Z); D = 260.; k = ca.lens / 18; w = D / k * 1.3
     m = bpy.data.materials.new('toile'); m.use_nodes = True; n = m.node_tree; n.nodes.clear(); N = n.nodes.new; L = n.links.new; ge = N('ShaderNodeNewGeometry')
@@ -248,7 +248,7 @@ def fond_fixe():   # toile lointaine : chaque rayon lit le fond au point où il 
     for o in LOIN: o.visible_camera = False
 if MODE == 'animal' and os.path.exists(FOND) and 'PLEIN' not in os.environ: fond_fixe()
 rendu(pose, ACTEURS, marge=float(os.environ.get('MARGE', .12)))
-if MODE == 'decor':
+if MODE == 'decor' and LOIN:
     PR = set(LOIN)
     for o in bpy.data.objects:
         if o not in PR and o.type not in ('LIGHT', 'CAMERA'): o.visible_camera = False
