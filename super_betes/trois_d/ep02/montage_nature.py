@@ -59,6 +59,9 @@ class Plan:   # décor fixe + zone animée
             if su != a: zh, zw = z.shape[:2]; z = file_mouvement(z, s.sur(s.animal(su))[Y:Y + zh, X:X + zw])
             s.vu = dict(cle=(a, su), A=(z, X, Y))
         z, X, Y = s.vu['A']; zh, zw = z.shape[:2]; h, w = s.h, s.w; b = int(w * .012); m = np.zeros((h, w), np.float32); m[(Y + b if Y > 2 else 0):(Y + zh - b if Y + zh < h - 2 else h), (X + b if X > 2 else 0):(X + zw - b if X + zw < w - 2 else w)] = 1; m = cv2.GaussianBlur(m, (0, 0), b * .4); cad = np.zeros_like(m); cad[Y:Y + zh, X:X + zw] = 1; m = np.minimum(m, cad)
+        for c_, l_ in getattr(D_, 'PLUME', {}).get(s.p, {}).items():   # bord d'ombre adouci : PLUME = {plan: {'b': largeur du fondu en part de l'image}}, h b g d
+            q_ = {'h': s.yy - Y, 'b': Y + zh - 1 - s.yy, 'g': s.xx - X, 'd': X + zw - 1 - s.xx}[c_]
+            if {'h': Y > 2, 'b': Y + zh < h - 2, 'g': X > 2, 'd': X + zw < w - 2}[c_]: e_ = np.clip(q_ / (l_ * w), 0, 1); m = m * e_ * e_ * (3 - 2 * e_)
         raf = float(.55 + .45 * np.sin(t * .5) * np.sin(t * .23 + 1)); d = w / 1280 * (1 - m) * s.vert * s.haut * raf; im = cv2.remap(s.fond, s.xx + d * (2.0 * np.sin(t * 1.3 + s.xx / w * 8) + 1.0 * np.sin(t * 2.7 + s.xx / w * 23 + s.yy / h * 5)), s.yy + d * .7 * np.sin(t * 1.9 + s.xx / w * 15), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         c = im.copy(); c[Y:Y + zh, X:X + zw] = z; im = im * (1 - m[..., None]) + c * m[..., None]
         return lucioles(im, s.p, t, m) if s.p in getattr(D_, 'LUCIOLES', {}) else im
