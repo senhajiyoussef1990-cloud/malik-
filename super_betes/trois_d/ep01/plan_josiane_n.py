@@ -14,7 +14,7 @@ S = [
  (30.6, 34.7, 'jo_bourgeon', 0, 0, 1, C, (.55, .49, .92), {}),                # le polype fabrique des méduses, qui nagent
  (34.7, 36.0, 'jo_tent', 0, 1, 1, C, (.50, .50, .94), {}),                    # font des bébés
  (36.0, 38.8, 'jo_vieille', 24, 0, 1, C, (.47, .54, .90), {}),                # et meurent
- (38.8, 42.4, 'jo_vieille', 0, 0, 1, (.50, .44, .78), (.46, .48, .70), {}),   # vieille, blessée
+ (38.8, 42.4, 'jo_vieille', 0, 0, 1, (.55, .37, .62), (.45, .45, .56), {}),   # vieille, blessée
  (42.4, 45.9, 'jo_dessus', 0, 1, 1, C, (.49, .50, .86), {}),                  # plus rien dans le frigo, elle ne meurt pas
  (45.9, 48.4, 'jo_coule', 20, 0, 1, C, (.50, .54, .92), {}),                  # elle coule au fond
  (48.4, 51.6, 'jo_boule', 12, 0, 1, C, (.50, .55, .84), {}),                  # elle se roule en boule
