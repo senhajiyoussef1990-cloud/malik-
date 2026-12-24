@@ -3,8 +3,8 @@ DOSSIER = 'ep03_les_costauds'; FIN = 132.6
 V = [('s6_00', 3.4), ('s6_01', 30.2), ('s6_02', 49.3), ('s6_03', 79.3), ('s6_04', 94.5), ('s6_05', 110.0), ('s6_06', 124.1)]
 C = (.5, .5, .985)
 S = [
- (0.0, 2.5, 'g_saut', 0, 0, 1, C, (.48, .52, .92), {}),                              # elle disparaît d'un bond
- (2.5, 6.0, 'g_large', 7, 0, 1, C, (.51, .47, .92), {}),                             # objet volant non identifié
+ (0.0, 2.4, 'g_saut', 0, 0, 1, C, (.48, .52, .92), {}),                              # elle disparaît d'un bond
+ (2.4, 6.0, 'g_large', 5, 0, 1, C, (.51, .47, .92), {}),                             # objet volant non identifié
  (6.0, 9.1, 'g_vol', 0, 0, 1, C, (.50, .49, .88), {}),                               # ah non, c'est Ginette
  (9.1, 11.3, 'g_detente', 20, 0, 1, C, (.48, .46, .92), {}),                         # elle saute, c'est tout
  (11.3, 14.3, 'g_tete', 0, 0, 1, C, (.52, .50, .88), {}),                            # numéro 6
@@ -21,7 +21,8 @@ S = [
  (41.0, 44.3, 'g_grimpe', 0, 0, 1, C, (.51, .47, .92), {}),                          # Ginette, elle, se promène
  (44.3, 46.8, 'g_marche', 13, 0, 1, (.50, .58, .80), (.55, .58, .76), {}),           # le colocataire
  (46.8, 49.2, 'g_tete', 14, 0, 1, (.56, .52, .74), (.58, .53, .66), {}),             # pas à le mettre dehors
- (49.2, 52.4, 'g_saut', 0, 0, 1, (.46, .56, .84), (.46, .52, .90), {}),              # son vrai talent, c'est le saut
+ (49.2, 51.1, 'g_saut', 4, 0, 1, (.46, .56, .84), (.46, .52, .90), {}),              # son vrai talent
+ (51.1, 52.4, 'g_detente', 34, 0, 1, (.46, .50, .92), (.48, .46, .90), {}),              # son vrai talent, c'est le saut
  (52.4, 55.2, 'g_fin', 14, 0, 1, (.48, .60, .72), (.46, .61, .64), {}),              # pas besoin de gros muscles
  (55.2, 58.0, 'g_ressort', 0, (0, 15), 1, C, (.52, .48, .86), {}),                   # elle a un ressort
  (58.0, 60.1, 'g_soies', 46, 0, 1, (.62, .52, .74), (.60, .52, .66), {}),            # dans son corps
@@ -38,7 +39,7 @@ S = [
  (87.3, 90.6, 'g_large', 4, 0, 1, (.50, .48, .88), (.51, .46, .82), {}),            # un immeuble de 50 étages
  (90.6, 92.5, 'g_vol', 52, 0, 1, (.50, .50, .74), (.50, .50, .66), {}),              # 50 étages
  (92.5, 94.3, 'g_glisse', 18, 0, 1, (.47, .50, .80), (.48, .47, .76), {}),           # pour aller chercher le pain
- (94.3, 96.0, 'g_saut', 20, 0, 1, (.48, .54, .74), (.48, .50, .80), {}),             # le départ est violent
+ (94.3, 96.0, 'g_saut', 12, 0, 1, (.48, .54, .74), (.48, .50, .80), {}),             # le départ est violent
  (96.0, 99.6, 'g_detente', 3, 0, 1, (.44, .56, .80), (.46, .44, .88), {}),           # plus de cent fois la gravité
  (99.6, 103.9, 'g_vol', 0, 0, 1, (.50, .50, .80), (.50, .50, .70), {}),              # un pilote de chasse
  (103.9, 106.8, 'g_fin', 0, 0, 1, (.62, .45, .66), (.63, .44, .56), {}),             # elle ne sent rien
@@ -52,7 +53,8 @@ S = [
  (122.0, 124.0, 'g_grimpe', 24, 0, 1, (.50, .48, .84), (.52, .44, .80), {}),         # elle déménage toute seule
  (124.0, 126.2, 'g_tete', 18, 0, 1, C, (.55, .50, .80), {}),                         # pas la plus forte
  (126.2, 129.2, 'g_fin', 10, 0, 1, (.50, .50, .94), (.56, .48, .80), {}),            # elle a compris un truc
- (129.2, 132.6, 'g_saut', 0, 0, 1, C, (.48, .50, .94), {})]                          # on prend un ressort
+ (129.2, 131.2, 'g_saut', 3, 0, 1, C, (.48, .50, .94), {}),                          # on prend un ressort
+ (131.2, 132.6, 'g_vol', 8, 0, 1, (.50, .50, .96), (.50, .50, .88), {})]                          # on prend un ressort
 T = [(11.5, 14.1, 'N° 6', ''), (14.6, 18.0, 'GINETTE', 'Puce du chat  ·  partout dans le monde'), (20.4, 22.5, '2 À 3 MM', 'et pas d’ailes'), (62.4, 65.0, 'LA RÉSILINE', 'un caoutchouc naturel'), (84.8, 87.2, '100 FOIS', 'sa propre taille, en un bond'), (98.2, 100.4, 'PLUS DE 100 G', 'au décollage')]
 MUSIQUES = [('Carefree', 0.0, 48.9, .08), ('Investigations', 49.2, 66.6, .08), ('Fig Leaf Rag', 100.2, 132.4, .08)]
 ACTION = [('Stormfront', 32, 66.8, 81.3, -21, 0), ('Movement Proposition', 4, 81.3, 100.6, -20, 0)]
