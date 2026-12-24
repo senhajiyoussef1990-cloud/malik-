@@ -17,13 +17,13 @@ def feuilles(d=.20, dur=24, f=(900, 7500)): k = int(d * sr); x = g.normal(size=k
 def souffle(d, f=(500, 3200), forme=.6): k = int(d * sr); return filtre(g.normal(size=k), *f) * np.sin(np.linspace(0, np.pi, k)) ** forme
 for a, b, p, d, m, v, *_ in S:
     p = p if isinstance(p, str) else p[0]; q = d / 24
-    if p in ('n_marche', 'n_vient', 'n_loin', 'n_queue', 'n_recule'):   # quatre pattes dans les feuilles
+    if 0:   # quatre pattes dans les feuilles
         c = .80 / abs(v); vol = dict(n_marche=.20, n_vient=.17, n_loin=.13, n_queue=.20, n_recule=.16)[p]; t = a + .06
         while t < b - .05: met(feuilles(.16, 30), t, vol * (.6 + .7 * g.random()), pan=.3 * g.normal()); t += c / 4 * (1 + .12 * g.normal())
-    if p in ('n_approche', 'n_part'):   # pas feutrés du renard
+    if 0:   # pas feutrés du renard
         t = a + .1
         while t < b - .05: met(feuilles(.20, 24, (400, 4200)), t, .20 * (.6 + .6 * g.random()), pan=.3); t += .25 * (1 + .08 * g.normal())
-    if p == 'n_fouille':
+    if 0:
         for t in np.arange(a + .1, b - .2, .21): met(feuilles(.24, 16), t + .05 * g.normal(), .17 * (.4 + g.random()))
     if p in ('n_gueule', 'n_face', 'n_recule'):   # souffle rauque
         t = a + (.45 if p == 'n_gueule' and d == 0 else .6 if p == 'n_face' else .0)
@@ -46,5 +46,6 @@ co = charge(SO + 'coeur.wav', 'lowpass=f=160')[:int(.8 * sr)]
 for t, v in ((62.35, .55), (63.0, .5), (63.85, .42), (64.95, .32)): met(co, t, v)
 env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
 for nom, a, b, v in MUSIQUES: y = charge(f'{B_}musique_libre/{nom}.mp3')[:int((b - a) * sr)].copy(); k = int(1.2 * sr); y[:k] *= np.linspace(0, 1, k)[:, None]; y[-k:] *= np.linspace(1, 0, k)[:, None]; met(y, a, v, mus)
-x = voix + fond * (1 - .30 * env) + mus * (1 - .45 * env); f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print('voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(30 * sr):int(50 * sr)]) for z in (voix, fond, mus)))
-w = wave.open('mix_g.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'mix_g.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True)
+import action; ACT = action.melange('g', mus, env, charge)
+x = voix + fond * (1 - .30 * env) + ACT; f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print('voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(30 * sr):int(50 * sr)]) for z in (voix, fond, mus)))
+w = wave.open(f'mix_{os.getpid()}.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'mix_{os.getpid()}.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True)

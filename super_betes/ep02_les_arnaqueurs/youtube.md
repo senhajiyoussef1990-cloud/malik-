@@ -12,28 +12,28 @@ Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les 
 
 ⏱️ Chapitres
 0:00 La « victime »
-0:45 N°6 · Gilbert, l'opossum qui fait le mort
+0:41 N°6 · Gilbert, l'opossum qui fait le mort
 3:07 N°5 · Dédé, le drongo menteur
-5:26 N°4 · Vanessa, la luciole femme fatale
-7:25 N°3 · Jessica, la mante orchidée
-9:09 N°2 · Jean-Michel, le coucou
-12:08 N°1 · Mireille, la pieuvre mimétique
-14:41 Les suspects (et ton avocat préféré)
+5:31 N°4 · Vanessa, la luciole femme fatale
+7:36 N°3 · Jessica, la mante orchidée
+9:27 N°2 · Jean-Michel, le coucou
+12:27 N°1 · Mireille, la pieuvre mimétique
+14:59 Les suspects (et ton avocat préféré)
 
 📚 Sources scientifiques
 Francq 1969 ; Gabrielsen & Smith 1985 (opossum) · Flower 2011 ; Flower, Gribble & Ridley, Science 2014 (drongo) · Lloyd 1965, 1975 ; Eisner et al., PNAS 1997 (Photuris) · O'Hanlon et al., The American Naturalist 2014 (mante orchidée) · Davies, Cuckoo 2015 (coucou) · Norman, Finn & Tregenza, Proc. R. Soc. B 2001 (pieuvre mimétique)
 
-Animation originale. Musique : « Mining by Moonlight », « Overcast », « Monkeys Spinning Monkeys », « Thatched Villagers », « Hep Cats », « Local Forecast - Elevator », « Pamgaea », « Sneaky Adventure », « Sneaky Snitch », « Wallpaper » de Kevin MacLeod (incompetech.com), licence Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
+Images 3D originales. Musique : « Bossa Antigua », « Carefree », « Chase », « Clash Defiant », « Fig Leaf Rag », « Hep Cats », « Hitman », « Investigations », « Local Forecast - Elevator », « Movement Proposition », « Quirky Dog », « Run Amok », « Smooth Lovin », « Sneaky Adventure », « Sneaky Snitch », « Spy Glass », « Stormfront », « Thatched Villagers », « Volatile Reaction » de Kevin MacLeod (incompetech.com), licence Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
 Narration : voix de synthèse (ElevenLabs).
 
 #animaux #science #superbetes
 
 ## Tags
-animaux, animaux incroyables, opossum, faire le mort, drongo, suricate, luciole, mante orchidée, coucou, pieuvre mimétique, camouflage, mimétisme, documentaire animalier, dessin animé, science, nature, Super-Bêtes
+animaux, animaux incroyables, opossum, faire le mort, drongo, suricate, luciole, mante orchidée, coucou, pieuvre mimétique, camouflage, mimétisme, documentaire animalier, animation 3D, science, nature, Super-Bêtes
 
 ## Réglages conseillés
 - Catégorie : Science et technologie (ou Éducation)
 - Langue de la vidéo et des sous-titres : français ; importer `sous_titres.srt`
-- Miniature : `anim/sortie/miniature_ep02.jpg`
+- Miniature : `Ep02_miniature_3D.jpg (version 3D)`
 - Écran de fin : les 20 dernières secondes ; « S'abonner » + l'autre épisode
 - Contenu modifié ou synthétique : cocher « oui » uniquement si YouTube le demande pour la voix de synthèse réaliste

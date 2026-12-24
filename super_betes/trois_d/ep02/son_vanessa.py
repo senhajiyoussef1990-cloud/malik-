@@ -33,7 +33,7 @@ for a, b, p, d, m, v, *_ in S:
     Q = lambda t: quand(d, m, v, a, b, t); L_ = b - a
     if p in ('v_vol', 'v_volp') or p == 'v_descend':   # vol : bourdonnement doux qui passe
         du = min(L_, max(.2, 2.1 - d / 24)) if p == 'v_descend' else L_; x = bourdon(du); k = len(x); x = x * np.minimum(1, np.arange(k) / (.25 * sr)) * np.minimum(1, np.arange(k)[::-1] / (.12 * sr)); c = np.linspace(.35, -.25, k) if p != 'v_vol' else np.linspace(-.25, .2, k); met(np.c_[x * (1 - c) / 1.4, x * (1 + c) / 1.4].astype(np.float32), a, .055)
-    if p in ('v_profil', 'v_monte', 'v_deux', 'v_approche', 'v_fin'):   # pattes minuscules sur la feuille
+    if 0:   # pattes minuscules sur la feuille
         for q in np.arange(.05, L_ - .1, .115): met(grain_(.022, (2500, 9000), 140), a + q + .01 * g.normal(), .022 * (.4 + g.random()))
     if p == 'v_descend': [met(grain_(.06, (900, 5200), 60), t, .10) for t in Q(2.1)]
     if p == 'v_approche': [met(grain_(.16, (500, 5200), 26), t, .24) for t in Q(3.40)]
@@ -41,10 +41,11 @@ for a, b, p, d, m, v, *_ in S:
         for q in np.arange(.13, L_ - .1, .526): met(grain_(.055, (1600, 8000), 55, .975), a + q + .02 * g.normal(), .075 * (.6 + .6 * g.random()))
     if p == 'v_gros':
         for q in np.arange(1.1, 3.0, .34): [met(grain_(.05, (3000, 9500), 60), t, .02) for t in Q(q)]
-    if p in ('v_araignee', 'v_fuit'):
+    if 0:
         for q in np.arange(.1, L_ - .1, .15): met(grain_(.035, (1200, 6000), 90), a + q + .015 * g.normal(), .050 * (.5 + .7 * g.random()), pan=-.25)
     if p == 'v_araignee': [met(grain_(.22, (300, 4200), 18), t, .20, pan=-.2) for t in Q(3.17)]
 env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
 for nom, a, b, v in MUSIQUES: y = charge(f'{B_}musique_libre/{nom}.mp3')[:int((b - a) * sr)].copy(); k = int(1.2 * sr); y[:k] *= np.linspace(0, 1, k)[:, None]; y[-k:] *= np.linspace(1, 0, k)[:, None]; met(y, a, v, mus)
-x = voix + fond * (1 - .30 * env) + mus * (1 - .45 * env); f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print('voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(23 * sr):int(41 * sr)]) for z in (voix, fond, mus)))
-w = wave.open('mix_v.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'mix_v.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True)
+import action; ACT = action.melange('v', mus, env, charge)
+x = voix + fond * (1 - .30 * env) + ACT; f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print('voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(23 * sr):int(41 * sr)]) for z in (voix, fond, mus)))
+w = wave.open(f'mix_{os.getpid()}.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'mix_{os.getpid()}.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True)

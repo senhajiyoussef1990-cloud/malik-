@@ -26,4 +26,10 @@ Sneaky Snitch
 Spy Glass
 Thatched Villagers
 Wallpaper
+Chase
+Clash Defiant
+Hitman
+Movement Proposition
+Stormfront
+Volatile Reaction
 L

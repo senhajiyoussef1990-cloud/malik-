@@ -39,10 +39,11 @@ for a, b, p, d, m, v, *_ in S:
         for q in np.arange(.2, L_ - .3, .62): met(abeille_(.22, (0, 1, 0), 240).astype(np.float32), a + q + .05 * g.normal(), .030); met(grain_(.05, (2500, 9000), 60), a + q + .3, .02)
     if p in ('j_mange', 'j_mangep'):
         for q in np.arange(.10, L_ - .1, .476): met(grain_(.055, (1600, 8000), 55, .975), a + q + .02 * g.normal(), .080 * (.6 + .6 * g.random()))
-    if p == 'j_marche':
+    if 0:
         for q in np.arange(.1, L_ - .1, .29): met(grain_(.05, (900, 7000), 60), a + q + .02 * g.normal(), .040 * (.5 + g.random()))
     if p == 'j_loin': x = abeille_(L_, (0, .3, .7, 1, .9)); met(x.astype(np.float32), a, .040, pan=.35)
 env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
 for nom, a, b, v in MUSIQUES: y = charge(f'{B_}musique_libre/{nom}.mp3')[:int((b - a) * sr)].copy(); k = int(1.2 * sr); y[:k] *= np.linspace(0, 1, k)[:, None]; y[-k:] *= np.linspace(1, 0, k)[:, None]; met(y, a, v, mus)
-x = voix + fond * (1 - .30 * env) + mus * (1 - .45 * env); f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print('voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(39 * sr):int(60 * sr)]) for z in (voix, fond, mus)))
-w = wave.open('mix_j.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'mix_j.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True)
+import action; ACT = action.melange('j', mus, env, charge)
+x = voix + fond * (1 - .30 * env) + ACT; f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print('voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(39 * sr):int(60 * sr)]) for z in (voix, fond, mus)))
+w = wave.open(f'mix_{os.getpid()}.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'mix_{os.getpid()}.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True)
