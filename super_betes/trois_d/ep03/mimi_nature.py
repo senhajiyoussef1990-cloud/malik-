@@ -227,4 +227,25 @@ def pose(t):
     cy = sc.cycles
     if PLAN == 'm_goutte' or MODE == 'decor': cy.max_bounces, cy.transmission_bounces, cy.glossy_bounces = 8, 6, 4
     MV(t)
-rendu(pose, ACTEURS, marge=.17)
+# Vitesse : tout ce qui est loin de Mimi ne bouge pas. Le décor est calculé une 2e fois sans la feuille proche (fond.exr), puis sert de fond aux images de l'animal.
+bpy.context.view_layer.update(); FOND = os.path.join(OUT, 'fond.exr') if MODE == 'decor' else os.path.join(OUT, '..', 'decor', 'fond.exr')
+if MO == 'mousse': LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type == 'MESH' and o is not FO and (o.data.name.startswith(('pousse', 'grande')) or o.name.startswith(('seta', 'capsule', 'sol')))]
+else: LOIN = [o for o in bpy.data.objects if o not in ACTEURS and o.type == 'MESH' and o.name != 'sol' and not o.name.startswith('sol.') and o.matrix_world.translation.y > 4]
+def fond_fixe():   # toile lointaine : chaque rayon lit le fond au point où il traverse le plan net, donc sans second flou
+    im = bpy.data.images.load(os.path.abspath(FOND)); co_ = studio.co; Mw = co_.matrix_world; C = Mw.translation; X, Y, Z = (Vector(Mw.col[k][:3]).normalized() for k in range(3)); Z = -Z; ca = co_.data; F = ca.dof.focus_distance if not ca.dof.focus_object else (ca.dof.focus_object.matrix_world.translation - C).dot(Z); D = 260.; k = ca.lens / 18; w = D / k * 1.3
+    m = bpy.data.materials.new('toile'); m.use_nodes = True; n = m.node_tree; n.nodes.clear(); N = n.nodes.new; L = n.links.new; ge = N('ShaderNodeNewGeometry')
+    def vm(op, a, b): q = N('ShaderNodeVectorMath'); q.operation = op; L(a, q.inputs[0]); (L(b, q.inputs[1]) if hasattr(b, 'links') else setattr(q.inputs[1], 'default_value', tuple(b))); return q
+    def ma(op, a, b): q = N('ShaderNodeMath'); q.operation = op; [L(v, q.inputs[i_]) if hasattr(v, 'links') else setattr(q.inputs[i_], 'default_value', v) for i_, v in enumerate((a, b))]; return q.outputs[0]
+    pc = vm('SUBTRACT', ge.outputs['Position'], C).outputs[0]; dz = vm('DOT_PRODUCT', pc, Z).outputs['Value']; iz = vm('DOT_PRODUCT', ge.outputs['Incoming'], Z).outputs['Value']; s_ = ma('DIVIDE', ma('SUBTRACT', F, dz), iz); sc_ = N('ShaderNodeVectorMath'); sc_.operation = 'SCALE'; L(ge.outputs['Incoming'], sc_.inputs[0]); L(s_, sc_.inputs['Scale']); q = vm('ADD', pc, sc_.outputs[0]).outputs[0]
+    u = ma('ADD', ma('MULTIPLY', vm('DOT_PRODUCT', q, X).outputs['Value'], .5 * k / F), .5); v = ma('ADD', ma('MULTIPLY', vm('DOT_PRODUCT', q, Y).outputs['Value'], .5 * k * studio.LX / studio.LY / F), .5)
+    cb = N('ShaderNodeCombineXYZ'); L(u, cb.inputs[0]); L(v, cb.inputs[1]); ti = N('ShaderNodeTexImage'); ti.image = im; ti.extension = 'EXTEND'; L(cb.outputs[0], ti.inputs[0]); em = N('ShaderNodeEmission'); L(ti.outputs[0], em.inputs[0]); ou = N('ShaderNodeOutputMaterial'); L(em.outputs[0], ou.inputs[0])
+    P = [C + Z * D + X * a * w + Y * b * w for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))]; me = bpy.data.meshes.new('toile'); me.from_pydata([tuple(p_) for p_ in P], [], [(0, 1, 2, 3)]); me.materials.append(m); o = bpy.data.objects.new('toile', me); col.objects.link(o); studio.co.data.clip_end = 1000
+    for a in ('diffuse', 'glossy', 'transmission', 'volume_scatter', 'shadow'): setattr(o, 'visible_' + a, False)
+    for o in LOIN: o.visible_camera = False
+if MODE == 'animal' and os.path.exists(FOND) and 'PLEIN' not in os.environ: fond_fixe()
+rendu(pose, ACTEURS, marge=float(os.environ.get('MARGE', .12)))
+if MODE == 'decor':
+    PR = set(LOIN)
+    for o in bpy.data.objects:
+        if o not in PR and o.type not in ('LIGHT', 'CAMERA'): o.visible_camera = False
+    sc.cycles.samples = 16; sc.render.image_settings.file_format = 'OPEN_EXR'; sc.render.image_settings.color_depth = '16'; sc.render.filepath = FOND; bpy.ops.render.render(write_still=True)
