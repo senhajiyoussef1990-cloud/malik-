@@ -117,10 +117,26 @@ class Foule:   # figurantes : une fourmi complète figée à 12 phases de la mar
     def pose(s, i, sg, ch, var=0, e=.8, g=.0):
         o = s.o[i]; k = s.k; x, y, cap = ch(sg); d = V3(math.sin(cap), -math.cos(cap), 0); l = V3(math.cos(cap), math.sin(cap), 0); e = e * k; zf, zb = lis_(x + d[0] * e, y + d[1] * e), lis_(x - d[0] * e, y - d[1] * e); zl, zr = lis_(x + l[0] * e, y + l[1] * e), lis_(x - l[0] * e, y - l[1] * e); f = V3(d[0] * 2 * e, d[1] * 2 * e, zf - zb); f /= np.linalg.norm(f); w = V3(l[0] * 2 * e, l[1] * 2 * e, zl - zr); u = np.cross(w, -f); u /= np.linalg.norm(u); u = u if u[2] > 0 else -u; w = np.cross(-f, u); R = Matrix(np.stack([w, -f, u], 1).tolist())
         o.data = s.me[var][int(sg / (PAS_ * k) * s.NBP) % s.NBP]; o.location = V3(x, y, (zf + zb) / 2) + u * g; o.rotation_quaternion = R.to_quaternion(); o.scale = (k * 1.0,) * 3
-def figurantes(n, k, boite, ch_=(), vit=(1.5, 2.6), axe=None, evite=None):   # croisements derrière la vedette
-    fo = Foule(n, k, ch_); x0, x1, y0, y1 = boite; P = []
-    for i in range(n): sens = 1 if rq.random() < .5 else -1; y = y0 + (y1 - y0) * (i + .35 * rq.random()) / n; P.append((droit(x0 + (x1 - x0) * rq.random(), y, sens * H_ + (axe or 0) + .16 * rq.normal(), .03 * rq.normal()), vit[0] + (vit[1] - vit[0]) * rq.random(), int(rq.integers(len(ch_) + 1)) if rq.random() < .45 else 0, 20 * rq.random()))
+def corps_(c, sg, k=1.): x, y, cap = c(sg); return V3(x, y, 0)[:2] + np.linspace(-1.7, 1.75, 8)[:, None] * k * V3(math.sin(cap), -math.cos(cap), 0)[:2]   # la fourmi vue de dessus : huit points de l'abdomen à la tête
+TS_ = np.arange(0, 3.3, .1) if PLAN == 'f_dome' else np.arange(0, 3.7, .1) if PLAN == 'f_colonne' else np.arange(0, 5.8, .12)
+class Place:   # refuse un trajet qui traverserait une fourmi déjà placée
+    def __init__(s, evite=None, ecart=.95, k=1.): s.L = [np.array([evite(t) for t in TS_])] if evite else []; s.ec, s.k = ecart, k
+    def libre(s, c, v):
+        A_ = np.array([corps_(c, v * t, s.k) for t in TS_])
+        if any((((A_[:, :, None] - B[:, None]) ** 2).sum(-1) < s.ec ** 2).any() for B in s.L): return False
+        s.L.append(A_); return True
+def figurantes(n, k, boite, ch_=(), vit=(1.5, 2.6), axe=None, evite=None, pl=None):   # croisements derrière la vedette, sans jamais se traverser
+    fo = Foule(n, k, ch_); x0, x1, y0, y1 = boite; P = []; pl = pl or Place(evite); r2 = np.random.default_rng(99 + n); NR = [0, 0]
+    for i in range(n):
+        sens = 1 if rq.random() < .5 else -1; y = y0 + (y1 - y0) * (i + .35 * rq.random()) / n; c = droit(x0 + (x1 - x0) * rq.random(), y, sens * H_ + (axe or 0) + .16 * rq.normal(), .03 * rq.normal()); v = vit[0] + (vit[1] - vit[0]) * rq.random(); va, ph = int(rq.integers(len(ch_) + 1)) if rq.random() < .45 else 0, 20 * rq.random()
+        for e in range(400):
+            if pl.libre(c, v): break
+            NR[0] += e == 0; sens = 1 if r2.random() < .5 else -1; v = vit[0] + (vit[1] - vit[0]) * r2.random(); c = droit(x0 - 2 + (x1 - x0 + 4) * r2.random() - (sens * v * TS_[-1] / 2 if PLAN == 'f_colonne' else 0), y0 + (y1 - y0) * r2.random(), sens * H_ + (axe or 0) + .07 * r2.normal(), .01 * r2.normal())
+        else: NR[1] += 1; c = droit(0, -400, 0)   # pas de place : hors champ
+        P.append((c, v, va, ph))
+    print('FOULE', PLAN, n, 'déplacées', NR[0], 'retirées', NR[1], flush=True)
     return lambda t: [fo.pose(i, v * t, c, va) for i, (c, v, va, _) in enumerate(P)]
+def vedette(*L): return lambda t: np.concatenate([corps_(droit(x + vx * t, y, cap), 0, 1.12) for x, y, cap, vx in L])   # place occupée par les vedettes
 _fin = lambda: None; FOU = None
 if PLAN == 'f_marche':   # sans charge : elle court, s'arrête, tâte le terrain, repart
     F_ = Fourmi(1., None, **KF); FOU = figurantes(5, .95, (-4, 4, 2.6, 7.5), ('graine',)); S_ = lambda t: E_(t, (0, 0), (1.25, 2.7), (1.75, 2.85), (2.6, 2.95), (4.2, 7.2))
@@ -146,14 +162,14 @@ elif PLAN == 'f_miette':   # une miette, puis deux
         for o, tg in ((A_, T1_), (B_, T2_)): o.matrix_parent_inverse = Matrix(); o.matrix_basis = F_.ch.matrix_world.inverted() @ W0[o.name] if t < tg else (F_.ch.matrix_world.inverted() @ W0[o.name]).lerp(Matrix(), 1.) if t > tg + .15 else (F_.ch.matrix_world.inverted() @ W0[o.name]).lerp(Matrix(), (t - tg) / .15)
 elif PLAN in ('f_porte', 'f_gros', 'f_face', 'f_cou', 'f_cou2', 'f_feuille', 'f_colonne'):
     F_ = Fourmi(1., 'feuille' if PLAN == 'f_feuille' else 'graine', **KF); C_ = dict(f_porte=(-2.3, 0, H_ + .04, 1.02), f_gros=(-.35, 0, H_, .42), f_face=(.55, 2.9, .10, 1.10), f_cou=(-.12, 0, H_, .16), f_cou2=(-.25, 0, H_, .28), f_feuille=(-2.5, .1, H_ + .05, 1.70), f_colonne=(-3.0, .2, H_ + .1, 1.55))[PLAN]
-    if PLAN == 'f_colonne': FOU = figurantes(40, .95, (-8, 8, 1.6, 12), ('graine', 'feuille'), (1.4, 2.8), .08); FO2 = figurantes(6, .95, (-7, 6, -3.8, -1.7), ('graine',), (1.5, 2.6), .1)
-    elif PLAN not in ('f_cou', 'f_cou2'): FOU = figurantes(5, .95, (-5, 5, 2.4 if PLAN != 'f_face' else 5.5, 9), ('graine',))
+    if PLAN == 'f_colonne': PL_ = Place(lambda t: corps_(droit(*C_[:3], .02), C_[3] * t, 1.12), .82); FO2 = figurantes(4, .95, (-7, 6, -4.2, -2.2), ('graine',), (1.5, 2.0), .1, pl=PL_); FOU = figurantes(84, .95, (-10, 10, 1.7, 11), ('graine', 'feuille'), (1.2, 1.8), .08, pl=PL_)
+    elif PLAN not in ('f_cou', 'f_cou2'): FOU = figurantes(5, .95, (-5, 5, 2.4 if PLAN != 'f_face' else 5.5, 9), ('graine',), evite=lambda t: corps_(droit(*C_[:3], .02), C_[3] * t, 1.12))
     else: FOU = figurantes(3, .95, (-4, 5, 3.2, 8))
     def pose(t):
         v = C_[3]; gp = PLAN in ('f_cou', 'f_cou2', 'f_gros'); b = .035 * math.sin(4.2 * t) * (1 if not gp else .7); up = E(t, (.6, -.06), (1.5, -.34), (2.4, -.34), (3.3, -.10)) if PLAN == 'f_cou' else E(t, (.4, -.20), (1.3, -.40), (2.6, -.40), (3.6, -.22)) if PLAN == 'f_cou2' else -.30
         ya = .26 * math.sin(1.5 * t - .5) if PLAN == 'f_cou2' else .10 * math.sin(1.3 * t) if PLAN == 'f_cou' else .06 * math.sin(2.7 * t); M(F_, t, v * t, droit(*C_[:3], .02), tete=(up + b, ya, .06 * math.sin(2.1 * t)), abd=(.03 * math.sin(3 * t), .03 * math.sin(2 * t)), mand=.42, cou=(.030 + .025 * E(t, (.8, 0), (1.5, 1), (2.5, 1), (3.2, 0))) if gp else .012, vif=.75 if gp else 1.2); FOU(t); PLAN == 'f_colonne' and FO2(t)
 elif PLAN == 'f_rencontre':   # deux collègues se reconnaissent du bout des antennes
-    F_ = Fourmi(1., None, g=1, **KF); G_ = Fourmi(.94, None, g=2, **KF); FOU = figurantes(4, .95, (-5, 5, 2.6, 8), ('graine',))
+    F_ = Fourmi(1., None, g=1, **KF); G_ = Fourmi(.94, None, g=2, **KF); FOU = figurantes(4, .95, (-5, 5, 2.6, 8), ('graine',), evite=vedette((-1.9, 0, H_, 0), (1.9, 0, H_, 0)))
     def tape(t, g): w = 2 * PI * 3.4 * t + g; m = E(t, (.35, 0), (.65, 1)); return [(.10 + .13 * math.sin(w + c * 1.4) * m, .26 - .10 * m, .75 + .22 * math.sin(w * .7 + c) * m, -.05) for c in (0, 1)]
     def pose(t): a = 1.95 - .30 * E(t, (0, 1), (.6, 0)) * -1; M(F_, t, -.45 * E(t, (0, 1), (.65, 0)), droit(-1.76, 0, H_), tete=(.05 + .05 * math.sin(3.1 * t), .10 * math.sin(2.3 * t), .10 * math.sin(1.7 * t)), abd=(.04 * math.sin(2 * t), 0), mand=.12, ant=tape(t, 0)); M(G_, t, -.40 * E(t, (0, 1), (.75, 0)), droit(1.72, .06, -H_ + .06), tete=(.02 + .05 * math.sin(2.7 * t + 1), .10 * math.sin(2 * t + 2), -.08 * math.sin(1.9 * t)), abd=(.04 * math.sin(2.2 * t + 1), 0), mand=.10, ant=tape(t, 2.1)); FOU(t)
 elif PLAN == 'f_leve':   # une brindille deux fois plus longue qu'elle
@@ -163,7 +179,7 @@ elif PLAN == 'f_leve':   # une brindille deux fois plus longue qu'elle
     def pose(t):
         joue(t); FOU(t); F_.ch.matrix_basis = Matrix.Translation(F_.ch.matrix_basis.translation)
 elif PLAN == 'f_insecte':   # à deux : une chenille beaucoup plus lourde qu'elles
-    F_ = Fourmi(1., None, g=1, **KF); G_ = Fourmi(.95, None, g=2, **KF); FOU = figurantes(5, .95, (-5, 5, 3.0, 9)); M_CH = realiste(matiere_attr('chenille', .42, Coat_Weight=.15, Subsurface_Weight=.15, Subsurface_Radius=(.08, .10, .03)), 6, 30, 80, .32, .55); CH = vide('chenille'); n = 260; u = np.linspace(0, 1, n); an = np.abs(np.sin(PI * 12 * u)); ray = (.33 * np.sin(PI * np.clip(u * .90 + .05, 0, 1)) ** .42) * (.88 + .12 * an ** .5); XC = [(-1.75, 0, .10), (-.9, .05, -.02), (0, -.04, -.03), (.9, .03, .0), (1.75, 0, .12)]; V = tuyau(XC, (u, ray), n, 40, (1, .92)); a = np.tile(np.linspace(0, 2 * PI, 40, endpoint=False), n); uu = np.repeat(u, 40); c = mx(T1((.13, .23, .030), len(V)), T1((.24, .35, .060), len(V)), np.repeat(an, 40) * .6); c = mx(c, T1((.55, .50, .16), len(V)), .85 * np.exp(-((np.cos(a) ** 2 - .80) / .10) ** 2) * (np.sin(a) > -.6)); c = mx(c, T1((.16, .07, .03), len(V)), lisse(.955, .975, uu)); o = peau('chenille', V, np.array(f_tuyau(n, 40)), c, CH, M_CH); NN = normales(V, np.array([(a_, b_, c_) for a_, b_, c_, d_ in f_tuyau(n, 40)])); k_ = rq.choice(len(V), 260); soies(CH, V[k_], NN[k_], .05 + .08 * rq.random(260), .0032, M_SO, .1)
+    F_ = Fourmi(1., None, g=1, **KF); G_ = Fourmi(.95, None, g=2, **KF); FOU = figurantes(5, .95, (-5, 5, 3.0, 9), evite=vedette((-4., 0, H_, .62), (-.75, 0, H_, .62), (2.6, 0, H_, .62))); M_CH = realiste(matiere_attr('chenille', .42, Coat_Weight=.15, Subsurface_Weight=.15, Subsurface_Radius=(.08, .10, .03)), 6, 30, 80, .32, .55); CH = vide('chenille'); n = 260; u = np.linspace(0, 1, n); an = np.abs(np.sin(PI * 12 * u)); ray = (.33 * np.sin(PI * np.clip(u * .90 + .05, 0, 1)) ** .42) * (.88 + .12 * an ** .5); XC = [(-1.75, 0, .10), (-.9, .05, -.02), (0, -.04, -.03), (.9, .03, .0), (1.75, 0, .12)]; V = tuyau(XC, (u, ray), n, 40, (1, .92)); a = np.tile(np.linspace(0, 2 * PI, 40, endpoint=False), n); uu = np.repeat(u, 40); c = mx(T1((.13, .23, .030), len(V)), T1((.24, .35, .060), len(V)), np.repeat(an, 40) * .6); c = mx(c, T1((.55, .50, .16), len(V)), .85 * np.exp(-((np.cos(a) ** 2 - .80) / .10) ** 2) * (np.sin(a) > -.6)); c = mx(c, T1((.16, .07, .03), len(V)), lisse(.955, .975, uu)); o = peau('chenille', V, np.array(f_tuyau(n, 40)), c, CH, M_CH); NN = normales(V, np.array([(a_, b_, c_) for a_, b_, c_, d_ in f_tuyau(n, 40)])); k_ = rq.choice(len(V), 260); soies(CH, V[k_], NN[k_], .05 + .08 * rq.random(260), .0032, M_SO, .1)
     for x in (-1.40, -1.16, -.92, .12, .42, .72, 1.02, 1.5): [peau('patte_ch', tuyau([(x, c_ * .10, -.10), (x, c_ * .17, -.28), (x + .02, c_ * .19, -.37)], ([0, .5, .8, 1], [.12, .085, .055, .05]) if x > 0 else ([0, .5, 1], [.08, .05, .02]), 8, 8), np.array(f_tuyau(8, 8)), T1((.17, .26, .05) if x > 0 else (.16, .08, .03), 64), CH, M_CH) for c_ in (-1, 1)]
     def pose(t): sg = .62 * t + .05 * math.sin(2 * PI * 1.1 * t); x = -.75 + sg; CH.location = (x, 0, lis_(x, 0) + .50 + .03 * math.sin(6 * t)); CH.rotation_euler = (.05 * math.sin(3 * t), .03 * math.sin(4 * t), .03 * math.sin(2.3 * t)); M(F_, t, -sg, droit(-.75 + 3.38, 0, -H_), tete=(-.05 + .05 * math.sin(6 * t), .04 * math.sin(3 * t), 0), incl=.05, mand=.62, cou=.012, vif=1.2); M(G_, t, sg, droit(-.75 - 3.32, 0, H_), tete=(-.03 + .05 * math.sin(6 * t + 1), .05 * math.sin(2.5 * t), 0), mand=.62, vif=1.2); FOU(t)
 elif PLAN == 'f_tire':   # elle tire à reculons sur une brindille coincée : le cou est tendu
@@ -187,12 +203,15 @@ elif PLAN == 'f_rentre':
     F_ = Fourmi(1., 'graine', **KF); FOU = figurantes(4, .95, (-6, 6, 4.4, 10), ('graine',)); CAP = BE + H_; DEP = TR - UD * 4.6; FO_ = Foule(1, .95, ('graine',), .016); FO2 = lambda t: FO_.pose(0, 1.55 * t, droit(-9.9, -1.55, H_ + .12), 1)
     def pose(t): sg = E(t, (0, 0), (.01, .012)) + 1.06 * t; x, y, _ = droit(DEP[0], DEP[1], CAP)(sg); u_ = float(np.dot(V3(x, y, 0) - TR, UD)); M(F_, t, sg, droit(DEP[0], DEP[1], CAP), tete=(-.30 + .28 * float(lisse(-1.6, .2, u_)) + .03 * math.sin(4 * t), .05 * math.sin(2.7 * t), 0), mand=.42, vif=1.2); FOU(t); FO2(t)
 elif PLAN == 'f_dome':
-    n = 320 if not LEG else 120; fo = Foule(n, 1.2, ('graine', 'feuille'), .034); P = []
+    n = 300 if not LEG else 120; fo = Foule(n, 1.2, ('graine', 'feuille'), .034); P = []; PL_ = Place(None, .72, 1.2); NE_ = 0
     while len(P) < n:
         a = 2 * PI * rq.random(); r = 38 * math.sqrt(rq.random()); x, y = r * math.cos(a), 24 + r * math.sin(a)
-        if y < 27: P.append((droit(x, y, 2 * PI * rq.random() if rq.random() < .5 else math.atan2(-x, y - 24) + PI * (rq.random() < .5) + .3 * rq.normal(), .05 * rq.normal()), 2.2 + 3 * rq.random(), int(rq.integers(1, 3)) if rq.random() < .3 else 0))
-    RF = {}
+        c_ = (droit(x, y, 2 * PI * rq.random() if rq.random() < .5 else math.atan2(-x, y - 24) + PI * (rq.random() < .5) + .3 * rq.normal(), .05 * rq.normal()), 1.5 + 1.9 * rq.random(), int(rq.integers(1, 3)) if rq.random() < .3 else 0); NE_ += 1
+        if NE_ > 40000: P.append((droit(0, -400, 0), 1., 0)); continue
+        if y < 27 and PL_.libre(*c_[:2]): P.append(c_)
+    print('FOULE', PLAN, len(PL_.L), 'placées, essais', NE_, flush=True)
     def pose(t): [fo.pose(i, v * t, c, va, 1.2, .55) for i, (c, v, va) in enumerate(P)]
+if 'DIAG' in os.environ: sys.exit()
 pose(0.); bpy.context.view_layer.update()   # crée tout de suite pattes, antennes et cou : ils doivent compter parmi les acteurs
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT and not (DEC == 'tige' and o.name.split('.')[0] in ('tige', 'noeud', 'feuille_t'))]
 for m_ in bpy.data.materials: m_.cycles.emission_sampling = 'NONE'   # la brume n'éclaire pas : sans cela chaque triangle du décor compte comme une lampe
