@@ -15,8 +15,8 @@ def dehors(P, f, axe=None):   # faces tournées vers l'extérieur du corps (axe 
     f = np.asarray(f); a, b, c = P[f[:, 0]], P[f[:, 1]], P[f[:, 2]]; n = np.cross(b - a, c - a); o = P[f].mean(1) - (P.mean(0) if axe is None else axe(P[f].mean(1))); return f if (n * o).sum() > 0 else f[:, ::-1].copy()
 AXE = lambda Q: np.c_[0 * Q[:, 0], Q[:, 1], prof(Q[:, 1])[:, :2].mean(1)]
 def grille_(n, m): return np.array([(i * m + j, i * m + j + 1, (i + 1) * m + j + 1, (i + 1) * m + j) for i in range(n - 1) for j in range(m - 1)])
-def plaque(y0, y1, a0, a1, e0, e1, bombe=.05, n=22, m=46):   # sclérite : bord arrière relevé et épais, qui recouvre la plaque suivante
-    t = np.r_[np.linspace(0, 1, n) ** .85, 1.004, 1.0]; a = np.r_[a0, np.linspace(a0, a1, m), a1]; T, A = np.meshgrid(t, a, indexing='ij'); c = np.sin(np.pi * (A - a0) / (a1 - a0)); y = y0 + (y1 - y0) * np.minimum(T, 1) + bombe * (np.abs(np.sin(A)) ** 2) * T
+def plaque(y0, y1, a0, a1, e0, e1, bombe=.05, n=22, m=46, rond=.05):   # sclérite : bord arrière relevé et épais, qui recouvre la plaque suivante
+    t = np.r_[np.linspace(0, 1, n) ** .85, 1.004, 1.0]; a = np.r_[a0, np.linspace(a0, a1, m), a1]; T, A = np.meshgrid(t, a, indexing='ij'); mi_ = (a0 + a1) / 2; A = mi_ + (A - mi_) * (1 - rond * np.abs(2 * np.clip(T, 0, 1) - 1) ** 3.5 * (abs(a1 - a0) < 6.2)); c = np.sin(np.pi * (A - a0) / (a1 - a0)); y = y0 + (y1 - y0) * np.minimum(T, 1) + bombe * (np.abs(np.sin(A)) ** 2) * T
     e = e0 + (e1 - e0) * np.clip(T, 0, 1) ** 1.5 + .004 * np.sin(np.pi * np.clip(T, 0, 1)); e[-2] -= .004; e[-1] -= .020; e[:, 0] -= .016; e[:, -1] -= .016; P, N = surf(y, A, e); return P.reshape(-1, 3), dehors(P.reshape(-1, 3), grille_(len(t), len(a)), AXE), np.clip(T, 0, 1).ravel(), A.ravel()
 def epine(b, d, L, r, plat=1., courb=None, n=8, m=6):   # piquant effilé
     b, d = np.asarray(b, float), nz(np.asarray(d, float)); k = np.zeros(3) if courb is None else np.asarray(courb, float); return tuyau([tuple(b - d * L * .12), tuple(b + d * L * .45 + k * L * .25), tuple(b + d * L + k * L)], ([0, .15, .6, .9, 1], [r * .9, r, r * .82, r * .38, r * .12]), n, m, (plat, 1))
@@ -32,7 +32,7 @@ class Puce:
         for i in range(2, 9):   # plaques du ventre
             P, f, t, a = plaque(YS[i] - .035, YS[i + 1] + .012, 1.72, 2 * math.pi - 1.72, -.020, .002, -.02); n = len(P); c = mx(T1(AMB * 1.15, n), T1(ROUX, n), .35 + .4 * bruit(P, 4, i + 3)); c = mx(c, T1(BRUN, n), .45 * gut(P)); c = mx(c, T1(OR, n), .7 * lisse(.90, .96, t)); c = mx(c, T1(BRUN * .7, n), .7 * lisse(.18, .02, t)); ajoute(P, f, c)
         P, f, t, a = plaque(.84, 1.045, -math.pi, math.pi, -.012, -.004, 0., 26, 60); ajoute(P, f, mx(T1(AMB, len(P)), T1(ROUX, len(P)), .5 + .4 * bruit(P, 6)))   # bout de l'abdomen
-        for y0, y1 in ((-.625, -.44), (-.49, -.27), (-.34, -.06)): P, f, t, a = plaque(y0, y1, 1.30, 2 * math.pi - 1.30, -.016, -.001, .02); n = len(P); c = mx(T1(AMB, n), T1(ROUX, n), .4 + .4 * bruit(P, 5, y0 * 9)); c = mx(c, T1(OR * 1.1, n), .85 * np.exp(-((P[:, 1] + .165) / .042) ** 2 - ((P[:, 2] + .04) / .080) ** 2)); c = mx(c, T1(BRUN * .6, n), .7 * lisse(.88, .99, t)); ajoute(P, f, c)   # côtés du thorax ; tache claire : l'arc pleural (résiline)
+        for y0, y1 in ((-.625, -.44), (-.49, -.27), (-.34, -.06)): P, f, t, a = plaque(y0, y1, 1.30, 2 * math.pi - 1.30, -.016, -.001, .03, rond=.26); n = len(P); c = mx(T1(AMB, n), T1(ROUX, n), .4 + .4 * bruit(P, 5, y0 * 9)); c = mx(c, T1(OR * 1.1, n), .85 * np.exp(-((P[:, 1] + .165) / .042) ** 2 - ((P[:, 2] + .04) / .080) ** 2)); c = mx(c, T1(BRUN * .6, n), .7 * lisse(.88, .99, t)); ajoute(P, f, c)   # côtés du thorax ; tache claire : l'arc pleural (résiline)
         # tête en coin, soudée au thorax
         ht = bezier([(-.992, -.115), (-.972, -.018), (-.905, .076), (-.785, .160), (-.60, .222)], 60); ba = bezier([(-.992, -.115), (-.968, -.172), (-.895, -.214), (-.775, -.236), (-.60, -.226)], 60); w = np.interp(np.linspace(0, 1, 60), [0, .06, .2, .45, .75, 1], [.0, .036, .066, .092, .106, .112]); q = np.linspace(0, 2 * np.pi, 72, endpoint=False); m_, d_ = (ht + ba) / 2, (ht - ba) / 2
         s.tete = lambda i, a: np.array([w[i] * math.sin(a), m_[i, 0] + d_[i, 0] * math.cos(a), m_[i, 1] + d_[i, 1] * math.cos(a)])
@@ -148,9 +148,9 @@ class Puce:
                 else: v = (f - .62) / .38; v = v * v * (3 - 2 * v); da, lv = D + (-.31 + .62 * v) * S, .11 * math.sin(math.pi * v)
                 X, Y, a = chemin(da); ca, sa = math.cos(a), math.sin(a); px, py = X + p[0] * ca - p[1] * sa, Y + p[0] * sa + p[1] * ca; PI[(i, c)] = (V3(px, py, sol(px, py) + .012 + lv), qrot(a, s.TD[i] * V3(c, 1, 1)), None)
         w = 2 * math.pi * D / S; z = np.mean([sol(x + dx, y + dy) for dx, dy in ((0, 0), (0, -.5), (0, .5))]); s.pose(qz(cap + .035 * ampl * math.sin(w)) @ qy(.045 * ampl * math.sin(w + .8)) @ qx(.022 * ampl * math.sin(2 * w)), V3(x, y, z + H + .016 * ampl * math.sin(2 * w + .5)), PI, **k)
-    def debout(s, sol, x=0., y=0., cap=0., dz=0., dy=0., tang=0., roul=0., **k):   # posée : pieds fixes, corps mobile
+    def debout(s, sol, x=0., y=0., cap=0., dz=0., dy=0., tang=0., roul=0., leve={}, **k):   # posée : pieds fixes, corps mobile
         PI = {}; ca, sa = math.cos(cap), math.sin(cap)
         for i in range(3):
-            for c in (-1, 1): p = s.pied_repos(i, c); px, py = x + p[0] * ca - p[1] * sa, y + p[0] * sa + p[1] * ca; PI[(i, c)] = (V3(px, py, sol(px, py) + .012), qrot(cap, s.TD[i] * V3(c, 1, 1)), None)
+            for c in (-1, 1): p = s.pied_repos(i, c); l_ = leve.get((i, c), (0, 0, 0)); p = p + V3(l_[0], l_[1], 0); px, py = x + p[0] * ca - p[1] * sa, y + p[0] * sa + p[1] * ca; PI[(i, c)] = (V3(px, py, sol(px, py) + .012 + l_[2]), qrot(cap, s.TD[i] * V3(c, 1, 1)), None)
         s.pieds = PI; s.pose(qz(cap) @ qx(tang) @ qy(roul), V3(x - dy * sa * 0 + dy * -sa, y + dy * ca, sol(x, y) + H0 + dz), PI, **k)
 def qrot(a, v): c, s_ = math.cos(a), math.sin(a); return V3(v[0] * c - v[1] * s_, v[0] * s_ + v[1] * c, v[2])
