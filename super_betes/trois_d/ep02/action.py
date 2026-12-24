@@ -10,9 +10,9 @@ C = dict(
  p=[('Stormfront', 32, 62.4, 69.6, -21, 0), ('Movement Proposition', 4, 69.3, 82.5, -20, 0), ('Hitman', 52, 100.0, 109.4, -20, 0)],
  o=[('Hitman', 12, 26.2, 41.9, -21, 0)],
  f=[('Clash Defiant', 0, 43.3, 52.2, -21, 0)])
-def melange(l, mus, env, charge):   # la musique d'ambiance s'efface pendant l'action ; l'action passe sous la voix et remonte entre les phrases
+def melange(l, mus, env, charge):   # l : lettre de l'épisode 2, ou liste ACTION du plan   # la musique d'ambiance s'efface pendant l'action ; l'action passe sous la voix et remonte entre les phrases
     N = len(mus); act = np.zeros_like(mus); garde = np.ones(N, np.float32); t = np.arange(N) / sr
-    for nom, t0, a, b, db, net in C[l]:
+    for nom, t0, a, b, db, net in (l if isinstance(l, list) else C[l]):
         y = charge(B_ + nom + '.mp3')[int(t0 * sr):int((t0 + b - a) * sr)].copy(); y *= 10 ** ((db - 1.5) / 20) / np.sqrt((y ** 2).mean()); fi, fo = int(.35 * sr), int((.06 if net else 1.0) * sr); y[:fi] *= np.linspace(0, 1, fi)[:, None]; y[-fo:] *= np.linspace(1, 0, fo)[:, None]
         i = int(a * sr); n = min(len(y), N - i); act[i:i + n] += y[:n]; garde = np.minimum(garde, np.clip(np.maximum(a - t, t - b) / .8 + .0, 0, 1)); print('action', nom, a, b)
     return mus * garde[:, None] * (1 - .45 * env) + act * (1 - .62 * env)

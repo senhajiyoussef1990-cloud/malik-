@@ -3,6 +3,7 @@ import sys, os, subprocess, importlib, threading, time, glob, signal
 from PIL import Image
 ICI = os.getcwd(); EP3 = os.path.abspath('../ep3'); REP, VOIES = os.path.abspath(sys.argv[1]), int(sys.argv[2]); sys.path[:0] = [ICI, EP3]
 SEQ = [('plan_gilbert_n', 'gilbert', ICI), ('plan_ouverture_n', 'gilbert', ICI), ('plan_dede_n', 'drongo', ICI), ('plan_vanessa_n', 'vanessa_nature', ICI), ('plan_jessica_n', 'jessica_nature', ICI), ('plan_jeanmichel_n', 'jeanmichel_nature', ICI), ('plan_mireille_n', 'mireille_nature', ICI), ('plan_tz_fabrice', 'fabrice', EP3), ('plan_tz_rocky', 'rocky', EP3), ('plan_tz_bruno', 'bruno', EP3)]
+if 'SEQ' in os.environ: SEQ = [(*x.split(':'), ICI) for x in os.environ['SEQ'].split(',')]   # SEQ=plan_kevin_n:kevin_nature
 if len(sys.argv) > 3: SEQ = [s for s in SEQ if any(k in s[0] for k in sys.argv[3].split(','))]
 env = dict(os.environ); env.setdefault('ECHELLE', '1.5'); env['OMP_NUM_THREADS'] = str(max(1, 4 // VOIES)); v = threading.Lock(); ve = threading.Lock(); PROC = set(); T0 = time.time(); FAIT = [0]
 NS = [(m, s, d, p, max(n, getattr(M, 'BOUCLE', {}).get(p, 0))) for m, s, d in SEQ for M in (importlib.import_module(m),) for p, n in sorted(M.besoin().items(), key=lambda z: -z[1])]
