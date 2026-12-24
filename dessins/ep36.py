@@ -72,7 +72,7 @@ def p_paye(t):
     c = C["paye"]; q = "s17a"; im, m, z = salon(t, c, C["mes"] - c, "appuye"); p = mot(q, "paie") - .1; o = mot(q, "attends") - .15; r_appuye(im, m, z, t, c, [(c, "haut"), (p, "paume"), (o, "ouvre")], k=q, g=20); from ep34_formes import etape
     pop(im, etape(0, "NON ? Paie la livraison", "oui"), t, p, 540, 180, 0, 1, .36); pop(im, etape(1, "Ou attends d’avoir besoin", "oui"), t, o, 540, 330, 0, 1, .36); return im
 def p_mes(t):
-    c = C["mes"]; q = "s17b"; im, m, z = salon(t, c, C["retour"] - c, "pouf"); m_pouf(im, m, z, t, c, [(c, "joue"), (T[q] + .05, "ouvre")], [(c, "tel_bas")], k=q, muet="ferme", g=21, oreilles_=8); pop(im, objet("chaussettes", 360), t, mot(q, "chaussettes") - .1, 270, 400, -8 + TOUR(t, 3, 5)); return im
+    c = C["mes"]; q = "s17b"; im, m, z = salon(t, c, C["retour"] - c, "pouf"); m_pouf(im, m, z, t, c, [(c, "joue"), (T[q] + .05, "ouvre")], [(c, "tel_bas")], k=q, muet="ferme", g=21, oreilles_=8); pop(im, objet("chaussettes", 300), t, mot(q, "chaussettes") - .1, 178, 250, -8 + TOUR(t, 3, 5)); return im
 def p_retour(t):
     """« Tu as quatorze jours pour changer d'avis. Vérifie juste qui paie le retour. »"""
     c = C["retour"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_gauche"); v_ = mot(q, "Vérifie") - .1; r_debout(im, m, z, t, c, [(c, "dos"), (T[q] + .02, "ouvre"), (v_, "haut")], [(c, "poche")], k=q, g=22)
@@ -158,7 +158,7 @@ def p_file(t):
         k_ = int(np.clip((t - LENDEMAIN - .2 * i) / .3, 0, 3)); pile(im, m, z, x - 205 * e, y - 560 * e, k_, t, 110)
     passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre"), (al, "hanche"), (ch - .2, "haut"), (cin + .5, "ouvre")], g=31, amp=1.2); return im
 def p_cinq(t):
-    c = C["cinq"]; q = "s12a"; ci = mot(q, "cinq") - .12; im, m, z = FLEUVE(1.16, 545, 1010, t, c, C["barre_tel"] - c, .04); plante(im, m, z, c + 99, c, 5, 800, 1610, .80); passeur(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre"), (ci, "haut")], k=q, g=32, amp=1.4, x=300)
+    c = C["cinq"]; q = "s12a"; ci = mot(q, "cinq") - .12; im, m, z = FLEUVE(1.16, 545, 1010, t, c, C["barre_tel"] - c, .04); plante(im, m, z, c + 99, c, 5, 768, 1610, .80); passeur(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre"), (ci, "haut")], k=q, g=32, amp=1.4, x=300)
     if t > ci: pop(im, HB.texte("5 !", 260, (250, 250, 250), 17), t, ci, 790, 400, -5 + TOUR(t, 2, 6))
     return im
 
