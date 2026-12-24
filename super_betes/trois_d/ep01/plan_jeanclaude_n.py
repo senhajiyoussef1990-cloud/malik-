@@ -6,7 +6,7 @@ S = [
  (0.0, 5.0, 'jc_surgit', 0, 0, 1, C, (.51, .47, .90), dict(noir=1)),
  (5.0, 8.5, 'jc_passe', 0, 0, 1, C, (.52, .47, .90), {}),   # un requin, énorme, plus de cinq mètres
  (8.5, 11.7, 'jc_proie', 0, 0, 1, C, (.47, .50, .92), {}),   # il fonce sur sa proie
- (11.7, 14.6, 'jc_proie', 77, 0, 1, (.58, .47, .62), (.61, .44, .74), {}),   # … un kilomètre à l'heure : la morue s'en va
+ (11.7, 14.6, 'jc_proie', 77, 0, 1, (.56, .335, .62), (.63, .335, .65), {}),   # … un kilomètre à l'heure : la morue s'en va
  (14.6, 18.0, 'jc_gros', 0, 0, 1, C, (.54, .46, .88), {}),   # je vous présente Papy Jean-Claude
  (18.0, 21.6, 'jc_banquise', 0, 0, 1, C, (.50, .48, .86), {}),
  (21.6, 24.2, 'jc_queue', 0, 0, 1, C, (.46, .47, .88), {}),
