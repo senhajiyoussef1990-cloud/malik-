@@ -1,1 +1,1 @@
-def besoin(): return dict(h_tombe=130)
+def besoin(): return dict(h_tombe=72)
