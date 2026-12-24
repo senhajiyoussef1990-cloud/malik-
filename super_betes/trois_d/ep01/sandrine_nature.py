@@ -342,7 +342,7 @@ if not GEL and not any(m.o for m in G_.J.values()): assise(0) if 'assise' in glo
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT and o not in FEU3 and o.name.split('.')[0] not in ('givre',)]
 # ================================================================ jeu
 def assise(t, G=None, lace=0., clig=0., te=(0, 0), dz=0., **k): (G or G_).pose(t, (0, 0, .335), .42, te=(.20 + te[0], te[1]), gorge=soupir(t), clig=clig, **k)
-def _s_saut(t): saut(G_, t, .80)
+def _s_saut(t): saut(G_, t, .80, dy=-.71)   # se pose entière dans le cadre
 def _s_large(t): k = E(t, (1.5, 0), (1.75, 1)); G_.r.rotation_euler = (0, 0, .35); assise(t, clig=cli(t, .8, 2.6), te=(-.05 * k, .22 * k)); tombent(t)
 def _s_face(t): assise(t, clig=cli(t, 1.0, 1.32, 2.9), te=(-.02 + .03 * math.sin(.8 * t), .10 * E(t, (1.9, 0), (2.1, 1), (3.0, 1), (3.3, 0))))
 def _s_masque(t): assise(t, clig=E(t, (1.55, 0), (1.64, 1), (1.72, 1), (1.90, 0)) + E(t, (3.0, 0), (3.08, 1), (3.13, 1), (3.3, 0)), te=(.02 * math.sin(.9 * t), 0))
