@@ -7,6 +7,8 @@ with tarfile.open(f_, 'w') as T:
     for f in sorted(glob.glob(f'{REP}/{P}/animal/*.png')): met('animal/' + os.path.basename(f)[:-3] + 'webp', cv2.imencode('.webp', cv2.imread(f), [cv2.IMWRITE_WEBP_QUALITY, 97])[1].tobytes()); met('animal/' + os.path.basename(f)[:-3] + 'txt', open(f[:-3] + 'txt', 'rb').read())
 mo = os.path.getsize(f_) / 1e6; parts = [f_]
 if mo > 90: subprocess.run(['split', '-b', '80M', f_, f_ + '.'], check=True); os.remove(f_); parts = sorted(glob.glob(f_ + '.*'))
+rel = [os.path.relpath(x, DEPOT) for x in parts]
+g('update-index', '--no-assume-unchanged', *rel); g('update-index', '--no-skip-worktree', *rel)   # plan déjà envoyé puis refait : sans ces deux appels séparés, le commit serait vide
 g('add', '-f', *parts); g('commit', '-q', '-m', f'Rendu temporaire : {P}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
 for k in range(6):
     r = g('push', '-u', 'origin', f'HEAD:{BR}')
