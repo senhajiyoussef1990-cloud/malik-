@@ -112,6 +112,8 @@ def verre(bouche="base", yeux="base", vide=False):
         for nom, z in (("o" if bouche == "o" else "mi" if bouche == "mi" else None, "b"), ("yeux" if yeux == "yeux" else None, "y")):
             if nom: r_ = pose(nom, cv2.GaussianBlur(polygone(b.shape[:2], ZM_[z]).astype(np.float32), (0, 0), 2.)[..., None])
     return net_im(r_.clip(0, 255).astype(np.uint8))
+KP = 1085 / 832; XPONT, YPONT, YEAU = 420 * KP, 856 * KP, 1262 * KP; PARAPET = (0, 803, 832, 1472); MILIEU = (232, 806, 606, 932); YDER = 1500      # le pont (points du dessin nb_decor_pont) ; YDER : sol de ceux qui sont derrière le parapet
+FISSURES = [[(x * KP, y * KP) for x, y in P] for P in (((424, 805), (408, 832), (430, 858), (410, 884), (428, 912), (414, 940)), ((408, 832), (380, 846), (366, 872), (340, 884), (330, 920)), ((430, 858), (462, 868), (474, 892), (506, 904), (514, 936)))]
 XM_, YM_, EM_ = 248, 1690, .88                                          # le miroir, à gauche
 def roi(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.98, **o): return jeu_nb(im, m, z, "roi", t, c, gauche, droite, x=x, y=y, e=e, **o)
 def macon(im, m, z, t, c, gauche=None, droite=None, x=280, y=1705, e=.98, **o): return jeu_nb(im, m, z, "macon", t, c, gauche, droite, x=x, y=y, e=e, **o)
@@ -151,14 +153,14 @@ def p_jours(t):
     return im
 def p_fendu(t):
     """« Majesté, votre pont est fendu. Il faut le réparer ! »"""
-    c = C["fendu"]; q = "s07a"; fe = mot(q, "fendu") - .1; im, m, z = PONT(1.06, 550, 950, t, c, C["dehors"] - c, .05); [X.fissure(im, m, z, P, ss(seg(t, fe - .25 + .15 * i, fe + .35 + .15 * i)), 11) for i, P in enumerate(FISSURES)]
-    macon(im, m, z, t, c, [(c, "ouvre"), (fe - .4, "bas"), (mot(q, "réparer") - .3, "ouvre")], [(c, "haut"), (fe - .4, "ouvre"), (mot(q, "réparer") - .3, "haut")], k=q, g=25, amp=1.3); roi(im, m, z, t, c, [(c, "bas"), (fe + .2, "haut")], [(c, "hanche")], muet=lambda v: "base" if v < fe else "o", yeux="base", g=26)
-    return im
+    c = C["fendu"]; q = "s07a"; fe = mot(q, "fendu") - .1; im, m, z = PONT(1.06, 550, 950, t, c, C["dehors"] - c, .05)
+    macon(im, m, z, t, c, [(c, "ouvre"), (fe - .4, "bas"), (mot(q, "réparer") - .3, "ouvre")], [(c, "haut"), (fe - .4, "ouvre"), (mot(q, "réparer") - .3, "haut")], k=q, g=25, amp=1.3, y=YDER); roi(im, m, z, t, c, [(c, "bas"), (fe + .2, "haut")], [(c, "hanche")], muet=lambda v: "base" if v < fe else "o", yeux="base", g=26, y=YDER)
+    garde_corps(im, m, z); [X.fissure(im, m, z, P, ss(seg(t, fe - .25 + .15 * i, fe + .35 + .15 * i)), 12) for i, P in enumerate(FISSURES)]; return im
 def p_dehors(t):
     """« Dehors ! Mon miroir, lui, le trouve magnifique ! »"""
-    c = C["dehors"]; q = "s07b"; mi = mot(q, "Mon") - .1; im, m, z = PONT(1.06, 550, 950, t, c, C["quoi"] + .9 - c, .03); [X.fissure(im, m, z, P, 1, 11) for P in FISSURES]; u = ss(seg(t, T[q] + .25, T[q] + 1.35))
-    if u < 1: macon(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=280 - 640 * u, y=1705 - 14 * abs(math.sin(u * 15)) * (0 < u < 1), sens=1 if t < T[q] + .22 else -1, g=27, base=6 if u > 0 else 0, muet="o" if u == 0 else "base")
-    roi(im, m, z, t, c, [(c, "tend"), (mi, "bas"), (mot(q, "trouve") - .2, "ouvre")], [(c, "hanche"), (mi, "salut"), (mot(q, "magnifique") - .3, "ouvre")], k=q, x=790 - 90 * ss(seg(t, mi - .2, mi + .4)) * 0, g=28, amp=1.4)
+    c = C["dehors"]; q = "s07b"; mi = mot(q, "Mon") - .1; im, m, z = PONT(1.06, 550, 950, t, c, C["quoi"] + .9 - c, .03); u = ss(seg(t, T[q] + .25, T[q] + 1.35))
+    if u < 1: macon(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=280 - 640 * u, y=YDER - 14 * abs(math.sin(u * 15)) * (0 < u < 1), sens=1 if t < T[q] + .22 else -1, g=27, base=6 if u > 0 else 0, muet="o" if u == 0 else "base")
+    roi(im, m, z, t, c, [(c, "tend"), (mi, "bas"), (mot(q, "trouve") - .2, "ouvre")], [(c, "hanche"), (mi, "salut"), (mot(q, "magnifique") - .3, "ouvre")], k=q, x=790 - 90 * ss(seg(t, mi - .2, mi + .4)) * 0, g=28, amp=1.4, y=YDER); garde_corps(im, m, z); [X.fissure(im, m, z, P, 1, 12) for P in FISSURES]
     if t < mi: pop(im, HB.texte("DEHORS !", 190, (250, 250, 250), 14), t, T[q] - .02, 560, 330, -5 + TOUR(t, 2, 14))
     else: pop(im, X.contour(mini_miroir(330), 7), t, mi + .1, 330, 480, -5 + TOUR(t, 2)); etincelles(im, 330, 480, t, mi + .2, 6, 200, 8)
     return im
@@ -175,7 +177,7 @@ def p_traverse(t):
     return im
 def garde_corps(im, m, z):
     """le parapet passe devant les jambes du roi"""
-    b, q = decor_nb("nb_decor_pont"); k = 1085 / 832; x0, y0, x1, y1 = PARAPET; A_ = m(x0 * k, y0 * k); B_ = m(x1 * k, y1 * k); X0, Y0, X1, Y1 = max(0, int(A_[0])), max(0, int(A_[1])), min(W, int(B_[0])), min(H, int(B_[1])); im[Y0:Y1, X0:X1] = PONT_NET(im, m, z)[Y0:Y1, X0:X1]
+    b, q = decor_nb("nb_decor_pont"); k = KP; x0, y0, x1, y1 = PARAPET; A_ = m(x0 * k, y0 * k); B_ = m(x1 * k, y1 * k); X0, Y0, X1, Y1 = max(0, int(A_[0])), max(0, int(A_[1])), min(W, int(B_[0])), min(H, int(B_[1])); im[Y0:Y1, X0:X1] = PONT_NET(im, m, z)[Y0:Y1, X0:X1]
 def PONT_NET(im, m, z):
     o = m(0, 0); cx = (W / 2 - o[0]) / z; cy = (H / 2 - o[1]) / z; return cadre_nb(decor_nb("nb_decor_pont"), z, cx, cy)[0]
 @functools.lru_cache(None)

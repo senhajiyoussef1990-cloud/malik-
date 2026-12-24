@@ -235,6 +235,7 @@ def dos_tele(im, v, z, t, c, kR=None, kM=None, g=40, inverse=False, echelle=1.):
     pantins.de_dos(im, v(-1 if inverse else 1), z, "mouton", a, 1985, .92 * echelle, t, fm(t) + (2.5 if inverse else -2.5), sens=1); pantins.de_dos(im, v(1 if inverse else -1), z, "renard", b, 2030, 1.0 * echelle, t, fr(t) + (-2 if inverse else 2))
 
 # --------------------------------------------------------------- personnages de la fable : même jeu automatique pour tous
+FD.update({"tend": ((32, 118, -12, 104, -12), "paume", True), "doigt": ((20, 118, -34, 104, -36), "doigt", False)}); FG.update({"hanche": ((116, 118, 37, 96, 31), "paume", False), "salut": ((252, 118, -66, 92, -56), "paume", False), "leve": ((152, 118, 238, 101, 236), "paume", False)})
 EP_NB = {"vendeur": ((338, 438), (532, 440)), "cliente": ((338, 462), (478, 458))}      # épaules (à gauche, à droite de l'image)
 def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.95, muet="base", amp=1., base=0., g=50, fin=None, sens=1, yeux="base", extra=None, corp=None, devant=None, long=1.):
     """personnage dessiné sans bras (dessins nb_<n>_corps, nb_<n>_tete_*) ; gauche / droite : [(instant, pose de FG / FD)] ; sens=-1 : retourné en entier"""

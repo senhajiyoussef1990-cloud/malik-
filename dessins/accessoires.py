@@ -129,3 +129,50 @@ def ticket(lignes, total, l=440, coul=ENCRE):
 @functools.lru_cache(4)
 def bonhomme(h):
     im, d, k = toile(h, h); f = lambda a_: a_ * h * k; d.pieslice([f(.12), f(.52), f(.88), f(1.3)], 180, 360, fill=(120, 120, 120, 255), outline=I, width=5 * k); d.ellipse([f(.28), f(.05), f(.72), f(.49)], fill=(240, 240, 240, 255), outline=I, width=5 * k); return fini(im)
+
+# --------------------------------------------------------------- épisode 37 : la salle de sport
+@functools.lru_cache(None)
+def carnet(n, total=8, titre="MES VISITES", l=640, coul=(206, 44, 40)):
+    """carte de fidélité : n visites tamponnées sur total"""
+    c = l / 4; h = 130 + c * ((total + 3) // 4) + 24; im, d, k = HB.toile(l + 20, int(h) + 20); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, (h + 10) * k], 34 * k, fill=(255, 250, 236, 255), outline=I, width=6 * k); _txt(d, k, l / 2 + 10, 72, titre, 78, ENCRE)
+    for i in range(total):
+        x, y, r = 10 + c * (i % 4 + .5), 130 + c * (i // 4 + .5), c * .36; d.ellipse([(x - r) * k, (y - r) * k, (x + r) * k, (y + r) * k], fill=(255, 255, 255, 255), outline=(150, 142, 132, 255), width=4 * k)
+        if i < n: d.line([((x + a * r) * k, (y + b * r) * k) for a, b in ((-.55, .05), (-.12, .50), (.66, -.52))], fill=coul + (255,), width=17 * k, joint="curve")
+    return HB.fini(im)
+@functools.lru_cache(None)
+def mois(nom, sous=None, l=360, nb=True):
+    """feuillet de calendrier : le mois, et ce qui s'y passe"""
+    h = l * 1.05; im, d, k = HB.toile(l + 20, int(h) + 20); R = (40, 40, 40) if nb else (206, 44, 40); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, (h + 10) * k], 24 * k, fill=(250, 250, 250, 255), outline=I, width=6 * k); d.rounded_rectangle([13 * k, 13 * k, (l + 7) * k, (h * .36) * k], 22 * k, fill=R + (255,)); d.rectangle([13 * k, h * .22 * k, (l + 7) * k, h * .36 * k], fill=R + (255,)); _txt(d, k, l / 2 + 10, h * .20, nom, l * .22, (255, 255, 255))
+    for x in (.28, .72): d.rounded_rectangle([(10 + l * x - 9) * k, 0, (10 + l * x + 9) * k, 46 * k], 8 * k, fill=(120, 120, 120, 255), outline=I, width=4 * k)
+    if sous:
+        L = sous.split("\n"); [_txt(d, k, l / 2 + 10, h * (.68 + (i - (len(L) - 1) / 2) * .26) + 6, s, l * (.30 if len(L) == 1 else .22), ENCRE) for i, s in enumerate(L)]
+    return HB.fini(im)
+@functools.lru_cache(None)
+def abonnement(l=330, nb=True):
+    """carte d'abonné"""
+    h = l * .62; im, d, k = HB.toile(l + 16, int(h) + 16); d.rounded_rectangle([8 * k, 8 * k, (l + 8) * k, (h + 8) * k], 26 * k, fill=((244, 244, 244) if nb else (255, 236, 200)) + (255,), outline=I, width=6 * k); d.rectangle([11 * k, h * .20 * k, (l + 5) * k, h * .56 * k], fill=((60, 60, 60) if nb else (206, 44, 40)) + (255,)); _txt(d, k, l / 2 + 8, h * .39 + 2, "ABONNÉ", l * .17, (255, 255, 255)); _txt(d, k, l / 2 + 8, h * .78, "1 AN", l * .19, ENCRE); return HB.fini(im)
+@functools.lru_cache(None)
+def contrat(l=560, loupe=False):
+    """contrat dont une seule ligne est surlignée : la résiliation"""
+    h = l * 1.18; im, d, k = HB.toile(l + 20, int(h) + 20); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, (h + 10) * k], 20 * k, fill=(255, 253, 246, 255), outline=I, width=6 * k); _txt(d, k, l / 2 + 10, 78, "CONTRAT", 84, ENCRE)
+    for i in range(8):
+        y = 160 + i * 58
+        if i == 5: d.rounded_rectangle([40 * k, (y - 34) * k, (l - 20) * k, (y + 34) * k], 10 * k, fill=(255, 222, 80, 255)); _txt(d, k, l / 2 + 10, y, "COMMENT ARRÊTER ?", 52, (206, 44, 40)); continue
+        d.rounded_rectangle([56 * k, (y - 7) * k, (l * (.92 if i % 3 else .74)) * k, (y + 7) * k], 7 * k, fill=(196, 192, 186, 255))
+    return HB.fini(im)
+@functools.lru_cache(256)
+def jauge(e, titre="MOTIVATION", l=900, nb=True):
+    """jauge horizontale (0 à 1)"""
+    im, d, k = HB.toile(l + 20, 220); _txt(d, k, l / 2 + 10, 52, titre, 84, (250, 250, 250)) if False else None; d.rounded_rectangle([10 * k, 100 * k, (l + 10) * k, 200 * k], 48 * k, fill=(250, 250, 250, 255), outline=I, width=8 * k); w = (l - 28) * max(.0, min(1., e))
+    if w > 60: d.rounded_rectangle([24 * k, 114 * k, (24 + w) * k, 186 * k], 36 * k, fill=((70, 70, 70) if nb else (46, 160, 84)) + (255,))
+    return HB.fini(im)
+@functools.lru_cache(None)
+def ouvert(l=620):
+    """plaque « gratuit, toujours ouvert »"""
+    h = l * .56; im, d, k = HB.toile(l + 20, int(h) + 60); d.line([(l * .25 * k, 60 * k), (l / 2 * k, 8 * k), (l * .78 * k, 60 * k)], fill=I, width=7 * k); d.rounded_rectangle([10 * k, 50 * k, (l + 10) * k, (h + 50) * k], 34 * k, fill=(46, 125, 80, 255), outline=I, width=7 * k); _txt(d, k, l / 2 + 10, 50 + h * .32, "GRATUIT", l * .23, (255, 226, 90)); _txt(d, k, l / 2 + 10, 50 + h * .74, "OUVERT 24 H/24", l * .13, (255, 255, 255)); return HB.fini(im)
+# --------------------------------------------------------------- épisode 38 : le faux conseiller
+@functools.lru_cache(4)
+def _ecran_banque(l, h):
+    """écran d'appel « MA BANQUE » en noir et blanc, aux coins arrondis"""
+    im, d, k = HB.toile(l, h); u = l / 100; d.rounded_rectangle([0, 0, l * k, h * k], int(l * .105 * k), fill=(52, 52, 52, 255)); d.polygon([(a * u * k, b * u * k) for a, b in ((50, 24), (76, 40), (24, 40))], fill=(245,) * 3 + (255,)); [d.rectangle([x * u * k, 44 * u * k, (x + 7) * u * k, 62 * u * k], fill=(245,) * 3 + (255,)) for x in (29, 46.5, 64)]; d.rectangle([24 * u * k, 65 * u * k, 76 * u * k, 70 * u * k], fill=(245,) * 3 + (255,))
+    _txt(d, k, l / 2, 88 * u, "MA", 21 * u, (250, 250, 250)); _txt(d, k, l / 2, 111 * u, "BANQUE", 25 * u, (250, 250, 250)); d.ellipse([12 * u * k, 146 * u * k, 40 * u * k, 174 * u * k], fill=(120,) * 3 + (255,), outline=(250,) * 3 + (255,), width=int(2 * u * k)); d.ellipse([60 * u * k, 146 * u * k, 88 * u * k, 174 * u * k], fill=(235,) * 3 + (255,), outline=(250,) * 3 + (255,), width=int(2 * u * k)); return HB.fini(im)

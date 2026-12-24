@@ -1,0 +1,76 @@
+[
+ {
+  "nom": "nb_passeur_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_passeur_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only his head, neck and the sleeveless body of his clothes remain, with the dark striped sailor shirt body and the neck scarf, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_passeur_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_passeur_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the neck scarf. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_passeur_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_passeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep the big curled light moustache exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_passeur_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_passeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep the big curled light moustache exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_passeur_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_passeur_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_passeur_tete_base",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_passeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now wide open, talking loudly, showing the upper teeth and the tongue. Keep the big curled light moustache exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "chaussettes",
+  "refs": [],
+  "prompt": "Hand-drawn cartoon illustration, clean dark outlines, soft shading. One single object, full object visible, centered, plain pure white background, no shadow on the ground, no people, no text. A pair of thick cozy wool socks lying side by side, bright red with white stripes and white toes, tied together with a small ribbon.",
+  "l": 640,
+  "h": 640,
+  "graine": 57
+ }
+]

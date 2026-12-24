@@ -1,0 +1,178 @@
+[
+ {
+  "nom": "nb_roi_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_roi_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only his head, neck and the sleeveless body of his clothes remain, with the white ermine collar with black spots and the wide belt with its round buckle, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 864,
+  "ref_h": 864,
+  "graine": 1
+ },
+ {
+  "nom": "nb_roi_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_roi_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the white ermine collar with black spots. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 864,
+  "ref_h": 864,
+  "graine": 1
+ },
+ {
+  "nom": "nb_roi_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_roi_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep the big curled dark moustache and the small pointed beard exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_roi_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_roi_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep the big curled dark moustache and the small pointed beard exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_roi_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_roi_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_macon_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_macon_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only his head, neck and the sleeveless body of his clothes remain, with the dark leather apron and the light shirt body, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 864,
+  "ref_h": 864,
+  "graine": 1
+ },
+ {
+  "nom": "nb_macon_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_macon_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the open shirt collar. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 864,
+  "ref_h": 864,
+  "graine": 1
+ },
+ {
+  "nom": "nb_macon_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_macon_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_macon_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_macon_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_macon_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_macon_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_macon_tete_base",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_macon_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now wide open, talking loudly, showing the upper teeth and the tongue. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_miroir_o",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_miroir.png"
+  ],
+  "prompt": "Change only the mouth of the face in the glass: the mouth is now open, a round O, talking. Keep everything else exactly identical: same mirror, same frame, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 640,
+  "h": 1088,
+  "ref_h": 1088,
+  "graine": 1
+ },
+ {
+  "nom": "nb_miroir_mi",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_miroir.png"
+  ],
+  "prompt": "Change only the mouth of the face in the glass: the mouth is now half open, talking happily, with the teeth visible. Keep everything else exactly identical: same mirror, same frame, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 640,
+  "h": 1088,
+  "ref_h": 1088,
+  "graine": 1
+ },
+ {
+  "nom": "nb_miroir_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_miroir.png"
+  ],
+  "prompt": "Change only the eyes of the face in the glass: both eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same mirror, same frame, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 640,
+  "h": 1088,
+  "ref_h": 1088,
+  "graine": 1
+ },
+ {
+  "nom": "nb_miroir_vide",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_miroir.png"
+  ],
+  "prompt": "Change only the glass: the face has completely disappeared, the glass is empty, plain light grey, with two diagonal light reflections. Keep everything else exactly identical: same mirror, same frame, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 640,
+  "h": 1088,
+  "ref_h": 1088,
+  "graine": 1
+ },
+ {
+  "nom": "nb_decor_pont_casse",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_decor_pont.png"
+  ],
+  "prompt": "The middle of the stone bridge has collapsed: the whole arch in the middle is gone, there is a wide empty gap in the center of the bridge, only two broken stone ends remain on the left and on the right, with jagged broken stones. Behind the gap we see the river and the sky. Keep everything else exactly identical: same castle, same sky, same river, same position, same framing, same line style, same black, white and grey colors.",
+  "l": 832,
+  "h": 1472,
+  "ref_h": 1472,
+  "graine": 1
+ }
+]

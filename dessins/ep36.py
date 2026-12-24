@@ -3,7 +3,7 @@ Mise en scène : le mouton debout à droite puis assis sur le pouf, le renard de
 import sys; ARGS = sys.argv[1:]
 from moteur import *
 from PIL import Image, ImageDraw
-import moteur as MO, accessoires as X
+import moteur as MO, accessoires as X, ep36_rig
 charge("livraison", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22), ("s03a", 1.10), ("s04a", .45), ("s05a", .40), ("s06a", .30), ("s07a", .45), ("s08a", .85), ("s08b", .25), ("s09a", .50), ("s10a", 3.12), ("s11a", 1.15),
                      ("s12a", .40), ("s13a", .55), ("s13b", .45), ("s14a", .45), ("s15a", .85), ("s15b", .22), ("s16a", .35), ("s16b", .22), ("s17a", .30), ("s17b", .30), ("s17c", .22), ("s18a", .45), ("fin", .80)], "LIVRAISON OFFERTE", "dès 35 €… vraiment ?")
 telephone_de("livraison"); EP.update(num=36, nom="EP36_La_livraison_offerte", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
@@ -104,10 +104,10 @@ FOND_EAU = {}
 @functools.lru_cache(8)
 def panneau(n):
     """le panneau du passeur : « 1 SOU », puis « OFFERTE… dès n fromages »"""
-    c = net("nb_panneau").copy(); x0, y0, x1, y1 = PLANCHES; ls = (("TRAVERSÉE", .40), ("1 SOU", .72)) if n == 0 else (("TRAVERSÉE", .30), ("OFFERTE", .42), (f"dès {n} fromages", .16)); im, d, k = HB.toile(x1 - x0, y1 - y0); tot = sum(b for _, b in ls); y = 0
-    for s, b in ls:
-        h_ = (y1 - y0) * b / tot; f = HB.police(HB.OSW, int(h_ * .80 * k)); w = f.getlength(s) / k; T_ = min(1., (x1 - x0 - 30) / w); d.text(((x1 - x0) / 2 * k, (y + h_ / 2) * k), s, font=HB.police(HB.OSW, int(h_ * .80 * k * T_)), fill=(14, 14, 14, 255), anchor="mm"); y += h_
-    q = HB.fini(im); z_ = c[y0:y1, x0:x1]; a_ = q[..., 3:] / 255; z_[..., :3] = z_[..., :3] * (1 - a_) + q[..., :3]; return c
+    c = net("nb_panneau").copy()
+    for (x0, y0, x1, y1), s, g_ in zip(PLANCHES, ("TRAVERSÉE", "1 SOU") if n == 0 else ("OFFERTE !", f"DÈS {n} FROMAGES"), (118, 118)):
+        im, d, k = HB.toile(x1 - x0, y1 - y0); w = HB.police(HB.OSW, g_ * k).getlength(s) / k; T_ = min(1., (x1 - x0 - 24) / w); d.text(((x1 - x0) / 2 * k, (y1 - y0) / 2 * k), s, font=HB.police(HB.OSW, int(g_ * k * T_)), fill=(14, 14, 14, 255), anchor="mm"); q = HB.fini(im); z_ = c[y0:y1, x0:x1]; q = q[:z_.shape[0], :z_.shape[1]]; a_ = q[..., 3:] / 255; z_[..., :3] = z_[..., :3] * (1 - a_) + q[..., :3]
+    return c
 def plante(im, m, z, t, t0, n, x, y, k=.62):
     """le panneau tombe et se plante, avec un petit tremblement"""
     if t < t0 - .30: return
@@ -119,33 +119,33 @@ def pile(im, m, z, x, y, n, t, h=120):
 def objet_nb(nom, h, e=6): return X.contour(X.reduit(net(nom), h), e)
 def p_fleuve(t):
     """« un passeur fait traverser les gens. Une traversée coûte un sou. »"""
-    c = C["fleuve"]; q = "s03a"; im, m, z = FLEUVE(1.04, 550, 950, t, PLAN2, 6.); FOND_EAU["im"] = im.copy(); tr = mot(q, "traverser"); u = seg(t, PLAN2 - .4, fin_de(q) + .8); xb = 330 + 520 * u; yb = YEAU_ + 5 * math.sin(t * 2.2)
+    c = C["fleuve"]; q = "s03a"; im, m, z = FLEUVE(1.04, 550, 950, t, PLAN2, 6.); FOND_EAU["im"] = im.copy(); tr = mot(q, "traverser"); u = seg(t, PLAN2 - .4, fin_de(q) + .8); xb = 420 + 520 * u; yb = YEAU_ - 60 + 5 * math.sin(t * 2.2)
     def gens(im): humain(im, m, z, "cliente", xb + 40, yb + 60, .30, t, "base", "base", 0, 3 * math.sin(t * 2)); humain(im, m, z, "vendeur", xb - 90, yb + 60, .30, t, "base", "base", 0, 3 * math.sin(t * 2.3 + 1))
-    barque(im, m, z, xb, yb, .50, gens, 1.2 * math.sin(t * 2.2)); plante(im, m, z, c - 9 + 99, c, 0, 830, 1560); so = mot(q, "coûte") - .1
+    barque(im, m, z, xb, yb, .46, gens, 1.2 * math.sin(t * 2.2)); plante(im, m, z, c + 99, c, 0, 840, 1570, .52); so = mot(q, "coûte") - .1
     passeur(im, m, z, t, c, [(c, "bas"), (so, "haut")], [(c, "hanche"), (tr - .1, "ouvre")], g=21); pop(im, X.piece(150), t, mot(q, "sou") - .1, 560, 640, TOUR(t, 6)); return im
 def p_panneau(t):
     """« il plante un panneau : traversée offerte… dès trois fromages achetés. »"""
-    c = C["panneau"]; q = "s04a"; pl = mot(q, "panneau") - .05; f = mot(q, "trois") - .1; s = ss(seg(t, pl + .1, pl + .7)); im, m, z = FLEUVE(1.04 + .5 * s, 550 + 190 * s, 950 + 180 * s, t, c, C["approchez"] - c); plante(im, m, z, t, pl, 3, 790, 1640, .82)
-    passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre"), (pl - .4, "haut"), (pl, "ouvre"), (f, "haut")], g=22)
+    c = C["panneau"]; q = "s04a"; pl = mot(q, "panneau") - .05; f = mot(q, "trois") - .1; s = ss(seg(t, pl + .1, pl + .7)); im, m, z = FLEUVE(1.04 + .5 * s, 550 + 210 * s, 950 + 180 * s, t, c, C["approchez"] - c); plante(im, m, z, t, pl, 3, 830, 1640, .82)
+    passeur(im, m, z, t, c, [(c, "bas"), (pl + .2, "hanche")], [(c, "ouvre"), (pl - .4, "haut"), (pl + .2, "hanche"), (f, "haut")], g=22)
     if t > f: pop(im, objet_nb("nb_fromage", 230), t, f, 300, 420, -6 + TOUR(t, 3)); pop(im, HB.texte("× 3", 190, (250, 250, 250), 14), t, f + .1, 560, 420, -3)
     return im
 def p_approchez(t):
-    c = C["approchez"]; q = "s05a"; of = mot(q, "offerte") - .25; im, m, z = FLEUVE(1.06, 560, 960, t, c, C["offerte"] - c, .05); plante(im, m, z, c + 99, c, 3, 600, 1600, .62); u = ss(seg(t, c - .3, c + 1.0)); passeur(im, m, z, t, c, [(c, "bas")], [(c, "salut"), (of, "ouvre")], k=q, g=23, amp=1.3)
-    dame(im, m, z, t, c, [(c, "bas"), (of + .3, "coeur")], x=1180 - 330 * u, muet=lambda v: "ferme" if v < of + .2 else "o", g=24); return im
+    c = C["approchez"]; q = "s05a"; of = mot(q, "offerte") - .25; im, m, z = FLEUVE(1.06, 560, 960, t, c, C["offerte"] - c, .05); plante(im, m, z, c + 99, c, 3, 560, 1500, .54); u = ss(seg(t, c - .3, c + 1.0)); passeur(im, m, z, t, c, [(c, "bas")], [(c, "salut"), (of, "ouvre")], k=q, g=23, amp=1.3)
+    dame(im, m, z, t, c, [(c, "bas"), (of + .3, "coeur")], x=1200 - 320 * u, muet=lambda v: "ferme" if v < of + .2 else "o", g=24); return im
 def p_offerte(t):
-    c = C["offerte"]; q = "s06a"; tr = mot(q, "trois") - .2; im, m, z = FLEUVE(1.42, 700, 860, t, c, C["paie"] - c, .04); plante(im, m, z, c + 99, c, 3, 560, 1600, .62); passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre")], g=25); dame(im, m, z, t, c, [(c, "coeur"), (tr, "haut")], k=q, x=850, amp=1.4, g=26)
+    c = C["offerte"]; q = "s06a"; tr = mot(q, "trois") - .2; im, m, z = FLEUVE(1.42, 700, 860, t, c, C["paie"] - c, .04); plante(im, m, z, c + 99, c, 3, 560, 1600, .62); passeur(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], g=25); dame(im, m, z, t, c, [(c, "coeur"), (tr, "haut")], k=q, x=850, amp=1.4, g=26)
     pop(im, X.bulle("OFFERTE ?", 110, 1), t, T[q] - .02, 380, 300, -3 + TOUR(t)) if t < tr else pop(im, X.bulle("TROIS !", 130, 1), t, tr, 380, 300, -3 + TOUR(t)); return im
 def p_paie(t):
     """« Elle paie trois sous… pour en économiser un. Et elle est ravie. »"""
     c = C["paie"]; q = "s07a"; pa = mot(q, "paie") - .05; ec = mot(q, "économiser") - .1; ra = mot(q, "ravie") - .1; im, m, z = FLEUVE(1.06, 560, 960, t, c, C["quoi"] + .9 - c, .04); plante(im, m, z, c + 99, c, 3, 590, 1560, .5)
-    GP = passeur(im, m, z, t, c, [(c, "bas")], [(c, "tend_"), (ec, "haut"), (ra, "ouvre")], g=27); GD = dame(im, m, z, t, c, [(c, "donne"), (ec + .1, "coeur"), (ra, "haut")], x=850, g=28, muet=lambda v: "base" if v > ra or v < ec else "ferme", amp=1.3)
+    GP = passeur(im, m, z, t, c, [(c, "bas")], [(c, "tend"), (ec, "haut"), (ra, "ouvre")], g=27); GD = dame(im, m, z, t, c, [(c, "donne"), (ec + .1, "coeur"), (ra, "haut")], x=850, g=28, muet=lambda v: "base" if v > ra or v < ec else "ferme", amp=1.3)
     for i in range(3):
         a_ = pa + .16 * i; u = seg(t, a_, a_ + .42)
         if 0 < u < 1: A_, B_ = m(690, 1190), m(440, 1190); HB.tourne(im, X.piece(100), A_[0] + (B_[0] - A_[0]) * u, A_[1] - 4 * 230 * u * (1 - u), z, 420 * u)
         d = pa + .75 + .20 * i; v = seg(t, d, d + .25)
         if v > 0: HB.tourne(im, objet_nb("nb_fromage", 150), *m(700 + 6 * i, 1600 - 74 * i - 700 * (1 - v * v)), z, TOUR(t + i, .8))
     if t > pa + .3: pop(im, HB.texte("3 SOUS", 170, (250, 250, 250), 13), t, pa + .5, 300, 300, -4 + TOUR(t))
-    if t > ec: pop(im, HB.texte("au lieu d’1", 120, (250, 250, 250), 11), t, ec + .2, 740, 320, 3 + TOUR(t + 1))
+    if t > ec: pop(im, HB.texte("au lieu d’1", 120, (250, 250, 250), 11), t, ec + .2, 690, 455, 3 + TOUR(t + 1))
     return im
 def p_file(t):
     """« Le lendemain, tout le monde achète trois fromages. Alors, le passeur change son panneau. »"""
@@ -195,7 +195,7 @@ def p_placard(t):
     return im
 
 # --------------------------------------------------------------- montage
-YEAU_, COQUE, PLANCHES, POTEAU = 1090, (544, 330), (70, 90, 570, 420), (320, 800)      # à régler sur les dessins
+YEAU_, COQUE, PLANCHES, POTEAU = 1150, (544, 330), ((80, 98, 564, 228), (80, 262, 564, 394)), (325, 765)      # points relevés sur les dessins
 PLAN2 = mot("s02b", "Allons") - .12 + 2.05; LENDEMAIN = fin_de("s10a") + .10 + 1.05
 prepare([("eco", 0., p_eco), ("crois", T["s01b"] - .14, p_crois), ("chauss", T["s02a"] - .16, p_chauss), ("quatre", T["s02b"] - .14, p_quatre), ("allons", mot("s02b", "Allons") - .12, p_allons), ("fleuve", PLAN2, p_fleuve), ("panneau", T["s04a"] - .20, p_panneau), ("approchez", T["s05a"] - .25, p_approchez),
          ("offerte", T["s06a"] - .16, p_offerte), ("paie", T["s07a"] - .22, p_paie), ("quoi", T["s08a"] - .60, p_quoi), ("fromage", mot("s08a", "voulait") - .30, p_fromage), ("ettoi", T["s08b"] - .14, p_ettoi), ("quiz", T["s09a"] - .30, p_quiz), ("barre", mot("s10a", "La") - .10, p_barre), ("entree2", fin_de("s10a") + .10, p_entree2),
