@@ -310,4 +310,4 @@ def allege(m, trans=.35):   # les rayons indirects voient une matière simple (l
     lp = n.nodes.new('ShaderNodeLightPath'); mi = n.nodes.new('ShaderNodeMixShader'); L(lp.outputs['Is Diffuse Ray'], mi.inputs[0]); L(plein, mi.inputs[1]); L(s_, mi.inputs[2]); L(mi.outputs[0], so)
 if 'PLEIN' not in os.environ: allege(M_SO, .45); allege(M_MO, .45); allege(M_CU, 0); allege(M_CS, 0)
 pose(0.); ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]   # après une première pose : pattes et griffes naissent à ce moment-là
-rendu(pose, ACTEURS, ombre=.28, marge=.085 if ENV not in ('esp',) else .16)
+rendu(pose, ACTEURS, ombre=.28, marge=(.75 if ENV == 'chaud' else .085) if ENV not in ('esp',) else .16)
