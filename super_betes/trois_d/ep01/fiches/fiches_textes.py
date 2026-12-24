@@ -8,4 +8,8 @@ FICHES = dict(
           (109.0, 112.7, 60, 60, 'info', S, 'Selon les mers, elle a 8 tentacules ou plus de 24.')],
  kevin=[(6.95, 10.05, 40, 40, 'fiche', 'Kévin', 'Ambystoma mexicanum', [('TAILLE', '23 cm environ'), ('VIT', '10 à 15 ans'), ('MANGE', 'vers, larves, petits poissons')]),
         (52.4, 56.7, 30, 20, 'fenetre', 'LES PIÈCES DÉTACHÉES', 'Ce que Kévin sait refaire', 'schema:pieces'),
-        (65.8, 68.5, 40, 40, 'info', S, 'Son ADN est environ dix fois plus long que le nôtre.')])
+        (65.8, 68.5, 40, 40, 'info', S, 'Son ADN est environ dix fois plus long que le nôtre.')],
+ gerard=[(7.12, 9.98, 40, 40, 'fiche', 'Gérard', 'Tardigrade', [('TAILLE', '0,5 mm environ'), ('VIT', '2 ans, hors pause'), ('MANGE', 'plantes, bactéries')]),
+         (21.15, 23.95, 40, 40, 'info', S, 'On connaît environ 1 300 espèces de tardigrades.'),
+         (84.95, 88.05, 30, 20, 'fenetre', '−272 °C', 'Le froid le plus extrême', 'schema:froid'),
+         (91.25, 94.55, 30, 20, 'fenetre', '150 °C', 'Pendant quelques minutes', 'schema:chaud')])
