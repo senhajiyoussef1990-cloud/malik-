@@ -45,7 +45,7 @@ S = [
  (125.0, 128.8, 'b_tas', 14, 1, 1, (.5, .5, .92), C, {})]                       # le courage d'affronter le miroir
 T = [(3.7, 6.0, 'N° 4', ''), (6.7, 10.0, 'BERNARD', 'Rat-taupe nu  ·  Afrique de l’Est'), (36.6, 39.2, '2 OU 3 ANS', 'pour une souris'), (40.9, 45.8, '37 ANS', 'le record de l’espèce, et même un peu plus'), (95.0, 97.5, '18 MINUTES', 'sans oxygène'), (122.1, 124.8, '7,5 / 10', '')]
 MUSIQUES = [('Investigations', 3.0, 30.8, .09), ('Bossa Antigua', 34.6, 56.0, .08), ('Smooth Lovin', 62.6, 89.6, .08), ('Quirky Dog', 110.8, 128.4, .09)]
-ACTION = [('Movement Proposition', 4, 0.0, 3.7, -19, 0), ('Chase', 24, 30.9, 35.1, -20, 0), ('Run Amok', 0, 55.6, 62.2, -21, 0), ('Hitman', 12, 91.8, 110.7, -22, 0)]
+ACTION = [('Movement Proposition', 4, 0.0, 3.7, -19, 0), ('Chase', 24, 30.9, 35.1, -20, 0), ('Run Amok', 0, 55.6, 62.2, -24, 0), ('Hitman', 12, 91.8, 110.7, -25, 0)]
 BOUCLE = dict(b_peau=47, b_tas=95, b_tasd=47)
 def besoin():
     N = {}
