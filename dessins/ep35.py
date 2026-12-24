@@ -274,6 +274,6 @@ def bruits():
 def couverture():
     """le mouton ravi, son téléphone, et ce que lui dit l'IA"""
     c = C["raison"]; t = mot("s01a", "raison") + .2; im, m, z = salon(t, c, 4., "gauche", 0); m_gauche(im, m, z, t, -3., [(-3., "hanche")], [(-3., "tel_haut")], muet="sourire", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1)
-    HB.tourne(im, X.message_ia("TU AS RAISON !", 980, 150, 0), 540, 250, 1, -3); HB.tourne(im, HB.texte("VRAIMENT ?", 210, HB.JAUNE, 19), 540, 1475, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 35", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
+    HB.tourne(im, X.message_ia("TU AS RAISON !", 980, 150, 0), 540, 250, 1, -3); HB.tourne(im, HB.texte("VRAIMENT ?", 190, HB.JAUNE, 19), 540, 1475, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 35", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)

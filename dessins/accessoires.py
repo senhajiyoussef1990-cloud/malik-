@@ -117,7 +117,7 @@ def fissure(im, m, z, P, e, ep=9, coul=12.):
 def barre_seuil(e, manque="12 €", l=940, nb=False):
     """barre « plus que … pour la livraison offerte », remplie de 0 à 1"""
     h = 230; im, d, k = toile(l + 20, h + 20, 2); o = 10; v = (110, 110, 110) if nb else (46, 160, 84); d.rounded_rectangle([o * k, o * k, (o + l) * k, (o + h) * k], 40 * k, fill=(255, 252, 244, 255), outline=I, width=6 * k)
-    _txt(d, k, o + l / 2, o + 68, "LIVRAISON OFFERTE !" if e >= 1 else f"PLUS QUE {manque} POUR LA LIVRAISON OFFERTE", 74 if e >= 1 else 50, v if e >= 1 else ENCRE); x0, x1, y0, y1 = o + 40, o + l - 40, o + 128, o + 192; d.rounded_rectangle([x0 * k, y0 * k, x1 * k, y1 * k], 30 * k, fill=(224, 220, 212, 255), outline=I, width=5 * k)
+    _txt(d, k, o + l / 2, o + 68, "LIVRAISON OFFERTE !" if e >= 1 else f"PLUS QUE {manque} POUR LA LIVRAISON OFFERTE", 74 if e >= 1 else 46, v if e >= 1 else ENCRE); x0, x1, y0, y1 = o + 40, o + l - 40, o + 128, o + 192; d.rounded_rectangle([x0 * k, y0 * k, x1 * k, y1 * k], 30 * k, fill=(224, 220, 212, 255), outline=I, width=5 * k)
     if e > .06: d.rounded_rectangle([x0 * k, y0 * k, (x0 + (x1 - x0) * min(1, e)) * k, y1 * k], 30 * k, fill=v + (255,), outline=I, width=5 * k)
     return fini(im, 2)
 @functools.lru_cache(16)

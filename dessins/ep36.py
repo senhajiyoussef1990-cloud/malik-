@@ -158,7 +158,7 @@ def p_file(t):
         k_ = int(np.clip((t - LENDEMAIN - .2 * i) / .3, 0, 3)); pile(im, m, z, x - 205 * e, y - 560 * e, k_, t, 110)
     passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre"), (al, "hanche"), (ch - .2, "haut"), (cin + .5, "ouvre")], g=31, amp=1.2); return im
 def p_cinq(t):
-    c = C["cinq"]; q = "s12a"; ci = mot(q, "cinq") - .12; im, m, z = FLEUVE(1.42, 430, 850, t, c, C["barre_tel"] - c, .04); plante(im, m, z, c + 99, c, 5, 690, 1600, .72); passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre"), (ci, "haut")], k=q, g=32, amp=1.4)
+    c = C["cinq"]; q = "s12a"; ci = mot(q, "cinq") - .12; im, m, z = FLEUVE(1.42, 430, 850, t, c, C["barre_tel"] - c, .04); plante(im, m, z, c + 99, c, 5, 660, 1500, .54); passeur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre"), (ci, "haut")], k=q, g=32, amp=1.4)
     if t > ci: pop(im, HB.texte("5 !", 260, (250, 250, 250), 17), t, ci, 800, 330, -5 + TOUR(t, 2, 6))
     return im
 
@@ -180,7 +180,7 @@ def p_trois4(t):
     pop(im, HB.texte("3 SUR 4", 220, (250, 250, 250), 16), t, tr, 540, 390, -3 + TOUR(t)); pop(im, HB.carte(820, 96, (("Étude Sendcloud 2025 : 74 % des Français", 46, HB.ENCRE, 47),), (248, 248, 248)), t, tr + .4, 540, 1250, 0); return im
 def p_placard(t):
     """« Et dans les placards, les fromages s'entassent. »"""
-    c = C["placard"]; q = "s14a"; im = rayons(t, 16, 214, 168); X0, Y0, X1, Y1 = 170, 330, 910, 1480; cv2.rectangle(im, (X0 - 26, Y0 - 26), (X1 + 26, Y1 + 26), (18,) * 3, -1); cv2.rectangle(im, (X0 - 14, Y0 - 14), (X1 + 14, Y1 + 14), (150,) * 3, -1); cv2.rectangle(im, (X0, Y0), (X1, Y1), (58,) * 3, -1)
+    c = C["placard"]; q = "s14a"; im = rayons(t, 16, 214, 168); X0, Y0, X1, Y1 = 170, 200, 910, 1350; cv2.rectangle(im, (X0 - 26, Y0 - 26), (X1 + 26, Y1 + 26), (18,) * 3, -1); cv2.rectangle(im, (X0 - 14, Y0 - 14), (X1 + 14, Y1 + 14), (150,) * 3, -1); cv2.rectangle(im, (X0, Y0), (X1, Y1), (58,) * 3, -1)
     f = X.reduit(net("nb_fromage"), 176); n = 0
     for r_ in range(4):
         y = Y1 - 40 - 287 * r_
@@ -191,7 +191,7 @@ def p_placard(t):
     e = mot(q, "entassent"); u = t - e
     for i in range(5):
         v = u - .10 * i
-        if v > 0: HB.tourne(im, f, 300 + 120 * i, 420 + 260 * v + 1500 * v * v, 1.15, (120 + 40 * i) * v * (1 if i % 2 else -1))
+        if v > 0: HB.tourne(im, f, 300 + 120 * i, 290 + 260 * v + 1500 * v * v, 1.15, (120 + 40 * i) * v * (1 if i % 2 else -1))
     return im
 
 # --------------------------------------------------------------- montage
@@ -212,6 +212,6 @@ def bruits():
     return F + [("swish", t["mes"], .16), ("swish", t["retour"], .16), ("pop", M("s17c", "quatorze") - .1, .45), ("pop", M("s17c", "Vérifie") + .1, .4), ("swish", t["toi"], .16), ("pop", t["toi"] + .25, .4), ("tele", t["fin"] + .3, .35)]
 def couverture():
     c = C["eco"]; t = 1.; im, m, z = salon(t, c, 4., "debout", 0); m_droit(im, m, z, t, -3., [(-3., "haut")], [(-3., "tel_haut")], muet="sourire", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); HB.tourne(im, X.barre_seuil(.66), 540, 230, 1.06, -2); HB.tourne(im, objet("chaussettes", 400), 235, 1180, 1, -10)
-    HB.tourne(im, HB.texte("+ 12 €… POUR 4 €", 160, HB.JAUNE, 16), 540, 1475, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 36", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
+    HB.tourne(im, HB.texte("+ 12 €… POUR 4 €", 134, HB.JAUNE, 16), 540, 1475, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 36", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)
