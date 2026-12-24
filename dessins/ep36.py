@@ -76,7 +76,7 @@ def p_mes(t):
 def p_retour(t):
     """« Tu as quatorze jours pour changer d'avis. Vérifie juste qui paie le retour. »"""
     c = C["retour"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_gauche"); v_ = mot(q, "Vérifie") - .1; r_debout(im, m, z, t, c, [(c, "dos"), (T[q] + .02, "ouvre"), (v_, "haut")], [(c, "poche")], k=q, g=22)
-    pop(im, HB.carte(620, 250, (("14 JOURS", 132, HB.ROUGE, 88), ("pour changer d’avis", 60, HB.ENCRE, 192))), t, mot(q, "quatorze") - .1, 700, 220, 2 + TOUR(t)); pop(im, HB.carte(560, 110, (("Qui paie le retour ?", 62, HB.ENCRE, 54),), HB.JAUNE), t, v_ + .2, 720, 430, -2 + TOUR(t + 1)); return im
+    pop(im, HB.carte(620, 250, (("14 JOURS", 132, HB.ROUGE, 88), ("pour changer d’avis", 60, HB.ENCRE, 192))), t, mot(q, "quatorze") - .1, 660, 165, 1 + TOUR(t)); pop(im, HB.carte(560, 110, (("Qui paie le retour ?", 62, HB.ENCRE, 54),), HB.JAUNE), t, v_ + .2, 690, 345, -1 + TOUR(t + 1)); return im
 def p_toi(t):
     def persos(im, m, z, t, c, t2):
         k = "s18a"; r_debout(im, m, z, t, c, [(c, "poche"), (T[k] - .02, "moi"), (t2 - .02, "ouvre")], [(c, "poche"), (t2 - .02, "ouvre")], k=k, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
@@ -133,7 +133,7 @@ def p_approchez(t):
     c = C["approchez"]; q = "s05a"; of = mot(q, "offerte") - .25; im, m, z = FLEUVE(1.06, 560, 960, t, c, C["offerte"] - c, .05); plante(im, m, z, c + 99, c, 3, 560, 1500, .54); u = ss(seg(t, c - .3, c + 1.0)); passeur(im, m, z, t, c, [(c, "bas")], [(c, "salut"), (of, "ouvre")], k=q, g=23, amp=1.3)
     dame(im, m, z, t, c, [(c, "bas"), (of + .3, "coeur")], x=1200 - 320 * u, muet=lambda v: "ferme" if v < of + .2 else "o", g=24); return im
 def p_offerte(t):
-    c = C["offerte"]; q = "s06a"; tr = mot(q, "trois") - .2; im, m, z = FLEUVE(1.42, 700, 860, t, c, C["paie"] - c, .04); plante(im, m, z, c + 99, c, 3, 560, 1600, .62); passeur(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], g=25); dame(im, m, z, t, c, [(c, "coeur"), (tr, "haut")], k=q, x=850, amp=1.4, g=26)
+    c = C["offerte"]; q = "s06a"; tr = mot(q, "trois") - .2; im, m, z = FLEUVE(1.42, 700, 1062, t, c, C["paie"] - c, .04); plante(im, m, z, c + 99, c, 3, 560, 1600, .62); passeur(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], g=25); dame(im, m, z, t, c, [(c, "coeur"), (tr, "haut")], k=q, x=850, amp=1.4, g=26)
     pop(im, X.bulle("OFFERTE ?", 110, 1), t, T[q] - .02, 380, 300, -3 + TOUR(t)) if t < tr else pop(im, X.bulle("TROIS !", 130, 1), t, tr, 380, 300, -3 + TOUR(t)); return im
 def p_paie(t):
     """« Elle paie trois sous… pour en économiser un. Et elle est ravie. »"""
