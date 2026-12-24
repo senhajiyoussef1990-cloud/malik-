@@ -64,4 +64,10 @@ def metamorphose(t):   # deux vraies photos ; la flèche part du mauvais côté
     from credits import PHOTOS
     for n, x, a in (('papillon.jpg', 14, 'ls'), ('chenille.jpg', 504, 'rs')): d.text((x * K, 292 * K), PHOTOS.get(n, ''), font=police('SemiBold', 11 * K), fill=B, anchor=a, stroke_width=K, stroke_fill=(0, 0, 0))
     k = lis(.8, 1.5, t); d.ellipse((218 * K, 108 * K, 302 * K, 192 * K), fill=(14, 22, 18)); fleche(d, 234, 150, 280, 150, k, O, 9); return m
-SCH = dict(cycle=cycle, cellule=cellule, ages=ages, frise=frise, froid=froid, chaud=chaud, metamorphose=metamorphose)
+def pieces(t):   # le magasin de pièces détachées de Kévin : chaque pièce se coche
+    m, d = toile((22, 40, 34)); mot(d, 260, 34, 'OUVERT 7 JOURS SUR 7', 20, O)
+    for i, n in enumerate(('PATTE', 'QUEUE', 'MOELLE', 'CŒUR', 'YEUX', 'CERVEAU')):
+        x, y = 26 + 246 * (i % 2), 66 + 74 * (i // 2); k = lis(.35 + .38 * i, .65 + .38 * i, t); d.rounded_rectangle((x * K, y * K, (x + 222) * K, (y + 60) * K), 10 * K, fill=mix((34, 56, 48), (44, 96, 66), k)); mot(d, x + 18, y + 30, n, 21, mix((130, 150, 142), B, k), 'lm')
+        if k > .05: c = (150, 236, 150); P = [(x + 176, y + 31), (x + 187, y + 42), (x + 206, y + 19)]; q = min(1, k * 2.2); fleches = [P[0], (P[0][0] + (P[1][0] - P[0][0]) * q, P[0][1] + (P[1][1] - P[0][1]) * q)]; r = max(0, (k - .45) / .55); fleches += [(P[1][0] + (P[2][0] - P[1][0]) * r, P[1][1] + (P[2][1] - P[1][1]) * r)] if r else []; d.line([(a * K, b * K) for a, b in fleches], fill=c, width=6 * K, joint='curve')
+    return m
+SCH = dict(pieces=pieces, cycle=cycle, cellule=cellule, ages=ages, frise=frise, froid=froid, chaud=chaud, metamorphose=metamorphose)
