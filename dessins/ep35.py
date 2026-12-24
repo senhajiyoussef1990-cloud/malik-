@@ -112,7 +112,7 @@ def verre(bouche="base", yeux="base", vide=False):
         for nom, z in (("o" if bouche == "o" else "mi" if bouche == "mi" else None, "b"), ("yeux" if yeux == "yeux" else None, "y")):
             if nom: r_ = pose(nom, cv2.GaussianBlur(polygone(b.shape[:2], ZM_[z]).astype(np.float32), (0, 0), 2.)[..., None])
     return net_im(r_.clip(0, 255).astype(np.uint8))
-KP = 1085 / 832; XPONT, YPONT, YEAU = 420 * KP, 856 * KP, 1262 * KP; PARAPET = (0, 803, 832, 1472); MILIEU = (232, 806, 606, 932); YDER = 1500      # le pont (points du dessin nb_decor_pont) ; YDER : sol de ceux qui sont derrière le parapet
+KP = 1085 / 832; XPONT, YPONT, YEAU = 420 * KP, 856 * KP, 1262 * KP; PARAPET = (0, 803, 832, 1472); MILIEU = (232, 806, 612, 962); YDER = 1500      # le pont (points du dessin nb_decor_pont) ; YDER : sol de ceux qui sont derrière le parapet
 FISSURES = [[(x * KP, y * KP) for x, y in P] for P in (((424, 805), (408, 832), (430, 858), (410, 884), (428, 912), (414, 940)), ((408, 832), (380, 846), (366, 872), (340, 884), (330, 920)), ((430, 858), (462, 868), (474, 892), (506, 904), (514, 936)))]
 XM_, YM_, EM_ = 248, 1690, .88                                          # le miroir, à gauche
 def roi(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.98, **o): return jeu_nb(im, m, z, "roi", t, c, gauche, droite, x=x, y=y, e=e, **o)
