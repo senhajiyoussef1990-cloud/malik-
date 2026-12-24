@@ -16,7 +16,7 @@ if __name__ == '__main__':
         d, m = masque(p); H, W = m.shape
         if os.path.exists(f'rv_n/{p}/fente') or not m.any(): print(p, 'rien à combler', int(m.sum())); continue
         q = np.roll(d, -26, 0).mean(2) + 2; tx = np.clip(q / cv2.GaussianBlur(q, (0, 0), 6), .6, 1.5)[..., None]; c, n = comble(d, m, tx); cv2.imwrite(f'rv_n/{p}/decor/0040.png', np.clip(c * 257, 0, 65535).astype(np.uint16)); t = 0
-        for f in sorted(glob.glob(f'rv_n/{p}/animal/*.png')):
-            z = R(f[:-3] + 'txt'); a = cv2.imread(f).astype(np.float32); X, Y = max(0, round(z[0] * W)), max(0, round((1 - z[3]) * H)); h, w = min(len(a), H - Y), min(a.shape[1], W - X); r, k = comble(a[:h, :w], m[Y:Y + h, X:X + w], tx[Y:Y + h, X:X + w], maxi=c[Y:Y + h, X:X + w])
-            if k: a[:h, :w] = r; cv2.imwrite(f, np.clip(a, 0, 255).round().astype(np.uint8)); t += 1
+        for f in sorted(glob.glob(f'rv_n/{p}/animal/*.png') + [x for x in glob.glob(f'rv_n/{p}/animal/*.webp') if not os.path.exists(x[:-4] + 'png')]):
+            z = R(os.path.splitext(f)[0] + '.txt'); a = cv2.imread(f).astype(np.float32); X, Y = max(0, round(z[0] * W)), max(0, round((1 - z[3]) * H)); h, w = min(len(a), H - Y), min(a.shape[1], W - X); r, k = comble(a[:h, :w], m[Y:Y + h, X:X + w], tx[Y:Y + h, X:X + w], maxi=c[Y:Y + h, X:X + w])
+            if k: a[:h, :w] = r; cv2.imwrite(os.path.splitext(f)[0] + '.png', np.clip(a, 0, 255).round().astype(np.uint8)); t += 1
         open(f'rv_n/{p}/fente', 'w').write('ok'); print(p, 'fente', n, 'px, images retouchées', t)
