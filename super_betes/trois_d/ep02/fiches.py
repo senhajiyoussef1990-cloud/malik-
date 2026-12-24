@@ -14,6 +14,7 @@ def coupe(d, s, f, l):
         else: L[-1] = (L[-1] + ' ' + m).strip()
     return L
 def carte(x):   # rend [(image RVBA, instant d'apparition)] : fond + lignes
+    if x[4] == 'fenetre': return None
     d0 = ImageDraw.Draw(Image.new('L', (8, 8))); P = lambda p, t: police(p, t * K); W = 500 * K; M = 30 * K; C = []; y = 24 * K
     if x[4] == 'fiche':
         C.append((.15, [((M, y), "FICHE D'IDENTITÉ", P('Black', 21), OR)])); y += 38 * K; C.append((.25, [((M, y), x[5], P('Black', 36), BL), ((M, y + 46 * K), x[6], P('SemiBold', 21), GR)])); y += 92 * K; tr = y; y += 18 * K
@@ -30,6 +31,7 @@ def carte(x):   # rend [(image RVBA, instant d'apparition)] : fond + lignes
         R.append((t, m))
     return [(t, np.asarray(m.resize((W // K, H // K), Image.LANCZOS)).astype(np.float32)) for t, m in R]
 def pose(im, x, C, t):   # t : temps depuis l'apparition ; glisse doucement depuis le bord
+    if C is None: from fenetres import pose_fenetre; return pose_fenetre(im, x, t)
     dur = x[1] - x[0]; s = lis(dur - .45, dur, t); X = int(x[2] + (60 if x[2] > 900 else -60) * (1 - lis(0, .45, t))); Y = x[3]
     for t0, m in C:
         k = lis(t0, t0 + .4, t) * (1 - s)
