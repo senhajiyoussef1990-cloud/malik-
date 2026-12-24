@@ -35,7 +35,7 @@ for a, b, p, *_ in S:
     if p in ('g_large', 'g_dos', 'g_dessus', 'g_loin'): [met(bulle(g.uniform(620, 1150)), a + q, .020, pan=g.uniform(-.5, .5)) for q in np.sort(g.uniform(.3, L_ - .2, 2))]   # gouttelettes au loin
     if p == 'g_tonnelet': [met(craque(), a + q, .030 * g.uniform(.5, 1), pan=g.uniform(-.2, .2)) for q in g.uniform(.4, 3.7, 9)]   # la peau qui se plisse
     if p in ('g_gel', 'g_antar'): met(glace, a + .35, .035, pan=.2)
-    if p == 'g_eau': met(goutte, a + .22, .30); [met(bulle(g.uniform(420, 900)), a + q, .055, pan=g.uniform(-.3, .3)) for q in g.uniform(.6, L_, 7)]
+    if p == 'g_eau': met(goutte, a + .64, .30); [met(bulle(g.uniform(420, 900)), a + q, .055, pan=g.uniform(-.3, .3)) for q in g.uniform(.95, L_, 7)]
     if p == 'g_regonfle': [met(bulle(g.uniform(300, 780), .09), a + q, .040, pan=g.uniform(-.3, .3)) for q in g.uniform(.1, L_ - .2, int(4 * L_))]
     if p == 'g_uv': k = int(L_ * sr); u = np.arange(k) / sr; met(np.sin(2 * np.pi * 96 * u) * (.7 + .3 * np.sin(2 * np.pi * .7 * u)) * np.minimum(1, np.minimum(u, L_ - u) / .4), a, .010)
 env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
