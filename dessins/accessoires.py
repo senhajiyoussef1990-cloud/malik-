@@ -214,3 +214,43 @@ def chrono(txt, l=330, nb=False):
     """petit minuteur rond"""
     im, d, k = toile(l + 20, l + 60); c = l / 2 + 10; y = l / 2 + 46; d.rounded_rectangle([(c - 26) * k, 8 * k, (c + 26) * k, 60 * k], 8 * k, fill=(180, 180, 180, 255), outline=I, width=5 * k); d.ellipse([12 * k, 48 * k, (l + 8) * k, (l + 44) * k], fill=((130,) * 3 if nb else (206, 44, 40)) + (255,), outline=I, width=7 * k); q = l * .10; d.ellipse([(12 + q) * k, (48 + q) * k, (l + 8 - q) * k, (l + 44 - q) * k], fill=(252, 252, 248, 255), outline=I, width=4 * k)
     ls = txt.split("\n"); [_txt(d, k, c, y + (i - (len(ls) - 1) / 2) * l * .25, s, l * (.29 if i == 0 else .17), ENCRE) for i, s in enumerate(ls)]; return fini(im)
+# --------------------------------------------------------------- épisode 42 : le pourboire sur l'écran
+@functools.lru_cache(32)
+def terminal(boutons=("10 %", "15 %", "20 %"), sans=False, l=430, nb=False, choix=-1):
+    """terminal de paiement avec ses boutons ; sans : la petite ligne « sans pourboire » en bas ; choix : bouton enfoncé"""
+    h = int(l * 1.62); im, d, k = toile(l + 20, h + 20); g = lambda c: ((int(c[0] * .3 + c[1] * .59 + c[2] * .11),) * 3 if nb else c) + (255,); R = lambda x0, y0, x1, y1, q, c, e=6: d.rounded_rectangle([x0 * k, y0 * k, x1 * k, y1 * k], q * k, fill=g(c), outline=I, width=int(e * k)); R(10, 10, l + 10, h + 10, l * .10, (58, 62, 78), 8); R(10 + l * .08, 10 + l * .09, 10 + l * .92, 10 + l * 1.33, l * .05, (240, 244, 250), 5); _txt(d, k, l / 2 + 10, 10 + l * .20, "POURBOIRE ?", l * .115, ENCRE)
+    for i, s in enumerate(boutons): y = 10 + l * (.31 + .265 * i); R(10 + l * .15, y, 10 + l * .85, y + l * .225, l * .05, (250, 200, 60) if i == choix else (46, 125, 80), 5); _txt(d, k, l / 2 + 10, y + l * .105, s, l * .15, ENCRE if i == choix else (255, 255, 255))
+    if sans: _txt(d, k, l / 2 + 10, 10 + l * 1.21, "sans pourboire", l * .075, (120, 124, 136), INT)
+    for i in range(3): R(10 + l * (.16 + .25 * i), 10 + l * 1.41, 10 + l * (.34 + .25 * i), 10 + l * 1.53, l * .03, ((206, 44, 40), (236, 180, 50), (46, 150, 80))[i], 4)
+    return fini(im)
+@functools.lru_cache(16)
+def addition(l=460, nb=False):
+    """l'addition : le service est déjà dedans"""
+    h = int(l * 1.05); im, d, k = toile(l + 20, h + 30); d.polygon([(10 * k, 10 * k), ((l + 10) * k, 10 * k)] + [((l + 10 - i * l / 14) * k, (h + (0 if i % 2 else 18)) * k) for i in range(15)], fill=(252, 252, 250, 255), outline=I); d.line([(10 * k, h * k), (10 * k, 10 * k), ((l + 10) * k, 10 * k), ((l + 10) * k, h * k)], fill=I, width=6 * k)
+    _txt(d, k, l / 2 + 10, l * .15, "ADDITION", l * .13, ENCRE)
+    for i, (a, b) in enumerate((("1 café", "2,00 €"), ("Total", "2,00 €"))): y = l * (.36 + .17 * i); _txt(d, k, 44, y, a, l * .10, ENCRE, OSW, "lm"); _txt(d, k, l - 24, y, b, l * .10, ENCRE, OSW, "rm")
+    d.rounded_rectangle([30 * k, l * .66 * k, (l - 10) * k, l * .90 * k], 14 * k, fill=(206,) * 3 + (255,) if nb else (255, 222, 90, 255)); _txt(d, k, l / 2 + 10, l * .775, "SERVICE COMPRIS", l * .115, ENCRE); return fini(im)
+# --------------------------------------------------------------- épisode 43 : la roue de la chance
+from PIL import Image, ImageDraw
+@functools.lru_cache(16)
+def roue(cases=("− 20 %",) * 8, l=700, nb=False):
+    """roue de la chance vue de face (sans pied) ; une case par texte ; on la fait tourner avec HB.tourne"""
+    im, d, k = toile(l + 20, l + 20); n = len(cases); c = l / 2 + 10; C_ = ((206, 44, 40), (250, 200, 60), (46, 125, 80), (64, 120, 200)) if not nb else ((70,) * 3, (236,) * 3, (128,) * 3, (250,) * 3); b = [10 * k, 10 * k, (l + 10) * k, (l + 10) * k]; d.ellipse(b, fill=I); e = l * .035; q = [(10 + e) * k, (10 + e) * k, (l + 10 - e) * k, (l + 10 - e) * k]
+    for i in range(n): d.pieslice(q, 360 * i / n - 90, 360 * (i + 1) / n - 90, fill=C_[i % 4] + (255,), outline=I, width=int(l * .008 * k))
+    for i, s in enumerate(cases):
+        a_ = 360 * (i + .5) / n; t_ = Image.new("RGBA", (int(l * k), int(l * .16 * k)), (0, 0, 0, 0)); dd = ImageDraw.Draw(t_); g = int(l * .085 * k); f = police(OSW, g); w = f.getlength(s); f = police(OSW, int(g * min(1., l * .27 * k / w))); clair = sum(C_[i % 4]) < 420; dd.text((l * k * .5 + l * k * .30, l * .08 * k), s, font=f, fill=((255,) * 3 if clair else ENCRE) + (255,), anchor="mm"); R_ = t_.rotate(90 - a_, expand=True, resample=Image.BICUBIC); im.alpha_composite(R_, (int(c * k - R_.width / 2), int(c * k - R_.height / 2)))
+    d = ImageDraw.Draw(im); [d.ellipse([(c + (l / 2 - e / 2) * math.cos(j * math.pi / 12) - e * .3) * k, (c + (l / 2 - e / 2) * math.sin(j * math.pi / 12) - e * .3) * k, (c + (l / 2 - e / 2) * math.cos(j * math.pi / 12) + e * .3) * k, (c + (l / 2 - e / 2) * math.sin(j * math.pi / 12) + e * .3) * k], fill=(255, 236, 160, 255) if not nb else (250, 250, 250, 255)) for j in range(24)]
+    d.ellipse([(c - l * .075) * k, (c - l * .075) * k, (c + l * .075) * k, (c + l * .075) * k], fill=(250, 250, 250, 255), outline=I, width=int(l * .012 * k)); return fini(im)
+@functools.lru_cache(4)
+def fleche_roue(l=110, nb=False):
+    im, d, k = toile(l + 16, int(l * 1.25)); P = [(8, 8), (l + 8, 8), (l / 2 + 8, l * 1.15)]; d.polygon([(x * k, y * k) for x, y in P], fill=((60,) * 3 if nb else (28, 30, 40)) + (255,)); d.line([(x * k, y * k) for x, y in P + P[:2]], fill=(250, 250, 250, 255), width=5 * k, joint="curve"); return fini(im)
+CONF_ = ((226, 60, 84), (250, 200, 60), (46, 160, 84), (64, 132, 214), (240, 140, 40), (150, 90, 200))
+def confettis(im, t, t0, n=70, nb=False, x0=0, x1=1080, y0=-60, graine=3, duree=3.4):
+    """petits papiers qui tombent en tournoyant"""
+    g = np.random.default_rng(graine); A_ = g.random((n, 6))
+    for i in range(n):
+        u = (t - t0 - A_[i, 0] * 1.1) / (duree * (.7 + .5 * A_[i, 1]))
+        if not 0 < u < 1: continue
+        x = x0 + (x1 - x0) * A_[i, 2] + 46 * math.sin(u * 9 + 6 * A_[i, 3]); y = y0 + 1500 * u; a = 720 * u * (A_[i, 4] - .5) + 360 * A_[i, 5]; w, h = 15, 9 + 14 * abs(math.cos(u * 16 + i)); c = (235 - 60 * (i % 3),) * 3 if nb else CONF_[i % 6][::-1]; o = 1 - max(0, (u - .85) / .15)
+        P = np.int32([[(x + math.cos(math.radians(a)) * p - math.sin(math.radians(a)) * q) * 16, (y + math.sin(math.radians(a)) * p + math.cos(math.radians(a)) * q) * 16] for p, q in ((-w, -h), (w, -h), (w, h), (-w, h))])
+        if o > .5: cv2.fillPoly(im, [P], c, cv2.LINE_AA, 4); cv2.polylines(im, [P], True, (20, 18, 24), 3, cv2.LINE_AA, 4)
