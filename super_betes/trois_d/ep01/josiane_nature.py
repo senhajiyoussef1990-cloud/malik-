@@ -243,6 +243,7 @@ elif P_ in ('boule', 'repousse'):
             J.pose(.2, qz(.4), (0, 0, Z0 - .10 - .10 * lisse(1.2, 3.8, t)), amp=.15, age=.92, boule=1.); w = 1.4 * t; CO.pose(w, lambda i: pou(t, i)); L = []
             for i, (x, y) in enumerate(ST):
                 k = lisse(DB[i] - .8, DB[i] + .3, t); q = np.linspace(0, max(.02, k), 6); L.append(([(x * u + .10 * math.sin(4 * u + i) * u * (1 - u), y * u + .12 * math.sin(3 * u + 2 * i) * u * (1 - u), float(relief(x * u, y * u)) + .014) for u in q], ([0, .9, 1], [.020, .015, .008]), (1, 1)))
+            x, y = ST[0]; h = .02 + .035 * pou(t, 0); L.append(([(0, 0, Z0 + .05), (x * .8, y * .6, Z0 + .22), (x, y, Z0 + .33), (x + .016 * h, y, Z0 + .33 + h)], ([0, .9, 1], [.0155, .0155, .013]), (1, 1)))   # pied de la tige centrale, ancré dans la boule qui s'affaisse
             SO.pose(L, lambda V, u, k: T1((.50, .30, .19), len(V)))
 elif P_ == 'cell':   # tissu vu au microscope : chaque noyau adulte s'éclaircit, certains se divisent
     g = np.random.default_rng(3); MEM_ = m_gelee('membrane', (.95, .66, .58), (1., .50, .38), .03, .60, 2.8, .16); NOY = realiste(alpha_attr('noyau', .4, .92, .40, None, Subsurface_Weight=.3), 5, 18, 14, .4, .4); GRA = matiere('granule', (.95, .55, .30), .4); GRA.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = (1, .5, .25, 1); GRA.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = .25; CE = []
