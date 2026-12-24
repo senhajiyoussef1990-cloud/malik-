@@ -52,7 +52,7 @@ class Plan:   # décor fixe + zone animée
             z, X, Y = A = s.animal(a)
             if su != a: zh, zw = z.shape[:2]; z = file_mouvement(z, s.sur(s.animal(su))[Y:Y + zh, X:X + zw])
             s.vu = dict(cle=(a, su), A=(z, X, Y))
-        z, X, Y = s.vu['A']; zh, zw = z.shape[:2]; h, w = s.h, s.w; b = int(w * .012); m = np.zeros((h, w), np.float32); m[(Y + b if Y > 2 else 0):(Y + zh - b if Y + zh < h - 2 else h), (X + b if X > 2 else 0):(X + zw - b if X + zw < w - 2 else w)] = 1; m = cv2.GaussianBlur(m, (0, 0), b * .4); cad = np.zeros_like(m); cad[Y:Y + zh, X:X + zw] = 1; m = np.minimum(m, cad)
+        z, X, Y = s.vu['A']; zh, zw = z.shape[:2]; h, w = s.h, s.w; b = int(w * getattr(D_, 'FONDU', {}).get(s.p, .012)); m = np.zeros((h, w), np.float32); m[(Y + b if Y > 2 else 0):(Y + zh - b if Y + zh < h - 2 else h), (X + b if X > 2 else 0):(X + zw - b if X + zw < w - 2 else w)] = 1; m = cv2.GaussianBlur(m, (0, 0), b * .4); cad = np.zeros_like(m); cad[Y:Y + zh, X:X + zw] = 1; m = np.minimum(m, cad)
         raf = float(.55 + .45 * np.sin(t * .5) * np.sin(t * .23 + 1)); d = w / 1280 * (1 - m) * s.vert * s.haut * raf; im = cv2.remap(s.fond, s.xx + d * (2.0 * np.sin(t * 1.3 + s.xx / w * 8) + 1.0 * np.sin(t * 2.7 + s.xx / w * 23 + s.yy / h * 5)), s.yy + d * .7 * np.sin(t * 1.9 + s.xx / w * 15), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         c = im.copy(); c[Y:Y + zh, X:X + zw] = z; im = im * (1 - m[..., None]) + c * m[..., None]
         return lucioles(im, s.p, t, m) if s.p in getattr(D_, 'LUCIOLES', {}) else im
