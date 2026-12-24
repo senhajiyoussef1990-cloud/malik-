@@ -24,11 +24,11 @@ PLANS = dict(
  jc_loin=dict(cl='large', m='abysse', p=(-1.9, 5.6, 2.55), c=(.10, -3., 1.95), f=40, d=.03, lat=.55, fl=(0, .5, 2.), s=26, v=(3.2, 12.5, 1.), sol=1, clef=3400, contre=1200))
 studio.BR = MIL[PLANS[sys.argv[2]]['m']][1]
 from morue_n import *
-PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; rq = np.random.default_rng(PC['s']); MI = PC['m']; P0, C0 = V3(*PC['p']), V3(*PC['c']); dc = C0 - P0; dc /= np.linalg.norm(dc); la = np.cross(dc, V3(0, 0, 1)); la /= np.linalg.norm(la); PLEIN = 'plein' in PC
+PC = PLANS[PLAN]; ETAT['cl'] = PC['cl']; rq = np.random.default_rng(PC['s']); MI = PC['m']; P0, C0 = V3(*PC['p']), V3(*PC['c']); dc = C0 - P0; dc /= np.linalg.norm(dc); la = np.cross(dc, V3(0, 0, 1)); la /= np.linalg.norm(la); PLEIN = True   # toutes les images sont calculées en entier : ombres jamais coupées, neige et algues vivantes
 monde(*MIL[MI])
 if PC.get('sol'): fond(PC, rq)
 if 'H' in PC: glace(PC, PC['H'], rq); rais(PC, PC['H'] - .3, rq, 7, .10)
-if MI == 'fjord': rais(PC, 9., rq, 6, .035)
+if MI == 'fjord': rais(PC, 14., rq, 6, .042, lg=6.)
 # lumière : projecteur de tournage légèrement chaud, contre-jour bleu, jour filtré par la surface ou la glace
 W0 = PC.get('clef', 760); W0 *= .85 if MI == 'fjord' else .50; FL = V3(*PC['fl']); di = np.linalg.norm(FL - P0); sg = PC.get('cote', -1)
 if MI == 'fjord': soleil_eau(1.9, (.55, .93, 1), (.30, -.35, 0), 1.15, .35, 2.4)
@@ -53,7 +53,7 @@ def suit(d):
 Z0 = 2.0
 def nage(t, v=.30, y=0., z=Z0, cap=0., tang=0., x=0., **k):
     q = qz(cap + .025 * math.sin(2 * math.pi * R_.f * t + 1.2)) @ qx(tang) @ qy(.035 * math.sin(2 * math.pi * R_.f * t + .4)); R_.pose(t, q, (x + v * t * math.sin(cap), y - v * t * math.cos(cap), z + .018 * math.sin(.9 * t) - v * t * math.sin(tang)), **k)
-def pose(t): globals()['_' + PLAN[3:]](t); PLEIN and NB.pose(t)
+def pose(t): globals()['_' + PLAN[3:]](t); NB.pose(t); ondule(t)
 def _surgit(t): d = V3(0, .30 * t, .02 * t); suit(d); cam(P0 + d, C0 + V3(0, -.52 * t, 0), (0, 5.4 - .84 * t - 2.4, 2.)); nage(t, .84, 5.6, 2.0, .05, ph=.4, ouvre=.15)
 def _passe(t): d = V3(0, -.42 * t, 0); suit(d); cam(P0 + d * 1.25 + V3(.12 * t, 0, 0), C0 + d * 1.15, (-.45, -1.2 - .42 * t, 1.9)); nage(t, .42, .12, 1.95, ph=2.2)
 def _large(t): nage(t, .55, 1.6, 2.75, -.10, ph=.8)
