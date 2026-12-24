@@ -2,11 +2,11 @@
 {
 "cle": "p01",
 "perso": "",
-"action": "school gymnasium decorated for a party, string lights, garlands, 6+boys, 6+girls, multiple others, crowd of young adults dancing, silhouettes, colorful lights, wide shot",
+"action": "party, crowd, dancing, many students, from behind, colorful string lights, garlands, gymnasium, stage lights",
 "decor": "school gymnasium, night",
 "w": 768,
 "h": 1344,
-"graine": 39112
+"graine": 9421
 },
 {
 "cle": "p01_2",
@@ -74,11 +74,11 @@
 {
 "cle": "p08",
 "perso": "JADE",
-"action": "upper body, facing viewer, centered, determined, one arm raised, closed mouth",
+"action": "upper body, facing viewer, centered, determined, standing next to large loudspeakers, audio equipment, arms at sides, closed mouth",
 "decor": "school gymnasium party, string lights, colorful party lights, night, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 6746
+"graine": 9411
 },
 {
 "cle": "p09",
@@ -101,11 +101,11 @@
 {
 "cle": "p11",
 "perso": "NOAH",
-"action": "upper body, facing viewer, centered, gentle, determined, reaching out open hand toward viewer, closed mouth",
+"action": "upper body, facing viewer, centered, gentle, determined, reaching towards viewer, outstretched hand, open hand, foreshortening, light on face, closed mouth",
 "decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 75280
+"graine": 9381
 },
 {
 "cle": "p12",
@@ -128,47 +128,47 @@
 {
 "cle": "p14",
 "perso": "LUCAS",
-"action": "upper body, facing viewer, centered, relieved, looking back over shoulder, stairs, closed mouth",
+"action": "portrait, head and shoulders, facing viewer, centered, relieved, looking at viewer, stairs, light on face, closed mouth",
 "decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 1124
+"graine": 9391
 },
 {
 "cle": "p15",
 "perso": "NOAH",
-"action": "portrait, head and shoulders, facing viewer, centered, shocked, wide eyes, wind, closed mouth",
+"action": "upper body, facing viewer, centered, falling, falling backwards, from above, floating hair, wind, shocked, wide eyes, constricted pupils, closed mouth",
 "decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 81042
+"graine": 9351
 },
 {
 "cle": "p16",
 "perso": "SARAH",
-"action": "upper body, facing viewer, centered, desperate, reaching out hand toward viewer, tears, closed mouth",
+"action": "portrait, head and shoulders, facing viewer, centered, desperate, crying, tears, leaning forward, looking down, from below, light on face, closed mouth",
 "decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 5
+"graine": 9360
 },
 {
 "cle": "p16_2",
 "perso": "LUCAS",
-"action": "upper body, facing viewer, centered, desperate, shouting, open mouth, reaching out hand toward viewer",
+"action": "upper body, facing viewer, centered, desperate, shouting, open mouth, reaching towards viewer, outstretched arm, foreshortening",
 "decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 83970
+"graine": 9371
 },
 {
 "cle": "p17",
 "perso": "",
-"action": "five hands gripping one arm with a grey sleeve, close-up, dramatic light, teamwork",
-"decor": "gymnasium, string lights, night, dramatic light",
+"action": "multiple hands, reaching, grabbing another's arm, teamwork, hand focus, close-up",
+"decor": "indoors, night, string lights, dramatic light, depth of field, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 79484
+"graine": 9330
 },
 {
 "cle": "p18",
@@ -182,11 +182,11 @@
 {
 "cle": "p19",
 "perso": "NOAH",
-"action": "portrait, head and shoulders, facing viewer, centered, crying, tears of joy, bright smile, closed mouth",
+"action": "portrait, head and shoulders, facing viewer, centered, crying, streaming tears, tears of joy, happy, bright smile, warm light on face, closed mouth",
 "decor": "school gymnasium party, string lights, colorful party lights, night, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 42949
+"graine": 9440
 },
 {
 "cle": "p20",
@@ -263,11 +263,11 @@
 {
 "cle": "p06_2",
 "perso": "",
-"action": "6+boys, multiple others, crowd cheering, fists raised, seen from behind, dark silhouettes, colorful lights",
+"action": "crowd, 6+boys, cheering, arms up, raised fist, from behind, silhouette, colorful stage lights",
 "decor": "school gymnasium, night",
 "w": 768,
 "h": 1344,
-"graine": 56316
+"graine": 9432
 },
 {
 "cle": "p09_2",
@@ -308,23 +308,59 @@
 {
 "cle": "p13_2",
 "perso": "",
-"action": "two hands holding each other firmly, close-up, warm light, grey sleeve and red sleeve",
-"decor": "gymnasium, string lights, night, dramatic light",
+"action": "holding hands, hand focus, close-up, 2boys, red sleeve, grey sleeve, head out of frame",
+"decor": "indoors, night, string lights, dramatic light, depth of field, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 66572
+"graine": 9300
 },
 {
 "cle": "p14_2",
 "perso": "",
-"action": "broken rusty metal railing, bent metal pipe, peeling white paint, rust, debris flying, dust, no humans, dramatic",
-"decor": "gymnasium, string lights, night, dramatic light",
+"action": "rust, rusty metal railing, broken railing, bent metal pipe, falling debris, dust, sparks, close-up, no humans",
+"decor": "indoors, night, string lights, dramatic light, depth of field, blurry background",
 "w": 768,
 "h": 1344,
-"graine": 15778
+"graine": 9342
 },
 {
 "cle": "p17_2",
+"perso": "SARAH",
+"action": "portrait, head and shoulders, facing viewer, centered, effort, clenched teeth, tears, looking down, light on face",
+"decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 9481
+},
+{
+"cle": "p17_3",
+"perso": "JADE",
+"action": "portrait, head and shoulders, facing viewer, centered, effort, clenched teeth, sweat, looking down, light on face",
+"decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 9451
+},
+{
+"cle": "p17_4",
+"perso": "THEO",
+"action": "portrait, head and shoulders, facing viewer, centered, effort, clenched teeth, sweat, looking down, light on face",
+"decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 9460
+},
+{
+"cle": "p17_5",
+"perso": "ILYES",
+"action": "portrait, head and shoulders, facing viewer, centered, effort, clenched teeth, sweat, looking down, light on face",
+"decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
+"w": 768,
+"h": 1344,
+"graine": 9471
+},
+{
+"cle": "p17_6",
 "perso": "LUCAS",
 "action": "portrait, head and shoulders, facing viewer, centered, effort, clenched teeth, reaching out hand toward viewer, tears",
 "decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
@@ -333,7 +369,7 @@
 "graine": 27064
 },
 {
-"cle": "p17_3",
+"cle": "p17_7",
 "perso": "NOAH",
 "action": "portrait, head and shoulders, facing viewer, centered, teary eyes, touched, looking up, closed mouth",
 "decor": "school gymnasium, high balcony, string lights, night, dramatic light, blurry background",
