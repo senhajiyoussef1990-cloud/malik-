@@ -249,7 +249,6 @@ if P0 == 'g_eau':
 if P0 == 'g_oeufs': OE = [oeuf(x, y, k, i) for i, (x, y, k) in enumerate([(.42, .30, .23), (-.02, .50, .22), (.84, -.26, .22), (-.46, .34, .23), (.94, .30, .22), (.20, .92, .21)])]; [o.name for o in OE]; AVANT |= set(o.name for o in OE)
 if GEL and TUN:   # givre sur le dos
     for b in BE: w = tonneau(b.V0); n_ = normales(w, moule(PAS_M)[1]); n_ = n_ * np.sign((n_ * w).sum()); k_ = lisse(.15, .85, n_[:, 2] + .45 * bruit(w, 9, 3) + .25 * bruit(w, 24, 1)); couleurs(b.B, mx(b.c1, T1((.80, .90, .98), len(w)), .88 * k_))
-ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
 # ---------------------------------------------------------------- jeu
 LC = PC['l']; av = lambda d, l=LC: (d * math.sin(l), -d * math.cos(l)); cherche = lambda t, a=.28, g=0.: a * (.7 * math.sin(1.05 * t + g) + .3 * math.sin(2.3 * t + 1 + g))
 def REG():
@@ -310,4 +309,5 @@ def allege(m, trans=.35):   # les rayons indirects voient une matière simple (l
     if trans: t = n.nodes.new('ShaderNodeBsdfTranslucent'); L(k.outputs[0], t.inputs[0]); x = n.nodes.new('ShaderNodeMixShader'); x.inputs[0].default_value = trans; L(s_, x.inputs[1]); L(t.outputs[0], x.inputs[2]); s_ = x.outputs[0]
     lp = n.nodes.new('ShaderNodeLightPath'); mi = n.nodes.new('ShaderNodeMixShader'); L(lp.outputs['Is Diffuse Ray'], mi.inputs[0]); L(plein, mi.inputs[1]); L(s_, mi.inputs[2]); L(mi.outputs[0], so)
 if 'PLEIN' not in os.environ: allege(M_SO, .45); allege(M_MO, .45); allege(M_CU, 0); allege(M_CS, 0)
+pose(0.); ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]   # après une première pose : pattes et griffes naissent à ce moment-là
 rendu(pose, ACTEURS, ombre=.28, marge=.085 if ENV not in ('esp',) else .16)
