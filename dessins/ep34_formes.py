@@ -11,4 +11,4 @@ def etape(n, txt, sorte):
     c = (206, 44, 40) if sorte == "non" else (46, 125, 80); l = 960; im, d, k = HB.toile(l + 20, 150); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, 136 * k], 34 * k, fill=HB.CREME + (255,), outline=X.I, width=6 * k); d.ellipse([28 * k, 26 * k, 122 * k, 120 * k], fill=c + (255,), outline=X.I, width=5 * k); q = lambda *P: [(x * k, y * k) for x, y in P]
     if sorte == "non": d.line(q((56, 54), (94, 92)), fill=(255, 255, 255, 255), width=13 * k); d.line(q((94, 54), (56, 92)), fill=(255, 255, 255, 255), width=13 * k)
     else: d.line(q((52, 74), (69, 92), (99, 54)), fill=(255, 255, 255, 255), width=13 * k, joint="curve")
-    d.text((152 * k, 71 * k), txt, font=HB.police(HB.OSW, 60 * k), fill=X.I, anchor="lm"); return HB.fini(im)
+    w = HB.police(HB.OSW, 60 * k).getlength(txt) / k; d.text((152 * k, 71 * k), txt, font=HB.police(HB.OSW, int(60 * k * min(1., 795 / w))), fill=X.I, anchor="lm"); return HB.fini(im)

@@ -24,7 +24,15 @@ def ecran_banque(d, k):
     f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=(255,) * 4: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(28, 52, 96, 255)); T(83.5, 26, "APPEL", 28, (190, 206, 236, 255))
     d.polygon([(a_ * k, b * k) for a_, b in ((83.5, 46), (126, 70), (41, 70))], fill=(255,) * 4); d.rectangle([42 * k, 74 * k, 125 * k, 80 * k], fill=(255,) * 4); [d.rectangle([x * k, 83 * k, (x + 11) * k, 108 * k], fill=(255,) * 4) for x in (48, 78, 108)]; d.rectangle([38 * k, 111 * k, 129 * k, 119 * k], fill=(255,) * 4)
     T(83.5, 144, "MA", 34); T(83.5, 180, "BANQUE", 42); d.ellipse([20 * k, 206 * k, 72 * k, 258 * k], fill=(214, 44, 40, 255), outline=I, width=3 * k); d.ellipse([95 * k, 206 * k, 147 * k, 258 * k], fill=(46, 160, 84, 255), outline=I, width=3 * k)
-ECRANS = {"raison": ecran_raison, "livraison": ecran_livraison, "salle": ecran_salle, "banque": ecran_banque}
+def ecran_numero(d, k):
+    """message d'un numéro inconnu : « COUCOU ! »"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=I: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(226, 236, 228, 255)); d.rectangle([0, 0, L_ * k, 62 * k], fill=(38, 120, 98, 255)); T(83.5, 32, "INCONNU", 34, (255,) * 4)
+    bulle(d, k, 12, 80, 155, 158, (255, 255, 255)); T(83.5, 118, "COUCOU !", 37); bulle(d, k, 12, 172, 155, 256, (255, 255, 255)); T(83.5, 194, "NOUVEAU", 30); T(83.5, 231, "NUMÉRO", 34)
+def ecran_montre(d, k):
+    """note de sommeil : 42 / 100"""
+    f = lambda s: HB.police(HB.OSW, int(s * k)); T = lambda x, y, t, s, c=(255,) * 4: d.text((x * k, y * k), t, font=f(s), fill=c, anchor="mm"); d.rectangle([0, 0, L_ * k, H_ * k], fill=(24, 26, 48, 255)); T(83.5, 34, "SOMMEIL", 36, (178, 190, 255, 255))
+    d.arc([24 * k, 70 * k, 143 * k, 189 * k], 0, 360, fill=(70, 74, 110, 255), width=13 * k); d.arc([24 * k, 70 * k, 143 * k, 189 * k], -90, 61, fill=(232, 74, 60, 255), width=13 * k); T(83.5, 128, "42", 66); T(83.5, 228, "SUR 100", 34, (255, 140, 124, 255))
+ECRANS = {"numero": ecran_numero, "montre": ecran_montre, "raison": ecran_raison, "livraison": ecran_livraison, "salle": ecran_salle, "banque": ecran_banque}
 def fabrique(nom, inverse):
     b = cv2.imread(f"{ICI}/brut/main_mouton_tel_1.png").astype(np.float32); im, d, k = HB.toile(L_, H_); ECRANS[nom](d, k); c = HB.fini(im)[:H_, :L_, :3]
     if inverse: c = c[:, ::-1]

@@ -86,6 +86,7 @@ RD.update({"hanche": ((48, 128, 140, 112, 130), "r_repos"), "dos": ((68, 140, 11
 RG = {"corps": ((95, 156, 94, 138, 93), "r_repos"), "croise": (L0, "r_repos"), "hanche": ((132, 128, 40, 112, 50), "r_repos", False), "dos": ((112, 140, 64, 120, 60), None, "derriere"), "ouvre": ((118, 130, 210, 110, 202), "r_paume", True), "paume": ((102, 130, 204, 99, 201), "r_paume", True)}
 RD.update({"menton": ((80, 72, 231, 128, 264), "r_doigt"), "accoudoir": ((60, 124, 98, 72, 94), "r_repos"), "poche": ((78, 138, 112, 112, 100), None)})
 RG.update({"accoudoir": ((120, 124, 82, 72, 86), "r_repos"), "poche": ((102, 138, 68, 112, 80), None), "haut": ((121, 130, 237, 111, 241), "r_paume", True)})
+RD.update({"genou": ((74, 130, 118, 100, 112), "r_repos")}); RG.update({"genou": ((106, 130, 64, 100, 70), "r_repos"), "moi": ((104, 130, 218, 107, 225), "r_paume", True)})
 def main_pose(seq, t, table):
     """(main, miroir, derrière) de la pose visée"""
     return main_de([(a_, None) for a_, _ in seq], t, [table[n][1:] for _, n in seq])
