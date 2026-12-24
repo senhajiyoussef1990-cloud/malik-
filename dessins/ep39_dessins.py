@@ -1,0 +1,16 @@
+"""Dessins de l'épisode 39 « Maman, j'ai changé de numéro » (la fausse lettre du petit-fils). usage : python ep39_dessins.py 1|2"""
+import json, os, sys
+from ep35_dessins import NB, PERSO, FOND, B, ICI
+O = f"{NB}One single object, full object visible, centered, plain pure white background, no shadow on the ground, no people, no text."
+def etape1():
+    P = [("nb_grandmere", 832, 1216, 91, f"{NB}{PERSO} A tiny sweet grandmother in her eighties: curly white hair with a small dark flat hat with a flower on it, big round kind eyes, small nose, round cheeks, open happy mouth, long dark coat dress with a white lace collar and a cameo brooch, a light knitted cardigan, small dark buttoned boots. Three-quarter view, her face and body turned toward the right side of the picture. Both arms are spread wide away from her body, open hands."),
+         ("nb_facteur", 832, 1216, 92, f"{NB}{PERSO} An old-fashioned postman in his fifties, tall and lanky: dark uniform cap with a visor, long face, long drooping light moustache, big round eyes, small open mouth, dark uniform jacket with one row of light buttons, a leather mail bag with its strap across the chest, light trousers, dark boots. Three-quarter view, his face and body turned toward the left side of the picture. Both arms are spread wide away from his body, open hands."),
+         ("nb_petitfils", 832, 1216, 93, f"{NB}{PERSO} A cheerful young man in his twenties: messy dark wavy hair, freckles, big round eyes, big open smile, light shirt with rolled-up sleeves, dark suspenders, checked trousers, dark shoes. Three-quarter view, his face and body turned toward the left side of the picture. Both arms are spread wide away from his body, open hands."),
+         ("nb_lettre", 640, 640, 94, f"{O} An old letter: one sheet of light paper unfolded with several lines of illegible wavy scribbles, standing in front of its open envelope with a dark wax seal."),
+         ("nb_bourse", 512, 512, 95, f"{O} A small round leather purse closed with a string, with a few gold coins next to it."),
+         ("nb_decor_cuisine", 832, 1472, 96, FOND + "The inside of a cosy old grandmother's kitchen, seen exactly from the front: light flowered wallpaper, one window with lace curtains in the middle of the wall, a dresser with plates on the far left, a cast iron stove with a kettle on the far right, a wall clock. The center of the room is empty. The lower third of the picture is an empty clean tile floor."),
+         ("nb_decor_porte39", 832, 1472, 97, FOND + "A quiet old village street, seen exactly from the front: the light front of a small house with one big closed wooden front door in the middle at the top of one single stone step, flower pots on both sides, one window with open shutters on the left, a lantern above the door. The lower third of the picture is an empty clean paved ground.")]
+    return [{"nom": n, "refs": [], "prompt": p, "l": l, "h": h, "graine": g} for n, l, h, g, p in P]
+if __name__ == "__main__":
+    n = sys.argv[1] if len(sys.argv) > 1 else "1"; L = etape1() if n == "1" else __import__("ep39_dessins2").etape2()
+    json.dump(L, open(f"{ICI}/ep39_{n}.json", "w"), ensure_ascii=False, indent=1); print(len(L), [d["nom"] for d in L if not os.path.exists(f"{B}/{d['nom']}.png")])
