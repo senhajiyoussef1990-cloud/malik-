@@ -43,6 +43,7 @@ T = [(4.0, 6.4, 'N° 5', ''), (7.3, 10.0, 'KÉVIN', 'Axolotl  ·  canaux de Xoch
 MUSIQUES = [('Carefree', 0.0, 33.0, .14), ('Bossa Antigua', 41.0, 70.6, .14), ('Pamgaea', 70.8, 82.4, .058), ('Overcast', 82.6, 102.2, .068), ('Carefree', 102.4, 109.6, .14)]
 BOUCLE = {}
 EAU = 1; TROUBLE = ('k_trouble', 'k_pollue')   # reflets mouvants et rais de lumière au montage
+FOND_TEXTE = ('NE JAMAIS GRANDIR',)
 PLUME = {'k_dessus': {'b': .055, 'h': .02}, 'k_dessous': {'g': .035}, 'k_nage': {'b': .035, 'g': .025}, 'k_sourire': {'g': .045}, 'k_famille': {'g': .022}}   # ombre fondue au bord de la zone animée
 def besoin():
     N = {}

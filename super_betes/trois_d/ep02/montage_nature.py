@@ -34,7 +34,10 @@ def calque(cle, f):
 def ecrit(im, xy, t, f, a=235, anc=None):
     o = Image.new('RGBA', im.size); ImageDraw.Draw(o).text((xy[0], xy[1] + 2), t, font=f, fill=(0, 0, 0, 150), anchor=anc); a_ = np.array(o); a_[..., 3] = cv2.GaussianBlur(a_[..., 3], (0, 0), 6); a_[..., :3] = 0; im.alpha_composite(Image.fromarray(a_)); ImageDraw.Draw(im).text(xy, t, font=f, fill=(255, 255, 255, a), anchor=anc)
 def titre(g, s):
-    def f(im): ImageDraw.Draw(im).rectangle((120, 850, 125, 950 if s else 940), fill=(236, 196, 70, 235)); ecrit(im, (150, 842 if s else 838), g, police('Black', 58 if s else 88)); s and ecrit(im, (152, 914), s, police('SemiBold', 30))
+    def f(im):
+        if g in getattr(D_, 'FOND_TEXTE', ()):   # fond sombre dégradé derrière un texte posé sur une image chargée
+            y_, x_ = np.mgrid[0:H_, 0:W].astype(np.float32); q_ = np.zeros((H_, W, 4), np.uint8); q_[..., 3] = 190 * np.exp(-np.clip(np.abs(y_ - 900) / 95, 0, None) ** 2.6) * np.clip((900 - x_) / 420, 0, 1) ** 1.2 * np.clip((x_ + 60) / 120, 0, 1); im.alpha_composite(Image.fromarray(q_))
+        ImageDraw.Draw(im).rectangle((120, 850, 125, 950 if s else 940), fill=(236, 196, 70, 235)); ecrit(im, (150, 842 if s else 838), g, police('Black', 58 if s else 88)); s and ecrit(im, (152, 914), s, police('SemiBold', 30))
     return calque((g, s), f)
 LO = calque('logo', lambda im: ecrit(im, (W - 84, 58), 'SUPER-BÊTES', police('Black', 26), 130, 'ra'))
 def pose_calque(im, C, k): return im * (1 - C[1] * k) + C[0] * C[1] * k

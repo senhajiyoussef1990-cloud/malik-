@@ -7,7 +7,7 @@ from base1 import *
 from scipy.spatial import cKDTree
 # cl finesse, p caméra, c visée, f focale, d ouverture, fl net, h cap (0 : face à la caméra ; 1.57 : vers la droite), s décor
 PLANS = dict(
- k_nage=dict(cl='moyen', p=(.6, -10.0, 3.1), c=(0, 0, 1.30), f=70, d=.070, fl=(.2, -.3, 1.45), h=1.02, s=21),
+ k_nage=dict(cl='moyen', p=(.6, -10.0, 3.1), c=(0, 0, 1.30), f=70, d=.070, fl=(.2, -.3, 1.45), h=1.18, s=21),
  k_loin=dict(cl='large', p=(-.6, -14.5, 2.2), c=(.1, 0, 1.45), f=56, d=.10, fl=(0, -.3, .4), h=1.45, s=22),
  k_marche=dict(cl='moyen', p=(1.5, -9.2, 1.15), c=(.05, 0, .60), f=78, d=.065, fl=(.4, -.5, .4), h=1.20, s=23),
  k_sourire=dict(cl='gros', p=(.45, -7.0, .72), c=(.0, -1.0, .44), f=132, d=.034, fl=(.03, -1.22, .42), h=0., s=24),
@@ -63,10 +63,13 @@ class Axolotl:
         for c in (-1, 1):   # œil rond sans paupière : cristallin noir, fin anneau doré
             e = vide('oeil', r); e.location = (c * .2115, -1.072, .103); e.rotation_euler = (0, c * -.52, c * -.42); o = bosse('truffe', (.024, .034, .034), MI, e, (0, 0, 0)); W = np.array([v.co for v in o.data.vertices]); a = np.arctan2(W[:, 2], W[:, 1]); ro = np.hypot(W[:, 1], W[:, 2]) / .034; ci = mx(T1(A3(.36, .25, .055), len(W)), T1(A3(.09, .055, .018), len(W)), lisse(.2, .8, .5 + .5 * np.sin(a * 19 + 2 * np.sin(a * 5)))); ci = mx(ci, T1(A3(.020, .016, .010), len(W)), lisse(.80, .95, ro)); couleurs(o, ci); bosse('truffe', (.0165, .0225, .0225), MO, e, (c * .0145, 0, 0)); bosse('narine', (.009, .005, .006), MNZ, r, (c * .092, -1.250, .022))
         s.T = Tuyaux(r, M_AX, 34, 16)
-    def pose(s, t, q=qz(0), pos=(0, 0, 0), f=.25, A=.05, nage=0., pas=None, gorge=0., bouffee=0., bouche=0., patte=1., queue=1., appui=None, freq=1., courbe=0., yp=0.):
+    def pose(s, t, q=qz(0), pos=(0, 0, 0), f=.25, A=.05, nage=0., pas=None, gorge=0., bouffee=0., bouche=0., patte=1., queue=1., appui=None, freq=1., courbe=0., yp=0., onde=0):
         # pas : phase de marche ; bouffee : battement des branchies ; bouche : ouverture ; patte, queue : repousse 0..1 ; appui(x, y) : hauteur du sol ; courbe : corps cintré
         s.r.rotation_quaternion = q; s.r.location = pos
-        def dx(y): y = np.asarray(y, float); return A * np.clip((y + .75) / 2.5, 0, 1) ** 1.6 * np.sin(2 * np.pi * f * t - 3.3 * y) + courbe * ((y + .1) / 1.6) ** 2 * np.sign(y + .1) + (0 if pas is None else .045 * np.sin(2 * np.pi * pas - 2.6 * y) * np.clip(np.abs(y + .15) / .6, .25, 1.6)) + .03 * nage * np.sin(2 * np.pi * f * t + 1.2) * np.clip(-y, 0, 1.2)
+        def vague(y):   # onde = 1 : ample au milieu, douce au bout ; la queue reste toujours lisible de profil
+            if onde: return A * np.clip((y + .75) / 2.1, 0, 1) ** 1.3 * (1 - .12 * np.clip((y - 1.2) / .75, 0, 1) ** 2) * np.sin(2 * np.pi * f * t - 2.9 * y + .40 * np.clip(y - .3, 0, None) ** 2)
+            return A * np.clip((y + .75) / 2.5, 0, 1) ** 1.6 * np.sin(2 * np.pi * f * t - 3.3 * y)
+        def dx(y): y = np.asarray(y, float); return vague(y) + courbe * ((y + .1) / 1.6) ** 2 * np.sign(y + .1) + (0 if pas is None else .045 * np.sin(2 * np.pi * pas - 2.6 * y) * np.clip(np.abs(y + .15) / .6, .25, 1.6)) + .03 * nage * np.sin(2 * np.pi * f * t + 1.2) * np.clip(-y, 0, 1.2)
         YC = 1.02; kq = .20 + .80 * queue
         def tq(V):   # queue raccourcie : tout ce qui dépasse YC est tassé vers le moignon
             if queue >= 1: return V
@@ -158,7 +161,7 @@ H0 = PC['h']; HB = .305; sol_ = lambda x, y: relief(x, y)
 def respire(t, *q): return dict(gorge=sum(E(t, (a, 0), (a + .25, 1), (a + .55, 0)) for a in q), bouffee=sum(E(t, (a + .10, 0), (a + .22, 1), (a + .62, 0)) for a in q))
 def avance(t, x0, T=1.55, h=None, **k):   # marche : le pied posé ne glisse pas, la vitesse découle du pas
     v = STR / (.70 * T); h = H0 if h is None else h; d = x0 + v * t; p = (math.sin(h) * d, -math.cos(h) * d); A_.pose(t, qz(h + .035 * math.sin(2 * math.pi * t / T + .6)), (*p, HB + .008 * math.sin(4 * math.pi * t / T)), f=1 / T, A=.10, pas=t / T, appui=sol_, **k)
-def _k_nage(t): d = -1.85 + .98 * t; A_.pose(t, qz(H0 + .06 * math.sin(2 * math.pi * 1.25 * t + 2.2)) @ qx(.05 + .03 * math.sin(1.1 * t)), (d * math.sin(H0), -d * math.cos(H0), 1.42 + .10 * math.sin(.9 * t)), f=1.25, A=.46, nage=1.)
+def _k_nage(t): d = -1.55 + .86 * t; A_.pose(t, qz(H0 + .05 * math.sin(2 * math.pi * 1.25 * t + 2.2)) @ qx(.05 + .03 * math.sin(1.1 * t)), (d * math.sin(H0), -d * math.cos(H0), 1.42 + .10 * math.sin(.9 * t)), f=1.25, A=.26, nage=1., onde=1)
 def _k_loin(t): avance(t, -.75, **respire(t, 2.0))
 def _k_marche(t): avance(t, -.40, **respire(t, 1.4))
 def _k_sourire(t): b = respire(t, 1.1, 3.1); A_.pose(t, qz(H0 - .02 + .10 * E(t, (1.9, 0), (2.5, 1), (3.7, 1), (4.3, .1))), (0, 0, HB + .010 * math.sin(1.4 * t)), f=.18, A=.05, appui=sol_, **b)
