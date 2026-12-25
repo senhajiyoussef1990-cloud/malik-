@@ -49,10 +49,10 @@ def bras_(im, G, st, S, c, nom, mir=False, ph=0., t=0., avant=False, seul=False,
 
 def acteur(im, m, z, q, x, y, k, t, L, R, bouche="base", yeux="base", corp=0., tet=0., org=0., ord_=0., hausse=0.):
     """personnage articulé ; L, R = (angles, main, miroir)"""
-    if R[1] in ("r_doigt", "r_paume") and 100 < R[0][4] % 360 < 258: R = (R[0], "r_repos")              # bras replié vers la poitrine : jamais la paume, le dos de la main
+    if R[1] in ("r_doigt", "r_paume") and 45 < R[0][4] % 360 < 258: R = (R[0], "r_repos")              # bras replié vers la poitrine : jamais la paume, le dos de la main
     if R[1] == "r_repos": R = (R[0], "r_repos", True)                    # dessin d'une main droite : en miroir sur le bras gauche, sinon le pouce se retrouve en bas
     if R[1] == "m_ouverte" and 60 < R[0][4] % 360 < 170: R = (R[0], "m_dos", True)                      # bras pendant : on voit le dos de la main, pouce vers le corps
-    if R[1] == "m_doigt": R = (R[0], "m_montre" if 100 < R[0][4] % 360 < 262 else "m_doigt")      # bras gauche : vers la gauche on voit le dos de la main, sinon la paume ; jamais de miroir
+    if R[1] == "m_doigt": R = (R[0], "m_montre" if 45 < R[0][4] % 360 < 262 else "m_doigt")      # bras gauche : vers la gauche on voit le dos de la main, sinon la paume ; jamais de miroir
     X, Y = m(x, y); G = place(X, Y, k * z, PIED[q][0]) @ rot(PIED[q][0], corp); T = G @ rot(COU[q], tet); sl, sr = ((a, b - hausse) for a, b in EPAULE[q]); h = tete_nette(q, bouche, yeux)
     if q == "mouton":
         pose_calque(im, oreille(0), T @ rot(OREILLES[0][0], org)); bras_(im, G, CR, sl, *L, ph=0, t=t); pose_calque(im, nu(q), G)

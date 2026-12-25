@@ -91,6 +91,7 @@ def casquette(bouche, yeux):
 def acteur9(im, m, z, q, x, y, k, t, L, R, bouche="base", yeux="base", corp=0., tet=0., org=0., ord_=0., saut=0.):
     """comme acteur(), avec la casquette qui saute"""
     if saut < .5 or q != "mouton": return acteur(im, m, z, q, x, y, k, t, L, R, bouche, yeux, corp, tet, org, ord_)
+    if R[1] == "m_doigt": R = (R[0], "m_montre" if 45 < R[0][4] % 360 < 262 else "m_doigt")      # même règle que dans acteur() : bras vers la gauche, on voit le dos de la main
     X, Y = m(x, y); G = place(X, Y, k * z, PIED[q][0]) @ rot(PIED[q][0], corp); T_ = G @ rot(COU[q], tet); sl, sr = EPAULE[q]; laine, h, cq = casquette(bouche, yeux); px, py = TETE[q][0] + TETE[q][2] * .5, TETE[q][1] + TETE[q][3] * .4; D = np.eye(3); D[1, 2] = -saut
     pose_calque(im, oreille(0), T_ @ rot(OREILLES[0][0], org)); bras_(im, G, CR, sl, *L, ph=0, t=t); pose_calque(im, nu(q), G); pose_calque(im, laine, T_); pose_calque(im, h, T_)
     pose_calque(im, oreille(1), T_ @ rot(OREILLES[1][0], ord_)); pose_calque(im, cq, T_ @ D @ rot((px, py), saut * .16)); bras_(im, G, CR, sr, *R, ph=2, t=t)
