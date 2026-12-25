@@ -119,5 +119,16 @@
   "h": 768,
   "ref_h": 768,
   "graine": 1
+ },
+ {
+  "nom": "sA_duo_renard_fond",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_renard_cadre.png"
+  ],
+  "prompt": "Remove the fox completely, with his clothes and his hands. Show the empty burgundy leather wing armchair where he was sitting: its tufted back and seat continue naturally, and the wall and mirror behind it. Keep everything else exactly identical: same framing, same light, same line style, same colors.",
+  "l": 768,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
  }
 ]
