@@ -22,6 +22,7 @@ JAMBES = [(341, 655), (300, 684), (250, 704), (200, 732), (172, 752), (162, 780)
 def col(b, dy):
     """intérieur du col vide : ton de la peau à l'ombre, le cou de la tête se pose dessus"""
     m = masque(b.shape[:2], [(388, 345 + dy), (470, 345 + dy), (470, 372 + dy), (425, 398 + dy), (405, 398 + dy), (388, 380 + dy)])[..., 0] > .5; g = b.min(2); z = m & (g > 60) & (g < 175); z = cv2.morphologyEx(z.astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); a = cv2.GaussianBlur(cv2.dilate(z, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), .8)[..., None]; return b * (1 - a) + 214. * a
+def epaule(b, dy): D = [(524, 411 + dy), (535, 432 + dy), (539, 460 + dy), (537, 486 + dy), (529, 505 + dy)]; b = peint(b, D + [(513, 510 + dy), (503, 502 + dy), (499, 485 + dy), (500, 462 + dy), (509, 435 + dy)], (250,) * 3); return trait(b, D, 5)          # chemise sous le bras levé
 def assis():
     P = JAMBES + [(545, 640), (832, 640), (832, 0), (0, 0), (0, 640), (341, 640)]
     for n in ("nb_horlogerassis", "nb_horlogerassis_corps"):
@@ -32,6 +33,12 @@ def assis():
         if n.endswith("corps"):
             r = peint(r, [(376, 394), (361, 409), (355, 430), (344, 470), (342, 505), (318, 505), (318, 440), (340, 400)], (255,) * 3); r = trait(r, [(361, 408), (356, 428), (347, 466), (345, 500)], 5)
             r = peint(r, [(525, 408), (508, 428), (498, 452), (496, 480), (501, 503), (510, 511), (524, 509), (512, 494), (580, 494), (580, 400)], (255,) * 3); r = trait(r, [(524, 409), (508, 428), (498, 452), (495, 480), (501, 503), (511, 512), (526, 510)], 5)
-            r = col(r, 0)
+            r = epaule(r, 0); r = col(r, 0)
         cv2.imwrite(B + n.replace("assis", "banc") + ".png", r.clip(0, 255).astype(np.uint8))
-violon(); assis()
+def corps():
+    """restes de manches effacés sur les corps debout, sol gris effacé sous les chaussures"""
+    b = L("nb_marieuse_corps").astype(float); b = peint(b, [(205, 510), (205, 410), (250, 384), (282, 387), (300, 385), (314, 391), (327, 410), (336, 440), (336, 470), (327, 487), (318, 490), (300, 500)], (255,) * 3); cv2.imwrite(B + "nb_marieuse_corps.png", b.clip(0, 255).astype(np.uint8))
+    b = L("nb_horloger_corps").astype(float); b = peint(b, [(376, 402), (363, 412), (356, 440), (347, 472), (342, 503), (318, 503), (318, 420), (345, 402)], (255,) * 3); b = trait(b, [(363, 409), (357, 432), (348, 468), (344, 500)], 5)
+    b = peint(b, [(525, 411), (508, 436), (499, 470), (501, 495), (510, 506), (523, 500), (533, 506), (560, 506), (560, 400)], (255,) * 3); b = trait(b, [(524, 411), (508, 434), (498, 465), (498, 490), (503, 505), (513, 512), (527, 506)], 5); b = epaule(b, 0); cv2.imwrite(B + "nb_horloger_corps.png", col(b, 0).clip(0, 255).astype(np.uint8))
+    b = L("nb_horloger"); z = b[1105:]; z[z.min(2) > 140] = 255; cv2.imwrite(B + "nb_horloger.png", b)
+if __name__ == "__main__": violon(); assis(); corps()

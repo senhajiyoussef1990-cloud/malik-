@@ -76,9 +76,8 @@ def p_toi(t):
 # --------------------------------------------------------------- la fable : la marieuse et l'horloger
 BOUDOIR = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_marieuse"), z, cx, cy, t, c, d, zoom)
 PARC = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_parc"), z, cx, cy, t, c, d, zoom)
-def marie(im, m, z, t, c, gauche=None, droite=None, x=300, y=1705, e=.94, **o): return jeu_nb(im, m, z, "marieuse", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def horlo(im, m, z, t, c, gauche=None, droite=None, x=800, y=1705, e=.96, **o): return jeu_nb(im, m, z, "horloger", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def viol(im, m, z, t, c, gauche=None, droite=None, x=320, y=1705, e=.94, **o): return jeu_nb(im, m, z, "violoniste", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def marie(im, m, z, t, c, gauche=None, droite=None, x=300, y=1705, e=.94, **o): return ep41_rig.jeu(im, m, z, "marieuse", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def horlo(im, m, z, t, c, gauche=None, droite=None, x=800, y=1705, e=.96, **o): return ep41_rig.jeu(im, m, z, "horloger", t, c, gauche, droite, x=x, y=y, e=e, **o)
 @functools.lru_cache(8)
 def objet_nb(nom, h, e=0): c = X.reduit(net(nom), h); return X.contour(c, e) if e else c
 def p_marieuse(t):
@@ -87,18 +86,18 @@ def p_marieuse(t):
     for i in range(4):
         u = seg(t, so + .35 * i, so + .7 + .35 * i)
         if 0 < u < 1: HB.tourne(im, X.piece(110), *m(1080 - 390 * u, 760 + 460 * u - 260 * math.sin(math.pi * u)), z, 260 * u)
-    pop(im, HB.texte("1 SOU PAR RENDEZ-VOUS", 118, (250, 250, 250), 11), t, so + .2, 540, 330, -2 + TOUR(t)); return im
+    pop(im, HB.texte("1 SOU", 200, (250, 250, 250), 15), t, so + .1, 540, 215, -3 + TOUR(t)); pop(im, HB.texte("PAR RENDEZ-VOUS", 112, (250, 250, 250), 11), t, mot(q, "rendez") - .2, 540, 395, -2 + TOUR(t)); return im
 def p_horloger(t):
     """« un horloger lui demande de l'aide. Il cherche une femme qui aime la musique. »"""
     c = C["horloger"]; q = "s04a"; mu = mot(q, "musique") - .4; im, m, z = BOUDOIR(1.04, 545, 950, t, c, C["connaissez"] - c); marie(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], x=290, g=22, muet="ferme"); horlo(im, m, z, t, c, [(c, "ouvre"), (mu, "leve")], [(c, "bas")], g=23, muet=lambda v: ("base", "mi")[int(v * 5) % 2])
     for i in range(5):
-        u = (t - mu - .3 * i) / 1.4
-        if 0 < u < 1: HB.tourne(im, X.note_musique(116, double=i % 2 == 1), 620 + 60 * math.sin(5 * u + i), 760 - 420 * u, r(min(1, u * 5)), 12 * math.sin(t * 4 + i), 1 - ss(seg(u, .7, 1)))
+        u = (t - mu - .42 * i) / 1.7
+        if 0 < u < 1: HB.tourne(im, X.note_musique(130, double=i % 2 == 1), 560 + 170 * (i % 2) + 40 * math.sin(5 * u + i), 760 - 420 * u, r(min(1, u * 5)), 12 * math.sin(t * 4 + i), 1 - ss(seg(u, .7, 1)))
     return im
-def p_connaissez(t): c = C["connaissez"]; q = "s05a"; im, m, z = BOUDOIR(1.42, 720, 850, t, c, C["cent"] - c, .04); marie(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=210, g=24, muet="ferme"); horlo(im, m, z, t, c, [(c, "ouvre"), (T[q] + 1.1, "leve")], [(c, "haut")], k=q, amp=1.2, g=25); return im
+def p_connaissez(t): c = C["connaissez"]; q = "s05a"; im, m, z = BOUDOIR(1.42, 720, 850, t, c, C["cent"] - c, .04); horlo(im, m, z, t, c, [(c, "ouvre"), (T[q] + 1.1, "leve")], [(c, "haut")], k=q, amp=1.2, g=25); return im
 def p_cent(t):
     """« Quelqu'un ? J'en ai cent ! Revenez demain, on commence par la première ! »"""
-    c = C["cent"]; q = "s06a"; ce = mot(q, "cent") - .2; re = mot(q, "Revenez") - .1; im, m, z = BOUDOIR(1.40, 380, 860, t, c, C["garde"] - c, .04); horlo(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=900, g=26, muet="ferme"); marie(im, m, z, t, c, [(c, "ouvre"), (re, "hanche")], [(c, "haut"), (ce, "ouvre"), (re, "doigt")], k=q, amp=1.4, g=27); pop(im, HB.texte("100 !", 230, (250, 250, 250), 16), t, ce, 760, 330, -4 + TOUR(t, 1.6)); return im
+    c = C["cent"]; q = "s06a"; ce = mot(q, "cent") - .2; re = mot(q, "Revenez") - .1; im, m, z = BOUDOIR(1.40, 380, 860, t, c, C["garde"] - c, .04); marie(im, m, z, t, c, [(c, "ouvre"), (re, "hanche")], [(c, "haut"), (ce, "ouvre"), (re, "doigt")], k=q, amp=1.4, g=27); pop(im, HB.texte("100 !", 230, (250, 250, 250), 16), t, ce, 760, 330, -4 + TOUR(t, 1.6)); return im
 def p_garde(t):
     """« elle a déjà trouvé la bonne : la violoniste. Mais elle la garde pour la fin. »"""
     c = C["garde"]; q = "s07a"; vi = mot(q, "violoniste") - .5; fi = mot(q, "Mais") - .1; im, m, z = BOUDOIR(1.04, 545, 950, t, c, C["quoi"] + .9 - c); marie(im, m, z, t, c, [(c, "bas"), (fi, "hanche")], [(c, "tend"), (fi, "doigt")], x=280, g=28, muet="base")
@@ -115,8 +114,8 @@ def page(trouve, e):
 def parc_assis(im, m, z, t, c, g_, d_, x=300, e=.90, **o): HB.tourne(im, ep41_rig.banc(), *m(x - 60, 1475), z, 0); return ep41_rig.jeu(im, m, z, "horlogerbanc", t, c, g_, d_, x=x + 20, y=1735, e=e, sens=-1, **o)
 def p_banc(t):
     """« Au soixantième rendez-vous, l'horloger est épuisé. »"""
-    c = C["banc"]; q = "s11a"; ep = mot(q, "épuisé") - .5; im, m, z = PARC(1.04, 545, 950, t, PARC2, 6.); horlo(im, m, z, t, c, [(c, "bas"), (ep, "salut")], [(c, "bas")], x=560, sens=-1, g=31, muet="ferme", base=5 if t > ep else 0)
-    pop(im, HB.texte("RENDEZ-VOUS N° 60", 112, (250, 250, 250), 12), t, T[q], 540, 330, -2 + TOUR(t)); return im
+    c = C["banc"]; q = "s11a"; ep = mot(q, "épuisé") - .5; im, m, z = PARC(1.04 + .16 * ss(seg(t, ep, ep + .5)), 545, 950, t, PARC2, 6.); horlo(im, m, z, t, c, [(c, "bas"), (ep, "ouvre"), (ep + .75, "bas")], [(c, "bas"), (ep, "ouvre"), (ep + .75, "hanche")], x=560, sens=-1, g=31, muet=lambda v: "o" if ep - .1 < v < ep + 1. else "ferme", yeux=lambda v: "yeux" if v > ep + .1 else "base", base=9 if t > ep else 0)
+    pop(im, HB.texte("RENDEZ-VOUS N° 60", 112, (250, 250, 250), 12), t, T[q], 540, 330, -2 + TOUR(t)); pop(im, X.bulle("PFFF…", 96, -1), t, ep + .15, 800, 560, 3 + TOUR(t)); return im
 def p_assis(t): c = C["assis"]; im, m, z = PARC(1.36, 420, 930, t, c, C["violon"] - c, .05); parc_assis(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=400, muet="ferme", base=5, g=32); return im
 def p_violon(t):
     """« À côté de lui, quelqu'un joue du violon. »"""
@@ -161,12 +160,12 @@ def bruits():
     """(nom, instant, volume) ; une seule cloche, sur la bonne réponse"""
     t, M = C, mot; F = [("vibre", .02, .3)] + [("pop", T["s01a"] + 1.0 + .28 * i, .16) for i in range(5)] + [("swish", t["crois"], .16), ("swish", t["ecrit"], .16), ("swish", t["trouves"], .16), ("tele", t["allons"] + .15, .5), ("souffle", t["allons"] + .9, .42)] + [("piece", M("s03a", "sou") - .05 + .35 * i, .36) for i in range(4)] + [("pop", M("s03a", "sou") - .2, .4)]
     F += [("swish", t["horloger"], .16), ("swish", t["connaissez"], .16), ("swish", t["cent"], .16), ("pop", M("s06a", "cent") - .15, .5), ("swish", t["garde"] + .1, .24), ("pop", M("s07a", "violoniste") - .45, .45)] + [("toc", M("s07a", "Mais") + .3 + .10 * i, .16) for i in range(6)] + [("souffle", t["quoi"] + .05, .42), ("swish", t["marie"], .16), ("pop", M("s08b", "marié") - .2, .4), ("swish", t["quiz"], .16), ("ding", T["s10a"] + .10, .42)]
-    F += [("pop", M("s10a", "cherches") - .4, .45), ("pop", M("s10a", "Pas") - .1, .45), ("tele", t["entree2"] + .02, .4), ("souffle", t["entree2"] + .3, .42), ("pop", T["s11a"], .4), ("pop", T["s12a"], .3), ("pop", t["telephone"] + .1, .4)] + [("swish", M("s13a", "téléphone") - .5 + .526 * i, .2) for i in range(5)] + [("pop", t["minutes"] + .05, .4)] + [("toc", M("s13b", "51") - .3 + .11 * i, .2) for i in range(8)]
+    F += [("pop", M("s10a", "cherches") - .4, .45), ("pop", M("s10a", "Pas") - .1, .45), ("tele", t["entree2"] + .02, .4), ("souffle", t["entree2"] + .3, .42), ("pop", T["s11a"], .4), ("souffle", M("s11a", "épuisé") - .4, .3), ("swish", t["violon"], .16), ("pop", T["s12a"], .3), ("pop", t["telephone"] + .1, .4)] + [("swish", M("s13a", "téléphone") - .5 + .526 * i, .2) for i in range(5)] + [("pop", t["minutes"] + .05, .4)] + [("toc", M("s13b", "51") - .3 + .11 * i, .2) for i in range(8)]
     F += [("pop", M("s14a", "huit") - .2, .5), ("souffle", t["sortie2"] + .05, .42), ("swish", t["si"], .16), ("pop", M("s15b", "décider") - .4, .45), ("swish", t["accord"], .16), ("swish", t["dix"], .16), ("pop", T["s16b"], .45), ("pop", M("s16b", "conversations") - .4, .36), ("pop", M("s16b", "conversations") - .2, .36), ("swish", t["cafe"], .16), ("pop", M("s17a", "café") - .4, .42), ("pop", M("s17a", "public") - .5, .42)]
     return F + [("swish", t["personne"], .16), ("swish", t["ferme"], .16), ("pop", T["s17c"], .42), ("pop", M("s17c", "là") - .1, .42), ("swish", t["toi"], .16), ("pop", t["toi"] + .25, .4), ("tele", t["fin"] + .3, .35)]
 def couverture():
     """le mouton amoureux, et la vérité en bas"""
-    c = C["amour"]; t = 1.2; im, m, z = salon(t, c, 4., "reveur", 0); m_reveur(im, m, z, t, -3., [(-3., "coeur")], [(-3., "tel_haut")], muet="sourire", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); [HB.tourne(im, X.profil(i, 270), 250 + 290 * i, 230, 1, (-6, 2, 6)[i]) for i in range(3)]; [HB.tourne(im, X.coeur(h_), x, y, 1, a_) for x, y, h_, a_ in ((880, 640, 170, 10), (780, 880, 110, -8), (960, 930, 90, 6))]
-    HB.tourne(im, HB.texte("ELLE GAGNE QUAND", 140, (255, 255, 255), 15), 540, 1345, 1, -3); HB.tourne(im, HB.texte("TU CHERCHES", 166, HB.JAUNE, 17), 540, 1495, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 41", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1750, 1); return im
+    c = C["amour"]; t = 1.2; im, m, z = salon(t, c, 4., "reveur", 0); m_reveur(im, m, z, t, -3., [(-3., "coeur")], [(-3., "tel_haut")], muet="sourire", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); [HB.tourne(im, X.profil(i, 270), 250 + 290 * i, 230, 1, (-6, 2, 6)[i]) for i in range(3)]; [HB.tourne(im, X.coeur(h_), x, y, 1, a_) for x, y, h_, a_ in ((880, 640, 170, 10), (935, 800, 104, -8), (985, 940, 84, 6))]
+    HB.tourne(im, HB.texte("ELLE GAGNE QUAND", 124, (255, 255, 255), 14), 540, 1350, 1, -3); HB.tourne(im, HB.texte("TU CHERCHES", 166, HB.JAUNE, 17), 540, 1495, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 41", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1750, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)
