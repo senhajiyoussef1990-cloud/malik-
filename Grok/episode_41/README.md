@@ -39,7 +39,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 
 The young sheep with the cap speaks to the fox in French: "Cette fois, je vais trouver l'amour ! J'ai déjà regardé trois cents profils aujourd'hui !" His mouth moves clearly with the words. He sighs with love, then speaks with enthusiasm and scrolls on his phone with his thumb. The fox puts his chess piece down and raises one eyebrow. The fox keeps his mouth closed.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, standard French from France, clear pronunciation, medium pace.
 ```
@@ -55,7 +55,7 @@ VOICES, always identical in every video: The SHEEP always has the same voice: a 
 
 The fox looks at someone outside the picture. He listens, slowly raises one eyebrow, tilts his head and says in French, calm and teasing: "Ah, tu crois que l'appli veut que tu trouves l'amour ?" His mouth moves clearly with the words. Then he closes his mouth in a clever half-smile and blinks.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -71,7 +71,7 @@ VOICES, always identical in every video: The FOX always has the same voice: a gr
 
 The young sheep is naive and very sure of himself. He speaks to someone outside the picture and says in French: "Bien sûr ! C'est écrit dessus : faite pour les rencontres !" His mouth moves clearly with the words. He points at his phone, then puts his hand on his heart and smiles. His ears bounce softly.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, standard French from France, clear pronunciation, medium pace.
 ```
@@ -87,7 +87,7 @@ VOICES, always identical in every video: The SHEEP always has the same voice: a 
 
 The fox says in French, calm and teasing: "Et si tu trouves quelqu'un, tu fais quoi de l'appli ? Allons voir." His mouth moves clearly with the words. At the end he points the remote control toward the right and presses it with his thumb, with a clever half-smile.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -103,7 +103,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The matchmaker presents the two shy people to each other with a big gesture. They greet each other shyly. She receives one coin in her hand and closes her fingers on it. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Autrefois, une marieuse présente les gens du village. On lui donne un sou par rendez-vous."
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
@@ -119,7 +119,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The shy watchmaker bows, adjusts his glasses and joins his hands. The matchmaker looks at him from head to toe and nods with interest. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Un jour, un horloger lui demande de l'aide. Il cherche une femme qui aime la musique."
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
@@ -135,7 +135,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 First the watchmaker asks in French, shy: "Vous connaissez quelqu'un pour moi, madame ?" Then the matchmaker pats her big notebook and answers in French, enthusiastic: "Quelqu'un ? J'en ai cent ! Revenez demain, on commence par la première !" Each mouth moves clearly only with its own words.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The WATCHMAKER has a shy, gentle young man's voice, standard French from France, clear pronunciation. The MATCHMAKER has a fast, theatrical older woman's voice, standard French from France, clear pronunciation.
 ```
@@ -151,7 +151,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The matchmaker looks at the portrait, looks around, puts one finger on her lips and slowly closes the notebook with a sly smile. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Dans son carnet, elle a déjà trouvé la bonne : la violoniste. Mais elle la garde pour la fin."
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
@@ -167,7 +167,7 @@ VOICES, always identical in every video: The NARRATOR always has the same voice,
 
 First the sheep asks in French, shocked: "Mais… pourquoi elle ne lui dit pas tout de suite ?" Then the fox answers in French, calm: "Parce qu'un homme marié ne donne plus de sou." Each mouth moves clearly only with its own words. The sheep's ears drop.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, standard French from France, clear pronunciation, medium pace. The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -183,7 +183,7 @@ VOICES, always identical in every video: The SHEEP always has the same voice: a 
 
 The fox looks at the viewer and asks in French, teasing: "À ton avis : quand est-ce que l'appli gagne le plus d'argent ?" His mouth moves clearly with the words. He raises one eyebrow and waits for the answer.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -199,7 +199,7 @@ VOICES, always identical in every video: The FOX always has the same voice: a gr
 
 The fox looks at the viewer and explains in French: "Réponse B. Elle gagne quand tu cherches. Pas quand tu trouves." His mouth moves clearly with the words. He nods and opens one hand while explaining, then lowers it slowly.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -215,7 +215,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The young woman plays the violin softly. The tired watchmaker sighs, then hears her and slowly turns his head toward her. Leaves fall gently. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Au soixantième rendez-vous, l'horloger est épuisé. Il s'assoit sur un banc. À côté de lui, quelqu'un joue du violon."
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
@@ -231,7 +231,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The watchmaker looks at the young woman and says in French, moved: "Oh… vous jouez depuis longtemps ?" His mouth moves clearly with the words. She stops playing, looks at him and smiles with her mouth closed. Leaves fall gently.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The WATCHMAKER has a shy, gentle young man's voice, standard French from France, clear pronunciation.
 ```
@@ -247,7 +247,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The young man moves his thumb on the phone. On the screen the tiny matchmaker turns the pages of her notebook and invites him to look again. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Aujourd'hui, le carnet de la marieuse tient dans un téléphone."
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
@@ -263,7 +263,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The two young people scroll with their thumbs, yawn one after the other and sink a little deeper into the sofa, without seeing each other. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Dans un sondage américain de 2024, les utilisateurs y passaient 51 minutes par jour."
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
@@ -279,7 +279,7 @@ Black and white 1930s cartoon animation, strictly black, white and grey, same dr
 
 The two young people rub their tired eyes, let their phones fall slowly on their knees and stare in front of them, exhausted. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Et presque huit sur dix se disaient parfois épuisés par ces applis."
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
@@ -295,7 +295,7 @@ VOICES, always identical in every video: The NARRATOR always has the same voice,
 
 First the sheep says in French, surprised: "Alors, on ne trouve jamais personne ?" Then the fox answers in French, calm and kind: "Si, beaucoup de gens trouvent. Mais c'est toi qui dois décider quand t'arrêter." Each mouth moves clearly only with its own words.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, standard French from France, clear pronunciation, medium pace. The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -311,7 +311,7 @@ VOICES, always identical in every video: The SHEEP always has the same voice: a 
 
 First the sheep asks in French, curious: "D'accord ! Comment je fais ?" Then the fox answers in French, calm and kind: "Dix minutes par jour, pas plus. Et peu de conversations à la fois." Each mouth moves clearly only with its own words. The fox raises one finger while explaining.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, standard French from France, clear pronunciation, medium pace. The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -327,7 +327,7 @@ VOICES, always identical in every video: The SHEEP always has the same voice: a 
 
 The fox explains in French, serious and kind: "Si quelqu'un te plaît, propose vite un café, dans un lieu public." His mouth moves clearly with the words. He counts on his fingers. The sheep listens with his mouth closed and nods.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -343,7 +343,7 @@ VOICES, always identical in every video: The FOX always has the same voice: a gr
 
 First the sheep asks in French, a little worried: "Et si personne ne me répond ?" Then the fox answers in French, with a warm smile: "Ferme l'appli, et va là où les gens font ce que tu aimes." Each mouth moves clearly only with its own words. The sheep smiles, relieved.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, standard French from France, clear pronunciation, medium pace. The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```
@@ -359,7 +359,7 @@ VOICES, always identical in every video: The SHEEP always has the same voice: a 
 
 The fox is alone. He looks at the viewer and says in French: "Et toi, tu as rencontré quelqu'un sans appli ? Raconte-le en commentaire !" His mouth moves clearly with the words. He opens his hand toward the viewer.
 
-Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
 VOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
 ```

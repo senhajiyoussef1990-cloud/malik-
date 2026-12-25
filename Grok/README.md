@@ -47,7 +47,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 ## Les personnages
 Les images de référence sont dans `references/` : le renard et le mouton, de face et de dos. Ils doivent toujours leur ressembler. Elles servent de modèle, elles ne sont pas à animer.
 
-Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet. On ne voit jamais sa queue, comme sur les images de référence.
+Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet. On ne voit jamais sa queue ni celle du mouton, comme sur les images de référence. Quand il montre du doigt, seul l'index est levé : jamais l'index et l'auriculaire ensemble.
 
 ## À vérifier avant de déposer une vidéo
 - mêmes personnages, mêmes vêtements et même décor que sur l'image ;

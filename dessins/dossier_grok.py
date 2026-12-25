@@ -7,7 +7,7 @@ import grok_plans as GP
 ICI = os.path.dirname(os.path.abspath(__file__)); SOR = SOR_ or os.path.dirname(ICI) + "/Grok"
 C = "2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom."
 N = "Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom."
-F = "Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character."
+F = "Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character."
 MUET = GP.MUET
 T39 = {l["id"]: l["text"].replace("’", "'") for l in json.load(open(f"{GP.R_}{GP.DOS[39]}/lignes.json"))}
 NARR39 = lambda *k: GP.NARR.replace("{%s}", '"' + " ".join(T39[i] for i in k) + '"')
@@ -65,7 +65,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 ## Les personnages
 Les images de référence sont dans `references/` : le renard et le mouton, de face et de dos. Ils doivent toujours leur ressembler. Elles servent de modèle, elles ne sont pas à animer.
 
-Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet. On ne voit jamais sa queue, comme sur les images de référence.
+Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet. On ne voit jamais sa queue ni celle du mouton, comme sur les images de référence. Quand il montre du doigt, seul l'index est levé : jamais l'index et l'auriculaire ensemble.
 
 ## À vérifier avant de déposer une vidéo
 - mêmes personnages, mêmes vêtements et même décor que sur l'image ;
@@ -101,6 +101,7 @@ def image(n, s, gris=False):
 def duree(ep, l):
     """assez long pour nos voix : Grok parle un peu plus lentement que nous"""
     D = json.load(open(f"{GP.R_}{GP.DOS[ep]}/durees.json")); d = sum(D[i] for i in l.split()) * 1.2 + 1; return next((x for x in (6, 8, 10) if d <= x + .3), 10), round(d, 1)
+FNB = F.replace(" The fox and the sheep never show a tail, and the fox has bare wrists with no watch.", "")        # la fable n'a ni renard ni mouton
 O, T = [], []
 for rang, ep in enumerate(GP.ORDRE, 1):
     if ep == 39: Q = [(n, nb, ti, jeu, L39[i], d if L39[i] in ("", "fin") else duree(ep, L39[i])[0]) for i, n, d, nb, ti, jeu in P]
@@ -108,7 +109,7 @@ for rang, ep in enumerate(GP.ORDRE, 1):
     D = f"{SOR}/episode_{ep}"; os.makedirs(D + "/images", exist_ok=True); os.makedirs(D + "/videos", exist_ok=True); open(D + "/videos/.gitkeep", "a").close(); A, B, E = [], [], []
     for i, (n, nb, ti, jeu, l, d) in enumerate(Q, 1):
         s = f"plan_{i:02d}"; img = n.split("_", 1)[1] if n[0] == "g" else n; ok = image(n, f"{D}/images/{img}.jpg", nb); e = etat(ep, i, f"{D}/videos/{s}.mp4", ok); E.append(e)
-        vx = GP.voix(ep, l.split()); t = f"{N if nb else C}\n\n{jeu}\n\n{F}" + ("\n\nVOICES, always identical in every video: " + " ".join(GP.VOIX[v][1] for v in vx) if vx else ""); A.append(f"| {i} | {ti} | `images/{img}.jpg` | {d} s | `videos/{s}.mp4` | {e} |"); B.append(f"## Plan {i} : {ti}\n\n- Image : `images/{img}.jpg`\n- Durée : {d} secondes\n- Fichier à déposer : `videos/{s}.mp4`\n\n```\n{t}\n```\n")
+        vx = GP.voix(ep, l.split()); t = f"{N if nb else C}\n\n{jeu}\n\n{FNB if nb else F}" + ("\n\nVOICES, always identical in every video: " + " ".join(GP.VOIX[v][1] for v in vx) if vx else ""); A.append(f"| {i} | {ti} | `images/{img}.jpg` | {d} s | `videos/{s}.mp4` | {e} |"); B.append(f"## Plan {i} : {ti}\n\n- Image : `images/{img}.jpg`\n- Durée : {d} secondes\n- Fichier à déposer : `videos/{s}.mp4`\n\n```\n{t}\n```\n")
         O.append(dict(ordre=rang, episode=ep, plan=i, etat=e.replace("*", ""), image=f"Grok/episode_{ep}/images/{img}.jpg", duree_secondes=d, format="9:16", video_a_deposer=f"Grok/episode_{ep}/videos/{s}.mp4", consigne=t, voix=l.split()))
     commun = "" if ep == 39 else "\nLa télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.\n"
     open(D + "/README.md", "w").write(f"# Épisode {ep} : « {GP.TITRE[ep]} »\n\nLes règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire** ou **à refaire**.\n{commun}\n| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |\n|---|---|---|---|---|---|\n" + "\n".join(A) + "\n\n" + "\n".join(B))
