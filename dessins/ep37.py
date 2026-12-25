@@ -123,7 +123,7 @@ def foule(im, m, z, t, x, y, k, g=1, amp=12.):
 def p_foule(t):
     """« Un soir, les cent abonnés reviennent danser… tous en même temps. »"""
     c = C["foule"]; q = "s11a"; to = mot(q, "tous") - .2; im, m, z = PORTE(1.04, 545, 950, t, SOIR, 6.); u = ss(seg(t, SOIR - .2, to + .6)); v = ss(seg(t, to - .5, to + .9)); foule(im, m, z, t, -500 + 980 * v, 1560, .95, 3); foule(im, m, z, t, 1650 - 1060 * u, 1740, 1.12, 1)
-    pop(im, HB.texte("TOUS EN MÊME TEMPS", 128, (250, 250, 250), 12), t, to, 540, 330, -3 + TOUR(t, 1.5, 6)) if t > to else None; return im
+    pop(im, HB.texte("TOUS EN MÊME TEMPS", 99, (250, 250, 250), 11), t, to, 540, 850, -3 + TOUR(t, 1.5, 6)) if t > to else None; return im
 def p_pitie(t):
     """« Pitié ! Pas tous à la fois ! »"""
     c = C["pitie"]; q = "s12a"; im, m, z = SALLE(1.10, 545, 1000, t, c, C["court"] - c, .06); foule(im, m, z, t, 560, 1440, 1.0, 5); prof(im, m, z, t, c, [(c, "haut"), (mot(q, "Pas") - .1, "ouvre")], [(c, "haut"), (mot(q, "Pas") - .1, "salut")], x=540, y=1690, k=q, amp=1.6, g=29); foule(im, m, z, t, 520, 1890, 1.22, 1); return im
