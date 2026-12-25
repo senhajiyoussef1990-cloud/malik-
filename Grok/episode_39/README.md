@@ -9,8 +9,8 @@ Les règles générales sont dans le [README principal](../README.md). Faire les
 | 3 | le mouton montre le message | `images/sC_mouton.jpg` | 8 s | `videos/plan_03.mp4` | vidéo reçue |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
 | 5 | la télé s'allume | `images/dos.jpg` | 6 s | `videos/plan_05.mp4` | **à faire** |
-| 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 6 s | `videos/plan_06.mp4` | image en cours, attendre |
-| 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | image en cours, attendre |
+| 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 6 s | `videos/plan_06.mp4` | **à faire** |
+| 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | **à faire** |
 | 8 | la grand-mère donne l'argent au facteur | `images/bourse.jpg` | 10 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
 | 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | image en cours, attendre |

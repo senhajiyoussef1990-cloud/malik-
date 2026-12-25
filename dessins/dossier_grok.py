@@ -67,11 +67,13 @@ La même liste, faite pour être lue par un programme, est dans `ordres.json`.
 """
 os.makedirs(SOR + "/references", exist_ok=True)
 for q in ("renard_face", "renard_dos", "mouton_face", "mouton_dos"): cv2.imwrite(f"{SOR}/references/{q}.jpg", cv2.imread(f"{os.path.dirname(ICI)}/anim_code/ref/{q}.png"), [cv2.IMWRITE_JPEG_QUALITY, 94])
-def image(n, s):
+def image(n, s, gris=False):
     f = f"{ICI}/brut/{n}.png"
     if not os.path.exists(f): return False
     if os.path.exists(s) and os.path.getmtime(s) >= os.path.getmtime(f): return True
-    b = cv2.imread(f); h, w = b.shape[:2]; k = int(round(h * 9 / 16)); x = (w - k) // 2; cv2.imwrite(s, cv2.resize(b[:, x:x + k], (1080, 1920), interpolation=cv2.INTER_LANCZOS4), [cv2.IMWRITE_JPEG_QUALITY, 95]); return True
+    b = cv2.imread(f); h, w = b.shape[:2]
+    if gris: b = cv2.cvtColor(cv2.cvtColor(b, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)      # la fable reste en noir et blanc pur
+    k = int(round(h * 9 / 16)); x = (w - k) // 2; cv2.imwrite(s, cv2.resize(b[:, x:x + k], (1080, 1920), interpolation=cv2.INTER_LANCZOS4), [cv2.IMWRITE_JPEG_QUALITY, 95]); return True
 def duree(ep, l, muet):
     """assez long pour nos voix : Grok parle un peu plus lentement que nous"""
     D = json.load(open(f"{GP.R_}{GP.DOS[ep]}/durees.json")); d = sum(D[i] for i in l.split()) * (1 if muet else 1.25) + 1; return next((x for x in (6, 8, 10) if d <= x + .3), 10), round(d, 1)
@@ -81,7 +83,7 @@ for rang, ep in enumerate(GP.ORDRE, 1):
     else: Q = [(n, nb, ti, jeu, l, duree(ep, l, MUET in jeu)[0]) for n, nb, ti, jeu, l in GP.plans(ep)]
     D = f"{SOR}/episode_{ep}"; os.makedirs(D + "/images", exist_ok=True); os.makedirs(D + "/videos", exist_ok=True); open(D + "/videos/.gitkeep", "a").close(); A, B, E = [], [], []
     for i, (n, nb, ti, jeu, l, d) in enumerate(Q, 1):
-        s = f"plan_{i:02d}"; img = n.split("_", 1)[1] if n[0] == "g" else n; ok = image(n, f"{D}/images/{img}.jpg"); e = "vidéo reçue" if os.path.exists(f"{D}/videos/{s}.mp4") else "**à faire**" if ok else "image en cours, attendre"; E.append(e)
+        s = f"plan_{i:02d}"; img = n.split("_", 1)[1] if n[0] == "g" else n; ok = image(n, f"{D}/images/{img}.jpg", nb); e = "vidéo reçue" if os.path.exists(f"{D}/videos/{s}.mp4") else "**à faire**" if ok else "image en cours, attendre"; E.append(e)
         t = f"{N if nb else C}\n\n{jeu}\n\n{F}"; A.append(f"| {i} | {ti} | `images/{img}.jpg` | {d} s | `videos/{s}.mp4` | {e} |"); B.append(f"## Plan {i} : {ti}\n\n- Image : `images/{img}.jpg`\n- Durée : {d} secondes\n- Fichier à déposer : `videos/{s}.mp4`\n\n```\n{t}\n```\n")
         O.append(dict(ordre=rang, episode=ep, plan=i, etat=e.strip("*"), image=f"Grok/episode_{ep}/images/{img}.jpg", duree_secondes=d, format="9:16", video_a_deposer=f"Grok/episode_{ep}/videos/{s}.mp4", consigne=t, voix=l.split()))
     commun = "" if ep == 39 else "\nLa télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.\n"
