@@ -87,13 +87,18 @@ La même liste, faite pour être lue par un programme, est dans `ordres.json`.
 os.makedirs(SOR + "/references", exist_ok=True)
 for q in ("renard_face", "renard_dos", "mouton_face", "mouton_dos"): cv2.imwrite(f"{SOR}/references/{q}.jpg", cv2.imread(f"{os.path.dirname(ICI)}/anim_code/ref/{q}.png"), [cv2.IMWRITE_JPEG_QUALITY, 94])
 # vidéos reçues mais à refaire : (épisode, plan) : (empreinte de la vidéo refusée, raison). Une nouvelle vidéo a une autre empreinte, elle est donc acceptée d'office.
-REFAIRE = {}      # (39, 2) réglé ici avec meme_voix.py ; (39, 9) réparé ici avec loupe_video9.py
+VUS = set(json.load(open(ICI + "/vus.json")))      # dessins que j'ai regardés et validés : les seuls envoyés à Grok
+REFAIRE = {(34, 5): ("25802f61e4", "le chapeau doit être une casquette de facteur, comme le dit le narrateur ; repartir de la nouvelle image")}      # (39, 2) réglé ici avec meme_voix.py ; (39, 9) réparé ici avec loupe_video9.py
 def etat(ep, i, f, ok):
     if not os.path.exists(f): return "**à faire**" if ok else "image en cours, attendre"
-    e, pq = REFAIRE.get((ep, i), ("", "")); return f"**à refaire** : {pq}" if e and hashlib.md5(open(f, "rb").read()).hexdigest()[:10] == e else "vidéo reçue"
+    e, pq = REFAIRE.get((ep, i), ("", ""))
+    if e and hashlib.md5(open(f, "rb").read()).hexdigest()[:10] == e: return f"**à refaire** : {pq}" if ok else "image en cours, attendre"
+    return "vidéo reçue"
 def image(n, s, gris=False):
     f = f"{ICI}/brut/{n}.png"
-    if not os.path.exists(f): return False
+    if not os.path.exists(f) or (n not in VUS and "episode_39" not in s):
+        if os.path.exists(s): os.remove(s)                                                                       # jamais d'image pas encore contrôlée chez Grok
+        return False
     if os.path.exists(s) and os.path.getmtime(s) >= os.path.getmtime(f): return True
     b = cv2.imread(f); h, w = b.shape[:2]
     if gris: b = cv2.cvtColor(cv2.cvtColor(b, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)      # la fable reste en noir et blanc pur
