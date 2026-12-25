@@ -56,6 +56,7 @@ S = [
 T = [(11.4, 13.0, 'N° 6', ''), (13.2, 16.4, 'DIDIER', 'Castor du Canada  ·  rivières d’Amérique du Nord'), (16.9, 18.6, '20 KILOS', 'environ'), (26.4, 29.0, 'DU FER', 'dans l’émail des dents'), (101.2, 104.0, '850 MÈTRES', 'le plus long barrage de castors connu')]
 MUSIQUES = [('Thatched Villagers', 11.0, 36.0, .08), ('Fig Leaf Rag', 42.2, 53.6, .08), ('Sneaky Snitch', 55.6, 74.3, .08), ('Bossa Antigua', 76.0, 96.4, .08), ('Carefree', 115.0, 134.0, .08)]
 ACTION = [('Scheming Weasel faster', 4, 0.0, 9.0, -23, 0), ('Run Amok', 8, 36.0, 42.2, -23, 0), ('Movement Proposition', 24, 98.2, 111.0, -23, 0)]
+SANS_POUSSIERE = ('d_sat', 'd_lac', 'd_sous', 'd_entree')
 BOUCLE = {}
 def besoin():
     N = {}
