@@ -5,6 +5,8 @@ import acteur as A,decor,humain as H;from mathutils import Vector,Matrix
 quoi=sys.argv[1];qui=os.environ.get('QUI','MALIK');D=f'bib/{qui}';Z=1.674;ECH=1.0
 # bouches et yeux de base ; les intermédiaires sont obtenus par déformation
 BOU={'repos':{},'serre':dict(mouthPress=.5),'petit':dict(jawOpen=.10,mouthLowerDown=.08),'moyen':dict(jawOpen=.22,mouthLowerDown=.1),'a':dict(jawOpen=.36,mouthLowerDown=.12),'grand':dict(jawOpen=.52,mouthLowerDown=.15),'e':dict(jawOpen=.16,mouthStretch=.28,mouthSmile=.15),'i':dict(jawOpen=.08,mouthStretch=.38,mouthSmile=.2),'ou':dict(mouthPucker=.75,mouthFunnel=.25,jawOpen=.07),'o':dict(mouthFunnel=.45,mouthPucker=.32,jawOpen=.18),'ch':dict(mouthFunnel=.55,jawOpen=.05),'f':dict(mouthRollLower=.45,mouthUpperUp=.12,jawOpen=.05),'souri':dict(mouthSmile=.55,cheekSquint=.35),'sourit':dict(mouthSmile=.6,cheekSquint=.4,jawOpen=.16,mouthUpperUp=.25),'triste':dict(mouthFrown=.55,mouthShrugLower=.25)}
+for x,j in(('0',0),('1',.05),('2',.10),('3',.16),('4',.23),('5',.31),('6',.40),('7',.50)):BOU['s'+x]=dict(jawOpen=j,mouthLowerDown=j*.25,mouthSmile=.28,cheekSquint=.25) # parler en souriant, 8 ouvertures
+BOU.update(r1=dict(mouthFunnel=.25,mouthPucker=.18,mouthSmile=.2,jawOpen=.05),r2=dict(mouthFunnel=.25,mouthPucker=.18,mouthSmile=.2,jawOpen=.14),r3=dict(mouthFunnel=.25,mouthPucker=.18,mouthSmile=.2,jawOpen=.27),r4=dict(mouthPucker=.42,mouthFunnel=.14,mouthSmile=.2,jawOpen=.05),t1=dict(mouthStretch=.16,mouthSmile=.28,cheekSquint=.25,jawOpen=.09),t2=dict(mouthStretch=.16,mouthSmile=.28,cheekSquint=.25,jawOpen=.22),m1=dict(mouthPress=.25,mouthSmile=.28,cheekSquint=.25),f1=dict(mouthRollLower=.28,mouthUpperUp=.08,mouthSmile=.28,cheekSquint=.25,jawOpen=.05))
 YEU={'ouvert':{},'mi':dict(eyeBlink=.45),'presque':dict(eyeBlink=.78),'ferme':dict(eyeBlink=1.05),'grand':dict(eyeWide=.7,browInnerUp=.3),'plisse':dict(eyeSquint=.7,cheekSquint=.6)}
 sc=A.rendu(int(1080*ECH/2)*2,int(1920*ECH/2)*2,8,.04);sc.render.threads_mode='FIXED';sc.render.threads=int(os.environ.get('TH','2'));sc.view_settings.exposure=.3
 decor.salon();decor.lumieres(Z);q=A.camera((.07,-2.42,Z-.17),(.022,0,Z-.235),92)
@@ -39,7 +41,7 @@ if quoi=='corps':
     for i in range(k,len(g0['T']),n):etat(g0,i,{});rend(f'{D}/{nom}_{i:02d}.png',7,.05)
 if quoi=='visage':
     k,n=int(sys.argv[2]),int(sys.argv[3]);bx=boites();L=[('tete',f'{D}/tete.png',{})]+[('bouche',f'{D}/b_{x}.png',m) for x,m in BOU.items()]+[('yeux',f'{D}/y_{x}.png',m) for x,m in YEU.items()]
-    for z_,f,m in L[k::n]:etat(g0,0,m);rend(f,48,.012,bx[z_])
+    for z_,f,m in [l for l in L if not os.path.exists(l[1])][k::n]:etat(g0,0,m);rend(f,48,.012,bx[z_])
 if quoi=='geo':
     from mathutils.bvhtree import BVHTree
     bx=boites();M=cam();ob=a.p.o

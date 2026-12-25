@@ -9,18 +9,23 @@ def fondu(h,w,b=(26,26,26,26)):
 class Biblio:
     def __init__(s,qui='MALIK',geste='pouce',base='bib'):
         D=f'{base}/{qui}/';s.J=json.load(open(D+'bib.json'));g=np.load(D+'geo.npz');s.P=g['P'];s.w=g['w'];s.M=g['M'];s.n=[str(x) for x in g['noms']];s.K=g['K'].astype(float);s.piv=g['pivot'];s.W,s.H=s.J['W'],s.J['H'];s.ch=g['cheveux'];s.ti=g['tissu'].astype(float)
+        # tissu : seulement la face avant, sinon le dos (qui bouge autrement) fait onduler l'image
+        q=(s.proj(s.ti)/45).round().astype(int);k=q[:,0]*1000+q[:,1];s.ti=s.ti[[j for j in range(len(k)) if s.ti[j,1]<s.ti[np.abs(q-q[j]).max(1)<=1,1].min()+.035]]
         s.p2=s.proj(s.P);s.d2=np.array([s.proj(s.P+k)-s.p2 for k in s.K]);B=s.J['boites'];s.B=B
         x0,y0,x1,y1=B['tete'];t=lire(D+'tete.png');s.corps=[]
         i=0
         while os.path.exists(D+f'{geste}_{i:02d}.png'):
-            c=lire(D+f'{geste}_{i:02d}.png');m=fondu(y1-y0,x1-x0,(4,4,4,60));c[y0:y1,x0:x1]=c[y0:y1,x0:x1]*(1-m)+t*m;s.corps.append(c);i+=1
-        s.dic={};s.pxm=s.J['iris'][0][1]/.0061
+            c=lire(D+f'{geste}_{i:02d}.png');m=fondu(y1-y0,x1-x0,(4,4,4,60));c[y0:y1,x0:x1]=c[y0:y1,x0:x1]*(1-m)+t*m;s.corps.append(np.clip(c,0,255).round().astype(np.uint8));i+=1
+        s.dic={}
+        # ouverture de la bouche : deux points voisins au milieu, un sur chaque lèvre
+        dj=s.d2[s.n.index('jawOpen')];c=np.where((np.abs(s.P[:,0])<.005)&(s.p2[:,1]>s.B['bouche'][1]+60)&(s.p2[:,1]<s.B['bouche'][1]+230))[0];c=c[np.argsort(s.p2[c,1])];j=int(np.argmax(np.diff(dj[c,1])));s.lev=(c[j],c[j+1])
+        s.pxm=s.J['iris'][0][1]/.0061
         for z,pre,L in(('bouche','b_',s.J['bouches']),('yeux','y_',s.J['yeux'])):
             x0,y0,x1,y1=B[z];sel=np.where((s.p2[:,0]>x0-20)&(s.p2[:,0]<x1+20)&(s.p2[:,1]>y0-20)&(s.p2[:,1]<y1+20))[0]
-            bord=np.array([[x,y] for x in np.linspace(x0-30,x1+30,9) for y in(y0-30,y1+30)]+[[x,y] for y in np.linspace(y0,y1,7) for x in(x0-30,x1+30)]);E=[]
+            s.ouv=lambda p:p[s.lev[1],1]-p[s.lev[0],1];bord=np.array([[x,y] for x in np.linspace(x0-30,x1+30,9) for y in(y0-30,y1+30)]+[[x,y] for y in np.linspace(y0,y1,7) for x in(x0-30,x1+30)]);E=[]
             for nom,m in L.items():
                 f=D+pre+nom+'.png'
-                if os.path.exists(f):E.append((nom,s.pose2(m)[sel],lire(f)))
+                if os.path.exists(f):E.append((nom,s.pose2(m)[sel],lire(f),s.ouv(s.pose2(m))))
             c=s.p2[sel];cible=np.abs(s.vec(dict(jawOpen=1,mouthPucker=1,mouthStretch=1)) if z=='bouche' else s.vec(dict(eyeBlink=1)))[sel].sum(1);s.dic[z]=dict(sel=sel,bord=bord,E=E,poids=cible/cible.sum(),prec=None,box=(x0,y0,x1,y1),m=fondu(y1-y0,x1-x0,(24,24,52,30) if z=='bouche' else (24,24,30,52)))
         gx,gy=np.meshgrid(np.arange(-6,s.W+7,6),np.arange(-6,s.H+7,6));s.gx,s.gy=gx,gy;s.mx,s.my=np.meshgrid(np.arange(s.W,dtype=np.float32),np.arange(s.H,dtype=np.float32))
         R=np.concatenate([s.P[::3],s.ch,s.ti]);wt=np.concatenate([s.w[::3],np.ones(len(s.ch)),np.zeros(len(s.ti))]);q=s.proj(R);ok=(q[:,0]>-80)&(q[:,0]<s.W+80)&(q[:,1]>-80)&(q[:,1]<s.H+120);s.R,s.wt=R[ok],wt[ok]
@@ -37,25 +42,35 @@ class Biblio:
     def pose2(s,m):return s.p2+s.vec(m)
     def patch(s,z,m,regard=None):
         """image de la zone à la forme exacte demandée, à partir des deux images de base les plus proches"""
-        d=s.dic[z];x0,y0,x1,y1=d['box'];T=s.pose2(m)[d['sel']];e=np.array([math.sqrt((((T-p)**2).sum(1)*d['poids']).sum()) for _,p,_ in d['E']]);w=np.exp(-e/.9)/(e+.3);k=np.argsort(-w)[:2];q=np.zeros(len(e));q[k]=np.maximum(w[k]-np.sort(w)[-3]*.98,1e-6);q/=q.sum()
+        d=s.dic[z];x0,y0,x1,y1=d['box'];T=s.pose2(m)[d['sel']];e=np.array([math.sqrt((((T-p)**2).sum(1)*d['poids']).sum()) for _,p,*_ in d['E']]);
+        if z=='bouche':o=s.ouv(s.pose2(m));e=e+np.abs(np.array([x[3] for x in d['E']])-o)*.35
+        w=np.exp(-e/.9)/(e+.3);k=np.argsort(-w)[:2];q=np.zeros(len(e));q[k]=np.maximum(w[k]-np.sort(w)[-3]*.98,1e-6);q/=q.sum()
         # pas de saut d'une image de base à l'autre
         cl=m.get('eyeBlink',0) if z=='yeux' else 0
         if cl>.12: # clignement : une seule image de base à la fois, sinon l'œil se dédouble
-            q[:]=0;q[int(np.argmin([abs(cl-s.J['yeux'][n].get('eyeBlink',0))+(9 if n in('grand','plisse') else 0) for n,_,_ in d['E']]))]=1;regard=None
+            q[:]=0;q[int(np.argmin([abs(cl-s.J['yeux'][n].get('eyeBlink',0))+(9 if n in('grand','plisse') else 0) for n,*_ in d['E']]))]=1;regard=None
         elif d['prec'] is not None and not (z=='yeux' and d.get('cl',0)>.12):q=.55*q+.45*d['prec']
         d['cl']=cl
-        d['prec']=q.copy();k=[i for i in np.argsort(-q)[:3] if q[i]>.03];q=q[k]/q[k].sum();pa=2;gx,gy=np.meshgrid(np.arange(x0,x1+pa,pa),np.arange(y0,y1+pa,pa));A=np.r_[T,d['bord']]
+        d['prec']=q.copy();k=[i for i in np.argsort(-q)[:3] if q[i]>.03];seul=None
+        if z=='bouche': # lèvres et dents : une seule image de base (la plus proche), sinon les dents s'étirent et se dédoublent
+            seul=int(np.argmin(e));a=d.get('seul') if d.get('suite') else None
+            if a is not None and e[a]<e[seul]*1.12+.05:seul=a
+            d['seul']=seul;d['suite']=True
+            if seul not in k:k.append(seul);q[seul]=max(q[seul],.03)
+        q=q[k]/q[k].sum();pa=2;gx,gy=np.meshgrid(np.arange(x0,x1+pa,pa),np.arange(y0,y1+pa,pa));A=np.r_[T,d['bord']]
         add=[];src=[]
         if regard is not None:
             for c,rr in regard['yeux']:
                 for dx in(-1,0,1):src.append([c[0]+dx*rr,c[1]]);add.append([c[0]+dx*rr+regard['d'][0],c[1]+regard['d'][1]])
             A=np.r_[A,add]
-        tri=Delaunay(A);out=0;g=np.stack([gx.ravel(),gy.ravel()],1)
+        tri=Delaunay(A);out=0;net=None;g=np.stack([gx.ravel(),gy.ravel()],1)
         for i,p in zip(k,q):
             S=np.r_[d['E'][i][1],d['bord']]
             if add:S=np.r_[S,src]
             F=LinearNDInterpolator(tri,S-A)(g).reshape(*gx.shape,2);F=np.nan_to_num(F).astype(np.float32);F=cv2.GaussianBlur(F,(0,0),.8);F=cv2.resize(F,(gx.shape[1]*pa,gx.shape[0]*pa),interpolation=cv2.INTER_LINEAR)[:y1-y0,:x1-x0]
-            yy,xx=np.mgrid[0:y1-y0,0:x1-x0].astype(np.float32);out=out+p*cv2.remap(d['E'][i][2],xx+F[...,0],yy+F[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+            yy,xx=np.mgrid[0:y1-y0,0:x1-x0].astype(np.float32);u=cv2.remap(d['E'][i][2],xx+F[...,0],yy+F[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE);out=out+p*u;net=u if i==seul else net
+        if net is not None:
+            r=np.hypot((xx-202)/78,(yy-134)/62);r=np.clip((1.45-r)/.45,0,1);r=(r*r*(3-2*r))[...,None];out=out*(1-r)+net*r
         return np.clip(out,0,255)
     def bouge(s,q):
         """tête (3 rotations autour de la nuque), balancement et respiration ; renvoie les points déplacés"""
@@ -64,7 +79,7 @@ class Biblio:
         b=.90;h=np.clip((R[:,2]-b)/.6,0,1.3)[:,None];a=math.radians(q.get('pt',0));t=math.radians(q.get('torse',0));dz=R[:,2:3]-b;X=X+np.c_[np.sin(a)*dz*h,0*dz,0*dz]
         X=X+np.c_[-(R[:,1:2])*math.sin(t)*h*.8,R[:,:1]*math.sin(t)*h*.8,0*dz];z=np.exp(-((R[:,2:3]-1.36)/.16)**2);X=X+q.get('resp',0)*np.c_[R[:,:1]*.006*z,0*z,.0022*np.clip((R[:,2:3]-1.2)/.2,0,1)];return X
     def image(s,q,fond=None,zoom=None):
-        g=q['g']*(len(s.corps)-1);i=int(round(g));C=s.corps[i].copy();m=q['m']
+        g=q.get('gl',q['g'])*(len(s.corps)-1);i=int(round(g));C=s.corps[i].astype(np.float32);m=q['m']
         for z in('bouche','yeux'):
             x0,y0,x1,y1=s.dic[z]['box'];r=None
             if z=='yeux' and 'rg' in q:e=[math.radians(v) for v in q['rg']];r=dict(yeux=s.J['iris'],d=(math.sin(e[0])*s.J['oeil']*s.pxm,-math.sin(e[1])*s.J['oeil']*s.pxm))
@@ -74,19 +89,19 @@ class Biblio:
         if fond is None:return o
         return np.clip(o[...,:3]+fond*(1-o[...,3:]/255),0,255).astype(np.uint8)
 _b=_f=None
-def _init(fond):
-    global _b,_f;_b=Biblio();_f=cv2.imread(fond).astype(np.float32)
 def _bloc(a):
-    qs,deb=a;_b.dic['bouche']['prec']=_b.dic['yeux']['prec']=None;r=[]
+    """un morceau de vidéo par processus, écrit directement (rien ne transite par la mémoire commune)"""
+    qs,deb,f,F=a;_b.dic['bouche']['prec']=_b.dic['yeux']['prec']=None;_b.dic['bouche']['suite']=False;p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r',str(F),'-i','-','-c:v','libx264','-threads','1','-crf','16','-preset','veryfast','-pix_fmt','yuv420p',f],stdin=subprocess.PIPE)
     for k,q in enumerate(qs):
         im=_b.image(q,_f)
-        if k>=deb:r.append(im)
-    return r
-def video(jeu,fond,wav,dec,sortie,F=24,N=4,pas=24):
-    from multiprocessing import Pool
-    t=time.time();c=['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r',str(F),'-i','-','-i',wav,'-filter_complex',f'[1:a]adelay={int(max(0,dec)*1000)}:all=1,atrim=start={max(0,-dec)},asetpts=PTS-STARTPTS,apad[a]','-map','0:v','-map','[a]','-t',str(len(jeu)/F),'-c:v','libx264','-threads','2','-crf','17','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',sortie];p=subprocess.Popen(c,stdin=subprocess.PIPE)
-    L=[(jeu[max(0,i-4):i+pas],min(4,i)) for i in range(0,len(jeu),pas)]
-    with Pool(N,_init,(fond,)) as P:
-        for r in P.imap(_bloc,L):
-            for im in r:p.stdin.write(im.tobytes())
-    p.stdin.close();p.wait();print(len(jeu),'images en',round(time.time()-t,1),'s')
+        if k>=deb:p.stdin.write(im.tobytes())
+    p.stdin.close();assert p.wait()==0;return f
+def video(jeu,fond,wav,dec,sortie,F=24,N=4,pas=48,qui='MALIK'):
+    global _b,_f
+    import tempfile,multiprocessing as mp
+    t=time.time();_b=Biblio(qui);_f=cv2.imread(fond).astype(np.float32)
+    with tempfile.TemporaryDirectory(dir='.') as D:
+        L=[(jeu[max(0,i-4):i+pas],min(4,i),f'{D}/{i:06d}.mp4',F) for i in range(0,len(jeu),pas)]
+        with mp.get_context('fork').Pool(N) as P:R=P.map(_bloc,L,chunksize=1)
+        open(f'{D}/l.txt','w').write(''.join(f"file '{os.path.abspath(r)}'\n" for r in R));subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',f'{D}/l.txt','-i',wav,'-filter_complex',f'[1:a]adelay={int(max(0,dec)*1000)}:all=1,atrim=start={max(0,-dec)},asetpts=PTS-STARTPTS,loudnorm=I=-14.5:TP=-1.5,aresample=48000,apad[a]','-map','0:v','-map','[a]','-t',str(len(jeu)/F),'-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart',sortie],check=True)
+    print(len(jeu),'images en',round(time.time()-t,1),'s')

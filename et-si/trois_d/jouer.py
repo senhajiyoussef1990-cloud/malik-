@@ -28,7 +28,7 @@ def bouche(ep,wavn,ncap,T0,T1):
             for k,z in v.items():K[k][max(0,i0):max(0,i1)]=z
     en=lisse(np.pad(E,0),2.2);R={}
     for k,v in K.items():
-        q=lisse(v,2.4);q=q*(np.clip(.25+1.05*en,0,1.2) if k in('jawOpen','mouthLowerDown') else np.clip(en*2.2,0,1));R[k]=lisse(q,1.2)[::S][:n]
+        q=lisse(v,2.4);q=q*(np.clip(.25+1.05*en,0,1.2) if k in('jawOpen','mouthLowerDown') else np.clip(en*2.2,0,1));R[k]=lisse(q,1.0)[::S][:n]*(1.42 if k in('jawOpen','mouthLowerDown') else 1.15)
     return n,R,en[::S][:n],caps
 def cloche(u,c,d):return math.exp(-((u-c)/d)**2)
 def rampe(u,a,b):t=min(1,max(0,(u-a)/(b-a)));return t*t*t*(t*(6*t-15)+10)
@@ -40,7 +40,7 @@ def partition(n,K,E,geste=(1.45,2.60)):
         u=i/F;m=dict((k,float(v[i])) for k,v in K.items());g=rampe(u,*geste)
         b=max([(1-abs(d)/.075 if d<0 else 1-d/.15) for c in blk for d in [u-c] if -.075<d<.15]+[0]);m['eyeBlink']=min(1,b*1.15)
         m['mouthSmile']+=.16+.16*g+.30*rampe(u,n/F-.75,n/F-.3);m['cheekSquint']=.12+.25*g;m['eyeSquint']=.05+.06*g;m['browInnerUp']=.10*cloche(u,.5,.4)+.30*cloche(u,2.0,.45)+.18*cloche(u,3.5,.4);m['browOuterUp']=.18*cloche(u,2.0,.45)+.12*cloche(u,3.5,.4)
-        P.append(dict(m=m,g=g,resp=.9*math.sin(2*math.pi*u/3.6),tour=2.2*math.sin(u*1.15+.4)-1.5*g,pen=1.6*math.sin(u*.9+1.2)+1.8*g,hoche=1.2*math.sin(u*1.9)+2.4*(float(acc[i])-.4)+2.8*cloche(u,geste[1]+.05,.22),bal=math.sin(u*1.05+.5),torse=2.0*math.sin(u*.8)+1.2*g,pt=1.2*math.sin(u*.7+.6),rg=[1.2*(1 if (u*0.8)%1>.55 else 0)-.4,.5*(1 if (u*.55)%1>.5 else -.3)]))
+        P.append(dict(m=m,g=g,gl=min(1.,max(0.,(u-geste[0])/(geste[1]-geste[0]))),resp=.9*math.sin(2*math.pi*u/3.6),tour=2.2*math.sin(u*1.15+.4)-1.5*g,pen=1.6*math.sin(u*.9+1.2)+1.8*g,hoche=1.2*math.sin(u*1.9)+2.4*(float(acc[i])-.4)+2.8*cloche(u,geste[1]+.05,.22),bal=math.sin(u*1.05+.5),torse=2.0*math.sin(u*.8)+1.2*g,pt=1.2*math.sin(u*.7+.6),rg=[1.2*(1 if (u*0.8)%1>.55 else 0)-.4,.5*(1 if (u*.55)%1>.5 else -.3)]))
     for k in(0,1):
         a=lisse(np.array([p['rg'][k] for p in P]),.6)
         for p,v in zip(P,a):p['rg'][k]=float(v)
