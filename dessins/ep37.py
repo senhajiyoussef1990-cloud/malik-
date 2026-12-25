@@ -33,17 +33,17 @@ def p_venir(t):
     c = C["venir"]; q = "s08a"; im, m, z = salon(t, c, C["combien"] - c, "sport_serre"); m_(im, m, z, t, c, [(c, "tete")], [(c, "tete")], corps="droit", k=q, muet="o", yeux="choc", amp=1.3, g=13, oreilles_=6); return im
 def p_combien(t):
     """« Et toi, l'année dernière, tu y es allé combien de fois ? »"""
-    c = C["combien"]; q = "s08b"; im, m, z = salon(t, c, C["quiz"] - c, "perche"); a_ = mot(q, "combien") - .2; r_perche(im, m, z, t, c, [(c, "paume"), (T[q] + .05, "doigt"), (a_, "menton")], k=q, g=14, yeux=lambda v: "sourcil" if v > a_ else "camera")
+    c = C["combien"]; q = "s08b"; im, m, z = salon(t, c, C["quiz"] - c, "perche"); a_ = mot(q, "combien") - .2; r_perche(im, m, z, t, c, [(c, "bas"), (T[q] + .05, "paume"), (a_, "menton")], [(c, "genou"), (a_, "croise")], k=q, g=14, yeux=lambda v: "sourcil" if v > a_ else "camera")
     pop(im, X.carnet(1 if t > a_ + .45 else 0), t, mot(q, "année") - .1, 690, 260, 3 + TOUR(t)); return im
 def p_quiz(t):
     c = C["quiz"]
     def persos(im, m, z, t, c, q0, r0, kR):
-        r_perche(im, m, z, t, c, [(c, "doigt"), (T["s09a"] + .02, "paume"), (q0 + .1, "menton"), (r0 - .05, "haut")], k=kR, yeux=lambda v: "camera" if v < q0 + 1.2 or v > r0 else "sourcil", amp=.8, g=3, fin=r0 + 3, x=300)
+        r_perche(im, m, z, t, c, [(c, "moi"), (T["s09a"] + .02, "ouvre"), (q0 + .1, "croise"), (r0 - .05, "haut")], [(c, "genou"), (q0 + .1, "croise"), (r0 - .05, "genou")], k=kR, yeux=lambda v: "camera" if v < q0 + 1.2 or v > r0 else "sourcil", amp=.8, g=3, fin=r0 + 3, x=300)
         m_(im, m, z, t, c, [(c, "genou"), (q0, "joue"), (r0 + .5, "haut")], [(c, "genou"), (r0 + .5, "ouvre")], corps="tailleur", y=1668, muet="ferme" if t < r0 + .45 else "o" if t < r0 + .7 else "sourire", g=4, fin=r0 + 3, base=2 if q0 < t < r0 else 0)
     return quiz(t, c, "s09a", "s10a", "Pourquoi l’année a l’air si avantageuse ?", ("Pour", "te motiver"), ("Beaucoup ne", "viendront pas"), None, persos=persos)
 def p_absence(t):
     """« Si tout le monde venait, la salle serait trop petite. Ils comptent sur ton absence. »"""
-    c = C["absence"]; q = "s10a"; im, m, z = salon(t, c, C["entree2"] - c, "perche"); a_ = mot(q, "comptent") - .2; p_ = mot(q, "petite") - .3; r_perche(im, m, z, t, c, [(c, "haut"), (p_, "ouvre"), (a_, "moi")], k=q, g=15, yeux="camera"); im[:520] *= (1 - .35 * np.clip((520 - np.arange(520)) / 240, 0, 1))[:, None, None]
+    c = C["absence"]; q = "s10a"; im, m, z = salon(t, c, C["entree2"] - c, "perche"); a_ = mot(q, "comptent") - .2; p_ = mot(q, "petite") - .3; r_perche(im, m, z, t, c, [(c, "haut"), (p_, "ouvre"), (a_, "moi")], [(c, "genou"), (p_, "ouvre"), (a_, "hanche")], k=q, g=15, yeux="camera"); im[:520] *= (1 - .35 * np.clip((520 - np.arange(520)) / 240, 0, 1))[:, None, None]
     if t < a_: grille(im, t, mot(q, "monde") - .2, 540, 250, p_)
     else: pop(im, HB.carte(960, 260, (("ILS COMPTENT SUR", 96, HB.ENCRE, 78), ("TON ABSENCE", 124, HB.ROUGE, 186))), t, a_, 540, 230, -1.5 + TOUR(t, .7))
     return im
@@ -176,6 +176,6 @@ def bruits():
 def couverture():
     """le mouton plein d'énergie, et la vérité en bas"""
     c = C["inscrit"]; t = 1.; im, m, z = salon(t, c, 4., "sport", 0); m_(im, m, z, t, -3., [(-3., "haut")], [(-3., "tel_haut")], muet="sourire", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); HB.tourne(im, X.carnet(1), 540, 250, 1.05, -2)
-    HB.tourne(im, HB.texte("ILS COMPTENT SUR", 128, (255, 255, 255), 14), 540, 1400, 1, -3); HB.tourne(im, HB.texte("TON ABSENCE", 190, HB.JAUNE, 18), 540, 1545, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 37", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1730, 1); return im
+    HB.tourne(im, HB.texte("ILS COMPTENT SUR", 128, (255, 255, 255), 14), 540, 1400, 1, -3); HB.tourne(im, HB.texte("TON ABSENCE", 178, HB.JAUNE, 17), 540, 1545, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 37", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1730, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)
