@@ -15,7 +15,7 @@ S = [
  (26.0, 28.2, 'f_feuille', 0, 0, 1, C, (.52, .50, .92), {}),                                  # pas de permis, pas de pause
  (28.2, 30.4, 'f_rencontre', 0, 0, 1, C, (.50, .50, .90), {}),                                # pas de syndicat
  (30.4, 32.7, 'f_tire', 0, 0, 1, (.47, .49, .80), (.49, .49, .74), {}),                       # costaudes
- (32.7, 33.95, 'f_gros', 30, 0, 1, (.60, .46, .80), (.61, .46, .77), {}),                     # des graines
+ (32.7, 33.95, 'f_gros', 4, 0, 1, (.60, .46, .80), (.61, .46, .77), {}),                     # des graines
  (33.95, 34.75, 'f_feuille', 34, 0, 1, (.60, .48, .74), (.63, .48, .73), {}),                 # des feuilles
  (34.75, 37.5, 'f_insecte', 0, 0, 1, C, (.51, .50, .90), {}),                                 # des insectes beaucoup plus lourds
  (37.5, 40.1, 'f_colonne', 12, 0, 1, (.56, .56, .72), (.60, .54, .66), {}),                   # plus de choses en une journée
