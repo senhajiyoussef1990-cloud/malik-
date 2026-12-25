@@ -8,7 +8,7 @@ import numpy as np
 
 p = argparse.ArgumentParser()
 p.add_argument("segments"); p.add_argument("sortie")
-p.add_argument("--voix", default="fr-FR-RemyMultilingualNeural"); p.add_argument("--arabe", default="ar-SA-HamedNeural"); p.add_argument("--debit", default="-2%")
+p.add_argument("--voix", default="en-AU-WilliamMultilingualNeural"); p.add_argument("--arabe", default="en-AU-WilliamMultilingualNeural"); p.add_argument("--debit", default="-2%")
 a = p.parse_args(); HZ = 24000
 sortie = Path(a.sortie); sortie.mkdir(parents=True, exist_ok=True)
 segs = json.loads(Path(a.segments).read_text())
@@ -33,9 +33,10 @@ async def phrase(texte, voix):
 async def dire(s):
     """Le français est dit par la voix française, l'arabe par la voix arabe, puis on recolle."""
     son, mots, t0 = [], [], 0.0
-    morceaux = [m for m in re.split(f"({AR})", s["texte"]) if re.search(r"\w", m)]
+    if a.arabe == a.voix: morceaux = [s["texte"]]      # une seule voix pour les deux langues : phrase entière
+    else: morceaux = [m for m in re.split(f"({AR})", s["texte"]) if re.search(r"\w", m)]
     for k, m in enumerate(morceaux):
-        x, w = await phrase(m.strip(" ,.!?:"  if re.search(AR, m) else " ,"), a.arabe if re.search(AR, m) else a.voix)
+        x, w = await phrase(m if len(morceaux) == 1 else m.strip(" ,.!?:"), a.arabe if re.search(AR, m) else a.voix)
         fort = np.flatnonzero(np.abs(x) > 0.008)
         d, f = max(0, fort[0] - 600), min(len(x), fort[-1] + 1400)      # coupe les blancs du début et de la fin
         x = x[d:f].copy(); x *= 0.09 / max(1e-4, np.sqrt(np.mean(x[np.abs(x) > 0.01] ** 2)))   # même volume
