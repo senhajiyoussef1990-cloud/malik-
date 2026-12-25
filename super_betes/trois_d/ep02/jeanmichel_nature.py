@@ -50,7 +50,7 @@ else:
     if NID:
         for i, (x, y) in enumerate(TI): tige_v(x, y, M_RS if i != 1 else M_R, rq, sec=i != 1, pen=((-.02, .01), (.025, .0), (.0, .02))[i])
         if ACT[0] in 'RJ' and PLAN in ('c_apporte', 'c_geant', 'c_retour'): tige_v(-.93, -.06, M_R, rq, pen=(-.012, .01), r=.036)
-        etang.nid(M_RS, rq, TI)
+        _av = set(o.name for o in bpy.data.objects); etang.nid(M_RS, rq, TI); NID_ = set(o.name for o in bpy.data.objects) - _av
         POS = [(-.075, .055, .5), (.085, .060, -.6), (.075, -.085, -2.3), (-.085, -.080, 2.4)]
         for i in range(PC['oe']): x, y, a = (POS if PLAN != 'c_poussin' else [(.095, .070, .5), (.110, -.075, -.9), (.0, .165, 1.7)])[i]; o = oeuf(1., 3 + 7 * i, i == 2 and PLAN not in ('c_pousse', 'c_poussin')); o.location = (x, y, ZB - .262 + .012 * (i == 2)); o.rotation_euler = (.16, .1 * (i - 1), a); oeufs_.append(o)
     elif PC.get('br', 1):   # vieille branche de saule couverte de lichen, rameaux feuillus
@@ -63,6 +63,18 @@ else:
         for i, P in enumerate(PR):
             kalahari.bois_sec(P, .045, .010, 50, 14, M_BR, i + 2); C = bezier(P, 60)
             for j in range(13): pose_r(RM[rq.integers(5)], tuple(C[rq.integers(14, 60)]), (rq.normal(), rq.normal() * .7, .1 + .5 * rq.random()), .60 + .35 * rq.random(), rq)
+def degage(P0, C0, demi):   # retire les feuilles entières qui passent entre la caméra et les œufs
+    from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
+    import bmesh; bpy.context.view_layer.update(); P0, C0 = np.array(P0, float), np.array(C0, float); ax = C0 - P0; L = np.linalg.norm(ax); ax /= L; nb = 0
+    for o in list(bpy.data.objects):
+        if o.type != 'MESH' or not len(o.data.vertices) or o.name in NID_ or o in oeufs_: continue
+        n = len(o.data.vertices); v = np.empty(n * 3, 'f'); o.data.vertices.foreach_get('co', v); M = np.array(o.matrix_world); v = v.reshape(-1, 3) @ M[:3, :3].T + M[:3, 3]
+        d = (v - P0) @ ax; r = np.linalg.norm(v - P0 - d[:, None] * ax, axis=1); mal = (d > .02) & (d < L) & (r < demi * d / L + .02)
+        if not mal.any(): continue
+        e = np.empty(len(o.data.edges) * 2, 'i'); o.data.edges.foreach_get('vertices', e); e = e.reshape(-1, 2); _, c = connected_components(coo_matrix((np.ones(len(e)), (e[:, 0], e[:, 1])), (n, n)), directed=False)
+        ote = np.isin(c, np.unique(c[mal])); nb += len(np.unique(c[mal])); o.data = o.data.copy(); b = bmesh.new(); b.from_mesh(o.data); b.verts.ensure_lookup_table(); bmesh.ops.delete(b, geom=[b.verts[i] for i in np.where(ote)[0]], context='VERTS'); b.to_mesh(o.data); b.free()
+    print('DEGAGE', nb, 'feuilles', flush=True)
+if PLAN in ('c_oeufs', 'c_poussin'): degage(PC['p'], PC['c'], .42)
 AVANT = set(o.name for o in bpy.data.objects); exec(open('oisillon.py').read()); exec(open('coucou_modele.py').read())
 C_ = OiseauK(FEME if 'F' in ACT else COUC, 1., ((.62, .16, .05), (.62, .34, .05)), .20) if ('C' in ACT or 'F' in ACT) else None
 R_ = OiseauK(ROUS, .46, ((.70, .34, .10), (.62, .38, .14)), .22) if 'R' in ACT else None
