@@ -14,7 +14,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 6 | le miroir dit toujours oui | `images/miroir.jpg` | 8 s | `videos/plan_06.mp4` | image en cours, attendre |
 | 7 | le roi revient tous les jours | `images/miroir.jpg` | 8 s | `videos/plan_07.mp4` | image en cours, attendre |
 | 8 | le roi chasse le maçon | `images/macon.jpg` | 10 s | `videos/plan_08.mp4` | image en cours, attendre |
-| 9 | le mouton comprend | `images/duo3.jpg` | 10 s | `videos/plan_09.mp4` | image en cours, attendre |
+| 9 | le mouton comprend | `images/duo3.jpg` | 10 s | `videos/plan_09.mp4` | **à faire** |
 | 10 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_10.mp4` | **à faire** |
 | 11 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_11.mp4` | **à faire** |
 | 12 | le pont s'écroule | `images/pont.jpg` | 6 s | `videos/plan_12.mp4` | image en cours, attendre |
@@ -26,7 +26,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 18 | le premier conseil | `images/duo4.jpg` | 10 s | `videos/plan_18.mp4` | image en cours, attendre |
 | 19 | le deuxième conseil | `images/duo4.jpg` | 6 s | `videos/plan_19.mp4` | image en cours, attendre |
 | 20 | la dernière question | `images/duo4.jpg` | 6 s | `videos/plan_20.mp4` | image en cours, attendre |
-| 21 | le renard seul parle au public | `images/fin.jpg` | 6 s | `videos/plan_21.mp4` | image en cours, attendre |
+| 21 | le renard seul parle au public | `images/fin.jpg` | 6 s | `videos/plan_21.mp4` | **à faire** |
 
 ## Plan 1 : le mouton annonce sa nouvelle
 

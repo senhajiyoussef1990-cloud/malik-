@@ -8,9 +8,9 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | **à refaire** : la voix du renard est plus grave que la voix de référence |
 | 3 | le mouton montre le message | `images/sC_mouton.jpg` | 8 s | `videos/plan_03.mp4` | vidéo reçue |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
-| 5 | la télé s'allume | `images/dos.jpg` | 6 s | `videos/plan_05.mp4` | **à faire** |
-| 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 8 s | `videos/plan_06.mp4` | **à faire** |
-| 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | **à faire** |
+| 5 | la télé s'allume | `images/dos.jpg` | 6 s | `videos/plan_05.mp4` | vidéo reçue |
+| 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 8 s | `videos/plan_06.mp4` | vidéo reçue |
+| 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | vidéo reçue |
 | 8 | la grand-mère donne l'argent au facteur | `images/bourse.jpg` | 10 s | `videos/plan_08.mp4` | **à faire** |
 | 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 8 s | `videos/plan_09.mp4` | **à faire** |
 | 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | **à faire** |
@@ -20,12 +20,12 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | 14 | le vrai petit-fils ouvre | `images/fils.jpg` | 6 s | `videos/plan_14.mp4` | **à faire** |
 | 15 | le message part chez des milliers de gens | `images/milliers.jpg` | 8 s | `videos/plan_15.mp4` | **à faire** |
 | 16 | il ne peut jamais parler au téléphone | `images/chut.jpg` | 10 s | `videos/plan_16.mp4` | **à faire** |
-| 17 | comment savoir si c'est lui ? | `images/duo3.jpg` | 10 s | `videos/plan_17.mp4` | image en cours, attendre |
-| 18 | une question que lui seul connaît | `images/duo3.jpg` | 10 s | `videos/plan_18.mp4` | image en cours, attendre |
-| 19 | bloquer, appeler la banque, porter plainte | `images/duo3.jpg` | 8 s | `videos/plan_19.mp4` | image en cours, attendre |
-| 20 | et si c'était vraiment lui ? | `images/duo3.jpg` | 8 s | `videos/plan_20.mp4` | image en cours, attendre |
-| 21 | le renard seul parle au public | `images/fin.jpg` | 6 s | `videos/plan_21.mp4` | image en cours, attendre |
-| 22 | la phrase de fin, le renard seul | `images/fin.jpg` | 8 s | `videos/plan_22.mp4` | image en cours, attendre |
+| 17 | comment savoir si c'est lui ? | `images/duo3.jpg` | 10 s | `videos/plan_17.mp4` | **à faire** |
+| 18 | une question que lui seul connaît | `images/duo3.jpg` | 10 s | `videos/plan_18.mp4` | **à faire** |
+| 19 | bloquer, appeler la banque, porter plainte | `images/duo3.jpg` | 8 s | `videos/plan_19.mp4` | **à faire** |
+| 20 | et si c'était vraiment lui ? | `images/duo3.jpg` | 8 s | `videos/plan_20.mp4` | **à faire** |
+| 21 | le renard seul parle au public | `images/fin.jpg` | 6 s | `videos/plan_21.mp4` | **à faire** |
+| 22 | la phrase de fin, le renard seul | `images/fin.jpg` | 8 s | `videos/plan_22.mp4` | **à faire** |
 
 ## Plan 1 : le mouton annonce que son frère a changé de numéro
 
