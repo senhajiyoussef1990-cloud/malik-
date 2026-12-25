@@ -1,4 +1,4 @@
-"""Partitions originales de 30 JOURS, dans l'esprit de celles de partitions.py : horloge (enquête), masque (le numéro masqué), course (action), pluie (flûte triste), trente (l'amitié).
+"""Partitions originales de 30 JOURS, dans l'esprit de celles de partitions.py : horloge (enquête), masque (le numéro masqué), course (action), pluie (flûte triste), trente (l'amitié), vent (voix aérienne, moments tristes).
 usage : partitions30.py [nom ...] -> partitions/<nom>.flac ; REPERES : temps (s) où entre la mélodie et où tombe le sommet"""
 import sys
 from partitions import *
@@ -79,7 +79,23 @@ def trente():   # guitare, piano et flûte, puis les cordes : on n'est plus seul
     M.piste(a + f, 73, 1, .1, .5, jeu='souffle'); M.piste(oct_(c, -12), 48, 1.5, -.1, .5, jeu='archet'); M.piste(c, 40, -3, -.2, .5, jeu='archet'); M.piste(tenu(A[4:], 24, 54, 44) + tenu(C, 40, 54, 70) + tenu(O, 72, 54, 44), 48, -5, .25, .55, jeu='archet')
     M.piste(basse(A[4:], 24, 38, [(0, 1.9, 0), (2, 1.9, 7)], 70) + basse(C, 40, 38, [(0, 1.4, 0), (1.5, .4, 0), (2, 1.9, 7)], 84), 32, -2, 0, .15); M.piste(motif(C, 40, 69, [None, 2, None, 3], .5, 66, tenue=.8), 9, -9, .4, .6)
     M.piste(frappe('x.....x.', 36, 40, 7, 78, .5) + frappe('....x...', 37, 40, 7, 66, .5) + frappe('xoxoxoxo', 69, 40, 7, 58, .5) + [(40, 2, 49, 70)], 0, -6, 0, .3, True); return M
+def vent():   # voix seule, puis piano et koto, puis cordes et tambours ; la voix reste seule à la fin (moments tristes qui s'ouvrent)
+    M = Morceau(76, 26, 4.4, (.07, 16)); reperes('vent', M, 0, 64); T = -2; tr = lambda L, k=0: [(t, d, n + T + k, v) for t, d, n, v in L]
+    A = 'Bm G Bm F#m G Bm Em Bm'.split(); P = 'G A F#m Bm'.split(); C = 'Gmaj7 A F#m Bm Em F#m Em Bm'.split(); sc = lambda L: [(t, d, n + T, v) for t, d, n, v in L]
+    i = chant(dure('F#4:1 B4:1.5 C#5:.5 D5:2 C#5:.5 B4:.5 G4:2 F#4:1 B4:1 D5:1 F#5:2.5 D5:.5 C#5:2', 16), 0, 82)
+    a = chant(dure('F#4:1 B4:1.5 C#5:.5 D5:2 C#5:.5 B4:.5 G4:2 F#4:1 B4:1 D5:1 F#5:2.5 D5:.5 C#5:2 G5:1.5 F#5:.5 D5:1 C#5:1 B4:1 C#5:.5 D5:.5 F#4:2 G4:1 B4:1 D5:1 C#5:1 B4:3 r:1', 32), 16, 88)
+    p = chant(dure('B4:1 D5:1 G5:2 F#5:1 E5:.5 C#5:.5 A4:2 A4:1 C#5:1 F#5:1.5 E5:.5 D5:3 r:1', 16), 48, 84)
+    c = chant(dure('B4:.5 D5:.5 F#5:2 A5:1 B5:2.5 A5:.5 F#5:1 D6:1.5 C#6:.5 A5:1 F#5:1 B5:3 r:1 G5:.5 A5:.5 B5:2 D6:1 C#6:1.5 B5:.5 A5:1 F#5:1 E5:1 G5:1 F#5:1 D5:1 C#5:1 B4:3', 32), 64, 106); f = chant('F#4:1 B4:1.5 C#5:.5 D5:2 C#5:1 B4:2', 96, 72)
+    M.piste(sc(i + a + p + c + f), 53, 3, 0, .75, jeu='archet'); M.piste(sc(c), 52, -4, 0, .8, jeu='archet')   # la voix, puis le chœur derrière elle
+    M.piste(sc([(0, 15.8, 35, 50), (0, 15.8, 47, 46)] + tenu(['Bm'], 96, 47, 44, bat=8)), 89, -9, 0, .8)
+    M.piste(sc(motif(A, 16, 47, [0, 2, 3, 4, 5, 4, 3, 2], .5, 58, tenue=2.6) + motif(P, 48, 47, [0, 2, 3, 4, 5, 4, 3, 2], .5, 66, tenue=2.4) + motif(C, 64, 47, [0, 2, 3, 5, 4, 3, 5, 4], .5, 80, tenue=2.2) + basse(C, 64, 35, [(0, 3.9, 0)], 84)), 0, -1, -.15, .45, hi=6500)
+    M.piste(sc(motif(A[4:], 32, 59, [None, 2, None, 3, None, None, 4, None], .5, 64, tenue=1.6) + motif(P, 48, 59, [0, None, 2, 3, None, 4, None, 5], .5, 70, tenue=1.6)), 107, -4.5, .4, .55, echo=.75)
+    M.piste(sc(chant('r:2 F#5:1 G5:1 F#5:2 D5:2', 24, 66) + chant('r:1 F#5:.5 G5:.5 B5:2 A5:1 F#5:3', 40, 70)), 77, -3, .3, .7, jeu='souffle')
+    M.piste(sc(tenu(A[4:], 32, 57, 40) + tenu(P, 48, 57, 58) + tenu(C, 64, 57, 88)), 48, -3.5, .2, .6, jeu='archet'); M.piste(sc(oct_(c, 0)), 48, 0, -.2, .5, jeu='archet'); M.piste(sc(oct_(c, -12)), 42, -2, .2, .45, jeu='archet')
+    M.piste(sc(chant('B3:2 D4:2 C#4:2 E4:2 C#4:2 A3:2 B3:2 F#4:2', 48, 72)), 42, -2.5, .2, .5, jeu='archet'); M.piste(sc(basse(P, 48, 35, [(0, 3.9, 0)], 62) + basse(C, 64, 35, [(0, 3.9, 0)], 88)), 43, -3.5, 0, .35, jeu='archet')
+    M.piste([(t + x, .8, n, v) for t in range(64, 96, 4) for x, n, v in ((0, 38, 112), (1.5, 38, 74), (2, 45, 96), (3, 38, 84), (3.5, 45, 82))] + [(60 + k * .25, .25, 45, 34 + 5 * k) for k in range(16)], 116, -1.5, 0, .5); M.piste([(t, 3, 49, v) for t, v in ((64, 92), (80, 84))] + [(62 + k * .25, .25, 49, 24 + 6 * k) for k in range(8)], 0, -9, 0, .5, True)
+    return M
 if __name__ == '__main__':
     import json; D = ICI / 'partitions'
-    for n in sys.argv[1:] or ('horloge', 'masque', 'course', 'pluie', 'trente'): print(n, round(globals()[n]().rend(D / f'{n}.flac'), 1), 's', flush=True)
+    for n in sys.argv[1:] or ('horloge', 'masque', 'course', 'pluie', 'trente', 'vent'): print(n, round(globals()[n]().rend(D / f'{n}.flac'), 1), 's', flush=True)
     print(json.dumps(REPERES))
