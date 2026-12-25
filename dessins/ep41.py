@@ -112,25 +112,25 @@ def page(trouve, e):
     c = page_(trouve, 0).copy(); l = 600
     if trouve: X.colle(c, ep41_rig.portrait("violoniste", 330), 310, 330); n = max(1, int(round(100 * e))); X.colle(c, HB.texte(f"N° {n}", 118, (30, 30, 30), 0), 310, 590)
     return c
+def parc_assis(im, m, z, t, c, g_, d_, x=300, e=.90, **o): HB.tourne(im, ep41_rig.banc(), *m(x - 60, 1475), z, 0); return ep41_rig.jeu(im, m, z, "horlogerbanc", t, c, g_, d_, x=x + 20, y=1735, e=e, sens=-1, **o)
 def p_banc(t):
-    """« Au soixantième rendez-vous, l'horloger est épuisé. Il s'assoit sur un banc. À côté de lui, quelqu'un joue du violon. »"""
-    c = C["banc"]; q = "s11a"; vi = mot(q, "côté") - .4; ep = mot(q, "épuisé") - .3; im, m, z = PARC(1.04, 545, 950, t, PARC2, 6.); HB.tourne(im, objet_nb("nb_banc", 400), *m(720, 1530), z, 0); horlo(im, m, z, t, c, [(c, "bas")], [(c, "bas"), (ep, "salut")], x=800, g=31, muet="ferme", base=5 if t > ep else 0)
-    pop(im, HB.texte("RENDEZ-VOUS N° 60", 112, (250, 250, 250), 12), t, T[q], 540, 330, -2 + TOUR(t), op=1 - ss(seg(t, vi - .2, vi))) if t < vi else None
-    if t > vi: u = ss(seg(t, vi, vi + .5)); joue(im, m, z, t, c, x=-160 + 440 * u); notes(im, t, vi + .4, 330, 760)
-    return im
-def joue(im, m, z, t, c, x=290, **o):
-    """la violoniste joue : l'archet va et vient"""
-    a_ = 8 * math.sin(t * 5.2); G = viol(im, m, z, t, c, [(c, "tend")], [(c, "haut")], x=x, g=33, muet="base", **o); X_, Y_ = m(x + 150, 1180); HB.tourne(im, objet_nb("nb_violon", 230), X_ + a_, Y_, z, -24)
+    """« Au soixantième rendez-vous, l'horloger est épuisé. »"""
+    c = C["banc"]; q = "s11a"; ep = mot(q, "épuisé") - .5; im, m, z = PARC(1.04, 545, 950, t, PARC2, 6.); horlo(im, m, z, t, c, [(c, "bas"), (ep, "salut")], [(c, "bas")], x=560, sens=-1, g=31, muet="ferme", base=5 if t > ep else 0)
+    pop(im, HB.texte("RENDEZ-VOUS N° 60", 112, (250, 250, 250), 12), t, T[q], 540, 330, -2 + TOUR(t)); return im
+def p_assis(t): c = C["assis"]; im, m, z = PARC(1.36, 420, 930, t, c, C["violon"] - c, .05); parc_assis(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=400, muet="ferme", base=5, g=32); return im
+def p_violon(t):
+    """« À côté de lui, quelqu'un joue du violon. »"""
+    c = C["violon"]; im, m, z = PARC(1.01, 542, 960, t, c, C["depuis"] - c, .04); parc_assis(im, m, z, t, c, [(c, "bas"), (c + 1., "recoit")], [(c, "bas")], muet="ferme" if t < c + .7 else "base", g=32); ep41_rig.violoniste(im, m, z, t, 806, 1690, .87, ferme=True); notes(im, t, c + .25, 640, 690); return im
 def notes(im, t, t0, x, y):
     for i in range(9):
         u = (t - t0 - .4 * i) / 1.6
-        if 0 < u < 1: HB.tourne(im, X.note_musique(116, double=i % 2 == 1), x + 300 * u + 50 * math.sin(6 * u + i), y - 380 * u, r(min(1, u * 5)), 12 * math.sin(t * 4 + i), 1 - ss(seg(u, .7, 1)))
+        if 0 < u < 1: HB.tourne(im, X.note_musique(116, double=i % 2 == 1), x - 260 * u + 50 * math.sin(6 * u + i), y - 380 * u, r(min(1, u * 5)), 12 * math.sin(t * 4 + i), 1 - ss(seg(u, .7, 1)))
 def p_depuis(t):
     """« Oh… vous jouez depuis longtemps ? »"""
-    c = C["depuis"]; q = "s12a"; im, m, z = PARC(1.10, 545, 960, t, c, C["telephone"] - c, .06); HB.tourne(im, objet_nb("nb_banc", 400), *m(720, 1530), z, 0); horlo(im, m, z, t, c, [(c, "leve")], [(c, "bas")], x=800, k=q, amp=1.3, g=34); joue(im, m, z, t, c)
+    c = C["depuis"]; q = "s12a"; im, m, z = PARC(1.04, 542, 960, t, c, C["telephone"] - c, .06); parc_assis(im, m, z, t, c, [(c, "recoit"), (fin_de(q) - .1, "bas")], [(c, "bas")], k=q, amp=1.3, g=34); ep41_rig.violoniste(im, m, z, t, 806, 1690, .87, vif=.8)
     for i in range(6):
         u = (t - T[q] - .3 * i) / 1.5
-        if 0 < u < 1: HB.tourne(im, X.coeur(96, nb=True), 540 + 70 * math.sin(4 * u + i), 760 - 430 * u, r(min(1, u * 5)), 8 * math.sin(t * 3 + i), 1 - ss(seg(u, .7, 1)))
+        if 0 < u < 1: HB.tourne(im, X.coeur(96, nb=True), 560 + 70 * math.sin(4 * u + i), 640 - 380 * u, r(min(1, u * 5)), 8 * math.sin(t * 3 + i), 1 - ss(seg(u, .7, 1)))
     return im
 
 # --------------------------------------------------------------- aujourd'hui
@@ -154,9 +154,9 @@ def p_epuises(t):
 # --------------------------------------------------------------- montage
 PLAN2 = mot("s02b", "Allons") - .12 + 2.05; PARC2 = fin_de("s10a") + .10 + 1.05
 prepare([("amour", 0., p_amour), ("crois", T["s01b"] - .14, p_crois), ("ecrit", T["s02a"] - .16, p_ecrit), ("trouves", T["s02b"] - .14, p_trouves), ("allons", mot("s02b", "Allons") - .12, p_allons), ("marieuse", PLAN2, p_marieuse), ("horloger", T["s04a"] - .20, p_horloger), ("connaissez", T["s05a"] - .16, p_connaissez), ("cent", T["s06a"] - .16, p_cent),
-         ("garde", T["s07a"] - .22, p_garde), ("quoi", T["s08a"] - .60, p_quoi), ("pourquoi", mot("s08a", "pourquoi") - .16, p_pourquoi), ("marie", T["s08b"] - .14, p_marie), ("quiz", T["s09a"] - .30, p_quiz), ("cherches", mot("s10a", "Elle") - .10, p_cherches), ("entree2", fin_de("s10a") + .10, p_entree2), ("banc", PARC2, p_banc), ("depuis", T["s12a"] - .20, p_depuis),
+         ("garde", T["s07a"] - .22, p_garde), ("quoi", T["s08a"] - .60, p_quoi), ("pourquoi", mot("s08a", "pourquoi") - .16, p_pourquoi), ("marie", T["s08b"] - .14, p_marie), ("quiz", T["s09a"] - .30, p_quiz), ("cherches", mot("s10a", "Elle") - .10, p_cherches), ("entree2", fin_de("s10a") + .10, p_entree2), ("banc", PARC2, p_banc), ("assis", mot("s11a", "Il") - .12, p_assis), ("violon", mot("s11a", "côté") - .30, p_violon), ("depuis", T["s12a"] - .20, p_depuis),
          ("telephone", T["s13a"] - .25, p_telephone), ("minutes", T["s13b"] - .20, p_minutes), ("epuises", T["s14a"] - .20, p_epuises), ("sortie2", T["s15a"] - .62, p_sortie2), ("si", T["s15b"] - .14, p_si), ("accord", T["s16a"] - .16, p_accord), ("dix", T["s16b"] - .14, p_dix), ("cafe", T["s17a"] - .14, p_cafe), ("personne", T["s17b"] - .16, p_personne),
-         ("ferme", T["s17c"] - .14, p_ferme), ("toi", T["s18a"] - .20, p_toi), ("fin", T["fin"] - .30, MO.fin)], {"marieuse", "horloger", "connaissez", "cent", "garde", "banc", "depuis", "telephone", "minutes", "epuises"})
+         ("ferme", T["s17c"] - .14, p_ferme), ("toi", T["s18a"] - .20, p_toi), ("fin", T["fin"] - .30, MO.fin)], {"marieuse", "horloger", "connaissez", "cent", "garde", "banc", "assis", "violon", "depuis", "telephone", "minutes", "epuises"})
 def bruits():
     """(nom, instant, volume) ; une seule cloche, sur la bonne réponse"""
     t, M = C, mot; F = [("vibre", .02, .3)] + [("pop", T["s01a"] + 1.0 + .28 * i, .16) for i in range(5)] + [("swish", t["crois"], .16), ("swish", t["ecrit"], .16), ("swish", t["trouves"], .16), ("tele", t["allons"] + .15, .5), ("souffle", t["allons"] + .9, .42)] + [("piece", M("s03a", "sou") - .05 + .35 * i, .36) for i in range(4)] + [("pop", M("s03a", "sou") - .2, .4)]
