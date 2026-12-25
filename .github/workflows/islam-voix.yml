@@ -1,0 +1,23 @@
+name: Islam — voix d'un épisode
+on:
+  push:
+    branches: [islam-malikite]
+    paths: ['islam/video/**/segments.json', 'islam/outils/voix.py', '.github/workflows/islam-voix.yml']
+permissions:
+  contents: read
+jobs:
+  voix:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: python -m pip install -q edge-tts faster-whisper
+      - run: |
+          for d in islam/video/*/; do
+            python islam/outils/voix.py "$d/segments.json" "sortie/$(basename "$d")"
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: voix, path: sortie, retention-days: 14 }
