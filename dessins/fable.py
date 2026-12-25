@@ -55,13 +55,14 @@ CONTOUR_ = {"vendeur": [(200, 0), (600, 0), (600, 290), (512, 303), (494, 301), 
             "epicier": [(240, 0), (700, 0), (700, 312), (556, 323), (541, 346), (527, 355), (510, 369), (484, 385), (455, 390), (428, 388), (398, 377), (362, 354), (341, 330), (328, 307), (324, 291), (323, 282), (300, 264), (240, 264)]}      # têtes découpées au ras du menton
 CONTOUR = {n: P for n, P in CONTOUR_.items() if os.path.exists(f"{B1}/nb_{n}_corps.png")}
 FERMES = {"macon", "passeur"}                                            # dessinés bouche fermée : la bouche ouverte vient de nb_<n>_tete_base
+GRANDES = {"danseuse"}                                                    # bouche ouverte redessinée plus grande : nb_<n>_tete_base
 @functools.lru_cache(None)
 def visage(n, bouche="base", yeux="base"):
     """dessin complet avec la bouche et les yeux voulus"""
     b = lire(f"{B1}/nb_{n}.png").copy(); x, y, l, h = TETE_NB[n]; o = b[y:y + h, x:x + l].copy(); r = b.astype(np.float32)
     for e, zone in ((bouche, ZB.get(n)), (yeux, ZY[n])):
         f = f"{B1}/nb_{n}_tete_{e}.png"
-        if e == "base" and (zone is not ZB.get(n) or n not in FERMES): continue
+        if e == "base" and (zone is not ZB.get(n) or n not in FERMES | GRANDES): continue
         if e == "ferme" and n in FERMES: continue
         if not os.path.exists(f): print("manque", n, e); continue
         v = accorde(o, cv2.resize(lire(f), (l, h), interpolation=cv2.INTER_AREA)); a = cv2.GaussianBlur(polygone(b.shape[:2], zone).astype(np.float32), (0, 0), 2.)[..., None]; p = r.copy(); p[y:y + h, x:x + l] = v; r = r * (1 - a) + p * a
@@ -87,12 +88,12 @@ def humain(im, m, z, n, x, y, k, t, bouche="base", yeux="base", corp=0., tet=0.,
 
 # --------------------------------------------------------------- décors en noir et blanc
 @functools.lru_cache(None)
-def decor_nb(nom, enseigne=None, coins=None, taille=150):
+def decor_nb(nom, enseigne=None, coins=None, taille=150, dim=(1100, 520)):
     """décor agrandi (x1,5 de l'image finale pour les zooms), texte peint dans l'enseigne en perspective"""
     b = lire(f"{B1}/{nom}.png").astype(np.float32)
     k = 2.; b = cv2.resize(b, None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC)
     if enseigne:
-        Q = np.float32(coins) * k; l, h = 1100, 520; im, d, q = HB.toile(l, h, 2); ls = enseigne.split("\n")
+        Q = np.float32(coins) * k; l, h = dim; im, d, q = HB.toile(l, h, 2); ls = enseigne.split("\n")
         for i, s in enumerate(ls):
             f = HB.police(HB.OSW, taille * q); w = f.getlength(s); T_ = min(1., (l - 90) * q / w); d.text((l * q / 2, h * q * (i + .5) / len(ls)), s, font=HB.police(HB.OSW, int(taille * q * T_)), fill=(16, 16, 16, 255), anchor="mm")
         c = HB.fini(im, 2); M = cv2.getPerspectiveTransform(np.float32([[0, 0], [l, 0], [l, h], [0, h]]), Q); w = cv2.warpPerspective(c, M, (b.shape[1], b.shape[0]), flags=cv2.INTER_AREA); al = w[..., 3:] / (255 if w[..., 3].max() > 1.5 else 1); b = b * (1 - al) + w[..., :3]

@@ -84,20 +84,20 @@ def p_toi(t):
     return commentaire(t, C["toi"], "s18a", persos=persos)
 
 # --------------------------------------------------------------- la fable : le professeur de danse
-def SALLE(z, cx, cy, t, c, d, zoom=.03): return vue_nb(decor_nb("nb_decor_danse", "10 PLACES", ep37_rig.TABLEAU, 210), z, cx, cy, t, c, d, zoom)
+def SALLE(z, cx, cy, t, c, d, zoom=.03): return vue_nb(decor_nb("nb_decor_danse", "10\nPLACES", ep37_rig.TABLEAU, 430, (1100, 1270)), z, cx, cy, t, c, d, zoom)
 PORTE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_porte", "SALLE DE DANSE", ep37_rig.ENSEIGNE, 200), z, cx, cy, t, c, d, zoom)
 def prof(im, m, z, t, c, gauche=None, droite=None, x=300, y=1705, e=.98, **o): return jeu_nb(im, m, z, "professeur", t, c, gauche, droite, x=x, y=y, e=e, **o)
 def danseuse(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.92, **o): return jeu_nb(im, m, z, "danseuse", t, c, gauche, droite, x=x, y=y, e=e, **o)
 def p_danse(t):
     """« un professeur ouvre une salle de danse. Elle a dix places. »"""
-    c = C["danse"]; q = "s03a"; im, m, z = SALLE(1.04, 545, 950, t, PLAN2, 6.); d_ = mot(q, "danse") - .4; p_ = mot(q, "dix") - .2; prof(im, m, z, t, c, [(c, "bas")], [(c, "hanche"), (d_, "ouvre"), (p_, "haut")], x=330, g=21, muet="base"); return im
+    c = C["danse"]; q = "s03a"; im, m, z = SALLE(1.04, 545, 950, t, PLAN2, 6.); d_ = mot(q, "danse") - .4; p_ = mot(q, "dix") - .2; prof(im, m, z, t, c, [(c, "hanche")], [(c, "bas"), (d_, "ouvre"), (p_, "haut")], x=245, g=21, muet="base"); return im
 def p_cent(t):
     """« tout le monde promet de danser. Le professeur vend cent abonnements. »"""
-    c = C["cent"]; q = "s04a"; ve = mot(q, "vend") - .1; im, m, z = SALLE(1.06, 540, 950, t, c, C["places"] - c); prof(im, m, z, t, c, [(c, "bas"), (ve, "ouvre")], [(c, "ouvre"), (ve, "haut")], x=290, g=22, amp=1.3); rg = np.random.default_rng(5)
+    c = C["cent"]; q = "s04a"; ve = mot(q, "vend") - .1; im, m, z = SALLE(1.06, 540, 950, t, c, C["places"] - c); prof(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre"), (ve, "haut")], x=240, g=22, amp=1.3); rg = np.random.default_rng(5)
     pop(im, X.mois("JANVIER", None, 320), t, mot(q, "janvier") - .1, 790, 330, 4 + TOUR(t), op=1 - ss(seg(t, ve - .1, ve + .1))) if t < ve + .1 else None
     for i in range(26):
         d = ve + .055 * i; u = seg(t, d, d + .45); dx, dy, a_ = rg.uniform(-120, 120), rg.uniform(-8, 8), rg.uniform(-14, 14)
-        if u > 0: X0, Y0 = m(470, 1080); X1, Y1 = m(790 + dx, 1640 - 21 * i + dy); HB.tourne(im, X.abonnement(270), X0 + (X1 - X0) * u, Y0 + (Y1 - Y0) * u - 260 * math.sin(math.pi * u) * (1 - .5 * u), z * min(1, .4 + u), a_ * u)
+        if u > 0: X0, Y0 = m(430, 1080); X1, Y1 = m(790 + dx, 1640 - 21 * i + dy); HB.tourne(im, X.abonnement(270), X0 + (X1 - X0) * u, Y0 + (Y1 - Y0) * u - 260 * math.sin(math.pi * u) * (1 - .5 * u), z * min(1, .4 + u), a_ * u)
     if t > ve: n = int(100 * ss(seg(t, ve, ve + 1.6))); pop(im, HB.texte(f"{n}", 260, (250, 250, 250), 17), t, ve, 800, 330, -3 + TOUR(t))
     return im
 def p_places(t):
@@ -111,10 +111,10 @@ def p_fevrier(t):
 def p_vide(t):
     """« la salle est presque vide. Mais les cent continuent de payer. » : la danseuse danse seule, les pièces tombent dans la main du professeur"""
     c = C["vide"]; q = "s07a"; co = mot(q, "continuent") - .2; im, m, z = SALLE(1.04, 545, 950, t, c, C["quoi"] + .9 - c); P = [("bas", "haut"), ("haut", "bas")]; danseuse(im, m, z, t, c, [(c + .55 * i, ("ouvre", "haut")[i % 2]) for i in range(int((C["quoi"] + 1 - c) / .55) + 1)], [(c + .55 * i, ("haut", "ouvre")[i % 2]) for i in range(int((C["quoi"] + 1 - c) / .55) + 1)], x=820, y=1500, e=.66, g=27, amp=1.6)
-    prof(im, m, z, t, c, [(c, "hanche_")] if False else [(c, "bas")], [(c, "hanche"), (co - .3, "ouvre")], x=290, g=28, muet="base")
+    prof(im, m, z, t, c, [(c, "hanche")], [(c, "bas"), (co - .3, "ouvre")], x=240, g=28, muet="base")
     for i in range(16):
         v = (t - co - .13 * i); 
-        if 0 < v < .55: X_, Y_ = m(560 + 34 * math.sin(2.3 * i), 380 + 760 * (v / .55) ** 2); HB.tourne(im, X.piece(96), X_, Y_, z, 300 * v)
+        if 0 < v < .55: X_, Y_ = m(500 + 34 * math.sin(2.3 * i), 380 + 760 * (v / .55) ** 2); HB.tourne(im, X.piece(96), X_, Y_, z, 300 * v)
     if t > co: pop(im, HB.texte("100 PAIENT", 150, (250, 250, 250), 13), t, co + .1, 560, 300, -3 + TOUR(t))
     return im
 def foule(im, m, z, t, x, y, k, g=1, amp=12.):
