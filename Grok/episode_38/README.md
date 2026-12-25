@@ -27,7 +27,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 19 | le premier conseil | `images/duo4.jpg` | 10 s | `videos/plan_19.mp4` | **à faire** |
 | 20 | le deuxième conseil | `images/duo4.jpg` | 8 s | `videos/plan_20.mp4` | **à faire** |
 | 21 | la dernière question | `images/duo4.jpg` | 8 s | `videos/plan_21.mp4` | **à faire** |
-| 22 | le renard seul parle au public | `images/fin2.jpg` | 6 s | `videos/plan_22.mp4` | image en cours, attendre |
+| 22 | le renard seul parle au public | `images/fin2.jpg` | 6 s | `videos/plan_22.mp4` | **à faire** |
 
 ## Plan 1 : le mouton annonce sa nouvelle
 
