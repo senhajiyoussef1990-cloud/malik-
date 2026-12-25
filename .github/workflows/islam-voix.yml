@@ -4,22 +4,28 @@ on:
     branches: [islam-malikite]
     paths: ['islam/video/**/segments.json', 'islam/outils/voix.py', '.github/workflows/islam-voix.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   voix:
     runs-on: ubuntu-22.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-        with: { persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: python -m pip install -q edge-tts faster-whisper
-      - run: |
-          for d in islam/video/*/; do
-            python islam/outils/voix.py "$d/segments.json" "sortie/$(basename "$d")"
+      - name: Voix des épisodes modifiés
+        run: |
+          for s in islam/video/*/segments.json; do
+            d=$(dirname "$s"); c=$(cat "$s" islam/outils/voix.py | sha256sum | cut -c1-16)
+            [ "$(cat "$d/voix/empreinte" 2>/dev/null)" = "$c" ] && continue
+            rm -rf "$d/voix"; python islam/outils/voix.py "$s" "$d/voix"
+            for w in "$d"/voix/*.wav; do ffmpeg -v error -i "$w" -c:a flac "${w%.wav}.flac"; rm "$w"; done
+            echo "$c" > "$d/voix/empreinte"
           done
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: voix, path: sortie, retention-days: 14 }
+      - name: Ranger les sons sur la branche
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add islam/video; git diff --cached --quiet && exit 0
+          git commit -qm "Sons de la voix"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite

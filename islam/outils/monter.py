@@ -26,7 +26,7 @@ def calage(voix):
         groupes = [[]]
         for m in jetons:
             g = groupes[-1]
-            if g and (sum(len(x["s"]) + 1 for x in g) + len(m["s"]) > 34 or g[-1]["s"][-1] in ".!?…:"): groupes.append(g := [])
+            if g and (sum(len(x["s"]) + 1 for x in g) + len(m["s"]) > 28 or g[-1]["s"][-1] in ".!?…:"): groupes.append(g := [])
             g.append(m)
         fin = t + s["duree"] + min(.35, s["silence"])
         for g, h in zip(groupes, groupes[1:] + [None]): caps.append(dict(t=g[0]["t"], f=h[0]["t"] if h else round(fin, 3), m=g))
@@ -38,7 +38,7 @@ def node(*x): subprocess.run(["node", str(Path(__file__).with_name("rendu.js")),
 def son(d, voix, sortie):
     n = int((d["fin"] + .3) * HZ); v = np.zeros(n); fx = np.zeros(n); rng = np.random.default_rng(3)
     for k, s in d["segs"].items():
-        x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(voix / f"{k}.wav"), "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"],
+        x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(voix / f"{k}.flac"), "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"],
                                          stdout=subprocess.PIPE, check=True).stdout, np.float32)
         i = int(s["t"] * HZ); v[i:i + len(x)] += x[:n - i]
     def pose(t, x, g):
