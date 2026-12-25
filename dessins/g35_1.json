@@ -1,5 +1,16 @@
 [
  {
+  "nom": "g34_garde",
+  "refs": [
+   "/home/user/malik-/dessins/brut/g34_garde_rate.png"
+  ],
+  "prompt": "Keep the reference image exactly the same: same man on the left with the same face, same thin moustache, same suit with shoulder straps, same salute with one hand at his head, same frightened woman in the doorway, same house, same light. Change only the hat of the man: replace the tall top hat by a French village policeman's kepi from the 1930s, a stiff short cylinder cap with a flat round top, a light braid stripe all around it, a round metal badge at the front and a short shiny black visor above his eyes. The kepi has no brim around it, only the visor at the front. Black and white 1930s animated cartoon film, strictly black, white and grey, no color. Clean confident dark ink outlines, smooth grey cel shading. Vertical frame. No text, no letters.",
+  "l": 768,
+  "h": 1344,
+  "graine": 264,
+  "ref_h": 1024
+ },
+ {
   "nom": "g35_ouv",
   "refs": [
    "/home/user/malik-/anim_code/ref/renard_face.png",
