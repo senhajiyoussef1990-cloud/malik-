@@ -24,4 +24,4 @@ def pose(im, p, t, ep):
     elif r == "avis":
         t2 = dis(p); e = HB.ressort(seg(t, t2 - .06, t2 + .4)); mot = next((m for _, S in p["S"] for m, x, y in S if m.startswith(("Dis", "Racont"))), "Dis")
         if e > 0: HB.tourne(im, HB.carte(860, 150, (("DIS-LE EN COMMENTAIRE", 78, HB.ENCRE, 74) if mot.startswith("Dis") else ("RACONTE EN COMMENTAIRE", 70, HB.ENCRE, 74),), HB.JAUNE), 540, 150, e, -1.5 + .8 * math.sin(t * 4)); HB.tourne(im, HB.fleche(110, 100, 90, (255, 255, 255)), 540, 292 + 12 * math.sin(t * 7), e)
-    elif r == "fin": from fin_grok import titre_tv; titre_tv(im, t - p["S"][0][1][0][1])
+    elif r == "fin": from fin_grok import titre_tv; titre_tv(im, t - p["S"][0][1][0][1], ep)

@@ -1,11 +1,16 @@
 """Fin des épisodes animés par Grok : titre de la série dans la télé (plan final) et écran YouTube « Abonne-toi » (6 s), le renard seul devant la télé.
 usage : /root/venvs/img/bin/python fin_grok.py <épisode> <vidéo.mp4> <vidéo_YouTube.mp4>      | --images <épisode> t1,t2,… sortie.jpg"""
 import sys; A2 = sys.argv[1:]; sys.argv = sys.argv[:1]
-import math, os, subprocess, functools, cv2, numpy as np
+import math, os, json, subprocess, functools, cv2, numpy as np
 from moteur import HB, ss, seg, W, H
-TVX, TVY = 910, 955; D2, CLIC = 6., 2.05
-def titre_tv(im, u):
+D2, CLIC = 6., 2.05
+# selon le dessin de fin : centre de l'écran de télé ; « Abonne-toi » (x, y, taille) ; bouton (x, y, échelle) ; cloche (x, y)
+LIEU = {"fin": ((910, 955), (540, 215, 150), (500, 395, 1.), (815, 392)), "fin2": ((874, 1062), (540, 165, 140), (800, 345, .86), (1003, 470))}
+@functools.lru_cache(None)
+def lieu(ep): return LIEU[max((o for o in json.load(open("../Grok/ordres.json")) if o["episode"] == ep), key=lambda o: o["plan"])["image"].split("/")[-1][:-4]]
+def titre_tv(im, u, ep):
     """« Ne suis pas les moutons » s'allume dans la télé, u secondes après le début de la phrase"""
+    (TVX, TVY), *_ = lieu(ep)
     for l, y, d in ((texte_tv("NE SUIS PAS"), -23, .1), (texte_tv("LES MOUTONS"), 23, .24)): HB.tourne(im, l, TVX, TVY + y, HB.ressort(seg(u, d, d + .4)), -2)
 @functools.lru_cache(None)
 def texte_tv(m): return HB.texte(m, 37, (250, 250, 250), 6)
@@ -22,11 +27,11 @@ def suite(I):
     """après la dernière image du film : le renard repose la main, attend, refait son clin d'œil, puis attend encore"""
     N = len(I) - 1; p = lambda i: cv2.resize(i, (176, 320), interpolation=cv2.INTER_AREA).astype(np.float32); r = min(range(118, 152), key=lambda k: np.abs(p(I[k]) - p(I[N])).mean()); b = r - 22
     return r, [N] + list(range(r, b, -1)) + list(range(b, N + 1)) + (list(range(r, b, -1)) + list(range(b, r))) * 3
-def panneau(im, u):
-    r = u - CLIC; HB.tourne(im, HB.texte("ABONNE-TOI !", 150, HB.JAUNE, 17), 540, 215, HB.ressort(seg(u, .12, .5)), -2 + .8 * math.sin(u * 4)); k = HB.ressort(seg(u, .45, .85)) * (1 - .10 * math.sin(math.pi * seg(r, -.06, .16)) + .05 * math.sin(math.pi * seg(r, .16, .40)))
-    if k > .02: HB.tourne(im, bouton(r >= 0), 500, 395, k, 0)
-    if r > .12: HB.tourne(im, cloche(), 815, 392, .95 * HB.ressort(seg(r, .12, .5)), 20 * math.sin((r - .3) * 26) * math.exp(-1.5 * (r - .3)) if r > .3 else 0)
-    if 1.05 < u < 2.75: v = ss(seg(u, 1.05, 1.9)); HB.tourne(im, curseur(), 960 - 330 * v, 700 - 265 * v, 1 - .14 * math.sin(math.pi * seg(r, -.10, .10)), 0, 1 - ss(seg(u, 2.45, 2.75)))
+def panneau(im, u, ep):
+    _, (ax, ay, at), (bx, by, be), (cx, cy) = lieu(ep); r = u - CLIC; HB.tourne(im, HB.texte("ABONNE-TOI !", at, HB.JAUNE, 17), ax, ay, HB.ressort(seg(u, .12, .5)), -2 + .8 * math.sin(u * 4)); k = HB.ressort(seg(u, .45, .85)) * (1 - .10 * math.sin(math.pi * seg(r, -.06, .16)) + .05 * math.sin(math.pi * seg(r, .16, .40)))
+    if k > .02: HB.tourne(im, bouton(r >= 0), bx, by, k * be, 0)
+    if r > .12: HB.tourne(im, cloche(), cx, cy, .95 * HB.ressort(seg(r, .12, .5)), 20 * math.sin((r - .3) * 26) * math.exp(-1.5 * (r - .3)) if r > .3 else 0)
+    if 1.05 < u < 2.75: v = ss(seg(u, 1.05, 1.9)); HB.tourne(im, curseur(), bx + 460 - 330 * v, by + 305 - 265 * v, 1 - .14 * math.sin(math.pi * seg(r, -.10, .10)), 0, 1 - ss(seg(u, 2.45, 2.75)))
 if __name__ == "__main__":
     from assemble_clips_outils import agrandi
     im_ = A2[0] == "--images"; ep = int(A2[im_]); f = next(x for x in (f"grok/{ep}_plan_{n:02d}_corrige.mp4" if q else f"../Grok/episode_{ep}/videos/plan_{n:02d}.mp4" for n in range(26, 15, -1) for q in (1, 0)) if os.path.exists(x)); c = cv2.VideoCapture(f); I = []
@@ -41,7 +46,7 @@ if __name__ == "__main__":
         o = G[n].copy()
         for j in range(max(1, i - 4), i + 1):                                                                 # raccords de pose fondus sur 5 images
             if abs(S[j] - S[j - 1]) > 1: a = (q - j + 1) / 6; b = min(S[j - 1] + 0, len(I) - 1); G.setdefault(b, agrandi(I[b])); o = o * a + G[b] * (1 - a)
-        titre_tv(o, 9); panneau(o, u); return o
+        titre_tv(o, 9, ep); panneau(o, u, ep); return o
     if im_: cv2.imwrite(A2[3], np.hstack([cv2.resize(image(float(t)).clip(0, 255).astype(np.uint8), None, fx=.33, fy=.33, interpolation=cv2.INTER_AREA) for t in A2[2].split(",")])); sys.exit()
     E = f"/tmp/claude-0/s/045238460676/scratchpad/abonne{ep}.mp4"; w = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "60", "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-qp", "12", "-pix_fmt", "yuv420p", E], stdin=subprocess.PIPE)
     for k in range(int(D2 * 60)): w.stdin.write(image(k / 60).clip(0, 255).astype(np.uint8).tobytes())
