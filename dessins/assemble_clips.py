@@ -13,7 +13,7 @@ def son(n): a = f"voix_grok/{EP}_{n:02d}.wav"; return a if os.path.exists(a) els
 def nb(n): return "Black and white" in ORD[n]["consigne"]                                                      # plan de la fable, joué dans la télé
 TELE = next(n for n in sorted(ORD) if "/dos." in ORD[n]["image"]); ENT, SORT = 1.35, 1.15
 def ecoute(n):
-    v = f"{GK}/plan_{n:02d}.mp4"; j = f"{TMP}/mots_{n:02d}.json"
+    v = son(n); j = f"{TMP}/mots_{n:02d}.json"
     if not os.path.exists(j) or os.path.getmtime(j) < os.path.getmtime(v): subprocess.run(["python3", "mots_grok.py", v, j], env=dict(os.environ, HF_HUB_OFFLINE="1"), check=True, stdout=subprocess.DEVNULL)
     return [(net(m), a, b) for m, a, b in json.load(open(j)) if net(m)]
 def jetons(t):
@@ -31,6 +31,10 @@ def cale(txt, eux):
     for i, j, n in difflib.SequenceMatcher(None, la, lb, autojunk=False).get_matching_blocks():                        # au niveau des lettres : « m 'a écrit » = « m'a écrit »
         for r in range(n):
             q, w = pa[i + r], b[pb[j + r]]; T[q] = (min(T[q][0], w[1]), max(T[q][1], w[2])) if T[q] else (w[1], w[2])
+    ex = [0] * len(a)
+    for i, j, n in difflib.SequenceMatcher(None, la, lb, autojunk=False).get_matching_blocks():
+        for q in range(n): ex[pa[i + q]] += 1
+    faux = [m for m, x, k in zip(txt, a, ex) if k < len(x) and not re.fullmatch(r"\d+|un|deux|trois|dix|cent|mille", x)]; print("   mots à réécouter :", faux) if faux else None      # mal prononcé, ou seulement mal reconnu
     vus = [k for k, x in enumerate(T) if x]; R = []
     for k in range(len(T)):
         if T[k]: R.append(T[k]); continue
@@ -81,7 +85,9 @@ if __name__ == "__main__":
     T, TOT = prepare(); J = []
     for p in T:
         while sum(j.poll() is None for j in J) >= 3: time.sleep(.3)
-        pickle.dump(p, open(f"{TMP}/p{p['n']:02d}.pkl", "wb")); J.append(subprocess.Popen([sys.executable, "assemble_clips.py", *ARGN[:4], f"{TMP}/p{p['n']:02d}.pkl"]))
+        pk, mp, im = f"{TMP}/p{p['n']:02d}.pkl", f"{TMP}/p{p['n']:02d}.mp4", {k: v for k, v in p.items() if k != "t"}
+        if os.path.exists(mp) and os.path.exists(pk) and {k: v for k, v in pickle.load(open(pk, "rb")).items() if k != "t"} == im and os.path.getmtime(mp) > max(os.path.getmtime(f) for f in (clip(p["n"]), "tv_grok.py")): continue      # image inchangée
+        pickle.dump(p, open(pk, "wb")); J.append(subprocess.Popen([sys.executable, "assemble_clips.py", *ARGN[:4], f"{TMP}/p{p['n']:02d}.pkl"]))
     assert all(j.wait() == 0 for j in J), "un plan n'a pas été calculé"
     open(TMP + "/l.txt", "w").write("".join(f"file {TMP}/p{p['n']:02d}.mp4\n" for p in T)); m = len(T)
     fc = ";".join(f"[{q + 1}:a]atrim={p['a']:.3f}:{p['a'] + p['d']:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={(-18 - niveau(p)) if p['S'] else 0:.1f}dB,afade=t=in:d=0.03,afade=t=out:st={p['d'] - .06:.3f}:d=0.06[v{q}]" for q, p in enumerate(T)) + ";" + "".join(f"[v{q}]" for q in range(m)) + f"concat=n={m}:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
