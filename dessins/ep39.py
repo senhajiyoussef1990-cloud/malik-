@@ -132,7 +132,7 @@ def p_porte(t):
     return im
 def p_surprise(t):
     """« Grand-mère ! Quelle bonne surprise ! »"""
-    c = C["surprise"]; q = "s12a"; im, m, z = RUE(1.05, 545, 960, t, c, C["petit"] - c, .06); mamie(im, m, z, t, c, [(c, "leve")], [(c, "haut")], x=280, g=32, muet="base", amp=1.4); fils(im, m, z, t, c, [(c, "ouvre"), (mot(q, "Quelle") - .1, "leve")], [(c, "hanche"), (mot(q, "Quelle") - .1, "haut")], k=q, amp=1.5, g=33, x=750); return im
+    c = C["surprise"]; q = "s12a"; im, m, z = RUE(1.05, 545, 960, t, c, C["petit"] - c, .06); mamie(im, m, z, t, c, [(c, "leve")], [(c, "haut")], x=280, g=32, muet="base", amp=1.4); fils(im, m, z, t, c, [(c, "hanche")], [(c, "haut"), (mot(q, "Quelle") - .1, "hanche")], k=q, amp=1.5, g=33, x=738); return im
 
 # --------------------------------------------------------------- aujourd'hui
 @functools.lru_cache(4)
