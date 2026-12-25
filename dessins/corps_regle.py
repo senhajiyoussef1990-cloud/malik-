@@ -45,8 +45,9 @@ COTES = {"corps_mouton_tailleur_sb": ([(297, 380), (297, 408), (304, 480), (302,
          "corps_mouton_debout": ([(304, 190), (303, 222), (299, 330), (304, 430), (301, 480), (297, 538)], [(528, 190), (529, 222), (528, 330), (526, 430), (533, 480), (543, 538)])}
 COU = {"mouton": (462, 470), "renard": (418, 296)}
 # taille du dessin (par rapport à la tête et aux bras) et point du dessin où tombe le pivot du cou
-REGLE = {"droit": (.86, (418, 212)), "r_assis": (.80, (386, 318)), "r_appuye": (.86, (408, 232)), "tailleur": (.72, (430, 392)), "assis": (.84, (430, 250))}
-MANCHES = {"corps_renard_appuye_sb": [(280, 370), (545, 340), (560, 370), (265, 390), (290, 410)], "corps_mouton_debout": [(265, 400), (250, 600), (250, 645), (575, 400), (595, 580), (598, 645), (250, 677), (598, 677)]}
+REGLE = {"droit": (.86, (418, 212)), "r_assis": (.80, (386, 318)), "r_appuye": (.86, (408, 232)), "tailleur": (.72, (430, 392)), "assis": (.84, (430, 250)),
+         "fente": (.95, (390, 386)), "course": (.92, (402, 336)), "r_tabouret": (.80, (396, 268))}
+MANCHES = {"corps_renard_appuye_sb": [(280, 370), (545, 340), (560, 370), (265, 390), (290, 410)], "corps_mouton_debout": [(265, 400), (250, 600), (250, 645), (575, 400), (595, 580), (598, 645), (250, 677), (598, 677)], "corps_mouton_fente": [(495, 430), (320, 440)]}
 if __name__ == "__main__":
     q, n, f = sys.argv[1:4]; b = cv2.imread(f"{ICI}/brut/{f}.png"); b = jambes_pleines(b) if "tailleur" in f else b; b = sans_manches(b, MANCHES[f], COTES.get(f), q) if f in MANCHES else coupe_cotes(b, COTES[f]) if f in COTES else b; c = teinte(decoupe(b), q)
     if f in VIDES: z = vide(b, VIDES[f]).astype(np.float32); c[..., 3] = (c[..., 3] * (1 - cv2.GaussianBlur(z, (0, 0), .8))).astype(np.uint8)

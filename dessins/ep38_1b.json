@@ -1,0 +1,54 @@
+[
+ {
+  "nom": "nb_coureur",
+  "refs": [],
+  "prompt": "Black and white hand-drawn 2D animated cartoon, 1930s theatrical short atmosphere, clean bold dark ink outlines of constant thickness, smooth grey cel shading, light fabric texture, very expressive appealing cartoon face with big round eyes. Strictly black, white and grey, no color. One single character, full body visible from head to shoes, centered, plain pure white background, no shadow on the ground, no text. A cheerful sporty man in his thirties of today, sweating a little: short messy light hair with a sports headband, round nose, big tired smile, big round eyes, plain light t-shirt, dark sports shorts, bare legs, white socks, big running shoes. Three-quarter view, his face and body turned toward the right side of the picture. Both arms are spread wide away from his body, open hands, both legs apart and straight.",
+  "l": 832,
+  "h": 1216,
+  "graine": 76
+ },
+ {
+  "nom": "nb_coureur_tronc",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_coureur.png"
+  ],
+  "prompt": "Remove both arms and both legs completely: no arms, no hands, no legs, no socks, no shoes. Only his head, his neck, his t-shirt with its two short empty sleeves and his dark sports shorts remain, with the same complete dark ink outline. Plain white background where the arms and the legs were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "corps_renard_tabouret_sb",
+  "refs": [
+   "/home/user/malik-/dessins/brut/corps_renard_tabouret.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no cuffs, no wristwatch. Only the sleeveless body remains: the shirt collar, the orange tie, the front of the brown pinstripe suit jacket and vest with the lapels, the white pocket square, the buttons and the gold chain, closed by a complete dark ink outline on both sides from the shoulders down to the hem. The place where the arms were shows the jacket, the trousers and the background. The green box stays exactly the same. Keep everything else exactly identical: same size, same position, same legs, same shoes, same drawing style. No head, no neck. Plain pure white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "corps_mouton_course_sb",
+  "refs": [
+   "/home/user/malik-/dessins/brut/corps_mouton_course.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no fists. Only the sleeveless body remains: the cream shirt collar, the red bow tie and the complete orange herringbone vest with its buttons and pockets, closed by a complete dark ink outline on both sides from the shoulders down to the hem. The place where the arms were shows only the white background. Keep everything else exactly identical: same size, same position, same legs, same shoes, same drawing style. No head, no neck. Plain pure white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "nb_fermiere_bonnet",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_fermiere.png"
+  ],
+  "prompt": "Change only the hat: replace the cap with a soft old-fashioned round white cotton bonnet with a small frilled edge all around, like a grandmother's nightcap from the 1800s, no visor, no peak. Her white hair bun, her glasses, her face, her scarf and everything else stay exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "nom": "nb_professeur_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_professeur_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only his head, neck and the sleeveless body of his clothes remain, with the black tailcoat body, the light waistcoat and the white bow tie, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_professeur_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_professeur_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the white shirt collar and the white bow tie. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_professeur_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_professeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep the thin pointed dark moustache exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_professeur_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_professeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep the thin pointed dark moustache exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_professeur_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_professeur_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_professeur_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_professeur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now closed in a happy smile, lips together. Keep the thin pointed dark moustache exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_danseuse_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_danseuse_buste.png"
+  ],
+  "prompt": "Remove both bare arms, both gloves and both bracelets completely. Her head, her neck, her pearl necklace, her dress and the two short puffed sleeves on her shoulders stay exactly the same; the two short sleeves are empty, nothing comes out of them, closed by a complete dark ink outline. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_danseuse_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_danseuse_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the long pearl necklace and the two short puffed sleeves. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "nb_danseuse_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_danseuse_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_danseuse_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_danseuse_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_danseuse_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_danseuse_tete.png"
+  ],
+  "prompt": "Change only the eyes: both her eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_danseuse_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_danseuse_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now closed in a happy smile, lips together. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ }
+]
