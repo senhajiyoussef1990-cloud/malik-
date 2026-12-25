@@ -1,0 +1,79 @@
+[
+ {
+  "nom": "sA_duo_mouton_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_mouton_tete.png"
+  ],
+  "prompt": "Change only the mouth of the sheep: the mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "sA_duo_mouton_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_mouton_tete.png"
+  ],
+  "prompt": "Change only the mouth of the sheep: the mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "sA_duo_mouton_a",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_mouton_tete.png"
+  ],
+  "prompt": "Change only the mouth of the sheep: he is speaking, mouth open in a medium rounded shape, a bit of tongue visible, lower jaw slightly lowered. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "sA_duo_mouton_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_mouton_tete.png"
+  ],
+  "prompt": "Change only the eyes of the sheep: both eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "sA_duo_mouton_vert",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_mouton_cadre.png"
+  ],
+  "prompt": "Keep only the sheep. Replace the whole background with one plain flat pure bright green color (#00FF00), no scenery, no furniture, no lamp, no curtain, no shadow. Keep the sheep exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light on the sheep, same hands and objects in the hands.",
+  "l": 768,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "sA_duo_renard_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_renard_tete.png"
+  ],
+  "prompt": "Change only the eyes of the fox: both eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "sA_duo_renard_vert",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sA_duo_renard_cadre.png"
+  ],
+  "prompt": "Keep only the fox. Replace the whole background with one plain flat pure bright green color (#00FF00), no scenery, no furniture, no lamp, no curtain, no shadow. Keep the fox exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light on the fox, same hands and objects in the hands.",
+  "l": 768,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ }
+]
