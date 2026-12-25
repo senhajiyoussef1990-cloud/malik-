@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 import moteur as MO, accessoires as X, ep40_rig
 from ep34_formes import etape
 charge("montre", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22), ("s03a", 1.10), ("s04a", .45), ("s05a", .40), ("s06a", .30), ("s07a", .45), ("s08a", .85), ("s08b", .25), ("s09a", .50), ("s10a", 3.12), ("s11a", 1.15),
-                  ("s12a", .35), ("s13a", .55), ("s13b", .45), ("s14a", .45), ("s15a", .85), ("s15b", .22), ("s16a", .35), ("s16b", .22), ("s17a", .30), ("s17b", .30), ("s17c", .22), ("s18a", .45), ("fin", .80)], "LA NOTE DE TON SOMMEIL", "42 sur 100… vraiment ?")
+                  ("s12a", .35), ("s13a", .55), ("s13b", .45), ("s14a", .45), ("s15a", .85), ("s15b", .22), ("s16a", .35), ("s16b", .22), ("s17a", .30), ("s17b", .30), ("s17c", .22), ("s18a", .45), ("fin", .80)], "TA NOTE DE SOMMEIL", "42 sur 100… vraiment ?")
 telephone_de("montre"); EP.update(num=40, nom="EP40_La_montre_qui_note_ton_sommeil", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
 def pop(im, c, t, t0, x, y, deg=0., k=1., d=.4, op=1.): HB.tourne(im, c, x, y, k * r(seg(t, t0, t0 + d)), deg, op) if t > t0 else None
 XF, XP = 742, 300
@@ -20,7 +20,7 @@ def r_pas(im, m, z, t, c, seq, gauche=None, **o): meuble(im, m, z, "pouf", ep40_
 def p_epuise(t):
     """« Je suis épuisé ! Ma montre dit que j'ai très mal dormi : quarante-deux sur cent ! »"""
     c = C["epuise"]; q = "s01a"; im, m, z = salon(t, c, C["crois"] - c, "affale"); mo = mot(q, "montre") - .3; no = mot(q, "quarante-deux") - .15; m_affale(im, m, z, t, c, [(c, "tete"), (mo, "montre"), (no, "ouvre")], [(c, "bas"), (mo, "tel")], k=q, muet="o", yeux=lambda v: "yeux" if v < .5 else "base", amp=1.1, g=10, oreilles_=12)
-    pop(im, X.montre(42, 300), t, no, 250, 520, -6 + TOUR(t, 2)); return im
+    pop(im, X.montre(42, 270), t, no, 900, 560, 6 + TOUR(t, 2)); return im
 def p_crois(t):
     c = C["crois"]; q = "s01b"; im, m, z = salon(t, c, C["forme"] - c, "medecin_serre"); r_pouf(im, m, z, t, c, [(c, "menton"), (mot(q, "sait") - .3, "paume")], k=q, yeux=lambda v: "sourcil" if v < T[q] + .9 else "camera"); return im
 def p_forme(t):
