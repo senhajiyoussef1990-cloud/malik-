@@ -7,7 +7,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|
 | 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 6 s | `videos/plan_01.mp4` | image en cours, attendre |
-| 2 | le renard doute | `images/ren2.jpg` | 6 s | `videos/plan_02.mp4` | image en cours, attendre |
+| 2 | le renard doute | `images/ren2.jpg` | 6 s | `videos/plan_02.mp4` | **à faire** |
 | 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | image en cours, attendre |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | **à faire** |
 | 5 | l'or dans le coffre | `images/ferme.jpg` | 10 s | `videos/plan_05.mp4` | image en cours, attendre |
