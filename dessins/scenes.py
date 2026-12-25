@@ -1,0 +1,12 @@
+"""Scènes entières : décor, renard et mouton dessinés ensemble (même lumière, vrais cous). usage : python scenes.py  → sc_1.json"""
+import json, os
+ICI = os.path.dirname(os.path.abspath(__file__)); REF = os.path.dirname(ICI) + "/anim_code/ref/"
+STYLE = " Hand-drawn 2D animated feature film, clean confident dark outlines, soft cel shading, rich warm colors. Vertical frame. No text."
+SALON = "a cozy vintage living room at night: dark teal damask wallpaper, honey wooden wainscot, a big round brass mirror on the wall, a dark red curtain beside a window, a lit yellow lamp, a red patterned rug"
+RENARD = "the fox of image 1 (orange fox face with cream muzzle, half-closed clever eyes, chocolate brown pinstripe three-piece suit, white shirt, orange tie, white pocket square, gold watch chain, bare wrists without any watch)"
+MOUTON = "the sheep of image 2 (a real sheep face exactly as in image 2: small pink sheep nose joined to the mouth by a little line, no human nose; big round eyes, white curly wool, floppy pink ears, orange tweed newsboy cap, orange herringbone vest, cream shirt, small red bow tie, orange trousers)"
+COU = " Both have clearly visible real necks rising out of their shirt collars, heads naturally attached to the shoulders. Warm lamp light falls on the characters, soft darker shading on the other side."
+R = [REF + "renard_face.png", ICI + "/brut/n_mouton_debout.png"]
+L = [("sA_duo", 31, f"Scene of an animated film in {SALON}. On the left, {RENARD} sits cross-legged in a big burgundy leather wing armchair, hands on the armrests, mouth closed in a clever half-smile, looking up at the sheep. On the right, {MOUTON} stands beside the armchair, slightly worried, mouth closed, one open hand in front of him as if explaining, the other hand holding a black smartphone at chest height." + COU + STYLE),
+     ("sB_renard", 32, f"Scene of an animated film in {SALON}. Medium close-up, the fox fills the frame from the head to the waist: {RENARD} sits in a big burgundy leather wing armchair, turned slightly toward the right, mouth closed in a clever half-smile, one eyebrow raised, one hand open beside him with the palm up." + COU.replace("Both have clearly visible real necks rising out of their shirt collars, heads", "He has a clearly visible real furry neck rising out of his white shirt collar, the head is").replace("characters", "fox") + STYLE)]
+json.dump([dict(nom=n, refs=R if "sheep" in p else R[:1], prompt=p, l=768, h=1344, graine=g, ref_h=768) for n, g, p in L], open(ICI + "/sc_1.json", "w"), ensure_ascii=False, indent=1)
