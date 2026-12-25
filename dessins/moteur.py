@@ -248,8 +248,8 @@ def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e
         L = lambda v: (v[0], v[1] * long, v[2], v[3] * long, v[4]); P = [(a_, L(table[q][0])) for a_, q in seq]; h = main_de(P, t, [table[q] for _, q in seq]); C_ = canal(t, suite_bras(P, k)); C_ = extra(i, C_) if extra else C_; bras_nb(im, G, ST[n], S, C_, h[1], h[2], t, i * 2.)
     b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet; o = "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else yeux(t) if callable(yeux) else yeux
     pose_calque(im, corps_nb(n), G); devant and devant(im, G); pose_calque(im, tete_nb(n, b, o), G @ rot(COU_NB[n], f(t))); return G
-SIEGE = {"fauteuil": 1315, "pouf": 1392}                                 # hauteur où l'on s'assoit
-MEUBLES = {"fauteuil": dict(ancre=(427, 760), k=1.16, y=1585), "pouf": dict(ancre=(322, 400), k=1.12, y=1632)}
+SIEGE = {"fauteuil": 1315, "pouf": 1392, "tabouret": 1180}                                 # hauteur où l'on s'assoit
+MEUBLES = {"fauteuil": dict(ancre=(427, 760), k=1.16, y=1585), "pouf": dict(ancre=(322, 400), k=1.12, y=1632), "tabouret": dict(ancre=(256, 170), k=.95, y=1180)}
 @functools.lru_cache(None)
 def meuble_net(nom):
     f = f"{ICI}/zones/meuble_{nom}.png"

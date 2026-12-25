@@ -140,7 +140,7 @@ def tapis(im, t, x, y):
     cv2.rectangle(im, (int(x - 330), y), (int(x + 330), y + 46), (18,) * 3, -1); cv2.rectangle(im, (int(x - 318), y + 9), (int(x + 318), y + 37), (120,) * 3, -1)
     for i in range(8): X_ = x - 318 + (i * 80 + t * -420) % 636; cv2.line(im, (int(X_), y + 9), (int(X_), y + 37), (30,) * 3, 6, cv2.LINE_AA)
     cv2.line(im, (int(x + 300), y + 20), (int(x + 250), y - 560), (18,) * 3, 34, cv2.LINE_AA); cv2.line(im, (int(x + 300), y + 20), (int(x + 250), y - 560), (170,) * 3, 18, cv2.LINE_AA); cv2.rectangle(im, (int(x + 170), y - 620), (int(x + 330), y - 540), (18,) * 3, -1); cv2.rectangle(im, (int(x + 182), y - 608), (int(x + 318), y - 552), (225,) * 3, -1)
-    ep37_rig.coureur(im, t, x - 40, y + 4)
+    ep37_rig.coureur(im, t, x - 60, y + 4)
 def p_cher(t):
     """« Au mois, ils payaient en moyenne soixante-dix pour cent plus cher qu'à la séance. »"""
     c = C["cher"]; q = "s13b"; im = rayons(t, 16, 220, 174); m0 = mot(q, "mois") - .3; a_ = mot(q, "70") - .1; B0 = 1275; H1, H2 = 410, 410 * 1.7; e1, e2 = ss(seg(t, m0, m0 + .5)), ss(seg(t, a_ - .1, a_ + .7))

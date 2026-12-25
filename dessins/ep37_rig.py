@@ -1,5 +1,5 @@
 """Réglages du professeur de danse, de la danseuse et du coureur (points relevés sur les dessins)"""
-import functools, numpy as np, fable as F, moteur as MO
+import functools, math, numpy as np, fable as F, moteur as MO
 from fable import manche_nb, coupe, etat, MA
 YTAB = 1180                                                              # assise du tabouret
 TABLEAU = ((266, 364), (568, 364), (568, 712), (266, 712)); ENSEIGNE = ((240, 229), (646, 229), (646, 386), (240, 386))
@@ -11,9 +11,18 @@ F.CONTOUR["professeur"] = [(310, 30), (530, 30), (530, 236), (492, 240), (486, 2
 MO.EP_NB["professeur"] = ((302, 366), (512, 360)); F.ST["professeur"] = manche_nb(30, 14, 4, (42, 36, 28), 3.5, 27, 12)
 # --- danseuse : manches courtes dessinées sur le corps, bras nus derrière
 F.TETE_NB["danseuse"] = (230, 0, 416, 416); F.COU_NB["danseuse"] = (424, 334); F.SOL_NB["danseuse"] = (420, 1150)
-F.ZB["danseuse"] = [(334, 262), (356, 258), (378, 266), (386, 284), (380, 304), (356, 306), (340, 296)]
+F.ZB["danseuse"] = [(330, 252), (412, 249), (412, 284), (396, 306), (372, 313), (346, 307), (330, 290)]
 F.ZY["danseuse"] = [(298, 188), (430, 184), (430, 246), (374, 248), (348, 238), (300, 238)]
 F.CONTOUR["danseuse"] = [(260, 10), (625, 10), (625, 60), (560, 200), (572, 262), (540, 300), (500, 311), (441, 308), (443, 320), (449, 334), (450, 345), (400, 345), (398, 336), (393, 322), (370, 326), (353, 322), (339, 308), (324, 295), (300, 288), (278, 268), (262, 250)]
 MO.EP_NB["danseuse"] = ((336, 398), (506, 398)); F.ST["danseuse"] = manche_nb(238, 214, 8, (27, 25, 21), 5., 27, 13)
 # --- quelqu'un d'aujourd'hui qui court : jambes redessinées à chaque image, chaussure découpée dans le dessin
-def coureur(im, t, x, y): pass
+@functools.lru_cache(None)
+def coureur_():
+    c = coupe("nb_coureur_tronc", [(285, 0), (540, 0), (540, 300), (830, 300), (830, 850), (0, 850), (0, 300), (285, 300)]); s = coupe("nb_coureur", [(495, 995), (560, 987), (563, 1022), (572, 1025), (581, 1039), (588, 1046), (600, 1063), (618, 1076), (642, 1081), (655, 1090), (662, 1106), (667, 1120), (662, 1128), (640, 1139), (612, 1147), (588, 1149), (565, 1145), (552, 1138), (538, 1129), (522, 1133), (500, 1130), (477, 1121), (469, 1112), (472, 1100), (478, 1090), (482, 1062), (487, 1040), (497, 1032), (500, 1030)])
+    return MA.Marcheur(c, (418, 735), 150, 165, etat((40, 34, 28), 246, 214, 10, 5), (s, (530, 1004), 9, (482, 1130), (660, 1138)), 46, 1.35)
+def coureur(im, t, x, y, k=.86):
+    """au sol en (x, y) ; bras pliés qui se balancent à l'inverse des jambes"""
+    M = coureur_(); G = F.place(x, y, k, (418, M.sol)); ph = t * 1.55; b = math.sin(2 * math.pi * ph); st = manche_nb(246, 214, 10, (27, 25, 22), 5., 25, 8)
+    for S_, a1, a2, nom, mir, sg in (((262, 432), 118, -62, 0, 0, 1), ((556, 432), 62, -118, 0, 0, -1)):
+        u = b * sg; q = (a1 - 16 * u, 92, a2 + 20 * u * sg, 104, a2 + 20 * u * sg); T_ = MO.FG if sg > 0 else MO.FD; h = T_["ouvre"]; F.bras_nb(im, G, st, S_, q, h[1], h[2], t)
+    M.dessine(im, G, ph)
