@@ -102,20 +102,20 @@ def p_coffre(t):
     """« une fermière garde son or dans un coffre. La nuit, un veilleur protège le village. »"""
     c = C["coffre"]; q = "s03a"; nu = mot(q, "nuit") - .4
     if t < nu:
-        im, m, z = CHAMBRE(1.04, 545, 950, t, PLAN2, 5.); co = mot(q, "coffre") - .2; coffre(im, m, z, 330, 1660, 380); fermiere(im, m, z, t, c, [(c, "bas"), (co - .2, "ouvre")], [(c, "hanche")], x=780, g=21, muet="ferme"); HB.tourne(im, X.piece(120), *m(330, 1190 - 40 * abs(math.sin(t * 4))), z * r(seg(t, co, co + .4)), 0) if t > co else None; return im
+        im, m, z = CHAMBRE(1.04, 545, 950, t, PLAN2, 5.); co = mot(q, "coffre") - .2; coffre(im, m, z, 330, 1660, 380); fermiere(im, m, z, t, c, [(c, "basrobe"), (co - .2, "ouvre")], [(c, "hanche")], x=780, g=21, muet="ferme"); HB.tourne(im, X.piece(120), *m(330, 1190 - 40 * abs(math.sin(t * 4))), z * r(seg(t, co, co + .4)), 0) if t > co else None; return im
     im, m, z = FERME(1.04, 545, 950, t, nu, 5.); u = np.clip((t - nu) / 2.6, 0, 1); x_ = 40 + 330 * u; veilleur(im, m, z, t, c, [(c, "bas")], [(c, "lampe")], x=x_, g=22, muet="ferme", lampe=lampe(t), cote=1, pas=(t - nu) * .95 * (1 if u < 1 else 0) if u < 1 else None); return im
 def p_tambourine(t):
     """« on tambourine à sa porte. L'homme porte la lanterne et le manteau du veilleur. »"""
     c = C["tambourine"]; q = "s04a"; im, m, z = FERME(1.04, 545, 950, t, c, C["vite"] - c); lh = mot(q, "homme") - .3; n = 9; veilleur(im, m, z, t, c, [(c, "lampe_bas")], [(c + .16 * i, ("frappe", "frappe2")[i % 2]) for i in range(n)] + [(lh, "hanche")], x=316, g=23, amp=1.3, lampe=lampe(t, f=ss(seg(t, lh, lh + .35)) * (1 - ss(seg(t, lh + 1.0, lh + 1.5))))); toctoc(im, t, c + .1, 690, 800)
     return im
 def p_vite(t):
-    c = C["vite"]; q = "s05a"; do = mot(q, "Donnez") - .15; im, m, z = FERME(1.04, 545, 950, t, c, C["prenez"] - c, .06); veilleur(im, m, z, t, c, [(c, "hanche"), (do, "ouvre")], [(c, "haut"), (do, "tend")], k=q, amp=1.6, g=24, x=250); fermiere(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], x=830, muet="o", g=25)
+    c = C["vite"]; q = "s05a"; do = mot(q, "Donnez") - .15; im, m, z = FERME(1.04, 545, 950, t, c, C["prenez"] - c, .06); veilleur(im, m, z, t, c, [(c, "hanche"), (do, "ouvre")], [(c, "haut"), (do, "tend")], k=q, amp=1.6, g=24, x=250); fermiere(im, m, z, t, c, [(c, "basrobe")], [(c, "hanche")], x=830, muet="o", g=25)
     pop(im, HB.texte("VITE !", 230, (250, 250, 250), 16), t, T[q] - .02, 540, 320, -5 + TOUR(t, 2, 14)) if t < do else None; return im
 def p_prenez(t):
     """« Mon Dieu ! Tenez, prenez tout ! » : elle lui donne le coffre, de ses bras aux siens"""
     c = C["prenez"]; q = "s06a"; te = mot(q, "Tenez") - .1; im, m, z = FERME(1.04, 545, 950, t, c, C["disparu"] - c, .04); u = ss(seg(t, te - .05, te + .6)); a_, b_ = (804, 1217), (262, 1195); X_ = a_[0] + (b_[0] - a_[0]) * u, a_[1] + (b_[1] - a_[1]) * u - 40 * math.sin(math.pi * u)
     tient = lambda im, G, k: HB.tourne(im, objet_nb("nb_coffre", 250), *m(*X_), z, -5 * math.sin(math.pi * u))
-    fermiere(im, m, z, t, c, [(c, "bas"), (te, "tend")], [(c, "porte"), (te + .15, "haut")], x=830, k=q, amp=1.5, g=26, porte=tient if u < .5 else None); veilleur(im, m, z, t, c, [(c, "bas"), (te, "ouvre"), (te + .3, "porte")], [(c, "tend"), (te + .3, "porte")], x=280, muet="ferme", g=27, porte=tient if u >= .5 else None); return im
+    fermiere(im, m, z, t, c, [(c, "basrobe"), (te, "tend")], [(c, "porte"), (te + .15, "haut")], x=830, k=q, amp=1.5, g=26, porte=tient if u < .5 else None); veilleur(im, m, z, t, c, [(c, "bas"), (te, "ouvre"), (te + .3, "porte")], [(c, "tend"), (te + .3, "porte")], x=280, muet="ferme", g=27, porte=tient if u >= .5 else None); return im
 def p_disparu(t):
     """« Il prend le coffre… et il disparaît dans la nuit. Le voleur, c'était lui. »"""
     c = C["disparu"]; q = "s07a"; di = mot(q, "disparaît") - .5; vo = mot(q, "voleur") - .1; im, m, z = FERME(1.04, 545, 950, t, c, C["quoi"] + .9 - c); u = seg(t, di, di + 1.3); x = 280 - 640 * u * (.6 + .4 * u); s_ = 1 if t < di else -1

@@ -55,3 +55,4 @@ def jeu(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.9
     for i in (0, 1): un(i, S_[i]) if S_[i] and DEVANT[n][i] else None
     F.pose_calque(im, dessus(n), G); T = MO.T; b = MO.dit("humain", k, t) if k and T[k] <= t < MO.fin_de(k) else muet(t) if callable(muet) else muet; o = "yeux" if MO.bat(t, c, fin or c + 9, g) == "yeux" else yeux(t) if callable(yeux) else yeux
     F.pose_calque(im, F.tete_nb(n, b, o), G @ F.rot(F.COU_NB[n], f(t))); return G
+MO.FG["basrobe"] = ((130, 116, 100, 100, 106), "paume", False)               # robe large : le bras pend un peu écarté, la main reste visible devant le décor
