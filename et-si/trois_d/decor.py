@@ -90,5 +90,10 @@ def salon():
     maille('plante',pl,feuillage('pl','#2c6a3a','#5f9a4c'))
     ab=M.N('abat');ab.bsdf(Base_Color='#f3e2c0',Roughness=.9,Emission_Color=tuple(M.srgb('#ffdca0')),Emission_Strength=.9);tour([(.125,0),(.175,-.24)],ab.m,(1.95,Y-.45,1.72));tour([(.009,0),(.009,1.6)],lt,(1.95,Y-.45,0));tour([(0,0),(.14,0),(.14,.02),(.01,.03)],lt,(1.95,Y-.45,0))
     w=bpy.data.worlds.new('w');bpy.context.scene.world=w;w.use_nodes=True;b=[n for n in w.node_tree.nodes if n.type=='BACKGROUND'][0];b.inputs[0].default_value=(.62,.72,.85,1);b.inputs[1].default_value=.32
+def reflet(z,objets):
+    """petit reflet dans les yeux : lampe qui n'éclaire que les cornées"""
+    o=lampe((-.62,-1.95,z+.62),(0,-.1,z),.20,.20,16,(1,.98,.95));c=bpy.data.collections.new('cornees')
+    for q in objets:c.objects.link(q)
+    o.light_linking.receiver_collection=c;return o
 def lumieres(z=1.62):
     lampe((.2,2.35,1.75),(0,0,1.2),2.2,1.3,34,(.86,.93,1.));lampe((-1.5,-1.9,z+.65),(0,0,z-.2),1.1,1.1,60,(1,.93,.84));lampe((1.9,-1.5,z-.1),(0,0,z-.2),1.4,1.4,11,(.9,.95,1));lampe((1.3,1.0,z+.55),(0,0,z-.05),.35,.9,26,(1,.90,.76));lampe((0,1.0,2.85),(0,2.2,.6),2.5,1.,26,(1,.94,.86))

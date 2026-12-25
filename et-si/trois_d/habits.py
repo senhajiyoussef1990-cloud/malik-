@@ -86,7 +86,7 @@ class Sweat:
         s.p=p;co=p.co;P=s.P=p.h;x=np.abs(co[:,0]);z=co[:,2];sh,el,wr,nk=(np.array(P[n]) for n in('upperarm01.L','lowerarm01.L','wrist.L','neck01'));s.bas=P['pelvis.L'][2]-k.get('long',.045);d=(wr-el)/np.linalg.norm(wr-el)
         kc=np.array([0,nk[1],nk[2]]);tr=(np.abs(co[:,2]-nk[2]-.035)<.012)&(x<.09);cy=co[:13380][tr[:13380]];s.cou=dict(y=(cy[:,1].min()+cy[:,1].max())/2,rx=np.abs(cy[:,0]).max(),ry=np.ptp(cy[:,1])/2,z=nk[2]+.035)
         t=(np.c_[x,co[:,1:]]-wr)@d;g=(z>s.bas-.09)&~((x>sh[0]+.02)&(t>.06))&~((x<.085)&(z>nk[2]+.075))
-        amp=k.get('ampleur',1.3);off=lambda c:amp*np.where((np.abs(c[:,0])>sh[0]+.02),np.interp((np.c_[np.abs(c[:,0]),c[:,1:]]-wr)@d,[-.5,-.25,-.06,0],[.010,.011,.009,.003]),np.interp(c[:,2],[s.bas,s.bas+.05,s.bas+.18,nk[2]-.12,nk[2]-.02],[.010,.020,.022,.014,.006]))
+        amp=k.get('ampleur',1.15);off=lambda c:amp*np.where((np.abs(c[:,0])>sh[0]+.02),np.interp((np.c_[np.abs(c[:,0]),c[:,1:]]-wr)@d,[-.5,-.25,-.06,0],[.010,.011,.009,.003]),np.interp(c[:,2],[s.bas,s.bas+.05,s.bas+.18,nk[2]-.12,nk[2]-.02],[.010,.020,.022,.014,.006]))
         o=s.o=coupe(p,'sweat',g,off,16,1,lambda c:np.clip((sh[0]-.015-np.abs(c[:,0]))/.03,0,1)*np.clip((nk[2]-.09-c[:,2])/.04,0,1)*np.clip((c[:,2]-s.bas-.12)/.05,0,1)*np.clip((-.015-c[:,1])/.03,0,1));coupe_plan(o,(0,0,s.bas),(0,0,-1),lambda c:abs(c[0])<sh[0]+.03 and c[2]<s.bas+.1)
         for sg in(1,-1):coupe_plan(o,(sg*(wr+d*.002)[0],wr[1],(wr+d*.002)[2]),(sg*d[0],d[1],d[2]),lambda c,sg=sg:c[0]*sg>sh[0]+.05)
         av=np.array([0,s.cou['y']-s.cou['ry'],nk[2]-.034]);ar=np.array([0,s.cou['y']+s.cou['ry'],nk[2]+.026]);q=ar-av;no=np.array([0,-q[2],q[1]]);coupe_plan(o,tuple(av),tuple(no/np.linalg.norm(no)),lambda c:abs(c[0])<.12 and c[2]>nk[2]-.12)

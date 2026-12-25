@@ -129,6 +129,7 @@ class Perso:
     def cils(s):
         r=s.rng;m=M.simple('cil','#0c0705',.45);tr=[];ba=[];pt=[];ra=[];K=7;t=np.linspace(0,1,K)
         for c in(1,-1):
+            r=np.random.default_rng(s.f.get('graine',7)+11) # même implantation des deux côtés
             for ids,n,L,sg in((HAUT,int(150*s.f.get('cils',1)),.0088*s.f.get('cils',1)**.6,1),(BAS,64,.0046,-1)):
                 P=interp(s.co[ids]*np.array([c,1,1]),n);P=P+r.normal(0,.00022,P.shape);T,B=coller(s.ev,P);w=np.linspace(0,1,n);X=np.repeat(P[:,None],K,1);prof=.55+.45*np.sin(np.pi*np.clip(w*.85+.18,0,1));l=L*prof*r.uniform(.72,1.06,n)
                 lat=c*(w-.38)*1.15+r.normal(0,.10,n);dv=np.stack([lat,-np.ones(n),np.full(n,-.10*sg)],1);dv=u(dv);up=np.array([0,0,1.])*sg
@@ -138,9 +139,10 @@ class Perso:
     def sourcils(s):
         f=s.f['sourcils'];r=s.rng;v=s.ev[0];n=int(f.get('n',620));e=s.cg;K=7;t=np.linspace(0,1,K);X=[];T=[];B=[]
         for c in(1,-1):
-            w=r.beta(1.15,1.25,n);x=.0135+f.get('long',.043)*w;ep=f.get('ep',.0046)*np.interp(w,[0,.12,.45,1],[.75,1,.85,.22]);h=f.get('haut',.0185)+f.get('arc',.0055)*np.sin(np.pi*np.clip(w*.72,0,1))-.0035*w**2;o=r.uniform(-1,1,n);z=e[2]+h+o*ep
+            r=np.random.default_rng(s.f.get('graine',7)+11) # même implantation des deux côtés
+            w=r.beta(1.45,1.25,n);x=.0135+f.get('long',.043)*w;ep=f.get('ep',.0046)*np.interp(w,[0,.06,.20,.45,1],[.30,.62,1,.85,.22]);h=f.get('haut',.0185)+f.get('arc',.0055)*np.sin(np.pi*np.clip(w*.72,0,1))-.0035*w**2;o=r.uniform(-1,1,n);z=e[2]+h+o*ep
             P=np.stack([c*x,np.zeros(n),z],1);k=s.ev[2]==0;vis=np.unique(s.ev[1][k]);vv=v[vis];vv=vv[(vv[:,1]<e[1]+.02)];kd=cKDTree(vv[:,[0,2]]);P[:,1]=vv[kd.query(P[:,[0,2]],k=3)[1],1].mean(1);tr,ba=coller(s.ev,P);p0=(v[s.ev[1][tr]]*ba[:,:,None]).sum(1);nn=u((s.ev[3][s.ev[1][tr]]*ba[:,:,None]).sum(1))
-            a=np.interp(w,[0,.18,.5,1],[78,48,18,-14])-o*np.interp(w,[0,.4,1],[6,22,12])+r.normal(0,7,n);a=np.radians(a);dv=np.stack([c*np.cos(a),0*a,np.sin(a)],1);dv=u(dv-(dv*nn).sum(1,keepdims=True)*nn);l=np.interp(w,[0,.3,1],[.0062,.0085,.0058])*r.uniform(.7,1.1,n)*f.get('l',1)
+            a=np.interp(w,[0,.18,.5,1],[78,48,18,-14])-o*np.interp(w,[0,.4,1],[6,22,12])+r.normal(0,7,n);a=np.radians(a);dv=np.stack([c*np.cos(a),0*a,np.sin(a)],1);dv=u(dv-(dv*nn).sum(1,keepdims=True)*nn);l=np.interp(w,[0,.08,.3,1],[.0040,.0058,.0085,.0058])*r.uniform(.7,1.1,n)*f.get('l',1)
             q=p0[:,None]+dv[:,None]*(l[:,None]*t)[:,:,None]+nn[:,None]*(l[:,None]*(.22*t-.20*t**2+.03))[:,:,None];cv=np.stack([c*np.ones(n),0*a,-.8*np.ones(n)],1);q=q+cv[:,None]*(l[:,None]*.16*t**2)[:,:,None];X.append(q);T.append(tr);B.append(ba)
         q=np.concatenate(X);s.P.append(Q.Poils('sourcils',s.o,s.ev,np.concatenate(T),np.concatenate(B),q,np.outer(r.uniform(.8,1.15,len(q))*f.get('r',.00007),1-.85*t**1.8),M.poil('sourcil',f.get('mel',.9),f.get('roux',.3),.42,f.get('gris',0))))
     def crane(s,v):
