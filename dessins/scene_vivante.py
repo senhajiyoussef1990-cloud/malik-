@@ -1,7 +1,7 @@
 """Anime une scène entière (décor et personnages dessinés ensemble). Chaque personnage reste UN dessin : la tête, les oreilles et l'avant-bras plient autour de leurs articulations, sans couture ;
 le décor caché derrière un bord mobile est reconstruit, et la bouche et les paupières viennent de variantes du même dessin."""
 import cv2, functools, math, os, numpy as np
-from vivant import plie, poids, lis
+from vivant import plie, poids, lis, BR
 from ep99_plus import rot
 VERT = "Replace the whole background with one plain flat pure bright green color (#00FF00), no scenery, no furniture, no lamp, no curtain, no shadow. Keep the character exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light on the character, same hands and objects in the hands."
 def detoure_vert(v):
@@ -21,6 +21,18 @@ class Perso:
             if e == "base": continue
             v = cv2.resize(lis(f"{s.scene}_{s.q}_{e}"), (c, c), interpolation=cv2.INTER_AREA).astype(np.float32); a = poids(r.shape, zone, 2.)[..., None]; p = r.copy(); p[y:y + c, x:x + c] = v; r = r * (1 - a) + p * a
         return np.dstack([r * s.alpha[..., None], s.alpha * 255])
+    def limite(s):
+        """1 au-dessus de la coupe (le bas du corps ne bouge pas : il reste celui de la scène), fondu sur 24 pixels"""
+        x, y, l, h = s.boite; H = lis(s.scene).shape[0]; return np.clip((y + h - 14 - np.arange(H)) / 24, 0, 1)[:, None].astype(np.float32) * np.ones((1, lis(s.scene).shape[1]), np.float32)
+    @functools.cached_property
+    def lumiere(s):
+        """rapport de lumière entre la scène et le dessin sur fond vert : redonne aux poses dessinées à part l'éclairage du salon"""
+        x, y, l, h = s.boite; a = s.alpha[y:y + h, x:x + l, None]; b = lis(s.scene)[y:y + h, x:x + l].astype(np.float32); v = cv2.resize(lis(f"{s.scene}_{s.q}_vert"), (l, h), interpolation=cv2.INTER_AREA).astype(np.float32); f = lambda i: cv2.GaussianBlur(i * a, (0, 0), 16)
+        return (f(b) + 2) / (f(v) + 2)
+    @functools.lru_cache(16)
+    def geste(s, nom):
+        """pose dessinée à partir du fond vert, remise dans la lumière de la scène : calque entier du personnage"""
+        x, y, l, h = s.boite; v = lis(f"{s.scene}_{s.q}_{nom}"); a = cv2.resize(detoure_vert(v), (l, h), interpolation=cv2.INTER_AREA); f = v.astype(np.float32); f[..., 1] = np.minimum(f[..., 1], np.maximum(f[..., 0], f[..., 2]) + 6); f = np.clip(cv2.resize(f, (l, h), interpolation=cv2.INTER_AREA) * s.lumiere, 0, 255); H, W = lis(s.scene).shape[:2]; o = np.zeros((H, W, 4), np.float32); o[y:y + h, x:x + l] = np.dstack([f * a[..., None], a * 255]); return o * s.limite()[..., None]
     @functools.cached_property
     def mobile(s):
         """zone où le personnage peut bouger : derrière elle, le décor est reconstruit"""
@@ -35,7 +47,11 @@ class Scene:
     def fond(s):
         b = lis(s.nom); m = np.zeros(b.shape[:2], np.uint8)
         for p in s.persos: m |= p.mobile.astype(np.uint8)
-        return cv2.inpaint(b, m, 5, cv2.INPAINT_TELEA).astype(np.float32)
+        r = cv2.inpaint(b, m, 5, cv2.INPAINT_TELEA).astype(np.float32)
+        for p in s.persos:
+            if os.path.exists(f"{BR}{s.nom}_{p.q}_fond.png"):               # le décor sans le personnage, dessiné ; il ne sert que là où le personnage se trouvait
+                x, y, l, h = p.boite; v = cv2.resize(lis(f"{s.nom}_{p.q}_fond"), (l, h), interpolation=cv2.INTER_AREA).astype(np.float32); a = cv2.GaussianBlur(cv2.dilate(p.alpha[y:y + h, x:x + l], np.ones((9, 9))), (0, 0), 2.)[..., None]; c = p.limite(); a = a * c[y:y + h, x:x + l, None]; r[y:y + h, x:x + l] = r[y:y + h, x:x + l] * (1 - a) + v * a
+        return r
     def image(s, poses, z=1., cx=.5, cy=.5, L=1080, H=1920):
         """poses : un dictionnaire par personnage ; z, cx, cy : cadrage"""
         im = s.fond.copy()
