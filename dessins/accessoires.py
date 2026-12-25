@@ -157,7 +157,8 @@ def contrat(l=560, loupe=False):
     h = l * 1.18; im, d, k = HB.toile(l + 20, int(h) + 20); d.rounded_rectangle([10 * k, 10 * k, (l + 10) * k, (h + 10) * k], 20 * k, fill=(255, 253, 246, 255), outline=I, width=6 * k); _txt(d, k, l / 2 + 10, 78, "CONTRAT", 84, ENCRE)
     for i in range(8):
         y = 160 + i * 58
-        if i == 5: d.rounded_rectangle([40 * k, (y - 34) * k, (l - 20) * k, (y + 34) * k], 10 * k, fill=(255, 222, 80, 255)); _txt(d, k, l / 2 + 10, y, "COMMENT ARRÊTER ?", 52, (206, 44, 40)); continue
+        if y > h - 24: break
+        if i == 5: d.rounded_rectangle([40 * k, (y - 34) * k, (l - 20) * k, (y + 34) * k], 10 * k, fill=(255, 222, 80, 255)); _txt(d, k, l / 2 + 10, y, "COMMENT ARRÊTER ?", int(l * .092), (206, 44, 40)); continue
         d.rounded_rectangle([56 * k, (y - 7) * k, (l * (.92 if i % 3 else .74)) * k, (y + 7) * k], 7 * k, fill=(196, 192, 186, 255))
     return HB.fini(im)
 @functools.lru_cache(256)

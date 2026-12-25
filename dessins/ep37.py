@@ -9,7 +9,7 @@ charge("salle", [("s01a", .30), ("s01b", .20), ("s02a", .24), ("s02b", .22), ("s
 telephone_de("salle"); EP.update(num=37, nom="EP37_La_salle_de_sport_de_janvier", titre_fin=T["s02a"] - .30); r = HB.ressort; TOUR = lambda t, k=1., v=4.: k * math.sin(t * v)
 def pop(im, c, t, t0, x, y, deg=0., k=1., d=.4, op=1.): HB.tourne(im, c, x, y, k * r(seg(t, t0, t0 + d)), deg, op) if t > t0 else None
 XT, YT = 312, ep37_rig.YTAB                                              # le tabouret du renard
-CADRES.update({"sport": (1.46, 770, 1040), "sport_serre": (1.70, 790, 960), "sol": (1.62, 780, 1230), "quiz": (1.04, 566, 850), "deux": (1.04, 566, 850), "perche": (1.50, 372, 890), "perche_serre": (1.86, 352, 830), "debout": (1.55, 372, 890)})
+CADRES.update({"sport": (1.46, 770, 1040), "sport_serre": (1.70, 790, 960), "sol": (1.62, 780, 1230), "quiz": (1.04, 566, 850), "deux": (1.04, 566, 850), "perche": (1.50, 372, 890), "perche_serre": (1.86, 352, 830), "debout": (1.55, 372, 890), "debout_large": (1.36, 392, 900)})
 def m_(im, m, z, t, c, droite, gauche=None, corps="course", **o): mouton(im, m, z, t, c, droite, gauche, corps=corps, **o)
 def r_perche(im, m, z, t, c, seq, gauche=None, x=XT, **o): meuble(im, m, z, "tabouret", x); renard(im, m, z, t, c, seq, x=x, y=YT, corps="tabouret", gauche=gauche or [(c, "genou")], **o)
 def r_debout(im, m, z, t, c, seq, gauche=None, **o): renard(im, m, z, t, c, seq, gauche=gauche, **o)
@@ -59,23 +59,23 @@ def p_entree2(t): c = C["entree2"]; return entre(t, c + .14, SOIR, c - .12, lamb
 def p_sortie2(t): c = C["sortie2"]; return sort(t, c, lambda: HB.film(p_motiv(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kM="s15a", g=46))
 def p_fais(t):
     """« Si ! Mais paie ce que tu fais… pas ce que tu promets. »"""
-    c = C["fais"]; q = "s15b"; im, m, z = salon(t, c, C["comment"] - c, "debout"); f_ = mot(q, "paie") - .1; p_ = mot(q, "pas") - .1; r_debout(im, m, z, t, c, [(c, "haut"), (f_, "paume"), (p_, "ouvre")], [(c, "hanche")], k=q, g=17)
+    c = C["fais"]; q = "s15b"; im, m, z = salon(t, c, C["comment"] - c, "debout"); f_ = mot(q, "paie") - .1; p_ = mot(q, "pas") - .1; r_debout(im, m, z, t, c, [(c, "haut"), (f_, "moi"), (p_, "doigt")], [(c, "hanche"), (p_, "poche")], k=q, g=17)
     pop(im, HB.carte(860, 130, (("CE QUE TU FAIS", 88, (255, 255, 255), 64),), (46, 125, 80)), t, f_ + .2, 540, 170, -1 + TOUR(t, .6)); pop(im, HB.carte(860, 130, (("CE QUE TU PROMETS", 88, (255, 255, 255), 64),), HB.ROUGE), t, p_ + .1, 540, 330, 1 + TOUR(t + 1, .6))
     X.croix(im, 540, 330, 120, ss(seg(t, p_ + .5, p_ + .85)), (24, 18, 20), 24) if t > p_ + .5 else None; return im
 def p_comment(t): c = C["comment"]; q = "s16a"; im, m, z = salon(t, c, C["seance"] - c, "sport"); k_ = mot(q, "commence") - .3; m_(im, m, z, t, c, [(c, "haut"), (k_, "ouvre")], [(c, "hanche"), (k_, "ouvre")], corps="fente", k=q, muet="sourire", g=18, amp=1.2); return im
 def p_seance(t):
     """« À la séance, pendant un mois. Et tu comptes tes visites. »"""
-    c = C["seance"]; q = "s16b"; im, m, z = salon(t, c, C["signe"] - c, "debout"); v_ = mot(q, "comptes") - .1; r_debout(im, m, z, t, c, [(c, "bas"), (T[q] + .02, "doigt"), (v_, "paume")], [(c, "hanche"), (v_, "dos")], k=q, g=19); n = int(np.clip((t - v_) / .22 + 1, 0, 4)) if t > v_ else 0
+    c = C["seance"]; q = "s16b"; im, m, z = salon(t, c, C["signe"] - c, "debout_large"); v_ = mot(q, "comptes") - .1; r_debout(im, m, z, t, c, [(c, "poche"), (T[q] + .02, "ouvre"), (v_, "menton")], [(c, "ouvre"), (v_, "croise")], k=q, g=19); n = int(np.clip((t - v_) / .22 + 1, 0, 4)) if t > v_ else 0
     pop(im, X.carnet(n, 4, "À LA SÉANCE", 620, (46, 125, 80)), t, T[q] + .1, 650, 220, 2 + TOUR(t)); return im
 def p_signe(t):
     """« Si tu y vas vraiment, abonne-toi. Mais avant de signer, lis comment on arrête. »"""
-    c = C["signe"]; q = "s17a"; im, m, z = salon(t, c, C["jamais"] - c, "debout"); a_ = mot(q, "avant") - .25; r_debout(im, m, z, t, c, [(c, "paume"), (a_, "haut"), (mot(q, "lis") - .2, "ouvre")], [(c, "dos"), (a_, "hanche")], k=q, g=20, yeux=lambda v: "camera")
-    pop(im, X.abonnement(460, False), t, mot(q, "abonne-toi") - .15, 700, 210, -4 + TOUR(t), op=1 - ss(seg(t, a_, a_ + .2))) if t < a_ + .2 else None; pop(im, X.contrat(430), t, a_ + .1, 830, 420, 4 + TOUR(t, .8)); return im
+    c = C["signe"]; q = "s17a"; im, m, z = salon(t, c, C["jamais"] - c, "debout"); a_ = mot(q, "avant") - .25; r_debout(im, m, z, t, c, [(c, "paume"), (a_, "haut"), (mot(q, "lis") - .2, "tele")], [(c, "dos"), (a_, "hanche")], k=q, g=20, yeux=lambda v: "camera")
+    pop(im, X.abonnement(460, False), t, mot(q, "abonne-toi") - .15, 700, 210, -4 + TOUR(t), op=1 - ss(seg(t, a_, a_ + .2))) if t < a_ + .2 else None; pop(im, X.contrat(430), t, a_ + .1, 832, 325, 4 + TOUR(t, .8)); return im
 def p_jamais(t):
     c = C["jamais"]; q = "s17b"; im, m, z = salon(t, c, C["marche"] - c, "sol"); m_(im, m, z, t, c, [(c, "joue"), (T[q] + .1, "ouvre")], [(c, "genou")], corps="tailleur", y=1668, k=q, muet="ferme", g=21, oreilles_=9); return im
 def p_marche(t):
     """« Alors, va marcher. C'est gratuit… et c'est toujours ouvert. »"""
-    c = C["marche"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "debout"); g_ = mot(q, "gratuit") - .15; r_debout(im, m, z, t, c, [(c, "croise"), (T[q] + .05, "ouvre"), (g_, "paume")], None, k=q, g=22, yeux=lambda v: "camera")
+    c = C["marche"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "debout_large"); g_ = mot(q, "gratuit") - .15; r_debout(im, m, z, t, c, [(c, "croise"), (T[q] + .05, "poche"), (g_, "coeur")], [(c, "croise"), (T[q] + .05, "ouvre")], k=q, g=22, yeux=lambda v: "camera")
     pop(im, X.ouvert(), t, g_, 690, 230, 2 + TOUR(t, 1.2)); return im
 def p_toi(t):
     def persos(im, m, z, t, c, t2):
@@ -106,7 +106,7 @@ def p_places(t):
     pop(im, X.bulle("CENT ?!", 130, 1), t, T[q] - .02, 380, 300, -3 + TOUR(t)) if t < d_ else pop(im, X.bulle("10 PLACES !", 110, 1), t, d_, 380, 300, -3 + TOUR(t)); return im
 def p_fevrier(t):
     """« Rassurez-vous, madame ! En février, ils ne viendront plus ! »"""
-    c = C["fevrier"]; q = "s06a"; f_ = mot(q, "février") - .3; im, m, z = SALLE(1.42, 400, 860, t, c, C["vide"] - c, .04); danseuse(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], x=870, muet="o", g=25); prof(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre"), (f_, "haut"), (mot(q, "viendront") - .2, "ouvre")], k=q, amp=1.3, g=26)
+    c = C["fevrier"]; q = "s06a"; f_ = mot(q, "février") - .3; im, m, z = SALLE(1.42, 400, 860, t, c, C["vide"] - c, .04); danseuse(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], x=1080, muet="o", g=25); prof(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre"), (f_, "haut"), (mot(q, "viendront") - .2, "ouvre")], k=q, amp=1.3, g=26)
     pop(im, X.mois("FÉVRIER", "PLUS\nPERSONNE", 380), t, f_, 800, 340, 4 + TOUR(t)); return im
 def p_vide(t):
     """« la salle est presque vide. Mais les cent continuent de payer. » : la danseuse danse seule, les pièces tombent dans la main du professeur"""
@@ -134,7 +134,7 @@ def p_court(t):
     c = C["court"]; q = "s13a"; im = rayons(t, 16, 224, 178); co = mot(q, "court") - .2; ca = mot(q, "calcul") - .3; m = lambda x, y: (x, y); s = ss(seg(t, co - .15, co + .2))
     if s < 1: danseuse(im, lambda x, y: (x - 1100 * s, y), 1., t, c, [(c, "ouvre"), (c + .5, "haut"), (c + 1.0, "ouvre")], [(c, "haut"), (c + .5, "ouvre"), (c + 1.0, "haut")], x=540, y=1420, e=.86, g=31, amp=1.5)
     if s > 0: dx = 1100 * (1 - s); tapis(im, t, 540 + dx, 1330)
-    pop(im, HB.texte("100 ABONNÉS, 10 PLACES", 118, (250, 250, 250), 11), t, ca, 540, 330, -2 + TOUR(t)); return im
+    pop(im, HB.texte("100 ABONNÉS, 10 PLACES", 92, (250, 250, 250), 11), t, ca, 540, 330, -2 + TOUR(t)); return im
 def tapis(im, t, x, y):
     """quelqu'un qui marche vite sur un tapis de course"""
     cv2.rectangle(im, (int(x - 330), y), (int(x + 330), y + 46), (18,) * 3, -1); cv2.rectangle(im, (int(x - 318), y + 9), (int(x + 318), y + 37), (120,) * 3, -1)

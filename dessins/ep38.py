@@ -62,16 +62,16 @@ def p_raccroche(t):
 def p_code(t): c = C["code"]; q = "s16a"; im, m, z = salon(t, c, C["jamais"] - c, "assis"); m_assis(im, m, z, t, c, [(c, "genou"), (mot(q, "petit") - .3, "un")], [(c, "tel_bas"), (T[q] + .1, "tel")], k=q, muet="ferme", g=18, oreilles_=7); return im
 def p_jamais(t):
     """« Jamais. Ton vrai conseiller ne te demandera jamais un code, ni un mot de passe. »"""
-    c = C["jamais"]; q = "s16b"; im, m, z = salon(t, c, C["valide"] - c, "r_droite"); a_ = mot(q, "code") - .15; b_ = mot(q, "passe") - .35; r_perche(im, m, z, t, c, [(c, "doigt"), (T[q] + .9, "paume"), (a_, "ouvre")], k=q, g=19)
+    c = C["jamais"]; q = "s16b"; im, m, z = salon(t, c, C["valide"] - c, "r_droite"); a_ = mot(q, "code") - .15; b_ = mot(q, "passe") - .35; r_perche(im, m, z, t, c, [(c, "doigt"), (T[q] + .9, "moi"), (a_, "doigt")], [(c, "genou"), (a_, "hanche")], k=q, g=19)
     for i, (x_, s, d0) in enumerate(((290, "CODE", a_), (790, "MOT DE PASSE", b_))):
         pop(im, HB.carte(460, 220, ((s, 72, HB.ENCRE, 62), ("• • • •", 110, HB.ENCRE, 156))), t, d0, x_, 250, (-2, 2)[i] + TOUR(t + i)); X.croix(im, x_, 250, 130, ss(seg(t, d0 + .35, d0 + .7)), ep=24) if t > d0 + .35 else None
     return im
 def p_valide(t):
     """« Et si tu as déjà validé, préviens ta banque tout de suite, puis porte plainte. »"""
-    c = C["valide"]; q = "s17a"; im, m, z = salon(t, c, C["fache"] - c, "r_droite"); a_ = mot(q, "préviens") - .15; b_ = mot(q, "porte") - .15; r_perche(im, m, z, t, c, [(c, "menton"), (a_, "haut"), (b_, "paume")], k=q, g=20); pop(im, etape(0, "Préviens ta banque, vite", "oui"), t, a_, 540, 180, 0, 1, .36); pop(im, etape(1, "Porte plainte", "oui"), t, b_, 540, 330, 0, 1, .36); return im
+    c = C["valide"]; q = "s17a"; im, m, z = salon(t, c, C["fache"] - c, "r_droite"); a_ = mot(q, "préviens") - .15; b_ = mot(q, "porte") - .15; r_perche(im, m, z, t, c, [(c, "menton"), (a_, "haut"), (b_, "ouvre")], [(c, "croise"), (a_, "hanche"), (b_, "ouvre")], k=q, g=20); pop(im, etape(0, "Préviens ta banque, vite", "oui"), t, a_, 540, 180, 0, 1, .36); pop(im, etape(1, "Porte plainte", "oui"), t, b_, 540, 330, 0, 1, .36); return im
 def p_fache(t): c = C["fache"]; q = "s17b"; im, m, z = salon(t, c, C["mieux"] - c, "assis"); m_assis(im, m, z, t, c, [(c, "genou"), (T[q] + .1, "tete")], [(c, "tel")], k=q, muet="ferme", g=21, oreilles_=9, yeux=lambda v: "choc" if v > T[q] + .4 else "base"); return im
 def p_mieux(t):
-    c = C["mieux"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_droite"); v_ = mot(q, "temps") - .3; r_perche(im, m, z, t, c, [(c, "genou"), (T[q] + .05, "ouvre"), (v_, "paume")], k=q, g=22, yeux=lambda v: "camera")
+    c = C["mieux"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_droite"); v_ = mot(q, "temps") - .3; r_perche(im, m, z, t, c, [(c, "genou"), (T[q] + .05, "ouvre"), (v_, "croise")], [(c, "genou"), (v_, "croise")], k=q, g=22, yeux=lambda v: "camera")
     pop(im, HB.carte(900, 240, (("UN VRAI CONSEILLER", 88, HB.ENCRE, 72), ("TE LAISSE LE TEMPS", 98, (46, 125, 80), 172))), t, v_, 540, 220, -1 + TOUR(t, .7)); return im
 def p_toi(t):
     def persos(im, m, z, t, c, t2):
