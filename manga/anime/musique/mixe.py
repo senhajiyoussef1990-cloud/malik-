@@ -45,8 +45,8 @@ def prend(nom, d):  # suite du thème là où il s'était arrêté, bouclé en f
     TH[nom][1] = pos; return s
 # --- repères : à partir de tel plan, telle musique, jusqu'au repère suivant (reperes.json)
 # 'theme@12.5' : entre à 12,5 s ; 'theme^p10' : son sommet tombe sur p10 ; 'theme~p23' : sa mélodie commence sur p23 ; '>' : la batterie entre ; 'auto' : ambiance du plan
-MARQUES = {'^': {'strategie': 36.36, 'action': 28.8, 'adieu': 39.26, 'priere': 42.16, 'souvenir': 45.59, 'horloge': 40.0, 'masque': 31.3, 'course': 31.58, 'pluie': 42.07, 'trente': 25.81},
-           '~': {'adieu': 7.8, 'priere': 8.43, 'souvenir': 15.2, 'horloge': 8.0, 'masque': 10.43, 'course': 6.32, 'pluie': 8.36, 'trente': 5.14}, '>': {'strategie': 7.27}}   # partitions.py et partitions30.py
+MARQUES = {'^': {'strategie': 36.36, 'action': 28.8, 'adieu': 39.26, 'priere': 42.16, 'souvenir': 45.59, 'horloge': 40.0, 'masque': 31.3, 'course': 31.58, 'pluie': 42.07, 'trente': 25.81, 'vent': 41.6, 'vent2': 51.0},
+           '~': {'adieu': 7.8, 'priere': 8.43, 'souvenir': 15.2, 'horloge': 8.0, 'masque': 10.43, 'course': 6.32, 'pluie': 8.36, 'trente': 5.14, 'vent': .5, 'vent2': .6}, '>': {'strategie': 7.27}}   # partitions.py et partitions30.py
 REP = json.loads((ICI / 'reperes.json').read_text()).get(n_, {}); DEB = {p['id']: p['debut'] for p in P}; FORCE = {}; cle = 'auto'
 assert set(REP) <= set(DEB), set(REP) - set(DEB)
 for p in P:
@@ -68,6 +68,8 @@ while i < len(seg):  # pas de changement de musique pour moins de 4 s
     if seg[i][2] - seg[i][1] < 4 and seg[i][0] not in ('choc', 'fin', 'silence'): seg[i - 1][2] = seg[i][2]; seg.pop(i)
     elif seg[i][0] == seg[i - 1][0]: seg[i - 1][2] = seg[i][2]; seg.pop(i)
     else: i += 1
+k = int(.3 * SR); c = np.concatenate([[0], np.cumsum(act)]); q = np.arange(len(act)) - k // 2; L = len(act)
+duck = 1 - .62 * (c[np.clip(q + k, 0, L)] - c[np.clip(q, 0, L)]) / k   # la musique s'efface sous les voix
 nt = 0; nc = int(re.sub(r'\D', '', n_)) % 2
 for a, t0, t1 in seg:
     d = t1 - t0; nom = a
@@ -77,9 +79,11 @@ for a, t0, t1 in seg:
     if a == 'choc' and d < 5: continue  # silence : seul l'impact résonne
     if a == 'tension': nom = ('tension', 'tension2')[nt % 2]; nt += 1
     if a == 'calme' and n_[0] == 'J': nom = ('calme', 'calme2')[nc % 2]; nc += 1
-    suite = seg[-1][0] == 'fin' and t1 == seg[-1][1] and '@' in a; s = prend(nom, d if suite else d + 1.0); pose(mus, s * bords(len(s), .5 if t0 else .05, .001 if suite else 1.2), t0, 1.4 if nom.split('@')[0] in ('adieu', 'priere', 'souvenir', 'pluie') else 1)   # les thèmes intimes passent un peu devant
-k = int(.3 * SR); c = np.concatenate([[0], np.cumsum(act)]); q = np.arange(len(act)) - k // 2; L = len(act)
-duck = 1 - .62 * (c[np.clip(q + k, 0, L)] - c[np.clip(q, 0, L)]) / k; mus *= duck[:, None]
+    suite = seg[-1][0] == 'fin' and t1 == seg[-1][1] and '@' in a; s = prend(nom, d if suite else d + 1.0)
+    if nom.startswith('vent'): s = s * (.09 / rms(s)) ** .75   # la voix seule du début reste audible sous les répliques
+    if nom.startswith('vent') and float(nom.split('@')[1]) > 20: i0 = int(t0 * SR); g = duck[i0:i0 + len(s)] ** .5; s = s[:len(g)] * g[:, None]   # l'envolée passe derrière les répliques
+    pose(mus, s * bords(len(s), .5 if t0 else .05, .001 if suite else 1.2), t0, 1.4 if nom.split('@')[0] in ('adieu', 'priere', 'souvenir', 'pluie', 'vent', 'vent2') else 1)   # les thèmes intimes passent un peu devant
+mus *= duck[:, None]
 # --- 30 JOURS : le tic-tac du compte à rebours, sous les moments tendus ; il accélère d'épisode en épisode
 if n_[0] == 'J':
     def tic(aigu): x = T_(.035); y = np.sin(2 * np.pi * (2500 if aigu else 1650) * x) + .7 * filt(br(.035), 1800, 7000)[:, 0]; return rev(y * np.exp(-x * 230), PT, .5)
