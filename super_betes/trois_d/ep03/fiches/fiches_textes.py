@@ -20,6 +20,6 @@ FICHES = dict(
         (35.5, 38.8, 1370, 90, 'fenetre', 'SOUS LA BOUSE', 'La maison de Roger, en coupe', 'schema:tunnel'),
         (63.0, 66.0, 1390, 90, 'info', S, 'Certains mâles n’ont pas de cornes : ils se faufilent sans se battre.'),
         (82.3, 85.8, 14, 14, 'fenetre', 'À NOTRE ÉCHELLE', 'Ce que tu tirerais', 'schema:autobus')],
- rocky=[(17.7, 19.9, 1392, 90, 'fiche', 'Rocky', 'Odontodactylus scyllarus', [('TAILLE', 'jusqu’à 18 cm'), ('VIT', 'dans un terrier'), ('MANGE', 'crabes, escargots')]),
+ rocky=[(17.7, 19.9, 1392, 735, 'fiche', 'Rocky', 'Odontodactylus scyllarus', [('TAILLE', 'jusqu’à 18 cm'), ('VIT', 'dans un terrier'), ('MANGE', 'crabes, escargots')]),
         (77.2, 82.0, 1370, 90, 'fenetre', 'LE DEUXIÈME CHOC', 'La bulle s’écrase sur elle-même', 'schema:bulle'),
-        (109.9, 113.0, 1390, 90, 'info', S, 'Ses yeux ont 12 sortes de capteurs de couleur. Les nôtres : 3.')])
+        (109.9, 113.0, 24, 24, 'info', S, 'Ses yeux ont 12 sortes de capteurs de couleur. Les nôtres : 3.')])
