@@ -7,15 +7,15 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | 1 | le mouton annonce que son frère a changé de numéro | `images/sA_duo.jpg` | 6 s | `videos/plan_01.mp4` | vidéo reçue |
 | 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
 | 3 | le mouton montre le message | `images/sC_mouton.jpg` | 8 s | `videos/plan_03.mp4` | vidéo reçue |
-| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | **à faire** |
+| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | vidéo reçue |
 | 5 | la télé s'allume | `images/dos.jpg` | 6 s | `videos/plan_05.mp4` | vidéo reçue |
 | 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 8 s | `videos/plan_06.mp4` | vidéo reçue |
 | 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | vidéo reçue |
-| 8 | la grand-mère donne l'argent au facteur | `images/bourse.jpg` | 10 s | `videos/plan_08.mp4` | **à faire** |
-| 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 8 s | `videos/plan_09.mp4` | **à faire** |
-| 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | **à faire** |
-| 11 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_11.mp4` | **à faire** |
-| 12 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_12.mp4` | **à faire** |
+| 8 | la grand-mère donne l'argent au facteur | `images/bourse.jpg` | 10 s | `videos/plan_08.mp4` | vidéo reçue |
+| 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 8 s | `videos/plan_09.mp4` | **à refaire** : nouvelle image de départ, sans le cercle de loupe sur le visage ; bien prononcer « prénom » |
+| 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | vidéo reçue |
+| 11 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_11.mp4` | vidéo reçue |
+| 12 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_12.mp4` | vidéo reçue |
 | 13 | la grand-mère frappe à l'ancienne porte | `images/porte.jpg` | 8 s | `videos/plan_13.mp4` | **à faire** |
 | 14 | le vrai petit-fils ouvre | `images/fils.jpg` | 6 s | `videos/plan_14.mp4` | **à faire** |
 | 15 | le message part chez des milliers de gens | `images/milliers.jpg` | 8 s | `videos/plan_15.mp4` | **à faire** |
@@ -162,7 +162,7 @@ VOICES, always identical in every video: The GRANDMOTHER has a soft, trembling o
 ```
 Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
 
-The grandmother slowly moves the magnifying glass down along the letter, reaches the bottom, finds nothing, opens her eyes wide and slowly shakes her head, very worried. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Sur la lettre, il n'y a pas de prénom. Trop tard : les dix pièces sont déjà parties."
+The grandmother slides the magnifying glass slowly along the letter, close to the table, finds nothing, looks up with wide eyes and slowly shakes her head, very worried. The magnifying glass always stays in her hand, never on her face. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Sur la lettre, il n'y a pas de prénom. Trop tard : les dix pièces sont déjà parties."
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 

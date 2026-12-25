@@ -16,8 +16,8 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 8 | elle donne tout | `images/coffre.jpg` | 6 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | il disparaît dans la nuit | `images/fuite.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
 | 10 | le mouton comprend | `images/duo3.jpg` | 8 s | `videos/plan_10.mp4` | **à faire** |
-| 11 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_11.mp4` | image en cours, attendre |
-| 12 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_12.mp4` | image en cours, attendre |
+| 11 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_11.mp4` | **à faire** |
+| 12 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_12.mp4` | **à faire** |
 | 13 | cette fois, elle ne l'ouvre pas | `images/close.jpg` | 8 s | `videos/plan_13.mp4` | image en cours, attendre |
 | 14 | je vais demander au vrai veilleur | `images/close.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
 | 15 | aujourd'hui, il téléphone | `images/tel.jpg` | 6 s | `videos/plan_15.mp4` | image en cours, attendre |

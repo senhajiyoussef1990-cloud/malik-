@@ -15,8 +15,8 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 7 | j'en ai cent | `images/bureau.jpg` | 10 s | `videos/plan_07.mp4` | image en cours, attendre |
 | 8 | elle garde la bonne pour la fin | `images/carnet.jpg` | 8 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_09.mp4` | image en cours, attendre |
-| 10 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
-| 11 | la réponse du renard | `images/quiz2.jpg` | 6 s | `videos/plan_11.mp4` | image en cours, attendre |
+| 10 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_10.mp4` | **à faire** |
+| 11 | la réponse du renard | `images/quiz2.jpg` | 6 s | `videos/plan_11.mp4` | **à faire** |
 | 12 | au soixantième rendez-vous | `images/banc.jpg` | 10 s | `videos/plan_12.mp4` | image en cours, attendre |
 | 13 | vous jouez depuis longtemps ? | `images/banc.jpg` | 6 s | `videos/plan_13.mp4` | image en cours, attendre |
 | 14 | le carnet tient dans un téléphone | `images/tel.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |

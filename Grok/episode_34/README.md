@@ -17,8 +17,8 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 9 | elle donne un sou | `images/porte.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
 | 10 | il demande aussi la clé | `images/porte.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
 | 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | image en cours, attendre |
-| 12 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_12.mp4` | image en cours, attendre |
-| 13 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_13.mp4` | image en cours, attendre |
+| 12 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_12.mp4` | **à faire** |
+| 13 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_13.mp4` | **à faire** |
 | 14 | le même filou, avec une autre casquette | `images/garde.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
 | 15 | confiez-moi vos économies | `images/garde.jpg` | 6 s | `videos/plan_15.mp4` | image en cours, attendre |
 | 16 | aujourd'hui, la porte, c'est ton téléphone | `images/ecran.jpg` | 8 s | `videos/plan_16.mp4` | image en cours, attendre |

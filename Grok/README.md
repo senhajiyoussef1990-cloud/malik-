@@ -47,7 +47,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 ## Les personnages
 Les images de référence sont dans `references/` : le renard et le mouton, de face et de dos. Ils doivent toujours leur ressembler. Elles servent de modèle, elles ne sont pas à animer.
 
-Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet.
+Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet. On ne voit jamais sa queue, comme sur les images de référence.
 
 ## À vérifier avant de déposer une vidéo
 - mêmes personnages, mêmes vêtements et même décor que sur l'image ;
@@ -62,13 +62,13 @@ Si un point n'est pas bon, refaire la vidéo avant de la déposer.
 ## Épisodes, dans l'ordre
 | Ordre | Épisode | À faire maintenant | Vidéos reçues | Images en cours |
 |---|---|---|---|---|
-| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 16 | 6 | 0 |
-| 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 6 | 0 | 18 |
+| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 11 | 11 | 0 |
+| 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 8 | 0 | 16 |
 | 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 5 | 1 | 15 |
-| 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 2 | 0 | 20 |
+| 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 4 | 0 | 18 |
 | 5 | [Épisode 37 : « La salle de sport de janvier »](episode_37/README.md) | 8 | 1 | 12 |
-| 6 | [Épisode 38 : « Le faux conseiller bancaire »](episode_38/README.md) | 2 | 0 | 20 |
+| 6 | [Épisode 38 : « Le faux conseiller bancaire »](episode_38/README.md) | 4 | 0 | 18 |
 | 7 | [Épisode 40 : « La montre qui note ton sommeil »](episode_40/README.md) | 5 | 1 | 15 |
-| 8 | [Épisode 41 : « L'appli de rencontre »](episode_41/README.md) | 5 | 0 | 16 |
+| 8 | [Épisode 41 : « L'appli de rencontre »](episode_41/README.md) | 7 | 0 | 14 |
 
 La même liste, faite pour être lue par un programme, est dans `ordres.json`.

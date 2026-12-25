@@ -20,7 +20,7 @@ P = [ # numéro, image, durée, noir et blanc, titre, jeu
  (6, "g39_lettre", 6, 1, "la grand-mère reçoit une lettre", "The postman tips his cap politely. The grandmother opens her letter with joy, reads it, then her smile fades and she becomes worried." + NARR39("s03a")),
  (7, "g39_voleur", 6, 1, "le voleur écrit la fausse lettre", "The crook writes with his feather pen, stops, looks around suspiciously, then smiles slyly and goes on writing. The candle flame moves softly." + NARR39("s04a")),
  (8, "g39_bourse", 10, 1, "la grand-mère donne l'argent au facteur", "First the worried grandmother says in French: \"Mon pauvre petit ! Vite, facteur, portez-lui cet argent !\" and puts the purse in the postman's hand. Then the postman, puzzled, scratches his head and answers in French: \"Bien, madame ! Mais… lequel de vos petits-fils ?\" Each mouth moves clearly only with its own words."),
- (9, "g39_doute", 6, 1, "la lettre n'a pas de prénom", "The grandmother slowly moves the magnifying glass down along the letter, reaches the bottom, finds nothing, opens her eyes wide and slowly shakes her head, very worried." + NARR39("s07a")),
+ (9, "g39_doute", 6, 1, "la lettre n'a pas de prénom", "The grandmother slides the magnifying glass slowly along the letter, close to the table, finds nothing, looks up with wide eyes and slowly shakes her head, very worried. The magnifying glass always stays in her hand, never on her face." + NARR39("s07a")),
  (10, "g39_duo2", 8, 0, "et le vrai petit-fils ?", "First the seated sheep asks in French, worried: \"Mais… et le vrai petit-fils ?\" Then the standing fox answers in French, calm: \"Il n'a jamais déménagé. Il vient tous les dimanches.\" Each mouth moves clearly only with its own words. The sheep's ears drop."),
  (11, "g39_quiz", 6, 0, "la question du renard", "The fox looks at the viewer and asks in French, teasing: \"À ton avis : pourquoi le message ne donne pas de prénom ?\" His mouth moves clearly with the words. He slowly moves his raised finger, raises one eyebrow and waits for the answer."),
  (12, "g39_quiz", 8, 0, "la réponse du renard", "The fox looks at the viewer and explains in French: \"Réponse B. Tu demandes : c'est toi, Paul ? Et le voleur n'a plus qu'à répondre oui.\" His mouth moves clearly with the words. He nods, opens his raised hand, then lowers it slowly."),
@@ -65,7 +65,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 ## Les personnages
 Les images de référence sont dans `references/` : le renard et le mouton, de face et de dos. Ils doivent toujours leur ressembler. Elles servent de modèle, elles ne sont pas à animer.
 
-Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet.
+Le renard n'a jamais de montre au poignet, seulement la chaîne dorée de son gilet. On ne voit jamais sa queue, comme sur les images de référence.
 
 ## À vérifier avant de déposer une vidéo
 - mêmes personnages, mêmes vêtements et même décor que sur l'image ;
@@ -87,7 +87,7 @@ La même liste, faite pour être lue par un programme, est dans `ordres.json`.
 os.makedirs(SOR + "/references", exist_ok=True)
 for q in ("renard_face", "renard_dos", "mouton_face", "mouton_dos"): cv2.imwrite(f"{SOR}/references/{q}.jpg", cv2.imread(f"{os.path.dirname(ICI)}/anim_code/ref/{q}.png"), [cv2.IMWRITE_JPEG_QUALITY, 94])
 # vidéos reçues mais à refaire : (épisode, plan) : (empreinte de la vidéo refusée, raison). Une nouvelle vidéo a une autre empreinte, elle est donc acceptée d'office.
-REFAIRE = {}      # (39, 2) réglé ici avec meme_voix.py
+REFAIRE = {(39, 9): ("52e64e42a2", "nouvelle image de départ, sans le cercle de loupe sur le visage ; bien prononcer « prénom »")}      # (39, 2) réglé ici avec meme_voix.py
 def etat(ep, i, f, ok):
     if not os.path.exists(f): return "**à faire**" if ok else "image en cours, attendre"
     e, pq = REFAIRE.get((ep, i), ("", "")); return f"**à refaire** : {pq}" if e and hashlib.md5(open(f, "rb").read()).hexdigest()[:10] == e else "vidéo reçue"

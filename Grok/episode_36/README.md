@@ -16,8 +16,8 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 8 | elle en prend trois | `images/vente.jpg` | 6 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | elle est ravie | `images/ravie.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
 | 10 | le mouton comprend | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | **à faire** |
-| 11 | la question du renard | `images/quiz2.jpg` | 8 s | `videos/plan_11.mp4` | image en cours, attendre |
-| 12 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_12.mp4` | image en cours, attendre |
+| 11 | la question du renard | `images/quiz2.jpg` | 8 s | `videos/plan_11.mp4` | **à faire** |
+| 12 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_12.mp4` | **à faire** |
 | 13 | tout le monde achète trois fromages | `images/file.jpg` | 6 s | `videos/plan_13.mp4` | image en cours, attendre |
 | 14 | maintenant, cinq fromages | `images/panneau.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
 | 15 | la petite barre | `images/barre.jpg` | 8 s | `videos/plan_15.mp4` | image en cours, attendre |
