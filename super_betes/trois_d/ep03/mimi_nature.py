@@ -245,8 +245,10 @@ def fond_fixe():   # toile lointaine : chaque rayon lit le fond au point où il 
     cb = N('ShaderNodeCombineXYZ'); L(u, cb.inputs[0]); L(v, cb.inputs[1]); ti = N('ShaderNodeTexImage'); ti.image = im; ti.extension = 'EXTEND'; L(cb.outputs[0], ti.inputs[0]); em = N('ShaderNodeEmission'); L(ti.outputs[0], em.inputs[0]); ou = N('ShaderNodeOutputMaterial'); L(em.outputs[0], ou.inputs[0])
     P = [C + Z * D + X * a * w + Y * b * w for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))]; me = bpy.data.meshes.new('toile'); me.from_pydata([tuple(p_) for p_ in P], [], [(0, 1, 2, 3)]); me.materials.append(m); o = bpy.data.objects.new('toile', me); col.objects.link(o); studio.co.data.clip_end = 1000
     for a in ('diffuse', 'glossy', 'transmission', 'volume_scatter', 'shadow'): setattr(o, 'visible_' + a, False)
-    for o in LOIN: o.visible_camera = False
+    for o in LOIN: o.visible_camera = 'BANDE' in os.environ and o.type == 'MESH' and o.data.name.startswith('grande')
 if MODE == 'animal' and os.path.exists(FOND) and 'PLEIN' not in os.environ: fond_fixe()
+if 'BANDE' in os.environ:   # retouche d'une bande fixe de l'image (x0,x1,y0,y1 en pixels, y vers le bas), grandes feuilles comprises
+    FOND = os.environ['FOND']; fond_fixe(); b_ = list(map(int, os.environ['BANDE'].split(','))); r_ = sc.render; r_.use_border = r_.use_crop_to_border = True; r_.border_min_x, r_.border_max_x, r_.border_min_y, r_.border_max_y = b_[0] / studio.LX, b_[1] / studio.LX, 1 - b_[3] / studio.LY, 1 - b_[2] / studio.LY
 rendu(pose, ACTEURS, marge=float(os.environ.get('MARGE', .12)))
 if MODE == 'decor' and LOIN:
     PR = set(LOIN)
