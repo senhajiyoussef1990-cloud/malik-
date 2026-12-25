@@ -61,7 +61,10 @@ def mairie():
         c=p.mix(p.math('MULTIPLY',p.etale(p.bruit(r,.8,5),.35,.7),.35),b.outputs['Color'],tuple(M.srgb(c1)*.6));p.bsdf(Base_Color=c,Roughness=.9,Normal=p.bosse(p.math('SUBTRACT',1.,b.outputs['Fac']),.5,.01,p.bosse(p.bruit(r,60,4),.2,.004)));return p.m
     br=briques('brique','#a5533a','#8c4330','#cdbfa8');p=M.N('pierre');r=p.n('TexCoord',{},'Object');c=M.srgb('#ded1b6');p.bsdf(Base_Color=p.mix(p.etale(p.bruit(r,3,5),.3,.7),tuple(c*.82),tuple(c*1.03)),Roughness=.8,Normal=p.bosse(p.bruit(r,40,5),.25,.006));pi=p.m
     ar=briques('ardoise','#4d5966','#3c4754','#2b333d',1.35);bl=M.simple('chassis','#f1ece0',.4);v=M.N('vitre');rr=v.n('TexCoord',{},'Object');v.bsdf(Base_Color=v.mix(v.etale(v.bruit(rr,1.3,3),.35,.65),'#31485a','#8fb4cc'),Roughness=.06,Metallic=.35);vi=v.m;po=bois('porte','#5b3420','#3c2113',(1,1,.05),18,.4);lt=M.simple('dore','#d3a53c',.25,Metallic=1.)
-    def boite(x0,x1,y0,y1,z0,z1,m,a=.01):return pave(((x0+x1)/2,(y0+y1)/2,(z0+z1)/2),(x1-x0,y1-y0,z1-z0),m,a,2)
+    nb=[0]
+    def boite(x0,x1,y0,y1,z0,z1,m,a=.01):
+        # façades jamais exactement dans le même plan (sinon carrés noirs)
+        nb[0]+=1;y0-=(nb[0]%17)*.0011;return pave(((x0+x1)/2,(y0+y1)/2,(z0+z1)/2),(x1-x0,y1-y0,z1-z0),m,a,2)
     # corps du bâtiment
     boite(-4.6,4.6,0,5,.45,6.6,br);boite(-4.75,4.75,-.12,5.1,0,.5,pi,.03)
     for z in(3.45,6.55):boite(-4.72,4.72,-.10,5.1,z,z+.20,pi,.03)
@@ -76,8 +79,8 @@ def mairie():
         for a in(0,h*.62,h-.07):boite(x-w/2,x+w/2,y-.05,y+.1,z+a,z+a+.07,bl,.008)
         for a in(-w/2-.14,w/2):boite(x+a,x+a+.14,y-.06,y+.1,z,z+h,pi,.015)
         if arc:
-            for i in range(9):a=math.pi*(i+.5)/9;o=pave((x+(w/2+.07)*math.cos(a),y+.02,z+h+(.32)*math.sin(a)),(.17,.16,.20),pi if i!=4 else pi,.015,2,(0,math.pi/2-a,0))
-            boite(x-w/2,x+w/2,y+.0,y+.1,z+h,z+h+.24,br,.002)
+            for i in range(9):a=math.pi*(i+.5)/9;o=pave((x+(w/2+.07)*math.cos(a),y+.004-.004*(i%2),z+h+(.32)*math.sin(a)),(.17,.16,.20),pi if i!=4 else pi,.015,2,(0,math.pi/2-a,0))
+            boite(x-w/2,x+w/2,y-.022,y+.1,z+h,z+h+.27,br,.002)
         else:boite(x-w/2-.14,x+w/2+.14,y-.07,y+.1,z+h,z+h+.18,pi,.02)
     for x in(-3.75,-2.45,2.45,3.75):fen(x,1.15);fen(x,4.15,h=1.7)
     # avant-corps central et tour-horloge
