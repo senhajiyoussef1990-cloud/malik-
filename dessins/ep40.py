@@ -106,7 +106,7 @@ def p_douze(t):
     c = C["douze"]; q = "s05a"; no = mot(q, "Quatre") - .15; im, m, z = NUIT(1.24, 462, 890, t, c, C["faible"] - c, .04); insp(im, m, z, t, c, [(c, "hanche")], [(c, "doigt"), (T[q] + 1.2, "ouvre"), (no, "haut")], k=q, amp=1.2, g=23); boul(im, m, z, t, c, [(c, "basrobe")], [(c, "bas")], x=800, muet="o", g=24); pop(im, X.fiche_note("4 / 10", 460), t, no, 720, 330, 4 + TOUR(t)); return im
 def p_faible(t):
     """« Quatre sur dix ? Oh là là… je me sens toute faible ! »"""
-    c = C["faible"]; q = "s06a"; fa = mot(q, "faible") - .5; im, m, z = NUIT(1.24, 625, 890, t, c, C["peur"] - c, .04); insp(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre")], x=280, muet="ferme", g=25); boul(im, m, z, t, c, [(c, "ouvre"), (fa, "basrobe")], [(c, "haut"), (fa, "salut")], k=q, amp=1.5, g=26, base=0 if t < fa else 5); return im
+    c = C["faible"]; q = "s06a"; fa = mot(q, "faible") - .5; im, m, z = NUIT(1.24, 625, 890, t, c, C["peur"] - c, .04); insp(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=255, muet="ferme", g=25); boul(im, m, z, t, c, [(c, "ouvre"), (fa, "basrobe")], [(c, "haut"), (fa, "salut")], k=q, amp=1.5, g=26, base=0 if t < fa else 5); return im
 def p_peur(t):
     """« elle ne chante plus. Et la nuit suivante, elle a si peur de sa note… qu'elle ne dort pas. »"""
     c = C["peur"]; q = "s07a"; nu = mot(q, "nuit") - .4
