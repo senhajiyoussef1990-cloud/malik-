@@ -237,6 +237,9 @@ def dos_tele(im, v, z, t, c, kR=None, kM=None, g=40, inverse=False, echelle=1.):
 
 # --------------------------------------------------------------- personnages de la fable : même jeu automatique pour tous
 FD.update({"tend": ((32, 118, -12, 104, -12), "paume", True), "doigt": ((20, 118, -34, 104, -36), "doigt", False)}); FG.update({"hanche": ((116, 118, 37, 96, 31), "paume", False), "salut": ((252, 118, -66, 92, -56), "paume", False), "leve": ((152, 118, 238, 101, 236), "paume", False)})
+# poing fermé : frapper à une porte (deux temps), tenir une anse ou une poignée bras baissé ou bras levé
+FD.update({"frappe": (FD["tend"][0], "poing", False), "frappe2": (FD["haut"][0], "poing", False), "tient": (FD["bas"][0], "poing", False), "lampe": ((58, 118, -16, 98, -10), "poing", False)})
+FG.update({"frappe": (FG["tend"][0], "poing", True), "frappe2": (FG["haut"][0], "poing", True), "tient": (FG["bas"][0], "poing", True), "lampe": ((122, 118, 196, 98, 190), "poing", True)})
 EP_NB = {"vendeur": ((338, 438), (532, 440)), "cliente": ((338, 462), (478, 458))}      # épaules (à gauche, à droite de l'image)
 def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.95, muet="base", amp=1., base=0., g=50, fin=None, sens=1, yeux="base", extra=None, corp=None, devant=None, long=1.):
     """personnage dessiné sans bras (dessins nb_<n>_corps, nb_<n>_tete_*) ; gauche / droite : [(instant, pose de FG / FD)] ; sens=-1 : retourné en entier"""

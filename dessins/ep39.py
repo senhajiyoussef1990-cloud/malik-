@@ -120,11 +120,11 @@ def p_partie(t):
     return im
 def p_porte(t):
     """« une autre lettre arrive. Cette fois, la grand-mère va frapper à l'ancienne porte. »"""
-    c = C["porte"]; q = "s11a"; fr = mot(q, "frapper") - .3; im, m, z = RUE(1.04, 545, 950, t, SECONDE, 6.); n = max(1, int((fin_de(q) + .3 - fr) / .17)); mamie(im, m, z, t, c, [(c, "bas")], [(c, "tend")] + [(fr + .17 * i, ("haut", "tend")[i % 2]) for i in range(n)], x=270, g=31, muet="ferme", amp=1.2)
+    c = C["porte"]; q = "s11a"; fr = mot(q, "frapper") - .3; im, m, z = RUE(1.04, 545, 950, t, SECONDE, 6.); n = max(1, int((fin_de(q) + .3 - fr) / .17)); mamie(im, m, z, t, c, [(c, "bas")], [(c, "tend")] + [(fr + .17 * i, ("frappe2", "frappe")[i % 2]) for i in range(n)], x=270, g=31, muet="ferme", amp=1.2)
     if t < fr: HB.tourne(im, objet_nb("nb_lettre", 260), *m(560, 1240), z, 4 + TOUR(t, 2))
     for i in range(5):
         u = (t - fr - .1 - .3 * i) / .55
-        if 0 < u < 1: HB.tourne(im, HB.texte("TOC !", 120, (250, 250, 250), 11), 600 + 150 * (h01(7, i) - .5), 760 - 110 * u, r(min(1, u * 3)), 24 * (h01(9, i) - .5), 1 - ss(seg(u, .6, 1)))
+        if 0 < u < 1: HB.tourne(im, HB.texte("TOC !", 120, (250, 250, 250), 11), 640 + (-62, 62)[i % 2] + 30 * (h01(7, i) - .5), 760 - 110 * u + (-95, 95)[i % 2], r(min(1, u * 3)), 24 * (h01(9, i) - .5), 1 - ss(seg(u, .6, 1)))
     return im
 def p_surprise(t):
     """« Grand-mère ! Quelle bonne surprise ! »"""
