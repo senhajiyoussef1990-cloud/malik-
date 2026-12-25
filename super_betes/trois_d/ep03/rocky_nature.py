@@ -108,6 +108,9 @@ for i in range(9 if LEG else 26):   # patates de corail et rochers encroûtés
     q = 6.5 + 17 * rq.random(); w = ((i % 9) / 8 - .5 + .07 * rq.normal()) * (8 + q * 1.0); p = C0 + dc * q + la * w; k = .7 + 1.5 * rq.random(); W, FF = sphere_q(70, 90); W = W * (1 + .28 * bruit(W, 1.7, i) + .10 * bruit(W, 5, i))[:, None] * k * A3(1.2, 1, .95) + V3(p[0], p[1], zs(p[0], p[1]) + .1 * k); n = len(W); c = mx(T1((.10, .075, .060), n), T1((.24, .17, .12), n), .5 + .5 * bruit(W, 2.2, 2)); c = mx(c, T1([(.34, .10, .16), (.42, .22, .06), (.20, .24, .10)][i % 3], n), .8 * lisse(.0, .4, bruit(W, 1.1, 30 + i))); peau('patate', W, FF, c, None, M_RC)
     for j in range(5): a = 6.28 * rq.random(); r_ = .75 * k * rq.random(); inst(CB[rq.integers(4)], (p[0] + r_ * math.cos(a), p[1] + r_ * math.sin(a), zs(p[0], p[1]) + .75 * k * (1.1 - (r_ / k) ** 2)), (.3 * rq.normal(), .3 * rq.normal(), 6.28 * rq.random()), .55 + .6 * rq.random())
 for i in range(9): q = 3.6 + 3.5 * rq.random(); w = (-1) ** i * (2.2 + 2.6 * rq.random()); p = C0 + dc * q + la * w; inst(CB[i % 4], (p[0], p[1], zs(p[0], p[1])), (.1, .1, 6.28 * rq.random()), .45 + .5 * rq.random())
+if PLAN == 'r_crabe':   # aucun rameau de corail sur le passage de Rocky
+    for o in bpy.data.objects:
+        if o.type == 'MESH' and 'acropore' in (o.name + o.data.name) and math.hypot(o.location[0] + .55, o.location[1] - 3.6) < 2.2: x_, y_ = o.location[0] - 1.15, o.location[1] + 1.2; o.location = (x_, y_, zs(x_, y_))
 M_EV = m_vegetal('eventail', .6, .3); FR = [fronde(M_EV, rq, [(.42, .12, .22), (.52, .22, .08), (.34, .12, .34)], 34, 1., .34, .10) for _ in range(3)]
 for i in range(16): q = 6 + 9 * rq.random(); p = C0 + dc * q + la * (rq.random() - .5) * (6 + q); inst(FR[i % 3], (p[0], p[1], zs(p[0], p[1]) + .1), (1.35 + .15 * rq.normal(), .2 * rq.normal(), 6.28 * rq.random()), (1.4 + 1.6 * rq.random()) * .5)
 class Banc:   # petits poissons du récif, au loin
