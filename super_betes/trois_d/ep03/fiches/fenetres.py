@@ -53,6 +53,6 @@ def dessine(x, t):
 def pose_fenetre(im, x, t):   # la fenêtre s'ouvre et se referme
     dur = x[1] - x[0]; k = lis(0, .35, t) * (1 - lis(dur - .35, dur, t))
     if k <= 0.02: return
-    m = dessine(x, t); s = .8 + .2 * k
-    if s < .995: q = Image.fromarray(m.astype(np.uint8), 'RGBA').resize((int(W * s), int(H * s)), Image.BILINEAR); m = np.asarray(q).astype(np.float32)
-    h, w = m.shape[:2]; X = int(x[2] + (W - w) / 2); Y = int(x[3] + (H - h) / 2); a = m[..., 3:] / 255 * k; z = im[Y:Y + h, X:X + w]; z[:] = z * (1 - a) + m[..., :3] * a
+    m = dessine(x, t); e = x[8] if len(x) > 8 else 1; s = (.8 + .2 * k) * e   # 9e valeur, facultative : taille
+    if s < .995: q = Image.fromarray(m.astype(np.uint8), 'RGBA').resize((int(W * s), int(H * s)), Image.LANCZOS); m = np.asarray(q).astype(np.float32)
+    h, w = m.shape[:2]; X = int(x[2] + (W * e - w) / 2); Y = int(x[3] + (H * e - h) / 2); a = m[..., 3:] / 255 * k; z = im[Y:Y + h, X:X + w]; z[:] = z * (1 - a) + m[..., :3] * a
