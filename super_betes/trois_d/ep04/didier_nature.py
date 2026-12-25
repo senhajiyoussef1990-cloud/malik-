@@ -276,6 +276,8 @@ if PLAN == 'd_grenouille': from grenouille import *; F_['gr'] = Grenouille(); F_
 if PLAN in ('d_nage', 'd_plonge', 'd_hutte', 'd_canards'): Repere()
 if PLAN == 'd_grenouille': Repere(-1.02, 1.02, -1.02, .35)
 if PLAN == 'd_fuite': Repere(-.62, .72, -1.02, .55)
+if PLAN == 'd_entree': Repere(-1.02, .45, -1.02, .3)
+if PLAN == 'd_sous': Repere(-1.02, 1.02, -1.02, .3)
 ACTEURS = [o for o in bpy.data.objects if o.name not in AVANT]
 if PLAN == 'd_grenouille':   # tronc échoué où elle est posée
     BU_ = tronc_([(-6, 1.6, -.22), (-1.6, .30, .02), (1.6, .10, .04), (6, .9, -.30)], .24, .20, M_EC2 if 0 else M_EC, 90, 26, .10); n = 9000; x = (rq.random(n) - .5) * 5; y = .20 + .16 * rq.normal(size=n); herbes(x, y, np.full(n, .17), .03 + .06 * rq.random(n), [(.06, .13, .025), (.10, .18, .035)], M_VG, rq, .007, .6, 'mousse')
