@@ -1,8 +1,8 @@
 """Enchaîne les clips de Grok d'un épisode sur nos voix. usage : /root/venvs/img/bin/python assemble_grok.py <épisode> <premier plan> <dernier plan> <sortie.mp4>
 Chaque mot dit dans le clip est calé sur le même mot de notre voix. Les plans muets (narrateur) sont étalés sur la durée de la voix."""
 import sys; ARGN = sys.argv[1:]
-import cv2, json, subprocess, difflib, re, unicodedata, os, numpy as np
-from multiprocessing import get_context
+import time, cv2, json, subprocess, difflib, re, unicodedata, os, numpy as np
+import pickle
 from moteur import *
 import grok_plans as GP
 EP, P0, P1, SOR = int(ARGN[0]), int(ARGN[1]), int(ARGN[2]), ARGN[3]; FPS = 60; DOS = GP.R_ + GP.DOS[EP]; GK = f"{GP.R_}Grok/episode_{EP}/videos"
@@ -56,10 +56,16 @@ def rend(p):
         if ST: ST.pose(o, q / FPS)
         w.stdin.write(o.clip(0, 255).astype(np.uint8).tobytes())
     w.stdin.close(); w.wait(); return o_
+if __name__ == "__main__" and len(ARGN) > 4:                                  # un seul plan, dans son propre programme (un partage de mémoire bloquait OpenCV)
+    rend(pickle.load(open(ARGN[4], "rb"))); sys.exit()
 if __name__ == "__main__":
     T, TOT = prepare()
     for p in T: p["s"], p["f0"] = temps(p)
-    with get_context("fork").Pool(3) as P: F = P.map(rend, T, chunksize=1)
+    F, J = [], []
+    for p in T:
+        while sum(j.poll() is None for j in J) >= 3: time.sleep(.3)
+        pickle.dump(p, open(f"{TMP}/p{p['n']:02d}.pkl", "wb")); J.append(subprocess.Popen([sys.executable, "assemble_grok.py", *ARGN[:4], f"{TMP}/p{p['n']:02d}.pkl"])); F.append(f"{TMP}/p{p['n']:02d}.mp4")
+    assert all(j.wait() == 0 for j in J), "un plan n'a pas été calculé"
     open(TMP + "/l.txt", "w").write("".join(f"file {f}\n" for f in F)); V = [(k, p["t"] + t) for p in T for k, t in p["L"]]; m = len(V)
     fc = ";".join(f"[{q + 1}:a]aresample=48000,adelay={int(t * 1000)}:all=1[v{q}]" for q, (_, t) in enumerate(V)) + ";" + "".join(f"[v{q}]" for q in range(m)) + f"amix=inputs={m}:normalize=0,apad,atrim=0:{TOT:.3f},loudnorm=I=-14:TP=-1.5:LRA=11[a]"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", TMP + "/l.txt", *sum([["-i", f"{DOS}/voix/{k}.mp3"] for k, _ in V], []), "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-t", f"{TOT:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", SOR], check=True); print("ok", SOR, round(TOT, 2), "s", [(p["n"], round(p["t"], 2)) for p in T])
