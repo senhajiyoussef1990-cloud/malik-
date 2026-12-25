@@ -34,6 +34,7 @@ def prepare():
         else: a, b, S = 0., min(fin, 3.4), []
         if n == TELE: a, b = .9, TV.T0
         if sortie: b = min(fin, b + .7)
+        if EP != 39 and r_ + 1 < len(N) and N[r_ + 1] == 90: b = min(fin, b + 1.)                              # le renard lève la télécommande
         if "fin" in ids: b = fin                                                                                # le clin d'œil du renard, en entier
         if "s09a" in ids: b = a + S[-1][1][-1][2] + .1 + 3.05                                                   # trois secondes pour réfléchir
         d = round((b - a) * FPS) / FPS; T.append(dict(n=n, t=t, a=a, d=d, S=S, f0=f0, entree=entree, sortie=sortie)); t += d
