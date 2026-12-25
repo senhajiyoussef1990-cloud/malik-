@@ -4,18 +4,18 @@ import sys, os, shutil, json, subprocess, time, glob, numpy as np, librosa, soun
 import grok_plans as GP; from mots_cales import net, jetons, cale
 EP = int(sys.argv[1]); DOS = GP.R_ + GP.DOS[EP]; SR = 24000; REFV = {"mouton": "mouton", "renard": "renard", "narr": "narrateur"}
 # mots mal dits par Grok : (épisode, plan) : [(réplique, premier mot, dernier mot)], repris de notre enregistrement puis mis à la voix de Grok
-MOTS = {(34, 3): [("s02a", "c'est|message", None)], (39, 9): [("s07a", "Sur|prénom", None)], (39, 1): [("s01a", "de|l'argent", None)], (39, 21): [("s18a", "en|commentaire", None)], (39, 11): [("s09a", "ne|prénom", None)]}
+MOTS = {(34, 9): [("s07a", "Tenez|rien", "34cliente")], (34, 10): [("s07b", "la|clé", "34filou"), ("s07b", "le|dossier", "34filou")], (34, 3): [("s02a", "c'est|message", None)], (39, 9): [("s07a", "Sur|prénom", None)], (39, 1): [("s01a", "de|l'argent", None)], (39, 21): [("s18a", "en|commentaire", None)], (39, 11): [("s09a", "ne|prénom", None)]}
 TX = {l["id"]: l for l in json.load(open(f"{DOS}/lignes.json"))}; TX["fin"] = dict(who="renard", text="Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"); MO = json.load(open(f"{DOS}/mots.json"))
 ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}; TMP = f"/tmp/claude-0/s/045238460676/scratchpad/vp{EP}"; os.makedirs(TMP, exist_ok=True); os.makedirs("voix_grok", exist_ok=True)
 clip = lambda n: f"{GP.R_}Grok/episode_{EP}/videos/plan_{n:02d}.mp4"; sortie = lambda n: f"voix_grok/{EP}_{n:02d}.wav"
 def lire(f, sr=SR): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).copy()
 def vieux(n): return os.path.exists(clip(n)) and (not os.path.exists(sortie(n)) or os.path.getmtime(sortie(n)) < os.path.getmtime(clip(n)))
-PL = [int(p) for p in sys.argv[2:]] or [n for n in sorted(ORD) if vieux(n)]; PL = [n for n in PL if ORD[n]["voix"] and any(TX[k]["who"] in REFV for k in ORD[n]["voix"])]; print("plans", PL)
+PL = [int(p) for p in sys.argv[2:]] or [n for n in sorted(ORD) if vieux(n)]; PL = [n for n in PL if ORD[n]["voix"] and (any(TX[k]["who"] in REFV for k in ORD[n]["voix"]) or (EP, n) in MOTS)]; print("plans", PL)
 J = [subprocess.Popen(["python3", "mots_grok.py", clip(n), f"{TMP}/{n:02d}.json"], env=dict(os.environ, HF_HUB_OFFLINE="1"), stdout=subprocess.DEVNULL) for n in PL[:3]]
 for n in PL[3:]: J.append(subprocess.Popen(["python3", "mots_grok.py", clip(n), f"{TMP}/{n:02d}.json"], env=dict(os.environ, HF_HUB_OFFLINE="1"), stdout=subprocess.DEVNULL)); J[-3].wait()
 [j.wait() for j in J]
 import torch; torch.set_num_threads(3); from chatterbox.models.s3gen import S3Gen; from chatterbox.models.s3tokenizer import S3_SR
-from meme_voix_ref import REF, son
+from meme_voix_ref import REF, son; REF |= {"34filou": [("34/videos/plan_07", .1, 3.05), ("34/videos/plan_10", 1.2, 1.9)], "34cliente": [("34/videos/plan_09", 0, 4.85)]}      # personnages d'un seul épisode : leur propre voix, pour réparer un mot
 M = S3Gen(); M.load_state_dict(torch.load(glob.glob("/root/.cache/huggingface/hub/models--ResembleAI--chatterbox/snapshots/*/s3gen.pt")[0], map_location="cpu", weights_only=True), strict=False); M.eval(); D = {}
 def timbre(y, q, dec=0., lent=1.):
     """même parole, timbre de référence du personnage"""
@@ -40,8 +40,8 @@ def un(n, dec, lent, f):
     for g, (q, a, b) in enumerate(G):
         i = 0 if g == 0 else int((G[g - 1][2] + a) / 2 * SR); j = L if g == len(G) - 1 else int((b + G[g + 1][1]) / 2 * SR)
         if q in REFV: m = timbre(y[i:j], REFV[q], dec, lent)[:j - i]; o = poser(o, m * min(1.6, max(.6, rms(y[i:j]) / rms(m))), i, j)
-    for k, mots, _ in MOTS.get((EP, n), []):
-        A, B = mots.split("|"); wd = W[k]; ia = max(q for q, (m, _) in enumerate(wd) if net(m).startswith(net(A))); ib = max(q for q, (m, _) in enumerate(wd) if net(m).startswith(net(B))); src = lire(f"{DOS}/voix/{k}.mp3"); v = timbre(src, REFV[TX[k]["who"]], dec, lent); mm = [x for x in MO[k]]; na, nb = mm[-len(wd) + ia][1], fin_de(v, mm[-len(wd) + ib][1], mm[-len(wd) + ib][2] + .12); ga, gb = wd[ia][1][0], fin_de(o, wd[ib][1][0], min(L / SR, wd[ib][1][1] + .3))
+    for k, mots, inv in MOTS.get((EP, n), []):
+        A, B = mots.split("|"); wd = W[k]; ia = max(q for q, (m, _) in enumerate(wd) if net(m).startswith(net(A))); ib = max(q for q, (m, _) in enumerate(wd) if net(m).startswith(net(B))); src = lire(f"{DOS}/voix/{k}.mp3"); v = timbre(src, inv or REFV[TX[k]["who"]], dec, lent); mm = [x for x in MO[k]]; na, nb = mm[-len(wd) + ia][1], fin_de(v, mm[-len(wd) + ib][1], mm[-len(wd) + ib][2] + .12); ga, gb = wd[ia][1][0], fin_de(o, wd[ib][1][0], min(L / SR, wd[ib][1][1] + .3))
         m = v[max(0, int((na - .02) * SR)):int((nb + .04) * SR)]; r = len(m) / SR / (gb - ga + .06); m = librosa.effects.time_stretch(m, rate=float(np.clip(r, .75, 1.3))); m = m * rms(o[int(ga * SR):int(gb * SR)]) / rms(m); o = poser(o, m, max(0, int((ga - .02) * SR)), int((gb + .08) * SR)); print("   mot repris :", mots, "étiré", round(r, 2))
     o = np.pad(o, (0, max(0, L - len(o))))[:L]; sf.write(f, o * min(1, .98 / abs(o).max()), SR); print(f"plan {n:2d}", [g[0] for g in G], f"texte {ok:.0%}", round(time.time() - t0), "s", flush=True)
 def notes(L):
