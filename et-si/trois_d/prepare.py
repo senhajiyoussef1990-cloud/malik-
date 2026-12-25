@@ -18,20 +18,31 @@ for k in an[0]:
     v=np.array([q[k] for q in an]);d=np.abs(np.diff(v)).max()*J.F;lim=700 if k[:3] in('mcp','ipp','ipd') else 420
     if d>lim:print('VITESSE',k,round(d))
 H=np.array(H);v=np.linalg.norm(np.diff(H,axis=0),axis=2)*J.F;ac=np.linalg.norm(np.diff(H,2,axis=0),axis=2)*J.F**2;print('vitesse max m/s',v.max(0).round(2),'accél max',ac.max(0).round(1))
+print('sauts par image',(np.linalg.norm(np.diff(H,3,axis=0),axis=2).max(1)*1000).round(1).tolist()[28:66])
 L={k:(round(min(q[k] for q in an)),round(max(q[k] for q in an))) for k in an[0] if k[0] in 'cpe'};print(L)
 if len(sys.argv)>1:sys.exit()
 sc.frame_set(2);sc.frame_set(1);bpy.context.view_layer.update()
 for q in cach:q.hide_viewport=q not in(a.p.o,a.h.o)
 o=a.h.o;post=[m for m in o.modifiers if m.name not in('os','tissu')]
 for m in post:m.show_viewport=False
-T=[]
+T=[];SK=[];mt=o.modifiers['tissu']
 for k in range(1,N+1):
     sc.frame_set(k)
     if k%40==0:print(k,round(time.time()-t0,1),flush=True)
     if k>J.N0:
         e=o.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;c=np.zeros(len(e.vertices)*3,np.float32);e.vertices.foreach_get('co',c);T.append(c.reshape(-1,3))
+
 T=np.array(T);w=np.linalg.norm(np.diff(T,2,axis=0),axis=2);print('tissu : secousse max mm',round(w.max()*1000,2),'moy',round(w.mean()*1000,3))
 
 from scipy.ndimage import gaussian_filter1d
 E_=np.array([e.vertices for e in o.data.edges]);l0=np.linalg.norm(a.h.v0[E_[:,0]]-a.h.v0[E_[:,1]],axis=1);l=np.linalg.norm(T[:,E_[:,0]]-T[:,E_[:,1]],axis=2)/l0;print('étirement tissu 1%-99%',np.percentile(l,[1,50,99]).round(2),'max',l.max().round(2))
-T=gaussian_filter1d(T,1.3,axis=0,mode='nearest').astype(np.float32);w=np.linalg.norm(np.diff(T,2,axis=0),axis=2);print('après lissage max mm',round(w.max()*1000,2),'moy',round(w.mean()*1000,3));np.save('tissu.npy',T);np.save('os.npy',np.array(OS,np.float32));np.save('tissu0.npy',a.h.v0);json.dump(P,open('jeu.json','w'));print('fini',round(time.time()-t0,1))
+mt.show_viewport=False
+for k in range(J.N0+1,N+1):
+    sc.frame_set(k);e=o.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;c=np.zeros(len(e.vertices)*3,np.float32);e.vertices.foreach_get('co',c);SK.append(c.reshape(-1,3))
+SK=np.array(SK);D=T-SK;n_=np.linalg.norm(D,axis=2);print('écart au vêtement de base mm : 50/99/max',(np.percentile(n_,[50,99,100])*1000).round(1),'images au-dessus de 30 mm',int((n_.max(1)>.03).sum()))
+D*=(np.tanh(n_/.03)*.03/(n_+1e-9))[...,None];D=gaussian_filter1d(D,1.6,axis=0,mode='nearest')
+# un sommet isolé ne peut pas partir seul : lissage léger entre voisins
+cn=np.bincount(E_.ravel(),minlength=D.shape[1])[:,None]+1e-9
+for i in range(len(D)):
+    q=D[i];m=np.zeros_like(q);np.add.at(m,E_[:,0],q[E_[:,1]]);np.add.at(m,E_[:,1],q[E_[:,0]]);D[i]=.6*q+.4*m/cn
+T=(SK+D).astype(np.float32);w=np.linalg.norm(np.diff(T,2,axis=0),axis=2);print('après lissage max mm',round(w.max()*1000,2),'moy',round(w.mean()*1000,3));np.save('tissu.npy',T);np.save('os.npy',np.array(OS,np.float32));np.save('tissu0.npy',a.h.v0);json.dump(P,open('jeu.json','w'));print('fini',round(time.time()-t0,1))

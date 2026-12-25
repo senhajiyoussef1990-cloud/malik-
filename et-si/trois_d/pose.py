@@ -52,7 +52,7 @@ class Pose:
             s.r.update({f'mcp{i+2}.{c}':a,f'ipp{i+2}.{c}':b,f'ipd{i+2}.{c}':d});tot=0
             s.glob(f'metacarpal{i+1}.{c}',RH)
             d0=(RH@((s.h[f'finger{i+2}-2.{c}']-s.h[f'finger{i+2}-1.{c}']))).normalized();a0=math.degrees(math.atan2(d0.dot(n),d0.dot(f)));lat0=math.degrees(math.atan2(d0.dot(k),d0.dot(f)))
-            ec=(1.5-i)*ecart*1.0-lat0*(1 if a>50 else .35);ax=(f.cross(n)).normalized()
+            ec=(1.5-i)*ecart*1.0-lat0*(.35+.65*min(1,max(0,(a-20)/50)));ax=(f.cross(n)).normalized()
             for j,q in enumerate((a-a0,b,d)):
                 h0=(RH@(s.h.get(f'finger{i+2}-{j+2}.{c}',s.A.data.bones[f'finger{i+2}-{j+1}.{c}'].tail_local)-s.h[f'finger{i+2}-{j+1}.{c}'])).normalized();tot+=q
                 s.glob(f'finger{i+2}-{j+1}.{c}',Matrix.Rotation(math.radians(tot),3,ax)@Matrix.Rotation(math.radians(ec)*(1 if k.dot(n.cross(f))<0 else -1)*-1,3,n)@RH)
@@ -77,9 +77,12 @@ def bras_repos(P,c,b=0.):
     x=1 if c=='L' else -1;P.bras(c,(x*.20+.008*b,.05-.022*b,-1),(x*.045+.01*b,-.20-.030*b,-1),(.01*b,-.22-.045*b,-1),(-x*1,.12,0));P.doigts(c,REPOS,2,P_REPOS)
 def debout(P,resp=0.):
     P.raz();P.torse(respire=resp);jambes(P);bras_repos(P,'L');bras_repos(P,'R');P.tete()
-def pouce_leve(P,c='L',monte=1.,resp=0.):
-    """bras droit de l'image : coude près du corps, avant-bras vers l'avant, pouce en l'air"""
-    x=1 if c=='L' else -1;e=monte*monte*(3-2*monte);m=lambda a,b:tuple(p+(q-p)*e for p,q in zip(a,b));a=math.radians(96*e)
-    u=m((x*.20,.05,-1),(x*.20,.10,-1));g0=Vector((x*.045,-.20,-1)).normalized();h=Vector((-x*.13,-.90,0)).normalized();b=math.radians(11+(112-11)*e);g=Vector((0,0,-1))*math.cos(b)+h*math.sin(b);g=g if e>0 else g0
-    f=(g+Vector((-x*.08*e,0,-.16*e))).normalized();pa=Vector((-x,.12,0)).lerp(Vector((-x*.96,-.18,.0)),e);P.bras(c,u,g,f,pa)
+def _geste_pouce(x,e):
+    u=Vector((x*.20,.05+.05*e,-1)).normalized();h=Vector((-x*.13,-.90,0)).normalized();b=math.radians(11+(112-11)*e);g=Vector((0,0,-1))*math.cos(b)+h*math.sin(b)
+    return u,g,(g+Vector((-x*.08*e,0,-.16*e))).normalized(),Vector((-x,.12,0)).lerp(Vector((-x*.96,-.18,.0)),e).normalized()
+def pouce_leve(P,c='L',monte=1.,bal=0.):
+    """coude près du corps, avant-bras vers l'avant, pouce en l'air ; part exactement de la pose de repos"""
+    x=1 if c=='L' else -1;e=monte;m=lambda a,b:tuple(p+(q-p)*e for p,q in zip(a,b))
+    R0=((x*.20+.008*bal,.05-.022*bal,-1),(x*.045+.01*bal,-.20-.030*bal,-1),(.01*bal,-.22-.045*bal,-1),(-x*1,.12,0))
+    V4=[(q+(Vector(r).normalized()-z)*(1-e)).normalized() for q,z,r in zip(_geste_pouce(x,e),_geste_pouce(x,0.),R0)];P.bras(c,*V4)
     P.doigts(c,[m(p,q) for p,q in zip(REPOS,POING)],2*(1-e),[m(p,q) for p,q in zip(P_REPOS,((.62,.40,.68),(.20,.16,.97),(-.02,.04,1.)))])

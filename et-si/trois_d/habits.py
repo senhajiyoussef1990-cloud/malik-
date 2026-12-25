@@ -55,10 +55,10 @@ def groupe(o,nom,w):
 def vatt(o,nom,v,typ='FLOAT_VECTOR'):
     if typ=='FLOAT_COLOR':a=o.data.color_attributes.new(nom,typ,'POINT');a.data.foreach_set('color',np.c_[v,np.ones(len(v))].astype(np.float32).ravel())
     else:a=o.data.attributes.new(nom,typ,'POINT');a.data.foreach_set('vector',v.astype(np.float32).ravel())
-def simule(o,arm,pin,retr=None,qual=8,masse=.32,raide=18,flex=.35,grandir=(0,0)):
+def simule(o,arm,pin,retr=None,qual=6,masse=.32,raide=18,flex=.35,grandir=(0,0)):
     a=o.modifiers.new('os','ARMATURE');a.object=arm;m=o.modifiers.new('tissu','CLOTH');s=m.settings;s.quality=qual;s.mass=masse;s.tension_stiffness=raide;s.compression_stiffness=raide;s.shear_stiffness=raide*.45;s.bending_stiffness=flex;s.tension_damping=8;s.compression_damping=8;s.air_damping=2.;s.vertex_group_mass=pin;s.pin_stiffness=1.
     if retr:s.vertex_group_shrink=retr;s.shrink_min,s.shrink_max=grandir
-    c=m.collision_settings;c.use_collision=True;c.distance_min=.006;c.use_self_collision=False;c.self_distance_min=.004;c.collision_quality=3;return m
+    c=m.collision_settings;c.use_collision=True;c.distance_min=.006;c.use_self_collision=False;c.self_distance_min=.004;c.collision_quality=2;return m
 def coupe_plan(o,co,no,cond=None):
     """coupe nette du tissu : enlève ce qui dépasse du côté de la normale"""
     b=bmesh.new();b.from_mesh(o.data);f=[q for q in b.faces if cond is None or cond(q.calc_center_median())];e={x for q in f for x in q.edges};v={x for q in f for x in q.verts}
@@ -92,7 +92,7 @@ class Sweat:
         av=np.array([0,s.cou['y']-s.cou['ry'],nk[2]-.034]);ar=np.array([0,s.cou['y']+s.cou['ry'],nk[2]+.026]);q=ar-av;no=np.array([0,-q[2],q[1]]);coupe_plan(o,tuple(av),tuple(no/np.linalg.norm(no)),lambda c:abs(c[0])<.12 and c[2]>nk[2]-.12)
         v=coords(o);xv=np.abs(v[:,0]);Qv=np.c_[xv,v[:,1:]];br=xv>sh[0]+.03;tv=np.where(br,(Qv-wr)@d,-9.);s.v0=v
         dn=((v-av)@(no/np.linalg.norm(no)));pin=np.zeros(len(v));enc=(xv<.13)&(v[:,2]>nk[2]-.10);pin[enc]=np.clip((.040+dn[enc])/.03,0,1)*.95;pin[tv>-.035]=.93;pin=np.maximum(pin,np.where(~br&(v[:,2]<s.bas+.045),.45,0.))
-        ep_=np.exp(-((xv-sh[0]-.01)/.075)**2-((v[:,2]-sh[2]-.02)/.075)**2);pin=np.maximum(pin,.05+.50*ep_);lon=np.where(br,np.interp(tv,[-.55,-.4,-.08,-.04],[.15,1.,1.,0.]),np.interp(v[:,2],[s.bas+.04,s.bas+.10,s.bas+.3,nk[2]-.15],[0,1.,.6,.1]));s.m=simule(o,p.A,groupe(o,'pin',pin),groupe(o,'grandir',lon),grandir=(0.,-k.get('plis',.11)),flex=k.get('flex',2.5),masse=k.get('masse',.35))
+        ep_=np.exp(-((xv-sh[0]-.01)/.075)**2-((v[:,2]-sh[2]-.02)/.075)**2);cd_=np.exp(-(np.linalg.norm(Qv-el,axis=1)/.07)**2);pin=np.maximum(pin,np.where(br,.22,.08)+.45*ep_+.25*cd_*br);pin=np.clip(pin,0,.95);lon=np.where(br,np.interp(tv,[-.55,-.4,-.08,-.04],[.15,1.,1.,0.]),np.interp(v[:,2],[s.bas+.04,s.bas+.10,s.bas+.3,nk[2]-.15],[0,1.,.6,.1]));s.m=simule(o,p.A,groupe(o,'pin',pin),groupe(o,'grandir',lon),grandir=(0.,-k.get('plis',.11)),flex=k.get('flex',2.5),masse=k.get('masse',.35))
         cot=np.maximum(np.clip((tv+.055)/.003,0,1),np.where(br,0,np.clip((s.bas+.055-v[:,2])/.003,0,1)));u1=np.cross(d,[0,1,0]);u1/=np.linalg.norm(u1);u2=np.cross(d,u1);an=np.where(br,np.arctan2((Qv-wr)@u2,(Qv-wr)@u1),np.arctan2(v[:,1]-.01,v[:,0]))/(2*np.pi)*np.where(br,.5,1.)+.5;s.br=br;s.tv=tv
         lig=lambda a,w=.0024:np.exp(-(a/w)**2);cou_=np.where(br,lig(tv+.057),lig(v[:,2]-s.bas-.057));vatt(o,'repos',v);vatt(o,'bord',np.stack([cot,cou_,an],1),'FLOAT_COLOR')
         s.mat=mat or tissu('sweat',col);o.data.materials.append(s.mat);po_=np.exp(-(((xv-.095)/.055)**2+((v[:,2]-(nk[2]-.20))/.055)**2)**2)*(v[:,1]<s.cou['y']);finition(o,p,.0032,doux=groupe(o,'poitrine',np.where(po_>.02,po_,0)));s.cache=(z>s.bas+.03)&~((x>sh[0]+.02)&(t>-.03))&~((x<.10)&(z>nk[2]-.045));s.k=k

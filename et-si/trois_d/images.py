@@ -6,7 +6,7 @@ out=sys.argv[1];deb,fin,pas=map(int,sys.argv[2:5]);ech=float(sys.argv[5]);spp=in
 sc=A.rendu(int(1080*ech/2)*2,int(1920*ech/2)*2,spp,.04);sc.render.threads_mode='FIXED';sc.render.threads=int(os.environ.get('TH','2'));sc.view_settings.exposure=.3
 Z=1.655 if 'Z' not in os.environ else float(os.environ['Z'])
 decor.salon();decor.lumieres(Z)
-q=A.camera((.10,-2.42,Z-.20),(.035,0,Z-.265),84);d=q.data.dof;d.use_dof=True;d.aperture_fstop=1.6;d.focus_distance=2.33
+q=A.camera((.08,-2.42,Z-.20),(.012,0,Z-.275),77);d=q.data.dof;d.use_dof=True;d.aperture_fstop=2.2;d.focus_distance=2.33
 if fond:sc.render.filepath=out;bpy.ops.render.render(write_still=True);print('fond',time.time()-t0);sys.exit()
 P=json.load(open('jeu.json'));OS=np.load('os.npy');T=np.load('tissu.npy',mmap_mode='r');a=A.Acteur('MALIK');print('Z yeux',a.p.cg[2])
 o=a.h.o;assert np.abs(np.load('tissu0.npy')-a.h.v0).max()<1e-5,'tissu renuméroté'

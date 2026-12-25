@@ -32,7 +32,7 @@ def bouche(ep,wavn,ncap,T0,T1):
     return n,R,en[::S][:n],caps
 def cloche(u,c,d):return math.exp(-((u-c)/d)**2)
 def rampe(u,a,b):t=min(1,max(0,(u-a)/(b-a)));return t*t*t*(t*(6*t-15)+10)
-def partition(n,K,E,geste=(1.55,2.45)):
+def partition(n,K,E,geste=(1.45,2.60)):
     """tout ce que fait le personnage, image par image"""
     P=[];blk=[.62,2.35,4.45]
     acc=lisse(E,3.5)
@@ -48,5 +48,5 @@ def partition(n,K,E,geste=(1.55,2.45)):
 def poser(P,q):
     import pose
     P.raz();P.torse(penche=q['pt'],tourne=q['torse'],respire=q['resp']);pose.jambes(P);pose.bras_repos(P,'R',q['bal'])
-    pose.pouce_leve(P,'L',q['g']) if q['g']>0 else pose.bras_repos(P,'L',-q['bal']*.7)
+    pose.pouce_leve(P,'L',q['g'],-q['bal']*.7) if q['g']>0 else pose.bras_repos(P,'L',-q['bal']*.7)
     P.tete(q['tour'],q['pen'],q['hoche'])

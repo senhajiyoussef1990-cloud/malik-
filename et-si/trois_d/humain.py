@@ -54,16 +54,26 @@ def creer(nom,macros,details,garder=('body','helper-l-eye','helper-r-eye','helpe
     for _ in range(500):
         a=np.zeros_like(V);np.add.at(a,E[:,0],V[E[:,1]]);np.add.at(a,E[:,1],V[E[:,0]]);V=np.where(mk,.5*V+.5*a/nb,V)
     # pointes de la poitrine : remplacées par la surface moyenne autour (sinon elles marquent le tissu)
-    cn=V[8452].copy()
-    for sx in(1,-1):
-        q=np.array([sx*cn[0],cn[1]]);b_=np.arange(len(V))<13380;dd=np.hypot(V[:,0]-q[0],V[:,1]-q[1]);z_=b_&(V[:,2]>.35)&(dd<.75);an_=z_&(dd>.30);X=lambda m:np.c_[np.ones(m.sum()),V[m,0]-q[0],V[m,1]-q[1],(V[m,0]-q[0])**2,(V[m,1]-q[1])**2,(V[m,0]-q[0])*(V[m,1]-q[1])];kk=np.linalg.lstsq(X(an_),V[an_,2],rcond=None)[0];w_=np.clip((.55-dd[z_])/.22,0,1);w_=w_*w_*(3-2*w_);V[z_,2]=V[z_,2]*(1-w_)+(X(z_)@kk)*w_
+    cn=V[8452].copy();H_=V[:13380,1].max();cd=np.where((np.arange(len(V))<13380)&(np.abs(V[:,0])<.12)&(V[:,2]>.2)&(V[:,1]>.52*H_)&(V[:,1]<.66*H_))[0];nb_=[(np.abs(V[cd,1]-V[j,1])<.12).sum() for j in cd];nv=V[cd[int(np.argmax(nb_))]].copy()
+    for q in(np.array([cn[0],cn[1]]),np.array([-cn[0],cn[1]]),np.array([0.,nv[1]])):
+        q=np.array(q);b_=np.arange(len(V))<13380;dd=np.hypot(V[:,0]-q[0],V[:,1]-q[1]);z_=b_&(V[:,2]>.15)&(dd<.75);an_=z_&(dd>.30);X=lambda m:np.c_[np.ones(m.sum()),V[m,0]-q[0],V[m,1]-q[1],(V[m,0]-q[0])**2,(V[m,1]-q[1])**2,(V[m,0]-q[0])*(V[m,1]-q[1])];kk=np.linalg.lstsq(X(an_),V[an_,2],rcond=None)[0];w_=np.clip((.55-dd[z_])/.22,0,1);w_=w_*w_*(3-2*w_);V[z_,2]=V[z_,2]*(1-w_)+(X(z_)@kk)*w_
     co=bl(V);me=bpy.data.meshes.new(nom);idx=[k for k,g in enumerate(G) if g in garder]
     fs=[[c[0]-1 for c in F[k]] for k in idx];me.from_pydata(co.tolist(),[],fs);uv=me.uv_layers.new(name='UV');uv.data.foreach_set('uv',np.array([T[c[1]-1] for k in idx for c in F[k]],np.float32).ravel())
     noms=sorted(set(garder));mats={n:i for i,n in enumerate(garder)};me.polygons.foreach_set('material_index',np.array([mats[G[k]] for k in idx],np.int32));me.shade_smooth()
     o=bpy.data.objects.new(nom,me);bpy.context.collection.objects.link(o);o['groupes']=list(garder)
     o.shape_key_add(name='Base',from_mix=False);dec=np.array([sol*0,0,0])
+    DM={}
+    for n in FU:q=np.zeros_like(co);i,d=lire_cible(f'{D}/faceunits01/targets/faceunits/{n}.target');q[i]=bl(d);DM[n]=q
+    mj,mok=asy[2],asy[3];mir=lambda q:np.where(mok[:,None],q[mj]*np.array([-1,1,1]),q)
     for n in FU:
-        i,d=lire_cible(f'{D}/faceunits01/targets/faceunits/{n}.target');k=o.shape_key_add(name=n,from_mix=False);c=co.copy();c[i]+=bl(d);k.data.foreach_set('co',c.astype(np.float32).ravel());k.slider_max=1.5;k.value=0
+        # mimiques exactement symétriques : moyenne avec le miroir (droite <-> gauche)
+        if n in('jawLeft','jawRight','mouthLeft','mouthRight'):continue
+        p=n[:-4]+'Right' if n.endswith('Left') else n
+        if n.endswith('Right'):continue
+        q=(DM[n]+mir(DM[p]))/2;DM[n]=q
+        DM[p]=mir(q) if p!=n else q
+    for n in FU:
+        k=o.shape_key_add(name=n,from_mix=False);c=co+DM[n];k.data.foreach_set('co',c.astype(np.float32).ravel());k.slider_max=1.5;k.value=0
     return o,co,V,asy
 def squelette(o,co):
     R=json.load(open(MP+'/rigs/standard/rig.default.json'));W=json.load(open(MP+'/rigs/standard/weights.default.json'))['weights'];gr=json.load(open(MP+'/mesh_metadata/basemesh_vertex_groups.json'))
