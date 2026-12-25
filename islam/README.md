@@ -1,6 +1,6 @@
-# Page Facebook : apprendre l'islam pas à pas
+# Chaîne YouTube : apprendre l'islam pas à pas
 
-Une page tenue comme une classe : un professeur, des élèves, une leçon par jour. Islam sunnite, école malikite, pour les curieux, les convertis et les musulmans qui veulent reprendre les bases.
+Une chaîne tenue comme une classe, une leçon par jour. Le professeur est une voix chaleureuse, jamais visible : à l'écran, on voit le cours, animé et ludique. Islam sunnite, école malikite, pour les curieux, les convertis et les musulmans qui veulent reprendre les bases.
 
 - [`PLAN_120_EPISODES.md`](PLAN_120_EPISODES.md) : le programme complet, leçon par leçon
 - [`LEXIQUE.md`](LEXIQUE.md) : tous les mots arabes du parcours
@@ -8,23 +8,34 @@ Une page tenue comme une classe : un professeur, des élèves, une leçon par jo
 - [`episodes/`](episodes/) : les textes écrits, avec leurs sources. Contrôle : `python3 outils/verifier_textes.py`
 - `programme.txt` : la source. On modifie ce fichier, puis on lance `python3 outils/generer_plan.py`, qui vérifie tout et réécrit les trois autres. La date de départ est en haut du script.
 
-## La page
+## La chaîne
 
-**Noms possibles** (disponibilité à vérifier sur Facebook) : « La classe d'islam », « L'islam pas à pas », « Mon professeur d'islam ».
+**Noms possibles** (disponibilité à vérifier sur YouTube) : « La classe d'islam », « L'islam pas à pas », « Mon professeur d'islam ».
 
 **Présentation :**
 > Apprendre l'islam depuis le début, une leçon par jour. Théorie et pratique, islam sunnite, école malikite. Curieux, convertis, musulmans : bienvenue en classe. Commencez par l'épisode 1.
 
-**Publication épinglée :** le sommaire des dix modules et le lien vers l'épisode 1.
+**Commentaire épinglé :** le sommaire des dix modules et le lien vers l'épisode 1.
 **Rangement :** une playlist par module.
 
-## Une leçon (environ 90 secondes, vertical)
+## Une leçon (Short vertical, 90 s à 2 min)
 
-1. **Salut et rappel** (5 s) : le numéro de la leçon et ce qu'on a vu hier.
-2. **La question du jour** (5 s).
-3. **L'explication** (30 à 50 s) : une seule idée, des mots simples, un exemple. En pratique : le geste au ralenti, puis en vitesse réelle.
-4. **Le mot arabe** (10 s) : dit deux fois, avec un silence pour que l'élève répète.
-5. **L'exercice** (5 s), puis l'annonce de la leçon suivante.
+1. **Accroche dès la première seconde** : une énigme ou une idée surprenante, avant tout bonjour.
+2. **Bienvenue en classe**, très court.
+3. **L'explication** : une seule idée, une image forte, un visuel nouveau toutes les 3 à 5 secondes.
+4. **À toi !** : l'élève répète les mots arabes pendant un silence.
+5. **Le mini-jeu** : une question, trois secondes, la réponse.
+6. **La leçon de demain.**
+
+Bruitages, mais pas de musique. À la fin de chaque module, une vidéo longue réunit les leçons.
+
+## Fabriquer une vidéo
+
+1. Écrire `video/epNN/segments.json` (les phrases de la voix) et `video/epNN/anim.html` (l'animation).
+2. Pousser sur la branche : GitHub fabrique la voix et la range dans `video/epNN/voix`.
+3. `python3 outils/monter.py epNN video/epNN/voix sortie/EpisodeNN.mp4` assemble la vidéo.
+
+Voix provisoire gratuite : `en-AU-WilliamMultilingualNeural`. Ne pas prendre `fr-FR-RemyMultilingualNeural` : elle saute les mots arabes sans prévenir.
 
 ## Les mots arabes
 
