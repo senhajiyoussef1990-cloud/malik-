@@ -50,6 +50,11 @@ def ass_temps(t): t = max(0, t); return f"{int(t // 3600)}:{int(t % 3600 // 60):
 def sous_titres(mots, fichier, fin_video):
     """sous-titres façon Shorts : 2 lignes max, le mot prononcé en jaune"""
     mots = [(a, b, m) for a, b, m in mots if m and not m.startswith(("(", "["))]
+    colle = []
+    for a, b, m in mots:   # une ponctuation seule (« : », « » », « ? ») reste avec le mot d'avant
+        if colle and not re.search(r"\w", m) and "«" not in m: colle[-1] = (colle[-1][0], b, colle[-1][2] + "\u00a0" + m)
+        else: colle.append((a, b, m))
+    mots = colle
     blocs, cur = [], []
     for w in mots:
         txt = " ".join(x[2] for x in cur + [w])

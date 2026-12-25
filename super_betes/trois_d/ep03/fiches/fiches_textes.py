@@ -1,0 +1,25 @@
+# Épisode 3. (début, fin, x, y, 'fiche'|'info'|'fenetre', …)
+S = 'LE SAVIEZ-VOUS ?'
+FICHES = dict(
+ ginette=[(19.55, 22.5, 1392, 90, 'fiche', 'Ginette', 'Ctenocephalides felis', [('TAILLE', '2 à 3 mm'), ('VIT', 'quelques semaines'), ('MANGE', 'du sang')]),
+          (68.15, 71.5, 1398, 88, 'fenetre', 'LE RESSORT', 'Comprimé, bloqué, libéré', 'schema:ressort'),
+          (87.45, 90.55, 1370, 90, 'fenetre', 'À NOTRE ÉCHELLE', 'Un immeuble de 50 étages', 'schema:immeuble'),
+          (100.45, 103.8, 14, 660, 'fenetre', 'LA FORCE DU DÉCOLLAGE', 'En nombre de fois la gravité (g)', 'schema:gravite'),
+          (119.7, 121.9, 1390, 90, 'info', S, 'Cette puce du chat vit aussi très souvent sur les chiens.')],
+ bruno=[(18.05, 20.95, 1385, 726, 'fiche', 'Bruno', 'Crocodylus porosus', [('TAILLE', '5 à 6 m, gros mâles'), ('VIT', 'environ 70 ans'), ('MANGE', 'poissons, oiseaux')]),
+        (40.6, 43.4, 1390, 90, 'info', S, 'La température du nid décide si le petit sera mâle ou femelle.'),
+        (72.65, 75.55, 14, 14, 'fenetre', 'LA FORCE DE LA MORSURE', 'Mesurée en newtons (N)', 'schema:morsure'),
+        (85.35, 88.38, 1386, 674, 'fenetre', 'LE SECRET DE SA GUEULE', 'Deux muscles très différents', 'schema:muscles')],
+ fabrice=[(16.9, 19.8, 1392, 90, 'fiche', 'Fabrice', 'Formica exsectoides', [('TAILLE', '3 à 6 mm environ'), ('NID', 'terre et brindilles'), ('MANGE', 'insectes, jus sucrés')]),
+          (37.6, 40.0, 60, 880, 'info', S, 'Les fourmis suivent des pistes d’odeur laissées par leurs collègues.'),
+          (49.2, 53.2, 1370, 90, 'fenetre', 'LA CENTRIFUGEUSE', 'De plus en plus vite', 'schema:centri')],
+ mimi=[(23.65, 25.95, 1392, 90, 'fiche', 'Mimi', 'Archegozetes longisetosus', [('TAILLE', '1 mm environ'), ('MANGE', 'champignons, algues'), ('PATTES', '8')]),
+       (47.45, 50.35, 1390, 90, 'info', S, 'Dans son espèce, les femelles font des petits sans mâle.'),
+       (80.32, 83.38, 1518, 90, 'fenetre', 'LE MATCH', 'Force comparée à leur poids', 'schema:duel', .76)],
+ roger=[(18.75, 20.95, 1408, 90, 'fiche', 'Roger', 'Onthophagus taurus', [('TAILLE', '8 à 10 mm environ'), ('VIT', 'dans les prés'), ('MANGE', 'des bouses')]),
+        (35.5, 38.8, 1370, 90, 'fenetre', 'SOUS LA BOUSE', 'La maison de Roger, en coupe', 'schema:tunnel'),
+        (63.0, 66.0, 1390, 90, 'info', S, 'Certains mâles n’ont pas de cornes : ils se faufilent sans se battre.'),
+        (82.3, 85.8, 14, 14, 'fenetre', 'À NOTRE ÉCHELLE', 'Ce que tu tirerais', 'schema:autobus')],
+ rocky=[(17.7, 19.9, 1392, 735, 'fiche', 'Rocky', 'Odontodactylus scyllarus', [('TAILLE', 'jusqu’à 18 cm'), ('VIT', 'dans un terrier'), ('MANGE', 'crabes, escargots')]),
+        (77.2, 82.0, 1370, 90, 'fenetre', 'LE DEUXIÈME CHOC', 'La bulle s’écrase sur elle-même', 'schema:bulle'),
+        (109.9, 113.0, 24, 24, 'info', S, 'Ses yeux ont 12 sortes de capteurs de couleur. Les nôtres : 3.')])

@@ -8,7 +8,7 @@ Un castor dont le barrage se voit depuis l'espace, un oiseau qui bâtit un immeu
 
 Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les plus forts) de la planète. Abonne-toi pour ne rater aucun épisode !
 
-▶️ Épisode 1 · Les Immortels : https://youtu.be/whgYGUA4m9s
+▶️ Épisode 1 · Les Immortels : [lien de l’épisode 1]
 
 ⏱️ Chapitres
 0:00 Super-Bêtes Immobilier

@@ -8,7 +8,7 @@ Un poisson qui a menti sur sa vitesse pendant des années, un guépard qui a l'a
 
 Chaque semaine, Super-Bêtes te présente les animaux les plus bizarres (et les plus forts) de la planète. Abonne-toi pour ne rater aucun épisode !
 
-▶️ Épisode 1 · Les Immortels : https://youtu.be/whgYGUA4m9s
+▶️ Épisode 1 · Les Immortels : [lien de l’épisode 1]
 
 ⏱️ Chapitres
 0:00 Le radar des Super-Bêtes

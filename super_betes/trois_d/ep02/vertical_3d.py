@@ -32,6 +32,7 @@ def un(a):
     mots = [(x + .4 - cv, y + .4 - cv, m) for x, y, m in ET[i + '_accroche']['mots'] if x >= cv]
     for k, t in M.V: mots += [(t + x - deb + da, t + y - deb + da, m) for x, y, m in MOTS[k]['mots'] if t + y < fin]
     mots += [(x + .4 + da + db, y + .4 + da + db, m) for x, y, m in ET[i + '_fin']['mots']]; sous_titres(sorted(mots), W + '.ass', T)
+    L = open(W + '.ass', encoding='utf-8').read().split('\n'); lim = temps(da + db); open(W + '.ass', 'w', encoding='utf-8').write('\n'.join(x.replace(',Sous,,0,0,0,,', ',Sous,,0,0,1335,,') if x.startswith('Dialogue') and x.split(',')[1] >= lim else x for x in L))   # carte de fin : sous le bouton
     # son
     s = son(F)[int(deb * sr):int(fin * sr)].copy(); k = int(.12 * sr); s[:k] *= np.linspace(0, 1, k)[:, None]
     if coupe: k = int(.9 * sr); s[-k:] *= np.linspace(1, 0, k)[:, None]

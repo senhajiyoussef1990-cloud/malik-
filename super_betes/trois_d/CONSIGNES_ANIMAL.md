@@ -56,3 +56,19 @@ Pousser **uniquement** sur la branche `rendu-temp-<animal>`. Pas de pull request
 - **roger** (n°3, s3_, bousier taureau) : trouve la bouse, y grimpe, creuse, cornes en macro, duel dans le tunnel, le rival est éjecté, tire une charge énorme. Voix de l'ouverture `s0_01` aussi sur lui.
 - **mimi** (n°2, s2_, acarien des mousses) : d'abord un très grand plan de mousse où elle est presque invisible ; puis approche ; huit pattes, griffes en macro ; s'agrippe dans le vent ; goutte d'eau énorme.
 - **rocky** (n°1, s1_, crevette-mante paon) : sort de son terrier, yeux qui bougent séparément en macro, massues en macro, coup sur un coquillage (ralenti, bulle de cavitation, éclat), petit crabe qui s'enfuit, couleurs de face. Pas de vitre ni d'aquarium.
+
+## Épisode 4 « Les bâtisseurs » (`ep04_les_batisseurs`)
+Deux machines seulement, un animal après l'autre, sans se presser : la qualité passe avant la vitesse. Ordre : machine A didier, nadine, thierry ; machine B monique, paulette, herve.
+- **didier** (n°6, castor du Canada) : ronge un tronc (copeaux), l'arbre tombe, traîne une branche dans l'eau, pose boue et branches sur le barrage, dents orange en macro, queue plate, écoute immobile l'eau qui coule, plonge vers l'entrée sous l'eau de la hutte, lac et barrage vus de loin et de haut. Ni enceinte, ni satellite, ni casque.
+- **monique** (n°5, tisserin républicain) : nid géant dans l'acacia, large puis dessous (les trous), apporte un brin de paille, l'enfonce, entre et sort, voisins, soleil brûlant puis nuit froide (même cadrage, fondu), fauconnet d'Afrique posé à une entrée.
+- **nadine** (n°4, araignée de Darwin) : discrète comme une écorce, lâche un fil dans le vent, fil au-dessus de la rivière, toile géante, tisse, insectes pris, fil en macro qui se tend et tient. Ni acier, ni gilet, ni autobus.
+- **paulette** (n°3, termite champignonniste) : ouvrière pâle et aveugle, boulette de terre, milliers d'ouvrières, tour au lever du soleil, tunnels en coupe naturelle, jardin de champignons, reine énorme entourée d'ouvrières.
+- **thierry** (n°2, jardinier satiné) : mâle bleu-noir à l'œil violet, tonnelle de brindilles, objets bleus naturels ou perdus, range, danse, femelle verte qui visite.
+- **herve** (n°1, poisson-globe à taches blanches) : trace les sillons avec ses nageoires, rosace vue de dessus à plusieurs étapes, pose des morceaux de coquillage, femelle qui inspecte.
+
+## Leçons de l'épisode 3
+- Taches de lumière trop nettes dans le fond (ronds blancs) : `ep03/retouche_ronds.py rv_n/<plan>` les efface sans toucher à l'animal ; mieux, baisser les reflets avant le calcul.
+- Garder un coin libre, sans animal, pendant 3 à 4 s à trois moments du film : on y pose ensuite la fiche d'identité (500×320), « Le saviez-vous ? » (500×150) et une fenêtre d'explication (520×396). Rien n'est à dessiner par la machine, mais indiquer ces trois moments dans le compte rendu.
+- Sur certaines branches, des `.py` sont des liens : `cp -L`, et vérifier que `studio.py` et `nature.py` sont de vrais fichiers.
+- Un décor flou précalculé peut faire disparaître une feuille au bord de l'animal : comparer un plan avec `PLEIN=1`.
+- L'animal doit bouger un peu dans chaque gros plan (souffle, antennes, yeux) ; pas de saut visible entre deux morceaux du même plan.
