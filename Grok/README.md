@@ -62,7 +62,7 @@ Si un point n'est pas bon, refaire la vidéo avant de la déposer.
 ## Épisodes, dans l'ordre
 | Ordre | Épisode | À faire maintenant | Vidéos reçues | Images en cours |
 |---|---|---|---|---|
-| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 11 | 2 | 9 |
+| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 13 | 2 | 7 |
 | 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 5 | 0 | 19 |
 | 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 2 | 1 | 18 |
 | 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 1 | 0 | 21 |
