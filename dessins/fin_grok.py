@@ -7,7 +7,10 @@ D2, CLIC = 6., 2.05
 # selon le dessin de fin : centre de l'écran de télé ; « Abonne-toi » (x, y, taille) ; bouton (x, y, échelle) ; cloche (x, y)
 LIEU = {"fin": ((910, 955), (540, 215, 150), (500, 395, 1.), (815, 392)), "fin2": ((874, 1062), (540, 165, 140), (800, 345, .86), (1003, 470))}
 @functools.lru_cache(None)
-def lieu(ep): return LIEU[max((o for o in json.load(open("../Grok/ordres.json")) if o["episode"] == ep), key=lambda o: o["plan"])["image"].split("/")[-1][:-4]]
+def dessin(ep):
+    """« fin » (renard assis) ou « fin2 » (renard debout), selon le plan qui porte la phrase de fin"""
+    import grok_plans as GP; L = json.load(open("../Grok/ordres.json")); e, n = GP.emprunts(ep).get(91) or max((o["episode"], o["plan"]) for o in L if o["episode"] == ep); return next(o for o in L if (o["episode"], o["plan"]) == (e, n))["image"].split("/")[-1][:-4]
+def lieu(ep): return LIEU[dessin(ep)]
 def titre_tv(im, u, ep):
     """« Ne suis pas les moutons » s'allume dans la télé, u secondes après le début de la phrase"""
     (TVX, TVY), *_ = lieu(ep)
@@ -23,9 +26,12 @@ def curseur():
     im, d, k = HB.toile(76, 100); p = [(8, 6), (8, 78), (26, 62), (38, 92), (52, 86), (40, 57), (64, 55)]; p = [(x * k, y * k) for x, y in p]; d.polygon(p, fill=(255, 255, 255, 255)); d.line(p + p[:2], fill=HB.ENCRE + (255,), width=6 * k, joint="curve"); return HB.fini(im)
 @functools.lru_cache(None)
 def bouton(ok): return HB.carte(470, 124, (("ABONNÉ" if ok else "S’ABONNER", 74, (255, 255, 255), 61),), (46, 125, 80) if ok else HB.ROUGE)
-def suite(I):
+def suite(I, ep=39):
     """après la dernière image du film : le renard repose la main, attend, refait son clin d'œil, puis attend encore"""
-    N = len(I) - 1; p = lambda i: cv2.resize(i, (176, 320), interpolation=cv2.INTER_AREA).astype(np.float32); r = min(range(118, 152), key=lambda k: np.abs(p(I[k]) - p(I[N])).mean()); b = r - 22
+    N = len(I) - 1
+    if dessin(ep) == "fin2":                                                                                  # debout : clignement (172), puis il se touche la tempe (95) et baisse le bras (130)
+        g = list(range(N, 171, -1)) + list(range(172, N + 1)); t = [130] * 3 + list(range(130, 98, -1)) + [98] * 8 + list(range(98, 131)) + [130] * 4; return N, g + t + g + t
+    p = lambda i: cv2.resize(i, (176, 320), interpolation=cv2.INTER_AREA).astype(np.float32); r = min(range(118, 152), key=lambda k: np.abs(p(I[k]) - p(I[N])).mean()); b = r - 22
     return r, [N] + list(range(r, b, -1)) + list(range(b, N + 1)) + (list(range(r, b, -1)) + list(range(b, r))) * 3
 def panneau(im, u, ep):
     _, (ax, ay, at), (bx, by, be), (cx, cy) = lieu(ep); r = u - CLIC; HB.tourne(im, HB.texte("ABONNE-TOI !", at, HB.JAUNE, 17), ax, ay, HB.ressort(seg(u, .12, .5)), -2 + .8 * math.sin(u * 4)); k = HB.ressort(seg(u, .45, .85)) * (1 - .10 * math.sin(math.pi * seg(r, -.06, .16)) + .05 * math.sin(math.pi * seg(r, .16, .40)))
@@ -40,7 +46,7 @@ if __name__ == "__main__":
         ok, i = c.read()
         if not ok: break
         I.append(i)
-    r, S = suite(I); print(f, len(I), "images, raccord sur", r); G = {}
+    r, S = suite(I, ep); print(f, len(I), "images, raccord sur", r); G = {}
     def image(u):
         q = u * 24; i = int(q); n = S[min(i, len(S) - 1)]
         if n not in G: G[n] = agrandi(I[n])
