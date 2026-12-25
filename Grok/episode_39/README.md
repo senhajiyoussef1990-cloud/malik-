@@ -16,8 +16,8 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | **à faire** |
 | 11 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_11.mp4` | **à faire** |
 | 12 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_12.mp4` | **à faire** |
-| 13 | la grand-mère frappe à l'ancienne porte | `images/porte.jpg` | 8 s | `videos/plan_13.mp4` | image en cours, attendre |
-| 14 | le vrai petit-fils ouvre | `images/fils.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
+| 13 | la grand-mère frappe à l'ancienne porte | `images/porte.jpg` | 8 s | `videos/plan_13.mp4` | **à faire** |
+| 14 | le vrai petit-fils ouvre | `images/fils.jpg` | 6 s | `videos/plan_14.mp4` | **à faire** |
 | 15 | le message part chez des milliers de gens | `images/milliers.jpg` | 8 s | `videos/plan_15.mp4` | image en cours, attendre |
 | 16 | il ne peut jamais parler au téléphone | `images/chut.jpg` | 10 s | `videos/plan_16.mp4` | image en cours, attendre |
 | 17 | comment savoir si c'est lui ? | `images/duo3.jpg` | 10 s | `videos/plan_17.mp4` | image en cours, attendre |
