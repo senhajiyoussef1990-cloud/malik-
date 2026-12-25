@@ -1,0 +1,200 @@
+[
+ {
+  "nom": "nb_violonjoue",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_violoniste.png"
+  ],
+  "prompt": "The same young woman is now playing the violin, standing, turned toward the left side of the picture. The violin rests on her shoulder under her chin, held horizontally, her left hand holds the neck of the violin, her right hand holds the bow on the strings. Soft happy smile, open eyes looking to the left. Same long dark hair with the ribbon, same light dress with the dark belt, same dark flat shoes. Full body visible, correct hands with five fingers. Strictly black, white and grey, same thick dark ink outlines, same drawing style. Plain pure white background, no shadow. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "nb_violonjoue_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_violonjoue.png"
+  ],
+  "prompt": "Change only the eyes: both her eyes are now gently closed, eyelids down, long eyelashes. Everything else stays exactly the same. Strictly black, white and grey, same thick dark ink outlines, same drawing style. Plain pure white background, no shadow. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "nb_violonjoue_sansarchet",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_violonjoue.png"
+  ],
+  "prompt": "Remove the bow and the arm that holds the bow completely: no sleeve and no hand on that side. The violin, the other arm and the hand that holds the neck of the violin stay exactly the same. Her light dress is closed by a complete dark ink outline at the shoulder. Everything else stays exactly the same. Strictly black, white and grey, same thick dark ink outlines, same drawing style. Plain pure white background, no shadow. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horlogerassis",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_horloger.png"
+  ],
+  "prompt": "The same man is now sitting down on a simple flat box, seen three-quarter, turned toward the left side of the picture, back straight, knees bent, both feet flat on the ground. Same face, same hair, same round glasses, same dark vest, same white shirt, same light grey trousers, same dark shoes. Both arms are spread wide away from his body, open hands. Full body visible. Strictly black, white and grey, same thick dark ink outlines, same drawing style. Plain pure white background, no shadow. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horlogerassis_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_horlogerassis.png"
+  ],
+  "prompt": "Remove both arms completely: no shirt sleeves, no hands. The sitting man keeps his head, his dark vest, his watch chain, his trousers and his shoes, closed by a complete dark ink outline on both sides of the vest. Plain white background where the arms were. Strictly black, white and grey, same thick dark ink outlines, same drawing style. Plain pure white background, no shadow. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horlogerassis_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_horlogerassis_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hair, no glasses, no neck. Only the headless sitting body remains, with an empty open white shirt collar and the small dark bow tie. Strictly black, white and grey, same thick dark ink outlines, same drawing style. Plain pure white background, no shadow. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "nb_marieuse_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_marieuse_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only her head, neck and the sleeveless body of her clothes remain, with the light lace scarf around the neck, the dark dress, its belt and the small bag, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_marieuse_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_marieuse_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the light lace scarf around the empty neck opening. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_marieuse_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_marieuse_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_marieuse_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_marieuse_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_marieuse_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_marieuse_tete.png"
+  ],
+  "prompt": "Change only the eyes: both her eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_marieuse_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_marieuse_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now closed in a happy smile, lips together. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horloger_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_horloger_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only his head, neck and the sleeveless body of his clothes remain, with the dark vest, its watch chain, the white shirt collar and the small bow tie, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horloger_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_horloger_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the white shirt collar and the small dark bow tie. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horloger_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_horloger_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horloger_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_horloger_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horloger_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_horloger_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_horloger_tete_base",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_horloger_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now wide open, talking loudly, showing the upper teeth and the tongue. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ }
+]

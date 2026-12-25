@@ -1,0 +1,15 @@
+"""2e série de l'épisode 41 : marieuse et horloger sans bras, sans tête, bouches et yeux ; l'horloger assis ; la violoniste qui joue"""
+from fable_dessins import serie, item
+from ep35_dessins import B
+TETE_MARIEUSE, TETE_HORLOGER = (150, 30, 420), (265, 45, 330)
+G = "Strictly black, white and grey, same thick dark ink outlines, same drawing style. Plain pure white background, no shadow."
+def etape2():
+    M = serie("marieuse", TETE_MARIEUSE, 832, True, habit=", with the light lace scarf around the neck, the dark dress, its belt and the small bag", cou=" Keep the light lace scarf around the empty neck opening.", bouches=("mi", "o", "yeux", "ferme"))
+    H = serie("horloger", TETE_HORLOGER, 832, habit=", with the dark vest, its watch chain, the white shirt collar and the small bow tie", cou=" Keep the white shirt collar and the small dark bow tie.", bouches=("mi", "o", "yeux", "base"))
+    A = [item("nb_horlogerassis", f"{B}/nb_horloger.png", f"The same man is now sitting down on a simple flat box, seen three-quarter, turned toward the left side of the picture, back straight, knees bent, both feet flat on the ground. Same face, same hair, same round glasses, same dark vest, same white shirt, same light grey trousers, same dark shoes. Both arms are spread wide away from his body, open hands. Full body visible. {G}", 832, 1216),
+         item("nb_horlogerassis_sansbras", f"{B}/nb_horlogerassis.png", f"Remove both arms completely: no shirt sleeves, no hands. The sitting man keeps his head, his dark vest, his watch chain, his trousers and his shoes, closed by a complete dark ink outline on both sides of the vest. Plain white background where the arms were. {G}", 832, 1216),
+         item("nb_horlogerassis_corps", f"{B}/nb_horlogerassis_sansbras.png", f"Remove the head completely: no head, no hair, no glasses, no neck. Only the headless sitting body remains, with an empty open white shirt collar and the small dark bow tie. {G}", 832, 1216)]
+    V = [item("nb_violonjoue", f"{B}/nb_violoniste.png", f"The same young woman is now playing the violin, standing, turned toward the left side of the picture. The violin rests on her shoulder under her chin, held horizontally, her left hand holds the neck of the violin, her right hand holds the bow on the strings. Soft happy smile, open eyes looking to the left. Same long dark hair with the ribbon, same light dress with the dark belt, same dark flat shoes. Full body visible, correct hands with five fingers. {G}", 832, 1216),
+         item("nb_violonjoue_ferme", f"{B}/nb_violonjoue.png", f"Change only the eyes: both her eyes are now gently closed, eyelids down, long eyelashes. Everything else stays exactly the same. {G}", 832, 1216),
+         item("nb_violonjoue_sansarchet", f"{B}/nb_violonjoue.png", f"Remove the bow and the arm that holds the bow completely: no sleeve and no hand on that side. The violin, the other arm and the hand that holds the neck of the violin stay exactly the same. Her light dress is closed by a complete dark ink outline at the shoulder. Everything else stays exactly the same. {G}", 832, 1216)]
+    return V + A + M + H
