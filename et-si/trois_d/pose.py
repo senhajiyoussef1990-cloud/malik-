@@ -86,3 +86,22 @@ def pouce_leve(P,c='L',monte=1.,bal=0.):
     R0=((x*.20+.008*bal,.05-.022*bal,-1),(x*.045+.01*bal,-.20-.030*bal,-1),(.01*bal,-.22-.045*bal,-1),(-x*1,.12,0))
     V4=[(q+(Vector(r).normalized()-z)*(1-e)).normalized() for q,z,r in zip(_geste_pouce(x,e),_geste_pouce(x,0.),R0)];P.bras(c,*V4)
     P.doigts(c,[m(p,q) for p,q in zip(REPOS,POING)],2*(1-e),[m(p,q) for p,q in zip(P_REPOS,((.62,.40,.68),(.20,.16,.97),(-.02,.04,1.)))])
+# ---- téléphone tenu devant la poitrine, écran vers le visage (main droite : côté gauche de l'image)
+TEL=dict(haut=(-.13,-.30,-1),avant=(.36,-.72,.60),doigts=(.16,-.42,.90),paume=(.20,.88,.42),flex=[(12,34,22),(14,38,24),(16,42,26),(20,46,28)],pouce=((.66,.60,.45),(.86,.50,.10),(.92,.36,-.18)))
+def _suit(P,c,T,e,bal=0.):
+    """bras de la pose de repos vers la pose T (rotations continues) ; la prise des doigts est gardée tout du long"""
+    x=1 if c=='L' else -1;R0=((x*.20+.008*bal,.05-.022*bal,-1),(x*.045+.01*bal,-.20-.030*bal,-1),(.01*bal,-.22-.045*bal,-1),(-x*1,.12,0));K=[T['haut'],T['avant'],T['doigts'],T['paume']]
+    def tourne(a,b,k):a,b=Vector(a).normalized(),Vector(b).normalized();return (Quaternion().slerp(a.rotation_difference(b),k))@a
+    # la main suit l'avant-bras : on interpole son orientation relative
+    u,g=(tourne(R0[i],K[i],e) for i in(0,1));f0,n0=(Vector(R0[i]).normalized() for i in(2,3));f1,n1=(Vector(K[i]).normalized() for i in(2,3));M0=rep(f0,n0);M1=rep(f1,n1);A=lambda q,v:rep(q,v)
+    v0=Vector((0,-1,0));b0=A(Vector(R0[1]),v0);b1=A(Vector(K[1]),Vector((-x,0,0)));q0=(b0.inverted()@M0).to_quaternion();q1=(b1.inverted()@M1).to_quaternion();bq=b0.to_quaternion().slerp(b1.to_quaternion(),e);H=(bq@q0.slerp(q1,e)).to_matrix();P.bras(c,u,bq@Vector((1,0,0)),H.col[0],H.col[1])
+    P.doigts(c,T['flex'],T.get('ecart',1),T['pouce'])
+def tel_leve(P,monte=1.,bal=0.,T=None):_suit(P,'R',T or TEL,monte,bal)
+def doigt_ecran(P,monte=1.,bal=0.,T=None):_suit(P,'L',T or DOIGT,monte,bal)
+import json as _j,os as _o
+if _o.path.exists('prise.json'):TEL=_j.load(open('prise.json'))
+DOIGT=dict(haut=(.12,-.45,-1),avant=(-.50,-.75,.45),doigts=(-.35,-.85,.25),paume=(-.55,.10,-.80),flex=[(14,12,6),(52,74,44),(60,80,48),(64,80,48)],pouce=((.60,.55,.60),(.70,.68,.25),(.72,.68,.0)),ecart=0)
+if _o.path.exists('doigt.json'):DOIGT=_j.load(open('doigt.json'))
+def repere_main(P,c='R'):
+    """repère de la main posée : milieu de la paume, axe des doigts, normale de paume, côté pouce"""
+    b=P.A.pose.bones;w=b[f'wrist.{c}'].matrix.translation;k2=b[f'finger2-1.{c}'].matrix.translation;k5=b[f'finger5-1.{c}'].matrix.translation;f,n=P.main_[c];k=(k2-k5);k=(k-f*k.dot(f)-n*k.dot(n)).normalized();return (w+k2+k5)/3,f,n,k
