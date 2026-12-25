@@ -70,9 +70,9 @@ def p_toi(t):
 
 # --------------------------------------------------------------- la fable : l'aubergiste et son ardoise
 AUBERGE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_auberge"), z, cx, cy, t, c, d, zoom)
-def aub(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=1.0, **o): return jeu_nb(im, m, z, "aubergiste42", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def cli(im, m, z, t, c, gauche=None, droite=None, x=800, y=1705, e=.92, **o): return jeu_nb(im, m, z, "client42", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def fille(im, m, z, t, c, gauche=None, droite=None, x=780, y=1705, e=.72, **o): return jeu_nb(im, m, z, "fillette", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def aub(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=1.0, **o): return ep42_rig.jeu(im, m, z, "aubergiste42", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def cli(im, m, z, t, c, gauche=None, droite=None, x=800, y=1705, e=.92, **o): return ep42_rig.jeu(im, m, z, "client42", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def fille(im, m, z, t, c, gauche=None, droite=None, x=780, y=1705, e=.72, **o): return ep42_rig.jeu(im, m, z, "fillette", t, c, gauche, droite, x=x, y=y, e=e, **o)
 @functools.lru_cache(8)
 def objet_nb(nom, h, e=0): c = X.reduit(net(nom), h); return X.contour(c, e) if e else c
 @functools.lru_cache(16)
