@@ -103,24 +103,24 @@ def p_note(t):
     return im
 def p_douze(t):
     """« Vous avez bougé douze fois, madame. Quatre sur dix ! »"""
-    c = C["douze"]; q = "s05a"; no = mot(q, "Quatre") - .15; im, m, z = NUIT(1.24, 462, 890, t, c, C["faible"] - c, .04); insp(im, m, z, t, c, [(c, "hanche")], [(c, "doigt"), (T[q] + 1.2, "ouvre"), (no, "haut")], k=q, amp=1.2, g=23); boul(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=800, muet="o", g=24); pop(im, X.fiche_note("4 / 10", 460), t, no, 720, 330, 4 + TOUR(t)); return im
+    c = C["douze"]; q = "s05a"; no = mot(q, "Quatre") - .15; im, m, z = NUIT(1.24, 462, 890, t, c, C["faible"] - c, .04); insp(im, m, z, t, c, [(c, "hanche")], [(c, "doigt"), (T[q] + 1.2, "ouvre"), (no, "haut")], k=q, amp=1.2, g=23); boul(im, m, z, t, c, [(c, "basrobe")], [(c, "bas")], x=800, muet="o", g=24); pop(im, X.fiche_note("4 / 10", 460), t, no, 720, 330, 4 + TOUR(t)); return im
 def p_faible(t):
     """« Quatre sur dix ? Oh là là… je me sens toute faible ! »"""
-    c = C["faible"]; q = "s06a"; fa = mot(q, "faible") - .5; im, m, z = NUIT(1.24, 625, 890, t, c, C["peur"] - c, .04); insp(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre")], x=280, muet="ferme", g=25); boul(im, m, z, t, c, [(c, "ouvre"), (fa, "bas")], [(c, "haut"), (fa, "salut")], k=q, amp=1.5, g=26, base=0 if t < fa else 5); return im
+    c = C["faible"]; q = "s06a"; fa = mot(q, "faible") - .5; im, m, z = NUIT(1.24, 625, 890, t, c, C["peur"] - c, .04); insp(im, m, z, t, c, [(c, "hanche")], [(c, "ouvre")], x=280, muet="ferme", g=25); boul(im, m, z, t, c, [(c, "ouvre"), (fa, "basrobe")], [(c, "haut"), (fa, "salut")], k=q, amp=1.5, g=26, base=0 if t < fa else 5); return im
 def p_peur(t):
     """« elle ne chante plus. Et la nuit suivante, elle a si peur de sa note… qu'elle ne dort pas. »"""
     c = C["peur"]; q = "s07a"; nu = mot(q, "nuit") - .4
-    if t < nu: im, m, z = FOURNIL(1.04, 545, 950, t, c, nu - c); boul(im, m, z, t, c, [(c, "bas")], [(c, "bas")], x=560, g=27, muet="mi", base=6, yeux="base"); return im
+    if t < nu: im, m, z = FOURNIL(1.04, 545, 950, t, c, nu - c); boul(im, m, z, t, c, [(c, "basrobe")], [(c, "bas")], x=560, g=27, muet="mi", base=6, yeux="base"); return im
     im, m, z = NUIT(1.04, 545, 950, t, nu, C["quoi"] + .9 - nu); lit(im, m, z, t, False); insp(im, m, z, t, nu, [(nu, "hanche")], [(nu, "tend")], x=250, g=28, muet="ferme", tenu={1: carnet(t, nu + .4)}); pop(im, X.fiche_note("?", 420, "NUIT N° 2"), t, mot(q, "peur") - .1, 760, 480, 4 + TOUR(t, 2, 6)); return im
 def p_carnet(t):
     """« la boulangère ouvre le carnet de l'inspecteur. Les notes étaient écrites d'avance. »"""
-    c = C["carnet"]; q = "s11a"; ou = mot(q, "ouvre") - .1; no = mot(q, "notes") - .1; im, m, z = NUIT(1.04, 545, 950, t, CARNET, 6.); boul(im, m, z, t, c, [(c, "bas"), (ou, "tend")], [(c, "hanche"), (no, "haut")], x=760, g=31, muet=lambda v: "mi" if v < no else "o", tenu={0: carnet(t, 0., 250, -100, 3.)} if t > ou + .12 else None)
+    c = C["carnet"]; q = "s11a"; ou = mot(q, "ouvre") - .1; no = mot(q, "notes") - .1; im, m, z = NUIT(1.04, 545, 950, t, CARNET, 6.); boul(im, m, z, t, c, [(c, "basrobe"), (ou, "tend")], [(c, "hanche"), (no, "haut")], x=760, g=31, muet=lambda v: "mi" if v < no else "o", tenu={0: carnet(t, 0., 250, -100, 3.)} if t > ou + .12 else None)
     for i in range(4): pop(im, X.fiche_note("4 / 10", 310, f"NUIT N° {i + 1}"), t, no + .22 * i, 230 + 330 * (i % 2), 235 + 275 * (i // 2), (-4, 3, 4, -3)[i])
     return im
 def p_dehors(t):
     """« Dehors ! Et rendez-moi mes chansons ! »"""
     c = C["dehors"]; q = "s12a"; im, m, z = FOURNIL(1.12, 545, 980, t, c, C["poignet"] - c, .05); re = mot(q, "rendez-moi") - .2; u = seg(t, T[q] + .5, T[q] + 1.5); boul(im, m, z, t, c, [(c, "doigt"), (re, "leve")], [(c, "hanche"), (re, "haut")], k=q, x=815, amp=1.6, g=32)
-    if u < 1: insp(im, m, z, t, c, [(c, "leve")], [(c, "haut")], x=270 - 760 * u * u, y=1705 - 14 * abs(math.sin(u * 18)) * (u > 0), sens=1 if u <= 0 else -1, muet="o", g=33)
+    if u < 1: insp(im, m, z, t, c, [(c, "salut")], [(c, "bas")], x=270 - 760 * u * u, y=1705 - 14 * abs(math.sin(u * 18)) * (u > 0), sens=1 if u <= 0 else -1, muet="o", g=33)
     pop(im, HB.texte("DEHORS !", 210, (250, 250, 250), 15), t, T[q], 520, 330, -4 + TOUR(t, 1.4, 8), op=1 - ss(seg(t, re, re + .2))) if t < re + .2 else musique(im, t, re, C["poignet"] + 1, 620, 700); return im
 
 # --------------------------------------------------------------- aujourd'hui
