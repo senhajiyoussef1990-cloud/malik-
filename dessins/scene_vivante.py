@@ -10,7 +10,8 @@ def detoure_vert(v):
 class Perso:
     """boite : (x, y, l, h) du personnage dans la scène ; tete : contour large de la tête, passant au milieu du cou ; cou : pivot ; membres : [(contour, pivot)] ; visage : (x, y, côté) ; bouche, yeux : zones"""
     def __init__(s, scene, q, boite, tete, cou, visage, bouche, yeux, oreilles=(), membres=(), doux=9):
-        s.scene, s.q, s.boite, s.cou, s.visage, s.bouche, s.yeux, s.membres_ = scene, q, boite, cou, visage, bouche, yeux, membres; f = lis(scene).shape; s.Wt = poids(f, tete, doux); s.Wo = [(poids(f, P, 5), p) for P, p in oreilles]; s.Wm = [(poids(f, P, d), p) for P, p, d in membres]
+        s.scene, s.q, s.boite, s.cou, s.visage, s.bouche, s.yeux, s.membres_ = scene, q, boite, cou, visage, bouche, yeux, membres; f = lis(scene).shape; s.Wt = poids(f, tete, doux); s.Wo = [(poids(f, P, 5), p) for P, p in oreilles]; s.Wm = [(poids(f, P, d), p) for P, p, d in membres]; s.bras = {}; s.f = f
+    def ajoute(s, geste, contour, coude, doux=8): s.bras[geste] = (poids(s.f, contour, doux), coude); return s
     @functools.cached_property
     def alpha(s):
         x, y, l, h = s.boite; f = lis(s.scene).shape; a = np.zeros(f[:2], np.float32); a[y:y + h, x:x + l] = cv2.resize(detoure_vert(lis(f"{s.scene}_{s.q}_vert")), (l, h), interpolation=cv2.INTER_AREA); return a
@@ -39,8 +40,26 @@ class Perso:
         w = s.Wt.copy()
         for W, _ in s.Wo + s.Wm: w = np.maximum(w, W)
         return (w > .02) & (cv2.dilate(s.alpha, np.ones((7, 7))) > .02)
-    def pose(s, bouche="base", yeux="base", tete=0., hoche=0., oreilles=(0., 0.), membres=()):
-        T = np.array([[1, 0, 0], [0, 1, hoche], [0, 0, 1.]]) @ rot(s.cou, tete); return plie(s.dessin(bouche, yeux), [(s.Wt, T)] + [(W, T @ rot(p, o) @ np.linalg.inv(T)) for (W, p), o in zip(s.Wo, oreilles)] + [(W, rot(p, o)) for (W, p), o in zip(s.Wm, membres)])
+    @functools.cached_property
+    def Wh(s):
+        """poids de la tête, limité au voisinage de la tête : une main levée à côté du visage ne bouge pas avec lui"""
+        k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (27, 27)); return s.Wt * cv2.GaussianBlur(cv2.dilate((s.alpha * (s.Wt > .05)).astype(np.float32), k), (0, 0), 3)
+    def pose(s, bouche="base", yeux="base", tete=0., hoche=0., oreilles=(0., 0.), membres=(), geste=None, angle=0.):
+        """geste : pose dessinée (sinon celle de la scène) ; angle : l'avant-bras de cette pose tourne autour de son coude (voir s.bras)"""
+        T = np.array([[1, 0, 0], [0, 1, hoche], [0, 0, 1.]]) @ rot(s.cou, tete); D = s.dessin(bouche, yeux); M = [(W, rot(p, o)) for (W, p), o in zip(s.Wm, membres)]
+        if geste: w = s.Wh[..., None]; D = D * w + s.geste(geste) * (1 - w); M = [(s.bras[geste][0], rot(s.bras[geste][1], angle))] if geste in s.bras else []
+        elif angle and s.Wm: M = [(s.Wm[0][0], rot(s.Wm[0][1], angle + (membres[0] if membres else 0.)))]
+        W0 = s.Wh if geste else s.Wt; return plie(D, [(W0, T)] + [(W, T @ rot(p, o) @ np.linalg.inv(T)) for (W, p), o in zip(s.Wo, oreilles)] + M)
+def enchaine(t, suite):
+    """suite : [(instant, geste)] ; un geste « x » qui a un dessin intermédiaire « xi » passe par lui. Rend (geste affiché, angle de l'avant-bras) : départ, dessin intermédiaire, arrivée avec un léger dépassement"""
+    g = suite[0][1]; an = 0.
+    for i, (a_, n) in enumerate(suite[1:], 1):
+        av = suite[i - 1][1]; monte = n is not None; m = n if monte else av; s = 1 if monte else -1; u = t - a_
+        if u < 0: break
+        if u < .07: return av, s * 26 * (u / .07) ** 1.6                    # la pose de départ s'élance
+        if u < .14: return m + "i", s * (-18 + 36 * (u - .07) / .07)
+        g = n; v = u - .14; an = s * (-20 * math.exp(-v * 22) * math.cos(v * 26)) if v < .5 else 0.
+    return g, an
 class Scene:
     def __init__(s, nom, *persos): s.nom, s.persos = nom, persos
     @functools.cached_property
