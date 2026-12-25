@@ -33,7 +33,7 @@ S = [
  (77.2, 80.3, 'r_pose', 0, 0, 1, C, (.49, .52, .90), {}),               # 1141 pour Roger
  (80.3, 83.4, 'r_gros', 0, 0, 1, C, (.49, .51, .88), {}),               # le plus fort des insectes
  (83.4, 86.1, 'm_approche', 20, 0, 1, (.46, .54, .60), (.46, .53, .70), {}),   # une poussière
- (86.1, 88.8, 'm_marche', 10, 0, 1, (.42, .52, .62), (.50, .52, .62), {}),
+ (86.1, 88.8, 'm_marche', 10, 0, 1, (.44, .52, .68), (.57, .52, .68), {}),
  (88.8, 91.0, 'm_dos', 10, 0, 1, (.46, .50, .90), (.44, .47, .84), {}),   # huit pattes
  (91.0, 93.3, 'm_pattes', 12, 0, 1, (.56, .52, .74), (.60, .54, .66), {}),   # cousine des araignées
  (93.3, 95.6, 'r_gros', 10, 0, 1, (.56, .64, .70), (.57, .67, .62), {}),   # Roger, si tu nous regardes
@@ -53,7 +53,7 @@ S = [
 T = [(13.6, 15.1, 'N° 2', ''), (15.3, 18.2, 'MIMI', 'Acarien des mousses  ·  régions tropicales'), (26.6, 29.0, '1 MILLIMÈTRE', "à peu près la taille d'un point"), (67.8, 70.9, '1 180 FOIS', 'son propre poids, retenu par ses griffes'), (89.1, 91.0, '8 PATTES', 'une cousine des araignées')]
 MUSIQUES = [('Sneaky Snitch', 0.0, 37.4, .11), ('Bossa Antigua', 37.8, 61.6, .13), ('Carefree', 75.4, 106.8, .13), ('Bossa Antigua', 118.8, 134.4, .13)]
 BOUCLE = {}
-PLUME = {'m_foret': {'g': .010, 'd': .012, 'h': .010, 'b': .010}, 'm_approche': {'g': .012, 'd': .012, 'h': .012, 'b': .012}, 'm_goutte': {'g': .02, 'd': .025}, 'm_tire': {'g': .03, 'd': .025}, 'm_pattes': {'d': .03}, 'm_terre': {'g': .015, 'd': .015, 'h': .015, 'b': .015}, 'm_mange': {'d': .03}, 'm_soies': {'h': .03}, 'm_contre': {'h': .03}, 'm_tapis': {'g': .004, 'd': .004, 'h': .006, 'b': .006}}   # raccord fondu au bord de la zone animée
+PLUME = {'m_foret': {'g': .010, 'd': .012, 'h': .010, 'b': .010}, 'm_approche': {'g': .012, 'd': .012, 'h': .012, 'b': .012}, 'm_goutte': {'g': .02, 'd': .025}, 'm_tire': {'g': .03, 'd': .025}, 'm_pattes': {'d': .03}, 'm_terre': {'g': .015, 'd': .015, 'h': .015, 'b': .015}, 'm_mange': {'d': .03}, 'm_marche': {'g': .015, 'd': .015, 'h': .015, 'b': .015}, 'm_dos': {'g': .015, 'd': .015}, 'm_soies': {'h': .03}, 'm_contre': {'h': .03}, 'm_tapis': {'g': .004, 'd': .004, 'h': .006, 'b': .006}}   # raccord fondu au bord de la zone animée
 FOND_TEXTE = ('1 MILLIMÈTRE', '1 180 FOIS', '8 PATTES')
 def besoin():
     N = {}

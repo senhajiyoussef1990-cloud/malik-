@@ -2,7 +2,7 @@
 # 1 unité = 0,6 mm environ. Animal aveugle, une seule griffe par patte, longues soies ; mousse à larges feuilles (Plagiomnium) et litière. Avant = -Y.
 import os; os.environ.setdefault('EXPO', '.45')
 import sys, runpy
-if sys.argv[2].startswith('r_'): sys.argv[2] = sys.argv[2][2:]; sys.argv[0] = 'roger.py'; os.environ['EXPO'] = os.environ.get('EXPO_R', '.30'); runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'roger.py'), run_name='__main__'); sys.exit()   # Roger, le bousier cité par la voix : son propre décor
+if sys.argv[2].startswith('r_'): sys.argv[2] = sys.argv[2][2:]; sys.argv[0] = 'roger.py'; os.environ['EXPO'] = os.environ.get('EXPO_R', '.30'); _c = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'roger.py'); _t = open(_c).read(); assert _t.count('; ACTEURS = [') == 1; exec(compile(_t.replace('; ACTEURS = [', '; R_.pose(0.); ACTEURS = ['), _c, 'exec'), {'__name__': '__main__', '__file__': _c}); sys.exit()   # Roger, le bousier cité par la voix : son propre décor
 from arthro import *
 from mathutils import Quaternion
 PLANS = dict(   # d : ouverture ; mo : décor
