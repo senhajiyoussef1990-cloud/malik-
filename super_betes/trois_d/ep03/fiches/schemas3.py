@@ -36,11 +36,11 @@ def barres(t, fond, L, dern=492):   # L : (y, nom, part, couleur, texte)
 def morsure(t): return barres(t, (24, 34, 30), ((92, 'TOI', .055, (170, 190, 210), 'environ 900 N'), (206, 'BRUNO', 1, O, 'PLUS DE 16 000 N')))
 def duel(t): return barres(t, (24, 34, 24), ((92, 'ROGER', 1141 / 1180, (170, 190, 210), '1 141 fois son poids'), (206, 'MIMI', 1, O, '1 180 fois son poids')))
 def muscles(t):   # tête de crocodile : le gros muscle qui ferme, le petit qui ouvre
-    m, d = toile((24, 34, 30)); o = .16 * (1 - lis(.4, 1., t)) + .16 * lis(1.9, 2.4, t) * (1 - lis(2.7, 3.1, t)); V = (92, 116, 84); V2 = (70, 92, 66); jx, jy = 372, 176
+    m, d = toile((24, 34, 30)); o = .16 * (1 - lis(.4, 1., t)) + .16 * lis(1.25, 1.6, t) * (1 - lis(1.9, 2.3, t)); V = (92, 116, 84); V2 = (70, 92, 66); jx, jy = 372, 176
     r = lambda P, a: [(jx + (x - jx) * math.cos(a) - (y - jy) * math.sin(a), jy + (x - jx) * math.sin(a) + (y - jy) * math.cos(a)) for x, y in P]
     poly(d, r([(388, 178), (392, 214), (330, 212), (60, 200), (48, 188), (60, 182)], -o), V2); poly(d, [(420, 118), (440, 200), (388, 216), (366, 180), (330, 178), (58, 180), (40, 166), (52, 150), (90, 152), (230, 136), (286, 112), (310, 96), (336, 100), (350, 112)], V); ell(d, 314, 112, 9, 8, (236, 196, 70)); ell(d, 314, 112, 2.5, 7, (20, 20, 20))
     for i in range(11): x = 76 + 25 * i; poly(d, [(x, 178), (x + 11, 178), (x + 5, 193)], (240, 234, 214))
-    a = lis(.5, 1.1, t); b = lis(1.9, 2.4, t); c1 = tuple(int(v * a + w * (1 - a)) for v, w in zip((214, 70, 58), V)); c2 = tuple(int(v * b + w * (1 - b)) for v, w in zip((120, 190, 240), V)); poly(d, [(362, 122), (408, 124), (414, 190), (384, 206), (356, 180)], c1); poly(d, [(424, 150), (434, 152), (434, 196), (426, 196)], c2)
+    a = lis(.35, .8, t); b = lis(1.25, 1.6, t); c1 = tuple(int(v * a + w * (1 - a)) for v, w in zip((214, 70, 58), V)); c2 = tuple(int(v * b + w * (1 - b)) for v, w in zip((120, 190, 240), V)); poly(d, [(362, 122), (408, 124), (414, 190), (384, 206), (356, 180)], c1); poly(d, [(424, 150), (434, 152), (434, 196), (426, 196)], c2)
     if a > .5: mot(d, 28, 48, 'POUR FERMER : ÉNORME', 20, (240, 120, 100), 'lm')
     if b > .5: mot(d, 28, 266, 'POUR OUVRIR : TOUT PETIT', 20, (150, 206, 246), 'lm')
     return m
