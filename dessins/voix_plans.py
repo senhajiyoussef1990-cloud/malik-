@@ -1,7 +1,7 @@
 """Met les voix de tous les plans reçus au timbre de référence du mouton, du renard et du narrateur (voix de Grok), et répare les mots mal dits.
 usage : /root/venvs/cb/bin/python voix_plans.py <épisode> [plan …]      résultat : voix_grok/<ép>_<plan>.wav"""
 import sys, os, json, subprocess, time, glob, numpy as np, librosa, soundfile as sf
-import grok_plans as GP; from paroles import net, jetons, cale
+import grok_plans as GP; from mots_cales import net, jetons, cale
 EP = int(sys.argv[1]); DOS = GP.R_ + GP.DOS[EP]; SR = 24000; REFV = {"mouton": "mouton", "renard": "renard", "narr": "narrateur"}
 # mots mal dits par Grok : (épisode, plan) : [(réplique, premier mot, dernier mot)], repris de notre enregistrement puis mis à la voix de Grok
 MOTS = {(39, 1): [("s01a", "de|l'argent", None)], (39, 11): [("s09a", "de|prénom", None)]}

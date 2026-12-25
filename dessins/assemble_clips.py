@@ -3,11 +3,11 @@ usage : /root/venvs/img/bin/python assemble_clips.py <épisode> <premier plan> <
 import sys; ARGN = sys.argv[1:]
 import time, pickle, cv2, json, subprocess, difflib, re, unicodedata, os, numpy as np
 from moteur import *
-import grok_plans as GP, tv_grok as TV
+import grok_plans as GP, tv_grok as TV, habille_grok as HG
 EP, P0, P1, SOR = int(ARGN[0]), int(ARGN[1]), int(ARGN[2]), ARGN[3]; FPS = 60; DOS = GP.R_ + GP.DOS[EP]; GK = f"{GP.R_}Grok/episode_{EP}/videos"
 TMP = f"/tmp/claude-0/s/045238460676/scratchpad/asm{EP}"; os.makedirs(TMP, exist_ok=True); FIN = "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"
 TXT = {l["id"]: l["text"] for l in json.load(open(f"{DOS}/lignes.json"))}; TXT["fin"] = FIN; ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}
-from paroles import net, jetons, cale
+from mots_cales import net, jetons, cale
 def clip(n): a = f"grok/{EP}_plan_{n:02d}_corrige.mp4"; return a if os.path.exists(a) else f"{GK}/plan_{n:02d}.mp4"       # clip retouché ici s'il existe
 def son(n): a = f"voix_grok/{EP}_{n:02d}.wav"; return a if os.path.exists(a) else clip(n)                       # voix remise au timbre de référence (meme_voix.py)
 def nb(n): return "Black and white" in ORD[n]["consigne"]                                                      # plan de la fable, joué dans la télé
@@ -27,6 +27,7 @@ def prepare():
         else: a, b, S = 0., min(fin, 3.4), []
         if n == TELE: a, b = .9, TV.T0
         if sortie: b = min(fin, b + .7)
+        if "s09a" in ids: b = a + S[-1][1][-1][2] + .1 + 3.05                                                   # trois secondes pour réfléchir
         d = round((b - a) * FPS) / FPS; T.append(dict(n=n, t=t, a=a, d=d, S=S, f0=f0, entree=entree, sortie=sortie)); t += d
     return T, t
 def agrandi(i):
@@ -43,13 +44,15 @@ def rend(p):
     ST = HB.SousTitres([(S[0][1], [[m, x - S[0][1], y - S[0][1]] for m, x, y in S]) for _, S in p["S"]]) if p["S"] else None
     w = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", f"{TMP}/p{p['n']:02d}.mp4"], stdin=subprocess.PIPE); av = -1
     for q in range(int(round(p["d"] * FPS))):
-        i = min(int((p["a"] + q / FPS) * p["f0"] + 1e-6), len(IM) - 1)
+        i = int((p["a"] + q / FPS) * p["f0"] + 1e-6); nf = len(IM) - 1
+        if i > nf: v = (i - nf) % 44; i = nf - min(v, 44 - v)                                                   # attente : aller-retour sur la dernière seconde, le personnage reste vivant
         if i != av: g = agrandi(IM[i]); av = i
         o = g.copy(); t = q / FPS; k = t / p["entree"] if t < p["entree"] else (p["d"] - t) / p["sortie"] if p["d"] - t < p["sortie"] else 1
         if k < 1:                                                                                              # la caméra entre dans la télé, ou en ressort
             j = int((TV.T0 + (t if t < p["entree"] else p["sortie"] - (p["d"] - t)) * (TV.T1 - TV.T0) / ENT) * 24)
             if j != vp: pi = agrandi(PI[j]).astype(np.uint8); al = TV.allume(pi, FO); vp = j
             o = TV.image(pi, al, g.astype(np.uint8), k, min(1, t / .25) if t < p["entree"] else 1)
+        HG.pose(o, p, t, EP)
         if ST: ST.pose(o, q / FPS)
         w.stdin.write(o.clip(0, 255).astype(np.uint8).tobytes())
     w.stdin.close(); assert w.wait() == 0
@@ -62,9 +65,10 @@ if __name__ == "__main__":
     for p in T:
         while sum(j.poll() is None for j in J) >= 3: time.sleep(.3)
         pk, mp, im = f"{TMP}/p{p['n']:02d}.pkl", f"{TMP}/p{p['n']:02d}.mp4", {k: v for k, v in p.items() if k != "t"}
-        if os.path.exists(mp) and os.path.exists(pk) and {k: v for k, v in pickle.load(open(pk, "rb")).items() if k != "t"} == im and os.path.getmtime(mp) > max(os.path.getmtime(f) for f in (clip(p["n"]), "tv_grok.py", *([clip(TELE)] if p["entree"] or p["sortie"] else []))): continue      # image inchangée
+        if os.path.exists(mp) and os.path.exists(pk) and {k: v for k, v in pickle.load(open(pk, "rb")).items() if k != "t"} == im and os.path.getmtime(mp) > max(os.path.getmtime(f) for f in (clip(p["n"]), "tv_grok.py", "habille_grok.py", *([clip(TELE)] if p["entree"] or p["sortie"] else []))): continue      # image inchangée
         pickle.dump(p, open(pk, "wb")); J.append(subprocess.Popen([sys.executable, "assemble_clips.py", *ARGN[:4], f"{TMP}/p{p['n']:02d}.pkl"]))
     assert all(j.wait() == 0 for j in J), "un plan n'a pas été calculé"
     open(TMP + "/l.txt", "w").write("".join(f"file {TMP}/p{p['n']:02d}.mp4\n" for p in T)); m = len(T)
-    fc = ";".join(f"[{q + 1}:a]atrim={p['a']:.3f}:{p['a'] + p['d']:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={(-18 - niveau(p)) if p['S'] else 0:.1f}dB,afade=t=in:d=0.03,afade=t=out:st={p['d'] - .06:.3f}:d=0.06[v{q}]" for q, p in enumerate(T)) + ";" + "".join(f"[v{q}]" for q in range(m)) + f"concat=n={m}:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", TMP + "/l.txt", *sum([["-i", son(p["n"])] for p in T], []), "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-t", f"{TOT:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", SOR], check=True); print("ok", SOR, round(TOT, 2), "s")
+    fc = ";".join(f"[{q + 1}:a]atrim={p['a']:.3f}:{p['a'] + p['d']:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={(-18 - niveau(p)) if p['S'] else 0:.1f}dB,apad=whole_dur={p['d']:.3f},afade=t=in:d=0.03,afade=t=out:st={p['d'] - .06:.3f}:d=0.06[v{q}]" for q, p in enumerate(T)) + ";" + "".join(f"[v{q}]" for q in range(m)) + f"concat=n={m}:v=0:a=1[voix]"; FX = [(k, p["t"] + x, g) for p in T for k, x, g in HG.bruits(p)]; assert sum(k == "ding" for k, *_ in FX) <= 1; XF = [f"{GP.R_}outils_commun/sfx_{k}.wav" if os.path.exists(f"{GP.R_}outils_commun/sfx_{k}.wav") else f"{GP.R_}neuf99/audio/sfx_{k}.wav" for k, *_ in FX]
+    fc += "".join(f";[{m + 1 + i}:a]aresample=48000,aformat=channel_layouts=stereo,volume={g * .5},adelay={max(0, int(x * 1000))}:all=1[x{i}]" for i, (k, x, g) in enumerate(FX)) + ";[voix]" + "".join(f"[x{i}]" for i in range(len(FX))) + f"amix=inputs={len(FX) + 1}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", TMP + "/l.txt", *sum([["-i", son(p["n"])] for p in T], []), *sum([["-i", f] for f in XF], []), "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-t", f"{TOT:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", SOR], check=True); print("ok", SOR, round(TOT, 2), "s")
