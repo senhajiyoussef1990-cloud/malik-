@@ -1,11 +1,14 @@
-"""Dossier d'échange avec Grok : images de départ, consignes à suivre, place des vidéos. À relancer quand de nouveaux dessins sont prêts.
+"""Dossier d'échange avec Grok : images de référence, images de départ, ordres à suivre, place des vidéos. À relancer quand de nouveaux dessins sont prêts ou quand des vidéos arrivent.
 usage : /root/venvs/img/bin/python dossier_grok.py [dossier de sortie, par défaut ../Grok]"""
-import sys, os, cv2, json
-ICI = os.path.dirname(os.path.abspath(__file__)); SOR = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(ICI) + "/Grok"; EP = "episode_39"
+import sys, os, json
+SOR_ = sys.argv[1] if len(sys.argv) > 1 else None
+import cv2
+import grok_plans as GP
+ICI = os.path.dirname(os.path.abspath(__file__)); SOR = SOR_ or os.path.dirname(ICI) + "/Grok"
 C = "2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom."
 N = "Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom."
 F = "Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character."
-MUET = " Nobody speaks, all mouths stay closed. No voice."
+MUET = GP.MUET
 P = [ # numéro, image, durée, noir et blanc, titre, jeu
  (1, "sA_duo", 6, 0, "le mouton annonce que son frère a changé de numéro", "The young sheep with the cap is worried and speaks to the fox in French: \"Mon frère a changé de numéro ! Il a un gros problème, je dois lui envoyer de l'argent !\" His mouth moves clearly with the words. While speaking he shows his phone, then raises his free hand in alarm, and his ears bounce softly. The fox stays seated in the armchair with his mouth closed. He listens calmly, blinks, tilts his head slightly and slowly raises one eyebrow."),
  (2, "sB3_renard", 6, 0, "le renard doute", "The fox looks at someone on the right, outside the picture. He listens, slowly raises one eyebrow, tilts his head and says in French, calm and teasing: \"Ah, tu crois que c'est ton frère ?\" His mouth moves clearly with the words. Then he closes his mouth in a clever half-smile and blinks."),
@@ -29,37 +32,59 @@ P = [ # numéro, image, durée, noir et blanc, titre, jeu
  (20, "g39_duo3", 6, 0, "et si c'était vraiment lui ?", "First the sheep asks in French: \"Et si c'était vraiment lui ?\" Then the fox answers in French with a warm smile: \"Alors, il sera content que tu te méfies.\" Each mouth moves clearly only with its own words. The sheep smiles, relieved."),
  (21, "g39_fin", 6, 0, "le renard seul parle au public", "The fox is alone. He looks at the viewer and says in French: \"Et toi, tu as déjà reçu ce message ? Dis-le en commentaire !\" His mouth moves clearly with the words. He opens his hand toward the viewer."),
  (22, "g39_fin", 8, 0, "la phrase de fin, le renard seul", "The fox is alone. He looks at the viewer and says in French, calm and clever: \"Arrête de suivre les moutons. Suis le renard… et pense par toi-même !\" His mouth moves clearly with the words. At the end he taps his temple with one finger and gives a small wink.")]
-RACINE = """# Grok : vidéos à faire
+L39 = {1: 's01a', 2: 's01b', 3: 's02a', 4: 's02b', 5: '', 6: 's03a', 7: 's04a', 8: 's05a s06a', 9: 's07a', 10: 's08a s08b', 11: 's09a', 12: 's10a', 13: 's11a', 14: 's12a', 15: 's13a', 16: 's13b s14a', 17: 's15a s15b', 18: 's16a s16b', 19: 's17a', 20: 's17b s17c', 21: 's18a', 22: 'fin'}
+RACINE = """# Ordres pour Grok
 
-Dossier d'échange. Les images et les consignes sont ici, les vidéos animées doivent y être déposées. Le montage est fait ensuite, à partir de ces vidéos.
+Grok anime les images, Claude fait les voix, les sous-titres et le montage. Tout ce qu'il faut est dans ce dossier. **Ne rien modifier en dehors de `Grok/`.**
 
 ## Ce que Grok doit faire
-1. Ouvrir le dossier de l'épisode, puis son fichier `README.md`.
-2. Pour chaque plan marqué **à faire**, prendre l'image indiquée comme **première image** de la vidéo (image vers vidéo).
-3. Utiliser la consigne du plan **telle quelle**. Les phrases en français sont dites en français.
-4. Réglages : format vertical 9:16, meilleure qualité possible, durée indiquée, son activé, pas de musique.
-5. Enregistrer la vidéo sous le nom exact indiqué (par exemple `videos/plan_02.mp4`) et la déposer dans le dossier `videos` de l'épisode.
-6. Ne modifier aucune image, aucune consigne et aucun autre fichier du dépôt.
+1. Suivre les épisodes dans l'ordre de la liste ci-dessous, et les plans dans l'ordre de leur numéro.
+2. Ouvrir le dossier de l'épisode, puis son fichier `README.md`. Faire seulement les plans marqués **à faire**.
+3. Prendre l'image indiquée comme **première image** de la vidéo (image vers vidéo).
+4. Suivre la consigne du plan **telle quelle**. Les phrases en français sont dites en français.
+5. Réglages : format vertical 9:16, meilleure qualité possible, durée indiquée, son activé, pas de musique.
+6. Déposer la vidéo dans le dossier `videos` de l'épisode, sous le nom exact indiqué (par exemple `videos/plan_02.mp4`), sur la branche `claude/wonderful-sagan-3cr70a`.
+7. Ne modifier ni les images, ni les consignes, ni les autres fichiers.
+
+## Les personnages
+Les images de référence sont dans `references/` : le renard et le mouton, de face et de dos. Ils doivent toujours leur ressembler. Elles servent de modèle, elles ne sont pas à animer.
 
 ## À vérifier avant de déposer une vidéo
 - mêmes personnages, mêmes vêtements et même décor que sur l'image ;
 - mains à cinq doigts, dans le bon sens ; chaque pied relié à sa jambe ;
 - un seul plan, sans coupure, sans texte et sans personnage ajouté ;
-- quand personne ne parle, les bouches restent fermées.
+- quand personne ne parle, les bouches restent fermées ;
+- la fable (images en noir et blanc) reste en noir et blanc.
 
 Si un point n'est pas bon, refaire la vidéo avant de la déposer.
 
-## Épisodes
-- [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md)
+## Épisodes, dans l'ordre
+| Ordre | Épisode | À faire maintenant | Vidéos reçues | Images en cours |
+|---|---|---|---|---|
+{T}
+
+La même liste, faite pour être lue par un programme, est dans `ordres.json`.
 """
-D = f"{SOR}/{EP}"; os.makedirs(D + "/images", exist_ok=True); os.makedirs(D + "/videos", exist_ok=True); open(D + "/videos/.gitkeep", "a").close(); open(SOR + "/README.md", "w").write(RACINE)
+os.makedirs(SOR + "/references", exist_ok=True)
+for q in ("renard_face", "renard_dos", "mouton_face", "mouton_dos"): cv2.imwrite(f"{SOR}/references/{q}.jpg", cv2.imread(f"{os.path.dirname(ICI)}/anim_code/ref/{q}.png"), [cv2.IMWRITE_JPEG_QUALITY, 94])
 def image(n, s):
     f = f"{ICI}/brut/{n}.png"
     if not os.path.exists(f): return False
+    if os.path.exists(s) and os.path.getmtime(s) >= os.path.getmtime(f): return True
     b = cv2.imread(f); h, w = b.shape[:2]; k = int(round(h * 9 / 16)); x = (w - k) // 2; cv2.imwrite(s, cv2.resize(b[:, x:x + k], (1080, 1920), interpolation=cv2.INTER_LANCZOS4), [cv2.IMWRITE_JPEG_QUALITY, 95]); return True
-T, B = [], []
-for i, n, d, nb, ti, jeu in P:
-    s = f"plan_{i:02d}"; img = n if n.startswith("s") else n[4:]; ok = image(n, f"{D}/images/{img}.jpg"); fait = os.path.exists(f"{D}/videos/{s}.mp4"); e = "vidéo reçue" if fait else "**à faire**" if ok else "image en cours, attendre"
-    T.append(f"| {i} | {ti} | `images/{img}.jpg` | {d} s | `videos/{s}.mp4` | {e} |"); B.append(f"## Plan {i} : {ti}\n\n- Image : `images/{img}.jpg`\n- Durée : {d} secondes\n- Fichier à déposer : `videos/{s}.mp4`\n\n```\n{N if nb else C}\n\n{jeu}\n\n{F}\n```\n")
-open(D + "/README.md", "w").write("# Épisode 39 : « Coucou, j'ai changé de numéro »\n\nLes règles générales sont dans le [README principal](../README.md). Faire seulement les plans marqués **à faire**.\n\n| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |\n|---|---|---|---|---|---|\n" + "\n".join(T) + "\n\n" + "\n".join(B))
-print(sum("à faire" in t for t in T), "à faire,", sum("reçue" in t for t in T), "reçues,", sum("attendre" in t for t in T), "en attente")
+def duree(ep, l, muet):
+    """assez long pour nos voix : Grok parle un peu plus lentement que nous"""
+    D = json.load(open(f"{GP.R_}{GP.DOS[ep]}/durees.json")); d = sum(D[i] for i in l.split()) * (1 if muet else 1.25) + 1; return next((x for x in (6, 8, 10) if d <= x + .3), 10), round(d, 1)
+O, T = [], []
+for rang, ep in enumerate(GP.ORDRE, 1):
+    if ep == 39: Q = [(n, nb, ti, jeu, L39[i], d) for i, n, d, nb, ti, jeu in P]
+    else: Q = [(n, nb, ti, jeu, l, duree(ep, l, MUET in jeu)[0]) for n, nb, ti, jeu, l in GP.plans(ep)]
+    D = f"{SOR}/episode_{ep}"; os.makedirs(D + "/images", exist_ok=True); os.makedirs(D + "/videos", exist_ok=True); open(D + "/videos/.gitkeep", "a").close(); A, B, E = [], [], []
+    for i, (n, nb, ti, jeu, l, d) in enumerate(Q, 1):
+        s = f"plan_{i:02d}"; img = n.split("_", 1)[1] if n[0] == "g" else n; ok = image(n, f"{D}/images/{img}.jpg"); e = "vidéo reçue" if os.path.exists(f"{D}/videos/{s}.mp4") else "**à faire**" if ok else "image en cours, attendre"; E.append(e)
+        t = f"{N if nb else C}\n\n{jeu}\n\n{F}"; A.append(f"| {i} | {ti} | `images/{img}.jpg` | {d} s | `videos/{s}.mp4` | {e} |"); B.append(f"## Plan {i} : {ti}\n\n- Image : `images/{img}.jpg`\n- Durée : {d} secondes\n- Fichier à déposer : `videos/{s}.mp4`\n\n```\n{t}\n```\n")
+        O.append(dict(ordre=rang, episode=ep, plan=i, etat=e.strip("*"), image=f"Grok/episode_{ep}/images/{img}.jpg", duree_secondes=d, format="9:16", video_a_deposer=f"Grok/episode_{ep}/videos/{s}.mp4", consigne=t, voix=l.split()))
+    commun = "" if ep == 39 else "\nLa télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.\n"
+    open(D + "/README.md", "w").write(f"# Épisode {ep} : « {GP.TITRE[ep]} »\n\nLes règles générales sont dans le [README principal](../README.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire**.\n{commun}\n| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |\n|---|---|---|---|---|---|\n" + "\n".join(A) + "\n\n" + "\n".join(B))
+    n = [sum(k in e for e in E) for k in ("à faire", "reçue", "attendre")]; T.append(f"| {rang} | [Épisode {ep} : « {GP.TITRE[ep]} »](episode_{ep}/README.md) | {n[0]} | {n[1]} | {n[2]} |"); print(ep, len(Q), "plans :", n)
+open(SOR + "/README.md", "w").write(RACINE.replace("{T}", "\n".join(T))); json.dump(O, open(SOR + "/ordres.json", "w"), ensure_ascii=False, indent=1); print("total", len(O))

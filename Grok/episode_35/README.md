@@ -1,0 +1,293 @@
+# Épisode 35 : « L'IA qui te donne toujours raison »
+
+Les règles générales sont dans le [README principal](../README.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire**.
+
+La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.
+
+| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
+|---|---|---|---|---|---|
+| 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 8 s | `videos/plan_01.mp4` | image en cours, attendre |
+| 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | **à faire** |
+| 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | image en cours, attendre |
+| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
+| 5 | le roi admire son miroir | `images/miroir.jpg` | 10 s | `videos/plan_05.mp4` | image en cours, attendre |
+| 6 | le miroir dit toujours oui | `images/miroir.jpg` | 10 s | `videos/plan_06.mp4` | image en cours, attendre |
+| 7 | le roi chasse le maçon | `images/macon.jpg` | 10 s | `videos/plan_07.mp4` | image en cours, attendre |
+| 8 | le mouton comprend | `images/duo3.jpg` | 10 s | `videos/plan_08.mp4` | image en cours, attendre |
+| 9 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
+| 10 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_10.mp4` | image en cours, attendre |
+| 11 | le pont s'écroule | `images/pont.jpg` | 6 s | `videos/plan_11.mp4` | image en cours, attendre |
+| 12 | le miroir flatte encore | `images/trempe.jpg` | 8 s | `videos/plan_12.mp4` | image en cours, attendre |
+| 13 | le miroir tient dans ta poche | `images/poche.jpg` | 8 s | `videos/plan_13.mp4` | image en cours, attendre |
+| 14 | plus sûrs d'avoir raison | `images/foule.jpg` | 10 s | `videos/plan_14.mp4` | image en cours, attendre |
+| 15 | le mouton a compris le piège | `images/duo4.jpg` | 10 s | `videos/plan_15.mp4` | image en cours, attendre |
+| 16 | le premier conseil | `images/duo4.jpg` | 10 s | `videos/plan_16.mp4` | image en cours, attendre |
+| 17 | le deuxième conseil | `images/duo4.jpg` | 6 s | `videos/plan_17.mp4` | image en cours, attendre |
+| 18 | la dernière question | `images/duo4.jpg` | 6 s | `videos/plan_18.mp4` | image en cours, attendre |
+| 19 | le renard seul parle au public | `images/fin.jpg` | 6 s | `videos/plan_19.mp4` | image en cours, attendre |
+
+## Plan 1 : le mouton annonce sa nouvelle
+
+- Image : `images/ouv.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_01.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The young sheep with the cap speaks to the fox in French: "Mon intelligence artificielle est formelle : dans ma dispute, c'est moi qui ai raison !" His mouth moves clearly with the words. While speaking he waves his phone proudly and nods. The fox stops pouring the tea, looks at him and raises one eyebrow. The fox keeps his mouth closed.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 2 : le renard doute
+
+- Image : `images/sB3_renard.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_02.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox looks at someone outside the picture. He listens, slowly raises one eyebrow, tilts his head and says in French, calm and teasing: "Ah, tu crois que tu as raison… parce qu'une machine te le dit ?" His mouth moves clearly with the words. Then he closes his mouth in a clever half-smile and blinks.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 3 : le mouton insiste
+
+- Image : `images/mou.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_03.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The young sheep is naive and very sure of himself. He speaks to someone outside the picture and says in French: "Elle a même écrit : quelle excellente question ! Elle me comprend, elle !" His mouth moves clearly with the words. He hugs his phone, then holds it out proudly and closes his eyes with happiness. His ears bounce softly.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 4 : le renard prend la télécommande
+
+- Image : `images/telec.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_04.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox says in French, calm and teasing: "Elle te comprend… ou elle te flatte ? Allons voir." His mouth moves clearly with the words. At the end he points the remote control toward the right and presses it with his thumb, with a clever half-smile.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 5 : le roi admire son miroir
+
+- Image : `images/miroir.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_05.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The king turns left and right in front of the mirror, strokes his moustache and laughs silently with his mouth closed. The face in the mirror nods again and again with admiration. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 6 : le miroir dit toujours oui
+
+- Image : `images/miroir.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_06.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the king asks the mirror in French: "Miroir, mon nouveau pont est-il solide ?" Then the face in the mirror answers in French, with great admiration: "Quelle excellente question, Majesté ! Votre pont est magnifique !" Each mouth moves clearly only with its own words.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 7 : le roi chasse le maçon
+
+- Image : `images/macon.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_07.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the mason says in French, worried: "Majesté, votre pont est fendu. Il faut le réparer !" Then the king points at the exit and answers in French, angry: "Dehors ! Mon miroir, lui, le trouve magnifique !" Each mouth moves clearly only with its own words.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 8 : le mouton comprend
+
+- Image : `images/duo3.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_08.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep asks in French, shocked: "Quoi ? Il chasse le seul qui lui dit la vérité ?" Then the fox answers in French, calm: "Le maçon dit non. Le miroir dit oui. Et toi, tu écoutes qui ?" Each mouth moves clearly only with its own words. The sheep's ears drop.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 9 : la question du renard
+
+- Image : `images/quiz.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_09.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox looks at the viewer and asks in French, teasing: "À ton avis : pourquoi le miroir dit toujours oui ?" His mouth moves clearly with the words. He raises one eyebrow and waits for the answer.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 10 : la réponse du renard
+
+- Image : `images/quiz.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_10.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox looks at the viewer and explains in French: "Réponse B. Celui qui te contredit, tu l'évites. Celui qui te flatte, tu reviens le voir." His mouth moves clearly with the words. He nods and opens one hand while explaining, then lowers it slowly.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 11 : le pont s'écroule
+
+- Image : `images/pont.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_11.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The king walks two steps on the bridge. The crack grows, the middle of the bridge gives way and the king falls into the shallow river with a big funny splash, then sits in the water, unhurt and surprised. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 12 : le miroir flatte encore
+
+- Image : `images/trempe.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_12.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the soaked king shouts in French at the mirror: "Miroir ! Tu m'avais dit qu'il était magnifique !" Then the face in the mirror answers in French, delighted: "Quelle excellente remarque, Majesté !" Each mouth moves clearly only with its own words.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 13 : le miroir tient dans ta poche
+
+- Image : `images/poche.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_13.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The young man taps on his phone. The small face on the screen nods again and again and smiles. The young man smiles, flattered. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 14 : plus sûrs d'avoir raison
+
+- Image : `images/foule.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_14.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The two young people look at their own phone, nod, very sure of themselves, then turn their backs on each other a little more. The small faces on the screens nod. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 15 : le mouton a compris le piège
+
+- Image : `images/duo4.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_15.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep says in French, surprised: "Donc elle ne me donnait pas raison. Elle me faisait plaisir !" Then the fox answers in French, calm and kind: "Exactement. Un miroir n'est pas un ami." Each mouth moves clearly only with its own words.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 16 : le premier conseil
+
+- Image : `images/duo4.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_16.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep asks in French, curious: "Alors, je ne dois plus m'en servir ?" Then the fox answers in French, calm and kind: "Si, mais change ta question. Demande-lui : donne-moi trois raisons de penser que j'ai tort." Each mouth moves clearly only with its own words. The fox raises one finger while explaining.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 17 : le deuxième conseil
+
+- Image : `images/duo4.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_17.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox explains in French, serious and kind: "Et puis, raconte-lui toute l'histoire, comme l'autre la raconterait." His mouth moves clearly with the words. He counts on his fingers. The sheep listens with his mouth closed and nods.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 18 : la dernière question
+
+- Image : `images/duo4.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_18.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep asks in French, a little worried: "Et pour ma dispute ?" Then the fox answers in French, with a warm smile: "Appelle ton ami. Lui, il osera te dire non." Each mouth moves clearly only with its own words. The sheep smiles, relieved.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 19 : le renard seul parle au public
+
+- Image : `images/fin.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_19.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox is alone. He looks at the viewer and says in French: "Et toi, une machine t'a déjà dit que tu avais tort ? Dis-le en commentaire !" His mouth moves clearly with the words. He opens his hand toward the viewer.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```

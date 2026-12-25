@@ -1,0 +1,293 @@
+# Épisode 41 : « L'appli de rencontre »
+
+Les règles générales sont dans le [README principal](../README.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire**.
+
+La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.
+
+| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
+|---|---|---|---|---|---|
+| 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 8 s | `videos/plan_01.mp4` | image en cours, attendre |
+| 2 | le renard doute | `images/ren2.jpg` | 6 s | `videos/plan_02.mp4` | image en cours, attendre |
+| 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | image en cours, attendre |
+| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
+| 5 | un sou par rendez-vous | `images/marieuse.jpg` | 6 s | `videos/plan_05.mp4` | image en cours, attendre |
+| 6 | l'horloger demande de l'aide | `images/bureau.jpg` | 6 s | `videos/plan_06.mp4` | image en cours, attendre |
+| 7 | j'en ai cent | `images/bureau.jpg` | 10 s | `videos/plan_07.mp4` | image en cours, attendre |
+| 8 | elle garde la bonne pour la fin | `images/carnet.jpg` | 6 s | `videos/plan_08.mp4` | image en cours, attendre |
+| 9 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_09.mp4` | image en cours, attendre |
+| 10 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
+| 11 | la réponse du renard | `images/quiz2.jpg` | 6 s | `videos/plan_11.mp4` | image en cours, attendre |
+| 12 | au soixantième rendez-vous | `images/banc.jpg` | 10 s | `videos/plan_12.mp4` | image en cours, attendre |
+| 13 | le carnet tient dans un téléphone | `images/tel.jpg` | 6 s | `videos/plan_13.mp4` | image en cours, attendre |
+| 14 | 51 minutes par jour | `images/fatigue.jpg` | 10 s | `videos/plan_14.mp4` | image en cours, attendre |
+| 15 | le mouton a compris le piège | `images/duo2.jpg` | 10 s | `videos/plan_15.mp4` | image en cours, attendre |
+| 16 | le premier conseil | `images/duo2.jpg` | 10 s | `videos/plan_16.mp4` | image en cours, attendre |
+| 17 | le deuxième conseil | `images/duo2.jpg` | 6 s | `videos/plan_17.mp4` | image en cours, attendre |
+| 18 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_18.mp4` | image en cours, attendre |
+| 19 | le renard seul parle au public | `images/fin2.jpg` | 6 s | `videos/plan_19.mp4` | image en cours, attendre |
+
+## Plan 1 : le mouton annonce sa nouvelle
+
+- Image : `images/ouv.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_01.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The young sheep with the cap speaks to the fox in French: "Cette fois, je vais trouver l'amour ! J'ai déjà regardé trois cents profils aujourd'hui !" His mouth moves clearly with the words. He sighs with love, then speaks with enthusiasm and scrolls on his phone with his thumb. The fox puts his chess piece down and raises one eyebrow. The fox keeps his mouth closed.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 2 : le renard doute
+
+- Image : `images/ren2.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_02.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox looks at someone outside the picture. He listens, slowly raises one eyebrow, tilts his head and says in French, calm and teasing: "Ah, tu crois que l'appli veut que tu trouves l'amour ?" His mouth moves clearly with the words. Then he closes his mouth in a clever half-smile and blinks.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 3 : le mouton insiste
+
+- Image : `images/mou.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_03.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The young sheep is naive and very sure of himself. He speaks to someone outside the picture and says in French: "Bien sûr ! C'est écrit dessus : faite pour les rencontres !" His mouth moves clearly with the words. He points at his phone, then puts his hand on his heart and smiles. His ears bounce softly.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 4 : le renard prend la télécommande
+
+- Image : `images/telec.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_04.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox says in French, calm and teasing: "Et si tu trouves quelqu'un, tu fais quoi de l'appli ? Allons voir." His mouth moves clearly with the words. At the end he points the remote control toward the right and presses it with his thumb, with a clever half-smile.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 5 : un sou par rendez-vous
+
+- Image : `images/marieuse.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_05.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The matchmaker presents the two shy people to each other with a big gesture. They greet each other shyly. She receives one coin in her hand and closes her fingers on it. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 6 : l'horloger demande de l'aide
+
+- Image : `images/bureau.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_06.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The shy watchmaker bows, adjusts his glasses and joins his hands. The matchmaker looks at him from head to toe and nods with interest. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 7 : j'en ai cent
+
+- Image : `images/bureau.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_07.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the watchmaker asks in French, shy: "Vous connaissez quelqu'un pour moi, madame ?" Then the matchmaker pats her big notebook and answers in French, enthusiastic: "Quelqu'un ? J'en ai cent ! Revenez demain, on commence par la première !" Each mouth moves clearly only with its own words.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 8 : elle garde la bonne pour la fin
+
+- Image : `images/carnet.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_08.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The matchmaker looks at the portrait, looks around, puts one finger on her lips and slowly closes the notebook with a sly smile. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 9 : le mouton comprend
+
+- Image : `images/duo4.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_09.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep asks in French, shocked: "Mais… pourquoi elle ne lui dit pas tout de suite ?" Then the fox answers in French, calm: "Parce qu'un homme marié ne donne plus de sou." Each mouth moves clearly only with its own words. The sheep's ears drop.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 10 : la question du renard
+
+- Image : `images/quiz2.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_10.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox looks at the viewer and asks in French, teasing: "À ton avis : quand est-ce que l'appli gagne le plus d'argent ?" His mouth moves clearly with the words. He raises one eyebrow and waits for the answer.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 11 : la réponse du renard
+
+- Image : `images/quiz2.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_11.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox looks at the viewer and explains in French: "Réponse B. Elle gagne quand tu cherches. Pas quand tu trouves." His mouth moves clearly with the words. He nods and opens one hand while explaining, then lowers it slowly.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 12 : au soixantième rendez-vous
+
+- Image : `images/banc.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_12.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the young woman plays the violin softly and the tired watchmaker sighs, then hears her and slowly turns his head toward her, for six seconds. Then he says in French, moved: "Oh… vous jouez depuis longtemps ?" Only his mouth moves with the words. Leaves fall gently.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 13 : le carnet tient dans un téléphone
+
+- Image : `images/tel.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_13.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The young man moves his thumb on the phone. On the screen the tiny matchmaker turns the pages of her notebook and invites him to look again. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 14 : 51 minutes par jour
+
+- Image : `images/fatigue.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_14.mp4`
+
+```
+Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The two young people scroll with their thumbs, yawn one after the other and sink a little deeper into the sofa, without seeing each other. Nobody speaks, all mouths stay closed. No voice.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 15 : le mouton a compris le piège
+
+- Image : `images/duo2.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_15.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep says in French, surprised: "Alors, on ne trouve jamais personne ?" Then the fox answers in French, calm and kind: "Si, beaucoup de gens trouvent. Mais c'est toi qui dois décider quand t'arrêter." Each mouth moves clearly only with its own words.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 16 : le premier conseil
+
+- Image : `images/duo2.jpg`
+- Durée : 10 secondes
+- Fichier à déposer : `videos/plan_16.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep asks in French, curious: "D'accord ! Comment je fais ?" Then the fox answers in French, calm and kind: "Dix minutes par jour, pas plus. Et peu de conversations à la fois." Each mouth moves clearly only with its own words. The fox raises one finger while explaining.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 17 : le deuxième conseil
+
+- Image : `images/duo2.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_17.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox explains in French, serious and kind: "Si quelqu'un te plaît, propose vite un café, dans un lieu public." His mouth moves clearly with the words. He counts on his fingers. The sheep listens with his mouth closed and nods.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 18 : la dernière question
+
+- Image : `images/duo2.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_18.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+First the sheep asks in French, a little worried: "Et si personne ne me répond ?" Then the fox answers in French, with a warm smile: "Ferme l'appli, et va là où les gens font ce que tu aimes." Each mouth moves clearly only with its own words. The sheep smiles, relieved.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```
+
+## Plan 19 : le renard seul parle au public
+
+- Image : `images/fin2.jpg`
+- Durée : 6 secondes
+- Fichier à déposer : `videos/plan_19.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox is alone. He looks at the viewer and says in French: "Et toi, tu as rencontré quelqu'un sans appli ? Raconte-le en commentaire !" His mouth moves clearly with the words. He opens his hand toward the viewer.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No music, no text on screen, no new character.
+```

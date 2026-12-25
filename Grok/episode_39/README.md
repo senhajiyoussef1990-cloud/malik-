@@ -1,6 +1,6 @@
 # Épisode 39 : « Coucou, j'ai changé de numéro »
 
-Les règles générales sont dans le [README principal](../README.md). Faire seulement les plans marqués **à faire**.
+Les règles générales sont dans le [README principal](../README.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire**.
 
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|
