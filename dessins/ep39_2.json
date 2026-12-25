@@ -1,0 +1,211 @@
+[
+ {
+  "nom": "nb_bourse_nue",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_bourse.png"
+  ],
+  "prompt": "Remove the face completely: no eyes, no eyebrows, no nose, no mouth. The front of the purse is plain smooth grey leather. Everything else stays exactly the same: the purse, its metal clasp, the coins. The coins are light grey. Strictly black, white and grey. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_grandmere_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_grandmere_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only her head, neck and the sleeveless body of her clothes remain, with the light buttoned cardigan and the dark skirt, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_grandmere_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_grandmere_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the white lace collar around the empty neck opening. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_grandmere_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_grandmere_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_grandmere_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_grandmere_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_grandmere_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_grandmere_tete.png"
+  ],
+  "prompt": "Change only the eyes: both her eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_grandmere_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_grandmere_tete.png"
+  ],
+  "prompt": "Change only the mouth: her mouth is now closed in a happy smile, lips together. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_facteur_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_facteur_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no jacket sleeves, no hands, no cuffs. His head, his cap, his moustache, his dark uniform jacket with its light buttons, the strap across the chest and the leather mail bag on his hip stay exactly the same, closed by a complete dark ink outline on both sides from the shoulders down. The place where the arms were shows only the plain white background. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_facteur_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_facteur_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the dark jacket collar and the tie. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_facteur_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_facteur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. His long light moustache stays exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_facteur_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_facteur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. His long light moustache stays exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_facteur_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_facteur_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_facteur_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_facteur_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now closed in a happy smile, lips together. His long light moustache stays exactly the same. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_petitfils_sansbras",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_petitfils_buste.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no gloves, no cuffs. Only his head, neck and the sleeveless body of his clothes remain, with the light shirt, the dark suspenders and the checked trousers, closed by a complete dark ink outline on both sides from the shoulders down. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_petitfils_corps",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_petitfils_sansbras.png"
+  ],
+  "prompt": "Remove the head completely: no head, no hat, no hair, no face, no beard, no neck. Only the headless clothes and body remain, with an empty open collar. Plain white background where the head was. Keep the light shirt collar. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 832,
+  "ref_h": 832,
+  "graine": 1
+ },
+ {
+  "nom": "nb_petitfils_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_petitfils_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_petitfils_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_petitfils_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_petitfils_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_petitfils_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "nb_petitfils_tete_ferme",
+  "refs": [
+   "/home/user/malik-/dessins/zones/nb_petitfils_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now closed in a happy smile, lips together. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same black, white and grey colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ }
+]
