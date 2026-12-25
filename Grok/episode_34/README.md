@@ -25,13 +25,13 @@ La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : 
 | 16 | aujourd'hui, la porte, c'est ton téléphone | `images/ecran.jpg` | 8 s | `videos/plan_16.mp4` | image en cours, attendre |
 | 17 | le message part à des milliers de gens | `images/ecran.jpg` | 6 s | `videos/plan_17.mp4` | image en cours, attendre |
 | 18 | le faux conseiller de la banque | `images/banque.jpg` | 8 s | `videos/plan_18.mp4` | image en cours, attendre |
-| 19 | le mouton a compris le piège | `images/duo2.jpg` | 10 s | `videos/plan_19.mp4` | **à faire** |
-| 20 | et si j'attends vraiment un colis ? | `images/duo2.jpg` | 6 s | `videos/plan_20.mp4` | **à faire** |
-| 21 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_21.mp4` | **à faire** |
-| 22 | le deuxième conseil | `images/duo2.jpg` | 6 s | `videos/plan_22.mp4` | **à faire** |
-| 23 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_23.mp4` | **à faire** |
-| 24 | le renard seul parle au public | `images/fin2.jpg` | 6 s | `videos/plan_24.mp4` | **à faire** |
-| 25 | la phrase de fin, renard debout | `images/fin2.jpg` | 8 s | `videos/plan_25.mp4` | **à faire** |
+| 19 | le mouton a compris le piège | `images/duo2.jpg` | 10 s | `videos/plan_19.mp4` | vidéo reçue |
+| 20 | et si j'attends vraiment un colis ? | `images/duo2.jpg` | 6 s | `videos/plan_20.mp4` | vidéo reçue |
+| 21 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_21.mp4` | vidéo reçue |
+| 22 | le deuxième conseil | `images/duo2.jpg` | 6 s | `videos/plan_22.mp4` | vidéo reçue |
+| 23 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_23.mp4` | vidéo reçue |
+| 24 | le renard seul parle au public | `images/fin2.jpg` | 6 s | `videos/plan_24.mp4` | vidéo reçue |
+| 25 | la phrase de fin, renard debout | `images/fin2.jpg` | 8 s | `videos/plan_25.mp4` | vidéo reçue |
 
 ## Plan 1 : le mouton annonce sa nouvelle
 
