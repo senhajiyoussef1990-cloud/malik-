@@ -68,7 +68,7 @@ def p_jamais(t):
     return im
 def p_valide(t):
     """« Et si tu as déjà validé, préviens ta banque tout de suite, puis porte plainte. »"""
-    c = C["valide"]; q = "s17a"; im, m, z = salon(t, c, C["fache"] - c, "r_droite"); a_ = mot(q, "préviens") - .15; b_ = mot(q, "porte") - .15; r_perche(im, m, z, t, c, [(c, "menton"), (a_, "haut"), (b_, "ouvre")], [(c, "croise"), (a_, "hanche"), (b_, "ouvre")], k=q, g=20); pop(im, etape(0, "Préviens ta banque, vite", "oui"), t, a_, 540, 180, 0, 1, .36); pop(im, etape(1, "Porte plainte", "oui"), t, b_, 540, 330, 0, 1, .36); return im
+    c = C["valide"]; q = "s17a"; im, m, z = salon(t, c, C["fache"] - c, "r_droite"); a_ = mot(q, "préviens") - .15; b_ = mot(q, "porte") - .15; r_perche(im, m, z, t, c, [(c, "menton"), (a_, "haut"), (b_, "ouvre")], [(c, "croise"), (a_, "hanche")], k=q, g=20); pop(im, etape(0, "Préviens ta banque, vite", "oui"), t, a_, 540, 180, 0, 1, .36); pop(im, etape(1, "Porte plainte", "oui"), t, b_, 540, 330, 0, 1, .36); return im
 def p_fache(t): c = C["fache"]; q = "s17b"; im, m, z = salon(t, c, C["mieux"] - c, "assis"); m_assis(im, m, z, t, c, [(c, "genou"), (T[q] + .1, "tete")], [(c, "tel")], k=q, muet="ferme", g=21, oreilles_=9, yeux=lambda v: "choc" if v > T[q] + .4 else "base"); return im
 def p_mieux(t):
     c = C["mieux"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_droite"); v_ = mot(q, "temps") - .3; r_perche(im, m, z, t, c, [(c, "genou"), (T[q] + .05, "ouvre"), (v_, "croise")], [(c, "genou"), (v_, "croise")], k=q, g=22, yeux=lambda v: "camera")
@@ -97,7 +97,7 @@ def porte_coffre(h=250, px=412, py=640):
 def toctoc(im, t, t0, x, y, n=5, d=.26):
     for i in range(n):
         u = (t - t0 - d * i) / .5
-        if 0 < u < 1: HB.tourne(im, HB.texte("TOC !", 120, (250, 250, 250), 11), x + 150 * (h01(7, i) - .5), y - 110 * u + 120 * (h01(8, i) - .5), r(min(1, u * 3)), 24 * (h01(9, i) - .5), 1 - ss(seg(u, .6, 1)))
+        if 0 < u < 1: HB.tourne(im, HB.texte("TOC !", 120, (250, 250, 250), 11), x + (-62, 62)[i % 2] + 30 * (h01(7, i) - .5), y - 110 * u + (-95, 95)[i % 2], r(min(1, u * 3)), 24 * (h01(9, i) - .5), 1 - ss(seg(u, .6, 1)))
 def p_coffre(t):
     """« une fermière garde son or dans un coffre. La nuit, un veilleur protège le village. »"""
     c = C["coffre"]; q = "s03a"; nu = mot(q, "nuit") - .4
@@ -125,7 +125,7 @@ def p_disparu(t):
     return im
 def p_nuit2(t):
     """« on tambourine encore. Mais cette fois, la fermière garde sa porte fermée. »"""
-    c = C["nuit2"]; q = "s11a"; ta = mot(q, "tambourine") - .4; fo = mot(q, "fermière") - .3; im, m, z = CHAMBRE(1.04, 545, 950, t, NUIT2, 6.); fermiere(im, m, z, t, c, [(c, "haut"), (fo, "hanche")], [(c, "bas"), (fo, "hanche")], x=780, g=31, muet=lambda v: "o" if v < fo else "ferme"); toctoc(im, t, ta, 260, 900, 9, .24); return im
+    c = C["nuit2"]; q = "s11a"; ta = mot(q, "tambourine") - .4; fo = mot(q, "fermière") - .3; im, m, z = CHAMBRE(1.04, 545, 950, t, NUIT2, 6.); fermiere(im, m, z, t, c, [(c, "haut"), (fo, "hanche")], [(c, "bas"), (fo, "hanche")], x=780, g=31, muet=lambda v: "o" if v < fo else "ferme"); toctoc(im, t, ta, 236, 760, 9, .24); return im
 def p_attendez(t):
     c = C["attendez"]; q = "s12a"; v_ = mot(q, "vrai") - .2; im, m, z = CHAMBRE(1.46, 740, 860, t, c, C["tel"] - c, .05); fermiere(im, m, z, t, c, [(c, "haut"), (v_, "doigt")], [(c, "hanche")], x=780, k=q, amp=1.4, g=32); pop(im, X.bulle("ATTENDEZ LÀ !", 100, 1), t, T[q], 380, 300, -3 + TOUR(t)) if t < v_ else pop(im, X.bulle("AU VRAI VEILLEUR !", 84, 1), t, v_, 400, 300, -3 + TOUR(t)); return im
 
