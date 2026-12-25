@@ -1,0 +1,90 @@
+[
+ {
+  "nom": "n_mouton_sb",
+  "refs": [
+   "/home/user/malik-/dessins/brut/n_mouton_debout.png"
+  ],
+  "prompt": "Remove both arms completely: no sleeves, no hands, no cuffs. The front of the orange herringbone vest is fully visible, closed by a complete dark ink outline on both sides and around both armholes. Plain white background where the arms were. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "n_mouton_panique",
+  "refs": [
+   "/home/user/malik-/dessins/brut/n_mouton_debout.png"
+  ],
+  "prompt": "Change only the arms: he now raises both forearms, away from his body, both open hands at shoulder height beside him, palms forward, fingers spread, alarmed. The hands do not touch or cover his head, neck or vest. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 832,
+  "h": 1216,
+  "ref_h": 1216,
+  "graine": 1
+ },
+ {
+  "nom": "n_mouton_tete_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/n_mouton_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now only slightly open, a small flat opening, as if saying the sound 'eh'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "n_mouton_tete_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/n_mouton_tete.png"
+  ],
+  "prompt": "Change only the mouth: his mouth is now a small round O, as if saying the sound 'oo'. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "n_mouton_tete_a",
+  "refs": [
+   "/home/user/malik-/dessins/zones/n_mouton_tete.png"
+  ],
+  "prompt": "Change only the mouth: he is speaking, mouth open in a medium rounded shape, a bit of tongue visible, lower jaw slightly lowered. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "n_mouton_tete_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/n_mouton_tete.png"
+  ],
+  "prompt": "Change only the eyes: both his eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "n_mouton_tete_doux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/n_mouton_tete.png"
+  ],
+  "prompt": "Change only the eyebrows: thin soft eyebrows, slightly raised, a naive, kind and curious expression, not angry at all. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ },
+ {
+  "nom": "n_mouton_tete_choc",
+  "refs": [
+   "/home/user/malik-/dessins/zones/n_mouton_tete.png"
+  ],
+  "prompt": "Change only the eyes and the eyebrows: eyes wide open, alarmed, eyebrows raised very high. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same clothes, plain white background.",
+  "l": 640,
+  "h": 640,
+  "ref_h": 640,
+  "graine": 1
+ }
+]
