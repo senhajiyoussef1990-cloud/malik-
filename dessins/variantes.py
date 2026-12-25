@@ -11,17 +11,22 @@ VR = " Keep everything else exactly identical: same head, same face, same body, 
 N = {"mouton": "sheep", "renard": "fox"}
 # scène : personnage : (cadre du fond vert (x, y, côté), cadre de la tête (x, y, côté), variantes)
 TAILLE = 576
-S = {"sA_duo": {"mouton": ((300, 425, 468), (440, 435, 270), ("mi", "o", "a", "yeux", "choc")), "renard": ((70, 445, 330), (100, 452, 230), ("yeux",))}}
+S = {"sA_duo": {"mouton": ((300, 425, 468), (440, 435, 270), ("mi", "o", "a", "yeux", "choc")), "renard": ((70, 445, 330), (100, 452, 230), ("yeux",))},
+     "sB3_renard": {"renard": ((0, 40, 768), (340, 225, 370), ("mi", "o", "a", "yeux", "sourcil"))},
+     "sC_mouton": {"mouton": ((40, 265, 680), (255, 415, 330), ("mi", "o", "a", "yeux"))}}
 # poses dessinées à partir du personnage sur fond vert : nom : (personnage, consigne)
 G = {"sA_duo": {"mouton": {"p1i": "Change only his arm on the left side of the picture, the arm without the phone: it is now half raised, the elbow bent beside his body, the open hand at shoulder height, away from his face and his ear, palm forward. The hand holding the phone does not move.",
-                          "p1": "Change only his arm on the left side of the picture, the arm without the phone: it is now raised high beside him, the open hand at the height of his eyes, well away from his head and his ear, palm forward, fingers spread, an alarmed gesture. The hand holding the phone does not move."}}}
+                          "p1": "Change only his arm on the left side of the picture, the arm without the phone: it is now raised high beside him, the open hand at the height of his eyes, well away from his head and his ear, palm forward, fingers spread, an alarmed gesture. The hand holding the phone does not move."}},
+     "sC_mouton": {"mouton": {"p1i": "Change only his arm on the right side of the picture, the arm without the phone: the elbow is bent beside his body and the loosely closed hand is at chest height, away from his body, as if about to rise. The hand holding the phone does not move.",
+                              "p1": "Change only his arm on the right side of the picture, the arm without the phone: the elbow is bent beside his body and the hand is raised at the height of his shoulder, away from his ear, the index finger pointing up and the other fingers closed. The hand holding the phone does not move."}}}
+FAUTEUIL = "Remove the fox completely, with his clothes and his hands. Show the empty burgundy leather wing armchair where he was sitting: its tufted back and seat continue naturally, and the wall and the mirror behind it. Keep everything else exactly identical: same framing, same light, same line style, same colors."
 def crop(sc, n, c, k): x, y, l = c; f = f"{ICI}/zones/{n}.png"; cv2.imwrite(f, cv2.resize(lis(sc)[y:y + l, x:x + l], (k, k), interpolation=cv2.INTER_CUBIC)); return f
 def liste(sc):
     L = []
     for q, (cv_, ct, vs) in S[sc].items():
         f = crop(sc, f"{sc}_{q}_tete", ct, TAILLE); L += [dict(nom=f"{sc}_{q}_{v}", refs=[f], prompt=V[v].format(N[q]) + RESTE, l=TAILLE, h=TAILLE, ref_h=TAILLE, graine=1) for v in vs]
         L.append(dict(nom=f"{sc}_{q}_vert", refs=[crop(sc, f"{sc}_{q}_cadre", cv_, 768)], prompt=f"Keep only the {N[q]}. " + VERT.replace("the character", f"the {N[q]}"), l=768, h=768, ref_h=768, graine=1))
-        L.append(dict(nom=f"{sc}_{q}_fond", refs=[f"{ICI}/zones/{sc}_{q}_cadre.png"], prompt=FOND.format(N[q]), l=768, h=768, ref_h=768, graine=1))
+        L.append(dict(nom=f"{sc}_{q}_fond", refs=[f"{ICI}/zones/{sc}_{q}_cadre.png"], prompt=FAUTEUIL if q == "renard" else FOND.format(N[q]), l=768, h=768, ref_h=768, graine=1))
         L += [dict(nom=f"{sc}_{q}_{p}", refs=[f"{ICI}/brut/{sc}_{q}_vert.png"], prompt=c + VR, l=768, h=768, ref_h=768, graine=1) for p, c in G.get(sc, {}).get(q, {}).items()]
     json.dump(L, open(f"{ICI}/var_{sc}.json", "w"), ensure_ascii=False, indent=1); print(sc, len(L))
 if __name__ == "__main__": [liste(s) for s in ARGS]

@@ -1,0 +1,79 @@
+[
+ {
+  "nom": "sB3_renard_renard_mi",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sB3_renard_renard_tete.png"
+  ],
+  "prompt": "Change only the mouth of the fox: the mouth is now only slightly open, a small flat dark opening, as if saying the sound 'eh'. It is a simple classic cartoon mouth drawn with a dark outline: no lips, no lipstick, no pink around the mouth. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 576,
+  "h": 576,
+  "ref_h": 576,
+  "graine": 1
+ },
+ {
+  "nom": "sB3_renard_renard_o",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sB3_renard_renard_tete.png"
+  ],
+  "prompt": "Change only the mouth of the fox: the mouth is now a small round dark O, as if saying the sound 'oo'. It is a simple classic cartoon mouth drawn with a dark outline: no lips, no lipstick, no pink around the mouth. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 576,
+  "h": 576,
+  "ref_h": 576,
+  "graine": 1
+ },
+ {
+  "nom": "sB3_renard_renard_a",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sB3_renard_renard_tete.png"
+  ],
+  "prompt": "Change only the mouth of the fox: he is speaking, mouth open in a medium rounded dark shape with a small tongue inside, lower jaw slightly lowered. It is a simple classic cartoon mouth drawn with a dark outline: no lips, no lipstick, no pink around the mouth. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 576,
+  "h": 576,
+  "ref_h": 576,
+  "graine": 1
+ },
+ {
+  "nom": "sB3_renard_renard_yeux",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sB3_renard_renard_tete.png"
+  ],
+  "prompt": "Change only the eyes of the fox: both eyes are now fully closed, eyelids down, blinking. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 576,
+  "h": 576,
+  "ref_h": 576,
+  "graine": 1
+ },
+ {
+  "nom": "sB3_renard_renard_sourcil",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sB3_renard_renard_tete.png"
+  ],
+  "prompt": "Change only the eyebrows and the eyes of the fox: one eyebrow is raised very high in doubt. Keep everything else exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light, same clothes, same background.",
+  "l": 576,
+  "h": 576,
+  "ref_h": 576,
+  "graine": 1
+ },
+ {
+  "nom": "sB3_renard_renard_vert",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sB3_renard_renard_cadre.png"
+  ],
+  "prompt": "Keep only the fox. Replace the whole background with one plain flat pure bright green color (#00FF00), no scenery, no furniture, no lamp, no curtain, no shadow. Keep the fox exactly identical: same drawing, same position, same size, same framing, same line style, same colors, same light on the fox, same hands and objects in the hands.",
+  "l": 768,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ },
+ {
+  "nom": "sB3_renard_renard_fond",
+  "refs": [
+   "/home/user/malik-/dessins/zones/sB3_renard_renard_cadre.png"
+  ],
+  "prompt": "Remove the fox completely, with his clothes and his hands. Show the empty burgundy leather wing armchair where he was sitting: its tufted back and seat continue naturally, and the wall and the mirror behind it. Keep everything else exactly identical: same framing, same light, same line style, same colors.",
+  "l": 768,
+  "h": 768,
+  "ref_h": 768,
+  "graine": 1
+ }
+]
