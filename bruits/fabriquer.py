@@ -48,7 +48,7 @@ def son_canal(nom, n, r, commun):
     if nom == "blanc":
         return b(lambda f: ph(f, 40) * pb(f, 12000))
     if nom == "blanc-doux":
-        return b(lambda f: ph(f, 60) * pb(f, 1800, 1) * pb(f, 7000))
+        return b(lambda f: ph(f, 400, 3) * pb(f, 3000, 1) * pb(f, 8000))
     if nom == "rose":
         return b(lambda f: f ** -0.5 * ph(f, 35) * pb(f, 12000))
     if nom == "brun":
