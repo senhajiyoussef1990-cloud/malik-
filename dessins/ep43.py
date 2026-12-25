@@ -74,9 +74,9 @@ def p_toi(t):
 
 # --------------------------------------------------------------- la fable : le marchand de casseroles
 FOIRE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_foire"), z, cx, cy, t, c, d, zoom)
-def forain(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=.96, **o): return jeu_nb(im, m, z, "forain", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def dame(im, m, z, t, c, gauche=None, droite=None, x=810, y=1705, e=.95, **o): return jeu_nb(im, m, z, "dame43", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def gamin(im, m, z, t, c, gauche=None, droite=None, x=780, y=1705, e=.74, **o): return jeu_nb(im, m, z, "gamin", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def forain(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=.96, **o): return ep43_rig.jeu(im, m, z, "forain", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def dame(im, m, z, t, c, gauche=None, droite=None, x=810, y=1705, e=.95, **o): return ep43_rig.jeu(im, m, z, "dame43", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def gamin(im, m, z, t, c, gauche=None, droite=None, x=780, y=1705, e=.74, **o): return ep43_rig.jeu(im, m, z, "gamin", t, c, gauche, droite, x=x, y=y, e=e, **o)
 @functools.lru_cache(8)
 def objet_nb(nom, h, e=0): c = X.reduit(net(nom), h); return X.contour(c, e) if e else c
 def roue_nb(im, m, z, a, x=560, y=820, l=560, cases=("GAGNÉ",) * 8, sol=1690):
