@@ -24,7 +24,7 @@ La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : 
 | 15 | confiez-moi vos économies | `images/garde.jpg` | 6 s | `videos/plan_15.mp4` | image en cours, attendre |
 | 16 | aujourd'hui, la porte, c'est ton téléphone | `images/ecran.jpg` | 8 s | `videos/plan_16.mp4` | **à faire** |
 | 17 | le message part à des milliers de gens | `images/ecran.jpg` | 6 s | `videos/plan_17.mp4` | **à faire** |
-| 18 | le faux conseiller de la banque | `images/banque.jpg` | 8 s | `videos/plan_18.mp4` | image en cours, attendre |
+| 18 | le faux conseiller de la banque | `images/banque.jpg` | 8 s | `videos/plan_18.mp4` | **à faire** |
 | 19 | le mouton a compris le piège | `images/duo2.jpg` | 10 s | `videos/plan_19.mp4` | vidéo reçue |
 | 20 | et si j'attends vraiment un colis ? | `images/duo2.jpg` | 6 s | `videos/plan_20.mp4` | vidéo reçue |
 | 21 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_21.mp4` | vidéo reçue |
