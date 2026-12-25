@@ -9,6 +9,7 @@ MOTS = json.load(open(SB + NOM + '/voix/repliques.json')); ET = json.load(open(S
 # accroche : (instant dans la séquence, durée) ; la dernière image va jusqu'au bout. FINV : images derrière la carte de fin. COUPE : fin avancée (Shorts < 3 min)
 A = dict(   # dernière valeur : instant de l'image de couverture (l'animal doit y être bien visible)
  ginette=('s6', '', 'Ep03_n6_Ginette_3D', [(83.55, 3.75), (103.95, 2.8), (30.05, 9)], 126.6, None, 84.2),
+ fabrice=('s5', '', 'Ep03_n5_Fabrice_3D', [(48.85, 4.1), (78.4, 3.6), (22.95, 9)], 101.15, None, 24.0),
  bruno=('s4', '', 'Ep03_n4_Bruno_3D', [(28.95, 3.55), (69.45, 3.1), (88.45, 4.0), (20.15, 9)], 106.4, None, 31.5),
  roger=('s3', '', 'Ep03_n3_Roger_3D', [(66.15, 3.95), (98.25, 3.1), (89.35, 2.6), (10.95, 9)], 112.45, None, 13.0),
  mimi=('s2', '', 'Ep03_n2_Mimi_3D', [(3.65, 3.7), (47.45, 2.7), (62.05, 3.1), (15.15, 9)], 128.85, None, 62.8),
