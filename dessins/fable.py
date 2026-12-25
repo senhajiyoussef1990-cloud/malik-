@@ -34,6 +34,9 @@ def passant():
 @functools.lru_cache(None)
 def gant(nom):
     """(calque, poignet, direction) : paume ouverte du vendeur, doigt pointé de la cliente"""
+    if nom == "poing":                                                   # poing fermé (main gauche, côté paume) : trait épaissi, puis mis à la taille des autres mains
+        b = lire(f"{B1}/nb_main_poing_1.png").copy(); b = cv2.erode(b, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))); b[470:474, 182:334] = 0; b[474:] = 255; c = net_im(b); P = [(90, 30), (420, 30), (420, 364), (334, 384), (258, 392), (182, 384), (90, 364)]
+        c = calque(c, polygone(c.shape, P), .8); c = c.copy(); c[..., :3] *= .97; return cv2.resize(c, None, fx=.35, fy=.35, interpolation=cv2.INTER_AREA), (258 * .35, 384 * .35), -90
     if nom == "paume": return coupe("nb_vendeur", [(18, 382), (125, 378), (150, 412), (159, 440), (157, 452), (150, 470), (145, 481), (138, 485), (105, 482), (80, 470), (34, 444), (18, 424)]), (150, 464), 203
     return coupe("nb_cliente", [(612, 262), (625, 256), (642, 268), (686, 222), (706, 226), (710, 246), (684, 280), (700, 284), (714, 304), (714, 320), (698, 332), (688, 346), (672, 357), (660, 362), (640, 354), (624, 343), (614, 320)]), (647, 352), -65
 def raye(b, l, pas=25, ep=3):

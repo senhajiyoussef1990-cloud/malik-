@@ -87,10 +87,10 @@ def veilleur(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=.98, **o
 @functools.lru_cache(8)
 def objet_nb(nom, h, e=0): c = X.reduit(net(nom), h); return X.contour(c, e) if e else c
 def coffre(im, m, z, x, y, h=330, deg=0.): HB.tourne(im, objet_nb("nb_coffre", h), *m(x, y - h / 2), z, deg)
-def lampe(t, h=300):
+def lampe(t, h=300, f=0.):
     """la lanterne pend à sa main et balance un peu ; elle éclaire doucement autour"""
     def pose(im, x, y, k):
-        a_ = 5 * math.sin(t * 3.1); c_ = objet_nb("nb_lanterne", h); a = math.radians(a_); cx, cy = x - h * .44 * k * math.sin(a), y + h * .44 * k * math.cos(a); yy, xx = np.ogrid[:im.shape[0], :im.shape[1]]; d = np.exp(-((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * (210 * k) ** 2)).astype(np.float32)[..., None]; im += (255 - im) * d * (.26 + .03 * math.sin(t * 9)); HB.tourne(im, c_, cx, cy, k, a_)
+        a_ = 5 * math.sin(t * 3.1); c_ = objet_nb("nb_lanterne", h); a = math.radians(a_); cx, cy = x - h * .44 * k * math.sin(a), y + h * .44 * k * math.cos(a); yy, xx = np.ogrid[:im.shape[0], :im.shape[1]]; d = np.exp(-((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * (210 * k) ** 2)).astype(np.float32)[..., None]; im += (255 - im) * d * (.26 + .34 * f + .03 * math.sin(t * 9)); HB.tourne(im, c_, cx, cy, k, a_)
     return pose
 def porte_coffre(h=250, px=412, py=640):
     return lambda im, G, k: HB.tourne(im, objet_nb("nb_coffre", h), *(G @ np.array([px, py, 1.]))[:2], k, 0)
@@ -106,7 +106,7 @@ def p_coffre(t):
     im, m, z = FERME(1.04, 545, 950, t, nu, 5.); u = np.clip((t - nu) / 2.6, 0, 1); x_ = 40 + 330 * u; veilleur(im, m, z, t, c, [(c, "bas")], [(c, "lampe")], x=x_, g=22, muet="ferme", lampe=lampe(t), cote=1, pas=(t - nu) * .95 * (1 if u < 1 else 0) if u < 1 else None); return im
 def p_tambourine(t):
     """« on tambourine à sa porte. L'homme porte la lanterne et le manteau du veilleur. »"""
-    c = C["tambourine"]; q = "s04a"; im, m, z = FERME(1.04, 545, 950, t, c, C["vite"] - c); lh = mot(q, "homme") - .3; n = 9; veilleur(im, m, z, t, c, [(c, "bas"), (lh, "lampe")], [(c + .16 * i, ("tend", "haut")[i % 2]) for i in range(n)] + [(lh, "hanche")], x=430, g=23, amp=1.3, lampe=lampe(t)); toctoc(im, t, c + .1, 800, 820)
+    c = C["tambourine"]; q = "s04a"; im, m, z = FERME(1.04, 545, 950, t, c, C["vite"] - c); lh = mot(q, "homme") - .3; n = 9; veilleur(im, m, z, t, c, [(c, "lampe_bas")], [(c + .16 * i, ("frappe", "frappe2")[i % 2]) for i in range(n)] + [(lh, "hanche")], x=316, g=23, amp=1.3, lampe=lampe(t, f=ss(seg(t, lh, lh + .35)) * (1 - ss(seg(t, lh + 1.0, lh + 1.5))))); toctoc(im, t, c + .1, 690, 800)
     return im
 def p_vite(t):
     c = C["vite"]; q = "s05a"; do = mot(q, "Donnez") - .15; im, m, z = FERME(1.04, 545, 950, t, c, C["prenez"] - c, .06); veilleur(im, m, z, t, c, [(c, "hanche"), (do, "ouvre")], [(c, "haut"), (do, "tend")], k=q, amp=1.6, g=24, x=250); fermiere(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], x=830, muet="o", g=25)

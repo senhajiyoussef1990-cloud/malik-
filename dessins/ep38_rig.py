@@ -23,7 +23,8 @@ DESSUS = {"fermiere": [(296, 362), (330, 322), (400, 296), (500, 296), (530, 318
 def dessus(n): c = F.corps_nb(n); return F.calque(c, F.polygone(c.shape, DESSUS[n]), .6)
 # --------------------------------------------------------------- version complète : coffre dans les bras, lanterne à la main, jambes qui marchent
 AR, HB = F.AR, MO.HB
-MO.FG["porte"] = ((97, 126, 46, 100, 40), "paume", False); MO.FD["porte"] = ((85, 120, 134, 96, 140), "paume", True); MO.FG["lampe"] = ((126, 118, 246, 101, 250), "paume", False); MO.FD["lampe"] = ((54, 118, -54, 101, -58), "paume", True)
+MO.FG["porte"] = ((97, 126, 46, 100, 40), "paume", False); MO.FD["porte"] = ((85, 120, 134, 96, 140), "paume", True); MO.FG["lampe"] = ((122, 118, 196, 98, 190), "poing", True); MO.FD["lampe"] = ((58, 118, -16, 98, -10), "poing", False)
+MO.FG["lampe_bas"] = (MO.FG["bas"][0], "poing", True); MO.FD["frappe"] = (MO.FD["tend"][0], "poing", False); MO.FD["frappe2"] = (MO.FD["haut"][0], "poing", False)
 OURLET = [(262, 913), (300, 930), (340, 941), (400, 949), (460, 946), (510, 934), (556, 912)]; PIEDS = OURLET + [(640, 912), (640, 1216), (200, 1216), (200, 913)]
 @functools.lru_cache(None)
 def morceaux():
@@ -41,7 +42,7 @@ def jeu(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.9
     def un(i, seq):
         table = (MO.FG, MO.FD)[i]; P = [(a_, table[q][0]) for a_, q in seq]; h = MO.main_de(P, t, [table[q] for _, q in seq]); C_ = MO.canal(t, MO.suite_bras(P, k))
         if i == cote and lampe:
-            ph = i * 2.; a1, l1, a2, l2, _ = C_; q = AR.squelette(MO.EP_NB[n][i], a1 + .8 * math.sin(4.1 * t + ph), l1, a2 + 1.2 * math.sin(4.9 * t + ph + 1), l2); p = q[2] + AR.dirige(a2) * 52; lampe(im, *(G @ np.array([*p, 1.]))[:2], K)
+            ph = i * 2.; a1, l1, a2, l2, _ = C_; q = AR.squelette(MO.EP_NB[n][i], a1 + .8 * math.sin(4.1 * t + ph), l1, a2 + 1.2 * math.sin(4.9 * t + ph + 1), l2); p = q[2] + AR.dirige(a2) * 70; lampe(im, *(G @ np.array([*p, 1.]))[:2], K)
         F.bras_nb(im, G, F.ST[n], MO.EP_NB[n][i], C_, h[1], h[2], t, i * 2.)
     S_ = (gauche, droite)
     for i in (0, 1): un(i, S_[i]) if S_[i] and not DEVANT[n][i] else None
