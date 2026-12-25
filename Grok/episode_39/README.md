@@ -258,7 +258,7 @@ VOICES, always identical in every video: The YOUNG MAN has a bright, joyful youn
 ```
 Black and white 1930s cartoon animation, strictly black, white and grey, same drawing style, same characters, same clothes, same place as the image. Fixed camera, one continuous shot, no cut, no zoom.
 
-The crook taps on his phone. More and more small envelopes fly out of the phone through the window toward the city. He smiles slyly and rubs his hands. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Aujourd'hui, la lettre est un petit message. Et il part chez des milliers de gens en même temps."
+The crook taps on his phone. More and more small envelopes fly out of the phone through the window toward the city. He smiles slyly, one hand stays on the letter. The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: "Aujourd'hui, la lettre est un petit message. Et il part chez des milliers de gens en même temps."
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
