@@ -12,11 +12,11 @@ La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : 
 | 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | vidéo reçue |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | vidéo reçue |
 | 5 | le filou s'achète une casquette de facteur | `images/chapeau.jpg` | 6 s | `videos/plan_05.mp4` | **à refaire** : le chapeau doit être une casquette de facteur, comme le dit le narrateur ; repartir de la nouvelle image |
-| 6 | toutes les portes s'ouvrent | `images/rue.jpg` | 6 s | `videos/plan_06.mp4` | **à faire** |
-| 7 | il promet un paquet | `images/porte.jpg` | 8 s | `videos/plan_07.mp4` | image en cours, attendre |
-| 8 | la même chose à chaque maison | `images/rue.jpg` | 6 s | `videos/plan_08.mp4` | **à faire** |
-| 9 | elle donne un sou | `images/porte.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
-| 10 | il demande aussi la clé | `images/porte.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
+| 6 | toutes les portes s'ouvrent | `images/rue.jpg` | 6 s | `videos/plan_06.mp4` | vidéo reçue |
+| 7 | il promet un paquet | `images/porte.jpg` | 8 s | `videos/plan_07.mp4` | **à faire** |
+| 8 | la même chose à chaque maison | `images/rue.jpg` | 6 s | `videos/plan_08.mp4` | vidéo reçue |
+| 9 | elle donne un sou | `images/porte.jpg` | 6 s | `videos/plan_09.mp4` | **à faire** |
+| 10 | il demande aussi la clé | `images/porte.jpg` | 6 s | `videos/plan_10.mp4` | **à faire** |
 | 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | vidéo reçue |
 | 12 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_12.mp4` | **à faire** |
 | 13 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_13.mp4` | **à faire** |
