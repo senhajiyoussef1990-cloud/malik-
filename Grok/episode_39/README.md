@@ -5,7 +5,7 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|
 | 1 | le mouton annonce que son frère a changé de numéro | `images/sA_duo.jpg` | 6 s | `videos/plan_01.mp4` | vidéo reçue |
-| 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | **à refaire** : la voix du renard est plus grave que la voix de référence |
+| 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
 | 3 | le mouton montre le message | `images/sC_mouton.jpg` | 8 s | `videos/plan_03.mp4` | vidéo reçue |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
 | 5 | la télé s'allume | `images/dos.jpg` | 6 s | `videos/plan_05.mp4` | vidéo reçue |
@@ -118,7 +118,7 @@ The postman tips his cap politely. The grandmother opens her letter with joy, re
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 7 : le voleur écrit la fausse lettre
@@ -134,7 +134,7 @@ The crook writes with his feather pen, stops, looks around suspiciously, then sm
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 8 : la grand-mère donne l'argent au facteur
@@ -166,7 +166,7 @@ The grandmother slowly moves the magnifying glass down along the letter, reaches
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 10 : et le vrai petit-fils ?
@@ -230,7 +230,7 @@ The grandmother walks two small steps with her stick to the door, knocks three t
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 14 : le vrai petit-fils ouvre
@@ -262,7 +262,7 @@ The crook taps on his phone. More and more small envelopes fly out of the phone 
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 16 : il ne peut jamais parler au téléphone
@@ -278,7 +278,7 @@ The phone rings and shakes in the crook's hand. He looks at it, panics, holds it
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 17 : comment savoir si c'est lui ?

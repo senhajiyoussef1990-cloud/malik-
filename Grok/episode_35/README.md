@@ -105,7 +105,7 @@ The king turns left and right in front of the mirror, strokes his moustache and 
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 6 : le miroir dit toujours oui
@@ -137,7 +137,7 @@ The king bows to the mirror, takes a new proud pose, then another one, delighted
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 8 : le roi chasse le maçon
@@ -217,7 +217,7 @@ The king walks two steps on the bridge. The crack grows, the middle of the bridg
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 13 : le miroir flatte encore
@@ -249,7 +249,7 @@ The young man taps on his phone. The small face on the screen nods again and aga
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 15 : plus sûrs d'avoir raison
@@ -265,7 +265,7 @@ The two young people look at their own phone, nod, very sure of themselves, then
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 16 : moins prêts à s'excuser
@@ -281,7 +281,7 @@ The two young people glance at each other over their shoulder, look away at once
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 17 : le mouton a compris le piège

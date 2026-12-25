@@ -106,7 +106,7 @@ The woman puts one coin in the ferryman's hand. He tips his straw hat and shows 
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 6 : le panneau du passeur
@@ -122,7 +122,7 @@ The ferryman hits the top of the sign twice with his hammer, steps back, looks a
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 7 : trois fromages, s'il vous plaît
@@ -170,7 +170,7 @@ The boat moves softly on the water. The woman hugs her cheeses, delighted. Behin
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 10 : le mouton comprend
@@ -234,7 +234,7 @@ The villagers move forward happily with their cheeses. The ferryman rubs his han
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 14 : maintenant, cinq fromages
@@ -266,7 +266,7 @@ The young man looks at the progress bar, hesitates, scratches his head, then cli
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 16 : trois personnes sur quatre
@@ -282,7 +282,7 @@ The young man clicks once more, the bar becomes completely full, he raises both 
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 17 : les fromages s'entassent
@@ -298,7 +298,7 @@ Two more round cheeses roll out of the cupboard. The woman tries to close the do
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 18 : le mouton a compris le piège

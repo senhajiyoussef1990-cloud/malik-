@@ -108,7 +108,7 @@ The crook puts the cap on his head, adjusts it in front of the mirror, turns his
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 6 : toutes les portes s'ouvrent
@@ -124,7 +124,7 @@ The crook tips his cap politely in front of one door, then the next one. The vil
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 7 : il promet un paquet
@@ -156,7 +156,7 @@ The crook walks past the second house, points at his empty bag and nods. A villa
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 9 : elle donne un sou
@@ -252,7 +252,7 @@ The crook knocks on the door frame, stands very straight and salutes. The woman 
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 15 : confiez-moi vos économies
@@ -284,7 +284,7 @@ The crook steps out of the giant phone screen, shows his small parcel, looks aro
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 17 : le message part à des milliers de gens
@@ -300,7 +300,7 @@ The crook leans out of the giant phone screen and waves his small parcel at some
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 18 : le faux conseiller de la banque
@@ -316,7 +316,7 @@ The crook nods politely with the phone at his ear, then covers the phone with on
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 19 : le mouton a compris le piège

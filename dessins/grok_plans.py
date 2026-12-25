@@ -9,7 +9,7 @@ FR = "standard French from France, clear pronunciation"
 # une voix fixe par personnage, répétée mot pour mot dans chaque consigne : c'est ce qui la garde pareille d'une vidéo à l'autre
 VOIX = {"mouton": ("le mouton", f"The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, {FR}, medium pace."),
  "renard": ("le renard", f"The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, {FR}, slow pace."),
- "narr": ("le narrateur (hors champ)", f"The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, {FR}, slow pace."),
+ "narr": ("le narrateur (hors champ)", f"The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, {FR}, slow pace."),
  "facteur34": ("le filou", f"The CROOK has a nasal, honeyed, too polite man's voice, {FR}."), "facteur39": ("le facteur", f"The POSTMAN has an old, hoarse and kind man's voice, {FR}."),
  "cliente": ("la cliente", f"The WOMAN has a lively, cheerful young woman's voice, {FR}."), "grandmere": ("la grand-mère", f"The GRANDMOTHER has a soft, trembling old lady's voice, {FR}."), "petitfils": ("le petit-fils", f"The YOUNG MAN has a bright, joyful young man's voice, {FR}."),
  "roi": ("le roi", f"The KING has a loud, pompous, deep man's voice, {FR}."), "miroir": ("le miroir", f"The MIRROR has a sweet, flattering, slightly echoing voice, {FR}."), "macon": ("le maçon", f"The MASON has a rough, tired, honest man's voice, {FR}."),

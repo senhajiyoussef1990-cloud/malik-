@@ -52,7 +52,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 **Le mouton, le renard et le narrateur gardent exactement la même voix dans toutes les vidéos et dans tous les épisodes.** Les voix de Grok sont celles des épisodes finis, on ne les remplace pas.
 
 - Garder dans chaque vidéo la description des voix écrite à la fin de la consigne, mot pour mot.
-- Voix de référence à imiter : `voix/mouton_reference.mp3` et `voix/renard_reference.mp3`.
+- Voix de référence à imiter : `voix/mouton_reference.mp3`, `voix/renard_reference.mp3` et `voix/narrateur_reference.mp3`.
 - Si l'outil permet de choisir ou d'enregistrer une voix, choisir une fois pour toutes une voix pour le mouton, une pour le renard et une pour le narrateur, puis toujours les réutiliser.
 - Dans une fable, chaque personnage garde aussi la même voix pendant tout l'épisode.
 - Tout est dit en français, avec le texte exact, sans mot ajouté ni enlevé, et la phrase doit être finie avant la fin de la vidéo.
@@ -87,7 +87,7 @@ La même liste, faite pour être lue par un programme, est dans `ordres.json`.
 os.makedirs(SOR + "/references", exist_ok=True)
 for q in ("renard_face", "renard_dos", "mouton_face", "mouton_dos"): cv2.imwrite(f"{SOR}/references/{q}.jpg", cv2.imread(f"{os.path.dirname(ICI)}/anim_code/ref/{q}.png"), [cv2.IMWRITE_JPEG_QUALITY, 94])
 # vidéos reçues mais à refaire : (épisode, plan) : (empreinte de la vidéo refusée, raison). Une nouvelle vidéo a une autre empreinte, elle est donc acceptée d'office.
-REFAIRE = {(39, 2): ("73c94be7d2", "la voix du renard est plus grave que la voix de référence")}
+REFAIRE = {}      # (39, 2) réglé ici avec meme_voix.py
 def etat(ep, i, f, ok):
     if not os.path.exists(f): return "**à faire**" if ok else "image en cours, attendre"
     e, pq = REFAIRE.get((ep, i), ("", "")); return f"**à refaire** : {pq}" if e and hashlib.md5(open(f, "rb").read()).hexdigest()[:10] == e else "vidéo reçue"

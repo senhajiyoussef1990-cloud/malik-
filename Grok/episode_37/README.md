@@ -105,7 +105,7 @@ The dance teacher bows and opens his arms. The young woman turns once on herself
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 6 : cent abonnements vendus
@@ -121,7 +121,7 @@ The teacher hands out one card after another. The villagers take them, raise the
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 7 : vous n'avez que dix places
@@ -153,7 +153,7 @@ The teacher puts one coin on top of the pile, leans back on his chair and smiles
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 9 : le mouton comprend
@@ -217,7 +217,7 @@ The joyful crowd pushes into the small room, more and more people squeeze in. Th
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 13 : pitié !
@@ -249,7 +249,7 @@ The young man runs on his treadmill with a regular, energetic step. The other tr
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 15 : ils avaient surestimé leur motivation
@@ -265,7 +265,7 @@ The young man takes some popcorn, looks at his sports bag, feels guilty and pull
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 16 : leur motivation
@@ -281,7 +281,7 @@ The young man looks at his sports bag, reaches out one hand toward it, gives up 
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. No background music, only the voice and light natural sounds. No text on screen, no new character.
 
-VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace.
+VOICES, always identical in every video: The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace.
 ```
 
 ## Plan 17 : le mouton a compris le piège

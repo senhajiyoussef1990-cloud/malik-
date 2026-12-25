@@ -15,7 +15,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 **Le mouton, le renard et le narrateur gardent exactement la même voix dans toutes les vidéos et dans tous les épisodes.** Les voix de Grok sont celles des épisodes finis, on ne les remplace pas.
 
 - Garder dans chaque vidéo la description des voix écrite à la fin de la consigne, mot pour mot.
-- Voix de référence à imiter : `voix/mouton_reference.mp3` et `voix/renard_reference.mp3`.
+- Voix de référence à imiter : `voix/mouton_reference.mp3`, `voix/renard_reference.mp3` et `voix/narrateur_reference.mp3`.
 - Si l'outil permet de choisir ou d'enregistrer une voix, choisir une fois pour toutes une voix pour le mouton, une pour le renard et une pour le narrateur, puis toujours les réutiliser.
 - Dans une fable, chaque personnage garde aussi la même voix pendant tout l'épisode.
 - Tout est dit en français, avec le texte exact, sans mot ajouté ni enlevé, et la phrase doit être finie avant la fin de la vidéo.
@@ -25,7 +25,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 |---|---|
 | le mouton | The SHEEP always has the same voice: a young boy's voice, high, bright, lively and naive, standard French from France, clear pronunciation, medium pace. |
 | le renard | The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace. |
-| le narrateur (hors champ) | The NARRATOR always has the same voice, off screen: an old male storyteller, deep, warm and gentle, standard French from France, clear pronunciation, slow pace. |
+| le narrateur (hors champ) | The NARRATOR always has the same voice, off screen: an old man storyteller, very deep and low male voice, warm and gentle, never a woman and never a young voice, standard French from France, clear pronunciation, slow pace. |
 | le filou | The CROOK has a nasal, honeyed, too polite man's voice, standard French from France, clear pronunciation. |
 | le facteur | The POSTMAN has an old, hoarse and kind man's voice, standard French from France, clear pronunciation. |
 | la cliente | The WOMAN has a lively, cheerful young woman's voice, standard French from France, clear pronunciation. |
@@ -62,7 +62,7 @@ Si un point n'est pas bon, refaire la vidéo avant de la déposer.
 ## Épisodes, dans l'ordre
 | Ordre | Épisode | À faire maintenant | Vidéos reçues | Images en cours |
 |---|---|---|---|---|
-| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 16 | 5 | 1 |
+| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 15 | 6 | 1 |
 | 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 5 | 0 | 19 |
 | 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 4 | 1 | 16 |
 | 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 1 | 0 | 21 |
