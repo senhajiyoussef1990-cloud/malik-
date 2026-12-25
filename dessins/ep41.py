@@ -13,7 +13,7 @@ XM_, XR_, XF = 300, 760, 770
 CADRES.update({"reveur": (1.55, 330, 930), "reveur_serre": (1.80, 330, 850), "r_pas": (1.56, 740, 890), "r_pas_serre": (1.86, 750, 830), "sol": (1.62, 320, 1230), "r_assis": (1.70, 740, 900), "quiz": (1.04, 540, 850), "deux": (1.04, 540, 850)})
 def m_reveur(im, m, z, t, c, droite, gauche=None, **o): mouton(im, m, z, t, c, droite, gauche, corps="reveur", sens=-1, x=XM_, **o)
 def m_sol(im, m, z, t, c, droite, gauche=None, **o): mouton(im, m, z, t, c, droite, gauche or [(c, "genou")], corps="tailleur", sens=-1, x=XM_, y=1668, **o)
-def r_pas(im, m, z, t, c, seq, gauche=None, **o): meuble(im, m, z, "pouf", 2 * XR_ - ep41_rig.XPAS); renard(im, m, z, t, c, seq, corps="pas", sens=-1, x=XR_, gauche=gauche or [(c, "hanche")], **o)
+def r_pas(im, m, z, t, c, seq, gauche=None, **o): meuble(im, m, z, "pouf", XR_ + 360 - ep41_rig.XPAS); renard(im, m, z, t, c, seq, corps="pas", sens=-1, x=XR_, gauche=gauche or [(c, "hanche")], **o)
 def r_assis(im, m, z, t, c, seq, gauche=None, **o): meuble(im, m, z, "fauteuil", XF); renard(im, m, z, t, c, seq, x=XF, y=SIEGE["fauteuil"], corps="assis", sens=-1, gauche=gauche or [(c, "genou")], **o)
 def defile(im, t, t0, t1, y=230, v=2.6, l=230):
     """les profils défilent d'un geste, de droite à gauche"""
@@ -27,7 +27,7 @@ def p_amour(t):
     c = C["amour"]; q = "s01a"; im, m, z = salon(t, c, C["crois"] - c, "reveur"); am = mot(q, "amour") - .3 if any("amour" in w for w, *_ in MOTS[q]) else T[q] + 1.; p_ = mot(q, "trois") - .2; m_reveur(im, m, z, t, c, [(c, "coeur"), (p_, "ouvre")], [(c, "tel_haut")], k=q, muet="sourire", amp=1.25, g=10)
     for i in range(6):
         u = (t - am - .28 * i) / 1.6
-        if 0 < u < 1: HB.tourne(im, X.coeur(84 + 18 * (i % 3)), 700 + 60 * math.sin(3 * u + i) + 50 * (i % 3), 980 - 480 * u, r(min(1, u * 5)), 10 * math.sin(t * 3 + i), 1 - ss(seg(u, .7, 1)))
+        if 0 < u < 1: HB.tourne(im, X.coeur(84 + 18 * (i % 3)), 800 + 40 * math.sin(3 * u + i) + 45 * (i % 3), 800 - 430 * u, r(min(1, u * 5)), 10 * math.sin(t * 3 + i), 1 - ss(seg(u, .7, 1)))
     return im
 def p_crois(t):
     c = C["crois"]; q = "s01b"; im, m, z = salon(t, c, C["ecrit"] - c, "r_pas_serre"); r_pas(im, m, z, t, c, [(c, "menton"), (mot(q, "veut") - .3, "paume")], k=q, yeux=lambda v: "sourcil" if v < T[q] + .9 else "camera"); return im
@@ -56,7 +56,7 @@ def p_entree2(t): c = C["entree2"]; return entre(t, c + .14, PARC2, c - .12, lam
 def p_sortie2(t): c = C["sortie2"]; return sort(t, c, lambda: HB.film(p_epuises(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kM="s15a", inverse=True, g=46))
 def p_si(t):
     """« Si, beaucoup de gens trouvent. Mais c'est toi qui dois décider quand t'arrêter. »"""
-    c = C["si"]; q = "s15b"; im, m, z = salon(t, c, C["accord"] - c, "r_pas"); a_ = mot(q, "décider") - .4; r_pas(im, m, z, t, c, [(c, "ouvre"), (mot(q, "Mais") - .1, "doigt"), (a_, "haut")], k=q, g=17); pop(im, HB.carte(900, 150, (("C’EST TOI QUI DÉCIDES", 96, HB.ENCRE, 76),), HB.JAUNE), t, a_, 540, 220, -1.5 + TOUR(t, .8)); return im
+    c = C["si"]; q = "s15b"; im, m, z = salon(t, c, C["accord"] - c, "r_pas"); a_ = mot(q, "décider") - .4; r_pas(im, m, z, t, c, [(c, "ouvre"), (mot(q, "Mais") - .1, "doigt"), (a_, "haut")], k=q, g=17); pop(im, HB.carte(960, 150, (("C’EST TOI QUI DÉCIDES", 92, HB.ENCRE, 76),), HB.JAUNE), t, a_, 540, 220, -1.5 + TOUR(t, .8)); return im
 def p_accord(t): c = C["accord"]; q = "s16a"; im, m, z = salon(t, c, C["dix"] - c, "reveur"); m_reveur(im, m, z, t, c, [(c, "haut"), (mot(q, "Comment") - .2, "ouvre")], [(c, "tel_bas")], k=q, muet="sourire", g=18, amp=1.2); return im
 def p_dix(t):
     """« Dix minutes par jour, pas plus. Et peu de conversations à la fois. »"""
