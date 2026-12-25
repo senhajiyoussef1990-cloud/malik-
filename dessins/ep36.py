@@ -138,7 +138,7 @@ def p_offerte(t):
 def p_paie(t):
     """« Elle paie trois sous… pour en économiser un. Et elle est ravie. »"""
     c = C["paie"]; q = "s07a"; pa = mot(q, "paie") - .05; ec = mot(q, "économiser") - .1; ra = mot(q, "ravie") - .1; im, m, z = FLEUVE(1.06, 560, 960, t, c, C["quoi"] + .9 - c, .04); plante(im, m, z, c + 99, c, 3, 590, 1560, .5)
-    GP = passeur(im, m, z, t, c, [(c, "bas")], [(c, "tend"), (ec, "haut"), (ra, "ouvre")], g=27); GD = dame(im, m, z, t, c, [(c, "donne"), (ec + .1, "coeur"), (ra, "haut")], x=850, g=28, muet=lambda v: "base" if v > ra or v < ec else "ferme", amp=1.3)
+    GP = passeur(im, m, z, t, c, [(c, "bas")], [(c, "tend"), (ec, "haut"), (ra, "hanche")], g=27); GD = dame(im, m, z, t, c, [(c, "donne"), (ec + .1, "coeur"), (ra, "haut")], x=850, g=28, muet=lambda v: "base" if v > ra or v < ec else "ferme", amp=1.3)
     for i in range(3):
         a_ = pa + .16 * i; u = seg(t, a_, a_ + .42)
         if 0 < u < 1: A_, B_ = m(690, 1190), m(440, 1190); HB.tourne(im, X.piece(100), A_[0] + (B_[0] - A_[0]) * u, A_[1] - 4 * 230 * u * (1 - u), z, 420 * u)
