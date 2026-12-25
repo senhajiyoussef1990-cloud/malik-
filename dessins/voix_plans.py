@@ -4,7 +4,7 @@ import sys, os, json, subprocess, time, glob, numpy as np, librosa, soundfile as
 import grok_plans as GP; from mots_cales import net, jetons, cale
 EP = int(sys.argv[1]); DOS = GP.R_ + GP.DOS[EP]; SR = 24000; REFV = {"mouton": "mouton", "renard": "renard", "narr": "narrateur"}
 # mots mal dits par Grok : (épisode, plan) : [(réplique, premier mot, dernier mot)], repris de notre enregistrement puis mis à la voix de Grok
-MOTS = {(39, 9): [("s07a", "pas|prénom", None)], (39, 1): [("s01a", "de|l'argent", None)], (39, 21): [("s18a", "en|commentaire", None)], (39, 11): [("s09a", "ne|prénom", None)]}
+MOTS = {(39, 9): [("s07a", "Sur|prénom", None)], (39, 1): [("s01a", "de|l'argent", None)], (39, 21): [("s18a", "en|commentaire", None)], (39, 11): [("s09a", "ne|prénom", None)]}
 TX = {l["id"]: l for l in json.load(open(f"{DOS}/lignes.json"))}; TX["fin"] = dict(who="renard", text="Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"); MO = json.load(open(f"{DOS}/mots.json"))
 ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}; TMP = f"/tmp/claude-0/s/045238460676/scratchpad/vp{EP}"; os.makedirs(TMP, exist_ok=True); os.makedirs("voix_grok", exist_ok=True)
 clip = lambda n: f"{GP.R_}Grok/episode_{EP}/videos/plan_{n:02d}.mp4"; sortie = lambda n: f"voix_grok/{EP}_{n:02d}.wav"
@@ -40,5 +40,5 @@ for n in PL:
         if q in REFV: m = timbre(y[i:j], REFV[q])[:j - i]; o = poser(o, m * min(1.6, max(.6, rms(y[i:j]) / rms(m))), i, j)
     for k, mots, _ in MOTS.get((EP, n), []):
         A, B = mots.split("|"); wd = W[k]; ia = max(q for q, (m, _) in enumerate(wd) if net(m).startswith(net(A))); ib = max(q for q, (m, _) in enumerate(wd) if net(m).startswith(net(B))); src = lire(f"{DOS}/voix/{k}.mp3"); v = timbre(src, REFV[TX[k]["who"]]); mm = [x for x in MO[k]]; na, nb = mm[-len(wd) + ia][1], fin_de(v, mm[-len(wd) + ib][1], mm[-len(wd) + ib][2] + .12); ga, gb = wd[ia][1][0], fin_de(o, wd[ib][1][0], min(L / SR, wd[ib][1][1] + .3))
-        m = v[int((na - .02) * SR):int((nb + .04) * SR)]; r = len(m) / SR / (gb - ga + .06); m = librosa.effects.time_stretch(m, rate=float(np.clip(r, .75, 1.3))); m = m * rms(o[int(ga * SR):int(gb * SR)]) / rms(m); o = poser(o, m, int((ga - .02) * SR), int((gb + .08) * SR)); print("   mot repris :", mots, "étiré", round(r, 2))
+        m = v[max(0, int((na - .02) * SR)):int((nb + .04) * SR)]; r = len(m) / SR / (gb - ga + .06); m = librosa.effects.time_stretch(m, rate=float(np.clip(r, .75, 1.3))); m = m * rms(o[int(ga * SR):int(gb * SR)]) / rms(m); o = poser(o, m, max(0, int((ga - .02) * SR)), int((gb + .08) * SR)); print("   mot repris :", mots, "étiré", round(r, 2))
     o = np.pad(o, (0, max(0, L - len(o))))[:L]; sf.write(sortie(n), o * min(1, .98 / abs(o).max()), SR); print(f"plan {n:2d}", [g[0] for g in G], f"texte {ok:.0%}", round(time.time() - t0), "s", flush=True)

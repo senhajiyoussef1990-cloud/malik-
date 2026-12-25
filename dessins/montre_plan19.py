@@ -28,7 +28,16 @@ for n, i in enumerate(I):
     x, y = float(np.interp(n, T, X)), float(np.interp(n, T, Y))
     if 16 <= n <= 177: i, A[n] = corrige(i, x, y)
     O.append((i, x, y))
+# de l'image 65 à 161, Grok lève aussi l'auriculaire (signe des cornes) : on garde le bras des images 56 à 66, index seul, avec deux petits battements
+def zone(x): m = np.zeros((H, W), np.float32); cv2.fillPoly(m, [np.int32([(280, 530), (x, 530), (x, 576), (431, 592), (433, 650), (443, 690), (457, 712), (457, 772), (405, 802), (350, 795), (280, 720)])], 1); return cv2.GaussianBlur(m, (0, 0), 1.6)[..., None]
+BA, BB = zone(409), zone(420); BAT = [62, 63, 64, 65, 66, 66, 66, 65, 64, 63, 62]; src = [o.copy() for o, _, _ in O]
+PIL_ = np.stack([o[526:580, 405:426] for o in src]).astype(np.float32); OKP = (PIL_.max(3) > 52) & (PIL_[..., 2] < PIL_[..., 0] + 45); PIL_[~OKP] = np.nan; FD = np.nanmedian(PIL_, axis=0)                 # mur derrière le museau
+for q in range(56, 67): s_ = src[q][526:580, 405:426]; sale = cv2.dilate((np.abs(s_ - FD).max(2) > 14).astype(np.uint8), np.ones((3, 3), np.uint8))[..., None]; src.append(None); src[-1] = src[q].copy(); src[-1][526:580, 405:426] = np.where((sale > 0) & np.isfinite(FD), np.nan_to_num(FD), s_).astype(np.uint8)
+PR = {q: src[len(I) + k] for k, q in enumerate(range(56, 67))}
+for n in range(65, 162):
+    BR = BB if n < 80 or 108 <= n < 124 else BA; q = next((BAT[n - d] for d in (86, 126) if 0 <= n - d < len(BAT)), 60); O[n] = ((src[n] * (1 - BR) + PR[q] * BR).clip(0, 255).astype(np.uint8), O[n][1], O[n][2])
 print("surface effacée", {n: A[n] for n in (16, 18, 20, 22, 24, 32, 60, 100, 160, 163, 165, 167, 169, 171, 173, 175, 177)}, "| images sans montre trouvée", [n for n in A if not A[n]])
 w = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "24", "-i", "-", "-i", V, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-crf", "11", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", "grok/39_plan_19_corrige.mp4"], stdin=subprocess.PIPE); [w.stdin.write(o.tobytes()) for o, _, _ in O]; w.stdin.close(); w.wait()
 v = [cv2.putText(cv2.resize(O[n][0][int(O[n][2]) - 34:int(O[n][2]) + 34, int(O[n][1]) - 38:int(O[n][1]) + 38], (304, 272), interpolation=cv2.INTER_CUBIC), str(n), (5, 25), 0, .8, (0, 255, 255), 2) for n in (12, 14, 16, 18, 20, 22, 24, 26, 30, 34, 50, 90, 130, 160, 163, 165, 167, 169, 171, 174, 176, 179, 181, 185)]
 cv2.imwrite(sys.argv[1], np.vstack([np.hstack(v[q:q + 6]) for q in range(0, 24, 6)]))
+if len(sys.argv) > 2: v = [cv2.putText(cv2.resize(O[n][0][500:860, 280:600], (320, 360)), str(n), (5, 25), 0, .8, (0, 255, 255), 2) for n in (66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 78, 79, 110, 112, 114, 116, 118, 121)]; cv2.imwrite(sys.argv[2], np.vstack([np.hstack(v[q:q + 6]) for q in range(0, 18, 6)]))
