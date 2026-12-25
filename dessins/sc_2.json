@@ -1,0 +1,36 @@
+[
+ {
+  "nom": "sA_duo",
+  "refs": [
+   "/home/user/malik-/anim_code/ref/renard_face.png",
+   "/home/user/malik-/dessins/brut/n_mouton_debout.png"
+  ],
+  "prompt": "Scene of an animated film in a cozy vintage living room at night: dark teal damask wallpaper, honey wooden wainscot, a big round brass mirror on the wall, a dark red curtain beside a window, a lit yellow lamp, a red patterned rug. On the left, the fox of image 1 (orange fox face with cream muzzle, half-closed clever eyes, chocolate brown pinstripe three-piece suit, white shirt, orange tie, white pocket square, gold watch chain, bare wrists without any watch) sits cross-legged in a big burgundy leather wing armchair, hands on the armrests, mouth closed in a clever half-smile, looking up at the sheep. On the right, the sheep of image 2 (a real sheep face exactly as in image 2: small pink sheep nose joined to the mouth by a little line, no human nose; big round eyes, white curly wool, floppy pink ears, orange tweed newsboy cap, orange herringbone vest, cream shirt, small red bow tie, orange trousers) stands beside the armchair, slightly worried, mouth closed, one open hand in front of him as if explaining, the other hand holding a black smartphone at chest height. Both have clearly visible real necks rising out of their shirt collars, heads naturally attached to the shoulders. Warm lamp light falls on the characters, soft darker shading on the other side. Hand-drawn 2D animated feature film, clean confident dark outlines, soft cel shading, rich warm colors. Vertical frame. No text.",
+  "l": 768,
+  "h": 1344,
+  "graine": 31,
+  "ref_h": 768
+ },
+ {
+  "nom": "sC_mouton",
+  "refs": [
+   "/home/user/malik-/dessins/brut/n_mouton_debout.png"
+  ],
+  "prompt": "Scene of an animated film in a cozy vintage living room at night: dark teal damask wallpaper, honey wooden wainscot, a big round brass mirror on the wall, a dark red curtain beside a window, a lit yellow lamp, a red patterned rug. Medium close-up, the sheep fills the frame from the cap to the waist: the sheep of the reference image (a real sheep face exactly as in the reference image: small pink sheep nose joined to the mouth by a little line, no human nose; big round eyes, white curly wool, floppy pink ears, orange tweed newsboy cap, orange herringbone vest, cream shirt, small red bow tie, orange trousers) stands, turned slightly toward the left, naive and enthusiastic, eyebrows raised, mouth closed in a small smile, he holds up a black smartphone in one hand beside him at shoulder height, screen facing the viewer, the other hand open in front of him. He has a clearly visible real slim neck rising out of his shirt collar, the head is naturally attached to the shoulders. Warm lamp light falls on the sheep, soft darker shading on the other side. Hand-drawn 2D animated feature film, clean confident dark outlines, soft cel shading, rich warm colors. Vertical frame. No text.",
+  "l": 768,
+  "h": 1344,
+  "graine": 33,
+  "ref_h": 768
+ },
+ {
+  "nom": "sB_renard",
+  "refs": [
+   "/home/user/malik-/anim_code/ref/renard_face.png"
+  ],
+  "prompt": "Scene of an animated film in a cozy vintage living room at night: dark teal damask wallpaper, honey wooden wainscot, a big round brass mirror on the wall, a dark red curtain beside a window, a lit yellow lamp, a red patterned rug. Medium close-up, the fox fills the frame from the head to the waist: the fox of the reference image (orange fox face with cream muzzle, half-closed clever eyes, chocolate brown pinstripe three-piece suit, white shirt, orange tie, white pocket square, gold watch chain, bare wrists without any watch) sits in a big burgundy leather wing armchair, turned slightly toward the right, mouth closed in a clever half-smile, one eyebrow raised, one hand open beside him with the palm up. He has a clearly visible real furry neck rising out of his white shirt collar, the head is naturally attached to the shoulders. Warm lamp light falls on the fox, soft darker shading on the other side. Hand-drawn 2D animated feature film, clean confident dark outlines, soft cel shading, rich warm colors. Vertical frame. No text.",
+  "l": 768,
+  "h": 1344,
+  "graine": 32,
+  "ref_h": 768
+ }
+]
