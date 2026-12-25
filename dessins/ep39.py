@@ -168,6 +168,6 @@ def bruits():
 def couverture():
     """le mouton derrière le fauteuil, le renard qui doute"""
     c = C["frere"]; t = 1.2; im, m, z = salon(t, c, 4., "duo", 0); m_dos(im, m, z, t, -3., [(-3., "tete")], [(-3., "tel_haut")], muet="o", yeux="choc", amp=0); r_assis(im, m, z, t, -3., [(-3., "menton")], yeux="sourcil", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); HB.tourne(im, message(), 540, 245, 1.02, -2)
-    HB.tourne(im, HB.texte("C’EST QUI, « MOI » ?", 150, HB.JAUNE, 17), 540, 1500, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 39", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
+    HB.tourne(im, HB.texte("C’EST QUI, « MOI » ?", 116, HB.JAUNE, 15), 540, 1500, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 39", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)

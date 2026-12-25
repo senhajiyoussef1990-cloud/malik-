@@ -167,6 +167,6 @@ def bruits():
 def couverture():
     """le mouton amoureux, et la vérité en bas"""
     c = C["amour"]; t = 1.2; im, m, z = salon(t, c, 4., "reveur", 0); m_reveur(im, m, z, t, -3., [(-3., "coeur")], [(-3., "tel_haut")], muet="sourire", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); [HB.tourne(im, X.profil(i, 270), 250 + 290 * i, 230, 1, (-6, 2, 6)[i]) for i in range(3)]; [HB.tourne(im, X.coeur(h_), x, y, 1, a_) for x, y, h_, a_ in ((880, 640, 170, 10), (780, 880, 110, -8), (960, 930, 90, 6))]
-    HB.tourne(im, HB.texte("ELLE GAGNE QUAND", 140, (255, 255, 255), 15), 540, 1420, 1, -3); HB.tourne(im, HB.texte("TU CHERCHES", 200, HB.JAUNE, 19), 540, 1570, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 41", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1750, 1); return im
+    HB.tourne(im, HB.texte("ELLE GAGNE QUAND", 140, (255, 255, 255), 15), 540, 1420, 1, -3); HB.tourne(im, HB.texte("TU CHERCHES", 166, HB.JAUNE, 17), 540, 1570, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 41", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1750, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)
