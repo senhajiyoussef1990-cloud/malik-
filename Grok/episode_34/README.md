@@ -2,7 +2,8 @@
 
 Les règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire** ou **à refaire**.
 
-La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.
+La télé qui s'allume est la même pour tous les épisodes : elle est déjà faite, dans l'épisode 39.
+La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : elle servira aussi aux épisodes 36, 38 et 41.
 
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|
@@ -10,7 +11,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 2 | le renard doute | `images/ren2.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
 | 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | **à faire** |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | vidéo reçue |
-| 5 | le filou s'achète une casquette de facteur | `images/chapeau.jpg` | 6 s | `videos/plan_05.mp4` | image en cours, attendre |
+| 5 | le filou s'achète une casquette de facteur | `images/chapeau.jpg` | 6 s | `videos/plan_05.mp4` | **à faire** |
 | 6 | toutes les portes s'ouvrent | `images/rue.jpg` | 6 s | `videos/plan_06.mp4` | image en cours, attendre |
 | 7 | il promet un paquet | `images/porte.jpg` | 8 s | `videos/plan_07.mp4` | image en cours, attendre |
 | 8 | la même chose à chaque maison | `images/rue.jpg` | 6 s | `videos/plan_08.mp4` | image en cours, attendre |
@@ -30,6 +31,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 22 | le deuxième conseil | `images/duo2.jpg` | 6 s | `videos/plan_22.mp4` | **à faire** |
 | 23 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_23.mp4` | **à faire** |
 | 24 | le renard seul parle au public | `images/fin2.jpg` | 6 s | `videos/plan_24.mp4` | **à faire** |
+| 25 | la phrase de fin, renard debout | `images/fin2.jpg` | 8 s | `videos/plan_25.mp4` | **à faire** |
 
 ## Plan 1 : le mouton annonce sa nouvelle
 
@@ -409,6 +411,22 @@ VOICES, always identical in every video: The SHEEP always has the same voice: a 
 2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
 
 The fox is alone. He looks at the viewer and says in French: "Et toi, tu as déjà reçu ce message ? Dis-le en commentaire !" His mouth moves clearly with the words. He opens his hand toward the viewer.
+
+Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
+
+VOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.
+```
+
+## Plan 25 : la phrase de fin, renard debout
+
+- Image : `images/fin2.jpg`
+- Durée : 8 secondes
+- Fichier à déposer : `videos/plan_25.mp4`
+
+```
+2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.
+
+The fox is alone. He looks at the viewer and says in French, calm and clever: "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !" His mouth moves clearly with the words. At the end he taps his temple with one finger, gives a small wink, then lowers his hand and keeps smiling at the viewer.
 
 Smooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.
 

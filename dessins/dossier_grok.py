@@ -100,6 +100,7 @@ def image(n, s, gris=False):
     k = int(round(h * 9 / 16)); x = (w - k) // 2; cv2.imwrite(s, cv2.resize(b[:, x:x + k], (1080, 1920), interpolation=cv2.INTER_LANCZOS4), [cv2.IMWRITE_JPEG_QUALITY, 95]); return True
 def duree(ep, l):
     """assez long pour nos voix : Grok parle un peu plus lentement que nous"""
+    if l == "fin": return 8, 5.1                                                                                # le temps du clin d'œil
     D = json.load(open(f"{GP.R_}{GP.DOS[ep]}/durees.json")); d = sum(D[i] for i in l.split()) * 1.2 + 1; return next((x for x in (6, 8, 10) if d <= x + .3), 10), round(d, 1)
 FNB = F.replace(" The fox and the sheep never show a tail, and the fox has bare wrists with no watch.", "")        # la fable n'a ni renard ni mouton
 O, T = [], []
@@ -111,7 +112,7 @@ for rang, ep in enumerate(GP.ORDRE, 1):
         s = f"plan_{i:02d}"; img = n.split("_", 1)[1] if n[0] == "g" else n; ok = image(n, f"{D}/images/{img}.jpg", nb); e = etat(ep, i, f"{D}/videos/{s}.mp4", ok); E.append(e)
         vx = GP.voix(ep, l.split()); t = f"{N if nb else C}\n\n{jeu}\n\n{FNB if nb else F}" + ("\n\nVOICES, always identical in every video: " + " ".join(GP.VOIX[v][1] for v in vx) if vx else ""); A.append(f"| {i} | {ti} | `images/{img}.jpg` | {d} s | `videos/{s}.mp4` | {e} |"); B.append(f"## Plan {i} : {ti}\n\n- Image : `images/{img}.jpg`\n- Durée : {d} secondes\n- Fichier à déposer : `videos/{s}.mp4`\n\n```\n{t}\n```\n")
         O.append(dict(ordre=rang, episode=ep, plan=i, etat=e.replace("*", ""), image=f"Grok/episode_{ep}/images/{img}.jpg", duree_secondes=d, format="9:16", video_a_deposer=f"Grok/episode_{ep}/videos/{s}.mp4", consigne=t, voix=l.split()))
-    commun = "" if ep == 39 else "\nLa télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.\n"
+    commun = "" if ep == 39 else ("\nLa télé qui s'allume est la même pour tous les épisodes : elle est déjà faite, dans l'épisode 39.\n" + ("La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : elle servira aussi aux épisodes 36, 38 et 41.\n" if ep == 34 else f"La phrase de fin est déjà prévue dans l'épisode {GP.emprunts(ep)[91][0]} : il n'y a pas à la refaire ici.\n"))
     open(D + "/README.md", "w").write(f"# Épisode {ep} : « {GP.TITRE[ep]} »\n\nLes règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire** ou **à refaire**.\n{commun}\n| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |\n|---|---|---|---|---|---|\n" + "\n".join(A) + "\n\n" + "\n".join(B))
     X = {l["id"]: l for l in json.load(open(f"{GP.R_}{GP.DOS[ep]}/lignes.json"))}; X["fin"] = dict(who="renard", text="Arrête de suivre les moutons. Suis le renard… et pense par toi-même !")
     open(D + "/texte.md", "w").write(f"# Texte complet de l'épisode {ep} : « {GP.TITRE[ep]} »\n\n| Plan | Qui parle | Ce qu'il dit |\n|---|---|---|\n" + "\n".join(f"| {i} | {GP.VOIX[GP.voix(ep, [k])[0]][0]} | {X[k]['text']} |" for i, q_ in enumerate(Q, 1) for k in q_[4].split()) + "\n")

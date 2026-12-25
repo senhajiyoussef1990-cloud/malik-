@@ -34,7 +34,8 @@ def panneau(im, u, ep):
     if 1.05 < u < 2.75: v = ss(seg(u, 1.05, 1.9)); HB.tourne(im, curseur(), bx + 460 - 330 * v, by + 305 - 265 * v, 1 - .14 * math.sin(math.pi * seg(r, -.10, .10)), 0, 1 - ss(seg(u, 2.45, 2.75)))
 if __name__ == "__main__":
     from assemble_clips_outils import agrandi
-    im_ = A2[0] == "--images"; ep = int(A2[im_]); f = next(x for x in (f"grok/{ep}_plan_{n:02d}_corrige.mp4" if q else f"../Grok/episode_{ep}/videos/plan_{n:02d}.mp4" for n in range(26, 15, -1) for q in (1, 0)) if os.path.exists(x)); c = cv2.VideoCapture(f); I = []
+    import grok_plans as GP
+    im_ = A2[0] == "--images"; ep = int(A2[im_]); e_, n_ = GP.emprunts(ep).get(91) or max((o["episode"], o["plan"]) for o in json.load(open("../Grok/ordres.json")) if o["episode"] == ep); f = next(x for x in (f"grok/{e_}_plan_{n_:02d}_corrige.mp4", f"../Grok/episode_{e_}/videos/plan_{n_:02d}.mp4") if os.path.exists(x)); c = cv2.VideoCapture(f); I = []
     while True:
         ok, i = c.read()
         if not ok: break

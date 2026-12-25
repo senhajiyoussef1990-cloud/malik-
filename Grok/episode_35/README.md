@@ -2,7 +2,8 @@
 
 Les règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire** ou **à refaire**.
 
-La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.
+La télé qui s'allume est la même pour tous les épisodes : elle est déjà faite, dans l'épisode 39.
+La phrase de fin est déjà prévue dans l'épisode 39 : il n'y a pas à la refaire ici.
 
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|

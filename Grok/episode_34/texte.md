@@ -29,3 +29,4 @@
 | 23 | le mouton | Et si j’ai déjà donné ma carte ? |
 | 23 | le renard | Appelle ta banque tout de suite, et fais opposition. |
 | 24 | le renard | Et toi, tu as déjà reçu ce message ? Dis-le en commentaire ! |
+| 25 | le renard | Arrête de suivre les moutons. Suis le renard… et pense par toi-même ! |

@@ -52,6 +52,6 @@ for e, (dec, lent) in enumerate(ESSAIS):
     [un(n, dec, lent, fic(n, e)) for n in A_FAIRE]
     for n, (v, manque) in zip(A_FAIRE, notes([(n, fic(n, e)) for n in A_FAIRE])):
         if n not in MEI or v > MEI[n][0]: MEI[n] = (v, manque, e); shutil.copyfile(fic(n, e), sortie(n))
-    A_FAIRE = [n for n in A_FAIRE if MEI[n][1]]
+    A_FAIRE = [n for n in A_FAIRE if MEI[n][1] or MEI[n][0] < .97]
 ORI = dict(zip(PL, notes([(n, clip(n)) for n in PL])))
 for n in PL: v, manque, e = MEI[n]; print(f"plan {n:2d} : netteté {v:.2f} (essai {e + 1}), son de Grok {ORI[n][0]:.2f}", f"<< À RÉÉCOUTER {manque} ; chez Grok {ORI[n][1]}" if manque else "", flush=True)

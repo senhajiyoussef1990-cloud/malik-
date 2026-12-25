@@ -112,4 +112,8 @@ def plans(ep):
          (d2, 0, "le deuxième conseil", f"The fox explains in French, serious and kind: {X['s17a']}" + BOUCHE + " He counts on his fingers. The sheep listens with his mouth closed and nods.", "s17a"),
          (d2, 0, "la dernière question", deux("s17b", "s17c", "a little worried", "with a warm smile", " The sheep smiles, relieved."), "s17b s17c"),
          (fin, 0, "le renard seul parle au public", f"The fox is alone. He looks at the viewer and says in French: {X['s18a']}" + BOUCHE + " He opens his hand toward the viewer.", "s18a")]
+    if ep == 34: P.append((fin, 0, "la phrase de fin, renard debout", 'The fox is alone. He looks at the viewer and says in French, calm and clever: "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"' + BOUCHE + " At the end he taps his temple with one finger, gives a small wink, then lowers his hand and keeps smiling at the viewer.", "fin"))      # tournée une fois, reprise dans 36, 38 et 41
     return P
+def emprunts(ep):
+    """plans tournés une seule fois et repris dans les autres épisodes : la télé qui s'allume (39, plan 5), la phrase de fin (39 assis, 34 debout)"""
+    return {} if ep == 39 else {90: (39, 5)} if ep == 34 else {90: (39, 5), 91: (34, 25) if SAL[ep][4] == "gs_fin2" else (39, 22)}

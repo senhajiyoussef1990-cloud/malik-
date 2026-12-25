@@ -371,7 +371,7 @@
   "ordre": 2,
   "episode": 34,
   "plan": 5,
-  "etat": "image en cours, attendre",
+  "etat": "à faire",
   "image": "Grok/episode_34/images/chapeau.jpg",
   "duree_secondes": 6,
   "format": "9:16",
@@ -648,6 +648,20 @@
   "consigne": "2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.\n\nThe fox is alone. He looks at the viewer and says in French: \"Et toi, tu as déjà reçu ce message ? Dis-le en commentaire !\" His mouth moves clearly with the words. He opens his hand toward the viewer.\n\nSmooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.\n\nVOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.",
   "voix": [
    "s18a"
+  ]
+ },
+ {
+  "ordre": 2,
+  "episode": 34,
+  "plan": 25,
+  "etat": "à faire",
+  "image": "Grok/episode_34/images/fin2.jpg",
+  "duree_secondes": 8,
+  "format": "9:16",
+  "video_a_deposer": "Grok/episode_34/videos/plan_25.mp4",
+  "consigne": "2D hand-drawn cartoon animation, same drawing style, same characters, same clothes, same room as the image. Fixed camera, one continuous shot, no cut, no zoom.\n\nThe fox is alone. He looks at the viewer and says in French, calm and clever: \"Arrête de suivre les moutons. Suis le renard… et pense par toi-même !\" His mouth moves clearly with the words. At the end he taps his temple with one finger, gives a small wink, then lowers his hand and keeps smiling at the viewer.\n\nSmooth, expressive cartoon acting. Feet stay on the floor and every leg stays joined to its shoe. Hands keep a normal shape with five fingers. When a hand points, only the index finger is raised and the little finger stays folded. The fox and the sheep never show a tail, and the fox has bare wrists with no watch. No background music, only the voice and light natural sounds. No text on screen, no new character.\n\nVOICES, always identical in every video: The FOX always has the same voice: a grown man's voice, medium pitch, warm, smooth, calm and slightly teasing, standard French from France, clear pronunciation, slow pace.",
+  "voix": [
+   "fin"
   ]
  },
  {

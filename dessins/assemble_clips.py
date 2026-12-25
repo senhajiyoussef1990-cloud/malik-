@@ -8,8 +8,12 @@ EP, P0, P1, SOR = int(ARGN[0]), int(ARGN[1]), int(ARGN[2]), ARGN[3]; FPS = 60; D
 TMP = f"/tmp/claude-0/s/045238460676/scratchpad/asm{EP}"; os.makedirs(TMP, exist_ok=True); FIN = "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"
 TXT = {l["id"]: l["text"] for l in json.load(open(f"{DOS}/lignes.json"))}; TXT["fin"] = FIN; ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}
 from mots_cales import net, jetons, cale; from assemble_clips_outils import agrandi
-def clip(n): a = f"grok/{EP}_plan_{n:02d}_corrige.mp4"; return a if os.path.exists(a) else f"{GK}/plan_{n:02d}.mp4"       # clip retouché ici s'il existe
-def son(n): a = f"voix_grok/{EP}_{n:02d}.wav"; return a if os.path.exists(a) else clip(n)                       # voix remise au timbre de référence (meme_voix.py)
+EMP = GP.emprunts(EP)
+for k, (e_, n_) in EMP.items(): ORD[k] = next(o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if (o["episode"], o["plan"]) == (e_, n_))
+PROPRES = [n for n in sorted(ORD) if n not in EMP]
+def lieu_de(n): return EMP.get(n, (EP, n))
+def clip(n): e_, n_ = lieu_de(n); a = f"grok/{e_}_plan_{n_:02d}_corrige.mp4"; return a if os.path.exists(a) else f"{GP.R_}Grok/episode_{e_}/videos/plan_{n_:02d}.mp4"       # clip retouché ici s'il existe
+def son(n): a = "voix_grok/{}_{:02d}.wav".format(*lieu_de(n)); return a if os.path.exists(a) else clip(n)                       # voix remise au timbre de référence (meme_voix.py)
 def nb(n): return "Black and white" in ORD[n]["consigne"]                                                      # plan de la fable, joué dans la télé
 TELE = next(n for n in sorted(ORD) if "/dos." in ORD[n]["image"]); ENT, SORT = 1.35, 1.15
 def ecoute(n):
@@ -17,7 +21,10 @@ def ecoute(n):
     if not os.path.exists(j) or os.path.getmtime(j) < os.path.getmtime(v): subprocess.run(["python3", "mots_grok.py", v, j], env=dict(os.environ, HF_HUB_OFFLINE="1"), check=True, stdout=subprocess.DEVNULL)
     return [(net(m), a, b) for m, a, b in json.load(open(j)) if net(m)]
 def prepare():
-    T, t = [], 0.; N = [n for n in range(P0, P1 + 1) if os.path.exists(clip(n))]; M = [n for n in range(P0, P1 + 1) if n not in N]; print("plans pas encore reçus :", M) if M else None; tv = os.path.exists(clip(TELE))
+    T, t = [], 0.; V = [n for n in PROPRES if P0 <= n <= P1]
+    if 90 in EMP and any(nb(n) for n in V) and not nb(V[0]): V.insert(next(k for k, n in enumerate(V) if nb(n)), 90)                                  # la télé s'allume juste avant la fable
+    if 91 in EMP and P1 >= PROPRES[-1]: V.append(91)
+    N = [n for n in V if os.path.exists(clip(n))]; M = [n for n in V if n not in N]; print("plans pas encore reçus :", M) if M else None; tv = os.path.exists(clip(TELE))
     for r_, n in enumerate(N):
         entree = ENT if tv and nb(n) and (r_ == 0 or not nb(N[r_ - 1])) and N[0] != n else 0; sortie = SORT if tv and nb(n) and r_ + 1 < len(N) and not nb(N[r_ + 1]) else 0
         c = cv2.VideoCapture(clip(n)); f0 = c.get(cv2.CAP_PROP_FPS); fin = c.get(cv2.CAP_PROP_FRAME_COUNT) / f0; ids = ORD[n]["voix"]
