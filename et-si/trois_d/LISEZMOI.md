@@ -15,3 +15,8 @@ Personnages humains réutilisables, calculés avec Blender (Cycles, processeur).
 `pip install bpy numpy scipy scikit-image pillow`, puis `pip download anny==0.6.2 --no-deps`, décompresser le paquet
 et créer un lien `don` vers `anny/data` (données MakeHuman et mimiques : licence CC0).
 `salon.py` et `perso.py` (dossier `3d/` du premier essai) servent de fonctions d'appoint : garder tout dans le même dossier.
+
+## Méthode rapide (règle : 30 minutes maximum par épisode)
+1. Une seule fois par personnage : `geste.py pouce` (tissu du geste), `biblio.py geo`, puis `bib.sh` (15 bouches, 6 regards, corps image par image).
+2. À chaque épisode : `biblio.py fond x.png` pour un décor, puis `compose.py` assemble et déforme les images de base d'après la géométrie 3D (environ 0,3 s par image et par cœur).
+`images.py` / `rendu.sh` (chaque image calculée entièrement, 35 s) ne servent plus que de référence.
