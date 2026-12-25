@@ -2,9 +2,10 @@
  {
   "nom": "g34_chapeau",
   "refs": [
-   "/home/user/malik-/dessins/brut/g34_chapeau_rate.png"
+   "/home/user/malik-/dessins/brut/g34_chapeau_rate.png",
+   "/home/user/malik-/dessins/brut/g34_rue.png"
   ],
-  "prompt": "Keep the reference image exactly the same: same man, same face, same moustache, same striped suit, same pose with both arms raised, same mirror, same shop. Change only the hat that he holds just above his head: replace the soft felt hat by a 1930s postman's uniform cap, a stiff round cap with a flat top, a wide dark band, a short shiny black visor at the front and a small round metal badge with a post horn above the visor. No brim around the cap. He holds the cap by its sides with both hands. Black and white 1930s animated cartoon film, strictly black, white and grey, no color. Clean confident dark ink outlines, smooth grey cel shading. Vertical frame. No text, no letters.",
+  "prompt": "Keep image 1 exactly the same: same man, same face, same moustache, same striped suit, same pose with both arms raised, same mirror, same shop. Change only the hat that he holds just above his head: it is now the postman's cap of image 2, a stiff round cap with a flat top, a dark band, a short black visor at the front and a small star badge, with no brim around it. He holds the cap by its sides with both hands, about to put it on. He is alone in the shop. Black and white 1930s animated cartoon film, strictly black, white and grey, no color. Clean confident dark ink outlines, smooth grey cel shading. Vertical frame. No text, no letters.",
   "l": 768,
   "h": 1344,
   "graine": 162,
