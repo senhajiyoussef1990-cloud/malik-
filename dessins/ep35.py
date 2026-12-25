@@ -154,7 +154,7 @@ def p_jours(t):
 def p_fendu(t):
     """« Majesté, votre pont est fendu. Il faut le réparer ! »"""
     c = C["fendu"]; q = "s07a"; fe = mot(q, "fendu") - .1; im, m, z = PONT(1.06, 550, 950, t, c, C["dehors"] - c, .05)
-    macon(im, m, z, t, c, [(c, "ouvre"), (fe - .4, "bas"), (mot(q, "réparer") - .3, "ouvre")], [(c, "haut"), (fe - .4, "ouvre"), (mot(q, "réparer") - .3, "haut")], k=q, g=25, amp=1.3, y=YDER); roi(im, m, z, t, c, [(c, "bas"), (fe + .2, "haut")], [(c, "hanche")], muet=lambda v: "base" if v < fe else "o", yeux="base", g=26, y=YDER)
+    macon(im, m, z, t, c, [(c, "ouvre"), (fe - .4, "bas"), (mot(q, "réparer") - .3, "ouvre")], [(c, "haut"), (fe - .4, "ouvre"), (mot(q, "réparer") - .3, "haut")], k=q, g=25, amp=1.3, y=YDER); roi(im, m, z, t, c, [(c, "bas")], [(c, "hanche"), (fe + .2, "salut")], muet=lambda v: "base" if v < fe else "o", yeux="base", g=26, y=YDER)
     garde_corps(im, m, z); [X.fissure(im, m, z, P, ss(seg(t, fe - .25 + .15 * i, fe + .35 + .15 * i)), 12) for i, P in enumerate(FISSURES)]; return im
 def p_dehors(t):
     """« Dehors ! Mon miroir, lui, le trouve magnifique ! »"""
