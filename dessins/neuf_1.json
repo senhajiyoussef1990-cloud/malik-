@@ -1,0 +1,34 @@
+[
+ {
+  "nom": "n_mouton_debout",
+  "refs": [
+   "/home/user/malik-/anim_code/ref/mouton_face.png"
+  ],
+  "prompt": "The sheep character of the reference image: same gentle sheep face with small pink nose and small mouth, white curly wool, floppy pink ears, big orange tweed newsboy cap, orange herringbone vest, cream shirt with puffy sleeves, small red bow tie, orange trousers with rolled cuffs, brown shoes. He stands in slight three-quarter view turned toward the left, relaxed, one hand open in front of him as if explaining something, the other arm along the body. His slim cream-colored neck is clearly visible: a real cylinder neck rising out of the shirt collar, the collar wraps around the neck, the head is held up by the neck, exactly centered above the shoulders. One single complete drawing, full body from cap to shoes, natural anatomy, five-fingered cartoon hands. Hand-drawn 2D animated feature film style, clean confident dark outlines, soft cel shading, rich colors, the same character design as the reference image. Plain pure white background, no shadow, no text.",
+  "l": 832,
+  "h": 1216,
+  "graine": 11
+ },
+ {
+  "nom": "n_renard_debout",
+  "refs": [
+   "/home/user/malik-/anim_code/ref/renard_face.png"
+  ],
+  "prompt": "The fox character of the reference image: same orange fox face with cream muzzle, half-closed clever eyes, dark brown pinstripe three-piece suit, white shirt, orange tie, white pocket square, gold watch chain, brown leather shoes. He stands in slight three-quarter view turned toward the right, elegant and relaxed, one hand in his trouser pocket, the other hand raised with an open palm as if explaining something. His strong furry orange neck with a cream throat is clearly visible: a real neck rising out of the white shirt collar, the collar wraps around the neck, the head is held up by the neck, exactly centered above the shoulders. One single complete drawing, full body from ears to shoes, natural anatomy. Hand-drawn 2D animated feature film style, clean confident dark outlines, soft cel shading, rich colors, the same character design as the reference image. Plain pure white background, no shadow, no text.",
+  "l": 832,
+  "h": 1216,
+  "graine": 12
+ },
+ {
+  "nom": "n_scene_duo",
+  "refs": [
+   "/home/user/malik-/anim_code/ref/renard_face.png",
+   "/home/user/malik-/anim_code/ref/mouton_face.png"
+  ],
+  "prompt": "Scene of an animated film, vertical frame. In a cozy vintage living room at night with dark teal damask wallpaper, wooden wainscot, a round brass mirror, a red curtain, a lit yellow lamp and a red patterned rug: on the left, the fox of image 1 (orange fox, brown pinstripe three-piece suit, orange tie) sits cross-legged in a big burgundy leather wing armchair and looks up with a clever half-smile; on the right, the sheep of image 2 (white curly wool, orange tweed newsboy cap, orange herringbone vest, cream shirt, red bow tie, orange trousers) stands beside the armchair, talking to him, one hand open. Both have clearly visible real necks rising out of their shirt collars, heads naturally attached to the shoulders. Warm lamp light falls on both characters from the right, soft darker shading on the other side. Hand-drawn 2D animated feature film style, clean confident dark outlines, soft cel shading, rich colors, the same character design as the reference images. No text.",
+  "l": 768,
+  "h": 1344,
+  "graine": 21,
+  "ref_h": 768
+ }
+]
