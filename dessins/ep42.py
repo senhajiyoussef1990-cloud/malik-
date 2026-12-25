@@ -145,6 +145,6 @@ def bruits():
 def couverture():
     """le mouton attablé, le terminal géant, le bouton qui manque"""
     c = C["vingt"]; t = 1.2; im, m, z = salon(t, c, 4., "m_table", 0); m_table(im, m, z, t, -3., [(-3., "haut")], [(-3., "tel_haut")], muet="o", amp=0); table(im, m, z); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); HB.tourne(im, X.terminal(l=400), 260, 420, 1, -6)
-    HB.tourne(im, HB.texte("IL MANQUE", 180, (255, 255, 255), 18), 540, 1400, 1, -3); HB.tourne(im, HB.texte("UN BOUTON", 198, HB.JAUNE, 18), 540, 1560, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 42", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1745, 1); return im
+    HB.tourne(im, HB.texte("IL MANQUE", 180, (255, 255, 255), 18), 540, 1325, 1, -3); HB.tourne(im, HB.texte("UN BOUTON", 198, HB.JAUNE, 18), 540, 1485, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 42", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1745, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)

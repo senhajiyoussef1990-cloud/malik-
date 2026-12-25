@@ -148,6 +148,6 @@ def bruits():
 def couverture():
     """le mouton qui saute de joie devant la roue où toutes les cases sont pareilles"""
     c = C["gagne"]; t = 1.2; im, m, z = salon(t, c, 4., "joie", 0); g = np.linspace(0, 1, H)[:, None, None]; grande_roue(im, 330, 520, 640, 22); m_joie(im, m, z, t, -3., [(-3., "haut")], [(-3., "tel_haut")], muet="sourire", amp=0); im *= 1 - .4 * np.clip((.16 - g) / .16, 0, 1); X.confettis(im, 1.6, -.6, 80)
-    HB.tourne(im, HB.texte("TOUT LE MONDE", 150, (255, 255, 255), 16), 540, 1420, 1, -3); HB.tourne(im, HB.texte("GAGNE ?!", 220, HB.JAUNE, 20), 540, 1580, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 43", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1765, 1); return im
+    HB.tourne(im, HB.texte("TOUT LE MONDE", 150, (255, 255, 255), 16), 540, 1335, 1, -3); HB.tourne(im, HB.texte("GAGNE ?!", 220, HB.JAUNE, 20), 540, 1490, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 43", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1765, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)
