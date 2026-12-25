@@ -4,7 +4,7 @@ from scenes import ICI, REF, STYLE, SALON, RENARD, MOUTON, COU, R
 from grok39 import NB, NECK, PIEDS, FOX, BR
 Z = ICI + "/zones/renard_buste.png"; MOU = R[1]
 G = lambda *n: [BR + f"nb_{x}.png" for x in n]
-FOXC = "orange fox face with cream muzzle, clever eyes, chocolate brown pinstripe three-piece suit, white shirt, orange tie, white pocket square, gold watch chain, bare wrists"
+FOXC = "orange fox face with cream muzzle, clever eyes, chocolate brown pinstripe three-piece suit, white shirt, orange tie, white pocket square, thin gold chain across the waistcoat, plain white shirt cuffs and empty wrists with nothing on them"
 def duo(t): return (R, f"Scene of an animated film in {SALON}. " + t.format(R=RENARD, M=MOUTON) + COU + PIEDS + STYLE)
 def gros(t): return ([MOU], f"Scene of an animated film in {SALON}. Medium close-up, the sheep fills the frame from the cap to the waist: {MOUTON.replace('image 2', 'the reference image')} " + t + " He has a clearly visible real slim neck rising out of his shirt collar, the head is naturally attached to the shoulders. He has exactly two arms and two hands, with five fingers. Warm lamp light." + STYLE)
 def nb(refs, t, pieds=True): return (G(*refs), t + NECK + (PIEDS if pieds else "") + NB)

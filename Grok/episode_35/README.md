@@ -15,8 +15,8 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 7 | le roi revient tous les jours | `images/miroir.jpg` | 8 s | `videos/plan_07.mp4` | image en cours, attendre |
 | 8 | le roi chasse le maçon | `images/macon.jpg` | 10 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | le mouton comprend | `images/duo3.jpg` | 10 s | `videos/plan_09.mp4` | image en cours, attendre |
-| 10 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
-| 11 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_11.mp4` | image en cours, attendre |
+| 10 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_10.mp4` | **à faire** |
+| 11 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_11.mp4` | **à faire** |
 | 12 | le pont s'écroule | `images/pont.jpg` | 6 s | `videos/plan_12.mp4` | image en cours, attendre |
 | 13 | le miroir flatte encore | `images/trempe.jpg` | 8 s | `videos/plan_13.mp4` | image en cours, attendre |
 | 14 | le miroir tient dans ta poche | `images/poche.jpg` | 10 s | `videos/plan_14.mp4` | image en cours, attendre |

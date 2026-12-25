@@ -12,10 +12,10 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 8 s | `videos/plan_06.mp4` | **à faire** |
 | 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | **à faire** |
 | 8 | la grand-mère donne l'argent au facteur | `images/bourse.jpg` | 10 s | `videos/plan_08.mp4` | **à faire** |
-| 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 8 s | `videos/plan_09.mp4` | image en cours, attendre |
-| 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | image en cours, attendre |
-| 11 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_11.mp4` | image en cours, attendre |
-| 12 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_12.mp4` | image en cours, attendre |
+| 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 8 s | `videos/plan_09.mp4` | **à faire** |
+| 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | **à faire** |
+| 11 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_11.mp4` | **à faire** |
+| 12 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_12.mp4` | **à faire** |
 | 13 | la grand-mère frappe à l'ancienne porte | `images/porte.jpg` | 8 s | `videos/plan_13.mp4` | image en cours, attendre |
 | 14 | le vrai petit-fils ouvre | `images/fils.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
 | 15 | le message part chez des milliers de gens | `images/milliers.jpg` | 8 s | `videos/plan_15.mp4` | image en cours, attendre |

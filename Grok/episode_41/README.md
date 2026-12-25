@@ -22,10 +22,10 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 14 | le carnet tient dans un téléphone | `images/tel.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
 | 15 | 51 minutes par jour | `images/fatigue.jpg` | 8 s | `videos/plan_15.mp4` | image en cours, attendre |
 | 16 | épuisés par ces applis | `images/fatigue.jpg` | 6 s | `videos/plan_16.mp4` | image en cours, attendre |
-| 17 | le mouton a compris le piège | `images/duo2.jpg` | 10 s | `videos/plan_17.mp4` | image en cours, attendre |
-| 18 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_18.mp4` | image en cours, attendre |
-| 19 | le deuxième conseil | `images/duo2.jpg` | 6 s | `videos/plan_19.mp4` | image en cours, attendre |
-| 20 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_20.mp4` | image en cours, attendre |
+| 17 | le mouton a compris le piège | `images/duo2.jpg` | 10 s | `videos/plan_17.mp4` | **à faire** |
+| 18 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_18.mp4` | **à faire** |
+| 19 | le deuxième conseil | `images/duo2.jpg` | 6 s | `videos/plan_19.mp4` | **à faire** |
+| 20 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_20.mp4` | **à faire** |
 | 21 | le renard seul parle au public | `images/fin2.jpg` | 6 s | `videos/plan_21.mp4` | image en cours, attendre |
 
 ## Plan 1 : le mouton annonce sa nouvelle

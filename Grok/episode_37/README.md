@@ -15,17 +15,17 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 7 | vous n'avez que dix places | `images/calcul.jpg` | 10 s | `videos/plan_07.mp4` | image en cours, attendre |
 | 8 | en février, la salle est vide | `images/vide.jpg` | 8 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_09.mp4` | image en cours, attendre |
-| 10 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
-| 11 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_11.mp4` | image en cours, attendre |
+| 10 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_10.mp4` | **à faire** |
+| 11 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_11.mp4` | **à faire** |
 | 12 | ils reviennent tous en même temps | `images/retour.jpg` | 6 s | `videos/plan_12.mp4` | image en cours, attendre |
 | 13 | pitié ! | `images/retour.jpg` | 6 s | `videos/plan_13.mp4` | image en cours, attendre |
 | 14 | aujourd'hui, on court | `images/tapis.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
 | 15 | ils avaient surestimé leur motivation | `images/canape.jpg` | 10 s | `videos/plan_15.mp4` | image en cours, attendre |
 | 16 | leur motivation | `images/canape.jpg` | 6 s | `videos/plan_16.mp4` | image en cours, attendre |
-| 17 | le mouton a compris le piège | `images/duo2.jpg` | 8 s | `videos/plan_17.mp4` | image en cours, attendre |
-| 18 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_18.mp4` | image en cours, attendre |
-| 19 | le deuxième conseil | `images/duo2.jpg` | 8 s | `videos/plan_19.mp4` | image en cours, attendre |
-| 20 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_20.mp4` | image en cours, attendre |
+| 17 | le mouton a compris le piège | `images/duo2.jpg` | 8 s | `videos/plan_17.mp4` | **à faire** |
+| 18 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_18.mp4` | **à faire** |
+| 19 | le deuxième conseil | `images/duo2.jpg` | 8 s | `videos/plan_19.mp4` | **à faire** |
+| 20 | la dernière question | `images/duo2.jpg` | 8 s | `videos/plan_20.mp4` | **à faire** |
 | 21 | le renard seul parle au public | `images/fin.jpg` | 8 s | `videos/plan_21.mp4` | image en cours, attendre |
 
 ## Plan 1 : le mouton annonce sa nouvelle
