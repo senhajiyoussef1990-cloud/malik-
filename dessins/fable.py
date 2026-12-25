@@ -72,10 +72,15 @@ def tete_nb(n, bouche="base", yeux="base"): c = net_im(visage(n, bouche, yeux), 
 @functools.lru_cache(None)
 def corps_nb(n, sorte="corps"):
     b = lire(f"{B1}/nb_{n}.png").copy(); f = f"{B1}/nb_{n}_{sorte}.png"
-    if os.path.exists(f): d_ = lire(f); b[:len(d_)] = accorde(b[:len(d_)], d_)
+    if os.path.exists(f):
+        d_ = lire(f); h = len(d_); o_ = b[:h].astype(np.float32); v_ = accorde(b[:h], d_)
+        if n in RACCORD:                                                  # fondu avec le bas du dessin d'origine, là où les deux se ressemblent
+            v_ = v_.astype(np.float32); p_ = (np.abs(cv2.GaussianBlur(v_ - o_, (0, 0), 5)).max(2) < 40).astype(np.float32); a_ = (np.clip((np.arange(h) - h + 150) / 140, 0, 1)[:, None] * cv2.GaussianBlur(cv2.erode(p_, np.ones((9, 9))), (0, 0), 4))[..., None]; v_ = (v_ * (1 - a_) + o_ * a_).clip(0, 255).astype(np.uint8)
+        b[:h] = v_
     c = net_im(b, serre=n in SERRE)
     for P in SANS.get(n, ()): c = calque(c, ~polygone(c.shape, P), .6)
     return c
+RACCORD = {"fermiere", "veilleur"}
 SANS = {"vendeur": ([(547, 401), (541, 412), (533, 426), (526, 444), (522, 466), (522, 482), (527, 496), (533, 504), (541, 509), (565, 509), (565, 401)], [(333, 397), (331, 421), (324, 446), (320, 466), (318, 473), (298, 473), (298, 397)])}      # emmanchures : la manche passe derrière la couture
 def humain(im, m, z, n, x, y, k, t, bouche="base", yeux="base", corp=0., tet=0., L=None, R=None, retourne=False, devant=None):
     """L, R = (épaule, angles, main, miroir) ; devant(im, G) : ce qui se dessine entre le corps et la tête"""

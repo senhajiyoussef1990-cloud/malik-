@@ -39,7 +39,7 @@ def p_deguise(t):
 def p_allons(t): c = C["allons"]; q = "s02b"; return entre(t, c + .72, PLAN2, c + .30, lambda: HB.film(p_coffre(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kR=q, inverse=True))
 def p_quoi(t): c = C["quoi"]; return sort(t, c, lambda: HB.film(p_disparu(t), t), lambda im, v, z: dos_tele(im, v, z, t, c, kM="s08a", inverse=True, g=42))
 def p_manteau(t):
-    c = C["manteau"]; q = "s08a"; im, m, z = salon(t, c, C["conseiller"] - c, "assis_serre"); m_assis(im, m, z, t, c, [(c, "ouvre"), (mot(q, "veilleur") - .3, "haut")], [(c, "genou")], k=q, muet="o", yeux="choc", amp=1.3, g=13, oreilles_=6); return im
+    c = C["manteau"]; q = "s08a"; im, m, z = salon(t, c, C["conseiller"] - c, "assis"); m_assis(im, m, z, t, c, [(c, "ouvre"), (mot(q, "veilleur") - .3, "haut")], [(c, "genou")], k=q, muet="o", yeux="choc", amp=1.3, g=13, oreilles_=6); return im
 def p_conseiller(t):
     c = C["conseiller"]; q = "s08b"; im, m, z = salon(t, c, C["quiz"] - c, "r_serre"); n = mot(q, "numéro") - .3; r_mur(im, m, z, t, c, [(c, "bas"), (T[q] + .05, "doigt"), (n, "paume")], k=q, g=14, yeux=lambda v: "sourcil" if v > n else "camera"); return im
 def p_quiz(t):
@@ -80,16 +80,20 @@ def p_toi(t):
     return commentaire(t, C["toi"], "s18a", persos=persos)
 
 # --------------------------------------------------------------- la fable : la fermière, le coffre et le faux veilleur
-CHAMBRE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_chambre"), z, cx, cy, t, c, d, zoom)
+CHAMBRE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_chambre_close" if os.path.exists("brut/nb_decor_chambre_close.png") else "nb_decor_chambre"), z, cx, cy, t, c, d, zoom)
 FERME = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_ferme"), z, cx, cy, t, c, d, zoom)
-def fermiere(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.92, **o): return jeu_nb(im, m, z, "fermiere", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def veilleur(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=.98, **o): return jeu_nb(im, m, z, "veilleur", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def fermiere(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.92, **o): return ep38_rig.jeu(im, m, z, "fermiere", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def veilleur(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=.98, **o): return ep38_rig.jeu(im, m, z, "veilleur", t, c, gauche, droite, x=x, y=y, e=e, **o)
 @functools.lru_cache(8)
 def objet_nb(nom, h, e=0): c = X.reduit(net(nom), h); return X.contour(c, e) if e else c
 def coffre(im, m, z, x, y, h=330, deg=0.): HB.tourne(im, objet_nb("nb_coffre", h), *m(x, y - h / 2), z, deg)
-def lanterne(im, G, S_main, t, z, h=250):
-    """lanterne pendue à la main, elle balance un peu"""
-    X_, Y_ = (G @ np.array([*S_main, 1.]))[:2]; a_ = 5 * math.sin(t * 3.1); HB.tourne(im, objet_nb("nb_lanterne", h), X_ + h * .5 * z * math.sin(math.radians(a_)), Y_ + h * .47 * z, z, -a_)
+def lampe(t, h=300):
+    """la lanterne pend à sa main et balance un peu ; elle éclaire doucement autour"""
+    def pose(im, x, y, k):
+        a_ = 5 * math.sin(t * 3.1); c_ = objet_nb("nb_lanterne", h); a = math.radians(a_); cx, cy = x - h * .44 * k * math.sin(a), y + h * .44 * k * math.cos(a); yy, xx = np.ogrid[:im.shape[0], :im.shape[1]]; d = np.exp(-((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * (210 * k) ** 2)).astype(np.float32)[..., None]; im += (255 - im) * d * (.26 + .03 * math.sin(t * 9)); HB.tourne(im, c_, cx, cy, k, a_)
+    return pose
+def porte_coffre(h=250, px=412, py=640):
+    return lambda im, G, k: HB.tourne(im, objet_nb("nb_coffre", h), *(G @ np.array([px, py, 1.]))[:2], k, 0)
 def toctoc(im, t, t0, x, y, n=5, d=.26):
     for i in range(n):
         u = (t - t0 - d * i) / .5
@@ -99,28 +103,29 @@ def p_coffre(t):
     c = C["coffre"]; q = "s03a"; nu = mot(q, "nuit") - .4
     if t < nu:
         im, m, z = CHAMBRE(1.04, 545, 950, t, PLAN2, 5.); co = mot(q, "coffre") - .2; coffre(im, m, z, 330, 1660, 380); fermiere(im, m, z, t, c, [(c, "bas"), (co - .2, "ouvre")], [(c, "hanche")], x=780, g=21, muet="ferme"); HB.tourne(im, X.piece(120), *m(330, 1190 - 40 * abs(math.sin(t * 4))), z * r(seg(t, co, co + .4)), 0) if t > co else None; return im
-    im, m, z = FERME(1.04, 545, 950, t, nu, 5.); u = ss(seg(t, nu - .4, nu + 1.6)); veilleur(im, m, z, t, c, [(c, "bas")], [(c, "ouvre")], x=-60 + 420 * u, g=22, muet="ferme"); return im
+    im, m, z = FERME(1.04, 545, 950, t, nu, 5.); u = np.clip((t - nu) / 2.6, 0, 1); x_ = 40 + 330 * u; veilleur(im, m, z, t, c, [(c, "bas")], [(c, "lampe")], x=x_, g=22, muet="ferme", lampe=lampe(t), cote=1, pas=(t - nu) * .95 * (1 if u < 1 else 0) if u < 1 else None); return im
 def p_tambourine(t):
     """« on tambourine à sa porte. L'homme porte la lanterne et le manteau du veilleur. »"""
-    c = C["tambourine"]; q = "s04a"; im, m, z = FERME(1.04, 545, 950, t, c, C["vite"] - c); lh = mot(q, "homme") - .3; n = 9; veilleur(im, m, z, t, c, [(c, "bas")], [(c + .16 * i, ("tend", "haut")[i % 2]) for i in range(n)] + [(lh, "ouvre")], x=250, g=23, amp=1.3); toctoc(im, t, c + .1, 640, 820)
-    if t > lh: pop(im, objet_nb("nb_lanterne", 460, 7), t, mot(q, "lanterne") - .1, 790, 420, TOUR(t, 5, 3))
+    c = C["tambourine"]; q = "s04a"; im, m, z = FERME(1.04, 545, 950, t, c, C["vite"] - c); lh = mot(q, "homme") - .3; n = 9; veilleur(im, m, z, t, c, [(c, "bas"), (lh, "lampe")], [(c + .16 * i, ("tend", "haut")[i % 2]) for i in range(n)] + [(lh, "hanche")], x=430, g=23, amp=1.3, lampe=lampe(t)); toctoc(im, t, c + .1, 800, 820)
     return im
 def p_vite(t):
-    c = C["vite"]; q = "s05a"; do = mot(q, "Donnez") - .15; im, m, z = FERME(1.10, 560, 960, t, c, C["prenez"] - c, .06); veilleur(im, m, z, t, c, [(c, "ouvre"), (do, "bas")], [(c, "haut"), (do, "tend")], k=q, amp=1.6, g=24); fermiere(im, m, z, t, c, [(c, "haut")], [(c, "bas")], muet="o", g=25)
+    c = C["vite"]; q = "s05a"; do = mot(q, "Donnez") - .15; im, m, z = FERME(1.04, 545, 950, t, c, C["prenez"] - c, .06); veilleur(im, m, z, t, c, [(c, "hanche"), (do, "ouvre")], [(c, "haut"), (do, "tend")], k=q, amp=1.6, g=24, x=250); fermiere(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], x=830, muet="o", g=25)
     pop(im, HB.texte("VITE !", 230, (250, 250, 250), 16), t, T[q] - .02, 540, 320, -5 + TOUR(t, 2, 14)) if t < do else None; return im
 def p_prenez(t):
-    c = C["prenez"]; q = "s06a"; te = mot(q, "Tenez") - .1; im, m, z = FERME(1.10, 560, 960, t, c, C["disparu"] - c, .04); fermiere(im, m, z, t, c, [(c, "haut"), (te, "tend")], [(c, "haut"), (te, "bas")], k=q, amp=1.5, g=26); veilleur(im, m, z, t, c, [(c, "bas"), (te + .3, "bas")], [(c, "tend")], muet="ferme", g=27)
-    u = ss(seg(t, te - .1, te + .7)); coffre(im, m, z, 700 - 210 * u, 1420 - 60 * math.sin(math.pi * u), 290, -4 * u); return im
+    """« Mon Dieu ! Tenez, prenez tout ! » : elle lui donne le coffre, de ses bras aux siens"""
+    c = C["prenez"]; q = "s06a"; te = mot(q, "Tenez") - .1; im, m, z = FERME(1.04, 545, 950, t, c, C["disparu"] - c, .04); u = ss(seg(t, te - .05, te + .6)); a_, b_ = (804, 1217), (262, 1195); X_ = a_[0] + (b_[0] - a_[0]) * u, a_[1] + (b_[1] - a_[1]) * u - 40 * math.sin(math.pi * u)
+    tient = lambda im, G, k: HB.tourne(im, objet_nb("nb_coffre", 250), *m(*X_), z, -5 * math.sin(math.pi * u))
+    fermiere(im, m, z, t, c, [(c, "bas"), (te, "tend")], [(c, "porte"), (te + .15, "haut")], x=830, k=q, amp=1.5, g=26, porte=tient if u < .5 else None); veilleur(im, m, z, t, c, [(c, "bas"), (te, "ouvre"), (te + .3, "porte")], [(c, "tend"), (te + .3, "porte")], x=280, muet="ferme", g=27, porte=tient if u >= .5 else None); return im
 def p_disparu(t):
     """« Il prend le coffre… et il disparaît dans la nuit. Le voleur, c'était lui. »"""
-    c = C["disparu"]; q = "s07a"; di = mot(q, "disparaît") - .5; vo = mot(q, "voleur") - .1; im, m, z = FERME(1.04, 545, 950, t, c, C["quoi"] + .9 - c); u = seg(t, di, di + 1.0); x = 330 - 760 * u * u; s_ = 1 if t < di else -1; y = 1705 - 16 * abs(math.sin(u * 18)) * (0 < u < 1)
-    fermiere(im, m, z, t, c, [(c, "ouvre"), (di + .4, "haut")], [(c, "hanche"), (di + .4, "ouvre")], muet=lambda v: "ferme" if v < di + .3 else "o", g=28)
-    if u < 1: veilleur(im, m, z, t, c, [(c, "bas")], [(c, "tend")], x=x, y=y, sens=s_, muet="base", g=29, base=7 * (u > 0)); coffre(im, m, z, x + 175 * s_, y - 330, 290, 4 * math.sin(t * 9) * (u > 0))
+    c = C["disparu"]; q = "s07a"; di = mot(q, "disparaît") - .5; vo = mot(q, "voleur") - .1; im, m, z = FERME(1.04, 545, 950, t, c, C["quoi"] + .9 - c); u = seg(t, di, di + 1.3); x = 280 - 640 * u * (.6 + .4 * u); s_ = 1 if t < di else -1
+    fermiere(im, m, z, t, c, [(c, "tend"), (di + .4, "haut")], [(c, "hanche")], x=830, muet=lambda v: "ferme" if v < di + .3 else "o", g=28)
+    if u < 1: veilleur(im, m, z, t, c, [(c, "porte")], [(c, "porte")], x=x, sens=s_, muet=lambda v: "base" if v > c + .9 else "ferme", g=29, corp=4. * (u > 0), porte=porte_coffre(), pas=2.6 * (t - di) if u > 0 else None)
     if t > vo: pop(im, X.tampon("VOLEUR !", 210, (30, 30, 30)), t, vo, 440, 560, -9, d=.22)
     return im
 def p_nuit2(t):
     """« on tambourine encore. Mais cette fois, la fermière garde sa porte fermée. »"""
-    c = C["nuit2"]; q = "s11a"; ta = mot(q, "tambourine") - .4; fo = mot(q, "fermière") - .3; im, m, z = CHAMBRE(1.04, 545, 950, t, NUIT2, 6.); fermiere(im, m, z, t, c, [(c, "haut"), (fo, "hanche")], [(c, "bas"), (fo, "hanche")], x=780, g=31, muet=lambda v: "o" if v < fo else "ferme"); toctoc(im, t, ta, 260, 900, 9, .24); coffre(im, m, z, 560, 1680, 260); return im
+    c = C["nuit2"]; q = "s11a"; ta = mot(q, "tambourine") - .4; fo = mot(q, "fermière") - .3; im, m, z = CHAMBRE(1.04, 545, 950, t, NUIT2, 6.); fermiere(im, m, z, t, c, [(c, "haut"), (fo, "hanche")], [(c, "bas"), (fo, "hanche")], x=780, g=31, muet=lambda v: "o" if v < fo else "ferme"); toctoc(im, t, ta, 260, 900, 9, .24); return im
 def p_attendez(t):
     c = C["attendez"]; q = "s12a"; v_ = mot(q, "vrai") - .2; im, m, z = CHAMBRE(1.46, 740, 860, t, c, C["tel"] - c, .05); fermiere(im, m, z, t, c, [(c, "haut"), (v_, "doigt")], [(c, "hanche")], x=780, k=q, amp=1.4, g=32); pop(im, X.bulle("ATTENDEZ LÀ !", 100, 1), t, T[q], 380, 300, -3 + TOUR(t)) if t < v_ else pop(im, X.bulle("AU VRAI VEILLEUR !", 84, 1), t, v_, 400, 300, -3 + TOUR(t)); return im
 
@@ -138,7 +143,7 @@ def p_millions(t):
         v = t - a_ - .11 * i
         if v > 0: x_ = 130 + 820 * h01(51, i); y_ = -80 + 900 * v + 500 * v * v; HB.tourne(im, X.piece(110), x_, y_, 1, 260 * v) if y_ < 2000 else None
     if t > a_: pop(im, HB.texte(f"{n}", 380, (250, 250, 250), 22), t, a_, 540, 800, -3 + TOUR(t))
-    pop(im, HB.texte("MILLIONS D’EUROS", 150, (250, 250, 250), 13), t, f, 540, 1090, 2 + TOUR(t + 1)); return im
+    pop(im, HB.texte("MILLIONS D’EUROS", 124, (250, 250, 250), 12), t, f, 540, 1090, 2 + TOUR(t + 1)); return im
 def p_faux(t):
     """« Et le plus souvent, c'est un faux conseiller bancaire. »"""
     c = C["faux"]; q = "s14a"; im = rayons(t, 16, 214, 168); m = lambda x, y: (x, y); fa = mot(q, "faux") - .15; veilleur(im, m, 1., t, c, [(c, "hanche")], [(c, "ouvre"), (fa, "hanche")], x=540, y=1800, e=1.06, g=34, muet="base"); pop(im, HB.carte(980, 250, (("FAUX CONSEILLER", 120, HB.ENCRE, 84), ("BANCAIRE", 104, HB.ENCRE, 192)), (248, 248, 248)), t, fa, 540, 300, -2 + TOUR(t)); return im
