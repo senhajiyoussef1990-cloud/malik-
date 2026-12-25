@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publications 30 JOURS</title>
+<meta name="claude:search" content="Textes prêts à publier pour les 30 épisodes de la série anime 30 JOURS, sur TikTok et YouTube Shorts. On choisit un épisode et un réseau, on copie la description, le titre et les tags avec un bouton, puis on coche ce qui est publié. Page sombre, image de l'épisode et compte à rebours en rouge.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Une page = un épisode : l'image et le compte à rebours, puis les textes à copier */
+:root{color-scheme:dark;--bg:#0d1024;--pan:#191d38;--trait:#343a5e;--ink:#f3f2f8;--doux:#b3b6cf;--rouge:#ff5247;--sms:#ecebf2;--smsink:#15172b;--ok:#7fe0a8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+button{font:600 16px/1.2 Barlow,system-ui,sans-serif;min-height:44px;border-radius:10px;border:1px solid var(--trait);background:var(--pan);color:var(--ink);padding:0 16px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--rouge);outline-offset:2px}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+header{padding:20px 0 12px;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;justify-content:space-between}
+h1{font:700 34px/1.05 "Barlow Condensed",sans-serif;margin:0}
+#fait{color:var(--doux)}
+.haut{position:sticky;top:0;background:var(--bg);z-index:3;padding:8px 0 10px;border-bottom:1px solid var(--trait)}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.res button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#eps{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;padding:10px 0 4px;scrollbar-width:none}
+#eps::-webkit-scrollbar{display:none}
+#eps button{flex:none;scroll-snap-align:center;padding:0 12px;font-variant-numeric:tabular-nums}
+#eps button[aria-current=true]{background:var(--rouge);border-color:var(--rouge);color:#1a0503}
+#eps .pub::after{content:" ✓";color:var(--ok)}
+#eps [aria-current=true].pub::after{color:inherit}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:16px 0 56px}
+figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--pan);aspect-ratio:4/3.4}
+figure img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+figcaption{position:absolute;inset:auto 0 0;padding:56px 16px 14px;background:linear-gradient(transparent,#0d1024e8)}
+#j{font:700 76px/.9 "Barlow Condensed",sans-serif;color:var(--rouge);display:block}
+#t{font:600 26px/1.1 "Barlow Condensed",sans-serif;display:block;margin-top:4px}
+#f{color:var(--doux);font-size:14px;overflow-wrap:anywhere}
+.champ{margin:0 0 18px}
+.lab{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+h2{font:600 18px/1.2 Barlow,sans-serif;margin:0}
+.lab button{background:var(--rouge);border-color:var(--rouge);color:#1a0503;min-width:104px}
+.lab button.ok{background:var(--ok);border-color:var(--ok);color:#06251a}
+.txt{background:var(--sms);color:var(--smsink);border-radius:14px;padding:14px 16px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}
+.pied{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#pub{grid-column:1/-1}
+#pub[aria-pressed=true]{border-color:var(--ok);color:var(--ok)}
+aside{border-top:1px solid var(--trait);margin-top:24px;padding-top:16px;color:var(--doux)}
+aside h2{color:var(--ink);margin-bottom:6px}aside ul{margin:0;padding-left:20px}aside li{margin:4px 0}
+@media(min-width:820px){main{grid-template-columns:340px minmax(0,1fr);gap:32px;align-items:start}figure{aspect-ratio:9/16;max-height:calc(100vh - 170px);width:100%;position:sticky;top:140px}#j{font-size:110px}h1{font-size:40px}}
+@media(prefers-reduced-motion:no-preference){#eps{scroll-behavior:smooth}}
+</style></head><body><div class="w">
+<header><h1>30 JOURS : textes à publier</h1><span id="fait"></span></header>
+<div class="haut"><div class="res"><button id="tt" type="button">TikTok</button><button id="yt" type="button">YouTube</button></div><div id="eps" role="group" aria-label="Épisodes"></div></div>
+<main><figure><img id="img" alt=""><figcaption><span id="j"></span><span id="t"></span><span id="f"></span></figcaption></figure>
+<section><div id="champs"></div>
+<div class="pied"><button id="pub" type="button"></button><button id="prec" type="button">‹ Précédent</button><button id="suiv" type="button">Suivant ›</button></div>
+<aside><h2>Avant de publier</h2><ul id="conseils"></ul></aside></section></main></div>
+<script>{
+const D=/*DATA*/;
+const $=i=>document.getElementById(i),K='publies-30jours';
+let pub={};try{pub=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+let n=1,r='tt';
+const NOM={tt:'TikTok',yt:'YouTube'};
+const CONSEILS={tt:["Colle tout le texte dans la description. Il contient déjà 5 hashtags, le maximum sur TikTok.","Active « Contenu généré par IA » : les images et les voix sont faites avec l'IA.","Pour la couverture, choisis l'écran noir avec le compte à rebours en rouge (J-30, J-29…)."],yt:["Vidéo verticale de moins de 3 minutes : YouTube la publie comme un Short.","Les tags se collent dans YouTube Studio, sous « Afficher plus ».","Range les 30 épisodes dans une playlist « 30 JOURS » pour qu'on les regarde à la suite."]};
+const lis=()=>{const m=/^#ep-(\d+)$/.exec(location.hash);n=m&&D[m[1]-1]?+m[1]:n};
+async function copie(b,txt,cible){let ok=false;try{await navigator.clipboard.writeText(txt);ok=true}catch(e){const s=getSelection(),g=document.createRange();g.selectNodeContents(cible);s.removeAllRanges();s.addRange(g);try{ok=document.execCommand('copy')}catch(e2){}}
+ b.textContent=ok?'Copié':'Sélectionné';b.classList.toggle('ok',ok);setTimeout(()=>{b.textContent='Copier';b.classList.remove('ok')},1800)}
+function dessine(centre){const e=D[n-1];
+ for(const k of['tt','yt'])$(k).setAttribute('aria-pressed',k===r);
+ $('eps').replaceChildren(...D.map(x=>{const b=document.createElement('button');b.type='button';b.textContent=x.n;b.setAttribute('aria-label','Épisode '+x.n);if(x.n===n)b.setAttribute('aria-current','true');if(pub[r+x.n])b.className='pub';b.onclick=()=>va(x.n);return b}));
+ const c=$('eps').children[n-1],z=$('eps');z.scrollLeft=c.offsetLeft-z.offsetLeft-z.clientWidth/2+c.clientWidth/2;
+ $('img').src='images/'+String(n).padStart(2,'0')+'.jpg';$('img').alt="Image de l'épisode "+n;$('j').textContent='J-'+e.j;$('t').textContent='Épisode '+n+' · '+e.titre;$('f').textContent='Vidéo : '+e.fichier;
+ const L=r==='tt'?[['Description',e.tt]]:[['Titre',e.yt],['Description',e.yd],['Tags',e.tags]];
+ $('champs').replaceChildren(...L.map(([l,t])=>{const d=document.createElement('div');d.className='champ';const a=document.createElement('div');a.className='lab';const h=document.createElement('h2');h.textContent=l;const b=document.createElement('button');b.type='button';b.textContent='Copier';b.setAttribute('aria-label','Copier : '+l);const p=document.createElement('div');p.className='txt';p.textContent=t;b.onclick=()=>copie(b,t,p);a.append(h,b);d.append(a,p);return d}));
+ const o=!!pub[r+n];$('pub').setAttribute('aria-pressed',o);$('pub').textContent=o?'✓ Publié sur '+NOM[r]:'Marquer comme publié sur '+NOM[r];
+ $('fait').textContent=D.filter(x=>pub[r+x.n]).length+' sur 30 publiés sur '+NOM[r];
+ $('prec').disabled=n===1;$('suiv').disabled=n===30;$('prec').style.opacity=n===1?.4:1;$('suiv').style.opacity=n===30?.4:1;
+ $('conseils').replaceChildren(...CONSEILS[r].map(t=>{const i=document.createElement('li');i.textContent=t;return i}))}
+function va(k){n=Math.min(30,Math.max(1,k));location.hash='ep-'+n;dessine();scrollTo(0,0)}
+$('tt').onclick=()=>{r='tt';dessine()};$('yt').onclick=()=>{r='yt';dessine()};$('prec').onclick=()=>va(n-1);$('suiv').onclick=()=>va(n+1);
+$('pub').onclick=()=>{if(pub[r+n])delete pub[r+n];else pub[r+n]=1;try{localStorage.setItem(K,JSON.stringify(pub))}catch(e){}dessine()};
+addEventListener('hashchange',()=>{lis();dessine()});lis();dessine();
+}</script></body></html>
