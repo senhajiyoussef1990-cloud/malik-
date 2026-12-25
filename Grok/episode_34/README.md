@@ -6,9 +6,9 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|
-| 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 6 s | `videos/plan_01.mp4` | **à faire** |
+| 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 6 s | `videos/plan_01.mp4` | vidéo reçue |
 | 2 | le renard doute | `images/ren2.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
-| 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | image en cours, attendre |
+| 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | **à faire** |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | vidéo reçue |
 | 5 | le filou s'achète une casquette de facteur | `images/chapeau.jpg` | 6 s | `videos/plan_05.mp4` | image en cours, attendre |
 | 6 | toutes les portes s'ouvrent | `images/rue.jpg` | 6 s | `videos/plan_06.mp4` | image en cours, attendre |
@@ -16,7 +16,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 8 | la même chose à chaque maison | `images/rue.jpg` | 6 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | elle donne un sou | `images/porte.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
 | 10 | il demande aussi la clé | `images/porte.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
-| 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | **à faire** |
+| 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | vidéo reçue |
 | 12 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_12.mp4` | **à faire** |
 | 13 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_13.mp4` | **à faire** |
 | 14 | le même filou, avec une autre casquette | `images/garde.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
