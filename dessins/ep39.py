@@ -96,17 +96,22 @@ def feuille(lignes, l=820, g=78):
     h = 90 + int(g * 1.35 * len(lignes)); im, d, k = HB.toile(l + 20, h + 20); d.polygon([(a_ * k, b_ * k) for a_, b_ in ((14, 22), (l * .5, 12), (l + 6, 20), (l + 2, h + 4), (l * .55, h + 12), (12, h))], fill=(246, 246, 246, 255), outline=X.I); d.line([(a_ * k, b_ * k) for a_, b_ in ((14, 22), (l * .5, 12), (l + 6, 20), (l + 2, h + 4), (l * .55, h + 12), (12, h), (14, 22))], fill=X.I, width=6 * k, joint="curve")
     for i, s in enumerate(lignes): X._txt(d, k, l / 2 + 10, 70 + g * 1.35 * i + g * .4, s, g, (22, 22, 22), HB.OSW)
     return HB.fini(im)
+def en_main(nom, h, dx=0, dy=0, deg=0., ech=lambda t: 1.):
+    """objet tenu : le bas de l'objet est dans la main"""
+    return lambda im, x, y, k: HB.tourne(im, objet_nb(nom, h), x + dx * k, y + dy * k, k, deg)
+BOURSE = "nb_bourse_nue" if os.path.exists("brut/nb_bourse_nue.png") else "nb_bourse"
 def p_lettre(t):
     """« une grand-mère reçoit une lettre. Grand-mère, c'est moi. J'ai changé d'adresse. »"""
-    c = C["lettre"]; q = "s03a"; im, m, z = CUISINE(1.04, 545, 950, t, PLAN2, 6.); le = mot(q, "lettre") - .3; mo = mot(q, "moi") - .8; ch = mot(q, "changé") - .3; mamie(im, m, z, t, c, [(c, "bas"), (ch, "leve")], [(c, "ouvre"), (le, "tend")], x=300, g=21, muet=lambda v: "ferme" if v < mo else "o"); HB.tourne(im, objet_nb("nb_lettre", 300), *m(620, 1230), z * r(seg(t, le, le + .4)), 4 + TOUR(t, 2)) if le < t < mo else None
+    c = C["lettre"]; q = "s03a"; im, m, z = CUISINE(1.04, 545, 950, t, PLAN2, 6.); le = mot(q, "lettre") - .3; mo = mot(q, "moi") - .8; ch = mot(q, "changé") - .3; mamie(im, m, z, t, c, [(c, "bas"), (ch, "leve")], [(c, "ouvre"), (le, "tend")], x=300, g=21, muet=lambda v: "ferme" if v < mo else "o", tenu={1: en_main("nb_lettre", 260, 20, -80, 5)} if t > le + .1 else None)
     pop(im, feuille(("Grand-mère, c’est moi.",) + (("J’ai changé d’adresse.",) if t > ch else ())), t, mo, 560, 420, -2 + TOUR(t, .7)); return im
 def p_dix(t):
     """« Ne viens pas, ne dis rien à personne, et envoie-moi vite dix pièces d'or. »"""
     c = C["dix"]; q = "s04a"; im, m, z = CUISINE(1.34, 400, 900, t, c, C["facteur"] - c, .05); P = (("Ne viens pas.", T[q] - .05), ("Ne dis rien.", mot(q, "dis") - .2), ("Vite : 10 pièces d’or !", mot(q, "envoie-moi") - .1)); mamie(im, m, z, t, c, [(c, "bas"), (P[2][1], "leve")], [(c, "tend"), (P[1][1], "haut"), (P[2][1], "ouvre")], x=330, g=22, muet="o", yeux="base")
     pop(im, feuille(tuple(s for s, d0 in P if t > d0) or ("Ne viens pas.",)), t, c + .02, 570, 380, -2 + TOUR(t, .7)); return im
 def p_facteur(t):
-    c = C["facteur"]; q = "s05a"; v_ = mot(q, "facteur") - .3; p_ = mot(q, "portez-lui") - .1; im, m, z = CUISINE(1.10, 560, 960, t, c, C["lequel"] - c, .06); poste(im, m, z, t, c, [(c, "bas"), (p_ + .2, "recoit")], [(c, "salut"), (p_, "bas")], muet="ferme", g=24); mamie(im, m, z, t, c, [(c, "leve"), (v_, "bas")], [(c, "haut"), (v_, "tend")], k=q, amp=1.5, g=23)
-    u = ss(seg(t, p_ + .1, p_ + .8)); HB.tourne(im, objet_nb("nb_bourse", 200), *m(470 + 130 * u, 1210 - 70 * math.sin(math.pi * u)), z * r(seg(t, v_, v_ + .3)), 6 * u) if t > v_ else None; return im
+    """« Mon pauvre petit ! Vite, facteur, portez-lui cet argent ! » : la bourse passe de sa main à celle du facteur"""
+    c = C["facteur"]; q = "s05a"; v_ = mot(q, "facteur") - .3; p_ = mot(q, "portez-lui") - .1; im, m, z = CUISINE(1.10, 560, 960, t, c, C["lequel"] - c, .06); pris = p_ + .55; b_ = en_main(BOURSE, 190, 0, 40)
+    poste(im, m, z, t, c, [(c, "bas"), (p_, "recoit")], [(c, "salut"), (p_, "bas")], muet="ferme", g=24, tenu={0: b_} if t >= pris else None); mamie(im, m, z, t, c, [(c, "leve"), (v_, "bas")], [(c, "haut"), (v_, "tend"), (pris + .25, "ouvre")], k=q, amp=1.5, g=23, tenu={1: b_} if v_ + .1 < t < pris else None); return im
 def p_lequel(t):
     """« Bien, madame ! Mais… lequel de vos petits-fils ? »"""
     c = C["lequel"]; q = "s06a"; l_ = mot(q, "lequel") - .2; im, m, z = CUISINE(1.40, 730, 860, t, c, C["partie"] - c, .04); mamie(im, m, z, t, c, [(c, "bas")], [(c, "haut")], x=230, muet=lambda v: "ferme" if v < l_ + .4 else "o", g=25); poste(im, m, z, t, c, [(c, "ouvre"), (l_, "doigt")], [(c, "salut"), (l_, "hanche")], k=q, amp=1.3, g=26)
@@ -120,8 +125,7 @@ def p_partie(t):
     return im
 def p_porte(t):
     """« une autre lettre arrive. Cette fois, la grand-mère va frapper à l'ancienne porte. »"""
-    c = C["porte"]; q = "s11a"; fr = mot(q, "frapper") - .3; im, m, z = RUE(1.04, 545, 950, t, SECONDE, 6.); n = max(1, int((fin_de(q) + .3 - fr) / .17)); mamie(im, m, z, t, c, [(c, "bas")], [(c, "tend")] + [(fr + .17 * i, ("frappe2", "frappe")[i % 2]) for i in range(n)], x=270, g=31, muet="ferme", amp=1.2)
-    if t < fr: HB.tourne(im, objet_nb("nb_lettre", 260), *m(560, 1240), z, 4 + TOUR(t, 2))
+    c = C["porte"]; q = "s11a"; fr = mot(q, "frapper") - .3; im, m, z = RUE(1.04, 545, 950, t, SECONDE, 6.); n = max(1, int((fin_de(q) + .3 - fr) / .17)); mamie(im, m, z, t, c, [(c, "bas")], [(c, "hanche")] + [(fr + .17 * i, ("frappe2", "frappe")[i % 2]) for i in range(n)], x=270, g=31, muet="ferme", amp=1.2, tenu={0: en_main("nb_lettre", 190, 0, 60, -6)})
     for i in range(5):
         u = (t - fr - .1 - .3 * i) / .55
         if 0 < u < 1: HB.tourne(im, HB.texte("TOC !", 120, (250, 250, 250), 11), 640 + (-62, 62)[i % 2] + 30 * (h01(7, i) - .5), 760 - 110 * u + (-95, 95)[i % 2], r(min(1, u * 3)), 24 * (h01(9, i) - .5), 1 - ss(seg(u, .6, 1)))

@@ -241,16 +241,24 @@ FD.update({"tend": ((32, 118, -12, 104, -12), "paume", True), "doigt": ((20, 118
 FD.update({"frappe": (FD["tend"][0], "poing", False), "frappe2": (FD["haut"][0], "poing", False), "tient": (FD["bas"][0], "poing", False), "lampe": ((58, 118, -16, 98, -10), "poing", False)})
 FG.update({"frappe": (FG["tend"][0], "poing", True), "frappe2": (FG["haut"][0], "poing", True), "tient": (FG["bas"][0], "poing", True), "lampe": ((122, 118, 196, 98, 190), "poing", True)})
 EP_NB = {"vendeur": ((338, 438), (532, 440)), "cliente": ((338, 462), (478, 458))}      # épaules (à gauche, à droite de l'image)
-def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.95, muet="base", amp=1., base=0., g=50, fin=None, sens=1, yeux="base", extra=None, corp=None, devant=None, long=1.):
-    """personnage dessiné sans bras (dessins nb_<n>_corps, nb_<n>_tete_*) ; gauche / droite : [(instant, pose de FG / FD)] ; sens=-1 : retourné en entier"""
+def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.95, muet="base", amp=1., base=0., g=50, fin=None, sens=1, yeux="base", extra=None, corp=None, devant=None, long=1., tenu=None, avant=()):
+    """personnage dessiné sans bras (dessins nb_<n>_corps, nb_<n>_tete_*) ; gauche / droite : [(instant, pose de FG / FD)] ; sens=-1 : retourné en entier
+    tenu : {0 ou 1: f(im, x, y, k)}, objet dans la main de gauche / de droite, dessiné sous les doigts ; avant : bras (0, 1) qui passent devant le corps"""
     f = tete(k, c, amp, base, g); X, Y = m(x, y); p0 = SOL_NB[n]; G = place(X, Y, e * z, p0)
     if sens < 0: G = G @ np.array([[-1, 0, 2 * p0[0]], [0, 1, 0], [0, 0, 1.]])
     G = G @ rot(p0, buste(k, c)(t) if corp is None else corp)
-    for i, (seq, table, S) in enumerate(((gauche, FG, EP_NB[n][0]), (droite, FD, EP_NB[n][1]))):
-        if not seq: continue
-        L = lambda v: (v[0], v[1] * long, v[2], v[3] * long, v[4]); P = [(a_, L(table[q][0])) for a_, q in seq]; h = main_de(P, t, [table[q] for _, q in seq]); C_ = canal(t, suite_bras(P, k)); C_ = extra(i, C_) if extra else C_; bras_nb(im, G, ST[n], S, C_, h[1], h[2], t, i * 2.)
+    def bras_(i):
+        seq, table, S = ((gauche, FG, EP_NB[n][0]), (droite, FD, EP_NB[n][1]))[i]
+        if not seq: return
+        L = lambda v: (v[0], v[1] * long, v[2], v[3] * long, v[4]); P = [(a_, L(table[q][0])) for a_, q in seq]; h = main_de(P, t, [table[q] for _, q in seq]); C_ = canal(t, suite_bras(P, k)); C_ = extra(i, C_) if extra else C_
+        if tenu and i in tenu:
+            ph = i * 2.; a2 = C_[2] + 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, C_[0] + .8 * math.sin(4.1 * t + ph), C_[1], a2, C_[3]); u = AR.dirige(C_[4]); p = q[2] + np.asarray(AR.dirige(a2)) * 12 + np.asarray(u) * 62; tenu[i](im, *(G @ np.array([p[0], p[1], 1.]))[:2], e * z)
+        bras_nb(im, G, ST[n], S, C_, h[1], h[2], t, i * 2.)
+    for i in (0, 1): i in avant or bras_(i)
     b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet; o = "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else yeux(t) if callable(yeux) else yeux
-    pose_calque(im, corps_nb(n), G); devant and devant(im, G); pose_calque(im, tete_nb(n, b, o), G @ rot(COU_NB[n], f(t))); return G
+    pose_calque(im, corps_nb(n), G); devant and devant(im, G)
+    for i in (0, 1): i in avant and bras_(i)
+    pose_calque(im, tete_nb(n, b, o), G @ rot(COU_NB[n], f(t))); return G
 SIEGE = {"fauteuil": 1315, "pouf": 1392, "tabouret": 1180}                                 # hauteur où l'on s'assoit
 MEUBLES = {"fauteuil": dict(ancre=(427, 760), k=1.16, y=1585), "pouf": dict(ancre=(322, 400), k=1.12, y=1632), "tabouret": dict(ancre=(256, 170), k=.95, y=1180)}
 @functools.lru_cache(None)
