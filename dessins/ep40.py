@@ -154,6 +154,6 @@ def bruits():
 def couverture():
     """le mouton affalé, la note géante"""
     c = C["epuise"]; t = 1.2; im, m, z = salon(t, c, 4., "affale", 0); m_affale(im, m, z, t, -3., [(-3., "tete")], [(-3., "bas")], muet="o", yeux="choc", amp=0, oreilles_=10); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); HB.tourne(im, X.montre(42, 400), 850, 400, 1, 7)
-    HB.tourne(im, HB.texte("ET SI C’ÉTAIT ELLE", 138, (255, 255, 255), 15), 540, 1420, 1, -3); HB.tourne(im, HB.texte("QUI TE FATIGUE ?", 138, HB.JAUNE, 16), 540, 1560, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 40", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1740, 1); return im
+    HB.tourne(im, HB.texte("ET SI C’ÉTAIT ELLE", 138, (255, 255, 255), 15), 540, 1345, 1, -3); HB.tourne(im, HB.texte("QUI TE FATIGUE ?", 138, HB.JAUNE, 16), 540, 1485, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 40", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1740, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)
