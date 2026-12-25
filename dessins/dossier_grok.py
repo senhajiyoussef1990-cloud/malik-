@@ -87,7 +87,7 @@ La même liste, faite pour être lue par un programme, est dans `ordres.json`.
 os.makedirs(SOR + "/references", exist_ok=True)
 for q in ("renard_face", "renard_dos", "mouton_face", "mouton_dos"): cv2.imwrite(f"{SOR}/references/{q}.jpg", cv2.imread(f"{os.path.dirname(ICI)}/anim_code/ref/{q}.png"), [cv2.IMWRITE_JPEG_QUALITY, 94])
 # vidéos reçues mais à refaire : (épisode, plan) : (empreinte de la vidéo refusée, raison). Une nouvelle vidéo a une autre empreinte, elle est donc acceptée d'office.
-REFAIRE = {(39, 9): ("52e64e42a2", "nouvelle image de départ, sans le cercle de loupe sur le visage ; bien prononcer « prénom »")}      # (39, 2) réglé ici avec meme_voix.py
+REFAIRE = {}      # (39, 2) réglé ici avec meme_voix.py ; (39, 9) réparé ici avec loupe_video9.py
 def etat(ep, i, f, ok):
     if not os.path.exists(f): return "**à faire**" if ok else "image en cours, attendre"
     e, pq = REFAIRE.get((ep, i), ("", "")); return f"**à refaire** : {pq}" if e and hashlib.md5(open(f, "rb").read()).hexdigest()[:10] == e else "vidéo reçue"

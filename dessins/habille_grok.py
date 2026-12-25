@@ -5,7 +5,7 @@ QUIZ = {34: ("Pourquoi le filou ne demande qu’un sou ?", ("Il est", "vraiment 
         37: ("Pourquoi l’année a l’air si avantageuse ?", ("Pour", "te motiver"), ("Beaucoup ne", "viendront pas")), 38: ("Pourquoi le faux conseiller te presse ?", ("Pour sauver", "ton argent"), ("Pour que tu ne", "vérifies pas")), 39: ("Pourquoi le message n’a pas de prénom ?", ("C’est un", "oubli"), ("Pour que tu", "le donnes")),
         40: ("Et si la mauvaise note est fausse ?", ("Ça ne", "change rien"), ("Tu te sens", "plus fatigué")), 41: ("Quand l’appli gagne-t-elle le plus d’argent ?", ("Quand tu", "trouves"), ("Quand tu", "cherches"))}
 YA, YB, REVELE, RETIRE = 1140, 1322, .42, 2.3                             # sous le visage du renard, au-dessus des sous-titres
-def role(p): k = [q for q, _ in p["S"]]; return "question" if "s09a" in k else "reponse" if "s10a" in k else "avis" if "s18a" in k else None
+def role(p): k = [q for q, _ in p["S"]]; return "question" if "s09a" in k else "reponse" if "s10a" in k else "avis" if "s18a" in k else "fin" if "fin" in k else None
 def fin_parole(p): return p["S"][-1][1][-1][2]
 def bruits(p):
     """(son, instant dans le plan, volume) ; une seule cloche dans l'épisode"""
@@ -24,3 +24,4 @@ def pose(im, p, t, ep):
     elif r == "avis":
         t2 = dis(p); e = HB.ressort(seg(t, t2 - .06, t2 + .4)); mot = next((m for _, S in p["S"] for m, x, y in S if m.startswith(("Dis", "Racont"))), "Dis")
         if e > 0: HB.tourne(im, HB.carte(860, 150, (("DIS-LE EN COMMENTAIRE", 78, HB.ENCRE, 74) if mot.startswith("Dis") else ("RACONTE EN COMMENTAIRE", 70, HB.ENCRE, 74),), HB.JAUNE), 540, 150, e, -1.5 + .8 * math.sin(t * 4)); HB.tourne(im, HB.fleche(110, 100, 90, (255, 255, 255)), 540, 292 + 12 * math.sin(t * 7), e)
+    elif r == "fin": from fin_grok import titre_tv; titre_tv(im, t - p["S"][0][1][0][1])

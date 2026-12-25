@@ -14,7 +14,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 6 | cent abonnements vendus | `images/vente.jpg` | 6 s | `videos/plan_06.mp4` | image en cours, attendre |
 | 7 | vous n'avez que dix places | `images/calcul.jpg` | 10 s | `videos/plan_07.mp4` | image en cours, attendre |
 | 8 | en février, la salle est vide | `images/vide.jpg` | 8 s | `videos/plan_08.mp4` | image en cours, attendre |
-| 9 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_09.mp4` | image en cours, attendre |
+| 9 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_09.mp4` | **à faire** |
 | 10 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_10.mp4` | **à faire** |
 | 11 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_11.mp4` | **à faire** |
 | 12 | ils reviennent tous en même temps | `images/retour.jpg` | 6 s | `videos/plan_12.mp4` | image en cours, attendre |

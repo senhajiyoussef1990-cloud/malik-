@@ -12,20 +12,20 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 8 s | `videos/plan_06.mp4` | vidéo reçue |
 | 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | vidéo reçue |
 | 8 | la grand-mère donne l'argent au facteur | `images/bourse.jpg` | 10 s | `videos/plan_08.mp4` | vidéo reçue |
-| 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 8 s | `videos/plan_09.mp4` | **à refaire** : nouvelle image de départ, sans le cercle de loupe sur le visage ; bien prononcer « prénom » |
+| 9 | la lettre n'a pas de prénom | `images/doute.jpg` | 8 s | `videos/plan_09.mp4` | vidéo reçue |
 | 10 | et le vrai petit-fils ? | `images/duo2.jpg` | 8 s | `videos/plan_10.mp4` | vidéo reçue |
 | 11 | la question du renard | `images/quiz.jpg` | 6 s | `videos/plan_11.mp4` | vidéo reçue |
 | 12 | la réponse du renard | `images/quiz.jpg` | 8 s | `videos/plan_12.mp4` | vidéo reçue |
-| 13 | la grand-mère frappe à l'ancienne porte | `images/porte.jpg` | 8 s | `videos/plan_13.mp4` | **à faire** |
-| 14 | le vrai petit-fils ouvre | `images/fils.jpg` | 6 s | `videos/plan_14.mp4` | **à faire** |
-| 15 | le message part chez des milliers de gens | `images/milliers.jpg` | 8 s | `videos/plan_15.mp4` | **à faire** |
-| 16 | il ne peut jamais parler au téléphone | `images/chut.jpg` | 10 s | `videos/plan_16.mp4` | **à faire** |
-| 17 | comment savoir si c'est lui ? | `images/duo3.jpg` | 10 s | `videos/plan_17.mp4` | **à faire** |
-| 18 | une question que lui seul connaît | `images/duo3.jpg` | 10 s | `videos/plan_18.mp4` | **à faire** |
-| 19 | bloquer, appeler la banque, porter plainte | `images/duo3.jpg` | 8 s | `videos/plan_19.mp4` | **à faire** |
-| 20 | et si c'était vraiment lui ? | `images/duo3.jpg` | 8 s | `videos/plan_20.mp4` | **à faire** |
-| 21 | le renard seul parle au public | `images/fin.jpg` | 6 s | `videos/plan_21.mp4` | **à faire** |
-| 22 | la phrase de fin, le renard seul | `images/fin.jpg` | 8 s | `videos/plan_22.mp4` | **à faire** |
+| 13 | la grand-mère frappe à l'ancienne porte | `images/porte.jpg` | 8 s | `videos/plan_13.mp4` | vidéo reçue |
+| 14 | le vrai petit-fils ouvre | `images/fils.jpg` | 6 s | `videos/plan_14.mp4` | vidéo reçue |
+| 15 | le message part chez des milliers de gens | `images/milliers.jpg` | 8 s | `videos/plan_15.mp4` | vidéo reçue |
+| 16 | il ne peut jamais parler au téléphone | `images/chut.jpg` | 10 s | `videos/plan_16.mp4` | vidéo reçue |
+| 17 | comment savoir si c'est lui ? | `images/duo3.jpg` | 10 s | `videos/plan_17.mp4` | vidéo reçue |
+| 18 | une question que lui seul connaît | `images/duo3.jpg` | 10 s | `videos/plan_18.mp4` | vidéo reçue |
+| 19 | bloquer, appeler la banque, porter plainte | `images/duo3.jpg` | 8 s | `videos/plan_19.mp4` | vidéo reçue |
+| 20 | et si c'était vraiment lui ? | `images/duo3.jpg` | 8 s | `videos/plan_20.mp4` | vidéo reçue |
+| 21 | le renard seul parle au public | `images/fin.jpg` | 6 s | `videos/plan_21.mp4` | vidéo reçue |
+| 22 | la phrase de fin, le renard seul | `images/fin.jpg` | 8 s | `videos/plan_22.mp4` | vidéo reçue |
 
 ## Plan 1 : le mouton annonce que son frère a changé de numéro
 

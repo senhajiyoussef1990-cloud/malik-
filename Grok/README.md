@@ -62,13 +62,13 @@ Si un point n'est pas bon, refaire la vidéo avant de la déposer.
 ## Épisodes, dans l'ordre
 | Ordre | Épisode | À faire maintenant | Vidéos reçues | Images en cours |
 |---|---|---|---|---|
-| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 11 | 11 | 0 |
-| 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 9 | 0 | 15 |
-| 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 5 | 1 | 15 |
-| 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 5 | 0 | 17 |
-| 5 | [Épisode 37 : « La salle de sport de janvier »](episode_37/README.md) | 8 | 1 | 12 |
-| 6 | [Épisode 38 : « Le faux conseiller bancaire »](episode_38/README.md) | 5 | 0 | 17 |
-| 7 | [Épisode 40 : « La montre qui note ton sommeil »](episode_40/README.md) | 5 | 1 | 15 |
-| 8 | [Épisode 41 : « L'appli de rencontre »](episode_41/README.md) | 8 | 0 | 13 |
+| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 0 | 22 | 0 |
+| 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 10 | 0 | 14 |
+| 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 9 | 1 | 11 |
+| 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 9 | 0 | 13 |
+| 5 | [Épisode 37 : « La salle de sport de janvier »](episode_37/README.md) | 9 | 1 | 11 |
+| 6 | [Épisode 38 : « Le faux conseiller bancaire »](episode_38/README.md) | 9 | 0 | 13 |
+| 7 | [Épisode 40 : « La montre qui note ton sommeil »](episode_40/README.md) | 9 | 1 | 11 |
+| 8 | [Épisode 41 : « L'appli de rencontre »](episode_41/README.md) | 9 | 0 | 12 |
 
 La même liste, faite pour être lue par un programme, est dans `ordres.json`.

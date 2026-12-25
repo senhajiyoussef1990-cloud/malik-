@@ -16,7 +16,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 8 | la même chose à chaque maison | `images/rue.jpg` | 6 s | `videos/plan_08.mp4` | image en cours, attendre |
 | 9 | elle donne un sou | `images/porte.jpg` | 6 s | `videos/plan_09.mp4` | image en cours, attendre |
 | 10 | il demande aussi la clé | `images/porte.jpg` | 6 s | `videos/plan_10.mp4` | image en cours, attendre |
-| 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | image en cours, attendre |
+| 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | **à faire** |
 | 12 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_12.mp4` | **à faire** |
 | 13 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_13.mp4` | **à faire** |
 | 14 | le même filou, avec une autre casquette | `images/garde.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |

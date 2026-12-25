@@ -7,7 +7,7 @@ import grok_plans as GP, tv_grok as TV, habille_grok as HG
 EP, P0, P1, SOR = int(ARGN[0]), int(ARGN[1]), int(ARGN[2]), ARGN[3]; FPS = 60; DOS = GP.R_ + GP.DOS[EP]; GK = f"{GP.R_}Grok/episode_{EP}/videos"
 TMP = f"/tmp/claude-0/s/045238460676/scratchpad/asm{EP}"; os.makedirs(TMP, exist_ok=True); FIN = "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"
 TXT = {l["id"]: l["text"] for l in json.load(open(f"{DOS}/lignes.json"))}; TXT["fin"] = FIN; ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}
-from mots_cales import net, jetons, cale
+from mots_cales import net, jetons, cale; from assemble_clips_outils import agrandi
 def clip(n): a = f"grok/{EP}_plan_{n:02d}_corrige.mp4"; return a if os.path.exists(a) else f"{GK}/plan_{n:02d}.mp4"       # clip retouché ici s'il existe
 def son(n): a = f"voix_grok/{EP}_{n:02d}.wav"; return a if os.path.exists(a) else clip(n)                       # voix remise au timbre de référence (meme_voix.py)
 def nb(n): return "Black and white" in ORD[n]["consigne"]                                                      # plan de la fable, joué dans la télé
@@ -27,11 +27,10 @@ def prepare():
         else: a, b, S = 0., min(fin, 3.4), []
         if n == TELE: a, b = .9, TV.T0
         if sortie: b = min(fin, b + .7)
+        if "fin" in ids: b = fin                                                                                # le clin d'œil du renard, en entier
         if "s09a" in ids: b = a + S[-1][1][-1][2] + .1 + 3.05                                                   # trois secondes pour réfléchir
         d = round((b - a) * FPS) / FPS; T.append(dict(n=n, t=t, a=a, d=d, S=S, f0=f0, entree=entree, sortie=sortie)); t += d
     return T, t
-def agrandi(i):
-    h, w = i.shape[:2]; e = max(1080 / w, 1920 / h); g = cv2.resize(i, None, fx=e, fy=e, interpolation=cv2.INTER_LANCZOS4); u, v = (g.shape[0] - 1920) // 2, (g.shape[1] - 1080) // 2; g = g[u:u + 1920, v:v + 1080].astype(np.float32); return np.clip(g + .35 * (g - cv2.GaussianBlur(g, (0, 0), 1.6)), 0, 255)
 def rend(p):
     cv2.setNumThreads(1)
     def lit(f):
@@ -62,6 +61,7 @@ def niveau(p):
 if __name__ == "__main__" and len(ARGN) > 4: rend(pickle.load(open(ARGN[4], "rb"))); sys.exit()
 if __name__ == "__main__":
     T, TOT = prepare(); J = []
+    if P0 == 1: open(SOR.replace(".mp4", ".srt"), "w").write(HB.SousTitres([(p["t"] + S[0][1], [[m, x - S[0][1], y - S[0][1]] for m, x, y in S]) for p in T for _, S in p["S"]]).srt())
     for p in T:
         while sum(j.poll() is None for j in J) >= 3: time.sleep(.3)
         pk, mp, im = f"{TMP}/p{p['n']:02d}.pkl", f"{TMP}/p{p['n']:02d}.mp4", {k: v for k, v in p.items() if k != "t"}
