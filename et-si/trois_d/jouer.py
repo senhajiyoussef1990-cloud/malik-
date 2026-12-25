@@ -1,4 +1,6 @@
 """jouer.py prepare|images|fond … : bouche d'après la voix, gestes, contrôles, rendu"""
+import os
+for _v in('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'):os.environ.setdefault(_v,'1') # sinon les processus se gênent (5 fois plus lent)
 import sys,os,json,math,time,wave,numpy as np
 N0=30;F=24
 def lisse(x,s=1.):
@@ -44,6 +46,18 @@ def partition(n,K,E,geste=(1.45,2.60)):
     for k in(0,1):
         a=lisse(np.array([p['rg'][k] for p in P]),.6)
         for p,v in zip(P,a):p['rg'][k]=float(v)
+    return P
+def muet(n,geste=(1.45,2.60),clins=(.62,2.35,4.45),sourire=(.10,.30)):
+    """le personnage ne parle jamais : bouche fermée, il écoute, réagit et agit pendant la voix off"""
+    P=[]
+    for i in range(n):
+        u=i/F;g=rampe(u,*geste);s=rampe(u,geste[0]-.1,geste[1]+.3);b=max([(1-abs(u-c)/.075 if u<c else 1-(u-c)/.15) for c in clins if -.075<u-c<.15]+[0])
+        m=dict(mouthSmile=round(sourire[0]+(sourire[1]-sourire[0])*s,2),cheekSquint=round(.06+.20*s,2),eyeSquint=round(.03+.07*s,2),browInnerUp=round(.10*cloche(u,.7,.5)+.14*cloche(u,geste[1],.5),2),browOuterUp=round(.14*cloche(u,geste[1],.5),2),eyeBlink=min(1,b*1.15))
+        P.append(dict(m=m,g=g,gl=min(1.,max(0.,(u-geste[0])/(geste[1]-geste[0]))),resp=.9*math.sin(2*math.pi*u/3.6),tour=2.0*math.sin(u*.95+.4)-1.5*g,pen=1.4*math.sin(u*.8+1.2)+1.8*g,hoche=.9*math.sin(u*1.3)+2.6*cloche(u,geste[1]+.10,.24)+1.6*cloche(u,geste[1]+.75,.24),bal=math.sin(u*1.05+.5),torse=1.8*math.sin(u*.7)+1.2*g,pt=1.1*math.sin(u*.6+.6)))
+        P[-1]['rg']=[.6*(1 if (u*.45)%1>.6 else 0)-.2,.3*(1 if (u*.35)%1>.5 else -.3)]
+    for k in(0,1):
+        a=lisse(np.array([p['rg'][k] for p in P]),.6)
+        for p,v in zip(P,a):p['rg'][k]=round(float(v),2)
     return P
 def poser(P,q):
     import pose

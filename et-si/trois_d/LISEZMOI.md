@@ -20,3 +20,8 @@ et créer un lien `don` vers `anny/data` (données MakeHuman et mimiques : licen
 1. Une seule fois par personnage : `geste.py pouce` (tissu du geste), `biblio.py geo`, puis `bib.sh` (15 bouches, 6 regards, corps image par image).
 2. À chaque épisode : `biblio.py fond x.png` pour un décor, puis `compose.py` assemble et déforme les images de base d'après la géométrie 3D (environ 0,3 s par image et par cœur).
 `images.py` / `rendu.sh` (chaque image calculée entièrement, 35 s) ne servent plus que de référence.
+
+## Règles validées
+- Les personnages ne parlent JAMAIS : bouche fermée (`jouer.muet`), la voix off explique quoi faire ; ils agissent, regardent et réagissent. `jouer.partition` (lèvres synchronisées) n'est plus utilisée.
+- 30 minutes de calcul maximum par épisode. Mesuré : 95 s d'assemblage pour 60 s de vidéo en 1080×1920 (4 cœurs), environ 95 s par décor.
+- `bib/MALIK/` contient les images déjà calculées du personnage validé : ne pas les recalculer.

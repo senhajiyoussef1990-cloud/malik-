@@ -1,4 +1,6 @@
 """assemble un plan à partir de la bibliothèque : quelques dixièmes de seconde par image au lieu de 35 s"""
+import os
+for _v in('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'):os.environ.setdefault(_v,'1') # sinon les processus se gênent (5 fois plus lent)
 import os,json,math,sys,time,subprocess,numpy as np,cv2
 from scipy.spatial import Delaunay
 from scipy.interpolate import LinearNDInterpolator
@@ -41,6 +43,13 @@ class Biblio:
         return v
     def pose2(s,m):return s.p2+s.vec(m)
     def patch(s,z,m,regard=None):
+        # même expression que juste avant : on garde l'image déjà faite
+        c=(tuple(sorted((k,round(float(v),3)) for k,v in m.items() if k.startswith(('mouth','jaw','cheek') if z=='bouche' else ('eye','brow','cheek')))),regard and tuple(np.round(regard['d'],1)));d=s.dic[z];M=d.setdefault('memo',{})
+        if c not in M:
+            if len(M)>60:M.clear()
+            M[c]=s._patch(z,m,regard)
+        return M[c]
+    def _patch(s,z,m,regard=None):
         """image de la zone à la forme exacte demandée, à partir des deux images de base les plus proches"""
         d=s.dic[z];x0,y0,x1,y1=d['box'];T=s.pose2(m)[d['sel']];e=np.array([math.sqrt((((T-p)**2).sum(1)*d['poids']).sum()) for _,p,*_ in d['E']]);
         if z=='bouche':o=s.ouv(s.pose2(m));e=e+np.abs(np.array([x[3] for x in d['E']])-o)*.35
@@ -91,11 +100,11 @@ class Biblio:
 _b=_f=None
 def _bloc(a):
     """un morceau de vidéo par processus, écrit directement (rien ne transite par la mémoire commune)"""
-    qs,deb,f,F=a;_b.dic['bouche']['prec']=_b.dic['yeux']['prec']=None;_b.dic['bouche']['suite']=False;p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r',str(F),'-i','-','-c:v','libx264','-threads','1','-crf','16','-preset','veryfast','-pix_fmt','yuv420p',f],stdin=subprocess.PIPE)
+    t=time.time();t1=time.process_time();qs,deb,f,F=a;_b.dic['bouche']['prec']=_b.dic['yeux']['prec']=None;_b.dic['bouche']['suite']=False;p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r',str(F),'-i','-','-c:v','libx264','-threads','1','-crf','16','-preset','veryfast','-pix_fmt','yuv420p',f],stdin=subprocess.PIPE)
     for k,q in enumerate(qs):
         im=_b.image(q,_f)
         if k>=deb:p.stdin.write(im.tobytes())
-    p.stdin.close();assert p.wait()==0;return f
+    p.stdin.close();assert p.wait()==0;print(f[-10:],len(qs),'img',round(time.time()-t,1),'s, cpu',round(time.process_time()-t1,1),flush=True);return f
 def video(jeu,fond,wav,dec,sortie,F=24,N=4,pas=48,qui='MALIK'):
     global _b,_f
     import tempfile,multiprocessing as mp
