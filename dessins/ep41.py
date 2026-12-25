@@ -92,7 +92,7 @@ def p_horloger(t):
     c = C["horloger"]; q = "s04a"; mu = mot(q, "musique") - .4; im, m, z = BOUDOIR(1.04, 545, 950, t, c, C["connaissez"] - c); marie(im, m, z, t, c, [(c, "bas")], [(c, "hanche")], x=290, g=22, muet="ferme"); horlo(im, m, z, t, c, [(c, "ouvre"), (mu, "leve")], [(c, "bas")], g=23, muet=lambda v: ("base", "mi")[int(v * 5) % 2])
     for i in range(5):
         u = (t - mu - .42 * i) / 1.7
-        if 0 < u < 1: HB.tourne(im, X.note_musique(130, double=i % 2 == 1), 560 + 170 * (i % 2) + 40 * math.sin(5 * u + i), 760 - 420 * u, r(min(1, u * 5)), 12 * math.sin(t * 4 + i), 1 - ss(seg(u, .7, 1)))
+        if 0 < u < 1: HB.tourne(im, X.note_musique(130, double=i % 2 == 1), 470 + 120 * (i % 2) + 40 * math.sin(5 * u + i), 760 - 420 * u, r(min(1, u * 5)), 12 * math.sin(t * 4 + i), 1 - ss(seg(u, .7, 1)))
     return im
 def p_connaissez(t): c = C["connaissez"]; q = "s05a"; im, m, z = BOUDOIR(1.42, 720, 850, t, c, C["cent"] - c, .04); horlo(im, m, z, t, c, [(c, "ouvre"), (T[q] + 1.1, "leve")], [(c, "haut")], k=q, amp=1.2, g=25); return im
 def p_cent(t):

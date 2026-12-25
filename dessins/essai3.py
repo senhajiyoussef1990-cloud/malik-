@@ -90,7 +90,7 @@ def paupiere(t, *ts):
 def image3(t):
     plan = 1 + sum(t >= p - 1e-6 for p in (P2, P3, P4, P5)); z, cx, cy = V.camera(plan, t); im, m = cadre(z, cx, cy); im = im.astype(np.float32)
     if plan == 1:
-        f = lambda u: tete1(u) + cles(u, (0, 5), (a(1.6), 6), (a(1.98), -2), (a(2.2), 0)); r = retard(f, t); bas = t > a(1.86)
+        f = lambda u: tete1(u) + cles(u, (0, 3), (a(1.6), 3), (a(1.98), 0)); r = retard(f, t); bas = t > a(1.86)
         acteur(im, m, z, "mouton", XM, YM, KM, t, (canal(t, GL), "m_grille"), (canal(t, GR), "m_doigt" if bas else "m_ouverte", bas), bouche(BA3, t - A) or "sourire", paupiere(t, a(.60), a(1.80)) or "base", corps1(t) * 1.2, f(t), r, r)
     elif plan == 2:
         perso(im, m, z, "renard", "croise", XR, YR, KR, yeux="yeux" if cligne(t, P2 + .62) else "sourcil" if t > P2 + .95 else "base", corp=cles(t, (P2, 0), (P2 + 1, .7), (P2 + 2, .2)), tet=renard2(t))

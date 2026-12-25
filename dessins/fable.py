@@ -1,6 +1,6 @@
 """Fable en noir et blanc de l'épisode « Le prix en 99 » : personnages animés et plans vus à la télé."""
 from essai3 import *
-import habillage as HB, marche as MA
+import habillage as HB, marche as MA, cous
 def modele(c, f=.16):
     """volume : bord droit et bas légèrement ombrés, blanc pur ramené à un blanc de papier"""
     al = c[..., 3] / 255; o = np.clip(al - AR.decale(al, -26, -20), 0, 1); o = cv2.GaussianBlur(o, (0, 0), 9) * al; v = c.copy(); v[..., :3] = np.minimum(v[..., :3], 243 * al[..., None]) * (1 - f * o[..., None]); return v
@@ -37,6 +37,10 @@ def gant(nom):
     if nom == "poing":                                                   # poing fermé (main gauche, côté paume) : trait épaissi, puis mis à la taille des autres mains
         b = lire(f"{B1}/nb_main_poing_1.png").copy(); b = cv2.erode(b, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))); b[470:474, 182:334] = 0; b[474:] = 255; c = net_im(b); P = [(90, 30), (420, 30), (420, 364), (334, 384), (258, 392), (182, 384), (90, 364)]
         c = calque(c, polygone(c.shape, P), .8); c = c.copy(); c[..., :3] *= .97; return cv2.resize(c, None, fx=.35, fy=.35, interpolation=cv2.INTER_AREA), (258 * .35, 384 * .35), -90
+    if nom == "dos":                                                     # main droite vue de dos, doigts vers le bas
+        c = cv2.imread(f"{ICI}/zones/main_epicier_dos.png", cv2.IMREAD_UNCHANGED).astype(np.float32); a = c[..., 3:]; c = np.dstack([cv2.erode(np.where(a > 128, c[..., :3], 244), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))), cv2.dilate(a, np.ones((3, 3)))]).astype(np.float32); c[:10, :, 3] = 0; c[..., :3] *= c[..., 3:] / 255; k = .30; return cv2.resize(c, None, fx=k, fy=k, interpolation=cv2.INTER_AREA), (180 * k, 26 * k), 88
+    if nom == "poingdos":                                                # poing droit vu de dos, bras baissé
+        b = lire(f"{B1}/nb_main_poingdos_3.png").copy(); b = cv2.erode(b, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))); b[126:131, 180:324] = 0; b[:126] = 255; c = net_im(b); c = calque(c, polygone(c.shape, [(70, 126), (440, 126), (440, 490), (70, 490)]), .8).copy(); c[..., :3] *= .97; k = .33; return cv2.resize(c, None, fx=k, fy=k, interpolation=cv2.INTER_AREA), (252 * k, 140 * k), 90
     if nom == "paume": return coupe("nb_vendeur", [(18, 382), (125, 378), (150, 412), (159, 440), (157, 452), (150, 470), (145, 481), (138, 485), (105, 482), (80, 470), (34, 444), (18, 424)]), (150, 464), 203
     return coupe("nb_cliente", [(612, 262), (625, 256), (642, 268), (686, 222), (706, 226), (710, 246), (684, 280), (700, 284), (714, 304), (714, 320), (698, 332), (688, 346), (672, 357), (660, 362), (640, 354), (624, 343), (614, 320)]), (647, 352), -65
 def raye(b, l, pas=25, ep=3):
@@ -44,9 +48,16 @@ def raye(b, l, pas=25, ep=3):
     a = np.full((64, pas * 4, 3), b, np.float32); x = np.arange(pas * 4) % pas; a[:, (x >= 6) & (x < 6 + ep)] = l; return cv2.GaussianBlur(a, (0, 0), .7) + np.random.default_rng(3).normal(0, 3, (64, pas * 4, 1)).astype(np.float32)
 def manche_nb(clair, ombre, trait, r, ep, r_man, l_man, tissu=None): g = lambda v: (v, v, v); return AR.Style(g(clair), g(ombre), g(clair + 26), g(trait), r, ep, (g(246), g(196)), r_man, l_man, 8, tissu=tissu)
 ST = {"vendeur": manche_nb(112, 74, 10, (37, 37, 33), 5, 30, 9, raye(108, 158)), "cliente": manche_nb(92, 66, 8, (39, 38, 30), 5.5, 30, 13), "cerveau": manche_nb(14, 8, 4, (15, 15, 15), 2, 24, 12)}
-def bras_nb(im, G, st, S, c, nom, mir, t, ph=0., seul=False, k=1.):
-    a1, l1, a2, l2, ah = c; a1 += .8 * math.sin(4.1 * t + ph); a2 += 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); AR.manche(im, G, st, *q)
-    if not seul: g, an, di = gant(nom); pose_calque(im, g, G @ AR.cale(an, di, q[2] + AR.dirige(a2) * (st.l_man - 3), ah, k, mir))
+def main_nb_juste(nom, mir, ah):
+    """jamais une main à l'envers : bras baissé, main sur la hanche ou ramenée devant soi → on voit le dos de la main ; bras tendu vers l'extérieur ou levé → la paume
+    main droite (bras à gauche de l'image) : paume sans miroir, poing en miroir ; main gauche : l'inverse"""
+    if nom not in ("paume", "poing"): return nom, mir
+    droite = (nom == "paume") != bool(mir); v = (ah if droite else 180 - ah) % 360
+    if 135 < v < 325: return nom, mir
+    return "dos" if nom == "paume" else "poingdos", not droite
+def bras_nb(im, G, st, S, c, nom, mir, t, ph=0., seul=False, k=1., main_seule=False):
+    a1, l1, a2, l2, ah = c; a1 += .8 * math.sin(4.1 * t + ph); a2 += 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, a1, l1, a2, l2); main_seule or AR.manche(im, G, st, *q)
+    if not seul: nom, mir = main_nb_juste(nom, mir, ah); g, an, di = gant(nom); pose_calque(im, g, G @ AR.cale(an, di, q[2] + AR.dirige(a2) * (st.l_man - 3), ah, k, mir))
 
 # --------------------------------------------------------------- têtes et corps des humains
 TETE_NB = {"vendeur": (228, 16, 400, 400), "cliente": (180, 60, 416, 416), "epicier": (220, 40, 400, 400)}
@@ -82,6 +93,9 @@ def corps_nb(n, sorte="corps"):
         b[:h] = v_
     c = net_im(b, serre=n in SERRE)
     for P in SANS.get(n, ()): c = calque(c, ~polygone(c.shape, P), .6)
+    if sorte == "corps" and n in cous.LISERE: c = cous.sans_lisere(n, c)
+    if sorte == "corps" and n in cous.FILS: c = cous.sans_fils(c, cous.FILS[n])
+    if sorte == "corps" and n in cous.NUQUE: c = cous.remet(n, c, net_im(lire(f"{B1}/nb_{n}.png")), CONTOUR.get(n))      # le cou du dessin d'origine dans le col
     return c
 RACCORD = {"fermiere", "veilleur"}
 SANS = {"vendeur": ([(547, 401), (541, 412), (533, 426), (526, 444), (522, 466), (522, 482), (527, 496), (533, 504), (541, 509), (565, 509), (565, 401)], [(333, 397), (331, 421), (324, 446), (320, 466), (318, 473), (298, 473), (298, 397)])}      # emmanchures : la manche passe derrière la couture

@@ -2,7 +2,7 @@
 Un personnage entier peut aussi être retourné (sens=-1) : il regarde de l'autre côté, sa main gauche reste une main gauche sur le bon bras."""
 import cv2, math, functools, os, numpy as np
 from ep99_plus import *
-import mains as _MM
+import mains as _MM, cous
 TR = lambda dx, dy: np.array([[1, 0, dx], [0, 1, dy], [0, 0, 1.]])
 def vert_efface(b):
     """la caisse verte sur laquelle le corps est assis disparaît ; les contours sombres restent"""
@@ -10,7 +10,7 @@ def vert_efface(b):
 @functools.lru_cache(None)
 def corps_dessine(q, nom):
     f = f"{ICI}/zones/corps_{q}_{nom}.png"                                # corps découpé et réglé (voir corps_regle.py) : BGRA non prémultiplié
-    c = cv2.imread(f, cv2.IMREAD_UNCHANGED).astype(np.float32); c[..., :3] *= c[..., 3:] / 255; return c
+    c = cv2.imread(f, cv2.IMREAD_UNCHANGED).astype(np.float32); c[..., :3] *= c[..., 3:] / 255; return cous.sans_fils(c, CORPS[q][nom]["ep"])
 # corps : pied (point posé au sol ou sur le siège), cou, épaules (gauche, droite à l'image), k (taille), r (inclinaison de la tête)
 CORPS = {"renard": {"debout": dict(pied=PIED["renard"][0], cou=COU["renard"], ep=EPAULE["renard"])},
          "mouton": {"debout": dict(pied=PIED["mouton"][0], cou=COU["mouton"], ep=EPAULE["mouton"])}}
@@ -25,11 +25,11 @@ ajoute_corps("mouton", "tailleur", *REGLE["tailleur"], ((318, 448), (542, 448)),
 ajoute_corps("mouton", "assis", *REGLE["assis"], ((328, 306), (526, 306)), (424, 708))        # posé sur le pouf
 ajoute_corps("mouton", "fente", *REGLE["fente"], ((338, 425), (494, 408)), (410, 1085))
 ajoute_corps("mouton", "course", *REGLE["course"], ((326, 372), (512, 366)), (385, 1125))
-ajoute_corps("renard", "tabouret", *REGLE["r_tabouret"], ((298, 335), (506, 330)), (420, 660))      # posé sur le tabouret haut
+ajoute_corps("renard", "tabouret", *REGLE["r_tabouret"], ((298, 335), (503, 319)), (420, 660))      # posé sur le tabouret haut
 ajoute_corps("mouton", "affale", *REGLE["affale"], ((300, 452), (447, 420)), (430, 700))       # affalé au fond du fauteuil
 ajoute_corps("mouton", "reveur", *REGLE["reveur"], ((318, 312), (512, 308)), (430, 1150))
 ajoute_corps("renard", "pouf", *REGLE["r_pouf"], ((305, 385), (535, 368)), (405, 700))         # assis sur le pouf, les mains sur les cuisses
-ajoute_corps("renard", "pas", *REGLE["r_pas"], ((330, 335), (532, 322)), (545, 1165))          # un pied posé sur le pouf
+ajoute_corps("renard", "pas", *REGLE["r_pas"], ((330, 335), (529, 309)), (545, 1165))          # un pied posé sur le pouf
 def image_corps(q, nom): return nu(q) if nom == "debout" else corps_dessine(q, nom)
 def main_juste(q, a, n):
     """choisit le dessin de main qui convient à la direction (jamais une main à l'envers) ; a : angle de la main, bras à droite de l'image"""
@@ -50,9 +50,10 @@ def pantin(im, m, z, q, corps, x, y, k, t, L, R, bouche="base", yeux="base", cor
     h = tete_nette(q, bouche, yeux); C = image_corps(q, corps)
     def bras(S, c, ph, avant=False, manche=True, seul=False): bras_(im, G, st, S, c[0], c[1], *(c[2:3]), ph=ph, t=t, avant=avant, manche=manche, seul=seul or not c[1])
     if q == "mouton":
-        pose_calque(im, oreille(0), T_ @ rot(OREILLES[0][0], org)); bras(sl, L, 0)
+        pose_calque(im, oreille(0), T_ @ rot(OREILLES[0][0], org)); dvt = not der[0] and not 76 <= L[0][2] % 360 < 330      # main ramenée devant soi : le bras passe devant le gilet
+        if not dvt: bras(sl, L, 0)
         if der[1]: bras(sr, R, 2)
-        pose_calque(im, C, G); devant and devant(im, G); pose_calque(im, h, T_); pose_calque(im, oreille(1), T_ @ rot(OREILLES[1][0], ord_))
+        pose_calque(im, C, G); devant and devant(im, G); dvt and bras(sl, L, 0); pose_calque(im, h, T_); pose_calque(im, oreille(1), T_ @ rot(OREILLES[1][0], ord_))
         if not der[1]: bras(sr, R, 2)
     else:
         for s_, c, ph in ((sl, L, 0), (sr, R, 2)): bras(s_, c, ph, seul=True)
@@ -62,6 +63,7 @@ def pantin(im, m, z, q, corps, x, y, k, t, L, R, bouche="base", yeux="base", cor
             if dv: bras(s_, c, ph, avant=True)
             elif c[1]: bras(s_, c, ph, manche=False)
         pose_calque(im, h, T_)
+        if R[1] == "r_repos" and 212 < R[0][2] % 360 < 262: bras(sr, R, 2, manche=False)      # main au menton : devant le museau
     return G
 
 # --------------------------------------------------------------- vus de dos (fiches d'origine) : la tête tourne un peu, le corps ne bouge pas

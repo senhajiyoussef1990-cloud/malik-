@@ -37,9 +37,9 @@ def image_fin(u):
     im = dans_ecran(im, m, z, HB.film(n, u + RACC), z * (ECRAN[2] - ECRAN[0]) * KT / 1080 * 1.08); X, Y = m((ECRAN[0] + ECRAN[2]) / 2 * KT, (ECRAN[1] + ECRAN[3]) / 2 * KT); ok = u >= CLIC; r = u - CLIC
     HB.tourne(im, HB.texte("ABONNE-TOI !", 104, HB.JAUNE, 12), X, Y - 150, HB.ressort(seg(u, .12, .5)), -2 + .8 * math.sin(u * 4)); k = HB.ressort(seg(u, .45, .85)) * (1 - .10 * math.sin(math.pi * seg(r, -.06, .16)) + .05 * math.sin(math.pi * seg(r, .16, .40))); dx = -44 * ss(seg(r, .02, .3)); HB.tourne(im, bouton(ok), X + dx, Y - 12, k)
     if r > .12: HB.tourne(im, cloche(), X + 232, Y - 12, .92 * HB.ressort(seg(r, .12, .5)), 20 * math.sin((r - .3) * 26) * math.exp(-1.5 * max(0, r - .3)) if r > .3 else 0, 1, None)
-    f = lambda v: cles(v, (0, 6), (.4, 1), (.9, 4), (1.5, 0), (CLIC, 2), (CLIC + .25, 7), (CLIC + .7, 3), (3.6, 5), (4.4, 1), (5.2, 5), (6, 3))
+    f = tenue(lambda v: cles(v, (0, 6), (.4, 1), (.9, 4), (1.5, 0), (CLIC, 2), (CLIC + .25, 7), (CLIC + .7, 3), (3.6, 5), (4.4, 1), (5.2, 5), (6, 3)), 0.)
     Rb = canal(u, [(0, (60, 130, 297, 112, 289)), (.3, (62, 130, 294, 111, 286)), (.55, (46, 130, 284, 118, 276)), (.8, (52, 130, 292, 114, 284)), (CLIC - .1, (50, 130, 289, 115, 281)), (CLIC + .02, (44, 130, 280, 120, 272)), (CLIC + .2, (54, 130, 295, 113, 288)), (3.2, (52, 130, 292, 114, 284)), (4, (56, 130, 296, 112, 288)), (6, (53, 130, 293, 113, 286))]); y = "clin" if .25 < r < .95 else paupiere(u, .9, 3.9, 5.4) and "yeux" or "camera"
-    acteur(im, m, z, "renard", *RENARD_FIN, u, ((95, 156, 94, 138, 93), "r_repos"), (Rb, "r_doigt"), "base", y, .5 * math.sin(u * 1.9), f(u))
+    acteur(im, m, z, "renard", *RENARD_FIN, u, ((95, 156, 94, 138, 93), "r_repos"), (Rb, "r_doigt"), "base", y, 0., f(u))
     if 1.05 < u < 2.75: v = ss(seg(u, 1.05, 1.9)); q = 1 - ss(seg(u, 2.45, 2.75)); HB.tourne(im, curseur(), X + 330 - 235 * v, Y + 300 - 262 * v, 1 - .14 * math.sin(math.pi * seg(r, -.10, .10)), 0, q)
     return im
 if __name__ == "__main__":

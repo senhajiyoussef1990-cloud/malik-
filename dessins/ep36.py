@@ -29,7 +29,7 @@ def p_chauss(t):
     c = C["chauss"]; q = "s02a"; im, m, z = salon(t, c, C["quatre"] - c, "debout"); b = mot(q, "manquait") - .3; a_ = mot(q, "ajouté") - .1; s = mot(q, "chaussettes") - .05
     m_droit(im, m, z, t, c, [(c, "bas"), (T[q] + .05, "ouvre"), (a_, "haut")], [(c, "tel"), (b, "tel_bas"), (a_, "tel_haut")], k=q, muet="sourire", amp=1.15, g=11); e = .66 + .34 * ss(seg(t, s + .15, s + .6))
     y = ss(seg(t, b, b + .3)); HB.tourne(im, X.barre_seuil(round(e, 3)), 540, 190 - 420 * (1 - y), 1 + .05 * math.sin(math.pi * seg(t, s + .55, s + .95)))
-    if t > a_: pop(im, objet("chaussettes", 330), t, a_, 250, 560, -8 + TOUR(t, 3, 5)); pop(im, HB.etiquette("12 €", 120)[0], t, s, 330, 760, -6 + TOUR(t, 2)); return im
+    if t > a_: pop(im, objet("chaussettes", 250), t, a_, 915, 425, 8 + TOUR(t, 3, 5)); pop(im, HB.etiquette("12 €", 84)[0], t, s, 925, 605, -6 + TOUR(t, 2)); return im
     return im
 def p_quatre(t):
     """« Douze euros de chaussettes… pour ne pas payer quatre euros ? »"""

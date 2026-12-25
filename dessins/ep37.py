@@ -134,7 +134,7 @@ def p_court(t):
     c = C["court"]; q = "s13a"; im = rayons(t, 16, 224, 178); co = mot(q, "court") - .2; ca = mot(q, "calcul") - .3; m = lambda x, y: (x, y); s = ss(seg(t, co - .15, co + .2))
     if s < 1: danseuse(im, lambda x, y: (x - 1100 * s, y), 1., t, c, [(c, "ouvre"), (c + .5, "haut"), (c + 1.0, "ouvre")], [(c, "haut"), (c + .5, "ouvre"), (c + 1.0, "haut")], x=540, y=1420, e=.86, g=31, amp=1.5)
     if s > 0: dx = 1100 * (1 - s); tapis(im, t, 540 + dx, 1330)
-    pop(im, HB.texte("100 ABONNÉS, 10 PLACES", 92, (250, 250, 250), 11), t, ca, 540, 330, -2 + TOUR(t)); return im
+    pop(im, HB.texte("100 ABONNÉS, 10 PLACES", 92, (250, 250, 250), 11), t, ca, 540, 262, -2 + TOUR(t)); return im
 def tapis(im, t, x, y):
     """quelqu'un qui marche vite sur un tapis de course"""
     cv2.rectangle(im, (int(x - 330), y), (int(x + 330), y + 46), (18,) * 3, -1); cv2.rectangle(im, (int(x - 318), y + 9), (int(x + 318), y + 37), (120,) * 3, -1)

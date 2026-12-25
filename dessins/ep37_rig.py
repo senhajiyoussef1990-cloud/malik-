@@ -23,6 +23,6 @@ def coureur_():
 def coureur(im, t, x, y, k=.86):
     """au sol en (x, y) ; bras pliés qui se balancent à l'inverse des jambes"""
     M = coureur_(); G = F.place(x, y, k, (418, M.sol)); ph = t * 1.55; b = math.sin(2 * math.pi * ph); st = manche_nb(246, 214, 10, (27, 25, 22), 5., 25, 8)
-    for S_, a1, a2, nom, mir, sg in (((262, 432), 118, -62, 0, 0, 1), ((556, 432), 62, -118, 0, 0, -1)):
-        u = b * sg; q = (a1 - 16 * u, 92, a2 + 20 * u * sg, 104, a2 + 20 * u * sg); T_ = MO.FG if sg > 0 else MO.FD; h = T_["ouvre"]; F.bras_nb(im, G, st, S_, q, h[1], h[2], t)
-    M.dessine(im, G, ph)
+    pose = lambda u: (102 + 34 * u, 96, 102 + 34 * u - 92, 92, 102 + 34 * u - 94)                      # coude plié à angle droit, poing fermé : le bras balance d'arrière en avant
+    F.bras_nb(im, G, st, (548, 432), pose(-b), "poing", False, 0.); a1, l1, a2, l2, ah = pose(b); S_ = (276, 432); F.bras_nb(im, G, st, S_, pose(b), "poing", True, 0., seul=True); M.dessine(im, G, ph)
+    E_ = (S_[0] + l1 * math.cos(math.radians(a1)), S_[1] + l1 * math.sin(math.radians(a1))); F.bras_nb(im, G, st, E_, (a2, 1., a2, l2, ah), "poing", True, 0.)      # l'avant-bras le plus proche de nous passe devant le tee-shirt

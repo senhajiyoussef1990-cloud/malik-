@@ -115,18 +115,28 @@ retard = lambda f, t, d=.10, g=2.4: g * (f(t - d) - f(t))                # l'ore
 
 # --------------------------------------------------------------- jeu des acteurs, plan par plan
 a = lambda x: A + x; b = lambda x: B + x
-def tete1(t): return cles(t, (0, 3), (a(.02), 3), (a(.22), -4), (a(.55), 1.5), (a(.84), 4), (a(1.02), -3), (a(1.3), -4), (a(1.62), 2), (a(1.86), 3), (a(2.06), -3), (a(2.34), -5), (a(2.7), 1)) - 1.6 * va(t)
+def tenue(f, c=0., amp=.38, pas=1.1, d=.26):
+    """le cou tient la tête : à partir d'une courbe de mouvements f, garde une pose par tranche de temps (la plus marquée), la tient sans bouger, puis passe à la suivante d'un geste court"""
+    K = []
+    def cle(v):
+        while len(K) < 2 or K[-1][0] < v + .4:                           # clés calculées à la demande
+            if not K: K.append((c, amp * f(c))); K.append((c + .12, K[0][1])); cle.i = 0; continue
+            a_ = c + .12 + pas * cle.i; cle.i += 1; u = max((a_ + .05 * j for j in range(1, int(pas / .05))), key=lambda w: abs(amp * f(w) - K[-1][1])); n = amp * f(u); u = max(u - d / 2, K[-1][0] + .04)
+            K.extend([(u, K[-1][1]), (u + d, n)] if abs(n - K[-1][1]) > .4 else [(u + d, K[-1][1])])
+        return cles(v, *K)
+    return cle
+tete1 = tenue(lambda t: cles(t, (0, 3), (a(.02), 3), (a(.22), -4), (a(.55), 1.5), (a(.84), 4), (a(1.02), -3), (a(1.3), -4), (a(1.62), 2), (a(1.86), 3), (a(2.06), -3), (a(2.34), -5), (a(2.7), 1)), 0.)
 def corps1(t): return cles(t, (0, .9), (a(.25), -.7), (a(.85), .7), (a(1.2), -.8), (a(1.75), .8), (a(2.3), -1.0), (a(2.8), .2))
 def bras1(t): return cles(t, (a(1.72), 9), (a(1.84), 0), (a(1.96), -4), (a(2.1), 4), (a(2.24), 0), (a(2.4), 7), (a(2.75), 2))
 def geste1(t): return "leve" if t < a(1.72) else "tendu" if t < a(1.88) else "presente"
 def corps2(t): return cles(t, (P2, 0), (P2 + .2, -1.0), (P2 + .5, 1.6), (P2 + .8, -1.6), (P2 + 1.1, 1.6), (P2 + 1.4, -1.4), (P2 + 1.7, 1.0), (P2 + 2, 0))
-def tete2(t): return cles(t, (P2, 0), (P2 + .3, -2.4), (P2 + .6, 2.4), (P2 + .9, -2.4), (P2 + 1.2, 2.4), (P2 + 1.5, -2), (P2 + 1.9, 1))
-def renard2(t): return cles(t, (P2, -1), (P2 + .5, 0), (P2 + .95, 5), (P2 + 1.5, 5), (P2 + 1.85, 1))
-def tete3(t): return cles(t, (P3, 1), (b(0), 0), (b(.14), -5), (b(.36), -3), (b(.56), 4), (b(.78), 1), (b(.95), 5), (b(1.15), 0), (b(1.36), 4.5), (b(1.62), -1), (b(1.84), 4), (b(2.15), -2)) + 1.4 * vb(t)
+tete2 = tenue(lambda t: cles(t, (P2, 0), (P2 + .3, -2.4), (P2 + .6, 2.4), (P2 + .9, -2.4), (P2 + 1.2, 2.4), (P2 + 1.5, -2), (P2 + 1.9, 1)), P2)
+renard2 = tenue(lambda t: cles(t, (P2, -1), (P2 + .5, 0), (P2 + .95, 5), (P2 + 1.5, 5), (P2 + 1.85, 1)), P2)
+tete3 = tenue(lambda t: cles(t, (P3, 1), (b(0), 0), (b(.14), -5), (b(.36), -3), (b(.56), 4), (b(.78), 1), (b(.95), 5), (b(1.15), 0), (b(1.36), 4.5), (b(1.62), -1), (b(1.84), 4), (b(2.15), -2)), P3)
 def corps3(t): return cles(t, (P3, 0), (b(.15), -1.0), (b(.62), 1.3), (b(1.3), .8), (b(1.9), 1.5), (b(2.4), .6))
 def bras3(t): return cles(t, (b(.5), 14), (b(.66), -4), (b(.84), 9), (b(1.02), -6), (b(1.2), 9), (b(1.38), -5), (b(1.58), 7), (b(1.78), -5), (b(2.05), 3), (b(2.3), 0))
-def tete4(t): return cles(t, (P4, 2), (P4 + .3, -4), (P4 + .75, -4), (P4 + 1.0, 2), (P4 + 1.55, 2.6))
-def tete5(t): return cles(t, (P5, 0), (P5 + .28, -5), (P5 + .6, 5), (P5 + 1.0, 3.5))
+tete4 = tenue(lambda t: cles(t, (P4, 2), (P4 + .3, -4), (P4 + .75, -4), (P4 + 1.0, 2), (P4 + 1.55, 2.6)), P4)
+tete5 = tenue(lambda t: cles(t, (P5, 0), (P5 + .28, -5), (P5 + .6, 5), (P5 + 1.0, 3.5)), P5)
 tombe = lambda t: cles(t, (P4 + .12, 0), (P4 + .5, 17), (P4 + .66, 12), (P4 + .8, 14))
 
 def camera(plan, t):

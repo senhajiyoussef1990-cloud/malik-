@@ -41,13 +41,17 @@ def bat(t, c, fin, g=1):
     while x < fin: r.append(x); x += 1.8 + 1.6 * h01(g, i); i += 1
     return paupiere(t, *r)
 def tete(k, c, amp=1., base=0., g=1):
-    """fonction du temps : la tête marque les mots appuyés ; sans réplique : elle écoute, vivante"""
-    if k is None:
-        p = h01(g, 7) * 6; return lambda v: base + amp * (2.1 * math.sin((v - c) * 1.25 + p) + 1.0 * math.sin((v - c) * 2.9 + p * 2))
-    A_ = accents(k); K = [(c, base)]
-    for i, a_ in enumerate(A_):
-        s = (1, -1, .6, -.8)[i % 4]; K += [(a_ - .02, base - 1.2 * s * amp), (a_ + .15, base + 4.2 * s * amp)]
-    K = [x for i, x in enumerate(K) if i == 0 or x[0] > K[i - 1][0] + .03]; K.append((max(K[-1][0] + .4, fin_de(k) + .2), base)); return lambda v: cles(v, *K) + 1.2 * amp * fort(k, v)
+    """fonction du temps : le cou tient la tête. Elle prend une pose, la garde sans bouger, puis en change d'un geste court ; jamais de balancement continu"""
+    K = [(c, base)]
+    if k is None:                                                        # elle écoute : un petit changement de pose de temps en temps
+        x, i, s = c + 1.1 + .9 * h01(g, 11), 0, 1 if h01(g, 12) > .5 else -1
+        while x < c + 40: K += [(x, K[-1][1]), (x + .34, base + amp * s * (.5 + .6 * h01(g, 20 + i)))]; x += 2.3 + 1.7 * h01(g, 60 + i); i += 1; s = -s
+        return lambda v: cles(v, *K)
+    der, i = c - 1, 0
+    for a_ in accents(k):                                                # elle marque un mot appuyé, puis tient la pose jusqu'au suivant
+        if a_ < der + .85 or a_ < c + .12: continue
+        K += [(a_ - .06, K[-1][1]), (a_ + .14, base + 1.7 * amp * (1, -.5, .6, -.9)[i % 4])]; der = a_; i += 1
+    K += [(max(K[-1][0] + .3, fin_de(k) + .05), K[-1][1])]; K.append((K[-1][0] + .35, base)); return lambda v: cles(v, *K)
 def buste(k, c, amp=1.):
     A_ = accents(k)[::2] if k else []; K = [(c, 0.)] + [(a_ + .1, amp * (.9 if i % 2 == 0 else -.6)) for i, a_ in enumerate(A_) if a_ + .1 > c + .1]; K.append((K[-1][0] + 1., .2 * amp)); return lambda v: cles(v, *K)
 def suite_bras(seq, k=None, battement=(4, 3, 10, 3, 13), nerf=1.):
@@ -66,6 +70,11 @@ def suite_bras(seq, k=None, battement=(4, 3, 10, 3, 13), nerf=1.):
     for a_, p in K[1:]:
         if a_ > out[-1][0] + .035: out.append((a_, p))
     return [(a_, tuple(p)) for a_, p in out]
+def decale_bras(c, dx, dy=0.):
+    """même geste, poignet déplacé de (dx, dy) : mêmes longueurs, coude du même côté"""
+    a1, l1, a2, l2, ah = c; R_ = math.radians; x, y = l1 * math.cos(R_(a1)) + l2 * math.cos(R_(a2)) + dx, l1 * math.sin(R_(a1)) + l2 * math.sin(R_(a2)) + dy; d = min(max(math.hypot(x, y), abs(l1 - l2) + 1), l1 + l2 - 1); b = math.atan2(y, x)
+    s = 1 if math.sin(R_(a2 - a1)) >= 0 else -1; u = math.acos((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d)); n1 = b - s * u; n2 = math.atan2(d * math.sin(b) - l1 * math.sin(n1), d * math.cos(b) - l1 * math.cos(n1)); pres = lambda n, a: a + (math.degrees(n) - a + 180) % 360 - 180
+    return (pres(n1, a1), l1, pres(n2, a2), l2, ah)
 def main_de(seq, t, noms, d=.12):
     """main dessinée au bout du bras : celle de la pose visée, juste après le départ du geste"""
     r = noms[0]
@@ -84,15 +93,19 @@ def gauche_renard(seq, t):
 # gestes en plus : mains sur les hanches, dans le dos, bras gauche indépendant (RG), assis dans le fauteuil
 RD.update({"hanche": ((48, 128, 140, 112, 130), "r_repos"), "dos": ((68, 140, 116, 120, 120), None, "derriere")})
 RG = {"corps": ((95, 156, 94, 138, 93), "r_repos"), "croise": (L0, "r_repos"), "hanche": ((132, 128, 40, 112, 50), "r_repos", False), "dos": ((112, 140, 64, 120, 60), None, "derriere"), "ouvre": ((118, 130, 210, 110, 202), "r_paume", True), "paume": ((102, 130, 204, 99, 201), "r_paume", True)}
-RD.update({"menton": ((80, 72, 231, 128, 264), "r_doigt"), "accoudoir": ((60, 124, 98, 72, 94), "r_repos"), "poche": ((68, 138, 124, 112, 110), None, "derriere")})
+RD.update({"menton": ((80, 72, 231, 128, 246), "r_repos"), "accoudoir": ((60, 124, 98, 72, 94), "r_repos"), "poche": ((68, 138, 124, 112, 110), None, "derriere")})
 RG.update({"accoudoir": ((120, 124, 82, 72, 86), "r_repos"), "poche": ((112, 138, 56, 112, 70), None, "derriere"), "haut": ((121, 130, 237, 111, 241), "r_paume", True)})
 RD.update({"genou": ((74, 130, 118, 100, 112), "r_repos")}); RG.update({"genou": ((106, 130, 64, 100, 70), "r_repos"), "moi": ((104, 130, 218, 107, 225), "r_paume", True)})
 def main_pose(seq, t, table):
     """(main, miroir, derrière) de la pose visée"""
     return main_de([(a_, None) for a_, _ in seq], t, [table[n][1:] for _, n in seq])
+@functools.lru_cache(None)
+def menton(corps):
+    """main au menton, réglée pour chaque corps : le bout des doigts touche le dessous du museau, jamais la truffe"""
+    a, b = pantins.CORPS["renard"]["debout"], pantins.CORPS["renard"][corps]; f = lambda K: np.array(K["ep"][1], float) - np.array(K["cou"], float); d = f(a) - f(b); return decale_bras(RD["menton"][0], d[0], d[1] + 8)
 def renard(im, m, z, t, c, seq, k=None, x=None, y=None, e=None, yeux="camera", base=0., amp=1., g=1, fin=None, clin=None, corps="debout", sens=1, gauche=None, devant=None):
     """seq : [(instant, nom de pose)] pour le bras à droite du dessin, gauche : idem pour l'autre bras (sinon il suit) ; k : réplique dite (None : il écoute) ; corps : voir pantins.CORPS ; sens=-1 : il regarde vers la gauche"""
-    P = [(a_, RD[n][0]) for a_, n in seq]; Rb = canal(t, suite_bras(P, k)); f = tete(k, c, amp, base, g); y_ = "clin" if clin and clin[0] < t < clin[1] else bat(t, c, fin or c + 9, g) and "yeux" or (yeux(t) if callable(yeux) else yeux)
+    P = [(a_, menton(corps) if n == "menton" else RD[n][0]) for a_, n in seq]; Rb = canal(t, suite_bras(P, k)); f = tete(k, c, amp, base, g); y_ = "clin" if clin and clin[0] < t < clin[1] else bat(t, c, fin or c + 9, g) and "yeux" or (yeux(t) if callable(yeux) else yeux)
     G_ = (canal(t, suite_bras([(a_, RG[n][0]) for a_, n in gauche], k, (3, 1, 5, 2, 6))), *main_pose(gauche, t, RG)) if gauche else (gauche_renard(seq, t), "r_repos")
     return pantin(im, m, z, "renard", corps, XR if x is None else x, YR if y is None else y, KR if e is None else e, t, G_, (Rb, *main_pose(seq, t, RD)), dit("renard", k, t) if k else "base", y_, buste(k, c)(t), f(t), sens=sens, devant=devant)
 # mouton : le téléphone dans une main, l'autre bras joue
@@ -149,13 +162,16 @@ def tete_filou(chapeau, bouche, yeux): c = net_im(visage_chapeau(chapeau, bouche
 def creux(G, S, c, d=46, h=0.):
     """creux de la main (point de l'image) : G place le personnage, S est l'épaule, c les angles du bras ; h : hauteur au-dessus"""
     a1, l1, a2, l2, ah = c; D = lambda a, l: np.array([math.cos(math.radians(a)) * l, math.sin(math.radians(a)) * l]); p = np.array(S, float) + D(a1, l1) + D(a2, l2) + D(ah, d); return (G @ np.array([p[0], p[1] - h, 1.]))[:2]
-FD = {"ouvre": ((50, 118, -27, 101, -26), "paume", True), "hanche": ((64, 118, 143, 96, 149), "paume", True), "bas": ((82, 118, 70, 101, 72), "paume", True), "salut": ((-72, 118, 246, 92, 236), "paume", True), "haut": ((28, 118, -58, 101, -56), "paume", True)}
+FD = {"ouvre": ((50, 118, -27, 101, -26), "paume", True), "hanche": ((54, 112, 132, 80, 118), "paume", True), "bas": ((82, 118, 70, 101, 72), "paume", True), "salut": ((-45, 104, -105, 100, -128), "paume", True), "haut": ((28, 118, -58, 101, -56), "paume", True)}
 FG = {"ouvre": ((150, 118, 205, 101, 203), "paume", False), "doigt": ((160, 118, 214, 104, 216), "doigt", True), "tend": ((148, 118, 192, 104, 192), "paume", False), "recoit": ((110, 118, 192, 100, 190), "paume", False), "bas": ((100, 118, 112, 101, 110), "paume", False), "toc": ((146, 118, 196, 98, 200), "doigt", True), "haut": ((166, 118, 236, 104, 240), "doigt", True)}
 def filou(im, m, z, t, c, gauche, droite, k=None, chapeau="facteur", x=800, y=1690, e=.96, muet="base", amp=1., base=0., g=5, fin=None, extra=None, yeux=None):
     PG = [(a_, FG[n][0]) for a_, n in gauche]; PD = [(a_, FD[n][0]) for a_, n in droite]; ng = main_de(PG, t, [FG[n] for _, n in gauche]); nd = main_de(PD, t, [FD[n] for _, n in droite]); f = tete(k, c, amp, base, g); L = canal(t, suite_bras(PG, k)) if extra is None else extra(canal(t, suite_bras(PG, k)))
     X, Y = m(x, y); G = place(X, Y, e * z, SOL_NB["vendeur"]) @ rot(SOL_NB["vendeur"], buste(k, c)(t)); S = ST["vendeur"]
-    bras_nb(im, G, S, (338, 438), L, ng[1], ng[2], t, 0.); bras_nb(im, G, S, (532, 440), canal(t, suite_bras(PD, k)), nd[1], nd[2], t, 2.)
-    b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet; pose_calque(im, corps_nb("vendeur"), G); pose_calque(im, tete_filou(chapeau, b, "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else "base"), G @ rot(COU_NB["vendeur"], f(t))); return G
+    RR = canal(t, suite_bras(PD, k)); bras_nb(im, G, S, (338, 438), L, ng[1], ng[2], t, 0.); bras_nb(im, G, S, (532, 440), RR, nd[1], nd[2], t, 2.)
+    b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet; pose_calque(im, corps_nb("vendeur"), G); pose_calque(im, tete_filou(chapeau, b, "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else "base"), G @ rot(COU_NB["vendeur"], f(t)))
+    if ng is FG["salut"] and 280 < L[4] % 360 < 325: bras_nb(im, G, S, (338, 438), L, ng[1], ng[2], t, 0., main_seule=True)      # la main du salut passe devant la tempe
+    if nd is FD["salut"] and 215 < RR[4] % 360 < 260: bras_nb(im, G, S, (532, 440), RR, nd[1], nd[2], t, 2., main_seule=True)
+    return G
 CD = {"doigt": ((14, 110, -64, 100, -62), "doigt", False), "haut": ((8, 110, -78, 100, -80), "doigt", False), "tend": ((34, 110, -10, 100, -8), "paume", True), "donne": ((74, 110, -16, 96, -12), "paume", True), "bas": ((66, 110, 58, 100, 60), "paume", True), "coeur": ((70, 110, 196, 92, 200), "paume", True)}
 def cliente(im, m, z, t, c, droite, k=None, x=330, y=1700, e=.94, muet="base", amp=1., base=0., g=9, fin=None, extra=None):
     P = [(a_, CD[n][0]) for a_, n in droite]; n = main_de(P, t, [CD[n] for _, n in droite]); f = tete(k, c, amp, base, g); b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet
@@ -236,10 +252,11 @@ def dos_tele(im, v, z, t, c, kR=None, kM=None, g=40, inverse=False, echelle=1.):
     pantins.de_dos(im, v(-1 if inverse else 1), z, "mouton", a, 1985, .92 * echelle, t, fm(t) + (2.5 if inverse else -2.5), sens=1); pantins.de_dos(im, v(1 if inverse else -1), z, "renard", b, 2030, 1.0 * echelle, t, fr(t) + (-2 if inverse else 2))
 
 # --------------------------------------------------------------- personnages de la fable : même jeu automatique pour tous
-FD.update({"tend": ((32, 118, -12, 104, -12), "paume", True), "doigt": ((20, 118, -34, 104, -36), "doigt", False)}); FG.update({"hanche": ((116, 118, 37, 96, 31), "paume", False), "salut": ((252, 118, -66, 92, -56), "paume", False), "leve": ((152, 118, 238, 101, 236), "paume", False)})
+FD.update({"tend": ((32, 118, -12, 104, -12), "paume", True), "doigt": ((20, 118, -34, 104, -36), "doigt", False)}); FG.update({"hanche": ((126, 112, 48, 80, 62), "paume", False), "salut": ((214, 104, 281, 100, 300), "paume", False), "leve": ((152, 118, 238, 101, 236), "paume", False)})
 # poing fermé : frapper à une porte (deux temps), tenir une anse ou une poignée bras baissé ou bras levé
 FD.update({"frappe": (FD["tend"][0], "poing", False), "frappe2": (FD["haut"][0], "poing", False), "tient": (FD["bas"][0], "poing", False), "lampe": ((58, 118, -16, 98, -10), "poing", False)})
 FG.update({"frappe": (FG["tend"][0], "poing", True), "frappe2": (FG["haut"][0], "poing", True), "tient": (FG["bas"][0], "poing", True), "lampe": ((122, 118, 196, 98, 190), "poing", True)})
+SALUT = {"passeur": (66, -8), "professeur": (50, -4)}                                  # tête tournée de l'autre côté : la main du salut s'arrête à la tempe, sans cacher l'œil
 EP_NB = {"vendeur": ((338, 438), (532, 440)), "cliente": ((338, 462), (478, 458))}      # épaules (à gauche, à droite de l'image)
 def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e=.95, muet="base", amp=1., base=0., g=50, fin=None, sens=1, yeux="base", extra=None, corp=None, devant=None, long=1., tenu=None, avant=()):
     """personnage dessiné sans bras (dessins nb_<n>_corps, nb_<n>_tete_*) ; gauche / droite : [(instant, pose de FG / FD)] ; sens=-1 : retourné en entier
@@ -247,18 +264,19 @@ def jeu_nb(im, m, z, n, t, c, gauche=None, droite=None, k=None, x=540, y=1700, e
     f = tete(k, c, amp, base, g); X, Y = m(x, y); p0 = SOL_NB[n]; G = place(X, Y, e * z, p0)
     if sens < 0: G = G @ np.array([[-1, 0, 2 * p0[0]], [0, 1, 0], [0, 0, 1.]])
     G = G @ rot(p0, buste(k, c)(t) if corp is None else corp)
-    def bras_(i):
+    def bras_(i, dessus=False):
         seq, table, S = ((gauche, FG, EP_NB[n][0]), (droite, FD, EP_NB[n][1]))[i]
         if not seq: return
-        L = lambda v: (v[0], v[1] * long, v[2], v[3] * long, v[4]); P = [(a_, L(table[q][0])) for a_, q in seq]; h = main_de(P, t, [table[q] for _, q in seq]); C_ = canal(t, suite_bras(P, k)); C_ = extra(i, C_) if extra else C_
-        if tenu and i in tenu:
+        L = lambda v: (v[0], v[1] * long, v[2], v[3] * long, v[4]); P = [(a_, L(decale_bras(table[q][0], *SALUT[n]) if q == "salut" and n in SALUT else table[q][0])) for a_, q in seq]; h = main_de(P, t, [table[q] for _, q in seq]); C_ = canal(t, suite_bras(P, k)); C_ = extra(i, C_) if extra else C_
+        if dessus and not (h is table.get("salut") and 280 < (C_[4] if i == 0 else 180 - C_[4]) % 360 < 325): return      # la main du salut passe devant la tempe
+        if tenu and i in tenu and not dessus:
             ph = i * 2.; a2 = C_[2] + 1.2 * math.sin(4.9 * t + ph + 1); q = AR.squelette(S, C_[0] + .8 * math.sin(4.1 * t + ph), C_[1], a2, C_[3]); u = AR.dirige(C_[4]); p = q[2] + np.asarray(AR.dirige(a2)) * 12 + np.asarray(u) * 62; tenu[i](im, *(G @ np.array([p[0], p[1], 1.]))[:2], e * z)
-        bras_nb(im, G, ST[n], S, C_, h[1], h[2], t, i * 2.)
+        bras_nb(im, G, ST[n], S, C_, h[1], h[2], t, i * 2., main_seule=dessus)
     for i in (0, 1): i in avant or bras_(i)
     b = dit("humain", k, t) if k and T[k] <= t < fin_de(k) else muet(t) if callable(muet) else muet; o = "yeux" if bat(t, c, fin or c + 9, g) == "yeux" else yeux(t) if callable(yeux) else yeux
     pose_calque(im, corps_nb(n), G); devant and devant(im, G)
     for i in (0, 1): i in avant and bras_(i)
-    pose_calque(im, tete_nb(n, b, o), G @ rot(COU_NB[n], f(t))); return G
+    pose_calque(im, tete_nb(n, b, o), G @ rot(COU_NB[n], f(t))); bras_(0, True); bras_(1, True); return G
 SIEGE = {"fauteuil": 1315, "pouf": 1392, "tabouret": 1180}                                 # hauteur où l'on s'assoit
 MEUBLES = {"fauteuil": dict(ancre=(427, 760), k=1.16, y=1585), "pouf": dict(ancre=(322, 400), k=1.12, y=1632), "tabouret": dict(ancre=(256, 170), k=.95, y=1180)}
 @functools.lru_cache(None)
