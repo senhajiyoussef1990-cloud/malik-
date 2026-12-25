@@ -61,6 +61,10 @@ _init = oiseaux.Oiseau.__init__; _pose = oiseaux.Oiseau.pose
 def init_(s, sp):   # + scapulaires : plumes de l'épaule qui recouvrent l'attache de l'aile
     _init(s, sp); V, F = s.Vc, s.C.F; N = normales(V, F); e = sp.get('epaule', dict(y=(-.44, -.12), h=.052)); y0, y1 = e['y']; an = np.arctan2(np.abs(V[:, 0]), V[:, 2] - sp.get('zc', .02)); bosse_ = lisse(y0 - .06, y0 + .10, V[:, 1]) * lisse(1.95, 1.55, an); s.Ve = V + N * (e['h'] * bosse_ - .004)[:, None]; s.ne = (N * (e['h'] * bosse_ - .004)[:, None])
     def hors(P): a = np.arctan2(np.abs(P[:, 0]), P[:, 2] - sp.get('zc', .02)); return (P[:, 1] < y0) | (P[:, 1] > y1 - .16 * np.clip((a - .5) / 1.2, 0, 1)) | (a > 1.85)
+    for pl_, V_, te_, y_ in ((s.C, s.Vc, sp['tc'], None), (s.H, s.Vt, sp['tt'], sp['oeil'])):   # peau à la couleur des plumes voisines (un peu plus sombre) : aucun trou noir entre deux plumes ; autour de l'œil elle reste nue et sombre
+        c_ = np.clip(np.asarray(te_(V_, np.full(len(V_), .6), np.full(len(V_), .4), V_), float).reshape(len(V_), 3) * .80, 0, 1)
+        if y_: d_ = np.linalg.norm(np.c_[np.abs(V_[:, 0]) - y_[0][0], V_[:, 1] - y_[0][1], V_[:, 2] - y_[0][2]], axis=1); k_ = lisse(1.22 * y_[1], 1.36 * y_[1], d_)[:, None]; c_ = c_ * k_ + np.array(sp['fond_t']) * (1 - k_)
+        couleurs(pl_.obj, c_)
     s.S = PlumageB('corps_epaule', s.Ve, F, sp['mat'], sp.get('te_', sp['tc']), int(sp['nc'] * 1.5), sp['Lc'] if 'Le' not in sp else sp['Le'], sp['lc'], s.C.sens, s.r, chauve=hors, dessous=sp['fond'], leve=.02); s.S.obj.hide_render = True
 def pose_(s, *a, aile=0., **k):
     _pose(s, *a, aile=aile, **k); g = aile < .3; s.S.ob.hide_render = s.S.ohb.hide_render = not g
