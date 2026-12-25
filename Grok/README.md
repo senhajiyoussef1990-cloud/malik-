@@ -4,7 +4,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 
 ## Ce que Grok doit faire
 1. Suivre les épisodes dans l'ordre de la liste ci-dessous, et les plans dans l'ordre de leur numéro.
-2. Ouvrir le dossier de l'épisode, puis son fichier `README.md`. Faire seulement les plans marqués **à faire**.
+2. Ouvrir le dossier de l'épisode, puis son fichier `README.md`. Faire seulement les plans marqués **à faire** ou **à refaire** (dans ce cas, remplacer la vidéo, sous le même nom).
 3. Prendre l'image indiquée comme **première image** de la vidéo (image vers vidéo).
 4. Suivre la consigne du plan **telle quelle**. Les phrases en français sont dites en français.
 5. Réglages : format vertical 9:16, meilleure qualité possible, durée indiquée, son et voix activés, pas de musique. Si la phrase ne tient pas dans la durée, prendre la durée au-dessus.
@@ -60,7 +60,7 @@ Si un point n'est pas bon, refaire la vidéo avant de la déposer.
 ## Épisodes, dans l'ordre
 | Ordre | Épisode | À faire maintenant | Vidéos reçues | Images en cours |
 |---|---|---|---|---|
-| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 4 | 3 | 15 |
+| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 5 | 2 | 15 |
 | 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 0 | 0 | 24 |
 | 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 0 | 1 | 20 |
 | 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 0 | 0 | 22 |

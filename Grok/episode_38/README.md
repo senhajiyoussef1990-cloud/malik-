@@ -1,6 +1,6 @@
 # Épisode 38 : « Le faux conseiller bancaire »
 
-Les règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire**.
+Les règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire** ou **à refaire**.
 
 La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.
 

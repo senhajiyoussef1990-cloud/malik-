@@ -1,11 +1,11 @@
 # Épisode 39 : « Coucou, j'ai changé de numéro »
 
-Les règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire**.
+Les règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire** ou **à refaire**.
 
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|
 | 1 | le mouton annonce que son frère a changé de numéro | `images/sA_duo.jpg` | 6 s | `videos/plan_01.mp4` | vidéo reçue |
-| 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
+| 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | **à refaire** : la voix du renard est plus grave que la voix de référence |
 | 3 | le mouton montre le message | `images/sC_mouton.jpg` | 8 s | `videos/plan_03.mp4` | vidéo reçue |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
 | 5 | la télé s'allume | `images/dos.jpg` | 6 s | `videos/plan_05.mp4` | **à faire** |

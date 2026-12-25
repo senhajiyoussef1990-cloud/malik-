@@ -1,6 +1,6 @@
 """Dossier d'échange avec Grok : images de référence, images de départ, ordres à suivre, place des vidéos. À relancer quand de nouveaux dessins sont prêts ou quand des vidéos arrivent.
 usage : /root/venvs/img/bin/python dossier_grok.py [dossier de sortie, par défaut ../Grok]"""
-import sys, os, json
+import sys, os, json, hashlib
 SOR_ = sys.argv[1] if len(sys.argv) > 1 else None
 import cv2
 import grok_plans as GP
@@ -41,7 +41,7 @@ Grok anime les images **et fait toutes les voix**. Claude fait les sous-titres e
 
 ## Ce que Grok doit faire
 1. Suivre les épisodes dans l'ordre de la liste ci-dessous, et les plans dans l'ordre de leur numéro.
-2. Ouvrir le dossier de l'épisode, puis son fichier `README.md`. Faire seulement les plans marqués **à faire**.
+2. Ouvrir le dossier de l'épisode, puis son fichier `README.md`. Faire seulement les plans marqués **à faire** ou **à refaire** (dans ce cas, remplacer la vidéo, sous le même nom).
 3. Prendre l'image indiquée comme **première image** de la vidéo (image vers vidéo).
 4. Suivre la consigne du plan **telle quelle**. Les phrases en français sont dites en français.
 5. Réglages : format vertical 9:16, meilleure qualité possible, durée indiquée, son et voix activés, pas de musique. Si la phrase ne tient pas dans la durée, prendre la durée au-dessus.
@@ -84,6 +84,11 @@ La même liste, faite pour être lue par un programme, est dans `ordres.json`.
 """
 os.makedirs(SOR + "/references", exist_ok=True)
 for q in ("renard_face", "renard_dos", "mouton_face", "mouton_dos"): cv2.imwrite(f"{SOR}/references/{q}.jpg", cv2.imread(f"{os.path.dirname(ICI)}/anim_code/ref/{q}.png"), [cv2.IMWRITE_JPEG_QUALITY, 94])
+# vidéos reçues mais à refaire : (épisode, plan) : (empreinte de la vidéo refusée, raison). Une nouvelle vidéo a une autre empreinte, elle est donc acceptée d'office.
+REFAIRE = {(39, 2): ("73c94be7d2", "la voix du renard est plus grave que la voix de référence")}
+def etat(ep, i, f, ok):
+    if not os.path.exists(f): return "**à faire**" if ok else "image en cours, attendre"
+    e, pq = REFAIRE.get((ep, i), ("", "")); return f"**à refaire** : {pq}" if e and hashlib.md5(open(f, "rb").read()).hexdigest()[:10] == e else "vidéo reçue"
 def image(n, s, gris=False):
     f = f"{ICI}/brut/{n}.png"
     if not os.path.exists(f): return False
@@ -100,12 +105,12 @@ for rang, ep in enumerate(GP.ORDRE, 1):
     else: Q = [(n, nb, ti, jeu, l, duree(ep, l)[0]) for n, nb, ti, jeu, l in GP.plans(ep)]
     D = f"{SOR}/episode_{ep}"; os.makedirs(D + "/images", exist_ok=True); os.makedirs(D + "/videos", exist_ok=True); open(D + "/videos/.gitkeep", "a").close(); A, B, E = [], [], []
     for i, (n, nb, ti, jeu, l, d) in enumerate(Q, 1):
-        s = f"plan_{i:02d}"; img = n.split("_", 1)[1] if n[0] == "g" else n; ok = image(n, f"{D}/images/{img}.jpg", nb); e = "vidéo reçue" if os.path.exists(f"{D}/videos/{s}.mp4") else "**à faire**" if ok else "image en cours, attendre"; E.append(e)
+        s = f"plan_{i:02d}"; img = n.split("_", 1)[1] if n[0] == "g" else n; ok = image(n, f"{D}/images/{img}.jpg", nb); e = etat(ep, i, f"{D}/videos/{s}.mp4", ok); E.append(e)
         vx = GP.voix(ep, l.split()); t = f"{N if nb else C}\n\n{jeu}\n\n{F}" + ("\n\nVOICES, always identical in every video: " + " ".join(GP.VOIX[v][1] for v in vx) if vx else ""); A.append(f"| {i} | {ti} | `images/{img}.jpg` | {d} s | `videos/{s}.mp4` | {e} |"); B.append(f"## Plan {i} : {ti}\n\n- Image : `images/{img}.jpg`\n- Durée : {d} secondes\n- Fichier à déposer : `videos/{s}.mp4`\n\n```\n{t}\n```\n")
-        O.append(dict(ordre=rang, episode=ep, plan=i, etat=e.strip("*"), image=f"Grok/episode_{ep}/images/{img}.jpg", duree_secondes=d, format="9:16", video_a_deposer=f"Grok/episode_{ep}/videos/{s}.mp4", consigne=t, voix=l.split()))
+        O.append(dict(ordre=rang, episode=ep, plan=i, etat=e.replace("*", ""), image=f"Grok/episode_{ep}/images/{img}.jpg", duree_secondes=d, format="9:16", video_a_deposer=f"Grok/episode_{ep}/videos/{s}.mp4", consigne=t, voix=l.split()))
     commun = "" if ep == 39 else "\nLa télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisodes : elles sont faites une seule fois, dans l'épisode 39.\n"
-    open(D + "/README.md", "w").write(f"# Épisode {ep} : « {GP.TITRE[ep]} »\n\nLes règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire**.\n{commun}\n| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |\n|---|---|---|---|---|---|\n" + "\n".join(A) + "\n\n" + "\n".join(B))
+    open(D + "/README.md", "w").write(f"# Épisode {ep} : « {GP.TITRE[ep]} »\n\nLes règles générales et les voix sont dans le [README principal](../README.md), le texte complet est dans [texte.md](texte.md). Faire les plans dans l'ordre, et seulement ceux marqués **à faire** ou **à refaire**.\n{commun}\n| Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |\n|---|---|---|---|---|---|\n" + "\n".join(A) + "\n\n" + "\n".join(B))
     X = {l["id"]: l for l in json.load(open(f"{GP.R_}{GP.DOS[ep]}/lignes.json"))}; X["fin"] = dict(who="renard", text="Arrête de suivre les moutons. Suis le renard… et pense par toi-même !")
     open(D + "/texte.md", "w").write(f"# Texte complet de l'épisode {ep} : « {GP.TITRE[ep]} »\n\n| Plan | Qui parle | Ce qu'il dit |\n|---|---|---|\n" + "\n".join(f"| {i} | {GP.VOIX[GP.voix(ep, [k])[0]][0]} | {X[k]['text']} |" for i, q_ in enumerate(Q, 1) for k in q_[4].split()) + "\n")
-    n = [sum(k in e for e in E) for k in ("à faire", "reçue", "attendre")]; T.append(f"| {rang} | [Épisode {ep} : « {GP.TITRE[ep]} »](episode_{ep}/README.md) | {n[0]} | {n[1]} | {n[2]} |"); print(ep, len(Q), "plans :", n)
+    n = [sum(k in e for e in E) for k in ("**à", "reçue", "attendre")]; T.append(f"| {rang} | [Épisode {ep} : « {GP.TITRE[ep]} »](episode_{ep}/README.md) | {n[0]} | {n[1]} | {n[2]} |"); print(ep, len(Q), "plans :", n)
 open(SOR + "/README.md", "w").write(RACINE.replace("{T}", "\n".join(T)).replace("{V}", "\n".join(f"| {a} | {b} |" for a, b in GP.VOIX.values()))); json.dump(O, open(SOR + "/ordres.json", "w"), ensure_ascii=False, indent=1); print("total", len(O))
