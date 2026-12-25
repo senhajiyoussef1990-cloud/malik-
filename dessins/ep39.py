@@ -85,9 +85,9 @@ def p_toi(t):
 # --------------------------------------------------------------- la fable : la grand-mère et la lettre
 CUISINE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_cuisine"), z, cx, cy, t, c, d, zoom)
 RUE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_porte39"), z, cx, cy, t, c, d, zoom)
-def mamie(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=.86, **o): return jeu_nb(im, m, z, "grandmere", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def poste(im, m, z, t, c, gauche=None, droite=None, x=800, y=1705, e=1.0, **o): return jeu_nb(im, m, z, "facteur", t, c, gauche, droite, x=x, y=y, e=e, **o)
-def fils(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.98, **o): return jeu_nb(im, m, z, "petitfils", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def mamie(im, m, z, t, c, gauche=None, droite=None, x=290, y=1705, e=.86, **o): return ep39_rig.jeu(im, m, z, "grandmere", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def poste(im, m, z, t, c, gauche=None, droite=None, x=800, y=1705, e=1.0, **o): return ep39_rig.jeu(im, m, z, "facteur", t, c, gauche, droite, x=x, y=y, e=e, **o)
+def fils(im, m, z, t, c, gauche=None, droite=None, x=790, y=1705, e=.98, **o): return ep39_rig.jeu(im, m, z, "petitfils", t, c, gauche, droite, x=x, y=y, e=e, **o)
 @functools.lru_cache(8)
 def objet_nb(nom, h, e=0): c = X.reduit(net(nom), h); return X.contour(c, e) if e else c
 @functools.lru_cache(8)
@@ -99,7 +99,7 @@ def feuille(lignes, l=820, g=78):
 def en_main(nom, h, dx=0, dy=0, deg=0., ech=lambda t: 1.):
     """objet tenu : le bas de l'objet est dans la main"""
     return lambda im, x, y, k: HB.tourne(im, objet_nb(nom, h), x + dx * k, y + dy * k, k, deg)
-BOURSE = "nb_bourse_nue" if os.path.exists("brut/nb_bourse_nue.png") else "nb_bourse"
+BOURSE = "nb_bourse_seule" if os.path.exists("brut/nb_bourse_seule.png") else "nb_bourse_nue"
 def p_lettre(t):
     """« une grand-mère reçoit une lettre. Grand-mère, c'est moi. J'ai changé d'adresse. »"""
     c = C["lettre"]; q = "s03a"; im, m, z = CUISINE(1.04, 545, 950, t, PLAN2, 6.); le = mot(q, "lettre") - .3; mo = mot(q, "moi") - .8; ch = mot(q, "changé") - .3; mamie(im, m, z, t, c, [(c, "bas"), (ch, "leve")], [(c, "ouvre"), (le, "tend")], x=300, g=21, muet=lambda v: "ferme" if v < mo else "o", tenu={1: en_main("nb_lettre", 260, 20, -80, 5)} if t > le + .1 else None)
@@ -110,11 +110,11 @@ def p_dix(t):
     pop(im, feuille(tuple(s for s, d0 in P if t > d0) or ("Ne viens pas.",)), t, c + .02, 570, 380, -2 + TOUR(t, .7)); return im
 def p_facteur(t):
     """« Mon pauvre petit ! Vite, facteur, portez-lui cet argent ! » : la bourse passe de sa main à celle du facteur"""
-    c = C["facteur"]; q = "s05a"; v_ = mot(q, "facteur") - .3; p_ = mot(q, "portez-lui") - .1; im, m, z = CUISINE(1.10, 560, 960, t, c, C["lequel"] - c, .06); pris = p_ + .55; b_ = en_main(BOURSE, 190, 0, 40)
-    poste(im, m, z, t, c, [(c, "bas"), (p_, "recoit")], [(c, "salut"), (p_, "bas")], muet="ferme", g=24, tenu={0: b_} if t >= pris else None); mamie(im, m, z, t, c, [(c, "leve"), (v_, "bas")], [(c, "haut"), (v_, "tend"), (pris + .25, "ouvre")], k=q, amp=1.5, g=23, tenu={1: b_} if v_ + .1 < t < pris else None); return im
+    c = C["facteur"]; q = "s05a"; v_ = mot(q, "facteur") - .3; p_ = mot(q, "portez-lui") - .1; im, m, z = CUISINE(1.04, 545, 950, t, c, C["lequel"] - c, .05); pris = p_ + .55; b_ = en_main(BOURSE, 230, 0, -62)
+    poste(im, m, z, t, c, [(c, "hanche"), (p_, "prend"), (pris + .2, "recoit")], [(c, "bas")], muet="ferme", g=24, tenu={0: en_main(BOURSE, 230, 70 * (1 - ss(seg(t, pris, pris + .3))), -62 + 60 * (1 - ss(seg(t, pris, pris + .3))))} if t >= pris else None); mamie(im, m, z, t, c, [(c, "leve"), (v_, "bas")], [(c, "haut"), (v_, "tend"), (pris + .25, "ouvre")], k=q, amp=1.5, g=23, tenu={1: b_} if v_ + .1 < t < pris else None); return im
 def p_lequel(t):
     """« Bien, madame ! Mais… lequel de vos petits-fils ? »"""
-    c = C["lequel"]; q = "s06a"; l_ = mot(q, "lequel") - .2; im, m, z = CUISINE(1.40, 730, 860, t, c, C["partie"] - c, .04); mamie(im, m, z, t, c, [(c, "bas")], [(c, "haut")], x=230, muet=lambda v: "ferme" if v < l_ + .4 else "o", g=25); poste(im, m, z, t, c, [(c, "ouvre"), (l_, "doigt")], [(c, "salut"), (l_, "hanche")], k=q, amp=1.3, g=26)
+    c = C["lequel"]; q = "s06a"; l_ = mot(q, "lequel") - .2; im, m, z = CUISINE(1.40, 690, 860, t, c, C["partie"] - c, .04); poste(im, m, z, t, c, [(c, "recoit")], [(c, "bas"), (l_, "hanche")], k=q, amp=1.3, g=26, x=760, tenu={0: en_main(BOURSE, 230, 0, -62)})
     pop(im, X.bulle("LEQUEL ?", 130, 1), t, l_, 400, 300, -3 + TOUR(t)); return im
 def p_partie(t):
     """« Sur la lettre, il n'y a pas de prénom. Trop tard : les dix pièces sont déjà parties. »"""
@@ -132,7 +132,7 @@ def p_porte(t):
     return im
 def p_surprise(t):
     """« Grand-mère ! Quelle bonne surprise ! »"""
-    c = C["surprise"]; q = "s12a"; im, m, z = RUE(1.12, 560, 980, t, c, C["petit"] - c, .06); mamie(im, m, z, t, c, [(c, "leve")], [(c, "haut")], x=280, g=32, muet="base", amp=1.4); fils(im, m, z, t, c, [(c, "ouvre"), (mot(q, "Quelle") - .1, "leve")], [(c, "haut")], k=q, amp=1.5, g=33); return im
+    c = C["surprise"]; q = "s12a"; im, m, z = RUE(1.05, 545, 960, t, c, C["petit"] - c, .06); mamie(im, m, z, t, c, [(c, "leve")], [(c, "haut")], x=280, g=32, muet="base", amp=1.4); fils(im, m, z, t, c, [(c, "ouvre"), (mot(q, "Quelle") - .1, "leve")], [(c, "hanche"), (mot(q, "Quelle") - .1, "haut")], k=q, amp=1.5, g=33, x=750); return im
 
 # --------------------------------------------------------------- aujourd'hui
 @functools.lru_cache(4)
