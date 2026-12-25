@@ -41,12 +41,12 @@ def p_quoi(t): c = C["quoi"]; return sort(t, c, lambda: HB.film(p_partie(t), t),
 def p_vrai(t): c = C["vrai"]; q = "s08a"; im, m, z = salon(t, c, C["dimanche"] - c, "pouf_serre"); m_pouf(im, m, z, t, c, [(c, "joue"), (T[q] + .3, "ouvre")], [(c, "genou")], k=q, muet="ferme", amp=1.2, g=15, oreilles_=6); return im
 def p_dimanche(t):
     """« Il n'a jamais déménagé. Il vient tous les dimanches. »"""
-    c = C["dimanche"]; q = "s08b"; im, m, z = salon(t, c, C["quiz"] - c, "r_debout"); d_ = mot(q, "tous") - .1; r_debout(im, m, z, t, c, [(c, "bas"), (T[q], "doigt"), (d_, "paume")], [(c, "hanche")], k=q, g=16, yeux=lambda v: "sourcil" if v > d_ else "camera")
+    c = C["dimanche"]; q = "s08b"; im, m, z = salon(t, c, C["quiz"] - c, "r_debout"); d_ = mot(q, "tous") - .1; r_debout(im, m, z, t, c, [(c, "bas"), (T[q], "doigt"), (d_, "paume")], [(c, "poche")], k=q, g=16, yeux=lambda v: "sourcil" if v > d_ else "camera")
     pop(im, X.mois("DIMANCHE", "14 H", 340, False), t, d_, 800, 250, 4 + TOUR(t)); return im
 def p_quiz(t):
     c = C["quiz"]
     def persos(im, m, z, t, c, q0, r0, kR):
-        r_debout(im, m, z, t, c, [(c, "doigt"), (T["s09a"] + .02, "paume"), (q0 + .1, "menton"), (r0 - .05, "haut")], [(c, "hanche")], k=kR, x=300, yeux=lambda v: "camera" if v < q0 + 1.2 or v > r0 else "sourcil", amp=.8, g=3, fin=r0 + 3)
+        r_debout(im, m, z, t, c, [(c, "doigt"), (T["s09a"] + .02, "paume"), (q0 + .1, "menton"), (r0 - .05, "haut")], [(c, "poche")], k=kR, x=300, yeux=lambda v: "camera" if v < q0 + 1.2 or v > r0 else "sourcil", amp=.8, g=3, fin=r0 + 3)
         m_pouf(im, m, z, t, c, [(c, "genou"), (q0, "joue"), (r0 + .5, "tete")], [(c, "genou"), (r0 + .5, "ouvre")], muet="ferme" if t < r0 + .45 else "o", g=4, fin=r0 + 3, base=2 if q0 < t < r0 else 0)
     return quiz(t, c, "s09a", "s10a", "Pourquoi le message n’a pas de prénom ?", ("C’est un", "oubli"), ("Pour que tu", "le donnes"), None, persos=persos)
 @functools.lru_cache(4)
@@ -70,17 +70,17 @@ def p_question(t):
     c = C["question"]; q = "s16b"; im, m, z = salon(t, c, C["bloque"] - c, "r_assis"); a_ = mot(q, "question") - .2; b_ = mot(q, "tant") - .1; r_assis(im, m, z, t, c, [(c, "accoudoir"), (T[q], "doigt"), (b_, "ouvre")], k=q, g=21); pop(im, etape(1, "Une question que lui seul connaît", "oui"), t, a_, 540, 180, 0, 1, .36); pop(im, etape(2, "Un doute ? Tu ne paies rien", "oui"), t, b_ + .2, 540, 330, 0, 1, .36); return im
 def p_bloque(t):
     """« bloque le numéro. Et si tu as déjà payé, appelle ta banque, puis porte plainte. »"""
-    c = C["bloque"]; q = "s17a"; im, m, z = salon(t, c, C["vraiment"] - c, "r_debout"); a_ = mot(q, "bloque") - .15; b_ = mot(q, "banque") - .4; p_ = mot(q, "plainte") - .4; r_debout(im, m, z, t, c, [(c, "bas"), (a_, "haut"), (b_, "ouvre"), (p_, "paume")], [(c, "hanche"), (b_, "dos")], k=q, g=22)
+    c = C["bloque"]; q = "s17a"; im, m, z = salon(t, c, C["vraiment"] - c, "r_assis"); a_ = mot(q, "bloque") - .15; b_ = mot(q, "banque") - .4; p_ = mot(q, "plainte") - .4; r_assis(im, m, z, t, c, [(c, "accoudoir"), (a_, "haut"), (b_, "ouvre"), (p_, "paume")], k=q, g=22)
     for i, (s, d0) in enumerate((("Bloque le numéro", a_), ("Déjà payé ? Appelle ta banque", b_), ("Porte plainte", p_))): pop(im, etape(i, s, "oui"), t, d0, 540, 150 + 138 * i, 0, 1, .36)
     return im
-def p_vraiment(t): c = C["vraiment"]; q = "s17b"; im, m, z = salon(t, c, C["content"] - c, "pouf"); m_pouf(im, m, z, t, c, [(c, "coeur"), (T[q] + .4, "ouvre")], [(c, "tel")], k=q, muet="ferme", g=23, oreilles_=9, yeux="base"); return im
+def p_vraiment(t): c = C["vraiment"]; q = "s17b"; im, m, z = salon(t, c, C["content"] - c, "m_dossier"); m_dos(im, m, z, t, c, [(c, "coeur"), (T[q] + .4, "ouvre")], [(c, "tel")], k=q, muet="ferme", g=23, oreilles_=9, yeux="base"); meuble(im, m, z, "fauteuil", XF); return im
 def p_content(t):
-    c = C["content"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_debout"); v_ = mot(q, "content") - .3; r_debout(im, m, z, t, c, [(c, "croise"), (T[q] + .05, "paume"), (mot(q, "méfies") - .5, "moi")], None, k=q, g=24, yeux=lambda v: "camera"); return im
+    c = C["content"]; q = "s17c"; im, m, z = salon(t, c, C["toi"] - c, "r_assis"); v_ = mot(q, "content") - .3; r_assis(im, m, z, t, c, [(c, "menton"), (T[q] + .05, "paume"), (mot(q, "méfies") - .5, "moi")], k=q, g=24, yeux=lambda v: "camera"); return im
 def p_toi(t):
     def persos(im, m, z, t, c, t2):
-        k = "s18a"; r_debout(im, m, z, t, c, [(c, "menton"), (T[k] - .02, "moi"), (t2 - .02, "ouvre")], [(c, "hanche")], k=k, x=300, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
-        m_pouf(im, m, z, t, c, [(c, "haut")] + [(c + .5 + .42 * i, ("ouvre", "haut")[i % 2]) for i in range(int((fin_de(k) + .4 - c - .5) / .42))], [(c, "genou")], muet="sourire", g=8, amp=1.3)
-    return commentaire(t, C["toi"], "s18a", persos=persos)
+        k = "s18a"; m_dos(im, m, z, t, c, [(c, "haut")] + [(c + .5 + .42 * i, ("ouvre", "haut")[i % 2]) for i in range(int((fin_de(k) + .4 - c - .5) / .42))], [(c, "tel")], muet="sourire", g=8, amp=1.3)
+        r_assis(im, m, z, t, c, [(c, "menton"), (T[k] - .02, "moi"), (t2 - .02, "ouvre")], k=k, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
+    return commentaire(t, C["toi"], "s18a", persos=persos, cadre_="duo")
 
 # --------------------------------------------------------------- la fable : la grand-mère et la lettre
 CUISINE = lambda z, cx, cy, t, c, d, zoom=.03: vue_nb(decor_nb("nb_decor_cuisine"), z, cx, cy, t, c, d, zoom)
