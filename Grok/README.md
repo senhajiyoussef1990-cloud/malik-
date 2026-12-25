@@ -26,13 +26,13 @@ Si un point n'est pas bon, refaire la vidéo avant de la déposer.
 ## Épisodes, dans l'ordre
 | Ordre | Épisode | À faire maintenant | Vidéos reçues | Images en cours |
 |---|---|---|---|---|
-| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 2 | 1 | 19 |
+| 1 | [Épisode 39 : « Coucou, j'ai changé de numéro »](episode_39/README.md) | 1 | 3 | 18 |
 | 2 | [Épisode 34 : « Le colis bloqué »](episode_34/README.md) | 0 | 0 | 19 |
-| 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 1 | 0 | 18 |
+| 3 | [Épisode 35 : « L'IA qui te donne toujours raison »](episode_35/README.md) | 0 | 1 | 18 |
 | 4 | [Épisode 36 : « La livraison offerte »](episode_36/README.md) | 0 | 0 | 20 |
-| 5 | [Épisode 37 : « La salle de sport de janvier »](episode_37/README.md) | 1 | 0 | 18 |
+| 5 | [Épisode 37 : « La salle de sport de janvier »](episode_37/README.md) | 0 | 1 | 18 |
 | 6 | [Épisode 38 : « Le faux conseiller bancaire »](episode_38/README.md) | 0 | 0 | 20 |
-| 7 | [Épisode 40 : « La montre qui note ton sommeil »](episode_40/README.md) | 1 | 0 | 19 |
+| 7 | [Épisode 40 : « La montre qui note ton sommeil »](episode_40/README.md) | 0 | 1 | 19 |
 | 8 | [Épisode 41 : « L'appli de rencontre »](episode_41/README.md) | 0 | 0 | 19 |
 
 La même liste, faite pour être lue par un programme, est dans `ordres.json`.
