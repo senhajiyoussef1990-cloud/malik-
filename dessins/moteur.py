@@ -202,7 +202,7 @@ def commentaire(t, c, k, persos=None, cadre_="deux"):
         renard(im, m, z, t, c, [(c, "croise"), (T[k] - .02, "moi"), (t2 - .02, "paume")], k=k, x=XR - 46, clin=(fin_de(k) - .02, fin_de(k) + .26), g=6)
         mouton(im, m, z, t, c, [(c, "haut")] + [(c + .5 + .42 * i, ("ouvre", "haut")[i % 2]) for i in range(int((fin_de(k) + .4 - c - .5) / .42))], muet="sourire", x=XM - 26, g=8, amp=1.3)
     e = HB.ressort(seg(t, t2 - .06, t2 + .4))
-    if e > 0: HB.tourne(im, HB.carte(860, 150, (("DIS-LE EN COMMENTAIRE", 78, HB.ENCRE, 74),), HB.JAUNE), 540, 250, e, -1.5 + .8 * math.sin(t * 4)); HB.tourne(im, HB.fleche(110, 100, 90, (255, 255, 255)), 540, 400 + 14 * math.sin(t * 7), e)
+    if e > 0: HB.tourne(im, HB.carte(860, 150, (("DIS-LE EN COMMENTAIRE", 78, HB.ENCRE, 74) if any(w[0].startswith("Dis") for w in MOTS[k]) else ("RACONTE EN COMMENTAIRE", 70, HB.ENCRE, 74),), HB.JAUNE), 540, 250, e, -1.5 + .8 * math.sin(t * 4)); HB.tourne(im, HB.fleche(110, 100, 90, (255, 255, 255)), 540, 400 + 14 * math.sin(t * 7), e)
     return im
 def fin(t):
     """« Arrête de suivre les moutons… » : plan de l'épisode 15, le renard seul devant la télé"""

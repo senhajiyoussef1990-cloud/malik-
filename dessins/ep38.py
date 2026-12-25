@@ -64,7 +64,7 @@ def p_jamais(t):
     """« Jamais. Ton vrai conseiller ne te demandera jamais un code, ni un mot de passe. »"""
     c = C["jamais"]; q = "s16b"; im, m, z = salon(t, c, C["valide"] - c, "r_droite"); a_ = mot(q, "code") - .15; b_ = mot(q, "passe") - .35; r_perche(im, m, z, t, c, [(c, "doigt"), (T[q] + .9, "moi"), (a_, "doigt")], [(c, "genou"), (a_, "hanche")], k=q, g=19)
     for i, (x_, s, d0) in enumerate(((290, "CODE", a_), (790, "MOT DE PASSE", b_))):
-        pop(im, HB.carte(460, 220, ((s, 72, HB.ENCRE, 62), ("• • • •", 110, HB.ENCRE, 156))), t, d0, x_, 250, (-2, 2)[i] + TOUR(t + i)); X.croix(im, x_, 250, 130, ss(seg(t, d0 + .35, d0 + .7)), ep=24) if t > d0 + .35 else None
+        pop(im, HB.carte(460, 220, ((s, 72, HB.ENCRE, 62), ("• • • •", 110, HB.ENCRE, 156))), t, d0, x_, 250, (-2, 2)[i] + TOUR(t + i)); X.croix(im, x_, 300, 52, ss(seg(t, d0 + .35, d0 + .7)), ep=20) if t > d0 + .35 else None
     return im
 def p_valide(t):
     """« Et si tu as déjà validé, préviens ta banque tout de suite, puis porte plainte. »"""
@@ -166,6 +166,6 @@ def bruits():
 def couverture():
     """le mouton affolé derrière le fauteuil, l'appel de « MA BANQUE »"""
     c = C["appel"]; t = 1.2; im, m, z = salon(t, c, 4., "cache", 0); m_cache(im, m, z, t, -3., [(-3., "tete")], [(-3., "tel_haut")], muet="o", yeux="choc", amp=0); g = np.linspace(0, 1, H)[:, None, None]; im *= 1 - .5 * np.clip((.30 - g) / .30, 0, 1); HB.tourne(im, appelant("MA BANQUE"), 540, 250, 1.06, -2)
-    HB.tourne(im, HB.texte("RACCROCHE !", 210, HB.JAUNE, 19), 540, 1475, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 38", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
+    HB.tourne(im, HB.texte("RACCROCHE !", 172, HB.JAUNE, 17), 540, 1475, 1, -3); HB.tourne(im, HB.carte(420, 92, (("ÉPISODE 38", 62, (255, 255, 255), 45),), HB.ROUGE), 540, 1690, 1); return im
 if __name__ == "__main__":
     if ARGS[:1] == ["--images"]: planche([float(x) for x in ARGS[1].split(",")], ARGS[2], int(ARGS[3]) if len(ARGS) > 3 else 6, float(ARGS[4]) if len(ARGS) > 4 else .3)
