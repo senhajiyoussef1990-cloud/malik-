@@ -7,7 +7,7 @@ Les règles générales et les voix sont dans le [README principal](../README.md
 | 1 | le mouton annonce que son frère a changé de numéro | `images/sA_duo.jpg` | 6 s | `videos/plan_01.mp4` | vidéo reçue |
 | 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
 | 3 | le mouton montre le message | `images/sC_mouton.jpg` | 8 s | `videos/plan_03.mp4` | vidéo reçue |
-| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
+| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | **à faire** |
 | 5 | la télé s'allume | `images/dos.jpg` | 6 s | `videos/plan_05.mp4` | vidéo reçue |
 | 6 | la grand-mère reçoit une lettre | `images/lettre.jpg` | 8 s | `videos/plan_06.mp4` | vidéo reçue |
 | 7 | le voleur écrit la fausse lettre | `images/voleur.jpg` | 6 s | `videos/plan_07.mp4` | vidéo reçue |

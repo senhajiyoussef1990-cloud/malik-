@@ -9,7 +9,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 8 s | `videos/plan_01.mp4` | image en cours, attendre |
 | 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
 | 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | image en cours, attendre |
-| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
+| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | **à faire** |
 | 5 | le roi admire son miroir | `images/miroir.jpg` | 6 s | `videos/plan_05.mp4` | image en cours, attendre |
 | 6 | le miroir dit toujours oui | `images/miroir.jpg` | 8 s | `videos/plan_06.mp4` | image en cours, attendre |
 | 7 | le roi revient tous les jours | `images/miroir.jpg` | 8 s | `videos/plan_07.mp4` | image en cours, attendre |

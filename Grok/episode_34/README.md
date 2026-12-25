@@ -9,7 +9,7 @@ La télé qui s'allume et la phrase de fin sont les mêmes pour tous les épisod
 | 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 6 s | `videos/plan_01.mp4` | image en cours, attendre |
 | 2 | le renard doute | `images/ren2.jpg` | 6 s | `videos/plan_02.mp4` | image en cours, attendre |
 | 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | image en cours, attendre |
-| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | image en cours, attendre |
+| 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | **à faire** |
 | 5 | le filou s'achète une casquette de facteur | `images/chapeau.jpg` | 6 s | `videos/plan_05.mp4` | image en cours, attendre |
 | 6 | toutes les portes s'ouvrent | `images/rue.jpg` | 6 s | `videos/plan_06.mp4` | image en cours, attendre |
 | 7 | il promet un paquet | `images/porte.jpg` | 8 s | `videos/plan_07.mp4` | image en cours, attendre |
