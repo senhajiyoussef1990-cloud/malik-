@@ -51,6 +51,7 @@ ST = {"vendeur": manche_nb(112, 74, 10, (37, 37, 33), 5, 30, 9, raye(108, 158)),
 def main_nb_juste(nom, mir, ah):
     """jamais une main à l'envers : bras baissé, main sur la hanche ou ramenée devant soi → on voit le dos de la main ; bras tendu vers l'extérieur ou levé → la paume
     main droite (bras à gauche de l'image) : paume sans miroir, poing en miroir ; main gauche : l'inverse"""
+    if nom == "doigt" and 50 < ah % 360 < 130: return "dos", not mir      # le bras part d'en bas : la main reste détendue, l'index sort en montant
     if nom not in ("paume", "poing"): return nom, mir
     droite = (nom == "paume") != bool(mir); v = (ah if droite else 180 - ah) % 360
     if 135 < v < 325: return nom, mir

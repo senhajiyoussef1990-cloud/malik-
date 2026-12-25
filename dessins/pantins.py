@@ -34,11 +34,17 @@ def image_corps(q, nom): return nu(q) if nom == "debout" else corps_dessine(q, n
 def main_juste(q, a, n):
     """choisit le dessin de main qui convient à la direction (jamais une main à l'envers) ; a : angle de la main, bras à droite de l'image"""
     v = a % 360
-    if n in ("r_doigt", "r_paume") and 100 < v < 258: n = "r_repos"
+    if n in ("r_doigt", "r_paume") and 45 < v < 258: n = "r_repos"         # tant que le bras est en bas ou devant la poitrine : une seule main, détendue, vue de dos
     if n == "r_repos": return (n, True)
     if n == "m_ouverte" and 60 < v < 170: return ("m_dos", True)
-    if n == "m_doigt": return ("m_montre" if 100 < v < 262 else "m_doigt",)
+    if n == "m_doigt": return ("m_montre" if 45 < v < 262 else "m_doigt",)
     return (n,)
+def main_juste_g(a, b):
+    """la même règle pour le bras à gauche de l'image ; b : (main, miroir)"""
+    v = (180 - a) % 360; n = b[0]
+    if n == "r_paume" and 45 < v < 258: return ("r_repos",)
+    if n == "m_ouverte" and 60 < v < 170: return ("m_dos",)
+    return b
 def pantin(im, m, z, q, corps, x, y, k, t, L, R, bouche="base", yeux="base", corp=0., tet=0., org=0., ord_=0., sens=1, hausse=0., devant=None):
     """L, R = (angles, main[, miroir][, "derriere"]) ; main None : la main est cachée (poche, dans le dos). devant(im, G) : objet posé par-dessus le corps"""
     K = CORPS[q][corps]; X, Y = m(x, y); px, py = K["pied"]; k = k * K.get("k", 1.) * z; G = place(X, Y, k, (px, py))
@@ -46,6 +52,7 @@ def pantin(im, m, z, q, corps, x, y, k, t, L, R, bouche="base", yeux="base", cor
     G = G @ rot((px, py), corp); c0, c1 = COU[q], K["cou"]; T_ = G @ TR(c1[0] - c0[0], c1[1] - c0[1]) @ rot(c0, tet + K.get("r", 0.)); sl, sr = ((a, b - hausse) for a, b in K["ep"]); st = BR if q == "renard" else CR
     der = [("derriere" in b[2:]) for b in (L, R)]; L, R = (tuple(v for v in b if v != "derriere") for b in (L, R))
     if R[1] and len(R) == 2: R = (R[0], *main_juste(q, R[0][4], R[1]))
+    if L[1]: L = (L[0], *main_juste_g(L[0][4], L[1:]))
     if sens < 0: L, R = ((b[0], {"m_tel": "m_tel_inv"}.get(b[1], b[1]), *b[2:]) for b in (L, R))
     h = tete_nette(q, bouche, yeux); C = image_corps(q, corps)
     def bras(S, c, ph, avant=False, manche=True, seul=False): bras_(im, G, st, S, c[0], c[1], *(c[2:3]), ph=ph, t=t, avant=avant, manche=manche, seul=seul or not c[1])
