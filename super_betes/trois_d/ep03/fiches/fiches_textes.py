@@ -16,10 +16,10 @@ FICHES = dict(
  mimi=[(23.9, 26.4, 1392, 90, 'fiche', 'Mimi', 'Archegozetes longisetosus', [('TAILLE', '1 mm environ'), ('MANGE', 'champignons, algues'), ('PATTES', '8')]),
        (45.6, 49.0, 1390, 90, 'info', S, 'Dans son espèce, les femelles font des petits sans mâle.'),
        (75.6, 80.2, 1370, 90, 'fenetre', 'LE MATCH', 'Force comparée à leur poids', 'schema:duel')],
- roger=[(18.7, 21.3, 1392, 90, 'fiche', 'Roger', 'Onthophagus taurus', [('TAILLE', '8 à 10 mm environ'), ('VIT', 'dans les prés'), ('MANGE', 'des bouses')]),
+ roger=[(18.75, 20.95, 1408, 90, 'fiche', 'Roger', 'Onthophagus taurus', [('TAILLE', '8 à 10 mm environ'), ('VIT', 'dans les prés'), ('MANGE', 'des bouses')]),
         (35.5, 38.8, 1370, 90, 'fenetre', 'SOUS LA BOUSE', 'La maison de Roger, en coupe', 'schema:tunnel'),
         (63.0, 66.0, 1390, 90, 'info', S, 'Certains mâles n’ont pas de cornes : ils se faufilent sans se battre.'),
-        (82.3, 85.8, 1370, 90, 'fenetre', 'À NOTRE ÉCHELLE', 'Ce que tu tirerais', 'schema:autobus')],
+        (82.3, 85.8, 14, 14, 'fenetre', 'À NOTRE ÉCHELLE', 'Ce que tu tirerais', 'schema:autobus')],
  rocky=[(17.7, 19.9, 1392, 90, 'fiche', 'Rocky', 'Odontodactylus scyllarus', [('TAILLE', 'jusqu’à 18 cm'), ('VIT', 'dans un terrier'), ('MANGE', 'crabes, escargots')]),
         (77.2, 82.0, 1370, 90, 'fenetre', 'LE DEUXIÈME CHOC', 'La bulle s’écrase sur elle-même', 'schema:bulle'),
         (109.9, 113.0, 1390, 90, 'info', S, 'Ses yeux ont 12 sortes de capteurs de couleur. Les nôtres : 3.')])

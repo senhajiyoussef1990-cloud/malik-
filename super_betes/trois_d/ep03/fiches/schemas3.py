@@ -61,7 +61,7 @@ def tunnel(t):   # coupe : la bouse, le tunnel qui descend, les boules de ponte 
     if q > .02: ell(d, 398, 248, 28 * q, 20 * q, (120, 92, 50)); ell(d, 392, 244, 9 * q, 5 * q, (244, 236, 206))
     mot(d, 28, 44, 'LA BOUSE', 19, (60, 40, 24), 'lm')
     if k > 1.5: mot(d, 196, 182, 'LE TUNNEL', 19, B, 'rm')
-    if q > .5: mot(d, 398, 200, 'L’ŒUF, AVEC SON REPAS', 17, O)
+    if q > .5: mot(d, 384, 200, 'L’ŒUF, AVEC SON REPAS', 17, O)
     return m
 def autobus(t):
     m, d = toile((34, 44, 58)); rect(d, 0, 262, 520, 300, (58, 60, 64), 0)
