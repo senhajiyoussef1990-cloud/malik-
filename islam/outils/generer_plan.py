@@ -57,6 +57,8 @@ def dater(episodes):
         if e["module"] != MODULE_JEUNE:
             e["date"], e["heure"] = jour, "18 h"; jour += timedelta(1)
 
+def ecrit(e): return (RACINE / "episodes" / f"ep{e['n']:02d}.md").exists()
+
 def fr(d): return f"{JOURS[d.weekday()]} {d.day} {MOIS[d.month-1]} {d.year}"
 
 def main():
@@ -69,7 +71,8 @@ def main():
          "Le module 5 (jeûne) sort en plus, à 12 h, pour être prêt avant رَمَضَان "
          f"(prévu vers le {fr(RAMADAN)}) et avant la fête (vers le 9 ou 10 mars 2027). "
          "Ces deux dates dépendent de l'observation de la lune.", "",
-         "Statut de tous les épisodes : **à écrire, puis à faire relire** par une personne formée au droit malikite.", "",
+         f"Textes écrits : {sum(map(ecrit, eps))} sur 120, dans le dossier `episodes/`. "
+         "Chaque texte est à faire relire par une personne formée au droit malikite avant publication.", "",
          "| Module | Thème | Épisodes |", "|---|---|---|"]
     for m in modules:
         x = [e["n"] for e in eps if e["module"] == m["num"]]
@@ -95,7 +98,7 @@ def main():
         w = csv.writer(f, delimiter=";"); w.writerow(["Date", "Heure", "Épisode", "Module", "Type", "Titre", "Statut"])
         for e in sorted(eps, key=lambda e: (e["date"], int(e["heure"][:2]))):
             w.writerow([e["date"].strftime("%d/%m/%Y"), e["heure"], e["n"], modules[e["module"]-1]["nom"],
-                        e["type"], e["titre"], "À écrire"])
+                        e["type"], e["titre"], "Écrit, à relire" if ecrit(e) else "À écrire"])
     print(nb, len(vus), "mots ; fin", max(e["date"] for e in eps))
 
 if __name__ == "__main__": main()

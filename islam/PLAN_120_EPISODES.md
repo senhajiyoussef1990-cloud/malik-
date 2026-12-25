@@ -4,7 +4,7 @@ Islam sunnite, école malikite. 71 leçons de théorie, 42 de pratique, 7 révis
 
 Un épisode par jour à 18 h, du lundi 4 janvier 2027 au vendredi 23 avril 2027. Le module 5 (jeûne) sort en plus, à 12 h, pour être prêt avant رَمَضَان (prévu vers le lundi 8 février 2027) et avant la fête (vers le 9 ou 10 mars 2027). Ces deux dates dépendent de l'observation de la lune.
 
-Statut de tous les épisodes : **à écrire, puis à faire relire** par une personne formée au droit malikite.
+Textes écrits : 5 sur 120, dans le dossier `episodes/`. Chaque texte est à faire relire par une personne formée au droit malikite avant publication.
 
 | Module | Thème | Épisodes |
 |---|---|---|

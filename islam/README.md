@@ -5,6 +5,7 @@ Une page tenue comme une classe : un professeur, des élèves, une leçon par jo
 - [`PLAN_120_EPISODES.md`](PLAN_120_EPISODES.md) : le programme complet, leçon par leçon
 - [`LEXIQUE.md`](LEXIQUE.md) : tous les mots arabes du parcours
 - [`calendrier.csv`](calendrier.csv) : les dates de publication (s'ouvre dans Excel)
+- [`episodes/`](episodes/) : les textes écrits, avec leurs sources. Contrôle : `python3 outils/verifier_textes.py`
 - `programme.txt` : la source. On modifie ce fichier, puis on lance `python3 outils/generer_plan.py`, qui vérifie tout et réécrit les trois autres. La date de départ est en haut du script.
 
 ## La page
@@ -17,7 +18,7 @@ Une page tenue comme une classe : un professeur, des élèves, une leçon par jo
 **Publication épinglée :** le sommaire des dix modules et le lien vers l'épisode 1.
 **Rangement :** une playlist par module.
 
-## Une leçon (60 à 90 secondes, vertical)
+## Une leçon (environ 90 secondes, vertical)
 
 1. **Salut et rappel** (5 s) : le numéro de la leçon et ce qu'on a vu hier.
 2. **La question du jour** (5 s).
