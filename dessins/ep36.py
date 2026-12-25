@@ -125,7 +125,7 @@ def p_fleuve(t):
     passeur(im, m, z, t, c, [(c, "bas"), (so, "haut")], [(c, "hanche"), (tr - .1, "ouvre")], g=21); pop(im, X.piece(150), t, mot(q, "sou") - .1, 560, 640, TOUR(t, 6)); return im
 def p_panneau(t):
     """« il plante un panneau : traversée offerte… dès trois fromages achetés. »"""
-    c = C["panneau"]; q = "s04a"; pl = mot(q, "panneau") - .05; f = mot(q, "trois") - .1; s = ss(seg(t, pl + .1, pl + .7)); im, m, z = FLEUVE(1.04 + .5 * s, 550 + 210 * s, 950 + 180 * s, t, c, C["approchez"] - c); plante(im, m, z, t, pl, 3, 830, 1640, .82)
+    c = C["panneau"]; q = "s04a"; pl = mot(q, "panneau") - .05; f = mot(q, "trois") - .1; s = ss(seg(t, pl - .45, pl + .25)); im, m, z = FLEUVE(1.46 + .08 * s, 430 + 330 * s, 850 + 280 * s, t, c, C["approchez"] - c); plante(im, m, z, t, pl, 3, 830, 1640, .82)
     passeur(im, m, z, t, c, [(c, "bas"), (pl + .2, "hanche")], [(c, "ouvre"), (pl - .4, "haut"), (pl + .2, "hanche"), (f, "haut")], g=22)
     if t > f: pop(im, objet_nb("nb_fromage", 230), t, f, 300, 420, -6 + TOUR(t, 3)); pop(im, HB.texte("× 3", 190, (250, 250, 250), 14), t, f + .1, 560, 420, -3)
     return im
