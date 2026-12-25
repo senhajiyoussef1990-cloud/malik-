@@ -2,11 +2,11 @@
 import json, os
 from scenes import ICI, REF, STYLE, SALON, RENARD, MOUTON, COU, R
 from grok39 import NB, NECK, PIEDS, FOX, BR
-Z = ICI + "/zones/sA_renard_plan.png"; MOU = R[1]
+Z = ICI + "/zones/renard_buste.png"; MOU = R[1]
 G = lambda *n: [BR + f"nb_{x}.png" for x in n]
 FOXC = "orange fox face with cream muzzle, clever eyes, chocolate brown pinstripe three-piece suit, white shirt, orange tie, white pocket square, gold watch chain, bare wrists"
 def duo(t): return (R, f"Scene of an animated film in {SALON}. " + t.format(R=RENARD, M=MOUTON) + COU + PIEDS + STYLE)
-def gros(t): return ([MOU], f"Scene of an animated film in {SALON}. Medium close-up, the sheep fills the frame from the cap to the waist: {MOUTON.replace('image 2', 'the reference image')} " + t + " He has a clearly visible real slim neck rising out of his shirt collar, the head is naturally attached to the shoulders. Hands have a normal shape with five fingers. Warm lamp light." + STYLE)
+def gros(t): return ([MOU], f"Scene of an animated film in {SALON}. Medium close-up, the sheep fills the frame from the cap to the waist: {MOUTON.replace('image 2', 'the reference image')} " + t + " He has a clearly visible real slim neck rising out of his shirt collar, the head is naturally attached to the shoulders. He has exactly two arms and two hands, with five fingers. Warm lamp light." + STYLE)
 def nb(refs, t, pieds=True): return (G(*refs), t + NECK + (PIEDS if pieds else "") + NB)
 COMMUN = {"gs_ren2": ([FOX, Z], f"Medium close-up of an animated film. The fox of image 1 stands beside the window with the dark red curtain, in the same room and with the same lighting as in image 2: {FOXC}. He holds a small white tea cup in one hand at chest height, the other hand in his trouser pocket. His head and eyes are turned toward the LEFT side of the picture, he looks at someone standing on the left, mouth closed in a clever half-smile." + NECK + STYLE),
  "gs_duo4": duo("The two characters sit side by side on a big dark red velvet sofa, seen from the front. On the left, {M} sits on the edge of the sofa, worried, hands on his knees, mouth closed, looking at the fox. On the right, {R} sits comfortably, one arm on the back of the sofa, mouth closed in a kind clever half-smile, looking at the sheep. All feet are flat on the rug."),
