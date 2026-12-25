@@ -1,0 +1,24 @@
+# Bande-son documentaire de Mimi : voix de l'épisode, sous-bois, vent, goutte. Aucun bruit de pas. python son_mimi.py sortie.wav
+import subprocess, sys, os, numpy as np, wave
+from scipy.signal import butter, sosfilt
+from plan_mimi_n import *
+B_ = os.environ.get('SUPER_BETES', '/home/user/malik-/super_betes') + '/'; SO = B_ + 'anim/sons/'; VX = f'{B_}{DOSSIER}/voix/'; sr = 48000; N = int(FIN * sr); g = np.random.default_rng(5)
+def charge(f, extra='anull'): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-af', f'{extra},aresample=48000,aformat=channel_layouts=stereo', '-f', 'f32le', '-ac', '2', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
+fond, voix, mus = (np.zeros((N, 2), np.float32) for _ in range(3))
+def filtre(x, a, b): return sosfilt(butter(2, [a, b], 'band', fs=sr, output='sos'), x, axis=0)
+def met(x, t, v, b=None):
+    b = fond if b is None else b; i = int(t * sr); n = min(len(x), N - i)
+    if i >= 0 and n > 0: b[i:i + n] += (x[:n] * v).astype(np.float32)
+def boucle(x, a, b, v, fo=.5): n = int((b - a) * sr); y = np.tile(x, (n // len(x) + 1, 1))[:n].copy(); k = min(int(fo * sr), n // 2); r = np.linspace(0, 1, k)[:, None]; y[:k] *= r; y[-k:] *= r[::-1]; met(y, a, v)
+for k, t in V: met(charge(VX + k + '.mp3'), t, 1.5, voix)
+rms = lambda x: np.sqrt((x ** 2).mean()) + 1e-9
+for f, v, e in (('foret_jour', .013, 'highpass=f=120'), ('mousse', .008, 'highpass=f=80')): y = charge(SO + f + '.wav', e); boucle(y, 0, FIN, v / rms(y), 1.)
+def souffle(a, b, v):   # rafale : bruit large dont la force et la hauteur ondulent, sans sifflement
+    n = int((b - a) * sr); t = np.arange(n) / sr; e = .62 + .25 * np.sin(3.1 * t) * np.sin(1.7 * t + 1) + .13 * np.sin(.9 * t + 2); x = np.stack([filtre(g.normal(size=n), 90, 420) + .45 * e * filtre(g.normal(size=n), 420, 1500) for _ in range(2)], 1); k = int(.45 * sr); w = np.ones(n); w[:k] = np.linspace(0, 1, k); w[-k:] = np.linspace(1, 0, k); met(x / rms(x) * (e * w)[:, None], a, v)
+souffle(0, 4.0, .052); souffle(70.7, 77.4, .026); souffle(107.0, 118.6, .055)
+y = charge(SO + 'plouf.wav', 'lowpass=f=1800'); met(y[:int(.8 * sr)], 102.5, .05 / rms(y))
+env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
+for nom, a, b, v in MUSIQUES: y = charge(f'{B_}musique_libre/{nom}.mp3')[:int((b - a) * sr)].copy(); k = int(1.2 * sr); y[:k] *= np.linspace(0, 1, k)[:, None]; y[-k:] *= np.linspace(1, 0, k)[:, None]; met(y / rms(y) * .022, a, 1., mus); print(nom, 'rms fichier %.3f' % rms(y))
+import action; ACT = action.melange(ACTION, mus, env, charge)
+x = voix + fond * (1 - .30 * env) + ACT; f_ = np.ones(N); k = int(1.2 * sr); f_[-k:] = np.linspace(1, 0, k); x = x * f_[:, None]; r = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print('voix %.1f | ambiance %.1f | musique %.1f dB' % tuple(r(z[int(4 * sr):int(60 * sr)]) for z in (voix, fond, mus)))
+w = wave.open(f'mix_{os.getpid()}.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x / max(1, np.abs(x).max()) * 32000).astype(np.int16).tobytes()); w.close(); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'mix_{os.getpid()}.wav', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', sys.argv[1]], check=True)
