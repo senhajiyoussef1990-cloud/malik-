@@ -11,7 +11,7 @@ def ecrit(t):
     t = re.sub(r"ة[\u064b-\u0652]*$", "هْ", t.strip(" ،"))
     return {"أَشْهَدُ": "أَشْهَدُو"}.get(t, t)          # sinon la voix s'arrête à « ach-had »
 def reglage(t):
-    voix = "ar-YE-SalehNeural" if "الل" in re.sub(r"[\u064b-\u0670]", "", t) or "لله" in re.sub(r"[\u064b-\u0670]", "", t) else "ar-SA-HamedNeural"      # Hamed dit « allèh »
+    voix = "ar-YE-SalehNeural" if "الل" in re.sub(r"[\u064b-\u0670]", "", t) else "ar-SA-HamedNeural"      # Hamed dit « allèh »
     return voix, f"-{LENT_MOT if len(t.split()) < 3 else LENT_PHRASE}%", ecrit(t)
 def fichier(t): return DOSSIER / (hashlib.md5("|".join(reglage(t.strip(" ،"))).encode()).hexdigest()[:12] + ".mp3")
 def textes():
@@ -28,4 +28,10 @@ async def tout():
             except Exception as x: print("nouvel essai", x); await asyncio.sleep(3)
         else: raise SystemExit(f"voix arabe impossible : {t}")
     print(len(T), "textes arabes")
-if __name__ == "__main__": asyncio.run(tout())
+def ecouter():
+    """les sons entendus, à comparer avec la phonétique de l'écran"""
+    from liaisons import Oreille, vers16
+    O = Oreille(); P = {k.strip(" ،"): v for k, v in json.loads((DOSSIER.parent / "phonetique.json").read_text()).items()}
+    for t in sorted(textes(), key=len): x = vers16(fichier(t)); print("ENTENDU", f"{len(x) / 16000:.1f} s", t, "|", P.get(t, "?"), "|", O.transcrire(x))
+if __name__ == "__main__":
+    import sys; ecouter() if "--ecouter" in sys.argv else asyncio.run(tout())

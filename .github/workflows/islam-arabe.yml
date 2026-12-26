@@ -17,3 +17,7 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A islam/cours/arabe; git diff --cached --quiet && exit 0
           git commit -qm "Mots arabes dits lentement"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q transformers numpy; python islam/outils/arabe.py --ecouter
