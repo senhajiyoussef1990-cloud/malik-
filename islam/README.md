@@ -36,6 +36,8 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 
 1. Écrire `cours/leconNN/lecon.py`, puis `python3 outils/preparer_cours.py leconNN`.
 2. `python3 outils/verifier_sources.py leconNN …` : zéro écart exigé.
+   `outils/verifier_langue.py` (lancé par GitHub à chaque changement) : orthographe, grammaire, typographie, en français et en arabe, de tout ce qui est dit ou affiché. Zéro faute exigée. Une fausse alerte s'accepte, après examen, dans `cours/langue_acceptee.json`.
+   `outils/liaisons.py` : toutes les liaisons obligatoires s'entendent, et les facultatives quand la voix y arrive. `voix_naturelle.py` refait une phrase tant qu'il en manque.
 3. Pousser sur la branche : GitHub fabrique la voix provisoire dans `cours/leconNN/voix`.
 4. `python3 outils/monter_cours.py leconNN cours/leconNN/voix sortie/Lecon.mp4`.
 

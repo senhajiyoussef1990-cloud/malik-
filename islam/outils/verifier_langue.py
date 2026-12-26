@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Aucune faute, ni en français ni en arabe : orthographe, grammaire et typographie de tout ce qui est dit ou affiché.
 Usage : python verifier_langue.py [lecon01 …]   (pip install language-tool-python ; Java)   Code 1 s'il reste un point non accepté dans cours/langue_acceptee.json"""
-import json, re, sys
+import bisect, json, re, sys
 from pathlib import Path
 C = Path(__file__).resolve().parents[1] / "cours"; AR = "[\u0600-\u06ff]"; MOT = r"[\u0621-\u0652\u0670\u0671]+"
 SANS = {"UPPERCASE_SENTENCE_START", "POINT", "POINTS_2", "ESPACE_APRES_POINT"}      # titres et citations abrégées ne sont pas des phrases
@@ -40,15 +40,17 @@ def main():
     for d in [C / x for x in sys.argv[1:]] or sorted(C.glob("lecon*/")):
         l = d.name; S = json.loads((d / "segments.json").read_text()); T = [(s["id"], s["texte"]) for s in S]
         T += [(f"écran {k}", x.replace("<br>", " ")) for t in json.loads((d / "tableaux.json").read_text())["tableaux"] for k, x in textes(t)]
+        F, A = [], []
         for ou, x in dict.fromkeys(T):
-            n += 1; typo(l, ou, x); arabe(l, ou, x)
-            f = re.sub(f"{AR}[{AR[1:-1]}\\s،]*{AR}", "Malik", x)
-            if re.search("[a-zà-ü]{3}", f):
-                for m in fr.check(f):
-                    if (getattr(m, "rule_id", None) or m.ruleId) not in SANS: dire(l, ou, f"{getattr(m, 'rule_id', None) or m.ruleId} : {m.message}", f"{f[m.offset:m.offset + (getattr(m, 'error_length', None) or m.errorLength)]!r} dans {f}")
-            for a in re.findall(f"{AR}[{AR[1:-1]}\\s،]*{AR}", "" if "ٱ" in x else x):
-                nu = re.sub("[\u064b-\u0652\u0670]", "", a)
-                for m in ar.check(nu): dire(l, ou, f"AR {getattr(m, 'rule_id', None) or m.ruleId} : {m.message}", nu)
+            n += 1; typo(l, ou, x); arabe(l, ou, x); f = re.sub(f"{AR}(?:[{AR[1:-1]}\\s،]*{AR})?", "Malik", x)
+            if re.search("[a-zà-ü]{3}", f): F.append((ou, f))
+            A += [(ou, re.sub("[\u064b-\u0652\u0670]", "", a)) for a in re.findall(f"{AR}[{AR[1:-1]}\\s،]*{AR}", "" if "ٱ" in x else x)]
+        for outil, L, m0 in ((fr, F, ""), (ar, A, "AR ")):       # un seul envoi par leçon et par langue
+            deb = []; pos = 0
+            for _, x in L: deb.append(pos); pos += len(x) + 2
+            for m in outil.check("\n\n".join(x for _, x in L)):
+                regle = getattr(m, "rule_id", None) or m.ruleId; long = getattr(m, "error_length", None) or m.errorLength; k = bisect.bisect_right(deb, m.offset) - 1; ou, x = L[k]; o = m.offset - deb[k]
+                if regle not in SANS: dire(l, ou, f"{m0}{regle} : {m.message}", f"{x[o:o + long]!r} dans {x}")
     for p in pb: print("FAUTE ?", *p, sep=" | ")
     print("BILAN", n, "textes contrôlés,", len(pb), "à voir"); raise SystemExit(bool(pb))
 if __name__ == "__main__": main()
