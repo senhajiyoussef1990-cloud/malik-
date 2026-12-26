@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Voix d'une leçon : français par Qwen3-TTS (libre, licence Apache 2.0) sur le timbre d'un vrai lecteur, arabe par la voix arabe,
-اللَّه par une vraie voix humaine. Une phrase coupée par un mot arabe est dite d'un seul souffle, puis le mot est remplacé.
+اللَّه par la voix choisie par le propriétaire (cours/sons/allah.flac). Une phrase coupée par un mot arabe est dite d'un seul souffle, puis le mot est remplacé.
 Usage : python voix_naturelle.py segments.json sortie/ --ref fichier.wav [--tableaux 0,1,5] [--part 0/4]   puis   --reunir"""
 import argparse, asyncio, difflib, json, re, subprocess, unicodedata
 from pathlib import Path
@@ -70,10 +70,11 @@ def main():
         torch.manual_seed(graine); w, hz = M.generate_voice_clone(text=texte, language="French", ref_audio=ref, x_vector_only_mode=True, max_new_tokens=int(12.5 * (len(texte) / 9 + 5)))
         assert hz == HZ; return niveau(np.asarray(w[0], np.float32))
     async def edge(t):
+        voix = "ar-YE-SalehNeural" if "الل" in re.sub(r"[\u064b-\u0670]", "", t) else "ar-SA-HamedNeural"      # Hamed dit « allèh » : le nom de Dieu demande un « â » grave
         for _ in range(5):
             try:
                 b = b""
-                async for m in edge_tts.Communicate(t, "ar-SA-HamedNeural", rate="-6%").stream():
+                async for m in edge_tts.Communicate(t, voix, rate="-6%").stream():
                     if m["type"] == "audio": b += m["data"]
                 if b: return lire(b)
             except Exception as e: print("nouvel essai", e); await asyncio.sleep(3)

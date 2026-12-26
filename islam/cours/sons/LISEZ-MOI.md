@@ -1,1 +1,1 @@
-`allah.flac` : le mot اللَّه dit par une vraie personne, choisi par le propriétaire de la chaîne. Extrait du début de « Ar-eg-الله أكبر.oga », par Assem Khidhr, Wikimedia Commons, licence CC BY-SA 4.0. **À citer dans la description de chaque vidéo.**
+`allah.flac` : le mot اللَّه, voix `ar-YE-SalehNeural`, tiré de « اللَّهُ، رَبُّنَا » (dit seul, le « a » est trop clair). Choisi par le propriétaire de la chaîne. « â » grave mesuré à environ 1 160 Hz, contre 1 150 à 1 250 chez Saad Al-Ghamidi ; à contrôler avec `outils/mesurer_allah.py`.

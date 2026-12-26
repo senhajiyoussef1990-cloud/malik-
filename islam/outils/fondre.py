@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Une seule voix pour les deux langues. 1) `python fondre.py convertir segs_voix/ sortie/ ref.wav [mots…]` : l'arabe garde sa prononciation
-et prend le timbre du professeur (Chatterbox VC, licence MIT). 2) `fondre()` recolle avec des pauses, un volume et une pièce communs."""
-import json, re, subprocess, sys
+"""Adoucit le passage entre le français et l'arabe : pauses, début et fin des mots, et même ambiance de pièce pour toutes les voix."""
+import json, re, subprocess
 from pathlib import Path
 import numpy as np
 HZ = 24000; AR = re.compile("[\u0600-\u06ff]")
@@ -27,24 +26,24 @@ def morceaux(s, x):
     for k, (a, m) in enumerate(g):
         f, suite = r[k] if k + 1 < len(g) else (len(x), len(x)); out.append((a, d, f, m)); d = suite
     return out
-if __name__ == "__main__" and sys.argv[1] == "convertir":
-    import torch
-    from chatterbox.vc import ChatterboxVC
-    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    from faster_whisper import WhisperModel
-    from huggingface_hub import hf_hub_download
-    charge = torch.load; torch.load = lambda *a, **k: charge(*a, **{**k, "map_location": "cpu"})
-    V, out = Path(sys.argv[2]), Path(sys.argv[3]); out.mkdir(parents=True, exist_ok=True); ref = hf_hub_download("kyutai/tts-voices", sys.argv[4]); W = WhisperModel("small", compute_type="int8"); M = ChatterboxVC.from_pretrained("cpu"); E = {}
-    def conv(nom, x):
-        p = np.concatenate([np.zeros(6000), x, np.zeros(6000)]); ecrire("/tmp/e.wav", p); torch.manual_seed(7); y = M.generate("/tmp/e.wav", target_voice_path=ref).numpy().reshape(-1); ecrire(out / f"{nom}.flac", y)
-        E[nom] = " ".join(s.text for s in W.transcribe(str(out / f"{nom}.flac"), language="ar")[0]); print(nom, round(len(x) / HZ, 2), round(len(y) / HZ, 2), E[nom], flush=True)
-    for s in json.loads((V / "voix.json").read_text()):
-        if AR.search(s["texte"]):
-            x = lire(V / f"{s['id']}.flac")
-            for k, (a, d, f, _) in enumerate(morceaux(s, x)):
-                if a: conv(f"{s['id']}-{k}", x[d:f])
-    for f in map(Path, sys.argv[5:]): conv("mot-" + f.stem, lire(f))
-    T = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    for n, t in (("ar1", "الله"), ("ar2", "الحَمْدُ لِلَّهِ. اللَّهُ. اللَّهُ أَكْبَر."), ("ar3", "هُوَ اللَّه.")):
-        torch.manual_seed(5); y = T.generate(t, language_id="ar", audio_prompt_path=ref, exaggeration=.4, cfg_weight=.4).numpy().reshape(-1); ecrire(out / f"mot-{n}.flac", y); E["mot-" + n] = " ".join(s.text for s in W.transcribe(str(out / f"mot-{n}.flac"), language="ar")[0]); print(n, round(len(y) / HZ, 2), E["mot-" + n], flush=True)
-    (out / "entendu.json").write_text(json.dumps(E, ensure_ascii=False, indent=1))
+
+def bord(x, d, f):
+    x = x.copy(); n, m = min(int(d * HZ), len(x) // 3), min(int(f * HZ), len(x) // 3); x[:n] *= np.linspace(0, 1, n); x[-m:] *= np.linspace(1, 0, m) ** 1.5; return x
+def piece(x):
+    """légère résonance d'une petite pièce, la même pour toutes les voix"""
+    g = np.random.default_rng(1); t = np.arange(int(.28 * HZ)) / HZ; ir = np.convolve(g.standard_normal(len(t)) * np.exp(-t / .05), np.ones(5) / 5, "same"); ir /= np.linalg.norm(ir)
+    n = len(x) + len(ir); w = np.fft.irfft(np.fft.rfft(x, 2 * n) * np.fft.rfft(ir, 2 * n), 2 * n)[:n]; z = np.zeros(n); z[:len(x)] = x; return z + .13 * w
+def fondre(voix, sortie):
+    """voix/ (voix.json + sons) -> sortie/ ; les moments des mots sont recalés"""
+    sortie.mkdir(parents=True, exist_ok=True); S = json.loads((voix / "voix.json").read_text())
+    for s in S:
+        x = lire(voix / f"{s['id']}.flac")
+        if any(AR.search(m["mot"]) for m in s["mots"]):
+            y, mots, t = [], [], 0.0; g = morceaux(s, x)
+            for k, (a, d, f, m) in enumerate(g):
+                z = bord(x[d:f], .012, .05 if a else .03); y.append(z); mots += [dict(v, t=round(max(0, v["t"] - d / HZ) + t, 3)) for v in m]; t += len(z) / HZ
+                if k + 1 < len(g):
+                    long = g[k + 1][1] - f > .15 * HZ; b = (.24 if len(g) > k + 2 and a and not g[k + 1][3][0]["mot"][0].isupper() else .42) if long else .13; y.append(np.zeros(int(b * HZ))); t += int(b * HZ) / HZ
+            x = np.concatenate(y); s["mots"] = mots; s["duree"] = round(len(x) / HZ, 3)
+        ecrire(sortie / f"{s['id']}.flac", piece(x))
+    (sortie / "voix.json").write_text(json.dumps(S, ensure_ascii=False)); return sortie
