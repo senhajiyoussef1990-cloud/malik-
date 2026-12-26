@@ -1,6 +1,6 @@
 """Anime un dessin de départ, ici même, sans service extérieur (Wan 2.2 5B + adaptateurs LongLive-Plug, licences Apache 2.0, sur processeur).
 usage : /root/venvs/img/bin/python anime.py textes|bouge|decode <liste.json> <dossier> [noms…]
-liste : [{"nom", "image", "prompt", "n" (4k+1 images à 24 i/s), "l", "h" (multiples de 32), "graine"}]
+liste : [{"nom", "image", "prompt", "n" (4k+1 images à 24 i/s), "l", "h" (multiples de 32), "graine", "gris": noir et blanc strict}]
 Trois étapes séparées pour tenir dans 15 Go ; tout ce qui est déjà calculé est gardé."""
 import sys, os, json, time, gc, hashlib, numpy as np, torch, cv2
 M = "/root/modeles/wanturbo"; T = torch.bfloat16; PAS = [1000 * 5 * s / (1 + 4 * s) for s in (1, .75, .5, .25)]
@@ -39,8 +39,8 @@ def vae():
     v = AutoencoderKLWan.from_pretrained(f"{M}/vae", torch_dtype=T).eval(); c = v.config
     return v, torch.tensor(c.latents_mean).view(1, -1, 1, 1, 1), torch.tensor(c.latents_std).view(1, -1, 1, 1, 1)
 
-def cadre(chemin, l, h):
-    a = cv2.imread(chemin); k = max(l / a.shape[1], h / a.shape[0]); a = cv2.resize(a, (max(l, round(a.shape[1] * k)), max(h, round(a.shape[0] * k))), interpolation=cv2.INTER_AREA if k < 1 else cv2.INTER_CUBIC)
+def cadre(chemin, l, h, gris=False):
+    a = cv2.imread(chemin); a = cv2.cvtColor(cv2.cvtColor(a, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR) if gris else a; k = max(l / a.shape[1], h / a.shape[0]); a = cv2.resize(a, (max(l, round(a.shape[1] * k)), max(h, round(a.shape[0] * k))), interpolation=cv2.INTER_AREA if k < 1 else cv2.INTER_CUBIC)
     y, x = (a.shape[0] - h) // 2, (a.shape[1] - l) // 2; return a[y:y + h, x:x + l]
 
 def modele():
@@ -65,7 +65,7 @@ def bouge(L, D):
     if not A: return
     v, m, s = vae(); Z = {}
     for x in A:
-        a = torch.from_numpy(cadre(x["image"], x["l"], x["h"])[..., ::-1].copy()).float() / 127.5 - 1
+        a = torch.from_numpy(cadre(x["image"], x["l"], x["h"], x.get("gris"))[..., ::-1].copy()).float() / 127.5 - 1
         Z[x["nom"]] = (v.encode(a.permute(2, 0, 1)[None, :, None].to(T)).latent_dist.mode().float() - m) / s
     del v; gc.collect(); tr = modele()
     for x in A:
