@@ -125,7 +125,7 @@ dict(p=5, h="La parole d'après", e=[
  ("Pour celui qui fait bien ses ablutions et dit ces paroles, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »", .9)]),
 dict(p=5, h="Une demande à Dieu", e=[
  dict(t="mot", q=1, a="اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ<br>وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ", f="« fais que je sois du nombre des repentants et des purifiés »")],
- s=C4 % "27-28", d=[
+ s=C4 % "27-28" + ". Lecture : Hamad Al-Duraihim", d=[
  ("Des savants recommandent aussi cette demande.", .5),
  ("اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.", .9),
  ("Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. »", .6),

@@ -90,7 +90,7 @@ dict(p=4, h="Les compagnons du Prophète", e=[
 
 dict(p=5, h="Avant de manger ou de boire", e=[
  dict(t="mot", q=1, a="بِسْمِ اللَّهِ", f="« au nom de Dieu »"), dict(t="rep", q=2)],
- s="رِسَالَة, chapitre 42, p. 129. " + B, d=[
+ s="رِسَالَة, chapitre 42, p. 129. " + B + ". Lecture : Hamad Al-Duraihim", d=[
  ("Cinquième partie : la pratique. La foi se dit avec la langue. Voici donc trois formules de tous les jours.", .5),
  ("Avant de manger ou de boire, dit le livre, tu dois prononcer ces mots : بِسْمِ اللَّهِ. « Au nom de Dieu. »", .8),
  ("À toi. Répète : بِسْمِ اللَّهِ.", 3.5), ("Encore une fois : بِسْمِ اللَّهِ.", 3.5),
@@ -105,7 +105,7 @@ dict(p=5, h="Quand quelqu'un éternue", e=[
  dict(t="lig", q=0, a="الحَمْدُ لِلَّهِ", f="« Louange à Dieu »", s="Dit par celui qui éternue"),
  dict(t="lig", q=1, a="يَرْحَمُكَ اللَّهُ", f="« Dieu te fasse miséricorde ! »", s="Répondu par celui qui l'entend"),
  dict(t="rep", q=2)],
- s="رِسَالَة, chapitre 45, p. 135. " + B, d=[
+ s="رِسَالَة, chapitre 45, p. 135. " + B + ". Lecture : Hamad Al-Duraihim", d=[
  ("Ces mots servent aussi quand on éternue. Celui qui éternue dit : الحَمْدُ لِلَّهِ.", .8),
  ("Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! »", .8),
  ("À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ.", 3.5), ("Encore une fois : يَرْحَمُكَ اللَّهُ.", 3.5)]),

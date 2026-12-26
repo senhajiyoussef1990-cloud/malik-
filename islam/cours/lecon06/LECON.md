@@ -123,7 +123,7 @@ Cinquième partie. Que dit-on après ? Tu connais déjà ces mots : c'est الش
 
 Des savants recommandent aussi cette demande. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ. Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. » Tu reconnais التَّوْبَة, le mot de la leçon quatre. L'eau lave le corps, et le repentir lave le cœur.
 
-*Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
 
 **Récapitulons**
 

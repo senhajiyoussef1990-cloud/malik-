@@ -87,7 +87,7 @@ Enfin, le livre parle des compagnons : ceux qui ont vu le Prophète et ont cru e
 
 Cinquième partie : la pratique. La foi se dit avec la langue. Voici donc trois formules de tous les jours. Avant de manger ou de boire, dit le livre, tu dois prononcer ces mots : بِسْمِ اللَّهِ. « Au nom de Dieu. » À toi. Répète : بِسْمِ اللَّهِ. [silence 3.5 s] Encore une fois : بِسْمِ اللَّهِ. [silence 3.5 s] Et l'on prend la nourriture « avec la main droite. »
 
-*Source : رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
 
 **Après avoir mangé**
 
@@ -99,7 +99,7 @@ Quand tu as fini, tu remercies Dieu. Tu dis : الحَمْدُ لِلَّهِ. �
 
 Ces mots servent aussi quand on éternue. Celui qui éternue dit : الحَمْدُ لِلَّهِ. Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! » À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ. [silence 3.5 s] Encore une fois : يَرْحَمُكَ اللَّهُ. [silence 3.5 s]
 
-*Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
 
 **Vérifions**
 
