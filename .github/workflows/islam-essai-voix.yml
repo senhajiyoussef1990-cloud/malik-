@@ -2,20 +2,32 @@ name: Islam — essai de voix
 on:
   push:
     branches: [islam-malikite]
-    paths: ['islam/outils/essai_allah.py']
+    paths: ['islam/outils/essai_fr.py']
 permissions:
   contents: write
 jobs:
   essai:
     runs-on: ubuntu-22.04
-    timeout-minutes: 15
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { n: a, m: kyutai, p: "moshi", v: "unmute-prod-website/fabieng-enhanced-v2.wav cml-tts/fr/2216_1745_000007-0001_enhanced.wav" }
+          - { n: b, m: kyutai, p: "moshi", v: "cml-tts/fr/2223_1745_000009-0002_enhanced.wav cml-tts/fr/928_486_000075-0001_enhanced.wav" }
+          - { n: c, m: kyutai, p: "moshi", v: "cml-tts/fr/2114_1656_000053-0001_enhanced.wav cml-tts/fr/4482_3103_000063-0001_enhanced.wav" }
+          - { n: d, m: chatterbox, p: "chatterbox-tts setuptools<81", v: "unmute-prod-website/fabieng-enhanced-v2.wav cml-tts/fr/2216_1745_000007-0001_enhanced.wav" }
+          - { n: e, m: qwen, p: "qwen-tts", v: "unmute-prod-website/fabieng-enhanced-v2.wav cml-tts/fr/2216_1745_000007-0001_enhanced.wav" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-      - run: python -m pip install -q edge-tts faster-whisper
-      - run: python islam/outils/essai_allah.py islam/essais-voix
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox >/dev/null
       - run: |
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add islam/essais-voix; git commit -qm "Essais de voix"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite
+          python -m pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q $PAQ --extra-index-url https://download.pytorch.org/whl/cpu
+        env: { PAQ: "${{ matrix.p }}" }
+      - run: python islam/outils/essai_fr.py ${{ matrix.m }} sons ${{ matrix.v }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "voix-${{ matrix.n }}", path: sons }
