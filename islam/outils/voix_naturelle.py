@@ -8,6 +8,11 @@ import numpy as np
 HZ = 24000; AR = r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]"; ALLAH = Path(__file__).resolve().parents[1] / "cours/sons/allah.flac"
 nu = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if c.isascii() and c.isalnum())
 arabe = lambda s: bool(re.search(AR, s))
+# mots que le modèle prononce mal s'ils sont écrits normalement : écritures à essayer tour à tour
+ECRIRE = {"Lis": ["Lit", "Li"], "Coran": ["Coran", "Corant", "Corran", "Kohran", "Coran"], "sourate": ["sourate", "sourate", "sourat", "sou-rate"]}
+CLES = {"lis", "coran", "sourate", "islam", "sunnite", "malikite", "dieu", "prophete"}      # doivent être reconnus à la réécoute
+SONNE = {"lit": "lis", "lits": "lis", "li": "lis", "lou": "loue", "loues": "loue", "sunit": "sunnite", "sunnites": "sunnite"}
+son_de = lambda w: SONNE.get(nu(w), nu(w))
 mots_de = lambda s: [m for m in re.findall(r"[^\s'’\-]+['’]?", s) if nu(m)]
 def lire(b, entree="-"): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", entree, "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"], input=b, stdout=subprocess.PIPE, check=True).stdout, np.float32)
 def niveau(x): return x * (.09 / max(1e-4, np.sqrt(np.mean(x[np.abs(x) > .01] ** 2))))
@@ -30,19 +35,22 @@ def aligner(morceaux, entendu):
     """moments des mots attendus (d'après la réécoute) ; None si un mot voisin d'une coupe n'a pas été reconnu"""
     att = [(i, w) for i, m in enumerate(morceaux) for w in mots_de(m)]; ent = []
     for w, a, b in entendu:
+        w = w.replace("96", "quatre-vingt-seize").replace("s'unit", "sunnite")
         p = mots_de(w); ent += [(x, a + (b - a) * j / len(p), a + (b - a) * (j + 1) / len(p)) for j, x in enumerate(p)]
-    A, B = [nu(w) for _, w in att], [nu(w[0]) for w in ent]; t = [None] * len(att)
+    A, B = [son_de(w) for _, w in att], [son_de(w[0]) for w in ent]; t = [None] * len(att)
     for a, b, n in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
         for j in range(n): t[a + j] = ent[b + j][1:]
     note = difflib.SequenceMatcher(None, "".join(A), "".join(B), autojunk=False).ratio()
-    return att, t, note
+    return att, t, note - .1 * sum(x in CLES and t[i] is None for i, x in enumerate(A))      # un mot important mal dit fait refaire la phrase
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument("segments"); p.add_argument("sortie"); p.add_argument("--ref"); p.add_argument("--tableaux"); p.add_argument("--part", default="0/1"); p.add_argument("--reunir", action="store_true"); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument("segments"); p.add_argument("sortie"); p.add_argument("--ref"); p.add_argument("--tableaux"); p.add_argument("--phrases"); p.add_argument("--part", default="0/1"); p.add_argument("--reunir", action="store_true"); a = p.parse_args()
     out = Path(a.sortie); out.mkdir(parents=True, exist_ok=True); segs = json.loads(Path(a.segments).read_text())
     if a.tableaux: segs = [s for s in segs if s["scene"] in map(int, a.tableaux.split(","))]
+    if a.phrases and not a.reunir: segs = [s for s in segs if s["id"] in a.phrases.split(",")]
     if a.reunir:
-        d = {s["id"]: s for f in out.glob("part*.json") for s in json.loads(f.read_text())}; manque = [s["id"] for s in segs if s["id"] not in d]
+        d = {s["id"]: s for s in json.loads((out / "voix.json").read_text())} if (out / "voix.json").exists() else {}
+        d |= {s["id"]: s for f in out.glob("part*.json") for s in json.loads(f.read_text())}; manque = [s["id"] for s in segs if s["id"] not in d]
         if manque: raise SystemExit(f"manquent : {manque}")
         (out / "voix.json").write_text(json.dumps([d[s["id"]] for s in segs], ensure_ascii=False, indent=1)); [f.unlink() for f in out.glob("part*.json")]; return
     import edge_tts, torch
@@ -73,19 +81,22 @@ def main():
         """-> par morceau français : (son, mots) ; les morceaux arabes intérieurs sont dits « Allah » / « Malik » puis retirés"""
         faux = [("Allah" if "الل" in re.sub(r"[\u064b-\u0670]", "", m) else "Malik") if arabe(m) else m for _, m in bloc]
         texte = re.sub(r"\s+([,.])", r"\1", " ".join(x.strip() for x in faux)).replace("« ", "").replace(" »", "").lstrip(" .,;:!?"); mieux = None
-        for g in range(4):
-            x = parler(texte, 11 + g); att, t, note = aligner(faux, ecouter(x)); nb = len(faux); bords = []
+        for g in range(6):
+            dit = texte
+            for w, v in ECRIRE.items(): dit = re.sub(rf"\b{w}\b", v[g % len(v)], dit)
+            x = parler(dit, 11 + g); att, t, note = aligner(faux, ecouter(x)); nb = len(faux); bords = []
             e = np.convolve(np.abs(x), np.ones(480) / 480, "same")
             for i in range(nb - 1):
                 q = max(j for j, (k, _) in enumerate(att) if k <= i); l, r = t[q], t[q + 1]
+                pl = next((t[j] for j, (k, _) in enumerate(att) if k == i and arabe(bloc[i][1])), None) or next((t[j] for j, (k, _) in enumerate(att) if k == i + 1 and arabe(bloc[i + 1][1])), None)
+                if pl: l, r = (l or (pl[0], pl[0])), (r or (pl[1], pl[1]))   # le mot remplacé, reconnu, sert de repère à ses voisins
                 if arabe(bloc[i][1]): l = l or (r and (r[0], r[0]))       # le mot remplacé n'a pas besoin d'être reconnu
                 if arabe(bloc[i + 1][1]): r = r or (l and (l[1], l[1]))
                 if not l or not r: bords = None; break
                 c0, c1 = int((min(l[1], r[0]) - .09) * HZ), int((max(l[1], r[0]) + .09) * HZ); c0 = max(0, c0); bords.append(c0 + int(np.argmin(e[c0:c1])))
             print(f"  essai {g} note {note:.2f} coupes {'ok' if bords is not None else 'non'}", flush=True)
             if bords is not None and (mieux is None or note > mieux[0]): mieux = (note, x, att, t, bords)
-            if bords is not None and note > .9: break
-            if g == 2 and mieux and mieux[0] > .8: break
+            if bords is not None and note > .93: break
         if not mieux: return None
         note, x, att, t, bords = mieux; b = [0] + bords + [len(x)]; res = []
         for i in range(len(faux)):
