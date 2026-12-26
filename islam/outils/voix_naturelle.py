@@ -16,8 +16,8 @@ son_de = lambda w: SONNE.get(nu(w), nu(w))
 mots_de = lambda s: [m for m in re.findall(r"[^\s'’\-]+['’]?", s) if nu(m)]
 def lire(b, entree="-"): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", entree, "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"], input=b, stdout=subprocess.PIPE, check=True).stdout, np.float32)
 def niveau(x): return x * (.09 / max(1e-4, np.sqrt(np.mean(x[np.abs(x) > .01] ** 2))))
-def rogner(x, marge=.05):
-    f = np.flatnonzero(np.abs(x) > .006); x = x[max(0, f[0] - int(.025 * HZ)):f[-1] + int(marge * HZ)].copy(); n = min(200, len(x) // 4)
+def rogner(x, marge=.05, seuil=.006, avant=.025):
+    f = np.flatnonzero(np.abs(x) > seuil); x = x[max(0, f[0] - int(avant * HZ)):f[-1] + int(marge * HZ)].copy(); n = min(200, len(x) // 4)
     x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n); return x
 
 def blocs(segs):
@@ -85,12 +85,16 @@ def main():
     def francais(bloc):
         """-> par morceau français : (son, mots) ; les morceaux arabes intérieurs sont dits « Allah » / « Malik » puis retirés"""
         faux = [("Allah" if "الل" in re.sub(r"[\u064b-\u0670]", "", m) else "Malik") if arabe(m) else m for _, m in bloc]
-        texte = re.sub(r"\s+([,.])", r"\1", " ".join(x.strip() for x in faux)).replace("« ", "").replace(" »", "").lstrip(" .,;:!?"); mieux = None
-        for g in range(6):
-            dit = texte
+        mieux = None
+        def ecrit(g):                                    # une vraie pause autour du mot arabe, et une fin de phrase posée
+            s = " ".join(("… %s… ", ", %s, ", ". %s. ")[g % 3] % x if arabe(m) else x.strip() for x, (_, m) in zip(faux, bloc)).replace("« ", "").replace(" »", "").strip()
+            s = re.sub(r"\s*[…,.]\s*([,.:;!?])", r"\1", re.sub(r"\s+([…,.])", r"\1", s)).lstrip(" .,;:!?…")
+            return re.sub(r"\s*:$", (".", "…", " :")[g % 3], s)
+        for g in range(8):
+            dit = ecrit(g)
             for w, v in ECRIRE.items(): dit = re.sub(rf"\b{w}\b", v[g % len(v)], dit)
-            x = parler(dit, 11 + g); att, t, note = aligner(faux, ecouter(x)); nb = len(faux); bords = []
-            e = np.convolve(np.abs(x), np.ones(480) / 480, "same")
+            x = parler(dit, 11 + g); att, t, note = aligner(faux, ecouter(x)); nb = len(faux); bords = []; calme = True
+            e = np.sqrt(np.convolve(x ** 2, np.ones(960) / 960, "same")); fin_nette = np.sqrt((x[-720:] ** 2).mean()) < .008
             for i in range(nb - 1):
                 q = max(j for j, (k, _) in enumerate(att) if k <= i); l, r = t[q], t[q + 1]
                 pl = next((t[j] for j, (k, _) in enumerate(att) if k == i and arabe(bloc[i][1])), None) or next((t[j] for j, (k, _) in enumerate(att) if k == i + 1 and arabe(bloc[i + 1][1])), None)
@@ -98,15 +102,16 @@ def main():
                 if arabe(bloc[i][1]): l = l or (r and (r[0], r[0]))       # le mot remplacé n'a pas besoin d'être reconnu
                 if arabe(bloc[i + 1][1]): r = r or (l and (l[1], l[1]))
                 if not l or not r: bords = None; break
-                c0, c1 = int((min(l[1], r[0]) - .09) * HZ), int((max(l[1], r[0]) + .09) * HZ); c0 = max(0, c0); bords.append(c0 + int(np.argmin(e[c0:c1])))
-            print(f"  essai {g} note {note:.2f} coupes {'ok' if bords is not None else 'non'}", flush=True)
+                avec = arabe(bloc[i][1]) or arabe(bloc[i + 1][1]); c0, c1 = int((min(l[1], r[0]) - .06) * HZ), int((max(l[1], r[0]) + (.2 if avec else .09)) * HZ); c0 = max(0, c0); c = c0 + int(np.argmin(e[c0:c1])); bords.append(c); calme &= bool(e[c] < .005)
+            note -= .3 * (not calme) + .15 * (not fin_nette)
+            print(f"  essai {g} {'silence' if calme else 'PAS DE SILENCE'} {'' if fin_nette else 'FIN COUPÉE'} note {note:.2f} coupes {'ok' if bords is not None else 'non'}", flush=True)
             if bords is not None and (mieux is None or note > mieux[0]): mieux = (note, x, att, t, bords)
             if bords is not None and note > .93: break
-        if not mieux: return None
+        if not mieux or (len(bloc) > 1 and mieux[0] < .75 and any(arabe(m) for _, m in bloc)): return None      # jamais de coupe en plein mot
         note, x, att, t, bords = mieux; b = [0] + bords + [len(x)]; res = []
         for i in range(len(faux)):
             if arabe(bloc[i][1]): res.append(None); continue
-            y = x[b[i]:b[i + 1]]; d = max(0, np.flatnonzero(np.abs(y) > .006)[0] - int(.025 * HZ)); idx = [j for j, (k, _) in enumerate(att) if k == i]; y = rogner(y); dur = len(y) / HZ; m = []; avant = 0.0
+            y = x[b[i]:b[i + 1]]; d = max(0, np.flatnonzero(np.abs(y) > .003)[0] - int(.05 * HZ)); idx = [j for j, (k, _) in enumerate(att) if k == i]; y = rogner(y, .12, .003, .05); dur = len(y) / HZ; m = []; avant = 0.0
             for r, j in enumerate(idx):
                 v = t[j][0] - b[i] / HZ - d / HZ if t[j] else avant + (.25 if r else 0); avant = min(max(v, avant), dur); m.append(dict(mot=att[j][1], t=avant, d=.2))
             res.append((y, m))
@@ -134,12 +139,12 @@ def main():
                 if z is None: x = en_arabe(m); z = (x, [dict(mot=w, t=len(x) / HZ * i / len(m.split()), d=.2) for i, w in enumerate(m.split())])
                 sons.append((q, m, *z))
         for q in sorted(ids):
-            mm = [z for z in sons if z[0] == q]; x, mots, t0 = [], [], 0.0
+            mm = [z for z in sons if z[0] == q]; x, mots, t0, coupes = [], [], 0.0, []
             for i, (_, m, y, w) in enumerate(mm):
-                mots += [dict(mot=v["mot"], t=round(v["t"] + t0, 3), d=v["d"]) for v in w]; x.append(y); t0 += len(y) / HZ
+                mots += [dict(mot=v["mot"], t=round(v["t"] + t0, 3), d=v["d"]) for v in w]; x.append(y); n0 = round(t0 * HZ); coupes.append([arabe(m), n0, n0 + len(y)]); t0 += len(y) / HZ
                 if i + 1 < len(mm):
                     g = .3 if re.search(r"[,.:;!?،]\W*$", m) or re.match(r"\W*[,.:;!?]", mm[i + 1][1]) else .05; x.append(np.zeros(int(g * HZ), np.float32)); t0 += int(g * HZ) / HZ
             x = np.concatenate(x).astype(np.float32); s = segs[q]; subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", str(out / f"{s['id']}.flac")], input=x.tobytes(), check=True)
-            h = "".join(w[0] for w in ecouter(x, "fr" if re.search("[a-z]", s["texte"], re.I) else "ar")).strip(); fait.append(dict(s, mots=mots, duree=round(len(x) / HZ, 3), entendu=h)); print(s["id"], round(len(x) / HZ, 1), "|", s["texte"], "|", h, flush=True)
+            h = "".join(w[0] for w in ecouter(x, "fr" if re.search("[a-z]", s["texte"], re.I) else "ar")).strip(); fait.append(dict(s, mots=mots, coupes=coupes, duree=round(len(x) / HZ, 3), entendu=h)); print(s["id"], round(len(x) / HZ, 1), "|", s["texte"], "|", h, flush=True)
     (out / f"part{k}.json").write_text(json.dumps(fait, ensure_ascii=False))
 if __name__ == "__main__": main()

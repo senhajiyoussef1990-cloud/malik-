@@ -13,6 +13,7 @@ def morceaux(s, x):
         a = bool(AR.search(m["mot"]))
         if g and g[-1][0] == a: g[-1][1].append(m)
         else: g.append([a, [m]])
+    if "coupes" in s: return [(a, d, f, m) for (a, d, f), (_, m) in zip(s["coupes"], g, strict=True)]
     z = np.abs(x) < 1e-5; r = []; i = 0
     while i < len(x):
         if z[i]:

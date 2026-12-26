@@ -10,7 +10,11 @@ for i, t in enumerate(L["T"]):
         if x[0] == "@": recit.append(dict(apres=segs[-1]["id"], verset=x[1:], silence=s))
         else: segs.append(dict(id=f"t{i:02}p{j}", scene=i, texte=x, silence=s)); j += 1
 (D / "segments.json").write_text(json.dumps(segs, ensure_ascii=False, indent=1))
-(D / "tableaux.json").write_text(json.dumps(dict(numero=L["NUMERO"], titre=L["TITRE"], plan=L["PLAN"], recitations=recit, tableaux=[{k: v for k, v in t.items() if k != "d"} for t in L["T"]]), ensure_ascii=False, indent=1).replace(" »", "\u00a0»").replace("« ", "«\u00a0").replace(" ۝", "\u00a0۝"))   # jamais seuls en début de ligne
+# phonétique affichée sous l'arabe : chaque passage doit être dans cours/phonetique.json
+PH = json.loads((D.parent / "phonetique.json").read_text()); cle = lambda s: re.sub(r"[\s،]+", " ", s.replace("<br>", " ")).strip()
+vu = {cle(m) for x in [s["texte"] for s in segs] + [json.dumps(t["e"], ensure_ascii=False) + t.get("s", "") for t in L["T"]] for m in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]", x.replace("<br>", " "))}
+if vu - set(PH): raise SystemExit(f"phonétique à ajouter dans cours/phonetique.json : {vu - set(PH)}")
+(D / "tableaux.json").write_text(json.dumps(dict(numero=L["NUMERO"], titre=L["TITRE"], plan=L["PLAN"], recitations=recit, phon={k: PH[k] for k in sorted(vu)}, tableaux=[{k: v for k, v in t.items() if k != "d"} for t in L["T"]]), ensure_ascii=False, indent=1).replace(" »", "\u00a0»").replace("« ", "«\u00a0").replace(" ۝", "\u00a0۝"))   # jamais seuls en début de ligne
 m = [f"# Leçon {L['NUMERO']} : {L['TITRE']}\n\nStatut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.\n\n## Ce que dit le professeur\n"]; p = -1
 for t in L["T"]:
     if t["p"] != p and t["p"]: m.append(f"\n### {t['p']}. {L['PLAN'][t['p'] - 1]}\n")

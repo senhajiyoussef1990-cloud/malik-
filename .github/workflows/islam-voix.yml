@@ -2,7 +2,7 @@ name: Islam — voix des leçons
 on:
   push:
     branches: [islam-malikite]
-    paths: ['islam/cours/*/segments.json', '.github/workflows/islam-voix.yml']
+    paths: ['islam/cours/*/segments.json', 'islam/cours/*/voix/voix.json', '.github/workflows/islam-voix.yml']
 permissions:
   contents: write
 concurrency: { group: islam-voix, cancel-in-progress: true }
