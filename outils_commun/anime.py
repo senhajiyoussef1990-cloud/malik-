@@ -88,7 +88,7 @@ def petit(y):
 
 def zone(y):
     """partie de l'image qui bouge, en cases de 16 pixels : (haut, bas, gauche, droite), marge comprise"""
-    a = petit(y)[1:]; d = np.abs(a - np.median(a[:2], 0)).max(3); d = cv2.blur(d.max(0), (3, 3)); m = d > max(9., np.percentile(d, 10) * 2); h, l = m.shape; g = 3
+    a = petit(y)[1:]; d = np.abs(a - np.median(a[:2], 0)).max(3); d = cv2.blur(d.max(0), (3, 3)); m = d > max(38., np.percentile(d, 10) * 1.6); h, l = m.shape; g = 3
     li, co = np.flatnonzero(m.sum(1) >= 2), np.flatnonzero(m.sum(0) >= 2); pair = lambda a, b, n: (max(0, int(a) - g) // 2 * 2, min(n, (int(b) + 2 + g) // 2 * 2))
     return (*pair(li[0], li[-1], h), *pair(co[0], co[-1], l)) if len(li) and len(co) else (0, h, 0, l)
 
