@@ -43,13 +43,14 @@ def fondre(voix, sortie):
     """voix/ (voix.json + sons) -> sortie/ ; les moments des mots sont recalés"""
     sortie.mkdir(parents=True, exist_ok=True); S = json.loads((voix / "voix.json").read_text())
     for s in S:
-        x = lire(voix / f"{s['id']}.flac")
+        x = lire(voix / f"{s['id']}.flac"); net = np.zeros(len(x), bool)
         if any(AR.search(m["mot"]) for m in s["mots"]):
-            y, mots, t = [], [], 0.0; g = morceaux(s, x)
+            y, mots, t, net = [], [], 0.0, []; g = morceaux(s, x)
             for k, (a, d, f, m) in enumerate(g):
-                z = bord(x[d:f], .012, .05 if a else .03); y.append(z); mots += [dict(v, t=round(max(0, v["t"] - d / HZ) + t, 3)) for v in m]; t += len(z) / HZ
+                z = bord(x[d:f], .012, .05 if a else .03); y.append(z); net.append(np.full(len(z), k in s.get("humain", []), bool)); mots += [dict(v, t=round(max(0, v["t"] - d / HZ) + t, 3)) for v in m]; t += len(z) / HZ
                 if k + 1 < len(g):
-                    long = g[k + 1][1] - f > .15 * HZ; b = (.24 if len(g) > k + 2 and a and not g[k + 1][3][0]["mot"][0].isupper() else .42) if long else .13; y.append(np.zeros(int(b * HZ))); t += int(b * HZ) / HZ
-            x = np.concatenate(y); s["mots"] = mots; s["duree"] = round(len(x) / HZ, 3)
-        ecrire(sortie / f"{s['id']}.flac", piece(x))
+                    long = g[k + 1][1] - f > .15 * HZ; b = (.24 if len(g) > k + 2 and a and not g[k + 1][3][0]["mot"][0].isupper() else .42) if long else .13; y.append(np.zeros(int(b * HZ))); net.append(np.zeros(int(b * HZ), bool)); t += int(b * HZ) / HZ
+            x = np.concatenate(y); net = np.concatenate(net); s["mots"] = mots; s["duree"] = round(len(x) / HZ, 3)
+        z = piece(np.where(net, 0, x)); z[:len(x)] += np.where(net, x, 0)      # le vrai lecteur a déjà sa propre pièce : on n'en ajoute pas
+        ecrire(sortie / f"{s['id']}.flac", z)
     (sortie / "voix.json").write_text(json.dumps(S, ensure_ascii=False)); return sortie

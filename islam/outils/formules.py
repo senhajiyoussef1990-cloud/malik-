@@ -35,5 +35,5 @@ def humaines(voix, dossier, tmp):
             z = extrait(c, dossier) if c in FORMULES else x[d:f]; k = len(z) / HZ * .75
             mots += [dict(m, t=round(t / HZ + (k * i / len(l) if c in FORMULES else m["t"] - d / HZ), 3)) for i, m in enumerate(l)]
             y.append(z); coupes.append([a, t, t + len(z)]); t += len(z); fait += c in FORMULES
-        x = np.concatenate(y); ecrire(tmp / f"{s['id']}.flac", x); s.update(mots=mots, coupes=coupes, duree=round(len(x) / HZ, 3))
+        x = np.concatenate(y); ecrire(tmp / f"{s['id']}.flac", x); s.update(humain=[k for k, c in enumerate(cles) if c in FORMULES], mots=mots, coupes=coupes, duree=round(len(x) / HZ, 3))
     (tmp / "voix.json").write_text(json.dumps(S, ensure_ascii=False)); print(fait, "formules dites par un vrai lecteur"); return tmp
