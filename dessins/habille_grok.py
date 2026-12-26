@@ -7,7 +7,7 @@ QUIZ = {34: ("Pourquoi le filou ne demande qu’un sou ?", ("Il est", "vraiment 
 YA, YB, REVELE, RETIRE = 1140, 1322, .42, 2.3                             # sous le visage du renard, au-dessus des sous-titres
 def role(p): k = [q for q, _ in p["S"]]; return "question" if "s09a" in k else "reponse" if "s10a" in k else "avis" if "s18a" in k else "fin" if "fin" in k else None
 def fin_parole(p): return p["S"][-1][1][-1][2]
-SONS = {(35, 12): [("eboule", 2.35, .55), ("plouf", 3.85, .7)]}          # bruits de la fable, clips animés ici (muets) : (son, instant dans le clip, volume)
+SONS = {(35, 12): [("eboule", 2.46, .55), ("plouf", 4.05, .7)]}          # bruits de la fable, clips animés ici (muets) : (son, instant dans le clip, volume)
 def bruits(p, ep=0):
     """(son, instant dans le plan, volume) ; une seule cloche dans l'épisode"""
     r = role(p); t0 = p["S"][0][1][0][1] if p["S"] else 0; f = [(k, x - p["a"], g) for k, x, g in SONS.get((ep, p["n"]), []) if x > p["a"]]; return f + ([("swish", .05, .16)] if r == "question" else [("ding", t0 + REVELE, .42)] if r == "reponse" else [("pop", dis(p) - .06, .4)] if r == "avis" else [])
