@@ -13,7 +13,7 @@
  "fou_b": {"images": [0, 38]},
  "poche": {"images": [0, 50]},
  "s36_ouv": {},
- "s36_mou": {},
+ "s36_mou": {"rouge": true, "bouche": [285, 500, 378, 544]},
  "fle": {},
  "pan": {},
  "rav": {},
