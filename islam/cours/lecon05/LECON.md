@@ -97,7 +97,7 @@ Quand tu as fini, tu remercies Dieu. Tu dis : الحَمْدُ لِلَّهِ. �
 
 **Quand quelqu'un éternue**
 
-Ces mots servent aussi quand on éternue. Celui qui éternue dit : الحَمْدُ لِلَّهِ. Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! » À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ. [silence 3.5 s] Encore une fois : يَرْحَمُكَ اللَّهُ. [silence 3.5 s]
+Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ. Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! » À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ. [silence 3.5 s] Encore une fois : يَرْحَمُكَ اللَّهُ. [silence 3.5 s]
 
 *Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
 

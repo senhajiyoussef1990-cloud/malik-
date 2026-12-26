@@ -107,7 +107,7 @@ dict(p=5, h="Quand quelqu'un éternue", e=[
  dict(t="lig", q=1, a="يَرْحَمُكَ اللَّهُ", f="« Dieu te fasse miséricorde ! »", s="Répondu par celui qui l'entend"),
  dict(t="rep", q=2)],
  s="رِسَالَة, chapitre 45, p. 135. " + B + ". Lecture : Hamad Al-Duraihim", d=[
- ("Ces mots servent aussi quand on éternue. Celui qui éternue dit : الحَمْدُ لِلَّهِ.", .8),
+ ("Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ.", .8),
  ("Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! »", .8),
  ("À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ.", 3.5), ("Encore une fois : يَرْحَمُكَ اللَّهُ.", 3.5)]),
 dict(p=5, h="Vérifions", e=[
