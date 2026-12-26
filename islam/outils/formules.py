@@ -20,9 +20,11 @@ def extrait(cle, dossier):
     if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + n], check=True)
     x = lire(p)[int(d * HZ):int(f * HZ)].copy(); x *= 10 ** (np.interp(np.arange(len(x)) / HZ, [m0, m1], [0, db]) / 20); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(fondu * HZ)
     x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b) ** 2; return x
-def lente(p):
+def lente(p, finale=False):
     """un son de arabe.py, au même niveau que les autres, sans les silences du bord"""
     x = lire(p); f = np.flatnonzero(np.abs(x) > .006); x = x[max(0, f[0] - int(.03 * HZ)):f[-1] + int(.08 * HZ)].copy(); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)); a, b = int(.01 * HZ), int(.05 * HZ)
+    if finale:                                             # le « a » final (at-tawba, al-janna) est faible dans la voix : on le remonte doucement
+        n = np.flatnonzero(np.abs(x) > .02)[-1]; x *= 10 ** (np.interp(np.arange(len(x)), [n - int(.2 * HZ), n - int(.12 * HZ)], [0, 8]) / 20)
     x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b); return x
 def humaines(voix, dossier, tmp):
     """Copie de la voix, où chaque formule connue est dite par le lecteur, et le reste de l'arabe par la voix lente (arabe.py)."""
@@ -39,7 +41,7 @@ def humaines(voix, dossier, tmp):
             if y: y.append(np.zeros(int(.3 * HZ), np.float32)); t += len(y[-1])
             c = nu(m) if a else None; rang += not (a and i and A[i - 1])                # fondre.py réunit deux morceaux arabes voisins
             if c in FORMULES: z = extrait(c, dossier); humain.append(rang); fait += 1
-            elif a and c != "الله": z = lente(arabe.fichier(m)); lents += 1             # le nom de Dieu seul garde la voix choisie
+            elif a and c != "الله": z = lente(arabe.fichier(m), m.strip(" ،").endswith("ة") and len(m.split()) < 3); lents += 1             # le nom de Dieu seul garde la voix choisie
             else: z = x[d:f]
             k = len(z) / HZ * (.75 if c in FORMULES else .9)
             mots += [dict(w, t=round(t / HZ + (k * j / len(l) if a else w["t"] - d / HZ), 3)) for j, w in enumerate(l)]
