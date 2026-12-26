@@ -11,7 +11,7 @@ def force(y, n):
     p = SR // FPS; y = np.pad(y, (p, p + max(0, n * p - len(y)))); r = np.array([np.sqrt((y[p + i * p - p // 2:p + i * p + p + p // 2] ** 2).mean()) for i in range(n)]); h = np.percentile(r[r > r.max() * .1], 85); return np.clip(r / h, 0, 1) ** .7
 def suivre(src, but, permis, cap):
     """chemin dans les images du plan : le plus près possible de la voix ; permis[t, i] : l'image i peut servir à l'instant t ; cap[t] : image où l'on serait en avançant régulièrement, pour ne pas tourner en rond"""
-    N, T = len(src), len(but); PAS = ((1, 0.), (0, .10), (2, .07), (3, .35), (-1, .16 if not DEUX else .02), (-2, .4 if not DEUX else .1)); C = np.full((T, N), 1e9); O = np.zeros((T, N), int); I = np.arange(N); emi = lambda t: 1.3 * np.abs(src - but[t]) + np.where(permis[t], 0, 5) + (0 if np.isnan(cap[t]) else .9 * np.abs(I - cap[t]) / permis[t].sum()); C[0] = emi(0) * 3
+    N, T = len(src), len(but); PAS = ((1, 0.), (0, .10), (2, .07), (3, .35), (-1, .16 if not DEUX else .02), (-2, .4 if not DEUX else .1)); C = np.full((T, N), 1e9); O = np.zeros((T, N), int); I = np.arange(N); emi = lambda t: 1.3 * np.abs(src - but[t]) + np.where(permis[t], 0, 5) + (0 if np.isnan(cap[t]) else .5 * np.abs(I - cap[t]) / permis[t].sum()); C[0] = emi(0) * 3
     for t in range(1, T):
         for d, c in PAS:
             v = np.full(N, 1e9)
