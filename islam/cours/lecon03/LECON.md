@@ -83,11 +83,11 @@ Quelle est sa mission ? Le livre reprend ici les mots du Coran. Dieu l'a envoyé
 
 ### 5. La shahada
 
-**Serviteur et envoyé**
+**Le Messager de Dieu**
 
-Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »
+Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète. أَشْهَدُ. Je témoigne. Ce mot revient dans les deux moitiés. رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est le Messager de Dieu. »
 
-*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **La première moitié**
 
@@ -97,19 +97,19 @@ Apprenons-la pas à pas. Si tu es ici par curiosité, tu peux simplement écoute
 
 **La seconde moitié**
 
-Puis la seconde moitié. Répète. وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 6 s]
+Puis la seconde moitié. Répète. وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 6 s]
 
-*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **La shahada complète**
 
-Maintenant, les deux moitiés ensemble. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 9 s] Encore une fois. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 9 s]
+Maintenant, les deux moitiés ensemble. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 9 s] Encore une fois. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 9 s]
 
-*Source : رِسَالَة, chapitres 9 et 10, p. 32 et 35. Lecture : Hamad Al-Duraihim*
+*Source : رِسَالَة, chapitre 9, p. 32. Lecture humaine : archive.org, « Shahadah »*
 
 **Où l'entend-on ?**
 
-Tu retrouveras ces mots tous les jours. Dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. Il contient la شَهَادَة, mais c'est un autre mot. Le livre y ajoute, après la première moitié, que Dieu est unique et qu'il n'a point d'associé. Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.
+Tu retrouveras ces mots tous les jours. D'abord, dans l'appel à la prière. Ce sont les deux mêmes témoignages. Ensuite, dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. La forme y est plus longue. Nous l'apprendrons avec la prière. Pour l'instant, retiens la forme courte.
 
 *Source : رِسَالَة. Trad. L. Bercher, revue par M. Zawi*
 
@@ -143,14 +143,14 @@ Pour la prochaine fois, voici ton travail. Répète la شَهَادَة, moitié
 > البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ
 > ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ
 
-**Risâla, chapitres 9 et 10**
+**Risâla, chapitre 9**
 > أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ
-> وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
+> أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
 
 ## À demander au relecteur
 
-- La shahada est donnée avec « Son serviteur et Son Envoyé », forme du tachahhoud (lecture humaine de Hamad Al-Duraihim). Dans le chapitre 10, le livre ajoute « unique, sans associé » après la première moitié : la leçon le dit. Cela convient-il ?
+- La shahada est donnée dans sa forme courte, avec les mots de l'appel à la prière (chapitre 9, p. 32) ; le « et » (وَ) entre les deux moitiés n'est pas dans ce passage du livre. La forme longue du tachahhoud est seulement annoncée. Cela convient-il ?
 - La leçon ne dit pas que prononcer la shahada avec foi fait entrer dans l'islam, ni comment se passe une conversion. Faut-il l'ajouter, et avec quels mots ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?
-- « Personne ne peut plus dire : je ne savais pas », « il adore Dieu, on ne l'adore pas » : ces explications courtes sont de nous. Conviennent-elles ?
+- « Personne ne peut plus dire : je ne savais pas », « il transmet le message de Dieu » : ces explications courtes sont de nous. Conviennent-elles ?
 - « Le ciel, la terre, les hommes ont été créés. La parole de Dieu, non » : cette explication du Coran incréé convient-elle à des débutants ?

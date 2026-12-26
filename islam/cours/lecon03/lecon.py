@@ -1,4 +1,4 @@
-# Leçon 3. Mêmes règles : tout vient du livre, avec la page. Versets : Saad Al-Ghamidi. Shahada et prière sur le Prophète : Hamad Al-Duraihim (outils/formules.py).
+# Leçon 3. Mêmes règles : tout vient du livre, avec la page. Versets : Saad Al-Ghamidi. Shahada : lecteur humain, archive.org « Shahadah » (outils/formules.py).
 NUMERO, TITRE = 3, "La parole de Dieu et ses envoyés"
 PLAN = ["Rappel", "La parole de Dieu", "Les envoyés", "Le dernier Prophète", "La shahada"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
@@ -94,39 +94,39 @@ dict(p=4, h="Sa mission", e=[
  ("« Pour appeler à la religion de Dieu. »", .5),
  ("Et il le compare à « un lumineux flambeau » : une lumière qui montre le chemin.", .9)]),
 
-dict(p=5, h="Serviteur et envoyé", e=[
- dict(t="lig", q=1, a="عَبْدُهُ", f="Son serviteur", s="Il adore Dieu : on ne l'adore pas"),
- dict(t="lig", q=2, a="وَرَسُولُهُ", f="et son envoyé", s="Il transmet le message de Dieu")],
- s="رِسَالَة, chapitre 10, p. 35. "+B, d=[
- ("Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.", .5),
- ("عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas.", .6),
- ("وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu.", .6),
- ("Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »", .9)]),
+dict(p=5, h="Le Messager de Dieu", e=[
+ dict(t="lig", q=1, a="أَشْهَدُ", f="Je témoigne", s="Le mot revient dans les deux moitiés"),
+ dict(t="lig", q=2, a="رَسُولُ اللَّهِ", f="Le Messager de Dieu", s="Il transmet le message de Dieu")],
+ s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
+ ("Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète.", .5),
+ ("أَشْهَدُ. Je témoigne. Ce mot revient dans les deux moitiés.", .6),
+ ("رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول.", .6),
+ ("Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est le Messager de Dieu. »", .9)]),
 dict(p=5, h="La première moitié", e=[
  dict(t="mot", q=1, a="أَشْهَدُ أَنْ<br>لَا إِلَٰهَ إِلَّا اللَّهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu »"), dict(t="rep", q=1)],
  s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
  ("Apprenons-la pas à pas. Si tu es ici par curiosité, tu peux simplement écouter. D'abord, la première moitié.", .6),
  ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.", 5.0)]),
 dict(p=5, h="La seconde moitié", e=[
- dict(t="mot", q=1, a="وَأَشْهَدُ أَنَّ مُحَمَّدًا<br>عَبْدُهُ وَرَسُولُهُ", f="« Je témoigne que Muhammad est son serviteur et son Envoyé »"), dict(t="rep", q=1)],
- s="رِسَالَة, chapitre 10, p. 35. "+B, d=[
+ dict(t="mot", q=1, a="وَأَشْهَدُ أَنَّ مُحَمَّدًا<br>رَسُولُ اللَّهِ", f="« Je témoigne que Muhammad est le Messager de Dieu »"), dict(t="rep", q=1)],
+ s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
  ("Puis la seconde moitié. Répète.", .6),
- ("وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 6.0)]),
+ ("وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 6.0)]),
 dict(p=5, h="La shahada complète", e=[
- dict(t="mot", q=1, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", f="Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est son serviteur et son Envoyé")],
- s="رِسَالَة, chapitres 9 et 10, p. 32 et 35. Lecture : Hamad Al-Duraihim", d=[
+ dict(t="mot", q=1, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ", f="Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est le Messager de Dieu")],
+ s="رِسَالَة, chapitre 9, p. 32. Lecture humaine : archive.org, « Shahadah »", d=[
  ("Maintenant, les deux moitiés ensemble. Écoute, puis répète.", .6),
- ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 9.0),
+ ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 9.0),
  ("Encore une fois.", .5),
- ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 9.0)]),
+ ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 9.0)]),
 dict(p=5, h="Où l'entend-on ?", e=[
- dict(t="pt", q=1, x="Dans la prière, en position assise : c'est le تَشَهُّد (chapitre 10, p. 35)"),
- dict(t="pt", q=3, x="Dans l'appel à la prière : « Muhammad est le Messager de Dieu » (chapitre 9, p. 32)")],
+ dict(t="pt", q=1, x="Dans l'appel à la prière : les deux mêmes témoignages (chapitre 9, p. 32)"),
+ dict(t="pt", q=2, x="Dans la prière, en position assise : une forme plus longue, le تَشَهُّد (chapitre 10, p. 35)")],
  s="رِسَالَة. "+B, d=[
  ("Tu retrouveras ces mots tous les jours.", .4),
- ("Dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. Il contient la شَهَادَة, mais c'est un autre mot.", .5),
- ("Le livre y ajoute, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.", .6),
- ("Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.", .9)]),
+ ("D'abord, dans l'appel à la prière. Ce sont les deux mêmes témoignages.", .5),
+ ("Ensuite, dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. La forme y est plus longue.", .6),
+ ("Nous l'apprendrons avec la prière. Pour l'instant, retiens la forme courte.", .9)]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Le Coran est-il la parole d'un homme ?", y="Non, c'est la parole de Dieu"),
  dict(t="qu", q=3, r=4, x="Que veut dire le mot رَسُول ?", y="Envoyé, messager"),
@@ -163,11 +163,11 @@ SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du do
 > البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ
 > ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ
 
-**Risâla, chapitres 9 et 10**
+**Risâla, chapitre 9**
 > أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ
-> وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ'''
-RELECTEUR = '''- La shahada est donnée avec « Son serviteur et Son Envoyé », forme du tachahhoud (lecture humaine de Hamad Al-Duraihim). Dans le chapitre 10, le livre ajoute « unique, sans associé » après la première moitié : la leçon le dit. Cela convient-il ?
+> أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ'''
+RELECTEUR = '''- La shahada est donnée dans sa forme courte, avec les mots de l'appel à la prière (chapitre 9, p. 32) ; le « et » (وَ) entre les deux moitiés n'est pas dans ce passage du livre. La forme longue du tachahhoud est seulement annoncée. Cela convient-il ?
 - La leçon ne dit pas que prononcer la shahada avec foi fait entrer dans l'islam, ni comment se passe une conversion. Faut-il l'ajouter, et avec quels mots ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?
-- « Personne ne peut plus dire : je ne savais pas », « il adore Dieu, on ne l'adore pas » : ces explications courtes sont de nous. Conviennent-elles ?
+- « Personne ne peut plus dire : je ne savais pas », « il transmet le message de Dieu » : ces explications courtes sont de nous. Conviennent-elles ?
 - « Le ciel, la terre, les hommes ont été créés. La parole de Dieu, non » : cette explication du Coran incréé convient-elle à des débutants ?'''

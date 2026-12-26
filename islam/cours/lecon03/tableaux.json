@@ -21,8 +21,9 @@
   }
  ],
  "phon": {
+  "أَشْهَدُ": "ach-hadou",
   "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ": "ach-hadou an lâ ilâha illa Llâh",
-  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ": "ach-hadou an lâ ilâha illa Llâh, wa ach-hadou anna Mouhammadan ‘abdouhou wa rasoûlouh",
+  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ": "ach-hadou an lâ ilâha illa Llâh, wa ach-hadou anna Mouhammadan rasoûlou Llâh",
   "البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ": "al-bâ‘ithou r-rousoula ilayhim li-iqâmati l-houjjati ‘alayhim",
   "الرِّسَالَة": "ar-Risâla",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
@@ -30,18 +31,17 @@
   "تَشَهُّد": "tachahhoud",
   "ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ": "thoumma khatama r-risâlata wa n-nidhârata wa n-noubouwwata bi-Mouhammadin nabiyyih",
   "رَسُول": "rasoûl",
+  "رَسُولُ اللَّهِ": "rasoûlou Llâh",
   "رِسَالَة": "Risâla",
   "شَهَادَة": "chahâda",
   "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "salla Llâhou ‘alayhi wa sallam",
-  "عَبْدُهُ": "‘abdouh",
   "كَلَّمَ مُوسَى بِكَلَامِهِ": "kallama Moûsâ bi-kalâmih",
   "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
   "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا ۝٤٠": "Mâ kâna Mouhammadoun abâ ahadin min rijâlikoum, wa lâkin rasoûla Llâhi wa khâtama n-nabiyyîn, wa kâna Llâhou bi-koulli chay’in ‘alîmâ.",
   "مُحَمَّد": "Mouhammad",
-  "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ": "wa ach-hadou anna Mouhammadan ‘abdouhou wa rasoûlouh",
+  "وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ": "wa ach-hadou anna Mouhammadan rasoûlou Llâh",
   "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ": "wa anna l-Qour’âna kalâmou Llâhi laysa bi-makhloûq",
   "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ": "wa anzala ‘alayhi kitâbahou l-hakîm, wa charaha bihi dînahou l-qawîm",
-  "وَرَسُولُهُ": "wa rasoûlouh",
   "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ ۝٢٥": "Wa mâ arsalnâ min qablika min rasoûlin illâ noûhî ilayhi annahou lâ ilâha illâ ana fa‘boudoûn."
  },
  "tableaux": [
@@ -228,24 +228,24 @@
   },
   {
    "p": 5,
-   "h": "Serviteur et envoyé",
+   "h": "Le Messager de Dieu",
    "e": [
     {
      "t": "lig",
      "q": 1,
-     "a": "عَبْدُهُ",
-     "f": "Son serviteur",
-     "s": "Il adore Dieu : on ne l'adore pas"
+     "a": "أَشْهَدُ",
+     "f": "Je témoigne",
+     "s": "Le mot revient dans les deux moitiés"
     },
     {
      "t": "lig",
      "q": 2,
-     "a": "وَرَسُولُهُ",
-     "f": "et son envoyé",
+     "a": "رَسُولُ اللَّهِ",
+     "f": "Le Messager de Dieu",
      "s": "Il transmet le message de Dieu"
     }
    ],
-   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -271,15 +271,15 @@
     {
      "t": "mot",
      "q": 1,
-     "a": "وَأَشْهَدُ أَنَّ مُحَمَّدًا<br>عَبْدُهُ وَرَسُولُهُ",
-     "f": "« Je témoigne que Muhammad est son serviteur et son Envoyé »"
+     "a": "وَأَشْهَدُ أَنَّ مُحَمَّدًا<br>رَسُولُ اللَّهِ",
+     "f": "« Je témoigne que Muhammad est le Messager de Dieu »"
     },
     {
      "t": "rep",
      "q": 1
     }
    ],
-   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -288,11 +288,11 @@
     {
      "t": "mot",
      "q": 1,
-     "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
-     "f": "Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est son serviteur et son Envoyé"
+     "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+     "f": "Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est le Messager de Dieu"
     }
    ],
-   "s": "رِسَالَة, chapitres 9 et 10, p. 32 et 35. Lecture : Hamad Al-Duraihim"
+   "s": "رِسَالَة, chapitre 9, p. 32. Lecture humaine : archive.org, « Shahadah »"
   },
   {
    "p": 5,
@@ -301,12 +301,12 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Dans la prière, en position assise : c'est le تَشَهُّد (chapitre 10, p. 35)"
+     "x": "Dans l'appel à la prière : les deux mêmes témoignages (chapitre 9, p. 32)"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "Dans l'appel à la prière : « Muhammad est le Messager de Dieu » (chapitre 9, p. 32)"
+     "q": 2,
+     "x": "Dans la prière, en position assise : une forme plus longue, le تَشَهُّد (chapitre 10, p. 35)"
     }
    ],
    "s": "رِسَالَة. Trad. L. Bercher, revue par M. Zawi"
