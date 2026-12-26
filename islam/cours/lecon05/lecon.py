@@ -58,7 +58,7 @@ dict(p=3, h="Le mot à retenir", e=[
 dict(p=4, h="La faute n'efface pas la foi", e=[
  dict(t="cit", q=1, a="وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ<br>مِنْ أَهْلِ القِبْلَةِ", f="« le péché ne suffit point à rendre les Musulmans infidèles »")],
  s=C1 % 20, d=[
- ("Quatrième partie : quelques points auxquels croit le musulman. Le premier rassure beaucoup de monde.", .5),
+ ("Quatrième partie : quelques points auxquels croit le musulman. Commençons par celui qui rassure beaucoup de monde.", .5),
  ("وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ.", .8),
  ("« Le péché ne suffit point à rendre les Musulmans infidèles. »", .7),
  ("Celui qui commet une faute reste donc musulman. Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.", .9)]),

@@ -344,23 +344,11 @@
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "À toi. D'abord le début : أَسْتَغْفِرُكَ.",
-  "silence": 3.0
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "Puis la fin : وَأَتُوبُ إِلَيْكَ.",
-  "silence": 3.0
- },
- {
-  "id": "t16p4",
-  "scene": 16,
-  "texte": "Et maintenant, la phrase entière : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
+  "texte": "À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
   "silence": 4.5
  },
  {
-  "id": "t16p5",
+  "id": "t16p3",
   "scene": 16,
   "texte": "Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
   "silence": 4.5

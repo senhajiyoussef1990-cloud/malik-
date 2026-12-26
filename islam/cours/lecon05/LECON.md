@@ -58,7 +58,7 @@ Le mot de cette leçon est نِيَّة. C'est l'intention. Écoute, puis répè
 
 **La faute n'efface pas la foi**
 
-Quatrième partie : quelques points auxquels croit le musulman. Le premier rassure beaucoup de monde. وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ. « Le péché ne suffit point à rendre les Musulmans infidèles. » Celui qui commet une faute reste donc musulman. Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.
+Quatrième partie : quelques points auxquels croit le musulman. Commençons par celui qui rassure beaucoup de monde. وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ. « Le péché ne suffit point à rendre les Musulmans infidèles. » Celui qui commet une faute reste donc musulman. Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.
 
 *Source : رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi*
 

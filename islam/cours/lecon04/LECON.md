@@ -109,9 +109,9 @@ Et l'auteur donne au croyant ce conseil. « Qu'il ne désespère point de la mis
 
 **Demander pardon**
 
-Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. » À toi. D'abord le début : أَسْتَغْفِرُكَ. [silence 3 s] Puis la fin : وَأَتُوبُ إِلَيْكَ. [silence 3 s] Et maintenant, la phrase entière : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
+Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. » À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
 
-*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
 
 **Vérifions**
 

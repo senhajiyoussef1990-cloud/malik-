@@ -9,9 +9,9 @@ HZ = 24000; AR = r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]"; ALLAH = 
 nu = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if c.isascii() and c.isalnum())
 arabe = lambda s: bool(re.search(AR, s))
 # mots que le modèle prononce mal s'ils sont écrits normalement : écritures à essayer tour à tour
-ECRIRE = {"Lis": ["Lit", "Li"], "Dis": ["Dit", "Di"], "fils": ["fisse", "fiss"], "sourate": ["sourate", "sourate", "sourat", "sou-rate"]}
+ECRIRE = {"Lis": ["Lit", "Li"], "Dis": ["Dit", "Di"], "fils": ["fisse", "fiss", "fisce", "fice"], "sourate": ["sourate", "sourate", "sourat", "sou-rate"]}
 CLES = {"lis", "sourate", "islam", "sunnite", "malikite", "dieu", "prophete"}      # doivent être reconnus à la réécoute
-SONNE = {"dit": "dis", "di": "dis", "lit": "lis", "lits": "lis", "li": "lis", "lou": "loue", "fisse": "fils", "fiss": "fils", "fil": "fils", "loues": "loue", "sunit": "sunnite", "sunnites": "sunnite"}
+SONNE = {"dit": "dis", "di": "dis", "lit": "lis", "lits": "lis", "li": "lis", "lou": "loue", "fisse": "fils", "fiss": "fils", "fisce": "fils", "fice": "fils", "loues": "loue", "sunit": "sunnite", "sunnites": "sunnite"}
 son_de = lambda w: SONNE.get(nu(w), nu(w))
 mots_de = lambda s: [m for m in re.findall(r"[^\s'’\-]+['’]?", s) if nu(m)]
 def lire(b, entree="-"): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", entree, "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"], input=b, stdout=subprocess.PIPE, check=True).stdout, np.float32)
@@ -109,12 +109,12 @@ def main():
             note -= .3 * (not calme) + .15 * (not fin_nette)
             if bords is not None:                                   # liaisons : celles qu'on n'entend pas font refaire la phrase
                 b = [0] + bords + [len(x)]; L = [z for i, m in enumerate(faux) if not arabe(bloc[i][1]) and attendues(m)[1] and b[i + 1] - b[i] > HZ // 3 for z in O.entendre(en16(x[b[i]:b[i + 1]]), m)]; sans = [z for z in L if z[4] <= 0]
-                douteux = [z for i, m in enumerate(faux) if not arabe(bloc[i][1]) and b[i + 1] - b[i] > HZ // 2 for z in mal_dits(m, O.transcrire(en16(x[b[i]:b[i + 1]])))]; note -= .03 * min(4, len(douteux))
+                douteux = [z for i, m in enumerate(faux) if not arabe(bloc[i][1]) and b[i + 1] - b[i] > HZ // 2 for z in mal_dits(m, O.transcrire(en16(x[b[i]:b[i + 1]])))]; graves = [z for z in douteux if z[0] in ECRIRE]; note -= .03 * min(4, len(douteux)) + .15 * len(graves)
                 print("   sons douteux :", [f"{z[0]} ({z[2]})" for z in douteux]) if douteux else None
                 oubli |= {z[:3] for z in sans}; note -= sum(.12 if z[3] == 2 else .05 for z in sans); print("   liaisons absentes :", [f"{z[0]}‿{z[1]}" for z in sans]) if sans else None
             print(f"  essai {g} {'silence' if calme else 'PAS DE SILENCE'} {'' if fin_nette else 'FIN COUPÉE'} note {note:.2f} coupes {'ok' if bords is not None else 'non'}", flush=True)
             if bords is not None and (mieux is None or note > mieux[0]): mieux = (note, x, att, t, bords, sans)
-            if bords is not None and note > .93 and not sans: break
+            if bords is not None and note > .93 and not sans and not graves: break
         if not mieux or (len(bloc) > 1 and mieux[0] < .75 and any(arabe(m) for _, m in bloc)): return None      # jamais de coupe en plein mot
         note, x, att, t, bords, sans = mieux
         for q, _ in bloc: manquent[q] = [f"{z[0]}‿{z[1]}" for z in sans]

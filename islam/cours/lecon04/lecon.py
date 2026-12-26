@@ -112,12 +112,10 @@ dict(p=5, h="Ne jamais désespérer", e=[
  ("Quoi que tu aies fait, tu peux donc toujours revenir vers lui.", .9)]),
 dict(p=5, h="Demander pardon", e=[
  dict(t="mot", q=1, a="أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ", f="« Je sollicite ton pardon et t'adresse ma repentance »"), dict(t="rep", q=2)],
- s="رِسَالَة, chapitre 43, p. 132. " + B, d=[
+ s="رِسَالَة, chapitre 43, p. 132. " + B + ". Lecture : Hamad Al-Duraihim", d=[
  ("Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.", .5),
  ("أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. »", .8),
- ("À toi. D'abord le début : أَسْتَغْفِرُكَ.", 3.0),
- ("Puis la fin : وَأَتُوبُ إِلَيْكَ.", 3.0),
- ("Et maintenant, la phrase entière : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5),
+ ("À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5),
  ("Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5)]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Que pèseront les balances ?", y="Les actions des hommes"),
