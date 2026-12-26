@@ -444,7 +444,7 @@
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Saluer le premier, est-ce obligatoire, ou recommandé ?",
+  "texte": "Saluer le premier, est-ce obligatoire ou recommandé ?",
   "silence": 4.0,
   "mots": [
    {
@@ -464,27 +464,27 @@
    },
    {
     "mot": "est",
-    "t": 1.478,
+    "t": 1.318,
     "d": 0.2
    },
    {
     "mot": "ce",
+    "t": 1.418,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire",
     "t": 1.558,
     "d": 0.2
    },
    {
-    "mot": "obligatoire,",
-    "t": 1.758,
-    "d": 0.2
-   },
-   {
     "mot": "ou",
-    "t": 2.398,
+    "t": 2.098,
     "d": 0.2
    },
    {
     "mot": "recommandé",
-    "t": 2.918,
+    "t": 2.338,
     "d": 0.2
    }
   ],
@@ -492,11 +492,12 @@
    [
     false,
     0,
-    86574
+    73395
    ]
   ],
-  "duree": 3.607,
-  "entendu": "saluer le premier S obligatoire ou recommandé."
+  "liaisons_absentes": [],
+  "duree": 3.058,
+  "entendu": "Salut et le premier, est-ce obligatoire ou recommandé ?"
  },
  {
   "id": "t02p4",
@@ -658,6 +659,101 @@
   "entendu": "ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit."
  },
  {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.284,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.403,
+    "d": 0.2
+   },
+   {
+    "mot": "propositions",
+    "t": 0.524,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.144,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche",
+    "t": 1.384,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 1.644,
+    "d": 0.2
+   },
+   {
+    "mot": "exprimer",
+    "t": 1.764,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.584,
+    "d": 0.2
+   },
+   {
+    "mot": "auxquelles",
+    "t": 2.764,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.064,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 3.204,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 3.424,
+    "d": 0.2
+   },
+   {
+    "mot": "croire.",
+    "t": 3.644,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101844
+   ]
+  ],
+  "liaisons_absentes": [
+   "doit‿exprimer"
+  ],
+  "duree": 4.244,
+  "entendu": "Ce sont des propositions que la bouche doit exprimer et auxquelles le cœur doit croire."
+ },
+ {
   "id": "t03p2",
   "scene": 3,
   "texte": "Et voici les premiers mots du chapitre.",
@@ -749,7 +845,7 @@
  {
   "id": "t03p4",
   "scene": 3,
-  "texte": "« La croyance, que le cœur doit contenir, et la bouche proclamer. »",
+  "texte": "« La croyance, que le cœur doit contenir et la bouche proclamer. »",
   "silence": 0.7,
   "mots": [
    {
@@ -769,42 +865,42 @@
    },
    {
     "mot": "le",
-    "t": 1.288,
+    "t": 1.228,
     "d": 0.2
    },
    {
     "mot": "cœur",
-    "t": 1.448,
+    "t": 1.388,
     "d": 0.2
    },
    {
     "mot": "doit",
-    "t": 1.728,
+    "t": 1.648,
     "d": 0.2
    },
    {
-    "mot": "contenir,",
-    "t": 1.948,
+    "mot": "contenir",
+    "t": 1.888,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 2.198,
+    "t": 2.138,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.208,
+    "t": 2.848,
     "d": 0.2
    },
    {
     "mot": "bouche",
-    "t": 3.328,
+    "t": 2.968,
     "d": 0.2
    },
    {
     "mot": "proclamer.",
-    "t": 3.578,
+    "t": 3.218,
     "d": 0.2
    }
   ],
@@ -812,10 +908,11 @@
    [
     false,
     0,
-    104840
+    95240
    ]
   ],
-  "duree": 4.368,
+  "liaisons_absentes": [],
+  "duree": 3.968,
   "entendu": "la croyance que le cœur doit contenir et la bouche proclamée."
  },
  {
@@ -1046,6 +1143,94 @@
   ],
   "duree": 8.864,
   "entendu": "Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le prophète."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Il lui demande ce qu'est la foi. La réponse tient en six points.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.327,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.767,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.947,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.067,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 1.227,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 2.167,
+    "d": 0.2
+   },
+   {
+    "mot": "réponse",
+    "t": 2.287,
+    "d": 0.2
+   },
+   {
+    "mot": "tient",
+    "t": 2.607,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.067,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 3.207,
+    "d": 0.2
+   },
+   {
+    "mot": "points.",
+    "t": 3.427,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93887
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.912,
+  "entendu": "Il lui demande ce qu'est la foi. La réponse tient en 6 points."
  },
  {
   "id": "t04p2",
@@ -1283,6 +1468,139 @@
   ],
   "duree": 3.561,
   "entendu": "et à croire à la prédestination du mal comme du bien."
+ },
+ {
+  "id": "t04p8",
+  "scene": 4,
+  "texte": "Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend : la foi en Dieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Six",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "points,",
+    "t": 0.238,
+    "d": 0.2
+   },
+   {
+    "mot": "donc.",
+    "t": 0.858,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 1.278,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.378,
+    "d": 0.2
+   },
+   {
+    "mot": "étudierons",
+    "t": 1.518,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.138,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.438,
+    "d": 0.2
+   },
+   {
+    "mot": "un.",
+    "t": 2.658,
+    "d": 0.2
+   },
+   {
+    "mot": "Aujourd'",
+    "t": 3.378,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 4.058,
+    "d": 0.2
+   },
+   {
+    "mot": "prenons",
+    "t": 4.118,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.478,
+    "d": 0.2
+   },
+   {
+    "mot": "premier,",
+    "t": 4.598,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 5.438,
+    "d": 0.2
+   },
+   {
+    "mot": "dont",
+    "t": 5.618,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 5.898,
+    "d": 0.2
+   },
+   {
+    "mot": "dépend",
+    "t": 6.118,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.898,
+    "d": 0.2
+   },
+   {
+    "mot": "foi",
+    "t": 7.058,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 7.338,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 7.658,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    193504
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.063,
+  "entendu": "6 points, donc nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend, la foi en Dieu."
  },
  {
   "id": "t05p0",
@@ -1744,7 +2062,7 @@
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne, et point d'associé. »",
+  "texte": "« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. »",
   "silence": 0.8,
   "mots": [
    {
@@ -1759,7 +2077,7 @@
    },
    {
     "mot": "a",
-    "t": 0.227,
+    "t": 0.207,
     "d": 0.2
    },
    {
@@ -1794,67 +2112,67 @@
    },
    {
     "mot": "point",
-    "t": 2.427,
+    "t": 2.287,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.527,
+    "t": 2.387,
     "d": 0.2
    },
    {
     "mot": "fils",
-    "t": 2.777,
+    "t": 2.637,
     "d": 0.2
    },
    {
     "mot": "ni",
-    "t": 3.307,
+    "t": 2.807,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.487,
+    "t": 2.987,
     "d": 0.2
    },
    {
     "mot": "père,",
-    "t": 3.737,
+    "t": 3.237,
     "d": 0.2
    },
    {
     "mot": "point",
-    "t": 4.467,
+    "t": 3.987,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.627,
+    "t": 4.067,
     "d": 0.2
    },
    {
-    "mot": "compagne,",
-    "t": 4.877,
+    "mot": "compagne",
+    "t": 4.207,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 5.507,
+    "t": 4.667,
     "d": 0.2
    },
    {
     "mot": "point",
-    "t": 5.647,
+    "t": 5.067,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 5.847,
+    "t": 5.247,
     "d": 0.2
    },
    {
     "mot": "associé.",
-    "t": 6.097,
+    "t": 5.497,
     "d": 0.2
    }
   ],
@@ -1862,11 +2180,12 @@
    [
     false,
     0,
-    154722
+    141282
    ]
   ],
-  "duree": 6.447,
-  "entendu": "Il n'a point de pareil, point d'égal, point de fil, ni de paire, point de compagnie et point d'associer."
+  "liaisons_absentes": [],
+  "duree": 5.887,
+  "entendu": "Il n'a point de pareil, point d'égal, point de fil ni de paire, point de compagne et point d'associer."
  },
  {
   "id": "t06p3",
@@ -3146,6 +3465,99 @@
   "entendu": "يعتبر المتفكرون بآياته ولا يتفكرون في مائية ذاته"
  },
  {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "« Ceux qui réfléchissent tirent un enseignement de ses signes. Ils ne peuvent approfondir son essence. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Ceux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.321,
+    "d": 0.2
+   },
+   {
+    "mot": "réfléchissent",
+    "t": 0.381,
+    "d": 0.2
+   },
+   {
+    "mot": "tirent",
+    "t": 0.981,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.281,
+    "d": 0.2
+   },
+   {
+    "mot": "enseignement",
+    "t": 1.381,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.091,
+    "d": 0.2
+   },
+   {
+    "mot": "signes.",
+    "t": 2.121,
+    "d": 0.2
+   },
+   {
+    "mot": "Ils",
+    "t": 3.201,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.281,
+    "d": 0.2
+   },
+   {
+    "mot": "peuvent",
+    "t": 3.421,
+    "d": 0.2
+   },
+   {
+    "mot": "approfondir",
+    "t": 3.621,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.281,
+    "d": 0.2
+   },
+   {
+    "mot": "essence.",
+    "t": 4.401,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120033
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.001,
+  "entendu": "Ceux qui réfléchissent tirent un enseignement de ces signes. Ils ne peuvent approfondir son essence."
+ },
+ {
   "id": "t10p3",
   "scene": 10,
   "texte": "Il y a donc deux choses. Réfléchir aux signes de Dieu : oui.",
@@ -3725,7 +4137,7 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "En voici le sens : « Nous avons effectivement créé l'homme, et Nous savons ce que son âme lui suggère, et Nous sommes plus près de lui que sa veine jugulaire. »",
+  "texte": "En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. »",
   "silence": 1.0,
   "mots": [
    {
@@ -3755,127 +4167,127 @@
    },
    {
     "mot": "avons",
-    "t": 1.345,
+    "t": 1.365,
     "d": 0.2
    },
    {
     "mot": "effectivement",
-    "t": 1.605,
+    "t": 1.625,
     "d": 0.2
    },
    {
     "mot": "créé",
-    "t": 2.085,
+    "t": 1.985,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 2.705,
+    "t": 2.725,
     "d": 0.2
    },
    {
-    "mot": "homme,",
-    "t": 2.805,
+    "mot": "homme",
+    "t": 2.825,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.005,
+    "t": 3.045,
     "d": 0.2
    },
    {
     "mot": "Nous",
-    "t": 3.385,
+    "t": 3.485,
     "d": 0.2
    },
    {
     "mot": "savons",
-    "t": 3.505,
+    "t": 3.625,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 3.945,
+    "t": 4.125,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 4.045,
+    "t": 4.285,
     "d": 0.2
    },
    {
     "mot": "son",
-    "t": 4.185,
+    "t": 4.425,
     "d": 0.2
    },
    {
     "mot": "âme",
-    "t": 4.325,
+    "t": 4.625,
     "d": 0.2
    },
    {
     "mot": "lui",
-    "t": 4.645,
+    "t": 4.965,
     "d": 0.2
    },
    {
-    "mot": "suggère,",
-    "t": 4.765,
+    "mot": "suggère",
+    "t": 5.105,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 5.385,
+    "t": 5.765,
     "d": 0.2
    },
    {
     "mot": "Nous",
-    "t": 5.825,
+    "t": 5.965,
     "d": 0.2
    },
    {
     "mot": "sommes",
-    "t": 5.925,
+    "t": 6.065,
     "d": 0.2
    },
    {
     "mot": "plus",
-    "t": 6.145,
+    "t": 6.265,
     "d": 0.2
    },
    {
     "mot": "près",
-    "t": 6.365,
+    "t": 6.485,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 6.565,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
     "t": 6.705,
     "d": 0.2
    },
    {
+    "mot": "lui",
+    "t": 6.845,
+    "d": 0.2
+   },
+   {
     "mot": "que",
-    "t": 6.905,
+    "t": 7.045,
     "d": 0.2
    },
    {
     "mot": "sa",
-    "t": 7.105,
+    "t": 7.305,
     "d": 0.2
    },
    {
     "mot": "veine",
-    "t": 7.285,
+    "t": 7.545,
     "d": 0.2
    },
    {
     "mot": "jugulaire.",
-    "t": 7.525,
+    "t": 7.805,
     "d": 0.2
    }
   ],
@@ -3883,10 +4295,11 @@
    [
     false,
     0,
-    200982
+    204599
    ]
   ],
-  "duree": 8.374,
+  "liaisons_absentes": [],
+  "duree": 8.525,
   "entendu": "En voici le sens, nous avons effectivement créé l'homme et nous savons ce que son âme lui suggère et nous sommes plus près de lui que sa veine jugulaire."
  },
  {
@@ -4255,6 +4668,99 @@
   "entendu": "Al Qadir Le tout puissant"
  },
  {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Cinquième partie : la pratique. Le cœur croit en un Dieu unique. Que dit la langue ?",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.298,
+    "d": 0.2
+   },
+   {
+    "mot": "pratique.",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 2.438,
+    "d": 0.2
+   },
+   {
+    "mot": "croit",
+    "t": 2.718,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.968,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.218,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 3.438,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 3.918,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 4.838,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 4.958,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.078,
+    "d": 0.2
+   },
+   {
+    "mot": "langue",
+    "t": 5.238,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    134825
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.618,
+  "entendu": "cinquième partie, la pratique. Le cœur croit en une Dieu unique. Que dit la langue ?"
+ },
+ {
   "id": "t14p1",
   "scene": 14,
   "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
@@ -4414,6 +4920,104 @@
   ],
   "duree": 2.19,
   "entendu": "La seconde, sauf Dieu."
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Notre livre la traduit par ces mots : « Il n'y a d'autre divinité que Dieu. »",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Notre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.264,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.664,
+    "d": 0.2
+   },
+   {
+    "mot": "traduit",
+    "t": 0.904,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 1.514,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 1.664,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.384,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.464,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.604,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.664,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.704,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 2.954,
+    "d": 0.2
+   },
+   {
+    "mot": "divinité",
+    "t": 3.204,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.604,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 3.764,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102764
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.282,
+  "entendu": "Notre livre l'a traduit par ses mots. Il n'y a d'autres divinités que Dieu."
  },
  {
   "id": "t15p0",
@@ -4714,6 +5318,94 @@
   "entendu": "et on l'a dit auprès de celui qui va mourir pour la lui rappeler."
  },
  {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écouter.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Apprenons",
+    "t": 0.024,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.724,
+    "d": 0.2
+   },
+   {
+    "mot": "prononcer.",
+    "t": 0.784,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 1.864,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.964,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 2.084,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 2.164,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.464,
+    "d": 0.2
+   },
+   {
+    "mot": "curiosité,",
+    "t": 2.644,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.504,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 3.564,
+    "d": 0.2
+   },
+   {
+    "mot": "simplement",
+    "t": 3.744,
+    "d": 0.2
+   },
+   {
+    "mot": "écouter.",
+    "t": 4.304,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111933
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.664,
+  "entendu": "Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement t'écouter."
+ },
+ {
   "id": "t16p1",
   "scene": 16,
   "texte": "À toi. Répète : لَا إِلَٰهَ إِلَّا اللَّهُ.",
@@ -4924,7 +5616,7 @@
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "Première question. Dieu a-t-il un égal, ou un associé ?",
+  "texte": "Première question. Dieu a-t-il un égal ou un associé ?",
   "silence": 4.0,
   "mots": [
    {
@@ -4939,47 +5631,47 @@
    },
    {
     "mot": "Dieu",
-    "t": 1.311,
+    "t": 1.271,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 1.691,
+    "t": 1.571,
     "d": 0.2
    },
    {
     "mot": "t",
-    "t": 2.031,
+    "t": 1.811,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 2.151,
+    "t": 1.951,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 2.271,
+    "t": 2.091,
     "d": 0.2
    },
    {
-    "mot": "égal,",
-    "t": 2.371,
+    "mot": "égal",
+    "t": 2.211,
     "d": 0.2
    },
    {
     "mot": "ou",
-    "t": 2.731,
+    "t": 2.551,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 3.371,
+    "t": 3.271,
     "d": 0.2
    },
    {
     "mot": "associé",
-    "t": 3.511,
+    "t": 3.391,
     "d": 0.2
    }
   ],
@@ -4987,16 +5679,17 @@
    [
     false,
     0,
-    99014
+    94346
    ]
   ],
-  "duree": 4.126,
+  "liaisons_absentes": [],
+  "duree": 3.931,
   "entendu": "Première question, Dieu a-t-il un égal ou un associé ?"
  },
  {
   "id": "t17p2",
   "scene": 17,
-  "texte": "Non. Ni égal, ni associé.",
+  "texte": "Non. Ni égal ni associé.",
   "silence": 0.8,
   "mots": [
    {
@@ -5006,22 +5699,22 @@
    },
    {
     "mot": "Ni",
-    "t": 0.777,
+    "t": 1.032,
     "d": 0.2
    },
    {
-    "mot": "égal,",
-    "t": 1.037,
+    "mot": "égal",
+    "t": 1.312,
     "d": 0.2
    },
    {
     "mot": "ni",
-    "t": 1.877,
+    "t": 1.972,
     "d": 0.2
    },
    {
     "mot": "associé.",
-    "t": 2.077,
+    "t": 2.072,
     "d": 0.2
    }
   ],
@@ -5029,11 +5722,12 @@
    [
     false,
     0,
-    66692
+    64140
    ]
   ],
-  "duree": 2.779,
-  "entendu": "Non, ni égal, ni associé."
+  "liaisons_absentes": [],
+  "duree": 2.672,
+  "entendu": "Non. Ni égal, ni associé."
  },
  {
   "id": "t17p3",
@@ -5185,6 +5879,59 @@
   ],
   "duree": 2.944,
   "entendu": "Troisième question, peut-on percer l'essence de Dieu ?"
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Non. Mais on réfléchit à ses signes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 0.856,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.136,
+    "d": 0.2
+   },
+   {
+    "mot": "réfléchit",
+    "t": 1.276,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.896,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.146,
+    "d": 0.2
+   },
+   {
+    "mot": "signes.",
+    "t": 2.146,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65835
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.743,
+  "entendu": "Non, mais on réfléchit à ses signes."
  },
  {
   "id": "t18p0",
@@ -5380,7 +6127,7 @@
  {
   "id": "t18p3",
   "scene": 18,
-  "texte": "Dans la leçon trois, nous continuerons ce chapitre, avec la parole de Dieu, et ses envoyés.",
+  "texte": "Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés.",
   "silence": 0.6,
   "mots": [
    {
@@ -5390,77 +6137,77 @@
    },
    {
     "mot": "la",
-    "t": 0.181,
+    "t": 0.184,
     "d": 0.2
    },
    {
     "mot": "leçon",
-    "t": 0.321,
+    "t": 0.324,
     "d": 0.2
    },
    {
     "mot": "trois,",
-    "t": 0.571,
+    "t": 0.574,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 1.141,
+    "t": 1.144,
     "d": 0.2
    },
    {
     "mot": "continuerons",
-    "t": 1.181,
+    "t": 1.204,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 1.861,
+    "t": 1.924,
     "d": 0.2
    },
    {
-    "mot": "chapitre,",
-    "t": 2.021,
+    "mot": "chapitre",
+    "t": 2.044,
     "d": 0.2
    },
    {
     "mot": "avec",
-    "t": 2.621,
+    "t": 2.544,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.181,
+    "t": 2.684,
     "d": 0.2
    },
    {
     "mot": "parole",
-    "t": 3.361,
+    "t": 2.844,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.661,
+    "t": 3.104,
     "d": 0.2
    },
    {
-    "mot": "Dieu,",
-    "t": 3.881,
+    "mot": "Dieu",
+    "t": 3.324,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 4.181,
+    "t": 3.584,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 4.601,
+    "t": 3.824,
     "d": 0.2
    },
    {
     "mot": "envoyés.",
-    "t": 4.741,
+    "t": 3.984,
     "d": 0.2
    }
   ],
@@ -5468,10 +6215,11 @@
    [
     false,
     0,
-    130554
+    110016
    ]
   ],
-  "duree": 5.44,
+  "liaisons_absentes": [],
+  "duree": 4.584,
   "entendu": "Dans la Leçon 3, nous continuerons ce chapitre avec la parole de Dieu et Ses envoyés."
  },
  {

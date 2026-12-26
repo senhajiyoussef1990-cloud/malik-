@@ -315,7 +315,7 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "texte": "Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ?",
   "silence": 4.0,
   "mots": [
    {
@@ -373,11 +373,12 @@
    [
     true,
     37827,
-    71516
+    71515
    ]
   ],
+  "liaisons_absentes": [],
   "duree": 2.98,
-  "entendu": "Que veut dire cette phrase ? L'Illaha illa Allah"
+  "entendu": "Que veut dire cette phrase ? La ilaha illa Allah"
  },
  {
   "id": "t02p2",
@@ -506,7 +507,7 @@
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier, et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.",
+  "texte": "Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.",
   "silence": 0.9,
   "mots": [
    {
@@ -516,112 +517,112 @@
    },
    {
     "mot": "Dieu,",
-    "t": 1.461,
+    "t": 1.441,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 1.961,
+    "t": 2.081,
     "d": 0.2
    },
    {
     "mot": "anges,",
-    "t": 2.041,
+    "t": 2.181,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 2.701,
+    "t": 3.021,
     "d": 0.2
    },
    {
     "mot": "livres,",
-    "t": 2.821,
+    "t": 3.161,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 3.381,
+    "t": 4.001,
     "d": 0.2
    },
    {
     "mot": "messagers,",
-    "t": 3.441,
+    "t": 4.081,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.321,
+    "t": 5.141,
     "d": 0.2
    },
    {
     "mot": "Jour",
-    "t": 4.401,
+    "t": 5.341,
     "d": 0.2
    },
    {
-    "mot": "Dernier,",
-    "t": 4.581,
+    "mot": "Dernier",
+    "t": 5.561,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 5.001,
+    "t": 5.981,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 5.501,
+    "t": 6.301,
     "d": 0.2
    },
    {
     "mot": "prédestination.",
-    "t": 5.621,
+    "t": 6.441,
     "d": 0.2
    },
    {
     "mot": "Aujourd'",
-    "t": 7.121,
+    "t": 8.181,
     "d": 0.2
    },
    {
     "mot": "hui,",
-    "t": 7.301,
+    "t": 8.361,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 7.801,
+    "t": 8.941,
     "d": 0.2
    },
    {
     "mot": "étudions",
-    "t": 7.861,
+    "t": 9.001,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 8.341,
+    "t": 9.501,
     "d": 0.2
    },
    {
     "mot": "livres",
-    "t": 8.481,
+    "t": 9.621,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 8.841,
+    "t": 9.981,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 9.041,
+    "t": 10.241,
     "d": 0.2
    },
    {
     "mot": "messagers.",
-    "t": 9.141,
+    "t": 10.341,
     "d": 0.2
    }
   ],
@@ -629,10 +630,11 @@
    [
     false,
     0,
-    233592
+    261135
    ]
   ],
-  "duree": 9.733,
+  "liaisons_absentes": [],
+  "duree": 10.881,
   "entendu": "6. Dieu, ses anges, ses livres, ses messagers, le jour dernier et la prédestination. Aujourd'hui, nous étudions les livres et les messagers."
  },
  {
@@ -1790,7 +1792,7 @@
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "C'est lui « qui leur a envoyé les Prophètes, afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »",
+  "texte": "C'est lui « qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »",
   "silence": 0.8,
   "mots": [
    {
@@ -1830,72 +1832,72 @@
    },
    {
     "mot": "les",
-    "t": 1.312,
+    "t": 1.292,
     "d": 0.2
    },
    {
-    "mot": "Prophètes,",
-    "t": 1.412,
+    "mot": "Prophètes",
+    "t": 1.392,
     "d": 0.2
    },
    {
     "mot": "afin",
-    "t": 2.332,
+    "t": 1.932,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 2.632,
+    "t": 2.112,
     "d": 0.2
    },
    {
     "mot": "ceux",
-    "t": 2.852,
+    "t": 2.352,
     "d": 0.2
    },
    {
     "mot": "ci",
-    "t": 3.032,
+    "t": 2.572,
     "d": 0.2
    },
    {
     "mot": "engagent,",
-    "t": 3.292,
+    "t": 2.812,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 4.072,
+    "t": 3.532,
     "d": 0.2
    },
    {
     "mot": "leur",
-    "t": 4.272,
+    "t": 3.752,
     "d": 0.2
    },
    {
     "mot": "témoignage,",
-    "t": 4.432,
+    "t": 3.892,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 5.392,
+    "t": 4.992,
     "d": 0.2
    },
    {
     "mot": "responsabilité",
-    "t": 5.492,
+    "t": 5.112,
     "d": 0.2
    },
    {
     "mot": "des",
-    "t": 6.352,
+    "t": 5.932,
     "d": 0.2
    },
    {
     "mot": "hommes.",
-    "t": 6.512,
+    "t": 6.072,
     "d": 0.2
    }
   ],
@@ -1903,11 +1905,12 @@
    [
     false,
     0,
-    166852
+    155332
    ]
   ],
-  "duree": 6.952,
-  "entendu": "C'est lui qui leur a envoyé les prophètes, afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes."
+  "liaisons_absentes": [],
+  "duree": 6.472,
+  "entendu": "C'est lui qui leur a envoyé les prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes."
  },
  {
   "id": "t06p3",
@@ -2009,7 +2012,7 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Et quel était leur message ? Le Coran répond, dans la sourate vingt et un.",
+  "texte": "Et quel était leur message ? Le Coran répond dans la sourate vingt et un.",
   "silence": 0.4,
   "mots": [
    {
@@ -2019,67 +2022,67 @@
    },
    {
     "mot": "quel",
-    "t": 0.126,
+    "t": 0.122,
     "d": 0.2
    },
    {
     "mot": "était",
-    "t": 0.366,
+    "t": 0.362,
     "d": 0.2
    },
    {
     "mot": "leur",
-    "t": 0.526,
+    "t": 0.522,
     "d": 0.2
    },
    {
     "mot": "message",
-    "t": 0.686,
+    "t": 0.682,
     "d": 0.2
    },
    {
     "mot": "Le",
-    "t": 1.886,
+    "t": 2.122,
     "d": 0.2
    },
    {
     "mot": "Coran",
-    "t": 2.136,
+    "t": 2.372,
     "d": 0.2
    },
    {
-    "mot": "répond,",
-    "t": 2.326,
+    "mot": "répond",
+    "t": 2.582,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 2.626,
+    "t": 2.862,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.006,
+    "t": 3.102,
     "d": 0.2
    },
    {
     "mot": "sourate",
-    "t": 3.146,
+    "t": 3.202,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 3.526,
+    "t": 3.642,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.613,
+    "t": 3.742,
     "d": 0.2
    },
    {
     "mot": "un.",
-    "t": 3.699,
+    "t": 3.842,
     "d": 0.2
    }
   ],
@@ -2087,10 +2090,11 @@
    [
     false,
     0,
-    99028
+    102772
    ]
   ],
-  "duree": 4.126,
+  "liaisons_absentes": [],
+  "duree": 4.282,
   "entendu": "et quel était leur message ? Le courant répond dans la sourate 21."
  },
  {
@@ -2864,7 +2868,7 @@
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Dieu « a clos la série des Prophètes, et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. »",
+  "texte": "Dieu « a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. »",
   "silence": 0.6,
   "mots": [
    {
@@ -2889,17 +2893,17 @@
    },
    {
     "mot": "série",
-    "t": 0.898,
+    "t": 0.878,
     "d": 0.2
    },
    {
     "mot": "des",
-    "t": 1.118,
+    "t": 1.138,
     "d": 0.2
    },
    {
-    "mot": "Prophètes,",
-    "t": 1.298,
+    "mot": "Prophètes",
+    "t": 1.318,
     "d": 0.2
    },
    {
@@ -2909,62 +2913,62 @@
    },
    {
     "mot": "mis",
-    "t": 2.128,
+    "t": 2.158,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 2.478,
+    "t": 2.298,
     "d": 0.2
    },
    {
     "mot": "terme",
-    "t": 2.698,
+    "t": 2.478,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 2.898,
+    "t": 2.738,
     "d": 0.2
    },
    {
     "mot": "leur",
-    "t": 3.038,
+    "t": 2.878,
     "d": 0.2
    },
    {
     "mot": "mission",
-    "t": 3.158,
+    "t": 2.998,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 3.458,
+    "t": 3.298,
     "d": 0.2
    },
    {
     "mot": "avertisseurs,",
-    "t": 3.708,
+    "t": 3.548,
     "d": 0.2
    },
    {
     "mot": "avec",
-    "t": 4.378,
+    "t": 4.198,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّد",
-    "t": 5.151,
+    "t": 4.877,
     "d": 0.2
    },
    {
     "mot": "son",
-    "t": 6.271,
+    "t": 5.997,
     "d": 0.2
    },
    {
     "mot": "Prophète.",
-    "t": 6.455,
+    "t": 6.162,
     "d": 0.2
    }
   ],
@@ -2972,21 +2976,22 @@
    [
     false,
     0,
-    122419
+    115851
    ],
    [
     true,
-    123619,
-    143302
+    117051,
+    136732
    ],
    [
     false,
-    150502,
-    169310
+    143932,
+    160855
    ]
   ],
-  "duree": 7.055,
-  "entendu": "Dieu a clôt la série des prophètes et mise un terme à leur mission d'avertisseur avec Mohamed, son prophète."
+  "liaisons_absentes": [],
+  "duree": 6.702,
+  "entendu": "Dieu a clôt la série des prophètes et mis un terme à leur mission d'avertisseur avec Mohamed, son prophète."
  },
  {
   "id": "t09p3",
@@ -3078,7 +3083,7 @@
  {
   "id": "t09p4",
   "scene": 9,
-  "texte": "Elle demande à Dieu de répandre sur lui ses bénédictions, et de lui accorder le salut.",
+  "texte": "Elle demande à Dieu de répandre sur lui ses bénédictions et de lui accorder le salut.",
   "silence": 0.9,
   "mots": [
    {
@@ -3088,77 +3093,77 @@
    },
    {
     "mot": "demande",
-    "t": 0.172,
+    "t": 0.17,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 0.492,
+    "t": 0.51,
     "d": 0.2
    },
    {
     "mot": "Dieu",
-    "t": 0.672,
+    "t": 0.67,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 0.852,
+    "t": 0.85,
     "d": 0.2
    },
    {
     "mot": "répandre",
-    "t": 1.032,
+    "t": 1.01,
     "d": 0.2
    },
    {
     "mot": "sur",
-    "t": 1.572,
+    "t": 1.57,
     "d": 0.2
    },
    {
     "mot": "lui",
-    "t": 1.772,
+    "t": 1.77,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 1.972,
+    "t": 1.97,
     "d": 0.2
    },
    {
-    "mot": "bénédictions,",
-    "t": 2.152,
+    "mot": "bénédictions",
+    "t": 2.17,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 2.832,
+    "t": 2.93,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.592,
+    "t": 3.21,
     "d": 0.2
    },
    {
     "mot": "lui",
-    "t": 3.732,
+    "t": 3.35,
     "d": 0.2
    },
    {
     "mot": "accorder",
-    "t": 3.872,
+    "t": 3.49,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.252,
+    "t": 3.91,
     "d": 0.2
    },
    {
     "mot": "salut.",
-    "t": 4.392,
+    "t": 4.05,
     "d": 0.2
    }
   ],
@@ -3166,10 +3171,11 @@
    [
     false,
     0,
-    116299
+    109680
    ]
   ],
-  "duree": 4.846,
+  "liaisons_absentes": [],
+  "duree": 4.57,
   "entendu": "Elle demande à Dieu de répandre sur lui ses bénédictions et de lui accorder le salut."
  },
  {
@@ -3267,7 +3273,7 @@
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu, et le dernier des prophètes. »",
+  "texte": "En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. »",
   "silence": 0.6,
   "mots": [
    {
@@ -3297,112 +3303,112 @@
    },
    {
     "mot": "n'",
-    "t": 2.388,
+    "t": 2.379,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 2.729,
+    "t": 2.701,
     "d": 0.2
    },
    {
     "mot": "jamais",
-    "t": 2.809,
+    "t": 2.781,
     "d": 0.2
    },
    {
     "mot": "été",
-    "t": 3.089,
+    "t": 3.001,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.469,
+    "t": 3.281,
     "d": 0.2
    },
    {
     "mot": "père",
-    "t": 3.669,
+    "t": 3.441,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.929,
+    "t": 3.641,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 4.149,
+    "t": 3.821,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 4.269,
+    "t": 3.921,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.329,
+    "t": 3.981,
     "d": 0.2
    },
    {
     "mot": "vos",
-    "t": 4.449,
+    "t": 4.101,
     "d": 0.2
    },
    {
     "mot": "hommes,",
-    "t": 4.609,
+    "t": 4.261,
     "d": 0.2
    },
    {
     "mot": "mais",
-    "t": 4.949,
+    "t": 4.801,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 5.489,
+    "t": 5.081,
     "d": 0.2
    },
    {
     "mot": "messager",
-    "t": 5.609,
+    "t": 5.181,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 6.029,
+    "t": 5.581,
     "d": 0.2
    },
    {
-    "mot": "Dieu,",
-    "t": 6.189,
+    "mot": "Dieu",
+    "t": 5.741,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 6.469,
+    "t": 5.991,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 6.849,
+    "t": 6.321,
     "d": 0.2
    },
    {
     "mot": "dernier",
-    "t": 6.969,
+    "t": 6.441,
     "d": 0.2
    },
    {
     "mot": "des",
-    "t": 7.289,
+    "t": 6.681,
     "d": 0.2
    },
    {
     "mot": "prophètes.",
-    "t": 7.449,
+    "t": 6.841,
     "d": 0.2
    }
   ],
@@ -3415,15 +3421,16 @@
    [
     true,
     36203,
-    56100
+    55890
    ],
    [
     false,
-    57300,
-    194144
+    57090,
+    180474
    ]
   ],
-  "duree": 8.089,
+  "liaisons_absentes": [],
+  "duree": 7.52,
   "entendu": "En voici le sens. Mohamed n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu est le dernier des prophètes."
  },
  {
@@ -4167,6 +4174,247 @@
   "entendu": "Et son envoyé, il nous transmet le message de Dieu."
  },
  {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.18,
+    "d": 0.2
+   },
+   {
+    "mot": "traduit",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.9,
+    "d": 0.2
+   },
+   {
+    "mot": "seconde",
+    "t": 1.06,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié",
+    "t": 1.6,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.94,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 2.3,
+    "d": 0.2
+   },
+   {
+    "mot": "Je",
+    "t": 3.2,
+    "d": 0.2
+   },
+   {
+    "mot": "témoigne",
+    "t": 3.28,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.72,
+    "d": 0.2
+   },
+   {
+    "mot": "مُحَمَّد",
+    "t": 4.229,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.1,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.227,
+    "d": 0.2
+   },
+   {
+    "mot": "serviteur",
+    "t": 5.367,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.067,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.167,
+    "d": 0.2
+   },
+   {
+    "mot": "Envoyé.",
+    "t": 6.287,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    100306
+   ],
+   [
+    true,
+    101506,
+    121189
+   ],
+   [
+    false,
+    122389,
+    165278
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.887,
+  "entendu": "Le livre traduit cette seconde ou moitié par ses mots. Je témoigne que... Mohamed. ...et son serviteur et son envoyé."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Apprenons-la pas à pas. Si tu es ici par curiosité, tu peux simplement écouter. D'abord, la première moitié.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Apprenons",
+    "t": 0.044,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.464,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.584,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.764,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 0.904,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 1.684,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 2.024,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 2.124,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.424,
+    "d": 0.2
+   },
+   {
+    "mot": "curiosité,",
+    "t": 2.624,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.744,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 3.804,
+    "d": 0.2
+   },
+   {
+    "mot": "simplement",
+    "t": 3.964,
+    "d": 0.2
+   },
+   {
+    "mot": "écouter.",
+    "t": 4.564,
+    "d": 0.2
+   },
+   {
+    "mot": "D'",
+    "t": 5.464,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 5.584,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.064,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 6.144,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié.",
+    "t": 6.424,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    165692
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.904,
+  "entendu": "Apprenons-la pas à pas. Si tu es ici par curiosité, tu peux simplement t'écouter. D'abord, la première moitié."
+ },
+ {
   "id": "t13p1",
   "scene": 13,
   "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.",
@@ -4585,7 +4833,7 @@
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique, et qu'il n'a point d'associé.",
+  "texte": "Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.",
   "silence": 0.6,
   "mots": [
    {
@@ -4620,107 +4868,107 @@
    },
    {
     "mot": "assis.",
-    "t": 1.604,
+    "t": 1.624,
     "d": 0.2
    },
    {
     "mot": "Le",
-    "t": 2.844,
+    "t": 2.704,
     "d": 0.2
    },
    {
     "mot": "livre",
-    "t": 2.924,
+    "t": 2.984,
     "d": 0.2
    },
    {
     "mot": "ajoute",
-    "t": 3.164,
+    "t": 3.244,
     "d": 0.2
    },
    {
     "mot": "alors,",
-    "t": 3.484,
+    "t": 3.684,
     "d": 0.2
    },
    {
     "mot": "après",
-    "t": 3.744,
+    "t": 3.924,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.244,
+    "t": 4.544,
     "d": 0.2
    },
    {
     "mot": "première",
-    "t": 4.384,
+    "t": 4.684,
     "d": 0.2
    },
    {
     "mot": "moitié,",
-    "t": 4.664,
+    "t": 4.944,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 5.144,
+    "t": 5.444,
     "d": 0.2
    },
    {
     "mot": "Dieu",
-    "t": 5.944,
+    "t": 6.064,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 6.144,
+    "t": 6.244,
     "d": 0.2
    },
    {
-    "mot": "unique,",
-    "t": 6.324,
+    "mot": "unique",
+    "t": 6.424,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 6.644,
+    "t": 6.724,
     "d": 0.2
    },
    {
     "mot": "qu'",
-    "t": 7.244,
+    "t": 7.004,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 7.364,
+    "t": 7.124,
     "d": 0.2
    },
    {
     "mot": "n'",
-    "t": 7.424,
+    "t": 7.184,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 7.544,
+    "t": 7.304,
     "d": 0.2
    },
    {
     "mot": "point",
-    "t": 7.564,
+    "t": 7.324,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 7.744,
+    "t": 7.524,
     "d": 0.2
    },
    {
     "mot": "associé.",
-    "t": 7.994,
+    "t": 7.774,
     "d": 0.2
    }
   ],
@@ -4728,10 +4976,11 @@
    [
     false,
     0,
-    201226
+    195463
    ]
   ],
-  "duree": 8.384,
+  "liaisons_absentes": [],
+  "duree": 8.144,
   "entendu": "dans la prière quand on est assis. Le livre ajoute alors après la première moitié que Dieu est unique et qu'il n'a point d'associer."
  },
  {
