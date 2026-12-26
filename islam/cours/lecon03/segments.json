@@ -1,0 +1,452 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans la troisième leçon.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Nous continuons le premier chapitre de notre livre, celui de la foi.",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "À la fin de cette leçon, tu comprendras la shahada tout entière, et tu apprendras à la dire en arabe.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Il n'y a d'autre divinité que Dieu.",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Et combien d'articles la foi compte-t-elle ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier, et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.",
+  "silence": 0.9
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie : la parole de Dieu. Le livre commence par un exemple.",
+  "silence": 0.5
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "كَلَّمَ مُوسَى بِكَلَامِهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "« Il a parlé à Moïse avec Sa Parole. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Moïse, que la paix soit sur lui, est un prophète. Dieu lui a parlé. La parole est donc un attribut de Dieu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Et le Coran ? Voici ce qu'il faut croire.",
+  "silence": 0.4
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "« Le Coran est la parole de Dieu, non point créée. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Le ciel, la terre, les hommes ont été créés. La parole de Dieu, non.",
+  "silence": 0.5
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.",
+  "silence": 0.9
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Un peu plus loin, l'auteur explique à quoi sert ce Livre.",
+  "silence": 0.4
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "« Dieu a révélé à son Prophète son Livre plein de sagesse. »",
+  "silence": 0.5
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "« Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Le Coran explique, et il guide.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "C'est lui « qui leur a envoyé les Prophètes, afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Autrement dit : quand le message est arrivé, personne ne peut plus dire : je ne savais pas.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Et quel était leur message ? Le Coran répond, dans la sourate vingt et un.",
+  "silence": 0.4
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Écoute, en suivant le texte à l'écran.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. »",
+  "silence": 1.0
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "C'est exactement ce que nous avons appris dans la leçon deux. Tous les envoyés ont apporté le même message : un seul Dieu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Le mot de cette leçon est رَسُول. Il veut dire : envoyé, messager.",
+  "silence": 0.8
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Écoute, puis répète : رَسُول.",
+  "silence": 3.0
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Encore une fois : رَسُول.",
+  "silence": 3.0
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Tu entends la ressemblance avec le titre de notre livre ? الرِّسَالَة, c'est le message, la lettre que l'on envoie.",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Quatrième partie. Qui est le dernier de ces envoyés ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Dieu « a clos la série des Prophètes, et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Quand on cite son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p4",
+  "scene": 9,
+  "texte": "Elle demande à Dieu de répandre sur lui ses bénédictions, et de lui accorder le salut.",
+  "silence": 0.9
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "La note du livre renvoie ici à un verset de la sourate trente-trois. Écoute.",
+  "silence": 0.9
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu, et le dernier des prophètes. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout.",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Après lui, il n'y a donc plus de nouveau prophète.",
+  "silence": 0.9
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Quelle est sa mission ? Le livre reprend ici les mots du Coran.",
+  "silence": 0.4
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Dieu l'a envoyé « pour annoncer la bonne nouvelle. »",
+  "silence": 0.5
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "« Pour avertir. »",
+  "silence": 0.5
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "« Pour appeler à la religion de Dieu. »",
+  "silence": 0.5
+ },
+ {
+  "id": "t11p4",
+  "scene": 11,
+  "texte": "Et il le compare à « un lumineux flambeau » : une lumière qui montre le chemin.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Cinquième partie : la shahada. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
+  "silence": 0.5
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas.",
+  "silence": 0.6
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Le livre la traduit ainsi : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »",
+  "silence": 0.9
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Apprenons-la pas à pas. Si tu es ici par curiosité, tu peux simplement écouter. D'abord, la première moitié.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 5.0
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Puis la seconde moitié. Répète.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+  "silence": 6.0
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Maintenant, les deux moitiés ensemble. Écoute, puis répète.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+  "silence": 9.0
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Encore une fois.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+  "silence": 9.0
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Tu retrouveras ces mots tous les jours.",
+  "silence": 0.4
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique, et qu'il n'a point d'associé.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Le Coran est-il la parole d'un homme ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Non. C'est la parole de Dieu.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Que veut dire le mot رَسُول ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Envoyé, messager.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Y a-t-il un nouveau prophète après مُحَمَّد ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Non. Il est le dernier.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Répète la shahada, moitié par moitié, puis en entier.",
+  "silence": 0.5
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et retiens le mot رَسُول.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon quatre, nous parlerons du Jour Dernier.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "silence": 2.0
+ }
+]

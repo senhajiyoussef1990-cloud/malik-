@@ -35,7 +35,7 @@ def aligner(morceaux, entendu):
     """moments des mots attendus (d'après la réécoute) ; None si un mot voisin d'une coupe n'a pas été reconnu"""
     att = [(i, w) for i, m in enumerate(morceaux) for w in mots_de(m)]; ent = []
     for w, a, b in entendu:
-        w = w.replace("96", "quatre-vingt-seize").replace("112", "cent douze").replace("42", "quarante-deux").replace("50", "cinquante").replace("s'unit", "sunnite")
+        w = w.replace("96", "quatre-vingt-seize").replace("112", "cent douze").replace("42", "quarante-deux").replace("33", "trente-trois").replace("21", "vingt et un").replace("50", "cinquante").replace("s'unit", "sunnite")
         p = mots_de(w); ent += [(x, a + (b - a) * j / len(p), a + (b - a) * (j + 1) / len(p)) for j, x in enumerate(p)]
     A, B = [son_de(w) for _, w in att], [son_de(w[0]) for w in ent]; t = [None] * len(att)
     for a, b, n in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():

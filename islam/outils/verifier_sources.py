@@ -13,8 +13,9 @@ def fr(s):
     return re.sub(r"[^a-z]", "", re.sub(r"\[.*?\]|<.*?>", "", s))
 Q = json.load(open(a.coran)); livres = [ar(open(f).read()) for f in a.arabe]; brut = open(a.francais).read()
 # fautes de numérisation connues, et « salam » que nous écrivons « salut »
-for x, y in ((r"\bII\b", "Il"), (r"<[^<>\s]{0,3}[)>]", ""), ("husnaf>", "husna)"), (r"\([^()]*\)", ""), ("appns", "appris"), (r"\b(saldm|salam)\b", "salut")): brut = re.sub(x, y, brut)
-livre = fr(brut) + "|" + fr(open(a.francais).read()); faux = n = 0
+for x, y in ((r"\bII\b", "Il"), (r"<[^<>\s]{0,3}[)>]", ""), ("afm", "afin"), ("husnaf>", "husna)"), (r"\([^()]*\)", ""), ("appns", "appris"), (r"\b(saldm|salam)\b", "salut")): brut = re.sub(x, y, brut)
+brutfr = lambda s: fr(s).replace("muhammad", "")      # dit en arabe, comme le nom de Dieu
+livre = brutfr(brut) + "|" + brutfr(open(a.francais).read()); faux = n = 0
 def dit(ok, quoi, ou):
     global faux, n; n += 1; faux += not ok; print("OK   " if ok else "ÉCART", ou, "|", quoi[:90])
 ref = None
@@ -32,7 +33,7 @@ for t in L["T"]:
     for x in textes:
         for q in re.findall(r"« (.*?) »", x):
             for m in filter(None, (fr(z) for z in q.split("…"))):
-                if m not in vus: vus.add(m); dit(m in livre or sans_nom(m) in hami, q, "franç.")
+                if m not in vus: vus.add(m); dit(m.replace('muhammad', '') in livre or sans_nom(m) in hami, q, "franç.")
     for e in t["e"]:                              # l'arabe affiché en citation doit être dans la liste des sources
         if e["t"] in ("cit",) and e.get("a"): dit(ar(e["a"].replace("<br>", " ")) in ar(L["SOURCES"]), e["a"], "affiché")
 print(n, "contrôles,", faux, "écarts"); raise SystemExit(bool(faux))

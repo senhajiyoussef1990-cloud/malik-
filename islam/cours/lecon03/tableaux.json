@@ -1,0 +1,364 @@
+{
+ "numero": 3,
+ "titre": "La parole de Dieu et ses envoyés",
+ "plan": [
+  "Rappel",
+  "La parole de Dieu",
+  "Les envoyés",
+  "Le dernier Prophète",
+  "La shahada"
+ ],
+ "recitations": [
+  {
+   "apres": "t07p1",
+   "verset": "021025",
+   "silence": 1.2
+  },
+  {
+   "apres": "t10p0",
+   "verset": "033040",
+   "silence": 1.2
+  }
+ ],
+ "phon": {
+  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ": "ach-hadou an lâ ilâha illa Llâh",
+  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ": "ach-hadou an lâ ilâha illa Llâh, wa ach-hadou anna Mouhammadan ‘abdouhou wa rasoûlouh",
+  "البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ": "al-bâ‘ithou r-rousoula ilayhim li-iqâmati l-houjjati ‘alayhim",
+  "الرِّسَالَة": "ar-Risâla",
+  "السَّلَامُ عَلَيْكُم": "as-salâmou ‘alaykoum",
+  "اللَّه": "Allâh",
+  "ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ": "thoumma khatama r-risâlata wa n-nidhârata wa n-noubouwwata bi-Mouhammadin nabiyyih",
+  "رَسُول": "rasoûl",
+  "رِسَالَة": "Risâla",
+  "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "salla Llâhou ‘alayhi wa sallam",
+  "عَبْدُهُ": "‘abdouh",
+  "كَلَّمَ مُوسَى بِكَلَامِهِ": "kallama Moûsâ bi-kalâmih",
+  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
+  "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا ۝٤٠": "Mâ kâna Mouhammadoun abâ ahadin min rijâlikoum, wa lâkin rasoûla Llâhi wa khâtama n-nabiyyîn, wa kâna Llâhou bi-koulli chay’in ‘alîmâ.",
+  "مُحَمَّد": "Mouhammad",
+  "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ": "wa ach-hadou anna Mouhammadan ‘abdouhou wa rasoûlouh",
+  "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ": "wa anna l-Qour’âna kalâmou Llâhi laysa bi-makhloûq",
+  "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ": "wa anzala ‘alayhi kitâbahou l-hakîm, wa charaha bihi dînahou l-qawîm",
+  "وَرَسُولُهُ": "wa rasoûlouh",
+  "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ ۝٢٥": "Wa mâ arsalnâ min qablika min rasoûlin illâ noûhî ilayhi annahou lâ ilâha illâ ana fa‘boudoûn."
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُم",
+     "f": "Bienvenue dans la troisième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 3",
+     "x": "La parole de Dieu<br>et ses envoyés",
+     "s": "Lecture guidée de la رِسَالَة, suite du chapitre 1"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 2",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire لَا إِلَٰهَ إِلَّا اللَّهُ ?",
+     "y": "Il n'y a d'autre divinité que Dieu"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Combien d'articles la foi compte-t-elle ?",
+     "y": "Six"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13"
+  },
+  {
+   "p": 2,
+   "h": "Dieu parle",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "كَلَّمَ مُوسَى بِكَلَامِهِ",
+     "f": "« Il a parlé à Moïse avec Sa Parole. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Le Coran",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ",
+     "f": "« Le Coran est la parole de Dieu, non point créée. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "À quoi sert ce Livre ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ<br>وَشَرَحَ بِهِ دِينَهُ القَوِيمَ",
+     "f": "« Dieu a révélé à son Prophète son Livre plein de sagesse. » « Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Pourquoi des envoyés ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ",
+     "f": "« …qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Un même message",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ ۝٢٥",
+     "f": "« Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. »",
+     "qf": 2
+    }
+   ],
+   "s": "Coran, sourate 21, verset 25. Trad. M. Hamidullah"
+  },
+  {
+   "p": 3,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "رَسُول",
+     "f": "envoyé, messager"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du passage lu, رِسَالَة, chapitre 1"
+  },
+  {
+   "p": 4,
+   "h": "Le dernier des prophètes",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ",
+     "f": "« Il a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec Muhammad, son Prophète. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Ce que dit le Coran",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا ۝٤٠",
+     "f": "« Muhammad n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » « Allah est Omniscient. »",
+     "qf": 1
+    }
+   ],
+   "s": "Coran, sourate 33, verset 40. Traduction citée en note, رِسَالَة, p. 17 ; fin : M. Hamidullah"
+  },
+  {
+   "p": 4,
+   "h": "Sa mission",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« pour annoncer la bonne nouvelle »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« pour avertir »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« pour appeler à la religion de Dieu »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« un lumineux flambeau »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Serviteur et envoyé",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "عَبْدُهُ",
+     "f": "Son serviteur",
+     "s": "Il adore Dieu : on ne l'adore pas"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "وَرَسُولُهُ",
+     "f": "et Son envoyé",
+     "s": "Il transmet le message de Dieu"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La première moitié",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "أَشْهَدُ أَنْ<br>لَا إِلَٰهَ إِلَّا اللَّهُ",
+     "f": "« Je témoigne qu'il n'y a d'autre divinité que Dieu »"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La seconde moitié",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "وَأَشْهَدُ أَنَّ مُحَمَّدًا<br>عَبْدُهُ وَرَسُولُهُ",
+     "f": "« Je témoigne que Muhammad est son serviteur et son Envoyé »"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La shahada complète",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+     "f": "Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est son serviteur et son Envoyé"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 9 et 10, p. 32 et 35. Lecture : Hamad Al-Duraihim"
+  },
+  {
+   "p": 5,
+   "h": "Où l'entend-on ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Dans la prière, en position assise (chapitre 10, p. 35)"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Dans l'appel à la prière : « Muhammad est le Messager de Dieu » (chapitre 9, p. 32)"
+    }
+   ],
+   "s": "رِسَالَة. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Le Coran est-il la parole d'un homme ?",
+     "y": "Non, c'est la parole de Dieu"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que veut dire le mot رَسُول ?",
+     "y": "Envoyé, messager"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Y a-t-il un prophète après Muhammad ?",
+     "y": "Non, il est le dernier"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 1, p. 15 et 17"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Répéter la shahada, moitié par moitié, puis en entier"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Retenir le mot رَسُول"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 4",
+     "x": "Suite du chapitre 1 : le Jour Dernier"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17-19. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

@@ -23,9 +23,10 @@ def verset(code, dossier):
         if r[i] < .8: raise SystemExit(f"{c} : passage introuvable")
         return i / hz, (i + len(b)) / hz
     pas = .02; h = int(pas * hz); e = np.array([20 * np.log10(np.sqrt((a[i:i + h] ** 2).mean()) + 1e-5) for i in range(0, len(a) - h, h)]); e = np.convolve(e, np.ones(5) / 5, "same")
+    voix = np.median(e[e > -30])      # une vraie respiration est au moins 18 dB sous la voix
     def silence(x, y, ou):
         i, j = max(0, int(x / pas)), min(len(e), int(y / pas)); k = i + int(np.argmin(e[i:j])); print(f"{ou} : {k * pas:.2f} s, niveau {e[k]:.0f} dB")
-        if e[k] > -36: raise SystemExit(f"{code} : pas de silence au {ou}, le récitateur enchaîne ; élargir le passage")
+        if e[k] > max(-36, voix - 18): raise SystemExit(f"{code} : pas de silence au {ou}, le récitateur enchaîne ; élargir le passage")
         return k * pas
     d = silence(place(un)[0] - 1, place(un)[0] + .15, "début"); f = silence(place(deux)[1] - .15, place(deux)[1] + 2.5, "fin"); l = f - d
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(d), "-t", str(l), "-i", str(s), "-af", f"afade=t=in:d=0.05,afade=t=out:st={l - .25}:d=0.25,loudnorm=I=-19:TP=-2", "-ar", "48000", "-ac", "1", str(sortie)], check=True)
