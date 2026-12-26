@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""Voix d'une leçon : français par Qwen3-TTS (libre, licence Apache 2.0) sur le timbre d'un vrai lecteur, arabe par la voix arabe,
+اللَّه par une vraie voix humaine. Une phrase coupée par un mot arabe est dite d'un seul souffle, puis le mot est remplacé.
+Usage : python voix_naturelle.py segments.json sortie/ --ref fichier.wav [--tableaux 0,1,5] [--part 0/4]   puis   --reunir"""
+import argparse, asyncio, difflib, json, re, subprocess, unicodedata
+from pathlib import Path
+import numpy as np
+HZ = 24000; AR = r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]"; ALLAH = Path(__file__).resolve().parents[1] / "cours/sons/allah.flac"
+nu = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if c.isascii() and c.isalnum())
+arabe = lambda s: bool(re.search(AR, s))
+mots_de = lambda s: [m for m in re.findall(r"[^\s'’\-]+['’]?", s) if nu(m)]
+def lire(b, entree="-"): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", entree, "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"], input=b, stdout=subprocess.PIPE, check=True).stdout, np.float32)
+def niveau(x): return x * (.09 / max(1e-4, np.sqrt(np.mean(x[np.abs(x) > .01] ** 2))))
+def rogner(x, marge=.05):
+    f = np.flatnonzero(np.abs(x) > .006); x = x[max(0, f[0] - int(.025 * HZ)):f[-1] + int(marge * HZ)].copy(); n = min(200, len(x) // 4)
+    x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n); return x
+
+def blocs(segs):
+    """-> liste de blocs ; un bloc = morceaux (segment, texte) dits d'un seul souffle, ou un seul morceau arabe."""
+    r, suite = [], False
+    for k, s in enumerate(segs):
+        for m in (m for m in re.split(f"({AR})", s["texte"]) if re.search(r"\w", m)):
+            avant = r[-1][-1] if r else None
+            lie = avant and (suite if avant[0] != k else not re.search(r"[:.!?»]\s*$", avant[1]) if arabe(m) else r[-1][0][1] != avant[1] and not re.match(r"\s*[.:!?]", m))
+            r[-1].append((k, m)) if lie else r.append([(k, m)])
+        suite = s["texte"].rstrip()[-1] not in ".!?…»:" and not arabe(s["texte"][-4:])
+    return r
+
+def aligner(morceaux, entendu):
+    """moments des mots attendus (d'après la réécoute) ; None si un mot voisin d'une coupe n'a pas été reconnu"""
+    att = [(i, w) for i, m in enumerate(morceaux) for w in mots_de(m)]; ent = []
+    for w, a, b in entendu:
+        p = mots_de(w); ent += [(x, a + (b - a) * j / len(p), a + (b - a) * (j + 1) / len(p)) for j, x in enumerate(p)]
+    A, B = [nu(w) for _, w in att], [nu(w[0]) for w in ent]; t = [None] * len(att)
+    for a, b, n in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
+        for j in range(n): t[a + j] = ent[b + j][1:]
+    note = difflib.SequenceMatcher(None, "".join(A), "".join(B), autojunk=False).ratio()
+    return att, t, note
+
+def main():
+    p = argparse.ArgumentParser(); p.add_argument("segments"); p.add_argument("sortie"); p.add_argument("--ref"); p.add_argument("--tableaux"); p.add_argument("--part", default="0/1"); p.add_argument("--reunir", action="store_true"); a = p.parse_args()
+    out = Path(a.sortie); out.mkdir(parents=True, exist_ok=True); segs = json.loads(Path(a.segments).read_text())
+    if a.tableaux: segs = [s for s in segs if s["scene"] in map(int, a.tableaux.split(","))]
+    if a.reunir:
+        d = {s["id"]: s for f in out.glob("part*.json") for s in json.loads(f.read_text())}; manque = [s["id"] for s in segs if s["id"] not in d]
+        if manque: raise SystemExit(f"manquent : {manque}")
+        (out / "voix.json").write_text(json.dumps([d[s["id"]] for s in segs], ensure_ascii=False, indent=1)); [f.unlink() for f in out.glob("part*.json")]; return
+    import edge_tts, torch
+    from faster_whisper import WhisperModel
+    from huggingface_hub import hf_hub_download
+    from qwen_tts import Qwen3TTSModel
+    torch.set_num_threads(4); W = WhisperModel("small", compute_type="int8"); ref = hf_hub_download("kyutai/tts-voices", a.ref)
+    M = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
+    def ecouter(x, l="fr"):
+        x16 = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", "-ar", "16000", "-f", "f32le", "-"], input=x.astype(np.float32).tobytes(), stdout=subprocess.PIPE, check=True).stdout, np.float32)
+        return [(w.word, w.start, w.end) for s in W.transcribe(x16, language=l, word_timestamps=True)[0] for w in s.words]
+    def parler(texte, graine):
+        torch.manual_seed(graine); w, hz = M.generate_voice_clone(text=texte, language="French", ref_audio=ref, x_vector_only_mode=True, max_new_tokens=int(12.5 * (len(texte) / 9 + 5)))
+        assert hz == HZ; return niveau(np.asarray(w[0], np.float32))
+    async def edge(t):
+        for _ in range(5):
+            try:
+                b = b""
+                async for m in edge_tts.Communicate(t, "ar-SA-HamedNeural", rate="-6%").stream():
+                    if m["type"] == "audio": b += m["data"]
+                if b: return lire(b)
+            except Exception as e: print("nouvel essai", e); await asyncio.sleep(3)
+        raise SystemExit("voix arabe impossible")
+    def en_arabe(t):
+        x = lire(None, str(ALLAH)) if re.sub(r"[^\u0621-\u064a]", "", t) == "الله" else asyncio.run(edge(t))
+        return rogner(niveau(x), .06)
+    def francais(bloc):
+        """-> par morceau français : (son, mots) ; les morceaux arabes intérieurs sont dits « Allah » / « Malik » puis retirés"""
+        faux = [("Allah" if "الل" in re.sub(r"[\u064b-\u0670]", "", m) else "Malik") if arabe(m) else m for _, m in bloc]
+        texte = re.sub(r"\s+([,.])", r"\1", " ".join(x.strip() for x in faux)).replace("« ", "").replace(" »", "").lstrip(" .,;:!?"); mieux = None
+        for g in range(4):
+            x = parler(texte, 11 + g); att, t, note = aligner(faux, ecouter(x)); nb = len(faux); bords = []
+            e = np.convolve(np.abs(x), np.ones(480) / 480, "same")
+            for i in range(nb - 1):
+                q = max(j for j, (k, _) in enumerate(att) if k <= i); l, r = t[q], t[q + 1]
+                if arabe(bloc[i][1]): l = l or (r and (r[0], r[0]))       # le mot remplacé n'a pas besoin d'être reconnu
+                if arabe(bloc[i + 1][1]): r = r or (l and (l[1], l[1]))
+                if not l or not r: bords = None; break
+                c0, c1 = int((min(l[1], r[0]) - .09) * HZ), int((max(l[1], r[0]) + .09) * HZ); c0 = max(0, c0); bords.append(c0 + int(np.argmin(e[c0:c1])))
+            print(f"  essai {g} note {note:.2f} coupes {'ok' if bords is not None else 'non'}", flush=True)
+            if bords is not None and (mieux is None or note > mieux[0]): mieux = (note, x, att, t, bords)
+            if bords is not None and note > .9: break
+            if g == 2 and mieux and mieux[0] > .8: break
+        if not mieux: return None
+        note, x, att, t, bords = mieux; b = [0] + bords + [len(x)]; res = []
+        for i in range(len(faux)):
+            if arabe(bloc[i][1]): res.append(None); continue
+            y = x[b[i]:b[i + 1]]; d = max(0, np.flatnonzero(np.abs(y) > .006)[0] - int(.025 * HZ)); idx = [j for j, (k, _) in enumerate(att) if k == i]; y = rogner(y); dur = len(y) / HZ; m = []; avant = 0.0
+            for r, j in enumerate(idx):
+                v = t[j][0] - b[i] / HZ - d / HZ if t[j] else avant + (.25 if r else 0); avant = min(max(v, avant), dur); m.append(dict(mot=att[j][1], t=avant, d=.2))
+            res.append((y, m))
+        return res
+    k, n = map(int, a.part.split("/")); B = blocs(segs); groupes, vus = [], set()       # groupes de segments indépendants
+    for b in B:
+        s = {x[0] for x in b}
+        if groupes and groupes[-1][0] & s: groupes[-1][0].update(s); groupes[-1][1].append(b)
+        else: groupes.append([s, [b]])
+    poids = [0] * n; choisi = []
+    for g in sorted(groupes, key=lambda g: -sum(len(m) for b in g[1] for _, m in b)):
+        i = poids.index(min(poids)); poids[i] += sum(len(m) for b in g[1] for _, m in b) + 15
+        if i == k: choisi.append(g)
+    fait = []
+    for ids, bl in choisi:
+        sons = []                                                    # (segment, texte, son, mots)
+        for b in bl:
+            if len(b) == 1 and arabe(b[0][1]): f = [None]
+            else:
+                f = francais(b)
+                if f is None:                                        # repli : chaque morceau à part
+                    f = [None if arabe(m) else (francais([(q, m)]) or [None])[0] for q, m in b]
+                    if any(z is None and not arabe(m) for z, (_, m) in zip(f, b)): raise SystemExit(f"échec : {b}")
+            for (q, m), z in zip(b, f):
+                if z is None: x = en_arabe(m); z = (x, [dict(mot=w, t=len(x) / HZ * i / len(m.split()), d=.2) for i, w in enumerate(m.split())])
+                sons.append((q, m, *z))
+        for q in sorted(ids):
+            mm = [z for z in sons if z[0] == q]; x, mots, t0 = [], [], 0.0
+            for i, (_, m, y, w) in enumerate(mm):
+                mots += [dict(mot=v["mot"], t=round(v["t"] + t0, 3), d=v["d"]) for v in w]; x.append(y); t0 += len(y) / HZ
+                if i + 1 < len(mm):
+                    g = .3 if re.search(r"[,.:;!?،]\W*$", m) or re.match(r"\W*[,.:;!?]", mm[i + 1][1]) else .05; x.append(np.zeros(int(g * HZ), np.float32)); t0 += int(g * HZ) / HZ
+            x = np.concatenate(x).astype(np.float32); s = segs[q]; subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", str(out / f"{s['id']}.flac")], input=x.tobytes(), check=True)
+            h = "".join(w[0] for w in ecouter(x, "fr" if re.search("[a-z]", s["texte"], re.I) else "ar")).strip(); fait.append(dict(s, mots=mots, duree=round(len(x) / HZ, 3), entendu=h)); print(s["id"], round(len(x) / HZ, 1), "|", s["texte"], "|", h, flush=True)
+    (out / f"part{k}.json").write_text(json.dumps(fait, ensure_ascii=False))
+if __name__ == "__main__": main()
