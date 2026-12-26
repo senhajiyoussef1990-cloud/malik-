@@ -6,6 +6,7 @@ from pathlib import Path
 from monter import calage, son, RACINE, COEURS
 from recitation import verset
 from fondre import fondre
+from formules import humaines
 FPS = 25; p = argparse.ArgumentParser(); p.add_argument("lecon"); p.add_argument("voix"); p.add_argument("sortie"); p.add_argument("--images", nargs="*", type=float)
 p.add_argument("--recit", default="", help="dossier hors du dépôt pour les récitations"); p.add_argument("--tableau", type=int, help="un seul tableau")
 def avec_recitation(voix, lecon, recit, tmp):
@@ -21,8 +22,8 @@ def avec_recitation(voix, lecon, recit, tmp):
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(tmp / f"{k}.flac")], capture_output=True, text=True, check=True).stdout)
             v.append(dict(id=k, scene=s["scene"], texte="Récitation de Saad Al-Ghamidi", silence=r["silence"], duree=round(dur, 3), mots=[]))
     (tmp / "voix.json").write_text(json.dumps(v, ensure_ascii=False)); return tmp
-a = p.parse_args(); voix, sortie = Path(a.voix), Path(a.sortie); sortie.parent.mkdir(parents=True, exist_ok=True)
-voix = avec_recitation(fondre(voix, sortie.parent / "fondu"), a.lecon, Path(a.recit or sortie.parent / "recitation"), sortie.parent / "voix"); d = calage(voix)
+a = p.parse_args(); voix, sortie = Path(a.voix), Path(a.sortie); sortie.parent.mkdir(parents=True, exist_ok=True); R0 = Path(a.recit or sortie.parent / "recitation")
+voix = avec_recitation(fondre(humaines(voix, R0, sortie.parent / "humaine"), sortie.parent / "fondu"), a.lecon, R0, sortie.parent / "voix"); d = calage(voix)
 don = sortie.parent / "donnees.json"; don.write_text(json.dumps(d, ensure_ascii=False))
 def node(*x): subprocess.run(["node", str(Path(__file__).with_name("rendu_cours.js")), str(RACINE / "cours/cours.html"), str(don), str(RACINE / "cours" / a.lecon / "tableaux.json"), *map(str, x)], check=True)
 if a.images:

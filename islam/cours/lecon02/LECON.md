@@ -161,6 +161,7 @@ Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'app
 
 ## À demander au relecteur
 
+- La phrase de l'unicité et la prière sur le Prophète sont dites par un vrai lecteur, Hamad Al-Duraihim (recueil Hisn al-Mouslim, archive.org). Sa lecture convient-elle à un cours malikite ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?
 - Le chapitre dit aussi que Dieu « est sur Son Trône ». Les savants malikites expliquent cette phrase de plusieurs façons : la leçon n'en parle pas. Faut-il l'aborder, et comment ?
 - « Personne ne partage sa divinité », « on écarte tout le reste, on affirme Dieu seul » : ces explications courtes sont de nous. Conviennent-elles ?

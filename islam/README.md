@@ -49,6 +49,7 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 4. La voix choisie doit bien parler français **et** arabe. Test à faire avant toute production : اللَّه, مُحَمَّد, الحَمْدُ لِلَّه, الصِّرَاط, العَصْر, الظُّهْر, الوُضُوء, غُسْل, قَلْب. Une personne arabophone valide à l'oreille.
 5. Un mot raté se corrige en l'enregistrant seul, puis en le plaçant au montage.
 6. **Le القُرْآن n'est jamais récité par une voix de synthèse** : les versets sont de vrais enregistrements de Saad Al-Ghamidi (choix du propriétaire de la chaîne, lecture حَفْص), placés avec `"@096001-096005"` dans `lecon.py`. `outils/recitation.py` ne coupe que dans un vrai silence et refuse un verset que le récitateur enchaîne au suivant. Les sons ne sont pas dans le dépôt. **Autorisation de diffusion à obtenir avant de publier.** La voix du professeur n'en donne que le sens.
+   Même règle pour لَا إِلَٰهَ إِلَّا اللَّهُ et صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : `outils/formules.py` met au montage la lecture humaine de Hamad Al-Duraihim (choix du propriétaire). Hors du dépôt aussi, autorisation à obtenir.
 
 ## Le sérieux du contenu
 
