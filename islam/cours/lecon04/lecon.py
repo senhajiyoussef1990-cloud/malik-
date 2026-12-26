@@ -4,8 +4,9 @@ PLAN = ["Rappel", "L'Heure", "Le jugement", "Le Paradis et l'Enfer", "Pratique :
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C1 = "رِسَالَة, chapitre 1, p. %s. " + B
 T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue dans la quatrième leçon")], d=[
- ("السَّلَامُ عَلَيْكُم. Bienvenue dans la quatrième leçon.", .8)]),
+dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la quatrième leçon")], d=[
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
+ ("Merci d'être là pour cette quatrième leçon. Si un mot t'échappe, reviens en arrière autant de fois que tu veux.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 4", x="Le Jour Dernier", s="Lecture guidée de la رِسَالَة, suite du chapitre 1")], d=[
  ("Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ?", .5),
  ("À la fin de cette leçon, tu sauras ce que répond notre livre, et tu apprendras une phrase pour demander pardon à Dieu.", .9)]),
@@ -135,7 +136,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Le soir, avant de dormir, répète la phrase que tu viens d'apprendre.", .5),
  ("Et retiens le mot التَّوْبَة.", .6),
  ("Dans la leçon cinq, nous finirons ce chapitre. Nous verrons que la foi se dit et se vit.", .6),
- ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
+ ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).

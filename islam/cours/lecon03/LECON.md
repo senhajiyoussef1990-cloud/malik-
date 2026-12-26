@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue dans la troisième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Te voilà déjà à la troisième leçon. Bravo pour tes efforts !
 
 Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.
 
@@ -121,7 +121,7 @@ Terminons par trois questions. Première question. Le Coran est-il la parole d'u
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète la شَهَادَة, moitié par moitié, puis en entier. Et retiens le mot رَسُول. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète la شَهَادَة, moitié par moitié, puis en entier. Et retiens le mot رَسُول. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 17-19. Trad. L. Bercher, revue par M. Zawi*
 

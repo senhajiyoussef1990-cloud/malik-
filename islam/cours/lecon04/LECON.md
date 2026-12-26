@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue dans la quatrième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Merci d'être là pour cette quatrième leçon. Si un mot t'échappe, reviens en arrière autant de fois que tu veux.
 
 Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ? À la fin de cette leçon, tu sauras ce que répond notre livre, et tu apprendras une phrase pour demander pardon à Dieu.
 
@@ -121,7 +121,7 @@ Terminons par trois questions. Première question. Que pèseront les balances ? 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Le soir, avant de dormir, répète la phrase que tu viens d'apprendre. Et retiens le mot التَّوْبَة. Dans la leçon cinq, nous finirons ce chapitre. Nous verrons que la foi se dit et se vit. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Le soir, avant de dormir, répète la phrase que tu viens d'apprendre. Et retiens le mot التَّوْبَة. Dans la leçon cinq, nous finirons ce chapitre. Nous verrons que la foi se dit et se vit. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 20-21. Trad. L. Bercher, revue par M. Zawi*
 

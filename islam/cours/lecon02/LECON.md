@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue dans la deuxième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. C'est une joie de te retrouver pour cette deuxième leçon. Prends ton temps : nous avançons ensemble.
 
 Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi. À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.
 
@@ -121,7 +121,7 @@ Terminons par trois questions. Première question. Dieu a-t-il un égal ou un as
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'apprendre, en pensant à son sens. Et réécoute la sourate cent douze, plusieurs fois. Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'apprendre, en pensant à son sens. Et réécoute la sourate cent douze, plusieurs fois. Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 15-17. Trad. L. Bercher, revue par M. Zawi*
 

@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue dans la sixième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Bienvenue dans cette sixième leçon. Elle est très pratique : ne cherche pas à tout retenir du premier coup.
 
 Jusqu'ici, nous avons parlé de la foi. Aujourd'hui, nous passons aux gestes. À la fin de cette leçon, tu sauras te préparer à la prière avec un peu d'eau.
 
@@ -139,7 +139,7 @@ Terminons par trois questions. Première question. Que veut dire le mot الوُ
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suivant la vidéo. Et retiens le mot الوُضُوء. Dans la leçon sept, nous parlerons du grand lavage. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suivant la vidéo. Et retiens le mot الوُضُوء. Dans la leçon sept, nous parlerons du grand lavage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 2 et 5, p. 22-23 et 28. Trad. L. Bercher, revue par M. Zawi*
 

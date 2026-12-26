@@ -5,8 +5,9 @@ NUMERO, TITRE = 1, "Pourquoi apprendre sa religion, et comment"
 PLAN = ["Le livre que nous suivons", "La place du savoir", "Ce que l'on va apprendre", "Pratique : le salut", "Révision"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue sur la chaîne")], d=[
- ("السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.", .8)]),
+dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue sur la chaîne")], d=[
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien.", .5),
+ ("Bienvenue sur la chaîne. Installe-toi tranquillement : ici, on apprend ensemble, pas à pas.", .8)]),
 dict(p=0, h="Tu es au bon endroit", e=[
  dict(t="pt", q=0, x="Tu es curieux"),
  dict(t="pt", q=1, x="Tu viens de te convertir"),
@@ -165,7 +166,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Répète le mot عِلْم, jusqu'à ce qu'il devienne familier.", .5),
  ("Et répète le salut, avec sa réponse.", .6),
  ("Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique.", .6),
- ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
+ ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).

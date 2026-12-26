@@ -2,7 +2,13 @@
  {
   "id": "t00p0",
   "scene": 0,
-  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans la quatrième leçon.",
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Merci d'être là pour cette quatrième leçon. Si un mot t'échappe, reviens en arrière autant de fois que tu veux.",
   "silence": 0.8
  },
  {
@@ -422,7 +428,7 @@
  {
   "id": "t18p4",
   "scene": 18,
-  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }
 ]

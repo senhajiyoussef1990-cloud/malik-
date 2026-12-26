@@ -2,7 +2,13 @@
  {
   "id": "t00p0",
   "scene": 0,
-  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.",
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue sur la chaîne. Installe-toi tranquillement : ici, on apprend ensemble, pas à pas.",
   "silence": 0.8
  },
  {
@@ -518,7 +524,7 @@
  {
   "id": "t19p4",
   "scene": 19,
-  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }
 ]

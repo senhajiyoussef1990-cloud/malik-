@@ -4,8 +4,9 @@ NUMERO, TITRE = 2, "Un Dieu unique"
 PLAN = ["Rappel", "Le cœur et la langue", "Dieu est unique", "Ce que l'on sait de lui", "Pratique et révision"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue dans la deuxième leçon")], d=[
- ("السَّلَامُ عَلَيْكُم. Bienvenue dans la deuxième leçon.", .8)]),
+dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la deuxième leçon")], d=[
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
+ ("C'est une joie de te retrouver pour cette deuxième leçon. Prends ton temps : nous avançons ensemble.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 2", x="Un Dieu unique", s="Lecture guidée de la رِسَالَة, chapitre 1")], d=[
  ("Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi.", .5),
  ("À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.", .9)]),
@@ -149,7 +150,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Répète la phrase que tu viens d'apprendre, en pensant à son sens.", .5),
  ("Et réécoute la sourate cent douze, plusieurs fois.", .6),
  ("Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés.", .6),
- ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
+ ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).

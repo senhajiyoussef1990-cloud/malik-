@@ -2,7 +2,13 @@
  {
   "id": "t00p0",
   "scene": 0,
-  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans la sixième leçon.",
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette sixième leçon. Elle est très pratique : ne cherche pas à tout retenir du premier coup.",
   "silence": 0.8
  },
  {
@@ -464,7 +470,7 @@
  {
   "id": "t21p4",
   "scene": 21,
-  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }
 ]

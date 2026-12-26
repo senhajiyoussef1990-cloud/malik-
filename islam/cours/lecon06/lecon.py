@@ -4,8 +4,9 @@ PLAN = ["Rappel", "Quand et pourquoi ?", "L'eau", "Les gestes", "Après les ablu
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C4 = "رِسَالَة, chapitre 4, p. %s. " + B
 T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue dans la sixième leçon")], d=[
- ("السَّلَامُ عَلَيْكُم. Bienvenue dans la sixième leçon.", .8)]),
+dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la sixième leçon")], d=[
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
+ ("Bienvenue dans cette sixième leçon. Elle est très pratique : ne cherche pas à tout retenir du premier coup.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 6", x="Les ablutions,<br>geste par geste", s="Lecture guidée de la رِسَالَة, chapitres 2 à 4")], d=[
  ("Jusqu'ici, nous avons parlé de la foi. Aujourd'hui, nous passons aux gestes.", .5),
  ("À la fin de cette leçon, tu sauras te préparer à la prière avec un peu d'eau.", .9)]),
@@ -157,7 +158,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Entraîne-toi aux ablutions, en suivant la vidéo.", .5),
  ("Et retiens le mot الوُضُوء.", .6),
  ("Dans la leçon sept, nous parlerons du grand lavage.", .6),
- ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
+ ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).

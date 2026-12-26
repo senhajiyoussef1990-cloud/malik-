@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien. Bienvenue sur la chaîne. Installe-toi tranquillement : ici, on apprend ensemble, pas à pas.
 
 **Tu es au bon endroit**
 
@@ -125,7 +125,7 @@ Terminons par trois questions. Je te laisse à chaque fois un moment pour répon
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète le mot عِلْم, jusqu'à ce qu'il devienne familier. Et répète le salut, avec sa réponse. Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète le mot عِلْم, jusqu'à ce qu'il devienne familier. Et répète le salut, avec sa réponse. Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 

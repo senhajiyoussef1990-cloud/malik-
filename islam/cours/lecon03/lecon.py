@@ -4,8 +4,9 @@ PLAN = ["Rappel", "La parole de Dieu", "Les envoyés", "Le dernier Prophète", "
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C1 = "رِسَالَة, chapitre 1, p. %s. " + B
 T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue dans la troisième leçon")], d=[
- ("السَّلَامُ عَلَيْكُم. Bienvenue dans la troisième leçon.", .8)]),
+dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la troisième leçon")], d=[
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
+ ("Te voilà déjà à la troisième leçon. Bravo pour tes efforts !", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 3", x="La parole de Dieu<br>et ses envoyés", s="Lecture guidée de la رِسَالَة, suite du chapitre 1")], d=[
  ("Nous continuons le premier chapitre de notre livre, celui de la foi.", .5),
  ("À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.", .9)]),
@@ -144,7 +145,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Répète la شَهَادَة, moitié par moitié, puis en entier.", .5),
  ("Et retiens le mot رَسُول.", .6),
  ("Dans la leçon quatre, nous parlerons du Jour Dernier.", .6),
- ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
+ ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).

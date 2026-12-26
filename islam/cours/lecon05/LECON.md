@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue dans la cinquième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Nous voici à la cinquième leçon. Chaque petit pas compte, et tu en as déjà fait beaucoup.
 
 Avec cette leçon, nous terminons le premier chapitre de notre livre. À la fin, tu sauras ce qu'est la foi, et tu connaîtras trois formules à dire chaque jour.
 
@@ -109,7 +109,7 @@ Terminons par trois questions. Première question. Quelles sont les trois partie
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. À chaque repas, utilise les deux formules : une avant, une après. Et retiens le mot نِيَّة. Dans la leçon six, nous passons à la pratique : les ablutions, geste par geste. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. À chaque repas, utilise les deux formules : une avant, une après. Et retiens le mot نِيَّة. Dans la leçon six, nous passons à la pratique : les ablutions, geste par geste. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 2 à 4, p. 22-28. Trad. L. Bercher, revue par M. Zawi*
 
