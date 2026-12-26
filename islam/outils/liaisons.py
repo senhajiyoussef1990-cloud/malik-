@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Contrôle des liaisons dans la voix française (« les‿envoyés », « c'est‿une », « en‿arabe »).
+Un modèle qui reconnaît les sons du français compare deux lectures de la phrase, avec et sans la liaison, et dit laquelle on entend.
+Usage : python liaisons.py islam/cours/lecon01 …   (pip install torch transformers ; apt install espeak-ng)"""
+import functools, json, re, subprocess, sys
+from pathlib import Path
+import numpy as np
+V = "aeiouyhàâäéèêëîïôöùûüœæ"; NON = r"(?:onze|oui|huit|haut|hauteur|héros|hors|honte|hasard|haine)\w*"      # pas de liaison devant ces mots
+# attendues : la phrase est refaite tant qu'elles manquent ; souhaitées : on garde l'essai qui en a le plus
+ATT = {"z": "les des ces ses mes tes nos vos aux nous vous ils elles dans sans chez deux trois six dix très plusieurs quelques certains autres", "n": "un mon ton son en on bon aucun", "t": "est sont ont quand tout vingt grand petit"}
+SOU = {"z": "pas jamais plus puis mais avons allons apprenons connaissances indispensables envoyés hommes moitiés toujours voyons étudierons", "t": "doit doivent peut peuvent vont font voulait vivait était profiteront remplissent tient croit sait dit met lit réfléchit conduit reprend traduit simplement tirent"}
+S = {w: (c, k) for k, T in ((1, SOU), (2, ATT)) for c, l in T.items() for w in l.split()}
+def attendues(texte):
+    """-> [(rang du mot, consonne, force)] ; jamais par-dessus une ponctuation"""
+    M = [m for m in re.finditer(r"[^\W\d_]+(?:['’\-][^\W\d_]*)*", texte)]; r = []
+    for i, (a, b) in enumerate(zip(M, M[1:])):
+        w = re.split(r"['’\-]", a[0].lower())[-1]; n = b[0].lower()
+        if texte[a.end():b.start()].strip() or n[0] not in V or re.fullmatch(NON, n) or w not in S or n in ("et", "ou") or (n == "on" and w == "on"): continue
+        if w == "tout" and n in ("est", "a"): continue
+        r.append((i, *S[w]))
+    return [m[0] for m in M], r
+@functools.lru_cache(None)
+def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", w], capture_output=True, text=True).stdout)
+class Oreille:
+    def __init__(self):
+        import torch; from transformers import Wav2Vec2ForCTC; from huggingface_hub import hf_hub_download
+        n = "Cnam-LMSSC/wav2vec2-french-phonemizer"; self.t = torch; self.m = Wav2Vec2ForCTC.from_pretrained(n).eval(); self.v = json.load(open(hf_hub_download(n, "vocab.json")))
+    def logits(self, x16):
+        t = self.t; x = t.tensor((x16 - x16.mean()) / (x16.std() + 1e-7), dtype=t.float32)[None]
+        with t.no_grad(): return t.log_softmax(self.m(x).logits[0], -1)
+    def score(self, L, mots):
+        ids = [self.v[c] for c in "|".join(mots) if c in self.v]
+        return -float(self.t.nn.functional.ctc_loss(L[:, None], self.t.tensor([ids]), [len(L)], [len(ids)], blank=self.v["[PAD]"], reduction="sum"))
+    def entendre(self, x16, texte, essais=None):
+        """-> [(mot, mot suivant, consonne, force, avance)] ; avance > 0 : la liaison s'entend"""
+        mots, A = attendues(texte); A = essais(mots) if essais else A
+        if not A: return []
+        L = self.logits(x16); P = [sons(m) for m in mots]; r = []
+        for i, c, k in A:
+            def avec(a, b): return self.score(L, P[:i] + [a, b] + P[i + 2:])
+            a, b = P[i], P[i + 1]; a0 = a[:-1] if a.endswith(c) else a; bo = {"bɔ̃": ["bɔn"]}.get(a0, [])
+            r.append((mots[i], mots[i + 1], c, k, round(max(avec(z, b) for z in [a0 + c] + bo) - avec(a0, b), 1)))
+        return r
+def vers16(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout, np.float32)
+if __name__ == "__main__":
+    from fondre import morceaux, lire
+    O = Oreille(); T = []
+    for d in map(Path, sys.argv[1:]):
+        for s in json.loads((d / "voix/voix.json").read_text()):
+            f = d / "voix" / f"{s['id']}.flac"; x = vers16(f); AR = "[\u0600-\u06ff]"
+            for a, i, j, m in morceaux(s, lire(f)):
+                if a: continue
+                y = x[i * 2 // 3:j * 2 // 3]; t = " ".join(w["mot"] for w in m)
+                if len(y) < 4000: continue
+                for r in O.entendre(y, t): T.append(r); print("LIAISON", d.name, s["id"], f"{r[0]}‿{r[1]}", "force", r[3], "avance", r[4], "" if r[4] > 0 else "MANQUE")
+                # témoins : liaisons interdites, qui ne doivent jamais s'entendre
+                def faux(M): return [(k, c, 0) for k, (u, v) in enumerate(zip(M, M[1:])) for c in "tn" if v[0].lower() in V and u.lower() in ("et", "coran", "leçon", "mot", "livre", "lui")]
+                for r in O.entendre(y, t, faux): print("TEMOIN", f"{r[0]}‿{r[1]}", r[2], r[4])
+    print("TOTAL", len(T), "manquent", sum(r[4] <= 0 for r in T), "dont attendues", sum(r[4] <= 0 and r[3] == 2 for r in T))
