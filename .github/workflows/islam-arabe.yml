@@ -1,0 +1,19 @@
+name: Islam — arabe lent
+on:
+  push:
+    branches: [islam-malikite]
+    paths: ['islam/cours/*/segments.json', 'islam/outils/arabe.py', '.github/workflows/islam-arabe.yml']
+permissions: { contents: write }
+concurrency: { group: islam-arabe, cancel-in-progress: true }
+jobs:
+  arabe:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          python -m pip install -q edge-tts && python islam/outils/arabe.py
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A islam/cours/arabe; git diff --cached --quiet && exit 0
+          git commit -qm "Mots arabes dits lentement"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite
