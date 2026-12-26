@@ -13,7 +13,7 @@ Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin d
 
 **Rappel de la leçon 2**
 
-D'abord, deux questions sur la leçon précédente. Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ. [silence 4 s] Il n'y a d'autre divinité que Dieu. Et combien d'articles la foi compte-t-elle ? [silence 4 s] Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier, et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.
+D'abord, deux questions sur la leçon précédente. Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ? [silence 4 s] Il n'y a d'autre divinité que Dieu. Et combien d'articles la foi compte-t-elle ? [silence 4 s] Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier, et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.
 
 *Source : رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13*
 
@@ -85,7 +85,7 @@ Quelle est sa mission ? Le livre reprend ici les mots du Coran. Dieu l'a envoyé
 
 **Serviteur et envoyé**
 
-Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre la traduit ainsi : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »
+Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »
 
 *Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 

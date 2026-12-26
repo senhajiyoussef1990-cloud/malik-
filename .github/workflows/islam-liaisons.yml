@@ -1,15 +1,29 @@
-name: Islam — contrôle des liaisons
-on: { push: { branches: [islam-malikite], paths: ['.github/workflows/islam-liaisons.yml'] } }
+name: Islam — langue et liaisons
+on:
+  push:
+    branches: [islam-malikite]
+    paths: ['islam/cours/*/tableaux.json', 'islam/cours/*/segments.json', 'islam/cours/langue_acceptee.json', 'islam/outils/verifier_langue.py', 'islam/outils/liaisons.py', '.github/workflows/islam-liaisons.yml']
+  workflow_run: { workflows: ['Islam — voix des leçons'], types: [completed] }
 jobs:
-  liaisons:
+  langue:
     runs-on: ubuntu-22.04
-    strategy: { matrix: { lecon: [lecon01, lecon02, lecon03] } }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: islam-malikite }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - run: python -m pip install -q language-tool-python && python islam/outils/verifier_langue.py
+  liaisons:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: islam-malikite }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
       - run: |
           python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -q transformers numpy
-      - run: python islam/outils/liaisons.py islam/cours/${{ matrix.lecon }}
+      - run: for d in islam/cours/lecon*/; do python islam/outils/liaisons.py "$d" & done; wait

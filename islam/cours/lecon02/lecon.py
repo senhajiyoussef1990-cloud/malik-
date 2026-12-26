@@ -40,7 +40,7 @@ dict(p=2, h="Les six articles de la foi", e=[
  ("Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend : la foi en Dieu.", .9)]),
 
 dict(p=3, h="La première phrase", e=[
- dict(t="cit", q=1, a="أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ", f="« Dieu est une divinité unique, qu'il n'y en a point d'autre. »")],
+ dict(t="cit", q=1, a="أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ", f="« Dieu est une divinité unique », « il n'y en a point d'autre. »")],
  s="رِسَالَة, chapitre 1, p. 13. "+B, d=[
  ("Que faut-il croire en premier ? Écoute la première affirmation du livre.", .5),
  ("أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ.", .8),
@@ -116,7 +116,7 @@ dict(p=5, h="La phrase qui résume tout", e=[
  ("لَا إِلَٰهَ إِلَّا اللَّهُ.", .8),
  ("Cette phrase a deux moitiés. La première : il n'y a pas de divinité.", .5),
  ("La seconde : sauf Dieu.", .5),
- ("Notre livre la traduit ainsi : « Il n'y a d'autre divinité que Dieu. »", .9)]),
+ ("Notre livre la traduit par ces mots : « Il n'y a d'autre divinité que Dieu. »", .9)]),
 dict(p=5, h="Quand la dit-on ?", e=[
  dict(t="pt", q=1, x="À la fin de l'appel à la prière (chapitre 9, p. 32)"),
  dict(t="pt", q=2, x="Après les prières, à la fin des formules de louange (chapitre 10, p. 36)"),

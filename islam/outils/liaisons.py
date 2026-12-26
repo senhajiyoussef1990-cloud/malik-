@@ -8,14 +8,14 @@ import numpy as np
 V = "aeiouyhàâäéèêëîïôöùûüœæ"; NON = r"(?:onze|oui|huit|haut|hauteur|héros|hors|honte|hasard|haine)\w*"      # pas de liaison devant ces mots
 # attendues : la phrase est refaite tant qu'elles manquent ; souhaitées : on garde l'essai qui en a le plus
 ATT = {"z": "les des ces ses mes tes nos vos aux nous vous ils elles dans sans chez deux trois six dix très plusieurs quelques certains autres", "n": "un mon ton son en on bon aucun", "t": "est sont ont quand tout vingt grand petit"}
-SOU = {"z": "pas jamais plus puis mais avons allons apprenons connaissances indispensables envoyés hommes moitiés toujours voyons étudierons", "t": "doit doivent peut peuvent vont font voulait vivait était profiteront remplissent tient croit sait dit met lit réfléchit conduit reprend traduit simplement tirent"}
+SOU = {"z": "pas appris es jamais plus puis mais avons allons apprenons connaissances indispensables envoyés hommes moitiés toujours voyons étudierons", "t": "doit doivent peut peuvent vont font voulait vivait était profiteront remplissent tient croit sait dit met lit réfléchit conduit reprend traduit simplement tirent"}
 S = {w: (c, k) for k, T in ((1, SOU), (2, ATT)) for c, l in T.items() for w in l.split()}
 def attendues(texte):
     """-> [(rang du mot, consonne, force)] ; jamais par-dessus une ponctuation"""
-    M = [m for m in re.finditer(r"[^\W\d_]+(?:['’\-][^\W\d_]*)*", texte)]; r = []
+    M = [m for m in re.finditer(r"(?:[^\W\d_]+['’])*[^\W\d_]+", texte)]; r = []
     for i, (a, b) in enumerate(zip(M, M[1:])):
-        w = re.split(r"['’\-]", a[0].lower())[-1]; n = b[0].lower()
-        if texte[a.end():b.start()].strip() or n[0] not in V or re.fullmatch(NON, n) or w not in S or n in ("et", "ou") or (n == "on" and w == "on"): continue
+        w = re.split(r"['’]", a[0].lower())[-1]; n = b[0].lower()
+        if texte[a.end():b.start()].strip(" \u00a0") not in ("", "-") or n[0] not in V or re.fullmatch(NON, n) or w not in S or n in ("ou",) or (n == "et" and w != "vingt") or (n == "on" and w == "on"): continue
         if w == "tout" and n in ("est", "a"): continue
         r.append((i, *S[w]))
     return [m[0] for m in M], r
@@ -28,6 +28,9 @@ class Oreille:
     def logits(self, x16):
         t = self.t; x = t.tensor((x16 - x16.mean()) / (x16.std() + 1e-7), dtype=t.float32)[None]
         with t.no_grad(): return t.log_softmax(self.m(x).logits[0], -1)
+    def transcrire(self, x16):
+        I = {i: c for c, i in self.v.items()}; L = self.logits(x16).argmax(-1).tolist()
+        return "".join(I[c] for k, c in enumerate(L) if (k == 0 or L[k - 1] != c) and c != self.v["[PAD]"]).replace("|", " ")
     def score(self, L, mots):
         ids = [self.v[c] for c in "|".join(mots) if c in self.v]
         return -float(self.t.nn.functional.ctc_loss(L[:, None], self.t.tensor([ids]), [len(L)], [len(ids)], blank=self.v["[PAD]"], reduction="sum"))
@@ -47,13 +50,15 @@ if __name__ == "__main__":
     O = Oreille(); T = []
     for d in map(Path, sys.argv[1:]):
         for s in json.loads((d / "voix/voix.json").read_text()):
-            f = d / "voix" / f"{s['id']}.flac"; x = vers16(f); AR = "[\u0600-\u06ff]"
+            f = d / "voix" / f"{s['id']}.flac"; x = vers16(f); AR = "[\u0600-\u06ff]"; fr = [z for z in re.split(f"{AR}(?:[{AR[1:-1]}\\s،]*{AR})?", s["texte"]) if re.search(r"[^\W\d_]", z)]
             for a, i, j, m in morceaux(s, lire(f)):
                 if a: continue
-                y = x[i * 2 // 3:j * 2 // 3]; t = " ".join(w["mot"] for w in m)
+                y = x[i * 2 // 3:j * 2 // 3]; t = fr.pop(0)
                 if len(y) < 4000: continue
-                for r in O.entendre(y, t): T.append(r); print("LIAISON", d.name, s["id"], f"{r[0]}‿{r[1]}", "force", r[3], "avance", r[4], "" if r[4] > 0 else "MANQUE")
+                E = O.entendre(y, t)
+                if any(r[4] <= 0 for r in E): print("SONS", d.name, s["id"], t.strip(), "->", O.transcrire(y))
+                for r in E: T.append(r); print("LIAISON", d.name, s["id"], f"{r[0]}‿{r[1]}", "force", r[3], "avance", r[4], "" if r[4] > 0 else "MANQUE")
                 # témoins : liaisons interdites, qui ne doivent jamais s'entendre
-                def faux(M): return [(k, c, 0) for k, (u, v) in enumerate(zip(M, M[1:])) for c in "tn" if v[0].lower() in V and u.lower() in ("et", "coran", "leçon", "mot", "livre", "lui")]
+                def faux(M): return [(k, c, 0) for k, (u, v) in enumerate(zip(M, M[1:])) for c in "tn" if v[0].lower() in V and v.lower() != "y" and u.lower() in ("et", "coran", "leçon", "mot", "livre", "lui")]
                 for r in O.entendre(y, t, faux): print("TEMOIN", f"{r[0]}‿{r[1]}", r[2], r[4])
     print("TOTAL", len(T), "manquent", sum(r[4] <= 0 for r in T), "dont attendues", sum(r[4] <= 0 and r[3] == 2 for r in T))

@@ -15,7 +15,7 @@ dict(p=1, h="Rappel de la leçon 2", e=[
  dict(t="qu", q=3, r=4, x="Combien d'articles la foi compte-t-elle ?", y="Six")],
  s="رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13", d=[
  ("D'abord, deux questions sur la leçon précédente.", .5),
- ("Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ.", 4.0), ("Il n'y a d'autre divinité que Dieu.", .8),
+ ("Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ?", 4.0), ("Il n'y a d'autre divinité que Dieu.", .8),
  ("Et combien d'articles la foi compte-t-elle ?", 4.0),
  ("Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier, et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.", .9)]),
 
@@ -95,12 +95,12 @@ dict(p=4, h="Sa mission", e=[
 
 dict(p=5, h="Serviteur et envoyé", e=[
  dict(t="lig", q=1, a="عَبْدُهُ", f="Son serviteur", s="Il adore Dieu : on ne l'adore pas"),
- dict(t="lig", q=2, a="وَرَسُولُهُ", f="et Son envoyé", s="Il transmet le message de Dieu")],
+ dict(t="lig", q=2, a="وَرَسُولُهُ", f="et son envoyé", s="Il transmet le message de Dieu")],
  s="رِسَالَة, chapitre 10, p. 35. "+B, d=[
  ("Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.", .5),
  ("عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas.", .6),
  ("وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu.", .6),
- ("Le livre la traduit ainsi : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »", .9)]),
+ ("Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »", .9)]),
 dict(p=5, h="La première moitié", e=[
  dict(t="mot", q=1, a="أَشْهَدُ أَنْ<br>لَا إِلَٰهَ إِلَّا اللَّهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu »"), dict(t="rep", q=1)],
  s="رِسَالَة, chapitre 9, p. 32. "+B, d=[

@@ -22,12 +22,12 @@ dict(p=0, e=[dict(t="titre", q=0, n="Leçon 1", x="Pourquoi apprendre<br>sa reli
 dict(p=1, h="L'auteur", e=[
  dict(t="lig", q=0, a="ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ", f="Son nom", s="Mort en 386 de l'hégire, 996 de l'ère commune"),
  dict(t="lig", q=2, a="القَيْرَوَان", f="Sa ville", s="Au dixième siècle, l'un des foyers du monde islamique"),
- dict(t="lig", q=3, a="مَالِك بْنُ أَنَس", f="L'école suivie", s="93-179 de l'hégire. Né et mort à المَدِينَة. Auteur de المُوَطَّأ")],
+ dict(t="lig", q=3, a="مَالِكُ بْنُ أَنَس", f="L'école suivie", s="93-179 de l'hégire. Né et mort à المَدِينَة. Auteur de المُوَطَّأ")],
  s="Avant-propos de L. Bercher, p. 6-7, et note p. 11", d=[
  ("Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ.", .5),
  ("Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize.", .5),
  ("Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique.", .6),
- ("Il suit l'école de مَالِك بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.", .9)]),
+ ("Il suivait l'école de مَالِكُ بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.", .9)]),
 dict(p=1, h="Pour qui ce livre a-t-il été écrit ?", e=[
  dict(t="pt", q=1, x="À la demande d'un enseignant de Tunis, qui instruisait des adultes et des enfants"),
  dict(t="cit", q=3, f="« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. »")],
@@ -45,7 +45,7 @@ dict(p=2, h="Le savoir, dans le Coran", e=[
  ("Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.", .9),
  ("@096001-096005", 1.2),
  ("En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »", 1.0),
- ("Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.", .9)]),
+ ("Notre livre commence d'ailleurs par cette même idée. Dès la première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.", .9)]),
 dict(p=2, h="« La plus méritoire des œuvres »", e=[
  dict(t="cit", q=1, a="وَالعِلْمُ أَفْضَلُ الأَعْمَالِ", f="« S'adonner à la science est la plus méritoire des œuvres. »"),
  dict(t="cit", q=3, a="وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا", f="« La science est un guide qui conduit au bien. »")],
@@ -155,7 +155,7 @@ dict(p=5, h="Vérifions", e=[
  ("Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre.", .6),
  ("Première question. Quel livre étudions-nous ?", 4.0), ("La réponse : الرِّسَالَة.", .8),
  ("Deuxième question. Quels sont les trois domaines à apprendre ?", 5.0), ("La langue, le cœur, et les membres.", .8),
- ("Troisième question. Saluer le premier, ou répondre au salut : lequel des deux est obligatoire ?", 5.0), ("C'est la réponse au salut.", .9)]),
+ ("Troisième question. Saluer le premier, ou répondre au salut : lequel est obligatoire ?", 5.0), ("C'est la réponse au salut.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=1, x="Répéter le mot عِلْم"),
  dict(t="pt", q=2, x="Répéter le salut et sa réponse"),

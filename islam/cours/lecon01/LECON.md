@@ -17,7 +17,7 @@ Dans cette première leçon, nous découvrons notre livre : الرِّسَالَ
 
 **L'auteur**
 
-Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ. Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize. Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique. Il suit l'école de مَالِك بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.
+Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ. Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize. Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique. Il suivait l'école de مَالِكُ بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.
 
 *Source : Avant-propos de L. Bercher, p. 6-7, et note p. 11*
 
@@ -32,7 +32,7 @@ Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet 
 
 **Le savoir, dans le Coran**
 
-Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
+Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Notre livre commence d'ailleurs par cette même idée. Dès la première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
 
 *Source : Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah*
 
@@ -119,7 +119,7 @@ L'auteur ajoute quelques règles de politesse. Celui qui est sur une monture sal
 
 **Vérifions**
 
-Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quels sont les trois domaines à apprendre ? [silence 5 s] La langue, le cœur, et les membres. Troisième question. Saluer le premier, ou répondre au salut : lequel des deux est obligatoire ? [silence 5 s] C'est la réponse au salut.
+Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quels sont les trois domaines à apprendre ? [silence 5 s] La langue, le cœur, et les membres. Troisième question. Saluer le premier, ou répondre au salut : lequel est obligatoire ? [silence 5 s] C'est la réponse au salut.
 
 *Source : Réponses : رِسَالَة, p. 10 et 130*
 
