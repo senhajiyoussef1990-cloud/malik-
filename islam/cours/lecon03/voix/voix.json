@@ -265,7 +265,7 @@
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.",
+  "texte": "À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.",
   "silence": 0.9,
   "mots": [
    {
@@ -300,72 +300,87 @@
    },
    {
     "mot": "tu",
-    "t": 1.333,
+    "t": 1.473,
     "d": 0.2
    },
    {
-    "mot": "comprendras",
-    "t": 1.393,
+    "mot": "connaîtras",
+    "t": 1.533,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.913,
+    "t": 2.013,
     "d": 0.2
    },
    {
     "mot": "شَهَادَة",
-    "t": 2.321,
+    "t": 2.443,
     "d": 0.2
    },
    {
-    "mot": "tout",
-    "t": 3.155,
+    "mot": "C'",
+    "t": 3.479,
     "d": 0.2
    },
    {
-    "mot": "entière,",
-    "t": 3.235,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.995,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.055,
-    "d": 0.2
-   },
-   {
-    "mot": "apprendras",
-    "t": 4.155,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.595,
+    "mot": "est",
+    "t": 3.628,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.695,
+    "t": 3.688,
     "d": 0.2
    },
    {
-    "mot": "dire",
-    "t": 4.755,
+    "mot": "phrase",
+    "t": 3.808,
     "d": 0.2
    },
    {
-    "mot": "en",
-    "t": 4.915,
+    "mot": "par",
+    "t": 4.068,
     "d": 0.2
    },
    {
-    "mot": "arabe.",
-    "t": 5.075,
+    "mot": "laquelle",
+    "t": 4.328,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.608,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 4.808,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 5.368,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 5.568,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 5.728,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.848,
+    "d": 0.2
+   },
+   {
+    "mot": "croit.",
+    "t": 5.908,
     "d": 0.2
    }
   ],
@@ -373,22 +388,22 @@
    [
     false,
     0,
-    54499
+    57425
    ],
    [
     true,
-    55699,
-    73269
+    58625,
+    76304
    ],
    [
     false,
-    74469,
-    134509
+    83504,
+    152347
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.605,
-  "entendu": "à la fin de cette leçon, tu comprendras là, tout entière et tu apprendras à la dire en arabe."
+  "duree": 6.348,
+  "entendu": "A la fin de cette leçon, tu connaitras la « Shahad ». C'est la phrase par laquelle le musulman dit ce qu'il croit."
  },
  {
   "id": "t02p0",
@@ -580,7 +595,7 @@
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Et combien d'articles la foi compte-t-elle ?",
+  "texte": "Et à combien de choses faut-il croire ?",
   "silence": 4.0,
   "mots": [
    {
@@ -589,43 +604,38 @@
     "d": 0.2
    },
    {
+    "mot": "à",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
     "mot": "combien",
-    "t": 0.108,
+    "t": 0.207,
     "d": 0.2
    },
    {
-    "mot": "d'",
-    "t": 0.448,
+    "mot": "de",
+    "t": 0.467,
     "d": 0.2
    },
    {
-    "mot": "articles",
-    "t": 0.628,
+    "mot": "choses",
+    "t": 0.707,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.068,
+    "mot": "faut",
+    "t": 1.007,
     "d": 0.2
    },
    {
-    "mot": "foi",
-    "t": 1.268,
+    "mot": "il",
+    "t": 1.227,
     "d": 0.2
    },
    {
-    "mot": "compte",
-    "t": 1.468,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 1.768,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 1.928,
+    "mot": "croire",
+    "t": 1.387,
     "d": 0.2
    }
   ],
@@ -633,11 +643,12 @@
    [
     false,
     0,
-    51067
+    45299
    ]
   ],
-  "duree": 2.128,
-  "entendu": "Et combien d'articles la foi compte-t-elle ?"
+  "liaisons_absentes": [],
+  "duree": 1.887,
+  "entendu": "Et à combien de choses faut-il croire ?"
  },
  {
   "id": "t02p4",
@@ -941,117 +952,127 @@
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Moïse, que la paix soit sur lui, est un prophète. Dieu lui a parlé. La parole est donc un attribut de Dieu.",
+  "texte": "Moïse, que la paix soit sur lui, est un prophète, c'est-à-dire un homme envoyé par Dieu. Et Dieu lui a parlé.",
   "silence": 0.9,
   "mots": [
    {
     "mot": "Moïse,",
-    "t": 0.34,
+    "t": 0.18,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 0.78,
+    "t": 0.98,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.22,
+    "t": 1.04,
     "d": 0.2
    },
    {
     "mot": "paix",
-    "t": 1.36,
+    "t": 1.16,
     "d": 0.2
    },
    {
     "mot": "soit",
-    "t": 1.6,
+    "t": 1.46,
     "d": 0.2
    },
    {
     "mot": "sur",
-    "t": 1.76,
+    "t": 1.64,
     "d": 0.2
    },
    {
     "mot": "lui,",
-    "t": 1.98,
+    "t": 1.88,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.22,
+    "t": 2.5,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 2.8,
+    "t": 2.58,
     "d": 0.2
    },
    {
-    "mot": "prophète.",
-    "t": 2.94,
+    "mot": "prophète,",
+    "t": 2.72,
     "d": 0.2
    },
    {
-    "mot": "Dieu",
-    "t": 4.08,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 4.34,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 4.5,
-    "d": 0.2
-   },
-   {
-    "mot": "parlé.",
-    "t": 4.64,
-    "d": 0.2
-   },
-   {
-    "mot": "La",
-    "t": 5.62,
-    "d": 0.2
-   },
-   {
-    "mot": "parole",
-    "t": 5.8,
+    "mot": "c'",
+    "t": 3.66,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 6.12,
+    "t": 3.66,
     "d": 0.2
    },
    {
-    "mot": "donc",
-    "t": 6.32,
+    "mot": "à",
+    "t": 3.74,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.88,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 6.46,
+    "t": 4.02,
     "d": 0.2
    },
    {
-    "mot": "attribut",
-    "t": 6.66,
+    "mot": "homme",
+    "t": 4.22,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 7.1,
+    "mot": "envoyé",
+    "t": 4.42,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 4.96,
     "d": 0.2
    },
    {
     "mot": "Dieu.",
-    "t": 7.2,
+    "t": 5.12,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 5.34,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 6.18,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 6.44,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 6.6,
+    "d": 0.2
+   },
+   {
+    "mot": "parlé.",
+    "t": 6.72,
     "d": 0.2
    }
   ],
@@ -1059,11 +1080,12 @@
    [
     false,
     0,
-    181918
+    170399
    ]
   ],
-  "duree": 7.58,
-  "entendu": "Moïse que la paix soit sur lui est un prophète. Dieu lui a parlé. La parole est donc un attribut de Dieu."
+  "liaisons_absentes": [],
+  "duree": 7.1,
+  "entendu": "Moïse, que la paix soit sur lui, est un prophète, c'est-à-dire un homme envoyé par Dieu et Dieu lui a parlé."
  },
  {
   "id": "t04p0",
@@ -1587,7 +1609,7 @@
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "« Dieu a révélé à son Prophète son Livre plein de sagesse. »",
+  "texte": "« Dieu a révélé à son Prophète son Livre plein de sagesse. » Révéler, c'est faire connaître.",
   "silence": 0.5,
   "mots": [
    {
@@ -1607,7 +1629,7 @@
    },
    {
     "mot": "à",
-    "t": 0.844,
+    "t": 0.864,
     "d": 0.2
    },
    {
@@ -1622,27 +1644,52 @@
    },
    {
     "mot": "son",
-    "t": 1.624,
+    "t": 1.584,
     "d": 0.2
    },
    {
     "mot": "Livre",
-    "t": 2.044,
+    "t": 1.764,
     "d": 0.2
    },
    {
     "mot": "plein",
-    "t": 2.384,
+    "t": 2.044,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.764,
+    "t": 2.304,
     "d": 0.2
    },
    {
     "mot": "sagesse.",
-    "t": 2.924,
+    "t": 2.444,
+    "d": 0.2
+   },
+   {
+    "mot": "Révéler,",
+    "t": 2.694,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.644,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.704,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 4.764,
+    "d": 0.2
+   },
+   {
+    "mot": "connaître.",
+    "t": 4.904,
     "d": 0.2
    }
   ],
@@ -1650,11 +1697,12 @@
    [
     false,
     0,
-    86005
+    130165
    ]
   ],
-  "duree": 3.584,
-  "entendu": "Dieu a révélé à Son prophète son livre plein de sagesse."
+  "liaisons_absentes": [],
+  "duree": 5.424,
+  "entendu": "Dieu a révélé à son prophète son livre plein de sagesse. Révélé, c'est faire connaître."
  },
  {
   "id": "t05p3",
@@ -1761,37 +1809,77 @@
  {
   "id": "t05p4",
   "scene": 5,
-  "texte": "Le Coran explique, et il guide.",
+  "texte": "En mots simples : le Coran explique la religion, et il montre le bon chemin.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Le",
+    "mot": "En",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "Coran",
+    "mot": "mots",
     "t": 0.25,
     "d": 0.2
    },
    {
-    "mot": "explique,",
-    "t": 0.55,
+    "mot": "simples",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.407,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran",
+    "t": 1.487,
+    "d": 0.2
+   },
+   {
+    "mot": "explique",
+    "t": 1.887,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.367,
+    "d": 0.2
+   },
+   {
+    "mot": "religion,",
+    "t": 2.487,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 1.17,
+    "t": 2.887,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 1.65,
+    "t": 3.547,
     "d": 0.2
    },
    {
-    "mot": "guide.",
-    "t": 1.77,
+    "mot": "montre",
+    "t": 3.667,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.987,
+    "d": 0.2
+   },
+   {
+    "mot": "bon",
+    "t": 4.227,
+    "d": 0.2
+   },
+   {
+    "mot": "chemin.",
+    "t": 4.407,
     "d": 0.2
    }
   ],
@@ -1799,11 +1887,12 @@
    [
     false,
     0,
-    53523
+    118258
    ]
   ],
-  "duree": 2.23,
-  "entendu": "Le courant explique et il guide."
+  "liaisons_absentes": [],
+  "duree": 4.927,
+  "entendu": "En mot simple, le Coran explique la religion et il montre le bon chemin."
  },
  {
   "id": "t06p0",
@@ -3131,174 +3220,102 @@
  {
   "id": "t09p3",
   "scene": 9,
-  "texte": "Quand on cite son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "texte": "Il est donc le dernier prophète. Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Quand",
+    "mot": "Il",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.132,
+    "mot": "est",
+    "t": 0.14,
     "d": 0.2
    },
    {
-    "mot": "cite",
-    "t": 0.312,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 0.512,
-    "d": 0.2
-   },
-   {
-    "mot": "nom,",
-    "t": 0.752,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.432,
-    "d": 0.2
-   },
-   {
-    "mot": "ajoute",
-    "t": 1.512,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 1.812,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 1.972,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 2.892,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 3.358,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 3.824,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 4.29,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    62213
-   ],
-   [
-    true,
-    69413,
-    114128
-   ]
-  ],
-  "duree": 4.755,
-  "entendu": "Quand on cite son nom, on ajoute cette prière."
- },
- {
-  "id": "t09p4",
-  "scene": 9,
-  "texte": "Elle demande à Dieu de répandre sur lui ses bénédictions et de lui accorder le salut.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Elle",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 0.17,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.51,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 0.67,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.85,
-    "d": 0.2
-   },
-   {
-    "mot": "répandre",
-    "t": 1.01,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 1.57,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 1.77,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 1.97,
-    "d": 0.2
-   },
-   {
-    "mot": "bénédictions",
-    "t": 2.17,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.93,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.21,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 3.35,
-    "d": 0.2
-   },
-   {
-    "mot": "accorder",
-    "t": 3.49,
+    "mot": "donc",
+    "t": 0.26,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.91,
+    "t": 0.36,
     "d": 0.2
    },
    {
-    "mot": "salut.",
-    "t": 4.05,
+    "mot": "dernier",
+    "t": 0.58,
+    "d": 0.2
+   },
+   {
+    "mot": "prophète.",
+    "t": 0.86,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.46,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.42,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 2.62,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.8,
+    "d": 0.2
+   },
+   {
+    "mot": "nom,",
+    "t": 2.98,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.26,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 3.76,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.1,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 4.28,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 5.353,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 5.819,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 6.285,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 6.75,
     "d": 0.2
    }
   ],
@@ -3306,12 +3323,115 @@
    [
     false,
     0,
-    109680
+    121273
+   ],
+   [
+    true,
+    128473,
+    173188
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.57,
-  "entendu": "Elle demande à Dieu de répandre sur lui ses bénédictions et de lui accorder le salut."
+  "duree": 7.216,
+  "entendu": "Il est donc le dernier prophète. Quand on dit son nom, on ajoute cette prière."
+ },
+ {
+  "id": "t09p4",
+  "scene": 9,
+  "texte": "Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Par",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "mots,",
+    "t": 0.368,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.908,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.968,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.428,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "bénir",
+    "t": 1.868,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.448,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.748,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.888,
+    "d": 0.2
+   },
+   {
+    "mot": "accorder",
+    "t": 2.988,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.368,
+    "d": 0.2
+   },
+   {
+    "mot": "salut.",
+    "t": 3.528,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111552
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.648,
+  "entendu": "Par ces mots, on demande à Dieu de le baignir et de lui accorder le salut."
  },
  {
   "id": "t10p0",
@@ -3869,7 +3989,7 @@
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "« Pour avertir. »",
+  "texte": "« Pour avertir. » Avertir, c'est prévenir.",
   "silence": 0.5,
   "mots": [
    {
@@ -3879,7 +3999,27 @@
    },
    {
     "mot": "avertir.",
-    "t": 0.17,
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "Avertir,",
+    "t": 1.57,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.25,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.49,
+    "d": 0.2
+   },
+   {
+    "mot": "prévenir.",
+    "t": 2.73,
     "d": 0.2
    }
   ],
@@ -3887,11 +4027,12 @@
    [
     false,
     0,
-    20254
+    80897
    ]
   ],
-  "duree": 0.844,
-  "entendu": "pour avertir."
+  "liaisons_absentes": [],
+  "duree": 3.371,
+  "entendu": "Pour avertir. Avertir, c'est prévenir."
  },
  {
   "id": "t11p3",
@@ -4138,7 +4279,7 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "أَشْهَدُ. Je témoigne. Ce mot revient dans les deux moitiés.",
+  "texte": "أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois.",
   "silence": 0.6,
   "mots": [
    {
@@ -4153,42 +4294,87 @@
    },
    {
     "mot": "témoigne.",
-    "t": 1.076,
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.407,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.587,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.667,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 2.807,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 3.447,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.667,
+    "d": 0.2
+   },
+   {
+    "mot": "crois,",
+    "t": 3.807,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.107,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 4.687,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.867,
+    "d": 0.2
+   },
+   {
+    "mot": "dis.",
+    "t": 5.007,
     "d": 0.2
    },
    {
     "mot": "Ce",
-    "t": 2.276,
+    "t": 5.927,
     "d": 0.2
    },
    {
     "mot": "mot",
-    "t": 2.516,
+    "t": 6.087,
     "d": 0.2
    },
    {
     "mot": "revient",
-    "t": 2.776,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.256,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.396,
+    "t": 6.307,
     "d": 0.2
    },
    {
     "mot": "deux",
-    "t": 3.516,
+    "t": 6.667,
     "d": 0.2
    },
    {
-    "mot": "moitiés.",
-    "t": 3.766,
+    "mot": "fois.",
+    "t": 6.827,
     "d": 0.2
    }
   ],
@@ -4201,12 +4387,12 @@
    [
     false,
     21909,
-    101653
+    173445
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.236,
-  "entendu": "Je témoigne. Ce mot revient dans les deux moitié."
+  "duree": 7.227,
+  "entendu": "Je témoigne. C'est-à-dire je le crois et je le dis. Ce mot revient deux fois."
  },
  {
   "id": "t12p2",

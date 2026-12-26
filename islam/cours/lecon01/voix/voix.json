@@ -339,7 +339,7 @@
  {
   "id": "t01p3",
   "scene": 1,
-  "texte": "Ici, on apprend l'islam depuis le début, pas à pas. L'islam sunnite, selon l'école malikite.",
+  "texte": "Ici, on apprend l'islam depuis le début, pas à pas. Tu n'as besoin de rien savoir avant. Nous suivons l'islam sunnite, selon l'école malikite.",
   "silence": 0.5,
   "mots": [
    {
@@ -349,87 +349,137 @@
    },
    {
     "mot": "on",
-    "t": 0.306,
+    "t": 0.793,
     "d": 0.2
    },
    {
     "mot": "apprend",
-    "t": 0.646,
+    "t": 0.893,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 0.966,
+    "t": 1.253,
     "d": 0.2
    },
    {
     "mot": "islam",
-    "t": 1.066,
+    "t": 1.393,
     "d": 0.2
    },
    {
     "mot": "depuis",
-    "t": 1.406,
+    "t": 1.713,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 1.646,
+    "t": 1.953,
     "d": 0.2
    },
    {
     "mot": "début,",
-    "t": 1.846,
+    "t": 2.133,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 2.146,
+    "t": 2.873,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 2.566,
+    "t": 3.073,
     "d": 0.2
    },
    {
     "mot": "pas.",
-    "t": 2.746,
+    "t": 3.233,
     "d": 0.2
    },
    {
-    "mot": "L'",
-    "t": 3.146,
+    "mot": "Tu",
+    "t": 4.093,
     "d": 0.2
    },
    {
-    "mot": "islam",
-    "t": 3.726,
+    "mot": "n'",
+    "t": 4.253,
     "d": 0.2
    },
    {
-    "mot": "sunnite,",
-    "t": 3.976,
+    "mot": "as",
+    "t": 4.353,
     "d": 0.2
    },
    {
-    "mot": "selon",
-    "t": 4.526,
+    "mot": "besoin",
+    "t": 4.373,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.633,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 4.813,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir",
+    "t": 5.033,
+    "d": 0.2
+   },
+   {
+    "mot": "avant.",
+    "t": 5.313,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 6.313,
+    "d": 0.2
+   },
+   {
+    "mot": "suivons",
+    "t": 6.453,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 5.086,
+    "t": 6.853,
+    "d": 0.2
+   },
+   {
+    "mot": "islam",
+    "t": 6.973,
+    "d": 0.2
+   },
+   {
+    "mot": "sunnite,",
+    "t": 7.293,
+    "d": 0.2
+   },
+   {
+    "mot": "selon",
+    "t": 7.813,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 8.253,
     "d": 0.2
    },
    {
     "mot": "école",
-    "t": 5.266,
+    "t": 8.413,
     "d": 0.2
    },
    {
     "mot": "malikite.",
-    "t": 5.426,
+    "t": 8.613,
     "d": 0.2
    }
   ],
@@ -437,17 +487,17 @@
    [
     false,
     0,
-    149109
+    225720
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.213,
-  "entendu": "Ici, on apprend l'islam depuis le début, pas à pas. L'islam Sunnit, selon l'école Malikite."
+  "duree": 9.405,
+  "entendu": "Ici, on apprend l'islam depuis le début, pas à pas. Tu n'as besoin de rien savoir avant. Nous suivons l'islam Sunnit, selon l'école Malikite."
  },
  {
   "id": "t01p4",
   "scene": 1,
-  "texte": "À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique.",
+  "texte": "À chaque leçon, on lit un petit passage d'un vrai livre. Je te l'explique avec des mots simples, puis on s'entraîne.",
   "silence": 0.8,
   "mots": [
    {
@@ -457,7 +507,7 @@
    },
    {
     "mot": "chaque",
-    "t": 0.153,
+    "t": 0.173,
     "d": 0.2
    },
    {
@@ -467,17 +517,22 @@
    },
    {
     "mot": "on",
-    "t": 1.353,
+    "t": 1.093,
     "d": 0.2
    },
    {
     "mot": "lit",
-    "t": 1.433,
+    "t": 1.153,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 1.553,
+    "t": 1.313,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 1.473,
     "d": 0.2
    },
    {
@@ -487,67 +542,82 @@
    },
    {
     "mot": "d'",
-    "t": 1.973,
+    "t": 2.053,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 2.213,
+    "t": 2.273,
     "d": 0.2
    },
    {
     "mot": "vrai",
-    "t": 2.293,
+    "t": 2.373,
     "d": 0.2
    },
    {
-    "mot": "livre,",
-    "t": 2.473,
+    "mot": "livre.",
+    "t": 2.553,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 3.293,
+    "mot": "Je",
+    "t": 3.353,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 3.373,
+    "mot": "te",
+    "t": 3.573,
     "d": 0.2
    },
    {
-    "mot": "comprend,",
-    "t": 3.493,
+    "mot": "l'",
+    "t": 3.713,
+    "d": 0.2
+   },
+   {
+    "mot": "explique",
+    "t": 3.773,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.153,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.293,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 4.473,
+    "d": 0.2
+   },
+   {
+    "mot": "simples,",
+    "t": 4.633,
     "d": 0.2
    },
    {
     "mot": "puis",
-    "t": 4.373,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.653,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.033,
-    "d": 0.2
-   },
-   {
-    "mot": "met",
-    "t": 5.133,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
     "t": 5.273,
     "d": 0.2
    },
    {
-    "mot": "pratique.",
-    "t": 5.393,
+    "mot": "on",
+    "t": 5.593,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 5.873,
+    "d": 0.2
+   },
+   {
+    "mot": "entraîne.",
+    "t": 6.013,
     "d": 0.2
    }
   ],
@@ -555,11 +625,12 @@
    [
     false,
     0,
-    146340
+    157270
    ]
   ],
-  "duree": 6.098,
-  "entendu": "A chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique."
+  "liaisons_absentes": [],
+  "duree": 6.553,
+  "entendu": "À chaque leçon, on lit un petit passage d'un vrai livre. Je te l'explique avec des mots simples, puis on s'entraîne."
  },
  {
   "id": "t02p0",
@@ -743,7 +814,7 @@
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize.",
+  "texte": "Il est mort il y a plus de mille ans, en l'an neuf cent quatre-vingt-seize.",
   "silence": 0.5,
   "mots": [
    {
@@ -753,117 +824,87 @@
    },
    {
     "mot": "est",
-    "t": 0.306,
+    "t": 0.148,
     "d": 0.2
    },
    {
     "mot": "mort",
-    "t": 0.406,
+    "t": 0.248,
     "d": 0.2
    },
    {
-    "mot": "en",
-    "t": 0.606,
+    "mot": "il",
+    "t": 0.488,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.766,
+    "mot": "y",
+    "t": 0.748,
     "d": 0.2
    },
    {
-    "mot": "an",
-    "t": 0.926,
+    "mot": "a",
+    "t": 0.848,
     "d": 0.2
    },
    {
-    "mot": "trois",
-    "t": 1.176,
-    "d": 0.2
-   },
-   {
-    "mot": "cent",
-    "t": 1.426,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 1.676,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 1.926,
-    "d": 0.2
-   },
-   {
-    "mot": "six",
-    "t": 2.176,
+    "mot": "plus",
+    "t": 0.908,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.246,
+    "t": 1.108,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 2.496,
+    "mot": "mille",
+    "t": 1.358,
     "d": 0.2
    },
    {
-    "mot": "hégire,",
-    "t": 2.746,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 3.186,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.226,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.286,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 3.446,
+    "mot": "ans,",
+    "t": 1.468,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 3.646,
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.188,
+    "d": 0.2
+   },
+   {
+    "mot": "an",
+    "t": 2.328,
     "d": 0.2
    },
    {
     "mot": "neuf",
-    "t": 3.896,
+    "t": 2.578,
     "d": 0.2
    },
    {
     "mot": "cent",
-    "t": 4.146,
+    "t": 2.828,
     "d": 0.2
    },
    {
     "mot": "quatre",
-    "t": 4.396,
+    "t": 3.078,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 4.396,
+    "t": 3.078,
     "d": 0.2
    },
    {
     "mot": "seize.",
-    "t": 4.586,
+    "t": 3.102,
     "d": 0.2
    }
   ],
@@ -871,16 +912,17 @@
    [
     false,
     0,
-    123493
+    88997
    ]
   ],
-  "duree": 5.146,
-  "entendu": "Il est mort en l'an 386 de Légire, c'est-à-dire en 996."
+  "liaisons_absentes": [],
+  "duree": 3.708,
+  "entendu": "Il est mort il y a plus de 1000 ans, en l'an 996."
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique.",
+  "texte": "Il vivait à القَيْرَوَان, une ville de Tunisie, très connue à cette époque.",
   "silence": 0.6,
   "mots": [
    {
@@ -900,67 +942,52 @@
    },
    {
     "mot": "القَيْرَوَان",
-    "t": 0.982,
+    "t": 0.985,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 2.344,
+    "t": 2.354,
     "d": 0.2
    },
    {
     "mot": "ville",
-    "t": 2.524,
+    "t": 2.494,
     "d": 0.2
    },
    {
-    "mot": "qui,",
-    "t": 2.784,
+    "mot": "de",
+    "t": 2.674,
+    "d": 0.2
+   },
+   {
+    "mot": "Tunisie,",
+    "t": 2.814,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 3.394,
+    "d": 0.2
+   },
+   {
+    "mot": "connue",
+    "t": 3.954,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 3.364,
+    "t": 4.274,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 3.524,
+    "t": 4.354,
     "d": 0.2
    },
    {
-    "mot": "époque,",
-    "t": 3.704,
-    "d": 0.2
-   },
-   {
-    "mot": "brillait",
-    "t": 4.484,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 4.984,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 5.124,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.324,
-    "d": 0.2
-   },
-   {
-    "mot": "monde",
-    "t": 5.444,
-    "d": 0.2
-   },
-   {
-    "mot": "islamique.",
-    "t": 5.584,
+    "mot": "époque.",
+    "t": 4.494,
     "d": 0.2
    }
   ],
@@ -968,26 +995,27 @@
    [
     false,
     0,
-    22362
+    22439
    ],
    [
     true,
-    23562,
-    48971
+    23639,
+    49048
    ],
    [
     false,
-    56171,
-    152908
+    56248,
+    121579
    ]
   ],
-  "duree": 6.371,
-  "entendu": "Il vivait à Al-Qayrawan, une ville qui, à cette époque, brillait dans tout le monde islamique."
+  "liaisons_absentes": [],
+  "duree": 5.066,
+  "entendu": "Il vivait à Al Qayrawan, une ville de Tunisie très connue à cette époque."
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Il suivait l'école de مَالِكُ بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.",
+  "texte": "Il suivait l'enseignement d'un grand savant de المَدِينَة : مَالِكُ بْنُ أَنَس. C'est de son nom que vient le mot malikite.",
   "silence": 0.9,
   "mots": [
    {
@@ -997,92 +1025,112 @@
    },
    {
     "mot": "suivait",
-    "t": 0.138,
+    "t": 0.158,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 0.558,
+    "t": 0.598,
     "d": 0.2
    },
    {
-    "mot": "école",
-    "t": 0.638,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.898,
-    "d": 0.2
-   },
-   {
-    "mot": "مَالِكُ",
-    "t": 1.437,
-    "d": 0.2
-   },
-   {
-    "mot": "بْنُ",
-    "t": 1.948,
-    "d": 0.2
-   },
-   {
-    "mot": "أَنَس",
-    "t": 2.459,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.27,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 3.411,
-    "d": 0.2
-   },
-   {
-    "mot": "savant",
-    "t": 3.651,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.091,
-    "d": 0.2
-   },
-   {
-    "mot": "المَدِينَة",
-    "t": 4.557,
-    "d": 0.2
-   },
-   {
-    "mot": "auteur",
-    "t": 5.719,
+    "mot": "enseignement",
+    "t": 0.678,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 6.019,
+    "t": 1.298,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 6.139,
+    "t": 1.438,
     "d": 0.2
    },
    {
-    "mot": "livre",
-    "t": 6.199,
+    "mot": "grand",
+    "t": 1.538,
     "d": 0.2
    },
    {
-    "mot": "célèbre",
-    "t": 6.399,
+    "mot": "savant",
+    "t": 1.818,
     "d": 0.2
    },
    {
-    "mot": "المُوَطَّأ",
-    "t": 7.359,
+    "mot": "de",
+    "t": 2.338,
+    "d": 0.2
+   },
+   {
+    "mot": "المَدِينَة",
+    "t": 2.796,
+    "d": 0.2
+   },
+   {
+    "mot": "مَالِكُ",
+    "t": 3.63,
+    "d": 0.2
+   },
+   {
+    "mot": "بْنُ",
+    "t": 4.141,
+    "d": 0.2
+   },
+   {
+    "mot": "أَنَس",
+    "t": 4.652,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 5.463,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.591,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.691,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.791,
+    "d": 0.2
+   },
+   {
+    "mot": "nom",
+    "t": 5.971,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.231,
+    "d": 0.2
+   },
+   {
+    "mot": "vient",
+    "t": 6.411,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.611,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 6.771,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite.",
+    "t": 7.021,
     "d": 0.2
    }
   ],
@@ -1090,37 +1138,27 @@
    [
     false,
     0,
-    33292
+    65906
    ],
    [
     true,
-    34492,
-    71290
+    67106,
+    85925
+   ],
+   [
+    true,
+    87125,
+    123923
    ],
    [
     false,
-    78490,
-    108164
-   ],
-   [
-    true,
-    109364,
-    128183
-   ],
-   [
-    false,
-    135383,
-    169418
-   ],
-   [
-    true,
-    176618,
-    193731
+    131123,
+    187963
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.072,
-  "entendu": "Il suivait l'école de Malikobounu Anas, le grand savant de Al-Madina, auteur d'un livre célèbre."
+  "duree": 7.832,
+  "entendu": "Il suivait l'enseignement d'un grand savant de Almadina, Malikobono Anas. C'est de son nom que vient le mot maliquite."
  },
  {
   "id": "t04p0",
@@ -1177,7 +1215,7 @@
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée.",
+  "texte": "Un enseignant de Tunis le lui a demandé. Cet homme avait pour élèves des enfants et des adultes. Il voulait un livre qu'ils puissent comprendre.",
   "silence": 0.6,
   "mots": [
    {
@@ -1187,7 +1225,7 @@
    },
    {
     "mot": "enseignant",
-    "t": 0.162,
+    "t": 0.182,
     "d": 0.2
    },
    {
@@ -1202,102 +1240,112 @@
    },
    {
     "mot": "le",
-    "t": 1.182,
+    "t": 1.162,
     "d": 0.2
    },
    {
     "mot": "lui",
-    "t": 1.382,
+    "t": 1.322,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 1.542,
+    "t": 1.462,
     "d": 0.2
    },
    {
     "mot": "demandé.",
-    "t": 1.662,
+    "t": 1.562,
     "d": 0.2
    },
    {
     "mot": "Cet",
-    "t": 2.762,
+    "t": 2.642,
     "d": 0.2
    },
    {
     "mot": "homme",
-    "t": 2.962,
+    "t": 2.862,
     "d": 0.2
    },
    {
-    "mot": "instruisait",
-    "t": 3.142,
+    "mot": "avait",
+    "t": 3.042,
     "d": 0.2
    },
    {
-    "mot": "des",
-    "t": 3.762,
+    "mot": "pour",
+    "t": 3.182,
     "d": 0.2
    },
    {
-    "mot": "adultes,",
-    "t": 3.902,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 4.762,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 4.962,
+    "mot": "élèves",
+    "t": 3.432,
     "d": 0.2
    },
    {
     "mot": "des",
-    "t": 5.202,
+    "t": 3.662,
     "d": 0.2
    },
    {
-    "mot": "enfants.",
-    "t": 5.362,
+    "mot": "enfants",
+    "t": 3.802,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.162,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.322,
+    "d": 0.2
+   },
+   {
+    "mot": "adultes.",
+    "t": 4.482,
     "d": 0.2
    },
    {
     "mot": "Il",
-    "t": 6.262,
+    "t": 5.242,
     "d": 0.2
    },
    {
     "mot": "voulait",
-    "t": 6.342,
+    "t": 5.362,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 6.622,
+    "t": 5.622,
     "d": 0.2
    },
    {
     "mot": "livre",
-    "t": 6.742,
+    "t": 5.762,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 6.962,
+    "mot": "qu'",
+    "t": 5.982,
     "d": 0.2
    },
    {
-    "mot": "leur",
-    "t": 7.082,
+    "mot": "ils",
+    "t": 6.232,
     "d": 0.2
    },
    {
-    "mot": "portée.",
-    "t": 7.332,
+    "mot": "puissent",
+    "t": 6.482,
+    "d": 0.2
+   },
+   {
+    "mot": "comprendre.",
+    "t": 6.482,
     "d": 0.2
    }
   ],
@@ -1305,11 +1353,12 @@
    [
     false,
     0,
-    186286
+    172846
    ]
   ],
-  "duree": 7.762,
-  "entendu": "Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur porter."
+  "liaisons_absentes": [],
+  "duree": 7.202,
+  "entendu": "Un enseignant de Tunis le lui a demandé. Cet homme avait pour élève des enfants et des adultes. Il voulait un livre qu'il puisse comprendre."
  },
  {
   "id": "t04p2",
@@ -1579,67 +1628,77 @@
  {
   "id": "t04p4",
   "scene": 4,
-  "texte": "C'est donc un livre pour commencer, quel que soit ton âge.",
+  "texte": "En mots simples : ce livre est fait pour ceux qui commencent, petits et grands.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "C'",
+    "mot": "En",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.148,
+    "mot": "mots",
+    "t": 0.25,
     "d": 0.2
    },
    {
-    "mot": "donc",
-    "t": 0.248,
+    "mot": "simples",
+    "t": 0.5,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 0.328,
+    "mot": "ce",
+    "t": 1.208,
     "d": 0.2
    },
    {
     "mot": "livre",
-    "t": 0.528,
+    "t": 1.308,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.568,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.748,
     "d": 0.2
    },
    {
     "mot": "pour",
-    "t": 0.808,
+    "t": 1.948,
     "d": 0.2
    },
    {
-    "mot": "commencer,",
-    "t": 1.048,
+    "mot": "ceux",
+    "t": 2.168,
     "d": 0.2
    },
    {
-    "mot": "quel",
-    "t": 2.128,
+    "mot": "qui",
+    "t": 2.348,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 2.188,
+    "mot": "commencent,",
+    "t": 2.508,
     "d": 0.2
    },
    {
-    "mot": "soit",
-    "t": 2.368,
+    "mot": "petits",
+    "t": 2.758,
     "d": 0.2
    },
    {
-    "mot": "ton",
-    "t": 2.588,
+    "mot": "et",
+    "t": 3.808,
     "d": 0.2
    },
    {
-    "mot": "âge.",
-    "t": 2.768,
+    "mot": "grands.",
+    "t": 4.058,
     "d": 0.2
    }
   ],
@@ -1647,16 +1706,17 @@
    [
     false,
     0,
-    78422
+    112179
    ]
   ],
-  "duree": 3.268,
-  "entendu": "C'est donc un livre pour commencer, quel que soit ton âge."
+  "liaisons_absentes": [],
+  "duree": 4.674,
+  "entendu": "En mot simple, ce livre est fait pour ceux qui commencent petit et grand."
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Deuxième partie : la place du savoir. Commençons par le Coran.",
+  "texte": "Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu.",
   "silence": 0.5,
   "mots": [
    {
@@ -1666,149 +1726,67 @@
    },
    {
     "mot": "partie",
-    "t": 0.484,
+    "t": 0.506,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.344,
+    "mot": "pourquoi",
+    "t": 1.506,
     "d": 0.2
    },
    {
-    "mot": "place",
-    "t": 1.424,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 1.744,
-    "d": 0.2
-   },
-   {
-    "mot": "savoir.",
-    "t": 1.924,
+    "mot": "apprendre",
+    "t": 1.766,
     "d": 0.2
    },
    {
     "mot": "Commençons",
-    "t": 2.864,
+    "t": 3.266,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 3.444,
+    "t": 3.686,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.644,
+    "t": 4.006,
     "d": 0.2
    },
    {
     "mot": "Coran.",
-    "t": 3.894,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    101370
-   ]
-  ],
-  "duree": 4.224,
-  "entendu": "Deuxième partie, la place du savoir. Commençons par le courant."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Voici",
-    "t": 0.0,
+    "t": 4.146,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.487,
+    "mot": "C'",
+    "t": 5.246,
     "d": 0.2
    },
    {
-    "mot": "début",
-    "t": 0.627,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.907,
+    "mot": "est",
+    "t": 5.386,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.067,
+    "t": 5.486,
     "d": 0.2
    },
    {
-    "mot": "sourate",
-    "t": 1.207,
+    "mot": "parole",
+    "t": 5.606,
     "d": 0.2
    },
    {
-    "mot": "quatre",
-    "t": 1.647,
+    "mot": "de",
+    "t": 5.926,
     "d": 0.2
    },
    {
-    "mot": "vingt",
-    "t": 1.907,
-    "d": 0.2
-   },
-   {
-    "mot": "seize.",
-    "t": 2.167,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute,",
-    "t": 3.127,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.987,
-    "d": 0.2
-   },
-   {
-    "mot": "suivant",
-    "t": 4.187,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.587,
-    "d": 0.2
-   },
-   {
-    "mot": "texte",
-    "t": 4.707,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.167,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 5.167,
-    "d": 0.2
-   },
-   {
-    "mot": "écran.",
-    "t": 5.247,
+    "mot": "Dieu.",
+    "t": 6.206,
     "d": 0.2
    }
   ],
@@ -1816,11 +1794,155 @@
    [
     false,
     0,
-    134084
+    160313
    ]
   ],
-  "duree": 5.587,
-  "entendu": "Voici le début de la sourate 96. Écoute, en suivant le texte à l'écran."
+  "liaisons_absentes": [],
+  "duree": 6.68,
+  "entendu": "Deuxième partie, pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate,",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.95,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.35,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.41,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre",
+    "t": 1.55,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.97,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran.",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 3.33,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.75,
+    "d": 0.2
+   },
+   {
+    "mot": "début",
+    "t": 3.85,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.11,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.25,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 4.37,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 4.73,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 4.957,
+    "d": 0.2
+   },
+   {
+    "mot": "seize.",
+    "t": 5.183,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute,",
+    "t": 6.15,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 6.95,
+    "d": 0.2
+   },
+   {
+    "mot": "suivant",
+    "t": 7.15,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.47,
+    "d": 0.2
+   },
+   {
+    "mot": "texte",
+    "t": 7.57,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 7.89,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 7.95,
+    "d": 0.2
+   },
+   {
+    "mot": "écran.",
+    "t": 8.01,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    201359
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.39,
+  "entendu": "Une sourate, c'est un chapitre du Coran. Voici le début de la sourate 96. Écoute en suivant le texte à l'écran."
  },
  {
   "id": "t05p2",
@@ -2067,152 +2189,127 @@
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Notre livre commence d'ailleurs par cette même idée. Dès la première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.",
+  "texte": "Retiens ceci : c'est اللَّه qui a appris à l'homme ce qu'il ne savait pas. Notre livre commence par cette même idée.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Notre",
+    "mot": "Retiens",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "livre",
-    "t": 0.226,
+    "mot": "ceci",
+    "t": 0.471,
     "d": 0.2
    },
    {
-    "mot": "commence",
-    "t": 0.586,
+    "mot": "c'",
+    "t": 1.371,
     "d": 0.2
    },
    {
-    "mot": "d'",
-    "t": 0.986,
-    "d": 0.2
-   },
-   {
-    "mot": "ailleurs",
-    "t": 1.146,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 1.386,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 1.706,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 1.946,
-    "d": 0.2
-   },
-   {
-    "mot": "idée.",
-    "t": 2.146,
-    "d": 0.2
-   },
-   {
-    "mot": "Dès",
-    "t": 2.986,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.226,
-    "d": 0.2
-   },
-   {
-    "mot": "première",
-    "t": 3.346,
-    "d": 0.2
-   },
-   {
-    "mot": "page,",
-    "t": 3.606,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.546,
-    "d": 0.2
-   },
-   {
-    "mot": "auteur",
-    "t": 4.586,
-    "d": 0.2
-   },
-   {
-    "mot": "loue",
-    "t": 4.866,
+    "mot": "est",
+    "t": 1.491,
     "d": 0.2
    },
    {
     "mot": "اللَّه",
-    "t": 5.391,
+    "t": 1.784,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 6.209,
+    "t": 2.336,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 6.309,
+    "t": 2.481,
     "d": 0.2
    },
    {
     "mot": "appris",
-    "t": 6.449,
+    "t": 2.621,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 6.749,
+    "t": 2.941,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 7.009,
+    "t": 3.141,
     "d": 0.2
    },
    {
     "mot": "homme",
-    "t": 7.169,
+    "t": 3.241,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 7.329,
+    "t": 3.401,
     "d": 0.2
    },
    {
     "mot": "qu'",
-    "t": 7.529,
+    "t": 3.561,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 7.669,
+    "t": 3.701,
     "d": 0.2
    },
    {
     "mot": "ne",
-    "t": 7.729,
+    "t": 3.781,
     "d": 0.2
    },
    {
     "mot": "savait",
-    "t": 7.869,
+    "t": 3.901,
     "d": 0.2
    },
    {
     "mot": "pas.",
-    "t": 8.169,
+    "t": 4.201,
+    "d": 0.2
+   },
+   {
+    "mot": "Notre",
+    "t": 4.841,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 5.001,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 5.341,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 5.701,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 5.961,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 6.141,
+    "d": 0.2
+   },
+   {
+    "mot": "idée.",
+    "t": 6.321,
     "d": 0.2
    }
   ],
@@ -2220,22 +2317,22 @@
    [
     false,
     0,
-    128180
+    41605
    ],
    [
     true,
-    129380,
-    141438
+    42805,
+    54863
    ],
    [
     false,
-    148638,
-    201340
+    56063,
+    163832
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.389,
-  "entendu": "Notre livre commence d'ailleurs par cette même idée. Dès la première page, l'auteur Lou, Allah, qui a appris à l'homme ce qu'il ne savait pas."
+  "duree": 6.826,
+  "entendu": "Retient ceci. C'est Allah qui a appris à l'homme ce qu'il ne savait pas. Notre livre commence par cette même idée."
  },
  {
   "id": "t06p0",
@@ -2354,82 +2451,112 @@
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "C'est-à-dire : « S'adonner à la science est la plus méritoire des œuvres. »",
+  "texte": "« S'adonner à la science est la plus méritoire des œuvres. » En mots simples : apprendre, c'est la meilleure des actions.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "C'",
+    "mot": "S'",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.303,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.363,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 0.503,
-    "d": 0.2
-   },
-   {
-    "mot": "S'",
-    "t": 0.753,
-    "d": 0.2
-   },
-   {
     "mot": "adonner",
-    "t": 1.003,
+    "t": 0.25,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 1.823,
+    "t": 0.49,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.903,
+    "t": 0.55,
     "d": 0.2
    },
    {
     "mot": "science",
-    "t": 2.003,
+    "t": 0.65,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.343,
+    "t": 0.9,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.683,
+    "t": 1.29,
     "d": 0.2
    },
    {
     "mot": "plus",
-    "t": 2.783,
+    "t": 1.39,
     "d": 0.2
    },
    {
     "mot": "méritoire",
-    "t": 2.963,
+    "t": 1.53,
     "d": 0.2
    },
    {
     "mot": "des",
-    "t": 3.623,
+    "t": 2.03,
     "d": 0.2
    },
    {
     "mot": "œuvres.",
-    "t": 3.743,
+    "t": 2.15,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 3.01,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 3.26,
+    "d": 0.2
+   },
+   {
+    "mot": "simples",
+    "t": 3.51,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre,",
+    "t": 4.15,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.81,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.05,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.13,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleure",
+    "t": 5.23,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 5.57,
+    "d": 0.2
+   },
+   {
+    "mot": "actions.",
+    "t": 5.67,
     "d": 0.2
    }
   ],
@@ -2437,11 +2564,12 @@
    [
     false,
     0,
-    103744
+    147609
    ]
   ],
-  "duree": 4.323,
-  "entendu": "C'est-à-dire, sa donnée à la science est la plus méritoire des œuvres."
+  "liaisons_absentes": [],
+  "duree": 6.15,
+  "entendu": "Ça donnait à la science et la plus méritoire des œuvres. En mot simple, apprendre, c'est la meilleure des actions."
  },
  {
   "id": "t06p3",
@@ -2578,62 +2706,42 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "De quelle science parle-t-il ? Il le précise juste avant.",
+  "texte": "Apprendre quoi ? Il le dit juste avant.",
   "silence": 0.4,
   "mots": [
    {
-    "mot": "De",
+    "mot": "Apprendre",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "quelle",
-    "t": 0.207,
-    "d": 0.2
-   },
-   {
-    "mot": "science",
-    "t": 0.607,
-    "d": 0.2
-   },
-   {
-    "mot": "parle",
-    "t": 1.107,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 1.467,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.727,
+    "mot": "quoi",
+    "t": 0.413,
     "d": 0.2
    },
    {
     "mot": "Il",
-    "t": 2.647,
+    "t": 1.133,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.707,
+    "t": 1.333,
     "d": 0.2
    },
    {
-    "mot": "précise",
-    "t": 2.887,
+    "mot": "dit",
+    "t": 1.513,
     "d": 0.2
    },
    {
     "mot": "juste",
-    "t": 3.467,
+    "t": 1.693,
     "d": 0.2
    },
    {
     "mot": "avant.",
-    "t": 3.667,
+    "t": 1.933,
     "d": 0.2
    }
   ],
@@ -2641,16 +2749,17 @@
    [
     false,
     0,
-    99518
+    57432
    ]
   ],
-  "duree": 4.147,
-  "entendu": "de quelle science parle-t-il, il le précise juste avant."
+  "liaisons_absentes": [],
+  "duree": 2.393,
+  "entendu": "À prendre quoi, il le dit juste avant."
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. »",
+  "texte": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. » Le plus beau savoir, c'est donc celui qui nous rapproche de Dieu.",
   "silence": 0.8,
   "mots": [
    {
@@ -2660,132 +2769,197 @@
    },
    {
     "mot": "meilleure",
-    "t": 0.134,
+    "t": 0.135,
     "d": 0.2
    },
    {
     "mot": "des",
-    "t": 0.494,
+    "t": 0.495,
     "d": 0.2
    },
    {
     "mot": "sciences,",
-    "t": 0.594,
+    "t": 0.595,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.254,
+    "t": 1.255,
     "d": 0.2
    },
    {
     "mot": "plus",
-    "t": 1.334,
+    "t": 1.335,
     "d": 0.2
    },
    {
     "mot": "méritoire,",
-    "t": 1.474,
+    "t": 1.475,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.374,
+    "t": 2.335,
     "d": 0.2
    },
    {
     "mot": "celle",
-    "t": 2.454,
+    "t": 2.455,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 2.674,
+    "t": 2.655,
     "d": 0.2
    },
    {
     "mot": "rapproche",
-    "t": 2.834,
+    "t": 2.835,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.274,
+    "t": 3.275,
     "d": 0.2
    },
    {
     "mot": "plus",
-    "t": 3.374,
+    "t": 3.375,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.574,
+    "t": 3.615,
     "d": 0.2
    },
    {
     "mot": "Dieu,",
-    "t": 3.734,
+    "t": 3.775,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 4.334,
+    "t": 4.455,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 4.454,
+    "t": 4.575,
     "d": 0.2
    },
    {
     "mot": "celle",
-    "t": 4.514,
+    "t": 4.635,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.714,
+    "t": 4.815,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.854,
+    "t": 4.955,
     "d": 0.2
    },
    {
     "mot": "religion",
-    "t": 4.954,
+    "t": 5.055,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 5.314,
+    "t": 5.415,
     "d": 0.2
    },
    {
     "mot": "Dieu",
-    "t": 5.534,
+    "t": 5.635,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 5.814,
+    "t": 5.895,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 6.034,
+    "t": 6.155,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 6.134,
+    "t": 6.255,
     "d": 0.2
    },
    {
     "mot": "préceptes.",
-    "t": 6.254,
+    "t": 6.375,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 7.395,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 7.555,
+    "d": 0.2
+   },
+   {
+    "mot": "beau",
+    "t": 7.715,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir,",
+    "t": 7.875,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 8.655,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 8.795,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 8.835,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 8.975,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 9.215,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 9.455,
+    "d": 0.2
+   },
+   {
+    "mot": "rapproche",
+    "t": 9.555,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 9.955,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 10.055,
     "d": 0.2
    }
   ],
@@ -2793,12 +2967,12 @@
    [
     false,
     0,
-    164026
+    248509
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.834,
-  "entendu": "La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu. C'est celle de la religion de Dieu et de ses préceptes."
+  "duree": 10.355,
+  "entendu": "La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu. C'est celle de la religion de Dieu et de ses préceptes. Le plus beau savoir, c'est donc celui qui nous rapproche de Dieu."
  },
  {
   "id": "t07p2",
@@ -2963,62 +3137,82 @@
  {
   "id": "t07p4",
   "scene": 7,
-  "texte": "Comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons.",
+  "texte": "D'abord, on comprend. Ensuite, on le fait. C'est ce que nous ferons ici.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Comprendre,",
+    "mot": "D'",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "puis",
-    "t": 0.386,
+    "mot": "abord,",
+    "t": 0.145,
     "d": 0.2
    },
    {
-    "mot": "pratiquer.",
-    "t": 1.006,
+    "mot": "on",
+    "t": 0.585,
+    "d": 0.2
+   },
+   {
+    "mot": "comprend.",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "Ensuite,",
+    "t": 1.425,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.125,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.205,
+    "d": 0.2
+   },
+   {
+    "mot": "fait.",
+    "t": 2.325,
     "d": 0.2
    },
    {
     "mot": "C'",
-    "t": 2.426,
+    "t": 3.105,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.446,
+    "t": 3.265,
     "d": 0.2
    },
    {
-    "mot": "exactement",
-    "t": 2.566,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.086,
-    "d": 0.2
-   },
-   {
-    "mot": "ordre",
-    "t": 3.346,
+    "mot": "ce",
+    "t": 3.345,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 3.586,
+    "t": 3.425,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 3.766,
+    "t": 3.545,
     "d": 0.2
    },
    {
-    "mot": "suivrons.",
-    "t": 3.906,
+    "mot": "ferons",
+    "t": 3.665,
+    "d": 0.2
+   },
+   {
+    "mot": "ici.",
+    "t": 3.945,
     "d": 0.2
    }
   ],
@@ -3026,11 +3220,12 @@
    [
     false,
     0,
-    108625
+    105233
    ]
   ],
-  "duree": 4.526,
-  "entendu": "comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons."
+  "liaisons_absentes": [],
+  "duree": 4.385,
+  "entendu": "D'abord, on comprend. Ensuite, on le fait. C'est ce que nous ferons ici."
  },
  {
   "id": "t08p0",
@@ -3288,92 +3483,107 @@
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Autrement dit, tout le monde n'a pas à devenir savant. Mais il y a une exception.",
+  "texte": "En mots simples : tout le monde n'est pas obligé de devenir savant. Mais attention, il y a une exception.",
   "silence": 0.4,
   "mots": [
    {
-    "mot": "Autrement",
-    "t": 0.008,
+    "mot": "En",
+    "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "dit,",
-    "t": 0.368,
+    "mot": "mots",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "simples",
+    "t": 0.326,
     "d": 0.2
    },
    {
     "mot": "tout",
-    "t": 1.268,
+    "t": 1.326,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 1.348,
+    "t": 1.506,
     "d": 0.2
    },
    {
     "mot": "monde",
-    "t": 1.488,
+    "t": 1.626,
     "d": 0.2
    },
    {
     "mot": "n'",
-    "t": 1.668,
+    "t": 1.866,
     "d": 0.2
    },
    {
-    "mot": "a",
-    "t": 1.808,
+    "mot": "est",
+    "t": 2.006,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 1.848,
+    "t": 2.066,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 2.008,
+    "mot": "obligé",
+    "t": 2.206,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.706,
     "d": 0.2
    },
    {
     "mot": "devenir",
-    "t": 2.148,
+    "t": 2.826,
     "d": 0.2
    },
    {
     "mot": "savant.",
-    "t": 2.368,
+    "t": 3.206,
     "d": 0.2
    },
    {
     "mot": "Mais",
-    "t": 3.388,
+    "t": 4.306,
+    "d": 0.2
+   },
+   {
+    "mot": "attention,",
+    "t": 4.426,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 3.668,
+    "t": 5.306,
     "d": 0.2
    },
    {
     "mot": "y",
-    "t": 3.868,
+    "t": 5.406,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 3.988,
+    "t": 5.486,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 4.068,
+    "t": 5.546,
     "d": 0.2
    },
    {
     "mot": "exception.",
-    "t": 4.208,
+    "t": 5.666,
     "d": 0.2
    }
   ],
@@ -3381,11 +3591,12 @@
    [
     false,
     0,
-    116827
+    150868
    ]
   ],
-  "duree": 4.868,
-  "entendu": "Autrement dit, tout le monde n'a pas à devenir savant, mais il y a une exception."
+  "liaisons_absentes": [],
+  "duree": 6.286,
+  "entendu": "En mots simples, tout le monde n'est pas obligé de devenir savant, mais attention, il y a une exception."
  },
  {
   "id": "t08p4",
@@ -3462,52 +3673,97 @@
  {
   "id": "t08p5",
   "scene": 8,
-  "texte": "Ce sont ces connaissances indispensables que nous allons apprendre.",
+  "texte": "Il y a donc des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Ce",
+    "mot": "Il",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "sont",
-    "t": 0.173,
+    "mot": "y",
+    "t": 0.167,
     "d": 0.2
    },
    {
-    "mot": "ces",
-    "t": 0.393,
+    "mot": "a",
+    "t": 0.267,
     "d": 0.2
    },
    {
-    "mot": "connaissances",
-    "t": 0.553,
+    "mot": "donc",
+    "t": 0.347,
     "d": 0.2
    },
    {
-    "mot": "indispensables",
-    "t": 1.193,
+    "mot": "des",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "choses",
+    "t": 0.607,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 2.113,
+    "t": 0.847,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 1.027,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 1.247,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 1.767,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir.",
+    "t": 1.907,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.007,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.247,
+    "d": 0.2
+   },
+   {
+    "mot": "elles",
+    "t": 3.447,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.667,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 2.333,
+    "t": 3.827,
     "d": 0.2
    },
    {
     "mot": "allons",
-    "t": 2.473,
+    "t": 3.947,
     "d": 0.2
    },
    {
     "mot": "apprendre.",
-    "t": 2.733,
+    "t": 4.187,
     "d": 0.2
    }
   ],
@@ -3515,11 +3771,12 @@
    [
     false,
     0,
-    80463
+    116554
    ]
   ],
-  "duree": 3.353,
-  "entendu": "Ce sont ces connaissances indispensables que nous allons apprendre."
+  "liaisons_absentes": [],
+  "duree": 4.856,
+  "entendu": "Il y a donc des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre."
  },
  {
   "id": "t09p0",
@@ -3792,7 +4049,7 @@
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "On lui a demandé un résumé des obligations de la religion. Elles sont de trois sortes.",
+  "texte": "On lui a demandé un résumé de ce que la religion demande. Il y a trois sortes de choses.",
   "silence": 0.5,
   "mots": [
    {
@@ -3822,57 +4079,72 @@
    },
    {
     "mot": "résumé",
-    "t": 0.941,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 1.381,
-    "d": 0.2
-   },
-   {
-    "mot": "obligations",
-    "t": 1.501,
+    "t": 0.921,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.061,
+    "t": 1.401,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.521,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.681,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.301,
+    "t": 1.801,
     "d": 0.2
    },
    {
-    "mot": "religion.",
-    "t": 2.421,
+    "mot": "religion",
+    "t": 1.921,
     "d": 0.2
    },
    {
-    "mot": "Elles",
-    "t": 3.401,
+    "mot": "demande.",
+    "t": 2.281,
     "d": 0.2
    },
    {
-    "mot": "sont",
-    "t": 3.861,
+    "mot": "Il",
+    "t": 3.621,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 4.001,
+    "mot": "y",
+    "t": 3.721,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.841,
     "d": 0.2
    },
    {
     "mot": "trois",
-    "t": 4.121,
+    "t": 3.901,
     "d": 0.2
    },
    {
-    "mot": "sortes.",
-    "t": 4.341,
+    "mot": "sortes",
+    "t": 4.101,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.461,
+    "d": 0.2
+   },
+   {
+    "mot": "choses.",
+    "t": 4.541,
     "d": 0.2
    }
   ],
@@ -3880,16 +4152,17 @@
    [
     false,
     0,
-    118588
+    120510
    ]
   ],
-  "duree": 4.941,
-  "entendu": "On lui a demandé un résumé des obligations de la religion. Elles sont de trois sortes."
+  "liaisons_absentes": [],
+  "duree": 5.021,
+  "entendu": "On lui a demandé un résumé de ce que la religion demande. Il y a trois sortes de choses."
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Un : « ce que les langues doivent prononcer. »",
+  "texte": "Un : « ce que les langues doivent prononcer. » C'est ce que l'on dit.",
   "silence": 0.5,
   "mots": [
    {
@@ -3899,32 +4172,67 @@
    },
    {
     "mot": "ce",
-    "t": 1.0,
+    "t": 1.041,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 1.02,
+    "t": 1.041,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 1.22,
+    "t": 1.261,
     "d": 0.2
    },
    {
     "mot": "langues",
-    "t": 1.36,
+    "t": 1.401,
     "d": 0.2
    },
    {
     "mot": "doivent",
-    "t": 1.72,
+    "t": 1.841,
     "d": 0.2
    },
    {
     "mot": "prononcer.",
-    "t": 1.98,
+    "t": 2.181,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.641,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.681,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.781,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.941,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.081,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.181,
+    "d": 0.2
+   },
+   {
+    "mot": "dit.",
+    "t": 4.241,
     "d": 0.2
    }
   ],
@@ -3932,16 +4240,17 @@
    [
     false,
     0,
-    68182
+    113898
    ]
   ],
-  "duree": 2.841,
-  "entendu": "1. Ce que les langues doivent prononcer."
+  "liaisons_absentes": [],
+  "duree": 4.746,
+  "entendu": "1. Ce que les langues doivent prononcer. C'est ce que l'on dit."
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "Deux : « ce que les cœurs doivent croire. »",
+  "texte": "Deux : « ce que les cœurs doivent croire. » C'est la foi.",
   "silence": 0.5,
   "mots": [
    {
@@ -3951,32 +4260,52 @@
    },
    {
     "mot": "ce",
-    "t": 0.298,
+    "t": 0.56,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 0.918,
+    "t": 0.88,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 1.078,
+    "t": 1.04,
     "d": 0.2
    },
    {
     "mot": "cœurs",
-    "t": 1.218,
+    "t": 1.18,
     "d": 0.2
    },
    {
     "mot": "doivent",
-    "t": 1.678,
+    "t": 1.58,
     "d": 0.2
    },
    {
     "mot": "croire.",
-    "t": 2.018,
+    "t": 1.74,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.12,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.16,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.22,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 3.34,
     "d": 0.2
    }
   ],
@@ -3984,158 +4313,97 @@
    [
     false,
     0,
-    63797
+    89273
    ]
   ],
-  "duree": 2.658,
-  "entendu": "de ce que les coeurs doivent croire."
+  "liaisons_absentes": [],
+  "duree": 3.72,
+  "entendu": "de ce que les coeurs doivent croire, c'est la foi."
  },
  {
   "id": "t10p4",
   "scene": 10,
-  "texte": "Trois : « ce que les membres doivent faire. »",
+  "texte": "Trois : « ce que les membres doivent faire. » Les membres, ce sont les bras et les jambes.",
   "silence": 0.7,
   "mots": [
    {
     "mot": "Trois",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 1.081,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.181,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.341,
-    "d": 0.2
-   },
-   {
-    "mot": "membres",
-    "t": 1.481,
-    "d": 0.2
-   },
-   {
-    "mot": "doivent",
-    "t": 1.861,
-    "d": 0.2
-   },
-   {
-    "mot": "faire.",
-    "t": 2.021,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    62419
-   ]
-  ],
-  "duree": 2.601,
-  "entendu": "Trois, ce que les membres doivent faire."
- },
- {
-  "id": "t10p5",
-  "scene": 10,
-  "texte": "La langue, le cœur, les membres. Dans ce cours, chaque leçon touchera l'un de ces trois domaines.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "La",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "langue,",
-    "t": 0.155,
+    "mot": "ce",
+    "t": 0.882,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.895,
-    "d": 0.2
-   },
-   {
-    "mot": "cœur,",
-    "t": 0.995,
+    "mot": "que",
+    "t": 0.982,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 1.955,
+    "t": 1.122,
     "d": 0.2
    },
    {
-    "mot": "membres.",
-    "t": 2.075,
+    "mot": "membres",
+    "t": 1.262,
     "d": 0.2
    },
    {
-    "mot": "Dans",
-    "t": 3.295,
+    "mot": "doivent",
+    "t": 1.622,
+    "d": 0.2
+   },
+   {
+    "mot": "faire.",
+    "t": 1.782,
+    "d": 0.2
+   },
+   {
+    "mot": "Les",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "membres,",
+    "t": 2.922,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 3.395,
+    "t": 3.682,
     "d": 0.2
    },
    {
-    "mot": "cours,",
-    "t": 3.615,
+    "mot": "sont",
+    "t": 3.902,
     "d": 0.2
    },
    {
-    "mot": "chaque",
-    "t": 4.235,
+    "mot": "les",
+    "t": 4.162,
     "d": 0.2
    },
    {
-    "mot": "leçon",
-    "t": 4.475,
+    "mot": "bras",
+    "t": 4.282,
     "d": 0.2
    },
    {
-    "mot": "touchera",
-    "t": 4.915,
+    "mot": "et",
+    "t": 4.522,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 5.375,
+    "mot": "les",
+    "t": 4.762,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 5.555,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.595,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 5.715,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 5.895,
-    "d": 0.2
-   },
-   {
-    "mot": "domaines.",
-    "t": 6.135,
+    "mot": "jambes.",
+    "t": 4.902,
     "d": 0.2
    }
   ],
@@ -4143,11 +4411,140 @@
    [
     false,
     0,
-    160202
+    129643
    ]
   ],
-  "duree": 6.675,
-  "entendu": "la langue, le cœur, les membres. Dans ce cours, chaque leçon touchera l'un de ces trois domaines."
+  "liaisons_absentes": [],
+  "duree": 5.402,
+  "entendu": "Trois, ce que les membres doivent faire, les membres, ce sont les bras et les jambes."
+ },
+ {
+  "id": "t10p5",
+  "scene": 10,
+  "texte": "Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.342,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.442,
+    "d": 0.2
+   },
+   {
+    "mot": "dit,",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.082,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.222,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.302,
+    "d": 0.2
+   },
+   {
+    "mot": "croit,",
+    "t": 1.342,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.402,
+    "d": 0.2
+   },
+   {
+    "mot": "fait.",
+    "t": 2.442,
+    "d": 0.2
+   },
+   {
+    "mot": "Voilà",
+    "t": 3.382,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 3.722,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 4.022,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.222,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 4.362,
+    "d": 0.2
+   },
+   {
+    "mot": "allons",
+    "t": 4.482,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre.",
+    "t": 4.722,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130190
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.425,
+  "entendu": "ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre."
  },
  {
   "id": "t11p0",
@@ -4536,7 +4933,7 @@
  {
   "id": "t11p4",
   "scene": 11,
-  "texte": "Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »",
+  "texte": "Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. » Ce qui est gravé dans la pierre ne s'efface pas.",
   "silence": 1.0,
   "mots": [
    {
@@ -4556,22 +4953,22 @@
    },
    {
     "mot": "cette",
-    "t": 0.707,
+    "t": 0.687,
     "d": 0.2
    },
    {
     "mot": "parole",
-    "t": 0.867,
+    "t": 0.887,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 1.807,
+    "t": 1.907,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 2.027,
+    "t": 2.007,
     "d": 0.2
    },
    {
@@ -4596,7 +4993,7 @@
    },
    {
     "mot": "enfance",
-    "t": 2.827,
+    "t": 2.787,
     "d": 0.2
    },
    {
@@ -4606,17 +5003,17 @@
    },
    {
     "mot": "aussi",
-    "t": 3.327,
+    "t": 3.347,
     "d": 0.2
    },
    {
     "mot": "durable",
-    "t": 3.527,
+    "t": 3.567,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 3.967,
+    "t": 4.007,
     "d": 0.2
    },
    {
@@ -4631,17 +5028,72 @@
    },
    {
     "mot": "sur",
-    "t": 4.847,
+    "t": 4.827,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 5.007,
+    "t": 4.967,
     "d": 0.2
    },
    {
     "mot": "pierre.",
-    "t": 5.147,
+    "t": 5.087,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 5.927,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 6.187,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.367,
+    "d": 0.2
+   },
+   {
+    "mot": "gravé",
+    "t": 6.447,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 6.847,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.947,
+    "d": 0.2
+   },
+   {
+    "mot": "pierre",
+    "t": 7.067,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 7.427,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 7.507,
+    "d": 0.2
+   },
+   {
+    "mot": "efface",
+    "t": 7.627,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 7.807,
     "d": 0.2
    }
   ],
@@ -4649,11 +5101,12 @@
    [
     false,
     0,
-    133614
+    195054
    ]
   ],
-  "duree": 5.567,
-  "entendu": "et il rapporte cette parole. Ce qui est appris dans l'enfant, c'est aussi durable que la gravure sur la pierre."
+  "liaisons_absentes": [],
+  "duree": 8.127,
+  "entendu": "Et il rapporte cette parole. Ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. Ce qui est gravé dans la pierre ne s'efface pas."
  },
  {
   "id": "t12p0",
@@ -4828,7 +5281,7 @@
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Ensuite, la purification : l'ablution, le lavage, l'eau.",
+  "texte": "Ensuite, la purification : comment se laver avant de prier.",
   "silence": 0.4,
   "mots": [
    {
@@ -4838,42 +5291,42 @@
    },
    {
     "mot": "la",
-    "t": 0.906,
+    "t": 1.005,
     "d": 0.2
    },
    {
     "mot": "purification",
-    "t": 1.006,
+    "t": 1.085,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 2.326,
+    "mot": "comment",
+    "t": 2.605,
     "d": 0.2
    },
    {
-    "mot": "ablution,",
-    "t": 2.506,
+    "mot": "se",
+    "t": 2.865,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 3.586,
+    "mot": "laver",
+    "t": 3.185,
     "d": 0.2
    },
    {
-    "mot": "lavage,",
-    "t": 3.666,
+    "mot": "avant",
+    "t": 3.545,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 4.666,
+    "mot": "de",
+    "t": 3.765,
     "d": 0.2
    },
    {
-    "mot": "eau.",
-    "t": 4.746,
+    "mot": "prier.",
+    "t": 3.985,
     "d": 0.2
    }
   ],
@@ -4881,11 +5334,12 @@
    [
     false,
     0,
-    118230
+    106672
    ]
   ],
-  "duree": 4.926,
-  "entendu": "Ensuite, la purification, l'ablution, le lavage, l'eau."
+  "liaisons_absentes": [],
+  "duree": 4.445,
+  "entendu": "Ensuite, la purification. Comment se laver avant de prier ?"
  },
  {
   "id": "t12p3",
@@ -4942,7 +5396,7 @@
  {
   "id": "t12p4",
   "scene": 12,
-  "texte": "Puis le jeûne, l'aumône obligatoire et le pèlerinage.",
+  "texte": "Puis le jeûne, l'aumône obligatoire, c'est-à-dire ce que l'on donne aux pauvres, et le pèlerinage.",
   "silence": 0.4,
   "mots": [
    {
@@ -4971,23 +5425,78 @@
     "d": 0.2
    },
    {
-    "mot": "obligatoire",
+    "mot": "obligatoire,",
     "t": 1.79,
     "d": 0.2
    },
    {
+    "mot": "c'",
+    "t": 3.11,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.13,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.23,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.37,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.55,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.73,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.85,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.93,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 3.99,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 4.19,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres,",
+    "t": 4.31,
+    "d": 0.2
+   },
+   {
     "mot": "et",
-    "t": 2.63,
+    "t": 4.93,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.93,
+    "t": 5.23,
     "d": 0.2
    },
    {
     "mot": "pèlerinage.",
-    "t": 3.05,
+    "t": 5.39,
     "d": 0.2
    }
   ],
@@ -4995,17 +5504,17 @@
    [
     false,
     0,
-    93247
+    152058
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.885,
-  "entendu": "Puis le jeûne, l'homone obligatoire et le pèlerinage."
+  "duree": 6.336,
+  "entendu": "Puis le jeûne, l'homone obligatoire, c'est-à-dire ce que l'on donne aux pauvres et le pèlerinage."
  },
  {
   "id": "t12p5",
   "scene": 12,
-  "texte": "Et plus loin, la vie de tous les jours : les bienséances, la nourriture et le salut.",
+  "texte": "Et plus loin, la vie de tous les jours : la politesse, la nourriture et le salut.",
   "silence": 0.6,
   "mots": [
    {
@@ -5030,62 +5539,62 @@
    },
    {
     "mot": "vie",
-    "t": 0.798,
+    "t": 0.818,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 0.958,
+    "t": 0.978,
     "d": 0.2
    },
    {
     "mot": "tous",
-    "t": 1.078,
+    "t": 1.118,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 1.238,
+    "t": 1.298,
     "d": 0.2
    },
    {
     "mot": "jours",
-    "t": 1.378,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.198,
-    "d": 0.2
-   },
-   {
-    "mot": "bienséances,",
-    "t": 2.448,
+    "t": 1.458,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.558,
+    "t": 2.458,
+    "d": 0.2
+   },
+   {
+    "mot": "politesse,",
+    "t": 2.698,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.918,
     "d": 0.2
    },
    {
     "mot": "nourriture",
-    "t": 3.638,
+    "t": 3.998,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 4.378,
+    "t": 4.778,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.638,
+    "t": 5.298,
     "d": 0.2
    },
    {
     "mot": "salut.",
-    "t": 4.758,
+    "t": 5.418,
     "d": 0.2
    }
   ],
@@ -5093,12 +5602,12 @@
    [
     false,
     0,
-    123781
+    140745
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.158,
-  "entendu": "et plus loin la vie de tous les jours, les biens séances, la nourriture et le salut."
+  "duree": 5.864,
+  "entendu": "et plus loin la vie de tous les jours, la politesse, la nourriture et le salut."
  },
  {
   "id": "t12p6",
@@ -6004,7 +6513,7 @@
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. »",
+  "texte": "« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. » La miséricorde de Dieu, c'est sa grande bonté.",
   "silence": 0.7,
   "mots": [
    {
@@ -6034,37 +6543,82 @@
    },
    {
     "mot": "la",
-    "t": 1.808,
+    "t": 1.648,
     "d": 0.2
    },
    {
     "mot": "miséricorde",
-    "t": 1.908,
+    "t": 1.768,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.728,
+    "t": 2.548,
     "d": 0.2
    },
    {
     "mot": "Dieu",
-    "t": 2.908,
+    "t": 2.728,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.228,
+    "t": 3.008,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 3.688,
+    "t": 3.168,
     "d": 0.2
    },
    {
     "mot": "bénédictions.",
-    "t": 3.868,
+    "t": 3.328,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 4.708,
+    "d": 0.2
+   },
+   {
+    "mot": "miséricorde",
+    "t": 4.868,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.548,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 5.708,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 6.208,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.448,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 6.528,
+    "d": 0.2
+   },
+   {
+    "mot": "grande",
+    "t": 6.668,
+    "d": 0.2
+   },
+   {
+    "mot": "bonté.",
+    "t": 7.008,
     "d": 0.2
    }
   ],
@@ -6072,12 +6626,12 @@
    [
     false,
     0,
-    110602
+    183562
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.608,
-  "entendu": "et sur vous le salut, la miséricorde de Dieu et ses bénédictions."
+  "duree": 7.648,
+  "entendu": "Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. La miséricorde de Dieu, c'est sa grande bonté."
  },
  {
   "id": "t16p3",
@@ -6201,7 +6755,7 @@
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "Celui qui est sur une monture salue celui qui marche.",
+  "texte": "Celui qui est sur une monture, un cheval par exemple, salue celui qui marche.",
   "silence": 0.5,
   "mots": [
    {
@@ -6221,37 +6775,57 @@
    },
    {
     "mot": "sur",
-    "t": 0.642,
+    "t": 0.622,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 0.842,
+    "t": 0.802,
     "d": 0.2
    },
    {
-    "mot": "monture",
-    "t": 1.022,
+    "mot": "monture,",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "cheval",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple,",
+    "t": 2.582,
     "d": 0.2
    },
    {
     "mot": "salue",
-    "t": 1.272,
+    "t": 3.502,
     "d": 0.2
    },
    {
     "mot": "celui",
-    "t": 2.142,
+    "t": 3.802,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 2.462,
+    "t": 4.022,
     "d": 0.2
    },
    {
     "mot": "marche.",
-    "t": 2.742,
+    "t": 4.282,
     "d": 0.2
    }
   ],
@@ -6259,11 +6833,12 @@
    [
     false,
     0,
-    78760
+    118403
    ]
   ],
-  "duree": 3.282,
-  "entendu": "Celui qui est sur une monture, salut celui qui marche."
+  "liaisons_absentes": [],
+  "duree": 4.933,
+  "entendu": "Celui qui est sur une monture, un cheval par exemple, salut celui qui marche."
  },
  {
   "id": "t17p2",
@@ -6628,52 +7203,72 @@
  {
   "id": "t18p3",
   "scene": 18,
-  "texte": "Deuxième question. Quels sont les trois domaines à apprendre ?",
+  "texte": "Deuxième question. Quelles sont les trois parties de ce que l'on apprend ?",
   "silence": 5.0,
   "mots": [
    {
     "mot": "Deuxième",
-    "t": 0.0,
+    "t": 0.051,
     "d": 0.2
    },
    {
     "mot": "question.",
-    "t": 0.484,
+    "t": 0.491,
     "d": 0.2
    },
    {
-    "mot": "Quels",
-    "t": 1.464,
+    "mot": "Quelles",
+    "t": 0.741,
     "d": 0.2
    },
    {
     "mot": "sont",
-    "t": 1.644,
+    "t": 1.971,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 1.844,
+    "t": 2.191,
     "d": 0.2
    },
    {
     "mot": "trois",
-    "t": 1.984,
+    "t": 2.351,
     "d": 0.2
    },
    {
-    "mot": "domaines",
-    "t": 2.264,
+    "mot": "parties",
+    "t": 2.551,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 2.684,
+    "mot": "de",
+    "t": 3.011,
     "d": 0.2
    },
    {
-    "mot": "apprendre",
-    "t": 2.784,
+    "mot": "ce",
+    "t": 3.231,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.371,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.511,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.571,
+    "d": 0.2
+   },
+   {
+    "mot": "apprend",
+    "t": 3.651,
     "d": 0.2
    }
   ],
@@ -6681,11 +7276,12 @@
    [
     false,
     0,
-    80247
+    98190
    ]
   ],
-  "duree": 3.344,
-  "entendu": "Deuxième question, quels sont les trois domaines à apprendre ?"
+  "liaisons_absentes": [],
+  "duree": 4.091,
+  "entendu": "Deuxième question, quels sont les trois parties de ce que l'on apprend ?"
  },
  {
   "id": "t18p4",
