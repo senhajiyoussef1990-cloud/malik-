@@ -1,5 +1,57 @@
 [
  {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 0.654,
+    "d": 0.2
+   },
+   {
+    "mot": "Bienvenue",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "chaîne.",
+    "t": 2.502,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    31386
+   ],
+   [
+    false,
+    38586,
+    73711
+   ]
+  ],
+  "duree": 3.071,
+  "entendu": "Assalamu alaikum Bienvenue sur la chaîne"
+ },
+ {
   "id": "t01p0",
   "scene": 1,
   "texte": "Si tu es curieux,",
@@ -360,6 +412,185 @@
   "entendu": "À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique."
  },
  {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.624,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.544,
+    "d": 0.2
+   },
+   {
+    "mot": "découvrons",
+    "t": 1.744,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 2.304,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 2.504,
+    "d": 0.2
+   },
+   {
+    "mot": "الرِّسَالَة",
+    "t": 3.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 4.632,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 4.76,
+    "d": 0.2
+   },
+   {
+    "mot": "apprenons",
+    "t": 4.88,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.36,
+    "d": 0.2
+   },
+   {
+    "mot": "saluer.",
+    "t": 5.46,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76406
+   ],
+   [
+    true,
+    83606,
+    103971
+   ],
+   [
+    false,
+    111171,
+    143051
+   ]
+  ],
+  "duree": 5.96,
+  "entendu": "Dans cette première leçon, nous découvrons notre livre. Arréselle. Et nous apprenons à saluer."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.271,
+    "d": 0.2
+   },
+   {
+    "mot": "livre.",
+    "t": 1.351,
+    "d": 0.2
+   },
+   {
+    "mot": "Son",
+    "t": 2.231,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 2.331,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.711,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 2.871,
+    "d": 0.2
+   },
+   {
+    "mot": "ابْنُ",
+    "t": 3.401,
+    "d": 0.2
+   },
+   {
+    "mot": "أَبِي",
+    "t": 3.908,
+    "d": 0.2
+   },
+   {
+    "mot": "زَيْدٍ",
+    "t": 4.415,
+    "d": 0.2
+   },
+   {
+    "mot": "القَيْرَوَانِيّ",
+    "t": 4.921,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    80424
+   ],
+   [
+    true,
+    81624,
+    130277
+   ]
+  ],
+  "duree": 5.428,
+  "entendu": "Première partie. Le livre. Son auteur s'appelle..."
+ },
+ {
   "id": "t03p1",
   "scene": 3,
   "texte": "Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize.",
@@ -488,6 +719,250 @@
   ],
   "duree": 4.951,
   "entendu": "Il est mort en l'an 386 de Légire, c'est-à-dire en 996."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "vivait",
+    "t": 0.171,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.551,
+    "d": 0.2
+   },
+   {
+    "mot": "القَيْرَوَان",
+    "t": 0.982,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.344,
+    "d": 0.2
+   },
+   {
+    "mot": "ville",
+    "t": 2.524,
+    "d": 0.2
+   },
+   {
+    "mot": "qui,",
+    "t": 2.784,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.364,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 3.524,
+    "d": 0.2
+   },
+   {
+    "mot": "époque,",
+    "t": 3.704,
+    "d": 0.2
+   },
+   {
+    "mot": "brillait",
+    "t": 4.484,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 4.984,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 5.124,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.324,
+    "d": 0.2
+   },
+   {
+    "mot": "monde",
+    "t": 5.444,
+    "d": 0.2
+   },
+   {
+    "mot": "islamique.",
+    "t": 5.584,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22362
+   ],
+   [
+    true,
+    23562,
+    48971
+   ],
+   [
+    false,
+    56171,
+    152908
+   ]
+  ],
+  "duree": 6.371,
+  "entendu": "Il vivait à Al-Qayrawan, une ville qui, à cette époque, brillait dans tout le monde islamique."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Il suit l'école de مَالِك بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "suit",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 0.538,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "مَالِك",
+    "t": 1.201,
+    "d": 0.2
+   },
+   {
+    "mot": "بْنُ",
+    "t": 1.712,
+    "d": 0.2
+   },
+   {
+    "mot": "أَنَس",
+    "t": 2.223,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.112,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 3.212,
+    "d": 0.2
+   },
+   {
+    "mot": "savant",
+    "t": 3.452,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.912,
+    "d": 0.2
+   },
+   {
+    "mot": "المَدِينَة",
+    "t": 4.402,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 5.558,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.918,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.058,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 6.138,
+    "d": 0.2
+   },
+   {
+    "mot": "célèbre",
+    "t": 6.398,
+    "d": 0.2
+   },
+   {
+    "mot": "المُوَطَّأ",
+    "t": 7.458,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    27612
+   ],
+   [
+    true,
+    28812,
+    65610
+   ],
+   [
+    false,
+    72810,
+    104453
+   ],
+   [
+    true,
+    105653,
+    124472
+   ],
+   [
+    false,
+    131672,
+    171788
+   ],
+   [
+    true,
+    178988,
+    196101
+   ]
+  ],
+  "duree": 8.171,
+  "entendu": "Il suit l'école de Malekobounu Anas, le grand savant de Al-Madina, auteur d'un livre célèbre. Al-Muata"
  },
  {
   "id": "t04p0",
@@ -1375,6 +1850,178 @@
   "entendu": "En voici le sens, l'I, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. L'I, ton Seigneur est le très noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas."
  },
  {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Notre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.245,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 0.685,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.105,
+    "d": 0.2
+   },
+   {
+    "mot": "ailleurs",
+    "t": 1.285,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.525,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.785,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.005,
+    "d": 0.2
+   },
+   {
+    "mot": "idée.",
+    "t": 2.185,
+    "d": 0.2
+   },
+   {
+    "mot": "Dans",
+    "t": 3.165,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 3.325,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 3.505,
+    "d": 0.2
+   },
+   {
+    "mot": "page,",
+    "t": 3.785,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.705,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 4.765,
+    "d": 0.2
+   },
+   {
+    "mot": "loue",
+    "t": 5.015,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 5.512,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 6.326,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 6.426,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 6.546,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.846,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.986,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 7.066,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 7.186,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 7.366,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 7.486,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 7.546,
+    "d": 0.2
+   },
+   {
+    "mot": "savait",
+    "t": 7.686,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 7.986,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131080
+   ],
+   [
+    true,
+    132280,
+    144338
+   ],
+   [
+    false,
+    151538,
+    198865
+   ]
+  ],
+  "duree": 8.286,
+  "entendu": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur Lou, Allah, qui a appris à l'homme ce qu'il ne savait pas."
+ },
+ {
   "id": "t06p0",
   "scene": 6,
   "texte": "Que dit notre auteur sur le savoir ? Allons au dernier chapitre du livre.",
@@ -1558,6 +2205,73 @@
   ],
   "duree": 4.13,
   "entendu": "C'est-à-dire, sa donnée à la science est la plus méritoire des œuvres."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Puis il ajoute : وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.21,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 0.47,
+    "d": 0.2
+   },
+   {
+    "mot": "وَالعِلْمُ",
+    "t": 1.352,
+    "d": 0.2
+   },
+   {
+    "mot": "دَلِيلٌ",
+    "t": 1.89,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَى",
+    "t": 2.428,
+    "d": 0.2
+   },
+   {
+    "mot": "الخَيْرَاتِ",
+    "t": 2.966,
+    "d": 0.2
+   },
+   {
+    "mot": "وَقَائِدٌ",
+    "t": 3.504,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَيْهَا",
+    "t": 4.042,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    25240
+   ],
+   [
+    true,
+    32440,
+    109929
+   ]
+  ],
+  "duree": 4.58,
+  "entendu": "Puis il ajoute"
  },
  {
   "id": "t06p4",
@@ -2435,6 +3149,254 @@
   "entendu": "sauf en ce qui concerne les connaissances indispensables à tout fidèle."
  },
  {
+  "id": "t08p5",
+  "scene": 8,
+  "texte": "Ce sont ces connaissances indispensables que nous allons apprendre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.173,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 0.393,
+    "d": 0.2
+   },
+   {
+    "mot": "connaissances",
+    "t": 0.553,
+    "d": 0.2
+   },
+   {
+    "mot": "indispensables",
+    "t": 1.193,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.113,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 2.333,
+    "d": 0.2
+   },
+   {
+    "mot": "allons",
+    "t": 2.473,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre.",
+    "t": 2.733,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    80463
+   ]
+  ],
+  "duree": 3.353,
+  "entendu": "Ce sont ces connaissances indispensables que nous allons apprendre."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Un mot est revenu dans tous ces passages : عِلْم. C'est la science, le savoir.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "revenu",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.922,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 1.042,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 1.302,
+    "d": 0.2
+   },
+   {
+    "mot": "passages",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "عِلْم",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.261,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.394,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.494,
+    "d": 0.2
+   },
+   {
+    "mot": "science,",
+    "t": 3.614,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.434,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir.",
+    "t": 4.694,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49970
+   ],
+   [
+    true,
+    57170,
+    71057
+   ],
+   [
+    false,
+    78257,
+    133120
+   ]
+  ],
+  "duree": 5.547,
+  "entendu": "Un mot est revenu dans tous ces passages. Ailmoun C'est la science, le savoir."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Écoute, puis répète : عِلْم.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Écoute,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 0.727,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 1.007,
+    "d": 0.2
+   },
+   {
+    "mot": "عِلْم",
+    "t": 1.947,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39528
+   ],
+   [
+    true,
+    46728,
+    60615
+   ]
+  ],
+  "duree": 2.526,
+  "entendu": "Écoute, puis répète. Aïlmoun."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Encore une fois : عِلْم.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "عِلْم",
+    "t": 1.244,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22668
+   ],
+   [
+    true,
+    29868,
+    43755
+   ]
+  ],
+  "duree": 1.823,
+  "entendu": "Encore une fois, Aïlemon."
+ },
+ {
   "id": "t10p0",
   "scene": 10,
   "texte": "Troisième partie : qu'allons-nous apprendre ? L'introduction du livre donne le plan.",
@@ -2835,6 +3797,98 @@
   "entendu": "la langue, le cœur, les membres. Dans ce cours, chaque leçon touchera l'un de ces trois domaines."
  },
  {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "L'auteur donne ensuite un conseil à celui qui apprend, et à celui qui enseigne.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "ensuite",
+    "t": 0.572,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "conseil",
+    "t": 1.072,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.532,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 1.632,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.852,
+    "d": 0.2
+   },
+   {
+    "mot": "apprend,",
+    "t": 2.052,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.452,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.052,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 3.132,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.332,
+    "d": 0.2
+   },
+   {
+    "mot": "enseigne.",
+    "t": 3.532,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99172
+   ]
+  ],
+  "duree": 4.132,
+  "entendu": "L'auteur donne ensuite un conseil à celui qui apprend et à celui qui enseigne."
+ },
+ {
   "id": "t11p1",
   "scene": 11,
   "texte": "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ.",
@@ -2975,6 +4029,143 @@
   "entendu": "Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu."
  },
  {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "texte",
+    "t": 0.285,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe,",
+    "t": 0.605,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.425,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 1.485,
+    "d": 0.2
+   },
+   {
+    "mot": "employé",
+    "t": 1.665,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.445,
+    "d": 0.2
+   },
+   {
+    "mot": "القُلُوب",
+    "t": 2.895,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cœurs.",
+    "t": 4.298,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 5.018,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleur",
+    "t": 5.258,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 5.518,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.938,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 6.178,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 6.438,
+    "d": 0.2
+   },
+   {
+    "mot": "contient",
+    "t": 6.658,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.138,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 7.238,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 7.498,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 7.698,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68276
+   ],
+   [
+    true,
+    69476,
+    88800
+   ],
+   [
+    false,
+    96000,
+    192444
+   ]
+  ],
+  "duree": 8.018,
+  "entendu": "Dans le texte arabe, le mot employé est « alcoolobe ». Les coeurs. Le meilleur cœur est celui qui contient le plus de bien."
+ },
+ {
   "id": "t11p4",
   "scene": 11,
   "texte": "Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »",
@@ -3090,6 +4281,83 @@
   "entendu": "Et il rapporte cette parole. Ce qui est appris dans l'enfant, c'est aussi durable que la gravure sur la pierre."
  },
  {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Voici maintenant l'ordre du livre. C'est celui que nous suivrons.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant",
+    "t": 0.388,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.768,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre",
+    "t": 1.008,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "livre.",
+    "t": 1.468,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.168,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.648,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 2.728,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.928,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.128,
+    "d": 0.2
+   },
+   {
+    "mot": "suivrons.",
+    "t": 3.228,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91384
+   ]
+  ],
+  "duree": 3.808,
+  "entendu": "Voici maintenant l'ordre du livre, c'est celui que nous suivrons."
+ },
+ {
   "id": "t12p1",
   "scene": 12,
   "texte": "D'abord la foi : ce que la bouche exprime, et ce que le cœur croit.",
@@ -3173,6 +4441,68 @@
   ],
   "duree": 4.129,
   "entendu": "d'abord la foi, ce que la bouche exprime et ce que le cœur croit."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Ensuite, la purification : l'ablution, le lavage, l'eau.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Ensuite,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.906,
+    "d": 0.2
+   },
+   {
+    "mot": "purification",
+    "t": 1.006,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.326,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution,",
+    "t": 2.506,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.586,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage,",
+    "t": 3.666,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.666,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 4.746,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118230
+   ]
+  ],
+  "duree": 4.926,
+  "entendu": "Ensuite, la purification, l'ablution, le lavage, l'eau."
  },
  {
   "id": "t12p3",
@@ -3555,6 +4885,103 @@
   "entendu": "ورد السلام واجد والاكتداء به سنة مرغب فيها"
  },
  {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "« Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Répondre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "salut",
+    "t": 0.692,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.942,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.152,
+    "d": 0.2
+   },
+   {
+    "mot": "obligation",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "divine,",
+    "t": 1.652,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.252,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.752,
+    "d": 0.2
+   },
+   {
+    "mot": "adresser",
+    "t": 2.852,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.132,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 3.332,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.692,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.992,
+    "d": 0.2
+   },
+   {
+    "mot": "tradition",
+    "t": 4.112,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandée.",
+    "t": 4.492,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124613
+   ]
+  ],
+  "duree": 5.192,
+  "entendu": "Répondre aux salus et d'obligations divines et l'adresser le premier est une tradition recommandée."
+ },
+ {
   "id": "t13p3",
   "scene": 13,
   "texte": "Retiens bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.",
@@ -3628,6 +5055,475 @@
   ],
   "duree": 5.456,
   "entendu": "Retiens bien ces deux règles. Saluté le premier et recommandé. Répondre est obligatoire."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Voici la formule donnée par l'auteur : السَّلَامُ عَلَيْكُم. « Que le salut soit sur vous. »",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "formule",
+    "t": 0.547,
+    "d": 0.2
+   },
+   {
+    "mot": "donnée",
+    "t": 0.947,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.267,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.427,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 1.547,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 2.389,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 3.043,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 3.997,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.115,
+    "d": 0.2
+   },
+   {
+    "mot": "salut",
+    "t": 4.235,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 4.555,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 4.835,
+    "d": 0.2
+   },
+   {
+    "mot": "vous.",
+    "t": 5.055,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    50136
+   ],
+   [
+    true,
+    57336,
+    88721
+   ],
+   [
+    false,
+    95921,
+    128516
+   ]
+  ],
+  "duree": 5.355,
+  "entendu": "Voici la formule donnée par l'auteur Assalamu alaikum Que le salut soit sur vous"
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "À toi. Répète : السَّلَامُ عَلَيْكُم.",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "Répète",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 2.547,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    38234
+   ],
+   [
+    true,
+    45434,
+    76818
+   ]
+  ],
+  "duree": 3.201,
+  "entendu": "À toi. Répète. As-salaamu alaikum."
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Encore une fois : السَّلَامُ عَلَيْكُم.",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 1.244,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 1.898,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22668
+   ],
+   [
+    true,
+    29868,
+    61253
+   ]
+  ],
+  "duree": 2.552,
+  "entendu": "Encore une fois? As-salamu alaikum"
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le salut. »",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.21,
+    "d": 0.2
+   },
+   {
+    "mot": "répond",
+    "t": 0.29,
+    "d": 0.2
+   },
+   {
+    "mot": "وَعَلَيْكُمُ",
+    "t": 0.99,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَام",
+    "t": 1.694,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.697,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.846,
+    "d": 0.2
+   },
+   {
+    "mot": "vous",
+    "t": 3.086,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.326,
+    "d": 0.2
+   },
+   {
+    "mot": "salut.",
+    "t": 3.446,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    16548
+   ],
+   [
+    true,
+    23748,
+    57540
+   ],
+   [
+    false,
+    64740,
+    94707
+   ]
+  ],
+  "duree": 3.946,
+  "entendu": "et l'on répond. Walaikumussalam Et sur vous le salut."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "À toi. Répète : وَعَلَيْكُمُ السَّلَام.",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "Répète",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "وَعَلَيْكُمُ",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَام",
+    "t": 2.597,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    38234
+   ],
+   [
+    true,
+    45434,
+    79226
+   ]
+  ],
+  "duree": 3.301,
+  "entendu": "à toi. Répète. Walaikumussalam."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Encore une fois : وَعَلَيْكُمُ السَّلَام.",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "وَعَلَيْكُمُ",
+    "t": 1.244,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَام",
+    "t": 1.948,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22668
+   ],
+   [
+    true,
+    29868,
+    63660
+   ]
+  ],
+  "duree": 2.652,
+  "entendu": "Encore une fois ? Walaikumussalam"
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "indique",
+    "t": 0.392,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.032,
+    "d": 0.2
+   },
+   {
+    "mot": "réponse",
+    "t": 1.232,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.592,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.812,
+    "d": 0.2
+   },
+   {
+    "mot": "complète,",
+    "t": 1.952,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 2.912,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.232,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 3.452,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 3.592,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.772,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.952,
+    "d": 0.2
+   },
+   {
+    "mot": "bénédiction.",
+    "t": 4.032,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114535
+   ]
+  ],
+  "duree": 4.772,
+  "entendu": "L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction."
  },
  {
   "id": "t16p1",
@@ -3733,6 +5629,73 @@
   ],
   "duree": 4.662,
   "entendu": "Et sur vous le salut, la miséricorde de Dieu et ses bénédictions."
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 6.0,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "Répète",
+    "t": 0.893,
+    "d": 0.2
+   },
+   {
+    "mot": "lentement",
+    "t": 1.473,
+    "d": 0.2
+   },
+   {
+    "mot": "وَعَلَيْكُمُ",
+    "t": 2.293,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 2.88,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 3.466,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.053,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 4.639,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47834
+   ],
+   [
+    true,
+    55034,
+    125415
+   ]
+  ],
+  "duree": 5.226,
+  "entendu": "à toi. Répète lentement."
  },
  {
   "id": "t17p0",
@@ -4095,6 +6058,90 @@
   "entendu": "Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre."
  },
  {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Première question. Quel livre étudions-nous ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "Quel",
+    "t": 1.312,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.652,
+    "d": 0.2
+   },
+   {
+    "mot": "étudions",
+    "t": 2.052,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 2.532,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67969
+   ]
+  ],
+  "duree": 2.832,
+  "entendu": "Première question. Quel livre étudions-nous ?"
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "La réponse : الرِّسَالَة.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "réponse",
+    "t": 0.168,
+    "d": 0.2
+   },
+   {
+    "mot": "الرِّسَالَة",
+    "t": 1.228,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22272
+   ],
+   [
+    true,
+    29472,
+    49995
+   ]
+  ],
+  "duree": 2.083,
+  "entendu": "La réponse a résel."
+ },
+ {
   "id": "t18p3",
   "scene": 18,
   "texte": "Deuxième question. Quels sont les trois domaines à apprendre ?",
@@ -4360,6 +6407,88 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
+  "id": "t19p1",
+  "scene": 19,
+  "texte": "Répète le mot عِلْم, jusqu'à ce qu'il devienne familier.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.435,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.555,
+    "d": 0.2
+   },
+   {
+    "mot": "عِلْم",
+    "t": 0.963,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 1.844,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.084,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.324,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.344,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.594,
+    "d": 0.2
+   },
+   {
+    "mot": "devienne",
+    "t": 2.844,
+    "d": 0.2
+   },
+   {
+    "mot": "familier.",
+    "t": 3.094,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    21904
+   ],
+   [
+    true,
+    23104,
+    36991
+   ],
+   [
+    false,
+    44191,
+    83132
+   ]
+  ],
+  "duree": 3.464,
+  "entendu": "Répète le mot, jusqu'à ce qu'ils deviennent familiers."
+ },
+ {
   "id": "t19p2",
   "scene": 19,
   "texte": "Et répète le salut, avec sa réponse.",
@@ -4513,5 +6642,57 @@
   ],
   "duree": 6.466,
   "entendu": "Dans la leçon 2, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique."
+ },
+ {
+  "id": "t19p4",
+  "scene": 19,
+  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "silence": 2.0,
+  "mots": [
+   {
+    "mot": "Merci",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.331,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.571,
+    "d": 0.2
+   },
+   {
+    "mot": "attention.",
+    "t": 0.711,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 2.347,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33427
+   ],
+   [
+    true,
+    40627,
+    72013
+   ]
+  ],
+  "duree": 3.001,
+  "entendu": "Merci pour ton attention. As-salamu alaikum."
  }
 ]
