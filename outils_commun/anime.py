@@ -54,6 +54,7 @@ def modele():
     S = convert_wan_transformer_to_diffusers(S); c = json.load(open(f"{M}/transformer_config.json"))
     with torch.device("meta"): tr = WanTransformer3DModel.from_config(c)
     r = tr.load_state_dict(S, strict=False, assign=True); print("modèle : adaptateurs", vus, "manquants", r.missing_keys[:5], "en trop", r.unexpected_keys[:5], round(time.time() - t0), "s", flush=True)
+    tr.rope = type(tr.rope)(c["attention_head_dim"], c["patch_size"], c["rope_max_seq_len"])
     for m in tr.modules():                                                      # tables calculées, pas enregistrées dans le fichier
         for k, b in list(m._buffers.items()):
             if b is not None and b.is_meta: raise SystemExit(f"table manquante {k}")
