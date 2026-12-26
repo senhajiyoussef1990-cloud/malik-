@@ -10,7 +10,7 @@ for i, t in enumerate(L["T"]):
         if x[0] == "@": recit.append(dict(apres=segs[-1]["id"], verset=x[1:], silence=s))
         else: segs.append(dict(id=f"t{i:02}p{j}", scene=i, texte=x, silence=s)); j += 1
 (D / "segments.json").write_text(json.dumps(segs, ensure_ascii=False, indent=1))
-(D / "tableaux.json").write_text(json.dumps(dict(numero=L["NUMERO"], titre=L["TITRE"], plan=L["PLAN"], recitations=recit, tableaux=[{k: v for k, v in t.items() if k != "d"} for t in L["T"]]), ensure_ascii=False, indent=1))
+(D / "tableaux.json").write_text(json.dumps(dict(numero=L["NUMERO"], titre=L["TITRE"], plan=L["PLAN"], recitations=recit, tableaux=[{k: v for k, v in t.items() if k != "d"} for t in L["T"]]), ensure_ascii=False, indent=1).replace(" »", "\u00a0»").replace("« ", "«\u00a0").replace(" ۝", "\u00a0۝"))   # jamais seuls en début de ligne
 m = [f"# Leçon {L['NUMERO']} : {L['TITRE']}\n\nStatut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.\n\n## Ce que dit le professeur\n"]; p = -1
 for t in L["T"]:
     if t["p"] != p and t["p"]: m.append(f"\n### {t['p']}. {L['PLAN'][t['p'] - 1]}\n")
