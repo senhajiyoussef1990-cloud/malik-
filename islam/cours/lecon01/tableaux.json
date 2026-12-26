@@ -11,13 +11,8 @@
  "recitations": [
   {
    "apres": "t05p1",
-   "verset": "096001",
-   "silence": 1.0
-  },
-  {
-   "apres": "t05p3",
-   "verset": "096005",
-   "silence": 1.0
+   "verset": "096001-096005",
+   "silence": 1.2
   }
  ],
  "tableaux": [
@@ -117,17 +112,12 @@
     {
      "t": "cit",
      "q": 1,
-     "a": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
-     "f": "« Lis, au nom de ton Seigneur qui a créé. »"
-    },
-    {
-     "t": "cit",
-     "q": 3,
-     "a": "عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ",
-     "f": "« A enseigné à l'homme ce qu'il ne savait pas. »"
+     "a": "ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ۝١ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ۝٢ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ۝٣ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ۝٤ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ۝٥",
+     "f": "« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
+     "qf": 2
     }
    ],
-   "s": "Coran, sourate 96, versets 1 et 5. Trad. M. Hamidullah"
+   "s": "Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah"
   },
   {
    "p": 2,

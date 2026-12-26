@@ -1,0 +1,1 @@
+`allah.flac` : le mot اللَّه dit par une vraie personne, choisi par le propriétaire de la chaîne. Extrait du début de « Ar-eg-الله أكبر.oga », par Assem Khidhr, Wikimedia Commons, licence CC BY-SA 4.0. **À citer dans la description de chaque vidéo.**

@@ -32,9 +32,9 @@ Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet 
 
 **Le savoir, dans le Coran**
 
-Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran. [Coran 96:1, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé. » Et voici le cinquième verset. [Coran 96:5, récité par Saad Al-Ghamidi] Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas. Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
+Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
 
-*Source : Coran, sourate 96, versets 1 et 5. Trad. M. Hamidullah*
+*Source : Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah*
 
 **« La plus méritoire des œuvres »**
 
@@ -135,10 +135,19 @@ Pour la prochaine fois, voici ton travail. Répète le mot عِلْم, jusqu'à 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Coran 96:1**
-> اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ
+> ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ
+
+**Coran 96:2**
+> خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ
+
+**Coran 96:3**
+> ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ
+
+**Coran 96:4**
+> ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ
 
 **Coran 96:5**
-> عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ
+> عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ
 
 **Risâla, chapitre 45**
 > وَالعِلْمُ أَفْضَلُ الأَعْمَالِ

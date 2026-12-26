@@ -16,7 +16,7 @@ for t in L["T"]:
     if t["p"] != p and t["p"]: m.append(f"\n### {t['p']}. {L['PLAN'][t['p'] - 1]}\n")
     p = t["p"]
     if t.get("h"): m.append(f"**{t['h']}**\n")
-    m.append(" ".join((f"[Coran {int(x[1:4])}:{int(x[4:])}, récité par Saad Al-Ghamidi]" if x[0] == "@" else x) + (f" [silence {s:g} s]" if s >= 1.5 else "") for x, s in t["d"]) + "\n")
+    m.append(" ".join((f"[Coran {int(x[1:4])}:{int(x[4:7])}{'-%d' % int(x[-3:]) if '-' in x else ''}, récité par Saad Al-Ghamidi]" if x[0] == "@" else x) + (f" [silence {s:g} s]" if s >= 1.5 else "") for x, s in t["d"]) + "\n")
     if t.get("s"): m.append(f"*Source : {t['s']}*\n")
 m.append("\n## Sources vérifiées\n\n" + L["SOURCES"] + "\n\n## À demander au relecteur\n\n" + L["RELECTEUR"] + "\n")
 (D / "LECON.md").write_text("\n".join(m)); print(len(segs), "phrases,", sum(len(s["texte"]) for s in segs), "caractères")

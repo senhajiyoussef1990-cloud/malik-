@@ -15,7 +15,12 @@ segs = json.loads(Path(a.segments).read_text())
 
 AR = r"[\u0600-\u06ff][\u0600-\u06ff\s]*[\u0600-\u06ff]"
 
+ALLAH = Path(__file__).resolve().parents[1] / "cours/sons/allah.flac"      # le mot seul : vraie voix humaine
+
 async def phrase(texte, voix):
+    if re.sub(r"[^\u0621-\u064a]", "", texte) == "الله":
+        x = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ALLAH), "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout
+        x = np.frombuffer(x, np.float32); return x, [dict(mot=texte.strip(" .,"), t=0.0, d=round(len(x) / HZ, 3))]
     for essai in range(4):
         try:
             mots, son = [], b""

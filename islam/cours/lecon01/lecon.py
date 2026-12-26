@@ -39,16 +39,12 @@ dict(p=1, h="Pour qui ce livre a-t-il été écrit ?", e=[
  ("C'est donc un livre pour commencer, quel que soit ton âge.", .9)]),
 
 dict(p=2, h="Le savoir, dans le Coran", e=[
- dict(t="cit", q=1, a="اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ", f="« Lis, au nom de ton Seigneur qui a créé. »"),
- dict(t="cit", q=3, a="عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ", f="« A enseigné à l'homme ce qu'il ne savait pas. »")],
- s="Coran, sourate 96, versets 1 et 5. Trad. M. Hamidullah", d=[
+ dict(t="cit", q=1, a="ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ۝١ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ۝٢ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ۝٣ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ۝٤ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ۝٥", f="« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »", qf=2)],
+ s="Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah", d=[
  ("Deuxième partie : la place du savoir. Commençons par le Coran.", .5),
- ("Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran.", .7),
- ("@096001", 1.0),
- ("En voici le sens : « Lis, au nom de ton Seigneur qui a créé. »", .7),
- ("Et voici le cinquième verset.", .7),
- ("@096005", 1.0),
- ("Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas.", .6),
+ ("Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.", .9),
+ ("@096001-096005", 1.2),
+ ("En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »", 1.0),
  ("Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.", .9)]),
 dict(p=2, h="« La plus méritoire des œuvres »", e=[
  dict(t="cit", q=1, a="وَالعِلْمُ أَفْضَلُ الأَعْمَالِ", f="« S'adonner à la science est la plus méritoire des œuvres. »"),
@@ -175,10 +171,19 @@ dict(p=5, h="Pour la prochaine fois", e=[
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Coran 96:1**
-> اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ
+> ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ
+
+**Coran 96:2**
+> خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ
+
+**Coran 96:3**
+> ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ
+
+**Coran 96:4**
+> ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ
 
 **Coran 96:5**
-> عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ
+> عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ
 
 **Risâla, chapitre 45**
 > وَالعِلْمُ أَفْضَلُ الأَعْمَالِ

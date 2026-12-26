@@ -48,7 +48,7 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 3. Le symbole ﷺ se remplace, dans le texte de la voix, par la formule entière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم.
 4. La voix choisie doit bien parler français **et** arabe. Test à faire avant toute production : اللَّه, مُحَمَّد, الحَمْدُ لِلَّه, الصِّرَاط, العَصْر, الظُّهْر, الوُضُوء, غُسْل, قَلْب. Une personne arabophone valide à l'oreille.
 5. Un mot raté se corrige en l'enregistrant seul, puis en le plaçant au montage.
-6. **Le القُرْآن n'est jamais récité par une voix de synthèse** : les versets sont de vrais enregistrements de Saad Al-Ghamidi (choix du propriétaire de la chaîne, lecture حَفْص), placés avec `"@096001"` dans `lecon.py` et coupés par `outils/recitation.py`. Les sons ne sont pas dans le dépôt. **Autorisation de diffusion à obtenir avant de publier.** La voix du professeur n'en donne que le sens.
+6. **Le القُرْآن n'est jamais récité par une voix de synthèse** : les versets sont de vrais enregistrements de Saad Al-Ghamidi (choix du propriétaire de la chaîne, lecture حَفْص), placés avec `"@096001-096005"` dans `lecon.py`. `outils/recitation.py` ne coupe que dans un vrai silence et refuse un verset que le récitateur enchaîne au suivant. Les sons ne sont pas dans le dépôt. **Autorisation de diffusion à obtenir avant de publier.** La voix du professeur n'en donne que le sens.
 
 ## Le sérieux du contenu
 
