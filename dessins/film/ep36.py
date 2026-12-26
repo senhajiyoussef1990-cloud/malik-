@@ -19,5 +19,5 @@ P = [
  ("pla", "g36_placard", 61, NB, "An old kitchen. A woman with a dark bob haircut stands in front of an open cupboard full of round cheeses. She keeps pinching her nose with one hand, looks at the cheeses, blinks, slowly shakes her head and leans back a little, her mouth stays closed. The cheeses do not move. Her feet do not move."),
 ]
 # les têtes entières doivent être dans la zone décodée (sinon le visage est coupé)
-ZONES = dict(fle=(16, 46, 5, 36), ven_a=(14, 42, 4, 37), ven_b=(14, 44, 4, 37), pan_b=(15, 48, 8, 31))
+ZONES = dict(fle=(16, 46, 5, 36), ven_a=(14, 42, 4, 37), ven_b=(14, 44, 4, 37), pan_b=(15, 48, 8, 31), s36_mou=(12, 60, 0, 44), fil=(17, 50, 0, 38), pla=(9, 44, 8, 38))
 json.dump([dict(nom=n, image=f"brut/{i}.png", prompt=t + s, n=k, l=704 if s is COL else 608, h=1280 if s is COL else 1088, graine=1, gris=s is NB, **({"zone": ZONES[n]} if n in ZONES else {})) for n, i, k, s, t in P], open("film/ep36.json", "w"), ensure_ascii=False, indent=1)

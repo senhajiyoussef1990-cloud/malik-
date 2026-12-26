@@ -17,7 +17,13 @@
   "l": 704,
   "h": 1280,
   "graine": 1,
-  "gris": false
+  "gris": false,
+  "zone": [
+   12,
+   60,
+   0,
+   44
+  ]
  },
  {
   "nom": "fle",
@@ -95,7 +101,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   17,
+   50,
+   0,
+   38
+  ]
  },
  {
   "nom": "pan_b",
@@ -141,6 +153,12 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   9,
+   44,
+   8,
+   38
+  ]
  }
 ]

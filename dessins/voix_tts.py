@@ -18,7 +18,7 @@ for k in sorted(K, key=lambda k: TX[k]["who"]):
     for g in GR:
         f = f"{TMP}/{EP}_{k}_{g}.wav"
         if not os.path.exists(f):
-            torch.manual_seed(g); w = M.generate(dit(TX[k]["text"]), language_id="fr", exaggeration=.5, cfg_weight=.5, temperature=.65).squeeze(0).numpy(); w, _ = librosa.effects.trim(w, top_db=38, frame_length=1024, hop_length=256); sf.write(f, w * .9 / abs(w).max(), SR)
+            torch.manual_seed(g); w = M.generate(dit(TX[k].get("dit", TX[k]["text"])), language_id="fr", exaggeration=.5, cfg_weight=.5, temperature=.65).squeeze(0).numpy(); w, _ = librosa.effects.trim(w, top_db=38, frame_length=1024, hop_length=256); sf.write(f, w * .9 / abs(w).max(), SR)
         w, _ = sf.read(f, dtype="float32"); L.append((k, f, float(E[q] @ timbre(w, SR)), len(w) / SR)); print(k, g, f"{len(w) / SR:.2f} s, timbre {L[-1][2]:.2f}", flush=True)
 for k in K:
     a = f"voix_ici/{EP}_{k}.wav"
