@@ -1,6 +1,7 @@
 """Redouble un plan déjà animé : les images sont relues à un autre rythme pour que la bouche suive une réplique neuve. Rien n'est redessiné ni déformé.
+Un plan muet animé ici (anime.py) porte à côté de lui <plan>.bouche.json (bouche.py) : l'ouverture de la bouche image par image remplace alors le son.
 usage : /root/venvs/img/bin/python double.py <plan.mp4> <sortie.mp4> <voix.wav>[@début-fin] …      début-fin : partie du plan où ce personnage parle (utile à deux personnages)"""
-import sys, subprocess, numpy as np
+import sys, os, json, subprocess, numpy as np
 FPS, SR = 24, 24000; AV, AP = .30, .45                                          # silence avant et après chaque réplique
 def lire(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).copy()
 def force(y, n):
@@ -15,7 +16,7 @@ def suivre(src, but, permis):
             if d >= 0: v[d:] = C[t - 1][:N - d] + c
             else: v[:d] = C[t - 1][-d:] + c
             m = v < C[t]; C[t][m] = v[m]; O[t][m] = d
-        C[t] += emi(t)
+        C[t] += emi(t) * (6 if t == T - 1 else 1)                                   # la dernière image finit bouche fermée
     f = [int(C[-1].argmin())]
     for t in range(T - 1, 0, -1): f.append(f[-1] - O[t][f[-1]])
     return f[::-1]
@@ -27,7 +28,7 @@ def lisse(F):
     return F
 if __name__ == "__main__":
     P, O = sys.argv[1:3]; l, h = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", P], capture_output=True, text=True).stdout.split()[0].strip(",").split(","))
-    im = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", P, "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"], capture_output=True).stdout, np.uint8).reshape(-1, l * h * 3 // 2); n = len(im); src = force(lire(P), n); F, S = [], []
+    im = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", P, "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"], capture_output=True).stdout, np.uint8).reshape(-1, l * h * 3 // 2); n = len(im); J = P.replace('.mp4', '.bouche.json'); src = np.clip(np.array(json.load(open(J)), float), 0, 1) if os.path.exists(J) else force(lire(P), n); F, S = [], []
     for a in sys.argv[3:]:
         v, _, z = a.partition("@"); y = np.concatenate([np.zeros(int(AV * SR), np.float32), lire(v), np.zeros(int(AP * SR), np.float32)]); T = int(np.ceil(len(y) / SR * FPS)); y = np.pad(y, (0, T * SR // FPS - len(y))); b = force(y, T); ok = np.ones(n, bool)
         if z: d, e = map(float, z.split("-")); ok[:] = False; ok[int(d * FPS):int(e * FPS)] = True
