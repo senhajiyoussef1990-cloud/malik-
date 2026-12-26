@@ -56,7 +56,7 @@ if __name__ == "__main__":
                 y = x[i * 2 // 3:j * 2 // 3]; t = fr.pop(0)
                 if len(y) < 4000: continue
                 E = O.entendre(y, t)
-                if any(r[4] <= 0 for r in E): print("SONS", d.name, s["id"], t.strip(), "->", O.transcrire(y))
+                print("SONS", d.name, s["id"], t.strip(), "->", O.transcrire(y))
                 for r in E: T.append(r); print("LIAISON", d.name, s["id"], f"{r[0]}‿{r[1]}", "force", r[3], "avance", r[4], "" if r[4] > 0 else "MANQUE")
                 # témoins : liaisons interdites, qui ne doivent jamais s'entendre
                 def faux(M): return [(k, c, 0) for k, (u, v) in enumerate(zip(M, M[1:])) for c in "tn" if v[0].lower() in V and v.lower() != "y" and u.lower() in ("et", "coran", "leçon", "mot", "livre", "lui")]
