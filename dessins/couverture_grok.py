@@ -9,8 +9,13 @@ from assemble_clips_outils import agrandi
 COUV = {34: (1, 80, 1.14, 590, 1010, "SEULEMENT 1,99 € ?", 122, "LE COLIS BLOQUÉ", 118),
         35: (1, 30, 1.0, 540, 960, "L’IA TE FLATTE ?", 138, "TOUJOURS D’ACCORD ?", 98),
         36: (1, 40, 1.0, 540, 960, "LIVRAISON OFFERTE ?", 118, "12 € DE CHAUSSETTES", 96),
-        39: (1, 98, 1.14, 590, 1010, "C’EST QUI, « MOI » ?", 122, "MON NOUVEAU NUMÉRO", 102)}
-BULLE = {36: ("TON PANIER", "Plus que 12 € d’achat", "pour la livraison offerte !"), 35: ("MON INTELLIGENCE ARTIFICIELLE", "Quelle excellente question !", "C’est toi qui as raison."), 39: ("NUMÉRO INCONNU", "Coucou ! Mon téléphone est cassé.", "Voici mon nouveau numéro"), 34: ("NOUVEAU MESSAGE", "Votre colis est bloqué.", "Payez 1,99 € pour le recevoir.")}
+        37: (1, 40, 1.0, 540, 960, "ABONNÉ POUR UN AN ?", 118, "LA SALLE DE JANVIER", 98),
+        38: (1, 40, 1.0, 540, 960, "ALLÔ, C’EST TA BANQUE ?", 104, "LE FAUX CONSEILLER", 100),
+        39: (1, 98, 1.14, 590, 1010, "C’EST QUI, « MOI » ?", 122, "MON NOUVEAU NUMÉRO", 102),
+        40: (1, 40, 1.0, 540, 960, "42 SUR 100 ?", 150, "LA NOTE DE TON SOMMEIL", 88),
+        41: (1, 40, 1.0, 540, 960, "300 PROFILS… ET TOI ?", 110, "L’APPLI DE RENCONTRE", 94)}
+BULLE = {37: ("SALLE DE SPORT", "Offre de janvier !", "Engagement : 12 mois"), 38: ("APPEL ENTRANT", "Ici votre banque. Vite !", "Donnez-moi le code."),
+         40: ("MA MONTRE", "Sommeil : 42 sur 100", "Tu as très mal dormi."), 41: ("NOUVEAU PROFIL", "Encore 300 personnes", "à découvrir près de toi !"), 36: ("TON PANIER", "Plus que 12 € d’achat", "pour la livraison offerte !"), 35: ("MON INTELLIGENCE ARTIFICIELLE", "Quelle excellente question !", "C’est toi qui as raison."), 39: ("NUMÉRO INCONNU", "Coucou ! Mon téléphone est cassé.", "Voici mon nouveau numéro"), 34: ("NOUVEAU MESSAGE", "Votre colis est bloqué.", "Payez 1,99 € pour le recevoir.")}
 def bulle(im, ep):
     i, d, k = HB.toile(1000, 310); d.rounded_rectangle([10 * k, 10 * k, 990 * k, 300 * k], 46 * k, fill=(250, 250, 250, 255), outline=HB.ENCRE + (255,), width=6 * k)
     from PIL import ImageFont
