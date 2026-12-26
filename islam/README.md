@@ -1,40 +1,45 @@
 # Chaîne YouTube : apprendre l'islam pas à pas
 
-Une chaîne tenue comme une classe, une leçon par jour. Le professeur est une voix chaleureuse, jamais visible : à l'écran, on voit le cours, dans un style sobre et académique. Islam sunnite, école malikite, pour les curieux, les convertis et les musulmans qui veulent reprendre les bases.
+Une chaîne tenue comme une classe : de vrais cours, pas des Shorts. Le professeur est une voix chaleureuse, jamais visible : à l'écran, on voit le cours, dans un style sobre et académique. Islam sunnite, école malikite, pour les curieux, les convertis et les musulmans qui veulent reprendre les bases.
 
-- [`PLAN_120_EPISODES.md`](PLAN_120_EPISODES.md) : le programme complet, leçon par leçon
-- [`LEXIQUE.md`](LEXIQUE.md) : tous les mots arabes du parcours
-- [`calendrier.csv`](calendrier.csv) : les dates de publication (s'ouvre dans Excel)
-- [`episodes/`](episodes/) : les textes écrits, avec leurs sources. Contrôle : `python3 outils/verifier_textes.py`
-- `programme.txt` : la source. On modifie ce fichier, puis on lance `python3 outils/generer_plan.py`, qui vérifie tout et réécrit les trois autres. La date de départ est en haut du script.
+- [`cours/`](cours/) : les leçons. Dans chaque dossier, `lecon.py` est la source et `LECON.md` la version à lire et à faire relire.
+- L'ancien programme en épisodes courts (`PLAN_120_EPISODES.md`, `episodes/`, `calendrier.csv`, `video/ep05/`) est abandonné. Il est gardé comme réserve.
+
+## Règle numéro un : rien d'inventé
+
+Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Abî Zayd al-Qayrawânî (école malikite), traduction Léon Bercher revue par Mohammed Zawi ([texte](https://archive.org/details/AlQayrawaniLaRissala)). Le professeur lit, relie et fait répéter. Il n'ajoute ni avis, ni comparaison, ni règle de son cru.
+
+- La source, avec la page, reste affichée à l'écran.
+- `outils/verifier_sources.py` compare chaque citation, en arabe et en français, avec les livres. Une leçon avec un écart n'est pas fabriquée.
+- Un imam ou un professeur malikite relit avant publication.
 
 ## La chaîne
 
 **Noms possibles** (disponibilité à vérifier sur YouTube) : « La classe d'islam », « L'islam pas à pas », « Mon professeur d'islam ».
 
 **Présentation :**
-> Apprendre l'islam depuis le début, une leçon par jour. Théorie et pratique, islam sunnite, école malikite. Curieux, convertis, musulmans : bienvenue en classe. Commencez par l'épisode 1.
+> Apprendre l'islam depuis le début. Théorie et pratique, islam sunnite, école malikite. Curieux, convertis, musulmans : bienvenue en classe. Commencez par la leçon 1.
 
-**Commentaire épinglé :** le sommaire des dix modules et le lien vers l'épisode 1.
-**Rangement :** une playlist par module.
+**Commentaire épinglé :** le sommaire des leçons et le lien vers la leçon 1.
+**Rangement :** une playlist par partie du livre.
 
-## Une leçon (Short vertical, 2 min 30 au plus)
+## Une leçon (vidéo horizontale, 8 à 12 minutes)
 
-1. **Une vraie question** pour commencer, posée calmement.
-2. **La source** : qui rapporte le récit, dans quel recueil.
-3. **Le raisonnement**, étape par étape, avec les mots arabes.
-4. **La réponse** à la question du début.
-5. **À retenir** : les mots arabes, avec un silence pour les répéter.
+1. Le plan, toujours visible à gauche.
+2. La lecture du livre, passage par passage : l'arabe, la traduction, la source.
+3. La pratique : on écoute, puis on répète pendant un silence.
+4. Trois questions de révision, puis le travail pour la prochaine fois.
 
-**Ton :** posé, précis, bienveillant. **Style :** fond vert sombre, texte clair, traits dorés, mouvements lents, source affichée. Ni musique, ni bruitages, ni gadgets, ni personnage dessiné. À la fin de chaque module, une vidéo longue réunit les leçons.
+**Ton :** posé, précis, bienveillant. **Style :** fond vert sombre, texte clair, traits dorés. Ni musique, ni bruitages, ni personnage dessiné.
 
-## Fabriquer une vidéo
+## Fabriquer une leçon
 
-1. Écrire `video/epNN/segments.json` (les phrases de la voix) et `video/epNN/anim.html` (l'animation).
-2. Pousser sur la branche : GitHub fabrique la voix et la range dans `video/epNN/voix`.
-3. `python3 outils/monter.py epNN video/epNN/voix sortie/EpisodeNN.mp4` assemble la vidéo.
+1. Écrire `cours/leconNN/lecon.py`, puis `python3 outils/preparer_cours.py leconNN`.
+2. `python3 outils/verifier_sources.py leconNN …` : zéro écart exigé.
+3. Pousser sur la branche : GitHub fabrique la voix provisoire dans `cours/leconNN/voix`.
+4. `python3 outils/monter_cours.py leconNN cours/leconNN/voix sortie/Lecon.mp4`.
 
-Voix provisoire gratuite : `en-AU-WilliamMultilingualNeural`. Ne pas prendre `fr-FR-RemyMultilingualNeural` : elle saute les mots arabes sans prévenir.
+**Voix choisie :** Mo Wiseman (ElevenLabs, `DPd861uv5p6zeVV94qOT`), utilisable au renouvellement du crédit. Elle coûte trois fois le tarif normal en crédits. **Voix provisoire :** `fr-FR-RemyMultilingualNeural` pour le français, `ar-SA-HamedNeural` pour l'arabe.
 
 ## Les mots arabes
 

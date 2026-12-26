@@ -5,9 +5,17 @@ NUMERO, TITRE = 1, "Pourquoi apprendre sa religion, et comment"
 PLAN = ["Le livre que nous suivons", "La place du savoir", "Ce que l'on va apprendre", "Pratique : le salut", "Révision"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 T = [
+dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue")], d=[
+ ("السَّلَامُ عَلَيْكُم. Bienvenue.", .9)]),
+dict(p=0, h="Présentation", e=[
+ dict(t="pt", q=0, x="Pour les curieux, les convertis, et les musulmans qui veulent reprendre les bases"),
+ dict(t="pt", q=1, x="L'islam sunnite, selon l'école malikite"),
+ dict(t="pt", q=2, x="Lire un livre, comprendre, puis pratiquer")], d=[
+ ("Ce cours présente l'islam depuis le début, pas à pas. Il s'adresse aux personnes curieuses, aux convertis, et aux musulmans qui veulent reprendre les bases.", .5),
+ ("Nous suivons l'islam sunnite, selon l'école malikite.", .5),
+ ("À chaque leçon, nous lisons un passage d'un livre de cette école. Nous le comprenons, puis nous le mettons en pratique.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 1", x="Pourquoi apprendre<br>sa religion, et comment", s="Lecture guidée de la رِسَالَة d'Ibn Abî Zayd al-Qayrawânî")], d=[
- ("السَّلَامُ عَلَيْكُم. Bienvenue dans ce premier cours.", .5),
- ("Nous allons étudier ensemble un livre de l'école malikite : الرِّسَالَة. Nous le lirons pas à pas, depuis la première page.", .8)]),
+ ("Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.", .9)]),
 
 dict(p=1, h="L'auteur", e=[
  dict(t="lig", q=0, a="ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ", f="Son nom", s="Mort en 386 de l'hégire, 996 de l'ère commune"),

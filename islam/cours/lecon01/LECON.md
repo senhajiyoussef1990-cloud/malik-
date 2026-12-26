@@ -4,7 +4,13 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue dans ce premier cours. Nous allons étudier ensemble un livre de l'école malikite : الرِّسَالَة. Nous le lirons pas à pas, depuis la première page.
+السَّلَامُ عَلَيْكُم. Bienvenue.
+
+**Présentation**
+
+Ce cours présente l'islam depuis le début, pas à pas. Il s'adresse aux personnes curieuses, aux convertis, et aux musulmans qui veulent reprendre les bases. Nous suivons l'islam sunnite, selon l'école malikite. À chaque leçon, nous lisons un passage d'un livre de cette école. Nous le comprenons, puis nous le mettons en pratique.
+
+Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.
 
 
 ### 1. Le livre que nous suivons
