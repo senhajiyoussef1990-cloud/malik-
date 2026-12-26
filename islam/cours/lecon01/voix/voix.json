@@ -2,8 +2,8 @@
  {
   "id": "t00p0",
   "scene": 0,
-  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.",
-  "silence": 0.8,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien.",
+  "silence": 0.5,
   "mots": [
    {
     "mot": "السَّلَامُ",
@@ -11,28 +11,53 @@
     "d": 0.2
    },
    {
-    "mot": "عَلَيْكُم",
-    "t": 0.654,
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
     "d": 0.2
    },
    {
-    "mot": "Bienvenue",
-    "t": 1.608,
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
     "d": 0.2
    },
    {
-    "mot": "sur",
-    "t": 2.182,
+    "mot": "اللَّهِ",
+    "t": 1.673,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 2.362,
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
     "d": 0.2
    },
    {
-    "mot": "chaîne.",
-    "t": 2.502,
+    "mot": "J'",
+    "t": 3.088,
+    "d": 0.2
+   },
+   {
+    "mot": "espère",
+    "t": 3.216,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.476,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.656,
+    "d": 0.2
+   },
+   {
+    "mot": "vas",
+    "t": 3.796,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 3.956,
     "d": 0.2
    }
   ],
@@ -40,16 +65,105 @@
    [
     true,
     0,
-    31386
+    66915
    ],
    [
     false,
-    38586,
-    73711
+    74115,
+    102156
    ]
   ],
-  "duree": 3.071,
-  "entendu": "Assalamu alaikum Bienvenue sur la chaîne"
+  "liaisons_absentes": [],
+  "duree": 4.256,
+  "entendu": "As-salaamu alaikum wa rahmatu Allahi wa barakatuh J'espère que tu vas bien"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue sur la chaîne. Installe-toi tranquillement : ici, on apprend ensemble, pas à pas.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.614,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.794,
+    "d": 0.2
+   },
+   {
+    "mot": "chaîne.",
+    "t": 0.934,
+    "d": 0.2
+   },
+   {
+    "mot": "Installe",
+    "t": 1.914,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 2.394,
+    "d": 0.2
+   },
+   {
+    "mot": "tranquillement",
+    "t": 2.474,
+    "d": 0.2
+   },
+   {
+    "mot": "ici,",
+    "t": 3.734,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.434,
+    "d": 0.2
+   },
+   {
+    "mot": "apprend",
+    "t": 4.534,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble,",
+    "t": 4.854,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.814,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.974,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 6.094,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    157894
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.579,
+  "entendu": "Bienvenue sur la chaîne, installe-toi tranquillement, ici on apprend ensemble pas à pas."
  },
  {
   "id": "t01p0",
@@ -7057,7 +7171,7 @@
  {
   "id": "t19p4",
   "scene": 19,
-  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [
    {
@@ -7067,27 +7181,67 @@
    },
    {
     "mot": "pour",
-    "t": 0.331,
+    "t": 0.311,
     "d": 0.2
    },
    {
     "mot": "ton",
-    "t": 0.571,
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "attention.",
-    "t": 0.711,
+    "mot": "attention,",
+    "t": 0.672,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.092,
+    "d": 0.2
+   },
+   {
+    "mot": "prends",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "soin",
+    "t": 1.871,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.192,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.292,
     "d": 0.2
    },
    {
     "mot": "السَّلَامُ",
-    "t": 1.693,
+    "t": 3.025,
     "d": 0.2
    },
    {
-    "mot": "عَلَيْكُم",
-    "t": 2.347,
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -7095,15 +7249,16 @@
    [
     false,
     0,
-    33427
+    65398
    ],
    [
     true,
-    40627,
-    72013
+    72598,
+    139513
    ]
   ],
-  "duree": 3.001,
-  "entendu": "Merci pour ton attention. As-salamu alaikum."
+  "liaisons_absentes": [],
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

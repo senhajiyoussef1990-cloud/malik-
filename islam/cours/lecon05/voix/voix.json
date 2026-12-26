@@ -2,8 +2,8 @@
  {
   "id": "t00p0",
   "scene": 0,
-  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans la cinquième leçon.",
-  "silence": 0.8,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.",
+  "silence": 0.5,
   "mots": [
    {
     "mot": "السَّلَامُ",
@@ -11,33 +11,88 @@
     "d": 0.2
    },
    {
-    "mot": "عَلَيْكُم",
-    "t": 0.654,
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
     "d": 0.2
    },
    {
-    "mot": "Bienvenue",
-    "t": 1.608,
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
     "d": 0.2
    },
    {
-    "mot": "dans",
-    "t": 2.091,
+    "mot": "اللَّهِ",
+    "t": 1.673,
     "d": 0.2
    },
    {
-    "mot": "la",
+    "mot": "وَبَرَكَاتُهُ",
     "t": 2.231,
     "d": 0.2
    },
    {
-    "mot": "cinquième",
-    "t": 2.371,
+    "mot": "J'",
+    "t": 3.088,
     "d": 0.2
    },
    {
-    "mot": "leçon.",
-    "t": 2.831,
+    "mot": "espère",
+    "t": 3.216,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.476,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.656,
+    "d": 0.2
+   },
+   {
+    "mot": "vas",
+    "t": 3.776,
+    "d": 0.2
+   },
+   {
+    "mot": "bien,",
+    "t": 3.916,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.196,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 5.196,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.336,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 5.476,
+    "d": 0.2
+   },
+   {
+    "mot": "envie",
+    "t": 5.596,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.856,
+    "d": 0.2
+   },
+   {
+    "mot": "continuer.",
+    "t": 5.996,
     "d": 0.2
    }
   ],
@@ -45,17 +100,120 @@
    [
     true,
     0,
-    31385
+    66915
    ],
    [
     false,
-    38585,
-    78495
+    74115,
+    161331
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.271,
-  "entendu": "Assalamu alaikum Bienvenue dans la cinquième leçon"
+  "duree": 6.722,
+  "entendu": "As-salaamu alaikum wa rahmatullahi wa barakatuh J'espère que tu vas bien et que tu as envie de continuer."
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Nous voici à la cinquième leçon. Chaque petit pas compte, et tu en as déjà fait beaucoup.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Nous",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 0.177,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.657,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.797,
+    "d": 0.2
+   },
+   {
+    "mot": "cinquième",
+    "t": 0.897,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.377,
+    "d": 0.2
+   },
+   {
+    "mot": "Chaque",
+    "t": 2.337,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 2.537,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.757,
+    "d": 0.2
+   },
+   {
+    "mot": "compte,",
+    "t": 2.997,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.397,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.977,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.137,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 4.277,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 4.397,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.637,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup.",
+    "t": 4.877,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128080
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.337,
+  "entendu": "Nous voici à la cinquième leçon, chaque petit pas compte et tu en as déjà fait beaucoup."
  },
  {
   "id": "t01p0",
@@ -5130,7 +5288,7 @@
  {
   "id": "t16p4",
   "scene": 16,
-  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [
    {
@@ -5140,27 +5298,67 @@
    },
    {
     "mot": "pour",
-    "t": 0.331,
+    "t": 0.311,
     "d": 0.2
    },
    {
     "mot": "ton",
-    "t": 0.591,
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "attention.",
-    "t": 0.711,
+    "mot": "attention,",
+    "t": 0.672,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.092,
+    "d": 0.2
+   },
+   {
+    "mot": "prends",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "soin",
+    "t": 1.871,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.192,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.292,
     "d": 0.2
    },
    {
     "mot": "السَّلَامُ",
-    "t": 1.693,
+    "t": 3.025,
     "d": 0.2
    },
    {
-    "mot": "عَلَيْكُم",
-    "t": 2.347,
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -5168,16 +5366,16 @@
    [
     false,
     0,
-    33427
+    65398
    ],
    [
     true,
-    40627,
-    72012
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.001,
-  "entendu": "Merci pour ton attention. As-salamu alaikum."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]
