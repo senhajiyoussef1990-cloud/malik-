@@ -6,7 +6,8 @@ import json, re, shutil, subprocess
 import numpy as np
 from fondre import lire, ecrire, HZ, AR
 SOURCE = "https://archive.org/download/mp3-smart-muzakir/{}.mp3"
-FORMULES = {"لا اله الا الله": (245, 3.86, 8.05, .9, 1.3, 2.5, 7), "صلي الله عليه وسلم": (250, .66, 3.3, .7, .2, 1.2, 1)}
+FORMULES = {"لا اله الا الله": (245, 3.86, 8.05, .9, 1.3, 2.5, 7), "صلي الله عليه وسلم": (250, .66, 3.3, .7, .2, 1.2, 1),
+            "اشهد ان لا اله الا الله واشهد ان محمدا عبده ورسوله": (52, 25.15, 33.28, .5, 0, 1, 0)}
 # fichier, début, fin, fondu de sortie ; puis montée douce du volume (de, à, dB) : le lecteur baisse la voix sur le dernier mot
 nu = lambda s: re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", s).replace("ى", "ي")).strip()
 def extrait(cle, dossier):
