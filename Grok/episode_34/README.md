@@ -20,8 +20,8 @@ La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : 
 | 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | vidéo reçue |
 | 12 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_12.mp4` | vidéo reçue |
 | 13 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_13.mp4` | vidéo reçue |
-| 14 | le même filou, avec une autre casquette | `images/garde.jpg` | 6 s | `videos/plan_14.mp4` | image en cours, attendre |
-| 15 | confiez-moi vos économies | `images/garde.jpg` | 6 s | `videos/plan_15.mp4` | image en cours, attendre |
+| 14 | le même filou, avec une autre casquette | `images/garde.jpg` | 6 s | `videos/plan_14.mp4` | **à faire** |
+| 15 | confiez-moi vos économies | `images/garde.jpg` | 6 s | `videos/plan_15.mp4` | **à faire** |
 | 16 | aujourd'hui, la porte, c'est ton téléphone | `images/ecran.jpg` | 8 s | `videos/plan_16.mp4` | **à faire** |
 | 17 | le message part à des milliers de gens | `images/ecran.jpg` | 6 s | `videos/plan_17.mp4` | **à faire** |
 | 18 | le faux conseiller de la banque | `images/banque.jpg` | 8 s | `videos/plan_18.mp4` | **à faire** |
