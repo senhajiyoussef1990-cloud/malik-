@@ -2060,6 +2060,134 @@
   "entendu": "ولا شديه له ولا مظير له ولا ولد له ولا ولد له ولا صاحبة له ولا شريك له"
  },
  {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. »",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.227,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil,",
+    "t": 0.547,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 1.347,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.427,
+    "d": 0.2
+   },
+   {
+    "mot": "égal,",
+    "t": 1.567,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 2.187,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.267,
+    "d": 0.2
+   },
+   {
+    "mot": "fils",
+    "t": 2.447,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.007,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.207,
+    "d": 0.2
+   },
+   {
+    "mot": "père,",
+    "t": 3.387,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 4.047,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.127,
+    "d": 0.2
+   },
+   {
+    "mot": "compagne",
+    "t": 4.377,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.847,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 4.987,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.147,
+    "d": 0.2
+   },
+   {
+    "mot": "associé.",
+    "t": 5.397,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137447
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.727,
+  "entendu": "Il n'a point de pareil, point d'égal, point de fils, ni de père, point de compagnie et point d'associer."
+ },
+ {
   "id": "t06p3",
   "scene": 6,
   "texte": "Personne n'est comme lui, et personne ne partage sa divinité.",
@@ -4542,7 +4670,7 @@
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Cinquième partie : la pratique. Le cœur croit en un Dieu unique. Que dit la langue ?",
+  "texte": "Cinquième partie : la pratique. Le cœur croit en un seul Dieu. Que dit la langue ?",
   "silence": 0.5,
   "mots": [
    {
@@ -4557,67 +4685,67 @@
    },
    {
     "mot": "la",
-    "t": 1.298,
+    "t": 1.218,
     "d": 0.2
    },
    {
     "mot": "pratique.",
-    "t": 1.398,
+    "t": 1.278,
     "d": 0.2
    },
    {
     "mot": "Le",
-    "t": 2.378,
+    "t": 2.558,
     "d": 0.2
    },
    {
     "mot": "cœur",
-    "t": 2.438,
+    "t": 2.638,
     "d": 0.2
    },
    {
     "mot": "croit",
-    "t": 2.718,
+    "t": 2.958,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 2.968,
+    "t": 3.598,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 3.218,
+    "t": 3.738,
     "d": 0.2
    },
    {
-    "mot": "Dieu",
-    "t": 3.438,
+    "mot": "seul",
+    "t": 3.938,
     "d": 0.2
    },
    {
-    "mot": "unique.",
-    "t": 3.918,
+    "mot": "Dieu.",
+    "t": 4.078,
     "d": 0.2
    },
    {
     "mot": "Que",
-    "t": 4.838,
+    "t": 5.118,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 4.958,
+    "t": 5.358,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 5.078,
+    "t": 5.478,
     "d": 0.2
    },
    {
     "mot": "langue",
-    "t": 5.238,
+    "t": 5.638,
     "d": 0.2
    }
   ],
@@ -4625,12 +4753,14 @@
    [
     false,
     0,
-    134825
+    147599
    ]
   ],
-  "liaisons_absentes": [],
-  "duree": 5.618,
-  "entendu": "cinquième partie, la pratique. Le cœur croit en une Dieu unique. Que dit la langue ?"
+  "liaisons_absentes": [
+   "croit‿en"
+  ],
+  "duree": 6.15,
+  "entendu": "Cinquième partie, la pratique. Le cœur croit en un seul Dieu. Que dit la langue ?"
  },
  {
   "id": "t14p1",
