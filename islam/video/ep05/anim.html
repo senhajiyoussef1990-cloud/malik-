@@ -45,26 +45,26 @@ const SC={
  return q.map((s,i)=>{let y=365+i*250,on=(i==3||t<q[i+1]-.1)?1:.5,k=E(t,s-.3);return AR(ar[i],990,y,92,E(t,s-.3,1.3),{o:L(1,on,E(t,(q[i+1]||1e9)-.1,.6))})+T(fr[i],90,y+88,50,{o:k*L(1,on,E(t,(q[i+1]||1e9)-.1,.6))})+(i<3?LI(90,y+135,990,y+135,k,.25,1.5):'')}).join('')},
 4(t,e){let ids=['d2','d3','d4','d5','d6'],a=S('d1').t,z=S('d7').t
  let ar=['الشَّهَادَة','الصَّلَاة','الزَّكَاة','صَوْمُ رَمَضَان','الحَجّ'],fr=['L’attestation de foi','La prière','L’aumône obligatoire','Le jeûne','Le pèlerinage']
- return T('L’islam',90,370,104,{o:E(t,a-.1)})+AR('الإِسْلَام',990,385,150,E(t,z+.6,1.3),{w:460,f:O})+T('Ce que l’on fait',90,450,50,{f:O,m:'font-style="italic"',o:E(t,W('d7',/^ce/i)+.0)})
+ return T('L’islam',90,370,104,{o:E(t,a-.1)})+AR('الإِسْلَام',990,380,130,E(t,z+.6,1.3),{w:460,f:O})+T('Ce que l’on fait',90,450,50,{f:O,m:'font-style="italic"',o:E(t,W('d7',/^ce/i)+.0)})
  +ids.map((id,i)=>{let s=S(id).t,n=i<4?S(ids[i+1]).t:z,y=590+i*160,k=E(t,s-.25),d=L(1,.5,E(t,n-.1,.6)*(1-E(t,z,.8)));return LI(90,y-92,990,y-92,E(t,a+.4+i*.12),.25,1.5)+T(i+1,90,y+12,66,{f:O,o:k*d})+T(fr[i],170,y+8,56,{o:k*d})+AR(ar[i],990,y+12,86,E(t,s-.2,1),{w:460,o:d})}).join('')},
 5(t,e){let a=S('e1').t,z=S('e3').t,q=[W('e2',/اللَّه/),W('e2',/^anges/i),W('e2',/^livres/i),W('e2',/^messagers/i),W('e2',/^jour/i),W('e2',/^destin/i)]
- let ar=['اللَّه','المَلَائِكَة','الكُتُب','الرُّسُل','اليَوْمُ الآخِر','القَدَر'],fr=['Dieu','Ses anges','Ses livres','Ses messagers','Le Jour dernier','Le destin'],X=540,Y=830,R=330
- return T('La foi',540,330,104,{a:'middle',o:E(t,a-.1)*(1-E(t,z+.3,.6))})+AR('الإِيمَان',540,335,150,E(t,z+.6,1.3),{a:'middle',w:460,f:O})+T('Ce que l’on croit',540,430,50,{a:'middle',f:O,m:'font-style="italic"',o:E(t,W('e3',/^ce/i))})
+ let ar=['اللَّه','المَلَائِكَة','الكُتُب','الرُّسُل','اليَوْمُ الآخِر','القَدَر'],fr=['Dieu','Ses anges','Ses livres','Ses messagers','Le Jour dernier','Le destin'],X=540,Y=885,R=315
+ return T('La foi',540,330,104,{a:'middle',o:E(t,a-.1)*(1-E(t,z+.3,.6))})+AR('الإِيمَان',540,318,104,E(t,z+.6,1.3),{a:'middle',w:460,f:O})+T('Ce que l’on croit',540,412,46,{a:'middle',f:O,m:'font-style="italic"',o:E(t,W('e3',/^ce/i))})
  +CE(X,Y,R,E(t,a+.3,2.4),0,.45)+`<circle cx="${X}" cy="${Y}" r="300" fill="url(#halo)" opacity="${E(t,z,1.2)}"/>`
- +q.map((s,i)=>{let g=-Math.PI/2+i*Math.PI/3,x=X+R*Math.cos(g),y=Y+R*Math.sin(g),k=E(t,s-.25),n=q[i+1]||z,d=L(1,.6,E(t,n-.1,.5)*(1-E(t,z,.8)));return LI(X,Y,L(X,x,.62),L(Y,y,.62),k,.35,1.5)+`<circle cx="${x}" cy="${y}" r="118" fill="#0d1b1a"/>`+CE(x,y,112,k,.07,.8*d)+AR(ar[i],x,y+14,i==4?54:68,E(t,s-.2,.9),{a:'middle',w:220,o:d})+T(fr[i],x,y+64,31,{c:'h',a:'middle',o:k*d*.9})}).join('')+`<circle cx="${X}" cy="${Y}" r="7" fill="${O}" opacity="${E(t,a+.3)}"/>`},
+ +q.map((s,i)=>{let g=-Math.PI/2+i*Math.PI/3,x=X+R*Math.cos(g),y=Y+R*Math.sin(g),k=E(t,s-.25),n=q[i+1]||z,d=L(1,.6,E(t,n-.1,.5)*(1-E(t,z,.8)));return LI(X,Y,L(X,x,.62),L(Y,y,.62),k,.35,1.5)+`<circle cx="${x}" cy="${y}" r="${118*k}" fill="#0d1b1a"/>`+CE(x,y,112,k,.07,.8*d)+AR(ar[i],x,y+14,i==4?54:68,E(t,s-.2,.9),{a:'middle',w:220,o:d})+T(fr[i],x,y+60,28,{c:'h',a:'middle',o:k*d*.9})}).join('')+`<circle cx="${X}" cy="${Y}" r="7" fill="${O}" opacity="${E(t,a+.3)}"/>`},
 6(t,e){let a=S('f1').t,b=S('f2').t,z=S('f3').t,c=W('f2',/^comme/i),d=W('f2',/^car/i),l=W('f2',/^lui/i),h=E(t,z-.2,.8)
- return T('L’excellence',90,370,104,{o:E(t,a-.1)})+AR('الإِحْسَان',990,385,150,E(t,z+.6,1.3),{w:460,f:O})+T('La présence du cœur',90,450,50,{f:O,m:'font-style="italic"',o:E(t,W('f3',/^présence/i)-.2)})+LI(90,510,990,510,E(t,a+.3),.3,1.5)
+ return T('L’excellence',90,370,104,{o:E(t,a-.1)})+AR('الإِحْسَان',990,380,122,E(t,z+.6,1.3),{w:460,f:O})+T('La présence du cœur',90,450,50,{f:O,m:'font-style="italic"',o:E(t,W('f3',/^présence/i)-.2)})+LI(90,510,990,510,E(t,a+.3),.3,1.5)
  +AR('أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ',990,660,106,E(t,b-.1,2.4))+AR('فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ',990,830,106,E(t,d-.1,2.2))
  +LI(92,930,92,1240,E(t,b,1),.9,4)
  +T('« Que tu adores <tspan class="ar">اللَّه</tspan>',135,975,64,{o:E(t,b-.1)})+T('comme si tu Le voyais ;',135,1060,64,{o:E(t,c-.1)})+T('car si tu ne Le vois pas,',135,1145,64,{o:E(t,d-.1)})+T('Lui te voit. »',135,1230,64,{f:O,o:E(t,l-.1)})},
 7(t,e){let a=S('g1').t,q=[W('g1',/^voit/i),W('g1',/^croit/i),W('g1',/^seul/i)],k=q.map(s=>E(t,s-.5,1.4)),C=[[770,430],[890,310],[1010,190]]
  return T('De l’extérieur vers le cœur',540,285,68,{a:'middle',o:E(t,a)})+C.map(([y,r],i)=>CE(540,y,r,k[i],[.02,.05,.16][i])).join('')
- +[['الإِسْلَام','Les actes',445],['الإِيمَان','La foi',690],['الإِحْسَان','Le cœur',995]].map(([s,f,y],i)=>AR(s,540,y,[86,84,96][i],E(t,q[i]-.2,1.1),{a:'middle',w:360,f:i==2?O:B})+T(f,540,y+(i==2?84:68),42,{c:'h',a:'middle',o:k[i]*.9})).join('')},
+ +[['الإِسْلَام','Les actes',445],['الإِيمَان','La foi',690],['الإِحْسَان','Le cœur',995]].map(([s,f,y],i)=>AR(s,540,y,[86,84,96][i],E(t,q[i]-.2,1.1),{a:'middle',w:360,f:i==2?O:B})+T(f,540,y+(i==2?90:80),40,{c:'h',a:'middle',o:k[i]*.9})).join('')},
 8(t,e){let a=S('h1').t,b=S('h2').t,g=W('h2',/جِبْرِيل/),v=W('h2',/^venu/i),r=E(t,g-.5,1.4)
  return T('Qui était cet homme ?',540,330,92,{a:'middle',o:E(t,a-.1)*(1-r)})
- +`<g opacity="${1-.75*r}">${colonnade(1290,(t-a+.6)/1.8,1-E(t,b-.2,1.6)+r)}</g>`+`<circle cx="540" cy="560" r="520" fill="url(#halo)" opacity="${r}"/>`
- +AR('جِبْرِيل',540,600,270,E(t,g-.15,1.5),{a:'middle',w:700})+T('L’ange de la révélation',540,770,58,{a:'middle',f:O,o:E(t,g+.7)})
- +(r?`<g opacity="${E(t,v)}"><rect x="90" y="905" width="900" height="260" fill="#0d1b1a" opacity=".85"/></g>`:'')+AR('أَتَاكُمْ يُعَلِّمُكُمْ دِينَكُمْ',540,1010,100,E(t,v-.1,1.5),{a:'middle',w:860})+T('« venu vous enseigner votre religion »',540,1115,52,{a:'middle',o:E(t,v+.5),m:'font-style="italic"'})},
+ +`<g opacity="${1-r}">${colonnade(1290,(t-a+.6)/1.8,1-E(t,b-.2,1.6)+r)}</g>`+`<circle cx="540" cy="560" r="520" fill="url(#halo)" opacity="${r}"/>`
+ +AR('جِبْرِيل',540,600,270,E(t,g-.15,1.5),{a:'middle',w:700})+T('L’ange de la révélation',540,800,58,{a:'middle',f:O,o:E(t,g+.7)})
+ +AR('أَتَاكُمْ يُعَلِّمُكُمْ دِينَكُمْ',540,1010,100,E(t,v-.1,1.5),{a:'middle',w:860})+T('« venu vous enseigner votre religion »',540,1115,52,{a:'middle',o:E(t,v+.5),m:'font-style="italic"'})},
 9(t,e){let ids=['i1','i2','i3'],a=S('i0').t
  return T('Trois mots à retenir',90,330,78,{o:E(t,a-.1)})+[['الإِسْلَام','les actes'],['الإِيمَان','la foi'],['الإِحْسَان','l’excellence']].map(([s,f],i)=>{let c=S(ids[i]),y=560+i*280,f1=c.t+c.dur,on=E(t,c.t-.3,.5)*(1-E(t,f1+c.sil-.2,.5));return LI(90,y-160,990,y-160,E(t,a+i*.15),.25,1.5)+AR(s,990,y,150,E(t,c.t-.2,.9),{w:520,o:L(.55,1,on)})+T(f,90,y-20,58,{o:E(t,c.t)*L(.55,1,on)})+(t>f1?T('à vous',90,y+48,38,{c:'h',f:O,o:on})+LI(990,y+75,L(990,90,cl((t-f1)/c.sil)),y+75,1,.9*on,3):'')}).join('')},
 10(t,e){let a=S('j1').t
@@ -81,7 +81,7 @@ function render(t){uid=0;let i=SCN.findLastIndex(s=>t>=s.t);if(i<0)i=0;let n=SCN
  +T('LEÇON 5',90,150,36,{c:'h',f:O,m:'font-weight="600" letter-spacing="3"'})+T(SEC[n.n],990,150,38,{c:'h',a:'end',o:.75*E(t,n.t,.6)*out})
  +`<line x1="90" y1="185" x2="990" y2="185" stroke="${O}" stroke-width="1.5" opacity=".28"/>`+LI(90,185,990,185,cl(t/FIN),1,3)
  +`<g opacity="${out}" transform="translate(540 760) scale(${z}) translate(-540 -760)">${SC[n.n](t,nx)}</g>`
- +(src?T(SRC,540,1375,32,{c:'h',a:'middle',f:O,o:.8*(n.n==3?E(t,n.t,.8):1)*(n.n==8?out:1)}):'')
+ +(src?T(SRC,540,1375,32,{c:'h',a:'middle',f:O,o:.8*(n.n==3?E(t,n.t,.8):1)*(n.n==8?out*E(t,S('h2').t,1):1)}):'')
  svg.innerHTML=o
  let c=CAPS.find(c=>t>=c.t-.05&&t<c.f),q=t>=S('f2').t-.1&&t<S('f3').t-.1||n.n==9&&t>S('i1').t-.1
  cap.innerHTML=c&&!q?'<div>'+c.m.map(m=>m.a?`<span class="a">${m.s}</span>`:m.s).join(' ')+'</div>':''}

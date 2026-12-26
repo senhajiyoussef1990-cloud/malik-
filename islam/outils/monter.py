@@ -23,11 +23,17 @@ def calage(voix):
                 if x and y and (x in y or y in x): dernier, j = s["mots"][k]["t"], k + 1; break
             if nu(brut) or not jetons: jetons.append(dict(s=brut, t=round(t + dernier, 3), a=bool(AR.search(brut))))
             else: jetons[-1]["s"] += " " + brut
-        groupes = [[]]
+        phrases = [[]]
         for m in jetons:
-            g = groupes[-1]
-            if g and (sum(len(x["s"]) + 1 for x in g) + len(m["s"]) > 56 or g[-1]["s"][-1] in ".!?…:"): groupes.append(g := [])
-            g.append(m)
+            if phrases[-1] and phrases[-1][-1]["s"][-1] in ".!?…:": phrases.append([])
+            phrases[-1].append(m)
+        groupes = []                                   # sous-titres : phrases coupées en parts égales
+        for ph in phrases:
+            long = sum(len(x["s"]) + 1 for x in ph); parts = -(-long // 62); vu = 0; bloc = -1
+            for m in ph:
+                k = min(parts - 1, int(vu * parts / long)); vu += len(m["s"]) + 1
+                if k != bloc: groupes.append([]); bloc = k
+                groupes[-1].append(m)
         fin = t + s["duree"] + min(.35, s["silence"])
         for g, h in zip(groupes, groupes[1:] + [None]): caps.append(dict(t=g[0]["t"], f=h[0]["t"] if h else round(fin, 3), m=g))
         t += s["duree"] + s["silence"]
