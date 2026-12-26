@@ -8,7 +8,7 @@ dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="
  ("السَّلَامُ عَلَيْكُم. Bienvenue dans la troisième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 3", x="La parole de Dieu<br>et ses envoyés", s="Lecture guidée de la رِسَالَة, suite du chapitre 1")], d=[
  ("Nous continuons le premier chapitre de notre livre, celui de la foi.", .5),
- ("À la fin de cette leçon, tu comprendras la shahada tout entière, et tu apprendras à la dire en arabe.", .9)]),
+ ("À la fin de cette leçon, tu comprendras الشَّهَادَة tout entière, et tu apprendras à la dire en arabe.", .9)]),
 
 dict(p=1, h="Rappel de la leçon 2", e=[
  dict(t="qu", q=1, r=2, x="Que veut dire لَا إِلَٰهَ إِلَّا اللَّهُ ?", y="Il n'y a d'autre divinité que Dieu"),
@@ -97,7 +97,7 @@ dict(p=5, h="Serviteur et envoyé", e=[
  dict(t="lig", q=1, a="عَبْدُهُ", f="Son serviteur", s="Il adore Dieu : on ne l'adore pas"),
  dict(t="lig", q=2, a="وَرَسُولُهُ", f="et Son envoyé", s="Il transmet le message de Dieu")],
  s="رِسَالَة, chapitre 10, p. 35. "+B, d=[
- ("Cinquième partie : la shahada. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.", .5),
+ ("Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.", .5),
  ("عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas.", .6),
  ("وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu.", .6),
  ("Le livre la traduit ainsi : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »", .9)]),
@@ -140,7 +140,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="suite", q=3, n="Leçon 4", x="Suite du chapitre 1 : le Jour Dernier")],
  s=C1 % "17-19", d=[
  ("Pour la prochaine fois, voici ton travail.", .4),
- ("Répète la shahada, moitié par moitié, puis en entier.", .5),
+ ("Répète الشَّهَادَة, moitié par moitié, puis en entier.", .5),
  ("Et retiens le mot رَسُول.", .6),
  ("Dans la leçon quatre, nous parlerons du Jour Dernier.", .6),
  ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),

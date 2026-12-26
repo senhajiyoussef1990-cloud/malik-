@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُم. Bienvenue dans la troisième leçon.
 
-Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin de cette leçon, tu comprendras la shahada tout entière, et tu apprendras à la dire en arabe.
+Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin de cette leçon, tu comprendras الشَّهَادَة tout entière, et tu apprendras à la dire en arabe.
 
 
 ### 1. Rappel
@@ -85,7 +85,7 @@ Quelle est sa mission ? Le livre reprend ici les mots du Coran. Dieu l'a envoyé
 
 **Serviteur et envoyé**
 
-Cinquième partie : la shahada. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre la traduit ainsi : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »
+Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre la traduit ainsi : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »
 
 *Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 
@@ -121,7 +121,7 @@ Terminons par trois questions. Première question. Le Coran est-il la parole d'u
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète la shahada, moitié par moitié, puis en entier. Et retiens le mot رَسُول. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète الشَّهَادَة, moitié par moitié, puis en entier. Et retiens le mot رَسُول. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 17-19. Trad. L. Bercher, revue par M. Zawi*
 
