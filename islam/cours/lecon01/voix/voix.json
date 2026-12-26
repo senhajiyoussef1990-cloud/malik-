@@ -37,7 +37,7 @@
    }
   ],
   "duree": 3.215,
-  "entendu": "Assalamu alaikum Bienvenue sur la chaîne"
+  "entendu": "Assalamu alaikum, bienvenue sur la chaîne."
  },
  {
   "id": "t01p0",
@@ -107,7 +107,7 @@
    }
   ],
   "duree": 1.762,
-  "entendu": "Si tu viens de te convertir"
+  "entendu": "si tu viens de te convertir."
  },
  {
   "id": "t01p2",
@@ -272,7 +272,7 @@
    }
   ],
   "duree": 7.127,
-  "entendu": "Ici, on apprend l'islam depuis le début pas à pas. L'islam s'unit, selon l'école Malikite."
+  "entendu": "Ici, on apprend l'islam depuis le début, pas à pas. L'islam s'unit, selon l'école Malikite."
  },
  {
   "id": "t01p4",
@@ -376,7 +376,7 @@
     "d": 0.665
    }
   ],
-  "duree": 5.256,
+  "duree": 5.258,
   "entendu": "À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique."
  },
  {
@@ -432,32 +432,32 @@
    },
    {
     "mot": "Et",
-    "t": 4.258,
+    "t": 4.267,
     "d": 0.146
    },
    {
     "mot": "nous",
-    "t": 4.32,
+    "t": 4.329,
     "d": 0.133
    },
    {
     "mot": "apprenons",
-    "t": 4.466,
+    "t": 4.475,
     "d": 0.492
    },
    {
     "mot": "à",
-    "t": 4.971,
+    "t": 4.981,
     "d": 0.08
    },
    {
     "mot": "saluer",
-    "t": 5.064,
+    "t": 5.074,
     "d": 0.519
    }
   ],
-  "duree": 5.884,
-  "entendu": "Dans cette première leçon, nous découvrons notre livre. Arraissez-le. Et nous apprenons à saluer."
+  "duree": 5.893,
+  "entendu": "Dans cette première leçon, nous découvrons notre livre à Résel et nous apprenons à saluer."
  },
  {
   "id": "t03p0",
@@ -522,7 +522,7 @@
    }
   ],
   "duree": 5.884,
-  "entendu": "Première partie, Le Livre. Son auteur s'appelle Ibn Abi Zaidina Qairawani."
+  "entendu": "première partie le livre. Son auteur s'appelle Ibn Abi Zaidin Al Qayrawani."
  },
  {
   "id": "t03p1",
@@ -607,7 +607,7 @@
    }
   ],
   "duree": 4.717,
-  "entendu": "Il est mort en l'an 386 de Légir, c'est-à-dire en 996."
+  "entendu": "Il est mort en l'an 396 de Légir, c'est-à-dire en 996."
  },
  {
   "id": "t03p2",
@@ -697,7 +697,7 @@
    }
   ],
   "duree": 5.993,
-  "entendu": "il vivait à Al Qayrawan. Une ville qui, à cette époque, brillait dans tout le monde islamique."
+  "entendu": "Il vivait à Al Qayrawan, une ville qui, à cette époque, brillait dans tout le monde islamique."
  },
  {
   "id": "t03p3",
@@ -742,7 +742,7 @@
    },
    {
     "mot": "le",
-    "t": 2.852,
+    "t": 2.851,
     "d": 0.213
    },
    {
@@ -767,32 +767,32 @@
    },
    {
     "mot": "auteur",
-    "t": 4.987,
+    "t": 4.99,
     "d": 0.439
    },
    {
     "mot": "d'un",
-    "t": 5.345,
+    "t": 5.348,
     "d": 0.146
    },
    {
     "mot": "livre",
-    "t": 5.505,
+    "t": 5.508,
     "d": 0.332
    },
    {
     "mot": "célèbre",
-    "t": 5.85,
+    "t": 5.853,
     "d": 0.545
    },
    {
     "mot": "المُوَطَّأ",
-    "t": 6.722,
+    "t": 6.724,
     "d": 0.984
    }
   ],
-  "duree": 7.506,
-  "entendu": "Il suit l'école de Mali Kobounu Anas, le grand savant de Al Madina, auteur d'un livre célèbre Al Muata"
+  "duree": 7.509,
+  "entendu": "Il suit les cols de Mali Kobounu Anas, le grand savant de Al-Madina, auteur d'un livre célèbre, Al-Muattah."
  },
  {
   "id": "t04p0",
@@ -1056,7 +1056,7 @@
     "d": 0.279
    }
   ],
-  "duree": 5.6,
+  "duree": 5.601,
   "entendu": "à la fin de son livre, l'auteur dit lui-même à qui il s'adresse."
  },
  {
@@ -1312,8 +1312,8 @@
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran.",
-  "silence": 0.7,
+  "texte": "Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.",
+  "silence": 0.9,
   "mots": [
    {
     "mot": "Voici",
@@ -1351,39 +1351,49 @@
     "d": 0.957
    },
    {
-    "mot": "Regarde",
+    "mot": "Écoute",
     "t": 3.342,
-    "d": 0.479
+    "d": 0.505
+   },
+   {
+    "mot": "en",
+    "t": 4.113,
+    "d": 0.067
+   },
+   {
+    "mot": "suivant",
+    "t": 4.193,
+    "d": 0.372
    },
    {
     "mot": "le",
-    "t": 3.834,
-    "d": 0.106
+    "t": 4.579,
+    "d": 0.12
    },
    {
-    "mot": "verset",
-    "t": 3.954,
-    "d": 0.399
+    "mot": "texte",
+    "t": 4.712,
+    "d": 0.386
    },
    {
     "mot": "à",
-    "t": 4.366,
-    "d": 0.053
+    "t": 5.111,
+    "d": 0.027
    },
    {
     "mot": "l'écran",
-    "t": 4.432,
-    "d": 0.452
+    "t": 5.15,
+    "d": 0.439
    }
   ],
-  "duree": 5.201,
-  "entendu": "Voici le début de la saura de 96. Regarde le verset à l'écran."
+  "duree": 5.907,
+  "entendu": "Voici le début de la saura de 96. Écoute, en suivant le texte à l'écran."
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "En voici le sens : « Lis, au nom de ton Seigneur qui a créé. »",
-  "silence": 0.7,
+  "texte": "En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
+  "silence": 1.0,
   "mots": [
    {
     "mot": "En",
@@ -1392,180 +1402,210 @@
    },
    {
     "mot": "voici",
-    "t": 0.102,
-    "d": 0.346
+    "t": 0.101,
+    "d": 0.359
    },
    {
     "mot": "le",
-    "t": 0.461,
+    "t": 0.474,
     "d": 0.133
    },
    {
     "mot": "sens",
-    "t": 0.607,
-    "d": 0.479
+    "t": 0.62,
+    "d": 0.465
    },
    {
     "mot": "Lis",
-    "t": 1.352,
-    "d": 0.226
+    "t": 1.351,
+    "d": 0.239
    },
    {
     "mot": "au",
-    "t": 1.897,
+    "t": 1.91,
     "d": 0.053
    },
    {
     "mot": "nom",
-    "t": 1.964,
+    "t": 1.976,
     "d": 0.146
    },
    {
     "mot": "de",
-    "t": 2.123,
-    "d": 0.12
+    "t": 2.136,
+    "d": 0.106
    },
    {
     "mot": "ton",
     "t": 2.256,
-    "d": 0.173
+    "d": 0.16
    },
    {
     "mot": "Seigneur",
-    "t": 2.443,
-    "d": 0.452
+    "t": 2.429,
+    "d": 0.412
    },
    {
     "mot": "qui",
-    "t": 2.908,
-    "d": 0.199
+    "t": 2.854,
+    "d": 0.186
    },
    {
     "mot": "a",
-    "t": 3.121,
+    "t": 3.054,
     "d": 0.053
    },
    {
     "mot": "créé",
-    "t": 3.187,
-    "d": 0.479
-   }
-  ],
-  "duree": 3.939,
-  "entendu": "En voici le sens, lit, au nom de ton Seigneur qui a créé."
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Et voici le cinquième verset.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.12
+    "t": 3.12,
+    "d": 0.439
    },
    {
-    "mot": "voici",
-    "t": 0.052,
-    "d": 0.372
-   },
-   {
-    "mot": "le",
-    "t": 0.437,
-    "d": 0.12
-   },
-   {
-    "mot": "cinquième",
-    "t": 0.57,
-    "d": 0.386
-   },
-   {
-    "mot": "verset",
-    "t": 0.969,
-    "d": 0.505
-   }
-  ],
-  "duree": 1.783,
-  "entendu": "Et voici le cinquième verset."
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.199
-   },
-   {
-    "mot": "dit",
-    "t": 0.106,
-    "d": 0.146
-   },
-   {
-    "mot": "que",
-    "t": 0.266,
-    "d": 0.293
-   },
-   {
-    "mot": "اللَّه",
-    "t": 0.658,
-    "d": 0.558
+    "mot": "qui",
+    "t": 3.891,
+    "d": 0.186
    },
    {
     "mot": "a",
-    "t": 1.213,
-    "d": 0.146
-   },
-   {
-    "mot": "enseigné",
-    "t": 1.272,
-    "d": 0.465
-   },
-   {
-    "mot": "à",
-    "t": 1.751,
+    "t": 4.091,
     "d": 0.067
    },
    {
+    "mot": "créé",
+    "t": 4.171,
+    "d": 0.266
+   },
+   {
     "mot": "l'homme",
-    "t": 1.831,
-    "d": 0.199
+    "t": 4.45,
+    "d": 0.186
    },
    {
-    "mot": "ce",
-    "t": 2.043,
-    "d": 0.12
-   },
-   {
-    "mot": "qu'il",
-    "t": 2.176,
+    "mot": "d'une",
+    "t": 4.649,
     "d": 0.173
    },
    {
+    "mot": "adhérence",
+    "t": 4.835,
+    "d": 0.718
+   },
+   {
+    "mot": "Lis",
+    "t": 6.474,
+    "d": 0.372
+   },
+   {
+    "mot": "Ton",
+    "t": 7.764,
+    "d": 0.186
+   },
+   {
+    "mot": "Seigneur",
+    "t": 7.964,
+    "d": 0.399
+   },
+   {
+    "mot": "est",
+    "t": 8.376,
+    "d": 0.04
+   },
+   {
+    "mot": "le",
+    "t": 8.429,
+    "d": 0.106
+   },
+   {
+    "mot": "Très",
+    "t": 8.549,
+    "d": 0.199
+   },
+   {
+    "mot": "Noble",
+    "t": 8.761,
+    "d": 0.426
+   },
+   {
+    "mot": "qui",
+    "t": 9.493,
+    "d": 0.199
+   },
+   {
+    "mot": "a",
+    "t": 9.706,
+    "d": 0.053
+   },
+   {
+    "mot": "enseigné",
+    "t": 9.772,
+    "d": 0.452
+   },
+   {
+    "mot": "par",
+    "t": 10.238,
+    "d": 0.16
+   },
+   {
+    "mot": "la",
+    "t": 10.41,
+    "d": 0.093
+   },
+   {
+    "mot": "plume",
+    "t": 10.517,
+    "d": 0.332
+   },
+   {
+    "mot": "a",
+    "t": 11.049,
+    "d": 0.04
+   },
+   {
+    "mot": "enseigné",
+    "t": 11.102,
+    "d": 0.452
+   },
+   {
+    "mot": "à",
+    "t": 11.567,
+    "d": 0.053
+   },
+   {
+    "mot": "l'homme",
+    "t": 11.634,
+    "d": 0.186
+   },
+   {
+    "mot": "ce",
+    "t": 11.833,
+    "d": 0.133
+   },
+   {
+    "mot": "qu'il",
+    "t": 11.98,
+    "d": 0.186
+   },
+   {
     "mot": "ne",
-    "t": 2.362,
-    "d": 0.12
+    "t": 12.179,
+    "d": 0.106
    },
    {
     "mot": "savait",
-    "t": 2.495,
-    "d": 0.239
+    "t": 12.299,
+    "d": 0.266
    },
    {
-    "mot": "pas",
-    "t": 2.748,
-    "d": 0.266
+    "mot": "pas.",
+    "t": 12.578,
+    "d": 0.279
    }
   ],
-  "duree": 3.348,
-  "entendu": "Il dit que Allah a enseigné à l'homme ce qu'il ne savait pas."
+  "duree": 13.183,
+  "entendu": "En voici le sens, lie, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lie. Ton Seigneur est le très noble, qui a enseigné par la plume, a enseigné à l'homme ce qui ne savait pas."
  },
  {
-  "id": "t05p5",
+  "id": "t05p3",
   "scene": 5,
   "texte": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.",
   "silence": 0.9,
@@ -1643,61 +1683,61 @@
    {
     "mot": "اللَّه",
     "t": 5.686,
-    "d": 0.558
+    "d": 0.56
    },
    {
     "mot": "qui",
-    "t": 6.45,
+    "t": 6.527,
     "d": 0.239
    },
    {
     "mot": "a",
-    "t": 6.62,
+    "t": 6.696,
     "d": 0.053
    },
    {
     "mot": "appris",
-    "t": 6.686,
+    "t": 6.763,
     "d": 0.319
    },
    {
     "mot": "à",
-    "t": 7.019,
+    "t": 7.095,
     "d": 0.053
    },
    {
     "mot": "l'homme",
-    "t": 7.085,
+    "t": 7.162,
     "d": 0.213
    },
    {
     "mot": "ce",
-    "t": 7.311,
+    "t": 7.388,
     "d": 0.133
    },
    {
     "mot": "qu'il",
-    "t": 7.458,
+    "t": 7.534,
     "d": 0.173
    },
    {
     "mot": "ne",
-    "t": 7.644,
+    "t": 7.72,
     "d": 0.106
    },
    {
     "mot": "savait",
-    "t": 7.764,
+    "t": 7.84,
     "d": 0.253
    },
    {
     "mot": "pas",
-    "t": 8.03,
+    "t": 8.106,
     "d": 0.279
    }
   ],
-  "duree": 8.636,
-  "entendu": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur Lou, à l'air, qui a appris à l'homme ce qu'il ne savait pas."
+  "duree": 8.712,
+  "entendu": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur Lou, qui a appris à l'homme ce qu'il ne savait pas."
  },
  {
   "id": "t06p0",
@@ -2027,7 +2067,7 @@
    }
   ],
   "duree": 4.07,
-  "entendu": "de quelle science parle-t-il ? Il le précise juste avant."
+  "entendu": "De quelle science parle-t-il ? Il le précise juste avant."
  },
  {
   "id": "t07p1",
@@ -2407,7 +2447,7 @@
    }
   ],
   "duree": 4.92,
-  "entendu": "apprendrait-il obligatoire ? L'auteur répond au chapitre 40."
+  "entendu": "Apprendraient-ils obligatoires ? L'auteur répond au chapitre 40."
  },
  {
   "id": "t08p1",
@@ -2892,7 +2932,7 @@
    }
   ],
   "duree": 2.467,
-  "entendu": "Écoute, puis répète. Allemond."
+  "entendu": "Écoute, puis répète, ailmoun."
  },
  {
   "id": "t09p2",
@@ -3422,7 +3462,7 @@
    }
   ],
   "duree": 2.93,
-  "entendu": "وعلم أن خير القلوب أعاها للخير"
+  "entendu": "وعلم أن خير القلوب أوعاها للخير"
  },
  {
   "id": "t11p2",
@@ -3517,7 +3557,7 @@
    }
   ],
   "duree": 4.786,
-  "entendu": "Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu."
+  "entendu": "Sache que l'Esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu."
  },
  {
   "id": "t11p3",
@@ -3572,72 +3612,72 @@
    },
    {
     "mot": "les",
-    "t": 3.466,
+    "t": 3.464,
     "d": 0.213
    },
    {
     "mot": "cœurs",
-    "t": 3.593,
+    "t": 3.59,
     "d": 0.492
    },
    {
     "mot": "Le",
-    "t": 5.005,
+    "t": 5.003,
     "d": 0.173
    },
    {
     "mot": "meilleur",
-    "t": 5.192,
+    "t": 5.189,
     "d": 0.332
    },
    {
     "mot": "cœur",
-    "t": 5.537,
+    "t": 5.535,
     "d": 0.213
    },
    {
     "mot": "est",
-    "t": 5.763,
+    "t": 5.761,
     "d": 0.067
    },
    {
     "mot": "celui",
-    "t": 5.843,
+    "t": 5.841,
     "d": 0.293
    },
    {
     "mot": "qui",
-    "t": 6.149,
+    "t": 6.147,
     "d": 0.16
    },
    {
     "mot": "contient",
-    "t": 6.322,
+    "t": 6.32,
     "d": 0.346
    },
    {
     "mot": "le",
-    "t": 6.681,
+    "t": 6.679,
     "d": 0.106
    },
    {
     "mot": "plus",
-    "t": 6.801,
+    "t": 6.798,
     "d": 0.253
    },
    {
     "mot": "de",
-    "t": 7.067,
+    "t": 7.064,
     "d": 0.133
    },
    {
     "mot": "bien",
-    "t": 7.213,
+    "t": 7.21,
     "d": 0.319
    }
   ],
-  "duree": 7.838,
-  "entendu": "Dans le texte arabe, le mot employé Al-Quloub, les cœurs. Le meilleur cœur est celui qui contient le plus de biens."
+  "duree": 7.836,
+  "entendu": "Dans le texte arabe, le mot employé, Al-Quloub, les cœurs. Le meilleur cœur est celui qui contient le plus de bien."
  },
  {
   "id": "t11p4",
@@ -4117,7 +4157,7 @@
    }
   ],
   "duree": 5.483,
-  "entendu": "et plus loin, l'avis de tous les jours, les biens séances, la nourriture et le salut."
+  "entendu": "et plus loin, la vie de tous les jours, les biens séances, la nourriture et le salut."
  },
  {
   "id": "t12p6",
@@ -4251,7 +4291,7 @@
     "d": 0.692
    }
   ],
-  "duree": 6.012,
+  "duree": 6.009,
   "entendu": "Quatrième partie, la pratique. Nous apprenons le salut au chapitre 43."
  },
  {
@@ -4457,7 +4497,7 @@
    }
   ],
   "duree": 6.922,
-  "entendu": "Retiens bien ces deux règles. Saluté le premier et recommandé. Répondre est obligatoire."
+  "entendu": "Retiens bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire."
  },
  {
   "id": "t14p0",
@@ -4572,7 +4612,7 @@
    }
   ],
   "duree": 3.784,
-  "entendu": "A toi. Repet. As-salamu alaikum."
+  "entendu": "à toi. Répète. As-salamu alaikum."
  },
  {
   "id": "t14p2",
@@ -4597,16 +4637,16 @@
    },
    {
     "mot": "السَّلَامُ",
-    "t": 1.105,
+    "t": 1.107,
     "d": 0.638
    },
    {
     "mot": "عَلَيْكُم",
-    "t": 1.667,
+    "t": 1.668,
     "d": 0.705
    }
   ],
-  "duree": 2.481,
+  "duree": 2.483,
   "entendu": "Encore une fois, al-salamu alaikum."
  },
  {
@@ -4667,7 +4707,7 @@
    }
   ],
   "duree": 3.938,
-  "entendu": "et l'aurait pour. Oua alaykoumussalam Et sur vous le salut."
+  "entendu": "et l'aurait pour. Walaikumussalam. Et sur vous le salut."
  },
  {
   "id": "t15p1",
@@ -4977,7 +5017,7 @@
    }
   ],
   "duree": 5.878,
-  "entendu": "à toi. Repet l'Ottawa. Walaikumussalam wa rahmatullahi wa barakatuh."
+  "entendu": "à toi. Répète l'automne. Walaikumussalam wa rahmatullahi wa barakatuh."
  },
  {
   "id": "t17p0",
@@ -5391,7 +5431,7 @@
     "d": 0.971
    }
   ],
-  "duree": 2.038,
+  "duree": 2.042,
   "entendu": "La réponse RSL"
  },
  {
@@ -5897,11 +5937,11 @@
    },
    {
     "mot": "عَلَيْكُم",
-    "t": 2.282,
+    "t": 2.281,
     "d": 0.705
    }
   ],
   "duree": 3.096,
-  "entendu": "Merci pour ton attention. Assalamu alaikum."
+  "entendu": "Merci pour ton attention. As-salamu alaikum."
  }
 ]
