@@ -72,7 +72,7 @@ if __name__ == "__main__":
     T, TOT = prepare(); J = []
     if P0 == 1: open(SOR.replace(".mp4", ".srt"), "w").write(HB.SousTitres([(p["t"] + S[0][1], [[m, x - S[0][1], y - S[0][1]] for m, x, y in S]) for p in T for _, S in p["S"]]).srt())
     for p in T:
-        while sum(j.poll() is None for j in J) >= 3: time.sleep(.3)
+        while sum(j.poll() is None for j in J) >= int(os.environ.get("PAR", 3)): time.sleep(.3)
         pk, mp, im = f"{TMP}/p{p['n']:02d}.pkl", f"{TMP}/p{p['n']:02d}.mp4", {k: v for k, v in p.items() if k != "t"}
         if os.path.exists(mp) and os.path.exists(pk) and {k: v for k, v in pickle.load(open(pk, "rb")).items() if k != "t"} == im and os.path.getmtime(mp) > max(os.path.getmtime(f) for f in (clip(p["n"]), "tv_grok.py", "habille_grok.py", "fluide.py", *([clip(TELE)] if p["entree"] or p["sortie"] else []))): continue      # image inchangée
         pickle.dump(p, open(pk, "wb")); J.append(subprocess.Popen([sys.executable, "assemble_clips.py", *ARGN[:4], f"{TMP}/p{p['n']:02d}.pkl"]))

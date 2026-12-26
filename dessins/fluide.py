@@ -1,16 +1,22 @@
 """Lecture fluide d'un plan animé : position continue dans le plan (jamais d'arrêt sec ni d'aller-retour nerveux) et images intermédiaires calculées entre deux dessins voisins. Utilisé par double.py et narre.py."""
 import cv2, subprocess, numpy as np
-FS = 60                                                                          # images par seconde du résultat
+FS = 60; SEUIL = 260                                                                          # images par seconde du résultat
 def images(P):
     c = cv2.VideoCapture(P); V = []
     while True:
         o, a = c.read()
         if not o: return V
         V.append(a)
+def dessins(V):
+    """numéros des vrais dessins : Grok montre souvent le même dessin deux ou trois images de suite, ces répétitions sont sautées"""
+    p = [cv2.resize(a, None, fx=.35, fy=.35, interpolation=cv2.INTER_AREA).astype(np.int16) for a in V]; D = np.array([0.] + [np.abs(p[i] - p[i - 1]).mean() for i in range(1, len(V))]); K = [0]
+    for i in range(1, len(V)):
+        if D[i] >= .34 * D[max(1, i - 2):i + 3].max() or i == len(V) - 1: K.append(i)
+    return np.array(K)
 class Plan:
     """V : images du plan ; self(x) : l'image à la position x (x = 12,4 : entre la 12e et la 13e)"""
     def __init__(s, V):
-        s.V = V; s.h, s.l = V[0].shape[:2]; s.F = {}; s.D = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); s.D.setFinestScale(1); s.X, s.Y = np.meshgrid(np.arange(s.l, dtype=np.float32), np.arange(s.h, dtype=np.float32))
+        s.K = dessins(V); s.V = V = [V[k] for k in s.K]; s.h, s.l = V[0].shape[:2]; s.F = {}; s.D = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); s.D.setFinestScale(1); s.X, s.Y = np.meshgrid(np.arange(s.l, dtype=np.float32), np.arange(s.h, dtype=np.float32))
     def flot(s, i):
         if i not in s.F:
             if len(s.F) > 6: s.F.pop(next(iter(s.F)))
@@ -19,16 +25,27 @@ class Plan:
             else:
                 m = 24; z = max(0, y.min() - m), min(s.h, y.max() + m), max(0, x.min() - m), min(s.l, x.max() + m); a, b = (np.ascontiguousarray(q[z[0]:z[1], z[2]:z[3]]) for q in (a, b))                                # seule la partie qui bouge est calculée
                 s.F[i] = (z, s.D.calc(a, b, None), s.D.calc(b, a, None)) if min(a.shape) >= 48 else None
+                if s.F[i]: s.F[i] += (s.rapide(i, *s.F[i]),)
         return s.F[i]
+    def deux(s, i, u, z, A, B):
+        (y0, y1, x0, x1) = z; X, Y = s.X[:y1 - y0, :x1 - x0], s.Y[:y1 - y0, :x1 - x0]; G0 = -(1 - u) * u * A + u * u * B; G1 = (1 - u) ** 2 * A - u * (1 - u) * B
+        return (cv2.remap(s.V[k][y0:y1, x0:x1], X + G[..., 0], Y + G[..., 1], cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32) for k, G in ((i, G0), (i + 1, G1)))
+    def rapide(s, i, z, A, B):
+        """endroits où le geste est trop grand pour être deviné (jambe, bras lancé) : on y garde les dessins d'origine"""
+        a, b = s.deux(i, .5, z, A, B); m = cv2.morphologyEx((np.abs(a - b).max(2) > 48).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)); g = cv2.dilate(m, np.ones((19, 19), np.uint8)); n, L, st, _ = cv2.connectedComponentsWithStats(g); r = np.zeros(m.shape, np.uint8)
+        for q in range(1, n):
+            if m[L == q].sum() > SEUIL: r[L == q] = 1
+        return cv2.GaussianBlur(cv2.dilate(r, np.ones((21, 21), np.uint8)).astype(np.float32), (0, 0), 7)[..., None] if r.any() else None
     def __call__(s, x):
-        x = float(np.clip(x, 0, len(s.V) - 1)); i = min(int(x), len(s.V) - 2); u = x - i
+        x = float(np.interp(x, s.K, np.arange(len(s.K)))); i = min(int(x), len(s.V) - 2); u = x - i
         if u < .04: return s.V[i]
         if u > .96: return s.V[i + 1]
         f = s.flot(i)
         if f is None: return s.V[i if u < .5 else i + 1]
-        (y0, y1, x0, x1), A, B = f; X, Y = s.X[:y1 - y0, :x1 - x0], s.Y[:y1 - y0, :x1 - x0]; G0 = -(1 - u) * u * A + u * u * B; G1 = (1 - u) ** 2 * A - u * (1 - u) * B
-        a, b = (cv2.remap(s.V[k][y0:y1, x0:x1], X + G[..., 0], Y + G[..., 1], cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32) for k, G in ((i, G0), (i + 1, G1)))
-        e = cv2.GaussianBlur(np.abs(a - b).max(2), (0, 0), 2); p = np.clip((e - 22) / 30, 0, 1)[..., None]; w = u * (1 - p) + (u > .5) * p; r = s.V[i if u < .5 else i + 1].copy(); r[y0:y1, x0:x1] = np.clip(a * (1 - w) + b * w, 0, 255).round().astype(np.uint8); return r          # là où les deux dessins ne s'accordent pas (bouche qui s'ouvre) : le plus proche, jamais un mélange
+        z, A, B, R = f; y0, y1, x0, x1 = z; a, b = s.deux(i, u, z, A, B)
+        e = cv2.GaussianBlur(np.abs(a - b).max(2), (0, 0), 2); p = np.clip((e - 22) / 30, 0, 1)[..., None]; w = u * (1 - p) + (u > .5) * p; r = s.V[i if u < .5 else i + 1].copy(); c = a * (1 - w) + b * w
+        if R is not None: c = c * (1 - R) + r[y0:y1, x0:x1] * R
+        r[y0:y1, x0:x1] = np.clip(c, 0, 255).round().astype(np.uint8); return r          # là où les deux dessins ne s'accordent pas (bouche qui s'ouvre) : le plus proche, jamais un mélange
 Q = 4; VIT = np.arange(-4, 8); TOUR = 1.2                                                    # quarts d'image ; vitesses par 1/24 s
 def suivre(src, but, permis, cap, force=1.):
     """position (en images) à chaque 1/24 s : la bouche suit la voix, mais la vitesse ne change que peu à peu ; les demi-tours sont rares et amortis"""
