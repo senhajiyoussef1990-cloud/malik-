@@ -136,7 +136,7 @@
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin de cette leçon, tu comprendras la shahada tout entière, et tu apprendras à la dire en arabe.",
+  "texte": "À la fin de cette leçon, tu comprendras الشَّهَادَة tout entière, et tu apprendras à la dire en arabe.",
   "silence": 0.9,
   "mots": [
    {
@@ -146,7 +146,7 @@
    },
    {
     "mot": "la",
-    "t": 0.133,
+    "t": 0.153,
     "d": 0.2
    },
    {
@@ -161,7 +161,7 @@
    },
    {
     "mot": "cette",
-    "t": 0.513,
+    "t": 0.533,
     "d": 0.2
    },
    {
@@ -171,7 +171,7 @@
    },
    {
     "mot": "tu",
-    "t": 1.333,
+    "t": 1.173,
     "d": 0.2
    },
    {
@@ -180,63 +180,58 @@
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.643,
-    "d": 0.2
-   },
-   {
-    "mot": "shahada",
-    "t": 1.893,
+    "mot": "الشَّهَادَة",
+    "t": 2.228,
     "d": 0.2
    },
    {
     "mot": "tout",
-    "t": 2.633,
+    "t": 3.137,
     "d": 0.2
    },
    {
     "mot": "entière,",
-    "t": 2.813,
+    "t": 3.217,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.453,
+    "t": 4.297,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 3.973,
+    "t": 4.457,
     "d": 0.2
    },
    {
     "mot": "apprendras",
-    "t": 4.093,
+    "t": 4.577,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 4.693,
+    "t": 5.077,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.853,
+    "t": 5.177,
     "d": 0.2
    },
    {
     "mot": "dire",
-    "t": 4.933,
+    "t": 5.237,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 5.133,
+    "t": 5.497,
     "d": 0.2
    },
    {
     "mot": "arabe.",
-    "t": 5.333,
+    "t": 5.697,
     "d": 0.2
    }
   ],
@@ -244,11 +239,21 @@
    [
     false,
     0,
-    139986
+    52262
+   ],
+   [
+    true,
+    53462,
+    72637
+   ],
+   [
+    false,
+    73837,
+    151368
    ]
   ],
-  "duree": 5.833,
-  "entendu": "A la fin de cette leçon, tu comprendras l'achat Hada tout entière et tu apprendras à la dire en arabe."
+  "duree": 6.307,
+  "entendu": "À la fin de cette leçon, tu comprendras tout entière et tu apprendras à la dire en arabe."
  },
  {
   "id": "t02p0",
@@ -3888,7 +3893,7 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie : la shahada. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
+  "texte": "Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
   "silence": 0.5,
   "mots": [
    {
@@ -3898,82 +3903,77 @@
    },
    {
     "mot": "partie",
-    "t": 0.478,
+    "t": 0.522,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.438,
-    "d": 0.2
-   },
-   {
-    "mot": "shahada.",
-    "t": 1.478,
+    "mot": "الشَّهَادَة",
+    "t": 1.393,
     "d": 0.2
    },
    {
     "mot": "Tu",
-    "t": 2.438,
+    "t": 2.493,
     "d": 0.2
    },
    {
     "mot": "connais",
-    "t": 2.598,
+    "t": 2.615,
     "d": 0.2
    },
    {
     "mot": "déjà",
-    "t": 2.818,
+    "t": 2.855,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.178,
+    "t": 3.295,
     "d": 0.2
    },
    {
     "mot": "première",
-    "t": 3.298,
+    "t": 3.435,
     "d": 0.2
    },
    {
     "mot": "moitié.",
-    "t": 3.578,
+    "t": 3.695,
     "d": 0.2
    },
    {
     "mot": "La",
-    "t": 4.798,
+    "t": 5.075,
     "d": 0.2
    },
    {
     "mot": "seconde",
-    "t": 4.898,
+    "t": 5.315,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 5.398,
+    "t": 5.875,
     "d": 0.2
    },
    {
     "mot": "deux",
-    "t": 5.558,
+    "t": 6.015,
     "d": 0.2
    },
    {
     "mot": "choses",
-    "t": 5.758,
+    "t": 6.235,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 6.078,
+    "t": 6.515,
     "d": 0.2
    },
    {
     "mot": "Prophète.",
-    "t": 6.258,
+    "t": 6.695,
     "d": 0.2
    }
   ],
@@ -3981,11 +3981,21 @@
    [
     false,
     0,
-    163642
+    26222
+   ],
+   [
+    true,
+    33422,
+    52632
+   ],
+   [
+    false,
+    59832,
+    177766
    ]
   ],
-  "duree": 6.818,
-  "entendu": "Cinquième partie, la Shahada. Tu connais déjà la première moitié. La seconde dit deux choses du prophète."
+  "duree": 7.407,
+  "entendu": "Cinquième partie. Ta Shahad. Tu connais déjà la première moitié ? La seconde dit deux choses du prophète."
  },
  {
   "id": "t12p1",
@@ -5514,52 +5524,47 @@
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "Répète la shahada, moitié par moitié, puis en entier.",
+  "texte": "Répète الشَّهَادَة, moitié par moitié, puis en entier.",
   "silence": 0.5,
   "mots": [
    {
     "mot": "Répète",
-    "t": 0.064,
+    "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.314,
-    "d": 0.2
-   },
-   {
-    "mot": "shahada,",
-    "t": 0.564,
+    "mot": "الشَّهَادَة",
+    "t": 0.748,
     "d": 0.2
    },
    {
     "mot": "moitié",
-    "t": 1.284,
+    "t": 1.848,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 1.584,
+    "t": 1.984,
     "d": 0.2
    },
    {
     "mot": "moitié,",
-    "t": 1.744,
+    "t": 2.144,
     "d": 0.2
    },
    {
     "mot": "puis",
-    "t": 2.544,
+    "t": 2.824,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 2.604,
+    "t": 2.884,
     "d": 0.2
    },
    {
     "mot": "entier.",
-    "t": 2.764,
+    "t": 3.164,
     "d": 0.2
    }
   ],
@@ -5567,11 +5572,21 @@
    [
     false,
     0,
-    76409
+    16743
+   ],
+   [
+    true,
+    17943,
+    37153
+   ],
+   [
+    false,
+    44353,
+    87453
    ]
   ],
-  "duree": 3.184,
-  "entendu": "Répète l'achat à DA, moitié par moitié, puis en entier."
+  "duree": 3.644,
+  "entendu": "Répète Tiez par moitié, puis en entier."
  },
  {
   "id": "t18p2",
