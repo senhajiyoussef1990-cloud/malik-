@@ -7,9 +7,9 @@ La phrase de fin est déjà prévue dans l'épisode 39 : il n'y a pas à la refa
 
 | Plan | Ce qui se passe | Image de départ | Durée | Vidéo à déposer | État |
 |---|---|---|---|---|---|
-| 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 8 s | `videos/plan_01.mp4` | image en cours, attendre |
+| 1 | le mouton annonce sa nouvelle | `images/ouv.jpg` | 8 s | `videos/plan_01.mp4` | **à faire** |
 | 2 | le renard doute | `images/sB3_renard.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
-| 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | image en cours, attendre |
+| 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | **à faire** |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | **à faire** |
 | 5 | le roi admire son miroir | `images/miroir.jpg` | 6 s | `videos/plan_05.mp4` | image en cours, attendre |
 | 6 | le miroir dit toujours oui | `images/miroir.jpg` | 8 s | `videos/plan_06.mp4` | image en cours, attendre |
