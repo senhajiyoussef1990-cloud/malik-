@@ -4543,8 +4543,8 @@
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "À toi. D'abord le début : أَسْتَغْفِرُكَ.",
-  "silence": 3.0,
+  "texte": "À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
+  "silence": 4.5,
   "mots": [
    {
     "mot": "À",
@@ -4557,28 +4557,33 @@
     "d": 0.2
    },
    {
-    "mot": "D'",
-    "t": 1.193,
+    "mot": "Écoute,",
+    "t": 1.093,
     "d": 0.2
    },
    {
-    "mot": "abord",
-    "t": 1.453,
+    "mot": "puis",
+    "t": 1.633,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 1.713,
-    "d": 0.2
-   },
-   {
-    "mot": "début",
-    "t": 1.893,
+    "mot": "répète",
+    "t": 2.093,
     "d": 0.2
    },
    {
     "mot": "أَسْتَغْفِرُكَ",
-    "t": 2.613,
+    "t": 3.013,
+    "d": 0.2
+   },
+   {
+    "mot": "وَأَتُوبُ",
+    "t": 3.675,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَيْكَ",
+    "t": 4.337,
     "d": 0.2
    }
   ],
@@ -4586,131 +4591,20 @@
    [
     false,
     0,
-    55502
+    65102
    ],
    [
     true,
-    62702,
-    88371
+    72302,
+    119966
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.682,
-  "entendu": "A toi. D'abord, le début. A Star Feroch."
+  "duree": 4.999,
+  "entendu": "à toi. Écoute puis répète. Astaghfirukha wa atubu ilayk"
  },
  {
   "id": "t16p3",
-  "scene": 16,
-  "texte": "Puis la fin : وَأَتُوبُ إِلَيْكَ.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Puis",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.23,
-    "d": 0.2
-   },
-   {
-    "mot": "fin",
-    "t": 0.47,
-    "d": 0.2
-   },
-   {
-    "mot": "وَأَتُوبُ",
-    "t": 1.15,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَيْكَ",
-    "t": 1.809,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    20391
-   ],
-   [
-    true,
-    27591,
-    59227
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.468,
-  "entendu": "Puis la fin. Et à tout à l'heure."
- },
- {
-  "id": "t16p4",
-  "scene": 16,
-  "texte": "Et maintenant, la phrase entière : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
-  "silence": 4.5,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "maintenant,",
-    "t": 0.127,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.967,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 1.147,
-    "d": 0.2
-   },
-   {
-    "mot": "entière",
-    "t": 1.527,
-    "d": 0.2
-   },
-   {
-    "mot": "أَسْتَغْفِرُكَ",
-    "t": 2.587,
-    "d": 0.2
-   },
-   {
-    "mot": "وَأَتُوبُ",
-    "t": 3.249,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَيْكَ",
-    "t": 3.911,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    54884
-   ],
-   [
-    true,
-    62084,
-    109748
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.573,
-  "entendu": "Et maintenant, la phrase entière."
- },
- {
-  "id": "t16p5",
   "scene": 16,
   "texte": "Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
   "silence": 4.5,

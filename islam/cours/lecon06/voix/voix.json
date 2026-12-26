@@ -4346,92 +4346,97 @@
  {
   "id": "t17p0",
   "scene": 17,
-  "texte": "Cinquième partie. Que dit-on après ? Tu connais déjà ces mots : c'est الشَّهَادَة. Écoute, puis répète.",
+  "texte": "Cinquième partie. Que dit-on après ? Tu connais déjà ces mots : c'est la شَهَادَة. Écoute, puis répète.",
   "silence": 0.6,
   "mots": [
    {
     "mot": "Cinquième",
-    "t": 0.0,
+    "t": 0.196,
     "d": 0.2
    },
    {
     "mot": "partie.",
-    "t": 0.458,
+    "t": 0.676,
     "d": 0.2
    },
    {
     "mot": "Que",
-    "t": 1.278,
+    "t": 1.456,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 1.358,
+    "t": 1.536,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 1.478,
+    "t": 1.696,
     "d": 0.2
    },
    {
     "mot": "après",
-    "t": 1.638,
+    "t": 1.876,
     "d": 0.2
    },
    {
     "mot": "Tu",
-    "t": 2.418,
+    "t": 2.696,
     "d": 0.2
    },
    {
     "mot": "connais",
-    "t": 2.478,
+    "t": 2.816,
     "d": 0.2
    },
    {
     "mot": "déjà",
-    "t": 2.698,
+    "t": 3.056,
     "d": 0.2
    },
    {
     "mot": "ces",
-    "t": 2.938,
+    "t": 3.316,
     "d": 0.2
    },
    {
     "mot": "mots",
-    "t": 3.158,
+    "t": 3.536,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 3.658,
+    "t": 4.136,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 3.838,
+    "t": 4.156,
     "d": 0.2
    },
    {
-    "mot": "الشَّهَادَة",
-    "t": 4.223,
+    "mot": "la",
+    "t": 4.236,
+    "d": 0.2
+   },
+   {
+    "mot": "شَهَادَة",
+    "t": 4.686,
     "d": 0.2
    },
    {
     "mot": "Écoute,",
-    "t": 5.323,
+    "t": 5.718,
     "d": 0.2
    },
    {
     "mot": "puis",
-    "t": 6.05,
+    "t": 6.445,
     "d": 0.2
    },
    {
     "mot": "répète.",
-    "t": 6.33,
+    "t": 6.725,
     "d": 0.2
    }
   ],
@@ -4439,22 +4444,22 @@
    [
     false,
     0,
-    100153
+    111259
    ],
    [
     true,
-    101353,
-    120563
+    112459,
+    130029
    ],
    [
     false,
-    127763,
-    167291
+    137229,
+    176757
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.97,
-  "entendu": "Cinquième partie. Que dit-on après ? Tu connais déjà ces mots, c'est... Ta chahade. Écoute, puis répète."
+  "duree": 7.365,
+  "entendu": "cinquième partie. Que dit-on après ? Tu connais déjà ces mots ? C'est la… Chahad. Écoute, puis répète."
  },
  {
   "id": "t17p1",

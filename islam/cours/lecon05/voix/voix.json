@@ -2111,7 +2111,7 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie : quelques points auxquels croit le musulman. Le premier rassure beaucoup de monde.",
+  "texte": "Quatrième partie : quelques points auxquels croit le musulman. Commençons par celui qui rassure beaucoup de monde.",
   "silence": 0.5,
   "mots": [
    {
@@ -2121,67 +2121,77 @@
    },
    {
     "mot": "partie",
-    "t": 0.507,
+    "t": 0.487,
     "d": 0.2
    },
    {
     "mot": "quelques",
-    "t": 1.347,
+    "t": 1.427,
     "d": 0.2
    },
    {
     "mot": "points",
-    "t": 1.487,
+    "t": 1.627,
     "d": 0.2
    },
    {
     "mot": "auxquels",
-    "t": 1.867,
+    "t": 2.087,
     "d": 0.2
    },
    {
     "mot": "croit",
-    "t": 2.247,
+    "t": 2.527,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.547,
+    "t": 2.867,
     "d": 0.2
    },
    {
     "mot": "musulman.",
-    "t": 2.667,
+    "t": 2.967,
     "d": 0.2
    },
    {
-    "mot": "Le",
-    "t": 3.807,
+    "mot": "Commençons",
+    "t": 4.047,
     "d": 0.2
    },
    {
-    "mot": "premier",
-    "t": 3.967,
+    "mot": "par",
+    "t": 4.567,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 4.747,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.007,
     "d": 0.2
    },
    {
     "mot": "rassure",
-    "t": 4.217,
+    "t": 5.247,
     "d": 0.2
    },
    {
     "mot": "beaucoup",
-    "t": 4.627,
+    "t": 5.667,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.987,
+    "t": 5.947,
     "d": 0.2
    },
    {
     "mot": "monde.",
-    "t": 5.167,
+    "t": 6.087,
     "d": 0.2
    }
   ],
@@ -2189,12 +2199,12 @@
    [
     false,
     0,
-    132647
+    155687
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.527,
-  "entendu": "Quatrième partie, quelques points auxquels croit le musulman. Le premier assure beaucoup de monde."
+  "duree": 6.487,
+  "entendu": "Quatrième partie, quelques points auxquels croit le musulman. Commençons par celui qui rassure beaucoup de monde."
  },
  {
   "id": "t08p1",
@@ -4231,6 +4241,94 @@
   "liaisons_absentes": [],
   "duree": 2.329,
   "entendu": "Encore une fois ?"
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Ces mots servent aussi quand on éternue. Celui qui éternue dit : الحَمْدُ لِلَّهِ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Ces",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 0.188,
+    "d": 0.2
+   },
+   {
+    "mot": "servent",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.668,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.888,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.048,
+    "d": 0.2
+   },
+   {
+    "mot": "éternue.",
+    "t": 1.298,
+    "d": 0.2
+   },
+   {
+    "mot": "Celui",
+    "t": 2.088,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.528,
+    "d": 0.2
+   },
+   {
+    "mot": "éternue",
+    "t": 2.778,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 3.108,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَمْدُ",
+    "t": 3.83,
+    "d": 0.2
+   },
+   {
+    "mot": "لِلَّهِ",
+    "t": 4.373,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84725
+   ],
+   [
+    true,
+    91925,
+    117989
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.916,
+  "entendu": "Ces mots servent aussi quand on est ternu. Celui qui est ternu dit."
  },
  {
   "id": "t14p1",

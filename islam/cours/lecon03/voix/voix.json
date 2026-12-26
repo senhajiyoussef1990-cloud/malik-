@@ -136,7 +136,7 @@
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin de cette leçon, tu comprendras الشَّهَادَة tout entière, et tu apprendras à la dire en arabe.",
+  "texte": "À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.",
   "silence": 0.9,
   "mots": [
    {
@@ -146,12 +146,12 @@
    },
    {
     "mot": "la",
-    "t": 0.153,
+    "t": 0.133,
     "d": 0.2
    },
    {
     "mot": "fin",
-    "t": 0.233,
+    "t": 0.213,
     "d": 0.2
    },
    {
@@ -171,7 +171,7 @@
    },
    {
     "mot": "tu",
-    "t": 1.173,
+    "t": 1.333,
     "d": 0.2
    },
    {
@@ -180,58 +180,63 @@
     "d": 0.2
    },
    {
-    "mot": "الشَّهَادَة",
-    "t": 2.228,
+    "mot": "la",
+    "t": 1.913,
+    "d": 0.2
+   },
+   {
+    "mot": "شَهَادَة",
+    "t": 2.321,
     "d": 0.2
    },
    {
     "mot": "tout",
-    "t": 3.137,
+    "t": 3.155,
     "d": 0.2
    },
    {
     "mot": "entière,",
-    "t": 3.217,
+    "t": 3.235,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 4.297,
+    "t": 3.995,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 4.457,
+    "t": 4.055,
     "d": 0.2
    },
    {
     "mot": "apprendras",
-    "t": 4.577,
+    "t": 4.155,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 5.077,
+    "t": 4.595,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 5.177,
+    "t": 4.695,
     "d": 0.2
    },
    {
     "mot": "dire",
-    "t": 5.237,
+    "t": 4.755,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 5.497,
+    "t": 4.915,
     "d": 0.2
    },
    {
     "mot": "arabe.",
-    "t": 5.697,
+    "t": 5.075,
     "d": 0.2
    }
   ],
@@ -239,21 +244,22 @@
    [
     false,
     0,
-    52262
+    54499
    ],
    [
     true,
-    53462,
-    72637
+    55699,
+    73269
    ],
    [
     false,
-    73837,
-    151368
+    74469,
+    134509
    ]
   ],
-  "duree": 6.307,
-  "entendu": "À la fin de cette leçon, tu comprendras tout entière et tu apprendras à la dire en arabe."
+  "liaisons_absentes": [],
+  "duree": 5.605,
+  "entendu": "à la fin de cette leçon, tu comprendras là, tout entière et tu apprendras à la dire en arabe."
  },
  {
   "id": "t02p0",
@@ -3900,7 +3906,7 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
+  "texte": "Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
   "silence": 0.5,
   "mots": [
    {
@@ -3910,77 +3916,82 @@
    },
    {
     "mot": "partie",
-    "t": 0.522,
-    "d": 0.2
-   },
-   {
-    "mot": "الشَّهَادَة",
-    "t": 1.393,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.493,
-    "d": 0.2
-   },
-   {
-    "mot": "connais",
-    "t": 2.615,
-    "d": 0.2
-   },
-   {
-    "mot": "déjà",
-    "t": 2.855,
+    "t": 0.498,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.295,
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "شَهَادَة",
+    "t": 1.752,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.784,
+    "d": 0.2
+   },
+   {
+    "mot": "connais",
+    "t": 2.926,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 3.126,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.586,
     "d": 0.2
    },
    {
     "mot": "première",
-    "t": 3.435,
+    "t": 3.726,
     "d": 0.2
    },
    {
     "mot": "moitié.",
-    "t": 3.695,
+    "t": 3.986,
     "d": 0.2
    },
    {
     "mot": "La",
-    "t": 5.075,
+    "t": 5.346,
     "d": 0.2
    },
    {
     "mot": "seconde",
-    "t": 5.315,
+    "t": 5.606,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 5.875,
+    "t": 6.166,
     "d": 0.2
    },
    {
     "mot": "deux",
-    "t": 6.015,
+    "t": 6.306,
     "d": 0.2
    },
    {
     "mot": "choses",
-    "t": 6.235,
+    "t": 6.526,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 6.515,
+    "t": 6.806,
     "d": 0.2
    },
    {
     "mot": "Prophète.",
-    "t": 6.695,
+    "t": 6.986,
     "d": 0.2
    }
   ],
@@ -3988,21 +3999,22 @@
    [
     false,
     0,
-    26222
+    40849
    ],
    [
     true,
-    33422,
-    52632
+    42049,
+    59619
    ],
    [
     false,
-    59832,
-    177766
+    66819,
+    184753
    ]
   ],
-  "duree": 7.407,
-  "entendu": "Cinquième partie. Ta Shahad. Tu connais déjà la première moitié ? La seconde dit deux choses du prophète."
+  "liaisons_absentes": [],
+  "duree": 7.698,
+  "entendu": "Cinquième partie, là, Chahad. Tu connais déjà la première moitié. La seconde dit deux choses du prophète."
  },
  {
   "id": "t12p1",
@@ -4833,8 +4845,8 @@
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.",
-  "silence": 0.6,
+  "texte": "Dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. Il contient la شَهَادَة, mais c'est un autre mot.",
+  "silence": 0.5,
   "mots": [
    {
     "mot": "Dans",
@@ -4858,12 +4870,12 @@
    },
    {
     "mot": "on",
-    "t": 1.284,
+    "t": 1.304,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.464,
+    "t": 1.484,
     "d": 0.2
    },
    {
@@ -4872,103 +4884,83 @@
     "d": 0.2
    },
    {
-    "mot": "Le",
-    "t": 2.704,
+    "mot": "Ce",
+    "t": 2.504,
     "d": 0.2
    },
    {
-    "mot": "livre",
-    "t": 2.984,
+    "mot": "passage",
+    "t": 2.744,
     "d": 0.2
    },
    {
-    "mot": "ajoute",
-    "t": 3.244,
+    "mot": "s'",
+    "t": 3.024,
     "d": 0.2
    },
    {
-    "mot": "alors,",
-    "t": 3.684,
+    "mot": "appelle",
+    "t": 3.284,
     "d": 0.2
    },
    {
-    "mot": "après",
-    "t": 3.924,
+    "mot": "le",
+    "t": 3.504,
+    "d": 0.2
+   },
+   {
+    "mot": "تَشَهُّد",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 5.022,
+    "d": 0.2
+   },
+   {
+    "mot": "contient",
+    "t": 5.324,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.544,
+    "t": 5.764,
     "d": 0.2
    },
    {
-    "mot": "première",
-    "t": 4.684,
+    "mot": "شَهَادَة",
+    "t": 6.187,
     "d": 0.2
    },
    {
-    "mot": "moitié,",
-    "t": 4.944,
+    "mot": "mais",
+    "t": 7.219,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 5.444,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 6.064,
+    "mot": "c'",
+    "t": 7.412,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 6.244,
+    "t": 7.572,
     "d": 0.2
    },
    {
-    "mot": "unique",
-    "t": 6.424,
+    "mot": "un",
+    "t": 7.612,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 6.724,
+    "mot": "autre",
+    "t": 7.752,
     "d": 0.2
    },
    {
-    "mot": "qu'",
-    "t": 7.004,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 7.124,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 7.184,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 7.304,
-    "d": 0.2
-   },
-   {
-    "mot": "point",
-    "t": 7.324,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 7.524,
-    "d": 0.2
-   },
-   {
-    "mot": "associé.",
-    "t": 7.774,
+    "mot": "mot.",
+    "t": 7.972,
     "d": 0.2
    }
   ],
@@ -4976,15 +4968,153 @@
    [
     false,
     0,
-    195463
+    92357
+   ],
+   [
+    true,
+    93557,
+    113336
+   ],
+   [
+    false,
+    120536,
+    147285
+   ],
+   [
+    true,
+    148485,
+    166055
+   ],
+   [
+    false,
+    173255,
+    199965
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.144,
-  "entendu": "dans la prière quand on est assis. Le livre ajoute alors après la première moitié que Dieu est unique et qu'il n'a point d'associer."
+  "duree": 8.332,
+  "entendu": "Dans la prière, quand on est assis, ce passage s'appelle le Il contient là Mais c'est un autre mot"
  },
  {
   "id": "t16p2",
+  "scene": 16,
+  "texte": "Le livre y ajoute, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.388,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute,",
+    "t": 0.548,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.948,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.208,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 1.348,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié,",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.128,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.688,
+    "d": 0.2
+   },
+   {
+    "mot": "unique",
+    "t": 2.848,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.188,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 3.448,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.528,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.608,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.688,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 3.728,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.888,
+    "d": 0.2
+   },
+   {
+    "mot": "associé.",
+    "t": 4.138,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110106
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.588,
+  "entendu": "Le livre y ajoute après la première moitié que Dieu est unique et qu'il n'a point d'associer."
+ },
+ {
+  "id": "t16p3",
   "scene": 16,
   "texte": "Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.",
   "silence": 0.9,
@@ -5031,7 +5161,7 @@
    },
    {
     "mot": "une",
-    "t": 1.863,
+    "t": 1.843,
     "d": 0.2
    },
    {
@@ -5046,7 +5176,7 @@
    },
    {
     "mot": "peu",
-    "t": 2.443,
+    "t": 2.423,
     "d": 0.2
    },
    {
@@ -5061,52 +5191,52 @@
    },
    {
     "mot": "est",
-    "t": 4.602,
+    "t": 4.603,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.762,
+    "t": 4.763,
     "d": 0.2
    },
    {
     "mot": "Messager",
-    "t": 4.862,
+    "t": 4.863,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 5.282,
+    "t": 5.283,
     "d": 0.2
    },
    {
     "mot": "Dieu.",
-    "t": 5.422,
+    "t": 5.423,
     "d": 0.2
    },
    {
     "mot": "Le",
-    "t": 6.162,
+    "t": 6.163,
     "d": 0.2
    },
    {
     "mot": "sens",
-    "t": 6.362,
+    "t": 6.363,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 6.642,
+    "t": 6.643,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 6.862,
+    "t": 6.863,
     "d": 0.2
    },
    {
     "mot": "même.",
-    "t": 6.962,
+    "t": 6.983,
     "d": 0.2
    }
   ],
@@ -5119,15 +5249,16 @@
    [
     true,
     88847,
-    108530
+    108569
    ],
    [
     false,
-    109730,
-    178124
+    109769,
+    178163
    ]
   ],
-  "duree": 7.422,
+  "liaisons_absentes": [],
+  "duree": 7.423,
   "entendu": "et dans l'appel à la prière, avec une fin un peu différente, «Mohammad» et le messager de Dieu. Le sens est le même."
  },
  {
@@ -5554,7 +5685,7 @@
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "Répète الشَّهَادَة, moitié par moitié, puis en entier.",
+  "texte": "Répète la شَهَادَة, moitié par moitié, puis en entier.",
   "silence": 0.5,
   "mots": [
    {
@@ -5563,38 +5694,43 @@
     "d": 0.2
    },
    {
-    "mot": "الشَّهَادَة",
-    "t": 0.748,
+    "mot": "la",
+    "t": 0.671,
+    "d": 0.2
+   },
+   {
+    "mot": "شَهَادَة",
+    "t": 1.069,
     "d": 0.2
    },
    {
     "mot": "moitié",
-    "t": 1.848,
+    "t": 2.101,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 1.984,
+    "t": 2.615,
     "d": 0.2
    },
    {
     "mot": "moitié,",
-    "t": 2.144,
+    "t": 2.815,
     "d": 0.2
    },
    {
     "mot": "puis",
-    "t": 2.824,
+    "t": 3.755,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 2.884,
+    "t": 3.875,
     "d": 0.2
    },
    {
     "mot": "entier.",
-    "t": 3.164,
+    "t": 4.215,
     "d": 0.2
    }
   ],
@@ -5602,21 +5738,22 @@
    [
     false,
     0,
-    16743
+    24449
    ],
    [
     true,
-    17943,
-    37153
+    25649,
+    43219
    ],
    [
     false,
-    44353,
-    87453
+    50419,
+    116206
    ]
   ],
-  "duree": 3.644,
-  "entendu": "Répète Tiez par moitié, puis en entier."
+  "liaisons_absentes": [],
+  "duree": 4.842,
+  "entendu": "répète là. Chahad. Moitié par moitié, puis en entier."
  },
  {
   "id": "t18p2",
