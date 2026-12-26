@@ -1,6 +1,6 @@
 """Personnages d'un seul épisode : garde le son de Grok et reprend seulement les phrases mal dites, depuis notre enregistrement, au timbre du personnage.
 usage : /root/venvs/cb/bin/python voix_phrases.py <épisode> <plan> <timbre> <dossier de sortie> <réplique>:<a>-<b>@<début>-<fin> …      a-b dans notre enregistrement, début-fin dans la vidéo"""
-import sys, glob, subprocess, numpy as np, torch, librosa, soundfile as sf; torch.set_num_threads(3)
+import os, sys, glob, subprocess, numpy as np, torch, librosa, soundfile as sf; torch.set_num_threads(3)
 from chatterbox.models.s3gen import S3Gen; from chatterbox.models.s3tokenizer import S3_SR; from meme_voix_ref import REF, son
 import grok_plans as GP
 REF |= {"34filou": [("34/videos/plan_07", .1, 3.05), ("34/videos/plan_10", 1.2, 1.9)], "34cliente": [("34/videos/plan_09", 0, 4.85)]}
@@ -9,9 +9,9 @@ def lire(f, *o): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "
 rms = lambda x: float(np.sqrt((x[abs(x) > .01] ** 2).mean()) + 1e-9)
 M = S3Gen(); M.load_state_dict(torch.load(glob.glob("/root/.cache/huggingface/hub/models--ResembleAI--chatterbox/snapshots/*/s3gen.pt")[0], map_location="cpu", weights_only=True), strict=False); M.eval()
 D = M.embed_ref(torch.from_numpy(np.concatenate([son(f"../Grok/episode_{f}.mp4", SR, a, d) for f, a, d in REF[Q]])[:240000]), SR, device="cpu")
-y = lire(f"../Grok/episode_{EP}/videos/plan_{N:02d}.mp4"); P = []
+y = lire(os.environ.get("BASE") or f"../Grok/episode_{EP}/videos/plan_{N:02d}.mp4"); P = []                          # BASE : autre fichier de départ, par exemple un essai de voix_plans.py
 for s in sys.argv[5:]: k, r = s.split(":"); (a, b), (c, d) = [map(float, x.split("-")) for x in r.split("@")]; P.append((k, a, b, c, d))
-for nom, dec, m in (("p", 0., 1.), ("q", .02, 1.), ("r", .01, .9), ("s", 0., 1.1)):                                # m : un peu plus court ou plus long que la place
+for nom, dec, m in (("p", 0., 1.), ("q", .02, 1.), ("r", .01, .9), ("s", 0., 1.1), ("t", .03, 1.05), ("u", .015, 1.2), ("v", .005, .95), ("w", .025, 1.15)):                                # m : un peu plus court ou plus long que la place
     z = np.zeros(len(y), np.float32)
     for k, a, b, c, d in P: t = float(np.clip((b - a) / ((d - c) * m), .7, 1.4)); x = lire(f"{GP.R_}{GP.DOS[EP]}/voix/{k}.mp3", "-af", f"atrim={a}:{b},asetpts=PTS-STARTPTS,atempo={t}"); x *= .09 / rms(x); f = int(.015 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); i = int(c * SR); z[i:i + len(x)] += x[:len(z) - i]
     with torch.inference_mode(): T, _ = M.tokenizer(torch.from_numpy(librosa.resample(np.concatenate([np.zeros(int(dec * SR), np.float32), z]), orig_sr=SR, target_sr=S3_SR))[None]); w, _ = M.inference(speech_tokens=T, ref_dict=D)
