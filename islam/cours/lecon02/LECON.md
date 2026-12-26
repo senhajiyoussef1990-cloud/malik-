@@ -13,7 +13,7 @@ Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi
 
 **Rappel de la leçon 1**
 
-D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut dire le mot عِلْم ? [silence 4 s] C'est la science, le savoir. Saluer le premier, est-ce obligatoire, ou recommandé ? [silence 4 s] C'est recommandé. Ce qui est obligatoire, c'est de répondre.
+D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut dire le mot عِلْم ? [silence 4 s] C'est la science, le savoir. Saluer le premier, est-ce obligatoire ou recommandé ? [silence 4 s] C'est recommandé. Ce qui est obligatoire, c'est de répondre.
 
 *Source : رِسَالَة, chapitre 43, p. 130, pour la seconde réponse*
 
@@ -22,7 +22,7 @@ D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut di
 
 **Croire et dire**
 
-Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit. Ce sont des « propositions que la bouche doit exprimer, et auxquelles le cœur doit croire. » Et voici les premiers mots du chapitre. الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ. « La croyance, que le cœur doit contenir, et la bouche proclamer. » Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.
+Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit. Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. » Et voici les premiers mots du chapitre. الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ. « La croyance, que le cœur doit contenir et la bouche proclamer. » Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.
 
 *Source : رِسَالَة, chapitre 1, titre et premières lignes, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
@@ -43,7 +43,7 @@ Que faut-il croire en premier ? Écoute la première affirmation du livre. أَ�
 
 **Rien ne lui est comparable**
 
-L'auteur précise aussitôt ce que veut dire « unique ». وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ. « Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne, et point d'associé. » Personne n'est comme lui, et personne ne partage sa divinité. La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. »
+L'auteur précise aussitôt ce que veut dire « unique ». وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ. « Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. » Personne n'est comme lui, et personne ne partage sa divinité. La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. »
 
 *Source : رِسَالَة, chapitre 1, p. 13. Coran 42:11, cité en note. Trad. L. Bercher, revue par M. Zawi*
 
@@ -82,7 +82,7 @@ Le livre parle ensuite de la science de Dieu, avec une image très simple. « Au
 
 **Il sait ce que chacun porte en lui**
 
-Dieu sait aussi ce que chacun porte en lui. L'auteur reprend ici un verset de la sourate cinquante. Écoute. [Coran 50:16, récité par Saad Al-Ghamidi] En voici le sens : « Nous avons effectivement créé l'homme, et Nous savons ce que son âme lui suggère, et Nous sommes plus près de lui que sa veine jugulaire. » La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.
+Dieu sait aussi ce que chacun porte en lui. L'auteur reprend ici un verset de la sourate cinquante. Écoute. [Coran 50:16, récité par Saad Al-Ghamidi] En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. » La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.
 
 *Source : Coran, sourate 50, verset 16. Trad. M. Hamidullah. Cité en note, رِسَالَة, p. 14*
 
@@ -115,13 +115,13 @@ Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écou
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Dieu a-t-il un égal, ou un associé ? [silence 4 s] Non. Ni égal, ni associé. Deuxième question. Que veut dire le mot وَاحِد ? [silence 4 s] Un, unique. Troisième question. Peut-on percer l'essence de Dieu ? [silence 5 s] Non. Mais on réfléchit à ses signes.
+Terminons par trois questions. Première question. Dieu a-t-il un égal ou un associé ? [silence 4 s] Non. Ni égal ni associé. Deuxième question. Que veut dire le mot وَاحِد ? [silence 4 s] Un, unique. Troisième question. Peut-on percer l'essence de Dieu ? [silence 5 s] Non. Mais on réfléchit à ses signes.
 
 *Source : Réponses : رِسَالَة, chapitre 1, p. 13*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'apprendre, en pensant à son sens. Et réécoute la sourate cent douze, plusieurs fois. Dans la leçon trois, nous continuerons ce chapitre, avec la parole de Dieu, et ses envoyés. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'apprendre, en pensant à son sens. Et réécoute la sourate cent douze, plusieurs fois. Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 15-17. Trad. L. Bercher, revue par M. Zawi*
 

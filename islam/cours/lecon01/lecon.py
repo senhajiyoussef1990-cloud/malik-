@@ -35,7 +35,7 @@ dict(p=1, h="Pour qui ce livre a-t-il été écrit ?", e=[
  ("Pourquoi a-t-il écrit ce livre ?", .5),
  ("Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée.", .6),
  ("À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots.", .5),
- ("« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions, et aux adultes qui en ont besoin. »", .8),
+ ("« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. »", .8),
  ("C'est donc un livre pour commencer, quel que soit ton âge.", .9)]),
 
 dict(p=2, h="Le savoir, dans le Coran", e=[
@@ -57,20 +57,20 @@ dict(p=2, h="« La plus méritoire des œuvres »", e=[
  ("« La science est un guide qui conduit au bien. »", 1.0)]),
 dict(p=2, h="Quelle science ?", e=[
  dict(t="cit", q=1, f="« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. »"),
- dict(t="cit", q=3, f="« Tout cela, on devra s'efforcer de le bien comprendre, s'appliquer à l'observer et à le mettre en pratique. »")],
+ dict(t="cit", q=3, f="Bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. »")],
  s="رِسَالَة, chapitre 45, p. 136-137. "+B, d=[
  ("De quelle science parle-t-il ? Il le précise juste avant.", .4),
- ("« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu. C'est celle de la religion de Dieu et de ses préceptes. »", .8),
+ ("« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. »", .8),
  ("Et il dit comment l'étudier.", .3),
- ("« Tout cela, on devra s'efforcer de le bien comprendre, s'appliquer à l'observer, et à le mettre en pratique. »", .8),
+ ("Tout cela, il faut bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. »", .8),
  ("Comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons.", .9)]),
 dict(p=2, h="Est-ce une obligation ?", e=[
  dict(t="cit", q=1, a="طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا", f="« La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres… »"),
  dict(t="cit", q=4, f="« …sauf en ce qui concerne les connaissances indispensables à tout fidèle. »")],
  s="رِسَالَة, chapitre 40, p. 121. "+B, d=[
- ("Apprendre est-il obligatoire ? L'auteur répond, au chapitre quarante.", .5),
+ ("Apprendre est-il obligatoire ? L'auteur répond au chapitre quarante.", .5),
  ("طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا.", .8),
- ("« La recherche de la science est une obligation d'institution divine, de caractère général. Ceux qui la remplissent en déchargent les autres. »", .6),
+ ("« La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres. »", .6),
  ("Autrement dit, tout le monde n'a pas à devenir savant. Mais il y a une exception.", .4),
  ("« Sauf en ce qui concerne les connaissances indispensables à tout fidèle. »", .6),
  ("Ce sont ces connaissances indispensables que nous allons apprendre.", .9)]),
@@ -93,7 +93,7 @@ dict(p=3, h="Une image de l'auteur", e=[
  dict(t="cit", q=1, a="وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ", f="« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. »"),
  dict(t="cit", q=4, f="« Ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »")],
  s="رِسَالَة, introduction de l'auteur, p. 11. "+B, d=[
- ("L'auteur donne ensuite un conseil à celui qui apprend, et à celui qui enseigne.", .4),
+ ("L'auteur donne ensuite un conseil à celui qui apprend et à celui qui enseigne.", .4),
  ("وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ.", .8),
  ("« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. »", .7),
  ("Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien.", .7),
@@ -106,11 +106,11 @@ dict(p=3, h="L'ordre du livre", e=[
  dict(t="pt", q=5, x="Chapitres 41 à 45 : le comportement de tous les jours")],
  s="رِسَالَة, table des matières, p. 141-144. "+B, d=[
  ("Voici maintenant l'ordre du livre. C'est celui que nous suivrons.", .4),
- ("D'abord la foi : ce que la bouche exprime, et ce que le cœur croit.", .4),
+ ("D'abord la foi : ce que la bouche exprime et ce que le cœur croit.", .4),
  ("Ensuite, la purification : l'ablution, le lavage, l'eau.", .4),
  ("Puis la prière, qui occupe quinze chapitres.", .4),
- ("Puis le jeûne, l'aumône obligatoire, et le pèlerinage.", .4),
- ("Et plus loin, la vie de tous les jours : les bienséances, la nourriture, et le salut.", .6),
+ ("Puis le jeûne, l'aumône obligatoire et le pèlerinage.", .4),
+ ("Et plus loin, la vie de tous les jours : les bienséances, la nourriture et le salut.", .6),
  ("Justement, prenons tout de suite un point pratique dans ces derniers chapitres.", .8)]),
 
 dict(p=4, h="Deux règles", e=[
@@ -135,7 +135,7 @@ dict(p=4, h="La réponse la plus complète", e=[
  s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
  ("L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction.", .5),
  ("وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .8),
- ("« Et sur vous le salut, la miséricorde de Dieu, et ses bénédictions. »", .7),
+ ("« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. »", .7),
  ("À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 6.0)]),
 dict(p=4, h="Qui salue le premier ?", e=[
  dict(t="pt", q=1, x="« L'homme monté doit saluer le piéton »"),
@@ -154,8 +154,8 @@ dict(p=5, h="Vérifions", e=[
  s="Réponses : رِسَالَة, p. 10 et 130", d=[
  ("Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre.", .6),
  ("Première question. Quel livre étudions-nous ?", 4.0), ("La réponse : الرِّسَالَة.", .8),
- ("Deuxième question. Quels sont les trois domaines à apprendre ?", 5.0), ("La langue, le cœur, et les membres.", .8),
- ("Troisième question. Saluer le premier, ou répondre au salut : lequel est obligatoire ?", 5.0), ("C'est la réponse au salut.", .9)]),
+ ("Deuxième question. Quels sont les trois domaines à apprendre ?", 5.0), ("La langue, le cœur et les membres.", .8),
+ ("Troisième question. Saluer le premier ou répondre au salut : lequel est obligatoire ?", 5.0), ("C'est la réponse au salut.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=1, x="Répéter le mot عِلْم"),
  dict(t="pt", q=2, x="Répéter le salut et sa réponse"),

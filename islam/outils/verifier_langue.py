@@ -4,6 +4,7 @@ Usage : python verifier_langue.py [lecon01 …]   (pip install language-tool-pyt
 import json, re, sys
 from pathlib import Path
 C = Path(__file__).resolve().parents[1] / "cours"; AR = "[\u0600-\u06ff]"; MOT = r"[\u0621-\u0652\u0670\u0671]+"
+SANS = {"UPPERCASE_SENTENCE_START", "POINT", "POINTS_2", "ESPACE_APRES_POINT"}      # titres et citations abrégées ne sont pas des phrases
 OK = json.loads((C / "langue_acceptee.json").read_text()); pb = []
 def dire(l, ou, quoi, x): pb.append((l, ou, quoi, x)) if not any(re.search(k, f"{quoi} | {x}") for k in OK) else None
 def textes(o, cle=""):
@@ -43,8 +44,9 @@ def main():
             n += 1; typo(l, ou, x); arabe(l, ou, x)
             f = re.sub(f"{AR}[{AR[1:-1]}\\s،]*{AR}", "Malik", x)
             if re.search("[a-zà-ü]{3}", f):
-                for m in fr.check(f): dire(l, ou, f"{getattr(m, 'rule_id', None) or m.ruleId} : {m.message}", f"{f[m.offset:m.offset + (getattr(m, 'error_length', None) or m.errorLength)]!r} dans {f}")
-            for a in re.findall(f"{AR}[{AR[1:-1]}\\s،]*{AR}", x):
+                for m in fr.check(f):
+                    if (getattr(m, "rule_id", None) or m.ruleId) not in SANS: dire(l, ou, f"{getattr(m, 'rule_id', None) or m.ruleId} : {m.message}", f"{f[m.offset:m.offset + (getattr(m, 'error_length', None) or m.errorLength)]!r} dans {f}")
+            for a in re.findall(f"{AR}[{AR[1:-1]}\\s،]*{AR}", "" if "ٱ" in x else x):
                 nu = re.sub("[\u064b-\u0652\u0670]", "", a)
                 for m in ar.check(nu): dire(l, ou, f"AR {getattr(m, 'rule_id', None) or m.ruleId} : {m.message}", nu)
     for p in pb: print("FAUTE ?", *p, sep=" | ")

@@ -13,7 +13,7 @@ Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin d
 
 **Rappel de la leçon 2**
 
-D'abord, deux questions sur la leçon précédente. Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ? [silence 4 s] Il n'y a d'autre divinité que Dieu. Et combien d'articles la foi compte-t-elle ? [silence 4 s] Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier, et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.
+D'abord, deux questions sur la leçon précédente. Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ? [silence 4 s] Il n'y a d'autre divinité que Dieu. Et combien d'articles la foi compte-t-elle ? [silence 4 s] Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.
 
 *Source : رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13*
 
@@ -43,13 +43,13 @@ Un peu plus loin, l'auteur explique à quoi sert ce Livre. وَأَنْزَلَ 
 
 **Pourquoi des envoyés ?**
 
-Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ? البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ. C'est lui « qui leur a envoyé les Prophètes, afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. » Autrement dit : quand le message est arrivé, personne ne peut plus dire : je ne savais pas.
+Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ? البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ. C'est lui « qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. » Autrement dit : quand le message est arrivé, personne ne peut plus dire : je ne savais pas.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
 **Un même message**
 
-Et quel était leur message ? Le Coran répond, dans la sourate vingt et un. Écoute, en suivant le texte à l'écran. [Coran 21:25, récité par Saad Al-Ghamidi] En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. » C'est exactement ce que nous avons appris dans la leçon deux. Tous les envoyés ont apporté le même message : un seul Dieu.
+Et quel était leur message ? Le Coran répond dans la sourate vingt et un. Écoute, en suivant le texte à l'écran. [Coran 21:25, récité par Saad Al-Ghamidi] En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. » C'est exactement ce que nous avons appris dans la leçon deux. Tous les envoyés ont apporté le même message : un seul Dieu.
 
 *Source : Coran, sourate 21, verset 25. Trad. M. Hamidullah*
 
@@ -64,13 +64,13 @@ Le mot de cette leçon est رَسُول. Il veut dire : envoyé, messager. Écou
 
 **Le dernier des prophètes**
 
-Quatrième partie. Qui est le dernier de ces envoyés ? ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ. Dieu « a clos la série des Prophètes, et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. » Quand on cite son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Elle demande à Dieu de répandre sur lui ses bénédictions, et de lui accorder le salut.
+Quatrième partie. Qui est le dernier de ces envoyés ? ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ. Dieu « a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. » Quand on cite son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Elle demande à Dieu de répandre sur lui ses bénédictions et de lui accorder le salut.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
 **Ce que dit le Coran**
 
-La note du livre renvoie ici à un verset de la sourate trente-trois. Écoute. [Coran 33:40, récité par Saad Al-Ghamidi] En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu, et le dernier des prophètes. » Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout. Après lui, il n'y a donc plus de nouveau prophète.
+La note du livre renvoie ici à un verset de la sourate trente-trois. Écoute. [Coran 33:40, récité par Saad Al-Ghamidi] En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout. Après lui, il n'y a donc plus de nouveau prophète.
 
 *Source : Coran, sourate 33, verset 40. Traduction citée en note, رِسَالَة, p. 17 ; fin : M. Hamidullah*
 
@@ -85,7 +85,7 @@ Quelle est sa mission ? Le livre reprend ici les mots du Coran. Dieu l'a envoyé
 
 **Serviteur et envoyé**
 
-Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »
+Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »
 
 *Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 
@@ -109,7 +109,7 @@ Maintenant, les deux moitiés ensemble. Écoute, puis répète. أَشْهَدُ
 
 **Où l'entend-on ?**
 
-Tu retrouveras ces mots tous les jours. Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique, et qu'il n'a point d'associé. Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.
+Tu retrouveras ces mots tous les jours. Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique et qu'il n'a point d'associé. Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.
 
 *Source : رِسَالَة. Trad. L. Bercher, revue par M. Zawi*
 

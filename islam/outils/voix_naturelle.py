@@ -61,11 +61,12 @@ def main():
     from faster_whisper import WhisperModel
     from huggingface_hub import hf_hub_download
     from qwen_tts import Qwen3TTSModel
-    torch.set_num_threads(4); W = WhisperModel("small", compute_type="int8"); ref = hf_hub_download("kyutai/tts-voices", a.ref)
+    from liaisons import Oreille, attendues
+    torch.set_num_threads(4); W = WhisperModel("small", compute_type="int8"); O = Oreille(); manquent = {}; ref = hf_hub_download("kyutai/tts-voices", a.ref)
     M = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
+    def en16(x): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", "-ar", "16000", "-f", "f32le", "-"], input=x.astype(np.float32).tobytes(), stdout=subprocess.PIPE, check=True).stdout, np.float32)
     def ecouter(x, l="fr"):
-        x16 = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", "-ar", "16000", "-f", "f32le", "-"], input=x.astype(np.float32).tobytes(), stdout=subprocess.PIPE, check=True).stdout, np.float32)
-        return [(w.word, w.start, w.end) for s in W.transcribe(x16, language=l, word_timestamps=True)[0] for w in s.words]
+        x16 = en16(x); return [(w.word, w.start, w.end) for s in W.transcribe(x16, language=l, word_timestamps=True)[0] for w in s.words]
     def parler(texte, graine):
         torch.manual_seed(graine); w, hz = M.generate_voice_clone(text=texte, language="French", ref_audio=ref, x_vector_only_mode=True, max_new_tokens=int(12.5 * (len(texte) / 9 + 5)))
         assert hz == HZ; return niveau(np.asarray(w[0], np.float32))
@@ -85,14 +86,16 @@ def main():
     def francais(bloc):
         """-> par morceau français : (son, mots) ; les morceaux arabes intérieurs sont dits « Allah » / « Malik » puis retirés"""
         faux = [("Allah" if "الل" in re.sub(r"[\u064b-\u0670]", "", m) else "Malik") if arabe(m) else m for _, m in bloc]
-        mieux = None
+        mieux = None; oubli = set()
         def ecrit(g):                                    # une vraie pause autour du mot arabe, et une fin de phrase posée
             s = " ".join(("… %s… ", ", %s, ", ". %s. ")[g % 3] % x if arabe(m) else x.strip() for x, (_, m) in zip(faux, bloc)).replace("« ", "").replace(" »", "").strip()
             s = re.sub(r"\s*[…,.]\s*([,.:;!?])", r"\1", re.sub(r"\s+([…,.])", r"\1", s)).lstrip(" .,;:!?…")
             return re.sub(r"\s*:$", (".", "…", " :")[g % 3], s)
-        for g in range(8):
+        for g in range(10):
             dit = ecrit(g)
             for w, v in ECRIRE.items(): dit = re.sub(rf"\b{w}\b", v[g % len(v)], dit)
+            if g > 1 and g % 2 == 0:                                # la liaison oubliée est écrite comme elle se dit : « traduit tainsi »
+                for u, v, c in oubli: dit = re.sub(rf"\b{re.escape(u)}([ -]){re.escape(v)}\b", lambda z: f"{u}{z[1]}{c}{v}", dit)
             x = parler(dit, 11 + g); att, t, note = aligner(faux, ecouter(x)); nb = len(faux); bords = []; calme = True
             e = np.sqrt(np.convolve(x ** 2, np.ones(960) / 960, "same")); fin_nette = np.sqrt((x[-720:] ** 2).mean()) < .008
             for i in range(nb - 1):
@@ -104,11 +107,16 @@ def main():
                 if not l or not r: bords = None; break
                 avec = arabe(bloc[i][1]) or arabe(bloc[i + 1][1]); c0, c1 = int((min(l[1], r[0]) - .06) * HZ), int((max(l[1], r[0]) + (.2 if avec else .09)) * HZ); c0 = max(0, c0); c = c0 + int(np.argmin(e[c0:c1])); bords.append(c); calme &= bool(e[c] < .005)
             note -= .3 * (not calme) + .15 * (not fin_nette)
+            if bords is not None:                                   # liaisons : celles qu'on n'entend pas font refaire la phrase
+                b = [0] + bords + [len(x)]; L = [z for i, m in enumerate(faux) if not arabe(bloc[i][1]) and attendues(m)[1] and b[i + 1] - b[i] > HZ // 3 for z in O.entendre(en16(x[b[i]:b[i + 1]]), m)]; sans = [z for z in L if z[4] <= 0]
+                oubli |= {z[:3] for z in sans}; note -= sum(.12 if z[3] == 2 else .05 for z in sans); print("   liaisons absentes :", [f"{z[0]}‿{z[1]}" for z in sans]) if sans else None
             print(f"  essai {g} {'silence' if calme else 'PAS DE SILENCE'} {'' if fin_nette else 'FIN COUPÉE'} note {note:.2f} coupes {'ok' if bords is not None else 'non'}", flush=True)
-            if bords is not None and (mieux is None or note > mieux[0]): mieux = (note, x, att, t, bords)
-            if bords is not None and note > .93: break
+            if bords is not None and (mieux is None or note > mieux[0]): mieux = (note, x, att, t, bords, sans)
+            if bords is not None and note > .93 and not sans: break
         if not mieux or (len(bloc) > 1 and mieux[0] < .75 and any(arabe(m) for _, m in bloc)): return None      # jamais de coupe en plein mot
-        note, x, att, t, bords = mieux; b = [0] + bords + [len(x)]; res = []
+        note, x, att, t, bords, sans = mieux
+        for q, _ in bloc: manquent[q] = [f"{z[0]}‿{z[1]}" for z in sans]
+        b = [0] + bords + [len(x)]; res = []
         for i in range(len(faux)):
             if arabe(bloc[i][1]): res.append(None); continue
             y = x[b[i]:b[i + 1]]; d = max(0, np.flatnonzero(np.abs(y) > .003)[0] - int(.05 * HZ)); idx = [j for j, (k, _) in enumerate(att) if k == i]; y = rogner(y, .12, .003, .05); dur = len(y) / HZ; m = []; avant = 0.0
@@ -145,6 +153,6 @@ def main():
                 if i + 1 < len(mm):
                     g = .3 if re.search(r"[,.:;!?،]\W*$", m) or re.match(r"\W*[,.:;!?]", mm[i + 1][1]) else .05; x.append(np.zeros(int(g * HZ), np.float32)); t0 += int(g * HZ) / HZ
             x = np.concatenate(x).astype(np.float32); s = segs[q]; subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", str(out / f"{s['id']}.flac")], input=x.tobytes(), check=True)
-            h = "".join(w[0] for w in ecouter(x, "fr" if re.search("[a-z]", s["texte"], re.I) else "ar")).strip(); fait.append(dict(s, mots=mots, coupes=coupes, duree=round(len(x) / HZ, 3), entendu=h)); print(s["id"], round(len(x) / HZ, 1), "|", s["texte"], "|", h, flush=True)
+            h = "".join(w[0] for w in ecouter(x, "fr" if re.search("[a-z]", s["texte"], re.I) else "ar")).strip(); fait.append(dict(s, mots=mots, coupes=coupes, liaisons_absentes=manquent.get(q, []), duree=round(len(x) / HZ, 3), entendu=h)); print(s["id"], round(len(x) / HZ, 1), "|", s["texte"], "|", h, flush=True)
     (out / f"part{k}.json").write_text(json.dumps(fait, ensure_ascii=False))
 if __name__ == "__main__": main()

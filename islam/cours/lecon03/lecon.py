@@ -17,7 +17,7 @@ dict(p=1, h="Rappel de la leçon 2", e=[
  ("D'abord, deux questions sur la leçon précédente.", .5),
  ("Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ?", 4.0), ("Il n'y a d'autre divinité que Dieu.", .8),
  ("Et combien d'articles la foi compte-t-elle ?", 4.0),
- ("Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier, et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.", .9)]),
+ ("Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.", .9)]),
 
 dict(p=2, h="Dieu parle", e=[
  dict(t="cit", q=1, a="كَلَّمَ مُوسَى بِكَلَامِهِ", f="« Il a parlé à Moïse avec Sa Parole. »")],
@@ -48,12 +48,12 @@ dict(p=3, h="Pourquoi des envoyés ?", e=[
  s=C1 % 17, d=[
  ("Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ?", .5),
  ("البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ.", .8),
- ("C'est lui « qui leur a envoyé les Prophètes, afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »", .8),
+ ("C'est lui « qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »", .8),
  ("Autrement dit : quand le message est arrivé, personne ne peut plus dire : je ne savais pas.", .9)]),
 dict(p=3, h="Un même message", e=[
  dict(t="cit", q=1, a="وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ ۝٢٥", f="« Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. »", qf=2)],
  s="Coran, sourate 21, verset 25. Trad. M. Hamidullah", d=[
- ("Et quel était leur message ? Le Coran répond, dans la sourate vingt et un.", .4),
+ ("Et quel était leur message ? Le Coran répond dans la sourate vingt et un.", .4),
  ("Écoute, en suivant le texte à l'écran.", .9),
  ("@021025", 1.2),
  ("En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. »", 1.0),
@@ -70,15 +70,15 @@ dict(p=4, h="Le dernier des prophètes", e=[
  s=C1 % 17, d=[
  ("Quatrième partie. Qui est le dernier de ces envoyés ?", .5),
  ("ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ.", .8),
- ("Dieu « a clos la série des Prophètes, et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. »", .6),
+ ("Dieu « a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. »", .6),
  ("Quand on cite son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", .6),
- ("Elle demande à Dieu de répandre sur lui ses bénédictions, et de lui accorder le salut.", .9)]),
+ ("Elle demande à Dieu de répandre sur lui ses bénédictions et de lui accorder le salut.", .9)]),
 dict(p=4, h="Ce que dit le Coran", e=[
  dict(t="cit", q=0, a="مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا ۝٤٠", f="« Muhammad n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » « Allah est Omniscient. »", qf=1)],
  s="Coran, sourate 33, verset 40. Traduction citée en note, رِسَالَة, p. 17 ; fin : M. Hamidullah", d=[
  ("La note du livre renvoie ici à un verset de la sourate trente-trois. Écoute.", .9),
  ("@033040", 1.2),
- ("En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu, et le dernier des prophètes. »", .6),
+ ("En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. »", .6),
  ("Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout.", .7),
  ("Après lui, il n'y a donc plus de nouveau prophète.", .9)]),
 dict(p=4, h="Sa mission", e=[
@@ -100,7 +100,7 @@ dict(p=5, h="Serviteur et envoyé", e=[
  ("Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.", .5),
  ("عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas.", .6),
  ("وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu.", .6),
- ("Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur, et son Envoyé. »", .9)]),
+ ("Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »", .9)]),
 dict(p=5, h="La première moitié", e=[
  dict(t="mot", q=1, a="أَشْهَدُ أَنْ<br>لَا إِلَٰهَ إِلَّا اللَّهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu »"), dict(t="rep", q=1)],
  s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
@@ -123,7 +123,7 @@ dict(p=5, h="Où l'entend-on ?", e=[
  dict(t="pt", q=2, x="Dans l'appel à la prière : « Muhammad est le Messager de Dieu » (chapitre 9, p. 32)")],
  s="رِسَالَة. "+B, d=[
  ("Tu retrouveras ces mots tous les jours.", .4),
- ("Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique, et qu'il n'a point d'associé.", .6),
+ ("Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.", .6),
  ("Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.", .9)]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Le Coran est-il la parole d'un homme ?", y="Non, c'est la parole de Dieu"),

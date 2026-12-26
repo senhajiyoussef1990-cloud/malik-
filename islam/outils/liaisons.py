@@ -20,7 +20,7 @@ def attendues(texte):
         r.append((i, *S[w]))
     return [m[0] for m in M], r
 @functools.lru_cache(None)
-def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", w], capture_output=True, text=True).stdout)
+def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", {"à": "a"}.get(w.lower(), w)], capture_output=True, text=True).stdout)
 class Oreille:
     def __init__(self):
         import torch; from transformers import Wav2Vec2ForCTC; from huggingface_hub import hf_hub_download
@@ -42,7 +42,7 @@ class Oreille:
         for i, c, k in A:
             def avec(a, b): return self.score(L, P[:i] + [a, b] + P[i + 2:])
             a, b = P[i], P[i + 1]; a0 = a[:-1] if a.endswith(c) else a; bo = {"bɔ̃": ["bɔn"]}.get(a0, [])
-            r.append((mots[i], mots[i + 1], c, k, round(max(avec(z, b) for z in [a0 + c] + bo) - avec(a0, b), 1)))
+            r.append((mots[i], mots[i + 1], c, k, round(max([avec(z, b) for z in [a0 + c] + bo] + [avec(a0, c + b)]) - avec(a0, b), 1)))
         return r
 def vers16(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout, np.float32)
 if __name__ == "__main__":

@@ -16,17 +16,17 @@ dict(p=1, h="Rappel de la leçon 1", e=[
  s="رِسَالَة, chapitre 43, p. 130, pour la seconde réponse", d=[
  ("D'abord, un petit rappel. Deux questions sur la leçon précédente.", .5),
  ("Que veut dire le mot عِلْم ?", 4.0), ("C'est la science, le savoir.", .8),
- ("Saluer le premier, est-ce obligatoire, ou recommandé ?", 4.0), ("C'est recommandé. Ce qui est obligatoire, c'est de répondre.", .9)]),
+ ("Saluer le premier, est-ce obligatoire ou recommandé ?", 4.0), ("C'est recommandé. Ce qui est obligatoire, c'est de répondre.", .9)]),
 
 dict(p=2, h="Croire et dire", e=[
  dict(t="cit", q=1, f="« …propositions que la bouche doit exprimer et auxquelles le cœur doit croire. »"),
  dict(t="cit", q=3, a="الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ", f="« …la croyance, que le cœur doit contenir et la bouche proclamer. »")],
  s="رِسَالَة, chapitre 1, titre et premières lignes, p. 13. "+B, d=[
  ("Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit.", .4),
- ("Ce sont des « propositions que la bouche doit exprimer, et auxquelles le cœur doit croire. »", .7),
+ ("Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. »", .7),
  ("Et voici les premiers mots du chapitre.", .4),
  ("الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ.", .8),
- ("« La croyance, que le cœur doit contenir, et la bouche proclamer. »", .7),
+ ("« La croyance, que le cœur doit contenir et la bouche proclamer. »", .7),
  ("Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.", .9)]),
 
 dict(p=2, h="Les six articles de la foi", e=[
@@ -52,7 +52,7 @@ dict(p=3, h="Rien ne lui est comparable", e=[
  s="رِسَالَة, chapitre 1, p. 13. Coran 42:11, cité en note. "+B, d=[
  ("L'auteur précise aussitôt ce que veut dire « unique ».", .4),
  ("وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ.", .8),
- ("« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne, et point d'associé. »", .8),
+ ("« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. »", .8),
  ("Personne n'est comme lui, et personne ne partage sa divinité.", .6),
  ("La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. »", .9)]),
 dict(p=3, h="La sourate 112", e=[
@@ -96,7 +96,7 @@ dict(p=4, h="Il sait ce que chacun porte en lui", e=[
  s="Coran, sourate 50, verset 16. Trad. M. Hamidullah. Cité en note, رِسَالَة, p. 14", d=[
  ("Dieu sait aussi ce que chacun porte en lui. L'auteur reprend ici un verset de la sourate cinquante. Écoute.", .9),
  ("@050016", 1.2),
- ("En voici le sens : « Nous avons effectivement créé l'homme, et Nous savons ce que son âme lui suggère, et Nous sommes plus près de lui que sa veine jugulaire. »", 1.0),
+ ("En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. »", 1.0),
  ("La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.", .9)]),
 dict(p=4, h="Les noms les plus beaux", e=[
  dict(t="lig", q=1, a="السَّمِيع", f="L'Entendant", s="Il entend"),
@@ -137,7 +137,7 @@ dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=5, r=6, x="Peut-on percer l'essence de Dieu ?", y="Non, mais on réfléchit à ses signes")],
  s="Réponses : رِسَالَة, chapitre 1, p. 13", d=[
  ("Terminons par trois questions.", .5),
- ("Première question. Dieu a-t-il un égal, ou un associé ?", 4.0), ("Non. Ni égal, ni associé.", .8),
+ ("Première question. Dieu a-t-il un égal ou un associé ?", 4.0), ("Non. Ni égal ni associé.", .8),
  ("Deuxième question. Que veut dire le mot وَاحِد ?", 4.0), ("Un, unique.", .8),
  ("Troisième question. Peut-on percer l'essence de Dieu ?", 5.0), ("Non. Mais on réfléchit à ses signes.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
@@ -148,7 +148,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Pour la prochaine fois, voici ton travail.", .4),
  ("Répète la phrase que tu viens d'apprendre, en pensant à son sens.", .5),
  ("Et réécoute la sourate cent douze, plusieurs fois.", .6),
- ("Dans la leçon trois, nous continuerons ce chapitre, avec la parole de Dieu, et ses envoyés.", .6),
+ ("Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés.", .6),
  ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py

@@ -23,7 +23,7 @@ Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْ
 
 **Pour qui ce livre a-t-il été écrit ?**
 
-Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée. À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots. « Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions, et aux adultes qui en ont besoin. » C'est donc un livre pour commencer, quel que soit ton âge.
+Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée. À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots. « Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. » C'est donc un livre pour commencer, quel que soit ton âge.
 
 *Source : Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi*
 
@@ -44,13 +44,13 @@ Que dit notre auteur sur le savoir ? Allons au dernier chapitre du livre. وَا
 
 **Quelle science ?**
 
-De quelle science parle-t-il ? Il le précise juste avant. « La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu. C'est celle de la religion de Dieu et de ses préceptes. » Et il dit comment l'étudier. « Tout cela, on devra s'efforcer de le bien comprendre, s'appliquer à l'observer, et à le mettre en pratique. » Comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons.
+De quelle science parle-t-il ? Il le précise juste avant. « La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. » Et il dit comment l'étudier. Tout cela, il faut bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. » Comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons.
 
 *Source : رِسَالَة, chapitre 45, p. 136-137. Trad. L. Bercher, revue par M. Zawi*
 
 **Est-ce une obligation ?**
 
-Apprendre est-il obligatoire ? L'auteur répond, au chapitre quarante. طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا. « La recherche de la science est une obligation d'institution divine, de caractère général. Ceux qui la remplissent en déchargent les autres. » Autrement dit, tout le monde n'a pas à devenir savant. Mais il y a une exception. « Sauf en ce qui concerne les connaissances indispensables à tout fidèle. » Ce sont ces connaissances indispensables que nous allons apprendre.
+Apprendre est-il obligatoire ? L'auteur répond au chapitre quarante. طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا. « La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres. » Autrement dit, tout le monde n'a pas à devenir savant. Mais il y a une exception. « Sauf en ce qui concerne les connaissances indispensables à tout fidèle. » Ce sont ces connaissances indispensables que nous allons apprendre.
 
 *Source : رِسَالَة, chapitre 40, p. 121. Trad. L. Bercher, revue par M. Zawi*
 
@@ -71,13 +71,13 @@ Troisième partie : qu'allons-nous apprendre ? L'introduction du livre donne le 
 
 **Une image de l'auteur**
 
-L'auteur donne ensuite un conseil à celui qui apprend, et à celui qui enseigne. وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ. « Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. » Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien. Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »
+L'auteur donne ensuite un conseil à celui qui apprend et à celui qui enseigne. وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ. « Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. » Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien. Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »
 
 *Source : رِسَالَة, introduction de l'auteur, p. 11. Trad. L. Bercher, revue par M. Zawi*
 
 **L'ordre du livre**
 
-Voici maintenant l'ordre du livre. C'est celui que nous suivrons. D'abord la foi : ce que la bouche exprime, et ce que le cœur croit. Ensuite, la purification : l'ablution, le lavage, l'eau. Puis la prière, qui occupe quinze chapitres. Puis le jeûne, l'aumône obligatoire, et le pèlerinage. Et plus loin, la vie de tous les jours : les bienséances, la nourriture, et le salut. Justement, prenons tout de suite un point pratique dans ces derniers chapitres.
+Voici maintenant l'ordre du livre. C'est celui que nous suivrons. D'abord la foi : ce que la bouche exprime et ce que le cœur croit. Ensuite, la purification : l'ablution, le lavage, l'eau. Puis la prière, qui occupe quinze chapitres. Puis le jeûne, l'aumône obligatoire et le pèlerinage. Et plus loin, la vie de tous les jours : les bienséances, la nourriture et le salut. Justement, prenons tout de suite un point pratique dans ces derniers chapitres.
 
 *Source : رِسَالَة, table des matières, p. 141-144. Trad. L. Bercher, revue par M. Zawi*
 
@@ -104,7 +104,7 @@ Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le
 
 **La réponse la plus complète**
 
-L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction. وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. « Et sur vous le salut, la miséricorde de Dieu, et ses bénédictions. » À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 6 s]
+L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction. وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. « Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. » À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 6 s]
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
@@ -119,7 +119,7 @@ L'auteur ajoute quelques règles de politesse. Celui qui est sur une monture sal
 
 **Vérifions**
 
-Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quels sont les trois domaines à apprendre ? [silence 5 s] La langue, le cœur, et les membres. Troisième question. Saluer le premier, ou répondre au salut : lequel est obligatoire ? [silence 5 s] C'est la réponse au salut.
+Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quels sont les trois domaines à apprendre ? [silence 5 s] La langue, le cœur et les membres. Troisième question. Saluer le premier ou répondre au salut : lequel est obligatoire ? [silence 5 s] C'est la réponse au salut.
 
 *Source : Réponses : رِسَالَة, p. 10 et 130*
 
