@@ -32,7 +32,7 @@ Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet 
 
 **Le savoir, dans le Coran**
 
-Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran. [silence 2 s] En voici le sens : « Lis, au nom de ton Seigneur qui a créé. » Et voici le cinquième verset. [silence 2 s] Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas. Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
+Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran. [Coran 96:1, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé. » Et voici le cinquième verset. [Coran 96:5, récité par Saad Al-Ghamidi] Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas. Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
 
 *Source : Coran, sourate 96, versets 1 et 5. Trad. M. Hamidullah*
 
