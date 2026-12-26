@@ -2,7 +2,7 @@
 """Contrôle des liaisons dans la voix française (« les‿envoyés », « c'est‿une », « en‿arabe »).
 Un modèle qui reconnaît les sons du français compare deux lectures de la phrase, avec et sans la liaison, et dit laquelle on entend.
 Usage : python liaisons.py islam/cours/lecon01 …   (pip install torch transformers ; apt install espeak-ng)"""
-import functools, json, re, subprocess, sys
+import difflib, functools, json, re, subprocess, sys
 from pathlib import Path
 import numpy as np
 V = "aeiouyhàâäéèêëîïôöùûüœæ"; NON = r"(?:onze|oui|huit|haut|hauteur|héros|hors|honte|hasard|haine)\w*"      # pas de liaison devant ces mots
@@ -20,7 +20,7 @@ def attendues(texte):
         r.append((i, *S[w]))
     return [m[0] for m in M], r
 @functools.lru_cache(None)
-def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", {"à": "a"}.get(w.lower(), w)], capture_output=True, text=True).stdout)
+def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", {"à": "a", "y": "i", "fils": "fisse", "tous": "tou"}.get(w.lower(), w)], capture_output=True, text=True).stdout)
 class Oreille:
     def __init__(self):
         import torch; from transformers import Wav2Vec2ForCTC; from huggingface_hub import hf_hub_download
@@ -44,6 +44,19 @@ class Oreille:
             a, b = P[i], P[i + 1]; a0 = a[:-1] if a.endswith(c) else a; bo = {"bɔ̃": ["bɔn"]}.get(a0, [])
             r.append((mots[i], mots[i + 1], c, k, round(max([avec(z, b) for z in [a0 + c] + bo] + [avec(a0, c + b)]) - avec(a0, b), 1)))
         return r
+def simple(p):
+    """sons ramenés à l'essentiel : on compare des mots, pas des accents"""
+    for u, v in (("nj", "ɲ"), ("œ̃", "I"), ("ɛ̃", "I"), ("ɑ̃", "A"), ("ɔ̃", "O"), ("ɔ̃", "O")): p = p.replace(u, v)
+    return "".join({"ɛ": "e", "ɔ": "o", "ɑ": "a", "œ": "ø", "ɥ": "y", "ə": "", "ʁ": "r", "ɹ": "r", "ɾ": "r", "g": "ɡ", "ŋ": "n", "ː": "", "h": ""}.get(c, c) for c in p if c not in "\u0303 ")
+def mal_dits(texte, entendu):
+    """mots dont les sons entendus s'écartent nettement de la prononciation attendue -> [(mot, attendu, entendu)]"""
+    mots = attendues(texte)[0]; P = [simple(sons(m)) for m in mots]; E = simple(entendu); A = "".join(P); place = [None] * len(A); r, o = [], 0
+    for i, j, n in difflib.SequenceMatcher(None, A, E, autojunk=False).get_matching_blocks():
+        for k in range(n): place[i + k] = j + k
+    for m, p in zip(mots, P):
+        ok = sum(x is not None for x in place[o:o + len(p)]); avant = [x for x in place[:o] if x is not None]; o += len(p); apres = [x for x in place[o:] if x is not None]
+        if p and (ok / len(p) < .7 or len(p) <= 3 and ok < len(p)): r.append((m, p, E[(avant[-1] + 1 if avant else 0):(apres[0] if apres else len(E))]))
+    return r
 def vers16(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout, np.float32)
 if __name__ == "__main__":
     from fondre import morceaux, lire
@@ -57,6 +70,7 @@ if __name__ == "__main__":
                 if len(y) < 4000: continue
                 E = O.entendre(y, t)
                 print("SONS", d.name, s["id"], t.strip(), "->", O.transcrire(y))
+                for z in mal_dits(t, O.transcrire(y)): print("SON ?", d.name, s["id"], f"{z[0]} : attendu {z[1]}, entendu {z[2]}")
                 for r in E: T.append(r); print("LIAISON", d.name, s["id"], f"{r[0]}‿{r[1]}", "force", r[3], "avance", r[4], "" if r[4] > 0 else "MANQUE")
                 # témoins : liaisons interdites, qui ne doivent jamais s'entendre
                 def faux(M): return [(k, c, 0) for k, (u, v) in enumerate(zip(M, M[1:])) for c in "tn" if v[0].lower() in V and v.lower() != "y" and u.lower() in ("et", "coran", "leçon", "mot", "livre", "lui")]

@@ -1,0 +1,361 @@
+{
+ "numero": 5,
+ "titre": "La foi, en paroles et en actes",
+ "plan": [
+  "Rappel",
+  "Qu'est-ce que la foi ?",
+  "L'intention",
+  "Ce que croit le musulman",
+  "Pratique : chaque jour"
+ ],
+ "recitations": [
+  {
+   "apres": "t09p0",
+   "verset": "014027",
+   "silence": 1.2
+  }
+ ],
+ "phon": {
+  "أَبُو بَكْرٍ": "Aboû Bakr",
+  "إِخْلَاصٌ بِالقَلْبِ": "ikhlâsoun bi l-qalb",
+  "التَّوْبَة": "at-tawba",
+  "الحَمْدُ لِلَّهِ": "al-hamdou li-Llâh",
+  "السَّلَامُ عَلَيْكُم": "as-salâmou ‘alaykoum",
+  "اللَّه": "Allâh",
+  "بِسْمِ اللَّهِ": "bismi Llâh",
+  "ثُمَّ عَلِيٌّ": "thoumma ‘Alî",
+  "ثُمَّ عُثْمَانُ": "thoumma ‘Outhmân",
+  "ثُمَّ عُمَرُ": "thoumma ‘Oumar",
+  "رِسَالَة": "Risâla",
+  "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "salla Llâhou ‘alayhi wa sallam",
+  "عَلِيٌّ": "‘Alî",
+  "عَمَلٌ بِالجَوَارِحِ": "‘amaloun bi l-jawârih",
+  "عُثْمَانُ": "‘Outhmân",
+  "عُمَرُ": "‘Oumar",
+  "قَوْلٌ بِاللِّسَانِ": "qawloun bi l-lisân",
+  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
+  "نِيَّة": "niyya",
+  "وَأَنَّ الإِيمَانَ قَوْلٌ بِاللِّسَانِ وَإِخْلَاصٌ بِالقَلْبِ وَعَمَلٌ بِالجَوَارِحِ": "wa anna l-îmâna qawloun bi l-lisân, wa ikhlâsoun bi l-qalb, wa ‘amaloun bi l-jawârih",
+  "وَأَنَّ عَلَى العِبَادِ حَفَظَةً يَكْتُبُونَ أَعْمَالَهُمْ": "wa anna ‘ala l-‘ibâdi hafadhatan yaktouboûna a‘mâlahoum",
+  "وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ": "wa annahou lâ yakfourou ahadoun bi-dhanbin min ahli l-qibla",
+  "وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ": "wa lâ qawloun wa ‘amaloun illâ bi-niyya",
+  "يَرْحَمُكَ اللَّهُ": "yarhamouka Llâh",
+  "يَزِيدُ بِزِيَادَةِ الأَعْمَالِ وَيَنْقُصُ بِنَقْصِهَا": "yazîdou bi-ziyâdati l-a‘mâl, wa yanqousou bi-naqsihâ",
+  "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّـٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ ۝٢٧": "Youthabbitou Llâhou lladhîna âmanoû bi l-qawli th-thâbiti fi l-hayâti d-dounyâ wa fi l-âkhira, wa youdillou Llâhou dh-dhâlimîn, wa yaf‘alou Llâhou mâ yachâ’."
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُم",
+     "f": "Bienvenue dans la cinquième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 5",
+     "x": "La foi,<br>en paroles et en actes",
+     "s": "Lecture guidée de la رِسَالَة, fin du chapitre 1"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 4",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot التَّوْبَة ?",
+     "y": "Le repentir"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que pèseront les balances, au Jour Dernier ?",
+     "y": "Les actions des hommes"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 41, p. 126, et chapitre 1, p. 19"
+  },
+  {
+   "p": 2,
+   "h": "Trois parties",
+   "e": [
+    {
+     "t": "tri",
+     "q": 1,
+     "m": [
+      [
+       "قَوْلٌ بِاللِّسَانِ",
+       "« en paroles »",
+       3
+      ],
+      [
+       "إِخْلَاصٌ بِالقَلْبِ",
+       "« en dévotion<br>du cœur »",
+       4
+      ],
+      [
+       "عَمَلٌ بِالجَوَارِحِ",
+       "« en actes<br>des membres »",
+       5
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Elle augmente, elle diminue",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "يَزِيدُ بِزِيَادَةِ الأَعْمَالِ<br>وَيَنْقُصُ بِنَقْصِهَا",
+     "f": "« elle augmente ou diminue en proportion des œuvres »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Pas d'acte sans intention",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ",
+     "f": "« aucune parole et aucun acte ne valent que par l'intention »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Une parole du Prophète",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "",
+     "f": "« Les actions ne valent que par les intentions qui les motivent. Chacun ne sera rétribué que selon son intention. »"
+    }
+   ],
+   "s": "Hadith rapporté par al-Boukhari et Mouslim, cité en note, رِسَالَة, p. 20"
+  },
+  {
+   "p": 3,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "نِيَّة",
+     "f": "l'intention"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du passage lu, رِسَالَة, chapitre 1"
+  },
+  {
+   "p": 4,
+   "h": "La faute n'efface pas la foi",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ<br>مِنْ أَهْلِ القِبْلَةِ",
+     "f": "« le péché ne suffit point à rendre les Musulmans infidèles »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La parole ferme",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّـٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ ۝٢٧",
+     "f": "« Allah affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. Tandis qu'Il égare les injustes. Et Allah fait ce qu'Il veut. »",
+     "qf": 1
+    }
+   ],
+   "s": "Coran, sourate 14, verset 27. Trad. M. Hamidullah. Cité dans la رِسَالَة, p. 20-21"
+  },
+  {
+   "p": 4,
+   "h": "Les anges qui écrivent",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنَّ عَلَى العِبَادِ حَفَظَةً<br>يَكْتُبُونَ أَعْمَالَهُمْ",
+     "f": "« toutes créatures ont des gardiens qui enregistrent leurs actions »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 21. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Les compagnons du Prophète",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "أَبُو بَكْرٍ",
+     "f": "Le premier calife",
+     "s": ""
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "عُمَرُ",
+     "f": "Le deuxième calife",
+     "s": ""
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "عُثْمَانُ",
+     "f": "Le troisième calife",
+     "s": ""
+    },
+    {
+     "t": "lig",
+     "q": 4,
+     "a": "عَلِيٌّ",
+     "f": "Le quatrième calife",
+     "s": ""
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 21. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Avant de manger ou de boire",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "بِسْمِ اللَّهِ",
+     "f": "« au nom de Dieu »"
+    },
+    {
+     "t": "rep",
+     "q": 2
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Après avoir mangé",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "الحَمْدُ لِلَّهِ",
+     "f": "« Louange à Dieu »"
+    },
+    {
+     "t": "rep",
+     "q": 2
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Quand quelqu'un éternue",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "الحَمْدُ لِلَّهِ",
+     "f": "« Louange à Dieu »",
+     "s": "Dit par celui qui éternue"
+    },
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "يَرْحَمُكَ اللَّهُ",
+     "f": "« Dieu te fasse miséricorde ! »",
+     "s": "Répondu par celui qui l'entend"
+    },
+    {
+     "t": "rep",
+     "q": 2
+    }
+   ],
+   "s": "رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quelles sont les trois parties de la foi ?",
+     "y": "La parole, le cœur, les actes"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que veut dire le mot نِيَّة ?",
+     "y": "L'intention"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Que dit-on avant de manger ?",
+     "y": "بِسْمِ اللَّهِ"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 1, p. 20, et chapitre 42, p. 129"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Dire بِسْمِ اللَّهِ avant chaque repas, et الحَمْدُ لِلَّهِ après"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Retenir le mot نِيَّة"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 6",
+     "x": "Chapitres 2 à 4 : les ablutions"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 2 à 4, p. 22-28. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

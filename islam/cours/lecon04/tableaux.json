@@ -1,0 +1,344 @@
+{
+ "numero": 4,
+ "titre": "Le Jour Dernier",
+ "plan": [
+  "Rappel",
+  "L'Heure",
+  "Le jugement",
+  "Le Paradis et l'Enfer",
+  "Pratique : le repentir"
+ ],
+ "recitations": [
+  {
+   "apres": "t06p0",
+   "verset": "099007-099008",
+   "silence": 1.2
+  },
+  {
+   "apres": "t08p0",
+   "verset": "084007-084009",
+   "silence": 1.2
+  }
+ ],
+ "phon": {
+  "أَسْتَغْفِرُكَ": "astaghfirouk",
+  "أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ": "astaghfirouka wa atoûbou ilayk",
+  "التَّوْبَة": "at-tawba",
+  "الجَنَّة": "al-janna",
+  "السَّلَامُ عَلَيْكُم": "as-salâmou ‘alaykoum",
+  "الصِّرَاط": "as-sirât",
+  "خَلَقَ الجَنَّةَ فَأَعَدَّهَا دَارَ خُلُودٍ لِأَوْلِيَائِهِ": "khalaqa l-jannata fa-a‘addahâ dâra khouloûdin li-awliyâ’ih",
+  "رَسُول": "rasoûl",
+  "رِسَالَة": "Risâla",
+  "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "salla Llâhou ‘alayhi wa sallam",
+  "فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ ۝٧ فَسَوۡفَ يُحَاسَبُ حِسَابٗا يَسِيرٗا ۝٨ وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورٗا ۝٩": "Fa-ammâ man oûtiya kitâbahou bi-yamînih. Fa-sawfa youhâsabou hisâban yasîrâ. Wa yanqalibou ilâ ahlihi masroûrâ.",
+  "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ ۝٧ وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ ۝٨": "Faman ya‘mal mithqâla dharratin khayran yarah. Wa man ya‘mal mithqâla dharratin charran yarah.",
+  "مُحَمَّد": "Mouhammad",
+  "وَأَتُوبُ إِلَيْكَ": "wa atoûbou ilayk",
+  "وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا": "wa anna s-sâ‘ata âtiyatoun lâ rayba fîhâ",
+  "وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ": "wa anna s-sirâta haqq, yajoûzouhou l-‘ibâdou bi-qadri a‘mâlihim",
+  "وَأَنَّ اللَّهَ يَبْعَثُ مَنْ يَمُوتُ كَمَا بَدَأَهُمْ يَعُودُونَ": "wa anna Llâha yab‘athou man yamoût, kamâ bada’ahoum ya‘oûdoûn",
+  "وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ": "wa toûda‘ou l-mawâzînou li-wazni a‘mâli l-‘ibâd",
+  "وَخَلَقَ النَّارَ فَأَعَدَّهَا دَارَ خُلُودٍ لِمَنْ كَفَرَ بِهِ": "wa khalaqa n-nâra fa-a‘addahâ dâra khouloûdin liman kafara bih",
+  "وَصَفَحَ لَهُمْ بِالتَّوْبَةِ عَنْ كَبَائِرِ السَّيِّئَاتِ": "wa safaha lahoum bi t-tawbati ‘an kabâ’iri s-sayyi’ât",
+  "وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ": "wa you’tawna sahâ’ifahoum bi-a‘mâlihim"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُم",
+     "f": "Bienvenue dans la quatrième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 4",
+     "x": "Le Jour Dernier",
+     "s": "Lecture guidée de la رِسَالَة, suite du chapitre 1"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 3",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot رَسُول ?",
+     "y": "Envoyé, messager"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Qui est le dernier des prophètes ?",
+     "y": "Muhammad"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17"
+  },
+  {
+   "p": 2,
+   "h": "L'Heure arrive",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا",
+     "f": "« l'Heure arrivera inéluctablement »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Le retour à la vie",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنَّ اللَّهَ يَبْعَثُ مَنْ يَمُوتُ<br>كَمَا بَدَأَهُمْ يَعُودُونَ",
+     "f": "« Dieu ressuscitera les morts », « ils redeviendront tels qu'il les avait créés »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La balance",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَتُوضَعُ المَوَازِينُ<br>لِوَزْنِ أَعْمَالِ العِبَادِ",
+     "f": "« les balances seront disposées pour peser les actions des hommes »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le poids d'un atome",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ ۝٧ وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ ۝٨",
+     "f": "« Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. »",
+     "qf": 1
+    }
+   ],
+   "s": "Coran, sourate 99, versets 7 et 8. Trad. M. Hamidullah. Verset 7 cité dans la رِسَالَة, p. 17"
+  },
+  {
+   "p": 3,
+   "h": "Le livre de chacun",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ",
+     "f": "« les hommes recevront les feuillets où sont inscrites leurs actions »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Dans la main droite",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ ۝٧ فَسَوۡفَ يُحَاسَبُ حِسَابٗا يَسِيرٗا ۝٨ وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورٗا ۝٩",
+     "f": "« Celui qui recevra son livre en sa main droite sera soumis à un jugement facile, et retournera réjoui auprès de sa famille. »",
+     "qf": 1
+    }
+   ],
+   "s": "Coran, sourate 84, versets 7 à 9. Cités en note, رِسَالَة, p. 19"
+  },
+  {
+   "p": 4,
+   "h": "Le Paradis",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "خَلَقَ الجَنَّةَ<br>فَأَعَدَّهَا دَارَ خُلُودٍ لِأَوْلِيَائِهِ",
+     "f": "« a créé le Paradis et l'a réservé comme éternelle demeure pour ses fidèles »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "L'Enfer",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَخَلَقَ النَّارَ فَأَعَدَّهَا دَارَ خُلُودٍ لِمَنْ كَفَرَ بِهِ",
+     "f": "« a créé l'Enfer », pour « ceux qui ne croient point en Lui et qui s'écartent de la voie droite »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le pont",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنَّ الصِّرَاطَ حَقٌّ<br>يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ",
+     "f": "« son franchissement par les hommes est fonction de leurs œuvres »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Dieu pardonne",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَصَفَحَ لَهُمْ بِالتَّوْبَةِ<br>عَنْ كَبَائِرِ السَّيِّئَاتِ",
+     "f": "« multiplier pour ses serviteurs Croyants le mérite de leurs bonnes actions », « être indulgent pour leurs fautes graves s'ils s'en repentent »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "التَّوْبَة",
+     "f": "le repentir"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré des passages lus, رِسَالَة, chapitres 1 et 41"
+  },
+  {
+   "p": 5,
+   "h": "Comment se repentir ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« réparer ses torts »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« éviter les choses prohibées »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« avoir le ferme propos de ne plus pécher »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 41, p. 126-127. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ne jamais désespérer",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "",
+     "f": "« Qu'il ne désespère point de la miséricorde de Dieu. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 41, p. 127. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Demander pardon",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+     "f": "« Je sollicite ton pardon et t'adresse ma repentance »"
+    },
+    {
+     "t": "rep",
+     "q": 2
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que pèseront les balances ?",
+     "y": "Les actions des hommes"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Un tout petit bien sera-t-il oublié ?",
+     "y": "Non, même du poids d'un atome"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Que veut dire le mot التَّوْبَة ?",
+     "y": "Le repentir"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 1, p. 17 et 19"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Dire أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ avant de dormir"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Retenir le mot التَّوْبَة"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 5",
+     "x": "Fin du chapitre 1 : la foi, en paroles et en actes"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20-21. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

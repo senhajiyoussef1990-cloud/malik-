@@ -26,4 +26,4 @@ jobs:
       - run: |
           python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -q transformers numpy
-      - run: for d in islam/cours/lecon*/; do python islam/outils/liaisons.py "$d" & done; wait
+      - run: for d in islam/cours/lecon*/; do python islam/outils/liaisons.py "$d" > "$(basename $d).txt" & done; wait; cat lecon*.txt

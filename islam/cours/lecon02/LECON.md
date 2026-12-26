@@ -97,7 +97,7 @@ Comment connaître Dieu, alors ? Par ses noms. Le livre dit qu'à lui « apparti
 
 **La phrase qui résume tout**
 
-Cinquième partie : la pratique. Le cœur croit en un Dieu unique. Que dit la langue ? لَا إِلَٰهَ إِلَّا اللَّهُ. Cette phrase a deux moitiés. La première : il n'y a pas de divinité. La seconde : sauf Dieu. Notre livre la traduit par ces mots : « Il n'y a d'autre divinité que Dieu. »
+Cinquième partie : la pratique. Le cœur croit en un seul Dieu. Que dit la langue ? لَا إِلَٰهَ إِلَّا اللَّهُ. Cette phrase a deux moitiés. La première : il n'y a pas de divinité. La seconde : sauf Dieu. Notre livre la traduit par ces mots : « Il n'y a d'autre divinité que Dieu. »
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 

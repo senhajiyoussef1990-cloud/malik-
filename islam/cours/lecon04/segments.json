@@ -1,0 +1,440 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans la quatrième leçon.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "À la fin de cette leçon, tu sauras ce que répond notre livre, et tu apprendras une phrase pour demander pardon à Dieu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Que veut dire le mot رَسُول ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Envoyé, messager.",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Et qui est le dernier des prophètes ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "C'est مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "silence": 0.9
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie : l'Heure. C'est ainsi que le livre appelle le Jour Dernier.",
+  "silence": 0.5
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا.",
+  "silence": 0.8
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "« L'Heure arrivera inéluctablement. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Rien ne peut donc l'empêcher. Et le texte arabe précise : il n'y a là aucun doute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "Et quand viendra-t-elle ? Le livre ne donne pas de date.",
+  "silence": 0.9
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Que se passera-t-il ce jour-là ?",
+  "silence": 0.4
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "وَأَنَّ اللَّهَ يَبْعَثُ مَنْ يَمُوتُ كَمَا بَدَأَهُمْ يَعُودُونَ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "« Dieu ressuscitera les morts. » « Ils redeviendront tels qu'il les avait créés. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Ressusciter, c'est revenir à la vie. Celui qui nous a créés une première fois nous fera revenir.",
+  "silence": 0.9
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie : le jugement. Le livre dit que nos actions seront pesées.",
+  "silence": 0.5
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "« Les balances seront disposées pour peser les actions des hommes. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Ce qui compte ce jour-là, ce sont donc nos actes.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Même un tout petit geste ? Le livre cite ici la sourate quatre-vingt-dix-neuf. Écoute, en suivant le texte à l'écran.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Aucun bien n'est perdu, même le plus petit. Et aucun mal n'est oublié.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Chacun recevra aussi le compte de sa vie, par écrit.",
+  "silence": 0.4
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "« Les hommes recevront les feuillets où sont inscrites leurs actions. »",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "La note du livre cite la sourate quatre-vingt-quatre. Écoute.",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "En voici le sens : « Celui qui recevra son livre en sa main droite sera soumis à un jugement facile, et retournera réjoui auprès de sa famille. »",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Quatrième partie. Où va-t-on ensuite ? D'abord, le Paradis.",
+  "silence": 0.5
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "خَلَقَ الجَنَّةَ فَأَعَدَّهَا دَارَ خُلُودٍ لِأَوْلِيَائِهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Dieu « a créé le Paradis et l'a réservé comme éternelle demeure pour ses fidèles. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "En arabe, le Paradis se dit الجَنَّة. Une demeure éternelle, c'est une maison où l'on reste pour toujours.",
+  "silence": 0.9
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Puis le livre parle de l'Enfer.",
+  "silence": 0.4
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "وَخَلَقَ النَّارَ فَأَعَدَّهَا دَارَ خُلُودٍ لِمَنْ كَفَرَ بِهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Dieu « a créé l'Enfer », pour « ceux qui ne croient point en Lui et qui s'écartent de la voie droite. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Le livre le dit clairement, et nous te le lisons tel quel. Mais le juge, c'est Dieu. Ce n'est pas nous.",
+  "silence": 0.9
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط.",
+  "silence": 0.5
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "« Son franchissement par les hommes est fonction de leurs œuvres. » Là encore, ce sont les actes qui comptent.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Cinquième partie : la pratique. Et si l'on a mal agi ? Le livre répond aussitôt.",
+  "silence": 0.5
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "وَصَفَحَ لَهُمْ بِالتَّوْبَةِ عَنْ كَبَائِرِ السَّيِّئَاتِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Dieu a décidé de « multiplier pour ses serviteurs Croyants le mérite de leurs bonnes actions. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Et d'« être indulgent pour leurs fautes graves s'ils s'en repentent. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Le bien est multiplié. La faute, elle, peut être pardonnée.",
+  "silence": 0.9
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Le mot de cette leçon est التَّوْبَة. C'est le repentir.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Écoute, puis répète : التَّوْبَة.",
+  "silence": 3.0
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Encore une fois : التَّوْبَة.",
+  "silence": 3.0
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Comment fait-on ? L'auteur l'explique vers la fin du livre, en trois points.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Un : « réparer ses torts. » Si tu as pris quelque chose, tu le rends.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Deux : « éviter les choses prohibées. » On arrête de mal faire.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Trois : « avoir le ferme propos de ne plus pécher. » On décide vraiment de ne pas recommencer.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Et l'auteur donne au croyant ce conseil.",
+  "silence": 0.4
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "« Qu'il ne désespère point de la miséricorde de Dieu. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Quoi que tu aies fait, tu peux donc toujours revenir vers lui.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.",
+  "silence": 0.5
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "À toi. D'abord le début : أَسْتَغْفِرُكَ.",
+  "silence": 3.0
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Puis la fin : وَأَتُوبُ إِلَيْكَ.",
+  "silence": 3.0
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "Et maintenant, la phrase entière : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
+  "silence": 4.5
+ },
+ {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
+  "silence": 4.5
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Que pèseront les balances ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Les actions des hommes.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Un tout petit bien sera-t-il oublié ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Non. Même du poids d'un atome, il sera compté.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Que veut dire le mot التَّوْبَة ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Le repentir.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Le soir, avant de dormir, répète la phrase que tu viens d'apprendre.",
+  "silence": 0.5
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et retiens le mot التَّوْبَة.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon cinq, nous finirons ce chapitre. Nous verrons que la foi se dit et se vit.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "silence": 2.0
+ }
+]

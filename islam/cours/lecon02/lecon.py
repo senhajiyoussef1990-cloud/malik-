@@ -112,7 +112,7 @@ dict(p=5, h="La phrase qui résume tout", e=[
  dict(t="lig", q=2, a="لَا إِلَٰهَ", f="Il n'y a pas de divinité", s="Première moitié : on écarte tout le reste"),
  dict(t="lig", q=3, a="إِلَّا اللَّهُ", f="sauf Dieu", s="Seconde moitié : on affirme Dieu seul")],
  s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
- ("Cinquième partie : la pratique. Le cœur croit en un Dieu unique. Que dit la langue ?", .5),
+ ("Cinquième partie : la pratique. Le cœur croit en un seul Dieu. Que dit la langue ?", .5),
  ("لَا إِلَٰهَ إِلَّا اللَّهُ.", .8),
  ("Cette phrase a deux moitiés. La première : il n'y a pas de divinité.", .5),
  ("La seconde : sauf Dieu.", .5),
