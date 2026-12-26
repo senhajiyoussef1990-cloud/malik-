@@ -5,7 +5,7 @@ import sys, os, json, subprocess, shutil, re, numpy as np, torch, librosa, sound
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS; from chatterbox.models.s3gen import S3GEN_SR as SR; from meme_voix_ref import REF, son
 import grok_plans as GP; from hache import mesure, lire as lire16
 EP = int(sys.argv[1]); K = sys.argv[2:]; TX = {l["id"]: l for l in json.load(open(f"{GP.R_}{GP.DOS[EP]}/lignes.json"))}; REFV = {"mouton": "mouton", "renard": "renard", "narr": "narrateur"}; TMP = "/tmp/claude-0/s/045238460676/scratchpad/vt"; os.makedirs(TMP, exist_ok=True); GR = [int(g) for g in os.environ.get("GRAINES", "1,2,3").split(",")]
-DIT = {"50 %": "cinquante pour cent", "2026": "deux mille vingt-six", "’": "'", "…": ","}
+DIT = {"50 %": "cinquante pour cent", "2026": "deux mille vingt-six", "2025": "deux mille vingt-cinq", "516": "cinq cent seize", "’": "'", "…": ","}
 def dit(t):
     for a, b in DIT.items(): t = t.replace(a, b)
     return re.sub(r"\s+([,.])", r"\1", t)
