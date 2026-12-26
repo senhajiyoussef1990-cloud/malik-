@@ -8,8 +8,9 @@ from assemble_clips_outils import agrandi
 # épisode : (plan, image, zoom, centre x, centre y, titre jaune, taille, titre de la story, taille)
 COUV = {34: (1, 80, 1.14, 590, 1010, "SEULEMENT 1,99 € ?", 122, "LE COLIS BLOQUÉ", 118),
         35: (1, 30, 1.0, 540, 960, "L’IA TE FLATTE ?", 138, "TOUJOURS D’ACCORD ?", 98),
+        36: (1, 40, 1.0, 540, 960, "LIVRAISON OFFERTE ?", 118, "12 € DE CHAUSSETTES", 96),
         39: (1, 98, 1.14, 590, 1010, "C’EST QUI, « MOI » ?", 122, "MON NOUVEAU NUMÉRO", 102)}
-BULLE = {35: ("MON INTELLIGENCE ARTIFICIELLE", "Quelle excellente question !", "C’est toi qui as raison."), 39: ("NUMÉRO INCONNU", "Coucou ! Mon téléphone est cassé.", "Voici mon nouveau numéro"), 34: ("NOUVEAU MESSAGE", "Votre colis est bloqué.", "Payez 1,99 € pour le recevoir.")}
+BULLE = {36: ("TON PANIER", "Plus que 12 € d’achat", "pour la livraison offerte !"), 35: ("MON INTELLIGENCE ARTIFICIELLE", "Quelle excellente question !", "C’est toi qui as raison."), 39: ("NUMÉRO INCONNU", "Coucou ! Mon téléphone est cassé.", "Voici mon nouveau numéro"), 34: ("NOUVEAU MESSAGE", "Votre colis est bloqué.", "Payez 1,99 € pour le recevoir.")}
 def bulle(im, ep):
     i, d, k = HB.toile(1000, 310); d.rounded_rectangle([10 * k, 10 * k, 990 * k, 300 * k], 46 * k, fill=(250, 250, 250, 255), outline=HB.ENCRE + (255,), width=6 * k)
     from PIL import ImageFont
