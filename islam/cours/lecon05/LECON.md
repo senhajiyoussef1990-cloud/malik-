@@ -142,4 +142,5 @@ Pour la prochaine fois, voici ton travail. À chaque repas, utilise les deux for
 - « La parole ferme » expliquée par لَا إِلَٰهَ إِلَّا اللَّهُ vient de la note 2 de la page 21. « Ce qu'ils écrivent, c'est le livre que chacun recevra » vient de la note 2 de la page 19.
 - Le livre dit que بِسْمِ اللَّهِ avant de manger est une obligation (فَوَاجِبٌ عَلَيْكَ). Beaucoup de malikites la disent recommandée. Faut-il nuancer ?
 - La réponse de celui qui a éternué (« Dieu vous dirige dans la voie droite… ») n'est pas donnée. Faut-il l'ajouter ?
+- لَا يَكْفُرُ : nous avons suivi la traduction (« rendre infidèles »). Faut-il lire لَا يُكَفَّرُ (« n'est déclaré mécréant ») ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

@@ -1,5 +1,5 @@
 [
- "'(Bercher|Zawi|Hamad|Duraihim|Hamidullah|Trad|Abî|Zayd|Zayd al|Ibn|Qayrawânî|shahada|Ghamidi|Malik|Risâla|al)'",
+ "'(Bercher|Zawi|Hamad|Duraihim|Hamidullah|Trad|Abî|Zayd|Zayd al|Ibn|Qayrawânî|shahada|Ghamidi|Malik|Risâla|al|Boukhari|Mouslim)'",
  "la Malik",
  "PAS_DE_VIRGULE.*([uU]n, unique|chapitres 9 et 10)",
  "VIRGULE_DEBUT.*Puis il ajoute",
@@ -15,5 +15,14 @@
  "AR AR_HOMOPHONES_REPLACE.*الحجة عليهم",
  "AR AR_DIACRITICS_REPLACE.*ثم ختم الرسالة",
  "AR AR_SIMPLE_REPLACE.*أن لا إله إلا الله",
- "AR typo_000_tanwin_nasb2"
+ "AR typo_000_tanwin_nasb2",
+ "OU_LEQUEL",
+ "PRONOMS_PERSONNELS_MINUSCULE.*qu'Il",
+ "PAS_DE_VIRGULE.*Malik, chapitres \\d",
+ "AR grammar_0011_notjazem",
+ "AR syntax_125_mobtadaa",
+ "VIRGULE_DEBUT.*Puis on fait",
+ "DETERMINER_SENT_END.*chapitres 2 et 4",
+ "DE_A.*Une demande à Dieu",
+ "AR HUNSPELL.*الاستنثار"
 ]
