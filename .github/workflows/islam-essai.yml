@@ -1,0 +1,12 @@
+name: Islam — essai de la voix arabe
+on: { push: { branches: [islam-malikite], paths: ['.github/workflows/islam-essai.yml', 'islam/outils/essai_arabe.py'] } }
+jobs:
+  essai:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: python -m pip install -q edge-tts && python islam/outils/essai_arabe.py sons
+      - uses: actions/upload-artifact@v4
+        with: { name: essai, path: sons }
