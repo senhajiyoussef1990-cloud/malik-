@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
-"""Formules de la foi dites par un vrai lecteur (Hamad Al-Duraihim, recueil Hisn al-Mouslim), à la place de la voix de synthèse.
+"""Formules de la foi dites par de vrais lecteurs, à la place de la voix de synthèse.
 Comme les récitations, ces sons restent hors du dépôt : ils sont pris sur archive.org et glissés au montage.
 Chaque extrait est une phrase entière, prise entre deux respirations ; on garde la fin naturelle du son."""
 import json, re, shutil, subprocess
 import numpy as np
 from fondre import lire, ecrire, HZ, AR
-SOURCE = "https://archive.org/download/mp3-smart-muzakir/{}.mp3"
-FORMULES = {"لا اله الا الله": (245, 3.86, 8.05, .9, 1.3, 2.5, 7), "صلي الله عليه وسلم": (250, .66, 3.3, .7, .2, 1.2, 1),
-            "اشهد ان لا اله الا الله واشهد ان محمدا عبده ورسوله": (52, 25.15, 33.28, .5, 0, 1, 0),
-            "اشهد ان لا اله الا الله": (52, 25.15, 28.98, .5, 0, 1, 0), "واشهد ان محمدا عبده ورسوله": (52, 28.95, 33.28, .5, 0, 1, 0),
-            "بسم الله": (178, 6.94, 8.6, .6, .4, .75, 9), "يرحمك الله": (188, 11.48, 13.9, .7, 1.1, 1.6, 8),
-            "اشهد ان لا اله الا الله وحده لا شريك له واشهد ان محمدا عبده ورسوله": (13, 7.22, 17.16, .3, 0, 1, 0),
-            "اللهم اجعلني من التوابين واجعلني من المتطهرين": (14, 1.1, 7.0, .5, 0, 1, 0),
-            "استغفرك واتوب اليك": (15, 8.3, 11.7, .5, 0, 1, 0)}
+H, C = "HisnulMuslimAudio_201510/n{}", "Shahadah/Shahadah.ogg"     # recueil Hisn al-Mouslim (lecteur non nommé) ; shahada seule (lecteur non nommé)
+S1, S2 = "اشهد ان لا اله الا الله", "واشهد ان محمدا رسول الله"
+FORMULES = {S1: (C, .3, 3.55, .1, 0, 1, 0), S2: (C, 3.7, 6.93, .1, 0, 1, 0), S1 + " " + S2: (C, .3, 6.93, .1, 0, 1, 0),
+            "لا اله الا الله": (H.format("245.mp3"), 1.86, 4.7, .4, 0, 1, 0), "بسم الله": (H.format("10.mp3"), .08, 1.96, .4, 0, 1, 0),
+            "يرحمك الله": (H.format("182.mp3"), 1.92, 3.95, .4, 0, 1, 0), "استغفرك واتوب اليك": (H.format("190.mp3"), 6.2, 8.58, .3, 0, 1, 0),
+            S1 + " وحده لا شريك له واشهد ان محمدا عبده ورسوله": (H.format("13.mp3"), .06, 8.62, .4, 0, 1, 0),
+            "اللهم اجعلني من التوابين واجعلني من المتطهرين": (H.format("14.mp3"), .06, 5.68, .4, 0, 1, 0)}
 # fichier, début, fin, fondu de sortie ; puis montée douce du volume (de, à, dB) : le lecteur baisse la voix sur le dernier mot
 nu = lambda s: re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", s).replace("ى", "ي")).strip()
 def extrait(cle, dossier):
-    n, d, f, fondu, m0, m1, db = FORMULES[cle]; dossier.mkdir(parents=True, exist_ok=True); p = dossier / f"formule{n}.mp3"
-    if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), SOURCE.format(n)], check=True)
+    n, d, f, fondu, m0, m1, db = FORMULES[cle]; dossier.mkdir(parents=True, exist_ok=True); p = dossier / n.replace("/", "-")
+    if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + n], check=True)
     x = lire(p)[int(d * HZ):int(f * HZ)].copy(); x *= 10 ** (np.interp(np.arange(len(x)) / HZ, [m0, m1], [0, db]) / 20); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(fondu * HZ)
     x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b) ** 2; return x
 def humaines(voix, dossier, tmp):

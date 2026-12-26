@@ -117,13 +117,13 @@ Tous ces gestes ont-ils la même force ? Non. Le livre les range en deux groupes
 
 Cinquième partie. Qu'est-ce que l'on dit après ? C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Au milieu, on ajoute que Dieu est « seul » et « qu'il n'a point d'associé. » À la fin, on dit que le Prophète est « son serviteur et son Envoyé. » Pour celui qui fait bien ses ablutions et dit ces paroles, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »
 
-*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 
 **Une demande à Dieu**
 
 Des savants recommandent aussi cette demande. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ. Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. » Tu reconnais التَّوْبَة, le mot de la leçon quatre. L'eau lave le corps, et le repentir lave le cœur.
 
-*Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
+*Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 
 **Récapitulons**
 

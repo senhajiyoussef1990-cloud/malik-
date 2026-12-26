@@ -1,4 +1,4 @@
-# Leçon 6. Mêmes règles : tout vient du livre, avec la page. Formules : Hamad Al-Duraihim (outils/formules.py). Pas de personnage à l'écran : les gestes sont dits et écrits.
+# Leçon 6. Mêmes règles : tout vient du livre, avec la page. Formules : lecteurs humains (outils/formules.py). Pas de personnage à l'écran : les gestes sont dits et écrits.
 NUMERO, TITRE = 6, "Les ablutions, geste par geste"
 PLAN = ["Rappel", "Quand et pourquoi ?", "L'eau", "Les gestes", "Après les ablutions"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
@@ -119,14 +119,14 @@ dict(p=4, h="Le nécessaire et le recommandé", e=[
 
 dict(p=5, h="La parole d'après", e=[
  dict(t="mot", q=1, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu seul<br>et qu'il n'a point d'associé ; je témoigne que Muhammad<br>est son serviteur et son Envoyé »")],
- s=C4 % 27 + ". Lecture : Hamad Al-Duraihim", d=[
+ s=C4 % 27 + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
  ("Cinquième partie. Qu'est-ce que l'on dit après ? C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète.", .6),
  ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 10.0),
  ("Au milieu, on ajoute que Dieu est « seul » et « qu'il n'a point d'associé. » À la fin, on dit que le Prophète est « son serviteur et son Envoyé. »", .6),
  ("Pour celui qui fait bien ses ablutions et dit ces paroles, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »", .9)]),
 dict(p=5, h="Une demande à Dieu", e=[
  dict(t="mot", q=1, a="اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ<br>وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ", f="« fais que je sois du nombre des repentants et des purifiés »")],
- s=C4 % "27-28" + ". Lecture : Hamad Al-Duraihim", d=[
+ s=C4 % "27-28" + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
  ("Des savants recommandent aussi cette demande.", .5),
  ("اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.", .9),
  ("Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. »", .6),
