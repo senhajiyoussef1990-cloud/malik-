@@ -96,7 +96,7 @@ dict(p=4, h="4. Les bras", g=[["brasD", 0], ["brasG", 3]], e=[
  ("On verse de l'eau sur la main droite, et l'on frotte avec la main gauche. Trois fois, ou deux fois. On passe aussi les doigts entre les doigts. Ensuite, le côté gauche.", .8),
  ("ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ.", .8),
  ("On fait la même chose à gauche. Et jusqu'où va-t-on ? « Jusqu'aux coudes inclus. » Le coude aussi est donc lavé.", 1.4)]),
-dict(p=4, h="5. La tête", g=[["tete", 0]], e=[
+dict(p=4, h="5. La tête", g=[["tete0", 0], ["teteA", 3], ["teteR", 4]], e=[
  dict(t="geste", q=1, a="ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ", f="On passe les deux mains mouillées sur la tête."),
  dict(t="pt", q=3, x="Du front vers la nuque"),
  dict(t="pt", q=4, x="Puis de la nuque vers le front")],
@@ -147,7 +147,7 @@ dict(p=5, h="Une demande à Dieu", e=[
  ("Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.", .9)]),
 dict(p=5, h="On recommence ensemble", e=[
  dict(t="gril", q=0, m=[["mains", 1, 0], ["bouche", 2, 0], ["nez", 2, 1.2], ["visage", 3, 0], ["bras", 4, 0], ["tete", 5, 0], ["oreilles", 5, 1.2], ["pieds", 6, 0]])],
- s=C4 % "25-27" + ". Formes de base des dessins : Healthicons, Font Awesome, Game-icons", d=[
+ s="رِسَالَة, chapitre 4, p. 25-27. Dessins d'après Healthicons, Font Awesome, Game-icons", d=[
  ("Reprenons tout, dans l'ordre. Fais les gestes en même temps que moi.", .8),
  ("Je me lave les mains.", 2.5), ("La bouche, puis le nez.", 2.5), ("Le visage, en entier.", 2.5),
  ("Les bras, jusqu'aux coudes : le droit, puis le gauche.", 2.5),

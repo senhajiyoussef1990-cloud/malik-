@@ -129,7 +129,7 @@ Certains savants recommandent aussi cette demande. اللَّهُمَّ اجْع
 
 Reprenons tout, dans l'ordre. Fais les gestes en même temps que moi. Je me lave les mains. [silence 2.5 s] La bouche, puis le nez. [silence 2.5 s] Le visage, en entier. [silence 2.5 s] Les bras, jusqu'aux coudes : le droit, puis le gauche. [silence 2.5 s] La tête, puis les oreilles. [silence 2.5 s] Et les pieds : le droit, puis le gauche. [silence 2.5 s]
 
-*Source : رِسَالَة, chapitre 4, p. 25-27. Trad. L. Bercher, revue par M. Zawi. Formes de base des dessins : Healthicons, Font Awesome, Game-icons*
+*Source : رِسَالَة, chapitre 4, p. 25-27. Dessins d'après Healthicons, Font Awesome, Game-icons*
 
 **Vérifions**
 
