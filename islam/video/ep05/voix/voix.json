@@ -2,1451 +2,1816 @@
  {
   "id": "a1",
   "scene": 1,
-  "texte": "Un inconnu entre. Ses habits sont très blancs. Ses cheveux, très noirs. Et personne ne le connaît !",
-  "silence": 0.35,
+  "texte": "Qui était l'homme aux habits blancs ?",
+  "silence": 0.7,
   "mots": [
    {
-    "mot": "Un",
+    "mot": "Qui",
     "t": 0.0,
-    "d": 0.14
+    "d": 0.326
    },
    {
-    "mot": "inconnu",
-    "t": 0.109,
-    "d": 0.523
+    "mot": "était",
+    "t": 0.19,
+    "d": 0.258
    },
    {
-    "mot": "entre",
-    "t": 0.632,
-    "d": 0.459
+    "mot": "l'homme",
+    "t": 0.448,
+    "d": 0.367
    },
    {
-    "mot": "Ses",
-    "t": 1.435,
-    "d": 0.319
+    "mot": "aux",
+    "t": 0.815,
+    "d": 0.136
    },
    {
     "mot": "habits",
-    "t": 1.753,
-    "d": 0.408
-   },
-   {
-    "mot": "sont",
-    "t": 2.162,
-    "d": 0.242
-   },
-   {
-    "mot": "très",
-    "t": 2.404,
-    "d": 0.217
+    "t": 0.951,
+    "d": 0.34
    },
    {
     "mot": "blancs",
-    "t": 2.621,
-    "d": 0.421
-   },
-   {
-    "mot": "Ses",
-    "t": 3.386,
-    "d": 0.306
-   },
-   {
-    "mot": "cheveux",
-    "t": 3.692,
-    "d": 0.536
-   },
-   {
-    "mot": "très",
-    "t": 4.432,
-    "d": 0.204
-   },
-   {
-    "mot": "noirs",
-    "t": 4.636,
-    "d": 0.574
-   },
-   {
-    "mot": "Et",
-    "t": 5.555,
-    "d": 0.242
-   },
-   {
-    "mot": "personne",
-    "t": 5.797,
-    "d": 0.6
-   },
-   {
-    "mot": "ne",
-    "t": 6.396,
-    "d": 0.115
-   },
-   {
-    "mot": "le",
-    "t": 6.511,
-    "d": 0.115
-   },
-   {
-    "mot": "connaît",
-    "t": 6.626,
-    "d": 0.523
+    "t": 1.291,
+    "d": 0.462
    }
   ],
-  "duree": 7.185,
-  "entendu": "On incone l'entrée. Ces habits sont très blancs. Ces cheveux, très noirs. Et personne ne le connaît."
+  "duree": 1.792,
+  "entendu": "qui était l'homme aux abis blancs."
  },
  {
   "id": "a2",
   "scene": 1,
-  "texte": "Il pose des questions… et les réponses donnent le plan de toute la religion.",
-  "silence": 0.4,
+  "texte": "Un jour, un inconnu se présente devant le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم. Ses questions, et les réponses qu'il reçoit, résument la religion.",
+  "silence": 0.7,
   "mots": [
    {
-    "mot": "Il",
+    "mot": "Un",
     "t": 0.0,
-    "d": 0.281
+    "d": 0.245
    },
    {
-    "mot": "pose",
-    "t": 0.143,
-    "d": 0.23
+    "mot": "jour",
+    "t": 0.114,
+    "d": 0.503
    },
    {
-    "mot": "des",
-    "t": 0.373,
-    "d": 0.115
+    "mot": "un",
+    "t": 0.821,
+    "d": 0.109
    },
    {
-    "mot": "questions",
-    "t": 0.487,
-    "d": 0.574
+    "mot": "inconnu",
+    "t": 0.929,
+    "d": 0.516
    },
    {
-    "mot": "et",
-    "t": 1.559,
-    "d": 0.064
+    "mot": "se",
+    "t": 1.446,
+    "d": 0.163
    },
    {
-    "mot": "les",
-    "t": 1.623,
-    "d": 0.14
+    "mot": "présente",
+    "t": 1.609,
+    "d": 0.53
    },
    {
-    "mot": "réponses",
-    "t": 1.763,
-    "d": 0.536
-   },
-   {
-    "mot": "donnent",
-    "t": 2.299,
-    "d": 0.217
+    "mot": "devant",
+    "t": 2.139,
+    "d": 0.299
    },
    {
     "mot": "le",
-    "t": 2.515,
-    "d": 0.14
+    "t": 2.437,
+    "d": 0.082
    },
    {
-    "mot": "plan",
-    "t": 2.656,
-    "d": 0.242
+    "mot": "Prophète",
+    "t": 2.519,
+    "d": 0.598
    },
    {
-    "mot": "de",
-    "t": 2.898,
-    "d": 0.179
+    "mot": "صَلَّى",
+    "t": 3.81,
+    "d": 0.299
    },
    {
-    "mot": "toute",
-    "t": 3.077,
-    "d": 0.191
+    "mot": "اللَّهُ",
+    "t": 4.109,
+    "d": 0.503
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 4.611,
+    "d": 0.543
+   },
+   {
+    "mot": "وَسَلَّم",
+    "t": 5.155,
+    "d": 0.829
+   },
+   {
+    "mot": "Ses",
+    "t": 6.35,
+    "d": 0.312
+   },
+   {
+    "mot": "questions",
+    "t": 6.663,
+    "d": 0.666
+   },
+   {
+    "mot": "et",
+    "t": 7.56,
+    "d": 0.068
+   },
+   {
+    "mot": "les",
+    "t": 7.628,
+    "d": 0.136
+   },
+   {
+    "mot": "réponses",
+    "t": 7.764,
+    "d": 0.476
+   },
+   {
+    "mot": "qu'il",
+    "t": 8.239,
+    "d": 0.177
+   },
+   {
+    "mot": "reçoit",
+    "t": 8.416,
+    "d": 0.53
+   },
+   {
+    "mot": "résument",
+    "t": 9.204,
+    "d": 0.435
    },
    {
     "mot": "la",
-    "t": 3.268,
-    "d": 0.089
+    "t": 9.639,
+    "d": 0.109
    },
    {
     "mot": "religion",
-    "t": 3.357,
-    "d": 0.625
+    "t": 9.747,
+    "d": 0.693
    }
   ],
-  "duree": 4.013,
-  "entendu": "Ils posent des questions et les réponses donnent le plan de toute la religion."
+  "duree": 10.46,
+  "entendu": "Un jour, un inconnu se présente devant le prophète. Sallall leurur aleihi wa sallam. Ces questions, et les réponses qu'il reçoit, résument la religion."
  },
  {
   "id": "b1",
   "scene": 2,
-  "texte": "السَّلَامُ عَلَيْكُم, et bienvenue en classe ! Installe-toi, je te raconte.",
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans cette cinquième leçon.",
   "silence": 0.4,
   "mots": [
    {
     "mot": "السَّلَامُ",
     "t": 0.0,
-    "d": 0.65
+    "d": 0.734
    },
    {
     "mot": "عَلَيْكُم",
-    "t": 0.524,
-    "d": 0.689
+    "t": 0.581,
+    "d": 0.815
    },
    {
-    "mot": "et",
-    "t": 1.633,
-    "d": 0.077
+    "mot": "Bienvenue",
+    "t": 1.763,
+    "d": 0.761
    },
    {
-    "mot": "bienvenue",
-    "t": 1.71,
-    "d": 0.6
+    "mot": "dans",
+    "t": 2.524,
+    "d": 0.19
    },
    {
-    "mot": "en",
-    "t": 2.309,
-    "d": 0.115
+    "mot": "cette",
+    "t": 2.714,
+    "d": 0.285
    },
    {
-    "mot": "classe",
-    "t": 2.424,
-    "d": 0.536
+    "mot": "cinquième",
+    "t": 3.0,
+    "d": 0.476
    },
    {
-    "mot": "Installe-toi",
-    "t": 3.304,
-    "d": 1.008
-   },
-   {
-    "mot": "je",
-    "t": 4.605,
-    "d": 0.128
-   },
-   {
-    "mot": "te",
-    "t": 4.733,
-    "d": 0.128
-   },
-   {
-    "mot": "raconte",
-    "t": 4.86,
-    "d": 0.676
+    "mot": "leçon",
+    "t": 3.475,
+    "d": 0.543
    }
   ],
-  "duree": 5.627,
-  "entendu": "Essayez-moi à l'aïe comme et bienvenue en classe, installez-vous, je te raconte."
+  "duree": 4.08,
+  "entendu": "Assalamu alaikum. Bienvenue dans cette cinquième leçon."
  },
  {
-  "id": "c1",
-  "scene": 3,
-  "texte": "Ce jour-là, les compagnons sont assis avec le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم.",
-  "silence": 0.25,
+  "id": "b2",
+  "scene": 2,
+  "texte": "Ce récit nous vient de عُمَر, compagnon du Prophète. Il est transmis dans le recueil authentique de مُسْلِم.",
+  "silence": 0.7,
   "mots": [
    {
     "mot": "Ce",
     "t": 0.0,
-    "d": 0.268
+    "d": 0.285
    },
    {
-    "mot": "jour-là",
-    "t": 0.161,
-    "d": 0.497
+    "mot": "récit",
+    "t": 0.172,
+    "d": 0.394
    },
    {
-    "mot": "les",
-    "t": 0.914,
-    "d": 0.153
+    "mot": "nous",
+    "t": 0.566,
+    "d": 0.163
    },
    {
-    "mot": "compagnons",
-    "t": 1.067,
-    "d": 0.536
+    "mot": "vient",
+    "t": 0.729,
+    "d": 0.231
    },
    {
-    "mot": "sont",
-    "t": 1.603,
-    "d": 0.191
+    "mot": "de",
+    "t": 0.96,
+    "d": 0.109
    },
    {
-    "mot": "assis",
-    "t": 1.794,
-    "d": 0.408
+    "mot": "عُمَر",
+    "t": 1.069,
+    "d": 0.598
    },
    {
-    "mot": "avec",
-    "t": 2.202,
-    "d": 0.204
+    "mot": "compagnon",
+    "t": 2.305,
+    "d": 0.584
    },
    {
-    "mot": "le",
-    "t": 2.406,
-    "d": 0.077
+    "mot": "du",
+    "t": 2.89,
+    "d": 0.136
    },
    {
     "mot": "Prophète",
-    "t": 2.483,
-    "d": 0.574
+    "t": 3.025,
+    "d": 0.679
    },
    {
-    "mot": "صَلَّى",
-    "t": 3.707,
-    "d": 0.255
+    "mot": "Il",
+    "t": 4.072,
+    "d": 0.258
    },
    {
-    "mot": "اللَّهُ",
-    "t": 3.962,
-    "d": 0.434
+    "mot": "est",
+    "t": 4.33,
+    "d": 0.068
    },
    {
-    "mot": "عَلَيْهِ",
-    "t": 4.396,
-    "d": 0.472
+    "mot": "transmis",
+    "t": 4.398,
+    "d": 0.584
    },
    {
-    "mot": "وَسَلَّم",
-    "t": 4.868,
-    "d": 0.727
+    "mot": "dans",
+    "t": 4.982,
+    "d": 0.163
+   },
+   {
+    "mot": "le",
+    "t": 5.145,
+    "d": 0.122
+   },
+   {
+    "mot": "recueil",
+    "t": 5.267,
+    "d": 0.53
+   },
+   {
+    "mot": "authentique",
+    "t": 5.797,
+    "d": 0.693
+   },
+   {
+    "mot": "de",
+    "t": 6.49,
+    "d": 0.122
+   },
+   {
+    "mot": "مُسْلِم",
+    "t": 6.612,
+    "d": 0.747
    }
   ],
-  "duree": 5.685,
-  "entendu": "Ce jour-là, les compagnons sont assis avec le prophète. Sallallahu alayhi wa sallam."
+  "duree": 7.414,
+  "entendu": "Ce récit nous vient de Romaro, compagnon du prophète, il est transmis dans le recueil authentique de Moslemn."
  },
  {
-  "id": "c2",
+  "id": "c1",
   "scene": 3,
-  "texte": "L'homme s'assoit tout près de lui. Chose étrange : aucune trace de voyage. Alors, d'où vient-il ?",
-  "silence": 0.45,
+  "texte": "L'homme porte des habits d'une grande blancheur. Ses cheveux sont très noirs. On ne voit sur lui aucune trace de voyage. Et pourtant, personne ne le connaît.",
+  "silence": 0.5,
   "mots": [
    {
     "mot": "L'homme",
     "t": 0.0,
-    "d": 0.51
+    "d": 0.571
+   },
+   {
+    "mot": "porte",
+    "t": 0.424,
+    "d": 0.38
+   },
+   {
+    "mot": "des",
+    "t": 0.804,
+    "d": 0.149
+   },
+   {
+    "mot": "habits",
+    "t": 0.954,
+    "d": 0.394
+   },
+   {
+    "mot": "d'une",
+    "t": 1.348,
+    "d": 0.245
+   },
+   {
+    "mot": "grande",
+    "t": 1.592,
+    "d": 0.312
+   },
+   {
+    "mot": "blancheur",
+    "t": 1.905,
+    "d": 0.774
+   },
+   {
+    "mot": "Ses",
+    "t": 3.046,
+    "d": 0.34
+   },
+   {
+    "mot": "cheveux",
+    "t": 3.386,
+    "d": 0.448
+   },
+   {
+    "mot": "sont",
+    "t": 3.834,
+    "d": 0.258
+   },
+   {
+    "mot": "très",
+    "t": 4.092,
+    "d": 0.217
+   },
+   {
+    "mot": "noirs",
+    "t": 4.31,
+    "d": 0.584
+   },
+   {
+    "mot": "On",
+    "t": 5.261,
+    "d": 0.231
+   },
+   {
+    "mot": "ne",
+    "t": 5.492,
+    "d": 0.149
+   },
+   {
+    "mot": "voit",
+    "t": 5.641,
+    "d": 0.272
+   },
+   {
+    "mot": "sur",
+    "t": 5.913,
+    "d": 0.245
+   },
+   {
+    "mot": "lui",
+    "t": 6.157,
+    "d": 0.312
+   },
+   {
+    "mot": "aucune",
+    "t": 6.47,
+    "d": 0.448
+   },
+   {
+    "mot": "trace",
+    "t": 6.918,
+    "d": 0.299
+   },
+   {
+    "mot": "de",
+    "t": 7.217,
+    "d": 0.095
+   },
+   {
+    "mot": "voyage",
+    "t": 7.312,
+    "d": 0.734
+   },
+   {
+    "mot": "Et",
+    "t": 8.413,
+    "d": 0.217
+   },
+   {
+    "mot": "pourtant",
+    "t": 8.63,
+    "d": 0.652
+   },
+   {
+    "mot": "personne",
+    "t": 9.554,
+    "d": 0.516
+   },
+   {
+    "mot": "ne",
+    "t": 10.071,
+    "d": 0.109
+   },
+   {
+    "mot": "le",
+    "t": 10.179,
+    "d": 0.109
+   },
+   {
+    "mot": "connaît",
+    "t": 10.288,
+    "d": 0.53
+   }
+  ],
+  "duree": 10.87,
+  "entendu": "L'homme porte des habits d'une grande blancheur. Ces cheveux sont très noirs. On ne voit sur lui aucune trace de voyage. Et pourtant, personne ne le connaît."
+ },
+ {
+  "id": "c2",
+  "scene": 3,
+  "texte": "Il s'assoit tout près du Prophète, et il l'interroge.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.285
    },
    {
     "mot": "s'assoit",
-    "t": 0.376,
-    "d": 0.536
+    "t": 0.138,
+    "d": 0.516
    },
    {
     "mot": "tout",
-    "t": 0.912,
+    "t": 0.655,
     "d": 0.204
    },
    {
     "mot": "près",
-    "t": 1.116,
-    "d": 0.204
+    "t": 0.858,
+    "d": 0.19
    },
    {
-    "mot": "de",
-    "t": 1.32,
-    "d": 0.102
+    "mot": "du",
+    "t": 1.049,
+    "d": 0.122
    },
    {
-    "mot": "lui",
-    "t": 1.422,
-    "d": 0.395
+    "mot": "Prophète",
+    "t": 1.171,
+    "d": 0.598
    },
    {
-    "mot": "Chose",
-    "t": 2.162,
-    "d": 0.408
+    "mot": "et",
+    "t": 2.054,
+    "d": 0.082
    },
    {
-    "mot": "étrange",
-    "t": 2.57,
-    "d": 0.536
+    "mot": "il",
+    "t": 2.136,
+    "d": 0.19
    },
    {
-    "mot": "aucune",
-    "t": 3.335,
-    "d": 0.319
-   },
-   {
-    "mot": "trace",
-    "t": 3.654,
-    "d": 0.281
-   },
-   {
-    "mot": "de",
-    "t": 3.934,
-    "d": 0.089
-   },
-   {
-    "mot": "voyage",
-    "t": 4.024,
-    "d": 0.676
-   },
-   {
-    "mot": "Alors",
-    "t": 5.044,
-    "d": 0.574
-   },
-   {
-    "mot": "d'où",
-    "t": 5.81,
-    "d": 0.166
-   },
-   {
-    "mot": "vient-il",
-    "t": 5.975,
-    "d": 0.663
+    "mot": "l'interroge",
+    "t": 2.326,
+    "d": 0.87
    }
   ],
-  "duree": 6.713,
-  "entendu": "L'homme s'assoit tout près de lui. Chose étrange, aucune trace de voyage. Alors, d'où vient-il ?"
+  "duree": 3.255,
+  "entendu": "Il s'assoit tout près du prophète et il l'interroge."
  },
  {
   "id": "d1",
   "scene": 4,
-  "texte": "Première question : informe-moi sur l'islam. La réponse ? Cinq actes.",
-  "silence": 0.25,
+  "texte": "Sa première question porte sur l'islam. La réponse tient en cinq actes.",
+  "silence": 0.4,
   "mots": [
    {
-    "mot": "Première",
+    "mot": "Sa",
     "t": 0.0,
-    "d": 0.446
+    "d": 0.312
+   },
+   {
+    "mot": "première",
+    "t": 0.187,
+    "d": 0.462
    },
    {
     "mot": "question",
-    "t": 0.317,
-    "d": 0.561
+    "t": 0.649,
+    "d": 0.571
    },
    {
-    "mot": "informe-moi",
-    "t": 1.146,
-    "d": 0.612
+    "mot": "porte",
+    "t": 1.219,
+    "d": 0.394
    },
    {
     "mot": "sur",
-    "t": 1.758,
-    "d": 0.204
+    "t": 1.613,
+    "d": 0.231
    },
    {
     "mot": "l'islam",
-    "t": 1.962,
-    "d": 0.625
+    "t": 1.844,
+    "d": 0.679
    },
    {
     "mot": "La",
-    "t": 2.932,
-    "d": 0.281
+    "t": 2.891,
+    "d": 0.285
    },
    {
     "mot": "réponse",
-    "t": 3.212,
-    "d": 0.676
+    "t": 3.176,
+    "d": 0.611
    },
    {
-    "mot": "Cinq",
-    "t": 4.233,
-    "d": 0.434
+    "mot": "tient",
+    "t": 3.787,
+    "d": 0.312
+   },
+   {
+    "mot": "en",
+    "t": 4.1,
+    "d": 0.177
+   },
+   {
+    "mot": "cinq",
+    "t": 4.276,
+    "d": 0.326
    },
    {
     "mot": "actes",
-    "t": 4.666,
-    "d": 0.459
+    "t": 4.603,
+    "d": 0.476
    }
   ],
-  "duree": 5.204,
-  "entendu": "Première question, informe-moi sur l'islam. La réponse ? 5 actes."
+  "duree": 5.157,
+  "entendu": "Sa première question porte sur l'islam. La réponse tient en cinq actes."
  },
  {
   "id": "d2",
   "scene": 4,
-  "texte": "L'attestation de foi.",
-  "silence": 0.1,
+  "texte": "Attester qu'il n'y a de dieu que اللَّه, et que مُحَمَّد est Son messager.",
+  "silence": 0.3,
   "mots": [
    {
-    "mot": "L'attestation",
+    "mot": "Attester",
     "t": 0.0,
-    "d": 1.148
+    "d": 0.598
+   },
+   {
+    "mot": "qu'il",
+    "t": 0.463,
+    "d": 0.231
+   },
+   {
+    "mot": "n'y",
+    "t": 0.694,
+    "d": 0.177
+   },
+   {
+    "mot": "a",
+    "t": 0.871,
+    "d": 0.054
    },
    {
     "mot": "de",
-    "t": 1.06,
-    "d": 0.102
+    "t": 0.925,
+    "d": 0.149
    },
    {
-    "mot": "foi",
-    "t": 1.162,
-    "d": 0.434
+    "mot": "dieu",
+    "t": 1.075,
+    "d": 0.231
+   },
+   {
+    "mot": "que",
+    "t": 1.306,
+    "d": 0.149
+   },
+   {
+    "mot": "اللَّه",
+    "t": 1.455,
+    "d": 0.53
+   },
+   {
+    "mot": "et",
+    "t": 2.678,
+    "d": 0.082
+   },
+   {
+    "mot": "que",
+    "t": 2.76,
+    "d": 0.149
+   },
+   {
+    "mot": "مُحَمَّد",
+    "t": 2.909,
+    "d": 0.815
+   },
+   {
+    "mot": "est",
+    "t": 3.724,
+    "d": 0.054
+   },
+   {
+    "mot": "Son",
+    "t": 3.779,
+    "d": 0.231
+   },
+   {
+    "mot": "messager",
+    "t": 4.01,
+    "d": 0.761
    }
   ],
-  "duree": 1.701,
-  "entendu": "Elle y a testa-t-il, on de foi."
+  "duree": 4.777,
+  "entendu": "a testé qu'il n'y a de Dieu que l'œil, et que Mohamed m'a donné son messager."
  },
  {
   "id": "d3",
   "scene": 4,
-  "texte": "La prière.",
-  "silence": 0.1,
+  "texte": "Accomplir la prière.",
+  "silence": 0.3,
   "mots": [
    {
-    "mot": "La",
+    "mot": "Accomplir",
     "t": 0.0,
-    "d": 0.204
+    "d": 0.72
+   },
+   {
+    "mot": "la",
+    "t": 0.677,
+    "d": 0.136
    },
    {
     "mot": "prière",
-    "t": 0.167,
-    "d": 0.587
+    "t": 0.813,
+    "d": 0.53
    }
   ],
-  "duree": 0.837,
-  "entendu": "La prière."
+  "duree": 1.427,
+  "entendu": "accomplir la prière."
  },
  {
   "id": "d4",
   "scene": 4,
-  "texte": "L'aumône.",
-  "silence": 0.1,
+  "texte": "Donner l'aumône obligatoire.",
+  "silence": 0.3,
   "mots": [
    {
-    "mot": "L'aumône",
+    "mot": "Donner",
     "t": 0.0,
-    "d": 0.727
+    "d": 0.584
+   },
+   {
+    "mot": "l'aumône",
+    "t": 0.453,
+    "d": 0.503
+   },
+   {
+    "mot": "obligatoire",
+    "t": 0.956,
+    "d": 0.965
    }
   ],
-  "duree": 0.677,
-  "entendu": "Lumine"
+  "duree": 1.952,
+  "entendu": "Donnez l'homone obligatoire."
  },
  {
   "id": "d5",
   "scene": 4,
-  "texte": "Le jeûne de رَمَضَان.",
-  "silence": 0.1,
+  "texte": "Jeûner le mois de رَمَضَان.",
+  "silence": 0.3,
   "mots": [
    {
-    "mot": "Le",
+    "mot": "Jeûner",
     "t": 0.0,
-    "d": 0.255
+    "d": 0.489
    },
    {
-    "mot": "jeûne",
-    "t": 0.135,
-    "d": 0.395
+    "mot": "le",
+    "t": 0.371,
+    "d": 0.149
+   },
+   {
+    "mot": "mois",
+    "t": 0.521,
+    "d": 0.299
    },
    {
     "mot": "de",
-    "t": 0.53,
-    "d": 0.14
+    "t": 0.82,
+    "d": 0.163
    },
    {
     "mot": "رَمَضَان",
-    "t": 0.67,
-    "d": 0.816
+    "t": 0.983,
+    "d": 0.897
    }
   ],
-  "duree": 1.555,
-  "entendu": "Le jeûne de Ramadan"
+  "duree": 1.926,
+  "entendu": "Je n'ai le moi de Ramadan."
  },
  {
   "id": "d6",
   "scene": 4,
-  "texte": "Et le pèlerinage, pour celui qui en a la capacité.",
-  "silence": 0.25,
+  "texte": "Et faire le pèlerinage, si l'on en a la capacité.",
+  "silence": 0.6,
   "mots": [
    {
     "mot": "Et",
     "t": 0.0,
-    "d": 0.179
-   },
-   {
-    "mot": "le",
-    "t": 0.049,
-    "d": 0.153
-   },
-   {
-    "mot": "pèlerinage",
-    "t": 0.202,
-    "d": 0.791
-   },
-   {
-    "mot": "pour",
-    "t": 1.312,
-    "d": 0.191
-   },
-   {
-    "mot": "celui",
-    "t": 1.503,
-    "d": 0.408
-   },
-   {
-    "mot": "qui",
-    "t": 1.911,
     "d": 0.217
    },
    {
+    "mot": "faire",
+    "t": 0.079,
+    "d": 0.272
+   },
+   {
+    "mot": "le",
+    "t": 0.35,
+    "d": 0.122
+   },
+   {
+    "mot": "pèlerinage",
+    "t": 0.473,
+    "d": 0.815
+   },
+   {
+    "mot": "si",
+    "t": 1.6,
+    "d": 0.231
+   },
+   {
+    "mot": "l'on",
+    "t": 1.831,
+    "d": 0.204
+   },
+   {
     "mot": "en",
-    "t": 2.128,
-    "d": 0.089
+    "t": 2.035,
+    "d": 0.204
    },
    {
     "mot": "a",
-    "t": 2.218,
-    "d": 0.102
+    "t": 2.239,
+    "d": 0.122
    },
    {
     "mot": "la",
-    "t": 2.32,
-    "d": 0.089
+    "t": 2.361,
+    "d": 0.095
    },
    {
     "mot": "capacité",
-    "t": 2.409,
-    "d": 0.804
+    "t": 2.456,
+    "d": 0.856
    }
   ],
-  "duree": 3.24,
-  "entendu": "et le pèlerinage pour celui qui en a la capacité."
+  "duree": 3.344,
+  "entendu": "et faire le pèlerinage si l'on en a la capacité."
  },
  {
   "id": "d7",
   "scene": 4,
-  "texte": "Voilà le premier étage : الإِسْلَام. C'est ce que l'on fait.",
-  "silence": 0.45,
+  "texte": "C'est le premier degré : الإِسْلَام. Il concerne ce que l'on fait.",
+  "silence": 0.8,
   "mots": [
    {
-    "mot": "Voilà",
+    "mot": "C'est",
     "t": 0.0,
-    "d": 0.472
+    "d": 0.312
    },
    {
     "mot": "le",
-    "t": 0.356,
-    "d": 0.14
+    "t": 0.192,
+    "d": 0.163
    },
    {
     "mot": "premier",
-    "t": 0.496,
-    "d": 0.395
+    "t": 0.355,
+    "d": 0.448
    },
    {
-    "mot": "étage",
-    "t": 0.891,
-    "d": 0.536
+    "mot": "degré",
+    "t": 0.803,
+    "d": 0.503
    },
    {
     "mot": "الإِسْلَام",
-    "t": 1.708,
-    "d": 0.855
+    "t": 1.768,
+    "d": 1.033
    },
    {
-    "mot": "C'est",
-    "t": 2.907,
-    "d": 0.344
+    "mot": "Il",
+    "t": 3.167,
+    "d": 0.326
+   },
+   {
+    "mot": "concerne",
+    "t": 3.493,
+    "d": 0.625
    },
    {
     "mot": "ce",
-    "t": 3.251,
-    "d": 0.191
+    "t": 4.118,
+    "d": 0.19
    },
    {
     "mot": "que",
-    "t": 3.442,
-    "d": 0.14
+    "t": 4.309,
+    "d": 0.136
    },
    {
     "mot": "l'on",
-    "t": 3.583,
-    "d": 0.166
+    "t": 4.445,
+    "d": 0.163
    },
    {
     "mot": "fait",
-    "t": 3.749,
-    "d": 0.421
+    "t": 4.608,
+    "d": 0.448
    }
   ],
-  "duree": 4.21,
-  "entendu": "Voilà le premier étage, Al-Islam. C'est ce que l'on fait."
+  "duree": 5.116,
+  "entendu": "C'est le premier degré. Al-Islam. Il concerne ce que l'on fait."
  },
  {
   "id": "e1",
   "scene": 5,
-  "texte": "Deuxième question : et la foi ?",
-  "silence": 0.25,
+  "texte": "La deuxième question porte sur la foi. Elle consiste à croire en six choses.",
+  "silence": 0.4,
   "mots": [
    {
-    "mot": "Deuxième",
+    "mot": "La",
     "t": 0.0,
-    "d": 0.536
+    "d": 0.299
+   },
+   {
+    "mot": "deuxième",
+    "t": 0.159,
+    "d": 0.448
    },
    {
     "mot": "question",
-    "t": 0.411,
-    "d": 0.625
+    "t": 0.607,
+    "d": 0.571
    },
    {
-    "mot": "et",
-    "t": 1.279,
-    "d": 0.064
+    "mot": "porte",
+    "t": 1.178,
+    "d": 0.394
+   },
+   {
+    "mot": "sur",
+    "t": 1.572,
+    "d": 0.19
    },
    {
     "mot": "la",
-    "t": 1.342,
-    "d": 0.14
+    "t": 1.762,
+    "d": 0.109
    },
    {
     "mot": "foi",
-    "t": 1.483,
-    "d": 0.446
+    "t": 1.871,
+    "d": 0.462
+   },
+   {
+    "mot": "Elle",
+    "t": 2.7,
+    "d": 0.299
+   },
+   {
+    "mot": "consiste",
+    "t": 2.999,
+    "d": 0.598
+   },
+   {
+    "mot": "à",
+    "t": 3.596,
+    "d": 0.082
+   },
+   {
+    "mot": "croire",
+    "t": 3.678,
+    "d": 0.38
+   },
+   {
+    "mot": "en",
+    "t": 4.058,
+    "d": 0.082
+   },
+   {
+    "mot": "six",
+    "t": 4.14,
+    "d": 0.217
+   },
+   {
+    "mot": "choses",
+    "t": 4.357,
+    "d": 0.584
    }
   ],
-  "duree": 1.986,
-  "entendu": "Deuxième question, et la foi ?"
+  "duree": 5.009,
+  "entendu": "La deuxième question porte sur la foi. Elle consiste à croire en six choses."
  },
  {
   "id": "e2",
   "scene": 5,
-  "texte": "Croire en اللَّه.",
-  "silence": 0.1,
+  "texte": "Croire en اللَّه, en Ses anges, en Ses livres, en Ses messagers, au Jour dernier, et au destin.",
+  "silence": 0.6,
   "mots": [
    {
     "mot": "Croire",
     "t": 0.0,
-    "d": 0.459
+    "d": 0.367
    },
    {
     "mot": "en",
-    "t": 0.427,
-    "d": 0.166
+    "t": 0.248,
+    "d": 0.082
    },
    {
     "mot": "اللَّه",
-    "t": 0.593,
-    "d": 0.472
+    "t": 0.329,
+    "d": 0.557
+   },
+   {
+    "mot": "en",
+    "t": 1.226,
+    "d": 0.068
+   },
+   {
+    "mot": "Ses",
+    "t": 1.294,
+    "d": 0.204
+   },
+   {
+    "mot": "anges",
+    "t": 1.498,
+    "d": 0.462
+   },
+   {
+    "mot": "en",
+    "t": 2.15,
+    "d": 0.068
+   },
+   {
+    "mot": "Ses",
+    "t": 2.218,
+    "d": 0.177
+   },
+   {
+    "mot": "livres",
+    "t": 2.394,
+    "d": 0.408
+   },
+   {
+    "mot": "en",
+    "t": 3.033,
+    "d": 0.054
+   },
+   {
+    "mot": "Ses",
+    "t": 3.087,
+    "d": 0.177
+   },
+   {
+    "mot": "messagers",
+    "t": 3.264,
+    "d": 0.666
+   },
+   {
+    "mot": "au",
+    "t": 4.215,
+    "d": 0.109
+   },
+   {
+    "mot": "Jour",
+    "t": 4.324,
+    "d": 0.231
+   },
+   {
+    "mot": "dernier",
+    "t": 4.555,
+    "d": 0.53
+   },
+   {
+    "mot": "et",
+    "t": 5.275,
+    "d": 0.122
+   },
+   {
+    "mot": "au",
+    "t": 5.397,
+    "d": 0.082
+   },
+   {
+    "mot": "destin",
+    "t": 5.479,
+    "d": 0.625
    }
   ],
-  "duree": 1.166,
-  "entendu": "Croirez-le."
+  "duree": 6.133,
+  "entendu": "croire en l'œil, en ses anges, en ses livres, en ses messagers, au jour dernier et au destin."
  },
  {
   "id": "e3",
   "scene": 5,
-  "texte": "En Ses anges.",
-  "silence": 0.1,
+  "texte": "C'est le deuxième degré : الإِيمَان. Il concerne ce que l'on croit.",
+  "silence": 0.8,
   "mots": [
    {
-    "mot": "En",
+    "mot": "C'est",
     "t": 0.0,
-    "d": 0.217
+    "d": 0.312
    },
    {
-    "mot": "Ses",
-    "t": 0.083,
-    "d": 0.217
+    "mot": "le",
+    "t": 0.194,
+    "d": 0.163
    },
    {
-    "mot": "anges",
-    "t": 0.3,
-    "d": 0.561
-   }
-  ],
-  "duree": 0.94,
-  "entendu": "On s'exorge."
- },
- {
-  "id": "e4",
-  "scene": 5,
-  "texte": "En Ses livres.",
-  "silence": 0.1,
-  "mots": [
-   {
-    "mot": "En",
-    "t": 0.0,
-    "d": 0.217
+    "mot": "deuxième",
+    "t": 0.358,
+    "d": 0.503
    },
    {
-    "mot": "Ses",
-    "t": 0.082,
-    "d": 0.217
-   },
-   {
-    "mot": "livres",
-    "t": 0.299,
-    "d": 0.548
-   }
-  ],
-  "duree": 0.891,
-  "entendu": "en ces livres."
- },
- {
-  "id": "e5",
-  "scene": 5,
-  "texte": "En Ses messagers.",
-  "silence": 0.1,
-  "mots": [
-   {
-    "mot": "En",
-    "t": 0.0,
-    "d": 0.242
-   },
-   {
-    "mot": "Ses",
-    "t": 0.106,
-    "d": 0.255
-   },
-   {
-    "mot": "messagers",
-    "t": 0.362,
-    "d": 0.778
-   }
-  ],
-  "duree": 1.175,
-  "entendu": "en s'émessager."
- },
- {
-  "id": "e6",
-  "scene": 5,
-  "texte": "Au Jour dernier.",
-  "silence": 0.1,
-  "mots": [
-   {
-    "mot": "Au",
-    "t": 0.0,
-    "d": 0.255
-   },
-   {
-    "mot": "Jour",
-    "t": 0.119,
-    "d": 0.306
-   },
-   {
-    "mot": "dernier",
-    "t": 0.425,
-    "d": 0.6
-   }
-  ],
-  "duree": 1.061,
-  "entendu": "Au jour dernier."
- },
- {
-  "id": "e7",
-  "scene": 5,
-  "texte": "Et au destin.",
-  "silence": 0.25,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.268
-   },
-   {
-    "mot": "au",
-    "t": 0.132,
-    "d": 0.102
-   },
-   {
-    "mot": "destin",
-    "t": 0.234,
-    "d": 0.65
-   }
-  ],
-  "duree": 0.906,
-  "entendu": "et au destin."
- },
- {
-  "id": "e8",
-  "scene": 5,
-  "texte": "Deuxième étage : الإِيمَان. C'est ce que l'on croit.",
-  "silence": 0.45,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.51
-   },
-   {
-    "mot": "étage",
-    "t": 0.43,
-    "d": 0.6
+    "mot": "degré",
+    "t": 0.86,
+    "d": 0.489
    },
    {
     "mot": "الإِيمَان",
-    "t": 1.234,
-    "d": 0.867
+    "t": 1.852,
+    "d": 0.978
    },
    {
-    "mot": "C'est",
-    "t": 2.446,
-    "d": 0.357
+    "mot": "Il",
+    "t": 3.197,
+    "d": 0.326
+   },
+   {
+    "mot": "concerne",
+    "t": 3.523,
+    "d": 0.639
    },
    {
     "mot": "ce",
-    "t": 2.803,
+    "t": 4.162,
     "d": 0.204
    },
    {
     "mot": "que",
-    "t": 3.007,
-    "d": 0.14
+    "t": 4.366,
+    "d": 0.122
    },
    {
     "mot": "l'on",
-    "t": 3.147,
-    "d": 0.179
+    "t": 4.488,
+    "d": 0.163
    },
    {
     "mot": "croit",
-    "t": 3.326,
-    "d": 0.459
+    "t": 4.651,
+    "d": 0.489
    }
   ],
-  "duree": 3.837,
-  "entendu": "Deuxième étage, l'Immun. C'est ce que l'on croit."
+  "duree": 5.187,
+  "entendu": "C'est le deuxième degré. Elle immane. Il concerne ce que l'on croit."
  },
  {
   "id": "f1",
   "scene": 6,
-  "texte": "Troisième question : et l'excellence ? Écoute bien, c'est magnifique.",
-  "silence": 0.35,
+  "texte": "La troisième question porte sur l'excellence. La réponse tient en une phrase.",
+  "silence": 0.6,
   "mots": [
    {
-    "mot": "Troisième",
+    "mot": "La",
     "t": 0.0,
-    "d": 0.51
+    "d": 0.299
+   },
+   {
+    "mot": "troisième",
+    "t": 0.15,
+    "d": 0.435
    },
    {
     "mot": "question",
-    "t": 0.396,
-    "d": 0.625
+    "t": 0.584,
+    "d": 0.557
    },
    {
-    "mot": "et",
-    "t": 1.238,
-    "d": 0.089
+    "mot": "porte",
+    "t": 1.141,
+    "d": 0.408
+   },
+   {
+    "mot": "sur",
+    "t": 1.549,
+    "d": 0.245
    },
    {
     "mot": "l'excellence",
-    "t": 1.327,
-    "d": 0.855
+    "t": 1.794,
+    "d": 0.87
    },
    {
-    "mot": "Écoute",
-    "t": 2.526,
-    "d": 0.434
+    "mot": "La",
+    "t": 3.03,
+    "d": 0.285
    },
    {
-    "mot": "bien",
-    "t": 2.96,
-    "d": 0.37
+    "mot": "réponse",
+    "t": 3.315,
+    "d": 0.598
    },
    {
-    "mot": "c'est",
-    "t": 3.547,
-    "d": 0.191
+    "mot": "tient",
+    "t": 3.913,
+    "d": 0.299
    },
    {
-    "mot": "magnifique",
-    "t": 3.738,
-    "d": 0.765
+    "mot": "en",
+    "t": 4.212,
+    "d": 0.136
+   },
+   {
+    "mot": "une",
+    "t": 4.348,
+    "d": 0.177
+   },
+   {
+    "mot": "phrase",
+    "t": 4.525,
+    "d": 0.639
    }
   ],
-  "duree": 4.611,
-  "entendu": "Troisième question, et l'excellence, écoute bien, c'est magnifique."
+  "duree": 5.23,
+  "entendu": "La troisième question porte sur l'excellence. La réponse tient en une phrase."
  },
  {
   "id": "f2",
   "scene": 6,
   "texte": "Que tu adores اللَّه comme si tu Le voyais. Car si tu ne Le vois pas, Lui te voit.",
-  "silence": 0.6,
+  "silence": 1.2,
   "mots": [
    {
     "mot": "Que",
     "t": 0.0,
+    "d": 0.217
+   },
+   {
+    "mot": "tu",
+    "t": 0.086,
+    "d": 0.204
+   },
+   {
+    "mot": "adores",
+    "t": 0.29,
+    "d": 0.367
+   },
+   {
+    "mot": "اللَّه",
+    "t": 0.657,
+    "d": 0.476
+   },
+   {
+    "mot": "comme",
+    "t": 1.132,
+    "d": 0.285
+   },
+   {
+    "mot": "si",
+    "t": 1.417,
+    "d": 0.258
+   },
+   {
+    "mot": "tu",
+    "t": 1.676,
+    "d": 0.19
+   },
+   {
+    "mot": "Le",
+    "t": 1.866,
+    "d": 0.082
+   },
+   {
+    "mot": "voyais",
+    "t": 1.947,
+    "d": 0.584
+   },
+   {
+    "mot": "Car",
+    "t": 2.898,
+    "d": 0.326
+   },
+   {
+    "mot": "si",
+    "t": 3.224,
     "d": 0.204
    },
    {
     "mot": "tu",
-    "t": 0.085,
-    "d": 0.191
-   },
-   {
-    "mot": "adores",
-    "t": 0.276,
-    "d": 0.344
-   },
-   {
-    "mot": "اللَّه",
-    "t": 0.621,
-    "d": 0.408
-   },
-   {
-    "mot": "comme",
-    "t": 1.029,
-    "d": 0.268
-   },
-   {
-    "mot": "si",
-    "t": 1.297,
-    "d": 0.242
-   },
-   {
-    "mot": "tu",
-    "t": 1.539,
-    "d": 0.179
-   },
-   {
-    "mot": "Le",
-    "t": 1.718,
-    "d": 0.076
-   },
-   {
-    "mot": "voyais",
-    "t": 1.794,
-    "d": 0.548
-   },
-   {
-    "mot": "Car",
-    "t": 2.687,
-    "d": 0.306
-   },
-   {
-    "mot": "si",
-    "t": 2.993,
-    "d": 0.191
-   },
-   {
-    "mot": "tu",
-    "t": 3.185,
-    "d": 0.191
+    "t": 3.428,
+    "d": 0.204
    },
    {
     "mot": "ne",
-    "t": 3.376,
-    "d": 0.115
+    "t": 3.632,
+    "d": 0.122
    },
    {
     "mot": "Le",
-    "t": 3.491,
-    "d": 0.102
+    "t": 3.754,
+    "d": 0.109
    },
    {
     "mot": "vois",
-    "t": 3.593,
-    "d": 0.179
+    "t": 3.863,
+    "d": 0.19
    },
    {
     "mot": "pas",
-    "t": 3.771,
-    "d": 0.306
+    "t": 4.053,
+    "d": 0.326
    },
    {
     "mot": "Lui",
-    "t": 4.282,
-    "d": 0.191
+    "t": 4.597,
+    "d": 0.204
    },
    {
     "mot": "te",
-    "t": 4.473,
-    "d": 0.14
+    "t": 4.801,
+    "d": 0.149
    },
    {
     "mot": "voit",
-    "t": 4.613,
-    "d": 0.434
+    "t": 4.95,
+    "d": 0.462
    }
   ],
-  "duree": 5.097,
-  "entendu": "que tu adores à l'art comme si tu le voyais, car si tu ne le vois pas, lui te voit."
+  "duree": 5.453,
+  "entendu": "que tu adores l'art comme si tu le voyais, car si tu ne le vois pas, lui te voit."
  },
  {
   "id": "f3",
   "scene": 6,
-  "texte": "Troisième étage : الإِحْسَان. C'est la qualité du cœur.",
-  "silence": 0.45,
+  "texte": "C'est le troisième degré : الإِحْسَان. Il concerne la présence du cœur.",
+  "silence": 0.8,
   "mots": [
    {
-    "mot": "Troisième",
+    "mot": "C'est",
     "t": 0.0,
-    "d": 0.536
+    "d": 0.312
    },
    {
-    "mot": "étage",
-    "t": 0.419,
-    "d": 0.574
+    "mot": "le",
+    "t": 0.195,
+    "d": 0.163
+   },
+   {
+    "mot": "troisième",
+    "t": 0.358,
+    "d": 0.557
+   },
+   {
+    "mot": "degré",
+    "t": 0.915,
+    "d": 0.476
    },
    {
     "mot": "الإِحْسَان",
-    "t": 1.414,
-    "d": 0.906
+    "t": 2.124,
+    "d": 1.033
    },
    {
-    "mot": "C'est",
-    "t": 2.664,
-    "d": 0.319
+    "mot": "Il",
+    "t": 3.524,
+    "d": 0.312
+   },
+   {
+    "mot": "concerne",
+    "t": 3.836,
+    "d": 0.598
    },
    {
     "mot": "la",
-    "t": 2.983,
-    "d": 0.166
+    "t": 4.434,
+    "d": 0.149
    },
    {
-    "mot": "qualité",
-    "t": 3.149,
-    "d": 0.459
+    "mot": "présence",
+    "t": 4.583,
+    "d": 0.476
    },
    {
     "mot": "du",
-    "t": 3.608,
-    "d": 0.153
+    "t": 5.059,
+    "d": 0.136
    },
    {
     "mot": "cœur",
-    "t": 3.761,
-    "d": 0.548
+    "t": 5.195,
+    "d": 0.584
    }
   ],
-  "duree": 4.331,
-  "entendu": "Troisième étage, L. Irson. C'est la qualité du cœur."
+  "duree": 5.796,
+  "entendu": "C'est le troisième degré. L. Erson. Il concerne la présence du coeur."
  },
  {
   "id": "g1",
   "scene": 7,
-  "texte": "Puis l'homme s'en va. Alors… qui était-ce ?",
-  "silence": 1.1,
+  "texte": "Observons l'ordre. On part de ce qui se voit : les actes. On passe à ce que l'on croit. Et l'on arrive à ce que اللَّه seul connaît : le cœur.",
+  "silence": 0.9,
   "mots": [
    {
-    "mot": "Puis",
+    "mot": "Observons",
     "t": 0.0,
-    "d": 0.332
+    "d": 0.747
    },
    {
-    "mot": "l'homme",
-    "t": 0.209,
-    "d": 0.319
+    "mot": "l'ordre",
+    "t": 0.61,
+    "d": 0.611
    },
    {
-    "mot": "s'en",
-    "t": 0.528,
-    "d": 0.242
+    "mot": "On",
+    "t": 1.588,
+    "d": 0.272
    },
    {
-    "mot": "va",
-    "t": 0.77,
-    "d": 0.37
+    "mot": "part",
+    "t": 1.86,
+    "d": 0.258
    },
    {
-    "mot": "Alors",
-    "t": 1.485,
-    "d": 0.638
+    "mot": "de",
+    "t": 2.118,
+    "d": 0.149
+   },
+   {
+    "mot": "ce",
+    "t": 2.268,
+    "d": 0.177
    },
    {
     "mot": "qui",
-    "t": 2.301,
-    "d": 0.217
+    "t": 2.444,
+    "d": 0.163
    },
    {
-    "mot": "était-ce",
-    "t": 2.518,
-    "d": 0.587
-   }
-  ],
-  "duree": 3.172,
-  "entendu": "Puis l'homme s'en va. Alors, qui était ce ?"
- },
- {
-  "id": "g2",
-  "scene": 7,
-  "texte": "L'ange جِبْرِيل, venu leur enseigner leur religion !",
-  "silence": 0.6,
-  "mots": [
+    "mot": "se",
+    "t": 2.607,
+    "d": 0.163
+   },
    {
-    "mot": "L'ange",
-    "t": 0.0,
+    "mot": "voit",
+    "t": 2.77,
     "d": 0.408
    },
    {
-    "mot": "جِبْرِيل",
-    "t": 0.274,
-    "d": 0.6
+    "mot": "les",
+    "t": 3.45,
+    "d": 0.163
    },
    {
-    "mot": "venu",
-    "t": 1.447,
-    "d": 0.332
+    "mot": "actes",
+    "t": 3.613,
+    "d": 0.584
    },
    {
-    "mot": "leur",
-    "t": 1.779,
+    "mot": "On",
+    "t": 4.564,
+    "d": 0.285
+   },
+   {
+    "mot": "passe",
+    "t": 4.849,
+    "d": 0.353
+   },
+   {
+    "mot": "à",
+    "t": 5.202,
+    "d": 0.095
+   },
+   {
+    "mot": "ce",
+    "t": 5.298,
     "d": 0.204
    },
    {
-    "mot": "enseigner",
-    "t": 1.983,
-    "d": 0.485
+    "mot": "que",
+    "t": 5.501,
+    "d": 0.122
    },
    {
-    "mot": "leur",
-    "t": 2.467,
-    "d": 0.179
+    "mot": "l'on",
+    "t": 5.624,
+    "d": 0.163
    },
    {
-    "mot": "religion",
-    "t": 2.646,
-    "d": 0.676
+    "mot": "croit",
+    "t": 5.787,
+    "d": 0.489
+   },
+   {
+    "mot": "Et",
+    "t": 6.643,
+    "d": 0.163
+   },
+   {
+    "mot": "l'on",
+    "t": 6.806,
+    "d": 0.19
+   },
+   {
+    "mot": "arrive",
+    "t": 6.996,
+    "d": 0.421
+   },
+   {
+    "mot": "à",
+    "t": 7.417,
+    "d": 0.068
+   },
+   {
+    "mot": "ce",
+    "t": 7.485,
+    "d": 0.177
+   },
+   {
+    "mot": "que",
+    "t": 7.662,
+    "d": 0.149
+   },
+   {
+    "mot": "اللَّه",
+    "t": 7.811,
+    "d": 0.312
+   },
+   {
+    "mot": "seul",
+    "t": 8.124,
+    "d": 0.258
+   },
+   {
+    "mot": "connaît",
+    "t": 8.382,
+    "d": 0.476
+   },
+   {
+    "mot": "le",
+    "t": 9.088,
+    "d": 0.204
+   },
+   {
+    "mot": "cœur",
+    "t": 9.292,
+    "d": 0.625
    }
   ],
-  "duree": 3.359,
-  "entendu": "L'ange d'hibril venu leur enseigner leur religion."
- },
- {
-  "id": "h0",
-  "scene": 8,
-  "texte": "À toi ! Répète après moi.",
-  "silence": 0.3,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.217
-   },
-   {
-    "mot": "toi",
-    "t": 0.083,
-    "d": 0.497
-   },
-   {
-    "mot": "Répète",
-    "t": 0.925,
-    "d": 0.612
-   },
-   {
-    "mot": "après",
-    "t": 1.537,
-    "d": 0.268
-   },
-   {
-    "mot": "moi",
-    "t": 1.805,
-    "d": 0.434
-   }
-  ],
-  "duree": 2.278,
-  "entendu": "À toi, répète après moi."
+  "duree": 9.953,
+  "entendu": "observons l'ordre. On part de ceux qui se voient, les actes. On passe à ce que l'on croit. Et l'on arrive à ce que l'art seul connaît, le cœur."
  },
  {
   "id": "h1",
   "scene": 8,
-  "texte": "إِسْلَام.",
-  "silence": 2.0,
+  "texte": "Alors, qui était cet homme ?",
+  "silence": 1.0,
   "mots": [
    {
-    "mot": "إِسْلَام",
+    "mot": "Alors",
     "t": 0.0,
-    "d": 0.689
+    "d": 0.666
+   },
+   {
+    "mot": "qui",
+    "t": 0.722,
+    "d": 0.217
+   },
+   {
+    "mot": "était",
+    "t": 0.939,
+    "d": 0.217
+   },
+   {
+    "mot": "cet",
+    "t": 1.156,
+    "d": 0.272
+   },
+   {
+    "mot": "homme",
+    "t": 1.428,
+    "d": 0.394
    }
   ],
-  "duree": 0.673,
-  "entendu": "إسلام"
+  "duree": 1.887,
+  "entendu": "Alors, qui était cet homme ?"
  },
  {
   "id": "h2",
   "scene": 8,
-  "texte": "إِيمَان.",
-  "silence": 2.0,
+  "texte": "Après son départ, le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم, donna la réponse. C'était l'ange جِبْرِيل, venu leur enseigner leur religion.",
+  "silence": 1.0,
   "mots": [
    {
-    "mot": "إِيمَان",
+    "mot": "Après",
     "t": 0.0,
-    "d": 0.74
+    "d": 0.394
+   },
+   {
+    "mot": "son",
+    "t": 0.265,
+    "d": 0.19
+   },
+   {
+    "mot": "départ",
+    "t": 0.455,
+    "d": 0.639
+   },
+   {
+    "mot": "le",
+    "t": 1.311,
+    "d": 0.163
+   },
+   {
+    "mot": "Prophète",
+    "t": 1.474,
+    "d": 0.611
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 2.262,
+    "d": 0.285
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.547,
+    "d": 0.503
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.05,
+    "d": 0.557
+   },
+   {
+    "mot": "وَسَلَّم",
+    "t": 3.607,
+    "d": 0.802
+   },
+   {
+    "mot": "donna",
+    "t": 5.007,
+    "d": 0.367
+   },
+   {
+    "mot": "la",
+    "t": 5.373,
+    "d": 0.095
+   },
+   {
+    "mot": "réponse",
+    "t": 5.469,
+    "d": 0.72
+   },
+   {
+    "mot": "C'était",
+    "t": 6.556,
+    "d": 0.476
+   },
+   {
+    "mot": "l'ange",
+    "t": 7.031,
+    "d": 0.299
+   },
+   {
+    "mot": "جِبْرِيل",
+    "t": 7.33,
+    "d": 0.666
+   },
+   {
+    "mot": "venu",
+    "t": 8.607,
+    "d": 0.353
+   },
+   {
+    "mot": "leur",
+    "t": 8.96,
+    "d": 0.217
+   },
+   {
+    "mot": "enseigner",
+    "t": 9.178,
+    "d": 0.489
+   },
+   {
+    "mot": "leur",
+    "t": 9.667,
+    "d": 0.19
+   },
+   {
+    "mot": "religion",
+    "t": 9.857,
+    "d": 0.693
    }
   ],
-  "duree": 0.699,
-  "entendu": "إيمان"
+  "duree": 10.594,
+  "entendu": "Après son départ, le prophète s'allait-leur ou rallait-il ou assaie-la-ma, donna la réponse. C'était l'ange d'hibril, venu leur enseigner leur religion."
  },
  {
-  "id": "h3",
-  "scene": 8,
-  "texte": "إِحْسَان.",
-  "silence": 2.0,
+  "id": "i0",
+  "scene": 9,
+  "texte": "Retenons trois mots, à répéter après moi.",
+  "silence": 0.5,
   "mots": [
    {
-    "mot": "إِحْسَان",
+    "mot": "Retenons",
     "t": 0.0,
-    "d": 0.791
+    "d": 0.639
+   },
+   {
+    "mot": "trois",
+    "t": 0.493,
+    "d": 0.245
+   },
+   {
+    "mot": "mots",
+    "t": 0.738,
+    "d": 0.367
+   },
+   {
+    "mot": "à",
+    "t": 1.363,
+    "d": 0.149
+   },
+   {
+    "mot": "répéter",
+    "t": 1.512,
+    "d": 0.53
+   },
+   {
+    "mot": "après",
+    "t": 2.042,
+    "d": 0.245
+   },
+   {
+    "mot": "moi",
+    "t": 2.287,
+    "d": 0.435
    }
   ],
-  "duree": 0.746,
-  "entendu": "إحسن"
+  "duree": 2.758,
+  "entendu": "Retenons trois mots à répéter après moi."
  },
  {
   "id": "i1",
   "scene": 9,
-  "texte": "Petit jeu ! Croire aux anges, c'est quel étage ? Un, deux, ou trois ?",
-  "silence": 3.2,
+  "texte": "الإِسْلَام.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Petit",
+    "mot": "الإِسْلَام",
     "t": 0.0,
-    "d": 0.395
-   },
-   {
-    "mot": "jeu",
-    "t": 0.266,
-    "d": 0.421
-   },
-   {
-    "mot": "Croire",
-    "t": 1.031,
-    "d": 0.344
-   },
-   {
-    "mot": "aux",
-    "t": 1.376,
-    "d": 0.089
-   },
-   {
-    "mot": "anges",
-    "t": 1.465,
-    "d": 0.497
-   },
-   {
-    "mot": "c'est",
-    "t": 2.179,
-    "d": 0.191
-   },
-   {
-    "mot": "quel",
-    "t": 2.371,
-    "d": 0.191
-   },
-   {
-    "mot": "étage",
-    "t": 2.562,
-    "d": 0.548
-   },
-   {
-    "mot": "Un",
-    "t": 3.455,
-    "d": 0.421
-   },
-   {
-    "mot": "deux",
-    "t": 4.042,
-    "d": 0.383
-   },
-   {
-    "mot": "ou",
-    "t": 4.59,
-    "d": 0.115
-   },
-   {
-    "mot": "trois",
-    "t": 4.705,
-    "d": 0.485
+    "d": 1.073
    }
   ],
-  "duree": 5.249,
-  "entendu": "Petit jeu. Croire aux anges. C'est quel étage ? Un, deux ou trois."
+  "duree": 0.965,
+  "entendu": "الإسلام"
  },
  {
   "id": "i2",
   "scene": 9,
-  "texte": "Le deuxième ! La foi. Bravo !",
-  "silence": 0.4,
+  "texte": "الإِيمَان.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Le",
+    "mot": "الإِيمَان",
     "t": 0.0,
-    "d": 0.319
-   },
-   {
-    "mot": "deuxième",
-    "t": 0.187,
-    "d": 0.74
-   },
-   {
-    "mot": "La",
-    "t": 1.272,
-    "d": 0.242
-   },
-   {
-    "mot": "foi",
-    "t": 1.514,
-    "d": 0.472
-   },
-   {
-    "mot": "Bravo",
-    "t": 2.33,
-    "d": 0.434
+    "d": 1.073
    }
   ],
-  "duree": 2.916,
-  "entendu": "Le deuxième. La fouille."
+  "duree": 0.954,
+  "entendu": "الإيمان"
+ },
+ {
+  "id": "i3",
+  "scene": 9,
+  "texte": "الإِحْسَان.",
+  "silence": 2.0,
+  "mots": [
+   {
+    "mot": "الإِحْسَان",
+    "t": 0.0,
+    "d": 1.101
+   }
+  ],
+  "duree": 0.987,
+  "entendu": "الإحسان"
  },
  {
   "id": "j1",
   "scene": 10,
-  "texte": "Demain : les cinq piliers, en une minute. Abonne-toi, et à demain en classe !",
-  "silence": 1.0,
+  "texte": "Dans la prochaine leçon, nous étudierons les cinq piliers, un par un.",
+  "silence": 1.6,
   "mots": [
    {
-    "mot": "Demain",
+    "mot": "Dans",
     "t": 0.0,
-    "d": 0.625
+    "d": 0.299
+   },
+   {
+    "mot": "la",
+    "t": 0.163,
+    "d": 0.122
+   },
+   {
+    "mot": "prochaine",
+    "t": 0.286,
+    "d": 0.408
+   },
+   {
+    "mot": "leçon",
+    "t": 0.693,
+    "d": 0.503
+   },
+   {
+    "mot": "nous",
+    "t": 1.549,
+    "d": 0.136
+   },
+   {
+    "mot": "étudierons",
+    "t": 1.685,
+    "d": 0.652
    },
    {
     "mot": "les",
-    "t": 0.753,
-    "d": 0.153
+    "t": 2.337,
+    "d": 0.136
    },
    {
     "mot": "cinq",
-    "t": 0.906,
-    "d": 0.319
+    "t": 2.473,
+    "d": 0.312
    },
    {
     "mot": "piliers",
-    "t": 1.225,
-    "d": 0.497
+    "t": 2.786,
+    "d": 0.53
    },
    {
-    "mot": "en",
-    "t": 1.914,
-    "d": 0.128
+    "mot": "un",
+    "t": 3.492,
+    "d": 0.163
    },
    {
-    "mot": "une",
-    "t": 2.042,
-    "d": 0.204
+    "mot": "par",
+    "t": 3.655,
+    "d": 0.231
    },
    {
-    "mot": "minute",
-    "t": 2.246,
-    "d": 0.536
-   },
-   {
-    "mot": "Abonne-toi",
-    "t": 3.126,
-    "d": 0.765
-   },
-   {
-    "mot": "et",
-    "t": 4.185,
-    "d": 0.115
-   },
-   {
-    "mot": "à",
-    "t": 4.299,
-    "d": 0.089
-   },
-   {
-    "mot": "demain",
-    "t": 4.389,
-    "d": 0.357
-   },
-   {
-    "mot": "en",
-    "t": 4.746,
-    "d": 0.102
-   },
-   {
-    "mot": "classe",
-    "t": 4.848,
-    "d": 0.548
+    "mot": "un",
+    "t": 3.886,
+    "d": 0.312
    }
   ],
-  "duree": 5.501,
-  "entendu": "Demain, les 5 piliers, en une minute ! Abonne-toi et à demain en classe !"
+  "duree": 4.278,
+  "entendu": "Dans la prochaine leçon, nous étudierons les cinq piliers, un par un."
  }
 ]
