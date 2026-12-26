@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 0.654,
+    "d": 0.2
+   },
+   {
+    "mot": "Bienvenue",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.155,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.335,
+    "d": 0.2
+   },
+   {
+    "mot": "chaîne.",
+    "t": 2.475,
+    "d": 0.2
+   }
+  ],
+  "duree": 2.969,
+  "entendu": "Assalamu alaikum Bienvenue sur la chaîne"
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Si tu es curieux,",
+  "silence": 0.25,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.341,
+    "d": 0.2
+   },
+   {
+    "mot": "curieux,",
+    "t": 0.441,
+    "d": 0.2
+   }
+  ],
+  "duree": 1.043,
+  "entendu": "si tu es curieux."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "si tu viens de te convertir,",
+  "silence": 0.25,
+  "mots": [
+   {
+    "mot": "si",
+    "t": 0.081,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "viens",
+    "t": 0.28,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.601,
+    "d": 0.2
+   },
+   {
+    "mot": "convertir,",
+    "t": 0.72,
+    "d": 0.2
+   }
+  ],
+  "duree": 1.464,
+  "entendu": "si tu viens de te convertir"
+ },
+ {
+  "id": "t01p2",
+  "scene": 1,
+  "texte": "ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "ou",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.097,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.277,
+    "d": 0.2
+   },
+   {
+    "mot": "veux",
+    "t": 0.417,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.557,
+    "d": 0.2
+   },
+   {
+    "mot": "simplement",
+    "t": 0.737,
+    "d": 0.2
+   },
+   {
+    "mot": "réapprendre",
+    "t": 1.157,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 1.777,
+    "d": 0.2
+   },
+   {
+    "mot": "religion,",
+    "t": 1.957,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.917,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 2.997,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.117,
+    "d": 0.2
+   },
+   {
+    "mot": "bon",
+    "t": 3.277,
+    "d": 0.2
+   },
+   {
+    "mot": "endroit.",
+    "t": 3.397,
+    "d": 0.2
+   }
+  ],
+  "duree": 3.861,
+  "entendu": "ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit."
+ },
+ {
+  "id": "t01p3",
+  "scene": 1,
+  "texte": "Ici, on apprend l'islam depuis le début, pas à pas. L'islam sunnite, selon l'école malikite.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Ici,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.775,
+    "d": 0.2
+   },
+   {
+    "mot": "apprend",
+    "t": 0.875,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.175,
+    "d": 0.2
+   },
+   {
+    "mot": "islam",
+    "t": 1.295,
+    "d": 0.2
+   },
+   {
+    "mot": "depuis",
+    "t": 1.555,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.775,
+    "d": 0.2
+   },
+   {
+    "mot": "début,",
+    "t": 1.935,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.515,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.635,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 2.735,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 3.595,
+    "d": 0.2
+   },
+   {
+    "mot": "islam",
+    "t": 4.075,
+    "d": 0.2
+   },
+   {
+    "mot": "sunnite,",
+    "t": 4.325,
+    "d": 0.2
+   },
+   {
+    "mot": "selon",
+    "t": 4.955,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.255,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 5.395,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite.",
+    "t": 5.595,
+    "d": 0.2
+   }
+  ],
+  "duree": 6.255,
+  "entendu": "Ici, on apprend l'islam depuis le début, pas à pas. L'islam s'unit, selon l'école Malikite."
+ },
+ {
+  "id": "t01p4",
+  "scene": 1,
+  "texte": "À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.368,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.328,
+    "d": 0.2
+   },
+   {
+    "mot": "lit",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.528,
+    "d": 0.2
+   },
+   {
+    "mot": "passage",
+    "t": 1.648,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.948,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.188,
+    "d": 0.2
+   },
+   {
+    "mot": "vrai",
+    "t": 2.268,
+    "d": 0.2
+   },
+   {
+    "mot": "livre,",
+    "t": 2.448,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.268,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.348,
+    "d": 0.2
+   },
+   {
+    "mot": "comprend,",
+    "t": 3.468,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 4.348,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.628,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.008,
+    "d": 0.2
+   },
+   {
+    "mot": "met",
+    "t": 5.108,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.248,
+    "d": 0.2
+   },
+   {
+    "mot": "pratique.",
+    "t": 5.368,
+    "d": 0.2
+   }
+  ],
+  "duree": 5.97,
+  "entendu": "À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique."
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.118,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.578,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.258,
+    "d": 0.2
+   },
+   {
+    "mot": "découvrons",
+    "t": 1.358,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 1.878,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 2.078,
+    "d": 0.2
+   },
+   {
+    "mot": "الرِّسَالَة",
+    "t": 2.931,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 4.086,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 4.189,
+    "d": 0.2
+   },
+   {
+    "mot": "apprenons",
+    "t": 4.309,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.789,
+    "d": 0.2
+   },
+   {
+    "mot": "saluer.",
+    "t": 4.889,
+    "d": 0.2
+   }
+  ],
+  "duree": 5.385,
+  "entendu": "Dans cette première leçon, nous découvrons notre livre. Arraissez-le. Et nous apprenons à saluer."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Deuxième partie : la place du savoir. Commençons par le Coran.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.298,
+    "d": 0.2
+   },
+   {
+    "mot": "place",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.718,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir.",
+    "t": 1.898,
+    "d": 0.2
+   },
+   {
+    "mot": "Commençons",
+    "t": 2.838,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 3.438,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran.",
+    "t": 3.868,
+    "d": 0.2
+   }
+  ],
+  "duree": 4.196,
+  "entendu": "Deuxième partie, la place du savoir. Commençons par le courant."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "début",
+    "t": 0.601,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.881,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 1.181,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 1.431,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 1.681,
+    "d": 0.2
+   },
+   {
+    "mot": "seize.",
+    "t": 1.931,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute,",
+    "t": 3.101,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.961,
+    "d": 0.2
+   },
+   {
+    "mot": "suivant",
+    "t": 4.161,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.561,
+    "d": 0.2
+   },
+   {
+    "mot": "texte",
+    "t": 4.681,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.141,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.141,
+    "d": 0.2
+   },
+   {
+    "mot": "écran.",
+    "t": 5.221,
+    "d": 0.2
+   }
+  ],
+  "duree": 5.535,
+  "entendu": "Voici le début de la sourate 96. Écoute, en suivant le texte à l'écran."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
+  "silence": 1.0,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 0.12,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "sens",
+    "t": 0.56,
+    "d": 0.2
+   },
+   {
+    "mot": "Lis,",
+    "t": 0.81,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 1.88,
+    "d": 0.2
+   },
+   {
+    "mot": "nom",
+    "t": 1.92,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.08,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 2.22,
+    "d": 0.2
+   },
+   {
+    "mot": "Seigneur",
+    "t": 2.38,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.92,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.06,
+    "d": 0.2
+   },
+   {
+    "mot": "créé,",
+    "t": 3.18,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.78,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.9,
+    "d": 0.2
+   },
+   {
+    "mot": "créé",
+    "t": 4.02,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.32,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 4.44,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.56,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.68,
+    "d": 0.2
+   },
+   {
+    "mot": "adhérence.",
+    "t": 4.76,
+    "d": 0.2
+   },
+   {
+    "mot": "Lis",
+    "t": 5.01,
+    "d": 0.2
+   },
+   {
+    "mot": "Ton",
+    "t": 6.42,
+    "d": 0.2
+   },
+   {
+    "mot": "Seigneur",
+    "t": 6.56,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.98,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.06,
+    "d": 0.2
+   },
+   {
+    "mot": "Très",
+    "t": 7.16,
+    "d": 0.2
+   },
+   {
+    "mot": "Noble,",
+    "t": 7.38,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 7.7,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 8.0,
+    "d": 0.2
+   },
+   {
+    "mot": "enseigné",
+    "t": 8.1,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 8.52,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 8.64,
+    "d": 0.2
+   },
+   {
+    "mot": "plume,",
+    "t": 8.78,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 9.34,
+    "d": 0.2
+   },
+   {
+    "mot": "enseigné",
+    "t": 9.48,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 9.92,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 9.98,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 10.1,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 10.18,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 10.34,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 10.44,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 10.5,
+    "d": 0.2
+   },
+   {
+    "mot": "savait",
+    "t": 10.62,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 10.86,
+    "d": 0.2
+   }
+  ],
+  "duree": 11.121,
+  "entendu": "En voici le sens, lit au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lits, ton Seigneur est le très noble qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Notre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.217,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 0.637,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.057,
+    "d": 0.2
+   },
+   {
+    "mot": "ailleurs",
+    "t": 1.257,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.497,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.757,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.957,
+    "d": 0.2
+   },
+   {
+    "mot": "idée.",
+    "t": 2.137,
+    "d": 0.2
+   },
+   {
+    "mot": "Dans",
+    "t": 3.097,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 3.297,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 3.477,
+    "d": 0.2
+   },
+   {
+    "mot": "page,",
+    "t": 3.757,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.537,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 4.677,
+    "d": 0.2
+   },
+   {
+    "mot": "loue",
+    "t": 4.927,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 5.427,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 6.287,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 6.41,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 6.55,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.99,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 7.09,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 7.21,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 7.45,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 7.83,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 7.97,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 8.05,
+    "d": 0.2
+   },
+   {
+    "mot": "savait",
+    "t": 8.19,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 8.51,
+    "d": 0.2
+   }
+  ],
+  "duree": 8.775,
+  "entendu": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur Lou qui a appris à l'homme ce qu'il ne savait pas."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Voici la formule donnée par l'auteur : السَّلَامُ عَلَيْكُم. « Que le salut soit sur vous. »",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.378,
+    "d": 0.2
+   },
+   {
+    "mot": "formule",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "donnée",
+    "t": 0.938,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.278,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.418,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 1.518,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 2.243,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 2.897,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 3.851,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.943,
+    "d": 0.2
+   },
+   {
+    "mot": "salut",
+    "t": 4.063,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 4.383,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 4.663,
+    "d": 0.2
+   },
+   {
+    "mot": "vous.",
+    "t": 4.883,
+    "d": 0.2
+   }
+  ],
+  "duree": 5.182,
+  "entendu": "Voici la formule donnée par l'auteur. Assalamu alaikum. Que le salut soit sur vous."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "À toi. Répète : السَّلَامُ عَلَيْكُم.",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "Répète",
+    "t": 0.867,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 1.867,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 2.521,
+    "d": 0.2
+   }
+  ],
+  "duree": 3.175,
+  "entendu": "à toi. Répète. As-salaamu alaikum."
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Encore une fois : السَّلَامُ عَلَيْكُم.",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.319,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.499,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 1.119,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 1.773,
+    "d": 0.2
+   }
+  ],
+  "duree": 2.427,
+  "entendu": "Encore une fois. As-salaamu alaikum."
+ }
+]
