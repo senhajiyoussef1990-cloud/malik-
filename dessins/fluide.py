@@ -69,9 +69,9 @@ def suivre(src, but, permis, cap, force=1.):
     k, i = np.unravel_index(C.argmin(), C.shape); f = [i]
     for t in range(T - 1, 0, -1): j = O[t, k, i]; i -= VIT[k]; k = j; f.append(i)
     x = np.array(f[::-1]) / Q; n = np.pad(x, 3, "edge"); return np.convolve(n, [.06, .12, .2, .24, .2, .12, .06], "valid")
-def balade(n, T, vite=.6):
+def balade(n, T, vite=.82):
     """plan sans parole étalé sur T instants de 1/24 s : vitesse régulière, demi-tours amortis"""
-    k = max(1, round(T * vite / (n - 1))) if (n - 1) / T < .5 else 1; u = np.linspace(0, k, T); x = np.abs((u + 1) % 2 - 1); 
+    k = 1 if (n - 1) / T >= .7 else T * vite / (n - 1); u = np.linspace(0, k, T); x = np.abs((u + 1) % 2 - 1)      # plan trop court pour la réplique : vitesse naturelle et retour en douceur, jamais de ralenti
     if k == 1: return x * (n - 1)
     r = .12; x = np.where(x < r, x * x / (2 * r) + r / 2, x); x = np.where(x > 1 - r, 1 - ((1 - x) ** 2 / (2 * r) + r / 2), x); x[u < r] = np.interp(u[u < r], [0, r], [0, r]); return x * (n - 1)
 def a60(x): T = len(x); t = np.arange(int(round(T * FS / 24))) * 24 / FS; return np.interp(t, np.arange(T), x)
