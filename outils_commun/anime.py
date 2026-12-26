@@ -2,7 +2,7 @@
 usage : /root/venvs/img/bin/python anime.py textes|bouge|apercu|decode <liste.json> <dossier> [noms…]
 liste : [{"nom", "image", "prompt", "n" (4k+1 images à 24 i/s), "l", "h" (multiples de 32), "graine", "gris": noir et blanc strict}]
 Trois étapes séparées pour tenir dans 15 Go ; tout ce qui est déjà calculé est gardé."""
-import sys, os, json, time, gc, hashlib, numpy as np, torch, cv2
+import sys, os, json, time, gc, hashlib, resource, numpy as np, torch, cv2
 M = "/root/modeles/wanturbo"; T = torch.bfloat16; PAS = [1000 * 5 * s / (1 + 4 * s) for s in (1, .75, .5, .25)]
 torch.set_num_threads(os.cpu_count()); torch.set_grad_enabled(False)
 cle = lambda D, p: f"{D}/textes/{hashlib.md5(p.encode()).hexdigest()}.pt"
@@ -65,6 +65,28 @@ def modele():
             if b is not None and b.is_meta: raise SystemExit(f"table manquante {k}")
     return tr.eval()
 
+def leger(tr):
+    """même calcul, sans recopier les réglages de temps pour chaque case : il n'y en a que deux, l'image de départ (déjà nette) et les autres. Près de 3 Go de moins et plus rapide."""
+    ce = tr.condition_embedder; vieux = ce.forward; P = {}
+    def embed(t, e, ei=None, timestep_seq_len=None):
+        P["n"] = timestep_seq_len; P["p"] = int((t == t[0]).sum()) if t[0] != t[-1] else timestep_seq_len; te, tp, e, ei = vieux(torch.stack([t[0], t[-1]]), e, ei, timestep_seq_len=2)
+        return torch.cat([te[:, :1].expand(-1, P["p"], -1), te[:, 1:].expand(-1, P["n"] - P["p"], -1)], 1), tp, e, ei
+    ce.forward = embed
+    def bloc(self, h, e, temb, rot):
+        m = (self.scale_shift_table.unsqueeze(0) + temb.float())[0]; p = P["p"]                                    # 2 réglages x 6 x largeur
+        def regle(x, a, b): x[:, :p].mul_(1 + m[0, b]).add_(m[0, a]); x[:, p:].mul_(1 + m[1, b]).add_(m[1, a]); return x.type_as(h)
+        def ajoute(h, y, g): y = y.float(); y[:, :p].mul_(m[0, g]); y[:, p:].mul_(m[1, g]); return y.add_(h).type_as(h)
+        h = ajoute(h, self.attn1(regle(self.norm1(h.float()), 0, 1), None, None, rot), 2); h = h + self.attn2(self.norm2(h.float()).type_as(h), e, None, None)
+        x = regle(self.norm3(h.float()), 3, 4); return ajoute(h, torch.cat([self.ffn(c) for c in x.split(4096, 1)], 1), 5)
+    for b in tr.blocks: b.forward = bloc.__get__(b)
+    return tr
+
+def verifie(tr, D):
+    """le calcul allégé doit redonner le calcul d'origine (petite image)"""
+    g = torch.Generator().manual_seed(0); y = torch.randn(1, 48, 4, 16, 12, generator=g).to(T); tt = torch.full((1, 4 * 48), 833.3); tt[:, :48] = 0; e = torch.load(f"{D}/textes/" + sorted(os.listdir(f"{D}/textes"))[0])
+    f = lambda: tr(hidden_states=y, timestep=tt, encoder_hidden_states=e, return_dict=False)[0].float()
+    t0 = time.time(); a = f(); t1 = time.time(); leger(tr); b = f(); print(f"vérification : écart {float((a - b).abs().mean() / a.abs().mean()):.2%}, {t1 - t0:.1f} s puis {time.time() - t1:.1f} s", flush=True)
+
 def bouge(L, D):
     A = [x for x in L if not os.path.exists(f"{D}/{x['nom']}.pt")]
     if not A: return
@@ -72,14 +94,14 @@ def bouge(L, D):
     for x in A:
         a = torch.from_numpy(cadre(x["image"], x["l"], x["h"], x.get("gris"))[..., ::-1].copy()).float() / 127.5 - 1
         Z[x["nom"]] = (v.encode(a.permute(2, 0, 1)[None, :, None].to(T)).latent_dist.mode().float() - m) / s
-    del v; gc.collect(); tr = modele()
+    del v; gc.collect(); tr = modele(); verifie(tr, D) if os.environ.get("VERIF") else leger(tr)
     for x in A:
         l, h, F = x["l"], x["h"], (x["n"] - 1) // 4 + 1; g = torch.Generator().manual_seed(x.get("graine", 1)); E = torch.load(cle(D, x["prompt"]))
         bruit = lambda: torch.randn(1, 48, F, h // 16, l // 16, generator=g); par = (h // 32) * (l // 32); y = bruit(); print(x["nom"], F * par, "cases", flush=True)
         for i, t in enumerate(PAS):
             t0 = time.time(); y[:, :, :1] = Z[x["nom"]]; tt = torch.full((1, F * par), t); tt[:, :par] = 0
             net = y - tr(hidden_states=y.to(T), timestep=tt, encoder_hidden_states=E, return_dict=False)[0].float() * t / 1000
-            y = net if i == len(PAS) - 1 else (1 - PAS[i + 1] / 1000) * net + PAS[i + 1] / 1000 * bruit(); print(f"  passe {i + 1}/{len(PAS)} {time.time() - t0:.0f} s", flush=True)
+            y = net if i == len(PAS) - 1 else (1 - PAS[i + 1] / 1000) * net + PAS[i + 1] / 1000 * bruit(); print(f"  passe {i + 1}/{len(PAS)} {time.time() - t0:.0f} s, mémoire {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1e6:.1f} Go", flush=True)
         y[:, :, :1] = Z[x["nom"]]; torch.save(y, f"{D}/{x['nom']}.pt")
 
 def petit(y):
