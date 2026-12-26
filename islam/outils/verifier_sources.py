@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Rien d'inventé : chaque citation « … » d'une leçon et chaque ligne arabe des sources doit se trouver dans les livres.
+Usage : python verifier_sources.py lecon01 --arabe risala1.txt risala2.txt --francais risala_fr.txt --coran quran_fr.json"""
+import argparse, json, re, runpy, unicodedata
+from pathlib import Path
+p = argparse.ArgumentParser(); p.add_argument("lecon"); p.add_argument("--arabe", nargs="+"); p.add_argument("--francais"); p.add_argument("--coran"); a = p.parse_args()
+L = runpy.run_path(str(Path(__file__).resolve().parents[1] / "cours" / a.lecon / "lecon.py"))
+def ar(s):
+    s = re.sub(r"PageV\d+P\d+|ms\d+|[أإآٱ]", lambda m: "ا" if len(m[0]) == 1 else "", s)
+    return re.sub(r"[^\u0621-\u064a]", "", s.replace("ى", "ي").replace("ئ", "ي").replace("ؤ", "و").replace("ـ", ""))
+def fr(s):
+    s = unicodedata.normalize("NFD", s.lower().replace("œ", "oe").replace("cceur", "coeur").replace("cosur", "coeur"))
+    return re.sub(r"[^a-z]", "", re.sub(r"\[.*?\]|<.*?>", "", s))
+Q = json.load(open(a.coran)); livres = [ar(open(f).read()) for f in a.arabe]; brut = open(a.francais).read()
+# fautes de numérisation connues, et « salam » que nous écrivons « salut »
+for x, y in ((r"\bII\b", "Il"), (r"\([^()]*\)", ""), ("appns", "appris"), (r"\b(saldm|salam)\b", "salut")): brut = re.sub(x, y, brut)
+livre = fr(brut); faux = n = 0
+def dit(ok, quoi, ou):
+    global faux, n; n += 1; faux += not ok; print("OK   " if ok else "ÉCART", ou, "|", quoi[:90])
+ref = None
+for l in L["SOURCES"].split("\n"):
+    if m := re.match(r"\*\*Coran (\d+):(\d+)\*\*", l): ref = Q[int(m[1]) - 1]["verses"][int(m[2]) - 1]
+    elif l.startswith("**Risâla"): ref = None
+    elif l.startswith("> "):
+        sans = lambda s: ar(s).replace("ا", "")
+        dit(sans(l) in sans(ref["text"]) if ref else any(ar(l) in x for x in livres), l[2:], "Coran " if ref else "arabe ")
+hami = fr(" ".join(v["translation"] for v in Q[95]["verses"]))
+vus = set()
+for t in L["T"]:
+    textes = [x for x, _ in t["d"]] + [str(e.get(k, "")) for e in t["e"] for k in "fxs"] + [m[1] for e in t["e"] for m in e.get("m", [])]
+    for x in textes:
+        for q in re.findall(r"« (.*?) »", x):
+            for m in filter(None, (fr(z) for z in q.split("…"))):
+                if m not in vus: vus.add(m); dit(m in livre or m in hami, q, "franç.")
+    for e in t["e"]:                              # l'arabe affiché en citation doit être dans la liste des sources
+        if e["t"] in ("cit",) and e.get("a"): dit(ar(e["a"].replace("<br>", " ")) in ar(L["SOURCES"]), e["a"], "affiché")
+print(n, "contrôles,", faux, "écarts"); raise SystemExit(bool(faux))

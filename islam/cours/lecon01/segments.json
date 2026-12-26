@@ -1,0 +1,506 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans ce premier cours.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Nous allons étudier ensemble un livre de l'école malikite : الرِّسَالَة. Nous le lirons pas à pas, depuis la première page.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ.",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize.",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p2",
+  "scene": 1,
+  "texte": "Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique.",
+  "silence": 0.6
+ },
+ {
+  "id": "t01p3",
+  "scene": 1,
+  "texte": "Il suit l'école de مَالِك بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "Pourquoi a-t-il écrit ce livre ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée.",
+  "silence": 0.6
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je vous lis ses mots.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions, et aux adultes qui en ont besoin. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "C'est donc un livre pour commencer, quel que soit notre âge.",
+  "silence": 0.9
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie : la place du savoir. Commençons par le Coran.",
+  "silence": 0.5
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Voici le début de la sourate quatre-vingt-seize. Regardez le verset à l'écran.",
+  "silence": 2.0
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "En voici le sens : « Lis, au nom de ton Seigneur qui a créé. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Et voici le cinquième verset.",
+  "silence": 2.0
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p5",
+  "scene": 3,
+  "texte": "Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.",
+  "silence": 0.9
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Que dit notre auteur sur le savoir ? Allons au dernier chapitre du livre.",
+  "silence": 0.5
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "وَالعِلْمُ أَفْضَلُ الأَعْمَالِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "C'est-à-dire : « S'adonner à la science est la plus méritoire des œuvres. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Puis il ajoute : وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا.",
+  "silence": 0.8
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "« La science est un guide qui conduit au bien. »",
+  "silence": 1.0
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "De quelle science parle-t-il ? Il le précise juste avant.",
+  "silence": 0.4
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu. C'est celle de la religion de Dieu et de ses préceptes. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Et il dit comment l'étudier.",
+  "silence": 0.3
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "« Tout cela, on devra s'efforcer de le bien comprendre, s'appliquer à l'observer, et à le mettre en pratique. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Apprendre est-il obligatoire ? L'auteur répond, au chapitre quarante.",
+  "silence": 0.5
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا.",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "« La recherche de la science est une obligation d'institution divine, de caractère général. Ceux qui la remplissent en déchargent les autres. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Autrement dit, tout le monde n'a pas à devenir savant. Mais il y a une exception.",
+  "silence": 0.4
+ },
+ {
+  "id": "t06p4",
+  "scene": 6,
+  "texte": "« Sauf en ce qui concerne les connaissances indispensables à tout fidèle. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p5",
+  "scene": 6,
+  "texte": "Ce sont ces connaissances indispensables que nous allons apprendre.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Un mot est revenu dans tous ces passages : عِلْم. C'est la science, le savoir.",
+  "silence": 0.8
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Écoutez, puis répétez : عِلْم.",
+  "silence": 3.0
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Encore une fois : عِلْم.",
+  "silence": 3.0
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Troisième partie : qu'allons-nous apprendre ? L'introduction du livre donne le plan.",
+  "silence": 0.5
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "On lui a demandé un résumé des obligations de la religion. Elles sont de trois sortes.",
+  "silence": 0.5
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Un : « ce que les langues doivent prononcer. »",
+  "silence": 0.5
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Deux : « ce que les cœurs doivent croire. »",
+  "silence": 0.5
+ },
+ {
+  "id": "t08p4",
+  "scene": 8,
+  "texte": "Trois : « ce que les membres doivent faire. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t08p5",
+  "scene": 8,
+  "texte": "La langue, le cœur, les membres. Dans ce cours, chaque leçon touchera l'un de ces trois domaines.",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "L'auteur donne ensuite un conseil à celui qui apprend, et à celui qui enseigne.",
+  "silence": 0.4
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien.",
+  "silence": 0.7
+ },
+ {
+  "id": "t09p4",
+  "scene": 9,
+  "texte": "Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »",
+  "silence": 1.0
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Voici maintenant l'ordre du livre. C'est celui que nous suivrons.",
+  "silence": 0.4
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "D'abord la foi : ce que la bouche exprime, et ce que le cœur croit.",
+  "silence": 0.4
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Ensuite, la purification : l'ablution, le lavage, l'eau.",
+  "silence": 0.4
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Puis la prière, qui occupe quinze chapitres.",
+  "silence": 0.4
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "Puis le jeûne, l'aumône obligatoire, et le pèlerinage.",
+  "silence": 0.4
+ },
+ {
+  "id": "t10p5",
+  "scene": 10,
+  "texte": "Et plus loin, la vie de tous les jours : les bienséances, la nourriture, et le salut.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p6",
+  "scene": 10,
+  "texte": "Justement, prenons tout de suite un point pratique dans ces derniers chapitres.",
+  "silence": 0.8
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois.",
+  "silence": 0.5
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا.",
+  "silence": 0.8
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "« Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Retenez bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Voici la formule donnée par l'auteur : السَّلَامُ عَلَيْكُم. « Que le salut soit sur vous. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "À vous. Répétez : السَّلَامُ عَلَيْكُم.",
+  "silence": 4.0
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Encore une fois : السَّلَامُ عَلَيْكُم.",
+  "silence": 4.0
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le salut. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "À vous. Répétez : وَعَلَيْكُمُ السَّلَام.",
+  "silence": 4.0
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Encore une fois : وَعَلَيْكُمُ السَّلَام.",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "« Et sur vous le salut, la miséricorde de Dieu, et ses bénédictions. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "À vous. Répétez lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 6.0
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "L'auteur ajoute quelques règles de politesse.",
+  "silence": 0.4
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Celui qui est sur une monture salue celui qui marche.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Celui qui marche salue celui qui est assis.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Et dans un groupe, si une seule personne salue, cela suffit pour tout le groupe. Il en va de même pour la réponse.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Terminons par trois questions. Je vous laisse à chaque fois un moment pour répondre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Première question. Quel livre étudions-nous ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "La réponse : الرِّسَالَة.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Deuxième question. Quels sont les trois domaines à apprendre ?",
+  "silence": 5.0
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "La langue, le cœur, et les membres.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Troisième question. Saluer le premier, ou répondre au salut : lequel des deux est obligatoire ?",
+  "silence": 5.0
+ },
+ {
+  "id": "t16p6",
+  "scene": 16,
+  "texte": "C'est la réponse au salut.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Pour la prochaine fois, voici votre travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Répétez le mot عِلْم, jusqu'à ce qu'il devienne familier.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et répétez le salut, avec sa réponse.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Merci pour votre attention. السَّلَامُ عَلَيْكُم.",
+  "silence": 2.0
+ }
+]

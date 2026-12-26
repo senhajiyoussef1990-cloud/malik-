@@ -36,12 +36,14 @@ async def dire(s):
     if a.arabe == a.voix: morceaux = [s["texte"]]      # une seule voix pour les deux langues : phrase entière
     else: morceaux = [m for m in re.split(f"({AR})", s["texte"]) if re.search(r"\w", m)]
     for k, m in enumerate(morceaux):
-        x, w = await phrase(m if len(morceaux) == 1 else m.strip(" ,.!?:"), a.arabe if re.search(AR, m) else a.voix)
+        x, w = await phrase(m if len(morceaux) == 1 or k == len(morceaux) - 1 else m.strip(" ,:«»"), a.arabe if re.search(AR, m) else a.voix)
         fort = np.flatnonzero(np.abs(x) > 0.008)
         d, f = max(0, fort[0] - 600), min(len(x), fort[-1] + 1400)      # coupe les blancs du début et de la fin
         x = x[d:f].copy(); x *= 0.09 / max(1e-4, np.sqrt(np.mean(x[np.abs(x) > 0.01] ** 2)))   # même volume
         mots += [dict(mot=y["mot"], t=round(max(0, y["t"] - d / HZ) + t0, 3), d=round(y["d"], 3)) for y in w]
-        son += [x, np.zeros(int(HZ * .06), np.float32)]; t0 += len(x) / HZ + .06
+        suite = morceaux[k + 1] if k + 1 < len(morceaux) else ""      # respiration là où le texte a une ponctuation
+        blanc = .28 if re.search(r"[,.:;!?،]\W*$", m) or re.match(r"\W*[,.:;!?]", suite) else .07
+        son += [x, np.zeros(int(HZ * blanc), np.float32)]; t0 += len(x) / HZ + blanc
     son = np.concatenate(son)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", str(sortie / f"{s['id']}.wav")], input=son.tobytes(), check=True)
     return dict(s, mots=mots, duree=round(len(son) / HZ, 3))

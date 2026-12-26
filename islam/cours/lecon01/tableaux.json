@@ -1,0 +1,375 @@
+{
+ "numero": 1,
+ "titre": "Pourquoi apprendre sa religion, et comment",
+ "plan": [
+  "Le livre que nous suivons",
+  "La place du savoir",
+  "Ce que l'on va apprendre",
+  "Pratique : le salut",
+  "Révision"
+ ],
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 1",
+     "x": "Pourquoi apprendre<br>sa religion, et comment",
+     "s": "Lecture guidée de la رِسَالَة d'Ibn Abî Zayd al-Qayrawânî"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "L'auteur",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ",
+     "f": "Son nom",
+     "s": "Mort en 386 de l'hégire, 996 de l'ère commune"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "القَيْرَوَان",
+     "f": "Sa ville",
+     "s": "Au dixième siècle, l'un des foyers du monde islamique"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "مَالِك بْنُ أَنَس",
+     "f": "L'école suivie",
+     "s": "93-179 de l'hégire. Né et mort à المَدِينَة. Auteur de المُوَطَّأ"
+    }
+   ],
+   "s": "Avant-propos de L. Bercher, p. 6-7, et note p. 11"
+  },
+  {
+   "p": 1,
+   "h": "Pour qui ce livre a-t-il été écrit ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "À la demande d'un enseignant de Tunis, qui instruisait des adultes et des enfants"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "f": "« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. »"
+    }
+   ],
+   "s": "Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Le savoir, dans le Coran",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+     "f": "« Lis, au nom de ton Seigneur qui a créé. »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ",
+     "f": "« A enseigné à l'homme ce qu'il ne savait pas. »"
+    }
+   ],
+   "s": "Coran, sourate 96, versets 1 et 5. Trad. M. Hamidullah"
+  },
+  {
+   "p": 2,
+   "h": "« La plus méritoire des œuvres »",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالعِلْمُ أَفْضَلُ الأَعْمَالِ",
+     "f": "« S'adonner à la science est la plus méritoire des œuvres. »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا",
+     "f": "« La science est un guide qui conduit au bien. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 45, p. 137. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Quelle science ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "f": "« Tout cela, on devra s'efforcer de le bien comprendre, s'appliquer à l'observer et à le mettre en pratique. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 45, p. 136-137. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Est-ce une obligation ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا",
+     "f": "« La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres… »"
+    },
+    {
+     "t": "cit",
+     "q": 4,
+     "f": "« …sauf en ce qui concerne les connaissances indispensables à tout fidèle. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 121. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "عِلْم",
+     "f": "la science, le savoir"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré des passages lus"
+  },
+  {
+   "p": 3,
+   "h": "La demande faite à l'auteur",
+   "e": [
+    {
+     "t": "tri",
+     "q": 1,
+     "m": [
+      [
+       "الأَلْسِنَة",
+       "« ce que les langues<br>doivent prononcer »",
+       2
+      ],
+      [
+       "القُلُوب",
+       "« ce que les cœurs<br>doivent croire »",
+       3
+      ],
+      [
+       "الجَوَارِح",
+       "« ce que les membres<br>doivent faire »",
+       4
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Une image de l'auteur",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ",
+     "f": "« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. »"
+    },
+    {
+     "t": "cit",
+     "q": 4,
+     "f": "« Ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »"
+    }
+   ],
+   "s": "رِسَالَة, introduction de l'auteur, p. 11. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "L'ordre du livre",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Chapitre 1 : ce que la bouche exprime et ce que le cœur croit"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Chapitres 2 à 7 : la purification"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Chapitres 8 à 22 : la prière"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Chapitres 23 à 28 : le jeûne, l'aumône obligatoire, le pèlerinage"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "Chapitres 41 à 45 : le comportement de tous les jours"
+    }
+   ],
+   "s": "رِسَالَة, table des matières, p. 141-144. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Deux règles",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا",
+     "f": "« Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Saluer",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُم",
+     "f": "« Que le salut soit sur vous »"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Répondre",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "وَعَلَيْكُمُ السَّلَام",
+     "f": "« Et sur vous le salut »"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La réponse la plus complète",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "وَعَلَيْكُمُ السَّلَامُ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions »"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Qui salue le premier ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« L'homme monté doit saluer le piéton »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Le piéton doit saluer celui qui est assis »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Dans un groupe, le salut d'une seule personne suffit pour tous"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quel livre étudions-nous ?",
+     "y": "الرِّسَالَة"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Quels sont les trois domaines à apprendre ?",
+     "y": "La langue, le cœur, les membres"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Saluer, répondre : lequel est obligatoire ?",
+     "y": "Répondre"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, p. 10 et 130"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Répéter le mot عِلْم"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Répéter le salut et sa réponse"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 2",
+     "x": "Chapitre 1 : « Dieu est une divinité unique »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}
