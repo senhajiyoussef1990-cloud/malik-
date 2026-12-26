@@ -1,0 +1,16 @@
+name: Islam — repérer une formule
+on: { push: { branches: [islam-malikite], paths: ['.github/workflows/islam-reperer.yml'] } }
+jobs:
+  reperer:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: python -m pip install -q faster-whisper
+      - run: |
+          curl -fsSL --retry 3 -o x.mp3 https://archive.org/download/mp3-smart-muzakir/52.mp3
+          python - <<'P'
+          from faster_whisper import WhisperModel
+          for s in WhisperModel("medium", compute_type="int8").transcribe("x.mp3", language="ar", word_timestamps=True, clip_timestamps=[24.5])[0]:
+              for w in s.words: print("TROUVE", round(w.start, 2), round(w.end, 2), w.word)
+          P
