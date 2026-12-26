@@ -46,12 +46,13 @@ class Plan:
         e = cv2.GaussianBlur(np.abs(a - b).max(2), (0, 0), 2); p = np.clip((e - 22) / 30, 0, 1)[..., None]; w = u * (1 - p) + (u > .5) * p; r = s.V[i if u < .5 else i + 1].copy(); c = a * (1 - w) + b * w
         if R is not None: c = c * (1 - R) + r[y0:y1, x0:x1] * R
         r[y0:y1, x0:x1] = np.clip(c, 0, 255).round().astype(np.uint8); return r          # là où les deux dessins ne s'accordent pas (bouche qui s'ouvre) : le plus proche, jamais un mélange
-Q = 4; VIT = np.arange(-4, 8); TOUR = 1.2                                                    # quarts d'image ; vitesses par 1/24 s
+Q = 8; VIT = np.arange(-9, 10)                                                                # huitièmes d'image ; vitesses par 1/24 s
+ALLURE = {0: .5, 1: .5, 2: .45, 3: .35, 4: .16, 5: .03, 6: 0., 7: 0., 8: 0., 9: .04}; CHANGE = (0, .12, .3)       # le geste garde sa vitesse naturelle (0,6 à 1,1) ; changer d'allure coûte cher : jamais de ralenti puis d'accéléré pour courir après la bouche
 def suivre(src, but, permis, cap, force=1.):
-    """position (en images) à chaque 1/24 s : la bouche suit la voix, mais la vitesse ne change que peu à peu ; les demi-tours sont rares et amortis"""
-    N = (len(src) - 1) * Q + 1; g = np.arange(N) / Q; S = np.interp(g, np.arange(len(src)), src); T = len(but); nv = len(VIT); INF = 1e9; pv = np.array([.22 if v == 0 else .05 if abs(v) == 1 else .05 + .02 * -v if v < 0 else 0. if 2 <= v <= 5 else .05 for v in VIT])
+    """position (en images) à chaque 1/24 s : allure régulière d'abord, bouche accordée à la voix ensuite ; les demi-tours sont rares et amortis"""
+    N = (len(src) - 1) * Q + 1; g = np.arange(N) / Q; S = np.interp(g, np.arange(len(src)), src); T = len(but); nv = len(VIT); INF = 1e9; pv = np.array([ALLURE[abs(v)] + (.02 if v < 0 else 0) for v in VIT])
     ok = lambda t: np.interp(g, np.arange(len(src)), permis[t].astype(float)) > .5
-    def emi(t): return force * (np.abs(S - but[t]) * .8 if but[t] > .12 else np.maximum(0, S - .16) * 1.6) + np.where(ok(t), 0, 4) + (0 if np.isnan(cap[t]) else .4 * np.abs(g - cap[t]) / max(4, permis[t].sum()))
+    def emi(t): return force * (np.abs(S - but[t]) * .8 if but[t] > .12 else np.maximum(0, S - .16) * 1.6) + np.where(ok(t), 0, 4) + (0 if np.isnan(cap[t]) else .1 * np.abs(g - cap[t]) / max(4, permis[t].sum()))
     C = np.full((nv, N), INF); C[:] = emi(0) * 2 + pv[:, None]; O = np.zeros((T, nv, N), np.int8)
     for t in range(1, T):
         E = emi(t) * (4 if t >= T - 5 else 1); D = np.full((nv, N), INF)
@@ -59,7 +60,7 @@ def suivre(src, but, permis, cap, force=1.):
             best = np.full(N, INF); qui = np.zeros(N, np.int8)
             for dk in (-2, -1, 0, 1, 2):
                 j = k + dk
-                if 0 <= j < nv: c = C[j] + (0, .05, .16)[abs(dk)] + (TOUR if VIT[j] > 0 >= v or VIT[j] < 0 <= v else 0); m = c < best; best[m] = c[m]; qui[m] = j
+                if 0 <= j < nv: c = C[j] + CHANGE[abs(dk)]; m = c < best; best[m] = c[m]; qui[m] = j
             z = np.full(N, INF); w = np.zeros(N, np.int8)
             if v >= 0: z[v:] = best[:N - v]; w[v:] = qui[:N - v]
             else: z[:v] = best[-v:]; w[:v] = qui[-v:]
@@ -67,7 +68,7 @@ def suivre(src, but, permis, cap, force=1.):
         C = D
     k, i = np.unravel_index(C.argmin(), C.shape); f = [i]
     for t in range(T - 1, 0, -1): j = O[t, k, i]; i -= VIT[k]; k = j; f.append(i)
-    x = np.array(f[::-1]) / Q; n = np.pad(x, 2, "edge"); return np.convolve(n, [.1, .2, .4, .2, .1], "valid")
+    x = np.array(f[::-1]) / Q; n = np.pad(x, 3, "edge"); return np.convolve(n, [.06, .12, .2, .24, .2, .12, .06], "valid")
 def balade(n, T, vite=.6):
     """plan sans parole étalé sur T instants de 1/24 s : vitesse régulière, demi-tours amortis"""
     k = max(1, round(T * vite / (n - 1))) if (n - 1) / T < .5 else 1; u = np.linspace(0, k, T); x = np.abs((u + 1) % 2 - 1); 

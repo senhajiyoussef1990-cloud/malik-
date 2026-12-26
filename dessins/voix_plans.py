@@ -4,7 +4,7 @@ import sys, os, shutil, json, subprocess, time, glob, numpy as np, librosa, soun
 import grok_plans as GP; from mots_cales import net, jetons, cale
 EP = int(sys.argv[1]); DOS = GP.R_ + GP.DOS[EP]; SR = 24000; REFV = {"mouton": "mouton", "renard": "renard", "narr": "narrateur"}
 # mots mal dits par Grok : (épisode, plan) : [(réplique, premier mot, dernier mot)], repris de notre enregistrement puis mis à la voix de Grok
-MOTS = {(34, 18): [("s14a", "peut|t'appeler", None), ("s14a", "pour|reste", None)], (34, 14): [("s11a", "Dès|encore", None)], (34, 19): [("s15b", "c'est|l'appât", None)], (34, 23): [("s17c", "et|opposition", None)], (34, 24): [("s18a", "en|commentaire", None)], (34, 3): [("s02a", "c'est|message", None)], (39, 9): [("s07a", "Sur|prénom", None)], (39, 1): [("s01a", "de|l'argent", None)], (39, 21): [("s18a", "en|commentaire", None)], (39, 11): [("s09a", "ne|prénom", None)]}
+MOTS = {} if not os.environ.get("RECOLLE") else {(34, 18): [("s14a", "peut|t'appeler", None), ("s14a", "pour|reste", None)], (34, 14): [("s11a", "Dès|encore", None)], (34, 19): [("s15b", "c'est|l'appât", None)], (34, 23): [("s17c", "et|opposition", None)], (34, 24): [("s18a", "en|commentaire", None)], (34, 3): [("s02a", "c'est|message", None)], (39, 9): [("s07a", "Sur|prénom", None)], (39, 1): [("s01a", "de|l'argent", None)], (39, 21): [("s18a", "en|commentaire", None)], (39, 11): [("s09a", "ne|prénom", None)]}
 TX = {l["id"]: l for l in json.load(open(f"{DOS}/lignes.json"))}; TX["fin"] = dict(who="renard", text="Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"); MO = json.load(open(f"{DOS}/mots.json"))
 ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}; TMP = f"/tmp/claude-0/s/045238460676/scratchpad/vp{EP}"; os.makedirs(TMP, exist_ok=True); os.makedirs("voix_grok", exist_ok=True)
 clip = lambda n: f"{GP.R_}Grok/episode_{EP}/videos/plan_{n:02d}.mp4"; sortie = lambda n: f"voix_grok/{EP}_{n:02d}.wav"
@@ -30,7 +30,7 @@ def poser(o, m, i, j):
     f = int(.02 * SR); j = max(j, i + len(m)); o = np.pad(o, (0, max(0, j + f - len(o)))); w = np.ones(len(o), np.float32); w[i:j] = 0; w[i:i + f] = np.linspace(1, 0, f); w[j:j + f] = np.linspace(0, 1, f); o = o * w; o[i:i + len(m)] += m * fond(len(m)); return o
 def fin_de(y, a, b): r = np.sqrt(np.convolve(y ** 2, np.ones(480) / 480, "same")); k = np.where(r[int(a * SR):int(b * SR)] > r.max() * .06)[0]; return a + (k[-1] / SR if len(k) else b - a)
 t0 = time.time()
-ESSAIS = [(0., 1.), (.02, 1.), (.01, 1.), (0., 1.15)]                       # (décalage, ralenti) avant conversion : un mot peut être plus net d'une façon que d'une autre
+ESSAIS = [(0., 1.), (.02, 1.), (.01, 1.), (.03, 1.)]                       # jamais d'étirement : voix baveuse                       # (décalage, ralenti) avant conversion : un mot peut être plus net d'une façon que d'une autre
 def un(n, dec, lent, f):
     y = lire(clip(n)); L = len(y); eux = [(net(m), a, b) for m, a, b in json.load(open(f"{TMP}/{n:02d}.json")) if net(m)]; ids = ORD[n]["voix"]; JT = [(k, m) for k in ids for m in jetons(TX[k]["text"])]; C, ok = cale([m for _, m in JT], eux); W = {k: [(m, c) for (q, m), c in zip(JT, C) if q == k] for k in ids}; o = y.copy(); G = []
     for k in ids:                                                                                               # répliques voisines du même personnage réunies

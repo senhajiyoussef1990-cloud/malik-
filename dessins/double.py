@@ -29,7 +29,7 @@ if __name__ == "__main__":
             ok = part(z)
             if ok is None: continue
             i, j = int(d * FPS), min(T, int(np.ceil(e * FPS))); b[i:j] = force(y[i * SR // FPS:j * SR // FPS], j - i); permis[i:j] = ok; w = np.flatnonzero(ok); cap[i:j] = np.linspace(w[0], w[-1], j - i); K.append((v, i, j))
-        x = F.suivre(src, b, permis, cap, .8); o = np.interp(x, np.arange(n), src); [print(v, f"{(j - i) / FPS:.2f} s, images {x[i:j].min():.0f}-{x[i:j].max():.0f}, accord bouche-voix {np.corrcoef(o[i:j], b[i:j])[0, 1]:.2f}") for v, i, j in K]; print("  ", F.bilan(x), f", bouche à la fin {o[-1]:.2f}"); return F.Plan(im), F.a60(x)
+        x = F.suivre(src, b, permis, cap, 1.); o = np.interp(x, np.arange(n), src); [print(v, f"{(j - i) / FPS:.2f} s, images {x[i:j].min():.0f}-{x[i:j].max():.0f}, accord bouche-voix {np.corrcoef(o[i:j], b[i:j])[0, 1]:.2f}") for v, i, j in K]; print("  ", F.bilan(x), f", bouche à la fin {o[-1]:.2f}"); return F.Plan(im), F.a60(x)
     if DEUX:
         n = na + len(V[1]); im = V[0][:0:-1] + V[1]; I = np.arange(n); A_, B_ = I <= na, I >= na; sa, sb = src[0][:0:-1], src[1]
         if C:                                                                         # chacun sa partie de l'image et son propre mouvement
