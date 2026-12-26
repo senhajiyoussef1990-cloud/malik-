@@ -1,5 +1,6 @@
 name: Islam — essai de la voix arabe
 on: { push: { branches: [islam-malikite], paths: ['.github/workflows/islam-essai.yml', 'islam/outils/essai_arabe.py'] } }
+permissions: { contents: write }
 jobs:
   essai:
     runs-on: ubuntu-22.04
@@ -8,5 +9,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: python -m pip install -q edge-tts && python islam/outils/essai_arabe.py sons
-      - uses: actions/upload-artifact@v4
-        with: { name: essai, path: sons }
+      - run: |
+          mkdir -p islam/essai && cp sons/* islam/essai/
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add islam/essai; git commit -qm "Essais de la voix arabe"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite
