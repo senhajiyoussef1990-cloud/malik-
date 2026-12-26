@@ -36,4 +36,11 @@ for t in L["T"]:
                 if m not in vus: vus.add(m); dit(m.replace('muhammad', '') in livre or sans_nom(m) in hami, q, "franç.")
     for e in t["e"]:                              # l'arabe affiché en citation doit être dans la liste des sources
         if e["t"] in ("cit",) and e.get("a"): dit(ar(e["a"].replace("<br>", " ")) in ar(L["SOURCES"]), e["a"], "affiché")
+# tout l'arabe dit ou affiché, et pas seulement les citations : ce qui n'est pas mot pour mot dans le livre est signalé
+hors = {}; tout = livres + [ar(v["text"]) for s in Q for v in s["verses"]]
+for t in L["T"]:
+    for x in [x for x, _ in t["d"]] + [str(e.get(k, "")).replace("<br>", " ") for e in t["e"] for k in ("a", "x", "y", "f", "s")]:
+        for m in re.findall(r"[\u0621-\u0652\u0670\u0671][\u0621-\u0652\u0670\u0671 ،]*", x):
+            if ar(m) and not any(ar(m) in y for y in tout): hors[m.strip(" ،")] = t.get("h", "")
+for m, h in hors.items(): print("PAS MOT POUR MOT DANS LE LIVRE |", m, "|", h)
 print(n, "contrôles,", faux, "écarts"); raise SystemExit(bool(faux))

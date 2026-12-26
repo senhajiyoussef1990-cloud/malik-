@@ -55,6 +55,8 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 
 ## Le sérieux du contenu
 
+**Règle du propriétaire : on respecte scrupuleusement le livre.** On ne remplace jamais une formule, une forme ou un ordre du livre par un autre. Si le livre donne plusieurs formes, ou si une phrase n'y est pas mot pour mot, on lui pose la question avant d'écrire la leçon.
+
 - **Relecture obligatoire** : chaque texte est validé par un imam ou un professeur formé au droit malikite avant publication. Ce programme a été préparé avec une IA, qui peut se tromper ; les sources indiquées sont à vérifier dans les livres.
 - Textes de base : la *Risâla* d'Ibn Abî Zayd al-Qayrawânî, *al-Murchid al-Mu'în* d'Ibn 'Âchir, le *Muwatta'* de l'imam Mâlik.
 - On enseigne l'avis le plus connu de l'école, et on signale les divergences sans attaquer les autres.
