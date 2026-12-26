@@ -1,6 +1,6 @@
 # Chaîne YouTube : apprendre l'islam pas à pas
 
-Une chaîne tenue comme une classe, une leçon par jour. Le professeur est une voix chaleureuse, jamais visible : à l'écran, on voit le cours, animé et ludique. Islam sunnite, école malikite, pour les curieux, les convertis et les musulmans qui veulent reprendre les bases.
+Une chaîne tenue comme une classe, une leçon par jour. Le professeur est une voix chaleureuse, jamais visible : à l'écran, on voit le cours, dans un style sobre et académique. Islam sunnite, école malikite, pour les curieux, les convertis et les musulmans qui veulent reprendre les bases.
 
 - [`PLAN_120_EPISODES.md`](PLAN_120_EPISODES.md) : le programme complet, leçon par leçon
 - [`LEXIQUE.md`](LEXIQUE.md) : tous les mots arabes du parcours
@@ -18,16 +18,15 @@ Une chaîne tenue comme une classe, une leçon par jour. Le professeur est une v
 **Commentaire épinglé :** le sommaire des dix modules et le lien vers l'épisode 1.
 **Rangement :** une playlist par module.
 
-## Une leçon (Short vertical, 90 s à 2 min)
+## Une leçon (Short vertical, 2 min 30 au plus)
 
-1. **Accroche dès la première seconde** : une énigme ou une idée surprenante, avant tout bonjour.
-2. **Bienvenue en classe**, très court.
-3. **L'explication** : une seule idée, une image forte, un visuel nouveau toutes les 3 à 5 secondes.
-4. **À toi !** : l'élève répète les mots arabes pendant un silence.
-5. **Le mini-jeu** : une question, trois secondes, la réponse.
-6. **La leçon de demain.**
+1. **Une vraie question** pour commencer, posée calmement.
+2. **La source** : qui rapporte le récit, dans quel recueil.
+3. **Le raisonnement**, étape par étape, avec les mots arabes.
+4. **La réponse** à la question du début.
+5. **À retenir** : les mots arabes, avec un silence pour les répéter.
 
-Bruitages, mais pas de musique. À la fin de chaque module, une vidéo longue réunit les leçons.
+**Ton :** posé, précis, bienveillant. **Style :** fond vert sombre, texte clair, traits dorés, mouvements lents, source affichée. Ni musique, ni bruitages, ni gadgets, ni personnage dessiné. À la fin de chaque module, une vidéo longue réunit les leçons.
 
 ## Fabriquer une vidéo
 

@@ -1,176 +1,88 @@
 <!doctype html><meta charset="utf-8">
 <style>
-@font-face{font-family:F;font-weight:600;src:url(../polices/fredoka-latin-600-normal.woff2)}
-@font-face{font-family:F;font-weight:700;src:url(../polices/fredoka-latin-700-normal.woff2)}
-@font-face{font-family:A;font-weight:700;src:url(../polices/amiri-arabic-700-normal.woff2);unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
-html,body{margin:0;background:#000}#c{position:relative;width:1080px;height:1920px;overflow:hidden}
-text{font-family:F,A;font-weight:700;text-anchor:middle}.ar{font-family:A;font-weight:700}
-#cap{position:absolute;left:70px;right:130px;top:1385px;height:170px;display:flex;align-items:center;justify-content:center}
-#cap div{background:#12132fe6;color:#fff;font:600 54px/1.3 F,A;padding:12px 34px 16px;border-radius:34px;text-align:center}
-#cap .on{color:#ffd34e}#cap .a{font-size:62px;line-height:1}
-</style><div id="c"><svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="cap"></div></div>
+@font-face{font-family:G;src:url(../polices/eb-garamond-latin-400-normal.woff2)}
+@font-face{font-family:G;font-style:italic;src:url(../polices/eb-garamond-latin-400-italic.woff2)}
+@font-face{font-family:H;font-weight:400;src:url(../polices/source-sans-3-latin-400-normal.woff2)}
+@font-face{font-family:H;font-weight:600;src:url(../polices/source-sans-3-latin-600-normal.woff2)}
+@font-face{font-family:A;src:url(../polices/amiri-arabic-400-normal.woff2);unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+body{margin:0}#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0c1918}
+.g{font-family:G,A}.h{font-family:H,A}.ar{font-family:A}
+#cap{position:absolute;left:100px;right:140px;top:1405px;height:150px;font:400 47px/1.36 H,A;color:#f1ede2;text-align:center;text-wrap:balance;display:flex;align-items:center;justify-content:center}
+#cap .a{font-size:53px;line-height:1}
+</style><div id="c"><svg id="s" width="1080" height="1920"></svg><div id="cap"></div></div>
 <script>
-const N='#171a45',CR='#fff4dc',C=['#19b394','#ff9a1f','#f0527f'],D=['#0e8b72','#d97706','#c22f5d'],OR='#ffd34e'
-const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),L=(a,b,k)=>a+(b-a)*k
-const E=(t,a,d=.5)=>{let x=cl((t-a)/d);return 1-(1-x)**3}
-const P=(t,a,d=.55)=>{let x=cl((t-a)/d);if(x<=0)return 0;if(x>=1)return 1;return 1+2.7*(x-1)**3+1.7*(x-1)**2}
-const R=i=>{let x=Math.sin(i*127.1+3)*43758.5;return x-Math.floor(x)}
-const g=(x,y,k,c,r=0,o=1)=>k<=.001||o<=0?'':`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})" opacity="${o}">${c}</g>`
-const T=(s,x,y,z,f='#fff',m='')=>`<text x="${x}" y="${y}" font-size="${z}" fill="${f}" ${m}>${s}</text>`
-const AR=(s,x,y,z,f='#fff',m='')=>`<text class="ar" x="${x}" y="${y}" font-size="${z}" fill="${f}" direction="rtl" ${m}>${s}</text>`
-const rr=(x,y,w,h,r,f,m='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${m}/>`
-const ci=(x,y,r,f,m='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${m}/>`
-const pa=(d,f='none',m='')=>`<path d="${d}" fill="${f}" ${m}/>`
-const st=(w,c)=>`stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`
-const star=(x,y,r,f,rot=0,n=8)=>{let p='';for(let i=0;i<n*2;i++){let a=i*Math.PI/n+rot,q=i%2?r*.55:r;p+=(i?'L':'M')+(x+q*Math.sin(a))+' '+(y-q*Math.cos(a))}return pa(p+'Z',f)}
-const DEF=`<defs><linearGradient id="nuit" x2="0" y2="1"><stop stop-color="#12123c"/><stop offset="1" stop-color="#4a2f7d"/></linearGradient>
-<linearGradient id="jour" x2="0" y2="1"><stop stop-color="#4cc4e8"/><stop offset="1" stop-color="#ffe7b0"/></linearGradient>
-<linearGradient id="soir" x2="0" y2="1"><stop stop-color="#2a2170"/><stop offset=".6" stop-color="#c4508a"/><stop offset="1" stop-color="#ffb35c"/></linearGradient>
-<linearGradient id="matin" x2="0" y2="1"><stop stop-color="#ff9f6e"/><stop offset="1" stop-color="#ffe9b8"/></linearGradient>
-<radialGradient id="lum"><stop stop-color="#fffbe6"/><stop offset=".35" stop-color="#ffe58a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd34e" stop-opacity="0"/></radialGradient>
-<pattern id="zel" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M60 8L75 45L112 60L75 75L60 112L45 75L8 60L45 45Z" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="4"/></pattern></defs>`
-const bg=f=>rr(0,0,1080,1920,0,`url(#${f})`)+rr(0,0,1080,1920,0,'url(#zel)')
-const stars=(t,n=70,h=1300)=>{let o='';for(let i=0;i<n;i++)o+=ci(R(i)*1080,R(i+99)*h,2+R(i+7)*5,'#fff',`opacity="${.35+.6*Math.abs(Math.sin(t*1.4+i))}"`);return o}
-const burst=(x,y,t,n=26,r=520)=>{if(t<0||t>1.6)return'';let o='';for(let i=0;i<n;i++){let a=R(i)*6.28,v=r*(.4+.6*R(i+40))*(1-(1-cl(t/1.1))**3);o+=g(x+Math.cos(a)*v,y+Math.sin(a)*v+300*t*t,1-t/1.6,i%3?rr(-13,-13,26,26,6,[...C,OR][i%4]):star(0,0,22,OR),t*400*R(i))}return o}
-const rays=(x,y,r,t,o=.35)=>{let s='';for(let i=0;i<14;i++){let a=i*Math.PI/7+t*.25;s+=`M${x} ${y}L${x+r*Math.cos(a)} ${y+r*Math.sin(a)}L${x+r*Math.cos(a+.2)} ${y+r*Math.sin(a+.2)}Z`}return pa(s,'#ffe58a',`opacity="${o}"`)}
-const lamp=(x,h,t,i=0)=>`<g transform="rotate(${3*Math.sin(t*1.3+i)} ${x} 0)">${pa(`M${x} 0V${h}`,'none',st(5,'#0c0d2c'))}${ci(x,h+55,130,'url(#lum)','opacity=".7"')}${pa(`M${x-20} ${h}h40l22 40v45l-22 35h-40l-22-35v-45Z`,OR,st(7,'#a85c00'))}${pa(`M${x} ${h+8}v104M${x-40} ${h+62}h80`,'none',st(4,'#a85c00'))}</g>`
-// ---------- objets (centrés, environ 420 de large)
-const O={
- attest:t=>pa('M-230-150h460a50 50 0 0 1 50 50v170a50 50 0 0 1-50 50h-330l-90 85 12-85h-42a50 50 0 0 1-50-50v-170a50 50 0 0 1 50-50Z',CR,st(12,N))+AR('لَا إِلٰهَ',0,-32,105,N)+AR('إِلَّا اللَّه',0,85,105,D[0]),
- tapis:t=>`<g transform="skewX(-8)">${rr(-165,-215,330,430,18,'#b3264f',st(12,N))}${rr(-132,-182,264,364,10,'none',st(8,OR))}${pa('M-92 150V-40Q-92-110 0-155Q92-110 92-40V150Z','#7a1537',st(7,OR))}${star(0,-20,42,OR,t*.5)}${[...Array(9)].map((_,i)=>pa(`M${-150+i*37.5} 222v26M${-150+i*37.5} -222v-26`,'none',st(8,CR))).join('')}</g>`,
- don:t=>{let o='';for(let i=0;i<3;i++){let k=((t*.9+i/3)%1);o+=g(Math.sin(i*2)*45,-260+k*215,1,ci(0,0,42,OR,st(8,'#a85c00'))+star(0,0,22,'#a85c00'),k*200)}return o+rr(-180,-30,360,240,30,C[0],st(12,N))+rr(-75,-12,150,26,13,N)+pa('M0 165C-90 100-75 45-32 48C-12 50 0 72 0 80C0 72 12 50 32 48C75 45 90 100 0 165Z','#fff')},
- jeune:t=>pa('M70-215A190 190 0 1 0 150 90A160 160 0 0 1 70-215Z',OR,st(12,N))+star(105,-90,52,'#fff',t)+`<ellipse cx="60" cy="175" rx="190" ry="42" fill="${CR}" ${st(12,N)}/>`+[-30,45,120].map((x,i)=>`<ellipse cx="${x}" cy="150" rx="42" ry="25" fill="#7b3f14" ${st(8,N)} transform="rotate(${-20+i*18} ${x} 150)"/>`).join(''),
- kaaba:t=>{let o='';for(let i=0;i<18;i++){let a=i/18*6.28+t*.7;if(Math.sin(a)<0)o+=ci(270*Math.cos(a),165+70*Math.sin(a),13,CR)}o+=pa('M-150-150L20-205L160-140V130L0 205L-150 120Z','#15151d',st(12,'#fff'))+pa('M-150-80L0-28L160-72V-32L0 14L-150-40Z',OR)+pa('M55 178V55L108 40V152Z',OR)+pa('M0-95V200','none',st(5,'#3d3d4d'));for(let i=0;i<18;i++){let a=i/18*6.28+t*.7;if(Math.sin(a)>=0)o+=ci(270*Math.cos(a),165+70*Math.sin(a),15,CR,st(4,N))}return o},
- allah:t=>rays(0,0,330,t,.5)+star(0,0,240,D[1],t*.12)+star(0,0,205,CR,t*.12)+AR('اللَّه',0,52,175,N),
- anges:t=>rays(0,0,310,-t*1.5,.55)+ci(0,0,260,'url(#lum)')+[0,1,2,3,4,5].map(i=>star(160*Math.cos(i*1.047+t*.8),160*Math.sin(i*1.047+t*.8),36+8*Math.sin(t*5+i),'#fff',t,4)).join('')+ci(0,0,75+6*Math.sin(t*4),'#fffbe6'),
- livres:t=>[['#19b394',0],['#f0527f',1],['#6b5bd6',2],['#ff9a1f',3]].map(([c,i])=>`<g transform="translate(${[8,-22,15,-8][i]} ${135-i*82})">${rr(-190,-38,380,76,14,c,st(11,N))}${rr(-150,-20,300,14,7,'#fff','opacity=".55"')}${rr(150,-28,30,56,4,CR)}</g>`).join('')+star(0,-215,48,OR,t),
- messagers:t=>pa('M-150-160h300v320h-300Z',CR,st(12,N))+[-1,1].map(s=>rr(-195,s*160-30,390,60,30,'#c98a3d',st(11,N))).join('')+[-85,-35,15,65].map((y,i)=>pa(`M${110-220*cl(((t*1.2)%2.2)*2-i*.5)} ${y}H110`,'none',st(15,i%2?C[2]:N))).join(''),
- jugement:t=>{let a=7*Math.sin(t*2.4);return pa('M0-190V170M-90 185H90','none',st(24,'#c98a3d'))+`<g transform="rotate(${a} 0 -165)">${pa('M-190-165H190','none',st(20,OR))}${[-1,1].map(s=>`<g transform="rotate(${-a} ${s*190} -165)">${pa(`M${s*190}-165l-75 150h150Z`,'none',st(7,CR))}${pa(`M${s*190-90}-15h180a90 70 0 0 1-180 0Z`,OR,st(9,N))}</g>`).join('')}</g>`+ci(0,-190,26,OR,st(8,N))},
- destin:t=>rr(-200,40,400,150,16,CR,st(12,N))+pa('M-160 130C-100 60-70 180-10 115S80 80 150 125','none',st(12,C[1])+` stroke-dasharray="420" stroke-dashoffset="${420*(1-cl((t%2.4)/1.5))}"`)+`<g transform="translate(${L(-150,140,cl((t%2.4)/1.5))} ${95+20*Math.sin(t*9)})">${pa('M0 20L22-60C40-190 110-250 170-280C180-190 130-80 45-40Z','#6b5bd6',st(10,N))}${pa('M22-60L140-235','none',st(6,'#fff'))}</g>`,
- coeur:t=>{let k=1+.07*Math.sin(t*6);return ci(0,0,330,'url(#lum)')+`<g transform="scale(${k})">${pa('M0 190C-260 20-225-170-95-165C-35-160 0-105 0-80C0-105 35-160 95-165C225-170 260 20 0 190Z',C[2],st(13,'#fff'))}${pa('M-120-95C-150-60-140-15-120 10','none',st(16,'#ffc2d4'))}</g>`}
-}
-const F1=['attest','tapis','don','jeune','kaaba'],F2=['allah','anges','livres','messagers','jugement','destin']
-// ---------- la maison ; b = avancement de chaque étage, w = fenêtres allumées
-function maison(t,b,w,hot=-1,noms=[1,1,1]){let o=rr(150,1330,780,30,12,'#7b4a24')
- for(let f=0;f<3;f++){if(b[f]<=0)continue;let y=1330-(f+1)*290,W=700-f*70,x=540-W/2,k=b[f],dy=-(1-cl(k))*700;let c=hot==f?'#ffe58a':C[f]
-  o+=`<g transform="translate(540 ${y+290+dy}) scale(${k>1?2-k:1} ${k}) translate(-540 ${-y-290})">`+rr(x,y,W,290,18,c,st(10,N))
-  for(let i=0;i<14;i++)o+=rr(x+25+(i%7)*(W-50)/7+(i>6?30:0),y+(i>6?255:14),54,18,6,D[f],'opacity=".45"')
-  o+=rr(x-14,y-14,W+28,28,12,CR,st(9,N))
-  let n=[5,6,1][f],lw=f==2?200:(W-50)/n
-  for(let i=0;i<n;i++){let cx=540-(n-1)*lw/2+i*lw,on=w[f][i]||0,q=Math.min(lw-16,108)
-   if(f==2)q=190
-   o+=pa(`M${cx-q/2} ${y+178}V${y+90}Q${cx-q/2} ${y+38} ${cx} ${y+28}Q${cx+q/2} ${y+38} ${cx+q/2} ${y+90}V${y+178}Z`,on?'#fff2b8':'#2b2f63',st(7,N))
-   if(on)o+=g(cx,y+(f==2?112:110),on*q/560,O[[F1,F2,['coeur']][f][i]](t+i))}
-  if(noms[f])o+=rr(400,y+192,280,72,36,N)+AR(['الإِسْلَام','الإِيمَان','الإِحْسَان'][f],540,y+246,56,OR)
-  o+='</g>'}
- if(b[2]>0){let y=1330-870-(1-cl(b[2]))*700;o+=pa(`M400 ${y-12}C400 ${y-110} 500 ${y-130} 540 ${y-190}C580 ${y-130} 680 ${y-110} 680 ${y-12}Z`,OR,st(10,N))}
- return o}
-const S=id=>TL[id],W=(id,re)=>{let m=TL[id].mots.find(m=>re.test(m.mot));return m?TL[id].t+m.t:TL[id].t}
-const sol=(c,y=1330)=>rr(0,y,1080,700,0,c)
-const titre=(n,s,c,t,a)=>g(540,330,P(t,a),rr(-430,-95,860,190,60,c,st(12,'#fff'))+T(s,38,28,82)+ci(-405,0,88,'#fff')+T(n,-405,42,120,c),-2)
-function pas(x,y,o){return `<g opacity="${o}"><ellipse cx="${x}" cy="${y}" rx="22" ry="36" fill="#b9853c"/><ellipse cx="${x}" cy="${y+48}" rx="16" ry="17" fill="#b9853c"/></g>`}
+const O='#d3b676',B='#f1ede2',cl=x=>Math.min(1,Math.max(0,x)),L=(a,b,k)=>a+(b-a)*k
+const E=(t,a,d=1.1)=>{let x=cl((t-a)/d);return x*x*(3-2*x)}
+const T=(s,x,y,z,o={})=>`<text class="${o.c||'g'}" x="${x}" y="${y}" font-size="${z}" fill="${o.f||B}" text-anchor="${o.a||'start'}" opacity="${o.o??1}" ${o.m||''}>${s}</text>`
+// texte arabe qui s'écrit de droite à gauche ; x = bord droit, ou centre si a:'middle'
+let uid=0
+const AR=(s,x,y,z,k,o={})=>{if(k<=0)return'';let w=o.w||900,r=o.a=='middle'?x+w/2:x+30,id='m'+uid++,e=r-(w+160)*k
+ return `<linearGradient id="${id}g" gradientUnits="userSpaceOnUse" x1="${e}" x2="${e+130}"><stop stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1920"><rect width="1080" height="1920" fill="url(#${id}g)"/></mask><g mask="url(#${id})"><text class="ar" x="${x}" y="${y}" font-size="${z}" fill="${o.f||B}" direction="rtl" text-anchor="${o.a||'start'}" opacity="${o.o??1}">${s}</text></g>`}
+const LI=(x1,y1,x2,y2,k,o=.6,w=2)=>k<=0?'':`<line x1="${x1}" y1="${y1}" x2="${L(x1,x2,k)}" y2="${L(y1,y2,k)}" stroke="${O}" stroke-width="${w}" opacity="${o}"/>`
+const TR=(d,k,o=.6,w=2.5,f='none',fo=0)=>`<path d="${d}" pathLength="1" fill="${f}" fill-opacity="${fo}" stroke="${O}" stroke-width="${w}" opacity="${o}" stroke-dasharray="1 1" stroke-dashoffset="${1-k}"/>`
+const CE=(x,y,r,k,fo=0,o=.9)=>k<=0?'':`<circle cx="${x}" cy="${y}" r="${r}" transform="rotate(-90 ${x} ${y})" pathLength="1" fill="${O}" fill-opacity="${fo}" stroke="${O}" stroke-width="2.5" stroke-dasharray="1 1" stroke-dashoffset="${1-k}" opacity="${o}"/>`
+const S=id=>TL[id],W=(id,re,n=0)=>{let m=TL[id].mots.filter(m=>re.test(m.mot))[n];return m?TL[id].t+m.t:(MANQUE.push(id+re),TL[id].t)}
+const MANQUE=[]
+const arc=(x,y,w,h)=>`M${x} ${y}V${y-h+w/2}C${x} ${y-h+w*.1} ${x+w*.35} ${y-h-w*.02} ${x+w/2} ${y-h-w*.18}C${x+w*.65} ${y-h-w*.02} ${x+w} ${y-h+w*.1} ${x+w} ${y-h+w/2}V${y}`
+// colonnade ; k = tracé, lum = lumière dans l'arche du milieu
+const colonnade=(y,k,lum,o=.55)=>{let s='';for(let i=0;i<5;i++){let x=90+i*180;if(i==2&&lum>0)s+=`<path d="${arc(x+14,y,152,430)}" fill="url(#porte)" opacity="${lum}"/><path d="M${x+14} ${y}H${x+166}L${x+290} ${y+110}H${x-110}Z" fill="url(#sol)" opacity="${lum*.6}"/>`;s+=TR(arc(x+14,y,152,430),E(k,.08*i,.6),o)}return s+LI(90,y,990,y,E(k,0,.7),o)+LI(90,y-500,990,y-500,E(k,.2,.7),o*.7)+LI(90,y-514,990,y-514,E(k,.3,.7),o*.5)}
+const DEF=`<defs><linearGradient id="fond" x2="0" y2="1"><stop stop-color="#122423"/><stop offset="1" stop-color="#091312"/></linearGradient><linearGradient id="porte" x2="0" y2="1"><stop stop-color="#f3dfae" stop-opacity=".25"/><stop offset="1" stop-color="#f8ebc8" stop-opacity=".95"/></linearGradient><linearGradient id="sol" x2="0" y2="1"><stop stop-color="#f8ebc8" stop-opacity=".45"/><stop offset="1" stop-color="#f8ebc8" stop-opacity="0"/></linearGradient><radialGradient id="halo"><stop stop-color="#d3b676" stop-opacity=".28"/><stop offset="1" stop-color="#d3b676" stop-opacity="0"/></radialGradient>
+<pattern id="motif" width="180" height="180" patternUnits="userSpaceOnUse"><g fill="none" stroke="#d3b676" stroke-width="1.2" opacity=".055"><rect x="50" y="50" width="80" height="80"/><rect x="50" y="50" width="80" height="80" transform="rotate(45 90 90)"/><path d="M90 0V33M90 147V180M0 90H33M147 90H180"/></g></pattern></defs>`
+const SRC='Muslim, Sahîh, livre de la foi, n° 8'
+const SEC={1:'Introduction',2:'La source',3:'Le récit',4:'Premier degré',5:'Deuxième degré',6:'Troisième degré',7:'Analyse',8:'La réponse',9:'À retenir',10:'Suite du cours'}
+const degre=(n,ar,fr,t,a,y=300)=>T(n,90,y,40,{c:'h',f:O,o:E(t,a)})+T(fr,90,y+85,84,{o:E(t,a+.2)})
 const SC={
-1(t){let a=S('a1').t,o=bg('nuit'),d=E(t,a+.05,.9),q=W('a1',/^blanc/i),n=W('a1',/^noir/i),p=W('a1',/^personne/i),b=S('a2').t
- let z=1+.04*t
- o+=`<g transform="translate(540 1000) scale(${z}) translate(-540 -1000)">`+sol('#2a1d55',1290)+lamp(170,230,t)+lamp(910,330,t,2)
- o+=rays(540,900,1100*d,t,.28*d)+ci(540,900,700*d+1,'url(#lum)')
- o+=pa('M250 1290V760Q250 520 540 420Q830 520 830 760V1290Z','#6d3b1c',st(16,'#ffcf6b'))+pa('M300 1290V770Q300 570 540 480Q780 570 780 770V1290Z','#fffbe6')
- for(let s of[-1,1])o+=`<g transform="translate(${540+s*240} 0) scale(${L(1,.16,d)*s} 1)">${pa('M0 1290V770Q0 570-240 480V1290Z','#8a4b22',st(10,'#4a2410'))}${star(-120,880,70,'#ffcf6b')}${rr(-190,1020,140,190,14,'none',st(9,'#4a2410'))}${ci(-215,960,15,OR)}</g>`
- o+=pa(`M300 1290H780L${L(780,1000,d)} 1920H${L(300,80,d)}Z`,'#ffe58a',`opacity="${.45*d}"`)+'</g>'
- if(t<b){o+=g(285,300,P(t,q),rr(-225,-80,450,160,40,'#fff',st(10,N))+T('TRÈS BLANCS',0,22,62,N),-7)
-  o+=g(795,330,P(t,n),rr(-225,-85,450,170,40,'#0b0b18',st(10,'#fff'))+T('TRÈS NOIRS',0,24,68),6)
-  for(let i=0;i<9;i++)o+=g(330+(i%3)*210+30*R(i),600+(i/3|0)*230+40*R(i+20),P(t,p+i*.09)*(.8+R(i)*.5),T('?',0,60,190,[OR,...C][i%4],st(12,N)+' paint-order="stroke"'),20*Math.sin(t*3+i))
-  if(t<q)o+=g(540,330,P(t,a+.1)*(1-E(t,q-.2,.2)),T('QUI EST-CE ?',0,30,130,OR,st(18,N)+' paint-order="stroke"'),-3)
- }else{o+=rr(0,0,1080,1920,0,'#1a2a6c',`opacity="${.93*E(t,b,.4)}"`)
-  let x=t-b,l=(d,i)=>pa(d,'none',st(10,'#bfe6ff')+` stroke-dasharray="2400" stroke-dashoffset="${2400*(1-E(x,i*.45,1.5))}"`)
-  for(let i=0;i<26;i++)o+=pa(`M${i*45} 0V1920M0 ${i*80}H1080`,'none','stroke="#fff" stroke-opacity=".07" stroke-width="3"')
-  o+=l('M190 1230H890V960H190Z',0)+l('M225 960H855V690H225Z',1)+l('M260 690H820V430H260Z',2)+l('M400 430C400 330 500 310 540 250C580 310 680 330 680 430',3)
-  ;[1,2,3].forEach(i=>o+=g(540,1360-i*265,P(x,.5+i*.45),T('?',0,55,170,C[i-1])))
-  o+=g(540,150,P(x,.6),T('LE PLAN',0,20,110,OR),-2)}
- return o},
-2(t){let a=S('b1').t,o=bg('matin'),x=t-a,y=t=>18*Math.sin(t*2)
- for(let i=0;i<12;i++)o+=g(R(i)*1080,(R(i+5)*1700+t*30)%1500,.8,star(0,0,40,'#fff',t*.5),0,.5)
- o+=g(540,640,P(x,0,.6),rr(-440,-330,880,660,50,'#1d5c4f',st(28,'#a8632a'))+T('LEÇON 5',0,-190,100,OR)+`<clipPath id="k"><rect x="${L(440,-440,E(x,.15,1.2))}" y="-120" width="900" height="260"/></clipPath><g clip-path="url(#k)">${AR('السَّلَامُ عَلَيْكُم',0,60,155)}</g>`+T('Bienvenue en classe',0,235,72,'#fff',`opacity="${E(x,1.2)}"`),-1.5)
- o+=sol('#c67a3b',1240)+rr(0,1225,1080,30,0,'#8f4f1f')
- o+=g(250,1130+y(t)*.3,P(x,.4)*.9,O.livres(t),0)+g(560,1160,P(x,.6)*.9,pa('M-70-90h140l-14 180h-112Z','#fff',st(12,N))+pa('M66-55c80-10 80 95-4 92','none',st(16,N))+[-30,20].map(q=>pa(`M${q}-120c-30-40 30-60 0-105`,'none',st(12,'#fff')+` opacity="${.5+.4*Math.sin(t*3+q)}"`)).join(''))
- o+=g(860,1090+y(t+1),P(x,.8),rr(-32,-160,64,260,8,OR,st(11,N))+pa('M-32 100L0 170L32 100Z',CR,st(11,N))+rr(-32,-195,64,45,12,C[2],st(11,N)),18+6*Math.sin(t*3));return o},
-3(t){let a=S('c1').t,c=S('c2').t,e=W('c2',/^aucune/i),h=W('c2',/^d.o|^alors/i),o=bg('jour'),x=t-a
- o+=ci(850,260,300,'url(#lum)')+ci(850,260,95,OR);for(let i=0;i<3;i++){let X=(i*430+t*25)%1300-120,Y=200+i*110;o+=pa(`M${X} ${Y}h210a45 45 0 0 0-30-85a75 75 0 0 0-135-10a50 50 0 0 0-45 95Z`,'#fff','opacity=".9"')}
- let pan=-E(t,c,1.1)*1080
- o+=pa('M0 1000Q270 850 540 980T1080 930V1920H0Z','#f0c97a')
- o+=`<g transform="translate(${pan} 0)">`+pa('M0 1120Q500 1020 1080 1110T2160 1100V1920H0Z','#e3b25e')
- let palm=(x,y,k,i)=>g(x,y,k,pa('M-18 0Q10-200-10-420L20-420Q40-200 24 0Z','#8a5a2b',st(9,N))+[-150,-105,-60,-20,25].map(r=>`<path transform="translate(5 -420) rotate(${r+4*Math.sin(t*1.6+i)})" d="M0 0Q110-60 230 25Q110 5 0 0Z" fill="#2c9a5b" ${st(7,N)}/>`).join(''))
- o+=palm(120,1130,1,0)+palm(975,1120,1.15,3)
- o+=g(540,1140,P(x,.05,.6),rr(-330,-330,660,330,8,'#cf9a5b',st(12,N))+[-270,-90,90,270].map(q=>rr(q-20,-300,40,300,6,'#8a5a2b',st(8,N))).join('')+pa('M-370-330H370L330-400H-330Z','#3f9d56',st(12,N))+[...Array(9)].map((_,i)=>pa(`M${-330+i*80}-335l22-60`,'none',st(8,'#2a7340'))).join(''))
- ;[[330,1240],[540,1285],[750,1240],[430,1190],[650,1190]].forEach(([X,Y],i)=>o+=g(X,Y,P(x,.5+i*.14),`<ellipse rx="92" ry="30" fill="${[...C,'#6b5bd6',OR][i]}" ${st(9,N)}/><ellipse rx="52" ry="14" fill="#fff" opacity=".35"/>`))
- for(let i=0;i<9;i++)o+=ci(1200+R(i)*900,1180+R(i+9)*420,5,'#b9853c')
- o+=g(1640,560,P(t,e-.1),rr(-400,-105,800,210,50,'#fff',st(12,N))+T('0 TRACE',0,42,130,C[2]),-3)
- o+=`<g transform="translate(${1640+250*Math.sin((t-c)*1.7)} ${1130+80*Math.cos((t-c)*2.3)}) rotate(-12)">${pa('M95 110L190 235','none',st(48,N))+pa('M95 110L190 235','none',st(26,'#a8632a'))}${ci(0,0,150,'#d8f4ff',st(24,N)+' fill-opacity=".45"')}${pa('M-90-30A95 95 0 0 1-20-95','none',st(16,'#fff'))}</g>`
- o+='</g>'
- o+=g(540,330,P(x,1.3)*(1-E(t,c-.1,.3)),rr(-440,-110,880,220,50,N,st(10,OR))+AR('صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم',0,30,92,OR))
- if(t>h)for(let i=0;i<7;i++)o+=g(130+i*135,800+110*Math.sin(i*2.1),P(t,h+i*.07),T('?',0,50,170,[...C,'#6b5bd6'][i%4],st(14,'#fff')+' paint-order="stroke"'),15*Math.sin(t*4+i));return o},
-4(t){return etage(t,0,'jour','d1',['d2','d3','d4','d5','d6'],'d7',F1,['L’attestation','La prière','L’aumône','Le jeûne','Le pèlerinage'],'#79c267','Les actes')},
-5(t){return etage(t,1,'soir','e1',['e2','e3','e4','e5','e6','e7'],'e8',F2,['Croire en Dieu','Ses anges','Ses livres','Ses messagers','Le Jour dernier','Le destin'],'#5b7f55','La foi')},
-6(t){let a=S('f1').t,q=S('f2').t,f=S('f3').t,o=bg('nuit')+stars(t,90),k=E(t,a,.9),off=L(60,620,k)
- o+=`<g transform="translate(130 -110)">${ci(860,220,150,'url(#lum)','opacity=".6"')+pa('M880 130A95 95 0 1 0 950 270A78 78 0 0 1 880 130Z',OR)}</g>`
- let u=E(t,f-.1,.8),w={0:F1.map(_=>1),1:F2.map(_=>1),2:[P(t,f+.7)]}
- o+=`<g transform="translate(0 ${L(off,60,u)})">`+sol('#2c3563')+maison(t,[1,1,P(t,f+.05,.8)],w)+'</g>'
- if(t<q)o+=titre(3,'L’excellence ?',C[2],t,a)
- else if(t<f){let m=['Que tu adores','اللَّه','comme si tu Le voyais.','Car si tu ne Le vois pas,','Lui te voit.'],i2=W('f2',/^comme/i),c2=W('f2',/^car/i),l=TL.f2.mots.filter(m=>/^lui/i.test(m.mot)).pop(),l2=l?q+l.t:q+4
-  let ts=[q,q+.7,i2,c2,l2],Y=[330,500,640,790,960]
-  if(t>l2)o+=rays(540,930,900,t,.18*E(t,l2))+ci(540,930,420,'url(#lum)',`opacity="${.65*E(t,l2)}"`)
-  m.forEach((s,i)=>{let e=E(t,ts[i]-.05,.5);o+=(i==1?AR:T)(s,540,Y[i]+40*(1-e),[74,150,74,66,128][i],[ '#fff',OR,'#fff','#d5d3ff',OR][i],`opacity="${e}"`)})}
- else o+=g(540,175,P(t,f+.2),rr(-400,-135,800,270,60,N,st(12,OR))+AR('الإِحْسَان',0,-5,130,OR)+T('La qualité du cœur',0,105,70),-2)
- return o+burst(540,800,t-f-.7)},
-7(t){let a=S('g1').t,b=S('g2').t,o=bg('nuit')+stars(t),d=E(t,a+.1,1)
- if(t<b){o+=sol('#2a1d55',1290)+ci(540,900,650*(1-d)+30,'url(#lum)')+pa('M250 1290V760Q250 520 540 420Q830 520 830 760V1290Z','#6d3b1c',st(16,'#ffcf6b'))+pa('M300 1290V770Q300 570 540 480Q780 570 780 770V1290Z','#fffbe6')
-  for(let s of[-1,1])o+=`<g transform="translate(${540+s*240} 0) scale(${L(.16,1,d)*s} 1)">${pa('M0 1290V770Q0 570-240 480V1290Z','#8a4b22',st(10,'#4a2410'))}${star(-120,880,70,'#ffcf6b')}${rr(-190,1020,140,190,14,'none',st(9,'#4a2410'))}${ci(-215,960,15,OR)}</g>`
-  let q=a+TL.g1.dur-.9;o+=g(540,820,P(t,q)*(1+.06*Math.sin(t*14)),ci(0,0,250,OR,st(18,'#fff'))+T('?',0,120,360,N),5*Math.sin(t*16))}
- else{let x=t-b,k=P(t,b,.7);o+=rays(540,760,1300,t*1.5,.4)+ci(540,760,700*k,'url(#lum)')+g(540,760,k,star(0,0,400,'#fff',t*.1,12)+star(0,0,360,D[1],t*.1,12)+star(0,0,345,'#fffbe6',t*.1,12)+AR('جِبْرِيل',0,70,240,N))
-  o+=g(540,250,P(t,b+.25),T('C’ÉTAIT L’ANGE',0,30,104,'#fff',st(16,N)+' paint-order="stroke"'))
-  o+=g(540,1270,P(t,b+1.3),rr(-400,-70,800,140,60,C[0],st(9,'#fff'))+T('venu enseigner la religion',0,20,62))+burst(540,760,x)}
- return o},
-8(t){let a=S('h0').t,o=rr(0,0,1080,1920,0,'#6b5bd6')+rr(0,0,1080,1920,0,'url(#zel)'),ids=['h1','h2','h3']
- o+=g(540,240,P(t,a),T('À TOI !',0,40,150,OR,st(20,N)+' paint-order="stroke"'),4*Math.sin(t*5))
- ids.forEach((id,i)=>{let s=S(id),on=t>=s.t-.15&&t<s.t+s.dur+s.sil,y=520+i*290,k=P(t,a+.2+i*.12)*(on?1.07:.93)
-  let e=cl((t-s.t-s.dur)/s.sil),rep=on&&t>s.t+s.dur
-  o+=g(540,y,k,rr(-420,-120,840,240,60,on?'#fff':C[i],st(12,N))+AR(['إِسْلَام','إِيمَان','إِحْسَان'][i],-165,48,150,on?D[i]:'#fff')+T(['les actes','la foi','l’excellence'][i],250,20,54,on?N:'#fff')
-   +(rep?rr(-370,82,740*(1-e)+1,18,9,OR):''))
-  if(rep)for(let j=0;j<11;j++)o+=rr(270+j*52,1310-55*Math.abs(Math.sin(t*9+j*1.3))-10,28,110*Math.abs(Math.sin(t*9+j*1.3))+20,14,OR)})
- return o},
-9(t){let a=S('i1').t,b=S('i2').t,o=bg('jour'),z=a+TL.i1.dur,r=t>=b
- o+=ci(540,700,700,'url(#lum)',`opacity="${r?.9:.4}"`)
- o+=g(540,215,P(t,a),rr(-450,-110,900,220,60,N,st(12,OR))+(r?T('LA FOI, BRAVO !',0,36,100,OR):T('Croire aux anges ?',0,34,96)))
- ;[2,1,0].forEach((f,i)=>{let y=510+i*265,ok=r&&f==1,k=P(t,a+.5+i*.15)*(ok?1.08+.02*Math.sin(t*9):1);o+=g(540,y,k,rr(-440,-112,880,224,46,r&&!ok?'#a9b4c4':C[f],st(14,ok?OR:N))+ci(-335,0,76,'#fff')+T(f+1,-335,38,106,C[f])+AR(['الإِسْلَام','الإِيمَان','الإِحْسَان'][f],-85,38,122)+T(['les actes','la foi','l’excellence'][f],265,18,54))})
- if(!r&&t>z){let q=(b-t)/(b-z);o+=g(540,1265,P(t,z,.3),ci(0,0,105,N)+`<circle r="82" fill="none" stroke="${OR}" stroke-width="24" stroke-dasharray="${515*q} 600" transform="rotate(-90)"/>`+T(Math.max(1,Math.ceil(q*3)),0,34,96))}
- return o+burst(540,775,t-b,40,800)},
-10(t){let a=S('j1').t,o=bg('soir'),x=t-a,ab=W('j1',/^abonne/i)
- o+=T('DEMAIN',540,230,110,'#fff',`opacity="${E(x,0)}"`)+g(540,360,P(x,.2),T('Les 5 piliers',0,30,140,OR,st(18,N)+' paint-order="stroke"'),-2)
- o+=sol('#7a3f63',1230)+pa(`M130 ${L(1230,620,E(x,.9,.6))}L540 ${L(1230,470,E(x,.9,.6))}L950 ${L(1230,620,E(x,.9,.6))}Z`,CR,st(12,N)+` opacity="${E(x,.8,.2)}"`)
- for(let i=0;i<5;i++){let h=560*P(x,.25+i*.13),X=190+i*175;o+=rr(X-50,1230-h,100,h,10,[...C,'#6b5bd6',OR][i],st(11,N))+rr(X-66,1230-h-8,132,34,10,CR,st(9,N))+(h>300?T(i+1,X,1230-h/2+20,90):'')}
- let k=P(t,ab-.1),pr=t>ab+.7;o+=g(540,1290,k*(pr&&t<ab+.85?.9:1),rr(-300,-75,600,150,75,pr?'#4a4a5c':'#ff2d3f',st(12,'#fff'))+T(pr?'Abonné ✓':'S’abonner',0,24,78))
- if(k>0&&!pr)o+=pa('M0 0L0 95L24 72L42 112L62 102L44 64L78 62Z','#fff',st(8,N)+` transform="translate(${L(950,680,E(t,ab,.6))} ${L(1500,1290,E(t,ab,.6))}) scale(1.2)"`)
- return o+burst(540,1290,t-ab-.7,26,420)}
+1(t,e){let a=S('a1').t,b=S('a2').t,q=W('a1',/^aux/i)
+ return T('Qui était l’homme',90,460,116,{o:E(t,a-.3)})+T('aux habits blancs ?',90,590,116,{o:E(t,q-.2)})+LI(90,680,330,680,E(t,q+.3),.9,3)
+ +colonnade(1290,(t-.2)/2.6,E(t,b-.2,2.2))},
+2(t,e){let a=S('b1').t,b=S('b2').t,o1=W('b2',/عُمَر/),m=W('b2',/مُسْلِم/)
+ let k=E(t,b-.5,.6);let r=AR('السَّلَامُ عَلَيْكُم',540,740,170,E(t,a-.1,1.5)*(k<1),{a:'middle',o:1-k})
+ +T('Leçon 5',540,900,64,{a:'middle',f:O,o:E(t,a+1.2)*(1-k)})
+ let bl=(y,l,ar,fr,q)=>`<circle cx="130" cy="${y-25}" r="9" fill="${O}" opacity="${E(t,q-.2)}"/>`+T(l,190,y-70,40,{c:'h',f:O,o:E(t,q-.2)})+AR(ar,960,y+45,118,E(t,q-.15,1.2),{w:760})+T(fr,190,y+165,50,{o:E(t,q+.4)})
+ return r+(k>0?bl(500,'LE TÉMOIN','عُمَر بْنُ الخَطَّاب','Compagnon du Prophète',o1)+LI(130,490,130,945,E(t,m-1.2,1.3),.6)+bl(980,'LE RECUEIL','صَحِيحُ مُسْلِم','Livre de la foi, n° 8',m):'')},
+3(t,e){let q=[W('c1',/^habits/i),W('c1',/^cheveux/i),W('c1',/^aucune/i),W('c1',/^personne/i)],c=S('c2').t
+ let ar=['شَدِيدُ بَيَاضِ الثِّيَابِ','شَدِيدُ سَوَادِ الشَّعَرِ','لَا يُرَى عَلَيْهِ أَثَرُ السَّفَرِ','وَلَا يَعْرِفُهُ مِنَّا أَحَدٌ'],fr=['Des habits d’une grande blancheur','Des cheveux très noirs','Aucune trace de voyage','Personne ne le connaît']
+ return q.map((s,i)=>{let y=365+i*250,on=(i==3||t<q[i+1]-.1)?1:.5,k=E(t,s-.3);return AR(ar[i],990,y,92,E(t,s-.3,1.3),{o:L(1,on,E(t,(q[i+1]||1e9)-.1,.6))})+T(fr[i],90,y+88,50,{o:k*L(1,on,E(t,(q[i+1]||1e9)-.1,.6))})+(i<3?LI(90,y+135,990,y+135,k,.25,1.5):'')}).join('')},
+4(t,e){let ids=['d2','d3','d4','d5','d6'],a=S('d1').t,z=S('d7').t
+ let ar=['الشَّهَادَة','الصَّلَاة','الزَّكَاة','صَوْمُ رَمَضَان','الحَجّ'],fr=['L’attestation de foi','La prière','L’aumône obligatoire','Le jeûne','Le pèlerinage']
+ return T('L’islam',90,370,104,{o:E(t,a-.1)})+AR('الإِسْلَام',990,380,130,E(t,z+.6,1.3),{w:460,f:O})+T('Ce que l’on fait',90,450,50,{f:O,m:'font-style="italic"',o:E(t,W('d7',/^ce/i)+.0)})
+ +ids.map((id,i)=>{let s=S(id).t,n=i<4?S(ids[i+1]).t:z,y=590+i*160,k=E(t,s-.25),d=L(1,.5,E(t,n-.1,.6)*(1-E(t,z,.8)));return LI(90,y-92,990,y-92,E(t,a+.4+i*.12),.25,1.5)+T(i+1,90,y+12,66,{f:O,o:k*d})+T(fr[i],170,y+8,56,{o:k*d})+AR(ar[i],990,y+12,86,E(t,s-.2,1),{w:460,o:d})}).join('')},
+5(t,e){let a=S('e1').t,z=S('e3').t,q=[W('e2',/اللَّه/),W('e2',/^anges/i),W('e2',/^livres/i),W('e2',/^messagers/i),W('e2',/^jour/i),W('e2',/^destin/i)]
+ let ar=['اللَّه','المَلَائِكَة','الكُتُب','الرُّسُل','اليَوْمُ الآخِر','القَدَر'],fr=['Dieu','Ses anges','Ses livres','Ses messagers','Le Jour dernier','Le destin'],X=540,Y=885,R=315
+ return T('La foi',540,330,104,{a:'middle',o:E(t,a-.1)*(1-E(t,z+.3,.6))})+AR('الإِيمَان',540,318,104,E(t,z+.6,1.3),{a:'middle',w:460,f:O})+T('Ce que l’on croit',540,412,46,{a:'middle',f:O,m:'font-style="italic"',o:E(t,W('e3',/^ce/i))})
+ +CE(X,Y,R,E(t,a+.3,2.4),0,.45)+`<circle cx="${X}" cy="${Y}" r="300" fill="url(#halo)" opacity="${E(t,z,1.2)}"/>`
+ +q.map((s,i)=>{let g=-Math.PI/2+i*Math.PI/3,x=X+R*Math.cos(g),y=Y+R*Math.sin(g),k=E(t,s-.25),n=q[i+1]||z,d=L(1,.6,E(t,n-.1,.5)*(1-E(t,z,.8)));return LI(X,Y,L(X,x,.62),L(Y,y,.62),k,.35,1.5)+`<circle cx="${x}" cy="${y}" r="${118*k}" fill="#0d1b1a"/>`+CE(x,y,112,k,.07,.8*d)+AR(ar[i],x,y+14,i==4?54:68,E(t,s-.2,.9),{a:'middle',w:220,o:d})+T(fr[i],x,y+60,28,{c:'h',a:'middle',o:k*d*.9})}).join('')+`<circle cx="${X}" cy="${Y}" r="7" fill="${O}" opacity="${E(t,a+.3)}"/>`},
+6(t,e){let a=S('f1').t,b=S('f2').t,z=S('f3').t,c=W('f2',/^comme/i),d=W('f2',/^car/i),l=W('f2',/^lui/i),h=E(t,z-.2,.8)
+ return T('L’excellence',90,370,104,{o:E(t,a-.1)})+AR('الإِحْسَان',990,380,122,E(t,z+.6,1.3),{w:460,f:O})+T('La présence du cœur',90,450,50,{f:O,m:'font-style="italic"',o:E(t,W('f3',/^présence/i)-.2)})+LI(90,510,990,510,E(t,a+.3),.3,1.5)
+ +AR('أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ',990,660,106,E(t,b-.1,2.4))+AR('فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ',990,830,106,E(t,d-.1,2.2))
+ +LI(92,930,92,1240,E(t,b,1),.9,4)
+ +T('« Que tu adores <tspan class="ar">اللَّه</tspan>',135,975,64,{o:E(t,b-.1)})+T('comme si tu Le voyais ;',135,1060,64,{o:E(t,c-.1)})+T('car si tu ne Le vois pas,',135,1145,64,{o:E(t,d-.1)})+T('Lui te voit. »',135,1230,64,{f:O,o:E(t,l-.1)})},
+7(t,e){let a=S('g1').t,q=[W('g1',/^voit/i),W('g1',/^croit/i),W('g1',/^seul/i)],k=q.map(s=>E(t,s-.5,1.4)),C=[[770,430],[890,310],[1010,190]]
+ return T('De l’extérieur vers le cœur',540,285,68,{a:'middle',o:E(t,a)})+C.map(([y,r],i)=>CE(540,y,r,k[i],[.02,.05,.16][i])).join('')
+ +[['الإِسْلَام','Les actes',445],['الإِيمَان','La foi',690],['الإِحْسَان','Le cœur',995]].map(([s,f,y],i)=>AR(s,540,y,[86,84,96][i],E(t,q[i]-.2,1.1),{a:'middle',w:360,f:i==2?O:B})+T(f,540,y+(i==2?90:80),40,{c:'h',a:'middle',o:k[i]*.9})).join('')},
+8(t,e){let a=S('h1').t,b=S('h2').t,g=W('h2',/جِبْرِيل/),v=W('h2',/^venu/i),r=E(t,g-.5,1.4)
+ return T('Qui était cet homme ?',540,330,92,{a:'middle',o:E(t,a-.1)*(1-r)})
+ +`<g opacity="${1-r}">${colonnade(1290,(t-a+.6)/1.8,1-E(t,b-.2,1.6)+r)}</g>`+`<circle cx="540" cy="560" r="520" fill="url(#halo)" opacity="${r}"/>`
+ +AR('جِبْرِيل',540,600,270,E(t,g-.15,1.5),{a:'middle',w:700})+T('L’ange de la révélation',540,800,58,{a:'middle',f:O,o:E(t,g+.7)})
+ +AR('أَتَاكُمْ يُعَلِّمُكُمْ دِينَكُمْ',540,1010,100,E(t,v-.1,1.5),{a:'middle',w:860})+T('« venu vous enseigner votre religion »',540,1115,52,{a:'middle',o:E(t,v+.5),m:'font-style="italic"'})},
+9(t,e){let ids=['i1','i2','i3'],a=S('i0').t
+ return T('Trois mots à retenir',90,330,78,{o:E(t,a-.1)})+[['الإِسْلَام','les actes'],['الإِيمَان','la foi'],['الإِحْسَان','l’excellence']].map(([s,f],i)=>{let c=S(ids[i]),y=560+i*280,f1=c.t+c.dur,on=E(t,c.t-.3,.5)*(1-E(t,f1+c.sil-.2,.5));return LI(90,y-160,990,y-160,E(t,a+i*.15),.25,1.5)+AR(s,990,y,150,E(t,c.t-.2,.9),{w:520,o:L(.55,1,on)})+T(f,90,y-20,58,{o:E(t,c.t)*L(.55,1,on)})+(t>f1?T('à vous',90,y+48,38,{c:'h',f:O,o:on})+LI(990,y+75,L(990,90,cl((t-f1)/c.sil)),y+75,1,.9*on,3):'')}).join('')},
+10(t,e){let a=S('j1').t
+ let s=T('Leçon 6',90,400,58,{f:O,o:E(t,a-.1)})+T('Les cinq piliers',90,520,124,{o:E(t,a+.3)})
+ for(let i=0;i<5;i++){let x=130+i*190,k=E(t,a+.6+i*.25,1.3);s+=TR(`M${x-14} 1250H${x+94}V1225H${x+80}V790H${x+94}V765H${x-14}V790H${x}V1225H${x-14}Z`,k,.7,2.5,O,.06*k)}
+ return s+LI(90,1250,990,1250,E(t,a+.3),.6)+LI(90,740,990,740,E(t,a+1.8),.6)}
 }
-function etage(t,f,fond,q,ids,fin,ob,noms,herbe,sens){let a=S(q).t,z=S(fin).t,o=bg(fond),off0=f?250:0
- if(f==0)o+=ci(180,240,300,'url(#lum)')+ci(180,240,90,OR);else o+=stars(t,30,500)
- let off=f?L(0,60,E(t,a,.9)):0,w=[F1.map(_=>f?1:0),F2.map(_=>0),[0]]
- let ap=1330-(f+1)*290+110+off,big=540,by=f?585:690,cur=-1
- ids.forEach((id,i)=>{let s=S(id),n=i<ids.length-1?S(ids[i+1]).t:z;if(t>=s.t-.12)cur=i;w[f][i]=P(t,n-.02,.4)})
- let b=[f?1:P(t,a+.3,.8),f?P(t,a+.5,.8):0,0]
- o+=`<g transform="translate(0 ${off})">`+sol(herbe)+maison(t,b,w,t>z?-1:-1,[f?1:t>z+.4,f&&t>z+.4,0])+'</g>'
- if(cur<0){o+=titre(f+1,f?'Et la foi ?':'L’islam ?',C[f],t,a);if(!f){let c5=W('d1',/^cinq/i);if(t>c5-.1)o+=rays(540,690,310,t,.6*E(t,c5))+g(540,690,P(t,c5-.1),ci(0,0,200,OR,st(14,'#fff'))+T('5',0,100,290,N),6*Math.sin(t*6));else o+=g(540,690,P(t,a+.6),T('?',0,110,330,'#fff',st(20,N)+' paint-order="stroke"'),8*Math.sin(t*3))}}
- else{let n=ids.length,W0=700-f*70,lw=(W0-50)/n,qq=Math.min(lw-16,108),s=S(ids[cur]).t-.12,nx=cur<n-1?S(ids[cur+1]).t-.12:z-.1,k=P(t,s,.4),m=E(t,nx-.28,.28),wx=540-(n-1)*lw/2+cur*lw
-  if(t<z){o+=ci(540,by,430*k*(1-m)+1,'url(#lum)')+g(L(540,wx,m),L(by,ap,m),L(1.05*k,qq/560,m),O[ob[cur]](t),L(5*Math.sin(t*3),0,m))
-   o+=g(540,f?215:260,k*(1-m*.3),rr(-420,-88,840,176,60,'#fff',st(12,N))+ci(-375,0,74,C[f])+T(cur+1,-375,34,98)+T(noms[cur],45,28,noms[cur].length>12?82:92,N),0,1-m)}
-  else o+=g(540,f?300:370,P(t,z),rr(-400,-170,800,340,60,N,st(12,OR))+AR(f?'الإِيمَان':'الإِسْلَام',0,-5,150,OR)+T(sens,0,135,80),-2)+burst(540,f?500:600,t-z)}
- return o}
-let TL,SCN,CAPS
-function init(d){TL=d.segs;SCN=d.scenes;CAPS=d.caps}
+let TL,SCN,CAPS,FIN
+function init(d){TL=d.segs;SCN=d.scenes;CAPS=d.caps;FIN=d.fin;for(const s of SCN)SC[s.n](s.t+.01,1e9);if(MANQUE.length)throw Error('mots introuvables : '+[...new Set(MANQUE)])}
 const cap=document.getElementById('cap'),svg=document.getElementById('s')
-function render(t){let n=SCN.findLast(s=>t>=s.t)||SCN[0],o=SC[n.n](t),x=t-n.t
- if(n.n>1&&x<.32){let k=E(x,0,.32);o+=`<g transform="translate(${1500*k} 0)">${pa('M-1300-10H1180L1000 1930H-1300Z',[OR,...C][n.n%4])}</g>`}
- if(n.n>=4&&n.n<=7&&0)o+=''
- svg.innerHTML=DEF+o
- let c=CAPS.find(c=>t>=c.t&&t<c.f);cap.innerHTML=c?'<div>'+c.m.map(m=>`<span class="${m.a?'a ':''}${t>=m.t-.03?'on':''}">${m.s}</span>`).join(' ')+'</div>':''}
+function render(t){uid=0;let i=SCN.findLastIndex(s=>t>=s.t);if(i<0)i=0;let n=SCN[i],nx=SCN[i+1]?.t??FIN+.3
+ let out=1-E(t,nx-.45,.42),z=1+.012*cl((t-n.t)/(nx-n.t)),src=n.n>=3&&n.n<=8
+ let o=DEF+`<rect width="1080" height="1920" fill="url(#fond)"/><g transform="translate(${-(t*3)%180} ${-(t*2)%180})"><rect width="1300" height="2140" fill="url(#motif)"/></g>`
+ +T('LEÇON 5',90,150,36,{c:'h',f:O,m:'font-weight="600" letter-spacing="3"'})+T(SEC[n.n],990,150,38,{c:'h',a:'end',o:.75*E(t,n.t,.6)*out})
+ +`<line x1="90" y1="185" x2="990" y2="185" stroke="${O}" stroke-width="1.5" opacity=".28"/>`+LI(90,185,990,185,cl(t/FIN),1,3)
+ +`<g opacity="${out}" transform="translate(540 760) scale(${z}) translate(-540 -760)">${SC[n.n](t,nx)}</g>`
+ +(src?T(SRC,540,1375,32,{c:'h',a:'middle',f:O,o:.8*(n.n==3?E(t,n.t,.8):1)*(n.n==8?out*E(t,S('h2').t,1):1)}):'')
+ svg.innerHTML=o
+ let c=CAPS.find(c=>t>=c.t-.05&&t<c.f),q=t>=S('f2').t-.1&&t<S('f3').t-.1||n.n==9&&t>S('i1').t-.1
+ cap.innerHTML=c&&!q?'<div>'+c.m.map(m=>m.a?`<span class="a">${m.s}</span>`:m.s).join(' ')+'</div>':''}
 </script>
