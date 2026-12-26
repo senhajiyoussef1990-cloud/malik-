@@ -4035,7 +4035,7 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
+  "texte": "Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète.",
   "silence": 0.5,
   "mots": [
    {
@@ -4065,12 +4065,12 @@
    },
    {
     "mot": "connais",
-    "t": 2.926,
+    "t": 2.906,
     "d": 0.2
    },
    {
     "mot": "déjà",
-    "t": 3.126,
+    "t": 3.146,
     "d": 0.2
    },
    {
@@ -4095,32 +4095,22 @@
    },
    {
     "mot": "seconde",
-    "t": 5.606,
+    "t": 5.426,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 6.166,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 6.306,
-    "d": 0.2
-   },
-   {
-    "mot": "choses",
-    "t": 6.526,
+    "mot": "parle",
+    "t": 5.886,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 6.806,
+    "t": 6.066,
     "d": 0.2
    },
    {
     "mot": "Prophète.",
-    "t": 6.986,
+    "t": 6.226,
     "d": 0.2
    }
   ],
@@ -4138,87 +4128,67 @@
    [
     false,
     66819,
-    184753
+    165093
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.698,
-  "entendu": "Cinquième partie, là, Chahad. Tu connais déjà la première moitié. La seconde dit deux choses du prophète."
+  "duree": 6.879,
+  "entendu": "Cinquième partie, là, Chahad. Tu connais déjà la première moitié. La seconde parle du prophète."
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas.",
+  "texte": "أَشْهَدُ. Je témoigne. Ce mot revient dans les deux moitiés.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "عَبْدُهُ",
+    "mot": "أَشْهَدُ",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "Son",
-    "t": 0.93,
+    "mot": "Je",
+    "t": 0.913,
     "d": 0.2
    },
    {
-    "mot": "serviteur.",
-    "t": 1.133,
+    "mot": "témoigne.",
+    "t": 1.076,
     "d": 0.2
    },
    {
-    "mot": "Le",
-    "t": 2.173,
+    "mot": "Ce",
+    "t": 2.276,
     "d": 0.2
    },
    {
-    "mot": "Prophète",
-    "t": 2.353,
+    "mot": "mot",
+    "t": 2.516,
     "d": 0.2
    },
    {
-    "mot": "adore",
-    "t": 2.893,
+    "mot": "revient",
+    "t": 2.776,
     "d": 0.2
    },
    {
-    "mot": "Dieu.",
-    "t": 3.233,
+    "mot": "dans",
+    "t": 3.256,
     "d": 0.2
    },
    {
-    "mot": "Lui",
-    "t": 4.313,
+    "mot": "les",
+    "t": 3.396,
     "d": 0.2
    },
    {
-    "mot": "même,",
-    "t": 4.513,
+    "mot": "deux",
+    "t": 3.516,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 4.853,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 5.393,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 5.533,
-    "d": 0.2
-   },
-   {
-    "mot": "adore",
-    "t": 5.633,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 5.853,
+    "mot": "moitiés.",
+    "t": 3.766,
     "d": 0.2
    }
   ],
@@ -4226,76 +4196,77 @@
    [
     true,
     0,
-    15125
+    14709
    ],
    [
     false,
-    22325,
-    150397
+    21909,
+    101653
    ]
   ],
-  "duree": 6.267,
-  "entendu": "Son serviteur, le prophète adore Dieu. Lui-même, on ne l'adore pas."
+  "liaisons_absentes": [],
+  "duree": 4.236,
+  "entendu": "Je témoigne. Ce mot revient dans les deux moitié."
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu.",
+  "texte": "رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "وَرَسُولُهُ",
+    "mot": "رَسُولُ",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "Et",
-    "t": 1.137,
+    "mot": "اللَّهِ",
+    "t": 0.465,
     "d": 0.2
    },
    {
-    "mot": "son",
-    "t": 1.311,
+    "mot": "Le",
+    "t": 1.231,
     "d": 0.2
    },
    {
-    "mot": "envoyé.",
-    "t": 1.531,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.871,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 3.151,
-    "d": 0.2
-   },
-   {
-    "mot": "transmet",
-    "t": 3.311,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.831,
-    "d": 0.2
-   },
-   {
-    "mot": "message",
-    "t": 3.951,
+    "mot": "Messager",
+    "t": 1.39,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.271,
+    "t": 1.85,
     "d": 0.2
    },
    {
     "mot": "Dieu.",
-    "t": 4.471,
+    "t": 1.99,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.97,
+    "d": 0.2
+   },
+   {
+    "mot": "reconnais",
+    "t": 3.31,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.71,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 3.79,
+    "d": 0.2
+   },
+   {
+    "mot": "رَسُول",
+    "t": 4.26,
     "d": 0.2
    }
   ],
@@ -4303,21 +4274,27 @@
    [
     true,
     0,
-    20083
+    22342
    ],
    [
     false,
-    27283,
-    117393
+    29542,
+    101040
+   ],
+   [
+    true,
+    102240,
+    119126
    ]
   ],
-  "duree": 4.891,
-  "entendu": "Et son envoyé, il nous transmet le message de Dieu."
+  "liaisons_absentes": [],
+  "duree": 4.964,
+  "entendu": "Rassoul Wallah. Le messager de Dieu. Tu reconnais le mot Rassoul ?"
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »",
+  "texte": "Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est le Messager de Dieu. »",
   "silence": 0.9,
   "mots": [
    {
@@ -4327,92 +4304,87 @@
    },
    {
     "mot": "livre",
-    "t": 0.18,
+    "t": 0.216,
     "d": 0.2
    },
    {
     "mot": "traduit",
-    "t": 0.42,
+    "t": 0.536,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.9,
+    "t": 1.016,
     "d": 0.2
    },
    {
     "mot": "seconde",
-    "t": 1.06,
+    "t": 1.156,
     "d": 0.2
    },
    {
     "mot": "moitié",
-    "t": 1.6,
+    "t": 1.596,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 1.94,
+    "t": 1.916,
     "d": 0.2
    },
    {
     "mot": "ces",
-    "t": 2.19,
+    "t": 2.166,
     "d": 0.2
    },
    {
     "mot": "mots",
-    "t": 2.3,
+    "t": 2.276,
     "d": 0.2
    },
    {
     "mot": "Je",
-    "t": 3.2,
+    "t": 2.956,
     "d": 0.2
    },
    {
     "mot": "témoigne",
-    "t": 3.28,
+    "t": 2.956,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 3.72,
+    "t": 3.396,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّد",
-    "t": 4.229,
+    "t": 3.806,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 5.1,
+    "t": 4.739,
     "d": 0.2
    },
    {
-    "mot": "son",
-    "t": 5.227,
+    "mot": "le",
+    "t": 5.279,
     "d": 0.2
    },
    {
-    "mot": "serviteur",
-    "t": 5.367,
+    "mot": "Messager",
+    "t": 5.399,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 6.067,
+    "mot": "de",
+    "t": 5.899,
     "d": 0.2
    },
    {
-    "mot": "son",
-    "t": 6.167,
-    "d": 0.2
-   },
-   {
-    "mot": "Envoyé.",
-    "t": 6.287,
+    "mot": "Dieu.",
+    "t": 6.039,
     "d": 0.2
    }
   ],
@@ -4420,22 +4392,22 @@
    [
     false,
     0,
-    100306
+    90134
    ],
    [
     true,
-    101506,
-    121189
+    91334,
+    111085
    ],
    [
     false,
-    122389,
-    165278
+    112285,
+    154045
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.887,
-  "entendu": "Le livre traduit cette seconde ou moitié par ses mots. Je témoigne que... Mohamed. ...et son serviteur et son envoyé."
+  "duree": 6.419,
+  "entendu": "Le livre traduit cette seconde moitié par ses mots. Je témoigne que « Mohamed» est le messager de Dieu."
  },
  {
   "id": "t13p0",
@@ -4647,7 +4619,7 @@
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+  "texte": "وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.",
   "silence": 6.0,
   "mots": [
    {
@@ -4657,22 +4629,22 @@
    },
    {
     "mot": "أَنَّ",
-    "t": 0.534,
+    "t": 0.451,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّدًا",
-    "t": 1.068,
+    "t": 0.902,
     "d": 0.2
    },
    {
-    "mot": "عَبْدُهُ",
-    "t": 1.602,
+    "mot": "رَسُولُ",
+    "t": 1.353,
     "d": 0.2
    },
    {
-    "mot": "وَرَسُولُهُ",
-    "t": 2.136,
+    "mot": "اللَّهِ",
+    "t": 1.804,
     "d": 0.2
    }
   ],
@@ -4680,11 +4652,12 @@
    [
     true,
     0,
-    64089
+    54131
    ]
   ],
-  "duree": 2.67,
-  "entendu": "وأشهد أن محمدا عبده ورسوله"
+  "liaisons_absentes": [],
+  "duree": 2.255,
+  "entendu": "وأشهد أن محمدا رسول الله"
  },
  {
   "id": "t15p0",
@@ -4746,7 +4719,7 @@
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.",
   "silence": 9.0,
   "mots": [
    {
@@ -4756,52 +4729,52 @@
    },
    {
     "mot": "أَنْ",
-    "t": 0.378,
+    "t": 0.36,
     "d": 0.2
    },
    {
     "mot": "لَا",
-    "t": 0.755,
+    "t": 0.719,
     "d": 0.2
    },
    {
     "mot": "إِلَٰهَ",
-    "t": 1.133,
+    "t": 1.079,
     "d": 0.2
    },
    {
     "mot": "إِلَّا",
-    "t": 1.511,
+    "t": 1.439,
     "d": 0.2
    },
    {
     "mot": "اللَّهُ",
-    "t": 1.888,
+    "t": 1.798,
     "d": 0.2
    },
    {
     "mot": "وَأَشْهَدُ",
-    "t": 2.266,
+    "t": 2.158,
     "d": 0.2
    },
    {
     "mot": "أَنَّ",
-    "t": 2.644,
+    "t": 2.518,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّدًا",
-    "t": 3.021,
+    "t": 2.877,
     "d": 0.2
    },
    {
-    "mot": "عَبْدُهُ",
-    "t": 3.399,
+    "mot": "رَسُولُ",
+    "t": 3.237,
     "d": 0.2
    },
    {
-    "mot": "وَرَسُولُهُ",
-    "t": 3.777,
+    "mot": "اللَّهِ",
+    "t": 3.597,
     "d": 0.2
    }
   ],
@@ -4809,11 +4782,12 @@
    [
     true,
     0,
-    99708
+    94956
    ]
   ],
-  "duree": 4.154,
-  "entendu": "أشهد أن لا إله إلا الله وأشهد أن محمداً عبده ورسوله"
+  "liaisons_absentes": [],
+  "duree": 3.957,
+  "entendu": "أشهد أن لا إله إلا الله وأشهد أن محمدا رسول الله"
  },
  {
   "id": "t15p2",
@@ -4850,7 +4824,7 @@
  {
   "id": "t15p3",
   "scene": 15,
-  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.",
   "silence": 9.0,
   "mots": [
    {
@@ -4860,52 +4834,52 @@
    },
    {
     "mot": "أَنْ",
-    "t": 0.378,
+    "t": 0.36,
     "d": 0.2
    },
    {
     "mot": "لَا",
-    "t": 0.755,
+    "t": 0.719,
     "d": 0.2
    },
    {
     "mot": "إِلَٰهَ",
-    "t": 1.133,
+    "t": 1.079,
     "d": 0.2
    },
    {
     "mot": "إِلَّا",
-    "t": 1.511,
+    "t": 1.439,
     "d": 0.2
    },
    {
     "mot": "اللَّهُ",
-    "t": 1.888,
+    "t": 1.798,
     "d": 0.2
    },
    {
     "mot": "وَأَشْهَدُ",
-    "t": 2.266,
+    "t": 2.158,
     "d": 0.2
    },
    {
     "mot": "أَنَّ",
-    "t": 2.644,
+    "t": 2.518,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّدًا",
-    "t": 3.021,
+    "t": 2.877,
     "d": 0.2
    },
    {
-    "mot": "عَبْدُهُ",
-    "t": 3.399,
+    "mot": "رَسُولُ",
+    "t": 3.237,
     "d": 0.2
    },
    {
-    "mot": "وَرَسُولُهُ",
-    "t": 3.777,
+    "mot": "اللَّهِ",
+    "t": 3.597,
     "d": 0.2
    }
   ],
@@ -4913,11 +4887,12 @@
    [
     true,
     0,
-    99708
+    94956
    ]
   ],
-  "duree": 4.154,
-  "entendu": "أشهد أن لا إله إلا الله وأشهد أن محمد عبده ورسوله"
+  "liaisons_absentes": [],
+  "duree": 3.957,
+  "entendu": "أشهد أن لا إله إلا الله وأشهد أن محمد رسول الله"
  },
  {
   "id": "t16p0",
@@ -4974,122 +4949,77 @@
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. Il contient la شَهَادَة, mais c'est un autre mot.",
+  "texte": "D'abord, dans l'appel à la prière. Ce sont les deux mêmes témoignages.",
   "silence": 0.5,
   "mots": [
    {
-    "mot": "Dans",
+    "mot": "D'",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "la",
+    "mot": "abord,",
     "t": 0.164,
     "d": 0.2
    },
    {
-    "mot": "prière,",
-    "t": 0.284,
+    "mot": "dans",
+    "t": 0.864,
     "d": 0.2
    },
    {
-    "mot": "quand",
-    "t": 1.204,
+    "mot": "l'",
+    "t": 0.944,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.304,
+    "mot": "appel",
+    "t": 1.084,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 1.484,
+    "mot": "à",
+    "t": 1.404,
     "d": 0.2
    },
    {
-    "mot": "assis.",
-    "t": 1.624,
+    "mot": "la",
+    "t": 1.504,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 1.584,
     "d": 0.2
    },
    {
     "mot": "Ce",
-    "t": 2.504,
+    "t": 2.484,
     "d": 0.2
    },
    {
-    "mot": "passage",
-    "t": 2.744,
+    "mot": "sont",
+    "t": 2.704,
     "d": 0.2
    },
    {
-    "mot": "s'",
-    "t": 3.024,
+    "mot": "les",
+    "t": 2.924,
     "d": 0.2
    },
    {
-    "mot": "appelle",
+    "mot": "deux",
+    "t": 3.064,
+    "d": 0.2
+   },
+   {
+    "mot": "mêmes",
     "t": 3.284,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 3.504,
-    "d": 0.2
-   },
-   {
-    "mot": "تَشَهُّد",
-    "t": 3.898,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 5.022,
-    "d": 0.2
-   },
-   {
-    "mot": "contient",
-    "t": 5.324,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.764,
-    "d": 0.2
-   },
-   {
-    "mot": "شَهَادَة",
-    "t": 6.187,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 7.219,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 7.412,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 7.572,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 7.612,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 7.752,
-    "d": 0.2
-   },
-   {
-    "mot": "mot.",
-    "t": 7.972,
+    "mot": "témoignages.",
+    "t": 3.484,
     "d": 0.2
    }
   ],
@@ -5097,275 +5027,117 @@
    [
     false,
     0,
-    92357
-   ],
-   [
-    true,
-    93557,
-    113336
-   ],
-   [
-    false,
-    120536,
-    147285
-   ],
-   [
-    true,
-    148485,
-    166055
-   ],
-   [
-    false,
-    173255,
-    199965
+    103285
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.332,
-  "entendu": "Dans la prière, quand on est assis, ce passage s'appelle le Il contient là Mais c'est un autre mot"
+  "duree": 4.304,
+  "entendu": "D'abord, dans l'appel à la prière. Ce sont les deux mêmes témoignages."
  },
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "Le livre y ajoute, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.",
+  "texte": "Ensuite, dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. La forme y est plus longue.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "livre",
-    "t": 0.148,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.388,
-    "d": 0.2
-   },
-   {
-    "mot": "ajoute,",
-    "t": 0.548,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 0.948,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.208,
-    "d": 0.2
-   },
-   {
-    "mot": "première",
-    "t": 1.348,
-    "d": 0.2
-   },
-   {
-    "mot": "moitié,",
-    "t": 1.608,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.128,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 2.468,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.688,
-    "d": 0.2
-   },
-   {
-    "mot": "unique",
-    "t": 2.848,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.188,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 3.448,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.528,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 3.608,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 3.688,
-    "d": 0.2
-   },
-   {
-    "mot": "point",
-    "t": 3.728,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.888,
-    "d": 0.2
-   },
-   {
-    "mot": "associé.",
-    "t": 4.138,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    110106
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.588,
-  "entendu": "Le livre y ajoute après la première moitié que Dieu est unique et qu'il n'a point d'associer."
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
+    "mot": "Ensuite,",
     "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.243,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.363,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 0.463,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.723,
+    "t": 0.725,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 0.803,
+    "t": 0.885,
     "d": 0.2
    },
    {
     "mot": "prière,",
-    "t": 0.883,
+    "t": 1.005,
     "d": 0.2
    },
    {
-    "mot": "avec",
-    "t": 1.783,
+    "mot": "quand",
+    "t": 1.485,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 1.843,
-    "d": 0.2
-   },
-   {
-    "mot": "fin",
-    "t": 2.063,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.323,
-    "d": 0.2
-   },
-   {
-    "mot": "peu",
-    "t": 2.423,
-    "d": 0.2
-   },
-   {
-    "mot": "différente",
-    "t": 2.523,
-    "d": 0.2
-   },
-   {
-    "mot": "مُحَمَّد",
-    "t": 3.702,
+    "mot": "on",
+    "t": 1.845,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 4.603,
+    "t": 2.005,
+    "d": 0.2
+   },
+   {
+    "mot": "assis.",
+    "t": 2.165,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.165,
+    "d": 0.2
+   },
+   {
+    "mot": "passage",
+    "t": 3.325,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 3.645,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 3.905,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.763,
+    "t": 4.165,
     "d": 0.2
    },
    {
-    "mot": "Messager",
-    "t": 4.863,
+    "mot": "تَشَهُّد",
+    "t": 4.692,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 5.283,
+    "mot": "La",
+    "t": 5.811,
     "d": 0.2
    },
    {
-    "mot": "Dieu.",
-    "t": 5.423,
+    "mot": "forme",
+    "t": 5.96,
     "d": 0.2
    },
    {
-    "mot": "Le",
-    "t": 6.163,
-    "d": 0.2
-   },
-   {
-    "mot": "sens",
-    "t": 6.363,
+    "mot": "y",
+    "t": 6.36,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 6.643,
+    "t": 6.58,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 6.863,
+    "mot": "plus",
+    "t": 6.7,
     "d": 0.2
    },
    {
-    "mot": "même.",
-    "t": 6.983,
+    "mot": "longue.",
+    "t": 6.92,
     "d": 0.2
    }
   ],
@@ -5373,22 +5145,105 @@
    [
     false,
     0,
-    81647
+    111407
    ],
    [
     true,
-    88847,
-    108569
+    112607,
+    132266
    ],
    [
     false,
-    109769,
-    178163
+    139466,
+    178549
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.423,
-  "entendu": "et dans l'appel à la prière, avec une fin un peu différente, «Mohammad» et le messager de Dieu. Le sens est le même."
+  "duree": 7.44,
+  "entendu": "Ensuite, dans la prière, quand on est assis, ce passage s'appelle le Pachahut, la forme y est plus longue."
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Nous l'apprendrons avec la prière. Pour l'instant, retiens la forme courte.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Nous",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.155,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendrons",
+    "t": 0.295,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.735,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.895,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 1.095,
+    "d": 0.2
+   },
+   {
+    "mot": "Pour",
+    "t": 2.415,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.575,
+    "d": 0.2
+   },
+   {
+    "mot": "instant,",
+    "t": 2.695,
+    "d": 0.2
+   },
+   {
+    "mot": "retiens",
+    "t": 2.945,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.975,
+    "d": 0.2
+   },
+   {
+    "mot": "forme",
+    "t": 4.095,
+    "d": 0.2
+   },
+   {
+    "mot": "courte.",
+    "t": 4.375,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121375
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.057,
+  "entendu": "Nous l'apprendrons avec la prière. Pour l'instant, retient la forme courte."
  },
  {
   "id": "t17p0",
