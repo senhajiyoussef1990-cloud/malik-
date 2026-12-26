@@ -1,5 +1,5 @@
 """Anime un dessin de départ, ici même, sans service extérieur (Wan 2.2 5B + adaptateurs LongLive-Plug, licences Apache 2.0, sur processeur).
-usage : /root/venvs/img/bin/python anime.py textes|bouge|decode <liste.json> <dossier> [noms…]
+usage : /root/venvs/img/bin/python anime.py textes|bouge|apercu|decode <liste.json> <dossier> [noms…]
 liste : [{"nom", "image", "prompt", "n" (4k+1 images à 24 i/s), "l", "h" (multiples de 32), "graine", "gris": noir et blanc strict}]
 Trois étapes séparées pour tenir dans 15 Go ; tout ce qui est déjà calculé est gardé."""
 import sys, os, json, time, gc, hashlib, numpy as np, torch, cv2
@@ -35,7 +35,12 @@ def textes(L, D):
     print("textes", len(reste), round(time.time() - t0), "s", flush=True)
 
 def vae():
-    from diffusers import AutoencoderKLWan
+    from diffusers import AutoencoderKLWan; import diffusers.models.autoencoders.autoencoder_kl_wan as W; CL = torch.channels_last_3d
+    def conv(self, x, cache_x=None):                                            # même calcul, moins de copies en mémoire
+        p = self._padding; t = p[4]
+        if cache_x is not None and t > 0: x = torch.cat([cache_x, x], 2); t -= cache_x.shape[2]
+        return torch.nn.functional.conv3d((torch.nn.functional.pad(x, (0, 0, 0, 0, t, 0)) if t > 0 else x).contiguous(memory_format=CL), self.weight, self.bias, self.stride, (0, p[2], p[0]), self.dilation, self.groups)
+    W.WanCausalConv3d.forward = conv
     v = AutoencoderKLWan.from_pretrained(f"{M}/vae", torch_dtype=T).eval(); c = v.config
     return v, torch.tensor(c.latents_mean).view(1, -1, 1, 1, 1), torch.tensor(c.latents_std).view(1, -1, 1, 1, 1)
 
@@ -77,17 +82,49 @@ def bouge(L, D):
             y = net if i == len(PAS) - 1 else (1 - PAS[i + 1] / 1000) * net + PAS[i + 1] / 1000 * bruit(); print(f"  passe {i + 1}/{len(PAS)} {time.time() - t0:.0f} s", flush=True)
         y[:, :, :1] = Z[x["nom"]]; torch.save(y, f"{D}/{x['nom']}.pt")
 
+def petit(y):
+    """images approchées, une case de 16 pixels par point, une image sur quatre : couleurs déduites directement du calcul (coefficients appris sur nos premiers essais)"""
+    W = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "apercu_rgb.npy")); return (y[0].float().permute(1, 2, 3, 0).numpy() @ W[:-1] + W[-1]).clip(0, 255)
+
+def zone(y):
+    """partie de l'image qui bouge, en cases de 16 pixels : (haut, bas, gauche, droite), marge comprise"""
+    a = petit(y)[1:]; d = np.abs(a - np.median(a[:2], 0)).max(3); d = cv2.blur(d.max(0), (3, 3)); m = d > max(9., np.percentile(d, 10) * 2); h, l = m.shape; g = 3
+    li, co = np.flatnonzero(m.sum(1) >= 2), np.flatnonzero(m.sum(0) >= 2); pair = lambda a, b, n: (max(0, int(a) - g) // 2 * 2, min(n, (int(b) + 2 + g) // 2 * 2))
+    return (*pair(li[0], li[-1], h), *pair(co[0], co[-1], l)) if len(li) and len(co) else (0, h, 0, l)
+
+def apercu(L, D):
+    """petit film flou mais immédiat (une image sur quatre) : sert à juger le geste avant le long décodage."""
+    for x in L:
+        if os.path.exists(f"{D}/{x['nom']}.pt"):
+            y = torch.load(f"{D}/{x['nom']}.pt"); a = petit(y).astype(np.uint8); z = zone(y); V = [cv2.resize(i, None, fx=8, fy=8, interpolation=cv2.INTER_CUBIC) for i in a]
+            for i in V: cv2.rectangle(i, (z[2] * 8, z[0] * 8), (z[3] * 8 - 1, z[1] * 8 - 1), (0, 200, 0), 1)
+            V += [V[0] * 0] * (-len(V) % 7); cv2.imwrite(f"{D}/{x['nom']}_apercu.png", np.vstack([np.hstack(V[k:k + 7]) for k in range(0, len(V), 7)])); print(x["nom"], "zone", z, f"{(z[1] - z[0]) * (z[3] - z[2]) / a.shape[1] / a.shape[2]:.0%} de l'image", flush=True)
+
 def decode(L, D):
+    """seule la zone qui bouge est décodée, puis reposée sur le dessin de départ : deux fois moins de calcul et un décor parfaitement fixe"""
     B = [x for x in L if os.path.exists(f"{D}/{x['nom']}.pt") and not os.path.exists(f"{D}/{x['nom']}.mp4")]
     if not B: return
-    v, m, s = vae()
+    v, m, s = vae(); Z = [None]
+    v.decoder.mid_block.register_forward_hook(lambda q, i, o: o[..., Z[0][0]:Z[0][1], Z[0][2]:Z[0][3]].clone())        # le milieu du décodeur voit toute l'image, la suite seulement la zone
     for x in B:
-        t0 = time.time(); y = v.decode((torch.load(f"{D}/{x['nom']}.pt") * s + m).to(T), return_dict=False)[0].float()
-        y = ((y[0].permute(1, 2, 3, 0).clamp(-1, 1) + 1) * 127.5).round().byte().numpy(); os.makedirs(f"{D}/{x['nom']}", exist_ok=True)
-        for i, a in enumerate(y): cv2.imwrite(f"{D}/{x['nom']}/{i:03d}.png", a[..., ::-1])
-        os.system(f"ffmpeg -y -v error -framerate 24 -i {D}/{x['nom']}/%03d.png -c:v libx264 -crf 14 -pix_fmt yuv420p {D}/{x['nom']}.mp4"); print("ok", x["nom"], y.shape, f"décodage {time.time() - t0:.0f} s", flush=True)
+        t0 = time.time(); y = torch.load(f"{D}/{x['nom']}.pt"); fond = cadre(x["image"], x["l"], x["h"], x.get("gris")).astype(np.float32); z = Z[0] = (0, y.shape[3], 0, y.shape[4]) if x.get("entier") else zone(y)
+        y = v.decode((y * s + m).to(T), return_dict=False)[0].float(); y = ((y[0].permute(1, 2, 3, 0).clamp(-1, 1) + 1) * 127.5).numpy()[..., ::-1]; os.makedirs(f"{D}/{x['nom']}", exist_ok=True); h, b, g, d = (k * 16 for k in z)
+        M = np.ones((b - h, d - g), np.float32); R = 28                                                              # bord fondu, sauf contre le bord de l'image
+        for k in range(R):
+            f = (k + .5) / R; f = f * f * (3 - 2 * f)
+            if h > 0: M[k] = np.minimum(M[k], f)
+            if b < x["h"]: M[-1 - k] = np.minimum(M[-1 - k], f)
+            if g > 0: M[:, k] = np.minimum(M[:, k], f)
+            if d < x["l"]: M[:, -1 - k] = np.minimum(M[:, -1 - k], f)
+        F = cv2.GaussianBlur(fond[h:b, g:d], (0, 0), 3); G = []
+        for a in y:                                                                                                 # même lumière que le dessin : gain mesuré sur ce qui ne bouge pas
+            a = cv2.GaussianBlur(a.astype(np.float32), (0, 0), 3); q = (np.abs(a - F).max(2) < 22) & (F.max(2) > 25); G.append([(F[q][:, c] * a[q][:, c]).sum() / max(1., (a[q][:, c] ** 2).sum()) for c in range(3)])
+        G = np.stack([np.convolve(np.pad(np.array(G)[:, c], 4, "edge"), np.ones(9) / 9, "valid") for c in range(3)], 1)
+        for i, a in enumerate(y):
+            a = np.clip(a * G[i].astype(np.float32), 0, 255); a = np.repeat(a.mean(2, keepdims=True), 3, 2) if x.get("gris") else a; o = fond.copy(); o[h:b, g:d] = o[h:b, g:d] * (1 - M[..., None]) + a * M[..., None]; cv2.imwrite(f"{D}/{x['nom']}/{i:03d}.png", o.round().astype(np.uint8))
+        os.system(f"ffmpeg -y -v error -framerate 24 -i {D}/{x['nom']}/%03d.png -c:v libx264 -crf 12 -pix_fmt yuv420p {D}/{x['nom']}.mp4"); print("ok", x["nom"], y.shape, "zone", z, f"lumière corrigée de {np.abs(G - 1).max():.1%}, décodage {time.time() - t0:.0f} s", flush=True)
 
 if __name__ == "__main__":
     L = json.load(open(sys.argv[2])); D = sys.argv[3]; os.makedirs(D, exist_ok=True)
     if sys.argv[4:]: L = [x for x in L if x["nom"] in sys.argv[4:]]
-    {"textes": textes, "bouge": bouge, "decode": decode}[sys.argv[1]](L, D)
+    {"textes": textes, "bouge": bouge, "apercu": apercu, "decode": decode}[sys.argv[1]](L, D)
