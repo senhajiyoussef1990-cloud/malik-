@@ -11,7 +11,7 @@ La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : 
 | 2 | le renard doute | `images/ren2.jpg` | 6 s | `videos/plan_02.mp4` | vidéo reçue |
 | 3 | le mouton insiste | `images/mou.jpg` | 6 s | `videos/plan_03.mp4` | vidéo reçue |
 | 4 | le renard prend la télécommande | `images/telec.jpg` | 6 s | `videos/plan_04.mp4` | vidéo reçue |
-| 5 | le filou s'achète une casquette de facteur | `images/chapeau.jpg` | 6 s | `videos/plan_05.mp4` | **à refaire** : le chapeau doit être une casquette de facteur, comme le dit le narrateur ; repartir de la nouvelle image |
+| 5 | le filou s'achète une casquette de facteur | `images/chapeau.jpg` | 6 s | `videos/plan_05.mp4` | vidéo reçue |
 | 6 | toutes les portes s'ouvrent | `images/rue.jpg` | 6 s | `videos/plan_06.mp4` | vidéo reçue |
 | 7 | il promet un paquet | `images/porte.jpg` | 8 s | `videos/plan_07.mp4` | vidéo reçue |
 | 8 | la même chose à chaque maison | `images/rue.jpg` | 6 s | `videos/plan_08.mp4` | vidéo reçue |
@@ -20,11 +20,11 @@ La phrase de fin avec le renard debout est faite ici une seule fois (plan 25) : 
 | 11 | le mouton comprend | `images/duo4.jpg` | 8 s | `videos/plan_11.mp4` | vidéo reçue |
 | 12 | la question du renard | `images/quiz2.jpg` | 6 s | `videos/plan_12.mp4` | vidéo reçue |
 | 13 | la réponse du renard | `images/quiz2.jpg` | 8 s | `videos/plan_13.mp4` | vidéo reçue |
-| 14 | le même filou, avec une autre casquette | `images/garde.jpg` | 6 s | `videos/plan_14.mp4` | **à faire** |
-| 15 | confiez-moi vos économies | `images/garde.jpg` | 6 s | `videos/plan_15.mp4` | **à faire** |
-| 16 | aujourd'hui, la porte, c'est ton téléphone | `images/ecran.jpg` | 8 s | `videos/plan_16.mp4` | **à faire** |
-| 17 | le message part à des milliers de gens | `images/ecran.jpg` | 6 s | `videos/plan_17.mp4` | **à faire** |
-| 18 | le faux conseiller de la banque | `images/banque.jpg` | 8 s | `videos/plan_18.mp4` | **à faire** |
+| 14 | le même filou, avec une autre casquette | `images/garde.jpg` | 6 s | `videos/plan_14.mp4` | vidéo reçue |
+| 15 | confiez-moi vos économies | `images/garde.jpg` | 6 s | `videos/plan_15.mp4` | vidéo reçue |
+| 16 | aujourd'hui, la porte, c'est ton téléphone | `images/ecran.jpg` | 8 s | `videos/plan_16.mp4` | vidéo reçue |
+| 17 | le message part à des milliers de gens | `images/ecran.jpg` | 6 s | `videos/plan_17.mp4` | vidéo reçue |
+| 18 | le faux conseiller de la banque | `images/banque.jpg` | 8 s | `videos/plan_18.mp4` | vidéo reçue |
 | 19 | le mouton a compris le piège | `images/duo2.jpg` | 10 s | `videos/plan_19.mp4` | vidéo reçue |
 | 20 | et si j'attends vraiment un colis ? | `images/duo2.jpg` | 6 s | `videos/plan_20.mp4` | vidéo reçue |
 | 21 | le premier conseil | `images/duo2.jpg` | 8 s | `videos/plan_21.mp4` | vidéo reçue |
