@@ -27,7 +27,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   16,
+   46,
+   5,
+   36
+  ]
  },
  {
   "nom": "pan",
@@ -47,7 +53,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   14,
+   42,
+   4,
+   37
+  ]
  },
  {
   "nom": "ven_b",
@@ -57,7 +69,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   14,
+   44,
+   4,
+   37
+  ]
  },
  {
   "nom": "rav",
@@ -87,7 +105,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   15,
+   48,
+   8,
+   31
+  ]
  },
  {
   "nom": "bar_a",
