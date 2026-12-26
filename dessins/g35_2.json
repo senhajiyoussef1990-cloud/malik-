@@ -1,0 +1,24 @@
+[
+ {
+  "nom": "g35_miroir2",
+  "refs": [
+   "/home/user/malik-/dessins/brut/nb_roi.png"
+  ],
+  "prompt": "The throne room of an old castle. On the left, the king of the reference image (crown, dark moustache, white fur collar, dark tunic, visible neck) stands proudly, hands on his hips, his mouth closed in a proud smile, and looks at a tall magic mirror. On the right, the tall magic mirror stands on the floor, with a carved frame; inside the glass there is no reflection at all, no body and no clothes: only one very big round pale face like a smiling full moon, floating in dark swirling mist and filling the width of the glass, with two big round eyes, thin eyebrows, a small round nose and a wide closed smile, no hair, no crown, no moustache, no neck. The magic face looks at the king. Every character has exactly two arms and two hands, with a normal shape and five fingers. Every leg is complete, from the hip down to its own shoe; both shoes are visible, side by side, flat on the floor. Black and white 1930s animated cartoon film, strictly black, white and grey, no color. Hand-drawn 2D animation, clean confident dark ink outlines, smooth grey cel shading, soft film light. Vertical frame. No text, no letters.",
+  "l": 768,
+  "h": 1344,
+  "graine": 351,
+  "ref_h": 768
+ },
+ {
+  "nom": "g35_trempe2",
+  "refs": [
+   "/home/user/malik-/dessins/brut/g35_miroir2.png"
+  ],
+  "prompt": "Same throne room, same king and same tall magic mirror as the reference image, same place, same framing. The magic mirror and the big round pale face inside the glass are exactly the same, the face smiles with its mouth closed. Change only the king: he comes back from the river, he is soaking wet, his tunic and his fur collar are dripping and heavy with water, his moustache hangs down, his crown is tilted on his head, there is a puddle of water around his shoes, he is furious, frowning, mouth closed, and he points one index finger at the mirror, the other arm down. Every character has exactly two arms and two hands, with a normal shape and five fingers. Every leg is complete, from the hip down to its own shoe; both shoes are visible, side by side, flat on the floor. Black and white 1930s animated cartoon film, strictly black, white and grey, no color. Hand-drawn 2D animation, clean confident dark ink outlines, smooth grey cel shading, soft film light. Vertical frame. No text, no letters.",
+  "l": 768,
+  "h": 1344,
+  "graine": 352,
+  "ref_h": 768
+ }
+]
