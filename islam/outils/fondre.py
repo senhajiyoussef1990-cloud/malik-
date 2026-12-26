@@ -13,7 +13,12 @@ def morceaux(s, x):
         a = bool(AR.search(m["mot"]))
         if g and g[-1][0] == a: g[-1][1].append(m)
         else: g.append([a, [m]])
-    if "coupes" in s: return [(a, d, f, m) for (a, d, f), (_, m) in zip(s["coupes"], g, strict=True)]
+    if "coupes" in s:
+        c = []
+        for a, d, f in s["coupes"]:                 # deux morceaux arabes séparés par une virgule n'en font qu'un
+            if c and c[-1][0] == a: c[-1][2] = f
+            else: c.append([a, d, f])
+        return [(a, d, f, m) for (a, d, f), (_, m) in zip(c, g, strict=True)]
     z = np.abs(x) < 1e-5; r = []; i = 0
     while i < len(x):
         if z[i]:

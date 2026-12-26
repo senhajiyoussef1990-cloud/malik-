@@ -20,7 +20,7 @@ def attendues(texte):
         r.append((i, *S[w]))
     return [m[0] for m in M], r
 @functools.lru_cache(None)
-def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", {"à": "a", "y": "i", "fils": "fisse", "tous": "tou"}.get(w.lower(), w)], capture_output=True, text=True).stdout)
+def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", {"à": "a", "y": "i", "fils": "fisse", "tous": "tou", "plus": "plu"}.get(w.lower(), w)], capture_output=True, text=True).stdout)
 class Oreille:
     def __init__(self):
         import torch; from transformers import Wav2Vec2ForCTC; from huggingface_hub import hf_hub_download
