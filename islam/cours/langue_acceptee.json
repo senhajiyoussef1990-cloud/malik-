@@ -28,5 +28,12 @@
  "ACCORD_SUJET_VERBE.*et prends soin de toi",
  "PLACE_ADJ.*'forme courte'",
  "FR_SPELLING_RULE.*'Shahadah'",
- "FR_SPELLING_RULE.*'(Hisnul|Muslim)'"
+ "FR_SPELLING_RULE.*'(Hisnul|Muslim)'",
+ "PAS_DE_VIRGULE.*(aux pauvres, et le pèlerinage|Trois fois, ou deux fois)",
+ "FR_REPEATEDWORDS_(C_Q_EST_À_DIRE|VRAIMENT)",
+ "CONFUSION_CROIS_CROÎS_CROIX.*on croit pour de vrai",
+ "D_N.*'une reste'",
+ "VIRGULE_DEBUT_DE_PHRASE.*' on' dans",
+ "FR_SPELLING_RULE.*'(brasD|brasG|tete|piedD|piedG|Healthicons|Awesome|icons)'",
+ "HUNSPELL_RULE_AR.*'ويستنثره'"
 ]
