@@ -9,8 +9,8 @@ HZ = 24000; AR = r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]"; ALLAH = 
 nu = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if c.isascii() and c.isalnum())
 arabe = lambda s: bool(re.search(AR, s))
 # mots que le modèle prononce mal s'ils sont écrits normalement : écritures à essayer tour à tour
-ECRIRE = {"Lis": ["Lit", "Li"], "Coran": ["Coran", "Corant", "Corran", "Kohran", "Coran"], "sourate": ["sourate", "sourate", "sourat", "sou-rate"]}
-CLES = {"lis", "coran", "sourate", "islam", "sunnite", "malikite", "dieu", "prophete"}      # doivent être reconnus à la réécoute
+ECRIRE = {"Lis": ["Lit", "Li"], "sourate": ["sourate", "sourate", "sourat", "sou-rate"]}
+CLES = {"lis", "sourate", "islam", "sunnite", "malikite", "dieu", "prophete"}      # doivent être reconnus à la réécoute
 SONNE = {"lit": "lis", "lits": "lis", "li": "lis", "lou": "loue", "loues": "loue", "sunit": "sunnite", "sunnites": "sunnite"}
 son_de = lambda w: SONNE.get(nu(w), nu(w))
 mots_de = lambda s: [m for m in re.findall(r"[^\s'’\-]+['’]?", s) if nu(m)]
@@ -44,15 +44,19 @@ def aligner(morceaux, entendu):
     return att, t, note - .1 * sum(x in CLES and t[i] is None for i, x in enumerate(A))      # un mot important mal dit fait refaire la phrase
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument("segments"); p.add_argument("sortie"); p.add_argument("--ref"); p.add_argument("--tableaux"); p.add_argument("--phrases"); p.add_argument("--part", default="0/1"); p.add_argument("--reunir", action="store_true"); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument("segments"); p.add_argument("sortie"); p.add_argument("--ref"); p.add_argument("--tableaux"); p.add_argument("--phrases"); p.add_argument("--deja", help="voix existante : on ne refait que les phrases dont le texte a changé"); p.add_argument("--part", default="0/1"); p.add_argument("--reunir", action="store_true"); a = p.parse_args()
     out = Path(a.sortie); out.mkdir(parents=True, exist_ok=True); segs = json.loads(Path(a.segments).read_text())
     if a.tableaux: segs = [s for s in segs if s["scene"] in map(int, a.tableaux.split(","))]
     if a.phrases and not a.reunir: segs = [s for s in segs if s["id"] in a.phrases.split(",")]
+    if a.deja and not a.reunir and (v := Path(a.deja) / "voix.json").exists():
+        dit = {s["id"]: s["texte"] for s in json.loads(v.read_text())}; segs = [s for s in segs if dit.get(s["id"]) != s["texte"]]
+        if not segs: (out / "part0.json").write_text("[]"); print("rien à refaire"); return
     if a.reunir:
         d = {s["id"]: s for s in json.loads((out / "voix.json").read_text())} if (out / "voix.json").exists() else {}
         d |= {s["id"]: s for f in out.glob("part*.json") for s in json.loads(f.read_text())}; manque = [s["id"] for s in segs if s["id"] not in d]
         if manque: raise SystemExit(f"manquent : {manque}")
-        (out / "voix.json").write_text(json.dumps([d[s["id"]] for s in segs], ensure_ascii=False, indent=1)); [f.unlink() for f in out.glob("part*.json")]; return
+        [f.unlink() for f in out.glob("*.flac") if f.stem not in {s["id"] for s in segs}]
+        (out / "voix.json").write_text(json.dumps([dict(d[s["id"]], silence=s["silence"], scene=s["scene"]) for s in segs], ensure_ascii=False, indent=1)); [f.unlink() for f in out.glob("part*.json")]; return
     import edge_tts, torch
     from faster_whisper import WhisperModel
     from huggingface_hub import hf_hub_download

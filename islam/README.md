@@ -39,7 +39,7 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 3. Pousser sur la branche : GitHub fabrique la voix provisoire dans `cours/leconNN/voix`.
 4. `python3 outils/monter_cours.py leconNN cours/leconNN/voix sortie/Lecon.mp4`.
 
-**Voix choisie :** Mo Wiseman (ElevenLabs, `DPd861uv5p6zeVV94qOT`), utilisable au renouvellement du crédit. Elle coûte trois fois le tarif normal en crédits. **Voix provisoire :** `fr-FR-RemyMultilingualNeural` pour le français, `ar-SA-HamedNeural` pour l'arabe.
+**Voix (sans ElevenLabs) :** français par Qwen3-TTS (libre, Apache 2.0) sur le timbre « fabieng » de Kyutai (CC0), la « voix 9 » choisie par le propriétaire de la chaîne ; arabe par `ar-SA-HamedNeural` ; le mot اللَّه seul par une vraie voix humaine (`cours/sons/`, auteur à citer dans la description). `outils/voix_naturelle.py`, lancé par GitHub quand `segments.json` change, ne refait que les phrases modifiées et réécoute chaque phrase.
 
 ## Les mots arabes
 
