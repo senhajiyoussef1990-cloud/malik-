@@ -71,6 +71,7 @@ def suivre(src, but, permis, cap, force=1.):
     x = np.array(f[::-1]) / Q; n = np.pad(x, 3, "edge"); return np.convolve(n, [.06, .12, .2, .24, .2, .12, .06], "valid")
 def balade(n, T, vite=.82):
     """plan sans parole étalé sur T instants de 1/24 s : vitesse régulière, demi-tours amortis"""
+    if (n - 1) / T > 1.05: return np.minimum(np.arange(T, dtype=float), n - 1)                                                          # plan plus long que la réplique : vitesse d'origine, la fin n'est pas montrée
     k = 1 if (n - 1) / T >= .7 else T * vite / (n - 1); u = np.linspace(0, k, T); x = np.abs((u + 1) % 2 - 1)      # plan trop court pour la réplique : vitesse naturelle et retour en douceur, jamais de ralenti
     if k == 1: return x * (n - 1)
     r = .12; x = np.where(x < r, x * x / (2 * r) + r / 2, x); x = np.where(x > 1 - r, 1 - ((1 - x) ** 2 / (2 * r) + r / 2), x); x[u < r] = np.interp(u[u < r], [0, r], [0, r]); return x * (n - 1)

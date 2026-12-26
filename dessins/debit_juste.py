@@ -17,6 +17,14 @@ def blancs(y, garde):
     M.append(y[d:]); o = M[0]
     for m in M[1:]: k = np.linspace(0, 1, f, dtype=np.float32); o = np.concatenate([o[:-f], o[-f:] * (1 - k) + m[:f] * k, m[f:]])
     return o
+def queue(y, sr=SR):
+    """coupe le petit claquement isolé que la voix de synthèse laisse parfois après le dernier mot"""
+    r = np.sqrt(np.convolve(y ** 2, np.ones(sr // 200) * 200 / sr, "same")); a = r > r.max() * .004; B = np.flatnonzero(np.diff(np.r_[0, a.astype(int), 0])).reshape(-1, 2); G = [list(B[0])]
+    for i, j in B[1:]:
+        if i - G[-1][1] < .05 * sr: G[-1][1] = j
+        else: G.append([i, j])
+    while len(G) > 1 and G[-1][1] - G[-1][0] < .06 * sr and G[-1][0] - G[-2][1] > .07 * sr: G.pop()
+    e = min(len(y), G[-1][1] + int(.03 * sr)); y = y[:e].copy() if e < len(y) - .02 * sr else y; f = int(.02 * sr); y[-f:] *= np.linspace(1, 0, f, dtype=np.float32); return y
 if __name__ == "__main__":
     import soundfile as sf
     EP = int(sys.argv[1]); TX = {l["id"]: l for l in json.load(open(f"{GP.R_}{GP.DOS[EP]}/lignes.json"))}; L = []
@@ -24,5 +32,5 @@ if __name__ == "__main__":
         for f in sorted(glob.glob(f"{S}/vt/{EP}_{k}_*.wav")) or [f"{S}/anc/{EP}_{k}.wav"]: L.append((k, f))
     json.dump([[f, TX[k]["text"]] for k, f in L], open(S + "/dj.json", "w")); R = json.loads(subprocess.run(["python3", "nettete.py", S + "/dj.json"], env=dict(os.environ, HF_HUB_OFFLINE="1"), capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1])
     for k in sys.argv[2:]:
-        C = [(v - .06 * max(0, VISE - mesure(lire(f), TX[k]["text"])["debit"]), v, f) for (q, f), (v, m) in zip(L, R) if q == k]; _, v, f = max(C); d = mesure(lire(f), TX[k]["text"])["debit"]; t = float(np.clip(VISE / d, 1, MAXI)); y0 = son(f)
+        C = [(v - .06 * max(0, VISE - mesure(lire(f), TX[k]["text"])["debit"]), v, f) for (q, f), (v, m) in zip(L, R) if q == k]; _, v, f = max(C); d = mesure(lire(f), TX[k]["text"])["debit"]; t = float(np.clip(VISE / d, 1, MAXI)); y0 = queue(son(f))
         sf.write(S + "/dj.wav", blancs(y0, BLANC * t), SR); y = son(S + "/dj.wav", f"atempo={t:.3f}"); sf.write(f"voix_ici/{EP}_{k}.wav", y * .9 / abs(y).max(), SR); print(EP, k, f"{os.path.basename(f)} netteté {v:.2f}, débit {d:.1f} -> {mesure(lire(f'voix_ici/{EP}_{k}.wav'), TX[k]['text'])['debit']:.1f} (x{t:.2f}), {len(y0) / SR:.2f} -> {len(y) / SR:.2f} s", flush=True)

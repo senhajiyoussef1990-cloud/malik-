@@ -12,8 +12,9 @@ EMP = GP.emprunts(EP)
 for k, (e_, n_) in EMP.items(): ORD[k] = next(o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if (o["episode"], o["plan"]) == (e_, n_))
 PROPRES = [n for n in sorted(ORD) if n not in EMP]
 def lieu_de(n): return EMP.get(n, (EP, n))
-def clip(n): e_, n_ = lieu_de(n); a = f"grok/{e_}_plan_{n_:02d}_corrige.mp4"; return a if os.path.exists(a) else f"{GP.R_}Grok/episode_{e_}/videos/plan_{n_:02d}.mp4"       # clip retouché ici s'il existe
-def son(n): a = "voix_grok/{}_{:02d}.wav".format(*lieu_de(n)); return a if os.path.exists(a) else clip(n)                       # voix remise au timbre de référence (meme_voix.py)
+def refait(n): a = "grok/{}_plan_{:02d}_redouble.mp4".format(*lieu_de(n)); return a if os.path.exists(a) else None                      # plan de Grok redoublé d'une seule traite (sa voix est dedans)
+def clip(n): e_, n_ = lieu_de(n); a = f"grok/{e_}_plan_{n_:02d}_corrige.mp4"; return refait(n) or a if refait(n) or os.path.exists(a) else f"{GP.R_}Grok/episode_{e_}/videos/plan_{n_:02d}.mp4"       # clip retouché ici s'il existe
+def son(n): a = "voix_grok/{}_{:02d}.wav".format(*lieu_de(n)); return a if os.path.exists(a) and not refait(n) else clip(n)                       # voix remise au timbre de référence (meme_voix.py)
 def nb(n): return "Black and white" in ORD[n]["consigne"]                                                      # plan de la fable, joué dans la télé
 TELE = next(n for n in sorted(ORD) if "/dos." in ORD[n]["image"]); ENT, SORT = 1.35, 1.15
 def ecoute(n):
