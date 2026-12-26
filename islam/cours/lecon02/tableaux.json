@@ -1,0 +1,398 @@
+{
+ "numero": 2,
+ "titre": "Un Dieu unique",
+ "plan": [
+  "Rappel",
+  "Le cœur et la langue",
+  "Dieu est unique",
+  "Ce que l'on sait de lui",
+  "Pratique et révision"
+ ],
+ "recitations": [
+  {
+   "apres": "t07p2",
+   "verset": "112001-112004",
+   "silence": 1.2
+  },
+  {
+   "apres": "t12p0",
+   "verset": "050016",
+   "silence": 1.2
+  }
+ ],
+ "phon": {
+  "أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ": "anna Llâha ilâhoun wâhidoun lâ ilâha ghayrouh",
+  "إِلَّا اللَّهُ": "illa Llâh",
+  "الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ": "al-îmânou bi l-qalbi wa n-noutqou bi l-lisân",
+  "البَصِير": "al-Basîr",
+  "السَّلَامُ عَلَيْكُم": "as-salâmou ‘alaykoum",
+  "السَّمِيع": "as-Samî‘",
+  "القَدِير": "al-Qadîr",
+  "اللَّه": "Allâh",
+  "رِسَالَة": "Risâla",
+  "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "salla Llâhou ‘alayhi wa sallam",
+  "عِلْم": "‘ilm",
+  "قُلۡ هُوَ ٱللَّهُ أَحَدٌ ۝١ ٱللَّهُ ٱلصَّمَدُ ۝٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ۝٤": "Qoul houwa Llâhou ahad. Allâhou s-samad. Lam yalid wa lam yoûlad. Wa lam yakoun lahou koufouwan ahad.",
+  "لَا إِلَٰهَ": "lâ ilâha",
+  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
+  "لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ": "laysa li-awwaliyyatihi btidâ’, wa lâ li-âkhiriyyatihi nqidâ’",
+  "وَاحِد": "wâhid",
+  "وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ": "wa lâ chabîha lah, wa lâ nadhîra lah, wa lâ walada lah, wa lâ wâlida lah, wa lâ sâhibata lah, wa lâ charîka lah",
+  "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ۝١٦": "Wa laqad khalaqna l-insâna wa na‘lamou mâ touwaswisou bihi nafsouh, wa nahnou aqrabou ilayhi min habli l-warîd.",
+  "يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ": "ya‘tabirou l-moutafakkiroûna bi-âyâtih, wa lâ yatafakkaroûna fî mâ’iyyati dhâtih"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُم",
+     "f": "Bienvenue dans la deuxième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 2",
+     "x": "Un Dieu unique",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 1"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 1",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot عِلْم ?",
+     "y": "La science, le savoir"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Saluer le premier : obligatoire ou recommandé ?",
+     "y": "Recommandé"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130, pour la seconde réponse"
+  },
+  {
+   "p": 2,
+   "h": "Croire et dire",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« …propositions que la bouche doit exprimer et auxquelles le cœur doit croire. »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ",
+     "f": "« …la croyance, que le cœur doit contenir et la bouche proclamer. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, titre et premières lignes, p. 13. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Les six articles de la foi",
+   "e": [
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Dieu"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Ses anges"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Ses livres"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "Ses messagers"
+    },
+    {
+     "t": "pt",
+     "q": 6,
+     "x": "Le Jour Dernier"
+    },
+    {
+     "t": "pt",
+     "q": 7,
+     "x": "La prédestination"
+    }
+   ],
+   "s": "Hadith cité en note, رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La première phrase",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ",
+     "f": "« Dieu est une divinité unique, qu'il n'y en a point d'autre. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Rien ne lui est comparable",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ<br>وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ",
+     "f": "« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. »"
+    },
+    {
+     "t": "cit",
+     "q": 4,
+     "f": "« Rien n'est à Sa semblance. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 13. Coran 42:11, cité en note. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La sourate 112",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ ۝١ ٱللَّهُ ٱلصَّمَدُ ۝٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ۝٤",
+     "f": "« Dis : Il est Allah, Unique. Allah, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. »",
+     "qf": 3
+    }
+   ],
+   "s": "Coran, sourate 112, versets 1 à 4. Trad. M. Hamidullah. Citée en note, رِسَالَة, p. 13"
+  },
+  {
+   "p": 3,
+   "h": "Sans début et sans fin",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ",
+     "f": "« Il n'a point de commencement, ni de fin. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "وَاحِد",
+     "f": "un, unique"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du passage lu, رِسَالَة, chapitre 1"
+  },
+  {
+   "p": 4,
+   "h": "Réfléchir à ses signes",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ<br>وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ",
+     "f": "« Ceux qui réfléchissent tirent un enseignement de ses signes ; ils ne peuvent approfondir son essence. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Il sait tout",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« Aucune feuille ne tombe sans qu'il la connaisse. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Il sait ce que chacun porte en lui",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ۝١٦",
+     "f": "« Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. »",
+     "qf": 1
+    }
+   ],
+   "s": "Coran, sourate 50, verset 16. Trad. M. Hamidullah. Cité en note, رِسَالَة, p. 14"
+  },
+  {
+   "p": 4,
+   "h": "Les noms les plus beaux",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "السَّمِيع",
+     "f": "L'Entendant",
+     "s": "Il entend"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "البَصِير",
+     "f": "Le Voyant",
+     "s": "Il voit"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "القَدِير",
+     "f": "Le Tout-Puissant",
+     "s": "Il peut tout"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 13-14. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La phrase qui résume tout",
+   "e": [
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "لَا إِلَٰهَ",
+     "f": "Il n'y a pas de divinité",
+     "s": "Première moitié : on écarte tout le reste"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "إِلَّا اللَّهُ",
+     "f": "sauf Dieu",
+     "s": "Seconde moitié : on affirme Dieu seul"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Quand la dit-on ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "À la fin de l'appel à la prière (chapitre 9, p. 32)"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Après les prières, à la fin des formules de louange (chapitre 10, p. 36)"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Auprès de celui qui va mourir (chapitre 20, p. 50)"
+    }
+   ],
+   "s": "رِسَالَة. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Apprends-la",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+     "f": "« Il n'y a d'autre divinité que Dieu »"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Dieu a-t-il un égal ou un associé ?",
+     "y": "Non, ni égal ni associé"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que veut dire le mot وَاحِد ?",
+     "y": "Un, unique"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Peut-on percer l'essence de Dieu ?",
+     "y": "Non, mais on réfléchit à ses signes"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 1, p. 13"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Répéter لَا إِلَٰهَ إِلَّا اللَّهُ et son sens"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Réécouter la sourate 112"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 3",
+     "x": "Suite du chapitre 1 : la parole de Dieu et ses envoyés"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 15-17. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

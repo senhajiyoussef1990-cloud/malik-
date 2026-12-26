@@ -1,0 +1,506 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans la deuxième leçon.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi.",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, un petit rappel. Deux questions sur la leçon précédente.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Que veut dire le mot عِلْم ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "C'est la science, le savoir.",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Saluer le premier, est-ce obligatoire, ou recommandé ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "C'est recommandé. Ce qui est obligatoire, c'est de répondre.",
+  "silence": 0.9
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit.",
+  "silence": 0.4
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Ce sont des « propositions que la bouche doit exprimer, et auxquelles le cœur doit croire. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Et voici les premiers mots du chapitre.",
+  "silence": 0.4
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "« La croyance, que le cœur doit contenir, et la bouche proclamer. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p5",
+  "scene": 3,
+  "texte": "Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.",
+  "silence": 0.9
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Il lui demande ce qu'est la foi. La réponse tient en six points.",
+  "silence": 0.5
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "« La foi consiste à croire en Dieu. »",
+  "silence": 0.4
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "« Ses anges. »",
+  "silence": 0.4
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "« Ses livres. »",
+  "silence": 0.4
+ },
+ {
+  "id": "t04p5",
+  "scene": 4,
+  "texte": "« Ses messagers. »",
+  "silence": 0.4
+ },
+ {
+  "id": "t04p6",
+  "scene": 4,
+  "texte": "Au « Jour Dernier. »",
+  "silence": 0.4
+ },
+ {
+  "id": "t04p7",
+  "scene": 4,
+  "texte": "Et « à croire à la prédestination, du mal comme du bien. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t04p8",
+  "scene": 4,
+  "texte": "Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend : la foi en Dieu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Que faut-il croire en premier ? Écoute la première affirmation du livre.",
+  "silence": 0.5
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "« Dieu est une divinité unique. » Et : « il n'y en a point d'autre. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Tout le reste du chapitre part de là : un seul Dieu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "L'auteur précise aussitôt ce que veut dire « unique ».",
+  "silence": 0.4
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne, et point d'associé. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Personne n'est comme lui, et personne ne partage sa divinité.",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p4",
+  "scene": 6,
+  "texte": "La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. »",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "D'où viennent ces paroles ? Du Coran.",
+  "silence": 0.4
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Une note du livre renvoie ici à la sourate cent douze.",
+  "silence": 0.5
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. »",
+  "silence": 1.0
+ },
+ {
+  "id": "t07p4",
+  "scene": 7,
+  "texte": "Compare avec la phrase du livre : ni enfant, ni père, ni égal. L'auteur suit le Coran.",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Le livre continue.",
+  "silence": 0.3
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "« Il n'a point de commencement, ni de fin. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Tout ce que nous voyons autour de nous commence un jour, puis finit. Dieu, non.",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Le mot de cette leçon est وَاحِد. Il veut dire : un, unique.",
+  "silence": 0.8
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Écoute, puis répète : وَاحِد.",
+  "silence": 3.0
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Encore une fois : وَاحِد.",
+  "silence": 3.0
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. Que peut-on savoir de Dieu ? L'auteur donne une règle.",
+  "silence": 0.5
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "« Ceux qui réfléchissent tirent un enseignement de ses signes. Ils ne peuvent approfondir son essence. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Il y a donc deux choses. Réfléchir aux signes de Dieu : oui.",
+  "silence": 0.4
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "Mais percer ce qu'il est en lui-même, l'esprit humain ne le peut pas.",
+  "silence": 0.9
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Le livre parle ensuite de la science de Dieu, avec une image très simple.",
+  "silence": 0.4
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "« Aucune feuille ne tombe sans qu'il la connaisse. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Ce sont presque les mots du Coran, dans la sourate six. Et ce qu'il sait ne s'arrête pas aux feuilles des arbres.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Dieu sait aussi ce que chacun porte en lui. L'auteur reprend ici un verset de la sourate cinquante. Écoute.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "En voici le sens : « Nous avons effectivement créé l'homme, et Nous savons ce que son âme lui suggère, et Nous sommes plus près de lui que sa veine jugulaire. »",
+  "silence": 1.0
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.",
+  "silence": 0.9
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Comment connaître Dieu, alors ? Par ses noms. Le livre dit qu'à lui « appartiennent les noms les plus beaux ». En voici trois, tirés de cette page.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "السَّمِيع. L'Entendant.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "البَصِير. Le Voyant.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "القَدِير. Le Tout-Puissant.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Cinquième partie : la pratique. Le cœur croit en un Dieu unique. Que dit la langue ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Cette phrase a deux moitiés. La première : il n'y a pas de divinité.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "La seconde : sauf Dieu.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Notre livre la traduit ainsi : « Il n'y a d'autre divinité que Dieu. »",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Le livre la cite à plusieurs moments de la vie du musulman.",
+  "silence": 0.4
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Elle termine l'appel à la prière.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Elle est recommandée après les prières, à la fin des formules de louange.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Et on la dit auprès de celui qui va mourir, pour la lui rappeler.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écouter.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "À toi. Répète : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 4.5
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Encore une fois : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 4.5
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Une dernière fois : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 4.5
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Dieu a-t-il un égal, ou un associé ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Non. Ni égal, ni associé.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Que veut dire le mot وَاحِد ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Un, unique.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Peut-on percer l'essence de Dieu ?",
+  "silence": 5.0
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Non. Mais on réfléchit à ses signes.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Répète la phrase que tu viens d'apprendre, en pensant à son sens.",
+  "silence": 0.5
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et réécoute la sourate cent douze, plusieurs fois.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon trois, nous continuerons ce chapitre, avec la parole de Dieu, et ses envoyés.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "silence": 2.0
+ }
+]

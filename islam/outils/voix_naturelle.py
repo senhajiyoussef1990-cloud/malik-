@@ -9,9 +9,9 @@ HZ = 24000; AR = r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]"; ALLAH = 
 nu = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if c.isascii() and c.isalnum())
 arabe = lambda s: bool(re.search(AR, s))
 # mots que le modèle prononce mal s'ils sont écrits normalement : écritures à essayer tour à tour
-ECRIRE = {"Lis": ["Lit", "Li"], "sourate": ["sourate", "sourate", "sourat", "sou-rate"]}
+ECRIRE = {"Lis": ["Lit", "Li"], "Dis": ["Dit", "Di"], "sourate": ["sourate", "sourate", "sourat", "sou-rate"]}
 CLES = {"lis", "sourate", "islam", "sunnite", "malikite", "dieu", "prophete"}      # doivent être reconnus à la réécoute
-SONNE = {"lit": "lis", "lits": "lis", "li": "lis", "lou": "loue", "loues": "loue", "sunit": "sunnite", "sunnites": "sunnite"}
+SONNE = {"dit": "dis", "di": "dis", "lit": "lis", "lits": "lis", "li": "lis", "lou": "loue", "loues": "loue", "sunit": "sunnite", "sunnites": "sunnite"}
 son_de = lambda w: SONNE.get(nu(w), nu(w))
 mots_de = lambda s: [m for m in re.findall(r"[^\s'’\-]+['’]?", s) if nu(m)]
 def lire(b, entree="-"): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", entree, "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"], input=b, stdout=subprocess.PIPE, check=True).stdout, np.float32)
@@ -35,7 +35,7 @@ def aligner(morceaux, entendu):
     """moments des mots attendus (d'après la réécoute) ; None si un mot voisin d'une coupe n'a pas été reconnu"""
     att = [(i, w) for i, m in enumerate(morceaux) for w in mots_de(m)]; ent = []
     for w, a, b in entendu:
-        w = w.replace("96", "quatre-vingt-seize").replace("s'unit", "sunnite")
+        w = w.replace("96", "quatre-vingt-seize").replace("112", "cent douze").replace("42", "quarante-deux").replace("50", "cinquante").replace("s'unit", "sunnite")
         p = mots_de(w); ent += [(x, a + (b - a) * j / len(p), a + (b - a) * (j + 1) / len(p)) for j, x in enumerate(p)]
     A, B = [son_de(w) for _, w in att], [son_de(w[0]) for w in ent]; t = [None] * len(att)
     for a, b, n in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
