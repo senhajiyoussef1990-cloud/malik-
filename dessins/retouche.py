@@ -2,18 +2,25 @@
 usage : /root/venvs/img/bin/python retouche.py <liste.json> <dossier> [noms…]      consignes : film/retouches.json, par nom de plan :
   "sauf"  : polygones rendus au dessin de départ         "garde" : polygones animés, tout le reste rendu au dessin de départ
   "bouche": [x0, y0, x1, y1] fenêtre de la bouche (noir et blanc)
+  "boucle": {"zone": polygone, "images": [a, b]}  passé l'image b, la zone rejoue a-b en aller-retour (personnage voisin qui déraille)
+  "rouge" : true  bouche en couleur (intérieur rouge sombre)
   "images": [première, dernière] images gardées          "nez"   : [x, y, "gauche|droite|deux"] place du nez de celui qui parle, pour mesurer sa bouche
 résultat : <dossier>/net/<nom>.mp4 (et .bouche.json)"""
 import sys, os, json, glob, subprocess, cv2, numpy as np
 sys.path.insert(0, "../outils_commun"); from anime import cadre
+def sombre(z, rouge): return (z[..., 2] - z[..., 1] > 40) & (z[..., 1] < 85) if rouge else z.max(2) < 95
 L = {x["nom"]: x for x in json.load(open(sys.argv[1]))}; D = sys.argv[2]; R = json.load(open("film/retouches.json")); os.makedirs(f"{D}/net", exist_ok=True)
 for n in sys.argv[3:] or [n for n in L if os.path.exists(f"{D}/{n}.mp4")]:
     x, r = L[n], R.get(n, {}); fond = cadre(x["image"], x["l"], x["h"], x.get("gris")).astype(np.float32); f = sorted(glob.glob(f"{D}/{n}/*.png")); a, b = r.get("images", [0, len(f) - 1]); f = f[a:b + 1]
     M = np.zeros((x["h"], x["l"]), np.float32) if "garde" in r else np.ones((x["h"], x["l"]), np.float32); [cv2.fillPoly(M, [np.array(p, np.int32)], 1.) for p in r.get("garde", [])]; [cv2.fillPoly(M, [np.array(p, np.int32)], 0.) for p in r.get("sauf", [])]
     M = cv2.GaussianBlur(M, (0, 0), 3.5)[..., None]; V = [(cv2.imread(i).astype(np.float32) * M + fond * (1 - M)).round().astype(np.uint8) for i in f]; o = f"{D}/net/{n}.mp4"
+    if "boucle" in r:
+        u, v = r["boucle"]["images"]; Z = np.zeros((x["h"], x["l"]), np.float32); cv2.fillPoly(Z, [np.array(r["boucle"]["zone"], np.int32)], 1.); Z = cv2.GaussianBlur(Z, (0, 0), 3.5)[..., None]; W = list(V)
+        for i in range(v + 1, len(V)): t = (i - v) % (2 * (v - u)); W[i] = (V[v - t if t <= v - u else u + t - (v - u)] * Z + V[i] * (1 - Z)).round().astype(np.uint8)
+        V = W
     q = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{x['l']}x{x['h']}", "-r", "24", "-i", "-", "-c:v", "libx264", "-crf", "12", "-pix_fmt", "yuv420p", o], stdin=subprocess.PIPE); [q.stdin.write(i.tobytes()) for i in V]; q.stdin.close(); q.wait()
     if "bouche" in r:                                                           # bouche mesurée dans une fenêtre fixe : ce qui s'assombrit quand elle s'ouvre
-        x0, y0, x1, y1 = r["bouche"]; Z = np.array([(cv2.GaussianBlur(i[y0:y1, x0:x1], (0, 0), 1.5).max(2) < 95).sum() for i in V], float); Z -= np.percentile(Z, 8); Z = np.convolve(np.pad(Z, 1, "edge"), [.25, .5, .25], "valid"); Z = np.clip(Z / np.percentile(Z, 88), 0, 1) ** .7; json.dump([round(float(z), 3) for z in Z], open(o.replace(".mp4", ".bouche.json"), "w")); print(n, len(V), "images, bouche", " ".join(f"{int(z * 9)}" for z in Z))
+        x0, y0, x1, y1 = r["bouche"]; Z = np.array([sombre(cv2.GaussianBlur(i[y0:y1, x0:x1], (0, 0), 1.5).astype(int), r.get("rouge")).sum() for i in V], float); Z -= np.percentile(Z, 8); Z = np.convolve(np.pad(Z, 1, "edge"), [.25, .5, .25], "valid"); Z = np.clip(Z / np.percentile(Z, 88), 0, 1) ** .7; json.dump([round(float(z), 3) for z in Z], open(o.replace(".mp4", ".bouche.json"), "w")); print(n, len(V), "images, bouche", " ".join(f"{int(z * 9)}" for z in Z))
     elif "nez" in r:
         from bouche import bouche; Z = bouche(V, *r["nez"]); json.dump([round(float(z), 3) for z in Z], open(o.replace(".mp4", ".bouche.json"), "w")); print(n, len(V), "images, bouche", " ".join(f"{int(z * 9)}" for z in Z))
     else: print(n, len(V), "images")
