@@ -22,13 +22,13 @@ D'abord, deux questions sur la leçon précédente. Que veut dire le mot الت�
 
 **Trois parties**
 
-Deuxième partie : qu'est-ce que la foi ? La réponse du livre tient en une ligne. وَأَنَّ الإِيمَانَ قَوْلٌ بِاللِّسَانِ وَإِخْلَاصٌ بِالقَلْبِ وَعَمَلٌ بِالجَوَارِحِ. La foi consiste, dit le livre, en trois choses. « En paroles. » C'est ce que dit la langue. « En dévotion du cœur. » C'est la sincérité. « En actes des membres. » C'est ce que fait le corps. Tu reconnais ces trois mots : la langue, le cœur, les membres. C'était déjà le plan de la leçon un.
+Deuxième partie : qu'est-ce que la foi ? La réponse du livre tient en une ligne. وَأَنَّ الإِيمَانَ قَوْلٌ بِاللِّسَانِ وَإِخْلَاصٌ بِالقَلْبِ وَعَمَلٌ بِالجَوَارِحِ. La foi consiste, dit le livre, en trois choses. « En paroles. » C'est ce que dit la langue. « En dévotion du cœur. » C'est la sincérité : on croit pour de vrai. « En actes des membres. » C'est ce que fait le corps. Tu reconnais ces trois mots : la langue, le cœur, les membres. C'était déjà le plan de la leçon un.
 
 *Source : رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi*
 
 **Elle augmente, elle diminue**
 
-La foi reste-t-elle toujours la même ? Non. يَزِيدُ بِزِيَادَةِ الأَعْمَالِ وَيَنْقُصُ بِنَقْصِهَا. « Elle augmente ou diminue en proportion des œuvres. » Quand on fait le bien, la foi grandit. Quand on le délaisse, elle baisse. Ne t'étonne donc pas de la sentir changer.
+La foi reste-t-elle toujours la même ? Non. يَزِيدُ بِزِيَادَةِ الأَعْمَالِ وَيَنْقُصُ بِنَقْصِهَا. « Elle augmente ou diminue en proportion des œuvres. » Quand on fait le bien, la foi grandit. Quand on le fait moins, elle baisse. Ne t'étonne donc pas de la sentir changer.
 
 *Source : رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi*
 
@@ -43,7 +43,7 @@ Troisième partie : l'intention. Voici une règle que nous retrouverons partout.
 
 **Une parole du Prophète**
 
-La note du livre rappelle ici une parole célèbre du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. « Les actions ne valent que par les intentions qui les motivent. Chacun ne sera rétribué que selon son intention. » Deux personnes font le même geste. L'une le fait pour Dieu, l'autre pour être vue. Leur acte n'a pas la même valeur.
+La note du livre rappelle ici une parole célèbre du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. « Les actions ne valent que par les intentions qui les motivent. Chacun ne sera rétribué que selon son intention. » Être rétribué, c'est recevoir ce que l'on mérite. Deux personnes font le même geste. L'une le fait pour Dieu, l'autre pour être vue. Leur acte n'a pas la même valeur.
 
 *Source : Hadith rapporté par al-Boukhari et Mouslim, cité en note, رِسَالَة, p. 20*
 
@@ -58,13 +58,13 @@ Le mot de cette leçon est نِيَّة. C'est l'intention. Écoute, puis répè
 
 **La faute n'efface pas la foi**
 
-Quatrième partie : quelques points auxquels croit le musulman. Commençons par celui qui rassure beaucoup de monde. وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ. « Le péché ne suffit point à rendre les Musulmans infidèles. » Celui qui commet une faute reste donc musulman. Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.
+Quatrième partie : quelques points auxquels croit le musulman. Commençons par celui qui rassure beaucoup de monde. وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ. « Le péché ne suffit point à rendre les Musulmans infidèles. » Un péché, c'est une faute. Le musulman qui en commet une reste donc musulman. Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.
 
 *Source : رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi*
 
 **La parole ferme**
 
-Le livre cite ensuite un verset de la sourate quatorze. Écoute. [Coran 14:27, récité par Saad Al-Ghamidi] En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. » Quelle est cette parole ferme ? La note du livre répond : لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.
+Le livre cite ensuite un verset de la sourate quatorze. Écoute. [Coran 14:27, récité par Saad Al-Ghamidi] En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. » Affermir, c'est rendre solide. Et quelle est cette parole ferme ? La note du livre répond : لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.
 
 *Source : Coran, sourate 14, verset 27. Trad. M. Hamidullah. Cité dans la رِسَالَة, p. 20-21*
 
@@ -76,7 +76,7 @@ Le croyant sait aussi qu'il n'est jamais seul. وَأَنَّ عَلَى الع�
 
 **Les compagnons du Prophète**
 
-Enfin, le livre parle des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Il cite les quatre meilleurs, dans cet ordre. أَبُو بَكْرٍ. ثُمَّ عُمَرُ. ثُمَّ عُثْمَانُ. ثُمَّ عَلِيٌّ. Ce sont les quatre premiers califes. Le livre ajoute pour eux cette prière : « que Dieu les garde tous. » Des compagnons, dit le livre, on ne parle que « très élogieusement » : en bien, et avec respect. Le premier chapitre est terminé. Tu as maintenant les bases de la foi.
+Enfin, le livre parle des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Il cite les quatre meilleurs, dans cet ordre. أَبُو بَكْرٍ. ثُمَّ عُمَرُ. ثُمَّ عُثْمَانُ. ثُمَّ عَلِيٌّ. Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Le livre ajoute pour eux cette prière : « que Dieu les garde tous. » Des compagnons, dit le livre, on ne parle que « très élogieusement » : en bien, et avec respect. Le premier chapitre est terminé. Tu as maintenant les bases de la foi.
 
 *Source : رِسَالَة, chapitre 1, p. 21. Trad. L. Bercher, revue par M. Zawi*
 
@@ -97,7 +97,7 @@ Quand tu as fini, tu remercies Dieu. Tu dis : الحَمْدُ لِلَّهِ. �
 
 **Quand quelqu'un éternue**
 
-Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ. Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! » À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ. [silence 3.5 s] Encore une fois : يَرْحَمُكَ اللَّهُ. [silence 3.5 s]
+Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ. Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! » C'est-à-dire : que Dieu soit bon avec toi. À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ. [silence 3.5 s] Encore une fois : يَرْحَمُكَ اللَّهُ. [silence 3.5 s]
 
 *Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 

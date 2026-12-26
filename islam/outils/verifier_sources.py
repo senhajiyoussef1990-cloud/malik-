@@ -29,7 +29,7 @@ sans_nom = lambda s: s.replace("allah", "")      # le nom de Dieu est dit en ara
 hami = " ".join(sans_nom(fr(" ".join(v["translation"] for v in Q[int(n) - 1]["verses"]))) for n in sorted(set(re.findall(r"\*\*Coran (\d+):", L["SOURCES"]))))
 vus = set()
 for t in L["T"]:
-    textes = [x for x, _ in t["d"]] + [str(e.get(k, "")) for e in t["e"] for k in "fxs"] + [m[1] for e in t["e"] for m in e.get("m", [])]
+    textes = [x for x, _ in t["d"]] + [str(e.get(k, "")) for e in t["e"] for k in "fxs"] + [str(m[1]) for e in t["e"] for m in e.get("m", [])]
     for x in textes:
         for q in re.findall(r"« (.*?) »", x):
             for m in filter(None, (fr(z) for z in q.split("…"))):

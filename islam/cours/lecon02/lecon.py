@@ -24,7 +24,7 @@ dict(p=2, h="Croire et dire", e=[
  dict(t="cit", q=3, a="الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ", f="« …la croyance, que le cœur doit contenir et la bouche proclamer. »")],
  s="رِسَالَة, chapitre 1, titre et premières lignes, p. 13. "+B, d=[
  ("Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit.", .4),
- ("Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. »", .7),
+ ("Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. » Ce sont donc des choses que l'on dit, et que l'on croit.", .7),
  ("Et voici les premiers mots du chapitre.", .4),
  ("الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ.", .8),
  ("« La croyance, que le cœur doit contenir et la bouche proclamer. »", .7),
@@ -37,16 +37,16 @@ dict(p=2, h="Les six articles de la foi", e=[
  ("Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", .6),
  ("Il lui demande ce qu'est la foi. La réponse tient en six points.", .5),
  ("« La foi consiste à croire en Dieu. »", .4), ("« Ses anges. »", .4), ("« Ses livres. »", .4), ("« Ses messagers. »", .4), ("Au « Jour Dernier. »", .4),
- ("Et « à croire à la prédestination, du mal comme du bien. »", .7),
- ("Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend : la foi en Dieu.", .9)]),
+ ("Et « à croire à la prédestination, du mal comme du bien. » C'est-à-dire que rien n'arrive sans que Dieu l'ait décidé.", .7),
+ ("Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, le plus important : la foi en Dieu.", .9)]),
 
 dict(p=3, h="La première phrase", e=[
  dict(t="cit", q=1, a="أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ", f="« Dieu est une divinité unique », « il n'y en a point d'autre. »")],
  s="رِسَالَة, chapitre 1, p. 13. "+B, d=[
  ("Que faut-il croire en premier ? Écoute la première affirmation du livre.", .5),
  ("أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ.", .8),
- ("« Dieu est une divinité unique. » Et : « il n'y en a point d'autre. »", .7),
- ("Tout le reste du chapitre part de là : un seul Dieu.", .9)]),
+ ("« Dieu est une divinité unique. » Et : « il n'y en a point d'autre. » Une divinité, c'est ce que l'on adore.", .7),
+ ("Retiens bien cela : il y a un seul Dieu. Tout le reste commence ici.", .9)]),
 dict(p=3, h="Rien ne lui est comparable", e=[
  dict(t="cit", q=1, a="وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ<br>وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ", f="« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. »"),
  dict(t="cit", q=4, f="« Rien n'est à Sa semblance. »")],
@@ -54,8 +54,8 @@ dict(p=3, h="Rien ne lui est comparable", e=[
  ("L'auteur précise aussitôt ce que veut dire « unique ».", .4),
  ("وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ.", .8),
  ("« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. »", .8),
- ("Personne n'est comme lui, et personne ne partage sa divinité.", .6),
- ("La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. »", .9)]),
+ ("En mots simples : personne ne lui ressemble. Il n'a pas d'enfant, pas de parents, pas d'épouse. Et personne n'est Dieu avec lui.", .6),
+ ("La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. » C'est-à-dire : rien ne lui ressemble.", .9)]),
 dict(p=3, h="La sourate 112", e=[
  dict(t="cit", q=2, a="قُلۡ هُوَ ٱللَّهُ أَحَدٌ ۝١ ٱللَّهُ ٱلصَّمَدُ ۝٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ۝٤", f="« Dis : Il est Allah, Unique. Allah, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. »", qf=3)],
  s="Coran, sourate 112, versets 1 à 4. Trad. M. Hamidullah. Citée en note, رِسَالَة, p. 13", d=[
@@ -64,7 +64,7 @@ dict(p=3, h="La sourate 112", e=[
  ("Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran.", .9),
  ("@112001-112004", 1.2),
  ("En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. »", 1.0),
- ("Compare avec la phrase du livre : ni enfant, ni père, ni égal. L'auteur suit le Coran.", .9)]),
+ ("Implorer, c'est demander de tout son cœur. Et tu retrouves ici la phrase du livre : pas d'enfant, pas de père, pas d'égal.", .9)]),
 dict(p=3, h="Sans début et sans fin", e=[
  dict(t="cit", q=1, a="لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ", f="« Il n'a point de commencement, ni de fin. »")],
  s="رِسَالَة, chapitre 1, p. 13. "+B, d=[
@@ -84,14 +84,14 @@ dict(p=4, h="Réfléchir à ses signes", e=[
  ("Quatrième partie. Que peut-on savoir de Dieu ? L'auteur donne une règle.", .5),
  ("يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ.", .8),
  ("« Ceux qui réfléchissent tirent un enseignement de ses signes. Ils ne peuvent approfondir son essence. »", .7),
- ("Il y a donc deux choses. Réfléchir aux signes de Dieu : oui.", .4),
- ("Mais percer ce qu'il est en lui-même, l'esprit humain ne le peut pas.", .9)]),
+ ("En mots simples : regarder les signes de Dieu, et réfléchir, oui.", .4),
+ ("Mais comprendre comment Dieu est en lui-même, non. Notre esprit ne le peut pas.", .9)]),
 dict(p=4, h="Il sait tout", e=[
  dict(t="cit", q=1, f="« Aucune feuille ne tombe sans qu'il la connaisse. »")],
  s="رِسَالَة, chapitre 1, p. 14. "+B, d=[
- ("Le livre parle ensuite de la science de Dieu, avec une image très simple.", .4),
+ ("Le livre parle ensuite de ce que Dieu sait, avec une image très simple.", .4),
  ("« Aucune feuille ne tombe sans qu'il la connaisse. »", .8),
- ("Ce sont presque les mots du Coran, dans la sourate six. Et ce qu'il sait ne s'arrête pas aux feuilles des arbres.", .9)]),
+ ("Ce sont presque les mots du Coran, dans la sourate six. Dieu sait tout, même les plus petites choses.", .9)]),
 dict(p=4, h="Il sait ce que chacun porte en lui", e=[
  dict(t="cit", q=0, a="وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ۝١٦", f="« Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. »", qf=1)],
  s="Coran, sourate 50, verset 16. Trad. M. Hamidullah. Cité en note, رِسَالَة, p. 14", d=[
@@ -135,12 +135,12 @@ dict(p=5, h="Apprends-la", e=[
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Dieu a-t-il un égal ou un associé ?", y="Non, ni égal ni associé"),
  dict(t="qu", q=3, r=4, x="Que veut dire le mot وَاحِد ?", y="Un, unique"),
- dict(t="qu", q=5, r=6, x="Peut-on percer l'essence de Dieu ?", y="Non, mais on réfléchit à ses signes")],
+ dict(t="qu", q=5, r=6, x="Peut-on comprendre comment Dieu est en lui-même ?", y="Non, mais on réfléchit à ses signes")],
  s="Réponses : رِسَالَة, chapitre 1, p. 13", d=[
  ("Terminons par trois questions.", .5),
  ("Première question. Dieu a-t-il un égal ou un associé ?", 4.0), ("Non. Ni égal ni associé.", .8),
  ("Deuxième question. Que veut dire le mot وَاحِد ?", 4.0), ("Un, unique.", .8),
- ("Troisième question. Peut-on percer l'essence de Dieu ?", 5.0), ("Non. Mais on réfléchit à ses signes.", .9)]),
+ ("Troisième question. Peut-on comprendre comment Dieu est en lui-même ?", 5.0), ("Non. Mais on réfléchit à ses signes.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=1, x="Répéter لَا إِلَٰهَ إِلَّا اللَّهُ et son sens"),
  dict(t="pt", q=2, x="Réécouter la sourate 112"),

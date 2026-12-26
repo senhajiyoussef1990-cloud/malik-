@@ -25,7 +25,7 @@ dict(p=2, h="L'Heure arrive", e=[
  ("Deuxième partie : l'Heure. C'est ainsi que le livre appelle le Jour Dernier.", .5),
  ("وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا.", .8),
  ("« L'Heure arrivera inéluctablement. »", .6),
- ("Rien ne peut donc l'empêcher. Et le texte arabe précise : il n'y a là aucun doute.", .6),
+ ("En mots simples : ce jour viendra, c'est sûr. Le texte arabe le dit : il n'y a là aucun doute.", .6),
  ("Et quand viendra-t-elle ? Le livre ne donne pas de date.", .9)]),
 dict(p=2, h="Le retour à la vie", e=[
  dict(t="cit", q=1, a="وَأَنَّ اللَّهَ يَبْعَثُ مَنْ يَمُوتُ<br>كَمَا بَدَأَهُمْ يَعُودُونَ", f="« Dieu ressuscitera les morts », « ils redeviendront tels qu'il les avait créés »")],
@@ -41,20 +41,20 @@ dict(p=3, h="La balance", e=[
  ("Troisième partie : le jugement. Le livre dit que nos actions seront pesées.", .5),
  ("وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ.", .8),
  ("« Les balances seront disposées pour peser les actions des hommes. »", .7),
- ("Ce qui compte ce jour-là, ce sont donc nos actes.", .9)]),
+ ("En mots simples : tout ce que l'on a fait sera pesé.", .9)]),
 dict(p=3, h="Le poids d'un atome", e=[
  dict(t="cit", q=0, a="فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ ۝٧ وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ ۝٨", f="« Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. »", qf=1)],
  s="Coran, sourate 99, versets 7 et 8. Trad. M. Hamidullah. Verset 7 cité dans la رِسَالَة, p. 17", d=[
  ("Même un tout petit geste ? Le livre cite ici la sourate quatre-vingt-dix-neuf. Écoute, en suivant le texte à l'écran.", .9),
  ("@099007-099008", 1.2),
  ("En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. »", .8),
- ("Aucun bien n'est perdu, même le plus petit. Et aucun mal n'est oublié.", .9)]),
+ ("Un atome, c'est une chose minuscule. Aucun bien n'est perdu, même tout petit. Et aucun mal n'est oublié.", .9)]),
 dict(p=3, h="Le livre de chacun", e=[
  dict(t="cit", q=1, a="وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ", f="« les hommes recevront les feuillets où sont inscrites leurs actions »")],
  s=C1 % 19, d=[
  ("Chacun recevra aussi le compte de sa vie, par écrit.", .4),
  ("وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ.", .8),
- ("« Les hommes recevront les feuillets où sont inscrites leurs actions. »", .9)]),
+ ("« Les hommes recevront les feuillets où sont inscrites leurs actions. » Un feuillet, c'est une page.", .9)]),
 dict(p=3, h="Dans la main droite", e=[
  dict(t="cit", q=0, a="فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ ۝٧ فَسَوۡفَ يُحَاسَبُ حِسَابٗا يَسِيرٗا ۝٨ وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورٗا ۝٩", f="« Celui qui recevra son livre en sa main droite sera soumis à un jugement facile, et retournera réjoui auprès de sa famille. »", qf=1)],
  s="Coran, sourate 84, versets 7 à 9. Cités en note, رِسَالَة, p. 19", d=[
@@ -81,7 +81,7 @@ dict(p=4, h="Le pont", e=[
  s=C1 % 19, d=[
  ("Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط.", .5),
  ("وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ.", .8),
- ("« Son franchissement par les hommes est fonction de leurs œuvres. » Là encore, ce sont les actes qui comptent.", .9)]),
+ ("« Son franchissement par les hommes est fonction de leurs œuvres. » En mots simples : chacun passera selon ce qu'il a fait.", .9)]),
 
 dict(p=5, h="Dieu pardonne", e=[
  dict(t="cit", q=1, a="وَصَفَحَ لَهُمْ بِالتَّوْبَةِ<br>عَنْ كَبَائِرِ السَّيِّئَاتِ", f="« multiplier pour ses serviteurs Croyants le mérite de leurs bonnes actions », « être indulgent pour leurs fautes graves s'ils s'en repentent »")],
@@ -94,7 +94,7 @@ dict(p=5, h="Dieu pardonne", e=[
 dict(p=5, h="Le mot à retenir", e=[
  dict(t="mot", q=0, a="التَّوْبَة", f="le repentir"), dict(t="rep", q=1)],
  s="Mot tiré des passages lus, رِسَالَة, chapitres 1 et 41", d=[
- ("Le mot de cette leçon est التَّوْبَة. C'est le repentir.", .8),
+ ("Le mot de cette leçon est التَّوْبَة. C'est le repentir : regretter sa faute, et revenir vers Dieu.", .8),
  ("Écoute, puis répète : التَّوْبَة.", 3.0), ("Encore une fois : التَّوْبَة.", 3.0)]),
 dict(p=5, h="Comment se repentir ?", e=[
  dict(t="pt", q=1, x="« réparer ses torts »"),
@@ -103,19 +103,19 @@ dict(p=5, h="Comment se repentir ?", e=[
  s="رِسَالَة, chapitre 41, p. 126-127. " + B, d=[
  ("Comment fait-on ? L'auteur l'explique vers la fin du livre, en trois points.", .5),
  ("Un : « réparer ses torts. » Si tu as pris quelque chose, tu le rends.", .6),
- ("Deux : « éviter les choses prohibées. » On arrête de mal faire.", .6),
+ ("Deux : « éviter les choses prohibées. » On arrête de faire ce qui est interdit.", .6),
  ("Trois : « avoir le ferme propos de ne plus pécher. » On décide vraiment de ne pas recommencer.", .9)]),
 dict(p=5, h="Ne jamais désespérer", e=[
  dict(t="cit", q=1, a="", f="« Qu'il ne désespère point de la miséricorde de Dieu. »")],
  s="رِسَالَة, chapitre 41, p. 127. " + B, d=[
  ("Et l'auteur donne au croyant ce conseil.", .4),
  ("« Qu'il ne désespère point de la miséricorde de Dieu. »", .7),
- ("Quoi que tu aies fait, tu peux donc toujours revenir vers lui.", .9)]),
+ ("La miséricorde, c'est la grande bonté de Dieu. Quoi que tu aies fait, tu peux donc toujours revenir vers lui.", .9)]),
 dict(p=5, h="Demander pardon", e=[
  dict(t="mot", q=1, a="أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ", f="« Je sollicite ton pardon et t'adresse ma repentance »"), dict(t="rep", q=2)],
  s="رِسَالَة, chapitre 43, p. 132. " + B + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
  ("Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.", .5),
- ("أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. »", .8),
+ ("أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. » C'est-à-dire : je te demande pardon, et je reviens vers toi.", .8),
  ("À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5),
  ("Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5)]),
 dict(p=5, h="Vérifions", e=[

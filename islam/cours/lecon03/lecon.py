@@ -9,15 +9,15 @@ dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>
  ("Te voilà déjà à la troisième leçon. Bravo pour tes efforts !", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 3", x="La parole de Dieu<br>et ses envoyés", s="Lecture guidée de la رِسَالَة, suite du chapitre 1")], d=[
  ("Nous continuons le premier chapitre de notre livre, celui de la foi.", .5),
- ("À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.", .9)]),
+ ("À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.", .9)]),
 
 dict(p=1, h="Rappel de la leçon 2", e=[
  dict(t="qu", q=1, r=2, x="Que veut dire لَا إِلَٰهَ إِلَّا اللَّهُ ?", y="Il n'y a d'autre divinité que Dieu"),
- dict(t="qu", q=3, r=4, x="Combien d'articles la foi compte-t-elle ?", y="Six")],
+ dict(t="qu", q=3, r=4, x="À combien de choses faut-il croire ?", y="Six")],
  s="رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13", d=[
  ("D'abord, deux questions sur la leçon précédente.", .5),
  ("Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ?", 4.0), ("Il n'y a d'autre divinité que Dieu.", .8),
- ("Et combien d'articles la foi compte-t-elle ?", 4.0),
+ ("Et à combien de choses faut-il croire ?", 4.0),
  ("Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.", .9)]),
 
 dict(p=2, h="Dieu parle", e=[
@@ -26,7 +26,7 @@ dict(p=2, h="Dieu parle", e=[
  ("Deuxième partie : la parole de Dieu. Le livre commence par un exemple.", .5),
  ("كَلَّمَ مُوسَى بِكَلَامِهِ.", .8),
  ("« Il a parlé à Moïse avec Sa Parole. »", .7),
- ("Moïse, que la paix soit sur lui, est un prophète. Dieu lui a parlé. La parole est donc un attribut de Dieu.", .9)]),
+ ("Moïse, que la paix soit sur lui, est un prophète, c'est-à-dire un homme envoyé par Dieu. Et Dieu lui a parlé.", .9)]),
 dict(p=2, h="Le Coran", e=[
  dict(t="cit", q=1, a="وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ", f="« Le Coran est la parole de Dieu, non point créée. »")],
  s=C1 % 15, d=[
@@ -40,9 +40,9 @@ dict(p=2, h="À quoi sert ce Livre ?", e=[
  s=C1 % 17, d=[
  ("Un peu plus loin, l'auteur explique à quoi sert ce Livre.", .4),
  ("وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ.", .8),
- ("« Dieu a révélé à son Prophète son Livre plein de sagesse. »", .5),
+ ("« Dieu a révélé à son Prophète son Livre plein de sagesse. » Révéler, c'est faire connaître.", .5),
  ("« Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »", .7),
- ("Le Coran explique, et il guide.", .9)]),
+ ("En mots simples : le Coran explique la religion, et il montre le bon chemin.", .9)]),
 
 dict(p=3, h="Pourquoi des envoyés ?", e=[
  dict(t="cit", q=1, a="البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ", f="« …qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »")],
@@ -72,8 +72,8 @@ dict(p=4, h="Le dernier des prophètes", e=[
  ("Quatrième partie. Qui est le dernier de ces envoyés ?", .5),
  ("ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ.", .8),
  ("Dieu « a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. »", .6),
- ("Quand on cite son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", .6),
- ("Elle demande à Dieu de répandre sur lui ses bénédictions et de lui accorder le salut.", .9)]),
+ ("Il est donc le dernier prophète. Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", .6),
+ ("Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.", .9)]),
 dict(p=4, h="Ce que dit le Coran", e=[
  dict(t="cit", q=0, a="مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا ۝٤٠", f="« Muhammad n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » « Allah est Omniscient. »", qf=1)],
  s="Coran, sourate 33, verset 40. Traduction citée en note, رِسَالَة, p. 17 ; fin : M. Hamidullah", d=[
@@ -90,7 +90,7 @@ dict(p=4, h="Sa mission", e=[
  s=C1 % 17, d=[
  ("Quelle est sa mission ? Le livre reprend ici les mots du Coran.", .4),
  ("Dieu l'a envoyé « pour annoncer la bonne nouvelle. »", .5),
- ("« Pour avertir. »", .5),
+ ("« Pour avertir. » Avertir, c'est prévenir.", .5),
  ("« Pour appeler à la religion de Dieu. »", .5),
  ("Et il le compare à « un lumineux flambeau » : une lumière qui montre le chemin.", .9)]),
 
@@ -99,7 +99,7 @@ dict(p=5, h="Le Messager de Dieu", e=[
  dict(t="lig", q=2, a="رَسُولُ اللَّهِ", f="Le Messager de Dieu", s="Il transmet le message de Dieu")],
  s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
  ("Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète.", .5),
- ("أَشْهَدُ. Je témoigne. Ce mot revient dans les deux moitiés.", .6),
+ ("أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois.", .6),
  ("رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول.", .6),
  ("Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est le Messager de Dieu. »", .9)]),
 dict(p=5, h="La première moitié", e=[

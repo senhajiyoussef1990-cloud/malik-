@@ -22,13 +22,13 @@ D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut di
 
 **Croire et dire**
 
-Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit. Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. » Et voici les premiers mots du chapitre. الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ. « La croyance, que le cœur doit contenir et la bouche proclamer. » Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.
+Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit. Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. » Ce sont donc des choses que l'on dit, et que l'on croit. Et voici les premiers mots du chapitre. الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ. « La croyance, que le cœur doit contenir et la bouche proclamer. » Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.
 
 *Source : رِسَالَة, chapitre 1, titre et premières lignes, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
 **Les six articles de la foi**
 
-Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Il lui demande ce qu'est la foi. La réponse tient en six points. « La foi consiste à croire en Dieu. » « Ses anges. » « Ses livres. » « Ses messagers. » Au « Jour Dernier. » Et « à croire à la prédestination, du mal comme du bien. » Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend : la foi en Dieu.
+Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Il lui demande ce qu'est la foi. La réponse tient en six points. « La foi consiste à croire en Dieu. » « Ses anges. » « Ses livres. » « Ses messagers. » Au « Jour Dernier. » Et « à croire à la prédestination, du mal comme du bien. » C'est-à-dire que rien n'arrive sans que Dieu l'ait décidé. Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, le plus important : la foi en Dieu.
 
 *Source : Hadith cité en note, رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
@@ -37,19 +37,19 @@ Mais que contient cette foi ? Une note du livre rappelle une célèbre conversat
 
 **La première phrase**
 
-Que faut-il croire en premier ? Écoute la première affirmation du livre. أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ. « Dieu est une divinité unique. » Et : « il n'y en a point d'autre. » Tout le reste du chapitre part de là : un seul Dieu.
+Que faut-il croire en premier ? Écoute la première affirmation du livre. أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ. « Dieu est une divinité unique. » Et : « il n'y en a point d'autre. » Une divinité, c'est ce que l'on adore. Retiens bien cela : il y a un seul Dieu. Tout le reste commence ici.
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
 **Rien ne lui est comparable**
 
-L'auteur précise aussitôt ce que veut dire « unique ». وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ. « Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. » Personne n'est comme lui, et personne ne partage sa divinité. La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. »
+L'auteur précise aussitôt ce que veut dire « unique ». وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ. « Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. » En mots simples : personne ne lui ressemble. Il n'a pas d'enfant, pas de parents, pas d'épouse. Et personne n'est Dieu avec lui. La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. » C'est-à-dire : rien ne lui ressemble.
 
 *Source : رِسَالَة, chapitre 1, p. 13. Coran 42:11, cité en note. Trad. L. Bercher, revue par M. Zawi*
 
 **La sourate 112**
 
-D'où viennent ces paroles ? Du Coran. Une note du livre renvoie ici à la sourate cent douze. Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran. [Coran 112:1-4, récité par Saad Al-Ghamidi] En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. » Compare avec la phrase du livre : ni enfant, ni père, ni égal. L'auteur suit le Coran.
+D'où viennent ces paroles ? Du Coran. Une note du livre renvoie ici à la sourate cent douze. Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran. [Coran 112:1-4, récité par Saad Al-Ghamidi] En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. » Implorer, c'est demander de tout son cœur. Et tu retrouves ici la phrase du livre : pas d'enfant, pas de père, pas d'égal.
 
 *Source : Coran, sourate 112, versets 1 à 4. Trad. M. Hamidullah. Citée en note, رِسَالَة, p. 13*
 
@@ -70,13 +70,13 @@ Le mot de cette leçon est وَاحِد. Il veut dire : un, unique. Écoute, pui
 
 **Réfléchir à ses signes**
 
-Quatrième partie. Que peut-on savoir de Dieu ? L'auteur donne une règle. يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ. « Ceux qui réfléchissent tirent un enseignement de ses signes. Ils ne peuvent approfondir son essence. » Il y a donc deux choses. Réfléchir aux signes de Dieu : oui. Mais percer ce qu'il est en lui-même, l'esprit humain ne le peut pas.
+Quatrième partie. Que peut-on savoir de Dieu ? L'auteur donne une règle. يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ. « Ceux qui réfléchissent tirent un enseignement de ses signes. Ils ne peuvent approfondir son essence. » En mots simples : regarder les signes de Dieu, et réfléchir, oui. Mais comprendre comment Dieu est en lui-même, non. Notre esprit ne le peut pas.
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
 **Il sait tout**
 
-Le livre parle ensuite de la science de Dieu, avec une image très simple. « Aucune feuille ne tombe sans qu'il la connaisse. » Ce sont presque les mots du Coran, dans la sourate six. Et ce qu'il sait ne s'arrête pas aux feuilles des arbres.
+Le livre parle ensuite de ce que Dieu sait, avec une image très simple. « Aucune feuille ne tombe sans qu'il la connaisse. » Ce sont presque les mots du Coran, dans la sourate six. Dieu sait tout, même les plus petites choses.
 
 *Source : رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi*
 
@@ -115,7 +115,7 @@ Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écou
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Dieu a-t-il un égal ou un associé ? [silence 4 s] Non. Ni égal ni associé. Deuxième question. Que veut dire le mot وَاحِد ? [silence 4 s] Un, unique. Troisième question. Peut-on percer l'essence de Dieu ? [silence 5 s] Non. Mais on réfléchit à ses signes.
+Terminons par trois questions. Première question. Dieu a-t-il un égal ou un associé ? [silence 4 s] Non. Ni égal ni associé. Deuxième question. Que veut dire le mot وَاحِد ? [silence 4 s] Un, unique. Troisième question. Peut-on comprendre comment Dieu est en lui-même ? [silence 5 s] Non. Mais on réfléchit à ses signes.
 
 *Source : Réponses : رِسَالَة, chapitre 1, p. 13*
 

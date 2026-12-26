@@ -22,7 +22,7 @@ D'abord, deux questions sur la leçon précédente. Que veut dire le mot رَس�
 
 **L'Heure arrive**
 
-Deuxième partie : l'Heure. C'est ainsi que le livre appelle le Jour Dernier. وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا. « L'Heure arrivera inéluctablement. » Rien ne peut donc l'empêcher. Et le texte arabe précise : il n'y a là aucun doute. Et quand viendra-t-elle ? Le livre ne donne pas de date.
+Deuxième partie : l'Heure. C'est ainsi que le livre appelle le Jour Dernier. وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا. « L'Heure arrivera inéluctablement. » En mots simples : ce jour viendra, c'est sûr. Le texte arabe le dit : il n'y a là aucun doute. Et quand viendra-t-elle ? Le livre ne donne pas de date.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -37,19 +37,19 @@ Que se passera-t-il ce jour-là ? وَأَنَّ اللَّهَ يَبْعَثُ
 
 **La balance**
 
-Troisième partie : le jugement. Le livre dit que nos actions seront pesées. وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ. « Les balances seront disposées pour peser les actions des hommes. » Ce qui compte ce jour-là, ce sont donc nos actes.
+Troisième partie : le jugement. Le livre dit que nos actions seront pesées. وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ. « Les balances seront disposées pour peser les actions des hommes. » En mots simples : tout ce que l'on a fait sera pesé.
 
 *Source : رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi*
 
 **Le poids d'un atome**
 
-Même un tout petit geste ? Le livre cite ici la sourate quatre-vingt-dix-neuf. Écoute, en suivant le texte à l'écran. [Coran 99:7-8, récité par Saad Al-Ghamidi] En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. » Aucun bien n'est perdu, même le plus petit. Et aucun mal n'est oublié.
+Même un tout petit geste ? Le livre cite ici la sourate quatre-vingt-dix-neuf. Écoute, en suivant le texte à l'écran. [Coran 99:7-8, récité par Saad Al-Ghamidi] En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. » Un atome, c'est une chose minuscule. Aucun bien n'est perdu, même tout petit. Et aucun mal n'est oublié.
 
 *Source : Coran, sourate 99, versets 7 et 8. Trad. M. Hamidullah. Verset 7 cité dans la رِسَالَة, p. 17*
 
 **Le livre de chacun**
 
-Chacun recevra aussi le compte de sa vie, par écrit. وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ. « Les hommes recevront les feuillets où sont inscrites leurs actions. »
+Chacun recevra aussi le compte de sa vie, par écrit. وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ. « Les hommes recevront les feuillets où sont inscrites leurs actions. » Un feuillet, c'est une page.
 
 *Source : رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi*
 
@@ -76,7 +76,7 @@ Puis le livre parle de l'Enfer. وَخَلَقَ النَّارَ فَأَعَد
 
 **Le pont**
 
-Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط. وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ. « Son franchissement par les hommes est fonction de leurs œuvres. » Là encore, ce sont les actes qui comptent.
+Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط. وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ. « Son franchissement par les hommes est fonction de leurs œuvres. » En mots simples : chacun passera selon ce qu'il a fait.
 
 *Source : رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi*
 
@@ -91,25 +91,25 @@ Cinquième partie : la pratique. Et si l'on a mal agi ? Le livre répond aussit�
 
 **Le mot à retenir**
 
-Le mot de cette leçon est التَّوْبَة. C'est le repentir. Écoute, puis répète : التَّوْبَة. [silence 3 s] Encore une fois : التَّوْبَة. [silence 3 s]
+Le mot de cette leçon est التَّوْبَة. C'est le repentir : regretter sa faute, et revenir vers Dieu. Écoute, puis répète : التَّوْبَة. [silence 3 s] Encore une fois : التَّوْبَة. [silence 3 s]
 
 *Source : Mot tiré des passages lus, رِسَالَة, chapitres 1 et 41*
 
 **Comment se repentir ?**
 
-Comment fait-on ? L'auteur l'explique vers la fin du livre, en trois points. Un : « réparer ses torts. » Si tu as pris quelque chose, tu le rends. Deux : « éviter les choses prohibées. » On arrête de mal faire. Trois : « avoir le ferme propos de ne plus pécher. » On décide vraiment de ne pas recommencer.
+Comment fait-on ? L'auteur l'explique vers la fin du livre, en trois points. Un : « réparer ses torts. » Si tu as pris quelque chose, tu le rends. Deux : « éviter les choses prohibées. » On arrête de faire ce qui est interdit. Trois : « avoir le ferme propos de ne plus pécher. » On décide vraiment de ne pas recommencer.
 
 *Source : رِسَالَة, chapitre 41, p. 126-127. Trad. L. Bercher, revue par M. Zawi*
 
 **Ne jamais désespérer**
 
-Et l'auteur donne au croyant ce conseil. « Qu'il ne désespère point de la miséricorde de Dieu. » Quoi que tu aies fait, tu peux donc toujours revenir vers lui.
+Et l'auteur donne au croyant ce conseil. « Qu'il ne désespère point de la miséricorde de Dieu. » La miséricorde, c'est la grande bonté de Dieu. Quoi que tu aies fait, tu peux donc toujours revenir vers lui.
 
 *Source : رِسَالَة, chapitre 41, p. 127. Trad. L. Bercher, revue par M. Zawi*
 
 **Demander pardon**
 
-Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. » À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
+Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. » C'est-à-dire : je te demande pardon, et je reviens vers toi. À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
 
 *Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 

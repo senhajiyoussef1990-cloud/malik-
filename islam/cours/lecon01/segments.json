@@ -32,13 +32,13 @@
  {
   "id": "t01p3",
   "scene": 1,
-  "texte": "Ici, on apprend l'islam depuis le début, pas à pas. L'islam sunnite, selon l'école malikite.",
+  "texte": "Ici, on apprend l'islam depuis le début, pas à pas. Tu n'as besoin de rien savoir avant. Nous suivons l'islam sunnite, selon l'école malikite.",
   "silence": 0.5
  },
  {
   "id": "t01p4",
   "scene": 1,
-  "texte": "À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique.",
+  "texte": "À chaque leçon, on lit un petit passage d'un vrai livre. Je te l'explique avec des mots simples, puis on s'entraîne.",
   "silence": 0.8
  },
  {
@@ -56,19 +56,19 @@
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize.",
+  "texte": "Il est mort il y a plus de mille ans, en l'an neuf cent quatre-vingt-seize.",
   "silence": 0.5
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique.",
+  "texte": "Il vivait à القَيْرَوَان, une ville de Tunisie, très connue à cette époque.",
   "silence": 0.6
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Il suivait l'école de مَالِكُ بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.",
+  "texte": "Il suivait l'enseignement d'un grand savant de المَدِينَة : مَالِكُ بْنُ أَنَس. C'est de son nom que vient le mot malikite.",
   "silence": 0.9
  },
  {
@@ -80,7 +80,7 @@
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée.",
+  "texte": "Un enseignant de Tunis le lui a demandé. Cet homme avait pour élèves des enfants et des adultes. Il voulait un livre qu'ils puissent comprendre.",
   "silence": 0.6
  },
  {
@@ -98,19 +98,19 @@
  {
   "id": "t04p4",
   "scene": 4,
-  "texte": "C'est donc un livre pour commencer, quel que soit ton âge.",
+  "texte": "En mots simples : ce livre est fait pour ceux qui commencent, petits et grands.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Deuxième partie : la place du savoir. Commençons par le Coran.",
+  "texte": "Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu.",
   "silence": 0.5
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.",
+  "texte": "Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.",
   "silence": 0.9
  },
  {
@@ -122,7 +122,7 @@
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Notre livre commence d'ailleurs par cette même idée. Dès la première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.",
+  "texte": "Retiens ceci : c'est اللَّه qui a appris à l'homme ce qu'il ne savait pas. Notre livre commence par cette même idée.",
   "silence": 0.9
  },
  {
@@ -140,7 +140,7 @@
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "C'est-à-dire : « S'adonner à la science est la plus méritoire des œuvres. »",
+  "texte": "« S'adonner à la science est la plus méritoire des œuvres. » En mots simples : apprendre, c'est la meilleure des actions.",
   "silence": 0.8
  },
  {
@@ -158,13 +158,13 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "De quelle science parle-t-il ? Il le précise juste avant.",
+  "texte": "Apprendre quoi ? Il le dit juste avant.",
   "silence": 0.4
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. »",
+  "texte": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. » Le plus beau savoir, c'est donc celui qui nous rapproche de Dieu.",
   "silence": 0.8
  },
  {
@@ -182,7 +182,7 @@
  {
   "id": "t07p4",
   "scene": 7,
-  "texte": "Comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons.",
+  "texte": "D'abord, on comprend. Ensuite, on le fait. C'est ce que nous ferons ici.",
   "silence": 0.9
  },
  {
@@ -206,7 +206,7 @@
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Autrement dit, tout le monde n'a pas à devenir savant. Mais il y a une exception.",
+  "texte": "En mots simples : tout le monde n'est pas obligé de devenir savant. Mais attention, il y a une exception.",
   "silence": 0.4
  },
  {
@@ -218,7 +218,7 @@
  {
   "id": "t08p5",
   "scene": 8,
-  "texte": "Ce sont ces connaissances indispensables que nous allons apprendre.",
+  "texte": "Il y a donc des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre.",
   "silence": 0.9
  },
  {
@@ -248,31 +248,31 @@
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "On lui a demandé un résumé des obligations de la religion. Elles sont de trois sortes.",
+  "texte": "On lui a demandé un résumé de ce que la religion demande. Il y a trois sortes de choses.",
   "silence": 0.5
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Un : « ce que les langues doivent prononcer. »",
+  "texte": "Un : « ce que les langues doivent prononcer. » C'est ce que l'on dit.",
   "silence": 0.5
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "Deux : « ce que les cœurs doivent croire. »",
+  "texte": "Deux : « ce que les cœurs doivent croire. » C'est la foi.",
   "silence": 0.5
  },
  {
   "id": "t10p4",
   "scene": 10,
-  "texte": "Trois : « ce que les membres doivent faire. »",
+  "texte": "Trois : « ce que les membres doivent faire. » Les membres, ce sont les bras et les jambes.",
   "silence": 0.7
  },
  {
   "id": "t10p5",
   "scene": 10,
-  "texte": "La langue, le cœur, les membres. Dans ce cours, chaque leçon touchera l'un de ces trois domaines.",
+  "texte": "Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre.",
   "silence": 0.9
  },
  {
@@ -302,7 +302,7 @@
  {
   "id": "t11p4",
   "scene": 11,
-  "texte": "Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »",
+  "texte": "Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. » Ce qui est gravé dans la pierre ne s'efface pas.",
   "silence": 1.0
  },
  {
@@ -320,7 +320,7 @@
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Ensuite, la purification : l'ablution, le lavage, l'eau.",
+  "texte": "Ensuite, la purification : comment se laver avant de prier.",
   "silence": 0.4
  },
  {
@@ -332,13 +332,13 @@
  {
   "id": "t12p4",
   "scene": 12,
-  "texte": "Puis le jeûne, l'aumône obligatoire et le pèlerinage.",
+  "texte": "Puis le jeûne, l'aumône obligatoire, c'est-à-dire ce que l'on donne aux pauvres, et le pèlerinage.",
   "silence": 0.4
  },
  {
   "id": "t12p5",
   "scene": 12,
-  "texte": "Et plus loin, la vie de tous les jours : les bienséances, la nourriture et le salut.",
+  "texte": "Et plus loin, la vie de tous les jours : la politesse, la nourriture et le salut.",
   "silence": 0.6
  },
  {
@@ -422,7 +422,7 @@
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. »",
+  "texte": "« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. » La miséricorde de Dieu, c'est sa grande bonté.",
   "silence": 0.7
  },
  {
@@ -440,7 +440,7 @@
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "Celui qui est sur une monture salue celui qui marche.",
+  "texte": "Celui qui est sur une monture, un cheval par exemple, salue celui qui marche.",
   "silence": 0.5
  },
  {
@@ -476,7 +476,7 @@
  {
   "id": "t18p3",
   "scene": 18,
-  "texte": "Deuxième question. Quels sont les trois domaines à apprendre ?",
+  "texte": "Deuxième question. Quelles sont les trois parties de ce que l'on apprend ?",
   "silence": 5.0
  },
  {

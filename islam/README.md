@@ -30,7 +30,9 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 3. La pratique : on écoute, puis on répète pendant un silence.
 4. Trois questions de révision, puis le travail pour la prochaine fois.
 
-**Ton :** posé, précis, bienveillant. **Style :** fond vert sombre, texte clair, traits dorés. Ni musique, ni bruitages, ni personnage dessiné.
+**Ton :** posé, précis, bienveillant. **Style :** fond vert sombre, texte clair, traits dorés. Ni musique, ni bruitages. Les gestes sont montrés par des dessins animés sobres, sans visage (`cours/dessins.js`).
+
+**Langue :** compréhensible par n'importe qui, même un enfant qui découvre tout. Phrases courtes. Chaque citation du livre reste mot pour mot, puis elle est expliquée « en mots simples ». L'explication ne dit rien que le livre ne dise.
 
 ## Fabriquer une leçon
 
@@ -46,7 +48,7 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 ## Les mots arabes
 
 1. Tout mot arabe est **écrit en arabe avec ses voyelles dans le texte donné à la voix** : اللَّه, مُحَمَّد, صَلَاة. Jamais « Allah » ou « salat ». Le script de contrôle refuse les mots phonétiques les plus courants.
-2. À l'écran : le mot en arabe et son sens en français, sans phonétique.
+2. À l'écran : le mot en arabe, sa phonétique et son sens en français. À l'oreille : l'arabe est dit lentement, jusqu'à la dernière syllabe (`outils/arabe.py`, sons dans `cours/arabe/`).
 3. Le symbole ﷺ se remplace, dans le texte de la voix, par la formule entière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم.
 4. La voix choisie doit bien parler français **et** arabe. Test à faire avant toute production : اللَّه, مُحَمَّد, الحَمْدُ لِلَّه, الصِّرَاط, العَصْر, الظُّهْر, الوُضُوء, غُسْل, قَلْب. Une personne arabophone valide à l'oreille.
 5. Un mot raté se corrige en l'enregistrant seul, puis en le plaçant au montage.
@@ -63,3 +65,8 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 - Pas d'avis religieux personnel en commentaire : les cas particuliers (divorce, héritage, santé, argent) sont renvoyés vers un savant, et vers un médecin pour la santé.
 - Pas d'image du Prophète ﷺ, des autres prophètes ni des anges : lieux, calligraphies, cartes, objets.
 - Pas de politique, pas de moquerie envers une autre religion.
+
+## Crédits à recopier sous chaque vidéo
+
+- Salut du début et de la fin : voix humaine, extrait de youtube.com/watch?v=FsNclDLvupu, licence CC BY (extrait coupé et mis au même volume).
+- Dessins des ablutions (leçon 6) : animation et composition originales. Formes de base : [Healthicons](https://healthicons.org) (MIT), [Font Awesome Free](https://fontawesome.com) (CC BY 4.0), [Game-icons.net](https://game-icons.net) (CC BY 3.0), recoloriées et animées.

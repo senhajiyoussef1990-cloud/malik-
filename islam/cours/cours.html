@@ -30,7 +30,11 @@
 .suite{border:2px solid #d3b67680;padding:26px 40px;font:52px/1.3 G,A}.suite .o{font:600 32px H}
 .serre{gap:16px!important}.serre .lig{padding-bottom:10px}.serre .lig .ar{font-size:54px;line-height:1.6}.serre .lig .ph{font-size:32px;margin-top:10px}
 .mot.xl .ar{font-size:78px;line-height:1.55}.mot.xl .ph{font-size:42px}.mot.xl .fr{font-size:44px;line-height:1.25}.nc{white-space:nowrap}
-</style><div id="c"><div id="g"></div><div id="z"></div><div id="s"></div><div id="cap"></div></div><script>
+#e.avec{padding-left:500px;gap:34px}#ds{position:absolute;left:100px;top:190px;width:430px;text-align:center;border-right:1.5px solid #d3b67640;padding-right:30px;height:650px}#ds>svg{height:492px;width:400px;display:block;margin:0 auto}
+.dn{font:44px/1.2 G;color:#d3b676;margin-top:10px}.df{height:52px;margin-top:8px}.df svg{height:50px;margin:0 6px}
+.geste .ar{font-size:62px;line-height:1.6;text-align:right}.geste .ph{text-align:right;font-size:38px;margin:4px 0 16px;text-wrap:balance}.geste .fr{border-left:5px solid #d3b676;padding-left:28px;font:48px/1.25 G,A}.avec .pt{font-size:42px}.avec .pt:before{margin-top:18px}
+.gril{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 30px;text-align:center}.gril svg{height:255px;width:220px}.gril .dn{font-size:36px;margin:0}
+</style><div id="c"><div id="g"></div><div id="z"></div><div id="s"></div><div id="cap"></div></div><script src="dessins.js"></script><script>
 const $=i=>document.getElementById(i),cl=x=>Math.min(1,Math.max(0,x)),E=(t,a,d=.8)=>{let x=cl((t-a)/d);return x*x*(3-2*x)}
 const ARX=/[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]/g,PH=s=>TB.phon[s.replace(/<br>/g,' ').replace(/[\s،]+/g,' ').trim()]?.replace(/[^\s]+-[^\s]+/g,'<span class="nc">$&</span>')||''
 const ar=s=>`<div class="ar">${s}</div>`,ph=s=>`<div class="ph">${PH(s)}</div>`
@@ -40,10 +44,10 @@ const F={titre:e=>`<div class="titre"><div class="o">${e.n}</div><h2>${e.x}</h2>
 pt:e=>`<div class="pt"><span>${inl(e.x)}</span></div>`,lig:e=>`<div class="lig"><div><div class="t">${e.f}</div><div class="d">${inl(e.s,1)}</div></div><div>${ar(e.a)+ph(e.a)}</div></div>`,
 mot:e=>`<div class="mot ${e.a.length>24?'l':''}${e.a.length>90?' xl':''}">${ar(e.a)+ph(e.a)}<div class="fr">${e.f}</div></div>`,rep:e=>`<div class="rep"></div>`,
 tri:e=>`<div class="tri">${e.m.map(m=>`<div>${ar(m[0])+ph(m[0])}<div class="fr">${m[1]}</div></div>`).join('')}</div>`,
-qu:e=>`<div class="qu"><div>${e.x}</div><div class="r">${inl(e.y)}</div></div>`,suite:e=>`<div class="suite"><div class="o">${e.n}</div>${e.x}</div>`}
+qu:e=>`<div class="qu"><div>${e.x}</div><div class="r">${inl(e.y)}</div></div>`,geste:e=>`<div class="geste">${ar(e.a)+ph(e.a)}<div class="fr">${e.f}</div></div>`,gril:e=>`<div class="gril">${e.m.map(m=>`<div>${dessin(m[0],9,1)}</div>`).join('')}</div>`,suite:e=>`<div class="suite"><div class="o">${e.n}</div>${e.x}</div>`}
 let D,TB,cur=-1,sig='';const S=(i,j)=>D.segs[`t${String(i).padStart(2,'0')}p${j}`]
 function vers(n,k){n.style.opacity=k;n.querySelectorAll('.ar').forEach(a=>{let m=k>=1?'':`linear-gradient(to left,#000 ${k*130-30}%,transparent ${k*130}%)`;a.style.webkitMaskImage=m})}
-function poser(i){cur=i;let b=TB.tableaux[i];$('z').innerHTML=(b.h?`<h1>${b.h}</h1><div class="f"></div>`:'')+`<div id="e"${b.e.filter(e=>e.t=='lig').length>3?' class="serre"':''}>${b.e.map(e=>F[e.t](e)).join('')}</div>`
+function poser(i){cur=i;let b=TB.tableaux[i];$('z').innerHTML=(b.h?`<h1>${b.h}</h1><div class="f"></div>`:'')+`${b.g?'<div id="ds"></div>':''}<div id="e" class="${b.g?'avec':b.e.filter(e=>e.t=='lig').length>3?'serre':''}">${b.e.map(e=>F[e.t](e)).join('')}</div>`
  $('g').innerHTML=`<div class="n">LEÇON ${TB.numero}</div><div class="t">${TB.titre}</div>`+TB.plan.map((x,k)=>`<div class="p" style="opacity:${b.p==k+1||!b.p?1:k+1<b.p?.6:.32}${b.p==k+1?';color:#f7e9c4':''}"><b>${k+1}</b><span>${x}</span></div>`).join('')
  let K=[...$('e').children].map(n=>n.getBoundingClientRect()),haut=b.h?$('z').querySelector('.f').getBoundingClientRect().bottom:0;if(K[0].top<haut||K.at(-1).bottom>862)DEB.push(`${i} hauteur ${Math.round(K[0].top-haut)} ${Math.round(862-K.at(-1).bottom)}`);$('e').querySelectorAll('.ar').forEach(a=>{if(a.scrollWidth>a.clientWidth+2)DEB.push(i+' arabe large')})}
 let DEB=[]
@@ -51,12 +55,12 @@ function init(d,tb){D=d;TB=tb;TB.phon=Object.fromEntries(Object.entries(TB.phon|
 function verifier(){for(let i=0;i<TB.tableaux.length;i++)poser(i);cur=-1;return DEB}
 // rend l'image au temps t ; renvoie false si rien n'a changé depuis l'image précédente
 function render(t){let k=D.scenes.findLastIndex(s=>t>=s.t);if(k<0)k=0;let i=D.scenes[k].n,b=TB.tableaux[i],T0=D.scenes[k].t,fin=D.scenes[k+1]?.t??D.fin+.3
- let out=(k?E(t,T0,.35):1)*(1-E(t,fin-.35,.35)),c=D.caps.find(c=>t>=c.t-.05&&t<c.f),st=[i,out],ks=b.e.map(e=>{let k=E(t,S(i,e.q).t-.15,e.a?1.4:.8),x=[k];if(e.qf)x.push(E(t,S(i,e.qf).t-.15));if(e.t=='tri')x=e.m.map(m=>E(t,S(i,m[2]).t-.15));if(e.t=='tri')x.unshift(E(t,S(i,e.q).t));if(e.t=='qu')x.push(E(t,S(i,e.r).t))
+ let out=(k?E(t,T0,.35):1)*(1-E(t,fin-.35,.35)),c=D.caps.find(c=>t>=c.t-.05&&t<c.f),st=[i,out],ks=b.e.map(e=>{let k=E(t,S(i,e.q).t-.15,e.a?1.4:.8),x=[k];if(e.qf)x.push(E(t,S(i,e.qf).t-.15));if(e.t=='gril')x=[1,...e.m.map(m=>E(t,S(i,m[1]).t+(m[2]||0)-.15))];if(e.t=='tri')x=e.m.map(m=>E(t,S(i,m[2]).t-.15));if(e.t=='tri')x.unshift(E(t,S(i,e.q).t));if(e.t=='qu')x.push(E(t,S(i,e.r).t))
   if(e.t=='rep'){let j=-1;for(let q=e.q;S(i,q);q++)if(t>=S(i,q).t)j=q;let s=j<0?null:S(i,j),v=s?cl((t-s.t-s.dur)/(s.sil-.2)):0;x=[s&&t>s.t+s.dur?(v<1?1:0):0,Math.round(v*420)]}return x})
- let g=JSON.stringify([st,ks,c?c.t:0]);if(g==sig)return false;sig=g
- if(cur!=i)poser(i);$('z').style.opacity=out;$('s').innerHTML=inl(b.s,1);$('s').style.opacity=out
+ let dq=b.g&&b.g.findLast(x=>t>=S(i,x[1]).t-.1),dp=dq?Math.max(0,Math.round((t-S(i,dq[1]).t+.1)*12.5)/12.5):0,g=JSON.stringify([st,ks,c?c.t:0,dq,dp]);if(g==sig)return false;sig=g
+ if(cur!=i)poser(i);$('z').style.opacity=out;$('s').innerHTML=inl(b.s,1);$('s').style.opacity=out;if(b.g){$('ds').innerHTML=dq?dessin(dq[0],dp):'';$('ds').style.opacity=E(dp,0,.5)}
  ;[...$('e').children].forEach((n,j)=>{let e=b.e[j],x=ks[j];if(e.t=='rep'){n.innerHTML=x[0]?`À toi de répéter<i style="width:${420-x[1]}px"></i>`:'';return}
-  if(e.t=='tri'){[...n.children].forEach((m,q)=>{m.style.opacity=.25*x[0]+.75*x[q+1];m.querySelector('.fr').style.opacity=x[q+1];m.querySelector('.ar').style.opacity=m.querySelector('.ph').style.opacity=x[q+1]});return}
+  if(e.t=='gril'){[...n.children].forEach((m,q)=>m.style.opacity=.16+.84*x[q+1]);return}if(e.t=='tri'){[...n.children].forEach((m,q)=>{m.style.opacity=.25*x[0]+.75*x[q+1];m.querySelector('.fr').style.opacity=x[q+1];m.querySelector('.ar').style.opacity=m.querySelector('.ph').style.opacity=x[q+1]});return}
   vers(n,x[0]);if(e.qf){n.querySelector('.fr').style.opacity=x[1];n.querySelector('.ph').style.opacity=1-x[1]};if(e.t=='qu')n.querySelector('.r').style.opacity=x[1]})
  $('cap').innerHTML=c?'<div>'+c.m.map(m=>m.a?inl(m.s):m.s).join(' ')+'</div>':'';return true}
 </script>

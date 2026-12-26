@@ -3,12 +3,14 @@
 Comme les récitations, ces sons restent hors du dépôt : ils sont pris sur archive.org et glissés au montage.
 Chaque extrait est une phrase entière, prise entre deux respirations ; on garde la fin naturelle du son."""
 import json, re, shutil, subprocess
+from pathlib import Path
 import numpy as np
 import arabe
 from fondre import lire, ecrire, HZ, AR
 H, C = "HisnulMuslimAudio_201510/n{}", "Shahadah/Shahadah.ogg"     # recueil Hisn al-Mouslim (lecteur non nommé) ; shahada seule (lecteur non nommé)
 S1, S2 = "اشهد ان لا اله الا الله", "واشهد ان محمدا رسول الله"
-FORMULES = {S1: (C, .3, 3.55, .1, 0, 1, 0), S2: (C, 3.7, 6.93, .1, 0, 1, 0), S1 + " " + S2: (C, .3, 6.93, .1, 0, 1, 0),
+SALAM = "youtube.com-FsNclDLvupu"      # cours/sons/salam.flac : début de la vidéo youtube.com/watch?v=FsNclDLvupu, licence CC BY
+FORMULES = {"السلام عليكم ورحمة الله وبركاته": (SALAM, 0, 9, .15, 0, 1, 0), S1: (C, .3, 3.55, .1, 0, 1, 0), S2: (C, 3.7, 6.93, .1, 0, 1, 0), S1 + " " + S2: (C, .3, 6.93, .1, 0, 1, 0),
             "لا اله الا الله": (H.format("245.mp3"), 1.86, 4.7, .4, 0, 1, 0), "بسم الله": (H.format("10.mp3"), .08, 1.96, .4, 0, 1, 0),
             "يرحمك الله": (H.format("182.mp3"), 1.92, 3.95, .4, 0, 1, 0), "استغفرك واتوب اليك": (H.format("190.mp3"), 6.2, 8.58, .3, 0, 1, 0),
             S1 + " وحده لا شريك له واشهد ان محمدا عبده ورسوله": (H.format("13.mp3"), .06, 8.62, .4, 0, 1, 0),
@@ -17,6 +19,7 @@ FORMULES = {S1: (C, .3, 3.55, .1, 0, 1, 0), S2: (C, 3.7, 6.93, .1, 0, 1, 0), S1 
 nu = lambda s: re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", s).replace("ى", "ي")).strip()
 def extrait(cle, dossier):
     n, d, f, fondu, m0, m1, db = FORMULES[cle]; dossier.mkdir(parents=True, exist_ok=True); p = dossier / n.replace("/", "-")
+    if n == SALAM: p = Path(__file__).resolve().parents[1] / "cours/sons/salam.flac"
     if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + n], check=True)
     x = lire(p)[int(d * HZ):int(f * HZ)].copy(); x *= 10 ** (np.interp(np.arange(len(x)) / HZ, [m0, m1], [0, db]) / 20); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(fondu * HZ)
     x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b) ** 2; return x

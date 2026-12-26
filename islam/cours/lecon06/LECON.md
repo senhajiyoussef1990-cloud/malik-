@@ -4,9 +4,9 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Bienvenue dans cette sixième leçon. Elle est très pratique : ne cherche pas à tout retenir du premier coup.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Bienvenue dans cette sixième leçon. Elle est très pratique, et nous irons doucement.
 
-Jusqu'ici, nous avons parlé de la foi. Aujourd'hui, nous passons aux gestes. À la fin de cette leçon, tu sauras te préparer à la prière avec un peu d'eau.
+Aujourd'hui, tu vas apprendre à te laver avant la prière. Il y a sept gestes. Pour chaque geste, je te lis les mots du livre, je te les explique, et je te montre un dessin.
 
 
 ### 1. Rappel
@@ -22,19 +22,19 @@ D'abord, deux questions sur la leçon précédente. Que veut dire le mot نِي�
 
 **Le mot à retenir**
 
-Le mot de cette leçon est الوُضُوء. C'est l'ablution : un lavage précis, fait avec de l'eau, avant la prière. Écoute, puis répète : الوُضُوء. [silence 3 s] Encore une fois : الوُضُوء. [silence 3 s]
+Le mot de cette leçon est الوُضُوء. C'est l'ablution. Cela veut dire : se laver avec de l'eau, dans un ordre précis, avant de prier. Écoute, puis répète : الوُضُوء. [silence 3 s] Encore une fois : الوُضُوء. [silence 3 s]
 
 *Source : Mot tiré du livre, رِسَالَة, chapitres 2 et 4*
 
 **Pourquoi ?**
 
-Deuxième partie. Pourquoi se laver avant de prier ? Écoute la réponse. وَالمُصَلِّي يُنَاجِي رَبَّهُ. « Celui qui prie confie les secrets de son cœur à son Seigneur. » Il doit donc, dit le livre, « se préparer à cet acte par l'ablution. » On se prépare pour une rencontre.
+Pourquoi se laver avant de prier ? Écoute la réponse du livre. وَالمُصَلِّي يُنَاجِي رَبَّهُ. « Celui qui prie confie les secrets de son cœur à son Seigneur. » En mots simples : quand on prie, on parle à Dieu. Alors, avant, on se prépare.
 
 *Source : رِسَالَة, chapitre 3, p. 24. Trad. L. Bercher, revue par M. Zawi*
 
 **Quand faut-il les refaire ?**
 
-Quand faut-il refaire ses ablutions ? Voici les cas les plus courants. Quand on est allé aux toilettes. Quand on a émis un vent. Après « un sommeil profond ». Et après « un évanouissement ». Il y a d'autres cas. Nous les verrons dans la leçon suivante, avec le grand lavage.
+Quand faut-il refaire ses ablutions ? Voici les cas les plus courants. Quand on est allé aux toilettes. Quand on a laissé sortir un gaz. Après « un sommeil profond » : quand on a vraiment dormi. Et après « un évanouissement ». Il y a d'autres cas. Nous les verrons plus tard.
 
 *Source : رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi*
 
@@ -43,13 +43,13 @@ Quand faut-il refaire ses ablutions ? Voici les cas les plus courants. Quand on 
 
 **Quelle eau ?**
 
-Troisième partie : l'eau. Laquelle peut-on utiliser ? وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ طَيِّبٌ طَاهِرٌ مُطَهِّرٌ. « L'eau du ciel, l'eau des puits, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes. » C'est donc de l'eau naturelle, à laquelle rien n'a été mélangé.
+Troisième partie : l'eau. Avec quelle eau peut-on se laver ? وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ طَيِّبٌ طَاهِرٌ مُطَهِّرٌ. « L'eau du ciel, l'eau des puits, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes. » L'eau du ciel, c'est la pluie. Une eau purifiante, c'est une eau qui rend propre pour la prière.
 
 *Source : رِسَالَة, chapitre 3, p. 24. Trad. L. Bercher, revue par M. Zawi*
 
 **Sans gaspiller**
 
-وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ. « Il est recommandé d'user de peu d'eau. » Mais on lave avec soin.
+وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ. « Il est recommandé d'user de peu d'eau. » En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.
 
 *Source : رِسَالَة, chapitre 3, p. 24. Trad. L. Bercher, revue par M. Zawi*
 
@@ -58,78 +58,78 @@ Troisième partie : l'eau. Laquelle peut-on utiliser ? وَمَاءُ السَّ
 
 **Avant de commencer**
 
-Quatrième partie : les gestes. Tout commence dans le cœur, avec l'intention. فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ. « La perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met. » Certains savants demandent aussi de prononcer le nom de Dieu : بِسْمِ اللَّهِ. D'autres ne le demandent pas. Le livre rapporte les deux avis.
+Quatrième partie : les gestes. Avant de commencer, il y a l'intention. Elle est dans le cœur. فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ. « La perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met. » En mots simples : pour bien faire une chose, il faut la vouloir vraiment. Ici, on se lave pour Dieu. Certains savants demandent aussi de dire le nom de Dieu : بِسْمِ اللَّهِ. D'autres ne le demandent pas. Le livre donne les deux avis.
 
 *Source : رِسَالَة, chapitre 4, p. 26 et 28. Trad. L. Bercher, revue par M. Zawi*
 
 **1. Les mains**
 
-Premier geste : les mains. On se lave les mains trois fois, avant de les plonger dans le récipient.
+Premier geste : les mains. Écoute les mots du livre. فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا. On se lave les mains trois fois. On le fait avant de les mettre dans le récipient où se trouve l'eau. [silence 1.6 s]
 
-*Source : رِسَالَة, chapitre 4, p. 25-26. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**2. La bouche et le nez**
+**2. La bouche, puis le nez**
 
-Deuxième geste : la bouche. On la rince trois fois, et l'on rejette l'eau. En arabe : المَضْمَضَة. Puis le nez. On aspire un peu d'eau, trois fois, et on la rejette en soufflant. En arabe : الِاسْتِنْشَاق.
+Deuxième geste : la bouche. فَيُمَضْمِضُ فَاهُ ثَلَاثًا. On prend de l'eau dans la bouche, on la rince, et on rejette l'eau. Trois fois. Ensuite, le nez. ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا. On fait entrer un peu d'eau dans le nez en aspirant. Puis on souffle pour la faire sortir, avec la main sur le nez, comme quand on se mouche. Trois fois aussi.
 
-*Source : رِسَالَة, chapitre 4, p. 25-26. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
 **3. Le visage**
 
-Troisième geste : le visage. On le lave trois fois, avec les deux mains. On le lave en entier, « à partir de l'endroit où les cheveux poussent jusqu'à l'extrémité du menton. » Et sur les côtés, jusqu'aux tempes.
+Troisième geste : le visage. يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا. On se lave le visage trois fois, avec les deux mains. On commence en haut du front, là où les cheveux poussent, et l'on descend jusqu'au bout du menton. Sur les côtés, on va jusqu'aux tempes. Les tempes sont entre les yeux et les oreilles.
 
 *Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
 **4. Les bras**
 
-Quatrième geste : la main droite et l'avant-bras. On verse l'eau, et l'on frotte avec l'autre main, deux ou trois fois. On passe aussi les doigts d'une main entre ceux de l'autre. Puis on fait la même chose à gauche. Jusqu'où ? Le fidèle « ira jusqu'aux coudes inclus. »
+Quatrième geste : la main et le bras. On commence par la droite. ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ. On verse de l'eau sur la main droite, et l'on frotte avec la main gauche. Trois fois, ou deux fois. On passe aussi les doigts entre les doigts. Ensuite, le côté gauche. ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ. On fait la même chose à gauche. Et jusqu'où va-t-on ? « Jusqu'aux coudes inclus. » Le coude aussi est donc lavé.
 
 *Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
 **5. La tête**
 
-Cinquième geste : la tête. Cette fois, on ne lave pas. On passe seulement les mains mouillées. On part du front, là où les cheveux commencent. On va « jusqu'à l'extrémité des cheveux sur la nuque », puis on ramène les mains « à l'endroit où » l'on a commencé.
+Cinquième geste : la tête. ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ. Attention, ici, on ne lave pas. On mouille ses deux mains, et on les passe sur la tête. On part du front, là où les cheveux poussent. On va jusqu'à la nuque, à l'arrière du cou. Puis on ramène les mains là où l'on a commencé. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 4, p. 26-27. Trad. L. Bercher, revue par M. Zawi*
 
 **6. Les oreilles**
 
-Sixième geste : les oreilles. On se mouille les index et les pouces, et on les passe à l'extérieur et à l'intérieur des oreilles.
+Sixième geste : les oreilles. ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا. On se mouille les index et les pouces. Puis on les passe sur les oreilles : à l'extérieur, et à l'intérieur. [silence 1.6 s]
 
 *Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
 
 **7. Les pieds**
 
-Septième et dernier geste : les pieds. Le droit d'abord, puis le gauche. On verse l'eau de la main droite et l'on frotte de la main gauche, trois fois. On n'oublie pas les talons. Le livre insiste beaucoup sur ce point.
+Septième et dernier geste : les pieds. ثُمَّ يَغْسِلُ رِجْلَيْهِ. D'abord, le pied droit. La main droite verse l'eau, et la main gauche frotte tout le pied. Trois fois. Ensuite, on fait la même chose pour le pied gauche. Et l'on frotte bien les talons, à l'arrière du pied. Le livre insiste sur ce point.
 
 *Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
 
-**Le nécessaire et le recommandé**
+**Deux sortes de gestes**
 
-Tous ces gestes ont-ils la même force ? Non. Le livre les range en deux groupes. وَالمَضْمَضَةُ وَالِاسْتِنْشَاقُ وَالِاسْتِنْثَارُ وَمَسْحُ الأُذُنَيْنِ سُنَّةٌ وَبَاقِيهِ فَرِيضَةٌ. Les mains au début, la bouche, le nez et les oreilles viennent de la tradition du Prophète. Les autres gestes sont d'obligation divine : le visage, les bras, la tête et les pieds. Et trois fois, c'est le maximum. Une seule fois suffit, si l'on a tout lavé.
+Le livre range ces gestes en deux groupes. Il y a ceux que Dieu a rendus obligatoires : le visage, les bras, la tête et les pieds. Et il y a ceux qui viennent de l'exemple du Prophète : les mains au début, la bouche, le nez et les oreilles. Et trois fois, c'est le maximum. Moins de trois fois, c'est valable aussi, si l'on a bien tout lavé.
 
-*Source : رِسَالَة, chapitre 4, p. 25-26. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 25-27. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 5. Après les ablutions
 
 **La parole d'après**
 
-Cinquième partie. Qu'est-ce que l'on dit après ? C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Au milieu, on ajoute que Dieu est « seul » et « qu'il n'a point d'associé. » À la fin, on dit que le Prophète est « son serviteur et son Envoyé. » Pour celui qui fait bien ses ablutions et dit ces paroles, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »
+Cinquième partie. Que dit-on quand on a fini ? C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Dieu « n'a point d'associé » : cela veut dire que personne n'est Dieu avec lui. Et le Prophète est « son serviteur et son Envoyé. » Pour celui qui fait bien ses ablutions et dit ces mots, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »
 
 *Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 
 **Une demande à Dieu**
 
-Des savants recommandent aussi cette demande. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ. Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. » Tu reconnais التَّوْبَة, le mot de la leçon quatre. L'eau lave le corps, et le repentir lave le cœur.
+Certains savants recommandent aussi cette demande. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ. Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. » Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.
 
 *Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 
-**Récapitulons**
+**On recommence ensemble**
 
-Reprenons tout, dans l'ordre. Tu peux faire les gestes en même temps. Les mains. La bouche, puis le nez. [silence 2.5 s] Le visage. Les bras, jusqu'aux coudes. [silence 2.5 s] La tête, puis les oreilles. [silence 2.5 s] Et les pieds, le droit, puis le gauche. [silence 2.5 s]
+Reprenons tout, dans l'ordre. Fais les gestes en même temps que moi. Je me lave les mains. [silence 2.5 s] La bouche, puis le nez. [silence 2.5 s] Le visage, en entier. [silence 2.5 s] Les bras, jusqu'aux coudes : le droit, puis le gauche. [silence 2.5 s] La tête, puis les oreilles. [silence 2.5 s] Et les pieds : le droit, puis le gauche. [silence 2.5 s]
 
-*Source : رِسَالَة, chapitre 4, p. 25-27. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 25-27. Trad. L. Bercher, revue par M. Zawi. Formes de base des dessins : Healthicons, Font Awesome, Game-icons*
 
 **Vérifions**
 
@@ -155,6 +155,15 @@ Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suiva
 
 **Risâla, chapitre 4**
 > وَالمَضْمَضَةُ وَالِاسْتِنْشَاقُ وَالِاسْتِنْثَارُ وَمَسْحُ الأُذُنَيْنِ سُنَّةٌ وَبَاقِيهِ فَرِيضَةٌ
+> فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا
+> فَيُمَضْمِضُ فَاهُ ثَلَاثًا
+> ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا
+> يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا
+> ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ
+> ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ
+> ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ
+> ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا
+> ثُمَّ يَغْسِلُ رِجْلَيْهِ
 > أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
 > اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ
 > فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ
@@ -165,7 +174,7 @@ Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suiva
 - Les pieds : le livre ne dit pas ici « jusqu'aux chevilles ». La leçon non plus. Faut-il l'ajouter, avec le verset 5:6 ?
 - « Une seule fois suffit, si l'on a tout lavé » résume le passage de la page 27 et la note 1. Est-ce bien dit ?
 - « Quand on est allé aux toilettes », « quand on a émis un vent » : nos mots, plus simples que ceux du livre. Les autres causes de la page 22 (dont le contact et l'état d'ivresse) sont annoncées pour la leçon 7. Convient-il ainsi ?
-- « C'est donc de l'eau naturelle, à laquelle rien n'a été mélangé » : le livre admet l'eau changée par la terre qui la contient. Faut-il le dire ? Et préciser que l'eau du robinet convient ?
-- L'eau tirée du nez en soufflant s'appelle الِاسْتِنْثَار : la leçon ne donne que المَضْمَضَة et الِاسْتِنْشَاق.
-- « L'eau lave le corps, et le repentir lave le cœur » : cette phrase est de nous. Convient-elle ?
+- « Une eau purifiante, c'est une eau qui rend propre pour la prière » : est-ce bien dit ? Faut-il préciser que l'eau du robinet convient ?
+- Le coude : le livre donne deux avis et préfère le laver, par prudence. La leçon n'enseigne que cet avis. Faut-il parler de l'autre ?
+- Les dessins (`cours/dessins.js`) : la partie dorée est-elle juste pour chaque geste ? Pour le pied, le doré s'efface au-dessus de la cheville, car le livre ne donne pas ici de limite.
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

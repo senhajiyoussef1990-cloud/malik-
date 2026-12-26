@@ -8,7 +8,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 **Tu es au bon endroit**
 
-Si tu es curieux, si tu viens de te convertir, ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit. Ici, on apprend l'islam depuis le début, pas à pas. L'islam sunnite, selon l'école malikite. À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique.
+Si tu es curieux, si tu viens de te convertir, ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit. Ici, on apprend l'islam depuis le début, pas à pas. Tu n'as besoin de rien savoir avant. Nous suivons l'islam sunnite, selon l'école malikite. À chaque leçon, on lit un petit passage d'un vrai livre. Je te l'explique avec des mots simples, puis on s'entraîne.
 
 Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.
 
@@ -17,13 +17,13 @@ Dans cette première leçon, nous découvrons notre livre : الرِّسَالَ
 
 **L'auteur**
 
-Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ. Il est mort en l'an trois cent quatre-vingt-six de l'hégire, c'est-à-dire en neuf cent quatre-vingt-seize. Il vivait à القَيْرَوَان, une ville qui, à cette époque, brillait dans tout le monde islamique. Il suivait l'école de مَالِكُ بْنُ أَنَس, le grand savant de المَدِينَة, auteur d'un livre célèbre : المُوَطَّأ.
+Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ. Il est mort il y a plus de mille ans, en l'an neuf cent quatre-vingt-seize. Il vivait à القَيْرَوَان, une ville de Tunisie, très connue à cette époque. Il suivait l'enseignement d'un grand savant de المَدِينَة : مَالِكُ بْنُ أَنَس. C'est de son nom que vient le mot malikite.
 
 *Source : Avant-propos de L. Bercher, p. 6-7, et note p. 11*
 
 **Pour qui ce livre a-t-il été écrit ?**
 
-Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée. À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots. « Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. » C'est donc un livre pour commencer, quel que soit ton âge.
+Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet homme avait pour élèves des enfants et des adultes. Il voulait un livre qu'ils puissent comprendre. À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots. « Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. » En mots simples : ce livre est fait pour ceux qui commencent, petits et grands.
 
 *Source : Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi*
 
@@ -32,25 +32,25 @@ Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet 
 
 **Le savoir, dans le Coran**
 
-Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Notre livre commence d'ailleurs par cette même idée. Dès la première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
+Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu. Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Retiens ceci : c'est اللَّه qui a appris à l'homme ce qu'il ne savait pas. Notre livre commence par cette même idée.
 
 *Source : Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah*
 
 **« La plus méritoire des œuvres »**
 
-Que dit notre auteur sur le savoir ? Allons au dernier chapitre du livre. وَالعِلْمُ أَفْضَلُ الأَعْمَالِ. C'est-à-dire : « S'adonner à la science est la plus méritoire des œuvres. » Puis il ajoute : وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا. « La science est un guide qui conduit au bien. »
+Que dit notre auteur sur le savoir ? Allons au dernier chapitre du livre. وَالعِلْمُ أَفْضَلُ الأَعْمَالِ. « S'adonner à la science est la plus méritoire des œuvres. » En mots simples : apprendre, c'est la meilleure des actions. Puis il ajoute : وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا. « La science est un guide qui conduit au bien. »
 
 *Source : رِسَالَة, chapitre 45, p. 137. Trad. L. Bercher, revue par M. Zawi*
 
 **Quelle science ?**
 
-De quelle science parle-t-il ? Il le précise juste avant. « La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. » Et il dit comment l'étudier. Tout cela, il faut bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. » Comprendre, puis pratiquer. C'est exactement l'ordre que nous suivrons.
+Apprendre quoi ? Il le dit juste avant. « La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. » Le plus beau savoir, c'est donc celui qui nous rapproche de Dieu. Et il dit comment l'étudier. Tout cela, il faut bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. » D'abord, on comprend. Ensuite, on le fait. C'est ce que nous ferons ici.
 
 *Source : رِسَالَة, chapitre 45, p. 136-137. Trad. L. Bercher, revue par M. Zawi*
 
 **Est-ce une obligation ?**
 
-Apprendre est-il obligatoire ? L'auteur répond au chapitre quarante. طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا. « La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres. » Autrement dit, tout le monde n'a pas à devenir savant. Mais il y a une exception. « Sauf en ce qui concerne les connaissances indispensables à tout fidèle. » Ce sont ces connaissances indispensables que nous allons apprendre.
+Apprendre est-il obligatoire ? L'auteur répond au chapitre quarante. طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا. « La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres. » En mots simples : tout le monde n'est pas obligé de devenir savant. Mais attention, il y a une exception. « Sauf en ce qui concerne les connaissances indispensables à tout fidèle. » Il y a donc des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre.
 
 *Source : رِسَالَة, chapitre 40, p. 121. Trad. L. Bercher, revue par M. Zawi*
 
@@ -65,19 +65,19 @@ Un mot est revenu dans tous ces passages : عِلْم. C'est la science, le savo
 
 **La demande faite à l'auteur**
 
-Troisième partie : qu'allons-nous apprendre ? L'introduction du livre donne le plan. On lui a demandé un résumé des obligations de la religion. Elles sont de trois sortes. Un : « ce que les langues doivent prononcer. » Deux : « ce que les cœurs doivent croire. » Trois : « ce que les membres doivent faire. » La langue, le cœur, les membres. Dans ce cours, chaque leçon touchera l'un de ces trois domaines.
+Troisième partie : qu'allons-nous apprendre ? L'introduction du livre donne le plan. On lui a demandé un résumé de ce que la religion demande. Il y a trois sortes de choses. Un : « ce que les langues doivent prononcer. » C'est ce que l'on dit. Deux : « ce que les cœurs doivent croire. » C'est la foi. Trois : « ce que les membres doivent faire. » Les membres, ce sont les bras et les jambes. Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre.
 
 *Source : رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi*
 
 **Une image de l'auteur**
 
-L'auteur donne ensuite un conseil à celui qui apprend et à celui qui enseigne. وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ. « Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. » Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien. Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »
+L'auteur donne ensuite un conseil à celui qui apprend et à celui qui enseigne. وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ. « Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. » Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien. Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. » Ce qui est gravé dans la pierre ne s'efface pas.
 
 *Source : رِسَالَة, introduction de l'auteur, p. 11. Trad. L. Bercher, revue par M. Zawi*
 
 **L'ordre du livre**
 
-Voici maintenant l'ordre du livre. C'est celui que nous suivrons. D'abord la foi : ce que la bouche exprime et ce que le cœur croit. Ensuite, la purification : l'ablution, le lavage, l'eau. Puis la prière, qui occupe quinze chapitres. Puis le jeûne, l'aumône obligatoire et le pèlerinage. Et plus loin, la vie de tous les jours : les bienséances, la nourriture et le salut. Justement, prenons tout de suite un point pratique dans ces derniers chapitres.
+Voici maintenant l'ordre du livre. C'est celui que nous suivrons. D'abord la foi : ce que la bouche exprime et ce que le cœur croit. Ensuite, la purification : comment se laver avant de prier. Puis la prière, qui occupe quinze chapitres. Puis le jeûne, l'aumône obligatoire, c'est-à-dire ce que l'on donne aux pauvres, et le pèlerinage. Et plus loin, la vie de tous les jours : la politesse, la nourriture et le salut. Justement, prenons tout de suite un point pratique dans ces derniers chapitres.
 
 *Source : رِسَالَة, table des matières, p. 141-144. Trad. L. Bercher, revue par M. Zawi*
 
@@ -104,13 +104,13 @@ Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le
 
 **La réponse la plus complète**
 
-L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction. وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. « Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. » À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 6 s]
+L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction. وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. « Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. » La miséricorde de Dieu, c'est sa grande bonté. À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 6 s]
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
 **Qui salue le premier ?**
 
-L'auteur ajoute quelques règles de politesse. Celui qui est sur une monture salue celui qui marche. Celui qui marche salue celui qui est assis. Et dans un groupe, si une seule personne salue, cela suffit pour tout le groupe. Il en va de même pour la réponse.
+L'auteur ajoute quelques règles de politesse. Celui qui est sur une monture, un cheval par exemple, salue celui qui marche. Celui qui marche salue celui qui est assis. Et dans un groupe, si une seule personne salue, cela suffit pour tout le groupe. Il en va de même pour la réponse.
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
@@ -119,7 +119,7 @@ L'auteur ajoute quelques règles de politesse. Celui qui est sur une monture sal
 
 **Vérifions**
 
-Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quels sont les trois domaines à apprendre ? [silence 5 s] La langue, le cœur et les membres. Troisième question. Saluer le premier ou répondre au salut : lequel est obligatoire ? [silence 5 s] C'est la réponse au salut.
+Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quelles sont les trois parties de ce que l'on apprend ? [silence 5 s] La langue, le cœur et les membres. Troisième question. Saluer le premier ou répondre au salut : lequel est obligatoire ? [silence 5 s] C'est la réponse au salut.
 
 *Source : Réponses : رِسَالَة, p. 10 et 130*
 
