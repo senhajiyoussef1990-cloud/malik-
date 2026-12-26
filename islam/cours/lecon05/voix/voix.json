@@ -4403,7 +4403,7 @@
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Ces mots servent aussi quand on éternue. Celui qui éternue dit : الحَمْدُ لِلَّهِ.",
+  "texte": "Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ.",
   "silence": 0.8,
   "mots": [
    {
@@ -4413,62 +4413,62 @@
    },
    {
     "mot": "mots",
-    "t": 0.188,
+    "t": 0.318,
     "d": 0.2
    },
    {
     "mot": "servent",
-    "t": 0.328,
+    "t": 0.458,
     "d": 0.2
    },
    {
     "mot": "aussi",
-    "t": 0.668,
+    "t": 0.998,
     "d": 0.2
    },
    {
-    "mot": "quand",
-    "t": 0.888,
+    "mot": "après",
+    "t": 1.178,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.048,
+    "mot": "un",
+    "t": 1.558,
     "d": 0.2
    },
    {
-    "mot": "éternue.",
-    "t": 1.298,
+    "mot": "éternuement.",
+    "t": 1.808,
     "d": 0.2
    },
    {
     "mot": "Celui",
-    "t": 2.088,
+    "t": 2.818,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 2.528,
+    "t": 3.298,
     "d": 0.2
    },
    {
     "mot": "éternue",
-    "t": 2.778,
+    "t": 3.418,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 3.108,
+    "t": 4.038,
     "d": 0.2
    },
    {
     "mot": "الحَمْدُ",
-    "t": 3.83,
+    "t": 4.727,
     "d": 0.2
    },
    {
     "mot": "لِلَّهِ",
-    "t": 4.373,
+    "t": 5.27,
     "d": 0.2
    }
   ],
@@ -4476,17 +4476,17 @@
    [
     false,
     0,
-    84725
+    106243
    ],
    [
     true,
-    91925,
-    117989
+    113443,
+    139506
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.916,
-  "entendu": "Ces mots servent aussi quand on est ternu. Celui qui est ternu dit."
+  "duree": 5.813,
+  "entendu": "Ces mots servent aussi après un éternument. Celui qui éternue dit..."
  },
  {
   "id": "t14p1",
