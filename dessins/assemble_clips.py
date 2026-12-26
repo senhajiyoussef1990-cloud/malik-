@@ -3,7 +3,7 @@ usage : /root/venvs/img/bin/python assemble_clips.py <épisode> <premier plan> <
 import sys; ARGN = sys.argv[1:]
 import time, pickle, cv2, json, subprocess, difflib, re, unicodedata, os, numpy as np
 from moteur import *
-import grok_plans as GP, tv_grok as TV, habille_grok as HG
+import grok_plans as GP, tv_grok as TV, habille_grok as HG, fluide as FL
 EP, P0, P1, SOR = int(ARGN[0]), int(ARGN[1]), int(ARGN[2]), ARGN[3]; FPS = 60; DOS = GP.R_ + GP.DOS[EP]; GK = f"{GP.R_}Grok/episode_{EP}/videos"
 TMP = f"/tmp/claude-0/s/045238460676/scratchpad/asm{EP}"; os.makedirs(TMP, exist_ok=True); FIN = "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"
 TXT = {l["id"]: l["text"] for l in json.load(open(f"{DOS}/lignes.json"))}; TXT["fin"] = FIN; ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}
@@ -47,17 +47,18 @@ def rend(p):
             ok, i = c.read()
             if not ok: return R
             R.append(i)
-    IM = lit(clip(p["n"])); PI, vp = (lit(clip(TELE)), -1) if p["entree"] or p["sortie"] else (None, -1); FO = TV.ecran(agrandi(PI[72]).astype(np.uint8)) if PI else None
+    IM = lit(clip(p["n"])); VUE = FL.Plan(IM); PI, vp = (lit(clip(TELE)), -1) if p["entree"] or p["sortie"] else (None, -1); VPI = FL.Plan(PI) if PI else None; FO = TV.ecran(agrandi(PI[72]).astype(np.uint8)) if PI else None
     ST = HB.SousTitres([(S[0][1], [[m, x - S[0][1], y - S[0][1]] for m, x, y in S]) for _, S in p["S"]]) if p["S"] else None
     w = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", f"{TMP}/p{p['n']:02d}.mp4"], stdin=subprocess.PIPE); av = -1
     for q in range(int(round(p["d"] * FPS))):
-        i = int((p["a"] + q / FPS) * p["f0"] + 1e-6); nf = len(IM) - 1
-        if i > nf: v = (i - nf) % 44; i = nf - min(v, 44 - v)                                                   # attente : aller-retour sur la dernière seconde, le personnage reste vivant
-        if i != av: g = agrandi(IM[i]); av = i
+        i = (p["a"] + q / FPS) * p["f0"]; nf = len(IM) - 1                                                      # position continue : les images entre deux dessins sont calculées (fluide.py)
+        if i > nf: L = min(nf, 1.3 * p["f0"]); i = nf - L * (1 - math.cos(math.pi * .5 * (i - nf) / L)) / 2       # attente : aller-retour lent et amorti sur la fin du plan, le personnage reste vivant
+        if abs(i - round(i)) < .05: i = round(i)
+        if i != av: g = agrandi(VUE(i)); av = i
         o = g.copy(); t = q / FPS; k = t / p["entree"] if t < p["entree"] else (p["d"] - t) / p["sortie"] if p["d"] - t < p["sortie"] else 1
         if k < 1:                                                                                              # la caméra entre dans la télé, ou en ressort
-            j = int((TV.T0 + (t if t < p["entree"] else p["sortie"] - (p["d"] - t)) * (TV.T1 - TV.T0) / ENT) * 24)
-            if j != vp: pi = agrandi(PI[j]).astype(np.uint8); al = TV.allume(pi, FO); vp = j
+            j = (TV.T0 + (t if t < p["entree"] else p["sortie"] - (p["d"] - t)) * (TV.T1 - TV.T0) / ENT) * 24
+            if j != vp: pi = agrandi(VPI(j)).astype(np.uint8); al = TV.allume(pi, FO); vp = j
             o = TV.image(pi, al, g.astype(np.uint8), k, min(1, t / .25) if t < p["entree"] else 1)
         HG.pose(o, p, t, EP)
         if ST: ST.pose(o, q / FPS)
@@ -73,7 +74,7 @@ if __name__ == "__main__":
     for p in T:
         while sum(j.poll() is None for j in J) >= 3: time.sleep(.3)
         pk, mp, im = f"{TMP}/p{p['n']:02d}.pkl", f"{TMP}/p{p['n']:02d}.mp4", {k: v for k, v in p.items() if k != "t"}
-        if os.path.exists(mp) and os.path.exists(pk) and {k: v for k, v in pickle.load(open(pk, "rb")).items() if k != "t"} == im and os.path.getmtime(mp) > max(os.path.getmtime(f) for f in (clip(p["n"]), "tv_grok.py", "habille_grok.py", *([clip(TELE)] if p["entree"] or p["sortie"] else []))): continue      # image inchangée
+        if os.path.exists(mp) and os.path.exists(pk) and {k: v for k, v in pickle.load(open(pk, "rb")).items() if k != "t"} == im and os.path.getmtime(mp) > max(os.path.getmtime(f) for f in (clip(p["n"]), "tv_grok.py", "habille_grok.py", "fluide.py", *([clip(TELE)] if p["entree"] or p["sortie"] else []))): continue      # image inchangée
         pickle.dump(p, open(pk, "wb")); J.append(subprocess.Popen([sys.executable, "assemble_clips.py", *ARGN[:4], f"{TMP}/p{p['n']:02d}.pkl"]))
     assert all(j.wait() == 0 for j in J), "un plan n'a pas été calculé"
     open(TMP + "/l.txt", "w").write("".join(f"file {TMP}/p{p['n']:02d}.mp4\n" for p in T)); m = len(T)
