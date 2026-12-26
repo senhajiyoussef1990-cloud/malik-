@@ -115,7 +115,7 @@ Tous ces gestes ont-ils la même force ? Non. Le livre les range en deux groupes
 
 **La parole d'après**
 
-Cinquième partie. Que dit-on après ? Tu connais déjà ces mots : c'est الشَّهَادَة. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Ce qui est nouveau, c'est le milieu. Il dit que Dieu est « seul » et « qu'il n'a point d'associé. » Pour celui qui fait bien ses ablutions et dit ces paroles, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »
+Cinquième partie. Que dit-on après ? Tu connais déjà ces mots : c'est la شَهَادَة. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Ce qui est nouveau, c'est le milieu. Il dit que Dieu est « seul » et « qu'il n'a point d'associé. » Pour celui qui fait bien ses ablutions et dit ces paroles, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »
 
 *Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Lecture : Hamad Al-Duraihim*
 

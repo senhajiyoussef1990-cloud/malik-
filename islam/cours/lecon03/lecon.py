@@ -8,7 +8,7 @@ dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="
  ("السَّلَامُ عَلَيْكُم. Bienvenue dans la troisième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 3", x="La parole de Dieu<br>et ses envoyés", s="Lecture guidée de la رِسَالَة, suite du chapitre 1")], d=[
  ("Nous continuons le premier chapitre de notre livre, celui de la foi.", .5),
- ("À la fin de cette leçon, tu comprendras الشَّهَادَة tout entière, et tu apprendras à la dire en arabe.", .9)]),
+ ("À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.", .9)]),
 
 dict(p=1, h="Rappel de la leçon 2", e=[
  dict(t="qu", q=1, r=2, x="Que veut dire لَا إِلَٰهَ إِلَّا اللَّهُ ?", y="Il n'y a d'autre divinité que Dieu"),
@@ -97,7 +97,7 @@ dict(p=5, h="Serviteur et envoyé", e=[
  dict(t="lig", q=1, a="عَبْدُهُ", f="Son serviteur", s="Il adore Dieu : on ne l'adore pas"),
  dict(t="lig", q=2, a="وَرَسُولُهُ", f="et son envoyé", s="Il transmet le message de Dieu")],
  s="رِسَالَة, chapitre 10, p. 35. "+B, d=[
- ("Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.", .5),
+ ("Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.", .5),
  ("عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas.", .6),
  ("وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu.", .6),
  ("Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »", .9)]),
@@ -119,11 +119,12 @@ dict(p=5, h="La shahada complète", e=[
  ("Encore une fois.", .5),
  ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 9.0)]),
 dict(p=5, h="Où l'entend-on ?", e=[
- dict(t="pt", q=1, x="Dans la prière, en position assise (chapitre 10, p. 35)"),
- dict(t="pt", q=2, x="Dans l'appel à la prière : « Muhammad est le Messager de Dieu » (chapitre 9, p. 32)")],
+ dict(t="pt", q=1, x="Dans la prière, en position assise : c'est le تَشَهُّد (chapitre 10, p. 35)"),
+ dict(t="pt", q=3, x="Dans l'appel à la prière : « Muhammad est le Messager de Dieu » (chapitre 9, p. 32)")],
  s="رِسَالَة. "+B, d=[
  ("Tu retrouveras ces mots tous les jours.", .4),
- ("Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.", .6),
+ ("Dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. Il contient la شَهَادَة, mais c'est un autre mot.", .5),
+ ("Le livre y ajoute, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.", .6),
  ("Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.", .9)]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Le Coran est-il la parole d'un homme ?", y="Non, c'est la parole de Dieu"),
@@ -140,7 +141,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="suite", q=3, n="Leçon 4", x="Suite du chapitre 1 : le Jour Dernier")],
  s=C1 % "17-19", d=[
  ("Pour la prochaine fois, voici ton travail.", .4),
- ("Répète الشَّهَادَة, moitié par moitié, puis en entier.", .5),
+ ("Répète la شَهَادَة, moitié par moitié, puis en entier.", .5),
  ("Et retiens le mot رَسُول.", .6),
  ("Dans la leçon quatre, nous parlerons du Jour Dernier.", .6),
  ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),

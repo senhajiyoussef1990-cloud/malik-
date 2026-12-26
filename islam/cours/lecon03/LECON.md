@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُم. Bienvenue dans la troisième leçon.
 
-Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin de cette leçon, tu comprendras الشَّهَادَة tout entière, et tu apprendras à la dire en arabe.
+Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.
 
 
 ### 1. Rappel
@@ -85,7 +85,7 @@ Quelle est sa mission ? Le livre reprend ici les mots du Coran. Dieu l'a envoyé
 
 **Serviteur et envoyé**
 
-Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »
+Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète. عَبْدُهُ. Son serviteur. Le Prophète adore Dieu. Lui-même, on ne l'adore pas. وَرَسُولُهُ. Et son envoyé. Il nous transmet le message de Dieu. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est son serviteur et son Envoyé. »
 
 *Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 
@@ -109,7 +109,7 @@ Maintenant, les deux moitiés ensemble. Écoute, puis répète. أَشْهَدُ
 
 **Où l'entend-on ?**
 
-Tu retrouveras ces mots tous les jours. Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique et qu'il n'a point d'associé. Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.
+Tu retrouveras ces mots tous les jours. Dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. Il contient la شَهَادَة, mais c'est un autre mot. Le livre y ajoute, après la première moitié, que Dieu est unique et qu'il n'a point d'associé. Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.
 
 *Source : رِسَالَة. Trad. L. Bercher, revue par M. Zawi*
 
@@ -121,7 +121,7 @@ Terminons par trois questions. Première question. Le Coran est-il la parole d'u
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète الشَّهَادَة, moitié par moitié, puis en entier. Et retiens le mot رَسُول. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète la شَهَادَة, moitié par moitié, puis en entier. Et retiens le mot رَسُول. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 17-19. Trad. L. Bercher, revue par M. Zawi*
 

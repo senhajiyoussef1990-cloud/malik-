@@ -119,7 +119,7 @@ dict(p=4, h="Le nécessaire et le recommandé", e=[
 dict(p=5, h="La parole d'après", e=[
  dict(t="mot", q=1, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu seul<br>et qu'il n'a point d'associé ; je témoigne que Muhammad<br>est son serviteur et son Envoyé »")],
  s=C4 % 27 + ". Lecture : Hamad Al-Duraihim", d=[
- ("Cinquième partie. Que dit-on après ? Tu connais déjà ces mots : c'est الشَّهَادَة. Écoute, puis répète.", .6),
+ ("Cinquième partie. Que dit-on après ? Tu connais déjà ces mots : c'est la شَهَادَة. Écoute, puis répète.", .6),
  ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 10.0),
  ("Ce qui est nouveau, c'est le milieu. Il dit que Dieu est « seul » et « qu'il n'a point d'associé. »", .6),
  ("Pour celui qui fait bien ses ablutions et dit ces paroles, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »", .9)]),

@@ -14,7 +14,7 @@
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin de cette leçon, tu comprendras الشَّهَادَة tout entière, et tu apprendras à la dire en arabe.",
+  "texte": "À la fin de cette leçon, tu comprendras la شَهَادَة tout entière, et tu apprendras à la dire en arabe.",
   "silence": 0.9
  },
  {
@@ -290,7 +290,7 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie : الشَّهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
+  "texte": "Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde dit deux choses du Prophète.",
   "silence": 0.5
  },
  {
@@ -368,11 +368,17 @@
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Dans la prière, quand on est assis. Le livre ajoute alors, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.",
-  "silence": 0.6
+  "texte": "Dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. Il contient la شَهَادَة, mais c'est un autre mot.",
+  "silence": 0.5
  },
  {
   "id": "t16p2",
+  "scene": 16,
+  "texte": "Le livre y ajoute, après la première moitié, que Dieu est unique et qu'il n'a point d'associé.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p3",
   "scene": 16,
   "texte": "Et dans l'appel à la prière, avec une fin un peu différente : « مُحَمَّد est le Messager de Dieu. » Le sens est le même.",
   "silence": 0.9
@@ -428,7 +434,7 @@
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "Répète الشَّهَادَة, moitié par moitié, puis en entier.",
+  "texte": "Répète la شَهَادَة, moitié par moitié, puis en entier.",
   "silence": 0.5
  },
  {

@@ -65,7 +65,9 @@ if __name__ == "__main__":
         for s in json.loads((d / "voix/voix.json").read_text()):
             f = d / "voix" / f"{s['id']}.flac"; x = vers16(f); AR = "[\u0600-\u06ff]"; fr = [z for z in re.split(f"{AR}(?:[{AR[1:-1]}\\s،]*{AR})?", s["texte"]) if re.search(r"[^\W\d_]", z)]
             for a, i, j, m in morceaux(s, lire(f)):
-                if a: continue
+                if a:                              # les voyelles de l'arabe, à comparer avec la phonétique de l'écran
+                    if j - i > 6000: print("ARABE", d.name, s["id"], " ".join(w["mot"] for w in m), "->", O.transcrire(x[i * 2 // 3:j * 2 // 3]))
+                    continue
                 y = x[i * 2 // 3:j * 2 // 3]; t = fr.pop(0)
                 if len(y) < 4000: continue
                 E = O.entendre(y, t)
