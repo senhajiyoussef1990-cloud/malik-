@@ -5,15 +5,17 @@ NUMERO, TITRE = 1, "Pourquoi apprendre sa religion, et comment"
 PLAN = ["Le livre que nous suivons", "La place du savoir", "Ce que l'on va apprendre", "Pratique : le salut", "Révision"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue")], d=[
- ("السَّلَامُ عَلَيْكُم. Bienvenue.", .9)]),
-dict(p=0, h="Présentation", e=[
- dict(t="pt", q=0, x="Pour les curieux, les convertis, et les musulmans qui veulent reprendre les bases"),
- dict(t="pt", q=1, x="L'islam sunnite, selon l'école malikite"),
- dict(t="pt", q=2, x="Lire un livre, comprendre, puis pratiquer")], d=[
- ("Ce cours présente l'islam depuis le début, pas à pas. Il s'adresse aux personnes curieuses, aux convertis, et aux musulmans qui veulent reprendre les bases.", .5),
- ("Nous suivons l'islam sunnite, selon l'école malikite.", .5),
- ("À chaque leçon, nous lisons un passage d'un livre de cette école. Nous le comprenons, puis nous le mettons en pratique.", .8)]),
+dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="Bienvenue sur la chaîne")], d=[
+ ("السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.", .8)]),
+dict(p=0, h="Tu es au bon endroit", e=[
+ dict(t="pt", q=0, x="Tu es curieux"),
+ dict(t="pt", q=1, x="Tu viens de te convertir"),
+ dict(t="pt", q=2, x="Tu veux réapprendre ta religion")], d=[
+ ("Si tu es curieux,", .25),
+ ("si tu viens de te convertir,", .25),
+ ("ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit.", .7),
+ ("Ici, on apprend l'islam depuis le début, pas à pas. L'islam sunnite, selon l'école malikite.", .5),
+ ("À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 1", x="Pourquoi apprendre<br>sa religion, et comment", s="Lecture guidée de la رِسَالَة d'Ibn Abî Zayd al-Qayrawânî")], d=[
  ("Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.", .9)]),
 
@@ -32,16 +34,16 @@ dict(p=1, h="Pour qui ce livre a-t-il été écrit ?", e=[
  s="Avant-propos, p. 7. رِسَالَة, postface. "+B, d=[
  ("Pourquoi a-t-il écrit ce livre ?", .5),
  ("Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée.", .6),
- ("À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je vous lis ses mots.", .5),
+ ("À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots.", .5),
  ("« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions, et aux adultes qui en ont besoin. »", .8),
- ("C'est donc un livre pour commencer, quel que soit notre âge.", .9)]),
+ ("C'est donc un livre pour commencer, quel que soit ton âge.", .9)]),
 
 dict(p=2, h="Le savoir, dans le Coran", e=[
  dict(t="cit", q=1, a="اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ", f="« Lis, au nom de ton Seigneur qui a créé. »"),
  dict(t="cit", q=3, a="عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ", f="« A enseigné à l'homme ce qu'il ne savait pas. »")],
  s="Coran, sourate 96, versets 1 et 5. Trad. M. Hamidullah", d=[
  ("Deuxième partie : la place du savoir. Commençons par le Coran.", .5),
- ("Voici le début de la sourate quatre-vingt-seize. Regardez le verset à l'écran.", 2.0),
+ ("Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran.", 2.0),
  ("En voici le sens : « Lis, au nom de ton Seigneur qui a créé. »", .7),
  ("Et voici le cinquième verset.", 2.0),
  ("Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas.", .6),
@@ -78,7 +80,7 @@ dict(p=2, h="Le mot à retenir", e=[
  dict(t="mot", q=0, a="عِلْم", f="la science, le savoir"), dict(t="rep", q=1)],
  s="Mot tiré des passages lus", d=[
  ("Un mot est revenu dans tous ces passages : عِلْم. C'est la science, le savoir.", .8),
- ("Écoutez, puis répétez : عِلْم.", 3.0), ("Encore une fois : عِلْم.", 3.0)]),
+ ("Écoute, puis répète : عِلْم.", 3.0), ("Encore une fois : عِلْم.", 3.0)]),
 
 dict(p=3, h="La demande faite à l'auteur", e=[
  dict(t="tri", q=1, m=[("الأَلْسِنَة", "« ce que les langues<br>doivent prononcer »", 2), ("القُلُوب", "« ce que les cœurs<br>doivent croire »", 3), ("الجَوَارِح", "« ce que les membres<br>doivent faire »", 4)])],
@@ -119,24 +121,24 @@ dict(p=4, h="Deux règles", e=[
  ("Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois.", .5),
  ("وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا.", .8),
  ("« Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. »", .7),
- ("Retenez bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.", .9)]),
+ ("Retiens bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.", .9)]),
 dict(p=4, h="Saluer", e=[
  dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="« Que le salut soit sur vous »"), dict(t="rep", q=1)],
  s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
  ("Voici la formule donnée par l'auteur : السَّلَامُ عَلَيْكُم. « Que le salut soit sur vous. »", .8),
- ("À vous. Répétez : السَّلَامُ عَلَيْكُم.", 4.0), ("Encore une fois : السَّلَامُ عَلَيْكُم.", 4.0)]),
+ ("À toi. Répète : السَّلَامُ عَلَيْكُم.", 4.0), ("Encore une fois : السَّلَامُ عَلَيْكُم.", 4.0)]),
 dict(p=4, h="Répondre", e=[
  dict(t="mot", q=0, a="وَعَلَيْكُمُ السَّلَام", f="« Et sur vous le salut »"), dict(t="rep", q=1)],
  s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
  ("Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le salut. »", .8),
- ("À vous. Répétez : وَعَلَيْكُمُ السَّلَام.", 4.0), ("Encore une fois : وَعَلَيْكُمُ السَّلَام.", 4.0)]),
+ ("À toi. Répète : وَعَلَيْكُمُ السَّلَام.", 4.0), ("Encore une fois : وَعَلَيْكُمُ السَّلَام.", 4.0)]),
 dict(p=4, h="La réponse la plus complète", e=[
  dict(t="mot", q=1, a="وَعَلَيْكُمُ السَّلَامُ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions »"), dict(t="rep", q=3)],
  s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
  ("L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction.", .5),
  ("وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .8),
  ("« Et sur vous le salut, la miséricorde de Dieu, et ses bénédictions. »", .7),
- ("À vous. Répétez lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 6.0)]),
+ ("À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 6.0)]),
 dict(p=4, h="Qui salue le premier ?", e=[
  dict(t="pt", q=1, x="« L'homme monté doit saluer le piéton »"),
  dict(t="pt", q=2, x="« Le piéton doit saluer celui qui est assis »"),
@@ -152,7 +154,7 @@ dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=3, r=4, x="Quels sont les trois domaines à apprendre ?", y="La langue, le cœur, les membres"),
  dict(t="qu", q=5, r=6, x="Saluer, répondre : lequel est obligatoire ?", y="Répondre")],
  s="Réponses : رِسَالَة, p. 10 et 130", d=[
- ("Terminons par trois questions. Je vous laisse à chaque fois un moment pour répondre.", .6),
+ ("Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre.", .6),
  ("Première question. Quel livre étudions-nous ?", 4.0), ("La réponse : الرِّسَالَة.", .8),
  ("Deuxième question. Quels sont les trois domaines à apprendre ?", 5.0), ("La langue, le cœur, et les membres.", .8),
  ("Troisième question. Saluer le premier, ou répondre au salut : lequel des deux est obligatoire ?", 5.0), ("C'est la réponse au salut.", .9)]),
@@ -161,11 +163,11 @@ dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=2, x="Répéter le salut et sa réponse"),
  dict(t="suite", q=3, n="Leçon 2", x="Chapitre 1 : « Dieu est une divinité unique »")],
  s="رِسَالَة, chapitre 1, p. 13. "+B, d=[
- ("Pour la prochaine fois, voici votre travail.", .4),
- ("Répétez le mot عِلْم, jusqu'à ce qu'il devienne familier.", .5),
- ("Et répétez le salut, avec sa réponse.", .6),
+ ("Pour la prochaine fois, voici ton travail.", .4),
+ ("Répète le mot عِلْم, jusqu'à ce qu'il devienne familier.", .5),
+ ("Et répète le salut, avec sa réponse.", .6),
  ("Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique.", .6),
- ("Merci pour votre attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
+ ("Merci pour ton attention. السَّلَامُ عَلَيْكُم.", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).

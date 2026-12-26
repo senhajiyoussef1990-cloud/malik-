@@ -4,11 +4,11 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُم. Bienvenue.
+السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.
 
-**Présentation**
+**Tu es au bon endroit**
 
-Ce cours présente l'islam depuis le début, pas à pas. Il s'adresse aux personnes curieuses, aux convertis, et aux musulmans qui veulent reprendre les bases. Nous suivons l'islam sunnite, selon l'école malikite. À chaque leçon, nous lisons un passage d'un livre de cette école. Nous le comprenons, puis nous le mettons en pratique.
+Si tu es curieux, si tu viens de te convertir, ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit. Ici, on apprend l'islam depuis le début, pas à pas. L'islam sunnite, selon l'école malikite. À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique.
 
 Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.
 
@@ -23,7 +23,7 @@ Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْ
 
 **Pour qui ce livre a-t-il été écrit ?**
 
-Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée. À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je vous lis ses mots. « Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions, et aux adultes qui en ont besoin. » C'est donc un livre pour commencer, quel que soit notre âge.
+Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet homme instruisait des adultes, mais aussi des enfants. Il voulait un livre à leur portée. À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots. « Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions, et aux adultes qui en ont besoin. » C'est donc un livre pour commencer, quel que soit ton âge.
 
 *Source : Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi*
 
@@ -32,7 +32,7 @@ Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet 
 
 **Le savoir, dans le Coran**
 
-Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Regardez le verset à l'écran. [silence 2 s] En voici le sens : « Lis, au nom de ton Seigneur qui a créé. » Et voici le cinquième verset. [silence 2 s] Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas. Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
+Deuxième partie : la place du savoir. Commençons par le Coran. Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran. [silence 2 s] En voici le sens : « Lis, au nom de ton Seigneur qui a créé. » Et voici le cinquième verset. [silence 2 s] Il dit que اللَّه a enseigné à l'homme ce qu'il ne savait pas. Notre livre commence d'ailleurs par cette même idée. Dans sa première page, l'auteur loue اللَّه, qui a appris à l'homme ce qu'il ne savait pas.
 
 *Source : Coran, sourate 96, versets 1 et 5. Trad. M. Hamidullah*
 
@@ -56,7 +56,7 @@ Apprendre est-il obligatoire ? L'auteur répond, au chapitre quarante. طَلَ�
 
 **Le mot à retenir**
 
-Un mot est revenu dans tous ces passages : عِلْم. C'est la science, le savoir. Écoutez, puis répétez : عِلْم. [silence 3 s] Encore une fois : عِلْم. [silence 3 s]
+Un mot est revenu dans tous ces passages : عِلْم. C'est la science, le savoir. Écoute, puis répète : عِلْم. [silence 3 s] Encore une fois : عِلْم. [silence 3 s]
 
 *Source : Mot tiré des passages lus*
 
@@ -86,25 +86,25 @@ Voici maintenant l'ordre du livre. C'est celui que nous suivrons. D'abord la foi
 
 **Deux règles**
 
-Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois. وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا. « Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. » Retenez bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.
+Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois. وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا. « Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. » Retiens bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
 **Saluer**
 
-Voici la formule donnée par l'auteur : السَّلَامُ عَلَيْكُم. « Que le salut soit sur vous. » À vous. Répétez : السَّلَامُ عَلَيْكُم. [silence 4 s] Encore une fois : السَّلَامُ عَلَيْكُم. [silence 4 s]
+Voici la formule donnée par l'auteur : السَّلَامُ عَلَيْكُم. « Que le salut soit sur vous. » À toi. Répète : السَّلَامُ عَلَيْكُم. [silence 4 s] Encore une fois : السَّلَامُ عَلَيْكُم. [silence 4 s]
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
 **Répondre**
 
-Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le salut. » À vous. Répétez : وَعَلَيْكُمُ السَّلَام. [silence 4 s] Encore une fois : وَعَلَيْكُمُ السَّلَام. [silence 4 s]
+Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le salut. » À toi. Répète : وَعَلَيْكُمُ السَّلَام. [silence 4 s] Encore une fois : وَعَلَيْكُمُ السَّلَام. [silence 4 s]
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
 **La réponse la plus complète**
 
-L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction. وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. « Et sur vous le salut, la miséricorde de Dieu, et ses bénédictions. » À vous. Répétez lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 6 s]
+L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction. وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. « Et sur vous le salut, la miséricorde de Dieu, et ses bénédictions. » À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 6 s]
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
@@ -119,13 +119,13 @@ L'auteur ajoute quelques règles de politesse. Celui qui est sur une monture sal
 
 **Vérifions**
 
-Terminons par trois questions. Je vous laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quels sont les trois domaines à apprendre ? [silence 5 s] La langue, le cœur, et les membres. Troisième question. Saluer le premier, ou répondre au salut : lequel des deux est obligatoire ? [silence 5 s] C'est la réponse au salut.
+Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quels sont les trois domaines à apprendre ? [silence 5 s] La langue, le cœur, et les membres. Troisième question. Saluer le premier, ou répondre au salut : lequel des deux est obligatoire ? [silence 5 s] C'est la réponse au salut.
 
 *Source : Réponses : رِسَالَة, p. 10 et 130*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici votre travail. Répétez le mot عِلْم, jusqu'à ce qu'il devienne familier. Et répétez le salut, avec sa réponse. Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique. Merci pour votre attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète le mot عِلْم, jusqu'à ce qu'il devienne familier. Et répète le salut, avec sa réponse. Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique. Merci pour ton attention. السَّلَامُ عَلَيْكُم. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 

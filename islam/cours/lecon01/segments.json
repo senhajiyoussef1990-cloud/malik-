@@ -2,25 +2,37 @@
  {
   "id": "t00p0",
   "scene": 0,
-  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue.",
-  "silence": 0.9
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue sur la chaîne.",
+  "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Ce cours présente l'islam depuis le début, pas à pas. Il s'adresse aux personnes curieuses, aux convertis, et aux musulmans qui veulent reprendre les bases.",
-  "silence": 0.5
+  "texte": "Si tu es curieux,",
+  "silence": 0.25
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Nous suivons l'islam sunnite, selon l'école malikite.",
-  "silence": 0.5
+  "texte": "si tu viens de te convertir,",
+  "silence": 0.25
  },
  {
   "id": "t01p2",
   "scene": 1,
-  "texte": "À chaque leçon, nous lisons un passage d'un livre de cette école. Nous le comprenons, puis nous le mettons en pratique.",
+  "texte": "ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit.",
+  "silence": 0.7
+ },
+ {
+  "id": "t01p3",
+  "scene": 1,
+  "texte": "Ici, on apprend l'islam depuis le début, pas à pas. L'islam sunnite, selon l'école malikite.",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p4",
+  "scene": 1,
+  "texte": "À chaque leçon, on lit un passage d'un vrai livre, on le comprend, puis on le met en pratique.",
   "silence": 0.8
  },
  {
@@ -68,7 +80,7 @@
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je vous lis ses mots.",
+  "texte": "À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots.",
   "silence": 0.5
  },
  {
@@ -80,7 +92,7 @@
  {
   "id": "t04p4",
   "scene": 4,
-  "texte": "C'est donc un livre pour commencer, quel que soit notre âge.",
+  "texte": "C'est donc un livre pour commencer, quel que soit ton âge.",
   "silence": 0.9
  },
  {
@@ -92,7 +104,7 @@
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Voici le début de la sourate quatre-vingt-seize. Regardez le verset à l'écran.",
+  "texte": "Voici le début de la sourate quatre-vingt-seize. Regarde le verset à l'écran.",
   "silence": 2.0
  },
  {
@@ -224,7 +236,7 @@
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Écoutez, puis répétez : عِلْم.",
+  "texte": "Écoute, puis répète : عِلْم.",
   "silence": 3.0
  },
  {
@@ -362,7 +374,7 @@
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Retenez bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.",
+  "texte": "Retiens bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.",
   "silence": 0.9
  },
  {
@@ -374,7 +386,7 @@
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "À vous. Répétez : السَّلَامُ عَلَيْكُم.",
+  "texte": "À toi. Répète : السَّلَامُ عَلَيْكُم.",
   "silence": 4.0
  },
  {
@@ -392,7 +404,7 @@
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "À vous. Répétez : وَعَلَيْكُمُ السَّلَام.",
+  "texte": "À toi. Répète : وَعَلَيْكُمُ السَّلَام.",
   "silence": 4.0
  },
  {
@@ -422,7 +434,7 @@
  {
   "id": "t16p3",
   "scene": 16,
-  "texte": "À vous. Répétez lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "texte": "À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 6.0
  },
  {
@@ -452,7 +464,7 @@
  {
   "id": "t18p0",
   "scene": 18,
-  "texte": "Terminons par trois questions. Je vous laisse à chaque fois un moment pour répondre.",
+  "texte": "Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre.",
   "silence": 0.6
  },
  {
@@ -494,19 +506,19 @@
  {
   "id": "t19p0",
   "scene": 19,
-  "texte": "Pour la prochaine fois, voici votre travail.",
+  "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4
  },
  {
   "id": "t19p1",
   "scene": 19,
-  "texte": "Répétez le mot عِلْم, jusqu'à ce qu'il devienne familier.",
+  "texte": "Répète le mot عِلْم, jusqu'à ce qu'il devienne familier.",
   "silence": 0.5
  },
  {
   "id": "t19p2",
   "scene": 19,
-  "texte": "Et répétez le salut, avec sa réponse.",
+  "texte": "Et répète le salut, avec sa réponse.",
   "silence": 0.6
  },
  {
@@ -518,7 +530,7 @@
  {
   "id": "t19p4",
   "scene": 19,
-  "texte": "Merci pour votre attention. السَّلَامُ عَلَيْكُم.",
+  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
   "silence": 2.0
  }
 ]

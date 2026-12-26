@@ -47,7 +47,7 @@ function render(t){let k=D.scenes.findLastIndex(s=>t>=s.t);if(k<0)k=0;let i=D.sc
   if(e.t=='rep'){let j=-1;for(let q=e.q;S(i,q);q++)if(t>=S(i,q).t)j=q;let s=j<0?null:S(i,j),v=s?cl((t-s.t-s.dur)/(s.sil-.2)):0;x=[s&&t>s.t+s.dur?(v<1?1:0):0,Math.round(v*420)]}return x})
  let g=JSON.stringify([st,ks,c?c.t:0]);if(g==sig)return false;sig=g
  if(cur!=i)poser(i);$('z').style.opacity=out;$('s').textContent=b.s||'';$('s').style.opacity=out
- ;[...$('e').children].forEach((n,j)=>{let e=b.e[j],x=ks[j];if(e.t=='rep'){n.innerHTML=x[0]?`À vous de répéter<i style="width:${420-x[1]}px"></i>`:'';return}
+ ;[...$('e').children].forEach((n,j)=>{let e=b.e[j],x=ks[j];if(e.t=='rep'){n.innerHTML=x[0]?`À toi de répéter<i style="width:${420-x[1]}px"></i>`:'';return}
   if(e.t=='tri'){[...n.children].forEach((m,q)=>{m.style.opacity=.25*x[0]+.75*x[q+1];m.querySelector('.fr').style.opacity=x[q+1];m.querySelector('.ar').style.opacity=x[q+1]});return}
   vers(n,x[0]);if(e.t=='qu')n.querySelector('.r').style.opacity=x[1]})
  $('cap').innerHTML=c?'<div>'+c.m.map(m=>m.a?`<span style="font-size:43px;line-height:1">${m.s}</span>`:m.s).join(' ')+'</div>':'';return true}
