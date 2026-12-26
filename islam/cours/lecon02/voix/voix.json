@@ -1,0 +1,6250 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans la deuxième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 0.654,
+    "d": 0.2
+   },
+   {
+    "mot": "Bienvenue",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.222,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.402,
+    "d": 0.2
+   },
+   {
+    "mot": "deuxième",
+    "t": 2.562,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 2.862,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    31385
+   ],
+   [
+    false,
+    38585,
+    83461
+   ]
+  ],
+  "duree": 3.478,
+  "entendu": "Assalamu alaikum Bienvenue dans la deuxième leçon"
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.189,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.029,
+    "d": 0.2
+   },
+   {
+    "mot": "ouvrons",
+    "t": 1.049,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.469,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 1.609,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre",
+    "t": 1.989,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.609,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 2.749,
+    "d": 0.2
+   },
+   {
+    "mot": "livre.",
+    "t": 2.909,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.929,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 4.009,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.289,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.489,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 4.629,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120707
+   ]
+  ],
+  "duree": 5.029,
+  "entendu": "Aujourd'hui, nous ouvrons le premier chapitre de notre livre, il parle de la foi."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.133,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 0.233,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.413,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.533,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.713,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "connaîtras",
+    "t": 1.733,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.193,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 2.313,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.633,
+    "d": 0.2
+   },
+   {
+    "mot": "résume",
+    "t": 2.813,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 3.173,
+    "d": 0.2
+   },
+   {
+    "mot": "foi,",
+    "t": 3.423,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.673,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.313,
+    "d": 0.2
+   },
+   {
+    "mot": "sauras",
+    "t": 4.453,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.753,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 4.873,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.073,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe.",
+    "t": 5.273,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138066
+   ]
+  ],
+  "duree": 5.753,
+  "entendu": "À la fin de cette leçon, tu connaitras la phrase qui résume cette fois et tu sauras la dire en arabe."
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, un petit rappel. Deux questions sur la leçon précédente.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.604,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 0.684,
+    "d": 0.2
+   },
+   {
+    "mot": "rappel.",
+    "t": 0.824,
+    "d": 0.2
+   },
+   {
+    "mot": "Deux",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "questions",
+    "t": 2.124,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.484,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.744,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 2.884,
+    "d": 0.2
+   },
+   {
+    "mot": "précédente.",
+    "t": 3.124,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93687
+   ]
+  ],
+  "duree": 3.904,
+  "entendu": "D'abord, un petit rappel, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Que veut dire le mot عِلْم ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 0.134,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 0.254,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.434,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.554,
+    "d": 0.2
+   },
+   {
+    "mot": "عِلْم",
+    "t": 0.982,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22364
+   ],
+   [
+    true,
+    23564,
+    37451
+   ]
+  ],
+  "duree": 1.56,
+  "entendu": "Que veut dire le mot ?"
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "C'est la science, le savoir.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.133,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.233,
+    "d": 0.2
+   },
+   {
+    "mot": "science,",
+    "t": 0.353,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.173,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir.",
+    "t": 1.433,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54863
+   ]
+  ],
+  "duree": 2.286,
+  "entendu": "C'est la science, le savoir."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Saluer le premier, est-ce obligatoire, ou recommandé ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Saluer",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.438,
+    "d": 0.2
+   },
+   {
+    "mot": "premier,",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.478,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire,",
+    "t": 1.758,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.398,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandé",
+    "t": 2.918,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86574
+   ]
+  ],
+  "duree": 3.607,
+  "entendu": "saluer le premier S obligatoire ou recommandé."
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "C'est recommandé. Ce qui est obligatoire, c'est de répondre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandé.",
+    "t": 0.22,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 1.2,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.38,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.56,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire,",
+    "t": 1.66,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.46,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.54,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.6,
+    "d": 0.2
+   },
+   {
+    "mot": "répondre.",
+    "t": 2.7,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82392
+   ]
+  ],
+  "duree": 3.433,
+  "entendu": "C'est recommandé. Ce qui est obligatoire, c'est de répondre."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Ouvrons",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.417,
+    "d": 0.2
+   },
+   {
+    "mot": "livre.",
+    "t": 0.537,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.357,
+    "d": 0.2
+   },
+   {
+    "mot": "titre",
+    "t": 1.437,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.717,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 1.917,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre",
+    "t": 2.237,
+    "d": 0.2
+   },
+   {
+    "mot": "annonce",
+    "t": 2.777,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.217,
+    "d": 0.2
+   },
+   {
+    "mot": "quoi",
+    "t": 3.357,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.577,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 3.777,
+    "d": 0.2
+   },
+   {
+    "mot": "agit.",
+    "t": 3.917,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102658
+   ]
+  ],
+  "duree": 4.277,
+  "entendu": "ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Ce sont des « propositions que la bouche doit exprimer, et auxquelles le cœur doit croire. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.192,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.352,
+    "d": 0.2
+   },
+   {
+    "mot": "propositions",
+    "t": 0.492,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.152,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.292,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche",
+    "t": 1.432,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 1.752,
+    "d": 0.2
+   },
+   {
+    "mot": "exprimer,",
+    "t": 1.892,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.592,
+    "d": 0.2
+   },
+   {
+    "mot": "auxquelles",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.292,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 3.492,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 3.732,
+    "d": 0.2
+   },
+   {
+    "mot": "croire.",
+    "t": 3.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109618
+   ]
+  ],
+  "duree": 4.567,
+  "entendu": "Ce sont des propositions que la bouche doit exprimer et auquel le cœur doit croire."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Et voici les premiers mots du chapitre.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.566,
+    "d": 0.2
+   },
+   {
+    "mot": "premiers",
+    "t": 0.706,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 1.066,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.326,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre.",
+    "t": 1.466,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47182
+   ]
+  ],
+  "duree": 1.966,
+  "entendu": "Et voici les premiers mots du chapitre."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "الإِيمَانُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "بِالقَلْبِ",
+    "t": 0.591,
+    "d": 0.2
+   },
+   {
+    "mot": "وَالنُّطْقُ",
+    "t": 1.181,
+    "d": 0.2
+   },
+   {
+    "mot": "بِاللِّسَانِ",
+    "t": 1.772,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    56694
+   ]
+  ],
+  "duree": 2.362,
+  "entendu": "الإيمان بالقلب والنطق باللسان"
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "« La croyance, que le cœur doit contenir, et la bouche proclamer. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "croyance,",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.788,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 1.448,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 1.728,
+    "d": 0.2
+   },
+   {
+    "mot": "contenir,",
+    "t": 1.948,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.198,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.208,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche",
+    "t": 3.328,
+    "d": 0.2
+   },
+   {
+    "mot": "proclamer.",
+    "t": 3.578,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104840
+   ]
+  ],
+  "duree": 4.368,
+  "entendu": "la croyance que le cœur doit contenir et la bouche proclamée."
+ },
+ {
+  "id": "t03p5",
+  "scene": 3,
+  "texte": "Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Retiens",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cet",
+    "t": 0.43,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre",
+    "t": 0.61,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.27,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 1.35,
+    "d": 0.2
+   },
+   {
+    "mot": "croit,",
+    "t": 1.59,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.23,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.37,
+    "d": 0.2
+   },
+   {
+    "mot": "langue",
+    "t": 2.49,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.73,
+    "d": 0.2
+   },
+   {
+    "mot": "dit.",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "Les",
+    "t": 3.61,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.73,
+    "d": 0.2
+   },
+   {
+    "mot": "vont",
+    "t": 3.97,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble.",
+    "t": 4.09,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111608
+   ]
+  ],
+  "duree": 4.65,
+  "entendu": "Retient cet ordre, le cœur croit et la langue le dit, les deux vont ensemble."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "contient",
+    "t": 0.3,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.7,
+    "d": 0.2
+   },
+   {
+    "mot": "foi",
+    "t": 0.9,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 2.06,
+    "d": 0.2
+   },
+   {
+    "mot": "note",
+    "t": 2.2,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.46,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 2.62,
+    "d": 0.2
+   },
+   {
+    "mot": "rappelle",
+    "t": 2.86,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.18,
+    "d": 0.2
+   },
+   {
+    "mot": "célèbre",
+    "t": 3.38,
+    "d": 0.2
+   },
+   {
+    "mot": "conversation.",
+    "t": 3.76,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 5.08,
+    "d": 0.2
+   },
+   {
+    "mot": "ange",
+    "t": 5.16,
+    "d": 0.2
+   },
+   {
+    "mot": "Gabriel",
+    "t": 5.26,
+    "d": 0.2
+   },
+   {
+    "mot": "interroge",
+    "t": 5.64,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.24,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 6.36,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 7.001,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 7.467,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 7.933,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 8.399,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    166833
+   ],
+   [
+    true,
+    168033,
+    212748
+   ]
+  ],
+  "duree": 8.864,
+  "entendu": "Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le prophète."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Il lui demande ce qu'est la foi. La réponse tient en six points.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.782,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.922,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.982,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 1.082,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "réponse",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "tient",
+    "t": 2.402,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.882,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 3.132,
+    "d": 0.2
+   },
+   {
+    "mot": "points.",
+    "t": 3.302,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87398
+   ]
+  ],
+  "duree": 3.642,
+  "entendu": "Il lui demande ce qu'est la foi. La réponse tient en six points."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "« La foi consiste à croire en Dieu. »",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "foi",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "consiste",
+    "t": 0.344,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.784,
+    "d": 0.2
+   },
+   {
+    "mot": "croire",
+    "t": 1.024,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.364,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 1.484,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    42828
+   ]
+  ],
+  "duree": 1.784,
+  "entendu": "La foi consiste à croire en Dieu."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "« Ses anges. »",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Ses",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "anges.",
+    "t": 0.242,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    17330
+   ]
+  ],
+  "duree": 0.722,
+  "entendu": "C'est Ange !"
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "« Ses livres. »",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Ses",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livres.",
+    "t": 0.25,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15439
+   ]
+  ],
+  "duree": 0.643,
+  "entendu": "C'est livre."
+ },
+ {
+  "id": "t04p5",
+  "scene": 4,
+  "texte": "« Ses messagers. »",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Ses",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "messagers.",
+    "t": 0.25,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    19016
+   ]
+  ],
+  "duree": 0.792,
+  "entendu": "C'est messager."
+ },
+ {
+  "id": "t04p6",
+  "scene": 4,
+  "texte": "Au « Jour Dernier. »",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Jour",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "Dernier.",
+    "t": 0.329,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    20867
+   ]
+  ],
+  "duree": 0.869,
+  "entendu": "Au jour dernier..."
+ },
+ {
+  "id": "t04p7",
+  "scene": 4,
+  "texte": "Et « à croire à la prédestination, du mal comme du bien. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "croire",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.601,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.681,
+    "d": 0.2
+   },
+   {
+    "mot": "prédestination,",
+    "t": 0.801,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.701,
+    "d": 0.2
+   },
+   {
+    "mot": "mal",
+    "t": 2.541,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 2.801,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.041,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 3.221,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    85469
+   ]
+  ],
+  "duree": 3.561,
+  "entendu": "et à croire à la prédestination du mal comme du bien."
+ },
+ {
+  "id": "t04p8",
+  "scene": 4,
+  "texte": "Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend : la foi en Dieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Six",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "points,",
+    "t": 0.258,
+    "d": 0.2
+   },
+   {
+    "mot": "donc.",
+    "t": 0.858,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 0.878,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.358,
+    "d": 0.2
+   },
+   {
+    "mot": "étudierons",
+    "t": 1.518,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.138,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.438,
+    "d": 0.2
+   },
+   {
+    "mot": "un.",
+    "t": 2.658,
+    "d": 0.2
+   },
+   {
+    "mot": "Aujourd'",
+    "t": 3.378,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.998,
+    "d": 0.2
+   },
+   {
+    "mot": "prenons",
+    "t": 4.118,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.478,
+    "d": 0.2
+   },
+   {
+    "mot": "premier,",
+    "t": 4.598,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 5.438,
+    "d": 0.2
+   },
+   {
+    "mot": "dont",
+    "t": 5.618,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 5.898,
+    "d": 0.2
+   },
+   {
+    "mot": "dépend",
+    "t": 6.118,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.938,
+    "d": 0.2
+   },
+   {
+    "mot": "foi",
+    "t": 7.058,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 7.318,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 7.658,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    193504
+   ]
+  ],
+  "duree": 8.063,
+  "entendu": "6 points, donc nous les étudierons un par un. Aujourd'hui, nous prenons le premier, celui dont tout dépend, la foi en Dieu."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Que faut-il croire en premier ? Écoute la première affirmation du livre.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.263,
+    "d": 0.2
+   },
+   {
+    "mot": "croire",
+    "t": 0.423,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.803,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 0.903,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute",
+    "t": 2.043,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.403,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 2.543,
+    "d": 0.2
+   },
+   {
+    "mot": "affirmation",
+    "t": 2.863,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.463,
+    "d": 0.2
+   },
+   {
+    "mot": "livre.",
+    "t": 3.623,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    96080
+   ]
+  ],
+  "duree": 4.003,
+  "entendu": "Que faut-il croire en premier ? Écoute la première affirmation du livre."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "أَنَّ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهَ",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَٰهٌ",
+    "t": 0.725,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاحِدٌ",
+    "t": 1.087,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 1.449,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَٰهَ",
+    "t": 1.812,
+    "d": 0.2
+   },
+   {
+    "mot": "غَيْرُهُ",
+    "t": 2.174,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    60875
+   ]
+  ],
+  "duree": 2.536,
+  "entendu": "أن الله إله واحد لا إله غير"
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "« Dieu est une divinité unique. » Et : « il n'y en a point d'autre. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.343,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.563,
+    "d": 0.2
+   },
+   {
+    "mot": "divinité",
+    "t": 0.743,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 1.343,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.763,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.323,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.943,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.043,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.103,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.203,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 3.403,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.603,
+    "d": 0.2
+   },
+   {
+    "mot": "autre.",
+    "t": 3.803,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99427
+   ]
+  ],
+  "duree": 4.143,
+  "entendu": "Dieu est une divinité unique et il n'y en a point d'autre."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Tout le reste du chapitre part de là : un seul Dieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tout",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.346,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.606,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre",
+    "t": 0.886,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 1.446,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.766,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 1.946,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.966,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 3.266,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 3.506,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95185
+   ]
+  ],
+  "duree": 3.966,
+  "entendu": "Tout le reste du chapitre part de là, un seul Dieu."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "L'auteur précise aussitôt ce que veut dire « unique ».",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "précise",
+    "t": 0.335,
+    "d": 0.2
+   },
+   {
+    "mot": "aussitôt",
+    "t": 0.875,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.335,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.475,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 1.615,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.775,
+    "d": 0.2
+   },
+   {
+    "mot": "unique",
+    "t": 1.995,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    64209
+   ]
+  ],
+  "duree": 2.675,
+  "entendu": "l'auteur précise aussitôt ce que veut dire unique."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "وَلَا",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "شَبِيهَ",
+    "t": 0.349,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 0.699,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَا",
+    "t": 1.048,
+    "d": 0.2
+   },
+   {
+    "mot": "نَظِيرَ",
+    "t": 1.397,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 1.746,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَا",
+    "t": 2.096,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَدَ",
+    "t": 2.445,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 2.794,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَا",
+    "t": 3.143,
+    "d": 0.2
+   },
+   {
+    "mot": "وَالِدَ",
+    "t": 3.493,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 3.842,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَا",
+    "t": 4.191,
+    "d": 0.2
+   },
+   {
+    "mot": "صَاحِبَةَ",
+    "t": 4.54,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 4.89,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَا",
+    "t": 5.239,
+    "d": 0.2
+   },
+   {
+    "mot": "شَرِيكَ",
+    "t": 5.588,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 5.937,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    150881
+   ]
+  ],
+  "duree": 6.287,
+  "entendu": "ولا شديه له ولا مظير له ولا ولد له ولا ولد له ولا صاحبة له ولا شريك له"
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "« Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne, et point d'associé. »",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.227,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil,",
+    "t": 0.547,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 1.427,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.527,
+    "d": 0.2
+   },
+   {
+    "mot": "égal,",
+    "t": 1.647,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 2.427,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.527,
+    "d": 0.2
+   },
+   {
+    "mot": "fils",
+    "t": 2.777,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.307,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.487,
+    "d": 0.2
+   },
+   {
+    "mot": "père,",
+    "t": 3.737,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 4.467,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.627,
+    "d": 0.2
+   },
+   {
+    "mot": "compagne,",
+    "t": 4.877,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.507,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 5.647,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.847,
+    "d": 0.2
+   },
+   {
+    "mot": "associé.",
+    "t": 6.097,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    154722
+   ]
+  ],
+  "duree": 6.447,
+  "entendu": "Il n'a point de pareil, point d'égal, point de fil, ni de paire, point de compagnie et point d'associer."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Personne n'est comme lui, et personne ne partage sa divinité.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Personne",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.524,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 0.604,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 0.764,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.004,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 1.664,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.044,
+    "d": 0.2
+   },
+   {
+    "mot": "partage",
+    "t": 2.304,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.804,
+    "d": 0.2
+   },
+   {
+    "mot": "divinité.",
+    "t": 2.924,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86012
+   ]
+  ],
+  "duree": 3.584,
+  "entendu": "Personne n'est comme lui et personne ne partage sa divinité."
+ },
+ {
+  "id": "t06p4",
+  "scene": 6,
+  "texte": "La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. »",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "note",
+    "t": 0.317,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.497,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.657,
+    "d": 0.2
+   },
+   {
+    "mot": "cite",
+    "t": 0.917,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 1.217,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.497,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran,",
+    "t": 1.747,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.257,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.357,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 2.477,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante",
+    "t": 2.897,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.187,
+    "d": 0.2
+   },
+   {
+    "mot": "Rien",
+    "t": 3.877,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.217,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.357,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.437,
+    "d": 0.2
+   },
+   {
+    "mot": "Sa",
+    "t": 4.687,
+    "d": 0.2
+   },
+   {
+    "mot": "semblance.",
+    "t": 4.937,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130091
+   ]
+  ],
+  "duree": 5.42,
+  "entendu": "La note du livre cite ici le courant, dans la sourate 42, rien n'est à s'assemblance."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "D'où viennent ces paroles ? Du Coran.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 0.184,
+    "d": 0.2
+   },
+   {
+    "mot": "viennent",
+    "t": 0.284,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 0.584,
+    "d": 0.2
+   },
+   {
+    "mot": "paroles",
+    "t": 0.784,
+    "d": 0.2
+   },
+   {
+    "mot": "Du",
+    "t": 1.184,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran.",
+    "t": 2.004,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    59130
+   ]
+  ],
+  "duree": 2.464,
+  "entendu": "d'où viennent ces paroles du courant."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Une note du livre renvoie ici à la sourate cent douze.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "note",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.618,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.819,
+    "d": 0.2
+   },
+   {
+    "mot": "renvoie",
+    "t": 1.178,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 1.919,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.198,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.399,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 2.458,
+    "d": 0.2
+   },
+   {
+    "mot": "cent",
+    "t": 2.919,
+    "d": 0.2
+   },
+   {
+    "mot": "douze.",
+    "t": 3.078,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90684
+   ]
+  ],
+  "duree": 3.779,
+  "entendu": "Une note du livre renvoie ici à la sourate 112."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Elle",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 0.422,
+    "d": 0.2
+   },
+   {
+    "mot": "versets.",
+    "t": 0.572,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute",
+    "t": 1.732,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.172,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.312,
+    "d": 0.2
+   },
+   {
+    "mot": "entier,",
+    "t": 2.472,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.512,
+    "d": 0.2
+   },
+   {
+    "mot": "suivant",
+    "t": 3.572,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.952,
+    "d": 0.2
+   },
+   {
+    "mot": "texte",
+    "t": 4.052,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.492,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.492,
+    "d": 0.2
+   },
+   {
+    "mot": "écran.",
+    "t": 4.552,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    117403
+   ]
+  ],
+  "duree": 4.892,
+  "entendu": "Elle a 4 versets. Écoute-la en entier, en suivant le texte à l'écran."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. »",
+  "silence": 1.0,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.485,
+    "d": 0.2
+   },
+   {
+    "mot": "sens",
+    "t": 0.605,
+    "d": 0.2
+   },
+   {
+    "mot": "Dis",
+    "t": 0.865,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.525,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.045,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 2.447,
+    "d": 0.2
+   },
+   {
+    "mot": "Unique.",
+    "t": 3.249,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 4.167,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 4.969,
+    "d": 0.2
+   },
+   {
+    "mot": "Seul",
+    "t": 5.219,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.48,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 5.72,
+    "d": 0.2
+   },
+   {
+    "mot": "imploré",
+    "t": 5.92,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 6.42,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 6.58,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.74,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 6.86,
+    "d": 0.2
+   },
+   {
+    "mot": "désirons.",
+    "t": 6.96,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 8.08,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 8.22,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 8.34,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 8.38,
+    "d": 0.2
+   },
+   {
+    "mot": "engendré,",
+    "t": 8.6,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 9.48,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 9.58,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 9.64,
+    "d": 0.2
+   },
+   {
+    "mot": "été",
+    "t": 9.78,
+    "d": 0.2
+   },
+   {
+    "mot": "engendré",
+    "t": 10.0,
+    "d": 0.2
+   },
+   {
+    "mot": "non",
+    "t": 10.44,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 10.54,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 11.42,
+    "d": 0.2
+   },
+   {
+    "mot": "nul",
+    "t": 11.48,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 11.78,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 11.92,
+    "d": 0.2
+   },
+   {
+    "mot": "égal",
+    "t": 11.98,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 12.2,
+    "d": 0.2
+   },
+   {
+    "mot": "Lui.",
+    "t": 12.34,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57520
+   ],
+   [
+    true,
+    58720,
+    70778
+   ],
+   [
+    false,
+    77978,
+    92809
+   ],
+   [
+    true,
+    100009,
+    112067
+   ],
+   [
+    false,
+    119267,
+    305272
+   ]
+  ],
+  "duree": 12.72,
+  "entendu": "En voici le sens, dit, il est, Allah, unique, Allah, le seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus, et nul n'est égal à lui."
+ },
+ {
+  "id": "t07p4",
+  "scene": 7,
+  "texte": "Compare avec la phrase du livre : ni enfant, ni père, ni égal. L'auteur suit le Coran.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Compare",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 0.726,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.946,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 1.866,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 1.926,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 2.666,
+    "d": 0.2
+   },
+   {
+    "mot": "père,",
+    "t": 2.766,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.506,
+    "d": 0.2
+   },
+   {
+    "mot": "égal.",
+    "t": 3.646,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 4.686,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 4.846,
+    "d": 0.2
+   },
+   {
+    "mot": "suit",
+    "t": 5.026,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.266,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran.",
+    "t": 5.516,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139335
+   ]
+  ],
+  "duree": 5.806,
+  "entendu": "Compare avec la phrase du livre, ni enfant, ni père, ni égal. L'auteur suit le courant."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Le livre continue.",
+  "silence": 0.3,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "continue.",
+    "t": 0.42,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    27831
+   ]
+  ],
+  "duree": 1.16,
+  "entendu": "Le livre continue."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "لَيْسَ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "لِأَوَّلِيَّتِهِ",
+    "t": 0.669,
+    "d": 0.2
+   },
+   {
+    "mot": "ابْتِدَاءٌ",
+    "t": 1.338,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَا",
+    "t": 2.006,
+    "d": 0.2
+   },
+   {
+    "mot": "لِآخِرِيَّتِهِ",
+    "t": 2.675,
+    "d": 0.2
+   },
+   {
+    "mot": "انْقِضَاءٌ",
+    "t": 3.344,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    96304
+   ]
+  ],
+  "duree": 4.013,
+  "entendu": "ليس لأوليته اكتداء ولا لآخريته انقضاء"
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "« Il n'a point de commencement, ni de fin. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.266,
+    "d": 0.2
+   },
+   {
+    "mot": "point",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "commencement,",
+    "t": 0.687,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 1.186,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.006,
+    "d": 0.2
+   },
+   {
+    "mot": "fin.",
+    "t": 2.186,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    60636
+   ]
+  ],
+  "duree": 2.526,
+  "entendu": "Il n'a point de commencement ni de fin."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Tout ce que nous voyons autour de nous commence un jour, puis finit. Dieu, non.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tout",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.309,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 0.409,
+    "d": 0.2
+   },
+   {
+    "mot": "voyons",
+    "t": 0.529,
+    "d": 0.2
+   },
+   {
+    "mot": "autour",
+    "t": 0.849,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.049,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.229,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 1.389,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.709,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 2.029,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 2.609,
+    "d": 0.2
+   },
+   {
+    "mot": "finit.",
+    "t": 2.859,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 3.689,
+    "d": 0.2
+   },
+   {
+    "mot": "non.",
+    "t": 3.889,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    106769
+   ]
+  ],
+  "duree": 4.449,
+  "entendu": "Tout ce que nous voyons autour de nous commence un jour, puis finit. Dieu, non."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Le mot de cette leçon est وَاحِد. Il veut dire : un, unique.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.125,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.325,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.465,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.045,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاحِد",
+    "t": 1.491,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.655,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 2.801,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.001,
+    "d": 0.2
+   },
+   {
+    "mot": "un,",
+    "t": 3.321,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 4.021,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34576
+   ],
+   [
+    true,
+    35776,
+    56530
+   ],
+   [
+    false,
+    63730,
+    116659
+   ]
+  ],
+  "duree": 4.861,
+  "entendu": "Le mot de cette leçon est « WAHED ». Il veut dire « Un unique »."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Écoute, puis répète : وَاحِد.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Écoute,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 0.727,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 1.007,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاحِد",
+    "t": 1.947,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39528
+   ],
+   [
+    true,
+    46728,
+    67482
+   ]
+  ],
+  "duree": 2.812,
+  "entendu": "Écoute, puis répète. WAHID !"
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Encore une fois : وَاحِد.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاحِد",
+    "t": 1.244,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22668
+   ],
+   [
+    true,
+    29868,
+    50593
+   ]
+  ],
+  "duree": 2.108,
+  "entendu": "Encore une fois ? WAHID !"
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. Que peut-on savoir de Dieu ? L'auteur donne une règle.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.475,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.535,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.015,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.255,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir",
+    "t": 2.395,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.695,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.915,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 3.975,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 4.195,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 4.475,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.675,
+    "d": 0.2
+   },
+   {
+    "mot": "règle.",
+    "t": 4.835,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    127559
+   ]
+  ],
+  "duree": 5.315,
+  "entendu": "Quatrième partie. Que peut-on savoir de Dieu ? L'auteur donne une règle."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "يَعْتَبِرُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "المُتَفَكِّرُونَ",
+    "t": 0.584,
+    "d": 0.2
+   },
+   {
+    "mot": "بِآيَاتِهِ",
+    "t": 1.168,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَا",
+    "t": 1.753,
+    "d": 0.2
+   },
+   {
+    "mot": "يَتَفَكَّرُونَ",
+    "t": 2.337,
+    "d": 0.2
+   },
+   {
+    "mot": "فِي",
+    "t": 2.921,
+    "d": 0.2
+   },
+   {
+    "mot": "مَائِيَّةِ",
+    "t": 3.505,
+    "d": 0.2
+   },
+   {
+    "mot": "ذَاتِهِ",
+    "t": 4.09,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    112173
+   ]
+  ],
+  "duree": 4.674,
+  "entendu": "يعتبر المتفكرون بآياته ولا يتفكرون في مائية ذاته"
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "« Ceux qui réfléchissent tirent un enseignement de ses signes. Ils ne peuvent approfondir son essence. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Ceux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.424,
+    "d": 0.2
+   },
+   {
+    "mot": "réfléchissent",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "tirent",
+    "t": 1.304,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.924,
+    "d": 0.2
+   },
+   {
+    "mot": "enseignement",
+    "t": 2.004,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.564,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.814,
+    "d": 0.2
+   },
+   {
+    "mot": "signes.",
+    "t": 2.844,
+    "d": 0.2
+   },
+   {
+    "mot": "Ils",
+    "t": 3.844,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.124,
+    "d": 0.2
+   },
+   {
+    "mot": "peuvent",
+    "t": 4.284,
+    "d": 0.2
+   },
+   {
+    "mot": "approfondir",
+    "t": 4.524,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.244,
+    "d": 0.2
+   },
+   {
+    "mot": "essence.",
+    "t": 5.384,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    145535
+   ]
+  ],
+  "duree": 6.064,
+  "entendu": "Ceux qui réfléchissent tirent un enseignement de ces signes. Ils ne peuvent approfondir son essence."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Il y a donc deux choses. Réfléchir aux signes de Dieu : oui.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.267,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 0.347,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "choses.",
+    "t": 0.747,
+    "d": 0.2
+   },
+   {
+    "mot": "Réfléchir",
+    "t": 2.007,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 2.257,
+    "d": 0.2
+   },
+   {
+    "mot": "signes",
+    "t": 2.507,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.967,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 3.147,
+    "d": 0.2
+   },
+   {
+    "mot": "oui.",
+    "t": 4.007,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102890
+   ]
+  ],
+  "duree": 4.287,
+  "entendu": "Il y a donc deux choses. Réfléchir au signe de Dieu. Oui."
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "Mais percer ce qu'il est en lui-même, l'esprit humain ne le peut pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "percer",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.868,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.028,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.108,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.248,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.348,
+    "d": 0.2
+   },
+   {
+    "mot": "même,",
+    "t": 1.468,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.268,
+    "d": 0.2
+   },
+   {
+    "mot": "esprit",
+    "t": 2.508,
+    "d": 0.2
+   },
+   {
+    "mot": "humain",
+    "t": 2.828,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.328,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.468,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.588,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 3.728,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    98780
+   ]
+  ],
+  "duree": 4.116,
+  "entendu": "mais percez ce qu'il est en lui-même, l'esprit humain ne le peut pas."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Le livre parle ensuite de la science de Dieu, avec une image très simple.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "ensuite",
+    "t": 0.79,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.11,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.35,
+    "d": 0.2
+   },
+   {
+    "mot": "science",
+    "t": 1.47,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.75,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 1.99,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.25,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.95,
+    "d": 0.2
+   },
+   {
+    "mot": "image",
+    "t": 3.19,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 3.51,
+    "d": 0.2
+   },
+   {
+    "mot": "simple.",
+    "t": 3.79,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103444
+   ]
+  ],
+  "duree": 4.31,
+  "entendu": "Le livre parle ensuite de la science de Dieu avec une image très simple."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "« Aucune feuille ne tombe sans qu'il la connaisse. »",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Aucune",
+    "t": 0.03,
+    "d": 0.2
+   },
+   {
+    "mot": "feuille",
+    "t": 0.39,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.731,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.251,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.451,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.59,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.67,
+    "d": 0.2
+   },
+   {
+    "mot": "connaisse.",
+    "t": 1.831,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58261
+   ]
+  ],
+  "duree": 2.428,
+  "entendu": "Aucune feuille ne tombe sans qu'il la connaisse."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Ce sont presque les mots du Coran, dans la sourate six. Et ce qu'il sait ne s'arrête pas aux feuilles des arbres.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.198,
+    "d": 0.2
+   },
+   {
+    "mot": "presque",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 1.038,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.258,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran,",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.878,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.478,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 2.638,
+    "d": 0.2
+   },
+   {
+    "mot": "six.",
+    "t": 2.888,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 4.618,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 4.758,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.898,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 4.998,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.258,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 5.418,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête",
+    "t": 5.578,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.798,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 5.998,
+    "d": 0.2
+   },
+   {
+    "mot": "feuilles",
+    "t": 6.178,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 6.478,
+    "d": 0.2
+   },
+   {
+    "mot": "arbres.",
+    "t": 6.618,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    172273
+   ]
+  ],
+  "duree": 7.178,
+  "entendu": "Ce sont presque les mots du Coran, dans la sourate 6. Et ce qu'il sait ne s'arrête pas aux feuilles des arbres."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Dieu sait aussi ce que chacun porte en lui. L'auteur reprend ici un verset de la sourate cinquante. Écoute.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.675,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.995,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.295,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun",
+    "t": 1.415,
+    "d": 0.2
+   },
+   {
+    "mot": "porte",
+    "t": 1.675,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.035,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 2.215,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 2.895,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 3.115,
+    "d": 0.2
+   },
+   {
+    "mot": "reprend",
+    "t": 3.335,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 3.735,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.995,
+    "d": 0.2
+   },
+   {
+    "mot": "verset",
+    "t": 4.195,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.515,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.615,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 4.735,
+    "d": 0.2
+   },
+   {
+    "mot": "cinquante.",
+    "t": 5.135,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute.",
+    "t": 6.215,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    165472
+   ]
+  ],
+  "duree": 6.895,
+  "entendu": "Dieu, c'est aussi ce que chacun porte en lui. L'auteur reprend ici un verset de la sourate cinquante. Écoute."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "En voici le sens : « Nous avons effectivement créé l'homme, et Nous savons ce que son âme lui suggère, et Nous sommes plus près de lui que sa veine jugulaire. »",
+  "silence": 1.0,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.485,
+    "d": 0.2
+   },
+   {
+    "mot": "sens",
+    "t": 0.625,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 1.285,
+    "d": 0.2
+   },
+   {
+    "mot": "avons",
+    "t": 1.345,
+    "d": 0.2
+   },
+   {
+    "mot": "effectivement",
+    "t": 1.605,
+    "d": 0.2
+   },
+   {
+    "mot": "créé",
+    "t": 2.085,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.705,
+    "d": 0.2
+   },
+   {
+    "mot": "homme,",
+    "t": 2.805,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.005,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 3.385,
+    "d": 0.2
+   },
+   {
+    "mot": "savons",
+    "t": 3.505,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.945,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.045,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.185,
+    "d": 0.2
+   },
+   {
+    "mot": "âme",
+    "t": 4.325,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 4.645,
+    "d": 0.2
+   },
+   {
+    "mot": "suggère,",
+    "t": 4.765,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.385,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 5.825,
+    "d": 0.2
+   },
+   {
+    "mot": "sommes",
+    "t": 5.925,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 6.145,
+    "d": 0.2
+   },
+   {
+    "mot": "près",
+    "t": 6.365,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.565,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 6.705,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.905,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 7.105,
+    "d": 0.2
+   },
+   {
+    "mot": "veine",
+    "t": 7.285,
+    "d": 0.2
+   },
+   {
+    "mot": "jugulaire.",
+    "t": 7.525,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    200982
+   ]
+  ],
+  "duree": 8.374,
+  "entendu": "En voici le sens, nous avons effectivement créé l'homme et nous savons ce que son âme lui suggère et nous sommes plus près de lui que sa veine jugulaire."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "veine",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "jugulaire,",
+    "t": 0.399,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.339,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.499,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 1.579,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.799,
+    "d": 0.2
+   },
+   {
+    "mot": "cou.",
+    "t": 2.049,
+    "d": 0.2
+   },
+   {
+    "mot": "Rien",
+    "t": 3.259,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.439,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.559,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.679,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.779,
+    "d": 0.2
+   },
+   {
+    "mot": "penses",
+    "t": 3.899,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.379,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 4.419,
+    "d": 0.2
+   },
+   {
+    "mot": "échappe.",
+    "t": 4.559,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121899
+   ]
+  ],
+  "duree": 5.079,
+  "entendu": "La veine jugulaire, c'est celle du coup. Rien de ce que tu penses ne lui échappe."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Comment connaître Dieu, alors ? Par ses noms. Le livre dit qu'à lui « appartiennent les noms les plus beaux ». En voici trois, tirés de cette page.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Comment",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "connaître",
+    "t": 0.22,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.66,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 0.88,
+    "d": 0.2
+   },
+   {
+    "mot": "Par",
+    "t": 1.74,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.0,
+    "d": 0.2
+   },
+   {
+    "mot": "noms.",
+    "t": 2.18,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 3.2,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 3.44,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 3.72,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.86,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 3.92,
+    "d": 0.2
+   },
+   {
+    "mot": "appartiennent",
+    "t": 4.02,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.56,
+    "d": 0.2
+   },
+   {
+    "mot": "noms",
+    "t": 4.72,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.94,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 5.06,
+    "d": 0.2
+   },
+   {
+    "mot": "beaux",
+    "t": 5.2,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 6.02,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 6.2,
+    "d": 0.2
+   },
+   {
+    "mot": "trois,",
+    "t": 6.5,
+    "d": 0.2
+   },
+   {
+    "mot": "tirés",
+    "t": 7.2,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 7.42,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 7.5,
+    "d": 0.2
+   },
+   {
+    "mot": "page.",
+    "t": 7.66,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    195849
+   ]
+  ],
+  "duree": 8.16,
+  "entendu": "Comment connaître Dieu alors ? Par ses noms. Le livre dit qu'à lui appartiennent les noms les plus beaux. En voici trois, tirés de cette page."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "السَّمِيع. L'Entendant.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "السَّمِيع",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 1.109,
+    "d": 0.2
+   },
+   {
+    "mot": "Entendant.",
+    "t": 1.26,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    19410
+   ],
+   [
+    false,
+    26610,
+    43279
+   ]
+  ],
+  "duree": 1.803,
+  "entendu": "As-Samiya l'entendant."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "البَصِير. Le Voyant.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "البَصِير",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.151,
+    "d": 0.2
+   },
+   {
+    "mot": "Voyant.",
+    "t": 1.321,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    20417
+   ],
+   [
+    false,
+    27617,
+    46578
+   ]
+  ],
+  "duree": 1.941,
+  "entendu": "Le voyant"
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "القَدِير. Le Tout-Puissant.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "القَدِير",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.08,
+    "d": 0.2
+   },
+   {
+    "mot": "Tout",
+    "t": 1.23,
+    "d": 0.2
+   },
+   {
+    "mot": "Puissant.",
+    "t": 1.45,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    18714
+   ],
+   [
+    false,
+    25914,
+    50641
+   ]
+  ],
+  "duree": 2.11,
+  "entendu": "Al Qadir Le tout puissant"
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Cinquième partie : la pratique. Le cœur croit en un Dieu unique. Que dit la langue ?",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.278,
+    "d": 0.2
+   },
+   {
+    "mot": "pratique.",
+    "t": 1.358,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.838,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 2.918,
+    "d": 0.2
+   },
+   {
+    "mot": "croit",
+    "t": 3.158,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.738,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 4.038,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 5.118,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 5.358,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.498,
+    "d": 0.2
+   },
+   {
+    "mot": "langue",
+    "t": 5.658,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    146362
+   ]
+  ],
+  "duree": 6.098,
+  "entendu": "Cinquième partie, la pratique. Le cœur croit en un Dieu unique. Que dit la langue ?"
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "لَا",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَٰهَ",
+    "t": 0.351,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَّا",
+    "t": 0.702,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 1.053,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    33689
+   ]
+  ],
+  "duree": 1.404,
+  "entendu": "لا إله إلا الله"
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Cette phrase a deux moitiés. La première : il n'y a pas de divinité.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Cette",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 0.242,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.822,
+    "d": 0.2
+   },
+   {
+    "mot": "moitiés.",
+    "t": 1.072,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 2.122,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.182,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.282,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.322,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.362,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.542,
+    "d": 0.2
+   },
+   {
+    "mot": "divinité.",
+    "t": 3.682,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103720
+   ]
+  ],
+  "duree": 4.322,
+  "entendu": "Cette phrase a deux moitié. La première, il n'y a pas de divinité."
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "La seconde : sauf Dieu.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "seconde",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "sauf",
+    "t": 1.18,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 1.66,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52563
+   ]
+  ],
+  "duree": 2.19,
+  "entendu": "La seconde, sauf Dieu."
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Notre livre la traduit ainsi : « Il n'y a d'autre divinité que Dieu. »",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Notre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.244,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.664,
+    "d": 0.2
+   },
+   {
+    "mot": "traduit",
+    "t": 0.884,
+    "d": 0.2
+   },
+   {
+    "mot": "ainsi",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.384,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.464,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.524,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.604,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.604,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 2.854,
+    "d": 0.2
+   },
+   {
+    "mot": "divinité",
+    "t": 3.104,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.584,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 3.744,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99462
+   ]
+  ],
+  "duree": 4.144,
+  "entendu": "Notre livre la traduit ainsi et il n'y a d'autres divinités que Dieu."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Le livre la cite à plusieurs moments de la vie du musulman.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.44,
+    "d": 0.2
+   },
+   {
+    "mot": "cite",
+    "t": 0.66,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.9,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 1.04,
+    "d": 0.2
+   },
+   {
+    "mot": "moments",
+    "t": 1.34,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.72,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.92,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 2.06,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.22,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman.",
+    "t": 2.38,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71990
+   ]
+  ],
+  "duree": 3.0,
+  "entendu": "Le livre la cite à plusieurs moments de la vie du musulman."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Elle termine l'appel à la prière.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Elle",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "termine",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "appel",
+    "t": 0.83,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.21,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.43,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 1.53,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54444
+   ]
+  ],
+  "duree": 2.268,
+  "entendu": "Elle termine l'appel à la prière."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Elle est recommandée après les prières, à la fin des formules de louange.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Elle",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandée",
+    "t": 0.249,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.789,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.969,
+    "d": 0.2
+   },
+   {
+    "mot": "prières,",
+    "t": 1.109,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.649,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.209,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 2.289,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.449,
+    "d": 0.2
+   },
+   {
+    "mot": "formules",
+    "t": 2.589,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.989,
+    "d": 0.2
+   },
+   {
+    "mot": "louange.",
+    "t": 3.089,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88589
+   ]
+  ],
+  "duree": 3.691,
+  "entendu": "Elle est recommandée après les prières à la fin des formules de louange."
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Et on la dit auprès de celui qui va mourir, pour la lui rappeler.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.399,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.449,
+    "d": 0.2
+   },
+   {
+    "mot": "auprès",
+    "t": 0.649,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.009,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 1.129,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.409,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 1.609,
+    "d": 0.2
+   },
+   {
+    "mot": "mourir,",
+    "t": 1.749,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.289,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.489,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.649,
+    "d": 0.2
+   },
+   {
+    "mot": "rappeler.",
+    "t": 2.809,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    81820
+   ]
+  ],
+  "duree": 3.409,
+  "entendu": "et on l'a dit auprès de celui qui va mourir pour la lui rappeler."
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écouter.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Apprenons",
+    "t": 0.093,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.493,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.613,
+    "d": 0.2
+   },
+   {
+    "mot": "prononcer.",
+    "t": 0.673,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 1.913,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.993,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 2.173,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 2.313,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.593,
+    "d": 0.2
+   },
+   {
+    "mot": "curiosité,",
+    "t": 2.793,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.673,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 3.733,
+    "d": 0.2
+   },
+   {
+    "mot": "simplement",
+    "t": 3.933,
+    "d": 0.2
+   },
+   {
+    "mot": "écouter.",
+    "t": 4.333,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    122708
+   ]
+  ],
+  "duree": 5.113,
+  "entendu": "Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écouter."
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "À toi. Répète : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 4.5,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "Répète",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَٰهَ",
+    "t": 2.244,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَّا",
+    "t": 2.595,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.946,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    38234
+   ],
+   [
+    true,
+    45434,
+    79123
+   ]
+  ],
+  "duree": 3.297,
+  "entendu": "A toi, répète. La ilahe illa Allah."
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Encore une fois : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 4.5,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 1.244,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَٰهَ",
+    "t": 1.595,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَّا",
+    "t": 1.946,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.297,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22668
+   ],
+   [
+    true,
+    29868,
+    63557
+   ]
+  ],
+  "duree": 2.648,
+  "entendu": "Encore une fois ?"
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Une dernière fois : لَا إِلَٰهَ إِلَّا اللَّهُ.",
+  "silence": 4.5,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dernière",
+    "t": 0.179,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.479,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 1.299,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَٰهَ",
+    "t": 1.65,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَّا",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.352,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    23984
+   ],
+   [
+    true,
+    31184,
+    64873
+   ]
+  ],
+  "duree": 2.703,
+  "entendu": "Une dernière fois."
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Terminons",
+    "t": 0.05,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.49,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "questions.",
+    "t": 0.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33836
+   ]
+  ],
+  "duree": 1.41,
+  "entendu": "Terminons par trois questions."
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Dieu a-t-il un égal, ou un associé ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.311,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.691,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 2.031,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.151,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.271,
+    "d": 0.2
+   },
+   {
+    "mot": "égal,",
+    "t": 2.371,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.731,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.371,
+    "d": 0.2
+   },
+   {
+    "mot": "associé",
+    "t": 3.511,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99014
+   ]
+  ],
+  "duree": 4.126,
+  "entendu": "Première question, Dieu a-t-il un égal ou un associé ?"
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Non. Ni égal, ni associé.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Ni",
+    "t": 0.777,
+    "d": 0.2
+   },
+   {
+    "mot": "égal,",
+    "t": 1.037,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 1.877,
+    "d": 0.2
+   },
+   {
+    "mot": "associé.",
+    "t": 2.077,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66692
+   ]
+  ],
+  "duree": 2.779,
+  "entendu": "Non, ni égal, ni associé."
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Que veut dire le mot وَاحِد ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.763,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 2.123,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 2.283,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.483,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 2.603,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاحِد",
+    "t": 3.033,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71597
+   ],
+   [
+    true,
+    72797,
+    93551
+   ]
+  ],
+  "duree": 3.898,
+  "entendu": "Deuxième question. Que veut dire le mot ? Warhead."
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Un, unique.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Un,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 0.262,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    32678
+   ]
+  ],
+  "duree": 1.362,
+  "entendu": "Un unique."
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Peut-on percer l'essence de Dieu ?",
+  "silence": 5.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Peut",
+    "t": 1.321,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "percer",
+    "t": 1.661,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.021,
+    "d": 0.2
+   },
+   {
+    "mot": "essence",
+    "t": 2.101,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.321,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.501,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    70647
+   ]
+  ],
+  "duree": 2.944,
+  "entendu": "Troisième question, peut-on percer l'essence de Dieu ?"
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Non. Mais on réfléchit à ses signes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 0.977,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.297,
+    "d": 0.2
+   },
+   {
+    "mot": "réfléchit",
+    "t": 1.397,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.997,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.247,
+    "d": 0.2
+   },
+   {
+    "mot": "signes.",
+    "t": 2.257,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68406
+   ]
+  ],
+  "duree": 2.85,
+  "entendu": "Non. Mais on réfléchit à ces signes."
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "prochaine",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 0.521,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 1.541,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "travail.",
+    "t": 1.961,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65488
+   ]
+  ],
+  "duree": 2.729,
+  "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Répète la phrase que tu viens d'apprendre, en pensant à son sens.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.444,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 0.564,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.864,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.044,
+    "d": 0.2
+   },
+   {
+    "mot": "viens",
+    "t": 1.164,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.364,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre,",
+    "t": 1.484,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.904,
+    "d": 0.2
+   },
+   {
+    "mot": "pensant",
+    "t": 2.324,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.724,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.824,
+    "d": 0.2
+   },
+   {
+    "mot": "sens.",
+    "t": 2.964,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86827
+   ]
+  ],
+  "duree": 3.618,
+  "entendu": "répète la phrase que tu viens d'apprendre en pensant à son sens."
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et réécoute la sourate cent douze, plusieurs fois.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "réécoute",
+    "t": 0.256,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.756,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 0.896,
+    "d": 0.2
+   },
+   {
+    "mot": "cent",
+    "t": 1.296,
+    "d": 0.2
+   },
+   {
+    "mot": "douze,",
+    "t": 1.496,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 1.696,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 2.456,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    70942
+   ]
+  ],
+  "duree": 2.956,
+  "entendu": "et réécoute la sourate 112 plusieurs fois."
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon trois, nous continuerons ce chapitre, avec la parole de Dieu, et ses envoyés.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.321,
+    "d": 0.2
+   },
+   {
+    "mot": "trois,",
+    "t": 0.571,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.141,
+    "d": 0.2
+   },
+   {
+    "mot": "continuerons",
+    "t": 1.181,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.861,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre,",
+    "t": 2.021,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.621,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.181,
+    "d": 0.2
+   },
+   {
+    "mot": "parole",
+    "t": 3.361,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.661,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 3.881,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.181,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 4.601,
+    "d": 0.2
+   },
+   {
+    "mot": "envoyés.",
+    "t": 4.741,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130554
+   ]
+  ],
+  "duree": 5.44,
+  "entendu": "Dans la Leçon 3, nous continuerons ce chapitre avec la parole de Dieu et Ses envoyés."
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Merci pour ton attention. السَّلَامُ عَلَيْكُم.",
+  "silence": 2.0,
+  "mots": [
+   {
+    "mot": "Merci",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.331,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.571,
+    "d": 0.2
+   },
+   {
+    "mot": "attention.",
+    "t": 0.711,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُم",
+    "t": 2.347,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33427
+   ],
+   [
+    true,
+    40627,
+    72012
+   ]
+  ],
+  "duree": 3.001,
+  "entendu": "Merci pour ton attention. Assalamu alaikum"
+ }
+]
