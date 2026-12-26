@@ -2,193 +2,163 @@
  {
   "id": "a1",
   "scene": 1,
-  "texte": "Un inconnu entre. Ses habits sont très blancs. Ses cheveux, très noirs. Et personne ne le connaît !",
-  "silence": 0.35
+  "texte": "Qui était l'homme aux habits blancs ?",
+  "silence": 0.7
  },
  {
   "id": "a2",
   "scene": 1,
-  "texte": "Il pose des questions… et les réponses donnent le plan de toute la religion.",
-  "silence": 0.4
+  "texte": "Un jour, un inconnu se présente devant le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم. Ses questions, et les réponses qu'il reçoit, résument la religion.",
+  "silence": 0.7
  },
  {
   "id": "b1",
   "scene": 2,
-  "texte": "السَّلَامُ عَلَيْكُم, et bienvenue en classe ! Installe-toi, je te raconte.",
+  "texte": "السَّلَامُ عَلَيْكُم. Bienvenue dans cette cinquième leçon.",
   "silence": 0.4
+ },
+ {
+  "id": "b2",
+  "scene": 2,
+  "texte": "Ce récit nous vient de عُمَر, compagnon du Prophète. Il est transmis dans le recueil authentique de مُسْلِم.",
+  "silence": 0.7
  },
  {
   "id": "c1",
   "scene": 3,
-  "texte": "Ce jour-là, les compagnons sont assis avec le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم.",
-  "silence": 0.25
+  "texte": "L'homme porte des habits d'une grande blancheur. Ses cheveux sont très noirs. On ne voit sur lui aucune trace de voyage. Et pourtant, personne ne le connaît.",
+  "silence": 0.5
  },
  {
   "id": "c2",
   "scene": 3,
-  "texte": "L'homme s'assoit tout près de lui. Chose étrange : aucune trace de voyage. Alors, d'où vient-il ?",
-  "silence": 0.45
+  "texte": "Il s'assoit tout près du Prophète, et il l'interroge.",
+  "silence": 0.7
  },
  {
   "id": "d1",
   "scene": 4,
-  "texte": "Première question : informe-moi sur l'islam. La réponse ? Cinq actes.",
-  "silence": 0.25
+  "texte": "Sa première question porte sur l'islam. La réponse tient en cinq actes.",
+  "silence": 0.4
  },
  {
   "id": "d2",
   "scene": 4,
-  "texte": "L'attestation de foi.",
-  "silence": 0.1
+  "texte": "Attester qu'il n'y a de dieu que اللَّه, et que مُحَمَّد est Son messager.",
+  "silence": 0.3
  },
  {
   "id": "d3",
   "scene": 4,
-  "texte": "La prière.",
-  "silence": 0.1
+  "texte": "Accomplir la prière.",
+  "silence": 0.3
  },
  {
   "id": "d4",
   "scene": 4,
-  "texte": "L'aumône.",
-  "silence": 0.1
+  "texte": "Donner l'aumône obligatoire.",
+  "silence": 0.3
  },
  {
   "id": "d5",
   "scene": 4,
-  "texte": "Le jeûne de رَمَضَان.",
-  "silence": 0.1
+  "texte": "Jeûner le mois de رَمَضَان.",
+  "silence": 0.3
  },
  {
   "id": "d6",
   "scene": 4,
-  "texte": "Et le pèlerinage, pour celui qui en a la capacité.",
-  "silence": 0.25
+  "texte": "Et faire le pèlerinage, si l'on en a la capacité.",
+  "silence": 0.6
  },
  {
   "id": "d7",
   "scene": 4,
-  "texte": "Voilà le premier étage : الإِسْلَام. C'est ce que l'on fait.",
-  "silence": 0.45
+  "texte": "C'est le premier degré : الإِسْلَام. Il concerne ce que l'on fait.",
+  "silence": 0.8
  },
  {
   "id": "e1",
   "scene": 5,
-  "texte": "Deuxième question : et la foi ?",
-  "silence": 0.25
+  "texte": "La deuxième question porte sur la foi. Elle consiste à croire en six choses.",
+  "silence": 0.4
  },
  {
   "id": "e2",
   "scene": 5,
-  "texte": "Croire en اللَّه.",
-  "silence": 0.1
+  "texte": "Croire en اللَّه, en Ses anges, en Ses livres, en Ses messagers, au Jour dernier, et au destin.",
+  "silence": 0.6
  },
  {
   "id": "e3",
   "scene": 5,
-  "texte": "En Ses anges.",
-  "silence": 0.1
- },
- {
-  "id": "e4",
-  "scene": 5,
-  "texte": "En Ses livres.",
-  "silence": 0.1
- },
- {
-  "id": "e5",
-  "scene": 5,
-  "texte": "En Ses messagers.",
-  "silence": 0.1
- },
- {
-  "id": "e6",
-  "scene": 5,
-  "texte": "Au Jour dernier.",
-  "silence": 0.1
- },
- {
-  "id": "e7",
-  "scene": 5,
-  "texte": "Et au destin.",
-  "silence": 0.25
- },
- {
-  "id": "e8",
-  "scene": 5,
-  "texte": "Deuxième étage : الإِيمَان. C'est ce que l'on croit.",
-  "silence": 0.45
+  "texte": "C'est le deuxième degré : الإِيمَان. Il concerne ce que l'on croit.",
+  "silence": 0.8
  },
  {
   "id": "f1",
   "scene": 6,
-  "texte": "Troisième question : et l'excellence ? Écoute bien, c'est magnifique.",
-  "silence": 0.35
+  "texte": "La troisième question porte sur l'excellence. La réponse tient en une phrase.",
+  "silence": 0.6
  },
  {
   "id": "f2",
   "scene": 6,
   "texte": "Que tu adores اللَّه comme si tu Le voyais. Car si tu ne Le vois pas, Lui te voit.",
-  "silence": 0.6
+  "silence": 1.2
  },
  {
   "id": "f3",
   "scene": 6,
-  "texte": "Troisième étage : الإِحْسَان. C'est la qualité du cœur.",
-  "silence": 0.45
+  "texte": "C'est le troisième degré : الإِحْسَان. Il concerne la présence du cœur.",
+  "silence": 0.8
  },
  {
   "id": "g1",
   "scene": 7,
-  "texte": "Puis l'homme s'en va. Alors… qui était-ce ?",
-  "silence": 1.1
- },
- {
-  "id": "g2",
-  "scene": 7,
-  "texte": "L'ange جِبْرِيل, venu leur enseigner leur religion !",
-  "silence": 0.6
- },
- {
-  "id": "h0",
-  "scene": 8,
-  "texte": "À toi ! Répète après moi.",
-  "silence": 0.3
+  "texte": "Observons l'ordre. On part de ce qui se voit : les actes. On passe à ce que l'on croit. Et l'on arrive à ce que اللَّه seul connaît : le cœur.",
+  "silence": 0.9
  },
  {
   "id": "h1",
   "scene": 8,
-  "texte": "إِسْلَام.",
-  "silence": 2.0
+  "texte": "Alors, qui était cet homme ?",
+  "silence": 1.0
  },
  {
   "id": "h2",
   "scene": 8,
-  "texte": "إِيمَان.",
-  "silence": 2.0
+  "texte": "Après son départ, le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم, donna la réponse. C'était l'ange جِبْرِيل, venu leur enseigner leur religion.",
+  "silence": 1.0
  },
  {
-  "id": "h3",
-  "scene": 8,
-  "texte": "إِحْسَان.",
-  "silence": 2.0
+  "id": "i0",
+  "scene": 9,
+  "texte": "Retenons trois mots, à répéter après moi.",
+  "silence": 0.5
  },
  {
   "id": "i1",
   "scene": 9,
-  "texte": "Petit jeu ! Croire aux anges, c'est quel étage ? Un, deux, ou trois ?",
-  "silence": 3.2
+  "texte": "الإِسْلَام.",
+  "silence": 2.0
  },
  {
   "id": "i2",
   "scene": 9,
-  "texte": "Le deuxième ! La foi. Bravo !",
-  "silence": 0.4
+  "texte": "الإِيمَان.",
+  "silence": 2.0
+ },
+ {
+  "id": "i3",
+  "scene": 9,
+  "texte": "الإِحْسَان.",
+  "silence": 2.0
  },
  {
   "id": "j1",
   "scene": 10,
-  "texte": "Demain : les cinq piliers, en une minute. Abonne-toi, et à demain en classe !",
-  "silence": 1.0
+  "texte": "Dans la prochaine leçon, nous étudierons les cinq piliers, un par un.",
+  "silence": 1.6
  }
 ]

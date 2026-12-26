@@ -8,7 +8,7 @@ import numpy as np
 
 p = argparse.ArgumentParser()
 p.add_argument("segments"); p.add_argument("sortie")
-p.add_argument("--voix", default="en-AU-WilliamMultilingualNeural"); p.add_argument("--arabe", default="en-AU-WilliamMultilingualNeural"); p.add_argument("--debit", default="-2%")
+p.add_argument("--voix", default="en-AU-WilliamMultilingualNeural"); p.add_argument("--arabe", default="en-AU-WilliamMultilingualNeural"); p.add_argument("--debit", default="-8%")
 a = p.parse_args(); HZ = 24000
 sortie = Path(a.sortie); sortie.mkdir(parents=True, exist_ok=True)
 segs = json.loads(Path(a.segments).read_text())
