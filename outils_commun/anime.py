@@ -132,7 +132,7 @@ def decode(L, D):
     v, m, s = vae(); Z = [None]
     v.decoder.mid_block.register_forward_hook(lambda q, i, o: o[..., Z[0][0]:Z[0][1], Z[0][2]:Z[0][3]].clone())        # le milieu du décodeur voit toute l'image, la suite seulement la zone
     for x in B:
-        t0 = time.time(); y = torch.load(f"{D}/{x['nom']}.pt"); fond = cadre(x["image"], x["l"], x["h"], x.get("gris")).astype(np.float32); z = Z[0] = (0, y.shape[3], 0, y.shape[4]) if x.get("entier") else zone(y)
+        t0 = time.time(); y = torch.load(f"{D}/{x['nom']}.pt"); fond = cadre(x["image"], x["l"], x["h"], x.get("gris")).astype(np.float32); z = Z[0] = (0, y.shape[3], 0, y.shape[4]) if x.get("entier") else tuple(x["zone"]) if x.get("zone") else zone(y)
         y = v.decode((y * s + m).to(T), return_dict=False)[0].float(); y = ((y[0].permute(1, 2, 3, 0).clamp(-1, 1) + 1) * 127.5).numpy()[..., ::-1]; os.makedirs(f"{D}/{x['nom']}", exist_ok=True); h, b, g, d = (k * 16 for k in z)
         M = np.ones((b - h, d - g), np.float32); R = 28                                                              # bord fondu, sauf contre le bord de l'image
         for k in range(R):

@@ -29,15 +29,15 @@ class Plan:
         (y0, y1, x0, x1), A, B = f; X, Y = s.X[:y1 - y0, :x1 - x0], s.Y[:y1 - y0, :x1 - x0]; G0 = -(1 - u) * u * A + u * u * B; G1 = (1 - u) ** 2 * A - u * (1 - u) * B
         a, b = (cv2.remap(s.V[k][y0:y1, x0:x1], X + G[..., 0], Y + G[..., 1], cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32) for k, G in ((i, G0), (i + 1, G1)))
         e = cv2.GaussianBlur(np.abs(a - b).max(2), (0, 0), 2); p = np.clip((e - 22) / 30, 0, 1)[..., None]; w = u * (1 - p) + (u > .5) * p; r = s.V[i if u < .5 else i + 1].copy(); r[y0:y1, x0:x1] = np.clip(a * (1 - w) + b * w, 0, 255).round().astype(np.uint8); return r          # là où les deux dessins ne s'accordent pas (bouche qui s'ouvre) : le plus proche, jamais un mélange
-Q = 4; VIT = np.arange(-4, 8); TOUR = .9                                                    # quarts d'image ; vitesses par 1/24 s
+Q = 4; VIT = np.arange(-4, 8); TOUR = 1.2                                                    # quarts d'image ; vitesses par 1/24 s
 def suivre(src, but, permis, cap, force=1.):
     """position (en images) à chaque 1/24 s : la bouche suit la voix, mais la vitesse ne change que peu à peu ; les demi-tours sont rares et amortis"""
-    N = (len(src) - 1) * Q + 1; g = np.arange(N) / Q; S = np.interp(g, np.arange(len(src)), src); T = len(but); nv = len(VIT); INF = 1e9; pv = np.array([.10 if v == 0 else .06 if abs(v) == 1 else .05 + .02 * -v if v < 0 else 0. if 2 <= v <= 5 else .05 for v in VIT])
+    N = (len(src) - 1) * Q + 1; g = np.arange(N) / Q; S = np.interp(g, np.arange(len(src)), src); T = len(but); nv = len(VIT); INF = 1e9; pv = np.array([.22 if v == 0 else .05 if abs(v) == 1 else .05 + .02 * -v if v < 0 else 0. if 2 <= v <= 5 else .05 for v in VIT])
     ok = lambda t: np.interp(g, np.arange(len(src)), permis[t].astype(float)) > .5
-    def emi(t): return force * np.abs(S - but[t]) * (.8 if but[t] > .12 else 1.6) + np.where(ok(t), 0, 4) + (0 if np.isnan(cap[t]) else .4 * np.abs(g - cap[t]) / max(4, permis[t].sum()))
+    def emi(t): return force * (np.abs(S - but[t]) * .8 if but[t] > .12 else np.maximum(0, S - .16) * 1.6) + np.where(ok(t), 0, 4) + (0 if np.isnan(cap[t]) else .4 * np.abs(g - cap[t]) / max(4, permis[t].sum()))
     C = np.full((nv, N), INF); C[:] = emi(0) * 2 + pv[:, None]; O = np.zeros((T, nv, N), np.int8)
     for t in range(1, T):
-        E = emi(t) * (4 if t >= T - 3 else 1); D = np.full((nv, N), INF)
+        E = emi(t) * (4 if t >= T - 5 else 1); D = np.full((nv, N), INF)
         for k, v in enumerate(VIT):
             best = np.full(N, INF); qui = np.zeros(N, np.int8)
             for dk in (-2, -1, 0, 1, 2):
