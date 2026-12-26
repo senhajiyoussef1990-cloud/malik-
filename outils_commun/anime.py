@@ -109,10 +109,13 @@ def petit(y):
     W = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "apercu_rgb.npy")); return (y[0].float().permute(1, 2, 3, 0).numpy() @ W[:-1] + W[-1]).clip(0, 255)
 
 def zone(y):
-    """partie de l'image qui bouge, en cases de 16 pixels : (haut, bas, gauche, droite), marge comprise"""
-    a = petit(y)[1:]; d = np.abs(a - np.median(a[:2], 0)).max(3); d = cv2.blur(d.max(0), (3, 3)); m = d > max(38., np.percentile(d, 10) * 1.6); h, l = m.shape; g = 3
-    li, co = np.flatnonzero(m.sum(1) >= 2), np.flatnonzero(m.sum(0) >= 2); pair = lambda a, b, n: (max(0, int(a) - g) // 2 * 2, min(n, (int(b) + 2 + g) // 2 * 2))
-    return (*pair(li[0], li[-1], h), *pair(co[0], co[-1], l)) if len(li) and len(co) else (0, h, 0, l)
+    """partie de l'image qui bouge, en cases de 16 pixels : (haut, bas, gauche, droite), marge comprise. Seuil fin d'abord, plus large si presque toute l'image frémit."""
+    a = petit(y)[1:]; d = np.abs(a - np.median(a[:2], 0)).max(3); d = cv2.blur(d.max(0), (3, 3)); h, l = d.shape; g = 4; pair = lambda a, b, n: (max(0, int(a) - g) // 2 * 2, min(n, (int(b) + 2 + g) // 2 * 2)); z = (0, h, 0, l)
+    for s in (17, 21, 26, 32, 38):
+        m = d > max(s, np.percentile(d, 10) * 1.6); li, co = np.flatnonzero(m.sum(1) >= 2), np.flatnonzero(m.sum(0) >= 2)
+        if len(li) and len(co): z = (*pair(li[0], li[-1], h), *pair(co[0], co[-1], l))
+        if (z[1] - z[0]) * (z[3] - z[2]) < .5 * h * l: break
+    return z
 
 def apercu(L, D):
     """petit film flou mais immédiat (une image sur quatre) : sert à juger le geste avant le long décodage."""
