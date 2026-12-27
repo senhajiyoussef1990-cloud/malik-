@@ -62,7 +62,7 @@ dict(p=3, h="Avec quoi ?", g=[["sol", 0]], e=[
  ("Troisième partie : les gestes. Et d'abord, avec quoi ? Avec ce qui se trouve à la surface du sol.", .5),
  ("مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ.", .8),
  ("« Terre, sable, pierre ou terrain salin. » Un terrain salin, c'est un sol où il y a du sel.", .6),
- ("Et cette terre doit être pure, c'est-à-dire sans saleté.", .9)]),
+ ("Et il faut une terre pure, c'est-à-dire sans saleté.", .9)]),
 dict(p=3, h="1. Les mains sur la terre", g=[["sol", 0], ["secouer", 4]], e=[
  dict(t="geste", q=2, a="يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="On pose ses deux mains sur le sol."),
  dict(t="pt", q=4, x="S'il reste de la poussière, on secoue légèrement les mains")],

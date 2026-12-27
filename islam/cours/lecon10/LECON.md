@@ -115,7 +115,7 @@ As-tu remarqué la phrase nouvelle ? قَدْ قَامَتِ الصَّلَاة�
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Que veut dire le mot الأَذَان ? [silence 4 s] L'appel à la prière. Deuxième question. Combien de fois dit-on la toute dernière phrase ? [silence 4 s] Une seule fois. Troisième question. Quelle prière a une phrase en plus dans son appel ? [silence 4 s] Celle de l'aube.
+Terminons par trois questions. Première question. Que veut dire le mot الأَذَان ? [silence 4 s] L'appel à la prière. Deuxième question. Combien de fois prononce-t-on la toute dernière phrase ? [silence 4 s] Une seule fois. Troisième question. Quelle prière a une phrase en plus dans son appel ? [silence 4 s] Celle de l'aube.
 
 *Source : Réponses : رِسَالَة, chapitre 9, p. 32*
 

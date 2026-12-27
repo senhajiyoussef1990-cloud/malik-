@@ -17,7 +17,7 @@ def attendues(texte):
         w = re.split(r"['’]", a[0].lower())[-1]; n = b[0].lower()
         if texte[a.end():b.start()].strip(" \u00a0") not in ("", "-") or n[0] not in V or re.fullmatch(NON, n) or w not in S or n in ("ou",) or (n == "et" and w != "vingt") or (n == "on" and w == "on"): continue
         if w == "tout" and n in ("est", "a"): continue
-        r.append((i, *S[w]))
+        c, k = S[w]; r.append((i, c, 2 if texte[a.end():b.start()] == "-" else k))      # « dit-on » : toujours obligatoire
     return [m[0] for m in M], r
 @functools.lru_cache(None)
 def sons(w): return re.sub(r"[ˈˌ\s\-‿\u200d]|\(.*?\)", "", subprocess.run(["espeak-ng", "-v", "fr", "-q", "--ipa", {"à": "a", "y": "i", "fils": "fisse", "tous": "tou", "plus": "plu", "six": "si"}.get(w.lower(), w)], capture_output=True, text=True).stdout)

@@ -120,12 +120,12 @@ dict(p=5, h="La phrase nouvelle", e=[
  ("À toi. " + QA + ".", 4.0)]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Que veut dire le mot الأَذَان ?", y="L'appel à la prière"),
- dict(t="qu", q=3, r=4, x="Combien de fois dit-on la toute dernière phrase ?", y="Une seule fois"),
+ dict(t="qu", q=3, r=4, x="Combien de fois prononce-t-on la toute dernière phrase ?", y="Une seule fois"),
  dict(t="qu", q=5, r=6, x="Quelle prière a une phrase en plus dans son appel ?", y="Celle de l'aube")],
  s="Réponses : رِسَالَة, chapitre 9, p. 32", d=[
  ("Terminons par trois questions.", .5),
  ("Première question. Que veut dire le mot الأَذَان ?", 4.0), ("L'appel à la prière.", .8),
- ("Deuxième question. Combien de fois dit-on la toute dernière phrase ?", 4.0), ("Une seule fois.", .8),
+ ("Deuxième question. Combien de fois prononce-t-on la toute dernière phrase ?", 4.0), ("Une seule fois.", .8),
  ("Troisième question. Quelle prière a une phrase en plus dans son appel ?", 4.0), ("Celle de l'aube.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=1, x="Réécouter l'appel en entier, en suivant les phrases"),
