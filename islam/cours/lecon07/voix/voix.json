@@ -1080,6 +1080,1116 @@
   "entendu": "Ces trois causes la rendent également obligatoire. Voyons-les une par une."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "La première s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.58,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 0.98,
+    "d": 0.2
+   },
+   {
+    "mot": "الجَنَابَة",
+    "t": 1.609,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.895,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.975,
+    "d": 0.2
+   },
+   {
+    "mot": "état",
+    "t": 3.055,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 3.235,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.395,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.475,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.575,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 3.715,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.995,
+    "d": 0.2
+   },
+   {
+    "mot": "intimité",
+    "t": 4.155,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 4.695,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.975,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 5.095,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.355,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 5.595,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 5.735,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37426
+   ],
+   [
+    true,
+    38626,
+    58619
+   ],
+   [
+    false,
+    65819,
+    148191
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.175,
+  "entendu": "La première s'appelle Al-Janada, c'est l'état où l'on est après l'intimité entre un mari et sa femme."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Après une relation intime, on fait le grand lavage, même si aucun liquide n'est sorti.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Après",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.254,
+    "d": 0.2
+   },
+   {
+    "mot": "relation",
+    "t": 0.454,
+    "d": 0.2
+   },
+   {
+    "mot": "intime,",
+    "t": 0.834,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.534,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.634,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.814,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 1.934,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage,",
+    "t": 2.154,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.994,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.094,
+    "d": 0.2
+   },
+   {
+    "mot": "aucun",
+    "t": 3.334,
+    "d": 0.2
+   },
+   {
+    "mot": "liquide",
+    "t": 3.554,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.934,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.014,
+    "d": 0.2
+   },
+   {
+    "mot": "sorti.",
+    "t": 4.074,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    107374
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.474,
+  "entendu": "Après une relation intime, on fait le grand lavage, même si aucun liquide n'est sorti."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "On le fait aussi quand un liquide jaillit du corps, au moment du plaisir. Cela peut arriver éveillé, ou pendant le sommeil.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.222,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.882,
+    "d": 0.2
+   },
+   {
+    "mot": "liquide",
+    "t": 1.062,
+    "d": 0.2
+   },
+   {
+    "mot": "jaillit",
+    "t": 1.382,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "corps,",
+    "t": 1.822,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.162,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "plaisir.",
+    "t": 2.782,
+    "d": 0.2
+   },
+   {
+    "mot": "Cela",
+    "t": 3.622,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "arriver",
+    "t": 4.082,
+    "d": 0.2
+   },
+   {
+    "mot": "éveillé,",
+    "t": 4.422,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.022,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 5.242,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.442,
+    "d": 0.2
+   },
+   {
+    "mot": "sommeil.",
+    "t": 5.582,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    145479
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.062,
+  "entendu": "On le fait aussi quant à un liquide jaillis du corps au moment du plaisir. Cela peut arriver éveillé ou pendant le sommeil."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "La règle est la même pour l'homme et pour la femme.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.46,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.66,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 0.78,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.98,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.22,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 1.4,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.6,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.82,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.98,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 2.12,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    60491
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.52,
+  "entendu": "La règle est la même pour l'homme et pour la femme."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "La deuxième, الحَيْضَة, ce sont les règles de la femme. Quand elles sont finies, elle fait le grand lavage.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "deuxième,",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَيْضَة",
+    "t": 1.216,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.324,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.483,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.663,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 2.783,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.103,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.223,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 3.363,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 4.203,
+    "d": 0.2
+   },
+   {
+    "mot": "elles",
+    "t": 4.343,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 4.523,
+    "d": 0.2
+   },
+   {
+    "mot": "finies,",
+    "t": 4.683,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 5.523,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 5.743,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.983,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 6.123,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage.",
+    "t": 6.303,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    21979
+   ],
+   [
+    true,
+    29179,
+    48568
+   ],
+   [
+    false,
+    55768,
+    166639
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.943,
+  "entendu": "La deuxième, « Al-Haydar ». Ce sont les règles de la femme. Quand elles sont finies, elle fait le grand lavage."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Comment sait-elle que c'est fini ? Le livre donne deux signes.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Comment",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.583,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.763,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.903,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.043,
+    "d": 0.2
+   },
+   {
+    "mot": "fini",
+    "t": 1.123,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.063,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 2.143,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 2.403,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.743,
+    "d": 0.2
+   },
+   {
+    "mot": "signes.",
+    "t": 3.043,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90305
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.763,
+  "entendu": "Comment c'est-elle que c'est fini ? Le livre donne deux signes."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Elle voit un liquide blanc. Ou bien, il n'y a plus rien : c'est sec.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Elle",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voit",
+    "t": 0.171,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.411,
+    "d": 0.2
+   },
+   {
+    "mot": "liquide",
+    "t": 0.591,
+    "d": 0.2
+   },
+   {
+    "mot": "blanc.",
+    "t": 0.991,
+    "d": 0.2
+   },
+   {
+    "mot": "Ou",
+    "t": 1.251,
+    "d": 0.2
+   },
+   {
+    "mot": "bien,",
+    "t": 1.951,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.231,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.931,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.071,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.111,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 3.151,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 3.311,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.251,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.331,
+    "d": 0.2
+   },
+   {
+    "mot": "sec.",
+    "t": 4.391,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    117768
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.907,
+  "entendu": "Elle voit un liquide blanc, ou bien il n'y a plus rien, c'est sec."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Dès qu'elle voit l'un de ces signes, elle se lave. Même si les règles n'ont duré qu'un jour ou deux.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Dès",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.283,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.363,
+    "d": 0.2
+   },
+   {
+    "mot": "voit",
+    "t": 0.463,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.723,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.963,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 1.273,
+    "d": 0.2
+   },
+   {
+    "mot": "signes,",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.103,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.383,
+    "d": 0.2
+   },
+   {
+    "mot": "lave.",
+    "t": 2.623,
+    "d": 0.2
+   },
+   {
+    "mot": "Même",
+    "t": 3.503,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.823,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.023,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 4.183,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.463,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 4.623,
+    "d": 0.2
+   },
+   {
+    "mot": "duré",
+    "t": 4.663,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 4.983,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.103,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 5.203,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.443,
+    "d": 0.2
+   },
+   {
+    "mot": "deux.",
+    "t": 5.623,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141661
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.903,
+  "entendu": "Dès qu'elle voit l'un de ses signes, elle se lave, même si les règles n'ont duré qu'un jour ou deux."
+ },
+ {
+  "id": "t06p4",
+  "scene": 6,
+  "texte": "Et si le sang revient ? Elle arrête de prier. Quand il s'arrête, elle se lave à nouveau, et elle prie.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.258,
+    "d": 0.2
+   },
+   {
+    "mot": "sang",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "revient",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "Elle",
+    "t": 1.938,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête",
+    "t": 2.078,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.418,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 2.578,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 3.678,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.758,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 3.958,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête,",
+    "t": 4.138,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 4.898,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.998,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 5.198,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.458,
+    "d": 0.2
+   },
+   {
+    "mot": "nouveau,",
+    "t": 5.518,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.718,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 6.098,
+    "d": 0.2
+   },
+   {
+    "mot": "prie.",
+    "t": 6.218,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    158359
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.598,
+  "entendu": "Ici le sang revient. Elle arrête de prier. Quand il s'arrête, elle se lave à nouveau et elle prie."
+ },
+ {
+  "id": "t06p5",
+  "scene": 6,
+  "texte": "Et s'il ne s'arrête pas ? Elle attend quinze jours. Ensuite, elle se lave, et elle prie.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.358,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.498,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.818,
+    "d": 0.2
+   },
+   {
+    "mot": "Elle",
+    "t": 1.718,
+    "d": 0.2
+   },
+   {
+    "mot": "attend",
+    "t": 1.878,
+    "d": 0.2
+   },
+   {
+    "mot": "quinze",
+    "t": 2.128,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 2.398,
+    "d": 0.2
+   },
+   {
+    "mot": "Ensuite,",
+    "t": 3.478,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 3.878,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.258,
+    "d": 0.2
+   },
+   {
+    "mot": "lave,",
+    "t": 4.458,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.798,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 5.178,
+    "d": 0.2
+   },
+   {
+    "mot": "prie.",
+    "t": 5.298,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137098
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.712,
+  "entendu": "Et s'il ne s'arrête pas, elle attend 15 jours, ensuite elle se lave et elle prie."
+ },
+ {
   "id": "t07p0",
   "scene": 7,
   "texte": "La troisième, النِّفَاس, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi.",
@@ -1206,6 +2316,212 @@
   "liaisons_absentes": [],
   "duree": 7.807,
   "entendu": "La troisième, Anifas, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Même s'il s'arrête très peu de temps après la naissance, la femme se lave, et elle prie.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Même",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.315,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.515,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.615,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête",
+    "t": 0.795,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 1.095,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 1.315,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.535,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 1.655,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.875,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.115,
+    "d": 0.2
+   },
+   {
+    "mot": "naissance,",
+    "t": 2.295,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.255,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.355,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.595,
+    "d": 0.2
+   },
+   {
+    "mot": "lave,",
+    "t": 3.835,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.155,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 4.515,
+    "d": 0.2
+   },
+   {
+    "mot": "prie.",
+    "t": 4.635,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120357
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.015,
+  "entendu": "Même s'il s'arrête très peu de temps après la naissance, la femme se lave et elle prie."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Et s'il continue ? Elle attend soixante jours. Ensuite, elle se lave, et elle prie.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "continue",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "Elle",
+    "t": 1.666,
+    "d": 0.2
+   },
+   {
+    "mot": "attend",
+    "t": 1.787,
+    "d": 0.2
+   },
+   {
+    "mot": "soixante",
+    "t": 2.026,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 2.506,
+    "d": 0.2
+   },
+   {
+    "mot": "Ensuite,",
+    "t": 3.466,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 3.847,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.427,
+    "d": 0.2
+   },
+   {
+    "mot": "lave,",
+    "t": 4.626,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.986,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 5.446,
+    "d": 0.2
+   },
+   {
+    "mot": "prie.",
+    "t": 5.566,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143196
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.966,
+  "entendu": "Et s'il continue, elle attend 60 jours, ensuite, elle se lave et elle prie."
  },
  {
   "id": "t08p0",

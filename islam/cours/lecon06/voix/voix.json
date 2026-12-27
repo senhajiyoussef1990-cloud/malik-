@@ -1158,6 +1158,1906 @@
   "entendu": "en mots simples. Quand on prie, on parle à Dieu. Alors, avant, on se prépare."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Quand faut-il refaire ses ablutions ? Nous allons voir trois groupes de causes.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.12,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.28,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.8,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions",
+    "t": 1.05,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 1.98,
+    "d": 0.2
+   },
+   {
+    "mot": "allons",
+    "t": 2.04,
+    "d": 0.2
+   },
+   {
+    "mot": "voir",
+    "t": 2.22,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.52,
+    "d": 0.2
+   },
+   {
+    "mot": "groupes",
+    "t": 2.76,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "causes.",
+    "t": 3.35,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88322
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.68,
+  "entendu": "Quand faut-il refaire ses ablutions, nous allons voir trois groupes de cause."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Premier groupe : ce qui sort du corps.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Premier",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe",
+    "t": 0.327,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.187,
+    "d": 0.2
+   },
+   {
+    "mot": "sort",
+    "t": 1.347,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.627,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 1.807,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58059
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.419,
+  "entendu": "premier groupe, ce qui sort du corps."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "الوُضُوءُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "يَجِبُ",
+    "t": 0.39,
+    "d": 0.2
+   },
+   {
+    "mot": "لِمَا",
+    "t": 0.779,
+    "d": 0.2
+   },
+   {
+    "mot": "يَخْرُجُ",
+    "t": 1.169,
+    "d": 0.2
+   },
+   {
+    "mot": "مِنْ",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "أَحَدِ",
+    "t": 1.948,
+    "d": 0.2
+   },
+   {
+    "mot": "المَخْرَجَيْنِ",
+    "t": 2.338,
+    "d": 0.2
+   },
+   {
+    "mot": "مِنْ",
+    "t": 2.727,
+    "d": 0.2
+   },
+   {
+    "mot": "بَوْلٍ",
+    "t": 3.117,
+    "d": 0.2
+   },
+   {
+    "mot": "أَوْ",
+    "t": 3.506,
+    "d": 0.2
+   },
+   {
+    "mot": "غَائِطٍ",
+    "t": 3.896,
+    "d": 0.2
+   },
+   {
+    "mot": "أَوْ",
+    "t": 4.285,
+    "d": 0.2
+   },
+   {
+    "mot": "رِيحٍ",
+    "t": 4.675,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    121552
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.065,
+  "entendu": "الوضوع يجب لما يخرج من أحد المخرجين من بول أو غائط أو ريح"
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "En mots simples : après l'urine, après les selles, ou après un gaz, on refait l'ablution.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "simples",
+    "t": 0.288,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.188,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "urine,",
+    "t": 1.568,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.327,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.448,
+    "d": 0.2
+   },
+   {
+    "mot": "selles,",
+    "t": 2.628,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.308,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 3.427,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.707,
+    "d": 0.2
+   },
+   {
+    "mot": "gaz,",
+    "t": 3.827,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.508,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 4.667,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.988,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 5.068,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133620
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.567,
+  "entendu": "En mots simples, après l'urine, après les selles ou après un gaz, on refait l'ablution."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Chez l'homme, un liquide clair peut sortir à cause du désir. Il lave toute cette partie du corps, puis il refait l'ablution.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Chez",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.308,
+    "d": 0.2
+   },
+   {
+    "mot": "homme,",
+    "t": 0.388,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "liquide",
+    "t": 0.828,
+    "d": 0.2
+   },
+   {
+    "mot": "clair",
+    "t": 1.228,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.568,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir",
+    "t": 1.848,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.268,
+    "d": 0.2
+   },
+   {
+    "mot": "cause",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.648,
+    "d": 0.2
+   },
+   {
+    "mot": "désir.",
+    "t": 2.828,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.908,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 4.008,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 4.368,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.568,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 4.828,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.108,
+    "d": 0.2
+   },
+   {
+    "mot": "corps,",
+    "t": 5.328,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 6.008,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 6.268,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 6.548,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.948,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 7.028,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    182104
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.588,
+  "entendu": "Chez l'homme, un liquide clair peut sortir à cause du désir. Il lave toute cette partie du corps, puis il refait l'ablution."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Un liquide blanc et épais peut aussi sortir juste après l'urine. La règle est la même que pour l'urine.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "liquide",
+    "t": 0.152,
+    "d": 0.2
+   },
+   {
+    "mot": "blanc",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "épais",
+    "t": 1.012,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.332,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 1.492,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir",
+    "t": 1.812,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.492,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.752,
+    "d": 0.2
+   },
+   {
+    "mot": "urine.",
+    "t": 2.932,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 4.032,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 4.312,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.652,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.852,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 4.972,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 5.152,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.312,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.492,
+    "d": 0.2
+   },
+   {
+    "mot": "urine.",
+    "t": 5.612,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    147725
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.155,
+  "entendu": "A liquide blanc et épais, peut aussi sortir juste après l'urine. La règle est la même que pour l'urine."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Une femme peut avoir du sang en dehors de ses règles. Elle refait l'ablution.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.448,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 0.648,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.848,
+    "d": 0.2
+   },
+   {
+    "mot": "sang",
+    "t": 1.068,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "dehors",
+    "t": 1.628,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.948,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.048,
+    "d": 0.2
+   },
+   {
+    "mot": "règles.",
+    "t": 2.228,
+    "d": 0.2
+   },
+   {
+    "mot": "Elle",
+    "t": 2.968,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 3.208,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.668,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 3.788,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104842
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.368,
+  "entendu": "Une femme peut avoir du sang en dehors de ses règles, elle refait l'ablution."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Et si ce sang continue, ou si une personne ne peut pas retenir son urine ? Le livre répond : « l'ablution est recommandée avant chaque prière. »",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.3,
+    "d": 0.2
+   },
+   {
+    "mot": "sang",
+    "t": 0.48,
+    "d": 0.2
+   },
+   {
+    "mot": "continue,",
+    "t": 0.7,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.82,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 1.96,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.1,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.26,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.6,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.84,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.94,
+    "d": 0.2
+   },
+   {
+    "mot": "retenir",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.46,
+    "d": 0.2
+   },
+   {
+    "mot": "urine",
+    "t": 3.6,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 4.76,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 4.94,
+    "d": 0.2
+   },
+   {
+    "mot": "répond",
+    "t": 5.14,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.12,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution",
+    "t": 6.3,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.62,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandée",
+    "t": 6.82,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 7.38,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 7.58,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 7.82,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    202569
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.44,
+  "entendu": "Et si ce sang continue, ou si une personne ne peut pas retenir son urine, le livre répond, l'ablution est recommandée avant chaque prière."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Deuxième groupe : quand on n'a plus toute sa raison.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.034,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.814,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.414,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.614,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.674,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.754,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 1.974,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.214,
+    "d": 0.2
+   },
+   {
+    "mot": "raison.",
+    "t": 2.434,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67061
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.794,
+  "entendu": "deuxième groupe quand on n'a plus toute sa raison."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "وَيَجِبُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الوُضُوءُ",
+    "t": 0.422,
+    "d": 0.2
+   },
+   {
+    "mot": "مِنْ",
+    "t": 0.843,
+    "d": 0.2
+   },
+   {
+    "mot": "زَوَالِ",
+    "t": 1.265,
+    "d": 0.2
+   },
+   {
+    "mot": "العَقْلِ",
+    "t": 1.687,
+    "d": 0.2
+   },
+   {
+    "mot": "بِنَوْمٍ",
+    "t": 2.108,
+    "d": 0.2
+   },
+   {
+    "mot": "مُسْتَثْقَلٍ",
+    "t": 2.53,
+    "d": 0.2
+   },
+   {
+    "mot": "أَوْ",
+    "t": 2.952,
+    "d": 0.2
+   },
+   {
+    "mot": "إِغْمَاءٍ",
+    "t": 3.374,
+    "d": 0.2
+   },
+   {
+    "mot": "أَوْ",
+    "t": 3.795,
+    "d": 0.2
+   },
+   {
+    "mot": "سُكْرٍ",
+    "t": 4.217,
+    "d": 0.2
+   },
+   {
+    "mot": "أَوْ",
+    "t": 4.639,
+    "d": 0.2
+   },
+   {
+    "mot": "تَخَبُّطِ",
+    "t": 5.06,
+    "d": 0.2
+   },
+   {
+    "mot": "جُنُونٍ",
+    "t": 5.482,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    141690
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.904,
+  "entendu": "ويجب الوضوع من زوال العقل بنوم مستفقل أو إغماء أو سكر أو تخبط جنون"
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "« Un sommeil profond » : on a vraiment dormi. « Un évanouissement » : on a perdu connaissance.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sommeil",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "profond",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.262,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "vraiment",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "dormi.",
+    "t": 1.702,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 2.682,
+    "d": 0.2
+   },
+   {
+    "mot": "évanouissement",
+    "t": 2.782,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.962,
+    "d": 0.2
+   },
+   {
+    "mot": "perdu",
+    "t": 4.062,
+    "d": 0.2
+   },
+   {
+    "mot": "connaissance.",
+    "t": 4.282,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    126475
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.27,
+  "entendu": "Un sommeil profond, on a vraiment dormi, un évanouissement, on a perdu connaissance."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "L'ivresse, c'est quand l'alcool trouble l'esprit. Et la folie, c'est quand on perd la raison.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ivresse,",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.913,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.233,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.313,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.453,
+    "d": 0.2
+   },
+   {
+    "mot": "alcool",
+    "t": 1.613,
+    "d": 0.2
+   },
+   {
+    "mot": "trouble",
+    "t": 1.873,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.333,
+    "d": 0.2
+   },
+   {
+    "mot": "esprit.",
+    "t": 2.533,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.873,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.673,
+    "d": 0.2
+   },
+   {
+    "mot": "folie,",
+    "t": 3.813,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.673,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.713,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 4.813,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.953,
+    "d": 0.2
+   },
+   {
+    "mot": "perd",
+    "t": 5.113,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.333,
+    "d": 0.2
+   },
+   {
+    "mot": "raison.",
+    "t": 5.473,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141442
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.893,
+  "entendu": "L'ivresse, c'est quand l'alcool trouble l'esprit et la folie, c'est quand on perd la raison."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Troisième groupe : le contact.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "contact.",
+    "t": 1.407,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    53008
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.209,
+  "entendu": "Troisième groupe, le Contact."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Quand on touche ou qu'on embrasse quelqu'un avec désir, comme un mari et sa femme, on refait l'ablution.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "touche",
+    "t": 0.344,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.724,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.864,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.964,
+    "d": 0.2
+   },
+   {
+    "mot": "embrasse",
+    "t": 1.024,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 1.444,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.564,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "désir,",
+    "t": 2.084,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.044,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.264,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 3.404,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.644,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 3.824,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 3.964,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.804,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 4.904,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.204,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 5.454,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137374
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.724,
+  "entendu": "Quand on touche ou qu'on embrasse quelqu'un avec désir, comme un mari et sa femme, on refait l'ablution."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "L'homme qui touche son sexe refait aussi l'ablution.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.282,
+    "d": 0.2
+   },
+   {
+    "mot": "touche",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.802,
+    "d": 0.2
+   },
+   {
+    "mot": "sexe",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 1.682,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.122,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 2.502,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    73497
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.062,
+  "entendu": "L'homme qui touche son sexe refait aussi l'ablution."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Et pour la femme ? Le livre dit que les savants ne sont pas tous du même avis.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.109,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.249,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.389,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.349,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.509,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 1.689,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.929,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.049,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 2.189,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.589,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.689,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.849,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 3.009,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.249,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 3.389,
+    "d": 0.2
+   },
+   {
+    "mot": "avis.",
+    "t": 3.509,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93340
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.889,
+  "entendu": "Et pour la femme, le livre dit que les savants ne sont pas tous du même avis."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Parfois, on ne sait plus. Le livre a aussi une réponse.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Parfois,",
+    "t": 0.089,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.569,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.669,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 0.789,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 0.909,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.849,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.989,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.289,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.429,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.709,
+    "d": 0.2
+   },
+   {
+    "mot": "réponse.",
+    "t": 2.869,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86616
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.609,
+  "entendu": "parfois on ne sait plus. Le livre a aussi une réponse."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "وَمَنْ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "أَيْقَنَ",
+    "t": 0.459,
+    "d": 0.2
+   },
+   {
+    "mot": "بِالوُضُوءِ",
+    "t": 0.919,
+    "d": 0.2
+   },
+   {
+    "mot": "وَشَكَّ",
+    "t": 1.378,
+    "d": 0.2
+   },
+   {
+    "mot": "فِي",
+    "t": 1.838,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَدَثِ",
+    "t": 2.297,
+    "d": 0.2
+   },
+   {
+    "mot": "ابْتَدَأَ",
+    "t": 2.757,
+    "d": 0.2
+   },
+   {
+    "mot": "الوُضُوءَ",
+    "t": 3.216,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    88218
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.676,
+  "entendu": "ومن ايقنا بالوضوء وشك في الحدث ابتدأ الوضوء"
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Tu es sûr d'avoir fait l'ablution, mais tu ne sais plus si tu l'as perdue ? Alors, tu la refais.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "sûr",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution,",
+    "t": 1.222,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.682,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.682,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 2.762,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.882,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.102,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.322,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.402,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.502,
+    "d": 0.2
+   },
+   {
+    "mot": "perdue",
+    "t": 3.752,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.982,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.232,
+    "d": 0.2
+   },
+   {
+    "mot": "refais.",
+    "t": 5.482,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    145686
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.07,
+  "entendu": "Tu es sûr d'avoir fait l'ablution, mais tu ne sais plus si tu l'as perdu, alors tu l'as refait."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Enfin, il y a des cas où l'ablution ne suffit pas : on lave alors tout le corps. Ce sera la leçon sept.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Enfin,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.945,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.045,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.165,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.245,
+    "d": 0.2
+   },
+   {
+    "mot": "cas",
+    "t": 1.345,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 1.585,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.745,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution",
+    "t": 1.845,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.225,
+    "d": 0.2
+   },
+   {
+    "mot": "suffit",
+    "t": 2.405,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.825,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.545,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 3.665,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 3.985,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 4.205,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.485,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 4.645,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 5.445,
+    "d": 0.2
+   },
+   {
+    "mot": "sera",
+    "t": 5.585,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.845,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 5.985,
+    "d": 0.2
+   },
+   {
+    "mot": "sept.",
+    "t": 6.235,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    164290
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.845,
+  "entendu": "Enfin, il y a des cas où l'ablution ne suffit pas, on lave alors tout le corps, ce sera la leçon 7."
+ },
+ {
   "id": "t10p0",
   "scene": 10,
   "texte": "Troisième partie : l'eau. Avec quelle eau peut-on se laver ?",
