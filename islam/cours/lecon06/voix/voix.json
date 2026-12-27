@@ -9930,7 +9930,7 @@
  {
   "id": "t24p5",
   "scene": 24,
-  "texte": "Et pourquoi trois fois ? « C'est simplement un maximum. »",
+  "texte": "Et les trois fois ? Le livre dit : « C'est simplement un maximum. »",
   "silence": 0.6,
   "mots": [
    {
@@ -9939,43 +9939,58 @@
     "d": 0.2
    },
    {
-    "mot": "pourquoi",
-    "t": 0.131,
+    "mot": "les",
+    "t": 0.11,
     "d": 0.2
    },
    {
     "mot": "trois",
-    "t": 0.511,
+    "t": 0.21,
     "d": 0.2
    },
    {
     "mot": "fois",
-    "t": 0.791,
+    "t": 0.41,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.23,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 1.63,
     "d": 0.2
    },
    {
     "mot": "C'",
-    "t": 1.951,
+    "t": 2.47,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.251,
+    "t": 2.63,
     "d": 0.2
    },
    {
     "mot": "simplement",
-    "t": 2.371,
+    "t": 2.71,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 2.621,
+    "t": 2.96,
     "d": 0.2
    },
    {
     "mot": "maximum.",
-    "t": 3.311,
+    "t": 3.35,
     "d": 0.2
    }
   ],
@@ -9983,12 +9998,12 @@
    [
     false,
     0,
-    102994
+    98458
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.291,
-  "entendu": "et pourquoi trois fois, c'est simplement une maximum."
+  "duree": 4.102,
+  "entendu": "Et les trois fois, le livre dit, c'est simplement une maximum."
  },
  {
   "id": "t24p6",

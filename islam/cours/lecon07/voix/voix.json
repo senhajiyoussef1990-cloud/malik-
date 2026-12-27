@@ -758,107 +758,107 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Troisième partie. Quand doit-on faire ce lavage ? Je te lis les mots du livre, puis je te les explique.",
+  "texte": "Troisième partie. Quand faut-il faire ce lavage ? Je te lis les mots du livre, puis je te les explique.",
   "silence": 0.5,
   "mots": [
    {
     "mot": "Troisième",
-    "t": 0.046,
+    "t": 0.081,
     "d": 0.2
    },
    {
     "mot": "partie.",
-    "t": 0.386,
+    "t": 0.441,
     "d": 0.2
    },
    {
     "mot": "Quand",
-    "t": 1.486,
+    "t": 1.461,
     "d": 0.2
    },
    {
-    "mot": "doit",
-    "t": 1.586,
+    "mot": "faut",
+    "t": 1.561,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.746,
+    "mot": "il",
+    "t": 1.741,
     "d": 0.2
    },
    {
     "mot": "faire",
-    "t": 1.946,
+    "t": 1.901,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 2.106,
+    "t": 2.121,
     "d": 0.2
    },
    {
     "mot": "lavage",
-    "t": 2.266,
+    "t": 2.301,
     "d": 0.2
    },
    {
     "mot": "Je",
-    "t": 3.266,
+    "t": 3.161,
     "d": 0.2
    },
    {
     "mot": "te",
-    "t": 3.406,
+    "t": 3.281,
     "d": 0.2
    },
    {
     "mot": "lis",
-    "t": 3.586,
+    "t": 3.461,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 3.726,
+    "t": 3.581,
     "d": 0.2
    },
    {
     "mot": "mots",
-    "t": 3.886,
+    "t": 3.721,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 4.106,
+    "t": 3.921,
     "d": 0.2
    },
    {
     "mot": "livre,",
-    "t": 4.206,
+    "t": 4.061,
     "d": 0.2
    },
    {
     "mot": "puis",
-    "t": 4.866,
+    "t": 4.761,
     "d": 0.2
    },
    {
     "mot": "je",
-    "t": 4.946,
+    "t": 4.841,
     "d": 0.2
    },
    {
     "mot": "te",
-    "t": 5.086,
+    "t": 5.001,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 5.206,
+    "t": 5.121,
     "d": 0.2
    },
    {
     "mot": "explique.",
-    "t": 5.306,
+    "t": 5.221,
     "d": 0.2
    }
   ],
@@ -866,12 +866,12 @@
    [
     false,
     0,
-    143357
+    139219
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.973,
-  "entendu": "Troisième partie. Quand doit-on faire ce lavage ? Je te lis les mots du livre, puis je te les explique."
+  "duree": 5.801,
+  "entendu": "Troisième partie. Quand faut-il faire ce lavage ? Je te lis les mots du livre, puis je te les explique."
  },
  {
   "id": "t04p1",
