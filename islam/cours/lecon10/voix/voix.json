@@ -3303,6 +3303,89 @@
   "entendu": "Le livre précise, il ne faut pas le dire pour une autre prière."
  },
  {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "Tu n'entendras donc pas cette phrase dans l'appel de notre muezzin.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "entendras",
+    "t": 0.282,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 0.683,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 1.302,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.622,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "appel",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "muezzin.",
+    "t": 2.632,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83383
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.474,
+  "entendu": "Tu n'entendras donc pas cette phrase dans l'appel de notre muetzine ?"
+ },
+ {
   "id": "t11p0",
   "scene": 11,
   "texte": "L'appel se termine comme il a commencé.",
