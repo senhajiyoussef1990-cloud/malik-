@@ -8,6 +8,6 @@ fait() { case $1 in
  7) $P double.py $N/por_a.mp4 ${G}_07_corrige.mp4 ${V}_s05a.wav;; 8) $P double.py $N/cof.mp4 ${G}_08_corrige.mp4 ${V}_s06a.wav;;
  9) $P narre.py $N/fui.mp4 ${G}_09_corrige.mp4 ${V}_s07a.wav;; 13) $P narre.py $N/clo.mp4 ${G}_13_corrige.mp4 ${V}_s11a.wav;;
  14) $P double.py $N/clo_b.mp4 ${G}_14_corrige.mp4 ${V}_s12a.wav;; 15) $P narre.py $N/tel_a.mp4 ${G}_15_corrige.mp4 ${V}_s13a.wav;;
- 16) $P narre.py $N/tel_b.mp4 ${G}_16_corrige.mp4 ${V}_s13b.wav;; 17) $P narre.py $N/tel_a.mp4 ${G}_17_corrige.mp4 ${V}_s14a.wav;;
+ 16) $P narre.py $N/tel_b.mp4 ${G}_16_corrige.mp4 ${V}_s13b.wav;; 17) $P narre.py $N/tel_c.mp4 ${G}_17_corrige.mp4 ${V}_s14a.wav;;
  *) $P salon.py 38 $1;; esac; }
 for n in ${@:-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22}; do fait $n & while [ $(jobs -rp | wc -l) -ge 2 ]; do wait -n; done; done; wait
