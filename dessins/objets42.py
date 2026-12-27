@@ -31,3 +31,13 @@ if __name__ == "__main__":
     e = terminal(); cv2.imwrite("brut/g42_terminal.png", e)
     a, z = ardoise(), zero(); cv2.imwrite("brut/g42_ardoise.png", np.clip(a, 0, 255).astype(np.uint8)); cv2.imwrite("brut/g42_zero.png", z); f = lambda i, x0, y0, x1, y1, s: cv2.resize(np.clip(i, 0, 255).astype(np.uint8)[y0:y1, x0:x1], None, fx=s, fy=s, interpolation=3)
     cv2.imwrite(S + "q1.jpg", np.hstack([f(a, 300, 540, 540, 800, 3), cv2.resize(f(e, 190, 390, 580, 890, 1.56), (608, 780))]))
+    # mouton : le décor continue un peu à droite, pour que la main ne touche pas le bord ; petite boîte : le bout de main blanc derrière la pièce disparaît
+    m = cv2.imread(S + "g42_mou2_origine.png"); d = np.repeat(np.median(m[:, -4:], 1, keepdims=True), 80, 1) + cv2.GaussianBlur(R.normal(0, 3, (m.shape[0], 80, 1)), (0, 0), .7).reshape(m.shape[0], 80, 1); m = np.clip(np.concatenate([m.astype(np.float32), d], 1), 0, 255).astype(np.uint8); cv2.imwrite("brut/g42_mou2.png", m)
+    b = cv2.imread(S + "g42_boite2_origine.png"); o = b.astype(np.float32); P = lambda L: [np.round((np.float32(L) / 8 + (350, 600)) * 16).astype(np.int32)]
+    def zone(L): k = np.zeros(b.shape[:2], np.uint8); cv2.fillPoly(k, P(L), 255, cv2.LINE_AA, 4); return k.astype(np.float32)[..., None] / 255
+    tein = lambda x, y: np.median(b[600 + y // 8 - 3:604 + y // 8, 350 + x // 8 - 4:355 + x // 8].reshape(-1, 3), 0)
+    for L, c in (([(163, 335), (240, 225), (365, 225), (365, 434), (78, 448)], tein(270, 200)), ([(365, 200), (612, 200), (612, 372), (365, 372)], tein(480, 150)), ([(365, 372), (742, 362), (742, 452), (590, 458), (365, 436)], tein(850, 420))): k = zone(L); o = o * (1 - k) + (c + R.normal(0, 4, b.shape[:2])[..., None]) * k
+    for p, q in (((356, 195), (356, 436)), ((365, 374), (745, 366))): cv2.polylines(o, P([p, q]), False, (12, 12, 12), 2, cv2.LINE_AA, 4)
+    k = np.zeros(b.shape[:2], np.uint8)
+    for x, w, h in ((455, 78, 134), (512, 82, 142)): cv2.ellipse(k, tuple(P([(x, 400)])[0][0].tolist()), (int(w * 2), int(h * 2)), 0, 0, 360, 255, -1, cv2.LINE_AA, 4)
+    k = k.astype(np.float32)[..., None] / 255; o = o * (1 - k) + b * k; o = np.clip(o, 0, 255).astype(np.uint8); cv2.imwrite("brut/g42_boite2.png", o); cv2.imwrite(S + "q1.jpg", np.hstack([cv2.resize(o[560:720, 330:490], (960, 960), interpolation=3), cv2.resize(m[200:920, 128:848], (960, 960))]))
