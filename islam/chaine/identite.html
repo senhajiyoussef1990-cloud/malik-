@@ -1,13 +1,26 @@
 <!DOCTYPE html><meta charset="utf-8"><style>
 @font-face{font-family:A;src:url(../video/polices/amiri-arabic-400-normal.woff2)}@font-face{font-family:G;src:url(../video/polices/eb-garamond-latin-400-normal.woff2)}@font-face{font-family:H;font-weight:600;src:url(../video/polices/source-sans-3-latin-600-normal.woff2)}
 body{margin:0;background:#12302c}.logo{width:800px;height:800px;background:#12302c;display:block}.b{width:2560px;height:1440px;position:relative;background:#12302c;overflow:hidden;color:#f7f3e8}
-.z{position:absolute;left:507px;top:508px;width:1546px;height:424px;display:flex;align-items:center;gap:64px;justify-content:center}.z svg{width:330px;height:380px;flex:none}h1{font:400 190px/1 G;margin:0;letter-spacing:-2px}p{font:600 44px/1.3 H;color:#e3c078;margin:30px 0 0}
+.z{position:absolute;left:507px;top:508px;width:1546px;height:424px;display:flex;align-items:center;gap:64px;justify-content:center}.z svg{width:338px;height:421px;flex:none}h1 span{font:400 150px/1 A;color:#e3c078;margin-left:44px;letter-spacing:0}h1{white-space:nowrap;font:400 170px/1 G;margin:0;letter-spacing:-2px}p{font:600 44px/1.3 H;color:#e3c078;margin:30px 0 0}
 </style><script>
-// arche (la porte d'entrée) et le nom تَعَلَّمْ (« apprends »)
-const O='#e3c078',C='#f7f3e8'
-const arche=`<path d="M170 690V372C170 262 272 176 400 100C528 176 630 262 630 372V690" fill="none" stroke="${O}" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>`
-const nom=`<text x="394" y="590" direction="rtl" text-anchor="middle" font-family="A" font-size="268" fill="${C}">تَعَلَّمْ</text>`
+// un élève sans visage, assis, un livre ouvert sur les genoux, sous une arche
+const O='#e3c078',C='#f7f3e8',P='#c99a6b',V='#12302c',T='#1f4a43'
+const face=(rob,omb,cap)=>`
+<path d="M116 652C116 580 226 546 400 546C574 546 684 580 684 652C684 702 622 716 548 706C490 698 440 688 400 688C360 688 310 698 252 706C178 716 116 702 116 652Z" fill="${omb}"/>
+<path d="M400 306C306 306 254 344 232 424L196 560C190 600 216 620 250 622H550C584 620 610 600 604 560L568 424C546 344 494 306 400 306Z" fill="${rob}"/>
+<path d="M288 450C280 500 268 530 262 560M512 450C520 500 532 530 538 560" fill="none" stroke="${omb}" stroke-width="9" stroke-linecap="round"/>
+<path d="M354 290C358 344 442 344 446 290Z" fill="#b5875a"/>
+<ellipse cx="400" cy="238" rx="78" ry="84" fill="${P}"/>
+<path d="M319 236C310 166 346 130 400 130C454 130 490 166 481 236C454 214 346 214 319 236Z" fill="${cap}"/>
+<path d="M400 552C350 512 290 500 212 508V630C290 624 350 636 400 672C450 636 510 624 588 630V508C510 500 450 512 400 552Z" fill="${O}"/>
+<path d="M400 532C352 494 298 482 230 488V604C298 600 352 612 400 648C448 612 502 600 570 604V488C502 482 448 494 400 532Z" fill="${C}"/>
+<path d="M400 536V644" stroke="${O}" stroke-width="8" stroke-linecap="round"/>
+<g fill="none" stroke="${O}" stroke-width="7" stroke-linecap="round"><path d="M262 520C304 520 338 528 368 546M262 550C304 550 338 558 368 576M538 520C496 520 462 528 432 546M538 550C496 550 462 558 432 576"/></g>
+<ellipse cx="222" cy="586" rx="30" ry="22" fill="${P}" transform="rotate(-62 222 586)"/><ellipse cx="578" cy="586" rx="30" ry="22" fill="${P}" transform="rotate(62 578 586)"/>`
+const ARC="M112 800V384C112 256 252 150 400 62C548 150 688 256 688 384V800"
+const eleve=face('#6aa595','#4a8274',O)
+const dessin=`<path d="${ARC}Z" fill="${T}"/><path d="${ARC}" fill="none" stroke="${O}" stroke-width="20"/><g transform="translate(76 112) scale(.81)">${eleve}</g>`
 const charger=()=>Promise.all(['100px A','100px G','600 40px H'].map(f=>document.fonts.load(f,f.endsWith('A')?'تعلم':'a')))
-window.logo=()=>{document.body.innerHTML=`<svg class="logo" viewBox="0 0 800 800">${arche+nom}</svg>`;return charger()}
-window.banniere=()=>{document.body.innerHTML=`<div class="b"><div class="z"><svg viewBox="150 75 500 640">${arche+nom}</svg><div><h1>Taallam</h1><p>L'islam depuis le début,<br>leçon par leçon. École malikite</p></div></div></div>`;return charger()}
+window.logo=()=>{document.body.innerHTML=`<svg class="logo" viewBox="0 0 800 800">${dessin}</svg>`;return charger()}
+window.banniere=()=>{document.body.innerHTML=`<div class="b"><div class="z"><svg viewBox="90 30 620 772">${dessin}</svg><div><h1>Taallam <span>تَعَلَّمْ</span></h1><p>L'islam depuis le début, leçon par leçon<br>École malikite</p></div></div></div>`;return charger()}
 </script><body>
