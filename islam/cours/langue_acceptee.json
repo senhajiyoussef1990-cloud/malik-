@@ -45,5 +45,10 @@
  "PLACE_DE_LA_VIRGULE.*prières déjà faites",
  "FR_SPELLING_RULE.*'(visageS|khuff[DG]|aubeFin|ombre[12]|av(Dos|Ded|G))'",
  "FR_REPEATEDWORDS_MAINTENANT.*l'appel complet",
- "PLACE_ADJ.*'phrase nouvelle'"
+ "PLACE_ADJ.*'phrase nouvelle'",
+ "NORD_SUD.*l'extrême Est",
+ "FR_SPELLING_RULE.*'[rR]éprouvable'",
+ "PAS_DE_VIRGULE.*(au milieu du jour, et au coucher|un mal dans son corps, qui)",
+ "PLACE_DE_LA_VIRGULE.*il peut toucher l'eau mais",
+ "POINTS_SUSPENSIONS_SPACE.*(l'avant-bras … et il devra|brillante qui … accompagne)"
 ]
