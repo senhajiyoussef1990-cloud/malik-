@@ -1,0 +1,462 @@
+{
+ "numero": 10,
+ "titre": "L'appel à la prière",
+ "plan": [
+  "Rappel",
+  "À quoi ça sert ?",
+  "Les phrases",
+  "Écouter l'appel",
+  "Le second appel"
+ ],
+ "recitations": [
+  {
+   "apres": "t12p0",
+   "verset": "adhan",
+   "silence": 1.2
+  }
+ ],
+ "phon": {
+  "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ": "ach-hadou anna Mouhammadan rasoûlou Llâh",
+  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ": "ach-hadou an lâ ilâha illa Llâh",
+  "الأَذَان": "al-adhân",
+  "الإِقَامَة": "al-iqâma",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ": "as-salâtou khayroun mina n-nawm",
+  "الصُّبْح": "as-soubh",
+  "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ": "Allâhou akbar, Allâhou akbar",
+  "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَٰهَ إِلَّا اللَّهُ": "Allâhou akbar, Allâhou akbar, lâ ilâha illa Llâh",
+  "المَغْرِب": "al-maghrib",
+  "ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ": "thoumma tourajji‘ou bi-arfa‘a min sawtika awwala marra",
+  "حَيَّ عَلَى الصَّلَاةِ": "hayya ‘ala s-salâh",
+  "حَيَّ عَلَى الفَلَاحِ": "hayya ‘ala l-falâh",
+  "رِسَالَة": "Risâla",
+  "قَدْ قَامَتِ الصَّلَاةُ": "qad qâmati s-salâh",
+  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
+  "مُحَمَّد": "Mouhammad",
+  "وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ": "wa l-adhânou wâjiboun fi l-masâjid",
+  "وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ": "wa lâ you’adhdhanou li-salâtin qabla waqtihâ illa s-soubh"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la dixième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 10",
+     "x": "L'appel à la prière",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 9"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 9",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Comment s'appelle la prière de l'aube ?",
+     "y": "الصُّبْح"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Et celle du coucher du soleil ?",
+     "y": "المَغْرِب"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "g": [
+    [
+     "minaret",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "الأَذَان",
+     "f": "l'appel à la prière"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 9"
+  },
+  {
+   "p": 2,
+   "h": "Qui le fait ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ",
+     "f": "Il est obligatoire dans les mosquées."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "L'homme qui prie seul : c'est bien s'il le fait"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Le second appel, juste avant la prière : nous le verrons à la fin"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "À quel moment ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ",
+     "f": "On n'appelle pas à une prière avant son heure, sauf pour celle de l'aube."
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "1. Dieu est le plus grand",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+     "f": "« Dieu est le plus Grand ! » (deux fois)"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "2. Les deux témoignages",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+     "f": "« Je témoigne qu'il n'y a d'autre Divinité que Dieu ! »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+     "f": "« Je témoigne que Muhammad est le Messager de Dieu ! »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "3. On les répète, plus fort",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ",
+     "f": "Puis tu les répètes, d'une voix plus haute que la première fois."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Chaque témoignage est donc dit quatre fois en tout"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "4. L'invitation",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "حَيَّ عَلَى الصَّلَاةِ",
+     "f": "« Venez à la prière ! »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "حَيَّ عَلَى الفَلَاحِ",
+     "f": "« Venez au succès ! »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Seulement pour la prière de l'aube",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ",
+     "f": "« La prière vaut mieux que le sommeil. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "5. La fin",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+     "f": "« Dieu est le plus Grand ! » (deux fois)"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+     "f": "« Il n'y a d'autre divinité que Dieu. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "L'appel en entier",
+   "e": [
+    {
+     "t": "appel",
+     "q": 0,
+     "m": [
+      [
+       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+       0,
+       ""
+      ],
+      [
+       "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+       1,
+       "2 fois"
+      ],
+      [
+       "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+       2,
+       "2 fois"
+      ],
+      [
+       "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+       3,
+       "2 fois, plus fort"
+      ],
+      [
+       "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+       4,
+       "2 fois, plus fort"
+      ],
+      [
+       "حَيَّ عَلَى الصَّلَاةِ",
+       5,
+       "2 fois"
+      ],
+      [
+       "حَيَّ عَلَى الفَلَاحِ",
+       6,
+       "2 fois"
+      ],
+      [
+       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَٰهَ إِلَّا اللَّهُ",
+       7,
+       ""
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca, phrases remises dans l'ordre du livre"
+  },
+  {
+   "p": 5,
+   "h": "Juste avant de prier",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "الإِقَامَة",
+     "f": "le second appel, juste avant la prière"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 9"
+  },
+  {
+   "p": 5,
+   "h": "Pour qui ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "L'homme, même seul : « c'est pour lui une obligation »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "La femme : si elle le fait, « cela est louable », c'est-à-dire que c'est bien"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Sinon, on ne lui reproche rien"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Chaque phrase une seule fois",
+   "e": [
+    {
+     "t": "appel",
+     "q": 1,
+     "m": [
+      [
+       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+       "s1",
+       ""
+      ],
+      [
+       "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
+       "s2",
+       "1 fois"
+      ],
+      [
+       "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+       "s3",
+       "1 fois"
+      ],
+      [
+       "حَيَّ عَلَى الصَّلَاةِ",
+       "s4",
+       "1 fois"
+      ],
+      [
+       "حَيَّ عَلَى الفَلَاحِ",
+       "s5",
+       "1 fois"
+      ],
+      [
+       "قَدْ قَامَتِ الصَّلَاةُ",
+       "s6",
+       "1 fois : la phrase nouvelle"
+      ],
+      [
+       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+       "s7",
+       ""
+      ],
+      [
+       "لَا إِلَٰهَ إِلَّا اللَّهُ",
+       "s8",
+       "1 fois"
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La phrase nouvelle",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "قَدْ قَامَتِ الصَّلَاةُ",
+     "f": "« Le temps de la prière est venu. »"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot الأَذَان ?",
+     "y": "L'appel à la prière"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Combien de fois dit-on la toute dernière phrase ?",
+     "y": "Une seule fois"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Quelle prière a une phrase en plus dans son appel ?",
+     "y": "Celle de l'aube"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 9, p. 32"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Réécouter l'appel en entier, en suivant les phrases"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Apprendre par cœur le second appel"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 11",
+     "x": "Chapitre 10 : comment prier"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 9 et 10, p. 32-33. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

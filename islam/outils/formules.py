@@ -10,7 +10,8 @@ from fondre import lire, ecrire, HZ, AR
 H, C = "HisnulMuslimAudio_201510/n{}", "Shahadah/Shahadah.ogg"     # recueil Hisn al-Mouslim (lecteur non nommé) ; shahada seule (lecteur non nommé)
 S1, S2 = "اشهد ان لا اله الا الله", "واشهد ان محمدا رسول الله"
 SALAM = "youtube.com-FsNclDLvupu"      # cours/sons/salam.flac : début de la vidéo youtube.com/watch?v=FsNclDLvupu, licence CC BY
-FORMULES = {"السلام عليكم ورحمة الله وبركاته": (SALAM, 0, 9, .15, 0, 1, 0), S1: (C, .3, 3.55, .1, 0, 1, 0), S2: (C, 3.7, 6.93, .1, 0, 1, 0), S1 + " " + S2: (C, .3, 6.93, .1, 0, 1, 0),
+MU = "audio-cutter-best-adhan-mohamed-tarek-i-mosquee-hassan-ii-maroc-creative-abde/AudioCutter_BEST%20ADHAN%20-%20Mohamed%20Tarek%20I%20Mosqu%C3%A9e%20Hassan%20II%20Maroc%20Cr%C3%A9ative_%20%23Abde.mp3"                # muezzin de Casablanca : ses phrases, voir adhan.py
+FORMULES = {"الله اكبر الله اكبر": (MU, .7, 5, .3, 0, 1, 0), S2[1:]: (C, 3.98, 6.93, .1, 0, 1, 0), "السلام عليكم ورحمة الله وبركاته": (SALAM, 0, 9, .15, 0, 1, 0), S1: (C, .3, 3.55, .1, 0, 1, 0), S2: (C, 3.7, 6.93, .1, 0, 1, 0), S1 + " " + S2: (C, .3, 6.93, .1, 0, 1, 0),
             "لا اله الا الله": (H.format("245.mp3"), 1.86, 4.7, .4, 0, 1, 0), "بسم الله": (H.format("10.mp3"), .08, 1.96, .4, 0, 1, 0),
             "يرحمك الله": (H.format("182.mp3"), 1.92, 3.95, .4, 0, 1, 0), "استغفرك واتوب اليك": (H.format("190.mp3"), 6.2, 8.58, .3, 0, 1, 0),
             S1 + " وحده لا شريك له واشهد ان محمدا عبده ورسوله": (H.format("13.mp3"), .06, 8.62, .4, 0, 1, 0),

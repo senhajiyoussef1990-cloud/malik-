@@ -1,0 +1,473 @@
+{
+ "numero": 9,
+ "titre": "Les cinq prières et leurs heures",
+ "plan": [
+  "Rappel",
+  "Les cinq noms",
+  "Le jour",
+  "Le soir",
+  "Pratique et révision"
+ ],
+ "recitations": [
+  {
+   "apres": "t04p0",
+   "verset": "004103",
+   "silence": 1.0
+  }
+ ],
+ "phon": {
+  "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ": "idhâ zâlati ch-chamsou ‘an kabidi s-samâ’",
+  "التَّيَمُّم": "at-tayammoum",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الصُّبْح": "as-soubh",
+  "الظُّهْر": "adh-dhouhr",
+  "العَصْر": "al-‘asr",
+  "العِشَاء": "al-‘ichâ’",
+  "المَغْرِب": "al-maghrib",
+  "رِسَالَة": "Risâla",
+  "غَيْبُوبَةُ الشَّفَقِ": "ghayboûbatou ch-chafaq",
+  "فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ": "fa-awwalou waqtiha nsidâ‘ou l-fajr",
+  "فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا": "Fa-idhâ qadaytoumou s-salâta fa-dhkourou Llâha qiyâman wa qou‘oûdan wa ‘alâ jounoûbikoum. Fa-idha tma’nantoum fa-aqîmou s-salâh. Inna s-salâta kânat ‘ala l-mou’minîna kitâban mawqoûtâ.",
+  "فَوَقْتُهَا غُرُوبُ الشَّمْسِ": "fa-waqtouhâ ghouroûbou ch-chams",
+  "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ": "wa awwalou waqti l-‘asri âkhirou waqti dh-dhouhr",
+  "وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ": "wa s-salawâtou l-khamsou farîda"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la neuvième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 9",
+     "x": "Les cinq prières et leurs heures",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 8"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 8",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot التَّيَمُّم ?",
+     "y": "Se purifier avec la terre, sans eau"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Combien de fois pose-t-on les mains sur la terre ?",
+     "y": "Deux fois"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29"
+  },
+  {
+   "p": 2,
+   "h": "Cinq prières, chaque jour",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ",
+     "f": "« Les cinq prières sont d'obligation divine. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 120. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Chaque prière a son heure",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا",
+     "f": "« … la Salât demeure, pour les croyants, une prescription, à des temps déterminés. »"
+    }
+   ],
+   "s": "Coran, sourate 4, verset 103. Récitation : Saad Al-Ghamidi. Trad. M. Hamidullah"
+  },
+  {
+   "p": 2,
+   "h": "Les cinq noms",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الصُّبْح",
+     "f": "À l'aube"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الظُّهْر",
+     "f": "Au début de l'après-midi"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "العَصْر",
+     "f": "Au milieu de l'après-midi"
+    },
+    {
+     "t": "lig",
+     "q": 4,
+     "a": "المَغْرِب",
+     "f": "Au coucher du soleil"
+    },
+    {
+     "t": "lig",
+     "q": 5,
+     "a": "العِشَاء",
+     "f": "La nuit"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "1. La prière de l'aube",
+   "g": [
+    [
+     "aube",
+     1
+    ],
+    [
+     "aubeFin",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ",
+     "f": "Elle commence quand la lumière de l'aube apparaît."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Elle finit quand il fait bien clair, juste avant le soleil"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Une astuce : regarder l'ombre",
+   "g": [
+    [
+     "midi",
+     1
+    ],
+    [
+     "ombre1",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Plante un bâton dans le sol : il fait une ombre"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "À midi, quand le soleil est tout en haut, l'ombre est très courte"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Puis le soleil descend, et l'ombre grandit"
+    }
+   ],
+   "s": "L'ombre sert de repère dans la رِسَالَة, chapitre 8, p. 31"
+  },
+  {
+   "p": 3,
+   "h": "2. Le début de l'après-midi",
+   "g": [
+    [
+     "midi",
+     0
+    ],
+    [
+     "ombre1",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ",
+     "f": "Elle commence quand le soleil quitte le milieu du ciel."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Elle finit quand l'ombre a grandi d'une fois la taille du bâton"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Et en été ?",
+   "g": [
+    [
+     "midi",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Il est recommandé de la retarder un peu, jusqu'à ce que l'ombre grandisse d'un quart"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Le livre cite aussi d'autres avis"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "3. Le milieu de l'après-midi",
+   "g": [
+    [
+     "ombre1",
+     0
+    ],
+    [
+     "ombre2",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ",
+     "f": "Elle commence quand l'heure de la prière précédente finit."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Elle finit quand l'ombre a grandi de deux fois la taille du bâton"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Un autre avis : tant que le soleil n'est pas devenu pâle"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "4. Le coucher du soleil",
+   "g": [
+    [
+     "couchant",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "فَوَقْتُهَا غُرُوبُ الشَّمْسِ",
+     "f": "Son heure, « c'est le coucher du soleil »."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "On ne la retarde pas : elle n'a qu'un seul moment"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "5. La nuit",
+   "g": [
+    [
+     "rouge",
+     0
+    ],
+    [
+     "nuit",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "غَيْبُوبَةُ الشَّفَقِ",
+     "f": "Elle commence quand la lueur rouge a disparu."
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Avec une occupation ou une excuse, on peut attendre jusqu'à la fin du premier tiers de la nuit"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "Mais il vaut mieux la faire au début"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31-32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Deux conseils pour le soir",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Avant la prière de la nuit : éviter de dormir"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Après : éviter de discuter sans raison sérieuse"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "On recommence ensemble",
+   "e": [
+    {
+     "t": "gril",
+     "q": 0,
+     "m": [
+      [
+       "aube",
+       1,
+       0,
+       "L'aube"
+      ],
+      [
+       "midi",
+       2,
+       0,
+       "Après midi"
+      ],
+      [
+       "ombre1",
+       3,
+       0,
+       "L'ombre grandit"
+      ],
+      [
+       "couchant",
+       4,
+       0,
+       "Soleil couché"
+      ],
+      [
+       "nuit",
+       5,
+       0,
+       "La nuit"
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne"
+  },
+  {
+   "p": 5,
+   "h": "Dans la vie de tous les jours",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Beaucoup de mosquées donnent un calendrier avec les heures de prière"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Les heures changent un peu chaque jour, car elles suivent le soleil"
+    }
+   ],
+   "s": "Conseil pratique de la chaîne, qui ne vient pas du livre"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Combien y a-t-il de prières obligatoires par jour ?",
+     "y": "Cinq"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Comment s'appelle la prière de l'aube ?",
+     "y": "الصُّبْح"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Quelle prière fait-on dès que le soleil est couché ?",
+     "y": "المَغْرِب"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 8, p. 31, et chapitre 40, p. 120"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Apprendre les cinq noms, dans l'ordre"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Regarder le ciel à l'aube, à midi et au coucher du soleil"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 10",
+     "x": "Chapitre 9 : l'appel à la prière"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 8 et 9, p. 31-32. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}
