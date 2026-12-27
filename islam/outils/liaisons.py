@@ -78,4 +78,4 @@ if __name__ == "__main__":
                 def faux(M): return [(k, c, 0) for k, (u, v) in enumerate(zip(M, M[1:])) for c in "tn" if v[0].lower() in V and v.lower() != "y" and u.lower() in ("et", "coran", "leçon", "mot", "livre", "lui")]
                 for r in O.entendre(y, t, faux): print("TEMOIN", f"{r[0]}‿{r[1]}", r[2], r[4])
     print("TOTAL", len(T), "manquent", sum(r[4] <= 0 for r in T), "dont attendues", sum(r[4] <= 0 and r[3] == 2 for r in T))
-# Dernière écoute complète demandée : leçons 6 et 7, toutes les causes
+# Dernière écoute complète demandée : leçons 8 à 10, voix finales
