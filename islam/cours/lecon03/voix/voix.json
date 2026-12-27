@@ -1,5 +1,91 @@
 [
  {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    66915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.788,
+  "entendu": "السلام عليكم ورحمة الله وبركاته"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette troisième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.574,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.734,
+    "d": 0.2
+   },
+   {
+    "mot": "troisième",
+    "t": 0.894,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.314,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48237
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.01,
+  "entendu": "Bienvenue dans cette troisième leçon."
+ },
+ {
   "id": "t01p0",
   "scene": 1,
   "texte": "Nous continuons le premier chapitre de notre livre, celui de la foi.",

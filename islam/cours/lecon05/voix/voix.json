@@ -1,5 +1,91 @@
 [
  {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    66915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.788,
+  "entendu": "السلام عليكم ورحمة الله وبركاته"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette cinquième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.678,
+    "d": 0.2
+   },
+   {
+    "mot": "cinquième",
+    "t": 0.878,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.398,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54193
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.258,
+  "entendu": "Bienvenue dans cette cinquième leçon."
+ },
+ {
   "id": "t01p0",
   "scene": 1,
   "texte": "Avec cette leçon, nous terminons le premier chapitre de notre livre.",

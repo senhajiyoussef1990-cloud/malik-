@@ -1,5 +1,91 @@
 [
  {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    66915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.788,
+  "entendu": "السلام عليكم ورحمة الله وبركاته"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette dixième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.592,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "dixième",
+    "t": 0.912,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.412,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    44934
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.872,
+  "entendu": "Bienvenue dans cette dixième leçon."
+ },
+ {
   "id": "t01p0",
   "scene": 1,
   "texte": "Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière.",
@@ -670,6 +756,109 @@
   "entendu": "Encore une fois ?"
  },
  {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Qui doit faire cet appel ? Je te lis les mots du livre, puis je te les explique.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Qui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 0.225,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.445,
+    "d": 0.2
+   },
+   {
+    "mot": "cet",
+    "t": 0.745,
+    "d": 0.2
+   },
+   {
+    "mot": "appel",
+    "t": 0.945,
+    "d": 0.2
+   },
+   {
+    "mot": "Je",
+    "t": 2.105,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.245,
+    "d": 0.2
+   },
+   {
+    "mot": "lis",
+    "t": 2.445,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.705,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 2.865,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.085,
+    "d": 0.2
+   },
+   {
+    "mot": "livre,",
+    "t": 3.205,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 4.065,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 4.365,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 4.905,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.045,
+    "d": 0.2
+   },
+   {
+    "mot": "explique.",
+    "t": 5.165,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139797
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.825,
+  "entendu": "Qui doit faire cet appel ? Je te lis les mots du livre, puis je te les explique."
+ },
+ {
   "id": "t04p1",
   "scene": 4,
   "texte": "وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ.",
@@ -706,6 +895,315 @@
   "liaisons_absentes": [],
   "duree": 2.358,
   "entendu": "والأذان واجب في المساجد"
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.207,
+    "d": 0.2
+   },
+   {
+    "mot": "caractère",
+    "t": 0.286,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire",
+    "t": 0.746,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.326,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.506,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquées",
+    "t": 1.626,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.126,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.366,
+    "d": 0.2
+   },
+   {
+    "mot": "réunions",
+    "t": 2.506,
+    "d": 0.2
+   },
+   {
+    "mot": "régulières",
+    "t": 2.946,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.606,
+    "d": 0.2
+   },
+   {
+    "mot": "périodiques.",
+    "t": 3.746,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108636
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.527,
+  "entendu": "Il a un caractère obligatoire dans les mosquées et les réunions régulières et périodiques."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Les réunions régulières, ce sont les groupes qui se retrouvent souvent pour prier.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "réunions",
+    "t": 0.136,
+    "d": 0.2
+   },
+   {
+    "mot": "régulières,",
+    "t": 0.496,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.176,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.396,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.576,
+    "d": 0.2
+   },
+   {
+    "mot": "groupes",
+    "t": 1.696,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.096,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.176,
+    "d": 0.2
+   },
+   {
+    "mot": "retrouvent",
+    "t": 2.276,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent",
+    "t": 2.696,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.936,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 3.156,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87257
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.636,
+  "entendu": "Les réunions régulières, ce sont les groupes qui se retrouvent souvent pour prier."
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant. Louablement, c'est-à-dire que c'est bien.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 0.552,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.042,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.682,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.842,
+    "d": 0.2
+   },
+   {
+    "mot": "compte",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "personnel",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "agira",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "louablement",
+    "t": 3.502,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.202,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "faisant.",
+    "t": 4.502,
+    "d": 0.2
+   },
+   {
+    "mot": "Louablement,",
+    "t": 6.022,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 6.822,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.902,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.962,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 7.082,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 7.282,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 7.422,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 7.562,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 7.622,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    194367
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.099,
+  "entendu": "L'homme qui prit seul et pour son compte personnel agira louablement en le faisant. Louablement, c'est-à-dire que c'est bien."
  },
  {
   "id": "t04p5",
@@ -915,6 +1413,365 @@
   "liaisons_absentes": [],
   "duree": 3.367,
   "entendu": "ولا يؤذن لصالات قبل وقتها إلا الصبحة"
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Non : on ne le fait pas « avant le temps de cette prière. » Il y a une seule exception : la prière de l'aube. Pour elle, le livre permet d'appeler plus tôt.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Non",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.917,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.017,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.137,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.197,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.377,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 1.577,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.757,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 1.877,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.057,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.197,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 2.357,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.477,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.597,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.677,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.717,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 3.857,
+    "d": 0.2
+   },
+   {
+    "mot": "exception",
+    "t": 4.037,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.017,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 5.117,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.437,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.557,
+    "d": 0.2
+   },
+   {
+    "mot": "aube.",
+    "t": 5.677,
+    "d": 0.2
+   },
+   {
+    "mot": "Pour",
+    "t": 6.397,
+    "d": 0.2
+   },
+   {
+    "mot": "elle,",
+    "t": 6.597,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.237,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 7.317,
+    "d": 0.2
+   },
+   {
+    "mot": "permet",
+    "t": 7.517,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 7.877,
+    "d": 0.2
+   },
+   {
+    "mot": "appeler",
+    "t": 7.997,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 8.197,
+    "d": 0.2
+   },
+   {
+    "mot": "tôt.",
+    "t": 8.337,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    209204
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.717,
+  "entendu": "non on ne le fait pas avant le temps de cette prière il y a une seule exception la prière de l'aube pour elle le livre permet d'appeler plus tôt"
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "فِي",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "السُّدُسِ",
+    "t": 0.363,
+    "d": 0.2
+   },
+   {
+    "mot": "الأَخِيرِ",
+    "t": 0.726,
+    "d": 0.2
+   },
+   {
+    "mot": "مِنَ",
+    "t": 1.088,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّيْلِ",
+    "t": 1.451,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    43535
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.814,
+  "entendu": "في السدس الأخير من الليل"
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "C'est le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.208,
+    "d": 0.2
+   },
+   {
+    "mot": "dernier",
+    "t": 0.308,
+    "d": 0.2
+   },
+   {
+    "mot": "sixième",
+    "t": 0.648,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.128,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.268,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.268,
+    "d": 0.2
+   },
+   {
+    "mot": "coupe",
+    "t": 2.528,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.848,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit",
+    "t": 3.008,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.208,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 3.368,
+    "d": 0.2
+   },
+   {
+    "mot": "parts,",
+    "t": 3.548,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.908,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.328,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 4.428,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.628,
+    "d": 0.2
+   },
+   {
+    "mot": "dernière,",
+    "t": 4.788,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 5.268,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 5.908,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.208,
+    "d": 0.2
+   },
+   {
+    "mot": "aube.",
+    "t": 6.368,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160895
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.704,
+  "entendu": "c'est le dernier sixième de la nuit. On coupe la nuit en six parts et on prend la dernière juste avant l'aube."
  },
  {
   "id": "t06p0",
@@ -1758,6 +2615,139 @@
   "entendu": "ثم ترجع بأرفع من صوتك أول مرة"
  },
  {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "« Puis on répète ce double témoignage en haussant la voix. » On dit encore chaque phrase deux fois, plus fort que la première fois.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.21,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 0.47,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.91,
+    "d": 0.2
+   },
+   {
+    "mot": "double",
+    "t": 1.09,
+    "d": 0.2
+   },
+   {
+    "mot": "témoignage",
+    "t": 1.37,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.21,
+    "d": 0.2
+   },
+   {
+    "mot": "haussant",
+    "t": 2.46,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "voix.",
+    "t": 3.03,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 4.01,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 4.13,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 4.31,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 4.67,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 5.03,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 5.45,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 5.69,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 6.49,
+    "d": 0.2
+   },
+   {
+    "mot": "fort",
+    "t": 6.69,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.97,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 7.15,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 7.25,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 7.51,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    189832
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.91,
+  "entendu": "Puis on répète ce double témoignage en noçant la voix. On dit encore chaque phrase deux fois, plus fort que la première fois."
+ },
+ {
   "id": "t08p3",
   "scene": 8,
   "texte": "Chaque témoignage est donc dit quatre fois en tout.",
@@ -2056,6 +3046,89 @@
   "entendu": "Venez au succès. On le dit aussi deux fois."
  },
  {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Pour la prière de l'aube, on ajoute ici ces mots, deux fois.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 0.279,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.659,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.799,
+    "d": 0.2
+   },
+   {
+    "mot": "aube,",
+    "t": 0.939,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.539,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 1.599,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 1.959,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 2.159,
+    "d": 0.2
+   },
+   {
+    "mot": "mots,",
+    "t": 2.379,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.639,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 3.199,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87338
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.639,
+  "entendu": "Pour la prière de l'aube, on ajoute ici ces mots deux fois."
+ },
+ {
   "id": "t10p1",
   "scene": 10,
   "texte": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ.",
@@ -2145,6 +3218,89 @@
   "liaisons_absentes": [],
   "duree": 2.195,
   "entendu": "La prière vaut mieux que le sommeil."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Le livre précise : « il ne faut pas le dire pour une autre prière. »",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "précise",
+    "t": 0.358,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.658,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 1.778,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.918,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.118,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 2.258,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.498,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.738,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 2.878,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.038,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89232
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.718,
+  "entendu": "Le livre précise, il ne faut pas le dire pour une autre prière."
  },
  {
   "id": "t11p0",
@@ -2241,6 +3397,49 @@
   "liaisons_absentes": [],
   "duree": 1.727,
   "entendu": "الله أكبر والله أكبر"
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Puis vient la dernière phrase.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "vient",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.49,
+    "d": 0.2
+   },
+   {
+    "mot": "dernière",
+    "t": 0.63,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase.",
+    "t": 0.85,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    35435
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.476,
+  "entendu": "Puis vient la dernière phrase."
  },
  {
   "id": "t11p3",
@@ -2342,6 +3541,124 @@
   "liaisons_absentes": [],
   "duree": 1.721,
   "entendu": "Il n'y a d'autres divinités que Dieu."
+ },
+ {
+  "id": "t11p5",
+  "scene": 11,
+  "texte": "Le livre ajoute : « Cette dernière proposition n'est dite qu'une fois seulement. » Une proposition, ici, c'est une phrase.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "Cette",
+    "t": 1.32,
+    "d": 0.2
+   },
+   {
+    "mot": "dernière",
+    "t": 1.42,
+    "d": 0.2
+   },
+   {
+    "mot": "proposition",
+    "t": 1.7,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.28,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.58,
+    "d": 0.2
+   },
+   {
+    "mot": "dite",
+    "t": 2.64,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.86,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement.",
+    "t": 3.26,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 4.48,
+    "d": 0.2
+   },
+   {
+    "mot": "proposition,",
+    "t": 4.54,
+    "d": 0.2
+   },
+   {
+    "mot": "ici,",
+    "t": 5.44,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.92,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.98,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 6.04,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase.",
+    "t": 6.18,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160311
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.68,
+  "entendu": "Le livre ajoute « Cette dernière proposition n'est dite qu'une fois seulement ». Une proposition, ici, c'est une phrase."
  },
  {
   "id": "t12p0",
@@ -2832,6 +4149,362 @@
   "liaisons_absentes": [],
   "duree": 4.92,
   "entendu": "Pour la femme, si elle le fait, cela est louable, c'est-à-dire que c'est bien."
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "« Sinon, elle n'encourt aucune responsabilité. » C'est-à-dire qu'on ne lui reproche rien.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Sinon,",
+    "t": 0.173,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.753,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.873,
+    "d": 0.2
+   },
+   {
+    "mot": "encourt",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "aucune",
+    "t": 1.293,
+    "d": 0.2
+   },
+   {
+    "mot": "responsabilité.",
+    "t": 1.713,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.193,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.273,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.333,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.453,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 3.673,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.793,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.853,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 3.973,
+    "d": 0.2
+   },
+   {
+    "mot": "reproche",
+    "t": 4.113,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 4.613,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118882
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.953,
+  "entendu": "Sinon, elle n'encourt aucune responsabilité, c'est-à-dire qu'on ne lui reproche rien."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.165,
+    "d": 0.2
+   },
+   {
+    "mot": "second",
+    "t": 0.365,
+    "d": 0.2
+   },
+   {
+    "mot": "appel,",
+    "t": 0.685,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.505,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.585,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.705,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.765,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.785,
+    "d": 0.2
+   },
+   {
+    "mot": "redoublement",
+    "t": 1.925,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.505,
+    "d": 0.2
+   },
+   {
+    "mot": "formules.",
+    "t": 2.645,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.525,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.565,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.645,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.765,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.925,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.085,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.165,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 4.205,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 4.385,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 4.585,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.045,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 5.285,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 5.505,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 6.225,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 6.345,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 6.485,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 6.545,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.565,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 6.725,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.945,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.105,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 7.185,
+    "d": 0.2
+   },
+   {
+    "mot": "Grand",
+    "t": 7.365,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 7.605,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 7.785,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 7.885,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 7.925,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 8.105,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 8.285,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 8.925,
+    "d": 0.2
+   },
+   {
+    "mot": "début",
+    "t": 9.005,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 9.225,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 9.725,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 9.845,
+    "d": 0.2
+   },
+   {
+    "mot": "fin.",
+    "t": 9.925,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute.",
+    "t": 10.865,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    275268
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 11.47,
+  "entendu": "Dans ce second appel, il n'y a pas redoublement des formules, c'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que Dieu est le plus grand que l'on dit deux fois, au début et à la fin. Écoute."
  },
  {
   "id": "t15p1",
