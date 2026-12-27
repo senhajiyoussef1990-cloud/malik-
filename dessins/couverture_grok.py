@@ -9,7 +9,7 @@ from assemble_clips_outils import agrandi
 COUV = {34: (1, 80, 1.14, 590, 1010, "SEULEMENT 1,99 € ?", 122, "LE COLIS BLOQUÉ", 118),
         35: (1, 30, 1.0, 540, 960, "L’IA TE FLATTE ?", 138, "TOUJOURS D’ACCORD ?", 98),
         36: (1, 40, 1.0, 540, 960, "LIVRAISON OFFERTE ?", 118, "12 € DE CHAUSSETTES", 96),
-        37: (1, 40, 1.0, 540, 960, "ABONNÉ POUR UN AN ?", 118, "LA SALLE DE JANVIER", 98),
+        37: (1, 114, 1.0, 540, 960, "ABONNÉ POUR UN AN ?", 104, "LA SALLE DE JANVIER", 98),
         38: (1, 40, 1.0, 540, 960, "ALLÔ, C’EST TA BANQUE ?", 104, "LE FAUX CONSEILLER", 100),
         39: (1, 98, 1.14, 590, 1010, "C’EST QUI, « MOI » ?", 122, "MON NOUVEAU NUMÉRO", 102),
         40: (1, 40, 1.0, 540, 960, "42 SUR 100 ?", 150, "LA NOTE DE TON SOMMEIL", 88),
