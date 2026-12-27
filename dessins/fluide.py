@@ -1,5 +1,5 @@
 """Lecture fluide d'un plan animé : position continue dans le plan (jamais d'arrêt sec ni d'aller-retour nerveux) et images intermédiaires calculées entre deux dessins voisins. Utilisé par double.py et narre.py."""
-import cv2, subprocess, numpy as np
+import cv2, os, subprocess, numpy as np
 FS = 60; SEUIL = 260                                                                          # images par seconde du résultat
 def images(P):
     c = cv2.VideoCapture(P); V = []
@@ -78,6 +78,6 @@ def balade(n, T, vite=.82):
 def a60(x): T = len(x); t = np.arange(int(round(T * FS / 24))) * 24 / FS; return np.interp(t, np.arange(T), x)
 def ecris(vue, X, l, h, son, sr, O):
     """vue(k) : l'image numéro k du résultat"""
-    q = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{l}x{h}", "-r", str(FS), "-i", "-", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", son, "-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", O], stdin=subprocess.PIPE)
-    [q.stdin.write(vue(k).tobytes()) for k in range(X)]; q.stdin.close(); q.wait()
+    q = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{l}x{h}", "-r", str(FS), "-i", "-", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", son, "-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", O + ".tmp.mp4"], stdin=subprocess.PIPE)
+    [q.stdin.write(vue(k).tobytes()) for k in range(X)]; q.stdin.close(); assert q.wait() == 0, O; os.replace(O + ".tmp.mp4", O)  # un calcul interrompu ne laisse jamais un plan coupé
 def bilan(x): v = np.diff(x); s = np.sign(v[np.abs(v) > .1]); return f"demi-tours {int((np.diff(s) != 0).sum())}, vitesse de {v.min():.2f} à {v.max():.2f}, à-coup le plus fort {np.abs(np.diff(v)).max():.2f}, immobile {np.mean(np.abs(v) < .08):.0%}"
