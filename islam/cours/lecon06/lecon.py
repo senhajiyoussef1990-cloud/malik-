@@ -32,15 +32,45 @@ dict(p=2, h="Pourquoi ?", e=[
  ("« Celui qui prie confie les secrets de son cœur à son Seigneur. »", .7),
  ("En mots simples : quand on prie, on parle à Dieu. Alors, avant, on se prépare.", .9)]),
 dict(p=2, h="Quand faut-il les refaire ?", e=[
- dict(t="pt", q=1, x="Après être allé aux toilettes"),
- dict(t="pt", q=2, x="Après un gaz"),
- dict(t="pt", q=3, x="Après « un sommeil profond »"),
- dict(t="pt", q=4, x="Après « un évanouissement »")],
+ dict(t="cit", q=2, a="الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ<br>مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ", f="On refait l'ablution après l'urine, après les selles, ou après un gaz.")],
  s="رِسَالَة, chapitre 2, p. 22. " + B, d=[
- ("Quand faut-il refaire ses ablutions ? Voici les cas les plus courants.", .4),
- ("Quand on est allé aux toilettes.", .4), ("Quand on a laissé sortir un gaz.", .4),
- ("Après « un sommeil profond » : quand on a vraiment dormi.", .4), ("Et après « un évanouissement ».", .6),
- ("Il y a d'autres cas. Nous les verrons plus tard.", .9)]),
+ ("Quand faut-il refaire ses ablutions ? Nous allons voir trois groupes de causes.", .5),
+ ("Premier groupe : ce qui sort du corps.", .5),
+ ("الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ.", .8),
+ ("En mots simples : après l'urine, après les selles, ou après un gaz, on refait l'ablution.", .9)]),
+dict(p=2, h="D'autres choses qui sortent du corps", e=[
+ dict(t="pt", q=0, x="Un liquide clair, à cause du désir : laver, puis refaire l'ablution"),
+ dict(t="pt", q=1, x="Un liquide blanc et épais, après l'urine : comme pour l'urine"),
+ dict(t="pt", q=2, x="Du sang en dehors des règles"),
+ dict(t="pt", q=3, x="Si cela dure : « l'ablution est recommandée avant chaque prière »")],
+ s="رِسَالَة, chapitre 2, p. 22. " + B, d=[
+ ("Chez l'homme, un liquide clair peut sortir à cause du désir. Il lave toute cette partie du corps, puis il refait l'ablution.", .7),
+ ("Un liquide blanc et épais peut aussi sortir juste après l'urine. La règle est la même que pour l'urine.", .7),
+ ("Une femme peut avoir du sang en dehors de ses règles. Elle refait l'ablution.", .7),
+ ("Et si ce sang continue, ou si une personne ne peut pas retenir son urine ? Le livre répond : « l'ablution est recommandée avant chaque prière. »", .9)]),
+dict(p=2, h="Quand on perd conscience", e=[
+ dict(t="cit", q=1, a="وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ<br>أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ", f="« Un sommeil profond », « un évanouissement », l'ivresse ou la folie.")],
+ s="رِسَالَة, chapitre 2, p. 22. " + B, d=[
+ ("Deuxième groupe : quand on n'a plus toute sa raison.", .5),
+ ("وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ.", .8),
+ ("« Un sommeil profond » : on a vraiment dormi. « Un évanouissement » : on a perdu connaissance.", .6),
+ ("L'ivresse, c'est quand l'alcool trouble l'esprit. Et la folie, c'est quand on perd la raison.", .9)]),
+dict(p=2, h="Le contact", e=[
+ dict(t="pt", q=1, x="Toucher ou embrasser quelqu'un avec désir"),
+ dict(t="pt", q=2, x="L'homme qui touche son sexe"),
+ dict(t="pt", q=3, x="La femme : les avis sont partagés")],
+ s="رِسَالَة, chapitre 2, p. 22. " + B, d=[
+ ("Troisième groupe : le contact.", .5),
+ ("Quand on touche ou qu'on embrasse quelqu'un avec désir, comme un mari et sa femme, on refait l'ablution.", .7),
+ ("L'homme qui touche son sexe refait aussi l'ablution.", .6),
+ ("Et pour la femme ? Le livre dit que les savants ne sont pas tous du même avis.", .9)]),
+dict(p=2, h="Et si je ne suis plus sûr ?", e=[
+ dict(t="cit", q=1, a="وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ", f="On est sûr d'avoir fait l'ablution, mais on ne sait plus si on l'a perdue : on la refait.")],
+ s="رِسَالَة, chapitre 12, p. 43. " + B, d=[
+ ("Parfois, on ne sait plus. Le livre a aussi une réponse.", .5),
+ ("وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ.", .8),
+ ("Tu es sûr d'avoir fait l'ablution, mais tu ne sais plus si tu l'as perdue ? Alors, tu la refais.", .7),
+ ("Enfin, il y a des cas où l'ablution ne suffit pas : on lave alors tout le corps. Ce sera la leçon sept.", .9)]),
 
 dict(p=3, h="Quelle eau ?", e=[
  dict(t="cit", q=1, a="وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ<br>وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ<br>طَيِّبٌ طَاهِرٌ مُطَهِّرٌ", f="« L'eau du ciel, l'eau des puits, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes. »")],
@@ -175,6 +205,13 @@ dict(p=5, h="Pour la prochaine fois", e=[
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
+**Risâla, chapitre 2**
+> الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ
+> وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ
+
+**Risâla, chapitre 12**
+> وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ
+
 **Risâla, chapitre 3**
 > وَالمُصَلِّي يُنَاجِي رَبَّهُ
 > وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ طَيِّبٌ طَاهِرٌ مُطَهِّرٌ
@@ -197,7 +234,9 @@ SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du do
 RELECTEUR = '''- **À vérifier en priorité, car c'est de la pratique** : l'ordre et le nombre des gestes. Le livre range en « obligation divine » tout ce qui n'est pas sunna. Les manuels malikites plus tardifs comptent sept obligations (avec l'intention, le frottement et la continuité). Faut-il les citer ?
 - Les pieds : le livre ne dit pas ici « jusqu'aux chevilles ». La leçon non plus. Faut-il l'ajouter, avec le verset 5:6 ?
 - « Une seule fois suffit, si l'on a tout lavé » résume le passage de la page 27 et la note 1. Est-ce bien dit ?
-- « Quand on est allé aux toilettes », « quand on a émis un vent » : nos mots, plus simples que ceux du livre. Les autres causes de la page 22 (dont le contact et l'état d'ivresse) sont annoncées pour la leçon 7. Convient-il ainsi ?
+- Le classement des causes en trois groupes est de nous ; toutes viennent de la page 22. Les mots sont pudiques : « un liquide clair, à cause du désir » pour مَذْي, « un liquide blanc et épais, après l'urine » pour وَدْي. Est-ce assez clair ?
+- Le baiser : la note 1 de la page 22 (traducteur) dit que, selon l'opinion la plus répandue, le baiser sur la bouche annule l'ablution. La leçon s'en tient au texte (« avec désir »). Faut-il ajouter la note ?
+- La femme qui touche son sexe : le livre dit « divergence », et la note 2 que l'avis dominant est de ne pas refaire l'ablution. La leçon dit seulement qu'il y a divergence. Faut-il donner la note ?
 - « Une eau purifiante, c'est une eau qui rend propre pour la prière » : est-ce bien dit ? Faut-il préciser que l'eau du robinet convient ?
 - Le coude : le livre donne deux avis et préfère le laver, par prudence. La leçon n'enseigne que cet avis. Faut-il parler de l'autre ?
 - Les dessins (`cours/dessins.js`) : la partie dorée est-elle juste pour chaque geste ? Pour le pied, le doré s'efface au-dessus de la cheville, car le livre ne donne pas ici de limite.

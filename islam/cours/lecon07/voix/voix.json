@@ -1080,384 +1080,10 @@
   "entendu": "Ces trois causes la rendent également obligatoire. Voyons-les une par une."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "La première s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme. Cela peut aussi arriver pendant le sommeil.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "première",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 0.6,
-    "d": 0.2
-   },
-   {
-    "mot": "appelle",
-    "t": 0.98,
-    "d": 0.2
-   },
-   {
-    "mot": "الجَنَابَة",
-    "t": 1.62,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 2.764,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.936,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.996,
-    "d": 0.2
-   },
-   {
-    "mot": "état",
-    "t": 3.076,
-    "d": 0.2
-   },
-   {
-    "mot": "où",
-    "t": 3.236,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.416,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.496,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.576,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 3.736,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.016,
-    "d": 0.2
-   },
-   {
-    "mot": "intimité",
-    "t": 4.176,
-    "d": 0.2
-   },
-   {
-    "mot": "entre",
-    "t": 4.696,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.976,
-    "d": 0.2
-   },
-   {
-    "mot": "mari",
-    "t": 5.116,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.356,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 5.636,
-    "d": 0.2
-   },
-   {
-    "mot": "femme.",
-    "t": 5.796,
-    "d": 0.2
-   },
-   {
-    "mot": "Cela",
-    "t": 6.776,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 7.016,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 7.236,
-    "d": 0.2
-   },
-   {
-    "mot": "arriver",
-    "t": 7.516,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 7.796,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 8.096,
-    "d": 0.2
-   },
-   {
-    "mot": "sommeil.",
-    "t": 8.276,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    37672
-   ],
-   [
-    true,
-    38872,
-    59143
-   ],
-   [
-    false,
-    66343,
-    213481
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.895,
-  "entendu": "La première s'appelle al-janada. C'est l'état où l'on est après l'intimité entre un mari et sa femme. Cela peut aussi arriver pendant le sommeil."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Si tu es jeune et que tu as une question, demande à tes parents.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.204,
-    "d": 0.2
-   },
-   {
-    "mot": "es",
-    "t": 0.344,
-    "d": 0.2
-   },
-   {
-    "mot": "jeune",
-    "t": 0.464,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.704,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.944,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.104,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 1.244,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.364,
-    "d": 0.2
-   },
-   {
-    "mot": "question,",
-    "t": 1.464,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 2.124,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.404,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 2.584,
-    "d": 0.2
-   },
-   {
-    "mot": "parents.",
-    "t": 2.704,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    76196
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.175,
-  "entendu": "Si tu es jeune et que tu as une question, demande à tes parents."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "La deuxième, الحَيْضَة, concerne les femmes. Ce sont les règles. Quand elles sont finies, on se lave.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "deuxième,",
-    "t": 0.337,
-    "d": 0.2
-   },
-   {
-    "mot": "الحَيْضَة",
-    "t": 1.481,
-    "d": 0.2
-   },
-   {
-    "mot": "concerne",
-    "t": 2.589,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.104,
-    "d": 0.2
-   },
-   {
-    "mot": "femmes.",
-    "t": 3.224,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 4.344,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 4.424,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.604,
-    "d": 0.2
-   },
-   {
-    "mot": "règles.",
-    "t": 4.744,
-    "d": 0.2
-   },
-   {
-    "mot": "Quand",
-    "t": 5.184,
-    "d": 0.2
-   },
-   {
-    "mot": "elles",
-    "t": 5.704,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 5.884,
-    "d": 0.2
-   },
-   {
-    "mot": "finies,",
-    "t": 6.084,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 6.865,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 7.084,
-    "d": 0.2
-   },
-   {
-    "mot": "lave.",
-    "t": 7.244,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    28347
-   ],
-   [
-    true,
-    35547,
-    54937
-   ],
-   [
-    false,
-    62137,
-    194028
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.085,
-  "entendu": "La deuxième, « « « « « « « « « « « « « « « « » » » » » « « « « « « « « » » » » » » concernent les femmes. Ce sont les règles, quand elles sont finies, on se lave."
- },
- {
-  "id": "t05p3",
-  "scene": 5,
+  "id": "t07p0",
+  "scene": 7,
   "texte": "La troisième, النِّفَاس, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi.",
-  "silence": 0.9,
+  "silence": 0.7,
   "mots": [
    {
     "mot": "La",
@@ -1582,8 +1208,8 @@
   "entendu": "La troisième, Anifas, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
+  "id": "t08p0",
+  "scene": 8,
   "texte": "Et si tu viens de te convertir ? Le livre parle aussi de toi, au chapitre quarante.",
   "silence": 0.5,
   "mots": [
@@ -1680,8 +1306,8 @@
   "entendu": "Et si tu viens de te convertir, le livre parle aussi de toi au chapitre 40."
  },
  {
-  "id": "t06p1",
-  "scene": 6,
+  "id": "t08p1",
+  "scene": 8,
   "texte": "وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ.",
   "silence": 0.8,
   "mots": [
@@ -1723,8 +1349,8 @@
   "entendu": "والغسل على من أسلم فريضة"
  },
  {
-  "id": "t06p2",
-  "scene": 6,
+  "id": "t08p2",
+  "scene": 8,
   "texte": "« Pour le nouveau converti à l'islam, le lavage est d'obligation divine. »",
   "silence": 0.7,
   "mots": [
@@ -1806,8 +1432,8 @@
   "entendu": "Pour le nouveau converti à l'islam, le lavage est d'obligations divines."
  },
  {
-  "id": "t06p3",
-  "scene": 6,
+  "id": "t08p3",
+  "scene": 8,
   "texte": "En mots simples : celui qui entre dans l'islam fait ce grand lavage.",
   "silence": 0.9,
   "mots": [
@@ -1889,8 +1515,8 @@
   "entendu": "En mot simple, celui qui entre dans l'islam fait ce grand lavage."
  },
  {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t09p0",
+  "scene": 9,
   "texte": "On se lave aussi pour de belles occasions.",
   "silence": 0.4,
   "mots": [
@@ -1947,8 +1573,8 @@
   "entendu": "On se lave aussi pour de belles occasions."
  },
  {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t09p1",
+  "scene": 9,
   "texte": "Le livre le demande pour la prière du vendredi.",
   "silence": 0.5,
   "mots": [
@@ -2010,8 +1636,8 @@
   "entendu": "Le livre Le demande pour la prière du vendredi."
  },
  {
-  "id": "t07p2",
-  "scene": 7,
+  "id": "t09p2",
+  "scene": 9,
   "texte": "Et il le recommande pour les deux grandes fêtes, « mais il n'est pas de rigueur. » C'est-à-dire qu'il n'est pas obligatoire.",
   "silence": 0.9,
   "mots": [
@@ -2158,8 +1784,8 @@
   "entendu": "et il le recommande pour les deux grandes fêtes, mais il n'est pas de rigueur, c'est-à-dire qu'il n'est pas obligatoire."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t10p0",
+  "scene": 10,
   "texte": "Quatrième partie : les gestes. Il y a sept étapes.",
   "silence": 0.5,
   "mots": [
@@ -2221,8 +1847,8 @@
   "entendu": "Quatrième partie, les gestes. Il y a sept étapes."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t10p1",
+  "scene": 10,
   "texte": "Avant tout, il y a l'intention, dans le cœur. Tu l'as appris dans la leçon cinq : aucun acte ne vaut sans elle.",
   "silence": 0.6,
   "mots": [
@@ -2359,8 +1985,8 @@
   "entendu": "Avant tout, il y a l'intention dans le cœur. Tu l'as appris dans la leçon 5, aucun acte ne vaut sans elle."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t10p2",
+  "scene": 10,
   "texte": "Première étape. On lave ses parties intimes, et tout ce qui est sale sur le corps.",
   "silence": 0.9,
   "mots": [
@@ -2457,8 +2083,8 @@
   "entendu": "Première étape, on lave ses parties intimes et tout ce qui est sale sur le corps."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
+  "id": "t11p0",
+  "scene": 11,
   "texte": "Deuxième étape : l'ablution.",
   "silence": 0.5,
   "mots": [
@@ -2495,8 +2121,8 @@
   "entendu": "Deuxième étape, l'ablution."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t11p1",
+  "scene": 11,
   "texte": "ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ.",
   "silence": 0.8,
   "mots": [
@@ -2533,8 +2159,8 @@
   "entendu": "ثم يتوضأوا وضوء الصلاة"
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t11p2",
+  "scene": 11,
   "texte": "On fait l'ablution comme pour la prière. Ce sont les gestes de la leçon six.",
   "silence": 0.7,
   "mots": [
@@ -2631,8 +2257,8 @@
   "entendu": "ont fait l'ablution comme pour la prière. Ce sont les gestes de la Leçon 6."
  },
  {
-  "id": "t09p3",
-  "scene": 9,
+  "id": "t11p3",
+  "scene": 11,
   "texte": "Pour les pieds, le livre te laisse le choix. Tu peux les laver maintenant, ou les garder pour la toute fin.",
   "silence": 1.2,
   "mots": [
@@ -2754,8 +2380,8 @@
   "entendu": "Pour les pieds, le livre te laisse le choix. Tu peux les laver maintenant ou les garder pour la toute fin."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Troisième étape : les cheveux.",
   "silence": 0.5,
   "mots": [
@@ -2792,8 +2418,8 @@
   "entendu": "Troisième étape, les cheveux."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ.",
   "silence": 0.8,
   "mots": [
@@ -2835,8 +2461,8 @@
   "entendu": "فيخلل بهما أصول شعر رأسه"
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "On plonge ses deux mains dans l'eau, puis on les ressort. Avec les doigts mouillés, on frotte la racine des cheveux. La racine, c'est l'endroit où le cheveu sort de la peau.",
   "silence": 1.2,
   "mots": [
@@ -3028,8 +2654,8 @@
   "entendu": "On plonge ces deux mains dans l'eau, puis on les ressort. Avec les doigts mouillés, on frotte la racine des cheveux. La racine, c'est l'endroit où le cheveu sort de la peau."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Quatrième étape : la tête.",
   "silence": 0.5,
   "mots": [
@@ -3066,8 +2692,8 @@
   "entendu": "Quatrième étape. La tête."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ.",
   "silence": 0.8,
   "mots": [
@@ -3124,8 +2750,8 @@
   "entendu": "ثم يغرف بهم الماء على رأسه ثلاث غرفات"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "On prend de l'eau avec ses deux mains, et on la verse sur la tête. Trois fois, en lavant la tête.",
   "silence": 0.7,
   "mots": [
@@ -3252,8 +2878,8 @@
   "entendu": "On prend de l'eau avec ces deux mains et on la verse sur la tête, trois fois en lavant la tête."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t13p3",
+  "scene": 13,
   "texte": "La femme fait la même chose. Elle rassemble ses cheveux, pour que l'eau arrive jusqu'à la peau. « Elle n'est pas obligée de défaire ses tresses. »",
   "silence": 1.0,
   "mots": [
@@ -3410,8 +3036,8 @@
   "entendu": "La femme fait la même chose. Elle rassemble ses cheveux pour que l'eau arrive jusqu'à la peau. Elle n'est pas obligée de défaire ses tresses."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Cinquième étape : le corps. On commence par la droite.",
   "silence": 0.5,
   "mots": [
@@ -3473,8 +3099,8 @@
   "entendu": "Cinquième étape. Le corps. On commence par la droite."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ.",
   "silence": 0.8,
   "mots": [
@@ -3541,8 +3167,8 @@
   "entendu": "ثم يفيد الماء على شقه الأيمن ثم على شقه الأيسر"
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "On fait couler l'eau sur tout le côté droit.",
   "silence": 1.4,
   "mots": [
@@ -3609,8 +3235,8 @@
   "entendu": "On fait couler l'eau sur tout le côté droit."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t14p3",
+  "scene": 14,
   "texte": "Puis on fait couler l'eau sur tout le côté gauche.",
   "silence": 1.6,
   "mots": [
@@ -3682,8 +3308,8 @@
   "entendu": "Puis on fait couler l'eau sur tout le côté gauche."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Sixième étape : frotter.",
   "silence": 0.5,
   "mots": [
@@ -3715,8 +3341,8 @@
   "entendu": "Sixième étape, frotter."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ.",
   "silence": 0.8,
   "mots": [
@@ -3773,8 +3399,8 @@
   "entendu": "ويتدلق بيديه بأثر صب الماء حتى يعوم جسدة"
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Juste après avoir versé l'eau, on frotte avec ses deux mains, sur tout le corps.",
   "silence": 0.6,
   "mots": [
@@ -3871,8 +3497,8 @@
   "entendu": "Juste après avoir versé l'eau, on frotte avec ses deux mains sur tout le corps."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
+  "id": "t15p3",
+  "scene": 15,
   "texte": "Tu n'es pas sûr que l'eau a touché un endroit ? Tu le mouilles, et tu le frottes à nouveau.",
   "silence": 1.0,
   "mots": [
@@ -3994,8 +3620,8 @@
   "entendu": "Tu n'es pas sûr que l'eau a touché un endroit ? Tu le mouilles et tu le frottes à nouveau."
  },
  {
-  "id": "t14p0",
-  "scene": 14,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Septième étape. L'eau n'arrive pas toujours partout. Le livre cite donc des endroits à ne pas oublier.",
   "silence": 0.5,
   "mots": [
@@ -4107,8 +3733,8 @@
   "entendu": "Septième étape. L'eau n'arrive pas toujours partout. Le livre cite donc des endroits à ne pas oublier."
  },
  {
-  "id": "t14p1",
-  "scene": 14,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Le nombril, au milieu du ventre.",
   "silence": 0.6,
   "mots": [
@@ -4155,8 +3781,8 @@
   "entendu": "Le nom brille au milieu du ventre."
  },
  {
-  "id": "t14p2",
-  "scene": 14,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Le dessous du menton. Et l'homme passe ses doigts dans sa barbe.",
   "silence": 0.6,
   "mots": [
@@ -4238,8 +3864,8 @@
   "entendu": "le dessous du menton et l'homme passe ses doigts dans sa barbe."
  },
  {
-  "id": "t14p3",
-  "scene": 14,
+  "id": "t16p3",
+  "scene": 16,
   "texte": "Les aisselles, sous les bras.",
   "silence": 0.6,
   "mots": [
@@ -4281,8 +3907,8 @@
   "entendu": "les essais sous les bras."
  },
  {
-  "id": "t14p4",
-  "scene": 14,
+  "id": "t16p4",
+  "scene": 16,
   "texte": "Le dessous des genoux.",
   "silence": 0.6,
   "mots": [
@@ -4319,8 +3945,8 @@
   "entendu": "le dessous des genoux."
  },
  {
-  "id": "t14p5",
-  "scene": 14,
+  "id": "t16p5",
+  "scene": 16,
   "texte": "Et le dessous des pieds.",
   "silence": 0.6,
   "mots": [
@@ -4362,8 +3988,8 @@
   "entendu": "et le dessous des pieds."
  },
  {
-  "id": "t14p6",
-  "scene": 14,
+  "id": "t16p6",
+  "scene": 16,
   "texte": "Il cite aussi les plis du corps, en haut des cuisses. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.",
   "silence": 0.9,
   "mots": [
@@ -4500,8 +4126,8 @@
   "entendu": "Ils citent aussi les plis du corps en haut des cuisses, et si tu n'as pas encore lavé tes pieds, c'est maintenant."
  },
  {
-  "id": "t15p0",
-  "scene": 15,
+  "id": "t17p0",
+  "scene": 17,
   "texte": "Et si l'on fait seulement le grand lavage, sans faire l'ablution ?",
   "silence": 0.5,
   "mots": [
@@ -4583,8 +4209,8 @@
   "entendu": "et si l'on fait seulement le grand lavage, sans faire l'ablution."
  },
  {
-  "id": "t15p1",
-  "scene": 15,
+  "id": "t17p1",
+  "scene": 17,
   "texte": "Le livre répond : « cela est valable et suffisant. »",
   "silence": 0.6,
   "mots": [
@@ -4641,8 +4267,8 @@
   "entendu": "Le livre répond. Cela est valable et suffisant."
  },
  {
-  "id": "t15p2",
-  "scene": 15,
+  "id": "t17p2",
+  "scene": 17,
   "texte": "Mais il est préférable de faire aussi l'ablution, comme je viens de te le montrer.",
   "silence": 0.9,
   "mots": [
@@ -4739,8 +4365,8 @@
   "entendu": "Mais il est préférable de faire aussi l'ablution, comme je viens de te le montrer."
  },
  {
-  "id": "t16p0",
-  "scene": 16,
+  "id": "t18p0",
+  "scene": 18,
   "texte": "Cinquième partie : reprenons tout, dans l'ordre.",
   "silence": 0.8,
   "mots": [
@@ -4792,8 +4418,8 @@
   "entendu": "cinquième partie, reprenons tout dans l'ordre."
  },
  {
-  "id": "t16p1",
-  "scene": 16,
+  "id": "t18p1",
+  "scene": 18,
   "texte": "D'abord, je lave ce qui est sale.",
   "silence": 1.0,
   "mots": [
@@ -4850,8 +4476,8 @@
   "entendu": "D'abord, je lave ce qui est sale."
  },
  {
-  "id": "t16p2",
-  "scene": 16,
+  "id": "t18p2",
+  "scene": 18,
   "texte": "Je fais l'ablution.",
   "silence": 1.6,
   "mots": [
@@ -4888,8 +4514,8 @@
   "entendu": "Je fais l'ablution."
  },
  {
-  "id": "t16p3",
-  "scene": 16,
+  "id": "t18p3",
+  "scene": 18,
   "texte": "Je frotte la racine des cheveux.",
   "silence": 1.6,
   "mots": [
@@ -4936,8 +4562,8 @@
   "entendu": "Je frotte la racine des cheveux."
  },
  {
-  "id": "t16p4",
-  "scene": 16,
+  "id": "t18p4",
+  "scene": 18,
   "texte": "Je verse l'eau sur la tête, trois fois.",
   "silence": 1.6,
   "mots": [
@@ -4999,8 +4625,8 @@
   "entendu": "Je verse l'eau sur la tête trois fois."
  },
  {
-  "id": "t16p5",
-  "scene": 16,
+  "id": "t18p5",
+  "scene": 18,
   "texte": "Le côté droit, puis le côté gauche.",
   "silence": 2.0,
   "mots": [
@@ -5052,8 +4678,8 @@
   "entendu": "le côté droit, puis le côté gauche."
  },
  {
-  "id": "t16p6",
-  "scene": 16,
+  "id": "t18p6",
+  "scene": 18,
   "texte": "Je frotte tout le corps.",
   "silence": 1.6,
   "mots": [
@@ -5095,8 +4721,8 @@
   "entendu": "Je frotte tout le corps."
  },
  {
-  "id": "t16p7",
-  "scene": 16,
+  "id": "t18p7",
+  "scene": 18,
   "texte": "Je n'oublie pas les endroits cachés.",
   "silence": 1.6,
   "mots": [
@@ -5148,8 +4774,8 @@
   "entendu": "Je n'oublie pas les endroits cachés."
  },
  {
-  "id": "t16p8",
-  "scene": 16,
+  "id": "t18p8",
+  "scene": 18,
   "texte": "Et mes pieds, si je ne les ai pas encore lavés.",
   "silence": 1.8,
   "mots": [
@@ -5221,8 +4847,8 @@
   "entendu": "et mes pieds si je ne les ai pas encore lavé."
  },
  {
-  "id": "t17p0",
-  "scene": 17,
+  "id": "t19p0",
+  "scene": 19,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -5259,8 +4885,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t17p1",
-  "scene": 17,
+  "id": "t19p1",
+  "scene": 19,
   "texte": "Première question. Que veut dire le mot الغُسْل ?",
   "silence": 4.0,
   "mots": [
@@ -5322,8 +4948,8 @@
   "entendu": "Première question. Que veut dire le mot ? Al-Rosl."
  },
  {
-  "id": "t17p2",
-  "scene": 17,
+  "id": "t19p2",
+  "scene": 19,
   "texte": "Le grand lavage.",
   "silence": 0.8,
   "mots": [
@@ -5355,8 +4981,8 @@
   "entendu": "Le grand lavage."
  },
  {
-  "id": "t17p3",
-  "scene": 17,
+  "id": "t19p3",
+  "scene": 19,
   "texte": "Deuxième question. Combien de fois verse-t-on l'eau sur la tête ?",
   "silence": 4.0,
   "mots": [
@@ -5438,8 +5064,8 @@
   "entendu": "Deuxième question, combien de fois verse-t-on l'eau sur la tête ?"
  },
  {
-  "id": "t17p4",
-  "scene": 17,
+  "id": "t19p4",
+  "scene": 19,
   "texte": "Trois fois.",
   "silence": 0.8,
   "mots": [
@@ -5466,8 +5092,8 @@
   "entendu": "Trois fois."
  },
  {
-  "id": "t17p5",
-  "scene": 17,
+  "id": "t19p5",
+  "scene": 19,
   "texte": "Troisième question. Par quel côté du corps commence-t-on ?",
   "silence": 4.0,
   "mots": [
@@ -5534,8 +5160,8 @@
   "entendu": "Troisième question, par quel côté du corps commencent-on ?"
  },
  {
-  "id": "t17p6",
-  "scene": 17,
+  "id": "t19p6",
+  "scene": 19,
   "texte": "Par le côté droit.",
   "silence": 0.9,
   "mots": [
@@ -5572,8 +5198,8 @@
   "entendu": "par le côté droit."
  },
  {
-  "id": "t18p0",
-  "scene": 18,
+  "id": "t20p0",
+  "scene": 20,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -5625,8 +5251,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t18p1",
-  "scene": 18,
+  "id": "t20p1",
+  "scene": 20,
   "texte": "Regarde encore une fois les sept étapes, avec les dessins.",
   "silence": 0.5,
   "mots": [
@@ -5693,8 +5319,8 @@
   "entendu": "Regarde encore une fois les sept étapes avec les dessins."
  },
  {
-  "id": "t18p2",
-  "scene": 18,
+  "id": "t20p2",
+  "scene": 20,
   "texte": "Et retiens le mot الغُسْل.",
   "silence": 0.6,
   "mots": [
@@ -5741,8 +5367,8 @@
   "entendu": "et retient le mot à le rosser."
  },
  {
-  "id": "t18p3",
-  "scene": 18,
+  "id": "t20p3",
+  "scene": 20,
   "texte": "Dans la leçon huit, nous verrons ce que l'on fait quand on n'a pas d'eau.",
   "silence": 0.6,
   "mots": [
@@ -5849,8 +5475,8 @@
   "entendu": "Dans la leçon 8, nous verrons ce que l'on fait quand on n'a pas d'eau."
  },
  {
-  "id": "t18p4",
-  "scene": 18,
+  "id": "t20p4",
+  "scene": 20,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

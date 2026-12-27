@@ -1158,361 +1158,8 @@
   "entendu": "en mots simples. Quand on prie, on parle à Dieu. Alors, avant, on se prépare."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Quand faut-il refaire ses ablutions ? Voici les cas les plus courants.",
-  "silence": 0.4,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 0.12,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.28,
-    "d": 0.2
-   },
-   {
-    "mot": "refaire",
-    "t": 0.42,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 0.8,
-    "d": 0.2
-   },
-   {
-    "mot": "ablutions",
-    "t": 0.94,
-    "d": 0.2
-   },
-   {
-    "mot": "Voici",
-    "t": 2.04,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.46,
-    "d": 0.2
-   },
-   {
-    "mot": "cas",
-    "t": 2.58,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.74,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.84,
-    "d": 0.2
-   },
-   {
-    "mot": "courants.",
-    "t": 2.98,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    80642
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.36,
-  "entendu": "Quand faut-il refaire ses ablutions, voici les cas les plus courants."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Quand on est allé aux toilettes.",
-  "silence": 0.4,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.137,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.297,
-    "d": 0.2
-   },
-   {
-    "mot": "allé",
-    "t": 0.417,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 0.657,
-    "d": 0.2
-   },
-   {
-    "mot": "toilettes.",
-    "t": 0.757,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    30652
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.277,
-  "entendu": "quand on est allé aux toilettes."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Quand on a laissé sortir un gaz.",
-  "silence": 0.4,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.156,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.336,
-    "d": 0.2
-   },
-   {
-    "mot": "laissé",
-    "t": 0.456,
-    "d": 0.2
-   },
-   {
-    "mot": "sortir",
-    "t": 0.716,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.936,
-    "d": 0.2
-   },
-   {
-    "mot": "gaz.",
-    "t": 1.236,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    40227
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.676,
-  "entendu": "quand on a laissé sortir un gaz."
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Après « un sommeil profond » : quand on a vraiment dormi.",
-  "silence": 0.4,
-  "mots": [
-   {
-    "mot": "Après",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.293,
-    "d": 0.2
-   },
-   {
-    "mot": "sommeil",
-    "t": 0.513,
-    "d": 0.2
-   },
-   {
-    "mot": "profond",
-    "t": 0.853,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 1.413,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.073,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.233,
-    "d": 0.2
-   },
-   {
-    "mot": "vraiment",
-    "t": 2.413,
-    "d": 0.2
-   },
-   {
-    "mot": "dormi.",
-    "t": 2.613,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    80376
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.349,
-  "entendu": "après un sommeil profond quand on a vraiment dormi."
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Et après « un évanouissement ».",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 0.14,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.4,
-    "d": 0.2
-   },
-   {
-    "mot": "évanouissement",
-    "t": 0.64,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    35521
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.48,
-  "entendu": "et après un évanouissement."
- },
- {
-  "id": "t05p5",
-  "scene": 5,
-  "texte": "Il y a d'autres cas. Nous les verrons plus tard.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.26,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.3,
-    "d": 0.2
-   },
-   {
-    "mot": "autres",
-    "t": 0.36,
-    "d": 0.2
-   },
-   {
-    "mot": "cas.",
-    "t": 0.48,
-    "d": 0.2
-   },
-   {
-    "mot": "Nous",
-    "t": 1.3,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.44,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 1.58,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 1.86,
-    "d": 0.2
-   },
-   {
-    "mot": "tard.",
-    "t": 2.02,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58558
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.44,
-  "entendu": "Il y a d'autres cas. Nous les verrons plus tard."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
+  "id": "t10p0",
+  "scene": 10,
   "texte": "Troisième partie : l'eau. Avec quelle eau peut-on se laver ?",
   "silence": 0.5,
   "mots": [
@@ -1584,8 +1231,8 @@
   "entendu": "Troisième partie, l'eau. Avec quel eau peut-on se laver ?"
  },
  {
-  "id": "t06p1",
-  "scene": 6,
+  "id": "t10p1",
+  "scene": 10,
   "texte": "وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ طَيِّبٌ طَاهِرٌ مُطَهِّرٌ.",
   "silence": 0.8,
   "mots": [
@@ -1657,8 +1304,8 @@
   "entendu": "وماء السماء وماء العيون وماء الأبار وماء البحر طيب طاهر متاهر"
  },
  {
-  "id": "t06p2",
-  "scene": 6,
+  "id": "t10p2",
+  "scene": 10,
   "texte": "« L'eau du ciel, l'eau des puits, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes. »",
   "silence": 0.7,
   "mots": [
@@ -1790,8 +1437,8 @@
   "entendu": "l'eau du ciel, l'eau d'épuis, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes."
  },
  {
-  "id": "t06p3",
-  "scene": 6,
+  "id": "t10p3",
+  "scene": 10,
   "texte": "L'eau du ciel, c'est la pluie. Une eau purifiante, c'est une eau qui rend propre pour la prière.",
   "silence": 0.9,
   "mots": [
@@ -1913,8 +1560,8 @@
   "entendu": "L'eau du ciel, c'est la pluie. Une eau purifiante, c'est une eau qui rend propre pour la prière."
  },
  {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t11p0",
+  "scene": 11,
   "texte": "وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ.",
   "silence": 0.8,
   "mots": [
@@ -1961,8 +1608,8 @@
   "entendu": "وقلة الماء مع احكام الغسل سنة"
  },
  {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t11p1",
+  "scene": 11,
   "texte": "« Il est recommandé d'user de peu d'eau. » En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.",
   "silence": 0.9,
   "mots": [
@@ -2099,8 +1746,8 @@
   "entendu": "Il est recommandé d'user de peu d'eau. En mot simple, on ne gaspille pas l'eau mais on se lave avec soin."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Quatrième partie : les gestes. Avant de commencer, il y a l'intention. Elle est dans le cœur.",
   "silence": 0.5,
   "mots": [
@@ -2202,8 +1849,8 @@
   "entendu": "Quatrième partie. Les gestes. Avant de commencer, il y a l'intention. Elle est dans le cœur."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ.",
   "silence": 0.8,
   "mots": [
@@ -2255,8 +1902,8 @@
   "entendu": "فإن تمام كل عمل بحصن نية فيه"
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "« La perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met. »",
   "silence": 0.6,
   "mots": [
@@ -2358,8 +2005,8 @@
   "entendu": "La perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met."
  },
  {
-  "id": "t08p3",
-  "scene": 8,
+  "id": "t12p3",
+  "scene": 12,
   "texte": "En mots simples : pour bien faire une chose, il faut la vouloir vraiment. Ici, on se lave pour Dieu.",
   "silence": 0.6,
   "mots": [
@@ -2471,8 +2118,8 @@
   "entendu": "En mot simple, pour bien faire une chose, il faut la vouloir vraiment. Ici, on se lave pour Dieu."
  },
  {
-  "id": "t08p4",
-  "scene": 8,
+  "id": "t12p4",
+  "scene": 12,
   "texte": "Certains savants demandent aussi de dire le nom de Dieu : بِسْمِ اللَّهِ. D'autres ne le demandent pas. Le livre donne les deux avis.",
   "silence": 0.9,
   "mots": [
@@ -2619,8 +2266,8 @@
   "entendu": "Certains savent, demandent aussi de dire le nom de Dieu. Bismillah ! D'autres ne le demandent pas. Le livre donne les deux avis."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Premier geste : les mains. Écoute les mots du livre.",
   "silence": 0.5,
   "mots": [
@@ -2682,8 +2329,8 @@
   "entendu": "Premier geste, les mains, écoute les mots du livre."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا.",
   "silence": 0.8,
   "mots": [
@@ -2740,8 +2387,8 @@
   "entendu": "فيغسل يديه قبل أن يدخلهما في الإناء ثلاثا"
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "On se lave les mains trois fois. On le fait avant de les mettre dans le récipient où se trouve l'eau.",
   "silence": 1.6,
   "mots": [
@@ -2868,8 +2515,8 @@
   "entendu": "On se lave les mains trois fois. On le fait avant de les mettre dans le récipient où se trouve l'eau."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Deuxième geste : la bouche.",
   "silence": 0.5,
   "mots": [
@@ -2906,8 +2553,8 @@
   "entendu": "Deuxième geste, la bouche."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "فَيُمَضْمِضُ فَاهُ ثَلَاثًا.",
   "silence": 0.8,
   "mots": [
@@ -2939,8 +2586,8 @@
   "entendu": "فيمضمده ثلاثا"
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "On prend de l'eau dans la bouche, on la rince, et on rejette l'eau. Trois fois. Ensuite, le nez.",
   "silence": 0.9,
   "mots": [
@@ -3062,8 +2709,8 @@
   "entendu": "On prend de l'eau dans la bouche, on la rince et on rejette l'eau. Trois fois, ensuite, le nez."
  },
  {
-  "id": "t10p3",
-  "scene": 10,
+  "id": "t14p3",
+  "scene": 14,
   "texte": "ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا.",
   "silence": 0.8,
   "mots": [
@@ -3110,8 +2757,8 @@
   "entendu": "ثم يستنشق بعنفه الماء ويستنثره ثلاثا"
  },
  {
-  "id": "t10p4",
-  "scene": 10,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "On fait entrer un peu d'eau dans le nez en aspirant. Puis on souffle pour la faire sortir, avec la main sur le nez, comme quand on se mouche. Trois fois aussi.",
   "silence": 1.4,
   "mots": [
@@ -3293,8 +2940,8 @@
   "entendu": "On fait entrer un peu d'eau dans le nez en aspirant, puis on souffle pour la faire sortir avec la main sur le nez comme quand on se mouche, trois fois aussi."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Troisième geste : le visage.",
   "silence": 0.5,
   "mots": [
@@ -3331,8 +2978,8 @@
   "entendu": "Troisième geste, le visage."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا.",
   "silence": 0.8,
   "mots": [
@@ -3369,8 +3016,8 @@
   "entendu": "يغسل وجهها كده ثلاثا"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "On se lave le visage trois fois, avec les deux mains. On commence en haut du front, là où les cheveux poussent, et l'on descend jusqu'au bout du menton.",
   "silence": 0.6,
   "mots": [
@@ -3542,8 +3189,8 @@
   "entendu": "On se lave le visage trois fois avec les deux mains. On commence en haut du front, là où les cheveux poussent et l'on descend jusqu'au bout du menton."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t15p3",
+  "scene": 15,
   "texte": "Sur les côtés, on va jusqu'aux tempes. Les tempes sont entre les yeux et les oreilles.",
   "silence": 1.4,
   "mots": [
@@ -3645,8 +3292,8 @@
   "entendu": "Sur les côtés, on va jusqu'au temple. Les temples sont entre les yeux et les oreilles."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Quatrième geste : la main et le bras. On commence par la droite.",
   "silence": 0.5,
   "mots": [
@@ -3723,8 +3370,8 @@
   "entendu": "Quatrième geste. La main et le bras. On commence par la droite."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ.",
   "silence": 0.8,
   "mots": [
@@ -3776,8 +3423,8 @@
   "entendu": "ثم يخسل يده اليوم ثلاثا أو ثنتين"
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "On verse de l'eau sur la main droite, et l'on frotte avec la main gauche. Trois fois, ou deux fois. On passe aussi les doigts entre les doigts. Ensuite, le côté gauche.",
   "silence": 0.8,
   "mots": [
@@ -3964,8 +3611,8 @@
   "entendu": "On verse de l'eau sur la main droite, et l'on frotte avec la main gauche, trois fois ou deux fois. On passe aussi les doigts entre les doigts. Ensuite, le côté gauche."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t16p3",
+  "scene": 16,
   "texte": "ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ.",
   "silence": 0.8,
   "mots": [
@@ -4002,8 +3649,8 @@
   "entendu": "ثم يخسل اليوسرا كذلك"
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t16p4",
+  "scene": 16,
   "texte": "On fait la même chose à gauche. Et jusqu'où va-t-on ? « Jusqu'aux coudes inclus. » Le coude aussi est donc lavé.",
   "silence": 1.4,
   "mots": [
@@ -4135,8 +3782,8 @@
   "entendu": "On fait la même chose à gauche et jusqu'où va-t-on ? Jusqu'au coude inclus. Le coude aussi est donc lavé."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t17p0",
+  "scene": 17,
   "texte": "Cinquième geste : la tête.",
   "silence": 0.5,
   "mots": [
@@ -4173,8 +3820,8 @@
   "entendu": "Cinquième geste, la tête."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t17p1",
+  "scene": 17,
   "texte": "ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ.",
   "silence": 0.8,
   "mots": [
@@ -4211,8 +3858,8 @@
   "entendu": "ثم يمسح بهما رأسه"
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t17p2",
+  "scene": 17,
   "texte": "Attention, ici, on ne lave pas. On mouille ses deux mains, et on les passe sur la tête.",
   "silence": 0.6,
   "mots": [
@@ -4319,8 +3966,8 @@
   "entendu": "Attention, ici on ne lave pas, on mouille ses deux mains et on les passe sur la tête."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
+  "id": "t17p3",
+  "scene": 17,
   "texte": "On part du front, là où les cheveux poussent. On va jusqu'à la nuque, à l'arrière du cou.",
   "silence": 0.5,
   "mots": [
@@ -4437,8 +4084,8 @@
   "entendu": "On part du front, là où les cheveux poussent, on va jusqu'à la nuque, à l'arrière du cou."
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t17p4",
+  "scene": 17,
   "texte": "Puis on ramène les mains là où l'on a commencé.",
   "silence": 2.0,
   "mots": [
@@ -4510,8 +4157,8 @@
   "entendu": "Puis on ramène les mains là où l'on a commencé."
  },
  {
-  "id": "t14p0",
-  "scene": 14,
+  "id": "t18p0",
+  "scene": 18,
   "texte": "Sixième geste : les oreilles.",
   "silence": 0.5,
   "mots": [
@@ -4548,8 +4195,8 @@
   "entendu": "Sixième geste, les oreilles."
  },
  {
-  "id": "t14p1",
-  "scene": 14,
+  "id": "t18p1",
+  "scene": 18,
   "texte": "ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا.",
   "silence": 0.8,
   "mots": [
@@ -4591,8 +4238,8 @@
   "entendu": "ثم يمسح أذنيه ظاهرهما وباطنهما"
  },
  {
-  "id": "t14p2",
-  "scene": 14,
+  "id": "t18p2",
+  "scene": 18,
   "texte": "On se mouille les index et les pouces. Puis on les passe sur les oreilles : à l'extérieur, et à l'intérieur.",
   "silence": 1.6,
   "mots": [
@@ -4719,8 +4366,8 @@
   "entendu": "On se mouille les index et les pousse, puis on les passe sur les oreilles à l'extérieur et à l'intérieur."
  },
  {
-  "id": "t15p0",
-  "scene": 15,
+  "id": "t19p0",
+  "scene": 19,
   "texte": "Septième et dernier geste : les pieds.",
   "silence": 0.5,
   "mots": [
@@ -4767,8 +4414,8 @@
   "entendu": "Septième et dernier geste, les pieds."
  },
  {
-  "id": "t15p1",
-  "scene": 15,
+  "id": "t19p1",
+  "scene": 19,
   "texte": "ثُمَّ يَغْسِلُ رِجْلَيْهِ.",
   "silence": 0.8,
   "mots": [
@@ -4800,8 +4447,8 @@
   "entendu": "ثم يغسلوا رجلي"
  },
  {
-  "id": "t15p2",
-  "scene": 15,
+  "id": "t19p2",
+  "scene": 19,
   "texte": "D'abord, le pied droit. La main droite verse l'eau, et la main gauche frotte tout le pied. Trois fois.",
   "silence": 0.8,
   "mots": [
@@ -4923,8 +4570,8 @@
   "entendu": "D'abord le pied droit, la main droite vers ce lot et la main gauche frottent tout le pied trois fois."
  },
  {
-  "id": "t15p3",
-  "scene": 15,
+  "id": "t19p3",
+  "scene": 19,
   "texte": "Ensuite, on fait la même chose pour le pied gauche.",
   "silence": 0.6,
   "mots": [
@@ -4991,8 +4638,8 @@
   "entendu": "Ensuite, on fait la même chose pour le pied gauche."
  },
  {
-  "id": "t15p4",
-  "scene": 15,
+  "id": "t19p4",
+  "scene": 19,
   "texte": "Et l'on frotte bien les talons, à l'arrière du pied. Le livre insiste sur ce point.",
   "silence": 1.2,
   "mots": [
@@ -5099,8 +4746,8 @@
   "entendu": "et l'on frotte bien les talons à l'arrière du pied. Le livre insiste sur ce point."
  },
  {
-  "id": "t16p0",
-  "scene": 16,
+  "id": "t20p0",
+  "scene": 20,
   "texte": "Le livre range ces gestes en deux groupes.",
   "silence": 0.5,
   "mots": [
@@ -5157,8 +4804,8 @@
   "entendu": "Le livre range ses gestes en deux groupes."
  },
  {
-  "id": "t16p1",
-  "scene": 16,
+  "id": "t20p1",
+  "scene": 20,
   "texte": "Il y a ceux que Dieu a rendus obligatoires : le visage, les bras, la tête et les pieds.",
   "silence": 0.5,
   "mots": [
@@ -5265,8 +4912,8 @@
   "entendu": "Il y a ceux que Dieu a rendu obligatoire, le visage, les bras, la tête et les pieds."
  },
  {
-  "id": "t16p2",
-  "scene": 16,
+  "id": "t20p2",
+  "scene": 20,
   "texte": "Et il y a ceux qui viennent de l'exemple du Prophète : les mains au début, la bouche, le nez et les oreilles.",
   "silence": 0.6,
   "mots": [
@@ -5398,8 +5045,8 @@
   "entendu": "et il y a ceux qui viennent de l'exemple du prophète. Les mains au début, la bouche, le nez et les oreilles."
  },
  {
-  "id": "t16p3",
-  "scene": 16,
+  "id": "t20p3",
+  "scene": 20,
   "texte": "Et trois fois, c'est le maximum. Moins de trois fois, c'est valable aussi, si l'on a bien tout lavé.",
   "silence": 0.9,
   "mots": [
@@ -5526,8 +5173,8 @@
   "entendu": "Trois fois, c'est le maximum. Moins de trois fois, c'est valable aussi, si l'on a bien tout lavé."
  },
  {
-  "id": "t17p0",
-  "scene": 17,
+  "id": "t21p0",
+  "scene": 21,
   "texte": "Cinquième partie. Que dit-on quand on a fini ? C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète.",
   "silence": 0.6,
   "mots": [
@@ -5659,8 +5306,8 @@
   "entendu": "cinquième partie. Que dit-on quand on a fini ? C'est la shahad. Dans une forme plus longue, écoute puis répète."
  },
  {
-  "id": "t17p1",
-  "scene": 17,
+  "id": "t21p1",
+  "scene": 21,
   "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
   "silence": 10.0,
   "mots": [
@@ -5752,8 +5399,8 @@
   "entendu": "أشهد أن لا إله إلا الله وحده لا شريك له وأشهد أن محمدا عبده ورسوله"
  },
  {
-  "id": "t17p2",
-  "scene": 17,
+  "id": "t21p2",
+  "scene": 21,
   "texte": "Dieu « n'a point d'associé » : cela veut dire que personne n'est Dieu avec lui. Et le Prophète est « son serviteur et son Envoyé. »",
   "silence": 0.6,
   "mots": [
@@ -5895,8 +5542,8 @@
   "entendu": "Dieu n'a point d'associer. Cela veut dire que personne n'est Dieu avec Lui et le prophète et son serviteur et son envoyé."
  },
  {
-  "id": "t17p3",
-  "scene": 17,
+  "id": "t21p3",
+  "scene": 21,
   "texte": "Pour celui qui fait bien ses ablutions et dit ces mots, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »",
   "silence": 0.9,
   "mots": [
@@ -6023,8 +5670,8 @@
   "entendu": "Pour celui qui fait bien ses ablutions et dit ses mots, le prophète annonce que s'ouvrent les huit portes du paradis."
  },
  {
-  "id": "t18p0",
-  "scene": 18,
+  "id": "t22p0",
+  "scene": 22,
   "texte": "Certains savants recommandent aussi cette demande.",
   "silence": 0.5,
   "mots": [
@@ -6071,8 +5718,8 @@
   "entendu": "Certains savent, recommandent aussi cette demande."
  },
  {
-  "id": "t18p1",
-  "scene": 18,
+  "id": "t22p1",
+  "scene": 22,
   "texte": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.",
   "silence": 0.9,
   "mots": [
@@ -6124,8 +5771,8 @@
   "entendu": "اللهم اجعلني من التوبين واجعلني من المططهرين"
  },
  {
-  "id": "t18p2",
-  "scene": 18,
+  "id": "t22p2",
+  "scene": 22,
   "texte": "Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. »",
   "silence": 0.6,
   "mots": [
@@ -6207,8 +5854,8 @@
   "entendu": "Mon Dieu, fais que je sois du nombre des repentants et des purifiés."
  },
  {
-  "id": "t18p3",
-  "scene": 18,
+  "id": "t22p3",
+  "scene": 22,
   "texte": "Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.",
   "silence": 0.9,
   "mots": [
@@ -6345,8 +5992,8 @@
   "entendu": "Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais à Taupk le mot de la Leçon 4."
  },
  {
-  "id": "t19p0",
-  "scene": 19,
+  "id": "t23p0",
+  "scene": 23,
   "texte": "Reprenons tout, dans l'ordre. Fais les gestes en même temps que moi.",
   "silence": 0.8,
   "mots": [
@@ -6428,8 +6075,8 @@
   "entendu": "Reprenons tout dans l'ordre. Fais les gestes en même temps que moi."
  },
  {
-  "id": "t19p1",
-  "scene": 19,
+  "id": "t23p1",
+  "scene": 23,
   "texte": "Je me lave les mains.",
   "silence": 2.5,
   "mots": [
@@ -6471,8 +6118,8 @@
   "entendu": "Je me lave les mains."
  },
  {
-  "id": "t19p2",
-  "scene": 19,
+  "id": "t23p2",
+  "scene": 23,
   "texte": "La bouche, puis le nez.",
   "silence": 2.5,
   "mots": [
@@ -6514,8 +6161,8 @@
   "entendu": "La bouche, puis le nez."
  },
  {
-  "id": "t19p3",
-  "scene": 19,
+  "id": "t23p3",
+  "scene": 23,
   "texte": "Le visage, en entier.",
   "silence": 2.5,
   "mots": [
@@ -6552,8 +6199,8 @@
   "entendu": "le visage en entier."
  },
  {
-  "id": "t19p4",
-  "scene": 19,
+  "id": "t23p4",
+  "scene": 23,
   "texte": "Les bras, jusqu'aux coudes : le droit, puis le gauche.",
   "silence": 2.5,
   "mots": [
@@ -6620,8 +6267,8 @@
   "entendu": "Les bras jusqu'au coude, le droit puis le gauche."
  },
  {
-  "id": "t19p5",
-  "scene": 19,
+  "id": "t23p5",
+  "scene": 23,
   "texte": "La tête, puis les oreilles.",
   "silence": 2.5,
   "mots": [
@@ -6663,8 +6310,8 @@
   "entendu": "la tête puis les oreilles."
  },
  {
-  "id": "t19p6",
-  "scene": 19,
+  "id": "t23p6",
+  "scene": 23,
   "texte": "Et les pieds : le droit, puis le gauche.",
   "silence": 2.5,
   "mots": [
@@ -6721,8 +6368,8 @@
   "entendu": "et les pieds, le droit, puis le gauche."
  },
  {
-  "id": "t20p0",
-  "scene": 20,
+  "id": "t24p0",
+  "scene": 24,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -6759,8 +6406,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t20p1",
-  "scene": 20,
+  "id": "t24p1",
+  "scene": 24,
   "texte": "Première question. Que veut dire le mot الوُضُوء ?",
   "silence": 4.0,
   "mots": [
@@ -6822,8 +6469,8 @@
   "entendu": "Première question, que veut dire le mot ? A l'eau d'eau."
  },
  {
-  "id": "t20p2",
-  "scene": 20,
+  "id": "t24p2",
+  "scene": 24,
   "texte": "L'ablution.",
   "silence": 0.8,
   "mots": [
@@ -6850,8 +6497,8 @@
   "entendu": "l'ablution."
  },
  {
-  "id": "t20p3",
-  "scene": 20,
+  "id": "t24p3",
+  "scene": 24,
   "texte": "Deuxième question. Jusqu'où lave-t-on les bras ?",
   "silence": 4.0,
   "mots": [
@@ -6913,8 +6560,8 @@
   "entendu": "Deuxième question, jusqu'où laventant les bras ?"
  },
  {
-  "id": "t20p4",
-  "scene": 20,
+  "id": "t24p4",
+  "scene": 24,
   "texte": "Jusqu'aux coudes inclus.",
   "silence": 0.8,
   "mots": [
@@ -6951,8 +6598,8 @@
   "entendu": "jusqu'au coude inclus."
  },
  {
-  "id": "t20p5",
-  "scene": 20,
+  "id": "t24p5",
+  "scene": 24,
   "texte": "Troisième question. Lave-t-on la tête ?",
   "silence": 4.0,
   "mots": [
@@ -7004,8 +6651,8 @@
   "entendu": "Troisième question, lave-t-on la tête ?"
  },
  {
-  "id": "t20p6",
-  "scene": 20,
+  "id": "t24p6",
+  "scene": 24,
   "texte": "Non. On y passe seulement les mains mouillées.",
   "silence": 0.9,
   "mots": [
@@ -7062,8 +6709,8 @@
   "entendu": "Non. On y passe seulement les mains mouillées."
  },
  {
-  "id": "t21p0",
-  "scene": 21,
+  "id": "t25p0",
+  "scene": 25,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -7115,8 +6762,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t21p1",
-  "scene": 21,
+  "id": "t25p1",
+  "scene": 25,
   "texte": "Entraîne-toi aux ablutions, en suivant la vidéo.",
   "silence": 0.5,
   "mots": [
@@ -7173,8 +6820,8 @@
   "entendu": "Entraîne-toi aux ablutions en suivant la vidéo."
  },
  {
-  "id": "t21p2",
-  "scene": 21,
+  "id": "t25p2",
+  "scene": 25,
   "texte": "Et retiens le mot الوُضُوء.",
   "silence": 0.6,
   "mots": [
@@ -7221,8 +6868,8 @@
   "entendu": "et retient le mot. À l'eau d'eau."
  },
  {
-  "id": "t21p3",
-  "scene": 21,
+  "id": "t25p3",
+  "scene": 25,
   "texte": "Dans la leçon sept, nous parlerons du grand lavage.",
   "silence": 0.6,
   "mots": [
@@ -7284,8 +6931,8 @@
   "entendu": "Dans la leçon 7, nous parlerons du grand lavage."
  },
  {
-  "id": "t21p4",
-  "scene": 21,
+  "id": "t25p4",
+  "scene": 25,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

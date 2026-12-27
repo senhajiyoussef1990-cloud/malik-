@@ -35,11 +35,23 @@ Troisième partie. Quand doit-on faire ce lavage ? Le livre donne trois causes. 
 
 *Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
-**Les trois causes**
+**Première cause : après l'intimité**
 
-La première s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme. Cela peut aussi arriver pendant le sommeil. Si tu es jeune et que tu as une question, demande à tes parents. La deuxième, الحَيْضَة, concerne les femmes. Ce sont les règles. Quand elles sont finies, on se lave. La troisième, النِّفَاس, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi.
+La première s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme. Après une relation intime, on fait le grand lavage, même si aucun liquide n'est sorti. On le fait aussi quand un liquide jaillit du corps, au moment du plaisir. Cela peut arriver éveillé, ou pendant le sommeil. La règle est la même pour l'homme et pour la femme.
 
-*Source : رِسَالَة, chapitre 2, p. 22-23, et chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 2, p. 22-23. Trad. L. Bercher, revue par M. Zawi*
+
+**Deuxième cause : après les règles**
+
+La deuxième, الحَيْضَة, ce sont les règles de la femme. Quand elles sont finies, elle fait le grand lavage. Comment sait-elle que c'est fini ? Le livre donne deux signes. Elle voit un liquide blanc. Ou bien, il n'y a plus rien : c'est sec. Dès qu'elle voit l'un de ces signes, elle se lave. Même si les règles n'ont duré qu'un jour ou deux. Et si le sang revient ? Elle arrête de prier. Quand il s'arrête, elle se lave à nouveau, et elle prie. Et s'il ne s'arrête pas ? Elle attend quinze jours. Ensuite, elle se lave, et elle prie.
+
+*Source : رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi*
+
+**Troisième cause : après un accouchement**
+
+La troisième, النِّفَاس, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi. Même s'il s'arrête très peu de temps après la naissance, la femme se lave, et elle prie. Et s'il continue ? Elle attend soixante jours. Ensuite, elle se lave, et elle prie.
+
+*Source : رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi*
 
 **Pour celui qui vient de se convertir**
 
@@ -144,7 +156,9 @@ Pour la prochaine fois, voici ton travail. Regarde encore une fois les sept éta
 ## À demander au relecteur
 
 - **À vérifier en priorité, car c'est de la pratique** : l'ordre des étapes. Le découpage en sept étapes est de nous ; l'ordre est celui du livre.
-- Les causes sont dites avec pudeur, à la demande du propriétaire de la chaîne : « l'intimité entre un mari et sa femme », « peut aussi arriver pendant le sommeil ». Le livre est plus précis (p. 22-23). Est-ce assez clair pour un adulte converti ?
+- Les causes sont dites clairement et avec pudeur, à la demande du propriétaire de la chaîne : « une relation intime », « un liquide jaillit au moment du plaisir » (p. 22-23). Est-ce assez clair pour un adulte converti ?
+- Les règles : le livre dit que la femme se lave dès le signe de la fin, « après un jour, deux jours ou une heure ». La leçon dit « un jour ou deux ». La durée de quinze jours, puis de soixante jours après un accouchement, est celle du livre. Faut-il parler de la durée habituelle de chaque femme, que donnent d'autres livres ?
+- Le livre cite aussi la fin du sang hors règles (اسْتِحَاضَة) ; la note 4 dit que ce point est discuté. La leçon ne le dit pas. Convient-il ?
 - Une règle du livre n'est pas dite, par pudeur : l'homme évite de se toucher le sexe avec la paume pendant le lavage, sinon il refait l'ablution (p. 28). Faut-il l'ajouter ?
 - Le lavage du vendredi : le chapitre 15 le dit obligatoire (وَاجِب), le chapitre 40 le dit traditionnel (سُنَّة). La leçon dit seulement que le livre le demande. Convient-il ?
 - Le nouveau converti : le livre donne pour raison qu'il est en état de جَنَابَة. La leçon ne donne pas cette raison. Faut-il la dire ?

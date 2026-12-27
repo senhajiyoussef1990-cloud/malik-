@@ -98,468 +98,552 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Quand faut-il refaire ses ablutions ? Voici les cas les plus courants.",
-  "silence": 0.4
+  "texte": "Quand faut-il refaire ses ablutions ? Nous allons voir trois groupes de causes.",
+  "silence": 0.5
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Quand on est allé aux toilettes.",
-  "silence": 0.4
+  "texte": "Premier groupe : ce qui sort du corps.",
+  "silence": 0.5
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Quand on a laissé sortir un gaz.",
-  "silence": 0.4
+  "texte": "الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ.",
+  "silence": 0.8
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Après « un sommeil profond » : quand on a vraiment dormi.",
-  "silence": 0.4
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Et après « un évanouissement ».",
-  "silence": 0.6
- },
- {
-  "id": "t05p5",
-  "scene": 5,
-  "texte": "Il y a d'autres cas. Nous les verrons plus tard.",
+  "texte": "En mots simples : après l'urine, après les selles, ou après un gaz, on refait l'ablution.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie : l'eau. Avec quelle eau peut-on se laver ?",
-  "silence": 0.5
+  "texte": "Chez l'homme, un liquide clair peut sortir à cause du désir. Il lave toute cette partie du corps, puis il refait l'ablution.",
+  "silence": 0.7
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ طَيِّبٌ طَاهِرٌ مُطَهِّرٌ.",
-  "silence": 0.8
+  "texte": "Un liquide blanc et épais peut aussi sortir juste après l'urine. La règle est la même que pour l'urine.",
+  "silence": 0.7
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "« L'eau du ciel, l'eau des puits, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes. »",
+  "texte": "Une femme peut avoir du sang en dehors de ses règles. Elle refait l'ablution.",
   "silence": 0.7
  },
  {
   "id": "t06p3",
   "scene": 6,
-  "texte": "L'eau du ciel, c'est la pluie. Une eau purifiante, c'est une eau qui rend propre pour la prière.",
+  "texte": "Et si ce sang continue, ou si une personne ne peut pas retenir son urine ? Le livre répond : « l'ablution est recommandée avant chaque prière. »",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ.",
-  "silence": 0.8
+  "texte": "Deuxième groupe : quand on n'a plus toute sa raison.",
+  "silence": 0.5
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "« Il est recommandé d'user de peu d'eau. » En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.",
+  "texte": "وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "« Un sommeil profond » : on a vraiment dormi. « Un évanouissement » : on a perdu connaissance.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "L'ivresse, c'est quand l'alcool trouble l'esprit. Et la folie, c'est quand on perd la raison.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie : les gestes. Avant de commencer, il y a l'intention. Elle est dans le cœur.",
+  "texte": "Troisième groupe : le contact.",
   "silence": 0.5
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ.",
-  "silence": 0.8
+  "texte": "Quand on touche ou qu'on embrasse quelqu'un avec désir, comme un mari et sa femme, on refait l'ablution.",
+  "silence": 0.7
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "« La perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met. »",
+  "texte": "L'homme qui touche son sexe refait aussi l'ablution.",
   "silence": 0.6
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "En mots simples : pour bien faire une chose, il faut la vouloir vraiment. Ici, on se lave pour Dieu.",
-  "silence": 0.6
- },
- {
-  "id": "t08p4",
-  "scene": 8,
-  "texte": "Certains savants demandent aussi de dire le nom de Dieu : بِسْمِ اللَّهِ. D'autres ne le demandent pas. Le livre donne les deux avis.",
+  "texte": "Et pour la femme ? Le livre dit que les savants ne sont pas tous du même avis.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Premier geste : les mains. Écoute les mots du livre.",
+  "texte": "Parfois, on ne sait plus. Le livre a aussi une réponse.",
   "silence": 0.5
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا.",
+  "texte": "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ.",
   "silence": 0.8
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "On se lave les mains trois fois. On le fait avant de les mettre dans le récipient où se trouve l'eau.",
-  "silence": 1.6
+  "texte": "Tu es sûr d'avoir fait l'ablution, mais tu ne sais plus si tu l'as perdue ? Alors, tu la refais.",
+  "silence": 0.7
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Enfin, il y a des cas où l'ablution ne suffit pas : on lave alors tout le corps. Ce sera la leçon sept.",
+  "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Deuxième geste : la bouche.",
+  "texte": "Troisième partie : l'eau. Avec quelle eau peut-on se laver ?",
   "silence": 0.5
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "فَيُمَضْمِضُ فَاهُ ثَلَاثًا.",
+  "texte": "وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ طَيِّبٌ طَاهِرٌ مُطَهِّرٌ.",
   "silence": 0.8
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "On prend de l'eau dans la bouche, on la rince, et on rejette l'eau. Trois fois. Ensuite, le nez.",
-  "silence": 0.9
+  "texte": "« L'eau du ciel, l'eau des puits, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes. »",
+  "silence": 0.7
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا.",
-  "silence": 0.8
- },
- {
-  "id": "t10p4",
-  "scene": 10,
-  "texte": "On fait entrer un peu d'eau dans le nez en aspirant. Puis on souffle pour la faire sortir, avec la main sur le nez, comme quand on se mouche. Trois fois aussi.",
-  "silence": 1.4
+  "texte": "L'eau du ciel, c'est la pluie. Une eau purifiante, c'est une eau qui rend propre pour la prière.",
+  "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Troisième geste : le visage.",
-  "silence": 0.5
+  "texte": "وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ.",
+  "silence": 0.8
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا.",
-  "silence": 0.8
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "On se lave le visage trois fois, avec les deux mains. On commence en haut du front, là où les cheveux poussent, et l'on descend jusqu'au bout du menton.",
-  "silence": 0.6
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Sur les côtés, on va jusqu'aux tempes. Les tempes sont entre les yeux et les oreilles.",
-  "silence": 1.4
+  "texte": "« Il est recommandé d'user de peu d'eau. » En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.",
+  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Quatrième geste : la main et le bras. On commence par la droite.",
+  "texte": "Quatrième partie : les gestes. Avant de commencer, il y a l'intention. Elle est dans le cœur.",
   "silence": 0.5
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ.",
+  "texte": "فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ.",
   "silence": 0.8
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "On verse de l'eau sur la main droite, et l'on frotte avec la main gauche. Trois fois, ou deux fois. On passe aussi les doigts entre les doigts. Ensuite, le côté gauche.",
-  "silence": 0.8
+  "texte": "« La perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met. »",
+  "silence": 0.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ.",
-  "silence": 0.8
+  "texte": "En mots simples : pour bien faire une chose, il faut la vouloir vraiment. Ici, on se lave pour Dieu.",
+  "silence": 0.6
  },
  {
   "id": "t12p4",
   "scene": 12,
-  "texte": "On fait la même chose à gauche. Et jusqu'où va-t-on ? « Jusqu'aux coudes inclus. » Le coude aussi est donc lavé.",
-  "silence": 1.4
+  "texte": "Certains savants demandent aussi de dire le nom de Dieu : بِسْمِ اللَّهِ. D'autres ne le demandent pas. Le livre donne les deux avis.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Cinquième geste : la tête.",
+  "texte": "Premier geste : les mains. Écoute les mots du livre.",
   "silence": 0.5
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ.",
+  "texte": "فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا.",
   "silence": 0.8
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Attention, ici, on ne lave pas. On mouille ses deux mains, et on les passe sur la tête.",
-  "silence": 0.6
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "On part du front, là où les cheveux poussent. On va jusqu'à la nuque, à l'arrière du cou.",
-  "silence": 0.5
- },
- {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "Puis on ramène les mains là où l'on a commencé.",
-  "silence": 2.0
+  "texte": "On se lave les mains trois fois. On le fait avant de les mettre dans le récipient où se trouve l'eau.",
+  "silence": 1.6
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Sixième geste : les oreilles.",
+  "texte": "Deuxième geste : la bouche.",
   "silence": 0.5
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا.",
+  "texte": "فَيُمَضْمِضُ فَاهُ ثَلَاثًا.",
   "silence": 0.8
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "On se mouille les index et les pouces. Puis on les passe sur les oreilles : à l'extérieur, et à l'intérieur.",
-  "silence": 1.6
+  "texte": "On prend de l'eau dans la bouche, on la rince, et on rejette l'eau. Trois fois. Ensuite, le nez.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "On fait entrer un peu d'eau dans le nez en aspirant. Puis on souffle pour la faire sortir, avec la main sur le nez, comme quand on se mouche. Trois fois aussi.",
+  "silence": 1.4
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Septième et dernier geste : les pieds.",
+  "texte": "Troisième geste : le visage.",
   "silence": 0.5
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "ثُمَّ يَغْسِلُ رِجْلَيْهِ.",
+  "texte": "يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا.",
   "silence": 0.8
  },
  {
   "id": "t15p2",
   "scene": 15,
-  "texte": "D'abord, le pied droit. La main droite verse l'eau, et la main gauche frotte tout le pied. Trois fois.",
-  "silence": 0.8
+  "texte": "On se lave le visage trois fois, avec les deux mains. On commence en haut du front, là où les cheveux poussent, et l'on descend jusqu'au bout du menton.",
+  "silence": 0.6
  },
  {
   "id": "t15p3",
   "scene": 15,
-  "texte": "Ensuite, on fait la même chose pour le pied gauche.",
-  "silence": 0.6
- },
- {
-  "id": "t15p4",
-  "scene": 15,
-  "texte": "Et l'on frotte bien les talons, à l'arrière du pied. Le livre insiste sur ce point.",
-  "silence": 1.2
+  "texte": "Sur les côtés, on va jusqu'aux tempes. Les tempes sont entre les yeux et les oreilles.",
+  "silence": 1.4
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Le livre range ces gestes en deux groupes.",
+  "texte": "Quatrième geste : la main et le bras. On commence par la droite.",
   "silence": 0.5
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Il y a ceux que Dieu a rendus obligatoires : le visage, les bras, la tête et les pieds.",
-  "silence": 0.5
+  "texte": "ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ.",
+  "silence": 0.8
  },
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "Et il y a ceux qui viennent de l'exemple du Prophète : les mains au début, la bouche, le nez et les oreilles.",
-  "silence": 0.6
+  "texte": "On verse de l'eau sur la main droite, et l'on frotte avec la main gauche. Trois fois, ou deux fois. On passe aussi les doigts entre les doigts. Ensuite, le côté gauche.",
+  "silence": 0.8
  },
  {
   "id": "t16p3",
   "scene": 16,
-  "texte": "Et trois fois, c'est le maximum. Moins de trois fois, c'est valable aussi, si l'on a bien tout lavé.",
-  "silence": 0.9
+  "texte": "ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "On fait la même chose à gauche. Et jusqu'où va-t-on ? « Jusqu'aux coudes inclus. » Le coude aussi est donc lavé.",
+  "silence": 1.4
  },
  {
   "id": "t17p0",
   "scene": 17,
-  "texte": "Cinquième partie. Que dit-on quand on a fini ? C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète.",
-  "silence": 0.6
+  "texte": "Cinquième geste : la tête.",
+  "silence": 0.5
  },
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
-  "silence": 10.0
+  "texte": "ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ.",
+  "silence": 0.8
  },
  {
   "id": "t17p2",
   "scene": 17,
-  "texte": "Dieu « n'a point d'associé » : cela veut dire que personne n'est Dieu avec lui. Et le Prophète est « son serviteur et son Envoyé. »",
+  "texte": "Attention, ici, on ne lave pas. On mouille ses deux mains, et on les passe sur la tête.",
   "silence": 0.6
  },
  {
   "id": "t17p3",
   "scene": 17,
-  "texte": "Pour celui qui fait bien ses ablutions et dit ces mots, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »",
-  "silence": 0.9
+  "texte": "On part du front, là où les cheveux poussent. On va jusqu'à la nuque, à l'arrière du cou.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Puis on ramène les mains là où l'on a commencé.",
+  "silence": 2.0
  },
  {
   "id": "t18p0",
   "scene": 18,
-  "texte": "Certains savants recommandent aussi cette demande.",
+  "texte": "Sixième geste : les oreilles.",
   "silence": 0.5
  },
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.",
-  "silence": 0.9
+  "texte": "ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا.",
+  "silence": 0.8
  },
  {
   "id": "t18p2",
   "scene": 18,
-  "texte": "Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. »",
-  "silence": 0.6
- },
- {
-  "id": "t18p3",
-  "scene": 18,
-  "texte": "Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.",
-  "silence": 0.9
+  "texte": "On se mouille les index et les pouces. Puis on les passe sur les oreilles : à l'extérieur, et à l'intérieur.",
+  "silence": 1.6
  },
  {
   "id": "t19p0",
   "scene": 19,
-  "texte": "Reprenons tout, dans l'ordre. Fais les gestes en même temps que moi.",
-  "silence": 0.8
+  "texte": "Septième et dernier geste : les pieds.",
+  "silence": 0.5
  },
  {
   "id": "t19p1",
   "scene": 19,
-  "texte": "Je me lave les mains.",
-  "silence": 2.5
+  "texte": "ثُمَّ يَغْسِلُ رِجْلَيْهِ.",
+  "silence": 0.8
  },
  {
   "id": "t19p2",
   "scene": 19,
-  "texte": "La bouche, puis le nez.",
-  "silence": 2.5
+  "texte": "D'abord, le pied droit. La main droite verse l'eau, et la main gauche frotte tout le pied. Trois fois.",
+  "silence": 0.8
  },
  {
   "id": "t19p3",
   "scene": 19,
-  "texte": "Le visage, en entier.",
-  "silence": 2.5
+  "texte": "Ensuite, on fait la même chose pour le pied gauche.",
+  "silence": 0.6
  },
  {
   "id": "t19p4",
   "scene": 19,
-  "texte": "Les bras, jusqu'aux coudes : le droit, puis le gauche.",
-  "silence": 2.5
- },
- {
-  "id": "t19p5",
-  "scene": 19,
-  "texte": "La tête, puis les oreilles.",
-  "silence": 2.5
- },
- {
-  "id": "t19p6",
-  "scene": 19,
-  "texte": "Et les pieds : le droit, puis le gauche.",
-  "silence": 2.5
+  "texte": "Et l'on frotte bien les talons, à l'arrière du pied. Le livre insiste sur ce point.",
+  "silence": 1.2
  },
  {
   "id": "t20p0",
   "scene": 20,
-  "texte": "Terminons par trois questions.",
+  "texte": "Le livre range ces gestes en deux groupes.",
   "silence": 0.5
  },
  {
   "id": "t20p1",
   "scene": 20,
-  "texte": "Première question. Que veut dire le mot الوُضُوء ?",
-  "silence": 4.0
+  "texte": "Il y a ceux que Dieu a rendus obligatoires : le visage, les bras, la tête et les pieds.",
+  "silence": 0.5
  },
  {
   "id": "t20p2",
   "scene": 20,
-  "texte": "L'ablution.",
-  "silence": 0.8
+  "texte": "Et il y a ceux qui viennent de l'exemple du Prophète : les mains au début, la bouche, le nez et les oreilles.",
+  "silence": 0.6
  },
  {
   "id": "t20p3",
   "scene": 20,
-  "texte": "Deuxième question. Jusqu'où lave-t-on les bras ?",
-  "silence": 4.0
- },
- {
-  "id": "t20p4",
-  "scene": 20,
-  "texte": "Jusqu'aux coudes inclus.",
-  "silence": 0.8
- },
- {
-  "id": "t20p5",
-  "scene": 20,
-  "texte": "Troisième question. Lave-t-on la tête ?",
-  "silence": 4.0
- },
- {
-  "id": "t20p6",
-  "scene": 20,
-  "texte": "Non. On y passe seulement les mains mouillées.",
+  "texte": "Et trois fois, c'est le maximum. Moins de trois fois, c'est valable aussi, si l'on a bien tout lavé.",
   "silence": 0.9
  },
  {
   "id": "t21p0",
   "scene": 21,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Cinquième partie. Que dit-on quand on a fini ? C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète.",
+  "silence": 0.6
  },
  {
   "id": "t21p1",
   "scene": 21,
-  "texte": "Entraîne-toi aux ablutions, en suivant la vidéo.",
-  "silence": 0.5
+  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+  "silence": 10.0
  },
  {
   "id": "t21p2",
   "scene": 21,
-  "texte": "Et retiens le mot الوُضُوء.",
+  "texte": "Dieu « n'a point d'associé » : cela veut dire que personne n'est Dieu avec lui. Et le Prophète est « son serviteur et son Envoyé. »",
   "silence": 0.6
  },
  {
   "id": "t21p3",
   "scene": 21,
+  "texte": "Pour celui qui fait bien ses ablutions et dit ces mots, le Prophète annonce que s'ouvrent « les huit portes du Paradis. »",
+  "silence": 0.9
+ },
+ {
+  "id": "t22p0",
+  "scene": 22,
+  "texte": "Certains savants recommandent aussi cette demande.",
+  "silence": 0.5
+ },
+ {
+  "id": "t22p1",
+  "scene": 22,
+  "texte": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.",
+  "silence": 0.9
+ },
+ {
+  "id": "t22p2",
+  "scene": 22,
+  "texte": "Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t22p3",
+  "scene": 22,
+  "texte": "Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.",
+  "silence": 0.9
+ },
+ {
+  "id": "t23p0",
+  "scene": 23,
+  "texte": "Reprenons tout, dans l'ordre. Fais les gestes en même temps que moi.",
+  "silence": 0.8
+ },
+ {
+  "id": "t23p1",
+  "scene": 23,
+  "texte": "Je me lave les mains.",
+  "silence": 2.5
+ },
+ {
+  "id": "t23p2",
+  "scene": 23,
+  "texte": "La bouche, puis le nez.",
+  "silence": 2.5
+ },
+ {
+  "id": "t23p3",
+  "scene": 23,
+  "texte": "Le visage, en entier.",
+  "silence": 2.5
+ },
+ {
+  "id": "t23p4",
+  "scene": 23,
+  "texte": "Les bras, jusqu'aux coudes : le droit, puis le gauche.",
+  "silence": 2.5
+ },
+ {
+  "id": "t23p5",
+  "scene": 23,
+  "texte": "La tête, puis les oreilles.",
+  "silence": 2.5
+ },
+ {
+  "id": "t23p6",
+  "scene": 23,
+  "texte": "Et les pieds : le droit, puis le gauche.",
+  "silence": 2.5
+ },
+ {
+  "id": "t24p0",
+  "scene": 24,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t24p1",
+  "scene": 24,
+  "texte": "Première question. Que veut dire le mot الوُضُوء ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t24p2",
+  "scene": 24,
+  "texte": "L'ablution.",
+  "silence": 0.8
+ },
+ {
+  "id": "t24p3",
+  "scene": 24,
+  "texte": "Deuxième question. Jusqu'où lave-t-on les bras ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t24p4",
+  "scene": 24,
+  "texte": "Jusqu'aux coudes inclus.",
+  "silence": 0.8
+ },
+ {
+  "id": "t24p5",
+  "scene": 24,
+  "texte": "Troisième question. Lave-t-on la tête ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t24p6",
+  "scene": 24,
+  "texte": "Non. On y passe seulement les mains mouillées.",
+  "silence": 0.9
+ },
+ {
+  "id": "t25p0",
+  "scene": 25,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t25p1",
+  "scene": 25,
+  "texte": "Entraîne-toi aux ablutions, en suivant la vidéo.",
+  "silence": 0.5
+ },
+ {
+  "id": "t25p2",
+  "scene": 25,
+  "texte": "Et retiens le mot الوُضُوء.",
+  "silence": 0.6
+ },
+ {
+  "id": "t25p3",
+  "scene": 25,
   "texte": "Dans la leçon sept, nous parlerons du grand lavage.",
   "silence": 0.6
  },
  {
-  "id": "t21p4",
-  "scene": 21,
+  "id": "t25p4",
+  "scene": 25,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

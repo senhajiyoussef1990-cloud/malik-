@@ -102,31 +102,85 @@
   },
   {
    "p": 3,
-   "h": "Les trois causes",
+   "h": "Première cause : après l'intimité",
    "e": [
     {
      "t": "lig",
      "q": 0,
      "a": "الجَنَابَة",
      "f": "Après l'intimité",
-     "s": "Entre mari et femme. Peut aussi arriver pendant le sommeil"
+     "s": "Entre un mari et sa femme"
     },
     {
-     "t": "lig",
+     "t": "pt",
+     "q": 1,
+     "x": "Après une relation intime, même si aucun liquide n'est sorti"
+    },
+    {
+     "t": "pt",
      "q": 2,
+     "x": "Quand un liquide jaillit au moment du plaisir, éveillé ou endormi"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Pour l'homme comme pour la femme"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 2, p. 22-23. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Deuxième cause : après les règles",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
      "a": "الحَيْضَة",
      "f": "Après les règles",
-     "s": "Quand elles sont finies"
+     "s": "La femme se lave quand elles sont finies"
     },
     {
+     "t": "pt",
+     "q": 2,
+     "x": "Deux signes de la fin : un liquide blanc, ou plus aucun sang"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Le sang revient : elle arrête de prier, puis se lave à nouveau"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "Le sang ne s'arrête pas : elle attend quinze jours, puis se lave"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Troisième cause : après un accouchement",
+   "e": [
+    {
      "t": "lig",
-     "q": 3,
+     "q": 0,
      "a": "النِّفَاس",
      "f": "Après un accouchement",
      "s": "Quand le sang s'est arrêté"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Même très peu de temps après la naissance"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Le sang continue : elle attend soixante jours, puis se lave"
     }
    ],
-   "s": "رِسَالَة, chapitre 2, p. 22-23, et chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,

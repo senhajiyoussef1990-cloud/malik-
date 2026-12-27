@@ -31,15 +31,36 @@ dict(p=3, h="Quand est-il obligatoire ?", e=[
  ("Troisième partie. Quand doit-on faire ce lavage ? Le livre donne trois causes.", .5),
  ("أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً.", .8),
  ("« Ces trois causes la rendent également obligatoire. » Voyons-les une par une.", .9)]),
-dict(p=3, h="Les trois causes", e=[
- dict(t="lig", q=0, a="الجَنَابَة", f="Après l'intimité", s="Entre mari et femme. Peut aussi arriver pendant le sommeil"),
- dict(t="lig", q=2, a="الحَيْضَة", f="Après les règles", s="Quand elles sont finies"),
- dict(t="lig", q=3, a="النِّفَاس", f="Après un accouchement", s="Quand le sang s'est arrêté")],
- s="رِسَالَة, chapitre 2, p. 22-23, et chapitre 5, p. 28. " + B, d=[
- ("La première s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme. Cela peut aussi arriver pendant le sommeil.", .6),
- ("Si tu es jeune et que tu as une question, demande à tes parents.", .8),
- ("La deuxième, الحَيْضَة, concerne les femmes. Ce sont les règles. Quand elles sont finies, on se lave.", .8),
- ("La troisième, النِّفَاس, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi.", .9)]),
+dict(p=3, h="Première cause : après l'intimité", e=[
+ dict(t="lig", q=0, a="الجَنَابَة", f="Après l'intimité", s="Entre un mari et sa femme"),
+ dict(t="pt", q=1, x="Après une relation intime, même si aucun liquide n'est sorti"),
+ dict(t="pt", q=2, x="Quand un liquide jaillit au moment du plaisir, éveillé ou endormi"),
+ dict(t="pt", q=3, x="Pour l'homme comme pour la femme")],
+ s="رِسَالَة, chapitre 2, p. 22-23. " + B, d=[
+ ("La première s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme.", .7),
+ ("Après une relation intime, on fait le grand lavage, même si aucun liquide n'est sorti.", .7),
+ ("On le fait aussi quand un liquide jaillit du corps, au moment du plaisir. Cela peut arriver éveillé, ou pendant le sommeil.", .7),
+ ("La règle est la même pour l'homme et pour la femme.", .9)]),
+dict(p=3, h="Deuxième cause : après les règles", e=[
+ dict(t="lig", q=0, a="الحَيْضَة", f="Après les règles", s="La femme se lave quand elles sont finies"),
+ dict(t="pt", q=2, x="Deux signes de la fin : un liquide blanc, ou plus aucun sang"),
+ dict(t="pt", q=4, x="Le sang revient : elle arrête de prier, puis se lave à nouveau"),
+ dict(t="pt", q=5, x="Le sang ne s'arrête pas : elle attend quinze jours, puis se lave")],
+ s="رِسَالَة, chapitre 2, p. 23. " + B, d=[
+ ("La deuxième, الحَيْضَة, ce sont les règles de la femme. Quand elles sont finies, elle fait le grand lavage.", .7),
+ ("Comment sait-elle que c'est fini ? Le livre donne deux signes.", .5),
+ ("Elle voit un liquide blanc. Ou bien, il n'y a plus rien : c'est sec.", .7),
+ ("Dès qu'elle voit l'un de ces signes, elle se lave. Même si les règles n'ont duré qu'un jour ou deux.", .7),
+ ("Et si le sang revient ? Elle arrête de prier. Quand il s'arrête, elle se lave à nouveau, et elle prie.", .7),
+ ("Et s'il ne s'arrête pas ? Elle attend quinze jours. Ensuite, elle se lave, et elle prie.", .9)]),
+dict(p=3, h="Troisième cause : après un accouchement", e=[
+ dict(t="lig", q=0, a="النِّفَاس", f="Après un accouchement", s="Quand le sang s'est arrêté"),
+ dict(t="pt", q=1, x="Même très peu de temps après la naissance"),
+ dict(t="pt", q=2, x="Le sang continue : elle attend soixante jours, puis se lave")],
+ s="رِسَالَة, chapitre 2, p. 23. " + B, d=[
+ ("La troisième, النِّفَاس, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi.", .7),
+ ("Même s'il s'arrête très peu de temps après la naissance, la femme se lave, et elle prie.", .7),
+ ("Et s'il continue ? Elle attend soixante jours. Ensuite, elle se lave, et elle prie.", .9)]),
 dict(p=3, h="Pour celui qui vient de se convertir", e=[
  dict(t="cit", q=1, a="وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ", f="« Pour le nouveau converti à l'islam, le lavage est d'obligation divine. »")],
  s="رِسَالَة, chapitre 40, p. 120. " + B, d=[
@@ -155,7 +176,9 @@ SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du do
 **Risâla, chapitre 40**
 > وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ'''
 RELECTEUR = '''- **À vérifier en priorité, car c'est de la pratique** : l'ordre des étapes. Le découpage en sept étapes est de nous ; l'ordre est celui du livre.
-- Les causes sont dites avec pudeur, à la demande du propriétaire de la chaîne : « l'intimité entre un mari et sa femme », « peut aussi arriver pendant le sommeil ». Le livre est plus précis (p. 22-23). Est-ce assez clair pour un adulte converti ?
+- Les causes sont dites clairement et avec pudeur, à la demande du propriétaire de la chaîne : « une relation intime », « un liquide jaillit au moment du plaisir » (p. 22-23). Est-ce assez clair pour un adulte converti ?
+- Les règles : le livre dit que la femme se lave dès le signe de la fin, « après un jour, deux jours ou une heure ». La leçon dit « un jour ou deux ». La durée de quinze jours, puis de soixante jours après un accouchement, est celle du livre. Faut-il parler de la durée habituelle de chaque femme, que donnent d'autres livres ?
+- Le livre cite aussi la fin du sang hors règles (اسْتِحَاضَة) ; la note 4 dit que ce point est discuté. La leçon ne le dit pas. Convient-il ?
 - Une règle du livre n'est pas dite, par pudeur : l'homme évite de se toucher le sexe avec la paume pendant le lavage, sinon il refait l'ablution (p. 28). Faut-il l'ajouter ?
 - Le lavage du vendredi : le chapitre 15 le dit obligatoire (وَاجِب), le chapitre 40 le dit traditionnel (سُنَّة). La leçon dit seulement que le livre le demande. Convient-il ?
 - Le nouveau converti : le livre donne pour raison qu'il est en état de جَنَابَة. La leçon ne donne pas cette raison. Faut-il la dire ?

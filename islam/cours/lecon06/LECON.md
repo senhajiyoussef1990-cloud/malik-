@@ -34,9 +34,33 @@ Pourquoi se laver avant de prier ? Écoute la réponse du livre. وَالمُص�
 
 **Quand faut-il les refaire ?**
 
-Quand faut-il refaire ses ablutions ? Voici les cas les plus courants. Quand on est allé aux toilettes. Quand on a laissé sortir un gaz. Après « un sommeil profond » : quand on a vraiment dormi. Et après « un évanouissement ». Il y a d'autres cas. Nous les verrons plus tard.
+Quand faut-il refaire ses ablutions ? Nous allons voir trois groupes de causes. Premier groupe : ce qui sort du corps. الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ. En mots simples : après l'urine, après les selles, ou après un gaz, on refait l'ablution.
 
 *Source : رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi*
+
+**D'autres choses qui sortent du corps**
+
+Chez l'homme, un liquide clair peut sortir à cause du désir. Il lave toute cette partie du corps, puis il refait l'ablution. Un liquide blanc et épais peut aussi sortir juste après l'urine. La règle est la même que pour l'urine. Une femme peut avoir du sang en dehors de ses règles. Elle refait l'ablution. Et si ce sang continue, ou si une personne ne peut pas retenir son urine ? Le livre répond : « l'ablution est recommandée avant chaque prière. »
+
+*Source : رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi*
+
+**Quand on perd conscience**
+
+Deuxième groupe : quand on n'a plus toute sa raison. وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ. « Un sommeil profond » : on a vraiment dormi. « Un évanouissement » : on a perdu connaissance. L'ivresse, c'est quand l'alcool trouble l'esprit. Et la folie, c'est quand on perd la raison.
+
+*Source : رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi*
+
+**Le contact**
+
+Troisième groupe : le contact. Quand on touche ou qu'on embrasse quelqu'un avec désir, comme un mari et sa femme, on refait l'ablution. L'homme qui touche son sexe refait aussi l'ablution. Et pour la femme ? Le livre dit que les savants ne sont pas tous du même avis.
+
+*Source : رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi*
+
+**Et si je ne suis plus sûr ?**
+
+Parfois, on ne sait plus. Le livre a aussi une réponse. وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ. Tu es sûr d'avoir fait l'ablution, mais tu ne sais plus si tu l'as perdue ? Alors, tu la refais. Enfin, il y a des cas où l'ablution ne suffit pas : on lave alors tout le corps. Ce sera la leçon sept.
+
+*Source : رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 3. L'eau
@@ -148,6 +172,13 @@ Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suiva
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
+**Risâla, chapitre 2**
+> الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ
+> وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ
+
+**Risâla, chapitre 12**
+> وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ
+
 **Risâla, chapitre 3**
 > وَالمُصَلِّي يُنَاجِي رَبَّهُ
 > وَمَاءُ السَّمَاءِ وَمَاءُ العُيُونِ وَمَاءُ الآبَارِ وَمَاءُ البَحْرِ طَيِّبٌ طَاهِرٌ مُطَهِّرٌ
@@ -173,7 +204,9 @@ Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suiva
 - **À vérifier en priorité, car c'est de la pratique** : l'ordre et le nombre des gestes. Le livre range en « obligation divine » tout ce qui n'est pas sunna. Les manuels malikites plus tardifs comptent sept obligations (avec l'intention, le frottement et la continuité). Faut-il les citer ?
 - Les pieds : le livre ne dit pas ici « jusqu'aux chevilles ». La leçon non plus. Faut-il l'ajouter, avec le verset 5:6 ?
 - « Une seule fois suffit, si l'on a tout lavé » résume le passage de la page 27 et la note 1. Est-ce bien dit ?
-- « Quand on est allé aux toilettes », « quand on a émis un vent » : nos mots, plus simples que ceux du livre. Les autres causes de la page 22 (dont le contact et l'état d'ivresse) sont annoncées pour la leçon 7. Convient-il ainsi ?
+- Le classement des causes en trois groupes est de nous ; toutes viennent de la page 22. Les mots sont pudiques : « un liquide clair, à cause du désir » pour مَذْي, « un liquide blanc et épais, après l'urine » pour وَدْي. Est-ce assez clair ?
+- Le baiser : la note 1 de la page 22 (traducteur) dit que, selon l'opinion la plus répandue, le baiser sur la bouche annule l'ablution. La leçon s'en tient au texte (« avec désir »). Faut-il ajouter la note ?
+- La femme qui touche son sexe : le livre dit « divergence », et la note 2 que l'avis dominant est de ne pas refaire l'ablution. La leçon dit seulement qu'il y a divergence. Faut-il donner la note ?
 - « Une eau purifiante, c'est une eau qui rend propre pour la prière » : est-ce bien dit ? Faut-il préciser que l'eau du robinet convient ?
 - Le coude : le livre donne deux avis et préfère le laver, par prudence. La leçon n'enseigne que cet avis. Faut-il parler de l'autre ?
 - Les dessins (`cours/dessins.js`) : la partie dorée est-elle juste pour chaque geste ? Pour le pied, le doré s'efface au-dessus de la cheville, car le livre ne donne pas ici de limite.
