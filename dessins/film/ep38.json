@@ -93,7 +93,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   6,
+   54,
+   10,
+   38
+  ]
  },
  {
   "nom": "clo_b",
@@ -103,7 +109,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   8,
+   46,
+   0,
+   38
+  ]
  },
  {
   "nom": "tel_a",
