@@ -20,6 +20,16 @@
   "gris": false
  },
  {
+  "nom": "s38_ren",
+  "image": "brut/g38_ren.png",
+  "prompt": "Medium shot in a 1930s living room at night. An elegant fox in a dark brown suit stands with his arms crossed and talks to someone smaller on the right, calm and clever: his mouth opens and closes clearly as he speaks, again and again, he nods, raises one eyebrow, blinks slowly, tilts his head, his ears move a little. His arms stay crossed. Classic hand-drawn 2D cartoon animation, clean black ink outlines, flat soft cel colors, muted warm lamplight, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the room and the furniture do not move.",
+  "n": 81,
+  "l": 704,
+  "h": 1280,
+  "graine": 1,
+  "gris": false
+ },
+ {
   "nom": "frm",
   "image": "brut/g38_ferme.png",
   "prompt": "The inside of an old farmhouse at night. A farmer woman with a white cap, round glasses and a white apron kneels in front of a small wooden chest full of gold coins, slowly lowers its lid, pats it with one hand and smiles, relieved, she blinks. Her mouth stays closed. The fire flickers softly. Behind the window, the silhouette of a night watchman with a lantern stands still. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
@@ -61,8 +71,8 @@
  },
  {
   "nom": "fui",
-  "image": "brut/g38_fuite.png",
-  "prompt": "A dark country road at night under a big moon. A man with a dark hat, a long pointed nose and a long dark coat with a cape tiptoes away slowly with a small wooden chest held against his chest with both hands, he looks back over his shoulder with a sly smile, blinks and turns his head forward again. His mouth stays closed. The lantern on the ground does not move, a small cloud passes slowly in front of the moon. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "image": "brut/g38_fuite2.png",
+  "prompt": "An old dirt path in the countryside at night under a big moon. A man with a dark hat, a long pointed nose and a long dark coat with a cape tiptoes away slowly with a small wooden chest held against his chest with both hands, he looks back over his shoulder with a sly smile, blinks and turns his head forward again. His mouth stays closed. The lantern on the grass does not move, a small cloud passes slowly in front of the moon. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
   "h": 1088,
