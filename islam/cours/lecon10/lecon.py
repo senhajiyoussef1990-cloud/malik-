@@ -82,7 +82,7 @@ dict(p=3, h="Seulement pour la prière de l'aube", e=[
  ("Pour la prière de l'aube, on ajoute ici ces mots, deux fois.", .5),
  (KH + ".", .8), ("« La prière vaut mieux que le sommeil. »", .7),
  ("Le livre précise : « il ne faut pas le dire pour une autre prière. »", .7),
- ("Tu n'entendras donc pas cette phrase dans l'appel de notre muezzin.", .9)]),
+ ("Notre muezzin ne dit donc pas cette phrase dans son appel.", .9)]),
 dict(p=3, h="5. La fin", e=[
  dict(t="cit", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"),
  dict(t="cit", q=3, a=LA, f="« Il n'y a d'autre divinité que Dieu. »")],

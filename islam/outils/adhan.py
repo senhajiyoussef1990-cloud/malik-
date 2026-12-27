@@ -20,6 +20,6 @@ def iqama(dossier):
     p = dossier / IQ.replace("/", "-")
     if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + IQ], check=True)
     x = lire(p); m = []
-    for a, b in ((.45, 27), (31.34, 49.6)): z = x[int(a * HZ):int(b * HZ)].copy(); n = int(.01 * HZ), int(.3 * HZ); z[:n[0]] *= np.linspace(0, 1, n[0]); z[-n[1]:] *= np.linspace(1, 0, n[1]); m.append(z)
+    for a, b in ((.45, 27), (30.79, 49.6)): z = x[int(a * HZ):int(b * HZ)].copy(); n = int(.01 * HZ), int(.3 * HZ); z[:n[0]] *= np.linspace(0, 1, n[0]); z[-n[1]:] *= np.linspace(1, 0, n[1]); m.append(z)
     y = np.concatenate(m); y *= .09 / np.sqrt(np.mean(y[np.abs(y) > .1 * np.abs(y).max()] ** 2)); y *= min(1, .95 / np.abs(y).max()); ecrire(dossier / "iqama-v2.flac", y); return len(y) / HZ
 if __name__ == "__main__": print(*fabriquer(Path(sys.argv[1])), iqama(Path(sys.argv[1])))

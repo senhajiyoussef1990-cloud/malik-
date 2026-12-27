@@ -67,7 +67,7 @@ Maintenant, on invite les gens. حَيَّ عَلَى الصَّلَاةِ. « V
 
 **Seulement pour la prière de l'aube**
 
-Pour la prière de l'aube, on ajoute ici ces mots, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. « La prière vaut mieux que le sommeil. » Le livre précise : « il ne faut pas le dire pour une autre prière. » Tu n'entendras donc pas cette phrase dans l'appel de notre muezzin.
+Pour la prière de l'aube, on ajoute ici ces mots, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. « La prière vaut mieux que le sommeil. » Le livre précise : « il ne faut pas le dire pour une autre prière. » Notre muezzin ne dit donc pas cette phrase dans son appel.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 

@@ -19,7 +19,7 @@ FORMULES = {"الله اكبر الله اكبر": (MU, .7, 5, .3, 0, 1, 0), S2[
 IQ = "iqamah-ust-baihaqie-al-arief/Iqamah%20Ust%20Baihaqie%20Al-Arief%20.mp3"     # second appel complet, un seul lecteur, voir adhan.py
 # Leçon 10 : toute l'explication de l'appel est faite avec le même muezzin, phrases entières prises entre deux silences
 PAR_LECON = {"lecon10": {S1: (MU, 18.9, 30.6, .4, 0, 1, 0), S2[1:]: (MU, 46.4, 60.4, .4, 0, 1, 0), "حي علي الصلاة": (MU, 75.2, 85.4, .4, 0, 1, 0), "حي علي الفلاح": (MU, 109.1, 117.8, .4, 0, 1, 0),
-                         "لا اله الا الله": (MU, 145.97, 159, .4, 0, 1, 0), "قد قامت الصلاة": (IQ, 31.34, 35.4, .3, 0, 1, 0)}}
+                         "لا اله الا الله": (MU, 145.97, 159, .4, 0, 1, 0), "قد قامت الصلاة": (IQ, 30.79, 35.4, .3, 0, 1, 0)}}
 # fichier, début, fin, fondu de sortie ; puis montée douce du volume (de, à, dB) : le lecteur baisse la voix sur le dernier mot
 nu = lambda s: re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", s).replace("ى", "ي")).strip()
 def extrait(cle, dossier, table=FORMULES):

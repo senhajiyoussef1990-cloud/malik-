@@ -53,7 +53,7 @@ function poser(i){cur=i;let b=TB.tableaux[i];$('z').innerHTML=(b.h?`<h1>${b.h}</
  $('g').innerHTML=`<div class="n">LEÇON ${TB.numero}</div><div class="t">${TB.titre}</div>`+TB.plan.map((x,k)=>`<div class="p" style="opacity:${b.p==k+1||!b.p?1:k+1<b.p?.6:.32}${b.p==k+1?';color:#f7e9c4':''}"><b>${k+1}</b><span>${x}</span></div>`).join('')
  let K=[...$('e').children].map(n=>n.getBoundingClientRect()),haut=b.h?$('z').querySelector('.f').getBoundingClientRect().bottom:0;if(K[0].top<haut||K.at(-1).bottom>862)DEB.push(`${i} hauteur ${Math.round(K[0].top-haut)} ${Math.round(862-K.at(-1).bottom)}`);$('e').querySelectorAll('.ar').forEach(a=>{if(a.scrollWidth>a.clientWidth+2)DEB.push(i+' arabe large')})}
 // début de chaque ligne dans l'appel chanté : affiché par outils/adhan.py
-const LIGNES=[0,4.7,30.9,59.2,85.4,113.7,147.3,176.1],IQAMA=[.1,6,13.3,19.8,21.85,26.55,30.9,36.2]
+const LIGNES=[0,4.7,30.9,59.2,85.4,113.7,147.3,176.1],IQAMA=[.1,6,13.3,19.8,21.85,26.55,31.4,36.7]
 let DEB=[]
 function init(d,tb){D=d;TB=tb;TB.phon=Object.fromEntries(Object.entries(TB.phon||{}).map(([k,v])=>[k.replace(/[\s،]+/g,' ').trim(),v]))}
 function verifier(){for(let i=0;i<TB.tableaux.length;i++)poser(i);cur=-1;return DEB}
