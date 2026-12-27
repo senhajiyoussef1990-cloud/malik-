@@ -4,6 +4,7 @@ usage : /root/venvs/img/bin/python retouche.py <liste.json> <dossier> [noms…] 
   "bouche": [x0, y0, x1, y1] fenêtre de la bouche (noir et blanc)
   "boucle": {"zone": polygone, "images": [a, b]}  passé l'image b, la zone rejoue a-b en aller-retour (personnage voisin qui déraille)
   "greffe": [{"images": [a, b], "zone": polygone, "depuis": [c, d], "repere": [x0, y0, x1, y1]}]  sur a-b, la zone (bras inventé) vient de l'image propre de c-d où le repère (le corps) est à la même place ; numéros avant « images »
+  "rejoue": {"zone": polygone, "images": [a, b]}  la zone (personnage qui écoute, bouche fermée) joue a-b en aller-retour pendant tout le plan ; numéros avant « images »
   "trait" : [x0, y0, x1, y1, noir]  fond uni (planche) repeint à droite du bord noir du personnage, là où l'ancien contour laisse un trait fantôme
   "rouge" : true  bouche en couleur (intérieur rouge sombre)
   "cadre" : [x0, y0, x1, y1]  plan resserré sur cette fenêtre (« bouche » se lit après)
@@ -28,6 +29,9 @@ for n in sys.argv[3:] or [n for n in L if os.path.exists(f"{D}/{n}.mp4")]:
         for k in range(max(G["images"][0], a), min(G["images"][1], b) + 1):
             p = cv2.phaseCorrelate(R0, lit(k), w)[0]; s = min(de, key=lambda q: np.hypot(de[q][0] - p[0], de[q][1] - p[1])); m = cv2.warpAffine(cv2.imread(T[s]), np.float32([[1, 0, p[0] - de[s][0]], [0, 1, p[1] - de[s][1]]]), (x["l"], x["h"]), borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
             V[k - a] = (m * Z + V[k - a] * (1 - Z)).round().astype(np.uint8)
+    if "rejoue" in r:
+        u, v = r["rejoue"]["images"]; Z = np.zeros((x["h"], x["l"]), np.float32); cv2.fillPoly(Z, [np.array(r["rejoue"]["zone"], np.int32)], 1.); Z = cv2.GaussianBlur(Z, (0, 0), 3.5)[..., None]
+        for i in range(len(V)): t = i % (2 * (v - u)); V[i] = (cv2.imread(T[u + t if t <= v - u else 2 * v - u - t]) * Z + V[i] * (1 - Z)).round().astype(np.uint8)
     if "trait" in r:
         x0, y0, x1, y1, noir = r["trait"]; k = np.linspace(0, 1, y1 - y0)[:, None, None]; X = np.arange(x0, x1)
         for i in V:                                                             # à droite du contour : la planche ; sur le contour : un trait noir régulier
