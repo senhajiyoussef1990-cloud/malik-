@@ -9930,7 +9930,7 @@
  {
   "id": "t24p5",
   "scene": 24,
-  "texte": "Et les trois fois ? Le livre dit : « C'est simplement un maximum. »",
+  "texte": "Et si l'on fait moins de trois fois ? Le livre répond.",
   "silence": 0.6,
   "mots": [
    {
@@ -9939,58 +9939,58 @@
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 0.11,
+    "mot": "si",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.888,
     "d": 0.2
    },
    {
     "mot": "trois",
-    "t": 0.21,
+    "t": 1.068,
     "d": 0.2
    },
    {
     "mot": "fois",
-    "t": 0.41,
+    "t": 1.288,
     "d": 0.2
    },
    {
     "mot": "Le",
-    "t": 1.23,
+    "t": 2.148,
     "d": 0.2
    },
    {
     "mot": "livre",
-    "t": 1.39,
+    "t": 2.348,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 1.63,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 2.47,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.63,
-    "d": 0.2
-   },
-   {
-    "mot": "simplement",
-    "t": 2.71,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.96,
-    "d": 0.2
-   },
-   {
-    "mot": "maximum.",
-    "t": 3.35,
+    "mot": "répond.",
+    "t": 2.608,
     "d": 0.2
    }
   ],
@@ -9998,12 +9998,12 @@
    [
     false,
     0,
-    98458
+    76042
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.102,
-  "entendu": "Et les trois fois, le livre dit, c'est simplement une maximum."
+  "duree": 3.168,
+  "entendu": "Et s'il en fait moins de trois fois, le livre répond."
  },
  {
   "id": "t24p6",
