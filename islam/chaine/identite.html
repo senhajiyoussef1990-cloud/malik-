@@ -1,0 +1,12 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+@font-face{font-family:G;src:url(../video/polices/eb-garamond-latin-400-normal.woff2)}@font-face{font-family:H;font-weight:600;src:url(../video/polices/source-sans-3-latin-600-normal.woff2)}
+body{margin:0;background:#12302c}.logo{width:800px;height:800px;background:#12302c;display:block}.b{width:2560px;height:1440px;position:relative;background:#12302c;overflow:hidden;color:#f7f3e8}
+.z{position:absolute;left:507px;top:508px;width:1546px;height:424px;display:flex;align-items:center;gap:64px;justify-content:center}.z svg{width:330px;height:380px;flex:none}h1{font:400 132px/1 G;margin:0;letter-spacing:-2px}p{font:600 44px/1.3 H;color:#e3c078;margin:30px 0 0}
+</style><script>
+// arche (la porte d'entrée) et livre ouvert (le cours)
+const O='#e3c078',C='#f7f3e8'
+const arche=`<path d="M210 640V372C210 268 296 196 400 132C504 196 590 268 590 372V640" fill="none" stroke="${O}" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>`
+const livre=`<path d="M400 452C360 418 316 408 268 412V604C316 600 360 610 400 644C440 610 484 600 532 604V412C484 408 440 418 400 452Z" fill="${C}"/><path d="M400 462V634" stroke="#12302c" stroke-width="12"/>`
+window.logo=()=>{document.body.innerHTML=`<svg class="logo" viewBox="0 0 800 800">${arche+livre}</svg>`;return document.fonts.ready}
+window.banniere=()=>{document.body.innerHTML=`<div class="b"><div class="z"><svg viewBox="180 105 440 560">${arche+livre}</svg><div><h1>Islam, leçon<br>par leçon</h1><p>Depuis le début, école malikite</p></div></div></div>`;return document.fonts.ready}
+</script><body>
