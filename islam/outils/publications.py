@@ -43,7 +43,7 @@ for n, (titre, intro, points, coran, cles) in L.items():
     assert len(titre) <= 100 and len(desc) <= 5000 and len(tags) <= 500 and not re.search("[<>]", titre + desc), (n, len(titre), len(tags))
     e = html.escape
     def bloc(nom, x, gros=""): return f'<section><div class="t"><h3>{nom}</h3><button type="button" class="c" aria-label="Copier : {nom.lower()} de la leçon {n}">Copier</button></div><pre class="{gros}">{e(x)}</pre></section>'
-    fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-0{n}.mp4, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
+    fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-0{n}.mp4 et Miniature-0{n}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
 AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout la 6 et la 7."), ("a2", "J'ai l'accord pour les récitations de Saad Al-Ghamidi (leçons 1 à 5)."),

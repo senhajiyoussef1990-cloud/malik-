@@ -73,4 +73,4 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 
 ## Publier
 
-`python3 outils/publications.py DOSSIER` fabrique `publications.html` : titre, description, chapitres et mots-clés de chaque leçon, avec boutons « Copier ». `DOSSIER/fN/donnees.json` vient du montage. Pour une nouvelle leçon, compléter le dictionnaire `L`.
+`python3 outils/publications.py DOSSIER` fabrique `publications.html` : titre, description, chapitres et mots-clés de chaque leçon, avec boutons « Copier ». `DOSSIER/fN/donnees.json` vient du montage. Pour une nouvelle leçon, compléter le dictionnaire `L`, puis la liste `M` de `outils/miniatures.js` (images dans `miniatures/`).
