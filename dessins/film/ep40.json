@@ -27,7 +27,13 @@
   "l": 704,
   "h": 1280,
   "graine": 1,
-  "gris": false
+  "gris": false,
+  "zone": [
+   2,
+   58,
+   8,
+   36
+  ]
  },
  {
   "nom": "cha",
@@ -53,6 +59,16 @@
   "nom": "not_a",
   "image": "brut/g40_note.png",
   "prompt": "An old bedroom in the morning. On the right, an inspector with a tall black top hat, a monocle and a thin moustache talks, very severe: his mouth opens and closes under his thin moustache as he speaks, he shakes his head, raises one eyebrow, looks at his open notebook. On the left, a woman with dark braids and a white nightgown sits in her bed and listens, both hands on her cheeks, her mouth stays closed, she blinks. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "n": 61,
+  "l": 608,
+  "h": 1088,
+  "graine": 1,
+  "gris": true
+ },
+ {
+  "nom": "not_c",
+  "image": "brut/g40_note.png",
+  "prompt": "A bedroom in the morning. On the right, an inspector with a black top hat, a big moustache and a dark coat reads his notebook aloud, very severe: his mouth opens wide and closes under the moustache as he speaks, his lower jaw and his small beard go up and down, he shakes his head slightly, frowns and blinks. His hands stay still on the notebook, no hand is raised. On the left, a woman with dark braids and a white nightgown sits in her bed and listens, worried, her two hands on her cheeks, her mouth stays closed, she blinks. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 61,
   "l": 608,
   "h": 1088,

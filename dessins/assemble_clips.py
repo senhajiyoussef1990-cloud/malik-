@@ -6,7 +6,7 @@ from moteur import *
 import grok_plans as GP, tv_grok as TV, habille_grok as HG, fluide as FL
 EP, P0, P1, SOR = int(ARGN[0]), int(ARGN[1]), int(ARGN[2]), ARGN[3]; FPS = 60; DOS = GP.R_ + GP.DOS[EP]; GK = f"{GP.R_}Grok/episode_{EP}/videos"
 TMP = f"/tmp/claude-0/s/045238460676/scratchpad/asm{EP}"; os.makedirs(TMP, exist_ok=True); FIN = "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"
-TXT = {l["id"]: l["text"] for l in json.load(open(f"{DOS}/lignes.json"))}; TXT["fin"] = FIN; ORD = {o["plan"]: o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if o["episode"] == EP}
+TXT = {l["id"]: l["text"] for l in json.load(open(f"{DOS}/lignes.json"))}; TXT["fin"] = FIN; ORD = GP.ordres(EP)
 from mots_cales import net, jetons, cale; from assemble_clips_outils import agrandi
 EMP = GP.emprunts(EP)
 for k, (e_, n_) in EMP.items(): ORD[k] = next(o for o in json.load(open(GP.R_ + "Grok/ordres.json")) if (o["episode"], o["plan"]) == (e_, n_))

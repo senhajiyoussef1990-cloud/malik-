@@ -1,7 +1,7 @@
 """Plans des épisodes 34 à 41 pour Grok : (image, noir et blanc, titre, jeu, lignes de voix). Les phrases dites viennent de lignes.json, donc elles sont exactes."""
 import json
-R_ = "/home/user/malik-/"; DOS = {34: "colis", 35: "miroir", 36: "livraison", 37: "salle", 38: "conseiller", 39: "numero", 40: "montre", 41: "rencontre"}
-TITRE = {34: "Le colis bloqué", 35: "L'IA qui te donne toujours raison", 36: "La livraison offerte", 37: "La salle de sport de janvier", 38: "Le faux conseiller bancaire", 39: "Coucou, j'ai changé de numéro", 40: "La montre qui note ton sommeil", 41: "L'appli de rencontre"}
+R_ = "/home/user/malik-/"; DOS = {34: "colis", 35: "miroir", 36: "livraison", 37: "salle", 38: "conseiller", 39: "numero", 40: "montre", 41: "rencontre", 42: "pourboire", 43: "roue"}
+TITRE = {34: "Le colis bloqué", 35: "L'IA qui te donne toujours raison", 36: "La livraison offerte", 37: "La salle de sport de janvier", 38: "Le faux conseiller bancaire", 39: "Coucou, j'ai changé de numéro", 40: "La montre qui note ton sommeil", 41: "L'appli de rencontre", 42: "Le pourboire sur l'écran", 43: "La roue qui te fait gagner"}
 ORDRE = [39, 34, 35, 36, 37, 38, 40, 41]
 MUET = " Nobody speaks, all mouths stay closed. No voice."; NARR = " The characters on screen do not speak, their mouths stay closed. Only the off-screen narrator speaks, in French: {%s}"
 CHACUN = " Each mouth moves clearly only with its own words."; BOUCHE = " His mouth moves clearly with the words."; ELLE = " Her mouth moves clearly with the words."
@@ -21,7 +21,7 @@ def voix(ep, ids):
     """clés des voix entendues dans un plan"""
     Q = {l["id"]: l["who"] for l in json.load(open(f"{R_}{DOS[ep]}/lignes.json"))}; v = ["renard" if i == "fin" else f"facteur{ep}" if Q[i] == "facteur" else Q[i] for i in ids]; return list(dict.fromkeys(v))
 # décors partagés, alternés pour que les poses changent d'un épisode à l'autre : (renard, duo après la fable, question, duo des conseils, fin)
-SAL = {34: ("gs_ren2", "gs_duo4", "gs_quiz2", "g39_duo2", "gs_fin2"), 35: ("sB3_renard", "g39_duo3", "g39_quiz", "gs_duo4", "g39_fin"), 36: ("gs_ren2", "g39_duo2", "gs_quiz2", "gs_duo4", "gs_fin2"), 37: ("sB3_renard", "gs_duo4", "g39_quiz", "g39_duo2", "g39_fin"), 38: ("gs_ren2", "g39_duo3", "gs_quiz2", "gs_duo4", "gs_fin2"), 40: ("sB3_renard", "g39_duo2", "g39_quiz", "gs_duo4", "g39_fin"), 41: ("gs_ren2", "gs_duo4", "gs_quiz2", "g39_duo2", "gs_fin2")}
+SAL = {34: ("gs_ren2", "gs_duo4", "gs_quiz2", "g39_duo2", "gs_fin2"), 35: ("sB3_renard", "g39_duo3", "g39_quiz", "gs_duo4", "g39_fin"), 36: ("gs_ren2", "g39_duo2", "gs_quiz2", "gs_duo4", "gs_fin2"), 37: ("sB3_renard", "gs_duo4", "g39_quiz", "g39_duo2", "g39_fin"), 38: ("gs_ren2", "g39_duo3", "gs_quiz2", "gs_duo4", "gs_fin2"), 40: ("sB3_renard", "g39_duo2", "g39_quiz", "gs_duo4", "g39_fin"), 41: ("gs_ren2", "gs_duo4", "gs_quiz2", "g39_duo2", "gs_fin2"), 42: ("g42_ren", "gs_duo4", "g39_quiz", "g39_duo2", "g39_fin"), 43: ("g43_ren", "g39_duo2", "gs_quiz2", "gs_duo4", "gs_fin2")}
 OUV = {34: "While speaking he shakes his phone, then throws up one hand, upset. The fox lowers his newspaper a little more, blinks and raises one eyebrow.",
  35: "While speaking he waves his phone proudly and nods. The fox stops pouring the tea, looks at him and raises one eyebrow.",
  36: "While speaking he shows his striped socks proudly and bounces with joy without lifting his feet. The fox puts his cup down slowly and raises one eyebrow.",
@@ -97,6 +97,12 @@ FABLE = {34: ([("chapeau", "le filou s'achète une casquette de facteur", "The c
    ("tel", "le carnet tient dans un téléphone", "The young man moves his thumb on the phone. On the screen the tiny matchmaker turns the pages of her notebook and invites him to look again." + NARR % "s13a", "s13a"),
    ("fatigue", "51 minutes par jour", "The two young people scroll with their thumbs, yawn one after the other and sink a little deeper into the sofa, without seeing each other." + NARR % "s13b", "s13b"),
    ("fatigue", "épuisés par ces applis", "The two young people rub their tired eyes, let their phones fall slowly on their knees and stare in front of them, exhausted." + NARR % "s14a", "s14a")])}
+# épisodes animés ici, sans Grok : seulement l'image, le titre et les répliques de chaque plan
+OUV.update({42: "", 43: ""}); MOU.update({42: "", 43: ""}); _F = lambda *p: [(n, t, "", l) for n, t, l in p]
+FABLE[42] = (_F(("boite", "la petite boîte sur le comptoir", "s03a"), ("ardoise", "l'ardoise à la place de la boîte", "s04a"), ("ardoise", "une, deux ou trois pièces ?", "s05a s06a"), ("file", "toute la file regarde", "s07a")),
+             _F(("zero", "la petite fille écrit un zéro", "s11a"), ("zero", "merci pour la soupe !", "s12a"), ("terminal", "l'ardoise est un terminal", "s13a"), ("cafe", "les pourboires ont doublé", "s13b"), ("addition", "le service est déjà compris", "s14a")))
+FABLE[43] = (_F(("etal", "personne ne s'arrête", "s03a"), ("roue", "un tour gratuit pour tout le monde", "s04a"), ("roue", "j'ai gagné !", "s05a s06a"), ("dame", "on ne laisse pas passer un coup de chance", "s07a")),
+             _F(("gamin", "derrière la roue", "s11a"), ("gamin", "tout le monde a gagné !", "s12a"), ("ecran", "la roue sur les sites de vente", "s13a"), ("compteur", "ton adresse contre un tour", "s13b"), ("compteur", "le cadeau, c'est ton adresse", "s14a")))
 def plans(ep):
     L = json.load(open(f"{R_}{DOS[ep]}/lignes.json")); X = {l["id"]: '"' + l["text"].replace("’", "'") + '"' for l in L}; ren, d1, qz, d2, fin = SAL[ep]; g = lambda n: f"g{ep}_{n}"
     a, b = FABLE[ep]; f = lambda t: t.format(**X); deux = lambda i, j, p="worried", q="calm and kind", s="": f"First the sheep asks in French, {p}: {X[i]} Then the fox answers in French, {q}: {X[j]}" + CHACUN + s
@@ -114,6 +120,10 @@ def plans(ep):
          (fin, 0, "le renard seul parle au public", f"The fox is alone. He looks at the viewer and says in French: {X['s18a']}" + BOUCHE + " He opens his hand toward the viewer.", "s18a")]
     if ep == 34: P.append((fin, 0, "la phrase de fin, renard debout", 'The fox is alone. He looks at the viewer and says in French, calm and clever: "Arrête de suivre les moutons. Suis le renard… et pense par toi-même !"' + BOUCHE + " At the end he taps his temple with one finger, gives a small wink, then lowers his hand and keeps smiling at the viewer.", "fin"))      # tournée une fois, reprise dans 36, 38 et 41
     return P
+def ordres(ep):
+    """plans d'un épisode : consignes envoyées à Grok si elles existent, sinon le découpage ci-dessus (42 et suivants, animés ici)"""
+    L = {o["plan"]: o for o in json.load(open(R_ + "Grok/ordres.json")) if o["episode"] == ep}
+    return L or {i: dict(episode=ep, plan=i, image=f"images/{im}.png", voix=l.split(), consigne="Black and white" if nb else "") for i, (im, nb, _, _, l) in enumerate(plans(ep), 1)}
 def emprunts(ep):
     """plans tournés une seule fois et repris dans les autres épisodes : la télé qui s'allume (39, plan 5), la phrase de fin (39 assis, 34 debout)"""
     return {} if ep == 39 else {90: (39, 5)} if ep == 34 else {90: (39, 5), 91: (34, 25) if SAL[ep][4] == "gs_fin2" else (39, 22)}

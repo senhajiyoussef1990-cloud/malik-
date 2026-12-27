@@ -8,6 +8,7 @@ SOURCES = {35: {2: ("35_02", "s01b"), 4: ("39_04", "s02b"), 9: ("34_11", "s08a@0
 SOURCES[38] = SOURCES[36]                                                             # même découpage en 22 plans
 SOURCES[40] = {**SOURCES[37], 2: ("40_02", "s01b")}                                     # même découpage en 21 plans
 SOURCES[41] = {2: SOURCES[36][2], 4: SOURCES[36][4], 9: SOURCES[36][10], 10: SOURCES[36][11], 11: SOURCES[36][12], 17: SOURCES[36][18], 18: SOURCES[36][19], 19: SOURCES[36][20], 20: SOURCES[36][21], 21: SOURCES[36][22]}
+SOURCES[42] = {k: v for k, v in SOURCES[37].items() if k != 2}; SOURCES[43] = {k: v for k, v in SOURCES[41].items() if k != 2}      # la réponse du renard est dessinée exprès
 def clip(c): e, p = c.split("_"); a = f"grok/{e}_plan_{p}_corrige.mp4"; return a if os.path.exists(a) and e != sys.argv[1] else f"../Grok/episode_{e}/videos/plan_{p}.mp4"
 if __name__ == "__main__":
     EP = int(sys.argv[1]); V = [int(x) for x in sys.argv[2:]] or sorted(SOURCES[EP])

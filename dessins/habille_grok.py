@@ -3,7 +3,8 @@ import math
 from moteur import HB, ss, seg, _rond
 QUIZ = {34: ("Pourquoi le filou ne demande qu’un sou ?", ("Il est", "vraiment gentil"), ("Pour qu’on ne", "se méfie pas")), 35: ("Pourquoi le miroir dit toujours oui ?", ("Le roi ne se", "trompe jamais"), ("Pour que le", "roi revienne")), 36: ("Pourquoi offerte à partir d’une somme ?", ("Par", "gentillesse"), ("Pour que tu", "achètes plus")),
         37: ("Pourquoi l’année a l’air si avantageuse ?", ("Pour", "te motiver"), ("Beaucoup ne", "viendront pas")), 38: ("Pourquoi le faux conseiller te presse ?", ("Pour sauver", "ton argent"), ("Pour que tu ne", "vérifies pas")), 39: ("Pourquoi le message n’a pas de prénom ?", ("C’est un", "oubli"), ("Pour que tu", "le donnes")),
-        40: ("Et si la mauvaise note est fausse ?", ("Ça ne", "change rien"), ("Tu te sens", "plus fatigué")), 41: ("Quand l’appli gagne-t-elle le plus d’argent ?", ("Quand tu", "trouves"), ("Quand tu", "cherches"))}
+        40: ("Et si la mauvaise note est fausse ?", ("Ça ne", "change rien"), ("Tu te sens", "plus fatigué")), 41: ("Quand l’appli gagne-t-elle le plus d’argent ?", ("Quand tu", "trouves"), ("Quand tu", "cherches")),
+        42: ("Pourquoi « sans pourboire » est si petit ?", ("Pour gagner", "de la place"), ("Pour que tu", "l’oublies")), 43: ("Pourquoi la roue te fait toujours gagner ?", ("Parce que tu", "as de la chance"), ("Pour que tu", "achètes"))}
 YA, YB, REVELE, RETIRE = 1140, 1322, .42, 2.3                             # sous le visage du renard, au-dessus des sous-titres
 def role(p): k = [q for q, _ in p["S"]]; return "question" if "s09a" in k else "reponse" if "s10a" in k else "avis" if "s18a" in k else "fin" if "fin" in k else None
 def fin_parole(p): return p["S"][-1][1][-1][2]
