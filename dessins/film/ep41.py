@@ -19,5 +19,5 @@ P = [
  ("fat_a", "g41_fatigue", 81, NB, f"A modern living room at night. A young man with messy dark hair and {VIO} sit far apart on a long sofa, exhausted. Each one slides a thumb slowly on a glowing smartphone, again and again, their eyelids droop, they blink slowly. They do not look at each other. Their mouths stay closed, their feet do not move."),
  ("fat_b", "g41_fatigue", 61, NB, f"A modern living room at night. A young man with messy dark hair and {VIO} sit far apart on a long sofa, half asleep, each one with a glowing smartphone. The man's head nods forward slowly, then he wakes up and blinks. The woman sighs and lets her head lean on the back of the sofa. Their mouths stay closed, their feet do not move."),
 ]
-ZONES = {}
+ZONES = {"s41_ouv": (24, 60, 0, 44), "mar": (16, 58, 2, 38)}
 json.dump([dict(nom=n, image=f"brut/{i}.png", prompt=t + s, n=k, l=704 if s is COL else 608, h=1280 if s is COL else 1088, graine=1, gris=s is NB, **({"zone": ZONES[n]} if n in ZONES else {})) for n, i, k, s, t in P], open("film/ep41.json", "w"), ensure_ascii=False, indent=1)
