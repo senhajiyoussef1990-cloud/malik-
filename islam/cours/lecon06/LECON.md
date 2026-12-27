@@ -154,7 +154,7 @@ Septième et dernier geste : les pieds. ثُمَّ يَغْسِلُ رِجْلَ
 
 **Deux sortes de gestes**
 
-Le livre range ces gestes en deux groupes. Certains sont « d'obligation traditionnelle » : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles. Une obligation traditionnelle, c'est ce qui vient de l'exemple du Prophète. « Les autres obligations concernant l'ablution sont d'institution divine. » C'est-à-dire que c'est Dieu qui les a demandées : le visage, les bras, la tête et les pieds. Et les trois fois ? Le livre dit : « C'est simplement un maximum. » « Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement. »
+Le livre range ces gestes en deux groupes. Certains sont « d'obligation traditionnelle » : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles. Une obligation traditionnelle, c'est ce qui vient de l'exemple du Prophète. « Les autres obligations concernant l'ablution sont d'institution divine. » C'est-à-dire que c'est Dieu qui les a demandées : le visage, les bras, la tête et les pieds. Et si l'on fait moins de trois fois ? Le livre répond. « Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement. »
 
 *Source : رِسَالَة, chapitre 4, p. 25-27. Trad. L. Bercher, revue par M. Zawi*
 

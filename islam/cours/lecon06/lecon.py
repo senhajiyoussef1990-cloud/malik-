@@ -197,14 +197,14 @@ dict(p=4, h="7. Le pied gauche", g=[["piedG", 0]], e=[
 dict(p=4, h="Deux sortes de gestes", e=[
  dict(t="pt", q=1, x="« … d'obligation traditionnelle » : les mains au début, la bouche, le nez, les oreilles"),
  dict(t="pt", q=3, x="« Les autres obligations concernant l'ablution sont d'institution divine. »"),
- dict(t="pt", q=5, x="Trois fois ? « C'est simplement un maximum. »")],
+ dict(t="pt", q=6, x="« Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement »")],
  s=C4 % "25-27", d=[
  ("Le livre range ces gestes en deux groupes.", .5),
  ("Certains sont « d'obligation traditionnelle » : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles.", .6),
  ("Une obligation traditionnelle, c'est ce qui vient de l'exemple du Prophète.", .7),
  ("« Les autres obligations concernant l'ablution sont d'institution divine. »", .6),
  ("C'est-à-dire que c'est Dieu qui les a demandées : le visage, les bras, la tête et les pieds.", .7),
- ("Et les trois fois ? Le livre dit : « C'est simplement un maximum. »", .6),
+ ("Et si l'on fait moins de trois fois ? Le livre répond.", .6),
  ("« Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement. »", .9)]),
 
 dict(p=5, h="La parole d'après", e=[
