@@ -3264,7 +3264,7 @@
  {
   "id": "t08p4",
   "scene": 8,
-  "texte": "Et une terre pure, c'est une terre sans saleté.",
+  "texte": "Et une terre pure, c'est une terre propre.",
   "silence": 0.9,
   "mots": [
    {
@@ -3284,37 +3284,32 @@
    },
    {
     "mot": "pure,",
-    "t": 0.528,
+    "t": 0.548,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 1.488,
+    "t": 1.448,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.708,
+    "t": 1.728,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 1.768,
+    "t": 1.788,
     "d": 0.2
    },
    {
     "mot": "terre",
-    "t": 1.928,
+    "t": 1.948,
     "d": 0.2
    },
    {
-    "mot": "sans",
-    "t": 2.208,
-    "d": 0.2
-   },
-   {
-    "mot": "saleté.",
-    "t": 2.488,
+    "mot": "propre.",
+    "t": 2.148,
     "d": 0.2
    }
   ],
@@ -3322,12 +3317,12 @@
    [
     false,
     0,
-    74122
+    64522
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.088,
-  "entendu": "et une terre pure, c'est une terre sans sa loté."
+  "duree": 2.688,
+  "entendu": "Et une terre pure, c'est une terre propre."
  },
  {
   "id": "t09p0",
