@@ -97,7 +97,7 @@ Le livre ajoute deux conseils pour la prière de la nuit. Avant de la faire, on 
 
 **On recommence ensemble**
 
-Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi. La lumière de l'aube apparaît : الصُّبْح. [silence 3 s] Le soleil commence à descendre : الظُّهْر. [silence 3 s] L'ombre a grandi : العَصْر. [silence 3 s] Le soleil est couché : المَغْرِب. [silence 3 s] La lueur rouge a disparu : العِشَاء. [silence 3 s]
+Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi. La lumière de l'aube apparaît : الصُّبْح. [silence 3 s] Le soleil commence à descendre : الظُّهْر. [silence 3 s] L'ombre a grandi : العَصْر. [silence 3 s] C'est le coucher du soleil : المَغْرِب. [silence 3 s] La lueur rouge a disparu : العِشَاء. [silence 3 s]
 
 *Source : رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne*
 
@@ -109,7 +109,7 @@ Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi. Beaucoup de mosqu�
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Combien y a-t-il de prières obligatoires par jour ? [silence 4 s] Cinq. Deuxième question. Comment s'appelle la prière de l'aube ? [silence 4 s] C'est الصُّبْح. Troisième question. Quelle prière fait-on dès que le soleil est couché ? [silence 4 s] C'est المَغْرِب.
+Terminons par trois questions. Première question. Combien y a-t-il de prières obligatoires par jour ? [silence 4 s] Cinq. Deuxième question. Comment s'appelle la prière de l'aube ? [silence 4 s] C'est الصُّبْح. Troisième question. Quelle prière fait-on au coucher du soleil ? [silence 4 s] C'est المَغْرِب.
 
 *Source : Réponses : رِسَالَة, chapitre 8, p. 31, et chapitre 40, p. 120*
 

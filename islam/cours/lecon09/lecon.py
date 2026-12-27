@@ -114,11 +114,11 @@ dict(p=4, h="Deux conseils pour le soir", e=[
  ("Et après l'avoir faite, on évite de discuter longtemps, sans raison sérieuse.", .9)]),
 
 dict(p=5, h="On recommence ensemble", e=[
- dict(t="gril", q=0, m=[["aube", 1, 0, "L'aube"], ["midi", 2, 0, "Après midi"], ["ombre1", 3, 0, "L'ombre grandit"], ["couchant", 4, 0, "Soleil couché"], ["nuit", 5, 0, "La nuit"]])],
+ dict(t="gril", q=0, m=[["aube", 1, 0, "L'aube"], ["midi", 2, 0, "Après midi"], ["ombre1", 3, 0, "L'ombre grandit"], ["couchant", 4, 0, "Coucher du soleil"], ["nuit", 5, 0, "La nuit"]])],
  s="رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne", d=[
  ("Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi.", .8),
  ("La lumière de l'aube apparaît : الصُّبْح.", 3.0), ("Le soleil commence à descendre : الظُّهْر.", 3.0), ("L'ombre a grandi : العَصْر.", 3.0),
- ("Le soleil est couché : المَغْرِب.", 3.0), ("La lueur rouge a disparu : العِشَاء.", 3.0)]),
+ ("C'est le coucher du soleil : المَغْرِب.", 3.0), ("La lueur rouge a disparu : العِشَاء.", 3.0)]),
 dict(p=5, h="Dans la vie de tous les jours", e=[
  dict(t="pt", q=1, x="Beaucoup de mosquées donnent un calendrier avec les heures de prière"),
  dict(t="pt", q=2, x="Les heures changent un peu chaque jour, car elles suivent le soleil")],
@@ -129,12 +129,12 @@ dict(p=5, h="Dans la vie de tous les jours", e=[
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Combien y a-t-il de prières obligatoires par jour ?", y="Cinq"),
  dict(t="qu", q=3, r=4, x="Comment s'appelle la prière de l'aube ?", y="الصُّبْح"),
- dict(t="qu", q=5, r=6, x="Quelle prière fait-on dès que le soleil est couché ?", y="المَغْرِب")],
+ dict(t="qu", q=5, r=6, x="Quelle prière fait-on au coucher du soleil ?", y="المَغْرِب")],
  s="Réponses : رِسَالَة, chapitre 8, p. 31, et chapitre 40, p. 120", d=[
  ("Terminons par trois questions.", .5),
  ("Première question. Combien y a-t-il de prières obligatoires par jour ?", 4.0), ("Cinq.", .8),
  ("Deuxième question. Comment s'appelle la prière de l'aube ?", 4.0), ("C'est الصُّبْح.", .8),
- ("Troisième question. Quelle prière fait-on dès que le soleil est couché ?", 4.0), ("C'est المَغْرِب.", .9)]),
+ ("Troisième question. Quelle prière fait-on au coucher du soleil ?", 4.0), ("C'est المَغْرِب.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=1, x="Apprendre les cinq noms, dans l'ordre"),
  dict(t="pt", q=2, x="Regarder le ciel à l'aube, à midi et au coucher du soleil"),
