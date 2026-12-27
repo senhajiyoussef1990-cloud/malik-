@@ -161,34 +161,22 @@
  },
  {
   "nom": "fat_a",
-  "image": "brut/g41_fatigue.png",
-  "prompt": "A modern living room at night. A young man with messy dark hair and a young woman with long dark hair, a bow and a light dress sit far apart on a long sofa, very tired, each one holding a glowing smartphone. The man opens his heavy eyes, yawns slowly with a wide open mouth, shakes his head and blinks at his phone. The woman sighs, her shoulders go down, she lifts her head, looks sideways at him with sad eyes, then looks down at her phone again. Their hands keep holding the phones, their feet do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "image": "brut/g41_lui.png",
+  "prompt": "Close shot of a very tired young man with messy dark hair, freckles, a light shirt and suspenders, sitting on a sofa at night, his cheek on his hand, a glowing smartphone in his other hand. He yawns slowly with a wide open mouth and closed eyes, then closes his mouth, shakes his head a little, opens his heavy eyes, blinks and looks down at his phone again. The hand that holds the phone does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
   "h": 1088,
-  "graine": 2,
-  "gris": true,
-  "zone": [
-   16,
-   48,
-   4,
-   36
-  ]
+  "graine": 1,
+  "gris": true
  },
  {
   "nom": "fat_b",
-  "image": "brut/g41_fatigue.png",
-  "prompt": "A modern living room at night. A young man with messy dark hair and a young woman with long dark hair, a bow and a light dress sit far apart on a long sofa, half asleep, each one with a glowing smartphone. The man's head nods forward slowly, then he wakes up and blinks. The woman sighs and lets her head lean on the back of the sofa. Their mouths stay closed, their feet do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "image": "brut/g41_elle.png",
+  "prompt": "Close shot of a tired young woman with long dark hair, a bow and a light dress, sitting on a sofa at night, a smartphone in her hands. She looks at the empty place next to her, blinks, sighs deeply, her shoulders go down, then she lowers her head and looks sadly at her phone. Her mouth stays closed. Her hands do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 61,
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true,
-  "zone": [
-   16,
-   48,
-   4,
-   36
-  ]
+  "gris": true
  }
 ]
