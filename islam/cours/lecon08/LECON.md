@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu es prêt à continuer. Bienvenue dans cette huitième leçon. Nous allons avancer tranquillement.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette huitième leçon.
 
 Pour prier, on se lave avec de l'eau. Mais que faire quand il n'y en a pas, ou quand on est malade ? Aujourd'hui, tu vas découvrir deux facilités. La première remplace l'eau. La seconde concerne les chaussures.
 

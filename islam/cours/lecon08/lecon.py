@@ -5,8 +5,8 @@ B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C6, C7 = "رِسَالَة, chapitre 6, p. 29. " + B, "رِسَالَة, chapitre 7, p. 30. " + B
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la huitième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu es prêt à continuer.", .5),
- ("Bienvenue dans cette huitième leçon. Nous allons avancer tranquillement.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue dans cette huitième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 8", x="Quand on n'a pas d'eau", s="Lecture guidée de la رِسَالَة, chapitres 6 et 7")], d=[
  ("Pour prier, on se lave avec de l'eau. Mais que faire quand il n'y en a pas, ou quand on est malade ?", .5),
  ("Aujourd'hui, tu vas découvrir deux facilités. La première remplace l'eau. La seconde concerne les chaussures.", .9)]),

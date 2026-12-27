@@ -5,8 +5,8 @@ PLAN = ["Rappel", "Le cœur et la langue", "Dieu est unique", "Ce que l'on sait 
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la deuxième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
- ("C'est une joie de te retrouver pour cette deuxième leçon. Prends ton temps : nous avançons ensemble.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue dans cette deuxième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 2", x="Un Dieu unique", s="Lecture guidée de la رِسَالَة, chapitre 1")], d=[
  ("Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi.", .5),
  ("À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.", .9)]),

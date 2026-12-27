@@ -7,8 +7,8 @@ TA, S1, S2, HS, HF, LA = "اللَّهُ أَكْبَرُ اللَّهُ أَك�
 KH, QA = "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ", "قَدْ قَامَتِ الصَّلَاةُ"
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la dixième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien. Te voilà déjà à la dixième leçon : bravo !", .5),
- ("Bienvenue. Aujourd'hui, tu vas beaucoup écouter.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue dans cette dixième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 10", x="L'appel à la prière", s="Lecture guidée de la رِسَالَة, chapitre 9")], d=[
  ("Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière.", .5),
  ("Aujourd'hui, tu vas comprendre chacune de ses phrases.", .9)]),

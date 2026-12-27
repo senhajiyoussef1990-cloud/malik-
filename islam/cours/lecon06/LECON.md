@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Bienvenue dans cette sixième leçon. Elle est très pratique, et nous irons doucement.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette sixième leçon.
 
 Aujourd'hui, tu vas apprendre à te laver avant la prière. Il y a sept gestes. Pour chaque geste, je te lis les mots du livre, je te les explique, et je te montre un dessin.
 

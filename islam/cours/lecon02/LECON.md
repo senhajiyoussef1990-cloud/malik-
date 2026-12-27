@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. C'est une joie de te retrouver pour cette deuxième leçon. Prends ton temps : nous avançons ensemble.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette deuxième leçon.
 
 Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi. À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.
 

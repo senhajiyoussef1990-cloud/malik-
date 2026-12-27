@@ -5,8 +5,8 @@ B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C1 = "رِسَالَة, chapitre 1, p. %s. " + B
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la quatrième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
- ("Merci d'être là pour cette quatrième leçon. Si un mot t'échappe, reviens en arrière autant de fois que tu veux.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue dans cette quatrième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 4", x="Le Jour Dernier", s="Lecture guidée de la رِسَالَة, suite du chapitre 1")], d=[
  ("Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ?", .5),
  ("À la fin de cette leçon, tu sauras ce que répond notre livre, et tu apprendras une phrase pour demander pardon à Dieu.", .9)]),

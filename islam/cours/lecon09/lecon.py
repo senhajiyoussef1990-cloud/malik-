@@ -6,8 +6,8 @@ C8 = "رِسَالَة, chapitre 8, p. 31. " + B
 C82 = "رِسَالَة, chapitre 8, p. 31-32. " + B
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la neuvième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu es content de revenir.", .5),
- ("Bienvenue dans cette neuvième leçon. Prends ton temps, nous irons doucement.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue dans cette neuvième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 9", x="Les cinq prières et leurs heures", s="Lecture guidée de la رِسَالَة, chapitre 8")], d=[
  ("Tu sais maintenant te purifier. Il est temps de parler de la prière.", .5),
  ("Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune.", .9)]),

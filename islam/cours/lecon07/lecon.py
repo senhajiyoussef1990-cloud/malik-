@@ -5,8 +5,8 @@ B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C5 = "رِسَالَة, chapitre 5, p. 28. " + B
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la septième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
- ("Bienvenue dans cette septième leçon. Comme d'habitude, nous irons doucement.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue dans cette septième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 7", x="Le grand lavage", s="Lecture guidée de la رِسَالَة, chapitre 5")], d=[
  ("Dans la leçon six, tu as appris l'ablution. On y lave certaines parties du corps.", .5),
  ("Aujourd'hui, tu vas apprendre un autre lavage. Cette fois, on lave tout le corps.", .9)]),

@@ -6,8 +6,8 @@ PLAN = ["Le livre que nous suivons", "La place du savoir", "Ce que l'on va appre
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue sur la chaîne")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien.", .5),
- ("Bienvenue sur la chaîne. Installe-toi tranquillement : ici, on apprend ensemble, pas à pas.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue sur la chaîne.", .8)]),
 dict(p=0, h="Tu es au bon endroit", e=[
  dict(t="pt", q=0, x="Tu es curieux"),
  dict(t="pt", q=1, x="Tu viens de te convertir"),

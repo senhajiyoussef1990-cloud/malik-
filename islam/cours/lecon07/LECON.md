@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Bienvenue dans cette septième leçon. Comme d'habitude, nous irons doucement.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette septième leçon.
 
 Dans la leçon six, tu as appris l'ablution. On y lave certaines parties du corps. Aujourd'hui, tu vas apprendre un autre lavage. Cette fois, on lave tout le corps.
 

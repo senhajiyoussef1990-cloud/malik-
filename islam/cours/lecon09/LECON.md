@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu es content de revenir. Bienvenue dans cette neuvième leçon. Prends ton temps, nous irons doucement.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette neuvième leçon.
 
 Tu sais maintenant te purifier. Il est temps de parler de la prière. Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune.
 

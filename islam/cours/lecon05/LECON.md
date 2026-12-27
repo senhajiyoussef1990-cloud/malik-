@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer. Nous voici à la cinquième leçon. Chaque petit pas compte, et tu en as déjà fait beaucoup.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette cinquième leçon.
 
 Avec cette leçon, nous terminons le premier chapitre de notre livre. À la fin, tu sauras ce qu'est la foi, et tu connaîtras trois formules à dire chaque jour.
 

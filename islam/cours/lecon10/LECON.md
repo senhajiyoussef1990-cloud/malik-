@@ -4,7 +4,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien. Te voilà déjà à la dixième leçon : bravo ! Bienvenue. Aujourd'hui, tu vas beaucoup écouter.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette dixième leçon.
 
 Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière. Aujourd'hui, tu vas comprendre chacune de ses phrases.
 

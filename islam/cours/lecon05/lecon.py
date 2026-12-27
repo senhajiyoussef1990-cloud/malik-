@@ -5,8 +5,8 @@ B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C1 = "رِسَالَة, chapitre 1, p. %s. " + B
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la cinquième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.", .5),
- ("Nous voici à la cinquième leçon. Chaque petit pas compte, et tu en as déjà fait beaucoup.", .8)]),
+ ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
+ ("Bienvenue dans cette cinquième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 5", x="La foi,<br>en paroles et en actes", s="Lecture guidée de la رِسَالَة, fin du chapitre 1")], d=[
  ("Avec cette leçon, nous terminons le premier chapitre de notre livre.", .5),
  ("À la fin, tu sauras ce qu'est la foi, et tu connaîtras trois formules à dire chaque jour.", .9)]),
