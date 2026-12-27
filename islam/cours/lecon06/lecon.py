@@ -92,10 +92,10 @@ dict(p=3, h="Quelle eau ?", e=[
  ("« L'eau du ciel, l'eau des puits, l'eau des sources et l'eau de la mer sont bonnes, pures et purifiantes. »", .7),
  ("L'eau du ciel, c'est la pluie. Une eau purifiante, c'est une eau qui rend propre pour la prière.", .9)]),
 dict(p=3, h="Sans gaspiller", e=[
- dict(t="cit", q=0, a="وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ", f="« Il est recommandé d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage. »")],
- s="رِسَالَة, chapitre 3, p. 24. " + B, d=[
+ dict(t="cit", q=0, a="وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ", f="C'est une sunna « d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage ».")],
+ s="رِسَالَة, chapitre 3, p. 24. Texte arabe : سُنَّة. La traduction Bercher écrit : « recommandé »", d=[
  ("وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ.", .8),
- ("« Il est recommandé d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage. »", .7),
+ ("C'est une سُنَّة « d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage. »", .7),
  ("En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.", .9)]),
 
 dict(p=4, h="Avant de commencer", e=[
@@ -195,15 +195,15 @@ dict(p=4, h="7. Le pied gauche", g=[["piedG", 0]], e=[
  ("« Il se frottera les talons et les tendons d'Achille. »", .7),
  ("Le tendon d'Achille est juste au-dessus du talon, à l'arrière du pied.", 1.2)]),
 dict(p=4, h="Deux sortes de gestes", e=[
- dict(t="pt", q=1, x="« … d'obligation traditionnelle » : les mains au début, la bouche, le nez, les oreilles"),
+ dict(t="pt", q=1, x="Sunna : les mains au début, la bouche, le nez, les oreilles"),
  dict(t="pt", q=3, x="« Les autres obligations concernant l'ablution sont d'institution divine. »"),
  dict(t="pt", q=6, x="« Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement »")],
- s=C4 % "25-27", d=[
+ s="رِسَالَة, chapitre 4, p. 25-27. Texte arabe : سُنَّة. La traduction Bercher écrit : « d'obligation traditionnelle »", d=[
  ("Le livre range ces gestes en deux groupes.", .5),
- ("Certains sont « d'obligation traditionnelle » : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles.", .6),
- ("Une obligation traditionnelle, c'est ce qui vient de l'exemple du Prophète.", .7),
+ ("Certains sont une سُنَّة : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles.", .6),
+ ("Tu as appris ce mot dans la première leçon. C'est ce que faisait le Prophète, et que l'on suit.", .7),
  ("« Les autres obligations concernant l'ablution sont d'institution divine. »", .6),
- ("C'est-à-dire que c'est Dieu qui les a demandées : le visage, les bras, la tête et les pieds.", .7),
+ ("C'est-à-dire que ces gestes sont obligatoires : le visage, les bras, la tête et les pieds.", .7),
  ("Et si l'on fait moins de trois fois ? Le livre répond.", .6),
  ("« Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement. »", .9)]),
 

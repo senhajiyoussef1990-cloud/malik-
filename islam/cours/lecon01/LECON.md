@@ -27,6 +27,30 @@ Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Cet 
 
 *Source : Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi*
 
+**Deux mots à connaître**
+
+Avant de continuer, voici deux mots importants. Dès le début du livre, l'auteur les emploie, et tu les entendras dans toutes nos leçons. Le premier est الوَاجِب, l'obligation. Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.
+
+*Source : رِسَالَة, introduction de l'auteur, p. 10-11. Trad. L. Bercher, revue par M. Zawi*
+
+**1. L'obligation**
+
+الوَاجِب, c'est un « acte qui entraîne approbation quand on le fait et désapprobation quand on s'en abstient. » En mots simples : c'est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète. Par exemple, les cinq prières de chaque jour.
+
+*Source : Note du livre, p. 10. Trad. L. Bercher, revue par M. Zawi*
+
+**2. La sunna**
+
+« Un acte a le caractère de سُنَّة quand, sans être وَاجِب, il a été fait habituellement et publiquement par le Prophète. » En mots simples : le Prophète le faisait souvent, devant tout le monde. Alors, nous le faisons aussi, pour suivre son exemple.
+
+*Source : Note du livre, p. 11. Trad. L. Bercher, revue par M. Zawi*
+
+**Pour bien retenir**
+
+Prenons un exemple, que nous verrons à la fin de cette leçon : le salut. Répondre au salut, c'est obligatoire. Saluer le premier, c'est une سُنَّة. Dans chaque leçon, je te dirai donc si un geste est obligatoire, ou si c'est une سُنَّة.
+
+*Source : رِسَالَة, chapitre 43, p. 130*
+
 
 ### 2. La place du savoir
 
@@ -86,9 +110,9 @@ Voici maintenant l'ordre du livre. C'est celui que nous suivrons. D'abord la foi
 
 **Deux règles**
 
-Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois. وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا. « Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. » Retiens bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.
+Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois. وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا. « Répondre au salut est d'obligation divine », et l'adresser le premier est une سُنَّة recommandée. Retiens bien ces deux règles. Saluer le premier, c'est une سُنَّة. Répondre, c'est obligatoire.
 
-*Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »*
 
 **Saluer**
 

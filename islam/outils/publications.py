@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).parent)); import formules as F
 I = Path(__file__).resolve().parents[1]
 L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-clés propres
 1: ("Apprendre l'islam depuis zéro : par où commencer ? | Leçon 1", "Tu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Tu es au bon endroit. On commence par le début, doucement.",
-    ["Le livre que nous suivons, et son auteur", "La place du savoir dans l'islam", "Comment saluer, et comment répondre au salut"], "sourate 96, versets 1 à 5", "commencer l'islam, salam aleykoum, science en islam, sourate al alaq"),
+    ["Le livre que nous suivons, et son auteur", "La place du savoir dans l'islam", "Deux mots à connaître : l'obligation et la sunna", "Comment saluer, et comment répondre au salut"], "sourate 96, versets 1 à 5", "commencer l'islam, salam aleykoum, science en islam, sourate al alaq"),
 2: ("Qui est Allah ? Un Dieu unique, expliqué simplement | Leçon 2", "Le premier chapitre du livre parle de la foi. Que croit le musulman au sujet de Dieu ?",
     ["Ce que le cœur croit et ce que la bouche dit", "Dieu est unique : la sourate 112", "La phrase qui résume tout : lâ ilâha illa Llâh"], "sourate 112, versets 1 à 4, et sourate 50, verset 16", "tawhid, qui est Allah, unicité de Dieu, sourate al ikhlas, la ilaha illallah"),
 3: ("La shahada expliquée mot à mot : le Coran et les prophètes | Leçon 3", "Pourquoi Dieu a-t-il envoyé des prophètes ? Et que veut dire la shahada, l'attestation de foi ? Tu l'apprends ici, moitié par moitié.",

@@ -13,7 +13,7 @@ Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi
 
 **Rappel de la leçon 1**
 
-D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut dire le mot عِلْم ? [silence 4 s] C'est la science, le savoir. Saluer le premier, est-ce obligatoire ou recommandé ? [silence 4 s] C'est recommandé. Ce qui est obligatoire, c'est de répondre.
+D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut dire le mot عِلْم ? [silence 4 s] C'est la science, le savoir. Saluer le premier, est-ce une obligation, ou une سُنَّة ? [silence 4 s] C'est une سُنَّة. Ce qui est obligatoire, c'est de répondre.
 
 *Source : رِسَالَة, chapitre 43, p. 130, pour la seconde réponse*
 

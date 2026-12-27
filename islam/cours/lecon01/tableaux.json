@@ -10,7 +10,7 @@
  ],
  "recitations": [
   {
-   "apres": "t05p1",
+   "apres": "t09p1",
    "verset": "096001-096005",
    "silence": 1.2
   }
@@ -22,15 +22,19 @@
   "الرِّسَالَة": "ar-Risâla",
   "السَّلَامُ عَلَيْكُم": "as-salâmou ‘alaykoum",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "السُّنَّة": "as-sounna",
   "القَيْرَوَان": "al-Qayrawân",
   "القُلُوب": "al-qouloûb",
   "اللَّه": "Allâh",
   "المَدِينَة": "al-Madîna",
   "المُوَطَّأ": "al-Mouwatta’",
+  "الوَاجِب": "al-wâjib",
   "رِسَالَة": "Risâla",
+  "سُنَّة": "sounna",
   "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا": "talabou l-‘ilmi farîdatoun ‘âmmatoun yahmilouhâ man qâma bihâ",
   "عِلْم": "‘ilm",
   "مَالِكُ بْنُ أَنَس": "Mâlikou bnou Anas",
+  "وَاجِب": "wâjib",
   "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ": "wa ‘lam anna khayra l-qouloûbi aw‘âhâ li l-khayr",
   "وَالعِلْمُ أَفْضَلُ الأَعْمَالِ": "wa l-‘ilmou afdalou l-a‘mâl",
   "وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا": "wa l-‘ilmou dalîloun ila l-khayrâti wa qâ’idoun ilayhâ",
@@ -128,6 +132,74 @@
     }
    ],
    "s": "Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 1,
+   "h": "Deux mots à connaître",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الوَاجِب",
+     "f": "L'obligation",
+     "s": "Ce que l'on doit faire"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "السُّنَّة",
+     "f": "La sunna",
+     "s": "Ce que faisait le Prophète, et que l'on suit"
+    }
+   ],
+   "s": "رِسَالَة, introduction de l'auteur, p. 10-11. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 1,
+   "h": "1. L'obligation",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "الوَاجِب",
+     "f": "« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »"
+    }
+   ],
+   "s": "Note du livre, p. 10. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 1,
+   "h": "2. La sunna",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السُّنَّة",
+     "f": "« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »"
+    }
+   ],
+   "s": "Note du livre, p. 11. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 1,
+   "h": "Pour bien retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "وَاجِب",
+     "f": "Répondre au salut",
+     "s": "C'est obligatoire"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "سُنَّة",
+     "f": "Saluer le premier",
+     "s": "C'est une sunna"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130"
   },
   {
    "p": 2,
@@ -300,10 +372,10 @@
      "t": "cit",
      "q": 1,
      "a": "وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا",
-     "f": "« Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. »"
+     "f": "« Répondre au salut est d'obligation divine », et l'adresser le premier est une sunna recommandée."
     }
    ],
-   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »"
   },
   {
    "p": 4,

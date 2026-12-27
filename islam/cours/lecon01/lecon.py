@@ -39,6 +39,33 @@ dict(p=1, h="Pour qui ce livre a-t-il été écrit ?", e=[
  ("« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. »", .8),
  ("En mots simples : ce livre est fait pour ceux qui commencent, petits et grands.", .9)]),
 
+dict(p=1, h="Deux mots à connaître", e=[
+ dict(t="lig", q=1, a="الوَاجِب", f="L'obligation", s="Ce que l'on doit faire"),
+ dict(t="lig", q=2, a="السُّنَّة", f="La sunna", s="Ce que faisait le Prophète, et que l'on suit")],
+ s="رِسَالَة, introduction de l'auteur, p. 10-11. "+B, d=[
+ ("Avant de continuer, voici deux mots importants. Dès le début du livre, l'auteur les emploie, et tu les entendras dans toutes nos leçons.", .5),
+ ("Le premier est الوَاجِب, l'obligation.", .5),
+ ("Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.", .9)]),
+dict(p=1, h="1. L'obligation", e=[
+ dict(t="mot", q=0, a="الوَاجِب", f="« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »")],
+ s="Note du livre, p. 10. "+B, d=[
+ ("الوَاجِب, c'est un « acte qui entraîne approbation quand on le fait et désapprobation quand on s'en abstient. »", .7),
+ ("En mots simples : c'est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.", .7),
+ ("Par exemple, les cinq prières de chaque jour.", .9)]),
+dict(p=1, h="2. La sunna", e=[
+ dict(t="mot", q=0, a="السُّنَّة", f="« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »")],
+ s="Note du livre, p. 11. "+B, d=[
+ ("« Un acte a le caractère de سُنَّة quand, sans être وَاجِب, il a été fait habituellement et publiquement par le Prophète. »", .7),
+ ("En mots simples : le Prophète le faisait souvent, devant tout le monde. Alors, nous le faisons aussi, pour suivre son exemple.", .9)]),
+dict(p=1, h="Pour bien retenir", e=[
+ dict(t="lig", q=1, a="وَاجِب", f="Répondre au salut", s="C'est obligatoire"),
+ dict(t="lig", q=2, a="سُنَّة", f="Saluer le premier", s="C'est une sunna")],
+ s="رِسَالَة, chapitre 43, p. 130", d=[
+ ("Prenons un exemple, que nous verrons à la fin de cette leçon : le salut.", .5),
+ ("Répondre au salut, c'est obligatoire.", .5),
+ ("Saluer le premier, c'est une سُنَّة.", .7),
+ ("Dans chaque leçon, je te dirai donc si un geste est obligatoire, ou si c'est une سُنَّة.", .9)]),
+
 dict(p=2, h="Le savoir, dans le Coran", e=[
  dict(t="cit", q=1, a="ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ۝١ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ۝٢ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ۝٣ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ۝٤ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ۝٥", f="« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »", qf=2)],
  s="Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah", d=[
@@ -115,12 +142,12 @@ dict(p=3, h="L'ordre du livre", e=[
  ("Justement, prenons tout de suite un point pratique dans ces derniers chapitres.", .8)]),
 
 dict(p=4, h="Deux règles", e=[
- dict(t="cit", q=1, a="وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا", f="« Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. »")],
- s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
+ dict(t="cit", q=1, a="وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا", f="« Répondre au salut est d'obligation divine », et l'adresser le premier est une sunna recommandée.")],
+ s="رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »", d=[
  ("Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois.", .5),
  ("وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا.", .8),
- ("« Répondre au salut est d'obligation divine, et l'adresser le premier est une tradition recommandée. »", .7),
- ("Retiens bien ces deux règles. Saluer le premier est recommandé. Répondre est obligatoire.", .9)]),
+ ("« Répondre au salut est d'obligation divine », et l'adresser le premier est une سُنَّة recommandée.", .7),
+ ("Retiens bien ces deux règles. Saluer le premier, c'est une سُنَّة. Répondre, c'est obligatoire.", .9)]),
 dict(p=4, h="Saluer", e=[
  dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="« Que le salut soit sur vous »"), dict(t="rep", q=1)],
  s="رِسَالَة, chapitre 43, p. 130. "+B, d=[

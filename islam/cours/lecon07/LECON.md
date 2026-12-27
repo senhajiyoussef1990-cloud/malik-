@@ -67,9 +67,9 @@ Et si tu viens de te convertir ? Le livre parle aussi de toi, au chapitre quaran
 
 **D'autres moments**
 
-On se lave aussi à d'autres moments. Pour la prière du vendredi, le livre dit : « Le lavage est obligatoire pour cette prière. » Au chapitre quarante, il dit que ce même lavage « est pratique traditionnelle. » C'est-à-dire qu'il vient de l'exemple du Prophète. Et « le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur. » C'est-à-dire qu'il n'est pas obligatoire.
+On se lave aussi à d'autres moments. Pour la prière du vendredi, le livre dit : « Le lavage est obligatoire pour cette prière. » Au chapitre quarante, il dit que ce même lavage est une سُنَّة. C'est-à-dire qu'il vient de l'exemple du Prophète. Et « le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur. » C'est-à-dire qu'il n'est pas obligatoire.
 
-*Source : رِسَالَة. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة. Chapitre 40, texte arabe : سُنَّة. La traduction Bercher écrit : « pratique traditionnelle »*
 
 
 ### 4. Les gestes
@@ -164,6 +164,7 @@ Pour la prochaine fois, voici ton travail. Regarde encore une fois les sept éta
 
 **Risâla, chapitre 40**
 > وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ
+> وَغُسْلُ الجُمُعَةِ سُنَّةٌ
 
 ## À demander au relecteur
 

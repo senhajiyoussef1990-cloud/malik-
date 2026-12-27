@@ -84,12 +84,12 @@ dict(p=3, h="Pour celui qui vient de se convertir", e=[
  ("En mots simples : celui qui entre dans l'islam fait ce grand lavage.", .9)]),
 dict(p=3, h="D'autres moments", e=[
  dict(t="pt", q=1, x="Pour la prière du vendredi : « Le lavage est obligatoire pour cette prière. » (chapitre 15, p. 47)"),
- dict(t="pt", q=2, x="Au chapitre 40, p. 120, ce même lavage « est pratique traditionnelle »"),
+ dict(t="pt", q=2, x="Au chapitre 40, p. 120, ce même lavage est une sunna"),
  dict(t="pt", q=4, x="« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur » (chapitre 17, p. 49)")],
- s="رِسَالَة. " + B, d=[
+ s="رِسَالَة. Chapitre 40, texte arabe : سُنَّة. La traduction Bercher écrit : « pratique traditionnelle »", d=[
  ("On se lave aussi à d'autres moments.", .4),
  ("Pour la prière du vendredi, le livre dit : « Le lavage est obligatoire pour cette prière. »", .6),
- ("Au chapitre quarante, il dit que ce même lavage « est pratique traditionnelle. »", .6),
+ ("Au chapitre quarante, il dit que ce même lavage est une سُنَّة.", .6),
  ("C'est-à-dire qu'il vient de l'exemple du Prophète.", .7),
  ("Et « le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur. » C'est-à-dire qu'il n'est pas obligatoire.", .9)]),
 
@@ -211,7 +211,8 @@ SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du do
 > وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ
 
 **Risâla, chapitre 40**
-> وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ'''
+> وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ
+> وَغُسْلُ الجُمُعَةِ سُنَّةٌ'''
 RELECTEUR = '''- **À vérifier en priorité, car c'est de la pratique** : l'ordre des étapes. Le découpage en sept étapes est de nous ; l'ordre est celui du livre.
 - Les causes sont dites clairement et avec pudeur, à la demande du propriétaire de la chaîne : « une relation intime » est dit avec nos mots, car le livre emploie des mots plus crus ; le reste cite le livre (p. 22-23). Est-ce assez clair pour un adulte converti ?
 - Les règles : le livre dit que la femme se lave dès le signe de la fin, « après un jour, deux jours ou une heure ». La leçon cite cette phrase. La durée de quinze jours, puis de soixante jours après un accouchement, est celle du livre. Faut-il parler de la durée habituelle de chaque femme, que donnent d'autres livres ?

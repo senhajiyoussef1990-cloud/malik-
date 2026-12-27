@@ -79,9 +79,9 @@ Troisième partie : l'eau. Avec quelle eau peut-on se laver ? وَمَاءُ ا�
 
 **Sans gaspiller**
 
-وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ. « Il est recommandé d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage. » En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.
+وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ. C'est une سُنَّة « d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage. » En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.
 
-*Source : رِسَالَة, chapitre 3, p. 24. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 3, p. 24. Texte arabe : سُنَّة. La traduction Bercher écrit : « recommandé »*
 
 
 ### 4. Les gestes
@@ -154,9 +154,9 @@ Septième et dernier geste : les pieds. ثُمَّ يَغْسِلُ رِجْلَ
 
 **Deux sortes de gestes**
 
-Le livre range ces gestes en deux groupes. Certains sont « d'obligation traditionnelle » : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles. Une obligation traditionnelle, c'est ce qui vient de l'exemple du Prophète. « Les autres obligations concernant l'ablution sont d'institution divine. » C'est-à-dire que c'est Dieu qui les a demandées : le visage, les bras, la tête et les pieds. Et si l'on fait moins de trois fois ? Le livre répond. « Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement. »
+Le livre range ces gestes en deux groupes. Certains sont une سُنَّة : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles. Tu as appris ce mot dans la première leçon. C'est ce que faisait le Prophète, et que l'on suit. « Les autres obligations concernant l'ablution sont d'institution divine. » C'est-à-dire que ces gestes sont obligatoires : le visage, les bras, la tête et les pieds. Et si l'on fait moins de trois fois ? Le livre répond. « Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement. »
 
-*Source : رِسَالَة, chapitre 4, p. 25-27. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 25-27. Texte arabe : سُنَّة. La traduction Bercher écrit : « d'obligation traditionnelle »*
 
 
 ### 5. Après les ablutions

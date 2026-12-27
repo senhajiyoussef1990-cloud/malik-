@@ -13,11 +13,11 @@ dict(p=0, e=[dict(t="titre", q=0, n="Leçon 2", x="Un Dieu unique", s="Lecture g
 
 dict(p=1, h="Rappel de la leçon 1", e=[
  dict(t="qu", q=1, r=2, x="Que veut dire le mot عِلْم ?", y="La science, le savoir"),
- dict(t="qu", q=3, r=4, x="Saluer le premier : obligatoire ou recommandé ?", y="Recommandé")],
+ dict(t="qu", q=3, r=4, x="Saluer le premier : obligation ou sunna ?", y="Une sunna")],
  s="رِسَالَة, chapitre 43, p. 130, pour la seconde réponse", d=[
  ("D'abord, un petit rappel. Deux questions sur la leçon précédente.", .5),
  ("Que veut dire le mot عِلْم ?", 4.0), ("C'est la science, le savoir.", .8),
- ("Saluer le premier, est-ce obligatoire ou recommandé ?", 4.0), ("C'est recommandé. Ce qui est obligatoire, c'est de répondre.", .9)]),
+ ("Saluer le premier, est-ce une obligation, ou une سُنَّة ?", 4.0), ("C'est une سُنَّة. Ce qui est obligatoire, c'est de répondre.", .9)]),
 
 dict(p=2, h="Croire et dire", e=[
  dict(t="cit", q=1, f="« …propositions que la bouche doit exprimer et auxquelles le cœur doit croire. »"),

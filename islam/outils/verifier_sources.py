@@ -9,11 +9,12 @@ def ar(s):
     s = re.sub(r"PageV\d+P\d+|ms\d+|[أإآٱ]", lambda m: "ا" if len(m[0]) == 1 else "", s)
     return re.sub(r"[^\u0621-\u064a]", "", s.replace("ى", "ي").replace("ئ", "ي").replace("ؤ", "و").replace("ـ", ""))
 def fr(s):
+    s = re.sub("سُنَّة", "sunna", re.sub("وَاجِب", "wajib", s))      # dits en arabe, écrits en lettres latines dans la traduction
     s = unicodedata.normalize("NFD", s.lower().replace("œ", "oe").replace("cceur", "coeur").replace("cosur", "coeur"))
     return re.sub(r"[^a-z]", "", re.sub(r"\[.*?\]|<.*?>", "", s))
 Q = json.load(open(a.coran)); livres = [ar(open(f).read()) for f in a.arabe]; brut = open(a.francais).read()
 # fautes de numérisation connues, et « salam » que nous écrivons « salut »
-for x, y in ((r"\bII\b", "Il"), (r"\bdone\b", "donc"), (r"\boil\b", "ou"), (r"\braeme\b", "meme"), (r"\(jandba\)m", ""), (r"\brhomme\b", "l'homme"), (r"(?s)commencant\s+par\s+la\s+\(\s*1.{0,260}?partie\s+anterieure", "commencant par la partie anterieure"), (r"\bappait\b", "apparait"), (r"(?s)sur\s+la\s+face\s+=\^\s+30.{0,150}?etc\s+externe", "sur la face externe"), (r"\b[I1]'", "l'"), (r"<[^<>\s]{0,3}[)>]", ""), ("afm", "afin"), (r"\bceuvres", "oeuvres"), (r"acte\s+est\s+subordonne\s+a\b", "acte est subordonnee a"), (r"(?s)fais\s+que\s+je\s+sois\s+du\s.{0,260}?nombre\s+des\s+repentants", "fais que je sois du nombre des repentants"), ("husnaf>", "husna)"), (r"\([^()]*\)", ""), ("appns", "appris"), (r"\b(saldm|salam)\b", "salut")): brut = re.sub(x, y, brut)
+for x, y in ((r"\bII\b", "Il"), (r"\bdone\b", "donc"), (r"\bdisapprobation", "desapprobation"), (r"\boil\b", "ou"), (r"\braeme\b", "meme"), (r"\(jandba\)m", ""), (r"\brhomme\b", "l'homme"), (r"(?s)commencant\s+par\s+la\s+\(\s*1.{0,260}?partie\s+anterieure", "commencant par la partie anterieure"), (r"\bappait\b", "apparait"), (r"(?s)sur\s+la\s+face\s+=\^\s+30.{0,150}?etc\s+externe", "sur la face externe"), (r"\b[I1]'", "l'"), (r"<[^<>\s]{0,3}[)>]", ""), ("afm", "afin"), (r"\bceuvres", "oeuvres"), (r"acte\s+est\s+subordonne\s+a\b", "acte est subordonnee a"), (r"(?s)fais\s+que\s+je\s+sois\s+du\s.{0,260}?nombre\s+des\s+repentants", "fais que je sois du nombre des repentants"), ("husnaf>", "husna)"), (r"\([^()]*\)", ""), ("appns", "appris"), (r"\b(saldm|salam)\b", "salut")): brut = re.sub(x, y, brut)
 brutfr = lambda s: fr(s).replace("muhammad", "")      # dit en arabe, comme le nom de Dieu
 entier = lambda s: brutfr(re.sub(r"[\[\]]", "", s))       # avec les mots que le traducteur met entre crochets : ils sont dans le livre
 livre = brutfr(re.sub(r"\[[^\]]{0,200}\]", "", brut)) + "|" + entier(brut) + "|" + brutfr(brut) + "|" + brutfr(open(a.francais).read()); faux = n = 0

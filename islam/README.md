@@ -57,7 +57,7 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 
 ## Le sérieux du contenu
 
-**Règle du propriétaire : on respecte scrupuleusement le livre.** En français aussi : on lit et on affiche d'abord les mots exacts du livre, entre guillemets, puis on explique simplement. On ne présente jamais nos mots à la place des siens (« quand le soleil est couché » n'est pas « le coucher du soleil »). On ne remplace jamais une formule, une forme ou un ordre du livre par un autre. Si le livre donne plusieurs formes, ou si une phrase n'y est pas mot pour mot, on lui pose la question avant d'écrire la leçon.
+**Règle du propriétaire : on respecte scrupuleusement le livre.** En français aussi : on lit et on affiche d'abord les mots exacts du livre, entre guillemets, puis on explique simplement. On ne présente jamais nos mots à la place des siens (« quand le soleil est couché » n'est pas « le coucher du soleil »). Exception choisie : quand le texte arabe dit سُنَّة, on dit « sunna » à la place de « traditionnel » de la traduction, hors des guillemets, et l'écran le signale. On ne remplace jamais une formule, une forme ou un ordre du livre par un autre. Si le livre donne plusieurs formes, ou si une phrase n'y est pas mot pour mot, on lui pose la question avant d'écrire la leçon.
 
 - **Relecture obligatoire** : chaque texte est validé par un imam ou un professeur formé au droit malikite avant publication. Ce programme a été préparé avec une IA, qui peut se tromper ; les sources indiquées sont à vérifier dans les livres.
 - Textes de base : la *Risâla* d'Ibn Abî Zayd al-Qayrawânî, *al-Murchid al-Mu'în* d'Ibn 'Âchir, le *Muwatta'* de l'imam Mâlik.
