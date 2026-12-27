@@ -225,6 +225,7 @@ Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suiva
 
 ## À demander au relecteur
 
+- **Décision du propriétaire** : après les ablutions, on garde la forme longue de la shahada, car c'est celle du livre (chapitre 4, p. 27). La forme courte est celle de la leçon 3 et de l'appel à la prière (chapitre 9, p. 32). À confirmer par le relecteur.
 - **À vérifier en priorité, car c'est de la pratique** : l'ordre et le nombre des gestes. Le livre range en « obligation divine » tout ce qui n'est pas sunna. Les manuels malikites plus tardifs comptent sept obligations (avec l'intention, le frottement et la continuité). Faut-il les citer ?
 - Les pieds : le livre ne dit pas ici « jusqu'aux chevilles ». La leçon non plus. Faut-il l'ajouter, avec le verset 5:6 ?
 - **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite. Seuls restent dits avec nos mots, par pudeur : le lavage après le مَذْي, et « l'homme qui touche son sexe » (le livre emploie un mot plus cru).

@@ -277,7 +277,8 @@ SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du do
 > أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
 > اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ
 > فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ'''
-RELECTEUR = '''- **À vérifier en priorité, car c'est de la pratique** : l'ordre et le nombre des gestes. Le livre range en « obligation divine » tout ce qui n'est pas sunna. Les manuels malikites plus tardifs comptent sept obligations (avec l'intention, le frottement et la continuité). Faut-il les citer ?
+RELECTEUR = '''- **Décision du propriétaire** : après les ablutions, on garde la forme longue de la shahada, car c'est celle du livre (chapitre 4, p. 27). La forme courte est celle de la leçon 3 et de l'appel à la prière (chapitre 9, p. 32). À confirmer par le relecteur.
+- **À vérifier en priorité, car c'est de la pratique** : l'ordre et le nombre des gestes. Le livre range en « obligation divine » tout ce qui n'est pas sunna. Les manuels malikites plus tardifs comptent sept obligations (avec l'intention, le frottement et la continuité). Faut-il les citer ?
 - Les pieds : le livre ne dit pas ici « jusqu'aux chevilles ». La leçon non plus. Faut-il l'ajouter, avec le verset 5:6 ?
 - **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite. Seuls restent dits avec nos mots, par pudeur : le lavage après le مَذْي, et « l'homme qui touche son sexe » (le livre emploie un mot plus cru).
 - Le classement des causes en trois groupes est de nous ; toutes viennent de la page 22. Les mots sont pudiques : « un liquide blanc et subtil » pour مَذْي, « un liquide blanc et épais » pour وَدْي. Est-ce assez clair ?
