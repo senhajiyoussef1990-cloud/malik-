@@ -1,0 +1,478 @@
+{
+ "numero": 7,
+ "titre": "Le grand lavage",
+ "plan": [
+  "Rappel",
+  "Qu'est-ce que c'est ?",
+  "Quand ?",
+  "Les gestes",
+  "Pratique et révision"
+ ],
+ "recitations": [],
+ "phon": {
+  "أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً": "ammâ t-touhrou fa-houwa mina l-janâbati wa mina l-haydati wa n-nifâsi sawâ’",
+  "الجَنَابَة": "al-janâba",
+  "الحَيْضَة": "al-hayda",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الغُسْل": "al-ghousl",
+  "النِّفَاس": "an-nifâs",
+  "الوُضُوء": "al-woudoû’",
+  "ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ": "thoumma yatawadda’ou woudoû’a s-salâh",
+  "ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ": "thoumma yaghrifou bihimâ l-mâ’a ‘alâ ra’sihi thalâtha gharafât",
+  "ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ": "thoumma youfîdou l-mâ’a ‘alâ chiqqihi l-ayman, thoumma ‘alâ chiqqihi l-aysar",
+  "رِسَالَة": "Risâla",
+  "فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ": "fa-youkhallilou bihimâ ousoûla cha‘ri ra’sih",
+  "وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ": "wa l-ghouslou ‘alâ man aslama farîda",
+  "وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ": "wa yatadallakou bi-yadayhi bi-ithri sabbi l-mâ’i hattâ ya‘oumma jasadah"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la septième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 7",
+     "x": "Le grand lavage",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 5"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 6",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot الوُضُوء ?",
+     "y": "L'ablution"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Quel est le premier geste des ablutions ?",
+     "y": "Se laver les mains, trois fois"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 4, p. 26"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "الغُسْل",
+     "f": "le grand lavage"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 5"
+  },
+  {
+   "p": 3,
+   "h": "Quand est-il obligatoire ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ<br>وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً",
+     "f": "« Ces trois causes la rendent également obligatoire. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Les trois causes",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "الجَنَابَة",
+     "f": "Après l'intimité",
+     "s": "Entre mari et femme. Peut aussi arriver pendant le sommeil"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الحَيْضَة",
+     "f": "Après les règles",
+     "s": "Quand elles sont finies"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "النِّفَاس",
+     "f": "Après un accouchement",
+     "s": "Quand le sang s'est arrêté"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 2, p. 22-23, et chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Pour celui qui vient de se convertir",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ",
+     "f": "« Pour le nouveau converti à l'islam, le lavage est d'obligation divine. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 120. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "D'autres moments",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Pour la prière du vendredi (chapitre 15, p. 47)"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pour les deux fêtes : recommandé, « mais il n'est pas de rigueur » (chapitre 17, p. 49)"
+    }
+   ],
+   "s": "رِسَالَة. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "1. Se préparer",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "L'intention, dans le cœur"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Laver les parties intimes, et ce qui est sale sur le corps"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20, et chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "2. Faire l'ablution",
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ",
+     "f": "On fait l'ablution, comme pour la prière."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Les pieds : maintenant, ou à la toute fin"
+    }
+   ],
+   "g": [
+    [
+     "mains",
+     0
+    ],
+    [
+     "visage",
+     2
+    ],
+    [
+     "piedD",
+     3
+    ]
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "3. Les racines des cheveux",
+   "g": [
+    [
+     "teteDoigts",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ",
+     "f": "On passe les doigts mouillés à la racine des cheveux."
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "4. L'eau sur la tête",
+   "g": [
+    [
+     "teteEau",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ",
+     "f": "On verse de l'eau sur la tête, trois fois, en la lavant."
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Pour la femme : « Elle n'est pas obligée de défaire ses tresses »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "5. Le corps",
+   "g": [
+    [
+     "coteD",
+     0
+    ],
+    [
+     "coteG",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ<br>ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ",
+     "f": "On fait couler l'eau sur le côté droit, puis sur le côté gauche."
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "6. Frotter",
+   "g": [
+    [
+     "corps",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ",
+     "f": "On frotte avec les deux mains, juste après avoir versé l'eau, sur tout le corps."
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "7. Les endroits cachés",
+   "g": [
+    [
+     "plis1",
+     1
+    ],
+    [
+     "plis2",
+     2
+    ],
+    [
+     "plis3",
+     3
+    ],
+    [
+     "plis4",
+     4
+    ],
+    [
+     "plis5",
+     5
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Le nombril"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Sous le menton, et dans la barbe"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Les aisselles"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Sous les genoux"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "Le dessous des pieds"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Et l'ablution ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Le grand lavage sans l'ablution : « cela est valable et suffisant »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Mais il est préférable de faire aussi l'ablution"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "On recommence ensemble",
+   "e": [
+    {
+     "t": "gril",
+     "q": 0,
+     "m": [
+      [
+       "mains",
+       2,
+       0,
+       "L'ablution"
+      ],
+      [
+       "teteDoigts",
+       3,
+       0,
+       "La racine"
+      ],
+      [
+       "teteEau",
+       4,
+       0,
+       "La tête"
+      ],
+      [
+       "coteD",
+       5,
+       0,
+       "Côté droit"
+      ],
+      [
+       "coteG",
+       5,
+       1.5,
+       "Côté gauche"
+      ],
+      [
+       "corps",
+       6,
+       0,
+       "Frotter"
+      ],
+      [
+       "plis5",
+       7,
+       0,
+       "Endroits cachés"
+      ],
+      [
+       "pieds",
+       8,
+       0
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Dessins d'après Healthicons, Font Awesome, Game-icons"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot الغُسْل ?",
+     "y": "Le grand lavage"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Combien de fois verse-t-on l'eau sur la tête ?",
+     "y": "Trois fois"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Par quel côté du corps commence-t-on ?",
+     "y": "Par le côté droit"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 5, p. 28"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Revoir les sept étapes, avec les dessins"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Retenir le mot الغُسْل"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 8",
+     "x": "Chapitre 6 : que faire quand on n'a pas d'eau ?"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 5 et 6, p. 28-29. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

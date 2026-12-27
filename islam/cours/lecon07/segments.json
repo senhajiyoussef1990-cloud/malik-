@@ -1,0 +1,476 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. J'espère que tu vas bien, et que tu as envie de continuer.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette septième leçon. Comme d'habitude, nous irons doucement.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Dans la leçon six, tu as appris l'ablution. On y lave certaines parties du corps.",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Aujourd'hui, tu vas apprendre un autre lavage. Cette fois, on lave tout le corps.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Que veut dire le mot الوُضُوء ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "L'ablution.",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Et quel est le premier geste des ablutions ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Se laver les mains, trois fois.",
+  "silence": 0.9
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Le mot de cette leçon est الغُسْل. C'est le grand lavage : on lave tout son corps avec de l'eau, pour pouvoir prier.",
+  "silence": 0.8
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Écoute, puis répète : الغُسْل.",
+  "silence": 3.0
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Encore une fois : الغُسْل.",
+  "silence": 3.0
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Troisième partie. Quand doit-on faire ce lavage ? Le livre donne trois causes.",
+  "silence": 0.5
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً.",
+  "silence": 0.8
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "« Ces trois causes la rendent également obligatoire. » Voyons-les une par une.",
+  "silence": 0.9
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "La première s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme. Cela peut aussi arriver pendant le sommeil.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Si tu es jeune et que tu as une question, demande à tes parents.",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "La deuxième, الحَيْضَة, concerne les femmes. Ce sont les règles. Quand elles sont finies, on se lave.",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "La troisième, النِّفَاس, c'est le sang qui vient après un accouchement. Quand il s'arrête, on se lave aussi.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Et si tu viens de te convertir ? Le livre parle aussi de toi, au chapitre quarante.",
+  "silence": 0.5
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "« Pour le nouveau converti à l'islam, le lavage est d'obligation divine. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "En mots simples : celui qui entre dans l'islam fait ce grand lavage.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "On se lave aussi pour de belles occasions.",
+  "silence": 0.4
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Le livre le demande pour la prière du vendredi.",
+  "silence": 0.5
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Et il le recommande pour les deux grandes fêtes, « mais il n'est pas de rigueur. » C'est-à-dire qu'il n'est pas obligatoire.",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie : les gestes. Il y a sept étapes.",
+  "silence": 0.5
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Avant tout, il y a l'intention, dans le cœur. Tu l'as appris dans la leçon cinq : aucun acte ne vaut sans elle.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Première étape. On lave ses parties intimes, et tout ce qui est sale sur le corps.",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Deuxième étape : l'ablution.",
+  "silence": 0.5
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "On fait l'ablution comme pour la prière. Ce sont les gestes de la leçon six.",
+  "silence": 0.7
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Pour les pieds, le livre te laisse le choix. Tu peux les laver maintenant, ou les garder pour la toute fin.",
+  "silence": 1.2
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Troisième étape : les cheveux.",
+  "silence": 0.5
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "On plonge ses deux mains dans l'eau, puis on les ressort. Avec les doigts mouillés, on frotte la racine des cheveux. La racine, c'est l'endroit où le cheveu sort de la peau.",
+  "silence": 1.2
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Quatrième étape : la tête.",
+  "silence": 0.5
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "On prend de l'eau avec ses deux mains, et on la verse sur la tête. Trois fois, en lavant la tête.",
+  "silence": 0.7
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "La femme fait la même chose. Elle rassemble ses cheveux, pour que l'eau arrive jusqu'à la peau. « Elle n'est pas obligée de défaire ses tresses. »",
+  "silence": 1.0
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Cinquième étape : le corps. On commence par la droite.",
+  "silence": 0.5
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "On fait couler l'eau sur tout le côté droit.",
+  "silence": 1.4
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Puis on fait couler l'eau sur tout le côté gauche.",
+  "silence": 1.6
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Sixième étape : frotter.",
+  "silence": 0.5
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Juste après avoir versé l'eau, on frotte avec ses deux mains, sur tout le corps.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Tu n'es pas sûr que l'eau a touché un endroit ? Tu le mouilles, et tu le frottes à nouveau.",
+  "silence": 1.0
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Septième étape. L'eau n'arrive pas toujours partout. Le livre cite donc des endroits à ne pas oublier.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Le nombril, au milieu du ventre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Le dessous du menton. Et l'homme passe ses doigts dans sa barbe.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Les aisselles, sous les bras.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Le dessous des genoux.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Et le dessous des pieds.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "Il cite aussi les plis du corps, en haut des cuisses. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Et si l'on fait seulement le grand lavage, sans faire l'ablution ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Le livre répond : « cela est valable et suffisant. »",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Mais il est préférable de faire aussi l'ablution, comme je viens de te le montrer.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Cinquième partie : reprenons tout, dans l'ordre.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "D'abord, je lave ce qui est sale.",
+  "silence": 1.0
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Je fais l'ablution.",
+  "silence": 1.6
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Je frotte la racine des cheveux.",
+  "silence": 1.6
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "Je verse l'eau sur la tête, trois fois.",
+  "silence": 1.6
+ },
+ {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Le côté droit, puis le côté gauche.",
+  "silence": 2.0
+ },
+ {
+  "id": "t16p6",
+  "scene": 16,
+  "texte": "Je frotte tout le corps.",
+  "silence": 1.6
+ },
+ {
+  "id": "t16p7",
+  "scene": 16,
+  "texte": "Je n'oublie pas les endroits cachés.",
+  "silence": 1.6
+ },
+ {
+  "id": "t16p8",
+  "scene": 16,
+  "texte": "Et mes pieds, si je ne les ai pas encore lavés.",
+  "silence": 1.8
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Que veut dire le mot الغُسْل ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Le grand lavage.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Combien de fois verse-t-on l'eau sur la tête ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Trois fois.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Par quel côté du corps commence-t-on ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Par le côté droit.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Regarde encore une fois les sept étapes, avec les dessins.",
+  "silence": 0.5
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et retiens le mot الغُسْل.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon huit, nous verrons ce que l'on fait quand on n'a pas d'eau.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0
+ }
+]
