@@ -6,7 +6,7 @@ usage : /root/venvs/img/bin/python retouche.py <liste.json> <dossier> [noms…] 
   "greffe": [{"images": [a, b], "zone": polygone, "depuis": [c, d], "repere": [x0, y0, x1, y1]}]  sur a-b, la zone (bras inventé) vient de l'image propre de c-d où le repère (le corps) est à la même place ; numéros avant « images »
   "rejoue": {"zone": polygone, "images": [a, b]}  la zone (personnage qui écoute, bouche fermée) joue a-b en aller-retour pendant tout le plan ; numéros avant « images » ; une liste s'il y en a plusieurs
   "mur"   : [x0, y0, x1, y1]  bout de mur nu : ses gris sont ramenés à ceux du dessin, image par image (lumière qui dérive), noirs et blancs intacts
-  "recale": [x0, y0, x1, y1]  bout de décor : si l'image entière glisse (caméra), chaque image est ramenée à sa place d'après cette fenêtre ; hors de la zone décodée, dessin de départ
+  "recale": [x0, y0, x1, y1]  bout de décor : si l'image entière glisse (caméra), chaque image est ramenée à sa place d'après cette fenêtre ; hors de la zone décodée, dessin de départ ; « zoom » au lieu de la fenêtre : la caméra avance ou recule, mesuré sur les détails de toute la zone
   "trait" : [x0, y0, x1, y1, noir]  fond uni (planche) repeint à droite du bord noir du personnage, là où l'ancien contour laisse un trait fantôme
   "rouge" : true  bouche en couleur (intérieur rouge sombre)
   "cadre" : [x0, y0, x1, y1]  plan resserré sur cette fenêtre (« bouche » se lit après)
@@ -24,15 +24,22 @@ L = {x["nom"]: x for x in json.load(open(sys.argv[1]))}; D = sys.argv[2]; R = js
 for n in sys.argv[3:] or [n for n in L if os.path.exists(f"{D}/{n}.mp4")]:
     x, r = L[n], R.get(n, {}); fond = cadre(x["image"], x["l"], x["h"], x.get("gris")).astype(np.float32); f = sorted(glob.glob(f"{D}/{n}/*.png")); a, b = r.get("images", [0, len(f) - 1]); T = f; f = f[a:b + 1]
     M = np.zeros((x["h"], x["l"]), np.float32) if "garde" in r else np.ones((x["h"], x["l"]), np.float32); [cv2.fillPoly(M, [np.array(p, np.int32)], 1.) for p in r.get("garde", [])]; [cv2.fillPoly(M, [np.array(p, np.int32)], 0.) for p in r.get("sauf", [])]
-    G = np.zeros((len(T), 2)); W = {i: k for k, i in enumerate(T)}
-    if "recale" in r:
-        x0, y0, x1, y1 = r["recale"]; m = 48; X, Y = max(x0 - m, 0), max(y0 - m, 0); gr = lambda i: cv2.cvtColor(i.astype(np.uint8), cv2.COLOR_BGR2GRAY).astype(np.float32); K = gr(fond)[Y:y1 + m, X:x1 + m]
-        for k, i in enumerate(T):
-            s = cv2.matchTemplate(K, gr(cv2.imread(i))[y0:y1, x0:x1], cv2.TM_CCOEFF_NORMED); u, v = cv2.minMaxLoc(s)[3]; u, v = min(max(u, 1), s.shape[1] - 2), min(max(v, 1), s.shape[0] - 2); pic = lambda a, b, c: (a - c) / (2 * (a - 2 * b + c) - 1e-9)
-            G[k] = X + u + pic(s[v, u - 1], s[v, u], s[v, u + 1]) - x0, Y + v + pic(s[v - 1, u], s[v, u], s[v + 1, u]) - y0
-        k = np.arange(len(T)); E = G.copy(); G = np.stack([np.polyval(np.polyfit(k, G[:, c], 5), k) for c in (0, 1)], 1); print(n, "décor ramené de", G[a:b + 1].min(0).round(1), "à", G[a:b + 1].max(0).round(1), "px, écart au lissage", np.abs(E - G)[a:b + 1].max(0).round(2))
-        z = x["zone"]; H, U = np.zeros((x["h"], x["l"]), np.float32), G[a:b + 1]; H[z[0] * 16 + 16 if z[0] else 0:z[1] * 16 - 24 if z[1] * 16 < x["h"] else x["h"], z[2] * 16 + int(max(U[:, 0].max(), 0)) + (10 if z[2] or U[:, 0].max() > 1 else 0):(z[3] * 16 + int(min(U[:, 0].min(), 0)) - (10 if z[3] * 16 < x["l"] or U[:, 0].min() < -1 else 0))] = 1; M = M * H
-    def pris(i): return cv2.warpAffine(cv2.imread(i), np.float32([[1, 0, G[W[i], 0]], [0, 1, G[W[i], 1]]]), (x["l"], x["h"]), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE) if "recale" in r else cv2.imread(i)
+    W = {i: k for k, i in enumerate(T)}; G = None
+    if "recale" in r:                                                          # E : grossissement (logarithme) et place du centre de la zone, image par image, lissés
+        z = [v * 16 for v in x["zone"]]; cx, cy = (z[2] + z[3]) / 2, (z[0] + z[1]) / 2; E = np.zeros((len(T), 3)); gr = lambda i: cv2.cvtColor(i.astype(np.uint8), cv2.COLOR_BGR2GRAY)
+        if r["recale"] == "zoom":
+            sift = cv2.SIFT_create(4000); mz = np.zeros((x["h"], x["l"]), np.uint8); mz[z[0] + 8:z[1] - 8, z[2] + 8:z[3] - 8] = 255; k0, d0 = sift.detectAndCompute(gr(fond), mz)
+            for k, i in enumerate(T):
+                k1, d1 = sift.detectAndCompute(gr(cv2.imread(i)), mz); q = [m for m, o in cv2.BFMatcher().knnMatch(d1, d0, k=2) if m.distance < .75 * o.distance]
+                A = cv2.estimateAffinePartial2D(np.float32([k1[m.queryIdx].pt for m in q]), np.float32([k0[m.trainIdx].pt for m in q]), method=cv2.RANSAC, ransacReprojThreshold=2.5)[0]; E[k] = np.log(np.hypot(A[0, 0], A[1, 0])), A[0, 0] * cx + A[0, 1] * cy + A[0, 2] - cx, A[1, 0] * cx + A[1, 1] * cy + A[1, 2] - cy
+        else:
+            x0, y0, x1, y1 = r["recale"]; m = 48; X, Y = max(x0 - m, 0), max(y0 - m, 0); K = gr(fond)[Y:y1 + m, X:x1 + m]; pic = lambda a, b, c: (a - c) / (2 * (a - 2 * b + c) - 1e-9)
+            for k, i in enumerate(T):
+                s = cv2.matchTemplate(K, gr(cv2.imread(i))[y0:y1, x0:x1], cv2.TM_CCOEFF_NORMED); u, v = cv2.minMaxLoc(s)[3]; u, v = min(max(u, 1), s.shape[1] - 2), min(max(v, 1), s.shape[0] - 2); E[k] = 0, X + u + pic(s[v, u - 1], s[v, u], s[v, u + 1]) - x0, Y + v + pic(s[v - 1, u], s[v, u], s[v + 1, u]) - y0
+        k = np.arange(len(T)); g = np.stack([np.polyval(np.polyfit(k, E[:, c], 5), k) for c in range(3)], 1); e = np.exp(g[:, 0]); G = [np.float32([[e[k], 0, cx + g[k, 1] - e[k] * cx], [0, e[k], cy + g[k, 2] - e[k] * cy]]) for k in range(len(T))]
+        print(n, "décor remis en place : taille", e[[a, b]].round(3), "glissement", g[a, 1:].round(1), "à", g[b, 1:].round(1), "px, écart au lissage", np.abs(E - g)[a:b + 1].max(0).round(3))
+        H = np.zeros((x["h"], x["l"]), np.float32); H[z[0]:z[1], z[2]:z[3]] = 1; M *= cv2.erode(np.min([cv2.warpAffine(H, G[k], (x["l"], x["h"])) for k in range(a, b + 1)], 0), np.ones((33, 33))).astype(np.float32)
+    def pris(i): return cv2.imread(i) if G is None else cv2.warpAffine(cv2.imread(i), G[W[i]], (x["l"], x["h"]), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
     def lu(i):
         i = pris(i).astype(np.float32)
         if "mur" not in r: return i
