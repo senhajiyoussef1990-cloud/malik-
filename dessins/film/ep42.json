@@ -7,12 +7,18 @@
   "l": 704,
   "h": 1280,
   "graine": 1,
-  "gris": false
+  "gris": false,
+  "zone": [
+   15,
+   57,
+   2,
+   43
+  ]
  },
  {
   "nom": "s42_mou",
-  "image": "brut/g42_mou.png",
-  "prompt": "Medium close-up of a young sheep with an orange tweed cap, in a 1930s living room at night, a white paper coffee cup in one hand, three fingers of the other hand up. He talks, very sure of himself: his mouth opens and closes as he speaks, he nods, blinks, raises his eyebrows, his long ears bounce softly. His hands stay in place. Classic hand-drawn 2D cartoon animation, clean black ink outlines, flat soft cel colors, muted warm lamplight, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the room and the furniture do not move.",
+  "image": "brut/g42_mou2.png",
+  "prompt": "Medium close-up of a young sheep with an orange tweed cap, in a 1930s living room at night, a white paper coffee cup in one hand, the other hand raised and open, palm up. He talks, very sure of himself: his mouth opens and closes as he speaks, he nods, blinks, raises his eyebrows, his long ears bounce softly. His hands stay in place. Classic hand-drawn 2D cartoon animation, clean black ink outlines, flat soft cel colors, muted warm lamplight, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the room and the furniture do not move.",
   "n": 61,
   "l": 704,
   "h": 1280,
@@ -27,11 +33,17 @@
   "l": 704,
   "h": 1280,
   "graine": 1,
-  "gris": false
+  "gris": false,
+  "zone": [
+   12,
+   60,
+   6,
+   40
+  ]
  },
  {
   "nom": "boi",
-  "image": "brut/g42_boite.png",
+  "image": "brut/g42_boite2.png",
   "prompt": "An old country inn. On the left, an old customer with a dark cap, round glasses, a grey moustache and a checked jacket lets one coin fall into the small wooden box on the counter, then smiles and nods. On the right, behind the counter, a round bald innkeeper with a dark waistcoat and a long light apron slowly dries a glass with a cloth, nods and blinks. Their mouths stay closed, their feet do not move, the box does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
@@ -47,7 +59,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   15,
+   42,
+   1,
+   37
+  ]
  },
  {
   "nom": "ard_a",
@@ -57,7 +75,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   15,
+   42,
+   1,
+   37
+  ]
  },
  {
   "nom": "ard_b",
@@ -67,7 +91,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   15,
+   42,
+   1,
+   37
+  ]
  },
  {
   "nom": "fil",
@@ -77,27 +107,45 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   13,
+   48,
+   1,
+   37
+  ]
  },
  {
   "nom": "zer_a",
   "image": "brut/g42_zero.png",
-  "prompt": "An old country inn in the morning. On the left, a little girl with two dark pigtails and a dark pinafore dress finishes drawing the big white circle on the slate with her chalk, then lowers her hand, looks at the circle and smiles proudly. On the right, a round bald innkeeper with a dark waistcoat and a long light apron watches, very surprised, he raises his eyebrows and blinks. Their mouths stay closed, their feet do not move, the slate does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "prompt": "An old country inn in the morning. On the left, a little girl with two dark pigtails and a dark pinafore dress stands beside the big slate, looks at the white circle, then looks up at the innkeeper and smiles proudly, her pigtails move softly. On the right, a round bald innkeeper with a dark waistcoat and a long light apron stares at the circle, very surprised, he slowly closes his mouth, raises his eyebrows and blinks twice. The little girl's mouth stays closed, their feet do not move, the slate does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   15,
+   50,
+   1,
+   38
+  ]
  },
  {
   "nom": "zer_b",
   "image": "brut/g42_zero.png",
-  "prompt": "An old country inn in the morning. On the left, a little girl with two dark pigtails and a dark pinafore dress looks up at the innkeeper and talks happily: her mouth opens and closes as she speaks, she nods, her pigtails bounce. On the right, a round bald innkeeper with a dark waistcoat and a long light apron listens, astonished, his mouth stays closed, he blinks. Their feet do not move, the slate does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "prompt": "An old country inn in the morning. On the left, a little girl with two dark pigtails and a dark pinafore dress looks up at the innkeeper and talks happily: her mouth opens and closes as she speaks, she nods, her pigtails bounce. On the right, a round bald innkeeper with a dark waistcoat and a long light apron listens, astonished, he closes his mouth and blinks. Their feet do not move, the slate does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 49,
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   15,
+   50,
+   1,
+   38
+  ]
  },
  {
   "nom": "ter",
@@ -107,7 +155,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   21,
+   46,
+   10,
+   28
+  ]
  },
  {
   "nom": "caf",
@@ -117,7 +171,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   15,
+   42,
+   1,
+   38
+  ]
  },
  {
   "nom": "add",
@@ -127,6 +187,12 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   8,
+   43,
+   2,
+   38
+  ]
  }
 ]
