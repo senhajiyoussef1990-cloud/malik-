@@ -95,21 +95,21 @@
      "t": "cit",
      "q": 1,
      "a": "أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ<br>وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً",
-     "f": "« Ces trois causes la rendent également obligatoire. »"
+     "f": "« … elle est nécessitée par la souillure majeure, par les menstrues et par les lochies. Ces trois causes la rendent également obligatoire. »"
     }
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Première cause : après l'intimité",
+   "h": "Première cause : la souillure majeure",
    "e": [
     {
      "t": "lig",
      "q": 0,
      "a": "الجَنَابَة",
-     "f": "Après l'intimité",
-     "s": "Entre un mari et sa femme"
+     "f": "« la souillure majeure »",
+     "s": "Après l'intimité entre un mari et sa femme"
     },
     {
      "t": "pt",
@@ -119,41 +119,58 @@
     {
      "t": "pt",
      "q": 2,
-     "x": "Quand un liquide jaillit au moment du plaisir, éveillé ou endormi"
+     "x": "« un liquide jaillissant qui sort au moment de la jouissance majeure »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "Pour l'homme comme pour la femme"
+     "q": 4,
+     "x": "« pendant le sommeil ou à l'état de veille, tant par l'homme que par la femme »"
     }
    ],
    "s": "رِسَالَة, chapitre 2, p. 22-23. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Deuxième cause : après les règles",
+   "h": "Deuxième cause : les règles",
    "e": [
     {
      "t": "lig",
      "q": 0,
      "a": "الحَيْضَة",
-     "f": "Après les règles",
-     "s": "La femme se lave quand elles sont finies"
+     "f": "« les menstrues »",
+     "s": "Les règles de la femme"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Deux signes de la fin : un liquide blanc, ou plus aucun sang"
+     "x": "« Quand la femme voit le liquide blanchâtre dont l'écoulement marque la fin des menstrues et, de même, quand elle constate la siccité »"
     },
     {
      "t": "pt",
      "q": 4,
-     "x": "Le sang revient : elle arrête de prier, puis se lave à nouveau"
+     "x": "« elle doit aussitôt procéder à la purification par lavage »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Et si le sang revient ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« elle devra s'abstenir de prier. Quand cet écoulement aura cessé, elle procédera au lavage et priera. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Si l'écoulement sanguin persiste, la femme devra attendre quinze jours »"
     },
     {
      "t": "pt",
      "q": 5,
-     "x": "Le sang ne s'arrête pas : elle attend quinze jours, puis se lave"
+     "x": "« elle procédera alors à la purification par lavage, jeûnera, priera »"
     }
    ],
    "s": "رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi"
@@ -166,18 +183,18 @@
      "t": "lig",
      "q": 0,
      "a": "النِّفَاس",
-     "f": "Après un accouchement",
-     "s": "Quand le sang s'est arrêté"
+     "f": "« les lochies »",
+     "s": "Le sang qui vient après un accouchement"
     },
     {
      "t": "pt",
      "q": 1,
-     "x": "Même très peu de temps après la naissance"
+     "x": "« … même très peu après ce dernier, la femme procédera à sa purification par lavage et fera la prière. »"
     },
     {
      "t": "pt",
-     "q": 2,
-     "x": "Le sang continue : elle attend soixante jours, puis se lave"
+     "q": 3,
+     "x": "« si cet écoulement sanguin persiste, elle attendra soixante jours, puis procédera à la purification par lavage »"
     }
    ],
    "s": "رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi"
@@ -202,12 +219,17 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Pour la prière du vendredi (chapitre 15, p. 47)"
+     "x": "Pour la prière du vendredi : « Le lavage est obligatoire pour cette prière. » (chapitre 15, p. 47)"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Pour les deux fêtes : recommandé, « mais il n'est pas de rigueur » (chapitre 17, p. 49)"
+     "x": "Au chapitre 40, p. 120, ce même lavage « est pratique traditionnelle »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur » (chapitre 17, p. 49)"
     }
    ],
    "s": "رِسَالَة. Trad. L. Bercher, revue par M. Zawi"
@@ -219,12 +241,12 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "L'intention, dans le cœur"
+     "x": "« aucune parole et aucun acte ne valent que par l'intention » (chapitre 1)"
     },
     {
      "t": "pt",
-     "q": 2,
-     "x": "Laver les parties intimes, et ce qui est sale sur le corps"
+     "q": 3,
+     "x": "« … laver les souillures de ses parties sexuelles ou de son corps »"
     }
    ],
    "s": "رِسَالَة, chapitre 1, p. 20, et chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
@@ -237,12 +259,12 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ",
-     "f": "On fait l'ablution, comme pour la prière."
+     "f": "« Il fera ensuite l'ablution prescrite pour la prière. »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "Les pieds : maintenant, ou à la toute fin"
+     "q": 4,
+     "x": "« S'il le veut, il se lavera d'abord les pieds ou bien il ne le fera qu'à la fin de la purification par lavage. »"
     }
    ],
    "g": [
@@ -256,14 +278,14 @@
     ],
     [
      "piedD",
-     3
+     4
     ]
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "3. Les racines des cheveux",
+   "h": "3. La racine des cheveux",
    "g": [
     [
      "teteDoigts",
@@ -275,7 +297,7 @@
      "t": "geste",
      "q": 1,
      "a": "فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ",
-     "f": "On passe les doigts mouillés à la racine des cheveux."
+     "f": "« Puis il plongera les deux mains dans le récipient et les retirera sans puiser de liquide ; puis il se les passera [sur le crâne] à la racine des cheveux. »"
     }
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
@@ -294,12 +316,30 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ",
-     "f": "On verse de l'eau sur la tête, trois fois, en la lavant."
+     "f": "« Puis il puisera l'eau avec les mains [et se la versera] sur la tête à trois reprises et en se la lavant. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "4. Et pour la femme ?",
+   "g": [
+    [
+     "teteEau",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« La femme fera la même chose, mais en rassemblant et en nouant ses cheveux pour que l'eau pénètre jusqu'à la peau. »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "Pour la femme : « Elle n'est pas obligée de défaire ses tresses »"
+     "q": 2,
+     "x": "« Elle n'est pas obligée de défaire ses tresses pour cela. »"
     }
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
@@ -322,7 +362,7 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ<br>ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ",
-     "f": "On fait couler l'eau sur le côté droit, puis sur le côté gauche."
+     "f": "« … le fidèle fait couler l'eau sur son côté droit, puis sur son côté gauche »"
     }
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
@@ -341,7 +381,12 @@
      "t": "geste",
      "q": 1,
      "a": "وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ",
-     "f": "On frotte avec les deux mains, juste après avoir versé l'eau, sur tout le corps."
+     "f": "« et immédiatement après, il se frotte avec les deux mains en veillant à ce que cette friction s'étende à tout le corps »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "En cas de doute : « il faudra les mouiller et les frotter à nouveau »"
     }
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
@@ -360,42 +405,42 @@
     ],
     [
      "plis3",
-     3
-    ],
-    [
-     "plis4",
      4
     ],
     [
-     "plis5",
+     "plis4",
      5
+    ],
+    [
+     "plis5",
+     6
     ]
    ],
    "e": [
     {
      "t": "pt",
      "q": 1,
-     "x": "Le nombril"
+     "x": "« le creux de son nombril »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Sous le menton, et dans la barbe"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Les aisselles"
+     "x": "« la partie inférieure du menton » et « la barbe »"
     },
     {
      "t": "pt",
      "q": 4,
-     "x": "Sous les genoux"
+     "x": "« les aisselles »"
     },
     {
      "t": "pt",
      "q": 5,
-     "x": "Le dessous des pieds"
+     "x": "« sous les genoux »"
+    },
+    {
+     "t": "pt",
+     "q": 6,
+     "x": "« les parties inférieures des pieds »"
     }
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"
@@ -407,12 +452,12 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Le grand lavage sans l'ablution : « cela est valable et suffisant »"
+     "x": "« Si le fidèle qui veut se purifier se borne à ce lavage sans faire l'ablution rituelle, cela est valable et suffisant. »"
     },
     {
      "t": "pt",
-     "q": 2,
-     "x": "Mais il est préférable de faire aussi l'ablution"
+     "q": 3,
+     "x": "« Mais, il est préférable pour lui de faire l'ablution »"
     }
    ],
    "s": "رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi"

@@ -119,7 +119,7 @@
      "t": "cit",
      "q": 2,
      "a": "الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ<br>مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ",
-     "f": "On refait l'ablution après l'urine, après les selles, ou après un gaz."
+     "f": "« L'ablution est obligatoire à la suite de la sortie, par l'une des deux issues, d'urine, de fèces ou de vent »"
     }
    ],
    "s": "رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi"
@@ -131,22 +131,29 @@
     {
      "t": "pt",
      "q": 0,
-     "x": "Un liquide clair, à cause du désir : laver, puis refaire l'ablution"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Un liquide blanc et épais, après l'urine : comme pour l'urine"
+     "x": "« un liquide blanc et subtil », à cause du désir : laver, puis refaire l'ablution"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Du sang en dehors des règles"
+     "x": "« un liquide blanc et épais émis immédiatement après la miction. Son émission entraîne la même obligation que l'urine. »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "Si cela dure : « l'ablution est recommandée avant chaque prière »"
+     "q": 4,
+     "x": "« Quant au sang menstruiforme, il entraîne l'obligation de l'ablution. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Et si cela dure ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Pour la femme atteinte de pertes de ce genre et pour l'homme atteint d'incontinence d'urine, l'ablution est recommandée avant chaque prière. »"
     }
    ],
    "s": "رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi"
@@ -159,7 +166,7 @@
      "t": "cit",
      "q": 1,
      "a": "وَيَجِبُ الوُضُوءُ مِنْ زَوَالِ العَقْلِ بِنَوْمٍ مُسْتَثْقَلٍ<br>أَوْ إِغْمَاءٍ أَوْ سُكْرٍ أَوْ تَخَبُّطِ جُنُونٍ",
-     "f": "« Un sommeil profond », « un évanouissement », l'ivresse ou la folie."
+     "f": "« … à la suite de l'obnubilation de la raison par un sommeil profond, à la suite d'un évanouissement ou de l'ivresse ou d'un accès de démence. »"
     }
    ],
    "s": "رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi"
@@ -171,17 +178,17 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Toucher ou embrasser quelqu'un avec désir"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "L'homme qui touche son sexe"
+     "x": "« … par l'attouchement ou le contact corporel ou le baiser si ces gestes sont faits en vue de la jouissance »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "La femme : les avis sont partagés"
+     "x": "L'homme qui touche son sexe"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "La femme : « il y a divergence sur le point de savoir si cela entraîne l'obligation de l'ablution »"
     }
    ],
    "s": "رِسَالَة, chapitre 2, p. 22. Trad. L. Bercher, revue par M. Zawi"
@@ -194,7 +201,7 @@
      "t": "cit",
      "q": 1,
      "a": "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ",
-     "f": "On est sûr d'avoir fait l'ablution, mais on ne sait plus si on l'a perdue : on la refait."
+     "f": "« Celui qui sera sûr d'avoir fait l'ablution rituelle, mais se demandera s'il n'a point contracté une souillure, recommencera l'ablution. »"
     }
    ],
    "s": "رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi"
@@ -220,7 +227,7 @@
      "t": "cit",
      "q": 0,
      "a": "وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ",
-     "f": "« Il est recommandé d'user de peu d'eau. »"
+     "f": "« Il est recommandé d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage. »"
     }
    ],
    "s": "رِسَالَة, chapitre 3, p. 24. Trad. L. Bercher, revue par M. Zawi"
@@ -234,6 +241,11 @@
      "q": 1,
      "a": "فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ",
      "f": "« la perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« … d'après certains savants, prononcer le nom de Dieu. Mais d'autres ont estimé que ce n'était pas chose approuvable. »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 26 et 28. Trad. L. Bercher, revue par M. Zawi"
@@ -252,22 +264,18 @@
      "t": "geste",
      "q": 1,
      "a": "فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا",
-     "f": "On se lave les mains trois fois, avant de les mettre dans le récipient."
+     "f": "« Le fidèle se lavera trois fois les mains avant de les plonger dans le récipient. »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "2. La bouche, puis le nez",
+   "h": "2. La bouche",
    "g": [
     [
      "bouche",
      0
-    ],
-    [
-     "nez",
-     3
     ]
    ],
    "e": [
@@ -275,13 +283,31 @@
      "t": "geste",
      "q": 1,
      "a": "فَيُمَضْمِضُ فَاهُ ثَلَاثًا",
-     "f": "On se rince la bouche trois fois."
-    },
+     "f": "« … se rincera la bouche par trois fois en une seule prise ou en trois, à son gré. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "2. Puis le nez",
+   "g": [
+    [
+     "nez",
+     0
+    ]
+   ],
+   "e": [
     {
      "t": "geste",
-     "q": 3,
+     "q": 1,
      "a": "ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا",
-     "f": "On aspire l'eau par le nez, puis on souffle, trois fois."
+     "f": "« Puis, il aspirera par trois fois l'eau par le nez et la rejettera en soufflant par les narines. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« il placera la main sur le nez comme quand il se mouche »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi"
@@ -300,32 +326,28 @@
      "t": "geste",
      "q": 1,
      "a": "يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا",
-     "f": "On se lave le visage trois fois."
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "De haut en bas : « à partir de l'endroit où les cheveux poussent jusqu'à l'extrémité du menton »"
+     "f": "« Il lavera ainsi son visage par trois fois en y portant l'eau. »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Sur les côtés : jusqu'aux tempes"
+     "x": "« … à partir de l'endroit où les cheveux poussent jusqu'à l'extrémité du menton »"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "« … toute la partie comprise entre les deux os de la mâchoire et les tempes »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "4. Les bras",
+   "h": "4. Le bras droit",
    "g": [
     [
      "brasD",
      0
-    ],
-    [
-     "brasG",
-     3
     ]
    ],
    "e": [
@@ -333,13 +355,41 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ",
-     "f": "Le côté droit d'abord, trois fois ou deux fois."
+     "f": "« Puis, il se lavera la main droite trois fois ou deux fois en répandant de l'eau dessus »"
     },
     {
-     "t": "geste",
+     "t": "pt",
      "q": 3,
+     "x": "« il la frottera avec sa main gauche, entre-croisera les doigts de ses deux mains en les frottant »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "4. Le bras gauche",
+   "g": [
+    [
+     "brasG",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
      "a": "ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ",
-     "f": "Puis le côté gauche, de la même façon, « jusqu'aux coudes inclus »."
+     "f": "« Ensuite, il procédera de même pour le lavage de la main gauche. »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Dans le lavage des deux mains, il ira jusqu'aux coudes inclus. »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Un autre avis : sans les coudes. « Mais il est plus sûr de les y inclure »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi"
@@ -354,11 +404,11 @@
     ],
     [
      "teteA",
-     3
+     4
     ],
     [
      "teteR",
-     4
+     6
     ]
    ],
    "e": [
@@ -366,17 +416,17 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ",
-     "f": "On passe les deux mains mouillées sur la tête."
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Du front vers la nuque"
+     "f": "« … il se passe les deux mains sur la tête en commençant par la partie antérieure »"
     },
     {
      "t": "pt",
      "q": 4,
-     "x": "Puis de la nuque vers le front"
+     "x": "« … jusqu'à l'extrémité des cheveux sur la nuque »"
+    },
+    {
+     "t": "pt",
+     "q": 6,
+     "x": "« et il les ramène à l'endroit où il a commencé »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 26-27. Trad. L. Bercher, revue par M. Zawi"
@@ -393,24 +443,20 @@
    "e": [
     {
      "t": "geste",
-     "q": 1,
+     "q": 2,
      "a": "ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا",
-     "f": "On passe les doigts mouillés sur les oreilles, à l'extérieur et à l'intérieur."
+     "f": "« puis, il se passera les mains sur les parties externes et internes [du pavillon] de l'oreille »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "7. Les pieds",
+   "h": "7. Le pied droit",
    "g": [
     [
      "piedD",
      0
-    ],
-    [
-     "piedG",
-     3
     ]
    ],
    "e": [
@@ -418,12 +464,30 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَغْسِلُ رِجْلَيْهِ",
-     "f": "On se lave les pieds, trois fois : le droit, puis le gauche."
+     "f": "« Puis, le fidèle se lavera les pieds en versant de l'eau de la main droite sur le pied droit et en le frottant de la main gauche petit à petit, mais en entier, et ce, par trois fois. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "7. Le pied gauche",
+   "g": [
+    [
+     "piedG",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Le fidèle procédera pour le pied gauche de la même façon que pour le pied droit. »"
     },
     {
      "t": "pt",
-     "q": 4,
-     "x": "Sans oublier les talons"
+     "q": 1,
+     "x": "« Il se frottera les talons et les tendons d'Achille »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi"
@@ -435,17 +499,17 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Obligation divine : le visage, les bras, la tête, les pieds"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Tradition du Prophète : les mains au début, la bouche, le nez, les oreilles"
+     "x": "« … d'obligation traditionnelle » : les mains au début, la bouche, le nez, les oreilles"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Trois fois, c'est le maximum"
+     "x": "« Les autres obligations concernant l'ablution sont d'institution divine. »"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "Trois fois ? « C'est simplement un maximum. »"
     }
    ],
    "s": "رِسَالَة, chapitre 4, p. 25-27. Trad. L. Bercher, revue par M. Zawi"
