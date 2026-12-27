@@ -133,7 +133,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   7,
+   52,
+   2,
+   36
+  ]
  },
  {
   "nom": "lab_b",
@@ -143,6 +149,12 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   7,
+   52,
+   2,
+   36
+  ]
  }
 ]

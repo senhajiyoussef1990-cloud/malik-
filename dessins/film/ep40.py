@@ -21,5 +21,5 @@ P = [
  ("lab_a", "g40_labo", 81, NB, "A modern university laboratory. On the left, a tired young man with light hair and a white t-shirt sits on a chair, looks at the smartwatch on his wrist, sighs and lowers his head. On the right, a woman scientist with a white coat and glasses writes on her clipboard, looks at him and nods. Their mouths stay closed, their feet do not move."),
  ("lab_b", "g40_labo", 81, NB, "A modern university laboratory. On the left, a tired young man with light hair and a white t-shirt sits on a chair, his eyelids close slowly, his head nods forward, he wakes up suddenly and blinks. On the right, a woman scientist with a white coat and glasses watches him with interest, raises her eyebrows and smiles a little. Their mouths stay closed, their feet do not move."),
 ]
-ZONES = {"s40_ren": (2, 58, 8, 36)}          # pas de queue : les jambes et la fenêtre restent celles du dessin
+ZONES = {"s40_ren": (2, 58, 8, 36), "lab_a": (7, 52, 2, 36), "lab_b": (7, 52, 2, 36)}          # pas de queue : les jambes et la fenêtre restent celles du dessin
 json.dump([dict(nom=n, image=f"brut/{i}.png", prompt=t + s, n=k, l=704 if s is COL else 608, h=1280 if s is COL else 1088, graine=1, gris=s is NB, **({"zone": ZONES[n]} if n in ZONES else {})) for n, i, k, s, t in P], open("film/ep40.json", "w"), ensure_ascii=False, indent=1)
