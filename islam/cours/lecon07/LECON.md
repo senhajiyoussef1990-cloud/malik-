@@ -31,7 +31,7 @@ Le mot de cette leçon est الغُسْل. C'est le grand lavage : on lave tout 
 
 **Quand est-il obligatoire ?**
 
-Troisième partie. Quand doit-on faire ce lavage ? Je te lis les mots du livre, puis je te les explique. أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً. « Quant à la purification par lavage, elle est nécessitée par la souillure majeure, par les menstrues et par les lochies. Ces trois causes la rendent également obligatoire. » Ces mots sont difficiles. Voyons les trois causes, une par une.
+Troisième partie. Quand faut-il faire ce lavage ? Je te lis les mots du livre, puis je te les explique. أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً. « Quant à la purification par lavage, elle est nécessitée par la souillure majeure, par les menstrues et par les lochies. Ces trois causes la rendent également obligatoire. » Ces mots sont difficiles. Voyons les trois causes, une par une.
 
 *Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 

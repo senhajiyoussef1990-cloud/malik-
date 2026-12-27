@@ -28,7 +28,7 @@ dict(p=2, h="Le mot à retenir", e=[
 dict(p=3, h="Quand est-il obligatoire ?", e=[
  dict(t="cit", q=1, a="أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ<br>وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً", f="« … elle est nécessitée par la souillure majeure, par les menstrues et par les lochies. Ces trois causes la rendent également obligatoire. »")],
  s=C5, d=[
- ("Troisième partie. Quand doit-on faire ce lavage ? Je te lis les mots du livre, puis je te les explique.", .5),
+ ("Troisième partie. Quand faut-il faire ce lavage ? Je te lis les mots du livre, puis je te les explique.", .5),
  ("أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً.", .8),
  ("« Quant à la purification par lavage, elle est nécessitée par la souillure majeure, par les menstrues et par les lochies. Ces trois causes la rendent également obligatoire. »", .7),
  ("Ces mots sont difficiles. Voyons les trois causes, une par une.", .9)]),

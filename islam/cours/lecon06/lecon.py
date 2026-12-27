@@ -204,7 +204,7 @@ dict(p=4, h="Deux sortes de gestes", e=[
  ("Une obligation traditionnelle, c'est ce qui vient de l'exemple du Prophète.", .7),
  ("« Les autres obligations concernant l'ablution sont d'institution divine. »", .6),
  ("C'est-à-dire que c'est Dieu qui les a demandées : le visage, les bras, la tête et les pieds.", .7),
- ("Et pourquoi trois fois ? « C'est simplement un maximum. »", .6),
+ ("Et les trois fois ? Le livre dit : « C'est simplement un maximum. »", .6),
  ("« Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement. »", .9)]),
 
 dict(p=5, h="La parole d'après", e=[
