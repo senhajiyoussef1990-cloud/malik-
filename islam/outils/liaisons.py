@@ -5,7 +5,7 @@ Usage : python liaisons.py islam/cours/lecon01 …   (pip install torch transfor
 import difflib, functools, json, re, subprocess, sys
 from pathlib import Path
 import numpy as np
-V = "aeiouyhàâäéèêëîïôöùûüœæ"; NON = r"(?:onze|oui|huit|haut|hauteur|héros|hors|honte|hasard|haine)\w*"      # pas de liaison devant ces mots
+V = "aeiouyhàâäéèêëîïôöùûüœæ"; NON = r"(?:onze|oui|huit|hau[ts]|héros|hors|hont|hasard|haine|haï|hanche|hâte|halte|hurl|heurt|hiss|houss|hache|hardi|harcel|hiérarch)\w*"      # pas de liaison devant ces mots
 # attendues : la phrase est refaite tant qu'elles manquent ; souhaitées : on garde l'essai qui en a le plus
 ATT = {"z": "les des ces ses mes tes nos vos aux nous vous ils elles dans sans chez deux trois six dix très plusieurs quelques certains autres", "n": "un mon ton son en on bon aucun", "t": "est sont ont quand tout vingt grand petit"}
 SOU = {"z": "pas appris es jamais plus puis mais avons allons apprenons connaissances indispensables envoyés hommes moitiés toujours voyons étudierons", "t": "doit doivent peut peuvent vont font voulait vivait était profiteront remplissent tient croit sait dit met lit réfléchit conduit reprend traduit simplement tirent"}

@@ -61,13 +61,13 @@ dict(p=2, h="Faut-il attendre l'eau ?", e=[
 
 dict(p=3, h="Avec quoi ?", g=[["sol", 0]], e=[
  dict(t="geste", q=1, a="مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ", f="« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin »"),
- dict(t="pt", q=4, x="Cette terre est pure, c'est-à-dire sans saleté")],
+ dict(t="pt", q=4, x="Cette terre est pure, c'est-à-dire propre")],
  s=C6, d=[
  ("Troisième partie : les gestes. Et d'abord, avec quoi ? Avec de la terre pure.", .5),
  ("مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ.", .8),
  ("« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin. »", .7),
  ("Un terrain salin, c'est un sol où il y a du sel.", .6),
- ("Et une terre pure, c'est une terre sans saleté.", .9)]),
+ ("Et une terre pure, c'est une terre propre.", .9)]),
 dict(p=3, h="1. Les mains sur la terre", g=[["sol", 0], ["secouer", 4]], e=[
  dict(t="geste", q=2, a="يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="« Le fidèle posera les mains sur le sol »"),
  dict(t="pt", q=4, x="« si quelque chose adhère à celles-ci, il les secouera légèrement »")],

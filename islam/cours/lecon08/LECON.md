@@ -55,7 +55,7 @@ Le voyageur doit-il attendre de trouver de l'eau ? Le livre répond avec trois s
 
 **Avec quoi ?**
 
-Troisième partie : les gestes. Et d'abord, avec quoi ? Avec de la terre pure. مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ. « C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin. » Un terrain salin, c'est un sol où il y a du sel. Et une terre pure, c'est une terre sans saleté.
+Troisième partie : les gestes. Et d'abord, avec quoi ? Avec de la terre pure. مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ. « C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin. » Un terrain salin, c'est un sol où il y a du sel. Et une terre pure, c'est une terre propre.
 
 *Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
 
