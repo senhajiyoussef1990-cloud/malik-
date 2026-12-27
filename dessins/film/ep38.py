@@ -18,5 +18,5 @@ P = [
  ("tel_a", "g38_tel", 81, NB, f"A dark room at night. A man with a dark hat, a long pointed nose and a modern headset sits at a desk, holds a smartphone, taps the screen once with his thumb, then looks up with a sly smile, raises one eyebrow and blinks. His mouth stays closed."),
  ("tel_b", "g38_tel", 61, NB, f"A dark room at night. A man with a dark hat, a long pointed nose and a modern headset sits at a desk, holds a smartphone. He slowly turns his head from left to right, narrows his eyes, smiles slyly, his shoulders shake with a silent laugh. His mouth stays closed."),
 ]
-ZONES = {}
+ZONES = dict(s38_ren=(2, 70, 5, 37), tel_b=(14, 56, 3, 38))          # partie décodée quand la mesure automatique prend trop large
 json.dump([dict(nom=n, image=f"brut/{i}.png", prompt=t + s, n=k, l=704 if s is COL else 608, h=1280 if s is COL else 1088, graine=1, gris=s is NB, **({"zone": ZONES[n]} if n in ZONES else {})) for n, i, k, s, t in P], open("film/ep38.json", "w"), ensure_ascii=False, indent=1)

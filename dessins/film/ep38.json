@@ -27,7 +27,13 @@
   "l": 704,
   "h": 1280,
   "graine": 1,
-  "gris": false
+  "gris": false,
+  "zone": [
+   2,
+   70,
+   5,
+   37
+  ]
  },
  {
   "nom": "frm",
@@ -117,6 +123,12 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   14,
+   56,
+   3,
+   38
+  ]
  }
 ]
