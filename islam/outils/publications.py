@@ -19,35 +19,43 @@ L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-cl
     ["Quand et pourquoi faire l'ablution", "Quelle eau utiliser, sans gaspiller", "Les gestes, dans l'ordre", "Ce que l'on dit après"], None, "ablution, ablutions, woudou, wudu, comment faire ses ablutions, petites ablutions, apprendre à prier"),
 7: ("Le grand lavage (ghousl) : quand et comment le faire ? | Leçon 7", "Le grand lavage, étape par étape, avec des dessins. Un passage est destiné à celui qui vient de se convertir.",
     ["Quand le grand lavage est obligatoire", "Le nouveau converti", "Les sept étapes, dans l'ordre", "Les endroits à ne pas oublier"], None, "ghousl, ghusl, grandes ablutions, grand lavage, comment faire le ghusl, nouveau converti"),
+8: ("Pas d'eau pour prier ? Le tayammum, geste par geste | Leçon 8", "Pas d'eau, ou une maladie qui empêche de la toucher ? Voici comment se purifier avec la terre, et une facilité pour les chaussures.",
+    ["Quand on peut se purifier sans eau", "Les gestes, montrés un par un", "La façon la plus simple de faire les bras", "Passer les mains mouillées sur ses chaussures en cuir (khouff)"], "sourate 5, verset 6 (en français)", "tayammum, tayamoum, ablutions sèches, prier sans eau, ablution malade, khuff, essuyer les chaussures"),
+9: ("Les cinq prières : leurs noms et leurs heures | Leçon 9", "Quand commence chaque prière, et quand finit-elle ? Tout est montré avec le ciel, le soleil et une simple ombre.",
+    ["Les cinq noms, à écouter et à répéter", "L'heure de chaque prière", "Une astuce : regarder l'ombre"], "sourate 4, verset 103", "heures de prière, cinq prières, fajr, sobh, dhuhr, asr, maghrib, isha, horaires prière"),
+10: ("L'appel à la prière expliqué, phrase par phrase | Leçon 10", "Que dit l'appel à la prière ? Chaque phrase est traduite, puis tu écoutes l'appel en entier, dans la forme décrite par le livre.",
+    ["Le sens de chaque phrase", "L'appel complet, à suivre à l'écran", "Le second appel, juste avant de prier"], None, "adhan, adhane, appel à la prière, iqama, muezzin, adhan malikite, adhan traduction"),
 }
 COMMUNS = "islam, apprendre l'islam, cours d'islam, islam pour débutants, islam sunnite, école malikite, fiqh malikite, converti islam, Risala, Ibn Abi Zayd al-Qayrawani"
 def m(t): return f"{int(t) // 60}:{int(t) % 60:02}"
 fiches, sommaire = [], []
 for n, (titre, intro, points, coran, cles) in L.items():
-    ns = {}; exec((I / f"cours/lecon0{n}/lecon.py").read_text(), ns); d = json.loads((Path(sys.argv[1]) / f"f{n}/donnees.json").read_text()); assert len(ns["T"]) == len(d["scenes"])
+    ns = {}; exec((I / f"cours/lecon{n:02}/lecon.py").read_text(), ns); d = json.loads((Path(sys.argv[1]) / f"f{n}/donnees.json").read_text()); assert len(ns["T"]) == len(d["scenes"])
     ch, p = [(0, "Bienvenue")], 0
     for t, s in zip(ns["T"], d["scenes"]):
         if t["p"] != p: p = t["p"]; ch.append((s["t"], ns["PLAN"][p - 1]))
     assert all(b[0] - a[0] >= 10 for a, b in zip(ch, ch[1:]))                       # règle de YouTube pour les chapitres
-    src = {F.FORMULES[c][0] for s in json.loads((I / f"cours/lecon0{n}/segments.json").read_text()) for x in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*", s["texte"]) if (c := F.nu(x)) in F.FORMULES}
+    src = {F.FORMULES[c][0] for s in json.loads((I / f"cours/lecon{n:02}/segments.json").read_text()) for x in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*", s["texte"]) if (c := F.nu(x)) in F.FORMULES}
     cr = ["Livre : la Risâla d'Ibn Abî Zayd al-Qayrawânî, trad. Léon Bercher, revue par Mohammed Zawi (Dar Al-Kotob Al-Ilmiyah). La page est affichée à l'écran."]
-    if coran: cr.append(f"Coran : {coran}. Récitation : Saad Al-Ghamidi. Traduction : M. Hamidullah.")
+    if coran: cr.append(f"Coran : {coran}. " + ("" if n == 8 else "Récitation : Saad Al-Ghamidi. ") + "Traduction : M. Hamidullah.")
     cr.append("Salut du début et de la fin : voix humaine, extrait de youtube.com/watch?v=FsNclDLvupu, licence CC BY (extrait coupé et mis au même volume).")
     if any("Hisnul" in x for x in src): cr.append("Invocations : lecture humaine, archive.org/details/HisnulMuslimAudio_201510")
     if any("Shahadah" in x for x in src): cr.append("Shahada : lecture humaine, archive.org/details/Shahadah")
-    if n > 5: cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
+    if n == 10: cr.append("Appel à la prière : voix d'un muezzin de Casablanca, " + F.MU.split('/')[0].join(["archive.org/details/", ""]) + ". Phrases remises dans l'ordre du livre.")
+    if n in (6, 7, 8): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
+    if n in (9, 10): cr.append("Dessins : créations originales.")
     cr.append("Explications en français et autres mots arabes : voix de synthèse.")
-    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : que faire quand on n'a pas d'eau ?"
+    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : comment prier."
     desc = f"{intro}\n\nDans cette leçon :\n" + "\n".join("• " + x for x in points) + "\n\nChapitres :\n" + "\n".join(f"{m(t)} {x}" for t, x in ch) + f"\n\n{suite}\n\nIslam sunnite, école malikite. Un cours pas à pas, qui suit un vrai livre dans son ordre.\n\nSources et crédits :\n" + "\n".join("- " + x for x in cr) + "\n\n#islam #apprendrelislam #malikite"
     tags = f"{cles}, {COMMUNS}"; com = "Quel point de cette leçon veux-tu que l'on revoie ensemble ? Écris-le ici."
     assert len(titre) <= 100 and len(desc) <= 5000 and len(tags) <= 500 and not re.search("[<>]", titre + desc), (n, len(titre), len(tags))
     e = html.escape
     def bloc(nom, x, gros=""): return f'<section><div class="t"><h3>{nom}</h3><button type="button" class="c" aria-label="Copier : {nom.lower()} de la leçon {n}">Copier</button></div><pre class="{gros}">{e(x)}</pre></section>'
-    fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-0{n}.mp4 et Miniature-0{n}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
+    fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
-AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout la 6 et la 7."), ("a2", "J'ai l'accord pour les récitations de Saad Al-Ghamidi (leçons 1 à 5)."),
- ("a3", "J'ai vérifié les droits des lecteurs humains pris sur archive.org (leçons 2 à 6)."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
+AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 10."), ("a2", "J'ai l'accord pour les récitations de Saad Al-Ghamidi (leçons 1 à 5, et 9)."),
+ ("a3", "J'ai vérifié les droits des lecteurs humains pris sur archive.org (leçons 2 à 6, et l'appel à la prière de la leçon 10)."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
 REGL = [("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Une leçon à la fois, dans l'ordre. Chaque leçon commence par un rappel de la précédente.")]
 CH = "Apprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
 page = '''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Publications de la chaîne</title><style>

@@ -2,7 +2,7 @@
 @font-face{font-family:G;src:url(../video/polices/eb-garamond-latin-400-normal.woff2)}@font-face{font-family:H;font-weight:600;src:url(../video/polices/source-sans-3-latin-600-normal.woff2)}@font-face{font-family:A;src:url(../video/polices/amiri-arabic-400-normal.woff2)}
 *{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:linear-gradient(#1a3835,#0a1514);color:#f7f3e8;display:grid;grid-template-columns:1fr 440px;align-items:center;column-gap:40px;padding:0 60px 0 70px}
 .n{font:600 46px H;color:#e3c078;margin-bottom:22px}h1{font:400 116px/1.02 G;margin:0;letter-spacing:-1px}.q{font:600 40px H;color:#c5d3ce;margin-top:28px}
-.d{height:720px;display:flex;align-items:center;justify-content:center;color:#e3c078;font-family:A;direction:rtl;line-height:1.5}.d svg{height:560px;width:440px;overflow:visible}.dn,.df{display:none}
+.d{height:720px;display:flex;align-items:center;justify-content:center;color:#e3c078;font-family:A;direction:rtl;line-height:1.5}.d svg{direction:ltr;height:560px;width:440px;overflow:visible}.dn,.df{display:none}
 </style><div><div class="n"></div><h1></h1><div class="q"></div></div><div class="d"></div><script src="dessins.js"></script><script>
 window.faire=async m=>{const $=s=>document.querySelector(s);$('.n').textContent='Leçon '+m.n;$('h1').innerHTML=m.t;$('.q').textContent=m.q;$('.d').innerHTML=m.g?dessin(m.g,m.p,1):m.a;await document.fonts.ready
  if(m.a){let z=300;do{$('.d').style.fontSize=(z-=6)+'px'}while($('.d').scrollWidth>440)}let h=116;while($('h1').scrollWidth>$('h1').clientWidth)$('h1').style.fontSize=(h-=3)+'px';return h}
