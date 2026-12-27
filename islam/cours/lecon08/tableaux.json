@@ -3,7 +3,7 @@
  "titre": "Quand on n'a pas d'eau",
  "plan": [
   "Rappel",
-  "Quand ?",
+  "Quand ?",
   "Les gestes",
   "Les chaussures",
   "Pratique et révision"
@@ -61,14 +61,14 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Que veut dire le mot الغُسْل ?",
+     "x": "Que veut dire le mot الغُسْل ?",
      "y": "Le grand lavage"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Par quel côté du corps commence-t-on ?",
+     "x": "Par quel côté du corps commence-t-on ?",
      "y": "Par le côté droit"
     }
    ],
@@ -105,7 +105,7 @@
   },
   {
    "p": 2,
-   "h": "Premier cas : pas d'eau en voyage",
+   "h": "Premier cas : pas d'eau en voyage",
    "e": [
     {
      "t": "cit",
@@ -123,52 +123,52 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "La maladie empêche de toucher l'eau, en voyage ou chez soi"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Le malade n'a personne pour lui donner de l'eau"
+     "x": "« quand le fidèle ne peut toucher l'eau, en voyage ou en stationnement dans une agglomération, en raison d'une maladie »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Le voyageur a peur : des voleurs ou des bêtes sauvages l'empêchent d'aller à l'eau"
+     "x": "« quand, bien que malade, il peut toucher l'eau mais ne trouve personne pour la lui donner »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« le voyageur qui a de l'eau à sa portée, mais qui ne peut y accéder par crainte des brigands ou des bêtes fauves »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 2,
-   "h": "Faut-il attendre l'eau ?",
+   "h": "Faut-il attendre l'eau ?",
    "e": [
     {
      "t": "lig",
      "q": 1,
      "a": "آخِرِهِ",
-     "f": "Tu es sûr d'en trouver",
-     "s": "Attends la fin de l'heure"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "أَوَّلِهِ",
-     "f": "Tu n'as plus d'espoir",
-     "s": "Fais-le au début de l'heure"
+     "f": "« certain qu'il trouvera de l'eau »",
+     "s": "« il attendra jusqu'à la fin de ce temps »"
     },
     {
      "t": "lig",
      "q": 3,
+     "a": "أَوَّلِهِ",
+     "f": "« s'il désespère de trouver de l'eau »",
+     "s": "« dès le commencement du moment de la prière »"
+    },
+    {
+     "t": "lig",
+     "q": 4,
      "a": "وَسَطِهِ",
-     "f": "Tu ne sais pas",
-     "s": "Fais-le au milieu de l'heure"
+     "f": "« S'il ignore s'il trouvera de l'eau »",
+     "s": "« au milieu de la période fixée pour la prière »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Avec quoi ?",
+   "h": "Avec quoi ?",
    "g": [
     [
      "sol",
@@ -180,12 +180,12 @@
      "t": "geste",
      "q": 1,
      "a": "مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ",
-     "f": "« terre, sable, pierre ou terrain salin »"
+     "f": "« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "La terre doit être pure, c'est-à-dire sans saleté"
+     "q": 4,
+     "x": "Cette terre est pure, c'est-à-dire sans saleté"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
@@ -208,12 +208,12 @@
      "t": "geste",
      "q": 2,
      "a": "يَضْرِبُ بِيَدَيْهِ الأَرْضَ",
-     "f": "On pose ses deux mains sur le sol."
+     "f": "« Le fidèle posera les mains sur le sol »"
     },
     {
      "t": "pt",
      "q": 4,
-     "x": "S'il reste de la poussière, on secoue légèrement les mains"
+     "x": "« si quelque chose adhère à celles-ci, il les secouera légèrement »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
@@ -232,7 +232,7 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا",
-     "f": "Puis on passe ses deux mains sur tout le visage."
+     "f": "« puis il se les passera sur tout le visage en frottant légèrement »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
@@ -251,26 +251,18 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ",
-     "f": "On pose à nouveau ses deux mains sur le sol."
+     "f": "« puis il les posera à nouveau sur le sol »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "4. Le bras droit",
+   "h": "4. Le bras droit : le dessus",
    "g": [
     [
      "avDos",
      0
-    ],
-    [
-     "avDed",
-     4
-    ],
-    [
-     "pouce",
-     5
     ]
    ],
    "e": [
@@ -278,22 +270,39 @@
      "t": "geste",
      "q": 1,
      "a": "فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ",
-     "f": "On passe la main gauche sur le bras droit."
+     "f": "La main gauche passe sur le bras droit."
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Le dessus : du bout des doigts jusqu'au coude"
+     "x": "« il passera ses doigts sur le dos de la main et sur l'avant-bras … et il devra prolonger ce geste jusqu'au coude »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "4. Le bras droit : l'intérieur",
+   "g": [
+    [
+     "avDed",
+     0
+    ],
+    [
+     "pouce",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Puis il saisira avec la main la face interne de l'avant-bras à partir du pli du coude et glissera ainsi jusqu'au poignet »"
     },
     {
      "t": "pt",
-     "q": 4,
-     "x": "L'intérieur : du pli du coude jusqu'au poignet"
-    },
-    {
-     "t": "pt",
-     "q": 5,
-     "x": "Puis le dessus du pouce"
+     "q": 2,
+     "x": "« Puis il se passera la face interne du pouce gauche sur la face externe du pouce droit. »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29-30. Trad. L. Bercher, revue par M. Zawi"
@@ -308,7 +317,7 @@
     ],
     [
      "paumes",
-     3
+     4
     ]
    ],
    "e": [
@@ -316,47 +325,47 @@
      "t": "geste",
      "q": 1,
      "a": "ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا",
-     "f": "On fait la même chose avec le bras gauche."
+     "f": "« Il fera les mêmes opérations pour la main gauche avec la main droite. »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "À la fin, on frotte les deux paumes l'une contre l'autre"
+     "q": 4,
+     "x": "« Ayant atteint le poignet, il se frottera le creux de la main droite avec le creux de la main gauche jusqu'aux extrémités des doigts. »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "C'est trop difficile ?",
+   "h": "C'est trop difficile ?",
    "e": [
     {
      "t": "cit",
      "q": 1,
      "a": "كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ<br>وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ",
-     "f": "« … pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »"
+     "f": "« … comme cela lui est le plus commode, pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Pour combien de prières ?",
+   "h": "Pour combien de prières ?",
    "e": [
     {
      "t": "pt",
      "q": 1,
-     "x": "On le refait pour chaque prière"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Exception : le malade qui ne peut pas toucher l'eau, car elle ferait du mal à son corps"
+     "x": "« Aucune des personnes ci-dessus énumérées ne peut faire deux prières avec un seul … »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Le livre cite aussi un autre avis"
+     "x": "« sauf le malade qui ne peut toucher l'eau en raison d'un mal corporel persistant »"
+    },
+    {
+     "t": "pt",
+     "q": 5,
+     "x": "Un autre avis : ce malade aussi le refait « pour chaque prière »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
@@ -368,39 +377,39 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Pas d'eau pour le grand lavage ? On fait les mêmes gestes, et on prie"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Quand on trouve de l'eau, on se lave"
+     "x": "Quand ils « ne trouvent pas d'eau pour la purification par lavage », ils font ces gestes « et pourront prier »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "On ne refait pas les prières déjà faites"
+     "x": "« Mais, s'ils trouvent ensuite de l'eau, ils se purifieront par lavage et ne recommenceront pas les prières déjà faites. »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Et si l'eau arrive juste après la prière ?",
+   "h": "Qui doit recommencer sa prière ?",
    "e": [
     {
      "t": "pt",
      "q": 1,
-     "x": "Le malade n'avait personne pour lui donner de l'eau"
+     "x": "« le malade qui n'aura trouvé personne pour lui donner de l'eau »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Quelqu'un avait peur des bêtes sauvages, ou d'un autre danger de ce genre"
+     "x": "« celui qui a été retenu par la crainte des bêtes fauves et autres »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Le voyageur espérait arriver à l'eau, mais craignait d'y arriver trop tard"
+     "x": "« le voyageur qui craignait de ne pas arriver à l'eau en temps voulu, tout en espérant y arriver à temps »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« Seuls ceux-là sont tenus de recommencer la prière. »"
     }
    ],
    "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
@@ -420,27 +429,22 @@
      "q": 1
     }
    ],
-   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 7"
+   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 7. Définition donnée par la chaîne"
   },
   {
    "p": 4,
-   "h": "À deux conditions",
+   "h": "À quelle condition ?",
    "e": [
     {
      "t": "cit",
      "q": 1,
      "a": "فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا",
-     "f": "Chez soi comme en voyage, tant qu'on ne les a pas enlevées."
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "On les a mises après s'être lavé les pieds, dans une ablution complète"
+     "f": "« Le fidèle peut passer la main sur ses chaussures pour les humecter » … « à la condition qu'il ne se soit pas [préalablement] déchaussé »"
     },
     {
      "t": "pt",
      "q": 4,
-     "x": "On ne les a pas enlevées depuis"
+     "x": "« quand il se sera chaussé après s'être lavé les pieds au cours d'ablutions rendant la prière valable »"
     }
    ],
    "s": "رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi"
@@ -462,39 +466,29 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Pied droit : la main droite dessus, la main gauche dessous"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "On va du bout des orteils jusqu'aux chevilles"
+     "x": "« … sa main droite sur la partie supérieure de la chaussure, à partir de l'extrémité des orteils. Il placera sa main gauche par-dessous et fera ainsi glisser les mains jusqu'aux chevilles »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Pied gauche : la main gauche dessus, la main droite dessous"
+     "x": "« Il fera de même pour la chaussure du pied gauche en mettant sa main gauche par-dessus et sa main droite par-dessous. »"
     }
    ],
    "s": "رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "Une semelle propre",
+   "h": "Une chaussure propre",
    "e": [
     {
      "t": "pt",
      "q": 0,
-     "x": "Boue ou saleté sous la chaussure : on l'enlève d'abord, en frottant ou en lavant"
+     "x": "« … il ne passera pas la main sur la terre qui pourrait se trouver sous sa chaussure, ou sur le crottin d'une bête de somme. Il devra au préalable enlever cela en frottant ou en le lavant. »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Pour le dessous, le livre cite aussi un autre avis : partir des chevilles vers les orteils"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Le livre parle ici de cette chaussure précise"
+     "x": "Un autre avis pour le dessous : « en commençant aux chevilles pour aboutir aux extrémités des orteils »"
     }
    ],
    "s": "رِسَالَة, chapitre 7, p. 30-31. Trad. L. Bercher, revue par M. Zawi"
@@ -552,7 +546,7 @@
      ]
     }
    ],
-   "s": "رِسَالَة, chapitre 6, p. 29-30. Visage et mains : dessins de la chaîne"
+   "s": "رِسَالَة, chapitre 6, p. 29-30. Visage et mains : dessins de la chaîne"
   },
   {
    "p": 5,
@@ -562,25 +556,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Que veut dire le mot التَّيَمُّم ?",
+     "x": "Que veut dire le mot التَّيَمُّم ?",
      "y": "Se purifier avec la terre, sans eau"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Combien de fois pose-t-on les mains sur la terre ?",
+     "x": "Combien de fois pose-t-on les mains sur la terre ?",
      "y": "Deux fois"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Quelles parties du corps essuie-t-on ?",
+     "x": "Quelles parties du corps essuie-t-on ?",
      "y": "Le visage, puis les bras jusqu'aux coudes"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 6, p. 29-30"
+   "s": "Réponses : رِسَالَة, chapitre 6, p. 29-30"
   },
   {
    "p": 5,
@@ -600,7 +594,7 @@
      "t": "suite",
      "q": 3,
      "n": "Leçon 9",
-     "x": "Chapitre 8 : les cinq prières et leurs heures"
+     "x": "Chapitre 8 : les cinq prières et leurs heures"
     }
    ],
    "s": "رِسَالَة, chapitres 6 et 8, p. 29-31. Trad. L. Bercher, revue par M. Zawi"

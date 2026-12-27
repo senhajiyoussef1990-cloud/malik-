@@ -3,7 +3,7 @@
  "titre": "L'appel à la prière",
  "plan": [
   "Rappel",
-  "À quoi ça sert ?",
+  "À quoi ça sert ?",
   "Les phrases",
   "Écouter l'appel",
   "Le second appel"
@@ -30,6 +30,7 @@
   "حَيَّ عَلَى الصَّلَاةِ": "hayya ‘ala s-salâh",
   "حَيَّ عَلَى الفَلَاحِ": "hayya ‘ala l-falâh",
   "رِسَالَة": "Risâla",
+  "فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ": "fi s-soudousi l-akhîri mina l-layl",
   "قَدْ قَامَتِ الصَّلَاةُ": "qad qâmati s-salâh",
   "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
   "مُحَمَّد": "Mouhammad",
@@ -68,14 +69,14 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Comment s'appelle la prière de l'aube ?",
+     "x": "Comment s'appelle la prière de l'aube ?",
      "y": "الصُّبْح"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Et celle du coucher du soleil ?",
+     "x": "Et celle du coucher du soleil ?",
      "y": "المَغْرِب"
     }
    ],
@@ -106,39 +107,40 @@
   },
   {
    "p": 2,
-   "h": "Qui le fait ?",
+   "h": "Qui le fait ?",
    "e": [
     {
      "t": "cit",
      "q": 1,
      "a": "وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ",
-     "f": "Il est obligatoire dans les mosquées."
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "L'homme qui prie seul : c'est bien s'il le fait"
+     "f": "Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »"
     },
     {
      "t": "pt",
      "q": 4,
-     "x": "Le second appel, juste avant la prière : nous le verrons à la fin"
+     "x": "« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant"
     }
    ],
    "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 2,
-   "h": "À quel moment ?",
+   "h": "À quel moment ?",
    "e": [
     {
      "t": "cit",
      "q": 1,
      "a": "وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ",
-     "f": "On n'appelle pas à une prière avant son heure, sauf pour celle de l'aube."
+     "f": "On ne le fait pas « avant le temps de cette prière », sauf pour la prière de l'aube."
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ",
+     "f": "dans le dernier sixième de la nuit"
     }
    ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 9, p. 32. Texte arabe : « dernier sixième ». La traduction Bercher écrit : « dernier tiers de la nuit »"
   },
   {
    "p": 3,
@@ -148,7 +150,7 @@
      "t": "mot",
      "q": 1,
      "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
-     "f": "« Dieu est le plus Grand ! » (deux fois)"
+     "f": "« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"
     },
     {
      "t": "rep",
@@ -165,13 +167,13 @@
      "t": "cit",
      "q": 1,
      "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
-     "f": "« Je témoigne qu'il n'y a d'autre Divinité que Dieu ! »"
+     "f": "« Je témoigne qu'il n'y a d'autre Divinité que Dieu ! »"
     },
     {
      "t": "cit",
      "q": 3,
      "a": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
-     "f": "« Je témoigne que Muhammad est le Messager de Dieu ! »"
+     "f": "« Je témoigne que Muhammad est le Messager de Dieu ! »"
     }
    ],
    "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
@@ -184,7 +186,7 @@
      "t": "cit",
      "q": 1,
      "a": "ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ",
-     "f": "Puis tu les répètes, d'une voix plus haute que la première fois."
+     "f": "« Puis on répète [ce double témoignage] en haussant la voix »"
     },
     {
      "t": "pt",
@@ -202,13 +204,13 @@
      "t": "cit",
      "q": 1,
      "a": "حَيَّ عَلَى الصَّلَاةِ",
-     "f": "« Venez à la prière ! »"
+     "f": "« Venez à la prière ! »"
     },
     {
      "t": "cit",
      "q": 3,
      "a": "حَيَّ عَلَى الفَلَاحِ",
-     "f": "« Venez au succès ! »"
+     "f": "« Venez au succès ! »"
     }
    ],
    "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
@@ -234,7 +236,7 @@
      "t": "cit",
      "q": 1,
      "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
-     "f": "« Dieu est le plus Grand ! » (deux fois)"
+     "f": "« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"
     },
     {
      "t": "cit",
@@ -317,22 +319,22 @@
   },
   {
    "p": 5,
-   "h": "Pour qui ?",
+   "h": "Pour qui ?",
    "e": [
     {
      "t": "pt",
      "q": 0,
-     "x": "L'homme, même seul : « c'est pour lui une obligation »"
+     "x": "L'homme, même seul : « c'est pour lui une obligation »"
     },
     {
      "t": "pt",
      "q": 1,
-     "x": "La femme : si elle le fait, « cela est louable », c'est-à-dire que c'est bien"
+     "x": "La femme : si elle le fait, « cela est louable »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Sinon, on ne lui reproche rien"
+     "x": "« sinon, elle n'encourt aucune responsabilité »"
     }
    ],
    "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
@@ -373,7 +375,7 @@
       [
        "قَدْ قَامَتِ الصَّلَاةُ",
        "s6",
-       "1 fois : la phrase nouvelle"
+       "1 fois : la phrase nouvelle"
       ],
       [
        "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
@@ -415,25 +417,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Que veut dire le mot الأَذَان ?",
+     "x": "Que veut dire le mot الأَذَان ?",
      "y": "L'appel à la prière"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Combien de fois prononce-t-on la toute dernière phrase ?",
+     "x": "Combien de fois prononce-t-on la toute dernière phrase ?",
      "y": "Une seule fois"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Quelle prière a une phrase en plus dans son appel ?",
+     "x": "Quelle prière a une phrase en plus dans son appel ?",
      "y": "Celle de l'aube"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 9, p. 32"
+   "s": "Réponses : رِسَالَة, chapitre 9, p. 32"
   },
   {
    "p": 5,
@@ -453,7 +455,7 @@
      "t": "suite",
      "q": 3,
      "n": "Leçon 11",
-     "x": "Chapitre 10 : comment prier"
+     "x": "Chapitre 10 : comment prier"
     }
    ],
    "s": "رِسَالَة, chapitres 9 et 10, p. 32-33. Trad. L. Bercher, revue par M. Zawi"

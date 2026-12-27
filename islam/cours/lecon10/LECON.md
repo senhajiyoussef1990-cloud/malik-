@@ -28,15 +28,15 @@ Deuxième partie. Le mot de cette leçon est الأَذَان. C'est l'appel à 
 
 **Qui le fait ?**
 
-Qui doit faire cet appel ? وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ. Il est obligatoire dans les mosquées, et dans les groupes qui se réunissent régulièrement pour prier. Un homme prie seul, chez lui ? Il n'est pas obligé. Mais s'il le fait, c'est bien. Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.
+Qui doit faire cet appel ? Je te lis les mots du livre, puis je te les explique. وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ. Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. » Les réunions régulières, ce sont les groupes qui se retrouvent souvent pour prier. « L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant. Louablement, c'est-à-dire que c'est bien. Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **À quel moment ?**
 
-Peut-on appeler en avance ? وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ. Non : on attend l'heure de la prière. Il y a une seule exception : la prière de l'aube. Pour elle, on peut appeler un peu avant, à la fin de la nuit.
+Peut-on appeler en avance ? وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ. Non : on ne le fait pas « avant le temps de cette prière. » Il y a une seule exception : la prière de l'aube. Pour elle, le livre permet d'appeler plus tôt. فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ. C'est le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.
 
-*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 9, p. 32. Texte arabe : « dernier sixième ». La traduction Bercher écrit : « dernier tiers de la nuit »*
 
 
 ### 3. Les phrases
@@ -55,7 +55,7 @@ Ensuite viennent deux phrases que tu connais déjà. C'est l'attestation de foi,
 
 **3. On les répète, plus fort**
 
-Voici une chose importante dans le livre. ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ. On reprend ces deux témoignages, en haussant la voix. On dit encore chacun deux fois. Chaque témoignage est donc dit quatre fois en tout.
+Voici une chose importante dans le livre. ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ. « Puis on répète ce double témoignage en haussant la voix. » On dit encore chaque phrase deux fois, plus fort que la première fois. Chaque témoignage est donc dit quatre fois en tout.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -67,13 +67,13 @@ Maintenant, on invite les gens. حَيَّ عَلَى الصَّلَاةِ. « V
 
 **Seulement pour la prière de l'aube**
 
-À l'aube, beaucoup de gens dorment encore. On ajoute donc ici une phrase, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. « La prière vaut mieux que le sommeil. » On ne la dit pas pour les autres prières.
+Pour la prière de l'aube, on ajoute ici ces mots, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. « La prière vaut mieux que le sommeil. » Le livre précise : « il ne faut pas le dire pour une autre prière. »
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **5. La fin**
 
-L'appel se termine comme il a commencé. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Puis une dernière phrase, dite une seule fois. لَا إِلَٰهَ إِلَّا اللَّهُ. « Il n'y a d'autre divinité que Dieu. »
+L'appel se termine comme il a commencé. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Puis vient la dernière phrase. لَا إِلَٰهَ إِلَّا اللَّهُ. « Il n'y a d'autre divinité que Dieu. » Le livre ajoute : « Cette dernière proposition n'est dite qu'une fois seulement. » Une proposition, ici, c'est une phrase.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -97,13 +97,13 @@ Cinquième partie. Quand on est prêt à prier, on fait le second appel. Il s'ap
 
 **Pour qui ?**
 
-L'homme doit le faire, même quand il prie seul. « C'est pour lui une obligation. » Pour la femme, si elle le fait, « cela est louable. » C'est-à-dire que c'est bien. Et si elle ne le fait pas, on ne lui reproche rien.
+L'homme doit le faire, même quand il prie seul. « C'est pour lui une obligation. » Pour la femme, si elle le fait, « cela est louable. » C'est-à-dire que c'est bien. « Sinon, elle n'encourt aucune responsabilité. » C'est-à-dire qu'on ne lui reproche rien.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **Chaque phrase une seule fois**
 
-Ce second appel est plus court. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ. أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. حَيَّ عَلَى الصَّلَاةِ. حَيَّ عَلَى الفَلَاحِ. قَدْ قَامَتِ الصَّلَاةُ. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. لَا إِلَٰهَ إِلَّا اللَّهُ.
+Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ. أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. حَيَّ عَلَى الصَّلَاةِ. حَيَّ عَلَى الفَلَاحِ. قَدْ قَامَتِ الصَّلَاةُ. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. لَا إِلَٰهَ إِلَّا اللَّهُ.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -133,6 +133,7 @@ Pour la prochaine fois, voici ton travail. Réécoute l'appel en entier, en suiv
 **Risâla, chapitre 9**
 > وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ
 > وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ
+> فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ
 > ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ
 > اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
 > أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ حَيَّ عَلَى الصَّلَاةِ حَيَّ عَلَى الصَّلَاةِ حَيَّ عَلَى الفَلَاحِ حَيَّ عَلَى الفَلَاحِ
@@ -144,6 +145,6 @@ Pour la prochaine fois, voici ton travail. Réécoute l'appel en entier, en suiv
 
 - **À vérifier en priorité** : la forme de l'appel. Elle est celle du livre : deux « اللَّهُ أَكْبَرُ » au début, chaque témoignage deux fois, puis repris deux fois plus fort (تَرْجِيع). Beaucoup de mosquées disent quatre « اللَّهُ أَكْبَرُ » au début ; la leçon ne le dit pas. Faut-il prévenir l'élève ?
 - L'appel complet : ce sont les phrases d'un vrai muezzin de Casablanca, remises dans l'ordre du livre au montage. Son appel d'origine a une autre forme. Est-ce acceptable ? Les droits de cet enregistrement ne sont pas connus (archive.org, sans licence) : à régler avant publication.
-- L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction dit « le dernier tiers ». La leçon dit « à la fin de la nuit ».
-- « Il n'est pas obligé » (l'homme seul) : le livre dit « c'est bien » s'il fait l'appel. Convient-il ?
+- L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
+- **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite.
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

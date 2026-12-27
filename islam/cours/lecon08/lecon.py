@@ -33,145 +33,157 @@ dict(p=2, h="Une facilité donnée par Dieu", e=[
 dict(p=2, h="Premier cas : pas d'eau en voyage", e=[
  dict(t="cit", q=1, a="التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ<br>إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ", f="Il est obligatoire « quand on n'a pas d'eau en voyage et qu'on désespère d'en trouver au moment fixé pour la prière. »")],
  s=C6, d=[
- ("Quand peut-on le faire ? Voici le premier cas du livre.", .5),
+ ("Quand peut-on le faire ? Je te lis les mots du livre, puis je te les explique. Voici le premier cas.", .5),
  ("التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ.", .8),
- ("En mots simples : tu es en voyage, tu n'as pas d'eau, et tu penses ne pas en trouver avant la fin de l'heure de la prière.", .9)]),
+ ("Il est obligatoire « quand on n'a pas d'eau en voyage et qu'on désespère d'en trouver au moment fixé pour la prière. »", .7),
+ ("Désespérer d'en trouver, c'est penser que l'on n'en trouvera pas à temps.", .9)]),
 dict(p=2, h="Trois autres cas", e=[
- dict(t="pt", q=1, x="La maladie empêche de toucher l'eau, en voyage ou chez soi"),
- dict(t="pt", q=2, x="Le malade n'a personne pour lui donner de l'eau"),
- dict(t="pt", q=3, x="Le voyageur a peur : des voleurs ou des bêtes sauvages l'empêchent d'aller à l'eau")],
+ dict(t="pt", q=1, x="« quand le fidèle ne peut toucher l'eau, en voyage ou en stationnement dans une agglomération, en raison d'une maladie »"),
+ dict(t="pt", q=3, x="« quand, bien que malade, il peut toucher l'eau mais ne trouve personne pour la lui donner »"),
+ dict(t="pt", q=4, x="« le voyageur qui a de l'eau à sa portée, mais qui ne peut y accéder par crainte des brigands ou des bêtes fauves »")],
  s=C6, d=[
  ("Parfois, il y a de l'eau, mais on ne peut pas l'utiliser. Le livre donne trois cas.", .5),
- ("Un malade ne peut pas toucher l'eau, à cause de sa maladie. Cela vaut en voyage, et aussi chez soi.", .7),
- ("Un malade peut toucher l'eau, mais il n'y a personne pour la lui donner.", .7),
- ("Un voyageur voit de l'eau tout près. Mais il ne peut pas y aller, car il a peur des voleurs ou des bêtes sauvages.", .9)]),
+ ("« Quand le fidèle ne peut toucher l'eau, en voyage ou en stationnement dans une agglomération, en raison d'une maladie. »", .7),
+ ("Le fidèle, c'est le croyant. Une agglomération, c'est une ville ou un village. Cela vaut donc aussi chez soi.", .7),
+ ("Deuxième cas : « quand, bien que malade, il peut toucher l'eau mais ne trouve personne pour la lui donner. »", .7),
+ ("Troisième cas : « le voyageur qui a de l'eau à sa portée, mais qui ne peut y accéder par crainte des brigands ou des bêtes fauves. »", .7),
+ ("Les brigands, ce sont des voleurs. Les bêtes fauves, ce sont des animaux sauvages, comme le lion.", .9)]),
 dict(p=2, h="Faut-il attendre l'eau ?", e=[
- dict(t="lig", q=1, a="آخِرِهِ", f="Tu es sûr d'en trouver", s="Attends la fin de l'heure"),
- dict(t="lig", q=2, a="أَوَّلِهِ", f="Tu n'as plus d'espoir", s="Fais-le au début de l'heure"),
- dict(t="lig", q=3, a="وَسَطِهِ", f="Tu ne sais pas", s="Fais-le au milieu de l'heure")],
+ dict(t="lig", q=1, a="آخِرِهِ", f="« certain qu'il trouvera de l'eau »", s="« il attendra jusqu'à la fin de ce temps »"),
+ dict(t="lig", q=3, a="أَوَّلِهِ", f="« s'il désespère de trouver de l'eau »", s="« dès le commencement du moment de la prière »"),
+ dict(t="lig", q=4, a="وَسَطِهِ", f="« S'il ignore s'il trouvera de l'eau »", s="« au milieu de la période fixée pour la prière »")],
  s=C6, d=[
  ("Le voyageur doit-il attendre de trouver de l'eau ? Le livre répond avec trois situations.", .5),
- ("Tu es sûr de trouver de l'eau à temps ? Alors attends, jusqu'à la fin de l'heure de la prière.", .7),
- ("Tu n'as plus d'espoir d'en trouver ? Alors n'attends pas : fais-le dès le début.", .7),
- ("Tu ne sais pas ? Alors fais-le au milieu.", .9)]),
+ ("« Si le voyageur est certain qu'il trouvera de l'eau au moment fixé pour la prière, il attendra jusqu'à la fin de ce temps. »", .7),
+ ("Il est sûr d'en trouver : alors, il attend.", .7),
+ ("« S'il désespère de trouver de l'eau », il n'attend pas. Il se purifie avec la terre « dès le commencement du moment de la prière. »", .7),
+ ("« S'il ignore s'il trouvera de l'eau », c'est-à-dire s'il ne sait pas, il le fait « au milieu de la période fixée pour la prière. »", .9)]),
 
 dict(p=3, h="Avec quoi ?", g=[["sol", 0]], e=[
- dict(t="geste", q=1, a="مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ", f="« terre, sable, pierre ou terrain salin »"),
- dict(t="pt", q=3, x="La terre doit être pure, c'est-à-dire sans saleté")],
+ dict(t="geste", q=1, a="مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ", f="« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin »"),
+ dict(t="pt", q=4, x="Cette terre est pure, c'est-à-dire sans saleté")],
  s=C6, d=[
- ("Troisième partie : les gestes. Et d'abord, avec quoi ? Avec ce qui se trouve à la surface du sol.", .5),
+ ("Troisième partie : les gestes. Et d'abord, avec quoi ? Avec de la terre pure.", .5),
  ("مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ.", .8),
- ("« Terre, sable, pierre ou terrain salin. » Un terrain salin, c'est un sol où il y a du sel.", .6),
- ("Et il faut une terre pure, c'est-à-dire sans saleté.", .9)]),
+ ("« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin. »", .7),
+ ("Un terrain salin, c'est un sol où il y a du sel.", .6),
+ ("Et une terre pure, c'est une terre sans saleté.", .9)]),
 dict(p=3, h="1. Les mains sur la terre", g=[["sol", 0], ["secouer", 4]], e=[
- dict(t="geste", q=2, a="يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="On pose ses deux mains sur le sol."),
- dict(t="pt", q=4, x="S'il reste de la poussière, on secoue légèrement les mains")],
+ dict(t="geste", q=2, a="يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="« Le fidèle posera les mains sur le sol »"),
+ dict(t="pt", q=4, x="« si quelque chose adhère à celles-ci, il les secouera légèrement »")],
  s=C6, d=[
- ("Avant tout, il y a l'intention, dans le cœur. Tu l'as appris : aucun acte ne vaut sans elle.", .6),
+ ("Avant tout, il y a l'intention, dans le cœur. Tu l'as appris dans la leçon cinq : aucun acte ne vaut sans elle.", .6),
  ("Premier geste.", .4),
  ("يَضْرِبُ بِيَدَيْهِ الأَرْضَ.", .8),
- ("On pose ses deux mains sur le sol.", .8),
- ("Si de la poussière reste collée, on secoue légèrement les mains.", 1.4)]),
+ ("« Le fidèle posera les mains sur le sol. »", .8),
+ ("« Si quelque chose adhère à celles-ci, il les secouera légèrement. » Adhérer, c'est rester collé. C'est pour faire tomber la poussière.", 1.2)]),
 dict(p=3, h="2. Le visage", g=[["visageS", 0]], e=[
- dict(t="geste", q=1, a="ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا", f="Puis on passe ses deux mains sur tout le visage.")],
+ dict(t="geste", q=1, a="ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا", f="« puis il se les passera sur tout le visage en frottant légèrement »")],
  s=C6, d=[
  ("Deuxième geste : le visage.", .5),
  ("ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا.", .8),
- ("On passe ses deux mains sur tout le visage, en frottant légèrement.", 1.2)]),
+ ("« Puis il se les passera sur tout le visage en frottant légèrement. »", 1.2)]),
 dict(p=3, h="3. Les mains sur la terre, encore", g=[["sol", 0]], e=[
- dict(t="geste", q=1, a="ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="On pose à nouveau ses deux mains sur le sol.")],
+ dict(t="geste", q=1, a="ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="« puis il les posera à nouveau sur le sol »")],
  s=C6, d=[
  ("Troisième geste. On recommence le premier.", .5),
  ("ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ.", .8),
- ("On pose à nouveau ses deux mains sur le sol. Cette fois, c'est pour les bras.", 1.0)]),
-dict(p=3, h="4. Le bras droit", g=[["avDos", 0], ["avDed", 4], ["pouce", 5]], e=[
- dict(t="geste", q=1, a="فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ", f="On passe la main gauche sur le bras droit."),
- dict(t="pt", q=3, x="Le dessus : du bout des doigts jusqu'au coude"),
- dict(t="pt", q=4, x="L'intérieur : du pli du coude jusqu'au poignet"),
- dict(t="pt", q=5, x="Puis le dessus du pouce")],
- s="رِسَالَة, chapitre 6, p. 29-30. " + B, d=[
+ ("« Puis il les posera à nouveau sur le sol. » Cette fois, c'est pour les bras.", 1.0)]),
+dict(p=3, h="4. Le bras droit : le dessus", g=[["avDos", 0]], e=[
+ dict(t="geste", q=1, a="فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ", f="La main gauche passe sur le bras droit."),
+ dict(t="pt", q=3, x="« il passera ses doigts sur le dos de la main et sur l'avant-bras … et il devra prolonger ce geste jusqu'au coude »")],
+ s=C6, d=[
  ("Quatrième geste : le bras droit. Regarde bien le dessin.", .5),
  ("فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ.", .8),
- ("On passe la main gauche sur le bras droit.", .6),
- ("On commence par le dessus. La main part du bout des doigts, et elle monte jusqu'au coude.", 1.4),
- ("Ensuite, on fait l'intérieur du bras. La main part du pli du coude, et elle revient jusqu'au poignet.", 1.4),
- ("Pour finir, on passe le pouce gauche sur le dessus du pouce droit.", 1.4)]),
-dict(p=3, h="5. Le bras gauche, puis les paumes", g=[["avG", 0], ["paumes", 3]], e=[
- dict(t="geste", q=1, a="ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا", f="On fait la même chose avec le bras gauche."),
- dict(t="pt", q=3, x="À la fin, on frotte les deux paumes l'une contre l'autre")],
+ ("La main gauche passe sur le bras droit. On commence au bout des doigts.", .6),
+ ("« Il passera ses doigts sur le dos de la main et sur l'avant-bras en les repliant sur celui-ci et il devra prolonger ce geste jusqu'au coude. »", .7),
+ ("L'avant-bras, c'est la partie du bras entre la main et le coude.", 1.0)]),
+dict(p=3, h="4. Le bras droit : l'intérieur", g=[["avDed", 0], ["pouce", 2]], e=[
+ dict(t="pt", q=0, x="« Puis il saisira avec la main la face interne de l'avant-bras à partir du pli du coude et glissera ainsi jusqu'au poignet »"),
+ dict(t="pt", q=2, x="« Puis il se passera la face interne du pouce gauche sur la face externe du pouce droit. »")],
+ s="رِسَالَة, chapitre 6, p. 29-30. " + B, d=[
+ ("« Puis il saisira avec la main la face interne de l'avant-bras à partir du pli du coude et glissera ainsi jusqu'au poignet. »", .7),
+ ("La face interne, c'est l'intérieur du bras. Cette fois, la main revient vers le poignet.", .9),
+ ("« Puis il se passera la face interne du pouce gauche sur la face externe du pouce droit. » La face externe, c'est le dessus.", 1.2)]),
+dict(p=3, h="5. Le bras gauche, puis les paumes", g=[["avG", 0], ["paumes", 4]], e=[
+ dict(t="geste", q=1, a="ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا", f="« Il fera les mêmes opérations pour la main gauche avec la main droite. »"),
+ dict(t="pt", q=4, x="« Ayant atteint le poignet, il se frottera le creux de la main droite avec le creux de la main gauche jusqu'aux extrémités des doigts. »")],
  s="رِسَالَة, chapitre 6, p. 30. " + B, d=[
  ("Cinquième geste : le bras gauche.", .5),
  ("ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا.", .8),
- ("On fait la même chose, avec la main droite : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet.", 1.4),
- ("Arrivé au poignet, on frotte les deux paumes l'une contre l'autre, jusqu'au bout des doigts. La paume, c'est l'intérieur de la main.", 1.4)]),
+ ("« Il fera les mêmes opérations pour la main gauche avec la main droite. »", .7),
+ ("On refait donc la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet.", 1.2),
+ ("« Ayant atteint le poignet, il se frottera le creux de la main droite avec le creux de la main gauche jusqu'aux extrémités des doigts. »", .7),
+ ("Le creux de la main, c'est la paume. Les extrémités des doigts, c'est le bout des doigts.", 1.0)]),
 dict(p=3, h="C'est trop difficile ?", e=[
- dict(t="cit", q=1, a="كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ<br>وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ", f="« … pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »")],
+ dict(t="cit", q=1, a="كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ<br>وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ", f="« … comme cela lui est le plus commode, pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »")],
  s="رِسَالَة, chapitre 6, p. 30. " + B, d=[
- ("Tu trouves cela difficile à retenir ? Rassure-toi. Le livre permet de passer sur ses bras comme on veut, de la façon la plus facile.", .5),
+ ("Tu trouves cela difficile à retenir ? Rassure-toi. Le livre permet aussi de passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme on veut.", .5),
  ("كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ.", .8),
- ("Il y a une seule condition : n'oublier aucun endroit, des doigts jusqu'aux coudes. Alors, « cela serait valable et suffisant. »", .9)]),
+ ("« Comme cela lui est le plus commode, pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »", .7),
+ ("Le plus commode, c'est le plus facile. Il y a donc une seule condition : ne rien oublier, des doigts jusqu'aux coudes.", .9)]),
 dict(p=3, h="Pour combien de prières ?", e=[
- dict(t="pt", q=1, x="On le refait pour chaque prière"),
- dict(t="pt", q=2, x="Exception : le malade qui ne peut pas toucher l'eau, car elle ferait du mal à son corps"),
- dict(t="pt", q=3, x="Le livre cite aussi un autre avis")],
+ dict(t="pt", q=1, x="« Aucune des personnes ci-dessus énumérées ne peut faire deux prières avec un seul … »"),
+ dict(t="pt", q=3, x="« sauf le malade qui ne peut toucher l'eau en raison d'un mal corporel persistant »"),
+ dict(t="pt", q=5, x="Un autre avis : ce malade aussi le refait « pour chaque prière »")],
  s=C6, d=[
- ("Une question importante : peut-on faire plusieurs prières avec ?", .5),
- ("Non. On le refait pour chaque prière.", .7),
- ("Il y a une exception : le malade qui ne peut pas toucher l'eau, car elle ferait du mal à son corps. Lui peut faire deux prières.", .7),
- ("Le livre cite aussi un autre avis : même ce malade le refait pour chaque prière.", .9)]),
+ ("Une question importante : peut-on faire deux prières de suite, sans refaire les gestes ?", .5),
+ ("« Aucune des personnes ci-dessus énumérées ne peut faire deux prières avec un seul التَّيَمُّم. »", .7),
+ ("Énumérées, c'est-à-dire celles que l'on a citées. On refait donc les gestes pour chaque prière.", .7),
+ ("Il y a une exception : « sauf le malade qui ne peut toucher l'eau en raison d'un mal corporel persistant. »", .7),
+ ("C'est un mal dans son corps, qui dure encore à la prière suivante.", .7),
+ ("Le livre cite aussi un autre avis : même ce malade le refait « pour chaque prière. »", .9)]),
 dict(p=3, h="Il remplace aussi le grand lavage", e=[
- dict(t="pt", q=1, x="Pas d'eau pour le grand lavage ? On fait les mêmes gestes, et on prie"),
- dict(t="pt", q=2, x="Quand on trouve de l'eau, on se lave"),
- dict(t="pt", q=3, x="On ne refait pas les prières déjà faites")],
+ dict(t="pt", q=1, x="Quand ils « ne trouvent pas d'eau pour la purification par lavage », ils font ces gestes « et pourront prier »"),
+ dict(t="pt", q=3, x="« Mais, s'ils trouvent ensuite de l'eau, ils se purifieront par lavage et ne recommenceront pas les prières déjà faites. »")],
  s="رِسَالَة, chapitre 6, p. 30. " + B, d=[
- ("Et si l'on doit faire le grand lavage de la leçon sept, mais que l'on n'a pas d'eau ?", .5),
- ("On fait exactement les mêmes gestes, et on peut prier.", .7),
- ("Ensuite, dès que l'on trouve de l'eau, on fait le grand lavage.", .6),
- ("Mais on ne refait pas les prières que l'on a déjà faites.", .9)]),
-dict(p=3, h="Et si l'eau arrive juste après la prière ?", e=[
- dict(t="pt", q=1, x="Le malade n'avait personne pour lui donner de l'eau"),
- dict(t="pt", q=2, x="Quelqu'un avait peur des bêtes sauvages, ou d'un autre danger de ce genre"),
- dict(t="pt", q=3, x="Le voyageur espérait arriver à l'eau, mais craignait d'y arriver trop tard")],
+ ("Et ceux qui doivent faire le grand lavage de la leçon sept, après l'intimité ou après les règles ?", .5),
+ ("Quand ils « ne trouvent pas d'eau pour la purification par lavage », ils font les mêmes gestes, « et pourront prier. »", .7),
+ ("Et si l'eau arrive plus tard ? Le livre répond.", .5),
+ ("« Mais, s'ils trouvent ensuite de l'eau, ils se purifieront par lavage et ne recommenceront pas les prières déjà faites. »", .9)]),
+dict(p=3, h="Qui doit recommencer sa prière ?", e=[
+ dict(t="pt", q=1, x="« le malade qui n'aura trouvé personne pour lui donner de l'eau »"),
+ dict(t="pt", q=2, x="« celui qui a été retenu par la crainte des bêtes fauves et autres »"),
+ dict(t="pt", q=3, x="« le voyageur qui craignait de ne pas arriver à l'eau en temps voulu, tout en espérant y arriver à temps »"),
+ dict(t="pt", q=4, x="« Seuls ceux-là sont tenus de recommencer la prière. »")],
  s="رِسَالَة, chapitre 6, p. 29. " + B, d=[
- ("Parfois, on a déjà prié, et l'eau arrive avant la fin de l'heure. Trois personnes seulement refont alors leur prière.", .5),
- ("Le malade qui n'avait personne pour lui donner de l'eau.", .6),
- ("Celui qui avait peur des bêtes sauvages, ou d'un autre danger de ce genre.", .6),
- ("Et le voyageur qui espérait arriver à l'eau, mais qui craignait d'y arriver trop tard.", .6),
- ("Les autres n'ont rien à refaire.", .9)]),
+ ("Parfois, on a déjà prié sans eau, et on trouve de l'eau avant la fin du temps de la prière. Trois personnes recommencent alors leur prière.", .5),
+ ("« Le malade qui n'aura trouvé personne pour lui donner de l'eau. »", .6),
+ ("« Celui qui a été retenu par la crainte des bêtes fauves et autres. »", .6),
+ ("Et « le voyageur qui craignait de ne pas arriver à l'eau en temps voulu, tout en espérant y arriver à temps. »", .6),
+ ("« Seuls ceux-là sont tenus de recommencer la prière. » Les autres n'ont rien à refaire.", .9)]),
 
 dict(p=4, h="Une facilité pour les pieds", e=[
  dict(t="mot", q=0, a="الخُفّ", f="une chaussure en cuir, qui couvre le pied et les chevilles"), dict(t="rep", q=1)],
- s="Mot tiré du livre, رِسَالَة, titre du chapitre 7", d=[
+ s="Mot tiré du livre, رِسَالَة, titre du chapitre 7. Définition donnée par la chaîne", d=[
  ("Quatrième partie : les chaussures. Voici un nouveau mot : الخُفّ. C'est une chaussure en cuir, qui couvre le pied et les chevilles.", .8),
  ("Écoute, puis répète : الخُفّ.", 3.0),
- ("Pendant l'ablution, on peut la garder aux pieds. On passe alors ses mains mouillées dessus, au lieu de laver ses pieds.", .9)]),
-dict(p=4, h="À deux conditions", e=[
- dict(t="cit", q=1, a="فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا", f="Chez soi comme en voyage, tant qu'on ne les a pas enlevées."),
- dict(t="pt", q=3, x="On les a mises après s'être lavé les pieds, dans une ablution complète"),
- dict(t="pt", q=4, x="On ne les a pas enlevées depuis")],
+ ("Pendant l'ablution, on peut passer ses mains mouillées dessus, au lieu de laver ses pieds. Au chapitre quarante, le livre dit que c'est « une tolérance et un allègement. » C'est-à-dire une facilité.", .9)]),
+dict(p=4, h="À quelle condition ?", e=[
+ dict(t="cit", q=1, a="فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا", f="« Le fidèle peut passer la main sur ses chaussures pour les humecter » … « à la condition qu'il ne se soit pas [préalablement] déchaussé »"),
+ dict(t="pt", q=4, x="« quand il se sera chaussé après s'être lavé les pieds au cours d'ablutions rendant la prière valable »")],
  s=C7, d=[
- ("Où peut-on le faire ? Le livre répond.", .5),
+ ("Voici ce que dit le livre.", .5),
  ("فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا.", .8),
- ("Chez soi, comme en voyage. Mais il y a deux conditions.", .6),
- ("D'abord, on a mis ces chaussures après s'être lavé les pieds, dans une ablution complète.", .7),
- ("Ensuite, on ne les a pas enlevées depuis. Sinon, on se lave les pieds normalement.", .9)]),
+ ("« Le fidèle peut passer la main sur ses chaussures pour les humecter », chez lui comme en voyage, « à la condition qu'il ne se soit pas déchaussé. »", .7),
+ ("Humecter, c'est mouiller un peu. Et se déchausser, c'est enlever ses chaussures.", .7),
+ ("Il peut le faire « quand il se sera chaussé après s'être lavé les pieds au cours d'ablutions rendant la prière valable. »", .7),
+ ("En mots simples : il a fait une ablution complète, il a lavé ses pieds, puis il a mis ses chaussures. Et il ne les a pas enlevées depuis.", .9)]),
 dict(p=4, h="Le geste, avec les mains mouillées", g=[["khuffD", 0], ["khuffG", 3]], e=[
- dict(t="pt", q=1, x="Pied droit : la main droite dessus, la main gauche dessous"),
- dict(t="pt", q=2, x="On va du bout des orteils jusqu'aux chevilles"),
- dict(t="pt", q=3, x="Pied gauche : la main gauche dessus, la main droite dessous")],
+ dict(t="pt", q=1, x="« … sa main droite sur la partie supérieure de la chaussure, à partir de l'extrémité des orteils. Il placera sa main gauche par-dessous et fera ainsi glisser les mains jusqu'aux chevilles »"),
+ dict(t="pt", q=3, x="« Il fera de même pour la chaussure du pied gauche en mettant sa main gauche par-dessus et sa main droite par-dessous. »")],
  s=C7, d=[
  ("Voici le geste. On commence par le pied droit.", .5),
- ("On pose la main droite sur le dessus, au bout des orteils. Et la main gauche en dessous.", .6),
- ("Puis on fait glisser les deux mains jusqu'aux chevilles.", 1.4),
- ("Pour le pied gauche, c'est l'inverse : la main gauche dessus, et la main droite dessous.", 2.0)]),
-dict(p=4, h="Une semelle propre", e=[
- dict(t="pt", q=0, x="Boue ou saleté sous la chaussure : on l'enlève d'abord, en frottant ou en lavant"),
- dict(t="pt", q=2, x="Pour le dessous, le livre cite aussi un autre avis : partir des chevilles vers les orteils"),
- dict(t="pt", q=3, x="Le livre parle ici de cette chaussure précise")],
+ ("« Le fidèle mettra sa main droite sur la partie supérieure de la chaussure, à partir de l'extrémité des orteils. Il placera sa main gauche par-dessous et fera ainsi glisser les mains jusqu'aux chevilles. »", .8),
+ ("La partie supérieure, c'est le dessus. Les orteils, ce sont les doigts de pied.", .8),
+ ("« Il fera de même pour la chaussure du pied gauche en mettant sa main gauche par-dessus et sa main droite par-dessous. »", 1.6)]),
+dict(p=4, h="Une chaussure propre", e=[
+ dict(t="pt", q=0, x="« … il ne passera pas la main sur la terre qui pourrait se trouver sous sa chaussure, ou sur le crottin d'une bête de somme. Il devra au préalable enlever cela en frottant ou en le lavant. »"),
+ dict(t="pt", q=2, x="Un autre avis pour le dessous : « en commençant aux chevilles pour aboutir aux extrémités des orteils »")],
  s="رِسَالَة, chapitre 7, p. 30-31. " + B, d=[
- ("S'il y a de la boue ou de la saleté sous la chaussure, on ne passe pas la main dessus.", .5),
- ("On l'enlève d'abord, en frottant ou en lavant.", .7),
- ("Pour le dessous, le livre cite aussi un autre avis : aller des chevilles vers les orteils.", .7),
+ ("« Il ne passera pas la main sur la terre qui pourrait se trouver sous sa chaussure, ou sur le crottin d'une bête de somme. Il devra au préalable enlever cela en frottant ou en le lavant. »", .7),
+ ("Le crottin, c'est la saleté d'un animal, comme l'âne ou le cheval. On nettoie donc la chaussure avant.", .7),
+ ("Pour le dessous, le livre cite aussi un autre avis : on le fait « en commençant aux chevilles pour aboutir aux extrémités des orteils. »", .7),
  ("Attention, le livre parle ici de cette chaussure précise. Pour tes chaussures de tous les jours, pose la question à un imam.", .9)]),
 
 dict(p=5, h="On recommence ensemble", e=[
@@ -220,6 +232,7 @@ SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du do
 RELECTEUR = '''- **À vérifier en priorité, car c'est de la pratique** : l'ordre des gestes et le sens des mains. Le découpage en cinq gestes est de nous ; l'ordre est celui du livre.
 - « يَضْرِبُ » veut dire « frapper » ; la traduction du livre dit « poser les mains sur le sol ». La leçon suit la traduction. Convient-il ?
 - La traduction inverse les mains au début (« sa main droite sur sa main gauche ») ; l'arabe dit que la gauche essuie la droite, et la suite de la traduction aussi. La leçon suit l'arabe.
+- **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite.
 - L'intention vient du chapitre 1 : le chapitre 6 ne la répète pas. Est-elle bien placée ?
 - Le malade et les deux prières : la leçon donne le premier avis du livre, puis signale l'autre. Le livre précise « un malade résidant » (مُقِيم) ; il donne aussi une parole de Mâlik sur les prières oubliées. La leçon ne dit pas ces deux points.
 - Le livre dit aussi qu'après les règles, les époux attendent l'eau avant l'intimité (p. 30). La leçon ne le dit pas. Faut-il l'ajouter ?

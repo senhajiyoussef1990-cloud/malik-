@@ -27,25 +27,27 @@ dict(p=2, h="Le mot à retenir", g=[["minaret", 0]], e=[
  ("Deuxième partie. Le mot de cette leçon est الأَذَان. C'est l'appel à la prière. Il annonce que l'heure de la prière est arrivée.", .8),
  ("Écoute, puis répète : الأَذَان.", 3.0), ("Encore une fois : الأَذَان.", 3.0)]),
 dict(p=2, h="Qui le fait ?", e=[
- dict(t="cit", q=1, a="وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ", f="Il est obligatoire dans les mosquées."),
- dict(t="pt", q=3, x="L'homme qui prie seul : c'est bien s'il le fait"),
- dict(t="pt", q=4, x="Le second appel, juste avant la prière : nous le verrons à la fin")],
+ dict(t="cit", q=1, a="وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ", f="Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »"),
+ dict(t="pt", q=4, x="« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant")],
  s=C9, d=[
- ("Qui doit faire cet appel ?", .5),
+ ("Qui doit faire cet appel ? Je te lis les mots du livre, puis je te les explique.", .5),
  ("وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ.", .8),
- ("Il est obligatoire dans les mosquées, et dans les groupes qui se réunissent régulièrement pour prier.", .7),
- ("Un homme prie seul, chez lui ? Il n'est pas obligé. Mais s'il le fait, c'est bien.", .7),
+ ("Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »", .7),
+ ("Les réunions régulières, ce sont les groupes qui se retrouvent souvent pour prier.", .7),
+ ("« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant. Louablement, c'est-à-dire que c'est bien.", .7),
  ("Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.", .9)]),
 dict(p=2, h="À quel moment ?", e=[
- dict(t="cit", q=1, a="وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ", f="On n'appelle pas à une prière avant son heure, sauf pour celle de l'aube.")],
- s=C9, d=[
+ dict(t="cit", q=1, a="وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ", f="On ne le fait pas « avant le temps de cette prière », sauf pour la prière de l'aube."),
+ dict(t="cit", q=3, a="فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ", f="dans le dernier sixième de la nuit")],
+ s="رِسَالَة, chapitre 9, p. 32. Texte arabe : « dernier sixième ». La traduction Bercher écrit : « dernier tiers de la nuit »", d=[
  ("Peut-on appeler en avance ?", .5),
  ("وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ.", .8),
- ("Non : on attend l'heure de la prière. Il y a une seule exception : la prière de l'aube.", .6),
- ("Pour elle, on peut appeler un peu avant, à la fin de la nuit.", .9)]),
+ ("Non : on ne le fait pas « avant le temps de cette prière. » Il y a une seule exception : la prière de l'aube. Pour elle, le livre permet d'appeler plus tôt.", .6),
+ ("فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ.", .8),
+ ("C'est le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.", .9)]),
 
 dict(p=3, h="1. Dieu est le plus grand", e=[
- dict(t="mot", q=1, a=TA, f="« Dieu est le plus Grand ! » (deux fois)"), dict(t="rep", q=3)],
+ dict(t="mot", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"), dict(t="rep", q=3)],
  s=C9, d=[
  ("Troisième partie : les phrases, une par une. La voix que tu vas entendre est celle d'un vrai muezzin. Le muezzin, c'est celui qui appelle à la prière.", .6),
  (TA + ".", .9),
@@ -60,12 +62,12 @@ dict(p=3, h="2. Les deux témoignages", e=[
  (S2 + ".", .8), ("« Je témoigne que مُحَمَّد est le Messager de Dieu. »", .7),
  ("On dit chaque phrase deux fois.", .9)]),
 dict(p=3, h="3. On les répète, plus fort", e=[
- dict(t="cit", q=1, a="ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ", f="Puis tu les répètes, d'une voix plus haute que la première fois."),
+ dict(t="cit", q=1, a="ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ", f="« Puis on répète [ce double témoignage] en haussant la voix »"),
  dict(t="pt", q=3, x="Chaque témoignage est donc dit quatre fois en tout")],
  s=C9, d=[
  ("Voici une chose importante dans le livre.", .5),
  ("ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ.", .8),
- ("On reprend ces deux témoignages, en haussant la voix. On dit encore chacun deux fois.", .7),
+ ("« Puis on répète ce double témoignage en haussant la voix. » On dit encore chaque phrase deux fois, plus fort que la première fois.", .7),
  ("Chaque témoignage est donc dit quatre fois en tout.", .9)]),
 dict(p=3, h="4. L'invitation", e=[
  dict(t="cit", q=1, a=HS, f="« Venez à la prière ! »"),
@@ -77,16 +79,16 @@ dict(p=3, h="4. L'invitation", e=[
 dict(p=3, h="Seulement pour la prière de l'aube", e=[
  dict(t="mot", q=1, a=KH, f="« La prière vaut mieux que le sommeil. »")],
  s=C9, d=[
- ("À l'aube, beaucoup de gens dorment encore. On ajoute donc ici une phrase, deux fois.", .5),
+ ("Pour la prière de l'aube, on ajoute ici ces mots, deux fois.", .5),
  (KH + ".", .8), ("« La prière vaut mieux que le sommeil. »", .7),
- ("On ne la dit pas pour les autres prières.", .9)]),
+ ("Le livre précise : « il ne faut pas le dire pour une autre prière. »", .9)]),
 dict(p=3, h="5. La fin", e=[
- dict(t="cit", q=1, a=TA, f="« Dieu est le plus Grand ! » (deux fois)"),
+ dict(t="cit", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"),
  dict(t="cit", q=3, a=LA, f="« Il n'y a d'autre divinité que Dieu. »")],
  s=C9, d=[
  ("L'appel se termine comme il a commencé.", .5),
- (TA + ".", .8), ("Puis une dernière phrase, dite une seule fois.", .5),
- (LA + ".", .8), ("« Il n'y a d'autre divinité que Dieu. »", .9)]),
+ (TA + ".", .8), ("Puis vient la dernière phrase.", .5),
+ (LA + ".", .8), ("« Il n'y a d'autre divinité que Dieu. »", .7), ("Le livre ajoute : « Cette dernière proposition n'est dite qu'une fois seulement. » Une proposition, ici, c'est une phrase.", .9)]),
 
 dict(p=4, h="L'appel en entier", e=[
  dict(t="appel", q=0, m=[[TA, 0, ""], [S1, 1, "2 fois"], [S2, 2, "2 fois"], [S1, 3, "2 fois, plus fort"], [S2, 4, "2 fois, plus fort"], [HS, 5, "2 fois"], [HF, 6, "2 fois"], [TA + " " + LA, 7, ""]])],
@@ -101,16 +103,16 @@ dict(p=5, h="Juste avant de prier", e=[
  ("Écoute, puis répète : الإِقَامَة.", 3.0)]),
 dict(p=5, h="Pour qui ?", e=[
  dict(t="pt", q=0, x="L'homme, même seul : « c'est pour lui une obligation »"),
- dict(t="pt", q=1, x="La femme : si elle le fait, « cela est louable », c'est-à-dire que c'est bien"),
- dict(t="pt", q=2, x="Sinon, on ne lui reproche rien")],
+ dict(t="pt", q=1, x="La femme : si elle le fait, « cela est louable »"),
+ dict(t="pt", q=2, x="« sinon, elle n'encourt aucune responsabilité »")],
  s=C9, d=[
  ("L'homme doit le faire, même quand il prie seul. « C'est pour lui une obligation. »", .7),
  ("Pour la femme, si elle le fait, « cela est louable. » C'est-à-dire que c'est bien.", .7),
- ("Et si elle ne le fait pas, on ne lui reproche rien.", .9)]),
+ ("« Sinon, elle n'encourt aucune responsabilité. » C'est-à-dire qu'on ne lui reproche rien.", .9)]),
 dict(p=5, h="Chaque phrase une seule fois", e=[
  dict(t="appel", q=1, m=[[TA, "s1", ""], [S1, "s2", "1 fois"], [S2, "s3", "1 fois"], [HS, "s4", "1 fois"], [HF, "s5", "1 fois"], [QA, "s6", "1 fois : la phrase nouvelle"], [TA, "s7", ""], [LA, "s8", "1 fois"]])],
  s=C9, d=[
- ("Ce second appel est plus court. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute.", .7),
+ ("Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute.", .7),
  (TA + ".", .6), (S1 + ".", .6), (S2 + ".", .6), (HS + ".", .6), (HF + ".", .6), (QA + ".", .6), (TA + ".", .6), (LA + ".", 1.0)]),
 dict(p=5, h="La phrase nouvelle", e=[
  dict(t="mot", q=1, a=QA, f="« Le temps de la prière est venu. »"), dict(t="rep", q=3)],
@@ -144,6 +146,7 @@ SOURCES = f'''**Livre suivi** : *La Risâla, ou Épître sur les éléments du d
 **Risâla, chapitre 9**
 > وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ
 > وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ
+> فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ
 > ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ
 > {TA} {S1} {S1} {S2} {S2}
 > {S1} {S1} {S2} {S2} {HS} {HS} {HF} {HF}
@@ -152,6 +155,6 @@ SOURCES = f'''**Livre suivi** : *La Risâla, ou Épître sur les éléments du d
 > {TA} {S1} {S2} {HS} {HF} {QA} {TA} {LA}'''
 RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Elle est celle du livre : deux « اللَّهُ أَكْبَرُ » au début, chaque témoignage deux fois, puis repris deux fois plus fort (تَرْجِيع). Beaucoup de mosquées disent quatre « اللَّهُ أَكْبَرُ » au début ; la leçon ne le dit pas. Faut-il prévenir l'élève ?
 - L'appel complet : ce sont les phrases d'un vrai muezzin de Casablanca, remises dans l'ordre du livre au montage. Son appel d'origine a une autre forme. Est-ce acceptable ? Les droits de cet enregistrement ne sont pas connus (archive.org, sans licence) : à régler avant publication.
-- L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction dit « le dernier tiers ». La leçon dit « à la fin de la nuit ».
-- « Il n'est pas obligé » (l'homme seul) : le livre dit « c'est bien » s'il fait l'appel. Convient-il ?
+- L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
+- **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite.
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''

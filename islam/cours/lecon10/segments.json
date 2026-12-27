@@ -74,7 +74,7 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Qui doit faire cet appel ?",
+  "texte": "Qui doit faire cet appel ? Je te lis les mots du livre, puis je te les explique.",
   "silence": 0.5
  },
  {
@@ -86,17 +86,23 @@
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Il est obligatoire dans les mosquées, et dans les groupes qui se réunissent régulièrement pour prier.",
+  "texte": "Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »",
   "silence": 0.7
  },
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "Un homme prie seul, chez lui ? Il n'est pas obligé. Mais s'il le fait, c'est bien.",
+  "texte": "Les réunions régulières, ce sont les groupes qui se retrouvent souvent pour prier.",
   "silence": 0.7
  },
  {
   "id": "t04p4",
+  "scene": 4,
+  "texte": "« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant. Louablement, c'est-à-dire que c'est bien.",
+  "silence": 0.7
+ },
+ {
+  "id": "t04p5",
   "scene": 4,
   "texte": "Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.",
   "silence": 0.9
@@ -116,13 +122,19 @@
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Non : on attend l'heure de la prière. Il y a une seule exception : la prière de l'aube.",
+  "texte": "Non : on ne le fait pas « avant le temps de cette prière. » Il y a une seule exception : la prière de l'aube. Pour elle, le livre permet d'appeler plus tôt.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Pour elle, on peut appeler un peu avant, à la fin de la nuit.",
+  "texte": "فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "C'est le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.",
   "silence": 0.9
  },
  {
@@ -200,7 +212,7 @@
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On reprend ces deux témoignages, en haussant la voix. On dit encore chacun deux fois.",
+  "texte": "« Puis on répète ce double témoignage en haussant la voix. » On dit encore chaque phrase deux fois, plus fort que la première fois.",
   "silence": 0.7
  },
  {
@@ -242,7 +254,7 @@
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "À l'aube, beaucoup de gens dorment encore. On ajoute donc ici une phrase, deux fois.",
+  "texte": "Pour la prière de l'aube, on ajoute ici ces mots, deux fois.",
   "silence": 0.5
  },
  {
@@ -260,7 +272,7 @@
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "On ne la dit pas pour les autres prières.",
+  "texte": "Le livre précise : « il ne faut pas le dire pour une autre prière. »",
   "silence": 0.9
  },
  {
@@ -278,7 +290,7 @@
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Puis une dernière phrase, dite une seule fois.",
+  "texte": "Puis vient la dernière phrase.",
   "silence": 0.5
  },
  {
@@ -291,6 +303,12 @@
   "id": "t11p4",
   "scene": 11,
   "texte": "« Il n'y a d'autre divinité que Dieu. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t11p5",
+  "scene": 11,
+  "texte": "Le livre ajoute : « Cette dernière proposition n'est dite qu'une fois seulement. » Une proposition, ici, c'est une phrase.",
   "silence": 0.9
  },
  {
@@ -326,13 +344,13 @@
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Et si elle ne le fait pas, on ne lui reproche rien.",
+  "texte": "« Sinon, elle n'encourt aucune responsabilité. » C'est-à-dire qu'on ne lui reproche rien.",
   "silence": 0.9
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Ce second appel est plus court. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute.",
+  "texte": "Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute.",
   "silence": 0.7
  },
  {
