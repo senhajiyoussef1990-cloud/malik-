@@ -19,8 +19,8 @@ const face=(rob,omb,cap)=>`
 <ellipse cx="222" cy="586" rx="30" ry="22" fill="${P}" transform="rotate(-62 222 586)"/><ellipse cx="578" cy="586" rx="30" ry="22" fill="${P}" transform="rotate(62 578 586)"/>`
 const ARC="M112 800V384C112 256 252 150 400 62C548 150 688 256 688 384V800"
 const eleve=face('#6aa595','#4a8274',O)
-const dessin=`<path d="${ARC}Z" fill="${T}"/><path d="${ARC}" fill="none" stroke="${O}" stroke-width="20"/><g transform="translate(76 112) scale(.81)">${eleve}</g>`
+const dessin=(place,nom)=>`<path d="${ARC}Z" fill="${T}"/><path d="${ARC}" fill="none" stroke="${O}" stroke-width="20"/><g transform="${place}">${eleve}</g>${nom}`
 const charger=()=>Promise.all(['100px A','100px G','600 40px H'].map(f=>document.fonts.load(f,f.endsWith('A')?'تعلم':'a')))
-window.logo=()=>{document.body.innerHTML=`<svg class="logo" viewBox="0 0 800 800">${dessin}</svg>`;return charger()}
-window.banniere=()=>{document.body.innerHTML=`<div class="b"><div class="z"><svg viewBox="90 30 620 772">${dessin}</svg><div><h1>Taallam <span>تَعَلَّمْ</span></h1><p>L'islam depuis le début, leçon par leçon<br>École malikite</p></div></div></div>`;return charger()}
+window.logo=()=>{document.body.innerHTML=`<svg class="logo" viewBox="0 0 800 800">${dessin("translate(108 72) scale(.73)",`<text x="400" y="708" text-anchor="middle" font-family="G" font-size="150" letter-spacing="-1" fill="${C}">Taallam</text>`)}</svg>`;return charger()}
+window.banniere=()=>{document.body.innerHTML=`<div class="b"><div class="z"><svg viewBox="90 30 620 772">${dessin("translate(76 112) scale(.81)","")}</svg><div><h1>Taallam <span>تَعَلَّمْ</span></h1><p>L'islam depuis le début, leçon par leçon<br>École malikite</p></div></div></div>`;return charger()}
 </script><body>
