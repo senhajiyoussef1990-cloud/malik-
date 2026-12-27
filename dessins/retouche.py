@@ -4,6 +4,7 @@ usage : /root/venvs/img/bin/python retouche.py <liste.json> <dossier> [noms…] 
   "bouche": [x0, y0, x1, y1] fenêtre de la bouche (noir et blanc)
   "boucle": {"zone": polygone, "images": [a, b]}  passé l'image b, la zone rejoue a-b en aller-retour (personnage voisin qui déraille)
   "rouge" : true  bouche en couleur (intérieur rouge sombre)
+  "cadre" : [x0, y0, x1, y1]  plan resserré sur cette fenêtre (« bouche » se lit après)
   "images": [première, dernière] images gardées          "nez"   : [x, y, "gauche|droite|deux"] place du nez de celui qui parle, pour mesurer sa bouche
 résultat : <dossier>/net/<nom>.mp4 (et .bouche.json)"""
 import sys, os, json, glob, subprocess, cv2, numpy as np
@@ -18,6 +19,7 @@ for n in sys.argv[3:] or [n for n in L if os.path.exists(f"{D}/{n}.mp4")]:
         u, v = r["boucle"]["images"]; Z = np.zeros((x["h"], x["l"]), np.float32); cv2.fillPoly(Z, [np.array(r["boucle"]["zone"], np.int32)], 1.); Z = cv2.GaussianBlur(Z, (0, 0), 3.5)[..., None]; W = list(V)
         for i in range(v + 1, len(V)): t = (i - v) % (2 * (v - u)); W[i] = (V[v - t if t <= v - u else u + t - (v - u)] * Z + V[i] * (1 - Z)).round().astype(np.uint8)
         V = W
+    if "cadre" in r: x0, y0, x1, y1 = r["cadre"]; V = [cv2.resize(i[y0:y1, x0:x1], (x["l"], x["h"]), interpolation=cv2.INTER_LANCZOS4) for i in V]
     q = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{x['l']}x{x['h']}", "-r", "24", "-i", "-", "-c:v", "libx264", "-crf", "12", "-pix_fmt", "yuv420p", o], stdin=subprocess.PIPE); [q.stdin.write(i.tobytes()) for i in V]; q.stdin.close(); q.wait()
     if "bouche" in r:                                                           # bouche mesurée dans une fenêtre fixe : ce qui s'assombrit quand elle s'ouvre
         x0, y0, x1, y1 = r["bouche"]; Z = np.array([sombre(cv2.GaussianBlur(i[y0:y1, x0:x1], (0, 0), 1.5).astype(int), r.get("rouge")).sum() for i in V], float); Z -= np.percentile(Z, 8); Z = np.convolve(np.pad(Z, 1, "edge"), [.25, .5, .25], "valid"); Z = np.clip(Z / np.percentile(Z, 88), 0, 1) ** .7; json.dump([round(float(z), 3) for z in Z], open(o.replace(".mp4", ".bouche.json"), "w")); print(n, len(V), "images, bouche", " ".join(f"{int(z * 9)}" for z in Z))
