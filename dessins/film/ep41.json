@@ -49,7 +49,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   10,
+   46,
+   2,
+   38
+  ]
  },
  {
   "nom": "bur_a",
@@ -59,7 +65,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   12,
+   46,
+   2,
+   38
+  ]
  },
  {
   "nom": "bur_b",
@@ -69,7 +81,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   10,
+   46,
+   2,
+   38
+  ]
  },
  {
   "nom": "cnt",
@@ -79,7 +97,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   10,
+   50,
+   6,
+   38
+  ]
  },
  {
   "nom": "ban_a",
@@ -89,7 +113,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   18,
+   50,
+   0,
+   38
+  ]
  },
  {
   "nom": "ban_b",
@@ -99,7 +129,13 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   18,
+   50,
+   0,
+   38
+  ]
  },
  {
   "nom": "tph",
@@ -109,17 +145,29 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   6,
+   52,
+   2,
+   38
+  ]
  },
  {
   "nom": "fat_a",
   "image": "brut/g41_fatigue.png",
-  "prompt": "A modern living room at night. A young man with messy dark hair and a young woman with long dark hair, a bow and a light dress sit far apart on a long sofa, exhausted. Each one slides a thumb slowly on a glowing smartphone, again and again, their eyelids droop, they blink slowly. They do not look at each other. Their mouths stay closed, their feet do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "prompt": "A modern living room at night. A young man with messy dark hair and a young woman with long dark hair, a bow and a light dress sit far apart on a long sofa, very tired, each one holding a glowing smartphone. The man opens his heavy eyes, yawns slowly with a wide open mouth, shakes his head and blinks at his phone. The woman sighs, her shoulders go down, she lifts her head, looks sideways at him with sad eyes, then looks down at her phone again. Their hands keep holding the phones, their feet do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
   "h": 1088,
-  "graine": 1,
-  "gris": true
+  "graine": 2,
+  "gris": true,
+  "zone": [
+   16,
+   48,
+   4,
+   36
+  ]
  },
  {
   "nom": "fat_b",
@@ -129,6 +177,12 @@
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   16,
+   48,
+   4,
+   36
+  ]
  }
 ]
