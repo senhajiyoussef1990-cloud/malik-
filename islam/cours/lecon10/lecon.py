@@ -81,7 +81,8 @@ dict(p=3, h="Seulement pour la prière de l'aube", e=[
  s=C9, d=[
  ("Pour la prière de l'aube, on ajoute ici ces mots, deux fois.", .5),
  (KH + ".", .8), ("« La prière vaut mieux que le sommeil. »", .7),
- ("Le livre précise : « il ne faut pas le dire pour une autre prière. »", .9)]),
+ ("Le livre précise : « il ne faut pas le dire pour une autre prière. »", .7),
+ ("Tu n'entendras donc pas cette phrase dans l'appel de notre muezzin.", .9)]),
 dict(p=3, h="5. La fin", e=[
  dict(t="cit", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"),
  dict(t="cit", q=3, a=LA, f="« Il n'y a d'autre divinité que Dieu. »")],
@@ -110,10 +111,10 @@ dict(p=5, h="Pour qui ?", e=[
  ("Pour la femme, si elle le fait, « cela est louable. » C'est-à-dire que c'est bien.", .7),
  ("« Sinon, elle n'encourt aucune responsabilité. » C'est-à-dire qu'on ne lui reproche rien.", .9)]),
 dict(p=5, h="Chaque phrase une seule fois", e=[
- dict(t="appel", q=1, m=[[TA, "s1", ""], [S1, "s2", "1 fois"], [S2, "s3", "1 fois"], [HS, "s4", "1 fois"], [HF, "s5", "1 fois"], [QA, "s6", "1 fois : la phrase nouvelle"], [TA, "s7", ""], [LA, "s8", "1 fois"]])],
- s=C9, d=[
+ dict(t="appel", q=0, m=[[TA, "i", ""], [S1, "i", "1 fois"], [S2, "i", "1 fois"], [HS, "i", "1 fois"], [HF, "i", "1 fois"], [QA, "i", "1 fois : la phrase nouvelle"], [TA, "i", ""], [LA, "i", "1 fois"]])],
+ s="رِسَالَة, chapitre 9, p. 32. Lecteur : Baihaqie Al-Arief, dans la forme du livre", d=[
  ("Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute.", .7),
- (TA + ".", .6), (S1 + ".", .6), (S2 + ".", .6), (HS + ".", .6), (HF + ".", .6), (QA + ".", .6), (TA + ".", .6), (LA + ".", 1.0)]),
+ ("@iqama", 1.0)]),
 dict(p=5, h="La phrase nouvelle", e=[
  dict(t="mot", q=1, a=QA, f="« Le temps de la prière est venu. »"), dict(t="rep", q=3)],
  s=C9, d=[
@@ -155,6 +156,8 @@ SOURCES = f'''**Livre suivi** : *La Risâla, ou Épître sur les éléments du d
 > {TA} {S1} {S2} {HS} {HF} {QA} {TA} {LA}'''
 RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Elle est celle du livre : deux « اللَّهُ أَكْبَرُ » au début, chaque témoignage deux fois, puis repris deux fois plus fort (تَرْجِيع). Beaucoup de mosquées disent quatre « اللَّهُ أَكْبَرُ » au début ; la leçon ne le dit pas. Faut-il prévenir l'élève ?
 - L'appel complet : ce sont les phrases d'un vrai muezzin de Casablanca, remises dans l'ordre du livre au montage. Son appel d'origine a une autre forme. Est-ce acceptable ? Les droits de cet enregistrement ne sont pas connus (archive.org, sans licence) : à régler avant publication.
+- L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.
+- Le second appel vient d'un seul lecteur (Baihaqie Al-Arief, archive.org, sans licence connue : droits à régler). Il dit « قد قامت الصلاة » deux fois ; une des deux est retirée, comme dans le livre. Est-ce acceptable ?
 - L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
 - **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite.
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''

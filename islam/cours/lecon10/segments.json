@@ -273,6 +273,12 @@
   "id": "t10p3",
   "scene": 10,
   "texte": "Le livre précise : « il ne faut pas le dire pour une autre prière. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "Tu n'entendras donc pas cette phrase dans l'appel de notre muezzin.",
   "silence": 0.9
  },
  {
@@ -352,54 +358,6 @@
   "scene": 15,
   "texte": "Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute.",
   "silence": 0.7
- },
- {
-  "id": "t15p1",
-  "scene": 15,
-  "texte": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 0.6
- },
- {
-  "id": "t15p2",
-  "scene": 15,
-  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 0.6
- },
- {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.",
-  "silence": 0.6
- },
- {
-  "id": "t15p4",
-  "scene": 15,
-  "texte": "حَيَّ عَلَى الصَّلَاةِ.",
-  "silence": 0.6
- },
- {
-  "id": "t15p5",
-  "scene": 15,
-  "texte": "حَيَّ عَلَى الفَلَاحِ.",
-  "silence": 0.6
- },
- {
-  "id": "t15p6",
-  "scene": 15,
-  "texte": "قَدْ قَامَتِ الصَّلَاةُ.",
-  "silence": 0.6
- },
- {
-  "id": "t15p7",
-  "scene": 15,
-  "texte": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 0.6
- },
- {
-  "id": "t15p8",
-  "scene": 15,
-  "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 1.0
  },
  {
   "id": "t16p0",

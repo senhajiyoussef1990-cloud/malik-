@@ -16,10 +16,14 @@ FORMULES = {"الله اكبر الله اكبر": (MU, .7, 5, .3, 0, 1, 0), S2[
             "يرحمك الله": (H.format("182.mp3"), 1.92, 3.95, .4, 0, 1, 0), "استغفرك واتوب اليك": (H.format("190.mp3"), 6.2, 8.58, .3, 0, 1, 0),
             S1 + " وحده لا شريك له واشهد ان محمدا عبده ورسوله": (H.format("13.mp3"), .06, 8.62, .4, 0, 1, 0),
             "اللهم اجعلني من التوابين واجعلني من المتطهرين": (H.format("14.mp3"), .06, 5.68, .4, 0, 1, 0)}
+IQ = "iqamah-ust-baihaqie-al-arief/Iqamah%20Ust%20Baihaqie%20Al-Arief%20.mp3"     # second appel complet, un seul lecteur, voir adhan.py
+# Leçon 10 : toute l'explication de l'appel est faite avec le même muezzin, phrases entières prises entre deux silences
+PAR_LECON = {"lecon10": {S1: (MU, 18.9, 30.6, .4, 0, 1, 0), S2[1:]: (MU, 46.4, 60.4, .4, 0, 1, 0), "حي علي الصلاة": (MU, 75.2, 85.4, .4, 0, 1, 0), "حي علي الفلاح": (MU, 109.1, 117.8, .4, 0, 1, 0),
+                         "لا اله الا الله": (MU, 145.97, 159, .4, 0, 1, 0), "قد قامت الصلاة": (IQ, 31.34, 35.4, .3, 0, 1, 0)}}
 # fichier, début, fin, fondu de sortie ; puis montée douce du volume (de, à, dB) : le lecteur baisse la voix sur le dernier mot
 nu = lambda s: re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", s).replace("ى", "ي")).strip()
-def extrait(cle, dossier):
-    n, d, f, fondu, m0, m1, db = FORMULES[cle]; dossier.mkdir(parents=True, exist_ok=True); p = dossier / n.replace("/", "-")
+def extrait(cle, dossier, table=FORMULES):
+    n, d, f, fondu, m0, m1, db = table[cle]; dossier.mkdir(parents=True, exist_ok=True); p = dossier / n.replace("/", "-")
     if n == SALAM: p = Path(__file__).resolve().parents[1] / "cours/sons/salam.flac"
     if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + n], check=True)
     x = lire(p)[int(d * HZ):int(f * HZ)].copy(); x *= 10 ** (np.interp(np.arange(len(x)) / HZ, [m0, m1], [0, db]) / 20); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(fondu * HZ)
@@ -32,7 +36,7 @@ def lente(p, finale=False):
     x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b); return x
 def humaines(voix, dossier, tmp):
     """Copie de la voix, où chaque formule connue est dite par le lecteur, et le reste de l'arabe par la voix lente (arabe.py)."""
-    S = json.loads((voix / "voix.json").read_text()); fait = lents = 0; shutil.copytree(voix, tmp, dirs_exist_ok=True)
+    F = FORMULES | PAR_LECON.get(voix.parent.name, {}); S = json.loads((voix / "voix.json").read_text()); fait = lents = 0; shutil.copytree(voix, tmp, dirs_exist_ok=True)
     for s in S:
         T = [m for m in re.split(f"({arabe.AR})", s["texte"]) if re.search(r"\w", m)]; A = [bool(AR.search(m)) for m in T]
         if not any(A): continue
@@ -44,10 +48,10 @@ def humaines(voix, dossier, tmp):
             assert a == A[i], s["id"]
             if y: y.append(np.zeros(int(.3 * HZ), np.float32)); t += len(y[-1])
             c = nu(m) if a else None; rang += not (a and i and A[i - 1])                # fondre.py réunit deux morceaux arabes voisins
-            if c in FORMULES: z = extrait(c, dossier); humain.append(rang); fait += 1
+            if c in F: z = extrait(c, dossier, F); humain.append(rang); fait += 1
             elif a and c != "الله": z = lente(arabe.fichier(m), m.strip(" ،").endswith("ة") and len(m.split()) < 3); lents += 1             # le nom de Dieu seul garde la voix choisie
             else: z = x[d:f]
-            k = len(z) / HZ * (.75 if c in FORMULES else .9)
+            k = len(z) / HZ * (.75 if c in F else .9)
             mots += [dict(w, t=round(t / HZ + (k * j / len(l) if a else w["t"] - d / HZ), 3)) for j, w in enumerate(l)]
             y.append(z); coupes.append([a, t, t + len(z)]); t += len(z)
         x = np.concatenate(y); ecrire(tmp / f"{s['id']}.flac", x); s.update(humain=humain, mots=mots, coupes=coupes, duree=round(len(x) / HZ, 3))

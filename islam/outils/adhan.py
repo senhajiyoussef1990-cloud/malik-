@@ -1,10 +1,11 @@
 """L'appel à la prière dans la forme exacte de la Risâla (chapitre 9) : deux takbîr, chaque attestation deux fois, puis reprise plus fort.
 Les phrases sont celles d'un vrai muezzin (formules.MU) ; son appel d'origine a une autre forme, d'où la remise en ordre. Coupes dans les silences seulement.
-Le son reste hors du dépôt. Usage : python adhan.py dossier   -> dossier/adhan-v2.flac ; affiche le début de chaque ligne"""
-import sys
+Le son reste hors du dépôt. Second appel (iqâma) : un seul lecteur, sans coupe, sauf « قد قامت الصلاة » qu'il dit deux fois et le livre une seule.
+Usage : python adhan.py dossier   -> dossier/adhan-v2.flac et iqama-v2.flac ; affiche le début de chaque ligne"""
+import subprocess, sys
 from pathlib import Path
 import numpy as np
-from formules import MU, HZ, lire
+from formules import MU, IQ, HZ, lire
 from fondre import ecrire
 P = dict(T=(.7, 5.4), A=(18.9, 30.6), B=(31.3, 45.8), C=(46.4, 60.4), D=(60.7, 75), H=(75.2, 85.4), I=(85.6, 109), F=(109.1, 117.8), G=(117.9, 138), Z=(138.1, 160))
 LIGNES = [("T", 0), ("AB", -5), ("CD", -5), ("AB", 0), ("CD", 0), ("HI", 0), ("FG", 0), ("Z", 0)]     # -5 dB : la reprise est « en haussant la voix »
@@ -15,4 +16,10 @@ def fabriquer(dossier):
         for k in l:
             a, b = P[k]; z = x[int(a * HZ):int(b * HZ)].copy() * 10 ** (db / 20); n = int(.05 * HZ), int(.4 * HZ); z[:n[0]] *= np.linspace(0, 1, n[0]); z[-n[1]:] *= np.linspace(1, 0, n[1]) ** 2; y.append(z)
     y = np.concatenate(y); y *= .09 / np.sqrt(np.mean(y[np.abs(y) > .1 * np.abs(y).max()] ** 2)); y *= min(1, .95 / np.abs(y).max()); ecrire(dossier / "adhan-v2.flac", y); return debuts, len(y) / HZ
-if __name__ == "__main__": print(*fabriquer(Path(sys.argv[1])))
+def iqama(dossier):
+    p = dossier / IQ.replace("/", "-")
+    if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + IQ], check=True)
+    x = lire(p); m = []
+    for a, b in ((.45, 27), (31.34, 49.6)): z = x[int(a * HZ):int(b * HZ)].copy(); n = int(.01 * HZ), int(.3 * HZ); z[:n[0]] *= np.linspace(0, 1, n[0]); z[-n[1]:] *= np.linspace(1, 0, n[1]); m.append(z)
+    y = np.concatenate(m); y *= .09 / np.sqrt(np.mean(y[np.abs(y) > .1 * np.abs(y).max()] ** 2)); y *= min(1, .95 / np.abs(y).max()); ecrire(dossier / "iqama-v2.flac", y); return len(y) / HZ
+if __name__ == "__main__": print(*fabriquer(Path(sys.argv[1])), iqama(Path(sys.argv[1])))

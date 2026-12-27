@@ -67,7 +67,7 @@ Maintenant, on invite les gens. حَيَّ عَلَى الصَّلَاةِ. « V
 
 **Seulement pour la prière de l'aube**
 
-Pour la prière de l'aube, on ajoute ici ces mots, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. « La prière vaut mieux que le sommeil. » Le livre précise : « il ne faut pas le dire pour une autre prière. »
+Pour la prière de l'aube, on ajoute ici ces mots, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. « La prière vaut mieux que le sommeil. » Le livre précise : « il ne faut pas le dire pour une autre prière. » Tu n'entendras donc pas cette phrase dans l'appel de notre muezzin.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -103,9 +103,9 @@ L'homme doit le faire, même quand il prie seul. « C'est pour lui une obligatio
 
 **Chaque phrase une seule fois**
 
-Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ. أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. حَيَّ عَلَى الصَّلَاةِ. حَيَّ عَلَى الفَلَاحِ. قَدْ قَامَتِ الصَّلَاةُ. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. لَا إِلَٰهَ إِلَّا اللَّهُ.
+Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute. [Second appel complet, voix humaine]
 
-*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 9, p. 32. Lecteur : Baihaqie Al-Arief, dans la forme du livre*
 
 **La phrase nouvelle**
 
@@ -145,6 +145,8 @@ Pour la prochaine fois, voici ton travail. Réécoute l'appel en entier, en suiv
 
 - **À vérifier en priorité** : la forme de l'appel. Elle est celle du livre : deux « اللَّهُ أَكْبَرُ » au début, chaque témoignage deux fois, puis repris deux fois plus fort (تَرْجِيع). Beaucoup de mosquées disent quatre « اللَّهُ أَكْبَرُ » au début ; la leçon ne le dit pas. Faut-il prévenir l'élève ?
 - L'appel complet : ce sont les phrases d'un vrai muezzin de Casablanca, remises dans l'ordre du livre au montage. Son appel d'origine a une autre forme. Est-ce acceptable ? Les droits de cet enregistrement ne sont pas connus (archive.org, sans licence) : à régler avant publication.
+- L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.
+- Le second appel vient d'un seul lecteur (Baihaqie Al-Arief, archive.org, sans licence connue : droits à régler). Il dit « قد قامت الصلاة » deux fois ; une des deux est retirée, comme dans le livre. Est-ce acceptable ?
 - L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
 - **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite.
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?
