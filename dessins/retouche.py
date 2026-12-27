@@ -5,6 +5,7 @@ usage : /root/venvs/img/bin/python retouche.py <liste.json> <dossier> [noms…] 
   "boucle": {"zone": polygone, "images": [a, b]}  passé l'image b, la zone rejoue a-b en aller-retour (personnage voisin qui déraille)
   "greffe": [{"images": [a, b], "zone": polygone, "depuis": [c, d], "repere": [x0, y0, x1, y1]}]  sur a-b, la zone (bras inventé) vient de l'image propre de c-d où le repère (le corps) est à la même place ; numéros avant « images »
   "rejoue": {"zone": polygone, "images": [a, b]}  la zone (personnage qui écoute, bouche fermée) joue a-b en aller-retour pendant tout le plan ; numéros avant « images » ; une liste s'il y en a plusieurs
+  "mur"   : [x0, y0, x1, y1]  bout de mur nu : ses gris sont ramenés à ceux du dessin, image par image (lumière qui dérive), noirs et blancs intacts
   "trait" : [x0, y0, x1, y1, noir]  fond uni (planche) repeint à droite du bord noir du personnage, là où l'ancien contour laisse un trait fantôme
   "rouge" : true  bouche en couleur (intérieur rouge sombre)
   "cadre" : [x0, y0, x1, y1]  plan resserré sur cette fenêtre (« bouche » se lit après)
@@ -22,7 +23,11 @@ L = {x["nom"]: x for x in json.load(open(sys.argv[1]))}; D = sys.argv[2]; R = js
 for n in sys.argv[3:] or [n for n in L if os.path.exists(f"{D}/{n}.mp4")]:
     x, r = L[n], R.get(n, {}); fond = cadre(x["image"], x["l"], x["h"], x.get("gris")).astype(np.float32); f = sorted(glob.glob(f"{D}/{n}/*.png")); a, b = r.get("images", [0, len(f) - 1]); T = f; f = f[a:b + 1]
     M = np.zeros((x["h"], x["l"]), np.float32) if "garde" in r else np.ones((x["h"], x["l"]), np.float32); [cv2.fillPoly(M, [np.array(p, np.int32)], 1.) for p in r.get("garde", [])]; [cv2.fillPoly(M, [np.array(p, np.int32)], 0.) for p in r.get("sauf", [])]
-    M = cv2.GaussianBlur(M, (0, 0), 3.5)[..., None]; V = [(cv2.imread(i).astype(np.float32) * M + fond * (1 - M)).round().astype(np.uint8) for i in f]; o = f"{D}/net/{n}.mp4"
+    def lu(i):
+        i = cv2.imread(i).astype(np.float32)
+        if "mur" not in r: return i
+        x0, y0, x1, y1 = r["mur"]; m, d = i[y0:y1, x0:x1].mean(), (fond[y0:y1, x0:x1] - i[y0:y1, x0:x1]).mean(); return np.clip(i + d * i * (255 - i) / (m * (255 - m)), 0, 255)
+    M = cv2.GaussianBlur(M, (0, 0), 3.5)[..., None]; V = [(lu(i) * M + fond * (1 - M)).round().astype(np.uint8) for i in f]; o = f"{D}/net/{n}.mp4"
     for G in r.get("greffe", []):
         x0, y0, x1, y1 = G["repere"]; w = cv2.createHanningWindow((x1 - x0, y1 - y0), cv2.CV_32F); lit = lambda k: cv2.cvtColor(cv2.imread(T[k])[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY).astype(np.float32); c, d = G["depuis"]; R0 = lit(c); de = {k: cv2.phaseCorrelate(R0, lit(k), w)[0] for k in range(c, d + 1)}
         Z = np.zeros((x["h"], x["l"]), np.float32); cv2.fillPoly(Z, [np.array(G["zone"], np.int32)], 1.); Z = cv2.GaussianBlur(Z, (0, 0), 2.)[..., None]
