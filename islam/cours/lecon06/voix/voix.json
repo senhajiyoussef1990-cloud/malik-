@@ -4608,6 +4608,139 @@
   "entendu": "وقلة الماء مع احكام الغسل سنة"
  },
  {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "C'est une سُنَّة « d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.283,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.363,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 0.76,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.472,
+    "d": 0.2
+   },
+   {
+    "mot": "user",
+    "t": 1.776,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.936,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 2.116,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.336,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 2.476,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 2.576,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.756,
+    "d": 0.2
+   },
+   {
+    "mot": "accomplissant",
+    "t": 2.916,
+    "d": 0.2
+   },
+   {
+    "mot": "rigoureusement",
+    "t": 3.496,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.176,
+    "d": 0.2
+   },
+   {
+    "mot": "pratiques",
+    "t": 4.316,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.736,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.856,
+    "d": 0.2
+   },
+   {
+    "mot": "purification",
+    "t": 4.976,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 5.556,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage.",
+    "t": 5.896,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    17037
+   ],
+   [
+    true,
+    18237,
+    34122
+   ],
+   [
+    false,
+    35322,
+    153975
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.416,
+  "entendu": "C'est une sonne, d'usée de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage."
+ },
+ {
   "id": "t12p2",
   "scene": 12,
   "texte": "En mots simples : on ne gaspille pas l'eau, mais on se lave avec soin.",
@@ -9353,6 +9486,317 @@
   "entendu": "Le livre range ses gestes en deux groupes."
  },
  {
+  "id": "t24p1",
+  "scene": 24,
+  "texte": "Certains sont une سُنَّة : se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Certains",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.497,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.657,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 1.227,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.189,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 2.371,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.691,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 2.831,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.991,
+    "d": 0.2
+   },
+   {
+    "mot": "début,",
+    "t": 3.131,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.851,
+    "d": 0.2
+   },
+   {
+    "mot": "rincer",
+    "t": 3.951,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.291,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche,",
+    "t": 4.451,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 5.191,
+    "d": 0.2
+   },
+   {
+    "mot": "entrer",
+    "t": 5.311,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.691,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 5.811,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 5.911,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.051,
+    "d": 0.2
+   },
+   {
+    "mot": "nez",
+    "t": 6.171,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.491,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.591,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 6.691,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir,",
+    "t": 6.891,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.831,
+    "d": 0.2
+   },
+   {
+    "mot": "passer",
+    "t": 7.891,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 8.171,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 8.351,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 8.511,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 8.711,
+    "d": 0.2
+   },
+   {
+    "mot": "oreilles.",
+    "t": 8.851,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    28248
+   ],
+   [
+    true,
+    29448,
+    45333
+   ],
+   [
+    false,
+    52533,
+    225373
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.391,
+  "entendu": "Certains sont une sun. Se laver les mains au début, se rincer la bouche, faire entrer l'eau dans le nez et la faire sortir, et passer la main sur les oreilles."
+ },
+ {
+  "id": "t24p2",
+  "scene": 24,
+  "texte": "Tu as appris ce mot dans la première leçon. C'est ce que faisait le Prophète, et que l'on suit.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.022,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.202,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 1.322,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.622,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.822,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.862,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.962,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "faisait",
+    "t": 3.202,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.442,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 3.582,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.162,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.542,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.662,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.742,
+    "d": 0.2
+   },
+   {
+    "mot": "suit.",
+    "t": 4.802,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    127305
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.304,
+  "entendu": "Tu as appris ce mot dans la première leçon. C'est ce que faisait le prophète et que l'on suit."
+ },
+ {
   "id": "t24p3",
   "scene": 24,
   "texte": "« Les autres obligations concernant l'ablution sont d'institution divine. »",
@@ -9419,6 +9863,114 @@
   "liaisons_absentes": [],
   "duree": 3.964,
   "entendu": "Les autres obligations concernant l'ablution sont d'institutions divines."
+ },
+ {
+  "id": "t24p4",
+  "scene": 24,
+  "texte": "C'est-à-dire que ces gestes sont obligatoires : le visage, les bras, la tête et les pieds.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.272,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 0.812,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes",
+    "t": 0.952,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.412,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoires",
+    "t": 1.552,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.832,
+    "d": 0.2
+   },
+   {
+    "mot": "visage,",
+    "t": 2.912,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.952,
+    "d": 0.2
+   },
+   {
+    "mot": "bras,",
+    "t": 4.052,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.952,
+    "d": 0.2
+   },
+   {
+    "mot": "tête",
+    "t": 5.052,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.312,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.812,
+    "d": 0.2
+   },
+   {
+    "mot": "pieds.",
+    "t": 5.912,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    152479
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.353,
+  "entendu": "c'est-à-dire que ces gestes sont obligatoires, le visage, les bras, la tête et les pieds."
  },
  {
   "id": "t24p5",

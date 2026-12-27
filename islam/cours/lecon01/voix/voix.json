@@ -1629,6 +1629,1172 @@
   "entendu": "En mot simple, ce livre est fait pour ceux qui commencent petit et grand."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Avant de continuer, voici deux mots importants. Dès le début du livre, l'auteur les emploie, et tu les entendras dans toutes nos leçons.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.211,
+    "d": 0.2
+   },
+   {
+    "mot": "continuer,",
+    "t": 0.411,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 1.091,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.311,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 1.531,
+    "d": 0.2
+   },
+   {
+    "mot": "importants.",
+    "t": 1.711,
+    "d": 0.2
+   },
+   {
+    "mot": "Dès",
+    "t": 2.571,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.651,
+    "d": 0.2
+   },
+   {
+    "mot": "début",
+    "t": 2.751,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.971,
+    "d": 0.2
+   },
+   {
+    "mot": "livre,",
+    "t": 3.091,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.611,
+    "d": 0.2
+   },
+   {
+    "mot": "auteur",
+    "t": 3.671,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.891,
+    "d": 0.2
+   },
+   {
+    "mot": "emploie,",
+    "t": 4.071,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.611,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.031,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.151,
+    "d": 0.2
+   },
+   {
+    "mot": "entendras",
+    "t": 5.271,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 5.691,
+    "d": 0.2
+   },
+   {
+    "mot": "toutes",
+    "t": 5.831,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 6.071,
+    "d": 0.2
+   },
+   {
+    "mot": "leçons.",
+    "t": 6.251,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160578
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.691,
+  "entendu": "Avant de continuer, voici deux mots importants. Dès le début du livre, l'auteur les emploie et tu les entendras dans toutes nos leçons."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Le premier est الوَاجِب, l'obligation.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.61,
+    "d": 0.2
+   },
+   {
+    "mot": "الوَاجِب",
+    "t": 1.234,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.558,
+    "d": 0.2
+   },
+   {
+    "mot": "obligation.",
+    "t": 2.618,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    28416
+   ],
+   [
+    true,
+    29616,
+    52741
+   ],
+   [
+    false,
+    59941,
+    82021
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.418,
+  "entendu": "Le premier est à l'obligation."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "deuxième",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.572,
+    "d": 0.2
+   },
+   {
+    "mot": "السُّنَّة",
+    "t": 1.134,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 2.122,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.314,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.514,
+    "d": 0.2
+   },
+   {
+    "mot": "sortes",
+    "t": 2.814,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.254,
+    "d": 0.2
+   },
+   {
+    "mot": "actes.",
+    "t": 3.374,
+    "d": 0.2
+   },
+   {
+    "mot": "Voyons",
+    "t": 4.054,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.454,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.614,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 4.894,
+    "d": 0.2
+   },
+   {
+    "mot": "un.",
+    "t": 5.094,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    26015
+   ],
+   [
+    true,
+    27215,
+    43729
+   ],
+   [
+    false,
+    50929,
+    127532
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.314,
+  "entendu": "Le deuxième est Asun. Ce sont deux sortes d'actes. Voyons-les, un par un."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "الوَاجِب, c'est un « acte qui entraîne approbation quand on le fait et désapprobation quand on s'en abstient. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "الوَاجِب",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.416,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.496,
+    "d": 0.2
+   },
+   {
+    "mot": "acte",
+    "t": 1.636,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.976,
+    "d": 0.2
+   },
+   {
+    "mot": "entraîne",
+    "t": 2.056,
+    "d": 0.2
+   },
+   {
+    "mot": "approbation",
+    "t": 2.476,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 3.116,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.316,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.456,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 3.576,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.796,
+    "d": 0.2
+   },
+   {
+    "mot": "désapprobation",
+    "t": 4.276,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 5.056,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 5.296,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 5.416,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.536,
+    "d": 0.2
+   },
+   {
+    "mot": "abstient.",
+    "t": 5.576,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    23128
+   ],
+   [
+    false,
+    30328,
+    145352
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.056,
+  "entendu": "c'est un acte qui entraîne approbation quand on le fait et désapprobation quand on s'en appstient."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "En mots simples : c'est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "simples",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.986,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.026,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 1.106,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.466,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 2.786,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.946,
+    "d": 0.2
+   },
+   {
+    "mot": "demande,",
+    "t": 3.086,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.426,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.746,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran,",
+    "t": 3.866,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.326,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 4.546,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.706,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche",
+    "t": 4.826,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.106,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.206,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète.",
+    "t": 5.326,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143194
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.966,
+  "entendu": "En mot simple, c'est obligatoire. Dieu nous le demande dans le Coran ou par la bouche de son prophète."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Par exemple, les cinq prières de chaque jour.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Par",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple,",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.909,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq",
+    "t": 0.989,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 1.229,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.649,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 1.769,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 1.929,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57808
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.409,
+  "entendu": "Par exemple, les cinq prières de chaque jour."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "« Un acte a le caractère de سُنَّة quand, sans être وَاجِب, il a été fait habituellement et publiquement par le Prophète. »",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "acte",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.722,
+    "d": 0.2
+   },
+   {
+    "mot": "caractère",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 1.955,
+    "d": 0.2
+   },
+   {
+    "mot": "quand,",
+    "t": 2.667,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.851,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 3.411,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاجِب",
+    "t": 4.005,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.289,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 5.409,
+    "d": 0.2
+   },
+   {
+    "mot": "été",
+    "t": 5.509,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 5.649,
+    "d": 0.2
+   },
+   {
+    "mot": "habituellement",
+    "t": 5.849,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.509,
+    "d": 0.2
+   },
+   {
+    "mot": "publiquement",
+    "t": 6.729,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 7.269,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.429,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète.",
+    "t": 7.57,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    45719
+   ],
+   [
+    true,
+    46919,
+    62804
+   ],
+   [
+    false,
+    64004,
+    94927
+   ],
+   [
+    true,
+    96127,
+    114607
+   ],
+   [
+    false,
+    121807,
+    197326
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.222,
+  "entendu": "un acte à le caractère de « sun » quand, sans être, il a été fait habituellement et publiquement par le prophète."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "En mots simples : le Prophète le faisait souvent, devant tout le monde. Alors, nous le faisons aussi, pour suivre son exemple.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "simples",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.507,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 1.587,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.067,
+    "d": 0.2
+   },
+   {
+    "mot": "faisait",
+    "t": 2.207,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent,",
+    "t": 2.387,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 2.847,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 3.527,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.787,
+    "d": 0.2
+   },
+   {
+    "mot": "monde.",
+    "t": 3.887,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 4.707,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 4.967,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.167,
+    "d": 0.2
+   },
+   {
+    "mot": "faisons",
+    "t": 5.267,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 5.607,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.927,
+    "d": 0.2
+   },
+   {
+    "mot": "suivre",
+    "t": 6.367,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.667,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple.",
+    "t": 6.907,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    179687
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.487,
+  "entendu": "En mots simples, le prophète le faisait souvent devant tout le monde, alors nous le faisons aussi pour suivre son exemple."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Prenons un exemple, que nous verrons à la fin de cette leçon : le salut.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Prenons",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.411,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple,",
+    "t": 0.511,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.971,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.451,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 1.591,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.011,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.111,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 2.171,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.431,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.571,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 2.751,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.731,
+    "d": 0.2
+   },
+   {
+    "mot": "salut.",
+    "t": 3.831,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    106343
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.431,
+  "entendu": "Prenons un exemple que nous verrons à la fin de cette leçon, le salut."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Répondre au salut, c'est obligatoire.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Répondre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "salut,",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.452,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.512,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 1.592,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57412
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.392,
+  "entendu": "Répondre au salut, c'est obligatoire."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Saluer le premier, c'est une سُنَّة.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Saluer",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "premier,",
+    "t": 0.588,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.148,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.228,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.328,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 1.847,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    43118
+   ],
+   [
+    true,
+    44318,
+    60203
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.508,
+  "entendu": "Salut et le premier, c'est une."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Dans chaque leçon, je te dirai donc si un geste est obligatoire, ou si c'est une سُنَّة.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.442,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 1.442,
+    "d": 0.2
+   },
+   {
+    "mot": "dirai",
+    "t": 1.562,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 1.842,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.222,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire,",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.462,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.942,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.082,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.202,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.302,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 4.725,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112198
+   ],
+   [
+    true,
+    113398,
+    129283
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.387,
+  "entendu": "Dans chaque leçon, je te dirai donc si un geste est obligatoire ou si c'est une sonne."
+ },
+ {
   "id": "t09p0",
   "scene": 9,
   "texte": "Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu.",
@@ -5734,6 +6900,222 @@
   ],
   "duree": 4.695,
   "entendu": "ورد السلام واجد والاكتداء به سنة مرغب فيها"
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "« Répondre au salut est d'obligation divine », et l'adresser le premier est une سُنَّة recommandée.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Répondre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "salut",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.152,
+    "d": 0.2
+   },
+   {
+    "mot": "obligation",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "divine",
+    "t": 1.652,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.272,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.752,
+    "d": 0.2
+   },
+   {
+    "mot": "adresser",
+    "t": 2.892,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.152,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 3.352,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.732,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.412,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 4.912,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandée.",
+    "t": 5.624,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116697
+   ],
+   [
+    true,
+    117897,
+    133782
+   ],
+   [
+    false,
+    134982,
+    154992
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.458,
+  "entendu": "Répondre aux salus et d'obligations divines et l'adresser le premier est une SON recommandée."
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Retiens bien ces deux règles. Saluer le premier, c'est une سُنَّة. Répondre, c'est obligatoire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Retiens",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.432,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.832,
+    "d": 0.2
+   },
+   {
+    "mot": "règles.",
+    "t": 0.972,
+    "d": 0.2
+   },
+   {
+    "mot": "Saluer",
+    "t": 1.222,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.492,
+    "d": 0.2
+   },
+   {
+    "mot": "premier,",
+    "t": 2.592,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 3.212,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.352,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.432,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 3.96,
+    "d": 0.2
+   },
+   {
+    "mot": "Répondre,",
+    "t": 4.922,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.172,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.422,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 5.87,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93835
+   ],
+   [
+    true,
+    95035,
+    110920
+   ],
+   [
+    false,
+    118120,
+    162001
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.75,
+  "entendu": "Retiens bien ces deux règles. Saluté le premier, c'est une sonne. Répondre cet obligatoire."
  },
  {
   "id": "t18p0",

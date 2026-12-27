@@ -471,6 +471,167 @@
   "entendu": "C'est la science, le savoir."
  },
  {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Saluer le premier, est-ce une obligation, ou une سُنَّة ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Saluer",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.515,
+    "d": 0.2
+   },
+   {
+    "mot": "premier,",
+    "t": 0.615,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.495,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.615,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.695,
+    "d": 0.2
+   },
+   {
+    "mot": "obligation,",
+    "t": 1.795,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.155,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.715,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 3.145,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74272
+   ],
+   [
+    true,
+    75472,
+    91357
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.807,
+  "entendu": "saluer le premier, est-ce une obligation ou une sône ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "C'est une سُنَّة. Ce qui est obligatoire, c'est de répondre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.238,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 1.71,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.892,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.052,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire,",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 3.092,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.232,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.292,
+    "d": 0.2
+   },
+   {
+    "mot": "répondre.",
+    "t": 3.372,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    16760
+   ],
+   [
+    true,
+    17960,
+    33845
+   ],
+   [
+    false,
+    41045,
+    96763
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.032,
+  "entendu": "C'est une sonne, ce qui est obligatoire, c'est de répondre."
+ },
+ {
   "id": "t03p0",
   "scene": 3,
   "texte": "Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit.",

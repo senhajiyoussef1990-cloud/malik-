@@ -3779,6 +3779,89 @@
   "entendu": "Pour la prière du vendredi, le livre dit, le lavage est obligatoire pour cette prière."
  },
  {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Au chapitre quarante, il dit que ce même lavage est une سُنَّة.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante,",
+    "t": 0.377,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.727,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 1.827,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.007,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.167,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.367,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage",
+    "t": 2.587,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.167,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.347,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 3.857,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91361
+   ],
+   [
+    true,
+    92561,
+    108446
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.519,
+  "entendu": "Au chapitre 40, il dit que ce même lavage est une sunne."
+ },
+ {
   "id": "t10p3",
   "scene": 10,
   "texte": "C'est-à-dire qu'il vient de l'exemple du Prophète.",
