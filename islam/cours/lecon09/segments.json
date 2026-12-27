@@ -104,13 +104,13 @@
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Au début de l'après-midi, c'est الظُّهْر.",
+  "texte": "Au milieu du jour, c'est الظُّهْر.",
   "silence": 3.0
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Au milieu de l'après-midi, c'est العَصْر.",
+  "texte": "L'après-midi, c'est العَصْر.",
   "silence": 3.0
  },
  {
@@ -128,7 +128,7 @@
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie : les prières du jour. On commence par الصُّبْح.",
+  "texte": "Troisième partie : les prières du jour. Je te lis les mots du livre, puis je te les explique. La première est الصُّبْح.",
   "silence": 0.5
  },
  {
@@ -140,25 +140,37 @@
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Son heure commence quand une lumière apparaît à l'est. Elle s'étale sur l'horizon, c'est-à-dire là où le ciel touche la terre.",
-  "silence": 1.2
+  "texte": "Son temps commence « quand l'aurore fend les ténèbres, en répandant de la lumière à l'extrême Est. »",
+  "silence": 0.7
  },
  {
   "id": "t06p3",
   "scene": 6,
-  "texte": "Elle finit quand il fait bien clair, juste avant que le soleil se montre.",
-  "silence": 1.2
+  "texte": "Les ténèbres, c'est le noir de la nuit. L'aurore, c'est la première lumière du matin.",
+  "silence": 0.8
  },
  {
   "id": "t06p4",
   "scene": 6,
-  "texte": "Entre les deux, tu as du temps. Mais « il est plus méritoire de choisir le début pour prier. » C'est-à-dire que c'est mieux.",
+  "texte": "La fin de son temps, c'est « la clarté brillante » qui « accompagne l'apparition du bord du disque solaire. »",
+  "silence": 0.7
+ },
+ {
+  "id": "t06p5",
+  "scene": 6,
+  "texte": "Le disque solaire, c'est le soleil, tout rond. Il fait donc bien clair, et le bord du soleil va se montrer.",
+  "silence": 0.8
+ },
+ {
+  "id": "t06p6",
+  "scene": 6,
+  "texte": "Et le livre ajoute : « il est plus méritoire de choisir le début pour prier. » Plus méritoire, c'est-à-dire que c'est mieux.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Pour les deux prières suivantes, le livre regarde l'ombre. C'est très simple.",
+  "texte": "Pour les deux prières suivantes, le livre parle de l'ombre. Voici un exemple, pour bien comprendre.",
   "silence": 0.5
  },
  {
@@ -170,7 +182,7 @@
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Au milieu de la journée, le soleil est tout en haut. L'ombre est alors très courte.",
+  "texte": "Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte.",
   "silence": 0.7
  },
  {
@@ -182,7 +194,7 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "La deuxième prière est الظُّهْر.",
+  "texte": "La deuxième prière est الظُّهْر. Le livre l'appelle « la prière du milieu du jour. »",
   "silence": 0.5
  },
  {
@@ -194,25 +206,37 @@
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Son heure commence quand le soleil quitte le milieu du ciel, et que l'ombre commence à grandir.",
-  "silence": 1.0
+  "texte": "Son temps commence au « moment où le soleil décline du milieu du ciel et où l'ombre commence à augmenter. »",
+  "silence": 0.7
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Elle finit quand l'ombre a grandi d'une fois la taille du bâton. On compte à partir de l'ombre de midi.",
-  "silence": 2.0
+  "texte": "Décliner, c'est descendre. Le soleil était tout en haut, et il commence à descendre.",
+  "silence": 0.8
+ },
+ {
+  "id": "t08p4",
+  "scene": 8,
+  "texte": "La fin de son temps, c'est « le moment où l'ombre de chaque objet devient égale à cet objet. »",
+  "silence": 1.6
+ },
+ {
+  "id": "t08p5",
+  "scene": 8,
+  "texte": "Pour un bâton, l'ombre a grandi d'une fois sa taille. On ne compte pas la petite ombre du milieu du jour.",
+  "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "En été, il fait très chaud à cette heure.",
+  "texte": "Que fait-on en été ? Le livre répond.",
   "silence": 0.5
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Le livre recommande donc d'attendre un peu, jusqu'à ce que l'ombre grandisse d'un quart.",
+  "texte": "« En été, il est recommandé de retarder cette prière jusqu'au moment où l'ombre de chaque chose a augmenté d'un quart. »",
   "silence": 0.7
  },
  {
@@ -230,7 +254,7 @@
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "La troisième prière est العَصْر.",
+  "texte": "La troisième prière est العَصْر, la prière de l'après-midi.",
   "silence": 0.5
  },
  {
@@ -242,19 +266,25 @@
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Son heure commence juste quand l'heure de la prière précédente finit. Il n'y a pas de trou entre les deux.",
+  "texte": "Le début de son temps, c'est la fin du temps de la prière précédente. L'une finit, et l'autre commence.",
   "silence": 0.8
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "Elle finit quand l'ombre a grandi de deux fois la taille du bâton.",
-  "silence": 2.2
+  "texte": "La fin de son temps, c'est « le moment où l'ombre de chaque objet devient égale à deux fois celui-ci. »",
+  "silence": 1.6
  },
  {
   "id": "t10p4",
   "scene": 10,
-  "texte": "Le livre cite aussi d'autres avis. Selon l'imam Malik, son heure dure tant que le soleil n'est pas devenu pâle.",
+  "texte": "Pour un bâton, l'ombre a grandi de deux fois sa taille.",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p5",
+  "scene": 10,
+  "texte": "Le livre cite aussi d'autres avis. Selon Malik, ce temps dure « tant que le soleil ne pâlit pas. » Pâlir, c'est devenir moins vif, moins brillant.",
   "silence": 0.9
  },
  {
@@ -272,13 +302,19 @@
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Son heure, « c'est le coucher du soleil. » Dès que le soleil a disparu, on prie.",
-  "silence": 1.4
+  "texte": "« Son temps, c'est le coucher du soleil. »",
+  "silence": 1.8
  },
  {
   "id": "t11p3",
   "scene": 11,
-  "texte": "Attention : celle-ci, on ne la retarde pas. Le livre dit qu'elle n'a qu'un seul moment.",
+  "texte": "« Quand donc le soleil se cache derrière le voile de la nuit tombante, cette prière est obligatoire et on ne peut la retarder. »",
+  "silence": 0.8
+ },
+ {
+  "id": "t11p4",
+  "scene": 11,
+  "texte": "Le livre ajoute : « Elle n'a qu'un seul moment. » On la fait donc tout de suite.",
   "silence": 0.9
  },
  {
@@ -296,43 +332,55 @@
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Après le coucher du soleil, il reste une lueur rouge dans le ciel.",
-  "silence": 0.8
+  "texte": "Son temps commence quand « disparaît la lueur crépusculaire du soir. »",
+  "silence": 1.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Quand cette lueur a disparu, l'heure de la prière commence.",
-  "silence": 1.6
+  "texte": "Cette lueur, « c'est la lueur rouge qui subsiste au couchant, produite par les derniers rayons du soleil. » On attend donc que le rouge ait disparu du ciel.",
+  "silence": 0.8
  },
  {
   "id": "t12p4",
   "scene": 12,
-  "texte": "Si l'on a une occupation, ou une excuse, on peut attendre jusqu'à la fin du premier tiers de la nuit. C'est la nuit coupée en trois parts : on prend la première.",
+  "texte": "Ce temps dure jusqu'à la fin du « premier tiers de la nuit pour ceux qui veulent la différer en raison d'une occupation ou d'une excuse. »",
   "silence": 0.7
  },
  {
   "id": "t12p5",
   "scene": 12,
-  "texte": "Mais il vaut mieux prier dès le début.",
+  "texte": "Différer, c'est faire plus tard. Le premier tiers, c'est la nuit coupée en trois parts : on prend la première.",
+  "silence": 0.7
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "« Mais il vaut mieux faire cette prière tout au début de son temps. »",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Le livre ajoute deux conseils pour la prière de la nuit.",
+  "texte": "Le livre donne encore une règle pour la prière de la nuit.",
   "silence": 0.5
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Avant de la faire, on évite de dormir.",
+  "texte": "« Il est réprouvable de dormir avant et, après, de s'entretenir de choses qui n'ont point un caractère d'occupation sérieuse. »",
   "silence": 0.7
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Et après l'avoir faite, on évite de discuter longtemps, sans raison sérieuse.",
+  "texte": "Réprouvable, c'est-à-dire que ce n'est pas bien vu. S'entretenir, c'est discuter.",
+  "silence": 0.7
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Donc, on ne dort pas avant de prier. Et après, on ne discute pas sans raison sérieuse.",
   "silence": 0.9
  },
  {
@@ -344,19 +392,19 @@
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "La lumière de l'aube apparaît : الصُّبْح.",
+  "texte": "C'est l'aube : الصُّبْح.",
   "silence": 3.0
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Le soleil commence à descendre : الظُّهْر.",
+  "texte": "C'est le milieu du jour : الظُّهْر.",
   "silence": 3.0
  },
  {
   "id": "t14p3",
   "scene": 14,
-  "texte": "L'ombre a grandi : العَصْر.",
+  "texte": "C'est l'après-midi : العَصْر.",
   "silence": 3.0
  },
  {
@@ -368,7 +416,7 @@
  {
   "id": "t14p5",
   "scene": 14,
-  "texte": "La lueur rouge a disparu : العِشَاء.",
+  "texte": "C'est la nuit : العِشَاء.",
   "silence": 3.0
  },
  {
@@ -446,7 +494,7 @@
  {
   "id": "t17p2",
   "scene": 17,
-  "texte": "Et regarde le ciel à l'aube, à midi, et au coucher du soleil.",
+  "texte": "Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil.",
   "silence": 0.6
  },
  {

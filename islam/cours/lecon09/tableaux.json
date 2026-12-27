@@ -117,13 +117,13 @@
      "t": "lig",
      "q": 2,
      "a": "الظُّهْر",
-     "f": "Au début de l'après-midi"
+     "f": "Au milieu du jour"
     },
     {
      "t": "lig",
      "q": 3,
      "a": "العَصْر",
-     "f": "Au milieu de l'après-midi"
+     "f": "L'après-midi"
     },
     {
      "t": "lig",
@@ -150,7 +150,7 @@
     ],
     [
      "aubeFin",
-     3
+     4
     ]
    ],
    "e": [
@@ -158,12 +158,12 @@
      "t": "geste",
      "q": 1,
      "a": "فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ",
-     "f": "Elle commence quand la lumière de l'aube apparaît."
+     "f": "Début : « quand l'aurore fend [les ténèbres] en répandant de la lumière à l'extrême Est »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "Elle finit quand il fait bien clair, juste avant le soleil"
+     "q": 4,
+     "x": "Fin : « la clarté brillante qui … accompagne l'apparition du bord du disque solaire »"
     }
    ],
    "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
@@ -190,7 +190,7 @@
     {
      "t": "pt",
      "q": 2,
-     "x": "À midi, quand le soleil est tout en haut, l'ombre est très courte"
+     "x": "Au milieu du jour, l'ombre est très courte"
     },
     {
      "t": "pt",
@@ -198,11 +198,11 @@
      "x": "Puis le soleil descend, et l'ombre grandit"
     }
    ],
-   "s": "L'ombre sert de repère dans la رِسَالَة, chapitre 8, p. 31"
+   "s": "Exemple de la chaîne, pour comprendre l'ombre dont parle la رِسَالَة, chapitre 8, p. 31"
   },
   {
    "p": 3,
-   "h": "2. Le début de l'après-midi",
+   "h": "2. La prière du milieu du jour",
    "g": [
     [
      "midi",
@@ -210,7 +210,7 @@
     ],
     [
      "ombre1",
-     3
+     4
     ]
    ],
    "e": [
@@ -218,12 +218,12 @@
      "t": "geste",
      "q": 1,
      "a": "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ",
-     "f": "Elle commence quand le soleil quitte le milieu du ciel."
+     "f": "Début : « le moment où le soleil décline du milieu du ciel et où l'ombre commence à augmenter »"
     },
     {
      "t": "pt",
-     "q": 3,
-     "x": "Elle finit quand l'ombre a grandi d'une fois la taille du bâton"
+     "q": 4,
+     "x": "Fin : « le moment où l'ombre de chaque objet devient égale à cet objet »"
     }
    ],
    "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
@@ -239,9 +239,9 @@
    ],
    "e": [
     {
-     "t": "pt",
+     "t": "cit",
      "q": 1,
-     "x": "Il est recommandé de la retarder un peu, jusqu'à ce que l'ombre grandisse d'un quart"
+     "f": "« En été, il est recommandé de retarder cette prière jusqu'au moment où l'ombre de chaque chose a augmenté d'un quart »"
     },
     {
      "t": "pt",
@@ -253,7 +253,7 @@
   },
   {
    "p": 3,
-   "h": "3. Le milieu de l'après-midi",
+   "h": "3. La prière de l'après-midi",
    "g": [
     [
      "ombre1",
@@ -269,24 +269,24 @@
      "t": "geste",
      "q": 1,
      "a": "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ",
-     "f": "Elle commence quand l'heure de la prière précédente finit."
+     "f": "Début : la fin du temps de la prière précédente"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Elle finit quand l'ombre a grandi de deux fois la taille du bâton"
+     "x": "Fin : « le moment où l'ombre de chaque objet devient égale à deux fois celui-ci »"
     },
     {
      "t": "pt",
-     "q": 4,
-     "x": "Un autre avis : tant que le soleil n'est pas devenu pâle"
+     "q": 5,
+     "x": "Un autre avis, celui de Malik : « tant que le soleil ne pâlit pas »"
     }
    ],
    "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "4. Le coucher du soleil",
+   "h": "4. La prière du coucher du soleil",
    "g": [
     [
      "couchant",
@@ -298,19 +298,19 @@
      "t": "geste",
      "q": 1,
      "a": "فَوَقْتُهَا غُرُوبُ الشَّمْسِ",
-     "f": "Son heure, « c'est le coucher du soleil »."
+     "f": "« … son temps, c'est le coucher du soleil. »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "On ne la retarde pas : elle n'a qu'un seul moment"
+     "x": "« Quand donc le soleil se cache derrière le voile [de la nuit tombante] cette prière est obligatoire et on ne peut la retarder. »"
     }
    ],
    "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "5. La nuit",
+   "h": "5. La prière de la nuit",
    "g": [
     [
      "rouge",
@@ -318,7 +318,7 @@
     ],
     [
      "nuit",
-     3
+     2
     ]
    ],
    "e": [
@@ -326,34 +326,29 @@
      "t": "geste",
      "q": 1,
      "a": "غَيْبُوبَةُ الشَّفَقِ",
-     "f": "Elle commence quand la lueur rouge a disparu."
+     "f": "Début : quand « disparaît la lueur crépusculaire du soir »"
     },
     {
      "t": "pt",
      "q": 4,
-     "x": "Avec une occupation ou une excuse, on peut attendre jusqu'à la fin du premier tiers de la nuit"
+     "x": "Jusqu'au « premier tiers de la nuit pour ceux qui veulent la différer en raison d'une occupation ou d'une excuse »"
     },
     {
      "t": "pt",
-     "q": 5,
-     "x": "Mais il vaut mieux la faire au début"
+     "q": 6,
+     "x": "« Mais il vaut mieux faire cette prière tout au début de son temps. »"
     }
    ],
    "s": "رِسَالَة, chapitre 8, p. 31-32. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "Deux conseils pour le soir",
+   "h": "Avant et après cette prière",
    "e": [
     {
-     "t": "pt",
+     "t": "cit",
      "q": 1,
-     "x": "Avant la prière de la nuit : éviter de dormir"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Après : éviter de discuter sans raison sérieuse"
+     "f": "« Il est réprouvable de dormir avant et, après, de s'entretenir de choses qui n'ont point un caractère d'occupation [sérieuse]. »"
     }
    ],
    "s": "رِسَالَة, chapitre 8, p. 32. Trad. L. Bercher, revue par M. Zawi"
@@ -376,13 +371,13 @@
        "midi",
        2,
        0,
-       "Après midi"
+       "Milieu du jour"
       ],
       [
        "ombre1",
        3,
        0,
-       "L'ombre grandit"
+       "L'après-midi"
       ],
       [
        "couchant",
@@ -458,7 +453,7 @@
     {
      "t": "pt",
      "q": 2,
-     "x": "Regarder le ciel à l'aube, à midi et au coucher du soleil"
+     "x": "Regarder le ciel à l'aube, au milieu du jour et au coucher du soleil"
     },
     {
      "t": "suite",

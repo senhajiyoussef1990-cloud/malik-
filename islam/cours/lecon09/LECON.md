@@ -34,7 +34,7 @@ Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en ent
 
 **Les cinq noms**
 
-Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi. À l'aube, c'est الصُّبْح. [silence 3 s] Au début de l'après-midi, c'est الظُّهْر. [silence 3 s] Au milieu de l'après-midi, c'est العَصْر. [silence 3 s] Au coucher du soleil, c'est المَغْرِب. [silence 3 s] Et la nuit, c'est العِشَاء. [silence 3 s]
+Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi. À l'aube, c'est الصُّبْح. [silence 3 s] Au milieu du jour, c'est الظُّهْر. [silence 3 s] L'après-midi, c'est العَصْر. [silence 3 s] Au coucher du soleil, c'est المَغْرِب. [silence 3 s] Et la nuit, c'est العِشَاء. [silence 3 s]
 
 *Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
 
@@ -43,52 +43,52 @@ Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi
 
 **1. La prière de l'aube**
 
-Troisième partie : les prières du jour. On commence par الصُّبْح. فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ. Son heure commence quand une lumière apparaît à l'est. Elle s'étale sur l'horizon, c'est-à-dire là où le ciel touche la terre. Elle finit quand il fait bien clair, juste avant que le soleil se montre. Entre les deux, tu as du temps. Mais « il est plus méritoire de choisir le début pour prier. » C'est-à-dire que c'est mieux.
+Troisième partie : les prières du jour. Je te lis les mots du livre, puis je te les explique. La première est الصُّبْح. فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ. Son temps commence « quand l'aurore fend les ténèbres, en répandant de la lumière à l'extrême Est. » Les ténèbres, c'est le noir de la nuit. L'aurore, c'est la première lumière du matin. La fin de son temps, c'est « la clarté brillante » qui « accompagne l'apparition du bord du disque solaire. » Le disque solaire, c'est le soleil, tout rond. Il fait donc bien clair, et le bord du soleil va se montrer. Et le livre ajoute : « il est plus méritoire de choisir le début pour prier. » Plus méritoire, c'est-à-dire que c'est mieux.
 
 *Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
 
 **Une astuce : regarder l'ombre**
 
-Pour les deux prières suivantes, le livre regarde l'ombre. C'est très simple. Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre. Au milieu de la journée, le soleil est tout en haut. L'ombre est alors très courte. Ensuite, le soleil descend, et l'ombre grandit. [silence 2.4 s]
+Pour les deux prières suivantes, le livre parle de l'ombre. Voici un exemple, pour bien comprendre. Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre. Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte. Ensuite, le soleil descend, et l'ombre grandit. [silence 2.4 s]
 
-*Source : L'ombre sert de repère dans la رِسَالَة, chapitre 8, p. 31*
+*Source : Exemple de la chaîne, pour comprendre l'ombre dont parle la رِسَالَة, chapitre 8, p. 31*
 
-**2. Le début de l'après-midi**
+**2. La prière du milieu du jour**
 
-La deuxième prière est الظُّهْر. إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ. Son heure commence quand le soleil quitte le milieu du ciel, et que l'ombre commence à grandir. Elle finit quand l'ombre a grandi d'une fois la taille du bâton. On compte à partir de l'ombre de midi. [silence 2 s]
+La deuxième prière est الظُّهْر. Le livre l'appelle « la prière du milieu du jour. » إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ. Son temps commence au « moment où le soleil décline du milieu du ciel et où l'ombre commence à augmenter. » Décliner, c'est descendre. Le soleil était tout en haut, et il commence à descendre. La fin de son temps, c'est « le moment où l'ombre de chaque objet devient égale à cet objet. » [silence 1.6 s] Pour un bâton, l'ombre a grandi d'une fois sa taille. On ne compte pas la petite ombre du milieu du jour.
 
 *Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
 
 **Et en été ?**
 
-En été, il fait très chaud à cette heure. Le livre recommande donc d'attendre un peu, jusqu'à ce que l'ombre grandisse d'un quart. Un quart, c'est un petit morceau : quatre quarts font un bâton entier. Le livre cite aussi d'autres avis sur ce point.
+Que fait-on en été ? Le livre répond. « En été, il est recommandé de retarder cette prière jusqu'au moment où l'ombre de chaque chose a augmenté d'un quart. » Un quart, c'est un petit morceau : quatre quarts font un bâton entier. Le livre cite aussi d'autres avis sur ce point.
 
 *Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
 
-**3. Le milieu de l'après-midi**
+**3. La prière de l'après-midi**
 
-La troisième prière est العَصْر. وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ. Son heure commence juste quand l'heure de la prière précédente finit. Il n'y a pas de trou entre les deux. Elle finit quand l'ombre a grandi de deux fois la taille du bâton. [silence 2.2 s] Le livre cite aussi d'autres avis. Selon l'imam Malik, son heure dure tant que le soleil n'est pas devenu pâle.
+La troisième prière est العَصْر, la prière de l'après-midi. وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ. Le début de son temps, c'est la fin du temps de la prière précédente. L'une finit, et l'autre commence. La fin de son temps, c'est « le moment où l'ombre de chaque objet devient égale à deux fois celui-ci. » [silence 1.6 s] Pour un bâton, l'ombre a grandi de deux fois sa taille. Le livre cite aussi d'autres avis. Selon Malik, ce temps dure « tant que le soleil ne pâlit pas. » Pâlir, c'est devenir moins vif, moins brillant.
 
 *Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 4. Le soir
 
-**4. Le coucher du soleil**
+**4. La prière du coucher du soleil**
 
-Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب. فَوَقْتُهَا غُرُوبُ الشَّمْسِ. Son heure, « c'est le coucher du soleil. » Dès que le soleil a disparu, on prie. Attention : celle-ci, on ne la retarde pas. Le livre dit qu'elle n'a qu'un seul moment.
+Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب. فَوَقْتُهَا غُرُوبُ الشَّمْسِ. « Son temps, c'est le coucher du soleil. » [silence 1.8 s] « Quand donc le soleil se cache derrière le voile de la nuit tombante, cette prière est obligatoire et on ne peut la retarder. » Le livre ajoute : « Elle n'a qu'un seul moment. » On la fait donc tout de suite.
 
 *Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
 
-**5. La nuit**
+**5. La prière de la nuit**
 
-La cinquième prière est العِشَاء. غَيْبُوبَةُ الشَّفَقِ. Après le coucher du soleil, il reste une lueur rouge dans le ciel. Quand cette lueur a disparu, l'heure de la prière commence. [silence 1.6 s] Si l'on a une occupation, ou une excuse, on peut attendre jusqu'à la fin du premier tiers de la nuit. C'est la nuit coupée en trois parts : on prend la première. Mais il vaut mieux prier dès le début.
+La cinquième prière est العِشَاء. غَيْبُوبَةُ الشَّفَقِ. Son temps commence quand « disparaît la lueur crépusculaire du soir. » [silence 1.6 s] Cette lueur, « c'est la lueur rouge qui subsiste au couchant, produite par les derniers rayons du soleil. » On attend donc que le rouge ait disparu du ciel. Ce temps dure jusqu'à la fin du « premier tiers de la nuit pour ceux qui veulent la différer en raison d'une occupation ou d'une excuse. » Différer, c'est faire plus tard. Le premier tiers, c'est la nuit coupée en trois parts : on prend la première. « Mais il vaut mieux faire cette prière tout au début de son temps. »
 
 *Source : رِسَالَة, chapitre 8, p. 31-32. Trad. L. Bercher, revue par M. Zawi*
 
-**Deux conseils pour le soir**
+**Avant et après cette prière**
 
-Le livre ajoute deux conseils pour la prière de la nuit. Avant de la faire, on évite de dormir. Et après l'avoir faite, on évite de discuter longtemps, sans raison sérieuse.
+Le livre donne encore une règle pour la prière de la nuit. « Il est réprouvable de dormir avant et, après, de s'entretenir de choses qui n'ont point un caractère d'occupation sérieuse. » Réprouvable, c'est-à-dire que ce n'est pas bien vu. S'entretenir, c'est discuter. Donc, on ne dort pas avant de prier. Et après, on ne discute pas sans raison sérieuse.
 
 *Source : رِسَالَة, chapitre 8, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -97,7 +97,7 @@ Le livre ajoute deux conseils pour la prière de la nuit. Avant de la faire, on 
 
 **On recommence ensemble**
 
-Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi. La lumière de l'aube apparaît : الصُّبْح. [silence 3 s] Le soleil commence à descendre : الظُّهْر. [silence 3 s] L'ombre a grandi : العَصْر. [silence 3 s] C'est le coucher du soleil : المَغْرِب. [silence 3 s] La lueur rouge a disparu : العِشَاء. [silence 3 s]
+Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi. C'est l'aube : الصُّبْح. [silence 3 s] C'est le milieu du jour : الظُّهْر. [silence 3 s] C'est l'après-midi : العَصْر. [silence 3 s] C'est le coucher du soleil : المَغْرِب. [silence 3 s] C'est la nuit : العِشَاء. [silence 3 s]
 
 *Source : رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne*
 
@@ -115,7 +115,7 @@ Terminons par trois questions. Première question. Combien y a-t-il de prières 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends les cinq noms, dans l'ordre. Et regarde le ciel à l'aube, à midi, et au coucher du soleil. Dans la leçon dix, tu apprendras l'appel à la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends les cinq noms, dans l'ordre. Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil. Dans la leçon dix, tu apprendras l'appel à la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 8 et 9, p. 31-32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -140,6 +140,7 @@ Pour la prochaine fois, voici ton travail. Apprends les cinq noms, dans l'ordre.
 ## À demander au relecteur
 
 - **À vérifier en priorité** : le début et la fin de chaque heure. La leçon donne l'heure « de choix » que décrit le chapitre ; elle ne parle pas de l'heure « de nécessité » (ضَرُورِي), qui n'est pas dans ce chapitre. Faut-il l'ajouter ?
+- **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication ensuite. « La prière de l'après-midi » pour العَصْر est de nous : la traduction garde le mot arabe.
 - L'ombre : la leçon dit « l'ombre a grandi d'une fois, puis de deux fois, la taille du bâton, à partir de l'ombre de midi » (مِثْلَهُ, مِثْلَيْهِ بَعْدَ ظِلِّ نِصْفِ النَّهَارِ). Est-ce assez clair ?
 - En été : le livre dit que l'ombre augmente « d'un quart » de chaque chose, dans le texte arabe ; la traduction dit un quart de l'ombre de midi. La leçon suit l'arabe (un quart du bâton).
 - Pour العَصْر, un autre avis du livre (regarder le soleil debout, sans baisser la tête) n'est pas détaillé.
