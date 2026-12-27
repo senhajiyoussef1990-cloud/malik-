@@ -2709,7 +2709,7 @@
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Et cette terre doit être pure, c'est-à-dire sans saleté.",
+  "texte": "Et il faut une terre pure, c'est-à-dire sans saleté.",
   "silence": 0.9,
   "mots": [
    {
@@ -2718,58 +2718,58 @@
     "d": 0.2
    },
    {
-    "mot": "cette",
-    "t": 0.113,
+    "mot": "il",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.268,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.468,
     "d": 0.2
    },
    {
     "mot": "terre",
-    "t": 0.233,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 0.513,
-    "d": 0.2
-   },
-   {
-    "mot": "être",
-    "t": 0.653,
+    "t": 0.648,
     "d": 0.2
    },
    {
     "mot": "pure,",
-    "t": 0.873,
+    "t": 0.888,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 2.213,
+    "t": 1.748,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.253,
+    "t": 1.768,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 2.333,
+    "t": 1.808,
     "d": 0.2
    },
    {
     "mot": "dire",
-    "t": 2.473,
+    "t": 1.948,
     "d": 0.2
    },
    {
     "mot": "sans",
-    "t": 2.653,
+    "t": 2.148,
     "d": 0.2
    },
    {
     "mot": "saleté.",
-    "t": 2.893,
+    "t": 2.428,
     "d": 0.2
    }
   ],
@@ -2777,14 +2777,12 @@
    [
     false,
     0,
-    83351
+    72202
    ]
   ],
-  "liaisons_absentes": [
-   "doit‿être"
-  ],
-  "duree": 3.473,
-  "entendu": "Et cette terre doit être pure, c'est-à-dire sans saleté."
+  "liaisons_absentes": [],
+  "duree": 3.008,
+  "entendu": "et il faut une terre pure, c'est-à-dire sans saleté."
  },
  {
   "id": "t09p0",

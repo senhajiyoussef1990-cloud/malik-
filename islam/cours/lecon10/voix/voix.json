@@ -4685,7 +4685,7 @@
  {
   "id": "t17p3",
   "scene": 17,
-  "texte": "Deuxième question. Combien de fois dit-on la toute dernière phrase ?",
+  "texte": "Deuxième question. Combien de fois prononce-t-on la toute dernière phrase ?",
   "silence": 4.0,
   "mots": [
    {
@@ -4700,37 +4700,42 @@
    },
    {
     "mot": "Combien",
-    "t": 1.924,
+    "t": 1.564,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.224,
+    "t": 1.884,
     "d": 0.2
    },
    {
     "mot": "fois",
-    "t": 2.444,
+    "t": 2.064,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 2.684,
+    "mot": "prononce",
+    "t": 2.304,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 2.824,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 2.884,
+    "t": 2.984,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.104,
+    "t": 3.064,
     "d": 0.2
    },
    {
     "mot": "toute",
-    "t": 3.244,
+    "t": 3.204,
     "d": 0.2
    },
    {
@@ -4740,7 +4745,7 @@
    },
    {
     "mot": "phrase",
-    "t": 3.744,
+    "t": 3.764,
     "d": 0.2
    }
   ],
@@ -4748,14 +4753,12 @@
    [
     false,
     0,
-    105205
+    105209
    ]
   ],
-  "liaisons_absentes": [
-   "dit‿on"
-  ],
+  "liaisons_absentes": [],
   "duree": 4.384,
-  "entendu": "Deuxième question, combien de fois dit-on la toute dernière phrase ?"
+  "entendu": "Deuxième question, combien de fois prononce-t-on la toute dernière phrase ?"
  },
  {
   "id": "t17p4",
