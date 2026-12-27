@@ -1,0 +1,73 @@
+"""Page des publications YouTube : titre, description, chapitres et mots-clés de chaque leçon, avec boutons « Copier ».
+Usage : python publications.py DOSSIER   (DOSSIER/fN/donnees.json : minutages du montage)   -> islam/publications.html"""
+import html, json, re, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent)); import formules as F
+I = Path(__file__).resolve().parents[1]
+L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-clés propres
+1: ("Apprendre l'islam depuis zéro : par où commencer ? | Leçon 1", "Tu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Tu es au bon endroit. On commence par le début, doucement.",
+    ["Le livre que nous suivons, et son auteur", "La place du savoir dans l'islam", "Comment saluer, et comment répondre au salut"], "sourate 96, versets 1 à 5", "commencer l'islam, salam aleykoum, science en islam, sourate al alaq"),
+2: ("Qui est Allah ? Un Dieu unique, expliqué simplement | Leçon 2", "Le premier chapitre du livre parle de la foi. Que croit le musulman au sujet de Dieu ?",
+    ["Ce que le cœur croit et ce que la bouche dit", "Dieu est unique : la sourate 112", "La phrase qui résume tout : lâ ilâha illa Llâh"], "sourate 112, versets 1 à 4, et sourate 50, verset 16", "tawhid, qui est Allah, unicité de Dieu, sourate al ikhlas, la ilaha illallah"),
+3: ("La shahada expliquée mot à mot : le Coran et les prophètes | Leçon 3", "Pourquoi Dieu a-t-il envoyé des prophètes ? Et que veut dire la shahada, l'attestation de foi ? Tu l'apprends ici, moitié par moitié.",
+    ["Le Coran, la parole de Dieu", "Les prophètes et leur message", "La shahada, à écouter et à répéter"], "sourate 21, verset 25, et sourate 33, verset 40", "shahada, chahada, attestation de foi, prophète Mohammed, prophètes en islam, se convertir à l'islam"),
+4: ("Que se passe-t-il après la mort ? Le Jour Dernier en islam | Leçon 4", "Que dit le livre sur le Jour Dernier ? Et comment demander pardon à Dieu ?",
+    ["L'Heure et le retour à la vie", "Le jugement, le Paradis et l'Enfer", "Le repentir, et une phrase pour demander pardon"], "sourate 99, versets 7 et 8, et sourate 84, versets 7 à 9", "jour dernier, jugement dernier, paradis en islam, tawba, repentir, vie après la mort"),
+5: ("La foi en islam : le cœur, la parole et les actes | Leçon 5", "Croire, c'est dans le cœur, dans les mots et dans les actes. Cette leçon explique aussi l'intention, et des paroles simples pour chaque jour.",
+    ["Les trois parties de la foi", "L'intention : pourquoi elle compte", "Que dire avant de manger, après, et quand quelqu'un éternue"], "sourate 14, verset 27", "foi en islam, iman, intention, niyya, bismillah, invocation avant de manger"),
+6: ("Comment faire ses ablutions, geste par geste (école malikite) | Leçon 6", "Tous les gestes de l'ablution (woudou), montrés un par un avec des dessins animés, et les cas où il faut la refaire.",
+    ["Quand et pourquoi faire l'ablution", "Quelle eau utiliser, sans gaspiller", "Les gestes, dans l'ordre", "Ce que l'on dit après"], None, "ablution, ablutions, woudou, wudu, comment faire ses ablutions, petites ablutions, apprendre à prier"),
+7: ("Le grand lavage (ghousl) : quand et comment le faire ? | Leçon 7", "Le grand lavage, étape par étape, avec des dessins. Un passage est destiné à celui qui vient de se convertir.",
+    ["Quand le grand lavage est obligatoire", "Le nouveau converti", "Les sept étapes, dans l'ordre", "Les endroits à ne pas oublier"], None, "ghousl, ghusl, grandes ablutions, grand lavage, comment faire le ghusl, nouveau converti"),
+}
+COMMUNS = "islam, apprendre l'islam, cours d'islam, islam pour débutants, islam sunnite, école malikite, fiqh malikite, converti islam, Risala, Ibn Abi Zayd al-Qayrawani"
+def m(t): return f"{int(t) // 60}:{int(t) % 60:02}"
+fiches, sommaire = [], []
+for n, (titre, intro, points, coran, cles) in L.items():
+    ns = {}; exec((I / f"cours/lecon0{n}/lecon.py").read_text(), ns); d = json.loads((Path(sys.argv[1]) / f"f{n}/donnees.json").read_text()); assert len(ns["T"]) == len(d["scenes"])
+    ch, p = [(0, "Bienvenue")], 0
+    for t, s in zip(ns["T"], d["scenes"]):
+        if t["p"] != p: p = t["p"]; ch.append((s["t"], ns["PLAN"][p - 1]))
+    assert all(b[0] - a[0] >= 10 for a, b in zip(ch, ch[1:]))                       # règle de YouTube pour les chapitres
+    src = {F.FORMULES[c][0] for s in json.loads((I / f"cours/lecon0{n}/segments.json").read_text()) for x in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*", s["texte"]) if (c := F.nu(x)) in F.FORMULES}
+    cr = ["Livre : la Risâla d'Ibn Abî Zayd al-Qayrawânî, trad. Léon Bercher, revue par Mohammed Zawi (Dar Al-Kotob Al-Ilmiyah). La page est affichée à l'écran."]
+    if coran: cr.append(f"Coran : {coran}. Récitation : Saad Al-Ghamidi. Traduction : M. Hamidullah.")
+    cr.append("Salut du début et de la fin : voix humaine, extrait de youtube.com/watch?v=FsNclDLvupu, licence CC BY (extrait coupé et mis au même volume).")
+    if any("Hisnul" in x for x in src): cr.append("Invocations : lecture humaine, archive.org/details/HisnulMuslimAudio_201510")
+    if any("Shahadah" in x for x in src): cr.append("Shahada : lecture humaine, archive.org/details/Shahadah")
+    if n > 5: cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
+    cr.append("Explications en français et autres mots arabes : voix de synthèse.")
+    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : que faire quand on n'a pas d'eau ?"
+    desc = f"{intro}\n\nDans cette leçon :\n" + "\n".join("• " + x for x in points) + "\n\nChapitres :\n" + "\n".join(f"{m(t)} {x}" for t, x in ch) + f"\n\n{suite}\n\nIslam sunnite, école malikite. Un cours pas à pas, qui suit un vrai livre dans son ordre.\n\nSources et crédits :\n" + "\n".join("- " + x for x in cr) + "\n\n#islam #apprendrelislam #malikite"
+    tags = f"{cles}, {COMMUNS}"; com = "Quel point de cette leçon veux-tu que l'on revoie ensemble ? Écris-le ici."
+    assert len(titre) <= 100 and len(desc) <= 5000 and len(tags) <= 500 and not re.search("[<>]", titre + desc), (n, len(titre), len(tags))
+    e = html.escape
+    def bloc(nom, x, gros=""): return f'<section><div class="t"><h3>{nom}</h3><button type="button" class="c" aria-label="Copier : {nom.lower()} de la leçon {n}">Copier</button></div><pre class="{gros}">{e(x)}</pre></section>'
+    fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-0{n}.mp4, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
+<div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
+<label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
+AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout la 6 et la 7."), ("a2", "J'ai l'accord pour les récitations de Saad Al-Ghamidi (leçons 1 à 5)."),
+ ("a3", "J'ai vérifié les droits des lecteurs humains pris sur archive.org (leçons 2 à 6)."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
+REGL = [("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Une leçon à la fois, dans l'ordre. Chaque leçon commence par un rappel de la précédente.")]
+CH = "Apprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
+page = '''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Publications de la chaîne</title><style>
+:root{--f:#0b1615;--p:#12211f;--l:#29403d;--t:#eef3f0;--d:#a9bab5;--o:#dcb96a}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:760px;margin:auto;padding:28px 16px 80px}h1,h2,summary .s{font-family:Georgia,"Times New Roman",serif;font-weight:400}h1{font-size:32px;line-height:1.2;margin:0 0 8px;text-wrap:balance}h2{font-size:24px;margin:44px 0 12px}p{margin:0 0 12px;color:var(--d)}
+details{border-top:1px solid var(--l)}details:last-of-type{border-bottom:1px solid var(--l)}summary{display:flex;gap:14px;align-items:center;padding:16px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.n{font:28px Georgia,serif;color:var(--o);width:26px;flex:none}.s{flex:1;font-size:20px;line-height:1.3;min-width:0}.s small{display:block;font:14px system-ui,sans-serif;color:var(--d)}.etat{display:none;color:var(--o);font-size:14px}.ok .etat{display:block}
+.f{padding:0 0 22px}section{margin:0 0 18px}.t{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}h3{font-size:16px;margin:0}
+button{min-height:44px;min-width:104px;padding:0 16px;border:1px solid var(--o);border-radius:6px;background:none;color:var(--o);font:600 16px system-ui,sans-serif;cursor:pointer}button.fait{background:var(--o);color:#14201e}
+pre{margin:0;padding:14px;background:var(--p);border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.55 system-ui,sans-serif;user-select:text;-webkit-user-select:text}.g{font-size:18px}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;cursor:pointer}input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--o);flex:none}
+dl{margin:0}dt{font-weight:600;margin-top:12px}dd{margin:0;color:var(--d)}:focus-visible{outline:2px solid var(--o);outline-offset:3px}
+</style></head><body><main><h1>Publications de la chaîne</h1><p>Ouvre une leçon, appuie sur « Copier », puis colle dans YouTube.</p>
+<h2>Avant de publier</h2>''' + "".join(f'<label><input type="checkbox" data-k="{k}"> <span>{html.escape(x)}</span></label>' for k, x in AVANT) + "<h2>Les leçons</h2>" + "".join(fiches) + "<h2>La page de la chaîne</h2>" + '<section><div class="t"><h3>Présentation</h3><button type="button" class="c" aria-label="Copier : présentation de la chaîne">Copier</button></div><pre>' + html.escape(CH) + "</pre></section><h2>Réglages sur YouTube</h2><dl>" + "".join(f"<dt>{html.escape(a)}</dt><dd>{html.escape(b)}</dd>" for a, b in REGL) + '''</dl></main><script>
+const garde={get(k){try{return localStorage.getItem('islam-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('islam-'+k,v)}catch(e){}}}
+document.querySelectorAll('.c').forEach(b=>b.onclick=async()=>{const pre=b.closest('section').querySelector('pre');let ok=false
+ try{await navigator.clipboard.writeText(pre.textContent);ok=true}catch(e){const z=document.createElement('textarea');z.value=pre.textContent;z.readOnly=true;z.style.cssText='position:fixed;top:0;opacity:0';document.body.append(z);z.select();z.setSelectionRange(0,z.value.length);try{ok=document.execCommand('copy')}catch(e){}z.remove()}
+ if(!ok){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r)}
+ b.textContent=ok?'Copié':'Sélectionné';b.classList.add('fait');setTimeout(()=>{b.textContent='Copier';b.classList.remove('fait')},1800)})
+document.querySelectorAll('input').forEach(i=>{const d=i.closest('details'),m=()=>d&&d.classList.toggle('ok',i.checked);i.checked=garde.get(i.dataset.k)==='1';m();i.onchange=()=>{garde.set(i.dataset.k,i.checked?'1':'0');m()}})
+</script></body></html>'''
+(I / "publications.html").write_text(page); print("publications.html", len(page))
