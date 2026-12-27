@@ -3305,72 +3305,62 @@
  {
   "id": "t10p4",
   "scene": 10,
-  "texte": "Tu n'entendras donc pas cette phrase dans l'appel de notre muezzin.",
+  "texte": "Notre muezzin ne dit donc pas cette phrase dans son appel.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Tu",
+    "mot": "Notre",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "n'",
-    "t": 0.143,
+    "mot": "muezzin",
+    "t": 0.25,
     "d": 0.2
    },
    {
-    "mot": "entendras",
-    "t": 0.282,
+    "mot": "ne",
+    "t": 0.996,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 1.256,
     "d": 0.2
    },
    {
     "mot": "donc",
-    "t": 0.683,
+    "t": 1.416,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 0.842,
+    "t": 1.536,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 1.102,
+    "t": 1.796,
     "d": 0.2
    },
    {
     "mot": "phrase",
-    "t": 1.302,
+    "t": 2.016,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 1.622,
+    "t": 2.376,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 1.862,
+    "mot": "son",
+    "t": 2.556,
     "d": 0.2
    },
    {
-    "mot": "appel",
-    "t": 1.982,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.242,
-    "d": 0.2
-   },
-   {
-    "mot": "notre",
-    "t": 2.382,
-    "d": 0.2
-   },
-   {
-    "mot": "muezzin.",
-    "t": 2.632,
+    "mot": "appel.",
+    "t": 2.716,
     "d": 0.2
    }
   ],
@@ -3378,12 +3368,12 @@
    [
     false,
     0,
-    83383
+    76224
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.474,
-  "entendu": "Tu n'entendras donc pas cette phrase dans l'appel de notre muetzine ?"
+  "duree": 3.176,
+  "entendu": "Notre muhézine ne dit donc pas cette phrase dans son appel."
  },
  {
   "id": "t11p0",
