@@ -69,6 +69,8 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 ## Crédits à recopier sous chaque vidéo
 
 - Salut du début et de la fin : voix humaine, extrait de youtube.com/watch?v=FsNclDLvupu, licence CC BY (extrait coupé et mis au même volume).
+- Appel à la prière (leçon 10) : voix d'un muezzin de Casablanca, prise sur archive.org sans licence connue ; accord à obtenir avant de publier. `outils/adhan.py` remet ses phrases dans l'ordre exact du livre. Le son reste hors du dépôt.
+- Dessins des leçons 8 (sauf le visage), 9 et 10 : créations originales.
 - Dessins des ablutions (leçon 6) : animation et composition originales. Formes de base : [Healthicons](https://healthicons.org) (MIT), [Font Awesome Free](https://fontawesome.com) (CC BY 4.0), [Game-icons.net](https://game-icons.net) (CC BY 3.0), recoloriées et animées.
 
 ## Publier
