@@ -43,7 +43,7 @@ def main():
         T += [(f"écran {k}", x.replace("<br>", " ")) for t in json.loads((d / "tableaux.json").read_text())["tableaux"] for k, x in textes(t)]
         F, A = [], []
         for ou, x in dict.fromkeys(T):
-            n += 1; typo(l, ou, x); arabe(l, ou, x); f = re.sub(f"{AR}(?:[{AR[1:-1]}\\s،]*{AR})?", "Malik", x)
+            n += 1; typo(l, ou, x); arabe(l, ou, x); f = re.sub(f"{AR}(?:[{AR[1:-1]}\\s،]*{AR})?", "Malik", x.replace("سُنَّة", "règle"))      # « sunna » : mot féminin
             if re.search("[a-zà-ü]{3}", f): F.append((ou, f))
             A += [(ou, re.sub("[\u064b-\u0652\u0670]", "", a)) for a in re.findall(f"{AR}[{AR[1:-1]}\\s،]*{AR}", "" if re.search(CORAN, x) else x)]
         for outil, L, m0 in ((fr, F, ""), (ar, A, "AR ")):       # un seul envoi par leçon et par langue
