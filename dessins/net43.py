@@ -1,5 +1,5 @@
 """Épisode 43 : images à nettoyer avant retouche.py (le poing du mouton se brouille quand il baisse le bras). Repart toujours des images calculées, gardées dans <plan>/_brut.
-usage : /root/venvs/img/bin/python net43.py <plan…>      plans : s43_ouv, rou_a, gam_b"""
+usage : /root/venvs/img/bin/python net43.py <plan…>      plans : s43_ouv, rou_a, gam_b, cpt_a, cpt_b"""
 import sys, os, shutil, glob, cv2, numpy as np
 D = "film/ici/"
 def lit(n, k):
@@ -27,4 +27,12 @@ def gam_b():                                                                    
     Q = np.float32([[0, 600], [99, 600], [91.5, 620], [84, 640], [77, 660], [69, 680], [67, 690], [67, 700], [65, 720], [72.5, 735], [74.5, 750], [77, 757], [76, 770], [74.5, 780], [76, 790], [80, 800], [89, 808], [91, 813], [90, 820], [90, 836], [0, 836]])
     for k in range(33, 49):
         i = lit("gam_b", k); q = Q.copy(); q[1:-1, 0] += cv2.phaseCorrelate(g(B), g(i))[0][0]; m = masque(i.shape, q, .5); cv2.imwrite(f"{D}gam_b/{k:03d}.png", np.uint8(np.clip(i * (1 - m) + B * m + .5, 0, 255)))
+def lumiere(n):                                                                  # la lumière dérive lentement : le rapport au dessin, mesuré sur le décor immobile et très adouci, est rendu à chaque image (les noirs ne bougent pas)
+    import json; sys.path.insert(0, "../outils_commun"); from anime import cadre
+    x = {x["nom"]: x for x in json.load(open("film/ep43.json"))}[n]; F = cadre(x["image"], x["l"], x["h"], x.get("gris")).astype(np.float32); z = [v * 16 for v in x["zone"]]; g = lambda i, e: cv2.GaussianBlur(i, (0, 0), e); d = []
+    for c in sorted(glob.glob(f"{D}{n}/*.png")):
+        i = cv2.imread(c).astype(np.float32); a, b = g(i[..., 0], 2) + 1e-3, g(F[..., 0], 2); m = ((np.abs(a - b) < 34) & (b > 40) & (b < 200)).astype(np.float32); m[:z[0]] = m[z[1]:] = 0; r = np.clip(g(np.clip(b / a, .8, 1.35) * m, 14) / (g(m, 14) + 1e-3) + 1e-3 / (g(m, 14) + 1e-3), .9, 1.35); r[:z[0]] = r[z[1]:] = 1; i *= r[..., None]; coin = np.zeros(F.shape, bool); coin[:520, 556:] = True; i = np.where((F > 238) & ((i > 212) | coin), F, i); cv2.imwrite(c, np.uint8(np.clip(i + .5, 0, 255))); d.append(np.abs(r - 1).max())
+    print(n, "lumière rendue, correction la plus forte", round(float(max(d)), 3))
+def cpt_a(): lumiere("cpt_a")
+def cpt_b(): lumiere("cpt_b")
 for n in sys.argv[1:]: globals()[n]()
