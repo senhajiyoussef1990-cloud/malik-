@@ -2509,6 +2509,54 @@
   "entendu": "on dit chaque phrase deux fois."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Ici, le livre ajoute une chose.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Ici,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.729,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.009,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 1.309,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.789,
+    "d": 0.2
+   },
+   {
+    "mot": "chose.",
+    "t": 1.929,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58770
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.449,
+  "entendu": "Ici, le livre ajoute une chose."
+ },
+ {
   "id": "t08p1",
   "scene": 8,
   "texte": "ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ.",
@@ -2560,6 +2608,297 @@
   "liaisons_absentes": [],
   "duree": 2.97,
   "entendu": "ثم ترجع بأرفع من صوتك أول مرة"
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "« Puis on répète ce double témoignage en haussant la voix. » C'est-à-dire qu'on reprend les deux témoignages, plus fort que la première fois.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 0.732,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.112,
+    "d": 0.2
+   },
+   {
+    "mot": "double",
+    "t": 1.252,
+    "d": 0.2
+   },
+   {
+    "mot": "témoignage",
+    "t": 1.512,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.213,
+    "d": 0.2
+   },
+   {
+    "mot": "haussant",
+    "t": 2.463,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.753,
+    "d": 0.2
+   },
+   {
+    "mot": "voix.",
+    "t": 3.003,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.652,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.713,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.753,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.873,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 4.052,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.172,
+    "d": 0.2
+   },
+   {
+    "mot": "reprend",
+    "t": 4.252,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.592,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 4.712,
+    "d": 0.2
+   },
+   {
+    "mot": "témoignages,",
+    "t": 4.913,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 5.552,
+    "d": 0.2
+   },
+   {
+    "mot": "fort",
+    "t": 5.802,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.132,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.272,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 6.373,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 6.592,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    166860
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.952,
+  "entendu": "Puis, on répète ce double témoignage en haussant la voix. C'est-à-dire qu'on reprend les deux témoignages plus forts que la première fois."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Mais l'appel que l'on entend le plus souvent ne fait pas cette reprise. Notre muezzin non plus : il dit chaque témoignage deux fois.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.18,
+    "d": 0.2
+   },
+   {
+    "mot": "appel",
+    "t": 0.32,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.6,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.78,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.86,
+    "d": 0.2
+   },
+   {
+    "mot": "entend",
+    "t": 0.92,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.22,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.36,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent",
+    "t": 1.54,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.9,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.06,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.2,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.45,
+    "d": 0.2
+   },
+   {
+    "mot": "reprise.",
+    "t": 2.7,
+    "d": 0.2
+   },
+   {
+    "mot": "Notre",
+    "t": 3.74,
+    "d": 0.2
+   },
+   {
+    "mot": "muezzin",
+    "t": 3.99,
+    "d": 0.2
+   },
+   {
+    "mot": "non",
+    "t": 4.52,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 4.58,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.32,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 5.44,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 5.6,
+    "d": 0.2
+   },
+   {
+    "mot": "témoignage",
+    "t": 5.88,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 6.54,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 6.7,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    170400
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.1,
+  "entendu": "Mais l'appel que l'on entend le plus souvent ne fait pas s'être prise. Notre muésine non plus. Il dit chaque témoignage deux fois."
  },
  {
   "id": "t09p0",
@@ -3483,6 +3822,139 @@
   "liaisons_absentes": [],
   "duree": 6.68,
   "entendu": "Le livre ajoute « Cette dernière proposition n'est dite qu'une fois seulement ». Une proposition, ici, c'est une phrase."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.048,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.528,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant",
+    "t": 1.528,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.888,
+    "d": 0.2
+   },
+   {
+    "mot": "appel",
+    "t": 2.048,
+    "d": 0.2
+   },
+   {
+    "mot": "complet,",
+    "t": 2.308,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.728,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.148,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 3.388,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.548,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 3.688,
+    "d": 0.2
+   },
+   {
+    "mot": "muezzin.",
+    "t": 3.938,
+    "d": 0.2
+   },
+   {
+    "mot": "Installe",
+    "t": 5.128,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 5.568,
+    "d": 0.2
+   },
+   {
+    "mot": "bien,",
+    "t": 5.648,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.928,
+    "d": 0.2
+   },
+   {
+    "mot": "suis",
+    "t": 6.248,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.408,
+    "d": 0.2
+   },
+   {
+    "mot": "phrases",
+    "t": 6.528,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.748,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.908,
+    "d": 0.2
+   },
+   {
+    "mot": "écran.",
+    "t": 6.968,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    175882
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.328,
+  "entendu": "Quatrième partie. Voici maintenant l'appel complet avec la voix de notre muetzine. Installe-toi bien et suie les phrases à l'écran."
  },
  {
   "id": "t13p0",
