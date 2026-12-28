@@ -1,0 +1,25 @@
+"""Épisode 43 : images à nettoyer avant retouche.py (le poing du mouton se brouille quand il baisse le bras). Repart toujours des images calculées, gardées dans <plan>/_brut.
+usage : /root/venvs/img/bin/python net43.py <plan…>      plans : s43_ouv, rou_a"""
+import sys, os, shutil, glob, cv2, numpy as np
+D = "film/ici/"
+def lit(n, k):
+    b = f"{D}{n}/_brut/{k:03d}.png"; os.makedirs(os.path.dirname(b), exist_ok=True)
+    if not os.path.exists(b): shutil.copyfile(f"{D}{n}/{k:03d}.png", b)
+    return cv2.imread(b).astype(np.float32)
+def masque(s, P, flou=.8): m = np.zeros(s[:2], np.float32); cv2.fillPoly(m, [np.round(np.array(P) * 16).astype(np.int32)], 1., cv2.LINE_AA, 4); return cv2.GaussianBlur(m, (0, 0), flou)[..., None]
+def pose(i, src, P, dx, dy, a=0., c=None):                                       # morceau P de src posé sur i, décalé de (dx, dy), tourné de a degrés autour de c
+    c = c or tuple(np.mean(P, 0)); A = cv2.getRotationMatrix2D(c, a, 1.); A[:, 2] += (dx, dy); s = i.shape; m = masque(s, P); w = lambda x: cv2.warpAffine(x, A, (s[1], s[0]), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); m = np.clip(w(m), 0, 1)[..., None]; return i * (1 - m) + np.clip(w(src), 0, 255) * m
+AVANT = [(611, 447), (633, 439), (640, 427), (646, 424), (660, 433), (674, 443), (682, 456), (681, 470), (674, 487), (667, 500), (665, 517), (638, 514), (637, 502), (626, 491), (616, 473)]        # poing de l'image 16, vu de face
+DOS = [(594, 583), (597, 573), (605, 570), (611, 561), (625, 557), (642, 561), (651, 574), (650, 600), (647, 634), (628, 634), (621, 620), (612, 619), (602, 604), (596, 593)]                  # poing de l'image 21, vu de dos
+def s43_ouv():
+    n = "s43_ouv"; I = {k: lit(n, k) for k in (14, 15, 16, 17, 18, 19, 20, 21, 22)}; Z = lambda i, src, x0, y0, x1, y1: pose(i, src, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], 0, 0); O = {}
+    O[15] = pose(Z(I[15], I[22], 610, 384, 702, 432), I[16], AVANT, 4, -25.5, 3)
+    i = Z(I[17], I[22], 604, 446, 690, 500); i = Z(i, I[16], 585, 526, 617, 582); O[17] = pose(i, I[16], AVANT, -4, 25.5, 1)
+    i = Z(I[18], I[22], 600, 470, 684, 530); i = Z(i, I[16], 585, 526, 617, 582); i = pose(i, I[16], [(600, 556), (618, 556), (618, 577), (600, 577)], 14, 0); O[18] = pose(i, I[16], AVANT, -10, 58, 6)
+    i = Z(I[19], I[22], 600, 505, 672, 560); i = pose(i, I[22], [(570, 560), (596, 560), (596, 588), (570, 588)], 0, 0); O[19] = pose(i, I[21], DOS, 9, -36, -4)
+    O[20] = pose(Z(I[20], I[22], 588, 528, 664, 556), I[21], DOS, 4, -13, -2)
+    for k, i in O.items(): cv2.imwrite(f"{D}{n}/{k:03d}.png", i.round().clip(0, 255).astype(np.uint8))
+def rou_a():                                                                       # la main du marchand se brouille sur une image, quand elle redescend
+    n = "rou_a"; I = {k: lit(n, k) for k in (35, 36, 38)}; M = [(284, 503), (285, 493), (291, 485), (303, 485), (313, 494), (327, 506), (330, 503), (330, 494), (336, 491), (341, 503), (345, 524), (343, 538), (334, 554), (315, 548), (293, 525), (285, 514)]
+    i = pose(I[35], I[38], [(290, 446), (352, 446), (352, 498), (290, 498)], 0, 0); i = pose(i, I[38], [(290, 497), (316, 497), (316, 512), (290, 512)], 0, 0); i = pose(i, I[36], M, 10, -8, -13, (339, 546)); cv2.imwrite(f"{D}{n}/035.png", i.round().clip(0, 255).astype(np.uint8))
+for n in sys.argv[1:]: globals()[n]()
