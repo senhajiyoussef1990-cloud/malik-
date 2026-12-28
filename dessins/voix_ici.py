@@ -1,5 +1,5 @@
 """Voix d'une réplique neuve, au timbre de référence (mouton, renard, narrateur), sans passer par Grok : notre enregistrement est converti, plusieurs essais, le plus net est gardé.
-usage : /root/venvs/cb/bin/python voix_ici.py <épisode> <réplique> [réplique …]      résultat : voix_ici/<ép>_<réplique>.wav ; PLUS=1 : neuf essais au lieu de trois"""
+usage : /root/venvs/cb/bin/python voix_ici.py <épisode> <réplique> [réplique …]      résultat : voix_ici/<ép>_<réplique>.wav ; PLUS=1 : neuf essais au lieu de trois ; AMORCE=<réplique> : cette réplique est dite juste avant, puis coupée (quand la première consonne se perd)"""
 import sys, os, glob, json, subprocess, shutil, numpy as np, torch, librosa, soundfile as sf; torch.set_num_threads(3)
 from chatterbox.models.s3gen import S3Gen; from chatterbox.models.s3tokenizer import S3_SR; from meme_voix_ref import REF, son
 import grok_plans as GP
@@ -11,10 +11,11 @@ L = []
 for k in sys.argv[2:]:
     q = REFV[TX[k]["who"]]; y = lire(f"{DOS}/voix/{k}.mp3")
     if q not in D: D[q] = M.embed_ref(torch.from_numpy(np.concatenate([son(f"../Grok/episode_{f}.mp4", SR, a, d) for f, a, d in REF[q]])[:240000]), SR, device="cpu")
+    am = np.concatenate([lire(f"{DOS}/voix/{os.environ['AMORCE']}.mp3"), np.zeros(int(.4 * SR), np.float32)]) if os.environ.get("AMORCE") else np.zeros(0, np.float32); am = am[:len(am) // 960 * 960]      # nombre entier de pas de 40 ms
     for e, (dec, lent) in enumerate(ESSAIS):
-        x = np.concatenate([np.zeros(int(dec * SR), np.float32), y])
+        x = np.concatenate([am, np.zeros(int(dec * SR), np.float32), y])
         with torch.inference_mode(): T, _ = M.tokenizer(torch.from_numpy(librosa.resample(x, orig_sr=SR, target_sr=S3_SR))[None]); w, _ = M.inference(speech_tokens=T, ref_dict=D[q])
-        w = w.squeeze(0).numpy()[int(dec * SR):]; f = f"{TMP}/{EP}_{k}_{e}.wav"; sf.write(f, w * .9 / abs(w).max(), SR); L.append((k, f))
+        w = w.squeeze(0).numpy()[max(0, len(am) + int(dec * SR) - int(.06 * SR) * (len(am) > 0)):]; f = f"{TMP}/{EP}_{k}_{e}.wav"; sf.write(f, w * .9 / abs(w).max(), SR); L.append((k, f))
 json.dump([[f, TX[k]["text"]] for k, f in L], open(TMP + "/net.json", "w")); R = json.loads(subprocess.run(["python3", "nettete.py", TMP + "/net.json"], env=dict(os.environ, HF_HUB_OFFLINE="1"), capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1])
 for k in sys.argv[2:]:
     v, manque, f = max(((v, m, f) for (q, f), (v, m) in zip(L, R) if q == k), key=lambda z: z[0]); mieux = not os.environ.get("PLUS") or v > float(os.environ.get("MINI", 0)); shutil.copyfile(f, f"voix_ici/{EP}_{k}.wav") if mieux else None; print(k, f"netteté {v:.2f}", f[-5], f"<< À RÉÉCOUTER {manque}" if manque else "", flush=True)
