@@ -2,7 +2,7 @@
 # scènes de l'épisode 43 : bouche ou narrateur calés sur la voix (deux à la fois). usage : refait43.sh [numéros…]
 cd "$(dirname "$0")"; P=/root/venvs/img/bin/python; N=film/ici/net; V=voix_ici/43; G=grok/43_plan
 fait() { case $1 in
- 1) $P double.py $N/s43_ouv.mp4 ${G}_01_corrige.mp4 ${V}_s01a.wav;;
+ 1) $P double.py $N/s43_ouv.mp4 ${G}_01_corrige.mp4 ${V}_s01a_1.wav@0-0.62 ${V}_s01a_2.wav@0.92-2.25;;      # le poing levé pour « J’ai gagné ! », puis le bras baissé
  2) $P double.py $N/s43_ren.mp4 ${G}_02_corrige.mp4 ${V}_s01b.wav;;
  3) $P double.py $N/s43_mou.mp4 ${G}_03_corrige.mp4 ${V}_s02a.wav;;
  5) $P narre.py $N/eta.mp4 ${G}_05_corrige.mp4 ${V}_s03a.wav;;
