@@ -2758,6 +2758,197 @@
   "entendu": "Puis, on répète ce double témoignage en haussant la voix. C'est-à-dire qu'on reprend les deux témoignages plus forts que la première fois."
  },
  {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "La première fois, le muezzin dit ces deux témoignages à voix basse. Puis il les reprend à voix haute.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 0.455,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.335,
+    "d": 0.2
+   },
+   {
+    "mot": "muezzin",
+    "t": 1.585,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 2.015,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 2.265,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.335,
+    "d": 0.2
+   },
+   {
+    "mot": "témoignages",
+    "t": 2.515,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.115,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 3.235,
+    "d": 0.2
+   },
+   {
+    "mot": "basse.",
+    "t": 3.335,
+    "d": 0.2
+   },
+   {
+    "mot": "Puis",
+    "t": 4.155,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.515,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.995,
+    "d": 0.2
+   },
+   {
+    "mot": "reprend",
+    "t": 5.155,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.575,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 5.695,
+    "d": 0.2
+   },
+   {
+    "mot": "haute.",
+    "t": 5.855,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    152328
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.347,
+  "entendu": "La première fois, le muet zine dit ses deux témoignages à voix basse. Puis, il les reprend à voix haute."
+ },
+ {
+  "id": "t08p4",
+  "scene": 8,
+  "texte": "C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "pourquoi,",
+    "t": 0.219,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.459,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.679,
+    "d": 0.2
+   },
+   {
+    "mot": "appel,",
+    "t": 0.779,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.519,
+    "d": 0.2
+   },
+   {
+    "mot": "entends",
+    "t": 1.739,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 2.059,
+    "d": 0.2
+   },
+   {
+    "mot": "témoignage",
+    "t": 2.279,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.919,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 3.059,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    81570
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.399,
+  "entendu": "C'est pourquoi dans l'appel, tu entends chaque témoignage deux fois."
+ },
+ {
   "id": "t09p0",
   "scene": 9,
   "texte": "Maintenant, on invite les gens.",
