@@ -2,7 +2,7 @@
 g43_roue : la roue n'a que des rayons ; ses huit cases sont remplies, une claire et une foncée -> g43_roue_a.png
 g43_gamin : les huit cafetières deviennent la même casserole, et la petite moustache du gamin disparaît -> g43_gamin_a.png
 g43_ouv  : un morceau de roue de couleur dépasse derrière le téléphone du mouton -> g43_ouv_a.png"""
-import cv2, numpy as np
+import cv2, numpy as np, roue43
 rng = np.random.default_rng(3); poly = lambda s, *p: cv2.fillPoly(np.zeros(s, np.uint8), [np.array(p, np.int32)], 255) > 0
 def roue():
     i = cv2.imread("brut/g43_roue.png"); g = cv2.cvtColor(i, 6); s = g.shape; C = np.array([393., 427.]); r = i.copy()
@@ -13,11 +13,8 @@ def roue():
     for k in range(8):
         a, b = R[k][:2]; c, d = R[(k + 1) % 8][2:]; u, v = loin(a, b), loin(c, d); m = (u + v) / 2; m = C + (m - C) * 1.5; M = poly(s, a, u, m, v, c) & E & ~H & ~P
         bord = cv2.dilate(P.astype(np.uint8), np.ones((9, 9))) > 0; M &= ~((g < 95) & bord); t = (236 if k % 2 == 0 else 128) + rng.normal(0, 3, s); r[M] = np.clip(t, 0, 255)[M][:, None].round()
-    d = r.copy(); cv2.ellipse(d, (391, 399), (180, 219), 0, 0, 360, (22, 22, 22), 3, cv2.LINE_AA)
-    for (a, b, c, e) in R:                                                     # rayons redessinés d'un trait : bois gris, deux bords noirs
-        q = lambda p, o: tuple(int(v * 8) for v in np.array(p) + (np.array(o) - np.array(p)) * (-.06)); cv2.fillPoly(d, [np.array([a, b, e, c], np.int32)], (156, 156, 156), cv2.LINE_AA)
-        for p, o in ((a, b), (c, e)): cv2.line(d, q(p, o), tuple(int(v * 8) for v in o), (22, 22, 22), 3, cv2.LINE_AA, 3)
-    Z = cv2.GaussianBlur((cv2.ellipse(np.zeros(s, np.uint8), (391, 399), (182, 221), 0, 0, 360, 255, -1) > 0).astype(np.float32) * (~H) * (~P), (0, 0), .6)[..., None]; r = (r * (1 - Z) + d * Z).round().astype(np.uint8)
+    I, A = roue43.disque(s, roue43.GEO); Z = (cv2.GaussianBlur((~P).astype(np.float32), (0, 0), .7) * A * (~H))[..., None]; r = np.clip(r * (1 - Z) + (I + rng.normal(0, 3, s))[..., None] * Z, 0, 255).round().astype(np.uint8)
+    G = (cv2.ellipse(np.zeros(s, np.uint8), (391, 399), (190, 229), 0, 0, 360, 255, -1) > 0) & (A < .9) & ~cv2.dilate(P.astype(np.uint8), np.ones((5, 5))).astype(bool) & (cv2.dilate(cv2.cvtColor(r, 6), np.ones((3, 3))) > 185); r[G] = 66   # jour clair resté entre le cercle et le disque
     cv2.imwrite("brut/g43_roue_a.png", r)
 def ouv():
     i = cv2.imread("brut/g43_ouv.png"); s = i.shape[:2]; r = i.copy(); M = poly(s, (481, 713), (488, 707), (498, 704), (507, 706), (515, 713), (522, 723), (527, 735), (530, 748), (530, 760), (527, 772), (521, 782), (514, 790), (512, 782), (505, 760), (500, 742), (496, 728), (491, 717), (485, 714)); src = i[766:808, 536:590]; T = np.tile(np.vstack([src, src[::-1]]), (2, 2, 1))[:100, :60]; r[700:800, 476:536][M[700:800, 476:536]] = T[M[700:800, 476:536]]
