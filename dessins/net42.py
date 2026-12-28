@@ -1,5 +1,5 @@
 """Épisode 42, corrections image par image avant retouche.py : queue du mouton effacée (s42_ouv), bouche de l'aubergiste nette (ard_a).
-usage : /root/venvs/img/bin/python net42.py"""
+usage, une seule fois après decode : /root/venvs/img/bin/python net42.py s42_ouv|ard_a|filc …"""
 import glob, cv2, numpy as np
 D = "film/ici/"; HAUT = 4
 def queue(i):
@@ -23,6 +23,22 @@ def bouche(i):
     if not f.any(): return i
     E = lambda r: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (r * k + 1, r * k + 1)); f = cv2.morphologyEx(f | cv2.dilate(f, E(6)) & (G < 130).astype(np.uint8), cv2.MORPH_CLOSE, E(5)); f = cv2.morphologyEx(f, cv2.MORPH_OPEN, E(3)).astype(np.float32)
     f = cv2.resize(cv2.GaussianBlur(f, (0, 0), k * .5), (W // k, H // k), interpolation=cv2.INTER_AREA)[..., None]; o = i.copy(); o[y0:y1, x0:x1] = np.minimum(w, w * (1 - f) + 12 * f).round().astype(np.uint8); return o
-for n, fait in (("s42_ouv", queue), ("ard_a", bouche)):
-    for p in sorted(glob.glob(f"{D}{n}/*.png"))[6 if n == "s42_ouv" else 0:]: cv2.imwrite(p, fait(cv2.imread(p)))
-    print("ok", n)
+def yeux(F):
+    """client de la file (filc) : les pupilles s'effacent ou bavent ; hors des clignements, l'intérieur des yeux vient de l'image 3, posé sur la monture suivie image par image"""
+    V = [cv2.imread(p) for p in F[:72]]; g = lambda i: cv2.cvtColor(i, cv2.COLOR_BGR2GRAY).astype(np.float32); R = V[3]; O = []
+    for cx, cy, rx, ry, ex, ey, ax, ay in ((440, 378, 25, 28, 440, 378, 20, 23), (385, 378, 23, 27, 389.5, 377, 8.5, 13)):
+        m = 6; x0, y0, x1, y1 = int(cx - rx - m), int(cy - ry - m), int(cx + rx + m), int(cy + ry + m); T = g(R)[y0:y1, x0:x1]; yy, xx = np.mgrid[y0:y1, x0:x1]; d = np.hypot((xx - cx) / rx, (yy - cy) / ry); M = ((d > .74) & (d < 1.16)).astype(np.float32); D = []; k = 16
+        for i in V:
+            c = cv2.matchTemplate(g(i)[y0 - k:y1 + k, x0 - k:x1 + k], T, cv2.TM_SQDIFF, mask=M); u, v = cv2.minMaxLoc(c)[2]; u, v = min(max(u, 1), 2 * k - 1), min(max(v, 1), 2 * k - 1); q = lambda a, b, e: (a - e) / (2 * (a - 2 * b + e) + 1e-9); D.append((u - k + q(c[v, u - 1], c[v, u], c[v, u + 1]), v - k + q(c[v - 1, u], c[v, u], c[v + 1, u])))
+        D = np.array(D); D = np.stack([np.convolve(np.pad(D[:, z], 2, "edge"), [.1, .2, .4, .2, .1], "valid") for z in (0, 1)], 1); print("monture", D[::10].round(1).tolist())
+        Y, X = np.mgrid[:R.shape[0], :R.shape[1]]; Z = np.clip((1 - np.hypot((X - ex) / ax, (Y - ey) / ay)) * min(ax, ay) + .5, 0, 1).astype(np.float32)
+        for i in range(len(V)):
+            if i in (0, 1, 2, 3, 21, 22, 23, 50, 51, 52, 72, 73, 74, 75): continue
+            A = np.float32([[1, 0, D[i, 0]], [0, 1, D[i, 1]]]); z = cv2.warpAffine(Z, A, Z.shape[::-1])[..., None]; e = cv2.warpAffine(R, A, Z.shape[::-1], flags=cv2.INTER_CUBIC); V[i] = (V[i] * (1 - z) + e * z).round().astype(np.uint8)
+    return V
+if __name__ == "__main__":
+    import sys
+    for n in sys.argv[1:]:
+        F = sorted(glob.glob(f"{D}{n}/*.png"))
+        for p, i in zip(F, yeux(F)) if n == "filc" else [(p, {"s42_ouv": queue, "ard_a": bouche}[n](cv2.imread(p))) for p in F[6 if n == "s42_ouv" else 0:]]: cv2.imwrite(p, i)
+        print("ok", n)
