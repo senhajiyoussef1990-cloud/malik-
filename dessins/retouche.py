@@ -45,10 +45,10 @@ for n in sys.argv[3:] or [n for n in L if os.path.exists(f"{D}/{n}.mp4")]:
         if "mur" not in r: return i
         x0, y0, x1, y1 = r["mur"]; m, d = i[y0:y1, x0:x1].mean(), (fond[y0:y1, x0:x1] - i[y0:y1, x0:x1]).mean(); return np.clip(i + d * i * (255 - i) / (m * (255 - m)), 0, 255)
     M = cv2.GaussianBlur(M, (0, 0), 3.5)[..., None]; V = [(lu(i) * M + fond * (1 - M)).round().astype(np.uint8) for i in f]; o = f"{D}/net/{n}.mp4"
-    for G in r.get("greffe", []):
-        x0, y0, x1, y1 = G["repere"]; w = cv2.createHanningWindow((x1 - x0, y1 - y0), cv2.CV_32F); lit = lambda k: cv2.cvtColor(pris(T[k])[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY).astype(np.float32); c, d = G["depuis"]; R0 = lit(c); de = {k: cv2.phaseCorrelate(R0, lit(k), w)[0] for k in range(c, d + 1)}
-        Z = np.zeros((x["h"], x["l"]), np.float32); cv2.fillPoly(Z, [np.array(G["zone"], np.int32)], 1.); Z = cv2.GaussianBlur(Z, (0, 0), 2.)[..., None]
-        for k in range(max(G["images"][0], a), min(G["images"][1], b) + 1):
+    for U in r.get("greffe", []):
+        x0, y0, x1, y1 = U["repere"]; w = cv2.createHanningWindow((x1 - x0, y1 - y0), cv2.CV_32F); lit = lambda k: cv2.cvtColor(pris(T[k])[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY).astype(np.float32); c, d = U["depuis"]; R0 = lit(c); de = {k: cv2.phaseCorrelate(R0, lit(k), w)[0] for k in range(c, d + 1)}
+        Z = np.zeros((x["h"], x["l"]), np.float32); cv2.fillPoly(Z, [np.array(U["zone"], np.int32)], 1.); Z = cv2.GaussianBlur(Z, (0, 0), 2.)[..., None]
+        for k in range(max(U["images"][0], a), min(U["images"][1], b) + 1):
             p = cv2.phaseCorrelate(R0, lit(k), w)[0]; s = min(de, key=lambda q: np.hypot(de[q][0] - p[0], de[q][1] - p[1])); m = cv2.warpAffine(pris(T[s]), np.float32([[1, 0, p[0] - de[s][0]], [0, 1, p[1] - de[s][1]]]), (x["l"], x["h"]), borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
             V[k - a] = (m * Z + V[k - a] * (1 - Z)).round().astype(np.uint8)
     for J in ([r["rejoue"]] if isinstance(r.get("rejoue"), dict) else r.get("rejoue", [])):
