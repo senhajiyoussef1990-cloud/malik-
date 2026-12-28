@@ -14,7 +14,7 @@ COUV = {34: (1, 80, 1.14, 590, 1010, "SEULEMENT 1,99 € ?", 122, "LE COLIS BLOQ
         39: (1, 98, 1.14, 590, 1010, "C’EST QUI, « MOI » ?", 122, "MON NOUVEAU NUMÉRO", 102),
         40: (1, 204, 1.0, 540, 960, "42 SUR 100 ?", 150, "LA NOTE DE TON SOMMEIL", 88),
         41: (1, 170, 1.0, 540, 960, "300 PROFILS… ET TOI ?", 110, "L’APPLI DE RENCONTRE", 94),
-        42: (1, 40, 1.0, 540, 960, "OÙ EST LE ZÉRO ?", 134, "LE POURBOIRE SUR L’ÉCRAN", 84),
+        42: (1, 91, 1.0, 540, 960, "OÙ EST LE ZÉRO ?", 134, "LE POURBOIRE SUR L’ÉCRAN", 84),
         43: (1, 40, 1.0, 540, 960, "TOUJOURS GAGNANT ?", 116, "LA ROUE QUI FAIT GAGNER", 86)}
 BULLE = {37: ("SALLE DE SPORT", "Offre de janvier !", "Engagement : 12 mois"), 38: ("APPEL ENTRANT", "Ici votre banque. Vite !", "Donnez-moi le code."),
          40: ("MA MONTRE", "Sommeil : 42 sur 100", "Tu as très mal dormi."), 41: ("NOUVEAU PROFIL", "Encore 300 personnes", "à découvrir près de toi !"), 42: ("TERMINAL DE PAIEMENT", "Un petit pourboire ?", "10 %, 15 % ou 20 %"), 43: ("FÉLICITATIONS !", "Tu as gagné - 20 % !", "Ton cadeau expire dans 10 min"), 36: ("TON PANIER", "Plus que 12 € d’achat", "pour la livraison offerte !"), 35: ("MON INTELLIGENCE ARTIFICIELLE", "Quelle excellente question !", "C’est toi qui as raison."), 39: ("NUMÉRO INCONNU", "Coucou ! Mon téléphone est cassé.", "Voici mon nouveau numéro"), 34: ("NOUVEAU MESSAGE", "Votre colis est bloqué.", "Payez 1,99 € pour le recevoir.")}
