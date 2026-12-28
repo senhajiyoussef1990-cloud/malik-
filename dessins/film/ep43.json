@@ -161,13 +161,19 @@
  },
  {
   "nom": "ecr",
-  "image": "brut/g43_ecran2.png",
-  "prompt": "Close-up of a laptop computer on a desk. On its bright screen, a fairground salesman with a dark hat, a pointed dark moustache and a striped jacket, tiny, shows a wheel of fortune which turns slowly, he raises his eyebrows, smiles, winks and nods. His mouth stays closed. The computer and the mug do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "image": "brut/g43_ecran_a.png",
+  "prompt": "Close-up of a laptop computer on a desk. On its bright screen, a fairground salesman with a dark hat, a pointed dark moustache and a striped jacket, tiny, shows a wheel of fortune with his open hand, the wheel does not move, he raises his eyebrows, smiles, winks and nods. His mouth stays closed. The computer and the mug do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   22,
+   45,
+   12,
+   33
+  ]
  },
  {
   "nom": "cpt_a",
