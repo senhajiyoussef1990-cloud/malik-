@@ -10,7 +10,7 @@ fait() { case $1 in
  7) $P double.py $N/rou_a.mp4+$N/rou_b.mp4 ${G}_07_corrige.mp4 ${V}_s05a.wav@a ${V}_s06a.wav@b;;
  8) $P narre.py $N/dam.mp4 ${G}_08_corrige.mp4 ${V}_s07a.wav;;
  12) $P narre.py $N/gam_a.mp4 ${G}_12_corrige.mp4 ${V}_s11a.wav;;
- 13) $P double.py $N/gam_b.mp4 ${G}_13_corrige.mp4 ${V}_s12a.wav;;
+ 13) $P double.py $N/gam_b.mp4 ${G}_13_corrige.mp4 ${V}_s12a.wav@0.25-1.75;;
  14) $P narre.py $N/ecr.mp4 ${G}_14_corrige.mp4 ${V}_s13a.wav;;
  15) $P narre.py $N/cpt_a.mp4 ${G}_15_corrige.mp4 ${V}_s13b.wav;;
  16) $P narre.py $N/cpt_b.mp4 ${G}_16_corrige.mp4 ${V}_s14a.wav;;

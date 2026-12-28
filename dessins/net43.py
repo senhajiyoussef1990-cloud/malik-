@@ -1,5 +1,5 @@
 """Épisode 43 : images à nettoyer avant retouche.py (le poing du mouton se brouille quand il baisse le bras). Repart toujours des images calculées, gardées dans <plan>/_brut.
-usage : /root/venvs/img/bin/python net43.py <plan…>      plans : s43_ouv, rou_a"""
+usage : /root/venvs/img/bin/python net43.py <plan…>      plans : s43_ouv, rou_a, gam_b"""
 import sys, os, shutil, glob, cv2, numpy as np
 D = "film/ici/"
 def lit(n, k):
@@ -22,4 +22,9 @@ def s43_ouv():
 def rou_a():                                                                       # la main du marchand se brouille sur une image, quand elle redescend
     n = "rou_a"; I = {k: lit(n, k) for k in (35, 36, 38)}; M = [(284, 503), (285, 493), (291, 485), (303, 485), (313, 494), (327, 506), (330, 503), (330, 494), (336, 491), (341, 503), (345, 524), (343, 538), (334, 554), (315, 548), (293, 525), (285, 514)]
     i = pose(I[35], I[38], [(290, 446), (352, 446), (352, 498), (290, 498)], 0, 0); i = pose(i, I[38], [(290, 497), (316, 497), (316, 512), (290, 512)], 0, 0); i = pose(i, I[36], M, 10, -8, -13, (339, 546)); cv2.imwrite(f"{D}{n}/035.png", i.round().clip(0, 255).astype(np.uint8))
+def gam_b():                                                                     # derrière le gamin, une main inventée sort du décor dès l'image 33 : à gauche de sa manche, le décor reste celui de l'image 32
+    B = lit("gam_b", 32).astype(np.float32); g = lambda i: cv2.cvtColor(i.astype(np.uint8), 6).astype(np.float32)[590:700, 60:150]
+    Q = np.float32([[0, 600], [99, 600], [91.5, 620], [84, 640], [77, 660], [69, 680], [67, 690], [67, 700], [65, 720], [72.5, 735], [74.5, 750], [77, 757], [76, 770], [74.5, 780], [76, 790], [80, 800], [89, 808], [91, 813], [90, 820], [90, 836], [0, 836]])
+    for k in range(33, 49):
+        i = lit("gam_b", k); q = Q.copy(); q[1:-1, 0] += cv2.phaseCorrelate(g(B), g(i))[0][0]; m = masque(i.shape, q, .5); cv2.imwrite(f"{D}gam_b/{k:03d}.png", np.uint8(np.clip(i * (1 - m) + B * m + .5, 0, 255)))
 for n in sys.argv[1:]: globals()[n]()
