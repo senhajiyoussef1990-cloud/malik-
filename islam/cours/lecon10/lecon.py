@@ -61,14 +61,14 @@ dict(p=3, h="2. Les deux témoignages", e=[
  (S1 + ".", .8), ("« Je témoigne qu'il n'y a d'autre Divinité que Dieu. »", .7),
  (S2 + ".", .8), ("« Je témoigne que مُحَمَّد est le Messager de Dieu. »", .7),
  ("On dit chaque phrase deux fois.", .9)]),
-dict(p=3, h="3. On les répète, plus fort", e=[
+dict(p=3, h="3. Ce que le livre ajoute", e=[
  dict(t="cit", q=1, a="ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ", f="« Puis on répète [ce double témoignage] en haussant la voix »"),
- dict(t="pt", q=3, x="Chaque témoignage est donc dit quatre fois en tout")],
+ dict(t="pt", q=3, x="L'appel que l'on entend le plus souvent ne fait pas cette reprise")],
  s=C9, d=[
- ("Voici une chose importante dans le livre.", .5),
+ ("Ici, le livre ajoute une chose.", .5),
  ("ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ.", .8),
- ("« Puis on répète ce double témoignage en haussant la voix. » On dit encore chaque phrase deux fois, plus fort que la première fois.", .7),
- ("Chaque témoignage est donc dit quatre fois en tout.", .9)]),
+ ("« Puis on répète ce double témoignage en haussant la voix. » C'est-à-dire qu'on reprend les deux témoignages, plus fort que la première fois.", .7),
+ ("Mais l'appel que l'on entend le plus souvent ne fait pas cette reprise. Notre muezzin non plus : il dit chaque témoignage deux fois.", .9)]),
 dict(p=3, h="4. L'invitation", e=[
  dict(t="cit", q=1, a=HS, f="« Venez à la prière ! »"),
  dict(t="cit", q=3, a=HF, f="« Venez au succès ! »")],
@@ -92,9 +92,9 @@ dict(p=3, h="5. La fin", e=[
  (LA + ".", .8), ("« Il n'y a d'autre divinité que Dieu. »", .7), ("Le livre ajoute : « Cette dernière proposition n'est dite qu'une fois seulement. » Une proposition, ici, c'est une phrase.", .9)]),
 
 dict(p=4, h="L'appel en entier", e=[
- dict(t="appel", q=0, m=[[TA, 0, ""], [S1, 1, "2 fois"], [S2, 2, "2 fois"], [S1, 3, "2 fois, plus fort"], [S2, 4, "2 fois, plus fort"], [HS, 5, "2 fois"], [HF, 6, "2 fois"], [TA + " " + LA, 7, ""]])],
- s="رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca, phrases remises dans l'ordre du livre", d=[
- ("Quatrième partie. Voici maintenant l'appel complet, tel que le livre le décrit. Installe-toi bien, et suis les phrases à l'écran.", .8),
+ dict(t="appel", q=0, m=[[TA, 0, ""], [S1, 1, "2 fois"], [S2, 2, "2 fois"], [HS, 3, "2 fois"], [HF, 4, "2 fois"], [TA + " " + LA, 5, ""]])],
+ s="رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca. Sans la reprise dont parle le livre", d=[
+ ("Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.", .8),
  ("@adhan", 1.2)]),
 
 dict(p=5, h="Juste avant de prier", e=[
@@ -154,8 +154,9 @@ SOURCES = f'''**Livre suivi** : *La Risâla, ou Épître sur les éléments du d
 > {KH} {KH}
 > {TA} {LA} مَرَّةً وَاحِدَةً
 > {TA} {S1} {S2} {HS} {HF} {QA} {TA} {LA}'''
-RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Elle est celle du livre : deux « اللَّهُ أَكْبَرُ » au début, chaque témoignage deux fois, puis repris deux fois plus fort (تَرْجِيع). Beaucoup de mosquées disent quatre « اللَّهُ أَكْبَرُ » au début ; la leçon ne le dit pas. Faut-il prévenir l'élève ?
-- L'appel complet : ce sont les phrases d'un vrai muezzin de Casablanca, remises dans l'ordre du livre au montage. Son appel d'origine a une autre forme. Est-ce acceptable ? Les droits de cet enregistrement ne sont pas connus (archive.org, sans licence) : à régler avant publication.
+RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع), donc quatre fois en tout. Le propriétaire a choisi l'appel le plus courant : chaque témoignage deux fois. La leçon cite la phrase du livre sur la reprise et dit que l'appel courant ne la fait pas. Est-ce bien présenté ?
+- Le début suit le livre : deux « اللَّهُ أَكْبَرُ ». Le muezzin en dit quatre dans son enregistrement ; deux sont retirés. Faut-il prévenir l'élève ?
+- Les droits de l'enregistrement du muezzin ne sont pas connus (archive.org, sans licence) : à régler avant publication.
 - L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.
 - Le second appel vient d'un seul lecteur (Baihaqie Al-Arief, archive.org, sans licence connue : droits à régler). Il dit « قد قامت الصلاة » deux fois ; une des deux est retirée, comme dans le livre. Est-ce acceptable ?
 - L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.

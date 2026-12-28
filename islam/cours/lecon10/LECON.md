@@ -53,9 +53,9 @@ Ensuite viennent deux phrases que tu connais déjà. C'est l'attestation de foi,
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
-**3. On les répète, plus fort**
+**3. Ce que le livre ajoute**
 
-Voici une chose importante dans le livre. ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ. « Puis on répète ce double témoignage en haussant la voix. » On dit encore chaque phrase deux fois, plus fort que la première fois. Chaque témoignage est donc dit quatre fois en tout.
+Ici, le livre ajoute une chose. ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ. « Puis on répète ce double témoignage en haussant la voix. » C'est-à-dire qu'on reprend les deux témoignages, plus fort que la première fois. Mais l'appel que l'on entend le plus souvent ne fait pas cette reprise. Notre muezzin non plus : il dit chaque témoignage deux fois.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -82,9 +82,9 @@ L'appel se termine comme il a commencé. اللَّهُ أَكْبَرُ الل�
 
 **L'appel en entier**
 
-Quatrième partie. Voici maintenant l'appel complet, tel que le livre le décrit. Installe-toi bien, et suis les phrases à l'écran. [Appel à la prière complet, voix humaine]
+Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran. [Appel à la prière complet, voix humaine]
 
-*Source : رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca, phrases remises dans l'ordre du livre*
+*Source : رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca. Sans la reprise dont parle le livre*
 
 
 ### 5. Le second appel
@@ -143,8 +143,9 @@ Pour la prochaine fois, voici ton travail. Réécoute l'appel en entier, en suiv
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la forme de l'appel. Elle est celle du livre : deux « اللَّهُ أَكْبَرُ » au début, chaque témoignage deux fois, puis repris deux fois plus fort (تَرْجِيع). Beaucoup de mosquées disent quatre « اللَّهُ أَكْبَرُ » au début ; la leçon ne le dit pas. Faut-il prévenir l'élève ?
-- L'appel complet : ce sont les phrases d'un vrai muezzin de Casablanca, remises dans l'ordre du livre au montage. Son appel d'origine a une autre forme. Est-ce acceptable ? Les droits de cet enregistrement ne sont pas connus (archive.org, sans licence) : à régler avant publication.
+- **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع), donc quatre fois en tout. Le propriétaire a choisi l'appel le plus courant : chaque témoignage deux fois. La leçon cite la phrase du livre sur la reprise et dit que l'appel courant ne la fait pas. Est-ce bien présenté ?
+- Le début suit le livre : deux « اللَّهُ أَكْبَرُ ». Le muezzin en dit quatre dans son enregistrement ; deux sont retirés. Faut-il prévenir l'élève ?
+- Les droits de l'enregistrement du muezzin ne sont pas connus (archive.org, sans licence) : à régler avant publication.
 - L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.
 - Le second appel vient d'un seul lecteur (Baihaqie Al-Arief, archive.org, sans licence connue : droits à régler). Il dit « قد قامت الصلاة » deux fois ; une des deux est retirée, comme dans le livre. Est-ce acceptable ?
 - L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.

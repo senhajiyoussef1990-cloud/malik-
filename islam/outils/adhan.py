@@ -1,5 +1,5 @@
-"""L'appel à la prière dans la forme exacte de la Risâla (chapitre 9) : deux takbîr, chaque attestation deux fois, puis reprise plus fort.
-Les phrases sont celles d'un vrai muezzin (formules.MU) ; son appel d'origine a une autre forme, d'où la remise en ordre. Coupes dans les silences seulement.
+"""L'appel à la prière par un seul muezzin : deux takbîr au début comme dans la Risâla (chapitre 9), chaque attestation deux fois.
+Les phrases sont celles d'un vrai muezzin (formules.MU) ; son appel d'origine a quatre takbîr au début et un autre ordre. Coupes dans les silences seulement.
 Le son reste hors du dépôt. Second appel (iqâma) : un seul lecteur, sans coupe, sauf « قد قامت الصلاة » qu'il dit deux fois et le livre une seule.
 Usage : python adhan.py dossier   -> dossier/adhan-v2.flac et iqama-v2.flac ; affiche le début de chaque ligne"""
 import subprocess, sys
@@ -8,7 +8,7 @@ import numpy as np
 from formules import MU, IQ, HZ, lire
 from fondre import ecrire
 P = dict(T=(.7, 5.4), A=(18.9, 30.6), B=(31.3, 45.8), C=(46.4, 60.4), D=(60.7, 75), H=(75.2, 85.4), I=(85.6, 109), F=(109.1, 117.8), G=(117.9, 138), Z=(138.1, 160))
-LIGNES = [("T", 0), ("AB", -5), ("CD", -5), ("AB", 0), ("CD", 0), ("HI", 0), ("FG", 0), ("Z", 0)]     # -5 dB : la reprise est « en haussant la voix »
+LIGNES = [("T", 0), ("AB", 0), ("CD", 0), ("HI", 0), ("FG", 0), ("Z", 0)]     # chaque attestation deux fois, comme le muezzin ; la reprise du livre est expliquée, pas jouée (choix du propriétaire)
 def fabriquer(dossier):
     x = lire(dossier / MU.replace("/", "-")); y, debuts = [], []
     for l, db in LIGNES:

@@ -46,14 +46,14 @@ const F={titre:e=>`<div class="titre"><div class="o">${e.n}</div><h2>${e.x}</h2>
 pt:e=>`<div class="pt"><span>${inl(e.x)}</span></div>`,lig:e=>`<div class="lig"><div><div class="t">${e.f}</div><div class="d">${inl(e.s,1)}</div></div><div>${ar(e.a)+ph(e.a)}</div></div>`,
 mot:e=>`<div class="mot ${e.a.length>24?'l':''}${e.a.length>90?' xl':''}">${ar(e.a)+ph(e.a)}<div class="fr">${e.f}</div></div>`,rep:e=>`<div class="rep"></div>`,
 tri:e=>`<div class="tri">${e.m.map(m=>`<div>${ar(m[0])+ph(m[0])}<div class="fr">${m[1]}</div></div>`).join('')}</div>`,
-qu:e=>`<div class="qu"><div>${e.x}</div><div class="r">${inl(e.y)}</div></div>`,geste:e=>`<div class="geste">${ar(e.a)+ph(e.a)}<div class="fr">${e.f}</div></div>`,gril:e=>`<div class="gril">${e.m.map(m=>`<div>${dessin(m[0],9,1,m[3])}</div>`).join('')}</div>`,appel:e=>`<div class="appel">${e.m.map(m=>`<div>${ar(m[0])}${m[0].split('<br>').map(ph).join('')}<div class="no">${m[2]}</div></div>`).join('')}</div>`,suite:e=>`<div class="suite"><div class="o">${e.n}</div>${e.x}</div>`}
+qu:e=>`<div class="qu"><div>${e.x}</div><div class="r">${inl(e.y)}</div></div>`,geste:e=>`<div class="geste">${ar(e.a)+ph(e.a)}<div class="fr">${e.f}</div></div>`,gril:e=>`<div class="gril">${e.m.map(m=>`<div>${dessin(m[0],9,1,m[3])}</div>`).join('')}</div>`,appel:e=>`<div class="appel" style="grid-template-rows:repeat(${Math.ceil(e.m.length/2)},auto)">${e.m.map(m=>`<div>${ar(m[0])}${m[0].split('<br>').map(ph).join('')}<div class="no">${m[2]}</div></div>`).join('')}</div>`,suite:e=>`<div class="suite"><div class="o">${e.n}</div>${e.x}</div>`}
 let D,TB,cur=-1,sig='';const S=(i,j)=>D.segs[`t${String(i).padStart(2,'0')}p${j}`]
 function vers(n,k){n.style.opacity=k;n.querySelectorAll('.ar').forEach(a=>{let m=k>=1?'':`linear-gradient(to left,#000 ${k*130-30}%,transparent ${k*130}%)`;a.style.webkitMaskImage=m})}
 function poser(i){cur=i;let b=TB.tableaux[i];$('z').innerHTML=(b.h?`<h1>${b.h}</h1><div class="f"></div>`:'')+`${b.g?'<div id="ds"></div>':''}<div id="e" class="${b.g?'avec':['','','','','serre','serre cinq'][b.e.filter(e=>e.t=='lig').length]||''}">${b.e.map(e=>F[e.t](e)).join('')}</div>`
  $('g').innerHTML=`<div class="n">LEÇON ${TB.numero}</div><div class="t">${TB.titre}</div>`+TB.plan.map((x,k)=>`<div class="p" style="opacity:${b.p==k+1||!b.p?1:k+1<b.p?.6:.32}${b.p==k+1?';color:#f7e9c4':''}"><b>${k+1}</b><span>${x}</span></div>`).join('')
  let K=[...$('e').children].map(n=>n.getBoundingClientRect()),haut=b.h?$('z').querySelector('.f').getBoundingClientRect().bottom:0;if(K[0].top<haut||K.at(-1).bottom>862)DEB.push(`${i} hauteur ${Math.round(K[0].top-haut)} ${Math.round(862-K.at(-1).bottom)}`);$('e').querySelectorAll('.ar').forEach(a=>{if(a.scrollWidth>a.clientWidth+2)DEB.push(i+' arabe large')})}
 // début de chaque ligne dans l'appel chanté : affiché par outils/adhan.py
-const LIGNES=[0,4.7,30.9,59.2,85.4,113.7,147.3,176.1],IQAMA=[.1,6,13.3,19.8,21.85,26.55,31.4,36.7]
+const LIGNES=[0.0,4.7,30.9,59.2,92.8,121.6],IQAMA=[.1,6,13.3,19.8,21.85,26.55,31.4,36.7]
 let DEB=[]
 function init(d,tb){D=d;TB=tb;TB.phon=Object.fromEntries(Object.entries(TB.phon||{}).map(([k,v])=>[k.replace(/[\s،]+/g,' ').trim(),v]))}
 function verifier(){for(let i=0;i<TB.tableaux.length;i++)poser(i);cur=-1;return DEB}
