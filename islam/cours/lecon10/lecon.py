@@ -61,14 +61,15 @@ dict(p=3, h="2. Les deux témoignages", e=[
  (S1 + ".", .8), ("« Je témoigne qu'il n'y a d'autre Divinité que Dieu. »", .7),
  (S2 + ".", .8), ("« Je témoigne que مُحَمَّد est le Messager de Dieu. »", .7),
  ("On dit chaque phrase deux fois.", .9)]),
-dict(p=3, h="3. Ce que le livre ajoute", e=[
+dict(p=3, h="3. À voix basse, puis à voix haute", e=[
  dict(t="cit", q=1, a="ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ", f="« Puis on répète [ce double témoignage] en haussant la voix »"),
- dict(t="pt", q=3, x="L'appel que l'on entend le plus souvent ne fait pas cette reprise")],
+ dict(t="pt", q=4, x="Dans l'appel, on entend donc chaque témoignage deux fois")],
  s=C9, d=[
  ("Ici, le livre ajoute une chose.", .5),
  ("ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ.", .8),
  ("« Puis on répète ce double témoignage en haussant la voix. » C'est-à-dire qu'on reprend les deux témoignages, plus fort que la première fois.", .7),
- ("Mais l'appel que l'on entend le plus souvent ne fait pas cette reprise. Notre muezzin non plus : il dit chaque témoignage deux fois.", .9)]),
+ ("La première fois, le muezzin dit ces deux témoignages à voix basse. Puis il les reprend à voix haute.", .7),
+ ("C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.", .9)]),
 dict(p=3, h="4. L'invitation", e=[
  dict(t="cit", q=1, a=HS, f="« Venez à la prière ! »"),
  dict(t="cit", q=3, a=HF, f="« Venez au succès ! »")],
@@ -93,7 +94,7 @@ dict(p=3, h="5. La fin", e=[
 
 dict(p=4, h="L'appel en entier", e=[
  dict(t="appel", q=0, m=[[TA, 0, ""], [S1, 1, "2 fois"], [S2, 2, "2 fois"], [HS, 3, "2 fois"], [HF, 4, "2 fois"], [TA + " " + LA, 5, ""]])],
- s="رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca. Sans la reprise dont parle le livre", d=[
+ s="رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca. Ce que l'on entend à voix haute", d=[
  ("Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.", .8),
  ("@adhan", 1.2)]),
 
@@ -154,7 +155,7 @@ SOURCES = f'''**Livre suivi** : *La Risâla, ou Épître sur les éléments du d
 > {KH} {KH}
 > {TA} {LA} مَرَّةً وَاحِدَةً
 > {TA} {S1} {S2} {HS} {HF} {QA} {TA} {LA}'''
-RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع), donc quatre fois en tout. Le propriétaire a choisi l'appel le plus courant : chaque témoignage deux fois. La leçon cite la phrase du livre sur la reprise et dit que l'appel courant ne la fait pas. Est-ce bien présenté ?
+RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع). La leçon explique que la première fois se dit à voix basse et la reprise à voix haute, donc qu'on entend chaque témoignage deux fois. Le livre dit seulement « plus fort que la première fois » : les mots « à voix basse » ne viennent pas de lui, mais de résumés trouvés en ligne. Est-ce juste ?
 - Le début suit le livre : deux « اللَّهُ أَكْبَرُ ». Le muezzin en dit quatre dans son enregistrement ; deux sont retirés. Faut-il prévenir l'élève ?
 - Les droits de l'enregistrement du muezzin ne sont pas connus (archive.org, sans licence) : à régler avant publication.
 - L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.

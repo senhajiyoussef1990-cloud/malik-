@@ -218,7 +218,13 @@
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Mais l'appel que l'on entend le plus souvent ne fait pas cette reprise. Notre muezzin non plus : il dit chaque témoignage deux fois.",
+  "texte": "La première fois, le muezzin dit ces deux témoignages à voix basse. Puis il les reprend à voix haute.",
+  "silence": 0.7
+ },
+ {
+  "id": "t08p4",
+  "scene": 8,
+  "texte": "C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.",
   "silence": 0.9
  },
  {
