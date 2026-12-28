@@ -42,4 +42,9 @@ def gamin():
     r = np.where(D[..., None] > 0, i, r)                                             # la main reste devant
     P = np.array([(290, 606), (291, 616), (292, 626), (292, 636), (290, 648)], np.int32); g = poly(s, (276, 619), (290, 619), (293, 626), (293, 640), (276, 640)); d = poly(s, (293, 616), (300, 618), (300, 640), (293, 642)); r[g] = np.clip(238 + rng.normal(0, 2.5, (g.sum(), 1)), 0, 255); r[d] = r[616:642, 306:315][rng.integers(0, 26, d.sum()), rng.integers(0, 9, d.sum())]; cv2.polylines(r, [P], False, (18, 18, 18), 2, cv2.LINE_AA)
     cv2.imwrite("brut/g43_gamin_a.png", r)
-if __name__ == "__main__": roue(); ouv(); gamin()
+def compteur():                                                                        # « @ » à l'encre sur la feuille que tient le jeune homme -> g43_compteur_a.png
+    from PIL import Image, ImageDraw, ImageFont
+    k = 400; im = Image.new("L", (k, k), 0); ImageDraw.Draw(im).text((k / 2, k / 2), "@", 255, ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 300), anchor="mm"); a = np.array(im); i = cv2.imread("brut/g43_compteur.png"); s = i.shape[:2]
+    c = np.array([389., 648.]); u = np.array([68., 10.]); v = np.array([-29., 67.]); u, v = u / np.hypot(*u) * 29, v / np.hypot(*v) * 29; f = 4; M = cv2.getAffineTransform(np.float32([[0, 0], [k, 0], [0, k]]), np.float32([(c - u - v) * f, (c + u - v) * f, (c - u + v) * f]))
+    m = cv2.resize(cv2.warpAffine(cv2.GaussianBlur(a, (0, 0), 2), M, (s[1] * f, s[0] * f)), s[::-1], interpolation=cv2.INTER_AREA)[..., None] / 255.; cv2.imwrite("brut/g43_compteur_a.png", (i * (1 - m) + 30 * m).round().astype(np.uint8))
+if __name__ == "__main__": compteur(); roue(); ouv(); gamin()

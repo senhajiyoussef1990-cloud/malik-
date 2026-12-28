@@ -161,7 +161,7 @@
  },
  {
   "nom": "ecr",
-  "image": "brut/g43_ecran.png",
+  "image": "brut/g43_ecran2.png",
   "prompt": "Close-up of a laptop computer on a desk. On its bright screen, a fairground salesman with a dark hat, a pointed dark moustache and a striped jacket, tiny, shows a wheel of fortune which turns slowly, he raises his eyebrows, smiles, winks and nods. His mouth stays closed. The computer and the mug do not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
@@ -171,22 +171,34 @@
  },
  {
   "nom": "cpt_a",
-  "image": "brut/g43_compteur.png",
-  "prompt": "A modern room in the evening. On the left, a young man with messy dark hair, freckles and suspenders sits at a desk and holds a white envelope toward the laptop, he hesitates, looks at the envelope, then at the screen, and blinks. On the screen of the laptop, a fairground salesman with a dark hat, a pointed dark moustache and a striped jacket, tiny, shows his hourglass, raises his eyebrows and nods impatiently. Their mouths stay closed, the laptop does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "image": "brut/g43_compteur_a.png",
+  "prompt": "A modern room in the evening. On the left, a young man with messy dark hair, freckles and suspenders sits at a desk and holds a white sheet of paper near the laptop, he hesitates, looks at the sheet, then at the screen, and blinks. On the screen of the laptop, a fairground salesman with a dark hat, a pointed dark moustache and a striped jacket, tiny, holds up his hourglass, raises his eyebrows and nods impatiently. Their mouths stay closed, the laptop does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 81,
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   17,
+   46,
+   0,
+   38
+  ]
  },
  {
   "nom": "cpt_b",
-  "image": "brut/g43_compteur.png",
-  "prompt": "A modern room in the evening. On the left, a young man with messy dark hair, freckles and suspenders sits at a desk with a white envelope in his hand, he sighs and lowers his eyes. On the screen of the laptop, a fairground salesman with a dark hat, a pointed dark moustache and a striped jacket, tiny, smiles greedily, winks and tilts his head with his hourglass in his hand. Their mouths stay closed, the laptop does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
+  "image": "brut/g43_compteur_a.png",
+  "prompt": "A modern room in the evening. On the left, a young man with messy dark hair, freckles and suspenders sits at a desk with a white sheet of paper in his hand, he sighs and lowers his eyes. On the screen of the laptop, a fairground salesman with a dark hat, a pointed dark moustache and a striped jacket, tiny, smiles greedily, winks and tilts his head with his hourglass in his hand. Their mouths stay closed, the laptop does not move. Black and white 1930s hand-drawn cartoon animation, strictly black, white and grey, clean black ink outlines, smooth grey cel shading, smooth fluid full animation, consistent character design. Each character always keeps exactly two arms and two hands. Static locked camera, the background does not move.",
   "n": 61,
   "l": 608,
   "h": 1088,
   "graine": 1,
-  "gris": true
+  "gris": true,
+  "zone": [
+   17,
+   46,
+   0,
+   38
+  ]
  }
 ]
