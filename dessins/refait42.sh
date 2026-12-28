@@ -11,7 +11,7 @@ fait() { case $1 in
  8) $P narre.py $N/filc.mp4 ${G}_08_corrige.mp4 ${V}_s07a.wav;;
  12) $P narre.py $N/zer_a.mp4 ${G}_12_corrige.mp4 ${V}_s11a.wav;;
  13) $P double.py $N/zer_b.mp4 ${G}_13_corrige.mp4 ${V}_s12a.wav;;
- 14) $P narre.py $N/ter.mp4 ${G}_14_corrige.mp4 ${V}_s13a.wav;;
+ 14) $P narre.py $N/ter2.mp4 ${G}_14_corrige.mp4 ${V}_s13a.wav;;
  15) $P narre.py $N/caf.mp4 ${G}_15_corrige.mp4 ${V}_s13b.wav;;
  16) $P narre.py $N/add.mp4 ${G}_16_corrige.mp4 ${V}_s14a.wav;;
  *) $P salon.py 42 $1;; esac; }
