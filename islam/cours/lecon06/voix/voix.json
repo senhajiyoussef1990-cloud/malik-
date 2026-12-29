@@ -86,6 +86,227 @@
   "entendu": "Bienvenue dans cette sixième leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Avant de prier, on se lave. Mais on ne le fait pas n'importe comment.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.212,
+    "d": 0.2
+   },
+   {
+    "mot": "prier,",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.192,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.272,
+    "d": 0.2
+   },
+   {
+    "mot": "lave.",
+    "t": 1.452,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 2.252,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.592,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.732,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.852,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.912,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.072,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.232,
+    "d": 0.2
+   },
+   {
+    "mot": "importe",
+    "t": 3.312,
+    "d": 0.2
+   },
+   {
+    "mot": "comment.",
+    "t": 3.532,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95811
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.992,
+  "entendu": "Avant de prier, on se lave, mais on ne le fait pas n'importe comment."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Aujourd'hui, nous apprenons les ablutions ensemble : sept gestes, dans l'ordre. À la fin de la leçon, tu sauras les faire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.175,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 0.535,
+    "d": 0.2
+   },
+   {
+    "mot": "apprenons",
+    "t": 0.995,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.455,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions",
+    "t": 1.575,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble",
+    "t": 2.015,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 2.855,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes,",
+    "t": 3.155,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.755,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.995,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre.",
+    "t": 4.115,
+    "d": 0.2
+   },
+   {
+    "mot": "À",
+    "t": 4.875,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.015,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 5.115,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.315,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.415,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 5.535,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 6.275,
+    "d": 0.2
+   },
+   {
+    "mot": "sauras",
+    "t": 6.435,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.675,
+    "d": 0.2
+   },
+   {
+    "mot": "faire.",
+    "t": 6.795,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    172190
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.175,
+  "entendu": "Aujourd'hui, nous apprenons les ablutions ensemble, sept gestes dans l'ordre. À la fin de la leçon, tu sauras les faire."
+ },
+ {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -306,6 +527,159 @@
   "entendu": "بسم الله"
  },
  {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Voici le mot de la leçon : الوُضُوء. C'est l'ablution. On se lave avec de l'eau, dans un ordre précis, avant de prier.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.627,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.807,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.927,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 1.067,
+    "d": 0.2
+   },
+   {
+    "mot": "الوُضُوء",
+    "t": 1.956,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.073,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.222,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.302,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 3.422,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 4.602,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.742,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 4.942,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.302,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.542,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.762,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 5.882,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 6.022,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.602,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre",
+    "t": 6.842,
+    "d": 0.2
+   },
+   {
+    "mot": "précis,",
+    "t": 7.162,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 7.662,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 8.422,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 8.622,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39743
+   ],
+   [
+    true,
+    46943,
+    66563
+   ],
+   [
+    false,
+    73763,
+    219406
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.142,
+  "entendu": "Voici le mot de la leçon, c'est l'ablution. On se lave avec de l'eau dans un ordre précis avant de prier."
+ },
+ {
   "id": "t03p1",
   "scene": 3,
   "texte": "Écoute, puis répète : الوُضُوء.",
@@ -392,6 +766,3978 @@
   "entendu": "Encore une fois, le Wudout."
  },
  {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Pourquoi se laver avant de prier ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pourquoi",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.348,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 0.648,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 0.988,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.228,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 1.408,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    43403
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.808,
+  "entendu": "Pourquoi se laver avant de prier ?"
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Parce que, quand tu pries, tu parles à ton Seigneur. Tu lui confies les secrets de ton cœur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Parce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que,",
+    "t": 0.206,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.646,
+    "d": 0.2
+   },
+   {
+    "mot": "pries,",
+    "t": 0.806,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.386,
+    "d": 0.2
+   },
+   {
+    "mot": "parles",
+    "t": 1.446,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.766,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.906,
+    "d": 0.2
+   },
+   {
+    "mot": "Seigneur.",
+    "t": 2.026,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.166,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 3.266,
+    "d": 0.2
+   },
+   {
+    "mot": "confies",
+    "t": 3.446,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.906,
+    "d": 0.2
+   },
+   {
+    "mot": "secrets",
+    "t": 4.026,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.366,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 4.566,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur.",
+    "t": 4.706,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124945
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.206,
+  "entendu": "parce que quand tu pries, tu parles à ton Seigneur, tu lui confies les secrets de ton cœur."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "C'est un moment important. Alors, avant, on se prépare.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.228,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 0.368,
+    "d": 0.2
+   },
+   {
+    "mot": "important.",
+    "t": 0.568,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 1.668,
+    "d": 0.2
+   },
+   {
+    "mot": "avant,",
+    "t": 2.368,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.168,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.228,
+    "d": 0.2
+   },
+   {
+    "mot": "prépare.",
+    "t": 3.368,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    96956
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.04,
+  "entendu": "C'est un moment important. Alors, avant, on se prépare."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Imagine. Tu as fait tes ablutions ce matin. Maintenant, c'est l'heure de la prière de midi. Est-ce que tu dois les refaire ?",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Imagine.",
+    "t": 0.026,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 0.966,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.206,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.326,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 1.446,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions",
+    "t": 1.626,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.106,
+    "d": 0.2
+   },
+   {
+    "mot": "matin.",
+    "t": 2.386,
+    "d": 0.2
+   },
+   {
+    "mot": "Maintenant,",
+    "t": 3.486,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 3.866,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.486,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.546,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 4.646,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.726,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.846,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 4.966,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.346,
+    "d": 0.2
+   },
+   {
+    "mot": "midi.",
+    "t": 5.486,
+    "d": 0.2
+   },
+   {
+    "mot": "Est",
+    "t": 6.226,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 6.346,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.446,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 6.506,
+    "d": 0.2
+   },
+   {
+    "mot": "dois",
+    "t": 6.626,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.786,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire",
+    "t": 6.886,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    177737
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.406,
+  "entendu": "Imagine, tu as fait tes ablutions ce matin. Maintenant, c'est l'heure de la prière de midi. Est-ce que tu dois les refaire ?"
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Cela dépend de ce qui s'est passé entre les deux. Il y a trois cas.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cela",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dépend",
+    "t": 0.234,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.594,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.834,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.974,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.134,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.234,
+    "d": 0.2
+   },
+   {
+    "mot": "passé",
+    "t": 1.294,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 1.554,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.774,
+    "d": 0.2
+   },
+   {
+    "mot": "deux.",
+    "t": 1.954,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.614,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.814,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.914,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.974,
+    "d": 0.2
+   },
+   {
+    "mot": "cas.",
+    "t": 3.154,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84336
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.514,
+  "entendu": "Cela dépend de ce qui s'est passé entre les deux. Il y a trois cas."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Premier cas : ce qui sort du corps.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Premier",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cas",
+    "t": 0.271,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.931,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.091,
+    "d": 0.2
+   },
+   {
+    "mot": "sort",
+    "t": 1.231,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.431,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 1.571,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48267
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.011,
+  "entendu": "Premier cas, ce qui sort du corps."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Tu vas aux toilettes, ou tu as un gaz ? Alors, tu refais tes ablutions. C'est obligatoire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "vas",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 0.393,
+    "d": 0.2
+   },
+   {
+    "mot": "toilettes,",
+    "t": 0.643,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.903,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.263,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.403,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.523,
+    "d": 0.2
+   },
+   {
+    "mot": "gaz",
+    "t": 1.623,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 2.763,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.963,
+    "d": 0.2
+   },
+   {
+    "mot": "refais",
+    "t": 3.803,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 4.183,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions.",
+    "t": 4.283,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 5.483,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.543,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 5.623,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    154207
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.425,
+  "entendu": "Tu vas aux toilettes ou tu as un gaz ? Alors tu refais tes ablutions, c'est obligatoire."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "D'autres choses peuvent sortir du corps.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "choses",
+    "t": 0.319,
+    "d": 0.2
+   },
+   {
+    "mot": "peuvent",
+    "t": 0.659,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir",
+    "t": 0.939,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.259,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 1.499,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    45571
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.899,
+  "entendu": "D'autres choses peuvent sortir du corps."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Chez l'homme, un liquide blanc et très fin peut sortir à cause du désir. Il lave toute cette partie du corps, puis il refait l'ablution.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Chez",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.288,
+    "d": 0.2
+   },
+   {
+    "mot": "homme,",
+    "t": 0.388,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.968,
+    "d": 0.2
+   },
+   {
+    "mot": "liquide",
+    "t": 1.048,
+    "d": 0.2
+   },
+   {
+    "mot": "blanc",
+    "t": 1.428,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.648,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 1.828,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 2.008,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.268,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir",
+    "t": 2.428,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.768,
+    "d": 0.2
+   },
+   {
+    "mot": "cause",
+    "t": 2.948,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.068,
+    "d": 0.2
+   },
+   {
+    "mot": "désir.",
+    "t": 3.248,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 4.288,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 4.468,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 4.768,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.908,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 5.088,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.348,
+    "d": 0.2
+   },
+   {
+    "mot": "corps,",
+    "t": 5.548,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 6.208,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 6.388,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 6.608,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.968,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 7.048,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    180184
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.508,
+  "entendu": "Chez l'homme, un liquide blanc et très fin peut sortir à cause du désir. Il lave toute cette partie du corps, puis il refait l'ablution."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Un liquide blanc et épais peut aussi sortir juste après l'urine. Là encore, on refait l'ablution.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "liquide",
+    "t": 0.152,
+    "d": 0.2
+   },
+   {
+    "mot": "blanc",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "épais",
+    "t": 1.012,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.332,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 1.492,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir",
+    "t": 1.792,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 2.192,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.532,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.812,
+    "d": 0.2
+   },
+   {
+    "mot": "urine.",
+    "t": 2.992,
+    "d": 0.2
+   },
+   {
+    "mot": "Là",
+    "t": 3.912,
+    "d": 0.2
+   },
+   {
+    "mot": "encore,",
+    "t": 4.132,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.912,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 4.992,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.392,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 5.492,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    146144
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.089,
+  "entendu": "Un liquide blanc et épais peut aussi sortir juste après l'urine. Là encore, on refait l'ablution."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Et chez la femme, du sang peut venir en dehors des règles. Elle aussi refait l'ablution.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.329,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 0.489,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.129,
+    "d": 0.2
+   },
+   {
+    "mot": "sang",
+    "t": 1.189,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.429,
+    "d": 0.2
+   },
+   {
+    "mot": "venir",
+    "t": 1.629,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.929,
+    "d": 0.2
+   },
+   {
+    "mot": "dehors",
+    "t": 2.089,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.389,
+    "d": 0.2
+   },
+   {
+    "mot": "règles.",
+    "t": 2.529,
+    "d": 0.2
+   },
+   {
+    "mot": "Elle",
+    "t": 3.489,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 3.709,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 4.029,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.529,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 4.589,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    122125
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.089,
+  "entendu": "Et chez la femme, du sang peut venir en dehors des règles, elle aussi refait l'ablution."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Et si cela ne s'arrête pas ? Par exemple, une femme qui a ce sang tout le temps, ou un homme qui ne peut pas retenir son urine.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.538,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête",
+    "t": 0.878,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.098,
+    "d": 0.2
+   },
+   {
+    "mot": "Par",
+    "t": 1.918,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple,",
+    "t": 2.038,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.918,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.018,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.298,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.518,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "sang",
+    "t": 3.758,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 3.978,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.178,
+    "d": 0.2
+   },
+   {
+    "mot": "temps,",
+    "t": 4.318,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.558,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.078,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 5.278,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.498,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.638,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 5.778,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.898,
+    "d": 0.2
+   },
+   {
+    "mot": "retenir",
+    "t": 6.078,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.478,
+    "d": 0.2
+   },
+   {
+    "mot": "urine.",
+    "t": 6.638,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    169870
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.078,
+  "entendu": "Et si cela ne s'arrête pas, par exemple, une femme qui a ce sang tout le temps ou un homme qui ne peut pas retenir son urine."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Dans ce cas, il est recommandé de faire l'ablution avant chaque prière.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.164,
+    "d": 0.2
+   },
+   {
+    "mot": "cas,",
+    "t": 0.344,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.044,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.184,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandé",
+    "t": 1.284,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.824,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 1.944,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.144,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution",
+    "t": 2.344,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.844,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 3.164,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.424,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99447
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.144,
+  "entendu": "Dans ce cas, il est recommandé de faire l'ablution avant chaque prière."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Deuxième cas : quand on perd conscience.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cas",
+    "t": 0.464,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.764,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.544,
+    "d": 0.2
+   },
+   {
+    "mot": "perd",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "conscience.",
+    "t": 1.904,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66087
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.754,
+  "entendu": "deuxième cas quand on perd conscience."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Tu as dormi profondément ? Au réveil, tu refais tes ablutions.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "dormi",
+    "t": 0.282,
+    "d": 0.2
+   },
+   {
+    "mot": "profondément",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "Au",
+    "t": 2.102,
+    "d": 0.2
+   },
+   {
+    "mot": "réveil,",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.282,
+    "d": 0.2
+   },
+   {
+    "mot": "refais",
+    "t": 3.362,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 3.742,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions.",
+    "t": 3.862,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109015
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.542,
+  "entendu": "Tu as dormi profondément, au réveil, tu refais tes ablutions."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "C'est pareil après un évanouissement.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.168,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.488,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "évanouissement.",
+    "t": 0.948,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    43862
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.828,
+  "entendu": "C'est pareil après un évanouissement."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Et c'est encore pareil après l'ivresse, ou après une crise de folie.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil",
+    "t": 0.568,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.988,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.238,
+    "d": 0.2
+   },
+   {
+    "mot": "ivresse,",
+    "t": 1.488,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.828,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.228,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "crise",
+    "t": 2.648,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.888,
+    "d": 0.2
+   },
+   {
+    "mot": "folie.",
+    "t": 3.048,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86804
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.617,
+  "entendu": "Et c'est encore pareil après l'ivresse ou après une crise de folie."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Troisième cas : le contact.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cas",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.167,
+    "d": 0.2
+   },
+   {
+    "mot": "contact.",
+    "t": 1.347,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51045
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.127,
+  "entendu": "Troisième cas, le contact."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Quand on touche ou qu'on embrasse quelqu'un avec désir, comme un mari et sa femme, on refait ses ablutions.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.214,
+    "d": 0.2
+   },
+   {
+    "mot": "touche",
+    "t": 0.374,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.854,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.034,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.114,
+    "d": 0.2
+   },
+   {
+    "mot": "embrasse",
+    "t": 1.214,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 1.674,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.834,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.094,
+    "d": 0.2
+   },
+   {
+    "mot": "désir,",
+    "t": 2.334,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.334,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.614,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 3.754,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.994,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 4.194,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 4.334,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 5.094,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 5.194,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 5.534,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions.",
+    "t": 5.654,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    149620
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.234,
+  "entendu": "Quand on touche ou qu'on embrasse quelqu'un avec désir, comme un mari et sa femme, on refait ses ablutions."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "L'homme qui touche son sexe les refait aussi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "touche",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.802,
+    "d": 0.2
+   },
+   {
+    "mot": "sexe",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.602,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 1.702,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 2.122,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    60046
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.502,
+  "entendu": "L'homme qui touche son sexe les refait aussi."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Et pour la femme ? Là, les savants ne sont pas tous du même avis.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.129,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.249,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.389,
+    "d": 0.2
+   },
+   {
+    "mot": "Là,",
+    "t": 1.449,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.089,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 2.169,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.669,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.909,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.069,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 3.269,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.589,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 3.809,
+    "d": 0.2
+   },
+   {
+    "mot": "avis.",
+    "t": 3.969,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104866
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.369,
+  "entendu": "Et pour la femme, là, les savants ne sont pas tous du même avis."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Et si tu as un doute ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "doute",
+    "t": 0.582,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22118
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.922,
+  "entendu": "Et si tu as un doute ?"
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Tu es sûr d'avoir fait tes ablutions. Mais depuis, est-ce que tu les as perdues ? Tu ne sais plus.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "sûr",
+    "t": 0.282,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.542,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.782,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions.",
+    "t": 1.242,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "depuis,",
+    "t": 2.702,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.442,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.502,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.602,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.722,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.862,
+    "d": 0.2
+   },
+   {
+    "mot": "perdues",
+    "t": 3.982,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.862,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.982,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 5.082,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 5.202,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133975
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.582,
+  "entendu": "Tu es sûr d'avoir fait tes ablutions, mais depuis est-ce que tu les as perdues, tu ne sais plus."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Alors, c'est simple : tu les refais.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Alors,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.494,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.614,
+    "d": 0.2
+   },
+   {
+    "mot": "simple",
+    "t": 0.674,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.394,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.534,
+    "d": 0.2
+   },
+   {
+    "mot": "refais.",
+    "t": 1.674,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52835
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.201,
+  "entendu": "Alors c'est simple, tu les refais."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Parfois, l'ablution ne suffit pas : il faut laver tout le corps. Nous verrons cela dans la leçon sept.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Parfois,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.728,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution",
+    "t": 0.888,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "suffit",
+    "t": 1.548,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.908,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.608,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 2.708,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 2.888,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 3.208,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.428,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 3.568,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 4.348,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 4.448,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 4.808,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 5.068,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.308,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 5.428,
+    "d": 0.2
+   },
+   {
+    "mot": "sept.",
+    "t": 5.678,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    151882
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.328,
+  "entendu": "Parfois, l'ablution ne suffit pas. Il faut laver tout le corps. Nous verrons cela dans la leçon 7."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Troisième partie : l'eau. Quelle eau peux-tu utiliser ?",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.327,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 1.367,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelle",
+    "t": 1.617,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 1.867,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 2.587,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.767,
+    "d": 0.2
+   },
+   {
+    "mot": "utiliser",
+    "t": 2.927,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    85605
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.567,
+  "entendu": "Troisième partie, l'eau. Quelle eau peut-tu utiliser ?"
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "L'eau de la pluie, l'eau d'un puits, l'eau d'une source, et même l'eau de la mer.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.259,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.359,
+    "d": 0.2
+   },
+   {
+    "mot": "pluie,",
+    "t": 0.479,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.239,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 1.279,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.379,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.479,
+    "d": 0.2
+   },
+   {
+    "mot": "puits,",
+    "t": 1.539,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.279,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 2.319,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.419,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.479,
+    "d": 0.2
+   },
+   {
+    "mot": "source,",
+    "t": 2.579,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.959,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 3.519,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.719,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 3.899,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.959,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.079,
+    "d": 0.2
+   },
+   {
+    "mot": "mer.",
+    "t": 4.199,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108452
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.519,
+  "entendu": "l'eau de la pluie, l'eau d'un puits, l'eau d'une source et même l'eau de la mer."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Elles sont pures, et elles te purifient pour la prière.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Elles",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "pures,",
+    "t": 0.37,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.87,
+    "d": 0.2
+   },
+   {
+    "mot": "elles",
+    "t": 1.37,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 1.47,
+    "d": 0.2
+   },
+   {
+    "mot": "purifient",
+    "t": 1.63,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.21,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 2.47,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74711
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.113,
+  "entendu": "Elles sont pures et elles te purifient pour la prière."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Mais attention : on ne gaspille pas !",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 0.2,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.32,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.4,
+    "d": 0.2
+   },
+   {
+    "mot": "gaspille",
+    "t": 1.56,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.02,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57117
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.38,
+  "entendu": "Mais attention, on ne gaspille pas."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Prendre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 0.291,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.611,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 0.711,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.871,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 1.371,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.551,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 1.711,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.991,
+    "d": 0.2
+   },
+   {
+    "mot": "même,",
+    "t": 2.151,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.831,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.111,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.211,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 3.746,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88698
+   ],
+   [
+    true,
+    89898,
+    105783
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.408,
+  "entendu": "prendre peu d'eau, et bien se laver quand même, c'est une sonne."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Tu te souviens de ce mot ? C'est ce que faisait le Prophète, et que l'on suit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "souviens",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.782,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.922,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.102,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.202,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.322,
+    "d": 0.2
+   },
+   {
+    "mot": "faisait",
+    "t": 2.442,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.702,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 2.862,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.482,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.982,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.062,
+    "d": 0.2
+   },
+   {
+    "mot": "suit.",
+    "t": 4.122,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109015
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.542,
+  "entendu": "Tu te souviens de ce mot ? C'est ce que faisait le prophète et que l'on suit."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Quatrième partie : les gestes. Avant de toucher l'eau, il y a une chose à faire, dans ton cœur : l'intention.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.606,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.886,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes.",
+    "t": 1.966,
+    "d": 0.2
+   },
+   {
+    "mot": "Avant",
+    "t": 3.066,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.306,
+    "d": 0.2
+   },
+   {
+    "mot": "toucher",
+    "t": 3.506,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.886,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 3.986,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.306,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 4.326,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.446,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.506,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 4.646,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.866,
+    "d": 0.2
+   },
+   {
+    "mot": "faire,",
+    "t": 5.126,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 5.366,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 5.586,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 5.726,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.606,
+    "d": 0.2
+   },
+   {
+    "mot": "intention.",
+    "t": 6.666,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    174874
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.286,
+  "entendu": "Quatrième partie, les gestes. Avant de toucher l'eau, il y a une chose à faire dans ton cœur, l'intention."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Tu ne te laves pas seulement pour être propre. Tu te laves pour Dieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.243,
+    "d": 0.2
+   },
+   {
+    "mot": "laves",
+    "t": 0.323,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.563,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 0.683,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.003,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 1.283,
+    "d": 0.2
+   },
+   {
+    "mot": "propre.",
+    "t": 1.423,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.483,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.643,
+    "d": 0.2
+   },
+   {
+    "mot": "laves",
+    "t": 2.803,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.063,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 3.243,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87909
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.663,
+  "entendu": "Tu ne te laves pas seulement pour être propre, tu te laves pour Dieu."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et plus ton intention est bonne, plus ce que tu fais est bien fait.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.15,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.35,
+    "d": 0.2
+   },
+   {
+    "mot": "intention",
+    "t": 0.57,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.03,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne,",
+    "t": 1.33,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.55,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.65,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 2.81,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.09,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 3.37,
+    "d": 0.2
+   },
+   {
+    "mot": "fait.",
+    "t": 3.57,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93351
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.89,
+  "entendu": "et plus ton intention est bonne, plus ce que tu fais est bien fait."
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Faut-il dire بِسْمِ اللَّهِ avant de commencer ? Certains savants le demandent. D'autres ne l'approuvent pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Faut",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.216,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 0.376,
+    "d": 0.2
+   },
+   {
+    "mot": "بِسْمِ",
+    "t": 0.985,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.353,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 1.853,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.973,
+    "d": 0.2
+   },
+   {
+    "mot": "commencer",
+    "t": 2.173,
+    "d": 0.2
+   },
+   {
+    "mot": "Certains",
+    "t": 3.213,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 3.463,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.133,
+    "d": 0.2
+   },
+   {
+    "mot": "demandent.",
+    "t": 4.383,
+    "d": 0.2
+   },
+   {
+    "mot": "D'",
+    "t": 5.433,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 5.613,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.793,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.993,
+    "d": 0.2
+   },
+   {
+    "mot": "approuvent",
+    "t": 6.113,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 6.453,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22439
+   ],
+   [
+    true,
+    23639,
+    41301
+   ],
+   [
+    false,
+    42501,
+    164469
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.853,
+  "entendu": "Faut-il dire, avant de commencer, certains savent le demande, d'autres ne l'approuvent pas."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Premier geste : les mains. Lave-les trois fois.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Premier",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.292,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.232,
+    "d": 0.2
+   },
+   {
+    "mot": "mains.",
+    "t": 1.312,
+    "d": 0.2
+   },
+   {
+    "mot": "Lave",
+    "t": 1.932,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.432,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 2.712,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    73727
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.072,
+  "entendu": "Premier geste. Les mains. Lave-les trois fois."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Fais-le avant de les plonger dans le récipient, là où se trouve l'eau.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Fais",
+    "t": 0.07,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.39,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 0.51,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.81,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.03,
+    "d": 0.2
+   },
+   {
+    "mot": "plonger",
+    "t": 1.13,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.71,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.83,
+    "d": 0.2
+   },
+   {
+    "mot": "récipient,",
+    "t": 1.97,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 2.87,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 3.13,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.27,
+    "d": 0.2
+   },
+   {
+    "mot": "trouve",
+    "t": 3.43,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.73,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 3.87,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    97190
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.05,
+  "entendu": "Fait-le avant de les plonger dans le récipient, là où se trouve l'eau."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Deuxième geste : la bouche. Prends de l'eau dans ta main, et rince ta bouche trois fois.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.284,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.704,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.324,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche.",
+    "t": 1.464,
+    "d": 0.2
+   },
+   {
+    "mot": "Prends",
+    "t": 2.504,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.924,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.944,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 3.024,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.104,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 3.244,
+    "d": 0.2
+   },
+   {
+    "mot": "main,",
+    "t": 3.384,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.644,
+    "d": 0.2
+   },
+   {
+    "mot": "rince",
+    "t": 4.104,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 4.384,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche",
+    "t": 4.564,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 4.784,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 4.944,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128818
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.367,
+  "entendu": "Deuxième geste, la bouche. Prends de l'eau dans ta main et rince ta bouche trois fois."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Tu peux prendre l'eau en une seule fois, ou en trois fois. C'est comme tu veux.",
+  "silence": 1.4,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "prendre",
+    "t": 0.283,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.563,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 0.803,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.863,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.003,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 1.163,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 1.343,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.663,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.283,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.383,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 2.623,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.483,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.563,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.663,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.803,
+    "d": 0.2
+   },
+   {
+    "mot": "veux.",
+    "t": 3.963,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104467
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.353,
+  "entendu": "Tu peux prendre l'eau en une seule fois ou en trois fois, c'est comme tu veux."
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Ensuite, le nez. Aspire l'eau par le nez, puis souffle pour la faire sortir. Trois fois, là aussi.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Ensuite,",
+    "t": 0.023,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.883,
+    "d": 0.2
+   },
+   {
+    "mot": "nez.",
+    "t": 0.963,
+    "d": 0.2
+   },
+   {
+    "mot": "Aspire",
+    "t": 2.063,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.423,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 2.563,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.603,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.783,
+    "d": 0.2
+   },
+   {
+    "mot": "nez,",
+    "t": 2.923,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 3.503,
+    "d": 0.2
+   },
+   {
+    "mot": "souffle",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.003,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.163,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 4.283,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir.",
+    "t": 4.443,
+    "d": 0.2
+   },
+   {
+    "mot": "Trois",
+    "t": 5.443,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 5.783,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 6.283,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 6.383,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    165239
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.885,
+  "entendu": "Ensuite, le nez. Aspire l'eau par le nez, puis souffle pour la faire sortir. Trois fois, là aussi."
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Pose la main sur ton nez, comme quand tu te mouches.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Pose",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.23,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 0.47,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.65,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.89,
+    "d": 0.2
+   },
+   {
+    "mot": "nez,",
+    "t": 1.05,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.59,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.81,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.07,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "mouches.",
+    "t": 2.31,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67640
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.818,
+  "entendu": "Pose la main sur ton nez, comme quand tu te mouches."
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Troisième geste : le visage. Porte l'eau à ton visage, et lave-le trois fois.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.347,
+    "d": 0.2
+   },
+   {
+    "mot": "visage.",
+    "t": 1.367,
+    "d": 0.2
+   },
+   {
+    "mot": "Porte",
+    "t": 2.487,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.007,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 3.067,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.187,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 3.327,
+    "d": 0.2
+   },
+   {
+    "mot": "visage,",
+    "t": 3.407,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.947,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 4.487,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.807,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 4.967,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 5.227,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135525
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.647,
+  "entendu": "Troisième geste, le visage. Porte l'eau à ton visage et lave-le trois fois."
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "De haut en bas : depuis l'endroit où poussent les cheveux, jusqu'au bout du menton.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "De",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "haut",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.564,
+    "d": 0.2
+   },
+   {
+    "mot": "bas",
+    "t": 0.684,
+    "d": 0.2
+   },
+   {
+    "mot": "depuis",
+    "t": 1.364,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "endroit",
+    "t": 1.924,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 2.244,
+    "d": 0.2
+   },
+   {
+    "mot": "poussent",
+    "t": 2.384,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.744,
+    "d": 0.2
+   },
+   {
+    "mot": "cheveux,",
+    "t": 2.864,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 3.604,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.903,
+    "d": 0.2
+   },
+   {
+    "mot": "bout",
+    "t": 4.164,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.323,
+    "d": 0.2
+   },
+   {
+    "mot": "menton.",
+    "t": 4.464,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    119124
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.963,
+  "entendu": "de haut en bas, depuis l'endroit où poussent les cheveux jusqu'au bout du menton."
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et sur les côtés : toute la partie entre la mâchoire et les tempes. Les tempes sont entre les yeux et les oreilles.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "côtés",
+    "t": 0.466,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 1.466,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.706,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 1.886,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 2.206,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.426,
+    "d": 0.2
+   },
+   {
+    "mot": "mâchoire",
+    "t": 2.586,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.106,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.186,
+    "d": 0.2
+   },
+   {
+    "mot": "tempes.",
+    "t": 3.326,
+    "d": 0.2
+   },
+   {
+    "mot": "Les",
+    "t": 4.346,
+    "d": 0.2
+   },
+   {
+    "mot": "tempes",
+    "t": 4.726,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 5.146,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 5.286,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.566,
+    "d": 0.2
+   },
+   {
+    "mot": "yeux",
+    "t": 5.766,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.026,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.166,
+    "d": 0.2
+   },
+   {
+    "mot": "oreilles.",
+    "t": 6.346,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    164302
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.846,
+  "entendu": "Et sur les côtés, toute la partie entre la mâchoire et les tempes. Les tempes sont entre les yeux et les oreilles."
+ },
+ {
   "id": "t18p0",
   "scene": 18,
   "texte": "Quatrième geste : la main et le bras. On commence par la droite.",
@@ -468,6 +4814,456 @@
   "liaisons_absentes": [],
   "duree": 3.999,
   "entendu": "Quatrième geste. La main et le bras. On commence par la droite."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Verse de l'eau sur ta main droite, et frotte-la avec ta main gauche. Fais-le trois fois, ou deux fois.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Verse",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.265,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.485,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 0.605,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.685,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 0.905,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 1.085,
+    "d": 0.2
+   },
+   {
+    "mot": "droite,",
+    "t": 1.265,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.585,
+    "d": 0.2
+   },
+   {
+    "mot": "frotte",
+    "t": 2.185,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.545,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.725,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 3.005,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 3.245,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche.",
+    "t": 3.425,
+    "d": 0.2
+   },
+   {
+    "mot": "Fais",
+    "t": 4.285,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.565,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 4.685,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 4.945,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.245,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 5.725,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 5.925,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    152276
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.345,
+  "entendu": "Verse de l'eau sur ta main droite et frotte-la avec ta main gauche. Fais-le trois fois ou deux fois."
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Passe aussi les doigts d'une main entre ceux de l'autre, en frottant.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Passe",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.378,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.498,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts",
+    "t": 0.678,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.998,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 1.138,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 1.438,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 1.758,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.038,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.158,
+    "d": 0.2
+   },
+   {
+    "mot": "autre,",
+    "t": 2.258,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.498,
+    "d": 0.2
+   },
+   {
+    "mot": "frottant.",
+    "t": 2.998,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    85035
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.543,
+  "entendu": "passent aussi les doigts d'une main entre ceux de l'autre en frottant."
+ },
+ {
+  "id": "t19p0",
+  "scene": 19,
+  "texte": "Fais la même chose à gauche.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Fais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.23,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 0.35,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.91,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche.",
+    "t": 1.25,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    41510
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.73,
+  "entendu": "fait la même chose à gauche."
+ },
+ {
+  "id": "t19p1",
+  "scene": 19,
+  "texte": "Jusqu'où faut-il aller ? Jusqu'aux coudes, et tu laves aussi les coudes.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Jusqu'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 0.388,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.588,
+    "d": 0.2
+   },
+   {
+    "mot": "aller",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "Jusqu'",
+    "t": 1.268,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 1.518,
+    "d": 0.2
+   },
+   {
+    "mot": "coudes,",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.388,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.448,
+    "d": 0.2
+   },
+   {
+    "mot": "laves",
+    "t": 2.588,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.868,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.188,
+    "d": 0.2
+   },
+   {
+    "mot": "coudes.",
+    "t": 3.368,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92604
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.858,
+  "entendu": "jusqu'où faut-il aller, jusqu'au coude, et tu laves aussi les coudes."
+ },
+ {
+  "id": "t19p2",
+  "scene": 19,
+  "texte": "Il existe un autre avis, sans les coudes. Mais il est plus sûr de les laver.",
+  "silence": 1.2,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.418,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "avis,",
+    "t": 0.858,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.158,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.598,
+    "d": 0.2
+   },
+   {
+    "mot": "coudes.",
+    "t": 1.738,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 2.458,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.698,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.898,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.998,
+    "d": 0.2
+   },
+   {
+    "mot": "sûr",
+    "t": 3.158,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.338,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.458,
+    "d": 0.2
+   },
+   {
+    "mot": "laver.",
+    "t": 3.538,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95000
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.958,
+  "entendu": "Il existe un autre avis sans les coudes, mais il est plus sûr de les laver."
  },
  {
   "id": "t20p0",
@@ -568,6 +5364,1393 @@
   "entendu": "Cinquième geste, la tête. Attention, ici on ne lave pas, on passe seulement ses mains mouillées."
  },
  {
+  "id": "t20p1",
+  "scene": 20,
+  "texte": "Pose tes deux mains sur le devant de la tête, là où commencent les cheveux.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Pose",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.23,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 0.63,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.93,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 1.05,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.31,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.45,
+    "d": 0.2
+   },
+   {
+    "mot": "tête,",
+    "t": 1.55,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 2.13,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 2.43,
+    "d": 0.2
+   },
+   {
+    "mot": "commencent",
+    "t": 2.55,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "cheveux.",
+    "t": 3.01,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84211
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.509,
+  "entendu": "Pose tes deux mains sur le devant de la tête, là où commencent les cheveux."
+ },
+ {
+  "id": "t20p2",
+  "scene": 20,
+  "texte": "Fais-les glisser vers l'arrière, jusqu'à la nuque.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Fais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "glisser",
+    "t": 0.29,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "arrière,",
+    "t": 0.99,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 1.43,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.69,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.93,
+    "d": 0.2
+   },
+   {
+    "mot": "nuque.",
+    "t": 1.99,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58686
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.445,
+  "entendu": "Fait les glisser vers l'arrière jusqu'à la nuque."
+ },
+ {
+  "id": "t20p3",
+  "scene": 20,
+  "texte": "Puis ramène-les là où tu as commencé.",
+  "silence": 2,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ramène",
+    "t": 0.21,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.71,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 0.91,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 1.19,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.53,
+    "d": 0.2
+   },
+   {
+    "mot": "commencé.",
+    "t": 1.63,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    53031
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.21,
+  "entendu": "puis ramène-les là où tu as commencé."
+ },
+ {
+  "id": "t21p0",
+  "scene": 21,
+  "texte": "Sixième geste : les oreilles. Verse de l'eau sur tes deux index et tes deux pouces.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Sixième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.292,
+    "d": 0.2
+   },
+   {
+    "mot": "oreilles.",
+    "t": 1.372,
+    "d": 0.2
+   },
+   {
+    "mot": "Verse",
+    "t": 2.312,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.812,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.112,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 3.252,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 3.352,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 3.612,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.772,
+    "d": 0.2
+   },
+   {
+    "mot": "index",
+    "t": 3.992,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.432,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 4.912,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 5.032,
+    "d": 0.2
+   },
+   {
+    "mot": "pouces.",
+    "t": 5.232,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138052
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.752,
+  "entendu": "Sixième geste, les oreilles. Verse de l'eau sur tes deux index et tes deux pouces."
+ },
+ {
+  "id": "t21p1",
+  "scene": 21,
+  "texte": "Puis passe-les sur tes oreilles : à l'extérieur, et à l'intérieur.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.688,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.948,
+    "d": 0.2
+   },
+   {
+    "mot": "oreilles",
+    "t": 1.068,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.808,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.048,
+    "d": 0.2
+   },
+   {
+    "mot": "extérieur,",
+    "t": 2.108,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.668,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.148,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.248,
+    "d": 0.2
+   },
+   {
+    "mot": "intérieur.",
+    "t": 3.328,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    97509
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.063,
+  "entendu": "puis passe-les sur tes oreilles, à l'extérieur et à l'intérieur."
+ },
+ {
+  "id": "t22p0",
+  "scene": 22,
+  "texte": "Septième et dernier geste : les pieds. On commence par le pied droit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Septième",
+    "t": 0.103,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.463,
+    "d": 0.2
+   },
+   {
+    "mot": "dernier",
+    "t": 0.563,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.763,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.923,
+    "d": 0.2
+   },
+   {
+    "mot": "pieds.",
+    "t": 2.023,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.803,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 3.043,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 3.403,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "pied",
+    "t": 3.683,
+    "d": 0.2
+   },
+   {
+    "mot": "droit.",
+    "t": 3.843,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101841
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.243,
+  "entendu": "7e et dernier geste, les pieds. On commence par le pied droit."
+ },
+ {
+  "id": "t22p1",
+  "scene": 22,
+  "texte": "Avec la main droite, verse de l'eau sur ton pied. Avec la main gauche, frotte-le petit à petit, mais en entier. Et cela, trois fois.",
+  "silence": 1.8,
+  "mots": [
+   {
+    "mot": "Avec",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 0.452,
+    "d": 0.2
+   },
+   {
+    "mot": "droite,",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "verse",
+    "t": 1.372,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.792,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.012,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.232,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 2.432,
+    "d": 0.2
+   },
+   {
+    "mot": "pied.",
+    "t": 2.592,
+    "d": 0.2
+   },
+   {
+    "mot": "Avec",
+    "t": 3.652,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.872,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 4.092,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche,",
+    "t": 4.232,
+    "d": 0.2
+   },
+   {
+    "mot": "frotte",
+    "t": 5.152,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.372,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 5.532,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.792,
+    "d": 0.2
+   },
+   {
+    "mot": "petit,",
+    "t": 6.012,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 6.652,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 6.832,
+    "d": 0.2
+   },
+   {
+    "mot": "entier.",
+    "t": 6.972,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 7.972,
+    "d": 0.2
+   },
+   {
+    "mot": "cela,",
+    "t": 8.052,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 8.292,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 8.972,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    224445
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.352,
+  "entendu": "Avec la main droite, verse de l'eau sur ton pied. Avec la main gauche, frotte-le petit à petit, mais en entier, et cela trois fois."
+ },
+ {
+  "id": "t23p0",
+  "scene": 23,
+  "texte": "Fais la même chose avec le pied gauche.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Fais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 0.29,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.07,
+    "d": 0.2
+   },
+   {
+    "mot": "pied",
+    "t": 1.27,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche.",
+    "t": 1.43,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47270
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.97,
+  "entendu": "Fais la même chose avec le pied gauche."
+ },
+ {
+  "id": "t23p1",
+  "scene": 23,
+  "texte": "Et n'oublie pas les talons ! Frotte aussi le tendon d'Achille, juste au-dessus du talon.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "oublie",
+    "t": 0.242,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.622,
+    "d": 0.2
+   },
+   {
+    "mot": "talons",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "Frotte",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.142,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.442,
+    "d": 0.2
+   },
+   {
+    "mot": "tendon",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.002,
+    "d": 0.2
+   },
+   {
+    "mot": "Achille,",
+    "t": 3.252,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 3.522,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 4.102,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.642,
+    "d": 0.2
+   },
+   {
+    "mot": "talon.",
+    "t": 4.822,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128210
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.342,
+  "entendu": "et n'oublie pas les talons, frotte aussi le tendon d'achile juste au-dessus du talon."
+ },
+ {
+  "id": "t24p0",
+  "scene": 24,
+  "texte": "Bravo, tu connais maintenant les sept gestes ! Mais est-ce qu'ils sont tous obligatoires ?",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bravo,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.047,
+    "d": 0.2
+   },
+   {
+    "mot": "connais",
+    "t": 1.227,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant",
+    "t": 1.527,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.927,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 2.067,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes",
+    "t": 2.307,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 3.407,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.567,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.827,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 3.907,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 3.947,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 4.007,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 4.207,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoires",
+    "t": 4.387,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    127831
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.326,
+  "entendu": "Bravo, tu connais maintenant les sept gestes, mais est-ce qu'ils sont tous obligatoires ?"
+ },
+ {
+  "id": "t24p1",
+  "scene": 24,
+  "texte": "Non. Se laver les mains au début, se rincer la bouche, laver le nez et passer les mains sur les oreilles, c'est une سُنَّة.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Se",
+    "t": 1.053,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 1.413,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.713,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 1.833,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.013,
+    "d": 0.2
+   },
+   {
+    "mot": "début,",
+    "t": 2.173,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.853,
+    "d": 0.2
+   },
+   {
+    "mot": "rincer",
+    "t": 3.013,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.313,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche,",
+    "t": 3.473,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 4.293,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.473,
+    "d": 0.2
+   },
+   {
+    "mot": "nez",
+    "t": 4.613,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.793,
+    "d": 0.2
+   },
+   {
+    "mot": "passer",
+    "t": 4.893,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.113,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 5.313,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 5.433,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.593,
+    "d": 0.2
+   },
+   {
+    "mot": "oreilles,",
+    "t": 5.733,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 6.533,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.813,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 6.933,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 7.443,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    177422
+   ],
+   [
+    true,
+    178622,
+    194507
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.104,
+  "entendu": "Non, se laver les mains au début, se rincer la bouche, laver le nez et passer les mains sur les oreilles, c'est une sonne."
+ },
+ {
+  "id": "t24p2",
+  "scene": 24,
+  "texte": "Le reste est obligatoire : le visage, les bras, la tête et les pieds.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.151,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.391,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire",
+    "t": 0.551,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.831,
+    "d": 0.2
+   },
+   {
+    "mot": "visage,",
+    "t": 1.931,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.051,
+    "d": 0.2
+   },
+   {
+    "mot": "bras,",
+    "t": 3.151,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.131,
+    "d": 0.2
+   },
+   {
+    "mot": "tête",
+    "t": 4.231,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.511,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.071,
+    "d": 0.2
+   },
+   {
+    "mot": "pieds.",
+    "t": 5.191,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135155
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.631,
+  "entendu": "Le reste est obligatoire, le visage, les bras, la tête et les pieds."
+ },
+ {
+  "id": "t24p3",
+  "scene": 24,
+  "texte": "Et si tu te laves moins de trois fois ? C'est valable, si tu le fais parfaitement.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "laves",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 0.742,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 1.182,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.222,
+    "d": 0.2
+   },
+   {
+    "mot": "valable,",
+    "t": 2.282,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.662,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.862,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "parfaitement.",
+    "t": 3.202,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94399
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.933,
+  "entendu": "Et si tu te laves moins de trois fois, c'est valable si tu le fais parfaitement."
+ },
+ {
+  "id": "t25p0",
+  "scene": 25,
+  "texte": "Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.058,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.538,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "fini",
+    "t": 1.758,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.958,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.118,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 2.218,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.038,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 3.158,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 3.278,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.478,
+    "d": 0.2
+   },
+   {
+    "mot": "belle",
+    "t": 3.658,
+    "d": 0.2
+   },
+   {
+    "mot": "parole",
+    "t": 3.818,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.098,
+    "d": 0.2
+   },
+   {
+    "mot": "dire.",
+    "t": 4.298,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 5.018,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.078,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.138,
+    "d": 0.2
+   },
+   {
+    "mot": "شَهَادَة",
+    "t": 5.49,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 6.582,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 6.682,
+    "d": 0.2
+   },
+   {
+    "mot": "forme",
+    "t": 6.862,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 7.082,
+    "d": 0.2
+   },
+   {
+    "mot": "longue.",
+    "t": 7.302,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute,",
+    "t": 8.182,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 9.042,
+    "d": 0.2
+   },
+   {
+    "mot": "répète.",
+    "t": 9.082,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130565
+   ],
+   [
+    true,
+    131765,
+    149335
+   ],
+   [
+    false,
+    156535,
+    233432
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.726,
+  "entendu": "cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est là, dans une forme plus longue. Écoute, puis répète."
+ },
+ {
   "id": "t25p1",
   "scene": 25,
   "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
@@ -659,6 +6842,415 @@
   "liaisons_absentes": [],
   "duree": 5.5,
   "entendu": "أشهد أن لا إله إلا الله وحده لا شريك له وأشهد أن محمدا عبده ورسوله"
+ },
+ {
+  "id": "t25p2",
+  "scene": 25,
+  "texte": "Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.962,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.262,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 2.682,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.802,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 3.962,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.182,
+    "d": 0.2
+   },
+   {
+    "mot": "مُحَمَّد",
+    "t": 4.711,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.581,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.7,
+    "d": 0.2
+   },
+   {
+    "mot": "serviteur",
+    "t": 5.84,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.46,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.64,
+    "d": 0.2
+   },
+   {
+    "mot": "Envoyé.",
+    "t": 6.8,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111873
+   ],
+   [
+    true,
+    113073,
+    132756
+   ],
+   [
+    false,
+    133956,
+    179394
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.475,
+  "entendu": "Tu dis que Dieu est seul, personne n'est Dieu avec Lui. Et tu dis que... Mohamed. ...et son serviteur et son envoyé."
+ },
+ {
+  "id": "t25p3",
+  "scene": 25,
+  "texte": "Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Écoute",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.727,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 0.847,
+    "d": 0.2
+   },
+   {
+    "mot": "promet",
+    "t": 1.287,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.587,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 1.807,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.047,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.327,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 2.487,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.707,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions",
+    "t": 2.907,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.467,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 4.047,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 4.297,
+    "d": 0.2
+   },
+   {
+    "mot": "mots.",
+    "t": 4.407,
+    "d": 0.2
+   },
+   {
+    "mot": "Les",
+    "t": 5.507,
+    "d": 0.2
+   },
+   {
+    "mot": "huit",
+    "t": 5.607,
+    "d": 0.2
+   },
+   {
+    "mot": "portes",
+    "t": 5.827,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 6.227,
+    "d": 0.2
+   },
+   {
+    "mot": "Paradis",
+    "t": 6.347,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 6.947,
+    "d": 0.2
+   },
+   {
+    "mot": "ouvrent",
+    "t": 7.167,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 7.367,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 7.567,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.807,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 8.367,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 8.547,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 8.827,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 9.067,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 9.387,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 9.627,
+    "d": 0.2
+   },
+   {
+    "mot": "plaît.",
+    "t": 9.767,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    243047
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 10.127,
+  "entendu": "écoute ce que le prophète promet à celui qui fait bien ses ablutions, et dit ses mots. Les huit portes du paradis s'ouvrent pour lui, et il entre par celle qui lui plaît."
+ },
+ {
+  "id": "t26p0",
+  "scene": 26,
+  "texte": "Tu peux ajouter une demande à Dieu. Certains savants la recommandent. Écoute.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "ajouter",
+    "t": 0.283,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.663,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.843,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.123,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 1.263,
+    "d": 0.2
+   },
+   {
+    "mot": "Certains",
+    "t": 2.323,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 2.573,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.083,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandent.",
+    "t": 3.333,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute.",
+    "t": 3.583,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    122292
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.096,
+  "entendu": "Tu peux ajouter une demande à Dieu. Certains savent la recommande. Écoute."
  },
  {
   "id": "t26p1",
@@ -933,6 +7525,89 @@
   "liaisons_absentes": [],
   "duree": 8.84,
   "entendu": "Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais à Taupk le mot de la Leçon 4."
+ },
+ {
+  "id": "t27p0",
+  "scene": 27,
+  "texte": "À toi de jouer ! Fais tous les gestes avec moi, dans l'ordre.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.313,
+    "d": 0.2
+   },
+   {
+    "mot": "jouer",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Fais",
+    "t": 1.173,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 1.433,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes",
+    "t": 1.813,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.213,
+    "d": 0.2
+   },
+   {
+    "mot": "moi,",
+    "t": 2.353,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.693,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.113,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre.",
+    "t": 3.253,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88142
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.673,
+  "entendu": "A toi de jouer, fais tous les gestes avec moi dans l'ordre."
  },
  {
   "id": "t27p1",
