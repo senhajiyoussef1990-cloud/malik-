@@ -961,52 +961,57 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Et le Coran, qu'est-ce que c'est ?",
+  "texte": "Parlons maintenant du Coran. Qu'est-ce que c'est ?",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Et",
+    "mot": "Parlons",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.148,
+    "mot": "maintenant",
+    "t": 0.316,
     "d": 0.2
    },
    {
-    "mot": "Coran,",
-    "t": 0.398,
+    "mot": "du",
+    "t": 0.556,
     "d": 0.2
    },
    {
-    "mot": "qu'",
-    "t": 0.868,
+    "mot": "Coran.",
+    "t": 0.806,
+    "d": 0.2
+   },
+   {
+    "mot": "Qu'",
+    "t": 1.596,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.088,
+    "t": 1.736,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 1.148,
+    "t": 1.796,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 1.268,
+    "t": 1.896,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 1.368,
+    "t": 1.976,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.528,
+    "t": 2.156,
     "d": 0.2
    }
   ],
@@ -1014,12 +1019,12 @@
    [
     false,
     0,
-    41483
+    56066
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.728,
-  "entendu": "Et le courant, qu'est-ce que c'est ?"
+  "duree": 2.336,
+  "entendu": "Parlons maintenant du corps. Qu'est-ce que c'est ?"
  },
  {
   "id": "t04p1",

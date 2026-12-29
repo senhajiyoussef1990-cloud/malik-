@@ -1337,7 +1337,7 @@
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Il fait encore nuit. Puis une première lumière apparaît dans le ciel, à l'Est. C'est l'aurore. Le temps de la prière commence.",
+  "texte": "Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. On l'appelle l'aurore. Le temps de la prière commence.",
   "silence": 1,
   "mots": [
    {
@@ -1347,122 +1347,127 @@
    },
    {
     "mot": "fait",
-    "t": 0.149,
+    "t": 0.157,
     "d": 0.2
    },
    {
     "mot": "encore",
-    "t": 0.409,
+    "t": 0.417,
     "d": 0.2
    },
    {
     "mot": "nuit.",
-    "t": 0.669,
+    "t": 0.677,
     "d": 0.2
    },
    {
     "mot": "Puis",
-    "t": 1.689,
+    "t": 1.717,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 2.029,
+    "t": 2.037,
     "d": 0.2
    },
    {
     "mot": "première",
-    "t": 2.269,
+    "t": 2.297,
     "d": 0.2
    },
    {
     "mot": "lumière",
-    "t": 2.609,
+    "t": 2.597,
     "d": 0.2
    },
    {
     "mot": "apparaît",
-    "t": 2.989,
+    "t": 2.857,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 3.609,
+    "t": 3.437,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.689,
+    "t": 3.517,
     "d": 0.2
    },
    {
     "mot": "ciel,",
-    "t": 3.829,
+    "t": 3.657,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 4.709,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.809,
-    "d": 0.2
-   },
-   {
-    "mot": "Est.",
-    "t": 4.909,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 5.649,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 5.849,
+    "mot": "vers",
+    "t": 4.217,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 5.949,
+    "t": 4.357,
+    "d": 0.2
+   },
+   {
+    "mot": "est.",
+    "t": 4.537,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 5.277,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.397,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 5.517,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.737,
     "d": 0.2
    },
    {
     "mot": "aurore.",
-    "t": 6.199,
+    "t": 5.987,
     "d": 0.2
    },
    {
     "mot": "Le",
-    "t": 6.849,
+    "t": 6.797,
     "d": 0.2
    },
    {
     "mot": "temps",
-    "t": 7.009,
+    "t": 6.857,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 7.249,
+    "t": 7.037,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 7.369,
+    "t": 7.137,
     "d": 0.2
    },
    {
     "mot": "prière",
-    "t": 7.489,
+    "t": 7.257,
     "d": 0.2
    },
    {
     "mot": "commence.",
-    "t": 7.829,
+    "t": 7.617,
     "d": 0.2
    }
   ],
@@ -1470,12 +1475,12 @@
    [
     false,
     0,
-    202765
+    200923
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.449,
-  "entendu": "Il fait encore nuit. Puis une première lumière apparaît dans le ciel, à l'est. C'est l'horreur. Le temps de la prière commence."
+  "duree": 8.372,
+  "entendu": "Il fait encore nuit. Puis une première lumière apparaît dans le ciel vers l'est. On l'appelle l'horreur. Le temps de la prière commence."
  },
  {
   "id": "t06p2",

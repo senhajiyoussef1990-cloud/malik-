@@ -5664,7 +5664,7 @@
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "Quand tu rencontres quelqu'un, salue-le le premier. C'est une سُنَّة recommandée.",
+  "texte": "Quand tu rencontres quelqu'un, sois le premier à saluer. C'est une سُنَّة recommandée.",
   "silence": 0.7,
   "mots": [
    {
@@ -5674,7 +5674,7 @@
    },
    {
     "mot": "tu",
-    "t": 0.141,
+    "t": 0.161,
     "d": 0.2
    },
    {
@@ -5684,57 +5684,62 @@
    },
    {
     "mot": "quelqu'",
-    "t": 0.741,
+    "t": 0.761,
     "d": 0.2
    },
    {
     "mot": "un,",
-    "t": 0.901,
+    "t": 1.001,
     "d": 0.2
    },
    {
-    "mot": "salue",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.981,
+    "mot": "sois",
+    "t": 1.251,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.081,
+    "t": 2.041,
     "d": 0.2
    },
    {
-    "mot": "premier.",
+    "mot": "premier",
     "t": 2.201,
     "d": 0.2
    },
    {
+    "mot": "à",
+    "t": 2.521,
+    "d": 0.2
+   },
+   {
+    "mot": "saluer.",
+    "t": 2.701,
+    "d": 0.2
+   },
+   {
     "mot": "C'",
-    "t": 3.281,
+    "t": 3.801,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 3.481,
+    "t": 4.001,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 3.601,
+    "t": 4.121,
     "d": 0.2
    },
    {
     "mot": "سُنَّة",
-    "t": 4.069,
+    "t": 4.574,
     "d": 0.2
    },
    {
     "mot": "recommandée.",
-    "t": 4.781,
+    "t": 5.286,
     "d": 0.2
    }
   ],
@@ -5742,22 +5747,22 @@
    [
     false,
     0,
-    96467
+    108588
    ],
    [
     true,
-    97667,
-    113552
+    109788,
+    125673
    ],
    [
     false,
-    114752,
-    133954
+    126873,
+    144680
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.581,
-  "entendu": "Quand tu rencontres quelqu'un, salue-le le premier, c'est une sonne recommandée."
+  "duree": 6.028,
+  "entendu": "quand tu rencontres quelqu'un, soit le premier à saluer. C'est une sonne recommandée."
  },
  {
   "id": "t17p2",
