@@ -29,6 +29,7 @@
   "فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ": "fa-inna tamâma koulli ‘amalin bi-housni n-niyyati fîh",
   "فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا": "fa-yaghsilou yadayhi qabla an youdkhilahoumâ fi l-inâ’i thalâthan",
   "فَيُمَضْمِضُ فَاهُ ثَلَاثًا": "fa-youmadmidou fâhou thalâthan",
+  "مُحَمَّد": "Mouhammad",
   "نِيَّة": "niyya",
   "وَالمُصَلِّي يُنَاجِي رَبَّهُ": "wa l-mousallî younâjî rabbah",
   "وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ": "wa qillatou l-mâ’i ma‘a ihkâmi l-ghasli sounna",
@@ -118,7 +119,7 @@
    "e": [
     {
      "t": "cit",
-     "q": 2,
+     "q": 3,
      "a": "الوُضُوءُ يَجِبُ لِمَا يَخْرُجُ مِنْ أَحَدِ المَخْرَجَيْنِ<br>مِنْ بَوْلٍ أَوْ غَائِطٍ أَوْ رِيحٍ",
      "f": "« L'ablution est obligatoire à la suite de la sortie, par l'une des deux issues, d'urine, de fèces ou de vent »"
     }
@@ -131,7 +132,7 @@
    "e": [
     {
      "t": "pt",
-     "q": 0,
+     "q": 1,
      "x": "« un liquide blanc et subtil », à cause du désir : laver, puis refaire l'ablution"
     },
     {
@@ -141,7 +142,7 @@
     },
     {
      "t": "pt",
-     "q": 4,
+     "q": 3,
      "x": "« Quant au sang menstruiforme, il entraîne l'obligation de l'ablution. »"
     }
    ],
@@ -183,12 +184,12 @@
     },
     {
      "t": "pt",
-     "q": 3,
+     "q": 2,
      "x": "L'homme qui touche son sexe"
     },
     {
      "t": "pt",
-     "q": 4,
+     "q": 3,
      "x": "La femme : « il y a divergence sur le point de savoir si cela entraîne l'obligation de l'ablution »"
     }
    ],
@@ -200,7 +201,7 @@
    "e": [
     {
      "t": "cit",
-     "q": 1,
+     "q": 2,
      "a": "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ",
      "f": "« Celui qui sera sûr d'avoir fait l'ablution rituelle, mais se demandera s'il n'a point contracté une souillure, recommencera l'ablution. »"
     }
@@ -226,7 +227,7 @@
    "e": [
     {
      "t": "cit",
-     "q": 0,
+     "q": 1,
      "a": "وَقِلَّةُ المَاءِ مَعَ إِحْكَامِ الغَسْلِ سُنَّةٌ",
      "f": "C'est une sunna « d'user de peu d'eau tout en accomplissant rigoureusement les pratiques de la purification par lavage »."
     }
@@ -239,13 +240,13 @@
    "e": [
     {
      "t": "cit",
-     "q": 1,
+     "q": 2,
      "a": "فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ",
      "f": "« la perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met »"
     },
     {
      "t": "pt",
-     "q": 4,
+     "q": 3,
      "x": "« … d'après certains savants, prononcer le nom de Dieu. Mais d'autres ont estimé que ce n'était pas chose approuvable. »"
     }
    ],
@@ -263,7 +264,7 @@
    "e": [
     {
      "t": "geste",
-     "q": 1,
+     "q": 0,
      "a": "فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا",
      "f": "« Le fidèle se lavera trois fois les mains avant de les plonger dans le récipient. »"
     }
@@ -282,7 +283,7 @@
    "e": [
     {
      "t": "geste",
-     "q": 1,
+     "q": 0,
      "a": "فَيُمَضْمِضُ فَاهُ ثَلَاثًا",
      "f": "« … se rincera la bouche par trois fois en une seule prise ou en trois, à son gré. »"
     }
@@ -301,13 +302,13 @@
    "e": [
     {
      "t": "geste",
-     "q": 1,
+     "q": 0,
      "a": "ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا",
      "f": "« Puis, il aspirera par trois fois l'eau par le nez et la rejettera en soufflant par les narines. »"
     },
     {
      "t": "pt",
-     "q": 3,
+     "q": 1,
      "x": "« il placera la main sur le nez comme quand il se mouche »"
     }
    ],
@@ -325,18 +326,18 @@
    "e": [
     {
      "t": "geste",
-     "q": 1,
+     "q": 0,
      "a": "يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا",
      "f": "« Il lavera ainsi son visage par trois fois en y portant l'eau. »"
     },
     {
      "t": "pt",
-     "q": 3,
+     "q": 1,
      "x": "« … à partir de l'endroit où les cheveux poussent jusqu'à l'extrémité du menton »"
     },
     {
      "t": "pt",
-     "q": 5,
+     "q": 2,
      "x": "« … toute la partie comprise entre les deux os de la mâchoire et les tempes »"
     }
    ],
@@ -360,7 +361,7 @@
     },
     {
      "t": "pt",
-     "q": 3,
+     "q": 2,
      "x": "« il la frottera avec sa main gauche, entre-croisera les doigts de ses deux mains en les frottant »"
     }
    ],
@@ -384,12 +385,12 @@
     },
     {
      "t": "pt",
-     "q": 2,
+     "q": 1,
      "x": "« Dans le lavage des deux mains, il ira jusqu'aux coudes inclus. »"
     },
     {
      "t": "pt",
-     "q": 4,
+     "q": 2,
      "x": "Un autre avis : sans les coudes. « Mais il est plus sûr de les y inclure »"
     }
    ],
@@ -405,11 +406,11 @@
     ],
     [
      "teteA",
-     4
+     2
     ],
     [
      "teteR",
-     6
+     3
     ]
    ],
    "e": [
@@ -421,12 +422,12 @@
     },
     {
      "t": "pt",
-     "q": 4,
+     "q": 2,
      "x": "« … jusqu'à l'extrémité des cheveux sur la nuque »"
     },
     {
      "t": "pt",
-     "q": 6,
+     "q": 3,
      "x": "« et il les ramène à l'endroit où il a commencé »"
     }
    ],
@@ -444,7 +445,7 @@
    "e": [
     {
      "t": "geste",
-     "q": 2,
+     "q": 1,
      "a": "ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا",
      "f": "« puis, il se passera les mains sur les parties externes et internes [du pavillon] de l'oreille »"
     }
@@ -504,12 +505,12 @@
     },
     {
      "t": "pt",
-     "q": 3,
+     "q": 2,
      "x": "« Les autres obligations concernant l'ablution sont d'institution divine. »"
     },
     {
      "t": "pt",
-     "q": 6,
+     "q": 3,
      "x": "« Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement »"
     }
    ],
