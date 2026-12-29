@@ -1,16 +1,31 @@
 #!/usr/bin/env python3
-"""Essai : garder la prononciation de la voix arabe (cours/arabe/) et lui donner le timbre de la voix française (« fabieng », Kyutai, CC0).
-Conversion de voix par Chatterbox (licence MIT). Sons rangés dans cours/essai/ ; rien n'est remplacé dans les leçons."""
-import subprocess
+"""Mots arabes isolés (dits au milieu du français) avec le timbre de la voix française (« fabieng », Kyutai, CC0) : choix du propriétaire.
+La prononciation reste celle de cours/arabe/ ; seul le timbre change (conversion Chatterbox, licence MIT). Sons dans cours/arabe_timbre/.
+Les phrases arabes entières, et tout ce qui contient le nom de Dieu, gardent la voix d'avant. Le Coran et les lecteurs humains ne sont jamais touchés.
+Usage : python timbre_arabe.py --reste (dit s'il manque des sons)   puis   python timbre_arabe.py"""
+import difflib, re, subprocess, sys
 from pathlib import Path
-import torchaudio
-from huggingface_hub import hf_hub_download
-from chatterbox.vc import ChatterboxVC
-from arabe import fichier
-MOTS = ["التَّوْبَة", "الوُضُوء", "المَغْرِب", "السَّلَامُ عَلَيْكُم", "وَعَلَيْكُمُ السَّلَام", "مَالِكُ بْنُ أَنَس"]
-D = Path(__file__).resolve().parents[1] / "cours/essai"; D.mkdir(exist_ok=True)
-ref = hf_hub_download("kyutai/tts-voices", "unmute-prod-website/fabieng-enhanced-v2.wav"); V = ChatterboxVC.from_pretrained("cpu")
-for i, m in enumerate(MOTS):
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(fichier(m)), "-ac", "1", "a.wav"], check=True)
-    torchaudio.save("b.wav", V.generate("a.wav", target_voice_path=ref), V.sr)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "b.wav", str(D / f"{i}.flac")], check=True); print(i, m)
+import arabe
+D = arabe.DOSSIER.parent / "arabe_timbre"
+def isole(t):
+    n = re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", t))
+    return not re.search("الله|لله|السلام|الصلاة|استغفرك", n)
+def fichier(t):
+    """le son à utiliser au montage"""
+    p = D / (arabe.fichier(t).stem + ".flac"); return p if isole(t) and p.exists() else arabe.fichier(t)
+def manquants(): return [t for t in arabe.textes() if isole(t) and not (D / (arabe.fichier(t).stem + ".flac")).exists()]
+def tout():
+    import torch, torchaudio; from huggingface_hub import hf_hub_download; from chatterbox.vc import ChatterboxVC; from liaisons import Oreille, vers16
+    D.mkdir(exist_ok=True); utiles = {arabe.fichier(t).stem for t in arabe.textes() if isole(t)}
+    for f in D.glob("*.flac"): f.unlink() if f.stem not in utiles else None
+    ref = hf_hub_download("kyutai/tts-voices", "unmute-prod-website/fabieng-enhanced-v2.wav"); V = ChatterboxVC.from_pretrained("cpu"); O = Oreille()
+    for t in manquants():
+        src = arabe.fichier(t); but = O.transcrire(vers16(src)); mieux = (-1, "")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-ac", "1", "a.wav"], check=True)
+        for graine in range(6):                          # plusieurs essais : on garde celui dont les sons sont les plus proches de l'original
+            torch.manual_seed(graine); torchaudio.save("b.wav", V.generate("a.wav", target_voice_path=ref), V.sr); e = O.transcrire(vers16("b.wav"))
+            k = difflib.SequenceMatcher(None, but, e, autojunk=False).ratio()
+            if k > mieux[0]: mieux = (k, e); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "b.wav", str(D / (src.stem + ".flac"))], check=True)
+            if k == 1: break
+        print(f"TIMBRE {mieux[0]:.2f} | {t} | avant {but} | après {mieux[1]}", flush=True)
+if __name__ == "__main__": print(len(manquants())) if "--reste" in sys.argv else tout()

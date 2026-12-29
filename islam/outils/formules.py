@@ -5,7 +5,7 @@ Chaque extrait est une phrase entière, prise entre deux respirations ; on garde
 import json, re, shutil, subprocess
 from pathlib import Path
 import numpy as np
-import arabe
+import arabe, timbre_arabe
 from fondre import lire, ecrire, HZ, AR
 H, C = "HisnulMuslimAudio_201510/n{}", "Shahadah/Shahadah.ogg"     # recueil Hisn al-Mouslim (lecteur non nommé) ; shahada seule (lecteur non nommé)
 S1, S2 = "اشهد ان لا اله الا الله", "واشهد ان محمدا رسول الله"
@@ -49,7 +49,7 @@ def humaines(voix, dossier, tmp):
             if y: y.append(np.zeros(int(.3 * HZ), np.float32)); t += len(y[-1])
             c = nu(m) if a else None; rang += not (a and i and A[i - 1])                # fondre.py réunit deux morceaux arabes voisins
             if c in F: z = extrait(c, dossier, F); humain.append(rang); fait += 1
-            elif a and c != "الله": z = lente(arabe.fichier(m), m.strip(" ،").endswith("ة") and len(m.split()) < 3); lents += 1             # le nom de Dieu seul garde la voix choisie
+            elif a and c != "الله": z = lente(timbre_arabe.fichier(m), m.strip(" ،").endswith("ة") and len(m.split()) < 3); lents += 1             # le nom de Dieu seul garde la voix choisie
             else: z = x[d:f]
             k = len(z) / HZ * (.75 if c in F else .9)
             mots += [dict(w, t=round(t / HZ + (k * j / len(l) if a else w["t"] - d / HZ), 3)) for j, w in enumerate(l)]

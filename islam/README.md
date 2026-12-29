@@ -43,7 +43,7 @@ Chaque leçon suit un vrai manuel, dans son ordre : la رِسَالَة d'Ibn Ab
 3. Pousser sur la branche : GitHub fabrique la voix provisoire dans `cours/leconNN/voix`.
 4. `python3 outils/monter_cours.py leconNN cours/leconNN/voix sortie/Lecon.mp4`.
 
-**Voix (sans ElevenLabs) :** français par Qwen3-TTS (libre, Apache 2.0) sur le timbre « fabieng » de Kyutai (CC0), la « voix 9 » choisie par le propriétaire de la chaîne ; arabe par `ar-SA-HamedNeural` ; اللَّه et les formules qui le contiennent par `ar-YE-SalehNeural`, dont le « â » est grave (`cours/sons/`). `outils/voix_naturelle.py`, lancé par GitHub quand `segments.json` change, ne refait que les phrases modifiées et réécoute chaque phrase.
+**Voix (sans ElevenLabs) :** français par Qwen3-TTS (libre, Apache 2.0) sur le timbre « fabieng » de Kyutai (CC0), la « voix 9 » choisie par le propriétaire de la chaîne ; arabe par `ar-SA-HamedNeural` ; les **mots arabes isolés** reçoivent le timbre de la voix française (`outils/timbre_arabe.py`, choix du propriétaire), les phrases arabes entières gardent la voix d'avant ; اللَّه et les formules qui le contiennent par `ar-YE-SalehNeural`, dont le « â » est grave (`cours/sons/`). `outils/voix_naturelle.py`, lancé par GitHub quand `segments.json` change, ne refait que les phrases modifiées et réécoute chaque phrase.
 
 ## Les mots arabes
 
