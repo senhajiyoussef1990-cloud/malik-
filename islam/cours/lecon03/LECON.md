@@ -28,7 +28,7 @@ Deuxième partie : la parole de Dieu. Dieu a-t-il déjà parlé à un homme ? Ou
 
 **Le Coran**
 
-Parlons maintenant du Coran. Qu'est-ce que c'est ? C'est la parole de Dieu. Le ciel, la terre, les hommes ont été créés. Mais la parole de Dieu n'est pas créée. C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.
+Et le Coran ? Voici ce qu'il faut croire. C'est la parole de Dieu. Le ciel, la terre, les hommes ont été créés. Mais la parole de Dieu n'est pas créée. C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.
 
 *Source : رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi*
 

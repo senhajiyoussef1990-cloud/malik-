@@ -17,7 +17,7 @@ Dans cette première leçon, nous découvrons notre livre : الرِّسَالَ
 
 **L'auteur**
 
-Première partie. Avant de commencer, je te présente celui que nous allons suivre. Il s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ. Il est né il y a plus de mille ans, et il a passé la plus grande partie de sa vie à القَيْرَوَان, une ville de Tunisie. C'était un grand savant de l'école malikite. On l'appelait même le petit مَالِك ! Des élèves venaient de très loin pour l'écouter. Et qui était مَالِكُ بْنُ أَنَس ? Un grand savant de المَدِينَة. C'est de son nom que vient le mot malikite. Notre auteur est mort vers soixante-dix ans. Il a été enterré dans sa propre maison.
+Première partie. Avant de commencer, je te présente celui que nous allons suivre. Il s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ. Il est né il y a plus de mille ans, et il a passé la plus grande partie de sa vie à القَيْرَوَان, une ville de Tunisie. C'était un grand savant de l'école malikite. On l'appelait même le petit مَالِك ! Des élèves venaient de très loin pour l'écouter. Et qui était مَالِكُ بْنُ أَنَس ? Un grand savant de المَدِينَة. C'est de son nom que vient le mot malikite. À sa mort, il a été enterré dans sa propre maison.
 
 *Source : Avant-propos de L. Bercher, p. 6-7, et note p. 11*
 
@@ -35,7 +35,7 @@ Avant de continuer, voici deux mots importants. Tu les entendras dans toutes nos
 
 **1. L'obligation**
 
-الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète. Quand on le fait, on est approuvé. Quand on ne le fait pas, on est désapprouvé. Par exemple, les cinq prières de chaque jour.
+الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète. Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé. Par exemple, les cinq prières de chaque jour.
 
 *Source : Note du livre, p. 10. Trad. L. Bercher, revue par M. Zawi*
 
@@ -116,7 +116,7 @@ Quatrième partie : la pratique. Nous apprenons le salut. Quand tu rencontres qu
 
 **Saluer**
 
-Comment dit-on ? السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous. À toi. Répète : السَّلَامُ عَلَيْكُم. [silence 4 s] Encore une fois : السَّلَامُ عَلَيْكُم. [silence 4 s]
+Voici comment saluer : السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous. À toi. Répète : السَّلَامُ عَلَيْكُم. [silence 4 s] Encore une fois : السَّلَامُ عَلَيْكُم. [silence 4 s]
 
 *Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
 

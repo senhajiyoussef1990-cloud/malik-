@@ -27,7 +27,7 @@ dict(p=2, h="Dieu parle", e=[
 dict(p=2, h="Le Coran", e=[
  dict(t="cit", q=1, a="وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ", f="« Le Coran est la parole de Dieu, non point créée. »")],
  s=C1 % 15, d=[
- ("Parlons maintenant du Coran. Qu'est-ce que c'est ?", 0.6),
+ ("Et le Coran ? Voici ce qu'il faut croire.", 0.6),
  ("C'est la parole de Dieu.", 0.6),
  ("Le ciel, la terre, les hommes ont été créés. Mais la parole de Dieu n'est pas créée.", 0.7),
  ("C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.", 0.9)]),

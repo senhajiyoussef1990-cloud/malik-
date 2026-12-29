@@ -60,7 +60,7 @@ dict(p=3, h="3. À voix basse, puis à voix haute", e=[
  dict(t="cit", q=1, a="ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ", f="« Puis on répète [ce double témoignage] en haussant la voix »"),
  dict(t="pt", q=2, x="Dans l'appel, on entend donc chaque témoignage deux fois")],
  s=C9, d=[
- ("Comment le muezzin dit-il ces deux témoignages ?", 0.5),
+ ("Comment fait le muezzin pour ces deux témoignages ?", 0.5),
  ("La première fois, à voix basse. Puis il les reprend, à voix haute.", 0.7),
  ("C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.", 0.9)]),
 dict(p=3, h="4. L'invitation", e=[

@@ -55,7 +55,7 @@ Ensuite viennent deux phrases que tu connais déjà. Tu les as apprises dans la 
 
 **3. À voix basse, puis à voix haute**
 
-Comment le muezzin dit-il ces deux témoignages ? La première fois, à voix basse. Puis il les reprend, à voix haute. C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.
+Comment fait le muezzin pour ces deux témoignages ? La première fois, à voix basse. Puis il les reprend, à voix haute. C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 

@@ -28,7 +28,7 @@ dict(p=1, h="L'auteur", e=[
  ("Il est né il y a plus de mille ans, et il a passé la plus grande partie de sa vie à القَيْرَوَان, une ville de Tunisie.", 0.6),
  ("C'était un grand savant de l'école malikite. On l'appelait même le petit مَالِك ! Des élèves venaient de très loin pour l'écouter.", 0.6),
  ("Et qui était مَالِكُ بْنُ أَنَس ? Un grand savant de المَدِينَة. C'est de son nom que vient le mot malikite.", 0.6),
- ("Notre auteur est mort vers soixante-dix ans. Il a été enterré dans sa propre maison.", 0.9)]),
+ ("À sa mort, il a été enterré dans sa propre maison.", 0.9)]),
 dict(p=1, h="Pour qui ce livre a-t-il été écrit ?", e=[
  dict(t="pt", q=1, x="À la demande d'un enseignant de Tunis, qui instruisait des adultes et des enfants"),
  dict(t="cit", q=2, f="« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. »")],
@@ -49,7 +49,7 @@ dict(p=1, h="1. L'obligation", e=[
  dict(t="mot", q=0, a="الوَاجِب", f="« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »")],
  s="Note du livre, p. 10. "+B, d=[
  ("الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.", 0.7),
- ("Quand on le fait, on est approuvé. Quand on ne le fait pas, on est désapprouvé.", 0.7),
+ ("Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé.", 0.7),
  ("Par exemple, les cinq prières de chaque jour.", 0.9)]),
 dict(p=1, h="2. La sunna", e=[
  dict(t="mot", q=0, a="السُّنَّة", f="« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »")],
@@ -137,7 +137,7 @@ dict(p=4, h="Deux règles", e=[
 dict(p=4, h="Saluer", e=[
  dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="« Que le salut soit sur vous »"), dict(t="rep", q=1)],
  s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
- ("Comment dit-on ? السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous.", 0.8),
+ ("Voici comment saluer : السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous.", 0.8),
  ("À toi. Répète : السَّلَامُ عَلَيْكُم.", 4),
  ("Encore une fois : السَّلَامُ عَلَيْكُم.", 4)]),
 dict(p=4, h="Répondre", e=[
