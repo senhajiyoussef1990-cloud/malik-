@@ -86,6 +86,89 @@
   "entendu": "Bienvenue dans cette cinquième leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Avec cette leçon, nous terminons la première partie de notre cours : la foi.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Avec",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.254,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.554,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.514,
+    "d": 0.2
+   },
+   {
+    "mot": "terminons",
+    "t": 1.594,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.094,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 2.194,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 2.494,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.874,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 3.014,
+    "d": 0.2
+   },
+   {
+    "mot": "cours",
+    "t": 3.174,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.134,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 4.274,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111219
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.634,
+  "entendu": "Avec cette leçon, nous terminons la première partie de notre cours, la foi."
+ },
+ {
   "id": "t01p1",
   "scene": 1,
   "texte": "À la fin, tu sauras ce qu'est la foi, et tu connaîtras trois formules à dire chaque jour.",
@@ -434,6 +517,298 @@
   "entendu": "les actions des hommes."
  },
  {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie : qu'est-ce que la foi ? Ce sont trois choses.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.044,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.484,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.564,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.624,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.784,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.844,
+    "d": 0.2
+   },
+   {
+    "mot": "foi",
+    "t": 1.964,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.064,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.364,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 3.584,
+    "d": 0.2
+   },
+   {
+    "mot": "choses.",
+    "t": 3.784,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103290
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.304,
+  "entendu": "Deuxième partie, qu'est-ce que la fois, ce sont trois choses."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Des paroles. C'est ce que dit ta langue.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Des",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "paroles.",
+    "t": 0.152,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 0.932,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.152,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.212,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.312,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 1.432,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 1.572,
+    "d": 0.2
+   },
+   {
+    "mot": "langue.",
+    "t": 1.732,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51654
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.152,
+  "entendu": "des paroles. C'est ce que dit ta langue."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Un cœur sincère. C'est-à-dire que tu crois pour de vrai.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 0.168,
+    "d": 0.2
+   },
+   {
+    "mot": "sincère.",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.808,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.948,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.128,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.268,
+    "d": 0.2
+   },
+   {
+    "mot": "crois",
+    "t": 2.408,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.788,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.028,
+    "d": 0.2
+   },
+   {
+    "mot": "vrai.",
+    "t": 3.208,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88762
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.698,
+  "entendu": "un cœur sincère, c'est-à-dire que tu crois pour de vrai."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Et des actes. C'est ce que fait ton corps.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "actes.",
+    "t": 0.308,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 1.068,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.368,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.468,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.588,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.748,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.988,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 2.168,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    62602
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.608,
+  "entendu": "et des actes, c'est ce que fait ton corps."
+ },
+ {
   "id": "t03p4",
   "scene": 3,
   "texte": "Tu reconnais ces trois mots : la langue, le cœur, les membres. C'était déjà le plan de la leçon un.",
@@ -753,6 +1128,496 @@
   "entendu": "Quand on fait le bien, la foi grandit. Quand on le fait moins, elle baisse. Ne t'étonne donc pas de la sentir changée."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie : l'intention. C'est une règle que nous retrouverons partout.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.427,
+    "d": 0.2
+   },
+   {
+    "mot": "intention.",
+    "t": 1.527,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.587,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.607,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.727,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 2.867,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.167,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.367,
+    "d": 0.2
+   },
+   {
+    "mot": "retrouverons",
+    "t": 3.487,
+    "d": 0.2
+   },
+   {
+    "mot": "partout.",
+    "t": 4.087,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110565
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.607,
+  "entendu": "Troisième partie, l'intention, c'est une règle que nous retrouverons partout."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Ce que tu dis et ce que tu fais ne valent que par ton intention.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.332,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 0.452,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.852,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.992,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.112,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.272,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.492,
+    "d": 0.2
+   },
+   {
+    "mot": "valent",
+    "t": 1.652,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.992,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.072,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 2.272,
+    "d": 0.2
+   },
+   {
+    "mot": "intention.",
+    "t": 2.412,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    72775
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.032,
+  "entendu": "Ce que tu dis et ce que tu fais ne valent que par ton intention."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "L'intention, c'est ce que tu veux vraiment, au fond de toi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "intention,",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.882,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.142,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.222,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.342,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.462,
+    "d": 0.2
+   },
+   {
+    "mot": "veux",
+    "t": 1.602,
+    "d": 0.2
+   },
+   {
+    "mot": "vraiment,",
+    "t": 1.762,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.542,
+    "d": 0.2
+   },
+   {
+    "mot": "fond",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 3.062,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    81643
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.402,
+  "entendu": "L'intention, c'est ce que tu veux vraiment au fond de toi."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Deux personnes font le même geste. L'une le fait pour Dieu, l'autre pour être vue. Est-ce la même chose ?",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "personnes",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "font",
+    "t": 0.644,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.964,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.084,
+    "d": 0.2
+   },
+   {
+    "mot": "geste.",
+    "t": 1.284,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 2.424,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.464,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.564,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.744,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.924,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 3.124,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.784,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 3.984,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.124,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 4.404,
+    "d": 0.2
+   },
+   {
+    "mot": "vue.",
+    "t": 4.654,
+    "d": 0.2
+   },
+   {
+    "mot": "Est",
+    "t": 5.444,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 5.744,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.804,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 5.924,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 6.064,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    157049
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.544,
+  "entendu": "deux personnes font le même geste, l'une le fait pour Dieu, l'autre pour être vu. Est-ce la même chose ?"
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Non. Le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, nous a appris que chacun reçoit selon son intention.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.057,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 1.277,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 2.325,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.791,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.257,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 3.723,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 4.541,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.661,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 4.841,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 5.121,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun",
+    "t": 5.261,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 5.561,
+    "d": 0.2
+   },
+   {
+    "mot": "selon",
+    "t": 6.041,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.241,
+    "d": 0.2
+   },
+   {
+    "mot": "intention.",
+    "t": 6.481,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48611
+   ],
+   [
+    true,
+    55811,
+    100526
+   ],
+   [
+    false,
+    107726,
+    169941
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.081,
+  "entendu": "Non. Le prophète, s'allait Alléhi Wasallam, nous a appris que chacun reçoit selon son intention."
+ },
+ {
   "id": "t07p0",
   "scene": 7,
   "texte": "Le mot de cette leçon est نِيَّة. C'est l'intention.",
@@ -922,6 +1787,388 @@
   "entendu": "Encore une fois ? Oui."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie : ce que croit le musulman. Voici une chose qui rassure beaucoup de monde.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.446,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.686,
+    "d": 0.2
+   },
+   {
+    "mot": "croit",
+    "t": 1.846,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.106,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman.",
+    "t": 2.226,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 3.506,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.806,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 3.966,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 4.266,
+    "d": 0.2
+   },
+   {
+    "mot": "rassure",
+    "t": 4.446,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup",
+    "t": 4.806,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.166,
+    "d": 0.2
+   },
+   {
+    "mot": "monde.",
+    "t": 5.346,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138386
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.766,
+  "entendu": "Quatrième partie, ce que croit le musulman. Voici une chose qui rassure beaucoup de monde."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Un musulman fait un péché, c'est-à-dire une faute. Est-il encore musulman ? Oui.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.742,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.942,
+    "d": 0.2
+   },
+   {
+    "mot": "péché,",
+    "t": 1.122,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.142,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 2.262,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
+    "mot": "faute.",
+    "t": 2.602,
+    "d": 0.2
+   },
+   {
+    "mot": "Est",
+    "t": 3.682,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.762,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 3.942,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 4.162,
+    "d": 0.2
+   },
+   {
+    "mot": "Oui.",
+    "t": 5.202,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    132539
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.522,
+  "entendu": "Un musulman fait un péché, c'est-à-dire une faute. Est-il encore musulman ? Oui."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.268,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.568,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.708,
+    "d": 0.2
+   },
+   {
+    "mot": "repentir,",
+    "t": 0.828,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 2.048,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.188,
+    "d": 0.2
+   },
+   {
+    "mot": "avons",
+    "t": 2.288,
+    "d": 0.2
+   },
+   {
+    "mot": "vu",
+    "t": 2.508,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.708,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.888,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 3.028,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre.",
+    "t": 3.278,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91402
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.808,
+  "entendu": "Il lui reste à se repentir, comme nous l'avons vu dans la Leçon 4."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Et qu'est-ce qui rend le croyant solide ? Écoute ce verset de la sourate quatorze.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.274,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.514,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.634,
+    "d": 0.2
+   },
+   {
+    "mot": "rend",
+    "t": 0.734,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.934,
+    "d": 0.2
+   },
+   {
+    "mot": "croyant",
+    "t": 1.074,
+    "d": 0.2
+   },
+   {
+    "mot": "solide",
+    "t": 1.454,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute",
+    "t": 2.394,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.694,
+    "d": 0.2
+   },
+   {
+    "mot": "verset",
+    "t": 2.854,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.194,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.274,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 3.394,
+    "d": 0.2
+   },
+   {
+    "mot": "quatorze.",
+    "t": 3.644,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    107387
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.474,
+  "entendu": "Et qu'est-ce qui rend le Croyant solide ? Écoute ce verset de la Sourate 14."
+ },
+ {
   "id": "t09p1",
   "scene": 9,
   "texte": "En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. »",
@@ -1055,6 +2302,139 @@
   "entendu": "En voici le sens, Allah a fermi les croyants par une parole ferme dans la vie présente et dans l'au-delà."
  },
  {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Affermir, c'est rendre solide. Et quelle est cette parole ferme ? C'est لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Affermir,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.922,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.942,
+    "d": 0.2
+   },
+   {
+    "mot": "rendre",
+    "t": 1.042,
+    "d": 0.2
+   },
+   {
+    "mot": "solide.",
+    "t": 1.262,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "quelle",
+    "t": 2.702,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.882,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "parole",
+    "t": 3.142,
+    "d": 0.2
+   },
+   {
+    "mot": "ferme",
+    "t": 3.442,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 4.422,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.622,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 5.192,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَٰهَ",
+    "t": 5.543,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَّا",
+    "t": 5.894,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 6.245,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 6.896,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 7.019,
+    "d": 0.2
+   },
+   {
+    "mot": "connais",
+    "t": 7.179,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà.",
+    "t": 7.379,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    123412
+   ],
+   [
+    true,
+    124612,
+    158301
+   ],
+   [
+    false,
+    165501,
+    188133
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.839,
+  "entendu": "Affermir, c'est rendre solide, et quelle est cette parole ferme ? C'est… La ilaha illa Allah. Tu la connais déjà ?"
+ },
+ {
   "id": "t10p0",
   "scene": 10,
   "texte": "Le croyant sait aussi qu'il n'est jamais seul.",
@@ -1121,6 +2501,295 @@
   "liaisons_absentes": [],
   "duree": 2.439,
   "entendu": "Le croyant sait aussi qu'il n'est jamais seul."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Chacun a des anges gardiens, qui écrivent ce qu'il fait.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Chacun",
+    "t": 0.046,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.426,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "anges",
+    "t": 0.706,
+    "d": 0.2
+   },
+   {
+    "mot": "gardiens,",
+    "t": 0.926,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.466,
+    "d": 0.2
+   },
+   {
+    "mot": "écrivent",
+    "t": 1.926,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.426,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.566,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.706,
+    "d": 0.2
+   },
+   {
+    "mot": "fait.",
+    "t": 2.766,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74543
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.106,
+  "entendu": "chacun a des anges gardiens qui écrivent ce qu'il fait."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Ce qu'ils écrivent, c'est le livre que chacun recevra au Jour Dernier.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 0.314,
+    "d": 0.2
+   },
+   {
+    "mot": "écrivent,",
+    "t": 0.434,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.114,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.114,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.434,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.554,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.794,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun",
+    "t": 2.014,
+    "d": 0.2
+   },
+   {
+    "mot": "recevra",
+    "t": 2.334,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.954,
+    "d": 0.2
+   },
+   {
+    "mot": "Jour",
+    "t": 3.094,
+    "d": 0.2
+   },
+   {
+    "mot": "Dernier.",
+    "t": 3.234,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92012
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.834,
+  "entendu": "Ce qu'ils écrivent, c'est le livre que chacun recevra au jour dernier."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Parlons enfin des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Voici les quatre meilleurs, dans l'ordre.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Parlons",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "enfin",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.747,
+    "d": 0.2
+   },
+   {
+    "mot": "compagnons",
+    "t": 0.927,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 1.967,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.347,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 2.607,
+    "d": 0.2
+   },
+   {
+    "mot": "vu",
+    "t": 2.767,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.007,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 3.147,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.787,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 4.007,
+    "d": 0.2
+   },
+   {
+    "mot": "cru",
+    "t": 4.127,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.387,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 4.547,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 5.487,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.847,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 5.967,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleurs,",
+    "t": 6.207,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 6.807,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 7.127,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre.",
+    "t": 7.287,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    184959
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.707,
+  "entendu": "Parlons enfin des compagnons, ceux qui ont vu le prophète et ont cru en lui. Voici les quatre meilleurs dans l'ordre."
  },
  {
   "id": "t11p1",
@@ -1233,6 +2902,260 @@
   "liaisons_absentes": [],
   "duree": 0.879,
   "entendu": "ثم عاليون"
+ },
+ {
+  "id": "t11p5",
+  "scene": 11,
+  "texte": "Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Que Dieu les garde tous.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.192,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 0.492,
+    "d": 0.2
+   },
+   {
+    "mot": "premiers",
+    "t": 0.692,
+    "d": 0.2
+   },
+   {
+    "mot": "califes",
+    "t": 0.942,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 1.972,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 2.452,
+    "d": 0.2
+   },
+   {
+    "mot": "dirigé",
+    "t": 2.572,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.052,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmans",
+    "t": 3.132,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 3.692,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.992,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète.",
+    "t": 4.132,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 4.992,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 5.352,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.572,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 5.712,
+    "d": 0.2
+   },
+   {
+    "mot": "tous.",
+    "t": 5.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    157255
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.552,
+  "entendu": "Ce sont les quatre premiers califs, ceux qui ont dirigé les musulmans après le prophète, que Dieu les garde tous."
+ },
+ {
+  "id": "t11p6",
+  "scene": 11,
+  "texte": "Des compagnons, on ne parle qu'en bien, et avec respect.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Des",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "compagnons,",
+    "t": 0.206,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.046,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.106,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 1.246,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.466,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.686,
+    "d": 0.2
+   },
+   {
+    "mot": "bien,",
+    "t": 1.786,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.026,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.406,
+    "d": 0.2
+   },
+   {
+    "mot": "respect.",
+    "t": 2.606,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77793
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.241,
+  "entendu": "Des compagnons, on ne parle qu'en bien et avec respect."
+ },
+ {
+  "id": "t11p7",
+  "scene": 11,
+  "texte": "Bravo ! Tu as maintenant les bases de la foi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Bravo",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 0.961,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.141,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant",
+    "t": 1.241,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.641,
+    "d": 0.2
+   },
+   {
+    "mot": "bases",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.181,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.341,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 2.461,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    69610
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.9,
+  "entendu": "Bravo ! Tu as maintenant les bases de la foi."
  },
  {
   "id": "t12p0",
@@ -1348,6 +3271,109 @@
   "entendu": "Cinquième partie. La pratique. La foi se dite avec la langue. Voici donc trois formules de tous les jours."
  },
  {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Avant de manger ou de boire, tu dois dire : بِسْمِ اللَّهِ. Au nom de Dieu.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 0.393,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.713,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.933,
+    "d": 0.2
+   },
+   {
+    "mot": "boire,",
+    "t": 1.073,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.653,
+    "d": 0.2
+   },
+   {
+    "mot": "dois",
+    "t": 1.733,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "بِسْمِ",
+    "t": 2.597,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 2.965,
+    "d": 0.2
+   },
+   {
+    "mot": "Au",
+    "t": 3.633,
+    "d": 0.2
+   },
+   {
+    "mot": "nom",
+    "t": 3.794,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.014,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 4.194,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    55139
+   ],
+   [
+    true,
+    62339,
+    80001
+   ],
+   [
+    false,
+    87201,
+    110741
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.614,
+  "entendu": "Avant de manger ou de boire, tu dois dire Bismillah Au nom de Dieu"
+ },
+ {
   "id": "t12p2",
   "scene": 12,
   "texte": "À toi. Répète : بِسْمِ اللَّهِ.",
@@ -1444,6 +3470,69 @@
   "entendu": "Encore une fois ? Bismillah !"
  },
  {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Et tu prends la nourriture avec la main droite.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "prends",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "nourriture",
+    "t": 0.608,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.108,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.268,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 1.448,
+    "d": 0.2
+   },
+   {
+    "mot": "droite.",
+    "t": 1.568,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47240
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.968,
+  "entendu": "et tu prends la nourriture avec la main droite."
+ },
+ {
   "id": "t13p0",
   "scene": 13,
   "texte": "Quand tu as fini, tu remercies Dieu.",
@@ -1495,6 +3584,69 @@
   "liaisons_absentes": [],
   "duree": 1.998,
   "entendu": "Quand tu as fini, tu remercies Dieu."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Tu dis : الحَمْدُ لِلَّهِ. Louange à Dieu.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَمْدُ",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "لِلَّهِ",
+    "t": 1.385,
+    "d": 0.2
+   },
+   {
+    "mot": "Louange",
+    "t": 2.346,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.686,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 2.846,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    13019
+   ],
+   [
+    true,
+    20219,
+    46282
+   ],
+   [
+    false,
+    53482,
+    76463
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.186,
+  "entendu": "Tu dis, Alhamdulillah, louange à Dieu."
  },
  {
   "id": "t13p2",
@@ -1679,6 +3831,154 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Ces mots servent aussi après un éternument. Celui qui éternue dit..."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. C'est-à-dire : que Dieu te fasse miséricorde, qu'il soit bon avec toi.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 0.118,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.378,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "entend",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "répond",
+    "t": 1.198,
+    "d": 0.2
+   },
+   {
+    "mot": "يَرْحَمُكَ",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.578,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.438,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.59,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.65,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.81,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.03,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 4.81,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 5.07,
+    "d": 0.2
+   },
+   {
+    "mot": "fasse",
+    "t": 5.25,
+    "d": 0.2
+   },
+   {
+    "mot": "miséricorde,",
+    "t": 5.55,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 6.81,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 6.99,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 7.07,
+    "d": 0.2
+   },
+   {
+    "mot": "bon",
+    "t": 7.29,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 7.55,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 7.83,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    41221
+   ],
+   [
+    true,
+    48421,
+    75317
+   ],
+   [
+    false,
+    82517,
+    198970
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.29,
+  "entendu": "et celui qui l'entend lui répond « Yerhamu ka'Allah » c'est-à-dire que Dieu te fasse miséricorde, qu'il soit bon avec toi."
  },
  {
   "id": "t14p2",

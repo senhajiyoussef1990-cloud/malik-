@@ -821,6 +821,139 @@
   "entendu": "Encore une fois ?"
  },
  {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Cette facilité vient du Coran. Quand on ne trouve pas d'eau, Dieu dit de prendre une terre pure. Et il explique pourquoi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cette",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "facilité",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "vient",
+    "t": 0.893,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.133,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran.",
+    "t": 1.293,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 2.233,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.313,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.473,
+    "d": 0.2
+   },
+   {
+    "mot": "trouve",
+    "t": 2.593,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.813,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.053,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 3.193,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 3.753,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 3.873,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.093,
+    "d": 0.2
+   },
+   {
+    "mot": "prendre",
+    "t": 4.233,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.513,
+    "d": 0.2
+   },
+   {
+    "mot": "terre",
+    "t": 4.733,
+    "d": 0.2
+   },
+   {
+    "mot": "pure.",
+    "t": 4.953,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 5.853,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 6.073,
+    "d": 0.2
+   },
+   {
+    "mot": "explique",
+    "t": 6.173,
+    "d": 0.2
+   },
+   {
+    "mot": "pourquoi.",
+    "t": 6.573,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    170704
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.113,
+  "entendu": "Cette facilité vient du Coran, quand on ne trouve pas d'eau, Dieu dit de prendre une terre pure et il explique pourquoi."
+ },
+ {
   "id": "t04p1",
   "scene": 4,
   "texte": "« اللَّه ne veut pas vous imposer quelque gêne, mais Il veut vous purifier. »",
@@ -977,6 +1110,1895 @@
   "entendu": "Dieu ne veut donc pas te rendre la vie difficile."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Quand peut-on le faire ? Voici le premier cas.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.998,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 2.138,
+    "d": 0.2
+   },
+   {
+    "mot": "cas.",
+    "t": 2.398,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68664
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.861,
+  "entendu": "Quand peut-on le faire ? Voici le premier cas."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Tu es en voyage. C'est l'heure de prier, et tu n'as pas d'eau. Tu penses que tu n'en trouveras pas à temps.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 2.162,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "prier,",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.862,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.142,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.322,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.422,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.462,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 3.722,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.502,
+    "d": 0.2
+   },
+   {
+    "mot": "penses",
+    "t": 4.642,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.982,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.082,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 5.202,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.302,
+    "d": 0.2
+   },
+   {
+    "mot": "trouveras",
+    "t": 5.362,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.742,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.882,
+    "d": 0.2
+   },
+   {
+    "mot": "temps.",
+    "t": 6.102,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153174
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.382,
+  "entendu": "Tu es en voyage. C'est l'heure de prier et tu n'as pas d'eau. Tu penses que tu n'en trouveras pas à temps."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Alors, tu te purifies avec la terre. C'est obligatoire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Alors,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.553,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.693,
+    "d": 0.2
+   },
+   {
+    "mot": "purifies",
+    "t": 0.853,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.453,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.653,
+    "d": 0.2
+   },
+   {
+    "mot": "terre.",
+    "t": 1.873,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.613,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.773,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 2.873,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88155
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.673,
+  "entendu": "Alors, tu te purifies avec la terre. C'est obligatoire."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Parfois, il y a de l'eau, mais tu ne peux pas l'utiliser. Il y a trois cas.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Parfois,",
+    "t": 0.094,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.734,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.954,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.034,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.094,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.214,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 1.314,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.474,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.974,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.154,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 2.254,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.414,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.614,
+    "d": 0.2
+   },
+   {
+    "mot": "utiliser.",
+    "t": 2.734,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.774,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 4.094,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.174,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 4.214,
+    "d": 0.2
+   },
+   {
+    "mot": "cas.",
+    "t": 4.394,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112178
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.674,
+  "entendu": "Parfois il y a de l'eau mais tu ne peux pas l'utiliser, il y a trois cas."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Tu es malade, et tu ne peux pas toucher l'eau. En voyage ou chez toi, c'est la même règle.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "malade,",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.782,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.282,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 1.482,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.602,
+    "d": 0.2
+   },
+   {
+    "mot": "toucher",
+    "t": 1.782,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.122,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 2.222,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage",
+    "t": 3.362,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.662,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 3.902,
+    "d": 0.2
+   },
+   {
+    "mot": "toi,",
+    "t": 4.042,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.722,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.842,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.922,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 5.042,
+    "d": 0.2
+   },
+   {
+    "mot": "règle.",
+    "t": 5.242,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139735
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.822,
+  "entendu": "Tu es malade et tu ne peux pas toucher l'eau. En voyage ou chez toi, c'est la même règle."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Ou bien tu es malade, tu peux toucher l'eau, mais il n'y a personne pour te la donner.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Ou",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.345,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.545,
+    "d": 0.2
+   },
+   {
+    "mot": "malade,",
+    "t": 0.665,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.385,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 1.465,
+    "d": 0.2
+   },
+   {
+    "mot": "toucher",
+    "t": 1.625,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.005,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 2.085,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 2.625,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.745,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.945,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.065,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.085,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 3.145,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.545,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 3.765,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.865,
+    "d": 0.2
+   },
+   {
+    "mot": "donner.",
+    "t": 4.005,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    105242
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.385,
+  "entendu": "ou bien tu es malade, tu peux toucher l'eau, mais il n'y a personne pour te la donner."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Ou bien tu voyages, et il y a de l'eau tout près. Mais tu as peur des voleurs, ou des animaux sauvages.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ou",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.325,
+    "d": 0.2
+   },
+   {
+    "mot": "voyages,",
+    "t": 0.505,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.045,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.405,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.545,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.625,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.705,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.845,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 1.985,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 2.085,
+    "d": 0.2
+   },
+   {
+    "mot": "près.",
+    "t": 2.285,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 2.565,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.245,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.425,
+    "d": 0.2
+   },
+   {
+    "mot": "peur",
+    "t": 3.525,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.745,
+    "d": 0.2
+   },
+   {
+    "mot": "voleurs,",
+    "t": 3.905,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.425,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.725,
+    "d": 0.2
+   },
+   {
+    "mot": "animaux",
+    "t": 4.885,
+    "d": 0.2
+   },
+   {
+    "mot": "sauvages.",
+    "t": 5.225,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139801
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.825,
+  "entendu": "ou bien tu voyages, et il y a de l'eau tout près, mais tu as peur des voleurs ou des animaux sauvages."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Tu es en voyage. Faut-il attendre de trouver de l'eau ? Cela dépend.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.342,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "Faut",
+    "t": 1.622,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.962,
+    "d": 0.2
+   },
+   {
+    "mot": "attendre",
+    "t": 2.102,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.502,
+    "d": 0.2
+   },
+   {
+    "mot": "trouver",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.882,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 3.162,
+    "d": 0.2
+   },
+   {
+    "mot": "Cela",
+    "t": 3.862,
+    "d": 0.2
+   },
+   {
+    "mot": "dépend.",
+    "t": 4.122,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112854
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.702,
+  "entendu": "tu es en voyage. Faut-il attendre de trouver de l'eau ? Cela dépend."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Tu es sûr d'en trouver à temps ? Alors, tu attends, jusqu'à la fin du temps de la prière.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "sûr",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "trouver",
+    "t": 0.702,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.962,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 1.182,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.042,
+    "d": 0.2
+   },
+   {
+    "mot": "attends,",
+    "t": 3.162,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 3.462,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.302,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.522,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 4.582,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.802,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 4.982,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.162,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.282,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 5.422,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    150288
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.262,
+  "entendu": "Tu es sûr d'en trouver à temps ? Alors, tu attends jusqu'à la fin du temps de la prière."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Tu penses que tu n'en trouveras pas ? Alors, n'attends pas : purifie-toi avec la terre dès le début.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "penses",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.742,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "trouveras",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.322,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 2.142,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "attends",
+    "t": 2.782,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "purifie",
+    "t": 3.802,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 4.182,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.442,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.622,
+    "d": 0.2
+   },
+   {
+    "mot": "terre",
+    "t": 4.842,
+    "d": 0.2
+   },
+   {
+    "mot": "dès",
+    "t": 5.062,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.222,
+    "d": 0.2
+   },
+   {
+    "mot": "début.",
+    "t": 5.362,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141132
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.88,
+  "entendu": "Tu penses que tu n'en trouveras pas ? Alors n'attends pas, purifie-toi avec la terre dès le début."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.102,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 0.242,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 1.122,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.922,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.722,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 2.942,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.102,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.202,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.322,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95888
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.995,
+  "entendu": "Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Troisième partie : les gestes. Et d'abord, avec quoi ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.287,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes.",
+    "t": 1.387,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.207,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.267,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 2.387,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.707,
+    "d": 0.2
+   },
+   {
+    "mot": "quoi",
+    "t": 3.107,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    85605
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.567,
+  "entendu": "Troisième partie, les gestes. Et d'abord avec quoi ?"
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Avec ce qu'il y a à la surface du sol : de la terre, du sable, de la pierre, ou un sol où il y a du sel.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Avec",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.273,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.493,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.653,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.753,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.893,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.013,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.173,
+    "d": 0.2
+   },
+   {
+    "mot": "surface",
+    "t": 1.273,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.593,
+    "d": 0.2
+   },
+   {
+    "mot": "sol",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.773,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.993,
+    "d": 0.2
+   },
+   {
+    "mot": "terre,",
+    "t": 3.133,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.013,
+    "d": 0.2
+   },
+   {
+    "mot": "sable,",
+    "t": 4.273,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.233,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.413,
+    "d": 0.2
+   },
+   {
+    "mot": "pierre,",
+    "t": 5.533,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 6.493,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.693,
+    "d": 0.2
+   },
+   {
+    "mot": "sol",
+    "t": 6.893,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 7.193,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 7.453,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 7.593,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 7.693,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 7.753,
+    "d": 0.2
+   },
+   {
+    "mot": "sel.",
+    "t": 7.853,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    201443
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.393,
+  "entendu": "avec ce qu'il y a à la surface du sol, de la terre, du sable, de la pierre, ou un sol où il y a du sel."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Mais attention : cette terre doit être propre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 0.227,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.347,
+    "d": 0.2
+   },
+   {
+    "mot": "terre",
+    "t": 1.707,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 2.147,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 2.447,
+    "d": 0.2
+   },
+   {
+    "mot": "propre.",
+    "t": 2.767,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84168
+   ]
+  ],
+  "liaisons_absentes": [
+   "doit‿être"
+  ],
+  "duree": 3.507,
+  "entendu": "Mais attention, cette terre doit être propre."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Avant tout, il y a l'intention, dans ton cœur. Tu t'en souviens ? Aucun acte ne vaut sans elle.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tout,",
+    "t": 0.212,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.732,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.912,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.012,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.052,
+    "d": 0.2
+   },
+   {
+    "mot": "intention,",
+    "t": 1.152,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.592,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.912,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur.",
+    "t": 2.072,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.072,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 3.112,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.232,
+    "d": 0.2
+   },
+   {
+    "mot": "souviens",
+    "t": 3.292,
+    "d": 0.2
+   },
+   {
+    "mot": "Aucun",
+    "t": 4.152,
+    "d": 0.2
+   },
+   {
+    "mot": "acte",
+    "t": 4.392,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.812,
+    "d": 0.2
+   },
+   {
+    "mot": "vaut",
+    "t": 4.912,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 5.112,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 5.312,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138059
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.752,
+  "entendu": "Avant tout, il y a l'intention dans ton cœur. Tu t'en souviens ? Aucun acte ne vaut sans elle."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Premier geste : pose tes mains sur le sol.",
+  "silence": 1,
+  "mots": [
+   {
+    "mot": "Premier",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.31,
+    "d": 0.2
+   },
+   {
+    "mot": "pose",
+    "t": 1.27,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 1.43,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 1.67,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.81,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.01,
+    "d": 0.2
+   },
+   {
+    "mot": "sol.",
+    "t": 2.13,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    62146
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.589,
+  "entendu": "Premier geste, pose tes mains sur le sol."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "S'il reste de la poussière dessus, secoue-les légèrement.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.486,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.666,
+    "d": 0.2
+   },
+   {
+    "mot": "poussière",
+    "t": 0.786,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus,",
+    "t": 1.206,
+    "d": 0.2
+   },
+   {
+    "mot": "secoue",
+    "t": 1.456,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.706,
+    "d": 0.2
+   },
+   {
+    "mot": "légèrement.",
+    "t": 2.666,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    78379
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.266,
+  "entendu": "S'il reste de la poussière dessus, secoulez légèrement."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Deuxième geste : le visage. Passe tes mains sur tout ton visage, en frottant légèrement.",
+  "silence": 1.8,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.244,
+    "d": 0.2
+   },
+   {
+    "mot": "visage.",
+    "t": 1.344,
+    "d": 0.2
+   },
+   {
+    "mot": "Passe",
+    "t": 2.644,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 2.964,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 3.104,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 3.364,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 3.664,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 3.884,
+    "d": 0.2
+   },
+   {
+    "mot": "visage,",
+    "t": 4.044,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.664,
+    "d": 0.2
+   },
+   {
+    "mot": "frottant",
+    "t": 5.004,
+    "d": 0.2
+   },
+   {
+    "mot": "légèrement.",
+    "t": 5.384,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    145529
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.064,
+  "entendu": "Deuxième geste, le visage. Passe tes mains sur tout ton visage en frottant légèrement."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Troisième geste : pose encore tes mains sur le sol. Cette fois, c'est pour les bras.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.607,
+    "d": 0.2
+   },
+   {
+    "mot": "pose",
+    "t": 1.307,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 1.467,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 1.707,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 1.907,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.087,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.287,
+    "d": 0.2
+   },
+   {
+    "mot": "sol.",
+    "t": 2.427,
+    "d": 0.2
+   },
+   {
+    "mot": "Cette",
+    "t": 3.227,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 3.467,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.187,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.287,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.327,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.447,
+    "d": 0.2
+   },
+   {
+    "mot": "bras.",
+    "t": 4.587,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120018
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.001,
+  "entendu": "Troisième geste, pose encore tes mains sur le sol. Cette fois, c'est pour les bras."
+ },
+ {
   "id": "t12p0",
   "scene": 12,
   "texte": "Quatrième geste : le bras droit. Regarde bien le dessin.",
@@ -1038,6 +3060,1375 @@
   "liaisons_absentes": [],
   "duree": 3.446,
   "entendu": "Quatrième geste. Le bras droit. Regarde bien le dessin."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Avec ta main gauche, commence au bout des doigts de ta main droite.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Avec",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 0.214,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 0.414,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche,",
+    "t": 0.554,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 1.274,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 1.594,
+    "d": 0.2
+   },
+   {
+    "mot": "bout",
+    "t": 1.814,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.934,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts",
+    "t": 2.094,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.414,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 2.474,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 2.614,
+    "d": 0.2
+   },
+   {
+    "mot": "droite.",
+    "t": 2.714,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76658
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.194,
+  "entendu": "avec ta main gauche commence au bout des doigts de ta main droite."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Passe sur le dos de la main, puis sur l'avant-bras, jusqu'au coude. L'avant-bras, c'est la partie du bras entre la main et le coude.",
+  "silence": 1.4,
+  "mots": [
+   {
+    "mot": "Passe",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.303,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.503,
+    "d": 0.2
+   },
+   {
+    "mot": "dos",
+    "t": 0.623,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.823,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.943,
+    "d": 0.2
+   },
+   {
+    "mot": "main,",
+    "t": 1.083,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 1.563,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.703,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.003,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.123,
+    "d": 0.2
+   },
+   {
+    "mot": "bras,",
+    "t": 2.223,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 2.923,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.203,
+    "d": 0.2
+   },
+   {
+    "mot": "coude.",
+    "t": 3.443,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 4.143,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 4.423,
+    "d": 0.2
+   },
+   {
+    "mot": "bras,",
+    "t": 4.523,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.083,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.243,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.303,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 5.403,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.683,
+    "d": 0.2
+   },
+   {
+    "mot": "bras",
+    "t": 5.903,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 6.143,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.483,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 6.683,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.903,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.103,
+    "d": 0.2
+   },
+   {
+    "mot": "coude.",
+    "t": 7.203,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    181996
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.583,
+  "entendu": "Passe sur le dos de la main, puis sur l'avant-bras, jusqu'au coude. L'avant-bras, c'est la partie du bras entre la main et le coude."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Puis passe à l'intérieur du bras. Reviens du pli du coude jusqu'au poignet.",
+  "silence": 1,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 0.568,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.868,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.988,
+    "d": 0.2
+   },
+   {
+    "mot": "intérieur",
+    "t": 1.088,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.348,
+    "d": 0.2
+   },
+   {
+    "mot": "bras.",
+    "t": 1.568,
+    "d": 0.2
+   },
+   {
+    "mot": "Reviens",
+    "t": 1.818,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.608,
+    "d": 0.2
+   },
+   {
+    "mot": "pli",
+    "t": 2.728,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.028,
+    "d": 0.2
+   },
+   {
+    "mot": "coude",
+    "t": 3.148,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 3.568,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.928,
+    "d": 0.2
+   },
+   {
+    "mot": "poignet.",
+    "t": 4.148,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112692
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.696,
+  "entendu": "puis passe à l'intérieur du bras, revient du pli du coude jusqu'au poignet."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Et passe l'intérieur de ton pouce gauche sur le dessus de ton pouce droit.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.375,
+    "d": 0.2
+   },
+   {
+    "mot": "intérieur",
+    "t": 0.555,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.835,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.095,
+    "d": 0.2
+   },
+   {
+    "mot": "pouce",
+    "t": 1.215,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche",
+    "t": 1.555,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.795,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.055,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus",
+    "t": 2.195,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.615,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 2.795,
+    "d": 0.2
+   },
+   {
+    "mot": "pouce",
+    "t": 2.935,
+    "d": 0.2
+   },
+   {
+    "mot": "droit.",
+    "t": 3.235,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86278
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.595,
+  "entendu": "et passe l'intérieur de ton pouce gauche sur le dessus de ton pouce droit."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Cinquième geste : le bras gauche. Avec ta main droite, fais la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet.",
+  "silence": 1,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "geste",
+    "t": 0.443,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.263,
+    "d": 0.2
+   },
+   {
+    "mot": "bras",
+    "t": 1.483,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche.",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "Avec",
+    "t": 2.903,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 3.163,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 3.363,
+    "d": 0.2
+   },
+   {
+    "mot": "droite,",
+    "t": 3.503,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 4.063,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.223,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 4.343,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 4.503,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.323,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus",
+    "t": 5.463,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 5.743,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 6.003,
+    "d": 0.2
+   },
+   {
+    "mot": "coude,",
+    "t": 6.223,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 6.823,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.903,
+    "d": 0.2
+   },
+   {
+    "mot": "intérieur",
+    "t": 7.023,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 7.263,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 7.543,
+    "d": 0.2
+   },
+   {
+    "mot": "poignet.",
+    "t": 7.743,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    197455
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.227,
+  "entendu": "cinquième geste, le bras gauche. Avec ta main droite, fais la même chose. Le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Pour finir, frotte tes deux paumes l'une contre l'autre, jusqu'au bout des doigts. La paume, c'est le creux de la main.",
+  "silence": 1.4,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "finir,",
+    "t": 0.14,
+    "d": 0.2
+   },
+   {
+    "mot": "frotte",
+    "t": 1.04,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 1.26,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.44,
+    "d": 0.2
+   },
+   {
+    "mot": "paumes",
+    "t": 1.64,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.9,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.04,
+    "d": 0.2
+   },
+   {
+    "mot": "contre",
+    "t": 2.12,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.4,
+    "d": 0.2
+   },
+   {
+    "mot": "autre,",
+    "t": 2.6,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 3.16,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.38,
+    "d": 0.2
+   },
+   {
+    "mot": "bout",
+    "t": 3.58,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.7,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts.",
+    "t": 3.84,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 4.62,
+    "d": 0.2
+   },
+   {
+    "mot": "paume,",
+    "t": 4.8,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.2,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.58,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.62,
+    "d": 0.2
+   },
+   {
+    "mot": "creux",
+    "t": 5.74,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.02,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.08,
+    "d": 0.2
+   },
+   {
+    "mot": "main.",
+    "t": 6.2,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    158121
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.588,
+  "entendu": "Pour finir, frotte tes deux paumes l'une contre l'autre. Jusqu'au bout des doigts, la paume, c'est le creux de la main."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Tu trouves cela difficile à retenir ? Rassure-toi.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "trouves",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 0.423,
+    "d": 0.2
+   },
+   {
+    "mot": "difficile",
+    "t": 0.583,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.003,
+    "d": 0.2
+   },
+   {
+    "mot": "retenir",
+    "t": 1.183,
+    "d": 0.2
+   },
+   {
+    "mot": "Rassure",
+    "t": 2.143,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.783,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76570
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.19,
+  "entendu": "Tu trouves cela difficile à retenir ? Rassure-toi."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Tu peux aussi passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme c'est le plus facile pour toi.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "passer",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 1.042,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche",
+    "t": 1.162,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.442,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.702,
+    "d": 0.2
+   },
+   {
+    "mot": "bras",
+    "t": 1.802,
+    "d": 0.2
+   },
+   {
+    "mot": "droit,",
+    "t": 1.962,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 2.222,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.762,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "droite",
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 3.282,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.522,
+    "d": 0.2
+   },
+   {
+    "mot": "bras",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche,",
+    "t": 3.802,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 4.142,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.722,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.862,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.922,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 4.982,
+    "d": 0.2
+   },
+   {
+    "mot": "facile",
+    "t": 5.142,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.442,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 5.682,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    147008
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.125,
+  "entendu": "Tu peux aussi passer la main gauche sur le bras droit puis la main droite sur le bras gauche comme c'est le plus facile pour toi."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Il y a une seule condition : ne rien oublier, des doigts jusqu'aux coudes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "condition",
+    "t": 0.687,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.747,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "oublier,",
+    "t": 2.307,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.787,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts",
+    "t": 3.407,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 3.867,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 4.117,
+    "d": 0.2
+   },
+   {
+    "mot": "coudes.",
+    "t": 4.367,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112490
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.687,
+  "entendu": "Il y a une seule condition, ne rien oublier des doigts jusqu'au coude."
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Peut-on faire deux prières de suite, sans refaire ces gestes ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Peut",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.199,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.299,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.579,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 0.859,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.299,
+    "d": 0.2
+   },
+   {
+    "mot": "suite,",
+    "t": 1.439,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.159,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire",
+    "t": 2.559,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 2.999,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes",
+    "t": 3.159,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88298
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.679,
+  "entendu": "Peut-on faire deux prières de suite, sans refaire ses gestes ?"
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Non. On les refait pour chaque prière.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 0.877,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.977,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 1.117,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.497,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 1.677,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 1.857,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    60405
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.517,
+  "entendu": "Non, on les refait pour chaque prière."
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Il y a une exception : le malade qui ne peut pas toucher l'eau, quand son mal dure encore à la prière suivante.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.187,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.227,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "exception",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.387,
+    "d": 0.2
+   },
+   {
+    "mot": "malade",
+    "t": 1.487,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.847,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.987,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.107,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.247,
+    "d": 0.2
+   },
+   {
+    "mot": "toucher",
+    "t": 2.447,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.807,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 2.887,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 3.227,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.567,
+    "d": 0.2
+   },
+   {
+    "mot": "mal",
+    "t": 3.767,
+    "d": 0.2
+   },
+   {
+    "mot": "dure",
+    "t": 3.987,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 4.247,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.507,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.687,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 4.807,
+    "d": 0.2
+   },
+   {
+    "mot": "suivante.",
+    "t": 5.127,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139819
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.826,
+  "entendu": "Il y a une exception, le malade qui ne peut pas toucher l'eau quand son mal dure encore à la prière suivante."
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Mais il existe un autre avis : même ce malade refait les gestes pour chaque prière.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.211,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.431,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.771,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.971,
+    "d": 0.2
+   },
+   {
+    "mot": "avis",
+    "t": 1.171,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.831,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.031,
+    "d": 0.2
+   },
+   {
+    "mot": "malade",
+    "t": 2.331,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 2.711,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.091,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes",
+    "t": 3.211,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.611,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 3.751,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.971,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111617
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.651,
+  "entendu": "Mais il existe un autre avis, même ce malade refait les gestes pour chaque prière."
  },
  {
   "id": "t17p0",
@@ -1151,6 +4542,232 @@
   "liaisons_absentes": [],
   "duree": 5.402,
   "entendu": "et ceux qui doivent faire le grand lavage de la leçon 7 après l'intimité ou après les règles."
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "S'ils ne trouvent pas d'eau, ils font les mêmes gestes, et ils peuvent prier.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.207,
+    "d": 0.2
+   },
+   {
+    "mot": "trouvent",
+    "t": 0.347,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.627,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.787,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 0.907,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 1.407,
+    "d": 0.2
+   },
+   {
+    "mot": "font",
+    "t": 1.467,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.667,
+    "d": 0.2
+   },
+   {
+    "mot": "mêmes",
+    "t": 1.787,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes,",
+    "t": 2.027,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.827,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 2.967,
+    "d": 0.2
+   },
+   {
+    "mot": "peuvent",
+    "t": 3.067,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 3.287,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93779
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.907,
+  "entendu": "s'ils ne trouvent pas d'eau, ils font les mêmes gestes et ils peuvent prier."
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et si l'eau arrive plus tard ? Alors, ils font le grand lavage. Mais ils ne refont pas les prières déjà faites.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.368,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 0.528,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive",
+    "t": 0.628,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.048,
+    "d": 0.2
+   },
+   {
+    "mot": "tard",
+    "t": 1.248,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 2.248,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 2.588,
+    "d": 0.2
+   },
+   {
+    "mot": "font",
+    "t": 3.348,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.588,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 3.748,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage.",
+    "t": 3.948,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 4.988,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 5.228,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.408,
+    "d": 0.2
+   },
+   {
+    "mot": "refont",
+    "t": 5.548,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.888,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.048,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 6.168,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 6.568,
+    "d": 0.2
+   },
+   {
+    "mot": "faites.",
+    "t": 6.808,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    176682
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.362,
+  "entendu": "Et si l'eau arrive plus tard, alors ils font le grand lavage. Mais ils ne refont pas les prières déjà faites."
  },
  {
   "id": "t18p0",
@@ -1304,6 +4921,328 @@
   "liaisons_absentes": [],
   "duree": 7.529,
   "entendu": "Parfois, on a déjà prié sans eau et on trouve de l'eau avant la fin du temps de la prière. Trois personnes recommencent alors leur prière."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Le malade qui n'avait personne pour lui donner de l'eau.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "malade",
+    "t": 0.116,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.476,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.616,
+    "d": 0.2
+   },
+   {
+    "mot": "avait",
+    "t": 0.696,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 0.816,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.336,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.656,
+    "d": 0.2
+   },
+   {
+    "mot": "donner",
+    "t": 1.796,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.056,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.236,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 2.356,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    60382
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.516,
+  "entendu": "Le malade qui n'avait personne pour lui donner de l'eau."
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Celui qui avait peur des animaux sauvages, ou d'un autre danger.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.253,
+    "d": 0.2
+   },
+   {
+    "mot": "avait",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "peur",
+    "t": 0.633,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.953,
+    "d": 0.2
+   },
+   {
+    "mot": "animaux",
+    "t": 1.133,
+    "d": 0.2
+   },
+   {
+    "mot": "sauvages,",
+    "t": 1.553,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.213,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.493,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.593,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 2.673,
+    "d": 0.2
+   },
+   {
+    "mot": "danger.",
+    "t": 2.873,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82382
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.433,
+  "entendu": "celui qui avait peur des animaux sauvages ou d'un autre danger."
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Et le voyageur qui espérait arriver à l'eau, mais qui craignait de ne pas y arriver à temps.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "voyageur",
+    "t": 0.229,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.849,
+    "d": 0.2
+   },
+   {
+    "mot": "espérait",
+    "t": 1.009,
+    "d": 0.2
+   },
+   {
+    "mot": "arriver",
+    "t": 1.509,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.809,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.029,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 2.109,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 2.209,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.989,
+    "d": 0.2
+   },
+   {
+    "mot": "craignait",
+    "t": 3.149,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.609,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.689,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.809,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 4.009,
+    "d": 0.2
+   },
+   {
+    "mot": "arriver",
+    "t": 4.129,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.409,
+    "d": 0.2
+   },
+   {
+    "mot": "temps.",
+    "t": 4.629,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116367
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.849,
+  "entendu": "et le voyageur qui espérait arriver à l'eau, mais qui craignait de ne pas y arriver à temps."
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Les autres n'ont rien à refaire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.154,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.414,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 0.594,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 0.655,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.874,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire.",
+    "t": 1.054,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37308
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.554,
+  "entendu": "Les autres n'ont rien à refaire."
  },
  {
   "id": "t19p0",
@@ -1487,6 +5426,393 @@
   "entendu": "Écoute, puis répète, à l'croff."
  },
  {
+  "id": "t19p2",
+  "scene": 19,
+  "texte": "Pendant l'ablution, tu peux passer tes mains mouillées dessus, au lieu de laver tes pieds. C'est une facilité.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pendant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.329,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution,",
+    "t": 0.409,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.209,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 1.269,
+    "d": 0.2
+   },
+   {
+    "mot": "passer",
+    "t": 1.429,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 1.709,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 1.869,
+    "d": 0.2
+   },
+   {
+    "mot": "mouillées",
+    "t": 2.009,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus,",
+    "t": 2.449,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.809,
+    "d": 0.2
+   },
+   {
+    "mot": "lieu",
+    "t": 3.329,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.489,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 3.629,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 3.889,
+    "d": 0.2
+   },
+   {
+    "mot": "pieds.",
+    "t": 3.989,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 4.749,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.949,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.049,
+    "d": 0.2
+   },
+   {
+    "mot": "facilité.",
+    "t": 5.189,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141327
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.889,
+  "entendu": "Pendant l'ablution, tu peux passer tes mains mouillées dessus au lieu de laver tes pieds. C'est une facilité."
+ },
+ {
+  "id": "t20p0",
+  "scene": 20,
+  "texte": "Mais il y a une condition.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.176,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.376,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.476,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.556,
+    "d": 0.2
+   },
+   {
+    "mot": "condition.",
+    "t": 0.696,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    35913
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.496,
+  "entendu": "mais il y a une condition."
+ },
+ {
+  "id": "t20p1",
+  "scene": 20,
+  "texte": "D'abord, tu fais une ablution complète, et tu laves tes pieds. Ensuite, tu mets ces chaussures.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.164,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.964,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.044,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution",
+    "t": 1.445,
+    "d": 0.2
+   },
+   {
+    "mot": "complète,",
+    "t": 1.904,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.944,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.004,
+    "d": 0.2
+   },
+   {
+    "mot": "laves",
+    "t": 3.165,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 3.484,
+    "d": 0.2
+   },
+   {
+    "mot": "pieds.",
+    "t": 3.625,
+    "d": 0.2
+   },
+   {
+    "mot": "Ensuite,",
+    "t": 4.384,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.184,
+    "d": 0.2
+   },
+   {
+    "mot": "mets",
+    "t": 5.365,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 5.615,
+    "d": 0.2
+   },
+   {
+    "mot": "chaussures.",
+    "t": 5.684,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153228
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.385,
+  "entendu": "D'abord, tu fais une ablution complète et tu laves tes pieds, ensuite tu mets ses chaussures."
+ },
+ {
+  "id": "t20p2",
+  "scene": 20,
+  "texte": "Depuis, tu ne les as pas enlevées ? Alors, tu peux passer tes mains mouillées dessus, chez toi comme en voyage.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Depuis,",
+    "t": 0.178,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.038,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.258,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.418,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.578,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.778,
+    "d": 0.2
+   },
+   {
+    "mot": "enlevées",
+    "t": 1.978,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 3.278,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.538,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 3.918,
+    "d": 0.2
+   },
+   {
+    "mot": "passer",
+    "t": 4.058,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 4.338,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 4.538,
+    "d": 0.2
+   },
+   {
+    "mot": "mouillées",
+    "t": 4.718,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus,",
+    "t": 5.138,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 5.478,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 5.938,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 6.198,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 6.438,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 6.558,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    171314
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.138,
+  "entendu": "Depuis, tu ne les as pas enlevées, alors tu peux passer tes mains mouillées dessus chez toi comme en voyage."
+ },
+ {
   "id": "t21p0",
   "scene": 21,
   "texte": "Voici le geste. On commence par le pied droit.",
@@ -1548,6 +5874,684 @@
   "liaisons_absentes": [],
   "duree": 2.701,
   "entendu": "Voici le geste. On commence par le pied droit."
+ },
+ {
+  "id": "t21p1",
+  "scene": 21,
+  "texte": "Pose ta main droite sur le dessus de la chaussure, au bout des orteils, et ta main gauche en dessous. Les orteils, ce sont les doigts de pied.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Pose",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "droite",
+    "t": 0.57,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.83,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.13,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus",
+    "t": 1.25,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.51,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.65,
+    "d": 0.2
+   },
+   {
+    "mot": "chaussure,",
+    "t": 1.81,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "bout",
+    "t": 2.77,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.91,
+    "d": 0.2
+   },
+   {
+    "mot": "orteils,",
+    "t": 3.07,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.53,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 4.07,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 4.23,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche",
+    "t": 4.31,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.57,
+    "d": 0.2
+   },
+   {
+    "mot": "dessous.",
+    "t": 4.79,
+    "d": 0.2
+   },
+   {
+    "mot": "Les",
+    "t": 5.99,
+    "d": 0.2
+   },
+   {
+    "mot": "orteils,",
+    "t": 6.21,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 6.79,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 7.17,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 7.33,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts",
+    "t": 7.43,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 7.63,
+    "d": 0.2
+   },
+   {
+    "mot": "pied.",
+    "t": 7.73,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    195276
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.136,
+  "entendu": "Pose ta main droite sur le dessus de la chaussure, au bout des orteils, et ta main gauche en dessous. Les orteils, ce sont les doigts de pied."
+ },
+ {
+  "id": "t21p2",
+  "scene": 21,
+  "texte": "Fais glisser tes deux mains jusqu'aux chevilles.",
+  "silence": 1,
+  "mots": [
+   {
+    "mot": "Fais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "glisser",
+    "t": 0.211,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.551,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.751,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 1.011,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 1.171,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "chevilles.",
+    "t": 1.671,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    53053
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.211,
+  "entendu": "fait glisser tes deux mains jusqu'au cheville."
+ },
+ {
+  "id": "t21p3",
+  "scene": 21,
+  "texte": "Pour le pied gauche, c'est l'inverse : la main gauche au-dessus, et la main droite en dessous.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "pied",
+    "t": 0.27,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche,",
+    "t": 0.43,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.19,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.25,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.29,
+    "d": 0.2
+   },
+   {
+    "mot": "inverse",
+    "t": 1.37,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.25,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 2.45,
+    "d": 0.2
+   },
+   {
+    "mot": "gauche",
+    "t": 2.63,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus,",
+    "t": 3.11,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.49,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.89,
+    "d": 0.2
+   },
+   {
+    "mot": "main",
+    "t": 4.03,
+    "d": 0.2
+   },
+   {
+    "mot": "droite",
+    "t": 4.17,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.47,
+    "d": 0.2
+   },
+   {
+    "mot": "dessous.",
+    "t": 4.73,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    123606
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.15,
+  "entendu": "Pour le pied gauche, c'est l'inverse, la main gauche au-dessus et la main droite en dessous."
+ },
+ {
+  "id": "t22p0",
+  "scene": 22,
+  "texte": "Et si la chaussure est sale en dessous ? Nettoie-la avant, en la frottant ou en la lavant.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.348,
+    "d": 0.2
+   },
+   {
+    "mot": "chaussure",
+    "t": 0.508,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.988,
+    "d": 0.2
+   },
+   {
+    "mot": "sale",
+    "t": 1.148,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.368,
+    "d": 0.2
+   },
+   {
+    "mot": "dessous",
+    "t": 1.488,
+    "d": 0.2
+   },
+   {
+    "mot": "Nettoie",
+    "t": 2.288,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.588,
+    "d": 0.2
+   },
+   {
+    "mot": "avant,",
+    "t": 2.708,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.328,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.578,
+    "d": 0.2
+   },
+   {
+    "mot": "frottant",
+    "t": 3.828,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.928,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.128,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.378,
+    "d": 0.2
+   },
+   {
+    "mot": "lavant.",
+    "t": 4.628,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114440
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.768,
+  "entendu": "Et si la chaussure est sale en dessous, nettoie-la avant, en l'affrotant ou en l'allavant."
+ },
+ {
+  "id": "t22p1",
+  "scene": 22,
+  "texte": "Pour le dessous, il existe aussi un autre avis : on va des chevilles jusqu'au bout des orteils.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.15,
+    "d": 0.2
+   },
+   {
+    "mot": "dessous,",
+    "t": 0.27,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.13,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 1.23,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 1.57,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.93,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "avis",
+    "t": 2.31,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.15,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 3.35,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.53,
+    "d": 0.2
+   },
+   {
+    "mot": "chevilles",
+    "t": 3.69,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 4.15,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 4.35,
+    "d": 0.2
+   },
+   {
+    "mot": "bout",
+    "t": 4.59,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.77,
+    "d": 0.2
+   },
+   {
+    "mot": "orteils.",
+    "t": 4.93,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135126
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.63,
+  "entendu": "Pour le dessous, il existe aussi un autre avis. On va des chevilles jusqu'au bout des orteils."
+ },
+ {
+  "id": "t22p2",
+  "scene": 22,
+  "texte": "Attention, je te parle ici de cette chaussure en cuir. Pour tes chaussures de tous les jours, pose la question à un imam.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Attention,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 1.193,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 1.313,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 1.493,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.753,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.913,
+    "d": 0.2
+   },
+   {
+    "mot": "chaussure",
+    "t": 2.093,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.613,
+    "d": 0.2
+   },
+   {
+    "mot": "cuir.",
+    "t": 2.733,
+    "d": 0.2
+   },
+   {
+    "mot": "Pour",
+    "t": 3.793,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 3.893,
+    "d": 0.2
+   },
+   {
+    "mot": "chaussures",
+    "t": 4.033,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.433,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 4.553,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.733,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 4.873,
+    "d": 0.2
+   },
+   {
+    "mot": "pose",
+    "t": 5.613,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.733,
+    "d": 0.2
+   },
+   {
+    "mot": "question",
+    "t": 5.873,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.193,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.373,
+    "d": 0.2
+   },
+   {
+    "mot": "imam.",
+    "t": 6.513,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    166870
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.953,
+  "entendu": "Attention, je te parle ici de cette chaussure en cuir. Pour tes chaussures de tous les jours, pose la question à un imam."
  },
  {
   "id": "t23p0",

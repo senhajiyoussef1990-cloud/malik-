@@ -86,6 +86,74 @@
   "entendu": "Bienvenue dans cette deuxième leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Aujourd'hui, nous commençons par le plus important : la foi.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.189,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 0.649,
+    "d": 0.2
+   },
+   {
+    "mot": "commençons",
+    "t": 0.709,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.269,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.509,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.669,
+    "d": 0.2
+   },
+   {
+    "mot": "important",
+    "t": 1.969,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.909,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 3.129,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84227
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.509,
+  "entendu": "Aujourd'hui, nous commençons par le plus important, la foi."
+ },
+ {
   "id": "t01p1",
   "scene": 1,
   "texte": "À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.",
@@ -540,6 +608,160 @@
   "entendu": "C'est une sonne, ce qui est obligatoire, c'est de répondre."
  },
  {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "La foi, où est-elle ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "foi,",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.907,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 1.107,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33762
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.407,
+  "entendu": "La foi ou est-elle ?"
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Elle est d'abord dans le cœur. Le cœur croit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Elle",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.169,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.309,
+    "d": 0.2
+   },
+   {
+    "mot": "abord",
+    "t": 0.449,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.649,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.809,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur.",
+    "t": 0.949,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.789,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 1.989,
+    "d": 0.2
+   },
+   {
+    "mot": "croit.",
+    "t": 2.229,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67178
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.799,
+  "entendu": "Elle est d'abord dans le cœur, le cœur croit."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Ensuite, la langue le dit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ensuite,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.847,
+    "d": 0.2
+   },
+   {
+    "mot": "langue",
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.387,
+    "d": 0.2
+   },
+   {
+    "mot": "dit.",
+    "t": 1.587,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47200
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.967,
+  "entendu": "Ensuite, la langue le dit."
+ },
+ {
   "id": "t03p3",
   "scene": 3,
   "texte": "Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.",
@@ -630,6 +852,510 @@
   ],
   "duree": 4.65,
   "entendu": "Retient cet ordre, le cœur croit et la langue le dit, les deux vont ensemble."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "quoi",
+    "t": 0.359,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.519,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.719,
+    "d": 0.2
+   },
+   {
+    "mot": "croire",
+    "t": 0.879,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 2.059,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 2.239,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.099,
+    "d": 0.2
+   },
+   {
+    "mot": "ange",
+    "t": 3.219,
+    "d": 0.2
+   },
+   {
+    "mot": "Gabriel",
+    "t": 3.339,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.839,
+    "d": 0.2
+   },
+   {
+    "mot": "posé",
+    "t": 3.979,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.319,
+    "d": 0.2
+   },
+   {
+    "mot": "question",
+    "t": 4.439,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 4.819,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 4.999,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 5.729,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 6.195,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 6.661,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 7.126,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    136295
+   ],
+   [
+    true,
+    137495,
+    182210
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.592,
+  "entendu": "Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au prophète."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Le Prophète a répondu en six points.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.586,
+    "d": 0.2
+   },
+   {
+    "mot": "répondu",
+    "t": 0.666,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.106,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 1.226,
+    "d": 0.2
+   },
+   {
+    "mot": "points.",
+    "t": 1.426,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    42858
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.786,
+  "entendu": "Le prophète a répondu en 6 points."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Croire en Dieu.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Croire",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.565,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 0.805,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    29249
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.219,
+  "entendu": "Croire en Dieu."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Croire en ses anges.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Croire",
+    "t": 0.083,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.603,
+    "d": 0.2
+   },
+   {
+    "mot": "anges.",
+    "t": 0.743,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    30797
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.283,
+  "entendu": "croire en ses anges."
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Croire en ses livres.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Croire",
+    "t": 0.075,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.555,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.805,
+    "d": 0.2
+   },
+   {
+    "mot": "livres.",
+    "t": 0.875,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    32529
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.355,
+  "entendu": "croire en ses livres."
+ },
+ {
+  "id": "t04p5",
+  "scene": 4,
+  "texte": "Croire en ses messagers.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Croire",
+    "t": 0.06,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.54,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.79,
+    "d": 0.2
+   },
+   {
+    "mot": "messagers.",
+    "t": 1.04,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    40768
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.699,
+  "entendu": "croire en s'émessager."
+ },
+ {
+  "id": "t04p6",
+  "scene": 4,
+  "texte": "Croire au Jour Dernier.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Croire",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.52,
+    "d": 0.2
+   },
+   {
+    "mot": "Jour",
+    "t": 0.68,
+    "d": 0.2
+   },
+   {
+    "mot": "Dernier.",
+    "t": 0.88,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    38759
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.615,
+  "entendu": "Croire au jour dernier"
+ },
+ {
+  "id": "t04p7",
+  "scene": 4,
+  "texte": "Et croire à la prédestination, du mal comme du bien. C'est-à-dire que rien n'arrive sans que Dieu l'ait décidé.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "croire",
+    "t": 0.169,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.569,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.669,
+    "d": 0.2
+   },
+   {
+    "mot": "prédestination,",
+    "t": 0.749,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.569,
+    "d": 0.2
+   },
+   {
+    "mot": "mal",
+    "t": 2.089,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 2.349,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.569,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 2.729,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.429,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.469,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.529,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.669,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.829,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 3.969,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.249,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive",
+    "t": 4.449,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 4.749,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.949,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 5.149,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.399,
+    "d": 0.2
+   },
+   {
+    "mot": "ait",
+    "t": 5.649,
+    "d": 0.2
+   },
+   {
+    "mot": "décidé.",
+    "t": 5.649,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    145169
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.049,
+  "entendu": "et croire à la prédestination du mal comme du bien, c'est-à-dire que rien n'arrive sans que Dieu les décide."
  },
  {
   "id": "t04p8",
@@ -758,6 +1484,630 @@
   "liaisons_absentes": [],
   "duree": 8.293,
   "entendu": "6 points, donc, nous les étudierons un par un. Aujourd'hui, nous prenons le premier, le plus important, la foi en Dieu."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Que faut-il croire en premier ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.263,
+    "d": 0.2
+   },
+   {
+    "mot": "croire",
+    "t": 0.423,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.783,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 0.883,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    35560
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.482,
+  "entendu": "Que faut-il croire en premier ?"
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Il y a un seul Dieu. Il n'y en a pas d'autre.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.161,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.281,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.361,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 0.581,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.781,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.081,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.181,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.221,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.401,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.521,
+    "d": 0.2
+   },
+   {
+    "mot": "autre.",
+    "t": 2.641,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    73623
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.068,
+  "entendu": "Il y a un seul Dieu, il n'y en a pas d'autre."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "C'est la base. Tout le reste commence ici.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.338,
+    "d": 0.2
+   },
+   {
+    "mot": "base.",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "Tout",
+    "t": 1.478,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.798,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 1.998,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 2.258,
+    "d": 0.2
+   },
+   {
+    "mot": "ici.",
+    "t": 2.678,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77243
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.218,
+  "entendu": "C'est la base. Tout le reste commence ici."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Dieu est unique. Qu'est-ce que cela veut dire ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.323,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 0.663,
+    "d": 0.2
+   },
+   {
+    "mot": "Qu'",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.903,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.943,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.083,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 2.163,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 2.343,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 2.583,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    72561
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.023,
+  "entendu": "Dieu est unique. Qu'est-ce que cela veut dire ?"
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Personne n'est son égal.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Personne",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.564,
+    "d": 0.2
+   },
+   {
+    "mot": "égal.",
+    "t": 0.684,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    26490
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.104,
+  "entendu": "Personne n'est son égal."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Il n'a pas d'enfant, pas de parents, pas d'épouse. Et personne n'est Dieu avec lui.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.126,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.246,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.386,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 0.486,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.466,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.706,
+    "d": 0.2
+   },
+   {
+    "mot": "parents,",
+    "t": 1.846,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.866,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.006,
+    "d": 0.2
+   },
+   {
+    "mot": "épouse.",
+    "t": 3.256,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 3.566,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 4.546,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 5.006,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.306,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 5.366,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.566,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 5.786,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    148949
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.206,
+  "entendu": "Il n'a pas d'enfant, pas de parents, pas d'épouses et personne n'est Dieu avec lui."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Essaie de penser à quelque chose qui lui ressemble. Tu ne trouveras pas : rien ne lui ressemble.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Essaie",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.353,
+    "d": 0.2
+   },
+   {
+    "mot": "penser",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.793,
+    "d": 0.2
+   },
+   {
+    "mot": "quelque",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 1.153,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.593,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.753,
+    "d": 0.2
+   },
+   {
+    "mot": "ressemble.",
+    "t": 1.873,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.893,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.133,
+    "d": 0.2
+   },
+   {
+    "mot": "trouveras",
+    "t": 3.253,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.613,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 4.173,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.493,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 4.673,
+    "d": 0.2
+   },
+   {
+    "mot": "ressemble.",
+    "t": 4.813,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130390
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.433,
+  "entendu": "essaie de penser à quelque chose qui lui ressemble. Tu ne trouveras pas, rien ne lui ressemble."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "C'est ce que dit une sourate très courte et très connue, la sourate cent douze.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.332,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.472,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.632,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 1.192,
+    "d": 0.2
+   },
+   {
+    "mot": "courte",
+    "t": 1.392,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.832,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 1.952,
+    "d": 0.2
+   },
+   {
+    "mot": "connue,",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.912,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 2.992,
+    "d": 0.2
+   },
+   {
+    "mot": "cent",
+    "t": 3.392,
+    "d": 0.2
+   },
+   {
+    "mot": "douze.",
+    "t": 3.492,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95816
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.992,
+  "entendu": "C'est ce que dit une sourate très courte et très connue, la sourate 112."
  },
  {
   "id": "t07p1",
@@ -1084,6 +2434,300 @@
   "entendu": "En voici le sens, dit, il est, Allah, unique, Allah, le seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus, et nul n'est égal à lui."
  },
  {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Implorer, c'est demander de tout son cœur. Tu retrouves ici ce que nous venons de voir : pas d'enfant, pas de père, pas d'égal.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Implorer,",
+    "t": 0.062,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "demander",
+    "t": 0.982,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.282,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 1.482,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.702,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur.",
+    "t": 1.882,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.782,
+    "d": 0.2
+   },
+   {
+    "mot": "retrouves",
+    "t": 2.822,
+    "d": 0.2
+   },
+   {
+    "mot": "ici",
+    "t": 3.242,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.502,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.702,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.842,
+    "d": 0.2
+   },
+   {
+    "mot": "venons",
+    "t": 3.942,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.222,
+    "d": 0.2
+   },
+   {
+    "mot": "voir",
+    "t": 4.342,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.122,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.262,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 5.382,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 6.062,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.182,
+    "d": 0.2
+   },
+   {
+    "mot": "père,",
+    "t": 6.342,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 7.002,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 7.122,
+    "d": 0.2
+   },
+   {
+    "mot": "égal.",
+    "t": 7.222,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    182444
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.602,
+  "entendu": "implorer c'est demander de tout son coeur tu retrouves ici ce que nous venons de voir pas d'enfant pas de père pas d'égal"
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Et depuis quand Dieu existe-t-il ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "depuis",
+    "t": 0.169,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.529,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.849,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 1.129,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 1.469,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.789,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49165
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.049,
+  "entendu": "Et depuis quand Dieu existe-t-il ?"
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Depuis toujours. Il n'a pas de commencement, et il n'a pas de fin.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Depuis",
+    "t": 0.186,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours.",
+    "t": 0.466,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.086,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.246,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.366,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.406,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.546,
+    "d": 0.2
+   },
+   {
+    "mot": "commencement,",
+    "t": 1.646,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.106,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.766,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.866,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.986,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.026,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.186,
+    "d": 0.2
+   },
+   {
+    "mot": "fin.",
+    "t": 3.436,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88923
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.705,
+  "entendu": "Depuis toujours, il n'a pas de commencement et il n'a pas de faim."
+ },
+ {
   "id": "t08p2",
   "scene": 8,
   "texte": "Tout ce que nous voyons autour de nous commence un jour, puis finit. Dieu, non.",
@@ -1347,6 +2991,187 @@
   "entendu": "Encore une fois ? WAHID !"
  },
  {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. Que peut-on savoir de Dieu ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.015,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.475,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.475,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.575,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.755,
+    "d": 0.2
+   },
+   {
+    "mot": "savoir",
+    "t": 1.915,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.215,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.455,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68046
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.835,
+  "entendu": "Quatrième partie, que peut-on savoir de Dieu ?"
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Regarde le ciel, la mer, la vie autour de toi. Ce sont des signes de Dieu. Réfléchir à ses signes, oui.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Regarde",
+    "t": 0.03,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.43,
+    "d": 0.2
+   },
+   {
+    "mot": "ciel,",
+    "t": 0.57,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.31,
+    "d": 0.2
+   },
+   {
+    "mot": "mer,",
+    "t": 1.43,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.15,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 2.23,
+    "d": 0.2
+   },
+   {
+    "mot": "autour",
+    "t": 2.43,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.69,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.65,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.85,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.03,
+    "d": 0.2
+   },
+   {
+    "mot": "signes",
+    "t": 4.17,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.57,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 4.67,
+    "d": 0.2
+   },
+   {
+    "mot": "Réfléchir",
+    "t": 5.93,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.33,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 6.58,
+    "d": 0.2
+   },
+   {
+    "mot": "signes,",
+    "t": 6.58,
+    "d": 0.2
+   },
+   {
+    "mot": "oui.",
+    "t": 7.19,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    180459
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.519,
+  "entendu": "Regarde le ciel, la mer, la vie autour de toi, ce sont des signes de Dieu. Réfléchir à ces signes, oui."
+ },
+ {
   "id": "t10p2",
   "scene": 10,
   "texte": "Mais comprendre comment Dieu est en lui-même, non. Notre esprit ne le peut pas.",
@@ -1438,6 +3263,338 @@
   "liaisons_absentes": [],
   "duree": 4.461,
   "entendu": "mais comprendre comment Dieu étant lui-même, non, notre esprit ne le peut pas."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Imagine une grande forêt, et une seule feuille qui tombe d'un arbre. Qui le sait ?",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Imagine",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "grande",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "forêt,",
+    "t": 0.987,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.627,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.107,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 2.267,
+    "d": 0.2
+   },
+   {
+    "mot": "feuille",
+    "t": 2.507,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.967,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe",
+    "t": 3.147,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.527,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.627,
+    "d": 0.2
+   },
+   {
+    "mot": "arbre.",
+    "t": 3.727,
+    "d": 0.2
+   },
+   {
+    "mot": "Qui",
+    "t": 4.767,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.007,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 5.147,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131098
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.462,
+  "entendu": "Imagine une grande forêt et une seule feuille qui tombe d'un arbre. Qui le sait ?"
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Dieu le sait. Aucune feuille ne tombe sans qu'il la connaisse.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.304,
+    "d": 0.2
+   },
+   {
+    "mot": "sait.",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "Aucune",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "feuille",
+    "t": 1.464,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe",
+    "t": 2.004,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.364,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.504,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.644,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.704,
+    "d": 0.2
+   },
+   {
+    "mot": "connaisse.",
+    "t": 2.844,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    80246
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.344,
+  "entendu": "Dieu le sait, aucune feuille ne tombe sans qu'il la connaisse."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Il sait tout, même les plus petites choses.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "tout,",
+    "t": 0.338,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 0.858,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.258,
+    "d": 0.2
+   },
+   {
+    "mot": "petites",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "choses.",
+    "t": 1.618,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52760
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.198,
+  "entendu": "Il sait tout, même les plus petites choses."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Il sait aussi ce que tu portes en toi. Écoute ce verset de la sourate cinquante.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 0.333,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.533,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.813,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.973,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.113,
+    "d": 0.2
+   },
+   {
+    "mot": "portes",
+    "t": 1.253,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.593,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 1.633,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute",
+    "t": 2.233,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.653,
+    "d": 0.2
+   },
+   {
+    "mot": "verset",
+    "t": 2.793,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.113,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.193,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 3.313,
+    "d": 0.2
+   },
+   {
+    "mot": "cinquante.",
+    "t": 3.653,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102556
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.273,
+  "entendu": "Il sait aussi ce que tu portes en toi. Écoute ce verset de la Sourade 50."
  },
  {
   "id": "t12p1",
@@ -1708,6 +3865,109 @@
   ],
   "duree": 5.079,
   "entendu": "La veine jugulaire, c'est celle du coup. Rien de ce que tu penses ne lui échappe."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Comment connaître Dieu, alors ? Par ses noms. Ce sont les noms les plus beaux. En voici trois.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Comment",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "connaître",
+    "t": 0.22,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.66,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 0.9,
+    "d": 0.2
+   },
+   {
+    "mot": "Par",
+    "t": 1.94,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.28,
+    "d": 0.2
+   },
+   {
+    "mot": "noms.",
+    "t": 2.46,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.18,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.4,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.58,
+    "d": 0.2
+   },
+   {
+    "mot": "noms",
+    "t": 3.7,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.9,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 4.02,
+    "d": 0.2
+   },
+   {
+    "mot": "beaux.",
+    "t": 4.16,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 5.02,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 5.22,
+    "d": 0.2
+   },
+   {
+    "mot": "trois.",
+    "t": 5.52,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    144008
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.0,
+  "entendu": "Comment connaître Dieu alors ? Par ses noms, ce sont les noms les plus beaux, en voici trois."
  },
  {
   "id": "t13p1",
@@ -2080,6 +4340,157 @@
   ],
   "duree": 2.19,
   "entendu": "La seconde, sauf Dieu."
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Donc, il n'y a d'autre divinité que Dieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Donc,",
+    "t": 0.424,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.704,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.984,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.084,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.124,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.184,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 1.434,
+    "d": 0.2
+   },
+   {
+    "mot": "divinité",
+    "t": 1.684,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.044,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 2.204,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61059
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.544,
+  "entendu": "Donc, il n'y a d'autre divinité que Dieu."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Quand entend-on cette phrase ? À plusieurs moments de la vie du musulman.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "entend",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.501,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.661,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 0.841,
+    "d": 0.2
+   },
+   {
+    "mot": "À",
+    "t": 1.701,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 2.081,
+    "d": 0.2
+   },
+   {
+    "mot": "moments",
+    "t": 2.361,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.701,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.881,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 3.001,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.141,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman.",
+    "t": 3.281,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92182
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.841,
+  "entendu": "Quand entend-on cette phrase à plusieurs moments de la vie du musulman ?"
  },
  {
   "id": "t15p1",
