@@ -24,18 +24,32 @@ jobs:
   timbre:
     needs: arabe
     runs-on: ubuntu-22.04
-    timeout-minutes: 90
+    timeout-minutes: 60
+    strategy:
+      matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
     steps:
       - uses: actions/checkout@v4
         with: { ref: islam-malikite }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: |
-          [ "$(python islam/outils/timbre_arabe.py --reste)" = 0 ] && exit 0
+          [ "$(python islam/outils/timbre_arabe.py --reste --part ${{ matrix.part }}/10)" = 0 ] && exit 0
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng libsndfile1 >/dev/null
           python -m pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -q "setuptools<81" chatterbox-tts
-          python islam/outils/timbre_arabe.py
+          python islam/outils/timbre_arabe.py --part ${{ matrix.part }}/10
+      - uses: actions/upload-artifact@v4
+        with: { name: "timbre-${{ matrix.part }}", path: neufs, if-no-files-found: ignore }
+  ranger:
+    needs: timbre
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: islam-malikite }
+      - uses: actions/download-artifact@v4
+        with: { path: islam/cours/arabe_timbre, merge-multiple: true }
+      - run: |
+          python3 islam/outils/timbre_arabe.py --menage
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A islam/cours/arabe_timbre; git diff --cached --quiet && exit 0
           git commit -qm "Mots arabes avec le timbre de la voix française"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite
