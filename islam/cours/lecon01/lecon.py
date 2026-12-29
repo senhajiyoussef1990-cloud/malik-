@@ -132,7 +132,7 @@ dict(p=4, h="Deux règles", e=[
  dict(t="cit", q=1, a="وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا", f="« Répondre au salut est d'obligation divine », et l'adresser le premier est une sunna recommandée.")],
  s="رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »", d=[
  ("Quatrième partie : la pratique. Nous apprenons le salut.", 0.5),
- ("Quand tu rencontres quelqu'un, salue-le le premier. C'est une سُنَّة recommandée.", 0.7),
+ ("Quand tu rencontres quelqu'un, sois le premier à saluer. C'est une سُنَّة recommandée.", 0.7),
  ("Et si c'est lui qui te salue ? Là, tu dois répondre. C'est obligatoire.", 0.9)]),
 dict(p=4, h="Saluer", e=[
  dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="« Que le salut soit sur vous »"), dict(t="rep", q=1)],

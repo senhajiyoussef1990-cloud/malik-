@@ -41,7 +41,7 @@ dict(p=3, h="1. La prière de l'aube", g=[["aube", 1], ["aubeFin", 2]], e=[
  dict(t="pt", q=2, x="Fin : « la clarté brillante qui … accompagne l'apparition du bord du disque solaire »")],
  s=C8, d=[
  ("Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube.", 0.6),
- ("Il fait encore nuit. Puis une première lumière apparaît dans le ciel, à l'Est. C'est l'aurore. Le temps de la prière commence.", 1),
+ ("Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. On l'appelle l'aurore. Le temps de la prière commence.", 1),
  ("Il se termine quand il fait bien clair, et que le bord du soleil va se montrer.", 0.8),
  ("Mais le mieux, c'est de prier au début.", 0.9)]),
 dict(p=3, h="Une astuce : regarder l'ombre", g=[["midi", 1], ["ombre1", 3]], e=[

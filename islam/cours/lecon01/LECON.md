@@ -110,7 +110,7 @@ Voici maintenant l'ordre de nos leçons. D'abord la foi : ce que la bouche expri
 
 **Deux règles**
 
-Quatrième partie : la pratique. Nous apprenons le salut. Quand tu rencontres quelqu'un, salue-le le premier. C'est une سُنَّة recommandée. Et si c'est lui qui te salue ? Là, tu dois répondre. C'est obligatoire.
+Quatrième partie : la pratique. Nous apprenons le salut. Quand tu rencontres quelqu'un, sois le premier à saluer. C'est une سُنَّة recommandée. Et si c'est lui qui te salue ? Là, tu dois répondre. C'est obligatoire.
 
 *Source : رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »*
 

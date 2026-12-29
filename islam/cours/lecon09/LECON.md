@@ -43,7 +43,7 @@ Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi
 
 **1. La prière de l'aube**
 
-Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube. Il fait encore nuit. Puis une première lumière apparaît dans le ciel, à l'Est. C'est l'aurore. Le temps de la prière commence. Il se termine quand il fait bien clair, et que le bord du soleil va se montrer. Mais le mieux, c'est de prier au début.
+Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube. Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. On l'appelle l'aurore. Le temps de la prière commence. Il se termine quand il fait bien clair, et que le bord du soleil va se montrer. Mais le mieux, c'est de prier au début.
 
 *Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
 
