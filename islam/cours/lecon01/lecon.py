@@ -38,23 +38,32 @@ dict(p=1, h="Pour qui ce livre a-t-il été écrit ?", e=[
  ("Ce livre s'appelle الرِّسَالَة. Il est fait pour ceux qui commencent, petits et grands.", 0.6),
  ("Plus de mille ans après, on apprend encore avec lui. Et c'est ce que nous allons faire ensemble.", 0.6),
  ("Maintenant, place au cours ! Je vais t'expliquer avec des mots simples. Les mots exacts du livre seront à l'écran, avec la page.", 0.9)]),
+dict(p=1, h="Deux marques de respect", e=[
+ dict(t="lig", q=0, a="سُبْحَانَهُ وَتَعَالَى", f="Après le nom d'Allah", s="Gloire à lui, le Très-Haut"),
+ dict(t="lig", q=1, a="صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ", f="Après le nom de Muhammad", s="Que Dieu le bénisse et lui accorde le salut"),
+ dict(t="lig", q=2, a="عَلَيْهِ السَّلَام", f="Une formule plus courte", s="Que la paix soit sur lui")],
+ s="Formules employées dans le texte arabe de la رِسَالَة", d=[
+ ("Avant de continuer, voici deux marques de respect. Quand on dit اللَّه, on ajoute : سُبْحَانَهُ وَتَعَالَى. C'est-à-dire : gloire à lui, le Très-Haut.", 0.7),
+ ("Quand on dit مُحَمَّد, on ajoute : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. C'est-à-dire : que Dieu le bénisse et lui accorde le salut.", 0.7),
+ ("On entend aussi une formule plus courte : عَلَيْهِ السَّلَام. Que la paix soit sur lui.", 0.7),
+ ("Tu entendras ces mots dans nos leçons.", 0.9)]),
 dict(p=1, h="Deux mots à connaître", e=[
  dict(t="lig", q=1, a="الوَاجِب", f="L'obligation", s="Ce que l'on doit faire"),
  dict(t="lig", q=2, a="السُّنَّة", f="La sunna", s="Ce que faisait le Prophète, et que l'on suit")],
  s="رِسَالَة, introduction de l'auteur, p. 10-11. "+B, d=[
- ("Avant de continuer, voici deux mots importants. Tu les entendras dans toutes nos leçons.", 0.5),
+ ("Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons.", 0.5),
  ("Le premier est الوَاجِب, l'obligation.", 0.5),
  ("Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.", 0.9)]),
 dict(p=1, h="1. L'obligation", e=[
  dict(t="mot", q=0, a="الوَاجِب", f="« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »")],
  s="Note du livre, p. 10. "+B, d=[
- ("الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.", 0.7),
+ ("الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", 0.7),
  ("Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé.", 0.7),
  ("Par exemple, les cinq prières de chaque jour.", 0.9)]),
 dict(p=1, h="2. La sunna", e=[
  dict(t="mot", q=0, a="السُّنَّة", f="« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »")],
  s="Note du livre, p. 11. "+B, d=[
- ("La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire.", 0.7),
+ ("La سُنَّة, c'est ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, faisait souvent, devant tout le monde, sans que ce soit obligatoire.", 0.7),
  ("Alors, nous le faisons aussi, pour suivre son exemple.", 0.9)]),
 dict(p=1, h="Pour bien retenir", e=[
  dict(t="lig", q=1, a="وَاجِب", f="Répondre au salut", s="C'est obligatoire"),
@@ -71,7 +80,7 @@ dict(p=2, h="Le savoir, dans le Coran", e=[
  ("Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.", 0.9),
  ("@096001-096005", 1.2),
  ("En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »", 1),
- ("Retiens ceci : c'est اللَّه qui a appris à l'homme ce qu'il ne savait pas.", 0.9)]),
+ ("Retiens ceci : c'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui a appris à l'homme ce qu'il ne savait pas.", 0.9)]),
 dict(p=2, h="« La plus méritoire des œuvres »", e=[
  dict(t="cit", q=1, a="وَالعِلْمُ أَفْضَلُ الأَعْمَالِ", f="« S'adonner à la science est la plus méritoire des œuvres. »"),
  dict(t="cit", q=2, a="وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا", f="« La science est un guide qui conduit au bien. »")],

@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette troisième leçon.
 
-Comment connaît-on le message de Dieu ? C'est ce que nous allons découvrir aujourd'hui. À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.
+اللَّه, سُبْحَانَهُ وَتَعَالَى, a parlé aux hommes. Mais comment ? C'est ce que nous allons découvrir aujourd'hui. À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.
 
 
 ### 1. Rappel
@@ -34,7 +34,7 @@ Et le Coran ? Voici ce qu'il faut croire. C'est la parole de Dieu. Le ciel, la t
 
 **À quoi sert ce Livre ?**
 
-À quoi sert ce Livre ? Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître. Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.
+À quoi sert ce Livre ? Dieu l'a révélé à son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Révéler, c'est faire connaître. Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -64,7 +64,7 @@ Le mot de cette leçon est رَسُول. Il veut dire : envoyé, messager. Écou
 
 **Le dernier des prophètes**
 
-Quatrième partie. Qui est le dernier de ces envoyés ? C'est مُحَمَّد. Après lui, il n'y a plus de prophète. Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.
+Quatrième partie. Qui est le dernier de ces envoyés ? C'est مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète. Tu te souviens de cette prière ? On l'ajoute toujours après son nom. Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -76,7 +76,7 @@ C'est écrit dans le Coran, dans la sourate trente-trois. Écoute. [Coran 33:40,
 
 **Sa mission**
 
-Quelle est la mission du Prophète ? Dieu l'a envoyé annoncer une bonne nouvelle. Il l'a aussi envoyé avertir. Avertir, c'est prévenir. Il appelle les gens à la religion de Dieu. Il est comme une lampe allumée dans la nuit : une lumière qui montre le chemin.
+Quelle est la mission du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ? Dieu l'a envoyé annoncer une bonne nouvelle. Il l'a aussi envoyé avertir. Avertir, c'est prévenir. Il appelle les gens à la religion de Dieu. Il est comme une lampe allumée dans la nuit : une lumière qui montre le chemin.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -85,7 +85,7 @@ Quelle est la mission du Prophète ? Dieu l'a envoyé annoncer une bonne nouvell
 
 **Le Messager de Dieu**
 
-Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète. أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois. رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول. La seconde moitié veut donc dire : je témoigne que مُحَمَّد est le Messager de Dieu.
+Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois. رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول. La seconde moitié veut donc dire : je témoigne que مُحَمَّد est le Messager de Dieu.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -115,7 +115,7 @@ Tu retrouveras ces mots tous les jours. D'abord, dans l'appel à la prière. Ce 
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Le Coran est-il la parole d'un homme ? [silence 4 s] Non. C'est la parole de Dieu. Deuxième question. Que veut dire le mot رَسُول ? [silence 4 s] Envoyé, messager. Troisième question. Y a-t-il un nouveau prophète après مُحَمَّد ? [silence 4 s] Non. Il est le dernier.
+Terminons par trois questions. Première question. Le Coran est-il la parole d'un homme ? [silence 4 s] Non. C'est la parole de Dieu. Deuxième question. Que veut dire le mot رَسُول ? [silence 4 s] Envoyé, messager. Troisième question. Après مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, y a-t-il un nouveau prophète ? [silence 4 s] Non. Il est le dernier.
 
 *Source : Réponses : رِسَالَة, chapitre 1, p. 15 et 17*
 

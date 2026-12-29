@@ -39,7 +39,7 @@ dict(p=3, h="Pas d'acte sans intention", e=[
 dict(p=3, h="Une parole du Prophète", e=[
  dict(t="cit", q=1, a="", f="« Les actions ne valent que par les intentions qui les motivent. Chacun ne sera rétribué que selon son intention. »")],
  s="Hadith rapporté par al-Boukhari et Mouslim, cité en note, رِسَالَة, p. 20", d=[
- ("Deux personnes font le même geste. L'une le fait pour Dieu, l'autre pour être vue. Est-ce la même chose ?", 0.8),
+ ("Deux personnes font le même geste. L'une le fait pour اللَّه, سُبْحَانَهُ وَتَعَالَى, l'autre pour être vue. Est-ce la même chose ?", 0.8),
  ("Non. Le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, nous a appris que chacun reçoit selon son intention.", 0.9)]),
 dict(p=3, h="Le mot à retenir", e=[
  dict(t="mot", q=0, a="نِيَّة", f="l'intention"), dict(t="rep", q=1)],
@@ -71,12 +71,12 @@ dict(p=4, h="Les compagnons du Prophète", e=[
  dict(t="lig", q=3, a="عُثْمَانُ", f="Le troisième calife", s=""),
  dict(t="lig", q=4, a="عَلِيٌّ", f="Le quatrième calife", s="")],
  s=C1 % 21, d=[
- ("Parlons enfin des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Voici les quatre meilleurs, dans l'ordre.", 0.5),
+ ("Parlons enfin des compagnons : ceux qui ont vu le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et ont cru en lui. Voici les quatre meilleurs, dans l'ordre.", 0.5),
  ("أَبُو بَكْرٍ.", 0.5),
  ("ثُمَّ عُمَرُ.", 0.5),
  ("ثُمَّ عُثْمَانُ.", 0.5),
  ("ثُمَّ عَلِيٌّ.", 0.7),
- ("Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Que Dieu les garde tous.", 0.5),
+ ("Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Que Dieu les garde tous.", 0.5),
  ("Des compagnons, on ne parle qu'en bien, et avec respect.", 0.7),
  ("Bravo ! Tu as maintenant les bases de la foi.", 0.9)]),
 dict(p=5, h="Avant de manger ou de boire", e=[

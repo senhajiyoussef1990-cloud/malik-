@@ -28,7 +28,7 @@ La foi, où est-elle ? Elle est d'abord dans le cœur. Le cœur croit. Ensuite, 
 
 **Les six articles de la foi**
 
-Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Le Prophète a répondu en six points. Croire en Dieu. Croire en ses anges. Croire en ses livres. Croire en ses messagers. Croire au Jour Dernier. Et croire à la prédestination, du mal comme du bien. C'est-à-dire que rien n'arrive sans que Dieu l'ait décidé. Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, le plus important : la foi en Dieu.
+Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Il a répondu en six points. Croire en اللَّه, سُبْحَانَهُ وَتَعَالَى. Croire en ses anges. Croire en ses livres. Croire en ses messagers. Croire au Jour Dernier. Et croire à la prédestination, du mal comme du bien. C'est-à-dire que rien n'arrive sans que Dieu l'ait décidé. Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, le plus important : la foi en Dieu.
 
 *Source : Hadith cité en note, رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 

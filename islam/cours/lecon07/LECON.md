@@ -67,7 +67,7 @@ Et toi, qui viens de te convertir ? Bienvenue ! Toi aussi, tu fais ce grand lava
 
 **D'autres moments**
 
-On se lave aussi à d'autres moments. Pour la prière du vendredi, le livre dit d'abord qu'il est obligatoire. Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète. Et pour les deux fêtes, il est recommandé. Mais il n'est pas obligatoire.
+On se lave aussi à d'autres moments. Pour la prière du vendredi, le livre dit d'abord qu'il est obligatoire. Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Et pour les deux fêtes, il est recommandé. Mais il n'est pas obligatoire.
 
 *Source : رِسَالَة. Chapitre 40, texte arabe : سُنَّة. La traduction Bercher écrit : « pratique traditionnelle »*
 

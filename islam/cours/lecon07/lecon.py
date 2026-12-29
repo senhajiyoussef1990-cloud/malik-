@@ -75,7 +75,7 @@ dict(p=3, h="D'autres moments", e=[
  s="رِسَالَة. Chapitre 40, texte arabe : سُنَّة. La traduction Bercher écrit : « pratique traditionnelle »", d=[
  ("On se lave aussi à d'autres moments.", 0.4),
  ("Pour la prière du vendredi, le livre dit d'abord qu'il est obligatoire.", 0.6),
- ("Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète.", 0.7),
+ ("Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", 0.7),
  ("Et pour les deux fêtes, il est recommandé. Mais il n'est pas obligatoire.", 0.9)]),
 dict(p=4, h="1. Se préparer", e=[
  dict(t="pt", q=1, x="« aucune parole et aucun acte ne valent que par l'intention » (chapitre 1)"),

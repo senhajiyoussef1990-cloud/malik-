@@ -28,7 +28,7 @@ Deuxième partie. Le premier mot de cette leçon est التَّيَمُّم. C'e
 
 **Une facilité donnée par Dieu**
 
-Cette facilité vient du Coran. Quand on ne trouve pas d'eau, Dieu dit de prendre une terre pure. Et il explique pourquoi. « اللَّه ne veut pas vous imposer quelque gêne, mais Il veut vous purifier. » Dieu ne veut donc pas te rendre la vie difficile.
+Cette facilité vient du Coran. Quand on ne trouve pas d'eau, اللَّه, سُبْحَانَهُ وَتَعَالَى, dit de prendre une terre pure. Et il explique pourquoi. « اللَّه ne veut pas vous imposer quelque gêne, mais Il veut vous purifier. » Dieu ne veut donc pas te rendre la vie difficile.
 
 *Source : Coran, sourate 5, verset 6. Trad. M. Hamidullah*
 

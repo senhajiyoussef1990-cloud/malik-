@@ -25,7 +25,7 @@ dict(p=2, h="Le mot à retenir", e=[
 dict(p=2, h="Une facilité donnée par Dieu", e=[
  dict(t="cit", q=1, f="« Allah ne veut pas vous imposer quelque gêne, mais Il veut vous purifier. »")],
  s="Coran, sourate 5, verset 6. Trad. M. Hamidullah", d=[
- ("Cette facilité vient du Coran. Quand on ne trouve pas d'eau, Dieu dit de prendre une terre pure. Et il explique pourquoi.", 0.6),
+ ("Cette facilité vient du Coran. Quand on ne trouve pas d'eau, اللَّه, سُبْحَانَهُ وَتَعَالَى, dit de prendre une terre pure. Et il explique pourquoi.", 0.6),
  ("« اللَّه ne veut pas vous imposer quelque gêne, mais Il veut vous purifier. »", 0.7),
  ("Dieu ne veut donc pas te rendre la vie difficile.", 0.9)]),
 dict(p=2, h="Premier cas : pas d'eau en voyage", e=[

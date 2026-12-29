@@ -84,13 +84,13 @@ dict(p=3, h="Sans gaspiller", e=[
  s="رِسَالَة, chapitre 3, p. 24. Texte arabe : سُنَّة. La traduction Bercher écrit : « recommandé »", d=[
  ("Mais attention : on ne gaspille pas !", 0.6),
  ("Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة.", 0.6),
- ("Tu te souviens de ce mot ? C'est ce que faisait le Prophète, et que l'on suit.", 0.9)]),
+ ("Tu te souviens de ce mot ? C'est ce que faisait le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et que l'on suit.", 0.9)]),
 dict(p=4, h="Avant de commencer", e=[
  dict(t="cit", q=2, a="فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ", f="« la perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met »"),
  dict(t="pt", q=3, x="« … d'après certains savants, prononcer le nom de Dieu. Mais d'autres ont estimé que ce n'était pas chose approuvable. »")],
  s=C4 % "26 et 28", d=[
  ("Quatrième partie : les gestes. Avant de toucher l'eau, il y a une chose à faire, dans ton cœur : l'intention.", 0.6),
- ("Tu ne te laves pas seulement pour être propre. Tu te laves pour Dieu.", 0.6),
+ ("Tu ne te laves pas seulement pour être propre. Tu te laves pour اللَّه, سُبْحَانَهُ وَتَعَالَى.", 0.6),
  ("Et plus ton intention est bonne, plus ce que tu fais est bien fait.", 0.7),
  ("Faut-il dire بِسْمِ اللَّهِ avant de commencer ? Certains savants le demandent. D'autres ne l'approuvent pas.", 0.9)]),
 dict(p=4, h="1. Les mains", g=[["mains", 0]], e=[
@@ -172,7 +172,7 @@ dict(p=5, h="La parole d'après", e=[
  ("Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète.", 0.6),
  ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 10),
  ("Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé.", 0.7),
- ("Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.", 0.9)]),
+ ("Écoute ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.", 0.9)]),
 dict(p=5, h="Une demande à Dieu", e=[
  dict(t="mot", q=1, a="اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ<br>وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ", f="« fais que je sois du nombre des repentants et des purifiés »")],
  s=C4 % "27-28" + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[

@@ -79,7 +79,7 @@ Troisième partie : l'eau. Quelle eau peux-tu utiliser ? L'eau de la pluie, l'ea
 
 **Sans gaspiller**
 
-Mais attention : on ne gaspille pas ! Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة. Tu te souviens de ce mot ? C'est ce que faisait le Prophète, et que l'on suit.
+Mais attention : on ne gaspille pas ! Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة. Tu te souviens de ce mot ? C'est ce que faisait le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et que l'on suit.
 
 *Source : رِسَالَة, chapitre 3, p. 24. Texte arabe : سُنَّة. La traduction Bercher écrit : « recommandé »*
 
@@ -88,7 +88,7 @@ Mais attention : on ne gaspille pas ! Prendre peu d'eau, et bien se laver quand 
 
 **Avant de commencer**
 
-Quatrième partie : les gestes. Avant de toucher l'eau, il y a une chose à faire, dans ton cœur : l'intention. Tu ne te laves pas seulement pour être propre. Tu te laves pour Dieu. Et plus ton intention est bonne, plus ce que tu fais est bien fait. Faut-il dire بِسْمِ اللَّهِ avant de commencer ? Certains savants le demandent. D'autres ne l'approuvent pas.
+Quatrième partie : les gestes. Avant de toucher l'eau, il y a une chose à faire, dans ton cœur : l'intention. Tu ne te laves pas seulement pour être propre. Tu te laves pour اللَّه, سُبْحَانَهُ وَتَعَالَى. Et plus ton intention est bonne, plus ce que tu fais est bien fait. Faut-il dire بِسْمِ اللَّهِ avant de commencer ? Certains savants le demandent. D'autres ne l'approuvent pas.
 
 *Source : رِسَالَة, chapitre 4, p. 26 et 28. Trad. L. Bercher, revue par M. Zawi*
 
@@ -163,7 +163,7 @@ Bravo, tu connais maintenant les sept gestes ! Mais est-ce qu'ils sont tous obli
 
 **La parole d'après**
 
-Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé. Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.
+Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé. Écoute ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.
 
 *Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 

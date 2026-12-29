@@ -10,7 +10,7 @@
  ],
  "recitations": [
   {
-   "apres": "t09p1",
+   "apres": "t10p1",
    "verset": "096001-096005",
    "silence": 1.2
   }
@@ -30,11 +30,15 @@
   "المُوَطَّأ": "al-Mouwatta’",
   "الوَاجِب": "al-wâjib",
   "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "سُنَّة": "sounna",
+  "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "salla Llâhou ‘alayhi wa sallam",
   "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا": "talabou l-‘ilmi farîdatoun ‘âmmatoun yahmilouhâ man qâma bihâ",
+  "عَلَيْهِ السَّلَام": "‘alayhi s-salâm",
   "عِلْم": "‘ilm",
   "مَالِك": "Mâlik",
   "مَالِكُ بْنُ أَنَس": "Mâlikou bnou Anas",
+  "مُحَمَّد": "Mouhammad",
   "وَاجِب": "wâjib",
   "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ": "wa ‘lam anna khayra l-qouloûbi aw‘âhâ li l-khayr",
   "وَالعِلْمُ أَفْضَلُ الأَعْمَالِ": "wa l-‘ilmou afdalou l-a‘mâl",
@@ -133,6 +137,34 @@
     }
    ],
    "s": "Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 1,
+   "h": "Deux marques de respect",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "سُبْحَانَهُ وَتَعَالَى",
+     "f": "Après le nom d'Allah",
+     "s": "Gloire à lui, le Très-Haut"
+    },
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+     "f": "Après le nom de Muhammad",
+     "s": "Que Dieu le bénisse et lui accorde le salut"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "عَلَيْهِ السَّلَام",
+     "f": "Une formule plus courte",
+     "s": "Que la paix soit sur lui"
+    }
+   ],
+   "s": "Formules employées dans le texte arabe de la رِسَالَة"
   },
   {
    "p": 1,

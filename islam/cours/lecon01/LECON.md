@@ -27,21 +27,27 @@ Pourquoi a-t-il écrit ce livre ? Un enseignant de Tunis le lui a demandé. Il a
 
 *Source : Avant-propos, p. 7. رِسَالَة, postface. Trad. L. Bercher, revue par M. Zawi*
 
+**Deux marques de respect**
+
+Avant de continuer, voici deux marques de respect. Quand on dit اللَّه, on ajoute : سُبْحَانَهُ وَتَعَالَى. C'est-à-dire : gloire à lui, le Très-Haut. Quand on dit مُحَمَّد, on ajoute : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. C'est-à-dire : que Dieu le bénisse et lui accorde le salut. On entend aussi une formule plus courte : عَلَيْهِ السَّلَام. Que la paix soit sur lui. Tu entendras ces mots dans nos leçons.
+
+*Source : Formules employées dans le texte arabe de la رِسَالَة*
+
 **Deux mots à connaître**
 
-Avant de continuer, voici deux mots importants. Tu les entendras dans toutes nos leçons. Le premier est الوَاجِب, l'obligation. Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.
+Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons. Le premier est الوَاجِب, l'obligation. Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.
 
 *Source : رِسَالَة, introduction de l'auteur, p. 10-11. Trad. L. Bercher, revue par M. Zawi*
 
 **1. L'obligation**
 
-الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète. Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé. Par exemple, les cinq prières de chaque jour.
+الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé. Par exemple, les cinq prières de chaque jour.
 
 *Source : Note du livre, p. 10. Trad. L. Bercher, revue par M. Zawi*
 
 **2. La sunna**
 
-La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire. Alors, nous le faisons aussi, pour suivre son exemple.
+La سُنَّة, c'est ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, faisait souvent, devant tout le monde, sans que ce soit obligatoire. Alors, nous le faisons aussi, pour suivre son exemple.
 
 *Source : Note du livre, p. 11. Trad. L. Bercher, revue par M. Zawi*
 
@@ -56,7 +62,7 @@ Prenons un exemple, que nous verrons à la fin de cette leçon : le salut. Répo
 
 **Le savoir, dans le Coran**
 
-Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu. Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Retiens ceci : c'est اللَّه qui a appris à l'homme ce qu'il ne savait pas.
+Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu. Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Retiens ceci : c'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui a appris à l'homme ce qu'il ne savait pas.
 
 *Source : Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah*
 

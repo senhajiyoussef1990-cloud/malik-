@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quatrième leçon.
 
-Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ? À la fin de cette leçon, tu connaîtras la réponse de l'islam, et tu sauras demander pardon à Dieu en arabe.
+Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ? À la fin de cette leçon, tu connaîtras la réponse de l'islam, et tu sauras demander pardon, en arabe, à اللَّه, سُبْحَانَهُ وَتَعَالَى.
 
 
 ### 1. Rappel
@@ -109,7 +109,7 @@ Et si ma faute est trop grande ? Ne désespère jamais de la miséricorde de Die
 
 **Demander pardon**
 
-Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi. À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
+Voici des mots que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi. À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
 
 *Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 

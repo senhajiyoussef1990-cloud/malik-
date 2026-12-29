@@ -43,7 +43,7 @@ Troisième partie : l'intention. C'est une règle que nous retrouverons partout.
 
 **Une parole du Prophète**
 
-Deux personnes font le même geste. L'une le fait pour Dieu, l'autre pour être vue. Est-ce la même chose ? Non. Le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, nous a appris que chacun reçoit selon son intention.
+Deux personnes font le même geste. L'une le fait pour اللَّه, سُبْحَانَهُ وَتَعَالَى, l'autre pour être vue. Est-ce la même chose ? Non. Le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, nous a appris que chacun reçoit selon son intention.
 
 *Source : Hadith rapporté par al-Boukhari et Mouslim, cité en note, رِسَالَة, p. 20*
 
@@ -76,7 +76,7 @@ Le croyant sait aussi qu'il n'est jamais seul. Chacun a des anges gardiens, qui 
 
 **Les compagnons du Prophète**
 
-Parlons enfin des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Voici les quatre meilleurs, dans l'ordre. أَبُو بَكْرٍ. ثُمَّ عُمَرُ. ثُمَّ عُثْمَانُ. ثُمَّ عَلِيٌّ. Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Que Dieu les garde tous. Des compagnons, on ne parle qu'en bien, et avec respect. Bravo ! Tu as maintenant les bases de la foi.
+Parlons enfin des compagnons : ceux qui ont vu le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et ont cru en lui. Voici les quatre meilleurs, dans l'ordre. أَبُو بَكْرٍ. ثُمَّ عُمَرُ. ثُمَّ عُثْمَانُ. ثُمَّ عَلِيٌّ. Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Que Dieu les garde tous. Des compagnons, on ne parle qu'en bien, et avec respect. Bravo ! Tu as maintenant les bases de la foi.
 
 *Source : رِسَالَة, chapitre 1, p. 21. Trad. L. Bercher, revue par M. Zawi*
 

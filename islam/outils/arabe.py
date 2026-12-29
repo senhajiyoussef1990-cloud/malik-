@@ -11,7 +11,7 @@ def ecrit(t):
     t = re.sub(r"ة[\u064b-\u0652]*$", "هْ", t.strip(" ،"))
     return {"أَشْهَدُ": "أَشْهَدُو"}.get(t, t)          # sinon la voix s'arrête à « ach-had »
 def reglage(t):
-    voix = "ar-YE-SalehNeural" if "الل" in re.sub(r"[\u064b-\u0670]", "", t) else "ar-SA-HamedNeural"      # Hamed dit « allèh »
+    voix = "ar-YE-SalehNeural" if re.search("الل|سبحان", re.sub(r"[\u064b-\u0670]", "", t)) else "ar-SA-HamedNeural"      # Hamed dit « allèh »
     return voix, f"-{LENT_MOT if len(t.split()) < 3 else LENT_PHRASE}%", ecrit(t)
 def fichier(t): return DOSSIER / (hashlib.md5("|".join(reglage(t.strip(" ،"))).encode()).hexdigest()[:12] + ".mp3")
 def textes():
