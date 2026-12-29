@@ -33,6 +33,7 @@
   "سُنَّة": "sounna",
   "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا": "talabou l-‘ilmi farîdatoun ‘âmmatoun yahmilouhâ man qâma bihâ",
   "عِلْم": "‘ilm",
+  "مَالِك": "Mâlik",
   "مَالِكُ بْنُ أَنَس": "Mâlikou bnou Anas",
   "وَاجِب": "wâjib",
   "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ": "wa ‘lam anna khayra l-qouloûbi aw‘âhâ li l-khayr",
@@ -97,11 +98,11 @@
      "q": 0,
      "a": "ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ",
      "f": "Son nom",
-     "s": "Mort en 996 (an 386 du calendrier musulman)"
+     "s": "Né vers 922, mort en 996 (an 386 du calendrier musulman)"
     },
     {
      "t": "lig",
-     "q": 2,
+     "q": 1,
      "a": "القَيْرَوَان",
      "f": "Sa ville",
      "s": "Au dixième siècle, l'un des foyers du monde islamique"
@@ -127,7 +128,7 @@
     },
     {
      "t": "cit",
-     "q": 3,
+     "q": 2,
      "f": "« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. »"
     }
    ],
@@ -227,7 +228,7 @@
     },
     {
      "t": "cit",
-     "q": 3,
+     "q": 2,
      "a": "وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا",
      "f": "« La science est un guide qui conduit au bien. »"
     }
@@ -245,7 +246,7 @@
     },
     {
      "t": "cit",
-     "q": 3,
+     "q": 2,
      "f": "Bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. »"
     }
    ],
@@ -263,7 +264,7 @@
     },
     {
      "t": "cit",
-     "q": 4,
+     "q": 2,
      "f": "« …sauf en ce qui concerne les connaissances indispensables à tout fidèle. »"
     }
    ],
@@ -292,22 +293,22 @@
    "e": [
     {
      "t": "tri",
-     "q": 1,
+     "q": 0,
      "m": [
       [
        "الأَلْسِنَة",
        "« ce que les langues<br>doivent prononcer »",
-       2
+       1
       ],
       [
        "القُلُوب",
        "« ce que les cœurs<br>doivent croire »",
-       3
+       2
       ],
       [
        "الجَوَارِح",
        "« ce que les membres<br>doivent faire »",
-       4
+       3
       ]
      ]
     }
@@ -326,7 +327,7 @@
     },
     {
      "t": "cit",
-     "q": 4,
+     "q": 2,
      "f": "« Ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »"
     }
    ],

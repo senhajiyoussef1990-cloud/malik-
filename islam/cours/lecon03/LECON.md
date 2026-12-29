@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette troisième leçon.
 
-Nous continuons le premier chapitre de notre livre, celui de la foi. À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.
+Comment connaît-on le message de Dieu ? C'est ce que nous allons découvrir aujourd'hui. À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.
 
 
 ### 1. Rappel
@@ -22,19 +22,19 @@ D'abord, deux questions sur la leçon précédente. Que veut dire cette phrase :
 
 **Dieu parle**
 
-Deuxième partie : la parole de Dieu. Le livre commence par un exemple. كَلَّمَ مُوسَى بِكَلَامِهِ. « Il a parlé à Moïse avec Sa Parole. » Moïse, que la paix soit sur lui, est un prophète, c'est-à-dire un homme envoyé par Dieu. Et Dieu lui a parlé.
+Deuxième partie : la parole de Dieu. Dieu a-t-il déjà parlé à un homme ? Oui. Il a parlé à Moïse, que la paix soit sur lui. Moïse est un prophète, c'est-à-dire un homme envoyé par Dieu.
 
 *Source : رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi*
 
 **Le Coran**
 
-Et le Coran ? Voici ce qu'il faut croire. وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ. « Le Coran est la parole de Dieu, non point créée. » Le ciel, la terre, les hommes ont été créés. La parole de Dieu, non. C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.
+Et le Coran, qu'est-ce que c'est ? C'est la parole de Dieu. Le ciel, la terre, les hommes ont été créés. Mais la parole de Dieu n'est pas créée. C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.
 
 *Source : رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi*
 
 **À quoi sert ce Livre ?**
 
-Un peu plus loin, l'auteur explique à quoi sert ce Livre. وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ. « Dieu a révélé à son Prophète son Livre plein de sagesse. » Révéler, c'est faire connaître. « Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. » En mots simples : le Coran explique la religion, et il montre le bon chemin.
+À quoi sert ce Livre ? Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître. Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -43,7 +43,7 @@ Un peu plus loin, l'auteur explique à quoi sert ce Livre. وَأَنْزَلَ 
 
 **Pourquoi des envoyés ?**
 
-Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ? البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ. C'est lui « qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. » Autrement dit : quand le message est arrivé, personne ne peut plus dire : je ne savais pas.
+Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ? Pour que les hommes connaissent son message, et qu'ils en soient responsables. Quand le message est arrivé, personne ne peut plus dire : je ne savais pas.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -64,19 +64,19 @@ Le mot de cette leçon est رَسُول. Il veut dire : envoyé, messager. Écou
 
 **Le dernier des prophètes**
 
-Quatrième partie. Qui est le dernier de ces envoyés ? ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ. Dieu « a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. » Il est donc le dernier prophète. Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.
+Quatrième partie. Qui est le dernier de ces envoyés ? C'est مُحَمَّد. Après lui, il n'y a plus de prophète. Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
 **Ce que dit le Coran**
 
-La note du livre renvoie ici à un verset de la sourate trente-trois. Écoute. [Coran 33:40, récité par Saad Al-Ghamidi] En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout. Après lui, il n'y a donc plus de nouveau prophète.
+C'est écrit dans le Coran, dans la sourate trente-trois. Écoute. [Coran 33:40, récité par Saad Al-Ghamidi] En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout. Après lui, il n'y a donc plus de nouveau prophète.
 
 *Source : Coran, sourate 33, verset 40. Traduction citée en note, رِسَالَة, p. 17 ; fin : M. Hamidullah*
 
 **Sa mission**
 
-Quelle est sa mission ? Le livre reprend ici les mots du Coran. Dieu l'a envoyé « pour annoncer la bonne nouvelle. » « Pour avertir. » Avertir, c'est prévenir. « Pour appeler à la religion de Dieu. » Et il le compare à « un lumineux flambeau » : une lumière qui montre le chemin.
+Quelle est la mission du Prophète ? Dieu l'a envoyé annoncer une bonne nouvelle. Il l'a aussi envoyé avertir. Avertir, c'est prévenir. Il appelle les gens à la religion de Dieu. Il est comme une lampe allumée dans la nuit : une lumière qui montre le chemin.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -85,7 +85,7 @@ Quelle est sa mission ? Le livre reprend ici les mots du Coran. Dieu l'a envoyé
 
 **Le Messager de Dieu**
 
-Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète. أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois. رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول. Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est le Messager de Dieu. »
+Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète. أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois. رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول. La seconde moitié veut donc dire : je témoigne que مُحَمَّد est le Messager de Dieu.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -149,6 +149,7 @@ Pour la prochaine fois, voici ton travail. Répète la شَهَادَة, moitié
 
 ## À demander au relecteur
 
+- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - La shahada est donnée dans sa forme courte, avec les mots de l'appel à la prière (chapitre 9, p. 32) ; le « et » (وَ) entre les deux moitiés n'est pas dans ce passage du livre. La forme longue du tachahhoud est seulement annoncée. Cela convient-il ?
 - La leçon ne dit pas que prononcer la shahada avec foi fait entrer dans l'islam, ni comment se passe une conversion. Faut-il l'ajouter, et avec quels mots ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?

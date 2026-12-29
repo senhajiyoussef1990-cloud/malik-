@@ -1,0 +1,22 @@
+name: Islam — essai de timbre arabe
+on:
+  push:
+    branches: [islam-malikite]
+    paths: ['islam/outils/timbre_arabe.py', '.github/workflows/islam-essai.yml']
+permissions: { contents: write }
+jobs:
+  essai:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1 >/dev/null
+          python -m pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q "setuptools<81" chatterbox-tts
+          python islam/outils/timbre_arabe.py
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A islam/cours/essai; git diff --cached --quiet && exit 0
+          git commit -qm "Essai : arabe avec le timbre de la voix française"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite

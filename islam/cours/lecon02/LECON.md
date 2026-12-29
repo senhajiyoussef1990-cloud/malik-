@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette deuxième leçon.
 
-Aujourd'hui, nous ouvrons le premier chapitre de notre livre. Il parle de la foi. À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.
+Aujourd'hui, nous commençons par le plus important : la foi. À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.
 
 
 ### 1. Rappel
@@ -22,13 +22,13 @@ D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut di
 
 **Croire et dire**
 
-Ouvrons le livre. Le titre du premier chapitre annonce de quoi il s'agit. Ce sont des « propositions que la bouche doit exprimer et auxquelles le cœur doit croire. » Ce sont donc des choses que l'on dit, et que l'on croit. Et voici les premiers mots du chapitre. الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ. « La croyance, que le cœur doit contenir et la bouche proclamer. » Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.
+La foi, où est-elle ? Elle est d'abord dans le cœur. Le cœur croit. Ensuite, la langue le dit. Retiens cet ordre : le cœur croit, et la langue le dit. Les deux vont ensemble.
 
 *Source : رِسَالَة, chapitre 1, titre et premières lignes, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
 **Les six articles de la foi**
 
-Mais que contient cette foi ? Une note du livre rappelle une célèbre conversation. L'ange Gabriel interroge le Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Il lui demande ce qu'est la foi. La réponse tient en six points. « La foi consiste à croire en Dieu. » « Ses anges. » « Ses livres. » « Ses messagers. » Au « Jour Dernier. » Et « à croire à la prédestination, du mal comme du bien. » C'est-à-dire que rien n'arrive sans que Dieu l'ait décidé. Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, le plus important : la foi en Dieu.
+Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Le Prophète a répondu en six points. Croire en Dieu. Croire en ses anges. Croire en ses livres. Croire en ses messagers. Croire au Jour Dernier. Et croire à la prédestination, du mal comme du bien. C'est-à-dire que rien n'arrive sans que Dieu l'ait décidé. Six points, donc. Nous les étudierons un par un. Aujourd'hui, nous prenons le premier, le plus important : la foi en Dieu.
 
 *Source : Hadith cité en note, رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
@@ -37,25 +37,25 @@ Mais que contient cette foi ? Une note du livre rappelle une célèbre conversat
 
 **La première phrase**
 
-Que faut-il croire en premier ? Écoute la première affirmation du livre. أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ. « Dieu est une divinité unique. » Et : « il n'y en a point d'autre. » Une divinité, c'est ce que l'on adore. Retiens bien cela : il y a un seul Dieu. Tout le reste commence ici.
+Que faut-il croire en premier ? Il y a un seul Dieu. Il n'y en a pas d'autre. C'est la base. Tout le reste commence ici.
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
 **Rien ne lui est comparable**
 
-L'auteur précise aussitôt ce que veut dire « unique ». وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ. « Il n'a point de pareil, point d'égal, point de fils ni de père, point de compagne et point d'associé. » En mots simples : personne ne lui ressemble. Il n'a pas d'enfant, pas de parents, pas d'épouse. Et personne n'est Dieu avec lui. La note du livre cite ici le Coran, dans la sourate quarante-deux : « Rien n'est à Sa semblance. » C'est-à-dire : rien ne lui ressemble.
+Dieu est unique. Qu'est-ce que cela veut dire ? Personne n'est son égal. Il n'a pas d'enfant, pas de parents, pas d'épouse. Et personne n'est Dieu avec lui. Essaie de penser à quelque chose qui lui ressemble. Tu ne trouveras pas : rien ne lui ressemble.
 
 *Source : رِسَالَة, chapitre 1, p. 13. Coran 42:11, cité en note. Trad. L. Bercher, revue par M. Zawi*
 
 **La sourate 112**
 
-D'où viennent ces paroles ? Du Coran. Une note du livre renvoie ici à la sourate cent douze. Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran. [Coran 112:1-4, récité par Saad Al-Ghamidi] En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. » Implorer, c'est demander de tout son cœur. Et tu retrouves ici la phrase du livre : pas d'enfant, pas de père, pas d'égal.
+C'est ce que dit une sourate très courte et très connue, la sourate cent douze. Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran. [Coran 112:1-4, récité par Saad Al-Ghamidi] En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. » Implorer, c'est demander de tout son cœur. Tu retrouves ici ce que nous venons de voir : pas d'enfant, pas de père, pas d'égal.
 
 *Source : Coran, sourate 112, versets 1 à 4. Trad. M. Hamidullah. Citée en note, رِسَالَة, p. 13*
 
 **Sans début et sans fin**
 
-Le livre continue. لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ. « Il n'a point de commencement, ni de fin. » Tout ce que nous voyons autour de nous commence un jour, puis finit. Dieu, non.
+Et depuis quand Dieu existe-t-il ? Depuis toujours. Il n'a pas de commencement, et il n'a pas de fin. Tout ce que nous voyons autour de nous commence un jour, puis finit. Dieu, non.
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
@@ -70,25 +70,25 @@ Le mot de cette leçon est وَاحِد. Il veut dire : un, unique. Écoute, pui
 
 **Réfléchir à ses signes**
 
-Quatrième partie. Que peut-on savoir de Dieu ? L'auteur donne une règle. يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ. « Ceux qui réfléchissent tirent un enseignement de ses signes. Ils ne peuvent approfondir son essence. » En mots simples : regarder les signes de Dieu, et réfléchir, oui. Mais comprendre comment Dieu est en lui-même, non. Notre esprit ne le peut pas.
+Quatrième partie. Que peut-on savoir de Dieu ? Regarde le ciel, la mer, la vie autour de toi. Ce sont des signes de Dieu. Réfléchir à ses signes, oui. Mais comprendre comment Dieu est en lui-même, non. Notre esprit ne le peut pas.
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
 **Il sait tout**
 
-Le livre parle ensuite de ce que Dieu sait, avec une image très simple. « Aucune feuille ne tombe sans qu'il la connaisse. » Ce sont presque les mots du Coran, dans la sourate six. Dieu sait tout, même les plus petites choses.
+Imagine une grande forêt, et une seule feuille qui tombe d'un arbre. Qui le sait ? Dieu le sait. Aucune feuille ne tombe sans qu'il la connaisse. Il sait tout, même les plus petites choses.
 
 *Source : رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi*
 
 **Il sait ce que chacun porte en lui**
 
-Dieu sait aussi ce que chacun porte en lui. L'auteur reprend ici un verset de la sourate cinquante. Écoute. [Coran 50:16, récité par Saad Al-Ghamidi] En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. » La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.
+Il sait aussi ce que tu portes en toi. Écoute ce verset de la sourate cinquante. [Coran 50:16, récité par Saad Al-Ghamidi] En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. » La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.
 
 *Source : Coran, sourate 50, verset 16. Trad. M. Hamidullah. Cité en note, رِسَالَة, p. 14*
 
 **Les noms les plus beaux**
 
-Comment connaître Dieu, alors ? Par ses noms. Le livre dit qu'à lui « appartiennent les noms les plus beaux ». En voici trois, tirés de cette page. السَّمِيع. L'Entendant. البَصِير. Le Voyant. القَدِير. Le Tout-Puissant.
+Comment connaître Dieu, alors ? Par ses noms. Ce sont les noms les plus beaux. En voici trois. السَّمِيع. L'Entendant. البَصِير. Le Voyant. القَدِير. Le Tout-Puissant.
 
 *Source : رِسَالَة, chapitre 1, p. 13-14. Trad. L. Bercher, revue par M. Zawi*
 
@@ -97,13 +97,13 @@ Comment connaître Dieu, alors ? Par ses noms. Le livre dit qu'à lui « apparti
 
 **La phrase qui résume tout**
 
-Cinquième partie : la pratique. Le cœur croit en un seul Dieu. Que dit la langue ? لَا إِلَٰهَ إِلَّا اللَّهُ. Cette phrase a deux moitiés. La première : il n'y a pas de divinité. La seconde : sauf Dieu. Notre livre la traduit par ces mots : « Il n'y a d'autre divinité que Dieu. »
+Cinquième partie : la pratique. Le cœur croit en un seul Dieu. Que dit la langue ? لَا إِلَٰهَ إِلَّا اللَّهُ. Cette phrase a deux moitiés. La première : il n'y a pas de divinité. La seconde : sauf Dieu. Donc, il n'y a d'autre divinité que Dieu.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **Quand la dit-on ?**
 
-Le livre la cite à plusieurs moments de la vie du musulman. Elle termine l'appel à la prière. Elle est recommandée après les prières, à la fin des formules de louange. Et on la dit auprès de celui qui va mourir, pour la lui rappeler.
+Quand entend-on cette phrase ? À plusieurs moments de la vie du musulman. Elle termine l'appel à la prière. Elle est recommandée après les prières, à la fin des formules de louange. Et on la dit auprès de celui qui va mourir, pour la lui rappeler.
 
 *Source : رِسَالَة. Trad. L. Bercher, revue par M. Zawi*
 
@@ -161,6 +161,7 @@ Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'app
 
 ## À demander au relecteur
 
+- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - La phrase de l'unicité est dite par un vrai lecteur, non nommé (recueil Hisn al-Mouslim, archive.org). Sa lecture convient-elle à un cours malikite ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?
 - Le chapitre dit aussi que Dieu « est sur Son Trône ». Les savants malikites expliquent cette phrase de plusieurs façons : la leçon n'en parle pas. Faut-il l'aborder, et comment ?

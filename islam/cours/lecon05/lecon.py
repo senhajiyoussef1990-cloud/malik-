@@ -8,9 +8,8 @@ dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>
  ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
  ("Bienvenue dans cette cinquième leçon.", .8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 5", x="La foi,<br>en paroles et en actes", s="Lecture guidée de la رِسَالَة, fin du chapitre 1")], d=[
- ("Avec cette leçon, nous terminons le premier chapitre de notre livre.", .5),
- ("À la fin, tu sauras ce qu'est la foi, et tu connaîtras trois formules à dire chaque jour.", .9)]),
-
+ ("Avec cette leçon, nous terminons la première partie de notre cours : la foi.", 0.5),
+ ("À la fin, tu sauras ce qu'est la foi, et tu connaîtras trois formules à dire chaque jour.", 0.9)]),
 dict(p=1, h="Rappel de la leçon 4", e=[
  dict(t="qu", q=1, r=2, x="Que veut dire le mot التَّوْبَة ?", y="Le repentir"),
  dict(t="qu", q=3, r=4, x="Que pèseront les balances, au Jour Dernier ?", y="Les actions des hommes")],
@@ -18,98 +17,92 @@ dict(p=1, h="Rappel de la leçon 4", e=[
  ("D'abord, deux questions sur la leçon précédente.", .5),
  ("Que veut dire le mot التَّوْبَة ?", 4.0), ("Le repentir.", .8),
  ("Et que pèseront les balances, au Jour Dernier ?", 4.0), ("Les actions des hommes.", .9)]),
-
 dict(p=2, h="Trois parties", e=[
- dict(t="tri", q=1, m=[("قَوْلٌ بِاللِّسَانِ", "« en paroles »", 3), ("إِخْلَاصٌ بِالقَلْبِ", "« en dévotion<br>du cœur »", 4), ("عَمَلٌ بِالجَوَارِحِ", "« en actes<br>des membres »", 5)])],
+ dict(t="tri", q=0, m=[("قَوْلٌ بِاللِّسَانِ", "« en paroles »", 1), ("إِخْلَاصٌ بِالقَلْبِ", "« en dévotion<br>du cœur »", 2), ("عَمَلٌ بِالجَوَارِحِ", "« en actes<br>des membres »", 3)])],
  s=C1 % 20, d=[
- ("Deuxième partie : qu'est-ce que la foi ? La réponse du livre tient en une ligne.", .5),
- ("وَأَنَّ الإِيمَانَ قَوْلٌ بِاللِّسَانِ وَإِخْلَاصٌ بِالقَلْبِ وَعَمَلٌ بِالجَوَارِحِ.", .8),
- ("La foi consiste, dit le livre, en trois choses.", .5),
- ("« En paroles. » C'est ce que dit la langue.", .5),
- ("« En dévotion du cœur. » C'est la sincérité : on croit pour de vrai.", .5),
- ("« En actes des membres. » C'est ce que fait le corps.", .7),
- ("Tu reconnais ces trois mots : la langue, le cœur, les membres. C'était déjà le plan de la leçon un.", .9)]),
+ ("Deuxième partie : qu'est-ce que la foi ? Ce sont trois choses.", 0.6),
+ ("Des paroles. C'est ce que dit ta langue.", 0.5),
+ ("Un cœur sincère. C'est-à-dire que tu crois pour de vrai.", 0.5),
+ ("Et des actes. C'est ce que fait ton corps.", 0.7),
+ ("Tu reconnais ces trois mots : la langue, le cœur, les membres. C'était déjà le plan de la leçon un.", 0.9)]),
 dict(p=2, h="Elle augmente, elle diminue", e=[
  dict(t="cit", q=1, a="يَزِيدُ بِزِيَادَةِ الأَعْمَالِ<br>وَيَنْقُصُ بِنَقْصِهَا", f="« elle augmente ou diminue en proportion des œuvres »")],
  s=C1 % 20, d=[
- ("La foi reste-t-elle toujours la même ? Non.", .4),
- ("يَزِيدُ بِزِيَادَةِ الأَعْمَالِ وَيَنْقُصُ بِنَقْصِهَا.", .8),
- ("« Elle augmente ou diminue en proportion des œuvres. »", .7),
- ("Quand on fait le bien, la foi grandit. Quand on le fait moins, elle baisse. Ne t'étonne donc pas de la sentir changer.", .9)]),
-
+ ("La foi reste-t-elle toujours la même ? Non.", 0.4),
+ ("Quand on fait le bien, la foi grandit. Quand on le fait moins, elle baisse. Ne t'étonne donc pas de la sentir changer.", 0.9)]),
 dict(p=3, h="Pas d'acte sans intention", e=[
  dict(t="cit", q=1, a="وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ", f="« aucune parole et aucun acte ne valent que par l'intention »")],
  s=C1 % 20, d=[
- ("Troisième partie : l'intention. Voici une règle que nous retrouverons partout.", .5),
- ("وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ.", .8),
- ("« Aucune parole et aucun acte ne valent que par l'intention. »", .7),
- ("L'intention, c'est ce que l'on veut vraiment, au fond de soi.", .9)]),
+ ("Troisième partie : l'intention. C'est une règle que nous retrouverons partout.", 0.5),
+ ("Ce que tu dis et ce que tu fais ne valent que par ton intention.", 0.7),
+ ("L'intention, c'est ce que tu veux vraiment, au fond de toi.", 0.9)]),
 dict(p=3, h="Une parole du Prophète", e=[
  dict(t="cit", q=1, a="", f="« Les actions ne valent que par les intentions qui les motivent. Chacun ne sera rétribué que selon son intention. »")],
  s="Hadith rapporté par al-Boukhari et Mouslim, cité en note, رِسَالَة, p. 20", d=[
- ("La note du livre rappelle ici une parole célèbre du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", .5),
- ("« Les actions ne valent que par les intentions qui les motivent. Chacun ne sera rétribué que selon son intention. »", .8),
- ("Être rétribué, c'est recevoir ce que l'on mérite. Deux personnes font le même geste. L'une le fait pour Dieu, l'autre pour être vue. Leur acte n'a pas la même valeur.", .9)]),
+ ("Deux personnes font le même geste. L'une le fait pour Dieu, l'autre pour être vue. Est-ce la même chose ?", 0.8),
+ ("Non. Le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, nous a appris que chacun reçoit selon son intention.", 0.9)]),
 dict(p=3, h="Le mot à retenir", e=[
  dict(t="mot", q=0, a="نِيَّة", f="l'intention"), dict(t="rep", q=1)],
  s="Mot tiré du passage lu, رِسَالَة, chapitre 1", d=[
  ("Le mot de cette leçon est نِيَّة. C'est l'intention.", .8),
  ("Écoute, puis répète : نِيَّة.", 3.0), ("Encore une fois : نِيَّة.", 3.0)]),
-
 dict(p=4, h="La faute n'efface pas la foi", e=[
  dict(t="cit", q=1, a="وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ<br>مِنْ أَهْلِ القِبْلَةِ", f="« le péché ne suffit point à rendre les Musulmans infidèles »")],
  s=C1 % 20, d=[
- ("Quatrième partie : quelques points auxquels croit le musulman. Commençons par celui qui rassure beaucoup de monde.", .5),
- ("وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ.", .8),
- ("« Le péché ne suffit point à rendre les Musulmans infidèles. »", .7),
- ("Un péché, c'est une faute. Le musulman qui en commet une reste donc musulman. Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.", .9)]),
+ ("Quatrième partie : ce que croit le musulman. Voici une chose qui rassure beaucoup de monde.", 0.5),
+ ("Un musulman fait un péché, c'est-à-dire une faute. Est-il encore musulman ? Oui.", 0.7),
+ ("Il lui reste à se repentir, comme nous l'avons vu dans la leçon quatre.", 0.9)]),
 dict(p=4, h="La parole ferme", e=[
  dict(t="cit", q=0, a="يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّـٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ ۝٢٧", f="« Allah affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. Tandis qu'Il égare les injustes. Et Allah fait ce qu'Il veut. »", qf=1)],
  s="Coran, sourate 14, verset 27. Trad. M. Hamidullah. Cité dans la رِسَالَة, p. 20-21", d=[
- ("Le livre cite ensuite un verset de la sourate quatorze. Écoute.", .9),
+ ("Et qu'est-ce qui rend le croyant solide ? Écoute ce verset de la sourate quatorze.", 0.9),
  ("@014027", 1.2),
- ("En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. »", .6),
- ("Affermir, c'est rendre solide. Et quelle est cette parole ferme ? La note du livre répond : لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.", .9)]),
+ ("En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. »", 0.6),
+ ("Affermir, c'est rendre solide. Et quelle est cette parole ferme ? C'est لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.", 0.9)]),
 dict(p=4, h="Les anges qui écrivent", e=[
  dict(t="cit", q=1, a="وَأَنَّ عَلَى العِبَادِ حَفَظَةً<br>يَكْتُبُونَ أَعْمَالَهُمْ", f="« toutes créatures ont des gardiens qui enregistrent leurs actions »")],
  s=C1 % 21, d=[
- ("Le croyant sait aussi qu'il n'est jamais seul.", .4),
- ("وَأَنَّ عَلَى العِبَادِ حَفَظَةً يَكْتُبُونَ أَعْمَالَهُمْ.", .8),
- ("« Toutes créatures ont des gardiens qui enregistrent leurs actions. »", .7),
- ("Ces gardiens sont des anges. Ce qu'ils écrivent, c'est le livre que chacun recevra au Jour Dernier.", .9)]),
+ ("Le croyant sait aussi qu'il n'est jamais seul.", 0.4),
+ ("Chacun a des anges gardiens, qui écrivent ce qu'il fait.", 0.7),
+ ("Ce qu'ils écrivent, c'est le livre que chacun recevra au Jour Dernier.", 0.9)]),
 dict(p=4, h="Les compagnons du Prophète", e=[
  dict(t="lig", q=1, a="أَبُو بَكْرٍ", f="Le premier calife", s=""),
  dict(t="lig", q=2, a="عُمَرُ", f="Le deuxième calife", s=""),
  dict(t="lig", q=3, a="عُثْمَانُ", f="Le troisième calife", s=""),
  dict(t="lig", q=4, a="عَلِيٌّ", f="Le quatrième calife", s="")],
  s=C1 % 21, d=[
- ("Enfin, le livre parle des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Il cite les quatre meilleurs, dans cet ordre.", .5),
- ("أَبُو بَكْرٍ.", .5), ("ثُمَّ عُمَرُ.", .5), ("ثُمَّ عُثْمَانُ.", .5), ("ثُمَّ عَلِيٌّ.", .7),
- ("Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Le livre ajoute pour eux cette prière : « que Dieu les garde tous. »", .5),
- ("Des compagnons, dit le livre, on ne parle que « très élogieusement » : en bien, et avec respect.", .7),
- ("Le premier chapitre est terminé. Tu as maintenant les bases de la foi.", .9)]),
-
+ ("Parlons enfin des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Voici les quatre meilleurs, dans l'ordre.", 0.5),
+ ("أَبُو بَكْرٍ.", 0.5),
+ ("ثُمَّ عُمَرُ.", 0.5),
+ ("ثُمَّ عُثْمَانُ.", 0.5),
+ ("ثُمَّ عَلِيٌّ.", 0.7),
+ ("Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Que Dieu les garde tous.", 0.5),
+ ("Des compagnons, on ne parle qu'en bien, et avec respect.", 0.7),
+ ("Bravo ! Tu as maintenant les bases de la foi.", 0.9)]),
 dict(p=5, h="Avant de manger ou de boire", e=[
  dict(t="mot", q=1, a="بِسْمِ اللَّهِ", f="« au nom de Dieu »"), dict(t="rep", q=2)],
  s="رِسَالَة, chapitre 42, p. 129. " + B + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
- ("Cinquième partie : la pratique. La foi se dit avec la langue. Voici donc trois formules de tous les jours.", .5),
- ("Avant de manger ou de boire, dit le livre, tu dois prononcer ces mots : بِسْمِ اللَّهِ. « Au nom de Dieu. »", .8),
- ("À toi. Répète : بِسْمِ اللَّهِ.", 3.5), ("Encore une fois : بِسْمِ اللَّهِ.", 3.5),
- ("Et l'on prend la nourriture « avec la main droite. »", .9)]),
+ ("Cinquième partie : la pratique. La foi se dit avec la langue. Voici donc trois formules de tous les jours.", 0.5),
+ ("Avant de manger ou de boire, tu dois dire : بِسْمِ اللَّهِ. Au nom de Dieu.", 0.8),
+ ("À toi. Répète : بِسْمِ اللَّهِ.", 3.5),
+ ("Encore une fois : بِسْمِ اللَّهِ.", 3.5),
+ ("Et tu prends la nourriture avec la main droite.", 0.9)]),
 dict(p=5, h="Après avoir mangé", e=[
  dict(t="mot", q=1, a="الحَمْدُ لِلَّهِ", f="« Louange à Dieu »"), dict(t="rep", q=2)],
  s="رِسَالَة, chapitre 42, p. 129. " + B, d=[
- ("Quand tu as fini, tu remercies Dieu.", .4),
- ("Tu dis : الحَمْدُ لِلَّهِ. « Louange à Dieu. »", .8),
- ("À toi. Répète : الحَمْدُ لِلَّهِ.", 3.5), ("Encore une fois : الحَمْدُ لِلَّهِ.", 3.5)]),
+ ("Quand tu as fini, tu remercies Dieu.", 0.4),
+ ("Tu dis : الحَمْدُ لِلَّهِ. Louange à Dieu.", 0.8),
+ ("À toi. Répète : الحَمْدُ لِلَّهِ.", 3.5),
+ ("Encore une fois : الحَمْدُ لِلَّهِ.", 3.5)]),
 dict(p=5, h="Quand quelqu'un éternue", e=[
  dict(t="lig", q=0, a="الحَمْدُ لِلَّهِ", f="« Louange à Dieu »", s="Dit par celui qui éternue"),
  dict(t="lig", q=1, a="يَرْحَمُكَ اللَّهُ", f="« Dieu te fasse miséricorde ! »", s="Répondu par celui qui l'entend"),
  dict(t="rep", q=2)],
  s="رِسَالَة, chapitre 45, p. 135. " + B + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
- ("Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ.", .8),
- ("Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. « Dieu te fasse miséricorde ! » C'est-à-dire : que Dieu soit bon avec toi.", .8),
- ("À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ.", 3.5), ("Encore une fois : يَرْحَمُكَ اللَّهُ.", 3.5)]),
+ ("Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ.", 0.8),
+ ("Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. C'est-à-dire : que Dieu te fasse miséricorde, qu'il soit bon avec toi.", 0.8),
+ ("À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ.", 3.5),
+ ("Encore une fois : يَرْحَمُكَ اللَّهُ.", 3.5)]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Quelles sont les trois parties de la foi ?", y="La parole, le cœur, les actes"),
  dict(t="qu", q=3, r=4, x="Que veut dire le mot نِيَّة ?", y="L'intention"),
@@ -148,7 +141,8 @@ SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du do
 > بِسْمِ اللَّهِ
 > الحَمْدُ لِلَّهِ
 > يَرْحَمُكَ اللَّهُ'''
-RELECTEUR = '''- وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ : nous avons mis les voyelles en pensant au verbe sous-entendu (« ne sont complets »). Est-ce la bonne lecture ?
+RELECTEUR = '''- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
+- وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ : nous avons mis les voyelles en pensant au verbe sous-entendu (« ne sont complets »). Est-ce la bonne lecture ?
 - « La faute n'efface pas la foi » : la leçon ne parle pas du péché que l'on tient pour permis, ni de l'association (chirk). Faut-il le préciser ?
 - Points du livre laissés de côté : le bassin, les martyrs, l'épreuve de la tombe, l'ange de la mort, l'obéissance aux chefs, les innovations. Convient-il d'en parler plus tard ?
 - « La parole ferme » expliquée par لَا إِلَٰهَ إِلَّا اللَّهُ vient de la note 2 de la page 21. « Ce qu'ils écrivent, c'est le livre que chacun recevra » vient de la note 2 de la page 19.

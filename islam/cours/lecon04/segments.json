@@ -20,7 +20,7 @@
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin de cette leçon, tu sauras ce que répond notre livre, et tu apprendras une phrase pour demander pardon à Dieu.",
+  "texte": "À la fin de cette leçon, tu connaîtras la réponse de l'islam, et tu sauras demander pardon à Dieu en arabe.",
   "silence": 0.9
  },
  {
@@ -56,31 +56,19 @@
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie : l'Heure. C'est ainsi que le livre appelle le Jour Dernier.",
-  "silence": 0.5
+  "texte": "Deuxième partie : l'Heure. C'est un autre nom du Jour Dernier.",
+  "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا.",
-  "silence": 0.8
+  "texte": "Ce jour viendra, c'est sûr. Il n'y a aucun doute.",
+  "silence": 0.7
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "« L'Heure arrivera inéluctablement. »",
-  "silence": 0.6
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "En mots simples : ce jour viendra, c'est sûr. Le texte arabe le dit : il n'y a là aucun doute.",
-  "silence": 0.6
- },
- {
-  "id": "t03p4",
-  "scene": 3,
-  "texte": "Et quand viendra-t-elle ? Le livre ne donne pas de date.",
+  "texte": "Et quand viendra-t-il ? Aucune date n'est donnée.",
   "silence": 0.9
  },
  {
@@ -92,49 +80,31 @@
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "وَأَنَّ اللَّهَ يَبْعَثُ مَنْ يَمُوتُ كَمَا بَدَأَهُمْ يَعُودُونَ.",
-  "silence": 0.8
+  "texte": "Dieu ressuscitera les morts : ils reviendront à la vie.",
+  "silence": 0.7
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "« Dieu ressuscitera les morts. » « Ils redeviendront tels qu'il les avait créés. »",
-  "silence": 0.7
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Ressusciter, c'est revenir à la vie. Celui qui nous a créés une première fois nous fera revenir.",
+  "texte": "Est-ce difficile à croire ? Il nous a créés une première fois. Il nous fera revenir.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie : le jugement. Le livre dit que nos actions seront pesées.",
-  "silence": 0.5
+  "texte": "Troisième partie : le jugement. Au marché, on pèse les fruits avec une balance. Et ce jour-là, que va-t-on peser ?",
+  "silence": 0.7
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ.",
-  "silence": 0.8
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "« Les balances seront disposées pour peser les actions des hommes. »",
-  "silence": 0.7
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "En mots simples : tout ce que l'on a fait sera pesé.",
+  "texte": "Nos actions. Tout ce que nous avons fait sera pesé.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Même un tout petit geste ? Le livre cite ici la sourate quatre-vingt-dix-neuf. Écoute, en suivant le texte à l'écran.",
+  "texte": "Même un tout petit geste ? Écoute ces deux versets de la sourate quatre-vingt-dix-neuf, en suivant le texte à l'écran.",
   "silence": 0.9
  },
  {
@@ -158,19 +128,13 @@
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ.",
-  "silence": 0.8
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "« Les hommes recevront les feuillets où sont inscrites leurs actions. » Un feuillet, c'est une page.",
+  "texte": "Il recevra des pages, où ses actions sont inscrites.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "La note du livre cite la sourate quatre-vingt-quatre. Écoute.",
+  "texte": "Et comment recevra-t-on ce livre ? Écoute ces versets de la sourate quatre-vingt-quatre.",
   "silence": 0.9
  },
  {
@@ -188,43 +152,31 @@
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "خَلَقَ الجَنَّةَ فَأَعَدَّهَا دَارَ خُلُودٍ لِأَوْلِيَائِهِ.",
-  "silence": 0.8
+  "texte": "Dieu l'a créé, et il l'a préparé pour ses fidèles.",
+  "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Dieu « a créé le Paradis et l'a réservé comme éternelle demeure pour ses fidèles. »",
-  "silence": 0.6
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "En arabe, le Paradis se dit الجَنَّة. Une demeure éternelle, c'est une maison où l'on reste pour toujours.",
+  "texte": "En arabe, on dit الجَنَّة. C'est une maison où l'on reste pour toujours.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Puis le livre parle de l'Enfer.",
-  "silence": 0.4
+  "texte": "Il y a aussi l'Enfer.",
+  "silence": 0.5
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "وَخَلَقَ النَّارَ فَأَعَدَّهَا دَارَ خُلُودٍ لِمَنْ كَفَرَ بِهِ.",
-  "silence": 0.8
+  "texte": "Dieu l'a créé pour ceux qui ne croient pas en lui, et qui s'écartent de la voie droite.",
+  "silence": 0.7
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Dieu « a créé l'Enfer », pour « ceux qui ne croient point en Lui et qui s'écartent de la voie droite. »",
-  "silence": 0.7
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Le livre le dit clairement, et nous te le lisons tel quel. Mais le juge, c'est Dieu. Ce n'est pas nous.",
+  "texte": "Mais le juge, c'est Dieu. Ce n'est pas nous.",
   "silence": 0.9
  },
  {
@@ -236,43 +188,25 @@
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ.",
-  "silence": 0.8
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "« Son franchissement par les hommes est fonction de leurs œuvres. » En mots simples : chacun passera selon ce qu'il a fait.",
+  "texte": "Chacun passera selon ce qu'il a fait.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie : la pratique. Et si l'on a mal agi ? Le livre répond aussitôt.",
-  "silence": 0.5
+  "texte": "Cinquième partie : la pratique. Et si j'ai mal agi ? Est-ce que tout est perdu ?",
+  "silence": 0.7
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "وَصَفَحَ لَهُمْ بِالتَّوْبَةِ عَنْ كَبَائِرِ السَّيِّئَاتِ.",
-  "silence": 0.8
+  "texte": "Non. Dieu multiplie le bien que font les croyants.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Dieu a décidé de « multiplier pour ses serviteurs Croyants le mérite de leurs bonnes actions. »",
-  "silence": 0.6
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Et d'« être indulgent pour leurs fautes graves s'ils s'en repentent. »",
-  "silence": 0.7
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Le bien est multiplié. La faute, elle, peut être pardonnée.",
+  "texte": "Et il pardonne leurs fautes, même graves, s'ils se repentent.",
   "silence": 0.9
  },
  {
@@ -296,43 +230,43 @@
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Comment fait-on ? L'auteur l'explique vers la fin du livre, en trois points.",
+  "texte": "Comment fait-on ? En trois points.",
   "silence": 0.5
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Un : « réparer ses torts. » Si tu as pris quelque chose, tu le rends.",
+  "texte": "Un : tu répares tes torts. Par exemple, si tu as pris quelque chose, tu le rends.",
   "silence": 0.6
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Deux : « éviter les choses prohibées. » On arrête de faire ce qui est interdit.",
+  "texte": "Deux : tu arrêtes de faire ce qui est interdit.",
   "silence": 0.6
  },
  {
   "id": "t14p3",
   "scene": 14,
-  "texte": "Trois : « avoir le ferme propos de ne plus pécher. » On décide vraiment de ne pas recommencer.",
+  "texte": "Trois : tu décides vraiment de ne pas recommencer.",
   "silence": 0.9
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Et l'auteur donne au croyant ce conseil.",
-  "silence": 0.4
+  "texte": "Et si ma faute est trop grande ?",
+  "silence": 0.6
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "« Qu'il ne désespère point de la miséricorde de Dieu. »",
+  "texte": "Ne désespère jamais de la miséricorde de Dieu. La miséricorde, c'est sa grande bonté.",
   "silence": 0.7
  },
  {
   "id": "t15p2",
   "scene": 15,
-  "texte": "La miséricorde, c'est la grande bonté de Dieu. Quoi que tu aies fait, tu peux donc toujours revenir vers lui.",
+  "texte": "Quoi que tu aies fait, tu peux toujours revenir vers lui.",
   "silence": 0.9
  },
  {
@@ -344,7 +278,7 @@
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. « Je sollicite ton pardon et t'adresse ma repentance. » C'est-à-dire : je te demande pardon, et je reviens vers toi.",
+  "texte": "أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi.",
   "silence": 0.8
  },
  {

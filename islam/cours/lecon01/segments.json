@@ -38,7 +38,7 @@
  {
   "id": "t01p4",
   "scene": 1,
-  "texte": "À chaque leçon, on lit un petit passage d'un vrai livre. Je te l'explique avec des mots simples, puis on s'entraîne.",
+  "texte": "À chaque leçon, je t'explique une chose avec des mots simples, puis on s'entraîne ensemble.",
   "silence": 0.8
  },
  {
@@ -50,25 +50,31 @@
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Première partie : le livre. Son auteur s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ.",
+  "texte": "Première partie. Avant de commencer, je te présente celui que nous allons suivre. Il s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ.",
   "silence": 0.5
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Il est mort il y a plus de mille ans, en l'an neuf cent quatre-vingt-seize.",
-  "silence": 0.5
+  "texte": "Il est né il y a plus de mille ans, et il a passé la plus grande partie de sa vie à القَيْرَوَان, une ville de Tunisie.",
+  "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Il vivait à القَيْرَوَان, une ville de Tunisie, très connue à cette époque.",
+  "texte": "C'était un grand savant de l'école malikite. On l'appelait même le petit مَالِك ! Des élèves venaient de très loin pour l'écouter.",
   "silence": 0.6
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Il suivait l'enseignement d'un grand savant de المَدِينَة : مَالِكُ بْنُ أَنَس. C'est de son nom que vient le mot malikite.",
+  "texte": "Et qui était مَالِكُ بْنُ أَنَس ? Un grand savant de المَدِينَة. C'est de son nom que vient le mot malikite.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "Notre auteur est mort vers soixante-dix ans. Il a été enterré dans sa propre maison.",
   "silence": 0.9
  },
  {
@@ -80,31 +86,31 @@
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Un enseignant de Tunis le lui a demandé. Cet homme avait pour élèves des enfants et des adultes. Il voulait un livre qu'ils puissent comprendre.",
+  "texte": "Un enseignant de Tunis le lui a demandé. Il avait pour élèves des enfants et des adultes, et il voulait un livre qu'ils puissent comprendre.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "À la fin de son livre, l'auteur dit lui-même à qui il s'adresse. Je te lis ses mots.",
-  "silence": 0.5
+  "texte": "Ce livre s'appelle الرِّسَالَة. Il est fait pour ceux qui commencent, petits et grands.",
+  "silence": 0.6
  },
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "« Il contient des enseignements qui, s'il plaît à Dieu, profiteront aux enfants désireux d'acquérir ces notions et aux adultes qui en ont besoin. »",
-  "silence": 0.8
+  "texte": "Plus de mille ans après, on apprend encore avec lui. Et c'est ce que nous allons faire ensemble.",
+  "silence": 0.6
  },
  {
   "id": "t04p4",
   "scene": 4,
-  "texte": "En mots simples : ce livre est fait pour ceux qui commencent, petits et grands.",
+  "texte": "Maintenant, place au cours ! Je vais t'expliquer avec des mots simples. Les mots exacts du livre seront à l'écran, avec la page.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Avant de continuer, voici deux mots importants. Dès le début du livre, l'auteur les emploie, et tu les entendras dans toutes nos leçons.",
+  "texte": "Avant de continuer, voici deux mots importants. Tu les entendras dans toutes nos leçons.",
   "silence": 0.5
  },
  {
@@ -122,13 +128,13 @@
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "الوَاجِب, c'est un « acte qui entraîne approbation quand on le fait et désapprobation quand on s'en abstient. »",
+  "texte": "الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.",
   "silence": 0.7
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "En mots simples : c'est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.",
+  "texte": "Quand on le fait, on est approuvé. Quand on ne le fait pas, on est désapprouvé.",
   "silence": 0.7
  },
  {
@@ -140,13 +146,13 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "« Un acte a le caractère de سُنَّة quand, sans être وَاجِب, il a été fait habituellement et publiquement par le Prophète. »",
+  "texte": "La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire.",
   "silence": 0.7
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "En mots simples : le Prophète le faisait souvent, devant tout le monde. Alors, nous le faisons aussi, pour suivre son exemple.",
+  "texte": "Alors, nous le faisons aussi, pour suivre son exemple.",
   "silence": 0.9
  },
  {
@@ -189,160 +195,112 @@
   "id": "t09p2",
   "scene": 9,
   "texte": "En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
-  "silence": 1.0
+  "silence": 1
  },
  {
   "id": "t09p3",
   "scene": 9,
-  "texte": "Retiens ceci : c'est اللَّه qui a appris à l'homme ce qu'il ne savait pas. Notre livre commence par cette même idée.",
+  "texte": "Retiens ceci : c'est اللَّه qui a appris à l'homme ce qu'il ne savait pas.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Que dit notre auteur sur le savoir ? Allons au dernier chapitre du livre.",
-  "silence": 0.5
+  "texte": "Est-ce qu'apprendre, cela compte vraiment ?",
+  "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "وَالعِلْمُ أَفْضَلُ الأَعْمَالِ.",
-  "silence": 0.8
+  "texte": "Oui. Apprendre, c'est la meilleure des actions !",
+  "silence": 0.7
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "« S'adonner à la science est la plus méritoire des œuvres. » En mots simples : apprendre, c'est la meilleure des actions.",
-  "silence": 0.8
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Puis il ajoute : وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا.",
-  "silence": 0.8
- },
- {
-  "id": "t10p4",
-  "scene": 10,
-  "texte": "« La science est un guide qui conduit au bien. »",
-  "silence": 1.0
+  "texte": "Pourquoi ? Parce que le savoir est un guide. Il te conduit vers le bien.",
+  "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Apprendre quoi ? Il le dit juste avant.",
-  "silence": 0.4
+  "texte": "Mais apprendre quoi ?",
+  "silence": 0.5
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. » Le plus beau savoir, c'est donc celui qui nous rapproche de Dieu.",
-  "silence": 0.8
+  "texte": "Le plus beau savoir, c'est celui qui te rapproche de Dieu : connaître sa religion, et ce qu'il nous demande.",
+  "silence": 0.7
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Et il dit comment l'étudier.",
-  "silence": 0.3
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Tout cela, il faut bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. »",
-  "silence": 0.8
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "D'abord, on comprend. Ensuite, on le fait. C'est ce que nous ferons ici.",
+  "texte": "Et comment faire ? D'abord, on comprend. Ensuite, on met en pratique. C'est ce que nous ferons ici.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Apprendre est-il obligatoire ? L'auteur répond au chapitre quarante.",
-  "silence": 0.5
+  "texte": "Est-ce que tout le monde doit apprendre ?",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا.",
-  "silence": 0.8
+  "texte": "Devenir un grand savant, non. Quand certains le font, les autres n'y sont plus obligés.",
+  "silence": 0.7
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "« La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres. »",
-  "silence": 0.6
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "En mots simples : tout le monde n'est pas obligé de devenir savant. Mais attention, il y a une exception.",
-  "silence": 0.4
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "« Sauf en ce qui concerne les connaissances indispensables à tout fidèle. »",
-  "silence": 0.6
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Il y a donc des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre.",
+  "texte": "Mais il y a des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Un mot est revenu dans tous ces passages : عِلْم. C'est la science, le savoir.",
+  "texte": "Voici le mot à retenir : عِلْم. C'est la science, le savoir.",
   "silence": 0.8
  },
  {
   "id": "t13p1",
   "scene": 13,
   "texte": "Écoute, puis répète : عِلْم.",
-  "silence": 3.0
+  "silence": 3
  },
  {
   "id": "t13p2",
   "scene": 13,
   "texte": "Encore une fois : عِلْم.",
-  "silence": 3.0
+  "silence": 3
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Troisième partie : qu'allons-nous apprendre ? L'introduction du livre donne le plan.",
+  "texte": "Troisième partie : qu'allons-nous apprendre ? Il y a trois sortes de choses.",
   "silence": 0.5
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "On lui a demandé un résumé de ce que la religion demande. Il y a trois sortes de choses.",
+  "texte": "La première, c'est ce que dit ta langue.",
   "silence": 0.5
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Un : « ce que les langues doivent prononcer. » C'est ce que l'on dit.",
+  "texte": "La deuxième, c'est ce que croit ton cœur : la foi.",
   "silence": 0.5
  },
  {
   "id": "t14p3",
   "scene": 14,
-  "texte": "Deux : « ce que les cœurs doivent croire. » C'est la foi.",
-  "silence": 0.5
- },
- {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "Trois : « ce que les membres doivent faire. » Les membres, ce sont les bras et les jambes.",
+  "texte": "La troisième, c'est ce que fait ton corps. Par exemple, la prière.",
   "silence": 0.7
  },
  {
-  "id": "t14p5",
+  "id": "t14p4",
   "scene": 14,
   "texte": "Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre.",
   "silence": 0.9
@@ -350,37 +308,25 @@
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "L'auteur donne ensuite un conseil à celui qui apprend et à celui qui enseigne.",
-  "silence": 0.4
+  "texte": "Sais-tu quel est le meilleur des cœurs ?",
+  "silence": 0.6
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ.",
-  "silence": 0.8
+  "texte": "C'est celui qui contient le plus de bien. Alors, remplis le tien !",
+  "silence": 0.7
  },
  {
   "id": "t15p2",
   "scene": 15,
-  "texte": "« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. »",
-  "silence": 0.7
- },
- {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Dans le texte arabe, le mot employé est القُلُوب : les cœurs. Le meilleur cœur est celui qui contient le plus de bien.",
-  "silence": 0.7
- },
- {
-  "id": "t15p4",
-  "scene": 15,
-  "texte": "Et il rapporte cette parole : « ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. » Ce qui est gravé dans la pierre ne s'efface pas.",
-  "silence": 1.0
+  "texte": "Et les enfants ? Ce qu'on apprend quand on est petit, c'est comme une gravure dans la pierre : cela ne s'efface pas.",
+  "silence": 0.9
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Voici maintenant l'ordre du livre. C'est celui que nous suivrons.",
+  "texte": "Voici maintenant l'ordre de nos leçons.",
   "silence": 0.4
  },
  {
@@ -398,7 +344,7 @@
  {
   "id": "t16p3",
   "scene": 16,
-  "texte": "Puis la prière, qui occupe quinze chapitres.",
+  "texte": "Puis la prière, geste par geste.",
   "silence": 0.4
  },
  {
@@ -416,73 +362,67 @@
  {
   "id": "t16p6",
   "scene": 16,
-  "texte": "Justement, prenons tout de suite un point pratique dans ces derniers chapitres.",
+  "texte": "Justement, prenons tout de suite un point pratique.",
   "silence": 0.8
  },
  {
   "id": "t17p0",
   "scene": 17,
-  "texte": "Quatrième partie : la pratique. Nous apprenons le salut, au chapitre quarante-trois.",
+  "texte": "Quatrième partie : la pratique. Nous apprenons le salut.",
   "silence": 0.5
  },
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "وَرَدُّ السَّلَامِ وَاجِبٌ، وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا.",
-  "silence": 0.8
+  "texte": "Quand tu rencontres quelqu'un, salue-le le premier. C'est une سُنَّة recommandée.",
+  "silence": 0.7
  },
  {
   "id": "t17p2",
   "scene": 17,
-  "texte": "« Répondre au salut est d'obligation divine », et l'adresser le premier est une سُنَّة recommandée.",
-  "silence": 0.7
- },
- {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "Retiens bien ces deux règles. Saluer le premier, c'est une سُنَّة. Répondre, c'est obligatoire.",
+  "texte": "Et si c'est lui qui te salue ? Là, tu dois répondre. C'est obligatoire.",
   "silence": 0.9
  },
  {
   "id": "t18p0",
   "scene": 18,
-  "texte": "Voici la formule donnée par l'auteur : السَّلَامُ عَلَيْكُم. « Que le salut soit sur vous. »",
+  "texte": "Comment dit-on ? السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous.",
   "silence": 0.8
  },
  {
   "id": "t18p1",
   "scene": 18,
   "texte": "À toi. Répète : السَّلَامُ عَلَيْكُم.",
-  "silence": 4.0
+  "silence": 4
  },
  {
   "id": "t18p2",
   "scene": 18,
   "texte": "Encore une fois : السَّلَامُ عَلَيْكُم.",
-  "silence": 4.0
+  "silence": 4
  },
  {
   "id": "t19p0",
   "scene": 19,
-  "texte": "Et l'on répond : وَعَلَيْكُمُ السَّلَام. « Et sur vous le salut. »",
+  "texte": "Et l'on répond : وَعَلَيْكُمُ السَّلَام. C'est-à-dire : et sur vous le salut.",
   "silence": 0.8
  },
  {
   "id": "t19p1",
   "scene": 19,
   "texte": "À toi. Répète : وَعَلَيْكُمُ السَّلَام.",
-  "silence": 4.0
+  "silence": 4
  },
  {
   "id": "t19p2",
   "scene": 19,
   "texte": "Encore une fois : وَعَلَيْكُمُ السَّلَام.",
-  "silence": 4.0
+  "silence": 4
  },
  {
   "id": "t20p0",
   "scene": 20,
-  "texte": "L'auteur indique aussi la réponse la plus complète, celle qui va jusqu'à la bénédiction.",
+  "texte": "Tu veux donner une réponse encore plus belle ? Voici la plus complète.",
   "silence": 0.5
  },
  {
@@ -494,20 +434,20 @@
  {
   "id": "t20p2",
   "scene": 20,
-  "texte": "« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions. » La miséricorde de Dieu, c'est sa grande bonté.",
+  "texte": "Cela veut dire : et sur vous le salut, la miséricorde de Dieu et ses bénédictions. La miséricorde de Dieu, c'est sa grande bonté.",
   "silence": 0.7
  },
  {
   "id": "t20p3",
   "scene": 20,
   "texte": "À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 6.0
+  "silence": 6
  },
  {
   "id": "t21p0",
   "scene": 21,
-  "texte": "L'auteur ajoute quelques règles de politesse.",
-  "silence": 0.4
+  "texte": "Mais qui doit saluer le premier ?",
+  "silence": 0.5
  },
  {
   "id": "t21p1",

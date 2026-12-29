@@ -28,13 +28,13 @@ Deuxième partie. Le mot de cette leçon est الأَذَان. C'est l'appel à 
 
 **Qui le fait ?**
 
-Qui doit faire cet appel ? Je te lis les mots du livre, puis je te les explique. وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ. Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. » Les réunions régulières, ce sont les groupes qui se retrouvent souvent pour prier. « L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant. Louablement, c'est-à-dire que c'est bien. Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.
+Qui doit faire cet appel ? Dans les mosquées, il est obligatoire. Et aussi dans les groupes qui se retrouvent régulièrement pour prier. Et l'homme qui prie tout seul ? S'il le fait, c'est bien. Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **À quel moment ?**
 
-Peut-on appeler en avance ? وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ. Non : on ne le fait pas « avant le temps de cette prière. » Il y a une seule exception : la prière de l'aube. Pour elle, le livre permet d'appeler plus tôt. فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ. C'est le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.
+Peut-on appeler en avance ? Non. On attend l'heure de la prière. Il y a une seule exception : la prière de l'aube. Pour elle, on peut appeler plus tôt, dans le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Texte arabe : « dernier sixième ». La traduction Bercher écrit : « dernier tiers de la nuit »*
 
@@ -43,37 +43,37 @@ Peut-on appeler en avance ? وَلَا يُؤَذَّنُ لِصَلَاةٍ ق�
 
 **1. Dieu est le plus grand**
 
-Troisième partie : les phrases, une par une. La voix que tu vas entendre est celle d'un vrai muezzin. Le muezzin, c'est celui qui appelle à la prière. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Cela veut dire : « Dieu est le plus Grand. » On le dit deux fois. À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. [silence 5 s]
+Troisième partie : les phrases, une par une. La voix que tu vas entendre est celle d'un vrai muezzin. Le muezzin, c'est celui qui appelle à la prière. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Cela veut dire : Dieu est le plus Grand. On le dit deux fois. À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. [silence 5 s]
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **2. Les deux témoignages**
 
-Ensuite viennent deux phrases que tu connais déjà. C'est l'attestation de foi, de la leçon deux. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ. « Je témoigne qu'il n'y a d'autre Divinité que Dieu. » أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. « Je témoigne que مُحَمَّد est le Messager de Dieu. » On dit chaque phrase deux fois.
+Ensuite viennent deux phrases que tu connais déjà. Tu les as apprises dans la leçon trois. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ. Je témoigne qu'il n'y a d'autre divinité que Dieu. أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. Je témoigne que مُحَمَّد est le Messager de Dieu. On dit chaque phrase deux fois.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **3. À voix basse, puis à voix haute**
 
-Ici, le livre ajoute une chose. ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ. « Puis on répète ce double témoignage en haussant la voix. » C'est-à-dire qu'on reprend les deux témoignages, plus fort que la première fois. La première fois, le muezzin dit ces deux témoignages à voix basse. Puis il les reprend à voix haute. C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.
+Comment le muezzin dit-il ces deux témoignages ? La première fois, à voix basse. Puis il les reprend, à voix haute. C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **4. L'invitation**
 
-Maintenant, on invite les gens. حَيَّ عَلَى الصَّلَاةِ. « Venez à la prière ! » On le dit deux fois. حَيَّ عَلَى الفَلَاحِ. « Venez au succès ! » On le dit aussi deux fois.
+Maintenant, on invite les gens. حَيَّ عَلَى الصَّلَاةِ. Venez à la prière ! On le dit deux fois. حَيَّ عَلَى الفَلَاحِ. Venez au succès ! On le dit aussi deux fois.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **Seulement pour la prière de l'aube**
 
-Pour la prière de l'aube, on ajoute ici ces mots, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. « La prière vaut mieux que le sommeil. » Le livre précise : « il ne faut pas le dire pour une autre prière. » Notre muezzin ne dit donc pas cette phrase dans son appel.
+Pour la prière de l'aube, on ajoute ici ces mots, deux fois. الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ. La prière vaut mieux que le sommeil. On ne dit cette phrase pour aucune autre prière. Notre muezzin ne dit donc pas cette phrase dans son appel.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **5. La fin**
 
-L'appel se termine comme il a commencé. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Puis vient la dernière phrase. لَا إِلَٰهَ إِلَّا اللَّهُ. « Il n'y a d'autre divinité que Dieu. » Le livre ajoute : « Cette dernière proposition n'est dite qu'une fois seulement. » Une proposition, ici, c'est une phrase.
+L'appel se termine comme il a commencé. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Puis vient la dernière phrase. لَا إِلَٰهَ إِلَّا اللَّهُ. Il n'y a d'autre divinité que Dieu. Attention : cette dernière phrase, on la dit une seule fois.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -97,19 +97,19 @@ Cinquième partie. Quand on est prêt à prier, on fait le second appel. Il s'ap
 
 **Pour qui ?**
 
-L'homme doit le faire, même quand il prie seul. « C'est pour lui une obligation. » Pour la femme, si elle le fait, « cela est louable. » C'est-à-dire que c'est bien. « Sinon, elle n'encourt aucune responsabilité. » C'est-à-dire qu'on ne lui reproche rien.
+L'homme doit le faire, même quand il prie seul. C'est une obligation pour lui. Et la femme ? Si elle le fait, c'est bien. Si elle ne le fait pas, on ne lui reproche rien.
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
 **Chaque phrase une seule fois**
 
-Dans ce second appel, « il n'y a pas redoublement des formules. » C'est-à-dire que l'on dit chaque phrase une seule fois. Il n'y a que « Dieu est le plus Grand » que l'on dit deux fois, au début et à la fin. Écoute. [Second appel complet, voix humaine]
+Cette fois, on dit chaque phrase une seule fois. Sauf une : Dieu est le plus Grand. Celle-là, on la dit deux fois, au début et à la fin. Écoute. [Second appel complet, voix humaine]
 
 *Source : رِسَالَة, chapitre 9, p. 32. Lecteur : Baihaqie Al-Arief, dans la forme du livre*
 
 **La phrase nouvelle**
 
-As-tu remarqué la phrase nouvelle ? قَدْ قَامَتِ الصَّلَاةُ. « Le temps de la prière est venu. » C'est le signal : la prière va commencer. À toi. قَدْ قَامَتِ الصَّلَاةُ. [silence 4 s]
+As-tu remarqué la phrase nouvelle ? قَدْ قَامَتِ الصَّلَاةُ. Cela veut dire : le temps de la prière est venu. C'est le signal : la prière va commencer. À toi. قَدْ قَامَتِ الصَّلَاةُ. [silence 4 s]
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -149,5 +149,5 @@ Pour la prochaine fois, voici ton travail. Réécoute l'appel en entier, en suiv
 - L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.
 - Le second appel vient d'un seul lecteur (Baihaqie Al-Arief, archive.org, sans licence connue : droits à régler). Il dit « قد قامت الصلاة » deux fois ; une des deux est retirée, comme dans le livre. Est-ce acceptable ?
 - L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
-- **Règle du propriétaire** : les mots exacts du livre d'abord, l'explication simple ensuite.
+- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

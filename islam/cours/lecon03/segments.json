@@ -14,7 +14,7 @@
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Nous continuons le premier chapitre de notre livre, celui de la foi.",
+  "texte": "Comment connaît-on le message de Dieu ? C'est ce que nous allons découvrir aujourd'hui.",
   "silence": 0.5
  },
  {
@@ -56,53 +56,41 @@
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie : la parole de Dieu. Le livre commence par un exemple.",
-  "silence": 0.5
+  "texte": "Deuxième partie : la parole de Dieu. Dieu a-t-il déjà parlé à un homme ?",
+  "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "كَلَّمَ مُوسَى بِكَلَامِهِ.",
-  "silence": 0.8
+  "texte": "Oui. Il a parlé à Moïse, que la paix soit sur lui.",
+  "silence": 0.7
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "« Il a parlé à Moïse avec Sa Parole. »",
-  "silence": 0.7
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "Moïse, que la paix soit sur lui, est un prophète, c'est-à-dire un homme envoyé par Dieu. Et Dieu lui a parlé.",
+  "texte": "Moïse est un prophète, c'est-à-dire un homme envoyé par Dieu.",
   "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Et le Coran ? Voici ce qu'il faut croire.",
-  "silence": 0.4
+  "texte": "Et le Coran, qu'est-ce que c'est ?",
+  "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ.",
-  "silence": 0.8
+  "texte": "C'est la parole de Dieu.",
+  "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "« Le Coran est la parole de Dieu, non point créée. »",
+  "texte": "Le ciel, la terre, les hommes ont été créés. Mais la parole de Dieu n'est pas créée.",
   "silence": 0.7
  },
  {
   "id": "t04p3",
-  "scene": 4,
-  "texte": "Le ciel, la terre, les hommes ont été créés. La parole de Dieu, non.",
-  "silence": 0.5
- },
- {
-  "id": "t04p4",
   "scene": 4,
   "texte": "C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.",
   "silence": 0.9
@@ -110,31 +98,19 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Un peu plus loin, l'auteur explique à quoi sert ce Livre.",
-  "silence": 0.4
+  "texte": "À quoi sert ce Livre ?",
+  "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ.",
-  "silence": 0.8
+  "texte": "Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître.",
+  "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "« Dieu a révélé à son Prophète son Livre plein de sagesse. » Révéler, c'est faire connaître.",
-  "silence": 0.5
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "« Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »",
-  "silence": 0.7
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "En mots simples : le Coran explique la religion, et il montre le bon chemin.",
+  "texte": "Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.",
   "silence": 0.9
  },
  {
@@ -146,19 +122,13 @@
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ.",
-  "silence": 0.8
+  "texte": "Pour que les hommes connaissent son message, et qu'ils en soient responsables.",
+  "silence": 0.7
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "C'est lui « qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »",
-  "silence": 0.8
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Autrement dit : quand le message est arrivé, personne ne peut plus dire : je ne savais pas.",
+  "texte": "Quand le message est arrivé, personne ne peut plus dire : je ne savais pas.",
   "silence": 0.9
  },
  {
@@ -218,23 +188,17 @@
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ.",
-  "silence": 0.8
+  "texte": "C'est مُحَمَّد. Après lui, il n'y a plus de prophète.",
+  "silence": 0.7
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Dieu « a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec مُحَمَّد, son Prophète. »",
+  "texte": "Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
   "silence": 0.6
  },
  {
   "id": "t09p3",
-  "scene": 9,
-  "texte": "Il est donc le dernier prophète. Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
-  "silence": 0.6
- },
- {
-  "id": "t09p4",
   "scene": 9,
   "texte": "Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.",
   "silence": 0.9
@@ -242,7 +206,7 @@
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "La note du livre renvoie ici à un verset de la sourate trente-trois. Écoute.",
+  "texte": "C'est écrit dans le Coran, dans la sourate trente-trois. Écoute.",
   "silence": 0.9
  },
  {
@@ -266,31 +230,31 @@
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Quelle est sa mission ? Le livre reprend ici les mots du Coran.",
-  "silence": 0.4
+  "texte": "Quelle est la mission du Prophète ?",
+  "silence": 0.5
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Dieu l'a envoyé « pour annoncer la bonne nouvelle. »",
+  "texte": "Dieu l'a envoyé annoncer une bonne nouvelle.",
   "silence": 0.5
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "« Pour avertir. » Avertir, c'est prévenir.",
+  "texte": "Il l'a aussi envoyé avertir. Avertir, c'est prévenir.",
   "silence": 0.5
  },
  {
   "id": "t11p3",
   "scene": 11,
-  "texte": "« Pour appeler à la religion de Dieu. »",
+  "texte": "Il appelle les gens à la religion de Dieu.",
   "silence": 0.5
  },
  {
   "id": "t11p4",
   "scene": 11,
-  "texte": "Et il le compare à « un lumineux flambeau » : une lumière qui montre le chemin.",
+  "texte": "Il est comme une lampe allumée dans la nuit : une lumière qui montre le chemin.",
   "silence": 0.9
  },
  {
@@ -314,7 +278,7 @@
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Le livre traduit cette seconde moitié par ces mots : « Je témoigne que مُحَمَّد est le Messager de Dieu. »",
+  "texte": "La seconde moitié veut donc dire : je témoigne que مُحَمَّد est le Messager de Dieu.",
   "silence": 0.9
  },
  {

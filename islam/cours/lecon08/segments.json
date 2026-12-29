@@ -74,7 +74,7 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Cette facilité vient du Coran. Dans la sourate cinq, au verset six, Dieu dit de prendre une terre pure quand on ne trouve pas d'eau. Puis il explique pourquoi.",
+  "texte": "Cette facilité vient du Coran. Quand on ne trouve pas d'eau, Dieu dit de prendre une terre pure. Et il explique pourquoi.",
   "silence": 0.6
  },
  {
@@ -92,188 +92,116 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Quand peut-on le faire ? Je te lis les mots du livre, puis je te les explique. Voici le premier cas.",
+  "texte": "Quand peut-on le faire ? Voici le premier cas.",
   "silence": 0.5
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ.",
-  "silence": 0.8
+  "texte": "Tu es en voyage. C'est l'heure de prier, et tu n'as pas d'eau. Tu penses que tu n'en trouveras pas à temps.",
+  "silence": 0.7
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Il est obligatoire « quand on n'a pas d'eau en voyage et qu'on désespère d'en trouver au moment fixé pour la prière. »",
-  "silence": 0.7
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Désespérer d'en trouver, c'est penser que l'on n'en trouvera pas à temps.",
+  "texte": "Alors, tu te purifies avec la terre. C'est obligatoire.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Parfois, il y a de l'eau, mais on ne peut pas l'utiliser. Le livre donne trois cas.",
+  "texte": "Parfois, il y a de l'eau, mais tu ne peux pas l'utiliser. Il y a trois cas.",
   "silence": 0.5
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "« Quand le fidèle ne peut toucher l'eau, en voyage ou en stationnement dans une agglomération, en raison d'une maladie. »",
+  "texte": "Tu es malade, et tu ne peux pas toucher l'eau. En voyage ou chez toi, c'est la même règle.",
   "silence": 0.7
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Le fidèle, c'est le croyant. Une agglomération, c'est une ville ou un village. Cela vaut donc aussi chez soi.",
+  "texte": "Ou bien tu es malade, tu peux toucher l'eau, mais il n'y a personne pour te la donner.",
   "silence": 0.7
  },
  {
   "id": "t06p3",
   "scene": 6,
-  "texte": "Deuxième cas : « quand, bien que malade, il peut toucher l'eau mais ne trouve personne pour la lui donner. »",
-  "silence": 0.7
- },
- {
-  "id": "t06p4",
-  "scene": 6,
-  "texte": "Troisième cas : « le voyageur qui a de l'eau à sa portée, mais qui ne peut y accéder par crainte des brigands ou des bêtes fauves. »",
-  "silence": 0.7
- },
- {
-  "id": "t06p5",
-  "scene": 6,
-  "texte": "Les brigands, ce sont des voleurs. Les bêtes fauves, ce sont des animaux sauvages, comme le lion.",
+  "texte": "Ou bien tu voyages, et il y a de l'eau tout près. Mais tu as peur des voleurs, ou des animaux sauvages.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Le voyageur doit-il attendre de trouver de l'eau ? Le livre répond avec trois situations.",
-  "silence": 0.5
+  "texte": "Tu es en voyage. Faut-il attendre de trouver de l'eau ? Cela dépend.",
+  "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "« Si le voyageur est certain qu'il trouvera de l'eau au moment fixé pour la prière, il attendra jusqu'à la fin de ce temps. »",
+  "texte": "Tu es sûr d'en trouver à temps ? Alors, tu attends, jusqu'à la fin du temps de la prière.",
   "silence": 0.7
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Il est sûr d'en trouver : alors, il attend.",
+  "texte": "Tu penses que tu n'en trouveras pas ? Alors, n'attends pas : purifie-toi avec la terre dès le début.",
   "silence": 0.7
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "« S'il désespère de trouver de l'eau », il n'attend pas. Il se purifie avec la terre « dès le commencement du moment de la prière. »",
-  "silence": 0.7
- },
- {
-  "id": "t07p4",
-  "scene": 7,
-  "texte": "« S'il ignore s'il trouvera de l'eau », c'est-à-dire s'il ne sait pas, il le fait « au milieu de la période fixée pour la prière. »",
+  "texte": "Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Troisième partie : les gestes. Et d'abord, avec quoi ? Avec de la terre pure.",
-  "silence": 0.5
+  "texte": "Troisième partie : les gestes. Et d'abord, avec quoi ?",
+  "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ.",
-  "silence": 0.8
+  "texte": "Avec ce qu'il y a à la surface du sol : de la terre, du sable, de la pierre, ou un sol où il y a du sel.",
+  "silence": 0.7
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin. »",
-  "silence": 0.7
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Un terrain salin, c'est un sol où il y a du sel.",
-  "silence": 0.6
- },
- {
-  "id": "t08p4",
-  "scene": 8,
-  "texte": "Et une terre pure, c'est une terre propre.",
+  "texte": "Mais attention : cette terre doit être propre.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Avant tout, il y a l'intention, dans le cœur. Tu l'as appris dans la leçon cinq : aucun acte ne vaut sans elle.",
+  "texte": "Avant tout, il y a l'intention, dans ton cœur. Tu t'en souviens ? Aucun acte ne vaut sans elle.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Premier geste.",
-  "silence": 0.4
+  "texte": "Premier geste : pose tes mains sur le sol.",
+  "silence": 1
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "يَضْرِبُ بِيَدَيْهِ الأَرْضَ.",
-  "silence": 0.8
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "« Le fidèle posera les mains sur le sol. »",
-  "silence": 0.8
- },
- {
-  "id": "t09p4",
-  "scene": 9,
-  "texte": "« Si quelque chose adhère à celles-ci, il les secouera légèrement. » Adhérer, c'est rester collé. C'est pour faire tomber la poussière.",
-  "silence": 1.2
+  "texte": "S'il reste de la poussière dessus, secoue-les légèrement.",
+  "silence": 1.6
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Deuxième geste : le visage.",
-  "silence": 0.5
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا.",
-  "silence": 0.8
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "« Puis il se les passera sur tout le visage en frottant légèrement. »",
-  "silence": 1.2
+  "texte": "Deuxième geste : le visage. Passe tes mains sur tout ton visage, en frottant légèrement.",
+  "silence": 1.8
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Troisième geste. On recommence le premier.",
-  "silence": 0.5
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ.",
-  "silence": 0.8
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "« Puis il les posera à nouveau sur le sol. » Cette fois, c'est pour les bras.",
-  "silence": 1.0
+  "texte": "Troisième geste : pose encore tes mains sur le sol. Cette fois, c'est pour les bras.",
+  "silence": 1.6
  },
  {
   "id": "t12p0",
@@ -284,139 +212,79 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ.",
-  "silence": 0.8
+  "texte": "Avec ta main gauche, commence au bout des doigts de ta main droite.",
+  "silence": 0.7
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "La main gauche passe sur le bras droit. On commence au bout des doigts.",
-  "silence": 0.6
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "« Il passera ses doigts sur le dos de la main et sur l'avant-bras en les repliant sur celui-ci et il devra prolonger ce geste jusqu'au coude. »",
-  "silence": 0.7
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "L'avant-bras, c'est la partie du bras entre la main et le coude.",
-  "silence": 1.0
+  "texte": "Passe sur le dos de la main, puis sur l'avant-bras, jusqu'au coude. L'avant-bras, c'est la partie du bras entre la main et le coude.",
+  "silence": 1.4
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "« Puis il saisira avec la main la face interne de l'avant-bras à partir du pli du coude et glissera ainsi jusqu'au poignet. »",
-  "silence": 0.7
+  "texte": "Puis passe à l'intérieur du bras. Reviens du pli du coude jusqu'au poignet.",
+  "silence": 1
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "La face interne, c'est l'intérieur du bras. Cette fois, la main revient vers le poignet.",
-  "silence": 0.9
- },
- {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "« Puis il se passera la face interne du pouce gauche sur la face externe du pouce droit. » La face externe, c'est le dessus.",
-  "silence": 1.2
+  "texte": "Et passe l'intérieur de ton pouce gauche sur le dessus de ton pouce droit.",
+  "silence": 1.6
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Cinquième geste : le bras gauche.",
-  "silence": 0.5
+  "texte": "Cinquième geste : le bras gauche. Avec ta main droite, fais la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet.",
+  "silence": 1
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا.",
-  "silence": 0.8
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "« Il fera les mêmes opérations pour la main gauche avec la main droite. »",
-  "silence": 0.7
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "On refait donc la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet.",
-  "silence": 1.2
- },
- {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "« Ayant atteint le poignet, il se frottera le creux de la main droite avec le creux de la main gauche jusqu'aux extrémités des doigts. »",
-  "silence": 0.7
- },
- {
-  "id": "t14p5",
-  "scene": 14,
-  "texte": "Le creux de la main, c'est la paume. Les extrémités des doigts, c'est le bout des doigts.",
-  "silence": 1.0
+  "texte": "Pour finir, frotte tes deux paumes l'une contre l'autre, jusqu'au bout des doigts. La paume, c'est le creux de la main.",
+  "silence": 1.4
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Tu trouves cela difficile à retenir ? Rassure-toi. Le livre permet aussi de passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme on veut.",
+  "texte": "Tu trouves cela difficile à retenir ? Rassure-toi.",
   "silence": 0.5
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ.",
-  "silence": 0.8
+  "texte": "Tu peux aussi passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme c'est le plus facile pour toi.",
+  "silence": 0.7
  },
  {
   "id": "t15p2",
   "scene": 15,
-  "texte": "« Comme cela lui est le plus commode, pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »",
-  "silence": 0.7
- },
- {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Le plus commode, c'est le plus facile. Il y a donc une seule condition : ne rien oublier, des doigts jusqu'aux coudes.",
+  "texte": "Il y a une seule condition : ne rien oublier, des doigts jusqu'aux coudes.",
   "silence": 0.9
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Une question importante : peut-on faire deux prières de suite, sans refaire les gestes ?",
-  "silence": 0.5
+  "texte": "Peut-on faire deux prières de suite, sans refaire ces gestes ?",
+  "silence": 0.6
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "« Aucune des personnes ci-dessus énumérées ne peut faire deux prières avec un seul التَّيَمُّم. »",
+  "texte": "Non. On les refait pour chaque prière.",
   "silence": 0.7
  },
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "Énumérées, c'est-à-dire celles que l'on a citées. On refait donc les gestes pour chaque prière.",
+  "texte": "Il y a une exception : le malade qui ne peut pas toucher l'eau, quand son mal dure encore à la prière suivante.",
   "silence": 0.7
  },
  {
   "id": "t16p3",
   "scene": 16,
-  "texte": "Il y a une exception : « sauf le malade qui ne peut toucher l'eau en raison d'un mal corporel persistant. »",
-  "silence": 0.7
- },
- {
-  "id": "t16p4",
-  "scene": 16,
-  "texte": "C'est un mal dans son corps, qui dure encore à la prière suivante.",
-  "silence": 0.7
- },
- {
-  "id": "t16p5",
-  "scene": 16,
-  "texte": "Le livre cite aussi un autre avis : même ce malade le refait « pour chaque prière. »",
+  "texte": "Mais il existe un autre avis : même ce malade refait les gestes pour chaque prière.",
   "silence": 0.9
  },
  {
@@ -428,19 +296,13 @@
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "Quand ils « ne trouvent pas d'eau pour la purification par lavage », ils font les mêmes gestes, « et pourront prier. »",
+  "texte": "S'ils ne trouvent pas d'eau, ils font les mêmes gestes, et ils peuvent prier.",
   "silence": 0.7
  },
  {
   "id": "t17p2",
   "scene": 17,
-  "texte": "Et si l'eau arrive plus tard ? Le livre répond.",
-  "silence": 0.5
- },
- {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "« Mais, s'ils trouvent ensuite de l'eau, ils se purifieront par lavage et ne recommenceront pas les prières déjà faites. »",
+  "texte": "Et si l'eau arrive plus tard ? Alors, ils font le grand lavage. Mais ils ne refont pas les prières déjà faites.",
   "silence": 0.9
  },
  {
@@ -452,25 +314,25 @@
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "« Le malade qui n'aura trouvé personne pour lui donner de l'eau. »",
+  "texte": "Le malade qui n'avait personne pour lui donner de l'eau.",
   "silence": 0.6
  },
  {
   "id": "t18p2",
   "scene": 18,
-  "texte": "« Celui qui a été retenu par la crainte des bêtes fauves et autres. »",
+  "texte": "Celui qui avait peur des animaux sauvages, ou d'un autre danger.",
   "silence": 0.6
  },
  {
   "id": "t18p3",
   "scene": 18,
-  "texte": "Et « le voyageur qui craignait de ne pas arriver à l'eau en temps voulu, tout en espérant y arriver à temps. »",
+  "texte": "Et le voyageur qui espérait arriver à l'eau, mais qui craignait de ne pas y arriver à temps.",
   "silence": 0.6
  },
  {
   "id": "t18p4",
   "scene": 18,
-  "texte": "« Seuls ceux-là sont tenus de recommencer la prière. » Les autres n'ont rien à refaire.",
+  "texte": "Les autres n'ont rien à refaire.",
   "silence": 0.9
  },
  {
@@ -483,48 +345,30 @@
   "id": "t19p1",
   "scene": 19,
   "texte": "Écoute, puis répète : الخُفّ.",
-  "silence": 3.0
+  "silence": 3
  },
  {
   "id": "t19p2",
   "scene": 19,
-  "texte": "Pendant l'ablution, on peut passer ses mains mouillées dessus, au lieu de laver ses pieds. Au chapitre quarante, le livre dit que c'est « une tolérance et un allègement. » C'est-à-dire une facilité.",
+  "texte": "Pendant l'ablution, tu peux passer tes mains mouillées dessus, au lieu de laver tes pieds. C'est une facilité.",
   "silence": 0.9
  },
  {
   "id": "t20p0",
   "scene": 20,
-  "texte": "Voici ce que dit le livre.",
+  "texte": "Mais il y a une condition.",
   "silence": 0.5
  },
  {
   "id": "t20p1",
   "scene": 20,
-  "texte": "فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا.",
-  "silence": 0.8
+  "texte": "D'abord, tu fais une ablution complète, et tu laves tes pieds. Ensuite, tu mets ces chaussures.",
+  "silence": 0.7
  },
  {
   "id": "t20p2",
   "scene": 20,
-  "texte": "« Le fidèle peut passer la main sur ses chaussures pour les humecter », chez lui comme en voyage, « à la condition qu'il ne se soit pas déchaussé. »",
-  "silence": 0.7
- },
- {
-  "id": "t20p3",
-  "scene": 20,
-  "texte": "Humecter, c'est mouiller un peu. Et se déchausser, c'est enlever ses chaussures.",
-  "silence": 0.7
- },
- {
-  "id": "t20p4",
-  "scene": 20,
-  "texte": "Il peut le faire « quand il se sera chaussé après s'être lavé les pieds au cours d'ablutions rendant la prière valable. »",
-  "silence": 0.7
- },
- {
-  "id": "t20p5",
-  "scene": 20,
-  "texte": "En mots simples : il a fait une ablution complète, il a lavé ses pieds, puis il a mis ses chaussures. Et il ne les a pas enlevées depuis.",
+  "texte": "Depuis, tu ne les as pas enlevées ? Alors, tu peux passer tes mains mouillées dessus, chez toi comme en voyage.",
   "silence": 0.9
  },
  {
@@ -536,43 +380,37 @@
  {
   "id": "t21p1",
   "scene": 21,
-  "texte": "« Le fidèle mettra sa main droite sur la partie supérieure de la chaussure, à partir de l'extrémité des orteils. Il placera sa main gauche par-dessous et fera ainsi glisser les mains jusqu'aux chevilles. »",
-  "silence": 0.8
+  "texte": "Pose ta main droite sur le dessus de la chaussure, au bout des orteils, et ta main gauche en dessous. Les orteils, ce sont les doigts de pied.",
+  "silence": 0.7
  },
  {
   "id": "t21p2",
   "scene": 21,
-  "texte": "La partie supérieure, c'est le dessus. Les orteils, ce sont les doigts de pied.",
-  "silence": 0.8
+  "texte": "Fais glisser tes deux mains jusqu'aux chevilles.",
+  "silence": 1
  },
  {
   "id": "t21p3",
   "scene": 21,
-  "texte": "« Il fera de même pour la chaussure du pied gauche en mettant sa main gauche par-dessus et sa main droite par-dessous. »",
+  "texte": "Pour le pied gauche, c'est l'inverse : la main gauche au-dessus, et la main droite en dessous.",
   "silence": 1.6
  },
  {
   "id": "t22p0",
   "scene": 22,
-  "texte": "« Il ne passera pas la main sur la terre qui pourrait se trouver sous sa chaussure, ou sur le crottin d'une bête de somme. Il devra au préalable enlever cela en frottant ou en le lavant. »",
+  "texte": "Et si la chaussure est sale en dessous ? Nettoie-la avant, en la frottant ou en la lavant.",
   "silence": 0.7
  },
  {
   "id": "t22p1",
   "scene": 22,
-  "texte": "Le crottin, c'est la saleté d'un animal, comme l'âne ou le cheval. On nettoie donc la chaussure avant.",
+  "texte": "Pour le dessous, il existe aussi un autre avis : on va des chevilles jusqu'au bout des orteils.",
   "silence": 0.7
  },
  {
   "id": "t22p2",
   "scene": 22,
-  "texte": "Pour le dessous, le livre cite aussi un autre avis : on le fait « en commençant aux chevilles pour aboutir aux extrémités des orteils. »",
-  "silence": 0.7
- },
- {
-  "id": "t22p3",
-  "scene": 22,
-  "texte": "Attention, le livre parle ici de cette chaussure précise. Pour tes chaussures de tous les jours, pose la question à un imam.",
+  "texte": "Attention, je te parle ici de cette chaussure en cuir. Pour tes chaussures de tous les jours, pose la question à un imam.",
   "silence": 0.9
  },
  {

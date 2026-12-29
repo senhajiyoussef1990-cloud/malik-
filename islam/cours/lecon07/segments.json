@@ -74,31 +74,19 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Troisième partie. Quand faut-il faire ce lavage ? Je te lis les mots du livre, puis je te les explique.",
-  "silence": 0.5
+  "texte": "Troisième partie. Quand faut-il faire ce grand lavage ?",
+  "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً.",
-  "silence": 0.8
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "« Quant à la purification par lavage, elle est nécessitée par la souillure majeure, par les menstrues et par les lochies. Ces trois causes la rendent également obligatoire. »",
-  "silence": 0.7
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Ces mots sont difficiles. Voyons les trois causes, une par une.",
+  "texte": "Dans trois cas. À chaque fois, c'est obligatoire. Voyons-les un par un.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "La première s'appelle الجَنَابَة. Le livre dit : « la souillure majeure. » C'est l'état où l'on est après l'intimité entre un mari et sa femme.",
+  "texte": "Le premier cas s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme.",
   "silence": 0.7
  },
  {
@@ -110,61 +98,37 @@
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "On le fait aussi après la sortie d'« un liquide jaillissant qui sort au moment de la jouissance majeure. »",
+  "texte": "On le fait aussi après la sortie du liquide qui vient au moment du plus grand plaisir.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "La jouissance majeure, c'est le moment du plus grand plaisir.",
-  "silence": 0.7
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Cela vaut « pendant le sommeil ou à l'état de veille, tant par l'homme que par la femme. »",
-  "silence": 0.6
- },
- {
-  "id": "t05p5",
-  "scene": 5,
-  "texte": "L'état de veille, c'est quand on est éveillé.",
+  "texte": "Éveillé ou endormi, homme ou femme, c'est la même règle.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "La deuxième, الحَيْضَة, ce sont « les menstrues. » C'est-à-dire les règles de la femme.",
+  "texte": "Le deuxième cas, c'est الحَيْضَة : les règles de la femme.",
   "silence": 0.7
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Comment sait-elle que c'est fini ? Le livre donne deux signes.",
+  "texte": "Comment sait-elle que c'est fini ? Il y a deux signes.",
   "silence": 0.5
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "« Quand la femme voit le liquide blanchâtre dont l'écoulement marque la fin des menstrues et, de même, quand elle constate la siccité. »",
+  "texte": "Elle voit un liquide presque blanc. Ou bien il n'y a plus rien : c'est sec.",
   "silence": 0.7
  },
  {
   "id": "t06p3",
   "scene": 6,
-  "texte": "Blanchâtre, c'est presque blanc. Et la siccité, c'est quand il n'y a plus rien, quand c'est sec.",
-  "silence": 0.7
- },
- {
-  "id": "t06p4",
-  "scene": 6,
-  "texte": "Alors, « elle doit aussitôt procéder à la purification par lavage, qu'elle ait fait ces constatations après un jour, deux jours ou une heure. »",
-  "silence": 0.7
- },
- {
-  "id": "t06p5",
-  "scene": 6,
-  "texte": "Donc, dès qu'elle voit l'un de ces deux signes, elle se lave.",
+  "texte": "Dès qu'elle voit l'un de ces deux signes, elle se lave. Même si c'est après un jour, ou après une heure.",
   "silence": 0.9
  },
  {
@@ -176,79 +140,49 @@
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "« Elle devra s'abstenir de prier. Quand cet écoulement aura cessé, elle procédera au lavage et priera. »",
+  "texte": "Alors, elle ne prie pas. Quand le sang s'arrête, elle se lave, et elle prie.",
   "silence": 0.7
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "S'abstenir de prier, c'est ne pas prier.",
-  "silence": 0.7
+  "texte": "Et s'il ne s'arrête pas ? Elle attend quinze jours.",
+  "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "« Si l'écoulement sanguin persiste, la femme devra attendre quinze jours. »",
-  "silence": 0.6
- },
- {
-  "id": "t07p4",
-  "scene": 7,
-  "texte": "Persister, c'est continuer.",
-  "silence": 0.6
- },
- {
-  "id": "t07p5",
-  "scene": 7,
-  "texte": "Après ces quinze jours, « elle procédera alors à la purification par lavage, jeûnera, priera. »",
+  "texte": "Après ces quinze jours, elle se lave, elle jeûne et elle prie.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "La troisième, النِّفَاس, ce sont « les lochies. » C'est le sang qui vient après un accouchement.",
+  "texte": "Le troisième cas, c'est النِّفَاس : le sang qui vient après un accouchement.",
   "silence": 0.7
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "« Quand l'écoulement sanguin consécutif à l'accouchement a cessé, même très peu après ce dernier, la femme procédera à sa purification par lavage et fera la prière. »",
+  "texte": "Dès que ce sang s'arrête, même très vite, la femme se lave, et elle prie.",
   "silence": 0.7
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Donc, dès que ce sang s'arrête, elle se lave, et elle prie.",
-  "silence": 0.7
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "« Si cet écoulement sanguin persiste, elle attendra soixante jours, puis procédera à la purification par lavage. »",
+  "texte": "Et s'il continue ? Elle attend soixante jours, puis elle se lave.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Et si tu viens de te convertir ? Le livre parle aussi de toi, au chapitre quarante.",
-  "silence": 0.5
+  "texte": "Et toi, qui viens de te convertir ?",
+  "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ.",
-  "silence": 0.8
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "« Pour le nouveau converti à l'islam, le lavage est d'obligation divine. »",
-  "silence": 0.7
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "En mots simples : celui qui entre dans l'islam fait ce grand lavage.",
+  "texte": "Bienvenue ! Toi aussi, tu fais ce grand lavage. C'est obligatoire.",
   "silence": 0.9
  },
  {
@@ -260,25 +194,19 @@
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Pour la prière du vendredi, le livre dit : « Le lavage est obligatoire pour cette prière. »",
+  "texte": "Pour la prière du vendredi, le livre dit d'abord qu'il est obligatoire.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Au chapitre quarante, il dit que ce même lavage est une سُنَّة.",
-  "silence": 0.6
+  "texte": "Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète.",
+  "silence": 0.7
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "C'est-à-dire qu'il vient de l'exemple du Prophète.",
-  "silence": 0.7
- },
- {
-  "id": "t10p4",
-  "scene": 10,
-  "texte": "Et « le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur. » C'est-à-dire qu'il n'est pas obligatoire.",
+  "texte": "Et pour les deux fêtes, il est recommandé. Mais il n'est pas obligatoire.",
   "silence": 0.9
  },
  {
@@ -290,25 +218,13 @@
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Avant tout, il y a l'intention, dans le cœur. Le premier chapitre dit qu'« aucune parole et aucun acte ne valent que par l'intention. »",
+  "texte": "Avant tout, il y a l'intention, dans ton cœur. Aucun acte ne vaut sans elle.",
   "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Première étape. Écoute les mots du livre.",
-  "silence": 0.5
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "« Laver les souillures de ses parties sexuelles ou de son corps. »",
-  "silence": 0.6
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "Une souillure, c'est une saleté. On lave donc d'abord ce qui est sale.",
+  "texte": "Première étape : lave ce qui est sale, sur tes parties intimes, ou ailleurs sur ton corps.",
   "silence": 0.9
  },
  {
@@ -320,235 +236,133 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ.",
-  "silence": 0.8
+  "texte": "Fais les gestes que tu as appris dans la leçon six.",
+  "silence": 0.7
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "« Il fera ensuite l'ablution prescrite pour la prière. »",
-  "silence": 0.6
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Prescrite, c'est-à-dire demandée. Ce sont les gestes de la leçon six.",
-  "silence": 0.7
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "« S'il le veut, il se lavera d'abord les pieds ou bien il ne le fera qu'à la fin de la purification par lavage. »",
-  "silence": 0.6
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Pour les pieds, tu as donc le choix : maintenant, ou à la fin.",
-  "silence": 1.0
+  "texte": "Et les pieds ? Tu as le choix : tu les laves maintenant, ou à la fin.",
+  "silence": 1
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Troisième étape : les cheveux.",
-  "silence": 0.5
+  "texte": "Troisième étape : les cheveux. Plonge tes deux mains dans l'eau, et retire-les sans prendre d'eau.",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ.",
-  "silence": 0.8
- },
- {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "« Puis il plongera les deux mains dans le récipient et les retirera sans puiser de liquide ; puis il se les passera à la racine des cheveux. »",
-  "silence": 0.7
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Sans puiser, c'est-à-dire sans prendre d'eau : ses mains sont seulement mouillées.",
-  "silence": 0.6
- },
- {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "La racine, c'est l'endroit où le cheveu sort de la peau.",
-  "silence": 1.2
+  "texte": "Tes mains sont mouillées. Passe-les à la racine de tes cheveux, là où le cheveu sort de la peau.",
+  "silence": 1.4
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Quatrième étape : la tête.",
-  "silence": 0.5
+  "texte": "Quatrième étape : la tête. Prends de l'eau avec tes mains, verse-la sur ta tête, et lave-la.",
+  "silence": 0.6
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ.",
-  "silence": 0.8
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "« Puis il puisera l'eau avec les mains et se la versera sur la tête à trois reprises et en se la lavant. »",
-  "silence": 0.7
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "À trois reprises, c'est-à-dire trois fois.",
-  "silence": 1.0
+  "texte": "Fais-le trois fois.",
+  "silence": 1.4
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "« La femme fera la même chose, mais en rassemblant et en nouant ses cheveux pour que l'eau pénètre jusqu'à la peau. »",
+  "texte": "La femme fait la même chose. Elle rassemble ses cheveux et elle les noue, pour que l'eau arrive jusqu'à la peau.",
   "silence": 0.7
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "Nouer ses cheveux, c'est les attacher.",
-  "silence": 0.6
- },
- {
-  "id": "t15p2",
-  "scene": 15,
-  "texte": "« Elle n'est pas obligée de défaire ses tresses pour cela. »",
-  "silence": 1.0
+  "texte": "Et si elle a des tresses ? Elle n'est pas obligée de les défaire.",
+  "silence": 1
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Cinquième étape : le corps.",
-  "silence": 0.5
+  "texte": "Cinquième étape : le corps. Fais couler l'eau sur ton côté droit.",
+  "silence": 1
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ.",
-  "silence": 0.8
- },
- {
-  "id": "t16p2",
-  "scene": 16,
-  "texte": "« Le fidèle fait couler l'eau sur son côté droit, puis sur son côté gauche. »",
-  "silence": 0.8
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "D'abord tout le côté droit. Ensuite, tout le côté gauche.",
-  "silence": 1.6
+  "texte": "Puis sur ton côté gauche.",
+  "silence": 1.8
  },
  {
   "id": "t17p0",
   "scene": 17,
-  "texte": "Sixième étape : frotter.",
-  "silence": 0.5
+  "texte": "Sixième étape : frotter. Juste après avoir versé l'eau, frotte tout ton corps avec tes deux mains.",
+  "silence": 0.8
  },
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ.",
-  "silence": 0.8
- },
- {
-  "id": "t17p2",
-  "scene": 17,
-  "texte": "« Et immédiatement après, il se frotte avec les deux mains en veillant à ce que cette friction s'étende à tout le corps. »",
-  "silence": 0.7
- },
- {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "La friction, c'est le fait de frotter.",
-  "silence": 0.7
- },
- {
-  "id": "t17p4",
-  "scene": 17,
-  "texte": "« Pour les parties dont on doute que l'eau les ait atteintes, il faudra les mouiller et les frotter à nouveau. »",
-  "silence": 0.6
- },
- {
-  "id": "t17p5",
-  "scene": 17,
-  "texte": "Tu n'es pas sûr que l'eau a touché un endroit ? Tu recommences à cet endroit.",
-  "silence": 1.0
+  "texte": "Tu n'es pas sûr que l'eau ait touché un endroit ? Mouille-le, et frotte-le encore.",
+  "silence": 1.2
  },
  {
   "id": "t18p0",
   "scene": 18,
-  "texte": "Septième étape. L'eau n'arrive pas toujours partout. Le livre cite donc des endroits à ne pas oublier.",
+  "texte": "Septième étape : les endroits cachés. L'eau n'y arrive pas toujours.",
   "silence": 0.5
  },
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "« Le fidèle ne négligera pas de laver et frotter le creux de son nombril. » C'est au milieu du ventre.",
+  "texte": "Lave et frotte ton nombril, au milieu du ventre.",
   "silence": 0.6
  },
  {
   "id": "t18p2",
   "scene": 18,
-  "texte": "Il lave « la partie inférieure du menton. » C'est-à-dire le dessous.",
+  "texte": "Le dessous du menton. Et si tu as une barbe, passe tes doigts dedans.",
   "silence": 0.6
  },
  {
   "id": "t18p3",
   "scene": 18,
-  "texte": "« Il se passera les doigts dans la barbe. »",
+  "texte": "Les aisselles, sous les bras.",
   "silence": 0.6
  },
  {
   "id": "t18p4",
   "scene": 18,
-  "texte": "Puis « dans les aisselles. » C'est sous les bras.",
+  "texte": "Le dessous des genoux.",
   "silence": 0.6
  },
  {
   "id": "t18p5",
   "scene": 18,
-  "texte": "« Sous les genoux. »",
+  "texte": "Et le dessous des pieds.",
   "silence": 0.6
  },
  {
   "id": "t18p6",
   "scene": 18,
-  "texte": "Et « sur les parties inférieures des pieds. » C'est-à-dire le dessous des pieds.",
-  "silence": 0.6
- },
- {
-  "id": "t18p7",
-  "scene": 18,
-  "texte": "Il cite aussi les plis du corps, entre les fesses et en haut des cuisses. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.",
+  "texte": "N'oublie pas les plis du corps, entre les fesses et en haut des cuisses. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.",
   "silence": 0.9
  },
  {
   "id": "t19p0",
   "scene": 19,
-  "texte": "Et si l'on fait seulement le grand lavage, sans faire l'ablution ? Le livre répond.",
-  "silence": 0.5
+  "texte": "Et si tu fais seulement le grand lavage, sans l'ablution ?",
+  "silence": 0.6
  },
  {
   "id": "t19p1",
   "scene": 19,
-  "texte": "« Si le fidèle qui veut se purifier se borne à ce lavage sans faire l'ablution rituelle, cela est valable et suffisant. »",
+  "texte": "C'est valable, et cela suffit.",
   "silence": 0.7
  },
  {
   "id": "t19p2",
   "scene": 19,
-  "texte": "Se borner à ce lavage, c'est faire seulement ce lavage.",
-  "silence": 0.7
- },
- {
-  "id": "t19p3",
-  "scene": 19,
-  "texte": "« Mais, il est préférable pour lui de faire l'ablution », comme je viens de te le montrer.",
+  "texte": "Mais il vaut mieux faire aussi l'ablution, comme je viens de te le montrer.",
   "silence": 0.9
  },
  {
