@@ -9,7 +9,7 @@ import arabe
 D = arabe.DOSSIER.parent / "arabe_timbre"
 def isole(t):
     n = re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", t))
-    return not re.search("الله|لله|السلام|الصلاة|استغفرك", n)
+    return not re.search("الله|لله|السلام|الصلاة|الفلاح|استغفرك", n)
 def fichier(t):
     """le son à utiliser au montage"""
     p = D / (arabe.fichier(t).stem + ".flac"); return p if isole(t) and p.exists() else arabe.fichier(t)
