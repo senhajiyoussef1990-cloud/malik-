@@ -961,57 +961,52 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Parlons maintenant du Coran. Qu'est-ce que c'est ?",
+  "texte": "Et le Coran ? Voici ce qu'il faut croire.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Parlons",
+    "mot": "Et",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "maintenant",
-    "t": 0.316,
+    "mot": "le",
+    "t": 0.128,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 0.556,
+    "mot": "Coran",
+    "t": 0.378,
     "d": 0.2
    },
    {
-    "mot": "Coran.",
-    "t": 0.806,
-    "d": 0.2
-   },
-   {
-    "mot": "Qu'",
-    "t": 1.596,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.736,
+    "mot": "Voici",
+    "t": 1.248,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 1.796,
+    "t": 1.868,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 1.896,
+    "mot": "qu'",
+    "t": 2.008,
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 1.976,
+    "mot": "il",
+    "t": 2.128,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 2.156,
+    "mot": "faut",
+    "t": 2.188,
+    "d": 0.2
+   },
+   {
+    "mot": "croire.",
+    "t": 2.348,
     "d": 0.2
    }
   ],
@@ -1019,12 +1014,12 @@
    [
     false,
     0,
-    56066
+    68346
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.336,
-  "entendu": "Parlons maintenant du corps. Qu'est-ce que c'est ?"
+  "duree": 2.848,
+  "entendu": "Et le courant, voici ce qu'il faut croire."
  },
  {
   "id": "t04p1",

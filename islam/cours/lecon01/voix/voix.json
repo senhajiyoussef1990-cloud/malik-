@@ -1194,87 +1194,62 @@
  {
   "id": "t03p4",
   "scene": 3,
-  "texte": "Notre auteur est mort vers soixante-dix ans. Il a été enterré dans sa propre maison.",
+  "texte": "À sa mort, il a été enterré dans sa propre maison.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Notre",
-    "t": 0.136,
-    "d": 0.2
-   },
-   {
-    "mot": "auteur",
-    "t": 0.616,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.976,
-    "d": 0.2
-   },
-   {
-    "mot": "mort",
-    "t": 1.156,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 1.356,
-    "d": 0.2
-   },
-   {
-    "mot": "soixante",
-    "t": 1.606,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 1.856,
-    "d": 0.2
-   },
-   {
-    "mot": "ans.",
-    "t": 2.056,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.236,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 3.336,
-    "d": 0.2
-   },
-   {
-    "mot": "été",
-    "t": 3.456,
-    "d": 0.2
-   },
-   {
-    "mot": "enterré",
-    "t": 3.616,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 4.016,
+    "mot": "À",
+    "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "sa",
-    "t": 4.136,
+    "t": 0.113,
+    "d": 0.2
+   },
+   {
+    "mot": "mort,",
+    "t": 0.273,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.013,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.393,
+    "d": 0.2
+   },
+   {
+    "mot": "été",
+    "t": 1.493,
+    "d": 0.2
+   },
+   {
+    "mot": "enterré",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.253,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.393,
     "d": 0.2
    },
    {
     "mot": "propre",
-    "t": 4.296,
+    "t": 2.573,
     "d": 0.2
    },
    {
     "mot": "maison.",
-    "t": 4.536,
+    "t": 2.833,
     "d": 0.2
    }
   ],
@@ -1282,14 +1257,12 @@
    [
     false,
     0,
-    121789
+    80470
    ]
   ],
-  "liaisons_absentes": [
-   "dix‿ans"
-  ],
-  "duree": 5.075,
-  "entendu": "Notre auteur est mort vers 70 ans. Il a été enterré dans sa propre maison."
+  "liaisons_absentes": [],
+  "duree": 3.353,
+  "entendu": "À sa mort, il a été enterré dans sa propre maison."
  },
  {
   "id": "t04p0",
@@ -2225,87 +2198,87 @@
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Quand on le fait, on est approuvé. Quand on ne le fait pas, on est désapprouvé.",
+  "texte": "Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé.",
   "silence": 0.7,
   "mots": [
    {
-    "mot": "Quand",
+    "mot": "Si",
     "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 0.132,
+    "t": 0.192,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 0.272,
+    "t": 0.312,
     "d": 0.2
    },
    {
     "mot": "fait,",
-    "t": 0.392,
+    "t": 0.412,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 0.992,
+    "t": 0.912,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.092,
+    "t": 1.032,
     "d": 0.2
    },
    {
     "mot": "approuvé.",
-    "t": 1.232,
+    "t": 1.192,
     "d": 0.2
    },
    {
-    "mot": "Quand",
-    "t": 2.192,
+    "mot": "Si",
+    "t": 2.372,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 2.412,
+    "t": 2.732,
     "d": 0.2
    },
    {
     "mot": "ne",
-    "t": 2.612,
+    "t": 2.852,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.712,
+    "t": 2.952,
     "d": 0.2
    },
    {
     "mot": "fait",
-    "t": 2.812,
+    "t": 3.032,
     "d": 0.2
    },
    {
     "mot": "pas,",
-    "t": 3.012,
+    "t": 3.232,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 3.632,
+    "t": 3.892,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 3.712,
+    "t": 3.992,
     "d": 0.2
    },
    {
     "mot": "désapprouvé.",
-    "t": 3.832,
+    "t": 4.112,
     "d": 0.2
    }
   ],
@@ -2313,12 +2286,12 @@
    [
     false,
     0,
-    112133
+    115014
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.672,
-  "entendu": "Quand on le fait, on est approuvé. Quand on ne le fait pas, on est désapprouvé."
+  "duree": 4.792,
+  "entendu": "Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé."
  },
  {
   "id": "t06p2",
@@ -5860,77 +5833,77 @@
  {
   "id": "t18p0",
   "scene": 18,
-  "texte": "Comment dit-on ? السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous.",
+  "texte": "Voici comment saluer : السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Comment",
+    "mot": "Voici",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 0.22,
+    "mot": "comment",
+    "t": 0.486,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.44,
+    "mot": "saluer",
+    "t": 0.746,
     "d": 0.2
    },
    {
     "mot": "السَّلَامُ",
-    "t": 1.02,
+    "t": 1.646,
     "d": 0.2
    },
    {
     "mot": "عَلَيْكُم",
-    "t": 1.674,
+    "t": 2.3,
     "d": 0.2
    },
    {
     "mot": "Cela",
-    "t": 2.628,
+    "t": 3.254,
     "d": 0.2
    },
    {
     "mot": "veut",
-    "t": 2.842,
+    "t": 3.468,
     "d": 0.2
    },
    {
     "mot": "dire",
-    "t": 3.062,
+    "t": 3.688,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 3.362,
+    "t": 3.968,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.882,
+    "t": 4.508,
     "d": 0.2
    },
    {
     "mot": "salut",
-    "t": 4.022,
+    "t": 4.648,
     "d": 0.2
    },
    {
     "mot": "soit",
-    "t": 4.342,
+    "t": 4.968,
     "d": 0.2
    },
    {
     "mot": "sur",
-    "t": 4.602,
+    "t": 5.228,
     "d": 0.2
    },
    {
     "mot": "vous.",
-    "t": 4.822,
+    "t": 5.448,
     "d": 0.2
    }
   ],
@@ -5938,22 +5911,22 @@
    [
     false,
     0,
-    17288
+    32314
    ],
    [
     true,
-    24488,
-    55873
+    39514,
+    70900
    ],
    [
     false,
-    63073,
-    122449
+    78100,
+    137476
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.102,
-  "entendu": "Comment dit-on ? Assalamu alaikum. Cela veut dire que le salut soit sur vous."
+  "duree": 5.728,
+  "entendu": "Voici comment saluer. As-salamu alaikum. Cela veut dire que le salut soit sur vous."
  },
  {
   "id": "t18p1",

@@ -2154,7 +2154,7 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Comment le muezzin dit-il ces deux témoignages ?",
+  "texte": "Comment fait le muezzin pour ces deux témoignages ?",
   "silence": 0.5,
   "mots": [
    {
@@ -2163,38 +2163,38 @@
     "d": 0.2
    },
    {
+    "mot": "fait",
+    "t": 0.314,
+    "d": 0.2
+   },
+   {
     "mot": "le",
-    "t": 0.22,
+    "t": 0.594,
     "d": 0.2
    },
    {
     "mot": "muezzin",
-    "t": 0.47,
+    "t": 0.844,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 1.02,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.12,
+    "mot": "pour",
+    "t": 1.414,
     "d": 0.2
    },
    {
     "mot": "ces",
-    "t": 1.48,
+    "t": 1.754,
     "d": 0.2
    },
    {
     "mot": "deux",
-    "t": 1.6,
+    "t": 1.974,
     "d": 0.2
    },
    {
     "mot": "témoignages",
-    "t": 1.76,
+    "t": 2.274,
     "d": 0.2
    }
   ],
@@ -2202,14 +2202,12 @@
    [
     false,
     0,
-    59522
+    75696
    ]
   ],
-  "liaisons_absentes": [
-   "dit‿il"
-  ],
-  "duree": 2.48,
-  "entendu": "Comment le muésine dit-il ces deux témoignages ?"
+  "liaisons_absentes": [],
+  "duree": 3.154,
+  "entendu": "Comment fait le muetzin pour ces deux témoignages ?"
  },
  {
   "id": "t08p1",
