@@ -2561,7 +2561,7 @@
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "texte": "Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète.",
   "silence": 0.7,
   "mots": [
    {
@@ -2571,82 +2571,62 @@
    },
    {
     "mot": "loin,",
-    "t": 0.155,
+    "t": 0.17,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 0.515,
+    "t": 0.75,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 0.595,
+    "t": 0.85,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 0.755,
+    "t": 1.05,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 0.835,
+    "t": 1.21,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 0.975,
+    "t": 1.35,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 1.015,
+    "t": 1.45,
     "d": 0.2
    },
    {
     "mot": "سُنَّة",
-    "t": 1.42,
+    "t": 1.899,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 2.382,
+    "t": 2.861,
     "d": 0.2
    },
    {
     "mot": "exemple",
-    "t": 2.521,
+    "t": 3.008,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 2.921,
+    "t": 3.468,
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 3.021,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 4.044,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 4.509,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 4.975,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 5.441,
+    "mot": "Prophète.",
+    "t": 3.588,
     "d": 0.2
    }
   ],
@@ -2654,27 +2634,22 @@
    [
     false,
     0,
-    32888
+    44369
    ],
    [
     true,
-    34088,
-    49973
+    45569,
+    61454
    ],
    [
     false,
-    57173,
-    89846
-   ],
-   [
-    true,
-    97046,
-    141761
+    68654,
+    102093
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.907,
-  "entendu": "Plus loin, il dit que c'est une sunn. L'exemple du prophète... Sallallahu Alaihi Wasallam."
+  "duree": 4.254,
+  "entendu": "plus loin, il dit que c'est une sonne, l'exemple du prophète."
  },
  {
   "id": "t10p3",

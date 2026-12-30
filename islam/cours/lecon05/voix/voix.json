@@ -1537,7 +1537,7 @@
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Non. Le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, nous a appris que chacun reçoit selon son intention.",
+  "texte": "Non. Le Prophète nous a appris que chacun reçoit selon son intention.",
   "silence": 0.9,
   "mots": [
    {
@@ -1551,73 +1551,53 @@
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 1.277,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 2.325,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 2.791,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 3.257,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 3.723,
+    "mot": "Prophète",
+    "t": 1.257,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 4.541,
+    "t": 1.697,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 4.661,
+    "t": 1.837,
     "d": 0.2
    },
    {
     "mot": "appris",
-    "t": 4.841,
+    "t": 2.017,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 5.121,
+    "t": 2.377,
     "d": 0.2
    },
    {
     "mot": "chacun",
-    "t": 5.261,
+    "t": 2.537,
     "d": 0.2
    },
    {
     "mot": "reçoit",
-    "t": 5.561,
+    "t": 2.857,
     "d": 0.2
    },
    {
     "mot": "selon",
-    "t": 6.041,
+    "t": 3.397,
     "d": 0.2
    },
    {
     "mot": "son",
-    "t": 6.241,
+    "t": 3.637,
     "d": 0.2
    },
    {
     "mot": "intention.",
-    "t": 6.481,
+    "t": 3.877,
     "d": 0.2
    }
   ],
@@ -1625,22 +1605,12 @@
    [
     false,
     0,
-    48611
-   ],
-   [
-    true,
-    55811,
-    100526
-   ],
-   [
-    false,
-    107726,
-    169941
+    106484
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.081,
-  "entendu": "Non. Le prophète, s'allait Alléhi Wasallam, nous a appris que chacun reçoit selon son intention."
+  "duree": 4.437,
+  "entendu": "Non. Le prophète nous a appris que chacun reçoit selon son intention."
  },
  {
   "id": "t07p0",
@@ -2691,7 +2661,7 @@
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Parlons enfin des compagnons : ceux qui ont vu le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et ont cru en lui. Voici les quatre meilleurs, dans l'ordre.",
+  "texte": "Parlons enfin des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Voici les quatre meilleurs, dans l'ordre.",
   "silence": 0.5,
   "mots": [
    {
@@ -2716,112 +2686,92 @@
    },
    {
     "mot": "ceux",
-    "t": 2.087,
+    "t": 1.967,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 2.507,
+    "t": 2.347,
     "d": 0.2
    },
    {
     "mot": "ont",
-    "t": 2.747,
+    "t": 2.607,
     "d": 0.2
    },
    {
     "mot": "vu",
-    "t": 2.867,
+    "t": 2.767,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.087,
+    "t": 3.007,
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 3.227,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 4.259,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 4.725,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 5.191,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 5.657,
+    "mot": "Prophète",
+    "t": 3.147,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 6.454,
+    "t": 3.807,
     "d": 0.2
    },
    {
     "mot": "ont",
-    "t": 6.534,
+    "t": 4.007,
     "d": 0.2
    },
    {
     "mot": "cru",
-    "t": 6.655,
+    "t": 4.127,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 6.934,
+    "t": 4.387,
     "d": 0.2
    },
    {
     "mot": "lui.",
-    "t": 7.115,
+    "t": 4.547,
     "d": 0.2
    },
    {
     "mot": "Voici",
-    "t": 8.114,
+    "t": 5.507,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 8.494,
+    "t": 5.847,
     "d": 0.2
    },
    {
     "mot": "quatre",
-    "t": 8.634,
+    "t": 5.967,
     "d": 0.2
    },
    {
     "mot": "meilleurs,",
-    "t": 8.934,
+    "t": 6.207,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 9.494,
+    "t": 6.807,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 9.954,
+    "t": 7.127,
     "d": 0.2
    },
    {
     "mot": "ordre.",
-    "t": 10.114,
+    "t": 7.287,
     "d": 0.2
    }
   ],
@@ -2829,22 +2779,12 @@
    [
     false,
     0,
-    95026
-   ],
-   [
-    true,
-    102226,
-    146941
-   ],
-   [
-    false,
-    154141,
-    253308
+    184959
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 10.555,
-  "entendu": "Parlons enfin des compagnons, ceux qui ont vu le prophète Sallallahu Alaihi Wasallam et ont cru en lui, voici les 4 meilleurs dans l'ordre"
+  "duree": 7.707,
+  "entendu": "Parlons enfin des compagnons, ceux qui ont vu le prophète et ont cru en lui. Voici les quatre meilleurs dans l'ordre."
  },
  {
   "id": "t11p1",
@@ -2961,7 +2901,7 @@
  {
   "id": "t11p5",
   "scene": 11,
-  "texte": "Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Que Dieu les garde tous.",
+  "texte": "Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Que Dieu les garde tous.",
   "silence": 0.5,
   "mots": [
    {
@@ -2981,7 +2921,7 @@
    },
    {
     "mot": "quatre",
-    "t": 0.492,
+    "t": 0.622,
     "d": 0.2
    },
    {
@@ -2996,92 +2936,72 @@
    },
    {
     "mot": "ceux",
-    "t": 2.112,
+    "t": 1.972,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 2.412,
+    "t": 2.292,
     "d": 0.2
    },
    {
     "mot": "ont",
-    "t": 2.592,
+    "t": 2.452,
     "d": 0.2
    },
    {
     "mot": "dirigé",
-    "t": 2.712,
+    "t": 2.572,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 3.212,
+    "t": 3.052,
     "d": 0.2
    },
    {
     "mot": "musulmans",
-    "t": 3.312,
+    "t": 3.132,
     "d": 0.2
    },
    {
     "mot": "après",
-    "t": 3.872,
+    "t": 3.692,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.092,
+    "t": 3.992,
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 4.252,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 5.169,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 5.634,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 6.1,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 6.566,
+    "mot": "Prophète.",
+    "t": 4.132,
     "d": 0.2
    },
    {
     "mot": "Que",
-    "t": 7.332,
+    "t": 4.992,
     "d": 0.2
    },
    {
     "mot": "Dieu",
-    "t": 7.486,
+    "t": 5.352,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 7.746,
+    "t": 5.572,
     "d": 0.2
    },
    {
     "mot": "garde",
-    "t": 7.966,
+    "t": 5.712,
     "d": 0.2
    },
    {
     "mot": "tous.",
-    "t": 8.266,
+    "t": 5.932,
     "d": 0.2
    }
   ],
@@ -3089,22 +3009,12 @@
    [
     false,
     0,
-    116849
-   ],
-   [
-    true,
-    124049,
-    168764
-   ],
-   [
-    false,
-    175964,
-    212782
+    157255
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.866,
-  "entendu": "Ce sont les quatre premiers califs, ceux qui ont dirigé les musulmans après le prophète, Sallallahu Alaihi Wasallam, que Dieu les garde tous."
+  "duree": 6.552,
+  "entendu": "Ce sont les quatre premiers califs, ceux qui ont dirigé les musulmans après le prophète, que Dieu les garde tous."
  },
  {
   "id": "t11p6",

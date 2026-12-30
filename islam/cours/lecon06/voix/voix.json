@@ -3348,7 +3348,7 @@
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Tu te souviens de ce mot ? C'est l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Nous le suivons.",
+  "texte": "Tu te souviens de ce mot ? C'est l'exemple du Prophète. Nous le suivons.",
   "silence": 0.9,
   "mots": [
    {
@@ -3383,67 +3383,47 @@
    },
    {
     "mot": "C'",
-    "t": 1.742,
+    "t": 1.922,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.942,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
     "t": 2.202,
     "d": 0.2
    },
    {
+    "mot": "l'",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
     "mot": "exemple",
-    "t": 2.262,
+    "t": 2.382,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 2.682,
+    "t": 2.802,
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 2.822,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 3.86,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 4.326,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 4.792,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 5.258,
+    "mot": "Prophète.",
+    "t": 2.942,
     "d": 0.2
    },
    {
     "mot": "Nous",
-    "t": 6.024,
+    "t": 4.142,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 6.179,
+    "t": 4.242,
     "d": 0.2
    },
    {
     "mot": "suivons.",
-    "t": 6.319,
+    "t": 4.402,
     "d": 0.2
    }
   ],
@@ -3451,22 +3431,12 @@
    [
     false,
     0,
-    85451
-   ],
-   [
-    true,
-    92651,
-    137366
-   ],
-   [
-    false,
-    144566,
-    164612
+    118615
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.859,
-  "entendu": "Tu te souviens de ce mot ? C'est l'exemple du prophète. SallaAllahu Alaihi Wasallam. Nous le suivons."
+  "duree": 4.942,
+  "entendu": "Tu te souviens de ce mot ? C'est l'exemple du prophète, nous le suivons."
  },
  {
   "id": "t13p0",
@@ -7024,7 +6994,7 @@
  {
   "id": "t25p3",
   "scene": 25,
-  "texte": "Écoute ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.",
+  "texte": "Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.",
   "silence": 0.9,
   "mots": [
    {
@@ -7048,173 +7018,153 @@
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 0.867,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 2.281,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 2.747,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 3.213,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 3.678,
+    "mot": "Prophète",
+    "t": 0.847,
     "d": 0.2
    },
    {
     "mot": "promet",
-    "t": 4.532,
+    "t": 1.287,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 4.812,
+    "t": 1.587,
     "d": 0.2
    },
    {
     "mot": "celui",
-    "t": 5.032,
+    "t": 1.807,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 5.252,
+    "t": 2.047,
     "d": 0.2
    },
    {
     "mot": "fait",
-    "t": 5.492,
+    "t": 2.327,
     "d": 0.2
    },
    {
     "mot": "bien",
-    "t": 5.692,
+    "t": 2.487,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 5.932,
+    "t": 2.707,
     "d": 0.2
    },
    {
     "mot": "ablutions",
-    "t": 6.132,
+    "t": 2.907,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 6.692,
+    "t": 3.467,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 7.012,
+    "t": 4.047,
     "d": 0.2
    },
    {
     "mot": "ces",
-    "t": 7.262,
+    "t": 4.297,
     "d": 0.2
    },
    {
     "mot": "mots.",
-    "t": 7.352,
+    "t": 4.407,
     "d": 0.2
    },
    {
     "mot": "Les",
-    "t": 8.372,
+    "t": 5.487,
     "d": 0.2
    },
    {
     "mot": "huit",
-    "t": 8.472,
+    "t": 5.607,
     "d": 0.2
    },
    {
     "mot": "portes",
-    "t": 8.692,
+    "t": 5.827,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 9.112,
+    "t": 6.207,
     "d": 0.2
    },
    {
     "mot": "Paradis",
-    "t": 9.232,
+    "t": 6.327,
     "d": 0.2
    },
    {
     "mot": "s'",
-    "t": 9.792,
+    "t": 6.927,
     "d": 0.2
    },
    {
     "mot": "ouvrent",
-    "t": 10.032,
+    "t": 7.147,
     "d": 0.2
    },
    {
     "mot": "pour",
-    "t": 10.232,
+    "t": 7.367,
     "d": 0.2
    },
    {
     "mot": "lui,",
-    "t": 10.432,
+    "t": 7.567,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 10.712,
+    "t": 7.807,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 11.212,
+    "t": 8.367,
     "d": 0.2
    },
    {
     "mot": "entre",
-    "t": 11.372,
+    "t": 8.547,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 11.612,
+    "t": 8.827,
     "d": 0.2
    },
    {
     "mot": "celle",
-    "t": 11.852,
+    "t": 9.067,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 12.092,
+    "t": 9.387,
     "d": 0.2
    },
    {
     "mot": "lui",
-    "t": 12.292,
+    "t": 9.627,
     "d": 0.2
    },
    {
     "mot": "plaît.",
-    "t": 12.432,
+    "t": 9.767,
     "d": 0.2
    }
   ],
@@ -7222,22 +7172,12 @@
    [
     false,
     0,
-    47545
-   ],
-   [
-    true,
-    54745,
-    99460
-   ],
-   [
-    false,
-    106660,
-    309737
+    243047
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 12.906,
-  "entendu": "écoute ce que le prophète Sallallahu Alaihi Wasallam promet à celui qui fait bien ses ablutions et dit ses mots les huit portes du paradis s'ouvrent pour lui et il entre par celle qui lui plaît"
+  "duree": 10.127,
+  "entendu": "Écoute ce que le prophète promet à celui qui fait bien ses ablutions, et dit ses mots. Les huit portes du paradis s'ouvrent pour lui, et il entre par celle qui lui plaît."
  },
  {
   "id": "t26p0",

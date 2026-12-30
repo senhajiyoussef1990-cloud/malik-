@@ -556,7 +556,7 @@
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "C'est مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "texte": "C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
   "silence": 0.9,
   "mots": [
    {
@@ -566,32 +566,32 @@
    },
    {
     "mot": "est",
-    "t": 0.23,
+    "t": 0.236,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّد",
-    "t": 0.545,
+    "t": 0.511,
     "d": 0.2
    },
    {
     "mot": "صَلَّى",
-    "t": 1.416,
+    "t": 1.008,
     "d": 0.2
    },
    {
     "mot": "اللَّهُ",
-    "t": 1.882,
+    "t": 1.505,
     "d": 0.2
    },
    {
     "mot": "عَلَيْهِ",
-    "t": 2.347,
+    "t": 2.002,
     "d": 0.2
    },
    {
     "mot": "وَسَلَّمَ",
-    "t": 2.813,
+    "t": 2.499,
     "d": 0.2
    }
   ],
@@ -599,22 +599,17 @@
    [
     false,
     0,
-    11887
+    11062
    ],
    [
     true,
-    13087,
-    32779
-   ],
-   [
-    true,
-    33979,
-    78694
+    12262,
+    71909
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.279,
-  "entendu": "C'est Mohammed, s'allait-il à l'aise et à la salle."
+  "duree": 2.996,
+  "entendu": "C'est Mohammed, s'il vous plaît."
  },
  {
   "id": "t03p0",
@@ -3627,7 +3622,7 @@
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Voici des mots que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, disait avant de s'endormir. Ils font partie d'une invocation plus longue.",
+  "texte": "Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.",
   "silence": 0.5,
   "mots": [
    {
@@ -3647,102 +3642,82 @@
    },
    {
     "mot": "que",
-    "t": 0.755,
+    "t": 0.795,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 0.915,
+    "t": 1.035,
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 1.055,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 2.106,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 2.572,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 3.038,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 3.503,
+    "mot": "Prophète",
+    "t": 1.155,
     "d": 0.2
    },
    {
     "mot": "disait",
-    "t": 4.286,
+    "t": 1.655,
     "d": 0.2
    },
    {
     "mot": "avant",
-    "t": 4.666,
+    "t": 2.115,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.846,
+    "t": 2.535,
     "d": 0.2
    },
    {
     "mot": "s'",
-    "t": 5.066,
+    "t": 2.735,
     "d": 0.2
    },
    {
     "mot": "endormir.",
-    "t": 5.206,
+    "t": 2.855,
     "d": 0.2
    },
    {
     "mot": "Ils",
-    "t": 6.526,
+    "t": 4.115,
     "d": 0.2
    },
    {
     "mot": "font",
-    "t": 6.726,
+    "t": 4.295,
     "d": 0.2
    },
    {
     "mot": "partie",
-    "t": 6.926,
+    "t": 4.475,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 7.266,
+    "t": 4.795,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 7.406,
+    "t": 4.935,
     "d": 0.2
    },
    {
     "mot": "invocation",
-    "t": 7.506,
+    "t": 5.035,
     "d": 0.2
    },
    {
     "mot": "plus",
-    "t": 8.066,
+    "t": 5.575,
     "d": 0.2
    },
    {
     "mot": "longue.",
-    "t": 8.346,
+    "t": 5.875,
     "d": 0.2
    }
   ],
@@ -3750,21 +3725,11 @@
    [
     false,
     0,
-    43346
-   ],
-   [
-    true,
-    50546,
-    95261
-   ],
-   [
-    false,
-    102461,
-    215290
+    153273
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.97,
+  "duree": 6.386,
   "entendu": "Voici des mots que le prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue."
  },
  {

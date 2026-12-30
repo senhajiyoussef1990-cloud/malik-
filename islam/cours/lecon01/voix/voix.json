@@ -2537,7 +2537,7 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "texte": "الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.",
   "silence": 0.7,
   "mots": [
    {
@@ -2572,17 +2572,17 @@
    },
    {
     "mot": "obligatoire.",
-    "t": 1.891,
+    "t": 1.871,
     "d": 0.2
    },
    {
     "mot": "Dieu",
-    "t": 3.071,
+    "t": 3.111,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 3.411,
+    "t": 3.431,
     "d": 0.2
    },
    {
@@ -2592,77 +2592,57 @@
    },
    {
     "mot": "demande,",
-    "t": 3.711,
+    "t": 3.731,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 4.111,
+    "t": 4.091,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.631,
+    "t": 4.471,
     "d": 0.2
    },
    {
     "mot": "Coran,",
-    "t": 4.881,
+    "t": 4.611,
     "d": 0.2
    },
    {
     "mot": "ou",
-    "t": 5.371,
+    "t": 5.051,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 5.671,
+    "t": 5.551,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 5.851,
+    "t": 5.751,
     "d": 0.2
    },
    {
     "mot": "bouche",
-    "t": 5.971,
+    "t": 5.891,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 6.291,
+    "t": 6.231,
     "d": 0.2
    },
    {
     "mot": "son",
-    "t": 6.391,
+    "t": 6.371,
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 6.551,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 7.605,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 8.07,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 8.536,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 9.002,
+    "mot": "Prophète.",
+    "t": 6.511,
     "d": 0.2
    }
   ],
@@ -2675,17 +2655,12 @@
    [
     false,
     30325,
-    175313
-   ],
-   [
-    true,
-    182513,
-    227228
+    175947
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 9.468,
-  "entendu": "C'est ce qui est obligatoire. Dieu nous le demande dans le Coran ou par la bouche de son prophète."
+  "duree": 7.331,
+  "entendu": "C'est ce qui est obligatoire. Dieu nous le demande dans le Coran ou par la bouche de Son prophète."
  },
  {
   "id": "t07p1",
@@ -2846,7 +2821,7 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "La سُنَّة, c'est ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, faisait souvent, devant tout le monde, sans que ce soit obligatoire.",
+  "texte": "La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire.",
   "silence": 0.7,
   "mots": [
    {
@@ -2861,107 +2836,87 @@
    },
    {
     "mot": "c'",
-    "t": 1.716,
+    "t": 1.465,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.716,
+    "t": 1.63,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 2.116,
+    "t": 1.69,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 2.196,
+    "t": 1.811,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.336,
+    "t": 1.931,
     "d": 0.2
    },
    {
-    "mot": "Prophète,",
-    "t": 2.436,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 3.442,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 3.908,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 4.373,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 4.839,
+    "mot": "Prophète",
+    "t": 2.03,
     "d": 0.2
    },
    {
     "mot": "faisait",
-    "t": 5.798,
+    "t": 2.45,
     "d": 0.2
    },
    {
     "mot": "souvent,",
-    "t": 6.018,
+    "t": 2.71,
     "d": 0.2
    },
    {
     "mot": "devant",
-    "t": 6.458,
+    "t": 3.51,
     "d": 0.2
    },
    {
     "mot": "tout",
-    "t": 6.678,
+    "t": 3.71,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 6.938,
+    "t": 3.99,
     "d": 0.2
    },
    {
     "mot": "monde,",
-    "t": 7.018,
+    "t": 4.131,
     "d": 0.2
    },
    {
     "mot": "sans",
-    "t": 7.278,
+    "t": 4.73,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 7.718,
+    "t": 4.93,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 7.858,
+    "t": 5.091,
     "d": 0.2
    },
    {
     "mot": "soit",
-    "t": 7.998,
+    "t": 5.23,
     "d": 0.2
    },
    {
     "mot": "obligatoire.",
-    "t": 8.178,
+    "t": 5.43,
     "d": 0.2
    }
   ],
@@ -2969,32 +2924,22 @@
    [
     false,
     0,
-    10871
+    10870
    ],
    [
     true,
-    12071,
-    27956
+    12070,
+    27955
    ],
    [
     false,
-    35156,
-    75403
-   ],
-   [
-    true,
-    82603,
-    127318
-   ],
-   [
-    false,
-    134518,
-    215953
+    35155,
+    152469
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.998,
-  "entendu": "la sunn. C'est ce que le prophète s'allait Alléhi Wasallam faisait souvent devant tout le monde sans que ce soit obligatoire."
+  "duree": 6.353,
+  "entendu": "la sunne. C'est ce que le prophète faisait souvent devant tout le monde sans que ce soit obligatoire."
  },
  {
   "id": "t08p1",

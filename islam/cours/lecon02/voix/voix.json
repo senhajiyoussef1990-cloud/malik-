@@ -856,7 +856,7 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "texte": "Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète.",
   "silence": 0.6,
   "mots": [
    {
@@ -896,37 +896,37 @@
    },
    {
     "mot": "jour,",
-    "t": 2.239,
+    "t": 2.259,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 3.099,
+    "t": 3.079,
     "d": 0.2
    },
    {
     "mot": "ange",
-    "t": 3.219,
+    "t": 3.159,
     "d": 0.2
    },
    {
     "mot": "Gabriel",
-    "t": 3.339,
+    "t": 3.259,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 3.839,
+    "t": 3.679,
     "d": 0.2
    },
    {
     "mot": "posé",
-    "t": 3.979,
+    "t": 3.939,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 4.319,
+    "t": 4.299,
     "d": 0.2
    },
    {
@@ -940,28 +940,8 @@
     "d": 0.2
    },
    {
-    "mot": "Prophète",
-    "t": 4.999,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 5.729,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 6.195,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 6.661,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 7.126,
+    "mot": "Prophète.",
+    "t": 4.979,
     "d": 0.2
    }
   ],
@@ -969,16 +949,11 @@
    [
     false,
     0,
-    136295
-   ],
-   [
-    true,
-    137495,
-    182210
+    133889
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.592,
+  "duree": 5.579,
   "entendu": "Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au prophète."
  },
  {
