@@ -26,7 +26,7 @@ dict(p=2, h="Cinq prières, chaque jour", e=[
  ("C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.", 0.9)]),
 dict(p=2, h="Chaque prière a son heure", e=[
  dict(t="mot", q=0, a="فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا", f="« … la Salât demeure, pour les croyants, une prescription, à des temps déterminés. »")],
- s="Coran, sourate 4, verset 103. Récitation : Saad Al-Ghamidi. Trad. M. Hamidullah", d=[
+ s="Coran, sourate 4, verset 103. Récitation : Aaqib Azeez. Trad. M. Hamidullah", d=[
  ("Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en entier.", 0.7),
  ("@004103", 1),
  ("As-tu compris ? La prière est obligatoire, et chaque prière se fait à son heure.", 0.9)]),

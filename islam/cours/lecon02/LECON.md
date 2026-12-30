@@ -49,7 +49,7 @@ Dieu est unique. Qu'est-ce que cela veut dire ? Personne n'est son égal. Il n'a
 
 **La sourate 112**
 
-C'est ce que dit une sourate très courte et très connue, la sourate cent douze. Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran. [Coran 112:1-4, récité par Saad Al-Ghamidi] En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. » Implorer, c'est demander de tout son cœur. Tu retrouves ici ce que nous venons de voir : pas d'enfant, pas de père, pas d'égal.
+C'est ce que dit une sourate très courte et très connue, la sourate cent douze. Elle a quatre versets. Écoute-la en entier, en suivant le texte à l'écran. [Coran 112:1-4, récité par Aaqib Azeez] En voici le sens : « Dis : Il est اللَّه, Unique. اللَّه, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. » Implorer, c'est demander de tout son cœur. Tu retrouves ici ce que nous venons de voir : pas d'enfant, pas de père, pas d'égal.
 
 *Source : Coran, sourate 112, versets 1 à 4. Trad. M. Hamidullah. Citée en note, رِسَالَة, p. 13*
 
@@ -82,7 +82,7 @@ Imagine une grande forêt, et une seule feuille qui tombe d'un arbre. Qui le sai
 
 **Il sait ce que chacun porte en lui**
 
-Il sait aussi ce que tu portes en toi. Écoute ce verset de la sourate cinquante. [Coran 50:16, récité par Saad Al-Ghamidi] En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. » La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.
+Il sait aussi ce que tu portes en toi. Écoute ce verset de la sourate cinquante. [Coran 50:16, récité par Aaqib Azeez] En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. » La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.
 
 *Source : Coran, sourate 50, verset 16. Trad. M. Hamidullah. Cité en note, رِسَالَة, p. 14*
 

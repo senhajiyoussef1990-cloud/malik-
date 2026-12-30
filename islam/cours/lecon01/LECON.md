@@ -62,7 +62,7 @@ Prenons un exemple, que nous verrons à la fin de cette leçon : le salut. Répo
 
 **Le savoir, dans le Coran**
 
-Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu. Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Saad Al-Ghamidi] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Retiens ceci : c'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui a appris à l'homme ce qu'il ne savait pas.
+Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu. Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Aaqib Azeez] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Retiens ceci : c'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui a appris à l'homme ce qu'il ne savait pas.
 
 *Source : Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah*
 

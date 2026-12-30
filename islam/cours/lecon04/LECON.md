@@ -43,7 +43,7 @@ Troisième partie : le jugement. Au marché, on pèse les fruits avec une balanc
 
 **Le poids d'un atome**
 
-Même un tout petit geste ? Écoute ces deux versets de la sourate quatre-vingt-dix-neuf, en suivant le texte à l'écran. [Coran 99:7-8, récité par Saad Al-Ghamidi] En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. » Un atome, c'est une chose minuscule. Aucun bien n'est perdu, même tout petit. Et aucun mal n'est oublié.
+Même un tout petit geste ? Écoute ces deux versets de la sourate quatre-vingt-dix-neuf, en suivant le texte à l'écran. [Coran 99:7-8, récité par Aaqib Azeez] En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. » Un atome, c'est une chose minuscule. Aucun bien n'est perdu, même tout petit. Et aucun mal n'est oublié.
 
 *Source : Coran, sourate 99, versets 7 et 8. Trad. M. Hamidullah. Verset 7 cité dans la رِسَالَة, p. 17*
 
@@ -55,7 +55,7 @@ Chacun recevra aussi le compte de sa vie, par écrit. Il recevra des pages, où 
 
 **Dans la main droite**
 
-Et comment recevra-t-on ce livre ? Écoute ces versets de la sourate quatre-vingt-quatre. [Coran 84:7-9, récité par Saad Al-Ghamidi] En voici le sens : « Celui qui recevra son livre en sa main droite sera soumis à un jugement facile, et retournera réjoui auprès de sa famille. »
+Et comment recevra-t-on ce livre ? Écoute ces versets de la sourate quatre-vingt-quatre. [Coran 84:7-9, récité par Aaqib Azeez] En voici le sens : « Celui qui recevra son livre en sa main droite sera soumis à un jugement facile, et retournera réjoui auprès de sa famille. »
 
 *Source : Coran, sourate 84, versets 7 à 9. Cités en note, رِسَالَة, p. 19*
 

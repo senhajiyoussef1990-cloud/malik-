@@ -49,7 +49,7 @@ Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ? Pou
 
 **Un même message**
 
-Et quel était leur message ? Le Coran répond dans la sourate vingt et un. Écoute, en suivant le texte à l'écran. [Coran 21:25, récité par Saad Al-Ghamidi] En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. » C'est exactement ce que nous avons appris dans la leçon deux. Tous les envoyés ont apporté le même message : un seul Dieu.
+Et quel était leur message ? Le Coran répond dans la sourate vingt et un. Écoute, en suivant le texte à l'écran. [Coran 21:25, récité par Aaqib Azeez] En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. » C'est exactement ce que nous avons appris dans la leçon deux. Tous les envoyés ont apporté le même message : un seul Dieu.
 
 *Source : Coran, sourate 21, verset 25. Trad. M. Hamidullah*
 
@@ -70,7 +70,7 @@ Quatrième partie. Qui est le dernier de ces envoyés ? C'est مُحَمَّد �
 
 **Ce que dit le Coran**
 
-C'est écrit dans le Coran, dans la sourate trente-trois. Écoute. [Coran 33:40, récité par Saad Al-Ghamidi] En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout. Après lui, il n'y a donc plus de nouveau prophète.
+C'est écrit dans le Coran, dans la sourate trente-trois. Écoute. [Coran 33:40, récité par Aaqib Azeez] En voici le sens : « مُحَمَّد n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » Et le verset se termine ainsi : « اللَّه est Omniscient. » Il sait tout. Après lui, il n'y a donc plus de nouveau prophète.
 
 *Source : Coran, sourate 33, verset 40. Traduction citée en note, رِسَالَة, p. 17 ; fin : M. Hamidullah*
 

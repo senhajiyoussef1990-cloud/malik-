@@ -1,4 +1,4 @@
-# Leçon 2. Mêmes règles que la leçon 1 : tout vient du livre, avec la page. Les versets sont récités par Saad Al-Ghamidi, jamais par la voix de synthèse,
+# Leçon 2. Mêmes règles que la leçon 1 : tout vient du livre, avec la page. Les versets sont récités par Aaqib Azeez, jamais par la voix de synthèse,
 # y compris quand l'auteur reprend les mots d'un verset (feuille, veine jugulaire, noms les plus beaux) : ces passages sont seulement affichés ou dits en français.
 NUMERO, TITRE = 2, "Un Dieu unique"
 PLAN = ["Rappel", "Le cœur et la langue", "Dieu est unique", "Ce que l'on sait de lui", "Pratique et révision"]

@@ -20,7 +20,7 @@ def avec_recitation(voix, lecon, recit, tmp):
         if s["id"] in R:
             r = R[s["id"]]; k = "r" + r["verset"]; shutil.copy(verset(r["verset"], recit), tmp / f"{k}.flac")
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(tmp / f"{k}.flac")], capture_output=True, text=True, check=True).stdout)
-            v.append(dict(id=k, scene=s["scene"], texte="Appel à la prière" if r["verset"] in ("adhan", "iqama") else "Récitation de Saad Al-Ghamidi", silence=r["silence"], duree=round(dur, 3), mots=[]))
+            v.append(dict(id=k, scene=s["scene"], texte="Appel à la prière" if r["verset"] in ("adhan", "iqama") else "Récitation d'Aaqib Azeez", silence=r["silence"], duree=round(dur, 3), mots=[]))
     (tmp / "voix.json").write_text(json.dumps(v, ensure_ascii=False)); return tmp
 a = p.parse_args(); voix, sortie = Path(a.voix), Path(a.sortie); sortie.parent.mkdir(parents=True, exist_ok=True); R0 = Path(a.recit or sortie.parent / "recitation")
 voix = avec_recitation(fondre(humaines(voix, R0, sortie.parent / "humaine"), sortie.parent / "fondu"), a.lecon, R0, sortie.parent / "voix"); d = calage(voix)

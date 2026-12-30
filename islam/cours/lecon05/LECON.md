@@ -64,7 +64,7 @@ Quatrième partie : ce que croit le musulman. Voici une chose qui rassure beauco
 
 **La parole ferme**
 
-Et qu'est-ce qui rend le croyant solide ? Écoute ce verset de la sourate quatorze. [Coran 14:27, récité par Saad Al-Ghamidi] En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. » Affermir, c'est rendre solide. Et quelle est cette parole ferme ? C'est لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.
+Et qu'est-ce qui rend le croyant solide ? Écoute ce verset de la sourate quatorze. [Coran 14:27, récité par Aaqib Azeez] En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. » Affermir, c'est rendre solide. Et quelle est cette parole ferme ? C'est لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.
 
 *Source : Coran, sourate 14, verset 27. Trad. M. Hamidullah. Cité dans la رِسَالَة, p. 20-21*
 

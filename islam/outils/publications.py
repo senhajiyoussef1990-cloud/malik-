@@ -37,7 +37,7 @@ for n, (titre, intro, points, coran, cles) in L.items():
     assert all(b[0] - a[0] >= 10 for a, b in zip(ch, ch[1:]))                       # règle de YouTube pour les chapitres
     src = {F.FORMULES[c][0] for s in json.loads((I / f"cours/lecon{n:02}/segments.json").read_text()) for x in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*", s["texte"]) if (c := F.nu(x)) in F.FORMULES}
     cr = ["Livre : la Risâla d'Ibn Abî Zayd al-Qayrawânî, trad. Léon Bercher, revue par Mohammed Zawi (Dar Al-Kotob Al-Ilmiyah). La page est affichée à l'écran."]
-    if coran: cr.append(f"Coran : {coran}. " + ("" if n == 8 else "Récitation : Saad Al-Ghamidi. ") + "Traduction : M. Hamidullah.")
+    if coran: cr.append(f"Coran : {coran}. " + ("" if n == 8 else "Récitation : Aaqib Azeez, lecture Hafs (Wikimedia Commons, domaine public, CC0). ") + "Traduction : M. Hamidullah.")
     cr.append("Salut du début et de la fin : voix humaine, extrait de youtube.com/watch?v=FsNclDLvupu, licence CC BY (extrait coupé et mis au même volume).")
     if any("Hisnul" in x for x in src): cr.append("Invocations : lecture humaine, archive.org/details/HisnulMuslimAudio_201510")
     if any("Shahadah" in x for x in src): cr.append("Shahada : lecture humaine, archive.org/details/Shahadah")
@@ -54,7 +54,7 @@ for n, (titre, intro, points, coran, cles) in L.items():
     fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
-AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 10."), ("a2", "J'ai l'accord pour les récitations de Saad Al-Ghamidi (leçons 1 à 5, et 9)."),
+AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 10."), 
  ("a3", "J'ai vérifié les droits des lecteurs humains pris sur archive.org (leçons 2 à 6, et l'appel à la prière de la leçon 10)."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
 REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Une leçon à la fois, dans l'ordre. Chaque leçon commence par un rappel de la précédente.")]
 CH = "Taallam, تَعَلَّمْ, veut dire « apprends ».\n\nApprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."

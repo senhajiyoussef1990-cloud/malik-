@@ -1,4 +1,4 @@
-# Leçon 4. Mêmes règles : tout vient du livre, avec la page. Versets : Saad Al-Ghamidi. Formules : lecteurs humains (outils/formules.py).
+# Leçon 4. Mêmes règles : tout vient du livre, avec la page. Versets : Aaqib Azeez. Formules : lecteurs humains (outils/formules.py).
 NUMERO, TITRE = 4, "Le Jour Dernier"
 PLAN = ["Rappel", "L'Heure", "Le jugement", "Le Paradis et l'Enfer", "Pratique : le repentir"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"

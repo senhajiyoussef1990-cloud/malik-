@@ -28,9 +28,9 @@ Deuxième partie. Combien y a-t-il de prières dans une journée ? Il y en a cin
 
 **Chaque prière a son heure**
 
-Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en entier. [Coran 4:103, récité par Saad Al-Ghamidi] As-tu compris ? La prière est obligatoire, et chaque prière se fait à son heure.
+Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en entier. [Coran 4:103, récité par Aaqib Azeez] As-tu compris ? La prière est obligatoire, et chaque prière se fait à son heure.
 
-*Source : Coran, sourate 4, verset 103. Récitation : Saad Al-Ghamidi. Trad. M. Hamidullah*
+*Source : Coran, sourate 4, verset 103. Récitation : Aaqib Azeez. Trad. M. Hamidullah*
 
 **Les cinq noms**
 

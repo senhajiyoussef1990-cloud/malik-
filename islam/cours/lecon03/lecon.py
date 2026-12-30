@@ -1,4 +1,4 @@
-# Leçon 3. Mêmes règles : tout vient du livre, avec la page. Versets : Saad Al-Ghamidi. Shahada : lecteur humain, archive.org « Shahadah » (outils/formules.py).
+# Leçon 3. Mêmes règles : tout vient du livre, avec la page. Versets : Aaqib Azeez. Shahada : lecteur humain, archive.org « Shahadah » (outils/formules.py).
 NUMERO, TITRE = 3, "La parole de Dieu et ses envoyés"
 PLAN = ["Rappel", "La parole de Dieu", "Les envoyés", "Le dernier Prophète", "La shahada"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"

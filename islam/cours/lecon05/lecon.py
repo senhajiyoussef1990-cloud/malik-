@@ -1,4 +1,4 @@
-# Leçon 5. Mêmes règles : tout vient du livre, avec la page. Verset : Saad Al-Ghamidi. Formules : lecteurs humains (outils/formules.py).
+# Leçon 5. Mêmes règles : tout vient du livre, avec la page. Verset : Aaqib Azeez. Formules : lecteurs humains (outils/formules.py).
 NUMERO, TITRE = 5, "La foi, en paroles et en actes"
 PLAN = ["Rappel", "Qu'est-ce que la foi ?", "L'intention", "Ce que croit le musulman", "Pratique : chaque jour"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
