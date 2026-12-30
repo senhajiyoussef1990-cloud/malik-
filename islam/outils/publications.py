@@ -1,6 +1,7 @@
 """Page des publications YouTube : titre, description, chapitres et mots-clés de chaque leçon, avec boutons « Copier ».
 Usage : python publications.py DOSSIER   (DOSSIER/fN/donnees.json : minutages du montage)   -> islam/publications.html"""
 import html, json, re, sys
+from datetime import date
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import formules as F
 I = Path(__file__).resolve().parents[1]
@@ -56,8 +57,14 @@ for n, (titre, intro, points, coran, cles) in L.items():
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
 AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 10."), 
  ("a3", "J'ai vérifié les droits des lecteurs humains pris sur archive.org (leçons 2 à 6, et l'appel à la prière de la leçon 10)."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
-REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Une leçon à la fois, dans l'ordre. Chaque leçon commence par un rappel de la précédente.")]
+REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h, dans l'ordre. Voir le calendrier.")]
 CH = "Taallam, تَعَلَّمْ, veut dire « apprends ».\n\nApprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
+# calendrier voulu par le propriétaire : leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h
+DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22"}
+JOURS, MOIS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split(), "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+def jour(d): d = date.fromisoformat(d); return f"{JOURS[d.weekday()].capitalize()} {'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}"
+assert list(DATES) == list(L)
+CAL = "".join(f'<li data-l="l{n}"><a href="#l{n}"><b>{jour(d)}{"" if n < 4 else ", 18 h"}</b><span>Leçon {n} : {html.escape(L[n][0].split(" | ")[0])}</span><small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg</small></a><i>Publiée</i></li>' for n, d in DATES.items())
 page = '''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Publications de Taallam</title><style>
 :root{--f:#0b1615;--p:#12211f;--l:#29403d;--t:#eef3f0;--d:#a9bab5;--o:#dcb96a}
 *{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
@@ -68,14 +75,16 @@ details{border-top:1px solid var(--l)}details:last-of-type{border-bottom:1px sol
 button{min-height:44px;min-width:104px;padding:0 16px;border:1px solid var(--o);border-radius:6px;background:none;color:var(--o);font:600 16px system-ui,sans-serif;cursor:pointer}button.fait{background:var(--o);color:#14201e}
 pre{margin:0;padding:14px;background:var(--p);border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.55 system-ui,sans-serif;user-select:text;-webkit-user-select:text}.g{font-size:18px}
 label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;cursor:pointer}input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--o);flex:none}
+.cal{list-style:none;margin:0;padding:0}.cal li{display:flex;gap:12px;align-items:center;border-top:1px solid var(--l)}.cal a{flex:1;min-width:0;padding:12px 0;color:var(--t);text-decoration:none}.cal b,.cal span,.cal small{display:block}.cal b{color:var(--o);font-weight:600}.cal small{color:var(--d);font-size:14px}.cal i{display:none;font-style:normal;font-size:14px;color:var(--o)}.cal .ok i{display:block}.cal .ok a{opacity:.55}
 dl{margin:0}dt{font-weight:600;margin-top:12px}dd{margin:0;color:var(--d)}:focus-visible{outline:2px solid var(--o);outline-offset:3px}
 </style></head><body><main><h1>Publications de Taallam</h1><p>Ouvre une leçon, appuie sur « Copier », puis colle dans YouTube.</p>
-<h2>Avant de publier</h2>''' + "".join(f'<label><input type="checkbox" data-k="{k}"> <span>{html.escape(x)}</span></label>' for k, x in AVANT) + "<h2>Les leçons</h2>" + "".join(fiches) + "<h2>La page de la chaîne</h2>" + '<section><div class="t"><h3>Présentation</h3><button type="button" class="c" aria-label="Copier : présentation de la chaîne">Copier</button></div><pre>' + html.escape(CH) + "</pre></section><h2>Réglages sur YouTube</h2><dl>" + "".join(f"<dt>{html.escape(a)}</dt><dd>{html.escape(b)}</dd>" for a, b in REGL) + '''</dl></main><script>
+<h2>Avant de publier</h2>''' + "".join(f'<label><input type="checkbox" data-k="{k}"> <span>{html.escape(x)}</span></label>' for k, x in AVANT) + "<h2>Calendrier</h2><p>Appuie sur une leçon pour ouvrir ses textes. Quand tu coches « J'ai publié cette leçon », elle est marquée ici.</p><ul class=\"cal\">" + CAL + "</ul><h2>Les leçons</h2>" + "".join(fiches) + "<h2>La page de la chaîne</h2>" + '<section><div class="t"><h3>Présentation</h3><button type="button" class="c" aria-label="Copier : présentation de la chaîne">Copier</button></div><pre>' + html.escape(CH) + "</pre></section><h2>Réglages sur YouTube</h2><dl>" + "".join(f"<dt>{html.escape(a)}</dt><dd>{html.escape(b)}</dd>" for a, b in REGL) + '''</dl></main><script>
 const garde={get(k){try{return localStorage.getItem('islam-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('islam-'+k,v)}catch(e){}}}
 document.querySelectorAll('.c').forEach(b=>b.onclick=async()=>{const pre=b.closest('section').querySelector('pre');let ok=false
  try{await navigator.clipboard.writeText(pre.textContent);ok=true}catch(e){const z=document.createElement('textarea');z.value=pre.textContent;z.readOnly=true;z.style.cssText='position:fixed;top:0;opacity:0';document.body.append(z);z.select();z.setSelectionRange(0,z.value.length);try{ok=document.execCommand('copy')}catch(e){}z.remove()}
  if(!ok){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r)}
  b.textContent=ok?'Copié':'Sélectionné';b.classList.add('fait');setTimeout(()=>{b.textContent='Copier';b.classList.remove('fait')},1800)})
-document.querySelectorAll('input').forEach(i=>{const d=i.closest('details'),m=()=>d&&d.classList.toggle('ok',i.checked);i.checked=garde.get(i.dataset.k)==='1';m();i.onchange=()=>{garde.set(i.dataset.k,i.checked?'1':'0');m()}})
+document.querySelectorAll('input').forEach(i=>{const d=i.closest('details'),m=()=>d&&(d.classList.toggle('ok',i.checked),document.querySelector('.cal [data-l="'+i.dataset.k+'"]').classList.toggle('ok',i.checked));i.checked=garde.get(i.dataset.k)==='1';m();i.onchange=()=>{garde.set(i.dataset.k,i.checked?'1':'0');m()}})
+document.querySelectorAll('.cal a').forEach(a=>a.onclick=()=>{document.querySelector(a.hash).open=true})
 </script></body></html>'''
 (I / "publications.html").write_text(page); print("publications.html", len(page))
