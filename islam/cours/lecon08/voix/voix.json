@@ -823,7 +823,7 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Cette facilité vient du Coran. Quand on ne trouve pas d'eau, Dieu dit de prendre une terre pure. Et il explique pourquoi.",
+  "texte": "Cette facilité vient du Coran. Quand on ne trouve pas d'eau, اللَّه, سُبْحَانَهُ وَتَعَالَى, dit de prendre une terre pure. Et il explique pourquoi.",
   "silence": 0.6,
   "mots": [
    {
@@ -833,7 +833,7 @@
    },
    {
     "mot": "facilité",
-    "t": 0.213,
+    "t": 0.233,
     "d": 0.2
    },
    {
@@ -843,102 +843,112 @@
    },
    {
     "mot": "du",
-    "t": 1.133,
+    "t": 1.113,
     "d": 0.2
    },
    {
     "mot": "Coran.",
-    "t": 1.293,
+    "t": 1.363,
     "d": 0.2
    },
    {
     "mot": "Quand",
-    "t": 2.233,
+    "t": 2.333,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 2.313,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
     "t": 2.473,
     "d": 0.2
    },
    {
+    "mot": "ne",
+    "t": 2.613,
+    "d": 0.2
+   },
+   {
     "mot": "trouve",
-    "t": 2.593,
+    "t": 2.733,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 2.813,
+    "t": 2.933,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 3.053,
+    "t": 3.173,
     "d": 0.2
    },
    {
     "mot": "eau,",
-    "t": 3.193,
+    "t": 3.333,
     "d": 0.2
    },
    {
-    "mot": "Dieu",
-    "t": 3.753,
+    "mot": "اللَّه",
+    "t": 3.86,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 4.412,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 5.226,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 3.873,
+    "t": 6.347,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.093,
+    "t": 6.827,
     "d": 0.2
    },
    {
     "mot": "prendre",
-    "t": 4.233,
+    "t": 6.967,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 4.513,
+    "t": 7.227,
     "d": 0.2
    },
    {
     "mot": "terre",
-    "t": 4.733,
+    "t": 7.427,
     "d": 0.2
    },
    {
     "mot": "pure.",
-    "t": 4.953,
+    "t": 7.647,
     "d": 0.2
    },
    {
     "mot": "Et",
-    "t": 5.853,
+    "t": 8.007,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 6.073,
+    "t": 8.707,
     "d": 0.2
    },
    {
     "mot": "explique",
-    "t": 6.173,
+    "t": 8.827,
     "d": 0.2
    },
    {
     "mot": "pourquoi.",
-    "t": 6.573,
+    "t": 9.227,
     "d": 0.2
    }
   ],
@@ -946,12 +956,27 @@
    [
     false,
     0,
-    170704
+    85436
+   ],
+   [
+    true,
+    92636,
+    104694
+   ],
+   [
+    true,
+    105894,
+    144939
+   ],
+   [
+    false,
+    152139,
+    234418
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.113,
-  "entendu": "Cette facilité vient du Coran, quand on ne trouve pas d'eau, Dieu dit de prendre une terre pure et il explique pourquoi."
+  "duree": 9.767,
+  "entendu": "Cette facilité vient du Coran. Quand on ne trouve pas d'eau, Allah subhanahu wa ta'al dit de prendre une terre pure, et il explique pourquoi."
  },
  {
   "id": "t04p1",

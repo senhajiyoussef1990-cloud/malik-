@@ -984,42 +984,37 @@
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Le Prophète a répondu en six points.",
+  "texte": "Il a répondu en six points.",
   "silence": 0.5,
   "mots": [
    {
-    "mot": "Le",
+    "mot": "Il",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "Prophète",
-    "t": 0.146,
-    "d": 0.2
-   },
-   {
     "mot": "a",
-    "t": 0.586,
+    "t": 0.122,
     "d": 0.2
    },
    {
     "mot": "répondu",
-    "t": 0.666,
+    "t": 0.222,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 1.106,
+    "t": 0.682,
     "d": 0.2
    },
    {
     "mot": "six",
-    "t": 1.226,
+    "t": 0.932,
     "d": 0.2
    },
    {
     "mot": "points.",
-    "t": 1.426,
+    "t": 1.042,
     "d": 0.2
    }
   ],
@@ -1027,17 +1022,17 @@
    [
     false,
     0,
-    42858
+    33654
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.786,
-  "entendu": "Le prophète a répondu en 6 points."
+  "duree": 1.402,
+  "entendu": "Il a répondu en 6 points."
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Croire en Dieu.",
+  "texte": "Croire en اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.5,
   "mots": [
    {
@@ -1047,12 +1042,22 @@
    },
    {
     "mot": "en",
-    "t": 0.565,
+    "t": 0.564,
     "d": 0.2
    },
    {
-    "mot": "Dieu.",
-    "t": 0.805,
+    "mot": "اللَّه",
+    "t": 1.053,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 1.605,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 2.418,
     "d": 0.2
    }
   ],
@@ -1060,12 +1065,22 @@
    [
     false,
     0,
-    29249
+    24061
+   ],
+   [
+    true,
+    25261,
+    37319
+   ],
+   [
+    true,
+    38519,
+    77564
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.219,
-  "entendu": "Croire en Dieu."
+  "duree": 3.232,
+  "entendu": "Quare Alla subhanahu wa ta'an"
  },
  {
   "id": "t04p3",

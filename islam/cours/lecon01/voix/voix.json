@@ -1819,6 +1819,561 @@
   "entendu": "Maintenant, place au cours. Je vais t'expliquer avec des mots simples. Les mots exacts du livre seront à l'écran, avec la page."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Avant de continuer, voici deux marques de respect. Quand on dit اللَّه, on ajoute : سُبْحَانَهُ وَتَعَالَى. C'est-à-dire : gloire à lui, le Très-Haut.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "continuer,",
+    "t": 0.373,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 0.873,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.333,
+    "d": 0.2
+   },
+   {
+    "mot": "marques",
+    "t": 1.533,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.873,
+    "d": 0.2
+   },
+   {
+    "mot": "respect.",
+    "t": 1.993,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 2.293,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.173,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 3.353,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 3.758,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.56,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 4.708,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 5.548,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 6.361,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 7.474,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 7.647,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 7.727,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 7.887,
+    "d": 0.2
+   },
+   {
+    "mot": "gloire",
+    "t": 8.107,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 8.627,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 8.727,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 9.527,
+    "d": 0.2
+   },
+   {
+    "mot": "Très",
+    "t": 9.607,
+    "d": 0.2
+   },
+   {
+    "mot": "Haut.",
+    "t": 9.827,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88981
+   ],
+   [
+    true,
+    90181,
+    102239
+   ],
+   [
+    false,
+    109439,
+    125942
+   ],
+   [
+    true,
+    133142,
+    172187
+   ],
+   [
+    false,
+    179387,
+    242559
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 10.107,
+  "entendu": "Avant de continuer, voici deux marques de respect. Quand on dit, on ajoute, c'est-à-dire gloire à lui, le très haut."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Quand on dit مُحَمَّد, on ajoute : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. C'est-à-dire : que Dieu le bénisse et lui accorde le salut.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.214,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.374,
+    "d": 0.2
+   },
+   {
+    "mot": "مُحَمَّد",
+    "t": 0.797,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.159,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 2.259,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 3.039,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 3.505,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.971,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 4.437,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 5.202,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.375,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.455,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 5.595,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 5.995,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 6.555,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.795,
+    "d": 0.2
+   },
+   {
+    "mot": "bénisse",
+    "t": 6.955,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.575,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 7.895,
+    "d": 0.2
+   },
+   {
+    "mot": "accorde",
+    "t": 7.995,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 8.435,
+    "d": 0.2
+   },
+   {
+    "mot": "salut.",
+    "t": 8.635,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    17932
+   ],
+   [
+    true,
+    19132,
+    38822
+   ],
+   [
+    false,
+    46022,
+    65745
+   ],
+   [
+    true,
+    72945,
+    117660
+   ],
+   [
+    false,
+    124860,
+    218752
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.115,
+  "entendu": "Quand on dit Muhammad, on ajoute s'est-à-dire que Dieu le bénisse et lui accorde le salut."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "On entend aussi une formule plus courte : عَلَيْهِ السَّلَام. Que la paix soit sur lui.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "entend",
+    "t": 0.161,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.401,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.741,
+    "d": 0.2
+   },
+   {
+    "mot": "formule",
+    "t": 0.941,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "courte",
+    "t": 1.541,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَام",
+    "t": 2.868,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 3.755,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.873,
+    "d": 0.2
+   },
+   {
+    "mot": "paix",
+    "t": 3.993,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 4.273,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 4.513,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 4.793,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47553
+   ],
+   [
+    true,
+    54753,
+    82918
+   ],
+   [
+    false,
+    90118,
+    122714
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.113,
+  "entendu": "On entend aussi une formule plus courte « Aleyhi salam » que la paix soit sur lui."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Tu entendras ces mots dans nos leçons.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "entendras",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 0.623,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 0.843,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.043,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 1.243,
+    "d": 0.2
+   },
+   {
+    "mot": "leçons.",
+    "t": 1.443,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47589
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.983,
+  "entendu": "tu entendras ces mots dans nos leçons."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.847,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 1.187,
+    "d": 0.2
+   },
+   {
+    "mot": "importants.",
+    "t": 1.387,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.727,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.947,
+    "d": 0.2
+   },
+   {
+    "mot": "entendras",
+    "t": 3.107,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.567,
+    "d": 0.2
+   },
+   {
+    "mot": "toutes",
+    "t": 3.747,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 4.007,
+    "d": 0.2
+   },
+   {
+    "mot": "leçons.",
+    "t": 4.247,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111056
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.627,
+  "entendu": "Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons."
+ },
+ {
   "id": "t06p1",
   "scene": 6,
   "texte": "Le premier est الوَاجِب, l'obligation.",
@@ -1980,6 +2535,159 @@
   "entendu": "Le deuxième est Asun. Ce sont deux sortes d'actes. Voyons-les, un par un."
  },
  {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "الوَاجِب",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.391,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.491,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.591,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.771,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 1.891,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 3.071,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.411,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.591,
+    "d": 0.2
+   },
+   {
+    "mot": "demande,",
+    "t": 3.711,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 4.111,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.631,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran,",
+    "t": 4.881,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.371,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 5.671,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.851,
+    "d": 0.2
+   },
+   {
+    "mot": "bouche",
+    "t": 5.971,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.291,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.391,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 6.551,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 7.605,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 8.07,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 8.536,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 9.002,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    23125
+   ],
+   [
+    false,
+    30325,
+    175313
+   ],
+   [
+    true,
+    182513,
+    227228
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.468,
+  "entendu": "C'est ce qui est obligatoire. Dieu nous le demande dans le Coran ou par la bouche de son prophète."
+ },
+ {
   "id": "t07p1",
   "scene": 7,
   "texte": "Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé.",
@@ -2134,6 +2842,159 @@
   "liaisons_absentes": [],
   "duree": 2.409,
   "entendu": "Par exemple, les cinq prières de chaque jour."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "La سُنَّة, c'est ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, faisait souvent, devant tout le monde, sans que ce soit obligatoire.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 0.503,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.716,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.716,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.116,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.196,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.336,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 2.436,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 3.442,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 3.908,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 4.373,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 4.839,
+    "d": 0.2
+   },
+   {
+    "mot": "faisait",
+    "t": 5.798,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent,",
+    "t": 6.018,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 6.458,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 6.678,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.938,
+    "d": 0.2
+   },
+   {
+    "mot": "monde,",
+    "t": 7.018,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 7.278,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 7.718,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 7.858,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 7.998,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 8.178,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    10871
+   ],
+   [
+    true,
+    12071,
+    27956
+   ],
+   [
+    false,
+    35156,
+    75403
+   ],
+   [
+    true,
+    82603,
+    127318
+   ],
+   [
+    false,
+    134518,
+    215953
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.998,
+  "entendu": "la sunn. C'est ce que le prophète s'allait Alléhi Wasallam faisait souvent devant tout le monde sans que ce soit obligatoire."
  },
  {
   "id": "t08p1",
@@ -2977,6 +3838,134 @@
   ],
   "duree": 12.117,
   "entendu": "En voici le sens, l'I, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. L'I, ton Seigneur est le trait noble qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Retiens ceci : c'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui a appris à l'homme ce qu'il ne savait pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Retiens",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ceci",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.254,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.614,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 2.455,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 3.268,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.816,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 4.956,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.296,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.596,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 5.716,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 5.916,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 6.076,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 6.196,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 6.276,
+    "d": 0.2
+   },
+   {
+    "mot": "savait",
+    "t": 6.396,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 6.736,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    44456
+   ],
+   [
+    true,
+    45656,
+    57714
+   ],
+   [
+    true,
+    58914,
+    97959
+   ],
+   [
+    false,
+    105159,
+    170787
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.116,
+  "entendu": "Retient ceci, c'est.. Allah, Subhanahu Wa Ta'al.. Qui a appris à l'homme ce qu'il ne savait pas."
  },
  {
   "id": "t11p0",

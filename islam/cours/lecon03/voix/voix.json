@@ -88,100 +88,120 @@
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Comment connaît-on le message de Dieu ? C'est ce que nous allons découvrir aujourd'hui.",
+  "texte": "اللَّه, سُبْحَانَهُ وَتَعَالَى, a parlé aux hommes. Mais comment ? C'est ce que nous allons découvrir aujourd'hui.",
   "silence": 0.5,
   "mots": [
    {
-    "mot": "Comment",
+    "mot": "اللَّه",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "connaît",
-    "t": 0.22,
+    "mot": "سُبْحَانَهُ",
+    "t": 0.552,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.64,
+    "mot": "وَتَعَالَى",
+    "t": 1.366,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.74,
+    "mot": "a",
+    "t": 2.479,
     "d": 0.2
    },
    {
-    "mot": "message",
-    "t": 0.86,
+    "mot": "parlé",
+    "t": 2.599,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 1.12,
+    "mot": "aux",
+    "t": 2.899,
     "d": 0.2
    },
    {
-    "mot": "Dieu",
-    "t": 1.32,
+    "mot": "hommes.",
+    "t": 3.119,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 4.099,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 4.339,
     "d": 0.2
    },
    {
     "mot": "C'",
-    "t": 2.18,
+    "t": 5.239,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.34,
+    "t": 5.359,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 2.44,
+    "t": 5.439,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 2.56,
+    "t": 5.559,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 2.7,
+    "t": 5.679,
     "d": 0.2
    },
    {
     "mot": "allons",
-    "t": 2.82,
+    "t": 5.819,
     "d": 0.2
    },
    {
     "mot": "découvrir",
-    "t": 3.02,
+    "t": 6.039,
     "d": 0.2
    },
    {
     "mot": "aujourd'",
-    "t": 3.4,
+    "t": 6.479,
     "d": 0.2
    },
    {
     "mot": "hui.",
-    "t": 3.72,
+    "t": 6.799,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    false,
+    true,
     0,
-    100660
+    12058
+   ],
+   [
+    true,
+    13258,
+    52303
+   ],
+   [
+    false,
+    59503,
+    174705
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.194,
-  "entendu": "Comment connait-on le message de Dieu ? C'est ce que nous allons découvrir aujourd'hui."
+  "duree": 7.279,
+  "entendu": "Allah subhanahu wa ta'al À parler aux hommes, mais comment ? C'est ce que nous allons découvrir aujourd'hui."
  },
  {
   "id": "t01p1",
@@ -1345,7 +1365,7 @@
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître.",
+  "texte": "Dieu l'a révélé à son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Révéler, c'est faire connaître.",
   "silence": 0.6,
   "mots": [
    {
@@ -1375,37 +1395,57 @@
    },
    {
     "mot": "son",
-    "t": 1.023,
+    "t": 1.043,
     "d": 0.2
    },
    {
-    "mot": "Prophète.",
-    "t": 1.163,
+    "mot": "Prophète,",
+    "t": 1.203,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 2.307,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.773,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.239,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 3.705,
     "d": 0.2
    },
    {
     "mot": "Révéler,",
-    "t": 1.413,
+    "t": 4.702,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 3.003,
+    "t": 5.182,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 3.203,
+    "t": 5.402,
     "d": 0.2
    },
    {
     "mot": "faire",
-    "t": 3.263,
+    "t": 5.462,
     "d": 0.2
    },
    {
     "mot": "connaître.",
-    "t": 3.423,
+    "t": 5.622,
     "d": 0.2
    }
   ],
@@ -1413,12 +1453,22 @@
    [
     false,
     0,
-    95592
+    48172
+   ],
+   [
+    true,
+    55372,
+    100087
+   ],
+   [
+    false,
+    107287,
+    149337
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.983,
-  "entendu": "Dieu l'a révélé à son prophète. Révélé, c'est faire connaître."
+  "duree": 6.222,
+  "entendu": "Dieu l'a révélé à Son prophète Sallallahu Alaihi Wasallam Révélé, c'est faire connaître"
  },
  {
   "id": "t05p2",
@@ -2598,7 +2648,7 @@
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "C'est مُحَمَّد. Après lui, il n'y a plus de prophète.",
+  "texte": "C'est مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète.",
   "silence": 0.7,
   "mots": [
    {
@@ -2608,150 +2658,77 @@
    },
    {
     "mot": "est",
-    "t": 0.194,
+    "t": 0.23,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّد",
-    "t": 0.413,
-    "d": 0.2
-   },
-   {
-    "mot": "Après",
-    "t": 1.533,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 1.826,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.466,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 2.586,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 2.686,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.726,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.766,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.966,
-    "d": 0.2
-   },
-   {
-    "mot": "prophète.",
-    "t": 3.106,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    8713
-   ],
-   [
-    true,
-    9913,
-    29596
-   ],
-   [
-    false,
-    36796,
-    91747
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.823,
-  "entendu": "c'est Mohamed. Après lui, il n'y a plus de prophète."
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Quand on dit son nom, on ajoute cette prière : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.132,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 0.312,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 0.492,
-    "d": 0.2
-   },
-   {
-    "mot": "nom,",
-    "t": 0.692,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.452,
-    "d": 0.2
-   },
-   {
-    "mot": "ajoute",
-    "t": 1.512,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 1.832,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 1.972,
+    "t": 0.545,
     "d": 0.2
    },
    {
     "mot": "صَلَّى",
-    "t": 2.892,
+    "t": 1.416,
     "d": 0.2
    },
    {
     "mot": "اللَّهُ",
-    "t": 3.358,
+    "t": 1.881,
     "d": 0.2
    },
    {
     "mot": "عَلَيْهِ",
-    "t": 3.824,
+    "t": 2.347,
     "d": 0.2
    },
    {
     "mot": "وَسَلَّمَ",
-    "t": 4.29,
+    "t": 2.813,
+    "d": 0.2
+   },
+   {
+    "mot": "Après",
+    "t": 3.579,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 3.851,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.511,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.631,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 4.731,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.791,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 4.811,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.011,
+    "d": 0.2
+   },
+   {
+    "mot": "prophète.",
+    "t": 5.151,
     "d": 0.2
    }
   ],
@@ -2759,17 +2736,110 @@
    [
     false,
     0,
-    62213
+    11887
    ],
    [
     true,
-    69413,
-    114128
+    13087,
+    32777
+   ],
+   [
+    true,
+    33977,
+    78692
+   ],
+   [
+    false,
+    85892,
+    140843
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.755,
-  "entendu": "Quand on dit son nom, on ajoute cette prière."
+  "duree": 5.868,
+  "entendu": "c'est Muhammad, s'allait-il à lui, et après lui, il n'y a plus de prophète."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Tu te souviens de cette prière ? On l'ajoute toujours après son nom.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "souviens",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.742,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 2.282,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours",
+    "t": 2.542,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.942,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.182,
+    "d": 0.2
+   },
+   {
+    "mot": "nom.",
+    "t": 3.382,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87895
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.662,
+  "entendu": "Tu te souviens de cette prière ? On l'ajoute toujours après son nom."
  },
  {
   "id": "t09p3",
@@ -3272,7 +3342,7 @@
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Quelle est la mission du Prophète ?",
+  "texte": "Quelle est la mission du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ?",
   "silence": 0.5,
   "mots": [
    {
@@ -3297,12 +3367,32 @@
    },
    {
     "mot": "du",
-    "t": 0.788,
+    "t": 0.828,
     "d": 0.2
    },
    {
-    "mot": "Prophète",
-    "t": 1.008,
+    "mot": "Prophète,",
+    "t": 1.108,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.736,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.202,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 3.668,
     "d": 0.2
    }
   ],
@@ -3310,12 +3400,17 @@
    [
     false,
     0,
-    40538
+    47288
+   ],
+   [
+    true,
+    54488,
+    99203
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.689,
-  "entendu": "Quelle est la mission du prophète ?"
+  "duree": 4.133,
+  "entendu": "Quel est la mission du prophète ?"
  },
  {
   "id": "t11p1",
@@ -3602,7 +3697,7 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète.",
+  "texte": "Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
   "silence": 0.5,
   "mots": [
    {
@@ -3657,27 +3752,47 @@
    },
    {
     "mot": "La",
-    "t": 5.346,
+    "t": 5.626,
     "d": 0.2
    },
    {
     "mot": "seconde",
-    "t": 5.426,
+    "t": 5.726,
     "d": 0.2
    },
    {
     "mot": "parle",
-    "t": 5.886,
+    "t": 6.226,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 6.066,
+    "t": 6.406,
     "d": 0.2
    },
    {
-    "mot": "Prophète.",
-    "t": 6.226,
+    "mot": "Prophète,",
+    "t": 6.566,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 7.528,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 7.994,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 8.46,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 8.925,
     "d": 0.2
    }
   ],
@@ -3695,12 +3810,17 @@
    [
     false,
     66819,
-    165093
+    173473
+   ],
+   [
+    true,
+    180673,
+    225388
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.879,
-  "entendu": "Cinquième partie, là, Chahad. Tu connais déjà la première moitié. La seconde parle du prophète."
+  "duree": 9.391,
+  "entendu": "Cinquième partie, là. Chahad. Tu connais déjà la première moitié. La seconde parle du prophète. Sallallahu Alaihi Wasallam."
  },
  {
   "id": "t12p1",
@@ -5095,7 +5215,7 @@
  {
   "id": "t17p5",
   "scene": 17,
-  "texte": "Troisième question. Y a-t-il un nouveau prophète après مُحَمَّد ?",
+  "texte": "Troisième question. Après مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, y a-t-il un nouveau prophète ?",
   "silence": 4.0,
   "mots": [
    {
@@ -5105,52 +5225,72 @@
    },
    {
     "mot": "question.",
-    "t": 0.44,
+    "t": 0.421,
     "d": 0.2
    },
    {
-    "mot": "Y",
-    "t": 1.6,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.68,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 1.74,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.84,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.94,
-    "d": 0.2
-   },
-   {
-    "mot": "nouveau",
-    "t": 2.04,
-    "d": 0.2
-   },
-   {
-    "mot": "prophète",
-    "t": 2.26,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 2.74,
+    "mot": "Après",
+    "t": 1.561,
     "d": 0.2
    },
    {
     "mot": "مُحَمَّد",
-    "t": 3.239,
+    "t": 2.151,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 3.023,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 3.489,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.955,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 4.421,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 5.273,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 5.353,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 5.433,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.513,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.593,
+    "d": 0.2
+   },
+   {
+    "mot": "nouveau",
+    "t": 5.693,
+    "d": 0.2
+   },
+   {
+    "mot": "prophète",
+    "t": 5.893,
     "d": 0.2
    }
   ],
@@ -5158,16 +5298,27 @@
    [
     false,
     0,
-    76531
+    50418
    ],
    [
     true,
-    77731,
-    97472
+    51618,
+    71359
+   ],
+   [
+    true,
+    72559,
+    117274
+   ],
+   [
+    false,
+    124474,
+    157750
    ]
   ],
-  "duree": 4.061,
-  "entendu": "Troisième question, y a-t-il un nouveau prophète après ?"
+  "liaisons_absentes": [],
+  "duree": 6.573,
+  "entendu": "Troisième question. Après... Y a-t-il un nouveau prophète ?"
  },
  {
   "id": "t17p6",

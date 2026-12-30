@@ -3348,7 +3348,7 @@
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Tu te souviens de ce mot ? C'est ce que faisait le Prophète, et que l'on suit.",
+  "texte": "Tu te souviens de ce mot ? C'est ce que faisait le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et que l'on suit.",
   "silence": 0.9,
   "mots": [
    {
@@ -3368,7 +3368,7 @@
    },
    {
     "mot": "de",
-    "t": 0.662,
+    "t": 0.682,
     "d": 0.2
    },
    {
@@ -3378,67 +3378,87 @@
    },
    {
     "mot": "mot",
-    "t": 0.922,
+    "t": 0.942,
     "d": 0.2
    },
    {
     "mot": "C'",
-    "t": 1.862,
+    "t": 2.002,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.102,
+    "t": 2.222,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 2.202,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
     "t": 2.322,
     "d": 0.2
    },
    {
+    "mot": "que",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
     "mot": "faisait",
-    "t": 2.442,
+    "t": 2.582,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.702,
+    "t": 2.902,
     "d": 0.2
    },
    {
     "mot": "Prophète,",
-    "t": 2.862,
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 4.053,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 4.519,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 4.985,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 5.451,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.482,
+    "t": 6.216,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 3.882,
+    "t": 6.623,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 3.982,
+    "t": 6.743,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 4.062,
+    "t": 6.863,
     "d": 0.2
    },
    {
     "mot": "suit.",
-    "t": 4.122,
+    "t": 6.903,
     "d": 0.2
    }
   ],
@@ -3446,12 +3466,22 @@
    [
     false,
     0,
-    109015
+    90076
+   ],
+   [
+    true,
+    97276,
+    141991
+   ],
+   [
+    false,
+    149191,
+    177580
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.542,
-  "entendu": "Tu te souviens de ce mot ? C'est ce que faisait le prophète et que l'on suit."
+  "duree": 7.399,
+  "entendu": "Tu te souviens de ce mot ? C'est ce que faisait le prophète ? Sallallahu Alaihi Wasallam Et que l'on suit !"
  },
  {
   "id": "t13p0",
@@ -3579,7 +3609,7 @@
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Tu ne te laves pas seulement pour être propre. Tu te laves pour Dieu.",
+  "texte": "Tu ne te laves pas seulement pour être propre. Tu te laves pour اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.6,
   "mots": [
    {
@@ -3589,67 +3619,77 @@
    },
    {
     "mot": "ne",
-    "t": 0.123,
+    "t": 0.148,
     "d": 0.2
    },
    {
     "mot": "te",
-    "t": 0.243,
+    "t": 0.308,
     "d": 0.2
    },
    {
     "mot": "laves",
-    "t": 0.323,
+    "t": 0.428,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 0.563,
+    "t": 0.708,
     "d": 0.2
    },
    {
     "mot": "seulement",
-    "t": 0.683,
+    "t": 0.828,
     "d": 0.2
    },
    {
     "mot": "pour",
-    "t": 1.003,
+    "t": 1.168,
     "d": 0.2
    },
    {
     "mot": "être",
-    "t": 1.283,
+    "t": 1.448,
     "d": 0.2
    },
    {
     "mot": "propre.",
-    "t": 1.423,
+    "t": 1.608,
     "d": 0.2
    },
    {
     "mot": "Tu",
-    "t": 2.483,
+    "t": 2.387,
     "d": 0.2
    },
    {
     "mot": "te",
-    "t": 2.643,
+    "t": 2.748,
     "d": 0.2
    },
    {
     "mot": "laves",
-    "t": 2.803,
+    "t": 2.907,
     "d": 0.2
    },
    {
     "mot": "pour",
-    "t": 3.063,
+    "t": 3.188,
     "d": 0.2
    },
    {
-    "mot": "Dieu.",
-    "t": 3.243,
+    "mot": "اللَّه",
+    "t": 3.677,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 4.23,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 5.046,
     "d": 0.2
    }
   ],
@@ -3657,12 +3697,22 @@
    [
     false,
     0,
-    87909
+    87056
+   ],
+   [
+    true,
+    88256,
+    100314
+   ],
+   [
+    true,
+    101514,
+    140695
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.663,
-  "entendu": "Tu ne te laves pas seulement pour être propre, tu te laves pour Dieu."
+  "duree": 5.862,
+  "entendu": "Tu ne te laves pas seulement pour être propre, tu te laves pour.. Allah subhanahu wa ta'al"
  },
  {
   "id": "t13p2",
@@ -6989,7 +7039,7 @@
  {
   "id": "t25p3",
   "scene": 25,
-  "texte": "Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.",
+  "texte": "Écoute ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.",
   "silence": 0.9,
   "mots": [
    {
@@ -7013,153 +7063,173 @@
     "d": 0.2
    },
    {
-    "mot": "Prophète",
-    "t": 0.847,
+    "mot": "Prophète,",
+    "t": 0.867,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.747,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.213,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 3.678,
     "d": 0.2
    },
    {
     "mot": "promet",
-    "t": 1.287,
+    "t": 4.532,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 1.587,
+    "t": 4.812,
     "d": 0.2
    },
    {
     "mot": "celui",
-    "t": 1.807,
+    "t": 5.032,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 2.047,
+    "t": 5.252,
     "d": 0.2
    },
    {
     "mot": "fait",
-    "t": 2.327,
+    "t": 5.492,
     "d": 0.2
    },
    {
     "mot": "bien",
-    "t": 2.487,
+    "t": 5.692,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 2.707,
+    "t": 5.932,
     "d": 0.2
    },
    {
     "mot": "ablutions",
-    "t": 2.907,
+    "t": 6.132,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.467,
+    "t": 6.692,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 4.047,
+    "t": 7.012,
     "d": 0.2
    },
    {
     "mot": "ces",
-    "t": 4.297,
+    "t": 7.262,
     "d": 0.2
    },
    {
     "mot": "mots.",
-    "t": 4.407,
+    "t": 7.352,
     "d": 0.2
    },
    {
     "mot": "Les",
-    "t": 5.507,
+    "t": 8.372,
     "d": 0.2
    },
    {
     "mot": "huit",
-    "t": 5.607,
+    "t": 8.472,
     "d": 0.2
    },
    {
     "mot": "portes",
-    "t": 5.827,
+    "t": 8.692,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 6.227,
+    "t": 9.112,
     "d": 0.2
    },
    {
     "mot": "Paradis",
-    "t": 6.347,
+    "t": 9.232,
     "d": 0.2
    },
    {
     "mot": "s'",
-    "t": 6.947,
+    "t": 9.792,
     "d": 0.2
    },
    {
     "mot": "ouvrent",
-    "t": 7.167,
+    "t": 10.032,
     "d": 0.2
    },
    {
     "mot": "pour",
-    "t": 7.367,
+    "t": 10.232,
     "d": 0.2
    },
    {
     "mot": "lui,",
-    "t": 7.567,
+    "t": 10.432,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 7.807,
+    "t": 10.712,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 8.367,
+    "t": 11.212,
     "d": 0.2
    },
    {
     "mot": "entre",
-    "t": 8.547,
+    "t": 11.372,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 8.827,
+    "t": 11.612,
     "d": 0.2
    },
    {
     "mot": "celle",
-    "t": 9.067,
+    "t": 11.852,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 9.387,
+    "t": 12.092,
     "d": 0.2
    },
    {
     "mot": "lui",
-    "t": 9.627,
+    "t": 12.292,
     "d": 0.2
    },
    {
     "mot": "plaît.",
-    "t": 9.767,
+    "t": 12.432,
     "d": 0.2
    }
   ],
@@ -7167,12 +7237,22 @@
    [
     false,
     0,
-    243047
+    47545
+   ],
+   [
+    true,
+    54745,
+    99460
+   ],
+   [
+    false,
+    106660,
+    309737
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 10.127,
-  "entendu": "écoute ce que le prophète promet à celui qui fait bien ses ablutions, et dit ses mots. Les huit portes du paradis s'ouvrent pour lui, et il entre par celle qui lui plaît."
+  "duree": 12.906,
+  "entendu": "écoute ce que le prophète Sallallahu Alaihi Wasallam promet à celui qui fait bien ses ablutions et dit ses mots les huit portes du paradis s'ouvrent pour lui et il entre par celle qui lui plaît"
  },
  {
   "id": "t26p0",

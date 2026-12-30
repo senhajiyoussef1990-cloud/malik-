@@ -2561,7 +2561,7 @@
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète.",
+  "texte": "Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
   "silence": 0.7,
   "mots": [
    {
@@ -2571,62 +2571,82 @@
    },
    {
     "mot": "loin,",
-    "t": 0.17,
+    "t": 0.155,
     "d": 0.2
    },
    {
     "mot": "il",
-    "t": 0.75,
+    "t": 0.515,
     "d": 0.2
    },
    {
     "mot": "dit",
-    "t": 0.85,
+    "t": 0.595,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 1.05,
+    "t": 0.755,
     "d": 0.2
    },
    {
     "mot": "c'",
-    "t": 1.21,
+    "t": 0.835,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 1.35,
+    "t": 0.975,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 1.45,
+    "t": 1.015,
     "d": 0.2
    },
    {
     "mot": "سُنَّة",
-    "t": 1.899,
+    "t": 1.42,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 2.861,
+    "t": 2.382,
     "d": 0.2
    },
    {
     "mot": "exemple",
-    "t": 3.008,
+    "t": 2.521,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 3.468,
+    "t": 2.921,
     "d": 0.2
    },
    {
-    "mot": "Prophète.",
-    "t": 3.588,
+    "mot": "Prophète,",
+    "t": 3.021,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 4.044,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 4.509,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 4.975,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 5.441,
     "d": 0.2
    }
   ],
@@ -2634,22 +2654,27 @@
    [
     false,
     0,
-    44369
+    32888
    ],
    [
     true,
-    45569,
-    61454
+    34088,
+    49973
    ],
    [
     false,
-    68654,
-    102093
+    57173,
+    89846
+   ],
+   [
+    true,
+    97046,
+    141761
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.254,
-  "entendu": "plus loin, il dit que c'est une sonne, l'exemple du prophète."
+  "duree": 5.907,
+  "entendu": "Plus loin, il dit que c'est une sunn. L'exemple du prophète... Sallallahu Alaihi Wasallam."
  },
  {
   "id": "t10p3",

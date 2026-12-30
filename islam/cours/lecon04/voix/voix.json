@@ -216,7 +216,7 @@
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin de cette leçon, tu connaîtras la réponse de l'islam, et tu sauras demander pardon à Dieu en arabe.",
+  "texte": "À la fin de cette leçon, tu connaîtras la réponse de l'islam, et tu sauras demander pardon, en arabe, à اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.9,
   "mots": [
    {
@@ -246,12 +246,12 @@
    },
    {
     "mot": "leçon,",
-    "t": 0.693,
+    "t": 0.713,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 1.353,
+    "t": 1.153,
     "d": 0.2
    },
    {
@@ -271,7 +271,7 @@
    },
    {
     "mot": "de",
-    "t": 2.293,
+    "t": 2.273,
     "d": 0.2
    },
    {
@@ -291,42 +291,52 @@
    },
    {
     "mot": "tu",
-    "t": 3.553,
+    "t": 3.453,
     "d": 0.2
    },
    {
     "mot": "sauras",
-    "t": 3.673,
+    "t": 3.573,
     "d": 0.2
    },
    {
     "mot": "demander",
-    "t": 3.893,
+    "t": 3.813,
     "d": 0.2
    },
    {
-    "mot": "pardon",
-    "t": 4.193,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.593,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 4.733,
+    "mot": "pardon,",
+    "t": 4.153,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 4.893,
+    "t": 4.613,
     "d": 0.2
    },
    {
-    "mot": "arabe.",
-    "t": 5.053,
+    "mot": "arabe,",
+    "t": 5.133,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.913,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 6.593,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 7.146,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 7.959,
     "d": 0.2
    }
   ],
@@ -334,12 +344,22 @@
    [
     false,
     0,
-    132306
+    157044
+   ],
+   [
+    true,
+    158244,
+    170302
+   ],
+   [
+    true,
+    171502,
+    210547
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.513,
-  "entendu": "À la fin de cette leçon, tu connaitras la réponse de l'islam et tu sauras demander pardon à Dieu en arabe."
+  "duree": 8.773,
+  "entendu": "A la fin de cette leçon, tu connaitras la réponse de l'islam et tu sauras demander pardon en arabe à... Allah subhanahu wa ta'al"
  },
  {
   "id": "t02p0",
@@ -3607,7 +3627,7 @@
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.",
+  "texte": "Voici des mots que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, disait avant de s'endormir. Ils font partie d'une invocation plus longue.",
   "silence": 0.5,
   "mots": [
    {
@@ -3617,7 +3637,7 @@
    },
    {
     "mot": "des",
-    "t": 0.395,
+    "t": 0.415,
     "d": 0.2
    },
    {
@@ -3627,82 +3647,102 @@
    },
    {
     "mot": "que",
-    "t": 0.795,
+    "t": 0.755,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 1.035,
+    "t": 0.915,
     "d": 0.2
    },
    {
-    "mot": "Prophète",
-    "t": 1.155,
+    "mot": "Prophète,",
+    "t": 1.055,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 2.106,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 2.572,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 3.038,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 3.503,
     "d": 0.2
    },
    {
     "mot": "disait",
-    "t": 1.655,
+    "t": 4.286,
     "d": 0.2
    },
    {
     "mot": "avant",
-    "t": 2.115,
+    "t": 4.666,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.535,
+    "t": 4.846,
     "d": 0.2
    },
    {
     "mot": "s'",
-    "t": 2.735,
+    "t": 5.066,
     "d": 0.2
    },
    {
     "mot": "endormir.",
-    "t": 2.855,
+    "t": 5.206,
     "d": 0.2
    },
    {
     "mot": "Ils",
-    "t": 4.055,
+    "t": 6.526,
     "d": 0.2
    },
    {
     "mot": "font",
-    "t": 4.295,
+    "t": 6.726,
     "d": 0.2
    },
    {
     "mot": "partie",
-    "t": 4.475,
+    "t": 6.926,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 4.795,
+    "t": 7.266,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 4.935,
+    "t": 7.406,
     "d": 0.2
    },
    {
     "mot": "invocation",
-    "t": 5.035,
+    "t": 7.506,
     "d": 0.2
    },
    {
     "mot": "plus",
-    "t": 5.575,
+    "t": 8.066,
     "d": 0.2
    },
    {
     "mot": "longue.",
-    "t": 5.875,
+    "t": 8.346,
     "d": 0.2
    }
   ],
@@ -3710,11 +3750,21 @@
    [
     false,
     0,
-    153273
+    43346
+   ],
+   [
+    true,
+    50546,
+    95261
+   ],
+   [
+    false,
+    102461,
+    215290
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.386,
+  "duree": 8.97,
   "entendu": "Voici des mots que le prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue."
  },
  {

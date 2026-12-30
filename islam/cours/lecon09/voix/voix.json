@@ -612,7 +612,7 @@
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Cinq. Elles sont obligatoires : Dieu les demande à chaque musulman.",
+  "texte": "Cinq. Elles sont obligatoires : اللَّه, سُبْحَانَهُ وَتَعَالَى, les demande à chaque musulman.",
   "silence": 0.9,
   "mots": [
    {
@@ -622,47 +622,57 @@
    },
    {
     "mot": "Elles",
-    "t": 1.128,
+    "t": 0.794,
     "d": 0.2
    },
    {
     "mot": "sont",
-    "t": 1.328,
+    "t": 1.134,
     "d": 0.2
    },
    {
     "mot": "obligatoires",
-    "t": 1.448,
+    "t": 1.254,
     "d": 0.2
    },
    {
-    "mot": "Dieu",
-    "t": 2.768,
+    "mot": "اللَّه",
+    "t": 2.464,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 3.016,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 3.83,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 3.028,
+    "t": 4.943,
     "d": 0.2
    },
    {
     "mot": "demande",
-    "t": 3.228,
+    "t": 5.193,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 3.668,
+    "t": 5.641,
     "d": 0.2
    },
    {
     "mot": "chaque",
-    "t": 3.908,
+    "t": 5.761,
     "d": 0.2
    },
    {
     "mot": "musulman.",
-    "t": 4.128,
+    "t": 5.941,
     "d": 0.2
    }
   ],
@@ -670,12 +680,27 @@
    [
     false,
     0,
-    117791
+    51938
+   ],
+   [
+    true,
+    59138,
+    71196
+   ],
+   [
+    true,
+    72396,
+    111441
+   ],
+   [
+    false,
+    118641,
+    160558
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.908,
-  "entendu": "Cinq. Elles sont obligatoires. Dieu les demande à chaque musulman."
+  "duree": 6.69,
+  "entendu": "5. Elles sont obligatoires ? – Allah, subhanahu wa ta'al. – Les demandes à chaque musulman."
  },
  {
   "id": "t04p0",
