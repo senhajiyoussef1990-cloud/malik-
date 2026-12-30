@@ -22,7 +22,7 @@ D'abord, deux questions sur la leçon précédente. Que veut dire le mot الت�
 
 **Cinq prières, chaque jour**
 
-Deuxième partie. Combien y a-t-il de prières dans une journée ? Cinq. Elles sont obligatoires : اللَّه, سُبْحَانَهُ وَتَعَالَى, les demande à chaque musulman.
+Deuxième partie. Combien y a-t-il de prières dans une journée ? Il y en a cinq, et elles sont obligatoires pour chaque musulman. C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.
 
 *Source : رِسَالَة, chapitre 40, p. 120. Trad. L. Bercher, revue par M. Zawi*
 

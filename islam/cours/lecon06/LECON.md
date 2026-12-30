@@ -79,7 +79,7 @@ Troisième partie : l'eau. Quelle eau peux-tu utiliser ? L'eau de la pluie, l'ea
 
 **Sans gaspiller**
 
-Mais attention : on ne gaspille pas ! Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة. Tu te souviens de ce mot ? C'est ce que faisait le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et que l'on suit.
+Mais attention : on ne gaspille pas ! Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة. Tu te souviens de ce mot ? C'est l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Nous le suivons.
 
 *Source : رِسَالَة, chapitre 3, p. 24. Texte arabe : سُنَّة. La traduction Bercher écrit : « recommandé »*
 

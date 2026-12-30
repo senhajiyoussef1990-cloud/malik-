@@ -22,7 +22,8 @@ dict(p=2, h="Cinq prières, chaque jour", e=[
  dict(t="cit", q=1, a="وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ", f="« Les cinq prières sont d'obligation divine. »")],
  s="رِسَالَة, chapitre 40, p. 120. " + B, d=[
  ("Deuxième partie. Combien y a-t-il de prières dans une journée ?", 0.7),
- ("Cinq. Elles sont obligatoires : اللَّه, سُبْحَانَهُ وَتَعَالَى, les demande à chaque musulman.", 0.9)]),
+ ("Il y en a cinq, et elles sont obligatoires pour chaque musulman.", 0.6),
+ ("C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.", 0.9)]),
 dict(p=2, h="Chaque prière a son heure", e=[
  dict(t="mot", q=0, a="فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا", f="« … la Salât demeure, pour les croyants, une prescription, à des temps déterminés. »")],
  s="Coran, sourate 4, verset 103. Récitation : Saad Al-Ghamidi. Trad. M. Hamidullah", d=[

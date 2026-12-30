@@ -84,7 +84,7 @@ dict(p=3, h="Sans gaspiller", e=[
  s="رِسَالَة, chapitre 3, p. 24. Texte arabe : سُنَّة. La traduction Bercher écrit : « recommandé »", d=[
  ("Mais attention : on ne gaspille pas !", 0.6),
  ("Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة.", 0.6),
- ("Tu te souviens de ce mot ? C'est ce que faisait le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et que l'on suit.", 0.9)]),
+ ("Tu te souviens de ce mot ? C'est l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Nous le suivons.", 0.9)]),
 dict(p=4, h="Avant de commencer", e=[
  dict(t="cit", q=2, a="فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ", f="« la perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met »"),
  dict(t="pt", q=3, x="« … d'après certains savants, prononcer le nom de Dieu. Mais d'autres ont estimé que ce n'était pas chose approuvable. »")],
