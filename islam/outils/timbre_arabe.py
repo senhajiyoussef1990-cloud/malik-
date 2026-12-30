@@ -24,7 +24,10 @@ def tout():
     from chatterbox.vc import ChatterboxVC; from openvoice.api import ToneColorConverter; from liaisons import Oreille, vers16
     N = Path("neufs"); N.mkdir(exist_ok=True); O = Oreille(); W = WhisperModel("medium", compute_type="int8")
     ref = hf_hub_download("kyutai/tts-voices", "unmute-prod-website/fabieng-enhanced-v2.wav"); V = ChatterboxVC.from_pretrained("cpu")
-    K = ToneColorConverter(hf_hub_download("myshell-ai/OpenVoiceV2", "converter/config.json"), device="cpu", enable_watermark=False); K.load_ckpt(hf_hub_download("myshell-ai/OpenVoiceV2", "converter/checkpoint.pth")); cible = K.extract_se([ref])
+    class Rien:                                          # OpenVoice réclame un filigrane sonore, inutile ici
+        def to(self, _): return self
+    sys.modules["wavmark"] = type(sys)("wavmark"); sys.modules["wavmark"].load_model = Rien
+    K = ToneColorConverter(hf_hub_download("myshell-ai/OpenVoiceV2", "converter/config.json"), device="cpu"); K.watermark_model = None; K.load_ckpt(hf_hub_download("myshell-ai/OpenVoiceV2", "converter/checkpoint.pth")); cible = K.extract_se([ref])
     nu = lambda s: re.sub(r"[^\u0621-\u064a]", "", re.sub("[أإآٱ]", "ا", s).replace("ى", "ي").replace("ة", "ه"))
     ratio = lambda a, b: difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
     def lire(p, hz): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-ar", str(hz), "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout, np.float32)
