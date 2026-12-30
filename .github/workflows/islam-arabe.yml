@@ -2,7 +2,7 @@ name: Islam — arabe lent
 on:
   push:
     branches: [islam-malikite]
-    paths: ['islam/cours/*/segments.json', 'islam/outils/arabe.py', '.github/workflows/islam-arabe.yml']
+    paths: ['islam/cours/*/segments.json', 'islam/outils/arabe.py', 'islam/outils/timbre_arabe.py', '.github/workflows/islam-arabe.yml']
 permissions: { contents: write }
 concurrency: { group: islam-arabe, cancel-in-progress: true }
 jobs:
@@ -26,6 +26,7 @@ jobs:
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     strategy:
+      fail-fast: false
       matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
     steps:
       - uses: actions/checkout@v4
