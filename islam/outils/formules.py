@@ -46,7 +46,7 @@ def humaines(voix, dossier, tmp):
         x = lire(voix / f"{s['id']}.flac"); C = s.get("coupes") or [[A[0], 0, len(x)]]; y, t, mots, coupes, humain, rang = [], 0, [], [], [], -1
         for i, ((a, d, f), l, m) in enumerate(zip(C, g, T, strict=True)):
             assert a == A[i], s["id"]
-            if y: y.append(np.zeros(int(.3 * HZ), np.float32)); t += len(y[-1])
+            if y: y.append(np.zeros(int((.04 if a and A[i - 1] and arabe.RESPECT.search(m) else .3) * HZ), np.float32)); t += len(y[-1])
             c = nu(m) if a else None; rang += not (a and i and A[i - 1])                # fondre.py réunit deux morceaux arabes voisins
             if c in F: z = extrait(c, dossier, F); humain.append(rang); fait += 1
             elif a and c != "الله": z = lente(timbre_arabe.fichier(m), m.strip(" ،").endswith("ة") and len(m.split()) < 3); lents += 1             # le nom de Dieu seul garde la voix choisie

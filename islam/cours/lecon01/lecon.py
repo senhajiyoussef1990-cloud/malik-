@@ -57,13 +57,13 @@ dict(p=1, h="Deux mots à connaître", e=[
 dict(p=1, h="1. L'obligation", e=[
  dict(t="mot", q=0, a="الوَاجِب", f="« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »")],
  s="Note du livre, p. 10. "+B, d=[
- ("الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", 0.7),
+ ("الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.", 0.7),
  ("Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé.", 0.7),
  ("Par exemple, les cinq prières de chaque jour.", 0.9)]),
 dict(p=1, h="2. La sunna", e=[
  dict(t="mot", q=0, a="السُّنَّة", f="« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »")],
  s="Note du livre, p. 11. "+B, d=[
- ("La سُنَّة, c'est ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, faisait souvent, devant tout le monde, sans que ce soit obligatoire.", 0.7),
+ ("La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire.", 0.7),
  ("Alors, nous le faisons aussi, pour suivre son exemple.", 0.9)]),
 dict(p=1, h="Pour bien retenir", e=[
  dict(t="lig", q=1, a="وَاجِب", f="Répondre au salut", s="C'est obligatoire"),

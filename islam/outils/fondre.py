@@ -3,6 +3,7 @@
 import json, re, subprocess
 from pathlib import Path
 import numpy as np
+from arabe import RESPECT
 HZ = 24000; AR = re.compile("[\u0600-\u06ff]")
 def lire(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ar", str(HZ), "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout, np.float32)
 def ecrire(f, x): subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(HZ), "-ac", "1", "-i", "-", str(f)], input=np.asarray(x, np.float32).tobytes(), check=True)
@@ -49,7 +50,9 @@ def fondre(voix, sortie):
             for k, (a, d, f, m) in enumerate(g):
                 z = bord(x[d:f], .012, .05 if a else .03); y.append(z); net.append(np.full(len(z), k in s.get("humain", []), bool)); mots += [dict(v, t=round(max(0, v["t"] - d / HZ) + t, 3)) for v in m]; t += len(z) / HZ
                 if k + 1 < len(g):
-                    long = g[k + 1][1] - f > .15 * HZ; b = (.24 if len(g) > k + 2 and a and not g[k + 1][3][0]["mot"][0].isupper() else .42) if long else .13; y.append(np.zeros(int(b * HZ))); net.append(np.zeros(int(b * HZ), bool)); t += int(b * HZ) / HZ
+                    long = g[k + 1][1] - f > .15 * HZ; b = (.24 if len(g) > k + 2 and a and not g[k + 1][3][0]["mot"][0].isupper() else .42) if long else .13
+                    if long and any(RESPECT.search(" ".join(w["mot"] for w in q[3])) for q in g[k:k + 2]): b = .28 if a and g[k + 1][3][0]["mot"][0].isupper() else .1      # pas de silence autour d'une marque de respect
+                    y.append(np.zeros(int(b * HZ))); net.append(np.zeros(int(b * HZ), bool)); t += int(b * HZ) / HZ
             x = np.concatenate(y); net = np.concatenate(net); s["mots"] = mots; s["duree"] = round(len(x) / HZ, 3)
         z = piece(np.where(net, 0, x)); z[:len(x)] += np.where(net, x, 0)      # le vrai lecteur a déjà sa propre pièce : on n'en ajoute pas
         ecrire(sortie / f"{s['id']}.flac", z)

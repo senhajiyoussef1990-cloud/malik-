@@ -35,7 +35,7 @@ dict(p=2, h="À quoi sert ce Livre ?", e=[
  dict(t="cit", q=1, a="وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ<br>وَشَرَحَ بِهِ دِينَهُ القَوِيمَ", f="« Dieu a révélé à son Prophète son Livre plein de sagesse. » « Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »")],
  s=C1 % 17, d=[
  ("À quoi sert ce Livre ?", 0.6),
- ("Dieu l'a révélé à son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Révéler, c'est faire connaître.", 0.6),
+ ("Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître.", 0.6),
  ("Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.", 0.9)]),
 dict(p=3, h="Pourquoi des envoyés ?", e=[
  dict(t="cit", q=1, a="البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ", f="« …qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »")],
@@ -61,7 +61,7 @@ dict(p=4, h="Le dernier des prophètes", e=[
  dict(t="cit", q=1, a="ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ", f="« Il a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec Muhammad, son Prophète. »")],
  s=C1 % 17, d=[
  ("Quatrième partie. Qui est le dernier de ces envoyés ?", 0.5),
- ("C'est مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète.", 0.7),
+ ("C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète.", 0.7),
  ("Tu te souviens de cette prière ? On l'ajoute toujours après son nom.", 0.6),
  ("Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.", 0.9)]),
 dict(p=4, h="Ce que dit le Coran", e=[
@@ -78,7 +78,7 @@ dict(p=4, h="Sa mission", e=[
  dict(t="pt", q=3, x="« pour appeler à la religion de Dieu »"),
  dict(t="pt", q=4, x="« un lumineux flambeau »")],
  s=C1 % 17, d=[
- ("Quelle est la mission du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ?", 0.5),
+ ("Quelle est la mission du Prophète ?", 0.5),
  ("Dieu l'a envoyé annoncer une bonne nouvelle.", 0.5),
  ("Il l'a aussi envoyé avertir. Avertir, c'est prévenir.", 0.5),
  ("Il appelle les gens à la religion de Dieu.", 0.5),
@@ -87,7 +87,7 @@ dict(p=5, h="Le Messager de Dieu", e=[
  dict(t="lig", q=1, a="أَشْهَدُ", f="Je témoigne", s="Le mot revient dans les deux moitiés"),
  dict(t="lig", q=2, a="رَسُولُ اللَّهِ", f="Le Messager de Dieu", s="Il transmet le message de Dieu")],
  s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
- ("Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", 0.5),
+ ("Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète.", 0.5),
  ("أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois.", 0.6),
  ("رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول.", 0.6),
  ("La seconde moitié veut donc dire : je témoigne que مُحَمَّد est le Messager de Dieu.", 0.9)]),
@@ -124,7 +124,7 @@ dict(p=5, h="Vérifions", e=[
  ("Terminons par trois questions.", .5),
  ("Première question. Le Coran est-il la parole d'un homme ?", 4.0), ("Non. C'est la parole de Dieu.", .8),
  ("Deuxième question. Que veut dire le mot رَسُول ?", 4.0), ("Envoyé, messager.", .8),
- ("Troisième question. Après مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, y a-t-il un nouveau prophète ?", 4.0), ("Non. Il est le dernier.", .9)]),
+ ("Troisième question. Après مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, y a-t-il un nouveau prophète ?", 4.0), ("Non. Il est le dernier.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=1, x="Répéter la shahada, moitié par moitié, puis en entier"),
  dict(t="pt", q=2, x="Retenir le mot رَسُول"),

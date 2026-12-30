@@ -79,7 +79,7 @@ Troisième partie : l'eau. Quelle eau peux-tu utiliser ? L'eau de la pluie, l'ea
 
 **Sans gaspiller**
 
-Mais attention : on ne gaspille pas ! Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة. Tu te souviens de ce mot ? C'est l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Nous le suivons.
+Mais attention : on ne gaspille pas ! Prendre peu d'eau, et bien se laver quand même, c'est une سُنَّة. Tu te souviens de ce mot ? C'est l'exemple du Prophète. Nous le suivons.
 
 *Source : رِسَالَة, chapitre 3, p. 24. Texte arabe : سُنَّة. La traduction Bercher écrit : « recommandé »*
 
@@ -163,7 +163,7 @@ Bravo, tu connais maintenant les sept gestes ! Mais est-ce qu'ils sont tous obli
 
 **La parole d'après**
 
-Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé. Écoute ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.
+Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé. Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.
 
 *Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 

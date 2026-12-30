@@ -13,7 +13,7 @@ Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y 
 
 **Rappel de la leçon 3**
 
-D'abord, deux questions sur la leçon précédente. Que veut dire le mot رَسُول ? [silence 4 s] Envoyé, messager. Et qui est le dernier des prophètes ? [silence 4 s] C'est مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.
+D'abord, deux questions sur la leçon précédente. Que veut dire le mot رَسُول ? [silence 4 s] Envoyé, messager. Et qui est le dernier des prophètes ? [silence 4 s] C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.
 
 *Source : رِسَالَة, chapitre 1, p. 17*
 
@@ -109,7 +109,7 @@ Et si ma faute est trop grande ? Ne désespère jamais de la miséricorde de Die
 
 **Demander pardon**
 
-Voici des mots que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi. À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
+Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi. À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
 
 *Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
 

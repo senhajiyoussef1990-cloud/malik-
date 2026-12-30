@@ -29,7 +29,7 @@ dict(p=2, h="Les six articles de la foi", e=[
  dict(t="pt", q=2, x="Dieu"), dict(t="pt", q=3, x="Ses anges"), dict(t="pt", q=4, x="Ses livres"),
  dict(t="pt", q=5, x="Ses messagers"), dict(t="pt", q=6, x="Le Jour Dernier"), dict(t="pt", q=7, x="La prédestination")],
  s="Hadith cité en note, رِسَالَة, chapitre 1, p. 13. "+B, d=[
- ("Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", 0.6),
+ ("Mais à quoi faut-il croire ? Un jour, l'ange Gabriel a posé cette question au Prophète.", 0.6),
  ("Il a répondu en six points.", 0.5),
  ("Croire en اللَّه, سُبْحَانَهُ وَتَعَالَى.", 0.5),
  ("Croire en ses anges.", 0.5),

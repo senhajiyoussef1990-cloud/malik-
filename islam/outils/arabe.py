@@ -5,6 +5,7 @@ Usage : python arabe.py   (demande edge-tts ; ne refait que ce qui manque ou a c
 import asyncio, hashlib, json, re
 from pathlib import Path
 DOSSIER = Path(__file__).resolve().parents[1] / "cours/arabe"; AR = r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]"
+RESPECT = re.compile("سُبْحَانَهُ|صَلَّى اللَّهُ عَلَيْهِ")      # marques de respect : dites d'un trait, à vitesse naturelle, collées à la phrase
 LENT_MOT, LENT_PHRASE = 35, 25          # % de ralentissement : un ou deux mots ; une phrase
 def ecrit(t):
     """Écriture envoyée à la voix. « ة » en fin de texte n'était pas dit (« at-tawb ») : écrit « هْ », on entend bien « at-tawba »."""
@@ -12,7 +13,7 @@ def ecrit(t):
     return {"أَشْهَدُ": "أَشْهَدُو"}.get(t, t)          # sinon la voix s'arrête à « ach-had »
 def reglage(t):
     voix = "ar-YE-SalehNeural" if re.search("الل|سبحان", re.sub(r"[\u064b-\u0670]", "", t)) else "ar-SA-HamedNeural"      # Hamed dit « allèh »
-    return voix, f"-{LENT_MOT if len(t.split()) < 3 else LENT_PHRASE}%", ecrit(t)
+    return voix, f"-{5 if RESPECT.search(t) else LENT_MOT if len(t.split()) < 3 else LENT_PHRASE}%", ecrit(t)
 def fichier(t): return DOSSIER / (hashlib.md5("|".join(reglage(t.strip(" ،"))).encode()).hexdigest()[:12] + ".mp3")
 def textes():
     return sorted({m.strip(" ،") for f in DOSSIER.parent.glob("lecon*/segments.json") for s in json.loads(f.read_text()) for m in re.findall(AR, s["texte"])})

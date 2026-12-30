@@ -41,13 +41,13 @@ Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons.
 
 **1. L'obligation**
 
-الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé. Par exemple, les cinq prières de chaque jour.
+الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète. Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé. Par exemple, les cinq prières de chaque jour.
 
 *Source : Note du livre, p. 10. Trad. L. Bercher, revue par M. Zawi*
 
 **2. La sunna**
 
-La سُنَّة, c'est ce que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, faisait souvent, devant tout le monde, sans que ce soit obligatoire. Alors, nous le faisons aussi, pour suivre son exemple.
+La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire. Alors, nous le faisons aussi, pour suivre son exemple.
 
 *Source : Note du livre, p. 11. Trad. L. Bercher, revue par M. Zawi*
 

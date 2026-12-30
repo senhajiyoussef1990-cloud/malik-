@@ -16,7 +16,7 @@ dict(p=1, h="Rappel de la leçon 3", e=[
  s="رِسَالَة, chapitre 1, p. 17", d=[
  ("D'abord, deux questions sur la leçon précédente.", .5),
  ("Que veut dire le mot رَسُول ?", 4.0), ("Envoyé, messager.", .8),
- ("Et qui est le dernier des prophètes ?", 4.0), ("C'est مُحَمَّد, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", .9)]),
+ ("Et qui est le dernier des prophètes ?", 4.0), ("C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.", .9)]),
 dict(p=2, h="L'Heure arrive", e=[
  dict(t="cit", q=1, a="وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا", f="« l'Heure arrivera inéluctablement »")],
  s=C1 % 17, d=[
@@ -98,7 +98,7 @@ dict(p=5, h="Ne jamais désespérer", e=[
 dict(p=5, h="Demander pardon", e=[
  dict(t="mot", q=1, a="أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ", f="« Je sollicite ton pardon et t'adresse ma repentance »"), dict(t="rep", q=2)],
  s="رِسَالَة, chapitre 43, p. 132. " + B + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
- ("Voici des mots que le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, disait avant de s'endormir. Ils font partie d'une invocation plus longue.", 0.5),
+ ("Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.", 0.5),
  ("أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi.", 0.8),
  ("À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5),
  ("Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5)]),
