@@ -3348,7 +3348,7 @@
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Tu te souviens de ce mot ? C'est ce que faisait le Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, et que l'on suit.",
+  "texte": "Tu te souviens de ce mot ? C'est l'exemple du Prophète, صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Nous le suivons.",
   "silence": 0.9,
   "mots": [
    {
@@ -3378,87 +3378,72 @@
    },
    {
     "mot": "mot",
-    "t": 0.942,
+    "t": 0.922,
     "d": 0.2
    },
    {
     "mot": "C'",
-    "t": 2.002,
+    "t": 1.742,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.222,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.322,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.422,
-    "d": 0.2
-   },
-   {
-    "mot": "faisait",
-    "t": 2.582,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.902,
-    "d": 0.2
-   },
-   {
-    "mot": "Prophète,",
-    "t": 3.062,
-    "d": 0.2
-   },
-   {
-    "mot": "صَلَّى",
-    "t": 4.053,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 4.519,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْهِ",
-    "t": 4.985,
-    "d": 0.2
-   },
-   {
-    "mot": "وَسَلَّمَ",
-    "t": 5.451,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 6.216,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 6.623,
+    "t": 1.942,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 6.743,
+    "t": 2.202,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 6.863,
+    "mot": "exemple",
+    "t": 2.262,
     "d": 0.2
    },
    {
-    "mot": "suit.",
-    "t": 6.903,
+    "mot": "du",
+    "t": 2.682,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 2.822,
+    "d": 0.2
+   },
+   {
+    "mot": "صَلَّى",
+    "t": 3.86,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 4.326,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْهِ",
+    "t": 4.792,
+    "d": 0.2
+   },
+   {
+    "mot": "وَسَلَّمَ",
+    "t": 5.258,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 6.024,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.179,
+    "d": 0.2
+   },
+   {
+    "mot": "suivons.",
+    "t": 6.319,
     "d": 0.2
    }
   ],
@@ -3466,22 +3451,22 @@
    [
     false,
     0,
-    90076
+    85451
    ],
    [
     true,
-    97276,
-    141991
+    92651,
+    137366
    ],
    [
     false,
-    149191,
-    177580
+    144566,
+    164612
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.399,
-  "entendu": "Tu te souviens de ce mot ? C'est ce que faisait le prophète ? Sallallahu Alaihi Wasallam Et que l'on suit !"
+  "duree": 6.859,
+  "entendu": "Tu te souviens de ce mot ? C'est l'exemple du prophète. SallaAllahu Alaihi Wasallam. Nous le suivons."
  },
  {
   "id": "t13p0",

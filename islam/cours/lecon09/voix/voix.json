@@ -612,67 +612,67 @@
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Cinq. Elles sont obligatoires : اللَّه, سُبْحَانَهُ وَتَعَالَى, les demande à chaque musulman.",
-  "silence": 0.9,
+  "texte": "Il y en a cinq, et elles sont obligatoires pour chaque musulman.",
+  "silence": 0.6,
   "mots": [
    {
-    "mot": "Cinq.",
+    "mot": "Il",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "Elles",
-    "t": 0.794,
+    "mot": "y",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.267,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.767,
+    "d": 0.2
+   },
+   {
+    "mot": "elles",
+    "t": 1.387,
     "d": 0.2
    },
    {
     "mot": "sont",
-    "t": 1.134,
+    "t": 1.507,
     "d": 0.2
    },
    {
     "mot": "obligatoires",
-    "t": 1.254,
+    "t": 1.707,
     "d": 0.2
    },
    {
-    "mot": "اللَّه",
-    "t": 2.464,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 3.016,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 3.83,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.943,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 5.193,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.641,
+    "mot": "pour",
+    "t": 2.507,
     "d": 0.2
    },
    {
     "mot": "chaque",
-    "t": 5.761,
+    "t": 2.687,
     "d": 0.2
    },
    {
     "mot": "musulman.",
-    "t": 5.941,
+    "t": 2.927,
     "d": 0.2
    }
   ],
@@ -680,27 +680,90 @@
    [
     false,
     0,
-    51938
-   ],
-   [
-    true,
-    59138,
-    71196
-   ],
-   [
-    true,
-    72396,
-    111441
-   ],
-   [
-    false,
-    118641,
-    160558
+    87529
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.69,
-  "entendu": "5. Elles sont obligatoires ? – Allah, subhanahu wa ta'al. – Les demandes à chaque musulman."
+  "duree": 3.647,
+  "entendu": "Il y en a cinq et elles sont obligatoires pour chaque musulman."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.212,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 1.036,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 1.85,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.963,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.096,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.256,
+    "d": 0.2
+   },
+   {
+    "mot": "demande.",
+    "t": 3.376,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    10409
+   ],
+   [
+    true,
+    11609,
+    23667
+   ],
+   [
+    true,
+    24867,
+    63912
+   ],
+   [
+    false,
+    71112,
+    91103
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.796,
+  "entendu": "C'est Allah Subhanahu wa Ta'al qui nous les demande."
  },
  {
   "id": "t04p0",
