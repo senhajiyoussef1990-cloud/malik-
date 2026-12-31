@@ -5,9 +5,9 @@ P_ = sys.argv[2]; GRAND = P_ in ('n_large', 'n_riviere', 'n_fil', 'n_dessous')
 studio.BR = (.47, .57, .48) if GRAND else (.34, .45, .28)
 PLANS = dict(
  n_large=dict(cl='large', p=(-7, -52, 9.5), c=(2, 20, 11), f=33, d=.02, fl=(0, 0, 0), sc='fleuve'),
- n_riviere=dict(cl='large', p=(-4.2, -12.5, 7.6), c=(.35, 0, 8.7), f=50, d=.04, fl=(0, 0, 9), sc='fleuve'),
+ n_riviere=dict(cl='large', p=(-4.2, -12.5, 7.6), c=(.35, 0, 8.85), f=48, d=.04, fl=(0, 0, 9), sc='fleuve'),
  n_fil=dict(cl='large', p=(-36, -34, 17), c=(3, 4, 9.5), f=36, d=.02, fl=(0, 0, 10), sc='fleuve'),
- n_dessous=dict(cl='large', p=(-6.6, -6.4, 6.6), c=(.55, 0, 8.75), f=44, d=.03, fl=(0, 0, 9), sc='fleuve'),
+ n_dessous=dict(cl='large', p=(-6.6, -6.4, 6.6), c=(.55, 0, 9.0), f=41, d=.03, fl=(0, 0, 9), sc='fleuve'),
  n_ecorce=dict(cl='moyen', p=(-10.2, -5.6, 4.6), c=(0, -.1, .42), f=66, d=.07, fl=(-.2, -.4, .6), sc='branche'),
  n_face=dict(cl='gros', p=(-1.3, -9.4, 1.9), c=(0, -.9, .62), f=80, d=.055, fl=(-.05, -1.05, .5), sc='branche'),
  n_dos=dict(cl='gros', p=(-4.2, 4.6, 5.4), c=(0, .30, .85), f=92, d=.055, fl=(-.1, .5, 1.05), sc='branche'),
@@ -87,7 +87,7 @@ if not GRAND:
 # ---------------------------------------------------------------- fleuve : 25 m de large, forêt de Madagascar
 else:
     ZE = 0.; LR = 31.; RA = [rameau(M_VG, rq, TA, 15, 1., (.24, .085), (.14, .12, .09), .22, 1.05) for _ in range(4)]; PA = [fronde(M_VG, rq, TA[1:], 30, 1., .34, .62, True) for _ in range(2)]; mea = lambda y: 26 * np.sin(np.clip(np.asarray(y, float) - 25, 0, 400) * .011)
-    def relief(x, y): x, y = np.asarray(x, float), np.asarray(y, float); b = br2(x, y, .10, 2); w = np.abs(x - mea(y)); return -1.8 + 3.0 * lisse(LR - 2.5, LR + 2.5, w + 1.8 * b) + 26 * lisse(LR + 8, LR + 110, w) + .5 * b + .12 * br2(x, y, .7, 5)
+    def relief(x, y): x, y = np.asarray(x, float), np.asarray(y, float); b = br2(x, y, .10, 2); w = np.abs(x - mea(y)); return -1.8 + 3.0 * lisse(LR - 2.5, LR + 2.5, w + 1.8 * b) + 9 * lisse(LR + 8, LR + 110, w) + .5 * b + .12 * br2(x, y, .7, 5)
     zs = lambda x, y: float(relief(x, y)); sol(relief, 420, 420, lambda V: mx(mil(V, A3(.055, .038, .022), A3(.12, .085, .048), .5 + .5 * bruit(V, .6, 1)), T1((.05, .075, .02), len(V)), lisse(.8, 1.8, V[:, 2])), M_SO, 120., 1.5)
     M_EA = matiere('eau', (.030, .040, .024), .035, IOR=1.33, Specular_IOR_Level=.62); grain(M_EA, .55, .10); brume(M_EA); g = np.linspace(-1, 1, 360); g = np.sign(g) * np.abs(g) ** 1.8 * 300; X, Y = np.meshgrid(g, g + 40, indexing='ij'); W_ = np.c_[X.ravel(), Y.ravel(), 0 * X.ravel()]; W_[:, 2] = .030 * bruit(W_ * A3(1, 1.6, 1), .55, 1) + .016 * bruit(W_, 1.7, 4); I = np.arange(360 * 360).reshape(360, 360); peau('eau', W_, np.stack([I[:-1, :-1], I[1:, :-1], I[1:, 1:], I[:-1, 1:]], -1).reshape(-1, 4), T1((.03, .04, .024), len(W_)), None, M_EA)
     def arbre_t(genre, g):
@@ -130,7 +130,7 @@ def feuille_g(L, l, coul, n=40, m=17):   # grande feuille vernissée à nervures
 M_FE = m_vegetal('fe', .28, .28, voile=False)
 # ---------------------------------------------------------------- lumière
 def soleil(force, coul, haut, az, ang=.012): so = bpy.data.lights.new('sol', 'SUN'); so.energy = force; so.color = coul; so.angle = ang; o = bpy.data.objects.new('sol', so); col.objects.link(o); d = -(dc * math.cos(az) + la * math.sin(az)) * math.cos(haut) - V3(0, 0, math.sin(haut)); o.rotation_euler = Vector(d).to_track_quat('-Z', 'Y').to_euler(); return o
-if GRAND: ciel((.40, .47, .38), (.74, .87, 1.), 1.3); soleil(8.0, (1, .88, .68), .70, 1.55 if PLAN != 'n_fil' else 2.7, .02); camera(PC, dict(n_large=(80, 620), n_fil=(60, 480)).get(PLAN, (45, 420)))
+if GRAND: ciel((.40, .47, .38), (.74, .87, 1.), 1.3); soleil(8.0, (1, .90, .72), 1.0, 1.55 if PLAN != 'n_fil' else 2.7, .02); camera(PC, dict(n_large=(80, 620), n_fil=(60, 480)).get(PLAN, (45, 420)))
 else:
     ciel((.10, .14, .07), (.80, .98, 1.12), 1.1); av = -dc * 5; cl_ = C0 + av - la * 4 + V3(0, 0, 6); ar = C0 + dc * 6.5 + la * 4.5 + V3(0, 0, 6.5); lampe(tuple(cl_), tuple(C0), 2.4, 950, (1, .95, .86)); lampe(tuple(ar), tuple(C0), 2.4, 650, (1, .90, .70)); soleil(3.2, (1, .86, .62), .62, .9, .02); camera(PC, (60, 420))
     cadre(RA, rq, PC['f'], dict(n_ecorce=[(-1.15, 1.10, 4)], n_face=[(1.28, 1.2, 2)], n_lance=[(-1.16, -1.16, 3)], n_toile=[(1.16, 1.10, 4)], n_choc=[(-1.14, -1.10, 4)], n_insectes=[(1.10, 1.05, 5), (-1.12, -1.08, 4)], n_traverse=[(1.15, 1.10, 4)]).get(PLAN, []), .6)
