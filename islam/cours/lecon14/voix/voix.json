@@ -433,47 +433,32 @@
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Que dit-on pour sortir de la prière ?",
+  "texte": "Quels mots terminent la prière ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Que",
+    "mot": "Quels",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 0.149,
+    "mot": "mots",
+    "t": 0.25,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.329,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.589,
-    "d": 0.2
-   },
-   {
-    "mot": "sortir",
-    "t": 0.769,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.089,
+    "mot": "terminent",
+    "t": 0.5,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.249,
+    "t": 0.935,
     "d": 0.2
    },
    {
     "mot": "prière",
-    "t": 1.389,
+    "t": 1.055,
     "d": 0.2
    }
   ],
@@ -481,12 +466,12 @@
    [
     false,
     0,
-    48217
+    38771
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.009,
-  "entendu": "Que dit-on pour sortir de la prière ?"
+  "duree": 1.615,
+  "entendu": "Quelle mot termine la prière ?"
  },
  {
   "id": "t02p4",

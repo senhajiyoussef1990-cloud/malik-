@@ -4976,7 +4976,7 @@
  {
   "id": "t17p5",
   "scene": 17,
-  "texte": "Troisième question. Combien de fois dit-on chaque petite phrase après la prière ?",
+  "texte": "Troisième question. Après la prière, il faut dire chaque petite phrase : combien de fois ?",
   "silence": 4.0,
   "mots": [
    {
@@ -4986,62 +4986,67 @@
    },
    {
     "mot": "question.",
-    "t": 0.441,
+    "t": 0.421,
     "d": 0.2
    },
    {
-    "mot": "Combien",
-    "t": 1.581,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.961,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 2.061,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 2.341,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.561,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 2.761,
-    "d": 0.2
-   },
-   {
-    "mot": "petite",
-    "t": 3.001,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 3.401,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 3.861,
+    "mot": "Après",
+    "t": 1.501,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.241,
+    "t": 1.681,
     "d": 0.2
    },
    {
-    "mot": "prière",
-    "t": 4.421,
+    "mot": "prière,",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.801,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 2.821,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 3.001,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 3.281,
+    "d": 0.2
+   },
+   {
+    "mot": "petite",
+    "t": 3.581,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 3.921,
+    "d": 0.2
+   },
+   {
+    "mot": "combien",
+    "t": 4.881,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.241,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 5.361,
     "d": 0.2
    }
   ],
@@ -5049,14 +5054,12 @@
    [
     false,
     0,
-    121939
+    139273
    ]
   ],
-  "liaisons_absentes": [
-   "dit‿on"
-  ],
-  "duree": 5.081,
-  "entendu": "Troisième question. Combien de fois dit-on chaque petite phrase après la prière ?"
+  "liaisons_absentes": [],
+  "duree": 5.803,
+  "entendu": "Troisième question. Après la prière, il faut dire chaque petite phrase. Combien de fois ?"
  },
  {
   "id": "t17p6",
