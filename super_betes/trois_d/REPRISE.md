@@ -1,4 +1,4 @@
-# État du travail (épisode 4 repris le 31 décembre 2026 sur une seule machine)
+# État du travail (épisode 4 calculé dans la session principale depuis le 31 décembre 2026 au soir, 1,7 fois plus rapide)
 
 **Fini et envoyé :** épisodes 1, 2 et 3 en 3D (films, Shorts, miniatures, sous-titres, textes, calendriers).
 
@@ -6,8 +6,8 @@
 
 | Animal | Où | État à la pause |
 |---|---|---|
-| n°6 didier | branche `rendu-temp-bernard` | 18 plans sur 22 ; restent d_bouchee, d_canards, d_chambre, d_grenouille ; puis son, montage, contrôles |
-| n°5 monique | branche `rendu-temp-kevin` | 10 plans bons sur 20 ; t_brin à recalculer ; puis son, montage, contrôles |
+| n°6 didier | session Bernard, branche `rendu-temp-bernard` | images finies, montage en cours là-bas ; cette session s'arrête ensuite |
+| n°5 monique | session principale, `/tmp/b3d/a` (lien vers `b3d/ep4a`) | calcul en cours : `bash /tmp/b3d/a/calcule.sh plan_monique_n monique_nature rendu-temp-aide-gerard` ; anciens plans sur `rendu-temp-kevin`, nouveaux sur `rendu-temp-aide-gerard` |
 | n°4 nadine, n°3 paulette, n°2 thierry, n°1 herve | `ep04/*.py` | modèles existants, scènes à écrire |
 
 Commande de reprise de chaque machine : `rendus/REPRISE_<animal>.md` sur sa branche.
@@ -17,3 +17,5 @@ Commande de reprise de chaque machine : `rendus/REPRISE_<animal>.md` sur sa bran
 **Aussi en pause :** voix des Shorts des épisodes 10 (Simone) et 11 (les six), à faire après le retour des crédits ElevenLabs le 2 janvier (rappel désactivé, pas supprimé).
 
 **Ne pas supprimer les branches `rendu-temp-*`** avant la fin de l'épisode 4.
+
+**Atelier de la session principale :** disque limité (environ 2 Go) ; `ep04/atelier/envoi_leger.py` pousse chaque plan depuis un dépôt jetable et passe les images locales en webp ; `miroir.sh` recrée le miroir léger des branches.

@@ -1,0 +1,2 @@
+# miroir.sh : recrée le miroir léger des branches de rendu (à lancer quand il grossit)
+cd /tmp/claude-0/s/010040596427/scratchpad/b3d; rm -rf films_depot.git; git init -q --bare films_depot.git; cd films_depot.git; git config remote.origin.url "$(cat ../url.txt)"; git config remote.origin.promisor true; git config remote.origin.partialclonefilter blob:none; git config gc.auto 0; git fetch -q --filter=blob:none --depth 1 origin '+refs/heads/rendu-temp-*:refs/heads/rendu-temp-*'
