@@ -7,7 +7,7 @@ from pathlib import Path
 DOSSIER = Path(__file__).resolve().parents[1] / "cours/arabe"; AR = r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]"
 RESPECT = re.compile("سُبْحَانَهُ|صَلَّى اللَّهُ عَلَيْهِ")      # marques de respect : dites d'un trait, à vitesse naturelle, collées à la phrase
 LENT_MOT, LENT_PHRASE = 35, 25          # % de ralentissement : un ou deux mots ; une phrase
-CLAIRS = {"رَكْعَة", "التَّشَهُّد", "الشَّفْع", "الفَاتِحَة", "القِبْلَة"}      # mots mieux dits par l'autre voix (réécoutés un par un)
+CLAIRS = {"الصِّيَام", "السَّهْو", "رَكْعَة", "التَّشَهُّد", "الشَّفْع", "الفَاتِحَة", "القِبْلَة"}      # mots mieux dits par l'autre voix (réécoutés un par un)
 def ecrit(t):
     """Écriture envoyée à la voix. « ة » en fin de texte n'était pas dit (« at-tawb ») : écrit « هْ », on entend bien « at-tawba »."""
     if t.strip(" ،") in {"الفَاتِحَة", "القِبْلَة"}: return t.strip(" ،")      # ici « هْ » abîmait le mot

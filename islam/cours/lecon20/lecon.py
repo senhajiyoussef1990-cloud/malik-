@@ -20,7 +20,7 @@ tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 
  ("Répète : الجُمُعَة.", 3.0), ("الخُطْبَة.", 3.0)]),
 tb(2, "C'est une obligation", C % 47, [
  cit(1, "وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ", "wa s-sa‘you ila l-joumou‘ati farîda", "« C'est une obligation divine que de se hâter vers la prière du vendredi »"),
- pt(2, "Elle se fait « dans un groupe de fidèles »")], [
+ pt(1, "Elle se fait « dans un groupe de fidèles »")], [
  "Aller à cette prière, ce n'est pas un choix : c'est une obligation.",
  "Et on ne la fait pas seul chez soi. Elle se fait en groupe, avec un imam."]),
 tb(2, "Pour qui ?", C % 47, [

@@ -17,6 +17,8 @@ cle = lambda s: re.sub(r"[\s،]+", " ", s.replace("<br>", " ")).strip()
 vu = {cle(m) for x in [s["texte"] for s in segs] + [json.dumps(t["e"], ensure_ascii=False) + t.get("s", "") for t in L["T"]] for m in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*[\u0600-\u06ff]", x.replace("<br>", " "))}
 if vu - set(PH): raise SystemExit(f"phonétique à ajouter dans cours/phonetique.json : {vu - set(PH)}")
 (D / "tableaux.json").write_text(json.dumps(dict(numero=L["NUMERO"], titre=L["TITRE"], plan=L["PLAN"], recitations=recit, phon={k: PH[k] for k in sorted(vu)}, tableaux=[{k: v for k, v in t.items() if k != "d"} for t in L["T"]]), ensure_ascii=False, indent=1).replace(" »", "\u00a0»").replace("« ", "«\u00a0").replace(" ۝", "\u00a0۝").replace(" ?", "\u00a0?").replace(" !", "\u00a0!").replace(" ;", "\u00a0;").replace(" :", "\u00a0:"))   # jamais seuls en début de ligne
+for i, x in enumerate(L["T"]):      # une ligne ne peut pas attendre une phrase qui n'existe pas
+    if tard := [e for e in x["e"] if any(isinstance(e.get(k), int) and e[k] >= len(x["d"]) for k in ("q", "qf", "r"))]: raise SystemExit(f"tableau {i} ({x.get('h')}) : {len(x['d'])} phrases seulement, {tard}")
 m = [f"# Leçon {L['NUMERO']} : {L['TITRE']}\n\nStatut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.\n\n## Ce que dit le professeur\n"]; p = -1
 for t in L["T"]:
     if t["p"] != p and t["p"]: m.append(f"\n### {t['p']}. {L['PLAN'][t['p'] - 1]}\n")

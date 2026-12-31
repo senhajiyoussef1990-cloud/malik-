@@ -25,7 +25,7 @@ tb(2, "La femme", C % "55-56", [
  "Une femme qui allaite non plus, si elle a peur pour son enfant, et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre."]),
 tb(2, "La personne très âgée", C % 56, [
  cit(1, "وَيُسْتَحَبُّ لِلشَّيْخِ الكَبِيرِ إِذَا أَفْطَرَ أَنْ يُطْعِمَ", "wa youstahabbou li-ch-chaykhi l-kabîri idhâ aftara an yout‘im", "« Il est recommandé au vieillard très avancé en âge, quand il rompt son jeûne, de fournir ladite nourriture »"),
- pt(2, "« un mudd » de céréales « pour chaque jour »")], [
+ pt(1, "« un mudd » de céréales « pour chaque jour »")], [
  "Une personne très âgée, qui n'a plus la force de jeûner, mange.",
  "Il lui est recommandé de nourrir un pauvre pour chaque jour. La mesure du livre s'appelle le moudd : c'est à peu près ce que contiennent deux mains réunies."]),
 tb(3, "Rattraper un jour", "Mot tiré du livre, رِسَالَة, chapitre 23, p. 55-56", [

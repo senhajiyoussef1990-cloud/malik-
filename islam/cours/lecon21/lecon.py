@@ -32,7 +32,7 @@ tb(2, "En chemin", C17 % "48-49", [
  "Et pour rentrer, on prend un autre chemin qu'à l'aller."]),
 tb(3, "La prière de la fête", C17 % 48, [
  cit(1, "وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ<br>فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ", "wa laysa fîhâ adhânoun wa lâ iqâmatoun fa-yousallî bihim rak‘atayn", "« Elle ne comporte ni appel, ni réappel »"),
- pt(3, "Deux tours, à voix haute")], [
+ pt(2, "Deux tours, à voix haute")], [
  "Troisième partie. Quand le soleil est levé, on prie ensemble.",
  "Il n'y a pas d'appel, ni le premier, ni le second.",
  "L'imam fait deux tours, à voix haute."]),

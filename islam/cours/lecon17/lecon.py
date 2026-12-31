@@ -75,7 +75,7 @@ tb(5, "Parler, rire, sourire", C % "41-42", [
  "Tu as seulement souri ? Ce n'est rien."]),
 tb(5, "Tu as fini, puis tu te souviens", C % 41, [
  cit(1, "فَلْيَرْجِعْ إِنْ كَانَ بِقُرْبِ ذَلِكَ", "fa-l-yarji‘ in kâna bi-qourbi dhâlik", "Il « devra retourner si son omission lui revient à l'esprit peu de temps après »"),
- pt(3, "« s'il est déjà sorti de la mosquée, il recommencera la prière »")], [
+ pt(2, "« s'il est déjà sorti de la mosquée, il recommencera la prière »")], [
  "Ta prière est finie, et tu te rappelles qu'il manque un tour.",
  "Si c'est juste après, tu y retournes. Tu dis اللَّهُ أَكْبَرُ, et tu fais ce qui manque.",
  "Mais si beaucoup de temps est passé, ou si tu es déjà sorti de la mosquée, tu refais toute la prière."]),
