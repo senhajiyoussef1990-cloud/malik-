@@ -99,7 +99,7 @@ dict(p=4, h="Si on l'a oubliée", e=[
  dict(t="cit", q=0, a="وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ", f="« Quand on a oublié le witr, on ne le fait pas à titre compensatoire après la prière du ṣubḥ. »")],
  s=C % 38, d=[
  ("Tu as oublié la prière impaire, et tu as déjà fait celle de l'aube ? Alors, c'est passé : on ne la rattrape pas.", .9)]),
-dict(p=5, h="En entrant à la mosquée", g=[["minaret", 0]], e=[
+dict(p=5, h="En entrant à la mosquée", g=[["mosquee", 0]], e=[
  dict(t="geste", q=1, a="وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ<br>فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ", f="Il « ne s'assoira pas avant d'avoir fait deux rak'a-s »"),
  dict(t="pt", q=3, x="« s'il s'agit d'un moment où il est permis de faire une prière surérogatoire »")],
  s=C % 38, d=[
