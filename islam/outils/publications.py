@@ -36,6 +36,8 @@ L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-cl
     ["Voix haute ou voix basse", "Le nombre de tours de chaque prière", "Un résumé des cinq prières sur une page", "Une sourate courte à écouter"], "sourate 97, versets 1 à 5", "nombre de rakat, rakaat, cinq prières, prière à voix haute, dhuhr, asr, maghrib, isha, sobh"),
 15: ("Les prières en plus : chaf', witr, prière de la nuit | Leçon 15", "Les prières qui ne sont pas obligatoires : lesquelles, combien de tours, et à quel moment.",
     ["Autour des cinq prières", "Chaf' et witr, avant de dormir", "La prière de la nuit", "Que faire en entrant à la mosquée"], "sourate 113, versets 1 à 5, et sourate 114, versets 1 à 6", "prières surérogatoires, nawafil, witr, chaf, prière de nuit, qiyam, tahajjud, salat fajr"),
+16: ("Prier derrière un imam : où se placer, que faire ? | Leçon 16", "Tu pries en groupe pour la première fois ? Voici où te placer, quand réciter, et que faire si tu arrives en retard.",
+    ["Qui dirige la prière", "Où se placer : homme, femme, enfant", "Suivre l'imam, sans le devancer", "Arriver en retard et compléter sa prière"], None, "prière en groupe, prier à la mosquée, prière derrière imam, jamaa, rattraper une rakaa, retard à la prière"),
 }
 COMMUNS = "islam, apprendre l'islam, cours d'islam, islam pour débutants, islam sunnite, école malikite, fiqh malikite, converti islam, Risala, Ibn Abi Zayd al-Qayrawani"
 def m(t): return f"{int(t) // 60}:{int(t) % 60:02}"
@@ -60,7 +62,7 @@ for n, (titre, intro, points, coran, cles) in L.items():
     if n in (6, 7, 8): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
     if n > 8: cr.append("Dessins : créations originales.")
     cr.append("Explications en français et autres mots arabes : voix de synthèse.")
-    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : prier derrière un imam."
+    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : se tromper dans la prière."
     desc = f"{intro}\n\nDans cette leçon :\n" + "\n".join("• " + x for x in points) + "\n\nChapitres :\n" + "\n".join(f"{m(t)} {x}" for t, x in ch) + f"\n\n{suite}\n\nIslam sunnite, école malikite. Un cours pas à pas, qui suit un vrai livre dans son ordre.\n\nSources et crédits :\n" + "\n".join("- " + x for x in cr) + "\n\n#islam #apprendrelislam #malikite"
     tags = f"{cles}, {COMMUNS}"; com = "Quel point de cette leçon veux-tu que l'on revoie ensemble ? Écris-le ici."
     assert len(titre) <= 100 and len(desc) <= 5000 and len(tags) <= 500 and not re.search("[<>]", titre + desc), (n, len(titre), len(tags))
@@ -69,11 +71,11 @@ for n, (titre, intro, points, coran, cles) in L.items():
     fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
-AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 15."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
+AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 16."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
 REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h, dans l'ordre. Voir le calendrier.")]
 CH = "Taallam, تَعَلَّمْ, veut dire « apprends ».\n\nApprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
 # calendrier voulu par le propriétaire : leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h
-DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09"}
+DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09", 16: "2027-02-12"}
 JOURS, MOIS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split(), "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 def jour(d): d = date.fromisoformat(d); return f"{JOURS[d.weekday()].capitalize()} {'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}"
 assert list(DATES) == list(L)

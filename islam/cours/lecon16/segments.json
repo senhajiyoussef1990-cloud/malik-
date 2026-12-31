@@ -1,0 +1,386 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette seizième leçon.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Tu sais prier seul. Aujourd'hui, tu vas apprendre à prier avec les autres, devant اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.5
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Où te placer ? Que faire, et à quel moment ? Voyons cela, pas à pas.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Quelle prière a un seul tour ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "C'est الوِتْر.",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Que fait-on en entrant à la mosquée, avant de s'asseoir ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "On prie deux tours.",
+  "silence": 0.9
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Quand on prie ensemble, une seule personne dirige la prière, et les autres la suivent.",
+  "silence": 0.5
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Celui qui dirige s'appelle الإِمَام.",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Et le groupe s'appelle الجَمَاعَة.",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Prier en groupe a un mérite en plus.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "Répète : الإِمَام.",
+  "silence": 3.0
+ },
+ {
+  "id": "t03p5",
+  "scene": 3,
+  "texte": "الجَمَاعَة.",
+  "silence": 3.0
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Qui choisit-on ? Le meilleur du groupe, et celui qui connaît le mieux les règles de la religion.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Ce n'est donc pas le plus riche, ni le plus fort. C'est celui qui a appris.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Tu vois encore une fois la place du savoir.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Dans l'école malikite, c'est un homme qui dirige la prière, même pour un groupe de femmes.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Il existe un autre avis : pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes.",
+  "silence": 0.9
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Un homme seul avec l'imam se met à sa droite.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "S'il y a deux hommes, ou plus, ils se mettent en ligne derrière l'imam.",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "C'est ce que tu verras à la mosquée.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Avec l'imam, il y a un homme et une femme ? L'homme se met à droite de l'imam, et la femme derrière eux.",
+  "silence": 0.7
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Et à la maison ?",
+  "silence": 0.4
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Quand un homme prie avec sa femme, elle se place derrière lui.",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Un enfant peut prier à côté d'un homme, tous les deux derrière l'imam.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Il faut seulement qu'il comprenne ce qu'il fait, et qu'il reste à sa place jusqu'à la fin.",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Tu ne fais pas la course avec lui. Tu le suis, tranquillement.",
+  "silence": 0.9
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "À trois moments, fais bien attention d'attendre.",
+  "silence": 0.5
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Au début : l'imam dit اللَّهُ أَكْبَرُ, puis tu le dis.",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Au milieu : il se lève après deux tours. Quand il est debout, tu te lèves.",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "À la fin : il fait le salut, puis tu fais le tien.",
+  "silence": 0.9
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Et le Coran, faut-il le réciter ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse.",
+  "silence": 0.7
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Tout le monde peut se tromper.",
+  "silence": 0.5
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Si l'imam oublie quelque chose, et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié.",
+  "silence": 0.7
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi.",
+  "silence": 0.7
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.",
+  "silence": 0.9
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Cinquième partie. La prière a déjà commencé, et tu arrives.",
+  "silence": 0.5
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Entre dans la prière, et suis l'imam là où il en est.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent.",
+  "silence": 0.7
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Tu fais ce tour avec lui. Il salue. Alors tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.",
+  "silence": 0.7
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite.",
+  "silence": 0.7
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Première question. Un homme est seul avec l'imam. De quel côté se met-il ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "À sa droite.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Deuxième question. L'imam récite à voix haute. Que fais-tu ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "Tu écoutes.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Troisième question. Peut-on relever la tête avant l'imam ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p6",
+  "scene": 16,
+  "texte": "Non, jamais.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Essaie de prier une fois en groupe, à la mosquée ou en famille.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et entraîne-toi à attendre l'imam avant chaque geste.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Dans la leçon dix-sept, tu verras que faire quand on se trompe dans la prière.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0
+ }
+]

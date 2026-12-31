@@ -1,0 +1,402 @@
+{
+ "numero": 16,
+ "titre": "Prier derrière un imam",
+ "plan": [
+  "Rappel",
+  "L'imam",
+  "Où se placer",
+  "Suivre l'imam",
+  "Arriver en retard"
+ ],
+ "recitations": [],
+ "phon": {
+  "الإِمَام": "al-imâm",
+  "الجَمَاعَة": "al-jamâ‘a",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "المَغْرِب": "al-maghrib",
+  "الوِتْر": "al-witr",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "صَلَّى عَنْ يَمِينِ الإِمَامِ وَالمَرْأَةُ خَلْفَهُمَا": "sallâ ‘an yamîni l-imâmi wa l-mar’atou khalfahoumâ",
+  "فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ": "fa-l-yaqdi ba‘da salâmi l-imâmi mâ fâtah",
+  "قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ": "qâmâ khalfahou in kâna s-sabiyyou ya‘qil",
+  "وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ يَقُومُ عَنْ يَمِينِهِ": "wa r-rajoulou l-wâhidou ma‘a l-imâmi yaqoûmou ‘an yamînih",
+  "وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ": "wa lâ yarfa‘ou ahadoun ra’sahou qabla l-imâm",
+  "وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ": "wa man adraka rak‘atan fa-akthara fa-qad adraka l-jamâ‘a",
+  "وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ": "wa man sallâ wahdahou fa-lahou an you‘îda fi l-jamâ‘a",
+  "وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ": "wa ya’oummou n-nâsa afdalouhoum wa afqahouhoum",
+  "وَيَفْتَتِحُ بَعْدَهُ": "wa yaftatihou ba‘dah",
+  "وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ": "wa yaqoûmou r-rajoulâni fa-aktharou khalfah",
+  "وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ": "wa yaqoûmou mina thnatayni ba‘da qiyâmih",
+  "وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ": "wa yaqra’ou ma‘a l-imâmi fîmâ yousirrou fîh, wa lâ yaqra’ou ma‘ahou fîmâ yajharou fîh",
+  "وَيُسَلِّمُ بَعْدَ سَلَامِهِ": "wa yousallimou ba‘da salâmih"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la seizième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 16",
+     "x": "Prier derrière un imam",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 11"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 15",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quelle prière a un seul tour ?",
+     "y": "الوِتْر"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que fait-on en entrant à la mosquée, avant de s'asseoir ?",
+     "y": "Deux tours de prière"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38"
+  },
+  {
+   "p": 2,
+   "h": "Deux mots à retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الإِمَام",
+     "f": "L'imam",
+     "s": "celui qui dirige la prière"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الجَمَاعَة",
+     "f": "Le groupe",
+     "s": "ceux qui prient ensemble"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "Mots tirés du livre, رِسَالَة, chapitre 11, p. 39"
+  },
+  {
+   "p": 2,
+   "h": "Qui dirige la prière ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ",
+     "f": "« La direction de la prière des fidèles est confiée au meilleur et au plus versé dans le fiqh parmi eux. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« La femme ne dirige ni prière d'obligation divine, ni prière surérogatoire, ni les hommes, ni les femmes. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Tu es seul avec l'imam",
+   "g": [
+    [
+     "place1",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ<br>يَقُومُ عَنْ يَمِينِهِ",
+     "f": "« L'homme qui est seul avec l'imam se tiendra debout à la droite de celui-ci »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Vous êtes deux, ou plus",
+   "g": [
+    [
+     "place2",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ",
+     "f": "« s'ils sont deux hommes et plus »… « ils se tiendront derrière lui »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Avec une femme",
+   "g": [
+    [
+     "place3",
+     0
+    ],
+    [
+     "place4",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "صَلَّى عَنْ يَمِينِ الإِمَامِ<br>وَالمَرْأَةُ خَلْفَهُمَا",
+     "f": "« il priera à la droite de l'imam et la femme derrière eux deux »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Quand un homme prie avec son épouse, celle-ci se tient derrière lui. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Avec un enfant",
+   "g": [
+    [
+     "place5",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ",
+     "f": "« ils se tiendront tous les deux derrière celui-ci »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« à condition que l'impubère comprenne la portée de ce qu'il fait »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La règle d'or",
+   "g": [
+    [
+     "suivre",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ",
+     "f": "« Personne ne devra relever la tête avant l'imam »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« il vaut mieux qu'il le fasse après »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Trois moments importants",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "وَيَفْتَتِحُ بَعْدَهُ",
+     "f": "La phrase qui ouvre la prière",
+     "s": "après l'imam"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ",
+     "f": "Se lever après deux tours",
+     "s": "quand l'imam est debout"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "وَيُسَلِّمُ بَعْدَ سَلَامِهِ",
+     "f": "Le salut de la fin",
+     "s": "après le sien"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Réciter, ou écouter ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ<br>وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ",
+     "f": "Le fidèle fera avec l'imam « les récitations que celui-ci fait à voix basse ; mais il ne récite pas avec lui ce qu'il dit à voix haute »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Si quelqu'un se trompe",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "L'imam « se prosterne pour la réparer » : les fidèles « devront l'imiter »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« L'imam porte la responsabilité de toute omission des fidèles qu'il dirige »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« sauf » : un tour, une prosternation, la phrase du début, le salut, l'intention"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39-40. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Tu arrives en retard",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ",
+     "f": "« Celui qui arrive assez à temps à la prière pour faire une rak'a ou plus est considéré comme ayant assisté à la prière en commun. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Compléter ce qui manque",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ",
+     "f": "« après le salut final dit par l'imam, il devra refaire, à titre compensatoire, ce qu'il a manqué »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Exemple, à l'aube : 1 tour avec l'imam, puis 1 tour seul"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Tu as déjà prié seul ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ",
+     "f": "« Celui qui prie seul a licence [et avantage] de recommencer en commun la prière qu'il a déjà faite »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Seule, la prière du maġrib ne devra pas être ainsi recommencée. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Tu es un homme, seul avec l'imam : de quel côté te mets-tu ?",
+     "y": "À sa droite"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "L'imam récite à voix haute : que fais-tu ?",
+     "y": "J'écoute"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Peut-on relever la tête avant l'imam ?",
+     "y": "Non, jamais"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 11, p. 39"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Prier une fois en groupe, à la mosquée ou en famille"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "S'entraîner à attendre l'imam avant chaque geste"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 17",
+     "x": "Chapitre 12 : se tromper dans la prière"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 11 et 12, p. 39-42. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}
