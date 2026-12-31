@@ -1,8 +1,8 @@
-# Reprendre le travail (pause demandée le 25 décembre 2026)
+# État du travail (épisode 4 repris le 31 décembre 2026 sur une seule machine)
 
 **Fini et envoyé :** épisodes 1, 2 et 3 en 3D (films, Shorts, miniatures, sous-titres, textes, calendriers).
 
-**En pause : épisode 4 « Les bâtisseurs »** (publication prévue le dimanche 17 janvier 2027). Consigne : faire seulement l'épisode 4, puis tout arrêter. Ne rien relancer sans demande.
+**En cours : épisode 4 « Les bâtisseurs »** (publication prévue le dimanche 17 janvier 2027). Consigne : faire seulement l'épisode 4, puis tout arrêter.
 
 | Animal | Où | État à la pause |
 |---|---|---|
