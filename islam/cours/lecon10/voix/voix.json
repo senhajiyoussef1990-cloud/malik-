@@ -1429,12 +1429,12 @@
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie : les phrases, une par une. La voix que tu vas entendre est celle d'un vrai muezzin. Le muezzin, c'est celui qui appelle à la prière.",
+  "texte": "Troisième partie : les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muezzin.",
   "silence": 0.6,
   "mots": [
    {
     "mot": "Troisième",
-    "t": 0.047,
+    "t": 0.0,
     "d": 0.2
    },
    {
@@ -1444,137 +1444,112 @@
    },
    {
     "mot": "les",
-    "t": 1.247,
+    "t": 1.267,
     "d": 0.2
    },
    {
     "mot": "phrases,",
-    "t": 1.327,
+    "t": 1.367,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 2.047,
+    "t": 2.267,
     "d": 0.2
    },
    {
     "mot": "par",
-    "t": 2.187,
+    "t": 2.407,
     "d": 0.2
    },
    {
     "mot": "une.",
-    "t": 2.387,
+    "t": 2.607,
     "d": 0.2
    },
    {
-    "mot": "La",
-    "t": 3.347,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 3.427,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 3.667,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.867,
+    "mot": "Tu",
+    "t": 3.227,
     "d": 0.2
    },
    {
     "mot": "vas",
-    "t": 3.987,
+    "t": 3.327,
     "d": 0.2
    },
    {
     "mot": "entendre",
-    "t": 4.147,
+    "t": 3.467,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 4.687,
+    "mot": "une",
+    "t": 4.007,
     "d": 0.2
    },
    {
-    "mot": "celle",
-    "t": 4.847,
+    "mot": "vraie",
+    "t": 4.167,
     "d": 0.2
    },
    {
-    "mot": "d'",
-    "t": 5.067,
+    "mot": "voix",
+    "t": 4.467,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 5.207,
+    "mot": "humaine.",
+    "t": 4.627,
     "d": 0.2
    },
    {
-    "mot": "vrai",
-    "t": 5.287,
-    "d": 0.2
-   },
-   {
-    "mot": "muezzin.",
-    "t": 5.537,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 6.547,
-    "d": 0.2
-   },
-   {
-    "mot": "muezzin,",
-    "t": 6.797,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 7.487,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 7.627,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 7.687,
+    "mot": "Celui",
+    "t": 5.547,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 7.887,
+    "t": 5.867,
     "d": 0.2
    },
    {
     "mot": "appelle",
-    "t": 8.087,
+    "t": 5.987,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 8.287,
+    "t": 6.247,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 8.427,
+    "t": 6.347,
     "d": 0.2
    },
    {
-    "mot": "prière.",
-    "t": 8.527,
+    "mot": "prière",
+    "t": 6.447,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 6.927,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 7.087,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.267,
+    "d": 0.2
+   },
+   {
+    "mot": "muezzin.",
+    "t": 7.517,
     "d": 0.2
    }
   ],
@@ -1582,12 +1557,12 @@
    [
     false,
     0,
-    219693
+    195045
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 9.154,
-  "entendu": "Troisième partie, les phrases, une par une. La voix que tu vas entendre est celle d'un vrai muézzine. Le muézzine, c'est celui qui appelle à la prière."
+  "duree": 8.127,
+  "entendu": "Troisième partie, les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muetsine."
  },
  {
   "id": "t06p1",
