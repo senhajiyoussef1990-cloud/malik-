@@ -1,0 +1,4077 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    66915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.788,
+  "entendu": "السلام عليكم ورحمة الله وبركاته"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette vingt-quatrième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.624,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.874,
+    "d": 0.2
+   },
+   {
+    "mot": "quatrième",
+    "t": 1.124,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.684,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51447
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.144,
+  "entendu": "Bienvenue dans cette 24e leçon."
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Pendant un mois, des millions de personnes ne mangent pas et ne boivent pas, du matin au soir. Elles le font pour اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pendant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.365,
+    "d": 0.2
+   },
+   {
+    "mot": "mois,",
+    "t": 0.545,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.385,
+    "d": 0.2
+   },
+   {
+    "mot": "millions",
+    "t": 1.465,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.825,
+    "d": 0.2
+   },
+   {
+    "mot": "personnes",
+    "t": 2.005,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.325,
+    "d": 0.2
+   },
+   {
+    "mot": "mangent",
+    "t": 2.585,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.845,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.125,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.345,
+    "d": 0.2
+   },
+   {
+    "mot": "boivent",
+    "t": 3.485,
+    "d": 0.2
+   },
+   {
+    "mot": "pas,",
+    "t": 3.765,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.005,
+    "d": 0.2
+   },
+   {
+    "mot": "matin",
+    "t": 4.385,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 4.645,
+    "d": 0.2
+   },
+   {
+    "mot": "soir.",
+    "t": 4.845,
+    "d": 0.2
+   },
+   {
+    "mot": "Elles",
+    "t": 5.665,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.865,
+    "d": 0.2
+   },
+   {
+    "mot": "font",
+    "t": 5.965,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 6.225,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 6.761,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 7.313,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 8.127,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    161058
+   ],
+   [
+    true,
+    162258,
+    174316
+   ],
+   [
+    true,
+    175516,
+    214561
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.94,
+  "entendu": "Pendant un mois, des millions de personnes ne mangent pas et ne boivent pas du matin au soir, elles le font pour.."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Comment se passe une journée ? Que peut-on faire, et que faut-il éviter ? C'est la leçon d'aujourd'hui.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Comment",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.203,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 0.403,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.583,
+    "d": 0.2
+   },
+   {
+    "mot": "journée",
+    "t": 0.763,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.743,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.803,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.963,
+    "d": 0.2
+   },
+   {
+    "mot": "faire,",
+    "t": 2.083,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.363,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.883,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 3.023,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.203,
+    "d": 0.2
+   },
+   {
+    "mot": "éviter",
+    "t": 3.363,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 4.263,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.403,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.503,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 4.603,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.943,
+    "d": 0.2
+   },
+   {
+    "mot": "aujourd'",
+    "t": 5.043,
+    "d": 0.2
+   },
+   {
+    "mot": "hui.",
+    "t": 5.243,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    134465
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.603,
+  "entendu": "Comment se passe une journée ? Que peut-on faire et que faut-il éviter ? C'est la leçon d'aujourd'hui."
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.763,
+    "d": 0.2
+   },
+   {
+    "mot": "questions",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.603,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "précédente.",
+    "t": 1.983,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65681
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.737,
+  "entendu": "D'abord, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Dans la prière pour le défunt, combien de fois dit-on اللَّهُ أَكْبَرُ ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.196,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 0.336,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.836,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.036,
+    "d": 0.2
+   },
+   {
+    "mot": "défunt,",
+    "t": 1.156,
+    "d": 0.2
+   },
+   {
+    "mot": "combien",
+    "t": 1.936,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.136,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 2.396,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 2.616,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.816,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 3.278,
+    "d": 0.2
+   },
+   {
+    "mot": "أَكْبَرُ",
+    "t": 3.722,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77461
+   ],
+   [
+    true,
+    78661,
+    99977
+   ]
+  ],
+  "liaisons_absentes": [
+   "dit‿on"
+  ],
+  "duree": 4.166,
+  "entendu": "Dans la prière pour le défunt, combien de fois dit-on ? Allahu akbar"
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Quatre fois.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Quatre",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 0.224,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    14972
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.624,
+  "entendu": "Quatre fois."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Y a-t-il une prosternation dans cette prière ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Y",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.126,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 0.186,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.246,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "prosternation",
+    "t": 0.466,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.146,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.346,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.526,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52622
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.193,
+  "entendu": "Y a-t-il une prosternation dans cette prière ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Non, on reste debout.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Non,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.837,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.937,
+    "d": 0.2
+   },
+   {
+    "mot": "debout.",
+    "t": 1.217,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    43121
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.797,
+  "entendu": "Non, on reste debout."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Jeûner, c'est s'arrêter de manger et de boire, de l'aube jusqu'au coucher du soleil.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "Jeûner,",
+    "t": 1.487,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.227,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.267,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.347,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêter",
+    "t": 2.487,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.747,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 2.887,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.147,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.327,
+    "d": 0.2
+   },
+   {
+    "mot": "boire,",
+    "t": 3.487,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.187,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.347,
+    "d": 0.2
+   },
+   {
+    "mot": "aube",
+    "t": 4.507,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 4.667,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 4.827,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 5.007,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.307,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil.",
+    "t": 5.447,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    142252
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.927,
+  "entendu": "Deuxième partie, jeuner, c'est s'arrêter de manger et de boire, de l'aube jusqu'au coucher du soleil."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "En arabe, on dit الصِّيَام.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe,",
+    "t": 0.165,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.825,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.925,
+    "d": 0.2
+   },
+   {
+    "mot": "الصِّيَام",
+    "t": 1.406,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    32555
+   ],
+   [
+    true,
+    33755,
+    54145
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.256,
+  "entendu": "En arabe, on dit, passe-y-em."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Le mois du jeûne s'appelle رَمَضَان.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.35,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 0.53,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.87,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 1.03,
+    "d": 0.2
+   },
+   {
+    "mot": "رَمَضَان",
+    "t": 1.607,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37371
+   ],
+   [
+    true,
+    38571,
+    59058
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.461,
+  "entendu": "Le mois du jeûne s'appelle Ramadhan."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : الصِّيَام.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الصِّيَام",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    42763
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.782,
+  "entendu": "Répète. Passez-y, M."
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "رَمَضَان.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "رَمَضَان",
+    "t": 0.0,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    20487
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.854,
+  "entendu": "رمضان"
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Le jeûne de ce mois est obligatoire pour l'adulte qui en a la santé.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 0.71,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.97,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire",
+    "t": 1.15,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.79,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.01,
+    "d": 0.2
+   },
+   {
+    "mot": "adulte",
+    "t": 2.13,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.59,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.69,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.85,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.97,
+    "d": 0.2
+   },
+   {
+    "mot": "santé.",
+    "t": 3.03,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86163
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.59,
+  "entendu": "Le jeûne de ce mois est obligatoire pour l'adulte qui en a la santé."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Les enfants ne sont pas obligés. L'obligation commence quand ils deviennent grands, à la puberté.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "enfants",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.618,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.758,
+    "d": 0.2
+   },
+   {
+    "mot": "obligés.",
+    "t": 0.998,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 2.118,
+    "d": 0.2
+   },
+   {
+    "mot": "obligation",
+    "t": 2.258,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 2.838,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 3.258,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 3.458,
+    "d": 0.2
+   },
+   {
+    "mot": "deviennent",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "grands,",
+    "t": 3.978,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.318,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.818,
+    "d": 0.2
+   },
+   {
+    "mot": "puberté.",
+    "t": 4.898,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131482
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.478,
+  "entendu": "Les enfants ne sont pas obligés. L'obligation commence quand ils deviennent grands à la puberté."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Quel jour commence le Ramadan ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Quel",
+    "t": 1.481,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 1.581,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 1.821,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.181,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan",
+    "t": 2.361,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71256
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.969,
+  "entendu": "Troisième partie. Quel jour commence le ramadan ?"
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "On regarde le ciel. Quand on voit le fin croissant de la nouvelle lune, le jeûne commence. Et il finit de la même façon.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "regarde",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "ciel.",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.842,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.922,
+    "d": 0.2
+   },
+   {
+    "mot": "voit",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.222,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "croissant",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "nouvelle",
+    "t": 3.182,
+    "d": 0.2
+   },
+   {
+    "mot": "lune,",
+    "t": 3.382,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.182,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 4.432,
+    "d": 0.2
+   },
+   {
+    "mot": "commence.",
+    "t": 4.542,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 5.022,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 6.022,
+    "d": 0.2
+   },
+   {
+    "mot": "finit",
+    "t": 6.142,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.462,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.542,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 6.642,
+    "d": 0.2
+   },
+   {
+    "mot": "façon.",
+    "t": 6.802,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    176197
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.342,
+  "entendu": "On regarde le ciel. Quand on voit le fin croissant de la nouvelle lune, le jeu ne commence. Et il finit de la même façon."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Le mois a donc vingt-neuf jours, ou trente.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.452,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 0.632,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.882,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf",
+    "t": 1.132,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 1.152,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.592,
+    "d": 0.2
+   },
+   {
+    "mot": "trente.",
+    "t": 1.842,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    59327
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.472,
+  "entendu": "Le mois a donc 29 jours ou 30."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "S'il y a des nuages, on compte trente jours pour le mois d'avant.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.246,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "nuages,",
+    "t": 0.486,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.966,
+    "d": 0.2
+   },
+   {
+    "mot": "compte",
+    "t": 1.046,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 1.296,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 1.646,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.926,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.166,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 2.266,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.406,
+    "d": 0.2
+   },
+   {
+    "mot": "avant.",
+    "t": 2.526,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66857
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.786,
+  "entendu": "S'il y a des nuages, on compte 30 jours pour le mois d'avant."
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Aujourd'hui, les mosquées de ton pays annoncent la date. Suis-les.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.189,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.049,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquées",
+    "t": 1.229,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.669,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.769,
+    "d": 0.2
+   },
+   {
+    "mot": "pays",
+    "t": 1.909,
+    "d": 0.2
+   },
+   {
+    "mot": "annoncent",
+    "t": 2.229,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.729,
+    "d": 0.2
+   },
+   {
+    "mot": "date.",
+    "t": 2.869,
+    "d": 0.2
+   },
+   {
+    "mot": "Suis",
+    "t": 3.119,
+    "d": 0.2
+   },
+   {
+    "mot": "les.",
+    "t": 3.369,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    97978
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.082,
+  "entendu": "Aujourd'hui, les mosquées de ton pays annoncent la date. Suilez."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Avant de commencer, il faut l'intention. Tu te rappelles ? L'intention est dans le cœur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "commencer,",
+    "t": 0.393,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.213,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 1.233,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.453,
+    "d": 0.2
+   },
+   {
+    "mot": "intention.",
+    "t": 1.573,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.493,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.653,
+    "d": 0.2
+   },
+   {
+    "mot": "rappelles",
+    "t": 2.773,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 3.553,
+    "d": 0.2
+   },
+   {
+    "mot": "intention",
+    "t": 3.753,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.233,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 4.453,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.573,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur.",
+    "t": 4.693,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124639
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.193,
+  "entendu": "Avant de commencer, il faut l'intention. Tu te rappelles, l'intention est dans le cœur."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "La première nuit, tu décides de jeûner tout le mois, pour Dieu. Une seule fois suffit pour le mois entier.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 0.497,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.037,
+    "d": 0.2
+   },
+   {
+    "mot": "décides",
+    "t": 1.037,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.457,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner",
+    "t": 1.597,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 1.937,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.137,
+    "d": 0.2
+   },
+   {
+    "mot": "mois,",
+    "t": 2.297,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.537,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 2.997,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 3.977,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 4.197,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 4.477,
+    "d": 0.2
+   },
+   {
+    "mot": "suffit",
+    "t": 4.757,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.237,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.417,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 5.537,
+    "d": 0.2
+   },
+   {
+    "mot": "entier.",
+    "t": 5.717,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    150638
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.277,
+  "entendu": "La première nuit, tu décides de jeûner tout le mois pour Dieu. Une seule fois suffit pour le mois entier."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Il existe un autre avis : d'autres écoles demandent une intention chaque nuit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.14,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.58,
+    "d": 0.2
+   },
+   {
+    "mot": "avis",
+    "t": 0.78,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.3,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 1.32,
+    "d": 0.2
+   },
+   {
+    "mot": "écoles",
+    "t": 1.5,
+    "d": 0.2
+   },
+   {
+    "mot": "demandent",
+    "t": 1.96,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.42,
+    "d": 0.2
+   },
+   {
+    "mot": "intention",
+    "t": 2.54,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 2.86,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 3.14,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    85432
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.56,
+  "entendu": "Il existe un autre avis, d'autres écoles demandent une intention chaque nuit."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Quatrième partie. Voici une journée de jeûne.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.508,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 1.268,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.548,
+    "d": 0.2
+   },
+   {
+    "mot": "journée",
+    "t": 1.728,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.008,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne.",
+    "t": 2.228,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66442
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.768,
+  "entendu": "Quatrième partie. Voici une journée de jeûne."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "À la fin de la nuit, on prend un repas. La sunna est de le prendre le plus tard possible, juste avant l'aube.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.133,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 0.233,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.433,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.573,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 0.673,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.093,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 1.153,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.353,
+    "d": 0.2
+   },
+   {
+    "mot": "repas.",
+    "t": 1.553,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 2.493,
+    "d": 0.2
+   },
+   {
+    "mot": "sunna",
+    "t": 2.743,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.893,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.133,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.233,
+    "d": 0.2
+   },
+   {
+    "mot": "prendre",
+    "t": 3.333,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.593,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 3.813,
+    "d": 0.2
+   },
+   {
+    "mot": "tard",
+    "t": 3.993,
+    "d": 0.2
+   },
+   {
+    "mot": "possible,",
+    "t": 4.193,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 5.093,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 5.273,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.513,
+    "d": 0.2
+   },
+   {
+    "mot": "aube.",
+    "t": 5.693,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143826
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.993,
+  "entendu": "A la fin de la nuit, on prend un repas. La sauna est de le prendre le plus tard possible, juste avant l'aube."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Quand l'aube arrive, on s'arrête. Et si tu n'es pas sûr que l'aube soit là, ne mange plus.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "aube",
+    "t": 0.358,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive,",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.358,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.438,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête.",
+    "t": 1.578,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.578,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.718,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.838,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 2.938,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.978,
+    "d": 0.2
+   },
+   {
+    "mot": "sûr",
+    "t": 3.138,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.418,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.638,
+    "d": 0.2
+   },
+   {
+    "mot": "aube",
+    "t": 3.798,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 3.978,
+    "d": 0.2
+   },
+   {
+    "mot": "là,",
+    "t": 4.198,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.958,
+    "d": 0.2
+   },
+   {
+    "mot": "mange",
+    "t": 5.018,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 5.218,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    134341
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.598,
+  "entendu": "Quand l'aube arrive, on s'arrête et si tu n'es pas sûr que l'aube soit là, ne mange plus."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Le soir, dès que le soleil est couché, on mange sans attendre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "soir,",
+    "t": 0.155,
+    "d": 0.2
+   },
+   {
+    "mot": "dès",
+    "t": 0.895,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.055,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.195,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 1.315,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.635,
+    "d": 0.2
+   },
+   {
+    "mot": "couché,",
+    "t": 1.715,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.315,
+    "d": 0.2
+   },
+   {
+    "mot": "mange",
+    "t": 2.375,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.695,
+    "d": 0.2
+   },
+   {
+    "mot": "attendre.",
+    "t": 2.875,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84031
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.501,
+  "entendu": "Le soir, dès que le soleil est couché, on mange sans attendre."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Le jeûne, ce n'est pas seulement le ventre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne,",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.11,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.17,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.25,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.65,
+    "d": 0.2
+   },
+   {
+    "mot": "ventre.",
+    "t": 1.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57365
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.39,
+  "entendu": "Le jeûne, ce n'est pas seulement le ventre."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Celui qui jeûne fait attention à sa langue : pas de mensonge, pas d'insulte, pas de moquerie.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.4,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 0.54,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.0,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 1.2,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.64,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.86,
+    "d": 0.2
+   },
+   {
+    "mot": "langue",
+    "t": 1.98,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.88,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.06,
+    "d": 0.2
+   },
+   {
+    "mot": "mensonge,",
+    "t": 3.31,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.26,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.42,
+    "d": 0.2
+   },
+   {
+    "mot": "insulte,",
+    "t": 4.67,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.54,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.66,
+    "d": 0.2
+   },
+   {
+    "mot": "moquerie.",
+    "t": 5.91,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    167039
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.96,
+  "entendu": "Celui qui jeûne fait attention à sa langue, pas de mensonges, pas d'insultes, pas de moqueries."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Il fait aussi attention à ses gestes, et il respecte ce mois.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 0.498,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes,",
+    "t": 1.158,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.058,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.198,
+    "d": 0.2
+   },
+   {
+    "mot": "respecte",
+    "t": 2.318,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.958,
+    "d": 0.2
+   },
+   {
+    "mot": "mois.",
+    "t": 3.078,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83480
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.478,
+  "entendu": "Il fait aussi attention à ses gestes et il respecte ce mois."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Pendant la journée, les époux s'abstiennent aussi des rapports, et de ce qui y mène.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pendant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.304,
+    "d": 0.2
+   },
+   {
+    "mot": "journée,",
+    "t": 0.404,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.224,
+    "d": 0.2
+   },
+   {
+    "mot": "époux",
+    "t": 1.474,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "abstiennent",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.204,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.444,
+    "d": 0.2
+   },
+   {
+    "mot": "rapports,",
+    "t": 2.624,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.224,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.584,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.834,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.864,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 4.024,
+    "d": 0.2
+   },
+   {
+    "mot": "mène.",
+    "t": 4.274,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111456
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.644,
+  "entendu": "Pendant la journée, les épouses abstiennent aussi des rapports et de ce qui y mène."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "La nuit, tout cela est permis.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 0.156,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.836,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 0.996,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.296,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 1.496,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    46950
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.956,
+  "entendu": "La nuit, tout cela est permis."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Qu'est-ce qui casse le jeûne, et qu'est-ce qui ne le casse pas ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.198,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "Qu'",
+    "t": 1.498,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.598,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.758,
+    "d": 0.2
+   },
+   {
+    "mot": "casse",
+    "t": 1.858,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.258,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne,",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.198,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 3.358,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.598,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.658,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.798,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.998,
+    "d": 0.2
+   },
+   {
+    "mot": "casse",
+    "t": 4.118,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.378,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    113401
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.725,
+  "entendu": "cinquième partie. Qu'est-ce qui casse le jeûne et qu'est-ce qui ne le casse pas ?"
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Se frotter les dents avec le bâton que l'on appelle siwak est permis toute la journée.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Se",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "frotter",
+    "t": 0.173,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.633,
+    "d": 0.2
+   },
+   {
+    "mot": "dents",
+    "t": 0.753,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.973,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.173,
+    "d": 0.2
+   },
+   {
+    "mot": "bâton",
+    "t": 1.353,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.873,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.973,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 2.013,
+    "d": 0.2
+   },
+   {
+    "mot": "siwak",
+    "t": 2.253,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.873,
+    "d": 0.2
+   },
+   {
+    "mot": "permis",
+    "t": 3.253,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 3.553,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.773,
+    "d": 0.2
+   },
+   {
+    "mot": "journée.",
+    "t": 3.973,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    105423
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.393,
+  "entendu": "se frotter les dents avec le bâton que l'on appelle Siwak et permis toute la journée."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Si tu vomis sans le vouloir, ton jeûne reste bon. Mais si tu te fais vomir exprès, tu devras refaire ce jour.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.192,
+    "d": 0.2
+   },
+   {
+    "mot": "vomis",
+    "t": 0.312,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 0.652,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "vouloir,",
+    "t": 0.852,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.612,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 2.012,
+    "d": 0.2
+   },
+   {
+    "mot": "bon.",
+    "t": 2.172,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 3.112,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.312,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.472,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 3.592,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 3.712,
+    "d": 0.2
+   },
+   {
+    "mot": "vomir",
+    "t": 3.872,
+    "d": 0.2
+   },
+   {
+    "mot": "exprès,",
+    "t": 4.212,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.092,
+    "d": 0.2
+   },
+   {
+    "mot": "devras",
+    "t": 5.172,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire",
+    "t": 5.472,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 5.812,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 5.972,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    155072
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.461,
+  "entendu": "Si tu vomis sans le vouloir, ton jeu ne reste bon. Mais si tu te fais vomir exprès, tu devras refaire ce jour."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Tu as oublié que tu jeûnais, et tu as bu un verre d'eau. Ce n'est pas un péché.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.133,
+    "d": 0.2
+   },
+   {
+    "mot": "oublié",
+    "t": 0.233,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.653,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.753,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûnais,",
+    "t": 0.913,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.813,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.993,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 2.173,
+    "d": 0.2
+   },
+   {
+    "mot": "bu",
+    "t": 2.293,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.453,
+    "d": 0.2
+   },
+   {
+    "mot": "verre",
+    "t": 2.633,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.933,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 2.973,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.913,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.013,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.073,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.153,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.293,
+    "d": 0.2
+   },
+   {
+    "mot": "péché.",
+    "t": 4.513,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    117431
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.893,
+  "entendu": "Tu as oublié que tu jeûnais et tu as bu un verre d'eau. Ce n'est pas un péché."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Tu t'arrêtes tout de suite, et tu continues ta journée sans manger. Après le Ramadan, tu refais ce jour.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêtes",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.702,
+    "d": 0.2
+   },
+   {
+    "mot": "suite,",
+    "t": 0.822,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.642,
+    "d": 0.2
+   },
+   {
+    "mot": "continues",
+    "t": 1.762,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 2.142,
+    "d": 0.2
+   },
+   {
+    "mot": "journée",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.602,
+    "d": 0.2
+   },
+   {
+    "mot": "manger.",
+    "t": 2.902,
+    "d": 0.2
+   },
+   {
+    "mot": "Après",
+    "t": 4.002,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.282,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan,",
+    "t": 4.442,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.342,
+    "d": 0.2
+   },
+   {
+    "mot": "refais",
+    "t": 5.562,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 5.882,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 6.002,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    155929
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.497,
+  "entendu": "Tu t'arrêtes tout de suite et tu continues ta journée sans manger. Après le Ramadan, tu refais ce jour."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Il existe un autre avis : pour d'autres écoles, ce jour reste bon, et on ne le refait pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "avis",
+    "t": 0.807,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.087,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.447,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 1.587,
+    "d": 0.2
+   },
+   {
+    "mot": "écoles,",
+    "t": 1.727,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.547,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 2.627,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 2.787,
+    "d": 0.2
+   },
+   {
+    "mot": "bon,",
+    "t": 3.007,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.347,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.847,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.967,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.087,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 4.167,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 4.447,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114414
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.767,
+  "entendu": "Il existe un autre avis, pour d'autres écoles, ce jour reste bon et on ne le refait pas."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Terminons",
+    "t": 0.05,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.49,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "questions.",
+    "t": 0.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.41,
+  "entendu": "Terminons par trois questions."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Première question. Chaque jour, à quel moment commence le jeûne ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "Chaque",
+    "t": 1.231,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 1.471,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.011,
+    "d": 0.2
+   },
+   {
+    "mot": "quel",
+    "t": 2.071,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 2.211,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 2.471,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.831,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 3.051,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82825
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.451,
+  "entendu": "Première question, chaque jour à quel moment commence le jeune ?"
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "À l'aube.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.193,
+    "d": 0.2
+   },
+   {
+    "mot": "aube.",
+    "t": 0.273,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15023
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.626,
+  "entendu": "A l'aube !"
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Deuxième question. Et à quel moment finit-il ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.324,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.384,
+    "d": 0.2
+   },
+   {
+    "mot": "quel",
+    "t": 1.484,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "finit",
+    "t": 2.064,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.504,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68727
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.864,
+  "entendu": "Deuxième question, et à quel moment finit-il ?"
+ },
+ {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Au coucher du soleil.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.445,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil.",
+    "t": 0.585,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    25566
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.065,
+  "entendu": "au coucher du soleil."
+ },
+ {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. Quand on jeûne, peut-on se frotter les dents avec le siwak ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.022,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.582,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne,",
+    "t": 1.942,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.722,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.902,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "frotter",
+    "t": 3.242,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.622,
+    "d": 0.2
+   },
+   {
+    "mot": "dents",
+    "t": 3.742,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.982,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.162,
+    "d": 0.2
+   },
+   {
+    "mot": "siwak",
+    "t": 4.362,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    119501
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.979,
+  "entendu": "Troisième question, quand on jeûne, peut-on se frotter les dents avec le Siwak ?"
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "Oui, toute la journée.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Oui,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 0.485,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.565,
+    "d": 0.2
+   },
+   {
+    "mot": "journée.",
+    "t": 0.765,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    28432
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.185,
+  "entendu": "Oui, toute la journée."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "prochaine",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 0.521,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "travail.",
+    "t": 1.961,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65488
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.729,
+  "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Si ta santé le permet, essaie de jeûner un jour.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 0.194,
+    "d": 0.2
+   },
+   {
+    "mot": "santé",
+    "t": 0.314,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.594,
+    "d": 0.2
+   },
+   {
+    "mot": "permet,",
+    "t": 0.794,
+    "d": 0.2
+   },
+   {
+    "mot": "essaie",
+    "t": 1.695,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.214,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner",
+    "t": 2.314,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.654,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 2.794,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76668
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.195,
+  "entendu": "Si ta santé le permet, essaie de jeûner un jour."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et ce jour-là, fais aussi attention à tes paroles.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.117,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.257,
+    "d": 0.2
+   },
+   {
+    "mot": "là,",
+    "t": 0.437,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.057,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 1.177,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 1.397,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.817,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 2.097,
+    "d": 0.2
+   },
+   {
+    "mot": "paroles.",
+    "t": 2.157,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66385
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.766,
+  "entendu": "Et ce jour-là, fais aussi attention à tes paroles."
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Dans la leçon vingt-cinq, nous verrons qui a le droit de ne pas jeûner, et comment rattraper un jour.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.395,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.895,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.815,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 1.835,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.175,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.375,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.495,
+    "d": 0.2
+   },
+   {
+    "mot": "droit",
+    "t": 2.615,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.895,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.095,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.175,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner,",
+    "t": 3.415,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.875,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 4.295,
+    "d": 0.2
+   },
+   {
+    "mot": "rattraper",
+    "t": 4.575,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.115,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 5.275,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137160
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.715,
+  "entendu": "Dans la leçon 25, nous verrons qui a le droit de ne pas jeûner et comment rattraper un jour."
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
+  "mots": [
+   {
+    "mot": "Merci",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "attention,",
+    "t": 0.672,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.092,
+    "d": 0.2
+   },
+   {
+    "mot": "prends",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "soin",
+    "t": 1.891,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.212,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 3.025,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65398
+   ],
+   [
+    true,
+    72598,
+    139513
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
+ }
+]

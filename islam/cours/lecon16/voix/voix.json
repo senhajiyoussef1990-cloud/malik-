@@ -4021,7 +4021,7 @@
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Tu fais ce tour avec lui. Il salue. Alors tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.",
+  "texte": "Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.",
   "silence": 0.7,
   "mots": [
    {
@@ -4031,7 +4031,7 @@
    },
    {
     "mot": "fais",
-    "t": 0.123,
+    "t": 0.143,
     "d": 0.2
    },
    {
@@ -4056,107 +4056,107 @@
    },
    {
     "mot": "Il",
-    "t": 2.123,
+    "t": 2.143,
     "d": 0.2
    },
    {
     "mot": "salue.",
-    "t": 2.263,
+    "t": 2.283,
     "d": 0.2
    },
    {
-    "mot": "Alors",
-    "t": 3.363,
+    "mot": "Toi,",
+    "t": 3.483,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 3.583,
+    "t": 3.783,
     "d": 0.2
    },
    {
     "mot": "te",
-    "t": 4.183,
+    "t": 4.063,
     "d": 0.2
    },
    {
     "mot": "lèves,",
-    "t": 4.383,
+    "t": 4.243,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 5.143,
+    "t": 4.983,
     "d": 0.2
    },
    {
     "mot": "fais",
-    "t": 5.363,
+    "t": 5.103,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 5.543,
+    "t": 5.263,
     "d": 0.2
    },
    {
     "mot": "tour",
-    "t": 5.643,
+    "t": 5.383,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 5.923,
+    "t": 5.643,
     "d": 0.2
    },
    {
     "mot": "manque,",
-    "t": 6.103,
+    "t": 5.823,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 6.803,
+    "t": 6.563,
     "d": 0.2
    },
    {
     "mot": "t'",
-    "t": 6.863,
+    "t": 6.643,
     "d": 0.2
    },
    {
     "mot": "assois,",
-    "t": 7.023,
+    "t": 6.783,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 7.443,
+    "t": 7.523,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 7.803,
+    "t": 7.703,
     "d": 0.2
    },
    {
     "mot": "salues",
-    "t": 7.923,
+    "t": 7.823,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 8.263,
+    "t": 8.203,
     "d": 0.2
    },
    {
     "mot": "ton",
-    "t": 8.343,
+    "t": 8.303,
     "d": 0.2
    },
    {
     "mot": "tour.",
-    "t": 8.483,
+    "t": 8.443,
     "d": 0.2
    }
   ],
@@ -4164,12 +4164,12 @@
    [
     false,
     0,
-    214625
+    216545
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.943,
-  "entendu": "tu fais ce tour avec lui. Il salue. Alors tu te lèves, tu fais le tour qui manque, tu t'assois et tu salues à ton tour."
+  "duree": 9.023,
+  "entendu": "Tu fais ce tour avec lui, il salue, toi tu te lèves, tu fais le tour qui manque, tu t'assois et tu salues à ton tour."
  },
  {
   "id": "t14p3",

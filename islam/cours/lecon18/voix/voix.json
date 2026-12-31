@@ -1,0 +1,4282 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    66915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.788,
+  "entendu": "السلام عليكم ورحمة الله وبركاته"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette dix-huitième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.572,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.732,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 0.982,
+    "d": 0.2
+   },
+   {
+    "mot": "huitième",
+    "t": 1.232,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.532,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    46855
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.952,
+  "entendu": "Bienvenue dans cette 18ème leçon."
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "La vie n'est pas toujours simple. On oublie, on voyage, on tombe malade. Mais on garde toujours son lien avec اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 0.156,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.336,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.436,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.496,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours",
+    "t": 0.596,
+    "d": 0.2
+   },
+   {
+    "mot": "simple.",
+    "t": 0.816,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.016,
+    "d": 0.2
+   },
+   {
+    "mot": "oublie,",
+    "t": 2.116,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.996,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage,",
+    "t": 3.076,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.036,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe",
+    "t": 4.076,
+    "d": 0.2
+   },
+   {
+    "mot": "malade.",
+    "t": 4.316,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 5.236,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 5.376,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 5.496,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours",
+    "t": 5.716,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.036,
+    "d": 0.2
+   },
+   {
+    "mot": "lien",
+    "t": 6.316,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 6.556,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 7.108,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 7.661,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 8.474,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    169398
+   ],
+   [
+    true,
+    170598,
+    182656
+   ],
+   [
+    true,
+    183856,
+    222901
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.288,
+  "entendu": "La vie n'est pas toujours simple. On oublie, on voyage, on tombe malade, mais on garde toujours son lien avec… Allah subhanahu wa ta'al."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Aujourd'hui, tu vas voir que la prière s'adapte à toi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.189,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.709,
+    "d": 0.2
+   },
+   {
+    "mot": "vas",
+    "t": 0.769,
+    "d": 0.2
+   },
+   {
+    "mot": "voir",
+    "t": 0.929,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.149,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.309,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.449,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.849,
+    "d": 0.2
+   },
+   {
+    "mot": "adapte",
+    "t": 1.989,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.389,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.509,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68867
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.869,
+  "entendu": "Aujourd'hui, tu vas voir que la prière s'adapte à toi."
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.743,
+    "d": 0.2
+   },
+   {
+    "mot": "questions",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.603,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "précédente.",
+    "t": 1.983,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65681
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.737,
+  "entendu": "D'abord, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Il manque une chose dans ta prière. Tu te prosternes avant le salut, ou après ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "manque",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.367,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.567,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.867,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 1.047,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 1.187,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.167,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.187,
+    "d": 0.2
+   },
+   {
+    "mot": "prosternes",
+    "t": 2.347,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.947,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.107,
+    "d": 0.2
+   },
+   {
+    "mot": "salut,",
+    "t": 3.287,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.587,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.087,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108640
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.527,
+  "entendu": "Il manque une chose dans ta prière, tu te prosternes avant le salut ou après ?"
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Avant le salut.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.312,
+    "d": 0.2
+   },
+   {
+    "mot": "salut.",
+    "t": 0.532,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    28285
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.179,
+  "entendu": "avant le salut."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Tu as ri pendant la prière. Que fais-tu ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "ri",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 2.042,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.222,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    64095
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.671,
+  "entendu": "Tu as ri pendant la prière. Que fais-tu ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Tu recommences ta prière.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "recommences",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 0.703,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 0.863,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37448
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.56,
+  "entendu": "Tu recommences ta prière."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. L'heure est passée, et tu n'as pas prié.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 1.603,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.863,
+    "d": 0.2
+   },
+   {
+    "mot": "passée,",
+    "t": 1.963,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.523,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.963,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.083,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.163,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.223,
+    "d": 0.2
+   },
+   {
+    "mot": "prié.",
+    "t": 3.363,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94488
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.937,
+  "entendu": "Deuxième partie, l'heure est passée et tu n'as pas prié."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Dès que tu t'en souviens, tu pries.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dès",
+    "t": 0.037,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.297,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.437,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 0.557,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.617,
+    "d": 0.2
+   },
+   {
+    "mot": "souviens,",
+    "t": 0.697,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.457,
+    "d": 0.2
+   },
+   {
+    "mot": "pries.",
+    "t": 1.517,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48403
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.017,
+  "entendu": "dès que tu t'en souviens, tu pries."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Tu la fais comme elle était : le même nombre de tours, et la même voix, haute ou basse.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.563,
+    "d": 0.2
+   },
+   {
+    "mot": "était",
+    "t": 0.703,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.243,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.363,
+    "d": 0.2
+   },
+   {
+    "mot": "nombre",
+    "t": 1.543,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.843,
+    "d": 0.2
+   },
+   {
+    "mot": "tours,",
+    "t": 2.003,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.343,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.643,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.763,
+    "d": 0.2
+   },
+   {
+    "mot": "voix,",
+    "t": 3.013,
+    "d": 0.2
+   },
+   {
+    "mot": "haute",
+    "t": 3.403,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.883,
+    "d": 0.2
+   },
+   {
+    "mot": "basse.",
+    "t": 4.003,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110885
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.62,
+  "entendu": "Tu la fais comme elle était, le même nombre de tours et la même voie, haute ou basse."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Tu as beaucoup de prières en retard ? Rattrape-les peu à peu, comme c'est le plus facile pour toi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup",
+    "t": 0.263,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.563,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 0.783,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.143,
+    "d": 0.2
+   },
+   {
+    "mot": "retard",
+    "t": 1.263,
+    "d": 0.2
+   },
+   {
+    "mot": "Rattrape",
+    "t": 2.663,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.103,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 3.223,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.443,
+    "d": 0.2
+   },
+   {
+    "mot": "peu,",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 4.263,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.463,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.623,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.663,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 4.743,
+    "d": 0.2
+   },
+   {
+    "mot": "facile",
+    "t": 4.943,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.243,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 5.503,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141852
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.91,
+  "entendu": "Tu as beaucoup de prières en retard, rattrape les peu à peu, comme c'est le plus facile pour toi."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Le jour ou la nuit, à n'importe quelle heure.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.173,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.433,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.613,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 0.753,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.213,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.293,
+    "d": 0.2
+   },
+   {
+    "mot": "importe",
+    "t": 1.373,
+    "d": 0.2
+   },
+   {
+    "mot": "quelle",
+    "t": 1.613,
+    "d": 0.2
+   },
+   {
+    "mot": "heure.",
+    "t": 1.933,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57658
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.402,
+  "entendu": "Le jour ou la nuit, à n'importe quelle heure."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "S'il y en a moins de cinq, commence par elles, avant la prière du moment.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.327,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.387,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.667,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.847,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 1.587,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.847,
+    "d": 0.2
+   },
+   {
+    "mot": "elles,",
+    "t": 2.097,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.387,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.907,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 3.067,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.447,
+    "d": 0.2
+   },
+   {
+    "mot": "moment.",
+    "t": 3.567,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95699
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.987,
+  "entendu": "s'il y en a moins de cinq, commence par elle avant la prière du moment."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "S'il y en a beaucoup, fais d'abord la prière du moment, pour ne pas la manquer aussi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.346,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.386,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup,",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 0.796,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.346,
+    "d": 0.2
+   },
+   {
+    "mot": "abord",
+    "t": 1.466,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.726,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.886,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.306,
+    "d": 0.2
+   },
+   {
+    "mot": "moment,",
+    "t": 2.446,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.766,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.186,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.326,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.546,
+    "d": 0.2
+   },
+   {
+    "mot": "manquer",
+    "t": 3.686,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 4.046,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109097
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.546,
+  "entendu": "s'il y en a beaucoup, fait d'abord la prière du moment pour ne pas la manquer aussi."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Parfois, on a le droit de faire deux prières l'une après l'autre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.44,
+    "d": 0.2
+   },
+   {
+    "mot": "Parfois,",
+    "t": 1.48,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.84,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.12,
+    "d": 0.2
+   },
+   {
+    "mot": "droit",
+    "t": 2.2,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.42,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 2.6,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.82,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.74,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.16,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.32,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.86,
+    "d": 0.2
+   },
+   {
+    "mot": "autre.",
+    "t": 5.08,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129611
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.4,
+  "entendu": "Troisième partie. Parfois on a le droit de faire deux prières l'une après l'autre."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Celle de midi va avec celle de l'après-midi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celle",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.272,
+    "d": 0.2
+   },
+   {
+    "mot": "midi",
+    "t": 0.392,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.912,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 1.172,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.392,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.532,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.612,
+    "d": 0.2
+   },
+   {
+    "mot": "midi.",
+    "t": 1.772,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51656
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.152,
+  "entendu": "Celle de midi va avec celle de l'après-midi."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Celle du coucher du soleil va avec celle de la nuit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celle",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.768,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 0.888,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 1.328,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.508,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 1.728,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.968,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.108,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 2.248,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    63998
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.667,
+  "entendu": "Celle du coucher du soleil va avec celle de la nuit."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "On ne regroupe jamais celle de l'aube. Et il faut une vraie raison. Voyons lesquelles.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "regroupe",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 0.541,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 0.781,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.081,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.241,
+    "d": 0.2
+   },
+   {
+    "mot": "aube.",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.521,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "vraie",
+    "t": 2.421,
+    "d": 0.2
+   },
+   {
+    "mot": "raison.",
+    "t": 2.621,
+    "d": 0.2
+   },
+   {
+    "mot": "Voyons",
+    "t": 3.141,
+    "d": 0.2
+   },
+   {
+    "mot": "lesquelles.",
+    "t": 3.741,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99393
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.141,
+  "entendu": "on ne regroupe jamais celle de l'aube et il faut une vraie raison, voyons lesquelles."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Première raison : la pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil, puis celle de la nuit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.011,
+    "d": 0.2
+   },
+   {
+    "mot": "raison",
+    "t": 0.391,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.191,
+    "d": 0.2
+   },
+   {
+    "mot": "pluie.",
+    "t": 1.391,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.351,
+    "d": 0.2
+   },
+   {
+    "mot": "soir,",
+    "t": 2.431,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.951,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.991,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée,",
+    "t": 3.071,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.911,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 4.011,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 4.171,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.351,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 4.471,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.891,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 5.031,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.371,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil,",
+    "t": 5.511,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 5.971,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 6.131,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.351,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.511,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 6.631,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    169223
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.051,
+  "entendu": "Première raison. La pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil puis celle de la nuit."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Ainsi, les gens ne ressortent pas sous la pluie, dans le noir.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ainsi,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.721,
+    "d": 0.2
+   },
+   {
+    "mot": "gens",
+    "t": 0.901,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.081,
+    "d": 0.2
+   },
+   {
+    "mot": "ressortent",
+    "t": 1.241,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.701,
+    "d": 0.2
+   },
+   {
+    "mot": "sous",
+    "t": 1.901,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.081,
+    "d": 0.2
+   },
+   {
+    "mot": "pluie,",
+    "t": 2.201,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.841,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.921,
+    "d": 0.2
+   },
+   {
+    "mot": "noir.",
+    "t": 3.041,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84032
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.501,
+  "entendu": "Ainsi, les gens ne ressortent pas sous la pluie, dans le noir."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Deuxième raison : le voyage, quand on doit avancer vite.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "raison",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.424,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage,",
+    "t": 1.524,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.264,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 2.444,
+    "d": 0.2
+   },
+   {
+    "mot": "avancer",
+    "t": 2.604,
+    "d": 0.2
+   },
+   {
+    "mot": "vite.",
+    "t": 2.964,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82166
+   ]
+  ],
+  "liaisons_absentes": [
+   "doit‿avancer"
+  ],
+  "duree": 3.424,
+  "entendu": "Deuxième raison, le voyage quand on doit avancer vite."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Troisième raison : la maladie.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "raison",
+    "t": 0.442,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.182,
+    "d": 0.2
+   },
+   {
+    "mot": "maladie.",
+    "t": 1.282,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    46109
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.921,
+  "entendu": "Troisième raison, la maladie."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Si tu crains de perdre connaissance, ou si regrouper les prières est plus facile pour toi, tu peux le faire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "crains",
+    "t": 0.314,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.534,
+    "d": 0.2
+   },
+   {
+    "mot": "perdre",
+    "t": 0.614,
+    "d": 0.2
+   },
+   {
+    "mot": "connaissance,",
+    "t": 0.874,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.735,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.274,
+    "d": 0.2
+   },
+   {
+    "mot": "regrouper",
+    "t": 2.454,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.994,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 3.094,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.514,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 3.614,
+    "d": 0.2
+   },
+   {
+    "mot": "facile",
+    "t": 3.734,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.035,
+    "d": 0.2
+   },
+   {
+    "mot": "toi,",
+    "t": 4.234,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.134,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 5.254,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.394,
+    "d": 0.2
+   },
+   {
+    "mot": "faire.",
+    "t": 5.494,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143392
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.975,
+  "entendu": "Si tu crains de perdre connaissance ou si regrouper les prières est plus facile pour toi, tu peux le faire."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Quand on est malade, on prie comme on peut.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.434,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.534,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.714,
+    "d": 0.2
+   },
+   {
+    "mot": "malade,",
+    "t": 1.834,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.634,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 2.674,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 2.974,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.154,
+    "d": 0.2
+   },
+   {
+    "mot": "peut.",
+    "t": 3.274,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94897
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.954,
+  "entendu": "Quatrième partie. Quand on est malade, on prie comme on peut."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Tu ne peux pas rester debout ? Prie assis, les jambes croisées si tu y arrives.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.223,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.323,
+    "d": 0.2
+   },
+   {
+    "mot": "rester",
+    "t": 0.463,
+    "d": 0.2
+   },
+   {
+    "mot": "debout",
+    "t": 0.663,
+    "d": 0.2
+   },
+   {
+    "mot": "Prie",
+    "t": 1.783,
+    "d": 0.2
+   },
+   {
+    "mot": "assis,",
+    "t": 2.243,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.723,
+    "d": 0.2
+   },
+   {
+    "mot": "jambes",
+    "t": 3.343,
+    "d": 0.2
+   },
+   {
+    "mot": "croisées",
+    "t": 3.683,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 4.163,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.343,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 4.483,
+    "d": 0.2
+   },
+   {
+    "mot": "arrives.",
+    "t": 4.623,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120552
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.023,
+  "entendu": "Tu ne peux pas rester debout ? Prie assis les jambes croisées si tu y arrives."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Tu ne peux pas te prosterner ? Penche-toi un peu pour l'inclinaison, et un peu plus pour la prosternation.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.243,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "prosterner",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "Penche",
+    "t": 0.832,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 2.962,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.102,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.282,
+    "d": 0.2
+   },
+   {
+    "mot": "inclinaison,",
+    "t": 3.402,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.962,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.482,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 4.642,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 4.762,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.042,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.242,
+    "d": 0.2
+   },
+   {
+    "mot": "prosternation.",
+    "t": 5.363,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    149340
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.223,
+  "entendu": "tu ne peux pas te prosterner, penche-toi un peu pour l'inclinaison et un peu plus pour la prosternation."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Tu ne peux pas t'asseoir ? Prie allongé sur le côté droit, avec des signes.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.243,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 0.503,
+    "d": 0.2
+   },
+   {
+    "mot": "asseoir",
+    "t": 0.562,
+    "d": 0.2
+   },
+   {
+    "mot": "Prie",
+    "t": 0.812,
+    "d": 0.2
+   },
+   {
+    "mot": "allongé",
+    "t": 1.642,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.162,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.323,
+    "d": 0.2
+   },
+   {
+    "mot": "côté",
+    "t": 2.442,
+    "d": 0.2
+   },
+   {
+    "mot": "droit,",
+    "t": 2.662,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.042,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "signes.",
+    "t": 3.863,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108367
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.515,
+  "entendu": "Tu ne peux pas t'asseoir, pris allongé sur le côté droit avec des signes."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Et si tu ne peux rester que sur le dos, tu fais la même chose.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.242,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "rester",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.082,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.262,
+    "d": 0.2
+   },
+   {
+    "mot": "dos,",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.962,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.262,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "chose.",
+    "t": 2.522,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    72038
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.002,
+  "entendu": "Et si tu ne peux rester que sur le dos, tu fais la même chose."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Tant que tu as toute ta raison, tu ne laisses pas la prière. Tu fais ce que tu peux, et Dieu ne te demande pas plus.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 0.622,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 0.822,
+    "d": 0.2
+   },
+   {
+    "mot": "raison,",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.102,
+    "d": 0.2
+   },
+   {
+    "mot": "laisses",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.862,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 4.002,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 4.182,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.342,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.462,
+    "d": 0.2
+   },
+   {
+    "mot": "peux,",
+    "t": 4.602,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.822,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 5.422,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.682,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 5.822,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 5.942,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 6.242,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 6.482,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    166130
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.922,
+  "entendu": "Tant que tu as toute ta raison, tu ne laisses pas la prière, tu fais ce que tu peux et Dieu ne te demande pas plus."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Et les ablutions ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.175,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions",
+    "t": 0.355,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    24830
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.035,
+  "entendu": "et les abusions."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Si l'eau est mauvaise pour ta santé, ou si personne ne peut t'en apporter, tu fais le tayammum, comme dans la leçon huit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.206,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.426,
+    "d": 0.2
+   },
+   {
+    "mot": "mauvaise",
+    "t": 0.526,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.026,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 1.186,
+    "d": 0.2
+   },
+   {
+    "mot": "santé,",
+    "t": 1.326,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.646,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.246,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.386,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.746,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.026,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 3.276,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.276,
+    "d": 0.2
+   },
+   {
+    "mot": "apporter,",
+    "t": 3.286,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.246,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 4.346,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.506,
+    "d": 0.2
+   },
+   {
+    "mot": "tayammum,",
+    "t": 4.756,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 5.286,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 5.806,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.966,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 6.106,
+    "d": 0.2
+   },
+   {
+    "mot": "huit.",
+    "t": 6.356,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    164777
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.866,
+  "entendu": "Si l'eau est mauvaise pour ta santé, ou si personne ne peut en apporter, tu fais le taillamoum comme dans la leçon 8."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Personne pour t'apporter de la terre ? Un mur en terre, à côté du lit, suffit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Personne",
+    "t": 0.084,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 0.584,
+    "d": 0.2
+   },
+   {
+    "mot": "apporter",
+    "t": 0.664,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.984,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.084,
+    "d": 0.2
+   },
+   {
+    "mot": "terre",
+    "t": 1.204,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 2.104,
+    "d": 0.2
+   },
+   {
+    "mot": "mur",
+    "t": 2.224,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.444,
+    "d": 0.2
+   },
+   {
+    "mot": "terre,",
+    "t": 2.584,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.304,
+    "d": 0.2
+   },
+   {
+    "mot": "côté",
+    "t": 3.364,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.564,
+    "d": 0.2
+   },
+   {
+    "mot": "lit,",
+    "t": 3.764,
+    "d": 0.2
+   },
+   {
+    "mot": "suffit.",
+    "t": 4.244,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114825
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.784,
+  "entendu": "Personne pour t'apporter de la terre, un mur en terre, à côté du lit, suffit."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Cinquième partie. Trois petits accidents.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "Trois",
+    "t": 1.498,
+    "d": 0.2
+   },
+   {
+    "mot": "petits",
+    "t": 1.958,
+    "d": 0.2
+   },
+   {
+    "mot": "accidents.",
+    "t": 2.118,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67642
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.818,
+  "entendu": "Cinquième partie. Trois petits accidents."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Le premier : tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.95,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.05,
+    "d": 0.2
+   },
+   {
+    "mot": "prié,",
+    "t": 1.17,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.69,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.15,
+    "d": 0.2
+   },
+   {
+    "mot": "découvres",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.73,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.85,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.99,
+    "d": 0.2
+   },
+   {
+    "mot": "était",
+    "t": 3.07,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.21,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.41,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne",
+    "t": 3.51,
+    "d": 0.2
+   },
+   {
+    "mot": "direction.",
+    "t": 3.69,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 4.73,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.99,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 5.15,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.25,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 5.39,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 5.55,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 5.93,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.03,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 6.09,
+    "d": 0.2
+   },
+   {
+    "mot": "passée,",
+    "t": 6.23,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 7.09,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 7.13,
+    "d": 0.2
+   },
+   {
+    "mot": "refais.",
+    "t": 7.27,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    187917
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.83,
+  "entendu": "le premier, tu as prié et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Le deuxième : tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais, et ton cœur est tranquille.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "deuxième",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.035,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.175,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.295,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 1.455,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions,",
+    "t": 1.615,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 2.135,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.595,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.735,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 2.815,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.955,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.175,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.375,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.475,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.615,
+    "d": 0.2
+   },
+   {
+    "mot": "perdues.",
+    "t": 3.865,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.675,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.815,
+    "d": 0.2
+   },
+   {
+    "mot": "refais,",
+    "t": 4.975,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.395,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 5.755,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 5.915,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.135,
+    "d": 0.2
+   },
+   {
+    "mot": "tranquille.",
+    "t": 6.275,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    164048
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.835,
+  "entendu": "Le deuxième, tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais et ton cœur est tranquille."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Il existe un autre avis : pour d'autres savants, un simple doute n'annule pas les ablutions.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "avis",
+    "t": 0.807,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.727,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.787,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 1.907,
+    "d": 0.2
+   },
+   {
+    "mot": "savants,",
+    "t": 2.047,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.927,
+    "d": 0.2
+   },
+   {
+    "mot": "simple",
+    "t": 3.007,
+    "d": 0.2
+   },
+   {
+    "mot": "doute",
+    "t": 3.307,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.607,
+    "d": 0.2
+   },
+   {
+    "mot": "annule",
+    "t": 3.807,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.007,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.207,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions.",
+    "t": 4.347,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121456
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.061,
+  "entendu": "Il existe un autre avis, pour d'autres savants, un simple doute n'annule pas les ablutions."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Le troisième : ton nez saigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts, et tu continues.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "troisième",
+    "t": 0.136,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.386,
+    "d": 0.2
+   },
+   {
+    "mot": "nez",
+    "t": 0.636,
+    "d": 0.2
+   },
+   {
+    "mot": "saigne",
+    "t": 0.886,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.816,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 1.956,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 2.176,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 2.456,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 2.696,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.916,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.096,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.036,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.196,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 4.316,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêtes",
+    "t": 4.416,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 4.556,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 5.396,
+    "d": 0.2
+   },
+   {
+    "mot": "essuies",
+    "t": 5.456,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.796,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.916,
+    "d": 0.2
+   },
+   {
+    "mot": "bout",
+    "t": 6.116,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 6.316,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts,",
+    "t": 6.436,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.116,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 7.196,
+    "d": 0.2
+   },
+   {
+    "mot": "continues.",
+    "t": 7.316,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    189785
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.908,
+  "entendu": "Le troisième, t'on éseigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts et tu continues."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Terminons",
+    "t": 0.05,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.49,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "questions.",
+    "t": 0.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.41,
+  "entendu": "Terminons par trois questions."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Première question. Quand rattrapes-tu une prière oubliée ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.432,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.672,
+    "d": 0.2
+   },
+   {
+    "mot": "rattrapes",
+    "t": 1.922,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.472,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.592,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.732,
+    "d": 0.2
+   },
+   {
+    "mot": "oubliée",
+    "t": 3.192,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92179
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.841,
+  "entendu": "Première question. Quand rattrape-tu une prière oubliée ?"
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Dès que tu t'en souviens.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Dès",
+    "t": 0.017,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.257,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.437,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 0.557,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.617,
+    "d": 0.2
+   },
+   {
+    "mot": "souviens.",
+    "t": 0.717,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    31124
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.297,
+  "entendu": "dès que tu t'en souviens."
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Deuxième question. Avec quelle prière peut-on regrouper celle de midi ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Avec",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "quelle",
+    "t": 2.134,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.244,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.724,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.904,
+    "d": 0.2
+   },
+   {
+    "mot": "regrouper",
+    "t": 3.064,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 3.584,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.884,
+    "d": 0.2
+   },
+   {
+    "mot": "midi",
+    "t": 4.104,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109046
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.544,
+  "entendu": "Deuxième question. Avec quel prière peut-on regrouper celle de Midi ?"
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Avec celle de l'après-midi.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Avec",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 0.234,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.514,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.714,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.814,
+    "d": 0.2
+   },
+   {
+    "mot": "midi.",
+    "t": 0.954,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34420
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.434,
+  "entendu": "avec celle de l'après-midi."
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Troisième question. Un malade ne peut pas se mettre debout. Comment prie-t-il ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.02,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.42,
+    "d": 0.2
+   },
+   {
+    "mot": "malade",
+    "t": 1.52,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.94,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.08,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.22,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.48,
+    "d": 0.2
+   },
+   {
+    "mot": "mettre",
+    "t": 2.68,
+    "d": 0.2
+   },
+   {
+    "mot": "debout.",
+    "t": 2.86,
+    "d": 0.2
+   },
+   {
+    "mot": "Comment",
+    "t": 4.1,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 4.26,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 4.62,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.68,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120011
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.0,
+  "entendu": "Troisième question, un malade ne peut pas se mettre debout. Comment prie-t-il ?"
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "Il prie assis.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 0.334,
+    "d": 0.2
+   },
+   {
+    "mot": "assis.",
+    "t": 0.674,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    25769
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.074,
+  "entendu": "Il prie assis."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "prochaine",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 0.521,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "travail.",
+    "t": 1.961,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65488
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.729,
+  "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Si tu as une prière en retard, rattrape-la cette semaine.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 0.626,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.046,
+    "d": 0.2
+   },
+   {
+    "mot": "retard,",
+    "t": 1.166,
+    "d": 0.2
+   },
+   {
+    "mot": "rattrape",
+    "t": 2.186,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.646,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.706,
+    "d": 0.2
+   },
+   {
+    "mot": "semaine.",
+    "t": 2.926,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84139
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.506,
+  "entendu": "Si tu as une prière en retard, rattrape-la cette semaine."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Et pense à une personne malade de ta famille : tu peux l'aider à prier.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pense",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.389,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.609,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 0.709,
+    "d": 0.2
+   },
+   {
+    "mot": "malade",
+    "t": 1.009,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.549,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 1.709,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 1.829,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.729,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 2.949,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.169,
+    "d": 0.2
+   },
+   {
+    "mot": "aider",
+    "t": 3.349,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.589,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 3.769,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103260
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.303,
+  "entendu": "et pense à une personne malade de ta famille, tu peux l'aider à prier."
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon dix-neuf, tu apprendras à prier en voyage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.22,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.38,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 0.63,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf,",
+    "t": 0.88,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.78,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendras",
+    "t": 2.02,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.54,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 2.64,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 3.1,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90452
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.769,
+  "entendu": "Dans la leçon 19, tu apprendras à prier en voyage."
+ },
+ {
+  "id": "t15p4",
+  "scene": 15,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
+  "mots": [
+   {
+    "mot": "Merci",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "attention,",
+    "t": 0.672,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.092,
+    "d": 0.2
+   },
+   {
+    "mot": "prends",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "soin",
+    "t": 1.871,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.192,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 3.025,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65398
+   ],
+   [
+    true,
+    72598,
+    139513
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
+ }
+]
