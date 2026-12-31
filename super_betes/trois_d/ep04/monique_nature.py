@@ -33,7 +33,7 @@ AUTRES = dict(   # prises supplémentaires (aucune image ni aucun cadrage repris
  m_sol2=dict(p=(5.0, -5.8, .50), c=(.0, -.2, .50), f=70, t0=1.9), n_vie2=dict(p=(-11.0, -10.0, 2.4), c=(.1, 0, 3.4), f=40), m_voisins2=dict(p=(-5.0, -8.4, 3.2), c=(-.95, 0, 2.78), f=100, t0=1.2), m_voisins3=dict(p=(5.8, -9.0, 2.1), c=(.55, 0, 2.75), f=84, t0=2.),
  n_bas2=dict(p=(-3.2, -5.0, .5), c=(.1, 0, 3.4), f=25), n_bas3=dict(p=(.4, -8.6, 1.3), c=(0, 0, 3.4), f=30), t_trous2=dict(p=(3.2, -4.4, -5.0), c=(.1, 0, -.2), f=48, t0=.4), t_tete2=dict(p=(2.7, -5.2, -3.7), c=(.25, -.35, -.55), f=78, t0=.45),
  m_toit2=dict(p=(-5.4, -8.0, 2.7), c=(.2, 0, 1.15), f=72, t0=.6), c_jour2=dict(p=(-2.7, -6.9, .9), c=(-.02, 0, -.12), f=92, t0=.7), c_jour3=dict(p=(2.8, -6.9, .5), c=(.05, 0, -.10), f=66, t0=1.5), n_soleil2=dict(p=(12.0, -10.0, 1.2), c=(-.3, 0, 3.4), f=44),
- m_perche2=dict(p=(4.2, -8.0, 2.2), c=(.62, 0, 2.74), f=88, cap=-.8, t0=.5), m_perche3=dict(p=(-1.3, -9.4, 3.5), c=(.55, 0, 2.74), f=74, t0=1.3, toilette=1), f_gros2=dict(p=(4.6, -6.2, 2.7), c=(-.12, -.2, 3.2), f=112, cap=-1., t0=.4), f_pose2=dict(p=(-5.4, -8.8, 3.5), c=(.25, 0, 2.95), f=62, cap=-.9, t0=.9),
+ m_perche2=dict(p=(4.2, -8.0, 2.2), c=(.62, 0, 2.74), f=88, cap=-.8, t0=.5), m_perche3=dict(p=(-1.3, -9.4, 3.5), c=(.55, 0, 2.74), f=74, t0=1.3, toilette=-.5), f_gros2=dict(p=(4.6, -6.2, 2.7), c=(-.12, -.2, 3.2), f=112, cap=-1., t0=.4), f_pose2=dict(p=(-5.4, -8.8, 3.5), c=(.25, 0, 2.95), f=62, cap=-.9, t0=.9),
  f_voisin2=dict(p=(4.8, -8.4, 2.4), c=(1.35, .1, 2.88), f=84, t0=.8), m_profil2=dict(p=(-7.0, -5.0, 2.5), c=(.25, 0, 2.70), f=92, cap=-1., t0=.6), m_vol2=dict(p=(3.4, -9.0, 1.7), c=(-.35, 0, 2.85), f=64), t_brin2=dict(p=(-4.4, -6.4, -2.6), c=(-.62, -.45, -1.05), f=80, t0=.3), n_soir2=dict(p=(6.5, -21.0, 1.3), c=(-1.0, 0, 3.3), f=42))
 AU = AUTRES.get(VUE, {}); T0, CF, TOI = AU.get('t0', 0.), AU.get('cap', 1.), AU.get('toilette', 0)
 if NV: PLANS[PLAN] = dict(PLANS[PLAN], **{k: v for k, v in AU.items() if k in 'pcf'})
@@ -161,7 +161,7 @@ def saccades(t, L):
     return sum(v * sa(t, a, b, .085) for a, b, v in L)   # mouvements de tête brefs, comme un vrai passereau
 def sur_branche(o, t, x, cap, incl=.50, tete=(.36, 0, 0), dz=0., k=1., ecart=.10, av=None, **kw):
     if NV and o is (FA or O_[0]): cap = cap * CF
-    if TOI and o is O_[0]: z_ = E(t, (T0 + .5, 0), (T0 + .85, 1), (T0 + 2.0, 1), (T0 + 2.3, 0)); tete = (tete[0] * (1 - z_) + (.75 + .10 * math.sin(26 * t)) * z_, tete[1] * (1 - z_), tete[2] * (1 - z_) + (1.75 + .06 * math.sin(13 * t)) * z_); kw['gonfle'] = .05 * z_   # lisse ses plumes
+    if TOI and o is O_[0]: z_ = E(t, (T0 + .5, 0), (T0 + .85, 1), (T0 + 2.0, 1), (T0 + 2.3, 0)); tete = (tete[0] * (1 - z_) + (.75 + .10 * math.sin(26 * t)) * z_, tete[1] * (1 - z_), tete[2] * (1 - z_) + TOI * (1.75 + .06 * math.sin(13 * t)) * z_); kw['gonfle'] = .05 * z_   # lisse ses plumes
     a = av if av is not None else V3(math.sin(cap), -math.cos(cap), 0); p = V3(*pied(x)); o.r.scale = (k,) * 3; o.pose(t, qz(cap) @ qx(-incl), tuple(p + V3(-.05 * math.sin(cap), .03, (.285 + dz) * k)), tete=((0, 0, .01), tete), perchoir=[(pied(x + e * k), tuple(a), (0, 0, 1)) for e in (-ecart * (1 if math.cos(cap) > 0 else -1), ecart * (1 if math.cos(cap) > 0 else -1))], **kw)
 def porte(o, t, brs, tremble=.03):   # brins tenus en travers du bec
     bpy.context.view_layer.update(); M = o.r.matrix_basis @ o.T.matrix_basis; p = np.array(M @ Vector((0, -.330, -.038))); R3 = M.to_3x3(); l = np.array(R3 @ Vector((1, 0, 0))); av = np.array(R3 @ Vector((0, -1, 0)))
