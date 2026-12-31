@@ -22,11 +22,11 @@ def extrait(cle, dossier, table=FORMULES):
     x = lire(I / "sons/salam.flac")[:9 * HZ].copy(); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(.15 * HZ); x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b) ** 2; return x
 def respect(m, avant, apres):
     """« اللَّهُ سُبْحَانَهُ وَتَعَالَى » et « مُحَمَّد صَلَّى… » : vrai lecteur (ClArTTS, CC BY 4.0), d'un seul souffle, avec le timbre de la voix française. None si le texte n'en est pas une."""
-    son = lambda n: lire(Path(__file__).resolve().parents[1] / f"cours/formules/{n}.flac").copy(); k = int(.36 * HZ); c = nu(m); suivi = lambda t: bool(t and AR.search(t) and nu(t).startswith("سبحانه"))
+    son = lambda n: lire(Path(__file__).resolve().parents[1] / f"cours/formules/{n}.flac").copy(); k = int(.41 * HZ); c = nu(m); suivi = lambda t: bool(t and AR.search(t) and nu(t).startswith("سبحانه"))
     if c == "الله" and suivi(apres): return son("allah-subhanahu")[:k]
     if c == "سبحانه وتعالي": return son("allah-subhanahu")[k:]
     if c.endswith("صلي الله عليه وسلم"):
-        return son("muhammad-salla")[0 if c.startswith("محمد") else int(.49 * HZ):]
+        return son("muhammad-salla")[0 if c.startswith("محمد") else int(.56 * HZ):]
 def lente(p, finale=False):
     """un son de arabe.py, au même niveau que les autres, sans les silences du bord"""
     x = lire(p); f = np.flatnonzero(np.abs(x) > .006); x = x[max(0, f[0] - int(.03 * HZ)):f[-1] + int(.08 * HZ)].copy(); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)); a, b = int(.01 * HZ), int(.05 * HZ)
