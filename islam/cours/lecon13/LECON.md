@@ -115,7 +115,7 @@ Trois fois trente-trois, cela fait quatre-vingt-dix-neuf. Pour arriver à cent, 
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Quel doigt allonge-t-on, quand on est assis ? [silence 4 s] L'index de la main droite. Deuxième question. Que dit-on pour sortir de la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ. Troisième question. Combien de fois dit-on chaque petite phrase après la prière ? [silence 4 s] Trente-trois fois.
+Terminons par trois questions. Première question. Quel doigt allonge-t-on, quand on est assis ? [silence 4 s] L'index de la main droite. Deuxième question. Que dit-on pour sortir de la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ. Troisième question. Après la prière, il faut dire chaque petite phrase : combien de fois ? [silence 4 s] Trente-trois fois.
 
 *Source : Réponses : رِسَالَة, chapitre 10, p. 35-36*
 

@@ -16,11 +16,11 @@ dict(p=0, e=[dict(t="titre", q=0, n="Leçon 14", x="Les cinq prières,<br>une pa
  ("Bonne nouvelle : les quatre autres se font presque de la même façon. Voyons ce qui change.", .9)]),
 dict(p=1, h="Rappel de la leçon 13", e=[
  dict(t="qu", q=1, r=2, x="Comment s'appellent les paroles que l'on dit assis ?", y="التَّشَهُّد"),
- dict(t="qu", q=3, r=4, x="Que dit-on pour sortir de la prière ?", y="السَّلَامُ عَلَيْكُمْ")],
+ dict(t="qu", q=3, r=4, x="Quels mots terminent la prière ?", y="السَّلَامُ عَلَيْكُمْ")],
  s="رِسَالَة, chapitre 10, p. 35-36", d=[
  ("D'abord, deux questions sur la leçon précédente.", .5),
  ("Comment s'appellent les paroles que l'on dit assis ?", 4.0), ("C'est التَّشَهُّد.", .8),
- ("Que dit-on pour sortir de la prière ?", 4.0), ("السَّلَامُ عَلَيْكُمْ.", .9)]),
+ ("Quels mots terminent la prière ?", 4.0), ("السَّلَامُ عَلَيْكُمْ.", .9)]),
 dict(p=2, h="À voix basse", e=[
  dict(t="cit", q=2, a="هِيَ بِتَحْرِيكِ اللِّسَانِ بِالتَّكَلُّمِ بِالقُرْآنِ", f="« en remuant la langue pour prononcer les paroles coraniques »")],
  s=C % 37, d=[

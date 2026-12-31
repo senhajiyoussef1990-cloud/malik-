@@ -131,7 +131,7 @@ dict(p=5, h="Vérifions", e=[
  ("Terminons par trois questions.", .5),
  ("Première question. Quel doigt allonge-t-on, quand on est assis ?", 4.0), ("L'index de la main droite.", .8),
  ("Deuxième question. Que dit-on pour sortir de la prière ?", 4.0), ("السَّلَامُ عَلَيْكُمْ.", .8),
- ("Troisième question. Combien de fois dit-on chaque petite phrase après la prière ?", 4.0), ("Trente-trois fois.", .9)]),
+ ("Troisième question. Après la prière, il faut dire chaque petite phrase : combien de fois ?", 4.0), ("Trente-trois fois.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
  dict(t="pt", q=1, x="Apprendre les paroles que l'on dit assis, partie par partie"),
  dict(t="pt", q=2, x="Revoir les gestes des leçons 11 et 12"),

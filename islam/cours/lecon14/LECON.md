@@ -13,7 +13,7 @@ Tu connais maintenant la prière de l'aube, du début à la fin. Bonne nouvelle 
 
 **Rappel de la leçon 13**
 
-D'abord, deux questions sur la leçon précédente. Comment s'appellent les paroles que l'on dit assis ? [silence 4 s] C'est التَّشَهُّد. Que dit-on pour sortir de la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ.
+D'abord, deux questions sur la leçon précédente. Comment s'appellent les paroles que l'on dit assis ? [silence 4 s] C'est التَّشَهُّد. Quels mots terminent la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ.
 
 *Source : رِسَالَة, chapitre 10, p. 35-36*
 
