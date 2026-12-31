@@ -6,9 +6,9 @@
 
 | Animal | Où | État à la pause |
 |---|---|---|
-| n°6 didier | session Bernard, branche `rendu-temp-bernard` | images finies, montage en cours là-bas ; cette session s'arrête ensuite |
+| n°6 didier | session Bernard, branche `rendu-temp-bernard` | 22 plans finis (`rendus/d_*.tar`), session archivée ; il faut des vues en plus pour ne rien répéter, puis son et montage ici (voir `ep04/atelier/REPRISE_didier.md`) |
 | n°5 monique | session principale, `/tmp/b3d/a` (lien vers `b3d/ep4a`) | calcul en cours : `bash /tmp/b3d/a/calcule.sh plan_monique_n monique_nature rendu-temp-aide-gerard` ; anciens plans sur `rendu-temp-kevin`, nouveaux sur `rendu-temp-aide-gerard` |
-| n°4 nadine, n°3 paulette, n°2 thierry, n°1 herve | `ep04/*.py` | modèles existants, scènes à écrire |
+| n°4 nadine, n°3 paulette, n°2 thierry, n°1 herve | `ep04/*.py` | scènes, découpages et sons écrits (`*_nature.py`, `plan_*_n.py`, `son_*.py`), rien de calculé ; essayer les vues, puis ajouter des vues pour ne rien répéter (méthode : dictionnaire `AUTRES` de `monique_nature.py`) ; `studio.py` de ces scènes : `ep04/atelier/studio_bernard.py` |
 
 Commande de reprise de chaque machine : `rendus/REPRISE_<animal>.md` sur sa branche.
 
