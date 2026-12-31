@@ -4,7 +4,7 @@ V = [('s0_00', 0.5), ('s0_01', 11.1), ('s0_02', 21.7)]
 C = (.5, .5, .985)
 S = [
  (0.0, 1.9, 'ro_cornes', 0, 0, 1, C, (.51, .48, .92), dict(noir=1)),   # un insecte
- (1.9, 6.4, 'h_ombre', 0, 0, 1, C, (.49, .50, .93), {}),               # va battre ce champion : son ombre soulève 240 kg, puis lâche
+ (1.9, 6.4, 'h_ombre', 0, 0, 1, C, (.50, .49, .985), {}),               # va battre ce champion : son ombre soulève 240 kg, puis lâche
  (6.4, 7.9, 'h_tombe', 0, 0, 1, C, (.51, .51, .95), {}),               # la barre s'écrase dans l'herbe : impressionnant
  (7.9, 9.5, 'ro_face', 0, 0, 1, C, (.50, .49, .90), {}),               # il ne le sait pas encore
  (9.5, 11.1, 'ro_tire', 49, 0, 1, (.47, .55, .80), (.46, .56, .74), {}),   # il va perdre
@@ -21,3 +21,4 @@ S = [
 T = [(2.2, 4.9, 'LE CHAMPION', '120 kg de muscles'), (5.2, 7.7, '240 KILOS', 'deux fois son poids'), (11.4, 13.4, 'ROGER', 'bousier taureau'), (30.9, 34.0, 'LES COSTAUDS', 'Épisode 3')]
 MUSIQUES = [('Investigations', 0.0, 10.9, .08), ('Sneaky Adventure', 11.1, 34.4, .09)]
 ACTION = [('Stormfront', 32, 0.0, 10.9, -21, 1)]
+FOND_TEXTE = ('LE CHAMPION', '240 KILOS')
