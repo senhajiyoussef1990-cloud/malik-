@@ -1,0 +1,347 @@
+{
+ "numero": 21,
+ "titre": "Les deux fêtes, l'éclipse et la pluie",
+ "plan": [
+  "Rappel",
+  "Les deux fêtes",
+  "La prière de la fête",
+  "L'éclipse",
+  "Demander la pluie"
+ ],
+ "recitations": [],
+ "phon": {
+  "إِذَا خَسَفَتِ الشَّمْسُ خَرَجَ الإِمَامُ إِلَى المَسْجِدِ": "idhâ khasafati ch-chamsou kharaja l-imâmou ila l-masjid",
+  "الأَضْحَى": "al-adhâ",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الفِطْر": "al-fitr",
+  "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ": "Allâhou akbar, Allâhou akbar, lâ ilâha illa Llâh, wa Llâhou akbar, Allâhou akbar, wa li-Llâhi l-hamd",
+  "الِاسْتِسْقَاء": "al-istisqâ’",
+  "خَمْسَ تَكْبِيرَاتٍ": "khamsa takbîrât",
+  "رِسَالَة": "Risâla",
+  "سَبْعًا قَبْلَ القِرَاءَةِ": "sab‘an qabla l-qirâ’a",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَذَبَحَهَا أَوْ نَحَرَهَا لِيَعْلَمَ ذَلِكَ النَّاسُ فَيَذْبَحُونَ بَعْدَهُ": "fa-dhabahahâ aw naharahâ li-ya‘lama dhâlika n-nâsou fa-yadhbahoûna ba‘dah",
+  "وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ": "wa l-ghouslou li-l-‘îdayni hasanoun wa laysa bi-lâzim",
+  "وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ": "wa laysa fîhâ adhânoun wa lâ iqâmatoun fa-yousallî bihim rak‘atayn",
+  "وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا": "wa youstahabbou an yarji‘a min tarîqin ghayri t-tarîqi llatî atâ minhâ",
+  "يَجْعَلُ مَا عَلَى مَنْكِبِهِ الأَيْمَنِ عَلَى الأَيْسَرِ": "yaj‘alou mâ ‘alâ mankibihi l-aymani ‘ala l-aysar"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la vingt et unième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 21",
+     "x": "Les deux fêtes,<br>l'éclipse et la pluie",
+     "s": "Lecture guidée de la رِسَالَة, chapitres 17 à 19"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 20",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Combien de tours a la prière du vendredi ?",
+     "y": "Deux"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Le discours : avant ou après la prière ?",
+     "y": "Avant"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47"
+  },
+  {
+   "p": 2,
+   "h": "Deux fêtes dans l'année",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الفِطْر",
+     "f": "La fête de la rupture",
+     "s": "à la fin du Ramadan"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الأَضْحَى",
+     "f": "La fête du sacrifice",
+     "s": "pendant le pèlerinage"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mots tirés du livre, رِسَالَة, chapitre 17, p. 48"
+  },
+  {
+   "p": 2,
+   "h": "Se préparer",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ",
+     "f": "« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« L'usage du parfum est aussi recommandé »… « ainsi que le port de beaux vêtements »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "En chemin",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« dire à haute voix » : اللَّهُ أَكْبَرُ, jusqu'au lieu de la prière"
+    },
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ<br>غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا",
+     "f": "Il est recommandé « qu'au retour il prenne un autre chemin »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 48-49. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La prière de la fête",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ<br>فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ",
+     "f": "« Elle ne comporte ni appel, ni réappel »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Deux tours, à voix haute"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Ce qui est différent",
+   "g": [
+    [
+     "takbir",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "سَبْعًا قَبْلَ القِرَاءَةِ",
+     "f": "Premier tour",
+     "s": "7 fois « Dieu est le plus grand »"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "خَمْسَ تَكْبِيرَاتٍ",
+     "f": "Second tour",
+     "s": "5 fois « Dieu est le plus grand »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La fête du sacrifice",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَذَبَحَهَا أَوْ نَحَرَهَا لِيَعْلَمَ ذَلِكَ النَّاسُ<br>فَيَذْبَحُونَ بَعْدَهُ",
+     "f": "L'imam d'abord, puis les fidèles « égorgent »… « leurs victimes »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Après chaque prière",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ",
+     "f": "De la prière de midi, le premier jour, à celle de l'aube, le quatrième jour"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Quand le soleil se cache",
+   "g": [
+    [
+     "eclipse",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "إِذَا خَسَفَتِ الشَّمْسُ خَرَجَ الإِمَامُ إِلَى المَسْجِدِ",
+     "f": "« Quand le soleil subit une éclipse, l'imam sort et se rend à la mosquée »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 18, p. 49. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une prière très longue",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Dans chaque tour : réciter, s'incliner, réciter encore, s'incliner encore"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Le Coran « à voix basse »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Celui qui veut faire cette prière de l'éclipse chez lui »… « peut le faire »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« La prière de l'éclipse de lune ne se fait pas en groupe »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 18, p. 49-50. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Quand la pluie ne vient plus",
+   "g": [
+    [
+     "pluie",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "الِاسْتِسْقَاء",
+     "f": "demander la pluie"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Un geste étonnant",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "يَجْعَلُ مَا عَلَى مَنْكِبِهِ الأَيْمَنِ عَلَى الأَيْسَرِ",
+     "f": "Il met « la partie qui recouvrait l'épaule droite sur l'épaule gauche »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Les fidèles doivent l'imiter en restant assis »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quelle fête vient après le Ramadan ?",
+     "y": "الفِطْر"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Y a-t-il un appel pour la prière de la fête ?",
+     "y": "Non"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Pendant une éclipse, que fait-on ?",
+     "y": "On prie"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitres 17 à 19, p. 48-50"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Apprendre la phrase des jours de fête"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Chercher la date de la prochaine fête"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 22",
+     "x": "Chapitre 20 : accompagner un mourant, et le défunt"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 17 à 20, p. 48-52. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

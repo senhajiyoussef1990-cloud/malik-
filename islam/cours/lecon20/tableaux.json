@@ -1,0 +1,291 @@
+{
+ "numero": 20,
+ "titre": "La prière du vendredi",
+ "plan": [
+  "Rappel",
+  "Une prière à part",
+  "Se préparer",
+  "À la mosquée",
+  "Et en cas de danger ?"
+ ],
+ "recitations": [],
+ "phon": {
+  "الجُمُعَة": "al-joumou‘a",
+  "الخُطْبَة": "al-khoutba",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "اللَّه": "Allâh",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "صَلَّوْا وُحْدَانًا بِقَدْرِ طَاقَتِهِمْ": "sallaw wouhdânan bi-qadri tâqatihim",
+  "وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ": "wa s-sa‘you ila l-joumou‘ati farîda",
+  "وَالغُسْلُ لَهَا وَاجِبٌ": "wa l-ghouslou lahâ wâjib",
+  "وَلَا تَجِبُ عَلَى مُسَافِرٍ": "wa lâ tajibou ‘alâ mousâfir",
+  "وَلْيَتَطَيَّبْ لَهَا وَيَلْبَسْ أَحْسَنَ ثِيَابِهِ": "wa l-yatatayyab lahâ wa yalbas ahsana thiyâbih",
+  "وَيَحْرُمُ حِينَئِذٍ البَيْعُ": "wa yahroumou hîna’idhini l-bay‘",
+  "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ": "wa yousalli l-imâmou rak‘atayni yajharou fîhimâ bi-l-qirâ’a",
+  "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ": "wa younsitou li-l-imâmi fî khoutbatih"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la vingtième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 20",
+     "x": "La prière du vendredi",
+     "s": "Lecture guidée de la رِسَالَة, chapitres 15 et 16"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 19",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "En voyage, combien de tours à midi ?",
+     "y": "Deux"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Chez soi, peut-on raccourcir ?",
+     "y": "Non, il faut avoir quitté sa ville"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 14, p. 46"
+  },
+  {
+   "p": 2,
+   "h": "Deux mots à retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الجُمُعَة",
+     "f": "Le vendredi",
+     "s": "et la prière de ce jour"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الخُطْبَة",
+     "f": "Le discours",
+     "s": "que l'imam fait avant la prière"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "Mots tirés du livre, رِسَالَة, chapitre 15, p. 47"
+  },
+  {
+   "p": 2,
+   "h": "C'est une obligation",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ",
+     "f": "« C'est une obligation divine que de se hâter vers la prière du vendredi »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Elle se fait « dans un groupe de fidèles »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Pour qui ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا تَجِبُ عَلَى مُسَافِرٍ",
+     "f": "« elle n'est pas obligatoire pour le voyageur »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« ni pour la femme, ni pour l'impubère »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Les femmes se placeront derrière les rangs des hommes »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Se laver",
+   "g": [
+    [
+     "corps",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَالغُسْلُ لَهَا وَاجِبٌ",
+     "f": "« Le lavage est obligatoire pour cette prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Se faire beau",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلْيَتَطَيَّبْ لَهَا وَيَلْبَسْ أَحْسَنَ ثِيَابِهِ",
+     "f": "« se parfumer à cette intention et de revêtir ses plus beaux vêtements »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Quand l'appel commence",
+   "g": [
+    [
+     "minaret",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيَحْرُمُ حِينَئِذٍ البَيْعُ",
+     "f": "« toute vente devient illicite ainsi que tout ce qui peut détourner de se hâter vers cette prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Écouter le discours",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ",
+     "f": "« On doit écouter attentivement l'imam qui fait son prône et les fidèles lui feront face »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« s'asseoir au début et au milieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Prier deux tours",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ<br>يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ",
+     "f": "« L'imam fait deux rak'a-s dans lesquelles il fait à voix haute les récitations coraniques »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Il est préférable « que le fidèle se retire après avoir achevé cette prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La prière en cas de danger",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "صَلَّوْا وُحْدَانًا بِقَدْرِ طَاقَتِهِمْ",
+     "f": "Ils « prieront individuellement, comme ils pourront, à pied ou à cheval »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 16, p. 48. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Combien de tours a la prière du vendredi ?",
+     "y": "Deux"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que fait-on pendant le discours ?",
+     "y": "On écoute en silence"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Est-elle obligatoire pour le voyageur ?",
+     "y": "Non"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 15, p. 47"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Trouver l'heure du vendredi dans la mosquée la plus proche"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Vendredi : se laver, se parfumer, écouter"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 21",
+     "x": "Chapitres 17 à 19 : les deux fêtes, l'éclipse et la pluie"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 15 à 19, p. 47-50. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

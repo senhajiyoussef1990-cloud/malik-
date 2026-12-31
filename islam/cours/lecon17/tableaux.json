@@ -1,0 +1,334 @@
+{
+ "numero": 17,
+ "titre": "Se tromper dans la prière",
+ "plan": [
+  "Rappel",
+  "S'habiller",
+  "Réparer un oubli",
+  "Que faire si…",
+  "Parler, rire, partir"
+ ],
+ "recitations": [],
+ "phon": {
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "السَّهْو": "as-sahw",
+  "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "بَعْدَ السَّلَامِ": "ba‘da s-salâm",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَلْيَرْجِعْ إِنْ كَانَ بِقُرْبِ ذَلِكَ": "fa-l-yarji‘ in kâna bi-qourbi dhâlik",
+  "قَبْلَ السَّلَامِ": "qabla s-salâm",
+  "وَكُلُّ سَهْوٍ بِنَقْصٍ فَلْيَسْجُدْ لَهُ قَبْلَ السَّلَامِ": "wa koullou sahwin bi-naqsin fa-l-yasjoud lahou qabla s-salâm",
+  "وَكُلُّ سَهْوٍ فِي الصَّلَاةِ بِزِيَادَةٍ فَلْيَسْجُدْ لَهُ سَجْدَتَيْنِ بَعْدَ السَّلَامِ": "wa koullou sahwin fi s-salâti bi-ziyâdatin fa-l-yasjoud lahou sajdatayni ba‘da s-salâm",
+  "وَلَا يُجْزِىءُ سُجُودُ السَّهْوِ لِنَقْصِ رَكْعَةٍ وَلَا سَجْدَةٍ": "wa lâ youjzi’ou soujoûdou s-sahwi li-naqsi rak‘atin wa lâ sajda",
+  "وَمَنِ اسْتَنْكَحَهُ الشَّكُّ فِي السَّهْوِ فَلْيَلْهُ عَنْهُ": "wa mani stankahahou ch-chakkou fi s-sahwi fa-l-yalhou ‘anh",
+  "وَمَنْ لَمْ يَدْرِ مَا صَلَّى أَثَلَاثَ رَكَعَاتٍ أَمْ أَرْبَعًا بَنَى عَلَى اليَقِينِ": "wa man lam yadri mâ sallâ a-thalâtha raka‘âtin am arba‘â, banâ ‘ala l-yaqîn"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la dix-septième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 17",
+     "x": "Se tromper<br>dans la prière",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 12"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 16",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Où se met un homme, seul avec l'imam ?",
+     "y": "À sa droite"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Au début de la prière, qui parle en premier ?",
+     "y": "L'imam"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 11, p. 39"
+  },
+  {
+   "p": 2,
+   "h": "Les vêtements pour prier",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "L'homme : « un seul vêtement est valable et suffisant »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "La femme : une tunique « qui lui couvre le dessus des pieds », et un voile épais"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Il ne se couvrira ni le nez, ni le visage pour prier »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "السَّهْو",
+     "f": "l'oubli, l'erreur sans le vouloir"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 12, p. 40"
+  },
+  {
+   "p": 3,
+   "h": "Tu as fait quelque chose en trop",
+   "g": [
+    [
+     "sujudBis",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَكُلُّ سَهْوٍ فِي الصَّلَاةِ بِزِيَادَةٍ<br>فَلْيَسْجُدْ لَهُ سَجْدَتَيْنِ بَعْدَ السَّلَامِ",
+     "f": "« par deux prosternations après le salut terminal »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Puis les paroles assises, et un second salut"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Tu as oublié quelque chose",
+   "g": [
+    [
+     "sujud",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَكُلُّ سَهْوٍ بِنَقْصٍ<br>فَلْيَسْجُدْ لَهُ قَبْلَ السَّلَامِ",
+     "f": "« avant le salut final quand le tašahhud est terminé »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "En trop et en moins : « avant le salut final »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Une astuce pour retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "بَعْدَ السَّلَامِ",
+     "f": "En trop",
+     "s": "après le salut"
+    },
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "قَبْلَ السَّلَامِ",
+     "f": "En moins",
+     "s": "avant le salut"
+    }
+   ],
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 12, p. 40"
+  },
+  {
+   "p": 4,
+   "h": "Ce qui ne se remplace pas",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا يُجْزِىءُ سُجُودُ السَّهْوِ<br>لِنَقْصِ رَكْعَةٍ وَلَا سَجْدَةٍ",
+     "f": "Elle « n'est valable, ni suffisante quand il s'agit de l'omission d'une rak'a, d'une prosternation »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40-41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Les petits oublis",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Oublier « de dire un takbîr »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« ou, une fois, la formule : \"Allah écoute celui qui le loue\" »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« ou encore le qunût »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Trois tours, ou quatre ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ لَمْ يَدْرِ مَا صَلَّى أَثَلَاثَ رَكَعَاتٍ أَمْ أَرْبَعًا<br>بَنَى عَلَى اليَقِينِ",
+     "f": "Il « se basera sur le nombre dont il est sûr »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Si tu doutes tout le temps",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنِ اسْتَنْكَحَهُ الشَّكُّ فِي السَّهْوِ<br>فَلْيَلْهُ عَنْهُ",
+     "f": "Il « n'aura pas à tenir compte de ce scrupule »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Parler, rire, sourire",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Parler par oubli : il « se prosternera après le salut final »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Celui qui rit pendant la prière, devra la recommencer »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Sourire : « aucune obligation »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41-42. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Tu as fini, puis tu te souviens",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَلْيَرْجِعْ إِنْ كَانَ بِقُرْبِ ذَلِكَ",
+     "f": "Il « devra retourner si son omission lui revient à l'esprit peu de temps après »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« s'il est déjà sorti de la mosquée, il recommencera la prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Une chose en trop : avant ou après le salut ?",
+     "y": "Après"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Trois tours ou quatre : quel nombre garder ?",
+     "y": "Trois"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Tu as souri : faut-il recommencer ?",
+     "y": "Non"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 12, p. 40-42"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Retenir : en trop, après ; en moins, avant"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Prier sans se presser, pour moins se tromper"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 18",
+     "x": "Chapitre 12, suite : rattraper, regrouper, prier malade"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40-44. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

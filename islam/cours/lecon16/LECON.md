@@ -97,7 +97,7 @@ Cinquième partie. La prière a déjà commencé, et tu arrives. Si tu fais au m
 
 **Compléter ce qui manque**
 
-Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent. Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second. Tu fais ce tour avec lui. Il salue. Alors tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour. Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.
+Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent. Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second. Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour. Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.
 
 *Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 

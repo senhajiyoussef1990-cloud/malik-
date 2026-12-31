@@ -102,7 +102,7 @@ dict(p=5, h="Compléter ce qui manque", e=[
  s=C % 39, d=[
  ("Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent.", .7),
  ("Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second.", .6),
- ("Tu fais ce tour avec lui. Il salue. Alors tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.", .7),
+ ("Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.", .7),
  ("Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.", .9)]),
 dict(p=5, h="Tu as déjà prié seul ?", e=[
  dict(t="cit", q=0, a="وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ", f="« Celui qui prie seul a licence [et avantage] de recommencer en commun la prière qu'il a déjà faite »"),

@@ -1,0 +1,368 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette vingt et unième leçon.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Il y a des prières pour les jours de joie, et des prières pour les moments où l'on a besoin d'aide. Toutes sont pour اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.6
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Commençons par la joie : les deux grandes fêtes.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Combien de tours a la prière du vendredi ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Deux tours.",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Le vendredi, le discours est avant la prière, ou après ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Avant la prière.",
+  "silence": 0.8
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Les musulmans ont deux fêtes dans l'année.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "La première vient quand le Ramadan est fini. C'est الفِطْر.",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "La seconde est la fête du sacrifice. C'est الأَضْحَى.",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : الفِطْر.",
+  "silence": 3.0
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "الأَضْحَى.",
+  "silence": 3.0
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Le matin de la fête, on se prépare.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "On se parfume, et on met de beaux vêtements.",
+  "silence": 0.9
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "En sortant de la maison, on dit à voix haute : اللَّهُ أَكْبَرُ.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "On le répète jusqu'au lieu de la prière.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Et pour rentrer, on prend un autre chemin qu'à l'aller.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie. Quand le soleil est levé, on prie ensemble.",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Il n'y a pas d'appel, ni le premier, ni le second.",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "L'imam fait deux tours, à voix haute.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Dans le premier tour, avant de réciter, on dit sept fois اللَّهُ أَكْبَرُ.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Celui qui ouvre la prière est compté dans les sept.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Dans le second tour, on le dit cinq fois, sans compter celui que l'on dit en se levant.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Si tu es derrière l'imam, tu le suis, tout simplement. Après la prière, il fait un discours, et on l'écoute.",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "On prie d'abord. L'imam fait son sacrifice, puis les gens font le leur.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Nous en parlerons dans une autre leçon.",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "À la fête du sacrifice, on dit trois fois اللَّهُ أَكْبَرُ, après chaque prière obligatoire, pendant plusieurs jours.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "On peut aussi dire cette phrase, plus complète. Écoute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ.",
+  "silence": 1.5
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Dieu est le plus grand. Il n'y a pas de divinité à part Dieu. Et la louange est à Dieu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p4",
+  "scene": 9,
+  "texte": "On commence à midi, le premier jour, et on s'arrête à l'aube du quatrième.",
+  "silence": 0.9
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. En plein jour, le soleil disparaît peu à peu. C'est une éclipse.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "On n'a pas peur, et on ne crie pas : on va prier.",
+  "silence": 0.9
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Elle a deux tours. Mais dans chaque tour, on récite et on s'incline deux fois, au lieu d'une.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Tout est très long, et l'imam récite à voix basse.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "On peut aussi la faire chez soi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Et si c'est la lune qui disparaît ? Alors, chacun prie seul, à voix haute.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Cinquième partie. Il ne pleut plus. Les plantes et les bêtes ont soif.",
+  "silence": 0.6
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Les gens sortent alors pour demander la pluie à Dieu. C'est الِاسْتِسْقَاء.",
+  "silence": 0.7
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Comme pour les fêtes, l'imam sort le matin, et fait deux tours, à voix haute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Répète : الِاسْتِسْقَاء.",
+  "silence": 3.0
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "L'imam fait ensuite un discours. Puis il se tourne vers la qibla.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Il change son manteau de côté : ce qui était sur l'épaule droite passe sur la gauche.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "C'est comme pour dire : que notre situation change, elle aussi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Les gens font comme lui, en restant assis, et l'imam demande la pluie à Dieu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Première question. Quelle fête vient après le Ramadan ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "C'est الفِطْر.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Deuxième question. Y a-t-il un appel pour la prière de la fête ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Non, il n'y en a pas.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Troisième question. Pendant une éclipse, que fait-on ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "On prie.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Réécoute la phrase des jours de fête, et apprends-la.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Et cherche la date de la prochaine fête.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "La leçon vingt-deux sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p4",
+  "scene": 15,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0
+ }
+]

@@ -1,0 +1,317 @@
+{
+ "numero": 18,
+ "titre": "Rattraper, regrouper, prier malade",
+ "plan": [
+  "Rappel",
+  "Rattraper une prière",
+  "Regrouper deux prières",
+  "Quand on est malade",
+  "Petits accidents"
+ ],
+ "recitations": [],
+ "phon": {
+  "إِنْ لَمْ يَقْدِرْ عَلَى القِيَامِ صَلَّى جَالِسًا": "in lam yaqdir ‘ala l-qiyâmi sallâ jâlisâ",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الظُّهْر": "adh-dhouhr",
+  "اللَّه": "Allâh",
+  "المَغْرِب": "al-maghrib",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "مَنْ ذَكَرَ صَلَاةً صَلَّاهَا مَتَى مَا ذَكَرَهَا": "man dhakara salâtan sallâhâ matâ mâ dhakarahâ",
+  "وَرُخِّصَ فِي الجَمْعِ بَيْنَ المَغْرِبِ وَالعِشَاءِ لَيْلَةَ المَطَرِ": "wa roukhkhisa fi l-jam‘i bayna l-maghribi wa l-‘ichâ’i laylata l-matar",
+  "وَكَيْفَمَا تَيَسَّرَ لَهُ": "wa kayfamâ tayassara lah",
+  "وَلَا يَنْصَرِفُ لِدَمٍ خَفِيفٍ": "wa lâ yansarifou li-damin khafîf",
+  "وَلَا يُؤَخِّرُ الصَّلَاةَ إِذَا كَانَ فِي عَقْلِهِ": "wa lâ you’akhkhirou s-salâta idhâ kâna fî ‘aqlih",
+  "وَلِلْمَرِيضِ أَنْ يَجْمَعَ": "wa li-l-marîdi an yajma‘",
+  "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ": "wa man akhta’a l-qiblata a‘âda fi l-waqt",
+  "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ": "wa man ayqana bi-l-woudoû’i wa chakka fi l-hadathi btada’a l-woudoû’"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la dix-huitième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 18",
+     "x": "Rattraper, regrouper,<br>prier malade",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 12"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 17",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Une chose en moins : avant ou après le salut ?",
+     "y": "Avant"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Tu as ri : que fais-tu ?",
+     "y": "Je recommence"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40-41"
+  },
+  {
+   "p": 2,
+   "h": "Tu as oublié une prière",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "مَنْ ذَكَرَ صَلَاةً<br>صَلَّاهَا مَتَى مَا ذَكَرَهَا",
+     "f": "Il « la refera à quelque moment qu'il se la rappelle et dans les mêmes conditions »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Tu en as plusieurs en retard",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَكَيْفَمَا تَيَسَّرَ لَهُ",
+     "f": "« comme cela l'arrangera le mieux »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« à tout moment de la nuit ou du jour »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Moins de cinq : « il commencera par elles »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Beaucoup : d'abord « celle dont il craint de dépasser le temps »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41-42. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Regrouper deux prières",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الظُّهْر",
+     "f": "Midi",
+     "s": "avec celle de l'après-midi"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "المَغْرِب",
+     "f": "Le coucher du soleil",
+     "s": "avec celle de la nuit"
+    }
+   ],
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 12, p. 42-43"
+  },
+  {
+   "p": 3,
+   "h": "La pluie et le voyage",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَرُخِّصَ فِي الجَمْعِ بَيْنَ المَغْرِبِ وَالعِشَاءِ<br>لَيْلَةَ المَطَرِ",
+     "f": "« les soirs de pluie »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Le voyageur qui doit hâter sa marche a la faculté de cumuler les deux prières »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La maladie",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلِلْمَرِيضِ أَنْ يَجْمَعَ",
+     "f": "« Le malade a la faculté de cumuler les prières »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 42-43. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Je ne peux pas rester debout",
+   "g": [
+    [
+     "assisF",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "إِنْ لَمْ يَقْدِرْ عَلَى القِيَامِ صَلَّى جَالِسًا",
+     "f": "« Quant au malade qui ne peut se mettre debout, il priera assis »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Je ne peux pas m'asseoir",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« il priera sur son flanc droit en faisant les signes voulus »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Sur le dos : « il agira de même »"
+    },
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَلَا يُؤَخِّرُ الصَّلَاةَ إِذَا كَانَ فِي عَقْلِهِ",
+     "f": "« dans la mesure de ses moyens »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Je ne peux pas toucher l'eau",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« il fera le tayammum »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Avec le mur, « si ce mur est en terre ou revêtu de terre »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Je me suis trompé de direction",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ",
+     "f": "Il « recommencera la prière pendant le temps voulu pour celle-ci »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ai-je encore mes ablutions ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ<br>ابْتَدَأَ الوُضُوءَ",
+     "f": "Il « recommencera l'ablution »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Mon nez saigne",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا يَنْصَرِفُ لِدَمٍ خَفِيفٍ",
+     "f": "« Il ne quittera pas la prière pour un léger saignement de nez »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quand rattraper une prière oubliée ?",
+     "y": "Dès que l'on s'en souvient"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Avec quelle prière regrouper celle de midi ?",
+     "y": "Celle de l'après-midi"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Un malade ne peut pas se lever : comment prie-t-il ?",
+     "y": "Assis"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 12, p. 41-44"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Une prière en retard ? La rattraper cette semaine"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Penser à une personne malade, et l'aider à prier"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 19",
+     "x": "Chapitres 13 et 14 : la prosternation du Coran, et le voyage"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 12 à 14, p. 41-47. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

@@ -15,6 +15,7 @@ COUPES = {
  "salam-prophete": (JUMAH, [("OD-052", 9.06, 24.5)]), "qunut-2": (JUMAH, [("OD-118", 0, 15.38)]),
  "salli": (JUMAH, [("OD-053", .16, 13.12)]), "rabbana-atina": (JUMAH, [("OD-235", 0, 14.5)]), "subhana-rabbi-bihamdih": (JUMAH, [("OD-033", 0, 1.88), ("OD-259", 2.08, 5.25)]),
  "subhanallah": (JUMAH, [("OD-069", .1, 3.3)]), "hamdulillah": (JUMAH, [("OD-188-1", 0, 2.36)]), "tahlil": (JUMAH, [("OD-067", 0, 17.82)]),
+ "ighfir-lahu": (JUMAH, [("OD-156", .2, 4.96)]), "abdilhu": (JUMAH, [("OD-156", 31.42, 41.3)]), "hayyina": (JUMAH, [("OD-157", .14, 6.5)]), "saghirina": (JUMAH, [("OD-157", 11.42, 20.86)]),
  "salam": (JUMAH, [("OD-165", .26, 1.70)]),
  "adhan-takbir": (AZEEZ, [("adhan", .55, 5.45)]), "adhan-s1": (AZEEZ, [("adhan", 11.4, 18.75)]), "adhan-s2": (AZEEZ, [("adhan", 28.75, 37.1)]), "adhan-salah": (AZEEZ, [("adhan", 47.75, 52.8)]),
  "adhan-falah": (AZEEZ, [("adhan", 60.1, 64.8)]), "adhan-la-ilaha": (AZEEZ, [("adhan", 77.5, 84.6)])}
