@@ -27,6 +27,8 @@ while i < len(S):   # plans voisins du même milieu : une seule ambiance continu
 for a, b, p, d, m, v, *_ in S:
     if p == 'h_tombe':   # la barre touche l'herbe, rebondit une fois : choc sourd et tintement bref des disques
         for t, k_ in ((a + .56, 1.), (a + .92, .38)): n_ = int(.5 * sr); u = np.arange(n_) / sr; met((np.sin(2 * np.pi * (62 * u - 30 * u * u)) * np.exp(-u * 11) + .35 * filtre(g.normal(size=n_), 90, 700) * np.exp(-u * 26) + .05 * sum(np.sin(2 * np.pi * q * u) for q in (1180, 1735, 2410)) * np.exp(-u * 15)).astype(np.float32), t, .30 * k_)
+    if p == 'h_ombre':   # les disques tintent quand la barre décolle, arrive aux épaules, puis se bloque en haut
+        for t, k_ in ((a + .42, .7), (a + 1.64, 1.), (a + 2.68, .8)): n_ = int(.4 * sr); u = np.arange(n_) / sr; met((sum(np.sin(2 * np.pi * q * u) for q in (1180, 1735, 2410)) * np.exp(-u * 17) * .05 + .10 * filtre(g.normal(size=n_), 200, 1500) * np.exp(-u * 40)).astype(np.float32), t, .22 * k_)
     if p in ('g_detente',): met(charge(SO + 'whoosh.wav'), a + .55, .07)
     if p == 'rk_frappe': met(charge(SO + 'poing.wav', 'lowpass=f=900'), a + 1.15, .22)
 env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
