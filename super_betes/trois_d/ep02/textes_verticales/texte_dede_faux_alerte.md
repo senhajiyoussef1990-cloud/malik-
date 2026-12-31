@@ -1,4 +1,4 @@
-# Dédé · vertical (2:46)
+# Dédé · vertical (2:42)
 
 Fichiers : `2_dede_faux_alerte.mp4` · couverture : `couverture_dede_faux_alerte.jpg`
 

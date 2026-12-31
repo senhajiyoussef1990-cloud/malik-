@@ -1,4 +1,4 @@
-# Vanessa · vertical (2:25)
+# Vanessa · vertical (2:23)
 
 Fichiers : `3_vanessa_femme_fatale.mp4` · couverture : `couverture_vanessa_femme_fatale.jpg`
 

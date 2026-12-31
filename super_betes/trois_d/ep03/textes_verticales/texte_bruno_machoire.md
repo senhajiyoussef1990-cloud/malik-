@@ -1,4 +1,4 @@
-# Bruno · vertical (2:13)
+# Bruno · vertical (2:10)
 
 Fichiers : `3_bruno_machoire.mp4` · couverture : `couverture_bruno_machoire.jpg`
 

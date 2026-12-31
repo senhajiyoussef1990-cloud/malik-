@@ -1,4 +1,4 @@
-# Ginette · vertical (2:29)
+# Ginette · vertical (2:26)
 
 Fichiers : `1_ginette_100_fois.mp4` · couverture : `couverture_ginette_100_fois.jpg`
 

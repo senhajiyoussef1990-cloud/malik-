@@ -1,4 +1,4 @@
-# Fabrice · vertical (2:04)
+# Fabrice · vertical (2:01)
 
 Fichiers : `2_fabrice_cou_acier.mp4` · couverture : `couverture_fabrice_cou_acier.jpg`
 

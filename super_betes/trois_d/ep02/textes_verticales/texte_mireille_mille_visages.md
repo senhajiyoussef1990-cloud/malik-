@@ -1,4 +1,4 @@
-# Mireille · vertical (2:52)
+# Mireille · vertical (2:50)
 
 Fichiers : `6_mireille_mille_visages.mp4` · couverture : `couverture_mireille_mille_visages.jpg`
 

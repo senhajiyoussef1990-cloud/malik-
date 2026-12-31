@@ -1,4 +1,4 @@
-# Mimi · vertical (2:35)
+# Mimi · vertical (2:23)
 
 Fichiers : `5_mimi_bat_roger.mp4` · couverture : `couverture_mimi_bat_roger.jpg`
 

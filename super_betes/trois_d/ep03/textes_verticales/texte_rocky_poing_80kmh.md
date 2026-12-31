@@ -1,4 +1,4 @@
-# Rocky · vertical (2:34)
+# Rocky · vertical (2:31)
 
 Fichiers : `6_rocky_poing_80kmh.mp4` · couverture : `couverture_rocky_poing_80kmh.jpg`
 

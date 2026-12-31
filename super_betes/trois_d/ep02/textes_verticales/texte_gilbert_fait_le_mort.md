@@ -1,4 +1,4 @@
-# Gilbert · vertical (2:50)
+# Gilbert · vertical (2:47)
 
 Fichiers : `1_gilbert_fait_le_mort.mp4` · couverture : `couverture_gilbert_fait_le_mort.jpg`
 

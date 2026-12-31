@@ -1,4 +1,4 @@
-# Jean-Michel · vertical (2:41)
+# Jean-Michel · vertical (2:37)
 
 Fichiers : `5_jean_michel_coucou.mp4` · couverture : `couverture_jean_michel_coucou.jpg`
 

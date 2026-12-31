@@ -1,4 +1,4 @@
-# Roger · vertical (2:24)
+# Roger · vertical (2:20)
 
 Fichiers : `4_roger_six_autobus.mp4` · couverture : `couverture_roger_six_autobus.jpg`
 
