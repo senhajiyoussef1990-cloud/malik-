@@ -88,3 +88,12 @@ document.querySelectorAll('input').forEach(i=>{const d=i.closest('details'),m=()
 document.querySelectorAll('.cal a').forEach(a=>a.onclick=()=>{document.querySelector(a.hash).open=true})
 </script></body></html>'''
 (I / "publications.html").write_text(page); print("publications.html", len(page))
+# le calendrier seul, à garder sur le téléphone
+lignes = "".join(f'<label><input type="checkbox" data-k="l{n}"><span><b>{jour(d)}{"" if n < 4 else ", 18 h"}</b>Leçon {n} : {html.escape(L[n][0].split(" | ")[0])}<small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg</small></span></label>' for n, d in DATES.items())
+(I / "calendrier.html").write_text('''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calendrier de Taallam</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0b1615;color:#eef3f0;font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}main{max-width:640px;margin:auto;padding:28px 16px 60px}
+h1{font:400 32px/1.2 Georgia,serif;margin:0 0 8px}p{color:#a9bab5;margin:0 0 20px}label{display:flex;gap:14px;padding:14px 0;border-top:1px solid #29403d;cursor:pointer}input{width:24px;height:24px;margin:2px 0 0;accent-color:#dcb96a;flex:none}
+b{display:block;color:#dcb96a;font-weight:600}small{display:block;color:#a9bab5;font-size:15px}label:has(:checked) span{opacity:.5;text-decoration:line-through}label:has(:focus-visible){outline:2px solid #dcb96a;outline-offset:2px}
+</style></head><body><main><h1>Calendrier de Taallam</h1><p>Coche une leçon quand elle est publiée.</p>''' + lignes + '''</main><script>
+document.querySelectorAll('input').forEach(i=>{const k='islam-'+i.dataset.k;try{i.checked=localStorage.getItem(k)==='1'}catch(e){}i.onchange=()=>{try{localStorage.setItem(k,i.checked?'1':'0')}catch(e){}}})
+</script></body></html>''')
