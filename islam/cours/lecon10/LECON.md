@@ -43,7 +43,7 @@ Peut-on appeler en avance ? Non. On attend l'heure de la prière. Il y a une seu
 
 **1. Dieu est le plus grand**
 
-Troisième partie : les phrases, une par une. La voix que tu vas entendre est celle d'un vrai muezzin. Le muezzin, c'est celui qui appelle à la prière. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Cela veut dire : Dieu est le plus Grand. On le dit deux fois. À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. [silence 5 s]
+Troisième partie : les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muezzin. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. Cela veut dire : Dieu est le plus Grand. On le dit deux fois. À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ. [silence 5 s]
 
 *Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
 
@@ -84,7 +84,7 @@ L'appel se termine comme il a commencé. اللَّهُ أَكْبَرُ الل�
 
 Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran. [Appel à la prière complet, voix humaine]
 
-*Source : رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca. Ce que l'on entend à voix haute*
+*Source : رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez. Ce que l'on entend à voix haute*
 
 
 ### 5. Le second appel
@@ -105,7 +105,7 @@ L'homme doit le faire, même quand il prie seul. C'est une obligation pour lui. 
 
 Cette fois, on dit chaque phrase une seule fois. Sauf une : Dieu est le plus Grand. Celle-là, on la dit deux fois, au début et à la fin. Écoute. [Second appel complet, voix humaine]
 
-*Source : رِسَالَة, chapitre 9, p. 32. Lecteur : Baihaqie Al-Arief, dans la forme du livre*
+*Source : رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez ; la phrase nouvelle est dite par la voix arabe du cours*
 
 **La phrase nouvelle**
 
@@ -145,9 +145,8 @@ Pour la prochaine fois, voici ton travail. Réécoute l'appel en entier, en suiv
 
 - **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع). La leçon explique que la première fois se dit à voix basse et la reprise à voix haute, donc qu'on entend chaque témoignage deux fois. Le livre dit seulement « plus fort que la première fois » : les mots « à voix basse » ne viennent pas de lui, mais de résumés trouvés en ligne. Est-ce juste ?
 - Le début suit le livre : deux « اللَّهُ أَكْبَرُ ». Le muezzin en dit quatre dans son enregistrement ; deux sont retirés. Faut-il prévenir l'élève ?
-- Les droits de l'enregistrement du muezzin ne sont pas connus (archive.org, sans licence) : à régler avant publication.
-- L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.
-- Le second appel vient d'un seul lecteur (Baihaqie Al-Arief, archive.org, sans licence connue : droits à régler). Il dit « قد قامت الصلاة » deux fois ; une des deux est retirée, comme dans le livre. Est-ce acceptable ?
+- L'explication de l'appel est faite avec la même voix (Aaqib Azeez). La phrase de l'aube et « قد قامت الصلاة », absentes de son appel, sont dites par la voix arabe de synthèse.
+- Le second appel est composé avec les phrases du même lecteur, une fois chacune. « قد قامت الصلاة » n'est pas dans son enregistrement : la voix arabe du cours la dit. Est-ce acceptable ?
 - L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
 - **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

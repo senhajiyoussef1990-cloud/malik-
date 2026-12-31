@@ -1,4 +1,4 @@
-# Leçon 10. Tout vient du livre, avec la page. L'appel complet : vrai muezzin, remis dans la forme exacte du livre (outils/adhan.py). Dessins : cours/dessins.js.
+# Leçon 10. Tout vient du livre, avec la page. L'appel complet : Aaqib Azeez (domaine public, CC0), remis dans la forme exacte du livre (outils/adhan.py). Dessins : cours/dessins.js.
 NUMERO, TITRE = 10, "L'appel à la prière"
 PLAN = ["Rappel", "À quoi ça sert ?", "Les phrases", "Écouter l'appel", "Le second appel"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
@@ -42,7 +42,7 @@ dict(p=2, h="À quel moment ?", e=[
 dict(p=3, h="1. Dieu est le plus grand", e=[
  dict(t="mot", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"), dict(t="rep", q=3)],
  s=C9, d=[
- ("Troisième partie : les phrases, une par une. La voix que tu vas entendre est celle d'un vrai muezzin. Le muezzin, c'est celui qui appelle à la prière.", 0.6),
+ ("Troisième partie : les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muezzin.", 0.6),
  ("اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 0.9),
  ("Cela veut dire : Dieu est le plus Grand. On le dit deux fois.", 0.7),
  ("À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 5)]),
@@ -92,7 +92,7 @@ dict(p=3, h="5. La fin", e=[
  ("Attention : cette dernière phrase, on la dit une seule fois.", 0.9)]),
 dict(p=4, h="L'appel en entier", e=[
  dict(t="appel", q=0, m=[[TA, 0, ""], [S1, 1, "2 fois"], [S2, 2, "2 fois"], [HS, 3, "2 fois"], [HF, 4, "2 fois"], [TA + " " + LA, 5, ""]])],
- s="رِسَالَة, chapitre 9, p. 32. Voix d'un muezzin de Casablanca. Ce que l'on entend à voix haute", d=[
+ s="رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez. Ce que l'on entend à voix haute", d=[
  ("Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.", .8),
  ("@adhan", 1.2)]),
 dict(p=5, h="Juste avant de prier", e=[
@@ -110,7 +110,7 @@ dict(p=5, h="Pour qui ?", e=[
  ("Si elle ne le fait pas, on ne lui reproche rien.", 0.9)]),
 dict(p=5, h="Chaque phrase une seule fois", e=[
  dict(t="appel", q=0, m=[[TA, "i", ""], [S1, "i", "1 fois"], [S2, "i", "1 fois"], [HS, "i", "1 fois"], [HF, "i", "1 fois"], [QA, "i", "1 fois : la phrase nouvelle"], [TA, "i", ""], [LA, "i", "1 fois"]])],
- s="رِسَالَة, chapitre 9, p. 32. Lecteur : Baihaqie Al-Arief, dans la forme du livre", d=[
+ s="رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez ; la phrase nouvelle est dite par la voix arabe du cours", d=[
  ("Cette fois, on dit chaque phrase une seule fois. Sauf une : Dieu est le plus Grand. Celle-là, on la dit deux fois, au début et à la fin. Écoute.", 0.7),
  ("@iqama", 1)]),
 dict(p=5, h="La phrase nouvelle", e=[
@@ -155,9 +155,8 @@ SOURCES = f'''**Livre suivi** : *La Risâla, ou Épître sur les éléments du d
 > {TA} {S1} {S2} {HS} {HF} {QA} {TA} {LA}'''
 RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع). La leçon explique que la première fois se dit à voix basse et la reprise à voix haute, donc qu'on entend chaque témoignage deux fois. Le livre dit seulement « plus fort que la première fois » : les mots « à voix basse » ne viennent pas de lui, mais de résumés trouvés en ligne. Est-ce juste ?
 - Le début suit le livre : deux « اللَّهُ أَكْبَرُ ». Le muezzin en dit quatre dans son enregistrement ; deux sont retirés. Faut-il prévenir l'élève ?
-- Les droits de l'enregistrement du muezzin ne sont pas connus (archive.org, sans licence) : à régler avant publication.
-- L'explication de l'appel est faite avec le même muezzin (demande du propriétaire). Seule la phrase de l'aube, absente de son appel, reste dite par la voix arabe de synthèse.
-- Le second appel vient d'un seul lecteur (Baihaqie Al-Arief, archive.org, sans licence connue : droits à régler). Il dit « قد قامت الصلاة » deux fois ; une des deux est retirée, comme dans le livre. Est-ce acceptable ?
+- L'explication de l'appel est faite avec la même voix (Aaqib Azeez). La phrase de l'aube et « قد قامت الصلاة », absentes de son appel, sont dites par la voix arabe de synthèse.
+- Le second appel est composé avec les phrases du même lecteur, une fois chacune. « قد قامت الصلاة » n'est pas dans son enregistrement : la voix arabe du cours la dit. Est-ce acceptable ?
 - L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
 - **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''

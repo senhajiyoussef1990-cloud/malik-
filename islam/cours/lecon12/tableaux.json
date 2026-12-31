@@ -1,0 +1,441 @@
+{
+ "numero": 12,
+ "titre": "La prière : la prosternation",
+ "plan": [
+  "Rappel",
+  "La prosternation",
+  "S'asseoir",
+  "Le second tour",
+  "L'invocation"
+ ],
+ "recitations": [],
+ "phon": {
+  "الرُّكُوع": "ar-roukoû‘",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "السُّجُود": "as-soujoûd",
+  "القُنُوت": "al-qounoût",
+  "القِبْلَة": "al-qibla",
+  "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ": "Allâhoumma innâ nasta‘înouka wa nastaghfirouka wa nou’minou bika wa natawakkalou ‘alayk",
+  "اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ نَرْجُو رَحْمَتَكَ": "Allâhoumma iyyâka na‘boudou wa laka nousallî wa nasjoudou wa ilayka nas‘â wa nahfidou narjoû rahmatak",
+  "بَاسِطًا يَدَيْكَ مُسْتَوِيَتَيْنِ إِلَى القِبْلَةِ": "bâsitan yadayka moustawiyatayni ila l-qibla",
+  "ثُمَّ تَرْفَعُ رَأْسَكَ بِالتَّكْبِيرِ فَتَجْلِسُ": "thoumma tarfa‘ou ra’saka bi-t-takbîri fa-tajlis",
+  "ثُمَّ تَسْجُدُ الثَّانِيَةَ كَمَا فَعَلْتَ أَوَّلًا": "thoumma tasjoudou th-thâniyata kamâ fa‘alta awwalâ",
+  "ثُمَّ تَقُومُ مِنَ الأَرْضِ كَمَا أَنْتَ مُعْتَمِدًا عَلَى يَدَيْكَ": "thoumma taqoûmou mina l-ardi kamâ anta mou‘tamidan ‘alâ yadayk",
+  "ثُمَّ تَقْرَأُ كَمَا قَرَأْتَ فِي الأُولَى أَوْ دُونَ ذَلِكَ": "thoumma taqra’ou kamâ qara’ta fi l-oûlâ aw doûna dhâlik",
+  "ثُمَّ تَهْوِي سَاجِدًا لَا تَجْلِسُ": "thoumma tahwî sâjidan lâ tajlis",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَكَ رَبِّي ظَلَمْتُ نَفْسِي وَعَمِلْتُ سُوءًا فَاغْفِرْ لِي": "soubhânaka rabbî, dhalamtou nafsî wa ‘amiltou soû’an, fa-ghfir lî",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَتُمَكِّنُ جَبْهَتَكَ وَأَنْفَكَ مِنَ الأَرْضِ": "fa-toumakkinou jabhataka wa anfaka mina l-ard",
+  "وَتَدْعُو فِي السُّجُودِ إِنْ شِئْتَ": "wa tad‘oû fi s-soujoûdi in chi’t",
+  "وَتَكُونُ رِجْلَاكَ فِي سُجُودِكَ قَائِمَتَيْنِ": "wa takoûnou rijlâka fî soujoûdika qâ’imatayn",
+  "وَنَخَافُ عَذَابَكَ الجِدَّ إِنَّ عَذَابَكَ بِالكَافِرِينَ مُلْحِقٌ": "wa nakhâfou ‘adhâbaka l-jidda inna ‘adhâbaka bi-l-kâfirîna moulhiq",
+  "وَنَخْنَعُ لَكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَكْفُرُكَ": "wa nakhna‘ou laka wa nakhla‘ou wa natroukou man yakfourouk"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la douzième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 12",
+     "x": "La prière :<br>la prosternation",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 10"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 11",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quelle phrase ouvre la prière ?",
+     "y": "اللَّهُ أَكْبَرُ"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Comment s'appelle l'inclinaison ?",
+     "y": "الرُّكُوع"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33"
+  },
+  {
+   "p": 2,
+   "h": "1. Descendre",
+   "g": [
+    [
+     "sujud",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "ثُمَّ تَهْوِي سَاجِدًا لَا تَجْلِسُ",
+     "f": "« il se mettra en devoir de se prosterner, mais sans s'asseoir »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Le mot arabe : السُّجُود"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "2. Le front et le nez",
+   "g": [
+    [
+     "sujudFront",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "فَتُمَكِّنُ جَبْهَتَكَ وَأَنْفَكَ مِنَ الأَرْضِ",
+     "f": "« Il touchera terre avec le front et avec le nez. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "3. Les mains et les bras",
+   "g": [
+    [
+     "sujudMains",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "بَاسِطًا يَدَيْكَ مُسْتَوِيَتَيْنِ إِلَى القِبْلَةِ",
+     "f": "« ses deux mains ouvertes et bien droites en direction de la qibla, à côté des oreilles ou en deçà »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pas les avant-bras au sol ; les bras écartés « modérément »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "4. Les pieds",
+   "g": [
+    [
+     "sujudPieds",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "وَتَكُونُ رِجْلَاكَ فِي سُجُودِكَ قَائِمَتَيْنِ",
+     "f": "« les deux pieds seront perpendiculaires au sol, le dessous des deux gros orteils touchant terre »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Que dit-on, prosterné ?",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "سُبْحَانَكَ رَبِّي ظَلَمْتُ نَفْسِي<br>وَعَمِلْتُ سُوءًا فَاغْفِرْ لِي",
+     "f": "Gloire à Toi, mon Seigneur ! J'ai été injuste envers moi-même<br>et j'ai mal agi. Pardonne-moi donc !"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Traduit de l'arabe : la traduction imprimée est plus courte"
+  },
+  {
+   "p": 2,
+   "h": "Tu peux aussi demander",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَتَدْعُو فِي السُّجُودِ إِنْ شِئْتَ",
+     "f": "« Durant la prosternation, le fidèle peut, s'il veut, faire une invocation. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« une immobilité parfaite »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "5. S'asseoir un moment",
+   "g": [
+    [
+     "assis",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ تَرْفَعُ رَأْسَكَ بِالتَّكْبِيرِ فَتَجْلِسُ",
+     "f": "« Puis, le fidèle relèvera la tête »… « puis, il s'assoira »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pied gauche replié, pied droit dressé, mains sur les genoux"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "6. Une seconde prosternation",
+   "g": [
+    [
+     "sujudBis",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ تَسْجُدُ الثَّانِيَةَ كَمَا فَعَلْتَ أَوَّلًا",
+     "f": "« puis il fera la seconde prosternation comme la première fois »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "7. Se lever pour le second tour",
+   "g": [
+    [
+     "debout2",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ تَقُومُ مِنَ الأَرْضِ كَمَا أَنْتَ<br>مُعْتَمِدًا عَلَى يَدَيْكَ",
+     "f": "« Puis il se relèvera directement en s'appuyant sur les deux mains »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le second tour",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "ثُمَّ تَقْرَأُ كَمَا قَرَأْتَ فِي الأُولَى أَوْ دُونَ ذَلِكَ",
+     "f": "« Puis, il récitera du Coran, comme il l'a fait la première fois, ou moins »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Une invocation pour l'aube",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "القُنُوت",
+     "f": "l'invocation de la prière de l'aube"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Après l'inclinaison, « ou, s'il veut, avant, une fois terminée la récitation »"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "L'invocation : le début",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ",
+     "f": "« Ô mon Dieu, nous te demandons ton aide et ton pardon, nous croyons en Toi ; nous plaçons notre confiance en Toi »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "L'invocation : la suite",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "وَنَخْنَعُ لَكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَكْفُرُكَ",
+     "f": "Nous nous soumettons humblement à Toi, nous renonçons au reste,<br>et nous nous écartons de celui qui Te renie."
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Traduit de l'arabe, mot à mot"
+  },
+  {
+   "p": 5,
+   "h": "L'invocation : le cœur",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ نَرْجُو رَحْمَتَكَ",
+     "f": "« c'est Toi que nous adorons ; c'est pour Toi que nous prions et nous prosternons »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "L'invocation : la fin",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "وَنَخَافُ عَذَابَكَ الجِدَّ إِنَّ عَذَابَكَ بِالكَافِرِينَ مُلْحِقٌ",
+     "f": "Nous craignons « ton rude châtiment. Certes, ton châtiment atteindra les infidèles »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Tout, dans l'ordre",
+   "e": [
+    {
+     "t": "gril",
+     "q": 0,
+     "m": [
+      [
+       "sujudMains",
+       1,
+       0,
+       "1. On se prosterne"
+      ],
+      [
+       "assis",
+       2,
+       0,
+       "2. On s'assoit"
+      ],
+      [
+       "sujudMains",
+       3,
+       0,
+       "3. Une seconde fois"
+      ],
+      [
+       "debout",
+       4,
+       0,
+       "4. On se lève"
+      ]
+     ]
+    }
+   ],
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 10, p. 34"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Combien de fois se prosterne-t-on dans chaque tour ?",
+     "y": "Deux fois"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Qu'est-ce qui touche le sol avec le front ?",
+     "y": "Le nez"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Comment s'appelle l'invocation de l'aube ?",
+     "y": "القُنُوت"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 10, p. 34"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "S'entraîner aux gestes d'un tour complet, lentement"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Apprendre le début de l'invocation de l'aube"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 13",
+     "x": "Chapitre 10, suite : terminer la prière"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

@@ -26,6 +26,16 @@ L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-cl
     ["Les cinq noms, à écouter et à répéter", "L'heure de chaque prière", "Une astuce : regarder l'ombre"], "sourate 4, verset 103", "heures de prière, cinq prières, fajr, sobh, dhuhr, asr, maghrib, isha, horaires prière"),
 10: ("L'appel à la prière expliqué, phrase par phrase | Leçon 10", "Que dit l'appel à la prière ? Chaque phrase est traduite, puis tu écoutes l'appel en entier, dans la forme décrite par le livre.",
     ["Le sens de chaque phrase", "L'appel complet, à suivre à l'écran", "Le second appel, juste avant de prier"], None, "adhan, adhane, appel à la prière, iqama, muezzin, adhan malikite, adhan traduction"),
+11: ("Apprendre à prier (1) : debout et incliné, école malikite | Leçon 11", "Comment commencer la prière ? Les gestes et les paroles, un par un, avec des dessins simples.",
+    ["La phrase qui ouvre la prière", "La première sourate du Coran, à écouter avec sa traduction", "L'inclinaison : la bonne position et les mots", "Se relever, et ce que l'on dit"], "sourate 1, versets 2 à 7", "apprendre à prier, comment prier, salat, prière islam débutant, fatiha, roukou, prière malikite"),
+12: ("Apprendre à prier (2) : la prosternation, école malikite | Leçon 12", "La prosternation, geste par geste, le second tour de la prière, et l'invocation de l'aube.",
+    ["Se prosterner : le front, le nez, les mains, les pieds", "S'asseoir entre les deux prosternations", "Le second tour", "L'invocation de l'aube (qounout), traduite partie par partie"], None, "prosternation, soujoud, sujud, comment prier, qounout, qunut fajr, prière malikite"),
+13: ("Apprendre à prier (3) : terminer la prière et le salut | Leçon 13", "Que dit-on assis, à la fin de la prière ? Et comment faire le salut, seul ou derrière un imam ?",
+    ["La position assise et l'index", "Les paroles du tachahhoud, partie par partie", "Un salut ou deux ? Les deux façons montrées", "Ce que l'on dit après la prière"], None, "tachahoud, tashahhud, salam fin de prière, taslim, dhikr après la prière, comment prier"),
+14: ("Les cinq prières, une par une : tours, voix haute, voix basse | Leçon 14", "Combien de tours, à voix haute ou à voix basse, quelle sourate ? Les cinq prières, l'une après l'autre.",
+    ["Voix haute ou voix basse", "Le nombre de tours de chaque prière", "Un résumé des cinq prières sur une page", "Une sourate courte à écouter"], "sourate 97, versets 1 à 5", "nombre de rakat, rakaat, cinq prières, prière à voix haute, dhuhr, asr, maghrib, isha, sobh"),
+15: ("Les prières en plus : chaf', witr, prière de la nuit | Leçon 15", "Les prières qui ne sont pas obligatoires : lesquelles, combien de tours, et à quel moment.",
+    ["Autour des cinq prières", "Chaf' et witr, avant de dormir", "La prière de la nuit", "Que faire en entrant à la mosquée"], "sourate 113, versets 1 à 5, et sourate 114, versets 1 à 6", "prières surérogatoires, nawafil, witr, chaf, prière de nuit, qiyam, tahajjud, salat fajr"),
 }
 COMMUNS = "islam, apprendre l'islam, cours d'islam, islam pour débutants, islam sunnite, école malikite, fiqh malikite, converti islam, Risala, Ibn Abi Zayd al-Qayrawani"
 def m(t): return f"{int(t) // 60}:{int(t) % 60:02}"
@@ -36,17 +46,20 @@ for n, (titre, intro, points, coran, cles) in L.items():
     for t, s in zip(ns["T"], d["scenes"]):
         if t["p"] != p: p = t["p"]; ch.append((s["t"], ns["PLAN"][p - 1]))
     assert all(b[0] - a[0] >= 10 for a, b in zip(ch, ch[1:]))                       # règle de YouTube pour les chapitres
-    src = {F.FORMULES[c][0] for s in json.loads((I / f"cours/lecon{n:02}/segments.json").read_text()) for x in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*", s["texte"]) if (c := F.nu(x)) in F.FORMULES}
+    src = {F.FORMULES[c] for s in json.loads((I / f"cours/lecon{n:02}/segments.json").read_text()) for x in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*", s["texte"]) if (c := F.nu(x)) in F.FORMULES}
     cr = ["Livre : la Risâla d'Ibn Abî Zayd al-Qayrawânî, trad. Léon Bercher, revue par Mohammed Zawi (Dar Al-Kotob Al-Ilmiyah). La page est affichée à l'écran."]
     if coran: cr.append(f"Coran : {coran}. " + ("" if n == 8 else "Récitation : Aaqib Azeez, lecture Hafs (Wikimedia Commons, domaine public, CC0). ") + "Traduction : M. Hamidullah.")
     cr.append("Salut du début et de la fin : voix humaine, extrait de youtube.com/watch?v=FsNclDLvupu, licence CC BY (extrait coupé et mis au même volume).")
-    if any("Hisnul" in x for x in src): cr.append("Invocations : lecture humaine, archive.org/details/HisnulMuslimAudio_201510")
-    if any("Shahadah" in x for x in src): cr.append("Shahada : lecture humaine, archive.org/details/Shahadah")
-    if n == 10: cr.append("Appel à la prière : voix d'un muezzin de Casablanca, " + F.MU.split('/')[0].join(["archive.org/details/", ""]) + ". Phrases remises dans l'ordre du livre.")
+    if n == 10: src = {x for x in src if x in ("shahada-longue", "tawwabin")}                              # tout l'appel est dit par Aaqib Azeez
+    isur = {x for x in src if x.startswith("shahada") and x != "shahada-longue"}
+    if src - isur - {F.SALAM}: cr.append("Invocations : Recitation by Muhammad Jumah for OpenDua (opendua.org/licence/audio), licence CC BY 4.0, creativecommons.org/licenses/by/4.0 (extraits coupés et mis au même volume).")
+    if isur: cr.append("Shahada : « Shahadah.ogg » par iSurrender, Wikimedia Commons, licence CC BY-SA 3.0, creativecommons.org/licenses/by-sa/3.0 (extraits coupés et mis au même volume). Cette vidéo est partagée sous la même licence, CC BY-SA 3.0.")
+    if n == 10: cr.append("Appel à la prière : « The Adhan - Muslim Call to Prayer » par Aaqib Azeez, Wikimedia Commons, domaine public, CC0. Phrases remises dans l'ordre du livre.")
+    if n == 13: cr.append("Deux saluts à la fin de la prière : hadith rapporté par Mouslim, n° 582.")
     if n in (6, 7, 8): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
-    if n in (9, 10): cr.append("Dessins : créations originales.")
+    if n > 8: cr.append("Dessins : créations originales.")
     cr.append("Explications en français et autres mots arabes : voix de synthèse.")
-    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : comment prier."
+    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : prier derrière un imam."
     desc = f"{intro}\n\nDans cette leçon :\n" + "\n".join("• " + x for x in points) + "\n\nChapitres :\n" + "\n".join(f"{m(t)} {x}" for t, x in ch) + f"\n\n{suite}\n\nIslam sunnite, école malikite. Un cours pas à pas, qui suit un vrai livre dans son ordre.\n\nSources et crédits :\n" + "\n".join("- " + x for x in cr) + "\n\n#islam #apprendrelislam #malikite"
     tags = f"{cles}, {COMMUNS}"; com = "Quel point de cette leçon veux-tu que l'on revoie ensemble ? Écris-le ici."
     assert len(titre) <= 100 and len(desc) <= 5000 and len(tags) <= 500 and not re.search("[<>]", titre + desc), (n, len(titre), len(tags))
@@ -55,12 +68,11 @@ for n, (titre, intro, points, coran, cles) in L.items():
     fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
-AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 10."), 
- ("a3", "J'ai vérifié les droits des lecteurs humains pris sur archive.org (leçons 2 à 6, et l'appel à la prière de la leçon 10)."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
+AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 15."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
 REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h, dans l'ordre. Voir le calendrier.")]
 CH = "Taallam, تَعَلَّمْ, veut dire « apprends ».\n\nApprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
 # calendrier voulu par le propriétaire : leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h
-DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22"}
+DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09"}
 JOURS, MOIS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split(), "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 def jour(d): d = date.fromisoformat(d); return f"{JOURS[d.weekday()].capitalize()} {'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}"
 assert list(DATES) == list(L)

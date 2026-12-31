@@ -1,33 +1,25 @@
 #!/usr/bin/env python3
 """Formules de la foi dites par de vrais lecteurs, à la place de la voix de synthèse.
-Comme les récitations, ces sons restent hors du dépôt : ils sont pris sur archive.org et glissés au montage.
-Chaque extrait est une phrase entière, prise entre deux respirations ; on garde la fin naturelle du son."""
-import json, re, shutil, subprocess
+Sons sous licence libre, dans cours/formules/ (coupes : formules_libres.py ; crédits : cours/formules/LISEZ-MOI.md)."""
+import json, re, shutil
 from pathlib import Path
 import numpy as np
 import arabe, timbre_arabe
 from fondre import lire, ecrire, HZ, AR
-H, C = "HisnulMuslimAudio_201510/n{}", "Shahadah/Shahadah.ogg"     # recueil Hisn al-Mouslim (lecteur non nommé) ; shahada seule (lecteur non nommé)
 S1, S2 = "اشهد ان لا اله الا الله", "واشهد ان محمدا رسول الله"
-SALAM = "youtube.com-FsNclDLvupu"      # cours/sons/salam.flac : début de la vidéo youtube.com/watch?v=FsNclDLvupu, licence CC BY
-MU = "audio-cutter-best-adhan-mohamed-tarek-i-mosquee-hassan-ii-maroc-creative-abde/AudioCutter_BEST%20ADHAN%20-%20Mohamed%20Tarek%20I%20Mosqu%C3%A9e%20Hassan%20II%20Maroc%20Cr%C3%A9ative_%20%23Abde.mp3"                # muezzin de Casablanca : ses phrases, voir adhan.py
-FORMULES = {"الله اكبر الله اكبر": (MU, .7, 5, .3, 0, 1, 0), S2[1:]: (C, 3.98, 6.93, .1, 0, 1, 0), "السلام عليكم ورحمة الله وبركاته": (SALAM, 0, 9, .15, 0, 1, 0), S1: (C, .3, 3.55, .1, 0, 1, 0), S2: (C, 3.7, 6.93, .1, 0, 1, 0), S1 + " " + S2: (C, .3, 6.93, .1, 0, 1, 0),
-            "لا اله الا الله": (H.format("245.mp3"), 1.86, 4.7, .4, 0, 1, 0), "بسم الله": (H.format("10.mp3"), .08, 1.96, .4, 0, 1, 0),
-            "يرحمك الله": (H.format("182.mp3"), 1.92, 3.95, .4, 0, 1, 0), "استغفرك واتوب اليك": (H.format("190.mp3"), 6.2, 8.58, .3, 0, 1, 0),
-            S1 + " وحده لا شريك له واشهد ان محمدا عبده ورسوله": (H.format("13.mp3"), .06, 8.62, .4, 0, 1, 0),
-            "اللهم اجعلني من التوابين واجعلني من المتطهرين": (H.format("14.mp3"), .06, 5.68, .4, 0, 1, 0)}
-IQ = "iqamah-ust-baihaqie-al-arief/Iqamah%20Ust%20Baihaqie%20Al-Arief%20.mp3"     # second appel complet, un seul lecteur, voir adhan.py
-# Leçon 10 : toute l'explication de l'appel est faite avec le même muezzin, phrases entières prises entre deux silences
-PAR_LECON = {"lecon10": {S1: (MU, 18.9, 30.6, .4, 0, 1, 0), S2[1:]: (MU, 46.4, 60.4, .4, 0, 1, 0), "حي علي الصلاة": (MU, 75.2, 85.4, .4, 0, 1, 0), "حي علي الفلاح": (MU, 109.1, 117.8, .4, 0, 1, 0),
-                         "لا اله الا الله": (MU, 145.97, 159, .4, 0, 1, 0), "قد قامت الصلاة": (IQ, 30.79, 35.4, .3, 0, 1, 0)}}
-# fichier, début, fin, fondu de sortie ; puis montée douce du volume (de, à, dB) : le lecteur baisse la voix sur le dernier mot
+SALAM = "salam"      # cours/sons/salam.flac : début de la vidéo youtube.com/watch?v=FsNclDLvupu, licence CC BY
+# phrase -> son de cours/formules/ (voix libres, voir formules_libres.py)
+FORMULES = {"السلام عليكم ورحمة الله وبركاته": SALAM, S1: "shahada-1", S2: "shahada-2", S2[1:]: "shahada-2-sans-wa", S1 + " " + S2: "shahada", "لا اله الا الله": "la-ilaha", "بسم الله": "bismillah", "يرحمك الله": "yarhamuka", "استغفرك واتوب اليك": "astaghfiruka",
+            S1 + " وحده لا شريك له واشهد ان محمدا عبده ورسوله": "shahada-longue", "اللهم اجعلني من التوابين واجعلني من المتطهرين": "tawwabin", "الله اكبر": "takbir", "سمع الله لمن حمده": "samia", "اللهم ربنا ولك الحمد": "rabbana", "سبحان ربي العظيم وبحمده": "subhana-rabbi-bihamdih", "اللهم صل علي محمد وعلي ال محمد": "salli", "ربنا اتنا في الدنيا حسنة وفي الاخرة حسنة وقنا عذاب النار": "rabbana-atina",
+            "السلام عليك ايها النبي ورحمة الله وبركاته السلام علينا وعلي عباد الله الصالحين": "salam-prophete", "اللهم اياك نعبد ولك نصلي ونسجد واليك نسعي ونحفد نرجو رحمتك": "qunut-2", "سبحان الله": "subhanallah", "الحمد لله": "hamdulillah",
+            "لا اله الا الله وحده لا شريك له له الملك وله الحمد وهو علي كل شيء قدير": "tahlil", "السلام عليكم": "salam"}
+# Leçon 10 : toute l'explication de l'appel est faite avec le même muezzin
+PAR_LECON = {"lecon10": {"الله اكبر الله اكبر": "adhan-takbir", S1: "adhan-s1", S2[1:]: "adhan-s2", "حي علي الصلاة": "adhan-salah", "حي علي الفلاح": "adhan-falah", "لا اله الا الله": "adhan-la-ilaha"}}
 nu = lambda s: re.sub(r"[^\u0621-\u064a ]", "", re.sub("[أإآٱ]", "ا", s).replace("ى", "ي")).strip()
 def extrait(cle, dossier, table=FORMULES):
-    n, d, f, fondu, m0, m1, db = table[cle]; dossier.mkdir(parents=True, exist_ok=True); p = dossier / n.replace("/", "-")
-    if n == SALAM: p = Path(__file__).resolve().parents[1] / "cours/sons/salam.flac"
-    if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + n], check=True)
-    x = lire(p)[int(d * HZ):int(f * HZ)].copy(); x *= 10 ** (np.interp(np.arange(len(x)) / HZ, [m0, m1], [0, db]) / 20); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(fondu * HZ)
-    x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b) ** 2; return x
+    n = table[cle]; I = Path(__file__).resolve().parents[1] / "cours"
+    if n != "salam" or cle.endswith("عليكم"): return lire(I / f"formules/{n}.flac").copy()
+    x = lire(I / "sons/salam.flac")[:9 * HZ].copy(); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(.15 * HZ); x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b) ** 2; return x
 def lente(p, finale=False):
     """un son de arabe.py, au même niveau que les autres, sans les silences du bord"""
     x = lire(p); f = np.flatnonzero(np.abs(x) > .006); x = x[max(0, f[0] - int(.03 * HZ)):f[-1] + int(.08 * HZ)].copy(); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)); a, b = int(.01 * HZ), int(.05 * HZ)

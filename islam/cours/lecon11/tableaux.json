@@ -1,0 +1,521 @@
+{
+ "numero": 11,
+ "titre": "La prière : debout et incliné",
+ "plan": [
+  "Rappel",
+  "Se préparer",
+  "Debout",
+  "L'inclinaison",
+  "Se relever"
+ ],
+ "recitations": [
+  {
+   "apres": "t09p0",
+   "verset": "001002-001007",
+   "silence": 1.2
+  }
+ ],
+ "phon": {
+  "آمِينَ": "âmîn",
+  "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ": "iyyâka na‘boudou wa iyyâka nasta‘în",
+  "الأَذَان": "al-adhân",
+  "الإِقَامَة": "al-iqâma",
+  "الحَمْدُ لِلَّهِ رَبِّ العَالَمِينَ": "al-hamdou li-Llâhi rabbi l-‘âlamîn",
+  "الرَّحْمَٰنِ الرَّحِيمِ": "ar-Rahmâni r-Rahîm",
+  "الرُّكُوع": "ar-roukoû‘",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الفَاتِحَة": "al-Fâtiha",
+  "القِبْلَة": "al-qibla",
+  "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ": "Allâhoumma rabbanâ wa laka l-hamd",
+  "اهْدِنَا الصِّرَاطَ المُسْتَقِيمَ": "ihdina s-sirâta l-moustaqîm",
+  "ثُمَّ تَقْرَأُ سُورَةً مِنْ طِوَالِ المُفَصَّلِ": "thoumma taqra’ou soûratan min tiwâli l-moufassal",
+  "رَكْعَة": "rak‘a",
+  "رِسَالَة": "Risâla",
+  "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ": "sami‘a Llâhou li-man hamidah",
+  "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ": "sami‘a Llâhou li-man hamidah / Allâhoumma rabbanâ wa laka l-hamd",
+  "سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ": "soubhâna rabbiya l-‘adhîmi wa bi-hamdih",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ": "sirâta lladhîna an‘amta ‘alayhim",
+  "غَيْرِ المَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ": "ghayri l-maghdoûbi ‘alayhim wa la d-dâllîn",
+  "فَتُمَكِّنُ يَدَيْكَ مِنْ رُكْبَتَيْكَ وَتُسَوِّي ظَهْرَكَ مُسْتَوِيًا": "fa-toumakkinou yadayka min roukbatayka wa tousawwî dhahraka moustawiyâ",
+  "قَرَأْتَ جَهْرًا بِأُمِّ القُرْآنِ": "qara’ta jahran bi-oummi l-qour’ân",
+  "كَبَّرْتَ فِي انْحِطَاطِكَ لِلرُّكُوعِ": "kabbarta fi nhitâtika li-r-roukoû‘",
+  "لَا تَسْتَفْتِحْ بِبِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ فِي أُمِّ القُرْآنِ وَلَا فِي السُّورَةِ الَّتِي بَعْدَهَا": "lâ tastaftih bi-bismi Llâhi r-Rahmâni r-Rahîmi fî oummi l-qour’âni wa lâ fi s-soûrati llatî ba‘dahâ",
+  "مَالِكِ يَوْمِ الدِّينِ": "Mâliki yawmi d-dîn",
+  "وَتَرْفَعُ يَدَيْكَ حَذْوَ مَنْكِبَيْكَ أَوْ دُونَ ذَلِكَ": "wa tarfa‘ou yadayka hadhwa mankibayka aw doûna dhâlik",
+  "وَتَسْتَوِي قَائِمًا مُطْمَئِنًّا": "wa tastawî qâ’iman moutma’innâ"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la onzième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 11",
+     "x": "La prière :<br>debout et incliné",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 10"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 10",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot الأَذَان ?",
+     "y": "L'appel à la prière"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Comment s'appelle le second appel, juste avant de prier ?",
+     "y": "الإِقَامَة"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 9, p. 32"
+  },
+  {
+   "p": 2,
+   "h": "Dans quelle direction ?",
+   "e": [
+    {
+     "t": "mot",
+     "q": 2,
+     "a": "القِبْلَة",
+     "f": "la direction de la prière"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 10, p. 34"
+  },
+  {
+   "p": 2,
+   "h": "Les parties de la prière",
+   "e": [
+    {
+     "t": "mot",
+     "q": 2,
+     "a": "رَكْعَة",
+     "f": "une unité de prière"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 10, p. 36"
+  },
+  {
+   "p": 3,
+   "h": "1. La phrase qui ouvre la prière",
+   "e": [
+    {
+     "t": "mot",
+     "q": 2,
+     "a": "اللَّهُ أَكْبَرُ",
+     "f": "Dieu est le plus Grand"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« Seule cette formule est suffisante et valable. »"
+    },
+    {
+     "t": "rep",
+     "q": 6
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "2. Les mains",
+   "g": [
+    [
+     "takbir",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَتَرْفَعُ يَدَيْكَ حَذْوَ مَنْكِبَيْكَ أَوْ دُونَ ذَلِكَ",
+     "f": "On lève « ses deux mains à la hauteur des épaules », ou un peu plus bas"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Et les bras, ensuite ? Le chapitre n'en parle pas."
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "3. La première sourate du Coran",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "قَرَأْتَ جَهْرًا بِأُمِّ القُرْآنِ",
+     "f": "« il récitera à haute voix le chapitre initial »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "4. On commence directement",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "لَا تَسْتَفْتِحْ بِبِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ<br>فِي أُمِّ القُرْآنِ وَلَا فِي السُّورَةِ الَّتِي بَعْدَهَا",
+     "f": "« sans le faire précéder, non plus que la sourate qui suit, de la formule » : au nom de Dieu…"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Écoute la sourate",
+   "e": [
+    {
+     "t": "appel",
+     "q": 0,
+     "k": "r001002-001007",
+     "m": [
+      [
+       "الحَمْدُ لِلَّهِ رَبِّ العَالَمِينَ",
+       1.0,
+       "Louange à Allah, Seigneur de l'univers"
+      ],
+      [
+       "الرَّحْمَٰنِ الرَّحِيمِ",
+       7.1,
+       "Le Tout Miséricordieux, le Très Miséricordieux"
+      ],
+      [
+       "مَالِكِ يَوْمِ الدِّينِ",
+       11.9,
+       "Maître du Jour de la rétribution"
+      ],
+      [
+       "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+       16.7,
+       "C'est Toi [Seul] que nous adorons, et c'est Toi [Seul] dont nous implorons secours"
+      ],
+      [
+       "اهْدِنَا الصِّرَاطَ المُسْتَقِيمَ",
+       24.2,
+       "Guide-nous dans le droit chemin"
+      ],
+      [
+       "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+       30.5,
+       "le chemin de ceux que Tu as comblés de faveurs"
+      ],
+      [
+       "غَيْرِ المَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+       34.9,
+       "non pas de ceux qui ont encouru Ta colère, ni des égarés"
+      ]
+     ]
+    }
+   ],
+   "s": "Coran, sourate 1, versets 2 à 7. Trad. M. Hamidullah"
+  },
+  {
+   "p": 3,
+   "h": "5. Le mot de la fin",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "آمِينَ",
+     "f": "Réponds-nous !"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« s'il prie seul ou derrière un imam, et il prononcera ce mot à voix basse »"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "6. Une autre sourate",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "ثُمَّ تَقْرَأُ سُورَةً مِنْ طِوَالِ المُفَصَّلِ",
+     "f": "« Puis, le fidèle récitera une sourate d'entre les sourates longues »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Cette sourate sera récitée à haute voix. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "7. L'inclinaison",
+   "g": [
+    [
+     "ruku",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "كَبَّرْتَ فِي انْحِطَاطِكَ لِلرُّكُوعِ",
+     "f": "« en se penchant pour faire l'inclinaison »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Le mot arabe : الرُّكُوع"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La bonne position",
+   "g": [
+    [
+     "ruku2",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "فَتُمَكِّنُ يَدَيْكَ مِنْ رُكْبَتَيْكَ<br>وَتُسَوِّي ظَهْرَكَ مُسْتَوِيًا",
+     "f": "« De ses deux mains, il saisira ses genoux en ayant soin de ne pas voûter le dos »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« de ne pas lever ni baisser la tête et en écartant les bras des côtés du corps »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Que dit-on, incliné ?",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ",
+     "f": "« Gloire à mon Seigneur, le Très Grand !<br>Que Sa louange soit proclamée ! »"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "8. Se relever",
+   "g": [
+    [
+     "releve",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+     "f": "« Dieu écoute celui qui le loue »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Puis on répond",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ",
+     "f": "« Ô mon Dieu, notre Seigneur, à toi la louange ! »"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Qui dit quoi ?",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ<br>اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ",
+     "f": "Tu pries seul",
+     "s": "les deux phrases"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+     "f": "Tu es l'imam",
+     "s": "la première seulement"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ",
+     "f": "Tu pries derrière un imam",
+     "s": "la seconde seulement"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Une pause, debout",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَتَسْتَوِي قَائِمًا مُطْمَئِنًّا",
+     "f": "« une immobilité sereine et soutenue »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Tout, dans l'ordre",
+   "e": [
+    {
+     "t": "gril",
+     "q": 0,
+     "m": [
+      [
+       "takbir",
+       1,
+       0,
+       "1. On entre"
+      ],
+      [
+       "debout",
+       2,
+       0,
+       "2. On récite"
+      ],
+      [
+       "ruku2",
+       3,
+       0,
+       "3. On s'incline"
+      ],
+      [
+       "debout",
+       4,
+       0,
+       "4. On se relève"
+      ]
+     ]
+    }
+   ],
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 10, p. 33-34"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quelle phrase ouvre la prière ?",
+     "y": "اللَّهُ أَكْبَرُ"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Quelle sourate récite-t-on en premier ?",
+     "y": "الفَاتِحَة"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Comment est le dos quand on s'incline ?",
+     "y": "Bien droit"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 10, p. 33"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Réécouter la première sourate, chaque jour"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "S'entraîner : debout, incliné, debout"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 12",
+     "x": "Chapitre 10, suite : la prosternation"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 33-34. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

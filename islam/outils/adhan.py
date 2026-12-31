@@ -1,25 +1,21 @@
-"""L'appel à la prière par un seul muezzin : deux takbîr au début comme dans la Risâla (chapitre 9), chaque attestation deux fois.
-Les phrases sont celles d'un vrai muezzin (formules.MU) ; son appel d'origine a quatre takbîr au début et un autre ordre. Coupes dans les silences seulement.
-Le son reste hors du dépôt. Second appel (iqâma) : un seul lecteur, sans coupe, sauf « قد قامت الصلاة » qu'il dit deux fois et le livre une seule.
-Usage : python adhan.py dossier   -> dossier/adhan-v2.flac et iqama-v2.flac ; affiche le début de chaque ligne"""
-import subprocess, sys
+#!/usr/bin/env python3
+"""L'appel à la prière par Aaqib Azeez (domaine public, CC0) : deux takbîr au début comme dans la Risâla (chapitre 9), chaque attestation deux fois.
+Son appel d'origine dit deux fois la ligne des deux takbîr : une est retirée. Coupes dans les silences seulement.
+Second appel (iqâma) : les mêmes phrases, une fois chacune ; « قد قامت الصلاة », absent de l'appel, est dit par la voix arabe du cours.
+Usage : python adhan.py adhan.mp3   -> cours/recitations/adhan.flac et iqama.flac ; affiche le début de chaque ligne"""
+import sys
 from pathlib import Path
 import numpy as np
-from formules import MU, IQ, HZ, lire
+import timbre_arabe
 from fondre import ecrire
-P = dict(T=(.7, 5.4), A=(18.9, 30.6), B=(31.3, 45.8), C=(46.4, 60.4), D=(60.7, 75), H=(75.2, 85.4), I=(85.6, 109), F=(109.1, 117.8), G=(117.9, 138), Z=(138.1, 160))
-LIGNES = [("T", 0), ("AB", 0), ("CD", 0), ("HI", 0), ("FG", 0), ("Z", 0)]     # chaque attestation deux fois, comme le muezzin ; la reprise du livre est expliquée, pas jouée (choix du propriétaire)
-def fabriquer(dossier):
-    x = lire(dossier / MU.replace("/", "-")); y, debuts = [], []
-    for l, db in LIGNES:
-        debuts.append(round(sum(map(len, y)) / HZ, 2))
-        for k in l:
-            a, b = P[k]; z = x[int(a * HZ):int(b * HZ)].copy() * 10 ** (db / 20); n = int(.05 * HZ), int(.4 * HZ); z[:n[0]] *= np.linspace(0, 1, n[0]); z[-n[1]:] *= np.linspace(1, 0, n[1]) ** 2; y.append(z)
-    y = np.concatenate(y); y *= .09 / np.sqrt(np.mean(y[np.abs(y) > .1 * np.abs(y).max()] ** 2)); y *= min(1, .95 / np.abs(y).max()); ecrire(dossier / "adhan-v2.flac", y); return debuts, len(y) / HZ
-def iqama(dossier):
-    p = dossier / IQ.replace("/", "-")
-    if not p.exists(): subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", str(p), "https://archive.org/download/" + IQ], check=True)
-    x = lire(p); m = []
-    for a, b in ((.45, 27), (30.79, 49.6)): z = x[int(a * HZ):int(b * HZ)].copy(); n = int(.01 * HZ), int(.3 * HZ); z[:n[0]] *= np.linspace(0, 1, n[0]); z[-n[1]:] *= np.linspace(1, 0, n[1]); m.append(z)
-    y = np.concatenate(m); y *= .09 / np.sqrt(np.mean(y[np.abs(y) > .1 * np.abs(y).max()] ** 2)); y *= min(1, .95 / np.abs(y).max()); ecrire(dossier / "iqama-v2.flac", y); return len(y) / HZ
-if __name__ == "__main__": print(*fabriquer(Path(sys.argv[1])), iqama(Path(sys.argv[1])))
+from formules import HZ, lire, lente
+I = Path(__file__).resolve().parents[1] / "cours"; R = I / "recitations"
+LIGNES = [(.55, 5.6), (11.4, 27.2), (28.75, 46.2), (47.75, 59.5), (60.1, 70.9), (71.9, 85.2)]
+niveau = lambda y: y * .09 / np.sqrt(np.mean(y[np.abs(y) > .1 * np.abs(y).max()] ** 2))
+def coller(M, pause):
+    y, d = [], []
+    for z in M: z = z.copy(); n = int(.03 * HZ), int(.2 * HZ); z[:n[0]] *= np.linspace(0, 1, n[0]); z[-n[1]:] *= np.linspace(1, 0, n[1]) ** 1.5; d.append(round(sum(map(len, y)) / HZ, 2)); y += [z, np.zeros(int(pause * HZ), np.float32)]
+    y = np.concatenate(y); return y * min(1, .95 / np.abs(y).max()), d
+if __name__ == "__main__":
+    x = niveau(lire(sys.argv[1])); y, d = coller([x[int(a * HZ):int(b * HZ)] for a, b in LIGNES], .4); ecrire(R / "adhan.flac", y); print("adhan", d, round(len(y) / HZ, 1))
+    F = lambda n: lire(I / f"formules/adhan-{n}.flac"); y, d = coller([F("takbir"), F("s1"), F("s2"), F("salah"), F("falah"), lente(timbre_arabe.fichier("قَدْ قَامَتِ الصَّلَاةُ")), F("takbir"), F("la-ilaha")], .35); ecrire(R / "iqama.flac", y); print("iqama", d, round(len(y) / HZ, 1))

@@ -1,0 +1,410 @@
+{
+ "numero": 13,
+ "titre": "Terminer la prière",
+ "plan": [
+  "Rappel",
+  "S'asseoir",
+  "Les mots",
+  "Le salut",
+  "Après la prière"
+ ],
+ "recitations": [],
+ "phon": {
+  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ": "ach-hadou an lâ ilâha illa Llâhou wahdahou lâ charîka lah, wa ach-hadou anna Mouhammadan ‘abdouhou wa rasoûlouh",
+  "إِبْرَاهِيم": "Ibrâhîm",
+  "التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ": "at-tahiyyâtou li-Llâh, az-zâkiyâtou li-Llâh, at-tayyibâtou s-salawâtou li-Llâh",
+  "التَّشَهُّد": "at-tachahhoud",
+  "الحَمْدُ لِلَّهِ": "al-hamdou li-Llâh",
+  "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ": "as-salâmou ‘alayka ayyouha n-nabiyyou wa rahmatou Llâhi wa barakâtouh, as-salâmou ‘alaynâ wa ‘alâ ‘ibâdi Llâhi s-sâlihîn",
+  "السَّلَامُ عَلَيْكُمْ": "as-salâmou ‘alaykoum",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "السُّجُود": "as-soujoûd",
+  "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ": "Allâhoumma salli ‘alâ Mouhammadin wa ‘alâ âli Mouhammad",
+  "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ": "rabbanâ âtinâ fi d-dounyâ hasanatan wa fi l-âkhirati hasanatan wa qinâ ‘adhâba n-nâr",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَ اللَّهِ": "soubhâna Llâh",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "عَلَيْهِ السَّلَام": "‘alayhi s-salâm",
+  "فَإِنْ سَلَّمْتَ بَعْدَ هَذَا أَجْزَأَكَ": "fa-in sallamta ba‘da hâdhâ ajza’ak",
+  "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ": "lâ ilâha illa Llâhou wahdahou lâ charîka lah, lahou l-moulkou wa lahou l-hamd, wa houwa ‘alâ koulli chay’in qadîr",
+  "مُحَمَّد": "Mouhammad",
+  "وَأَمَّا المَأْمُومُ فَيُسَلِّمُ وَاحِدَةً يَتَيَامَنُ بِهَا قَلِيلًا": "wa amma l-ma’moûmou fa-yousallimou wâhidatan yatayâmanou bihâ qalîlâ",
+  "وَلَا تَقْعُدْ عَلَى رِجْلِكَ اليُسْرَى": "wa lâ taq‘oud ‘alâ rijlika l-yousrâ",
+  "وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ": "wa yaqbidou asâbi‘a yadihi l-youmnâ wa yabsoutou s-sabbâba"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la treizième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 13",
+     "x": "Terminer la prière",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 10"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 12",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Comment s'appelle la prosternation ?",
+     "y": "السُّجُود"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Combien de fois se prosterne-t-on dans chaque tour ?",
+     "y": "Deux fois"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34"
+  },
+  {
+   "p": 2,
+   "h": "1. La dernière position",
+   "g": [
+    [
+     "assisF",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَلَا تَقْعُدْ عَلَى رِجْلِكَ اليُسْرَى",
+     "f": "« en évitant de s'asseoir sur le pied gauche »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pied droit dressé, « la partie inférieure des orteils reposant sur le sol »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "2. Les mains",
+   "g": [
+    [
+     "index",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ",
+     "f": "« Il fermera les doigts de la main droite et il allongera l'index »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Il étendra la main gauche sur la cuisse gauche »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "التَّشَهُّد",
+     "f": "les paroles que l'on dit assis"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 10, p. 35"
+  },
+  {
+   "p": 3,
+   "h": "Le début",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ",
+     "f": "« Les salutations sont destinées à Dieu, les œuvres pies sont pour Dieu ainsi que les pieuses paroles et les prières. »"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La suite",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+     "f": "« Que le Salut soit sur toi, ô Prophète, ainsi que miséricorde de Dieu et ses bénédictions ! Que le Salut soit sur nous et sur les bons serviteurs de Dieu ! »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "L'attestation de foi",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+     "f": "« Je témoigne qu'il n'y a d'autre divinité que Dieu unique et qu'Il n'a point d'associé. Je témoigne que Muhammad est son serviteur et son Envoyé »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "C'est suffisant",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَإِنْ سَلَّمْتَ بَعْدَ هَذَا أَجْزَأَكَ",
+     "f": "« Si, après cela, le fidèle dit le salut final, cela est valable et suffisant. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Une prière pour le Prophète",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
+     "f": "Ô mon Dieu, bénis Muhammad et la famille de Muhammad"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Début de la formule, traduit de l'arabe"
+  },
+  {
+   "p": 3,
+   "h": "Une demande pour ici et pour après",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+     "f": "Seigneur, donne-nous une belle part ici-bas, une belle part dans l'au-delà, et protège-nous du châtiment du feu"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Paroles du Coran, sourate 2, verset 201. Traduit de l'arabe"
+  },
+  {
+   "p": 4,
+   "h": "Le salut, quand on prie seul",
+   "g": [
+    [
+     "salamD",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "السَّلَامُ عَلَيْكُمْ",
+     "f": "« Que le salut soit sur vous »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« une fois seulement »… « il tournera légèrement la tête à droite »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le salut, derrière un imam",
+   "g": [
+    [
+     "salamD",
+     0
+    ],
+    [
+     "salamF",
+     1
+    ],
+    [
+     "salamG",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "وَأَمَّا المَأْمُومُ فَيُسَلِّمُ وَاحِدَةً يَتَيَامَنُ بِهَا قَلِيلًا",
+     "f": "« une fois en tournant légèrement la tête à droite »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« une deuxième fois en réponse à l'imam et droit devant lui »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Et il répond « au fidèle placé à sa gauche et qui le lui a adressé »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Un autre avis : à droite, puis à gauche",
+   "g": [
+    [
+     "salamD",
+     1
+    ],
+    [
+     "salamG",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Beaucoup de musulmans font deux saluts, même seuls"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Un compagnon, Saad, a vu le Prophète saluer à droite et à gauche"
+    }
+   ],
+   "s": "Hadith rapporté par Mouslim, n° 582"
+  },
+  {
+   "p": 5,
+   "h": "Après la prière",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "سُبْحَانَ اللَّهِ",
+     "f": "« Gloire à Dieu ! »",
+     "s": "33 fois"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "الحَمْدُ لِلَّهِ",
+     "f": "« Louange à Dieu ! »",
+     "s": "33 fois"
+    },
+    {
+     "t": "lig",
+     "q": 5,
+     "a": "اللَّهُ أَكْبَرُ",
+     "f": "Dieu est le plus Grand",
+     "s": "33 fois"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La centième",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "f": "« Il n'y a d'autre divinité que Dieu unique ; il n'a point d'associé.<br>À Lui le Royaume ; à Lui la louange. Il est tout-Puissant »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quel doigt allonge-t-on, assis ?",
+     "y": "L'index de la main droite"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que dit-on pour sortir de la prière ?",
+     "y": "السَّلَامُ عَلَيْكُمْ"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Combien de fois dit-on chaque petite phrase après la prière ?",
+     "y": "Trente-trois fois"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 10, p. 35-36"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Apprendre les paroles que l'on dit assis, partie par partie"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Revoir les gestes des leçons 11 et 12"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 14",
+     "x": "Chapitre 10, suite : les cinq prières, une par une"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35-37. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}
