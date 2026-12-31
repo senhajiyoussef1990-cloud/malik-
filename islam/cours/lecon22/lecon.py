@@ -61,7 +61,7 @@ tb(5, "Une tombe simple", C % "51-52", [
  ("Quelle phrase dit-on près d'un mourant ?", "لَا إِلَٰهَ إِلَّا اللَّهُ", "Quelle est la phrase que l'on dit près d'un mourant ?", "لَا إِلَٰهَ إِلَّا اللَّهُ."),
  ("Peut-on pleurer ?", "Oui, sans crier", "Quand on perd quelqu'un, peut-on pleurer ?", "Oui, mais sans pousser de cris."),
  ("Comment est une tombe ?", "Simple", "Comment doit être une tombe ?", "Elle doit rester simple.")],
- [("Dire du bien d'une personne que l'on a perdue", "Pense à une personne que tu as perdue, et demande à Dieu de lui faire du bien."),
+ [("Demander à Dieu du bien pour une personne perdue", "Pense à une personne que tu as perdue, et demande à Dieu de lui faire du bien."),
   ("Parler de ce sujet avec sa famille, calmement", "Et parle de ce sujet avec ta famille, calmement.")],
  ("Chapitres 21 et 22 : la prière pour le défunt", "Dans la leçon vingt-trois, tu apprendras la prière pour le défunt."), "رِسَالَة, chapitres 20 à 22, p. 50-54")
 SOURCES = sources("chapitre 20", ["وَيُلَقَّنُ لَا إِلَهَ إِلَّا اللَّهُ عِنْدَ المَوْتِ", "وَقَدْ كُفِّنَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي ثَلَاثَةِ أَثْوَابٍ بِيضٍ"])

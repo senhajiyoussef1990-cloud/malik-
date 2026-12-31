@@ -25,7 +25,7 @@ tb(2, "C'est une obligation", C % "55-56", [
 tb(3, "Regarder la lune", C % 55, [
  cit(1, "يُصَامُ لِرُؤْيَةِ الهِلَالِ وَيُفْطَرُ لِرُؤْيَتِهِ", "yousâmou li-rou’yati l-hilâli wa youftarou li-rou’yatih", "« On commence le jeûne à la vue de la nouvelle lune »"),
  pt(2, "« que le mois soit de trente ou de vingt-neuf jours »"),
- pt(3, "Caché par des nuages : « on compte trente jours »")], [
+ pt(3, "Nuages : « on compte trente jours »")], [
  "Troisième partie. Quel jour commence le Ramadan ?",
  "On regarde le ciel. Quand on voit le fin croissant de la nouvelle lune, le jeûne commence. Et il finit de la même façon.",
  "Le mois a donc vingt-neuf jours, ou trente.",
