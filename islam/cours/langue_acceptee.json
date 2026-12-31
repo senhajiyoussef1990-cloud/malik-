@@ -63,5 +63,22 @@
  "FR_SPELLING_RULE.*'menstruiforme'",
  "VIRG_NON_TROUVEE.*S'il le veut, il se lavera",
  "CEST_CE_SONT.*Nouer ses cheveux",
- "REP_SEULEMENT.*Se borner à ce lavage"
+ "REP_SEULEMENT.*Se borner à ce lavage",
+ "PLACE_ADJ.*(sourates? (courtes?|longues?)|forme longue)",
+ "REP_SEULEMENT",
+ "'(takbir|takbîr|ruku2?|sujudMains|debout2?|assis|qibla|tašahhud|rak'a|Qadr|ṣubḥ|fajr|witr)'",
+ "\"rak'a\"",
+ "voyelle manquante sur [وي] \\| (السُّورَةِ|الدِّينِ|الضَّالِّينَ|وَالرُّوحُ)",
+ "PAS_DE_VIRGULE.*(Une boussole, ou|le long du corps, ou|et ton nez aussi|un djinn, ou)",
+ "BARBARISME_TU.*Une boussole",
+ "que Tu as comblés",
+ "mot répété \\| .*nous nous (écartons|prosternons)",
+ "VIRGULE_DEBUT.*Puis tu (te prosternes|refais)",
+ "ونحفد",
+ "الجد' dans ونخاف",
+ "REPEATEDWORDS_BOUGER",
+ "ACCORD_COULEUR.*'pies'",
+ "'له له' dans",
+ "'الجلسة' dans",
+ "'هيأة' dans"
 ]

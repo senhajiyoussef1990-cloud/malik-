@@ -4,10 +4,10 @@ PLAN = ['Rappel', 'Autour des cinq prières', 'Avant de dormir', 'La nuit', 'À 
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C = "رِسَالَة, chapitre 10, p. %s. " + B
 SAL, BI = "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
-FALAQ = [["قُلْ أَعُوذُ بِرَبِّ الفَلَقِ", 0.7, "Dis: «Je cherche protection auprès du Seigneur de l'aube naissante"], ["مِنْ شَرِّ مَا خَلَقَ", 5.7, "contre le mal des êtres qu'Il a créés"],
- ["وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ", 10.6, "contre le mal de l'obscurité quand elle s'approfondit"], ["وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ", 17.3, "contre le mal de celles qui soufflent [les sorcières] sur les nœuds"], ["وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ", 24.8, "et contre le mal de l'envieux quand il envie»"]]
-NAS = [["قُلْ أَعُوذُ بِرَبِّ النَّاسِ", 0.5, "Dis: «Je cherche protection auprès du Seigneur des hommes"], ["مَلِكِ النَّاسِ", 6.4, "Le Souverain des hommes"], ["إِلَٰهِ النَّاسِ", 10.6, "Dieu des hommes"],
- ["مِنْ شَرِّ الوَسْوَاسِ الخَنَّاسِ", 15.1, "contre le mal du mauvais conseiller, furtif"], ["الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ", 23.0, "qui souffle le mal dans les poitrines des hommes"], ["مِنَ الجِنَّةِ وَالنَّاسِ", 30.8, "qu'il (le conseiller) soit un djinn, ou un être humain»"]]
+FALAQ = [["قُلْ أَعُوذُ بِرَبِّ الفَلَقِ", 0.7, "Dis : Je cherche protection auprès du Seigneur de l'aube naissante"], ["مِنْ شَرِّ مَا خَلَقَ", 5.7, "contre le mal des êtres qu'Il a créés"],
+ ["وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ", 10.6, "contre le mal de l'obscurité quand elle s'approfondit"], ["وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ", 17.3, "contre le mal de celles qui soufflent [les sorcières] sur les nœuds"], ["وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ", 24.8, "et contre le mal de l'envieux quand il envie"]]
+NAS = [["قُلْ أَعُوذُ بِرَبِّ النَّاسِ", 0.5, "Dis : Je cherche protection auprès du Seigneur des hommes"], ["مَلِكِ النَّاسِ", 6.4, "Le Souverain des hommes"], ["إِلَٰهِ النَّاسِ", 10.6, "Dieu des hommes"],
+ ["مِنْ شَرِّ الوَسْوَاسِ الخَنَّاسِ", 15.1, "contre le mal du mauvais conseiller, furtif"], ["الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ", 23.0, "qui souffle le mal dans les poitrines des hommes"], ["مِنَ الجِنَّةِ وَالنَّاسِ", 30.8, "qu'il (le conseiller) soit un djinn, ou un être humain"]]
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a=BI, f="Bienvenue dans la quinzième leçon")], d=[
  (SAL + ".", .5),

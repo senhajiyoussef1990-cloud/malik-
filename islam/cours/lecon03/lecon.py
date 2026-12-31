@@ -1,4 +1,4 @@
-# Leçon 3. Mêmes règles : tout vient du livre, avec la page. Versets : Aaqib Azeez. Shahada : lecteur humain, archive.org « Shahadah » (outils/formules.py).
+# Leçon 3. Mêmes règles : tout vient du livre, avec la page. Versets : Aaqib Azeez. Shahada : iSurrender, CC BY-SA (outils/formules.py).
 NUMERO, TITRE = 3, "La parole de Dieu et ses envoyés"
 PLAN = ["Rappel", "La parole de Dieu", "Les envoyés", "Le dernier Prophète", "La shahada"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
@@ -103,7 +103,7 @@ dict(p=5, h="La seconde moitié", e=[
  ("وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 6.0)]),
 dict(p=5, h="La shahada complète", e=[
  dict(t="mot", q=1, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ", f="Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est le Messager de Dieu")],
- s="رِسَالَة, chapitre 9, p. 32. Lecture humaine : archive.org, « Shahadah »", d=[
+ s="رِسَالَة, chapitre 9, p. 32. Voix : iSurrender (CC BY-SA)", d=[
  ("Maintenant, les deux moitiés ensemble. Écoute, puis répète.", .6),
  ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 9.0),
  ("Encore une fois.", .5),

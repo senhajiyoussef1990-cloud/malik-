@@ -111,7 +111,7 @@ Et si ma faute est trop grande ? Ne désespère jamais de la miséricorde de Die
 
 Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi. À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
 
-*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
+*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)*
 
 **Vérifions**
 

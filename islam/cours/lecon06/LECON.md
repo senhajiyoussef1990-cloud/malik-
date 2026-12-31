@@ -165,13 +165,13 @@ Bravo, tu connais maintenant les sept gestes ! Mais est-ce qu'ils sont tous obli
 
 Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé. Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.
 
-*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)*
 
 **Une demande à Dieu**
 
 Tu peux ajouter une demande à Dieu. Certains savants la recommandent. Écoute. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ. Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. » Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.
 
-*Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi. Lecture humaine : archive.org, « Hisnul Muslim »*
+*Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)*
 
 **On recommence ensemble**
 

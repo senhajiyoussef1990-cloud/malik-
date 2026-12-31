@@ -97,7 +97,7 @@ dict(p=5, h="Ne jamais désespérer", e=[
  ("Quoi que tu aies fait, tu peux toujours revenir vers lui.", 0.9)]),
 dict(p=5, h="Demander pardon", e=[
  dict(t="mot", q=1, a="أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ", f="« Je sollicite ton pardon et t'adresse ma repentance »"), dict(t="rep", q=2)],
- s="رِسَالَة, chapitre 43, p. 132. " + B + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
+ s="رِسَالَة, chapitre 43, p. 132. " + B + ". Voix : Muhammad Jumah, OpenDua (CC BY)", d=[
  ("Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.", 0.5),
  ("أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi.", 0.8),
  ("À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.", 4.5),

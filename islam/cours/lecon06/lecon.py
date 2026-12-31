@@ -168,14 +168,14 @@ dict(p=4, h="Deux sortes de gestes", e=[
  ("Et si tu te laves moins de trois fois ? C'est valable, si tu le fais parfaitement.", 0.9)]),
 dict(p=5, h="La parole d'après", e=[
  dict(t="mot", q=1, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu seul<br>et qu'il n'a point d'associé ; je témoigne que Muhammad<br>est son serviteur et son Envoyé »")],
- s=C4 % 27 + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
+ s=C4 % 27 + ". Voix : Muhammad Jumah, OpenDua (CC BY)", d=[
  ("Cinquième partie. Tu as fini de te laver ? Il te reste une belle parole à dire. C'est la شَهَادَة, dans une forme plus longue. Écoute, puis répète.", 0.6),
  ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 10),
  ("Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé.", 0.7),
  ("Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.", 0.9)]),
 dict(p=5, h="Une demande à Dieu", e=[
  dict(t="mot", q=1, a="اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ<br>وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ", f="« fais que je sois du nombre des repentants et des purifiés »")],
- s=C4 % "27-28" + ". Lecture humaine : archive.org, « Hisnul Muslim »", d=[
+ s=C4 % "27-28" + ". Voix : Muhammad Jumah, OpenDua (CC BY)", d=[
  ("Tu peux ajouter une demande à Dieu. Certains savants la recommandent. Écoute.", 0.5),
  ("اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.", 0.9),
  ("Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. »", 0.6),

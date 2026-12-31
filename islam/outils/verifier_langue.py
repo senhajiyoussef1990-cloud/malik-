@@ -12,7 +12,7 @@ def textes(o, cle=""):
     if isinstance(o, str): yield cle, o
     elif isinstance(o, dict):
         for k, v in o.items():
-            if k not in ("phon", "recitations", "t", "verset", "k"): yield from textes(v, k)
+            if k not in ("phon", "recitations", "t", "verset", "k", "g"): yield from textes(v, k)
     elif isinstance(o, list):
         for v in o: yield from textes(v, cle)
 def arabe(l, ou, x):

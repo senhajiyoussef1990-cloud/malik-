@@ -105,7 +105,7 @@ Puis la seconde moitié. Répète. وَأَشْهَدُ أَنَّ مُحَمَ�
 
 Maintenant, les deux moitiés ensemble. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 9 s] Encore une fois. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 9 s]
 
-*Source : رِسَالَة, chapitre 9, p. 32. Lecture humaine : archive.org, « Shahadah »*
+*Source : رِسَالَة, chapitre 9, p. 32. Voix : iSurrender (CC BY-SA)*
 
 **Où l'entend-on ?**
 
