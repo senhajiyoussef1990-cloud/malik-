@@ -55,6 +55,7 @@ for n, (titre, intro, points, coran, cles) in L.items():
     if src - isur - {F.SALAM}: cr.append("Invocations : Recitation by Muhammad Jumah for OpenDua (opendua.org/licence/audio), licence CC BY 4.0, creativecommons.org/licenses/by/4.0 (extraits coupés et mis au même volume).")
     if isur: cr.append("Shahada : « Shahadah.ogg » par iSurrender, Wikimedia Commons, licence CC BY-SA 3.0, creativecommons.org/licenses/by-sa/3.0 (extraits coupés et mis au même volume). Cette vidéo est partagée sous la même licence, CC BY-SA 3.0.")
     if n == 10: cr.append("Appel à la prière : « The Adhan - Muslim Call to Prayer » par Aaqib Azeez, Wikimedia Commons, domaine public, CC0. Phrases remises dans l'ordre du livre.")
+    if re.search("سُبْحَانَهُ|صَلَّى", (I / f"cours/lecon{n:02}/segments.json").read_text()): cr.append("Formules de respect : corpus ClArTTS (Kulkarni et al., MBZUAI), d'après un livre audio LibriVox, licence CC BY 4.0, creativecommons.org/licenses/by/4.0 (extraits coupés, timbre de voix changé).")
     if n == 13: cr.append("Deux saluts à la fin de la prière : hadith rapporté par Mouslim, n° 582.")
     if n in (6, 7, 8): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
     if n > 8: cr.append("Dessins : créations originales.")

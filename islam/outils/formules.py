@@ -20,6 +20,13 @@ def extrait(cle, dossier, table=FORMULES):
     n = table[cle]; I = Path(__file__).resolve().parents[1] / "cours"
     if n != "salam" or cle.endswith("عليكم"): return lire(I / f"formules/{n}.flac").copy()
     x = lire(I / "sons/salam.flac")[:9 * HZ].copy(); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .1 * np.abs(x).max()] ** 2)); a, b = int(.02 * HZ), int(.15 * HZ); x[:a] *= np.linspace(0, 1, a); x[-b:] *= np.linspace(1, 0, b) ** 2; return x
+def respect(m, avant, apres):
+    """« اللَّهُ سُبْحَانَهُ وَتَعَالَى » et « مُحَمَّد صَلَّى… » : vrai lecteur (ClArTTS, CC BY 4.0), d'un seul souffle, avec le timbre de la voix française. None si le texte n'en est pas une."""
+    son = lambda n: lire(Path(__file__).resolve().parents[1] / f"cours/formules/{n}.flac").copy(); k = int(.36 * HZ); c = nu(m); suivi = lambda t: bool(t and AR.search(t) and nu(t).startswith("سبحانه"))
+    if c == "الله" and suivi(apres): return son("allah-subhanahu")[:k]
+    if c == "سبحانه وتعالي": return son("allah-subhanahu")[k:]
+    if c.endswith("صلي الله عليه وسلم"):
+        return son("muhammad-salla")[0 if c.startswith("محمد") else int(.49 * HZ):]
 def lente(p, finale=False):
     """un son de arabe.py, au même niveau que les autres, sans les silences du bord"""
     x = lire(p); f = np.flatnonzero(np.abs(x) > .006); x = x[max(0, f[0] - int(.03 * HZ)):f[-1] + int(.08 * HZ)].copy(); x *= .09 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)); a, b = int(.01 * HZ), int(.05 * HZ)
@@ -38,9 +45,10 @@ def humaines(voix, dossier, tmp):
         x = lire(voix / f"{s['id']}.flac"); C = s.get("coupes") or [[A[0], 0, len(x)]]; y, t, mots, coupes, humain, rang = [], 0, [], [], [], -1
         for i, ((a, d, f), l, m) in enumerate(zip(C, g, T, strict=True)):
             assert a == A[i], s["id"]
-            if y: y.append(np.zeros(int((.04 if a and A[i - 1] and arabe.RESPECT.search(m) else .3) * HZ), np.float32)); t += len(y[-1])
+            if y: y.append(np.zeros(int((0 if a and A[i - 1] and arabe.RESPECT.search(m) else .3) * HZ), np.float32)); t += len(y[-1])
             c = nu(m) if a else None; rang += not (a and i and A[i - 1])                # fondre.py réunit deux morceaux arabes voisins
             if c in F: z = extrait(c, dossier, F); humain.append(rang); fait += 1
+            elif a and (r := respect(m, T[i - 1] if i else '', T[i + 1] if i + 1 < len(T) else '')) is not None: z = r
             elif a and c != "الله": z = lente(timbre_arabe.fichier(m), m.strip(" ،").endswith("ة") and len(m.split()) < 3); lents += 1             # le nom de Dieu seul garde la voix choisie
             else: z = x[d:f]
             k = len(z) / HZ * (.75 if c in F else .9)
