@@ -19,6 +19,9 @@ def run(*a): subprocess.run(list(a), check=True)
 def son(f, d=None): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '2', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
 def rms(x): return np.sqrt((x ** 2).mean()) + 1e-9
 COUPE_VOIX = {}
+for k_, e_ in ET.items():   # « Voici X, numéro N des … » n'est plus dit dans l'accroche : la séquence annonce déjà le numéro et le prénom (demande de l'utilisateur)
+    j_ = [j for j, m in enumerate(e_['mots']) if m[2].lower().startswith('voici')] if k_.endswith('_accroche') else []
+    if j_: e_['duree'] = min(e_['mots'][j_[-1]][0] - .05, e_['mots'][j_[-1] - 1][1] + .45) - .35; e_['mots'] = e_['mots'][:j_[-1]]
 def parle(cle, d, mus, t0):   # voix neuve + musique très basse, au même niveau que la séquence
     v = son(SOLO + cle + '.mp3')[int(COUPE_VOIX.get(cle, 0) * sr):].copy(); v[:480] *= np.linspace(0, 1, 480)[:, None]; o = np.zeros((int(d * sr), 2), np.float32); i = int(.4 * sr); n = min(len(v), len(o) - i); o[i:i + n] = v[:n] * (10 ** (-20.5 / 20) / rms(v)); m = son(SB + f'musique_libre/{mus}.mp3')[int(t0 * sr):int(t0 * sr) + len(o)]; m = m * (10 ** (-33 / 20) / rms(m)); k = int(.4 * sr); m[:k] *= np.linspace(0, 1, k)[:, None]; m[-k:] *= np.linspace(1, 0, k)[:, None]; o[:len(m)] += m; return np.clip(o, -.98, .98)
 def temps(t): t = max(0, t); return f'{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}'

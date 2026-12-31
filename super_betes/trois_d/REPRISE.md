@@ -19,3 +19,5 @@ Commande de reprise de chaque machine : `rendus/REPRISE_<animal>.md` sur sa bran
 **Ne pas supprimer les branches `rendu-temp-*`** avant la fin de l'épisode 4.
 
 **Atelier de la session principale :** disque limité (environ 2 Go) ; `ep04/atelier/envoi_leger.py` pousse chaque plan depuis un dépôt jetable et passe les images locales en webp ; `miroir.sh` recrée le miroir léger des branches.
+
+**Règles ajoutées le 31 décembre (utilisateur) :** aucune image montrée deux fois (`controle_repetition.py` doit dire OK, avant calcul et avant livraison) ; numéro de l'animal dit une seule fois dans les Shorts. Monique : 44 prises, 44 vues, 3 342 images (`ep04/plan_monique_n.py`). Didier : à redécouper de la même façon ici, la session Bernard ne le monte pas.
