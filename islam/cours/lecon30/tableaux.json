@@ -1,0 +1,306 @@
+{
+ "numero": 30,
+ "titre": "Le pèlerinage (2) : jour après jour",
+ "plan": [
+  "Rappel",
+  "Arriver à La Mecque",
+  "Vers Arafat",
+  "Le jour du sacrifice",
+  "La fin, et la visite"
+ ],
+ "recitations": [],
+ "phon": {
+  "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ": "âyiboûna, tâ’iboûna, ‘âbidoûna, li-rabbinâ hâmidoûn",
+  "الإِحْرَام": "al-ihrâm",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "العُمْرَة": "al-‘oumra",
+  "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ": "thoumma yakhroujou ila s-safâ fa-yaqifou ‘alayhi li-d-dou‘â’",
+  "رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ": "ramâ jamrata l-‘aqabati bi-sab‘i hasayât",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ": "fa-idhâ kharaja min makkata tâfa li-l-wadâ‘",
+  "فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ": "fa-yaqifou ma‘ahou ilâ ghouroûbi ch-chams",
+  "وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ": "wa in châ’a ta‘ajjala fî yawmayn",
+  "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ": "wa l-‘oumratou sounnatoun mou’akkadatoun marratan fi l-‘oumr",
+  "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ": "yatoûfou wa l-baytou ‘alâ yasârihi sab‘ata atwâf"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la trentième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 30",
+     "x": "Le pèlerinage (2)<br>Jour après jour",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 28"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 29",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Comment s'appelle l'état du pèlerin ?",
+     "y": "الإِحْرَام"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Dans cet état, peut-on se parfumer ?",
+     "y": "Non"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 64-67"
+  },
+  {
+   "p": 2,
+   "h": "Tourner autour de la Ka'ba",
+   "g": [
+    [
+     "tawaf",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ",
+     "f": "« en ayant le temple à sa gauche. Ce circuit est de sept tours »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Entre Safa et Marwa",
+   "g": [
+    [
+     "safa",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ",
+     "f": "« Ṣafā où il se tiendra debout pour prononcer des invocations »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« sept fois »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 65-66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le chemin des jours",
+   "g": [
+    [
+     "etapes",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Le 8 du mois : Mina"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Le 9 : Arafat"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "La nuit : Mouzdalifa"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Le 10 : retour à Mina"
+    }
+   ],
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 28, p. 66"
+  },
+  {
+   "p": 3,
+   "h": "Le jour d'Arafat",
+   "g": [
+    [
+     "couchant",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ",
+     "f": "« il y stationnera avec lui jusqu'au coucher du soleil »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le dixième jour",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ",
+     "f": "« sept cailloux de la grosseur d'une fève ou d'un noyau de datte »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Puis : le sacrifice, se raser, et sept tours autour de la Ka'ba"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Les jours de Mina",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« il séjournera à Mina durant trois jours »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Chaque jour : trois piliers, sept cailloux pour chacun"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ",
+     "f": "S'il le veut, il part après deux jours"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Au revoir, La Mecque",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ",
+     "f": "« Au moment de quitter La Mecque, il fera un circuit d'adieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La phrase du retour",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ",
+     "f": "« Nous revenons, nous nous repentons, nous adorons notre Seigneur et Le louons »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 68. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La visite, plus courte",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "L'état du pèlerin, les sept tours, Safa et Marwa, puis les cheveux"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ",
+     "f": "« au moins une fois dans la vie »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66 et 68. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Combien de tours autour de la Ka'ba ?",
+     "y": "Sept"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Où est-on le neuvième jour ?",
+     "y": "À Arafat"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Entre quelles collines marche-t-on ?",
+     "y": "Safa et Marwa"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 28, p. 65-68"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Raconter le chemin du pèlerin, dans l'ordre"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Écrire une prière que l'on aimerait y faire"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 31",
+     "x": "Chapitre 29 : le sacrifice, et ce que l'on mange"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 28 et 29, p. 64-72. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

@@ -56,6 +56,18 @@ L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-cl
     ["Regarder la lune", "L'intention", "Du repas de la nuit au coucher du soleil", "Ce qui casse le jeûne, ou non"], None, "ramadan, jeûne, comment jeûner, siyam, suhur, iftar, ce qui annule le jeûne, premier ramadan"),
 25: ("Ne pas jeûner et rattraper : les règles du Ramadan | Leçon 25", "Malade, en voyage, enceinte, très âgé : qui peut ne pas jeûner, et comment rattraper ses jours ?",
     ["Ceux qui peuvent manger", "Rattraper un jour", "Les jours où le jeûne est interdit", "Les nuits du Ramadan"], None, "rattraper le ramadan, jours manqués ramadan, femme enceinte ramadan, voyage ramadan, kaffara, fidya, tarawih"),
+26: ("La retraite à la mosquée, expliquée | Leçon 26", "Passer quelques jours à la mosquée, au calme, pour prier : comment faire, et que faut-il éviter ?",
+    ["Les trois conditions", "Quand entrer, quand sortir", "Ce qui fait tout recommencer"], None, "itikaf, i'tikaf, retraite spirituelle islam, retraite mosquée, dix derniers jours ramadan"),
+27: ("La zakat expliquée : qui donne, et combien ? | Leçon 27", "La zakat est une part de ton argent qui revient aux pauvres. Le calcul est simple : on divise par quarante.",
+    ["À partir de quelle somme", "Le calcul, avec un exemple", "Les dettes", "Ce qui ne compte pas"], None, "zakat, calculer la zakat, nissab, zakat al maal, zakat or, aumône obligatoire, pilier de l'islam"),
+28: ("La zakat al-fitr, les récoltes et les troupeaux | Leçon 28", "Le don de la fin du Ramadan : pour qui, combien, et quand ? Et aussi la part des récoltes et des troupeaux.",
+    ["Les récoltes", "Les troupeaux", "Le don de la fin du Ramadan", "Le bon moment pour donner"], None, "zakat al fitr, zakat el fitr, fin du ramadan, aumône de rupture, zakat récoltes, zakat bétail"),
+29: ("Le pèlerinage (1) : se préparer au hajj et à la omra | Leçon 29", "Qui doit y aller, comment se mettre en état de pèlerin, et la phrase du pèlerin à apprendre.",
+    ["Hajj et omra : la différence", "Se mettre en état de pèlerin", "« Labbayka », à répéter", "Ce qui est interdit"], None, "hajj, omra, umra, ihram, talbiya, labbayk, pèlerinage la mecque, préparer son hajj"),
+30: ("Le pèlerinage (2) : jour après jour | Leçon 30", "Suis le pèlerin étape par étape : la Ka'ba, Safa et Marwa, Mina, Arafat, Mouzdalifa, et le retour.",
+    ["Les sept tours", "Safa et Marwa", "Le jour d'Arafat", "La omra, plus courte"], None, "hajj étape par étape, tawaf, sa'i, safa marwa, arafat, mina, muzdalifa, omra comment faire"),
+31: ("Le sacrifice, et ce que l'on mange en islam | Leçon 31", "Le mouton de la fête, le mouton de la naissance, et la viande que l'on peut manger.",
+    ["Quelle bête, et quand", "Les mots à dire", "Quand un enfant naît", "La viande permise"], None, "aïd el kebir, sacrifice mouton, udhiya, aqiqa, viande halal, manger halal"),
 }
 COMMUNS = "islam, apprendre l'islam, cours d'islam, islam pour débutants, islam sunnite, école malikite, fiqh malikite, converti islam, Risala, Ibn Abi Zayd al-Qayrawani"
 def m(t): return f"{int(t) // 60}:{int(t) % 60:02}"
@@ -80,7 +92,7 @@ for n, (titre, intro, points, coran, cles) in L.items():
     if n in (6, 7, 8): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
     if n > 8: cr.append("Dessins : créations originales.")
     cr.append("Explications en français et autres mots arabes : voix de synthèse.")
-    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : la retraite à la mosquée."
+    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : tenir sa parole, les serments et les vœux."
     desc = f"{intro}\n\nDans cette leçon :\n" + "\n".join("• " + x for x in points) + "\n\nChapitres :\n" + "\n".join(f"{m(t)} {x}" for t, x in ch) + f"\n\n{suite}\n\nIslam sunnite, école malikite. Un cours pas à pas, qui suit un vrai livre dans son ordre.\n\nSources et crédits :\n" + "\n".join("- " + x for x in cr) + "\n\n#islam #apprendrelislam #malikite"
     tags = f"{cles}, {COMMUNS}"; com = "Quel point de cette leçon veux-tu que l'on revoie ensemble ? Écris-le ici."
     assert len(titre) <= 100 and len(desc) <= 5000 and len(tags) <= 500 and not re.search("[<>]", titre + desc), (n, len(titre), len(tags))
@@ -89,11 +101,11 @@ for n, (titre, intro, points, coran, cles) in L.items():
     fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
-AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 25."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
+AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 31."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
 REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h, dans l'ordre. Voir le calendrier.")]
 CH = "Taallam, تَعَلَّمْ, veut dire « apprends ».\n\nApprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
 # calendrier voulu par le propriétaire : leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h
-DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09", 16: "2027-02-12", 17: "2027-02-16", 18: "2027-02-19", 19: "2027-02-23", 20: "2027-02-26", 21: "2027-03-02", 22: "2027-03-05", 23: "2027-03-09", 24: "2027-03-12", 25: "2027-03-16"}
+DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09", 16: "2027-02-12", 17: "2027-02-16", 18: "2027-02-19", 19: "2027-02-23", 20: "2027-02-26", 21: "2027-03-02", 22: "2027-03-05", 23: "2027-03-09", 24: "2027-03-12", 25: "2027-03-16", 26: "2027-03-19", 27: "2027-03-23", 28: "2027-03-26", 29: "2027-03-30", 30: "2027-04-02", 31: "2027-04-06"}
 JOURS, MOIS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split(), "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 def jour(d): d = date.fromisoformat(d); return f"{JOURS[d.weekday()].capitalize()} {'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}"
 assert list(DATES) == list(L)

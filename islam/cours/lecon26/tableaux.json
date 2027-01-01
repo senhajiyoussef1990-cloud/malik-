@@ -1,0 +1,267 @@
+{
+ "numero": 26,
+ "titre": "La retraite à la mosquée",
+ "plan": [
+  "Rappel",
+  "Qu'est-ce que c'est ?",
+  "Entrer et rester",
+  "Ce que l'on évite",
+  "Malade, ou sorti"
+ ],
+ "recitations": [],
+ "phon": {
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "اللَّه": "Allâh",
+  "الِاعْتِكَاف": "al-i‘tikâf",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "وَأَقَلُّ مَا هُوَ أَحَبُّ إِلَيْنَا مِنَ الِاعْتِكَافِ عَشَرَةُ أَيَّامٍ": "wa aqallou mâ houwa ahabbou ilaynâ mina l-i‘tikâfi ‘acharatou ayyâm",
+  "وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ": "wa in marida kharaja ilâ baytihi fa-idhâ sahha banâ ‘alâ mâ taqaddam",
+  "وَالِاعْتِكَافُ مِنْ نَوَافِلِ الخَيْرِ": "wa l-i‘tikâfou min nawâfili l-khayr",
+  "وَلَا اعْتِكَافَ إِلَّا بِصِيَامٍ": "wa la ‘tikâfa illâ bi-siyâm",
+  "وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ إِلَّا لِحَاجَةِ الإِنْسَانِ": "wa lâ yakhroujou l-mou‘takifou min mou‘takafihi illâ li-hâjati l-insân",
+  "وَلْيَدْخُلْ مُعْتَكَفَهُ قَبْلَ غُرُوبِ الشَّمْسِ": "wa l-yadkhoul mou‘takafahou qabla ghouroûbi ch-chams",
+  "وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا فَلْيَبْتَدِىءِ اعْتِكَافَهُ": "wa man aftara fîhi mouta‘ammidan fa-l-yabtadi’i ‘tikâfah"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la vingt-sixième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 26",
+     "x": "La retraite à la mosquée",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 24"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 25",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Un jour de jeûne manqué : que fait-on ?",
+     "y": "On le refait"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Jeûne-t-on le jour de la fête ?",
+     "y": "Non"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 55-57"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "الِاعْتِكَاف",
+     "f": "la retraite à la mosquée"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 24, p. 58"
+  },
+  {
+   "p": 2,
+   "h": "Est-ce obligatoire ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَالِاعْتِكَافُ مِنْ نَوَافِلِ الخَيْرِ",
+     "f": "« La retraite spirituelle est parmi les pratiques surérogatoires excellentes »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Trois conditions",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا اعْتِكَافَ إِلَّا بِصِيَامٍ",
+     "f": "« Le jeûne est une condition de la retraite spirituelle »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Elle doit être ininterrompue »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "elle « ne se fait que dans les mosquées »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Combien de jours ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَأَقَلُّ مَا هُوَ أَحَبُّ إِلَيْنَا<br>مِنَ الِاعْتِكَافِ عَشَرَةُ أَيَّامٍ",
+     "f": "Ce que l'école préfère : dix jours, au moins"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "On peut faire moins : un jour et une nuit"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58-59. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Quand entrer, quand sortir",
+   "g": [
+    [
+     "couchant",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلْيَدْخُلْ مُعْتَكَفَهُ قَبْلَ غُرُوبِ الشَّمْسِ",
+     "f": "« Il y entrera avant le coucher du soleil »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Il sort « après le coucher du soleil du dernier jour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "On ne sort pas",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ<br>إِلَّا لِحَاجَةِ الإِنْسَانِ",
+     "f": "sortir seulement « pour satisfaire aux humaines nécessités »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Ni visite aux malades, ni funérailles, ni commerce"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Ce qui fait tout recommencer",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا<br>فَلْيَبْتَدِىءِ اعْتِكَافَهُ",
+     "f": "S'il rompt le jeûne exprès, « il devra la recommencer »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "De même après des rapports, « soit de nuit, soit de jour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Si tu tombes malade",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ<br>فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ",
+     "f": "« Quand il sera rétabli, il reprendra sa retraite au point où il l'avait laissée »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Où fait-on cette retraite ?",
+     "y": "À la mosquée"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Faut-il jeûner ?",
+     "y": "Oui"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Quand entre-t-on ?",
+     "y": "Avant le coucher du soleil"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 24, p. 58-59"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Passer dix minutes au calme, sans téléphone"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Chercher une mosquée qui accueille les retraites"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 27",
+     "x": "Chapitre 25 : la zakat, donner une part de son argent"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 24 et 25, p. 58-61. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}
