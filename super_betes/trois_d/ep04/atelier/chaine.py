@@ -18,7 +18,8 @@ def envoie(p, n):   # machine auxiliaire : le plan terminé part sur la branche 
     if 'BRANCHE' in env and fini(p, n):
         with ve: q = subprocess.run([sys.executable, ICI + '/envoi.py', REP, p, env['DEPOT'], env['BRANCHE']], capture_output=True, text=True); print('      ', (q.stdout + q.stderr).strip()[-300:], flush=True)
 def verifie(p):   # une image coupée net par un arrêt est refaite
-    for f in sorted(glob.glob(f'{REP}/{p}/*/*.png'), key=os.path.getmtime)[-4:]:
+    T_ = sorted(glob.glob(f'{REP}/{p}/*/*.png'), key=os.path.getmtime)
+    for f in [x for x in T_[:-4] if os.path.getsize(x) < 20000] + T_[-4:]:   # disque plein : fichiers vides ou tronqués
         try: Image.open(f).load(); assert '/decor/' in f or os.path.getsize(f[:-3] + 'txt') > 5
         except Exception: print('image abîmée, refaite :', f, flush=True); os.remove(f)
 def un(m, s, d, p, n):
