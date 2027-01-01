@@ -377,37 +377,57 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Que dit-on avant de manger ?",
+  "texte": "Quels sont les deux mots à dire avant de manger ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Que",
+    "mot": "Quels",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 0.123,
+    "mot": "sont",
+    "t": 0.186,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.283,
+    "mot": "les",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 0.746,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.966,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.146,
     "d": 0.2
    },
    {
     "mot": "avant",
-    "t": 0.503,
+    "t": 1.306,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 0.683,
+    "t": 1.546,
     "d": 0.2
    },
    {
     "mot": "manger",
-    "t": 0.823,
+    "t": 1.706,
     "d": 0.2
    }
   ],
@@ -415,12 +435,12 @@
    [
     false,
     0,
-    32407
+    51983
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.35,
-  "entendu": "Que dit-on avant de manger ?"
+  "duree": 2.166,
+  "entendu": "Quels sont les deux mots à dire avant de manger ?"
  },
  {
   "id": "t02p2",

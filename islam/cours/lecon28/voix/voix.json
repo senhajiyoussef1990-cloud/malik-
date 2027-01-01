@@ -1129,7 +1129,7 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Un berger regarde son troupeau. À partir de combien de bêtes doit-il donner ?",
+  "texte": "Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ?",
   "silence": 0.6,
   "mots": [
    {
@@ -1139,77 +1139,82 @@
    },
    {
     "mot": "partie.",
-    "t": 0.424,
+    "t": 0.441,
     "d": 0.2
    },
    {
     "mot": "Un",
-    "t": 1.484,
+    "t": 1.581,
     "d": 0.2
    },
    {
     "mot": "berger",
-    "t": 1.624,
+    "t": 1.721,
     "d": 0.2
    },
    {
     "mot": "regarde",
-    "t": 1.964,
+    "t": 2.101,
     "d": 0.2
    },
    {
     "mot": "son",
-    "t": 2.244,
+    "t": 2.381,
     "d": 0.2
    },
    {
     "mot": "troupeau.",
-    "t": 2.424,
+    "t": 2.621,
     "d": 0.2
    },
    {
-    "mot": "À",
-    "t": 3.324,
+    "mot": "Il",
+    "t": 3.561,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 3.721,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.921,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 4.101,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.341,
     "d": 0.2
    },
    {
     "mot": "partir",
-    "t": 3.464,
+    "t": 4.481,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.664,
+    "t": 4.721,
     "d": 0.2
    },
    {
     "mot": "combien",
-    "t": 3.864,
+    "t": 4.901,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.104,
+    "t": 5.141,
     "d": 0.2
    },
    {
     "mot": "bêtes",
-    "t": 4.264,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 4.524,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 4.764,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 4.964,
+    "t": 5.321,
     "d": 0.2
    }
   ],
@@ -1217,12 +1222,12 @@
    [
     false,
     0,
-    129872
+    138411
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.411,
-  "entendu": "Troisième partie. Un berger regarde son troupeau. À partir de combien de bêtes doit-il donner ?"
+  "duree": 5.767,
+  "entendu": "Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes."
  },
  {
   "id": "t05p1",

@@ -1892,7 +1892,7 @@
  {
   "id": "t06p4",
   "scene": 6,
-  "texte": "Aujourd'hui, dans beaucoup de pays, c'est un abattoir qui s'en occupe. Respecte la loi de ton pays.",
+  "texte": "Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.",
   "silence": 0.9,
   "mots": [
    {
@@ -1902,97 +1902,107 @@
    },
    {
     "mot": "hui,",
-    "t": 0.175,
+    "t": 0.19,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.535,
+    "t": 0.85,
     "d": 0.2
    },
    {
     "mot": "beaucoup",
-    "t": 0.635,
+    "t": 0.91,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 1.055,
+    "t": 1.23,
     "d": 0.2
    },
    {
     "mot": "pays,",
-    "t": 1.215,
+    "t": 1.41,
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 1.995,
+    "mot": "cela",
+    "t": 2.21,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 2.055,
+    "mot": "se",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.57,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.73,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 2.115,
+    "t": 2.87,
     "d": 0.2
    },
    {
-    "mot": "abattoir",
-    "t": 2.235,
+    "mot": "lieu",
+    "t": 3.05,
     "d": 0.2
    },
    {
-    "mot": "qui",
-    "t": 2.795,
+    "mot": "prévu",
+    "t": 3.27,
     "d": 0.2
    },
    {
-    "mot": "s'",
-    "t": 2.915,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.015,
-    "d": 0.2
-   },
-   {
-    "mot": "occupe.",
-    "t": 3.095,
-    "d": 0.2
-   },
-   {
-    "mot": "Respecte",
-    "t": 4.595,
+    "mot": "par",
+    "t": 3.69,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.955,
+    "t": 3.89,
+    "d": 0.2
+   },
+   {
+    "mot": "loi.",
+    "t": 4.01,
+    "d": 0.2
+   },
+   {
+    "mot": "Respecte",
+    "t": 5.03,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.41,
     "d": 0.2
    },
    {
     "mot": "loi",
-    "t": 5.035,
+    "t": 5.53,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 5.235,
+    "t": 5.71,
     "d": 0.2
    },
    {
     "mot": "ton",
-    "t": 5.395,
+    "t": 5.87,
     "d": 0.2
    },
    {
     "mot": "pays.",
-    "t": 5.495,
+    "t": 5.99,
     "d": 0.2
    }
   ],
@@ -2000,12 +2010,12 @@
    [
     false,
     0,
-    143266
+    155272
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.969,
-  "entendu": "Aujourd'hui, dans beaucoup de pays, c'est un abattoir qui s'en occupe. Respecte la loi de ton pays."
+  "duree": 6.47,
+  "entendu": "Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays."
  },
  {
   "id": "t07p0",
