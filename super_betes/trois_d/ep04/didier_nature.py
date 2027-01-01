@@ -32,10 +32,10 @@ PLANS = dict(
 AUTRES = dict(   # prises supplémentaires : aucune image ni aucun cadrage repris ; t0 = moment de l'action
  d_dents2=dict(p=(2.5, -5.2, 1.30), c=(.02, -.52, .98), f=150, t0=1.3), d_queue2=dict(p=(-3.6, 5.0, 2.1), c=(.0, .85, .35), f=78, t0=0.), d_ecoute2=dict(p=(1.2, -8.2, 1.15), c=(-.05, 0, .62), f=78), d_ecoute3=dict(p=(5.6, -5.4, 1.6), c=(.25, 0, .84), f=84), d_ecoute4=dict(p=(-5.2, -5.6, 1.25), c=(-.05, -.25, 1.02), f=128),
  d_barrage2=dict(p=(9.5, -13.5, 2.9), c=(-.4, 0, -.5), f=44, t0=.5), d_barrage3=dict(p=(-3.5, -12.5, .2), c=(-.7, 0, -.1), f=56, t0=1.9), d_traine2=dict(p=(5.6, -6.6, 1.0), c=(0, .2, .45), f=66, t0=1.2), d_traine3=dict(p=(-3.4, -9.2, 1.9), c=(.05, .0, .42), f=62, t0=.2),
- d_lac2=dict(p=(34, -52, 24), c=(0, -2.0, 0), f=44, t0=5.), d_lac3=dict(p=(-46, -38, 20), c=(2, 0, 0), f=40, t0=10.), d_lac4=dict(p=(8, -66, 15), c=(0, 0, 0), f=46, t0=14.), d_lac5=dict(p=(26, -60, 44), c=(0, 2, 0), f=38, t0=18.),
- d_pose2=dict(p=(5.4, -5.4, 1.9), c=(.05, -.45, .45), f=80, t0=1.7), d_pose3=dict(p=(-3.0, -7.6, 1.7), c=(.0, -.35, .48), f=92, t0=3.1), d_pose4=dict(p=(2.0, -8.0, 2.6), c=(.0, -.45, .40), f=84, t0=4.0), d_nage2=dict(p=(5.8, -6.8, 1.3), c=(.15, -.45, .08), f=72, t0=.7), d_canards2=dict(p=(5.2, -7.6, .8), c=(.15, -.15, .28), f=84, t0=1.1),
+ d_lac2=dict(p=(34, -52, 24), c=(0, -2.0, 0), f=44, t0=5.), d_lac3=dict(p=(-46, -38, 20), c=(2, 0, 0), f=40, t0=10.), d_lac4=dict(p=(10, -62, 25), c=(0, 0, 0), f=46, t0=14.), d_lac5=dict(p=(26, -60, 44), c=(0, 2, 0), f=38, t0=18.),
+ d_pose2=dict(p=(5.4, -5.4, 1.9), c=(.05, -.45, .45), f=80, t0=1.7), d_pose3=dict(p=(-3.0, -7.6, 1.7), c=(.0, -.35, .48), f=92, t0=3.1), d_pose4=dict(p=(2.0, -8.0, 2.6), c=(.0, -.45, .40), f=84, t0=4.0), d_nage2=dict(p=(5.8, -6.8, 1.3), c=(.15, -.45, .08), f=72, t0=.7), d_canards2=dict(p=(-.6, -9.2, 1.3), c=(.22, -.1, .26), f=84, t0=1.1),
  d_fuite2=dict(p=(3.6, -6.8, .1), c=(.05, -1.7, -1.15), f=78, t0=1.3), d_fuite3=dict(p=(.3, -6.0, -1.0), c=(.0, -1.7, -1.35), f=96, t0=2.6), d_gros2=dict(p=(4.6, -4.8, 1.25), c=(.05, -.50, 1.08), f=116, t0=.9), d_gros3=dict(p=(-2.4, -6.6, 1.15), c=(.0, -.50, 1.05), f=128, t0=2.0), d_ronge2=dict(p=(7.0, -5.6, 1.1), c=(0, -.25, .78), f=74, t0=.4),
- d_final2=dict(p=(-3.4, -8.2, 1.0), c=(-.25, 0, .80), f=78, t0=.6), d_plonge2=dict(p=(5.8, -6.4, 1.7), c=(.05, -.25, .08), f=68, t0=.45), d_chambre2=dict(p=(1.7, -2.5, .95), c=(-.10, 0, .74), f=33, t0=1.4), d_sat2=dict(p=(420, -300, 760), c=(0, 0, 0), f=58), d_hutte2=dict(p=(5.5, -16, 3.4), c=(.2, 0, 1.2), f=46, t0=4.2))
+ d_final2=dict(p=(-3.4, -8.2, 1.0), c=(-.25, 0, .80), f=78, t0=.6), d_plonge2=dict(p=(5.8, -6.4, 1.7), c=(.05, -.25, .08), f=68, t0=.45), d_chambre2=dict(p=(1.7, -2.5, .95), c=(-.10, 0, .74), f=33, t0=1.4), d_sat2=dict(p=(190, -170, 880), c=(60, 40, 0), f=62), d_hutte2=dict(p=(5.5, -16, 3.4), c=(.2, 0, 1.2), f=46, t0=4.2))
 AU = AUTRES.get(VUE, {}); T0 = AU.get('t0', 0.)
 if PRISE: PLANS[PLAN] = dict(PLANS[PLAN], **{k: v for k, v in AU.items() if k in 'pcf'})
 PC = PLANS[PLAN]; SC = PC['sc']; ETAT['cl'] = PC['cl']; rq = np.random.default_rng(9); LEG = 'LEGER' in os.environ; SOIR = PLAN == 'd_final'
@@ -166,7 +166,7 @@ if SC == 'rive':
     else: ok = loin
     berge_herbes(5200 if not LEG else 700, ok, et=3.2 if PLAN != 'd_arbre' else 6.5, L=(.14, .34) if PLAN != 'd_arbre' else (.2, .55)); joncs(900, 4, 5.2, 11, ZE - .15) if PLAN != 'd_arbre' else joncs(900, 6.5, 8, 24, ZE - .15)
     if TR == 1: pose_tremble(0, -1.07, 15, .27, coupe=1.03)
-    if PLAN not in ('d_queue', 'd_arbre'): pose_tremble(1.7, -3.1, .62, .17, bout=.42)
+    if PLAN not in ('d_queue', 'd_arbre') and VUE not in ('d_traine2', 'd_ronge2'): pose_tremble(1.7, -3.1, .62, .17, bout=.42)
     if PLAN == 'd_arbre': [pose_tremble(x, y, .75, .16, bout=.45) for x, y in ((-2.4, 3.0), (1.6, 2.6), (2.0, -4.5))]
     CP = morceaux(170, 0, -1.1, .30, .85, lambda x, y: math.hypot(x, y - .1) < .55 and TR == 1) if TR else morceaux(70, .1, -.75, .1, .6) if PLAN == 'd_dents' else None; M_FM = m_vegetal('fm', .7, .12); FM_ = [feuille_morte(rq, [(.30, .20, .06), (.20, .12, .05), (.34, .26, .08)][i % 3], M_FM) for i in range(6)]
     for i in range(160 if PLAN != 'd_arbre' else 300): x, y = rq.normal() * (2.4 if PLAN != 'd_arbre' else 5), rq.normal() * (2.4 if PLAN != 'd_arbre' else 5); (math.hypot(x, y) > .8 and abs(x) + 9 * (PLAN != 'd_traine') > .7) and inst(FM_[rq.integers(6)], (x, y, zs(x, y) + .02), (.15 * rq.normal(), .15 * rq.normal(), 6.28 * rq.random()), .10 + .07 * rq.random())
@@ -274,6 +274,7 @@ if PLAN == 'd_bouchee':   # la fuite est bouchée : boue fraîche et branches ne
 if PLAN in ('d_sous', 'd_entree'): MB_ = m_gelee('bulle', (.80, .95, .88), (.70, .95, .82), .05, .85, 1.9, .20); F_['bul'] = [(bosse('bulle', (.010 + .022 * rq.random() ** 2,) * 3, MB_, None, (0, 0, -9)), rq.random(4)) for _ in range(38)]
 if PLAN == 'd_canards':
     from oiseau_base import *
+    PLAN = P_
     VE, GR_, BR__, BL_ = A3(.010, .095, .045), A3(.42, .41, .39), A3(.13, .055, .028), A3(.75, .74, .70); FB, FC = A3(.20, .125, .062), A3(.36, .25, .14)
     def tcm(P, t=0, u=0, W=0): c = LI(P, GR_ * .85, GR_ * 1.15, .5 + .5 * bruit(P, 14, 2)); c = mx(c, T1(BR__, len(P)), lisse(-.22, -.34, P[:, 1])); return mx(c, T1((.02, .02, .022), len(P)), lisse(.46, .56, P[:, 1]))
     def ttm(P, t=0, u=0, W=0): c = LI(P, VE, VE * 2.0, .5 + .5 * bruit(P, 6, 1)); return mx(c, T1(BL_, len(P)), np.exp(-((P[:, 2] + .16) / .022) ** 4))
@@ -299,6 +300,7 @@ def copeaux(t, src, dt=.42, f=1.):   # éclats qui sautent de la morsure
         u = (t + h[0] * dt * 3) % (dt * 3) * f; v = V3((h[1] - .5) * 1.0 - .35, .5 * (h[2] - .3), .5 + .8 * h[3]); p = V3(*src) + v * u - V3(0, 0, 4.9 / .4 * .5) * u * u; b = zs(p[0], p[1]) + .015; o.location = tuple(p) if p[2] > b else (p[0], p[1], b); o.rotation_euler = (9 * h[4] * min(u, .5), 7 * h[5] * min(u, .5), 6 * h[1])
 def bulles(t, src, n0=0):
     for i, (o, h) in enumerate(F_['bul']): T_ = 1.6 + h[1]; u = (t + 4 * h[0]) % T_; s_ = src(t - u); o.location = (s_[0] + .10 * (h[2] - .5) + .04 * math.sin(9 * u + 6 * h[3]), s_[1] + .10 * (h[3] - .5) + .08 * u, s_[2] + .62 * u ** .92)
+PLAN = P_
 if PRISE:
     cli0 = cli; cli = lambda t, *a: max(cli0(t, *a), cli0(t, *[T0 + .8 + .37 * PRISE + 2.15 * k for k in range(4)]))   # il cligne aussi plus tard
 def pose(t):

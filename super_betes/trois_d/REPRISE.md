@@ -21,3 +21,5 @@ Commande de reprise de chaque machine : `rendus/REPRISE_<animal>.md` sur sa bran
 **Atelier de la session principale :** disque limité (environ 2 Go) ; `ep04/atelier/envoi_leger.py` pousse chaque plan depuis un dépôt jetable et passe les images locales en webp ; `miroir.sh` recrée le miroir léger des branches.
 
 **Règles ajoutées le 31 décembre (utilisateur) :** aucune image montrée deux fois (`controle_repetition.py` doit dire OK, avant calcul et avant livraison) ; numéro de l'animal dit une seule fois dans les Shorts. Monique : 44 prises, 44 vues, 3 342 images (`ep04/plan_monique_n.py`). Didier : à redécouper de la même façon ici, la session Bernard ne le monte pas.
+
+**1er janvier :** Monique finie et envoyée à l'utilisateur (images sur `rendu-temp-aide-gerard`, film local `b3d/ep4a/films/fiches/`). Didier en calcul dans `b3d/ep4d` : `calcule.sh plan_didier_n didier_nature rendu-temp-aide-gerard` (à relancer toutes les 2 h), son déjà fait (`son_didier.wav`), puis prises, `finit.sh`, fiches à écrire. Piège : `from … import *` peut écraser PLAN ou NV dans une scène à plusieurs prises. Garder au moins 2 Go libres.
