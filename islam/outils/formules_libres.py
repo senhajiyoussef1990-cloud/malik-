@@ -16,6 +16,8 @@ COUPES = {
  "salli": (JUMAH, [("OD-053", .16, 13.12)]), "rabbana-atina": (JUMAH, [("OD-235", 0, 14.5)]), "subhana-rabbi-bihamdih": (JUMAH, [("OD-033", 0, 1.88), ("OD-259", 2.08, 5.25)]),
  "subhanallah": (JUMAH, [("OD-069", .1, 3.3)]), "hamdulillah": (JUMAH, [("OD-188-1", 0, 2.36)]), "tahlil": (JUMAH, [("OD-067", 0, 17.82)]),
  "talbiya": (JUMAH, [("OD-233", 0, 20.3)]), "talbiya-1": (JUMAH, [("OD-233", 0, 10.72)]), "talbiya-2": (JUMAH, [("OD-233", 10.9, 20.3)]), "ayibun": (JUMAH, [("OD-207-2", 0, 18.3)]),
+ "bismillah-akbar": (JUMAH, [("OD-246", 0, 3.85)]), "in-sha-allah": (JUMAH, [("OD-147", 2.28, 6.55)]),
+ "adilla": (JUMAH, [("OD-017", 0, 18.12)]), "kalimat": (JUMAH, [("OD-097", 0, 8.64)]), "yahdikum": (JUMAH, [("OD-188-3", 0, 4.84)]),
  "ighfir-lahu": (JUMAH, [("OD-156", .2, 4.96)]), "abdilhu": (JUMAH, [("OD-156", 31.42, 41.3)]), "hayyina": (JUMAH, [("OD-157", .14, 6.5)]), "saghirina": (JUMAH, [("OD-157", 11.42, 20.86)]),
  "salam": (JUMAH, [("OD-165", .26, 1.70)]),
  "adhan-takbir": (AZEEZ, [("adhan", .55, 5.45)]), "adhan-s1": (AZEEZ, [("adhan", 11.4, 18.75)]), "adhan-s2": (AZEEZ, [("adhan", 28.75, 37.1)]), "adhan-salah": (AZEEZ, [("adhan", 47.75, 52.8)]),

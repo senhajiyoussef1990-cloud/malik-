@@ -1,0 +1,267 @@
+{
+ "numero": 32,
+ "titre": "Tenir sa parole : les serments et les vœux",
+ "plan": [
+  "Rappel",
+  "Jurer",
+  "Quatre serments",
+  "Réparer",
+  "Les vœux"
+ ],
+ "recitations": [],
+ "phon": {
+  "إِطْعَامُ عَشَرَةِ مَسَاكِينَ": "it‘âmou ‘acharati masâkîn",
+  "إِنْ شَاءَ اللَّهُ": "in châ’a Llâh",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "اللَّه": "Allâh",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ": "wa in halafa bi-Llâhi la-yaf‘alanna ma‘siyatan fa-l-youkaffir ‘an yamînihi wa lâ yaf‘al dhâlik",
+  "وَالأَيْمَانُ بِاللَّهِ أَرْبَعَةٌ فَيَمِينَانِ تُكَفَّرَانِ": "wa l-aymânou bi-Llâhi arba‘atoun fa-yamînâni toukaffarân",
+  "وَلْيَتُبْ مِنْ ذَلِكَ إِلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى": "wa l-yatoub min dhâlika ila Llâhi soubhânahou wa ta‘âlâ",
+  "وَلْيُصَلِّ بِمَوْضِعِهِ": "wa l-yousalli bi-mawdi‘ih",
+  "وَمَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَصْمُتْ": "wa man kâna hâlifan fa-l-yahlif bi-Llâhi aw li-yasmout",
+  "وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ": "wa man nadhara an youtî‘a Llâha fa-l-youti‘hou wa man nadhara an ya‘siya Llâha fa-lâ ya‘sih"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la trente-deuxième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 32",
+     "x": "Tenir sa parole :<br>les serments et les vœux",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 31"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 31",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Peut-on vendre la peau de la bête offerte ?",
+     "y": "Non"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Peut-on chasser juste pour s'amuser ?",
+     "y": "C'est déconseillé"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 29, p. 69-71"
+  },
+  {
+   "p": 2,
+   "h": "Jurer par Dieu, ou se taire",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَصْمُتْ",
+     "f": "« Qui jure, doit le faire par Dieu, ou se taire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "La phrase qui protège",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "إِنْ شَاءَ اللَّهُ",
+     "f": "« S'il plaît à Dieu »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Dite « à la fin de son serment et avant de se taire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Quatre sortes de serments",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَالأَيْمَانُ بِاللَّهِ أَرْبَعَةٌ<br>فَيَمِينَانِ تُكَفَّرَانِ",
+     "f": "« Les serments faits par Dieu sont de quatre sortes »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "1. Je ne ferai pas"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "2. Je ferai"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "3. Je me suis trompé, sans mentir"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "4. J'ai menti exprès"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le faux serment",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَلْيَتُبْ مِنْ ذَلِكَ<br>إِلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى",
+     "f": "Il « devra s'en repentir auprès de Dieu Très Haut »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Comment réparer ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "إِطْعَامُ عَشَرَةِ مَسَاكِينَ",
+     "f": "« nourrir dix pauvres »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Ou « vêtir le même nombre de pauvres »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Sinon, « trois jours » de jeûne"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Un serment pour faire du mal",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً<br>فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ",
+     "f": "On répare son serment, « mais on s'abstiendra de commettre l'acte impie »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Faire un vœu",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ<br>وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ",
+     "f": "« Quand on a fait vœu d'accomplir un acte conforme aux commandements de Dieu, on est tenu d'exécuter ce vœu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Trois mosquées seulement",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "La Mecque, Médine et Jérusalem"
+    },
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَلْيُصَلِّ بِمَوْضِعِهِ",
+     "f": "Sinon, il « se bornera à prier là où il est »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 76. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Par qui jure-t-on ?",
+     "y": "Par Dieu, ou on se tait"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Serment non tenu : combien de pauvres ?",
+     "y": "Dix"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Un vœu interdit : faut-il le tenir ?",
+     "y": "Non"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 31, p. 74-76"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Passer la semaine sans jurer"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Dire « إِنْ شَاءَ اللَّهُ » pour un projet"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 33",
+     "x": "Chapitre 32 : le mariage"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 31 et 32, p. 74-84. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

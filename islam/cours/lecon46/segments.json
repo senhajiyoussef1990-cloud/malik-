@@ -1,0 +1,320 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette quarante-sixième leçon.",
+  "silence": 0.8
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Voici la dernière leçon de ce livre. Nous remercions اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous a aidés à arriver jusqu'ici.",
+  "silence": 0.6
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Il nous reste quelques petites règles, et un très beau conseil.",
+  "silence": 0.9
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Quand on est malade : le médicament, ou la prière ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Les deux.",
+  "silence": 0.8
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Peut-on croire à l'horoscope ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Non, on le laisse.",
+  "silence": 0.8
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Tu as fait un beau rêve ? C'est une bonne nouvelle.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Le Prophète a dit que le beau rêve d'une personne pieuse est une petite partie de la prophétie.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Mais un rêve ne remplace jamais le Coran, ni les règles que tu as apprises.",
+  "silence": 0.9
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Et si c'est un cauchemar ? En te réveillant, tu souffles trois fois à ta gauche, avec un tout petit peu de salive.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Puis tu demandes à Dieu de te protéger du mal de ce rêve.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Ensuite, tu l'oublies. Et tu ne demandes pas à n'importe qui de l'expliquer.",
+  "silence": 0.9
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Quand on bâille, on met la main devant la bouche.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "C'est une question de politesse.",
+  "silence": 0.9
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Éternuer, c'est toute une conversation ! Celui qui éternue dit :",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "الحَمْدُ لِلَّهِ.",
+  "silence": 1.0
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Celui qui l'entend lui répond :",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "يَرْحَمُكَ اللَّهُ.",
+  "silence": 1.0
+ },
+ {
+  "id": "t06p4",
+  "scene": 6,
+  "texte": "Et le premier termine :",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p5",
+  "scene": 6,
+  "texte": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ.",
+  "silence": 1.2
+ },
+ {
+  "id": "t06p6",
+  "scene": 6,
+  "texte": "Que Dieu vous guide, et qu'Il améliore votre vie.",
+  "silence": 0.9
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Quatrième partie. A-t-on le droit de s'amuser ? Oui. Les courses de chevaux et le tir à l'arc, par exemple, sont permis.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Un autre avis permet les échecs, sans argent, et sans oublier la prière.",
+  "silence": 0.9
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Des fourmis entrent dans ta cuisine. Peux-tu les tuer ?",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Si elles te gênent vraiment, et que tu n'as pas d'autre solution, oui. Mais ne pas les tuer est mieux.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Et on ne brûle jamais une bête, même toute petite.",
+  "silence": 0.9
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Certains sont fiers de leur famille, de leur pays, ou de leur couleur.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Le Prophète a rappelé ceci : vous êtes tous les enfants d'Adam, et Adam vient de la terre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Personne n'est donc meilleur par sa naissance. Ce qui compte, c'est le cœur, et les actes.",
+  "silence": 0.9
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Le dernier mot de ce livre est aussi le plus beau.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "C'est العِلْم.",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "C'est ce que tu fais depuis la première leçon : apprendre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Et la meilleure science, c'est celle qui te rapproche de Dieu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "Répète : العِلْم.",
+  "silence": 3.0
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Qui est le plus savant ? Ce n'est pas celui qui parle le plus.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "C'est celui qui respecte le plus Dieu, et qui agit avec ce qu'il sait.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "La science est un guide, qui conduit au bien. Alors, suis-la.",
+  "silence": 0.9
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Première question. Que dit celui qui éternue ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Il dit : الحَمْدُ لِلَّهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Deuxième question. De quoi Adam a-t-il été créé ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "De terre.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. Quelle est la meilleure science ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "Celle qui te rapproche de Dieu.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Nous avons terminé le livre. Voici ton travail, pour garder ce que tu as appris.",
+  "silence": 0.4
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Revois la leçon que tu as le plus oubliée.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et apprends une chose à quelqu'un. Un savoir que l'on donne ne diminue pas.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Ce livre est terminé. Mais tu n'as pas fini d'apprendre : pour lire le Coran toi-même, suis nos cours de lecture de l'arabe, sur cette chaîne.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0
+ }
+]

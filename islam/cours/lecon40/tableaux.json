@@ -1,0 +1,286 @@
+{
+ "numero": 40,
+ "titre": "Le permis, l'interdit et le pardon",
+ "plan": [
+  "Rappel",
+  "Manger et gagner ce qui est permis",
+  "Le vin et le reste",
+  "L'intention",
+  "Le pardon"
+ ],
+ "recitations": [],
+ "phon": {
+  "التَّوْبَة": "at-tawba",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الغَصْبُ وَالتَّعَدِّي وَالخِيَانَةُ وَالرِّبَا وَالسُّحْتُ وَالقِمَارُ وَالغَرَرُ وَالغِشُّ": "al-ghasbou wa t-ta‘addî wa l-khiyânatou wa r-ribâ wa s-souhtou wa l-qimârou wa l-ghararou wa l-ghichch",
+  "اللَّه": "Allâh",
+  "حَرَام": "harâm",
+  "حَلَال": "halâl",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَلَا يَحِلُّ لَكَ أَنْ تَأْكُلَ إِلَّا طَيِّبًا وَلَا تَلْبَسَ إِلَّا طَيِّبًا": "fa-lâ yahillou laka an ta’koula illâ tayyiban wa lâ talbasa illâ tayyiba",
+  "كُلُّ مَا أَسْكَرَ كَثِيرُهُ مِنَ الأَشْرِبَةِ فَقَلِيلُهُ حَرَامٌ": "koullou mâ askara kathîrouhou mina l-achribati fa-qalîlouhou harâm",
+  "لَا تَغْضَبْ": "lâ taghdab",
+  "مَنْ تَرَكَهَا سَلِمَ": "man tarakahâ salim",
+  "وَالرِّيَاءُ الشِّرْكُ الأَصْغَرُ": "wa r-riyâ’ou ch-chirkou l-asghar",
+  "وَكُلُّ شَيْءٍ مِنَ الخِنْزِيرِ حَرَامٌ": "wa koullou chay’in mina l-khinzîri harâm",
+  "وَلَا يَيْأَسْ مِنْ رَحْمَةِ اللَّهِ": "wa lâ yay’as min rahmati Llâh"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la quarantième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 40",
+     "x": "Le permis, l'interdit<br>et le pardon",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 40"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 39",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Combien de jours peut-on rester fâché ?",
+     "y": "Trois au plus"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "« Ne te mets pas en colère » : en arabe ?",
+     "y": "لَا تَغْضَبْ"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 123-126"
+  },
+  {
+   "p": 2,
+   "h": "Deux mots à retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "حَلَال",
+     "f": "Permis",
+     "s": "bon pour toi"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "حَرَام",
+     "f": "Interdit",
+     "s": "à éviter"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mots tirés du livre, رِسَالَة, chapitre 40, p. 124"
+  },
+  {
+   "p": 2,
+   "h": "Pas seulement la viande",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَلَا يَحِلُّ لَكَ أَنْ تَأْكُلَ إِلَّا طَيِّبًا<br>وَلَا تَلْبَسَ إِلَّا طَيِّبًا",
+     "f": "« tout ce que tu utiliseras pour en tirer profit devra être bon, c'est-à-dire licite »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "L'argent mal gagné",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "الغَصْبُ وَالتَّعَدِّي وَالخِيَانَةُ وَالرِّبَا<br>وَالسُّحْتُ وَالقِمَارُ وَالغَرَرُ وَالغِشُّ",
+     "f": "« l'usure »… « la corruption vénale »… « jeu d'argent »… « la fraude »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Entre les deux",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "مَنْ تَرَكَهَا سَلِمَ",
+     "f": "« Quand on les évite, on est sauvé »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le vin et les drogues",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "كُلُّ مَا أَسْكَرَ كَثِيرُهُ مِنَ الأَشْرِبَةِ<br>فَقَلِيلُهُ حَرَامٌ",
+     "f": "Si beaucoup rend ivre, un peu est interdit aussi"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Ce que l'on ne mange pas",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَكُلُّ شَيْءٍ مِنَ الخِنْزِيرِ حَرَامٌ",
+     "f": "« tout ce qui provient de cet animal est légalement prohibé »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Ni le sang, ni une bête morte toute seule"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Pour qui le fais-tu ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالرِّيَاءُ الشِّرْكُ الأَصْغَرُ",
+     "f": "« rechercher, dans toute parole ou acte pieux, l'agrément de Dieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Revenir vers Dieu",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "التَّوْبَة",
+     "f": "le repentir"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126-127. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Comment faire ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Arrêter"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« réparer ses torts »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« ne plus pécher »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126-127. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ne perds jamais espoir",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا يَيْأَسْ مِنْ رَحْمَةِ اللَّهِ",
+     "f": "« Qu'il ne désespère point de la miséricorde de Dieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 127. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Un seul verre d'alcool ?",
+     "y": "Interdit aussi"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Une chose douteuse : que fait-on ?",
+     "y": "On la laisse"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Le repentir, en arabe ?",
+     "y": "التَّوْبَة"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 40, p. 124-127"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Faire une bonne action en secret"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Réparer une faute, même petite"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 41",
+     "x": "Chapitre 41 : la propreté du corps et les habits"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 40 et 41, p. 124-130. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

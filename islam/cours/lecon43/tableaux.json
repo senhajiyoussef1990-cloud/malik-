@@ -1,0 +1,265 @@
+{
+ "numero": 43,
+ "titre": "Saluer, entrer et visiter",
+ "plan": [
+  "Rappel",
+  "Saluer",
+  "Qui salue qui ?",
+  "Entrer chez les gens",
+  "À la mosquée et en voyage"
+ ],
+ "recitations": [],
+ "phon": {
+  "الحَمْدُ لِلَّهِ": "al-hamdou li-Llâh",
+  "السَّلَامُ عَلَيْكُمْ": "as-salâmou ‘alaykoum",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "اللَّه": "Allâh",
+  "بِسْمِ اللَّهِ": "bismi Llâh",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ": "soubhâna l-ladhî sakhkhara lanâ hâdhâ wa mâ kounnâ lahou mouqrinîn",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَلَا تَدْخُلْ بَيْتًا فِيهِ أَحَدٌ حَتَّى تَسْتَأْذِنَ ثَلَاثًا": "fa-lâ tadkhoul baytan fîhi ahadoun hattâ tasta’dhina thalâthâ",
+  "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ": "wa innâ ilâ rabbinâ la-mounqaliboûn",
+  "وَرَدُّ السَّلَامِ وَاجِبٌ وَالِابْتِدَاءُ بِهِ سُنَّةٌ": "wa raddou s-salâmi wâjiboun wa l-ibtidâ’ou bihi sounna",
+  "وَعَلَيْكُمُ السَّلَامُ": "wa ‘alaykoumou s-salâm",
+  "وَلَا يَتَنَاجَى اثْنَانِ دُونَ وَاحِدٍ": "wa lâ yatanâja thnâni doûna wâhid",
+  "وَلْيُسَلِّمِ الرَّاكِبُ عَلَى المَاشِي وَالمَاشِي عَلَى الجَالِسِ": "wa l-yousallimi r-râkibou ‘ala l-mâchî wa l-mâchî ‘ala l-jâlis",
+  "وَيُرَغَّبُ فِي عِيَادَةِ المَرْضَى": "wa youraghghabou fî ‘iyâdati l-mardâ"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la quarante-troisième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 43",
+     "x": "Saluer, entrer<br>et visiter",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 43"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 42",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que dit-on avant de manger ?",
+     "y": "بِسْمِ اللَّهِ"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Que dit-on après ?",
+     "y": "الحَمْدُ لِلَّهِ"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129"
+  },
+  {
+   "p": 2,
+   "h": "Le salut",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "السَّلَامُ عَلَيْكُمْ",
+     "f": "« Que le salut soit sur vous »"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Répondre",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَعَلَيْكُمُ السَّلَامُ",
+     "f": "« et sur vous le salut »"
+    },
+    {
+     "t": "rep",
+     "q": 2
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ",
+     "f": "« Répondre au salām est d'obligation divine »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Qui commence ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلْيُسَلِّمِ الرَّاكِبُ عَلَى المَاشِي<br>وَالمَاشِي عَلَى الجَالِسِ",
+     "f": "« le piéton doit saluer celui qui est assis »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Ne laisser personne de côté",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يَتَنَاجَى اثْنَانِ دُونَ وَاحِدٍ",
+     "f": "« Deux personnes ne doivent pas faire des apartés »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Demander la permission",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَلَا تَدْخُلْ بَيْتًا فِيهِ أَحَدٌ<br>حَتَّى تَسْتَأْذِنَ ثَلَاثًا",
+     "f": "« avant d'en demander trois fois la permission »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Visiter les malades",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيُرَغَّبُ فِي عِيَادَةِ المَرْضَى",
+     "f": "« Il est très recommandé de visiter les malades »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Respecter la mosquée",
+   "g": [
+    [
+     "mosquee",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "On n'y travaille pas"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "On n'y prend pas de repas, seulement « des choses légères »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "On ne s'y coupe ni la moustache, ni les ongles"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Partir en voyage",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ",
+     "f": "« Gloire à Celui qui nous a soumis tout cela »"
+    },
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+     "f": "« C'est à notre Seigneur que nous ferons retour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Répondre au salut : obligatoire ?",
+     "y": "Oui"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Combien de fois demande-t-on à entrer ?",
+     "y": "Trois fois au plus"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Vous êtes trois : que faut-il éviter ?",
+     "y": "De parler bas à deux"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 43, p. 130-134"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Saluer le premier, chaque jour"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Prendre des nouvelles d'un malade"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 44",
+     "x": "Chapitre 43, suite : les invocations de la journée"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 130-134. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

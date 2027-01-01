@@ -68,11 +68,43 @@ L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-cl
     ["Les sept tours", "Safa et Marwa", "Le jour d'Arafat", "La omra, plus courte"], None, "hajj étape par étape, tawaf, sa'i, safa marwa, arafat, mina, muzdalifa, omra comment faire"),
 31: ("Le sacrifice, et ce que l'on mange en islam | Leçon 31", "Le mouton de la fête, le mouton de la naissance, et la viande que l'on peut manger.",
     ["Quelle bête, et quand", "Les mots à dire", "Quand un enfant naît", "La viande permise"], None, "aïd el kebir, sacrifice mouton, udhiya, aqiqa, viande halal, manger halal"),
+32: ("Tenir sa parole : les serments et les vœux | Leçon 32", "Tu as juré, ou promis quelque chose à Dieu ? Voici ce que cela engage, et comment réparer.",
+    ["Jurer", "Quatre serments", "Réparer", "Les vœux"], None, "serment islam, jurer par Allah, kaffara, expiation serment, voeu islam, nadhr, tenir sa parole"),
+33: ("Le mariage en islam : ce qu'il faut savoir | Leçon 33", "Les conditions du mariage, expliquées simplement, avec l'accord des deux époux et le respect de la loi.",
+    ["Quatre choses nécessaires", "Avec qui ?", "Ce qui est interdit", "Vivre ensemble"], None, "mariage islam, nikah, dot, mahr, wali, témoins mariage, se marier en islam"),
+34: ("Se séparer, et protéger les enfants | Leçon 34", "Le divorce en islam : quand, comment, et ce que l'on doit à l'autre et aux enfants.",
+    ["Le divorce", "Le délai d'attente", "Les droits de la femme", "Les enfants et les parents"], None, "divorce islam, talaq, idda, garde des enfants islam, pension, séparation couple"),
+35: ("Vendre et acheter avec honnêteté | Leçon 35", "Ce qui est permis et ce qui est interdit dans le commerce et les prêts.",
+    ["L'usure", "Ne rien cacher", "Savoir ce que l'on achète", "Travailler ensemble"], None, "commerce halal, riba, intérêt islam, vendre en islam, prêt islam, argent halal, usure"),
+36: ("Le testament, les dons et les objets trouvés | Leçon 36", "Préparer son testament, donner de son vivant, et que faire quand on trouve un objet.",
+    ["Le testament", "Donner", "Ce que l'on te confie", "Ce que tu trouves"], None, "testament islam, wasiya, don islam, waqf, objet trouvé, hiba"),
+37: ("Être juste : accuser, témoigner, pardonner | Leçon 37", "La justice entre les gens : les preuves, les voisins et les dettes.",
+    ["Accuser quelqu'un", "Témoigner", "Les voisins", "Les dettes"], None, "justice islam, témoignage, dette islam, voisin islam, droits du voisin, hadith darar"),
+38: ("Partager un héritage en islam : un exemple simple | Leçon 38", "Qui hérite, dans quel ordre, et comment faire le partage sur un exemple simple.",
+    ["Qui hérite ?", "Le mari et la femme", "Les parents et les enfants", "Un exemple"], None, "héritage islam, calcul héritage, succession islam, mirath, parts héritage, coran héritage"),
+39: ("Surveiller sa langue, respecter ses parents | Leçon 39", "La médisance, les parents, la famille, et de belles paroles du Prophète pour bien vivre.",
+    ["Surveiller sa langue", "Ses parents", "Les croyants entre eux", "Quatre phrases à retenir"], None, "médisance islam, ghiba, respect des parents islam, hadith, bon comportement, famille islam"),
+40: ("Le permis, l'interdit et le pardon | Leçon 40", "Ce que l'on évite, ce qui est permis, et comment revenir vers Dieu quand on s'est trompé.",
+    ["Manger et gagner ce qui est permis", "Le vin et le reste", "L'intention", "Le pardon"], None, "halal haram, tawba, repentir islam, pardon Allah, péchés, alcool islam"),
+41: ("La propreté du corps et les habits | Leçon 41", "Ongles, cheveux, barbe et vêtements : des règles simples de propreté et de pudeur.",
+    ["Prendre soin de son corps", "Les cheveux et la barbe", "S'habiller", "Petites habitudes"], None, "fitra, propreté islam, barbe islam, henné, habits islam, pudeur, tatouage islam"),
+42: ("Bien manger et bien boire | Leçon 42", "Deux phrases à dire, la main droite, et la règle des trois tiers.",
+    ["Avant de manger", "Pendant le repas", "Boire", "Après, et chez les autres"], None, "manger en islam, bismillah, hamdulillah, sunna repas, invocation repas, trois tiers"),
+43: ("Saluer, entrer et visiter | Leçon 43", "Le salut et sa réponse, demander la permission d'entrer, visiter les malades, partir en voyage.",
+    ["Saluer", "Qui salue qui ?", "Entrer chez les gens", "À la mosquée et en voyage"], None, "salam aleykoum, répondre au salam, politesse islam, visite malade, invocation voyage"),
+44: ("Les invocations de la journée | Leçon 44", "De petites phrases à dire après la prière, en sortant, quand on a peur, et avant de dormir.",
+    ["Se souvenir de Dieu", "Après la prière", "Du matin au soir", "Lire le Coran"], None, "invocations, dhikr, doua, invocation matin et soir, doua avant de dormir, tasbih après la prière"),
+45: ("Se soigner, et rester confiant | Leçon 45", "Les médicaments, la récitation du Coran, le mauvais œil, les étoiles, et la douceur avec les animaux.",
+    ["Se soigner", "Le Coran et la protection", "Les étoiles et la chance", "Les animaux"], None, "roqya, rouqya, mauvais oeil, se soigner islam, horoscope islam, chien islam, animaux islam"),
+46: ("Les rêves, les jeux et la science : la fin du livre | Leçon 46", "La dernière leçon du livre : les rêves, éternuer, les jeux, et le plus beau conseil, apprendre.",
+    ["Les rêves", "Bâiller et éternuer", "Les jeux et les animaux", "La science, et la fin du livre"], None, "rêve islam, cauchemar islam, éternuer islam, échecs islam, science islam, chercher la science"),
 }
 COMMUNS = "islam, apprendre l'islam, cours d'islam, islam pour débutants, islam sunnite, école malikite, fiqh malikite, converti islam, Risala, Ibn Abi Zayd al-Qayrawani"
 def m(t): return f"{int(t) // 60}:{int(t) % 60:02}"
 fiches, sommaire = [], []
+MAXI = int(sys.argv[2]) if len(sys.argv) > 2 else max(L)                                  # dernière leçon déjà montée
 for n, (titre, intro, points, coran, cles) in L.items():
+    if n > MAXI: continue
     ns = {}; exec((I / f"cours/lecon{n:02}/lecon.py").read_text(), ns); d = json.loads((Path(sys.argv[1]) / f"f{n}/donnees.json").read_text()); assert len(ns["T"]) == len(d["scenes"])
     ch, p = [(0, "Bienvenue")], 0
     for t, s in zip(ns["T"], d["scenes"]):
@@ -92,7 +124,7 @@ for n, (titre, intro, points, coran, cles) in L.items():
     if n in (6, 7, 8): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
     if n > 8: cr.append("Dessins : créations originales.")
     cr.append("Explications en français et autres mots arabes : voix de synthèse.")
-    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Prochaine leçon : tenir sa parole, les serments et les vœux."
+    suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Ce livre est terminé. Pour continuer : apprendre à lire l'arabe, sur cette chaîne."
     desc = f"{intro}\n\nDans cette leçon :\n" + "\n".join("• " + x for x in points) + "\n\nChapitres :\n" + "\n".join(f"{m(t)} {x}" for t, x in ch) + f"\n\n{suite}\n\nIslam sunnite, école malikite. Un cours pas à pas, qui suit un vrai livre dans son ordre.\n\nSources et crédits :\n" + "\n".join("- " + x for x in cr) + "\n\n#islam #apprendrelislam #malikite"
     tags = f"{cles}, {COMMUNS}"; com = "Quel point de cette leçon veux-tu que l'on revoie ensemble ? Écris-le ici."
     assert len(titre) <= 100 and len(desc) <= 5000 and len(tags) <= 500 and not re.search("[<>]", titre + desc), (n, len(titre), len(tags))
@@ -101,14 +133,14 @@ for n, (titre, intro, points, coran, cles) in L.items():
     fiches.append(f'''<details id="l{n}"{" open" if n == 1 else ""}><summary><span class="n">{n}</span><span class="s">{e(ns["TITRE"])}<small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg, {m(d["fin"])}</small></span><span class="etat">Publiée</span></summary>
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
-AVANT = [("a1", "Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la 31."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
+AVANT = [("a1", f"Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la {MAXI}."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
 REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h, dans l'ordre. Voir le calendrier.")]
 CH = "Taallam, تَعَلَّمْ, veut dire « apprends ».\n\nApprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
 # calendrier voulu par le propriétaire : leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h
-DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09", 16: "2027-02-12", 17: "2027-02-16", 18: "2027-02-19", 19: "2027-02-23", 20: "2027-02-26", 21: "2027-03-02", 22: "2027-03-05", 23: "2027-03-09", 24: "2027-03-12", 25: "2027-03-16", 26: "2027-03-19", 27: "2027-03-23", 28: "2027-03-26", 29: "2027-03-30", 30: "2027-04-02", 31: "2027-04-06"}
+DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09", 16: "2027-02-12", 17: "2027-02-16", 18: "2027-02-19", 19: "2027-02-23", 20: "2027-02-26", 21: "2027-03-02", 22: "2027-03-05", 23: "2027-03-09", 24: "2027-03-12", 25: "2027-03-16", 26: "2027-03-19", 27: "2027-03-23", 28: "2027-03-26", 29: "2027-03-30", 30: "2027-04-02", 31: "2027-04-06", 32: "2027-04-09", 33: "2027-04-13", 34: "2027-04-16", 35: "2027-04-20", 36: "2027-04-23", 37: "2027-04-27", 38: "2027-04-30", 39: "2027-05-04", 40: "2027-05-07", 41: "2027-05-11", 42: "2027-05-14", 43: "2027-05-18", 44: "2027-05-21", 45: "2027-05-25", 46: "2027-05-28"}
 JOURS, MOIS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split(), "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 def jour(d): d = date.fromisoformat(d); return f"{JOURS[d.weekday()].capitalize()} {'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}"
-assert list(DATES) == list(L)
+assert list(DATES) == list(L); DATES = {n: d for n, d in DATES.items() if n <= MAXI}
 CAL = "".join(f'<li data-l="l{n}"><a href="#l{n}"><b>{jour(d)}{"" if n < 4 else ", 18 h"}</b><span>Leçon {n} : {html.escape(L[n][0].split(" | ")[0])}</span><small>Lecon-{n:02}.mp4 et Miniature-{n:02}.jpg</small></a><i>Publiée</i></li>' for n, d in DATES.items())
 page = '''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Publications de Taallam</title><style>
 :root{--f:#0b1615;--p:#12211f;--l:#29403d;--t:#eef3f0;--d:#a9bab5;--o:#dcb96a}
