@@ -66,7 +66,7 @@ tb(5, "Peu, mais en comprenant", C % 133, [
  "Lire tout le Coran en une semaine, c'est bien. Mais en lire peu, et bien le comprendre, c'est encore mieux.",
  "Alors, lis une page par jour, dans ta langue si tu ne lis pas l'arabe. Et réfléchis à ce que tu lis."]),
 ] + fin(44, 5, "رِسَالَة, chapitre 43, p. 131-133", [
- ("Après la prière : combien de fois chaque phrase ?", "33 fois", "Après la prière, combien de fois dit-on chaque phrase ?", "Trente-trois fois."),
+ ("Après la prière : combien de fois chaque phrase ?", "33 fois", "Après la prière, combien de fois répète-t-on chaque phrase ?", "Trente-trois fois."),
  ("De quel côté se couche-t-on ?", "Le côté droit", "De quel côté se couche-t-on ?", "Sur le côté droit."),
  ("Coran : beaucoup, ou bien comprendre ?", "Bien comprendre", "Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ?", "Bien le comprendre.")],
  [("Apprendre une seule de ces phrases", "Choisis une seule de ces phrases, et apprends-la cette semaine."),

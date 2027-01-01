@@ -79,7 +79,7 @@ Cinquième partie. Une personne doit de l'argent, et elle n'a vraiment rien. On 
 
 **Après une mort**
 
-Quand une personne meurt, que fait-on de son argent ? Il y a un ordre. D'abord, on paie l'enterrement. Ensuite, ses dettes. Puis son testament. Et à la fin, on partage l'héritage. Les dettes passent donc avant la famille. Une dette, c'est sérieux.
+Quand une personne meurt, que deviennent ses biens ? Il y a un ordre. D'abord, on paie l'enterrement. Ensuite, ses dettes. Puis son testament. Et à la fin, on partage l'héritage. Les dettes passent donc avant la famille. Une dette, c'est sérieux.
 
 *Source : رِسَالَة, chapitre 38, p. 114-115. Trad. L. Bercher, revue par M. Zawi*
 

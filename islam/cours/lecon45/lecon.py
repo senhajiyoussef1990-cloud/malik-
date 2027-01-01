@@ -8,7 +8,7 @@ T = debut(45, "quarante-cinquième", "Se soigner,<br>et rester confiant", "chapi
  f"Tu es malade. Est-ce que tu pries, ou est-ce que tu vas chez le médecin ? Les deux ! {DIEU}, a créé la maladie, et aussi le remède.",
  "Voyons comment se soigner, sans tomber dans la peur ni dans la magie."]) + [
 rappel(45, "رِسَالَة, chapitre 43, p. 132-133", [
- ("Après la prière : combien de fois chaque phrase ?", "33 fois", "Après la prière, combien de fois dit-on chaque phrase ?", "Trente-trois fois."),
+ ("Après la prière : combien de fois chaque phrase ?", "33 fois", "Après la prière, combien de fois répète-t-on chaque phrase ?", "Trente-trois fois."),
  ("Coran : beaucoup, ou bien comprendre ?", "Bien comprendre", "Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ?", "Bien le comprendre.")]),
 tb(2, "Prendre un médicament", C % 134, [
  cit(1, "وَالتَّعَالُجِ وَشُرْبِ الدَّوَاءِ", "wa t-ta‘âlouji wa chourbi d-dawâ’", "« chercher à se soigner en usant de médicaments »")], [

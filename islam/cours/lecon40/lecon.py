@@ -9,7 +9,7 @@ T = debut(40, "quarantième", "Le permis, l'interdit<br>et le pardon", "chapitre
  "Voyons lesquelles. Et surtout, voyons ce que l'on fait quand on a fauté."]) + [
 rappel(40, "رِسَالَة, chapitre 40, p. 123-126", [
  ("Combien de jours peut-on rester fâché ?", "Trois au plus", "Combien de jours peut-on rester fâché ?", "Trois jours, pas plus."),
- ("« Ne te mets pas en colère » : en arabe ?", "لَا تَغْضَبْ", "Comment dit-on « ne te mets pas en colère », en arabe ?", "On dit : لَا تَغْضَبْ.")]),
+ ("« Ne te mets pas en colère » : en arabe ?", "لَا تَغْضَبْ", "« Ne te mets pas en colère » : quelle est la phrase arabe ?", "On dit : لَا تَغْضَبْ.")]),
 tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 40, p. 124", [
  lig(1, "حَلَال", "halâl", "Permis", "bon pour toi"),
  lig(2, "حَرَام", "harâm", "Interdit", "à éviter"), rep(3)], [

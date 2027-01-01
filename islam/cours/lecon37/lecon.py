@@ -60,7 +60,7 @@ tb(5, "Celui qui ne peut pas payer", C % "113-114", [
  "S'il ne peut pas payer, c'est toi qui paies. Réfléchis avant de signer."]),
 tb(5, "Après une mort", C % "114-115", [
  cit(1, "وَيُبْدَأُ بِالكَفَنِ ثُمَّ الدَّيْنِ<br>ثُمَّ الوَصِيَّةِ ثُمَّ المِيرَاثِ", "wa youbda’ou bi-l-kafani thoumma d-dayni thoumma l-wasiyyati thoumma l-mîrâth", "« puis les dettes, puis les legs, puis l'héritage »")], [
- "Quand une personne meurt, que fait-on de son argent ? Il y a un ordre.",
+ "Quand une personne meurt, que deviennent ses biens ? Il y a un ordre.",
  "D'abord, on paie l'enterrement. Ensuite, ses dettes. Puis son testament. Et à la fin, on partage l'héritage.",
  "Les dettes passent donc avant la famille. Une dette, c'est sérieux."]),
 ] + fin(37, 5, "رِسَالَة, chapitre 38, p. 110-115", [

@@ -13,7 +13,7 @@ Tu es malade. Est-ce que tu pries, ou est-ce que tu vas chez le médecin ? Les d
 
 **Rappel de la leçon 44**
 
-D'abord, deux questions sur la leçon précédente. Après la prière, combien de fois dit-on chaque phrase ? [silence 4 s] Trente-trois fois. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
+D'abord, deux questions sur la leçon précédente. Après la prière, combien de fois répète-t-on chaque phrase ? [silence 4 s] Trente-trois fois. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
 
 *Source : رِسَالَة, chapitre 43, p. 132-133*
 

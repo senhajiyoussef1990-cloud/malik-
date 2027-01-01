@@ -85,7 +85,7 @@ Cinquième partie. Et le Coran ? Lire tout le Coran en une semaine, c'est bien. 
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Après la prière, combien de fois dit-on chaque phrase ? [silence 4 s] Trente-trois fois. Deuxième question. De quel côté se couche-t-on ? [silence 4 s] Sur le côté droit. Troisième question. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
+Terminons par trois questions. Première question. Après la prière, combien de fois répète-t-on chaque phrase ? [silence 4 s] Trente-trois fois. Deuxième question. De quel côté se couche-t-on ? [silence 4 s] Sur le côté droit. Troisième question. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
 
 *Source : Réponses : رِسَالَة, chapitre 43, p. 131-133*
 

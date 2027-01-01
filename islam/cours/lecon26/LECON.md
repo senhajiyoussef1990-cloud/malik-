@@ -85,7 +85,7 @@ Terminons par trois questions. Première question. Où fait-on cette retraite ? 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Passe dix minutes au calme, sans téléphone, et pense à Dieu. Et cherche une mosquée qui accueille les retraites, près de chez toi. Dans la leçon vingt-sept, nous verrons la zakat : donner une part de son argent à ceux qui en ont besoin. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Passe dix minutes au calme, sans téléphone, et pense à Dieu. Et cherche une mosquée qui accueille les retraites, près de chez toi. Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 24 et 25, p. 58-61. Trad. L. Bercher, revue par M. Zawi*
 

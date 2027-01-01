@@ -64,7 +64,7 @@ tb(5, "Si tu tombes malade", C % 58, [
  ("Quand entre-t-on ?", "Avant le coucher du soleil", "À quel moment entre-t-on à la mosquée ?", "Avant le coucher du soleil.")],
  [("Passer dix minutes au calme, sans téléphone", "Passe dix minutes au calme, sans téléphone, et pense à Dieu."),
   ("Chercher une mosquée qui accueille les retraites", "Et cherche une mosquée qui accueille les retraites, près de chez toi.")],
- ("Chapitre 25 : la zakat, donner une part de son argent", "Dans la leçon vingt-sept, nous verrons la zakat : donner une part de son argent à ceux qui en ont besoin."), "رِسَالَة, chapitres 24 et 25, p. 58-61")
+ ("Chapitre 25 : la zakat, donner une part de son argent", "Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin."), "رِسَالَة, chapitres 24 et 25, p. 58-61")
 SOURCES = sources("chapitre 24", ["وَلَا يَكُونُ إِلَّا مُتَتَابِعًا وَلَا يَكُونُ إِلَّا فِي المَسَاجِدِ", "وَلَا يَعُودُ مَرِيضًا وَلَا يُصَلِّي عَلَى جَنَازَةٍ وَلَا يَخْرُجُ لِتِجَارَةٍ"])
 RELECTEUR = '''- **À vérifier en priorité** : la durée. Le texte arabe dit « le moins que nous préférons est dix jours ». La traduction française dit « la durée maximum ». La leçon suit l'arabe.
 - « Beaucoup de musulmans la font à la fin du Ramadan », « prier, lire le Coran et penser à Dieu » et le téléphone sont de nous.

@@ -13,7 +13,7 @@ Presque tout est permis. اللَّه, سُبْحَانَهُ وَتَعَالَ
 
 **Rappel de la leçon 39**
 
-D'abord, deux questions sur la leçon précédente. Combien de jours peut-on rester fâché ? [silence 4 s] Trois jours, pas plus. Comment dit-on « ne te mets pas en colère », en arabe ? [silence 4 s] On dit : لَا تَغْضَبْ.
+D'abord, deux questions sur la leçon précédente. Combien de jours peut-on rester fâché ? [silence 4 s] Trois jours, pas plus. « Ne te mets pas en colère » : quelle est la phrase arabe ? [silence 4 s] On dit : لَا تَغْضَبْ.
 
 *Source : رِسَالَة, chapitre 40, p. 123-126*
 
