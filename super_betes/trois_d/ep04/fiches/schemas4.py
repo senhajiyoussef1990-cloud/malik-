@@ -27,9 +27,29 @@ def nuit_froide(t):   # nuit froide : dehors moins de 10 degrés, plus de 20 dan
     if q > .5: mot(d, 166, 128, 'MOINS', 19, (160, 206, 250)); mot(d, 166, 160, 'DE 10 °C', 24, (160, 206, 250)); mot(d, 428, 112, 'PLUS', 19, (255, 190, 130)); mot(d, 428, 144, 'DE 20 °C', 24, (255, 190, 130))
     for x, y in ((390, 220), (430, 220), (470, 220), (410, 204), (450, 204)): oiseau(d, x, y, 1.1)
     return m
-SCH = dict(coupe=coupe_nid, nuit=nuit_froide)
+def dents(t):   # une incisive en coupe : l'émail orange, chargé de fer, devant ; la dentine, plus tendre, s'use derrière : biseau toujours coupant
+    m, d = toile((34, 48, 42)); k = lis(.3, 1.0, t); q = lis(1.2, 1.9, t); rect(d, 196, 0, 348, 74, (196, 112, 108), 0); E = [(226, 60), (250, 60), (250, 262), (240, 246)]; h = 262 - 90 * lis(.9, 2.2, t)
+    poly(d, [(250, 60), (318, 60), (318, h - 40 if h < 262 else 222), (250, 256)], (238, 226, 198)); poly(d, E, (226, 122, 34)); poly(d, [(226, 60), (231, 60), (243, 248), (240, 246)], (246, 164, 76))
+    if k > .5: d.line((150 * K, 150 * K, 232 * K, 150 * K), fill=O, width=3 * K); mot(d, 142, 138, 'ÉMAIL + FER', 20, (255, 176, 90), 'rm'); mot(d, 142, 162, 'très dur', 17, B, 'rm', 'SemiBold')
+    if q > .5: d.line((296 * K, 120 * K, 372 * K, 120 * K), fill=O, width=3 * K); mot(d, 380, 108, 'DENTINE', 20, (238, 226, 198), 'lm'); mot(d, 380, 132, 's’use plus vite', 17, B, 'lm', 'SemiBold')
+    if t > 2.0: mot(d, 268, 282, 'LE BORD RESTE COUPANT', 19, B)
+    return m
+def castor(d, x, y, s=1, c=(112, 72, 42)):   # petite silhouette, tête à droite
+    poly(d, [(x - 20 * s, y), (x - 44 * s, y - 5 * s), (x - 50 * s, y + 2 * s), (x - 44 * s, y + 8 * s), (x - 20 * s, y + 6 * s)], (62, 46, 38)); ell(d, x, y, 25 * s, 14 * s, c); ell(d, x + 25 * s, y - 6 * s, 12 * s, 10 * s, c); ell(d, x + 20 * s, y - 15 * s, 4 * s, 4 * s, (84, 54, 32)); ell(d, x + 29 * s, y - 9 * s, 1.8 * s, 1.8 * s, (20, 14, 10)); ell(d, x + 36 * s, y - 5 * s, 2.5 * s, 2.5 * s, (40, 26, 20))
+def hutte(t):   # la hutte en coupe : chambre au sec au-dessus de l'eau, tunnel d'entrée noyé
+    m, d = toile((176, 206, 222)); rect(d, 0, 160, 520, 300, (52, 104, 124), 0); rect(d, 0, 268, 520, 300, (92, 72, 50), 0); P = [(290 + 190 * math.cos(a), 272 - 226 * math.sin(a) ** .9) for a in [math.pi * i / 40 for i in range(41)]]; poly(d, P, (124, 92, 58))
+    for i in range(90):
+        a = math.pi * (.04 + .92 * ((i * 53) % 90) / 90); r = .55 + .4 * ((i * 37) % 11) / 11; x, y = 290 + 190 * r * math.cos(a), 272 - 226 * r * math.sin(a); g = ((i * 29) % 17 - 8) / 9; d.line(((x - 16) * K, (y - 9 * g) * K, (x + 16) * K, (y + 9 * g) * K), fill=(160, 124, 82) if i % 2 else (90, 64, 40), width=3 * K)
+    V = (48, 34, 24); ell(d, 300, 116, 74, 38, V); rect(d, 228, 116, 372, 154, V, 8); k = lis(.5, 1.0, t)
+    T = [(252, 150), (206, 196), (158, 236), (96, 240)]; poly(d, [(238, 156), (274, 156), (232, 214), (176, 258), (88, 260), (88, 222), (154, 220), (196, 186)], (40, 84, 102))
+    castor(d, 312, 139, .95)
+    if t > .5: u = lis(.7, 2.3, t) * 2.999; i = int(u); f = u - i; x = T[3 - i][0] + (T[2 - i][0] - T[3 - i][0]) * f; y = T[3 - i][1] + (T[2 - i][1] - T[3 - i][1]) * f; castor(d, x, y, .5)
+    if k > .5: mot(d, 300, 64, 'CHAMBRE AU SEC', 18, B)
+    if t > 1.3: mot(d, 16, 282, 'ENTRÉE SOUS L’EAU', 19, B, 'lm')
+    return m
+SCH = dict(coupe=coupe_nid, nuit=nuit_froide, dents=dents, hutte=hutte)
 if __name__ == '__main__':
-    P = Image.new('RGB', (1560, 600))
+    P = Image.new('RGB', (1560, 300 * len(SCH)))
     for j, f in enumerate(SCH.values()):
         for i, t in enumerate((.8, 1.6, 2.6)): P.paste(f(t).resize((520, 300)), (i * 520, j * 300))
     P.save('k/schemas.jpg')
