@@ -71,7 +71,7 @@ L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-cl
 32: ("Tenir sa parole : les serments et les vœux | Leçon 32", "Tu as juré, ou promis quelque chose à Dieu ? Voici ce que cela engage, et comment réparer.",
     ["Jurer", "Quatre serments", "Réparer", "Les vœux"], None, "serment islam, jurer par Allah, kaffara, expiation serment, voeu islam, nadhr, tenir sa parole"),
 33: ("Le mariage en islam : ce qu'il faut savoir | Leçon 33", "Les conditions du mariage, expliquées simplement, avec l'accord des deux époux et le respect de la loi.",
-    ["Quatre choses nécessaires", "Avec qui ?", "Ce qui est interdit", "Vivre ensemble"], None, "mariage islam, nikah, dot, mahr, wali, témoins mariage, se marier en islam"),
+    ["Ce qu'il faut", "Avec qui ?", "Ce qui est interdit", "Vivre ensemble"], None, "mariage islam, nikah, dot, mahr, wali, témoins mariage, se marier en islam"),
 34: ("Se séparer, et protéger les enfants | Leçon 34", "Le divorce en islam : quand, comment, et ce que l'on doit à l'autre et aux enfants.",
     ["Le divorce", "Le délai d'attente", "Les droits de la femme", "Les enfants et les parents"], None, "divorce islam, talaq, idda, garde des enfants islam, pension, séparation couple"),
 35: ("Vendre et acheter avec honnêteté | Leçon 35", "Ce qui est permis et ce qui est interdit dans le commerce et les prêts.",

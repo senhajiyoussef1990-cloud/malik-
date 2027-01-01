@@ -60,7 +60,7 @@ tb(5, "Petites habitudes", C % 129, [
  pt(2, "Ne pas marcher « avec une seule chaussure »")], [
  "Cinquième partie. Pour mettre tes chaussures, commence par le pied droit.",
  "Pour les enlever, commence par le pied gauche.",
- "Et ne marche pas avec une seule chaussure. Tu pourrais tomber !"], [["pieds", 0]]),
+ "Et ne marche pas avec une seule chaussure. Tu pourrais tomber !"]),
 tb(5, "Un homme et une femme", C % 129, [
  cit(1, "وَلَا يَخْلُو رَجُلٌ بِامْرَأَةٍ<br>لَيْسَتْ مِنْهُ بِمَحْرَمٍ", "wa lâ yakhloû rajouloun bi-mra’atin laysat minhou bi-mahram", "« L'homme n'aura pas de tête à tête »")], [
  "Une dernière règle de pudeur.",

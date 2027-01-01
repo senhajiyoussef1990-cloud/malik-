@@ -75,7 +75,7 @@ Cinquième partie. La mosquée n'est pas un atelier. On n'y fait pas son travail
 
 Tu pars en voyage ? En montant, dis : بِسْمِ اللَّهِ. Une fois installé, on récite ces mots du Coran. Ils sont à l'écran, avec les lettres françaises. On y remercie Dieu : sans Lui, nous ne pourrions pas conduire ces machines, ni ces animaux. Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant.
 
-*Source : رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi*
+*Source : Coran, sourate 43, versets 13 et 14, cités dans la رِسَالَة, chapitre 43, p. 133*
 
 **Vérifions**
 

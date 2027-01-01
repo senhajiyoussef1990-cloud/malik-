@@ -18,7 +18,7 @@ D'abord, deux questions sur la leçon précédente. Quand on doit jurer, par qui
 *Source : رِسَالَة, chapitre 31, p. 74*
 
 
-### 2. Quatre choses nécessaires
+### 2. Ce qu'il faut
 
 **Le mot à retenir**
 

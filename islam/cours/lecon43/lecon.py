@@ -50,7 +50,7 @@ tb(5, "Respecter la mosquée", C % 133, [
  "Cinquième partie. La mosquée n'est pas un atelier. On n'y fait pas son travail.",
  "On n'y mange pas un vrai repas. Quelque chose de léger et de sec, comme une datte, c'est permis.",
  "On la garde propre, comme la maison d'une personne que l'on aime."], [["mosquee", 0]]),
-tb(5, "Partir en voyage", C % 133, [
+tb(5, "Partir en voyage", "Coran, sourate 43, versets 13 et 14, cités dans la رِسَالَة, chapitre 43, p. 133", [
  verset(1, "43:13", "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ", "soubhâna l-ladhî sakhkhara lanâ hâdhâ wa mâ kounnâ lahou mouqrinîn", "« Gloire à Celui qui nous a soumis tout cela »", "سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ"),
  verset(1, "43:14", "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ", "wa innâ ilâ rabbinâ la-mounqaliboûn", "« C'est à notre Seigneur que nous ferons retour »", "وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ")], [
  "Tu pars en voyage ? En montant, dis : بِسْمِ اللَّهِ.",

@@ -2,7 +2,7 @@
 from communs import *
 neuf()
 NUMERO, TITRE = 33, "Le mariage"
-PLAN = ['Rappel', 'Quatre choses nécessaires', 'Avec qui ?', 'Ce qui est interdit', 'Vivre ensemble']
+PLAN = ['Rappel', 'Ce qu\'il faut', 'Avec qui ?', 'Ce qui est interdit', 'Vivre ensemble']
 C = "رِسَالَة, chapitre 32, p. %s. " + B
 T = debut(33, "trente-troisième", "Le mariage", "chapitre 32", [
  f"Deux personnes veulent vivre ensemble, devant {DIEU}, et devant les gens. C'est un beau projet, et c'est aussi un contrat.",
