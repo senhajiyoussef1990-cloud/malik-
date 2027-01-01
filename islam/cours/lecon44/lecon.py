@@ -59,7 +59,7 @@ tb(4, "Avant de dormir", C % "131-132", [
  "Le soir, on se couche sur le côté droit, la main droite sous la joue.",
  "Et on dit : mon Dieu, c'est en Ton nom que je me couche, et c'est en Ton nom que je me lèverai.",
  "Si Tu prends mon âme, pardonne-lui. Si Tu me la laisses, protège-la.",
- "Essaie ce soir. On s'endort le cœur léger."], [["nuit", 0]]),
+ "Essaie ce soir. On s'endort le cœur léger."], [["etoiles", 0]]),
 tb(5, "Peu, mais en comprenant", C % 133, [
  cit(1, "وَالتَّفَهُّمُ مَعَ قِلَّةِ القِرَاءَةِ أَفْضَلُ", "wa t-tafahhoumou ma‘a qillati l-qirâ’ati afdal", "« il est plus méritoire d'en réciter peu en s'efforçant de le bien comprendre »")], [
  "Cinquième partie. Et le Coran ?",
