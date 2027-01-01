@@ -1,0 +1,283 @@
+{
+ "numero": 38,
+ "titre": "Partager un héritage",
+ "plan": [
+  "Rappel",
+  "Qui hérite ?",
+  "Le mari et la femme",
+  "Les parents et les enfants",
+  "Un exemple"
+ ],
+ "recitations": [],
+ "phon": {
+  "الثُّلُثُ": "ath-thoulouth",
+  "الثُّمُنُ": "ath-thoumoun",
+  "الرُّبُعُ": "ar-roubou‘",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "السُّدُسُ": "as-soudous",
+  "اللَّه": "Allâh",
+  "المِيرَاث": "al-mîrâth",
+  "النِّصْفُ": "an-nisf",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَلِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ": "fa-li-dh-dhakari mithlou hazzi l-ounthayayn",
+  "وَلَا يَرِثُ المُسْلِمُ الكَافِرَ وَلَا الكَافِرُ المُسْلِمَ": "wa lâ yarithou l-mouslimou l-kâfira wa la l-kâfirou l-mouslim"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la trente-huitième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 38",
+     "x": "Partager un héritage",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 39"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 37",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Qui doit prouver ?",
+     "y": "Celui qui accuse"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Les dettes ou l'héritage d'abord ?",
+     "y": "Les dettes"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 38, p. 110-115"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "المِيرَاث",
+     "f": "l'héritage"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 39, p. 115"
+  },
+  {
+   "p": 2,
+   "h": "Ceux qui héritent",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Hommes : le fils, le petit-fils, le père, le grand-père, le frère, l'oncle, le mari…"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Femmes : la fille, la fille du fils, la mère, la grand-mère, la sœur, l'épouse"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 115. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La part du mari",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "النِّصْفُ",
+     "f": "La moitié",
+     "s": "si sa femme n'a pas laissé d'enfant"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الرُّبُعُ",
+     "f": "Le quart",
+     "s": "si elle a laissé un enfant"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 115. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La part de la femme",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الرُّبُعُ",
+     "f": "Le quart",
+     "s": "si son mari n'a pas laissé d'enfant"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الثُّمُنُ",
+     "f": "Le huitième",
+     "s": "s'il a laissé un enfant"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 115. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La part des parents",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "السُّدُسُ",
+     "f": "Le sixième chacun",
+     "s": "si le mort a laissé un fils"
+    },
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الثُّلُثُ",
+     "f": "Le tiers pour la mère",
+     "s": "s'il n'a ni enfant, ni plusieurs frères et sœurs"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 115-116. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La part des enfants",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَلِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ",
+     "f": "« la part du fils est égale à celle de deux filles »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Une fille seule : la moitié. Deux filles ou plus : les deux tiers"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 116. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Un exemple",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Un homme laisse 24 000 euros, sa femme, un fils et une fille"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "La femme : un huitième, 3 000 euros"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Le fils : 14 000 euros"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "La fille : 7 000 euros"
+    }
+   ],
+   "s": "Calcul de la leçon, d'après la رِسَالَة, chapitre 39, p. 115-116"
+  },
+  {
+   "p": 5,
+   "h": "Des cas particuliers",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يَرِثُ المُسْلِمُ الكَافِرَ وَلَا الكَافِرُ المُسْلِمَ",
+     "f": "Entre un musulman et un non-musulman : pas d'héritage"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Celui qui a tué n'hérite pas"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 117-118. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "La femme, si le mari a un enfant ?",
+     "y": "Un huitième"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Une fille seule, sans fils ?",
+     "y": "La moitié"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Qui fait un vrai partage ?",
+     "y": "Un spécialiste"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 39, p. 115-118"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Refaire le calcul avec 48 000 euros"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Noter les adresses d'un imam et d'un notaire"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 39",
+     "x": "Chapitre 40 : surveiller sa langue, et respecter les autres"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 39 et 40, p. 115-127. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "numero": 33,
+ "titre": "Le mariage",
+ "plan": [
+  "Rappel",
+  "Quatre choses nécessaires",
+  "Avec qui ?",
+  "Ce qui est interdit",
+  "Vivre ensemble"
+ ],
+ "recitations": [],
+ "phon": {
+  "إِلَّا بِرِضَاهَا وَتَأْذَنُ بِالقَوْلِ": "illâ bi-ridâhâ wa ta’dhanou bi-l-qawl",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "اللَّه": "Allâh",
+  "النِّكَاح": "an-nikâh",
+  "رِسَالَة": "Risâla",
+  "سَبْعًا بِالقَرَابَةِ وَسَبْعًا بِالرَّضَاعِ وَالصِّهْرِ": "sab‘an bi-l-qarâbati wa sab‘an bi-r-radâ‘i wa s-sihr",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً": "fa-innahou youharrimou wa in massatan wâhida",
+  "وَعَلَيْهِ النَّفَقَةُ وَالسُّكْنَى بِقَدْرِ وُجْدِهِ": "wa ‘alayhi n-nafaqatou wa s-souknâ bi-qadri woujdih",
+  "وَلَا نِكَاحَ إِلَّا بِوَلِيٍّ وَصَدَاقٍ وَشَاهِدَيْ عَدْلٍ": "wa lâ nikâha illâ bi-waliyyin wa sadâqin wa châhiday ‘adl",
+  "وَلَا نِكَاحُ المُتْعَةِ وَهُوَ النِّكَاحُ إِلَى أَجَلٍ": "wa lâ nikâhou l-mout‘ati wa houwa n-nikâhou ilâ ajal",
+  "وَلَا يَخْطُبُ أَحَدٌ عَلَى خِطْبَةِ أَخِيهِ": "wa lâ yakhtoubou ahadoun ‘alâ khitbati akhîh",
+  "وَلْيَعْدِلْ بَيْنَ نِسَائِهِ": "wa l-ya‘dil bayna nisâ’ih"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la trente-troisième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 33",
+     "x": "Le mariage",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 32"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 32",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Par qui jure-t-on ?",
+     "y": "Par Dieu, ou on se tait"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Comment réparer un serment ?",
+     "y": "Nourrir dix pauvres"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "النِّكَاح",
+     "f": "le mariage"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 32, p. 76"
+  },
+  {
+   "p": 2,
+   "h": "Ce qu'il faut",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا نِكَاحَ إِلَّا بِوَلِيٍّ وَصَدَاقٍ وَشَاهِدَيْ عَدْلٍ",
+     "f": "« tuteur matrimonial »… « la dot »… « deux témoins »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Le responsable de la mariée"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Un don pour elle"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Deux témoins honnêtes"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 76. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Son accord à elle",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "إِلَّا بِرِضَاهَا وَتَأْذَنُ بِالقَوْلِ",
+     "f": "La femme déjà mariée une fois : « qu'avec son consentement explicite »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 76-77. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La famille proche",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "سَبْعًا بِالقَرَابَةِ وَسَبْعًا بِالرَّضَاعِ وَالصِّهْرِ",
+     "f": "« sept catégories de femmes, en raison de la parenté »… « en raison de l'allaitement ou de l'alliance »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "La mère, la fille, la sœur, la tante, la nièce"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 78. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le même lait",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً",
+     "f": "« même s'il n'y a eu qu'une seule succion »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pendant les deux premières années"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 84. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Des mariages interdits",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا نِكَاحُ المُتْعَةِ وَهُوَ النِّكَاحُ إِلَى أَجَلٍ",
+     "f": "« ni le mariage à terme »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« ni le mariage sans dot »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Ni l'échange de deux femmes"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 77. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une demande à la fois",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يَخْطُبُ أَحَدٌ عَلَى خِطْبَةِ أَخِيهِ",
+     "f": "« On ne devra pas demander en mariage une femme déjà demandée par un autre Musulman »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 77. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ce que le mari doit",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَعَلَيْهِ النَّفَقَةُ وَالسُّكْنَى بِقَدْرِ وُجْدِهِ",
+     "f": "« les aliments et le logement dans la mesure de ses moyens »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 79. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La justice",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلْيَعْدِلْ بَيْنَ نِسَائِهِ",
+     "f": "« Le mari devra traiter ses épouses avec égalité »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 79. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Combien de témoins ?",
+     "y": "Deux"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "À qui est le don du mari ?",
+     "y": "À la femme"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Peut-on se marier pour un mois ?",
+     "y": "Non"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 32, p. 76-84"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Nommer les trois choses nécessaires"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Demander conseil avant un vrai projet de mariage"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 34",
+     "x": "Chapitres 32 et 33 : se séparer, et s'occuper des enfants"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 32 et 33, p. 76-86. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}

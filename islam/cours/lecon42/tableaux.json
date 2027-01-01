@@ -1,0 +1,268 @@
+{
+ "numero": 42,
+ "titre": "Bien manger et bien boire",
+ "plan": [
+  "Rappel",
+  "Avant de manger",
+  "Pendant le repas",
+  "Boire",
+  "Après, et chez les autres"
+ ],
+ "recitations": [],
+ "phon": {
+  "الحَمْدُ لِلَّهِ": "al-hamdou li-Llâh",
+  "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "اللَّه": "Allâh",
+  "بِسْمِ اللَّهِ": "bismi Llâh",
+  "ثُلُثًا لِلطَّعَامِ وَثُلُثًا لِلشَّرَابِ وَثُلُثًا لِلنَّفَسِ": "thoulouthan li-t-ta‘âmi wa thoulouthan li-ch-charâbi wa thoulouthan li-n-nafas",
+  "رِسَالَة": "Risâla",
+  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "وَإِذَا أَكَلْتَ مَعَ غَيْرِكَ أَكَلْتَ مِمَّا يَلِيكَ": "wa idhâ akalta ma‘a ghayrika akalta mimmâ yalîk",
+  "وَلَا تَعُبَّ المَاءَ عَبًّا وَلْتَمُصَّهُ مَصًّا": "wa lâ ta‘oubba l-mâ’a ‘abban wa l-tamoussahou massâ",
+  "وَلْتُجِبْ إِذَا دُعِيتَ إِلَى وَلِيمَةِ المُعْرِسِ": "wa l-toujib idhâ dou‘îta ilâ walîmati l-mou‘ris"
+ },
+ "tableaux": [
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+     "f": "Bienvenue dans la quarante-deuxième leçon"
+    }
+   ]
+  },
+  {
+   "p": 0,
+   "e": [
+    {
+     "t": "titre",
+     "q": 0,
+     "n": "Leçon 42",
+     "x": "Bien manger<br>et bien boire",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 42"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "h": "Rappel de la leçon 41",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Quelle chaussure met-on en premier ?",
+     "y": "La droite"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Un homme peut-il porter une bague en or ?",
+     "y": "Non"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 41, p. 128-129"
+  },
+  {
+   "p": 2,
+   "h": "Au nom de Dieu",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "بِسْمِ اللَّهِ",
+     "f": "« au nom de Dieu »"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Les mains propres",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Se laver les mains avant, si elles sont sales"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Se laver les mains et la bouche après"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Trois tiers",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "ثُلُثًا لِلطَّعَامِ وَثُلُثًا لِلشَّرَابِ وَثُلُثًا لِلنَّفَسِ",
+     "f": "« un tiers pour la nourriture, un tiers pour la boisson et un tiers pour la respiration »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Manger avec les autres",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَإِذَا أَكَلْتَ مَعَ غَيْرِكَ أَكَلْتَ مِمَّا يَلِيكَ",
+     "f": "On se sert dans la « partie du plat la plus proche »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Une bouchée après l'autre"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Bien mâcher"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129-130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Boire doucement",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا تَعُبَّ المَاءَ عَبًّا وَلْتَمُصَّهُ مَصًّا",
+     "f": "« par petites gorgées »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "On éloigne le verre pour respirer"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Passer le verre",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« tu passeras le verre à ton voisin de droite »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Pas de « vases d'or ou d'argent »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Dire merci",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "الحَمْدُ لِلَّهِ",
+     "f": "« Louanges à Dieu »"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Avant d'aller à la mosquée",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Ni ail, ni oignon, ni poireau crus"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Une invitation de mariage",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلْتُجِبْ إِذَا دُعِيتَ إِلَى وَلِيمَةِ المُعْرِسِ",
+     "f": "« Il faut accepter les invitations aux repas de noces »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que dit-on avant de manger ?",
+     "y": "بِسْمِ اللَّهِ"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Avec quelle main mange-t-on ?",
+     "y": "La droite"
+    },
+    {
+     "t": "qu",
+     "q": 5,
+     "r": 6,
+     "x": "Que dit-on après ?",
+     "y": "الحَمْدُ لِلَّهِ"
+    }
+   ],
+   "s": "Réponses : رِسَالَة, chapitre 42, p. 129-130"
+  },
+  {
+   "p": 5,
+   "h": "Pour la prochaine fois",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Dire les deux phrases à chaque repas"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "S'arrêter avant d'être trop plein"
+    },
+    {
+     "t": "suite",
+     "q": 3,
+     "n": "Leçon 43",
+     "x": "Chapitre 43 : saluer, entrer et visiter"
+    }
+   ],
+   "s": "رِسَالَة, chapitres 42 et 43, p. 129-134. Trad. L. Bercher, revue par M. Zawi"
+  }
+ ]
+}
