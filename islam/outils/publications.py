@@ -4,7 +4,7 @@ import html, json, re, sys
 from datetime import date
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import formules as F
-I = Path(__file__).resolve().parents[1]
+I = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(I / "cours"))
 L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-clés propres
 1: ("Apprendre l'islam depuis zéro : par où commencer ? | Leçon 1", "Tu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Tu es au bon endroit. On commence par le début, doucement.",
     ["Le livre que nous suivons, et son auteur", "La place du savoir dans l'islam", "Deux mots à connaître : l'obligation et la sunna", "Comment saluer, et comment répondre au salut"], "sourate 96, versets 1 à 5", "commencer l'islam, salam aleykoum, science en islam, sourate al alaq"),
