@@ -1,5 +1,5 @@
 # Bande-son documentaire de Didier : voix de l'épisode, lac de forêt, filet d'eau, arbre qui tombe, plongeon (aucun bruit de pas ni de rongement). python son_didier.py sortie.wav
-import subprocess, sys, os, numpy as np, wave
+import re, subprocess, sys, os, numpy as np, wave
 from scipy.signal import butter, sosfilt
 from plan_didier_n import *
 B_ = os.environ.get('SUPER_BETES', '/home/user/malik-/super_betes') + '/'; SO = B_ + 'anim/sons/'; VX = f'{B_}{DOSSIER}/voix/'; sr = 48000; N = int(FIN * sr); g = np.random.default_rng(5)
@@ -28,7 +28,7 @@ def chute(d=1.9):   # souffle du feuillage puis choc sourd au sol
 def quand(d, m, v, a, b, t): return [] if isinstance(m, tuple) or not (d <= t * 24 < d + (b - a) * 24 * v) else [a + (t * 24 - d) / 24 / v]
 P_ = lambda x, v, t: met((x / np.abs(x).max()).astype(np.float32), t, v)
 for a, b, p, d, m, v, *_ in S:
-    Q = lambda t: quand(d, m, v, a, b, t); D = b - a
+    T0_ = dict(d_plonge2=.45).get(p, 0); Q = lambda t: quand(d, m, v, a, b, t - T0_); D = b - a; p = re.sub(r'\d+$', '', p)
     if p == 'd_fuite': met(ruisseau(D + .3, -27 if a < 5 else -32), max(0, a - .15), 1)
     if p == 'd_barrage': met(ruisseau(D, -42), a, 1)
     if p == 'd_ecoute' and a < 10: met(ruisseau(D, -38, .8), a, 1)
@@ -36,7 +36,7 @@ for a, b, p, d, m, v, *_ in S:
     if p == 'd_final' and a > 120: met(ruisseau(1.3, -36), a + .1, 1)
     if p in ('d_nage', 'd_hutte'): met(norme(filtre(g.normal(size=(int(D * sr), 2)), 200, 900) * (1 + .5 * np.sin(np.arange(int(D * sr)) / sr * 6.9))[:, None] * np.minimum(1, np.minimum(np.linspace(0, 6, int(D * sr)), np.linspace(6, 0, int(D * sr))))[:, None], -42).astype(np.float32), a, 1)
     if p == 'd_arbre': [P_(craque(), .30, max(a, t - 1.2)) for t in Q(1.6)]; [P_(chute(), .42, t - .50) for t in Q(2.55)]
-    if p == 'd_plonge': [met(norme(charge(SO + 'plouf.wav', 'lowpass=f=3000'), -27), t, 1) for t in Q(1.55 if d > 10 else 1.45)]
+    if p == 'd_plonge': [met(norme(charge(SO + 'plouf.wav', 'lowpass=f=3000'), -27), t, 1) for t in Q(1.45)]
     if p in ('d_sous', 'd_entree'): x = charge(SO + 'abysses.wav', 'lowpass=f=420'); boucle(norme(x, -33), a, b, .2); met(bulles(D - .2, -36), a + .1, 1)
 env = np.abs(voix).max(1); env = np.convolve(env[::480] > .02, np.ones(50) / 50, 'same'); env = np.interp(np.arange(N), np.arange(len(env)) * 480, env)[:, None]
 for nom, a, b, v in MUSIQUES:   # chaque musique est ramenée au même niveau, nettement sous la voix

@@ -1,10 +1,11 @@
 # Didier, castor du Canada, version documentaire : python didier_nature.py sortie/ plan mode images   (1 unité = 40 cm)
-import sys
+import sys, re as re_
 from arthro import *
-P_ = sys.argv[2]
+VUE = sys.argv[2]; P_, PRISE = re_.match(r'(.*?)(\d*)$', VUE).groups(); PRISE = int(PRISE or 0)   # d_gros2 = deuxième prise : même scène, autre angle, autre moment
 SOUS, CHAMBRE = P_ in ('d_sous', 'd_entree'), P_ == 'd_chambre'
 studio.BR = (.075, .135, .095) if SOUS else (.05, .035, .022) if CHAMBRE else (.52, .44, .34) if P_ == 'd_final' else (.42, .50, .46) if P_ in ('d_lac', 'd_sat') else (.50, .56, .47)
 from castor import *
+PLAN = P_
 PLANS = dict(
  d_ronge=dict(cl='moyen', p=(-7.6, -4.6, 1.35), c=(0, -.22, .80), f=80, d=.07, fl=(-.2, -.5, 1.1), sc='rive', tronc=1),
  d_gros=dict(cl='gros', p=(-5.0, -4.4, 1.40), c=(0, -.52, 1.10), f=122, d=.05, fl=(-.15, -.6, 1.2), sc='rive', tronc=1),
@@ -28,6 +29,15 @@ PLANS = dict(
  d_chambre=dict(cl='moyen', p=(-1.55, -2.45, 1.02), c=(.14, 0, .72), f=31, d=.035, fl=(0, -.4, 1.0), sc='chambre'),
  d_canards=dict(cl='moyen', p=(-6.4, -7.0, 1.1), c=(0, .1, .28), f=72, d=.08, fl=(0, -.2, .3), sc='lac'),
  d_grenouille=dict(cl='gros', p=(-3.9, -6.2, 1.0), c=(.05, 0, .38), f=112, d=.055, fl=(-.05, -.45, .5), sc='lac'))
+AUTRES = dict(   # prises supplémentaires : aucune image ni aucun cadrage repris ; t0 = moment de l'action
+ d_dents2=dict(p=(2.5, -5.2, 1.30), c=(.02, -.52, .98), f=150, t0=1.3), d_queue2=dict(p=(-3.6, 5.0, 2.1), c=(.0, .85, .35), f=78, t0=0.), d_ecoute2=dict(p=(1.2, -8.2, 1.15), c=(-.05, 0, .62), f=78), d_ecoute3=dict(p=(5.6, -5.4, 1.6), c=(.25, 0, .84), f=84), d_ecoute4=dict(p=(-5.2, -5.6, 1.25), c=(-.05, -.25, 1.02), f=128),
+ d_barrage2=dict(p=(9.5, -13.5, 2.9), c=(-.4, 0, -.5), f=44, t0=.5), d_barrage3=dict(p=(-3.5, -12.5, .2), c=(-.7, 0, -.1), f=56, t0=1.9), d_traine2=dict(p=(5.6, -6.6, 1.0), c=(0, .2, .45), f=66, t0=1.2), d_traine3=dict(p=(-3.4, -9.2, 1.9), c=(.05, .0, .42), f=62, t0=.2),
+ d_lac2=dict(p=(34, -52, 24), c=(0, -2.0, 0), f=44, t0=5.), d_lac3=dict(p=(-46, -38, 20), c=(2, 0, 0), f=40, t0=10.), d_lac4=dict(p=(8, -66, 15), c=(0, 0, 0), f=46, t0=14.), d_lac5=dict(p=(26, -60, 44), c=(0, 2, 0), f=38, t0=18.),
+ d_pose2=dict(p=(5.4, -5.4, 1.9), c=(.05, -.45, .45), f=80, t0=1.7), d_pose3=dict(p=(-3.0, -7.6, 1.7), c=(.0, -.35, .48), f=92, t0=3.1), d_pose4=dict(p=(2.0, -8.0, 2.6), c=(.0, -.45, .40), f=84, t0=4.0), d_nage2=dict(p=(5.8, -6.8, 1.3), c=(.15, -.45, .08), f=72, t0=.7), d_canards2=dict(p=(5.2, -7.6, .8), c=(.15, -.15, .28), f=84, t0=1.1),
+ d_fuite2=dict(p=(3.6, -6.8, .1), c=(.05, -1.7, -1.15), f=78, t0=1.3), d_fuite3=dict(p=(.3, -6.0, -1.0), c=(.0, -1.7, -1.35), f=96, t0=2.6), d_gros2=dict(p=(4.6, -4.8, 1.25), c=(.05, -.50, 1.08), f=116, t0=.9), d_gros3=dict(p=(-2.4, -6.6, 1.15), c=(.0, -.50, 1.05), f=128, t0=2.0), d_ronge2=dict(p=(7.0, -5.6, 1.1), c=(0, -.25, .78), f=74, t0=.4),
+ d_final2=dict(p=(-3.4, -8.2, 1.0), c=(-.25, 0, .80), f=78, t0=.6), d_plonge2=dict(p=(5.8, -6.4, 1.7), c=(.05, -.25, .08), f=68, t0=.45), d_chambre2=dict(p=(1.7, -2.5, .95), c=(-.10, 0, .74), f=33, t0=1.4), d_sat2=dict(p=(420, -300, 760), c=(0, 0, 0), f=58), d_hutte2=dict(p=(5.5, -16, 3.4), c=(.2, 0, 1.2), f=46, t0=4.2))
+AU = AUTRES.get(VUE, {}); T0 = AU.get('t0', 0.)
+if PRISE: PLANS[PLAN] = dict(PLANS[PLAN], **{k: v for k, v in AU.items() if k in 'pcf'})
 PC = PLANS[PLAN]; SC = PC['sc']; ETAT['cl'] = PC['cl']; rq = np.random.default_rng(9); LEG = 'LEGER' in os.environ; SOIR = PLAN == 'd_final'
 C0, P0 = V3(*PC['c']), V3(*PC['p']); dc = C0 - P0; dc[2] = 0; dc /= np.linalg.norm(dc); la = V3(dc[1], -dc[0], 0); LC = float(np.linalg.norm((C0 - P0)[:2])); ZE = dict(rive=-.35, barrage=-.16, sous=6., chambre=-9, aerien=0., satellite=0.).get(SC, 0.)
 br2 = lambda x, y, e, g: bruit(np.stack([np.ravel(x), np.ravel(y), 0 * np.ravel(x)], 1), e, g).reshape(np.shape(x))
@@ -289,14 +299,17 @@ def copeaux(t, src, dt=.42, f=1.):   # éclats qui sautent de la morsure
         u = (t + h[0] * dt * 3) % (dt * 3) * f; v = V3((h[1] - .5) * 1.0 - .35, .5 * (h[2] - .3), .5 + .8 * h[3]); p = V3(*src) + v * u - V3(0, 0, 4.9 / .4 * .5) * u * u; b = zs(p[0], p[1]) + .015; o.location = tuple(p) if p[2] > b else (p[0], p[1], b); o.rotation_euler = (9 * h[4] * min(u, .5), 7 * h[5] * min(u, .5), 6 * h[1])
 def bulles(t, src, n0=0):
     for i, (o, h) in enumerate(F_['bul']): T_ = 1.6 + h[1]; u = (t + 4 * h[0]) % T_; s_ = src(t - u); o.location = (s_[0] + .10 * (h[2] - .5) + .04 * math.sin(9 * u + 6 * h[3]), s_[1] + .10 * (h[3] - .5) + .08 * u, s_[2] + .62 * u ** .92)
+if PRISE:
+    cli0 = cli; cli = lambda t, *a: max(cli0(t, *a), cli0(t, *[T0 + .8 + .37 * PRISE + 2.15 * k for k in range(4)]))   # il cligne aussi plus tard
 def pose(t):
+    t = t + T0
     if EA is not None and MODE != 'decor' or PLAN == 'd_sat': pass
     g = .5 + .5 * math.sin(2 * math.pi * 3.1 * t)
     if PLAN in ('d_ronge', 'd_gros'):
         p = E(t, (0, 1), (1.75, 1), (2.0, 0), (2.7, 0), (2.95, 1)); k = p * math.sin(2 * math.pi * 3.1 * t); D_.assis(t, pos=(0, -.12 * p - .04 * (1 - p), 0), k=k, av=p * (.75 + .25 * math.sin(2 * math.pi * .55 * t)), tete=(.10 * p - .04 * (1 - p), .34 * p * (1 if PLAN == 'd_ronge' else .8), .06 * p + .42 * (1 - p)), clig=cli(t, .9, 2.35), machoire=.10 + .14 * p * (.5 + .5 * math.sin(2 * math.pi * 3.1 * t + 1)), oreilles=(.2 * (1 - p), -.2 * (1 - p))); copeaux(t, (-.10, -.93, .96), f=1. if p > .2 else 1.); return
     if PLAN == 'd_dents':
         s_ = math.sin(2 * math.pi * 2.6 * t); gl = .16 * math.sin(2 * math.pi * .33 * t); z = .915; D_.assis(t, k=.4 * s_, tete=(-.10 + .03 * math.sin(.9 * t), .06 * math.sin(1.1 * t), .10 + .05 * math.sin(.7 * t)), machoire=.50 + .10 * s_, clig=cli(t, 1.2, 2.9), mains={c: ((c * .27 + gl * .3, -.60, .815 + .012 * s_), (-c * .12, -1, .42)) for c in (-1, 1)}, doigts=dict(creux=.075, l=.125)); F_['bat'].location = (gl, -.750 - .004 * s_, z - .025 + .008 * s_); F_['bat'].rotation_euler = (1.7 * t, .04 + .02 * s_, .03 * math.sin(1.3 * t)); copeaux(t, (gl * .2, -.76, .97), .5); return
-    if PLAN == 'd_queue': q = .62 * sa(t, .55, .80, .22) + .50 * sa(t, 1.75, 1.95, .20) ; D_.assis(t, queue=q + .03 * math.sin(2 * t), tete=(0, 0, .3 * math.sin(.8 * t)), av=.3); return
+    if PLAN == 'd_queue': q = .62 * sa(t, .55, .80, .22) + .50 * sa(t, 1.75, 1.95, .20) if not PRISE else .55 * sa(t, 1.0, 1.25, .22) + .62 * sa(t, 2.3, 2.5, .20); D_.assis(t, queue=q + .03 * math.sin(2 * t), tete=(0, 0, .3 * math.sin(.8 * t)), av=.3); return
     if PLAN == 'd_traine': v = .62; D_.marche(t, (0, 1.55 - v * t, 0) if 0 else (0, 1.35 - v * t, zs(0, 1.35 - v * t)), pas=v * t / (.34 / .62), tete=(.10, .03 * math.sin(4 * t), .04 * math.sin(2 * t)), sol_=zs, clig=cli(t, 1.3)); return
     if PLAN == 'd_arbre':
         u = max(0, t - 1.05); a = min(1.47, .012 * E(t, (.5, 0), (1.05, 1)) + .20 * u ** 2 + .16 * u ** 4); re = max(0, t - 2.62); a -= .05 * math.exp(-3 * re) * abs(math.sin(7 * re)) if re > 0 else 0; F_['arbre'].rotation_quaternion = Matrix.Rotation(a, 3, V3(1, .10, 0) / 1.005).to_quaternion()
@@ -305,7 +318,7 @@ def pose(t):
     if PLAN == 'd_hutte': cap = 2.55; v = .62; q = V3(math.sin(cap), -math.cos(cap), 0); p = V3(-3.6, -4.6, 0) + q * v * t; D_.nage(t, (p[0], p[1], -.13), cap=cap, tang=-.10, tete=(.08, 0, 0)); EA.pose(t, EA.sillage(p[0], p[1], cap, 1.5)); return
     if PLAN == 'd_plonge':
         k = E(t, (.75, 0), (1.35, 1)); u = max(0, t - .75); y = .75 - .62 * t - .30 * k; a = E(t, (.75, 0), (1.15, .75), (1.6, 1.05)); z = -.13 + .10 * sa(t, .75, .95, .2) - 1.15 * max(0, u - .32) ** 1.3; D_.nage(t, (0, y, z), tang=-.10 + 1.0 * a, arc=.75 * sa(t, .8, 1.25, .4), tete=(.08 + .32 * k, 0, 0), ensemble=True, batt=.45 * k, ph=1.1 * t); EA.pose(t, EA.sillage(0, y, 0, 1 - E(t, (.9, 0), (1.5, 1))) + EA.ronds(0, -.65, .85, t, 1.) + EA.ronds(0, -.35, 1.45, t, 1.25) + EA.ronds(.05, -.4, 1.85, t, .8)); return
-    if PLAN == 'd_ecoute': r1, r2 = sa(t, .3, 1.0, .3), sa(t, 1.55, 3., .3); D_.assis(t, pos=(0, 0, .02), cap=-.10, av=-.5, tete=(-.13 + .03 * r1, .10 * r1 - .14 * r2, .42 * r1 - .38 * r2), clig=cli(t, .35, 1.95), regard_=(0, 0), oreilles=(.35 * r1 - .2 * r2, .3 * r1 - .35 * r2), mains={c: ((c * .125, -.50, .70 + .006 * math.sin(3 * t)), (-c * .22, -.55, -.80)) for c in (-1, 1)}, machoire=.05, doigts=dict(creux=.03, l=.10, ec_=.18)); return
+    if PLAN == 'd_ecoute': r1, r2 = (sa(t, .3, 1.0, .3), sa(t, 1.55, 3., .3)) if not PRISE else (sa(t, *[(1.5, 2.6), (.5, 1.5), (1.0, 2.4)][PRISE - 2], .3), sa(t, *[(.3, 1.1), (2.1, 3.3), (.1, .7)][PRISE - 2], .3)); D_.assis(t, pos=(0, 0, .02), cap=-.10, av=-.5, tete=(-.13 + .03 * r1, .10 * r1 - .14 * r2, .42 * r1 - .38 * r2), clig=cli(t, .35, 1.95), regard_=(0, 0), oreilles=(.35 * r1 - .2 * r2, .3 * r1 - .35 * r2), mains={c: ((c * .125, -.50, .70 + .006 * math.sin(3 * t)), (-c * .22, -.55, -.80)) for c in (-1, 1)}, machoire=.05, doigts=dict(creux=.03, l=.10, ec_=.18)); return
     if PLAN == 'd_barrage':
         v = .55; x = -2.6 + v * t; y = float(CB_(x)) + .02; D_.marche(t, (x, y, zs(x, y) + .03), cap=math.pi / 2 + math.atan(.3 * .3 * math.cos(.3 * x + .6)), pas=v * t / (.34 / .62), sol_=lambda a, b: zs(a, b) + .03, tete=(.05, 0, .03 * math.sin(2 * t))); return
     if PLAN == 'd_pose':   # il pose la branche, puis tasse la boue avec les mains et le museau
