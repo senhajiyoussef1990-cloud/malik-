@@ -468,62 +468,62 @@
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Comment dit-on « ne te mets pas en colère », en arabe ?",
+  "texte": "« Ne te mets pas en colère » : quelle est la phrase arabe ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Comment",
+    "mot": "Ne",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 0.2,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.44,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.7,
-    "d": 0.2
-   },
-   {
     "mot": "te",
-    "t": 0.88,
+    "t": 0.142,
     "d": 0.2
    },
    {
     "mot": "mets",
-    "t": 0.96,
+    "t": 0.262,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 1.12,
+    "t": 0.402,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 1.36,
+    "t": 0.562,
     "d": 0.2
    },
    {
     "mot": "colère",
-    "t": 1.5,
+    "t": 0.682,
     "d": 0.2
    },
    {
-    "mot": "en",
-    "t": 2.08,
+    "mot": "quelle",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.942,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.062,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 2.202,
     "d": 0.2
    },
    {
     "mot": "arabe",
-    "t": 2.32,
+    "t": 2.542,
     "d": 0.2
    }
   ],
@@ -531,14 +531,12 @@
    [
     false,
     0,
-    72871
+    75893
    ]
   ],
-  "liaisons_absentes": [
-   "dit‿on"
-  ],
-  "duree": 3.036,
-  "entendu": "Comment dit-on ne te mets pas en colère, en arabe ?"
+  "liaisons_absentes": [],
+  "duree": 3.162,
+  "entendu": "Ne te mets pas en colère, quelle est la phrase arabe ?"
  },
  {
   "id": "t02p4",

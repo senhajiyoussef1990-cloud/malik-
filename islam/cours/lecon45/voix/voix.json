@@ -417,7 +417,7 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Après la prière, combien de fois dit-on chaque phrase ?",
+  "texte": "Après la prière, combien de fois répète-t-on chaque phrase ?",
   "silence": 4.0,
   "mots": [
    {
@@ -437,37 +437,42 @@
    },
    {
     "mot": "combien",
-    "t": 1.353,
+    "t": 1.673,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 1.513,
+    "t": 1.853,
     "d": 0.2
    },
    {
     "mot": "fois",
-    "t": 1.753,
+    "t": 2.053,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 1.973,
+    "mot": "répète",
+    "t": 2.293,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 2.753,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 2.153,
+    "t": 2.853,
     "d": 0.2
    },
    {
     "mot": "chaque",
-    "t": 2.353,
+    "t": 2.933,
     "d": 0.2
    },
    {
     "mot": "phrase",
-    "t": 2.553,
+    "t": 3.093,
     "d": 0.2
    }
   ],
@@ -475,14 +480,12 @@
    [
     false,
     0,
-    74717
+    90077
    ]
   ],
-  "liaisons_absentes": [
-   "dit‿on"
-  ],
-  "duree": 3.113,
-  "entendu": "Après la prière, combien de fois dit-on chaque phrase ?"
+  "liaisons_absentes": [],
+  "duree": 3.753,
+  "entendu": "Après la prière, combien de fois répète-t-on chaque phrase ?"
  },
  {
   "id": "t02p2",

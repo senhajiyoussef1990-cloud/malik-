@@ -3489,7 +3489,7 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Après la prière, combien de fois dit-on chaque phrase ?",
+  "texte": "Première question. Après la prière, combien de fois répète-t-on chaque phrase ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3504,52 +3504,57 @@
    },
    {
     "mot": "Après",
-    "t": 1.151,
+    "t": 1.231,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.351,
+    "t": 1.491,
     "d": 0.2
    },
    {
     "mot": "prière,",
-    "t": 1.511,
+    "t": 1.651,
     "d": 0.2
    },
    {
     "mot": "combien",
-    "t": 2.511,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
     "t": 2.691,
     "d": 0.2
    },
    {
-    "mot": "fois",
+    "mot": "de",
     "t": 2.911,
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 3.131,
+    "mot": "fois",
+    "t": 3.191,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 3.431,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 3.891,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 3.311,
+    "t": 4.031,
     "d": 0.2
    },
    {
     "mot": "chaque",
-    "t": 3.511,
+    "t": 4.111,
     "d": 0.2
    },
    {
     "mot": "phrase",
-    "t": 3.711,
+    "t": 4.291,
     "d": 0.2
    }
   ],
@@ -3557,14 +3562,12 @@
    [
     false,
     0,
-    102025
+    117385
    ]
   ],
-  "liaisons_absentes": [
-   "dit‿on"
-  ],
-  "duree": 4.251,
-  "entendu": "Première question. Après la prière, combien de fois dit-on chaque phrase ?"
+  "liaisons_absentes": [],
+  "duree": 4.891,
+  "entendu": "Première question. Après la prière, combien de fois répétons chaque phrase ?"
  },
  {
   "id": "t12p2",

@@ -3176,7 +3176,7 @@
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Quand une personne meurt, que fait-on de son argent ? Il y a un ordre.",
+  "texte": "Quand une personne meurt, que deviennent ses biens ? Il y a un ordre.",
   "silence": 0.6,
   "mots": [
    {
@@ -3186,72 +3186,62 @@
    },
    {
     "mot": "une",
-    "t": 0.137,
+    "t": 0.303,
     "d": 0.2
    },
    {
     "mot": "personne",
-    "t": 0.297,
+    "t": 0.483,
     "d": 0.2
    },
    {
     "mot": "meurt,",
-    "t": 0.617,
+    "t": 0.803,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 1.597,
+    "t": 1.623,
     "d": 0.2
    },
    {
-    "mot": "fait",
-    "t": 1.657,
+    "mot": "deviennent",
+    "t": 1.883,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.837,
+    "mot": "ses",
+    "t": 2.133,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 1.997,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 2.097,
-    "d": 0.2
-   },
-   {
-    "mot": "argent",
-    "t": 2.257,
+    "mot": "biens",
+    "t": 2.383,
     "d": 0.2
    },
    {
     "mot": "Il",
-    "t": 3.117,
+    "t": 3.343,
     "d": 0.2
    },
    {
     "mot": "y",
-    "t": 3.257,
+    "t": 3.623,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 3.377,
+    "t": 3.723,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 3.437,
+    "t": 3.803,
     "d": 0.2
    },
    {
     "mot": "ordre.",
-    "t": 3.557,
+    "t": 3.943,
     "d": 0.2
    }
   ],
@@ -3259,14 +3249,12 @@
    [
     false,
     0,
-    95934
+    105665
    ]
   ],
-  "liaisons_absentes": [
-   "son‿argent"
-  ],
-  "duree": 3.997,
-  "entendu": "Quand une personne meurt, que fait-on de son argent ? Il y a un ordre."
+  "liaisons_absentes": [],
+  "duree": 4.403,
+  "entendu": "Quand une personne meurt, que deviennent ces biens, il y a un ordre."
  },
  {
   "id": "t11p1",

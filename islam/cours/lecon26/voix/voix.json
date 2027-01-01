@@ -3177,7 +3177,7 @@
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon vingt-sept, nous verrons la zakat : donner une part de son argent à ceux qui en ont besoin.",
+  "texte": "Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin.",
   "silence": 0.6,
   "mots": [
    {
@@ -3187,102 +3187,112 @@
    },
    {
     "mot": "la",
-    "t": 0.215,
+    "t": 0.127,
     "d": 0.2
    },
    {
     "mot": "leçon",
-    "t": 0.395,
+    "t": 0.287,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.645,
+    "t": 0.537,
     "d": 0.2
    },
    {
     "mot": "sept,",
-    "t": 0.895,
+    "t": 0.787,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 1.795,
+    "t": 1.367,
     "d": 0.2
    },
    {
     "mot": "verrons",
-    "t": 1.915,
+    "t": 1.447,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.315,
+    "t": 1.747,
     "d": 0.2
    },
    {
     "mot": "zakat",
-    "t": 2.435,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 3.335,
+    "t": 1.847,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 3.755,
+    "t": 2.647,
     "d": 0.2
    },
    {
     "mot": "part",
-    "t": 3.975,
+    "t": 3.147,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.255,
+    "t": 3.427,
     "d": 0.2
    },
    {
-    "mot": "son",
-    "t": 4.435,
+    "mot": "ce",
+    "t": 3.607,
     "d": 0.2
    },
    {
-    "mot": "argent",
-    "t": 4.595,
+    "mot": "que",
+    "t": 3.747,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 4.955,
+    "mot": "l'",
+    "t": 3.887,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.967,
+    "d": 0.2
+   },
+   {
+    "mot": "possède,",
+    "t": 4.027,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.587,
     "d": 0.2
    },
    {
     "mot": "ceux",
-    "t": 5.275,
+    "t": 4.907,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 5.495,
+    "t": 5.147,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 5.675,
+    "t": 5.327,
     "d": 0.2
    },
    {
     "mot": "ont",
-    "t": 5.795,
+    "t": 5.447,
     "d": 0.2
    },
    {
     "mot": "besoin.",
-    "t": 5.915,
+    "t": 5.587,
     "d": 0.2
    }
   ],
@@ -3290,14 +3300,12 @@
    [
     false,
     0,
-    154443
+    147750
    ]
   ],
-  "liaisons_absentes": [
-   "son‿argent"
-  ],
-  "duree": 6.435,
-  "entendu": "Dans la leçon 27, nous verrons l'ASA 4, donner une part de son argent à ceux qui en ont besoin."
+  "liaisons_absentes": [],
+  "duree": 6.156,
+  "entendu": "Dans la leçon 27, nous verrons la Zacate, une part de ce que l'on possède pour ceux qui en ont besoin."
  },
  {
   "id": "t12p4",
