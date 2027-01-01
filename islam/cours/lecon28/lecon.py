@@ -25,7 +25,7 @@ tb(3, "À partir de combien de bêtes ?", C6 % "62-63", [
  lig(1, "خَمْسِ ذَوْدٍ", "khamsi dhawd", "5 chameaux", "on donne un mouton ou une chèvre"),
  lig(2, "ثَلَاثِينَ", "thalâthîn", "30 vaches", "on donne un veau de deux ans"),
  lig(3, "أَرْبَعِينَ شَاةً", "arba‘îna châtan", "40 moutons ou chèvres", "on donne une bête")], [
- "Troisième partie. Un berger regarde son troupeau. À partir de combien de bêtes doit-il donner ?",
+ "Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ?",
  "Cinq chameaux : il donne un mouton ou une chèvre.",
  "Trente vaches : il donne un veau de deux ans.",
  "Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien."]),

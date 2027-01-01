@@ -37,7 +37,7 @@ tb(3, "Les mots à dire", C % 69, [
  ("بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ.", 1.0),
  "Au nom de Dieu, et Dieu est le plus grand.",
  "On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne.",
- "Aujourd'hui, dans beaucoup de pays, c'est un abattoir qui s'en occupe. Respecte la loi de ton pays."]),
+ "Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays."]),
 tb(3, "Et la viande ?", C % "69-70", [
  cit(0, "وَيَأْكُلُ الرَّجُلُ مِنْ أُضْحِيَّتِهِ<br>وَيَتَصَدَّقُ مِنْهَا أَفْضَلُ لَهُ", "wa ya’koulou r-rajoulou min oud-hiyyatihi wa yatasaddaqou minhâ afdalou lah", "« L'homme peut manger de la chair de ses victimes »… « il est préférable qu'il en fasse l'aumône »"),
  pt(2, "« On ne doit rien vendre »… « ni peau, ni autre chose »")], [

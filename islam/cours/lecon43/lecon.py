@@ -8,7 +8,7 @@ T = debut(43, "quarante-troisième", "Saluer, entrer<br>et visiter", "chapitre 4
  f"Un simple bonjour peut être une prière. Le salut des musulmans demande à {DIEU}, la paix pour l'autre.",
  "Aujourd'hui, tu apprends à saluer, et à entrer chez les gens avec respect."]) + [
 rappel(43, "رِسَالَة, chapitre 42, p. 129", [
- ("Que dit-on avant de manger ?", "بِسْمِ اللَّهِ", "Que dit-on avant de manger ?", "On dit : بِسْمِ اللَّهِ."),
+ ("Que dit-on avant de manger ?", "بِسْمِ اللَّهِ", "Quels sont les deux mots à dire avant de manger ?", "On dit : بِسْمِ اللَّهِ."),
  ("Que dit-on après ?", "الحَمْدُ لِلَّهِ", "Et que dit-on après le repas ?", "On dit : الحَمْدُ لِلَّهِ.")]),
 tb(2, "Le salut", C % 130, [
  cit(1, "السَّلَامُ عَلَيْكُمْ", "as-salâmou ‘alaykoum", "« Que le salut soit sur vous »"), rep(3)], [

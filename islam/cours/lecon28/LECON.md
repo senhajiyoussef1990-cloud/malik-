@@ -37,7 +37,7 @@ Là aussi, il y a un minimum : cinq charges. C'est une grande quantité, plusieu
 
 **À partir de combien de bêtes ?**
 
-Troisième partie. Un berger regarde son troupeau. À partir de combien de bêtes doit-il donner ? Cinq chameaux : il donne un mouton ou une chèvre. Trente vaches : il donne un veau de deux ans. Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.
+Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ? Cinq chameaux : il donne un mouton ou une chèvre. Trente vaches : il donne un veau de deux ans. Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.
 
 *Source : رِسَالَة, chapitre 26, p. 62-63. Trad. L. Bercher, revue par M. Zawi*
 

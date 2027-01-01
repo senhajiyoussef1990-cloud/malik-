@@ -43,7 +43,7 @@ Troisième partie. On attend la fin de la prière, et le sacrifice de l'imam. Ce
 
 **Les mots à dire**
 
-Au moment du sacrifice, on dit : بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ. Au nom de Dieu, et Dieu est le plus grand. On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne. Aujourd'hui, dans beaucoup de pays, c'est un abattoir qui s'en occupe. Respecte la loi de ton pays.
+Au moment du sacrifice, on dit : بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ. Au nom de Dieu, et Dieu est le plus grand. On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne. Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.
 
 *Source : رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi*
 

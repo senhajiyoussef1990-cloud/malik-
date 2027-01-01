@@ -13,7 +13,7 @@ Un simple bonjour peut être une prière. Le salut des musulmans demande à ال
 
 **Rappel de la leçon 42**
 
-D'abord, deux questions sur la leçon précédente. Que dit-on avant de manger ? [silence 4 s] On dit : بِسْمِ اللَّهِ. Et que dit-on après le repas ? [silence 4 s] On dit : الحَمْدُ لِلَّهِ.
+D'abord, deux questions sur la leçon précédente. Quels sont les deux mots à dire avant de manger ? [silence 4 s] On dit : بِسْمِ اللَّهِ. Et que dit-on après le repas ? [silence 4 s] On dit : الحَمْدُ لِلَّهِ.
 
 *Source : رِسَالَة, chapitre 42, p. 129*
 
