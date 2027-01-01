@@ -1,0 +1,4117 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    66915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.788,
+  "entendu": "السلام عليكم ورحمة الله وبركاته"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette trente-huitième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.614,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.794,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 1.044,
+    "d": 0.2
+   },
+   {
+    "mot": "huitième",
+    "t": 1.294,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.794,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54584
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.274,
+  "entendu": "Bienvenue dans cette 38ème leçon."
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Beaucoup de familles se disputent pour un héritage. اللَّه, سُبْحَانَهُ وَتَعَالَى, a donc fixé Lui-même la part de chacun, dans le Coran.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Beaucoup",
+    "t": 0.072,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.392,
+    "d": 0.2
+   },
+   {
+    "mot": "familles",
+    "t": 0.492,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.912,
+    "d": 0.2
+   },
+   {
+    "mot": "disputent",
+    "t": 1.052,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.552,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.672,
+    "d": 0.2
+   },
+   {
+    "mot": "héritage.",
+    "t": 1.832,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 2.868,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 3.421,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 4.237,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 5.428,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 5.528,
+    "d": 0.2
+   },
+   {
+    "mot": "fixé",
+    "t": 5.628,
+    "d": 0.2
+   },
+   {
+    "mot": "Lui",
+    "t": 6.048,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 6.188,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.468,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 6.628,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.808,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun,",
+    "t": 6.928,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 7.248,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 7.568,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran.",
+    "t": 7.818,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61644
+   ],
+   [
+    true,
+    68844,
+    80902
+   ],
+   [
+    true,
+    82102,
+    121283
+   ],
+   [
+    false,
+    128483,
+    195079
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.128,
+  "entendu": "Beaucoup de familles se disputent pour un héritage. Allah subhanahu wa ta'al. A donc fixer lui-même la part de chacun dans le Coran."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Nous allons voir les parts les plus simples. Pour un vrai partage, on va toujours voir un spécialiste.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Nous",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "allons",
+    "t": 0.157,
+    "d": 0.2
+   },
+   {
+    "mot": "voir",
+    "t": 0.397,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.697,
+    "d": 0.2
+   },
+   {
+    "mot": "parts",
+    "t": 0.917,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.157,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.317,
+    "d": 0.2
+   },
+   {
+    "mot": "simples.",
+    "t": 1.457,
+    "d": 0.2
+   },
+   {
+    "mot": "Pour",
+    "t": 2.237,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.417,
+    "d": 0.2
+   },
+   {
+    "mot": "vrai",
+    "t": 2.577,
+    "d": 0.2
+   },
+   {
+    "mot": "partage,",
+    "t": 2.717,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.597,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 3.617,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours",
+    "t": 3.717,
+    "d": 0.2
+   },
+   {
+    "mot": "voir",
+    "t": 3.977,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.257,
+    "d": 0.2
+   },
+   {
+    "mot": "spécialiste.",
+    "t": 4.417,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121856
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.077,
+  "entendu": "Nous allons voir les parts les plus simples. Pour un vrai partage, on va toujours voir un spécialiste."
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.743,
+    "d": 0.2
+   },
+   {
+    "mot": "questions",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.603,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "précédente.",
+    "t": 1.983,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65681
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.737,
+  "entendu": "D'abord, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Quelqu'un accuse une personne. Qui doit apporter la preuve ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Quelqu'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.327,
+    "d": 0.2
+   },
+   {
+    "mot": "accuse",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.667,
+    "d": 0.2
+   },
+   {
+    "mot": "personne.",
+    "t": 0.867,
+    "d": 0.2
+   },
+   {
+    "mot": "Qui",
+    "t": 1.287,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 2.027,
+    "d": 0.2
+   },
+   {
+    "mot": "apporter",
+    "t": 2.287,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.707,
+    "d": 0.2
+   },
+   {
+    "mot": "preuve",
+    "t": 2.867,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83966
+   ]
+  ],
+  "liaisons_absentes": [
+   "doit‿apporter"
+  ],
+  "duree": 3.499,
+  "entendu": "Quelqu'un accuse une personne qui doit apporter la preuve."
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Celui qui accuse.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.281,
+    "d": 0.2
+   },
+   {
+    "mot": "accuse.",
+    "t": 0.521,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    25954
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.081,
+  "entendu": "celui qui accuse."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Après une mort, que règle-t-on d'abord : les dettes, ou l'héritage ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Après",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.273,
+    "d": 0.2
+   },
+   {
+    "mot": "mort,",
+    "t": 0.493,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.133,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 1.213,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 1.513,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.653,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.753,
+    "d": 0.2
+   },
+   {
+    "mot": "abord",
+    "t": 1.833,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.173,
+    "d": 0.2
+   },
+   {
+    "mot": "dettes,",
+    "t": 2.733,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.453,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.573,
+    "d": 0.2
+   },
+   {
+    "mot": "héritage",
+    "t": 3.673,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103517
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.313,
+  "entendu": "Après une mort, que régle-t-on d'abord les dettes ou l'héritage ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Les dettes.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dettes.",
+    "t": 0.186,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    14066
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.586,
+  "entendu": "Les dettes."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Le mot du jour.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.084,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.244,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 1.344,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.504,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 1.664,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49526
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.064,
+  "entendu": "Deuxième partie, le mot du jour."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "C'est المِيرَاث.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.194,
+    "d": 0.2
+   },
+   {
+    "mot": "المِيرَاث",
+    "t": 0.413,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    8713
+   ],
+   [
+    true,
+    9913,
+    34095
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.421,
+  "entendu": "C'est Al-Mirath."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "C'est ce que la personne laisse, après avoir payé l'enterrement, les dettes, et le testament.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.15,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.23,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.33,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 0.57,
+    "d": 0.2
+   },
+   {
+    "mot": "laisse,",
+    "t": 0.87,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.31,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 1.89,
+    "d": 0.2
+   },
+   {
+    "mot": "payé",
+    "t": 2.21,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.59,
+    "d": 0.2
+   },
+   {
+    "mot": "enterrement,",
+    "t": 2.67,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.15,
+    "d": 0.2
+   },
+   {
+    "mot": "dettes,",
+    "t": 3.67,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.43,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.55,
+    "d": 0.2
+   },
+   {
+    "mot": "testament.",
+    "t": 4.65,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124567
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.19,
+  "entendu": "C'est ce que la personne laisse après avoir payé l'enterrement les dettes et le testament."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : المِيرَاث.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "المِيرَاث",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    46554
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.94,
+  "entendu": "Repet. El Mirath."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Du côté des hommes, il y a par exemple le fils, le père, le frère, et le mari.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Du",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "côté",
+    "t": 0.185,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.405,
+    "d": 0.2
+   },
+   {
+    "mot": "hommes,",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.405,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.425,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.525,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.605,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple",
+    "t": 1.705,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.965,
+    "d": 0.2
+   },
+   {
+    "mot": "fils,",
+    "t": 2.225,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.245,
+    "d": 0.2
+   },
+   {
+    "mot": "père,",
+    "t": 3.345,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.225,
+    "d": 0.2
+   },
+   {
+    "mot": "frère,",
+    "t": 4.345,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.865,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.405,
+    "d": 0.2
+   },
+   {
+    "mot": "mari.",
+    "t": 5.525,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141724
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.905,
+  "entendu": "Du côté des hommes, il y a par exemple le fils, le père, le frère et le mari."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Du côté des femmes, il y a la fille, la mère, la grand-mère, la sœur, et l'épouse.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Du",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "côté",
+    "t": 0.164,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.404,
+    "d": 0.2
+   },
+   {
+    "mot": "femmes,",
+    "t": 0.644,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.024,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.064,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.124,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.164,
+    "d": 0.2
+   },
+   {
+    "mot": "fille,",
+    "t": 1.284,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.924,
+    "d": 0.2
+   },
+   {
+    "mot": "mère,",
+    "t": 2.004,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.644,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 2.724,
+    "d": 0.2
+   },
+   {
+    "mot": "mère,",
+    "t": 2.924,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.664,
+    "d": 0.2
+   },
+   {
+    "mot": "sœur,",
+    "t": 3.764,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.364,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.524,
+    "d": 0.2
+   },
+   {
+    "mot": "épouse.",
+    "t": 4.604,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    122496
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.104,
+  "entendu": "Du côté des femmes, il y a la fille, la mère, la grand-mère, la sœur et l'épouse."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Tout le monde n'hérite pas en même temps. Quand il y a un fils, par exemple, les frères du mort n'ont rien.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tout",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "monde",
+    "t": 0.286,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.586,
+    "d": 0.2
+   },
+   {
+    "mot": "hérite",
+    "t": 0.836,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.046,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.206,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.326,
+    "d": 0.2
+   },
+   {
+    "mot": "temps.",
+    "t": 1.446,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 2.466,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.646,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.866,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.966,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.046,
+    "d": 0.2
+   },
+   {
+    "mot": "fils,",
+    "t": 3.186,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 3.986,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple,",
+    "t": 4.086,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.026,
+    "d": 0.2
+   },
+   {
+    "mot": "frères",
+    "t": 5.146,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.406,
+    "d": 0.2
+   },
+   {
+    "mot": "mort",
+    "t": 5.546,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 5.766,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 6.006,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 6.046,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    156554
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.523,
+  "entendu": "Tout le monde n'érite pas en même temps. Quand il y a un fils, par exemple, les frères du mort n'ont rien."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "La règle générale : le plus proche passe avant le plus éloigné.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "générale",
+    "t": 0.424,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.224,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.324,
+    "d": 0.2
+   },
+   {
+    "mot": "proche",
+    "t": 1.504,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 2.004,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.204,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.504,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.664,
+    "d": 0.2
+   },
+   {
+    "mot": "éloigné.",
+    "t": 2.884,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83606
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.484,
+  "entendu": "La règle générale, le plus proche, passe avant le plus éloigné."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Une femme meurt. Que reçoit son mari ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 1.301,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "meurt.",
+    "t": 1.701,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 2.601,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 2.841,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.261,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 3.341,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91219
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.801,
+  "entendu": "Troisième partie, une femme meurt, que reçoit son mari."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Si elle n'a pas d'enfant, il reçoit la moitié.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.301,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.401,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.441,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.561,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 0.661,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.461,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 1.521,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.901,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié.",
+    "t": 1.981,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    59535
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.481,
+  "entendu": "Si elle n'a pas d'enfant, il reçoit la moitié."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Si elle a un enfant, même d'un autre mariage, il reçoit le quart.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.203,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.303,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.403,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 0.503,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.243,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.403,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.583,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 1.663,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage,",
+    "t": 1.883,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.903,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 2.983,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.343,
+    "d": 0.2
+   },
+   {
+    "mot": "quart.",
+    "t": 3.593,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94325
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.93,
+  "entendu": "Si elle a un enfant, même d'un autre mariage, il reçoit le quart."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Un homme meurt. Que reçoit sa femme ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "meurt.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.242,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 1.582,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 2.122,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    64689
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.695,
+  "entendu": "Un homme meurt. Que reçoit sa femme ?"
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "S'il n'a pas d'enfant, elle reçoit le quart.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 0.626,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 1.306,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 1.366,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.786,
+    "d": 0.2
+   },
+   {
+    "mot": "quart.",
+    "t": 2.036,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    55337
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.306,
+  "entendu": "S'il n'a pas d'enfant, elle reçoit le car."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "S'il a un enfant, elle reçoit le huitième.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.347,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 1.347,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 1.427,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.887,
+    "d": 0.2
+   },
+   {
+    "mot": "huitième.",
+    "t": 1.967,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    63059
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.627,
+  "entendu": "S'il a un enfant, elle reçoit le huitième."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Et son propre argent, à elle, n'entre pas dans le partage. Il reste à elle.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.11,
+    "d": 0.2
+   },
+   {
+    "mot": "propre",
+    "t": 0.23,
+    "d": 0.2
+   },
+   {
+    "mot": "argent,",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.05,
+    "d": 0.2
+   },
+   {
+    "mot": "elle,",
+    "t": 1.23,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.97,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 2.03,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.41,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.55,
+    "d": 0.2
+   },
+   {
+    "mot": "partage.",
+    "t": 2.65,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.67,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 3.77,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.05,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 4.25,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108250
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.51,
+  "entendu": "et son propre argent, à elle, n'entre pas dans le partage, il reste à elle."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Quatrième partie. Un homme meurt avant ses parents, et il laisse un fils. Son père et sa mère reçoivent chacun un sixième.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.533,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 1.633,
+    "d": 0.2
+   },
+   {
+    "mot": "meurt",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.293,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.453,
+    "d": 0.2
+   },
+   {
+    "mot": "parents,",
+    "t": 2.693,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.973,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.673,
+    "d": 0.2
+   },
+   {
+    "mot": "laisse",
+    "t": 3.833,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.133,
+    "d": 0.2
+   },
+   {
+    "mot": "fils.",
+    "t": 4.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Son",
+    "t": 5.473,
+    "d": 0.2
+   },
+   {
+    "mot": "père",
+    "t": 5.593,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.853,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 5.993,
+    "d": 0.2
+   },
+   {
+    "mot": "mère",
+    "t": 6.133,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoivent",
+    "t": 6.273,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun",
+    "t": 6.813,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 7.133,
+    "d": 0.2
+   },
+   {
+    "mot": "sixième.",
+    "t": 7.493,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    194719
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.113,
+  "entendu": "Quatrième partie. Un homme meurt avant ses parents et il laisse un fils. Son père et sa mère reçoivent chacun un sixième."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "S'il n'a pas d'enfant, ni plusieurs frères et sœurs, sa mère reçoit en général un tiers.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 0.626,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 1.006,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 1.166,
+    "d": 0.2
+   },
+   {
+    "mot": "frères",
+    "t": 1.566,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.926,
+    "d": 0.2
+   },
+   {
+    "mot": "sœurs,",
+    "t": 2.046,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 3.006,
+    "d": 0.2
+   },
+   {
+    "mot": "mère",
+    "t": 3.106,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 3.326,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.866,
+    "d": 0.2
+   },
+   {
+    "mot": "général",
+    "t": 3.966,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.446,
+    "d": 0.2
+   },
+   {
+    "mot": "tiers.",
+    "t": 4.786,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    126589
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.275,
+  "entendu": "S'il n'a pas d'enfant ni plusieurs frères et sœurs, sa mère reçoit en général un tiers."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Et son père prend ce qui reste.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "père",
+    "t": 0.329,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 0.669,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.949,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.149,
+    "d": 0.2
+   },
+   {
+    "mot": "reste.",
+    "t": 1.309,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    43409
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.809,
+  "entendu": "et son père prend ce qui reste."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Les enfants prennent ce qui reste, après les parents et l'époux.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "enfants",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "prennent",
+    "t": 0.439,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.919,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "reste,",
+    "t": 1.179,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.539,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.139,
+    "d": 0.2
+   },
+   {
+    "mot": "parents",
+    "t": 2.319,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.599,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.849,
+    "d": 0.2
+   },
+   {
+    "mot": "époux.",
+    "t": 3.099,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77725
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.239,
+  "entendu": "Les enfants prennent ce qui reste après les parents et l'époux."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Quand il y a des fils et des filles, un fils reçoit autant que deux filles.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.698,
+    "d": 0.2
+   },
+   {
+    "mot": "fils",
+    "t": 0.818,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.258,
+    "d": 0.2
+   },
+   {
+    "mot": "filles,",
+    "t": 1.438,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.238,
+    "d": 0.2
+   },
+   {
+    "mot": "fils",
+    "t": 2.438,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 2.678,
+    "d": 0.2
+   },
+   {
+    "mot": "autant",
+    "t": 3.218,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.458,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "filles.",
+    "t": 3.818,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    106043
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.418,
+  "entendu": "Quand il y a des fils et des filles, un fils reçoit autant que deux filles."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Tu te demandes pourquoi ? Rappelle-toi : le mari paie le don du mariage, le logement et la nourriture. La femme garde tout pour elle.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "demandes",
+    "t": 0.282,
+    "d": 0.2
+   },
+   {
+    "mot": "pourquoi",
+    "t": 0.562,
+    "d": 0.2
+   },
+   {
+    "mot": "Rappelle",
+    "t": 0.812,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 1.842,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.782,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 2.902,
+    "d": 0.2
+   },
+   {
+    "mot": "paie",
+    "t": 3.142,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.462,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 3.582,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.822,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage,",
+    "t": 3.962,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.922,
+    "d": 0.2
+   },
+   {
+    "mot": "logement",
+    "t": 5.022,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.402,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.622,
+    "d": 0.2
+   },
+   {
+    "mot": "nourriture.",
+    "t": 5.742,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 7.182,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 7.302,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 7.542,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 7.882,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 8.182,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 8.442,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    210771
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.782,
+  "entendu": "Tu te demandes pourquoi ? Rappelles-toi. Le mari paie le don du mariage, le logement et la nourriture. La femme garde tout pour elle."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "S'il n'y a qu'une fille, sans fils, elle reçoit la moitié. Deux filles ou plus se partagent les deux tiers.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.29,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.47,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.51,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.59,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.77,
+    "d": 0.2
+   },
+   {
+    "mot": "fille,",
+    "t": 0.93,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.49,
+    "d": 0.2
+   },
+   {
+    "mot": "fils,",
+    "t": 1.65,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.59,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 2.71,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.19,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié.",
+    "t": 3.27,
+    "d": 0.2
+   },
+   {
+    "mot": "Deux",
+    "t": 4.31,
+    "d": 0.2
+   },
+   {
+    "mot": "filles",
+    "t": 4.79,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.19,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 5.29,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 5.57,
+    "d": 0.2
+   },
+   {
+    "mot": "partagent",
+    "t": 5.83,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.33,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 6.43,
+    "d": 0.2
+   },
+   {
+    "mot": "tiers.",
+    "t": 6.57,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    170372
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.099,
+  "entendu": "s'il n'y a qu'une fille, sans fils, elle reçoit la moitié. Deux filles ou plus se partagent les deux tiers."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Cinquième partie. Faisons un calcul ensemble. Un homme laisse vingt-quatre mille euros, sa femme, un fils et une fille.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "Faisons",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.261,
+    "d": 0.2
+   },
+   {
+    "mot": "calcul",
+    "t": 2.361,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble.",
+    "t": 2.621,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 3.801,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 3.901,
+    "d": 0.2
+   },
+   {
+    "mot": "laisse",
+    "t": 4.121,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 4.371,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 4.621,
+    "d": 0.2
+   },
+   {
+    "mot": "mille",
+    "t": 4.871,
+    "d": 0.2
+   },
+   {
+    "mot": "euros,",
+    "t": 4.981,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 5.501,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 5.641,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.301,
+    "d": 0.2
+   },
+   {
+    "mot": "fils",
+    "t": 6.421,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.641,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 7.041,
+    "d": 0.2
+   },
+   {
+    "mot": "fille.",
+    "t": 7.201,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    183666
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.653,
+  "entendu": "Cinquième partie. Faisons un calcul ensemble. Un homme laisse 24 000 euros, sa femme, un fils et une fille."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Sa",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.176,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 0.416,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.896,
+    "d": 0.2
+   },
+   {
+    "mot": "huitième",
+    "t": 0.996,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.016,
+    "d": 0.2
+   },
+   {
+    "mot": "mille",
+    "t": 2.236,
+    "d": 0.2
+   },
+   {
+    "mot": "euros.",
+    "t": 2.396,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.536,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 3.676,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 3.976,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.102,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.229,
+    "d": 0.2
+   },
+   {
+    "mot": "mille",
+    "t": 4.356,
+    "d": 0.2
+   },
+   {
+    "mot": "euros.",
+    "t": 4.796,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124600
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.192,
+  "entendu": "Sa femme reçoit un huitième, 3 000 euros. Il reste 21 000 euros."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "On fait trois parts de sept mille. Le fils en prend deux : quatorze mille.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.351,
+    "d": 0.2
+   },
+   {
+    "mot": "parts",
+    "t": 0.651,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.95,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 1.2,
+    "d": 0.2
+   },
+   {
+    "mot": "mille.",
+    "t": 1.45,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.21,
+    "d": 0.2
+   },
+   {
+    "mot": "fils",
+    "t": 2.39,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.73,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 2.99,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.19,
+    "d": 0.2
+   },
+   {
+    "mot": "quatorze",
+    "t": 3.44,
+    "d": 0.2
+   },
+   {
+    "mot": "mille.",
+    "t": 3.69,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    119162
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.965,
+  "entendu": "On fait 3 parts de 7000. Le fils en prend 2. 14000."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "La fille en prend une : sept mille.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fille",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.758,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 1.008,
+    "d": 0.2
+   },
+   {
+    "mot": "mille.",
+    "t": 1.258,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48919
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.038,
+  "entendu": "La fille en prend une, 7000."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Deux cas à connaître, surtout si tu es converti.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cas",
+    "t": 0.304,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.444,
+    "d": 0.2
+   },
+   {
+    "mot": "connaître,",
+    "t": 0.564,
+    "d": 0.2
+   },
+   {
+    "mot": "surtout",
+    "t": 1.284,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 1.484,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.804,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "converti.",
+    "t": 1.964,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61048
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.544,
+  "entendu": "Deux cas à connaître, surtout si tu es converti."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Dans l'école malikite, on n'hérite pas entre un musulman et un non-musulman. Mais une personne peut faire un don, ou un testament.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 0.265,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite,",
+    "t": 0.464,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.464,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.564,
+    "d": 0.2
+   },
+   {
+    "mot": "hérite",
+    "t": 1.814,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.924,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 2.064,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.285,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.904,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.024,
+    "d": 0.2
+   },
+   {
+    "mot": "non",
+    "t": 3.144,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman.",
+    "t": 3.304,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 4.244,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.504,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 4.684,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 5.044,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 5.304,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.464,
+    "d": 0.2
+   },
+   {
+    "mot": "don,",
+    "t": 5.624,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.804,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.184,
+    "d": 0.2
+   },
+   {
+    "mot": "testament.",
+    "t": 6.304,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    164748
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.864,
+  "entendu": "Dans l'école maliquite, on n'érite pas entre un musulman et un non-musulman. Mais une personne peut faire un don ou un testament."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "D'autres savants ont permis à un converti d'hériter de ses parents. Avant de décider, parle avec un imam, et avec un notaire.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 0.422,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 0.982,
+    "d": 0.2
+   },
+   {
+    "mot": "permis",
+    "t": 1.202,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.542,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.702,
+    "d": 0.2
+   },
+   {
+    "mot": "converti",
+    "t": 1.782,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.322,
+    "d": 0.2
+   },
+   {
+    "mot": "hériter",
+    "t": 2.572,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "parents.",
+    "t": 3.102,
+    "d": 0.2
+   },
+   {
+    "mot": "Avant",
+    "t": 4.042,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.302,
+    "d": 0.2
+   },
+   {
+    "mot": "décider,",
+    "t": 4.482,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 5.342,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.602,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.862,
+    "d": 0.2
+   },
+   {
+    "mot": "imam,",
+    "t": 6.042,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.422,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 6.842,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 7.042,
+    "d": 0.2
+   },
+   {
+    "mot": "notaire.",
+    "t": 7.292,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    188902
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.871,
+  "entendu": "D'autres savants ont permis à un converti d'hérité de ses parents. Avant de décider, parle avec un imam et avec un notaire."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Et celui qui a tué quelqu'un exprès n'hérite pas de lui.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.377,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.617,
+    "d": 0.2
+   },
+   {
+    "mot": "tué",
+    "t": 0.717,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 1.017,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.157,
+    "d": 0.2
+   },
+   {
+    "mot": "exprès",
+    "t": 1.397,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.877,
+    "d": 0.2
+   },
+   {
+    "mot": "hérite",
+    "t": 2.217,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.537,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.697,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 2.857,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    75777
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.157,
+  "entendu": "et celui qui a tué quelqu'un exprès n'hérite pas de lui."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Terminons",
+    "t": 0.05,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.49,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "questions.",
+    "t": 0.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.41,
+  "entendu": "Terminons par trois questions."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Première question. Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.35,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.51,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 1.67,
+    "d": 0.2
+   },
+   {
+    "mot": "meurt,",
+    "t": 1.89,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.59,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.71,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.79,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant.",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelle",
+    "t": 4.19,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.39,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.43,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 4.57,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.75,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 4.87,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 5.01,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131288
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.47,
+  "entendu": "Première question. Un homme meurt et il a un enfant. Quelle est la part de sa femme ?"
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Un huitième.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "huitième.",
+    "t": 0.238,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    27039
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.127,
+  "entendu": "à un huitième."
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Deuxième question. Il n'y a qu'une fille, sans fils. Quelle est sa part ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.044,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.464,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.524,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.664,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.704,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.764,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.944,
+    "d": 0.2
+   },
+   {
+    "mot": "fille,",
+    "t": 2.064,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.344,
+    "d": 0.2
+   },
+   {
+    "mot": "fils.",
+    "t": 3.004,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelle",
+    "t": 3.964,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.284,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 4.324,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 4.484,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118648
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.944,
+  "entendu": "Deuxième question, il n'y a qu'une fille sans fils, quelle est sa part ?"
+ },
+ {
+  "id": "t11p4",
+  "scene": 11,
+  "texte": "La moitié.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié.",
+    "t": 0.153,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    19567
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.815,
+  "entendu": "La moitié."
+ },
+ {
+  "id": "t11p5",
+  "scene": 11,
+  "texte": "Troisième question. Pour un vrai partage, qui va-t-on voir ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.12,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.48,
+    "d": 0.2
+   },
+   {
+    "mot": "Pour",
+    "t": 1.68,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.74,
+    "d": 0.2
+   },
+   {
+    "mot": "vrai",
+    "t": 1.9,
+    "d": 0.2
+   },
+   {
+    "mot": "partage,",
+    "t": 2.06,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.04,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 3.24,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.49,
+    "d": 0.2
+   },
+   {
+    "mot": "voir",
+    "t": 3.49,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93131
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.88,
+  "entendu": "Troisième question. Pour un vrai partage, qui va t'en voir ?"
+ },
+ {
+  "id": "t11p6",
+  "scene": 11,
+  "texte": "Un spécialiste.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "spécialiste.",
+    "t": 0.142,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    25010
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.042,
+  "entendu": "un spécialiste."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "prochaine",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 0.521,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 1.541,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "travail.",
+    "t": 1.961,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65488
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.729,
+  "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Refais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.492,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "calcul",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.272,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante",
+    "t": 1.522,
+    "d": 0.2
+   },
+   {
+    "mot": "huit",
+    "t": 1.772,
+    "d": 0.2
+   },
+   {
+    "mot": "mille",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "euros.",
+    "t": 2.352,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 3.152,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.572,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoit",
+    "t": 3.852,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 4.102,
+    "d": 0.2
+   },
+   {
+    "mot": "mille",
+    "t": 4.352,
+    "d": 0.2
+   },
+   {
+    "mot": "euros.",
+    "t": 4.832,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124610
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.192,
+  "entendu": "refait le même calcul avec 48 000 euros. La femme reçoit 6 000 euros."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Et note l'adresse d'un imam, et celle d'un notaire.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "note",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.312,
+    "d": 0.2
+   },
+   {
+    "mot": "adresse",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "imam,",
+    "t": 0.992,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.452,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 2.032,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.472,
+    "d": 0.2
+   },
+   {
+    "mot": "notaire.",
+    "t": 2.552,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76134
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.172,
+  "entendu": "et note l'adresse d'un imam et celle d'un notaire."
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Dans la leçon trente-neuf, nous parlerons de la langue, du respect, et de la famille.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.341,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 0.591,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf,",
+    "t": 0.841,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.681,
+    "d": 0.2
+   },
+   {
+    "mot": "parlerons",
+    "t": 1.741,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.241,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.361,
+    "d": 0.2
+   },
+   {
+    "mot": "langue,",
+    "t": 2.501,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.121,
+    "d": 0.2
+   },
+   {
+    "mot": "respect,",
+    "t": 3.361,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.761,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.341,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.481,
+    "d": 0.2
+   },
+   {
+    "mot": "famille.",
+    "t": 4.581,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    123393
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.141,
+  "entendu": "Dans la leçon 39, nous parlerons de la langue, du respect et de la famille."
+ },
+ {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
+  "mots": [
+   {
+    "mot": "Merci",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "attention,",
+    "t": 0.672,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.092,
+    "d": 0.2
+   },
+   {
+    "mot": "prends",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "soin",
+    "t": 1.891,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.192,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 3.025,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65398
+   ],
+   [
+    true,
+    72598,
+    139513
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
+ }
+]

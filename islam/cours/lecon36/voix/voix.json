@@ -1,0 +1,4143 @@
+[
+ {
+  "id": "t00p0",
+  "scene": 0,
+  "texte": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "السَّلَامُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 1.115,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 2.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    66915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.788,
+  "entendu": "السلام عليكم ورحمة الله وبركاته"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette trente-sixième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.574,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.754,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 1.004,
+    "d": 0.2
+   },
+   {
+    "mot": "sixième",
+    "t": 1.254,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.674,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48823
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.034,
+  "entendu": "Bienvenue dans cette 36ème leçon."
+ },
+ {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Nos affaires ne sont pas vraiment à nous. Tout appartient à اللَّه, سُبْحَانَهُ وَتَعَالَى, et un jour, nous laisserons tout.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Nos",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "affaires",
+    "t": 0.186,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.646,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.786,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.926,
+    "d": 0.2
+   },
+   {
+    "mot": "vraiment",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.386,
+    "d": 0.2
+   },
+   {
+    "mot": "nous.",
+    "t": 1.626,
+    "d": 0.2
+   },
+   {
+    "mot": "Tout",
+    "t": 2.286,
+    "d": 0.2
+   },
+   {
+    "mot": "appartient",
+    "t": 2.366,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.966,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 3.353,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 3.906,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 4.719,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.957,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.977,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 6.117,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 6.517,
+    "d": 0.2
+   },
+   {
+    "mot": "laisserons",
+    "t": 6.977,
+    "d": 0.2
+   },
+   {
+    "mot": "tout.",
+    "t": 7.497,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    79279
+   ],
+   [
+    true,
+    80479,
+    92537
+   ],
+   [
+    true,
+    93737,
+    132782
+   ],
+   [
+    false,
+    139982,
+    186165
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.757,
+  "entendu": "Nos affaires ne sont pas vraiment à nous, tout appartient à Allah subhanahu wa ta'al et un jour nous laisserons tout."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Alors, que faire de ce que l'on possède ? Et de ce qui est aux autres ?",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Alors,",
+    "t": 0.233,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.553,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.873,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.233,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.413,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.533,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.673,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.733,
+    "d": 0.2
+   },
+   {
+    "mot": "possède",
+    "t": 1.793,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.353,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.853,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.973,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.113,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.273,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 3.393,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 3.553,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.993,
+  "entendu": "Alors, que faire de ce que l'on possède et de ce qui est aux autres ?"
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.763,
+    "d": 0.2
+   },
+   {
+    "mot": "questions",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.603,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "précédente.",
+    "t": 1.983,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65681
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.737,
+  "entendu": "D'abord, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Je prête cent euros. Combien doit-on me rendre ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Je",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "prête",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "cent",
+    "t": 0.416,
+    "d": 0.2
+   },
+   {
+    "mot": "euros.",
+    "t": 0.686,
+    "d": 0.2
+   },
+   {
+    "mot": "Combien",
+    "t": 1.706,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 2.206,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.406,
+    "d": 0.2
+   },
+   {
+    "mot": "me",
+    "t": 2.686,
+    "d": 0.2
+   },
+   {
+    "mot": "rendre",
+    "t": 2.866,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82002
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.417,
+  "entendu": "Je prête 100 euros. Combien doit-on me rendre ?"
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Cent euros, pas plus.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Cent",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "euros,",
+    "t": 0.317,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.837,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 0.978,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34980
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.458,
+  "entendu": "100 euros, pas plus."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Tu vends un objet qui a un défaut. Que fais-tu ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "vends",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.343,
+    "d": 0.2
+   },
+   {
+    "mot": "objet",
+    "t": 0.443,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.763,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.943,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.063,
+    "d": 0.2
+   },
+   {
+    "mot": "défaut.",
+    "t": 1.163,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.963,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 2.103,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.263,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61031
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.543,
+  "entendu": "Tu vends un objet qui a un défaut. Que fais-tu ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Je le dis à l'acheteur.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Je",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.136,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 0.256,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.416,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.516,
+    "d": 0.2
+   },
+   {
+    "mot": "acheteur.",
+    "t": 0.596,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    25827
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.076,
+  "entendu": "Je le dis à l'acheteur."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Un testament, c'est un papier où l'on écrit ce que l'on veut, pour après sa mort.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.084,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.484,
+    "d": 0.2
+   },
+   {
+    "mot": "testament,",
+    "t": 1.644,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.364,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.484,
+    "d": 0.2
+   },
+   {
+    "mot": "papier",
+    "t": 2.624,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 2.984,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.184,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.284,
+    "d": 0.2
+   },
+   {
+    "mot": "écrit",
+    "t": 3.324,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.644,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.904,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.024,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.104,
+    "d": 0.2
+   },
+   {
+    "mot": "veut,",
+    "t": 4.144,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.424,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.844,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 5.044,
+    "d": 0.2
+   },
+   {
+    "mot": "mort.",
+    "t": 5.284,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    134009
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.584,
+  "entendu": "deuxième partie. Intestament, c'est un papier où l'on écrit ce que l'on veut pour après sa mort."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "En arabe, c'est الوَصِيَّة.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe,",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.846,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.146,
+    "d": 0.2
+   },
+   {
+    "mot": "الوَصِيَّة",
+    "t": 1.595,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37087
+   ],
+   [
+    true,
+    38287,
+    58957
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.457,
+  "entendu": "En arabe, c'est Al-Wassiyah."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Ce n'est pas seulement pour les personnes âgées.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.254,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.334,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 0.514,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.814,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.174,
+    "d": 0.2
+   },
+   {
+    "mot": "personnes",
+    "t": 1.314,
+    "d": 0.2
+   },
+   {
+    "mot": "âgées.",
+    "t": 1.634,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    55430
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.31,
+  "entendu": "Ce n'est pas seulement pour les personnes âgées."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : الوَصِيَّة.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الوَصِيَّة",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    43041
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.793,
+  "entendu": "Répète. Al-Wassiyah."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Celui qui a des biens prépare son testament. Il y a deux limites.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.062,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "biens",
+    "t": 0.702,
+    "d": 0.2
+   },
+   {
+    "mot": "prépare",
+    "t": 0.922,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.342,
+    "d": 0.2
+   },
+   {
+    "mot": "testament.",
+    "t": 1.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.462,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "limites.",
+    "t": 3.082,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88360
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.682,
+  "entendu": "Celui qui a des biens prépare son testament. Il y a deux limites."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Un : on ne donne pas par testament à une personne qui hérite déjà, comme son fils ou sa femme. Ce ne serait pas juste pour les autres.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.81,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.95,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 1.07,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.21,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.46,
+    "d": 0.2
+   },
+   {
+    "mot": "testament",
+    "t": 1.71,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.21,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.33,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.65,
+    "d": 0.2
+   },
+   {
+    "mot": "hérite",
+    "t": 2.91,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà,",
+    "t": 3.21,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.89,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.17,
+    "d": 0.2
+   },
+   {
+    "mot": "fils",
+    "t": 4.35,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.59,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 4.83,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 5.03,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 6.07,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 6.21,
+    "d": 0.2
+   },
+   {
+    "mot": "serait",
+    "t": 6.35,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 6.51,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 6.65,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 6.91,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 7.13,
+    "d": 0.2
+   },
+   {
+    "mot": "autres.",
+    "t": 7.27,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    185617
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.734,
+  "entendu": "un, on ne donne pas partestamment à une personne qui hérite déjà, comme son fils ou sa femme. Ce ne serait pas juste pour les autres."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Deux : on ne donne pas plus du tiers de ce que l'on a. Le reste est pour la famille.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.098,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.898,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.998,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 1.098,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.238,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.478,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.758,
+    "d": 0.2
+   },
+   {
+    "mot": "tiers",
+    "t": 1.958,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.298,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.518,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.678,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.798,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.918,
+    "d": 0.2
+   },
+   {
+    "mot": "a.",
+    "t": 2.978,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 3.878,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 3.998,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.278,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.438,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.558,
+    "d": 0.2
+   },
+   {
+    "mot": "famille.",
+    "t": 4.698,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129238
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.385,
+  "entendu": "Deux, on ne donne pas plus du tiers de ce que l'on a, le reste est pour la famille."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Et tant que l'on est vivant, on peut changer d'avis.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tant",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.378,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.698,
+    "d": 0.2
+   },
+   {
+    "mot": "vivant,",
+    "t": 0.838,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.938,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "changer",
+    "t": 2.198,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.498,
+    "d": 0.2
+   },
+   {
+    "mot": "avis.",
+    "t": 2.678,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71941
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.998,
+  "entendu": "Et tant que l'on est vivant, on peut changer d'avis."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Écris d'abord tes dettes. Ta famille pourra les rembourser.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Écris",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.367,
+    "d": 0.2
+   },
+   {
+    "mot": "abord",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.687,
+    "d": 0.2
+   },
+   {
+    "mot": "dettes.",
+    "t": 0.947,
+    "d": 0.2
+   },
+   {
+    "mot": "Ta",
+    "t": 2.107,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 2.347,
+    "d": 0.2
+   },
+   {
+    "mot": "pourra",
+    "t": 2.667,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.987,
+    "d": 0.2
+   },
+   {
+    "mot": "rembourser.",
+    "t": 3.167,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91370
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.807,
+  "entendu": "écrit d'abord tes dettes. Ta famille pourra les rembourser."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Écris aussi les objets que l'on t'a confiés.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Écris",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.607,
+    "d": 0.2
+   },
+   {
+    "mot": "objets",
+    "t": 0.807,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.267,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.447,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.697,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "confiés.",
+    "t": 2.197,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56814
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.367,
+  "entendu": "écrit aussi les objets que l'on t'a confié."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Et si tu es converti, écris que tu veux être enterré selon l'islam. Ta famille ne peut pas le deviner.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.126,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.426,
+    "d": 0.2
+   },
+   {
+    "mot": "converti,",
+    "t": 0.526,
+    "d": 0.2
+   },
+   {
+    "mot": "écris",
+    "t": 0.776,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.086,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.346,
+    "d": 0.2
+   },
+   {
+    "mot": "veux",
+    "t": 2.486,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 2.646,
+    "d": 0.2
+   },
+   {
+    "mot": "enterré",
+    "t": 2.806,
+    "d": 0.2
+   },
+   {
+    "mot": "selon",
+    "t": 3.386,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.626,
+    "d": 0.2
+   },
+   {
+    "mot": "islam.",
+    "t": 3.806,
+    "d": 0.2
+   },
+   {
+    "mot": "Ta",
+    "t": 4.186,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 5.086,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.466,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 5.666,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.786,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.966,
+    "d": 0.2
+   },
+   {
+    "mot": "deviner.",
+    "t": 6.066,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160193
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.675,
+  "entendu": "Et si tu es converti, écris que tu veux être enterré selon l'islam, ta famille ne peut pas le deviner."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie. Quand un don est-il vraiment un don ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.041,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 1.741,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.921,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.101,
+    "d": 0.2
+   },
+   {
+    "mot": "vraiment",
+    "t": 2.261,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.541,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 2.801,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    73939
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.081,
+  "entendu": "Troisième partie, quand un don est-il vraiment un don ?"
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Quand l'autre l'a reçu. Promettre, ce n'est pas encore donner.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.136,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.296,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.436,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.636,
+    "d": 0.2
+   },
+   {
+    "mot": "reçu.",
+    "t": 0.676,
+    "d": 0.2
+   },
+   {
+    "mot": "Promettre,",
+    "t": 1.636,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.996,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.456,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.556,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.636,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 2.776,
+    "d": 0.2
+   },
+   {
+    "mot": "donner.",
+    "t": 3.026,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84387
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.516,
+  "entendu": "Quand l'autre l'a reçu, promettre ce n'est pas encore donné."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Et ce que tu as donné aux pauvres, tu ne le reprends pas. Tu ne le rachètes pas non plus.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.112,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.252,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.492,
+    "d": 0.2
+   },
+   {
+    "mot": "donné",
+    "t": 0.632,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres,",
+    "t": 1.072,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.852,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.072,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.232,
+    "d": 0.2
+   },
+   {
+    "mot": "reprends",
+    "t": 2.372,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 2.952,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.012,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.252,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.392,
+    "d": 0.2
+   },
+   {
+    "mot": "rachètes",
+    "t": 4.532,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.972,
+    "d": 0.2
+   },
+   {
+    "mot": "non",
+    "t": 5.132,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 5.292,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137088
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.712,
+  "entendu": "et ce que tu as donné aux pauvres, tu ne le reprends pas, tu ne le rachètes pas non plus."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Un père ne donne pas tous ses biens à un seul de ses enfants.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "père",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 0.742,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 1.162,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.412,
+    "d": 0.2
+   },
+   {
+    "mot": "biens",
+    "t": 1.562,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.902,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "enfants.",
+    "t": 3.242,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90289
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.762,
+  "entendu": "Un père ne donne pas tous ces biens à un seul de ses enfants."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Les autres seraient tristes, et la famille serait divisée.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "seraient",
+    "t": 0.378,
+    "d": 0.2
+   },
+   {
+    "mot": "tristes,",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.138,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.858,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 1.978,
+    "d": 0.2
+   },
+   {
+    "mot": "serait",
+    "t": 2.228,
+    "d": 0.2
+   },
+   {
+    "mot": "divisée.",
+    "t": 2.478,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    73865
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.078,
+  "entendu": "Les autres seraient tristes et la famille serait divisée."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Un petit cadeau à l'un d'eux, cela ne pose pas de problème.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 0.193,
+    "d": 0.2
+   },
+   {
+    "mot": "cadeau",
+    "t": 0.433,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.873,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.093,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.153,
+    "d": 0.2
+   },
+   {
+    "mot": "eux,",
+    "t": 1.313,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 1.633,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.813,
+    "d": 0.2
+   },
+   {
+    "mot": "pose",
+    "t": 2.013,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.213,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.433,
+    "d": 0.2
+   },
+   {
+    "mot": "problème.",
+    "t": 2.573,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77584
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.233,
+  "entendu": "Un petit cadeau à l'un d'eux, cela ne pose pas de problème."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Il existe un don très spécial. Une personne possède une maison, et elle la bloque, pour toujours, pour une bonne cause.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.119,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.419,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 0.599,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 0.719,
+    "d": 0.2
+   },
+   {
+    "mot": "spécial.",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 1.899,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.059,
+    "d": 0.2
+   },
+   {
+    "mot": "possède",
+    "t": 2.319,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.739,
+    "d": 0.2
+   },
+   {
+    "mot": "maison,",
+    "t": 2.859,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.139,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 3.639,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.759,
+    "d": 0.2
+   },
+   {
+    "mot": "bloque,",
+    "t": 3.919,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.239,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours,",
+    "t": 4.799,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.219,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.779,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne",
+    "t": 5.919,
+    "d": 0.2
+   },
+   {
+    "mot": "cause.",
+    "t": 6.079,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    158365
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.599,
+  "entendu": "Il existe un don très spécial, une personne possède une maison et elle la bloque pour toujours pour une bonne cause."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "C'est الحُبُس.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.194,
+    "d": 0.2
+   },
+   {
+    "mot": "الحُبُس",
+    "t": 0.413,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    8713
+   ],
+   [
+    true,
+    9913,
+    30452
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.269,
+  "entendu": "C'est Al-Hobuz."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "On ne peut plus la vendre. Elle peut servir aux pauvres, à une école, ou à une mosquée.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.121,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.381,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.601,
+    "d": 0.2
+   },
+   {
+    "mot": "vendre.",
+    "t": 0.761,
+    "d": 0.2
+   },
+   {
+    "mot": "Elle",
+    "t": 1.901,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.981,
+    "d": 0.2
+   },
+   {
+    "mot": "servir",
+    "t": 2.161,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 2.411,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres,",
+    "t": 2.661,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.501,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.681,
+    "d": 0.2
+   },
+   {
+    "mot": "école,",
+    "t": 3.821,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.201,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.721,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.821,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée.",
+    "t": 4.941,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    132024
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.501,
+  "entendu": "on ne peut plus la vendre, elle peut servir au pauvre, à une école ou à une mosquée."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Beaucoup de mosquées anciennes vivent grâce à ces dons.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Beaucoup",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquées",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "anciennes",
+    "t": 0.912,
+    "d": 0.2
+   },
+   {
+    "mot": "vivent",
+    "t": 1.472,
+    "d": 0.2
+   },
+   {
+    "mot": "grâce",
+    "t": 1.892,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.012,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "dons.",
+    "t": 2.392,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    64122
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.672,
+  "entendu": "Beaucoup de mosquées anciennes vivent grâce à ces dons."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Quatrième partie. On t'a prêté un livre ? Tu le rends. Si tu l'as abîmé ou perdu, tu le remplaces.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.528,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.368,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 1.488,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.568,
+    "d": 0.2
+   },
+   {
+    "mot": "prêté",
+    "t": 1.628,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.888,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 1.988,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.668,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.708,
+    "d": 0.2
+   },
+   {
+    "mot": "rends.",
+    "t": 2.868,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 3.408,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.588,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.708,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.828,
+    "d": 0.2
+   },
+   {
+    "mot": "abîmé",
+    "t": 3.888,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.388,
+    "d": 0.2
+   },
+   {
+    "mot": "perdu,",
+    "t": 4.508,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.128,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.168,
+    "d": 0.2
+   },
+   {
+    "mot": "remplaces.",
+    "t": 5.308,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    142750
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.948,
+  "entendu": "Quatrième partie. On t'a prêté un livre ? Tu le rends. Si tu l'as abimé ou perdu, tu le remplaces."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "On te confie une chose à garder ? Tu la gardes, c'est tout.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "confie",
+    "t": 0.242,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.722,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "garder",
+    "t": 1.162,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.202,
+    "d": 0.2
+   },
+   {
+    "mot": "gardes,",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.002,
+    "d": 0.2
+   },
+   {
+    "mot": "tout.",
+    "t": 3.102,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82002
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.417,
+  "entendu": "On te confie une chose à garder, tu la gardes, c'est tout."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Tu ne t'en sers pas, et tu ne fais pas de commerce avec.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "sers",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "pas,",
+    "t": 0.742,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.162,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.702,
+    "d": 0.2
+   },
+   {
+    "mot": "commerce",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "avec.",
+    "t": 3.262,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93660
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.902,
+  "entendu": "Tu ne t'en sers pas et tu ne fais pas de commerce avec."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.342,
+    "d": 0.2
+   },
+   {
+    "mot": "trouves",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.642,
+    "d": 0.2
+   },
+   {
+    "mot": "portefeuille",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.202,
+    "d": 0.2
+   },
+   {
+    "mot": "terre.",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 3.002,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 3.102,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.242,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87052
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.627,
+  "entendu": "Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ?"
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Tu cherches à qui il est, pendant un an, là où on a le plus de chances de retrouver cette personne.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cherches",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.543,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.623,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.783,
+    "d": 0.2
+   },
+   {
+    "mot": "est,",
+    "t": 0.943,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 1.103,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.863,
+    "d": 0.2
+   },
+   {
+    "mot": "an,",
+    "t": 2.163,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 2.363,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 3.023,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.223,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.343,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.463,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 3.543,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.863,
+    "d": 0.2
+   },
+   {
+    "mot": "chances",
+    "t": 4.113,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.303,
+    "d": 0.2
+   },
+   {
+    "mot": "retrouver",
+    "t": 4.543,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.903,
+    "d": 0.2
+   },
+   {
+    "mot": "personne.",
+    "t": 5.143,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139754
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.823,
+  "entendu": "Tu cherches à qui il est, pendant un an, là où on a le plus de chance de retrouver cette personne."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Aujourd'hui, tu peux l'apporter aux objets trouvés, ou à la police.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.861,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 0.941,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.101,
+    "d": 0.2
+   },
+   {
+    "mot": "apporter",
+    "t": 1.201,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 1.581,
+    "d": 0.2
+   },
+   {
+    "mot": "objets",
+    "t": 1.761,
+    "d": 0.2
+   },
+   {
+    "mot": "trouvés,",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.541,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.021,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.121,
+    "d": 0.2
+   },
+   {
+    "mot": "police.",
+    "t": 3.201,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92112
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.838,
+  "entendu": "Aujourd'hui, tu peux l'apporter aux objets trouvés ou à la police."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 0.112,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.312,
+    "d": 0.2
+   },
+   {
+    "mot": "vient",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.692,
+    "d": 0.2
+   },
+   {
+    "mot": "chercher,",
+    "t": 0.832,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.792,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.852,
+    "d": 0.2
+   },
+   {
+    "mot": "demandes",
+    "t": 1.992,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.352,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.452,
+    "d": 0.2
+   },
+   {
+    "mot": "décrire.",
+    "t": 2.552,
+    "d": 0.2
+   },
+   {
+    "mot": "S'",
+    "t": 3.412,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.572,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.652,
+    "d": 0.2
+   },
+   {
+    "mot": "décrit",
+    "t": 3.812,
+    "d": 0.2
+   },
+   {
+    "mot": "bien,",
+    "t": 4.112,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.772,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.872,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 5.032,
+    "d": 0.2
+   },
+   {
+    "mot": "rends.",
+    "t": 5.172,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131333
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.472,
+  "entendu": "Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Et si quelqu'un a pris une chose par la force ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.527,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.827,
+    "d": 0.2
+   },
+   {
+    "mot": "pris",
+    "t": 1.007,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 1.267,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.527,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.747,
+    "d": 0.2
+   },
+   {
+    "mot": "force",
+    "t": 1.887,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56814
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.367,
+  "entendu": "Et si quelqu'un a pris une chose par la force ?"
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Il doit la rendre. Si elle est abîmée ou perdue, il paie.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 0.214,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.454,
+    "d": 0.2
+   },
+   {
+    "mot": "rendre.",
+    "t": 0.635,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 1.414,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 1.455,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.594,
+    "d": 0.2
+   },
+   {
+    "mot": "abîmée",
+    "t": 1.735,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.154,
+    "d": 0.2
+   },
+   {
+    "mot": "perdue,",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.994,
+    "d": 0.2
+   },
+   {
+    "mot": "paie.",
+    "t": 3.094,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83258
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.469,
+  "entendu": "Il doit la rendre, si elle est abîmée ou perdue, il paie."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Demander pardon à Dieu ne suffit pas. Il faut aussi rendre ce que l'on a pris.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Demander",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pardon",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.886,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.086,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.286,
+    "d": 0.2
+   },
+   {
+    "mot": "suffit",
+    "t": 1.446,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 1.766,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.806,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 2.926,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 3.086,
+    "d": 0.2
+   },
+   {
+    "mot": "rendre",
+    "t": 3.426,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.746,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.046,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.186,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.266,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.326,
+    "d": 0.2
+   },
+   {
+    "mot": "pris.",
+    "t": 4.526,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114873
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.786,
+  "entendu": "Demandez pardon à Dieu ne suffit pas, il faut aussi rendre ce que l'on a pris."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Terminons",
+    "t": 0.05,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.49,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "questions.",
+    "t": 0.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.41,
+  "entendu": "Terminons par trois questions."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Première question. Par testament, quelle part de ses biens peut-on donner, au maximum ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "Par",
+    "t": 1.171,
+    "d": 0.2
+   },
+   {
+    "mot": "testament,",
+    "t": 1.391,
+    "d": 0.2
+   },
+   {
+    "mot": "quelle",
+    "t": 2.431,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 2.611,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.871,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 3.121,
+    "d": 0.2
+   },
+   {
+    "mot": "biens",
+    "t": 3.191,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.451,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.651,
+    "d": 0.2
+   },
+   {
+    "mot": "donner,",
+    "t": 3.811,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 4.151,
+    "d": 0.2
+   },
+   {
+    "mot": "maximum",
+    "t": 4.351,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121226
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.051,
+  "entendu": "Première question, par testament, quelle part de ces biens peut-on donner au maximum ?"
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Un tiers.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tiers.",
+    "t": 0.18,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    21150
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.881,
+  "entendu": "un tiers."
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Deuxième question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.624,
+    "d": 0.2
+   },
+   {
+    "mot": "trouves",
+    "t": 1.664,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.984,
+    "d": 0.2
+   },
+   {
+    "mot": "objet.",
+    "t": 2.064,
+    "d": 0.2
+   },
+   {
+    "mot": "Combien",
+    "t": 3.004,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.364,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 3.484,
+    "d": 0.2
+   },
+   {
+    "mot": "cherches",
+    "t": 3.734,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.944,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.224,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 4.364,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.524,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.664,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118646
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.944,
+  "entendu": "2e question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ?"
+ },
+ {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Un an.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "an.",
+    "t": 0.25,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    12481
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.52,
+  "entendu": "Ano."
+ },
+ {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. Quand est-ce qu'un don est vraiment complet ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.062,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.802,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.662,
+    "d": 0.2
+   },
+   {
+    "mot": "vraiment",
+    "t": 2.862,
+    "d": 0.2
+   },
+   {
+    "mot": "complet",
+    "t": 3.102,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89536
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.731,
+  "entendu": "Troisième question. Quand est-ce qu'un don est vraiment complet ?"
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "Quand l'autre l'a reçu.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.136,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.296,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.476,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.696,
+    "d": 0.2
+   },
+   {
+    "mot": "reçu.",
+    "t": 0.736,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    28707
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.196,
+  "entendu": "quand l'autre l'a reçu."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "prochaine",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 0.521,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "travail.",
+    "t": 1.961,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65488
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.729,
+  "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Prends une feuille, et écris la liste de tes dettes.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Prends",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.349,
+    "d": 0.2
+   },
+   {
+    "mot": "feuille,",
+    "t": 0.409,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.909,
+    "d": 0.2
+   },
+   {
+    "mot": "écris",
+    "t": 1.589,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.929,
+    "d": 0.2
+   },
+   {
+    "mot": "liste",
+    "t": 2.049,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.449,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 2.529,
+    "d": 0.2
+   },
+   {
+    "mot": "dettes.",
+    "t": 2.689,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    75582
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.149,
+  "entendu": "prend une feuille et écrit la liste de tes dettes."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Regarde chez toi. Un objet n'est pas à toi ? Rends-le.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Regarde",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 0.41,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.27,
+    "d": 0.2
+   },
+   {
+    "mot": "objet",
+    "t": 1.51,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.79,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.87,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.97,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.07,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 2.23,
+    "d": 0.2
+   },
+   {
+    "mot": "Rends",
+    "t": 3.03,
+    "d": 0.2
+   },
+   {
+    "mot": "le.",
+    "t": 3.41,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89686
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.737,
+  "entendu": "Regarde chez toi. Un objet n'est pas à toi, rend le."
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Dans la leçon trente-sept, nous parlerons de la justice, et de la vie avec les voisins.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.321,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 0.571,
+    "d": 0.2
+   },
+   {
+    "mot": "sept,",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.301,
+    "d": 0.2
+   },
+   {
+    "mot": "parlerons",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.941,
+    "d": 0.2
+   },
+   {
+    "mot": "justice,",
+    "t": 2.061,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.401,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.181,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.301,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 3.421,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.621,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.841,
+    "d": 0.2
+   },
+   {
+    "mot": "voisins.",
+    "t": 4.061,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108034
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.501,
+  "entendu": "Dans la leçon 37, nous parlerons de la justice et de la vie avec les voisins."
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
+  "mots": [
+   {
+    "mot": "Merci",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "attention,",
+    "t": 0.672,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.092,
+    "d": 0.2
+   },
+   {
+    "mot": "prends",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "soin",
+    "t": 1.891,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.192,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 3.025,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65398
+   ],
+   [
+    true,
+    72598,
+    139513
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
+ }
+]
