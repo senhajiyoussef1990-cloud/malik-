@@ -28,9 +28,9 @@ AUTRES = dict(   # prises supplémentaires : aucune image ni aucun cadrage repri
  n_lance2=dict(p=(12.5, -5.5, 2.6), t0=.8), n_lance3=dict(p=(-7.5, 6.5, 4.2), c=(0, -3.0, 1.6), f=46, t0=1.6),
  n_toile2=dict(p=(4.8, -11.0, -2.4), t0=2.), n_toile3=dict(p=(-3.5, 11.5, 1.5), t0=4.), n_toile4=dict(p=(-7.5, -18., 3.), f=44, t0=5.5), n_toile5=dict(p=(6.2, -8.4, 2.2), f=68, t0=7.),
  n_riviere2=dict(p=(5.2, -11.5, 10.6), t0=1.), n_riviere3=dict(p=(.6, -13.0, 13.4), c=(.1, 0, 8.95), f=50, t0=2.5), n_riviere4=dict(p=(9.5, -9., 8.2), f=56, t0=4.), n_dessous2=dict(p=(5.5, -7.2, 6.2), t0=1.6), n_dessous3=dict(p=(7.6, -4.2, 6.9), c=(0, 0, 9.0), f=46, t0=3.2),
- n_tisse2=dict(p=(-3.0, -9.4, 4.6), c=(1.7, 0, 2.9), t0=3.2), n_tisse3=dict(p=(6.4, -8.6, .6), c=(3.1, 0, 1.3), f=64, t0=5.4), n_choc2=dict(p=(7.5, -12.5, 3.8), c=(2.0, 0, 1.6), f=48, t0=.35), n_choc3=dict(p=(-2., 13.5, 1.6), c=(1.6, 0, 1.3), t0=1.1),
+ n_tisse2=dict(p=(-2.0, -9.8, 3.4), c=(2.3, 0, 1.9), f=50, t0=3.2), n_tisse3=dict(p=(6.4, -9.2, -1.4), c=(2.5, 0, -.2), f=50, t0=5.4), n_choc2=dict(p=(7.5, -12.5, 3.8), c=(2.0, 0, 1.6), f=48, t0=.35), n_choc3=dict(p=(-2., 13.5, 1.6), c=(1.6, 0, 1.3), t0=1.1),
  n_insectes2=dict(p=(5, -23, 3.5), t0=.2), n_insectes3=dict(p=(-11, -19, 2.4), t0=.7), n_accroche2=dict(p=(-2., -13.2, -1.4), f=70, t0=1.3), n_fil2=dict(p=(-8, -46, 7), c=(2, 4, 11), f=38, t0=1.), n_fil3=dict(p=(24, -32, 20), c=(-4, 6, 11), t0=1.6), n_fil4=dict(p=(4, -58, 12), c=(0, 4, 13), f=40, t0=3.),
- n_traverse2=dict(p=(3.4, -12.5, 1.6), c=(.2, 0, -.5), f=52, t0=.9), n_traverse3=dict(p=(-7.5, -11.5, -2.8), c=(.1, 0, -.6), f=50, t0=.5), n_macro2=dict(p=(2.2, -6.0, -.9), f=76, t0=.9), n_repas2=dict(p=(-6.0, -9.4, -.6), t0=2.4))
+ n_traverse2=dict(p=(3.8, -12.5, 1.6), c=(.5, 0, -.5), f=48, t0=.1), n_traverse3=dict(p=(-6.9, -11.5, -2.8), c=(.8, 0, -.6), f=48, t0=.25), n_macro2=dict(p=(2.2, -6.0, -.9), f=76, t0=.9), n_repas2=dict(p=(-6.0, -9.4, -.6), t0=2.4))
 AU = AUTRES.get(VUE, {}); T0 = AU.get('t0', 0.); PLAN = P_
 if PRISE: PLANS[PLAN] = dict(PLANS[PLAN], **{k: v for k, v in AU.items() if k in 'pcf'})
 PC = PLANS[PLAN]; SC = PC['sc']; ETAT['cl'] = PC['cl']; rq = np.random.default_rng(9)
@@ -147,7 +147,7 @@ def soleil(force, coul, haut, az, ang=.012): so = bpy.data.lights.new('sol', 'SU
 if GRAND: ciel((.40, .47, .38), (.74, .87, 1.), 1.3); soleil(8.0, (1, .90, .72), 1.0, 1.55 if PLAN != 'n_fil' else 2.7, .02); camera(PC, dict(n_large=(80, 620), n_fil=(60, 480)).get(PLAN, (45, 420)))
 else:
     ciel((.10, .14, .07), (.80, .98, 1.12), 1.1); av = -dc * 5; cl_ = C0 + av - la * 4 + V3(0, 0, 6); ar = C0 + dc * 6.5 + la * 4.5 + V3(0, 0, 6.5); lampe(tuple(cl_), tuple(C0), 2.4, 950, (1, .95, .86)); lampe(tuple(ar), tuple(C0), 2.4, 650, (1, .90, .70)); soleil(3.2, (1, .86, .62), .62, .9, .02); camera(PC, (60, 420))
-    cadre(RA, rq, PC['f'], dict(n_ecorce=[(-1.15, 1.10, 4)], n_face=[(1.28, 1.2, 2)], n_lance=[(-1.16, -1.16, 3)], n_toile=[(1.16, 1.10, 4)], n_choc=[(-1.14, -1.10, 4)], n_insectes=[(1.10, 1.05, 5), (-1.12, -1.08, 4)], n_traverse=[(1.15, 1.10, 4)]).get(PLAN, []), .6)
+    cadre(RA, rq, PC['f'], dict(n_ecorce=[(-1.15, 1.10, 4)], n_face=[(1.28, 1.2, 2)], n_lance=[(-1.16, -1.16, 3)], n_toile=[(1.16, 1.10, 4)], n_choc=[(-1.14, -1.10, 4)], n_insectes=[(1.10, 1.05, 5), (-1.12, -1.08, 4)], n_traverse=[(1.15, 1.10, 4)]).get(PLAN if VUE != 'n_choc2' else '', []), .6)
 # ---------------------------------------------------------------- acteurs
 AVANT = set(o.name for o in bpy.data.objects); FX = {}; SOLO = PLAN in ('n_large', 'n_fil', 'n_accroche', 'n_macro', 'n_insectes')
 D_ = Darwin(.06 if GRAND else 1.) if not SOLO else None; I3 = np.eye(3); mat = lambda q: np.array(q.to_matrix())
