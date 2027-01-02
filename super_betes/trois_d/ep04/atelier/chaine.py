@@ -30,7 +30,7 @@ def un(m, s, d, p, n):
     for mode, li in (('decor', '40'), ('animal', f'0-{n}'), ('animal', f'0-{n}')):
         if fini(p, n): break
         if mode == 'decor' and os.path.exists(f'{REP}/{p}/decor/0040.png'): continue
-        q = subprocess.Popen(['nice', '-n', '5', '../v/bin/python', s + '.py', f'{REP}/{p}/{mode}', p, mode, li], cwd=d, env=dict(env, SPP=lumiere(p), BITS='16' if mode == 'decor' else '8', **large(p, mode)), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True); PROC.add(q); o = q.communicate()[0]; PROC.discard(q); open(f'{REP}/{p}/{mode}.log', 'a').write('\n'.join(x for x in o.split('\n') if 'IMAGE' in x or 'Error' in x or 'line' in x) + '\n')
+        q = subprocess.Popen(['nice', '-n', '5', '../v/bin/python', s + '.py', f'{REP}/{p}/{mode}', p, mode, li], cwd=d, env={**env, 'SPP': lumiere(p), 'BITS': '16' if mode == 'decor' else '8', **large(p, mode)}, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True); PROC.add(q); o = q.communicate()[0]; PROC.discard(q); open(f'{REP}/{p}/{mode}.log', 'a').write('\n'.join(x for x in o.split('\n') if 'IMAGE' in x or 'Error' in x or 'line' in x) + '\n')
     k = len(glob.glob(f'{REP}/{p}/animal/*.png')); dt = time.time() - t; print(f'{time.strftime("%H:%M")} {m[5:-2]:<11} {p:<11} {"FINI" if fini(p, n) else "INCOMPLET"} {k}/{n + 1}  {dt / 60:.1f} min  {dt / max(1, k - a0):.1f} s/image', flush=True); envoie(p, n)
 def fin(*_): [q.terminate() for q in list(PROC)]; os._exit(0)
 signal.signal(signal.SIGTERM, fin)
