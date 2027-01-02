@@ -1,5 +1,5 @@
 # Bande-son documentaire de Nadine : voix de l'épisode, rivière et forêt calmes, vent léger, ailes d'insectes, fil qui se tend (aucun bruit de pas). python son_nadine.py sortie.wav
-import subprocess, sys, os, numpy as np, wave
+import re, subprocess, sys, os, numpy as np, wave
 from scipy.signal import butter, sosfilt
 from plan_nadine_n import *
 B_ = os.environ.get('SUPER_BETES', '/home/user/malik-/super_betes') + '/'; SO = B_ + 'anim/sons/'; VX = f'{B_}{DOSSIER}/voix/'; sr = 48000; N = int(FIN * sr); g = np.random.default_rng(5)
@@ -29,7 +29,7 @@ def souffle(d, v): n = int(d * sr); x = filtre(g.normal(size=(n, 2)), 160, 1100)
 def quand(d, m, v, a, b, t): return [] if isinstance(m, tuple) or not (d <= t * 24 < d + (b - a) * 24 * v) else [a + (t * 24 - d) / 24 / v]
 P_ = lambda x, v, t: met((x / np.abs(x).max()).astype(np.float32), t, v)
 for a, b, p, d, m, v, *_ in S:
-    Q = lambda t: quand(d, m, v, a, b, t); D = b - a
+    T0_ = dict(n_choc2=.35, n_choc3=1.1, n_macro2=.9, n_accroche2=1.3).get(p, 0); Q = lambda t: quand(d, m, v, a, b, t - T0_); D = b - a; p = re.sub(r'\d+$', '', p)
     if p in ('n_large', 'n_riviere', 'n_dessous'): met(ruisseau(D, -46, .8), a, 1)
     if p in ('n_lance', 'n_fil', 'n_accroche'): met(souffle(D + .5, -36), max(0, a - .2), 1)
     if p == 'n_accroche': [P_(corde(150, .8, 7), .07, t) for t in Q(1.5)]

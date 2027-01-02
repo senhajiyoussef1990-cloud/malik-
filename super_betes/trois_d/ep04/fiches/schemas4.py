@@ -47,7 +47,25 @@ def hutte(t):   # la hutte en coupe : chambre au sec au-dessus de l'eau, tunnel 
     if k > .5: mot(d, 300, 64, 'CHAMBRE AU SEC', 18, B)
     if t > 1.3: mot(d, 16, 282, 'ENTRÉE SOUS L’EAU', 19, B, 'lm')
     return m
-SCH = dict(coupe=coupe_nid, nuit=nuit_froide, dents=dents, hutte=hutte)
+def araignee(d, x, y, s=1, c=(92, 66, 46)):
+    for j in range(4):
+        for q in (-1, 1): a = (.35, .1, -.25, -.6)[j]; d.line((x * K, y * K, (x + q * 13 * s) * K, (y - (9 + 16 * a) * s) * K, (x + q * 21 * s) * K, (y + (7 - 14 * a) * s) * K), fill=(54, 38, 28), width=max(1, int(2.4 * s * K)), joint='curve')
+    ell(d, x, y - 4 * s, 9 * s, 10 * s, c); ell(d, x, y + 7 * s, 5 * s, 5 * s, (70, 50, 36))
+def bus(d, x, y, l=150): rect(d, x, y - 46, x + l, y - 9, (236, 176, 52), 7); [rect(d, x + 9 + i * (l - 14) / 5, y - 40, x + 3 + (i + 1) * (l - 14) / 5, y - 26, (70, 96, 112), 3) for i in range(5)]; [(ell(d, x + u, y - 9, 9, 9, (40, 40, 44)), ell(d, x + u, y - 9, 4, 4, (170, 170, 174))) for u in (28, l - 28)]
+def pont(t):   # la rivière en coupe : un fil de 25 m, deux autobus bout à bout
+    m, d = toile((176, 208, 214)); rect(d, 0, 236, 520, 300, (58, 108, 120), 0); poly(d, [(0, 150), (62, 156), (96, 300), (0, 300)], (104, 82, 52)); poly(d, [(520, 150), (458, 156), (424, 300), (520, 300)], (104, 82, 52)); poly(d, [(0, 142), (60, 148), (66, 160), (0, 162)], (92, 138, 62)); poly(d, [(520, 142), (460, 148), (454, 160), (520, 162)], (92, 138, 62))
+    for x in (30, 490): rect(d, x - 7, 60, x + 7, 152, (92, 70, 48), 3); [ell(d, x + u, v, 27, 22, (72, 120, 54)) for u, v in ((-10, 62), (12, 54), (0, 40))]
+    k = lis(.3, 1.3, t); P = [((40 + 440 * u) * K, (92 + 26 * math.sin(math.pi * u)) * K) for u in [k * i / 40 for i in range(41)]]; d.line(P, fill=B, width=3 * K, joint='curve')
+    if t > .9: u = .5; araignee(d, 260, 132, .7)
+    if t > 1.2: mot(d, 260, 74, '25 MÈTRES', 26, (34, 52, 44))
+    if t > 1.6: bus(d, 106, 236); bus(d, 264, 236); mot(d, 260, 272, 'COMME 2 AUTOBUS', 20, B)
+    return m
+def energie(t):   # énergie absorbée avant de casser, à volume égal (Agnarsson 2010) : plus de dix fois le kevlar
+    m, d = toile((26, 38, 46)); k = lis(.5, 1.0, t); q = lis(.9, 2.0, t); mot(d, 24, 40, 'ÉNERGIE ABSORBÉE', 20, O, 'lm'); mot(d, 24, 66, 'avant de casser', 17, B, 'lm', 'SemiBold')
+    mot(d, 24, 118, 'KEVLAR', 19, B, 'lm'); rect(d, 24, 134, 24 + 42 * k, 166, (230, 196, 70), 5); mot(d, 24, 206, 'FIL DE NADINE', 19, B, 'lm'); rect(d, 24, 222, 24 + 1 + 440 * q, 254, (206, 226, 236), 5)
+    if t > 1.9: mot(d, 250, 239, 'PLUS DE 10 FOIS', 20, (30, 44, 52))
+    return m
+SCH = dict(coupe=coupe_nid, nuit=nuit_froide, dents=dents, hutte=hutte, pont=pont, energie=energie)
 if __name__ == '__main__':
     P = Image.new('RGB', (1560, 300 * len(SCH)))
     for j, f in enumerate(SCH.values()):

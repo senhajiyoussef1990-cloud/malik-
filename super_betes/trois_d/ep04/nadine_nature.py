@@ -1,7 +1,8 @@
 # Nadine, araignée de Darwin, version documentaire : python nadine_nature.py sortie/ plan mode images   (plans proches : 1 unité = 1 cm ; plans larges : 1 unité = 40 cm)
-import sys
+import sys, re as re_
 from arthro import *
-P_ = sys.argv[2]; GRAND = P_ in ('n_large', 'n_riviere', 'n_fil', 'n_dessous')
+VUE = sys.argv[2]; P_, PRISE = re_.match(r'(.*?)(\d*)$', VUE).groups(); PRISE = int(PRISE or 0)   # n_face2 = deuxième prise : même scène, autre angle, autre moment
+GRAND = P_ in ('n_large', 'n_riviere', 'n_fil', 'n_dessous')
 studio.BR = (.47, .57, .48) if GRAND else (.34, .45, .28)
 PLANS = dict(
  n_large=dict(cl='large', p=(-7, -52, 9.5), c=(2, 20, 11), f=33, d=.02, fl=(0, 0, 0), sc='fleuve'),
@@ -20,8 +21,21 @@ PLANS = dict(
  n_repas=dict(cl='gros', p=(5.6, -10.4, 3.4), c=(.05, -.3, .75), f=56, d=.06, fl=(0, -.6, 0), sc='toile'),
  n_macro=dict(cl='gros', p=(-1.6, -6.6, .5), c=(0, 0, -.22), f=82, d=.05, fl=(0, 0, 0), sc='fil'),
  n_insectes=dict(cl='moyen', p=(-4, -24, 1.5), c=(0, 0, 1.6), f=56, d=.08, fl=(0, -1, 0), sc='air'))
+AUTRES = dict(   # prises supplémentaires : aucune image ni aucun cadrage repris ; t0 = moment de l'action
+ n_face2=dict(p=(2.6, -8.6, 1.1), f=88, t0=1.5), n_face3=dict(p=(-2.0, -8.7, .6), f=92, t0=3.), n_face4=dict(p=(.6, -8.2, .9), f=116, t0=.8), n_face5=dict(p=(4.6, -7.6, 2.4), f=78, t0=5.), n_face6=dict(p=(-2.4, -9.8, 3.6), f=64, t0=2.2),
+ n_dos2=dict(p=(3.6, 5.0, 4.6), f=90, t0=1.), n_dos3=dict(p=(-2.3, -1.0, 8.2), c=(0, .15, .8), f=84, t0=2.5), n_dos4=dict(p=(.8, 6.4, 3.4), f=84, t0=4.), n_ecorce2=dict(p=(9.6, -5.0, 5.6), f=68, t0=.35), n_ecorce3=dict(p=(-5.6, -10.0, 6.4), f=72, t0=.6),
+ n_large2=dict(p=(7, -40, 14), c=(-2, 20, 9), f=32, t0=1.5), n_large3=dict(p=(-3, -52, 4.5), c=(1, 20, 9), f=36, t0=2.6), n_large4=dict(p=(0, -44, 24), c=(0, 30, 4), f=34, t0=3.6),
+ n_lance2=dict(p=(12.5, -5.5, 2.6), t0=.8), n_lance3=dict(p=(-7.5, 6.5, 4.2), c=(0, -3.0, 1.6), f=46, t0=1.6),
+ n_toile2=dict(p=(4.8, -11.0, -2.4), t0=2.), n_toile3=dict(p=(-3.5, 11.5, 1.5), t0=4.), n_toile4=dict(p=(-7.5, -18., 3.), f=44, t0=5.5), n_toile5=dict(p=(6.2, -8.4, 2.2), f=68, t0=7.),
+ n_riviere2=dict(p=(5.2, -11.5, 10.6), t0=1.), n_riviere3=dict(p=(.6, -13.0, 13.4), c=(.1, 0, 8.95), f=50, t0=2.5), n_riviere4=dict(p=(9.5, -9., 8.2), f=56, t0=4.), n_dessous2=dict(p=(5.5, -7.2, 6.2), t0=1.6), n_dessous3=dict(p=(7.6, -4.2, 6.9), c=(0, 0, 9.0), f=46, t0=3.2),
+ n_tisse2=dict(p=(-3.0, -9.4, 4.6), c=(1.7, 0, 2.9), t0=3.2), n_tisse3=dict(p=(6.4, -8.6, .6), c=(3.1, 0, 1.3), f=64, t0=5.4), n_choc2=dict(p=(7.5, -12.5, 3.8), c=(2.0, 0, 1.6), f=48, t0=.35), n_choc3=dict(p=(-2., 13.5, 1.6), c=(1.6, 0, 1.3), t0=1.1),
+ n_insectes2=dict(p=(5, -23, 3.5), t0=.2), n_insectes3=dict(p=(-11, -19, 2.4), t0=.7), n_accroche2=dict(p=(-2., -13.2, -1.4), f=70, t0=1.3), n_fil2=dict(p=(-8, -46, 7), c=(2, 4, 11), f=38, t0=1.), n_fil3=dict(p=(24, -32, 20), c=(-4, 6, 11), t0=1.6), n_fil4=dict(p=(4, -58, 12), c=(0, 4, 13), f=40, t0=3.),
+ n_traverse2=dict(p=(3.4, -12.5, 1.6), c=(.2, 0, -.5), f=52, t0=.9), n_traverse3=dict(p=(-7.5, -11.5, -2.8), c=(.1, 0, -.6), f=50, t0=.5), n_macro2=dict(p=(2.2, -6.0, -.9), f=76, t0=.9), n_repas2=dict(p=(-6.0, -9.4, -.6), t0=2.4))
+AU = AUTRES.get(VUE, {}); T0 = AU.get('t0', 0.); PLAN = P_
+if PRISE: PLANS[PLAN] = dict(PLANS[PLAN], **{k: v for k, v in AU.items() if k in 'pcf'})
 PC = PLANS[PLAN]; SC = PC['sc']; ETAT['cl'] = PC['cl']; rq = np.random.default_rng(9)
 from darwin import *
+PLAN = P_
 C0, P0 = V3(*PC['c']), V3(*PC['p']); dc = C0 - P0; dc[2] = 0; dc /= np.linalg.norm(dc); la = V3(dc[1], -dc[0], 0); LC = float(np.linalg.norm((C0 - P0)[:2]))
 br2 = lambda x, y, e, g: bruit(np.stack([np.ravel(x), np.ravel(y), 0 * np.ravel(x)], 1), e, g).reshape(np.shape(x))
 def donnees(m):
@@ -241,11 +255,11 @@ def pose(t):
         return
     if PLAN in ('n_riviere', 'n_dessous'): FX['to'].vent = 1.3; FX['to'].pose(t); moyeu(t, FX['to'], ech=.030, jeu=1.); return
     if PLAN == 'n_fil':
-        S0, T0 = V3(-37.5, -17, 12.6), V3(30.5, 20, 16.5); k = E(t, (-.4, 0), (2.35, 1)); te = E(t, (2.35, 0), (2.75, 1)); u = np.linspace(0, 1, 200); s_ = u * k; w = (1 - te); X = S0 + (T0 - S0) * s_[:, None]; X[:, 2] += -3.2 * (1 - .45 * te) * np.sin(np.pi * u) * k + w * u * (1.5 * np.sin(6.5 * s_ - 3.5 * t) + .6 * np.sin(15 * s_ - 6 * t)) + te * .25 * math.exp(-1.6 * max(0, t - 2.6)) * np.sin(3 * np.pi * u) * math.sin(14 * t); X[:, 1] += w * u * 1.8 * np.sin(5 * s_ - 3 * t + 1); d = np.linalg.norm(X - P0, axis=1); FX['f'].pose(X[None], (d * .00052)[None]); return
+        S0, T1_ = V3(-37.5, -17, 12.6), V3(30.5, 20, 16.5); k = E(t, (-.4, 0), (2.35, 1)); te = E(t, (2.35, 0), (2.75, 1)); u = np.linspace(0, 1, 200); s_ = u * k; w = (1 - te); X = S0 + (T1_ - S0) * s_[:, None]; X[:, 2] += -3.2 * (1 - .45 * te) * np.sin(np.pi * u) * k + w * u * (1.5 * np.sin(6.5 * s_ - 3.5 * t) + .6 * np.sin(15 * s_ - 6 * t)) + te * .25 * math.exp(-1.6 * max(0, t - 2.6)) * np.sin(3 * np.pi * u) * math.sin(14 * t); X[:, 1] += w * u * 1.8 * np.sin(5 * s_ - 3 * t + 1); d = np.linalg.norm(X - P0, axis=1); FX['f'].pose(X[None], (d * .00052)[None]); return
     if PLAN == 'n_large':
         for i, (e, W, h) in enumerate(FX['oi']):
             x = -26 + 7.0 * t + 3.4 * i + 2 * h[0]; e.location = (x, 46 + 5 * h[1] + 2 * i, 15 + 1.5 * h[2] + .3 * i + .25 * math.sin(6 * t + i)); e.rotation_quaternion = qz(math.pi / 2 - .15); b = .55 * math.sin(2 * math.pi * 2.0 * t + 5 * h[3]); u = np.linspace(0, 1, 14); co_ = 1 - .75 * u ** 2.2
             for o, c in W: x_ = np.cos(b * (1 + .5 * u)) * 1.9 * u; z_ = np.sin(b * (1 + .5 * u) - .3 * u * math.cos(2 * math.pi * 2.0 * t + 5 * h[3])) * 1.9 * u; bouge(o, np.stack([np.c_[c * x_, -.38 * co_ + .22 * u ** 2, z_], np.c_[c * x_, 0 * u + .1 * u ** 2, z_ + .05 * co_], np.c_[c * x_, .42 * co_ + .25 * u ** 2, z_]], 1).reshape(-1, 3))
         return
-AV2 = set(o.name for o in bpy.data.objects); pose(0. if MODE == 'animal' else 40 / 24); ACTEURS += [o for o in bpy.data.objects if o.name not in AV2]
-rendu(pose, ACTEURS, ombre=.45, marge=.07)
+AV2 = set(o.name for o in bpy.data.objects); pose(T0 + (0. if MODE == 'animal' else 40 / 24)); ACTEURS += [o for o in bpy.data.objects if o.name not in AV2]
+rendu(lambda t: pose(t + T0), ACTEURS, ombre=.45, marge=.07)
