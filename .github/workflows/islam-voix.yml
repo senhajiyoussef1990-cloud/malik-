@@ -5,15 +5,33 @@ on:
     paths: ['islam/cours/*/segments.json', 'islam/cours/*/voix/voix.json', '.github/workflows/islam-voix.yml']
 permissions:
   contents: write
+  actions: read
 concurrency: { group: islam-voix, cancel-in-progress: true }
+env: { REPRENDRE: "53227194224" }      # fabrication interrompue dont on garde les sons ; vide : rien à reprendre
 jobs:
-  voix:
+  reprendre:
     runs-on: ubuntu-22.04
-    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: islam-malikite }
+      - uses: actions/download-artifact@v4
+        if: env.REPRENDRE != ''
+        with: { path: /tmp/parties, pattern: "voix-*", run-id: "${{ env.REPRENDRE }}", github-token: "${{ github.token }}" }
+      - if: env.REPRENDRE != ''
+        run: |
+          python3 islam/outils/reprendre_voix.py /tmp/parties islam/cours
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add islam/cours; git diff --cached --quiet && exit 0
+          git commit -qm "Sons de la voix (reprise)"; git pull -q --rebase origin islam-malikite; git push -q origin HEAD:islam-malikite
+  voix:
+    needs: reprendre
+    runs-on: ubuntu-22.04
+    timeout-minutes: 300
     strategy:
       matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: islam-malikite }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox espeak-ng >/dev/null
@@ -29,6 +47,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
+        with: { ref: islam-malikite }
       - uses: actions/download-artifact@v4
         with: { path: islam/cours, merge-multiple: true }
       - run: |
