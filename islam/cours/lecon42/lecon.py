@@ -28,8 +28,7 @@ tb(2, "Les gestes", C % 127, [
 tb(2, "La circoncision", C % 127, [
  cit(0, "وَالخِتَانُ لِلرِّجَالِ سُنَّةٌ", "wa l-khitânou li-r-rijâli sounna", "La circoncision, pour les garçons et les hommes : une sunna")], [
  "Le cinquième geste ne concerne que les garçons : c'est la circoncision. C'est une sunna.",
- "Tu es adulte, et tu viens de te convertir ? Ce n'est pas une condition pour être musulman. Parles-en calmement avec un médecin.",
- "Pour les filles, il n'y a rien à faire. Couper une fille est dangereux, et c'est interdit par la loi."]),
+ "Tu es adulte, et tu viens de te convertir ? Ce n'est pas une condition pour être musulman. Parles-en calmement avec un médecin."]),
 tb(3, "La barbe", C % 127, [
  cit(1, "أَنْ تُعْفَى اللِّحْيَةُ", "an tou‘fa l-lihya", "« laisser librement pousser la barbe »"),
  pt(2, "On peut la raccourcir, « si elle devient par trop longue »")], [
@@ -85,7 +84,7 @@ tb(5, 'Les images', "رِسَالَة, chapitre 41, p. 129. " + B, [
   ("Commencer par la droite, toute la semaine", "Et toute la semaine, mets ta chaussure droite en premier.")],
  ("Chapitre 42 : bien manger et bien boire", "Dans la leçon quarante-trois, nous passerons à table."), "رِسَالَة, chapitres 41 et 42, p. 127-130")]
 SOURCES = sources("chapitre 41", ["وَلَا بَأْسَ بِالأَخْذِ مِنْ طُولِهَا إِذَا طَالَتْ كَثِيرًا", "وَيُنْهَى النِّسَاءُ عَنْ وَصْلِ الشَّعْرِ وَعَنِ الوَشْمِ"])
-RELECTEUR = '''- **À vérifier en priorité, le livre dit autre chose** : d'après le livre (p. 127), l'excision des filles est « recommandable ». La leçon dit le contraire : c'est dangereux, et interdit par la loi. C'est un écart voulu.
+RELECTEUR = '''- L'excision (p. 72 et 127) : aucune leçon n'en parle, à la demande du propriétaire de la chaîne.
 - **Aussi laissé de côté** : le livre dit que la femme ne sort que voilée, et pour un motif important. La leçon dit seulement : « quand elle sort, elle se couvre ». Le mot « voile », et ce qu'il doit couvrir, ne sont pas précisés. À valider.
 - La circoncision pour un converti adulte, et le tatouage d'avant (« ta prière est valable ») ne sont pas dans ce chapitre.
 - La bague : le livre préfère la main gauche, et déconseille le fer. La leçon ne le dit pas.

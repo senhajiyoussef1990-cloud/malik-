@@ -34,7 +34,7 @@ Un : on coupe le bord de la moustache, pour qu'elle ne tombe pas dans la bouche.
 
 **La circoncision**
 
-Le cinquième geste ne concerne que les garçons : c'est la circoncision. C'est une sunna. Tu es adulte, et tu viens de te convertir ? Ce n'est pas une condition pour être musulman. Parles-en calmement avec un médecin. Pour les filles, il n'y a rien à faire. Couper une fille est dangereux, et c'est interdit par la loi.
+Le cinquième geste ne concerne que les garçons : c'est la circoncision. C'est une sunna. Tu es adulte, et tu viens de te convertir ? Ce n'est pas une condition pour être musulman. Parles-en calmement avec un médecin.
 
 *Source : رِسَالَة, chapitre 41, p. 127. Trad. L. Bercher, revue par M. Zawi*
 
@@ -132,7 +132,7 @@ Pour la prochaine fois, voici ton travail. Coupe-toi les ongles avant vendredi. 
 
 ## À demander au relecteur
 
-- **À vérifier en priorité, le livre dit autre chose** : d'après le livre (p. 127), l'excision des filles est « recommandable ». La leçon dit le contraire : c'est dangereux, et interdit par la loi. C'est un écart voulu.
+- L'excision (p. 72 et 127) : aucune leçon n'en parle, à la demande du propriétaire de la chaîne.
 - **Aussi laissé de côté** : le livre dit que la femme ne sort que voilée, et pour un motif important. La leçon dit seulement : « quand elle sort, elle se couvre ». Le mot « voile », et ce qu'il doit couvrir, ne sont pas précisés. À valider.
 - La circoncision pour un converti adulte, et le tatouage d'avant (« ta prière est valable ») ne sont pas dans ce chapitre.
 - La bague : le livre préfère la main gauche, et déconseille le fer. La leçon ne le dit pas.
