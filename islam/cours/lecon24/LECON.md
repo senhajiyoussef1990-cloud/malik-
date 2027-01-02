@@ -1,124 +1,128 @@
-# Leçon 24 : Le jeûne du Ramadan
+# Leçon 23 : La prière pour le défunt
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-quatrième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-troisième leçon.
 
-Pendant un mois, des millions de personnes ne mangent pas et ne boivent pas, du matin au soir. Elles le font pour اللَّه, سُبْحَانَهُ وَتَعَالَى. Comment se passe une journée ? Que peut-on faire, et que faut-il éviter ? C'est la leçon d'aujourd'hui.
+Quand un musulman meurt, les autres se rassemblent, et ils demandent à اللَّه, سُبْحَانَهُ وَتَعَالَى de lui pardonner. C'est une prière courte. Tu pourras l'apprendre facilement.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 23**
+**Rappel de la leçon 22**
 
-D'abord, deux questions sur la leçon précédente. Dans la prière pour le défunt, combien de fois dit-on اللَّهُ أَكْبَرُ ? [silence 4 s] Quatre fois. Y a-t-il une prosternation dans cette prière ? [silence 4 s] Non, on reste debout.
+D'abord, deux questions sur la leçon précédente. Quand on perd quelqu'un, peut-on pleurer ? [silence 4 s] Oui, mais sans pousser de cris. De quel côté pose-t-on le défunt dans la tombe ? [silence 4 s] Sur le côté droit.
 
-*Source : رِسَالَة, chapitre 21, p. 52*
-
-
-### 2. Qu'est-ce que le jeûne ?
-
-**Deux mots à retenir**
-
-Deuxième partie. Jeûner, c'est s'arrêter de manger et de boire, de l'aube jusqu'au coucher du soleil. En arabe, on dit الصِّيَام. Le mois du jeûne s'appelle رَمَضَان. Répète : الصِّيَام. [silence 3 s] رَمَضَان. [silence 3 s]
-
-*Source : Mots tirés du livre, رِسَالَة, chapitre 23, p. 55*
-
-**C'est une obligation**
-
-Le jeûne de ce mois est obligatoire pour l'adulte qui en a la santé. Les enfants ne sont pas obligés. L'obligation commence quand ils deviennent grands, à la puberté.
-
-*Source : رِسَالَة, chapitre 23, p. 55-56. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 20, p. 50-51*
 
 
-### 3. Quand commence-t-il ?
+### 2. Une prière debout
 
-**Regarder la lune**
+**Le mot à retenir**
 
-Troisième partie. Quel jour commence le Ramadan ? On regarde le ciel. Quand on voit le fin croissant de la nouvelle lune, le jeûne commence. Et il finit de la même façon. Le mois a donc vingt-neuf jours, ou trente. S'il y a des nuages, on compte trente jours pour le mois d'avant. Aujourd'hui, les mosquées de ton pays annoncent la date. Suis-les.
+Deuxième partie. Cette prière porte un nom. C'est la prière de الجَنَازَة. Elle est différente des autres : on reste debout du début à la fin. Il n'y a ni inclinaison, ni prosternation. Répète : الجَنَازَة. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi*
+*Source : Mot tiré du livre, رِسَالَة, chapitre 21, p. 52*
 
-**L'intention**
+**Où se place l'imam ?**
 
-Avant de commencer, il faut l'intention. Tu te rappelles ? L'intention est dans le cœur. La première nuit, tu décides de jeûner tout le mois, pour Dieu. Une seule fois suffit pour le mois entier. Il existe un autre avis : d'autres écoles demandent une intention chaque nuit.
+Le défunt est posé devant l'imam, et les gens se mettent en rangs derrière lui. Si c'est un homme, l'imam se place devant le milieu du corps. Si c'est une femme, il se place devant les épaules.
 
-*Source : رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 4. Une journée de jeûne
-
-**Le matin et le soir**
-
-Quatrième partie. Voici une journée de jeûne. À la fin de la nuit, on prend un repas. La sunna est de le prendre le plus tard possible, juste avant l'aube. Quand l'aube arrive, on s'arrête. Et si tu n'es pas sûr que l'aube soit là, ne mange plus. Le soir, dès que le soleil est couché, on mange sans attendre.
-
-*Source : رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi*
-
-**Jeûner avec tout son corps**
-
-Le jeûne, ce n'est pas seulement le ventre. Celui qui jeûne fait attention à sa langue : pas de mensonge, pas d'insulte, pas de moquerie. Il fait aussi attention à ses gestes, et il respecte ce mois.
-
-*Source : رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi*
-
-**Les époux**
-
-Pendant la journée, les époux s'abstiennent aussi des rapports, et de ce qui y mène. La nuit, tout cela est permis.
-
-*Source : رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Ce qui le casse, ou non
+### 3. Les quatre étapes
 
-**Ce qui ne casse pas le jeûne**
+**Quatre fois**
 
-Cinquième partie. Qu'est-ce qui casse le jeûne, et qu'est-ce qui ne le casse pas ? Se frotter les dents avec le bâton que l'on appelle siwak est permis toute la journée. Si tu vomis sans le vouloir, ton jeûne reste bon. Mais si tu te fais vomir exprès, tu devras refaire ce jour.
+Troisième partie. Comment se passe cette prière ? On dit quatre fois اللَّهُ أَكْبَرُ. C'est tout son plan. La première fois, on lève les mains. Pour les autres, on peut les lever ou non. Après chaque fois, on demande du bien pour le défunt.
 
-*Source : رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
 
-**J'ai mangé sans y penser**
+**Tout, dans l'ordre**
 
-Tu as oublié que tu jeûnais, et tu as bu un verre d'eau. Ce n'est pas un péché. Tu t'arrêtes tout de suite, et tu continues ta journée sans manger. Après le Ramadan, tu refais ce jour. Il existe un autre avis : pour d'autres écoles, ce jour reste bon, et on ne le refait pas.
+Première fois, puis une invocation. Deuxième fois, troisième fois : la même chose. Quatrième fois : on peut encore faire une invocation, pour tous les musulmans. Enfin, un seul salut, à voix très basse. La prière est finie.
 
-*Source : رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi*
+*Source : Résumé de la leçon. رِسَالَة, chapitre 21, p. 52-53*
+
+
+### 4. Que dire ?
+
+**Des mots libres**
+
+Quatrième partie. Que dire pour le défunt ? Il n'y a pas de phrase obligatoire. Tu peux demander du bien pour lui avec tes mots. On commence par louer Dieu, et par demander du bien pour le Prophète. Puis on parle du défunt. Voici de belles phrases, que l'on dit souvent.
+
+*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
+
+**Pour le défunt**
+
+Première phrase. Écoute. اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ. Ô mon Dieu, pardonne-lui, et fais-lui miséricorde. Répète après lui : اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ. [silence 6 s] Pour une femme, on change la fin des mots, car on parle d'elle.
+
+*Source : رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi*
+
+**Une maison meilleure**
+
+Deuxième phrase. وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ. Donne-lui une maison meilleure que la sienne, et une famille meilleure que la sienne.
+
+*Source : رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi*
+
+**Pour nous tous**
+
+Et après la quatrième fois, on prie pour tout le monde. اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا. Ô mon Dieu, pardonne à nos vivants et à nos morts. وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا. Aux jeunes et aux âgés, aux hommes et aux femmes.
+
+*Source : رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Pour un enfant
+
+**Quand c'est un enfant**
+
+Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais les mots sont pour lui, et pour ses parents. On demande que cet enfant soit un trésor, qui attend ses parents auprès de Dieu. Et on demande pour lui une maison meilleure que la sienne.
+
+*Source : رِسَالَة, chapitre 22, p. 54. Trad. L. Bercher, revue par M. Zawi*
+
+**Une grande récompense**
+
+Celui qui fait cette prière a une grande récompense. Et celui qui reste jusqu'à la mise en terre en a une seconde. Chacune est comparée à une montagne entière. Alors, si tu entends que quelqu'un est mort, et que tu peux y aller, vas-y. Même si tu ne le connaissais pas.
+
+*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Chaque jour, à quel moment commence le jeûne ? [silence 4 s] À l'aube. Deuxième question. Et à quel moment finit-il ? [silence 4 s] Au coucher du soleil. Troisième question. Quand on jeûne, peut-on se frotter les dents avec le siwak ? [silence 4 s] Oui, toute la journée.
+Terminons par trois questions. Première question. Dans cette prière, combien de fois dit-on اللَّهُ أَكْبَرُ ? [silence 4 s] Quatre fois. Deuxième question. Y a-t-il une prosternation ? [silence 4 s] Non, on reste debout. Troisième question. Combien de saluts y a-t-il à la fin ? [silence 4 s] Un seul.
 
-*Source : Réponses : رِسَالَة, chapitre 23, p. 55-57*
+*Source : Réponses : رِسَالَة, chapitre 21, p. 52*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Si ta santé le permet, essaie de jeûner un jour. Et ce jour-là, fais aussi attention à tes paroles. Dans la leçon vingt-cinq, nous verrons qui a le droit de ne pas jeûner, et comment rattraper un jour. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends par cœur la première phrase, celle qui demande le pardon. Et dis-la pour une personne que tu as perdue. Dans la leçon vingt-quatre, nous commencerons un grand sujet : le jeûne du Ramadan. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 23, p. 55-58. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 21 à 23, p. 52-55. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 23**
-> وَصَوْمُ شَهْرِ رَمَضَانَ فَرِيضَةٌ
-> يُصَامُ لِرُؤْيَةِ الهِلَالِ وَيُفْطَرُ لِرُؤْيَتِهِ
-> وَيُبَيِّتُ الصِّيَامَ فِي أَوَّلِهِ
-> وَمِنَ السُّنَّةِ تَعْجِيلُ الفِطْرِ وَتَأْخِيرُ السَّحُورِ
-> وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ
-> وَلَا بَأْسَ بِالسِّوَاكِ لِلصَّائِمِ فِي جَمِيعِ نَهَارِهِ
-> وَمَنْ أَفْطَرَ فِي نَهَارِ رَمَضَانَ نَاسِيًا فَعَلَيْهِ القَضَاءُ فَقَطْ
-> وَإِنْ شَكَّ فِي الفَجْرِ فَلَا يَأْكُلْ
-> وَمَنْ ذَرَعَهُ القَيْءُ فِي رَمَضَانَ فَلَا قَضَاءَ عَلَيْهِ
+**Risâla, chapitres 21 et 22**
+> وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا
+> وَالتَّكْبِيرُ عَلَى الجَنَازَةِ أَرْبَعُ تَكْبِيرَاتٍ
+> وَيُقَالُ فِي الدُّعَاءِ عَلَى المَيِّتِ غَيْرُ شَيْءٍ مَحْدُودٍ وَذَلِكَ كُلُّهُ وَاسِعٌ
+> اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ
+> وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ
+> اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا
+> وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا
+> وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ
+> وَالسَّلَامُ مِنَ الصَّلَاةِ عَلَى الجَنَائِزِ تَسْلِيمَةٌ وَاحِدَةٌ خَفِيَّةٌ لِلْإِمَامِ وَالمَأْمُومِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : celui qui mange par oubli. Le livre demande de refaire le jour. La leçon l'enseigne, puis signale l'autre avis.
-- L'intention : une seule pour tout le mois, selon le livre. Faut-il dire qu'on la refait après une interruption (maladie, voyage, règles) ?
-- Le dentifrice : la leçon parle seulement du siwak, comme le livre.
-- Le jour du doute (jeûner « au cas où » avant que la lune soit confirmée) : le livre dit de ne pas le faire. La leçon n'en parle pas.
-- Le désir et ses conséquences exactes sur le jeûne sont dans le livre ; la leçon dit seulement que les époux s'abstiennent.
-- Celui qui est encore en état d'impureté à l'aube jeûne valablement : la leçon ne le dit pas. Faut-il l'ajouter ?
-- « Des millions de personnes », « suis les mosquées de ton pays » et « pas de mensonge, pas d'insulte, pas de moquerie » sont de nous.
+- **À vérifier en priorité** : la première sourate dans cette prière. Le livre n'en parle pas (l'école malikite commence par la louange), la leçon non plus. D'autres écoles la récitent. Faut-il le signaler ?
+- Les invocations sont des extraits de la longue invocation du livre, dits par Muhammad Jumah (OpenDua). L'ordre du livre est gardé, mais des phrases sont passées.
+- « Un trésor, qui attend ses parents auprès de Dieu » est notre façon de dire le gage et la réserve du livre.
+- « Même si tu ne le connaissais pas » est de nous.
+- Le livre dit aussi que l'enfant qui n'a pas crié à la naissance n'a pas cette prière, comment ranger plusieurs défunts, et que l'on prie sur la tombe si l'on a oublié : la leçon ne le dit pas.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

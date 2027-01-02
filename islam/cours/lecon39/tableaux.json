@@ -1,29 +1,27 @@
 {
- "numero": 39,
- "titre": "Ma langue, ma famille et les autres",
+ "numero": 38,
+ "titre": "Partager un héritage",
  "plan": [
   "Rappel",
-  "Surveiller sa langue",
-  "Ses parents",
-  "Les croyants entre eux",
-  "Quatre phrases à retenir"
+  "Qui hérite ?",
+  "Le mari et la femme",
+  "Les parents et les enfants",
+  "Un exemple"
  ],
  "recitations": [],
  "phon": {
+  "الثُّلُثُ": "ath-thoulouth",
+  "الثُّمُنُ": "ath-thoumoun",
+  "الرُّبُعُ": "ar-roubou‘",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "الغِيبَة": "al-ghîba",
+  "السُّدُسُ": "as-soudous",
   "اللَّه": "Allâh",
-  "المُؤْمِنُ يُحِبُّ لِأَخِيهِ المُؤْمِنِ مَا يُحِبُّ لِنَفْسِهِ": "al-mou’minou youhibbou li-akhîhi l-mou’mini mâ youhibbou li-nafsih",
-  "النَّمِيمَة": "an-namîma",
-  "تَرْكُهُ مَا لَا يَعْنِيهِ": "tarkouhou mâ lâ ya‘nîh",
+  "المِيرَاث": "al-mîrâth",
+  "النِّصْفُ": "an-nisf",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "صَوْنُ اللِّسَانِ عَنِ الكَذِبِ وَالزُّورِ وَالفَحْشَاءِ وَالغِيبَةِ وَالنَّمِيمَةِ": "sawnou l-lisâni ‘ani l-kadhibi wa z-zoûri wa l-fahchâ’i wa l-ghîbati wa n-namîma",
-  "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ": "fa-l-yaqoul khayran aw li-yasmout",
-  "فَلْيَقُلْ لَهُمَا قَوْلًا لَيِّنًا وَلْيُعَاشِرْهُمَا بِالمَعْرُوفِ": "fa-l-yaqoul lahoumâ qawlan layyinan wa l-you‘âchirhoumâ bi-l-ma‘roûf",
-  "لَا تَغْضَبْ": "lâ taghdab",
-  "وَلَا يَهْجُرُ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ": "wa lâ yahjourou akhâhou fawqa thalâthi layâl",
-  "وَلَا يُطِعْهُمَا فِي مَعْصِيَةٍ": "wa lâ youti‘houmâ fî ma‘siya"
+  "فَلِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ": "fa-li-dh-dhakari mithlou hazzi l-ounthayayn",
+  "وَلَا يَرِثُ المُسْلِمُ الكَافِرَ وَلَا الكَافِرُ المُسْلِمَ": "wa lâ yarithou l-mouslimou l-kâfira wa la l-kâfirou l-mouslim"
  },
  "tableaux": [
   {
@@ -33,7 +31,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-neuvième leçon"
+     "f": "Bienvenue dans la trente-huitième leçon"
     }
    ]
   },
@@ -43,196 +41,192 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 39",
-     "x": "Ma langue, ma famille<br>et les autres",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 40"
+     "n": "Leçon 38",
+     "x": "Partager un héritage",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 39"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 38",
+   "h": "Rappel de la leçon 37",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Peut-on faire du mal à son voisin ?",
-     "y": "Non"
+     "x": "Qui doit prouver ?",
+     "y": "Celui qui accuse"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "La femme, si le mari a un enfant ?",
-     "y": "Un huitième"
+     "x": "Les dettes ou l'héritage d'abord ?",
+     "y": "Les dettes"
     }
    ],
-   "s": "رِسَالَة, chapitres 38 et 39, p. 112-115"
+   "s": "رِسَالَة, chapitre 38, p. 110-115"
   },
   {
    "p": 2,
-   "h": "Garder sa langue",
+   "h": "Le mot à retenir",
    "e": [
     {
-     "t": "cit",
+     "t": "mot",
      "q": 1,
-     "a": "صَوْنُ اللِّسَانِ عَنِ الكَذِبِ وَالزُّورِ<br>وَالفَحْشَاءِ وَالغِيبَةِ وَالنَّمِيمَةِ",
-     "f": "« garder sa langue du mensonge, des propos obscènes, de la médisance et de la délation »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 123. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Deux mots à retenir",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "الغِيبَة",
-     "f": "Dire du mal d'un absent",
-     "s": "même si c'est vrai"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "النَّمِيمَة",
-     "f": "Répéter pour fâcher",
-     "s": "de l'un à l'autre"
+     "a": "المِيرَاث",
+     "f": "l'héritage"
     },
     {
      "t": "rep",
      "q": 3
     }
    ],
-   "s": "Mots tirés du livre, رِسَالَة, chapitre 40, p. 123"
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 39, p. 115"
   },
   {
    "p": 2,
-   "h": "Quand a-t-on le droit d'en parler ?",
+   "h": "Ceux qui héritent",
    "e": [
     {
      "t": "pt",
      "q": 0,
-     "x": "« quand on est consulté en vue d'un mariage »"
+     "x": "Hommes : le fils, le petit-fils, le père, le grand-père, le frère, l'oncle, le mari…"
     },
     {
      "t": "pt",
-     "q": 2,
-     "x": "Devant un juge"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Être bon avec ses parents",
-   "e": [
-    {
-     "t": "cit",
      "q": 1,
-     "a": "فَلْيَقُلْ لَهُمَا قَوْلًا لَيِّنًا<br>وَلْيُعَاشِرْهُمَا بِالمَعْرُوفِ",
-     "f": "« leur parler avec douceur, vivre avec eux en faisant le bien »"
+     "x": "Femmes : la fille, la fille du fils, la mère, la grand-mère, la sœur, l'épouse"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 39, p. 115. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Une seule limite",
+   "h": "La part du mari",
    "e": [
     {
-     "t": "cit",
-     "q": 0,
-     "a": "وَلَا يُطِعْهُمَا فِي مَعْصِيَةٍ",
-     "f": "« ne leur point obéir s'ils lui commandent de faire quelque chose qui soit un péché »"
+     "t": "lig",
+     "q": 1,
+     "a": "النِّصْفُ",
+     "f": "La moitié",
+     "s": "si sa femme n'a pas laissé d'enfant"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الرُّبُعُ",
+     "f": "Le quart",
+     "s": "si elle a laissé un enfant"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 39, p. 115. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La part de la femme",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الرُّبُعُ",
+     "f": "Le quart",
+     "s": "si son mari n'a pas laissé d'enfant"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الثُّمُنُ",
+     "f": "Le huitième",
+     "s": "s'il a laissé un enfant"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 115. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "Ce que l'on doit à l'autre",
+   "h": "La part des parents",
    "e": [
     {
-     "t": "pt",
+     "t": "lig",
      "q": 0,
-     "x": "Le saluer"
+     "a": "السُّدُسُ",
+     "f": "Le sixième chacun",
+     "s": "si le mort a laissé un fils"
     },
     {
-     "t": "pt",
+     "t": "lig",
      "q": 1,
-     "x": "Le visiter, s'il est malade"
-    },
+     "a": "الثُّلُثُ",
+     "f": "Le tiers pour la mère",
+     "s": "s'il n'a ni enfant, ni plusieurs frères et sœurs"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 115-116. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La part des enfants",
+   "e": [
     {
-     "t": "pt",
-     "q": 2,
-     "x": "Lui répondre, s'il éternue"
+     "t": "cit",
+     "q": 1,
+     "a": "فَلِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ",
+     "f": "« la part du fils est égale à celle de deux filles »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "Aller à son enterrement"
+     "x": "Une fille seule : la moitié. Deux filles ou plus : les deux tiers"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 39, p. 116. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Un exemple",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Un homme laisse 24 000 euros, sa femme, un fils et une fille"
     },
     {
      "t": "pt",
-     "q": 4,
-     "x": "Le respecter, même s'il n'est pas là"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Trois jours, pas plus",
-   "e": [
-    {
-     "t": "cit",
      "q": 1,
-     "a": "وَلَا يَهْجُرُ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ",
-     "f": "« ne point se bouder plus de trois jours pleins »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Quatre phrases du Prophète",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
-     "f": "« qu'il tienne de bons propos ou qu'il se taise »"
+     "x": "La femme : un huitième, 3 000 euros"
     },
     {
-     "t": "cit",
+     "t": "pt",
      "q": 2,
-     "a": "تَرْكُهُ مَا لَا يَعْنِيهِ",
-     "f": "« il s'abstient de s'occuper de ce qui ne le concerne point »"
+     "x": "Le fils : 14 000 euros"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "La fille : 7 000 euros"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+   "s": "Calcul de la leçon, d'après la رِسَالَة, chapitre 39, p. 115-116"
   },
   {
    "p": 5,
-   "h": "Les deux autres",
+   "h": "Des cas particuliers",
    "e": [
     {
      "t": "cit",
-     "q": 0,
-     "a": "لَا تَغْضَبْ",
-     "f": "« Ne te mets pas en colère »"
+     "q": 1,
+     "a": "وَلَا يَرِثُ المُسْلِمُ الكَافِرَ وَلَا الكَافِرُ المُسْلِمَ",
+     "f": "Entre un musulman et un non-musulman : pas d'héritage"
     },
     {
-     "t": "cit",
+     "t": "pt",
      "q": 3,
-     "a": "المُؤْمِنُ يُحِبُّ لِأَخِيهِ المُؤْمِنِ<br>مَا يُحِبُّ لِنَفْسِهِ",
-     "f": "« souhaiter pour son frère musulman ce qu'il souhaite pour lui-même »"
+     "x": "Celui qui a tué n'hérite pas"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 39, p. 117-118. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -242,25 +236,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Dire du mal d'un absent, si c'est vrai ?",
-     "y": "C'est interdit"
+     "x": "La femme, si le mari a un enfant ?",
+     "y": "Un huitième"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Combien de jours peut-on rester fâché ?",
-     "y": "Trois au plus"
+     "x": "Une fille seule, sans fils ?",
+     "y": "La moitié"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Mes parents ne sont pas musulmans : je fais quoi ?",
-     "y": "Je suis bon avec eux"
+     "x": "Qui fait un vrai partage ?",
+     "y": "Un spécialiste"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 40, p. 123-126"
+   "s": "Réponses : رِسَالَة, chapitre 39, p. 115-118"
   },
   {
    "p": 5,
@@ -269,21 +263,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Une journée sans parler mal de quelqu'un"
+     "x": "Refaire le calcul avec 48 000 euros"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Appeler quelqu'un avec qui l'on est fâché"
+     "x": "Noter les adresses d'un imam et d'un notaire"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 40",
-     "x": "Chapitre 40, suite : le permis, l'interdit et le pardon"
+     "n": "Leçon 39",
+     "x": "Chapitre 40 : surveiller sa langue, et respecter les autres"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 120-127. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 39 et 40, p. 115-127. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

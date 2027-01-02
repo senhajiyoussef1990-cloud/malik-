@@ -1,118 +1,125 @@
-# Leçon 32 : Tenir sa parole : les serments et les vœux
+# Leçon 31 : Le sacrifice, et ce que l'on mange
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-deuxième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente et unième leçon.
 
-Je te le jure ! On le dit vite, parfois pour rien. Mais quand on jure par le nom de اللَّه, سُبْحَانَهُ وَتَعَالَى, on donne sa parole devant Lui. Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment.
+Une bête est une créature de اللَّه, سُبْحَانَهُ وَتَعَالَى. On ne la tue pas pour s'amuser, et on ne la mange pas n'importe comment. Commençons par la fête du sacrifice. Ensuite, nous parlerons de la viande de tous les jours.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 31**
+**Rappel de la leçon 30**
 
-D'abord, deux questions sur la leçon précédente. Peut-on vendre la peau de la bête que l'on a offerte ? [silence 4 s] Non, on ne vend rien. Est-ce bien de chasser juste pour s'amuser ? [silence 4 s] Non, c'est déconseillé.
+D'abord, deux questions sur la leçon précédente. Combien de tours fait-on autour de la Ka'ba ? [silence 4 s] Sept. Le neuvième jour, où est le pèlerin ? [silence 4 s] À Arafat.
 
-*Source : رِسَالَة, chapitre 29, p. 69-71*
-
-
-### 2. Jurer
-
-**Jurer par Dieu, ou se taire**
-
-Deuxième partie. La règle est courte. Si tu dois jurer, tu jures par Dieu. Sinon, tu te tais. On ne jure donc pas sur la tête de sa mère, ni sur la vie de ses enfants. Et on ne menace jamais de divorcer pour donner du poids à sa parole.
-
-*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
-
-**La phrase qui protège**
-
-Il y a une petite phrase très utile. إِنْ شَاءَ اللَّهُ. Si Dieu le veut. Si tu l'ajoutes tout de suite après ton serment, en le pensant vraiment, tu n'auras rien à réparer. Mais si tu t'arrêtes, et que tu la dis plus tard, elle ne compte plus.
-
-*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 65-66*
 
 
-### 3. Quatre serments
+### 2. Le sacrifice de la fête
 
-**Quatre sortes de serments**
+**Le mot à retenir**
 
-Troisième partie. Il existe quatre serments. Le premier : je jure que je ne ferai pas telle chose. Et je la fais. Il faut réparer. Le deuxième : je jure que je ferai telle chose. Et je ne la fais pas. Il faut réparer aussi. Le troisième : tu jures que ton ami est chez lui. Tu en es sûr, mais tu te trompes. Ce n'est pas une faute. Le quatrième : tu jures, et tu sais que c'est faux. C'est le plus grave.
+Deuxième partie. Le jour de la grande fête, on offre une bête. En arabe, c'est الأُضْحِيَّة. C'est une sunna très forte, pour celui qui a les moyens. Celui qui ne peut pas n'est pas en faute. Répète : الأُضْحِيَّة. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
+*Source : Mot tiré du livre, رِسَالَة, chapitre 29, p. 68*
 
-**Le faux serment**
+**Quelle bête ?**
 
-Pour un mensonge volontaire, donner à manger aux pauvres ne suffit pas. C'est trop grave pour se réparer avec de la nourriture ou de l'argent. Il faut regretter, demander pardon à Dieu, et ne plus recommencer. Et si tu as fait du tort à une personne, répare ce tort.
+Le plus courant, c'est un mouton d'un an. On peut aussi offrir une chèvre, une vache ou un chameau. Dans l'école malikite, le mouton est le meilleur choix. La bête est en bonne santé : elle n'est ni aveugle d'un œil, ni malade, ni boiteuse, ni toute maigre. On offre quelque chose de beau.
 
-*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 4. Réparer
-
-**Comment réparer ?**
-
-Quatrième partie. Tu n'as pas tenu ta parole. Que fais-tu ? Tu donnes à manger à dix pauvres. Pour chacun, au moins ce que contiennent deux mains réunies, avec la nourriture du pays. Ou bien, tu donnes un vêtement à chacun des dix. Tu n'as pas les moyens ? Alors, et seulement alors, tu jeûnes trois jours. Le mieux, c'est trois jours de suite.
-
-*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
-
-**Un serment pour faire du mal**
-
-Imagine : en colère, quelqu'un jure de faire une chose interdite. Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment. La colère passe, et on a évité le mal.
-
-*Source : رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 29, p. 68-69. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Les vœux
+### 3. Comment faire ?
 
-**Faire un vœu**
+**Quand ?**
 
-Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu. Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire. Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien. Alors, réfléchis bien avant de promettre.
+Troisième partie. On attend la fin de la prière, et le sacrifice de l'imam. Celui qui fait le sien avant doit le refaire. Si tu n'as pas d'imam, tu te règles sur la mosquée la plus proche. On a trois jours pour le faire, et le premier est le meilleur. On ne le fait pas pendant la nuit.
 
-*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi*
 
-**Trois mosquées seulement**
+**Les mots à dire**
 
-Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ? On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem. Pour toutes les autres, on prie là où l'on est. Dieu entend partout.
+Au moment du sacrifice, on dit : بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ. Au nom de Dieu, et Dieu est le plus grand. On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne. Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.
 
-*Source : رِسَالَة, chapitre 31, p. 76. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi*
+
+**Et la viande ?**
+
+La famille mange une partie de la viande. Et on en donne aux pauvres : c'est encore mieux. Mais on ne vend rien de la bête, ni la viande, ni la peau.
+
+*Source : رِسَالَة, chapitre 29, p. 69-70. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Une naissance
+
+**Quand un enfant naît**
+
+Quatrième partie. Un bébé est né. Quelle joie ! Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة. On ne compte pas le jour de la naissance. On en mange, et on en donne. On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres. Répète : العَقِيقَة. [silence 3 s]
+
+*Source : رِسَالَة, chapitre 29, p. 71-72. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. La viande permise
+
+**Ce que l'on ne mange pas**
+
+Cinquième partie. Et la viande de tous les jours ? On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute. Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant.
+
+*Source : رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi*
+
+**La viande des autres**
+
+Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nourriture, et les bêtes qu'ils ont égorgées. Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande. Dans le doute, choisis une viande dont tu connais l'origine.
+
+*Source : رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi*
+
+**La chasse**
+
+Et la chasse ? Chasser pour se nourrir est permis. Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu.
+
+*Source : رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Quand on doit jurer, par qui jure-t-on ? [silence 4 s] Par Dieu. Ou bien on se tait. Deuxième question. Pour réparer un serment, à combien de pauvres donne-t-on à manger ? [silence 4 s] À dix pauvres. Troisième question. On a promis une chose interdite. Faut-il la faire ? [silence 4 s] Non, jamais.
+Terminons par trois questions. Première question. Peut-on vendre la peau de la bête que l'on a offerte ? [silence 4 s] Non, on ne vend rien. Deuxième question. Combien de jours a-t-on pour faire le sacrifice ? [silence 4 s] Trois jours. Troisième question. Est-ce bien de chasser juste pour s'amuser ? [silence 4 s] Non, c'est déconseillé.
 
-*Source : Réponses : رِسَالَة, chapitre 31, p. 74-76*
+*Source : Réponses : رِسَالَة, chapitre 29, p. 68-71*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Cette semaine, essaie de ne pas jurer du tout. Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ. Dans la leçon trente-trois, nous parlerons du mariage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas. Et regarde d'où vient la viande que tu achètes. Dans la leçon trente-deux, nous parlerons de la parole donnée : les serments et les vœux. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 31 et 32, p. 74-84. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 29 à 31, p. 68-76. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 31**
-> وَمَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَصْمُتْ
-> إِنْ شَاءَ اللَّهُ
-> وَالأَيْمَانُ بِاللَّهِ أَرْبَعَةٌ فَيَمِينَانِ تُكَفَّرَانِ
-> وَلْيَتُبْ مِنْ ذَلِكَ إِلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى
-> إِطْعَامُ عَشَرَةِ مَسَاكِينَ
-> وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ
-> وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ
-> وَلْيُصَلِّ بِمَوْضِعِهِ
-> وَمَنِ اسْتَثْنَى فَلَا كَفَّارَةَ عَلَيْهِ إِذَا قَصَدَ الِاسْتِثْنَاءَ
-> فَإِنْ لَمْ يَجِدْ ذَلِكَ وَلَا إِطْعَامًا فَلْيَصُمْ ثَلَاثَةَ أَيَّامٍ
+**Risâla, chapitre 29**
+> وَيُتَّقَى فِيهَا العَيْبُ كُلُّهُ
+> وَمَنْ ذَبَحَ قَبْلَ أَنْ يَذْبَحَ الإِمَامُ أَوْ يَنْحَرَ أَعَادَ أُضْحِيَّتَهُ
+> بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ
+> وَيَأْكُلُ الرَّجُلُ مِنْ أُضْحِيَّتِهِ وَيَتَصَدَّقُ مِنْهَا أَفْضَلُ لَهُ
+> وَلَا بَأْسَ لِلْمُضْطَرِّ أَنْ يَأْكُلَ المَيْتَةَ
+> وَلَا بَأْسَ بِطَعَامِ أَهْلِ الكِتَابِ وَذَبَائِحِهِمْ
+> وَالصَّيْدُ لِلَّهْوِ مَكْرُوهٌ وَالصَّيْدُ لِغَيْرِ اللَّهْوِ مُبَاحٌ
+> وَالأُضْحِيَّةُ سُنَّةٌ وَاجِبَةٌ عَلَى مَنِ اسْتَطَاعَهَا
+> وَلَا يُبَاعُ شَيْءٌ مِنَ الأُضْحِيَّةِ جِلْدٌ وَلَا غَيْرُهُ
+> وَالعَقِيقَةُ سُنَّةٌ مُسْتَحَبَّةٌ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : le chapitre 30 (la guerre) n'a pas de leçon. Ces règles concernent un État et son armée, pas une personne. Une vidéo courte serait mal comprise.
-- Jurer par le divorce : le livre dit que ce serment engage vraiment. La leçon dit seulement de ne jamais le faire. Faut-il le dire ?
-- La réparation : le livre cite aussi la libération d'un esclave. La leçon n'en parle pas.
-- « Répare ce tort », « sur la tête de sa mère », « réfléchis bien avant de promettre » et « Dieu entend partout » sont de nous.
-- Non repris : le vœu d'aller à pied à La Mecque, de donner tous ses biens, de sacrifier son fils, et le serment « que je devienne juif ou chrétien ».
-- « إن شاء الله » est dit par Muhammad Jumah (OpenDua).
+- **À vérifier en priorité** : la viande des abattoirs d'aujourd'hui. Le livre permet la viande des juifs et des chrétiens. La leçon le dit, puis signale le désaccord des savants sur les bêtes qui ne sont pas égorgées.
+- **Laissé de côté volontairement** : la dernière phrase du chapitre sur la circoncision des garçons et l'excision des filles. L'excision est dangereuse et interdite par la loi dans beaucoup de pays. La leçon n'en parle pas.
+- La loi du pays et l'abattoir ne sont pas dans le livre.
+- Le mouton d'un an : le livre cite aussi d'autres avis (huit mois, dix mois).
+- Les détails de l'égorgement, des peaux, des graisses et de la souris tombée dans l'huile ne sont pas repris.
+- « Une vie, même celle d'un animal, n'est pas un jeu » est de nous.
+- Le chapitre 30 (la guerre) n'est pas annoncé : à décider avec le propriétaire.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

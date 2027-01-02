@@ -1,155 +1,152 @@
-# Leçon 16. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Formules : voix libres (outils/formules_libres.py). Places et gestes : dessins sans visage (cours/dessins.js).
-NUMERO, TITRE = 16, "Prier derrière un imam"
-PLAN = ['Rappel', "L'imam", 'Où se placer', "Suivre l'imam", 'Arriver en retard']
+# Leçon 16. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Formules : voix libres (outils/formules_libres.py). Gestes : dessins sans visage (cours/dessins.js).
+NUMERO, TITRE = 16, "Les prières en plus"
+PLAN = ['Rappel', 'Autour des cinq prières', 'Avant de dormir', 'La nuit', 'À la mosquée']
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
-C = "رِسَالَة, chapitre 11, p. %s. " + B
+C = "رِسَالَة, chapitre 10, p. %s. " + B
 SAL, BI = "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
+FALAQ = [["قُلْ أَعُوذُ بِرَبِّ الفَلَقِ", 0.7, "Dis : Je cherche protection auprès du Seigneur de l'aube naissante"], ["مِنْ شَرِّ مَا خَلَقَ", 5.7, "contre le mal des êtres qu'Il a créés"],
+ ["وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ", 10.6, "contre le mal de l'obscurité quand elle s'approfondit"], ["وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ", 17.3, "contre le mal de celles qui soufflent [les sorcières] sur les nœuds"], ["وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ", 24.8, "et contre le mal de l'envieux quand il envie"]]
+NAS = [["قُلْ أَعُوذُ بِرَبِّ النَّاسِ", 0.5, "Dis : Je cherche protection auprès du Seigneur des hommes"], ["مَلِكِ النَّاسِ", 6.4, "Le Souverain des hommes"], ["إِلَٰهِ النَّاسِ", 10.6, "Dieu des hommes"],
+ ["مِنْ شَرِّ الوَسْوَاسِ الخَنَّاسِ", 15.1, "contre le mal du mauvais conseiller, furtif"], ["الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ", 23.0, "qui souffle le mal dans les poitrines des hommes"], ["مِنَ الجِنَّةِ وَالنَّاسِ", 30.8, "qu'il (le conseiller) soit un djinn, ou un être humain"]]
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a=BI, f="Bienvenue dans la seizième leçon")], d=[
  (SAL + ".", .5),
  ("Bienvenue dans cette seizième leçon.", .8)]),
-dict(p=0, e=[dict(t="titre", q=0, n="Leçon 16", x="Prier derrière un imam", s="Lecture guidée de la رِسَالَة, chapitre 11")], d=[
- ("Tu sais prier seul. Aujourd'hui, tu vas apprendre à prier avec les autres, devant اللَّه, سُبْحَانَهُ وَتَعَالَى.", .5),
- ("Où te placer ? Que faire, et à quel moment ? Voyons cela, pas à pas.", .9)]),
+dict(p=0, e=[dict(t="titre", q=0, n="Leçon 16", x="Les prières en plus", s="Lecture guidée de la رِسَالَة, chapitre 10")], d=[
+ ("Cinq prières sont obligatoires. Mais on peut en faire d'autres, par amour, pour se rapprocher de اللَّه, سُبْحَانَهُ وَتَعَالَى.", .5),
+ ("Ce sont les prières en plus. Voyons lesquelles, et à quel moment.", .9)]),
 dict(p=1, h="Rappel de la leçon 15", e=[
- dict(t="qu", q=1, r=2, x="Quelle prière a un seul tour ?", y="الوِتْر"),
- dict(t="qu", q=3, r=4, x="Que fait-on en entrant à la mosquée, avant de s'asseoir ?", y="Deux tours de prière")],
- s="رِسَالَة, chapitre 10, p. 38", d=[
+ dict(t="qu", q=1, r=2, x="Combien de tours a la prière de midi ?", y="Quatre"),
+ dict(t="qu", q=3, r=4, x="À l'aube : voix haute ou voix basse ?", y="Voix haute")],
+ s="رِسَالَة, chapitre 10, p. 33 et 36", d=[
  ("D'abord, deux questions sur la leçon précédente.", .5),
- ("Quelle prière a un seul tour ?", 4.0), ("C'est الوِتْر.", .8),
- ("Que fait-on en entrant à la mosquée, avant de s'asseoir ?", 4.0), ("On prie deux tours.", .9)]),
-dict(p=2, h="Deux mots à retenir", e=[
- dict(t="lig", q=1, a="الإِمَام", f="L'imam", s="celui qui dirige la prière"),
- dict(t="lig", q=2, a="الجَمَاعَة", f="Le groupe", s="ceux qui prient ensemble"), dict(t="rep", q=4)],
- s="Mots tirés du livre, رِسَالَة, chapitre 11, p. 39", d=[
- ("Quand on prie ensemble, une seule personne dirige la prière, et les autres la suivent.", .5),
- ("Celui qui dirige s'appelle الإِمَام.", .7),
- ("Et le groupe s'appelle الجَمَاعَة.", .7),
- ("Prier en groupe a un mérite en plus.", .6),
- ("Répète : الإِمَام.", 3.0), ("الجَمَاعَة.", 3.0)]),
-dict(p=2, h="Qui dirige la prière ?", e=[
- dict(t="cit", q=0, a="وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ", f="« La direction de la prière des fidèles est confiée au meilleur et au plus versé dans le fiqh parmi eux. »"),
- dict(t="pt", q=3, x="« La femme ne dirige ni prière d'obligation divine, ni prière surérogatoire, ni les hommes, ni les femmes. »")],
- s=C % 39, d=[
- ("Qui choisit-on ? Le meilleur du groupe, et celui qui connaît le mieux les règles de la religion.", .6),
- ("Ce n'est donc pas le plus riche, ni le plus fort. C'est celui qui a appris.", .6),
- ("Tu vois encore une fois la place du savoir.", .6),
- ("Dans l'école malikite, c'est un homme qui dirige la prière, même pour un groupe de femmes.", .6),
- ("Il existe un autre avis : pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes.", .9)]),
-dict(p=3, h="Tu es seul avec l'imam", g=[["place1", 0]], e=[
- dict(t="geste", q=1, a="وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ<br>يَقُومُ عَنْ يَمِينِهِ", f="« L'homme qui est seul avec l'imam se tiendra debout à la droite de celui-ci »")],
- s=C % 39, d=[
- ("Troisième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut.", .6),
- ("Un homme seul avec l'imam se met à sa droite.", .9)]),
-dict(p=3, h="Vous êtes deux, ou plus", g=[["place2", 0]], e=[
- dict(t="geste", q=0, a="وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ", f="« s'ils sont deux hommes et plus »… « ils se tiendront derrière lui »")],
- s=C % 39, d=[
- ("S'il y a deux hommes, ou plus, ils se mettent en ligne derrière l'imam.", .6),
- ("C'est ce que tu verras à la mosquée.", .9)]),
-dict(p=3, h="Avec une femme", g=[["place3", 0], ["place4", 2]], e=[
- dict(t="geste", q=0, a="صَلَّى عَنْ يَمِينِ الإِمَامِ<br>وَالمَرْأَةُ خَلْفَهُمَا", f="« il priera à la droite de l'imam et la femme derrière eux deux »"),
- dict(t="pt", q=2, x="« Quand un homme prie avec son épouse, celle-ci se tient derrière lui. »")],
- s=C % 39, d=[
- ("Avec l'imam, il y a un homme et une femme ? L'homme se met à droite de l'imam, et la femme derrière eux.", .7),
- ("Et à la maison ?", .4),
- ("Quand un homme prie avec sa femme, elle se place derrière lui.", .9)]),
-dict(p=3, h="Avec un enfant", g=[["place5", 0]], e=[
- dict(t="geste", q=0, a="قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ", f="« ils se tiendront tous les deux derrière celui-ci »"),
- dict(t="pt", q=1, x="« à condition que l'impubère comprenne la portée de ce qu'il fait »")],
- s=C % 39, d=[
- ("Un enfant peut prier à côté d'un homme, tous les deux derrière l'imam.", .6),
- ("Il faut seulement qu'il comprenne ce qu'il fait, et qu'il reste à sa place jusqu'à la fin.", .9)]),
-dict(p=4, h="La règle d'or", g=[["suivre", 0]], e=[
- dict(t="geste", q=1, a="وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ", f="« Personne ne devra relever la tête avant l'imam »"),
- dict(t="pt", q=2, x="« il vaut mieux qu'il le fasse après »")],
- s=C % 39, d=[
- ("Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite.", .6),
- ("Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui.", .6),
- ("Tu ne fais pas la course avec lui. Tu le suis, tranquillement.", .9)]),
-dict(p=4, h="Trois moments importants", e=[
- dict(t="lig", q=1, a="وَيَفْتَتِحُ بَعْدَهُ", f="La phrase qui ouvre la prière", s="après l'imam"),
- dict(t="lig", q=2, a="وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ", f="Se lever après deux tours", s="quand l'imam est debout"),
- dict(t="lig", q=3, a="وَيُسَلِّمُ بَعْدَ سَلَامِهِ", f="Le salut de la fin", s="après le sien")],
- s=C % 39, d=[
- ("À trois moments, fais bien attention d'attendre.", .5),
- ("Au début : l'imam dit اللَّهُ أَكْبَرُ, puis tu le dis.", .7),
- ("Au milieu : il se lève après deux tours. Quand il est debout, tu te lèves.", .7),
- ("À la fin : il fait le salut, puis tu fais le tien.", .9)]),
-dict(p=4, h="Réciter, ou écouter ?", e=[
- dict(t="cit", q=1, a="وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ<br>وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ", f="Le fidèle fera avec l'imam « les récitations que celui-ci fait à voix basse ; mais il ne récite pas avec lui ce qu'il dit à voix haute »")],
- s=C % 39, d=[
- ("Et le Coran, faut-il le réciter ?", .5),
- ("Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse.", .7),
- ("Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.", .9)]),
-dict(p=4, h="Si quelqu'un se trompe", e=[
- dict(t="pt", q=1, x="L'imam « se prosterne pour la réparer » : les fidèles « devront l'imiter »"),
- dict(t="pt", q=2, x="« L'imam porte la responsabilité de toute omission des fidèles qu'il dirige »"),
- dict(t="pt", q=3, x="« sauf » : un tour, une prosternation, la phrase du début, le salut, l'intention")],
- s=C % "39-40", d=[
- ("Tout le monde peut se tromper.", .5),
- ("Si l'imam oublie quelque chose, et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié.", .7),
- ("Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi.", .7),
- ("Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.", .9)]),
-dict(p=5, h="Tu arrives en retard", e=[
- dict(t="cit", q=1, a="وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ", f="« Celui qui arrive assez à temps à la prière pour faire une rak'a ou plus est considéré comme ayant assisté à la prière en commun. »")],
- s=C % 39, d=[
- ("Cinquième partie. La prière a déjà commencé, et tu arrives.", .5),
- ("Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe.", .6),
- ("Entre dans la prière, et suis l'imam là où il en est.", .9)]),
-dict(p=5, h="Compléter ce qui manque", e=[
- dict(t="cit", q=0, a="فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ", f="« après le salut final dit par l'imam, il devra refaire, à titre compensatoire, ce qu'il a manqué »"),
- dict(t="pt", q=1, x="Exemple, à l'aube : 1 tour avec l'imam, puis 1 tour seul")],
- s=C % 39, d=[
- ("Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent.", .7),
- ("Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second.", .6),
- ("Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.", .7),
- ("Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.", .9)]),
-dict(p=5, h="Tu as déjà prié seul ?", e=[
- dict(t="cit", q=0, a="وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ", f="« Celui qui prie seul a licence [et avantage] de recommencer en commun la prière qu'il a déjà faite »"),
- dict(t="pt", q=1, x="« Seule, la prière du maġrib ne devra pas être ainsi recommencée. »")],
- s=C % 39, d=[
- ("Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite.", .7),
- ("Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.", .9)]),
+ ("Combien de tours a la prière de midi ?", 4.0), ("Quatre.", .8),
+ ("À l'aube, récite-t-on à voix haute ou à voix basse ?", 4.0), ("À voix haute.", .9)]),
+dict(p=2, h="Le mot à retenir", e=[
+ dict(t="mot", q=1, a="النَّوَافِل", f="les prières en plus"), dict(t="rep", q=4)],
+ s="Mot tiré du livre, رِسَالَة, titre du chapitre 10", d=[
+ ("Ces prières ont un nom.", .5),
+ ("النَّوَافِل.", .7),
+ ("Elles ne sont pas obligatoires. Si tu les fais, c'est un bien en plus.", .6),
+ ("On les fait deux tours par deux tours, avec le salut à la fin.", .6),
+ ("Répète : النَّوَافِل.", 3.0)]),
+dict(p=2, h="Avant la prière de l'aube", g=[["aube", 0]], e=[
+ dict(t="geste", q=0, a="وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ", f="On les fait « avant la prière du ṣubḥ et après l'aube »"),
+ dict(t="pt", q=1, x="« il récitera à voix basse la première sourate du Coran »")],
+ s=C % 36, d=[
+ ("La première est à l'aube. Quand l'aube est apparue, avant la prière obligatoire, on prie deux tours.", .6),
+ ("Ils sont courts : dans chacun, on récite seulement la première sourate, à voix basse.", .9)]),
+dict(p=2, h="Dans la journée", e=[
+ dict(t="lig", q=0, a="الظُّهْر", f="Après la prière de midi", s="4 tours, deux par deux"),
+ dict(t="lig", q=1, a="العَصْر", f="Avant celle de l'après-midi", s="4 tours, deux par deux"),
+ dict(t="lig", q=2, a="المَغْرِب", f="Après le coucher du soleil", s="2 tours, ou plus")],
+ s=C % 37, d=[
+ ("Après la prière de midi, il est recommandé de prier quatre tours, deux par deux.", .6),
+ ("Avant celle de l'après-midi, quatre tours aussi.", .6),
+ ("Après celle du coucher du soleil, deux tours. Et si tu en fais six, c'est très bien.", .6),
+ ("Tu débutes ? Garde d'abord bien les cinq prières. Le reste viendra après.", .9)]),
+dict(p=2, h="Quand s'arrêter ?", g=[["aubeFin", 0]], e=[
+ dict(t="geste", q=1, a="وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ<br>إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ", f="« Il n'y a pas de prière surérogatoire après le fajr »… « en dehors des deux rak'a-s du fajr »")],
+ s=C % 38, d=[
+ ("Il y a aussi un moment où l'on ne fait pas de prière en plus.", .5),
+ ("Quand l'aube est là, on fait seulement les deux petits tours, puis la prière obligatoire. Ensuite, on attend que le soleil soit levé.", .9)]),
+dict(p=3, h="Après la prière de la nuit", e=[
+ dict(t="lig", q=1, a="الشَّفْع", f="La paire", s="au moins 2 tours"),
+ dict(t="lig", q=2, a="الوِتْر", f="L'impair", s="1 seul tour, pour finir"), dict(t="rep", q=4)],
+ s=C % "37-38", d=[
+ ("Troisième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières.", .5),
+ ("La première s'appelle الشَّفْع. Elle a deux tours, avec le salut à la fin.", .7),
+ ("La seconde s'appelle الوِتْر. Elle a un seul tour. C'est la seule prière comme cela.", .7),
+ ("On les récite à voix haute.", .5),
+ ("Répète : الشَّفْع.", 3.0), ("الوِتْر.", 3.0)]),
+dict(p=3, h="Que réciter ?", e=[
+ dict(t="pt", q=1, x="La paire, premier tour : la sourate 87"),
+ dict(t="pt", q=2, x="La paire, second tour : la sourate 109"),
+ dict(t="pt", q=3, x="L'impair : les sourates 112, 113 et 114")],
+ s=C % 38 + ". Numéros des sourates donnés par le traducteur", d=[
+ ("Dans chaque tour, on commence toujours par la première sourate. Puis on ajoute :", .5),
+ ("Dans le premier tour de la paire, la sourate quatre-vingt-sept.", .6),
+ ("Dans le second, la sourate cent neuf.", .6),
+ ("Et dans le tour impair, les trois dernières sourates du Coran, l'une après l'autre.", .6),
+ ("Tu connais déjà la cent douze, depuis la leçon deux. Écoutons les deux autres.", .9)]),
+dict(p=3, h="La sourate 113", e=[
+ dict(t="appel", q=0, k="r113001-113005", m=FALAQ)],
+ s="Coran, sourate 113, versets 1 à 5. Trad. M. Hamidullah", d=[
+ ("On y demande à Dieu de nous protéger du mal.", .8),
+ ("@113001-113005", 1.2)]),
+dict(p=3, h="La sourate 114", e=[
+ dict(t="appel", q=0, k="r114001-114006", m=NAS)],
+ s="Coran, sourate 114, versets 1 à 6. Trad. M. Hamidullah", d=[
+ ("Et voici la dernière sourate du Coran. On y demande la protection contre les mauvaises pensées.", .8),
+ ("@114001-114006", 1.2)]),
+dict(p=4, h="Prier la nuit", g=[["nuit", 0]], e=[
+ dict(t="geste", q=1, a="وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ", f="« La meilleure partie de la nuit pour les dévotions, c'est la fin. »"),
+ dict(t="pt", q=2, x="« douze rak'a-s, ou dix », puis un tour impair")],
+ s=C % 38, d=[
+ ("Quatrième partie. Quand tout le monde dort, certains se lèvent pour prier.", .5),
+ ("Le meilleur moment, c'est la fin de la nuit, juste avant l'aube.", .6),
+ ("مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ priait ainsi, la nuit : dix ou douze tours, puis un seul pour finir.", .9)]),
+dict(p=4, h="Et si je ne me réveille pas ?", e=[
+ dict(t="pt", q=1, x="Tu te réveilles facilement : garde l'impair pour la fin de la nuit"),
+ dict(t="pt", q=2, x="Tu n'es pas sûr : « qu'il fasse le witr »… « dès le début de la nuit »"),
+ dict(t="pt", q=3, x="« il ne recommencera pas le witr »")],
+ s=C % 38, d=[
+ ("Quand faire la prière impaire ?", .5),
+ ("Si tu es sûr de te réveiller, garde-la pour la fin de la nuit. C'est mieux.", .6),
+ ("Si tu n'es pas sûr, fais-la avant de dormir.", .6),
+ ("Et si tu te réveilles quand même ? Tu peux prier encore, deux tours par deux tours. Mais tu ne refais pas l'impair.", .9)]),
+dict(p=4, h="Si on l'a oubliée", e=[
+ dict(t="cit", q=0, a="وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ", f="« Quand on a oublié le witr, on ne le fait pas à titre compensatoire après la prière du ṣubḥ. »")],
+ s=C % 38, d=[
+ ("Tu as oublié la prière impaire, et tu as déjà fait celle de l'aube ? Alors, c'est passé : on ne la rattrape pas.", .9)]),
+dict(p=5, h="En entrant à la mosquée", g=[["mosquee", 0]], e=[
+ dict(t="geste", q=1, a="وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ<br>فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ", f="Il « ne s'assoira pas avant d'avoir fait deux rak'a-s »"),
+ dict(t="pt", q=3, x="« s'il s'agit d'un moment où il est permis de faire une prière surérogatoire »")],
+ s=C % 38, d=[
+ ("Cinquième partie. Tu entres dans une mosquée, et tu as tes ablutions.", .5),
+ ("Avant de t'asseoir, tu pries deux tours.", .6),
+ ("C'est une belle façon de saluer ce lieu.", .5),
+ ("On le fait seulement si c'est un moment où les prières en plus sont permises.", .9)]),
 dict(p=5, h="Vérifions", e=[
- dict(t="qu", q=1, r=2, x="Tu es un homme, seul avec l'imam : de quel côté te mets-tu ?", y="À sa droite"),
- dict(t="qu", q=3, r=4, x="L'imam récite à voix haute : que fais-tu ?", y="J'écoute"),
- dict(t="qu", q=5, r=6, x="Peut-on relever la tête avant l'imam ?", y="Non, jamais")],
- s="Réponses : رِسَالَة, chapitre 11, p. 39", d=[
+ dict(t="qu", q=1, r=2, x="Combien de tours a الوِتْر ?", y="Un seul"),
+ dict(t="qu", q=3, r=4, x="Quel est le meilleur moment de la nuit pour prier ?", y="La fin de la nuit"),
+ dict(t="qu", q=5, r=6, x="Que fait-on en entrant à la mosquée, avant de s'asseoir ?", y="Deux tours de prière")],
+ s="Réponses : رِسَالَة, chapitre 10, p. 38", d=[
  ("Terminons par trois questions.", .5),
- ("Première question. Un homme est seul avec l'imam. De quel côté se met-il ?", 4.0), ("À sa droite.", .8),
- ("Deuxième question. L'imam récite à voix haute. Que fais-tu ?", 4.0), ("Tu écoutes.", .8),
- ("Troisième question. Peut-on relever la tête avant l'imam ?", 4.0), ("Non, jamais.", .9)]),
+ ("Première question. Combien de tours a الوِتْر ?", 4.0), ("Un seul.", .8),
+ ("Deuxième question. Quel est le meilleur moment de la nuit pour prier ?", 4.0), ("La fin de la nuit.", .8),
+ ("Troisième question. Que fait-on en entrant à la mosquée, avant de s'asseoir ?", 4.0), ("On prie deux tours.", .9)]),
 dict(p=5, h="Pour la prochaine fois", e=[
- dict(t="pt", q=1, x="Prier une fois en groupe, à la mosquée ou en famille"),
- dict(t="pt", q=2, x="S'entraîner à attendre l'imam avant chaque geste"),
- dict(t="suite", q=3, n="Leçon 17", x="Chapitre 12 : se tromper dans la prière")],
- s="رِسَالَة, chapitres 11 et 12, p. 39-42. " + B, d=[
+ dict(t="pt", q=1, x="Apprendre la sourate 113 ou la sourate 114"),
+ dict(t="pt", q=2, x="Essayer la paire et l'impair, après la prière de la nuit"),
+ dict(t="suite", q=3, n="Leçon 17", x="Chapitre 11 : prier derrière un imam")],
+ s="رِسَالَة, chapitres 10 et 11, p. 38-39. " + B, d=[
  ("Pour la prochaine fois, voici ton travail.", .4),
- ("Essaie de prier une fois en groupe, à la mosquée ou en famille.", .5),
- ("Et entraîne-toi à attendre l'imam avant chaque geste.", .6),
- ("Dans la leçon dix-sept, tu verras que faire quand on se trompe dans la prière.", .6),
+ ("Apprends une des deux sourates que tu viens d'entendre.", .5),
+ ("Et essaie la paire et l'impair, un soir, après la prière de la nuit.", .6),
+ ("Dans la leçon dix-sept, tu apprendras à prier derrière un imam.", .6),
  ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)]),
 ]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 11**
-> وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ وَلَا تَؤُمُّ المَرْأَةُ فِي فَرِيضَةٍ وَلَا نَافِلَةٍ لَا رِجَالًا وَلَا نِسَاءً
-> وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ
-> وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ
-> فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ
-> وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ
-> وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ يَقُومُ عَنْ يَمِينِهِ وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ
-> صَلَّى عَنْ يَمِينِ الإِمَامِ وَالمَرْأَةُ خَلْفَهُمَا
-> قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ
-> وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ
-> وَيَفْتَتِحُ بَعْدَهُ وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ وَيُسَلِّمُ بَعْدَ سَلَامِهِ'''
-RELECTEUR = '''- **À vérifier en priorité** : celui qui arrive en retard. Le livre distingue la récitation (on la refait comme l'imam l'a faite) et les positions (on continue comme celui qui prie seul). La leçon prend seulement l'exemple de l'aube, avec un tour manqué. Elle ne dit pas non plus à quel moment un tour est « attrapé » (avant que l'imam se relève de l'inclinaison), car le chapitre ne le précise pas. Faut-il l'ajouter ?
-- L'invocation de l'aube (القُنُوت) dans le tour refait : la leçon n'en parle pas.
-- « Pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes » n'est pas dans le livre : c'est ajouté par nous comme un autre avis.
-- Réciter derrière l'imam à voix haute : d'autres écoles demandent la première sourate. La leçon donne seulement la règle du livre.
-- Refaire la prière en groupe : le livre excepte seulement celle du coucher du soleil. Des commentateurs ajoutent celle de la nuit, si l'on a déjà fait الوِتْر. Faut-il le dire ? Le livre ajoute que celui qui a déjà fait un tour en groupe ne refait pas la prière, et que celui qui refait ne peut pas être imam ; la leçon ne le dit pas.
-- Le livre dit aussi qu'il est mal vu de faire deux fois la prière en groupe dans une mosquée qui a son imam, et que l'imam quitte sa place après le salut ; la leçon ne le dit pas.
-- « Ce n'est donc pas le plus riche, ni le plus fort » et « tu ne fais pas la course avec lui » sont de nous.
+**Risâla, chapitre 10**
+> وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ
+> وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ
+> ثُمَّ يُصَلِّي الشَّفْعَ وَالوِتْرَ جَهْرًا وَكَذَلِكَ يُسْتَحَبُّ فِي نَوَافِلِ اللَّيْلِ الإِجْهَارُ
+> وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ
+> وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ
+> وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ
+
+**Coran 113:1** (traduction Hamidullah ; récitation des versets 1 à 5)
+> قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ
+
+**Coran 114:1** (traduction Hamidullah ; récitation des versets 1 à 6)
+> قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ'''
+RELECTEUR = '''- **À vérifier en priorité** : les prières en plus la nuit. Le texte arabe recommande la voix haute la nuit et la voix basse le jour ; la traduction imprimée écrit l'inverse pour la nuit. La leçon parle seulement de la voix haute pour الشَّفْع et الوِتْر, sur laquelle les deux sont d'accord.
+- « On les fait deux tours par deux tours » : le livre le dit pour midi, l'après-midi et la nuit. Est-ce juste pour toutes ?
+- « C'est une belle façon de saluer ce lieu » et « garde d'abord bien les cinq prières » sont de nous.
+- « C'est la seule prière comme cela » (un seul tour) est de nous.
+- Le livre permet de prier la nuit manquée entre l'aube et la prière de l'aube ; la leçon ne le dit pas. Il parle aussi de celui qui a prié les deux tours de l'aube chez lui avant de venir à la mosquée (divergence) ; la leçon ne le dit pas.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''

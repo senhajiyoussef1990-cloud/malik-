@@ -1,124 +1,123 @@
-# Leçon 36 : Le testament, les dons et les objets trouvés
+# Leçon 35 : Vendre et acheter avec honnêteté
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-sixième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-cinquième leçon.
 
-Nos affaires ne sont pas vraiment à nous. Tout appartient à اللَّه, سُبْحَانَهُ وَتَعَالَى, et un jour, nous laisserons tout. Alors, que faire de ce que l'on possède ? Et de ce qui est aux autres ?
+Le marché aussi est un endroit où l'on obéit à اللَّه, سُبْحَانَهُ وَتَعَالَى. On peut y gagner de l'argent, et rester droit. Voici quelques règles simples, pour vendre, acheter, prêter et travailler.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 35**
+**Rappel de la leçon 34**
 
-D'abord, deux questions sur la leçon précédente. Je prête cent euros. Combien doit-on me rendre ? [silence 4 s] Cent euros, pas plus. Tu vends un objet qui a un défaut. Que fais-tu ? [silence 4 s] Je le dis à l'acheteur.
+D'abord, deux questions sur la leçon précédente. Après une séparation, qui garde les enfants ? [silence 4 s] D'abord la mère. Une femme a perdu son mari. Combien de temps attend-elle ? [silence 4 s] Quatre mois et dix jours.
 
-*Source : رِسَالَة, chapitre 34, p. 88-89*
+*Source : رِسَالَة, chapitre 33, p. 84-86*
 
 
-### 2. Le testament
+### 2. L'usure
+
+**La règle de départ**
+
+Deuxième partie. Vendre est permis. Mais une chose est interdite : l'usure. L'usure, c'est gagner de l'argent sur un prêt, seulement parce que le temps passe.
+
+*Source : Coran, sourate 2, verset 275, cité dans la رِسَالَة, chapitre 34, p. 86. Trad. L. Bercher, revue par M. Zawi*
 
 **Le mot à retenir**
 
-Deuxième partie. Un testament, c'est un papier où l'on écrit ce que l'on veut, pour après sa mort. En arabe, c'est الوَصِيَّة. Ce n'est pas seulement pour les personnes âgées. Répète : الوَصِيَّة. [silence 3 s]
+En arabe, l'usure se dit الرِّبَا. Voici un exemple. Je te prête cent euros. Dans un mois, tu ne peux pas me rembourser. Je te dis : d'accord, mais tu me devras cent vingt euros. Voilà ce qui est interdit. Répète : الرِّبَا. [silence 3 s]
 
-*Source : Mot tiré du livre, رِسَالَة, chapitre 35, p. 94*
+*Source : Mot tiré du livre, رِسَالَة, chapitre 34, p. 86*
 
-**Deux limites**
+**Prêter, c'est aider**
 
-Celui qui a des biens prépare son testament. Il y a deux limites. Un : on ne donne pas par testament à une personne qui hérite déjà, comme son fils ou sa femme. Ce ne serait pas juste pour les autres. Deux : on ne donne pas plus du tiers de ce que l'on a. Le reste est pour la famille. Et tant que l'on est vivant, on peut changer d'avis.
+Quand tu prêtes, tu ne demandes rien en plus. Ni argent, ni service. Tu prêtes cent, on te rend cent. Un prêt, c'est une aide. Ce n'est pas un commerce.
 
-*Source : رِسَالَة, chapitre 35, p. 94. Trad. L. Bercher, revue par M. Zawi*
-
-**Qu'est-ce qu'on y écrit ?**
-
-Écris d'abord tes dettes. Ta famille pourra les rembourser. Écris aussi les objets que l'on t'a confiés. Et si tu es converti, écris que tu veux être enterré selon l'islam. Ta famille ne peut pas le deviner.
-
-*Source : Conseils de la leçon*
+*Source : رِسَالَة, chapitre 34, p. 89. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Donner
+### 3. Ne rien cacher
 
-**Donner pour de vrai**
+**Ne rien cacher**
 
-Troisième partie. Quand un don est-il vraiment un don ? Quand l'autre l'a reçu. Promettre, ce n'est pas encore donner. Et ce que tu as donné aux pauvres, tu ne le reprends pas. Tu ne le rachètes pas non plus.
+Troisième partie. Tu vends ton vélo, et le frein ne marche plus très bien. Est-ce que tu le dis ? Oui, tu le dis. On ne trompe pas l'acheteur. On ne cache pas un défaut, et on ne mélange pas le bon avec le mauvais. Même si tu le vends moins cher, ton argent sera propre.
 
-*Source : رِسَالَة, chapitre 36, p. 98. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi*
 
-**Entre les enfants**
+**Un défaut caché**
 
-Un père ne donne pas tous ses biens à un seul de ses enfants. Les autres seraient tristes, et la famille serait divisée. Un petit cadeau à l'un d'eux, cela ne pose pas de problème.
+Et si c'est toi qui achètes, et que tu trouves un défaut caché ? Tu as le choix : tu gardes l'objet, ou tu le rends, et on te rend ton argent. On peut aussi se mettre d'accord avant : je l'essaie deux jours, puis je décide.
 
-*Source : رِسَالَة, chapitre 36, p. 99. Trad. L. Bercher, revue par M. Zawi*
-
-**Un don qui dure**
-
-Il existe un don très spécial. Une personne possède une maison, et elle la bloque, pour toujours, pour une bonne cause. C'est الحُبُس. On ne peut plus la vendre. Elle peut servir aux pauvres, à une école, ou à une mosquée. Beaucoup de mosquées anciennes vivent grâce à ces dons.
-
-*Source : رِسَالَة, chapitre 36, p. 100. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Ce que l'on te confie
+### 4. Savoir ce que l'on achète
 
-**Un objet prêté ou confié**
+**Savoir ce que l'on achète**
 
-Quatrième partie. On t'a prêté un livre ? Tu le rends. Si tu l'as abîmé ou perdu, tu le remplaces. On te confie une chose à garder ? Tu la gardes, c'est tout. Tu ne t'en sers pas, et tu ne fais pas de commerce avec.
+Quatrième partie. On ne vend pas au hasard. L'objet, le prix et la date sont clairs. On ne vend pas une boîte fermée, sans dire ce qu'il y a dedans. On ne vend pas non plus les poissons qui nagent encore dans la rivière, ni des fruits qui n'ont pas commencé à mûrir. Pourquoi ? Parce que personne ne sait ce qu'il aura. Et après, on se dispute.
 
-*Source : رِسَالَة, chapitre 36, p. 100. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi*
+
+**Ne pas passer devant**
+
+Deux personnes discutent un prix, et elles sont presque d'accord. Alors, un troisième ne vient pas prendre l'affaire. Tu te rappelles ? C'était pareil pour une demande en mariage.
+
+*Source : رِسَالَة, chapitre 34, p. 91. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Ce que tu trouves
+### 5. Travailler ensemble
 
-**Un objet trouvé**
+**Le salaire**
 
-Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ? Tu cherches à qui il est, pendant un an, là où on a le plus de chances de retrouver cette personne. Aujourd'hui, tu peux l'apporter aux objets trouvés, ou à la police. Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends.
+Cinquième partie. Tu fais travailler quelqu'un ? Avant de commencer, vous fixez deux choses : la durée, et le prix. Comme cela, à la fin, personne n'est déçu.
 
-*Source : رِسَالَة, chapitre 36, p. 100-101. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 34, p. 91-92. Trad. L. Bercher, revue par M. Zawi*
 
-**Ce qui a été volé**
+**S'associer**
 
-Et si quelqu'un a pris une chose par la force ? Il doit la rendre. Si elle est abîmée ou perdue, il paie. Demander pardon à Dieu ne suffit pas. Il faut aussi rendre ce que l'on a pris.
+On peut aussi ouvrir un commerce à deux. Chacun met de l'argent. Les gains se partagent selon ce que chacun a mis. Si tu as mis la moitié, tu prends la moitié. C'est clair, et c'est juste.
 
-*Source : رِسَالَة, chapitre 36, p. 101. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 34, p. 92. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Par testament, quelle part de ses biens peut-on donner, au maximum ? [silence 4 s] Un tiers. Deuxième question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ? [silence 4 s] Un an. Troisième question. Quand est-ce qu'un don est vraiment complet ? [silence 4 s] Quand l'autre l'a reçu.
+Terminons par trois questions. Première question. Je prête cent euros. Combien doit-on me rendre ? [silence 4 s] Cent euros, pas plus. Deuxième question. Tu vends un objet qui a un défaut. Que fais-tu ? [silence 4 s] Je le dis à l'acheteur. Troisième question. Avant un travail payé, quelles sont les deux choses que l'on fixe ? [silence 4 s] La durée et le prix.
 
-*Source : Réponses : رِسَالَة, chapitres 35 et 36, p. 94-101*
+*Source : Réponses : رِسَالَة, chapitre 34, p. 86-93*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Prends une feuille, et écris la liste de tes dettes. Regarde chez toi. Un objet n'est pas à toi ? Rends-le. Dans la leçon trente-sept, nous parlerons de la justice, et de la vie avec les voisins. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. As-tu emprunté quelque chose ? Rends-le cette semaine. Et si tu vends un objet, dis ses défauts en premier. Dans la leçon trente-six, nous parlerons du testament, des dons, et des objets trouvés. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 35 à 38, p. 94-115. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 34 à 36, p. 86-100. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitres 35 et 36**
-> وَلَا وَصِيَّةَ لِوَارِثٍ وَالوَصَايَا خَارِجَةٌ مِنَ الثُّلُثِ
-> وَلَا تَتِمُّ هِبَةٌ وَلَا صَدَقَةٌ وَلَا حُبُسٌ إِلَّا بِالحِيَازَةِ
-> وَيُكْرَهُ أَنْ يَهَبَ لِبَعْضِ وَلَدِهِ مَالَهُ كُلَّهُ
-> وَلَا يُبَاعُ الحُبُسُ وَإِنْ خَرِبَ
-> وَالعَارِيَةُ مُؤَدَّاةٌ
-> وَمَنِ اتَّجَرَ بِوَدِيعَةٍ فَذَلِكَ مَكْرُوهٌ
-> وَمَنْ وَجَدَ لُقَطَةً فَلْيُعَرِّفْهَا سَنَةً بِمَوْضِعٍ يَرْجُو التَّعْرِيفَ بِهَا
-> وَالغَاصِبُ ضَامِنٌ لِمَا غَصَبَ
-> وَيَحِقُّ عَلَى مَنْ لَهُ مَا يُوصِي فِيهِ أَنْ يُعِدَّ وَصِيَّتَهُ
-> وَلِلرَّجُلِ الرُّجُوعُ عَنْ وَصِيَّتِهِ
+**Risâla, chapitre 34**
+> وَأَحَلَّ اللَّهُ البَيْعَ وَحَرَّمَ الرِّبَا
+> وَلَا يَجُوزُ سَلَفٌ يَجُرُّ مَنْفَعَةً
+> وَلَا يَجُوزُ فِي البُيُوعِ التَّدْلِيسُ وَلَا الغِشُّ
+> أَوْ يَرُدَّهُ وَيَأْخُذَ ثَمَنَهُ
+> وَلَا يَجُوزُ بَيْعُ الغَرَرِ وَلَا بَيْعُ شَيْءٍ مَجْهُولٍ
+> وَلَا يَسُومُ أَحَدٌ عَلَى سَوْمِ أَخِيهِ
+> وَالإِجَارَةُ جَائِزَةٌ إِذَا ضَرَبَا لَهَا أَجَلًا وَسَمَّيَا الثَّمَنَ
+> عَلَى أَنْ يَكُونَ الرِّبْحُ بَيْنَهُمَا بِقَدْرِ مَا أَخْرَجَ كُلُّ وَاحِدٍ مِنْهُمَا
+> وَالبَيْعُ عَلَى الخِيَارِ جَائِزٌ
+> وَلَا يَجُوزُ بَيْعُ مَا فِي الأَنْهَارِ وَالبِرَكِ مِنَ الحِيتَانِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : au bout d'un an, le livre permet de garder l'objet trouvé ou de le donner aux pauvres, à condition de le rembourser si le propriétaire revient. La leçon ne le dit pas. Faut-il l'ajouter ?
-- Le testament : les dettes, les objets confiés et l'enterrement sont des conseils de nous. La loi du pays fixe aussi des règles.
-- L'objet prêté : le livre dit que l'on remplace ce qui peut se cacher (un livre, un bijou), pas un animal mort sans faute. La leçon simplifie.
-- « Aux objets trouvés ou à la police », et « beaucoup de mosquées anciennes » sont de nous.
-- Non repris : tout ce qui concerne la libération des esclaves (presque tout le chapitre 35), le rachat d'une part (chouf‘a), et le gage (rahn).
-- Un père peut reprendre un cadeau fait à son enfant, dans certains cas : la leçon n'en parle pas.
+- **À vérifier en priorité** : le crédit de la banque. La leçon n'en parle pas, mais la question viendra en commentaire. Que faut-il répondre ?
+- Le verset : la traduction dit « sourate 2, verset 276 ». C'est le verset 275 dans la numérotation d'aujourd'hui. Il n'est pas récité : c'est un morceau de verset, écrit seulement à l'écran.
+- Le défaut caché : le livre donne l'exemple d'un esclave. Le traducteur ajoute « ou autre chose ». La leçon parle d'objets.
+- L'exemple du vélo, les cent euros et la boîte fermée sont de nous.
+- Non repris : l'or contre l'or, la nourriture contre la nourriture, la vente à livrer (salam), la location d'animaux, le contrat d'investissement (qirâd), l'agriculture partagée, et la vente d'esclaves.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

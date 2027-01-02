@@ -1,125 +1,118 @@
-# Leçon 33 : Le mariage
+# Leçon 32 : Tenir sa parole : les serments et les vœux
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-troisième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-deuxième leçon.
 
-Deux personnes veulent vivre ensemble, devant اللَّه, سُبْحَانَهُ وَتَعَالَى, et devant les gens. C'est un beau projet, et c'est aussi un contrat. Que faut-il pour que ce mariage soit valable ?
+Je te le jure ! On le dit vite, parfois pour rien. Mais quand on jure par le nom de اللَّه, سُبْحَانَهُ وَتَعَالَى, on donne sa parole devant Lui. Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 32**
+**Rappel de la leçon 31**
 
-D'abord, deux questions sur la leçon précédente. Quand on doit jurer, par qui jure-t-on ? [silence 4 s] Par Dieu. Ou bien on se tait. Et comment répare-t-on un serment ? [silence 4 s] On donne à manger à dix pauvres.
+D'abord, deux questions sur la leçon précédente. Peut-on vendre la peau de la bête que l'on a offerte ? [silence 4 s] Non, on ne vend rien. Est-ce bien de chasser juste pour s'amuser ? [silence 4 s] Non, c'est déconseillé.
 
-*Source : رِسَالَة, chapitre 31, p. 74*
-
-
-### 2. Ce qu'il faut
-
-**Le mot à retenir**
-
-Deuxième partie. Le mot du jour. C'est النِّكَاح. Le mariage se fait avec des paroles claires, devant des témoins. Répète : النِّكَاح. [silence 3 s]
-
-*Source : Mot tiré du livre, رِسَالَة, chapitre 32, p. 76*
-
-**Ce qu'il faut**
-
-Que faut-il ? Trois choses, en plus de l'accord des deux mariés. Un : la mariée a un responsable, souvent son père. C'est lui qui conclut le contrat pour elle. Deux : le mari fait un don à sa femme. Ce don est à elle, à personne d'autre. Trois : il y a deux témoins honnêtes.
-
-*Source : رِسَالَة, chapitre 32, p. 76. Trad. L. Bercher, revue par M. Zawi*
-
-**Son accord à elle**
-
-Arrêtons-nous sur l'accord de la femme. On ne marie personne de force. La jeune fille peut montrer son accord simplement. Celle qui a déjà été mariée le dit avec des mots. Et rappelle-toi : dans ton pays, la loi fixe un âge, et elle demande l'accord des deux. On respecte cette loi.
-
-*Source : رِسَالَة, chapitre 32, p. 76-77. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 29, p. 69-71*
 
 
-### 3. Avec qui ?
+### 2. Jurer
 
-**La famille proche**
+**Jurer par Dieu, ou se taire**
 
-Troisième partie. Il y a des personnes que l'on ne peut jamais épouser. Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces. Il ne se marie pas non plus avec la mère de sa femme. Pour une femme, c'est pareil : ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux.
+Deuxième partie. La règle est courte. Si tu dois jurer, tu jures par Dieu. Sinon, tu te tais. On ne jure donc pas sur la tête de sa mère, ni sur la vie de ses enfants. Et on ne menace jamais de divorcer pour donner du poids à sa parole.
 
-*Source : رِسَالَة, chapitre 32, p. 78. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
 
-**Le même lait**
+**La phrase qui protège**
 
-Voici une règle que l'on connaît peu. Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant. Cela compte pendant les deux premières années. Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait.
+Il y a une petite phrase très utile. إِنْ شَاءَ اللَّهُ. Si Dieu le veut. Si tu l'ajoutes tout de suite après ton serment, en le pensant vraiment, tu n'auras rien à réparer. Mais si tu t'arrêtes, et que tu la dis plus tard, elle ne compte plus.
 
-*Source : رِسَالَة, chapitre 32, p. 84. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 4. Ce qui est interdit
-
-**Des mariages interdits**
-
-Quatrième partie. Certains mariages ne sont pas permis. Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble. On ne prive pas la femme de son don. Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise.
-
-*Source : رِسَالَة, chapitre 32, p. 77. Trad. L. Bercher, revue par M. Zawi*
-
-**Une demande à la fois**
-
-Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord. Alors, un autre ne vient pas faire sa demande par-dessus. C'est une question de respect.
-
-*Source : رِسَالَة, chapitre 32, p. 77. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Vivre ensemble
+### 3. Quatre serments
 
-**Ce que le mari doit**
+**Quatre sortes de serments**
 
-Cinquième partie. Vous voilà mariés. Et maintenant ? Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens. Même si elle est riche. Son argent reste à elle.
+Troisième partie. Il existe quatre serments. Le premier : je jure que je ne ferai pas telle chose. Et je la fais. Il faut réparer. Le deuxième : je jure que je ferai telle chose. Et je ne la fais pas. Il faut réparer aussi. Le troisième : tu jures que ton ami est chez lui. Tu en es sûr, mais tu te trompes. Ce n'est pas une faute. Le quatrième : tu jures, et tu sais que c'est faux. C'est le plus grave.
 
-*Source : رِسَالَة, chapitre 32, p. 79. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
 
-**La justice**
+**Le faux serment**
 
-En islam, un homme peut avoir jusqu'à quatre femmes. Mais il y a une condition sérieuse : être juste avec chacune. Le même soin, et le même temps. Dans beaucoup de pays, la loi n'autorise qu'un seul mariage. Là aussi, on respecte la loi.
+Pour un mensonge volontaire, donner à manger aux pauvres ne suffit pas. C'est trop grave pour se réparer avec de la nourriture ou de l'argent. Il faut regretter, demander pardon à Dieu, et ne plus recommencer. Et si tu as fait du tort à une personne, répare ce tort.
 
-*Source : رِسَالَة, chapitre 32, p. 79. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Réparer
+
+**Comment réparer ?**
+
+Quatrième partie. Tu n'as pas tenu ta parole. Que fais-tu ? Tu donnes à manger à dix pauvres. Pour chacun, au moins ce que contiennent deux mains réunies, avec la nourriture du pays. Ou bien, tu donnes un vêtement à chacun des dix. Tu n'as pas les moyens ? Alors, et seulement alors, tu jeûnes trois jours. Le mieux, c'est trois jours de suite.
+
+*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
+
+**Un serment pour faire du mal**
+
+Imagine : en colère, quelqu'un jure de faire une chose interdite. Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment. La colère passe, et on a évité le mal.
+
+*Source : رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Les vœux
+
+**Faire un vœu**
+
+Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu. Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire. Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien. Alors, réfléchis bien avant de promettre.
+
+*Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
+
+**Trois mosquées seulement**
+
+Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ? On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem. Pour toutes les autres, on prie là où l'on est. Dieu entend partout.
+
+*Source : رِسَالَة, chapitre 31, p. 76. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Pour un mariage, combien de témoins faut-il ? [silence 4 s] Deux témoins honnêtes. Deuxième question. Le don du mari, à qui est-il ? [silence 4 s] À la femme, et à elle seule. Troisième question. Peut-on se marier juste pour un mois ? [silence 4 s] Non, c'est interdit.
+Terminons par trois questions. Première question. Quand on doit jurer, par qui jure-t-on ? [silence 4 s] Par Dieu. Ou bien on se tait. Deuxième question. Pour réparer un serment, à combien de pauvres donne-t-on à manger ? [silence 4 s] À dix pauvres. Troisième question. On a promis une chose interdite. Faut-il la faire ? [silence 4 s] Non, jamais.
 
-*Source : Réponses : رِسَالَة, chapitre 32, p. 76-84*
+*Source : Réponses : رِسَالَة, chapitre 31, p. 74-76*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Redis les trois choses nécessaires, sans regarder l'écran. Et si tu as un vrai projet de mariage, parle avec un imam, et avec ta mairie. Dans la leçon trente-quatre, nous parlerons d'un sujet plus triste : la séparation. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Cette semaine, essaie de ne pas jurer du tout. Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ. Dans la leçon trente-trois, nous parlerons du mariage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 32 et 33, p. 76-86. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 31 et 32, p. 74-84. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 32**
-> وَلَا نِكَاحَ إِلَّا بِوَلِيٍّ وَصَدَاقٍ وَشَاهِدَيْ عَدْلٍ
-> إِلَّا بِرِضَاهَا وَتَأْذَنُ بِالقَوْلِ
-> سَبْعًا بِالقَرَابَةِ وَسَبْعًا بِالرَّضَاعِ وَالصِّهْرِ
-> فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً
-> وَلَا نِكَاحُ المُتْعَةِ وَهُوَ النِّكَاحُ إِلَى أَجَلٍ
-> وَلَا يَخْطُبُ أَحَدٌ عَلَى خِطْبَةِ أَخِيهِ
-> وَعَلَيْهِ النَّفَقَةُ وَالسُّكْنَى بِقَدْرِ وُجْدِهِ
-> وَلْيَعْدِلْ بَيْنَ نِسَائِهِ
-> وَلَا نِكَاحٌ بِغَيْرِ صَدَاقٍ
-> وَمَنْ أَرْضَعَتْ صَبِيًّا فَبَنَاتُ تِلْكَ المَرْأَةِ وَبَنَاتُ فَحْلِهَا مَا تَقَدَّمَ أَوْ تَأَخَّرَ إِخْوَةٌ لَهُ
+**Risâla, chapitre 31**
+> وَمَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَصْمُتْ
+> إِنْ شَاءَ اللَّهُ
+> وَالأَيْمَانُ بِاللَّهِ أَرْبَعَةٌ فَيَمِينَانِ تُكَفَّرَانِ
+> وَلْيَتُبْ مِنْ ذَلِكَ إِلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى
+> إِطْعَامُ عَشَرَةِ مَسَاكِينَ
+> وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ
+> وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ
+> وَلْيُصَلِّ بِمَوْضِعِهِ
+> وَمَنِ اسْتَثْنَى فَلَا كَفَّارَةَ عَلَيْهِ إِذَا قَصَدَ الِاسْتِثْنَاءَ
+> فَإِنْ لَمْ يَجِدْ ذَلِكَ وَلَا إِطْعَامًا فَلْيَصُمْ ثَلَاثَةَ أَيَّامٍ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité, le livre dit autre chose** : d'après le livre (p. 76), le père peut marier sa fille jamais mariée sans son accord. La leçon ne l'enseigne pas. Elle dit : « on ne marie personne de force », et renvoie à la loi, qui demande l'accord des deux et un âge minimum. C'est un écart voulu. À faire valider.
-- Le livre parle aussi du mariage d'enfants et d'esclaves : la leçon n'en parle pas.
-- L'allaitement : le livre ajoute un ou deux mois après les deux ans.
-- « Un homme peut avoir jusqu'à quatre femmes » est dans le livre (p. 79). La phrase sur la loi est de nous.
-- Le mariage avec une femme juive ou chrétienne, permis par le livre (p. 78), n'est pas traité. Faut-il l'ajouter ?
-- « Une femme n'est pas une marchandise », « son argent reste à elle », « c'est une question de respect » sont de nous.
-- Les versets cités dans ce chapitre (sourate 4, versets 22 et 23) sont résumés, pas récités.
+- **À vérifier en priorité** : le chapitre 30 (la guerre) n'a pas de leçon. Ces règles concernent un État et son armée, pas une personne. Une vidéo courte serait mal comprise.
+- Jurer par le divorce : le livre dit que ce serment engage vraiment. La leçon dit seulement de ne jamais le faire. Faut-il le dire ?
+- La réparation : le livre cite aussi la libération d'un esclave. La leçon n'en parle pas.
+- « Répare ce tort », « sur la tête de sa mère », « réfléchis bien avant de promettre » et « Dieu entend partout » sont de nous.
+- Non repris : le vœu d'aller à pied à La Mecque, de donner tous ses biens, de sacrifier son fils, et le serment « que je devienne juif ou chrétien ».
+- « إن شاء الله » est dit par Muhammad Jumah (OpenDua).
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

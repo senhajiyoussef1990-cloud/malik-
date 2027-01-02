@@ -1,28 +1,29 @@
 {
- "numero": 37,
- "titre": "Être juste avec les autres",
+ "numero": 36,
+ "titre": "Le testament, les dons et les objets trouvés",
  "plan": [
   "Rappel",
-  "Accuser quelqu'un",
-  "Témoigner",
-  "Les voisins",
-  "Les dettes"
+  "Le testament",
+  "Donner",
+  "Ce que l'on te confie",
+  "Ce que tu trouves"
  ],
  "recitations": [],
  "phon": {
+  "الحُبُس": "al-houbous",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
+  "الوَصِيَّة": "al-wasiyya",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "فَلَا يَفْعَلُ مَا يُضِرُّ بِجَارِهِ": "fa-lâ yaf‘alou mâ youdirrou bi-jârih",
-  "لَا ضَرَرَ وَلَا ضِرَارَ": "lâ darara wa lâ dirâr",
-  "وَالبَيِّنَةُ عَلَى المُدَّعِي وَاليَمِينُ عَلَى مَنْ أَنْكَرَ": "wa l-bayyinatou ‘ala l-moudda‘î wa l-yamînou ‘alâ man ankar",
-  "وَالصُّلْحُ جَائِزٌ إِلَّا مَا جَرَّ إِلَى حَرَامٍ": "wa s-soulhou jâ’izoun illâ mâ jarra ilâ harâm",
-  "وَالضَّامِنُ غَارِمٌ": "wa d-dâminou ghârim",
-  "وَلَا حَبْسَ عَلَى مُعْدِمٍ": "wa lâ habsa ‘alâ mou‘dim",
-  "وَلَا ضَرَرَ وَلَا ضِرَارَ": "wa lâ darara wa lâ dirâr",
-  "وَيَنْبَغِي أَنْ لَا يَمْنَعَ الرَّجُلُ جَارَهُ أَنْ يَغْرِزَ خَشَبَهُ فِي جِدَارِهِ": "wa yanbaghî an lâ yamna‘a r-rajoulou jârahou an yaghriza khachabahou fî jidârih",
-  "وَيُبْدَأُ بِالكَفَنِ ثُمَّ الدَّيْنِ ثُمَّ الوَصِيَّةِ ثُمَّ المِيرَاثِ": "wa youbda’ou bi-l-kafani thoumma d-dayni thoumma l-wasiyyati thoumma l-mîrâth"
+  "وَالعَارِيَةُ مُؤَدَّاةٌ": "wa l-‘âriyatou mou’addât",
+  "وَالغَاصِبُ ضَامِنٌ لِمَا غَصَبَ": "wa l-ghâsibou dâminoun limâ ghasab",
+  "وَلَا تَتِمُّ هِبَةٌ وَلَا صَدَقَةٌ وَلَا حُبُسٌ إِلَّا بِالحِيَازَةِ": "wa lâ tatimmou hibatoun wa lâ sadaqatoun wa lâ houbousoun illâ bi-l-hiyâza",
+  "وَلَا وَصِيَّةَ لِوَارِثٍ وَالوَصَايَا خَارِجَةٌ مِنَ الثُّلُثِ": "wa lâ wasiyyata li-wârithin wa l-wasâyâ khârijatoun mina th-thoulouth",
+  "وَلَا يُبَاعُ الحُبُسُ وَإِنْ خَرِبَ": "wa lâ youbâ‘ou l-houbousou wa in kharib",
+  "وَمَنِ اتَّجَرَ بِوَدِيعَةٍ فَذَلِكَ مَكْرُوهٌ": "wa mani ttajara bi-wadî‘atin fa-dhâlika makroûh",
+  "وَمَنْ وَجَدَ لُقَطَةً فَلْيُعَرِّفْهَا سَنَةً بِمَوْضِعٍ يَرْجُو التَّعْرِيفَ بِهَا": "wa man wajada louqatatan fa-l-you‘arrifhâ sanatan bi-mawdi‘in yarjou t-ta‘rîfa bihâ",
+  "وَيُكْرَهُ أَنْ يَهَبَ لِبَعْضِ وَلَدِهِ مَالَهُ كُلَّهُ": "wa youkrahou an yahaba li-ba‘di waladihi mâlahou koullah"
  },
  "tableaux": [
   {
@@ -32,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-septième leçon"
+     "f": "Bienvenue dans la trente-sixième leçon"
     }
    ]
   },
@@ -42,15 +43,183 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 37",
-     "x": "Être juste<br>avec les autres",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 38"
+     "n": "Leçon 36",
+     "x": "Le testament, les dons<br>et les objets trouvés",
+     "s": "Lecture guidée de la رِسَالَة, chapitres 35 et 36"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 36",
+   "h": "Rappel de la leçon 35",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Je prête 100 euros : combien doit-on me rendre ?",
+     "y": "100 euros"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "L'objet a un défaut : que fait-on ?",
+     "y": "On le dit"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 34, p. 88-89"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "الوَصِيَّة",
+     "f": "le testament"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 35, p. 94"
+  },
+  {
+   "p": 2,
+   "h": "Deux limites",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا وَصِيَّةَ لِوَارِثٍ<br>وَالوَصَايَا خَارِجَةٌ مِنَ الثُّلُثِ",
+     "f": "« Il ne peut y avoir de legs en faveur d'un héritier légitime »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pas plus d'un tiers"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 35, p. 94. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Qu'est-ce qu'on y écrit ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Ses dettes"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Ce que l'on garde pour les autres"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Comment on veut être enterré"
+    }
+   ],
+   "s": "Conseils de la leçon"
+  },
+  {
+   "p": 3,
+   "h": "Donner pour de vrai",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا تَتِمُّ هِبَةٌ وَلَا صَدَقَةٌ وَلَا حُبُسٌ إِلَّا بِالحِيَازَةِ",
+     "f": "Le don et l'aumône « ne sont accomplis que par la prise de possession »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 98. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Entre les enfants",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيُكْرَهُ أَنْ يَهَبَ لِبَعْضِ وَلَدِهِ مَالَهُ كُلَّهُ",
+     "f": "« Il est blâmable qu'un père fasse donation de tous ses biens à certains de ses enfants »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 99. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Un don qui dure",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "الحُبُس",
+     "f": "le bien que l'on bloque pour une bonne cause"
+    },
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَلَا يُبَاعُ الحُبُسُ وَإِنْ خَرِبَ",
+     "f": "« inaliénable par vente, même s'il tombe en ruines »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 100. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Un objet prêté ou confié",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَالعَارِيَةُ مُؤَدَّاةٌ",
+     "f": "On rend « l'objet lui-même »"
+    },
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَمَنِ اتَّجَرَ بِوَدِيعَةٍ فَذَلِكَ مَكْرُوهٌ",
+     "f": "Faire du commerce avec l'objet confié : « un acte blâmable »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 100. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Un objet trouvé",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ وَجَدَ لُقَطَةً فَلْيُعَرِّفْهَا سَنَةً<br>بِمَوْضِعٍ يَرْجُو التَّعْرِيفَ بِهَا",
+     "f": "« doit en faire la publication, pendant un an »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 100-101. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ce qui a été volé",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَالغَاصِبُ ضَامِنٌ لِمَا غَصَبَ",
+     "f": "Celui qui prend par la force « est garant de ce qu'il a usurpé »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 101. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
    "e": [
     {
      "t": "qu",
@@ -65,172 +234,16 @@
      "r": 4,
      "x": "Un objet trouvé : combien de temps chercher ?",
      "y": "Un an"
-    }
-   ],
-   "s": "رِسَالَة, chapitres 35 et 36, p. 94-100"
-  },
-  {
-   "p": 2,
-   "h": "Prouver ce que l'on dit",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالبَيِّنَةُ عَلَى المُدَّعِي وَاليَمِينُ عَلَى مَنْ أَنْكَرَ",
-     "f": "« Le demandeur est tenu de fournir la preuve »… « le serment incombe à celui qui nie »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 110. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Et les punitions ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "Un tribunal, un juge, des preuves"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Jamais une personne seule"
-    }
-   ],
-   "s": "Le chapitre 37 (p. 101-110) : les crimes et les peines"
-  },
-  {
-   "p": 3,
-   "h": "Être témoin",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "On n'accepte pas le témoin qui a l'habitude de mentir"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Ni celui qui y gagne quelque chose"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 111. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Faire la paix",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالصُّلْحُ جَائِزٌ إِلَّا مَا جَرَّ إِلَى حَرَامٍ",
-     "f": "S'arranger est permis, sauf si cela mène à une chose interdite"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 111. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Ne fais de mal à personne",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا ضَرَرَ وَلَا ضِرَارَ",
-     "f": "« On ne doit causer ni tort, ni préjudice »"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 112. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Chez les voisins",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "فَلَا يَفْعَلُ مَا يُضِرُّ بِجَارِهِ",
-     "f": "« un voisin ne devra pas faire des aménagements susceptibles de nuire à son voisin »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 112. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Aider son voisin",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَيَنْبَغِي أَنْ لَا يَمْنَعَ الرَّجُلُ جَارَهُ<br>أَنْ يَغْرِزَ خَشَبَهُ فِي جِدَارِهِ",
-     "f": "« Un voisin fera bien de ne pas empêcher son voisin de ficher des poutres »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 112. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Celui qui ne peut pas payer",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا حَبْسَ عَلَى مُعْدِمٍ",
-     "f": "Pas de prison pour celui qui n'a rien"
-    },
-    {
-     "t": "cit",
-     "q": 3,
-     "a": "وَالضَّامِنُ غَارِمٌ",
-     "f": "Celui qui se porte garant paie"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 113-114. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Après une mort",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيُبْدَأُ بِالكَفَنِ ثُمَّ الدَّيْنِ<br>ثُمَّ الوَصِيَّةِ ثُمَّ المِيرَاثِ",
-     "f": "« puis les dettes, puis les legs, puis l'héritage »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 114-115. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Vérifions",
-   "e": [
-    {
-     "t": "qu",
-     "q": 1,
-     "r": 2,
-     "x": "Qui doit prouver ?",
-     "y": "Celui qui accuse"
-    },
-    {
-     "t": "qu",
-     "q": 3,
-     "r": 4,
-     "x": "Peut-on punir soi-même ?",
-     "y": "Non, jamais"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Après une mort : les dettes ou l'héritage d'abord ?",
-     "y": "Les dettes"
+     "x": "Un don est complet quand…",
+     "y": "… l'autre l'a reçu"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 38, p. 110-115"
+   "s": "Réponses : رِسَالَة, chapitres 35 et 36, p. 94-101"
   },
   {
    "p": 5,
@@ -239,21 +252,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Rendre un service à un voisin"
+     "x": "Écrire la liste de ses dettes"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Ne rien répéter sans preuve"
+     "x": "Rendre un objet prêté"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 38",
-     "x": "Chapitre 39 : partager un héritage"
+     "n": "Leçon 37",
+     "x": "Chapitre 38 : être juste avec les autres"
     }
    ],
-   "s": "رِسَالَة, chapitres 38 et 39, p. 110-120. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 35 à 38, p. 94-115. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

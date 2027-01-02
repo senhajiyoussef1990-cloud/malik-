@@ -1,81 +1,80 @@
 # Leçon 41. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 41, "La propreté du corps et les habits"
-PLAN = ['Rappel', 'Prendre soin de son corps', 'Les cheveux et la barbe', "S'habiller", 'Petites habitudes']
-C = "رِسَالَة, chapitre 41, p. %s. " + B
-T = debut(41, "quarante et unième", "La propreté du corps<br>et les habits", "chapitre 41", [
- f"Ton corps est un cadeau de {DIEU}. En prendre soin fait partie de la religion.",
- "Aujourd'hui, nous parlons des ongles, des cheveux, et des habits."]) + [
-rappel(41, "رِسَالَة, chapitre 40, p. 125-127", [
+NUMERO, TITRE = 41, "Le permis, l'interdit et le pardon"
+PLAN = ['Rappel', "Manger et gagner ce qui est permis", 'Le vin et le reste', "L'intention", 'Le pardon']
+C = "رِسَالَة, chapitre 40, p. %s. " + B
+T = debut(41, "quarante et unième", "Le permis, l'interdit<br>et le pardon", "chapitre 40", [
+ f"Presque tout est permis. {DIEU}, a interdit peu de choses, et ce sont des choses qui nous font du mal.",
+ "Voyons lesquelles. Et surtout, voyons ce que l'on fait quand on a fauté."]) + [
+rappel(41, "رِسَالَة, chapitre 40, p. 123-126", [
+ ("Combien de jours peut-on rester fâché ?", "Trois au plus", "Combien de jours peut-on rester fâché ?", "Trois jours, pas plus."),
+ ("« Ne te mets pas en colère » : en arabe ?", "لَا تَغْضَبْ", "« Ne te mets pas en colère » : quelle est la phrase arabe ?", "On dit : لَا تَغْضَبْ.")]),
+tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 40, p. 124", [
+ lig(1, "حَلَال", "halâl", "Permis", "bon pour toi"),
+ lig(2, "حَرَام", "harâm", "Interdit", "à éviter"), rep(3)], [
+ "Deuxième partie. Tu connais peut-être déjà ces deux mots.",
+ ("Le premier veut dire permis : حَلَال.", .7),
+ ("Le second veut dire interdit : حَرَام.", .7),
+ ("Répète : حَلَال.", 3.0), ("حَرَام.", 3.0)]),
+tb(2, "Pas seulement la viande", C % 124, [
+ cit(1, "فَلَا يَحِلُّ لَكَ أَنْ تَأْكُلَ إِلَّا طَيِّبًا<br>وَلَا تَلْبَسَ إِلَّا طَيِّبًا", "fa-lâ yahillou laka an ta’koula illâ tayyiban wa lâ talbasa illâ tayyiba", "« tout ce que tu utiliseras pour en tirer profit devra être bon, c'est-à-dire licite »")], [
+ "Ces mots ne concernent pas seulement la viande.",
+ "Ta nourriture, tes habits, ta maison, ton argent : tout doit être gagné honnêtement.",
+ "Un repas permis, acheté avec de l'argent volé, n'est pas un bon repas."]),
+tb(2, "L'argent mal gagné", C % 124, [
+ cit(1, "الغَصْبُ وَالتَّعَدِّي وَالخِيَانَةُ وَالرِّبَا<br>وَالسُّحْتُ وَالقِمَارُ وَالغَرَرُ وَالغِشُّ", "al-ghasbou wa t-ta‘addî wa l-khiyânatou wa r-ribâ wa s-souhtou wa l-qimârou wa l-ghararou wa l-ghichch", "« l'usure »… « la corruption vénale »… « jeu d'argent »… « la fraude »")], [
+ "Quel argent est mal gagné ?",
+ "Le vol, la tricherie, l'usure, l'argent que l'on donne pour acheter quelqu'un, et les jeux d'argent.",
+ "Le loto et les paris en font partie."]),
+tb(2, "Entre les deux", C % 124, [
+ cit(1, "مَنْ تَرَكَهَا سَلِمَ", "man tarakahâ salim", "« Quand on les évite, on est sauvé »")], [
+ "Entre le permis et l'interdit, il y a des choses douteuses. On ne sait pas trop.",
+ "Le plus sûr, c'est de les laisser.",
+ "Imagine un berger. Si ses moutons mangent tout au bord du champ du voisin, ils finiront par y entrer."]),
+tb(3, "Le vin et les drogues", C % 125, [
+ cit(1, "كُلُّ مَا أَسْكَرَ كَثِيرُهُ مِنَ الأَشْرِبَةِ<br>فَقَلِيلُهُ حَرَامٌ", "koullou mâ askara kathîrouhou mina l-achribati fa-qalîlouhou harâm", "Si beaucoup rend ivre, un peu est interdit aussi")], [
+ "Troisième partie. L'alcool est interdit, même un seul verre.",
+ "La règle est claire : si une boisson rend ivre quand on en boit beaucoup, alors un peu est interdit aussi.",
+ "Tout ce qui fait perdre la raison est pareil. On ne le boit pas, et on ne le vend pas.",
+ "Tu as du mal à arrêter ? Tu n'es pas seul. Parle à un médecin, et demande l'aide de Dieu."]),
+tb(3, "Ce que l'on ne mange pas", C % 124, [
+ cit(0, "وَكُلُّ شَيْءٍ مِنَ الخِنْزِيرِ حَرَامٌ", "wa koullou chay’in mina l-khinzîri harâm", "« tout ce qui provient de cet animal est légalement prohibé »"),
+ pt(1, "Ni le sang, ni une bête morte toute seule")], [
+ "On ne mange pas de porc.",
+ "On ne mange pas non plus le sang, ni une bête morte toute seule.",
+ "Mais tu te rappelles : celui qui meurt de faim peut en manger, pour sauver sa vie."]),
+tb(4, "Pour qui le fais-tu ?", C % 126, [
+ cit(1, "وَالرِّيَاءُ الشِّرْكُ الأَصْغَرُ", "wa r-riyâ’ou ch-chirkou l-asghar", "« rechercher, dans toute parole ou acte pieux, l'agrément de Dieu »")], [
+ "Quatrième partie. Tu fais une bonne action. Pour qui ?",
+ "Si c'est pour que les gens t'admirent, elle perd sa valeur.",
+ "On la fait pour Dieu. Et parfois, on la cache un peu, pour garder son cœur propre."]),
+tb(5, "Revenir vers Dieu", C % "126-127", [
+ mot(1, "التَّوْبَة", "at-tawba", "le repentir"), rep(3)], [
+ "Cinquième partie. Tout le monde fait des erreurs. Le chemin du retour a un nom.",
+ ("C'est التَّوْبَة.", .7),
+ "C'est revenir vers Dieu, après une faute. Et c'est une obligation, pour chaque faute.",
+ ("Répète : التَّوْبَة.", 3.0)]),
+tb(5, "Comment faire ?", C % "126-127", [
+ pt(0, "Arrêter"), pt(1, "« réparer ses torts »"), pt(2, "« ne plus pécher »")], [
+ "Un : tu arrêtes la faute, tout de suite.",
+ "Deux : si tu as fait du tort à quelqu'un, tu répares. Tu rends l'objet, ou tu demandes pardon.",
+ "Trois : tu décides vraiment de ne plus recommencer.",
+ "Et tu demandes pardon à Dieu. Si tu retombes, tu reviens encore."]),
+tb(5, "Ne perds jamais espoir", C % 127, [
+ cit(0, "وَلَا يَيْأَسْ مِنْ رَحْمَةِ اللَّهِ", "wa lâ yay’as min rahmati Llâh", "« Qu'il ne désespère point de la miséricorde de Dieu »")], [
+ "Retiens surtout ceci : ne perds jamais espoir en la miséricorde de Dieu.",
+ "Ta faute n'est jamais plus grande que Son pardon."]),
+] + fin(41, 5, "رِسَالَة, chapitre 40, p. 124-127", [
+ ("Un seul verre d'alcool ?", "Interdit aussi", "Un seul verre d'alcool, est-ce permis ?", "Non, c'est interdit aussi."),
  ("Une chose douteuse : que fait-on ?", "On la laisse", "Tu as un doute sur une chose. Que fais-tu ?", "Je la laisse."),
- ("Le repentir, en arabe ?", "التَّوْبَة", "Comment s'appelle le repentir, en arabe ?", "C'est التَّوْبَة.")]),
-tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 41, p. 127", [
- mot(1, "الفِطْرَة", "al-fitra", "la nature saine de l'être humain"), rep(3)], [
- "Deuxième partie. Certains gestes vont avec la nature de l'être humain. Il se sent mieux quand il les fait.",
- ("On appelle cela الفِطْرَة.", .7),
- "Ce sont des gestes de propreté.",
- ("Répète : الفِطْرَة.", 3.0)]),
-tb(2, "Les gestes", C % 127, [
- cit(0, "قَصُّ الشَّارِبِ", "qassou ch-chârib", "« Se couper la moustache »"),
- cit(1, "وَقَصُّ الأَظْفَارِ", "wa qassou l-azfâr", "« Se couper les ongles »"),
- pt(2, "« S'épiler les aisselles », « Se raser le pubis »")], [
- "Un : on coupe le bord de la moustache, pour qu'elle ne tombe pas dans la bouche.",
- "Deux : on se coupe les ongles.",
- "Trois et quatre : on enlève les poils sous les bras, et ceux du bas du ventre.",
- "Fais-le régulièrement, sans attendre des mois."]),
-tb(2, "La circoncision", C % 127, [
- cit(0, "وَالخِتَانُ لِلرِّجَالِ سُنَّةٌ", "wa l-khitânou li-r-rijâli sounna", "La circoncision, pour les garçons et les hommes : une sunna")], [
- "Le cinquième geste ne concerne que les garçons : c'est la circoncision. C'est une sunna.",
- "Tu es adulte, et tu viens de te convertir ? Ce n'est pas une condition pour être musulman. Parles-en calmement avec un médecin.",
- "Pour les filles, il n'y a rien à faire. Couper une fille est dangereux, et c'est interdit par la loi."]),
-tb(3, "La barbe", C % 127, [
- cit(1, "أَنْ تُعْفَى اللِّحْيَةُ", "an tou‘fa l-lihya", "« laisser librement pousser la barbe »"),
- pt(2, "On peut la raccourcir, « si elle devient par trop longue »")], [
- "Troisième partie. Parlons de la barbe et des cheveux.",
- "Le Prophète a demandé aux hommes de laisser pousser la barbe.",
- "Si elle devient trop longue, on peut la raccourcir."]),
-tb(3, "Les cheveux", C % "127-129", [
- pt(0, "Le henné est permis ; le noir est déconseillé"),
- pt(2, "Pour les femmes : ni « ajouter des cheveux », ni « se tatouer »")], [
- "Tu veux colorer tes cheveux ? Avec du henné, c'est permis.",
- "La couleur noire est déconseillée, mais elle n'est pas interdite.",
- "On n'ajoute pas de faux cheveux aux siens, et on ne se fait pas de tatouage.",
- "Tu as déjà un tatouage d'avant ? Ta prière est valable. Ne t'inquiète pas."]),
-tb(4, "Couvrir son corps", C % 128, [
- cit(1, "وَيُؤْمَرُ بِسَتْرِ العَوْرَةِ", "wa you’marou bi-satri l-‘awra", "« Il est ordonné de couvrir les parties honteuses »"),
- pt(3, "Pas d'« étoffes minces » qui montrent les formes")], [
- "Quatrième partie. Comment s'habiller ?",
- "On cache les parties intimes, et la cuisse aussi.",
- "La femme, quand elle sort, se couvre.",
- "Son vêtement n'est pas transparent, et il ne montre pas ses formes."]),
-tb(4, "Pour les hommes", C % 128, [
- pt(0, "« Le Messager de Dieu a interdit »… la soie, et les « bagues d'or »"),
- cit(2, "فَهُوَ أَنْظَفُ لِثَوْبِهِ وَأَتْقَى لِرَبِّهِ", "fa-houwa anzafou li-thawbihi wa atqâ li-rabbih", "« ce sera plus propre et plus modeste à l'égard du Seigneur »")], [
- "L'homme ne porte ni soie, ni or. Une bague en argent, c'est permis. La femme, elle, peut porter de l'or.",
- "Il ne laisse pas traîner son vêtement par terre, pour se montrer.",
- "Le vêtement s'arrête aux chevilles. C'est plus propre, et plus modeste."]),
-tb(5, "Petites habitudes", C % 129, [
- cit(0, "بَدَأَ بِيَمِينِهِ وَإِذَا نَزَعَ بَدَأَ بِشِمَالِهِ", "bada’a bi-yamînihi wa idhâ naza‘a bada’a bi-chimâlih", "« commencer par le pied droit »… « par le pied gauche »"),
- pt(2, "Ne pas marcher « avec une seule chaussure »")], [
- "Cinquième partie. Pour mettre tes chaussures, commence par le pied droit.",
- "Pour les enlever, commence par le pied gauche.",
- "Et ne marche pas avec une seule chaussure. Tu pourrais tomber !"]),
-tb(5, "Un homme et une femme", C % 129, [
- cit(1, "وَلَا يَخْلُو رَجُلٌ بِامْرَأَةٍ<br>لَيْسَتْ مِنْهُ بِمَحْرَمٍ", "wa lâ yakhloû rajouloun bi-mra’atin laysat minhou bi-mahram", "« L'homme n'aura pas de tête à tête »")], [
- "Une dernière règle de pudeur.",
- "Un homme et une femme qui ne sont ni mariés, ni de la même famille proche, ne s'isolent pas ensemble.",
- "On laisse la porte ouverte, ou l'on reste là où il y a du monde."]),
-] + fin(41, 5, "رِسَالَة, chapitre 41, p. 127-129", [
- ("Quelle chaussure met-on en premier ?", "La droite", "Quelle chaussure met-on en premier ?", "La droite."),
- ("Un homme peut-il porter une bague en or ?", "Non", "Un homme peut-il porter une bague en or ?", "Non. En argent, oui."),
- ("Teindre ses cheveux au henné ?", "C'est permis", "Peut-on colorer ses cheveux avec du henné ?", "Oui, c'est permis.")],
- [("Se couper les ongles avant vendredi", "Coupe-toi les ongles avant vendredi."),
-  ("Commencer par la droite, toute la semaine", "Et toute la semaine, mets ta chaussure droite en premier.")],
- ("Chapitre 42 : bien manger et bien boire", "Dans la leçon quarante-deux, nous passerons à table."), "رِسَالَة, chapitres 41 et 42, p. 127-130")
-SOURCES = sources("chapitre 41", ["وَلَا بَأْسَ بِالأَخْذِ مِنْ طُولِهَا إِذَا طَالَتْ كَثِيرًا", "وَيُنْهَى النِّسَاءُ عَنْ وَصْلِ الشَّعْرِ وَعَنِ الوَشْمِ"])
-RELECTEUR = '''- **À vérifier en priorité, le livre dit autre chose** : d'après le livre (p. 127), l'excision des filles est « recommandable ». La leçon dit le contraire : c'est dangereux, et interdit par la loi. C'est un écart voulu.
-- **Aussi laissé de côté** : le livre dit que la femme ne sort que voilée, et pour un motif important. La leçon dit seulement : « quand elle sort, elle se couvre ». Le mot « voile », et ce qu'il doit couvrir, ne sont pas précisés. À valider.
-- La circoncision pour un converti adulte, et le tatouage d'avant (« ta prière est valable ») ne sont pas dans ce chapitre.
-- La bague : le livre préfère la main gauche, et déconseille le fer. La leçon ne le dit pas.
-- Non repris : la musique aux fêtes, le hammam, les images sur les murs, et les tissus mélangés avec de la soie.''' + REGLES
+ ("Le repentir, en arabe ?", "التَّوْبَة", "Comment s'appelle le repentir, en arabe ?", "C'est التَّوْبَة.")],
+ [("Faire une bonne action en secret", "Fais une bonne action, et ne le dis à personne."),
+  ("Réparer une faute, même petite", "Et répare une faute, même toute petite.")],
+ ("Chapitre 41 : la propreté du corps et les habits", "Dans la leçon quarante-deux, nous parlerons de la propreté du corps, et des habits."), "رِسَالَة, chapitres 40 et 41, p. 124-130")
+SOURCES = sources("chapitre 40", ["وَالتَّوْبَةُ فَرِيضَةٌ مِنْ كُلِّ ذَنْبٍ مِنْ غَيْرِ إِصْرَارٍ", "وَحَرَّمَ اللَّهُ سُبْحَانَهُ شُرْبَ الخَمْرِ قَلِيلَهَا وَكَثِيرَهَا"])
+RELECTEUR = '''- **À vérifier en priorité** : la musique. Le livre (p. 126) interdit d'écouter la musique et le chant profanes. La leçon n'en parle pas, car la question demande du détail. Faut-il l'ajouter ?
+- Le livre (p. 123) dit dans quels cas le sang d'un musulman peut être versé. La leçon n'en parle pas (voir la leçon 38).
+- « Des choses qui nous font du mal », le loto, les paris, les drogues, le médecin, « on la cache un peu » et « ta faute n'est jamais plus grande que Son pardon » sont de nous.
+- La viande de cheval, d'âne et de mulet est interdite d'après le livre (p. 125) : la leçon ne le dit pas. Faut-il l'ajouter ?
+- Baisser le regard (p. 123) n'est pas traité.''' + REGLES

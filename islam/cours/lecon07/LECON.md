@@ -1,4 +1,4 @@
-# Leçon 7 : Le grand lavage
+# Leçon 7 : Les ablutions, geste par geste
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
@@ -6,176 +6,211 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette septième leçon.
 
-Dans la leçon six, tu as appris l'ablution. On y lave certaines parties du corps. Aujourd'hui, tu vas apprendre un autre lavage. Cette fois, on lave tout le corps.
+Avant de prier, on se lave. Mais on ne le fait pas n'importe comment. Aujourd'hui, nous apprenons les ablutions ensemble : sept gestes, dans l'ordre. À la fin de la leçon, tu sauras les faire.
 
 
 ### 1. Rappel
 
 **Rappel de la leçon 6**
 
-D'abord, deux questions sur la leçon précédente. Que veut dire le mot الوُضُوء ? [silence 4 s] L'ablution. Et quel est le premier geste des ablutions ? [silence 4 s] Se laver les mains, trois fois.
+D'abord, deux questions sur la leçon précédente. Que veut dire le mot الطَّهَارَة ? [silence 4 s] La pureté. Et que fait-on après un sommeil profond ? [silence 4 s] On refait l'ablution.
 
-*Source : رِسَالَة, chapitre 4, p. 26*
+*Source : رِسَالَة, chapitres 2 et 3, p. 22-24*
 
 
-### 2. Qu'est-ce que c'est ?
+### 2. Se nettoyer d'abord
 
 **Le mot à retenir**
 
-Le mot de cette leçon est الغُسْل. C'est le grand lavage : on lave tout son corps avec de l'eau, pour pouvoir prier. Écoute, puis répète : الغُسْل. [silence 3 s] Encore une fois : الغُسْل. [silence 3 s]
+Voici le mot de la leçon : الوُضُوء. C'est l'ablution. On se lave avec de l'eau, dans un ordre précis, avant de prier. Écoute, puis répète : الوُضُوء. [silence 3 s] Encore une fois : الوُضُوء. [silence 3 s]
 
-*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 5*
+*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 4*
 
+**Après les toilettes**
 
-### 3. Quand ?
+Deuxième partie. Tu es allé aux toilettes ? Nettoie-toi d'abord. Ce nettoyage ne fait pas partie de l'ablution. Mais il est obligatoire d'enlever ce qui est sale, pour ne pas prier avec un corps sale. Ici, pas besoin d'intention. C'est pareil quand tu laves un vêtement sale.
 
-**Quand est-il obligatoire ?**
+*Source : رِسَالَة, chapitre 4, p. 25. Trad. L. Bercher, revue par M. Zawi*
 
-Troisième partie. Quand faut-il faire ce grand lavage ? Dans trois cas. À chaque fois, c'est obligatoire. Voyons-les un par un.
+**Comment se nettoyer ?**
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+D'abord, lave ta main gauche. Lave l'endroit par où sort l'urine. Ensuite, essuie le derrière, avec de la terre sèche ou autre chose, ou avec ta main. Puis lave cette main. Enfin, lave le derrière, en faisant couler l'eau sans t'arrêter. Frotte bien, jusqu'à ce que ce soit propre. Tu n'as pas à laver l'intérieur.
 
-**Première cause : la souillure majeure**
+*Source : رِسَالَة, chapitre 4, p. 25. Trad. L. Bercher, revue par M. Zawi*
 
-Le premier cas s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme. Après une relation intime, on fait le grand lavage, même si aucun liquide n'est sorti. On le fait aussi après la sortie du liquide qui vient au moment du plus grand plaisir. Éveillé ou endormi, homme ou femme, c'est la même règle.
+**Avec des pierres, ou après un gaz**
 
-*Source : رِسَالَة, chapitre 2, p. 22-23. Trad. L. Bercher, revue par M. Zawi*
+On peut aussi se nettoyer avec trois pierres, sans eau. C'est valable, si la dernière reste propre. Mais l'eau nettoie mieux, et les savants la préfèrent. Et après un simple gaz ? On ne se nettoie pas. On refait seulement l'ablution.
 
-**Deuxième cause : les règles**
-
-Le deuxième cas, c'est الحَيْضَة : les règles de la femme. Comment sait-elle que c'est fini ? Il y a deux signes. Elle voit un liquide presque blanc. Ou bien il n'y a plus rien : c'est sec. Dès qu'elle voit l'un de ces deux signes, elle se lave. Même si c'est après un jour, ou après une heure.
-
-*Source : رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi*
-
-**Et si le sang revient ?**
-
-Et si le sang revient ? Alors, elle ne prie pas. Quand le sang s'arrête, elle se lave, et elle prie. Et s'il ne s'arrête pas ? Elle attend quinze jours. Après ces quinze jours, elle se lave, elle jeûne et elle prie.
-
-*Source : رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi*
-
-**Troisième cause : après un accouchement**
-
-Le troisième cas, c'est النِّفَاس : le sang qui vient après un accouchement. Dès que ce sang s'arrête, même très vite, la femme se lave, et elle prie. Et s'il continue ? Elle attend soixante jours, puis elle se lave.
-
-*Source : رِسَالَة, chapitre 2, p. 23. Trad. L. Bercher, revue par M. Zawi*
-
-**Pour celui qui vient de se convertir**
-
-Et toi, qui viens de te convertir ? Bienvenue ! Toi aussi, tu fais ce grand lavage. C'est obligatoire.
-
-*Source : رِسَالَة, chapitre 40, p. 120. Trad. L. Bercher, revue par M. Zawi*
-
-**D'autres moments**
-
-On se lave aussi à d'autres moments. Pour la prière du vendredi, le livre dit d'abord qu'il est obligatoire. Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète. Et pour les deux fêtes, il est recommandé. Mais il n'est pas obligatoire.
-
-*Source : رِسَالَة. Chapitre 40, texte arabe : سُنَّة. La traduction Bercher écrit : « pratique traditionnelle »*
+*Source : رِسَالَة, chapitre 4, p. 25. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Les gestes
+### 3. Les gestes
 
-**1. Se préparer**
+**Deux sortes de gestes**
 
-Quatrième partie : les gestes. Il y a sept étapes. Avant tout, il y a l'intention, dans ton cœur. Aucun acte ne vaut sans elle. Première étape : lave ce qui est sale, sur tes parties intimes, ou ailleurs sur ton corps.
+Troisième partie : les gestes. Est-ce qu'ils sont tous obligatoires ? Non. Se laver les mains au début, se rincer la bouche, laver le nez et passer les mains sur les oreilles, c'est une سُنَّة. Le reste est obligatoire : le visage, les bras, la tête et les pieds.
 
-*Source : رِسَالَة, chapitre 1, p. 20, et chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 25-26. Texte arabe : سُنَّة. La traduction Bercher écrit : « d'obligation traditionnelle »*
 
-**2. Faire l'ablution**
+**Avant de commencer**
 
-Deuxième étape : l'ablution. Fais les gestes que tu as appris dans la leçon six. Et les pieds ? Tu as le choix : tu les laves maintenant, ou à la fin.
+Faut-il dire بِسْمِ اللَّهِ avant de commencer ? Certains savants le demandent. D'autres ne l'approuvent pas. Pose l'eau à ta droite : c'est plus facile pour la prendre.
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**3. La racine des cheveux**
+**1. Les mains**
 
-Troisième étape : les cheveux. Plonge tes deux mains dans l'eau, et retire-les sans prendre d'eau. Tes mains sont mouillées. Passe-les à la racine de tes cheveux, là où le cheveu sort de la peau.
+Premier geste : les mains. Lave-les trois fois. Fais-le avant de les plonger dans le récipient, là où se trouve l'eau. [silence 1.6 s]
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**4. L'eau sur la tête**
+**2. La bouche**
 
-Quatrième étape : la tête. Prends de l'eau avec tes mains, verse-la sur ta tête, et lave-la. Fais-le trois fois.
+Deuxième geste : la bouche. Prends de l'eau dans ta main, et rince ta bouche trois fois. Tu peux prendre l'eau en une seule fois, ou en trois fois. C'est comme tu veux. Et si tu frottes tes dents avec ton doigt, c'est encore mieux.
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**4. Et pour la femme ?**
+**2. Puis le nez**
 
-La femme fait la même chose. Elle rassemble ses cheveux et elle les noue, pour que l'eau arrive jusqu'à la peau. Et si elle a des tresses ? Elle n'est pas obligée de les défaire.
+Ensuite, le nez. Aspire l'eau par le nez, puis souffle pour la faire sortir. Trois fois, là aussi. Pose la main sur ton nez, comme quand tu te mouches. Pour la bouche et le nez, moins de trois fois, c'est valable aussi. Mais trois fois, c'est mieux.
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**5. Le corps**
+**3. Le visage**
 
-Cinquième étape : le corps. Fais couler l'eau sur ton côté droit. Puis sur ton côté gauche. [silence 1.8 s]
+Troisième geste : le visage. Porte l'eau à ton visage, et lave-le trois fois. De haut en bas : depuis l'endroit où poussent les cheveux, jusqu'au bout du menton. Et sur les côtés : toute la partie entre la mâchoire et les tempes. Les tempes sont entre les yeux et les oreilles. [silence 1.6 s]
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**6. Frotter**
+**3. Sur le visage, n'oublie pas**
 
-Sixième étape : frotter. Juste après avoir versé l'eau, frotte tout ton corps avec tes deux mains. Tu n'es pas sûr que l'eau ait touché un endroit ? Mouille-le, et frotte-le encore.
+Passe aussi tes mains sur tes paupières, sur les plis de ton front, et sous le bout de ton nez. Tu as une barbe ? Remue-la avec tes mains, pour que l'eau entre dedans. Tu n'es pas obligé d'y passer les doigts.
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**7. Les endroits cachés**
+**4. Le bras droit**
 
-Septième étape : les endroits cachés. L'eau n'y arrive pas toujours. Lave et frotte ton nombril, au milieu du ventre. Le dessous du menton. Et si tu as une barbe, passe tes doigts dedans. Les aisselles, sous les bras. Le dessous des genoux. Et le dessous des pieds. N'oublie pas les plis du corps, entre les fesses et en haut des cuisses. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.
+Quatrième geste : la main et le bras. On commence par la droite. Verse de l'eau sur ta main droite, et frotte-la avec ta main gauche. Fais-le trois fois, ou deux fois. Passe aussi les doigts d'une main entre ceux de l'autre, en frottant. [silence 1.6 s]
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
 
-**Et l'ablution ?**
+**4. Le bras gauche**
 
-Et si tu fais seulement le grand lavage, sans l'ablution ? C'est valable, et cela suffit. Mais il vaut mieux faire aussi l'ablution, comme je viens de te le montrer.
+Fais la même chose à gauche. Jusqu'où faut-il aller ? Jusqu'aux coudes, et tu laves aussi les coudes. Il existe un autre avis, sans les coudes. Mais il est plus sûr de les laver.
 
-*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 4, p. 26. Trad. L. Bercher, revue par M. Zawi*
+
+**5. La tête**
+
+Cinquième geste : la tête. Attention, ici, on ne lave pas. On passe seulement ses mains mouillées. Pose tes deux mains sur le devant de la tête, là où commencent les cheveux. Fais-les glisser vers l'arrière, jusqu'à la nuque. Puis ramène-les là où tu as commencé. [silence 2 s]
+
+*Source : رِسَالَة, chapitre 4, p. 26-27. Trad. L. Bercher, revue par M. Zawi*
+
+**5. La tête : plus simple, et pour la femme**
+
+Tu fais autrement ? C'est valable, si tes mains passent sur toute la tête. Mais la première façon est meilleure. La femme fait la même chose. Elle passe aussi ses mains sur les cheveux qui tombent sur ses tempes, mais pas sur le tissu qui les couvre. Et quand elle ramène ses mains vers l'avant, elle les glisse sous ses tresses.
+
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
+
+**6. Les oreilles**
+
+Sixième geste : les oreilles. Verse de l'eau sur tes deux index et tes deux pouces. Puis passe-les sur tes oreilles : à l'extérieur, et à l'intérieur. [silence 1.6 s]
+
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
+
+**7. Le pied droit**
+
+Septième et dernier geste : les pieds. On commence par le pied droit. Avec la main droite, verse de l'eau sur ton pied. Avec la main gauche, frotte-le petit à petit, mais en entier. Et cela, trois fois. [silence 1.8 s]
+
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
+
+**7. Les orteils et les talons**
+
+Tu peux passer tes doigts entre tes orteils, les doigts de pied. Ce n'est pas obligatoire, mais c'est mieux. Et n'oublie pas les talons ! Frotte aussi le tendon d'Achille, juste au-dessus du talon. Le Prophète nous a mis en garde contre des talons mal lavés. Alors, si ta peau est dure ou fendue, frotte plus fort.
+
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
+
+**7. Le pied gauche**
+
+Fais la même chose avec le pied gauche. [silence 1.8 s]
+
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Après les gestes
+
+**Trois fois, ou moins ?**
+
+Quatrième partie : après les gestes. Tu connais maintenant les sept gestes. Faut-il toujours laver trois fois ? Trois fois, c'est le maximum. Et si tu te laves moins de trois fois ? C'est valable, si tu le fais parfaitement.
+
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi*
+
+**La parole d'après**
+
+Tu as fini de te laver ? Lève les yeux vers le ciel. Il te reste une belle parole à dire : la شَهَادَة, le témoignage du musulman. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. [silence 10 s] Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé. Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.
+
+*Source : رِسَالَة, chapitre 4, p. 27. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)*
+
+**Une demande à Dieu**
+
+Tu peux ajouter une demande à اللَّه, سُبْحَانَهُ وَتَعَالَى. Certains savants la recommandent. Écoute. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ. Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. » Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.
+
+*Source : رِسَالَة, chapitre 4, p. 27-28. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)*
+
+**Pour qui, et pourquoi ?**
+
+Tu ne te laves pas seulement pour être propre. Tu te laves pour Dieu, parce qu'il nous l'a demandé. Et tu espères qu'il acceptera, qu'il te récompensera, et qu'il effacera tes fautes. Dis-toi que tu te prépares à parler à ton Seigneur, et à te tenir devant lui. Plus ton intention est bonne, plus ce que tu fais est bien fait.
+
+*Source : رِسَالَة, chapitre 4, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 5. Pratique et révision
 
 **On recommence ensemble**
 
-Cinquième partie : reprenons tout, dans l'ordre. D'abord, je lave ce qui est sale. Je fais l'ablution. [silence 1.6 s] Je frotte la racine des cheveux. [silence 1.6 s] Je verse l'eau sur la tête, trois fois. [silence 1.6 s] Le côté droit, puis le côté gauche. [silence 2 s] Je frotte tout le corps. [silence 1.6 s] Je n'oublie pas les endroits cachés. [silence 1.6 s] Et mes pieds, si je ne les ai pas encore lavés. [silence 1.8 s]
+Cinquième partie. À toi de jouer ! Fais tous les gestes avec moi, dans l'ordre. Je me lave les mains. [silence 2.5 s] La bouche, puis le nez. [silence 2.5 s] Le visage, en entier. [silence 2.5 s] Les bras, jusqu'aux coudes : le droit, puis le gauche. [silence 2.5 s] La tête, puis les oreilles. [silence 2.5 s] Et les pieds : le droit, puis le gauche. [silence 2.5 s]
 
-*Source : رِسَالَة, chapitre 5, p. 28. Dessins d'après Healthicons, Font Awesome, Game-icons*
+*Source : رِسَالَة, chapitre 4, p. 25-27. Dessins d'après Healthicons, Font Awesome, Game-icons*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Que veut dire le mot الغُسْل ? [silence 4 s] Le grand lavage. Deuxième question. Combien de fois verse-t-on l'eau sur la tête ? [silence 4 s] Trois fois. Troisième question. Par quel côté du corps commence-t-on ? [silence 4 s] Par le côté droit.
+Terminons par trois questions. Première question. Que veut dire le mot الوُضُوء ? [silence 4 s] L'ablution. Deuxième question. Jusqu'où lave-t-on les bras ? [silence 4 s] Jusqu'aux coudes inclus. Troisième question. Lave-t-on la tête ? [silence 4 s] Non. On y passe seulement les mains mouillées.
 
-*Source : Réponses : رِسَالَة, chapitre 5, p. 28*
+*Source : Réponses : رِسَالَة, chapitre 4, p. 26-27*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Regarde encore une fois les sept étapes, avec les dessins. Et retiens le mot الغُسْل. Dans la leçon huit, nous verrons ce que l'on fait quand on n'a pas d'eau. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Entraîne-toi aux ablutions, en suivant la vidéo. Et retiens le mot الوُضُوء. Dans la leçon huit, nous parlerons du grand lavage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 5 et 6, p. 28-29. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 4 et 5, p. 25-28. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 5**
-> أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً
-> ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ
-> فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ
-> ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ
-> ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ
-> وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ
-
-**Risâla, chapitre 40**
-> وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ
-> وَغُسْلُ الجُمُعَةِ سُنَّةٌ
+**Risâla, chapitre 4**
+> وَلَيْسَ الِاسْتِنْجَاءُ مِمَّا يَجِبُ أَنْ يُوصَلَ بِهِ الوُضُوءُ
+> فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ
+> فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا
+> فَيُمَضْمِضُ فَاهُ ثَلَاثًا
+> ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا
+> يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا
+> ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ
+> ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ
+> ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ
+> ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا
+> ثُمَّ يَغْسِلُ رِجْلَيْهِ
+> أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
+> اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ
 
 ## À demander au relecteur
 
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- **À vérifier en priorité, car c'est de la pratique** : l'ordre des étapes. Le découpage en sept étapes est de nous ; l'ordre est celui du livre.
-- Les causes sont dites clairement et avec pudeur, à la demande du propriétaire de la chaîne : « une relation intime » est dit avec nos mots, car le livre emploie des mots plus crus ; le reste cite le livre (p. 22-23). Est-ce assez clair pour un adulte converti ?
-- Les règles : le livre dit que la femme se lave dès le signe de la fin, « après un jour, deux jours ou une heure ». La leçon cite cette phrase. La durée de quinze jours, puis de soixante jours après un accouchement, est celle du livre. Faut-il parler de la durée habituelle de chaque femme, que donnent d'autres livres ?
-- Le livre cite aussi la fin du sang hors règles (اسْتِحَاضَة) ; la note 4 dit que ce point est discuté. La leçon ne le dit pas. Convient-il ?
-- Une règle du livre n'est pas dite, par pudeur : l'homme évite de se toucher le sexe avec la paume pendant le lavage, sinon il refait l'ablution (p. 28). Faut-il l'ajouter ?
-- Le lavage du vendredi : le chapitre 15 le dit obligatoire (وَاجِب), le chapitre 40 le dit traditionnel (سُنَّة). La leçon cite les deux. Convient-il ?
-- Le nouveau converti : le livre donne pour raison qu'il est en état de جَنَابَة. La leçon ne donne pas cette raison. Faut-il la dire ?
-- L'intention vient du chapitre 1 : le chapitre 5 ne la répète pas. Est-elle bien placée ?
-- Les dessins : la silhouette des côtés droit et gauche est vue de dos. La partie dorée est-elle juste ?
+- **Décision du propriétaire** : après les ablutions, on garde la forme longue de la shahada, car c'est celle du livre.
+- **À vérifier en priorité, car c'est de la pratique** : l'ordre des gestes. Le découpage en sept gestes est de nous ; l'ordre est celui du livre.
+- Se nettoyer après les toilettes : dit simplement, sans dessin. Est-ce assez clair ?
+- « Les mains au début » sont une sunna. La note 3 de la page 26 dit que le deuxième et le troisième lavage sont seulement recommandés. La leçon ne le dit pas.
+- « Le Prophète nous a mis en garde contre des talons mal lavés » : nos mots pour le hadith cité dans le livre, p. 27.
+- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

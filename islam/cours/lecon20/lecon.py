@@ -1,83 +1,80 @@
 # Leçon 20. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 20, "La prière du vendredi"
-PLAN = ['Rappel', 'Une prière à part', 'Se préparer', 'À la mosquée', 'Et en cas de danger ?']
-C = "رِسَالَة, chapitre 15, p. %s. " + B
-T = debut(20, "vingtième", "La prière du vendredi", "chapitres 15 et 16", [
- f"Une fois par semaine, les musulmans se rassemblent pour prier {DIEU}, tous ensemble.",
- "C'est le vendredi. Aujourd'hui, tu vas savoir comment te préparer, et ce qui se passe à la mosquée."]) + [
-rappel(20, "رِسَالَة, chapitre 14, p. 46", [
+NUMERO, TITRE = 20, "La prosternation du Coran, et la prière en voyage"
+PLAN = ['Rappel', 'La prosternation du Coran', 'Comment la faire', 'La prière en voyage', 'Quand raccourcir']
+C13, C14 = "رِسَالَة, chapitre 13, p. %s. " + B, "رِسَالَة, chapitre 14, p. %s. " + B
+T = debut(20, "vingtième", "Le Coran, et le voyage", "chapitres 13 et 14", [
+ f"Certains versets du Coran nous invitent à nous prosterner devant {DIEU}, à l'instant même.",
+ "Voyons cela. Puis tu apprendras à prier en voyage, car la prière devient plus courte."]) + [
+rappel(20, "رِسَالَة, chapitre 12, p. 41-44", [
+ ("Quand rattraper une prière oubliée ?", "Dès que l'on s'en souvient", "Quand rattrapes-tu une prière oubliée ?", "Dès que tu t'en souviens."),
+ ("Peut-on prier assis ?", "Oui, quand on est malade", "Quand peut-on faire sa prière assis ?", "Quand on est malade, et que l'on ne peut pas rester debout.")]),
+tb(2, "Onze endroits dans le Coran", C13 % 45, [
+ cit(1, "وَسُجُودُ القُرْآنِ إِحْدَى عَشْرَةَ سَجْدَةً", "wa soujoûdou l-qour’âni ihdâ ‘achrata sajda", "« La récitation du Coran comporte onze prosternations »")], [
+ "Deuxième partie. Quand on récite le Coran, on rencontre des versets qui parlent de prosternation.",
+ "À ces endroits, on s'arrête, et on se prosterne une fois. Dans l'école malikite, il y en a onze.",
+ "Il existe un autre avis : d'autres écoles en comptent davantage.",
+ "Dans beaucoup de Corans, un petit signe les montre, au bord de la page."]),
+tb(2, "Un exemple", "Coran, sourate 7, verset 206, cité dans la رِسَالَة, chapitre 13, p. 45. " + B, [
+ verset(0, "7:206", "وَيُسَبِّحُونَهُ وَلَهُ يَسْجُدُونَ", "wa yousabbihoûnahou wa lahou yasjoudoûn", "« et ils proclament Sa gloire et se prosternent devant Lui »", "وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسۡجُدُونَ")], [
+ "Voici le premier endroit. C'est le tout dernier verset de la sourate sept.",
+ "Il parle des anges : ils disent la gloire de Dieu, et se prosternent devant lui.",
+ "Alors, celui qui récite se prosterne aussi."]),
+tb(3, "Une seule prosternation", C13 % 46, [
+ geste(1, "وَلَا يَسْجُدُ السَّجْدَةَ فِي التِّلَاوَةِ<br>إِلَّا عَلَى وُضُوءٍ وَيُكَبِّرُ لَهَا وَلَا يُسَلِّمُ مِنْهَا", "wa lâ yasjoudou s-sajdata fi t-tilâwati illâ ‘alâ woudoû’in wa youkabbirou lahâ wa lâ yousallimou minhâ", "« mais il ne dira pas le salut final après »"),
+ pt(2, "« il est préférable » de dire aussi le takbîr en se relevant")], [
+ "Troisième partie. Comment faire ?",
+ "Il faut avoir ses ablutions. Tu dis اللَّهُ أَكْبَرُ, et tu te prosternes une seule fois.",
+ "Tu te relèves en disant encore اللَّهُ أَكْبَرُ, c'est mieux. Et c'est fini : il n'y a pas de salut."], [["sujud", 0]]),
+tb(3, "Pendant la prière, et en dehors", C13 % 46, [
+ pt(0, "« au cours d'une prière obligatoire ou surérogatoire »"),
+ pt(1, "Après l'aube : « tant que la lumière du jour n'a pas encore apparu »"),
+ pt(2, "Après « le ʿaṣr » : tant que le soleil « n'a pas commencé à pâlir »")], [
+ "Tu peux la faire pendant ta prière, si tu récites un de ces versets, ou en dehors.",
+ "Après la prière de l'aube, tu la fais tant qu'il ne fait pas encore clair.",
+ "Après celle de l'après-midi, tu la fais tant que le soleil n'a pas pâli."]),
+tb(4, "La prière devient plus courte", C14 % 46, [
+ cit(1, "فَعَلَيْهِ أَنْ يَقْصُرَ الصَّلَاةَ<br>فَيُصَلِّيهَا رَكْعَتَيْنِ إِلَّا المَغْرِبَ", "fa-‘alayhi an yaqsoura s-salâta fa-yousallîhâ rak‘atayni illa l-maghrib", "Il « devra écourter la prière et la faire en deux rak'a-s, sauf pour celle du maġrib »")], [
+ "Quatrième partie. Tu pars loin de chez toi.",
+ "Les prières de quatre tours n'en ont plus que deux. C'est un allègement pour le voyageur."], [["route", 0]]),
+tb(4, "Ce qui change, ce qui ne change pas", "Résumé de la leçon. رِسَالَة, chapitre 14, p. 46", [
+ lig(0, "الظُّهْر", "adh-dhouhr", "Midi", "4 tours : on en fait 2"),
+ lig(0, "العَصْر", "al-‘asr", "L'après-midi", "4 tours : on en fait 2"),
+ lig(0, "العِشَاء", "al-‘ichâ’", "La nuit", "4 tours : on en fait 2"),
+ lig(1, "المَغْرِب", "al-maghrib", "Le coucher du soleil", "3 tours, comme d'habitude"),
+ lig(2, "الصُّبْح", "as-soubh", "L'aube", "2 tours, comme d'habitude")], [
+ "Midi, l'après-midi et la nuit : deux tours au lieu de quatre.",
+ "Le coucher du soleil garde ses trois tours.",
+ "Et l'aube garde ses deux tours."]),
+tb(4, "Quelle distance ?", C14 % 46, [
+ cit(1, "وَمَنْ سَافَرَ مَسَافَةَ أَرْبَعَةِ بُرُدٍ<br>وَهِيَ ثَمَانِيَةٌ وَأَرْبَعُونَ مِيلًا", "wa man sâfara masâfata arba‘ati bouroudin wa hiya thamâniyatoun wa arba‘oûna mîlâ", "« quatre barīd », « soit quarante-huit milles »"),
+ pt(2, "Aujourd'hui : environ 80 kilomètres")], [
+ "Pas pour un petit trajet. Il faut un vrai voyage.",
+ "Autrefois, on comptait quarante-huit milles.",
+ "Aujourd'hui, on dit environ quatre-vingts kilomètres."]),
+tb(5, "Quand commencer, quand finir", C14 % 46, [
+ cit(1, "وَلَا يَقْصُرُ حَتَّى يُجَاوِزَ بُيُوتَ المِصْرِ<br>وَتَصِيرَ خَلْفَهُ", "wa lâ yaqsourou hattâ youjâwiza bouyoûta l-misri wa tasîra khalfah", "« après avoir dépassé les maisons de l'agglomération et les avoir laissées derrière soi »")], [
+ "Cinquième partie. À partir de quand raccourcir ?",
+ "Pas à la maison. Tu commences quand tu as quitté ta ville, et que ses maisons sont derrière toi.",
+ "Et tu reprends la prière complète quand tu reviens, tout près de chez toi."]),
+tb(5, "Si tu restes quatre jours", C14 % 46, [
+ cit(1, "وَإِنْ نَوَى المُسَافِرُ إِقَامَةَ أَرْبَعَةِ أَيَّامٍ بِمَوْضِعٍ", "wa in nawa l-mousâfirou iqâmata arba‘ati ayyâmin bi-mawdi‘", "« Le voyageur qui a projeté de séjourner quatre jours en un endroit donné »… « fera les prières complètes »")], [
+ "Tu arrives, et tu as prévu de rester.",
+ "Si tu restes quatre jours ou plus au même endroit, tu pries comme chez toi, avec tous les tours.",
+ "Si tu restes moins, tu continues à raccourcir.",
+ "Un exemple. Tu pars deux jours dans une ville lointaine : tu raccourcis. Tu pars dix jours : tu pries en entier sur place, et tu raccourcis seulement sur la route."]),
+] + fin(20, 5, "رِسَالَة, chapitres 13 et 14, p. 45-46", [
+ ("Prosternation du Coran : y a-t-il un salut à la fin ?", "Non", "Après la prosternation du Coran, y a-t-il un salut ?", "Non, pas de salut."),
  ("En voyage, combien de tours à midi ?", "Deux", "En voyage, combien de tours a la prière de midi ?", "Deux tours."),
- ("Chez soi, peut-on raccourcir ?", "Non, il faut avoir quitté sa ville", "Peut-on raccourcir la prière avant de quitter sa ville ?", "Non. Il faut avoir laissé les maisons derrière soi.")]),
-tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 15, p. 47", [
- lig(1, "الجُمُعَة", "al-joumou‘a", "Le vendredi", "et la prière de ce jour"),
- lig(2, "الخُطْبَة", "al-khoutba", "Le discours", "que l'imam fait avant la prière"), rep(4)], [
- "Deuxième partie. Le vendredi, à midi, la prière est différente.",
- ("Elle s'appelle الجُمُعَة.", .7),
- ("L'imam parle d'abord aux gens. Ce discours s'appelle الخُطْبَة.", .7),
- "Ensuite, on prie deux tours, au lieu des quatre de midi.",
- ("Répète : الجُمُعَة.", 3.0), ("الخُطْبَة.", 3.0)]),
-tb(2, "C'est une obligation", C % 47, [
- cit(1, "وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ", "wa s-sa‘you ila l-joumou‘ati farîda", "« C'est une obligation divine que de se hâter vers la prière du vendredi »"),
- pt(1, "Elle se fait « dans un groupe de fidèles »")], [
- "Aller à cette prière, ce n'est pas un choix : c'est une obligation.",
- "Et on ne la fait pas seul chez soi. Elle se fait en groupe, avec un imam."]),
-tb(2, "Pour qui ?", C % 47, [
- cit(1, "وَلَا تَجِبُ عَلَى مُسَافِرٍ", "wa lâ tajibou ‘alâ mousâfir", "« elle n'est pas obligatoire pour le voyageur »"),
- pt(2, "« ni pour la femme, ni pour l'impubère »"),
- pt(3, "« Les femmes se placeront derrière les rangs des hommes »")], [
- "Elle est obligatoire pour l'homme adulte qui habite la ville, ou tout près.",
- "Elle n'est pas obligatoire pour le voyageur.",
- "Ni pour la femme, ni pour l'enfant. Ils font alors la prière de midi, comme les autres jours.",
- "Mais si une femme vient, elle prie avec les autres, derrière les hommes, et sa prière compte."]),
-tb(3, "Se laver", C % 47, [
- geste(1, "وَالغُسْلُ لَهَا وَاجِبٌ", "wa l-ghouslou lahâ wâjib", "« Le lavage est obligatoire pour cette prière »")], [
- "Troisième partie. On se prépare avant de partir.",
- "On fait d'abord le grand lavage, celui de la leçon sept. Il est obligatoire pour cette prière.",
- "Il existe un autre avis : beaucoup de savants le disent très recommandé, mais pas obligatoire."], [["corps", 0]]),
-tb(3, "Se faire beau", C % 47, [
- cit(0, "وَلْيَتَطَيَّبْ لَهَا وَيَلْبَسْ أَحْسَنَ ثِيَابِهِ", "wa l-yatatayyab lahâ wa yalbas ahsana thiyâbih", "« se parfumer à cette intention et de revêtir ses plus beaux vêtements »")], [
- "Ensuite, on se parfume, et on met ses plus beaux vêtements.",
- "Chaque vendredi, c'est un peu comme une fête.",
- "Et pour l'heure ? On part vers midi, quand il fait chaud, et non tôt le matin."]),
-tb(4, "Quand l'appel commence", C % 47, [
- cit(0, "وَيَحْرُمُ حِينَئِذٍ البَيْعُ", "wa yahroumou hîna’idhini l-bay‘", "« toute vente devient illicite ainsi que tout ce qui peut détourner de se hâter vers cette prière »")], [
- "Quatrième partie. L'imam s'assoit, et l'appel à la prière commence.",
- "À ce moment, on arrête tout : on ne vend plus, on n'achète plus. On va prier.",
- "Le travail attendra une heure."], [["minaret", 0]]),
-tb(4, "Écouter le discours", C % 47, [
- cit(1, "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ", "wa younsitou li-l-imâmi fî khoutbatih", "« On doit écouter attentivement l'imam qui fait son prône et les fidèles lui feront face »"),
- pt(3, "« s'asseoir au début et au milieu »")], [
- "L'imam se lève, et il parle.",
- "Tu te tournes vers lui, et tu écoutes en silence. On ne discute pas avec son voisin.",
- "Le téléphone, lui aussi, se tait.",
- "Au milieu, l'imam s'assoit un petit moment, puis il reprend."]),
-tb(4, "Prier deux tours", C % 47, [
- cit(1, "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ<br>يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ", "wa yousalli l-imâmou rak‘atayni yajharou fîhimâ bi-l-qirâ’a", "« L'imam fait deux rak'a-s dans lesquelles il fait à voix haute les récitations coraniques »"),
- pt(3, "Il est préférable « que le fidèle se retire après avoir achevé cette prière »")], [
- "Le discours est fini. On se lève pour prier.",
- "Deux tours seulement, et l'imam récite à voix haute. Tu l'écoutes, comme dans la leçon seize.",
- "Souvent, il récite la sourate soixante-deux, qui porte le nom du vendredi.",
- "Après, on rentre chez soi. Les prières en plus se font plutôt à la maison."]),
-tb(5, "La prière en cas de danger", "رِسَالَة, chapitre 16, p. 48. " + B, [
- cit(2, "صَلَّوْا وُحْدَانًا بِقَدْرِ طَاقَتِهِمْ", "sallaw wouhdânan bi-qadri tâqatihim", "Ils « prieront individuellement, comme ils pourront, à pied ou à cheval »")], [
- "Cinquième partie. Et si l'on est en danger, pendant une guerre par exemple ?",
- "Le groupe se partage en deux : les uns prient, pendant que les autres veillent. Puis ils échangent.",
- "Et si le danger est trop grand, chacun prie seul, comme il peut, même en marchant.",
- "Tu vois combien la prière est importante : même là, on ne l'abandonne pas."]),
-] + fin(20, 5, "رِسَالَة, chapitre 15, p. 47", [
- ("Combien de tours a la prière du vendredi ?", "Deux", "Combien de tours a la prière du vendredi ?", "Deux tours."),
- ("Que fait-on pendant le discours ?", "On écoute en silence", "Que fait-on pendant le discours de l'imam ?", "On écoute en silence."),
- ("Est-elle obligatoire pour le voyageur ?", "Non", "Est-elle obligatoire pour le voyageur ?", "Non.")],
- [("Trouver l'heure du vendredi dans la mosquée la plus proche", "Cherche l'heure de la prière du vendredi dans la mosquée la plus proche."),
-  ("Vendredi : se laver, se parfumer, écouter", "Et vendredi, prépare-toi : lave-toi, parfume-toi, puis écoute.")],
- ("Chapitres 17 à 19 : les deux fêtes, l'éclipse et la pluie", "Dans la leçon vingt et un, nous parlerons des deux grandes fêtes."), "رِسَالَة, chapitres 15 à 19, p. 47-50")
-SOURCES = sources("chapitres 15 et 16")
-RELECTEUR = '''- **À vérifier en priorité** : le grand lavage du vendredi. Le livre écrit « obligatoire » (وَاجِب). Beaucoup de savants malikites l'expliquent comme une sunna très recommandée. La leçon enseigne le livre, puis signale l'autre avis.
-- Le livre dit que la jeune femme ne sort pas pour cette prière. La leçon ne le dit pas : faut-il en parler ? Il parle aussi de l'esclave : la leçon ne le dit pas.
-- « Ils font alors la prière de midi » et « sa prière compte » (la femme qui vient) : la seconde vient du livre, la première est une conséquence.
-- Le livre dit que cette prière demande une ville, un groupe et un discours, et que l'obligation vaut jusqu'à trois milles. La leçon dit « ou tout près ».
-- « On ne discute pas avec son voisin », le téléphone, « un peu comme une fête » et « le travail attendra une heure » sont de nous.
-- Les deux appels du vendredi : le livre raconte leur histoire, la leçon n'en parle pas.
-- La prière du danger est résumée en quelques phrases.''' + REGLES
+ ("Et la prière du coucher du soleil ?", "Trois", "Et celle du coucher du soleil ?", "Trois tours, comme d'habitude.")],
+ [("Chercher un signe de prosternation dans un Coran", "Ouvre un Coran, et cherche un signe de prosternation au bord d'une page."),
+  ("Retenir : en voyage, quatre tours deviennent deux", "Et retiens ceci : en voyage, quatre tours deviennent deux.")],
+ ("Chapitre 15 : la prière du vendredi", "Dans la leçon vingt et un, nous verrons la prière du vendredi."), "رِسَالَة, chapitres 13 à 15, p. 45-47")
+SOURCES = sources("chapitres 13 et 14")
+RELECTEUR = '''- **À vérifier en priorité** : la distance. Le livre dit quarante-huit milles. « Environ 80 kilomètres » est ajouté par nous. Est-ce la bonne conversion ?
+- « Dans beaucoup de Corans, un petit signe les montre » est de nous.
+- Le verset 7:206 parle des anges : le livre ne le dit pas ici, c'est l'explication habituelle du verset. Il est affiché, pas dit en arabe, car nous n'avons pas la récitation.
+- Le livre compte vingt prières ou quatre jours. L'exemple des dix jours est de nous : raccourcir sur la route, prier en entier sur place.
+- Le livre donne aussi les cas de celui qui part ou rentre à la fin d'une heure de prière : la leçon ne les dit pas.
+- Les numéros de versets de l'édition imprimée ne sont pas toujours ceux d'aujourd'hui.''' + REGLES

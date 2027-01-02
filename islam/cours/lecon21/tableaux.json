@@ -1,32 +1,29 @@
 {
- "numero": 21,
- "titre": "Les deux fêtes, l'éclipse et la pluie",
+ "numero": 20,
+ "titre": "La prière du vendredi",
  "plan": [
   "Rappel",
-  "Les deux fêtes",
-  "La prière de la fête",
-  "L'éclipse",
-  "Demander la pluie"
+  "Une prière à part",
+  "Se préparer",
+  "À la mosquée",
+  "Et en cas de danger ?"
  ],
  "recitations": [],
  "phon": {
-  "إِذَا خَسَفَتِ الشَّمْسُ خَرَجَ الإِمَامُ إِلَى المَسْجِدِ": "idhâ khasafati ch-chamsou kharaja l-imâmou ila l-masjid",
-  "الأَضْحَى": "al-adhâ",
+  "الجُمُعَة": "al-joumou‘a",
+  "الخُطْبَة": "al-khoutba",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "الفِطْر": "al-fitr",
   "اللَّه": "Allâh",
-  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
-  "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ": "Allâhou akbar, Allâhou akbar, lâ ilâha illa Llâh, wa Llâhou akbar, Allâhou akbar, wa li-Llâhi l-hamd",
-  "الِاسْتِسْقَاء": "al-istisqâ’",
-  "خَمْسَ تَكْبِيرَاتٍ": "khamsa takbîrât",
   "رِسَالَة": "Risâla",
-  "سَبْعًا قَبْلَ القِرَاءَةِ": "sab‘an qabla l-qirâ’a",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "فَذَبَحَهَا أَوْ نَحَرَهَا لِيَعْلَمَ ذَلِكَ النَّاسُ فَيَذْبَحُونَ بَعْدَهُ": "fa-dhabahahâ aw naharahâ li-ya‘lama dhâlika n-nâsou fa-yadhbahoûna ba‘dah",
-  "وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ": "wa l-ghouslou li-l-‘îdayni hasanoun wa laysa bi-lâzim",
-  "وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ": "wa laysa fîhâ adhânoun wa lâ iqâmatoun fa-yousallî bihim rak‘atayn",
-  "وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا": "wa youstahabbou an yarji‘a min tarîqin ghayri t-tarîqi llatî atâ minhâ",
-  "يَجْعَلُ مَا عَلَى مَنْكِبِهِ الأَيْمَنِ عَلَى الأَيْسَرِ": "yaj‘alou mâ ‘alâ mankibihi l-aymani ‘ala l-aysar"
+  "صَلَّوْا وُحْدَانًا بِقَدْرِ طَاقَتِهِمْ": "sallaw wouhdânan bi-qadri tâqatihim",
+  "وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ": "wa s-sa‘you ila l-joumou‘ati farîda",
+  "وَالغُسْلُ لَهَا وَاجِبٌ": "wa l-ghouslou lahâ wâjib",
+  "وَلَا تَجِبُ عَلَى مُسَافِرٍ": "wa lâ tajibou ‘alâ mousâfir",
+  "وَلْيَتَطَيَّبْ لَهَا وَيَلْبَسْ أَحْسَنَ ثِيَابِهِ": "wa l-yatatayyab lahâ wa yalbas ahsana thiyâbih",
+  "وَيَحْرُمُ حِينَئِذٍ البَيْعُ": "wa yahroumou hîna’idhini l-bay‘",
+  "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ": "wa yousalli l-imâmou rak‘atayni yajharou fîhimâ bi-l-qirâ’a",
+  "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ": "wa younsitou li-l-imâmi fî khoutbatih"
  },
  "tableaux": [
   {
@@ -36,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt et unième leçon"
+     "f": "Bienvenue dans la vingtième leçon"
     }
    ]
   },
@@ -46,15 +43,202 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 21",
-     "x": "Les deux fêtes,<br>l'éclipse et la pluie",
-     "s": "Lecture guidée de la رِسَالَة, chapitres 17 à 19"
+     "n": "Leçon 20",
+     "x": "La prière du vendredi",
+     "s": "Lecture guidée de la رِسَالَة, chapitres 15 et 16"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 20",
+   "h": "Rappel de la leçon 19",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "En voyage, combien de tours à midi ?",
+     "y": "Deux"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Chez soi, peut-on raccourcir ?",
+     "y": "Non, il faut avoir quitté sa ville"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 14, p. 46"
+  },
+  {
+   "p": 2,
+   "h": "Deux mots à retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الجُمُعَة",
+     "f": "Le vendredi",
+     "s": "et la prière de ce jour"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الخُطْبَة",
+     "f": "Le discours",
+     "s": "que l'imam fait avant la prière"
+    },
+    {
+     "t": "rep",
+     "q": 4
+    }
+   ],
+   "s": "Mots tirés du livre, رِسَالَة, chapitre 15, p. 47"
+  },
+  {
+   "p": 2,
+   "h": "C'est une obligation",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ",
+     "f": "« C'est une obligation divine que de se hâter vers la prière du vendredi »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Elle se fait « dans un groupe de fidèles »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Pour qui ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا تَجِبُ عَلَى مُسَافِرٍ",
+     "f": "« elle n'est pas obligatoire pour le voyageur »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« ni pour la femme, ni pour l'impubère »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Les femmes se placeront derrière les rangs des hommes »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Se laver",
+   "g": [
+    [
+     "corps",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَالغُسْلُ لَهَا وَاجِبٌ",
+     "f": "« Le lavage est obligatoire pour cette prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Se faire beau",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلْيَتَطَيَّبْ لَهَا وَيَلْبَسْ أَحْسَنَ ثِيَابِهِ",
+     "f": "« se parfumer à cette intention et de revêtir ses plus beaux vêtements »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Quand l'appel commence",
+   "g": [
+    [
+     "minaret",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيَحْرُمُ حِينَئِذٍ البَيْعُ",
+     "f": "« toute vente devient illicite ainsi que tout ce qui peut détourner de se hâter vers cette prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Écouter le discours",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ",
+     "f": "« On doit écouter attentivement l'imam qui fait son prône et les fidèles lui feront face »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« s'asseoir au début et au milieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Prier deux tours",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ<br>يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ",
+     "f": "« L'imam fait deux rak'a-s dans lesquelles il fait à voix haute les récitations coraniques »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Il est préférable « que le fidèle se retire après avoir achevé cette prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La prière en cas de danger",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "صَلَّوْا وُحْدَانًا بِقَدْرِ طَاقَتِهِمْ",
+     "f": "Ils « prieront individuellement, comme ils pourront, à pied ou à cheval »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 16, p. 48. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
    "e": [
     {
      "t": "qu",
@@ -67,258 +251,18 @@
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Le discours : avant ou après la prière ?",
-     "y": "Avant"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 15, p. 47"
-  },
-  {
-   "p": 2,
-   "h": "Deux fêtes dans l'année",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "الفِطْر",
-     "f": "La fête de la rupture",
-     "s": "à la fin du Ramadan"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "الأَضْحَى",
-     "f": "La fête du sacrifice",
-     "s": "pendant le pèlerinage"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "Mots tirés du livre, رِسَالَة, chapitre 17, p. 48"
-  },
-  {
-   "p": 2,
-   "h": "Se préparer",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ",
-     "f": "« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« L'usage du parfum est aussi recommandé »… « ainsi que le port de beaux vêtements »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "En chemin",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "« dire à haute voix » : اللَّهُ أَكْبَرُ, jusqu'au lieu de la prière"
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "a": "وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ<br>غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا",
-     "f": "Il est recommandé « qu'au retour il prenne un autre chemin »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 48-49. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "La prière de la fête",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ<br>فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ",
-     "f": "« Elle ne comporte ni appel, ni réappel »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Deux tours, à voix haute"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Ce qui est différent",
-   "g": [
-    [
-     "takbir",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "lig",
-     "q": 0,
-     "a": "سَبْعًا قَبْلَ القِرَاءَةِ",
-     "f": "Premier tour",
-     "s": "7 fois « Dieu est le plus grand »"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "خَمْسَ تَكْبِيرَاتٍ",
-     "f": "Second tour",
-     "s": "5 fois « Dieu est le plus grand »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "La fête du sacrifice",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "فَذَبَحَهَا أَوْ نَحَرَهَا لِيَعْلَمَ ذَلِكَ النَّاسُ<br>فَيَذْبَحُونَ بَعْدَهُ",
-     "f": "L'imam d'abord, puis les fidèles « égorgent »… « leurs victimes »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Après chaque prière",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ",
-     "f": "De la prière de midi, le premier jour, à celle de l'aube, le quatrième jour"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Quand le soleil se cache",
-   "g": [
-    [
-     "eclipse",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "إِذَا خَسَفَتِ الشَّمْسُ خَرَجَ الإِمَامُ إِلَى المَسْجِدِ",
-     "f": "« Quand le soleil subit une éclipse, l'imam sort et se rend à la mosquée »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 18, p. 49. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Une prière très longue",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "Dans chaque tour : réciter, s'incliner, réciter encore, s'incliner encore"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Le Coran « à voix basse »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« Celui qui veut faire cette prière de l'éclipse chez lui »… « peut le faire »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« La prière de l'éclipse de lune ne se fait pas en groupe »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 18, p. 49-50. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Quand la pluie ne vient plus",
-   "g": [
-    [
-     "pluie",
-     1
-    ]
-   ],
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "الِاسْتِسْقَاء",
-     "f": "demander la pluie"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Un geste étonnant",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "يَجْعَلُ مَا عَلَى مَنْكِبِهِ الأَيْمَنِ عَلَى الأَيْسَرِ",
-     "f": "Il met « la partie qui recouvrait l'épaule droite sur l'épaule gauche »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« Les fidèles doivent l'imiter en restant assis »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Vérifions",
-   "e": [
-    {
-     "t": "qu",
-     "q": 1,
-     "r": 2,
-     "x": "Quelle fête vient après le Ramadan ?",
-     "y": "الفِطْر"
-    },
-    {
-     "t": "qu",
-     "q": 3,
-     "r": 4,
-     "x": "Y a-t-il un appel pour la prière de la fête ?",
-     "y": "Non"
+     "x": "Que fait-on pendant le discours ?",
+     "y": "On écoute en silence"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Pendant une éclipse, que fait-on ?",
-     "y": "On prie"
+     "x": "Est-elle obligatoire pour le voyageur ?",
+     "y": "Non"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitres 17 à 19, p. 48-50"
+   "s": "Réponses : رِسَالَة, chapitre 15, p. 47"
   },
   {
    "p": 5,
@@ -327,21 +271,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Apprendre la phrase des jours de fête"
+     "x": "Trouver l'heure du vendredi dans la mosquée la plus proche"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Chercher la date de la prochaine fête"
+     "x": "Vendredi : se laver, se parfumer, écouter"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 22",
-     "x": "Chapitre 20 : accompagner un mourant, et le défunt"
+     "n": "Leçon 21",
+     "x": "Chapitres 17 à 19 : les deux fêtes, l'éclipse et la pluie"
     }
    ],
-   "s": "رِسَالَة, chapitres 17 à 20, p. 48-52. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 15 à 19, p. 47-50. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

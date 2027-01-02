@@ -1,81 +1,90 @@
 # Leçon 30. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 30, "Le pèlerinage (2) : jour après jour"
-PLAN = ['Rappel', 'Arriver à La Mecque', 'Vers Arafat', 'Le jour du sacrifice', 'La fin, et la visite']
+NUMERO, TITRE = 30, "Le pèlerinage (1) : se préparer"
+PLAN = ['Rappel', "Qu'est-ce que le pèlerinage ?", 'Se mettre en état', 'La phrase du pèlerin', 'Ce qui est interdit']
 C = "رِسَالَة, chapitre 28, p. %s. " + B
-AY = "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ"
-T = debut(30, "trentième", "Le pèlerinage (2)<br>Jour après jour", "chapitre 28", [
- f"Le pèlerin est prêt. Il arrive enfin devant la Ka'ba, la maison que l'on a construite pour adorer {DIEU}.",
- "Suivons-le, étape par étape."]) + [
-rappel(30, "رِسَالَة, chapitre 28, p. 64-67", [
+T1, T2 = "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ", "إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ"
+T = debut(30, "trentième", "Le pèlerinage (1)<br>Se préparer", "chapitre 28", [
+ f"Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à {DIEU}.",
+ "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour."]) + [
+rappel(30, "رِسَالَة, chapitre 27, p. 64", [
+ ("La zakat de la fin du jeûne : pour qui ?", "Pour chaque personne", "La zakat de la fin du jeûne, pour qui la donne-t-on ?", "Pour chaque personne de la famille."),
+ ("Quel est le meilleur moment ?", "Le matin de la fête, à l'aube", "Et quel est le meilleur moment ?", "Le matin de la fête, à l'aube.")]),
+tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 28, p. 64", [
+ lig(1, "الحَجّ", "al-hajj", "Le pèlerinage", "à des jours précis de l'année"),
+ lig(2, "العُمْرَة", "al-‘oumra", "La visite, plus courte", "presque toute l'année"), rep(3)], [
+ "Deuxième partie. Il y a deux voyages à La Mecque.",
+ ("Le grand, à des jours précis de l'année : c'est الحَجّ.", .7),
+ ("Le petit, plus court, que l'on peut faire presque toute l'année : c'est العُمْرَة.", .7),
+ ("Répète : الحَجّ.", 3.0), ("العُمْرَة.", 3.0)]),
+tb(2, "Une fois dans la vie", C % 64, [
+ cit(0, "فَرِيضَةٌ عَلَى كُلِّ مَنِ اسْتَطَاعَ<br>إِلَى ذَلِكَ سَبِيلًا", "farîdatoun ‘alâ koulli mani statâ‘a ilâ dhâlika sabîlâ", "« une obligation d'institution divine à la charge de tous ceux qui peuvent s'y rendre »"),
+ pt(2, "Une route sûre, de quoi vivre, et la santé")], [
+ "Le grand pèlerinage est obligatoire une seule fois dans la vie, pour l'adulte qui le peut.",
+ "Pouvoir, qu'est-ce que cela veut dire ?",
+ "La route est sûre, tu as assez d'argent pour le voyage, et tu es en bonne santé.",
+ "S'il te manque une de ces choses, tu n'as rien à te reprocher."]),
+tb(3, "L'état du pèlerin", "Mot tiré du livre, رِسَالَة, chapitre 28, p. 64", [
+ mot(1, "الإِحْرَام", "al-ihrâm", "l'état du pèlerin"), rep(3)], [
+ "Troisième partie. Avant d'arriver à La Mecque, le pèlerin entre dans un état spécial.",
+ ("Cela s'appelle الإِحْرَام.", .7),
+ "À partir de ce moment, certaines choses lui sont interdites, jusqu'à la fin.",
+ ("Répète : الإِحْرَام.", 3.0)]),
+tb(3, "Où commence-t-il ?", C % 64, [
+ cit(0, "وَإِنَّمَا يُؤْمَرُ أَنْ يُحْرِمَ مِنَ المِيقَاتِ", "wa innamâ you’marou an youhrima mina l-mîqât", "On ne commence « qu'à partir de points déterminés »"),
+ pt(2, "Pour la Syrie, l'Égypte et le Maghreb : « al-Juḥfa »"), pt(3, "Par Médine : « ḏū-l-Ḥulayfa »")], [
+ "On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits précis, selon la route par laquelle tu arrives.",
+ "On ne les dépasse pas sans être en état de pèlerin.",
+ "Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Al Jouhfa.",
+ "Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler."]),
+tb(3, "Les gestes, dans l'ordre", C % 65, [
+ cit(0, "وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ<br>وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ", "wa you’marou an yaghtasila ‘inda l-ihrâmi qabla an youhrima wa yatajarrada min makhîti th-thiyâb", "Le lavage, puis « il se dépouillera [à cet effet] de tout vêtement cousu »"),
+ pt(3, "Une prière, puis l'intention")], [
+ "D'abord, on fait le grand lavage.",
+ "Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales.",
+ "Riche ou pauvre, on ne voit plus la différence.",
+ "Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite."]),
+tb(4, "Me voici", C % 65, [
+ cit(1, T1, "Labbayka Llâhoumma labbayk, labbayka lâ charîka laka labbayk", "« Me voici, ô mon Dieu, me voici ! Tu n'as point d'associé, me voici ! »"), rep(3)], [
+ ("Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié.", .6),
+ (T1 + ".", 1.2),
+ "Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici.",
+ ("Écoute encore, et répète : " + T1 + ".", 7.0)]),
+tb(4, "La seconde moitié", C % 65, [
+ cit(0, T2, "Inna l-hamda wa n-ni‘mata laka wa l-moulk, lâ charîka lak", "« À Toi la louange et la grâce et le royaume ! Tu n'as point d'associé ! »"), rep(2)], [
+ (T2 + ".", 1.2),
+ "La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé.",
+ ("À toi : " + T2 + ".", 7.0),
+ "On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins."]),
+tb(5, "Ce que le pèlerin évite", C % 67, [
+ cit(1, "وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ<br>النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ", "wa yajtanibou fî hajjihi wa ‘oumratihi n-nisâ’a wa t-tîba wa makhîta th-thiyâbi wa s-sayd", "« le fidèle s'abstiendra de femmes, de parfums, de vêtements cousus »"),
+ pt(3, "« il ne se couvrira pas la tête et il ne la rasera pas »")], [
+ "Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses.",
+ "Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse.",
+ "Il ne se coupe ni les ongles, ni les cheveux.",
+ "L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil."]),
+tb(5, "Et pour la femme ?", C % 67, [
+ cit(0, "وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا", "wa ihrâmou l-mar’ati fî wajhihâ wa kaffayhâ", "« La femme en état de sacralisation peut porter des chaussures et des vêtements ordinaires »")], [
+ "La femme garde ses habits normaux et ses chaussures.",
+ "Mais elle laisse son visage et ses mains découverts.",
+ "Pour le reste, les interdits sont les mêmes que pour l'homme."]),
+tb(5, "Si l'on est obligé", C % 67, [
+ pt(0, "Se raser pour se soigner est permis"), pt(1, "On compense : « jeûner trois jours » ou « nourrir six pauvres », ou offrir un mouton")], [
+ "Et si tu es malade, et que tu dois te raser la tête ? C'est permis.",
+ "Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton."]),
+] + fin(30, 5, "رِسَالَة, chapitre 28, p. 64-67", [
+ ("Combien de fois le pèlerinage est-il obligatoire ?", "Une fois dans la vie", "Combien de fois le grand pèlerinage est-il obligatoire ?", "Une seule fois dans la vie."),
  ("Comment s'appelle l'état du pèlerin ?", "الإِحْرَام", "Comment s'appelle l'état du pèlerin ?", "C'est الإِحْرَام."),
- ("Dans cet état, peut-on se parfumer ?", "Non", "Dans cet état, peut-on se parfumer ?", "Non.")]),
-tb(2, "Tourner autour de la Ka'ba", C % 65, [
- geste(1, "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ", "yatoûfou wa l-baytou ‘alâ yasârihi sab‘ata atwâf", "« en ayant le temple à sa gauche. Ce circuit est de sept tours »")], [
- "Deuxième partie. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba.",
- "S'il le peut, il l'embrasse, ou il la touche. Puis il tourne sept fois autour de la Ka'ba, qui reste à sa gauche.",
- "S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit : اللَّهُ أَكْبَرُ.",
- "À la fin, il prie deux tours."], [["tawaf", 1]]),
-tb(2, "Entre Safa et Marwa", C % "65-66", [
- geste(0, "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ", "thoumma yakhroujou ila s-safâ fa-yaqifou ‘alayhi li-d-dou‘â’", "« Ṣafā où il se tiendra debout pour prononcer des invocations »"),
- pt(2, "« sept fois »")], [
- "Ensuite, il va à Safa, une petite colline. Il s'arrête, et il demande à Dieu ce qu'il veut.",
- "Puis il marche jusqu'à Marwa, l'autre colline, et il fait la même chose.",
- "Il fait sept trajets. Le premier commence à Safa, le dernier finit à Marwa."], [["safa", 0]]),
-tb(3, "Le chemin des jours", "Résumé de la leçon. رِسَالَة, chapitre 28, p. 66", [
- pt(1, "Le 8 du mois : Mina"), pt(2, "Le 9 : Arafat"), pt(3, "La nuit : Mouzdalifa"), pt(4, "Le 10 : retour à Mina")], [
- "Troisième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage.",
- "Le huit du mois, tout le monde part à Mina, et y passe la nuit.",
- "Le neuf, on va à Arafat.",
- "Le soir, on dort à Mouzdalifa.",
- "Et le dix, au matin, on revient à Mina."], [["etapes", 1]]),
-tb(3, "Le jour d'Arafat", C % 66, [
- cit(1, "فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ", "fa-yaqifou ma‘ahou ilâ ghouroûbi ch-chams", "« il y stationnera avec lui jusqu'au coucher du soleil »")], [
- "Arafat est une grande plaine. C'est le cœur du pèlerinage.",
- "On prie, on demande pardon, et on reste là jusqu'au coucher du soleil.",
- "Puis on part vers Mouzdalifa. Là, on fait les prières du soir, on dort, et on prie l'aube."], [["couchant", 1]]),
-tb(4, "Le dixième jour", C % 66, [
- cit(1, "رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ", "ramâ jamrata l-‘aqabati bi-sab‘i hasayât", "« sept cailloux de la grosseur d'une fève ou d'un noyau de datte »"),
- pt(3, "Puis : le sacrifice, se raser, et sept tours autour de la Ka'ba")], [
- "Quatrième partie. Le dixième jour est le jour de la fête, et il est bien rempli.",
- "À Mina, le pèlerin lance sept petits cailloux contre un pilier. À chaque caillou, il dit : اللَّهُ أَكْبَرُ.",
- "Ce sont de tout petits cailloux, pas plus gros qu'un noyau de datte.",
- "Ensuite, il sacrifie sa bête, s'il en a une. Il se rase la tête, et il retourne faire sept tours autour de la Ka'ba."]),
-tb(4, "Les jours de Mina", C % 66, [
- pt(0, "« il séjournera à Mina durant trois jours »"), pt(1, "Chaque jour : trois piliers, sept cailloux pour chacun"),
- cit(3, "وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ", "wa in châ’a ta‘ajjala fî yawmayn", "S'il le veut, il part après deux jours")], [
- "Après cela, il reste trois jours à Mina.",
- "Chaque jour, l'après-midi, il lance sept cailloux contre chacun des trois piliers.",
- "Après le premier, puis après le deuxième, il s'arrête pour faire des invocations. Après le dernier, il s'en va.",
- "Celui qui est pressé peut partir après deux jours."]),
-tb(5, "Au revoir, La Mecque", C % 66, [
- cit(0, "فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ", "fa-idhâ kharaja min makkata tâfa li-l-wadâ‘", "« Au moment de quitter La Mecque, il fera un circuit d'adieu »")], [
- "Cinquième partie. Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir."]),
-tb(5, "La phrase du retour", C % 68, [
- cit(1, AY, "âyiboûna, tâ’iboûna, ‘âbidoûna, li-rabbinâ hâmidoûn", "« Nous revenons, nous nous repentons, nous adorons notre Seigneur et Le louons »")], [
- "Sur le chemin du retour, il dit une très belle phrase. Écoute.",
- (AY + ".", 1.2),
- "Nous revenons, nous nous repentons, nous adorons notre Seigneur, et nous Le louons."]),
-tb(5, "La visite, plus courte", C % "66 et 68", [
- pt(0, "L'état du pèlerin, les sept tours, Safa et Marwa, puis les cheveux"),
- cit(3, "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ", "wa l-‘oumratou sounnatoun mou’akkadatoun marratan fi l-‘oumr", "« au moins une fois dans la vie »")], [
- "Et la visite, العُمْرَة ? Elle est beaucoup plus simple. On se met en état de pèlerin, on fait les sept tours, puis Safa et Marwa.",
- "L'homme se rase la tête, ou se coupe les cheveux. La femme coupe seulement un peu ses cheveux.",
- "Et c'est fini.",
- "C'est une sunna très recommandée, au moins une fois dans la vie."]),
-] + fin(30, 5, "رِسَالَة, chapitre 28, p. 65-68", [
- ("Combien de tours autour de la Ka'ba ?", "Sept", "Combien de tours fait-on autour de la Ka'ba ?", "Sept."),
- ("Où est-on le neuvième jour ?", "À Arafat", "Le neuvième jour, où est le pèlerin ?", "À Arafat."),
- ("Entre quelles collines marche-t-on ?", "Safa et Marwa", "Entre quelles collines le pèlerin marche-t-il ?", "Entre Safa et Marwa.")],
- [("Raconter le chemin du pèlerin, dans l'ordre", "Raconte le chemin du pèlerin à une personne de ta famille, dans l'ordre."),
-  ("Écrire une prière que l'on aimerait y faire", "Et écris une chose que tu aimerais demander à Dieu, là-bas.")],
- ("Chapitre 29 : le sacrifice, et ce que l'on mange", "Dans la leçon trente et un, nous parlerons du sacrifice, et de la viande que l'on peut manger."), "رِسَالَة, chapitres 28 et 29, p. 64-72")
-SOURCES = sources("chapitre 28", ["ثُمَّ يَخْرُجُ يَوْمَ التَّرْوِيَةِ إِلَى مِنًى", "وَسُنَّةُ المَرْأَةِ التَّقْصِيرُ", "وَالإِفْرَادُ بِالحَجِّ أَفْضَلُ"])
-RELECTEUR = '''- **À vérifier en priorité** : l'ordre des jours. Le 8 à Mina, le 9 à Arafat, la nuit à Mouzdalifa, le 10 à Mina, puis trois jours.
-- Les cailloux des jours suivants : l'arabe dit « quand le soleil décline » (après midi). La traduction française dit « au coucher du soleil ». La leçon suit l'arabe (« l'après-midi »).
-- « C'est le cœur du pèlerinage », « il ne pousse personne » et la traduction de Mouzdalifa par « on dort » sont de nous.
-- Le livre préfère le grand pèlerinage seul (ifrâd) aux deux autres façons (tamattou‘ et qirân), qui demandent un sacrifice. La leçon n'en parle pas. Faut-il l'ajouter ? Beaucoup de pèlerins font aujourd'hui la visite, puis le pèlerinage.
-- La porte d'entrée, le pas rapide des trois premiers tours, et l'angle yéménite ne sont pas dits.
-- Dessin des sept tours : vu du dessus, le pèlerin tourne dans le sens inverse des aiguilles d'une montre, la Ka'ba à sa gauche. Dessin du chemin : simple schéma, sans échelle.
-- La phrase du retour est dite par Muhammad Jumah (OpenDua). Le livre la continue par deux phrases que la leçon ne reprend pas.''' + REGLES
+ ("Peut-on se parfumer dans cet état ?", "Non", "Dans cet état, peut-on se parfumer ?", "Non.")],
+ [("Apprendre la phrase du pèlerin", "Réécoute la phrase du pèlerin, et apprends-la par cœur."),
+  ("Écouter le récit d'une personne qui y est allée", "Et si tu connais une personne qui a fait le voyage, écoute son récit.")],
+ ("Chapitre 28, suite : les jours du pèlerinage", "Dans la leçon trente et un, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape."), "رِسَالَة, chapitre 28, p. 64-68")
+SOURCES = sources("chapitre 28", ["وَيُحْرِمُ الحَاجُّ أَوِ المُعْتَمِرُ بِإِثْرِ صَلَاةِ فَرِيضَةٍ أَوْ نَافِلَةٍ", "وَلَا يُغَطِّي رَأْسَهُ فِي الإِحْرَامِ وَلَا يَحْلِقُهُ إِلَّا مِنْ ضَرُورَةٍ"])
+RELECTEUR = '''- **À vérifier en priorité** : l'ombrelle (« une ombrelle peut le protéger du soleil ») n'est pas dans le livre. Est-ce juste dans l'école malikite, ou faut-il l'enlever ?
+- La femme : le livre dit que son état concerne son visage et ses mains. La note du traducteur ajoute qu'elle peut laisser pendre un tissu devant son visage. La leçon n'en parle pas.
+- Les endroits de départ : seuls deux sont nommés. Le livre donne aussi ceux de l'Irak, du Yémen et du Najd. L'avion est ajouté par nous.
+- Les deux tissus blancs et les sandales : le livre dit seulement « sans vêtement cousu ».
+- La chasse : le livre détaille la réparation. La leçon n'en parle pas.
+- Le livre préfère le grand pèlerinage seul (ifrâd) à la visite suivie du pèlerinage (tamattou‘) ou aux deux ensemble (qirân). Ce sera signalé dans la leçon 31.
+- La phrase du pèlerin est dite par Muhammad Jumah (OpenDua), dans les mêmes mots que le livre.''' + REGLES

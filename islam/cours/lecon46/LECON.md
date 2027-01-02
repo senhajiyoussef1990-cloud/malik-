@@ -1,125 +1,132 @@
-# Leçon 46 : Les rêves, les jeux et la science
+# Leçon 45 : Se soigner, et rester confiant
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-sixième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-cinquième leçon.
 
-Voici la dernière leçon de ce livre. Nous remercions اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous a aidés à arriver jusqu'ici. Il nous reste quelques petites règles, et un très beau conseil.
+Tu es malade. Est-ce que tu pries, ou est-ce que tu vas chez le médecin ? Les deux ! اللَّه, سُبْحَانَهُ وَتَعَالَى, a créé la maladie, et aussi le remède. Voyons comment se soigner, sans tomber dans la peur ni dans la magie.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 45**
+**Rappel de la leçon 44**
 
-D'abord, deux questions sur la leçon précédente. Quand on est malade : le médicament, ou la prière ? [silence 4 s] Les deux. Peut-on croire à l'horoscope ? [silence 4 s] Non, on le laisse.
+D'abord, deux questions sur la leçon précédente. Après la prière, combien de fois répète-t-on chaque phrase ? [silence 4 s] Trente-trois fois. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
 
-*Source : رِسَالَة, chapitre 44, p. 134*
-
-
-### 2. Les rêves
-
-**Un beau rêve**
-
-Deuxième partie. Tu as fait un beau rêve ? C'est une bonne nouvelle. Le Prophète a dit que le beau rêve d'une personne pieuse est une petite partie de la prophétie. Mais un rêve ne remplace jamais le Coran, ni les règles que tu as apprises.
-
-*Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi*
-
-**Un mauvais rêve**
-
-Et si c'est un cauchemar ? En te réveillant, tu souffles trois fois à ta gauche, avec un tout petit peu de salive. Puis tu demandes à Dieu de te protéger du mal de ce rêve. Ensuite, tu l'oublies. Et tu ne demandes pas à n'importe qui de l'expliquer.
-
-*Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 132-133*
 
 
-### 3. Bâiller et éternuer
+### 2. Se soigner
 
-**Quand on bâille**
+**Prendre un médicament**
 
-Troisième partie. Quand on bâille, on met la main devant la bouche. C'est une question de politesse.
+Deuxième partie. Se soigner est permis, et même conseillé. Tu vas chez le médecin, et tu prends tes médicaments. Cela ne veut pas dire que tu manques de foi. Le médecin aide, et c'est Dieu qui guérit.
 
-*Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
 
-**Quand on éternue**
+**Avec quoi ?**
 
-Éternuer, c'est toute une conversation ! Celui qui éternue dit : الحَمْدُ لِلَّهِ. Celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. Et le premier termine : يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ. Que Dieu vous guide, et qu'Il améliore votre vie.
+On ne se soigne pas avec de l'alcool à boire, ni avec une chose sale ou interdite. Un médicament contient un produit interdit, et il n'y en a pas d'autre ? Parle à ton médecin et à un imam. Mais n'arrête jamais un traitement tout seul.
 
-*Source : رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
 
+**Quand une maladie se répand**
 
-### 4. Les jeux et les animaux
+Une maladie grave se répand dans une ville. Que fait-on ? Si tu es dehors, tu n'y entres pas. Si tu es dedans, tu ne t'enfuis pas. Ainsi, on protège les autres. Cette règle a plus de mille ans !
 
-**Les jeux**
-
-Quatrième partie. A-t-on le droit de s'amuser ? Oui. Les courses de chevaux et le tir à l'arc, par exemple, sont permis. Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis. Un autre avis permet les échecs, sans argent, et sans oublier la prière.
-
-*Source : رِسَالَة, chapitre 45, p. 135-136. Trad. L. Bercher, revue par M. Zawi*
-
-**Les petites bêtes**
-
-Des fourmis entrent dans ta cuisine. Peux-tu les tuer ? Si elles te gênent vraiment, et que tu n'as pas d'autre solution, oui. Mais ne pas les tuer est mieux. Et on ne brûle jamais une bête, même toute petite.
-
-*Source : رِسَالَة, chapitre 45, p. 136. Trad. L. Bercher, revue par M. Zawi*
-
-**Tous enfants d'Adam**
-
-Certains sont fiers de leur famille, de leur pays, ou de leur couleur. Le Prophète a rappelé ceci : vous êtes tous les enfants d'Adam, et Adam vient de la terre. Personne n'est donc meilleur par sa naissance. Ce qui compte, c'est le cœur, et les actes.
-
-*Source : رِسَالَة, chapitre 45, p. 136. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. La science, et la fin du livre
+### 3. Le Coran et la protection
 
 **Le mot à retenir**
 
-Cinquième partie. Le dernier mot de ce livre est aussi le plus beau. C'est العِلْم. C'est ce que tu fais depuis la première leçon : apprendre. Et la meilleure science, c'est celle qui te rapproche de Dieu. Répète : العِلْم. [silence 3 s]
+Troisième partie. En plus du médicament, on peut réciter du Coran, pour demander à Dieu la guérison. Cela s'appelle الرُّقْيَة. On récite sur soi-même, ou sur un proche. Par exemple, la première sourate, ou les trois dernières. Répète : الرُّقْيَة. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 45, p. 136-137. Trad. L. Bercher, revue par M. Zawi*
+*Source : Dans le livre, le mot est au pluriel : الرُّقَى. رِسَالَة, chapitre 44, p. 134*
 
-**Le plus savant**
+**Attention aux trompeurs**
 
-Qui est le plus savant ? Ce n'est pas celui qui parle le plus. C'est celui qui respecte le plus Dieu, et qui agit avec ce qu'il sait. La science est un guide, qui conduit au bien. Alors, suis-la.
+On récite avec le Livre de Dieu, et avec de bonnes paroles, c'est tout. Méfie-toi de celui qui demande beaucoup d'argent, qui dit des mots que personne ne comprend, ou qui te fait peur. Et personne n'a le droit de te frapper, ni de te toucher, pour te soigner.
 
-*Source : رِسَالَة, chapitre 45, p. 137. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
+
+**Le mauvais œil**
+
+Le mauvais œil existe : c'est un regard plein de jalousie. Contre lui, on récite du Coran, et on demande la protection de Dieu. Mais ne vois pas le mauvais œil partout. Une mauvaise note, c'est souvent une leçon mal apprise !
+
+*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Les étoiles et la chance
+
+**Les étoiles**
+
+Quatrième partie. Les étoiles servent à trouver la direction de la prière, et à connaître l'heure de la nuit. Elles ne disent pas ton avenir. On laisse donc l'horoscope et les voyantes. Seul Dieu sait ce qui arrivera demain.
+
+*Source : رِسَالَة, chapitre 44, p. 134-135. Trad. L. Bercher, revue par M. Zawi*
+
+**Les bonnes paroles**
+
+Un chat noir, le chiffre treize : tout cela ne porte pas malheur. Le Prophète, lui, aimait les bonnes paroles, et les jolis noms. Il n'aimait pas les noms laids. Alors, dis des choses qui donnent du courage.
+
+*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Les animaux
+
+**Le chien**
+
+Cinquième partie. Peut-on avoir un chien ? On ne le garde pas dans la maison, juste pour le plaisir. Mais il est permis pour garder un champ ou un troupeau, et pour chasser sa nourriture. D'autres besoins s'en rapprochent, comme guider une personne aveugle. Et dans tous les cas, on ne lui fait jamais de mal.
+
+*Source : رِسَالَة, chapitre 44, p. 135. Trad. L. Bercher, revue par M. Zawi*
+
+**La douceur avec les animaux**
+
+On est doux avec ceux qui dépendent de nous : les gens qui travaillent pour nous, et les animaux. On ne leur demande pas un travail trop dur. On les nourrit, et on ne les fait pas souffrir. On ne marque jamais une bête au visage.
+
+*Source : رِسَالَة, chapitre 44, p. 135. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Que dit celui qui éternue ? [silence 4 s] Il dit : الحَمْدُ لِلَّهِ. Deuxième question. De quoi Adam a-t-il été créé ? [silence 4 s] De terre. Troisième question. Quelle est la meilleure science ? [silence 4 s] Celle qui te rapproche de Dieu.
+Terminons par trois questions. Première question. Quand on est malade : le médicament, ou la prière ? [silence 4 s] Les deux. Deuxième question. Peut-on croire à l'horoscope ? [silence 4 s] Non, on le laisse. Troisième question. Une maladie se répand dans une ville. Peut-on y entrer ? [silence 4 s] Non.
 
-*Source : Réponses : رِسَالَة, chapitre 45, p. 135-137*
+*Source : Réponses : رِسَالَة, chapitre 44, p. 134-135*
 
-**Et maintenant ?**
+**Pour la prochaine fois**
 
-Nous avons terminé le livre. Voici ton travail, pour garder ce que tu as appris. Revois la leçon que tu as le plus oubliée. Et apprends une chose à quelqu'un. Un savoir que l'on donne ne diminue pas. Ce livre est terminé. Mais tu n'as pas fini d'apprendre : pour lire le Coran toi-même, suis nos cours de lecture de l'arabe, sur cette chaîne. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Dis une bonne parole à quelqu'un qui n'a pas le moral. Et le soir, récite les trois dernières sourates. La leçon quarante-six sera la dernière de ce livre. Nous parlerons des rêves, des jeux, et de la science. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 45, p. 135-137. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 44 et 45, p. 134-137. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 45**
-> الرُّؤْيَا الحَسَنَةُ مِنَ الرَّجُلِ الصَّالِحِ
-> اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا رَأَيْتُ فِي مَنَامِي
-> وَمَنْ تَثَاءَبَ فَلْيَضَعْ يَدَهُ عَلَى فِيهِ
-> وَلَا يَجُوزُ اللَّعِبُ بِالنَّرْدِ وَلَا بِالشِّطْرَنْجِ
-> وَلَوْ لَمْ تُقْتَلْ كَانَ أَحَبَّ إِلَيْنَا
-> أَنْتُمْ بَنُو آدَمَ وَآدَمُ مِنْ تُرَابٍ
-> وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا
-> وَالعِلْمُ أَفْضَلُ الأَعْمَالِ
-> وَلَا يَنْبَغِي أَنْ يُفَسِّرَ الرُّؤْيَا مَنْ لَا عِلْمَ لَهُ بِهَا
-> وَلَا بَأْسَ بِالسَّبَقِ بِالخَيْلِ وَبِالإِبِلِ
+**Risâla, chapitre 44**
+> وَالتَّعَالُجِ وَشُرْبِ الدَّوَاءِ
+> وَلَا يُتَعَالَجُ بِالخَمْرِ
+> فَلَا يُقْدَمُ عَلَيْهِ وَمَنْ كَانَ بِهَا فَلَا يَخْرُجُ فِرَارًا مِنْهُ
+> وَالرُّقَى بِكِتَابِ اللَّهِ وَبِالكَلَامِ الطَّيِّبِ
+> وَلَا بَأْسَ بِالِاسْتِرْقَاءِ مِنَ العَيْنِ
+> وَلَا يُنْظَرُ فِي النُّجُومِ إِلَّا مَا يُسْتَدَلُّ بِهِ عَلَى القِبْلَةِ وَأَجْزَاءِ اللَّيْلِ
+> وَيُحِبُّ الفَأْلَ الحَسَنَ
+> وَلَا يُكَلَّفُ مِنَ العَمَلِ إِلَّا مَا يُطِيقُ
+> وَإِذَا وَقَعَ الوَبَاءُ بِأَرْضِ قَوْمٍ
+> وَيُكْرَهُ الوَسْمُ فِي الوَجْهِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : les échecs. Le livre les interdit. La leçon le dit, et signale un autre avis, connu chez les chafiites.
-- Les rêves : le livre dit « une quarante-sixième partie de la prophétie ». La leçon dit « une petite partie ».
-- « Leur pays, ou leur couleur » et « ce qui compte, c'est le cœur, et les actes » sont de nous. Le livre oppose le croyant pieux et le pécheur malheureux.
-- Les paris sur une course : le livre donne des règles précises. La leçon n'en parle pas.
-- Non repris : les serpents, les lézards, les grenouilles, la poésie, et l'étude des ancêtres.
-- La fin annonce des cours de lecture de l'arabe sur la chaîne. À garder seulement si ces cours existent à la date de publication.
-- « يهديكم الله ويصلح بالكم » est dit par Muhammad Jumah (OpenDua).
+- **À vérifier en priorité** : les amulettes. Le livre permet de porter au cou une amulette qui contient du Coran (p. 134). D'autres savants l'interdisent. La leçon n'en parle pas. Faut-il l'ajouter ?
+- Le chien : le livre ne cite que les champs, les troupeaux et la chasse. Le chien d'aveugle est ajouté par nous.
+- Le mauvais œil : le livre décrit aussi un lavage de la personne qui a regardé. La leçon n'en parle pas.
+- Le livre cite un hadith sur le malheur « dans la maison, dans la femme et dans le cheval ». La leçon ne le reprend pas, car il serait mal compris sans explication.
+- « Se soigner est même conseillé » : le livre dit que c'est permis, et que les ventouses sont recommandées.
+- La dernière phrase du livre parle de l'esclave. Le traducteur ajoute les animaux. La leçon parle des gens qui travaillent pour nous, et des animaux.
+- L'horoscope, les voyantes, le chat noir, les trompeurs, et « n'arrête jamais un traitement » sont de nous.
+- Les sourates à réciter pour la guérison ne sont pas nommées dans ce chapitre.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

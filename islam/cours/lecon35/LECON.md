@@ -1,123 +1,123 @@
-# Leçon 35 : Vendre et acheter avec honnêteté
+# Leçon 34 : Se séparer, et protéger les enfants
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-cinquième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-quatrième leçon.
 
-Le marché aussi est un endroit où l'on obéit à اللَّه, سُبْحَانَهُ وَتَعَالَى. On peut y gagner de l'argent, et rester droit. Voici quelques règles simples, pour vendre, acheter, prêter et travailler.
+Parfois, un couple n'arrive plus à vivre ensemble. اللَّه, سُبْحَانَهُ وَتَعَالَى, a permis de se séparer, mais pas n'importe comment. Même quand on se sépare, on reste juste. Surtout avec les enfants.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 34**
+**Rappel de la leçon 33**
 
-D'abord, deux questions sur la leçon précédente. Après une séparation, qui garde les enfants ? [silence 4 s] D'abord la mère. Une femme a perdu son mari. Combien de temps attend-elle ? [silence 4 s] Quatre mois et dix jours.
+D'abord, deux questions sur la leçon précédente. Pour un mariage, combien de témoins faut-il ? [silence 4 s] Deux témoins. Peut-on se marier juste pour un mois ? [silence 4 s] Non, c'est interdit.
 
-*Source : رِسَالَة, chapitre 33, p. 84-86*
+*Source : رِسَالَة, chapitre 32, p. 76-77*
 
 
-### 2. L'usure
-
-**La règle de départ**
-
-Deuxième partie. Vendre est permis. Mais une chose est interdite : l'usure. L'usure, c'est gagner de l'argent sur un prêt, seulement parce que le temps passe.
-
-*Source : Coran, sourate 2, verset 275, cité dans la رِسَالَة, chapitre 34, p. 86. Trad. L. Bercher, revue par M. Zawi*
+### 2. Le divorce
 
 **Le mot à retenir**
 
-En arabe, l'usure se dit الرِّبَا. Voici un exemple. Je te prête cent euros. Dans un mois, tu ne peux pas me rembourser. Je te dis : d'accord, mais tu me devras cent vingt euros. Voilà ce qui est interdit. Répète : الرِّبَا. [silence 3 s]
+Deuxième partie. Le mot du jour est un mot sérieux. C'est الطَّلَاق. On ne le dit jamais pour rire, ni sous la colère. Répète : الطَّلَاق. [silence 3 s]
 
-*Source : Mot tiré du livre, رِسَالَة, chapitre 34, p. 86*
+*Source : Mot tiré du livre, رِسَالَة, chapitre 32, p. 76*
 
-**Prêter, c'est aider**
+**La bonne manière**
 
-Quand tu prêtes, tu ne demandes rien en plus. Ni argent, ni service. Tu prêtes cent, on te rend cent. Un prêt, c'est une aide. Ce n'est pas un commerce.
+Il existe une bonne manière de faire. On la suit pas à pas. Le mari prononce le divorce une seule fois. Il le fait en dehors des règles de sa femme, et sans avoir eu de rapports avec elle depuis ses dernières règles. Puis on attend. Pendant ce temps, le mari peut changer d'avis, et le couple se retrouve.
 
-*Source : رِسَالَة, chapitre 34, p. 89. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 32, p. 80. Trad. L. Bercher, revue par M. Zawi*
 
+**Trois fois d'un coup**
 
-### 3. Ne rien cacher
+Certains disent, dans la colère : je te divorce trois fois. C'est une faute. Et c'est grave, car dans l'école malikite, ces mots comptent quand même. Le couple ne peut plus se remarier, sauf si la femme épouse un autre homme, puis s'en sépare vraiment. D'autres savants disent que cela ne compte qu'une fois. Si cela t'arrive, ne décide rien seul. Va voir un imam, tout de suite.
 
-**Ne rien cacher**
+*Source : رِسَالَة, chapitre 32, p. 80. Trad. L. Bercher, revue par M. Zawi*
 
-Troisième partie. Tu vends ton vélo, et le frein ne marche plus très bien. Est-ce que tu le dis ? Oui, tu le dis. On ne trompe pas l'acheteur. On ne cache pas un défaut, et on ne mélange pas le bon avec le mauvais. Même si tu le vends moins cher, ton argent sera propre.
+**La femme aussi peut partir**
 
-*Source : رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi*
+Et si c'est la femme qui veut partir ? Elle le peut, en rendant par exemple le don du mariage. Mais si son mari lui faisait du mal, c'est différent. Elle récupère ce qu'elle a donné, et la séparation reste valable. Si tu vis de la violence, mets-toi à l'abri, et demande de l'aide. C'est ton droit.
 
-**Un défaut caché**
-
-Et si c'est toi qui achètes, et que tu trouves un défaut caché ? Tu as le choix : tu gardes l'objet, ou tu le rends, et on te rend ton argent. On peut aussi se mettre d'accord avant : je l'essaie deux jours, puis je décide.
-
-*Source : رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 32, p. 83. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Savoir ce que l'on achète
+### 3. Le délai d'attente
 
-**Savoir ce que l'on achète**
+**Attendre avant de se remarier**
 
-Quatrième partie. On ne vend pas au hasard. L'objet, le prix et la date sont clairs. On ne vend pas une boîte fermée, sans dire ce qu'il y a dedans. On ne vend pas non plus les poissons qui nagent encore dans la rivière, ni des fruits qui n'ont pas commencé à mûrir. Pourquoi ? Parce que personne ne sait ce qu'il aura. Et après, on se dispute.
+Troisième partie. Après la séparation, la femme attend un certain temps avant de se remarier. Ce délai s'appelle العِدَّة. Ainsi, on sait si elle attend un enfant. Et chacun a le temps de réfléchir. Répète : العِدَّة. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 33, p. 84. Trad. L. Bercher, revue par M. Zawi*
 
-**Ne pas passer devant**
+**Combien de temps ?**
 
-Deux personnes discutent un prix, et elles sont presque d'accord. Alors, un troisième ne vient pas prendre l'affaire. Tu te rappelles ? C'était pareil pour une demande en mariage.
+Après un divorce, c'est à peu près trois cycles. Celle qui n'a plus ses règles attend trois mois. Celle qui est enceinte attend la naissance du bébé. Et celle dont le mari est mort attend quatre mois et dix jours. Pendant ce deuil, elle ne se maquille pas, et elle ne met ni bijoux, ni parfum.
 
-*Source : رِسَالَة, chapitre 34, p. 91. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 33, p. 84. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Travailler ensemble
+### 4. Les droits de la femme
 
-**Le salaire**
+**Elle garde un toit**
 
-Cinquième partie. Tu fais travailler quelqu'un ? Avant de commencer, vous fixez deux choses : la durée, et le prix. Comme cela, à la fin, personne n'est déçu.
+Quatrième partie. Pendant ce délai, la femme n'est pas mise à la rue. Elle garde son logement. Si elle est enceinte, le mari paie aussi de quoi vivre, jusqu'à la naissance. Et il est beau qu'il lui fasse un cadeau, pour se quitter avec respect.
 
-*Source : رِسَالَة, chapitre 34, p. 91-92. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 33, p. 85. Trad. L. Bercher, revue par M. Zawi*
 
-**S'associer**
 
-On peut aussi ouvrir un commerce à deux. Chacun met de l'argent. Les gains se partagent selon ce que chacun a mis. Si tu as mis la moitié, tu prends la moitié. C'est clair, et c'est juste.
+### 5. Les enfants et les parents
 
-*Source : رِسَالَة, chapitre 34, p. 92. Trad. L. Bercher, revue par M. Zawi*
+**Avec qui vivent les enfants ?**
+
+Cinquième partie. Et les enfants ? Après la séparation, c'est d'abord la mère qui les garde. Si elle n'est plus là, ou si elle se remarie, c'est la grand-mère, puis la sœur de la mère. Aujourd'hui, un juge décide selon le bien de l'enfant. On suit sa décision.
+
+*Source : رِسَالَة, chapitre 33, p. 86. Trad. L. Bercher, revue par M. Zawi*
+
+**Qui paie pour qui ?**
+
+Le père paie pour ses enfants, même s'ils ne vivent pas avec lui. Pour un garçon, jusqu'à ce qu'il soit grand. Pour une fille, jusqu'à son mariage. Et toi, quand tu seras grand, si tes parents sont pauvres, tu devras les aider à ton tour. Ce n'est pas un cadeau. C'est un devoir.
+
+*Source : رِسَالَة, chapitre 33, p. 86. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Je prête cent euros. Combien doit-on me rendre ? [silence 4 s] Cent euros, pas plus. Deuxième question. Tu vends un objet qui a un défaut. Que fais-tu ? [silence 4 s] Je le dis à l'acheteur. Troisième question. Avant un travail payé, quelles sont les deux choses que l'on fixe ? [silence 4 s] La durée et le prix.
+Terminons par trois questions. Première question. Dans la bonne manière, combien de fois prononce-t-on le divorce ? [silence 4 s] Une seule fois. Deuxième question. Une femme a perdu son mari. Combien de temps attend-elle ? [silence 4 s] Quatre mois et dix jours. Troisième question. Après une séparation, qui garde les enfants ? [silence 4 s] D'abord la mère.
 
-*Source : Réponses : رِسَالَة, chapitre 34, p. 86-93*
+*Source : Réponses : رِسَالَة, chapitres 32 et 33, p. 80-86*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. As-tu emprunté quelque chose ? Rends-le cette semaine. Et si tu vends un objet, dis ses défauts en premier. Dans la leçon trente-six, nous parlerons du testament, des dons, et des objets trouvés. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Cette semaine, quand la colère monte, tais-toi un moment avant de parler. Et rends un service à tes parents, ou à une personne âgée. Dans la leçon trente-cinq, nous irons au marché, pour apprendre à vendre et à acheter avec honnêteté. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 34 à 36, p. 86-100. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 33 et 34, p. 84-95. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 34**
-> وَأَحَلَّ اللَّهُ البَيْعَ وَحَرَّمَ الرِّبَا
-> وَلَا يَجُوزُ سَلَفٌ يَجُرُّ مَنْفَعَةً
-> وَلَا يَجُوزُ فِي البُيُوعِ التَّدْلِيسُ وَلَا الغِشُّ
-> أَوْ يَرُدَّهُ وَيَأْخُذَ ثَمَنَهُ
-> وَلَا يَجُوزُ بَيْعُ الغَرَرِ وَلَا بَيْعُ شَيْءٍ مَجْهُولٍ
-> وَلَا يَسُومُ أَحَدٌ عَلَى سَوْمِ أَخِيهِ
-> وَالإِجَارَةُ جَائِزَةٌ إِذَا ضَرَبَا لَهَا أَجَلًا وَسَمَّيَا الثَّمَنَ
-> عَلَى أَنْ يَكُونَ الرِّبْحُ بَيْنَهُمَا بِقَدْرِ مَا أَخْرَجَ كُلُّ وَاحِدٍ مِنْهُمَا
-> وَالبَيْعُ عَلَى الخِيَارِ جَائِزٌ
-> وَلَا يَجُوزُ بَيْعُ مَا فِي الأَنْهَارِ وَالبِرَكِ مِنَ الحِيتَانِ
+**Risâla, chapitres 32 et 33**
+> أَنْ يُطَلِّقَهَا فِي طُهْرٍ لَمْ يَقْرَبْهَا فِيهِ طَلْقَةً
+> وَطَلَاقُ الثَّلَاثِ فِي كَلِمَةٍ وَاحِدَةٍ بِدْعَةٌ
+> وَلِلْمَرْأَةِ أَنْ تَفْتَدِيَ مِنْ زَوْجِهَا
+> أَرْبَعَةُ أَشْهُرٍ وَعَشْرٌ
+> وَالسُّكْنَى لِكُلِّ مُطَلَّقَةٍ مَدْخُولٍ بِهَا
+> وَالحَضَانَةُ لِلْأُمِّ بَعْدَ الطَّلَاقِ
+> وَعَلَى أَبَوَيْهِ الفَقِيرَيْنِ
+> وَلَا تُخْطَبُ المَرْأَةُ فِي عِدَّتِهَا
+> وَعِدَّةُ الحَامِلِ فِي وَفَاةٍ أَوْ طَلَاقٍ وَضْعُ حَمْلِهَا
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : le crédit de la banque. La leçon n'en parle pas, mais la question viendra en commentaire. Que faut-il répondre ?
-- Le verset : la traduction dit « sourate 2, verset 276 ». C'est le verset 275 dans la numérotation d'aujourd'hui. Il n'est pas récité : c'est un morceau de verset, écrit seulement à l'écran.
-- Le défaut caché : le livre donne l'exemple d'un esclave. Le traducteur ajoute « ou autre chose ». La leçon parle d'objets.
-- L'exemple du vélo, les cent euros et la boîte fermée sont de nous.
-- Non repris : l'or contre l'or, la nourriture contre la nourriture, la vente à livrer (salam), la location d'animaux, le contrat d'investissement (qirâd), l'agriculture partagée, et la vente d'esclaves.
+- **À vérifier en priorité** : le divorce prononcé trois fois d'un coup. Le livre dit que c'est une innovation, mais qu'il compte. La leçon le dit, et signale que d'autres savants le comptent pour un seul.
+- Un vrai divorce se fait aussi devant la loi. La leçon renvoie au juge pour les enfants, et à un imam pour le reste. Est-ce assez clair ?
+- La violence : « mets-toi à l'abri, et demande de l'aide » est de nous.
+- Non repris : le serment de ne plus approcher sa femme (îlâ’), le zihâr, l'accusation entre époux (li‘ân) et sa peine, la disparition du mari, les règles des esclaves, et le délai des filles trop jeunes.
+- Le délai pour reprendre sa femme : le livre dit jusqu'au début des troisièmes règles.
+- « Jamais pour rire, ni sous la colère », « chacun a le temps de réfléchir » et « un juge décide » sont de nous.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

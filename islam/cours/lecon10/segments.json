@@ -14,13 +14,13 @@
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière.",
-  "silence": 0.5
+  "texte": "Tu sais maintenant te purifier. Il est temps de parler de la prière.",
+  "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Aujourd'hui, tu vas comprendre chacune de ses phrases.",
+  "texte": "Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune.",
   "silence": 0.9
  },
  {
@@ -32,396 +32,402 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Comment s'appelle la prière de l'aube ?",
+  "texte": "Que veut dire le mot التَّيَمُّم ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "C'est الصُّبْح.",
+  "texte": "Se purifier avec la terre, sans eau.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Et celle du coucher du soleil ?",
+  "texte": "Et combien de fois pose-t-on les mains sur la terre ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "C'est المَغْرِب.",
-  "silence": 0.9
+  "texte": "Deux fois.",
+  "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le mot de cette leçon est الأَذَان. C'est l'appel à la prière. Il annonce que l'heure de la prière est arrivée.",
-  "silence": 0.8
+  "texte": "Deuxième partie. Il y a cinq prières dans une journée. Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi.",
+  "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Écoute, puis répète : الأَذَان.",
+  "texte": "À l'aube, c'est الصُّبْح.",
   "silence": 3.0
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Encore une fois : الأَذَان.",
+  "texte": "Au milieu du jour, c'est الظُّهْر.",
+  "silence": 3.0
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "L'après-midi, c'est العَصْر.",
+  "silence": 3.0
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "Au coucher du soleil, c'est المَغْرِب.",
+  "silence": 3.0
+ },
+ {
+  "id": "t03p5",
+  "scene": 3,
+  "texte": "Et la nuit, c'est العِشَاء.",
   "silence": 3.0
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Qui doit faire cet appel ?",
+  "texte": "Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Dans les mosquées, il est obligatoire. Et aussi dans les groupes qui se retrouvent régulièrement pour prier.",
+  "texte": "Pour les savants de Médine, la ville du Prophète, c'est la prière du milieu, celle dont parle le Coran.",
   "silence": 0.7
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Et l'homme qui prie tout seul ? S'il le fait, c'est bien.",
-  "silence": 0.7
+  "texte": "Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. Le temps de la prière commence.",
+  "silence": 1
  },
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.",
+  "texte": "Il se termine quand il fait bien clair, et que le bord du soleil va se montrer.",
+  "silence": 0.8
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Mais le mieux, c'est de prier au début.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Peut-on appeler en avance ?",
+  "texte": "Pour les deux prières suivantes, on regarde l'ombre. Voici un exemple, pour bien comprendre.",
   "silence": 0.5
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Non. On attend l'heure de la prière. Il y a une seule exception : la prière de l'aube.",
-  "silence": 0.6
+  "texte": "Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre.",
+  "silence": 0.7
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Pour elle, on peut appeler plus tôt, dans le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.",
-  "silence": 0.9
+  "texte": "Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte.",
+  "silence": 0.7
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Ensuite, le soleil descend, et l'ombre grandit.",
+  "silence": 2.4
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie : les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muezzin.",
-  "silence": 0.6
+  "texte": "La deuxième prière est الظُّهْر, la prière du milieu du jour.",
+  "silence": 0.5
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 0.9
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Cela veut dire : Dieu est le plus Grand. On le dit deux fois.",
-  "silence": 0.7
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 5
+  "texte": "Le soleil est tout en haut. Dès qu'il commence à descendre, l'ombre commence à grandir. C'est l'heure de prier.",
+  "silence": 2.4
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Ensuite viennent deux phrases que tu connais déjà. Tu les as apprises dans la leçon trois.",
+  "texte": "Et en été ?",
   "silence": 0.5
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 0.8
+  "texte": "En été, il est recommandé de prier un peu plus tard, quand l'ombre a grandi d'un quart du bâton.",
+  "silence": 0.7
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Je témoigne qu'il n'y a d'autre divinité que Dieu.",
+  "texte": "Un quart, c'est un petit morceau : quatre quarts font un bâton entier.",
   "silence": 0.7
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.",
-  "silence": 0.8
+  "texte": "Il existe un autre avis : on attend seulement à la mosquée, pour que les gens aient le temps de venir.",
+  "silence": 0.7
  },
  {
   "id": "t07p4",
   "scene": 7,
-  "texte": "Je témoigne que مُحَمَّد est le Messager de Dieu.",
-  "silence": 0.7
- },
- {
-  "id": "t07p5",
-  "scene": 7,
-  "texte": "On dit chaque phrase deux fois.",
+  "texte": "Et selon un autre encore : quand il fait très chaud, il vaut mieux attendre la fraîcheur, même quand on prie seul.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Comment fait le muezzin pour ces deux témoignages ?",
-  "silence": 0.5
+  "texte": "Ce temps se termine quand l'ombre a grandi de la taille du bâton.",
+  "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "La première fois, à voix basse. Puis il les reprend, à voix haute.",
-  "silence": 0.7
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.",
+  "texte": "On ne compte donc pas la petite ombre du milieu du jour.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Maintenant, on invite les gens.",
+  "texte": "La troisième prière est العَصْر, la prière de l'après-midi.",
   "silence": 0.5
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "حَيَّ عَلَى الصَّلَاةِ.",
+  "texte": "Son temps commence quand celui de la prière précédente se termine. L'une finit, et l'autre commence.",
   "silence": 0.8
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Venez à la prière ! On le dit deux fois.",
-  "silence": 0.7
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "حَيَّ عَلَى الفَلَاحِ.",
-  "silence": 0.8
- },
- {
-  "id": "t09p4",
-  "scene": 9,
-  "texte": "Venez au succès ! On le dit aussi deux fois.",
-  "silence": 0.9
+  "texte": "Il se termine quand l'ombre a grandi de deux fois la taille du bâton.",
+  "silence": 2
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Pour la prière de l'aube, on ajoute ici ces mots, deux fois.",
-  "silence": 0.5
+  "texte": "Il existe un autre avis pour le début. Mets-toi debout, face au soleil, la tête droite. Si ton regard tombe sur le soleil, le temps a commencé. Si le soleil est encore trop haut, attends.",
+  "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ.",
-  "silence": 0.8
+  "texte": "Mais attention : ne fixe jamais le soleil, c'est dangereux pour les yeux.",
+  "silence": 0.7
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "La prière vaut mieux que le sommeil.",
-  "silence": 0.7
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "On ne dit cette phrase pour aucune autre prière.",
-  "silence": 0.7
- },
- {
-  "id": "t10p4",
-  "scene": 10,
-  "texte": "Notre muezzin ne dit donc pas cette phrase dans son appel.",
+  "texte": "Et pour la fin, مَالِك dit que ce temps dure tant que le soleil ne pâlit pas. Pâlir, c'est devenir moins brillant.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "L'appel se termine comme il a commencé.",
+  "texte": "Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب.",
   "silence": 0.5
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 0.8
+  "texte": "Son temps, c'est le coucher du soleil.",
+  "silence": 1.8
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Puis vient la dernière phrase.",
-  "silence": 0.5
+  "texte": "Quand le soleil se cache, cette prière est obligatoire, et on ne la retarde pas. On la fait donc tout de suite.",
+  "silence": 0.7
  },
  {
   "id": "t11p3",
   "scene": 11,
-  "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 0.8
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "Il n'y a d'autre divinité que Dieu.",
-  "silence": 0.7
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Attention : cette dernière phrase, on la dit une seule fois.",
+  "texte": "Même en voyage, on ne raccourcit pas cette prière.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.",
+  "texte": "La cinquième prière est العِشَاء, la prière de la nuit.",
+  "silence": 0.5
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Après le coucher du soleil, il reste une lueur rouge dans le ciel. Il faut attendre qu'elle disparaisse.",
   "silence": 0.8
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Quand il n'y a plus de rouge, le temps de la prière commence.",
+  "silence": 1.6
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Tu as une occupation, ou une excuse ? Tu peux attendre jusqu'à la fin du premier tiers de la nuit. On coupe la nuit en trois parts, et on prend la première.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Mais il vaut mieux prier tout au début.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Cinquième partie. Quand on est prêt à prier, on fait le second appel. Il s'appelle الإِقَامَة.",
-  "silence": 0.8
+  "texte": "À la mosquée, on peut attendre un peu, pour que les gens se rassemblent.",
+  "silence": 0.7
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Écoute, puis répète : الإِقَامَة.",
-  "silence": 3.0
+  "texte": "Encore un conseil pour le soir : ne dors pas avant d'avoir fait cette prière. Ce n'est pas bien vu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et après la prière, évite de discuter sans raison sérieuse.",
+  "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "L'homme doit le faire, même quand il prie seul. C'est une obligation pour lui.",
-  "silence": 0.7
+  "texte": "Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi.",
+  "silence": 0.8
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Et la femme ? Si elle le fait, c'est bien.",
-  "silence": 0.7
+  "texte": "C'est l'aube : الصُّبْح.",
+  "silence": 3.0
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Si elle ne le fait pas, on ne lui reproche rien.",
-  "silence": 0.9
+  "texte": "C'est le milieu du jour : الظُّهْر.",
+  "silence": 3.0
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "C'est l'après-midi : العَصْر.",
+  "silence": 3.0
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "C'est le coucher du soleil : المَغْرِب.",
+  "silence": 3.0
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "C'est la nuit : العِشَاء.",
+  "silence": 3.0
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Cette fois, on dit chaque phrase une seule fois. Sauf une : Dieu est le plus Grand. Celle-là, on la dit deux fois, au début et à la fin. Écoute.",
+  "texte": "Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Beaucoup de mosquées donnent un calendrier, avec les heures de prière de ta ville.",
   "silence": 0.7
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Ces heures changent un peu chaque jour, car elles suivent le soleil. Maintenant, tu sais pourquoi.",
+  "silence": 0.9
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "As-tu remarqué la phrase nouvelle ?",
+  "texte": "Terminons par trois questions.",
   "silence": 0.5
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "قَدْ قَامَتِ الصَّلَاةُ.",
-  "silence": 0.8
+  "texte": "Première question. Comment s'appelle la prière de l'aube ?",
+  "silence": 4.0
  },
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "Cela veut dire : le temps de la prière est venu. C'est le signal : la prière va commencer.",
-  "silence": 0.7
+  "texte": "C'est الصُّبْح.",
+  "silence": 0.8
  },
  {
   "id": "t16p3",
   "scene": 16,
-  "texte": "À toi. قَدْ قَامَتِ الصَّلَاةُ.",
-  "silence": 4
+  "texte": "Deuxième question. Quelle prière fait-on au coucher du soleil ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "C'est المَغْرِب.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Troisième question. Comment s'appelle la prière de la nuit ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p6",
+  "scene": 16,
+  "texte": "C'est العِشَاء.",
+  "silence": 0.8
  },
  {
   "id": "t17p0",
   "scene": 17,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
- },
- {
-  "id": "t17p1",
-  "scene": 17,
-  "texte": "Première question. Que veut dire le mot الأَذَان ?",
-  "silence": 4.0
- },
- {
-  "id": "t17p2",
-  "scene": 17,
-  "texte": "L'appel à la prière.",
-  "silence": 0.8
- },
- {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "Deuxième question. Combien de fois prononce-t-on la toute dernière phrase ?",
-  "silence": 4.0
- },
- {
-  "id": "t17p4",
-  "scene": 17,
-  "texte": "Une seule fois.",
-  "silence": 0.8
- },
- {
-  "id": "t17p5",
-  "scene": 17,
-  "texte": "Troisième question. Quelle prière a une phrase en plus dans son appel ?",
-  "silence": 4.0
- },
- {
-  "id": "t17p6",
-  "scene": 17,
-  "texte": "Celle de l'aube.",
-  "silence": 0.9
- },
- {
-  "id": "t18p0",
-  "scene": 18,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4
  },
  {
-  "id": "t18p1",
-  "scene": 18,
-  "texte": "Réécoute l'appel en entier, en suivant les phrases.",
-  "silence": 0.5
- },
- {
-  "id": "t18p2",
-  "scene": 18,
-  "texte": "Et apprends par cœur le second appel, petit à petit.",
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Apprends les cinq noms, dans l'ordre.",
   "silence": 0.6
  },
  {
-  "id": "t18p3",
-  "scene": 18,
-  "texte": "Dans la leçon onze, nous commencerons enfin la prière elle-même.",
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil.",
   "silence": 0.6
  },
  {
-  "id": "t18p4",
-  "scene": 18,
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Dans la leçon onze, tu apprendras l'appel à la prière.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

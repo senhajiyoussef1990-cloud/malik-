@@ -1,28 +1,28 @@
 {
- "numero": 35,
- "titre": "Vendre et acheter avec honnêteté",
+ "numero": 34,
+ "titre": "Se séparer, et protéger les enfants",
  "plan": [
   "Rappel",
-  "L'usure",
-  "Ne rien cacher",
-  "Savoir ce que l'on achète",
-  "Travailler ensemble"
+  "Le divorce",
+  "Le délai d'attente",
+  "Les droits de la femme",
+  "Les enfants et les parents"
  ],
  "recitations": [],
  "phon": {
-  "أَوْ يَرُدَّهُ وَيَأْخُذَ ثَمَنَهُ": "aw yarouddahou wa ya’khoudha thamanah",
-  "الرِّبَا": "ar-ribâ",
+  "أَرْبَعَةُ أَشْهُرٍ وَعَشْرٌ": "arba‘atou ach-hourin wa ‘achr",
+  "أَنْ يُطَلِّقَهَا فِي طُهْرٍ لَمْ يَقْرَبْهَا فِيهِ طَلْقَةً": "an youtalliqahâ fî touhrin lam yaqrabhâ fîhi talqa",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الطَّلَاق": "at-talâq",
+  "العِدَّة": "al-‘idda",
   "اللَّه": "Allâh",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "عَلَى أَنْ يَكُونَ الرِّبْحُ بَيْنَهُمَا بِقَدْرِ مَا أَخْرَجَ كُلُّ وَاحِدٍ مِنْهُمَا": "‘alâ an yakoûna r-ribhou baynahoumâ bi-qadri mâ akhraja koullou wâhidin minhoumâ",
-  "وَأَحَلَّ اللَّهُ البَيْعَ وَحَرَّمَ الرِّبَا": "wa ahalla Llâhou l-bay‘a wa harrama r-ribâ",
-  "وَالإِجَارَةُ جَائِزَةٌ إِذَا ضَرَبَا لَهَا أَجَلًا وَسَمَّيَا الثَّمَنَ": "wa l-ijâratou jâ’izatoun idhâ darabâ lahâ ajalan wa sammaya th-thaman",
-  "وَلَا يَجُوزُ بَيْعُ الغَرَرِ وَلَا بَيْعُ شَيْءٍ مَجْهُولٍ": "wa lâ yajoûzou bay‘ou l-gharari wa lâ bay‘ou chay’in majhoûl",
-  "وَلَا يَجُوزُ سَلَفٌ يَجُرُّ مَنْفَعَةً": "wa lâ yajoûzou salafoun yajourrou manfa‘a",
-  "وَلَا يَجُوزُ فِي البُيُوعِ التَّدْلِيسُ وَلَا الغِشُّ": "wa lâ yajoûzou fi l-bouyoû‘i t-tadlîsou wa la l-ghichch",
-  "وَلَا يَسُومُ أَحَدٌ عَلَى سَوْمِ أَخِيهِ": "wa lâ yasoûmou ahadoun ‘alâ sawmi akhîh"
+  "وَالحَضَانَةُ لِلْأُمِّ بَعْدَ الطَّلَاقِ": "wa l-hadânatou li-l-oummi ba‘da t-talâq",
+  "وَالسُّكْنَى لِكُلِّ مُطَلَّقَةٍ مَدْخُولٍ بِهَا": "wa s-souknâ li-koulli moutallaqatin madkhoûlin bihâ",
+  "وَطَلَاقُ الثَّلَاثِ فِي كَلِمَةٍ وَاحِدَةٍ بِدْعَةٌ": "wa talâqou th-thalâthi fî kalimatin wâhidatin bid‘a",
+  "وَعَلَى أَبَوَيْهِ الفَقِيرَيْنِ": "wa ‘alâ abawayhi l-faqîrayn",
+  "وَلِلْمَرْأَةِ أَنْ تَفْتَدِيَ مِنْ زَوْجِهَا": "wa li-l-mar’ati an taftadiya min zawjihâ"
  },
  "tableaux": [
   {
@@ -32,7 +32,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-cinquième leçon"
+     "f": "Bienvenue dans la trente-quatrième leçon"
     }
    ]
   },
@@ -42,45 +42,32 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 35",
-     "x": "Vendre et acheter<br>avec honnêteté",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 34"
+     "n": "Leçon 34",
+     "x": "Se séparer,<br>et protéger les enfants",
+     "s": "Lecture guidée de la رِسَالَة, chapitres 32 et 33"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 34",
+   "h": "Rappel de la leçon 33",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Après une séparation, qui garde les enfants ?",
-     "y": "D'abord la mère"
+     "x": "Combien de témoins pour un mariage ?",
+     "y": "Deux"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Après un décès, combien de temps attendre ?",
-     "y": "Quatre mois et dix jours"
+     "x": "Peut-on se marier pour un mois ?",
+     "y": "Non"
     }
    ],
-   "s": "رِسَالَة, chapitre 33, p. 84-86"
-  },
-  {
-   "p": 2,
-   "h": "La règle de départ",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَأَحَلَّ اللَّهُ البَيْعَ وَحَرَّمَ الرِّبَا",
-     "f": "« Dieu a déclaré la vente licite et il a interdit l'usure »"
-    }
-   ],
-   "s": "Coran, sourate 2, verset 275, cité dans la رِسَالَة, chapitre 34, p. 86. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 32, p. 76-77"
   },
   {
    "p": 2,
@@ -88,117 +75,149 @@
    "e": [
     {
      "t": "mot",
-     "q": 0,
-     "a": "الرِّبَا",
-     "f": "l'usure, les intérêts"
+     "q": 1,
+     "a": "الطَّلَاق",
+     "f": "le divorce"
     },
     {
      "t": "rep",
      "q": 3
     }
    ],
-   "s": "Mot tiré du livre, رِسَالَة, chapitre 34, p. 86"
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 32, p. 76"
   },
   {
    "p": 2,
-   "h": "Prêter, c'est aider",
+   "h": "La bonne manière",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "أَنْ يُطَلِّقَهَا فِي طُهْرٍ لَمْ يَقْرَبْهَا فِيهِ طَلْقَةً",
+     "f": "« une formule unique »… « durant laquelle il n'a pas eu de rapports sexuels avec elle »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 80. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Trois fois d'un coup",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "وَلَا يَجُوزُ سَلَفٌ يَجُرُّ مَنْفَعَةً",
-     "f": "« Est illicite le prêt entraînant un profit »"
+     "a": "وَطَلَاقُ الثَّلَاثِ فِي كَلِمَةٍ وَاحِدَةٍ بِدْعَةٌ",
+     "f": "« La répudiation triple prononcée en une seule formule est une innovation »"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 89. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 32, p. 80. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
-   "h": "Ne rien cacher",
+   "p": 2,
+   "h": "La femme aussi peut partir",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَلَا يَجُوزُ فِي البُيُوعِ التَّدْلِيسُ وَلَا الغِشُّ",
-     "f": "« la tromperie consistant à cacher les défauts de l'objet vendu »"
+     "a": "وَلِلْمَرْأَةِ أَنْ تَفْتَدِيَ مِنْ زَوْجِهَا",
+     "f": "« La femme peut racheter sa liberté »"
     },
     {
      "t": "pt",
-     "q": 2,
-     "x": "« le fait de cacher les vices de la marchandise »"
+     "q": 3,
+     "x": "« si elle a été lésée », elle récupère ce qu'elle a donné"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 32, p. 83. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Un défaut caché",
+   "h": "Attendre avant de se remarier",
    "e": [
     {
-     "t": "cit",
+     "t": "mot",
      "q": 1,
-     "a": "أَوْ يَرُدَّهُ وَيَأْخُذَ ثَمَنَهُ",
-     "f": "« ou bien le rendre et en recouvrer le prix »"
+     "a": "العِدَّة",
+     "f": "le délai d'attente"
+    },
+    {
+     "t": "rep",
+     "q": 3
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 33, p. 84. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
-   "h": "Savoir ce que l'on achète",
+   "p": 3,
+   "h": "Combien de temps ?",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَلَا يَجُوزُ بَيْعُ الغَرَرِ وَلَا بَيْعُ شَيْءٍ مَجْهُولٍ",
-     "f": "illicite : « la vente de choses aléatoires ou inconnues »"
+     "x": "Après un divorce : environ trois cycles, ou trois mois"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Ni les poissons encore dans la rivière, ni un fruit qui n'est pas mûr"
+     "x": "Enceinte : jusqu'à la naissance"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "أَرْبَعَةُ أَشْهُرٍ وَعَشْرٌ",
+     "f": "Après un décès : « quatre mois et dix jours »"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 33, p. 84. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "Ne pas passer devant",
+   "h": "Elle garde un toit",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَلَا يَسُومُ أَحَدٌ عَلَى سَوْمِ أَخِيهِ",
-     "f": "« Nul ne devra surenchérir sur le prix offert par un premier acheteur »"
+     "a": "وَالسُّكْنَى لِكُلِّ مُطَلَّقَةٍ مَدْخُولٍ بِهَا",
+     "f": "« Toute femme répudiée, le mariage ayant été consommé, a droit au logement »"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 91. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 33, p. 85. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
-   "h": "Le salaire",
+   "h": "Avec qui vivent les enfants ?",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَالإِجَارَةُ جَائِزَةٌ<br>إِذَا ضَرَبَا لَهَا أَجَلًا وَسَمَّيَا الثَّمَنَ",
-     "f": "Le travail payé est permis, si l'on fixe la durée et le prix"
+     "a": "وَالحَضَانَةُ لِلْأُمِّ بَعْدَ الطَّلَاقِ",
+     "f": "« Le droit de garde »… « appartient à la mère »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Ensuite : la grand-mère, puis la tante maternelle"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 91-92. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 33, p. 86. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
-   "h": "S'associer",
+   "h": "Qui paie pour qui ?",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "عَلَى أَنْ يَكُونَ الرِّبْحُ بَيْنَهُمَا<br>بِقَدْرِ مَا أَخْرَجَ كُلُّ وَاحِدٍ مِنْهُمَا",
-     "f": "« à condition que le gain de chacune soit proportionnel à son apport »"
+     "a": "وَعَلَى أَبَوَيْهِ الفَقِيرَيْنِ",
+     "f": "« à l'égard de ses père et mère pauvres »"
+    },
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Ses enfants, jusqu'à ce qu'ils soient grands"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 92. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 33, p. 86. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -208,25 +227,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Je prête 100 euros : combien doit-on me rendre ?",
-     "y": "100 euros"
+     "x": "Combien de fois prononce-t-on le divorce ?",
+     "y": "Une seule fois"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "L'objet a un défaut : que fait-on ?",
-     "y": "On le dit"
+     "x": "Après un décès, combien de temps attendre ?",
+     "y": "Quatre mois et dix jours"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Que fixe-t-on avant un travail ?",
-     "y": "La durée et le prix"
+     "x": "Après une séparation, qui garde les enfants ?",
+     "y": "D'abord la mère"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 34, p. 86-93"
+   "s": "Réponses : رِسَالَة, chapitres 32 et 33, p. 80-86"
   },
   {
    "p": 5,
@@ -235,21 +254,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Rendre une chose empruntée"
+     "x": "Ne jamais parler sous la colère"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Dire la vérité sur un objet que l'on vend"
+     "x": "Rendre service à ses parents"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 36",
-     "x": "Chapitres 35 et 36 : le testament, les dons et les objets trouvés"
+     "n": "Leçon 35",
+     "x": "Chapitre 34 : vendre et acheter avec honnêteté"
     }
    ],
-   "s": "رِسَالَة, chapitres 34 à 36, p. 86-100. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 33 et 34, p. 84-95. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

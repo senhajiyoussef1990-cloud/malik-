@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quarante-troisième leçon.",
+  "texte": "Bienvenue dans cette quarante-deuxième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Un simple bonjour peut être une prière. Le salut des musulmans demande à اللَّه, سُبْحَانَهُ وَتَعَالَى, la paix pour l'autre.",
+  "texte": "Trois fois par jour, tu peux penser à اللَّه, سُبْحَانَهُ وَتَعَالَى, sans te lever de ta chaise. Comment ? En mangeant !",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Aujourd'hui, tu apprends à saluer, et à entrer chez les gens avec respect.",
+  "texte": "Cette leçon est facile, et tu peux l'appliquer dès ton prochain repas.",
   "silence": 0.9
  },
  {
@@ -32,270 +32,276 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Quels sont les deux mots à dire avant de manger ?",
+  "texte": "Quelle chaussure met-on en premier ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "On dit : بِسْمِ اللَّهِ.",
+  "texte": "La droite.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Et que dit-on après le repas ?",
+  "texte": "Un homme peut-il porter une bague en or ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "On dit : الحَمْدُ لِلَّهِ.",
+  "texte": "Non.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Quand on rencontre quelqu'un, on dit :",
+  "texte": "Deuxième partie. Avant la première bouchée, on dit deux mots.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "السَّلَامُ عَلَيْكُمْ.",
+  "texte": "بِسْمِ اللَّهِ.",
   "silence": 1.0
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Que la paix soit sur vous.",
+  "texte": "Au nom de Dieu.",
   "silence": 0.6
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Répète : السَّلَامُ عَلَيْكُمْ.",
+  "texte": "Répète : بِسْمِ اللَّهِ.",
   "silence": 3.5
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "Et on mange avec la main droite.",
+  "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Et l'autre répond : وَعَلَيْكُمُ السَّلَامُ.",
-  "silence": 1.0
+  "texte": "Si tes mains sont sales, lave-les avant de manger.",
+  "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Sur vous aussi, la paix.",
+  "texte": "Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Répète : وَعَلَيْكُمُ السَّلَامُ.",
-  "silence": 3.5
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Saluer le premier, c'est une sunna. Mais répondre, c'est obligatoire. Quand on te salue, ne reste donc pas silencieux.",
-  "silence": 0.6
- },
- {
-  "id": "t04p4",
-  "scene": 4,
-  "texte": "Si l'autre te salue avec une phrase plus longue, réponds-lui avec une phrase aussi belle.",
+  "texte": "On ne se lave pas les mains avec de la nourriture.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Qui doit saluer le premier ?",
+  "texte": "Troisième partie. Jusqu'où peut-on manger ? Il y a une belle règle.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Celui qui est en voiture, ou à vélo, salue celui qui marche. Et celui qui marche salue celui qui est assis.",
+  "texte": "Imagine ton ventre en trois parties. Un tiers pour la nourriture, un tiers pour la boisson, et un tiers pour respirer.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Dans un groupe, si une seule personne salue, cela suffit pour tout le groupe. C'est pareil pour la réponse.",
-  "silence": 0.6
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Se serrer la main est une belle habitude.",
+  "texte": "On s'arrête donc avant d'avoir mal au ventre.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Vous êtes trois.",
+  "texte": "Quand tout le monde mange dans le même plat, tu prends devant toi, pas devant ton voisin.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Deux personnes ne se parlent pas à voix basse, en laissant la troisième toute seule.",
+  "texte": "Tu finis ta bouchée avant d'en prendre une autre.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Elle pourrait croire que l'on parle d'elle. Et cela fait de la peine.",
+  "texte": "Tu mâches bien. Et tu ne souffles pas sur la nourriture.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Quatrième partie. Tu arrives chez quelqu'un. Tu n'entres pas directement.",
+  "texte": "Quatrième partie. Et pour boire ?",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Tu frappes, et tu demandes la permission, jusqu'à trois fois.",
+  "texte": "Tu bois par petites gorgées, pas d'un seul coup.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Si l'on te répond, tu entres. Sinon, tu repars, sans te fâcher.",
+  "texte": "Pour respirer, tu éloignes le verre de ta bouche. Puis tu recommences, si tu veux.",
   "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Même dans ta famille, frappe avant d'entrer dans une chambre.",
+  "texte": "Boire debout est permis.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quelqu'un est malade ? Va le voir.",
+  "texte": "Tu partages une boisson ? Après toi, tu passes le verre à ton voisin de droite.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Reste peu de temps, parle-lui avec douceur, et demande à Dieu de le guérir.",
+  "texte": "Et on ne boit pas dans un verre en or, ou en argent.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. La mosquée n'est pas un atelier. On n'y fait pas son travail.",
+  "texte": "Cinquième partie. Le repas est fini. On remercie Dieu.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "On n'y mange pas un vrai repas. Quelque chose de léger et de sec, comme une datte, c'est permis.",
-  "silence": 0.6
+  "texte": "الحَمْدُ لِلَّهِ.",
+  "silence": 1.0
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "On la garde propre, comme la maison d'une personne que l'on aime.",
+  "texte": "Louange à Dieu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Répète : الحَمْدُ لِلَّهِ.",
+  "silence": 3.5
+ },
+ {
+  "id": "t09p4",
+  "scene": 9,
+  "texte": "Puis tu te nettoies les dents.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Tu pars en voyage ? En montant, dis : بِسْمِ اللَّهِ.",
+  "texte": "Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Une fois installé, on récite ces mots du Coran. Ils sont à l'écran, avec les lettres françaises.",
-  "silence": 0.6
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "On y remercie Dieu : sans Lui, nous ne pourrions pas conduire ces machines, ni ces animaux.",
-  "silence": 0.6
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant.",
+  "texte": "L'odeur gênerait les autres. Cuits, il n'y a pas de problème.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Une dernière chose.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Quelqu'un te salue. Est-ce obligatoire de répondre ?",
-  "silence": 4.0
+  "texte": "Quelqu'un se marie, et il t'invite au repas ? Tu y vas.",
+  "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Oui.",
-  "silence": 0.8
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Deuxième question. Combien de fois demande-t-on la permission d'entrer ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "Trois fois, pas plus.",
-  "silence": 0.8
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Troisième question. Vous êtes trois. Que faut-il éviter ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "De parler à voix basse à deux.",
-  "silence": 0.8
+  "texte": "Sauf s'il y a là-bas des choses clairement interdites. Et une fois sur place, tu manges si tu en as envie.",
+  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Cette semaine, chaque jour, salue quelqu'un le premier.",
-  "silence": 0.6
+  "texte": "Première question. Que dit-on avant de manger ?",
+  "silence": 4.0
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et prends des nouvelles d'une personne malade.",
-  "silence": 0.6
+  "texte": "On dit : بِسْمِ اللَّهِ.",
+  "silence": 0.8
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon quarante-quatre, tu apprendras les petites prières de la journée, du matin au soir.",
-  "silence": 0.6
+  "texte": "Deuxième question. Avec quelle main mange-t-on ?",
+  "silence": 4.0
  },
  {
   "id": "t12p4",
   "scene": 12,
+  "texte": "Avec la main droite.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. Et que dit-on après le repas ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "On dit : الحَمْدُ لِلَّهِ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Dis ces deux phrases à chaque repas, jusqu'à la prochaine leçon.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et arrête-toi de manger avant d'être trop plein.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Dans la leçon quarante-trois, tu apprendras à bien saluer, et à entrer chez les gens.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

@@ -1,39 +1,33 @@
 {
  "numero": 9,
- "titre": "Les cinq prières et leurs heures",
+ "titre": "Quand on n'a pas d'eau",
  "plan": [
   "Rappel",
-  "Les cinq noms",
-  "Le jour",
-  "Le soir",
+  "Quand ?",
+  "Les gestes",
+  "Les chaussures",
   "Pratique et révision"
  ],
- "recitations": [
-  {
-   "apres": "t04p0",
-   "verset": "004103",
-   "silence": 1
-  }
- ],
+ "recitations": [],
  "phon": {
-  "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ": "idhâ zâlati ch-chamsou ‘an kabidi s-samâ’",
+  "آخِرِهِ": "âkhirih",
+  "أَوَّلِهِ": "awwalih",
   "التَّيَمُّم": "at-tayammoum",
+  "التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ": "at-tayammoumou yajibou li-‘adami l-mâ’i fi s-safar, idhâ ya’isa an yajidahou fi l-waqt",
+  "الخُفّ": "al-khouff",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "الصُّبْح": "as-soubh",
-  "الظُّهْر": "adh-dhouhr",
-  "العَصْر": "al-‘asr",
-  "العِشَاء": "al-‘ichâ’",
-  "اللَّه": "Allâh",
-  "المَغْرِب": "al-maghrib",
+  "الغُسْل": "al-ghousl",
+  "ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ": "thoumma yadribou bi-yadayhi l-ard",
+  "ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا": "thoumma yamsahou l-yousrâ bi-l-youmnâ hâkadhâ",
+  "ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا": "thoumma yamsahou bihimâ wajhahou koullahou mashâ",
   "رِسَالَة": "Risâla",
-  "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "غَيْبُوبَةُ الشَّفَقِ": "ghayboûbatou ch-chafaq",
-  "فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ": "fa-awwalou waqtiha nsidâ‘ou l-fajr",
-  "فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا": "Fa-idhâ qadaytoumou s-salâta fa-dhkourou Llâha qiyâman wa qou‘oûdan wa ‘alâ jounoûbikoum. Fa-idha tma’nantoum fa-aqîmou s-salâh. Inna s-salâta kânat ‘ala l-mou’minîna kitâban mawqoûtâ.",
-  "فَوَقْتُهَا غُرُوبُ الشَّمْسِ": "fa-waqtouhâ ghouroûbou ch-chams",
+  "فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ": "fa-yamsahou youmnâhou bi-yousrâh",
+  "فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا": "fi l-hadari wa s-safari mâ lam yanzi‘houmâ",
+  "كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ": "kayfa châ’a wa tayassara ‘alayhi wa aw‘aba l-masha la-ajza’ah",
   "مَالِك": "Mâlik",
-  "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ": "wa awwalou waqti l-‘asri âkhirou waqti dh-dhouhr",
-  "وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ": "wa s-salawâtou l-khamsou farîda"
+  "مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ": "min tourâbin aw ramlin aw hijâratin aw sabakha",
+  "وَسَطِهِ": "wasatih",
+  "يَضْرِبُ بِيَدَيْهِ الأَرْضَ": "yadribou bi-yadayhi l-ard"
  },
  "tableaux": [
   {
@@ -54,14 +48,507 @@
      "t": "titre",
      "q": 0,
      "n": "Leçon 9",
-     "x": "Les cinq prières et leurs heures",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 8"
+     "x": "Quand on n'a pas d'eau",
+     "s": "Lecture guidée de la رِسَالَة, chapitres 6 et 7"
     }
    ]
   },
   {
    "p": 1,
    "h": "Rappel de la leçon 8",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot الغُسْل ?",
+     "y": "Le grand lavage"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Par quel côté du corps commence-t-on ?",
+     "y": "Par le côté droit"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 5, p. 28"
+  },
+  {
+   "p": 2,
+   "h": "Le mot à retenir",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "التَّيَمُّم",
+     "f": "se purifier avec la terre, sans eau"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 6"
+  },
+  {
+   "p": 2,
+   "h": "Premier cas : pas d'eau en voyage",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ<br>إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ",
+     "f": "Il est obligatoire « quand on n'a pas d'eau en voyage et qu'on désespère d'en trouver au moment fixé pour la prière. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Trois autres cas",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« quand le fidèle ne peut toucher l'eau, en voyage ou en stationnement dans une agglomération, en raison d'une maladie »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« quand, bien que malade, il peut toucher l'eau mais ne trouve personne pour la lui donner »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« le voyageur qui a de l'eau à sa portée, mais qui ne peut y accéder par crainte des brigands ou des bêtes fauves »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Faut-il attendre l'eau ?",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "آخِرِهِ",
+     "f": "« certain qu'il trouvera de l'eau »",
+     "s": "« il attendra jusqu'à la fin de ce temps »"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "أَوَّلِهِ",
+     "f": "« s'il désespère de trouver de l'eau »",
+     "s": "« dès le commencement du moment de la prière »"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "وَسَطِهِ",
+     "f": "« S'il ignore s'il trouvera de l'eau »",
+     "s": "« au milieu de la période fixée pour la prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Qui doit recommencer sa prière ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« le malade qui n'aura trouvé personne pour lui donner de l'eau »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« celui qui a été retenu par la crainte des bêtes fauves et autres »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« le voyageur qui craignait de ne pas arriver à l'eau en temps voulu, tout en espérant y arriver à temps »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« Seuls ceux-là sont tenus de recommencer la prière. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Pour combien de prières ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Aucune des personnes ci-dessus énumérées ne peut faire deux prières avec un seul … »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« sauf le malade qui ne peut toucher l'eau en raison d'un mal corporel persistant »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Un autre avis : ce malade aussi le refait « pour chaque prière »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« d'après Mâlik, … celui qui se rappelle des prières omises … peut les faire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Avec quoi ?",
+   "g": [
+    [
+     "sol",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ",
+     "f": "« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Cette terre est pure, c'est-à-dire propre"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "1. Les mains sur la terre",
+   "g": [
+    [
+     "sol",
+     0
+    ],
+    [
+     "secouer",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "يَضْرِبُ بِيَدَيْهِ الأَرْضَ",
+     "f": "« Le fidèle posera les mains sur le sol »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« si quelque chose adhère à celles-ci, il les secouera légèrement »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "2. Le visage",
+   "g": [
+    [
+     "visageS",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا",
+     "f": "« puis il se les passera sur tout le visage en frottant légèrement »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "3. Les mains sur la terre, encore",
+   "g": [
+    [
+     "sol",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ",
+     "f": "« puis il les posera à nouveau sur le sol »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "4. Le bras droit : le dessus",
+   "g": [
+    [
+     "avDos",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ",
+     "f": "La main gauche passe sur le bras droit."
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« il passera ses doigts sur le dos de la main et sur l'avant-bras … et il devra prolonger ce geste jusqu'au coude »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "4. Le bras droit : l'intérieur",
+   "g": [
+    [
+     "avDed",
+     0
+    ],
+    [
+     "pouce",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Puis il saisira avec la main la face interne de l'avant-bras à partir du pli du coude et glissera ainsi jusqu'au poignet »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Puis il se passera la face interne du pouce gauche sur la face externe du pouce droit. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29-30. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "5. Le bras gauche, puis les paumes",
+   "g": [
+    [
+     "avG",
+     0
+    ],
+    [
+     "paumes",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا",
+     "f": "« Il fera les mêmes opérations pour la main gauche avec la main droite. »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Ayant atteint le poignet, il se frottera le creux de la main droite avec le creux de la main gauche jusqu'aux extrémités des doigts. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "C'est trop difficile ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ<br>وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ",
+     "f": "« … comme cela lui est le plus commode, pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Il remplace aussi le grand lavage",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Quand ils « ne trouvent pas d'eau pour la purification par lavage », ils font ces gestes « et pourront prier »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Mais, s'ils trouvent ensuite de l'eau, ils se purifieront par lavage et ne recommenceront pas les prières déjà faites. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Il devra attendre de trouver de l'eau en quantité »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une facilité pour les pieds",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "الخُفّ",
+     "f": "une chaussure en cuir, qui couvre le pied et les chevilles"
+    },
+    {
+     "t": "rep",
+     "q": 1
+    }
+   ],
+   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 7. Définition donnée par la chaîne"
+  },
+  {
+   "p": 4,
+   "h": "À quelle condition ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا",
+     "f": "« Le fidèle peut passer la main sur ses chaussures pour les humecter » … « à la condition qu'il ne se soit pas [préalablement] déchaussé »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« quand il se sera chaussé après s'être lavé les pieds au cours d'ablutions rendant la prière valable »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le geste, avec les mains mouillées",
+   "g": [
+    [
+     "khuffD",
+     0
+    ],
+    [
+     "khuffG",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« … sa main droite sur la partie supérieure de la chaussure, à partir de l'extrémité des orteils. Il placera sa main gauche par-dessous et fera ainsi glisser les mains jusqu'aux chevilles »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Il fera de même pour la chaussure du pied gauche en mettant sa main gauche par-dessus et sa main droite par-dessous. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une chaussure propre",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« … il ne passera pas la main sur la terre qui pourrait se trouver sous sa chaussure, ou sur le crottin d'une bête de somme. Il devra au préalable enlever cela en frottant ou en le lavant. »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Un autre avis pour le dessous : « en commençant aux chevilles pour aboutir aux extrémités des orteils »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 7, p. 30-31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "On recommence ensemble",
+   "e": [
+    {
+     "t": "gril",
+     "q": 0,
+     "m": [
+      [
+       "sol",
+       1,
+       0,
+       "Les mains au sol"
+      ],
+      [
+       "secouer",
+       2,
+       0,
+       "Secouer un peu"
+      ],
+      [
+       "visageS",
+       3,
+       0,
+       "Le visage"
+      ],
+      [
+       "sol",
+       4,
+       0,
+       "Les mains au sol"
+      ],
+      [
+       "avDos",
+       5,
+       0,
+       "Bras droit"
+      ],
+      [
+       "avG",
+       6,
+       0,
+       "Bras gauche"
+      ],
+      [
+       "paumes",
+       7,
+       0,
+       "Les paumes"
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29-30. Visage et mains : dessins de la chaîne"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
    "e": [
     {
      "t": "qu",
@@ -76,373 +563,16 @@
      "r": 4,
      "x": "Combien de fois pose-t-on les mains sur la terre ?",
      "y": "Deux fois"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 6, p. 29"
-  },
-  {
-   "p": 2,
-   "h": "Cinq prières, chaque jour",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ",
-     "f": "« Les cinq prières sont d'obligation divine. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 120. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Chaque prière a son heure",
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا",
-     "f": "« … la Salât demeure, pour les croyants, une prescription, à des temps déterminés. »"
-    }
-   ],
-   "s": "Coran, sourate 4, verset 103. Récitation : Aaqib Azeez. Trad. M. Hamidullah"
-  },
-  {
-   "p": 2,
-   "h": "Les cinq noms",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "الصُّبْح",
-     "f": "À l'aube"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "الظُّهْر",
-     "f": "Au milieu du jour"
-    },
-    {
-     "t": "lig",
-     "q": 3,
-     "a": "العَصْر",
-     "f": "L'après-midi"
-    },
-    {
-     "t": "lig",
-     "q": 4,
-     "a": "المَغْرِب",
-     "f": "Au coucher du soleil"
-    },
-    {
-     "t": "lig",
-     "q": 5,
-     "a": "العِشَاء",
-     "f": "La nuit"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "1. La prière de l'aube",
-   "g": [
-    [
-     "aube",
-     1
-    ],
-    [
-     "aubeFin",
-     2
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ",
-     "f": "Début : « quand l'aurore fend [les ténèbres] en répandant de la lumière à l'extrême Est »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Fin : « la clarté brillante qui … accompagne l'apparition du bord du disque solaire »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Une astuce : regarder l'ombre",
-   "g": [
-    [
-     "midi",
-     1
-    ],
-    [
-     "ombre1",
-     3
-    ]
-   ],
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Plante un bâton dans le sol : il fait une ombre"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Au milieu du jour, l'ombre est très courte"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Puis le soleil descend, et l'ombre grandit"
-    }
-   ],
-   "s": "Exemple de la chaîne, pour comprendre l'ombre dont parle la رِسَالَة, chapitre 8, p. 31"
-  },
-  {
-   "p": 3,
-   "h": "2. La prière du milieu du jour",
-   "g": [
-    [
-     "midi",
-     0
-    ],
-    [
-     "ombre1",
-     2
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ",
-     "f": "Début : « le moment où le soleil décline du milieu du ciel et où l'ombre commence à augmenter »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Fin : « le moment où l'ombre de chaque objet devient égale à cet objet »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Et en été ?",
-   "g": [
-    [
-     "midi",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "f": "« En été, il est recommandé de retarder cette prière jusqu'au moment où l'ombre de chaque chose a augmenté d'un quart »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Le livre cite aussi d'autres avis"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "3. La prière de l'après-midi",
-   "g": [
-    [
-     "ombre1",
-     0
-    ],
-    [
-     "ombre2",
-     2
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ",
-     "f": "Début : la fin du temps de la prière précédente"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Fin : « le moment où l'ombre de chaque objet devient égale à deux fois celui-ci »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Un autre avis, celui de Malik : « tant que le soleil ne pâlit pas »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "4. La prière du coucher du soleil",
-   "g": [
-    [
-     "couchant",
-     1
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "فَوَقْتُهَا غُرُوبُ الشَّمْسِ",
-     "f": "« … son temps, c'est le coucher du soleil. »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« Quand donc le soleil se cache derrière le voile [de la nuit tombante] cette prière est obligatoire et on ne peut la retarder. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "5. La prière de la nuit",
-   "g": [
-    [
-     "rouge",
-     0
-    ],
-    [
-     "nuit",
-     2
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "غَيْبُوبَةُ الشَّفَقِ",
-     "f": "Début : quand « disparaît la lueur crépusculaire du soir »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Jusqu'au « premier tiers de la nuit pour ceux qui veulent la différer en raison d'une occupation ou d'une excuse »"
-    },
-    {
-     "t": "pt",
-     "q": 4,
-     "x": "« Mais il vaut mieux faire cette prière tout au début de son temps. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31-32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Avant et après cette prière",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "f": "« Il est réprouvable de dormir avant et, après, de s'entretenir de choses qui n'ont point un caractère d'occupation [sérieuse]. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "On recommence ensemble",
-   "e": [
-    {
-     "t": "gril",
-     "q": 0,
-     "m": [
-      [
-       "aube",
-       1,
-       0,
-       "L'aube"
-      ],
-      [
-       "midi",
-       2,
-       0,
-       "Milieu du jour"
-      ],
-      [
-       "ombre1",
-       3,
-       0,
-       "L'après-midi"
-      ],
-      [
-       "couchant",
-       4,
-       0,
-       "Coucher du soleil"
-      ],
-      [
-       "nuit",
-       5,
-       0,
-       "La nuit"
-      ]
-     ]
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne"
-  },
-  {
-   "p": 5,
-   "h": "Dans la vie de tous les jours",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Beaucoup de mosquées donnent un calendrier avec les heures de prière"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Les heures changent un peu chaque jour, car elles suivent le soleil"
-    }
-   ],
-   "s": "Conseil pratique de la chaîne, qui ne vient pas du livre"
-  },
-  {
-   "p": 5,
-   "h": "Vérifions",
-   "e": [
-    {
-     "t": "qu",
-     "q": 1,
-     "r": 2,
-     "x": "Combien y a-t-il de prières obligatoires par jour ?",
-     "y": "Cinq"
-    },
-    {
-     "t": "qu",
-     "q": 3,
-     "r": 4,
-     "x": "Comment s'appelle la prière de l'aube ?",
-     "y": "الصُّبْح"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Quelle prière fait-on au coucher du soleil ?",
-     "y": "المَغْرِب"
+     "x": "Quelles parties du corps essuie-t-on ?",
+     "y": "Le visage, puis les bras jusqu'aux coudes"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 8, p. 31, et chapitre 40, p. 120"
+   "s": "Réponses : رِسَالَة, chapitre 6, p. 29-30"
   },
   {
    "p": 5,
@@ -451,21 +581,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Apprendre les cinq noms, dans l'ordre"
+     "x": "Revoir les gestes, avec les dessins"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Regarder le ciel à l'aube, au milieu du jour et au coucher du soleil"
+     "x": "Retenir le mot التَّيَمُّم"
     },
     {
      "t": "suite",
      "q": 3,
      "n": "Leçon 10",
-     "x": "Chapitre 9 : l'appel à la prière"
+     "x": "Chapitre 8 : les cinq prières et leurs heures"
     }
    ],
-   "s": "رِسَالَة, chapitres 8 et 9, p. 31-32. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 6 à 8, p. 29-31. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

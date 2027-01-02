@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-septième leçon.",
+  "texte": "Bienvenue dans cette vingt-sixième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Tout ce que nous avons vient de اللَّه, سُبْحَانَهُ وَتَعَالَى. Et dans cet argent, il y a une part pour les pauvres.",
+  "texte": "Parfois, on a besoin de silence. On laisse le travail, le téléphone et les visites, pour être seul avec اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Qui doit donner, combien, et quand ? Tu vas voir, le calcul est facile.",
+  "texte": "C'est possible, pendant quelques jours, à la mosquée. Voyons comment.",
   "silence": 0.9
  },
  {
@@ -32,193 +32,181 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "La retraite, où la fait-on ?",
+  "texte": "Quand on a manqué un jour de jeûne, que fait-on ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "À la mosquée.",
+  "texte": "On le refait, après le Ramadan.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Est-elle obligatoire ?",
+  "texte": "Peut-on jeûner le jour de la fête ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Non, c'est une belle action en plus.",
+  "texte": "Non, c'est interdit.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le mot du jour est court.",
+  "texte": "Deuxième partie. Cette retraite porte un nom.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "C'est الزَّكَاة.",
+  "texte": "En arabe, c'est الِاعْتِكَاف.",
   "silence": 0.7
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "C'est l'un des cinq piliers de l'islam, comme la prière et le jeûne.",
+  "texte": "On reste à la mosquée, jour et nuit, pour prier, lire le Coran et penser à Dieu.",
   "silence": 0.6
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Répète : الزَّكَاة.",
+  "texte": "Répète : الِاعْتِكَاف.",
   "silence": 3.0
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "La zakat est obligatoire sur trois choses : l'argent, les récoltes et les troupeaux.",
+  "texte": "Non, ce n'est pas obligatoire. C'est une très belle action, en plus.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Aujourd'hui, nous parlons de l'argent. Le reste, ce sera dans la prochaine leçon.",
-  "silence": 0.6
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part.",
+  "texte": "Beaucoup de musulmans la font à la fin du Ramadan.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Celui qui a peu d'argent ne paie pas la zakat. Il faut avoir une quantité minimum.",
+  "texte": "Il y a trois conditions. Un : il faut jeûner, même en dehors du Ramadan.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Pour l'or, c'est vingt dinars. Le dinar était une pièce en or.",
+  "texte": "Deux : les jours se suivent, sans coupure.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Aujourd'hui, on compte environ quatre-vingt-cinq grammes d'or. Ta mosquée peut te dire combien cela fait en argent, cette année.",
+  "texte": "Trois : on la fait dans une mosquée, pas à la maison.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Pour l'argent métal, c'était deux cents pièces, que l'on appelait des dirhams.",
+  "texte": "Et si un vendredi tombe pendant ta retraite, choisis une mosquée où l'on fait la prière du vendredi.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Il y a une deuxième condition : le temps.",
+  "texte": "Combien de temps ? Dans l'école malikite, on aime que cela dure au moins dix jours.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Tu as gardé cet argent pendant une année entière ? Alors tu donnes la zakat. Une fois par an, pas plus.",
-  "silence": 0.6
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "On compte l'année du calendrier musulman, celui de la lune.",
+  "texte": "Mais on peut faire moins, par exemple un jour et une nuit.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Quatrième partie. Combien donner ? Le quart du dixième.",
+  "texte": "Tu te rappelles ? En islam, la journée commence le soir.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Cela fait un sur quarante. Ou, si tu préfères, deux et demi pour cent.",
+  "texte": "On entre donc à la mosquée avant le coucher du soleil.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Le plus simple : tu divises par quarante.",
+  "texte": "Et on sort le dernier jour, quand le soleil est couché.",
   "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Un exemple, si tu dépasses le minimum. Tu as quatre mille euros : tu divises par quarante, et tu donnes cent euros.",
+  "texte": "Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Tu as des dettes ? Tu les retires d'abord de ton argent.",
+  "texte": "Quatrième partie. Pendant la retraite, on reste à l'intérieur.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "S'il ne te reste plus assez, tu n'as pas de zakat à payer.",
+  "texte": "On sort seulement pour les besoins naturels, comme aller aux toilettes.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la zakat, pour une seule année.",
+  "texte": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits : tu ne paies rien pour eux.",
+  "texte": "Deux choses cassent la retraite, et il faut alors tout recommencer.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Les bijoux qu'une femme porte ne comptent pas non plus. Il existe un autre avis : certaines écoles les comptent.",
+  "texte": "La première : manger exprès pendant la journée.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Mais les marchandises d'un commerçant, celles qu'il achète pour les revendre, elles, comptent.",
+  "texte": "La seconde : avoir des rapports entre époux, même la nuit.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "À qui la donner ? D'abord aux pauvres, et à ceux qui sont dans le besoin.",
+  "texte": "Cinquième partie. Tu tombes malade ? Tu rentres chez toi.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Le Coran donne la liste complète, dans la sourate neuf, au verset soixante.",
+  "texte": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Tu peux la donner toi-même, ou passer par une mosquée ou une association sérieuse.",
-  "silence": 0.6
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Et on la donne avec discrétion, sans jamais humilier celui qui reçoit.",
+  "texte": "Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.",
   "silence": 0.9
  },
  {
@@ -230,37 +218,37 @@
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Pour payer la zakat, combien de temps faut-il avoir gardé l'argent ?",
+  "texte": "Première question. Où fait-on cette retraite ?",
   "silence": 4.0
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Un an.",
+  "texte": "À la mosquée.",
   "silence": 0.8
  },
  {
   "id": "t11p3",
   "scene": 11,
-  "texte": "Deuxième question. Pour faire le calcul, par combien divise-t-on ?",
+  "texte": "Deuxième question. Pendant la retraite, faut-il jeûner ?",
   "silence": 4.0
  },
  {
   "id": "t11p4",
   "scene": 11,
-  "texte": "Par quarante.",
+  "texte": "Oui, c'est une condition.",
   "silence": 0.8
  },
  {
   "id": "t11p5",
   "scene": 11,
-  "texte": "Troisième question. Paie-t-on la zakat sur la maison que l'on habite ?",
+  "texte": "Troisième question. À quel moment entre-t-on à la mosquée ?",
   "silence": 4.0
  },
  {
   "id": "t11p6",
   "scene": 11,
-  "texte": "Non.",
+  "texte": "Avant le coucher du soleil.",
   "silence": 0.8
  },
  {
@@ -272,19 +260,19 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents.",
+  "texte": "Passe dix minutes au calme, sans téléphone, et pense à Dieu.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et si tu as assez d'argent, note la date, pour compter ton année.",
+  "texte": "Et cherche une mosquée qui accueille les retraites, près de chez toi.",
   "silence": 0.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon vingt-huit, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan.",
+  "texte": "Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin.",
   "silence": 0.6
  },
  {

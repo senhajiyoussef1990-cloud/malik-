@@ -16,87 +16,87 @@ L = {  # titre YouTube, présentation, ce que l'on apprend, récitation, mots-cl
     ["L'Heure et le retour à la vie", "Dieu pardonne à celui qui se repent", "Le Paradis et l'Enfer", "La balance, le livre de chacun et le pont"], "sourate 99, verset 7, et sourate 84, versets 7 à 9", "jour dernier, jugement dernier, paradis en islam, enfer islam, tawba, sirat, vie après la mort"),
 5: ("La foi en islam : le cœur, la parole et les actes | Leçon 5", "Croire, c'est dans le cœur, dans les mots et dans les actes. Cette leçon explique aussi l'intention, les anges et les compagnons du Prophète.",
     ["Les trois parties de la foi", "L'intention : pourquoi elle compte", "Les âmes après la mort, et les questions de la tombe", "Les anges qui écrivent, et les compagnons"], "sourate 14, verset 27", "foi en islam, iman, intention, niyya, anges en islam, compagnons du prophète, questions de la tombe"),
-6: ("Comment faire ses ablutions, geste par geste (école malikite) | Leçon 6", "Tous les gestes de l'ablution (woudou), montrés un par un avec des dessins animés, et les cas où il faut la refaire.",
+7: ("Comment faire ses ablutions, geste par geste (école malikite) | Leçon 7", "Tous les gestes de l'ablution (woudou), montrés un par un avec des dessins animés, et les cas où il faut la refaire.",
     ["Quand et pourquoi faire l'ablution", "Quelle eau utiliser, sans gaspiller", "Les gestes, dans l'ordre", "Ce que l'on dit après"], None, "ablution, ablutions, woudou, wudu, comment faire ses ablutions, petites ablutions, apprendre à prier"),
-7: ("Le grand lavage (ghousl) : quand et comment le faire ? | Leçon 7", "Le grand lavage, étape par étape, avec des dessins. Un passage est destiné à celui qui vient de se convertir.",
+8: ("Le grand lavage (ghousl) : quand et comment le faire ? | Leçon 8", "Le grand lavage, étape par étape, avec des dessins. Un passage est destiné à celui qui vient de se convertir.",
     ["Quand le grand lavage est obligatoire", "Le nouveau converti", "Les sept étapes, dans l'ordre", "Les endroits à ne pas oublier"], None, "ghousl, ghusl, grandes ablutions, grand lavage, comment faire le ghusl, nouveau converti"),
-8: ("Pas d'eau pour prier ? Le tayammum, geste par geste | Leçon 8", "Pas d'eau, ou une maladie qui empêche de la toucher ? Voici comment se purifier avec la terre, et une facilité pour les chaussures.",
+9: ("Pas d'eau pour prier ? Le tayammum, geste par geste | Leçon 9", "Pas d'eau, ou une maladie qui empêche de la toucher ? Voici comment se purifier avec la terre, et une facilité pour les chaussures.",
     ["Quand on peut se purifier sans eau", "Les gestes, montrés un par un", "La façon la plus simple de faire les bras", "Passer les mains mouillées sur ses chaussures en cuir (khouff)"], "sourate 5, verset 6 (en français)", "tayammum, tayamoum, ablutions sèches, prier sans eau, ablution malade, khuff, essuyer les chaussures"),
-9: ("Les cinq prières : leurs noms et leurs heures | Leçon 9", "Quand commence chaque prière, et quand finit-elle ? Tout est montré avec le ciel, le soleil et une simple ombre.",
+10: ("Les cinq prières : leurs noms et leurs heures | Leçon 10", "Quand commence chaque prière, et quand finit-elle ? Tout est montré avec le ciel, le soleil et une simple ombre.",
     ["Les cinq noms, à écouter et à répéter", "L'heure de chaque prière", "Une astuce : regarder l'ombre"], "sourate 4, verset 103", "heures de prière, cinq prières, fajr, sobh, dhuhr, asr, maghrib, isha, horaires prière"),
-10: ("L'appel à la prière expliqué, phrase par phrase | Leçon 10", "Que dit l'appel à la prière ? Chaque phrase est traduite, puis tu écoutes l'appel en entier, dans la forme décrite par le livre.",
+11: ("L'appel à la prière expliqué, phrase par phrase | Leçon 11", "Que dit l'appel à la prière ? Chaque phrase est traduite, puis tu écoutes l'appel en entier, dans la forme décrite par le livre.",
     ["Le sens de chaque phrase", "L'appel complet, à suivre à l'écran", "Le second appel, juste avant de prier"], None, "adhan, adhane, appel à la prière, iqama, muezzin, adhan malikite, adhan traduction"),
-11: ("Apprendre à prier (1) : debout et incliné, école malikite | Leçon 11", "Comment commencer la prière ? Les gestes et les paroles, un par un, avec des dessins simples.",
+12: ("Apprendre à prier (1) : debout et incliné, école malikite | Leçon 12", "Comment commencer la prière ? Les gestes et les paroles, un par un, avec des dessins simples.",
     ["La phrase qui ouvre la prière", "La première sourate du Coran, à écouter avec sa traduction", "L'inclinaison : la bonne position et les mots", "Se relever, et ce que l'on dit"], "sourate 1, versets 2 à 7", "apprendre à prier, comment prier, salat, prière islam débutant, fatiha, roukou, prière malikite"),
-12: ("Apprendre à prier (2) : la prosternation, école malikite | Leçon 12", "La prosternation, geste par geste, le second tour de la prière, et l'invocation de l'aube.",
+13: ("Apprendre à prier (2) : la prosternation, école malikite | Leçon 13", "La prosternation, geste par geste, le second tour de la prière, et l'invocation de l'aube.",
     ["Se prosterner : le front, le nez, les mains, les pieds", "S'asseoir entre les deux prosternations", "Le second tour", "L'invocation de l'aube (qounout), traduite partie par partie"], None, "prosternation, soujoud, sujud, comment prier, qounout, qunut fajr, prière malikite"),
-13: ("Apprendre à prier (3) : terminer la prière et le salut | Leçon 13", "Que dit-on assis, à la fin de la prière ? Et comment faire le salut, seul ou derrière un imam ?",
+14: ("Apprendre à prier (3) : terminer la prière et le salut | Leçon 14", "Que dit-on assis, à la fin de la prière ? Et comment faire le salut, seul ou derrière un imam ?",
     ["La position assise et l'index", "Les paroles du tachahhoud, partie par partie", "Un salut ou deux ? Les deux façons montrées", "Ce que l'on dit après la prière"], None, "tachahoud, tashahhud, salam fin de prière, taslim, dhikr après la prière, comment prier"),
-14: ("Les cinq prières, une par une : tours, voix haute, voix basse | Leçon 14", "Combien de tours, à voix haute ou à voix basse, quelle sourate ? Les cinq prières, l'une après l'autre.",
+15: ("Les cinq prières, une par une : tours, voix haute, voix basse | Leçon 15", "Combien de tours, à voix haute ou à voix basse, quelle sourate ? Les cinq prières, l'une après l'autre.",
     ["Voix haute ou voix basse", "Le nombre de tours de chaque prière", "Un résumé des cinq prières sur une page", "Une sourate courte à écouter"], "sourate 97, versets 1 à 5", "nombre de rakat, rakaat, cinq prières, prière à voix haute, dhuhr, asr, maghrib, isha, sobh"),
-15: ("Les prières en plus : chaf', witr, prière de la nuit | Leçon 15", "Les prières qui ne sont pas obligatoires : lesquelles, combien de tours, et à quel moment.",
+16: ("Les prières en plus : chaf', witr, prière de la nuit | Leçon 16", "Les prières qui ne sont pas obligatoires : lesquelles, combien de tours, et à quel moment.",
     ["Autour des cinq prières", "Chaf' et witr, avant de dormir", "La prière de la nuit", "Que faire en entrant à la mosquée"], "sourate 113, versets 1 à 5, et sourate 114, versets 1 à 6", "prières surérogatoires, nawafil, witr, chaf, prière de nuit, qiyam, tahajjud, salat fajr"),
-16: ("Prier derrière un imam : où se placer, que faire ? | Leçon 16", "Tu pries en groupe pour la première fois ? Voici où te placer, quand réciter, et que faire si tu arrives en retard.",
+17: ("Prier derrière un imam : où se placer, que faire ? | Leçon 17", "Tu pries en groupe pour la première fois ? Voici où te placer, quand réciter, et que faire si tu arrives en retard.",
     ["Qui dirige la prière", "Où se placer : homme, femme, enfant", "Suivre l'imam, sans le devancer", "Arriver en retard et compléter sa prière"], None, "prière en groupe, prier à la mosquée, prière derrière imam, jamaa, rattraper une rakaa, retard à la prière"),
-17: ("Se tromper dans la prière : que faire ? | Leçon 17", "Tu as oublié quelque chose, ou tu ne sais plus combien de tours tu as faits ? Voici comment réparer ta prière.",
+18: ("Se tromper dans la prière : que faire ? | Leçon 18", "Tu as oublié quelque chose, ou tu ne sais plus combien de tours tu as faits ? Voici comment réparer ta prière.",
     ["Quand on a ajouté, quand on a oublié", "Avant ou après le salut", "Quand on doute"], None, "erreur dans la prière, sujud sahw, prosternation de l'oubli, doute dans la prière, prière oubli"),
-18: ("Prière manquée, prière malade : comment faire ? | Leçon 18", "Tu as manqué une prière ? Tu es malade ? Voici comment rattraper, regrouper deux prières, et prier assis ou couché.",
+19: ("Prière manquée, prière malade : comment faire ? | Leçon 19", "Tu as manqué une prière ? Tu es malade ? Voici comment rattraper, regrouper deux prières, et prier assis ou couché.",
     ["Rattraper une prière manquée", "Regrouper deux prières", "Prier quand on est malade"], None, "rattraper une prière, prière manquée, qada, regrouper les prières, prier assis, prière malade"),
-19: ("Prier en voyage : quand raccourcir la prière ? | Leçon 19", "La prosternation du Coran, puis la prière du voyageur : à partir de quelle distance, et comment faire.",
+20: ("Prier en voyage : quand raccourcir la prière ? | Leçon 20", "La prosternation du Coran, puis la prière du voyageur : à partir de quelle distance, et comment faire.",
     ["La prosternation du Coran", "Quatre tours qui deviennent deux", "La distance et la durée du voyage"], None, "prière en voyage, raccourcir la prière, qasr, voyageur, sajda tilawa, prosternation du coran"),
-20: ("La prière du vendredi expliquée | Leçon 20", "Qui doit y aller, comment se préparer, et ce qui se passe à la mosquée le vendredi.",
+21: ("La prière du vendredi expliquée | Leçon 21", "Qui doit y aller, comment se préparer, et ce qui se passe à la mosquée le vendredi.",
     ["Qui doit y aller", "Se préparer : lavage, parfum, vêtements", "Le discours, puis les deux tours"], None, "prière du vendredi, jumua, joumou'a, khutba, vendredi islam, mosquée"),
-21: ("Les deux fêtes, l'éclipse et la pluie | Leçon 21", "Comment prier le jour de la fête, pendant une éclipse, et quand la pluie ne vient plus.",
+22: ("Les deux fêtes, l'éclipse et la pluie | Leçon 22", "Comment prier le jour de la fête, pendant une éclipse, et quand la pluie ne vient plus.",
     ["Se préparer pour la fête", "La prière de la fête, tour par tour", "La phrase des jours de fête", "L'éclipse et la demande de pluie"], None, "aïd, aid el fitr, aid el adha, prière de l'aïd, takbir aid, prière de l'éclipse, istisqa"),
-22: ("Quand quelqu'un meurt : que faire en islam ? | Leçon 22", "Un sujet difficile, expliqué avec douceur : les derniers instants, le chagrin, le lavage et la mise en terre.",
+23: ("Quand quelqu'un meurt : que faire en islam ? | Leçon 23", "Un sujet difficile, expliqué avec douceur : les derniers instants, le chagrin, le lavage et la mise en terre.",
     ["Près de celui qui part", "Peut-on pleurer ?", "Laver et envelopper le corps", "Une tombe simple"], None, "mort en islam, enterrement musulman, toilette mortuaire, ghusl mayyit, linceul, deuil en islam"),
-23: ("La prière pour le défunt, étape par étape | Leçon 23", "La prière des funérailles : une prière debout, en quatre étapes, avec des invocations à apprendre.",
+24: ("La prière pour le défunt, étape par étape | Leçon 24", "La prière des funérailles : une prière debout, en quatre étapes, avec des invocations à apprendre.",
     ["Où se placer", "Les quatre étapes", "Des invocations à répéter", "Quand c'est un enfant"], None, "salat janaza, prière mortuaire, prière pour le mort, invocation pour le mort, dua janaza, funérailles islam"),
-24: ("Le jeûne du Ramadan expliqué | Leçon 24", "Quand commence le Ramadan, comment se passe une journée, et ce qui casse le jeûne ou non.",
+25: ("Le jeûne du Ramadan expliqué | Leçon 25", "Quand commence le Ramadan, comment se passe une journée, et ce qui casse le jeûne ou non.",
     ["Regarder la lune", "L'intention", "Du repas de la nuit au coucher du soleil", "Ce qui casse le jeûne, ou non"], None, "ramadan, jeûne, comment jeûner, siyam, suhur, iftar, ce qui annule le jeûne, premier ramadan"),
-25: ("Ne pas jeûner et rattraper : les règles du Ramadan | Leçon 25", "Malade, en voyage, enceinte, très âgé : qui peut ne pas jeûner, et comment rattraper ses jours ?",
+26: ("Ne pas jeûner et rattraper : les règles du Ramadan | Leçon 26", "Malade, en voyage, enceinte, très âgé : qui peut ne pas jeûner, et comment rattraper ses jours ?",
     ["Ceux qui peuvent manger", "Rattraper un jour", "Les jours où le jeûne est interdit", "Les nuits du Ramadan"], None, "rattraper le ramadan, jours manqués ramadan, femme enceinte ramadan, voyage ramadan, kaffara, fidya, tarawih"),
-26: ("La retraite à la mosquée, expliquée | Leçon 26", "Passer quelques jours à la mosquée, au calme, pour prier : comment faire, et que faut-il éviter ?",
+27: ("La retraite à la mosquée, expliquée | Leçon 27", "Passer quelques jours à la mosquée, au calme, pour prier : comment faire, et que faut-il éviter ?",
     ["Les trois conditions", "Quand entrer, quand sortir", "Ce qui fait tout recommencer"], None, "itikaf, i'tikaf, retraite spirituelle islam, retraite mosquée, dix derniers jours ramadan"),
-27: ("La zakat expliquée : qui donne, et combien ? | Leçon 27", "La zakat est une part de ton argent qui revient aux pauvres. Le calcul est simple : on divise par quarante.",
+28: ("La zakat expliquée : qui donne, et combien ? | Leçon 28", "La zakat est une part de ton argent qui revient aux pauvres. Le calcul est simple : on divise par quarante.",
     ["À partir de quelle somme", "Le calcul, avec un exemple", "Les dettes", "Ce qui ne compte pas"], None, "zakat, calculer la zakat, nissab, zakat al maal, zakat or, aumône obligatoire, pilier de l'islam"),
-28: ("La zakat al-fitr, les récoltes et les troupeaux | Leçon 28", "Le don de la fin du Ramadan : pour qui, combien, et quand ? Et aussi la part des récoltes et des troupeaux.",
+29: ("La zakat al-fitr, les récoltes et les troupeaux | Leçon 29", "Le don de la fin du Ramadan : pour qui, combien, et quand ? Et aussi la part des récoltes et des troupeaux.",
     ["Les récoltes", "Les troupeaux", "Le don de la fin du Ramadan", "Le bon moment pour donner"], None, "zakat al fitr, zakat el fitr, fin du ramadan, aumône de rupture, zakat récoltes, zakat bétail"),
-29: ("Le pèlerinage (1) : se préparer au hajj et à la omra | Leçon 29", "Qui doit y aller, comment se mettre en état de pèlerin, et la phrase du pèlerin à apprendre.",
+30: ("Le pèlerinage (1) : se préparer au hajj et à la omra | Leçon 30", "Qui doit y aller, comment se mettre en état de pèlerin, et la phrase du pèlerin à apprendre.",
     ["Hajj et omra : la différence", "Se mettre en état de pèlerin", "« Labbayka », à répéter", "Ce qui est interdit"], None, "hajj, omra, umra, ihram, talbiya, labbayk, pèlerinage la mecque, préparer son hajj"),
-30: ("Le pèlerinage (2) : jour après jour | Leçon 30", "Suis le pèlerin étape par étape : la Ka'ba, Safa et Marwa, Mina, Arafat, Mouzdalifa, et le retour.",
+31: ("Le pèlerinage (2) : jour après jour | Leçon 31", "Suis le pèlerin étape par étape : la Ka'ba, Safa et Marwa, Mina, Arafat, Mouzdalifa, et le retour.",
     ["Les sept tours", "Safa et Marwa", "Le jour d'Arafat", "La omra, plus courte"], None, "hajj étape par étape, tawaf, sa'i, safa marwa, arafat, mina, muzdalifa, omra comment faire"),
-31: ("Le sacrifice, et ce que l'on mange en islam | Leçon 31", "Le mouton de la fête, le mouton de la naissance, et la viande que l'on peut manger.",
+32: ("Le sacrifice, et ce que l'on mange en islam | Leçon 32", "Le mouton de la fête, le mouton de la naissance, et la viande que l'on peut manger.",
     ["Quelle bête, et quand", "Les mots à dire", "Quand un enfant naît", "La viande permise"], None, "aïd el kebir, sacrifice mouton, udhiya, aqiqa, viande halal, manger halal"),
-32: ("Tenir sa parole : les serments et les vœux | Leçon 32", "Tu as juré, ou promis quelque chose à Dieu ? Voici ce que cela engage, et comment réparer.",
+33: ("Tenir sa parole : les serments et les vœux | Leçon 33", "Tu as juré, ou promis quelque chose à Dieu ? Voici ce que cela engage, et comment réparer.",
     ["Jurer", "Quatre serments", "Réparer", "Les vœux"], None, "serment islam, jurer par Allah, kaffara, expiation serment, voeu islam, nadhr, tenir sa parole"),
-33: ("Le mariage en islam : ce qu'il faut savoir | Leçon 33", "Les conditions du mariage, expliquées simplement, avec l'accord des deux époux et le respect de la loi.",
+34: ("Le mariage en islam : ce qu'il faut savoir | Leçon 34", "Les conditions du mariage, expliquées simplement, avec l'accord des deux époux et le respect de la loi.",
     ["Ce qu'il faut", "Avec qui ?", "Ce qui est interdit", "Vivre ensemble"], None, "mariage islam, nikah, dot, mahr, wali, témoins mariage, se marier en islam"),
-34: ("Se séparer, et protéger les enfants | Leçon 34", "Le divorce en islam : quand, comment, et ce que l'on doit à l'autre et aux enfants.",
+35: ("Se séparer, et protéger les enfants | Leçon 35", "Le divorce en islam : quand, comment, et ce que l'on doit à l'autre et aux enfants.",
     ["Le divorce", "Le délai d'attente", "Les droits de la femme", "Les enfants et les parents"], None, "divorce islam, talaq, idda, garde des enfants islam, pension, séparation couple"),
-35: ("Vendre et acheter avec honnêteté | Leçon 35", "Ce qui est permis et ce qui est interdit dans le commerce et les prêts.",
+36: ("Vendre et acheter avec honnêteté | Leçon 36", "Ce qui est permis et ce qui est interdit dans le commerce et les prêts.",
     ["L'usure", "Ne rien cacher", "Savoir ce que l'on achète", "Travailler ensemble"], None, "commerce halal, riba, intérêt islam, vendre en islam, prêt islam, argent halal, usure"),
-36: ("Le testament, les dons et les objets trouvés | Leçon 36", "Préparer son testament, donner de son vivant, et que faire quand on trouve un objet.",
+37: ("Le testament, les dons et les objets trouvés | Leçon 37", "Préparer son testament, donner de son vivant, et que faire quand on trouve un objet.",
     ["Le testament", "Donner", "Ce que l'on te confie", "Ce que tu trouves"], None, "testament islam, wasiya, don islam, waqf, objet trouvé, hiba"),
-37: ("Être juste : accuser, témoigner, pardonner | Leçon 37", "La justice entre les gens : les preuves, les voisins et les dettes.",
+38: ("Être juste : accuser, témoigner, pardonner | Leçon 38", "La justice entre les gens : les preuves, les voisins et les dettes.",
     ["Accuser quelqu'un", "Témoigner", "Les voisins", "Les dettes"], None, "justice islam, témoignage, dette islam, voisin islam, droits du voisin, hadith darar"),
-38: ("Partager un héritage en islam : un exemple simple | Leçon 38", "Qui hérite, dans quel ordre, et comment faire le partage sur un exemple simple.",
+39: ("Partager un héritage en islam : un exemple simple | Leçon 39", "Qui hérite, dans quel ordre, et comment faire le partage sur un exemple simple.",
     ["Qui hérite ?", "Le mari et la femme", "Les parents et les enfants", "Un exemple"], None, "héritage islam, calcul héritage, succession islam, mirath, parts héritage, coran héritage"),
-39: ("Surveiller sa langue, respecter ses parents | Leçon 39", "La médisance, les parents, la famille, et de belles paroles du Prophète pour bien vivre.",
+40: ("Surveiller sa langue, respecter ses parents | Leçon 40", "La médisance, les parents, la famille, et de belles paroles du Prophète pour bien vivre.",
     ["Surveiller sa langue", "Ses parents", "Les croyants entre eux", "Quatre phrases à retenir"], None, "médisance islam, ghiba, respect des parents islam, hadith, bon comportement, famille islam"),
-40: ("Le permis, l'interdit et le pardon | Leçon 40", "Ce que l'on évite, ce qui est permis, et comment revenir vers Dieu quand on s'est trompé.",
+41: ("Le permis, l'interdit et le pardon | Leçon 41", "Ce que l'on évite, ce qui est permis, et comment revenir vers Dieu quand on s'est trompé.",
     ["Manger et gagner ce qui est permis", "Le vin et le reste", "L'intention", "Le pardon"], None, "halal haram, tawba, repentir islam, pardon Allah, péchés, alcool islam"),
-41: ("La propreté du corps et les habits | Leçon 41", "Ongles, cheveux, barbe et vêtements : des règles simples de propreté et de pudeur.",
+42: ("La propreté du corps et les habits | Leçon 42", "Ongles, cheveux, barbe et vêtements : des règles simples de propreté et de pudeur.",
     ["Prendre soin de son corps", "Les cheveux et la barbe", "S'habiller", "Petites habitudes"], None, "fitra, propreté islam, barbe islam, henné, habits islam, pudeur, tatouage islam"),
-42: ("Bien manger et bien boire | Leçon 42", "Deux phrases à dire, la main droite, et la règle des trois tiers.",
+43: ("Bien manger et bien boire | Leçon 43", "Deux phrases à dire, la main droite, et la règle des trois tiers.",
     ["Avant de manger", "Pendant le repas", "Boire", "Après, et chez les autres"], None, "manger en islam, bismillah, hamdulillah, sunna repas, invocation repas, trois tiers"),
-43: ("Saluer, entrer et visiter | Leçon 43", "Le salut et sa réponse, demander la permission d'entrer, visiter les malades, partir en voyage.",
+44: ("Saluer, entrer et visiter | Leçon 44", "Le salut et sa réponse, demander la permission d'entrer, visiter les malades, partir en voyage.",
     ["Saluer", "Qui salue qui ?", "Entrer chez les gens", "À la mosquée et en voyage"], None, "salam aleykoum, répondre au salam, politesse islam, visite malade, invocation voyage"),
-44: ("Les invocations de la journée | Leçon 44", "De petites phrases à dire après la prière, en sortant, quand on a peur, et avant de dormir.",
+45: ("Les invocations de la journée | Leçon 45", "De petites phrases à dire après la prière, en sortant, quand on a peur, et avant de dormir.",
     ["Se souvenir de Dieu", "Après la prière", "Du matin au soir", "Lire le Coran"], None, "invocations, dhikr, doua, invocation matin et soir, doua avant de dormir, tasbih après la prière"),
-45: ("Se soigner, et rester confiant | Leçon 45", "Les médicaments, la récitation du Coran, le mauvais œil, les étoiles, et la douceur avec les animaux.",
+46: ("Se soigner, et rester confiant | Leçon 46", "Les médicaments, la récitation du Coran, le mauvais œil, les étoiles, et la douceur avec les animaux.",
     ["Se soigner", "Le Coran et la protection", "Les étoiles et la chance", "Les animaux"], None, "roqya, rouqya, mauvais oeil, se soigner islam, horoscope islam, chien islam, animaux islam"),
-46: ("Les rêves, les jeux et la science : la fin du livre | Leçon 46", "La dernière leçon du livre : les rêves, éternuer, les jeux, et le plus beau conseil, apprendre.",
+47: ("Les rêves, les jeux et la science : la fin du livre | Leçon 47", "La dernière leçon du livre : les rêves, éternuer, les jeux, et le plus beau conseil, apprendre.",
     ["Les rêves", "Bâiller et éternuer", "Les jeux et les animaux", "La science, et la fin du livre"], None, "rêve islam, cauchemar islam, éternuer islam, échecs islam, science islam, chercher la science"),
 }
 COMMUNS = "islam, apprendre l'islam, cours d'islam, islam pour débutants, islam sunnite, école malikite, fiqh malikite, converti islam, Risala, Ibn Abi Zayd al-Qayrawani"
@@ -112,17 +112,17 @@ for n, (titre, intro, points, coran, cles) in L.items():
     assert all(b[0] - a[0] >= 10 for a, b in zip(ch, ch[1:]))                       # règle de YouTube pour les chapitres
     src = {F.FORMULES[c] for s in json.loads((I / f"cours/lecon{n:02}/segments.json").read_text()) for x in re.findall(r"[\u0600-\u06ff][\u0600-\u06ff\s،]*", s["texte"]) if (c := F.nu(x)) in F.FORMULES}
     cr = ["Livre : la Risâla d'Ibn Abî Zayd al-Qayrawânî, trad. Léon Bercher, revue par Mohammed Zawi (Dar Al-Kotob Al-Ilmiyah). La page est affichée à l'écran."]
-    if coran: cr.append(f"Coran : {coran}. " + ("" if n == 8 else "Récitation : Aaqib Azeez, lecture Hafs (Wikimedia Commons, domaine public, CC0). ") + "Traduction : M. Hamidullah.")
+    if coran: cr.append(f"Coran : {coran}. " + ("" if n == 9 else "Récitation : Aaqib Azeez, lecture Hafs (Wikimedia Commons, domaine public, CC0). ") + "Traduction : M. Hamidullah.")
     cr.append("Salut du début et de la fin : voix humaine, extrait de youtube.com/watch?v=FsNclDLvupu, licence CC BY (extrait coupé et mis au même volume).")
-    if n == 10: src = {x for x in src if x in ("shahada-longue", "tawwabin")}                              # tout l'appel est dit par Aaqib Azeez
+    if n == 11: src = {x for x in src if x in ("shahada-longue", "tawwabin")}                              # tout l'appel est dit par Aaqib Azeez
     isur = {x for x in src if x.startswith("shahada") and x != "shahada-longue"}
     if src - isur - {F.SALAM}: cr.append("Invocations : Recitation by Muhammad Jumah for OpenDua (opendua.org/licence/audio), licence CC BY 4.0, creativecommons.org/licenses/by/4.0 (extraits coupés et mis au même volume).")
     if isur: cr.append("Shahada : « Shahadah.ogg » par iSurrender, Wikimedia Commons, licence CC BY-SA 3.0, creativecommons.org/licenses/by-sa/3.0 (extraits coupés et mis au même volume). Cette vidéo est partagée sous la même licence, CC BY-SA 3.0.")
-    if n == 10: cr.append("Appel à la prière : « The Adhan - Muslim Call to Prayer » par Aaqib Azeez, Wikimedia Commons, domaine public, CC0. Phrases remises dans l'ordre du livre.")
+    if n == 11: cr.append("Appel à la prière : « The Adhan - Muslim Call to Prayer » par Aaqib Azeez, Wikimedia Commons, domaine public, CC0. Phrases remises dans l'ordre du livre.")
     if re.search("سُبْحَانَهُ|صَلَّى", (I / f"cours/lecon{n:02}/segments.json").read_text()): cr.append("Formules de respect : corpus ClArTTS (Kulkarni et al., MBZUAI), d'après un livre audio LibriVox, licence CC BY 4.0, creativecommons.org/licenses/by/4.0 (extraits coupés, timbre de voix changé).")
-    if n == 13: cr.append("Deux saluts à la fin de la prière : hadith rapporté par Mouslim, n° 582.")
-    if n in (6, 7, 8): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
-    if n > 8: cr.append("Dessins : créations originales.")
+    if n == 14: cr.append("Deux saluts à la fin de la prière : hadith rapporté par Mouslim, n° 582.")
+    if n in (7, 8, 9): cr.append("Dessins : animation et composition originales. Formes de base : Healthicons (healthicons.org, MIT), Font Awesome Free (fontawesome.com, CC BY 4.0), Game-icons.net (CC BY 3.0), recoloriées et animées.")
+    if n == 6 or n > 9: cr.append("Dessins : créations originales.")
     cr.append("Explications en français et autres mots arabes : voix de synthèse.")
     suite = f"Leçon suivante : {ns and L[n + 1][0].split(' | ')[0]}" if n + 1 in L else "Ce livre est terminé. Pour continuer : apprendre à lire l'arabe, sur cette chaîne."
     desc = f"{intro}\n\nDans cette leçon :\n" + "\n".join("• " + x for x in points) + "\n\nChapitres :\n" + "\n".join(f"{m(t)} {x}" for t, x in ch) + f"\n\n{suite}\n\nIslam sunnite, école malikite. Un cours pas à pas, qui suit un vrai livre dans son ordre.\n\nSources et crédits :\n" + "\n".join("- " + x for x in cr) + "\n\n#islam #apprendrelislam #malikite"
@@ -134,10 +134,10 @@ for n, (titre, intro, points, coran, cles) in L.items():
 <div class="f">{bloc("Titre", titre, "g")}{bloc("Description", desc)}{bloc("Mots-clés", tags)}{bloc("Commentaire à épingler", com)}
 <label class="p"><input type="checkbox" data-k="l{n}"> J'ai publié cette leçon</label></div></details>''')
 AVANT = [("a1", f"Un imam ou un professeur malikite a relu les leçons, surtout de la 6 à la {MAXI}."), ("a4", "J'ai vérifié que la voix arabe lente (voix Microsoft) peut servir sur YouTube."), ("a5", "J'ai supprimé les anciennes versions des vidéos.")]
-REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 7 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h, dans l'ordre. Voir le calendrier.")]
+REGL = [("Nom de la chaîne", "Taallam"), ("Logo et couverture", "Dans le dossier « Chaine » : Logo.png pour la photo de profil, Couverture.png pour l'image de la bannière."), ("Playlist", "Une seule, dans l'ordre des leçons."), ("Audience", "« Non, elle n'est pas conçue pour les enfants » : le cours s'adresse à tous, et les leçons 6 et 8 parlent d'intimité."), ("Contenu modifié ou généré par IA", "À déclarer par prudence : la voix du cours est une voix de synthèse."), ("Catégorie", "Éducation"), ("Langue de la vidéo", "Français"), ("Rythme", "Leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h, dans l'ordre. Voir le calendrier.")]
 CH = "Taallam, تَعَلَّمْ, veut dire « apprends ».\n\nApprendre l'islam depuis le début, pas à pas. Théorie et pratique, islam sunnite, école malikite.\n\nTu es curieux, tu viens de te convertir, ou tu veux réapprendre ta religion ? Bienvenue. Commence par la leçon 1.\n\nChaque leçon suit un vrai livre, la Risâla d'Ibn Abî Zayd al-Qayrawânî, avec la page affichée à l'écran."
 # calendrier voulu par le propriétaire : leçons 1 à 3 le premier jour, puis le mardi et le vendredi à 18 h
-DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09", 16: "2027-02-12", 17: "2027-02-16", 18: "2027-02-19", 19: "2027-02-23", 20: "2027-02-26", 21: "2027-03-02", 22: "2027-03-05", 23: "2027-03-09", 24: "2027-03-12", 25: "2027-03-16", 26: "2027-03-19", 27: "2027-03-23", 28: "2027-03-26", 29: "2027-03-30", 30: "2027-04-02", 31: "2027-04-06", 32: "2027-04-09", 33: "2027-04-13", 34: "2027-04-16", 35: "2027-04-20", 36: "2027-04-23", 37: "2027-04-27", 38: "2027-04-30", 39: "2027-05-04", 40: "2027-05-07", 41: "2027-05-11", 42: "2027-05-14", 43: "2027-05-18", 44: "2027-05-21", 45: "2027-05-25", 46: "2027-05-28"}
+DATES = {1: "2026-12-31", 2: "2026-12-31", 3: "2026-12-31", 4: "2027-01-01", 5: "2027-01-05", 6: "2027-01-08", 7: "2027-01-12", 8: "2027-01-15", 9: "2027-01-19", 10: "2027-01-22", 11: "2027-01-26", 12: "2027-01-29", 13: "2027-02-02", 14: "2027-02-05", 15: "2027-02-09", 16: "2027-02-12", 17: "2027-02-16", 18: "2027-02-19", 19: "2027-02-23", 20: "2027-02-26", 21: "2027-03-02", 22: "2027-03-05", 23: "2027-03-09", 24: "2027-03-12", 25: "2027-03-16", 26: "2027-03-19", 27: "2027-03-23", 28: "2027-03-26", 29: "2027-03-30", 30: "2027-04-02", 31: "2027-04-06", 32: "2027-04-09", 33: "2027-04-13", 34: "2027-04-16", 35: "2027-04-20", 36: "2027-04-23", 37: "2027-04-27", 38: "2027-04-30", 39: "2027-05-04", 40: "2027-05-07", 41: "2027-05-11", 42: "2027-05-14", 43: "2027-05-18", 44: "2027-05-21", 45: "2027-05-25", 46: "2027-05-28", 47: "2027-06-01"}
 JOURS, MOIS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split(), "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 def jour(d): d = date.fromisoformat(d); return f"{JOURS[d.weekday()].capitalize()} {'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}"
 assert list(DATES) == list(L); DATES = {n: d for n, d in DATES.items() if n <= MAXI}

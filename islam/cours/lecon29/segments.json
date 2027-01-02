@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-neuvième leçon.",
+  "texte": "Bienvenue dans cette vingt-huitième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "texte": "Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour.",
+  "texte": "Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan.",
   "silence": 0.9
  },
  {
@@ -32,324 +32,246 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "La zakat de la fin du jeûne, pour qui la donne-t-on ?",
+  "texte": "Pour la zakat de l'argent, on divise par combien ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Pour chaque personne de la famille.",
+  "texte": "Par quarante.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Et quel est le meilleur moment ?",
+  "texte": "Combien de fois par an donne-t-on la zakat de l'argent ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Le matin de la fête, à l'aube.",
+  "texte": "Une fois.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Il y a deux voyages à La Mecque.",
+  "texte": "Deuxième partie. Pour les récoltes, on n'attend pas un an. On donne le jour où l'on récolte.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Le grand, à des jours précis de l'année : c'est الحَجّ.",
-  "silence": 0.7
- },
- {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "Le petit, plus court, que l'on peut faire presque toute l'année : c'est العُمْرَة.",
-  "silence": 0.7
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "Répète : الحَجّ.",
-  "silence": 3.0
- },
- {
-  "id": "t03p4",
-  "scene": 3,
-  "texte": "العُمْرَة.",
-  "silence": 3.0
+  "texte": "Cela concerne ce qui se garde longtemps : le blé, l'orge, les dattes, les raisins secs, ou les olives, pour leur huile.",
+  "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Le grand pèlerinage est obligatoire une seule fois dans la vie, pour l'adulte qui le peut.",
+  "texte": "Là aussi, il y a un minimum : cinq charges. C'est une grande quantité, plusieurs centaines de kilos.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Pouvoir, qu'est-ce que cela veut dire ?",
+  "texte": "Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "La route est sûre, tu as assez d'argent pour le voyage, et tu es en bonne santé.",
-  "silence": 0.6
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "S'il te manque une de ces choses, tu n'as rien à te reprocher.",
+  "texte": "Si tu as un petit potager, tu peux dormir tranquille.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Avant d'arriver à La Mecque, le pèlerin entre dans un état spécial.",
+  "texte": "Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ?",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Cela s'appelle الإِحْرَام.",
-  "silence": 0.7
+  "texte": "Cinq chameaux : il donne un mouton ou une chèvre.",
+  "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "À partir de ce moment, certaines choses lui sont interdites, jusqu'à la fin.",
+  "texte": "Trente vaches : il donne un veau de deux ans.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Répète : الإِحْرَام.",
-  "silence": 3.0
+  "texte": "Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.",
+  "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits précis, selon la route par laquelle tu arrives.",
+  "texte": "On ne donne pas une bête trop jeune, ni une bête trop vieille.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "On ne les dépasse pas sans être en état de pèlerin.",
+  "texte": "Mais on ne prend pas non plus les plus belles bêtes du berger.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Al Jouhfa.",
-  "silence": 0.6
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler.",
+  "texte": "On cherche ce qui est juste, pour les pauvres et pour lui.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "D'abord, on fait le grand lavage.",
+  "texte": "Quatrième partie. Le Ramadan se termine. Avant de faire la fête, on pense aux pauvres.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales.",
-  "silence": 0.6
+  "texte": "Ce don s'appelle زَكَاةُ الفِطْر.",
+  "silence": 0.7
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Riche ou pauvre, on ne voit plus la différence.",
+  "texte": "Ainsi, ce jour-là, tout le monde peut manger.",
   "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite.",
-  "silence": 0.9
+  "texte": "Répète : زَكَاةُ الفِطْر.",
+  "silence": 3.0
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié.",
+  "texte": "On la donne pour chaque personne de la famille : les grands et les petits, les hommes et les femmes.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ.",
-  "silence": 1.2
+  "texte": "Même pour un bébé.",
+  "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Écoute encore, et répète : لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ.",
-  "silence": 7.0
+  "texte": "Le père donne pour ses enfants, et pour ceux dont il a la charge.",
+  "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ.",
-  "silence": 1.2
+  "texte": "Combien ? Quatre fois ce que contiennent deux mains réunies. Cela fait entre deux et trois kilos.",
+  "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé.",
+  "texte": "On donne ce que les gens mangent le plus dans le pays : du blé, du riz, des dattes, ou de la semoule.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "À toi : إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ.",
-  "silence": 7.0
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.",
+  "texte": "Aujourd'hui, beaucoup de mosquées demandent une petite somme d'argent à la place. Il existe plusieurs avis : suis ta mosquée.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses.",
+  "texte": "Cinquième partie. Le meilleur moment, c'est le matin de la fête, à l'aube, avant d'aller prier.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse.",
+  "texte": "En pratique, prépare ton don quelques jours avant, pour que les pauvres le reçoivent à temps.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Il ne se coupe ni les ongles, ni les cheveux.",
-  "silence": 0.6
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil.",
+  "texte": "Ce matin-là, on mange aussi quelque chose avant de sortir. Le jeûne est bien fini.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "La femme garde ses habits normaux et ses chaussures.",
-  "silence": 0.6
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Mais elle laisse son visage et ses mains découverts.",
-  "silence": 0.6
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Pour le reste, les interdits sont les mêmes que pour l'homme.",
-  "silence": 0.9
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Et si tu es malade, et que tu dois te raser la tête ? C'est permis.",
-  "silence": 0.6
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton.",
-  "silence": 0.9
- },
- {
-  "id": "t13p0",
-  "scene": 13,
   "texte": "Terminons par trois questions.",
   "silence": 0.5
  },
  {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Première question. Combien de fois le grand pèlerinage est-il obligatoire ?",
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Première question. La zakat d'une récolte, quand la donne-t-on ?",
   "silence": 4.0
  },
  {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "Une seule fois dans la vie.",
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Le jour de la récolte.",
   "silence": 0.8
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Deuxième question. Comment s'appelle l'état du pèlerin ?",
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Deuxième question. À partir de combien de moutons donne-t-on la zakat ?",
   "silence": 4.0
  },
  {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "C'est الإِحْرَام.",
+  "id": "t11p4",
+  "scene": 11,
+  "texte": "À partir de quarante.",
   "silence": 0.8
  },
  {
-  "id": "t13p5",
-  "scene": 13,
-  "texte": "Troisième question. Dans cet état, peut-on se parfumer ?",
+  "id": "t11p5",
+  "scene": 11,
+  "texte": "Troisième question. La zakat de la fin du jeûne, pour qui la donne-t-on ?",
   "silence": 4.0
  },
  {
-  "id": "t13p6",
-  "scene": 13,
-  "texte": "Non.",
+  "id": "t11p6",
+  "scene": 11,
+  "texte": "Pour chaque personne de la famille.",
   "silence": 0.8
  },
  {
-  "id": "t14p0",
-  "scene": 14,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4
  },
  {
-  "id": "t14p1",
-  "scene": 14,
-  "texte": "Réécoute la phrase du pèlerin, et apprends-la par cœur.",
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Compte les personnes de ta famille. Tu sauras combien de parts donner.",
   "silence": 0.6
  },
  {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "Et si tu connais une personne qui a fait le voyage, écoute son récit.",
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Et demande à ta mosquée comment elle organise ce don.",
   "silence": 0.6
  },
  {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Dans la leçon trente, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape.",
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Dans la leçon vingt-neuf, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage.",
   "silence": 0.6
  },
  {
-  "id": "t14p4",
-  "scene": 14,
+  "id": "t12p4",
+  "scene": 12,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

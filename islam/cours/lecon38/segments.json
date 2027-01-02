@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-huitième leçon.",
+  "texte": "Bienvenue dans cette trente-septième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Beaucoup de familles se disputent pour un héritage. اللَّه, سُبْحَانَهُ وَتَعَالَى, a donc fixé Lui-même la part de chacun, dans le Coran.",
+  "texte": "اللَّه, سُبْحَانَهُ وَتَعَالَى, aime la justice. Mais être juste, c'est difficile, surtout quand on est en colère.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Nous allons voir les parts les plus simples. Pour un vrai partage, on va toujours voir un spécialiste.",
+  "texte": "Aujourd'hui, nous allons voir comment on règle un désaccord, et comment on vit avec ses voisins.",
   "silence": 0.9
  },
  {
@@ -32,276 +32,294 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Quelqu'un accuse une personne. Qui doit apporter la preuve ?",
+  "texte": "Par testament, quelle part de ses biens peut-on donner, au maximum ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Celui qui accuse.",
+  "texte": "Un tiers.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Après une mort, que règle-t-on d'abord : les dettes, ou l'héritage ?",
+  "texte": "Tu trouves un objet. Combien de temps cherches-tu à qui il est ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Les dettes.",
+  "texte": "Un an.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le mot du jour.",
+  "texte": "Deuxième partie. Quelqu'un dit : tu m'as volé cent euros ! Qui doit prouver ?",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "C'est المِيرَاث.",
-  "silence": 0.7
+  "texte": "C'est celui qui accuse. Il doit apporter une preuve.",
+  "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "C'est ce que la personne laisse, après avoir payé l'enterrement, les dettes, et le testament.",
+  "texte": "S'il n'en a pas, celui qui est accusé jure que c'est faux.",
   "silence": 0.6
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Répète : المِيرَاث.",
-  "silence": 3.0
+  "texte": "Retiens cette règle pour la vie de tous les jours : on n'accuse personne sans preuve.",
+  "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Du côté des hommes, il y a par exemple le fils, le père, le frère, et le mari.",
+  "texte": "Il existe aussi, dans le droit musulman, des règles sur les crimes et les peines. Elles concernent un État et ses juges.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Du côté des femmes, il y a la fille, la mère, la grand-mère, la sœur, et l'épouse.",
+  "texte": "Elles demandent des preuves très difficiles à réunir.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Tout le monde n'hérite pas en même temps. Quand il y a un fils, par exemple, les frères du mort n'ont rien.",
+  "texte": "Aucune personne n'a le droit de punir elle-même. Ni toi, ni moi, ni un groupe.",
   "silence": 0.6
  },
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "La règle générale : le plus proche passe avant le plus éloigné.",
+  "texte": "Si tu vois un crime, tu appelles la police. Voilà pourquoi nous n'étudions pas ces règles ici.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Une femme meurt. Que reçoit son mari ?",
+  "texte": "Troisième partie. Un témoin raconte ce qu'il a vu, et rien d'autre.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Si elle n'a pas d'enfant, il reçoit la moitié.",
+  "texte": "Une personne qui a l'habitude de mentir, on ne la croit plus.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Si elle a un enfant, même d'un autre mariage, il reçoit le quart.",
+  "texte": "Et on n'écoute pas celui qui gagne quelque chose avec son témoignage.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Même pour son propre père, ou pour son fils : le juge n'accepte pas leur témoignage l'un pour l'autre.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Un homme meurt. Que reçoit sa femme ?",
+  "texte": "Le mieux, souvent, c'est de ne pas aller jusqu'au juge.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "S'il n'a pas d'enfant, elle reçoit le quart.",
+  "texte": "Chacun accepte de perdre un peu, et l'on fait la paix.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "S'il a un enfant, elle reçoit le huitième.",
-  "silence": 0.6
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Et son propre argent, à elle, n'entre pas dans le partage. Il reste à elle.",
+  "texte": "C'est permis, tant que l'accord ne contient rien d'interdit.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Quatrième partie. Un homme meurt avant ses parents, et il laisse un fils. Son père et sa mère reçoivent chacun un sixième.",
+  "texte": "Quatrième partie. Voici une phrase courte, et très importante.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "S'il n'a pas d'enfant, ni plusieurs frères et sœurs, sa mère reçoit en général un tiers.",
-  "silence": 0.6
+  "texte": "لَا ضَرَرَ وَلَا ضِرَارَ.",
+  "silence": 1.0
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Et son père prend ce qui reste.",
-  "silence": 0.9
+  "texte": "On ne fait pas de mal, et on ne répond pas au mal par le mal.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Répète : لَا ضَرَرَ وَلَا ضِرَارَ.",
+  "silence": 4.0
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Les enfants prennent ce qui reste, après les parents et l'époux.",
+  "texte": "Commence par tes voisins.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Quand il y a des fils et des filles, un fils reçoit autant que deux filles.",
+  "texte": "On n'ouvre pas une fenêtre qui donne directement chez eux.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Tu te demandes pourquoi ? Rappelle-toi : le mari paie le don du mariage, le logement et la nourriture. La femme garde tout pour elle.",
+  "texte": "On ne creuse pas un trou qui abîme leur maison, même sur son propre terrain.",
   "silence": 0.6
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "S'il n'y a qu'une fille, sans fils, elle reçoit la moitié. Deux filles ou plus se partagent les deux tiers.",
+  "texte": "Et aujourd'hui ? On ne met pas la musique trop fort, et on ne bloque pas leur porte avec sa voiture.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Faisons un calcul ensemble. Un homme laisse vingt-quatre mille euros, sa femme, un fils et une fille.",
+  "texte": "Ton voisin a besoin d'appuyer une poutre sur ton mur ? Laisse-le faire, si cela ne casse rien.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros.",
+  "texte": "S'il a un puits qui s'écroule, et que ses plantes vont mourir, tu lui donnes l'eau que tu as en trop.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "On fait trois parts de sept mille. Le fils en prend deux : quatorze mille.",
-  "silence": 0.6
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "La fille en prend une : sept mille.",
+  "texte": "Un bon voisin, c'est un trésor.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Deux cas à connaître, surtout si tu es converti.",
+  "texte": "Cinquième partie. Une personne doit de l'argent, et elle n'a vraiment rien.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Dans l'école malikite, on n'hérite pas entre un musulman et un non-musulman. Mais une personne peut faire un don, ou un testament.",
+  "texte": "On ne la met pas en prison. On lui laisse du temps.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "D'autres savants ont permis à un converti d'hériter de ses parents. Avant de décider, parle avec un imam, et avec un notaire.",
+  "texte": "Et toi, si tu dis : je me porte garant pour lui ? Alors, tu t'engages.",
   "silence": 0.6
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "Et celui qui a tué quelqu'un exprès n'hérite pas de lui.",
+  "texte": "S'il ne peut pas payer, c'est toi qui paies. Réfléchis avant de signer.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Quand une personne meurt, que deviennent ses biens ? Il y a un ordre.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?",
-  "silence": 4.0
+  "texte": "D'abord, on paie l'enterrement. Ensuite, ses dettes. Puis son testament. Et à la fin, on partage l'héritage.",
+  "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Un huitième.",
-  "silence": 0.8
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Deuxième question. Il n'y a qu'une fille, sans fils. Quelle est sa part ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "La moitié.",
-  "silence": 0.8
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Troisième question. Pour un vrai partage, qui va-t-on voir ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "Un spécialiste.",
-  "silence": 0.8
+  "texte": "Les dettes passent donc avant la famille. Une dette, c'est sérieux.",
+  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros.",
-  "silence": 0.6
+  "texte": "Première question. Quelqu'un accuse une personne. Qui doit apporter la preuve ?",
+  "silence": 4.0
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et note l'adresse d'un imam, et celle d'un notaire.",
-  "silence": 0.6
+  "texte": "Celui qui accuse.",
+  "silence": 0.8
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon trente-neuf, nous parlerons de la langue, du respect, et de la famille.",
-  "silence": 0.6
+  "texte": "Deuxième question. Une personne peut-elle punir elle-même un coupable ?",
+  "silence": 4.0
  },
  {
   "id": "t12p4",
   "scene": 12,
+  "texte": "Non, jamais.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. Après une mort, que règle-t-on d'abord : les dettes, ou l'héritage ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "Les dettes.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Cette semaine, rends un service à un voisin.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et ne répète aucune histoire sur quelqu'un, si tu n'as pas de preuve.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Dans la leçon trente-huit, nous verrons comment on partage un héritage.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

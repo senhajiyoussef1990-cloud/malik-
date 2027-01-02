@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-septième leçon.",
+  "texte": "Bienvenue dans cette vingt-sixième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.424,
+    "t": 0.523,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.564,
+    "t": 0.703,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.814,
+    "t": 0.953,
     "d": 0.2
    },
    {
-    "mot": "septième",
-    "t": 1.064,
+    "mot": "sixième",
+    "t": 1.203,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.484,
+    "t": 1.643,
     "d": 0.2
    }
   ],
@@ -83,225 +83,127 @@
    [
     false,
     0,
-    45688
+    49520
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.904,
-  "entendu": "Bienvenue dans cette 27ème leçon."
+  "duree": 2.063,
+  "entendu": "Bienvenue dans cette 26e leçon."
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Tout ce que nous avons vient de اللَّه, سُبْحَانَهُ وَتَعَالَى. Et dans cet argent, il y a une part pour les pauvres.",
+  "texte": "Parfois, on a besoin de silence. On laisse le travail, le téléphone et les visites, pour être seul avec اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Tout",
+    "mot": "Parfois,",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "ce",
-    "t": 0.149,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.309,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 0.409,
-    "d": 0.2
-   },
-   {
-    "mot": "avons",
-    "t": 0.529,
-    "d": 0.2
-   },
-   {
-    "mot": "vient",
-    "t": 0.809,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.129,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّه",
-    "t": 1.679,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 2.231,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 3.044,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 4.158,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 4.295,
-    "d": 0.2
-   },
-   {
-    "mot": "cet",
-    "t": 4.475,
-    "d": 0.2
-   },
-   {
-    "mot": "argent,",
-    "t": 4.695,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.415,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 5.555,
+    "mot": "on",
+    "t": 0.509,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 5.655,
+    "t": 0.549,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 5.715,
+    "mot": "besoin",
+    "t": 0.689,
     "d": 0.2
    },
    {
-    "mot": "part",
-    "t": 5.855,
+    "mot": "de",
+    "t": 0.889,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 6.135,
+    "mot": "silence.",
+    "t": 1.049,
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 6.375,
+    "mot": "On",
+    "t": 2.349,
     "d": 0.2
    },
    {
-    "mot": "pauvres.",
-    "t": 6.535,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    39085
-   ],
-   [
-    true,
-    40285,
-    52343
-   ],
-   [
-    true,
-    53543,
-    92588
-   ],
-   [
-    false,
-    99788,
-    168356
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.015,
-  "entendu": "Tout ce que nous avons vient de.. Allâh Subhanahu Wa Ta'al Et dans cet argent, il y a une part pour les pauvres."
- },
- {
-  "id": "t01p1",
-  "scene": 1,
-  "texte": "Qui doit donner, combien, et quand ? Tu vas voir, le calcul est facile.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Qui",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 0.225,
-    "d": 0.2
-   },
-   {
-    "mot": "donner,",
-    "t": 0.445,
-    "d": 0.2
-   },
-   {
-    "mot": "combien,",
-    "t": 1.285,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.605,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 2.185,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.925,
-    "d": 0.2
-   },
-   {
-    "mot": "vas",
-    "t": 3.085,
-    "d": 0.2
-   },
-   {
-    "mot": "voir,",
-    "t": 3.245,
+    "mot": "laisse",
+    "t": 2.449,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.025,
+    "t": 2.649,
     "d": 0.2
    },
    {
-    "mot": "calcul",
-    "t": 4.125,
+    "mot": "travail,",
+    "t": 2.769,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 4.525,
+    "mot": "le",
+    "t": 3.509,
     "d": 0.2
    },
    {
-    "mot": "facile.",
-    "t": 4.865,
+    "mot": "téléphone",
+    "t": 3.589,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.969,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.189,
+    "d": 0.2
+   },
+   {
+    "mot": "visites,",
+    "t": 4.309,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.689,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 5.169,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 5.349,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.709,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 6.239,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 6.791,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 7.605,
     "d": 0.2
    }
   ],
@@ -309,12 +211,95 @@
    [
     false,
     0,
-    132117
+    148528
+   ],
+   [
+    true,
+    149728,
+    161786
+   ],
+   [
+    true,
+    162986,
+    202031
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.505,
-  "entendu": "qui doit donner, combien et quand. Tu vas voir, le calcul est facile."
+  "duree": 8.418,
+  "entendu": "Parfois, on a besoin de silence. On laisse le travail, le téléphone et les visites pour être seul avec... Allah subhanahu wa ta'al."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "C'est possible, pendant quelques jours, à la mosquée. Voyons comment.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "possible,",
+    "t": 0.208,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 0.608,
+    "d": 0.2
+   },
+   {
+    "mot": "quelques",
+    "t": 0.908,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 1.148,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.508,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.708,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée.",
+    "t": 1.788,
+    "d": 0.2
+   },
+   {
+    "mot": "Voyons",
+    "t": 2.728,
+    "d": 0.2
+   },
+   {
+    "mot": "comment.",
+    "t": 3.068,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84203
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.508,
+  "entendu": "C'est possible pendant quelques jours à la mosquée. Voyons comment."
  },
  {
   "id": "t02p0",
@@ -377,37 +362,62 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "La retraite, où la fait-on ?",
+  "texte": "Quand on a manqué un jour de jeûne, que fait-on ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "La",
+    "mot": "Quand",
     "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "retraite,",
-    "t": 0.276,
-    "d": 0.2
-   },
-   {
-    "mot": "où",
-    "t": 0.956,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.116,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 1.256,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 1.396,
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "manqué",
+    "t": 0.378,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.678,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.918,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne,",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.918,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.978,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.138,
     "d": 0.2
    }
   ],
@@ -415,32 +425,47 @@
    [
     false,
     0,
-    40226
+    57541
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.676,
-  "entendu": "La retraite, où la fait-on ?"
+  "duree": 2.398,
+  "entendu": "Quand on a manqué un jour de jeûne, que fait-on ?"
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "À la mosquée.",
+  "texte": "On le refait, après le Ramadan.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "À",
+    "mot": "On",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.193,
+    "mot": "le",
+    "t": 0.142,
     "d": 0.2
    },
    {
-    "mot": "mosquée.",
-    "t": 0.253,
+    "mot": "refait,",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.042,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan.",
+    "t": 1.202,
     "d": 0.2
    }
   ],
@@ -448,32 +473,57 @@
    [
     false,
     0,
-    19025
+    41804
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.793,
-  "entendu": "à la mosquée."
+  "duree": 1.742,
+  "entendu": "On le refait après le ramadan."
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Est-elle obligatoire ?",
+  "texte": "Peut-on jeûner le jour de la fête ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Est",
+    "mot": "Peut",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "elle",
-    "t": 0.192,
+    "mot": "on",
+    "t": 0.179,
     "d": 0.2
    },
    {
-    "mot": "obligatoire",
-    "t": 0.332,
+    "mot": "jeûner",
+    "t": 0.299,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.699,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.839,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.159,
+    "d": 0.2
+   },
+   {
+    "mot": "fête",
+    "t": 1.259,
     "d": 0.2
    }
   ],
@@ -481,17 +531,17 @@
    [
     false,
     0,
-    31002
+    40299
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.292,
-  "entendu": "Est-elle obligatoire ?"
+  "duree": 1.679,
+  "entendu": "Peut-on jeûner le jour de la fête ?"
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Non, c'est une belle action en plus.",
+  "texte": "Non, c'est interdit.",
   "silence": 0.8,
   "mots": [
    {
@@ -501,37 +551,17 @@
    },
    {
     "mot": "c'",
-    "t": 0.617,
+    "t": 0.537,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 0.777,
+    "t": 0.637,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 0.857,
-    "d": 0.2
-   },
-   {
-    "mot": "belle",
-    "t": 1.017,
-    "d": 0.2
-   },
-   {
-    "mot": "action",
-    "t": 1.197,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 1.537,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 1.717,
+    "mot": "interdit.",
+    "t": 0.717,
     "d": 0.2
    }
   ],
@@ -539,193 +569,52 @@
    [
     false,
     0,
-    54405
+    33531
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.267,
-  "entendu": "Non, c'est une belle action en plus."
+  "duree": 1.397,
+  "entendu": "Non, c'est interdit."
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le mot du jour est court.",
+  "texte": "Deuxième partie. Cette retraite porte un nom.",
   "silence": 0.6,
   "mots": [
    {
     "mot": "Deuxième",
-    "t": 0.043,
+    "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "partie.",
-    "t": 0.483,
+    "t": 0.484,
     "d": 0.2
    },
    {
-    "mot": "Le",
-    "t": 1.283,
+    "mot": "Cette",
+    "t": 1.304,
     "d": 0.2
    },
    {
-    "mot": "mot",
-    "t": 1.363,
+    "mot": "retraite",
+    "t": 1.424,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 1.583,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 1.723,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.943,
-    "d": 0.2
-   },
-   {
-    "mot": "court.",
-    "t": 2.163,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    61041
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.543,
-  "entendu": "Deuxième partie, le mot du jour est court."
- },
- {
-  "id": "t03p1",
-  "scene": 3,
-  "texte": "C'est الزَّكَاة.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.194,
-    "d": 0.2
-   },
-   {
-    "mot": "الزَّكَاة",
-    "t": 0.413,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    8713
-   ],
-   [
-    true,
-    9913,
-    28944
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.206,
-  "entendu": "c'est le zaka."
- },
- {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "C'est l'un des cinq piliers de l'islam, comme la prière et le jeûne.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.197,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.257,
+    "mot": "porte",
+    "t": 1.944,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 0.377,
+    "t": 2.184,
     "d": 0.2
    },
    {
-    "mot": "des",
-    "t": 0.457,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq",
-    "t": 0.577,
-    "d": 0.2
-   },
-   {
-    "mot": "piliers",
-    "t": 0.817,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.237,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.337,
-    "d": 0.2
-   },
-   {
-    "mot": "islam,",
-    "t": 1.437,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 2.097,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.397,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 2.517,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.077,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.557,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne.",
-    "t": 3.677,
+    "mot": "nom.",
+    "t": 2.424,
     "d": 0.2
    }
   ],
@@ -733,17 +622,168 @@
    [
     false,
     0,
-    100733
+    62967
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.197,
-  "entendu": "C'est l'un des cinq piliers de l'islam, comme la prière et le jeune."
+  "duree": 2.624,
+  "entendu": "Deuxième partie, cette retraite porte un nom."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "En arabe, c'est الِاعْتِكَاف.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe,",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.846,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.166,
+    "d": 0.2
+   },
+   {
+    "mot": "الِاعْتِكَاف",
+    "t": 1.595,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37087
+   ],
+   [
+    true,
+    38287,
+    63934
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.664,
+  "entendu": "En arabe, c'est à l'éthiquef."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "On reste à la mosquée, jour et nuit, pour prier, lire le Coran et penser à Dieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.37,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.51,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée,",
+    "t": 0.59,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.97,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.41,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 1.59,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.77,
+    "d": 0.2
+   },
+   {
+    "mot": "prier,",
+    "t": 2.15,
+    "d": 0.2
+   },
+   {
+    "mot": "lire",
+    "t": 2.91,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.13,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran",
+    "t": 3.31,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.75,
+    "d": 0.2
+   },
+   {
+    "mot": "penser",
+    "t": 3.95,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.23,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 4.43,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    113030
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.71,
+  "entendu": "On reste à la mosquée jour et nuit pour prier, lire le Coran et penser à Dieu."
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Répète : الزَّكَاة.",
+  "texte": "Répète : الِاعْتِكَاف.",
   "silence": 3.0,
   "mots": [
    {
@@ -752,7 +792,7 @@
     "d": 0.2
    },
    {
-    "mot": "الزَّكَاة",
+    "mot": "الِاعْتِكَاف",
     "t": 0.932,
     "d": 0.2
    }
@@ -766,479 +806,87 @@
    [
     true,
     22372,
-    41399
+    48021
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.725,
-  "entendu": "Répète. La zaka."
+  "duree": 2.001,
+  "entendu": "Répète. Allez-y, c'est kaffe."
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "La zakat est obligatoire sur trois choses : l'argent, les récoltes et les troupeaux.",
+  "texte": "Non, ce n'est pas obligatoire. C'est une très belle action, en plus.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "La",
+    "mot": "Non,",
     "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "zakat",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.6,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire",
-    "t": 0.76,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 1.48,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 1.76,
-    "d": 0.2
-   },
-   {
-    "mot": "choses",
-    "t": 2.04,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.04,
-    "d": 0.2
-   },
-   {
-    "mot": "argent,",
-    "t": 3.2,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.86,
-    "d": 0.2
-   },
-   {
-    "mot": "récoltes",
-    "t": 3.94,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.6,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.66,
-    "d": 0.2
-   },
-   {
-    "mot": "troupeaux.",
-    "t": 4.78,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    125749
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.24,
-  "entendu": "La zacate est obligatoire sur trois choses. L'argent, les récoltes et les troupeaux."
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Aujourd'hui, nous parlons de l'argent. Le reste, ce sera dans la prochaine leçon.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Aujourd'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "hui,",
-    "t": 0.175,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 0.855,
-    "d": 0.2
-   },
-   {
-    "mot": "parlons",
-    "t": 0.915,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.275,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.355,
-    "d": 0.2
-   },
-   {
-    "mot": "argent.",
-    "t": 1.415,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.235,
-    "d": 0.2
-   },
-   {
-    "mot": "reste,",
-    "t": 2.455,
     "d": 0.2
    },
    {
     "mot": "ce",
-    "t": 2.735,
-    "d": 0.2
-   },
-   {
-    "mot": "sera",
-    "t": 3.055,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.335,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.475,
-    "d": 0.2
-   },
-   {
-    "mot": "prochaine",
-    "t": 3.595,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon.",
-    "t": 3.935,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    106911
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.455,
-  "entendu": "Aujourd'hui, nous parlons de l'argent, le reste ce sera dans la prochaine leçon."
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Ce",
-    "t": 0.0,
+    "t": 0.477,
     "d": 0.2
    },
    {
     "mot": "n'",
-    "t": 0.192,
+    "t": 0.517,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 0.252,
+    "t": 0.577,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 0.372,
+    "t": 0.657,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 0.512,
-    "d": 0.2
-   },
-   {
-    "mot": "cadeau",
-    "t": 0.712,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.112,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.192,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.312,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 1.352,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 1.552,
-    "d": 0.2
-   },
-   {
-    "mot": "pauvres.",
-    "t": 1.672,
+    "mot": "obligatoire.",
+    "t": 0.797,
     "d": 0.2
    },
    {
     "mot": "C'",
-    "t": 2.592,
+    "t": 1.897,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.692,
-    "d": 0.2
-   },
-   {
-    "mot": "leur",
-    "t": 2.752,
-    "d": 0.2
-   },
-   {
-    "mot": "part.",
-    "t": 2.872,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    84833
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.535,
-  "entendu": "Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Celui qui a peu d'argent ne paie pas la zakat. Il faut avoir une quantité minimum.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.447,
-    "d": 0.2
-   },
-   {
-    "mot": "Celui",
-    "t": 1.427,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 1.607,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.867,
-    "d": 0.2
-   },
-   {
-    "mot": "peu",
-    "t": 1.987,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.227,
-    "d": 0.2
-   },
-   {
-    "mot": "argent",
-    "t": 2.367,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.667,
-    "d": 0.2
-   },
-   {
-    "mot": "paie",
-    "t": 2.947,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 3.107,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.287,
-    "d": 0.2
-   },
-   {
-    "mot": "zakat.",
-    "t": 3.537,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 4.327,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 4.447,
-    "d": 0.2
-   },
-   {
-    "mot": "avoir",
-    "t": 4.607,
+    "t": 2.117,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 4.847,
+    "t": 2.197,
     "d": 0.2
    },
    {
-    "mot": "quantité",
-    "t": 5.107,
+    "mot": "très",
+    "t": 2.377,
     "d": 0.2
    },
    {
-    "mot": "minimum.",
-    "t": 5.567,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    150885
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.287,
-  "entendu": "Troisième partie, celui qui a peu d'argent ne paie pas la zacate. Il faut avoir une quantité minimum."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Pour l'or, c'est vingt dinars. Le dinar était une pièce en or.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
+    "mot": "belle",
+    "t": 2.617,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.17,
-    "d": 0.2
-   },
-   {
-    "mot": "or,",
-    "t": 0.33,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.97,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.07,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 1.32,
-    "d": 0.2
-   },
-   {
-    "mot": "dinars.",
-    "t": 1.35,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.27,
-    "d": 0.2
-   },
-   {
-    "mot": "dinar",
-    "t": 2.51,
-    "d": 0.2
-   },
-   {
-    "mot": "était",
-    "t": 2.93,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.09,
-    "d": 0.2
-   },
-   {
-    "mot": "pièce",
-    "t": 3.35,
+    "mot": "action,",
+    "t": 2.817,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 3.71,
+    "t": 3.197,
     "d": 0.2
    },
    {
-    "mot": "or.",
-    "t": 3.87,
+    "mot": "plus.",
+    "t": 3.397,
     "d": 0.2
    }
   ],
@@ -1246,225 +894,67 @@
    [
     false,
     0,
-    102956
+    90161
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.29,
-  "entendu": "Pour l'or, c'est 20 dinars. Le dinar était une pièce en or."
+  "duree": 3.757,
+  "entendu": "Non, ce n'est pas obligatoire. C'est une très belle action en plus."
  },
  {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Aujourd'hui, on compte environ quatre-vingt-cinq grammes d'or. Ta mosquée peut te dire combien cela fait en argent, cette année.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Aujourd'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "hui,",
-    "t": 0.189,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.949,
-    "d": 0.2
-   },
-   {
-    "mot": "compte",
-    "t": 1.029,
-    "d": 0.2
-   },
-   {
-    "mot": "environ",
-    "t": 1.329,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 1.579,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 1.829,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq",
-    "t": 2.079,
-    "d": 0.2
-   },
-   {
-    "mot": "grammes",
-    "t": 2.389,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.969,
-    "d": 0.2
-   },
-   {
-    "mot": "or.",
-    "t": 3.089,
-    "d": 0.2
-   },
-   {
-    "mot": "Ta",
-    "t": 3.749,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée",
-    "t": 3.889,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 4.309,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 4.529,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 4.709,
-    "d": 0.2
-   },
-   {
-    "mot": "combien",
-    "t": 4.929,
-    "d": 0.2
-   },
-   {
-    "mot": "cela",
-    "t": 5.249,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 5.529,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 5.789,
-    "d": 0.2
-   },
-   {
-    "mot": "argent,",
-    "t": 5.929,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 6.489,
-    "d": 0.2
-   },
-   {
-    "mot": "année.",
-    "t": 6.709,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    170627
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.109,
-  "entendu": "Aujourd'hui, on compte environ 85 grammes d'or. Ta mosquée peut te dire combien cela fait en argent cette année."
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Pour l'argent métal, c'était deux cents pièces, que l'on appelait des dirhams.",
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Beaucoup de musulmans la font à la fin du Ramadan.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Pour",
-    "t": 0.0,
+    "mot": "Beaucoup",
+    "t": 0.052,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.132,
-    "d": 0.2
-   },
-   {
-    "mot": "argent",
-    "t": 0.232,
-    "d": 0.2
-   },
-   {
-    "mot": "métal,",
+    "mot": "de",
     "t": 0.412,
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 1.112,
+    "mot": "musulmans",
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "était",
-    "t": 1.112,
+    "mot": "la",
+    "t": 1.072,
     "d": 0.2
    },
    {
-    "mot": "deux",
-    "t": 1.362,
+    "mot": "font",
+    "t": 1.252,
     "d": 0.2
    },
    {
-    "mot": "cents",
+    "mot": "à",
+    "t": 1.472,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
     "t": 1.612,
     "d": 0.2
    },
    {
-    "mot": "pièces,",
-    "t": 1.612,
+    "mot": "fin",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 2.172,
+    "mot": "du",
+    "t": 1.912,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 2.352,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.452,
-    "d": 0.2
-   },
-   {
-    "mot": "appelait",
-    "t": 2.512,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 2.912,
-    "d": 0.2
-   },
-   {
-    "mot": "dirhams.",
-    "t": 3.162,
+    "mot": "Ramadan.",
+    "t": 2.052,
     "d": 0.2
    }
   ],
@@ -1472,17 +962,17 @@
    [
     false,
     0,
-    87171
+    62202
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.632,
-  "entendu": "Pour l'argent métal, c'était 200 pièces que l'on appelait des dirhames."
+  "duree": 2.592,
+  "entendu": "Beaucoup de musulmans la font à la fin du ramadan."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Il y a une deuxième condition : le temps.",
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Il y a trois conditions. Un : il faut jeûner, même en dehors du Ramadan.",
   "silence": 0.6,
   "mots": [
    {
@@ -1492,37 +982,67 @@
    },
    {
     "mot": "y",
-    "t": 0.167,
+    "t": 0.16,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 0.247,
+    "t": 0.24,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 0.287,
+    "mot": "trois",
+    "t": 0.28,
     "d": 0.2
    },
    {
-    "mot": "deuxième",
-    "t": 0.407,
+    "mot": "conditions.",
+    "t": 0.46,
     "d": 0.2
    },
    {
-    "mot": "condition",
-    "t": 0.747,
+    "mot": "Un",
+    "t": 0.71,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 1.847,
+    "mot": "il",
+    "t": 2.3,
     "d": 0.2
    },
    {
-    "mot": "temps.",
-    "t": 2.047,
+    "mot": "faut",
+    "t": 2.38,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner,",
+    "t": 2.56,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 3.36,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.68,
+    "d": 0.2
+   },
+   {
+    "mot": "dehors",
+    "t": 3.84,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.16,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan.",
+    "t": 4.28,
     "d": 0.2
    }
   ],
@@ -1530,17 +1050,432 @@
    [
     false,
     0,
-    58728
+    118078
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.447,
-  "entendu": "il y a une deuxième condition, le temps."
+  "duree": 4.92,
+  "entendu": "Il y a trois conditions. 1. Il faut jeûner, même en dehors du ramadan."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Deux : les jours se suivent, sans coupure.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.872,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 1.072,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.292,
+    "d": 0.2
+   },
+   {
+    "mot": "suivent,",
+    "t": 1.492,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.172,
+    "d": 0.2
+   },
+   {
+    "mot": "coupure.",
+    "t": 2.392,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74764
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.115,
+  "entendu": "Deux, les jours se suivent sans coupure."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Trois : on la fait dans une mosquée, pas à la maison.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Trois",
+    "t": 0.222,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.822,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.072,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.072,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.162,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.302,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée,",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.402,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "maison.",
+    "t": 2.662,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    75883
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.162,
+  "entendu": "Trois, on l'a fait dans une mosquée, pas à la maison."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Et si un vendredi tombe pendant ta retraite, choisis une mosquée où l'on fait la prière du vendredi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.156,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.356,
+    "d": 0.2
+   },
+   {
+    "mot": "vendredi",
+    "t": 0.516,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe",
+    "t": 0.916,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 1.256,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 1.496,
+    "d": 0.2
+   },
+   {
+    "mot": "retraite,",
+    "t": 1.696,
+    "d": 0.2
+   },
+   {
+    "mot": "choisis",
+    "t": 1.946,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.256,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 3.476,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 3.956,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.156,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.236,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.276,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.436,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 4.556,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.976,
+    "d": 0.2
+   },
+   {
+    "mot": "vendredi.",
+    "t": 5.096,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    134774
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.616,
+  "entendu": "Et si un vendredi tombe pendant ta retraite, choisie une mosquée où l'on fait la prière du vendredi."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Combien de temps ? Dans l'école malikite, on aime que cela dure au moins dix jours.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Combien",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 0.446,
+    "d": 0.2
+   },
+   {
+    "mot": "Dans",
+    "t": 1.226,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.366,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 1.486,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite,",
+    "t": 1.736,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.686,
+    "d": 0.2
+   },
+   {
+    "mot": "aime",
+    "t": 2.786,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.006,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 3.166,
+    "d": 0.2
+   },
+   {
+    "mot": "dure",
+    "t": 3.346,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.686,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 3.866,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 4.086,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 4.366,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114396
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.766,
+  "entendu": "Combien de temps ? Dans l'école maliquite, on aime que cela dure au moins dix jours."
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Tu as gardé cet argent pendant une année entière ? Alors tu donnes la zakat. Une fois par an, pas plus.",
+  "texte": "Mais on peut faire moins, par exemple un jour et une nuit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.265,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.425,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.605,
+    "d": 0.2
+   },
+   {
+    "mot": "moins,",
+    "t": 0.825,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.365,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple",
+    "t": 1.505,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.985,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 2.125,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.385,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.625,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 2.785,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74520
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.105,
+  "entendu": "Mais on peut faire moins, par exemple, un jour et une nuit."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Tu te rappelles ? En islam, la journée commence le soir.",
   "silence": 0.6,
   "mots": [
    {
@@ -1549,98 +1484,48 @@
     "d": 0.2
    },
    {
-    "mot": "as",
-    "t": 0.142,
+    "mot": "te",
+    "t": 0.122,
     "d": 0.2
    },
    {
-    "mot": "gardé",
-    "t": 0.262,
+    "mot": "rappelles",
+    "t": 0.242,
     "d": 0.2
    },
    {
-    "mot": "cet",
-    "t": 0.622,
+    "mot": "En",
+    "t": 1.202,
     "d": 0.2
    },
    {
-    "mot": "argent",
-    "t": 0.762,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 1.182,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.502,
-    "d": 0.2
-   },
-   {
-    "mot": "année",
-    "t": 1.702,
-    "d": 0.2
-   },
-   {
-    "mot": "entière",
-    "t": 1.902,
-    "d": 0.2
-   },
-   {
-    "mot": "Alors",
-    "t": 3.062,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.262,
-    "d": 0.2
-   },
-   {
-    "mot": "donnes",
-    "t": 3.522,
+    "mot": "islam,",
+    "t": 1.302,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.842,
+    "t": 2.222,
     "d": 0.2
    },
    {
-    "mot": "zakat.",
-    "t": 4.092,
+    "mot": "journée",
+    "t": 2.462,
     "d": 0.2
    },
    {
-    "mot": "Une",
-    "t": 5.002,
+    "mot": "commence",
+    "t": 2.702,
     "d": 0.2
    },
    {
-    "mot": "fois",
-    "t": 5.202,
+    "mot": "le",
+    "t": 3.102,
     "d": 0.2
    },
    {
-    "mot": "par",
-    "t": 5.402,
-    "d": 0.2
-   },
-   {
-    "mot": "an,",
-    "t": 5.642,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 6.022,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 6.162,
+    "mot": "soir.",
+    "t": 3.302,
     "d": 0.2
    }
   ],
@@ -1648,18 +1533,18 @@
    [
     false,
     0,
-    160855
+    94311
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.702,
-  "entendu": "Tu as gardé cet argent pendant une année entière, alors tu donnes la Zacate, une fois par an, pas plus."
+  "duree": 3.93,
+  "entendu": "Tu te rappelles ? En Islam, la journée commence le soir."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "On compte l'année du calendrier musulman, celui de la lune.",
-  "silence": 0.9,
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "On entre donc à la mosquée avant le coucher du soleil.",
+  "silence": 0.6,
   "mots": [
    {
     "mot": "On",
@@ -1667,53 +1552,53 @@
     "d": 0.2
    },
    {
-    "mot": "compte",
-    "t": 0.141,
+    "mot": "entre",
+    "t": 0.162,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.461,
+    "mot": "donc",
+    "t": 0.422,
     "d": 0.2
    },
    {
-    "mot": "année",
-    "t": 0.561,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 0.721,
-    "d": 0.2
-   },
-   {
-    "mot": "calendrier",
-    "t": 0.881,
-    "d": 0.2
-   },
-   {
-    "mot": "musulman,",
-    "t": 1.461,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 2.501,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.761,
+    "mot": "à",
+    "t": 0.622,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.961,
+    "t": 0.862,
     "d": 0.2
    },
    {
-    "mot": "lune.",
-    "t": 3.101,
+    "mot": "mosquée",
+    "t": 0.942,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 1.422,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.802,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil.",
+    "t": 2.422,
     "d": 0.2
    }
   ],
@@ -1721,17 +1606,233 @@
    [
     false,
     0,
-    84026
+    70599
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.501,
-  "entendu": "On compte l'année du calendrier musulman, celui de la Lune."
+  "duree": 2.942,
+  "entendu": "On entre donc à la mosquée avant le coucher du soleil."
  },
  {
-  "id": "t07p0",
+  "id": "t07p2",
   "scene": 7,
-  "texte": "Quatrième partie. Combien donner ? Le quart du dixième.",
+  "texte": "Et on sort le dernier jour, quand le soleil est couché.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "sort",
+    "t": 0.257,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.597,
+    "d": 0.2
+   },
+   {
+    "mot": "dernier",
+    "t": 0.777,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 1.077,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.597,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.117,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 2.257,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.797,
+    "d": 0.2
+   },
+   {
+    "mot": "couché.",
+    "t": 3.017,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    85718
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.572,
+  "entendu": "et on sort le dernier jour quand le soleil est couché."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "retraite",
+    "t": 0.294,
+    "d": 0.2
+   },
+   {
+    "mot": "finit",
+    "t": 0.715,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.034,
+    "d": 0.2
+   },
+   {
+    "mot": "veille",
+    "t": 1.154,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.394,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.514,
+    "d": 0.2
+   },
+   {
+    "mot": "fête,",
+    "t": 1.634,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.354,
+    "d": 0.2
+   },
+   {
+    "mot": "dort",
+    "t": 2.434,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.594,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.754,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée,",
+    "t": 2.854,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.335,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.835,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 3.955,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.154,
+    "d": 0.2
+   },
+   {
+    "mot": "matin,",
+    "t": 4.274,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.634,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.134,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 5.234,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.634,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.754,
+    "d": 0.2
+   },
+   {
+    "mot": "fête.",
+    "t": 5.874,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153206
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.384,
+  "entendu": "Si la retraite finit la veille de la fête, on dort à la mosquée et on part le matin à la prière de la fête."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Pendant la retraite, on reste à l'intérieur.",
   "silence": 0.6,
   "mots": [
    {
@@ -1741,630 +1842,47 @@
    },
    {
     "mot": "partie.",
-    "t": 0.55,
+    "t": 0.473,
     "d": 0.2
    },
    {
-    "mot": "Combien",
-    "t": 1.87,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 2.27,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.61,
-    "d": 0.2
-   },
-   {
-    "mot": "quart",
-    "t": 3.67,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.95,
-    "d": 0.2
-   },
-   {
-    "mot": "dixième.",
-    "t": 4.17,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    120237
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.01,
-  "entendu": "Quatrième partie, combien donner le quart du dixième ?"
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Cela fait un sur quarante. Ou, si tu préfères, deux et demi pour cent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cela",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.2,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.45,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 0.64,
-    "d": 0.2
-   },
-   {
-    "mot": "quarante.",
-    "t": 0.89,
-    "d": 0.2
-   },
-   {
-    "mot": "Ou,",
-    "t": 1.86,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 2.24,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.44,
-    "d": 0.2
-   },
-   {
-    "mot": "préfères,",
-    "t": 2.56,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.81,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.64,
-    "d": 0.2
-   },
-   {
-    "mot": "demi",
-    "t": 3.8,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 4.0,
-    "d": 0.2
-   },
-   {
-    "mot": "cent.",
-    "t": 4.28,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    118084
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.92,
-  "entendu": "Cela fait 1 sur 40 ou, si tu préfères, 2 et demi pour 100."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Le plus simple : tu divises par quarante.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "simple",
-    "t": 0.381,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.261,
-    "d": 0.2
-   },
-   {
-    "mot": "divises",
-    "t": 1.381,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 1.901,
-    "d": 0.2
-   },
-   {
-    "mot": "quarante.",
-    "t": 2.151,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    67216
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.801,
-  "entendu": "Le plus simple, tu divises par 40."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Un exemple, si tu dépasses le minimum. Tu as quatre mille euros : tu divises par quarante, et tu donnes cent euros.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "exemple,",
-    "t": 0.188,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 1.128,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.228,
-    "d": 0.2
-   },
-   {
-    "mot": "dépasses",
-    "t": 1.348,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.688,
-    "d": 0.2
-   },
-   {
-    "mot": "minimum.",
-    "t": 1.808,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.748,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 2.908,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 3.158,
-    "d": 0.2
-   },
-   {
-    "mot": "mille",
-    "t": 3.408,
-    "d": 0.2
-   },
-   {
-    "mot": "euros",
-    "t": 3.588,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.188,
-    "d": 0.2
-   },
-   {
-    "mot": "divises",
-    "t": 4.268,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 4.648,
-    "d": 0.2
-   },
-   {
-    "mot": "quarante,",
-    "t": 4.898,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.188,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 5.668,
-    "d": 0.2
-   },
-   {
-    "mot": "donnes",
-    "t": 5.808,
-    "d": 0.2
-   },
-   {
-    "mot": "cent",
-    "t": 6.058,
-    "d": 0.2
-   },
-   {
-    "mot": "euros.",
-    "t": 6.328,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    161943
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.748,
-  "entendu": "Un exemple, si tu dépasses le minimum, tu as 4 000 euros, tu divises par 40 et tu donnes 100 euros."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Tu as des dettes ? Tu les retires d'abord de ton argent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.162,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 0.302,
-    "d": 0.2
-   },
-   {
-    "mot": "dettes",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.282,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.342,
-    "d": 0.2
-   },
-   {
-    "mot": "retires",
-    "t": 1.592,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 1.862,
-    "d": 0.2
-   },
-   {
-    "mot": "abord",
-    "t": 2.102,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.282,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 2.442,
-    "d": 0.2
-   },
-   {
-    "mot": "argent.",
-    "t": 2.582,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    74454
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.102,
-  "entendu": "Tu as des dettes, tu les retires d'abord de ton argent."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "S'il ne te reste plus assez, tu n'as pas de zakat à payer.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "S'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.126,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.206,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 0.346,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 0.426,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 0.626,
-    "d": 0.2
-   },
-   {
-    "mot": "assez,",
-    "t": 0.886,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.446,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 1.506,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 1.586,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.686,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.806,
-    "d": 0.2
-   },
-   {
-    "mot": "zakat",
-    "t": 1.966,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.406,
-    "d": 0.2
-   },
-   {
-    "mot": "payer.",
-    "t": 2.506,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    72617
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.026,
-  "entendu": "S'il ne te reste plus assez, tu n'as pas de zakat à payer."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la zakat, pour une seule année.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.14,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.28,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.34,
-    "d": 0.2
-   },
-   {
-    "mot": "quelqu'",
-    "t": 0.48,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.62,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.82,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 0.88,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 1.06,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 1.24,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 1.36,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.52,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.66,
-    "d": 0.2
-   },
-   {
-    "mot": "argent,",
-    "t": 1.74,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.3,
-    "d": 0.2
-   },
-   {
-    "mot": "attends.",
-    "t": 2.36,
-    "d": 0.2
-   },
-   {
-    "mot": "Quand",
-    "t": 3.42,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.54,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 3.72,
-    "d": 0.2
-   },
-   {
-    "mot": "rembourse,",
-    "t": 3.86,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.68,
-    "d": 0.2
-   },
-   {
-    "mot": "donnes",
-    "t": 4.8,
+    "mot": "Pendant",
+    "t": 1.493,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 5.06,
+    "t": 1.833,
     "d": 0.2
    },
    {
-    "mot": "zakat,",
-    "t": 5.16,
+    "mot": "retraite,",
+    "t": 1.913,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 5.52,
+    "mot": "on",
+    "t": 2.693,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 6.02,
+    "mot": "reste",
+    "t": 2.773,
     "d": 0.2
    },
    {
-    "mot": "seule",
-    "t": 6.2,
+    "mot": "à",
+    "t": 3.013,
     "d": 0.2
    },
    {
-    "mot": "année.",
-    "t": 6.38,
+    "mot": "l'",
+    "t": 3.173,
+    "d": 0.2
+   },
+   {
+    "mot": "intérieur.",
+    "t": 3.233,
     "d": 0.2
    }
   ],
@@ -2372,17 +1890,475 @@
    [
     false,
     0,
-    160329
+    92960
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.68,
-  "entendu": "Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la Zacate pour une seule année."
+  "duree": 3.873,
+  "entendu": "4e partie. Pendant la retraite, on reste à l'intérieur."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "On sort seulement pour les besoins naturels, comme aller aux toilettes.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sort",
+    "t": 0.161,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.781,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "besoins",
+    "t": 1.181,
+    "d": 0.2
+   },
+   {
+    "mot": "naturels,",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 2.441,
+    "d": 0.2
+   },
+   {
+    "mot": "aller",
+    "t": 2.741,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 2.921,
+    "d": 0.2
+   },
+   {
+    "mot": "toilettes.",
+    "t": 3.061,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88670
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.695,
+  "entendu": "on sort seulement pour les besoins naturels, comme aller aux toilettes."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "sort",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.381,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.641,
+    "d": 0.2
+   },
+   {
+    "mot": "visiter",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.241,
+    "d": 0.2
+   },
+   {
+    "mot": "malade,",
+    "t": 1.381,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 2.121,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.381,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.601,
+    "d": 0.2
+   },
+   {
+    "mot": "enterrement,",
+    "t": 2.721,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.801,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.881,
+    "d": 0.2
+   },
+   {
+    "mot": "vendre",
+    "t": 4.081,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.581,
+    "d": 0.2
+   },
+   {
+    "mot": "acheter.",
+    "t": 4.721,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124353
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.181,
+  "entendu": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.192,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "bonnes",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "actions,",
+    "t": 0.832,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.772,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.012,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.152,
+    "d": 0.2
+   },
+   {
+    "mot": "moment,",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.012,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.132,
+    "d": 0.2
+   },
+   {
+    "mot": "choisi",
+    "t": 3.252,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 3.592,
+    "d": 0.2
+   },
+   {
+    "mot": "chose.",
+    "t": 3.752,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103483
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.312,
+  "entendu": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose."
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits : tu ne paies rien pour eux.",
+  "texte": "Deux choses cassent la retraite, et il faut alors tout recommencer.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "choses",
+    "t": 0.344,
+    "d": 0.2
+   },
+   {
+    "mot": "cassent",
+    "t": 0.544,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.964,
+    "d": 0.2
+   },
+   {
+    "mot": "retraite,",
+    "t": 1.024,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.584,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.124,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 2.224,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 2.684,
+    "d": 0.2
+   },
+   {
+    "mot": "recommencer.",
+    "t": 2.984,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94501
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.938,
+  "entendu": "Deux choses cassent la retraite et il faut alors tout recommencer."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "La première : manger exprès pendant la journée.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 1.417,
+    "d": 0.2
+   },
+   {
+    "mot": "exprès",
+    "t": 1.837,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 2.437,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.637,
+    "d": 0.2
+   },
+   {
+    "mot": "journée.",
+    "t": 2.837,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77678
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.237,
+  "entendu": "La première, manger exprès pendant la journée."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "La seconde : avoir des rapports entre époux, même la nuit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "seconde",
+    "t": 0.154,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 1.074,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.234,
+    "d": 0.2
+   },
+   {
+    "mot": "rapports",
+    "t": 1.494,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 1.744,
+    "d": 0.2
+   },
+   {
+    "mot": "époux,",
+    "t": 1.994,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.834,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.114,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 3.314,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87205
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.634,
+  "entendu": "la seconde, avoir des rapports entre époux, même la nuit."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Tu tombes malade ? Tu rentres chez toi.",
   "silence": 0.6,
   "mots": [
    {
@@ -2392,77 +2368,42 @@
    },
    {
     "mot": "partie.",
-    "t": 0.458,
+    "t": 0.462,
     "d": 0.2
    },
    {
-    "mot": "Ta",
-    "t": 1.578,
+    "mot": "Tu",
+    "t": 1.342,
     "d": 0.2
    },
    {
-    "mot": "maison,",
-    "t": 1.598,
+    "mot": "tombes",
+    "t": 1.362,
     "d": 0.2
    },
    {
-    "mot": "ta",
-    "t": 2.238,
+    "mot": "malade",
+    "t": 1.662,
     "d": 0.2
    },
    {
-    "mot": "voiture,",
-    "t": 2.298,
+    "mot": "Tu",
+    "t": 2.662,
     "d": 0.2
    },
    {
-    "mot": "tes",
-    "t": 3.098,
+    "mot": "rentres",
+    "t": 2.722,
     "d": 0.2
    },
    {
-    "mot": "meubles,",
-    "t": 3.158,
+    "mot": "chez",
+    "t": 3.062,
     "d": 0.2
    },
    {
-    "mot": "tes",
-    "t": 3.878,
-    "d": 0.2
-   },
-   {
-    "mot": "habits",
-    "t": 3.958,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.938,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 5.098,
-    "d": 0.2
-   },
-   {
-    "mot": "paies",
-    "t": 5.238,
-    "d": 0.2
-   },
-   {
-    "mot": "rien",
-    "t": 5.398,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 5.618,
-    "d": 0.2
-   },
-   {
-    "mot": "eux.",
-    "t": 5.858,
+    "mot": "toi.",
+    "t": 3.242,
     "d": 0.2
    }
   ],
@@ -2470,391 +2411,117 @@
    [
     false,
     0,
-    146691
+    87912
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.112,
-  "entendu": "Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits. Tu ne paies rien pour eux."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "Les bijoux qu'une femme porte ne comptent pas non plus. Il existe un autre avis : certaines écoles les comptent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Les",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "bijoux",
-    "t": 0.174,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 0.534,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.674,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.814,
-    "d": 0.2
-   },
-   {
-    "mot": "porte",
-    "t": 1.094,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.654,
-    "d": 0.2
-   },
-   {
-    "mot": "comptent",
-    "t": 1.894,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.154,
-    "d": 0.2
-   },
-   {
-    "mot": "non",
-    "t": 2.314,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 2.414,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.354,
-    "d": 0.2
-   },
-   {
-    "mot": "existe",
-    "t": 3.494,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.814,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 3.974,
-    "d": 0.2
-   },
-   {
-    "mot": "avis",
-    "t": 4.194,
-    "d": 0.2
-   },
-   {
-    "mot": "certaines",
-    "t": 4.934,
-    "d": 0.2
-   },
-   {
-    "mot": "écoles",
-    "t": 5.254,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 5.734,
-    "d": 0.2
-   },
-   {
-    "mot": "comptent.",
-    "t": 5.894,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153740
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.406,
-  "entendu": "Les bijoux qu'une femme porte ne comptent pas non plus, il existe un autre avis. Certaines écoles les comptent."
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Mais les marchandises d'un commerçant, celles qu'il achète pour les revendre, elles, comptent.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.159,
-    "d": 0.2
-   },
-   {
-    "mot": "marchandises",
-    "t": 0.279,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.799,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.899,
-    "d": 0.2
-   },
-   {
-    "mot": "commerçant,",
-    "t": 0.959,
-    "d": 0.2
-   },
-   {
-    "mot": "celles",
-    "t": 1.209,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 1.879,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.059,
-    "d": 0.2
-   },
-   {
-    "mot": "achète",
-    "t": 2.139,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.459,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.599,
-    "d": 0.2
-   },
-   {
-    "mot": "revendre,",
-    "t": 2.719,
-    "d": 0.2
-   },
-   {
-    "mot": "elles,",
-    "t": 3.519,
-    "d": 0.2
-   },
-   {
-    "mot": "comptent.",
-    "t": 3.699,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    107014
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.459,
-  "entendu": "Mais les marchandises d'un commerçant, celle qu'il achète pour les revendre, elles comptent."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "À qui la donner ? D'abord aux pauvres, et à ceux qui sont dans le besoin.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.161,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.411,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 0.661,
-    "d": 0.2
-   },
-   {
-    "mot": "D'",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "abord",
-    "t": 1.461,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 1.721,
-    "d": 0.2
-   },
-   {
-    "mot": "pauvres,",
-    "t": 1.921,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.641,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.781,
-    "d": 0.2
-   },
-   {
-    "mot": "ceux",
-    "t": 2.881,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 3.121,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 3.301,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.481,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.601,
-    "d": 0.2
-   },
-   {
-    "mot": "besoin.",
-    "t": 3.701,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    99860
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.161,
-  "entendu": "À qui l'a donnée ? D'abord aux pauvres et à ceux qui sont dans le besoin."
+  "duree": 3.663,
+  "entendu": "Cinquième partie, tu tombes malade, tu rentres chez toi."
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Le Coran donne la liste complète, dans la sourate neuf, au verset soixante.",
+  "texte": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Le",
+    "mot": "Quand",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "Coran",
-    "t": 0.25,
+    "mot": "tu",
+    "t": 0.138,
     "d": 0.2
    },
    {
-    "mot": "donne",
-    "t": 0.497,
+    "mot": "vas",
+    "t": 0.298,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.677,
+    "mot": "mieux,",
+    "t": 0.438,
     "d": 0.2
    },
    {
-    "mot": "liste",
-    "t": 0.837,
+    "mot": "tu",
+    "t": 1.158,
     "d": 0.2
    },
    {
-    "mot": "complète,",
-    "t": 1.137,
+    "mot": "reviens",
+    "t": 1.218,
     "d": 0.2
    },
    {
-    "mot": "dans",
-    "t": 1.697,
+    "mot": "aussitôt,",
+    "t": 1.558,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 2.137,
+    "mot": "et",
+    "t": 2.158,
     "d": 0.2
    },
    {
-    "mot": "sourate",
-    "t": 2.257,
+    "mot": "tu",
+    "t": 2.678,
     "d": 0.2
    },
    {
-    "mot": "neuf,",
-    "t": 2.507,
+    "mot": "continues",
+    "t": 2.818,
     "d": 0.2
    },
    {
-    "mot": "au",
-    "t": 2.977,
+    "mot": "là",
+    "t": 3.278,
     "d": 0.2
    },
    {
-    "mot": "verset",
-    "t": 3.677,
+    "mot": "où",
+    "t": 3.598,
     "d": 0.2
    },
    {
-    "mot": "soixante.",
-    "t": 3.927,
+    "mot": "tu",
+    "t": 3.778,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "étais",
+    "t": 4.018,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêté.",
+    "t": 4.158,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 5.278,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.458,
+    "d": 0.2
+   },
+   {
+    "mot": "perds",
+    "t": 5.618,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 5.938,
     "d": 0.2
    }
   ],
@@ -2862,170 +2529,92 @@
    [
     false,
     0,
-    114340
+    153413
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.764,
-  "entendu": "Le courant donne la liste complète dans la sourate 9 au verset 60."
+  "duree": 6.392,
+  "entendu": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien."
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Tu peux la donner toi-même, ou passer par une mosquée ou une association sérieuse.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "peux",
-    "t": 0.143,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.283,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 0.443,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 0.703,
-    "d": 0.2
-   },
-   {
-    "mot": "même,",
-    "t": 0.943,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 1.263,
-    "d": 0.2
-   },
-   {
-    "mot": "passer",
-    "t": 1.943,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 2.263,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.483,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée",
-    "t": 2.663,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 3.243,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.683,
-    "d": 0.2
-   },
-   {
-    "mot": "association",
-    "t": 3.823,
-    "d": 0.2
-   },
-   {
-    "mot": "sérieuse.",
-    "t": 4.343,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    124386
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.183,
-  "entendu": "Tu peux la donner toi-même ou passer par une mosquée ou une association sérieuse."
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Et on la donne avec discrétion, sans jamais humilier celui qui reçoit.",
+  "texte": "Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Et",
+    "mot": "Pour",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.149,
+    "mot": "une",
+    "t": 0.132,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.289,
-    "d": 0.2
-   },
-   {
-    "mot": "donne",
-    "t": 0.409,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 0.629,
-    "d": 0.2
-   },
-   {
-    "mot": "discrétion,",
-    "t": 0.869,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 1.729,
-    "d": 0.2
-   },
-   {
-    "mot": "jamais",
-    "t": 2.549,
-    "d": 0.2
-   },
-   {
-    "mot": "humilier",
-    "t": 2.989,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 3.649,
+    "mot": "femme",
+    "t": 0.312,
     "d": 0.2
    },
    {
     "mot": "qui",
-    "t": 4.029,
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "reçoit.",
-    "t": 4.309,
+    "mot": "a",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.832,
+    "d": 0.2
+   },
+   {
+    "mot": "règles,",
+    "t": 0.972,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.572,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.652,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil",
+    "t": 1.712,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.612,
+    "d": 0.2
+   },
+   {
+    "mot": "rentre,",
+    "t": 2.712,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 3.572,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 3.692,
+    "d": 0.2
+   },
+   {
+    "mot": "revient.",
+    "t": 3.852,
     "d": 0.2
    }
   ],
@@ -3033,12 +2622,12 @@
    [
     false,
     0,
-    118300
+    106362
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.929,
-  "entendu": "et on la donne avec discrétion sans jamais humilier celui qui reçoit."
+  "duree": 4.432,
+  "entendu": "Pour une femme qui a ses règles, c'est pareil, elle rentre, puis elle revient."
  },
  {
   "id": "t11p0",
@@ -3081,7 +2670,7 @@
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Pour payer la zakat, combien de temps faut-il avoir gardé l'argent ?",
+  "texte": "Première question. Où fait-on cette retraite ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3091,72 +2680,32 @@
    },
    {
     "mot": "question.",
-    "t": 0.311,
+    "t": 0.331,
     "d": 0.2
    },
    {
-    "mot": "Pour",
-    "t": 1.291,
+    "mot": "Où",
+    "t": 1.431,
     "d": 0.2
    },
    {
-    "mot": "payer",
-    "t": 1.491,
+    "mot": "fait",
+    "t": 1.531,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.731,
+    "mot": "on",
+    "t": 1.691,
     "d": 0.2
    },
    {
-    "mot": "zakat,",
-    "t": 1.911,
+    "mot": "cette",
+    "t": 1.851,
     "d": 0.2
    },
    {
-    "mot": "combien",
-    "t": 2.691,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.091,
-    "d": 0.2
-   },
-   {
-    "mot": "temps",
-    "t": 3.271,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 3.491,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.691,
-    "d": 0.2
-   },
-   {
-    "mot": "avoir",
-    "t": 3.831,
-    "d": 0.2
-   },
-   {
-    "mot": "gardé",
-    "t": 3.991,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.411,
-    "d": 0.2
-   },
-   {
-    "mot": "argent",
-    "t": 4.451,
+    "mot": "retraite",
+    "t": 2.031,
     "d": 0.2
    }
   ],
@@ -3164,27 +2713,32 @@
    [
     false,
     0,
-    117281
+    63627
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.887,
-  "entendu": "Première question, pour payer la ZAKAT, combien de temps faut-il avoir gardé l'argent ?"
+  "duree": 2.651,
+  "entendu": "Première question, où fait-on cette retraite ?"
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Un an.",
+  "texte": "À la mosquée.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Un",
+    "mot": "À",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "an.",
-    "t": 0.25,
+    "mot": "la",
+    "t": 0.193,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée.",
+    "t": 0.253,
     "d": 0.2
    }
   ],
@@ -3192,72 +2746,57 @@
    [
     false,
     0,
-    12481
+    19025
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.52,
-  "entendu": "Ano."
+  "duree": 0.793,
+  "entendu": "à la mosquée."
  },
  {
   "id": "t11p3",
   "scene": 11,
-  "texte": "Deuxième question. Pour faire le calcul, par combien divise-t-on ?",
+  "texte": "Deuxième question. Pendant la retraite, faut-il jeûner ?",
   "silence": 4.0,
   "mots": [
    {
     "mot": "Deuxième",
-    "t": 0.107,
+    "t": 0.044,
     "d": 0.2
    },
    {
     "mot": "question.",
-    "t": 0.507,
+    "t": 0.484,
     "d": 0.2
    },
    {
-    "mot": "Pour",
-    "t": 1.527,
+    "mot": "Pendant",
+    "t": 1.504,
     "d": 0.2
    },
    {
-    "mot": "faire",
-    "t": 1.747,
+    "mot": "la",
+    "t": 1.684,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 1.907,
+    "mot": "retraite,",
+    "t": 1.904,
     "d": 0.2
    },
    {
-    "mot": "calcul,",
-    "t": 2.027,
+    "mot": "faut",
+    "t": 2.644,
     "d": 0.2
    },
    {
-    "mot": "par",
-    "t": 2.567,
+    "mot": "il",
+    "t": 2.824,
     "d": 0.2
    },
    {
-    "mot": "combien",
-    "t": 2.687,
-    "d": 0.2
-   },
-   {
-    "mot": "divise",
-    "t": 3.007,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 3.427,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.507,
+    "mot": "jeûner",
+    "t": 2.984,
     "d": 0.2
    }
   ],
@@ -3265,27 +2804,42 @@
    [
     false,
     0,
-    88491
+    82167
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.687,
-  "entendu": "Deuxième question. Pour faire le calcul, par combien divise-t-on ?"
+  "duree": 3.424,
+  "entendu": "Deuxième question, pendant la retraite, faut-il jeûner ?"
  },
  {
   "id": "t11p4",
   "scene": 11,
-  "texte": "Par quarante.",
+  "texte": "Oui, c'est une condition.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Par",
+    "mot": "Oui,",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "quarante.",
-    "t": 0.25,
+    "mot": "c'",
+    "t": 0.445,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.625,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.705,
+    "d": 0.2
+   },
+   {
+    "mot": "condition.",
+    "t": 0.845,
     "d": 0.2
    }
   ],
@@ -3293,87 +2847,72 @@
    [
     false,
     0,
-    20097
+    36120
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.837,
-  "entendu": "par 40."
+  "duree": 1.505,
+  "entendu": "Oui, c'est une condition."
  },
  {
   "id": "t11p5",
   "scene": 11,
-  "texte": "Troisième question. Paie-t-on la zakat sur la maison que l'on habite ?",
+  "texte": "Troisième question. À quel moment entre-t-on à la mosquée ?",
   "silence": 4.0,
   "mots": [
    {
     "mot": "Troisième",
-    "t": 0.045,
+    "t": 0.06,
     "d": 0.2
    },
    {
     "mot": "question.",
-    "t": 0.405,
+    "t": 0.46,
     "d": 0.2
    },
    {
-    "mot": "Paie",
-    "t": 0.655,
+    "mot": "À",
+    "t": 1.46,
+    "d": 0.2
+   },
+   {
+    "mot": "quel",
+    "t": 1.6,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 1.8,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 2.14,
     "d": 0.2
    },
    {
     "mot": "t",
-    "t": 2.025,
+    "t": 2.56,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 2.025,
+    "t": 2.74,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.84,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.145,
+    "t": 2.94,
     "d": 0.2
    },
    {
-    "mot": "zakat",
-    "t": 2.395,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 2.725,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.885,
-    "d": 0.2
-   },
-   {
-    "mot": "maison",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 3.245,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.425,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.525,
-    "d": 0.2
-   },
-   {
-    "mot": "habite",
-    "t": 3.565,
+    "mot": "mosquée",
+    "t": 3.02,
     "d": 0.2
    }
   ],
@@ -3381,22 +2920,42 @@
    [
     false,
     0,
-    96609
+    86180
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.025,
-  "entendu": "Troisième question, paye-t-on la Zacate sur la maison que l'on habite ?"
+  "duree": 3.591,
+  "entendu": "Troisième question, à quel moment entre-tout à la mosquée ?"
  },
  {
   "id": "t11p6",
   "scene": 11,
-  "texte": "Non.",
+  "texte": "Avant le coucher du soleil.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Non.",
+    "mot": "Avant",
     "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.231,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 0.391,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.711,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil.",
+    "t": 0.851,
     "d": 0.2
    }
   ],
@@ -3404,12 +2963,12 @@
    [
     false,
     0,
-    8497
+    33858
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.354,
-  "entendu": "non"
+  "duree": 1.411,
+  "entendu": "avant le coucher du soleil."
  },
  {
   "id": "t12p0",
@@ -3467,77 +3026,62 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents.",
+  "texte": "Passe dix minutes au calme, sans téléphone, et pense à Dieu.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Entraîne",
+    "mot": "Passe",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "toi",
-    "t": 0.423,
+    "mot": "dix",
+    "t": 0.413,
     "d": 0.2
    },
    {
-    "mot": "calcule",
-    "t": 1.363,
+    "mot": "minutes",
+    "t": 0.653,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.703,
+    "mot": "au",
+    "t": 0.873,
     "d": 0.2
    },
    {
-    "mot": "zakat",
-    "t": 1.863,
+    "mot": "calme,",
+    "t": 1.073,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 2.203,
+    "mot": "sans",
+    "t": 1.323,
     "d": 0.2
    },
    {
-    "mot": "huit",
-    "t": 2.453,
+    "mot": "téléphone,",
+    "t": 1.973,
     "d": 0.2
    },
    {
-    "mot": "mille",
-    "t": 2.703,
+    "mot": "et",
+    "t": 2.433,
     "d": 0.2
    },
    {
-    "mot": "euros.",
-    "t": 2.983,
+    "mot": "pense",
+    "t": 3.173,
     "d": 0.2
    },
    {
-    "mot": "La",
-    "t": 3.763,
+    "mot": "à",
+    "t": 3.413,
     "d": 0.2
    },
    {
-    "mot": "réponse",
-    "t": 3.863,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.123,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 4.373,
-    "d": 0.2
-   },
-   {
-    "mot": "cents.",
-    "t": 4.623,
+    "mot": "Dieu.",
+    "t": 3.613,
     "d": 0.2
    }
   ],
@@ -3545,17 +3089,17 @@
    [
     false,
     0,
-    119095
+    93902
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.962,
-  "entendu": "Entraîne-toi. Calcule la Zakat pour 8 000 euros. La réponse est 200."
+  "duree": 3.913,
+  "entendu": "Passe 10 minutes au calme, s'en téléphone et pense à Dieu."
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et si tu as assez d'argent, note la date, pour compter ton année.",
+  "texte": "Et cherche une mosquée qui accueille les retraites, près de chez toi.",
   "silence": 0.6,
   "mots": [
    {
@@ -3564,68 +3108,58 @@
     "d": 0.2
    },
    {
-    "mot": "si",
-    "t": 0.122,
+    "mot": "cherche",
+    "t": 0.138,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 0.282,
+    "mot": "une",
+    "t": 0.358,
     "d": 0.2
    },
    {
-    "mot": "as",
-    "t": 0.382,
+    "mot": "mosquée",
+    "t": 0.598,
     "d": 0.2
    },
    {
-    "mot": "assez",
-    "t": 0.502,
+    "mot": "qui",
+    "t": 1.078,
     "d": 0.2
    },
    {
-    "mot": "d'",
-    "t": 0.682,
+    "mot": "accueille",
+    "t": 1.198,
     "d": 0.2
    },
    {
-    "mot": "argent,",
-    "t": 0.822,
+    "mot": "les",
+    "t": 1.598,
     "d": 0.2
    },
    {
-    "mot": "note",
-    "t": 1.322,
+    "mot": "retraites,",
+    "t": 1.718,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.422,
+    "mot": "près",
+    "t": 2.658,
     "d": 0.2
    },
    {
-    "mot": "date,",
-    "t": 1.602,
+    "mot": "de",
+    "t": 2.758,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 1.902,
+    "mot": "chez",
+    "t": 2.898,
     "d": 0.2
    },
    {
-    "mot": "compter",
-    "t": 2.282,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 2.622,
-    "d": 0.2
-   },
-   {
-    "mot": "année.",
-    "t": 2.722,
+    "mot": "toi.",
+    "t": 3.018,
     "d": 0.2
    }
   ],
@@ -3633,17 +3167,17 @@
    [
     false,
     0,
-    75878
+    81549
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.162,
-  "entendu": "Et si tu as assez d'argent, note la date pour compter ton année."
+  "duree": 3.398,
+  "entendu": "et cherche une mosquée qui accueille les retraites, près de chez toi."
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon vingt-huit, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan.",
+  "texte": "Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin.",
   "silence": 0.6,
   "mots": [
    {
@@ -3653,92 +3187,112 @@
    },
    {
     "mot": "la",
-    "t": 0.235,
+    "t": 0.127,
     "d": 0.2
    },
    {
     "mot": "leçon",
-    "t": 0.395,
+    "t": 0.287,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.645,
+    "t": 0.537,
     "d": 0.2
    },
    {
-    "mot": "huit,",
-    "t": 0.895,
+    "mot": "sept,",
+    "t": 0.787,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 1.895,
+    "t": 1.367,
     "d": 0.2
    },
    {
     "mot": "verrons",
-    "t": 1.975,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.315,
-    "d": 0.2
-   },
-   {
-    "mot": "récoltes,",
-    "t": 2.435,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.395,
-    "d": 0.2
-   },
-   {
-    "mot": "troupeaux,",
-    "t": 3.495,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.015,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.435,
-    "d": 0.2
-   },
-   {
-    "mot": "don",
-    "t": 4.555,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.795,
+    "t": 1.447,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.955,
+    "t": 1.747,
     "d": 0.2
    },
    {
-    "mot": "fin",
-    "t": 5.075,
+    "mot": "zakat",
+    "t": 1.847,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 5.335,
+    "mot": "une",
+    "t": 2.647,
     "d": 0.2
    },
    {
-    "mot": "Ramadan.",
-    "t": 5.495,
+    "mot": "part",
+    "t": 3.147,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.427,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.607,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.747,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.887,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.967,
+    "d": 0.2
+   },
+   {
+    "mot": "possède,",
+    "t": 4.027,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.587,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 4.907,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.147,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.327,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 5.447,
+    "d": 0.2
+   },
+   {
+    "mot": "besoin.",
+    "t": 5.587,
     "d": 0.2
    }
   ],
@@ -3746,12 +3300,12 @@
    [
     false,
     0,
-    146762
+    147750
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.115,
-  "entendu": "Dans la leçon 28, nous verrons les récoltes, les troupeaux et le don de la fin du ramadan."
+  "duree": 6.156,
+  "entendu": "Dans la leçon 27, nous verrons la Zacate, une part de ce que l'on possède pour ceux qui en ont besoin."
  },
  {
   "id": "t12p4",
@@ -3791,7 +3345,7 @@
    },
    {
     "mot": "soin",
-    "t": 1.891,
+    "t": 1.871,
     "d": 0.2
    },
    {

@@ -1,29 +1,29 @@
 {
- "numero": 23,
- "titre": "La prière pour le défunt",
+ "numero": 22,
+ "titre": "Quand quelqu'un meurt",
  "plan": [
   "Rappel",
-  "Une prière debout",
-  "Les quatre étapes",
-  "Que dire ?",
-  "Pour un enfant"
+  "Les derniers instants",
+  "Le chagrin",
+  "Laver et envelopper",
+  "La mise en terre"
  ],
  "recitations": [],
  "phon": {
-  "الجَنَازَة": "al-janâza",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
-  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
-  "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ": "Allâhoumma ghfir lahou wa rhamh",
-  "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا": "Allâhoumma ghfir li-hayyinâ wa mayyitinâ",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ": "wa abdilhou dâran khayran min dârih, wa ahlan khayran min ahlih",
-  "وَالتَّكْبِيرُ عَلَى الجَنَازَةِ أَرْبَعُ تَكْبِيرَاتٍ": "wa t-takbîrou ‘ala l-janâzati arba‘ou takbîrât",
-  "وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا": "wa saghîrinâ wa kabîrinâ wa dhakarinâ wa ounthânâ",
-  "وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ": "wa fi s-salâti ‘ala l-mayyiti qîrâtoun mina l-ajri wa qîrâtoun fî houdoûri dafnih",
-  "وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا": "wa yaqifou l-imâmou fi r-rajouli ‘inda wasatihi wa fi l-mar’ati ‘inda mankibayhâ",
-  "وَيُقَالُ فِي الدُّعَاءِ عَلَى المَيِّتِ غَيْرُ شَيْءٍ مَحْدُودٍ وَذَلِكَ كُلُّهُ وَاسِعٌ": "wa youqâlou fi d-dou‘â’i ‘ala l-mayyiti ghayrou chay’in mahdoûdin wa dhâlika koullouhou wâsi‘"
+  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
+  "مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "Mouhammad, salla Llâhou ‘alayhi wa sallam",
+  "وَلَا بَأْسَ بِالبُكَاءِ بِالدُّمُوعِ حِينَئِذٍ": "wa lâ ba’sa bi-l-boukâ’i bi-d-doumoû‘i hîna’idh",
+  "وَلَا بَأْسَ بِغُسْلِ أَحَدِ الزَّوْجَيْنِ صَاحِبَهُ": "wa lâ ba’sa bi-ghousli ahadi z-zawjayni sâhibah",
+  "وَلَكِنْ يُنَقَّى وَيُغْسَلُ وِتْرًا بِمَاءٍ وَسِدْرٍ": "wa lâkin younaqqâ wa youghsalou witran bi-mâ’in wa sidr",
+  "وَيُجْعَلُ المَيِّتُ فِي قَبْرِهِ عَلَى شِقِّهِ الأَيْمَنِ": "wa youj‘alou l-mayyitou fî qabrihi ‘alâ chiqqihi l-ayman",
+  "وَيُسْتَحَبُّ أَنْ يُكَفَّنَ المَيِّتُ فِي وِتْرٍ": "wa youstahabbou an youkaffana l-mayyitou fî witr",
+  "وَيُسْتَحَبُّ اسْتِقْبَالُ القِبْلَةِ بِالمُحْتَضَرِ": "wa youstahabbou stiqbâlou l-qiblati bi-l-mouhtadar",
+  "وَيُكْرَهُ البِنَاءُ عَلَى القُبُورِ وَتَجْصِيصُهَا": "wa youkrahou l-binâ’ou ‘ala l-qouboûri wa tajsîsouhâ",
+  "وَيُنْهَى عَنِ الصُّرَاخِ وَالنِّيَاحَةِ": "wa younhâ ‘ani s-sourâkhi wa n-niyâha"
  },
  "tableaux": [
   {
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-troisième leçon"
+     "f": "Bienvenue dans la vingt-deuxième leçon"
     }
    ]
   },
@@ -43,210 +43,168 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 23",
-     "x": "La prière pour le défunt",
-     "s": "Lecture guidée de la رِسَالَة, chapitres 21 et 22"
+     "n": "Leçon 22",
+     "x": "Quand quelqu'un meurt",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 20"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 22",
+   "h": "Rappel de la leçon 21",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Quand on perd quelqu'un, peut-on pleurer ?",
-     "y": "Oui, sans crier"
+     "x": "Combien de fêtes dans l'année ?",
+     "y": "Deux"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "De quel côté pose-t-on le défunt dans la tombe ?",
-     "y": "Sur le côté droit"
+     "x": "Pendant une éclipse, que fait-on ?",
+     "y": "On prie"
     }
    ],
-   "s": "رِسَالَة, chapitre 20, p. 50-51"
+   "s": "رِسَالَة, chapitres 17 et 18, p. 48-49"
   },
   {
    "p": 2,
-   "h": "Le mot à retenir",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "الجَنَازَة",
-     "f": "les funérailles"
-    },
-    {
-     "t": "rep",
-     "q": 4
-    }
-   ],
-   "s": "Mot tiré du livre, رِسَالَة, chapitre 21, p. 52"
-  },
-  {
-   "p": 2,
-   "h": "Où se place l'imam ?",
+   "h": "Près de celui qui part",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ<br>وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا",
-     "f": "« à la hauteur du milieu du corps du défunt ; pour une femme, il se placera à la hauteur des épaules »"
+     "a": "وَيُسْتَحَبُّ اسْتِقْبَالُ القِبْلَةِ بِالمُحْتَضَرِ",
+     "f": "« Il est recommandable de tourner l'agonisant vers la qibla »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "et « de lui fermer les yeux quand il a trépassé »"
     }
    ],
-   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "La dernière phrase",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+     "f": "« Il n'y a d'autre divinité que Dieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Quatre fois",
+   "h": "Peut-on pleurer ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا بَأْسَ بِالبُكَاءِ بِالدُّمُوعِ حِينَئِذٍ",
+     "f": "« Il ne messied pas de répandre des larmes à ce moment »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَيُنْهَى عَنِ الصُّرَاخِ وَالنِّيَاحَةِ",
+     "f": "« Il est interdit de pousser des cris et des lamentations »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Laver le corps",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَكِنْ يُنَقَّى وَيُغْسَلُ وِتْرًا بِمَاءٍ وَسِدْرٍ",
+     "f": "« On le lavera un nombre de fois impair avec de l'eau et du lotus »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« On couvrira ses parties honteuses »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Qui lave ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Les hommes lavent un homme, les femmes lavent une femme"
+    },
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا بَأْسَ بِغُسْلِ أَحَدِ الزَّوْجَيْنِ صَاحِبَهُ",
+     "f": "Un époux peut laver l'autre, « même s'il se trouve d'autres personnes pour le faire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le tissu blanc",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُسْتَحَبُّ أَنْ يُكَفَّنَ المَيِّتُ فِي وِتْرٍ",
+     "f": "« Il est recommandable d'envelopper le mort dans un nombre impair de vêtements »… « trois ou cinq ou sept »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« Il convient de le parfumer »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Dans la tombe",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُجْعَلُ المَيِّتُ فِي قَبْرِهِ عَلَى شِقِّهِ الأَيْمَنِ",
+     "f": "« On place le mort dans son tombeau sur son côté droit »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Une tombe simple",
    "g": [
     [
-     "takbir",
+     "tombe",
      0
     ]
    ],
    "e": [
     {
-     "t": "geste",
-     "q": 1,
-     "a": "وَالتَّكْبِيرُ عَلَى الجَنَازَةِ أَرْبَعُ تَكْبِيرَاتٍ",
-     "f": "« quatre formules »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« L'imam élève les mains en prononçant la première formule »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Tout, dans l'ordre",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "1er takbîr, puis une invocation"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "2e takbîr, puis une invocation"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "3e takbîr, puis une invocation"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "4e takbîr, puis une invocation, si l'on veut"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Un seul salut, « à voix très basse »"
-    }
-   ],
-   "s": "Résumé de la leçon. رِسَالَة, chapitre 21, p. 52-53"
-  },
-  {
-   "p": 4,
-   "h": "Des mots libres",
-   "e": [
-    {
      "t": "cit",
      "q": 1,
-     "a": "وَيُقَالُ فِي الدُّعَاءِ عَلَى المَيِّتِ غَيْرُ شَيْءٍ مَحْدُودٍ<br>وَذَلِكَ كُلُّهُ وَاسِعٌ",
-     "f": "« on n'est pas tenu par des formules précises et on a toute latitude à cet égard »"
+     "a": "وَيُكْرَهُ البِنَاءُ عَلَى القُبُورِ وَتَجْصِيصُهَا",
+     "f": "« Il est blâmable de construire au-dessus des tombeaux et de les blanchir »"
     }
    ],
-   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Pour le défunt",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ",
-     "f": "« Pardonne-lui, fais-lui miséricorde »"
-    },
-    {
-     "t": "rep",
-     "q": 2
-    }
-   ],
-   "s": "رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Une maison meilleure",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ",
-     "f": "« Donne-lui en échange une demeure meilleure que la sienne, une famille meilleure que la sienne »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Pour nous tous",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا",
-     "f": "« pardonne à nos vivants et à nos morts »"
-    },
-    {
-     "t": "cit",
-     "q": 3,
-     "a": "وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا",
-     "f": "« qui sont jeunes ou âgés, du sexe masculin ou du sexe féminin »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Quand c'est un enfant",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "« Fais qu'il soit pour ses parents comme un gage fourni à l'avance et une réserve »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« Donne-lui en échange une demeure meilleure que la sienne »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 22, p. 54. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Une grande récompense",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ<br>وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ",
-     "f": "« ce qui équivaut à une récompense égale au poids du mont Uḥud »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 20, p. 51-52. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -256,25 +214,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Combien de fois dit-on اللَّهُ أَكْبَرُ ?",
-     "y": "Quatre"
+     "x": "Quelle phrase dit-on près d'un mourant ?",
+     "y": "لَا إِلَٰهَ إِلَّا اللَّهُ"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Y a-t-il une prosternation ?",
-     "y": "Non"
+     "x": "Peut-on pleurer ?",
+     "y": "Oui, sans crier"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Combien de saluts à la fin ?",
-     "y": "Un seul"
+     "x": "Comment est une tombe ?",
+     "y": "Simple"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 21, p. 52"
+   "s": "Réponses : رِسَالَة, chapitre 20, p. 50-52"
   },
   {
    "p": 5,
@@ -283,21 +241,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Apprendre la première phrase par cœur"
+     "x": "Demander à Dieu du bien pour une personne perdue"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "La dire pour une personne que l'on a perdue"
+     "x": "Parler de ce sujet avec sa famille, calmement"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 24",
-     "x": "Chapitre 23 : le jeûne du Ramadan"
+     "n": "Leçon 23",
+     "x": "Chapitres 21 et 22 : la prière pour le défunt"
     }
    ],
-   "s": "رِسَالَة, chapitres 21 à 23, p. 52-55. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 20 à 22, p. 50-54. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

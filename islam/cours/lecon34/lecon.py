@@ -1,84 +1,82 @@
 # Leçon 34. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 34, "Se séparer, et protéger les enfants"
-PLAN = ['Rappel', 'Le divorce', "Le délai d'attente", 'Les droits de la femme', 'Les enfants et les parents']
-C2, C3 = "رِسَالَة, chapitre 32, p. %s. " + B, "رِسَالَة, chapitre 33, p. %s. " + B
-T = debut(34, "trente-quatrième", "Se séparer,<br>et protéger les enfants", "chapitres 32 et 33", [
- f"Parfois, un couple n'arrive plus à vivre ensemble. {DIEU}, a permis de se séparer, mais pas n'importe comment.",
- "Même quand on se sépare, on reste juste. Surtout avec les enfants."]) + [
-rappel(34, "رِسَالَة, chapitre 32, p. 76-77", [
- ("Combien de témoins pour un mariage ?", "Deux", "Pour un mariage, combien de témoins faut-il ?", "Deux témoins."),
- ("Peut-on se marier pour un mois ?", "Non", "Peut-on se marier juste pour un mois ?", "Non, c'est interdit.")]),
+NUMERO, TITRE = 34, "Le mariage"
+PLAN = ['Rappel', 'Ce qu\'il faut', 'Avec qui ?', 'Ce qui est interdit', 'Vivre ensemble']
+C = "رِسَالَة, chapitre 32, p. %s. " + B
+T = debut(34, "trente-quatrième", "Le mariage", "chapitre 32", [
+ f"Deux personnes veulent vivre ensemble, devant {DIEU}, et devant les gens. C'est un beau projet, et c'est aussi un contrat.",
+ "Que faut-il pour que ce mariage soit valable ?"]) + [
+rappel(34, "رِسَالَة, chapitre 31, p. 74", [
+ ("Par qui jure-t-on ?", "Par Dieu, ou on se tait", "Quand on doit jurer, par qui jure-t-on ?", "Par Dieu. Ou bien on se tait."),
+ ("Comment réparer un serment ?", "Nourrir dix pauvres", "Et comment répare-t-on un serment ?", "On donne à manger à dix pauvres.")]),
 tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 32, p. 76", [
- mot(1, "الطَّلَاق", "at-talâq", "le divorce"), rep(3)], [
- "Deuxième partie. Le mot du jour est un mot sérieux.",
- ("C'est الطَّلَاق.", .7),
- "On ne le dit jamais pour rire, ni sous la colère.",
- ("Répète : الطَّلَاق.", 3.0)]),
-tb(2, "La bonne manière", C2 % 80, [
- cit(1, "أَنْ يُطَلِّقَهَا فِي طُهْرٍ لَمْ يَقْرَبْهَا فِيهِ طَلْقَةً", "an youtalliqahâ fî touhrin lam yaqrabhâ fîhi talqa", "« une formule unique »… « durant laquelle il n'a pas eu de rapports sexuels avec elle »")], [
- "Il existe une bonne manière de faire. On la suit pas à pas.",
- "Le mari prononce le divorce une seule fois.",
- "Il le fait en dehors des règles de sa femme, et sans avoir eu de rapports avec elle depuis ses dernières règles.",
- "Puis on attend. Pendant ce temps, le mari peut changer d'avis, et le couple se retrouve."]),
-tb(2, "Trois fois d'un coup", C2 % 80, [
- cit(0, "وَطَلَاقُ الثَّلَاثِ فِي كَلِمَةٍ وَاحِدَةٍ بِدْعَةٌ", "wa talâqou th-thalâthi fî kalimatin wâhidatin bid‘a", "« La répudiation triple prononcée en une seule formule est une innovation »")], [
- "Certains disent, dans la colère : je te divorce trois fois. C'est une faute.",
- "Et c'est grave, car dans l'école malikite, ces mots comptent quand même. Le couple ne peut plus se remarier, sauf si la femme épouse un autre homme, puis s'en sépare vraiment. D'autres savants disent que cela ne compte qu'une fois.",
- "Si cela t'arrive, ne décide rien seul. Va voir un imam, tout de suite."]),
-tb(2, "La femme aussi peut partir", C2 % 83, [
- cit(1, "وَلِلْمَرْأَةِ أَنْ تَفْتَدِيَ مِنْ زَوْجِهَا", "wa li-l-mar’ati an taftadiya min zawjihâ", "« La femme peut racheter sa liberté »"),
- pt(3, "« si elle a été lésée », elle récupère ce qu'elle a donné")], [
- "Et si c'est la femme qui veut partir ?",
- "Elle le peut, en rendant par exemple le don du mariage.",
- "Mais si son mari lui faisait du mal, c'est différent.",
- "Elle récupère ce qu'elle a donné, et la séparation reste valable.",
- "Si tu vis de la violence, mets-toi à l'abri, et demande de l'aide. C'est ton droit."]),
-tb(3, "Attendre avant de se remarier", C3 % 84, [
- mot(1, "العِدَّة", "al-‘idda", "le délai d'attente"), rep(3)], [
- "Troisième partie. Après la séparation, la femme attend un certain temps avant de se remarier.",
- ("Ce délai s'appelle العِدَّة.", .7),
- "Ainsi, on sait si elle attend un enfant. Et chacun a le temps de réfléchir.",
- ("Répète : العِدَّة.", 3.0)]),
-tb(3, "Combien de temps ?", C3 % 84, [
- pt(0, "Après un divorce : environ trois cycles, ou trois mois"),
- pt(2, "Enceinte : jusqu'à la naissance"),
- cit(3, "أَرْبَعَةُ أَشْهُرٍ وَعَشْرٌ", "arba‘atou ach-hourin wa ‘achr", "Après un décès : « quatre mois et dix jours »")], [
- "Après un divorce, c'est à peu près trois cycles.",
- "Celle qui n'a plus ses règles attend trois mois.",
- "Celle qui est enceinte attend la naissance du bébé.",
- "Et celle dont le mari est mort attend quatre mois et dix jours. Pendant ce deuil, elle ne se maquille pas, et elle ne met ni bijoux, ni parfum."]),
-tb(4, "Elle garde un toit", C3 % 85, [
- cit(1, "وَالسُّكْنَى لِكُلِّ مُطَلَّقَةٍ مَدْخُولٍ بِهَا", "wa s-souknâ li-koulli moutallaqatin madkhoûlin bihâ", "« Toute femme répudiée, le mariage ayant été consommé, a droit au logement »")], [
- "Quatrième partie. Pendant ce délai, la femme n'est pas mise à la rue.",
- "Elle garde son logement.",
- "Si elle est enceinte, le mari paie aussi de quoi vivre, jusqu'à la naissance.",
- "Et il est beau qu'il lui fasse un cadeau, pour se quitter avec respect."]),
-tb(5, "Avec qui vivent les enfants ?", C3 % 86, [
- cit(1, "وَالحَضَانَةُ لِلْأُمِّ بَعْدَ الطَّلَاقِ", "wa l-hadânatou li-l-oummi ba‘da t-talâq", "« Le droit de garde »… « appartient à la mère »"),
- pt(2, "Ensuite : la grand-mère, puis la tante maternelle")], [
- "Cinquième partie. Et les enfants ?",
- "Après la séparation, c'est d'abord la mère qui les garde.",
- "Si elle n'est plus là, ou si elle se remarie, c'est la grand-mère, puis la sœur de la mère.",
- "Aujourd'hui, un juge décide selon le bien de l'enfant. On suit sa décision."]),
-tb(5, "Qui paie pour qui ?", C3 % 86, [
- cit(1, "وَعَلَى أَبَوَيْهِ الفَقِيرَيْنِ", "wa ‘alâ abawayhi l-faqîrayn", "« à l'égard de ses père et mère pauvres »"),
- pt(0, "Ses enfants, jusqu'à ce qu'ils soient grands")], [
- "Le père paie pour ses enfants, même s'ils ne vivent pas avec lui. Pour un garçon, jusqu'à ce qu'il soit grand. Pour une fille, jusqu'à son mariage.",
- "Et toi, quand tu seras grand, si tes parents sont pauvres, tu devras les aider à ton tour.",
- "Ce n'est pas un cadeau. C'est un devoir."]),
-] + fin(34, 5, "رِسَالَة, chapitres 32 et 33, p. 80-86", [
- ("Combien de fois prononce-t-on le divorce ?", "Une seule fois", "Dans la bonne manière, combien de fois prononce-t-on le divorce ?", "Une seule fois."),
- ("Après un décès, combien de temps attendre ?", "Quatre mois et dix jours", "Une femme a perdu son mari. Combien de temps attend-elle ?", "Quatre mois et dix jours."),
- ("Après une séparation, qui garde les enfants ?", "D'abord la mère", "Après une séparation, qui garde les enfants ?", "D'abord la mère.")],
- [("Ne jamais parler sous la colère", "Cette semaine, quand la colère monte, tais-toi un moment avant de parler."),
-  ("Rendre service à ses parents", "Et rends un service à tes parents, ou à une personne âgée.")],
- ("Chapitre 34 : vendre et acheter avec honnêteté", "Dans la leçon trente-cinq, nous irons au marché, pour apprendre à vendre et à acheter avec honnêteté."), "رِسَالَة, chapitres 33 et 34, p. 84-95")
-SOURCES = sources("chapitres 32 et 33", ["وَلَا تُخْطَبُ المَرْأَةُ فِي عِدَّتِهَا", "وَعِدَّةُ الحَامِلِ فِي وَفَاةٍ أَوْ طَلَاقٍ وَضْعُ حَمْلِهَا"])
-RELECTEUR = '''- **À vérifier en priorité** : le divorce prononcé trois fois d'un coup. Le livre dit que c'est une innovation, mais qu'il compte. La leçon le dit, et signale que d'autres savants le comptent pour un seul.
-- Un vrai divorce se fait aussi devant la loi. La leçon renvoie au juge pour les enfants, et à un imam pour le reste. Est-ce assez clair ?
-- La violence : « mets-toi à l'abri, et demande de l'aide » est de nous.
-- Non repris : le serment de ne plus approcher sa femme (îlâ’), le zihâr, l'accusation entre époux (li‘ân) et sa peine, la disparition du mari, les règles des esclaves, et le délai des filles trop jeunes.
-- Le délai pour reprendre sa femme : le livre dit jusqu'au début des troisièmes règles.
-- « Jamais pour rire, ni sous la colère », « chacun a le temps de réfléchir » et « un juge décide » sont de nous.''' + REGLES
+ mot(1, "النِّكَاح", "an-nikâh", "le mariage"), rep(3)], [
+ "Deuxième partie. Le mot du jour.",
+ ("C'est النِّكَاح.", .7),
+ "Le mariage se fait avec des paroles claires, devant des témoins.",
+ ("Répète : النِّكَاح.", 3.0)]),
+tb(2, "Ce qu'il faut", C % 76, [
+ cit(0, "وَلَا نِكَاحَ إِلَّا بِوَلِيٍّ وَصَدَاقٍ وَشَاهِدَيْ عَدْلٍ", "wa lâ nikâha illâ bi-waliyyin wa sadâqin wa châhiday ‘adl", "« tuteur matrimonial »… « la dot »… « deux témoins »"),
+ pt(1, "Le responsable de la mariée"), pt(2, "Un don pour elle"), pt(3, "Deux témoins honnêtes")], [
+ "Que faut-il ? Trois choses, en plus de l'accord des deux mariés.",
+ "Un : la mariée a un responsable, souvent son père. C'est lui qui conclut le contrat pour elle.",
+ "Deux : le mari fait un don à sa femme. Ce don est à elle, à personne d'autre.",
+ "Trois : il y a deux témoins honnêtes."]),
+tb(2, "Son accord à elle", C % "76-77", [
+ cit(2, "إِلَّا بِرِضَاهَا وَتَأْذَنُ بِالقَوْلِ", "illâ bi-ridâhâ wa ta’dhanou bi-l-qawl", "La femme déjà mariée une fois : « qu'avec son consentement explicite »")], [
+ "Arrêtons-nous sur l'accord de la femme. On ne marie personne de force.",
+ "La jeune fille peut montrer son accord simplement.",
+ "Celle qui a déjà été mariée le dit avec des mots.",
+ "Et rappelle-toi : dans ton pays, la loi fixe un âge, et elle demande l'accord des deux. On respecte cette loi."]),
+tb(3, "La famille proche", C % 78, [
+ cit(0, "سَبْعًا بِالقَرَابَةِ وَسَبْعًا بِالرَّضَاعِ وَالصِّهْرِ", "sab‘an bi-l-qarâbati wa sab‘an bi-r-radâ‘i wa s-sihr", "« sept catégories de femmes, en raison de la parenté »… « en raison de l'allaitement ou de l'alliance »"),
+ pt(1, "La mère, la fille, la sœur, la tante, la nièce")], [
+ "Troisième partie. Il y a des personnes que l'on ne peut jamais épouser.",
+ "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces.",
+ "Il ne se marie pas non plus avec la mère de sa femme.",
+ "Pour une femme, c'est pareil : ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux."]),
+tb(3, "Le même lait", C % 84, [
+ cit(1, "فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً", "fa-innahou youharrimou wa in massatan wâhida", "« même s'il n'y a eu qu'une seule succion »"),
+ pt(2, "Pendant les deux premières années")], [
+ "Voici une règle que l'on connaît peu.",
+ "Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant.",
+ "Cela compte pendant les deux premières années.",
+ "Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait."]),
+tb(4, "Des mariages interdits", C % 77, [
+ cit(1, "وَلَا نِكَاحُ المُتْعَةِ وَهُوَ النِّكَاحُ إِلَى أَجَلٍ", "wa lâ nikâhou l-mout‘ati wa houwa n-nikâhou ilâ ajal", "« ni le mariage à terme »"),
+ pt(2, "« ni le mariage sans dot »"), pt(3, "Ni l'échange de deux femmes")], [
+ "Quatrième partie. Certains mariages ne sont pas permis.",
+ "Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble.",
+ "On ne prive pas la femme de son don.",
+ "Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise."]),
+tb(4, "Une demande à la fois", C % 77, [
+ cit(1, "وَلَا يَخْطُبُ أَحَدٌ عَلَى خِطْبَةِ أَخِيهِ", "wa lâ yakhtoubou ahadoun ‘alâ khitbati akhîh", "« On ne devra pas demander en mariage une femme déjà demandée par un autre Musulman »")], [
+ "Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord.",
+ "Alors, un autre ne vient pas faire sa demande par-dessus.",
+ "C'est une question de respect."]),
+tb(5, "Ce que le mari doit", C % 79, [
+ cit(1, "وَعَلَيْهِ النَّفَقَةُ وَالسُّكْنَى بِقَدْرِ وُجْدِهِ", "wa ‘alayhi n-nafaqatou wa s-souknâ bi-qadri woujdih", "« les aliments et le logement dans la mesure de ses moyens »")], [
+ "Cinquième partie. Vous voilà mariés. Et maintenant ?",
+ "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
+ "Même si elle est riche. Son argent reste à elle."]),
+tb(5, "La justice", C % 79, [
+ cit(1, "وَلْيَعْدِلْ بَيْنَ نِسَائِهِ", "wa l-ya‘dil bayna nisâ’ih", "« Le mari devra traiter ses épouses avec égalité »")], [
+ "En islam, un homme peut avoir jusqu'à quatre femmes.",
+ "Mais il y a une condition sérieuse : être juste avec chacune. Le même soin, et le même temps.",
+ "Dans beaucoup de pays, la loi n'autorise qu'un seul mariage. Là aussi, on respecte la loi."]),
+] + fin(34, 5, "رِسَالَة, chapitre 32, p. 76-84", [
+ ("Combien de témoins ?", "Deux", "Pour un mariage, combien de témoins faut-il ?", "Deux témoins honnêtes."),
+ ("À qui est le don du mari ?", "À la femme", "Le don du mari, à qui est-il ?", "À la femme, et à elle seule."),
+ ("Peut-on se marier pour un mois ?", "Non", "Peut-on se marier juste pour un mois ?", "Non, c'est interdit.")],
+ [("Nommer les trois choses nécessaires", "Redis les trois choses nécessaires, sans regarder l'écran."),
+  ("Demander conseil avant un vrai projet de mariage", "Et si tu as un vrai projet de mariage, parle avec un imam, et avec ta mairie.")],
+ ("Chapitres 32 et 33 : se séparer, et s'occuper des enfants", "Dans la leçon trente-cinq, nous parlerons d'un sujet plus triste : la séparation."), "رِسَالَة, chapitres 32 et 33, p. 76-86")
+SOURCES = sources("chapitre 32", ["وَلَا نِكَاحٌ بِغَيْرِ صَدَاقٍ", "وَمَنْ أَرْضَعَتْ صَبِيًّا فَبَنَاتُ تِلْكَ المَرْأَةِ وَبَنَاتُ فَحْلِهَا مَا تَقَدَّمَ أَوْ تَأَخَّرَ إِخْوَةٌ لَهُ"])
+RELECTEUR = '''- **À vérifier en priorité, le livre dit autre chose** : d'après le livre (p. 76), le père peut marier sa fille jamais mariée sans son accord. La leçon ne l'enseigne pas. Elle dit : « on ne marie personne de force », et renvoie à la loi, qui demande l'accord des deux et un âge minimum. C'est un écart voulu. À faire valider.
+- Le livre parle aussi du mariage d'enfants et d'esclaves : la leçon n'en parle pas.
+- L'allaitement : le livre ajoute un ou deux mois après les deux ans.
+- « Un homme peut avoir jusqu'à quatre femmes » est dans le livre (p. 79). La phrase sur la loi est de nous.
+- Le mariage avec une femme juive ou chrétienne, permis par le livre (p. 78), n'est pas traité. Faut-il l'ajouter ?
+- « Une femme n'est pas une marchandise », « son argent reste à elle », « c'est une question de respect » sont de nous.
+- Les versets cités dans ce chapitre (sourate 4, versets 22 et 23) sont résumés, pas récités.''' + REGLES

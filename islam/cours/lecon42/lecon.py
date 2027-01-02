@@ -1,77 +1,81 @@
 # Leçon 42. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 42, "Bien manger et bien boire"
-PLAN = ['Rappel', 'Avant de manger', 'Pendant le repas', 'Boire', 'Après, et chez les autres']
-C = "رِسَالَة, chapitre 42, p. %s. " + B
-T = debut(42, "quarante-deuxième", "Bien manger<br>et bien boire", "chapitre 42", [
- f"Trois fois par jour, tu peux penser à {DIEU}, sans te lever de ta chaise. Comment ? En mangeant !",
- "Cette leçon est facile, et tu peux l'appliquer dès ton prochain repas."]) + [
-rappel(42, "رِسَالَة, chapitre 41, p. 128-129", [
+NUMERO, TITRE = 42, "La propreté du corps et les habits"
+PLAN = ['Rappel', 'Prendre soin de son corps', 'Les cheveux et la barbe', "S'habiller", 'Petites habitudes']
+C = "رِسَالَة, chapitre 41, p. %s. " + B
+T = debut(42, "quarante-deuxième", "La propreté du corps<br>et les habits", "chapitre 41", [
+ f"Ton corps est un cadeau de {DIEU}. En prendre soin fait partie de la religion.",
+ "Aujourd'hui, nous parlons des ongles, des cheveux, et des habits."]) + [
+rappel(42, "رِسَالَة, chapitre 40, p. 125-127", [
+ ("Une chose douteuse : que fait-on ?", "On la laisse", "Tu as un doute sur une chose. Que fais-tu ?", "Je la laisse."),
+ ("Le repentir, en arabe ?", "التَّوْبَة", "Comment s'appelle le repentir, en arabe ?", "C'est التَّوْبَة.")]),
+tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 41, p. 127", [
+ mot(1, "الفِطْرَة", "al-fitra", "la nature saine de l'être humain"), rep(3)], [
+ "Deuxième partie. Certains gestes vont avec la nature de l'être humain. Il se sent mieux quand il les fait.",
+ ("On appelle cela الفِطْرَة.", .7),
+ "Ce sont des gestes de propreté.",
+ ("Répète : الفِطْرَة.", 3.0)]),
+tb(2, "Les gestes", C % 127, [
+ cit(0, "قَصُّ الشَّارِبِ", "qassou ch-chârib", "« Se couper la moustache »"),
+ cit(1, "وَقَصُّ الأَظْفَارِ", "wa qassou l-azfâr", "« Se couper les ongles »"),
+ pt(2, "« S'épiler les aisselles », « Se raser le pubis »")], [
+ "Un : on coupe le bord de la moustache, pour qu'elle ne tombe pas dans la bouche.",
+ "Deux : on se coupe les ongles.",
+ "Trois et quatre : on enlève les poils sous les bras, et ceux du bas du ventre.",
+ "Fais-le régulièrement, sans attendre des mois."]),
+tb(2, "La circoncision", C % 127, [
+ cit(0, "وَالخِتَانُ لِلرِّجَالِ سُنَّةٌ", "wa l-khitânou li-r-rijâli sounna", "La circoncision, pour les garçons et les hommes : une sunna")], [
+ "Le cinquième geste ne concerne que les garçons : c'est la circoncision. C'est une sunna.",
+ "Tu es adulte, et tu viens de te convertir ? Ce n'est pas une condition pour être musulman. Parles-en calmement avec un médecin.",
+ "Pour les filles, il n'y a rien à faire. Couper une fille est dangereux, et c'est interdit par la loi."]),
+tb(3, "La barbe", C % 127, [
+ cit(1, "أَنْ تُعْفَى اللِّحْيَةُ", "an tou‘fa l-lihya", "« laisser librement pousser la barbe »"),
+ pt(2, "On peut la raccourcir, « si elle devient par trop longue »")], [
+ "Troisième partie. Parlons de la barbe et des cheveux.",
+ "Le Prophète a demandé aux hommes de laisser pousser la barbe.",
+ "Si elle devient trop longue, on peut la raccourcir."]),
+tb(3, "Les cheveux", C % "127-129", [
+ pt(0, "Le henné est permis ; le noir est déconseillé"),
+ pt(2, "Pour les femmes : ni « ajouter des cheveux », ni « se tatouer »")], [
+ "Tu veux colorer tes cheveux ? Avec du henné, c'est permis.",
+ "La couleur noire est déconseillée, mais elle n'est pas interdite.",
+ "On n'ajoute pas de faux cheveux aux siens, et on ne se fait pas de tatouage.",
+ "Tu as déjà un tatouage d'avant ? Ta prière est valable. Ne t'inquiète pas."]),
+tb(4, "Couvrir son corps", C % 128, [
+ cit(1, "وَيُؤْمَرُ بِسَتْرِ العَوْرَةِ", "wa you’marou bi-satri l-‘awra", "« Il est ordonné de couvrir les parties honteuses »"),
+ pt(3, "Pas d'« étoffes minces » qui montrent les formes")], [
+ "Quatrième partie. Comment s'habiller ?",
+ "On cache les parties intimes, et la cuisse aussi.",
+ "La femme, quand elle sort, se couvre.",
+ "Son vêtement n'est pas transparent, et il ne montre pas ses formes."]),
+tb(4, "Pour les hommes", C % 128, [
+ pt(0, "« Le Messager de Dieu a interdit »… la soie, et les « bagues d'or »"),
+ cit(2, "فَهُوَ أَنْظَفُ لِثَوْبِهِ وَأَتْقَى لِرَبِّهِ", "fa-houwa anzafou li-thawbihi wa atqâ li-rabbih", "« ce sera plus propre et plus modeste à l'égard du Seigneur »")], [
+ "L'homme ne porte ni soie, ni or. Une bague en argent, c'est permis. La femme, elle, peut porter de l'or.",
+ "Il ne laisse pas traîner son vêtement par terre, pour se montrer.",
+ "Le vêtement s'arrête aux chevilles. C'est plus propre, et plus modeste."]),
+tb(5, "Petites habitudes", C % 129, [
+ cit(0, "بَدَأَ بِيَمِينِهِ وَإِذَا نَزَعَ بَدَأَ بِشِمَالِهِ", "bada’a bi-yamînihi wa idhâ naza‘a bada’a bi-chimâlih", "« commencer par le pied droit »… « par le pied gauche »"),
+ pt(2, "Ne pas marcher « avec une seule chaussure »")], [
+ "Cinquième partie. Pour mettre tes chaussures, commence par le pied droit.",
+ "Pour les enlever, commence par le pied gauche.",
+ "Et ne marche pas avec une seule chaussure. Tu pourrais tomber !"]),
+tb(5, "Un homme et une femme", C % 129, [
+ cit(1, "وَلَا يَخْلُو رَجُلٌ بِامْرَأَةٍ<br>لَيْسَتْ مِنْهُ بِمَحْرَمٍ", "wa lâ yakhloû rajouloun bi-mra’atin laysat minhou bi-mahram", "« L'homme n'aura pas de tête à tête »")], [
+ "Une dernière règle de pudeur.",
+ "Un homme et une femme qui ne sont ni mariés, ni de la même famille proche, ne s'isolent pas ensemble.",
+ "On laisse la porte ouverte, ou l'on reste là où il y a du monde."]),
+] + fin(42, 5, "رِسَالَة, chapitre 41, p. 127-129", [
  ("Quelle chaussure met-on en premier ?", "La droite", "Quelle chaussure met-on en premier ?", "La droite."),
- ("Un homme peut-il porter une bague en or ?", "Non", "Un homme peut-il porter une bague en or ?", "Non.")]),
-tb(2, "Au nom de Dieu", C % 129, [
- cit(1, "بِسْمِ اللَّهِ", "bismi Llâh", "« au nom de Dieu »"), rep(3)], [
- "Deuxième partie. Avant la première bouchée, on dit deux mots.",
- ("بِسْمِ اللَّهِ.", 1.0),
- "Au nom de Dieu.",
- ("Répète : بِسْمِ اللَّهِ.", 3.5),
- "Et on mange avec la main droite."]),
-tb(2, "Les mains propres", C % 130, [
- pt(0, "Se laver les mains avant, si elles sont sales"),
- pt(1, "Se laver les mains et la bouche après")], [
- "Si tes mains sont sales, lave-les avant de manger.",
- "Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras.",
- "On ne se lave pas les mains avec de la nourriture."]),
-tb(3, "Trois tiers", C % 129, [
- cit(1, "ثُلُثًا لِلطَّعَامِ وَثُلُثًا لِلشَّرَابِ وَثُلُثًا لِلنَّفَسِ", "thoulouthan li-t-ta‘âmi wa thoulouthan li-ch-charâbi wa thoulouthan li-n-nafas", "« un tiers pour la nourriture, un tiers pour la boisson et un tiers pour la respiration »")], [
- "Troisième partie. Jusqu'où peut-on manger ? Il y a une belle règle.",
- "Imagine ton ventre en trois parties. Un tiers pour la nourriture, un tiers pour la boisson, et un tiers pour respirer.",
- "On s'arrête donc avant d'avoir mal au ventre."]),
-tb(3, "Manger avec les autres", C % "129-130", [
- cit(0, "وَإِذَا أَكَلْتَ مَعَ غَيْرِكَ أَكَلْتَ مِمَّا يَلِيكَ", "wa idhâ akalta ma‘a ghayrika akalta mimmâ yalîk", "On se sert dans la « partie du plat la plus proche »"),
- pt(1, "Une bouchée après l'autre"), pt(2, "Bien mâcher")], [
- "Quand tout le monde mange dans le même plat, tu prends devant toi, pas devant ton voisin.",
- "Tu finis ta bouchée avant d'en prendre une autre.",
- "Tu mâches bien. Et tu ne souffles pas sur la nourriture."]),
-tb(4, "Boire doucement", C % 129, [
- cit(1, "وَلَا تَعُبَّ المَاءَ عَبًّا وَلْتَمُصَّهُ مَصًّا", "wa lâ ta‘oubba l-mâ’a ‘abban wa l-tamoussahou massâ", "« par petites gorgées »"),
- pt(2, "On éloigne le verre pour respirer")], [
- "Quatrième partie. Et pour boire ?",
- "Tu bois par petites gorgées, pas d'un seul coup.",
- "Pour respirer, tu éloignes le verre de ta bouche. Puis tu recommences, si tu veux.",
- "Boire debout est permis."]),
-tb(4, "Passer le verre", C % 129, [
- pt(0, "« tu passeras le verre à ton voisin de droite »"),
- pt(1, "Pas de « vases d'or ou d'argent »")], [
- "Tu partages une boisson ? Après toi, tu passes le verre à ton voisin de droite.",
- "Et on ne boit pas dans un verre en or, ou en argent."]),
-tb(5, "Dire merci", C % 129, [
- cit(1, "الحَمْدُ لِلَّهِ", "al-hamdou li-Llâh", "« Louanges à Dieu »"), rep(3)], [
- "Cinquième partie. Le repas est fini. On remercie Dieu.",
- ("الحَمْدُ لِلَّهِ.", 1.0),
- "Louange à Dieu.",
- ("Répète : الحَمْدُ لِلَّهِ.", 3.5),
- "Puis tu te nettoies les dents."]),
-tb(5, "Avant d'aller à la mosquée", C % 130, [
- pt(0, "Ni ail, ni oignon, ni poireau crus")], [
- "Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant.",
- "L'odeur gênerait les autres. Cuits, il n'y a pas de problème."]),
-tb(5, "Une invitation de mariage", C % 130, [
- cit(1, "وَلْتُجِبْ إِذَا دُعِيتَ إِلَى وَلِيمَةِ المُعْرِسِ", "wa l-toujib idhâ dou‘îta ilâ walîmati l-mou‘ris", "« Il faut accepter les invitations aux repas de noces »")], [
- "Une dernière chose.",
- "Quelqu'un se marie, et il t'invite au repas ? Tu y vas.",
- "Sauf s'il y a là-bas des choses clairement interdites. Et une fois sur place, tu manges si tu en as envie."]),
-] + fin(42, 5, "رِسَالَة, chapitre 42, p. 129-130", [
- ("Que dit-on avant de manger ?", "بِسْمِ اللَّهِ", "Que dit-on avant de manger ?", "On dit : بِسْمِ اللَّهِ."),
- ("Avec quelle main mange-t-on ?", "La droite", "Avec quelle main mange-t-on ?", "Avec la main droite."),
- ("Que dit-on après ?", "الحَمْدُ لِلَّهِ", "Et que dit-on après le repas ?", "On dit : الحَمْدُ لِلَّهِ.")],
- [("Dire les deux phrases à chaque repas", "Dis ces deux phrases à chaque repas, jusqu'à la prochaine leçon."),
-  ("S'arrêter avant d'être trop plein", "Et arrête-toi de manger avant d'être trop plein.")],
- ("Chapitre 43 : saluer, entrer et visiter", "Dans la leçon quarante-trois, tu apprendras à bien saluer, et à entrer chez les gens."), "رِسَالَة, chapitres 42 et 43, p. 129-134")
-SOURCES = sources("chapitre 42", ["وَإِذَا أَكَلْتَ أَوْ شَرِبْتَ فَوَاجِبٌ عَلَيْكَ أَنْ تَقُولَ بِسْمِ اللَّهِ", "وَلَا بَأْسَ بِالشُّرْبِ قَائِمًا"])
-RELECTEUR = '''- **À vérifier en priorité** : boire debout. Le livre le permet. D'autres savants le déconseillent.
-- Ne pas souffler sur la nourriture, ne pas boire dans l'or ou l'argent : le livre le dit.
-- « Cuits, il n'y a pas de problème » (ail, oignon) : le livre dit « crus ».
-- « On s'arrête avant d'avoir mal au ventre » est de nous.
-- Non repris : se lécher la main avant de l'essuyer (le livre le recommande), ne pas manger appuyé sur le coude, prendre deux dattes à la fois, et l'absence permise quand il y a trop de monde.''' + REGLES
+ ("Un homme peut-il porter une bague en or ?", "Non", "Un homme peut-il porter une bague en or ?", "Non. En argent, oui."),
+ ("Teindre ses cheveux au henné ?", "C'est permis", "Peut-on colorer ses cheveux avec du henné ?", "Oui, c'est permis.")],
+ [("Se couper les ongles avant vendredi", "Coupe-toi les ongles avant vendredi."),
+  ("Commencer par la droite, toute la semaine", "Et toute la semaine, mets ta chaussure droite en premier.")],
+ ("Chapitre 42 : bien manger et bien boire", "Dans la leçon quarante-trois, nous passerons à table."), "رِسَالَة, chapitres 41 et 42, p. 127-130")
+SOURCES = sources("chapitre 41", ["وَلَا بَأْسَ بِالأَخْذِ مِنْ طُولِهَا إِذَا طَالَتْ كَثِيرًا", "وَيُنْهَى النِّسَاءُ عَنْ وَصْلِ الشَّعْرِ وَعَنِ الوَشْمِ"])
+RELECTEUR = '''- **À vérifier en priorité, le livre dit autre chose** : d'après le livre (p. 127), l'excision des filles est « recommandable ». La leçon dit le contraire : c'est dangereux, et interdit par la loi. C'est un écart voulu.
+- **Aussi laissé de côté** : le livre dit que la femme ne sort que voilée, et pour un motif important. La leçon dit seulement : « quand elle sort, elle se couvre ». Le mot « voile », et ce qu'il doit couvrir, ne sont pas précisés. À valider.
+- La circoncision pour un converti adulte, et le tatouage d'avant (« ta prière est valable ») ne sont pas dans ce chapitre.
+- La bague : le livre préfère la main gauche, et déconseille le fer. La leçon ne le dit pas.
+- Non repris : la musique aux fêtes, le hammam, les images sur les murs, et les tissus mélangés avec de la soie.''' + REGLES

@@ -1,135 +1,123 @@
-# Leçon 21 : Les deux fêtes, l'éclipse et la pluie
+# Leçon 20 : La prière du vendredi
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt et unième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingtième leçon.
 
-Il y a des prières pour les jours de joie, et des prières pour les moments où l'on a besoin d'aide. Toutes sont pour اللَّه, سُبْحَانَهُ وَتَعَالَى. Commençons par la joie : les deux grandes fêtes.
+Une fois par semaine, les musulmans se rassemblent pour prier اللَّه, سُبْحَانَهُ وَتَعَالَى, tous ensemble. C'est le vendredi. Aujourd'hui, tu vas savoir comment te préparer, et ce qui se passe à la mosquée.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 20**
+**Rappel de la leçon 19**
 
-D'abord, deux questions sur la leçon précédente. Combien de tours a la prière du vendredi ? [silence 4 s] Deux tours. Le vendredi, le discours est avant la prière, ou après ? [silence 4 s] Avant la prière.
+D'abord, deux questions sur la leçon précédente. En voyage, combien de tours a la prière de midi ? [silence 4 s] Deux tours. Peut-on raccourcir la prière avant de quitter sa ville ? [silence 4 s] Non. Il faut avoir laissé les maisons derrière soi.
 
-*Source : رِسَالَة, chapitre 15, p. 47*
-
-
-### 2. Les deux fêtes
-
-**Deux fêtes dans l'année**
-
-Deuxième partie. Les musulmans ont deux fêtes dans l'année. La première vient quand le Ramadan est fini. C'est الفِطْر. La seconde est la fête du sacrifice. C'est الأَضْحَى. Répète : الفِطْر. [silence 3 s] الأَضْحَى. [silence 3 s]
-
-*Source : Mots tirés du livre, رِسَالَة, chapitre 17, p. 48*
-
-**Se préparer**
-
-Le matin de la fête, on se prépare. On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire. On se parfume, et on met de beaux vêtements.
-
-*Source : رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi*
-
-**En chemin**
-
-En sortant de la maison, on dit à voix haute : اللَّهُ أَكْبَرُ. On le répète jusqu'au lieu de la prière. Et pour rentrer, on prend un autre chemin qu'à l'aller.
-
-*Source : رِسَالَة, chapitre 17, p. 48-49. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 14, p. 46*
 
 
-### 3. La prière de la fête
+### 2. Une prière à part
 
-**La prière de la fête**
+**Deux mots à retenir**
 
-Troisième partie. Quand le soleil est levé, on prie ensemble. Il n'y a pas d'appel, ni le premier, ni le second. L'imam fait deux tours, à voix haute.
+Deuxième partie. Le vendredi, à midi, la prière est différente. Elle s'appelle الجُمُعَة. L'imam parle d'abord aux gens. Ce discours s'appelle الخُطْبَة. Ensuite, on prie deux tours, au lieu des quatre de midi. Répète : الجُمُعَة. [silence 3 s] الخُطْبَة. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi*
+*Source : Mots tirés du livre, رِسَالَة, chapitre 15, p. 47*
 
-**Ce qui est différent**
+**C'est une obligation**
 
-Dans le premier tour, avant de réciter, on dit sept fois اللَّهُ أَكْبَرُ. Celui qui ouvre la prière est compté dans les sept. Dans le second tour, on le dit cinq fois, sans compter celui que l'on dit en se levant. Si tu es derrière l'imam, tu le suis, tout simplement. Après la prière, il fait un discours, et on l'écoute.
+Aller à cette prière, ce n'est pas un choix : c'est une obligation. Et on ne la fait pas seul chez soi. Elle se fait en groupe, avec un imam.
 
-*Source : رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi*
 
-**La fête du sacrifice**
+**Pour qui ?**
 
-Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton. On prie d'abord. L'imam fait son sacrifice, puis les gens font le leur. Nous en parlerons dans une autre leçon.
+Elle est obligatoire pour l'homme adulte qui habite la ville, ou tout près. Elle n'est pas obligatoire pour le voyageur. Ni pour la femme, ni pour l'enfant. Ils font alors la prière de midi, comme les autres jours. Mais si une femme vient, elle prie avec les autres, derrière les hommes, et sa prière compte.
 
-*Source : رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi*
-
-**Après chaque prière**
-
-À la fête du sacrifice, on dit trois fois اللَّهُ أَكْبَرُ, après chaque prière obligatoire, pendant plusieurs jours. On peut aussi dire cette phrase, plus complète. Écoute. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ. [silence 1.5 s] Dieu est le plus grand. Il n'y a pas de divinité à part Dieu. Et la louange est à Dieu. On commence à midi, le premier jour, et on s'arrête à l'aube du quatrième.
-
-*Source : رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. L'éclipse
+### 3. Se préparer
 
-**Quand le soleil se cache**
+**Se laver**
 
-Quatrième partie. En plein jour, le soleil disparaît peu à peu. C'est une éclipse. On n'a pas peur, et on ne crie pas : on va prier.
+Troisième partie. On se prépare avant de partir. On fait d'abord le grand lavage, celui de la leçon sept. Il est obligatoire pour cette prière. Il existe un autre avis : beaucoup de savants le disent très recommandé, mais pas obligatoire.
 
-*Source : رِسَالَة, chapitre 18, p. 49. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi*
 
-**Une prière très longue**
+**Se faire beau**
 
-Elle a deux tours. Mais dans chaque tour, on récite et on s'incline deux fois, au lieu d'une. Tout est très long, et l'imam récite à voix basse. On peut aussi la faire chez soi. Et si c'est la lune qui disparaît ? Alors, chacun prie seul, à voix haute.
+Ensuite, on se parfume, et on met ses plus beaux vêtements. Chaque vendredi, c'est un peu comme une fête. Et pour l'heure ? On part vers midi, quand il fait chaud, et non tôt le matin.
 
-*Source : رِسَالَة, chapitre 18, p. 49-50. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Demander la pluie
+### 4. À la mosquée
 
-**Quand la pluie ne vient plus**
+**Quand l'appel commence**
 
-Cinquième partie. Il ne pleut plus. Les plantes et les bêtes ont soif. Les gens sortent alors pour demander la pluie à Dieu. C'est الِاسْتِسْقَاء. Comme pour les fêtes, l'imam sort le matin, et fait deux tours, à voix haute. Répète : الِاسْتِسْقَاء. [silence 3 s]
+Quatrième partie. L'imam s'assoit, et l'appel à la prière commence. À ce moment, on arrête tout : on ne vend plus, on n'achète plus. On va prier. Le travail attendra une heure.
 
-*Source : رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi*
 
-**Un geste étonnant**
+**Écouter le discours**
 
-L'imam fait ensuite un discours. Puis il se tourne vers la qibla. Il change son manteau de côté : ce qui était sur l'épaule droite passe sur la gauche. C'est comme pour dire : que notre situation change, elle aussi. Les gens font comme lui, en restant assis, et l'imam demande la pluie à Dieu.
+L'imam se lève, et il parle. Tu te tournes vers lui, et tu écoutes en silence. On ne discute pas avec son voisin. Le téléphone, lui aussi, se tait. Au milieu, l'imam s'assoit un petit moment, puis il reprend.
 
-*Source : رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi*
+
+**Prier deux tours**
+
+Le discours est fini. On se lève pour prier. Deux tours seulement, et l'imam récite à voix haute. Tu l'écoutes, comme dans la leçon seize. Souvent, il récite la sourate soixante-deux, qui porte le nom du vendredi. Après, on rentre chez soi. Les prières en plus se font plutôt à la maison.
+
+*Source : رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Et en cas de danger ?
+
+**La prière en cas de danger**
+
+Cinquième partie. Et si l'on est en danger, pendant une guerre par exemple ? Le groupe se partage en deux : les uns prient, pendant que les autres veillent. Puis ils échangent. Et si le danger est trop grand, chacun prie seul, comme il peut, même en marchant. Tu vois combien la prière est importante : même là, on ne l'abandonne pas.
+
+*Source : رِسَالَة, chapitre 16, p. 48. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Quelle fête vient après le Ramadan ? [silence 4 s] C'est الفِطْر. Deuxième question. Y a-t-il un appel pour la prière de la fête ? [silence 4 s] Non, il n'y en a pas. Troisième question. Pendant une éclipse, que fait-on ? [silence 4 s] On prie.
+Terminons par trois questions. Première question. Combien de tours a la prière du vendredi ? [silence 4 s] Deux tours. Deuxième question. Que fait-on pendant le discours de l'imam ? [silence 4 s] On écoute en silence. Troisième question. Est-elle obligatoire pour le voyageur ? [silence 4 s] Non.
 
-*Source : Réponses : رِسَالَة, chapitres 17 à 19, p. 48-50*
+*Source : Réponses : رِسَالَة, chapitre 15, p. 47*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Réécoute la phrase des jours de fête, et apprends-la. Et cherche la date de la prochaine fête. La leçon vingt-deux sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Cherche l'heure de la prière du vendredi dans la mosquée la plus proche. Et vendredi, prépare-toi : lave-toi, parfume-toi, puis écoute. Dans la leçon vingt et un, nous parlerons des deux grandes fêtes. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 17 à 20, p. 48-52. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 15 à 19, p. 47-50. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitres 17 à 19**
-> وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ
-> وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا
-> وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ
-> فَذَبَحَهَا أَوْ نَحَرَهَا لِيَعْلَمَ ذَلِكَ النَّاسُ فَيَذْبَحُونَ بَعْدَهُ
-> اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ
-> إِذَا خَسَفَتِ الشَّمْسُ خَرَجَ الإِمَامُ إِلَى المَسْجِدِ
-> يَجْعَلُ مَا عَلَى مَنْكِبِهِ الأَيْمَنِ عَلَى الأَيْسَرِ
-> وَيُكَبِّرُ فِي الأُولَى سَبْعًا قَبْلَ القِرَاءَةِ يَعُدُّ فِيهَا تَكْبِيرَةَ الإِحْرَامِ
-> وَلَيْسَ فِي صَلَاةِ خُسُوفِ القَمَرِ جَمَاعَةٌ
+**Risâla, chapitres 15 et 16**
+> وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ
+> وَلَا تَجِبُ عَلَى مُسَافِرٍ
+> وَالغُسْلُ لَهَا وَاجِبٌ
+> وَلْيَتَطَيَّبْ لَهَا وَيَلْبَسْ أَحْسَنَ ثِيَابِهِ
+> وَيَحْرُمُ حِينَئِذٍ البَيْعُ
+> وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ
+> وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ
+> صَلَّوْا وُحْدَانًا بِقَدْرِ طَاقَتِهِمْ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : les jours où l'on dit « Dieu est le plus grand » après les prières. Le livre : de la prière de midi du premier jour à celle de l'aube du quatrième jour, comprise.
-- « C'est comme pour dire : que notre situation change, elle aussi » n'est pas dans le livre : c'est l'explication habituelle du geste.
-- « On n'a pas peur, et on ne crie pas » et « les plantes et les bêtes ont soif » sont de nous.
-- « Chaque famille qui le peut offre une bête » : le détail sera vu au chapitre 29.
-- La phrase longue des jours de fête est dite par la voix arabe du cours, faute d'enregistrement libre.
-- La prière de l'éclipse est résumée : le livre décrit chaque récitation, de plus en plus courte.
+- **À vérifier en priorité** : le grand lavage du vendredi. Le livre écrit « obligatoire » (وَاجِب). Beaucoup de savants malikites l'expliquent comme une sunna très recommandée. La leçon enseigne le livre, puis signale l'autre avis.
+- Le livre dit que la jeune femme ne sort pas pour cette prière. La leçon ne le dit pas : faut-il en parler ? Il parle aussi de l'esclave : la leçon ne le dit pas.
+- « Ils font alors la prière de midi » et « sa prière compte » (la femme qui vient) : la seconde vient du livre, la première est une conséquence.
+- Le livre dit que cette prière demande une ville, un groupe et un discours, et que l'obligation vaut jusqu'à trois milles. La leçon dit « ou tout près ».
+- « On ne discute pas avec son voisin », le téléphone, « un peu comme une fête » et « le travail attendra une heure » sont de nous.
+- Les deux appels du vendredi : le livre raconte leur histoire, la leçon n'en parle pas.
+- La prière du danger est résumée en quelques phrases.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

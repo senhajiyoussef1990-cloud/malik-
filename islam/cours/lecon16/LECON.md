@@ -1,149 +1,143 @@
-# Leçon 16 : Prier derrière un imam
+# Leçon 15 : Les prières en plus
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette seizième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quinzième leçon.
 
-Tu sais prier seul. Aujourd'hui, tu vas apprendre à prier avec les autres, devant اللَّه, سُبْحَانَهُ وَتَعَالَى. Où te placer ? Que faire, et à quel moment ? Voyons cela, pas à pas.
+Cinq prières sont obligatoires. Mais on peut en faire d'autres, par amour, pour se rapprocher de اللَّه, سُبْحَانَهُ وَتَعَالَى. Ce sont les prières en plus. Voyons lesquelles, et à quel moment.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 15**
+**Rappel de la leçon 14**
 
-D'abord, deux questions sur la leçon précédente. Quelle prière a un seul tour ? [silence 4 s] C'est الوِتْر. Que fait-on en entrant à la mosquée, avant de s'asseoir ? [silence 4 s] On prie deux tours.
+D'abord, deux questions sur la leçon précédente. Combien de tours a la prière de midi ? [silence 4 s] Quatre. À l'aube, récite-t-on à voix haute ou à voix basse ? [silence 4 s] À voix haute.
 
-*Source : رِسَالَة, chapitre 10, p. 38*
-
-
-### 2. L'imam
-
-**Deux mots à retenir**
-
-Quand on prie ensemble, une seule personne dirige la prière, et les autres la suivent. Celui qui dirige s'appelle الإِمَام. Et le groupe s'appelle الجَمَاعَة. Prier en groupe a un mérite en plus. Répète : الإِمَام. [silence 3 s] الجَمَاعَة. [silence 3 s]
-
-*Source : Mots tirés du livre, رِسَالَة, chapitre 11, p. 39*
-
-**Qui dirige la prière ?**
-
-Qui choisit-on ? Le meilleur du groupe, et celui qui connaît le mieux les règles de la religion. Ce n'est donc pas le plus riche, ni le plus fort. C'est celui qui a appris. Tu vois encore une fois la place du savoir. Dans l'école malikite, c'est un homme qui dirige la prière, même pour un groupe de femmes. Il existe un autre avis : pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 33 et 36*
 
 
-### 3. Où se placer
+### 2. Autour des cinq prières
 
-**Tu es seul avec l'imam**
+**Le mot à retenir**
 
-Troisième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut. Un homme seul avec l'imam se met à sa droite.
+Ces prières ont un nom. النَّوَافِل. Elles ne sont pas obligatoires. Si tu les fais, c'est un bien en plus. On les fait deux tours par deux tours, avec le salut à la fin. Répète : النَّوَافِل. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 10*
 
-**Vous êtes deux, ou plus**
+**Avant la prière de l'aube**
 
-S'il y a deux hommes, ou plus, ils se mettent en ligne derrière l'imam. C'est ce que tu verras à la mosquée.
+La première est à l'aube. Quand l'aube est apparue, avant la prière obligatoire, on prie deux tours. Ils sont courts : dans chacun, on récite seulement la première sourate, à voix basse.
 
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
-**Avec une femme**
+**Dans la journée**
 
-Avec l'imam, il y a un homme et une femme ? L'homme se met à droite de l'imam, et la femme derrière eux. Et à la maison ? Quand un homme prie avec sa femme, elle se place derrière lui.
+Après la prière de midi, il est recommandé de prier quatre tours, deux par deux. Avant celle de l'après-midi, quatre tours aussi. Après celle du coucher du soleil, deux tours. Et si tu en fais six, c'est très bien. Tu débutes ? Garde d'abord bien les cinq prières. Le reste viendra après.
 
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
 
-**Avec un enfant**
+**Quand s'arrêter ?**
 
-Un enfant peut prier à côté d'un homme, tous les deux derrière l'imam. Il faut seulement qu'il comprenne ce qu'il fait, et qu'il reste à sa place jusqu'à la fin.
+Il y a aussi un moment où l'on ne fait pas de prière en plus. Quand l'aube est là, on fait seulement les deux petits tours, puis la prière obligatoire. Ensuite, on attend que le soleil soit levé.
 
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 4. Suivre l'imam
-
-**La règle d'or**
-
-Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite. Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui. Tu ne fais pas la course avec lui. Tu le suis, tranquillement.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
-
-**Trois moments importants**
-
-À trois moments, fais bien attention d'attendre. Au début : l'imam dit اللَّهُ أَكْبَرُ, puis tu le dis. Au milieu : il se lève après deux tours. Quand il est debout, tu te lèves. À la fin : il fait le salut, puis tu fais le tien.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
-
-**Réciter, ou écouter ?**
-
-Et le Coran, faut-il le réciter ? Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse. Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
-
-**Si quelqu'un se trompe**
-
-Tout le monde peut se tromper. Si l'imam oublie quelque chose, et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié. Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi. Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.
-
-*Source : رِسَالَة, chapitre 11, p. 39-40. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Arriver en retard
+### 3. Avant de dormir
 
-**Tu arrives en retard**
+**Après la prière de la nuit**
 
-Cinquième partie. La prière a déjà commencé, et tu arrives. Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe. Entre dans la prière, et suis l'imam là où il en est.
+Troisième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières. La première s'appelle الشَّفْع. Elle a deux tours, avec le salut à la fin. La seconde s'appelle الوِتْر. Elle a un seul tour. C'est la seule prière comme cela. On les récite à voix haute. Répète : الشَّفْع. [silence 3 s] الوِتْر. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 37-38. Trad. L. Bercher, revue par M. Zawi*
 
-**Compléter ce qui manque**
+**Que réciter ?**
 
-Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent. Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second. Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour. Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.
+Dans chaque tour, on commence toujours par la première sourate. Puis on ajoute : Dans le premier tour de la paire, la sourate quatre-vingt-sept. Dans le second, la sourate cent neuf. Et dans le tour impair, les trois dernières sourates du Coran, l'une après l'autre. Tu connais déjà la cent douze, depuis la leçon deux. Écoutons les deux autres.
 
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi. Numéros des sourates donnés par le traducteur*
 
-**Tu as déjà prié seul ?**
+**La sourate 113**
 
-Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite. Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.
+On y demande à Dieu de nous protéger du mal. [Coran 113:1-5, récité par Aaqib Azeez]
 
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : Coran, sourate 113, versets 1 à 5. Trad. M. Hamidullah*
+
+**La sourate 114**
+
+Et voici la dernière sourate du Coran. On y demande la protection contre les mauvaises pensées. [Coran 114:1-6, récité par Aaqib Azeez]
+
+*Source : Coran, sourate 114, versets 1 à 6. Trad. M. Hamidullah*
+
+
+### 4. La nuit
+
+**Prier la nuit**
+
+Quatrième partie. Quand tout le monde dort, certains se lèvent pour prier. Le meilleur moment, c'est la fin de la nuit, juste avant l'aube. مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ priait ainsi, la nuit : dix ou douze tours, puis un seul pour finir.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+
+**Et si je ne me réveille pas ?**
+
+Quand faire la prière impaire ? Si tu es sûr de te réveiller, garde-la pour la fin de la nuit. C'est mieux. Si tu n'es pas sûr, fais-la avant de dormir. Et si tu te réveilles quand même ? Tu peux prier encore, deux tours par deux tours. Mais tu ne refais pas l'impair.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+
+**Si on l'a oubliée**
+
+Tu as oublié la prière impaire, et tu as déjà fait celle de l'aube ? Alors, c'est passé : on ne la rattrape pas.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. À la mosquée
+
+**En entrant à la mosquée**
+
+Cinquième partie. Tu entres dans une mosquée, et tu as tes ablutions. Avant de t'asseoir, tu pries deux tours. C'est une belle façon de saluer ce lieu. On le fait seulement si c'est un moment où les prières en plus sont permises.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Un homme est seul avec l'imam. De quel côté se met-il ? [silence 4 s] À sa droite. Deuxième question. L'imam récite à voix haute. Que fais-tu ? [silence 4 s] Tu écoutes. Troisième question. Peut-on relever la tête avant l'imam ? [silence 4 s] Non, jamais.
+Terminons par trois questions. Première question. Combien de tours a الوِتْر ? [silence 4 s] Un seul. Deuxième question. Quel est le meilleur moment de la nuit pour prier ? [silence 4 s] La fin de la nuit. Troisième question. Que fait-on en entrant à la mosquée, avant de s'asseoir ? [silence 4 s] On prie deux tours.
 
-*Source : Réponses : رِسَالَة, chapitre 11, p. 39*
+*Source : Réponses : رِسَالَة, chapitre 10, p. 38*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Essaie de prier une fois en groupe, à la mosquée ou en famille. Et entraîne-toi à attendre l'imam avant chaque geste. Dans la leçon dix-sept, tu verras que faire quand on se trompe dans la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends une des deux sourates que tu viens d'entendre. Et essaie la paire et l'impair, un soir, après la prière de la nuit. Dans la leçon seize, tu apprendras à prier derrière un imam. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 11 et 12, p. 39-42. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 10 et 11, p. 38-39. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 11**
-> وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ وَلَا تَؤُمُّ المَرْأَةُ فِي فَرِيضَةٍ وَلَا نَافِلَةٍ لَا رِجَالًا وَلَا نِسَاءً
-> وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ
-> وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ
-> فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ
-> وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ
-> وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ يَقُومُ عَنْ يَمِينِهِ وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ
-> صَلَّى عَنْ يَمِينِ الإِمَامِ وَالمَرْأَةُ خَلْفَهُمَا
-> قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ
-> وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ
-> وَيَفْتَتِحُ بَعْدَهُ وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ وَيُسَلِّمُ بَعْدَ سَلَامِهِ
+**Risâla, chapitre 10**
+> وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ
+> وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ
+> ثُمَّ يُصَلِّي الشَّفْعَ وَالوِتْرَ جَهْرًا وَكَذَلِكَ يُسْتَحَبُّ فِي نَوَافِلِ اللَّيْلِ الإِجْهَارُ
+> وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ
+> وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ
+> وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ
+
+**Coran 113:1** (traduction Hamidullah ; récitation des versets 1 à 5)
+> قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ
+
+**Coran 114:1** (traduction Hamidullah ; récitation des versets 1 à 6)
+> قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : celui qui arrive en retard. Le livre distingue la récitation (on la refait comme l'imam l'a faite) et les positions (on continue comme celui qui prie seul). La leçon prend seulement l'exemple de l'aube, avec un tour manqué. Elle ne dit pas non plus à quel moment un tour est « attrapé » (avant que l'imam se relève de l'inclinaison), car le chapitre ne le précise pas. Faut-il l'ajouter ?
-- L'invocation de l'aube (القُنُوت) dans le tour refait : la leçon n'en parle pas.
-- « Pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes » n'est pas dans le livre : c'est ajouté par nous comme un autre avis.
-- Réciter derrière l'imam à voix haute : d'autres écoles demandent la première sourate. La leçon donne seulement la règle du livre.
-- Refaire la prière en groupe : le livre excepte seulement celle du coucher du soleil. Des commentateurs ajoutent celle de la nuit, si l'on a déjà fait الوِتْر. Faut-il le dire ? Le livre ajoute que celui qui a déjà fait un tour en groupe ne refait pas la prière, et que celui qui refait ne peut pas être imam ; la leçon ne le dit pas.
-- Le livre dit aussi qu'il est mal vu de faire deux fois la prière en groupe dans une mosquée qui a son imam, et que l'imam quitte sa place après le salut ; la leçon ne le dit pas.
-- « Ce n'est donc pas le plus riche, ni le plus fort » et « tu ne fais pas la course avec lui » sont de nous.
+- **À vérifier en priorité** : les prières en plus la nuit. Le texte arabe recommande la voix haute la nuit et la voix basse le jour ; la traduction imprimée écrit l'inverse pour la nuit. La leçon parle seulement de la voix haute pour الشَّفْع et الوِتْر, sur laquelle les deux sont d'accord.
+- « On les fait deux tours par deux tours » : le livre le dit pour midi, l'après-midi et la nuit. Est-ce juste pour toutes ?
+- « C'est une belle façon de saluer ce lieu » et « garde d'abord bien les cinq prières » sont de nous.
+- « C'est la seule prière comme cela » (un seul tour) est de nous.
+- Le livre permet de prier la nuit manquée entre l'aube et la prière de l'aube ; la leçon ne le dit pas. Il parle aussi de celui qui a prié les deux tours de l'aube chez lui avant de venir à la mosquée (divergence) ; la leçon ne le dit pas.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

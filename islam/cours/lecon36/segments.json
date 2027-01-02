@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-sixième leçon.",
+  "texte": "Bienvenue dans cette trente-cinquième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Nos affaires ne sont pas vraiment à nous. Tout appartient à اللَّه, سُبْحَانَهُ وَتَعَالَى, et un jour, nous laisserons tout.",
+  "texte": "Le marché aussi est un endroit où l'on obéit à اللَّه, سُبْحَانَهُ وَتَعَالَى. On peut y gagner de l'argent, et rester droit.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Alors, que faire de ce que l'on possède ? Et de ce qui est aux autres ?",
+  "texte": "Voici quelques règles simples, pour vendre, acheter, prêter et travailler.",
   "silence": 0.9
  },
  {
@@ -32,211 +32,199 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Je prête cent euros. Combien doit-on me rendre ?",
+  "texte": "Après une séparation, qui garde les enfants ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Cent euros, pas plus.",
+  "texte": "D'abord la mère.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Tu vends un objet qui a un défaut. Que fais-tu ?",
+  "texte": "Une femme a perdu son mari. Combien de temps attend-elle ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Je le dis à l'acheteur.",
+  "texte": "Quatre mois et dix jours.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Un testament, c'est un papier où l'on écrit ce que l'on veut, pour après sa mort.",
+  "texte": "Deuxième partie. Vendre est permis. Mais une chose est interdite : l'usure.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "En arabe, c'est الوَصِيَّة.",
-  "silence": 0.7
- },
- {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "Ce n'est pas seulement pour les personnes âgées.",
-  "silence": 0.6
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "Répète : الوَصِيَّة.",
-  "silence": 3.0
+  "texte": "L'usure, c'est gagner de l'argent sur un prêt, seulement parce que le temps passe.",
+  "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Celui qui a des biens prépare son testament. Il y a deux limites.",
-  "silence": 0.6
+  "texte": "En arabe, l'usure se dit الرِّبَا.",
+  "silence": 0.7
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Un : on ne donne pas par testament à une personne qui hérite déjà, comme son fils ou sa femme. Ce ne serait pas juste pour les autres.",
+  "texte": "Voici un exemple. Je te prête cent euros. Dans un mois, tu ne peux pas me rembourser.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Deux : on ne donne pas plus du tiers de ce que l'on a. Le reste est pour la famille.",
+  "texte": "Je te dis : d'accord, mais tu me devras cent vingt euros. Voilà ce qui est interdit.",
   "silence": 0.6
  },
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "Et tant que l'on est vivant, on peut changer d'avis.",
-  "silence": 0.9
+  "texte": "Répète : الرِّبَا.",
+  "silence": 3.0
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Écris d'abord tes dettes. Ta famille pourra les rembourser.",
+  "texte": "Quand tu prêtes, tu ne demandes rien en plus. Ni argent, ni service.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Écris aussi les objets que l'on t'a confiés.",
+  "texte": "Tu prêtes cent, on te rend cent.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Et si tu es converti, écris que tu veux être enterré selon l'islam. Ta famille ne peut pas le deviner.",
+  "texte": "Un prêt, c'est une aide. Ce n'est pas un commerce.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. Quand un don est-il vraiment un don ?",
+  "texte": "Troisième partie. Tu vends ton vélo, et le frein ne marche plus très bien. Est-ce que tu le dis ?",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Quand l'autre l'a reçu. Promettre, ce n'est pas encore donner.",
+  "texte": "Oui, tu le dis. On ne trompe pas l'acheteur.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Et ce que tu as donné aux pauvres, tu ne le reprends pas. Tu ne le rachètes pas non plus.",
+  "texte": "On ne cache pas un défaut, et on ne mélange pas le bon avec le mauvais.",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Même si tu le vends moins cher, ton argent sera propre.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Un père ne donne pas tous ses biens à un seul de ses enfants.",
+  "texte": "Et si c'est toi qui achètes, et que tu trouves un défaut caché ?",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Les autres seraient tristes, et la famille serait divisée.",
+  "texte": "Tu as le choix : tu gardes l'objet, ou tu le rends, et on te rend ton argent.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Un petit cadeau à l'un d'eux, cela ne pose pas de problème.",
+  "texte": "On peut aussi se mettre d'accord avant : je l'essaie deux jours, puis je décide.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Il existe un don très spécial. Une personne possède une maison, et elle la bloque, pour toujours, pour une bonne cause.",
+  "texte": "Quatrième partie. On ne vend pas au hasard. L'objet, le prix et la date sont clairs.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "C'est الحُبُس.",
-  "silence": 0.7
+  "texte": "On ne vend pas une boîte fermée, sans dire ce qu'il y a dedans.",
+  "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne peut plus la vendre. Elle peut servir aux pauvres, à une école, ou à une mosquée.",
+  "texte": "On ne vend pas non plus les poissons qui nagent encore dans la rivière, ni des fruits qui n'ont pas commencé à mûrir.",
   "silence": 0.6
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Beaucoup de mosquées anciennes vivent grâce à ces dons.",
+  "texte": "Pourquoi ? Parce que personne ne sait ce qu'il aura. Et après, on se dispute.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Quatrième partie. On t'a prêté un livre ? Tu le rends. Si tu l'as abîmé ou perdu, tu le remplaces.",
+  "texte": "Deux personnes discutent un prix, et elles sont presque d'accord.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "On te confie une chose à garder ? Tu la gardes, c'est tout.",
+  "texte": "Alors, un troisième ne vient pas prendre l'affaire.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Tu ne t'en sers pas, et tu ne fais pas de commerce avec.",
+  "texte": "Tu te rappelles ? C'était pareil pour une demande en mariage.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ?",
+  "texte": "Cinquième partie. Tu fais travailler quelqu'un ?",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Tu cherches à qui il est, pendant un an, là où on a le plus de chances de retrouver cette personne.",
+  "texte": "Avant de commencer, vous fixez deux choses : la durée, et le prix.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Aujourd'hui, tu peux l'apporter aux objets trouvés, ou à la police.",
-  "silence": 0.6
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends.",
+  "texte": "Comme cela, à la fin, personne n'est déçu.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Et si quelqu'un a pris une chose par la force ?",
+  "texte": "On peut aussi ouvrir un commerce à deux.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Il doit la rendre. Si elle est abîmée ou perdue, il paie.",
+  "texte": "Chacun met de l'argent. Les gains se partagent selon ce que chacun a mis.",
   "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Demander pardon à Dieu ne suffit pas. Il faut aussi rendre ce que l'on a pris.",
+  "texte": "Si tu as mis la moitié, tu prends la moitié. C'est clair, et c'est juste.",
   "silence": 0.9
  },
  {
@@ -248,37 +236,37 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Par testament, quelle part de ses biens peut-on donner, au maximum ?",
+  "texte": "Première question. Je prête cent euros. Combien doit-on me rendre ?",
   "silence": 4.0
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Un tiers.",
+  "texte": "Cent euros, pas plus.",
   "silence": 0.8
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Deuxième question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ?",
+  "texte": "Deuxième question. Tu vends un objet qui a un défaut. Que fais-tu ?",
   "silence": 4.0
  },
  {
   "id": "t12p4",
   "scene": 12,
-  "texte": "Un an.",
+  "texte": "Je le dis à l'acheteur.",
   "silence": 0.8
  },
  {
   "id": "t12p5",
   "scene": 12,
-  "texte": "Troisième question. Quand est-ce qu'un don est vraiment complet ?",
+  "texte": "Troisième question. Avant un travail payé, quelles sont les deux choses que l'on fixe ?",
   "silence": 4.0
  },
  {
   "id": "t12p6",
   "scene": 12,
-  "texte": "Quand l'autre l'a reçu.",
+  "texte": "La durée et le prix.",
   "silence": 0.8
  },
  {
@@ -290,19 +278,19 @@
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Prends une feuille, et écris la liste de tes dettes.",
+  "texte": "As-tu emprunté quelque chose ? Rends-le cette semaine.",
   "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Regarde chez toi. Un objet n'est pas à toi ? Rends-le.",
+  "texte": "Et si tu vends un objet, dis ses défauts en premier.",
   "silence": 0.6
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon trente-sept, nous parlerons de la justice, et de la vie avec les voisins.",
+  "texte": "Dans la leçon trente-six, nous parlerons du testament, des dons, et des objets trouvés.",
   "silence": 0.6
  },
  {

@@ -1,80 +1,88 @@
 # Leçon 19. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 19, "La prosternation du Coran, et la prière en voyage"
-PLAN = ['Rappel', 'La prosternation du Coran', 'Comment la faire', 'La prière en voyage', 'Quand raccourcir']
-C13, C14 = "رِسَالَة, chapitre 13, p. %s. " + B, "رِسَالَة, chapitre 14, p. %s. " + B
-T = debut(19, "dix-neuvième", "Le Coran, et le voyage", "chapitres 13 et 14", [
- f"Certains versets du Coran nous invitent à nous prosterner devant {DIEU}, à l'instant même.",
- "Voyons cela. Puis tu apprendras à prier en voyage, car la prière devient plus courte."]) + [
-rappel(19, "رِسَالَة, chapitre 12, p. 41-44", [
+NUMERO, TITRE = 19, "Rattraper, regrouper, prier malade"
+PLAN = ['Rappel', 'Rattraper une prière', 'Regrouper deux prières', 'Quand on est malade', 'Petits accidents']
+C = "رِسَالَة, chapitre 12, p. %s. " + B
+T = debut(19, "dix-neuvième", "Rattraper, regrouper,<br>prier malade", "chapitre 12", [
+ f"La vie n'est pas toujours simple. On oublie, on voyage, on tombe malade. Mais on garde toujours son lien avec {DIEU}.",
+ "Aujourd'hui, tu vas voir que la prière s'adapte à toi."]) + [
+rappel(19, "رِسَالَة, chapitre 12, p. 40-41", [
+ ("Une chose en moins : avant ou après le salut ?", "Avant", "Il manque une chose dans ta prière. Tu te prosternes avant le salut, ou après ?", "Avant le salut."),
+ ("Tu as ri : que fais-tu ?", "Je recommence", "Tu as ri pendant la prière. Que fais-tu ?", "Tu recommences ta prière.")]),
+tb(2, "Tu as oublié une prière", C % 41, [
+ cit(1, "مَنْ ذَكَرَ صَلَاةً<br>صَلَّاهَا مَتَى مَا ذَكَرَهَا", "man dhakara salâtan sallâhâ matâ mâ dhakarahâ", "Il « la refera à quelque moment qu'il se la rappelle et dans les mêmes conditions »")], [
+ "Deuxième partie. L'heure est passée, et tu n'as pas prié.",
+ "Dès que tu t'en souviens, tu pries.",
+ "Tu la fais comme elle était : le même nombre de tours, et la même voix, haute ou basse."]),
+tb(2, "Tu en as plusieurs en retard", C % "41-42", [
+ cit(0, "وَكَيْفَمَا تَيَسَّرَ لَهُ", "wa kayfamâ tayassara lah", "« comme cela l'arrangera le mieux »"),
+ pt(1, "« à tout moment de la nuit ou du jour »"),
+ pt(2, "Moins de cinq : « il commencera par elles »"),
+ pt(3, "Beaucoup : d'abord « celle dont il craint de dépasser le temps »")], [
+ "Tu as beaucoup de prières en retard ? Rattrape-les peu à peu, comme c'est le plus facile pour toi.",
+ "Le jour ou la nuit, à n'importe quelle heure.",
+ "S'il y en a moins de cinq, commence par elles, avant la prière du moment.",
+ "S'il y en a beaucoup, fais d'abord la prière du moment, pour ne pas la manquer aussi."]),
+tb(3, "Regrouper deux prières", "Résumé de la leçon. رِسَالَة, chapitre 12, p. 42-43", [
+ lig(1, "الظُّهْر", "adh-dhouhr", "Midi", "avec celle de l'après-midi"),
+ lig(2, "المَغْرِب", "al-maghrib", "Le coucher du soleil", "avec celle de la nuit")], [
+ "Troisième partie. Parfois, on a le droit de faire deux prières l'une après l'autre.",
+ "Celle de midi va avec celle de l'après-midi.",
+ "Celle du coucher du soleil va avec celle de la nuit.",
+ "On ne regroupe jamais celle de l'aube. Et il faut une vraie raison. Voyons lesquelles."]),
+tb(3, "La pluie et le voyage", C % 42, [
+ cit(0, "وَرُخِّصَ فِي الجَمْعِ بَيْنَ المَغْرِبِ وَالعِشَاءِ<br>لَيْلَةَ المَطَرِ", "wa roukhkhisa fi l-jam‘i bayna l-maghribi wa l-‘ichâ’i laylata l-matar", "« les soirs de pluie »"),
+ pt(2, "« Le voyageur qui doit hâter sa marche a la faculté de cumuler les deux prières »")], [
+ "Première raison : la pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil, puis celle de la nuit.",
+ "Ainsi, les gens ne ressortent pas sous la pluie, dans le noir.",
+ "Deuxième raison : le voyage, quand on doit avancer vite."]),
+tb(3, "La maladie", C % "42-43", [
+ cit(0, "وَلِلْمَرِيضِ أَنْ يَجْمَعَ", "wa li-l-marîdi an yajma‘", "« Le malade a la faculté de cumuler les prières »")], [
+ "Troisième raison : la maladie.",
+ "Si tu crains de perdre connaissance, ou si regrouper les prières est plus facile pour toi, tu peux le faire."]),
+tb(4, "Je ne peux pas rester debout", C % 44, [
+ geste(1, "إِنْ لَمْ يَقْدِرْ عَلَى القِيَامِ صَلَّى جَالِسًا", "in lam yaqdir ‘ala l-qiyâmi sallâ jâlisâ", "« Quant au malade qui ne peut se mettre debout, il priera assis »")], [
+ "Quatrième partie. Quand on est malade, on prie comme on peut.",
+ "Tu ne peux pas rester debout ? Prie assis, les jambes croisées si tu y arrives.",
+ "Tu ne peux pas te prosterner ? Penche-toi un peu pour l'inclinaison, et un peu plus pour la prosternation."], [["assisF", 0]]),
+tb(4, "Je ne peux pas m'asseoir", C % 44, [
+ pt(0, "« il priera sur son flanc droit en faisant les signes voulus »"),
+ pt(1, "Sur le dos : « il agira de même »"),
+ cit(2, "وَلَا يُؤَخِّرُ الصَّلَاةَ إِذَا كَانَ فِي عَقْلِهِ", "wa lâ you’akhkhirou s-salâta idhâ kâna fî ‘aqlih", "« dans la mesure de ses moyens »")], [
+ "Tu ne peux pas t'asseoir ? Prie allongé sur le côté droit, avec des signes.",
+ "Et si tu ne peux rester que sur le dos, tu fais la même chose.",
+ "Tant que tu as toute ta raison, tu ne laisses pas la prière. Tu fais ce que tu peux, et Dieu ne te demande pas plus."]),
+tb(4, "Je ne peux pas toucher l'eau", C % 44, [
+ pt(1, "« il fera le tayammum »"),
+ pt(2, "Avec le mur, « si ce mur est en terre ou revêtu de terre »")], [
+ "Et les ablutions ?",
+ "Si l'eau est mauvaise pour ta santé, ou si personne ne peut t'en apporter, tu fais le tayammum, comme dans la leçon neuf.",
+ "Personne pour t'apporter de la terre ? Un mur en terre, à côté du lit, suffit."]),
+tb(5, "Je me suis trompé de direction", C % 42, [
+ cit(1, "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ", "wa man akhta’a l-qiblata a‘âda fi l-waqt", "Il « recommencera la prière pendant le temps voulu pour celle-ci »")], [
+ "Cinquième partie. Trois petits accidents.",
+ "Le premier : tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais."]),
+tb(5, "Ai-je encore mes ablutions ?", C % 43, [
+ cit(0, "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ<br>ابْتَدَأَ الوُضُوءَ", "wa man ayqana bi-l-woudoû’i wa chakka fi l-hadathi btada’a l-woudoû’", "Il « recommencera l'ablution »")], [
+ "Le deuxième : tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais, et ton cœur est tranquille.",
+ "Il existe un autre avis : pour d'autres savants, un simple doute n'annule pas les ablutions."]),
+tb(5, "Mon nez saigne", C % 44, [
+ cit(0, "وَلَا يَنْصَرِفُ لِدَمٍ خَفِيفٍ", "wa lâ yansarifou li-damin khafîf", "« Il ne quittera pas la prière pour un léger saignement de nez »")], [
+ "Le troisième : ton nez saigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts, et tu continues."]),
+] + fin(19, 5, "رِسَالَة, chapitre 12, p. 41-44", [
  ("Quand rattraper une prière oubliée ?", "Dès que l'on s'en souvient", "Quand rattrapes-tu une prière oubliée ?", "Dès que tu t'en souviens."),
- ("Peut-on prier assis ?", "Oui, quand on est malade", "Quand peut-on faire sa prière assis ?", "Quand on est malade, et que l'on ne peut pas rester debout.")]),
-tb(2, "Onze endroits dans le Coran", C13 % 45, [
- cit(1, "وَسُجُودُ القُرْآنِ إِحْدَى عَشْرَةَ سَجْدَةً", "wa soujoûdou l-qour’âni ihdâ ‘achrata sajda", "« La récitation du Coran comporte onze prosternations »")], [
- "Deuxième partie. Quand on récite le Coran, on rencontre des versets qui parlent de prosternation.",
- "À ces endroits, on s'arrête, et on se prosterne une fois. Dans l'école malikite, il y en a onze.",
- "Il existe un autre avis : d'autres écoles en comptent davantage.",
- "Dans beaucoup de Corans, un petit signe les montre, au bord de la page."]),
-tb(2, "Un exemple", "Coran, sourate 7, verset 206, cité dans la رِسَالَة, chapitre 13, p. 45. " + B, [
- verset(0, "7:206", "وَيُسَبِّحُونَهُ وَلَهُ يَسْجُدُونَ", "wa yousabbihoûnahou wa lahou yasjoudoûn", "« et ils proclament Sa gloire et se prosternent devant Lui »", "وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسۡجُدُونَ")], [
- "Voici le premier endroit. C'est le tout dernier verset de la sourate sept.",
- "Il parle des anges : ils disent la gloire de Dieu, et se prosternent devant lui.",
- "Alors, celui qui récite se prosterne aussi."]),
-tb(3, "Une seule prosternation", C13 % 46, [
- geste(1, "وَلَا يَسْجُدُ السَّجْدَةَ فِي التِّلَاوَةِ<br>إِلَّا عَلَى وُضُوءٍ وَيُكَبِّرُ لَهَا وَلَا يُسَلِّمُ مِنْهَا", "wa lâ yasjoudou s-sajdata fi t-tilâwati illâ ‘alâ woudoû’in wa youkabbirou lahâ wa lâ yousallimou minhâ", "« mais il ne dira pas le salut final après »"),
- pt(2, "« il est préférable » de dire aussi le takbîr en se relevant")], [
- "Troisième partie. Comment faire ?",
- "Il faut avoir ses ablutions. Tu dis اللَّهُ أَكْبَرُ, et tu te prosternes une seule fois.",
- "Tu te relèves en disant encore اللَّهُ أَكْبَرُ, c'est mieux. Et c'est fini : il n'y a pas de salut."], [["sujud", 0]]),
-tb(3, "Pendant la prière, et en dehors", C13 % 46, [
- pt(0, "« au cours d'une prière obligatoire ou surérogatoire »"),
- pt(1, "Après l'aube : « tant que la lumière du jour n'a pas encore apparu »"),
- pt(2, "Après « le ʿaṣr » : tant que le soleil « n'a pas commencé à pâlir »")], [
- "Tu peux la faire pendant ta prière, si tu récites un de ces versets, ou en dehors.",
- "Après la prière de l'aube, tu la fais tant qu'il ne fait pas encore clair.",
- "Après celle de l'après-midi, tu la fais tant que le soleil n'a pas pâli."]),
-tb(4, "La prière devient plus courte", C14 % 46, [
- cit(1, "فَعَلَيْهِ أَنْ يَقْصُرَ الصَّلَاةَ<br>فَيُصَلِّيهَا رَكْعَتَيْنِ إِلَّا المَغْرِبَ", "fa-‘alayhi an yaqsoura s-salâta fa-yousallîhâ rak‘atayni illa l-maghrib", "Il « devra écourter la prière et la faire en deux rak'a-s, sauf pour celle du maġrib »")], [
- "Quatrième partie. Tu pars loin de chez toi.",
- "Les prières de quatre tours n'en ont plus que deux. C'est un allègement pour le voyageur."], [["route", 0]]),
-tb(4, "Ce qui change, ce qui ne change pas", "Résumé de la leçon. رِسَالَة, chapitre 14, p. 46", [
- lig(0, "الظُّهْر", "adh-dhouhr", "Midi", "4 tours : on en fait 2"),
- lig(0, "العَصْر", "al-‘asr", "L'après-midi", "4 tours : on en fait 2"),
- lig(0, "العِشَاء", "al-‘ichâ’", "La nuit", "4 tours : on en fait 2"),
- lig(1, "المَغْرِب", "al-maghrib", "Le coucher du soleil", "3 tours, comme d'habitude"),
- lig(2, "الصُّبْح", "as-soubh", "L'aube", "2 tours, comme d'habitude")], [
- "Midi, l'après-midi et la nuit : deux tours au lieu de quatre.",
- "Le coucher du soleil garde ses trois tours.",
- "Et l'aube garde ses deux tours."]),
-tb(4, "Quelle distance ?", C14 % 46, [
- cit(1, "وَمَنْ سَافَرَ مَسَافَةَ أَرْبَعَةِ بُرُدٍ<br>وَهِيَ ثَمَانِيَةٌ وَأَرْبَعُونَ مِيلًا", "wa man sâfara masâfata arba‘ati bouroudin wa hiya thamâniyatoun wa arba‘oûna mîlâ", "« quatre barīd », « soit quarante-huit milles »"),
- pt(2, "Aujourd'hui : environ 80 kilomètres")], [
- "Pas pour un petit trajet. Il faut un vrai voyage.",
- "Autrefois, on comptait quarante-huit milles.",
- "Aujourd'hui, on dit environ quatre-vingts kilomètres."]),
-tb(5, "Quand commencer, quand finir", C14 % 46, [
- cit(1, "وَلَا يَقْصُرُ حَتَّى يُجَاوِزَ بُيُوتَ المِصْرِ<br>وَتَصِيرَ خَلْفَهُ", "wa lâ yaqsourou hattâ youjâwiza bouyoûta l-misri wa tasîra khalfah", "« après avoir dépassé les maisons de l'agglomération et les avoir laissées derrière soi »")], [
- "Cinquième partie. À partir de quand raccourcir ?",
- "Pas à la maison. Tu commences quand tu as quitté ta ville, et que ses maisons sont derrière toi.",
- "Et tu reprends la prière complète quand tu reviens, tout près de chez toi."]),
-tb(5, "Si tu restes quatre jours", C14 % 46, [
- cit(1, "وَإِنْ نَوَى المُسَافِرُ إِقَامَةَ أَرْبَعَةِ أَيَّامٍ بِمَوْضِعٍ", "wa in nawa l-mousâfirou iqâmata arba‘ati ayyâmin bi-mawdi‘", "« Le voyageur qui a projeté de séjourner quatre jours en un endroit donné »… « fera les prières complètes »")], [
- "Tu arrives, et tu as prévu de rester.",
- "Si tu restes quatre jours ou plus au même endroit, tu pries comme chez toi, avec tous les tours.",
- "Si tu restes moins, tu continues à raccourcir.",
- "Un exemple. Tu pars deux jours dans une ville lointaine : tu raccourcis. Tu pars dix jours : tu pries en entier sur place, et tu raccourcis seulement sur la route."]),
-] + fin(19, 5, "رِسَالَة, chapitres 13 et 14, p. 45-46", [
- ("Prosternation du Coran : y a-t-il un salut à la fin ?", "Non", "Après la prosternation du Coran, y a-t-il un salut ?", "Non, pas de salut."),
- ("En voyage, combien de tours à midi ?", "Deux", "En voyage, combien de tours a la prière de midi ?", "Deux tours."),
- ("Et la prière du coucher du soleil ?", "Trois", "Et celle du coucher du soleil ?", "Trois tours, comme d'habitude.")],
- [("Chercher un signe de prosternation dans un Coran", "Ouvre un Coran, et cherche un signe de prosternation au bord d'une page."),
-  ("Retenir : en voyage, quatre tours deviennent deux", "Et retiens ceci : en voyage, quatre tours deviennent deux.")],
- ("Chapitre 15 : la prière du vendredi", "Dans la leçon vingt, nous verrons la prière du vendredi."), "رِسَالَة, chapitres 13 à 15, p. 45-47")
-SOURCES = sources("chapitres 13 et 14")
-RELECTEUR = '''- **À vérifier en priorité** : la distance. Le livre dit quarante-huit milles. « Environ 80 kilomètres » est ajouté par nous. Est-ce la bonne conversion ?
-- « Dans beaucoup de Corans, un petit signe les montre » est de nous.
-- Le verset 7:206 parle des anges : le livre ne le dit pas ici, c'est l'explication habituelle du verset. Il est affiché, pas dit en arabe, car nous n'avons pas la récitation.
-- Le livre compte vingt prières ou quatre jours. L'exemple des dix jours est de nous : raccourcir sur la route, prier en entier sur place.
-- Le livre donne aussi les cas de celui qui part ou rentre à la fin d'une heure de prière : la leçon ne les dit pas.
-- Les numéros de versets de l'édition imprimée ne sont pas toujours ceux d'aujourd'hui.''' + REGLES
+ ("Avec quelle prière regrouper celle de midi ?", "Celle de l'après-midi", "Avec quelle prière peut-on regrouper celle de midi ?", "Avec celle de l'après-midi."),
+ ("Un malade ne peut pas se lever : comment prie-t-il ?", "Assis", "Un malade ne peut pas se mettre debout. Comment prie-t-il ?", "Il prie assis.")],
+ [("Une prière en retard ? La rattraper cette semaine", "Si tu as une prière en retard, rattrape-la cette semaine."),
+  ("Penser à une personne malade, et l'aider à prier", "Et pense à une personne malade de ta famille : tu peux l'aider à prier.")],
+ ("Chapitres 13 et 14 : la prosternation du Coran, et le voyage", "Dans la leçon vingt, tu apprendras à prier en voyage."), "رِسَالَة, chapitres 12 à 14, p. 41-47")
+SOURCES = sources("chapitre 12", ["وَإِذَا جَدَّ السَّيْرُ بِالمُسَافِرِ فَلَهُ أَنْ يَجْمَعَ بَيْنَ الصَّلَاتَيْنِ"])
+RELECTEUR = '''- **À vérifier en priorité** : la leçon ne parle pas des prières de la femme dont les règles commencent ou s'arrêtent près de la fin d'une heure de prière, ni de celui qui s'est évanoui. Le livre donne des règles précises. Faut-il une leçon à part ?
+- Le livre dit aussi que celui qui se souvient d'une prière manquée pendant une autre prière doit arrêter celle-ci. La leçon ne le dit pas.
+- « Moins de cinq » : le livre écrit « moins que les prières d'un jour et d'une nuit ». Est-ce bien cela ?
+- « On ne regroupe jamais celle de l'aube » n'est pas écrit dans le chapitre : c'est une conséquence.
+- Le regroupement au pèlerinage sera vu avec le pèlerinage.
+- « Il existe un autre avis : un simple doute n'annule pas les ablutions » est ajouté par nous.
+- « Dieu ne te demande pas plus » est de nous.
+- Celui qui se convertit : faut-il dire qu'il ne rattrape pas les prières d'avant sa conversion ? Le chapitre n'en parle pas, la leçon non plus.''' + REGLES

@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette dixième leçon.",
+  "texte": "Bienvenue dans cette neuvième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,22 +55,22 @@
    },
    {
     "mot": "dans",
-    "t": 0.592,
+    "t": 0.564,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.752,
+    "t": 0.744,
     "d": 0.2
    },
    {
-    "mot": "dixième",
-    "t": 0.912,
+    "mot": "neuvième",
+    "t": 0.994,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.412,
+    "t": 1.304,
     "d": 0.2
    }
   ],
@@ -78,17 +78,17 @@
    [
     false,
     0,
-    44934
+    41846
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.872,
-  "entendu": "Bienvenue dans cette dixième leçon."
+  "duree": 1.744,
+  "entendu": "Bienvenue dans cette 9ème leçon."
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière.",
+  "texte": "Tu sais maintenant te purifier. Il est temps de parler de la prière.",
   "silence": 0.5,
   "mots": [
    {
@@ -97,103 +97,63 @@
     "d": 0.2
    },
    {
-    "mot": "as",
-    "t": 0.142,
+    "mot": "sais",
+    "t": 0.122,
     "d": 0.2
    },
    {
-    "mot": "peut",
-    "t": 0.282,
+    "mot": "maintenant",
+    "t": 0.302,
     "d": 0.2
    },
    {
-    "mot": "être",
-    "t": 0.462,
+    "mot": "te",
+    "t": 0.642,
     "d": 0.2
    },
    {
-    "mot": "déjà",
-    "t": 0.682,
+    "mot": "purifier.",
+    "t": 0.862,
     "d": 0.2
    },
    {
-    "mot": "entendu",
-    "t": 0.982,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.462,
-    "d": 0.2
-   },
-   {
-    "mot": "belle",
-    "t": 1.702,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 1.922,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
+    "mot": "Il",
     "t": 2.202,
     "d": 0.2
    },
    {
-    "mot": "élever",
-    "t": 2.422,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.662,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.802,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée.",
-    "t": 2.882,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 4.002,
-    "d": 0.2
-   },
-   {
     "mot": "est",
-    "t": 4.162,
+    "t": 2.302,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 4.282,
+    "mot": "temps",
+    "t": 2.442,
     "d": 0.2
    },
    {
-    "mot": "appel",
-    "t": 4.362,
+    "mot": "de",
+    "t": 2.602,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 4.622,
+    "mot": "parler",
+    "t": 2.722,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.962,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.722,
+    "t": 3.162,
     "d": 0.2
    },
    {
     "mot": "prière.",
-    "t": 4.802,
+    "t": 3.262,
     "d": 0.2
    }
   ],
@@ -201,17 +161,17 @@
    [
     false,
     0,
-    131910
+    95575
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.496,
-  "entendu": "Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière."
+  "duree": 3.982,
+  "entendu": "Tu sais maintenant te purifier, il est temps de parler de la prière."
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Aujourd'hui, tu vas comprendre chacune de ses phrases.",
+  "texte": "Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune.",
   "silence": 0.9,
   "mots": [
    {
@@ -221,42 +181,72 @@
    },
    {
     "mot": "hui,",
-    "t": 0.189,
+    "t": 0.209,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 0.709,
+    "t": 0.849,
     "d": 0.2
    },
    {
     "mot": "vas",
-    "t": 0.769,
+    "t": 0.869,
     "d": 0.2
    },
    {
-    "mot": "comprendre",
-    "t": 0.889,
+    "mot": "apprendre",
+    "t": 1.029,
     "d": 0.2
    },
    {
-    "mot": "chacune",
-    "t": 1.329,
+    "mot": "le",
+    "t": 1.369,
+    "d": 0.2
+   },
+   {
+    "mot": "nom",
+    "t": 1.629,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.809,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq",
+    "t": 1.949,
+    "d": 0.2
+   },
+   {
+    "mot": "prières,",
+    "t": 2.189,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.769,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.169,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 3.329,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.049,
+    "t": 3.449,
     "d": 0.2
    },
    {
-    "mot": "ses",
-    "t": 2.299,
-    "d": 0.2
-   },
-   {
-    "mot": "phrases.",
-    "t": 2.329,
+    "mot": "chacune.",
+    "t": 3.589,
     "d": 0.2
    }
   ],
@@ -264,12 +254,12 @@
    [
     false,
     0,
-    69987
+    101507
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.916,
-  "entendu": "Aujourd'hui, tu vas comprendre chacune de ces phrases."
+  "duree": 4.229,
+  "entendu": "Aujourd'hui, tu vas apprendre le nom des cinq prières et l'heure de chacune."
  },
  {
   "id": "t02p0",
@@ -332,47 +322,37 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Comment s'appelle la prière de l'aube ?",
+  "texte": "Que veut dire le mot التَّيَمُّم ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Comment",
+    "mot": "Que",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "s'",
-    "t": 0.22,
+    "mot": "veut",
+    "t": 0.134,
     "d": 0.2
    },
    {
-    "mot": "appelle",
-    "t": 0.42,
+    "mot": "dire",
+    "t": 0.254,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.66,
+    "mot": "le",
+    "t": 0.434,
     "d": 0.2
    },
    {
-    "mot": "prière",
-    "t": 0.86,
+    "mot": "mot",
+    "t": 0.554,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 1.36,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.48,
-    "d": 0.2
-   },
-   {
-    "mot": "aube",
-    "t": 1.62,
+    "mot": "التَّيَمُّم",
+    "t": 0.982,
     "d": 0.2
    }
   ],
@@ -380,32 +360,57 @@
    [
     false,
     0,
-    47406
+    22364
+   ],
+   [
+    true,
+    23564,
+    44173
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.975,
-  "entendu": "Comment s'appelle la prière de l'aube ?"
+  "duree": 1.841,
+  "entendu": "Que veut dire le mot ? La Théâme Monde."
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "C'est الصُّبْح.",
+  "texte": "Se purifier avec la terre, sans eau.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "C'",
+    "mot": "Se",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "est",
+    "mot": "purifier",
     "t": 0.194,
     "d": 0.2
    },
    {
-    "mot": "الصُّبْح",
-    "t": 0.413,
+    "mot": "avec",
+    "t": 0.694,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.894,
+    "d": 0.2
+   },
+   {
+    "mot": "terre,",
+    "t": 1.114,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.434,
+    "d": 0.2
+   },
+   {
+    "mot": "eau.",
+    "t": 1.854,
     "d": 0.2
    }
   ],
@@ -413,22 +418,17 @@
    [
     false,
     0,
-    8713
-   ],
-   [
-    true,
-    9913,
-    25052
+    51699
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.044,
-  "entendu": "C'est Bassob."
+  "duree": 2.154,
+  "entendu": "se purifier avec la terre sans eau."
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Et celle du coucher du soleil ?",
+  "texte": "Et combien de fois pose-t-on les mains sur la terre ?",
   "silence": 4.0,
   "mots": [
    {
@@ -437,28 +437,58 @@
     "d": 0.2
    },
    {
-    "mot": "celle",
-    "t": 0.155,
+    "mot": "combien",
+    "t": 0.122,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 0.455,
+    "mot": "de",
+    "t": 0.422,
     "d": 0.2
    },
    {
-    "mot": "coucher",
-    "t": 0.655,
+    "mot": "fois",
+    "t": 0.622,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 1.015,
+    "mot": "pose",
+    "t": 0.872,
     "d": 0.2
    },
    {
-    "mot": "soleil",
-    "t": 1.175,
+    "mot": "t",
+    "t": 1.122,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.372,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.422,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 1.582,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.762,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.962,
+    "d": 0.2
+   },
+   {
+    "mot": "terre",
+    "t": 2.122,
     "d": 0.2
    }
   ],
@@ -466,17 +496,201 @@
    [
     false,
     0,
-    40206
+    61916
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.675,
-  "entendu": "Et celle du coucher du soleil ?"
+  "duree": 2.58,
+  "entendu": "et combien de fois posent-on les mains sur la terre ?"
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "C'est المَغْرِب.",
+  "texte": "Deux fois.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 0.244,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    14972
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.624,
+  "entendu": "deux fois."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Combien y a-t-il de prières dans une journée ?",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.283,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.583,
+    "d": 0.2
+   },
+   {
+    "mot": "Combien",
+    "t": 1.703,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.003,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.123,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 2.243,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.303,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.403,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 2.543,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.023,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.163,
+    "d": 0.2
+   },
+   {
+    "mot": "journée",
+    "t": 3.323,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89842
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.743,
+  "entendu": "Deuxième partie. Combien y a-t-il de prières dans une journée ?"
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Il y en a cinq, et elles sont obligatoires pour chaque musulman.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.267,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.767,
+    "d": 0.2
+   },
+   {
+    "mot": "elles",
+    "t": 1.387,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.507,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoires",
+    "t": 1.707,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.507,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 2.687,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman.",
+    "t": 2.927,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87529
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.647,
+  "entendu": "Il y en a cinq et elles sont obligatoires pour chaque musulman."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.",
   "silence": 0.9,
   "mots": [
    {
@@ -486,12 +700,42 @@
    },
    {
     "mot": "est",
-    "t": 0.194,
+    "t": 0.212,
     "d": 0.2
    },
    {
-    "mot": "المَغْرِب",
-    "t": 0.481,
+    "mot": "اللَّه",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 1.036,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 1.85,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.963,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.096,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.256,
+    "d": 0.2
+   },
+   {
+    "mot": "demande.",
+    "t": 3.376,
     "d": 0.2
    }
   ],
@@ -499,309 +743,32 @@
    [
     false,
     0,
-    10339
+    10409
    ],
    [
     true,
-    11539,
-    31054
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.294,
-  "entendu": "C'est Al-Maghrib."
- },
- {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Le mot de cette leçon est الأَذَان. C'est l'appel à la prière. Il annonce que l'heure de la prière est arrivée.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.504,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.284,
-    "d": 0.2
-   },
-   {
-    "mot": "mot",
-    "t": 1.364,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.564,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 1.724,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 1.944,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.344,
-    "d": 0.2
-   },
-   {
-    "mot": "الأَذَان",
-    "t": 2.731,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.867,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.035,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.075,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 4.195,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.395,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.455,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 4.575,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 5.595,
-    "d": 0.2
-   },
-   {
-    "mot": "annonce",
-    "t": 5.835,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 6.135,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 6.275,
-    "d": 0.2
-   },
-   {
-    "mot": "heure",
-    "t": 6.415,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 6.555,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 6.695,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 6.815,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 7.255,
-    "d": 0.2
-   },
-   {
-    "mot": "arrivée.",
-    "t": 7.375,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    64349
+    11609,
+    23667
    ],
    [
     true,
-    65549,
-    85616
+    24867,
+    63912
    ],
    [
     false,
-    92816,
-    188518
+    71112,
+    91103
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.855,
-  "entendu": "Deuxième partie, le mot de cette leçon est Al-Adhan, c'est l'appel à la prière. Il annonce que l'heure de la prière est arrivée."
- },
- {
-  "id": "t03p1",
-  "scene": 3,
-  "texte": "Écoute, puis répète : الأَذَان.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Écoute,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 0.727,
-    "d": 0.2
-   },
-   {
-    "mot": "répète",
-    "t": 1.007,
-    "d": 0.2
-   },
-   {
-    "mot": "الأَذَان",
-    "t": 1.947,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    39528
-   ],
-   [
-    true,
-    46728,
-    66796
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.783,
-  "entendu": "Écoute, puis répète Al-Adhan."
- },
- {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "Encore une fois : الأَذَان.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Encore",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.302,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "الأَذَان",
-    "t": 1.244,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    22668
-   ],
-   [
-    true,
-    29868,
-    49935
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.081,
-  "entendu": "Encore une fois ?"
+  "duree": 3.796,
+  "entendu": "C'est Allah Subhanahu wa Ta'al qui nous les demande."
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Qui doit faire cet appel ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Qui",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 0.205,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 0.445,
-    "d": 0.2
-   },
-   {
-    "mot": "cet",
-    "t": 0.805,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 1.005,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    36117
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.505,
-  "entendu": "Qui doit faire cet appel ?"
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Dans les mosquées, il est obligatoire. Et aussi dans les groupes qui se retrouvent régulièrement pour prier.",
+  "texte": "Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en entier.",
   "silence": 0.7,
   "mots": [
    {
@@ -810,608 +777,78 @@
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 0.167,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquées,",
-    "t": 0.307,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.087,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.147,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire.",
-    "t": 1.287,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 1.987,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 2.907,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.167,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.387,
-    "d": 0.2
-   },
-   {
-    "mot": "groupes",
-    "t": 3.527,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 3.907,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 4.007,
-    "d": 0.2
-   },
-   {
-    "mot": "retrouvent",
-    "t": 4.167,
-    "d": 0.2
-   },
-   {
-    "mot": "régulièrement",
-    "t": 4.607,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 5.187,
-    "d": 0.2
-   },
-   {
-    "mot": "prier.",
-    "t": 5.387,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    141771
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.907,
-  "entendu": "Dans les mosquées, il est obligatoire et aussi dans les groupes qui se retrouvent régulièrement pour prier."
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Et l'homme qui prie tout seul ? S'il le fait, c'est bien.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "homme",
-    "t": 0.242,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.382,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 0.632,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 0.802,
-    "d": 0.2
-   },
-   {
-    "mot": "seul",
-    "t": 0.902,
-    "d": 0.2
-   },
-   {
-    "mot": "S'",
-    "t": 1.702,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.122,
-    "d": 0.2
-   },
-   {
     "mot": "le",
-    "t": 2.222,
+    "t": 0.145,
     "d": 0.2
    },
    {
-    "mot": "fait,",
-    "t": 2.382,
+    "mot": "Coran,",
+    "t": 0.285,
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 2.722,
+    "mot": "Dieu",
+    "t": 0.985,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 2.862,
+    "mot": "dit",
+    "t": 1.105,
     "d": 0.2
    },
    {
-    "mot": "bien.",
-    "t": 2.962,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    77798
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.242,
-  "entendu": "Et l'homme qui prit tout seul, s'il le fait, c'est bien."
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
+    "mot": "que",
+    "t": 1.385,
     "d": 0.2
    },
    {
-    "mot": "y",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.24,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 0.28,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.52,
-    "d": 0.2
-   },
-   {
-    "mot": "second",
-    "t": 0.68,
-    "d": 0.2
-   },
-   {
-    "mot": "appel,",
-    "t": 0.92,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 1.94,
-    "d": 0.2
-   },
-   {
-    "mot": "court,",
-    "t": 2.16,
-    "d": 0.2
-   },
-   {
-    "mot": "juste",
-    "t": 3.04,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 3.18,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.44,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 3.6,
-    "d": 0.2
-   },
-   {
-    "mot": "Nous",
-    "t": 4.74,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.84,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 4.98,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.28,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.38,
-    "d": 0.2
-   },
-   {
-    "mot": "fin.",
-    "t": 5.46,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    139198
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.8,
-  "entendu": "Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Peut-on appeler en avance ?",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Peut",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.193,
-    "d": 0.2
-   },
-   {
-    "mot": "appeler",
-    "t": 0.293,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 0.593,
-    "d": 0.2
-   },
-   {
-    "mot": "avance",
-    "t": 0.693,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    31514
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.313,
-  "entendu": "Peut-on appeler en avance ?"
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Non. On attend l'heure de la prière. Il y a une seule exception : la prière de l'aube.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Non.",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 0.857,
-    "d": 0.2
-   },
-   {
-    "mot": "attend",
-    "t": 0.997,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.237,
-    "d": 0.2
-   },
-   {
-    "mot": "heure",
-    "t": 1.457,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.577,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.697,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 1.817,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.697,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 2.837,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.957,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.037,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 3.257,
-    "d": 0.2
-   },
-   {
-    "mot": "exception",
-    "t": 3.457,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.637,
+    "mot": "chaque",
+    "t": 1.545,
     "d": 0.2
    },
    {
     "mot": "prière",
-    "t": 4.757,
+    "t": 1.805,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 5.197,
+    "mot": "a",
+    "t": 2.425,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 5.337,
+    "mot": "son",
+    "t": 2.565,
     "d": 0.2
    },
    {
-    "mot": "aube.",
-    "t": 5.457,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    140436
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.851,
-  "entendu": "Non. On attend l'heure de la prière. Il y a une seule exception. La prière de l'aube."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Pour elle, on peut appeler plus tôt, dans le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
+    "mot": "heure.",
+    "t": 2.725,
     "d": 0.2
    },
    {
-    "mot": "elle,",
-    "t": 0.19,
+    "mot": "Écoute",
+    "t": 3.165,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.47,
+    "mot": "ce",
+    "t": 3.415,
     "d": 0.2
    },
    {
-    "mot": "peut",
-    "t": 0.49,
-    "d": 0.2
-   },
-   {
-    "mot": "appeler",
-    "t": 0.63,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 0.91,
-    "d": 0.2
-   },
-   {
-    "mot": "tôt,",
-    "t": 1.11,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.39,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.75,
-    "d": 0.2
-   },
-   {
-    "mot": "dernier",
-    "t": 1.87,
-    "d": 0.2
-   },
-   {
-    "mot": "sixième",
-    "t": 2.15,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.63,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.77,
-    "d": 0.2
-   },
-   {
-    "mot": "nuit.",
-    "t": 2.91,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 3.63,
-    "d": 0.2
-   },
-   {
-    "mot": "coupe",
-    "t": 3.77,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.03,
-    "d": 0.2
-   },
-   {
-    "mot": "nuit",
-    "t": 4.17,
+    "mot": "verset",
+    "t": 3.665,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 4.33,
+    "t": 4.665,
     "d": 0.2
    },
    {
-    "mot": "six",
-    "t": 4.49,
-    "d": 0.2
-   },
-   {
-    "mot": "parts,",
-    "t": 4.67,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.97,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 5.45,
-    "d": 0.2
-   },
-   {
-    "mot": "prend",
-    "t": 5.57,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.73,
-    "d": 0.2
-   },
-   {
-    "mot": "dernière,",
-    "t": 5.87,
-    "d": 0.2
-   },
-   {
-    "mot": "juste",
-    "t": 6.67,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 6.99,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 7.23,
-    "d": 0.2
-   },
-   {
-    "mot": "aube.",
-    "t": 7.43,
+    "mot": "entier.",
+    "t": 4.805,
     "d": 0.2
    }
   ],
@@ -1419,17 +856,473 @@
    [
     false,
     0,
-    185511
+    130204
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.73,
-  "entendu": "Pour elle, on peut appeler plus tôt dans le dernier sixième de la nuit. On coupe la nuit en six parts et on prend la dernière, juste avant l'aube."
+  "duree": 5.425,
+  "entendu": "Dans le Coran, Dieu dit que chaque prière à son heure écoute se verser en entier."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "As-tu compris ? La prière est obligatoire, et chaque prière se fait à son heure.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "As",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.134,
+    "d": 0.2
+   },
+   {
+    "mot": "compris",
+    "t": 0.274,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 1.334,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.434,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.814,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire,",
+    "t": 1.954,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.574,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 3.134,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 3.354,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.774,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 3.914,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.094,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.174,
+    "d": 0.2
+   },
+   {
+    "mot": "heure.",
+    "t": 4.314,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    115736
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.822,
+  "entendu": "As-tu compris ? La prière est obligatoire et chaque prière se fait à son heure."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "leurs",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "noms,",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.812,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.152,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre",
+    "t": 1.292,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.512,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.672,
+    "d": 0.2
+   },
+   {
+    "mot": "journée.",
+    "t": 1.792,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute,",
+    "t": 2.912,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 4.072,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 4.112,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.652,
+    "d": 0.2
+   },
+   {
+    "mot": "moi.",
+    "t": 4.852,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128041
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.335,
+  "entendu": "Voici leur nom dans l'ordre de la journée. Écoute, puis répète après moi."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "À l'aube, c'est الصُّبْح.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "aube,",
+    "t": 0.292,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.852,
+    "d": 0.2
+   },
+   {
+    "mot": "الصُّبْح",
+    "t": 1.126,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    25830
+   ],
+   [
+    true,
+    27030,
+    42169
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.757,
+  "entendu": "A l'aube, c'est pas souper."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Au milieu du jour, c'est الظُّهْر.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.364,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 0.584,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.244,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.624,
+    "d": 0.2
+   },
+   {
+    "mot": "الظُّهْر",
+    "t": 1.879,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    43899
+   ],
+   [
+    true,
+    45099,
+    60125
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.505,
+  "entendu": "Au milieu du jour, c'est l'avore."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "L'après-midi, c'est العَصْر.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "midi,",
+    "t": 0.304,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.904,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.064,
+    "d": 0.2
+   },
+   {
+    "mot": "العَصْر",
+    "t": 1.442,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33418
+   ],
+   [
+    true,
+    34618,
+    50436
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.102,
+  "entendu": "L'après-midi, c'est Alain's."
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Au coucher du soleil, c'est المَغْرِب.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 0.157,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.457,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil,",
+    "t": 0.577,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.177,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.497,
+    "d": 0.2
+   },
+   {
+    "mot": "المَغْرِب",
+    "t": 1.746,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    40711
+   ],
+   [
+    true,
+    41911,
+    61426
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.559,
+  "entendu": "Au coucher du soleil, c'est Al-Maghrum."
+ },
+ {
+  "id": "t05p5",
+  "scene": 5,
+  "texte": "Et la nuit, c'est العِشَاء.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 0.269,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.969,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.069,
+    "d": 0.2
+   },
+   {
+    "mot": "العِشَاء",
+    "t": 1.378,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    31864
+   ],
+   [
+    true,
+    33064,
+    50018
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.084,
+  "entendu": "et la nuit, c'est à l'aïcha."
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie : les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muezzin.",
+  "texte": "Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube.",
   "silence": 0.6,
   "mots": [
    {
@@ -1444,616 +1337,67 @@
    },
    {
     "mot": "les",
-    "t": 1.267,
+    "t": 1.247,
     "d": 0.2
    },
    {
-    "mot": "phrases,",
-    "t": 1.367,
+    "mot": "prières",
+    "t": 1.327,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 2.267,
+    "mot": "du",
+    "t": 1.707,
     "d": 0.2
    },
    {
-    "mot": "par",
-    "t": 2.407,
+    "mot": "jour.",
+    "t": 1.867,
     "d": 0.2
    },
    {
-    "mot": "une.",
-    "t": 2.607,
+    "mot": "La",
+    "t": 2.747,
     "d": 0.2
    },
    {
-    "mot": "Tu",
-    "t": 3.227,
+    "mot": "première",
+    "t": 2.847,
     "d": 0.2
    },
    {
-    "mot": "vas",
-    "t": 3.327,
+    "mot": "est",
+    "t": 3.147,
     "d": 0.2
    },
    {
-    "mot": "entendre",
-    "t": 3.467,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 4.007,
-    "d": 0.2
-   },
-   {
-    "mot": "vraie",
-    "t": 4.167,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 4.467,
-    "d": 0.2
-   },
-   {
-    "mot": "humaine.",
-    "t": 4.627,
-    "d": 0.2
-   },
-   {
-    "mot": "Celui",
-    "t": 5.547,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 5.867,
-    "d": 0.2
-   },
-   {
-    "mot": "appelle",
-    "t": 5.987,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 6.247,
+    "mot": "الصُّبْح",
+    "t": 3.595,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 6.347,
+    "t": 4.583,
     "d": 0.2
    },
    {
     "mot": "prière",
-    "t": 6.447,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 6.927,
-    "d": 0.2
-   },
-   {
-    "mot": "appelle",
-    "t": 7.087,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 7.267,
-    "d": 0.2
-   },
-   {
-    "mot": "muezzin.",
-    "t": 7.517,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    195045
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.127,
-  "entendu": "Troisième partie, les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muetsine."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "اللَّهُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 0.432,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 0.864,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 1.295,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    41455
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.727,
-  "entendu": "الله أكبر والله أكبر"
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Cela veut dire : Dieu est le plus Grand. On le dit deux fois.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Cela",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 0.212,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 0.432,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 0.852,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.592,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.932,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.032,
-    "d": 0.2
-   },
-   {
-    "mot": "Grand.",
-    "t": 2.212,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 3.052,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.292,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 3.432,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 3.572,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 3.752,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    102730
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.28,
-  "entendu": "Cela veut dire « Dieu est le plus grand ». On le dit deux fois."
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 5,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 0.153,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 0.853,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 1.285,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 1.717,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 2.149,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    13276
-   ],
-   [
-    true,
-    20476,
-    61931
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.58,
-  "entendu": "Attends. Allahu akbar wa allahu akbar."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Ensuite viennent deux phrases que tu connais déjà. Tu les as apprises dans la leçon trois.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Ensuite",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "viennent",
-    "t": 0.441,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 0.641,
-    "d": 0.2
-   },
-   {
-    "mot": "phrases",
-    "t": 0.961,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.241,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.501,
-    "d": 0.2
-   },
-   {
-    "mot": "connais",
-    "t": 1.621,
-    "d": 0.2
-   },
-   {
-    "mot": "déjà.",
-    "t": 1.841,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.901,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.941,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 3.101,
-    "d": 0.2
-   },
-   {
-    "mot": "apprises",
-    "t": 3.221,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.721,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.841,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 3.981,
-    "d": 0.2
-   },
-   {
-    "mot": "trois.",
-    "t": 4.231,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    116671
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.861,
-  "entendu": "Ensuite, viennent deux phrases que tu connais déjà. Tu les as apprises dans la leçon 3."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "أَشْهَدُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "أَنْ",
-    "t": 0.315,
-    "d": 0.2
-   },
-   {
-    "mot": "لَا",
-    "t": 0.63,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَٰهَ",
-    "t": 0.944,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَّا",
-    "t": 1.259,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 1.574,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    45329
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.889,
-  "entendu": "أشهد أن لا إله إلا الله"
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Je témoigne qu'il n'y a d'autre divinité que Dieu.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Je",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "témoigne",
-    "t": 0.143,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 0.623,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.783,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.843,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 1.003,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.043,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 1.123,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 1.373,
-    "d": 0.2
-   },
-   {
-    "mot": "divinité",
-    "t": 1.623,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.143,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 2.303,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65685
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.737,
-  "entendu": "Je témoigne qu'il n'y a d'autres divinités que Dieu."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "أَشْهَدُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "أَنَّ",
-    "t": 0.413,
-    "d": 0.2
-   },
-   {
-    "mot": "مُحَمَّدًا",
-    "t": 0.826,
-    "d": 0.2
-   },
-   {
-    "mot": "رَسُولُ",
-    "t": 1.239,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 1.652,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    49547
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.064,
-  "entendu": "أشهد أن محمدا رسول الله"
- },
- {
-  "id": "t07p4",
-  "scene": 7,
-  "texte": "Je témoigne que مُحَمَّد est le Messager de Dieu.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Je",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "témoigne",
-    "t": 0.146,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.606,
-    "d": 0.2
-   },
-   {
-    "mot": "مُحَمَّد",
-    "t": 1.144,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.058,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.138,
-    "d": 0.2
-   },
-   {
-    "mot": "Messager",
-    "t": 2.258,
+    "t": 4.683,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.698,
+    "t": 5.003,
     "d": 0.2
    },
    {
-    "mot": "Dieu.",
-    "t": 2.858,
+    "mot": "l'",
+    "t": 5.123,
+    "d": 0.2
+   },
+   {
+    "mot": "aube.",
+    "t": 5.243,
     "d": 0.2
    }
   ],
@@ -2061,415 +1405,132 @@
    [
     false,
     0,
-    26257
+    85080
    ],
    [
     true,
-    27457,
-    47149
+    86280,
+    101419
    ],
    [
     false,
-    48349,
-    78191
+    108619,
+    132074
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.258,
-  "entendu": "Je témoigne que Mohamed est le messager de Dieu."
+  "duree": 5.503,
+  "entendu": "Troisième partie, les prières du jour. La première est, la prière de l'aube."
  },
  {
-  "id": "t07p5",
-  "scene": 7,
-  "texte": "On dit chaque phrase deux fois.",
-  "silence": 0.9,
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. Le temps de la prière commence.",
+  "silence": 1,
   "mots": [
    {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 0.162,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 0.342,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 0.602,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.002,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 1.242,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    39883
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.662,
-  "entendu": "on dit chaque phrase deux fois."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Comment fait le muezzin pour ces deux témoignages ?",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Comment",
+    "mot": "Il",
     "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "fait",
-    "t": 0.314,
+    "t": 0.149,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.594,
+    "mot": "encore",
+    "t": 0.409,
     "d": 0.2
    },
    {
-    "mot": "muezzin",
-    "t": 0.844,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 1.414,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 1.754,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.974,
-    "d": 0.2
-   },
-   {
-    "mot": "témoignages",
-    "t": 2.274,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    75696
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.154,
-  "entendu": "Comment fait le muetzin pour ces deux témoignages ?"
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "La première fois, à voix basse. Puis il les reprend, à voix haute.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "première",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "fois,",
-    "t": 0.48,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.86,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 1.24,
-    "d": 0.2
-   },
-   {
-    "mot": "basse.",
-    "t": 1.38,
+    "mot": "nuit.",
+    "t": 0.669,
     "d": 0.2
    },
    {
     "mot": "Puis",
-    "t": 2.32,
+    "t": 1.689,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 2.66,
+    "mot": "une",
+    "t": 2.009,
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 3.16,
+    "mot": "première",
+    "t": 2.269,
     "d": 0.2
    },
    {
-    "mot": "reprend,",
-    "t": 3.32,
+    "mot": "lumière",
+    "t": 2.609,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 3.72,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 4.16,
-    "d": 0.2
-   },
-   {
-    "mot": "haute.",
-    "t": 4.3,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    112319
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.68,
-  "entendu": "la première fois à voix basse, puis il les reprend à voix haute."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.159,
-    "d": 0.2
-   },
-   {
-    "mot": "pourquoi,",
-    "t": 0.219,
+    "mot": "apparaît",
+    "t": 2.969,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.459,
+    "t": 3.529,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.629,
+    "d": 0.2
+   },
+   {
+    "mot": "ciel,",
+    "t": 3.749,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 4.089,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 0.679,
+    "t": 4.589,
     "d": 0.2
    },
    {
-    "mot": "appel,",
-    "t": 0.779,
+    "mot": "est.",
+    "t": 4.769,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 1.519,
+    "mot": "Le",
+    "t": 5.889,
     "d": 0.2
    },
    {
-    "mot": "entends",
-    "t": 1.739,
+    "mot": "temps",
+    "t": 6.249,
     "d": 0.2
    },
    {
-    "mot": "chaque",
-    "t": 2.059,
-    "d": 0.2
-   },
-   {
-    "mot": "témoignage",
-    "t": 2.279,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.919,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 3.059,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    81570
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.399,
-  "entendu": "C'est pourquoi dans l'appel, tu entends chaque témoignage deux fois."
- },
- {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Maintenant, on invite les gens.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Maintenant,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.814,
-    "d": 0.2
-   },
-   {
-    "mot": "invite",
-    "t": 0.914,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.214,
-    "d": 0.2
-   },
-   {
-    "mot": "gens.",
-    "t": 1.434,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    41617
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.734,
-  "entendu": "Maintenant, on invite les gens."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "حَيَّ عَلَى الصَّلَاةِ.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "حَيَّ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَى",
-    "t": 0.473,
-    "d": 0.2
-   },
-   {
-    "mot": "الصَّلَاةِ",
-    "t": 0.947,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    34089
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.42,
-  "entendu": "هيا على الصلاة"
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Venez à la prière ! On le dit deux fois.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Venez",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.256,
+    "mot": "de",
+    "t": 6.509,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 0.436,
+    "t": 6.629,
     "d": 0.2
    },
    {
     "mot": "prière",
-    "t": 0.516,
+    "t": 6.749,
     "d": 0.2
    },
    {
-    "mot": "On",
-    "t": 1.356,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.476,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.616,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.756,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 1.936,
+    "mot": "commence.",
+    "t": 7.109,
     "d": 0.2
    }
   ],
@@ -2477,95 +1538,165 @@
    [
     false,
     0,
-    55104
+    185485
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.296,
-  "entendu": "Venez à la prière, on le dit deux fois."
+  "duree": 7.729,
+  "entendu": "Il fait encore nuit, puis une première lumière apparaît dans le ciel, vers l'Est. Le temps de la prière commence."
  },
  {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "حَيَّ عَلَى الفَلَاحِ.",
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Il se termine quand il fait bien clair, et que le bord du soleil va se montrer.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "حَيَّ",
+    "mot": "Il",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "عَلَى",
-    "t": 0.468,
+    "mot": "se",
+    "t": 0.127,
     "d": 0.2
    },
    {
-    "mot": "الفَلَاحِ",
-    "t": 0.935,
+    "mot": "termine",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.747,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.867,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.047,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 1.247,
+    "d": 0.2
+   },
+   {
+    "mot": "clair,",
+    "t": 1.407,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.847,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.367,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.487,
+    "d": 0.2
+   },
+   {
+    "mot": "bord",
+    "t": 2.607,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.807,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 2.967,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 3.367,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.507,
+    "d": 0.2
+   },
+   {
+    "mot": "montrer.",
+    "t": 3.667,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    true,
+    false,
     0,
-    33671
+    100967
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.403,
-  "entendu": "حي على الفلاح"
+  "duree": 4.207,
+  "entendu": "Il se termine quand il fait bien clair et que le bord du soleil va se montrer."
  },
  {
-  "id": "t09p4",
-  "scene": 9,
-  "texte": "Venez au succès ! On le dit aussi deux fois.",
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Mais le mieux, c'est de prier au début.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Venez",
+    "mot": "Mais",
     "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.208,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux,",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.768,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.928,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.968,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 1.068,
     "d": 0.2
    },
    {
     "mot": "au",
-    "t": 0.333,
+    "t": 1.448,
     "d": 0.2
    },
    {
-    "mot": "succès",
-    "t": 0.533,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.513,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.613,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.733,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 1.913,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.133,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 2.373,
+    "mot": "début.",
+    "t": 1.548,
     "d": 0.2
    }
   ],
@@ -2573,17 +1704,17 @@
    [
     false,
     0,
-    66541
+    48186
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.773,
-  "entendu": "Venez au succès, on le dit aussi deux fois."
+  "duree": 2.008,
+  "entendu": "Mais le mieux, c'est de prier au début."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Pour la prière de l'aube, on ajoute ici ces mots, deux fois.",
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Pour les deux prières suivantes, on regarde l'ombre. Voici un exemple, pour bien comprendre.",
   "silence": 0.5,
   "mots": [
    {
@@ -2592,63 +1723,73 @@
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.139,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 0.279,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.659,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.799,
-    "d": 0.2
-   },
-   {
-    "mot": "aube,",
-    "t": 0.939,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.539,
-    "d": 0.2
-   },
-   {
-    "mot": "ajoute",
-    "t": 1.599,
-    "d": 0.2
-   },
-   {
-    "mot": "ici",
-    "t": 1.959,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 2.159,
-    "d": 0.2
-   },
-   {
-    "mot": "mots,",
-    "t": 2.379,
+    "mot": "les",
+    "t": 0.149,
     "d": 0.2
    },
    {
     "mot": "deux",
-    "t": 2.639,
+    "t": 0.309,
     "d": 0.2
    },
    {
-    "mot": "fois.",
-    "t": 3.199,
+    "mot": "prières",
+    "t": 0.509,
+    "d": 0.2
+   },
+   {
+    "mot": "suivantes,",
+    "t": 0.849,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.609,
+    "d": 0.2
+   },
+   {
+    "mot": "regarde",
+    "t": 1.649,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.969,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre.",
+    "t": 2.209,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 3.049,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.309,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple,",
+    "t": 3.429,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.889,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 4.289,
+    "d": 0.2
+   },
+   {
+    "mot": "comprendre.",
+    "t": 4.529,
     "d": 0.2
    }
   ],
@@ -2656,56 +1797,262 @@
    [
     false,
     0,
-    87338
+    124048
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.639,
-  "entendu": "Pour la prière de l'aube, on ajoute ici ces mots deux fois."
+  "duree": 5.169,
+  "entendu": "Pour les deux prières suivantes, on regarde l'ombre. Voici un exemple pour bien comprendre."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ.",
-  "silence": 0.8,
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre.",
+  "silence": 0.7,
   "mots": [
    {
-    "mot": "الصَّلَاةُ",
+    "mot": "Imagine",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "خَيْرٌ",
-    "t": 0.484,
+    "mot": "un",
+    "t": 0.286,
     "d": 0.2
    },
    {
-    "mot": "مِنَ",
-    "t": 0.968,
+    "mot": "bâton",
+    "t": 0.526,
     "d": 0.2
    },
    {
-    "mot": "النَّوْمِ",
-    "t": 1.452,
+    "mot": "planté",
+    "t": 0.846,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.306,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.406,
+    "d": 0.2
+   },
+   {
+    "mot": "sol.",
+    "t": 1.526,
+    "d": 0.2
+   },
+   {
+    "mot": "Avec",
+    "t": 2.226,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.486,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil,",
+    "t": 2.686,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.486,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 3.606,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.766,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre.",
+    "t": 3.926,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    true,
+    false,
     0,
-    46450
+    104774
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.935,
-  "entendu": "الصلاة خير من النوم"
+  "duree": 4.366,
+  "entendu": "Imagine un bâton planté dans le sol, avec le soleil, il fait une ombre."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "La prière vaut mieux que le sommeil.",
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte.",
   "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 0.528,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.968,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 1.028,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.468,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 1.568,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "haut.",
+    "t": 1.868,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 2.728,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre",
+    "t": 2.948,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.208,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 3.348,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 3.528,
+    "d": 0.2
+   },
+   {
+    "mot": "courte.",
+    "t": 3.808,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103401
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.308,
+  "entendu": "Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Ensuite, le soleil descend, et l'ombre grandit.",
+  "silence": 2.4,
+  "mots": [
+   {
+    "mot": "Ensuite,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.745,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 0.885,
+    "d": 0.2
+   },
+   {
+    "mot": "descend,",
+    "t": 1.265,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.625,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.145,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre",
+    "t": 2.305,
+    "d": 0.2
+   },
+   {
+    "mot": "grandit.",
+    "t": 2.525,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74511
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.105,
+  "entendu": "Ensuite, le soleil descend et l'ombre grandit."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "La deuxième prière est الظُّهْر, la prière du milieu du jour.",
+  "silence": 0.5,
   "mots": [
    {
     "mot": "La",
@@ -2713,33 +2060,53 @@
     "d": 0.2
    },
    {
+    "mot": "deuxième",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
     "mot": "prière",
-    "t": 0.135,
+    "t": 0.399,
     "d": 0.2
    },
    {
-    "mot": "vaut",
-    "t": 0.675,
+    "mot": "est",
+    "t": 0.859,
     "d": 0.2
    },
    {
-    "mot": "mieux",
-    "t": 0.915,
+    "mot": "الظُّهْر",
+    "t": 1.221,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 1.095,
+    "mot": "la",
+    "t": 2.147,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 1.315,
+    "mot": "prière",
+    "t": 2.275,
     "d": 0.2
    },
    {
-    "mot": "sommeil.",
-    "t": 1.455,
+    "mot": "du",
+    "t": 2.695,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 2.815,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.055,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 3.235,
     "d": 0.2
    }
   ],
@@ -2747,18 +2114,249 @@
    [
     false,
     0,
-    52684
+    28107
+   ],
+   [
+    true,
+    29307,
+    44333
+   ],
+   [
+    false,
+    51533,
+    88203
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.195,
-  "entendu": "La prière vaut mieux que le sommeil."
+  "duree": 3.675,
+  "entendu": "La deuxième prière est la prière du milieu du jour."
  },
  {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "On ne dit cette phrase pour aucune autre prière.",
-  "silence": 0.7,
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Le soleil est tout en haut. Dès qu'il commence à descendre, l'ombre commence à grandir. C'est l'heure de prier.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.79,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.93,
+    "d": 0.2
+   },
+   {
+    "mot": "haut.",
+    "t": 1.11,
+    "d": 0.2
+   },
+   {
+    "mot": "Dès",
+    "t": 2.07,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.33,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.43,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 2.51,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.77,
+    "d": 0.2
+   },
+   {
+    "mot": "descendre,",
+    "t": 2.97,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.01,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre",
+    "t": 4.07,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 4.27,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.57,
+    "d": 0.2
+   },
+   {
+    "mot": "grandir.",
+    "t": 4.77,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 5.71,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.91,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.99,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 6.11,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.21,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 6.35,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    166087
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.92,
+  "entendu": "Le soleil est tout en haut. Dès qu'il commence à descendre, l'ombre commence à grandir. C'est l'heure de prier."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Ce temps se termine quand l'ombre a grandi de la taille du bâton.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 0.3,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "termine",
+    "t": 0.64,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.08,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.22,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre",
+    "t": 1.4,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.6,
+    "d": 0.2
+   },
+   {
+    "mot": "grandi",
+    "t": 1.68,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.04,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.24,
+    "d": 0.2
+   },
+   {
+    "mot": "taille",
+    "t": 2.38,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.66,
+    "d": 0.2
+   },
+   {
+    "mot": "bâton.",
+    "t": 2.78,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76330
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.18,
+  "entendu": "Ce temps se termine quand l'ombre a grandi de la taille du bâton."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "On ne compte donc pas la petite ombre du milieu du jour.",
+  "silence": 0.9,
   "mots": [
    {
     "mot": "On",
@@ -2771,250 +2369,53 @@
     "d": 0.2
    },
    {
-    "mot": "dit",
-    "t": 0.242,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 0.382,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 0.542,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.962,
-    "d": 0.2
-   },
-   {
-    "mot": "aucune",
-    "t": 1.382,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 1.702,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 1.902,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    60997
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.542,
-  "entendu": "On ne dit cette phrase pour aucune autre prière."
- },
- {
-  "id": "t10p4",
-  "scene": 10,
-  "texte": "Notre muezzin ne dit donc pas cette phrase dans son appel.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Notre",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "muezzin",
-    "t": 0.25,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.996,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.256,
+    "mot": "compte",
+    "t": 0.262,
     "d": 0.2
    },
    {
     "mot": "donc",
-    "t": 1.416,
+    "t": 0.522,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 1.536,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 1.796,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 2.016,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.376,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 2.556,
-    "d": 0.2
-   },
-   {
-    "mot": "appel.",
-    "t": 2.716,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    76224
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.176,
-  "entendu": "Notre muhézine ne dit donc pas cette phrase dans son appel."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
-  "texte": "L'appel se termine comme il a commencé.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 0.172,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.432,
-    "d": 0.2
-   },
-   {
-    "mot": "termine",
-    "t": 0.572,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 1.072,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.232,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.372,
-    "d": 0.2
-   },
-   {
-    "mot": "commencé.",
-    "t": 1.472,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    50714
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.113,
-  "entendu": "L'appel se termine comme il a commencé."
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "اللَّهُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 0.432,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 0.864,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 1.295,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    41455
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.727,
-  "entendu": "الله أكبر والله أكبر"
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Puis vient la dernière phrase.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Puis",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "vient",
-    "t": 0.19,
+    "t": 0.762,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 0.49,
+    "t": 1.122,
     "d": 0.2
    },
    {
-    "mot": "dernière",
-    "t": 0.63,
+    "mot": "petite",
+    "t": 1.282,
     "d": 0.2
    },
    {
-    "mot": "phrase.",
-    "t": 0.85,
+    "mot": "ombre",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 2.142,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 2.522,
     "d": 0.2
    }
   ],
@@ -3022,56 +2423,257 @@
    [
     false,
     0,
-    35435
+    70597
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.476,
-  "entendu": "Puis vient la dernière phrase."
+  "duree": 2.942,
+  "entendu": "On ne compte donc pas la petite ombre du milieu du jour."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 0.8,
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Et en été ?",
+  "silence": 0.5,
   "mots": [
    {
-    "mot": "لَا",
+    "mot": "Et",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "إِلَٰهَ",
-    "t": 0.351,
+    "mot": "en",
+    "t": 0.32,
     "d": 0.2
    },
    {
-    "mot": "إِلَّا",
-    "t": 0.702,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 1.053,
+    "mot": "été",
+    "t": 0.46,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    true,
+    false,
     0,
-    33688
+    20151
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.404,
-  "entendu": "لا إله إلا الله"
+  "duree": 0.84,
+  "entendu": "Et en été..."
  },
  {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "Il n'y a d'autre divinité que Dieu.",
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "En été, il est recommandé de prier un peu plus tard, quand l'ombre a grandi d'un quart du bâton.",
   "silence": 0.7,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "été,",
+    "t": 0.183,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.803,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.863,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandé",
+    "t": 0.963,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.503,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 1.603,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.043,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 2.183,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.283,
+    "d": 0.2
+   },
+   {
+    "mot": "tard,",
+    "t": 2.443,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 2.803,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.383,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.783,
+    "d": 0.2
+   },
+   {
+    "mot": "grandi",
+    "t": 3.883,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.223,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.423,
+    "d": 0.2
+   },
+   {
+    "mot": "quart",
+    "t": 4.523,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.723,
+    "d": 0.2
+   },
+   {
+    "mot": "bâton.",
+    "t": 4.883,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128234
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.343,
+  "entendu": "En été, il est recommandé de prier un peu plus tard quand l'ombre a grandi d'un quart du bâton."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Un quart, c'est un petit morceau : quatre quarts font un bâton entier.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "quart,",
+    "t": 0.183,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.643,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.683,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.723,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 0.843,
+    "d": 0.2
+   },
+   {
+    "mot": "morceau",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 1.903,
+    "d": 0.2
+   },
+   {
+    "mot": "quarts",
+    "t": 2.283,
+    "d": 0.2
+   },
+   {
+    "mot": "font",
+    "t": 2.643,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.803,
+    "d": 0.2
+   },
+   {
+    "mot": "bâton",
+    "t": 3.003,
+    "d": 0.2
+   },
+   {
+    "mot": "entier.",
+    "t": 3.323,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95681
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.987,
+  "entendu": "un quart, c'est un petit morceau. Quatre quarts font un bâton entier."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Il existe aussi d'autres avis sur ce point.",
+  "silence": 0.9,
   "mots": [
    {
     "mot": "Il",
@@ -3079,43 +2681,43 @@
     "d": 0.2
    },
    {
-    "mot": "n'",
-    "t": 0.141,
+    "mot": "existe",
+    "t": 0.138,
     "d": 0.2
    },
    {
-    "mot": "y",
-    "t": 0.241,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.321,
+    "mot": "aussi",
+    "t": 0.498,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 0.321,
+    "t": 0.718,
     "d": 0.2
    },
    {
-    "mot": "autre",
-    "t": 0.571,
+    "mot": "autres",
+    "t": 0.878,
     "d": 0.2
    },
    {
-    "mot": "divinité",
-    "t": 0.821,
+    "mot": "avis",
+    "t": 1.058,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 1.241,
+    "mot": "sur",
+    "t": 1.398,
     "d": 0.2
    },
    {
-    "mot": "Dieu.",
-    "t": 1.381,
+    "mot": "ce",
+    "t": 1.618,
+    "d": 0.2
+   },
+   {
+    "mot": "point.",
+    "t": 1.778,
     "d": 0.2
    }
   ],
@@ -3123,202 +2725,72 @@
    [
     false,
     0,
-    41297
+    53080
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.721,
-  "entendu": "Il n'y a d'autres divinités que Dieu."
+  "duree": 2.212,
+  "entendu": "Il existe aussi d'autres avis sur ce point."
  },
  {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Attention : cette dernière phrase, on la dit une seule fois.",
-  "silence": 0.9,
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "La troisième prière est العَصْر, la prière de l'après-midi.",
+  "silence": 0.5,
   "mots": [
    {
-    "mot": "Attention",
+    "mot": "La",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "cette",
-    "t": 1.213,
+    "mot": "troisième",
+    "t": 0.146,
     "d": 0.2
    },
    {
-    "mot": "dernière",
-    "t": 1.333,
+    "mot": "prière",
+    "t": 0.506,
     "d": 0.2
    },
    {
-    "mot": "phrase,",
-    "t": 1.653,
+    "mot": "est",
+    "t": 1.166,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 2.493,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.743,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 2.813,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.033,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 3.393,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 3.613,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    95830
-   ]
-  ],
-  "liaisons_absentes": [
-   "dit‿une"
-  ],
-  "duree": 3.993,
-  "entendu": "Attention, cette dernière phrase, on l'a dit une seule fois."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.048,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.528,
-    "d": 0.2
-   },
-   {
-    "mot": "Voici",
-    "t": 1.288,
-    "d": 0.2
-   },
-   {
-    "mot": "maintenant",
-    "t": 1.528,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.888,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 2.048,
-    "d": 0.2
-   },
-   {
-    "mot": "complet,",
-    "t": 2.308,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 2.728,
+    "mot": "العَصْر",
+    "t": 1.696,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.148,
+    "t": 2.748,
     "d": 0.2
    },
    {
-    "mot": "voix",
-    "t": 3.388,
+    "mot": "prière",
+    "t": 2.848,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.548,
-    "d": 0.2
-   },
-   {
-    "mot": "notre",
-    "t": 3.688,
-    "d": 0.2
-   },
-   {
-    "mot": "muezzin.",
-    "t": 3.938,
-    "d": 0.2
-   },
-   {
-    "mot": "Installe",
-    "t": 5.128,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 5.568,
-    "d": 0.2
-   },
-   {
-    "mot": "bien,",
-    "t": 5.648,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.928,
-    "d": 0.2
-   },
-   {
-    "mot": "suis",
-    "t": 6.248,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 6.408,
-    "d": 0.2
-   },
-   {
-    "mot": "phrases",
-    "t": 6.528,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 6.748,
+    "t": 3.228,
     "d": 0.2
    },
    {
     "mot": "l'",
-    "t": 6.908,
+    "t": 3.328,
     "d": 0.2
    },
    {
-    "mot": "écran.",
-    "t": 6.968,
+    "mot": "après",
+    "t": 3.408,
+    "d": 0.2
+   },
+   {
+    "mot": "midi.",
+    "t": 3.528,
     "d": 0.2
    }
   ],
@@ -3326,22 +2798,1351 @@
    [
     false,
     0,
-    175882
+    39504
+   ],
+   [
+    true,
+    40704,
+    56522
+   ],
+   [
+    false,
+    63722,
+    96192
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.328,
-  "entendu": "Quatrième partie. Voici maintenant l'appel complet avec la voix de notre muetzine. Installe-toi bien et suie les phrases à l'écran."
+  "duree": 4.008,
+  "entendu": "La troisième prière est Alas, la prière de l'après-midi."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Son temps commence quand celui de la prière précédente se termine. L'une finit, et l'autre commence.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Son",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 0.224,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 0.444,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.864,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 1.144,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.464,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.684,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.804,
+    "d": 0.2
+   },
+   {
+    "mot": "précédente",
+    "t": 2.164,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.784,
+    "d": 0.2
+   },
+   {
+    "mot": "termine.",
+    "t": 2.924,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 3.904,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.104,
+    "d": 0.2
+   },
+   {
+    "mot": "finit,",
+    "t": 4.204,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.664,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.244,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 5.364,
+    "d": 0.2
+   },
+   {
+    "mot": "commence.",
+    "t": 5.484,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    147933
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.164,
+  "entendu": "son temps commence quand celui de la prière précédente se termine. L'une finit et l'autre commence."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Il se termine quand l'ombre a grandi de deux fois la taille du bâton.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "termine",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.658,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "ombre",
+    "t": 0.918,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.098,
+    "d": 0.2
+   },
+   {
+    "mot": "grandi",
+    "t": 1.178,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.478,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.678,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 1.938,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.138,
+    "d": 0.2
+   },
+   {
+    "mot": "taille",
+    "t": 2.258,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.478,
+    "d": 0.2
+   },
+   {
+    "mot": "bâton.",
+    "t": 2.598,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71959
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.998,
+  "entendu": "Il se termine quand l'ombre a grandi de deux fois la taille du bâton."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Il existe un autre avis, celui de مَالِك : ce temps dure tant que le soleil ne pâlit pas. Pâlir, c'est devenir moins brillant.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.118,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "avis,",
+    "t": 0.958,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 1.518,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.658,
+    "d": 0.2
+   },
+   {
+    "mot": "مَالِك",
+    "t": 2.188,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.207,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 3.38,
+    "d": 0.2
+   },
+   {
+    "mot": "dure",
+    "t": 3.6,
+    "d": 0.2
+   },
+   {
+    "mot": "tant",
+    "t": 4.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.16,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.32,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 4.44,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.82,
+    "d": 0.2
+   },
+   {
+    "mot": "pâlit",
+    "t": 4.96,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 5.24,
+    "d": 0.2
+   },
+   {
+    "mot": "Pâlir,",
+    "t": 5.96,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 6.56,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.78,
+    "d": 0.2
+   },
+   {
+    "mot": "devenir",
+    "t": 6.84,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 7.08,
+    "d": 0.2
+   },
+   {
+    "mot": "brillant.",
+    "t": 7.38,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51319
+   ],
+   [
+    true,
+    52519,
+    69778
+   ],
+   [
+    false,
+    76978,
+    190073
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.92,
+  "entendu": "Il existe un autre avis, celui de « Malik ». Ce temps dure tant que le soleil ne palit pas. Palir, c'est devenir moins brillant."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.566,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.846,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 1.946,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.426,
+    "d": 0.2
+   },
+   {
+    "mot": "soir.",
+    "t": 2.566,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 3.586,
+    "d": 0.2
+   },
+   {
+    "mot": "quatrième",
+    "t": 3.786,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 4.306,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.826,
+    "d": 0.2
+   },
+   {
+    "mot": "المَغْرِب",
+    "t": 5.315,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    126350
+   ],
+   [
+    true,
+    127550,
+    147065
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.128,
+  "entendu": "Quatrième partie, les prières du soir. La quatrième prière est... Almarun."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Son temps, c'est le coucher du soleil.",
+  "silence": 1.8,
+  "mots": [
+   {
+    "mot": "Son",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "temps,",
+    "t": 0.203,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.703,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.923,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.963,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 1.043,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.423,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil.",
+    "t": 1.543,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49999
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.083,
+  "entendu": "Son temps, c'est le coucher du soleil."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Quand le soleil se cache, cette prière est obligatoire, et on ne la retarde pas. On la fait donc tout de suite.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.658,
+    "d": 0.2
+   },
+   {
+    "mot": "cache,",
+    "t": 0.838,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.618,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.738,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.178,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire,",
+    "t": 2.318,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.958,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.598,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.718,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.858,
+    "d": 0.2
+   },
+   {
+    "mot": "retarde",
+    "t": 3.958,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 4.318,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 5.178,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.318,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 5.438,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 5.598,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 5.838,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.018,
+    "d": 0.2
+   },
+   {
+    "mot": "suite.",
+    "t": 6.178,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    159316
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.638,
+  "entendu": "Quand le soleil se cache, cette prière est obligatoire et on ne la retarde pas. On la fait donc tout de suite."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "La cinquième prière est العِشَاء, la prière de la nuit.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cinquième",
+    "t": 0.133,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 0.573,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.033,
+    "d": 0.2
+   },
+   {
+    "mot": "العِشَاء",
+    "t": 1.428,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.435,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.605,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.045,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.165,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 3.285,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33075
+   ],
+   [
+    true,
+    34275,
+    51229
+   ],
+   [
+    false,
+    58429,
+    87485
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.645,
+  "entendu": "La cinquième prière est Al-Aisha, la prière de la nuit."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Après le coucher du soleil, il reste une lueur rouge dans le ciel. Il faut attendre qu'elle disparaisse.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Après",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.292,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 0.472,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.772,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil,",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.772,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 1.832,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.072,
+    "d": 0.2
+   },
+   {
+    "mot": "lueur",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "rouge",
+    "t": 2.572,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.832,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.012,
+    "d": 0.2
+   },
+   {
+    "mot": "ciel.",
+    "t": 3.112,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.992,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 4.032,
+    "d": 0.2
+   },
+   {
+    "mot": "attendre",
+    "t": 4.212,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 4.632,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 4.772,
+    "d": 0.2
+   },
+   {
+    "mot": "disparaisse.",
+    "t": 4.832,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135871
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.661,
+  "entendu": "Après le coucher du soleil, il reste une lueur rouge dans le ciel. Il faut attendre qu'elle disparaisse."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Quand il n'y a plus de rouge, le temps de la prière commence.",
+  "silence": 1.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.379,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.519,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.539,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.599,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.759,
+    "d": 0.2
+   },
+   {
+    "mot": "rouge,",
+    "t": 0.939,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.779,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 1.979,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.279,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.399,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.539,
+    "d": 0.2
+   },
+   {
+    "mot": "commence.",
+    "t": 2.879,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86381
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.599,
+  "entendu": "Quand il n'y a plus de rouge, le temps de la prière commence."
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Tu as une occupation, ou une excuse ? Tu peux attendre jusqu'à la fin du premier tiers de la nuit. On coupe la nuit en trois parts, et on prend la première.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "occupation,",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.882,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.682,
+    "d": 0.2
+   },
+   {
+    "mot": "excuse",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.182,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 3.422,
+    "d": 0.2
+   },
+   {
+    "mot": "attendre",
+    "t": 3.582,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 4.022,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.182,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.362,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 4.442,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.602,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 4.852,
+    "d": 0.2
+   },
+   {
+    "mot": "tiers",
+    "t": 5.162,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.362,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.542,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 5.662,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 6.442,
+    "d": 0.2
+   },
+   {
+    "mot": "coupe",
+    "t": 6.542,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.842,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit",
+    "t": 7.002,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 7.162,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 7.342,
+    "d": 0.2
+   },
+   {
+    "mot": "parts,",
+    "t": 7.522,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.882,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 8.442,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 8.562,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 8.722,
+    "d": 0.2
+   },
+   {
+    "mot": "première.",
+    "t": 8.842,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    228258
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.511,
+  "entendu": "Tu as une occupation ou une excuse. Tu peux attendre jusqu'à la fin du 1er tiers de la nuit. On coupe la nuit en trois parts et on prend la première."
+ },
+ {
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Mais il vaut mieux prier tout au début.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.259,
+    "d": 0.2
+   },
+   {
+    "mot": "vaut",
+    "t": 0.479,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux",
+    "t": 0.699,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 0.839,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 1.399,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 1.559,
+    "d": 0.2
+   },
+   {
+    "mot": "début.",
+    "t": 1.739,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52939
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.206,
+  "entendu": "mais il vaut mieux prier tout au début."
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Cinquième partie. Quand on est prêt à prier, on fait le second appel. Il s'appelle الإِقَامَة.",
+  "texte": "Encore un conseil pour le soir : ne dors pas avant d'avoir fait cette prière. Ce n'est pas bien vu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.345,
+    "d": 0.2
+   },
+   {
+    "mot": "conseil",
+    "t": 0.485,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.885,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.025,
+    "d": 0.2
+   },
+   {
+    "mot": "soir",
+    "t": 1.165,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.225,
+    "d": 0.2
+   },
+   {
+    "mot": "dors",
+    "t": 2.325,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.585,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.865,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.085,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 3.225,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 3.365,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 3.605,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.765,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 4.765,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.945,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.005,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.105,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 5.245,
+    "d": 0.2
+   },
+   {
+    "mot": "vu.",
+    "t": 5.445,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137390
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.725,
+  "entendu": "Encore un conseil pour le soir. Ne dors pas avant d'avoir fait cette prière. Ce n'est pas bien vu."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Et après la prière, évite de discuter sans raison sérieuse.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.423,
+    "d": 0.2
+   },
+   {
+    "mot": "prière,",
+    "t": 0.603,
+    "d": 0.2
+   },
+   {
+    "mot": "évite",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.863,
+    "d": 0.2
+   },
+   {
+    "mot": "discuter",
+    "t": 2.043,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.623,
+    "d": 0.2
+   },
+   {
+    "mot": "raison",
+    "t": 2.843,
+    "d": 0.2
+   },
+   {
+    "mot": "sérieuse.",
+    "t": 3.143,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92221
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.843,
+  "entendu": "Et après la prière, évite de discuter sans raison sérieuse."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Cinquième",
-    "t": 0.058,
+    "t": 0.0,
     "d": 0.2
    },
    {
@@ -3350,533 +4151,63 @@
     "d": 0.2
    },
    {
-    "mot": "Quand",
-    "t": 1.418,
+    "mot": "Reprenons",
+    "t": 1.378,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.538,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.698,
-    "d": 0.2
-   },
-   {
-    "mot": "prêt",
+    "mot": "la",
     "t": 1.818,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 2.018,
+    "mot": "journée,",
+    "t": 1.918,
     "d": 0.2
    },
    {
-    "mot": "prier,",
-    "t": 2.138,
+    "mot": "du",
+    "t": 2.238,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 2.998,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 3.098,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.238,
-    "d": 0.2
-   },
-   {
-    "mot": "second",
-    "t": 3.338,
-    "d": 0.2
-   },
-   {
-    "mot": "appel.",
-    "t": 3.618,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 4.518,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 4.598,
-    "d": 0.2
-   },
-   {
-    "mot": "appelle",
-    "t": 4.778,
-    "d": 0.2
-   },
-   {
-    "mot": "الإِقَامَة",
-    "t": 5.335,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    126843
-   ],
-   [
-    true,
-    128043,
-    148700
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.196,
-  "entendu": "Cinquième partie. Quand on est prêt à prier, on fait le second appel. Il s'appelle Al Ekram."
- },
- {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Écoute, puis répète : الإِقَامَة.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Écoute,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 0.727,
-    "d": 0.2
-   },
-   {
-    "mot": "répète",
-    "t": 1.007,
-    "d": 0.2
-   },
-   {
-    "mot": "الإِقَامَة",
-    "t": 1.947,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    39528
-   ],
-   [
-    true,
-    46728,
-    67385
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.808,
-  "entendu": "Écoute, puis répète, à l'écrame."
- },
- {
-  "id": "t14p0",
-  "scene": 14,
-  "texte": "L'homme doit le faire, même quand il prie seul. C'est une obligation pour lui.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "homme",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 0.34,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.58,
-    "d": 0.2
-   },
-   {
-    "mot": "faire,",
-    "t": 0.74,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 1.7,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 2.02,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.3,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 2.55,
-    "d": 0.2
-   },
-   {
-    "mot": "seul.",
-    "t": 2.82,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.96,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.0,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "obligation",
-    "t": 4.28,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 4.76,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 5.1,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    131518
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.48,
-  "entendu": "L'homme doit le faire, même quand il prit seul, c'est une obligation pour lui."
- },
- {
-  "id": "t14p1",
-  "scene": 14,
-  "texte": "Et la femme ? Si elle le fait, c'est bien.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.136,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.276,
-    "d": 0.2
-   },
-   {
-    "mot": "Si",
-    "t": 0.996,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 1.356,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.516,
-    "d": 0.2
-   },
-   {
-    "mot": "fait,",
-    "t": 1.696,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 2.336,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.496,
-    "d": 0.2
-   },
-   {
-    "mot": "bien.",
-    "t": 2.576,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    69014
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.876,
-  "entendu": "et la femme, si elle le fait, c'est bien."
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "Si elle ne le fait pas, on ne lui reproche rien.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 0.188,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.288,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.408,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.508,
-    "d": 0.2
-   },
-   {
-    "mot": "pas,",
-    "t": 0.688,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.328,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.408,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 1.508,
-    "d": 0.2
-   },
-   {
-    "mot": "reproche",
-    "t": 1.628,
-    "d": 0.2
-   },
-   {
-    "mot": "rien.",
-    "t": 2.048,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    59224
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.468,
-  "entendu": "Si elle ne le fait pas, on ne lui reproche rien."
- },
- {
-  "id": "t15p0",
-  "scene": 15,
-  "texte": "Cette fois, on dit chaque phrase une seule fois. Sauf une : Dieu est le plus Grand. Celle-là, on la dit deux fois, au début et à la fin. Écoute.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Cette",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "fois,",
-    "t": 0.217,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.017,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.117,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 1.277,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 1.497,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.837,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 2.117,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 2.337,
-    "d": 0.2
-   },
-   {
-    "mot": "Sauf",
-    "t": 3.137,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.517,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 4.477,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.597,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.857,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 4.957,
-    "d": 0.2
-   },
-   {
-    "mot": "Grand.",
-    "t": 5.157,
-    "d": 0.2
-   },
-   {
-    "mot": "Celle",
-    "t": 6.097,
-    "d": 0.2
-   },
-   {
-    "mot": "là,",
-    "t": 6.297,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 6.877,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 7.127,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 7.217,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 7.337,
-    "d": 0.2
-   },
-   {
-    "mot": "fois,",
-    "t": 7.537,
+    "mot": "matin",
+    "t": 2.478,
     "d": 0.2
    },
    {
     "mot": "au",
-    "t": 8.257,
+    "t": 2.718,
     "d": 0.2
    },
    {
-    "mot": "début",
-    "t": 8.417,
+    "mot": "soir.",
+    "t": 2.898,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 8.657,
+    "mot": "Répète",
+    "t": 3.858,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 9.097,
+    "mot": "chaque",
+    "t": 4.238,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 9.177,
+    "mot": "nom",
+    "t": 4.398,
     "d": 0.2
    },
    {
-    "mot": "fin.",
-    "t": 9.257,
+    "mot": "avec",
+    "t": 4.678,
     "d": 0.2
    },
    {
-    "mot": "Écoute.",
-    "t": 10.057,
+    "mot": "moi.",
+    "t": 4.838,
     "d": 0.2
    }
   ],
@@ -3884,231 +4215,337 @@
    [
     false,
     0,
-    255829
+    125242
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 10.66,
-  "entendu": "Cette fois, on dit chaque phrase une seule fois, sauf une. Dieu est le plus grand. Celle-là, on l'a dit deux fois au début et à la fin. Écoute."
+  "duree": 5.218,
+  "entendu": "Cinquième partie. Reprenons la journée du matin au soir. Répète chaque nom avec moi."
  },
  {
-  "id": "t16p0",
-  "scene": 16,
-  "texte": "As-tu remarqué la phrase nouvelle ?",
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "C'est l'aube : الصُّبْح.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.228,
+    "d": 0.2
+   },
+   {
+    "mot": "aube",
+    "t": 0.348,
+    "d": 0.2
+   },
+   {
+    "mot": "الصُّبْح",
+    "t": 0.928,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15062
+   ],
+   [
+    true,
+    22262,
+    37401
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.558,
+  "entendu": "C'est l'aube. Pas souper."
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "C'est le milieu du jour : الظُّهْر.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.2,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.28,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 0.36,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.56,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.78,
+    "d": 0.2
+   },
+   {
+    "mot": "الظُّهْر",
+    "t": 1.54,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    29770
+   ],
+   [
+    true,
+    36970,
+    51996
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.167,
+  "entendu": "C'est le milieu du jour, la VOR."
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "C'est l'après-midi : العَصْر.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.228,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "midi",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "العَصْر",
+    "t": 1.248,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22763
+   ],
+   [
+    true,
+    29963,
+    45781
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.908,
+  "entendu": "C'est l'après-midi. À la race."
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "C'est le coucher du soleil : المَغْرِب.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.338,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 0.438,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 0.918,
+    "d": 0.2
+   },
+   {
+    "mot": "المَغْرِب",
+    "t": 1.678,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33083
+   ],
+   [
+    true,
+    40283,
+    59798
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.492,
+  "entendu": "C'est le coucher du soleil. Al-Maghrukh"
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "C'est la nuit : العِشَاء.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.212,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit",
+    "t": 0.332,
+    "d": 0.2
+   },
+   {
+    "mot": "العِشَاء",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15176
+   ],
+   [
+    true,
+    22376,
+    39330
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.639,
+  "entendu": "C'est la nuit à l'aïcha."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi.",
   "silence": 0.5,
   "mots": [
    {
-    "mot": "As",
+    "mot": "Dois",
     "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 0.153,
+    "t": 0.347,
     "d": 0.2
    },
    {
-    "mot": "remarqué",
-    "t": 0.313,
+    "mot": "planter",
+    "t": 0.447,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.773,
+    "mot": "un",
+    "t": 0.967,
     "d": 0.2
    },
    {
-    "mot": "phrase",
-    "t": 0.893,
+    "mot": "bâton",
+    "t": 1.127,
     "d": 0.2
    },
    {
-    "mot": "nouvelle",
-    "t": 1.113,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    41612
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.734,
-  "entendu": "As-tu remarqué la phrase nouvelle ?"
- },
- {
-  "id": "t16p1",
-  "scene": 16,
-  "texte": "قَدْ قَامَتِ الصَّلَاةُ.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "قَدْ",
-    "t": 0.0,
+    "mot": "dans",
+    "t": 1.527,
     "d": 0.2
    },
    {
-    "mot": "قَامَتِ",
-    "t": 0.422,
+    "mot": "ton",
+    "t": 1.707,
     "d": 0.2
    },
    {
-    "mot": "الصَّلَاةُ",
-    "t": 0.843,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    30363
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.265,
-  "entendu": "قد قامت الصلاب"
- },
- {
-  "id": "t16p2",
-  "scene": 16,
-  "texte": "Cela veut dire : le temps de la prière est venu. C'est le signal : la prière va commencer.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Cela",
-    "t": 0.0,
+    "mot": "jardin",
+    "t": 1.847,
     "d": 0.2
    },
    {
-    "mot": "veut",
-    "t": 0.232,
+    "mot": "Non,",
+    "t": 2.767,
     "d": 0.2
    },
    {
-    "mot": "dire",
-    "t": 0.452,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.272,
-    "d": 0.2
-   },
-   {
-    "mot": "temps",
-    "t": 1.372,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.652,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.832,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 1.972,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.512,
-    "d": 0.2
-   },
-   {
-    "mot": "venu.",
-    "t": 2.812,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.892,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.052,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.132,
-    "d": 0.2
-   },
-   {
-    "mot": "signal",
-    "t": 4.232,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.132,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 5.252,
-    "d": 0.2
-   },
-   {
-    "mot": "va",
-    "t": 5.752,
-    "d": 0.2
-   },
-   {
-    "mot": "commencer.",
-    "t": 5.932,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    164927
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.872,
-  "entendu": "Cela veut dire, le temps de la prière est venu. C'est le signal, la prière va commencer."
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "À toi. قَدْ قَامَتِ الصَّلَاةُ.",
-  "silence": 4,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
+    "mot": "rassure",
+    "t": 3.427,
     "d": 0.2
    },
    {
     "mot": "toi.",
-    "t": 0.153,
-    "d": 0.2
-   },
-   {
-    "mot": "قَدْ",
-    "t": 0.853,
-    "d": 0.2
-   },
-   {
-    "mot": "قَامَتِ",
-    "t": 1.275,
-    "d": 0.2
-   },
-   {
-    "mot": "الصَّلَاةُ",
-    "t": 1.697,
+    "t": 3.747,
     "d": 0.2
    }
   ],
@@ -4116,21 +4553,202 @@
    [
     false,
     0,
-    13276
-   ],
-   [
-    true,
-    20476,
-    50839
+    97608
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.118,
-  "entendu": "À tout à l'heure."
+  "duree": 4.067,
+  "entendu": "Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi."
  },
  {
-  "id": "t17p0",
-  "scene": 17,
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Beaucoup de mosquées donnent un calendrier, avec les heures de prière de ta ville.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Beaucoup",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquées",
+    "t": 0.552,
+    "d": 0.2
+   },
+   {
+    "mot": "donnent",
+    "t": 1.012,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.312,
+    "d": 0.2
+   },
+   {
+    "mot": "calendrier,",
+    "t": 1.412,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.052,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.852,
+    "d": 0.2
+   },
+   {
+    "mot": "heures",
+    "t": 3.092,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.432,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 3.592,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.032,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 4.132,
+    "d": 0.2
+   },
+   {
+    "mot": "ville.",
+    "t": 4.292,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114042
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.752,
+  "entendu": "Beaucoup de mosquées donnent un calendrier avec les heures de prière de ta ville."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Ces heures changent un peu chaque jour, car elles suivent le soleil. Maintenant, tu sais pourquoi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ces",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "heures",
+    "t": 0.23,
+    "d": 0.2
+   },
+   {
+    "mot": "changent",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.05,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 1.17,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 1.61,
+    "d": 0.2
+   },
+   {
+    "mot": "car",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "elles",
+    "t": 2.49,
+    "d": 0.2
+   },
+   {
+    "mot": "suivent",
+    "t": 2.65,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.05,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil.",
+    "t": 3.13,
+    "d": 0.2
+   },
+   {
+    "mot": "Maintenant,",
+    "t": 4.27,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.73,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 5.07,
+    "d": 0.2
+   },
+   {
+    "mot": "pourquoi.",
+    "t": 5.21,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138434
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.768,
+  "entendu": "Ces heures changent un peu chaque jour, car elles suivent le soleil. Maintenant tu sais pourquoi ?"
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -4167,9 +4785,9 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t17p1",
-  "scene": 17,
-  "texte": "Première question. Que veut dire le mot الأَذَان ?",
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Première question. Combien y a-t-il de prières obligatoires par jour ?",
   "silence": 4.0,
   "mots": [
    {
@@ -4179,163 +4797,148 @@
    },
    {
     "mot": "question.",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "Que",
-    "t": 1.191,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 1.271,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 1.411,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.611,
-    "d": 0.2
-   },
-   {
-    "mot": "mot",
-    "t": 1.731,
-    "d": 0.2
-   },
-   {
-    "mot": "الأَذَان",
-    "t": 2.144,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    50261
-   ],
-   [
-    true,
-    51461,
-    71528
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.98,
-  "entendu": "Première question. Que veut dire le mot ? Al-Adhan."
- },
- {
-  "id": "t17p2",
-  "scene": 17,
-  "texte": "L'appel à la prière.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.418,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.498,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 0.578,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    29722
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.238,
-  "entendu": "L'appel à la prière."
- },
- {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "Deuxième question. Combien de fois prononce-t-on la toute dernière phrase ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.484,
+    "t": 0.312,
     "d": 0.2
    },
    {
     "mot": "Combien",
-    "t": 1.564,
+    "t": 1.152,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 1.884,
+    "mot": "y",
+    "t": 1.451,
     "d": 0.2
    },
    {
-    "mot": "fois",
-    "t": 2.064,
-    "d": 0.2
-   },
-   {
-    "mot": "prononce",
-    "t": 2.304,
+    "mot": "a",
+    "t": 1.692,
     "d": 0.2
    },
    {
     "mot": "t",
-    "t": 2.824,
+    "t": 1.811,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 2.984,
+    "mot": "il",
+    "t": 1.911,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.072,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 2.252,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoires",
+    "t": 2.612,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 3.272,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 3.432,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90516
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.772,
+  "entendu": "Première question, combien y a-t-il de prières obligatoires par jour ?"
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Cinq.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Cinq.",
+    "t": 0.0,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    14028
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.585,
+  "entendu": "Cinq."
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Deuxième question. Comment s'appelle la prière de l'aube ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.104,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.524,
+    "d": 0.2
+   },
+   {
+    "mot": "Comment",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.124,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 2.344,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.064,
+    "t": 2.544,
     "d": 0.2
    },
    {
-    "mot": "toute",
-    "t": 3.204,
+    "mot": "prière",
+    "t": 2.744,
     "d": 0.2
    },
    {
-    "mot": "dernière",
-    "t": 3.424,
+    "mot": "de",
+    "t": 3.144,
     "d": 0.2
    },
    {
-    "mot": "phrase",
-    "t": 3.764,
+    "mot": "l'",
+    "t": 3.264,
+    "d": 0.2
+   },
+   {
+    "mot": "aube",
+    "t": 3.404,
     "d": 0.2
    }
   ],
@@ -4343,32 +4946,32 @@
    [
     false,
     0,
-    105209
+    87928
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.384,
-  "entendu": "Deuxième question, combien de fois prononce-t-on la toute dernière phrase ?"
+  "duree": 3.664,
+  "entendu": "Deuxième question, comment s'appelle la prière de l'aube ?"
  },
  {
-  "id": "t17p4",
-  "scene": 17,
-  "texte": "Une seule fois.",
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "C'est الصُّبْح.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Une",
+    "mot": "C'",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "seule",
-    "t": 0.201,
+    "mot": "est",
+    "t": 0.194,
     "d": 0.2
    },
    {
-    "mot": "fois.",
-    "t": 0.421,
+    "mot": "الصُّبْح",
+    "t": 0.481,
     "d": 0.2
    }
   ],
@@ -4376,22 +4979,27 @@
    [
     false,
     0,
-    17777
+    10339
+   ],
+   [
+    true,
+    11539,
+    26678
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.741,
-  "entendu": "une seule fois."
+  "duree": 1.112,
+  "entendu": "C'est Bassob."
  },
  {
-  "id": "t17p5",
-  "scene": 17,
-  "texte": "Troisième question. Quelle prière a une phrase en plus dans son appel ?",
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Troisième question. Quelle prière fait-on au coucher du soleil ?",
   "silence": 4.0,
   "mots": [
    {
     "mot": "Troisième",
-    "t": 0.022,
+    "t": 0.0,
     "d": 0.2
    },
    {
@@ -4401,52 +5009,42 @@
    },
    {
     "mot": "Quelle",
-    "t": 1.522,
+    "t": 0.712,
     "d": 0.2
    },
    {
     "mot": "prière",
-    "t": 1.702,
+    "t": 1.642,
     "d": 0.2
    },
    {
-    "mot": "a",
-    "t": 2.222,
+    "mot": "fait",
+    "t": 2.102,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 2.342,
+    "mot": "on",
+    "t": 2.282,
     "d": 0.2
    },
    {
-    "mot": "phrase",
-    "t": 2.462,
+    "mot": "au",
+    "t": 2.502,
     "d": 0.2
    },
    {
-    "mot": "en",
-    "t": 2.762,
+    "mot": "coucher",
+    "t": 2.662,
     "d": 0.2
    },
    {
-    "mot": "plus",
-    "t": 2.902,
+    "mot": "du",
+    "t": 2.962,
     "d": 0.2
    },
    {
-    "mot": "dans",
-    "t": 3.122,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 3.282,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 3.422,
+    "mot": "soleil",
+    "t": 3.102,
     "d": 0.2
    }
   ],
@@ -4454,37 +5052,32 @@
    [
     false,
     0,
-    93163
+    87403
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.882,
-  "entendu": "Troisième question, quelle prière a une phrase en plus dans son appel ?"
+  "duree": 3.642,
+  "entendu": "Troisième question, quel prière fait-on au coucher du soleil ?"
  },
  {
-  "id": "t17p6",
-  "scene": 17,
-  "texte": "Celle de l'aube.",
+  "id": "t16p6",
+  "scene": 16,
+  "texte": "C'est المَغْرِب.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Celle",
+    "mot": "C'",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 0.232,
+    "mot": "est",
+    "t": 0.194,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.412,
-    "d": 0.2
-   },
-   {
-    "mot": "aube.",
-    "t": 0.552,
+    "mot": "المَغْرِب",
+    "t": 0.481,
     "d": 0.2
    }
   ],
@@ -4492,16 +5085,21 @@
    [
     false,
     0,
-    22852
+    10339
+   ],
+   [
+    true,
+    11539,
+    31054
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.952,
-  "entendu": "celle de l'aube"
+  "duree": 1.294,
+  "entendu": "C'est Al-Maghrib."
  },
  {
-  "id": "t18p0",
-  "scene": 18,
+  "id": "t17p0",
+  "scene": 17,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -4553,54 +5151,44 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t18p1",
-  "scene": 18,
-  "texte": "Réécoute l'appel en entier, en suivant les phrases.",
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Apprends les cinq noms, dans l'ordre.",
   "silence": 0.5,
   "mots": [
    {
-    "mot": "Réécoute",
+    "mot": "Apprends",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.524,
-    "d": 0.2
-   },
-   {
-    "mot": "appel",
-    "t": 0.644,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 0.864,
-    "d": 0.2
-   },
-   {
-    "mot": "entier,",
-    "t": 0.964,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 1.984,
-    "d": 0.2
-   },
-   {
-    "mot": "suivant",
-    "t": 2.044,
-    "d": 0.2
-   },
-   {
     "mot": "les",
-    "t": 2.424,
+    "t": 0.513,
     "d": 0.2
    },
    {
-    "mot": "phrases.",
-    "t": 2.524,
+    "mot": "cinq",
+    "t": 0.513,
+    "d": 0.2
+   },
+   {
+    "mot": "noms,",
+    "t": 0.793,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.213,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.593,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre.",
+    "t": 1.733,
     "d": 0.2
    }
   ],
@@ -4608,17 +5196,17 @@
    [
     false,
     0,
-    74992
+    53581
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.125,
-  "entendu": "réécoute l'appel en entier, en suivant les phrases."
+  "duree": 2.233,
+  "entendu": "apprend les cinq noms dans l'ordre."
  },
  {
-  "id": "t18p2",
-  "scene": 18,
-  "texte": "Et apprends par cœur le second appel, petit à petit.",
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil.",
   "silence": 0.6,
   "mots": [
    {
@@ -4627,48 +5215,78 @@
     "d": 0.2
    },
    {
-    "mot": "apprends",
-    "t": 0.14,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 0.72,
-    "d": 0.2
-   },
-   {
-    "mot": "cœur",
-    "t": 0.72,
+    "mot": "regarde",
+    "t": 0.119,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 1.04,
+    "t": 0.439,
     "d": 0.2
    },
    {
-    "mot": "second",
-    "t": 1.26,
-    "d": 0.2
-   },
-   {
-    "mot": "appel,",
-    "t": 1.6,
-    "d": 0.2
-   },
-   {
-    "mot": "petit",
-    "t": 1.98,
+    "mot": "ciel",
+    "t": 0.639,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 2.52,
+    "t": 0.839,
     "d": 0.2
    },
    {
-    "mot": "petit.",
-    "t": 2.76,
+    "mot": "l'",
+    "t": 0.979,
+    "d": 0.2
+   },
+   {
+    "mot": "aube,",
+    "t": 1.119,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 1.399,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 1.699,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.899,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 2.099,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.459,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.799,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 2.899,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.199,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil.",
+    "t": 3.319,
     "d": 0.2
    }
   ],
@@ -4676,17 +5294,17 @@
    [
     false,
     0,
-    75841
+    91187
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.16,
-  "entendu": "et apprends par cœur le second appel, petit à petit."
+  "duree": 3.799,
+  "entendu": "et regarde le ciel à l'aube au milieu du jour et au coucher du soleil."
  },
  {
-  "id": "t18p3",
-  "scene": 18,
-  "texte": "Dans la leçon onze, nous commencerons enfin la prière elle-même.",
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Dans la leçon dix, tu apprendras l'appel à la prière.",
   "silence": 0.6,
   "mots": [
    {
@@ -4696,52 +5314,52 @@
    },
    {
     "mot": "la",
-    "t": 0.181,
+    "t": 0.22,
     "d": 0.2
    },
    {
     "mot": "leçon",
-    "t": 0.361,
+    "t": 0.38,
     "d": 0.2
    },
    {
-    "mot": "onze,",
-    "t": 0.611,
+    "mot": "dix,",
+    "t": 0.63,
     "d": 0.2
    },
    {
-    "mot": "nous",
-    "t": 1.341,
+    "mot": "tu",
+    "t": 1.34,
     "d": 0.2
    },
    {
-    "mot": "commencerons",
-    "t": 1.401,
+    "mot": "apprendras",
+    "t": 1.42,
     "d": 0.2
    },
    {
-    "mot": "enfin",
-    "t": 2.061,
+    "mot": "l'",
+    "t": 1.9,
+    "d": 0.2
+   },
+   {
+    "mot": "appel",
+    "t": 2.0,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.26,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.421,
+    "t": 2.34,
     "d": 0.2
    },
    {
-    "mot": "prière",
-    "t": 2.621,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 3.041,
-    "d": 0.2
-   },
-   {
-    "mot": "même.",
-    "t": 3.161,
+    "mot": "prière.",
+    "t": 2.42,
     "d": 0.2
    }
   ],
@@ -4749,16 +5367,16 @@
    [
     false,
     0,
-    84993
+    76295
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.541,
-  "entendu": "Dans la leçon 11, nous commencerons enfin la prière elle-même."
+  "duree": 3.179,
+  "entendu": "Dans la leçon 10, tu apprendras l'appel à la prière."
  },
  {
-  "id": "t18p4",
-  "scene": 18,
+  "id": "t17p4",
+  "scene": 17,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [
@@ -4794,12 +5412,12 @@
    },
    {
     "mot": "soin",
-    "t": 1.871,
+    "t": 1.891,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 2.192,
+    "t": 2.212,
     "d": 0.2
    },
    {

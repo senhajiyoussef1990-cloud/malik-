@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trentième leçon.",
+  "texte": "Bienvenue dans cette vingt-neuvième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Le pèlerin est prêt. Il arrive enfin devant la Ka'ba, la maison que l'on a construite pour adorer اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "texte": "Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Suivons-le, étape par étape.",
+  "texte": "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour.",
   "silence": 0.9
  },
  {
@@ -32,282 +32,324 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Comment s'appelle l'état du pèlerin ?",
+  "texte": "La zakat de la fin du jeûne, pour qui la donne-t-on ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "C'est الإِحْرَام.",
+  "texte": "Pour chaque personne de la famille.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Dans cet état, peut-on se parfumer ?",
+  "texte": "Et quel est le meilleur moment ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Non.",
+  "texte": "Le matin de la fête, à l'aube.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba.",
+  "texte": "Deuxième partie. Il y a deux voyages à La Mecque.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "S'il le peut, il l'embrasse, ou il la touche. Puis il tourne sept fois autour de la Ka'ba, qui reste à sa gauche.",
-  "silence": 0.6
+  "texte": "Le grand, à des jours précis de l'année : c'est الحَجّ.",
+  "silence": 0.7
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit : اللَّهُ أَكْبَرُ.",
-  "silence": 0.6
+  "texte": "Le petit, plus court, que l'on peut faire presque toute l'année : c'est العُمْرَة.",
+  "silence": 0.7
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "À la fin, il prie deux tours.",
-  "silence": 0.9
+  "texte": "Répète : الحَجّ.",
+  "silence": 3.0
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "العُمْرَة.",
+  "silence": 3.0
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Ensuite, il va à Safa, une petite colline. Il s'arrête, et il demande à Dieu ce qu'il veut.",
+  "texte": "Le grand pèlerinage est obligatoire une seule fois dans la vie, pour l'adulte qui le peut.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Puis il marche jusqu'à Marwa, l'autre colline, et il fait la même chose.",
+  "texte": "Pouvoir, qu'est-ce que cela veut dire ?",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Il fait sept trajets. Le premier commence à Safa, le dernier finit à Marwa.",
+  "texte": "La route est sûre, tu as assez d'argent pour le voyage, et tu es en bonne santé.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "S'il te manque une de ces choses, tu n'as rien à te reprocher.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage.",
+  "texte": "Troisième partie. Avant d'arriver à La Mecque, le pèlerin entre dans un état spécial.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Le huit du mois, tout le monde part à Mina, et y passe la nuit.",
-  "silence": 0.6
+  "texte": "Cela s'appelle الإِحْرَام.",
+  "silence": 0.7
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Le neuf, on va à Arafat.",
+  "texte": "À partir de ce moment, certaines choses lui sont interdites, jusqu'à la fin.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Le soir, on dort à Mouzdalifa.",
-  "silence": 0.6
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Et le dix, au matin, on revient à Mina.",
-  "silence": 0.9
+  "texte": "Répète : الإِحْرَام.",
+  "silence": 3.0
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Arafat est une grande plaine. C'est le cœur du pèlerinage.",
+  "texte": "On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits précis, selon la route par laquelle tu arrives.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "On prie, on demande pardon, et on reste là jusqu'au coucher du soleil.",
+  "texte": "On ne les dépasse pas sans être en état de pèlerin.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Puis on part vers Mouzdalifa. Là, on fait les prières du soir, on dort, et on prie l'aube.",
+  "texte": "Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Al Jouhfa.",
+  "silence": 0.6
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Quatrième partie. Le dixième jour est le jour de la fête, et il est bien rempli.",
+  "texte": "D'abord, on fait le grand lavage.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "À Mina, le pèlerin lance sept petits cailloux contre un pilier. À chaque caillou, il dit : اللَّهُ أَكْبَرُ.",
+  "texte": "Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Ce sont de tout petits cailloux, pas plus gros qu'un noyau de datte.",
+  "texte": "Riche ou pauvre, on ne voit plus la différence.",
   "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Ensuite, il sacrifie sa bête, s'il en a une. Il se rase la tête, et il retourne faire sept tours autour de la Ka'ba.",
+  "texte": "Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Après cela, il reste trois jours à Mina.",
+  "texte": "Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Chaque jour, l'après-midi, il lance sept cailloux contre chacun des trois piliers.",
-  "silence": 0.6
+  "texte": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ.",
+  "silence": 1.2
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Après le premier, puis après le deuxième, il s'arrête pour faire des invocations. Après le dernier, il s'en va.",
+  "texte": "Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici.",
   "silence": 0.6
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Celui qui est pressé peut partir après deux jours.",
-  "silence": 0.9
+  "texte": "Écoute encore, et répète : لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ.",
+  "silence": 7.0
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir.",
+  "texte": "إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ.",
+  "silence": 1.2
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "À toi : إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ.",
+  "silence": 7.0
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Sur le chemin du retour, il dit une très belle phrase. Écoute.",
+  "texte": "Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ.",
-  "silence": 1.2
+  "texte": "Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse.",
+  "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Nous revenons, nous nous repentons, nous adorons notre Seigneur, et nous Le louons.",
+  "texte": "Il ne se coupe ni les ongles, ni les cheveux.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Et la visite, العُمْرَة ? Elle est beaucoup plus simple. On se met en état de pèlerin, on fait les sept tours, puis Safa et Marwa.",
+  "texte": "La femme garde ses habits normaux et ses chaussures.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "L'homme se rase la tête, ou se coupe les cheveux. La femme coupe seulement un peu ses cheveux.",
+  "texte": "Mais elle laisse son visage et ses mains découverts.",
   "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Et c'est fini.",
-  "silence": 0.6
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "C'est une sunna très recommandée, au moins une fois dans la vie.",
+  "texte": "Pour le reste, les interdits sont les mêmes que pour l'homme.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Et si tu es malade, et que tu dois te raser la tête ? C'est permis.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Combien de tours fait-on autour de la Ka'ba ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Sept.",
-  "silence": 0.8
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Le neuvième jour, où est le pèlerin ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "À Arafat.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Entre quelles collines le pèlerin marche-t-il ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Entre Safa et Marwa.",
-  "silence": 0.8
+  "texte": "Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Raconte le chemin du pèlerin à une personne de ta famille, dans l'ordre.",
-  "silence": 0.6
+  "texte": "Première question. Combien de fois le grand pèlerinage est-il obligatoire ?",
+  "silence": 4.0
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Et écris une chose que tu aimerais demander à Dieu, là-bas.",
-  "silence": 0.6
+  "texte": "Une seule fois dans la vie.",
+  "silence": 0.8
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon trente et un, nous parlerons du sacrifice, et de la viande que l'on peut manger.",
-  "silence": 0.6
+  "texte": "Deuxième question. Comment s'appelle l'état du pèlerin ?",
+  "silence": 4.0
  },
  {
   "id": "t13p4",
   "scene": 13,
+  "texte": "C'est الإِحْرَام.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p5",
+  "scene": 13,
+  "texte": "Troisième question. Dans cet état, peut-on se parfumer ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t13p6",
+  "scene": 13,
+  "texte": "Non.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Réécoute la phrase du pèlerin, et apprends-la par cœur.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Et si tu connais une personne qui a fait le voyage, écoute son récit.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Dans la leçon trente, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

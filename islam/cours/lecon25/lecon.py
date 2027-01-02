@@ -1,85 +1,80 @@
 # Leçon 25. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 25, "Ramadan : qui ne jeûne pas, et comment rattraper"
-PLAN = ['Rappel', 'Ceux qui peuvent manger', 'Rattraper', 'Les jours interdits', 'Les nuits du Ramadan']
+NUMERO, TITRE = 25, "Le jeûne du Ramadan"
+PLAN = ['Rappel', "Qu'est-ce que le jeûne ?", 'Quand commence-t-il ?', 'Une journée de jeûne', 'Ce qui le casse, ou non']
 C = "رِسَالَة, chapitre 23, p. %s. " + B
-T = debut(25, "vingt-cinquième", "Ne pas jeûner,<br>et rattraper", "chapitre 23", [
- f"Tout le monde ne peut pas jeûner. Des règles simples existent pour ces personnes, par la bonté de {DIEU}.",
- "Qui a le droit de manger pendant le Ramadan ? Et que faire ensuite ? Voyons cela."]) + [
-rappel(25, "رِسَالَة, chapitre 23, p. 55", [
- ("Chaque jour, quand commence le jeûne ?", "À l'aube", "Chaque jour, à quel moment commence le jeûne ?", "À l'aube."),
- ("Le soir : attendre, ou manger tout de suite ?", "Tout de suite", "Le soir, quand le soleil est couché, faut-il attendre, ou manger tout de suite ?", "On mange tout de suite.")]),
-tb(2, "Le malade et le voyageur", C % 56, [
- cit(2, "وَمَنْ سَافَرَ سَفَرًا تُقْصَرُ فِيهِ الصَّلَاةُ<br>فَلَهُ أَنْ يُفْطِرَ", "wa man sâfara safaran touqsarou fîhi s-salâtou fa-lahou an youftir", "« Celui qui fait un voyage dans les conditions où les prières peuvent être abrégées, peut rompre le jeûne »"),
- pt(3, "« nous préférons qu'il jeûne »")], [
- "Deuxième partie. Qui peut ne pas jeûner ?",
- "D'abord, le malade. Il se soigne, et il refera ses jours quand il ira mieux.",
- "Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière.",
- "S'il a la force de jeûner, c'est mieux. Sinon, il mange, et il refera ses jours."]),
-tb(2, "La femme", C % "55-56", [
- cit(1, "وَإِذَا خَافَتِ الحَامِلُ عَلَى مَا فِي بَطْنِهَا أَفْطَرَتْ", "wa idhâ khâfati l-hâmilou ‘alâ mâ fî batnihâ aftarat", "« Si la femme enceinte a des craintes pour [la vie de] l'enfant »… « elle rompra le jeûne »"),
- pt(2, "Celle qui allaite, « si elle craint pour la santé » de l'enfant")], [
- "Une femme qui a ses règles ne jeûne pas. Elle refera ces jours plus tard.",
- "Une femme enceinte, si elle a peur pour son bébé, ne jeûne pas.",
- "Une femme qui allaite non plus, si elle a peur pour son enfant, et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre."]),
-tb(2, "La personne très âgée", C % 56, [
- cit(1, "وَيُسْتَحَبُّ لِلشَّيْخِ الكَبِيرِ إِذَا أَفْطَرَ أَنْ يُطْعِمَ", "wa youstahabbou li-ch-chaykhi l-kabîri idhâ aftara an yout‘im", "« Il est recommandé au vieillard très avancé en âge, quand il rompt son jeûne, de fournir ladite nourriture »"),
- pt(1, "« un mudd » de céréales « pour chaque jour »")], [
- "Une personne très âgée, qui n'a plus la force de jeûner, mange.",
- "Il lui est recommandé de nourrir un pauvre pour chaque jour. La mesure du livre s'appelle le moudd : c'est à peu près ce que contiennent deux mains réunies."]),
-tb(3, "Rattraper un jour", "Mot tiré du livre, رِسَالَة, chapitre 23, p. 55-56", [
- mot(1, "القَضَاء", "al-qadâ’", "rattraper"), pt(2, "1 jour manqué : 1 jour refait"), rep(4)], [
- "Troisième partie. Comment rattraper ?",
- ("Refaire un jour manqué, en arabe, c'est القَضَاء.", .7),
- "Un jour manqué, un jour refait, après le Ramadan.",
- "Fais-le avant le Ramadan suivant. Si tu as trop attendu, par négligence, tu refais ces jours, et tu nourris aussi un pauvre pour chacun.",
- ("Répète : القَضَاء.", 3.0)]),
-tb(3, "Manger exprès, sans raison", C % 57, [
- cit(1, "إِطْعَامُ سِتِّينَ مِسْكِينًا<br>لِكُلِّ مِسْكِينٍ مُدٌّ", "it‘âmou sittîna miskînan li-koulli miskînin moudd", "« nourrir soixante pauvres, à raison d'un mudd [de céréales] »"),
- pt(3, "ou « en jeûnant deux mois de suite »")], [
- "Et celui qui casse son jeûne exprès, sans aucune raison ? C'est une faute grave.",
- "Il refait ce jour, et il doit aussi réparer : nourrir soixante pauvres.",
- "C'est la réparation préférée dans l'école malikite. Celui qui le veut peut jeûner deux mois de suite à la place.",
- "Et il demande pardon à Dieu. Tu te souviens de la leçon quatre ? La porte du pardon reste ouverte."]),
-tb(4, "Les jours où l'on ne jeûne pas", C % 56, [
- cit(1, "وَلَا يَجُوزُ صِيَامُ يَوْمِ الفِطْرِ وَلَا يَوْمِ النَّحْرِ", "wa lâ yajoûzou siyâmou yawmi l-fitri wa lâ yawmi n-nahr", "« Il n'est pas permis de jeûner le jour de la fête de la rupture du jeûne, ni le jour des Sacrifices »")], [
- "Quatrième partie. Il y a des jours où il est interdit de jeûner.",
- "Ce sont les deux fêtes. Le jour de la fête, on mange, et on se réjouit.",
- "Après la fête du sacrifice, on ne jeûne pas non plus les deux jours suivants. Et le troisième, on ne choisit pas de le jeûner."]),
-tb(4, "Un jeûne en plus", C % 55, [
- cit(0, "وَإِنْ أَفْطَرَ سَاهِيًا فَلَا قَضَاءَ عَلَيْهِ", "wa in aftara sâhiyan fa-lâ qadâ’a ‘alayh", "« s'il a rompu le jeûne par simple oubli, il n'est tenu d'aucune compensation »")], [
- "On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire.",
- "Si tu manges par oubli un de ces jours, tu continues ton jeûne, et tu n'as rien à refaire.",
- "Mais si tu l'arrêtes exprès, tu refais ce jour."]),
-tb(5, "Prier la nuit", C % 57, [
- cit(0, "وَمَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا<br>غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ", "wa man qâma ramadâna îmânan wa htisâban ghoufira lahou mâ taqaddama min dhanbih", "Celui qui le fait « avec foi et en comptant sur la récompense divine, ses péchés [véniels] antérieurs lui seront remis »")], [
- "Cinquième partie. Le Ramadan, c'est aussi la nuit.",
- "Après la prière de la nuit, on fait des prières en plus. Aujourd'hui, on les appelle souvent les tarawih.",
- "Celui qui prie ces nuits avec foi, en espérant la récompense de Dieu, ses fautes passées lui sont pardonnées."], [["etoiles", 0]]),
-tb(5, "À la mosquée, ou chez soi", C % "57-58", [
- cit(0, "وَمَنْ شَاءَ قَامَ فِي بَيْتِهِ<br>وَهُوَ أَحْسَنُ لِمَنْ قَوِيَتْ نِيَّتُهُ وَحْدَهُ", "wa man châ’a qâma fî baytihi wa houwa ahsanou li-man qawiyat niyyatouhou wahdah", "« si l'on veut, on peut s'y livrer chez soi et cela est mieux pour celui dont le ferme propos se fortifie dans la solitude »"),
- pt(2, "« Après chaque groupe de deux rak'a-s, on doit prononcer le salut »")], [
- "On prie à la mosquée, avec un imam. On peut aussi prier chez soi, et c'est mieux pour celui qui a la volonté de le faire seul.",
- "Combien de tours ? Certains en font douze, d'autres vingt, d'autres trente-six. Tout cela est permis.",
- "On les fait deux par deux, avec le salut. Et on finit par la paire et l'impair, comme dans la leçon quinze."]),
-tb(5, "Bravo, tu as fait du chemin", "رِسَالَة, chapitres 1 à 23. " + B, [
- pt(0, "La foi"), pt(1, "Les ablutions et la prière"), pt(2, "Le jeûne")], [
- "Avec cette leçon, tu arrives à la moitié du livre.",
- "Tu as appris ce que croit un musulman. Tu sais te laver, prier, et jeûner.",
- "Sois fier de ce chemin, et remercie Dieu. La suite t'attend."]),
+T = debut(25, "vingt-cinquième", "Le jeûne du Ramadan", "chapitre 23", [
+ f"Pendant un mois, des millions de personnes ne mangent pas et ne boivent pas, du matin au soir. Elles le font pour {DIEU}.",
+ "Comment se passe une journée ? Que peut-on faire, et que faut-il éviter ? C'est la leçon d'aujourd'hui."]) + [
+rappel(25, "رِسَالَة, chapitre 21, p. 52", [
+ ("Prière pour le défunt : combien de fois اللَّهُ أَكْبَرُ ?", "Quatre", "Dans la prière pour le défunt, combien de fois dit-on اللَّهُ أَكْبَرُ ?", "Quatre fois."),
+ ("Y a-t-il une prosternation ?", "Non", "Y a-t-il une prosternation dans cette prière ?", "Non, on reste debout.")]),
+tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 23, p. 55", [
+ lig(1, "الصِّيَام", "as-siyâm", "Le jeûne", "ne pas manger, ne pas boire"),
+ lig(2, "رَمَضَان", "ramadân", "Le Ramadan", "le mois du jeûne"), rep(3)], [
+ "Deuxième partie. Jeûner, c'est s'arrêter de manger et de boire, de l'aube jusqu'au coucher du soleil.",
+ ("En arabe, on dit الصِّيَام.", .7),
+ ("Le mois du jeûne s'appelle رَمَضَان.", .7),
+ ("Répète : الصِّيَام.", 3.0), ("رَمَضَان.", 3.0)]),
+tb(2, "C'est une obligation", C % "55-56", [
+ cit(0, "وَصَوْمُ شَهْرِ رَمَضَانَ فَرِيضَةٌ", "wa sawmou chahri ramadâna farîda", "« Le jeûne du mois de Ramadan est une prescription à caractère d'obligation divine »"),
+ pt(1, "« Les impubères ne sont pas tenus du jeûne »")], [
+ "Le jeûne de ce mois est obligatoire pour l'adulte qui en a la santé.",
+ "Les enfants ne sont pas obligés. L'obligation commence quand ils deviennent grands, à la puberté."]),
+tb(3, "Regarder la lune", C % 55, [
+ cit(1, "يُصَامُ لِرُؤْيَةِ الهِلَالِ وَيُفْطَرُ لِرُؤْيَتِهِ", "yousâmou li-rou’yati l-hilâli wa youftarou li-rou’yatih", "« On commence le jeûne à la vue de la nouvelle lune »"),
+ pt(2, "« que le mois soit de trente ou de vingt-neuf jours »"),
+ pt(3, "Nuages : « on compte trente jours »")], [
+ "Troisième partie. Quel jour commence le Ramadan ?",
+ "On regarde le ciel. Quand on voit le fin croissant de la nouvelle lune, le jeûne commence. Et il finit de la même façon.",
+ "Le mois a donc vingt-neuf jours, ou trente.",
+ "S'il y a des nuages, on compte trente jours pour le mois d'avant.",
+ "Aujourd'hui, les mosquées de ton pays annoncent la date. Suis-les."], [["lune", 0]]),
+tb(3, "L'intention", C % 55, [
+ cit(1, "وَيُبَيِّتُ الصِّيَامَ فِي أَوَّلِهِ", "wa youbayyitou s-siyâma fî awwalih", "l'intention de jeûner « dès la première nuit de Ramadan ; mais cette intention n'est pas requise pour le reste du mois »")], [
+ "Avant de commencer, il faut l'intention. Tu te rappelles ? L'intention est dans le cœur.",
+ "La première nuit, tu décides de jeûner tout le mois, pour Dieu. Une seule fois suffit pour le mois entier.",
+ "Il existe un autre avis : d'autres écoles demandent une intention chaque nuit."]),
+tb(4, "Le matin et le soir", C % 55, [
+ geste(1, "وَمِنَ السُّنَّةِ<br>تَعْجِيلُ الفِطْرِ وَتَأْخِيرُ السَّحُورِ", "wa mina s-sounnati ta‘jîlou l-fitri wa ta’khîrou s-sahoûr", "« Que l'on fasse diligence pour rompre le jeûne »… prendre le repas de la nuit « le plus tard possible »")], [
+ "Quatrième partie. Voici une journée de jeûne.",
+ "À la fin de la nuit, on prend un repas. La sunna est de le prendre le plus tard possible, juste avant l'aube.",
+ "Quand l'aube arrive, on s'arrête. Et si tu n'es pas sûr que l'aube soit là, ne mange plus.",
+ "Le soir, dès que le soleil est couché, on mange sans attendre."], [["aube", 0], ["couchant", 3]]),
+tb(4, "Jeûner avec tout son corps", C % 57, [
+ cit(1, "وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ", "wa yanbaghî li-s-sâ’imi an yahfadha lisânahou wa jawârihah", "« Il convient que le jeûneur tienne sa langue et surveille ses gestes »")], [
+ "Le jeûne, ce n'est pas seulement le ventre.",
+ "Celui qui jeûne fait attention à sa langue : pas de mensonge, pas d'insulte, pas de moquerie.",
+ "Il fait aussi attention à ses gestes, et il respecte ce mois."]),
+tb(4, "Les époux", C % 57, [
+ pt(0, "Le jour : ni rapports, ni caresses, ni baisers de désir"),
+ pt(1, "« rien de cela ne lui est interdit pendant les nuits du Ramadan »")], [
+ "Pendant la journée, les époux s'abstiennent aussi des rapports, et de ce qui y mène.",
+ "La nuit, tout cela est permis."]),
+tb(5, "Ce qui ne casse pas le jeûne", C % 55, [
+ cit(1, "وَلَا بَأْسَ بِالسِّوَاكِ لِلصَّائِمِ<br>فِي جَمِيعِ نَهَارِهِ", "wa lâ ba’sa bi-s-siwâki li-s-sâ’imi fî jamî‘i nahârih", "Se nettoyer les dents « est permis pour le jeûneur durant toute la journée »"),
+ pt(2, "Vomir sans le vouloir : il « n'est pas tenu d'un jeûne compensatoire »")], [
+ "Cinquième partie. Qu'est-ce qui casse le jeûne, et qu'est-ce qui ne le casse pas ?",
+ "Se frotter les dents avec le bâton que l'on appelle siwak est permis toute la journée.",
+ "Si tu vomis sans le vouloir, ton jeûne reste bon. Mais si tu te fais vomir exprès, tu devras refaire ce jour."]),
+tb(5, "J'ai mangé sans y penser", C % 56, [
+ cit(1, "وَمَنْ أَفْطَرَ فِي نَهَارِ رَمَضَانَ نَاسِيًا<br>فَعَلَيْهِ القَضَاءُ فَقَطْ", "wa man aftara fî nahâri ramadâna nâsiyan fa-‘alayhi l-qadâ’ou faqat", "« Celui qui, par oubli, rompt le jeûne un jour de Ramadan est tenu de la compensation seulement »")], [
+ "Tu as oublié que tu jeûnais, et tu as bu un verre d'eau. Ce n'est pas un péché.",
+ "Tu t'arrêtes tout de suite, et tu continues ta journée sans manger. Après le Ramadan, tu refais ce jour.",
+ "Il existe un autre avis : pour d'autres écoles, ce jour reste bon, et on ne le refait pas."]),
 ] + fin(25, 5, "رِسَالَة, chapitre 23, p. 55-57", [
- ("Le voyageur est-il obligé de jeûner ?", "Non, il peut rattraper", "Le voyageur est-il obligé de jeûner ?", "Non. Il peut manger, et refaire ses jours."),
- ("Un jour manqué : combien de jours à refaire ?", "Un", "Pour un jour manqué, combien de jours faut-il refaire ?", "Un seul."),
- ("Jeûne-t-on le jour de la fête ?", "Non", "Peut-on jeûner le jour de la fête ?", "Non, c'est interdit.")],
- [("Compter les jours à rattraper", "Si tu as des jours à rattraper, compte-les, et écris-les."),
-  ("En choisir un, et commencer", "Puis choisis un premier jour, et commence.")],
- ("Chapitre 24 : la retraite à la mosquée", "Dans la leçon vingt-six, nous parlerons de ceux qui restent plusieurs jours à la mosquée, pour prier."), "رِسَالَة, chapitres 23 et 24, p. 55-59")
-SOURCES = sources("chapitre 23", ["وَكَذَلِكَ يُطْعِمُ مَنْ فَرَّطَ فِي قَضَاءِ رَمَضَانَ حَتَّى دَخَلَ عَلَيْهِ رَمَضَانُ آخَرُ", "وَإِنَّمَا الكَفَّارَةُ عَلَى مَنْ أَفْطَرَ مُتَعَمِّدًا", "وَكُلُّ ذَلِكَ وَاسِعٌ وَيُسَلِّمُ مِنْ كُلِّ رَكْعَتَيْنِ"])
-RELECTEUR = '''- **À vérifier en priorité** : la femme enceinte et celle qui allaite. Le livre : la première ne nourrit pas de pauvre (un autre avis dit que si), la seconde si. La leçon dit la règle du livre. Doivent-elles aussi refaire les jours ? La leçon ne le dit pas clairement pour elles.
-- Le malade : le livre en parle en une phrase (celui qui casse le jeûne par nécessité refait seulement le jour). La maladie qui ne guérit pas n'est pas dans le chapitre.
-- « À peu près ce que contiennent deux mains réunies » (le moudd) est ajouté par nous. Est-ce juste ?
-- La réparation : le livre cite aussi la libération d'un esclave. La leçon ne le dit pas.
-- Le quatrième jour de la fête du sacrifice : la leçon dit « on ne choisit pas de le jeûner ». Est-ce clair ?
-- Les nombres de tours la nuit (douze, vingt, trente-six) viennent du livre. Le mot « tarawih » vient de la note du traducteur.
-- « Sois fier de ce chemin, et remercie Dieu » est de nous.''' + REGLES
+ ("Quand commence le jeûne, chaque jour ?", "À l'aube", "Chaque jour, à quel moment commence le jeûne ?", "À l'aube."),
+ ("Quand finit-il ?", "Au coucher du soleil", "Et à quel moment finit-il ?", "Au coucher du soleil."),
+ ("Se frotter les dents : est-ce permis ?", "Oui", "Quand on jeûne, peut-on se frotter les dents avec le siwak ?", "Oui, toute la journée.")],
+ [("Essayer un jour de jeûne, si la santé le permet", "Si ta santé le permet, essaie de jeûner un jour."),
+  ("Ce jour-là, surveiller aussi sa langue", "Et ce jour-là, fais aussi attention à tes paroles.")],
+ ("Chapitre 23, suite : qui ne jeûne pas, et comment rattraper", "Dans la leçon vingt-six, nous verrons qui a le droit de ne pas jeûner, et comment rattraper un jour."), "رِسَالَة, chapitre 23, p. 55-58")
+SOURCES = sources("chapitre 23", ["وَإِنْ شَكَّ فِي الفَجْرِ فَلَا يَأْكُلْ", "وَمَنْ ذَرَعَهُ القَيْءُ فِي رَمَضَانَ فَلَا قَضَاءَ عَلَيْهِ"])
+RELECTEUR = '''- **À vérifier en priorité** : celui qui mange par oubli. Le livre demande de refaire le jour. La leçon l'enseigne, puis signale l'autre avis.
+- L'intention : une seule pour tout le mois, selon le livre. Faut-il dire qu'on la refait après une interruption (maladie, voyage, règles) ?
+- Le dentifrice : la leçon parle seulement du siwak, comme le livre.
+- Le jour du doute (jeûner « au cas où » avant que la lune soit confirmée) : le livre dit de ne pas le faire. La leçon n'en parle pas.
+- Le désir et ses conséquences exactes sur le jeûne sont dans le livre ; la leçon dit seulement que les époux s'abstiennent.
+- Celui qui est encore en état d'impureté à l'aube jeûne valablement : la leçon ne le dit pas. Faut-il l'ajouter ?
+- « Des millions de personnes », « suis les mosquées de ton pays » et « pas de mensonge, pas d'insulte, pas de moquerie » sont de nous.''' + REGLES

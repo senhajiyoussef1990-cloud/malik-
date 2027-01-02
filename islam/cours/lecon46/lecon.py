@@ -1,84 +1,79 @@
 # Leçon 46. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 46, "Les rêves, les jeux et la science"
-PLAN = ['Rappel', 'Les rêves', 'Bâiller et éternuer', 'Les jeux et les animaux', 'La science, et la fin du livre']
-C = "رِسَالَة, chapitre 45, p. %s. " + B
-T = debut(46, "quarante-sixième", "Les rêves, les jeux<br>et la science", "chapitre 45", [
- f"Voici la dernière leçon de ce livre. Nous remercions {DIEU}, qui nous a aidés à arriver jusqu'ici.",
- "Il nous reste quelques petites règles, et un très beau conseil."]) + [
-rappel(46, "رِسَالَة, chapitre 44, p. 134", [
+NUMERO, TITRE = 46, "Se soigner, et rester confiant"
+PLAN = ['Rappel', 'Se soigner', 'Le Coran et la protection', 'Les étoiles et la chance', 'Les animaux']
+C = "رِسَالَة, chapitre 44, p. %s. " + B
+T = debut(46, "quarante-sixième", "Se soigner,<br>et rester confiant", "chapitre 44", [
+ f"Tu es malade. Est-ce que tu pries, ou est-ce que tu vas chez le médecin ? Les deux ! {DIEU}, a créé la maladie, et aussi le remède.",
+ "Voyons comment se soigner, sans tomber dans la peur ni dans la magie."]) + [
+rappel(46, "رِسَالَة, chapitre 43, p. 132-133", [
+ ("Après la prière : combien de fois chaque phrase ?", "33 fois", "Après la prière, combien de fois répète-t-on chaque phrase ?", "Trente-trois fois."),
+ ("Coran : beaucoup, ou bien comprendre ?", "Bien comprendre", "Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ?", "Bien le comprendre.")]),
+tb(2, "Prendre un médicament", C % 134, [
+ cit(1, "وَالتَّعَالُجِ وَشُرْبِ الدَّوَاءِ", "wa t-ta‘âlouji wa chourbi d-dawâ’", "« chercher à se soigner en usant de médicaments »")], [
+ "Deuxième partie. Se soigner est permis, et même conseillé.",
+ "Tu vas chez le médecin, et tu prends tes médicaments.",
+ "Cela ne veut pas dire que tu manques de foi. Le médecin aide, et c'est Dieu qui guérit."]),
+tb(2, "Avec quoi ?", C % 134, [
+ cit(0, "وَلَا يُتَعَالَجُ بِالخَمْرِ", "wa lâ youta‘âlajou bi-l-khamr", "« On ne devra pas se soigner avec du vin »")], [
+ "On ne se soigne pas avec de l'alcool à boire, ni avec une chose sale ou interdite.",
+ "Un médicament contient un produit interdit, et il n'y en a pas d'autre ? Parle à ton médecin et à un imam. Mais n'arrête jamais un traitement tout seul."]),
+tb(2, "Quand une maladie se répand", C % 134, [
+ cit(1, "فَلَا يُقْدَمُ عَلَيْهِ وَمَنْ كَانَ بِهَا<br>فَلَا يَخْرُجُ فِرَارًا مِنْهُ", "fa-lâ youqdamou ‘alayhi wa man kâna bihâ fa-lâ yakhroujou firâran minh", "« on ne devra pas s'y rendre et ceux qui s'y trouvent ne devront point le quitter pour échapper au mal »")], [
+ "Une maladie grave se répand dans une ville. Que fait-on ?",
+ "Si tu es dehors, tu n'y entres pas. Si tu es dedans, tu ne t'enfuis pas.",
+ "Ainsi, on protège les autres. Cette règle a plus de mille ans !"]),
+tb(3, "Le mot à retenir", "Dans le livre, le mot est au pluriel : الرُّقَى. رِسَالَة, chapitre 44, p. 134", [
+ mot(1, "الرُّقْيَة", "ar-rouqya", "la récitation pour demander la guérison"), rep(3)], [
+ "Troisième partie. En plus du médicament, on peut réciter du Coran, pour demander à Dieu la guérison.",
+ ("Cela s'appelle الرُّقْيَة.", .7),
+ "On récite sur soi-même, ou sur un proche. Par exemple, la première sourate, ou les trois dernières.",
+ ("Répète : الرُّقْيَة.", 3.0)]),
+tb(3, "Attention aux trompeurs", C % 134, [
+ cit(0, "وَالرُّقَى بِكِتَابِ اللَّهِ وَبِالكَلَامِ الطَّيِّبِ", "wa r-rouqâ bi-kitâbi Llâhi wa bi-l-kalâmi t-tayyib", "« des formules tirées du Livre de Dieu »")], [
+ "On récite avec le Livre de Dieu, et avec de bonnes paroles, c'est tout.",
+ "Méfie-toi de celui qui demande beaucoup d'argent, qui dit des mots que personne ne comprend, ou qui te fait peur.",
+ "Et personne n'a le droit de te frapper, ni de te toucher, pour te soigner."]),
+tb(3, "Le mauvais œil", C % 134, [
+ cit(1, "وَلَا بَأْسَ بِالِاسْتِرْقَاءِ مِنَ العَيْنِ", "wa lâ ba’sa bi-l-istirqâ’i mina l-‘ayn", "On peut demander une récitation « contre le mauvais œil »")], [
+ "Le mauvais œil existe : c'est un regard plein de jalousie.",
+ "Contre lui, on récite du Coran, et on demande la protection de Dieu.",
+ "Mais ne vois pas le mauvais œil partout. Une mauvaise note, c'est souvent une leçon mal apprise !"]),
+tb(4, "Les étoiles", C % "134-135", [
+ cit(1, "وَلَا يُنْظَرُ فِي النُّجُومِ<br>إِلَّا مَا يُسْتَدَلُّ بِهِ عَلَى القِبْلَةِ وَأَجْزَاءِ اللَّيْلِ", "wa lâ younzarou fi n-noujoûmi illâ mâ youstadallou bihi ‘ala l-qiblati wa ajzâ’i l-layl", "« la direction de la qibla et sur les diverses divisions de la nuit »")], [
+ "Quatrième partie. Les étoiles servent à trouver la direction de la prière, et à connaître l'heure de la nuit.",
+ "Elles ne disent pas ton avenir. On laisse donc l'horoscope et les voyantes.",
+ "Seul Dieu sait ce qui arrivera demain."], [["etoiles", 0]]),
+tb(4, "Les bonnes paroles", C % 134, [
+ cit(1, "وَيُحِبُّ الفَأْلَ الحَسَنَ", "wa youhibbou l-fa’la l-hasan", "« aimait tout ce qui est de bon augure »")], [
+ "Un chat noir, le chiffre treize : tout cela ne porte pas malheur.",
+ "Le Prophète, lui, aimait les bonnes paroles, et les jolis noms. Il n'aimait pas les noms laids.",
+ "Alors, dis des choses qui donnent du courage."]),
+tb(5, "Le chien", C % 135, [
+ pt(0, "Pour garder les champs ou les bêtes, et pour la chasse")], [
+ "Cinquième partie. Peut-on avoir un chien ?",
+ "On ne le garde pas dans la maison, juste pour le plaisir.",
+ "Mais il est permis pour garder un champ ou un troupeau, et pour chasser sa nourriture. D'autres besoins s'en rapprochent, comme guider une personne aveugle.",
+ "Et dans tous les cas, on ne lui fait jamais de mal."]),
+tb(5, "La douceur avec les animaux", C % 135, [
+ cit(1, "وَلَا يُكَلَّفُ مِنَ العَمَلِ إِلَّا مَا يُطِيقُ", "wa lâ youkallafou mina l-‘amali illâ mâ youtîq", "« ne pas leur imposer un travail au-dessus de leurs forces »")], [
+ "On est doux avec ceux qui dépendent de nous : les gens qui travaillent pour nous, et les animaux.",
+ "On ne leur demande pas un travail trop dur.",
+ "On les nourrit, et on ne les fait pas souffrir. On ne marque jamais une bête au visage."]),
+] + fin(46, 5, "رِسَالَة, chapitre 44, p. 134-135", [
  ("Le médicament ou la prière ?", "Les deux", "Quand on est malade : le médicament, ou la prière ?", "Les deux."),
- ("L'horoscope ?", "On le laisse", "Peut-on croire à l'horoscope ?", "Non, on le laisse.")]),
-tb(2, "Un beau rêve", C % 135, [
- cit(1, "الرُّؤْيَا الحَسَنَةُ مِنَ الرَّجُلِ الصَّالِحِ", "ar-rou’ya l-hasanatou mina r-rajouli s-sâlih", "« Le songe heureux, chez un homme vertueux »")], [
- "Deuxième partie. Tu as fait un beau rêve ? C'est une bonne nouvelle.",
- "Le Prophète a dit que le beau rêve d'une personne pieuse est une petite partie de la prophétie.",
- "Mais un rêve ne remplace jamais le Coran, ni les règles que tu as apprises."]),
-tb(2, "Un mauvais rêve", C % 135, [
- pt(0, "Souffler trois fois à gauche, avec un peu de salive"),
- cit(1, "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ<br>مِنْ شَرِّ مَا رَأَيْتُ فِي مَنَامِي", "Allâhoumma innî a‘oûdhou bika min charri mâ ra’aytou fî manâmî", "« je me réfugie en Toi contre le mal de ce que j'ai vu en songe »")], [
- "Et si c'est un cauchemar ? En te réveillant, tu souffles trois fois à ta gauche, avec un tout petit peu de salive.",
- "Puis tu demandes à Dieu de te protéger du mal de ce rêve.",
- "Ensuite, tu l'oublies. Et tu ne demandes pas à n'importe qui de l'expliquer."]),
-tb(3, "Quand on bâille", C % 135, [
- cit(0, "وَمَنْ تَثَاءَبَ فَلْيَضَعْ يَدَهُ عَلَى فِيهِ", "wa man tathâ’aba fa-l-yada‘ yadahou ‘alâ fîh", "« il faut se mettre la main sur la bouche »")], [
- "Troisième partie. Quand on bâille, on met la main devant la bouche.",
- "C'est une question de politesse."]),
-tb(3, "Quand on éternue", C % 135, [
- lig(1, "الحَمْدُ لِلَّهِ", "al-hamdou li-Llâh", "Celui qui éternue", "« Louange à Dieu »"),
- lig(3, "يَرْحَمُكَ اللَّهُ", "yarhamouka Llâh", "Celui qui l'entend", "« Dieu te fasse miséricorde »"),
- lig(5, "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ", "yahdîkoumou Llâhou wa youslihou bâlakoum", "Celui qui a éternué", "« Dieu vous dirige dans la voie droite »")], [
- "Éternuer, c'est toute une conversation ! Celui qui éternue dit :",
- ("الحَمْدُ لِلَّهِ.", 1.0),
- "Celui qui l'entend lui répond :",
- ("يَرْحَمُكَ اللَّهُ.", 1.0),
- "Et le premier termine :",
- ("يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ.", 1.2),
- "Que Dieu vous guide, et qu'Il améliore votre vie."]),
-tb(4, "Les jeux", C % "135-136", [
- pt(0, "Permis : la course de chevaux, le tir à l'arc"),
- cit(1, "وَلَا يَجُوزُ اللَّعِبُ بِالنَّرْدِ وَلَا بِالشِّطْرَنْجِ", "wa lâ yajoûzou l-la‘ibou bi-n-nardi wa lâ bi-ch-chitranj", "« Ni le jeu de nard, ni le jeu d'échecs ne sont licites »")], [
- "Quatrième partie. A-t-on le droit de s'amuser ? Oui. Les courses de chevaux et le tir à l'arc, par exemple, sont permis.",
- "Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis.",
- "Un autre avis permet les échecs, sans argent, et sans oublier la prière."]),
-tb(4, "Les petites bêtes", C % 136, [
- cit(1, "وَلَوْ لَمْ تُقْتَلْ كَانَ أَحَبَّ إِلَيْنَا", "wa law lam touqtal kâna ahabba ilaynâ", "« il est préférable de ne pas les tuer »")], [
- "Des fourmis entrent dans ta cuisine. Peux-tu les tuer ?",
- "Si elles te gênent vraiment, et que tu n'as pas d'autre solution, oui. Mais ne pas les tuer est mieux.",
- "Et on ne brûle jamais une bête, même toute petite."]),
-tb(4, "Tous enfants d'Adam", C % 136, [
- cit(1, "أَنْتُمْ بَنُو آدَمَ وَآدَمُ مِنْ تُرَابٍ", "antoum banoû Âdama wa Âdamou min tourâb", "« Vous êtes les enfants d'Adam qui lui-même a été issu de terre »")], [
- "Certains sont fiers de leur famille, de leur pays, ou de leur couleur.",
- "Le Prophète a rappelé ceci : vous êtes tous les enfants d'Adam, et Adam vient de la terre.",
- "Personne n'est donc meilleur par sa naissance. Ce qui compte, c'est le cœur, et les actes."]),
-tb(5, "Le mot à retenir", C % "136-137", [
- mot(1, "العِلْم", "al-‘ilm", "la science, le savoir"),
- pt(3, "« S'adonner à la science est la plus méritoire des œuvres »"), rep(4)], [
- "Cinquième partie. Le dernier mot de ce livre est aussi le plus beau.",
- ("C'est العِلْم.", .7),
- "C'est ce que tu fais depuis la première leçon : apprendre.",
- "Et la meilleure science, c'est celle qui te rapproche de Dieu.",
- ("Répète : العِلْم.", 3.0)]),
-tb(5, "Le plus savant", C % 137, [
- cit(1, "وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا", "wa l-‘ilmou dalîloun ila l-khayrâti wa qâ’idoun ilayhâ", "« La science est un guide qui conduit au bien »")], [
- "Qui est le plus savant ? Ce n'est pas celui qui parle le plus.",
- "C'est celui qui respecte le plus Dieu, et qui agit avec ce qu'il sait.",
- "La science est un guide, qui conduit au bien. Alors, suis-la."]),
-] + fin(46, 5, "رِسَالَة, chapitre 45, p. 135-137", [
- ("Que dit celui qui éternue ?", "الحَمْدُ لِلَّهِ", "Que dit celui qui éternue ?", "Il dit : الحَمْدُ لِلَّهِ."),
- ("De quoi Adam a-t-il été créé ?", "De terre", "De quoi Adam a-t-il été créé ?", "De terre."),
- ("Quelle est la meilleure science ?", "Celle qui rapproche de Dieu", "Quelle est la meilleure science ?", "Celle qui te rapproche de Dieu.")],
- [("Revoir la leçon que l'on a la plus oubliée", "Revois la leçon que tu as le plus oubliée."),
-  ("Apprendre une chose à quelqu'un", "Et apprends une chose à quelqu'un. Un savoir que l'on donne ne diminue pas.")],
- ("Apprendre à lire l'arabe, sur cette chaîne", "Ce livre est terminé. Mais tu n'as pas fini d'apprendre : pour lire le Coran toi-même, suis nos cours de lecture de l'arabe, sur cette chaîne."), "رِسَالَة, chapitre 45, p. 135-137")
-T[-1]["h"] = "Et maintenant ?"; T[-1]["e"][-1]["n"] = "Pour continuer"
-T[-1]["d"][0] = ("Nous avons terminé le livre. Voici ton travail, pour garder ce que tu as appris.", .4)
-SOURCES = sources("chapitre 45", ["وَالعِلْمُ أَفْضَلُ الأَعْمَالِ", "وَلَا يَنْبَغِي أَنْ يُفَسِّرَ الرُّؤْيَا مَنْ لَا عِلْمَ لَهُ بِهَا", "وَلَا بَأْسَ بِالسَّبَقِ بِالخَيْلِ وَبِالإِبِلِ"])
-RELECTEUR = '''- **À vérifier en priorité** : les échecs. Le livre les interdit. La leçon le dit, et signale un autre avis, connu chez les chafiites.
-- Les rêves : le livre dit « une quarante-sixième partie de la prophétie ». La leçon dit « une petite partie ».
-- « Leur pays, ou leur couleur » et « ce qui compte, c'est le cœur, et les actes » sont de nous. Le livre oppose le croyant pieux et le pécheur malheureux.
-- Les paris sur une course : le livre donne des règles précises. La leçon n'en parle pas.
-- Non repris : les serpents, les lézards, les grenouilles, la poésie, et l'étude des ancêtres.
-- La fin annonce des cours de lecture de l'arabe sur la chaîne. À garder seulement si ces cours existent à la date de publication.
-- « يهديكم الله ويصلح بالكم » est dit par Muhammad Jumah (OpenDua).''' + REGLES
+ ("L'horoscope ?", "On le laisse", "Peut-on croire à l'horoscope ?", "Non, on le laisse."),
+ ("Épidémie : peut-on entrer dans la ville ?", "Non", "Une maladie se répand dans une ville. Peut-on y entrer ?", "Non.")],
+ [("Dire une bonne parole à quelqu'un", "Dis une bonne parole à quelqu'un qui n'a pas le moral."),
+  ("Réciter les trois dernières sourates, le soir", "Et le soir, récite les trois dernières sourates.")],
+ ("Chapitre 45 : les rêves, les jeux et la science", "La leçon quarante-sept sera la dernière de ce livre. Nous parlerons des rêves, des jeux, et de la science."), "رِسَالَة, chapitres 44 et 45, p. 134-137")
+SOURCES = sources("chapitre 44", ["وَإِذَا وَقَعَ الوَبَاءُ بِأَرْضِ قَوْمٍ", "وَيُكْرَهُ الوَسْمُ فِي الوَجْهِ"])
+RELECTEUR = '''- **À vérifier en priorité** : les amulettes. Le livre permet de porter au cou une amulette qui contient du Coran (p. 134). D'autres savants l'interdisent. La leçon n'en parle pas. Faut-il l'ajouter ?
+- Le chien : le livre ne cite que les champs, les troupeaux et la chasse. Le chien d'aveugle est ajouté par nous.
+- Le mauvais œil : le livre décrit aussi un lavage de la personne qui a regardé. La leçon n'en parle pas.
+- Le livre cite un hadith sur le malheur « dans la maison, dans la femme et dans le cheval ». La leçon ne le reprend pas, car il serait mal compris sans explication.
+- « Se soigner est même conseillé » : le livre dit que c'est permis, et que les ventouses sont recommandées.
+- La dernière phrase du livre parle de l'esclave. Le traducteur ajoute les animaux. La leçon parle des gens qui travaillent pour nous, et des animaux.
+- L'horoscope, les voyantes, le chat noir, les trompeurs, et « n'arrête jamais un traitement » sont de nous.
+- Les sourates à réciter pour la guérison ne sont pas nommées dans ce chapitre.''' + REGLES

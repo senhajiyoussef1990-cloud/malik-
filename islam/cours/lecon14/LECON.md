@@ -1,123 +1,129 @@
-# Leçon 14 : Les cinq prières, une par une
+# Leçon 13 : Terminer la prière
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quatorzième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette treizième leçon.
 
-Tu connais maintenant la prière de l'aube, du début à la fin. Bonne nouvelle : les quatre autres se font presque de la même façon. Voyons ce qui change.
+On entre dans la prière avec une phrase. On en sort avec un salut. Aujourd'hui, nous apprenons la fin de la prière. Ensuite, tu sauras prier du début à la fin.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 13**
+**Rappel de la leçon 12**
 
-D'abord, deux questions sur la leçon précédente. Comment s'appellent les paroles que l'on dit assis ? [silence 4 s] C'est التَّشَهُّد. Quels mots terminent la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ.
+D'abord, deux questions sur la leçon précédente. Comment s'appelle la prosternation ? [silence 4 s] C'est السُّجُود. Combien de fois se prosterne-t-on dans chaque tour ? [silence 4 s] Deux fois.
 
-*Source : رِسَالَة, chapitre 10, p. 35-36*
-
-
-### 2. Voix haute, voix basse
-
-**À voix basse**
-
-Dans certaines prières, on récite à voix haute. Dans d'autres, à voix basse. À voix basse, cela ne veut pas dire dans sa tête. Ta langue bouge, et tu prononces vraiment les mots, tout doucement.
-
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
-
-**À voix haute**
-
-À voix haute, tu t'entends toi-même, et la personne juste à côté de toi t'entend aussi. Il ne s'agit pas de crier. La femme récite aussi, mais moins fort que l'homme.
-
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34*
 
 
-### 3. Plus de deux tours
+### 2. S'asseoir
 
-**Combien de tours ?**
+**1. La dernière position**
 
-Troisième partie. Chaque prière a son nombre de tours. L'aube : deux. Midi : quatre. L'après-midi : quatre. Le coucher du soleil : trois. Et la nuit : quatre.
+À la fin du dernier tour, après les deux prosternations, tu restes assis. Le pied gauche est replié, mais on ne s'assoit pas dessus. On s'assoit sur le sol. Le pied droit est dressé. Si c'est difficile, tu peux l'incliner un peu.
 
-*Source : رِسَالَة, chapitre 10, p. 36-37. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi*
 
-**La pause du milieu**
+**2. Les mains**
 
-Quand la prière a trois ou quatre tours, on s'assoit au milieu, après le deuxième. On dit les paroles que tu as apprises, jusqu'à la fin de l'attestation de foi. Mais on ne fait pas encore le salut. On se lève. Et une fois bien debout, pas avant, on dit : اللَّهُ أَكْبَرُ.
-
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
-
-**Les tours qui restent**
-
-Dans le troisième et le quatrième tour, c'est plus court. On récite seulement la première sourate, à voix basse. Pas d'autre sourate après. À la fin du dernier tour, on s'assoit, on dit les paroles, et cette fois, on fait le salut.
+Tes mains sont posées sur tes cuisses. À droite, tu fermes les doigts, et tu allonges l'index devant toi. À gauche, la main reste ouverte, et elle ne bouge pas. Ce doigt tendu rappelle une chose : اللَّه, سُبْحَانَهُ وَتَعَالَى, est unique. Faut-il le faire bouger ? Les savants ne sont pas tous du même avis.
 
 *Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Prière par prière
+### 3. Les mots
 
-**La prière de midi**
+**Le mot à retenir**
 
-Quatrième partie. Prenons-les une par une. الظُّهْر. Tout se récite à voix basse. Dans les deux premiers tours, on récite des sourates assez longues, comme à l'aube, ou un peu moins.
+Troisième partie. Assis, on dit des paroles importantes. Elles ont un nom. التَّشَهُّد. À l'intérieur, tu vas reconnaître l'attestation de foi. Répète : التَّشَهُّد. [silence 3 s]
+
+*Source : Mot tiré du livre, رِسَالَة, chapitre 10, p. 35*
+
+**Le début**
+
+On commence par s'adresser à Dieu. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. Les salutations, les bonnes œuvres, les bonnes paroles et les prières : tout est pour Dieu. À toi. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. [silence 8 s]
+
+*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+
+**La suite**
+
+Puis on salue le Prophète, et on se salue les uns les autres. السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ. Que le salut soit sur toi, ô Prophète, avec la miséricorde de Dieu et ses bénédictions. Que le salut soit sur nous, et sur les bons serviteurs de Dieu.
+
+*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+
+**L'attestation de foi**
+
+Enfin, l'attestation de foi, dans sa forme longue. Tu la connais depuis la leçon six. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. Je témoigne qu'il n'y a d'autre divinité que Dieu, unique, sans associé. Et je témoigne que مُحَمَّد est son serviteur et son envoyé.
+
+*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+
+**C'est suffisant**
+
+Ces trois parties, tu peux les apprendre petit à petit. Quand tu les as dites, tu peux déjà terminer ta prière. C'est suffisant. Mais on peut aussi ajouter quelques belles paroles.
+
+*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+
+**Une prière pour le Prophète**
+
+On demande à Dieu de bénir le Prophète. Cela commence ainsi : اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ. On demande aussi à Dieu de le bénir comme il a béni إِبْرَاهِيم, عَلَيْهِ السَّلَام, et sa famille.
+
+*Source : رِسَالَة, chapitre 10, p. 35. Début de la formule, traduit de l'arabe*
+
+**Une demande pour ici et pour après**
+
+Et voici une demande facile à retenir. رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. Seigneur, donne-nous une belle part ici-bas, et une belle part dans l'au-delà. Et protège-nous du feu.
+
+*Source : رِسَالَة, chapitre 10, p. 35. Paroles du Coran, sourate 2, verset 201. Traduit de l'arabe*
+
+
+### 4. Le salut
+
+**Le salut, quand on prie seul**
+
+Quatrième partie. Pour sortir de la prière, tu dis le salut. السَّلَامُ عَلَيْكُمْ. Tu regardes devant toi, puis tu tournes un peu la tête à droite. Quand tu pries seul, une seule fois suffit. L'imam fait la même chose.
 
 *Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
-**La prière de l'après-midi**
+**Le salut, derrière un imam**
 
-العَصْر. On fait exactement comme à midi, à voix basse. Mais on choisit des sourates courtes. Par exemple, celle que tu vas entendre.
+Derrière un imam, il y a au moins deux saluts. Le premier est vers la droite. Le deuxième est devant toi, pour répondre à l'imam. Et si quelqu'un à ta gauche t'a salué, tu lui réponds aussi, vers la gauche.
 
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
-**Une sourate courte**
+**Un autre avis : à droite, puis à gauche**
 
-Voici la sourate quatre-vingt-dix-sept. Elle parle de la nuit où le Coran est descendu. [Coran 97:1-5, récité par Aaqib Azeez]
+Tu verras beaucoup de musulmans faire deux saluts, même quand ils prient seuls. Un salut à droite : puis un salut à gauche. Cela vient aussi du Prophète. Un de ses compagnons l'a vu saluer des deux côtés. Alors, un salut ou deux ? Les deux existent. Avec un seul, ta prière est terminée. Avec deux, elle est belle aussi.
 
-*Source : Coran, sourate 97, versets 1 à 5. Trad. M. Hamidullah*
-
-**La prière du coucher du soleil**
-
-المَغْرِب. Les deux premiers tours sont à voix haute, avec une sourate courte. Dans le troisième, on récite seulement la première sourate.
-
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
-
-**La prière de la nuit**
-
-العِشَاء. Les deux premiers tours sont à voix haute. La sourate est un peu plus longue que celle de l'après-midi. Les deux derniers sont à voix basse, avec la première sourate seulement.
-
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
-
-**Tout, sur une page**
-
-Voici tout sur une seule page. À l'aube, deux tours, à voix haute. À midi, quatre tours, à voix basse. L'après-midi, quatre tours, à voix basse aussi. Au coucher du soleil, trois tours. Les deux premiers sont à voix haute. Et la nuit, quatre tours. Les deux premiers sont à voix haute. Fais une photo de cet écran : elle t'aidera les premiers jours. [silence 3 s]
-
-*Source : Résumé de la leçon. رِسَالَة, chapitre 10, p. 36-37*
+*Source : Hadith rapporté par Mouslim, n° 582*
 
 
-### 5. À savoir
+### 5. Après la prière
 
-**Pour la femme**
+**Après la prière**
 
-Cinquième partie. La femme fait les mêmes gestes que l'homme. Il y a une différence : elle garde les bras et les jambes plus près du corps, quand elle est assise et quand elle se prosterne.
+Cinquième partie. La prière est finie, mais ne pars pas tout de suite. Il est recommandé de dire trois petites phrases. سُبْحَانَ اللَّهِ. Gloire à Dieu. Trente-trois fois. الحَمْدُ لِلَّهِ. Louange à Dieu. Trente-trois fois. اللَّهُ أَكْبَرُ. Dieu est le plus Grand. Trente-trois fois. Compte sur tes doigts, tranquillement.
 
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
-**Autour de la prière de la nuit**
+**La centième**
 
-Un dernier conseil. Évite de dormir avant la prière de la nuit : tu risques de la manquer. Et après, évite de bavarder sans besoin. Va te reposer, car l'aube arrive vite.
+Trois fois trente-trois, cela fait quatre-vingt-dix-neuf. Pour arriver à cent, on dit : لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. Il n'y a d'autre divinité que Dieu, unique, sans associé. À lui le royaume, à lui la louange. Il est capable de tout.
 
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Combien de tours a la prière du coucher du soleil ? [silence 4 s] Trois. Deuxième question. À midi, récite-t-on à voix haute ou à voix basse ? [silence 4 s] À voix basse. Troisième question. Que récite-t-on dans les deux derniers tours ? [silence 4 s] La première sourate seulement.
+Terminons par trois questions. Première question. Quel doigt allonge-t-on, quand on est assis ? [silence 4 s] L'index de la main droite. Deuxième question. Que dit-on pour sortir de la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ. Troisième question. Après la prière, il faut dire chaque petite phrase : combien de fois ? [silence 4 s] Trente-trois fois.
 
-*Source : Réponses : رِسَالَة, chapitre 10, p. 36-37*
+*Source : Réponses : رِسَالَة, chapitre 10, p. 35-36*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends le nombre de tours des cinq prières. Et commence à prier, sans attendre de tout savoir par cœur. Au début, une feuille à côté de toi peut t'aider. اللَّه, سُبْحَانَهُ وَتَعَالَى, connaît ton effort. Dans la leçon quinze, nous verrons les prières que l'on fait en plus. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends les paroles que l'on dit assis, partie par partie. Et revois les gestes des leçons onze et douze. Dans la leçon quatorze, nous verrons les cinq prières, une par une. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 10, p. 36-38. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 35-37. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
@@ -125,20 +131,22 @@ Pour la prochaine fois, voici ton travail. Apprends le nombre de tours des cinq 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Risâla, chapitre 10**
-> هِيَ بِتَحْرِيكِ اللِّسَانِ بِالتَّكَلُّمِ بِالقُرْآنِ
-> فَأَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ إِنْ كَانَ وَحْدَهُ
-> وَفِي الأَخِيرَتَيْنِ بِأُمِّ القُرْآنِ وَحْدَهَا سِرًّا وَيَتَشَهَّدُ فِي الجَلْسَةِ الأُولَى
-> وَهِيَ فِي هَيْأَةِ الصَّلَاةِ مِثْلُهُ
-> وَيُكْرَهُ النَّوْمُ قَبْلَهَا وَالحَدِيثُ بَعْدَهَا لِغَيْرِ ضَرُورَةٍ
+> وَلَا تَقْعُدْ عَلَى رِجْلِكَ اليُسْرَى
+> وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ
+> التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ فَإِنْ سَلَّمْتَ بَعْدَ هَذَا أَجْزَأَكَ
+> اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ
+> رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ
+> ثُمَّ تَقُولُ السَّلَامُ عَلَيْكُمْ تَسْلِيمَةً وَاحِدَةً عَنْ يَمِينِكَ
+> وَأَمَّا المَأْمُومُ فَيُسَلِّمُ وَاحِدَةً يَتَيَامَنُ بِهَا قَلِيلًا وَيَرُدُّ أُخْرَى عَلَى الإِمَامِ
 
-**Coran 97:1** (traduction Hamidullah ; récitation des versets 1 à 5)
-> إِنَّآ أَنزَلۡنَٰهُ فِي لَيۡلَةِ ٱلۡقَدۡرِ
+**Hors du livre** : les deux saluts, à droite puis à gauche : Sahîh Mouslim, n° 582, d'après Saad ibn Abî Waqqâs ([sunnah.com/muslim:582](https://sunnah.com/muslim:582)).
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : le résumé des cinq prières (nombre de tours, voix, longueur des sourates).
-- « Même avec une feuille à côté de soi » : est-ce un bon conseil pour un débutant ? Il est de nous.
-- « Tu risques de la manquer » et « l'aube arrive vite » : les raisons sont de nous, le livre donne seulement la règle.
-- La prière en groupe (celui qui suit l'imam) sera vue dans la leçon sur l'imam, chapitre 11.
+- **À vérifier en priorité** : le salut final. Le livre dit un seul salut pour celui qui prie seul et pour l'imam. À la demande du propriétaire de la chaîne, la leçon montre aussi les deux saluts (droite, gauche), présentés comme un autre avis, avec le hadith de Mouslim n° 582. Est-ce bien dit ? « Avec deux, elle est belle aussi » est de nous.
+- Les mots du tachahhoud suivent la version du livre (التحيات لله الزاكيات لله…). Un vrai lecteur dit la deuxième et la troisième partie ; la première, propre à cette version, est dite par la voix arabe du cours.
+- La leçon dit de s'asseoir sur le sol, pied gauche replié. Est-ce assez clair ?
+- La prière pour le Prophète : la leçon ne donne que le début, sans la partie longue du livre.
+- Le verset 2:201, dit dans la prière, est dit par le lecteur des invocations.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

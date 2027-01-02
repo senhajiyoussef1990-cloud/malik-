@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-troisième leçon.",
+  "texte": "Bienvenue dans cette trente-deuxième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Deux personnes veulent vivre ensemble, devant اللَّه, سُبْحَانَهُ وَتَعَالَى, et devant les gens. C'est un beau projet, et c'est aussi un contrat.",
+  "texte": "Je te le jure ! On le dit vite, parfois pour rien. Mais quand on jure par le nom de اللَّه, سُبْحَانَهُ وَتَعَالَى, on donne sa parole devant Lui.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Que faut-il pour que ce mariage soit valable ?",
+  "texte": "Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment.",
   "silence": 0.9
  },
  {
@@ -32,294 +32,294 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Quand on doit jurer, par qui jure-t-on ?",
+  "texte": "Peut-on vendre la peau de la bête que l'on a offerte ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Par Dieu. Ou bien on se tait.",
+  "texte": "Non, on ne vend rien.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Et comment répare-t-on un serment ?",
+  "texte": "Est-ce bien de chasser juste pour s'amuser ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "On donne à manger à dix pauvres.",
+  "texte": "Non, c'est déconseillé.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le mot du jour.",
+  "texte": "Deuxième partie. La règle est courte.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "C'est النِّكَاح.",
-  "silence": 0.7
+  "texte": "Si tu dois jurer, tu jures par Dieu. Sinon, tu te tais.",
+  "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Le mariage se fait avec des paroles claires, devant des témoins.",
+  "texte": "On ne jure donc pas sur la tête de sa mère, ni sur la vie de ses enfants.",
   "silence": 0.6
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Répète : النِّكَاح.",
-  "silence": 3.0
+  "texte": "Et on ne menace jamais de divorcer pour donner du poids à sa parole.",
+  "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Que faut-il ? Trois choses, en plus de l'accord des deux mariés.",
+  "texte": "Il y a une petite phrase très utile.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Un : la mariée a un responsable, souvent son père. C'est lui qui conclut le contrat pour elle.",
-  "silence": 0.6
+  "texte": "إِنْ شَاءَ اللَّهُ.",
+  "silence": 1.0
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Deux : le mari fait un don à sa femme. Ce don est à elle, à personne d'autre.",
+  "texte": "Si Dieu le veut.",
   "silence": 0.6
  },
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "Trois : il y a deux témoins honnêtes.",
+  "texte": "Si tu l'ajoutes tout de suite après ton serment, en le pensant vraiment, tu n'auras rien à réparer.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Mais si tu t'arrêtes, et que tu la dis plus tard, elle ne compte plus.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Arrêtons-nous sur l'accord de la femme. On ne marie personne de force.",
+  "texte": "Troisième partie. Il existe quatre serments.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "La jeune fille peut montrer son accord simplement.",
+  "texte": "Le premier : je jure que je ne ferai pas telle chose. Et je la fais. Il faut réparer.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Celle qui a déjà été mariée le dit avec des mots.",
+  "texte": "Le deuxième : je jure que je ferai telle chose. Et je ne la fais pas. Il faut réparer aussi.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Et rappelle-toi : dans ton pays, la loi fixe un âge, et elle demande l'accord des deux. On respecte cette loi.",
+  "texte": "Le troisième : tu jures que ton ami est chez lui. Tu en es sûr, mais tu te trompes. Ce n'est pas une faute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Le quatrième : tu jures, et tu sais que c'est faux. C'est le plus grave.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. Il y a des personnes que l'on ne peut jamais épouser.",
+  "texte": "Pour un mensonge volontaire, donner à manger aux pauvres ne suffit pas.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces.",
+  "texte": "C'est trop grave pour se réparer avec de la nourriture ou de l'argent.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Il ne se marie pas non plus avec la mère de sa femme.",
+  "texte": "Il faut regretter, demander pardon à Dieu, et ne plus recommencer.",
   "silence": 0.6
  },
  {
   "id": "t06p3",
   "scene": 6,
-  "texte": "Pour une femme, c'est pareil : ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux.",
+  "texte": "Et si tu as fait du tort à une personne, répare ce tort.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Voici une règle que l'on connaît peu.",
+  "texte": "Quatrième partie. Tu n'as pas tenu ta parole. Que fais-tu ?",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant.",
+  "texte": "Tu donnes à manger à dix pauvres.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Cela compte pendant les deux premières années.",
+  "texte": "Pour chacun, au moins ce que contiennent deux mains réunies, avec la nourriture du pays.",
   "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait.",
+  "texte": "Ou bien, tu donnes un vêtement à chacun des dix.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p4",
+  "scene": 7,
+  "texte": "Tu n'as pas les moyens ? Alors, et seulement alors, tu jeûnes trois jours. Le mieux, c'est trois jours de suite.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Certains mariages ne sont pas permis.",
+  "texte": "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble.",
+  "texte": "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne prive pas la femme de son don.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise.",
+  "texte": "La colère passe, et on a évité le mal.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord.",
+  "texte": "Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Alors, un autre ne vient pas faire sa demande par-dessus.",
+  "texte": "Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "C'est une question de respect.",
+  "texte": "Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Alors, réfléchis bien avant de promettre.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Vous voilà mariés. Et maintenant ?",
+  "texte": "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ?",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
+  "texte": "On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Même si elle est riche. Son argent reste à elle.",
+  "texte": "Pour toutes les autres, on prie là où l'on est. Dieu entend partout.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "En islam, un homme peut avoir jusqu'à quatre femmes.",
-  "silence": 0.6
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Mais il y a une condition sérieuse : être juste avec chacune. Le même soin, et le même temps.",
-  "silence": 0.6
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Dans beaucoup de pays, la loi n'autorise qu'un seul mariage. Là aussi, on respecte la loi.",
-  "silence": 0.9
- },
- {
-  "id": "t12p0",
-  "scene": 12,
   "texte": "Terminons par trois questions.",
   "silence": 0.5
  },
  {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Première question. Pour un mariage, combien de témoins faut-il ?",
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Première question. Quand on doit jurer, par qui jure-t-on ?",
   "silence": 4.0
  },
  {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Deux témoins honnêtes.",
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Par Dieu. Ou bien on se tait.",
   "silence": 0.8
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Le don du mari, à qui est-il ?",
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Deuxième question. Pour réparer un serment, à combien de pauvres donne-t-on à manger ?",
   "silence": 4.0
  },
  {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "À la femme, et à elle seule.",
+  "id": "t11p4",
+  "scene": 11,
+  "texte": "À dix pauvres.",
   "silence": 0.8
  },
  {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Peut-on se marier juste pour un mois ?",
+  "id": "t11p5",
+  "scene": 11,
+  "texte": "Troisième question. On a promis une chose interdite. Faut-il la faire ?",
   "silence": 4.0
  },
  {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Non, c'est interdit.",
+  "id": "t11p6",
+  "scene": 11,
+  "texte": "Non, jamais.",
   "silence": 0.8
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4
  },
  {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Redis les trois choses nécessaires, sans regarder l'écran.",
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Cette semaine, essaie de ne pas jurer du tout.",
   "silence": 0.6
  },
  {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "Et si tu as un vrai projet de mariage, parle avec un imam, et avec ta mairie.",
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ.",
   "silence": 0.6
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon trente-quatre, nous parlerons d'un sujet plus triste : la séparation.",
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Dans la leçon trente-trois, nous parlerons du mariage.",
   "silence": 0.6
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t12p4",
+  "scene": 12,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

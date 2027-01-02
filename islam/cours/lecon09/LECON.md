@@ -1,4 +1,4 @@
-# Leçon 9 : Les cinq prières et leurs heures
+# Leçon 9 : Quand on n'a pas d'eau
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
@@ -6,146 +6,185 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette neuvième leçon.
 
-Tu sais maintenant te purifier. Il est temps de parler de la prière. Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune.
+Pour prier, on se lave avec de l'eau. Mais que faire quand il n'y en a pas, ou quand on est malade ? Aujourd'hui, tu vas découvrir deux facilités. La première remplace l'eau. La seconde concerne les chaussures.
 
 
 ### 1. Rappel
 
 **Rappel de la leçon 8**
 
-D'abord, deux questions sur la leçon précédente. Que veut dire le mot التَّيَمُّم ? [silence 4 s] Se purifier avec la terre, sans eau. Et combien de fois pose-t-on les mains sur la terre ? [silence 4 s] Deux fois.
+D'abord, deux questions sur la leçon précédente. Que veut dire le mot الغُسْل ? [silence 4 s] Le grand lavage. Et par quel côté du corps commence-t-on ? [silence 4 s] Par le côté droit.
 
-*Source : رِسَالَة, chapitre 6, p. 29*
-
-
-### 2. Les cinq noms
-
-**Cinq prières, chaque jour**
-
-Deuxième partie. Combien y a-t-il de prières dans une journée ? Il y en a cinq, et elles sont obligatoires pour chaque musulman. C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.
-
-*Source : رِسَالَة, chapitre 40, p. 120. Trad. L. Bercher, revue par M. Zawi*
-
-**Chaque prière a son heure**
-
-Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en entier. [Coran 4:103, récité par Aaqib Azeez] As-tu compris ? La prière est obligatoire, et chaque prière se fait à son heure.
-
-*Source : Coran, sourate 4, verset 103. Récitation : Aaqib Azeez. Trad. M. Hamidullah*
-
-**Les cinq noms**
-
-Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi. À l'aube, c'est الصُّبْح. [silence 3 s] Au milieu du jour, c'est الظُّهْر. [silence 3 s] L'après-midi, c'est العَصْر. [silence 3 s] Au coucher du soleil, c'est المَغْرِب. [silence 3 s] Et la nuit, c'est العِشَاء. [silence 3 s]
-
-*Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 5, p. 28*
 
 
-### 3. Le jour
+### 2. Quand ?
 
-**1. La prière de l'aube**
+**Le mot à retenir**
 
-Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube. Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. Le temps de la prière commence. Il se termine quand il fait bien clair, et que le bord du soleil va se montrer. Mais le mieux, c'est de prier au début.
+Deuxième partie. Le premier mot de cette leçon est التَّيَمُّم. C'est se purifier avec de la terre propre, quand on ne peut pas utiliser l'eau. Écoute, puis répète : التَّيَمُّم. [silence 3 s] Encore une fois : التَّيَمُّم. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
+*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 6*
 
-**Une astuce : regarder l'ombre**
+**Premier cas : pas d'eau en voyage**
 
-Pour les deux prières suivantes, on regarde l'ombre. Voici un exemple, pour bien comprendre. Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre. Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte. Ensuite, le soleil descend, et l'ombre grandit. [silence 2.4 s]
+Quand peut-on le faire ? Voici le premier cas. Tu es en voyage. C'est l'heure de prier, et tu n'as pas d'eau. Tu penses que tu n'en trouveras pas à temps. Alors, tu te purifies avec la terre. C'est obligatoire.
 
-*Source : Exemple de la chaîne, pour comprendre l'ombre dont parle la رِسَالَة, chapitre 8, p. 31*
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
 
-**2. La prière du milieu du jour**
+**Trois autres cas**
 
-La deuxième prière est الظُّهْر, la prière du milieu du jour. Le soleil est tout en haut. Dès qu'il commence à descendre, l'ombre commence à grandir. C'est l'heure de prier. Ce temps se termine quand l'ombre a grandi de la taille du bâton. [silence 1.6 s] On ne compte donc pas la petite ombre du milieu du jour.
+Parfois, il y a de l'eau, mais tu ne peux pas l'utiliser. Il y a trois cas. Tu es malade, et tu ne peux pas toucher l'eau. En voyage ou chez toi, c'est la même règle. Ou bien tu es malade, tu peux toucher l'eau, mais il n'y a personne pour te la donner. Ou bien tu voyages, et il y a de l'eau tout près. Mais tu as peur des voleurs, ou des animaux sauvages.
 
-*Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
 
-**Et en été ?**
+**Faut-il attendre l'eau ?**
 
-Et en été ? En été, il est recommandé de prier un peu plus tard, quand l'ombre a grandi d'un quart du bâton. Un quart, c'est un petit morceau : quatre quarts font un bâton entier. Il existe aussi d'autres avis sur ce point.
+Tu es en voyage. Faut-il attendre de trouver de l'eau ? Cela dépend. Tu es sûr d'en trouver à temps ? Alors, tu attends, jusqu'à la fin du temps de la prière. Tu penses que tu n'en trouveras pas ? Alors, n'attends pas : purifie-toi avec la terre dès le début. Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière. C'est pareil si tu espères arriver à l'eau, mais que tu as peur d'arriver trop tard.
 
-*Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
 
-**3. La prière de l'après-midi**
+**Qui doit recommencer sa prière ?**
 
-La troisième prière est العَصْر, la prière de l'après-midi. Son temps commence quand celui de la prière précédente se termine. L'une finit, et l'autre commence. Il se termine quand l'ombre a grandi de deux fois la taille du bâton. [silence 1.6 s] Il existe un autre avis, celui de مَالِك : ce temps dure tant que le soleil ne pâlit pas. Pâlir, c'est devenir moins brillant.
+Parfois, on a déjà prié sans eau, et on trouve de l'eau avant la fin du temps de la prière. Trois personnes recommencent alors leur prière. Le malade qui n'avait personne pour lui donner de l'eau. Celui qui avait peur des animaux sauvages, ou d'un autre danger. Et le voyageur qui espérait arriver à l'eau, mais qui craignait de ne pas y arriver à temps. Les autres n'ont rien à refaire.
 
-*Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
+
+**Pour combien de prières ?**
+
+Peut-on faire deux prières de suite, sans refaire ces gestes ? Non. On les refait pour chaque prière. Il y a une exception : le malade qui ne peut pas toucher l'eau, quand son mal dure encore à la prière suivante. Mais il existe un autre avis : même ce malade refait les gestes pour chaque prière. Et les prières oubliées ? D'après مَالِك, on peut les rattraper toutes après une seule fois.
+
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Le soir
+### 3. Les gestes
 
-**4. La prière du coucher du soleil**
+**Avec quoi ?**
 
-Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب. Son temps, c'est le coucher du soleil. [silence 1.8 s] Quand le soleil se cache, cette prière est obligatoire, et on ne la retarde pas. On la fait donc tout de suite.
+Troisième partie : les gestes. Et d'abord, avec quoi ? Avec ce qu'il y a à la surface du sol : de la terre, du sable, de la pierre, ou un sol où il y a du sel. Mais attention : cette terre doit être propre.
 
-*Source : رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
 
-**5. La prière de la nuit**
+**1. Les mains sur la terre**
 
-La cinquième prière est العِشَاء, la prière de la nuit. Après le coucher du soleil, il reste une lueur rouge dans le ciel. Il faut attendre qu'elle disparaisse. Quand il n'y a plus de rouge, le temps de la prière commence. [silence 1.6 s] Tu as une occupation, ou une excuse ? Tu peux attendre jusqu'à la fin du premier tiers de la nuit. On coupe la nuit en trois parts, et on prend la première. Mais il vaut mieux prier tout au début.
+Avant tout, il y a l'intention, dans ton cœur. Tu t'en souviens ? Aucun acte ne vaut sans elle. Premier geste : pose tes mains sur le sol. S'il reste de la poussière dessus, secoue-les légèrement. [silence 1.6 s]
 
-*Source : رِسَالَة, chapitre 8, p. 31-32. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
 
-**Avant et après cette prière**
+**2. Le visage**
 
-Encore un conseil pour le soir : ne dors pas avant d'avoir fait cette prière. Ce n'est pas bien vu. Et après la prière, évite de discuter sans raison sérieuse.
+Deuxième geste : le visage. Passe tes mains sur tout ton visage, en frottant légèrement. [silence 1.8 s]
 
-*Source : رِسَالَة, chapitre 8, p. 32. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
+
+**3. Les mains sur la terre, encore**
+
+Troisième geste : pose encore tes mains sur le sol. Cette fois, c'est pour les bras. [silence 1.6 s]
+
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
+
+**4. Le bras droit : le dessus**
+
+Quatrième geste : le bras droit. Regarde bien le dessin. Avec ta main gauche, commence au bout des doigts de ta main droite. Passe sur le dos de la main, puis sur l'avant-bras, jusqu'au coude. L'avant-bras, c'est la partie du bras entre la main et le coude.
+
+*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
+
+**4. Le bras droit : l'intérieur**
+
+Puis passe à l'intérieur du bras. Reviens du pli du coude jusqu'au poignet. Et passe l'intérieur de ton pouce gauche sur le dessus de ton pouce droit. [silence 1.6 s]
+
+*Source : رِسَالَة, chapitre 6, p. 29-30. Trad. L. Bercher, revue par M. Zawi*
+
+**5. Le bras gauche, puis les paumes**
+
+Cinquième geste : le bras gauche. Avec ta main droite, fais la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet. Pour finir, frotte tes deux paumes l'une contre l'autre, jusqu'au bout des doigts. La paume, c'est le creux de la main.
+
+*Source : رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi*
+
+**C'est trop difficile ?**
+
+Tu trouves cela difficile à retenir ? Rassure-toi. Tu peux aussi passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme c'est le plus facile pour toi. Il y a une seule condition : ne rien oublier, des doigts jusqu'aux coudes.
+
+*Source : رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi*
+
+**Il remplace aussi le grand lavage**
+
+Et ceux qui doivent faire le grand lavage de la leçon huit, après l'intimité ou après les règles ? S'ils ne trouvent pas d'eau, ils font les mêmes gestes, et ils peuvent prier. Et si l'eau arrive plus tard ? Alors, ils font le grand lavage. Mais ils ne refont pas les prières déjà faites. Une femme s'est purifiée avec la terre après ses règles, ou après un accouchement ? Son mari et elle attendent d'avoir assez d'eau avant toute relation intime.
+
+*Source : رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Les chaussures
+
+**Une facilité pour les pieds**
+
+Quatrième partie : les chaussures. Voici un nouveau mot : الخُفّ. C'est une chaussure en cuir, qui couvre le pied et les chevilles. Écoute, puis répète : الخُفّ. [silence 3 s] Pendant l'ablution, tu peux passer tes mains mouillées dessus, au lieu de laver tes pieds. C'est une facilité.
+
+*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 7. Définition donnée par la chaîne*
+
+**À quelle condition ?**
+
+Mais il y a une condition. D'abord, tu fais une ablution complète, et tu laves tes pieds. Ensuite, tu mets ces chaussures. Depuis, tu ne les as pas enlevées ? Alors, tu peux passer tes mains mouillées dessus, chez toi comme en voyage.
+
+*Source : رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi*
+
+**Le geste, avec les mains mouillées**
+
+Voici le geste. On commence par le pied droit. Pose ta main droite sur le dessus de la chaussure, au bout des orteils, et ta main gauche en dessous. Les orteils, ce sont les doigts de pied. Fais glisser tes deux mains jusqu'aux chevilles. Pour le pied gauche, c'est l'inverse : la main gauche au-dessus, et la main droite en dessous. [silence 1.6 s]
+
+*Source : رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi*
+
+**Une chaussure propre**
+
+Et si la chaussure est sale en dessous ? Nettoie-la avant, en la frottant ou en la lavant. Pour le dessous, il existe aussi un autre avis : on va des chevilles jusqu'au bout des orteils. Attention, je te parle ici de cette chaussure en cuir. Pour tes chaussures de tous les jours, pose la question à un imam.
+
+*Source : رِسَالَة, chapitre 7, p. 30-31. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 5. Pratique et révision
 
 **On recommence ensemble**
 
-Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi. C'est l'aube : الصُّبْح. [silence 3 s] C'est le milieu du jour : الظُّهْر. [silence 3 s] C'est l'après-midi : العَصْر. [silence 3 s] C'est le coucher du soleil : المَغْرِب. [silence 3 s] C'est la nuit : العِشَاء. [silence 3 s]
+Cinquième partie. Reprenons les gestes sans eau, dans l'ordre. Je pose mes mains sur la terre. Je les secoue un peu. Je les passe sur tout mon visage. [silence 1.6 s] Je pose à nouveau mes mains sur la terre. Le bras droit, jusqu'au coude. [silence 1.6 s] Le bras gauche, jusqu'au coude. [silence 1.6 s] Et je frotte mes deux paumes. [silence 1.8 s]
 
-*Source : رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne*
-
-**Dans la vie de tous les jours**
-
-Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi. Beaucoup de mosquées donnent un calendrier, avec les heures de prière de ta ville. Ces heures changent un peu chaque jour, car elles suivent le soleil. Maintenant, tu sais pourquoi.
-
-*Source : Conseil pratique de la chaîne, qui ne vient pas du livre*
+*Source : رِسَالَة, chapitre 6, p. 29-30. Visage et mains : dessins de la chaîne*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Combien y a-t-il de prières obligatoires par jour ? [silence 4 s] Cinq. Deuxième question. Comment s'appelle la prière de l'aube ? [silence 4 s] C'est الصُّبْح. Troisième question. Quelle prière fait-on au coucher du soleil ? [silence 4 s] C'est المَغْرِب.
+Terminons par trois questions. Première question. Que veut dire le mot التَّيَمُّم ? [silence 4 s] Se purifier avec la terre, sans eau. Deuxième question. Combien de fois pose-t-on les mains sur la terre ? [silence 4 s] Deux fois. Troisième question. Quelles parties du corps essuie-t-on ? [silence 4 s] Le visage, puis les bras, jusqu'aux coudes.
 
-*Source : Réponses : رِسَالَة, chapitre 8, p. 31, et chapitre 40, p. 120*
+*Source : Réponses : رِسَالَة, chapitre 6, p. 29-30*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends les cinq noms, dans l'ordre. Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil. Dans la leçon dix, tu apprendras l'appel à la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Regarde encore une fois les gestes, avec les dessins. Et retiens le mot التَّيَمُّم. Dans la leçon dix, nous verrons les cinq prières, et leurs heures. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 8 et 9, p. 31-32. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 6 à 8, p. 29-31. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 8**
-> فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ
-> إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ
-> وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ
-> فَوَقْتُهَا غُرُوبُ الشَّمْسِ
-> غَيْبُوبَةُ الشَّفَقِ
+**Risâla, chapitre 6**
+> التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ
+> مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ
+> يَضْرِبُ بِيَدَيْهِ الأَرْضَ
+> ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا
+> ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ
+> ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا
+> كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ
 
-**Risâla, chapitre 40**
-> وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ
-
-**Coran 4:103** (traduction Hamidullah ; récitation entière du verset)
-> فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا
+**Risâla, chapitre 7**
+> فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : le début et la fin de chaque heure. La leçon donne l'heure « de choix » que décrit le chapitre ; elle ne parle pas de l'heure « de nécessité » (ضَرُورِي), qui n'est pas dans ce chapitre. Faut-il l'ajouter ?
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ? « La prière de l'après-midi » pour العَصْر est de nous : la traduction garde le mot arabe.
-- L'ombre : la leçon dit « l'ombre a grandi d'une fois, puis de deux fois, la taille du bâton, à partir de l'ombre de midi » (مِثْلَهُ, مِثْلَيْهِ بَعْدَ ظِلِّ نِصْفِ النَّهَارِ). Est-ce assez clair ?
-- En été : le livre dit que l'ombre augmente « d'un quart » de chaque chose, dans le texte arabe ; la traduction dit un quart de l'ombre de midi. La leçon suit l'arabe (un quart du bâton).
-- Pour العَصْر, un autre avis du livre (regarder le soleil debout, sans baisser la tête) n'est pas détaillé.
-- « Prière du milieu » : le livre dit que c'est celle de l'aube pour les gens de Médine. La leçon ne le dit pas. Faut-il l'ajouter ?
-- Dans les mosquées, le livre permet de retarder un peu la prière de la nuit pour attendre les gens. La leçon ne le dit pas.
-- « Que Dieu les demande à chaque musulman » : le livre fixe ailleurs l'âge et les conditions. Faut-il préciser ?
-- Le tableau « Dans la vie de tous les jours » est de nous, et il est signalé comme tel à l'écran.
+- **À vérifier en priorité, car c'est de la pratique** : l'ordre des gestes et le sens des mains. Le découpage en cinq gestes est de nous ; l'ordre est celui du livre.
+- « يَضْرِبُ » veut dire « frapper » ; la traduction du livre dit « poser les mains sur le sol ». La leçon suit la traduction. Convient-il ?
+- La traduction inverse les mains au début (« sa main droite sur sa main gauche ») ; l'arabe dit que la gauche essuie la droite. La leçon suit l'arabe.
+- L'intention vient du chapitre 1 : le chapitre 6 ne la répète pas. Est-elle bien placée ?
+- Le malade et les deux prières : le livre précise « un malade résidant » (مُقِيم). La leçon ne le dit pas.
+- La définition du الخُفّ (chaussure en cuir couvrant les chevilles) n'est pas dans le chapitre : elle est de nous. Est-elle juste ? La leçon renvoie à un imam pour les chaussures d'aujourd'hui.
+- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

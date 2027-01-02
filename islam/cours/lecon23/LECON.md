@@ -1,128 +1,118 @@
-# Leçon 23 : La prière pour le défunt
+# Leçon 22 : Quand quelqu'un meurt
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-troisième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-deuxième leçon.
 
-Quand un musulman meurt, les autres se rassemblent, et ils demandent à اللَّه, سُبْحَانَهُ وَتَعَالَى de lui pardonner. C'est une prière courte. Tu pourras l'apprendre facilement.
+Aujourd'hui, nous parlons doucement d'un sujet difficile. Chaque personne retourne un jour à اللَّه, سُبْحَانَهُ وَتَعَالَى. Quand on sait que faire, on peut aider sa famille, et rester calme le moment venu.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 22**
+**Rappel de la leçon 21**
 
-D'abord, deux questions sur la leçon précédente. Quand on perd quelqu'un, peut-on pleurer ? [silence 4 s] Oui, mais sans pousser de cris. De quel côté pose-t-on le défunt dans la tombe ? [silence 4 s] Sur le côté droit.
+D'abord, deux questions sur la leçon précédente. Combien de fêtes y a-t-il dans l'année ? [silence 4 s] Deux. Pendant une éclipse, que fait-on ? [silence 4 s] On prie.
 
-*Source : رِسَالَة, chapitre 20, p. 50-51*
-
-
-### 2. Une prière debout
-
-**Le mot à retenir**
-
-Deuxième partie. Cette prière porte un nom. C'est la prière de الجَنَازَة. Elle est différente des autres : on reste debout du début à la fin. Il n'y a ni inclinaison, ni prosternation. Répète : الجَنَازَة. [silence 3 s]
-
-*Source : Mot tiré du livre, رِسَالَة, chapitre 21, p. 52*
-
-**Où se place l'imam ?**
-
-Le défunt est posé devant l'imam, et les gens se mettent en rangs derrière lui. Si c'est un homme, l'imam se place devant le milieu du corps. Si c'est une femme, il se place devant les épaules.
-
-*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 17 et 18, p. 48-49*
 
 
-### 3. Les quatre étapes
+### 2. Les derniers instants
 
-**Quatre fois**
+**Près de celui qui part**
 
-Troisième partie. Comment se passe cette prière ? On dit quatre fois اللَّهُ أَكْبَرُ. C'est tout son plan. La première fois, on lève les mains. Pour les autres, on peut les lever ou non. Après chaque fois, on demande du bien pour le défunt.
+Deuxième partie. Une personne vit ses derniers instants. On la tourne vers la qibla, avec douceur. Et quand elle est morte, on lui ferme les yeux.
 
-*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
 
-**Tout, dans l'ordre**
+**La dernière phrase**
 
-Première fois, puis une invocation. Deuxième fois, troisième fois : la même chose. Quatrième fois : on peut encore faire une invocation, pour tous les musulmans. Enfin, un seul salut, à voix très basse. La prière est finie.
+Près d'elle, on dit doucement cette phrase, pour qu'elle puisse la dire aussi. لَا إِلَٰهَ إِلَّا اللَّهُ. On ne la force pas. On la dit tranquillement, à côté d'elle. C'est la première phrase que l'on dit en entrant dans l'islam. C'est beau que ce soit aussi la dernière.
 
-*Source : Résumé de la leçon. رِسَالَة, chapitre 21, p. 52-53*
-
-
-### 4. Que dire ?
-
-**Des mots libres**
-
-Quatrième partie. Que dire pour le défunt ? Il n'y a pas de phrase obligatoire. Tu peux demander du bien pour lui avec tes mots. On commence par louer Dieu, et par demander du bien pour le Prophète. Puis on parle du défunt. Voici de belles phrases, que l'on dit souvent.
-
-*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
-
-**Pour le défunt**
-
-Première phrase. Écoute. اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ. Ô mon Dieu, pardonne-lui, et fais-lui miséricorde. Répète après lui : اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ. [silence 6 s] Pour une femme, on change la fin des mots, car on parle d'elle.
-
-*Source : رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi*
-
-**Une maison meilleure**
-
-Deuxième phrase. وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ. Donne-lui une maison meilleure que la sienne, et une famille meilleure que la sienne.
-
-*Source : رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi*
-
-**Pour nous tous**
-
-Et après la quatrième fois, on prie pour tout le monde. اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا. Ô mon Dieu, pardonne à nos vivants et à nos morts. وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا. Aux jeunes et aux âgés, aux hommes et aux femmes.
-
-*Source : رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Pour un enfant
+### 3. Le chagrin
 
-**Quand c'est un enfant**
+**Peut-on pleurer ?**
 
-Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais les mots sont pour lui, et pour ses parents. On demande que cet enfant soit un trésor, qui attend ses parents auprès de Dieu. Et on demande pour lui une maison meilleure que la sienne.
+Troisième partie. Et ceux qui restent ? Oui, on peut pleurer. Les larmes ne sont pas une faute. Si l'on trouve la force d'être patient, c'est encore plus beau. Mais on ne hurle pas, et on ne se lamente pas en criant.
 
-*Source : رِسَالَة, chapitre 22, p. 54. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
 
-**Une grande récompense**
 
-Celui qui fait cette prière a une grande récompense. Et celui qui reste jusqu'à la mise en terre en a une seconde. Chacune est comparée à une montagne entière. Alors, si tu entends que quelqu'un est mort, et que tu peux y aller, vas-y. Même si tu ne le connaissais pas.
+### 4. Laver et envelopper
 
-*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
+**Laver le corps**
+
+Quatrième partie. On lave le corps, avec beaucoup de respect. Le but est simple : qu'il soit propre. On le lave trois fois, cinq fois, ou plus, mais toujours un nombre impair. On utilise de l'eau et une plante, le sidr. Au dernier lavage, on ajoute du camphre, qui sent bon. On cache toujours ce qui doit rester caché. On ne coupe ni les ongles, ni les cheveux.
+
+*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+
+**Qui lave ?**
+
+Les hommes lavent un homme, et les femmes lavent une femme. Mais un mari peut laver sa femme, et une femme son mari. C'est un dernier geste d'amour.
+
+*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+
+**Le tissu blanc**
+
+Puis on enveloppe le corps dans des tissus. Trois, cinq ou sept : encore un nombre impair. مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ a été enveloppé dans trois tissus blancs, tout simples. On met aussi du parfum, surtout aux endroits qui touchaient le sol pendant la prière.
+
+*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. La mise en terre
+
+**Dans la tombe**
+
+Cinquième partie. On fait d'abord la prière pour le défunt : c'est la prochaine leçon. Puis on l'accompagne à pied. On le pose dans la tombe, sur le côté droit, tourné vers la qibla. On demande à Dieu de l'accueillir, et de l'aider.
+
+*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+
+**Une tombe simple**
+
+La tombe reste simple. On ne construit rien au-dessus, et on ne la décore pas. Riche ou pauvre, connu ou inconnu : tout le monde part de la même façon.
+
+*Source : رِسَالَة, chapitre 20, p. 51-52. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Dans cette prière, combien de fois dit-on اللَّهُ أَكْبَرُ ? [silence 4 s] Quatre fois. Deuxième question. Y a-t-il une prosternation ? [silence 4 s] Non, on reste debout. Troisième question. Combien de saluts y a-t-il à la fin ? [silence 4 s] Un seul.
+Terminons par trois questions. Première question. Quelle est la phrase que l'on dit près d'un mourant ? [silence 4 s] لَا إِلَٰهَ إِلَّا اللَّهُ. Deuxième question. Quand on perd quelqu'un, peut-on pleurer ? [silence 4 s] Oui, mais sans pousser de cris. Troisième question. Comment doit être une tombe ? [silence 4 s] Elle doit rester simple.
 
-*Source : Réponses : رِسَالَة, chapitre 21, p. 52*
+*Source : Réponses : رِسَالَة, chapitre 20, p. 50-52*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends par cœur la première phrase, celle qui demande le pardon. Et dis-la pour une personne que tu as perdue. Dans la leçon vingt-quatre, nous commencerons un grand sujet : le jeûne du Ramadan. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Pense à une personne que tu as perdue, et demande à Dieu de lui faire du bien. Et parle de ce sujet avec ta famille, calmement. Dans la leçon vingt-trois, tu apprendras la prière pour le défunt. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 21 à 23, p. 52-55. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 20 à 22, p. 50-54. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitres 21 et 22**
-> وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا
-> وَالتَّكْبِيرُ عَلَى الجَنَازَةِ أَرْبَعُ تَكْبِيرَاتٍ
-> وَيُقَالُ فِي الدُّعَاءِ عَلَى المَيِّتِ غَيْرُ شَيْءٍ مَحْدُودٍ وَذَلِكَ كُلُّهُ وَاسِعٌ
-> اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ
-> وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ
-> اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا
-> وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا
-> وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ
-> وَالسَّلَامُ مِنَ الصَّلَاةِ عَلَى الجَنَائِزِ تَسْلِيمَةٌ وَاحِدَةٌ خَفِيَّةٌ لِلْإِمَامِ وَالمَأْمُومِ
+**Risâla, chapitre 20**
+> وَيُسْتَحَبُّ اسْتِقْبَالُ القِبْلَةِ بِالمُحْتَضَرِ
+> وَلَا بَأْسَ بِالبُكَاءِ بِالدُّمُوعِ حِينَئِذٍ
+> وَيُنْهَى عَنِ الصُّرَاخِ وَالنِّيَاحَةِ
+> وَلَكِنْ يُنَقَّى وَيُغْسَلُ وِتْرًا بِمَاءٍ وَسِدْرٍ
+> وَلَا بَأْسَ بِغُسْلِ أَحَدِ الزَّوْجَيْنِ صَاحِبَهُ
+> وَيُسْتَحَبُّ أَنْ يُكَفَّنَ المَيِّتُ فِي وِتْرٍ
+> وَيُجْعَلُ المَيِّتُ فِي قَبْرِهِ عَلَى شِقِّهِ الأَيْمَنِ
+> وَيُكْرَهُ البِنَاءُ عَلَى القُبُورِ وَتَجْصِيصُهَا
+> وَيُلَقَّنُ لَا إِلَهَ إِلَّا اللَّهُ عِنْدَ المَوْتِ
+> وَقَدْ كُفِّنَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي ثَلَاثَةِ أَثْوَابٍ بِيضٍ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la première sourate dans cette prière. Le livre n'en parle pas (l'école malikite commence par la louange), la leçon non plus. D'autres écoles la récitent. Faut-il le signaler ?
-- Les invocations sont des extraits de la longue invocation du livre, dits par Muhammad Jumah (OpenDua). L'ordre du livre est gardé, mais des phrases sont passées.
-- « Un trésor, qui attend ses parents auprès de Dieu » est notre façon de dire le gage et la réserve du livre.
-- « Même si tu ne le connaissais pas » est de nous.
-- Le livre dit aussi que l'enfant qui n'a pas crié à la naissance n'a pas cette prière, comment ranger plusieurs défunts, et que l'on prie sur la tombe si l'on a oublié : la leçon ne le dit pas.
+- **À vérifier en priorité** : la leçon ne parle pas de celui qui meurt au combat, de celui qui se donne la mort (le livre dit que l'on prie pour lui), ni du père non musulman. Ce sont des sujets sensibles. Faut-il les traiter ?
+- La lecture de la sourate 36 près du mourant : le livre dit que certains l'ont permise et que Mâlik ne la pratiquait pas. La leçon n'en parle pas.
+- « Les hommes lavent un homme, et les femmes lavent une femme » : le livre le laisse comprendre par les exceptions qu'il donne.
+- « On ne la force pas », « c'est beau que ce soit aussi la dernière », « c'est un dernier geste d'amour » et « tout le monde part de la même façon » sont de nous.
+- « Tourné vers la qibla » dans la tombe : le livre parle de la niche creusée du côté de la qibla.
+- Le livre dit de marcher devant le convoi : la leçon dit seulement « on l'accompagne à pied ».
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

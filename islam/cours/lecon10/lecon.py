@@ -1,162 +1,124 @@
-# Leçon 10. Tout vient du livre, avec la page. L'appel complet : Aaqib Azeez (domaine public, CC0), remis dans la forme exacte du livre (outils/adhan.py). Dessins : cours/dessins.js.
-NUMERO, TITRE = 10, "L'appel à la prière"
-PLAN = ["Rappel", "À quoi ça sert ?", "Les phrases", "Écouter l'appel", "Le second appel"]
-B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
-C9 = "رِسَالَة, chapitre 9, p. 32. " + B
-TA, S1, S2, HS, HF, LA = "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ", "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ", "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ", "حَيَّ عَلَى الصَّلَاةِ", "حَيَّ عَلَى الفَلَاحِ", "لَا إِلَٰهَ إِلَّا اللَّهُ"
-KH, QA = "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ", "قَدْ قَامَتِ الصَّلَاةُ"
-T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la dixième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
- ("Bienvenue dans cette dixième leçon.", .8)]),
-dict(p=0, e=[dict(t="titre", q=0, n="Leçon 10", x="L'appel à la prière", s="Lecture guidée de la رِسَالَة, chapitre 9")], d=[
- ("Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière.", .5),
- ("Aujourd'hui, tu vas comprendre chacune de ses phrases.", .9)]),
-dict(p=1, h="Rappel de la leçon 9", e=[
- dict(t="qu", q=1, r=2, x="Comment s'appelle la prière de l'aube ?", y="الصُّبْح"),
- dict(t="qu", q=3, r=4, x="Et celle du coucher du soleil ?", y="المَغْرِب")],
- s="رِسَالَة, chapitre 8, p. 31", d=[
- ("D'abord, deux questions sur la leçon précédente.", .5),
- ("Comment s'appelle la prière de l'aube ?", 4.0), ("C'est الصُّبْح.", .8),
- ("Et celle du coucher du soleil ?", 4.0), ("C'est المَغْرِب.", .9)]),
-dict(p=2, h="Le mot à retenir", g=[["minaret", 0]], e=[
- dict(t="mot", q=0, a="الأَذَان", f="l'appel à la prière"), dict(t="rep", q=1)],
- s="Mot tiré du livre, رِسَالَة, titre du chapitre 9", d=[
- ("Deuxième partie. Le mot de cette leçon est الأَذَان. C'est l'appel à la prière. Il annonce que l'heure de la prière est arrivée.", .8),
- ("Écoute, puis répète : الأَذَان.", 3.0), ("Encore une fois : الأَذَان.", 3.0)]),
-dict(p=2, h="Qui le fait ?", e=[
- dict(t="cit", q=1, a="وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ", f="Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »"),
- dict(t="pt", q=2, x="« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant")],
- s=C9, d=[
- ("Qui doit faire cet appel ?", 0.6),
- ("Dans les mosquées, il est obligatoire. Et aussi dans les groupes qui se retrouvent régulièrement pour prier.", 0.7),
- ("Et l'homme qui prie tout seul ? S'il le fait, c'est bien.", 0.7),
- ("Il y a aussi un second appel, plus court, juste avant la prière. Nous le verrons à la fin.", 0.9)]),
-dict(p=2, h="À quel moment ?", e=[
- dict(t="cit", q=1, a="وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ", f="On ne le fait pas « avant le temps de cette prière », sauf pour la prière de l'aube."),
- dict(t="cit", q=2, a="فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ", f="dans le dernier sixième de la nuit")],
- s="رِسَالَة, chapitre 9, p. 32. Texte arabe : « dernier sixième ». La traduction Bercher écrit : « dernier tiers de la nuit »", d=[
- ("Peut-on appeler en avance ?", 0.5),
- ("Non. On attend l'heure de la prière. Il y a une seule exception : la prière de l'aube.", 0.6),
- ("Pour elle, on peut appeler plus tôt, dans le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.", 0.9)]),
-dict(p=3, h="1. Dieu est le plus grand", e=[
- dict(t="mot", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"), dict(t="rep", q=3)],
- s=C9, d=[
- ("Troisième partie : les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muezzin.", 0.6),
- ("اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 0.9),
- ("Cela veut dire : Dieu est le plus Grand. On le dit deux fois.", 0.7),
- ("À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 5)]),
-dict(p=3, h="2. Les deux témoignages", e=[
- dict(t="cit", q=1, a=S1, f="« Je témoigne qu'il n'y a d'autre Divinité que Dieu ! »"),
- dict(t="cit", q=3, a=S2, f="« Je témoigne que Muhammad est le Messager de Dieu ! »")],
- s=C9, d=[
- ("Ensuite viennent deux phrases que tu connais déjà. Tu les as apprises dans la leçon trois.", 0.5),
- ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.", 0.8),
- ("Je témoigne qu'il n'y a d'autre divinité que Dieu.", 0.7),
- ("أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 0.8),
- ("Je témoigne que مُحَمَّد est le Messager de Dieu.", 0.7),
- ("On dit chaque phrase deux fois.", 0.9)]),
-dict(p=3, h="3. À voix basse, puis à voix haute", e=[
- dict(t="cit", q=1, a="ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ", f="« Puis on répète [ce double témoignage] en haussant la voix »"),
- dict(t="pt", q=2, x="Dans l'appel, on entend donc chaque témoignage deux fois")],
- s=C9, d=[
- ("Comment fait le muezzin pour ces deux témoignages ?", 0.5),
- ("La première fois, à voix basse. Puis il les reprend, à voix haute.", 0.7),
- ("C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.", 0.9)]),
-dict(p=3, h="4. L'invitation", e=[
- dict(t="cit", q=1, a=HS, f="« Venez à la prière ! »"),
- dict(t="cit", q=3, a=HF, f="« Venez au succès ! »")],
- s=C9, d=[
- ("Maintenant, on invite les gens.", 0.5),
- ("حَيَّ عَلَى الصَّلَاةِ.", 0.8),
- ("Venez à la prière ! On le dit deux fois.", 0.7),
- ("حَيَّ عَلَى الفَلَاحِ.", 0.8),
- ("Venez au succès ! On le dit aussi deux fois.", 0.9)]),
-dict(p=3, h="Seulement pour la prière de l'aube", e=[
- dict(t="mot", q=1, a=KH, f="« La prière vaut mieux que le sommeil. »")],
- s=C9, d=[
- ("Pour la prière de l'aube, on ajoute ici ces mots, deux fois.", 0.5),
- ("الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ.", 0.8),
- ("La prière vaut mieux que le sommeil.", 0.7),
- ("On ne dit cette phrase pour aucune autre prière.", 0.7),
- ("Notre muezzin ne dit donc pas cette phrase dans son appel.", 0.9)]),
-dict(p=3, h="5. La fin", e=[
- dict(t="cit", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"),
- dict(t="cit", q=3, a=LA, f="« Il n'y a d'autre divinité que Dieu. »")],
- s=C9, d=[
- ("L'appel se termine comme il a commencé.", 0.5),
- ("اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 0.8),
- ("Puis vient la dernière phrase.", 0.5),
- ("لَا إِلَٰهَ إِلَّا اللَّهُ.", 0.8),
- ("Il n'y a d'autre divinité que Dieu.", 0.7),
- ("Attention : cette dernière phrase, on la dit une seule fois.", 0.9)]),
-dict(p=4, h="L'appel en entier", e=[
- dict(t="appel", q=0, m=[[TA, 0, ""], [S1, 1, "2 fois"], [S2, 2, "2 fois"], [HS, 3, "2 fois"], [HF, 4, "2 fois"], [TA + " " + LA, 5, ""]])],
- s="رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez. Ce que l'on entend à voix haute", d=[
- ("Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.", .8),
- ("@adhan", 1.2)]),
-dict(p=5, h="Juste avant de prier", e=[
- dict(t="mot", q=0, a="الإِقَامَة", f="le second appel, juste avant la prière"), dict(t="rep", q=1)],
- s="Mot tiré du livre, رِسَالَة, titre du chapitre 9", d=[
- ("Cinquième partie. Quand on est prêt à prier, on fait le second appel. Il s'appelle الإِقَامَة.", .8),
- ("Écoute, puis répète : الإِقَامَة.", 3.0)]),
-dict(p=5, h="Pour qui ?", e=[
- dict(t="pt", q=0, x="L'homme, même seul : « c'est pour lui une obligation »"),
- dict(t="pt", q=1, x="La femme : si elle le fait, « cela est louable »"),
- dict(t="pt", q=2, x="« sinon, elle n'encourt aucune responsabilité »")],
- s=C9, d=[
- ("L'homme doit le faire, même quand il prie seul. C'est une obligation pour lui.", 0.7),
- ("Et la femme ? Si elle le fait, c'est bien.", 0.7),
- ("Si elle ne le fait pas, on ne lui reproche rien.", 0.9)]),
-dict(p=5, h="Chaque phrase une seule fois", e=[
- dict(t="appel", q=0, m=[[TA, "i", ""], [S1, "i", "1 fois"], [S2, "i", "1 fois"], [HS, "i", "1 fois"], [HF, "i", "1 fois"], [QA, "i", "1 fois : la phrase nouvelle"], [TA, "i", ""], [LA, "i", "1 fois"]])],
- s="رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez ; la phrase nouvelle est dite par la voix arabe du cours", d=[
- ("Cette fois, on dit chaque phrase une seule fois. Sauf une : Dieu est le plus Grand. Celle-là, on la dit deux fois, au début et à la fin. Écoute.", 0.7),
- ("@iqama", 1)]),
-dict(p=5, h="La phrase nouvelle", e=[
- dict(t="mot", q=1, a=QA, f="« Le temps de la prière est venu. »"), dict(t="rep", q=3)],
- s=C9, d=[
- ("As-tu remarqué la phrase nouvelle ?", 0.5),
- ("قَدْ قَامَتِ الصَّلَاةُ.", 0.8),
- ("Cela veut dire : le temps de la prière est venu. C'est le signal : la prière va commencer.", 0.7),
- ("À toi. قَدْ قَامَتِ الصَّلَاةُ.", 4)]),
-dict(p=5, h="Vérifions", e=[
- dict(t="qu", q=1, r=2, x="Que veut dire le mot الأَذَان ?", y="L'appel à la prière"),
- dict(t="qu", q=3, r=4, x="Combien de fois prononce-t-on la toute dernière phrase ?", y="Une seule fois"),
- dict(t="qu", q=5, r=6, x="Quelle prière a une phrase en plus dans son appel ?", y="Celle de l'aube")],
- s="Réponses : رِسَالَة, chapitre 9, p. 32", d=[
- ("Terminons par trois questions.", .5),
- ("Première question. Que veut dire le mot الأَذَان ?", 4.0), ("L'appel à la prière.", .8),
- ("Deuxième question. Combien de fois prononce-t-on la toute dernière phrase ?", 4.0), ("Une seule fois.", .8),
- ("Troisième question. Quelle prière a une phrase en plus dans son appel ?", 4.0), ("Celle de l'aube.", .9)]),
-dict(p=5, h="Pour la prochaine fois", e=[
- dict(t="pt", q=1, x="Réécouter l'appel en entier, en suivant les phrases"),
- dict(t="pt", q=2, x="Apprendre par cœur le second appel"),
- dict(t="suite", q=3, n="Leçon 11", x="Chapitre 10 : comment prier")],
- s="رِسَالَة, chapitres 9 et 10, p. 32-33. " + B, d=[
- ("Pour la prochaine fois, voici ton travail.", .4),
- ("Réécoute l'appel en entier, en suivant les phrases.", .5),
- ("Et apprends par cœur le second appel, petit à petit.", .6),
- ("Dans la leçon onze, nous commencerons enfin la prière elle-même.", .6),
- ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
+# Leçon 10. Suit le livre passage après passage, dans son ordre, sans rien prendre plus loin. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
+from communs import *
+neuf()
+NUMERO, TITRE = 10, "Les cinq prières et leurs heures"
+PLAN = ["Rappel", "Les cinq noms", "Le jour", "Le soir", "Pratique et révision"]
+C8 = "رِسَالَة, chapitre 8, p. 31. " + B
+C82 = "رِسَالَة, chapitre 8, p. 31-32. " + B
+T = debut(10, "dixième", "Les cinq prières<br>et leurs heures", "chapitre 8", [
+ "Tu sais maintenant te purifier. Il est temps de parler de la prière.",
+ "Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune."]) + [
+rappel(10, "رِسَالَة, chapitre 6, p. 29", [
+ ("Que veut dire le mot التَّيَمُّم ?", "Se purifier avec la terre, sans eau", "Que veut dire le mot التَّيَمُّم ?", "Se purifier avec la terre, sans eau."),
+ ("Combien de fois pose-t-on les mains sur la terre ?", "Deux fois", "Et combien de fois pose-t-on les mains sur la terre ?", "Deux fois.")]),
+dict(p=2, h="Les cinq noms", e=[
+ dict(t="lig", q=1, a="الصُّبْح", f="À l'aube"), dict(t="lig", q=2, a="الظُّهْر", f="Au milieu du jour"),
+ dict(t="lig", q=3, a="العَصْر", f="L'après-midi"), dict(t="lig", q=4, a="المَغْرِب", f="Au coucher du soleil"), dict(t="lig", q=5, a="العِشَاء", f="La nuit")],
+ s=C8, d=[
+ ("Deuxième partie. Il y a cinq prières dans une journée. Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi.", .6),
+ ("À l'aube, c'est الصُّبْح.", 3.0), ("Au milieu du jour, c'est الظُّهْر.", 3.0), ("L'après-midi, c'est العَصْر.", 3.0),
+ ("Au coucher du soleil, c'est المَغْرِب.", 3.0), ("Et la nuit, c'est العِشَاء.", 3.0)]),
+dict(p=3, h="1. La prière de l'aube", g=[["aube", 2], ["aubeFin", 3]], e=[
+ dict(t="pt", q=0, x="« considérée comme la prière centrale [dont parle le Coran] chez les gens de Médine »"),
+ dict(t="geste", q=2, a="فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ", f="Début : « quand l'aurore fend [les ténèbres] en répandant de la lumière à l'extrême Est »"),
+ dict(t="pt", q=3, x="Fin : « la clarté brillante qui … accompagne l'apparition du bord du disque solaire »")],
+ s=C8, d=[
+ ("Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube.", 0.6),
+ ("Pour les savants de Médine, la ville du Prophète, c'est la prière du milieu, celle dont parle le Coran.", 0.7),
+ ("Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. Le temps de la prière commence.", 1),
+ ("Il se termine quand il fait bien clair, et que le bord du soleil va se montrer.", 0.8),
+ ("Mais le mieux, c'est de prier au début.", 0.9)]),
+dict(p=3, h="Une astuce : regarder l'ombre", g=[["midi", 1], ["ombre1", 3]], e=[
+ dict(t="pt", q=1, x="Plante un bâton dans le sol : il fait une ombre"),
+ dict(t="pt", q=2, x="Au milieu du jour, l'ombre est très courte"),
+ dict(t="pt", q=3, x="Puis le soleil descend, et l'ombre grandit")],
+ s="Exemple de la chaîne, pour comprendre l'ombre dont parle la رِسَالَة, chapitre 8, p. 31", d=[
+ ("Pour les deux prières suivantes, on regarde l'ombre. Voici un exemple, pour bien comprendre.", 0.5),
+ ("Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre.", 0.7),
+ ("Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte.", 0.7),
+ ("Ensuite, le soleil descend, et l'ombre grandit.", 2.4)]),
+dict(p=3, h="2. La prière du milieu du jour", g=[["midi", 0], ["ombre1", 1]], e=[
+ dict(t="geste", q=1, a="إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ", f="Début : « le moment où le soleil décline du milieu du ciel et où l'ombre commence à augmenter »")],
+ s=C8, d=[
+ ("La deuxième prière est الظُّهْر, la prière du milieu du jour.", 0.5),
+ ("Le soleil est tout en haut. Dès qu'il commence à descendre, l'ombre commence à grandir. C'est l'heure de prier.", 2.4)]),
+dict(p=3, h="Et en été ?", g=[["midi", 0]], e=[
+ dict(t="cit", q=1, f="« En été, il est recommandé de retarder cette prière jusqu'au moment où l'ombre de chaque chose a augmenté d'un quart »"),
+ dict(t="pt", q=3, x="Un autre avis : seulement « dans les mosquées, pour permettre aux fidèles d'arriver à temps »"),
+ dict(t="pt", q=4, x="Un autre avis : « même s'il est seul »")],
+ s=C8, d=[
+ ("Et en été ?", 0.5),
+ ("En été, il est recommandé de prier un peu plus tard, quand l'ombre a grandi d'un quart du bâton.", 0.7),
+ ("Un quart, c'est un petit morceau : quatre quarts font un bâton entier.", 0.7),
+ ("Il existe un autre avis : on attend seulement à la mosquée, pour que les gens aient le temps de venir.", 0.7),
+ ("Et selon un autre encore : quand il fait très chaud, il vaut mieux attendre la fraîcheur, même quand on prie seul.", 0.9)]),
+tb(3, "La fin de ce temps", C8, [
+ pt(0, "« le moment où l'ombre de chaque objet devient égale à cet objet »")], [
+ "Ce temps se termine quand l'ombre a grandi de la taille du bâton.",
+ "On ne compte donc pas la petite ombre du milieu du jour."], [["ombre1", 0]]),
+dict(p=3, h="3. La prière de l'après-midi", g=[["ombre1", 0], ["ombre2", 2]], e=[
+ dict(t="geste", q=1, a="وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ", f="Début : la fin du temps de la prière précédente"),
+ dict(t="pt", q=2, x="Fin : « le moment où l'ombre de chaque objet devient égale à deux fois celui-ci »")],
+ s=C8, d=[
+ ("La troisième prière est العَصْر, la prière de l'après-midi.", 0.5),
+ ("Son temps commence quand celui de la prière précédente se termine. L'une finit, et l'autre commence.", 0.8),
+ ("Il se termine quand l'ombre a grandi de deux fois la taille du bâton.", 2)]),
+tb(3, "3. Deux autres avis", C8, [
+ pt(0, "« faisant face au soleil, debout, sans baisser légèrement ni incliner totalement la tête, le fidèle aperçoit le soleil du regard »"),
+ pt(2, "L'avis de Malik : « tant que le soleil ne pâlit pas »")], [
+ "Il existe un autre avis pour le début. Mets-toi debout, face au soleil, la tête droite. Si ton regard tombe sur le soleil, le temps a commencé. Si le soleil est encore trop haut, attends.",
+ ("Mais attention : ne fixe jamais le soleil, c'est dangereux pour les yeux.", .7),
+ "Et pour la fin, مَالِك dit que ce temps dure tant que le soleil ne pâlit pas. Pâlir, c'est devenir moins brillant."]),
+dict(p=4, h="4. La prière du coucher du soleil", g=[["couchant", 1]], e=[
+ dict(t="geste", q=1, a="فَوَقْتُهَا غُرُوبُ الشَّمْسِ", f="« … son temps, c'est le coucher du soleil. »"),
+ dict(t="pt", q=2, x="« Quand donc le soleil se cache derrière le voile [de la nuit tombante] cette prière est obligatoire et on ne peut la retarder. »"),
+ dict(t="pt", q=3, x="« le voyageur ne peut l'abréger »")],
+ s=C8, d=[
+ ("Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب.", 0.5),
+ ("Son temps, c'est le coucher du soleil.", 1.8),
+ ("Quand le soleil se cache, cette prière est obligatoire, et on ne la retarde pas. On la fait donc tout de suite.", 0.7),
+ ("Même en voyage, on ne raccourcit pas cette prière.", 0.9)]),
+dict(p=4, h="5. La prière de la nuit", g=[["rouge", 0], ["nuit", 2]], e=[
+ dict(t="geste", q=1, a="غَيْبُوبَةُ الشَّفَقِ", f="Début : quand « disparaît la lueur crépusculaire du soir »"),
+ dict(t="pt", q=3, x="Jusqu'au « premier tiers de la nuit pour ceux qui veulent la différer en raison d'une occupation ou d'une excuse »"),
+ dict(t="pt", q=4, x="« Mais il vaut mieux faire cette prière tout au début de son temps. »")],
+ s=C82, d=[
+ ("La cinquième prière est العِشَاء, la prière de la nuit.", 0.5),
+ ("Après le coucher du soleil, il reste une lueur rouge dans le ciel. Il faut attendre qu'elle disparaisse.", 0.8),
+ ("Quand il n'y a plus de rouge, le temps de la prière commence.", 1.6),
+ ("Tu as une occupation, ou une excuse ? Tu peux attendre jusqu'à la fin du premier tiers de la nuit. On coupe la nuit en trois parts, et on prend la première.", 0.8),
+ ("Mais il vaut mieux prier tout au début.", 0.9)]),
+dict(p=4, h="Avant et après cette prière", e=[
+ dict(t="pt", q=0, x="« Ceux qui prient dans les mosquées, pourront sans inconvénients la retarder un peu »"),
+ dict(t="cit", q=1, f="« Il est réprouvable de dormir avant et, après, de s'entretenir de choses qui n'ont point un caractère d'occupation [sérieuse]. »")],
+ s="رِسَالَة, chapitre 8, p. 32. " + B, d=[
+ ("À la mosquée, on peut attendre un peu, pour que les gens se rassemblent.", 0.7),
+ ("Encore un conseil pour le soir : ne dors pas avant d'avoir fait cette prière. Ce n'est pas bien vu.", 0.6),
+ ("Et après la prière, évite de discuter sans raison sérieuse.", 0.9)]),
+dict(p=5, h="On recommence ensemble", e=[
+ dict(t="gril", q=0, m=[["aube", 1, 0, "L'aube"], ["midi", 2, 0, "Milieu du jour"], ["ombre1", 3, 0, "L'après-midi"], ["couchant", 4, 0, "Coucher du soleil"], ["nuit", 5, 0, "La nuit"]])],
+ s="رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne", d=[
+ ("Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi.", .8),
+ ("C'est l'aube : الصُّبْح.", 3.0), ("C'est le milieu du jour : الظُّهْر.", 3.0), ("C'est l'après-midi : العَصْر.", 3.0),
+ ("C'est le coucher du soleil : المَغْرِب.", 3.0), ("C'est la nuit : العِشَاء.", 3.0)]),
+dict(p=5, h="Dans la vie de tous les jours", e=[
+ dict(t="pt", q=1, x="Beaucoup de mosquées donnent un calendrier avec les heures de prière"),
+ dict(t="pt", q=2, x="Les heures changent un peu chaque jour, car elles suivent le soleil")],
+ s="Conseil pratique de la chaîne, qui ne vient pas du livre", d=[
+ ("Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi.", .5),
+ ("Beaucoup de mosquées donnent un calendrier, avec les heures de prière de ta ville.", .7),
+ ("Ces heures changent un peu chaque jour, car elles suivent le soleil. Maintenant, tu sais pourquoi.", .9)]),
 ]
-# Contrôlé lettre pour lettre par outils/verifier_sources.py
-SOURCES = f'''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
+T += fin(10, 5, "رِسَالَة, chapitre 8, p. 31", [
+ ("Comment s'appelle la prière de l'aube ?", "الصُّبْح", "Comment s'appelle la prière de l'aube ?", "C'est الصُّبْح."),
+ ("Quelle prière fait-on au coucher du soleil ?", "المَغْرِب", "Quelle prière fait-on au coucher du soleil ?", "C'est المَغْرِب."),
+ ("Comment s'appelle la prière de la nuit ?", "العِشَاء", "Comment s'appelle la prière de la nuit ?", "C'est العِشَاء.")], [
+ ("Apprendre les cinq noms, dans l'ordre", "Apprends les cinq noms, dans l'ordre."),
+ ("Regarder le ciel à l'aube, au milieu du jour et au coucher du soleil", "Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil.")],
+ ("Chapitre 9 : l'appel à la prière", "Dans la leçon onze, tu apprendras l'appel à la prière."), "رِسَالَة, chapitres 8 et 9, p. 31-32")
 
-**Risâla, chapitre 9**
-> وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ
-> وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ
-> فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ
-> ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ
-> {TA} {S1} {S1} {S2} {S2}
-> {S1} {S1} {S2} {S2} {HS} {HS} {HF} {HF}
-> {KH} {KH}
-> {TA} {LA} مَرَّةً وَاحِدَةً
-> {TA} {S1} {S2} {HS} {HF} {QA} {TA} {LA}'''
-RELECTEUR = '''- **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع). La leçon explique que la première fois se dit à voix basse et la reprise à voix haute, donc qu'on entend chaque témoignage deux fois. Le livre dit seulement « plus fort que la première fois » : les mots « à voix basse » ne viennent pas de lui, mais de résumés trouvés en ligne. Est-ce juste ?
-- Le début suit le livre : deux « اللَّهُ أَكْبَرُ ». Le muezzin en dit quatre dans son enregistrement ; deux sont retirés. Faut-il prévenir l'élève ?
-- L'explication de l'appel est faite avec la même voix (Aaqib Azeez). La phrase de l'aube et « قد قامت الصلاة », absentes de son appel, sont dites par la voix arabe de synthèse.
-- Le second appel est composé avec les phrases du même lecteur, une fois chacune. « قد قامت الصلاة » n'est pas dans son enregistrement : la voix arabe du cours la dit. Est-ce acceptable ?
-- L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''
+SOURCES = sources("chapitre 8", ["فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ", "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ", "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ", "فَوَقْتُهَا غُرُوبُ الشَّمْسِ", "غَيْبُوبَةُ الشَّفَقِ"])
+RELECTEUR = """- **À vérifier en priorité** : le début et la fin de chaque heure. La leçon donne l'heure « de choix » que décrit le chapitre ; elle ne parle pas de l'heure « de nécessité » (ضَرُورِي), qui n'est pas dans ce chapitre. Faut-il l'ajouter ?
+- L'ombre : la leçon dit « l'ombre a grandi d'une fois, puis de deux fois, la taille du bâton, à partir de l'ombre de midi » (مِثْلَهُ, مِثْلَيْهِ بَعْدَ ظِلِّ نِصْفِ النَّهَارِ). Est-ce assez clair ?
+- En été : le texte arabe dit que l'ombre augmente « d'un quart » de chaque chose ; la traduction dit un quart de l'ombre de midi. La leçon suit l'arabe (un quart du bâton).
+- Les deux tableaux « Une astuce » et « Dans la vie de tous les jours » sont de nous, et signalés comme tels. La phrase « ne fixe jamais le soleil » est aussi de nous, par prudence.""" + REGLES

@@ -1,96 +1,83 @@
 # Leçon 21. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 21, "Les deux fêtes, l'éclipse et la pluie"
-PLAN = ['Rappel', 'Les deux fêtes', 'La prière de la fête', "L'éclipse", 'Demander la pluie']
-C17 = "رِسَالَة, chapitre 17, p. %s. " + B
-TK = "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ"
-T = debut(21, "vingt et unième", "Les deux fêtes,<br>l'éclipse et la pluie", "chapitres 17 à 19", [
- f"Il y a des prières pour les jours de joie, et des prières pour les moments où l'on a besoin d'aide. Toutes sont pour {DIEU}.",
- "Commençons par la joie : les deux grandes fêtes."]) + [
-rappel(21, "رِسَالَة, chapitre 15, p. 47", [
+NUMERO, TITRE = 21, "La prière du vendredi"
+PLAN = ['Rappel', 'Une prière à part', 'Se préparer', 'À la mosquée', 'Et en cas de danger ?']
+C = "رِسَالَة, chapitre 15, p. %s. " + B
+T = debut(21, "vingt et unième", "La prière du vendredi", "chapitres 15 et 16", [
+ f"Une fois par semaine, les musulmans se rassemblent pour prier {DIEU}, tous ensemble.",
+ "C'est le vendredi. Aujourd'hui, tu vas savoir comment te préparer, et ce qui se passe à la mosquée."]) + [
+rappel(21, "رِسَالَة, chapitre 14, p. 46", [
+ ("En voyage, combien de tours à midi ?", "Deux", "En voyage, combien de tours a la prière de midi ?", "Deux tours."),
+ ("Chez soi, peut-on raccourcir ?", "Non, il faut avoir quitté sa ville", "Peut-on raccourcir la prière avant de quitter sa ville ?", "Non. Il faut avoir laissé les maisons derrière soi.")]),
+tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 15, p. 47", [
+ lig(1, "الجُمُعَة", "al-joumou‘a", "Le vendredi", "et la prière de ce jour"),
+ lig(2, "الخُطْبَة", "al-khoutba", "Le discours", "que l'imam fait avant la prière"), rep(4)], [
+ "Deuxième partie. Le vendredi, à midi, la prière est différente.",
+ ("Elle s'appelle الجُمُعَة.", .7),
+ ("L'imam parle d'abord aux gens. Ce discours s'appelle الخُطْبَة.", .7),
+ "Ensuite, on prie deux tours, au lieu des quatre de midi.",
+ ("Répète : الجُمُعَة.", 3.0), ("الخُطْبَة.", 3.0)]),
+tb(2, "C'est une obligation", C % 47, [
+ cit(1, "وَالسَّعْيُ إِلَى الجُمُعَةِ فَرِيضَةٌ", "wa s-sa‘you ila l-joumou‘ati farîda", "« C'est une obligation divine que de se hâter vers la prière du vendredi »"),
+ pt(1, "Elle se fait « dans un groupe de fidèles »")], [
+ "Aller à cette prière, ce n'est pas un choix : c'est une obligation.",
+ "Et on ne la fait pas seul chez soi. Elle se fait en groupe, avec un imam."]),
+tb(2, "Pour qui ?", C % 47, [
+ cit(1, "وَلَا تَجِبُ عَلَى مُسَافِرٍ", "wa lâ tajibou ‘alâ mousâfir", "« elle n'est pas obligatoire pour le voyageur »"),
+ pt(2, "« ni pour la femme, ni pour l'impubère »"),
+ pt(3, "« Les femmes se placeront derrière les rangs des hommes »")], [
+ "Elle est obligatoire pour l'homme adulte qui habite la ville, ou tout près.",
+ "Elle n'est pas obligatoire pour le voyageur.",
+ "Ni pour la femme, ni pour l'enfant. Ils font alors la prière de midi, comme les autres jours.",
+ "Mais si une femme vient, elle prie avec les autres, derrière les hommes, et sa prière compte."]),
+tb(3, "Se laver", C % 47, [
+ geste(1, "وَالغُسْلُ لَهَا وَاجِبٌ", "wa l-ghouslou lahâ wâjib", "« Le lavage est obligatoire pour cette prière »")], [
+ "Troisième partie. On se prépare avant de partir.",
+ "On fait d'abord le grand lavage, celui de la leçon huit. Il est obligatoire pour cette prière.",
+ "Il existe un autre avis : beaucoup de savants le disent très recommandé, mais pas obligatoire."], [["corps", 0]]),
+tb(3, "Se faire beau", C % 47, [
+ cit(0, "وَلْيَتَطَيَّبْ لَهَا وَيَلْبَسْ أَحْسَنَ ثِيَابِهِ", "wa l-yatatayyab lahâ wa yalbas ahsana thiyâbih", "« se parfumer à cette intention et de revêtir ses plus beaux vêtements »")], [
+ "Ensuite, on se parfume, et on met ses plus beaux vêtements.",
+ "Chaque vendredi, c'est un peu comme une fête.",
+ "Et pour l'heure ? On part vers midi, quand il fait chaud, et non tôt le matin."]),
+tb(4, "Quand l'appel commence", C % 47, [
+ cit(0, "وَيَحْرُمُ حِينَئِذٍ البَيْعُ", "wa yahroumou hîna’idhini l-bay‘", "« toute vente devient illicite ainsi que tout ce qui peut détourner de se hâter vers cette prière »")], [
+ "Quatrième partie. L'imam s'assoit, et l'appel à la prière commence.",
+ "À ce moment, on arrête tout : on ne vend plus, on n'achète plus. On va prier.",
+ "Le travail attendra une heure."], [["minaret", 0]]),
+tb(4, "Écouter le discours", C % 47, [
+ cit(1, "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ", "wa younsitou li-l-imâmi fî khoutbatih", "« On doit écouter attentivement l'imam qui fait son prône et les fidèles lui feront face »"),
+ pt(3, "« s'asseoir au début et au milieu »")], [
+ "L'imam se lève, et il parle.",
+ "Tu te tournes vers lui, et tu écoutes en silence. On ne discute pas avec son voisin.",
+ "Le téléphone, lui aussi, se tait.",
+ "Au milieu, l'imam s'assoit un petit moment, puis il reprend."]),
+tb(4, "Prier deux tours", C % 47, [
+ cit(1, "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ<br>يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ", "wa yousalli l-imâmou rak‘atayni yajharou fîhimâ bi-l-qirâ’a", "« L'imam fait deux rak'a-s dans lesquelles il fait à voix haute les récitations coraniques »"),
+ pt(3, "Il est préférable « que le fidèle se retire après avoir achevé cette prière »")], [
+ "Le discours est fini. On se lève pour prier.",
+ "Deux tours seulement, et l'imam récite à voix haute. Tu l'écoutes, comme dans la leçon dix-sept.",
+ "Souvent, il récite la sourate soixante-deux, qui porte le nom du vendredi.",
+ "Après, on rentre chez soi. Les prières en plus se font plutôt à la maison."]),
+tb(5, "La prière en cas de danger", "رِسَالَة, chapitre 16, p. 48. " + B, [
+ cit(2, "صَلَّوْا وُحْدَانًا بِقَدْرِ طَاقَتِهِمْ", "sallaw wouhdânan bi-qadri tâqatihim", "Ils « prieront individuellement, comme ils pourront, à pied ou à cheval »")], [
+ "Cinquième partie. Et si l'on est en danger, pendant une guerre par exemple ?",
+ "Le groupe se partage en deux : les uns prient, pendant que les autres veillent. Puis ils échangent.",
+ "Et si le danger est trop grand, chacun prie seul, comme il peut, même en marchant.",
+ "Tu vois combien la prière est importante : même là, on ne l'abandonne pas."]),
+] + fin(21, 5, "رِسَالَة, chapitre 15, p. 47", [
  ("Combien de tours a la prière du vendredi ?", "Deux", "Combien de tours a la prière du vendredi ?", "Deux tours."),
- ("Le discours : avant ou après la prière ?", "Avant", "Le vendredi, le discours est avant la prière, ou après ?", "Avant la prière.")]),
-tb(2, "Deux fêtes dans l'année", "Mots tirés du livre, رِسَالَة, chapitre 17, p. 48", [
- lig(1, "الفِطْر", "al-fitr", "La fête de la rupture", "à la fin du Ramadan"),
- lig(2, "الأَضْحَى", "al-adhâ", "La fête du sacrifice", "pendant le pèlerinage"), rep(3)], [
- "Deuxième partie. Les musulmans ont deux fêtes dans l'année.",
- ("La première vient quand le Ramadan est fini. C'est الفِطْر.", .7),
- ("La seconde est la fête du sacrifice. C'est الأَضْحَى.", .7),
- ("Répète : الفِطْر.", 3.0), ("الأَضْحَى.", 3.0)]),
-tb(2, "Se préparer", C17 % 49, [
- cit(1, "وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ", "wa l-ghouslou li-l-‘îdayni hasanoun wa laysa bi-lâzim", "« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur »"),
- pt(2, "« L'usage du parfum est aussi recommandé »… « ainsi que le port de beaux vêtements »")], [
- "Le matin de la fête, on se prépare.",
- "On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire.",
- "On se parfume, et on met de beaux vêtements."]),
-tb(2, "En chemin", C17 % "48-49", [
- pt(0, "« dire à haute voix » : اللَّهُ أَكْبَرُ, jusqu'au lieu de la prière"),
- cit(2, "وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ<br>غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا", "wa youstahabbou an yarji‘a min tarîqin ghayri t-tarîqi llatî atâ minhâ", "Il est recommandé « qu'au retour il prenne un autre chemin »")], [
- "En sortant de la maison, on dit à voix haute : اللَّهُ أَكْبَرُ.",
- "On le répète jusqu'au lieu de la prière.",
- "Et pour rentrer, on prend un autre chemin qu'à l'aller."]),
-tb(3, "La prière de la fête", C17 % 48, [
- cit(1, "وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ<br>فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ", "wa laysa fîhâ adhânoun wa lâ iqâmatoun fa-yousallî bihim rak‘atayn", "« Elle ne comporte ni appel, ni réappel »"),
- pt(2, "Deux tours, à voix haute")], [
- "Troisième partie. Quand le soleil est levé, on prie ensemble.",
- "Il n'y a pas d'appel, ni le premier, ni le second.",
- "L'imam fait deux tours, à voix haute."]),
-tb(3, "Ce qui est différent", C17 % 48, [
- lig(0, "سَبْعًا قَبْلَ القِرَاءَةِ", "sab‘an qabla l-qirâ’a", "Premier tour", "7 fois « Dieu est le plus grand »"),
- lig(2, "خَمْسَ تَكْبِيرَاتٍ", "khamsa takbîrât", "Second tour", "5 fois « Dieu est le plus grand »")], [
- "Dans le premier tour, avant de réciter, on dit sept fois اللَّهُ أَكْبَرُ.",
- "Celui qui ouvre la prière est compté dans les sept.",
- "Dans le second tour, on le dit cinq fois, sans compter celui que l'on dit en se levant.",
- "Si tu es derrière l'imam, tu le suis, tout simplement. Après la prière, il fait un discours, et on l'écoute."], [["takbir", 0]]),
-tb(3, "La fête du sacrifice", C17 % 48, [
- cit(1, "فَذَبَحَهَا أَوْ نَحَرَهَا لِيَعْلَمَ ذَلِكَ النَّاسُ<br>فَيَذْبَحُونَ بَعْدَهُ", "fa-dhabahahâ aw naharahâ li-ya‘lama dhâlika n-nâsou fa-yadhbahoûna ba‘dah", "L'imam d'abord, puis les fidèles « égorgent »… « leurs victimes »")], [
- "Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton.",
- "On prie d'abord. L'imam fait son sacrifice, puis les gens font le leur.",
- "Nous en parlerons dans une autre leçon."]),
-tb(3, "Après chaque prière", C17 % 49, [
- cit(1, TK, "Allâhou akbar, Allâhou akbar, lâ ilâha illa Llâh, wa Llâhou akbar, Allâhou akbar, wa li-Llâhi l-hamd", "De la prière de midi, le premier jour, à celle de l'aube, le quatrième jour")], [
- "À la fête du sacrifice, on dit trois fois اللَّهُ أَكْبَرُ, après chaque prière obligatoire, pendant plusieurs jours.",
- ("On peut aussi dire cette phrase, plus complète. Écoute.", .6), (TK + ".", 1.5),
- "Dieu est le plus grand. Il n'y a pas de divinité à part Dieu. Et la louange est à Dieu.",
- "On commence à midi, le premier jour, et on s'arrête à l'aube du quatrième."]),
-tb(4, "Quand le soleil se cache", "رِسَالَة, chapitre 18, p. 49. " + B, [
- cit(1, "إِذَا خَسَفَتِ الشَّمْسُ خَرَجَ الإِمَامُ إِلَى المَسْجِدِ", "idhâ khasafati ch-chamsou kharaja l-imâmou ila l-masjid", "« Quand le soleil subit une éclipse, l'imam sort et se rend à la mosquée »")], [
- "Quatrième partie. En plein jour, le soleil disparaît peu à peu. C'est une éclipse.",
- "On n'a pas peur, et on ne crie pas : on va prier."], [["eclipse", 0]]),
-tb(4, "Une prière très longue", "رِسَالَة, chapitre 18, p. 49-50. " + B, [
- pt(0, "Dans chaque tour : réciter, s'incliner, réciter encore, s'incliner encore"),
- pt(1, "Le Coran « à voix basse »"),
- pt(2, "« Celui qui veut faire cette prière de l'éclipse chez lui »… « peut le faire »"),
- pt(3, "« La prière de l'éclipse de lune ne se fait pas en groupe »")], [
- "Elle a deux tours. Mais dans chaque tour, on récite et on s'incline deux fois, au lieu d'une.",
- "Tout est très long, et l'imam récite à voix basse.",
- "On peut aussi la faire chez soi.",
- "Et si c'est la lune qui disparaît ? Alors, chacun prie seul, à voix haute."]),
-tb(5, "Quand la pluie ne vient plus", "رِسَالَة, chapitre 19, p. 50. " + B, [
- mot(1, "الِاسْتِسْقَاء", "al-istisqâ’", "demander la pluie"), rep(3)], [
- "Cinquième partie. Il ne pleut plus. Les plantes et les bêtes ont soif.",
- ("Les gens sortent alors pour demander la pluie à Dieu. C'est الِاسْتِسْقَاء.", .7),
- "Comme pour les fêtes, l'imam sort le matin, et fait deux tours, à voix haute.",
- ("Répète : الِاسْتِسْقَاء.", 3.0)], [["pluie", 1]]),
-tb(5, "Un geste étonnant", "رِسَالَة, chapitre 19, p. 50. " + B, [
- cit(1, "يَجْعَلُ مَا عَلَى مَنْكِبِهِ الأَيْمَنِ عَلَى الأَيْسَرِ", "yaj‘alou mâ ‘alâ mankibihi l-aymani ‘ala l-aysar", "Il met « la partie qui recouvrait l'épaule droite sur l'épaule gauche »"),
- pt(3, "« Les fidèles doivent l'imiter en restant assis »")], [
- "L'imam fait ensuite un discours. Puis il se tourne vers la qibla.",
- "Il change son manteau de côté : ce qui était sur l'épaule droite passe sur la gauche.",
- "C'est comme pour dire : que notre situation change, elle aussi.",
- "Les gens font comme lui, en restant assis, et l'imam demande la pluie à Dieu."]),
-] + fin(21, 5, "رِسَالَة, chapitres 17 à 19, p. 48-50", [
- ("Quelle fête vient après le Ramadan ?", "الفِطْر", "Quelle fête vient après le Ramadan ?", "C'est الفِطْر."),
- ("Y a-t-il un appel pour la prière de la fête ?", "Non", "Y a-t-il un appel pour la prière de la fête ?", "Non, il n'y en a pas."),
- ("Pendant une éclipse, que fait-on ?", "On prie", "Pendant une éclipse, que fait-on ?", "On prie.")],
- [("Apprendre la phrase des jours de fête", "Réécoute la phrase des jours de fête, et apprends-la."),
-  ("Chercher la date de la prochaine fête", "Et cherche la date de la prochaine fête.")],
- ("Chapitre 20 : accompagner un mourant, et le défunt", "La leçon vingt-deux sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt."), "رِسَالَة, chapitres 17 à 20, p. 48-52")
-SOURCES = sources("chapitres 17 à 19", ["وَيُكَبِّرُ فِي الأُولَى سَبْعًا قَبْلَ القِرَاءَةِ يَعُدُّ فِيهَا تَكْبِيرَةَ الإِحْرَامِ", "وَلَيْسَ فِي صَلَاةِ خُسُوفِ القَمَرِ جَمَاعَةٌ"])
-RELECTEUR = '''- **À vérifier en priorité** : les jours où l'on dit « Dieu est le plus grand » après les prières. Le livre : de la prière de midi du premier jour à celle de l'aube du quatrième jour, comprise.
-- « C'est comme pour dire : que notre situation change, elle aussi » n'est pas dans le livre : c'est l'explication habituelle du geste.
-- « On n'a pas peur, et on ne crie pas » et « les plantes et les bêtes ont soif » sont de nous.
-- « Chaque famille qui le peut offre une bête » : le détail sera vu au chapitre 29.
-- La phrase longue des jours de fête est dite par la voix arabe du cours, faute d'enregistrement libre.
-- La prière de l'éclipse est résumée : le livre décrit chaque récitation, de plus en plus courte.''' + REGLES
+ ("Que fait-on pendant le discours ?", "On écoute en silence", "Que fait-on pendant le discours de l'imam ?", "On écoute en silence."),
+ ("Est-elle obligatoire pour le voyageur ?", "Non", "Est-elle obligatoire pour le voyageur ?", "Non.")],
+ [("Trouver l'heure du vendredi dans la mosquée la plus proche", "Cherche l'heure de la prière du vendredi dans la mosquée la plus proche."),
+  ("Vendredi : se laver, se parfumer, écouter", "Et vendredi, prépare-toi : lave-toi, parfume-toi, puis écoute.")],
+ ("Chapitres 17 à 19 : les deux fêtes, l'éclipse et la pluie", "Dans la leçon vingt-deux, nous parlerons des deux grandes fêtes."), "رِسَالَة, chapitres 15 à 19, p. 47-50")
+SOURCES = sources("chapitres 15 et 16")
+RELECTEUR = '''- **À vérifier en priorité** : le grand lavage du vendredi. Le livre écrit « obligatoire » (وَاجِب). Beaucoup de savants malikites l'expliquent comme une sunna très recommandée. La leçon enseigne le livre, puis signale l'autre avis.
+- Le livre dit que la jeune femme ne sort pas pour cette prière. La leçon ne le dit pas : faut-il en parler ? Il parle aussi de l'esclave : la leçon ne le dit pas.
+- « Ils font alors la prière de midi » et « sa prière compte » (la femme qui vient) : la seconde vient du livre, la première est une conséquence.
+- Le livre dit que cette prière demande une ville, un groupe et un discours, et que l'obligation vaut jusqu'à trois milles. La leçon dit « ou tout près ».
+- « On ne discute pas avec son voisin », le téléphone, « un peu comme une fête » et « le travail attendra une heure » sont de nous.
+- Les deux appels du vendredi : le livre raconte leur histoire, la leçon n'en parle pas.
+- La prière du danger est résumée en quelques phrases.''' + REGLES

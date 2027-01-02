@@ -1,125 +1,126 @@
-# Leçon 31 : Le sacrifice, et ce que l'on mange
+# Leçon 30 : Le pèlerinage (2) : jour après jour
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente et unième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trentième leçon.
 
-Une bête est une créature de اللَّه, سُبْحَانَهُ وَتَعَالَى. On ne la tue pas pour s'amuser, et on ne la mange pas n'importe comment. Commençons par la fête du sacrifice. Ensuite, nous parlerons de la viande de tous les jours.
+Le pèlerin est prêt. Il arrive enfin devant la Ka'ba, la maison que l'on a construite pour adorer اللَّه, سُبْحَانَهُ وَتَعَالَى. Suivons-le, étape par étape.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 30**
+**Rappel de la leçon 29**
 
-D'abord, deux questions sur la leçon précédente. Combien de tours fait-on autour de la Ka'ba ? [silence 4 s] Sept. Le neuvième jour, où est le pèlerin ? [silence 4 s] À Arafat.
+D'abord, deux questions sur la leçon précédente. Comment s'appelle l'état du pèlerin ? [silence 4 s] C'est الإِحْرَام. Dans cet état, peut-on se parfumer ? [silence 4 s] Non.
 
-*Source : رِسَالَة, chapitre 28, p. 65-66*
-
-
-### 2. Le sacrifice de la fête
-
-**Le mot à retenir**
-
-Deuxième partie. Le jour de la grande fête, on offre une bête. En arabe, c'est الأُضْحِيَّة. C'est une sunna très forte, pour celui qui a les moyens. Celui qui ne peut pas n'est pas en faute. Répète : الأُضْحِيَّة. [silence 3 s]
-
-*Source : Mot tiré du livre, رِسَالَة, chapitre 29, p. 68*
-
-**Quelle bête ?**
-
-Le plus courant, c'est un mouton d'un an. On peut aussi offrir une chèvre, une vache ou un chameau. Dans l'école malikite, le mouton est le meilleur choix. La bête est en bonne santé : elle n'est ni aveugle d'un œil, ni malade, ni boiteuse, ni toute maigre. On offre quelque chose de beau.
-
-*Source : رِسَالَة, chapitre 29, p. 68-69. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 64-67*
 
 
-### 3. Comment faire ?
+### 2. Arriver à La Mecque
 
-**Quand ?**
+**Tourner autour de la Ka'ba**
 
-Troisième partie. On attend la fin de la prière, et le sacrifice de l'imam. Celui qui fait le sien avant doit le refaire. Si tu n'as pas d'imam, tu te règles sur la mosquée la plus proche. On a trois jours pour le faire, et le premier est le meilleur. On ne le fait pas pendant la nuit.
+Deuxième partie. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba. S'il le peut, il l'embrasse, ou il la touche. Puis il tourne sept fois autour de la Ka'ba, qui reste à sa gauche. S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit : اللَّهُ أَكْبَرُ. À la fin, il prie deux tours.
 
-*Source : رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
 
-**Les mots à dire**
+**Entre Safa et Marwa**
 
-Au moment du sacrifice, on dit : بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ. Au nom de Dieu, et Dieu est le plus grand. On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne. Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.
+Ensuite, il va à Safa, une petite colline. Il s'arrête, et il demande à Dieu ce qu'il veut. Puis il marche jusqu'à Marwa, l'autre colline, et il fait la même chose. Il fait sept trajets. Le premier commence à Safa, le dernier finit à Marwa.
 
-*Source : رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi*
-
-**Et la viande ?**
-
-La famille mange une partie de la viande. Et on en donne aux pauvres : c'est encore mieux. Mais on ne vend rien de la bête, ni la viande, ni la peau.
-
-*Source : رِسَالَة, chapitre 29, p. 69-70. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 65-66. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Une naissance
+### 3. Vers Arafat
 
-**Quand un enfant naît**
+**Le chemin des jours**
 
-Quatrième partie. Un bébé est né. Quelle joie ! Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة. On ne compte pas le jour de la naissance. On en mange, et on en donne. On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres. Répète : العَقِيقَة. [silence 3 s]
+Troisième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage. Le huit du mois, tout le monde part à Mina, et y passe la nuit. Le neuf, on va à Arafat. Le soir, on dort à Mouzdalifa. Et le dix, au matin, on revient à Mina.
 
-*Source : رِسَالَة, chapitre 29, p. 71-72. Trad. L. Bercher, revue par M. Zawi*
+*Source : Résumé de la leçon. رِسَالَة, chapitre 28, p. 66*
+
+**Le jour d'Arafat**
+
+Arafat est une grande plaine. C'est le cœur du pèlerinage. On prie, on demande pardon, et on reste là jusqu'au coucher du soleil. Puis on part vers Mouzdalifa. Là, on fait les prières du soir, on dort, et on prie l'aube.
+
+*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. La viande permise
+### 4. Le jour du sacrifice
 
-**Ce que l'on ne mange pas**
+**Le dixième jour**
 
-Cinquième partie. Et la viande de tous les jours ? On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute. Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant.
+Quatrième partie. Le dixième jour est le jour de la fête, et il est bien rempli. À Mina, le pèlerin lance sept petits cailloux contre un pilier. À chaque caillou, il dit : اللَّهُ أَكْبَرُ. Ce sont de tout petits cailloux, pas plus gros qu'un noyau de datte. Ensuite, il sacrifie sa bête, s'il en a une. Il se rase la tête, et il retourne faire sept tours autour de la Ka'ba.
 
-*Source : رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
 
-**La viande des autres**
+**Les jours de Mina**
 
-Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nourriture, et les bêtes qu'ils ont égorgées. Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande. Dans le doute, choisis une viande dont tu connais l'origine.
+Après cela, il reste trois jours à Mina. Chaque jour, l'après-midi, il lance sept cailloux contre chacun des trois piliers. Après le premier, puis après le deuxième, il s'arrête pour faire des invocations. Après le dernier, il s'en va. Celui qui est pressé peut partir après deux jours.
 
-*Source : رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
 
-**La chasse**
 
-Et la chasse ? Chasser pour se nourrir est permis. Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu.
+### 5. La fin, et la visite
 
-*Source : رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi*
+**Au revoir, La Mecque**
+
+Cinquième partie. Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir.
+
+*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
+
+**La phrase du retour**
+
+Sur le chemin du retour, il dit une très belle phrase. Écoute. آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ. Nous revenons, nous nous repentons, nous adorons notre Seigneur, et nous Le louons.
+
+*Source : رِسَالَة, chapitre 28, p. 68. Trad. L. Bercher, revue par M. Zawi*
+
+**La visite, plus courte**
+
+Et la visite, العُمْرَة ? Elle est beaucoup plus simple. On se met en état de pèlerin, on fait les sept tours, puis Safa et Marwa. L'homme se rase la tête, ou se coupe les cheveux. La femme coupe seulement un peu ses cheveux. Et c'est fini. C'est une sunna très recommandée, au moins une fois dans la vie.
+
+*Source : رِسَالَة, chapitre 28, p. 66 et 68. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Peut-on vendre la peau de la bête que l'on a offerte ? [silence 4 s] Non, on ne vend rien. Deuxième question. Combien de jours a-t-on pour faire le sacrifice ? [silence 4 s] Trois jours. Troisième question. Est-ce bien de chasser juste pour s'amuser ? [silence 4 s] Non, c'est déconseillé.
+Terminons par trois questions. Première question. Combien de tours fait-on autour de la Ka'ba ? [silence 4 s] Sept. Deuxième question. Le neuvième jour, où est le pèlerin ? [silence 4 s] À Arafat. Troisième question. Entre quelles collines le pèlerin marche-t-il ? [silence 4 s] Entre Safa et Marwa.
 
-*Source : Réponses : رِسَالَة, chapitre 29, p. 68-71*
+*Source : Réponses : رِسَالَة, chapitre 28, p. 65-68*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas. Et regarde d'où vient la viande que tu achètes. Dans la leçon trente-deux, nous parlerons de la parole donnée : les serments et les vœux. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Raconte le chemin du pèlerin à une personne de ta famille, dans l'ordre. Et écris une chose que tu aimerais demander à Dieu, là-bas. Dans la leçon trente et un, nous parlerons du sacrifice, et de la viande que l'on peut manger. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 29 à 31, p. 68-76. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 28 et 29, p. 64-72. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 29**
-> وَيُتَّقَى فِيهَا العَيْبُ كُلُّهُ
-> وَمَنْ ذَبَحَ قَبْلَ أَنْ يَذْبَحَ الإِمَامُ أَوْ يَنْحَرَ أَعَادَ أُضْحِيَّتَهُ
-> بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ
-> وَيَأْكُلُ الرَّجُلُ مِنْ أُضْحِيَّتِهِ وَيَتَصَدَّقُ مِنْهَا أَفْضَلُ لَهُ
-> وَلَا بَأْسَ لِلْمُضْطَرِّ أَنْ يَأْكُلَ المَيْتَةَ
-> وَلَا بَأْسَ بِطَعَامِ أَهْلِ الكِتَابِ وَذَبَائِحِهِمْ
-> وَالصَّيْدُ لِلَّهْوِ مَكْرُوهٌ وَالصَّيْدُ لِغَيْرِ اللَّهْوِ مُبَاحٌ
-> وَالأُضْحِيَّةُ سُنَّةٌ وَاجِبَةٌ عَلَى مَنِ اسْتَطَاعَهَا
-> وَلَا يُبَاعُ شَيْءٌ مِنَ الأُضْحِيَّةِ جِلْدٌ وَلَا غَيْرُهُ
-> وَالعَقِيقَةُ سُنَّةٌ مُسْتَحَبَّةٌ
+**Risâla, chapitre 28**
+> يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ
+> ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ
+> فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ
+> رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ
+> وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ
+> فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ
+> آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ
+> وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ
+> ثُمَّ يَخْرُجُ يَوْمَ التَّرْوِيَةِ إِلَى مِنًى
+> وَسُنَّةُ المَرْأَةِ التَّقْصِيرُ
+> وَالإِفْرَادُ بِالحَجِّ أَفْضَلُ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la viande des abattoirs d'aujourd'hui. Le livre permet la viande des juifs et des chrétiens. La leçon le dit, puis signale le désaccord des savants sur les bêtes qui ne sont pas égorgées.
-- **Laissé de côté volontairement** : la dernière phrase du chapitre sur la circoncision des garçons et l'excision des filles. L'excision est dangereuse et interdite par la loi dans beaucoup de pays. La leçon n'en parle pas.
-- La loi du pays et l'abattoir ne sont pas dans le livre.
-- Le mouton d'un an : le livre cite aussi d'autres avis (huit mois, dix mois).
-- Les détails de l'égorgement, des peaux, des graisses et de la souris tombée dans l'huile ne sont pas repris.
-- « Une vie, même celle d'un animal, n'est pas un jeu » est de nous.
-- Le chapitre 30 (la guerre) n'est pas annoncé : à décider avec le propriétaire.
+- **À vérifier en priorité** : l'ordre des jours. Le 8 à Mina, le 9 à Arafat, la nuit à Mouzdalifa, le 10 à Mina, puis trois jours.
+- Les cailloux des jours suivants : l'arabe dit « quand le soleil décline » (après midi). La traduction française dit « au coucher du soleil ». La leçon suit l'arabe (« l'après-midi »).
+- « C'est le cœur du pèlerinage », « il ne pousse personne » et la traduction de Mouzdalifa par « on dort » sont de nous.
+- Le livre préfère le grand pèlerinage seul (ifrâd) aux deux autres façons (tamattou‘ et qirân), qui demandent un sacrifice. La leçon n'en parle pas. Faut-il l'ajouter ? Beaucoup de pèlerins font aujourd'hui la visite, puis le pèlerinage.
+- La porte d'entrée, le pas rapide des trois premiers tours, et l'angle yéménite ne sont pas dits.
+- Dessin des sept tours : vu du dessus, le pèlerin tourne dans le sens inverse des aiguilles d'une montre, la Ka'ba à sa gauche. Dessin du chemin : simple schéma, sans échelle.
+- La phrase du retour est dite par Muhammad Jumah (OpenDua). Le livre la continue par deux phrases que la leçon ne reprend pas.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

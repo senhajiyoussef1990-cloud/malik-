@@ -1,79 +1,84 @@
 # Leçon 32. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 32, "Tenir sa parole : les serments et les vœux"
-PLAN = ['Rappel', 'Jurer', 'Quatre serments', 'Réparer', 'Les vœux']
-C = "رِسَالَة, chapitre 31, p. %s. " + B
-T = debut(32, "trente-deuxième", "Tenir sa parole :<br>les serments et les vœux", "chapitre 31", [
- f"Je te le jure ! On le dit vite, parfois pour rien. Mais quand on jure par le nom de {DIEU}, on donne sa parole devant Lui.",
- "Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment."]) + [
-rappel(32, "رِسَالَة, chapitre 29, p. 69-71", [
+NUMERO, TITRE = 32, "Le sacrifice, et ce que l'on mange"
+PLAN = ['Rappel', 'Le sacrifice de la fête', 'Comment faire ?', 'Une naissance', 'La viande permise']
+C = "رِسَالَة, chapitre 29, p. %s. " + B
+T = debut(32, "trente-deuxième", "Le sacrifice,<br>et ce que l'on mange", "chapitre 29", [
+ f"Une bête est une créature de {DIEU}. On ne la tue pas pour s'amuser, et on ne la mange pas n'importe comment.",
+ "Commençons par la fête du sacrifice. Ensuite, nous parlerons de la viande de tous les jours."]) + [
+rappel(32, "رِسَالَة, chapitre 28, p. 65-66", [
+ ("Combien de tours autour de la Ka'ba ?", "Sept", "Combien de tours fait-on autour de la Ka'ba ?", "Sept."),
+ ("Où est le pèlerin, le neuvième jour ?", "À Arafat", "Le neuvième jour, où est le pèlerin ?", "À Arafat.")]),
+tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 29, p. 68", [
+ mot(1, "الأُضْحِيَّة", "al-oud-hiyya", "le sacrifice de la fête"), rep(3)], [
+ "Deuxième partie. Le jour de la grande fête, on offre une bête.",
+ ("En arabe, c'est الأُضْحِيَّة.", .7),
+ "C'est une sunna très forte, pour celui qui a les moyens. Celui qui ne peut pas n'est pas en faute.",
+ ("Répète : الأُضْحِيَّة.", 3.0)]),
+tb(2, "Quelle bête ?", C % "68-69", [
+ pt(0, "Un mouton d'un an, une chèvre de plus d'un an, une vache dans sa quatrième année"),
+ cit(2, "وَيُتَّقَى فِيهَا العَيْبُ كُلُّهُ", "wa youttaqâ fîha l-‘aybou koullouh", "« ni borgne, ni malade, ni nettement boiteuse, ni maigre »")], [
+ "Le plus courant, c'est un mouton d'un an. On peut aussi offrir une chèvre, une vache ou un chameau.",
+ "Dans l'école malikite, le mouton est le meilleur choix.",
+ "La bête est en bonne santé : elle n'est ni aveugle d'un œil, ni malade, ni boiteuse, ni toute maigre.",
+ "On offre quelque chose de beau."]),
+tb(3, "Quand ?", C % 69, [
+ cit(0, "وَمَنْ ذَبَحَ قَبْلَ أَنْ يَذْبَحَ الإِمَامُ<br>أَوْ يَنْحَرَ أَعَادَ أُضْحِيَّتَهُ", "wa man dhabaha qabla an yadhbaha l-imâmou aw yanhara a‘âda oud-hiyyatah", "Avant l'imam, il « devra recommencer son sacrifice »"),
+ pt(2, "Trois jours : « le premier est le préférable »"), pt(3, "Jamais la nuit")], [
+ "Troisième partie. On attend la fin de la prière, et le sacrifice de l'imam. Celui qui fait le sien avant doit le refaire.",
+ "Si tu n'as pas d'imam, tu te règles sur la mosquée la plus proche.",
+ "On a trois jours pour le faire, et le premier est le meilleur.",
+ "On ne le fait pas pendant la nuit."]),
+tb(3, "Les mots à dire", C % 69, [
+ cit(1, "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ", "bismi Llâhi wa Llâhou akbar", "« Bismillāh ! wa Allāhu akbar »"),
+ pt(3, "La bête est tournée « en direction de la qibla »")], [
+ "Au moment du sacrifice, on dit :",
+ ("بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ.", 1.0),
+ "Au nom de Dieu, et Dieu est le plus grand.",
+ "On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne.",
+ "Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays."]),
+tb(3, "Et la viande ?", C % "69-70", [
+ cit(0, "وَيَأْكُلُ الرَّجُلُ مِنْ أُضْحِيَّتِهِ<br>وَيَتَصَدَّقُ مِنْهَا أَفْضَلُ لَهُ", "wa ya’koulou r-rajoulou min oud-hiyyatihi wa yatasaddaqou minhâ afdalou lah", "« L'homme peut manger de la chair de ses victimes »… « il est préférable qu'il en fasse l'aumône »"),
+ pt(2, "« On ne doit rien vendre »… « ni peau, ni autre chose »")], [
+ "La famille mange une partie de la viande.",
+ "Et on en donne aux pauvres : c'est encore mieux.",
+ "Mais on ne vend rien de la bête, ni la viande, ni la peau."]),
+tb(4, "Quand un enfant naît", C % "71-72", [
+ mot(1, "العَقِيقَة", "al-‘aqîqa", "le mouton de la naissance"), pt(2, "Au septième jour"), rep(5)], [
+ "Quatrième partie. Un bébé est né. Quelle joie !",
+ ("Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة.", .7),
+ "On ne compte pas le jour de la naissance.",
+ "On en mange, et on en donne.",
+ "On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres.",
+ ("Répète : العَقِيقَة.", 3.0)]),
+tb(5, "Ce que l'on ne mange pas", C % "70-71", [
+ pt(1, "La bête morte toute seule, étranglée, assommée, ou tombée"),
+ cit(2, "وَلَا بَأْسَ لِلْمُضْطَرِّ أَنْ يَأْكُلَ المَيْتَةَ", "wa lâ ba’sa li-l-moudtarri an ya’koula l-mayta", "« En cas de nécessité absolue, on peut »… « manger la chair des animaux morts »")], [
+ "Cinquième partie. Et la viande de tous les jours ?",
+ "On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute.",
+ "Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant."]),
+tb(5, "La viande des autres", C % 71, [
+ cit(0, "وَلَا بَأْسَ بِطَعَامِ أَهْلِ الكِتَابِ وَذَبَائِحِهِمْ", "wa lâ ba’sa bi-ta‘âmi ahli l-kitâbi wa dhabâ’ihihim", "« On peut sans inconvénient manger des aliments des gens du Livre »… « et des animaux immolés par eux »")], [
+ "Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nourriture, et les bêtes qu'ils ont égorgées.",
+ "Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande.",
+ "Dans le doute, choisis une viande dont tu connais l'origine."]),
+tb(5, "La chasse", C % 71, [
+ cit(0, "وَالصَّيْدُ لِلَّهْوِ مَكْرُوهٌ<br>وَالصَّيْدُ لِغَيْرِ اللَّهْوِ مُبَاحٌ", "wa s-saydou li-l-lahwi makroûhoun wa s-saydou li-ghayri l-lahwi moubâh", "« Chasser pour se divertir est blâmable, mais chasser dans un autre but que la distraction est licite »")], [
+ "Et la chasse ? Chasser pour se nourrir est permis.",
+ "Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu."]),
+] + fin(32, 5, "رِسَالَة, chapitre 29, p. 68-71", [
  ("Peut-on vendre la peau de la bête offerte ?", "Non", "Peut-on vendre la peau de la bête que l'on a offerte ?", "Non, on ne vend rien."),
- ("Peut-on chasser juste pour s'amuser ?", "C'est déconseillé", "Est-ce bien de chasser juste pour s'amuser ?", "Non, c'est déconseillé.")]),
-tb(2, "Jurer par Dieu, ou se taire", C % 74, [
- cit(1, "وَمَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَصْمُتْ", "wa man kâna hâlifan fa-l-yahlif bi-Llâhi aw li-yasmout", "« Qui jure, doit le faire par Dieu, ou se taire »")], [
- "Deuxième partie. La règle est courte.",
- "Si tu dois jurer, tu jures par Dieu. Sinon, tu te tais.",
- "On ne jure donc pas sur la tête de sa mère, ni sur la vie de ses enfants.",
- "Et on ne menace jamais de divorcer pour donner du poids à sa parole."]),
-tb(2, "La phrase qui protège", C % 74, [
- cit(1, "إِنْ شَاءَ اللَّهُ", "in châ’a Llâh", "« S'il plaît à Dieu »"),
- pt(3, "Dite « à la fin de son serment et avant de se taire »")], [
- "Il y a une petite phrase très utile.",
- ("إِنْ شَاءَ اللَّهُ.", 1.0),
- "Si Dieu le veut.",
- "Si tu l'ajoutes tout de suite après ton serment, en le pensant vraiment, tu n'auras rien à réparer.",
- "Mais si tu t'arrêtes, et que tu la dis plus tard, elle ne compte plus."]),
-tb(3, "Quatre sortes de serments", C % 74, [
- cit(0, "وَالأَيْمَانُ بِاللَّهِ أَرْبَعَةٌ<br>فَيَمِينَانِ تُكَفَّرَانِ", "wa l-aymânou bi-Llâhi arba‘atoun fa-yamînâni toukaffarân", "« Les serments faits par Dieu sont de quatre sortes »"),
- pt(1, "1. Je ne ferai pas"), pt(2, "2. Je ferai"), pt(3, "3. Je me suis trompé, sans mentir"), pt(4, "4. J'ai menti exprès")], [
- "Troisième partie. Il existe quatre serments.",
- "Le premier : je jure que je ne ferai pas telle chose. Et je la fais. Il faut réparer.",
- "Le deuxième : je jure que je ferai telle chose. Et je ne la fais pas. Il faut réparer aussi.",
- "Le troisième : tu jures que ton ami est chez lui. Tu en es sûr, mais tu te trompes. Ce n'est pas une faute.",
- "Le quatrième : tu jures, et tu sais que c'est faux. C'est le plus grave."]),
-tb(3, "Le faux serment", C % 74, [
- cit(2, "وَلْيَتُبْ مِنْ ذَلِكَ<br>إِلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى", "wa l-yatoub min dhâlika ila Llâhi soubhânahou wa ta‘âlâ", "Il « devra s'en repentir auprès de Dieu Très Haut »")], [
- "Pour un mensonge volontaire, donner à manger aux pauvres ne suffit pas.",
- "C'est trop grave pour se réparer avec de la nourriture ou de l'argent.",
- "Il faut regretter, demander pardon à Dieu, et ne plus recommencer.",
- "Et si tu as fait du tort à une personne, répare ce tort."]),
-tb(4, "Comment réparer ?", C % 74, [
- cit(1, "إِطْعَامُ عَشَرَةِ مَسَاكِينَ", "it‘âmou ‘acharati masâkîn", "« nourrir dix pauvres »"),
- pt(3, "Ou « vêtir le même nombre de pauvres »"), pt(4, "Sinon, « trois jours » de jeûne")], [
- "Quatrième partie. Tu n'as pas tenu ta parole. Que fais-tu ?",
- "Tu donnes à manger à dix pauvres.",
- "Pour chacun, au moins ce que contiennent deux mains réunies, avec la nourriture du pays.",
- "Ou bien, tu donnes un vêtement à chacun des dix.",
- "Tu n'as pas les moyens ? Alors, et seulement alors, tu jeûnes trois jours. Le mieux, c'est trois jours de suite."]),
-tb(4, "Un serment pour faire du mal", C % 75, [
- cit(1, "وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً<br>فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ", "wa in halafa bi-Llâhi la-yaf‘alanna ma‘siyatan fa-l-youkaffir ‘an yamînihi wa lâ yaf‘al dhâlik", "On répare son serment, « mais on s'abstiendra de commettre l'acte impie »")], [
- "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
- "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
- "La colère passe, et on a évité le mal."]),
-tb(5, "Faire un vœu", C % 74, [
- cit(2, "وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ<br>وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ", "wa man nadhara an youtî‘a Llâha fa-l-youti‘hou wa man nadhara an ya‘siya Llâha fa-lâ ya‘sih", "« Quand on a fait vœu d'accomplir un acte conforme aux commandements de Dieu, on est tenu d'exécuter ce vœu »")], [
- "Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu.",
- "Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire.",
- "Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien.",
- "Alors, réfléchis bien avant de promettre."]),
-tb(5, "Trois mosquées seulement", C % 76, [
- pt(1, "La Mecque, Médine et Jérusalem"),
- cit(2, "وَلْيُصَلِّ بِمَوْضِعِهِ", "wa l-yousalli bi-mawdi‘ih", "Sinon, il « se bornera à prier là où il est »")], [
- "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ?",
- "On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem.",
- "Pour toutes les autres, on prie là où l'on est. Dieu entend partout."]),
-] + fin(32, 5, "رِسَالَة, chapitre 31, p. 74-76", [
- ("Par qui jure-t-on ?", "Par Dieu, ou on se tait", "Quand on doit jurer, par qui jure-t-on ?", "Par Dieu. Ou bien on se tait."),
- ("Serment non tenu : combien de pauvres ?", "Dix", "Pour réparer un serment, à combien de pauvres donne-t-on à manger ?", "À dix pauvres."),
- ("Un vœu interdit : faut-il le tenir ?", "Non", "On a promis une chose interdite. Faut-il la faire ?", "Non, jamais.")],
- [("Passer la semaine sans jurer", "Cette semaine, essaie de ne pas jurer du tout."),
-  ("Dire « إِنْ شَاءَ اللَّهُ » pour un projet", "Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ.")],
- ("Chapitre 32 : le mariage", "Dans la leçon trente-trois, nous parlerons du mariage."), "رِسَالَة, chapitres 31 et 32, p. 74-84")
-SOURCES = sources("chapitre 31", ["وَمَنِ اسْتَثْنَى فَلَا كَفَّارَةَ عَلَيْهِ إِذَا قَصَدَ الِاسْتِثْنَاءَ", "فَإِنْ لَمْ يَجِدْ ذَلِكَ وَلَا إِطْعَامًا فَلْيَصُمْ ثَلَاثَةَ أَيَّامٍ"])
-RELECTEUR = '''- **À vérifier en priorité** : le chapitre 30 (la guerre) n'a pas de leçon. Ces règles concernent un État et son armée, pas une personne. Une vidéo courte serait mal comprise.
-- Jurer par le divorce : le livre dit que ce serment engage vraiment. La leçon dit seulement de ne jamais le faire. Faut-il le dire ?
-- La réparation : le livre cite aussi la libération d'un esclave. La leçon n'en parle pas.
-- « Répare ce tort », « sur la tête de sa mère », « réfléchis bien avant de promettre » et « Dieu entend partout » sont de nous.
-- Non repris : le vœu d'aller à pied à La Mecque, de donner tous ses biens, de sacrifier son fils, et le serment « que je devienne juif ou chrétien ».
-- « إن شاء الله » est dit par Muhammad Jumah (OpenDua).''' + REGLES
+ ("Combien de jours pour faire le sacrifice ?", "Trois", "Combien de jours a-t-on pour faire le sacrifice ?", "Trois jours."),
+ ("Peut-on chasser juste pour s'amuser ?", "C'est déconseillé", "Est-ce bien de chasser juste pour s'amuser ?", "Non, c'est déconseillé.")],
+ [("Dire « بِسْمِ اللَّهِ » avant chaque repas", "Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas."),
+  ("Regarder d'où vient la viande que l'on achète", "Et regarde d'où vient la viande que tu achètes.")],
+ ("Chapitre 31 : tenir sa parole, les serments et les vœux", "Dans la leçon trente-trois, nous parlerons de la parole donnée : les serments et les vœux."), "رِسَالَة, chapitres 29 à 31, p. 68-76")
+SOURCES = sources("chapitre 29", ["وَالأُضْحِيَّةُ سُنَّةٌ وَاجِبَةٌ عَلَى مَنِ اسْتَطَاعَهَا", "وَلَا يُبَاعُ شَيْءٌ مِنَ الأُضْحِيَّةِ جِلْدٌ وَلَا غَيْرُهُ", "وَالعَقِيقَةُ سُنَّةٌ مُسْتَحَبَّةٌ"])
+RELECTEUR = '''- **À vérifier en priorité** : la viande des abattoirs d'aujourd'hui. Le livre permet la viande des juifs et des chrétiens. La leçon le dit, puis signale le désaccord des savants sur les bêtes qui ne sont pas égorgées.
+- **Laissé de côté volontairement** : la dernière phrase du chapitre sur la circoncision des garçons et l'excision des filles. L'excision est dangereuse et interdite par la loi dans beaucoup de pays. La leçon n'en parle pas.
+- La loi du pays et l'abattoir ne sont pas dans le livre.
+- Le mouton d'un an : le livre cite aussi d'autres avis (huit mois, dix mois).
+- Les détails de l'égorgement, des peaux, des graisses et de la souris tombée dans l'huile ne sont pas repris.
+- « Une vie, même celle d'un animal, n'est pas un jeu » est de nous.
+- Le chapitre 30 (la guerre) n'est pas annoncé : à décider avec le propriétaire.''' + REGLES

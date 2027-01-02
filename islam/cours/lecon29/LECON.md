@@ -1,130 +1,117 @@
-# Leçon 29 : Le pèlerinage (1) : se préparer
+# Leçon 28 : Les récoltes, les troupeaux et la fin du Ramadan
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-neuvième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-huitième leçon.
 
-Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à اللَّه, سُبْحَانَهُ وَتَعَالَى. Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour.
+Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part. Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 28**
+**Rappel de la leçon 27**
 
-D'abord, deux questions sur la leçon précédente. La zakat de la fin du jeûne, pour qui la donne-t-on ? [silence 4 s] Pour chaque personne de la famille. Et quel est le meilleur moment ? [silence 4 s] Le matin de la fête, à l'aube.
+D'abord, deux questions sur la leçon précédente. Pour la zakat de l'argent, on divise par combien ? [silence 4 s] Par quarante. Combien de fois par an donne-t-on la zakat de l'argent ? [silence 4 s] Une fois.
 
-*Source : رِسَالَة, chapitre 27, p. 64*
-
-
-### 2. Qu'est-ce que le pèlerinage ?
-
-**Deux mots à retenir**
-
-Deuxième partie. Il y a deux voyages à La Mecque. Le grand, à des jours précis de l'année : c'est الحَجّ. Le petit, plus court, que l'on peut faire presque toute l'année : c'est العُمْرَة. Répète : الحَجّ. [silence 3 s] العُمْرَة. [silence 3 s]
-
-*Source : Mots tirés du livre, رِسَالَة, chapitre 28, p. 64*
-
-**Une fois dans la vie**
-
-Le grand pèlerinage est obligatoire une seule fois dans la vie, pour l'adulte qui le peut. Pouvoir, qu'est-ce que cela veut dire ? La route est sûre, tu as assez d'argent pour le voyage, et tu es en bonne santé. S'il te manque une de ces choses, tu n'as rien à te reprocher.
-
-*Source : رِسَالَة, chapitre 28, p. 64. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 25, p. 59*
 
 
-### 3. Se mettre en état
+### 2. Les récoltes
 
-**L'état du pèlerin**
+**Le jour de la récolte**
 
-Troisième partie. Avant d'arriver à La Mecque, le pèlerin entre dans un état spécial. Cela s'appelle الإِحْرَام. À partir de ce moment, certaines choses lui sont interdites, jusqu'à la fin. Répète : الإِحْرَام. [silence 3 s]
+Deuxième partie. Pour les récoltes, on n'attend pas un an. On donne le jour où l'on récolte. Cela concerne ce qui se garde longtemps : le blé, l'orge, les dattes, les raisins secs, ou les olives, pour leur huile.
 
-*Source : Mot tiré du livre, رِسَالَة, chapitre 28, p. 64*
+*Source : رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi*
 
-**Où commence-t-il ?**
+**Quel minimum ?**
 
-On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits précis, selon la route par laquelle tu arrives. On ne les dépasse pas sans être en état de pèlerin. Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Al Jouhfa. Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler.
+Là aussi, il y a un minimum : cinq charges. C'est une grande quantité, plusieurs centaines de kilos. Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien. Si tu as un petit potager, tu peux dormir tranquille.
 
-*Source : رِسَالَة, chapitre 28, p. 64. Trad. L. Bercher, revue par M. Zawi*
-
-**Les gestes, dans l'ordre**
-
-D'abord, on fait le grand lavage. Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales. Riche ou pauvre, on ne voit plus la différence. Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite.
-
-*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. La phrase du pèlerin
+### 3. Les troupeaux
 
-**Me voici**
+**À partir de combien de bêtes ?**
 
-Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié. لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici. Écoute encore, et répète : لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. [silence 7 s]
+Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ? Cinq chameaux : il donne un mouton ou une chèvre. Trente vaches : il donne un veau de deux ans. Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.
 
-*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 26, p. 62-63. Trad. L. Bercher, revue par M. Zawi*
 
-**La seconde moitié**
+**Ni la pire, ni la meilleure**
 
-إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé. À toi : إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. [silence 7 s] On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.
+On ne donne pas une bête trop jeune, ni une bête trop vieille. Mais on ne prend pas non plus les plus belles bêtes du berger. On cherche ce qui est juste, pour les pauvres et pour lui.
 
-*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 26, p. 63. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Ce qui est interdit
+### 4. La zakat de la fin du jeûne
 
-**Ce que le pèlerin évite**
+**La zakat de la fin du jeûne**
 
-Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses. Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse. Il ne se coupe ni les ongles, ni les cheveux. L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil.
+Quatrième partie. Le Ramadan se termine. Avant de faire la fête, on pense aux pauvres. Ce don s'appelle زَكَاةُ الفِطْر. Ainsi, ce jour-là, tout le monde peut manger. Répète : زَكَاةُ الفِطْر. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
+*Source : Mot tiré du livre, رِسَالَة, chapitre 27, p. 64*
 
-**Et pour la femme ?**
+**Pour chaque personne**
 
-La femme garde ses habits normaux et ses chaussures. Mais elle laisse son visage et ses mains découverts. Pour le reste, les interdits sont les mêmes que pour l'homme.
+On la donne pour chaque personne de la famille : les grands et les petits, les hommes et les femmes. Même pour un bébé. Le père donne pour ses enfants, et pour ceux dont il a la charge.
 
-*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi*
 
-**Si l'on est obligé**
+**Combien ?**
 
-Et si tu es malade, et que tu dois te raser la tête ? C'est permis. Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton.
+Combien ? Quatre fois ce que contiennent deux mains réunies. Cela fait entre deux et trois kilos. On donne ce que les gens mangent le plus dans le pays : du blé, du riz, des dattes, ou de la semoule. Aujourd'hui, beaucoup de mosquées demandent une petite somme d'argent à la place. Il existe plusieurs avis : suis ta mosquée.
 
-*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Quand la donner
+
+**Le bon moment**
+
+Cinquième partie. Le meilleur moment, c'est le matin de la fête, à l'aube, avant d'aller prier. En pratique, prépare ton don quelques jours avant, pour que les pauvres le reçoivent à temps. Ce matin-là, on mange aussi quelque chose avant de sortir. Le jeûne est bien fini.
+
+*Source : رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Combien de fois le grand pèlerinage est-il obligatoire ? [silence 4 s] Une seule fois dans la vie. Deuxième question. Comment s'appelle l'état du pèlerin ? [silence 4 s] C'est الإِحْرَام. Troisième question. Dans cet état, peut-on se parfumer ? [silence 4 s] Non.
+Terminons par trois questions. Première question. La zakat d'une récolte, quand la donne-t-on ? [silence 4 s] Le jour de la récolte. Deuxième question. À partir de combien de moutons donne-t-on la zakat ? [silence 4 s] À partir de quarante. Troisième question. La zakat de la fin du jeûne, pour qui la donne-t-on ? [silence 4 s] Pour chaque personne de la famille.
 
-*Source : Réponses : رِسَالَة, chapitre 28, p. 64-67*
+*Source : Réponses : رِسَالَة, chapitres 25 à 27, p. 59-64*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Réécoute la phrase du pèlerin, et apprends-la par cœur. Et si tu connais une personne qui a fait le voyage, écoute son récit. Dans la leçon trente, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Compte les personnes de ta famille. Tu sauras combien de parts donner. Et demande à ta mosquée comment elle organise ce don. Dans la leçon vingt-neuf, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 28, p. 64-68. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 25 à 28, p. 59-67. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 28**
-> فَرِيضَةٌ عَلَى كُلِّ مَنِ اسْتَطَاعَ إِلَى ذَلِكَ سَبِيلًا
-> وَإِنَّمَا يُؤْمَرُ أَنْ يُحْرِمَ مِنَ المِيقَاتِ
-> وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ
-> لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ
-> إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ
-> وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ
-> وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا
-> وَيُحْرِمُ الحَاجُّ أَوِ المُعْتَمِرُ بِإِثْرِ صَلَاةِ فَرِيضَةٍ أَوْ نَافِلَةٍ
-> وَلَا يُغَطِّي رَأْسَهُ فِي الإِحْرَامِ وَلَا يَحْلِقُهُ إِلَّا مِنْ ضَرُورَةٍ
+**Risâla, chapitres 25 à 27**
+> فَأَمَّا زَكَاةُ الحَرْثِ فَيَوْمَ حَصَادِهِ
+> وَلَا زَكَاةَ فِي الفَوَاكِهِ وَالخُضَرِ
+> وَلَا خِيَارُ أَمْوَالِ النَّاسِ
+> عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى
+> صَاعًا عَنْ كُلِّ نَفْسٍ
+> وَيُسْتَحَبُّ إِخْرَاجُهَا إِذَا طَلَعَ الفَجْرُ مِنْ يَوْمِ الفِطْرِ
+> وَلَا زَكَاةَ مِنَ الحَبِّ وَالتَّمْرِ فِي أَقَلَّ مِنْ خَمْسَةِ أَوْسُقٍ
+> فَإِذَا بَلَغَتْهَا فَفِيهَا شَاةٌ جَذَعَةٌ أَوْ ثَنِيَّةٌ
+> وَتُؤَدَّى مِنْ جُلِّ عَيْشِ أَهْلِ ذَلِكَ البَلَدِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : l'ombrelle (« une ombrelle peut le protéger du soleil ») n'est pas dans le livre. Est-ce juste dans l'école malikite, ou faut-il l'enlever ?
-- La femme : le livre dit que son état concerne son visage et ses mains. La note du traducteur ajoute qu'elle peut laisser pendre un tissu devant son visage. La leçon n'en parle pas.
-- Les endroits de départ : seuls deux sont nommés. Le livre donne aussi ceux de l'Irak, du Yémen et du Najd. L'avion est ajouté par nous.
-- Les deux tissus blancs et les sandales : le livre dit seulement « sans vêtement cousu ».
-- La chasse : le livre détaille la réparation. La leçon n'en parle pas.
-- Le livre préfère le grand pèlerinage seul (ifrâd) à la visite suivie du pèlerinage (tamattou‘) ou aux deux ensemble (qirân). Ce sera signalé dans la leçon 30.
-- La phrase du pèlerin est dite par Muhammad Jumah (OpenDua), dans les mêmes mots que le livre.
+- **À vérifier en priorité** : la zakat de la fin du jeûne en argent. Le livre parle de nourriture. La leçon dit qu'il existe plusieurs avis et renvoie à la mosquée.
+- « Entre deux et trois kilos » et « plusieurs centaines de kilos » (cinq charges, environ 650 kilos) sont des équivalents d'aujourd'hui, ajoutés par nous.
+- « Prépare ton don quelques jours avant » n'est pas dans le livre.
+- La part à donner sur une récolte (un dixième, ou un vingtième si l'on arrose soi-même) n'est pas dans ce chapitre : la leçon ne la dit pas. Faut-il l'ajouter ?
+- Les tableaux complets des chameaux, des vaches et des moutons ne sont pas repris : la leçon donne seulement le premier nombre.
+- Le livre cite aussi l'esclave pour la zakat de la fin du jeûne : la leçon ne le dit pas.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

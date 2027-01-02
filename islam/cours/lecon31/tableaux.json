@@ -1,29 +1,30 @@
 {
- "numero": 31,
- "titre": "Le sacrifice, et ce que l'on mange",
+ "numero": 30,
+ "titre": "Le pèlerinage (2) : jour après jour",
  "plan": [
   "Rappel",
-  "Le sacrifice de la fête",
-  "Comment faire ?",
-  "Une naissance",
-  "La viande permise"
+  "Arriver à La Mecque",
+  "Vers Arafat",
+  "Le jour du sacrifice",
+  "La fin, et la visite"
  ],
  "recitations": [],
  "phon": {
-  "الأُضْحِيَّة": "al-oud-hiyya",
+  "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ": "âyiboûna, tâ’iboûna, ‘âbidoûna, li-rabbinâ hâmidoûn",
+  "الإِحْرَام": "al-ihrâm",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "العَقِيقَة": "al-‘aqîqa",
+  "العُمْرَة": "al-‘oumra",
   "اللَّه": "Allâh",
-  "بِسْمِ اللَّهِ": "bismi Llâh",
-  "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ": "bismi Llâhi wa Llâhou akbar",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ": "thoumma yakhroujou ila s-safâ fa-yaqifou ‘alayhi li-d-dou‘â’",
+  "رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ": "ramâ jamrata l-‘aqabati bi-sab‘i hasayât",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "وَالصَّيْدُ لِلَّهْوِ مَكْرُوهٌ وَالصَّيْدُ لِغَيْرِ اللَّهْوِ مُبَاحٌ": "wa s-saydou li-l-lahwi makroûhoun wa s-saydou li-ghayri l-lahwi moubâh",
-  "وَلَا بَأْسَ بِطَعَامِ أَهْلِ الكِتَابِ وَذَبَائِحِهِمْ": "wa lâ ba’sa bi-ta‘âmi ahli l-kitâbi wa dhabâ’ihihim",
-  "وَلَا بَأْسَ لِلْمُضْطَرِّ أَنْ يَأْكُلَ المَيْتَةَ": "wa lâ ba’sa li-l-moudtarri an ya’koula l-mayta",
-  "وَمَنْ ذَبَحَ قَبْلَ أَنْ يَذْبَحَ الإِمَامُ أَوْ يَنْحَرَ أَعَادَ أُضْحِيَّتَهُ": "wa man dhabaha qabla an yadhbaha l-imâmou aw yanhara a‘âda oud-hiyyatah",
-  "وَيَأْكُلُ الرَّجُلُ مِنْ أُضْحِيَّتِهِ وَيَتَصَدَّقُ مِنْهَا أَفْضَلُ لَهُ": "wa ya’koulou r-rajoulou min oud-hiyyatihi wa yatasaddaqou minhâ afdalou lah",
-  "وَيُتَّقَى فِيهَا العَيْبُ كُلُّهُ": "wa youttaqâ fîha l-‘aybou koullouh"
+  "فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ": "fa-idhâ kharaja min makkata tâfa li-l-wadâ‘",
+  "فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ": "fa-yaqifou ma‘ahou ilâ ghouroûbi ch-chams",
+  "وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ": "wa in châ’a ta‘ajjala fî yawmayn",
+  "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ": "wa l-‘oumratou sounnatoun mou’akkadatoun marratan fi l-‘oumr",
+  "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ": "yatoûfou wa l-baytou ‘alâ yasârihi sab‘ata atwâf"
  },
  "tableaux": [
   {
@@ -33,7 +34,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente et unième leçon"
+     "f": "Bienvenue dans la trentième leçon"
     }
    ]
   },
@@ -43,15 +44,216 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 31",
-     "x": "Le sacrifice,<br>et ce que l'on mange",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 29"
+     "n": "Leçon 30",
+     "x": "Le pèlerinage (2)<br>Jour après jour",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 28"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 30",
+   "h": "Rappel de la leçon 29",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Comment s'appelle l'état du pèlerin ?",
+     "y": "الإِحْرَام"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Dans cet état, peut-on se parfumer ?",
+     "y": "Non"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 64-67"
+  },
+  {
+   "p": 2,
+   "h": "Tourner autour de la Ka'ba",
+   "g": [
+    [
+     "tawaf",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ",
+     "f": "« en ayant le temple à sa gauche. Ce circuit est de sept tours »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Entre Safa et Marwa",
+   "g": [
+    [
+     "safa",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 0,
+     "a": "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ",
+     "f": "« Ṣafā où il se tiendra debout pour prononcer des invocations »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« sept fois »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 65-66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le chemin des jours",
+   "g": [
+    [
+     "etapes",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Le 8 du mois : Mina"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Le 9 : Arafat"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "La nuit : Mouzdalifa"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Le 10 : retour à Mina"
+    }
+   ],
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 28, p. 66"
+  },
+  {
+   "p": 3,
+   "h": "Le jour d'Arafat",
+   "g": [
+    [
+     "couchant",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ",
+     "f": "« il y stationnera avec lui jusqu'au coucher du soleil »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le dixième jour",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ",
+     "f": "« sept cailloux de la grosseur d'une fève ou d'un noyau de datte »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Puis : le sacrifice, se raser, et sept tours autour de la Ka'ba"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Les jours de Mina",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« il séjournera à Mina durant trois jours »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Chaque jour : trois piliers, sept cailloux pour chacun"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ",
+     "f": "S'il le veut, il part après deux jours"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Au revoir, La Mecque",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ",
+     "f": "« Au moment de quitter La Mecque, il fera un circuit d'adieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La phrase du retour",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ",
+     "f": "« Nous revenons, nous nous repentons, nous adorons notre Seigneur et Le louons »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 68. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La visite, plus courte",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "L'état du pèlerin, les sept tours, Safa et Marwa, puis les cheveux"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ",
+     "f": "« au moins une fois dans la vie »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66 et 68. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
    "e": [
     {
      "t": "qu",
@@ -64,199 +266,18 @@
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Où est le pèlerin, le neuvième jour ?",
+     "x": "Où est-on le neuvième jour ?",
      "y": "À Arafat"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 28, p. 65-66"
-  },
-  {
-   "p": 2,
-   "h": "Le mot à retenir",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "الأُضْحِيَّة",
-     "f": "le sacrifice de la fête"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "Mot tiré du livre, رِسَالَة, chapitre 29, p. 68"
-  },
-  {
-   "p": 2,
-   "h": "Quelle bête ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "Un mouton d'un an, une chèvre de plus d'un an, une vache dans sa quatrième année"
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "a": "وَيُتَّقَى فِيهَا العَيْبُ كُلُّهُ",
-     "f": "« ni borgne, ni malade, ni nettement boiteuse, ni maigre »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 68-69. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Quand ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَمَنْ ذَبَحَ قَبْلَ أَنْ يَذْبَحَ الإِمَامُ<br>أَوْ يَنْحَرَ أَعَادَ أُضْحِيَّتَهُ",
-     "f": "Avant l'imam, il « devra recommencer son sacrifice »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Trois jours : « le premier est le préférable »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Jamais la nuit"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Les mots à dire",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ",
-     "f": "« Bismillāh ! wa Allāhu akbar »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "La bête est tournée « en direction de la qibla »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Et la viande ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَيَأْكُلُ الرَّجُلُ مِنْ أُضْحِيَّتِهِ<br>وَيَتَصَدَّقُ مِنْهَا أَفْضَلُ لَهُ",
-     "f": "« L'homme peut manger de la chair de ses victimes »… « il est préférable qu'il en fasse l'aumône »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« On ne doit rien vendre »… « ni peau, ni autre chose »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 69-70. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Quand un enfant naît",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "العَقِيقَة",
-     "f": "le mouton de la naissance"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Au septième jour"
-    },
-    {
-     "t": "rep",
-     "q": 5
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 71-72. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Ce que l'on ne mange pas",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "La bête morte toute seule, étranglée, assommée, ou tombée"
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "a": "وَلَا بَأْسَ لِلْمُضْطَرِّ أَنْ يَأْكُلَ المَيْتَةَ",
-     "f": "« En cas de nécessité absolue, on peut »… « manger la chair des animaux morts »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La viande des autres",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَلَا بَأْسَ بِطَعَامِ أَهْلِ الكِتَابِ وَذَبَائِحِهِمْ",
-     "f": "« On peut sans inconvénient manger des aliments des gens du Livre »… « et des animaux immolés par eux »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La chasse",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَالصَّيْدُ لِلَّهْوِ مَكْرُوهٌ<br>وَالصَّيْدُ لِغَيْرِ اللَّهْوِ مُبَاحٌ",
-     "f": "« Chasser pour se divertir est blâmable, mais chasser dans un autre but que la distraction est licite »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Vérifions",
-   "e": [
-    {
-     "t": "qu",
-     "q": 1,
-     "r": 2,
-     "x": "Peut-on vendre la peau de la bête offerte ?",
-     "y": "Non"
-    },
-    {
-     "t": "qu",
-     "q": 3,
-     "r": 4,
-     "x": "Combien de jours pour faire le sacrifice ?",
-     "y": "Trois"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Peut-on chasser juste pour s'amuser ?",
-     "y": "C'est déconseillé"
+     "x": "Entre quelles collines marche-t-on ?",
+     "y": "Safa et Marwa"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 29, p. 68-71"
+   "s": "Réponses : رِسَالَة, chapitre 28, p. 65-68"
   },
   {
    "p": 5,
@@ -265,21 +286,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Dire « بِسْمِ اللَّهِ » avant chaque repas"
+     "x": "Raconter le chemin du pèlerin, dans l'ordre"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Regarder d'où vient la viande que l'on achète"
+     "x": "Écrire une prière que l'on aimerait y faire"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 32",
-     "x": "Chapitre 31 : tenir sa parole, les serments et les vœux"
+     "n": "Leçon 31",
+     "x": "Chapitre 29 : le sacrifice, et ce que l'on mange"
     }
    ],
-   "s": "رِسَالَة, chapitres 29 à 31, p. 68-76. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 28 et 29, p. 64-72. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

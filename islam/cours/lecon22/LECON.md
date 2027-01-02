@@ -1,118 +1,135 @@
-# Leçon 22 : Quand quelqu'un meurt
+# Leçon 21 : Les deux fêtes, l'éclipse et la pluie
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-deuxième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt et unième leçon.
 
-Aujourd'hui, nous parlons doucement d'un sujet difficile. Chaque personne retourne un jour à اللَّه, سُبْحَانَهُ وَتَعَالَى. Quand on sait que faire, on peut aider sa famille, et rester calme le moment venu.
+Il y a des prières pour les jours de joie, et des prières pour les moments où l'on a besoin d'aide. Toutes sont pour اللَّه, سُبْحَانَهُ وَتَعَالَى. Commençons par la joie : les deux grandes fêtes.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 21**
+**Rappel de la leçon 20**
 
-D'abord, deux questions sur la leçon précédente. Combien de fêtes y a-t-il dans l'année ? [silence 4 s] Deux. Pendant une éclipse, que fait-on ? [silence 4 s] On prie.
+D'abord, deux questions sur la leçon précédente. Combien de tours a la prière du vendredi ? [silence 4 s] Deux tours. Le vendredi, le discours est avant la prière, ou après ? [silence 4 s] Avant la prière.
 
-*Source : رِسَالَة, chapitres 17 et 18, p. 48-49*
-
-
-### 2. Les derniers instants
-
-**Près de celui qui part**
-
-Deuxième partie. Une personne vit ses derniers instants. On la tourne vers la qibla, avec douceur. Et quand elle est morte, on lui ferme les yeux.
-
-*Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
-
-**La dernière phrase**
-
-Près d'elle, on dit doucement cette phrase, pour qu'elle puisse la dire aussi. لَا إِلَٰهَ إِلَّا اللَّهُ. On ne la force pas. On la dit tranquillement, à côté d'elle. C'est la première phrase que l'on dit en entrant dans l'islam. C'est beau que ce soit aussi la dernière.
-
-*Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 15, p. 47*
 
 
-### 3. Le chagrin
+### 2. Les deux fêtes
 
-**Peut-on pleurer ?**
+**Deux fêtes dans l'année**
 
-Troisième partie. Et ceux qui restent ? Oui, on peut pleurer. Les larmes ne sont pas une faute. Si l'on trouve la force d'être patient, c'est encore plus beau. Mais on ne hurle pas, et on ne se lamente pas en criant.
+Deuxième partie. Les musulmans ont deux fêtes dans l'année. La première vient quand le Ramadan est fini. C'est الفِطْر. La seconde est la fête du sacrifice. C'est الأَضْحَى. Répète : الفِطْر. [silence 3 s] الأَضْحَى. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
+*Source : Mots tirés du livre, رِسَالَة, chapitre 17, p. 48*
 
+**Se préparer**
 
-### 4. Laver et envelopper
+Le matin de la fête, on se prépare. On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire. On se parfume, et on met de beaux vêtements.
 
-**Laver le corps**
+*Source : رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi*
 
-Quatrième partie. On lave le corps, avec beaucoup de respect. Le but est simple : qu'il soit propre. On le lave trois fois, cinq fois, ou plus, mais toujours un nombre impair. On utilise de l'eau et une plante, le sidr. Au dernier lavage, on ajoute du camphre, qui sent bon. On cache toujours ce qui doit rester caché. On ne coupe ni les ongles, ni les cheveux.
+**En chemin**
 
-*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+En sortant de la maison, on dit à voix haute : اللَّهُ أَكْبَرُ. On le répète jusqu'au lieu de la prière. Et pour rentrer, on prend un autre chemin qu'à l'aller.
 
-**Qui lave ?**
-
-Les hommes lavent un homme, et les femmes lavent une femme. Mais un mari peut laver sa femme, et une femme son mari. C'est un dernier geste d'amour.
-
-*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
-
-**Le tissu blanc**
-
-Puis on enveloppe le corps dans des tissus. Trois, cinq ou sept : encore un nombre impair. مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ a été enveloppé dans trois tissus blancs, tout simples. On met aussi du parfum, surtout aux endroits qui touchaient le sol pendant la prière.
-
-*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 17, p. 48-49. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. La mise en terre
+### 3. La prière de la fête
 
-**Dans la tombe**
+**La prière de la fête**
 
-Cinquième partie. On fait d'abord la prière pour le défunt : c'est la prochaine leçon. Puis on l'accompagne à pied. On le pose dans la tombe, sur le côté droit, tourné vers la qibla. On demande à Dieu de l'accueillir, et de l'aider.
+Troisième partie. Quand le soleil est levé, on prie ensemble. Il n'y a pas d'appel, ni le premier, ni le second. L'imam fait deux tours, à voix haute.
 
-*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi*
 
-**Une tombe simple**
+**Ce qui est différent**
 
-La tombe reste simple. On ne construit rien au-dessus, et on ne la décore pas. Riche ou pauvre, connu ou inconnu : tout le monde part de la même façon.
+Dans le premier tour, avant de réciter, on dit sept fois اللَّهُ أَكْبَرُ. Celui qui ouvre la prière est compté dans les sept. Dans le second tour, on le dit cinq fois, sans compter celui que l'on dit en se levant. Si tu es derrière l'imam, tu le suis, tout simplement. Après la prière, il fait un discours, et on l'écoute.
 
-*Source : رِسَالَة, chapitre 20, p. 51-52. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi*
+
+**La fête du sacrifice**
+
+Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton. On prie d'abord. L'imam fait son sacrifice, puis les gens font le leur. Nous en parlerons dans une autre leçon.
+
+*Source : رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi*
+
+**Après chaque prière**
+
+À la fête du sacrifice, on dit trois fois اللَّهُ أَكْبَرُ, après chaque prière obligatoire, pendant plusieurs jours. On peut aussi dire cette phrase, plus complète. Écoute. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ. [silence 1.5 s] Dieu est le plus grand. Il n'y a pas de divinité à part Dieu. Et la louange est à Dieu. On commence à midi, le premier jour, et on s'arrête à l'aube du quatrième.
+
+*Source : رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. L'éclipse
+
+**Quand le soleil se cache**
+
+Quatrième partie. En plein jour, le soleil disparaît peu à peu. C'est une éclipse. On n'a pas peur, et on ne crie pas : on va prier.
+
+*Source : رِسَالَة, chapitre 18, p. 49. Trad. L. Bercher, revue par M. Zawi*
+
+**Une prière très longue**
+
+Elle a deux tours. Mais dans chaque tour, on récite et on s'incline deux fois, au lieu d'une. Tout est très long, et l'imam récite à voix basse. On peut aussi la faire chez soi. Et si c'est la lune qui disparaît ? Alors, chacun prie seul, à voix haute.
+
+*Source : رِسَالَة, chapitre 18, p. 49-50. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Demander la pluie
+
+**Quand la pluie ne vient plus**
+
+Cinquième partie. Il ne pleut plus. Les plantes et les bêtes ont soif. Les gens sortent alors pour demander la pluie à Dieu. C'est الِاسْتِسْقَاء. Comme pour les fêtes, l'imam sort le matin, et fait deux tours, à voix haute. Répète : الِاسْتِسْقَاء. [silence 3 s]
+
+*Source : رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi*
+
+**Un geste étonnant**
+
+L'imam fait ensuite un discours. Puis il se tourne vers la qibla. Il change son manteau de côté : ce qui était sur l'épaule droite passe sur la gauche. C'est comme pour dire : que notre situation change, elle aussi. Les gens font comme lui, en restant assis, et l'imam demande la pluie à Dieu.
+
+*Source : رِسَالَة, chapitre 19, p. 50. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Quelle est la phrase que l'on dit près d'un mourant ? [silence 4 s] لَا إِلَٰهَ إِلَّا اللَّهُ. Deuxième question. Quand on perd quelqu'un, peut-on pleurer ? [silence 4 s] Oui, mais sans pousser de cris. Troisième question. Comment doit être une tombe ? [silence 4 s] Elle doit rester simple.
+Terminons par trois questions. Première question. Quelle fête vient après le Ramadan ? [silence 4 s] C'est الفِطْر. Deuxième question. Y a-t-il un appel pour la prière de la fête ? [silence 4 s] Non, il n'y en a pas. Troisième question. Pendant une éclipse, que fait-on ? [silence 4 s] On prie.
 
-*Source : Réponses : رِسَالَة, chapitre 20, p. 50-52*
+*Source : Réponses : رِسَالَة, chapitres 17 à 19, p. 48-50*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Pense à une personne que tu as perdue, et demande à Dieu de lui faire du bien. Et parle de ce sujet avec ta famille, calmement. Dans la leçon vingt-trois, tu apprendras la prière pour le défunt. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Réécoute la phrase des jours de fête, et apprends-la. Et cherche la date de la prochaine fête. La leçon vingt-deux sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 20 à 22, p. 50-54. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 17 à 20, p. 48-52. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 20**
-> وَيُسْتَحَبُّ اسْتِقْبَالُ القِبْلَةِ بِالمُحْتَضَرِ
-> وَلَا بَأْسَ بِالبُكَاءِ بِالدُّمُوعِ حِينَئِذٍ
-> وَيُنْهَى عَنِ الصُّرَاخِ وَالنِّيَاحَةِ
-> وَلَكِنْ يُنَقَّى وَيُغْسَلُ وِتْرًا بِمَاءٍ وَسِدْرٍ
-> وَلَا بَأْسَ بِغُسْلِ أَحَدِ الزَّوْجَيْنِ صَاحِبَهُ
-> وَيُسْتَحَبُّ أَنْ يُكَفَّنَ المَيِّتُ فِي وِتْرٍ
-> وَيُجْعَلُ المَيِّتُ فِي قَبْرِهِ عَلَى شِقِّهِ الأَيْمَنِ
-> وَيُكْرَهُ البِنَاءُ عَلَى القُبُورِ وَتَجْصِيصُهَا
-> وَيُلَقَّنُ لَا إِلَهَ إِلَّا اللَّهُ عِنْدَ المَوْتِ
-> وَقَدْ كُفِّنَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي ثَلَاثَةِ أَثْوَابٍ بِيضٍ
+**Risâla, chapitres 17 à 19**
+> وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ
+> وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا
+> وَلَيْسَ فِيهَا أَذَانٌ وَلَا إِقَامَةٌ فَيُصَلِّي بِهِمْ رَكْعَتَيْنِ
+> فَذَبَحَهَا أَوْ نَحَرَهَا لِيَعْلَمَ ذَلِكَ النَّاسُ فَيَذْبَحُونَ بَعْدَهُ
+> اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ
+> إِذَا خَسَفَتِ الشَّمْسُ خَرَجَ الإِمَامُ إِلَى المَسْجِدِ
+> يَجْعَلُ مَا عَلَى مَنْكِبِهِ الأَيْمَنِ عَلَى الأَيْسَرِ
+> وَيُكَبِّرُ فِي الأُولَى سَبْعًا قَبْلَ القِرَاءَةِ يَعُدُّ فِيهَا تَكْبِيرَةَ الإِحْرَامِ
+> وَلَيْسَ فِي صَلَاةِ خُسُوفِ القَمَرِ جَمَاعَةٌ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la leçon ne parle pas de celui qui meurt au combat, de celui qui se donne la mort (le livre dit que l'on prie pour lui), ni du père non musulman. Ce sont des sujets sensibles. Faut-il les traiter ?
-- La lecture de la sourate 36 près du mourant : le livre dit que certains l'ont permise et que Mâlik ne la pratiquait pas. La leçon n'en parle pas.
-- « Les hommes lavent un homme, et les femmes lavent une femme » : le livre le laisse comprendre par les exceptions qu'il donne.
-- « On ne la force pas », « c'est beau que ce soit aussi la dernière », « c'est un dernier geste d'amour » et « tout le monde part de la même façon » sont de nous.
-- « Tourné vers la qibla » dans la tombe : le livre parle de la niche creusée du côté de la qibla.
-- Le livre dit de marcher devant le convoi : la leçon dit seulement « on l'accompagne à pied ».
+- **À vérifier en priorité** : les jours où l'on dit « Dieu est le plus grand » après les prières. Le livre : de la prière de midi du premier jour à celle de l'aube du quatrième jour, comprise.
+- « C'est comme pour dire : que notre situation change, elle aussi » n'est pas dans le livre : c'est l'explication habituelle du geste.
+- « On n'a pas peur, et on ne crie pas » et « les plantes et les bêtes ont soif » sont de nous.
+- « Chaque famille qui le peut offre une bête » : le détail sera vu au chapitre 29.
+- La phrase longue des jours de fête est dite par la voix arabe du cours, faute d'enregistrement libre.
+- La prière de l'éclipse est résumée : le livre décrit chaque récitation, de plus en plus courte.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

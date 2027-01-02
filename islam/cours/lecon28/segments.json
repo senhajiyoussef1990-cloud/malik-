@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-huitième leçon.",
+  "texte": "Bienvenue dans cette vingt-septième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part.",
+  "texte": "Tout ce que nous avons vient de اللَّه, سُبْحَانَهُ وَتَعَالَى. Et dans cet argent, il y a une part pour les pauvres.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan.",
+  "texte": "Qui doit donner, combien, et quand ? Tu vas voir, le calcul est facile.",
   "silence": 0.9
  },
  {
@@ -32,175 +32,193 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Pour la zakat de l'argent, on divise par combien ?",
+  "texte": "La retraite, où la fait-on ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Par quarante.",
+  "texte": "À la mosquée.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Combien de fois par an donne-t-on la zakat de l'argent ?",
+  "texte": "Est-elle obligatoire ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Une fois.",
+  "texte": "Non, c'est une belle action en plus.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Pour les récoltes, on n'attend pas un an. On donne le jour où l'on récolte.",
+  "texte": "Deuxième partie. Le mot du jour est court.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Cela concerne ce qui se garde longtemps : le blé, l'orge, les dattes, les raisins secs, ou les olives, pour leur huile.",
-  "silence": 0.9
+  "texte": "C'est الزَّكَاة.",
+  "silence": 0.7
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "C'est l'un des cinq piliers de l'islam, comme la prière et le jeûne.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : الزَّكَاة.",
+  "silence": 3.0
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Là aussi, il y a un minimum : cinq charges. C'est une grande quantité, plusieurs centaines de kilos.",
+  "texte": "La zakat est obligatoire sur trois choses : l'argent, les récoltes et les troupeaux.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien.",
+  "texte": "Aujourd'hui, nous parlons de l'argent. Le reste, ce sera dans la prochaine leçon.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Si tu as un petit potager, tu peux dormir tranquille.",
+  "texte": "Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ?",
+  "texte": "Troisième partie. Celui qui a peu d'argent ne paie pas la zakat. Il faut avoir une quantité minimum.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Cinq chameaux : il donne un mouton ou une chèvre.",
+  "texte": "Pour l'or, c'est vingt dinars. Le dinar était une pièce en or.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Trente vaches : il donne un veau de deux ans.",
+  "texte": "Aujourd'hui, on compte environ quatre-vingt-cinq grammes d'or. Ta mosquée peut te dire combien cela fait en argent, cette année.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.",
+  "texte": "Pour l'argent métal, c'était deux cents pièces, que l'on appelait des dirhams.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "On ne donne pas une bête trop jeune, ni une bête trop vieille.",
+  "texte": "Il y a une deuxième condition : le temps.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Mais on ne prend pas non plus les plus belles bêtes du berger.",
+  "texte": "Tu as gardé cet argent pendant une année entière ? Alors tu donnes la zakat. Une fois par an, pas plus.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "On cherche ce qui est juste, pour les pauvres et pour lui.",
+  "texte": "On compte l'année du calendrier musulman, celui de la lune.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Quatrième partie. Le Ramadan se termine. Avant de faire la fête, on pense aux pauvres.",
+  "texte": "Quatrième partie. Combien donner ? Le quart du dixième.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Ce don s'appelle زَكَاةُ الفِطْر.",
-  "silence": 0.7
+  "texte": "Cela fait un sur quarante. Ou, si tu préfères, deux et demi pour cent.",
+  "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Ainsi, ce jour-là, tout le monde peut manger.",
+  "texte": "Le plus simple : tu divises par quarante.",
   "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Répète : زَكَاةُ الفِطْر.",
-  "silence": 3.0
+  "texte": "Un exemple, si tu dépasses le minimum. Tu as quatre mille euros : tu divises par quarante, et tu donnes cent euros.",
+  "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "On la donne pour chaque personne de la famille : les grands et les petits, les hommes et les femmes.",
+  "texte": "Tu as des dettes ? Tu les retires d'abord de ton argent.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Même pour un bébé.",
+  "texte": "S'il ne te reste plus assez, tu n'as pas de zakat à payer.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Le père donne pour ses enfants, et pour ceux dont il a la charge.",
+  "texte": "Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la zakat, pour une seule année.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Combien ? Quatre fois ce que contiennent deux mains réunies. Cela fait entre deux et trois kilos.",
+  "texte": "Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits : tu ne paies rien pour eux.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "On donne ce que les gens mangent le plus dans le pays : du blé, du riz, des dattes, ou de la semoule.",
+  "texte": "Les bijoux qu'une femme porte ne comptent pas non plus. Il existe un autre avis : certaines écoles les comptent.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Aujourd'hui, beaucoup de mosquées demandent une petite somme d'argent à la place. Il existe plusieurs avis : suis ta mosquée.",
+  "texte": "Mais les marchandises d'un commerçant, celles qu'il achète pour les revendre, elles, comptent.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Le meilleur moment, c'est le matin de la fête, à l'aube, avant d'aller prier.",
+  "texte": "À qui la donner ? D'abord aux pauvres, et à ceux qui sont dans le besoin.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "En pratique, prépare ton don quelques jours avant, pour que les pauvres le reçoivent à temps.",
+  "texte": "Le Coran donne la liste complète, dans la sourate neuf, au verset soixante.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Ce matin-là, on mange aussi quelque chose avant de sortir. Le jeûne est bien fini.",
+  "texte": "Tu peux la donner toi-même, ou passer par une mosquée ou une association sérieuse.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Et on la donne avec discrétion, sans jamais humilier celui qui reçoit.",
   "silence": 0.9
  },
  {
@@ -212,37 +230,37 @@
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. La zakat d'une récolte, quand la donne-t-on ?",
+  "texte": "Première question. Pour payer la zakat, combien de temps faut-il avoir gardé l'argent ?",
   "silence": 4.0
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Le jour de la récolte.",
+  "texte": "Un an.",
   "silence": 0.8
  },
  {
   "id": "t11p3",
   "scene": 11,
-  "texte": "Deuxième question. À partir de combien de moutons donne-t-on la zakat ?",
+  "texte": "Deuxième question. Pour faire le calcul, par combien divise-t-on ?",
   "silence": 4.0
  },
  {
   "id": "t11p4",
   "scene": 11,
-  "texte": "À partir de quarante.",
+  "texte": "Par quarante.",
   "silence": 0.8
  },
  {
   "id": "t11p5",
   "scene": 11,
-  "texte": "Troisième question. La zakat de la fin du jeûne, pour qui la donne-t-on ?",
+  "texte": "Troisième question. Paie-t-on la zakat sur la maison que l'on habite ?",
   "silence": 4.0
  },
  {
   "id": "t11p6",
   "scene": 11,
-  "texte": "Pour chaque personne de la famille.",
+  "texte": "Non.",
   "silence": 0.8
  },
  {
@@ -254,19 +272,19 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Compte les personnes de ta famille. Tu sauras combien de parts donner.",
+  "texte": "Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et demande à ta mosquée comment elle organise ce don.",
+  "texte": "Et si tu as assez d'argent, note la date, pour compter ton année.",
   "silence": 0.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon vingt-neuf, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage.",
+  "texte": "Dans la leçon vingt-huit, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan.",
   "silence": 0.6
  },
  {

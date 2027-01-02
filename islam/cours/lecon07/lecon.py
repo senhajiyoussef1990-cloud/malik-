@@ -1,190 +1,193 @@
-# Leçon 7. Tout vient du livre, avec la page. Choix du propriétaire : causes dites clairement et avec pudeur ; pieds au début ou à la fin, comme dans le livre. Dessins : cours/dessins.js.
-NUMERO, TITRE = 7, "Le grand lavage"
-PLAN = ["Rappel", "Qu'est-ce que c'est ?", "Quand ?", "Les gestes", "Pratique et révision"]
-B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
-C5 = "رِسَالَة, chapitre 5, p. 28. " + B
-T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la septième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
- ("Bienvenue dans cette septième leçon.", .8)]),
-dict(p=0, e=[dict(t="titre", q=0, n="Leçon 7", x="Le grand lavage", s="Lecture guidée de la رِسَالَة, chapitre 5")], d=[
- ("Dans la leçon six, tu as appris l'ablution. On y lave certaines parties du corps.", .5),
- ("Aujourd'hui, tu vas apprendre un autre lavage. Cette fois, on lave tout le corps.", .9)]),
-dict(p=1, h="Rappel de la leçon 6", e=[
- dict(t="qu", q=1, r=2, x="Que veut dire le mot الوُضُوء ?", y="L'ablution"),
- dict(t="qu", q=3, r=4, x="Quel est le premier geste des ablutions ?", y="Se laver les mains, trois fois")],
- s="رِسَالَة, chapitre 4, p. 26", d=[
- ("D'abord, deux questions sur la leçon précédente.", .5),
- ("Que veut dire le mot الوُضُوء ?", 4.0), ("L'ablution.", .8),
- ("Et quel est le premier geste des ablutions ?", 4.0), ("Se laver les mains, trois fois.", .9)]),
+# Leçon 7. Suit le livre passage après passage, dans son ordre, sans rien prendre plus loin. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
+from communs import *
+neuf()
+NUMERO, TITRE = 7, "Les ablutions, geste par geste"
+PLAN = ["Rappel", "Se nettoyer d'abord", "Les gestes", "Après les gestes", "Pratique et révision"]
+C4 = "رِسَالَة, chapitre 4, p. %s. " + B
+T = debut(7, "septième", "Les ablutions,<br>geste par geste", "chapitre 4", [
+ "Avant de prier, on se lave. Mais on ne le fait pas n'importe comment.",
+ "Aujourd'hui, nous apprenons les ablutions ensemble : sept gestes, dans l'ordre. À la fin de la leçon, tu sauras les faire."]) + [
+rappel(7, "رِسَالَة, chapitres 2 et 3, p. 22-24", [
+ ("Que veut dire le mot الطَّهَارَة ?", "La pureté", "Que veut dire le mot الطَّهَارَة ?", "La pureté."),
+ ("Que fait-on après un sommeil profond ?", "On refait l'ablution", "Et que fait-on après un sommeil profond ?", "On refait l'ablution.")]),
 dict(p=2, h="Le mot à retenir", e=[
- dict(t="mot", q=0, a="الغُسْل", f="le grand lavage"), dict(t="rep", q=1)],
- s="Mot tiré du livre, رِسَالَة, titre du chapitre 5", d=[
- ("Le mot de cette leçon est الغُسْل. C'est le grand lavage : on lave tout son corps avec de l'eau, pour pouvoir prier.", .8),
- ("Écoute, puis répète : الغُسْل.", 3.0), ("Encore une fois : الغُسْل.", 3.0)]),
-dict(p=3, h="Quand est-il obligatoire ?", e=[
- dict(t="cit", q=1, a="أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ<br>وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً", f="« … elle est nécessitée par la souillure majeure, par les menstrues et par les lochies. Ces trois causes la rendent également obligatoire. »")],
- s=C5, d=[
- ("Troisième partie. Quand faut-il faire ce grand lavage ?", 0.6),
- ("Dans trois cas. À chaque fois, c'est obligatoire. Voyons-les un par un.", 0.9)]),
-dict(p=3, h="Première cause : la souillure majeure", e=[
- dict(t="lig", q=0, a="الجَنَابَة", f="« la souillure majeure »", s="Après l'intimité entre un mari et sa femme"),
- dict(t="pt", q=1, x="Après une relation intime, même si aucun liquide n'est sorti"),
- dict(t="pt", q=2, x="« un liquide jaillissant qui sort au moment de la jouissance majeure »"),
- dict(t="pt", q=3, x="« pendant le sommeil ou à l'état de veille, tant par l'homme que par la femme »")],
- s="رِسَالَة, chapitre 2, p. 22-23. " + B, d=[
- ("Le premier cas s'appelle الجَنَابَة. C'est l'état où l'on est après l'intimité entre un mari et sa femme.", 0.7),
- ("Après une relation intime, on fait le grand lavage, même si aucun liquide n'est sorti.", 0.7),
- ("On le fait aussi après la sortie du liquide qui vient au moment du plus grand plaisir.", 0.6),
- ("Éveillé ou endormi, homme ou femme, c'est la même règle.", 0.9)]),
-dict(p=3, h="Deuxième cause : les règles", e=[
- dict(t="lig", q=0, a="الحَيْضَة", f="« les menstrues »", s="Les règles de la femme"),
- dict(t="pt", q=2, x="« Quand la femme voit le liquide blanchâtre dont l'écoulement marque la fin des menstrues et, de même, quand elle constate la siccité »"),
- dict(t="pt", q=3, x="« elle doit aussitôt procéder à la purification par lavage »")],
- s="رِسَالَة, chapitre 2, p. 23. " + B, d=[
- ("Le deuxième cas, c'est الحَيْضَة : les règles de la femme.", 0.7),
- ("Comment sait-elle que c'est fini ? Il y a deux signes.", 0.5),
- ("Elle voit un liquide presque blanc. Ou bien il n'y a plus rien : c'est sec.", 0.7),
- ("Dès qu'elle voit l'un de ces deux signes, elle se lave. Même si c'est après un jour, ou après une heure.", 0.9)]),
-dict(p=3, h="Et si le sang revient ?", e=[
- dict(t="pt", q=1, x="« elle devra s'abstenir de prier. Quand cet écoulement aura cessé, elle procédera au lavage et priera. »"),
- dict(t="pt", q=2, x="« Si l'écoulement sanguin persiste, la femme devra attendre quinze jours »"),
- dict(t="pt", q=3, x="« elle procédera alors à la purification par lavage, jeûnera, priera »")],
- s="رِسَالَة, chapitre 2, p. 23. " + B, d=[
- ("Et si le sang revient ?", 0.5),
- ("Alors, elle ne prie pas. Quand le sang s'arrête, elle se lave, et elle prie.", 0.7),
- ("Et s'il ne s'arrête pas ? Elle attend quinze jours.", 0.6),
- ("Après ces quinze jours, elle se lave, elle jeûne et elle prie.", 0.9)]),
-dict(p=3, h="Troisième cause : après un accouchement", e=[
- dict(t="lig", q=0, a="النِّفَاس", f="« les lochies »", s="Le sang qui vient après un accouchement"),
- dict(t="pt", q=1, x="« … même très peu après ce dernier, la femme procédera à sa purification par lavage et fera la prière. »"),
- dict(t="pt", q=2, x="« si cet écoulement sanguin persiste, elle attendra soixante jours, puis procédera à la purification par lavage »")],
- s="رِسَالَة, chapitre 2, p. 23. " + B, d=[
- ("Le troisième cas, c'est النِّفَاس : le sang qui vient après un accouchement.", 0.7),
- ("Dès que ce sang s'arrête, même très vite, la femme se lave, et elle prie.", 0.7),
- ("Et s'il continue ? Elle attend soixante jours, puis elle se lave.", 0.9)]),
-dict(p=3, h="Pour celui qui vient de se convertir", e=[
- dict(t="cit", q=1, a="وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ", f="« Pour le nouveau converti à l'islam, le lavage est d'obligation divine. »")],
- s="رِسَالَة, chapitre 40, p. 120. " + B, d=[
- ("Et toi, qui viens de te convertir ?", 0.6),
- ("Bienvenue ! Toi aussi, tu fais ce grand lavage. C'est obligatoire.", 0.9)]),
-dict(p=3, h="D'autres moments", e=[
- dict(t="pt", q=1, x="Pour la prière du vendredi : « Le lavage est obligatoire pour cette prière. » (chapitre 15, p. 47)"),
- dict(t="pt", q=2, x="Au chapitre 40, p. 120, ce même lavage est une sunna"),
- dict(t="pt", q=3, x="« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur » (chapitre 17, p. 49)")],
- s="رِسَالَة. Chapitre 40, texte arabe : سُنَّة. La traduction Bercher écrit : « pratique traditionnelle »", d=[
- ("On se lave aussi à d'autres moments.", 0.4),
- ("Pour la prière du vendredi, le livre dit d'abord qu'il est obligatoire.", 0.6),
- ("Plus loin, il dit que c'est une سُنَّة, l'exemple du Prophète.", 0.7),
- ("Et pour les deux fêtes, il est recommandé. Mais il n'est pas obligatoire.", 0.9)]),
-dict(p=4, h="1. Se préparer", e=[
- dict(t="pt", q=1, x="« aucune parole et aucun acte ne valent que par l'intention » (chapitre 1)"),
- dict(t="pt", q=2, x="« … laver les souillures de ses parties sexuelles ou de son corps »")],
- s="رِسَالَة, chapitre 1, p. 20, et chapitre 5, p. 28. " + B, d=[
- ("Quatrième partie : les gestes. Il y a sept étapes.", 0.5),
- ("Avant tout, il y a l'intention, dans ton cœur. Aucun acte ne vaut sans elle.", 0.6),
- ("Première étape : lave ce qui est sale, sur tes parties intimes, ou ailleurs sur ton corps.", 0.9)]),
-dict(p=4, h="2. Faire l'ablution", e=[
- dict(t="geste", q=1, a="ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ", f="« Il fera ensuite l'ablution prescrite pour la prière. »"),
- dict(t="pt", q=2, x="« S'il le veut, il se lavera d'abord les pieds ou bien il ne le fera qu'à la fin de la purification par lavage. »")],
- g=[["mains", 0], ["visage", 1], ["piedD", 2]],
- s=C5, d=[
- ("Deuxième étape : l'ablution.", 0.5),
- ("Fais les gestes que tu as appris dans la leçon six.", 0.7),
- ("Et les pieds ? Tu as le choix : tu les laves maintenant, ou à la fin.", 1)]),
-dict(p=4, h="3. La racine des cheveux", g=[["teteDoigts", 0]], e=[
- dict(t="geste", q=0, a="فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ", f="« Puis il plongera les deux mains dans le récipient et les retirera sans puiser de liquide ; puis il se les passera [sur le crâne] à la racine des cheveux. »")],
- s=C5, d=[
- ("Troisième étape : les cheveux. Plonge tes deux mains dans l'eau, et retire-les sans prendre d'eau.", 0.6),
- ("Tes mains sont mouillées. Passe-les à la racine de tes cheveux, là où le cheveu sort de la peau.", 1.4)]),
-dict(p=4, h="4. L'eau sur la tête", g=[["teteEau", 0]], e=[
- dict(t="geste", q=0, a="ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ", f="« Puis il puisera l'eau avec les mains [et se la versera] sur la tête à trois reprises et en se la lavant. »")],
- s=C5, d=[
- ("Quatrième étape : la tête. Prends de l'eau avec tes mains, verse-la sur ta tête, et lave-la.", 0.6),
- ("Fais-le trois fois.", 1.4)]),
-dict(p=4, h="4. Et pour la femme ?", g=[["teteEau", 0]], e=[
- dict(t="pt", q=0, x="« La femme fera la même chose, mais en rassemblant et en nouant ses cheveux pour que l'eau pénètre jusqu'à la peau. »"),
- dict(t="pt", q=1, x="« Elle n'est pas obligée de défaire ses tresses pour cela. »")],
- s=C5, d=[
- ("La femme fait la même chose. Elle rassemble ses cheveux et elle les noue, pour que l'eau arrive jusqu'à la peau.", 0.7),
- ("Et si elle a des tresses ? Elle n'est pas obligée de les défaire.", 1)]),
-dict(p=4, h="5. Le corps", g=[["coteD", 0], ["coteG", 1]], e=[
- dict(t="geste", q=0, a="ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ<br>ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ", f="« … le fidèle fait couler l'eau sur son côté droit, puis sur son côté gauche »")],
- s=C5, d=[
- ("Cinquième étape : le corps. Fais couler l'eau sur ton côté droit.", 1),
- ("Puis sur ton côté gauche.", 1.8)]),
-dict(p=4, h="6. Frotter", g=[["corps", 0]], e=[
- dict(t="geste", q=0, a="وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ", f="« et immédiatement après, il se frotte avec les deux mains en veillant à ce que cette friction s'étende à tout le corps »"),
- dict(t="pt", q=1, x="En cas de doute : « il faudra les mouiller et les frotter à nouveau »")],
- s=C5, d=[
- ("Sixième étape : frotter. Juste après avoir versé l'eau, frotte tout ton corps avec tes deux mains.", 0.8),
- ("Tu n'es pas sûr que l'eau ait touché un endroit ? Mouille-le, et frotte-le encore.", 1.2)]),
-dict(p=4, h="7. Les endroits cachés", g=[["plis1", 1], ["plis2", 2], ["plis3", 3], ["plis4", 4], ["plis5", 5]], e=[
- dict(t="pt", q=1, x="« le creux de son nombril »"), dict(t="pt", q=2, x="« la partie inférieure du menton » et « la barbe »"), dict(t="pt", q=3, x="« les aisselles »"),
- dict(t="pt", q=4, x="« sous les genoux »"), dict(t="pt", q=5, x="« les parties inférieures des pieds »")],
- s=C5, d=[
- ("Septième étape : les endroits cachés. L'eau n'y arrive pas toujours.", 0.5),
- ("Lave et frotte ton nombril, au milieu du ventre.", 0.6),
- ("Le dessous du menton. Et si tu as une barbe, passe tes doigts dedans.", 0.6),
- ("Les aisselles, sous les bras.", 0.6),
- ("Le dessous des genoux.", 0.6),
- ("Et le dessous des pieds.", 0.6),
- ("N'oublie pas les plis du corps, entre les fesses et en haut des cuisses. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.", 0.9)]),
-dict(p=4, h="Et l'ablution ?", e=[
- dict(t="pt", q=1, x="« Si le fidèle qui veut se purifier se borne à ce lavage sans faire l'ablution rituelle, cela est valable et suffisant. »"),
- dict(t="pt", q=2, x="« Mais, il est préférable pour lui de faire l'ablution »")],
- s=C5, d=[
- ("Et si tu fais seulement le grand lavage, sans l'ablution ?", 0.6),
- ("C'est valable, et cela suffit.", 0.7),
- ("Mais il vaut mieux faire aussi l'ablution, comme je viens de te le montrer.", 0.9)]),
+ dict(t="mot", q=0, a="الوُضُوء", f="l'ablution"), dict(t="rep", q=1)],
+ s="Mot tiré du livre, رِسَالَة, titre du chapitre 4", d=[
+ ("Voici le mot de la leçon : الوُضُوء. C'est l'ablution. On se lave avec de l'eau, dans un ordre précis, avant de prier.", 0.8),
+ ("Écoute, puis répète : الوُضُوء.", 3),
+ ("Encore une fois : الوُضُوء.", 3)]),
+tb(2, "Après les toilettes", C4 % 25, [
+ cit(1, "وَلَيْسَ الِاسْتِنْجَاءُ مِمَّا يَجِبُ أَنْ يُوصَلَ بِهِ الوُضُوءُ", "wa laysa l-istinjâ’ou mimmâ yajibou an yoûsala bihi l-woudoû’", "« Le nettoyage dit istinjâ n'est pas un complément obligatoire de l'ablution. »"),
+ pt(2, "« … afin que le fidèle ne prie point avec un corps souillé »"),
+ pt(3, "Il « est valable, même pratiqué sans intention »")], [
+ "Deuxième partie. Tu es allé aux toilettes ? Nettoie-toi d'abord.",
+ "Ce nettoyage ne fait pas partie de l'ablution.",
+ "Mais il est obligatoire d'enlever ce qui est sale, pour ne pas prier avec un corps sale.",
+ "Ici, pas besoin d'intention. C'est pareil quand tu laves un vêtement sale."]),
+tb(2, "Comment se nettoyer ?", C4 % 25, [
+ pt(0, "« Après s'être lavé la main »"),
+ pt(2, "« avec de la terre sèche ou autre ou bien avec la main »"),
+ pt(3, "« avec de l'eau qu'il fera couler sans interruption »"),
+ pt(4, "« jusqu'à ce qu'il soit propre »")], [
+ "D'abord, lave ta main gauche.",
+ "Lave l'endroit par où sort l'urine.",
+ "Ensuite, essuie le derrière, avec de la terre sèche ou autre chose, ou avec ta main. Puis lave cette main.",
+ "Enfin, lave le derrière, en faisant couler l'eau sans t'arrêter.",
+ "Frotte bien, jusqu'à ce que ce soit propre. Tu n'as pas à laver l'intérieur."]),
+tb(2, "Avec des pierres, ou après un gaz", C4 % 25, [
+ pt(0, "« avec trois cailloux et que le dernier soit resté propre, cela est valable »"),
+ pt(1, "« mais l'eau est plus purifiante et plus sûre, et les docteurs de la loi la préfèrent »"),
+ pt(2, "Pas de nettoyage « après un simple vent »")], [
+ "On peut aussi se nettoyer avec trois pierres, sans eau. C'est valable, si la dernière reste propre.",
+ "Mais l'eau nettoie mieux, et les savants la préfèrent.",
+ "Et après un simple gaz ? On ne se nettoie pas. On refait seulement l'ablution."]),
+tb(3, "Deux sortes de gestes", "رِسَالَة, chapitre 4, p. 25-26. Texte arabe : سُنَّة. La traduction Bercher écrit : « d'obligation traditionnelle »", [
+ pt(1, "Sunna : les mains au début, la bouche, le nez, les oreilles"),
+ pt(2, "« Les autres obligations concernant l'ablution sont d'institution divine. »")], [
+ "Troisième partie : les gestes. Est-ce qu'ils sont tous obligatoires ?",
+ "Non. Se laver les mains au début, se rincer la bouche, laver le nez et passer les mains sur les oreilles, c'est une سُنَّة.",
+ "Le reste est obligatoire : le visage, les bras, la tête et les pieds."]),
+tb(3, "Avant de commencer", C4 % 26, [
+ pt(0, "« … d'après certains savants, prononcer le nom de Dieu. Mais d'autres ont estimé que ce n'était pas chose approuvable. »"),
+ pt(1, "« Le fait que le récipient soit placé à droite permet au fidèle de le prendre plus facilement. »")], [
+ "Faut-il dire بِسْمِ اللَّهِ avant de commencer ? Certains savants le demandent. D'autres ne l'approuvent pas.",
+ "Pose l'eau à ta droite : c'est plus facile pour la prendre."]),
+dict(p=3, h="1. Les mains", g=[["mains", 0]], e=[
+ dict(t="geste", q=0, a="فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا", f="« Le fidèle se lavera trois fois les mains avant de les plonger dans le récipient. »")],
+ s=C4 % 26, d=[
+ ("Premier geste : les mains. Lave-les trois fois.", 0.7),
+ ("Fais-le avant de les plonger dans le récipient, là où se trouve l'eau.", 1.6)]),
+dict(p=3, h="2. La bouche", g=[["bouche", 0]], e=[
+ dict(t="geste", q=0, a="فَيُمَضْمِضُ فَاهُ ثَلَاثًا", f="« … se rincera la bouche par trois fois en une seule prise ou en trois, à son gré. »"),
+ dict(t="pt", q=2, x="« S'il se cure les dents avec le doigt, cela est considéré comme recommandable »")],
+ s=C4 % 26, d=[
+ ("Deuxième geste : la bouche. Prends de l'eau dans ta main, et rince ta bouche trois fois.", 0.7),
+ ("Tu peux prendre l'eau en une seule fois, ou en trois fois. C'est comme tu veux.", 0.7),
+ ("Et si tu frottes tes dents avec ton doigt, c'est encore mieux.", 1.4)]),
+dict(p=3, h="2. Puis le nez", g=[["nez", 0]], e=[
+ dict(t="geste", q=0, a="ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا", f="« Puis, il aspirera par trois fois l'eau par le nez et la rejettera en soufflant par les narines. »"),
+ dict(t="pt", q=1, x="« il placera la main sur le nez comme quand il se mouche »"),
+ dict(t="pt", q=2, x="« Moins de trois rinçages de la bouche et de trois aspirations d'eau par le nez sont considérées comme suffisantes et valables. »")],
+ s=C4 % 26, d=[
+ ("Ensuite, le nez. Aspire l'eau par le nez, puis souffle pour la faire sortir. Trois fois, là aussi.", 0.7),
+ ("Pose la main sur ton nez, comme quand tu te mouches.", 0.8),
+ ("Pour la bouche et le nez, moins de trois fois, c'est valable aussi. Mais trois fois, c'est mieux.", 1.4)]),
+dict(p=3, h="3. Le visage", g=[["visage", 0]], e=[
+ dict(t="geste", q=0, a="يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا", f="« Il lavera ainsi son visage par trois fois en y portant l'eau. »"),
+ dict(t="pt", q=1, x="« … à partir de l'endroit où les cheveux poussent jusqu'à l'extrémité du menton »"),
+ dict(t="pt", q=2, x="« … toute la partie comprise entre les deux os de la mâchoire et les tempes »")],
+ s=C4 % 26, d=[
+ ("Troisième geste : le visage. Porte l'eau à ton visage, et lave-le trois fois.", 0.7),
+ ("De haut en bas : depuis l'endroit où poussent les cheveux, jusqu'au bout du menton.", 0.7),
+ ("Et sur les côtés : toute la partie entre la mâchoire et les tempes. Les tempes sont entre les yeux et les oreilles.", 1.6)]),
+tb(3, "3. Sur le visage, n'oublie pas", C4 % 26, [
+ pt(0, "« les parties externes des paupières », « les rides de son front »"),
+ pt(1, "« Il secouera sa barbe en se lavant le visage des deux mains, afin que l'eau y pénètre »")], [
+ "Passe aussi tes mains sur tes paupières, sur les plis de ton front, et sous le bout de ton nez.",
+ "Tu as une barbe ? Remue-la avec tes mains, pour que l'eau entre dedans. Tu n'es pas obligé d'y passer les doigts."], [["visage", 0]]),
+dict(p=3, h="4. Le bras droit", g=[["brasD", 0]], e=[
+ dict(t="geste", q=1, a="ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ", f="« Puis, il se lavera la main droite trois fois ou deux fois en répandant de l'eau dessus »"),
+ dict(t="pt", q=2, x="« il la frottera avec sa main gauche, entre-croisera les doigts de ses deux mains en les frottant »")],
+ s=C4 % 26, d=[
+ ("Quatrième geste : la main et le bras. On commence par la droite.", 0.6),
+ ("Verse de l'eau sur ta main droite, et frotte-la avec ta main gauche. Fais-le trois fois, ou deux fois.", 0.7),
+ ("Passe aussi les doigts d'une main entre ceux de l'autre, en frottant.", 1.6)]),
+dict(p=3, h="4. Le bras gauche", g=[["brasG", 0]], e=[
+ dict(t="geste", q=0, a="ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ", f="« Ensuite, il procédera de même pour le lavage de la main gauche. »"),
+ dict(t="pt", q=1, x="« Dans le lavage des deux mains, il ira jusqu'aux coudes inclus. »"),
+ dict(t="pt", q=2, x="Un autre avis : sans les coudes. « Mais il est plus sûr de les y inclure »")],
+ s=C4 % 26, d=[
+ ("Fais la même chose à gauche.", 0.7),
+ ("Jusqu'où faut-il aller ? Jusqu'aux coudes, et tu laves aussi les coudes.", 0.7),
+ ("Il existe un autre avis, sans les coudes. Mais il est plus sûr de les laver.", 1.2)]),
+dict(p=3, h="5. La tête", g=[["tete0", 0], ["teteA", 2], ["teteR", 3]], e=[
+ dict(t="geste", q=1, a="ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ", f="« … il se passe les deux mains sur la tête en commençant par la partie antérieure »"),
+ dict(t="pt", q=2, x="« … jusqu'à l'extrémité des cheveux sur la nuque »"),
+ dict(t="pt", q=3, x="« et il les ramène à l'endroit où il a commencé »")],
+ s=C4 % "26-27", d=[
+ ("Cinquième geste : la tête. Attention, ici, on ne lave pas. On passe seulement ses mains mouillées.", 0.6),
+ ("Pose tes deux mains sur le devant de la tête, là où commencent les cheveux.", 0.7),
+ ("Fais-les glisser vers l'arrière, jusqu'à la nuque.", 0.8),
+ ("Puis ramène-les là où tu as commencé.", 2)]),
+tb(3, "5. La tête : plus simple, et pour la femme", C4 % 27, [
+ pt(0, "« cela est valable, pourvu que ce mouvement se fasse sur toute la tête »"),
+ pt(1, "« sur les cheveux qui pendent sur ses tempes, mais non pas sur le tissu qui préserve sa chevelure »"),
+ pt(2, "« elle fera pénétrer ses mains sous ses tresses »")], [
+ "Tu fais autrement ? C'est valable, si tes mains passent sur toute la tête. Mais la première façon est meilleure.",
+ "La femme fait la même chose. Elle passe aussi ses mains sur les cheveux qui tombent sur ses tempes, mais pas sur le tissu qui les couvre.",
+ "Et quand elle ramène ses mains vers l'avant, elle les glisse sous ses tresses."], [["teteA", 0]]),
+dict(p=3, h="6. Les oreilles", g=[["oreilles", 0]], e=[
+ dict(t="geste", q=1, a="ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا", f="« puis, il se passera les mains sur les parties externes et internes [du pavillon] de l'oreille »")],
+ s=C4 % 27, d=[
+ ("Sixième geste : les oreilles. Verse de l'eau sur tes deux index et tes deux pouces.", 0.7),
+ ("Puis passe-les sur tes oreilles : à l'extérieur, et à l'intérieur.", 1.6)]),
+dict(p=3, h="7. Le pied droit", g=[["piedD", 0]], e=[
+ dict(t="geste", q=1, a="ثُمَّ يَغْسِلُ رِجْلَيْهِ", f="« Puis, le fidèle se lavera les pieds en versant de l'eau de la main droite sur le pied droit et en le frottant de la main gauche petit à petit, mais en entier, et ce, par trois fois. »")],
+ s=C4 % 27, d=[
+ ("Septième et dernier geste : les pieds. On commence par le pied droit.", 0.6),
+ ("Avec la main droite, verse de l'eau sur ton pied. Avec la main gauche, frotte-le petit à petit, mais en entier. Et cela, trois fois.", 1.8)]),
+tb(3, "7. Les orteils et les talons", C4 % 27, [
+ pt(0, "« il passera alors ses doigts entre ses orteils »"),
+ pt(1, "« Il se frottera les talons et les tendons d'Achille »"),
+ pt(2, "« Quel châtiment menace les talons dans l'Enfer ! »")], [
+ "Tu peux passer tes doigts entre tes orteils, les doigts de pied. Ce n'est pas obligatoire, mais c'est mieux.",
+ "Et n'oublie pas les talons ! Frotte aussi le tendon d'Achille, juste au-dessus du talon.",
+ "Le Prophète nous a mis en garde contre des talons mal lavés. Alors, si ta peau est dure ou fendue, frotte plus fort."], [["piedD", 0]]),
+dict(p=3, h="7. Le pied gauche", g=[["piedG", 0]], e=[
+ dict(t="pt", q=0, x="« Le fidèle procédera pour le pied gauche de la même façon que pour le pied droit. »")],
+ s=C4 % 27, d=[
+ ("Fais la même chose avec le pied gauche.", 1.8)]),
+tb(4, "Trois fois, ou moins ?", C4 % 27, [
+ pt(1, "« C'est simplement un maximum. »"),
+ pt(2, "« Faire un lavage complet de chaque membre en moins de trois fois est valable, si on le fait parfaitement »")], [
+ "Quatrième partie : après les gestes. Tu connais maintenant les sept gestes. Faut-il toujours laver trois fois ?",
+ "Trois fois, c'est le maximum.",
+ "Et si tu te laves moins de trois fois ? C'est valable, si tu le fais parfaitement."]),
+dict(p=4, h="La parole d'après", e=[
+ dict(t="mot", q=2, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu seul<br>et qu'il n'a point d'associé ; je témoigne que Muhammad<br>est son serviteur et son Envoyé »")],
+ s=C4 % 27 + ". Voix : Muhammad Jumah, OpenDua (CC BY)", d=[
+ ("Tu as fini de te laver ? Lève les yeux vers le ciel. Il te reste une belle parole à dire : la شَهَادَة, le témoignage du musulman.", 0.7),
+ ("Écoute, puis répète.", 0.6),
+ ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.", 10),
+ ("Tu dis que Dieu est seul : personne n'est Dieu avec lui. Et tu dis que مُحَمَّد est son serviteur et son Envoyé.", 0.7),
+ ("Écoute ce que le Prophète promet à celui qui fait bien ses ablutions et dit ces mots. Les huit portes du Paradis s'ouvrent pour lui, et il entre par celle qui lui plaît.", 0.9)]),
+dict(p=4, h="Une demande à Dieu", e=[
+ dict(t="mot", q=1, a="اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ<br>وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ", f="« fais que je sois du nombre des repentants et des purifiés »")],
+ s=C4 % "27-28" + ". Voix : Muhammad Jumah, OpenDua (CC BY)", d=[
+ ("Tu peux ajouter une demande à اللَّه, سُبْحَانَهُ وَتَعَالَى. Certains savants la recommandent. Écoute.", 0.5),
+ ("اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.", 0.9),
+ ("Mon Dieu, « fais que je sois du nombre des repentants et des purifiés. »", 0.6),
+ ("Les repentants, ce sont ceux qui regrettent leurs fautes et reviennent vers Dieu. Tu reconnais التَّوْبَة, le mot de la leçon quatre.", 0.9)]),
+tb(4, "Pour qui, et pourquoi ?", C4 % 28, [
+ pt(0, "« L'ablution doit être faite uniquement en vue de Dieu Très Haut »"),
+ pt(1, "« … dans l'espoir d'obtenir Son agrément et Sa récompense et d'être, par cette pratique, purifié des fautes commises »"),
+ cit(3, "فَإِنَّ تَمَامَ كُلِّ عَمَلٍ بِحُسْنِ النِّيَّةِ فِيهِ", None, "« la perfection de tout acte est subordonnée à l'excellence de l'intention qu'on y met »")], [
+ "Tu ne te laves pas seulement pour être propre. Tu te laves pour Dieu, parce qu'il nous l'a demandé.",
+ "Et tu espères qu'il acceptera, qu'il te récompensera, et qu'il effacera tes fautes.",
+ "Dis-toi que tu te prépares à parler à ton Seigneur, et à te tenir devant lui.",
+ "Plus ton intention est bonne, plus ce que tu fais est bien fait."]),
 dict(p=5, h="On recommence ensemble", e=[
- dict(t="gril", q=0, m=[["mains", 2, 0, "L'ablution"], ["teteDoigts", 3, 0, "La racine"], ["teteEau", 4, 0, "La tête"], ["coteD", 5, 0, "Côté droit"], ["coteG", 5, 1.5, "Côté gauche"], ["corps", 6, 0, "Frotter"], ["plis5", 7, 0, "Endroits cachés"], ["pieds", 8, 0]])],
- s="رِسَالَة, chapitre 5, p. 28. Dessins d'après Healthicons, Font Awesome, Game-icons", d=[
- ("Cinquième partie : reprenons tout, dans l'ordre.", .8),
- ("D'abord, je lave ce qui est sale.", 1.0), ("Je fais l'ablution.", 1.6), ("Je frotte la racine des cheveux.", 1.6), ("Je verse l'eau sur la tête, trois fois.", 1.6),
- ("Le côté droit, puis le côté gauche.", 2.0), ("Je frotte tout le corps.", 1.6), ("Je n'oublie pas les endroits cachés.", 1.6), ("Et mes pieds, si je ne les ai pas encore lavés.", 1.8)]),
-dict(p=5, h="Vérifions", e=[
- dict(t="qu", q=1, r=2, x="Que veut dire le mot الغُسْل ?", y="Le grand lavage"),
- dict(t="qu", q=3, r=4, x="Combien de fois verse-t-on l'eau sur la tête ?", y="Trois fois"),
- dict(t="qu", q=5, r=6, x="Par quel côté du corps commence-t-on ?", y="Par le côté droit")],
- s="Réponses : رِسَالَة, chapitre 5, p. 28", d=[
- ("Terminons par trois questions.", .5),
- ("Première question. Que veut dire le mot الغُسْل ?", 4.0), ("Le grand lavage.", .8),
- ("Deuxième question. Combien de fois verse-t-on l'eau sur la tête ?", 4.0), ("Trois fois.", .8),
- ("Troisième question. Par quel côté du corps commence-t-on ?", 4.0), ("Par le côté droit.", .9)]),
-dict(p=5, h="Pour la prochaine fois", e=[
- dict(t="pt", q=1, x="Revoir les sept étapes, avec les dessins"),
- dict(t="pt", q=2, x="Retenir le mot الغُسْل"),
- dict(t="suite", q=3, n="Leçon 8", x="Chapitre 6 : que faire quand on n'a pas d'eau ?")],
- s="رِسَالَة, chapitres 5 et 6, p. 28-29. " + B, d=[
- ("Pour la prochaine fois, voici ton travail.", .4),
- ("Regarde encore une fois les sept étapes, avec les dessins.", .5),
- ("Et retiens le mot الغُسْل.", .6),
- ("Dans la leçon huit, nous verrons ce que l'on fait quand on n'a pas d'eau.", .6),
- ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
+ dict(t="gril", q=0, m=[["mains", 1, 0], ["bouche", 2, 0], ["nez", 2, 1.2], ["visage", 3, 0], ["bras", 4, 0], ["tete", 5, 0], ["oreilles", 5, 1.2], ["pieds", 6, 0]])],
+ s="رِسَالَة, chapitre 4, p. 25-27. Dessins d'après Healthicons, Font Awesome, Game-icons", d=[
+ ("Cinquième partie. À toi de jouer ! Fais tous les gestes avec moi, dans l'ordre.", 0.8),
+ ("Je me lave les mains.", 2.5),
+ ("La bouche, puis le nez.", 2.5),
+ ("Le visage, en entier.", 2.5),
+ ("Les bras, jusqu'aux coudes : le droit, puis le gauche.", 2.5),
+ ("La tête, puis les oreilles.", 2.5),
+ ("Et les pieds : le droit, puis le gauche.", 2.5)]),
 ]
-# Contrôlé lettre pour lettre par outils/verifier_sources.py
-SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
+T += fin(7, 5, "رِسَالَة, chapitre 4, p. 26-27", [
+ ("Que veut dire le mot الوُضُوء ?", "L'ablution", "Que veut dire le mot الوُضُوء ?", "L'ablution."),
+ ("Jusqu'où lave-t-on les bras ?", "Jusqu'aux coudes inclus", "Jusqu'où lave-t-on les bras ?", "Jusqu'aux coudes inclus."),
+ ("Lave-t-on la tête ?", "Non, on y passe les mains mouillées", "Lave-t-on la tête ?", "Non. On y passe seulement les mains mouillées.")], [
+ ("S'entraîner aux ablutions, en suivant les dessins", "Entraîne-toi aux ablutions, en suivant la vidéo."),
+ ("Retenir le mot الوُضُوء", "Et retiens le mot الوُضُوء.")],
+ ("Chapitre 5 : le grand lavage", "Dans la leçon huit, nous parlerons du grand lavage."), "رِسَالَة, chapitres 4 et 5, p. 25-28")
 
-**Risâla, chapitre 5**
-> أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً
-> ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ
-> فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ
-> ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ
-> ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ
-> وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ
-
-**Risâla, chapitre 40**
-> وَالغُسْلُ عَلَى مَنْ أَسْلَمَ فَرِيضَةٌ
-> وَغُسْلُ الجُمُعَةِ سُنَّةٌ'''
-RELECTEUR = '''- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- **À vérifier en priorité, car c'est de la pratique** : l'ordre des étapes. Le découpage en sept étapes est de nous ; l'ordre est celui du livre.
-- Les causes sont dites clairement et avec pudeur, à la demande du propriétaire de la chaîne : « une relation intime » est dit avec nos mots, car le livre emploie des mots plus crus ; le reste cite le livre (p. 22-23). Est-ce assez clair pour un adulte converti ?
-- Les règles : le livre dit que la femme se lave dès le signe de la fin, « après un jour, deux jours ou une heure ». La leçon cite cette phrase. La durée de quinze jours, puis de soixante jours après un accouchement, est celle du livre. Faut-il parler de la durée habituelle de chaque femme, que donnent d'autres livres ?
-- Le livre cite aussi la fin du sang hors règles (اسْتِحَاضَة) ; la note 4 dit que ce point est discuté. La leçon ne le dit pas. Convient-il ?
-- Une règle du livre n'est pas dite, par pudeur : l'homme évite de se toucher le sexe avec la paume pendant le lavage, sinon il refait l'ablution (p. 28). Faut-il l'ajouter ?
-- Le lavage du vendredi : le chapitre 15 le dit obligatoire (وَاجِب), le chapitre 40 le dit traditionnel (سُنَّة). La leçon cite les deux. Convient-il ?
-- Le nouveau converti : le livre donne pour raison qu'il est en état de جَنَابَة. La leçon ne donne pas cette raison. Faut-il la dire ?
-- L'intention vient du chapitre 1 : le chapitre 5 ne la répète pas. Est-elle bien placée ?
-- Les dessins : la silhouette des côtés droit et gauche est vue de dos. La partie dorée est-elle juste ?
-- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''
+SOURCES = sources("chapitre 4", ["فَيَغْسِلُ يَدَيْهِ قَبْلَ أَنْ يُدْخِلَهُمَا فِي الإِنَاءِ ثَلَاثًا", "فَيُمَضْمِضُ فَاهُ ثَلَاثًا", "ثُمَّ يَسْتَنْشِقُ بِأَنْفِهِ المَاءَ وَيَسْتَنْثِرُهُ ثَلَاثًا", "يَغْسِلُ وَجْهَهُ هَكَذَا ثَلَاثًا", "ثُمَّ يَغْسِلُ يَدَهُ اليُمْنَى ثَلَاثًا أَوِ اثْنَتَيْنِ", "ثُمَّ يَغْسِلُ اليُسْرَى كَذَلِكَ", "ثُمَّ يَمْسَحُ بِهِمَا رَأْسَهُ", "ثُمَّ يَمْسَحُ أُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا", "ثُمَّ يَغْسِلُ رِجْلَيْهِ", "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ"])
+RELECTEUR = """- **Décision du propriétaire** : après les ablutions, on garde la forme longue de la shahada, car c'est celle du livre.
+- **À vérifier en priorité, car c'est de la pratique** : l'ordre des gestes. Le découpage en sept gestes est de nous ; l'ordre est celui du livre.
+- Se nettoyer après les toilettes : dit simplement, sans dessin. Est-ce assez clair ?
+- « Les mains au début » sont une sunna. La note 3 de la page 26 dit que le deuxième et le troisième lavage sont seulement recommandés. La leçon ne le dit pas.
+- « Le Prophète nous a mis en garde contre des talons mal lavés » : nos mots pour le hadith cité dans le livre, p. 27.""" + REGLES

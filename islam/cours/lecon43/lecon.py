@@ -1,73 +1,77 @@
 # Leçon 43. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 43, "Saluer, entrer et visiter"
-PLAN = ['Rappel', 'Saluer', 'Qui salue qui ?', 'Entrer chez les gens', 'À la mosquée et en voyage']
-C = "رِسَالَة, chapitre 43, p. %s. " + B
-T = debut(43, "quarante-troisième", "Saluer, entrer<br>et visiter", "chapitre 43", [
- f"Un simple bonjour peut être une prière. Le salut des musulmans demande à {DIEU}, la paix pour l'autre.",
- "Aujourd'hui, tu apprends à saluer, et à entrer chez les gens avec respect."]) + [
-rappel(43, "رِسَالَة, chapitre 42, p. 129", [
- ("Que dit-on avant de manger ?", "بِسْمِ اللَّهِ", "Quels sont les deux mots à dire avant de manger ?", "On dit : بِسْمِ اللَّهِ."),
- ("Que dit-on après ?", "الحَمْدُ لِلَّهِ", "Et que dit-on après le repas ?", "On dit : الحَمْدُ لِلَّهِ.")]),
-tb(2, "Le salut", C % 130, [
- cit(1, "السَّلَامُ عَلَيْكُمْ", "as-salâmou ‘alaykoum", "« Que le salut soit sur vous »"), rep(3)], [
- "Deuxième partie. Quand on rencontre quelqu'un, on dit :",
- ("السَّلَامُ عَلَيْكُمْ.", 1.0),
- "Que la paix soit sur vous.",
- ("Répète : السَّلَامُ عَلَيْكُمْ.", 3.5)]),
-tb(2, "Répondre", C % 130, [
- cit(0, "وَعَلَيْكُمُ السَّلَامُ", "wa ‘alaykoumou s-salâm", "« et sur vous le salut »"), rep(2),
- cit(3, "وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ", "wa raddou s-salâmi wâjiboun wa l-ibtidâ’ou bihi sounna", "« Répondre au salām est d'obligation divine »")], [
- ("Et l'autre répond : وَعَلَيْكُمُ السَّلَامُ.", 1.0),
- "Sur vous aussi, la paix.",
- ("Répète : وَعَلَيْكُمُ السَّلَامُ.", 3.5),
- "Saluer le premier, c'est une sunna. Mais répondre, c'est obligatoire. Quand on te salue, ne reste donc pas silencieux.",
- "Si l'autre te salue avec une phrase plus longue, réponds-lui avec une phrase aussi belle."]),
-tb(3, "Qui commence ?", C % 130, [
- cit(1, "وَلْيُسَلِّمِ الرَّاكِبُ عَلَى المَاشِي<br>وَالمَاشِي عَلَى الجَالِسِ", "wa l-yousallimi r-râkibou ‘ala l-mâchî wa l-mâchî ‘ala l-jâlis", "« le piéton doit saluer celui qui est assis »")], [
- "Troisième partie. Qui doit saluer le premier ?",
- "Celui qui est en voiture, ou à vélo, salue celui qui marche. Et celui qui marche salue celui qui est assis.",
- "Dans un groupe, si une seule personne salue, cela suffit pour tout le groupe. C'est pareil pour la réponse.",
- "Se serrer la main est une belle habitude."]),
-tb(3, "Ne laisser personne de côté", C % 131, [
- cit(1, "وَلَا يَتَنَاجَى اثْنَانِ دُونَ وَاحِدٍ", "wa lâ yatanâja thnâni doûna wâhid", "« Deux personnes ne doivent pas faire des apartés »")], [
- "Vous êtes trois.",
- "Deux personnes ne se parlent pas à voix basse, en laissant la troisième toute seule.",
- "Elle pourrait croire que l'on parle d'elle. Et cela fait de la peine."]),
-tb(4, "Demander la permission", C % 131, [
- cit(1, "فَلَا تَدْخُلْ بَيْتًا فِيهِ أَحَدٌ<br>حَتَّى تَسْتَأْذِنَ ثَلَاثًا", "fa-lâ tadkhoul baytan fîhi ahadoun hattâ tasta’dhina thalâthâ", "« avant d'en demander trois fois la permission »")], [
- "Quatrième partie. Tu arrives chez quelqu'un. Tu n'entres pas directement.",
- "Tu frappes, et tu demandes la permission, jusqu'à trois fois.",
- "Si l'on te répond, tu entres. Sinon, tu repars, sans te fâcher.",
- "Même dans ta famille, frappe avant d'entrer dans une chambre."]),
-tb(4, "Visiter les malades", C % 131, [
- cit(0, "وَيُرَغَّبُ فِي عِيَادَةِ المَرْضَى", "wa youraghghabou fî ‘iyâdati l-mardâ", "« Il est très recommandé de visiter les malades »")], [
- "Quelqu'un est malade ? Va le voir.",
- "Reste peu de temps, parle-lui avec douceur, et demande à Dieu de le guérir."]),
-tb(5, "Respecter la mosquée", C % 133, [
- pt(0, "On n'y travaille pas"), pt(1, "On n'y prend pas de repas, seulement « des choses légères »"), pt(2, "On ne s'y coupe ni la moustache, ni les ongles")], [
- "Cinquième partie. La mosquée n'est pas un atelier. On n'y fait pas son travail.",
- "On n'y mange pas un vrai repas. Quelque chose de léger et de sec, comme une datte, c'est permis.",
- "On la garde propre, comme la maison d'une personne que l'on aime."], [["mosquee", 0]]),
-tb(5, "Partir en voyage", "Coran, sourate 43, versets 13 et 14, cités dans la رِسَالَة, chapitre 43, p. 133", [
- verset(1, "43:13", "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ", "soubhâna l-ladhî sakhkhara lanâ hâdhâ wa mâ kounnâ lahou mouqrinîn", "« Gloire à Celui qui nous a soumis tout cela »", "سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ"),
- verset(1, "43:14", "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ", "wa innâ ilâ rabbinâ la-mounqaliboûn", "« C'est à notre Seigneur que nous ferons retour »", "وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ")], [
- "Tu pars en voyage ? En montant, dis : بِسْمِ اللَّهِ.",
- "Une fois installé, on récite ces mots du Coran. Ils sont à l'écran, avec les lettres françaises.",
- "On y remercie Dieu : sans Lui, nous ne pourrions pas conduire ces machines, ni ces animaux.",
- "Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant."]),
-] + fin(43, 5, "رِسَالَة, chapitre 43, p. 130-134", [
- ("Répondre au salut : obligatoire ?", "Oui", "Quelqu'un te salue. Est-ce obligatoire de répondre ?", "Oui."),
- ("Combien de fois demande-t-on à entrer ?", "Trois fois au plus", "Combien de fois demande-t-on la permission d'entrer ?", "Trois fois, pas plus."),
- ("Vous êtes trois : que faut-il éviter ?", "De parler bas à deux", "Vous êtes trois. Que faut-il éviter ?", "De parler à voix basse à deux.")],
- [("Saluer le premier, chaque jour", "Cette semaine, chaque jour, salue quelqu'un le premier."),
-  ("Prendre des nouvelles d'un malade", "Et prends des nouvelles d'une personne malade.")],
- ("Chapitre 43, suite : les invocations de la journée", "Dans la leçon quarante-quatre, tu apprendras les petites prières de la journée, du matin au soir."), "رِسَالَة, chapitre 43, p. 130-134")
-SOURCES = sources("chapitre 43", ["وَإِذَا سَلَّمَ وَاحِدٌ مِنَ الجَمَاعَةِ أَجْزَأَ عَنْهُمْ", "وَالِاسْتِئْذَانُ وَاجِبٌ"])
-RELECTEUR = '''- **À vérifier en priorité** : saluer un juif ou un chrétien. Le livre (p. 131) dit de ne pas commencer par le salut, et de répondre « sur toi ». La leçon n'en parle pas, alors que beaucoup de convertis ont une famille non musulmane. Que faut-il enseigner ?
-- Le voyage d'une femme seule : le livre demande un proche, sauf pour le pèlerinage obligatoire avec des gens sûrs. La leçon n'en parle pas.
-- L'accolade et le baiser sur la main : l'imam Mâlik les déconseille. Non repris.
-- Le salut et la réponse : le livre accepte aussi سَلَامٌ عَلَيْكُمْ.
-- La voiture, le vélo, la chambre et « rentre vite chez toi » sont de nous. La dernière idée vient de la suite du hadith, qui n'est pas dans le livre.
-- Les mots du Coran (sourate 43, versets 13 et 14) sont écrits, pas récités.''' + REGLES
+NUMERO, TITRE = 43, "Bien manger et bien boire"
+PLAN = ['Rappel', 'Avant de manger', 'Pendant le repas', 'Boire', 'Après, et chez les autres']
+C = "رِسَالَة, chapitre 42, p. %s. " + B
+T = debut(43, "quarante-troisième", "Bien manger<br>et bien boire", "chapitre 42", [
+ f"Trois fois par jour, tu peux penser à {DIEU}, sans te lever de ta chaise. Comment ? En mangeant !",
+ "Cette leçon est facile, et tu peux l'appliquer dès ton prochain repas."]) + [
+rappel(43, "رِسَالَة, chapitre 41, p. 128-129", [
+ ("Quelle chaussure met-on en premier ?", "La droite", "Quelle chaussure met-on en premier ?", "La droite."),
+ ("Un homme peut-il porter une bague en or ?", "Non", "Un homme peut-il porter une bague en or ?", "Non.")]),
+tb(2, "Au nom de Dieu", C % 129, [
+ cit(1, "بِسْمِ اللَّهِ", "bismi Llâh", "« au nom de Dieu »"), rep(3)], [
+ "Deuxième partie. Avant la première bouchée, on dit deux mots.",
+ ("بِسْمِ اللَّهِ.", 1.0),
+ "Au nom de Dieu.",
+ ("Répète : بِسْمِ اللَّهِ.", 3.5),
+ "Et on mange avec la main droite."]),
+tb(2, "Les mains propres", C % 130, [
+ pt(0, "Se laver les mains avant, si elles sont sales"),
+ pt(1, "Se laver les mains et la bouche après")], [
+ "Si tes mains sont sales, lave-les avant de manger.",
+ "Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras.",
+ "On ne se lave pas les mains avec de la nourriture."]),
+tb(3, "Trois tiers", C % 129, [
+ cit(1, "ثُلُثًا لِلطَّعَامِ وَثُلُثًا لِلشَّرَابِ وَثُلُثًا لِلنَّفَسِ", "thoulouthan li-t-ta‘âmi wa thoulouthan li-ch-charâbi wa thoulouthan li-n-nafas", "« un tiers pour la nourriture, un tiers pour la boisson et un tiers pour la respiration »")], [
+ "Troisième partie. Jusqu'où peut-on manger ? Il y a une belle règle.",
+ "Imagine ton ventre en trois parties. Un tiers pour la nourriture, un tiers pour la boisson, et un tiers pour respirer.",
+ "On s'arrête donc avant d'avoir mal au ventre."]),
+tb(3, "Manger avec les autres", C % "129-130", [
+ cit(0, "وَإِذَا أَكَلْتَ مَعَ غَيْرِكَ أَكَلْتَ مِمَّا يَلِيكَ", "wa idhâ akalta ma‘a ghayrika akalta mimmâ yalîk", "On se sert dans la « partie du plat la plus proche »"),
+ pt(1, "Une bouchée après l'autre"), pt(2, "Bien mâcher")], [
+ "Quand tout le monde mange dans le même plat, tu prends devant toi, pas devant ton voisin.",
+ "Tu finis ta bouchée avant d'en prendre une autre.",
+ "Tu mâches bien. Et tu ne souffles pas sur la nourriture."]),
+tb(4, "Boire doucement", C % 129, [
+ cit(1, "وَلَا تَعُبَّ المَاءَ عَبًّا وَلْتَمُصَّهُ مَصًّا", "wa lâ ta‘oubba l-mâ’a ‘abban wa l-tamoussahou massâ", "« par petites gorgées »"),
+ pt(2, "On éloigne le verre pour respirer")], [
+ "Quatrième partie. Et pour boire ?",
+ "Tu bois par petites gorgées, pas d'un seul coup.",
+ "Pour respirer, tu éloignes le verre de ta bouche. Puis tu recommences, si tu veux.",
+ "Boire debout est permis."]),
+tb(4, "Passer le verre", C % 129, [
+ pt(0, "« tu passeras le verre à ton voisin de droite »"),
+ pt(1, "Pas de « vases d'or ou d'argent »")], [
+ "Tu partages une boisson ? Après toi, tu passes le verre à ton voisin de droite.",
+ "Et on ne boit pas dans un verre en or, ou en argent."]),
+tb(5, "Dire merci", C % 129, [
+ cit(1, "الحَمْدُ لِلَّهِ", "al-hamdou li-Llâh", "« Louanges à Dieu »"), rep(3)], [
+ "Cinquième partie. Le repas est fini. On remercie Dieu.",
+ ("الحَمْدُ لِلَّهِ.", 1.0),
+ "Louange à Dieu.",
+ ("Répète : الحَمْدُ لِلَّهِ.", 3.5),
+ "Puis tu te nettoies les dents."]),
+tb(5, "Avant d'aller à la mosquée", C % 130, [
+ pt(0, "Ni ail, ni oignon, ni poireau crus")], [
+ "Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant.",
+ "L'odeur gênerait les autres. Cuits, il n'y a pas de problème."]),
+tb(5, "Une invitation de mariage", C % 130, [
+ cit(1, "وَلْتُجِبْ إِذَا دُعِيتَ إِلَى وَلِيمَةِ المُعْرِسِ", "wa l-toujib idhâ dou‘îta ilâ walîmati l-mou‘ris", "« Il faut accepter les invitations aux repas de noces »")], [
+ "Une dernière chose.",
+ "Quelqu'un se marie, et il t'invite au repas ? Tu y vas.",
+ "Sauf s'il y a là-bas des choses clairement interdites. Et une fois sur place, tu manges si tu en as envie."]),
+] + fin(43, 5, "رِسَالَة, chapitre 42, p. 129-130", [
+ ("Que dit-on avant de manger ?", "بِسْمِ اللَّهِ", "Que dit-on avant de manger ?", "On dit : بِسْمِ اللَّهِ."),
+ ("Avec quelle main mange-t-on ?", "La droite", "Avec quelle main mange-t-on ?", "Avec la main droite."),
+ ("Que dit-on après ?", "الحَمْدُ لِلَّهِ", "Et que dit-on après le repas ?", "On dit : الحَمْدُ لِلَّهِ.")],
+ [("Dire les deux phrases à chaque repas", "Dis ces deux phrases à chaque repas, jusqu'à la prochaine leçon."),
+  ("S'arrêter avant d'être trop plein", "Et arrête-toi de manger avant d'être trop plein.")],
+ ("Chapitre 43 : saluer, entrer et visiter", "Dans la leçon quarante-quatre, tu apprendras à bien saluer, et à entrer chez les gens."), "رِسَالَة, chapitres 42 et 43, p. 129-134")
+SOURCES = sources("chapitre 42", ["وَإِذَا أَكَلْتَ أَوْ شَرِبْتَ فَوَاجِبٌ عَلَيْكَ أَنْ تَقُولَ بِسْمِ اللَّهِ", "وَلَا بَأْسَ بِالشُّرْبِ قَائِمًا"])
+RELECTEUR = '''- **À vérifier en priorité** : boire debout. Le livre le permet. D'autres savants le déconseillent.
+- Ne pas souffler sur la nourriture, ne pas boire dans l'or ou l'argent : le livre le dit.
+- « Cuits, il n'y a pas de problème » (ail, oignon) : le livre dit « crus ».
+- « On s'arrête avant d'avoir mal au ventre » est de nous.
+- Non repris : se lécher la main avant de l'essuyer (le livre le recommande), ne pas manger appuyé sur le coude, prendre deux dattes à la fois, et l'absence permise quand il y a trop de monde.''' + REGLES

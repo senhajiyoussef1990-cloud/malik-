@@ -1,90 +1,75 @@
 # Leçon 29. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 29, "Le pèlerinage (1) : se préparer"
-PLAN = ['Rappel', "Qu'est-ce que le pèlerinage ?", 'Se mettre en état', 'La phrase du pèlerin', 'Ce qui est interdit']
-C = "رِسَالَة, chapitre 28, p. %s. " + B
-T1, T2 = "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ", "إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ"
-T = debut(29, "vingt-neuvième", "Le pèlerinage (1)<br>Se préparer", "chapitre 28", [
- f"Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à {DIEU}.",
- "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour."]) + [
-rappel(29, "رِسَالَة, chapitre 27, p. 64", [
- ("La zakat de la fin du jeûne : pour qui ?", "Pour chaque personne", "La zakat de la fin du jeûne, pour qui la donne-t-on ?", "Pour chaque personne de la famille."),
- ("Quel est le meilleur moment ?", "Le matin de la fête, à l'aube", "Et quel est le meilleur moment ?", "Le matin de la fête, à l'aube.")]),
-tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 28, p. 64", [
- lig(1, "الحَجّ", "al-hajj", "Le pèlerinage", "à des jours précis de l'année"),
- lig(2, "العُمْرَة", "al-‘oumra", "La visite, plus courte", "presque toute l'année"), rep(3)], [
- "Deuxième partie. Il y a deux voyages à La Mecque.",
- ("Le grand, à des jours précis de l'année : c'est الحَجّ.", .7),
- ("Le petit, plus court, que l'on peut faire presque toute l'année : c'est العُمْرَة.", .7),
- ("Répète : الحَجّ.", 3.0), ("العُمْرَة.", 3.0)]),
-tb(2, "Une fois dans la vie", C % 64, [
- cit(0, "فَرِيضَةٌ عَلَى كُلِّ مَنِ اسْتَطَاعَ<br>إِلَى ذَلِكَ سَبِيلًا", "farîdatoun ‘alâ koulli mani statâ‘a ilâ dhâlika sabîlâ", "« une obligation d'institution divine à la charge de tous ceux qui peuvent s'y rendre »"),
- pt(2, "Une route sûre, de quoi vivre, et la santé")], [
- "Le grand pèlerinage est obligatoire une seule fois dans la vie, pour l'adulte qui le peut.",
- "Pouvoir, qu'est-ce que cela veut dire ?",
- "La route est sûre, tu as assez d'argent pour le voyage, et tu es en bonne santé.",
- "S'il te manque une de ces choses, tu n'as rien à te reprocher."]),
-tb(3, "L'état du pèlerin", "Mot tiré du livre, رِسَالَة, chapitre 28, p. 64", [
- mot(1, "الإِحْرَام", "al-ihrâm", "l'état du pèlerin"), rep(3)], [
- "Troisième partie. Avant d'arriver à La Mecque, le pèlerin entre dans un état spécial.",
- ("Cela s'appelle الإِحْرَام.", .7),
- "À partir de ce moment, certaines choses lui sont interdites, jusqu'à la fin.",
- ("Répète : الإِحْرَام.", 3.0)]),
-tb(3, "Où commence-t-il ?", C % 64, [
- cit(0, "وَإِنَّمَا يُؤْمَرُ أَنْ يُحْرِمَ مِنَ المِيقَاتِ", "wa innamâ you’marou an youhrima mina l-mîqât", "On ne commence « qu'à partir de points déterminés »"),
- pt(2, "Pour la Syrie, l'Égypte et le Maghreb : « al-Juḥfa »"), pt(3, "Par Médine : « ḏū-l-Ḥulayfa »")], [
- "On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits précis, selon la route par laquelle tu arrives.",
- "On ne les dépasse pas sans être en état de pèlerin.",
- "Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Al Jouhfa.",
- "Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler."]),
-tb(3, "Les gestes, dans l'ordre", C % 65, [
- cit(0, "وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ<br>وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ", "wa you’marou an yaghtasila ‘inda l-ihrâmi qabla an youhrima wa yatajarrada min makhîti th-thiyâb", "Le lavage, puis « il se dépouillera [à cet effet] de tout vêtement cousu »"),
- pt(3, "Une prière, puis l'intention")], [
- "D'abord, on fait le grand lavage.",
- "Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales.",
- "Riche ou pauvre, on ne voit plus la différence.",
- "Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite."]),
-tb(4, "Me voici", C % 65, [
- cit(1, T1, "Labbayka Llâhoumma labbayk, labbayka lâ charîka laka labbayk", "« Me voici, ô mon Dieu, me voici ! Tu n'as point d'associé, me voici ! »"), rep(3)], [
- ("Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié.", .6),
- (T1 + ".", 1.2),
- "Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici.",
- ("Écoute encore, et répète : " + T1 + ".", 7.0)]),
-tb(4, "La seconde moitié", C % 65, [
- cit(0, T2, "Inna l-hamda wa n-ni‘mata laka wa l-moulk, lâ charîka lak", "« À Toi la louange et la grâce et le royaume ! Tu n'as point d'associé ! »"), rep(2)], [
- (T2 + ".", 1.2),
- "La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé.",
- ("À toi : " + T2 + ".", 7.0),
- "On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins."]),
-tb(5, "Ce que le pèlerin évite", C % 67, [
- cit(1, "وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ<br>النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ", "wa yajtanibou fî hajjihi wa ‘oumratihi n-nisâ’a wa t-tîba wa makhîta th-thiyâbi wa s-sayd", "« le fidèle s'abstiendra de femmes, de parfums, de vêtements cousus »"),
- pt(3, "« il ne se couvrira pas la tête et il ne la rasera pas »")], [
- "Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses.",
- "Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse.",
- "Il ne se coupe ni les ongles, ni les cheveux.",
- "L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil."]),
-tb(5, "Et pour la femme ?", C % 67, [
- cit(0, "وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا", "wa ihrâmou l-mar’ati fî wajhihâ wa kaffayhâ", "« La femme en état de sacralisation peut porter des chaussures et des vêtements ordinaires »")], [
- "La femme garde ses habits normaux et ses chaussures.",
- "Mais elle laisse son visage et ses mains découverts.",
- "Pour le reste, les interdits sont les mêmes que pour l'homme."]),
-tb(5, "Si l'on est obligé", C % 67, [
- pt(0, "Se raser pour se soigner est permis"), pt(1, "On compense : « jeûner trois jours » ou « nourrir six pauvres », ou offrir un mouton")], [
- "Et si tu es malade, et que tu dois te raser la tête ? C'est permis.",
- "Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton."]),
-] + fin(29, 5, "رِسَالَة, chapitre 28, p. 64-67", [
- ("Combien de fois le pèlerinage est-il obligatoire ?", "Une fois dans la vie", "Combien de fois le grand pèlerinage est-il obligatoire ?", "Une seule fois dans la vie."),
- ("Comment s'appelle l'état du pèlerin ?", "الإِحْرَام", "Comment s'appelle l'état du pèlerin ?", "C'est الإِحْرَام."),
- ("Peut-on se parfumer dans cet état ?", "Non", "Dans cet état, peut-on se parfumer ?", "Non.")],
- [("Apprendre la phrase du pèlerin", "Réécoute la phrase du pèlerin, et apprends-la par cœur."),
-  ("Écouter le récit d'une personne qui y est allée", "Et si tu connais une personne qui a fait le voyage, écoute son récit.")],
- ("Chapitre 28, suite : les jours du pèlerinage", "Dans la leçon trente, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape."), "رِسَالَة, chapitre 28, p. 64-68")
-SOURCES = sources("chapitre 28", ["وَيُحْرِمُ الحَاجُّ أَوِ المُعْتَمِرُ بِإِثْرِ صَلَاةِ فَرِيضَةٍ أَوْ نَافِلَةٍ", "وَلَا يُغَطِّي رَأْسَهُ فِي الإِحْرَامِ وَلَا يَحْلِقُهُ إِلَّا مِنْ ضَرُورَةٍ"])
-RELECTEUR = '''- **À vérifier en priorité** : l'ombrelle (« une ombrelle peut le protéger du soleil ») n'est pas dans le livre. Est-ce juste dans l'école malikite, ou faut-il l'enlever ?
-- La femme : le livre dit que son état concerne son visage et ses mains. La note du traducteur ajoute qu'elle peut laisser pendre un tissu devant son visage. La leçon n'en parle pas.
-- Les endroits de départ : seuls deux sont nommés. Le livre donne aussi ceux de l'Irak, du Yémen et du Najd. L'avion est ajouté par nous.
-- Les deux tissus blancs et les sandales : le livre dit seulement « sans vêtement cousu ».
-- La chasse : le livre détaille la réparation. La leçon n'en parle pas.
-- Le livre préfère le grand pèlerinage seul (ifrâd) à la visite suivie du pèlerinage (tamattou‘) ou aux deux ensemble (qirân). Ce sera signalé dans la leçon 30.
-- La phrase du pèlerin est dite par Muhammad Jumah (OpenDua), dans les mêmes mots que le livre.''' + REGLES
+NUMERO, TITRE = 29, "Les récoltes, les troupeaux et la fin du Ramadan"
+PLAN = ['Rappel', 'Les récoltes', 'Les troupeaux', 'La zakat de la fin du jeûne', 'Quand la donner']
+C5, C6, C7 = "رِسَالَة, chapitre 25, p. 59. " + B, "رِسَالَة, chapitre 26, p. %s. " + B, "رِسَالَة, chapitre 27, p. 64. " + B
+T = debut(29, "vingt-neuvième", "Les récoltes, les troupeaux,<br>et la fin du Ramadan", "chapitres 25 à 27", [
+ f"Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de {DIEU}. On en donne donc une part.",
+ "Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan."]) + [
+rappel(29, "رِسَالَة, chapitre 25, p. 59", [
+ ("La zakat de l'argent : on divise par combien ?", "Par 40", "Pour la zakat de l'argent, on divise par combien ?", "Par quarante."),
+ ("Combien de fois par an ?", "Une fois", "Combien de fois par an donne-t-on la zakat de l'argent ?", "Une fois.")]),
+tb(2, "Le jour de la récolte", C5, [
+ cit(0, "فَأَمَّا زَكَاةُ الحَرْثِ فَيَوْمَ حَصَادِهِ", "fa-ammâ zakâtou l-harthi fa-yawma hasâdih", "« Pour les récoltes, cet impôt doit être payé le jour de la moisson »"),
+ pt(1, "Le blé, l'orge, les dattes, les raisins secs, les olives…")], [
+ "Deuxième partie. Pour les récoltes, on n'attend pas un an. On donne le jour où l'on récolte.",
+ "Cela concerne ce qui se garde longtemps : le blé, l'orge, les dattes, les raisins secs, ou les olives, pour leur huile."]),
+tb(2, "Quel minimum ?", C5, [
+ pt(0, "Rien « pour moins de cinq charges de céréales ou de dattes »"),
+ cit(1, "وَلَا زَكَاةَ فِي الفَوَاكِهِ وَالخُضَرِ", "wa lâ zakâta fi l-fawâkihi wa l-khoudar", "« Point de zakat sur les fruits et légumes frais »")], [
+ "Là aussi, il y a un minimum : cinq charges. C'est une grande quantité, plusieurs centaines de kilos.",
+ "Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien.",
+ "Si tu as un petit potager, tu peux dormir tranquille."]),
+tb(3, "À partir de combien de bêtes ?", C6 % "62-63", [
+ lig(1, "خَمْسِ ذَوْدٍ", "khamsi dhawd", "5 chameaux", "on donne un mouton ou une chèvre"),
+ lig(2, "ثَلَاثِينَ", "thalâthîn", "30 vaches", "on donne un veau de deux ans"),
+ lig(3, "أَرْبَعِينَ شَاةً", "arba‘îna châtan", "40 moutons ou chèvres", "on donne une bête")], [
+ "Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ?",
+ "Cinq chameaux : il donne un mouton ou une chèvre.",
+ "Trente vaches : il donne un veau de deux ans.",
+ "Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien."]),
+tb(3, "Ni la pire, ni la meilleure", C6 % 63, [
+ cit(1, "وَلَا خِيَارُ أَمْوَالِ النَّاسِ", "wa lâ khiyârou amwâli n-nâs", "ni « les animaux qui sont les meilleurs du troupeau »"),
+ pt(0, "Ni les tout petits, ni les bêtes trop vieilles")], [
+ "On ne donne pas une bête trop jeune, ni une bête trop vieille.",
+ "Mais on ne prend pas non plus les plus belles bêtes du berger.",
+ "On cherche ce qui est juste, pour les pauvres et pour lui."]),
+tb(4, "La zakat de la fin du jeûne", "Mot tiré du livre, رِسَالَة, chapitre 27, p. 64", [
+ mot(1, "زَكَاةُ الفِطْر", "zakâtou l-fitr", "la zakat de la fin du jeûne"), rep(3)], [
+ "Quatrième partie. Le Ramadan se termine. Avant de faire la fête, on pense aux pauvres.",
+ ("Ce don s'appelle زَكَاةُ الفِطْر.", .7),
+ "Ainsi, ce jour-là, tout le monde peut manger.",
+ ("Répète : زَكَاةُ الفِطْر.", 3.0)]),
+tb(4, "Pour chaque personne", C7, [
+ cit(0, "عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى", "‘alâ koulli kabîrin aw saghîrin dhakarin aw ounthâ", "« tout musulman majeur ou mineur de l'un ou de l'autre sexe »"),
+ pt(2, "Pour l'enfant « qui n'a pas de biens propres, par son père »")], [
+ "On la donne pour chaque personne de la famille : les grands et les petits, les hommes et les femmes.",
+ "Même pour un bébé.",
+ "Le père donne pour ses enfants, et pour ceux dont il a la charge."]),
+tb(4, "Combien ?", C7, [
+ cit(0, "صَاعًا عَنْ كُلِّ نَفْسٍ", "sâ‘an ‘an koulli nafs", "un ṣâ‘ par personne : quatre fois deux mains pleines"),
+ pt(1, "« de la nourriture la plus répandue dans chaque pays »")], [
+ "Combien ? Quatre fois ce que contiennent deux mains réunies. Cela fait entre deux et trois kilos.",
+ "On donne ce que les gens mangent le plus dans le pays : du blé, du riz, des dattes, ou de la semoule.",
+ "Aujourd'hui, beaucoup de mosquées demandent une petite somme d'argent à la place. Il existe plusieurs avis : suis ta mosquée."]),
+tb(5, "Le bon moment", C7, [
+ cit(0, "وَيُسْتَحَبُّ إِخْرَاجُهَا إِذَا طَلَعَ الفَجْرُ<br>مِنْ يَوْمِ الفِطْرِ", "wa youstahabbou ikhrâjouhâ idhâ tala‘a l-fajrou min yawmi l-fitr", "« dès l'aurore du jour de la rupture du jeûne »"),
+ pt(2, "Et manger « avant de se rendre » à la prière")], [
+ "Cinquième partie. Le meilleur moment, c'est le matin de la fête, à l'aube, avant d'aller prier.",
+ "En pratique, prépare ton don quelques jours avant, pour que les pauvres le reçoivent à temps.",
+ "Ce matin-là, on mange aussi quelque chose avant de sortir. Le jeûne est bien fini."], [["aube", 0]]),
+] + fin(29, 5, "رِسَالَة, chapitres 25 à 27, p. 59-64", [
+ ("Zakat d'une récolte : quand la donner ?", "Le jour de la récolte", "La zakat d'une récolte, quand la donne-t-on ?", "Le jour de la récolte."),
+ ("À partir de combien de moutons ?", "40", "À partir de combien de moutons donne-t-on la zakat ?", "À partir de quarante."),
+ ("La zakat de la fin du jeûne : pour qui ?", "Pour chaque personne", "La zakat de la fin du jeûne, pour qui la donne-t-on ?", "Pour chaque personne de la famille.")],
+ [("Compter les personnes de sa famille", "Compte les personnes de ta famille. Tu sauras combien de parts donner."),
+  ("Demander à sa mosquée comment elle fait", "Et demande à ta mosquée comment elle organise ce don.")],
+ ("Chapitre 28 : se préparer au pèlerinage", "Dans la leçon trente, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage."), "رِسَالَة, chapitres 25 à 28, p. 59-67")
+SOURCES = sources("chapitres 25 à 27", ["وَلَا زَكَاةَ مِنَ الحَبِّ وَالتَّمْرِ فِي أَقَلَّ مِنْ خَمْسَةِ أَوْسُقٍ", "فَإِذَا بَلَغَتْهَا فَفِيهَا شَاةٌ جَذَعَةٌ أَوْ ثَنِيَّةٌ", "وَتُؤَدَّى مِنْ جُلِّ عَيْشِ أَهْلِ ذَلِكَ البَلَدِ"])
+RELECTEUR = '''- **À vérifier en priorité** : la zakat de la fin du jeûne en argent. Le livre parle de nourriture. La leçon dit qu'il existe plusieurs avis et renvoie à la mosquée.
+- « Entre deux et trois kilos » et « plusieurs centaines de kilos » (cinq charges, environ 650 kilos) sont des équivalents d'aujourd'hui, ajoutés par nous.
+- « Prépare ton don quelques jours avant » n'est pas dans le livre.
+- La part à donner sur une récolte (un dixième, ou un vingtième si l'on arrose soi-même) n'est pas dans ce chapitre : la leçon ne la dit pas. Faut-il l'ajouter ?
+- Les tableaux complets des chameaux, des vaches et des moutons ne sont pas repris : la leçon donne seulement le premier nombre.
+- Le livre cite aussi l'esclave pour la zakat de la fin du jeûne : la leçon ne le dit pas.''' + REGLES

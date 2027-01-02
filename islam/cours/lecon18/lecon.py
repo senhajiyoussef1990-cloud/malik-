@@ -1,88 +1,94 @@
 # Leçon 18. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 18, "Rattraper, regrouper, prier malade"
-PLAN = ['Rappel', 'Rattraper une prière', 'Regrouper deux prières', 'Quand on est malade', 'Petits accidents']
+NUMERO, TITRE = 18, "Se tromper dans la prière"
+PLAN = ['Rappel', "S'habiller", 'Réparer un oubli', 'Que faire si…', 'Parler, rire, partir']
 C = "رِسَالَة, chapitre 12, p. %s. " + B
-T = debut(18, "dix-huitième", "Rattraper, regrouper,<br>prier malade", "chapitre 12", [
- f"La vie n'est pas toujours simple. On oublie, on voyage, on tombe malade. Mais on garde toujours son lien avec {DIEU}.",
- "Aujourd'hui, tu vas voir que la prière s'adapte à toi."]) + [
-rappel(18, "رِسَالَة, chapitre 12, p. 40-41", [
- ("Une chose en moins : avant ou après le salut ?", "Avant", "Il manque une chose dans ta prière. Tu te prosternes avant le salut, ou après ?", "Avant le salut."),
- ("Tu as ri : que fais-tu ?", "Je recommence", "Tu as ri pendant la prière. Que fais-tu ?", "Tu recommences ta prière.")]),
-tb(2, "Tu as oublié une prière", C % 41, [
- cit(1, "مَنْ ذَكَرَ صَلَاةً<br>صَلَّاهَا مَتَى مَا ذَكَرَهَا", "man dhakara salâtan sallâhâ matâ mâ dhakarahâ", "Il « la refera à quelque moment qu'il se la rappelle et dans les mêmes conditions »")], [
- "Deuxième partie. L'heure est passée, et tu n'as pas prié.",
- "Dès que tu t'en souviens, tu pries.",
- "Tu la fais comme elle était : le même nombre de tours, et la même voix, haute ou basse."]),
-tb(2, "Tu en as plusieurs en retard", C % "41-42", [
- cit(0, "وَكَيْفَمَا تَيَسَّرَ لَهُ", "wa kayfamâ tayassara lah", "« comme cela l'arrangera le mieux »"),
- pt(1, "« à tout moment de la nuit ou du jour »"),
- pt(2, "Moins de cinq : « il commencera par elles »"),
- pt(3, "Beaucoup : d'abord « celle dont il craint de dépasser le temps »")], [
- "Tu as beaucoup de prières en retard ? Rattrape-les peu à peu, comme c'est le plus facile pour toi.",
- "Le jour ou la nuit, à n'importe quelle heure.",
- "S'il y en a moins de cinq, commence par elles, avant la prière du moment.",
- "S'il y en a beaucoup, fais d'abord la prière du moment, pour ne pas la manquer aussi."]),
-tb(3, "Regrouper deux prières", "Résumé de la leçon. رِسَالَة, chapitre 12, p. 42-43", [
- lig(1, "الظُّهْر", "adh-dhouhr", "Midi", "avec celle de l'après-midi"),
- lig(2, "المَغْرِب", "al-maghrib", "Le coucher du soleil", "avec celle de la nuit")], [
- "Troisième partie. Parfois, on a le droit de faire deux prières l'une après l'autre.",
- "Celle de midi va avec celle de l'après-midi.",
- "Celle du coucher du soleil va avec celle de la nuit.",
- "On ne regroupe jamais celle de l'aube. Et il faut une vraie raison. Voyons lesquelles."]),
-tb(3, "La pluie et le voyage", C % 42, [
- cit(0, "وَرُخِّصَ فِي الجَمْعِ بَيْنَ المَغْرِبِ وَالعِشَاءِ<br>لَيْلَةَ المَطَرِ", "wa roukhkhisa fi l-jam‘i bayna l-maghribi wa l-‘ichâ’i laylata l-matar", "« les soirs de pluie »"),
- pt(2, "« Le voyageur qui doit hâter sa marche a la faculté de cumuler les deux prières »")], [
- "Première raison : la pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil, puis celle de la nuit.",
- "Ainsi, les gens ne ressortent pas sous la pluie, dans le noir.",
- "Deuxième raison : le voyage, quand on doit avancer vite."]),
-tb(3, "La maladie", C % "42-43", [
- cit(0, "وَلِلْمَرِيضِ أَنْ يَجْمَعَ", "wa li-l-marîdi an yajma‘", "« Le malade a la faculté de cumuler les prières »")], [
- "Troisième raison : la maladie.",
- "Si tu crains de perdre connaissance, ou si regrouper les prières est plus facile pour toi, tu peux le faire."]),
-tb(4, "Je ne peux pas rester debout", C % 44, [
- geste(1, "إِنْ لَمْ يَقْدِرْ عَلَى القِيَامِ صَلَّى جَالِسًا", "in lam yaqdir ‘ala l-qiyâmi sallâ jâlisâ", "« Quant au malade qui ne peut se mettre debout, il priera assis »")], [
- "Quatrième partie. Quand on est malade, on prie comme on peut.",
- "Tu ne peux pas rester debout ? Prie assis, les jambes croisées si tu y arrives.",
- "Tu ne peux pas te prosterner ? Penche-toi un peu pour l'inclinaison, et un peu plus pour la prosternation."], [["assisF", 0]]),
-tb(4, "Je ne peux pas m'asseoir", C % 44, [
- pt(0, "« il priera sur son flanc droit en faisant les signes voulus »"),
- pt(1, "Sur le dos : « il agira de même »"),
- cit(2, "وَلَا يُؤَخِّرُ الصَّلَاةَ إِذَا كَانَ فِي عَقْلِهِ", "wa lâ you’akhkhirou s-salâta idhâ kâna fî ‘aqlih", "« dans la mesure de ses moyens »")], [
- "Tu ne peux pas t'asseoir ? Prie allongé sur le côté droit, avec des signes.",
- "Et si tu ne peux rester que sur le dos, tu fais la même chose.",
- "Tant que tu as toute ta raison, tu ne laisses pas la prière. Tu fais ce que tu peux, et Dieu ne te demande pas plus."]),
-tb(4, "Je ne peux pas toucher l'eau", C % 44, [
- pt(1, "« il fera le tayammum »"),
- pt(2, "Avec le mur, « si ce mur est en terre ou revêtu de terre »")], [
- "Et les ablutions ?",
- "Si l'eau est mauvaise pour ta santé, ou si personne ne peut t'en apporter, tu fais le tayammum, comme dans la leçon huit.",
- "Personne pour t'apporter de la terre ? Un mur en terre, à côté du lit, suffit."]),
-tb(5, "Je me suis trompé de direction", C % 42, [
- cit(1, "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ", "wa man akhta’a l-qiblata a‘âda fi l-waqt", "Il « recommencera la prière pendant le temps voulu pour celle-ci »")], [
- "Cinquième partie. Trois petits accidents.",
- "Le premier : tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais."]),
-tb(5, "Ai-je encore mes ablutions ?", C % 43, [
- cit(0, "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ<br>ابْتَدَأَ الوُضُوءَ", "wa man ayqana bi-l-woudoû’i wa chakka fi l-hadathi btada’a l-woudoû’", "Il « recommencera l'ablution »")], [
- "Le deuxième : tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais, et ton cœur est tranquille.",
- "Il existe un autre avis : pour d'autres savants, un simple doute n'annule pas les ablutions."]),
-tb(5, "Mon nez saigne", C % 44, [
- cit(0, "وَلَا يَنْصَرِفُ لِدَمٍ خَفِيفٍ", "wa lâ yansarifou li-damin khafîf", "« Il ne quittera pas la prière pour un léger saignement de nez »")], [
- "Le troisième : ton nez saigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts, et tu continues."]),
-] + fin(18, 5, "رِسَالَة, chapitre 12, p. 41-44", [
- ("Quand rattraper une prière oubliée ?", "Dès que l'on s'en souvient", "Quand rattrapes-tu une prière oubliée ?", "Dès que tu t'en souviens."),
- ("Avec quelle prière regrouper celle de midi ?", "Celle de l'après-midi", "Avec quelle prière peut-on regrouper celle de midi ?", "Avec celle de l'après-midi."),
- ("Un malade ne peut pas se lever : comment prie-t-il ?", "Assis", "Un malade ne peut pas se mettre debout. Comment prie-t-il ?", "Il prie assis.")],
- [("Une prière en retard ? La rattraper cette semaine", "Si tu as une prière en retard, rattrape-la cette semaine."),
-  ("Penser à une personne malade, et l'aider à prier", "Et pense à une personne malade de ta famille : tu peux l'aider à prier.")],
- ("Chapitres 13 et 14 : la prosternation du Coran, et le voyage", "Dans la leçon dix-neuf, tu apprendras à prier en voyage."), "رِسَالَة, chapitres 12 à 14, p. 41-47")
-SOURCES = sources("chapitre 12", ["وَإِذَا جَدَّ السَّيْرُ بِالمُسَافِرِ فَلَهُ أَنْ يَجْمَعَ بَيْنَ الصَّلَاتَيْنِ"])
-RELECTEUR = '''- **À vérifier en priorité** : la leçon ne parle pas des prières de la femme dont les règles commencent ou s'arrêtent près de la fin d'une heure de prière, ni de celui qui s'est évanoui. Le livre donne des règles précises. Faut-il une leçon à part ?
-- Le livre dit aussi que celui qui se souvient d'une prière manquée pendant une autre prière doit arrêter celle-ci. La leçon ne le dit pas.
-- « Moins de cinq » : le livre écrit « moins que les prières d'un jour et d'une nuit ». Est-ce bien cela ?
-- « On ne regroupe jamais celle de l'aube » n'est pas écrit dans le chapitre : c'est une conséquence.
-- Le regroupement au pèlerinage sera vu avec le pèlerinage.
-- « Il existe un autre avis : un simple doute n'annule pas les ablutions » est ajouté par nous.
-- « Dieu ne te demande pas plus » est de nous.
-- Celui qui se convertit : faut-il dire qu'il ne rattrape pas les prières d'avant sa conversion ? Le chapitre n'en parle pas, la leçon non plus.''' + REGLES
+T = debut(18, "dix-huitième", "Se tromper<br>dans la prière", "chapitre 12", [
+ f"Tu pries devant {DIEU}, et soudain, tu as oublié quelque chose.",
+ "Tout le monde se trompe. Aujourd'hui, tu vas apprendre à réparer ta prière."]) + [
+rappel(18, "رِسَالَة, chapitre 11, p. 39", [
+ ("Où se met un homme, seul avec l'imam ?", "À sa droite", "Où se met un homme, quand il est seul avec l'imam ?", "À sa droite."),
+ ("Au début de la prière, qui parle en premier ?", "L'imam", "Au début de la prière, qui parle en premier : l'imam, ou toi ?", "L'imam, et toi ensuite.")]),
+tb(2, "Les vêtements pour prier", C % 40, [
+ pt(1, "L'homme : « un seul vêtement est valable et suffisant »"),
+ pt(2, "La femme : une tunique « qui lui couvre le dessus des pieds », et un voile épais"),
+ pt(3, "« Il ne se couvrira ni le nez, ni le visage pour prier »")], [
+ "Deuxième partie. Avant de prier, on s'habille correctement.",
+ "Pour un homme, un seul vêtement suffit, s'il est assez couvrant.",
+ "Une femme porte une robe épaisse, qui descend jusque sur les pieds, et un voile.",
+ "Et pendant la prière, le nez et le visage restent découverts, pour l'homme comme pour la femme."]),
+tb(3, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 12, p. 40", [
+ mot(1, "السَّهْو", "as-sahw", "l'oubli, l'erreur sans le vouloir"), rep(4)], [
+ "Troisième partie. L'erreur que l'on fait sans le vouloir a un nom.",
+ ("السَّهْو.", .7),
+ "Pour la réparer, on ajoute deux prosternations à la fin de la prière.",
+ "Tu connais déjà ce geste. Il faut seulement savoir quand le faire : avant le salut, ou après.",
+ ("Répète : السَّهْو.", 3.0)]),
+tb(3, "Tu as fait quelque chose en trop", C % 40, [
+ geste(1, "وَكُلُّ سَهْوٍ فِي الصَّلَاةِ بِزِيَادَةٍ<br>فَلْيَسْجُدْ لَهُ سَجْدَتَيْنِ بَعْدَ السَّلَامِ", "wa koullou sahwin fi s-salâti bi-ziyâdatin fa-l-yasjoud lahou sajdatayni ba‘da s-salâm", "« par deux prosternations après le salut terminal »"),
+ pt(2, "Puis les paroles assises, et un second salut")], [
+ "Premier cas : tu as fait quelque chose en trop. Par exemple, une prosternation de plus.",
+ "Tu finis ta prière, tu fais le salut, puis tu te prosternes deux fois.",
+ "Tu redis les paroles assises, et tu salues de nouveau. C'est réparé."], [["sujudBis", 0]]),
+tb(3, "Tu as oublié quelque chose", C % 40, [
+ geste(1, "وَكُلُّ سَهْوٍ بِنَقْصٍ<br>فَلْيَسْجُدْ لَهُ قَبْلَ السَّلَامِ", "wa koullou sahwin bi-naqsin fa-l-yasjoud lahou qabla s-salâm", "« avant le salut final quand le tašahhud est terminé »"),
+ pt(3, "En trop et en moins : « avant le salut final »")], [
+ "Deuxième cas : il manque quelque chose. Par exemple, tu t'es levé après deux tours, sans t'asseoir.",
+ "Tu finis ta prière, et tu dis les paroles assises. Avant le salut, tu te prosternes deux fois.",
+ "Tu redis les paroles assises, puis tu fais le salut.",
+ "Et si tu as fait les deux erreurs, une chose en trop et une chose en moins ? C'est aussi avant le salut."], [["sujud", 0]]),
+tb(3, "Une astuce pour retenir", "Résumé de la leçon. رِسَالَة, chapitre 12, p. 40", [
+ lig(0, "بَعْدَ السَّلَامِ", "ba‘da s-salâm", "En trop", "après le salut"),
+ lig(1, "قَبْلَ السَّلَامِ", "qabla s-salâm", "En moins", "avant le salut")], [
+ "En trop : après le salut.",
+ "En moins : avant le salut.",
+ "Si tu retiens ces deux lignes, tu sais presque tout."]),
+tb(4, "Ce qui ne se remplace pas", C % "40-41", [
+ cit(0, "وَلَا يُجْزِىءُ سُجُودُ السَّهْوِ<br>لِنَقْصِ رَكْعَةٍ وَلَا سَجْدَةٍ", "wa lâ youjzi’ou soujoûdou s-sahwi li-naqsi rak‘atin wa lâ sajda", "Elle « n'est valable, ni suffisante quand il s'agit de l'omission d'une rak'a, d'une prosternation »")], [
+ "Quatrième partie. Attention : deux prosternations ne réparent pas tout.",
+ "Si tu as oublié un tour entier, ou une prosternation de la prière, il faut les faire. Rien ne les remplace."]),
+tb(4, "Les petits oublis", C % 41, [
+ pt(1, "Oublier « de dire un takbîr »"),
+ pt(2, "« ou, une fois, la formule : \"Allah écoute celui qui le loue\" »"),
+ pt(3, "« ou encore le qunût »")], [
+ "Et il y a de petits oublis, pour lesquels on ne fait rien du tout.",
+ "Oublier une seule fois اللَّهُ أَكْبَرُ, en changeant de position.",
+ "Oublier une fois la phrase que l'on dit en se relevant.",
+ "Ou oublier l'invocation de l'aube. Ta prière est bonne, continue."]),
+tb(4, "Trois tours, ou quatre ?", C % 41, [
+ cit(1, "وَمَنْ لَمْ يَدْرِ مَا صَلَّى أَثَلَاثَ رَكَعَاتٍ أَمْ أَرْبَعًا<br>بَنَى عَلَى اليَقِينِ", "wa man lam yadri mâ sallâ a-thalâtha raka‘âtin am arba‘â, banâ ‘ala l-yaqîn", "Il « se basera sur le nombre dont il est sûr »")], [
+ "Tu ne sais plus si tu as fait trois tours, ou quatre ?",
+ "Garde le nombre dont tu es sûr : trois. Tu fais donc le quatrième.",
+ "Après le salut, tu te prosternes deux fois, car tu as peut-être fait un tour en trop."]),
+tb(4, "Si tu doutes tout le temps", C % 41, [
+ cit(1, "وَمَنِ اسْتَنْكَحَهُ الشَّكُّ فِي السَّهْوِ<br>فَلْيَلْهُ عَنْهُ", "wa mani stankahahou ch-chakkou fi s-sahwi fa-l-yalhou ‘anh", "Il « n'aura pas à tenir compte de ce scrupule »")], [
+ "Certaines personnes doutent à chaque prière. C'est fatigant, et cela fait perdre la paix.",
+ "Si c'est ton cas, n'écoute pas ce doute, et ne refais rien. Tu te prosternes seulement deux fois, après le salut."]),
+tb(5, "Parler, rire, sourire", C % "41-42", [
+ pt(1, "Parler par oubli : il « se prosternera après le salut final »"),
+ pt(2, "« Celui qui rit pendant la prière, devra la recommencer »"),
+ pt(3, "Sourire : « aucune obligation »")], [
+ "Cinquième partie.",
+ "Tu as parlé sans y penser ? Tu te prosternes deux fois après le salut.",
+ "Tu as ri ? Tu recommences ta prière. Mais tu ne refais pas tes ablutions.",
+ "Tu as seulement souri ? Ce n'est rien."]),
+tb(5, "Tu as fini, puis tu te souviens", C % 41, [
+ cit(1, "فَلْيَرْجِعْ إِنْ كَانَ بِقُرْبِ ذَلِكَ", "fa-l-yarji‘ in kâna bi-qourbi dhâlik", "Il « devra retourner si son omission lui revient à l'esprit peu de temps après »"),
+ pt(2, "« s'il est déjà sorti de la mosquée, il recommencera la prière »")], [
+ "Ta prière est finie, et tu te rappelles qu'il manque un tour.",
+ "Si c'est juste après, tu y retournes. Tu dis اللَّهُ أَكْبَرُ, et tu fais ce qui manque.",
+ "Mais si beaucoup de temps est passé, ou si tu es déjà sorti de la mosquée, tu refais toute la prière."]),
+] + fin(18, 5, "رِسَالَة, chapitre 12, p. 40-42", [
+ ("Une chose en trop : avant ou après le salut ?", "Après", "Tu as fait une chose en trop. Tu te prosternes avant le salut, ou après ?", "Après le salut."),
+ ("Trois tours ou quatre : quel nombre garder ?", "Trois", "Tu ne sais plus si tu as fait trois tours ou quatre. Quel nombre gardes-tu ?", "Trois, car tu en es sûr."),
+ ("Tu as souri : faut-il recommencer ?", "Non", "Tu as souri pendant la prière. Faut-il la recommencer ?", "Non, ce n'est rien.")],
+ [("Retenir : en trop, après ; en moins, avant", "Retiens la petite règle : en trop, après. En moins, avant."),
+  ("Prier sans se presser, pour moins se tromper", "Et prie sans te presser. C'est le meilleur moyen de moins se tromper.")],
+ ("Chapitre 12, suite : rattraper, regrouper, prier malade", "Dans la leçon dix-neuf, tu verras comment rattraper une prière, et comment prier quand on est malade."), "رِسَالَة, chapitre 12, p. 40-44")
+SOURCES = sources("chapitre 12", ["وَيُجْزِىءُ الرَّجُلَ فِي الصَّلَاةِ ثَوْبٌ وَاحِدٌ", "وَمَنْ نَقَصَ وَزَادَ سَجَدَ قَبْلَ السَّلَامِ", "وَمَنْ تَكَلَّمَ سَاهِيًا سَجَدَ بَعْدَ السَّلَامِ", "وَلَا شَيْءَ عَلَيْهِ فِي التَّبَسُّمِ"])
+RELECTEUR = '''- **À vérifier en priorité** : la leçon simplifie le chapitre. Elle ne dit pas que l'oubli de la récitation dans un tour est discuté (trois avis dans le livre), ni ce qu'il faut faire si l'on oublie les deux prosternations elles-mêmes, ni qu'un oubli fréquent mais certain se répare sans prosternation.
+- « Par exemple, une prosternation de plus » est notre exemple. Est-il juste ?
+- Le livre signale un autre avis : après la prosternation faite avant le salut, on ne redit pas les paroles assises. La leçon ne le dit pas.
+- « S'il est assez couvrant » est ajouté par nous (voir chapitre 3).
+- Celui qui rit derrière un imam continue avec lui, puis recommence : la leçon ne le dit pas.''' + REGLES

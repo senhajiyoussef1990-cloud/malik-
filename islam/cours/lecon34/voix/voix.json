@@ -45,37 +45,37 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-quatrième leçon.",
+  "texte": "Bienvenue dans cette trente-troisième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.0,
+    "t": 0.134,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.594,
+    "t": 0.574,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.754,
+    "t": 0.734,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 1.004,
+    "t": 0.914,
     "d": 0.2
    },
    {
-    "mot": "quatrième",
-    "t": 1.254,
+    "mot": "troisième",
+    "t": 1.164,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.694,
+    "t": 1.574,
     "d": 0.2
    }
   ],
@@ -83,220 +83,137 @@
    [
     false,
     0,
-    53531
+    46903
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.23,
-  "entendu": "Bienvenue dans cette 34ème leçon."
+  "duree": 1.954,
+  "entendu": "Bienvenue dans cette 33e leçon."
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Parfois, un couple n'arrive plus à vivre ensemble. اللَّه, سُبْحَانَهُ وَتَعَالَى, a permis de se séparer, mais pas n'importe comment.",
+  "texte": "Deux personnes veulent vivre ensemble, devant اللَّه, سُبْحَانَهُ وَتَعَالَى, et devant les gens. C'est un beau projet, et c'est aussi un contrat.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Parfois,",
-    "t": 0.162,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.662,
-    "d": 0.2
-   },
-   {
-    "mot": "couple",
-    "t": 0.762,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 1.022,
-    "d": 0.2
-   },
-   {
-    "mot": "arrive",
-    "t": 1.202,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 1.322,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.642,
-    "d": 0.2
-   },
-   {
-    "mot": "vivre",
-    "t": 1.802,
-    "d": 0.2
-   },
-   {
-    "mot": "ensemble.",
-    "t": 1.962,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّه",
-    "t": 2.902,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 3.455,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 4.268,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 5.382,
-    "d": 0.2
-   },
-   {
-    "mot": "permis",
-    "t": 5.761,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 6.061,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 6.221,
-    "d": 0.2
-   },
-   {
-    "mot": "séparer,",
-    "t": 6.361,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 6.981,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 7.561,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 7.761,
-    "d": 0.2
-   },
-   {
-    "mot": "importe",
-    "t": 7.861,
-    "d": 0.2
-   },
-   {
-    "mot": "comment.",
-    "t": 8.121,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    62456
-   ],
-   [
-    true,
-    69656,
-    81714
-   ],
-   [
-    true,
-    82914,
-    121959
-   ],
-   [
-    false,
-    129159,
-    209153
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.715,
-  "entendu": "Parfois, un couple n'arrive plus à vivre ensemble. Allah subhanahu wa ta'al a permis de se séparer, mais pas n'importe comment."
- },
- {
-  "id": "t01p1",
-  "scene": 1,
-  "texte": "Même quand on se sépare, on reste juste. Surtout avec les enfants.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Même",
+    "mot": "Deux",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "quand",
-    "t": 0.298,
+    "mot": "personnes",
+    "t": 0.306,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.518,
+    "mot": "veulent",
+    "t": 0.646,
     "d": 0.2
    },
    {
-    "mot": "se",
-    "t": 0.678,
+    "mot": "vivre",
+    "t": 0.966,
     "d": 0.2
    },
    {
-    "mot": "sépare,",
-    "t": 0.818,
+    "mot": "ensemble,",
+    "t": 1.246,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.558,
+    "mot": "devant",
+    "t": 1.686,
     "d": 0.2
    },
    {
-    "mot": "reste",
-    "t": 1.638,
+    "mot": "اللَّه",
+    "t": 2.514,
     "d": 0.2
    },
    {
-    "mot": "juste.",
-    "t": 1.898,
+    "mot": "سُبْحَانَهُ",
+    "t": 3.066,
     "d": 0.2
    },
    {
-    "mot": "Surtout",
-    "t": 2.758,
+    "mot": "وَتَعَالَى",
+    "t": 3.882,
     "d": 0.2
    },
    {
-    "mot": "avec",
-    "t": 3.118,
+    "mot": "et",
+    "t": 4.999,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 5.112,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 3.398,
+    "t": 5.332,
     "d": 0.2
    },
    {
-    "mot": "enfants.",
-    "t": 3.578,
+    "mot": "gens.",
+    "t": 5.512,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 6.252,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.372,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.472,
+    "d": 0.2
+   },
+   {
+    "mot": "beau",
+    "t": 6.612,
+    "d": 0.2
+   },
+   {
+    "mot": "projet,",
+    "t": 6.732,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.132,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 7.592,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 7.692,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 7.732,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 7.972,
+    "d": 0.2
+   },
+   {
+    "mot": "contrat.",
+    "t": 8.132,
     "d": 0.2
    }
   ],
@@ -304,12 +221,90 @@
    [
     false,
     0,
-    95464
+    59129
+   ],
+   [
+    true,
+    60329,
+    72387
+   ],
+   [
+    true,
+    73587,
+    112768
+   ],
+   [
+    false,
+    119968,
+    206693
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.978,
-  "entendu": "Même quand on se sépare, on reste juste, surtout avec les enfants."
+  "duree": 8.612,
+  "entendu": "deux personnes veulent vivre ensemble, devant. Allah subhanahu wa ta'al ! Et devant les gens. C'est un beau projet et c'est aussi un contrat."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Que faut-il pour que ce mariage soit valable ?",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.134,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.334,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.574,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.774,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.934,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage",
+    "t": 1.074,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 1.454,
+    "d": 0.2
+   },
+   {
+    "mot": "valable",
+    "t": 1.614,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54098
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.254,
+  "entendu": "Que faut-il pour que ce mariage soit valable ?"
  },
  {
   "id": "t02p0",
@@ -329,7 +324,7 @@
    },
    {
     "mot": "deux",
-    "t": 0.763,
+    "t": 0.743,
     "d": 0.2
    },
    {
@@ -372,133 +367,52 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Pour un mariage, combien de témoins faut-il ?",
+  "texte": "Quand on doit jurer, par qui jure-t-on ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.118,
-    "d": 0.2
-   },
-   {
-    "mot": "mariage,",
-    "t": 0.298,
-    "d": 0.2
-   },
-   {
-    "mot": "combien",
-    "t": 1.258,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.598,
-    "d": 0.2
-   },
-   {
-    "mot": "témoins",
-    "t": 1.838,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 2.318,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.498,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    70031
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.918,
-  "entendu": "Pour un mariage, combien de témoins faut-il ?"
- },
- {
-  "id": "t02p2",
-  "scene": 2,
-  "texte": "Deux témoins.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Deux",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "témoins.",
-    "t": 0.324,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    18809
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.784,
-  "entendu": "Deux témoins."
- },
- {
-  "id": "t02p3",
-  "scene": 2,
-  "texte": "Peut-on se marier juste pour un mois ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Peut",
+    "mot": "Quand",
     "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 0.199,
+    "t": 0.138,
     "d": 0.2
    },
    {
-    "mot": "se",
-    "t": 0.299,
+    "mot": "doit",
+    "t": 0.298,
     "d": 0.2
    },
    {
-    "mot": "marier",
-    "t": 0.459,
+    "mot": "jurer,",
+    "t": 0.438,
     "d": 0.2
    },
    {
-    "mot": "juste",
-    "t": 0.799,
+    "mot": "par",
+    "t": 1.158,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 1.059,
+    "mot": "qui",
+    "t": 1.398,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 1.379,
+    "mot": "jure",
+    "t": 1.578,
     "d": 0.2
    },
    {
-    "mot": "mois",
-    "t": 1.539,
+    "mot": "t",
+    "t": 1.798,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.918,
     "d": 0.2
    }
   ],
@@ -506,37 +420,52 @@
    [
     false,
     0,
-    42219
+    49871
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.759,
-  "entendu": "Peut-on se marier juste pour un mois ?"
+  "duree": 2.078,
+  "entendu": "Quand on doit jurer par qui jure-t-on ?"
  },
  {
-  "id": "t02p4",
+  "id": "t02p2",
   "scene": 2,
-  "texte": "Non, c'est interdit.",
+  "texte": "Par Dieu. Ou bien on se tait.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Non,",
+    "mot": "Par",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 0.537,
+    "mot": "Dieu.",
+    "t": 0.178,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.637,
+    "mot": "Ou",
+    "t": 0.798,
     "d": 0.2
    },
    {
-    "mot": "interdit.",
-    "t": 0.717,
+    "mot": "bien",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.298,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.438,
+    "d": 0.2
+   },
+   {
+    "mot": "tait.",
+    "t": 1.558,
     "d": 0.2
    }
   ],
@@ -544,22 +473,128 @@
    [
     false,
     0,
-    33531
+    45541
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.397,
-  "entendu": "Non, c'est interdit."
+  "duree": 1.898,
+  "entendu": "par Dieu ou bien on se tait."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Et comment répare-t-on un serment ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 0.111,
+    "d": 0.2
+   },
+   {
+    "mot": "répare",
+    "t": 0.361,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 0.611,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.861,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.071,
+    "d": 0.2
+   },
+   {
+    "mot": "serment",
+    "t": 1.231,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    41555
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.731,
+  "entendu": "Et comment répartons un serment ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "On donne à manger à dix pauvres.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.386,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.826,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 1.106,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres.",
+    "t": 1.366,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49814
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.076,
+  "entendu": "On donne à manger à 10 pauvres."
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le mot du jour est un mot sérieux.",
+  "texte": "Deuxième partie. Le mot du jour.",
   "silence": 0.6,
   "mots": [
    {
     "mot": "Deuxième",
-    "t": 0.064,
+    "t": 0.084,
     "d": 0.2
    },
    {
@@ -569,42 +604,22 @@
    },
    {
     "mot": "Le",
-    "t": 1.503,
+    "t": 1.244,
     "d": 0.2
    },
    {
     "mot": "mot",
-    "t": 1.684,
+    "t": 1.344,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 1.883,
+    "t": 1.504,
     "d": 0.2
    },
    {
-    "mot": "jour",
-    "t": 2.003,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.324,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.544,
-    "d": 0.2
-   },
-   {
-    "mot": "mot",
-    "t": 2.684,
-    "d": 0.2
-   },
-   {
-    "mot": "sérieux.",
-    "t": 2.824,
+    "mot": "jour.",
+    "t": 1.664,
     "d": 0.2
    }
   ],
@@ -612,17 +627,17 @@
    [
     false,
     0,
-    80244
+    49526
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.344,
-  "entendu": "Deuxième partie, le mot du jour est un mot sérieux."
+  "duree": 2.064,
+  "entendu": "Deuxième partie, le mot du jour."
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "C'est الطَّلَاق.",
+  "texte": "C'est النِّكَاح.",
   "silence": 0.7,
   "mots": [
    {
@@ -636,8 +651,8 @@
     "d": 0.2
    },
    {
-    "mot": "الطَّلَاق",
-    "t": 0.413,
+    "mot": "النِّكَاح",
+    "t": 0.481,
     "d": 0.2
    }
   ],
@@ -645,211 +660,22 @@
    [
     false,
     0,
-    8713
+    10339
    ],
    [
     true,
-    9913,
-    28093
+    11539,
+    34146
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.171,
-  "entendu": "C'est Attalaq."
+  "duree": 1.423,
+  "entendu": "C'est un nécage."
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "On ne le dit jamais pour rire, ni sous la colère.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.121,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.261,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 0.341,
-    "d": 0.2
-   },
-   {
-    "mot": "jamais",
-    "t": 0.501,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.721,
-    "d": 0.2
-   },
-   {
-    "mot": "rire,",
-    "t": 1.041,
-    "d": 0.2
-   },
-   {
-    "mot": "ni",
-    "t": 1.701,
-    "d": 0.2
-   },
-   {
-    "mot": "sous",
-    "t": 1.981,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.161,
-    "d": 0.2
-   },
-   {
-    "mot": "colère.",
-    "t": 2.301,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66750
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.781,
-  "entendu": "On ne le dit jamais pour rire ni sous la colère."
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "Répète : الطَّلَاق.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Répète",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "الطَّلَاق",
-    "t": 0.932,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    15172
-   ],
-   [
-    true,
-    22372,
-    40552
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.69,
-  "entendu": "Répète, à tout à l'heure !"
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Il existe une bonne manière de faire. On la suit pas à pas.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "existe",
-    "t": 0.14,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.46,
-    "d": 0.2
-   },
-   {
-    "mot": "bonne",
-    "t": 0.66,
-    "d": 0.2
-   },
-   {
-    "mot": "manière",
-    "t": 0.82,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.14,
-    "d": 0.2
-   },
-   {
-    "mot": "faire.",
-    "t": 1.3,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 2.24,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.46,
-    "d": 0.2
-   },
-   {
-    "mot": "suit",
-    "t": 2.46,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.64,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.88,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 3.02,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    80871
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.37,
-  "entendu": "Il existe une bonne manière de faire, on ne la suit pas à pas."
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Le mari prononce le divorce une seule fois.",
+  "texte": "Le mariage se fait avec des paroles claires, devant des témoins.",
   "silence": 0.6,
   "mots": [
    {
@@ -858,269 +684,53 @@
     "d": 0.2
    },
    {
-    "mot": "mari",
-    "t": 0.126,
+    "mot": "mariage",
+    "t": 0.116,
     "d": 0.2
    },
    {
-    "mot": "prononce",
-    "t": 0.386,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.966,
-    "d": 0.2
-   },
-   {
-    "mot": "divorce",
-    "t": 1.106,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.506,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 1.906,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 2.086,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58704
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.446,
-  "entendu": "Le mari prononce le divorce une seule fois."
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Il le fait en dehors des règles de sa femme, et sans avoir eu de rapports avec elle depuis ses dernières règles.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.138,
+    "mot": "se",
+    "t": 0.456,
     "d": 0.2
    },
    {
     "mot": "fait",
-    "t": 0.298,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 0.478,
-    "d": 0.2
-   },
-   {
-    "mot": "dehors",
-    "t": 0.738,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 1.118,
-    "d": 0.2
-   },
-   {
-    "mot": "règles",
-    "t": 1.258,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.558,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.698,
-    "d": 0.2
-   },
-   {
-    "mot": "femme,",
-    "t": 1.838,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.178,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 2.738,
-    "d": 0.2
-   },
-   {
-    "mot": "avoir",
-    "t": 2.878,
-    "d": 0.2
-   },
-   {
-    "mot": "eu",
-    "t": 3.118,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.298,
-    "d": 0.2
-   },
-   {
-    "mot": "rapports",
-    "t": 3.418,
+    "t": 0.576,
     "d": 0.2
    },
    {
     "mot": "avec",
-    "t": 3.798,
+    "t": 0.736,
     "d": 0.2
    },
    {
-    "mot": "elle",
-    "t": 3.958,
+    "mot": "des",
+    "t": 0.876,
     "d": 0.2
    },
    {
-    "mot": "depuis",
-    "t": 4.258,
+    "mot": "paroles",
+    "t": 1.056,
     "d": 0.2
    },
    {
-    "mot": "ses",
-    "t": 4.518,
+    "mot": "claires,",
+    "t": 1.356,
     "d": 0.2
    },
    {
-    "mot": "dernières",
-    "t": 4.738,
+    "mot": "devant",
+    "t": 1.816,
     "d": 0.2
    },
    {
-    "mot": "règles.",
-    "t": 5.158,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    133400
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.558,
-  "entendu": "Il le fait en dehors des règles de sa femme et sans avoir eu de rapport avec elle depuis ses dernières règles."
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Puis on attend. Pendant ce temps, le mari peut changer d'avis, et le couple se retrouve.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Puis",
-    "t": 0.0,
+    "mot": "des",
+    "t": 2.316,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.189,
-    "d": 0.2
-   },
-   {
-    "mot": "attend.",
-    "t": 0.409,
-    "d": 0.2
-   },
-   {
-    "mot": "Pendant",
-    "t": 1.429,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 1.709,
-    "d": 0.2
-   },
-   {
-    "mot": "temps,",
-    "t": 1.829,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.609,
-    "d": 0.2
-   },
-   {
-    "mot": "mari",
-    "t": 2.689,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 2.929,
-    "d": 0.2
-   },
-   {
-    "mot": "changer",
-    "t": 3.189,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.449,
-    "d": 0.2
-   },
-   {
-    "mot": "avis,",
-    "t": 3.649,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.949,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.509,
-    "d": 0.2
-   },
-   {
-    "mot": "couple",
-    "t": 4.649,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 4.929,
-    "d": 0.2
-   },
-   {
-    "mot": "retrouve.",
-    "t": 5.189,
+    "mot": "témoins.",
+    "t": 2.536,
     "d": 0.2
    }
   ],
@@ -1128,1080 +738,17 @@
    [
     false,
     0,
-    139417
+    71899
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.809,
-  "entendu": "Puis on attend. Pendant ce temps, le mari peut changer d'avis et le couple se retrouve."
+  "duree": 2.996,
+  "entendu": "Le mariage se fait avec des paroles claires devant des témoins."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Certains disent, dans la colère : je te divorce trois fois. C'est une faute.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Certains",
-    "t": 0.06,
-    "d": 0.2
-   },
-   {
-    "mot": "disent,",
-    "t": 0.46,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 0.86,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.94,
-    "d": 0.2
-   },
-   {
-    "mot": "colère",
-    "t": 1.06,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 1.86,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 1.98,
-    "d": 0.2
-   },
-   {
-    "mot": "divorce",
-    "t": 2.14,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 2.48,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 2.82,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.54,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.56,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.66,
-    "d": 0.2
-   },
-   {
-    "mot": "faute.",
-    "t": 3.82,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    101759
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.24,
-  "entendu": "Certains disent, dans la colère, je te divorce trois fois, c'est une faute."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Et c'est grave, car dans l'école malikite, ces mots comptent quand même. Le couple ne peut plus se remarier, sauf si la femme épouse un autre homme, puis s'en sépare vraiment. D'autres savants disent que cela ne compte qu'une fois.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.135,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.235,
-    "d": 0.2
-   },
-   {
-    "mot": "grave,",
-    "t": 0.295,
-    "d": 0.2
-   },
-   {
-    "mot": "car",
-    "t": 1.075,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.315,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.475,
-    "d": 0.2
-   },
-   {
-    "mot": "école",
-    "t": 1.575,
-    "d": 0.2
-   },
-   {
-    "mot": "malikite,",
-    "t": 1.825,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 2.635,
-    "d": 0.2
-   },
-   {
-    "mot": "mots",
-    "t": 2.835,
-    "d": 0.2
-   },
-   {
-    "mot": "comptent",
-    "t": 2.975,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 3.415,
-    "d": 0.2
-   },
-   {
-    "mot": "même.",
-    "t": 3.555,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 4.595,
-    "d": 0.2
-   },
-   {
-    "mot": "couple",
-    "t": 4.755,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 4.995,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 5.195,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 5.315,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 5.475,
-    "d": 0.2
-   },
-   {
-    "mot": "remarier,",
-    "t": 5.655,
-    "d": 0.2
-   },
-   {
-    "mot": "sauf",
-    "t": 6.535,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 6.875,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 6.995,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 7.115,
-    "d": 0.2
-   },
-   {
-    "mot": "épouse",
-    "t": 7.275,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 7.575,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 7.735,
-    "d": 0.2
-   },
-   {
-    "mot": "homme,",
-    "t": 7.935,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 8.635,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 8.795,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 9.035,
-    "d": 0.2
-   },
-   {
-    "mot": "sépare",
-    "t": 9.095,
-    "d": 0.2
-   },
-   {
-    "mot": "vraiment.",
-    "t": 9.395,
-    "d": 0.2
-   },
-   {
-    "mot": "D'",
-    "t": 10.535,
-    "d": 0.2
-   },
-   {
-    "mot": "autres",
-    "t": 10.695,
-    "d": 0.2
-   },
-   {
-    "mot": "savants",
-    "t": 10.895,
-    "d": 0.2
-   },
-   {
-    "mot": "disent",
-    "t": 11.275,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 11.535,
-    "d": 0.2
-   },
-   {
-    "mot": "cela",
-    "t": 11.735,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 11.955,
-    "d": 0.2
-   },
-   {
-    "mot": "compte",
-    "t": 12.095,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 12.295,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 12.375,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 12.515,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    310538
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 12.939,
-  "entendu": "Et c'est grave, car dans l'école maliquite, ces mots comptent quand même. Le couple ne peut plus se remarier, sauf si la femme épouse un autre homme, puis s'en sépare vraiment. D'autres savants disent que cela ne compte qu'une fois."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Si cela t'arrive, ne décide rien seul. Va voir un imam, tout de suite.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "cela",
-    "t": 0.187,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 0.427,
-    "d": 0.2
-   },
-   {
-    "mot": "arrive,",
-    "t": 0.567,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.307,
-    "d": 0.2
-   },
-   {
-    "mot": "décide",
-    "t": 1.527,
-    "d": 0.2
-   },
-   {
-    "mot": "rien",
-    "t": 1.927,
-    "d": 0.2
-   },
-   {
-    "mot": "seul.",
-    "t": 2.187,
-    "d": 0.2
-   },
-   {
-    "mot": "Va",
-    "t": 3.107,
-    "d": 0.2
-   },
-   {
-    "mot": "voir",
-    "t": 3.347,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.647,
-    "d": 0.2
-   },
-   {
-    "mot": "imam,",
-    "t": 3.787,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 4.207,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.567,
-    "d": 0.2
-   },
-   {
-    "mot": "suite.",
-    "t": 4.707,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    126370
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.265,
-  "entendu": "Si cela t'arrive, ne décide rien seul. Va voir un imam tout de suite."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Et si c'est la femme qui veut partir ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.146,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.306,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.366,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.506,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.626,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.846,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 1.026,
-    "d": 0.2
-   },
-   {
-    "mot": "partir",
-    "t": 1.166,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    41428
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.726,
-  "entendu": "Et si c'est la femme qui veut partir ?"
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "Elle le peut, en rendant par exemple le don du mariage.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Elle",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.171,
-    "d": 0.2
-   },
-   {
-    "mot": "peut,",
-    "t": 0.391,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 0.891,
-    "d": 0.2
-   },
-   {
-    "mot": "rendant",
-    "t": 0.991,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 1.351,
-    "d": 0.2
-   },
-   {
-    "mot": "exemple",
-    "t": 1.471,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.831,
-    "d": 0.2
-   },
-   {
-    "mot": "don",
-    "t": 2.111,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.351,
-    "d": 0.2
-   },
-   {
-    "mot": "mariage.",
-    "t": 2.511,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    76976
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.207,
-  "entendu": "Elle le peut en rendant par exemple le don du mariage."
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Mais si son mari lui faisait du mal, c'est différent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.18,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 0.34,
-    "d": 0.2
-   },
-   {
-    "mot": "mari",
-    "t": 0.5,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 0.74,
-    "d": 0.2
-   },
-   {
-    "mot": "faisait",
-    "t": 0.88,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 1.16,
-    "d": 0.2
-   },
-   {
-    "mot": "mal,",
-    "t": 1.32,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.98,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.14,
-    "d": 0.2
-   },
-   {
-    "mot": "différent.",
-    "t": 2.22,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66730
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.78,
-  "entendu": "Mais si son mari lui faisait du mal, c'est différent."
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Elle récupère ce qu'elle a donné, et la séparation reste valable.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Elle",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "récupère",
-    "t": 0.17,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 0.77,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 0.91,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 1.05,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.13,
-    "d": 0.2
-   },
-   {
-    "mot": "donné,",
-    "t": 1.23,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.51,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.05,
-    "d": 0.2
-   },
-   {
-    "mot": "séparation",
-    "t": 2.17,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 2.83,
-    "d": 0.2
-   },
-   {
-    "mot": "valable.",
-    "t": 3.13,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    93871
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.911,
-  "entendu": "Elle récupère ce qu'elle a donné et la séparation reste valable."
- },
- {
-  "id": "t06p4",
-  "scene": 6,
-  "texte": "Si tu vis de la violence, mets-toi à l'abri, et demande de l'aide. C'est ton droit.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.172,
-    "d": 0.2
-   },
-   {
-    "mot": "vis",
-    "t": 0.292,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.452,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "violence,",
-    "t": 0.632,
-    "d": 0.2
-   },
-   {
-    "mot": "mets",
-    "t": 1.292,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 1.392,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.592,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "abri,",
-    "t": 1.712,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.992,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 2.352,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.632,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.812,
-    "d": 0.2
-   },
-   {
-    "mot": "aide.",
-    "t": 2.912,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.412,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.572,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 3.632,
-    "d": 0.2
-   },
-   {
-    "mot": "droit.",
-    "t": 3.772,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    99655
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.152,
-  "entendu": "Si tu vis de la violence, mets-toi à l'abri et demande de l'aide, c'est ton droit."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Troisième partie. Après la séparation, la femme attend un certain temps avant de se remarier.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.061,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.501,
-    "d": 0.2
-   },
-   {
-    "mot": "Après",
-    "t": 1.941,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.141,
-    "d": 0.2
-   },
-   {
-    "mot": "séparation,",
-    "t": 2.321,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.281,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 3.381,
-    "d": 0.2
-   },
-   {
-    "mot": "attend",
-    "t": 3.601,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.961,
-    "d": 0.2
-   },
-   {
-    "mot": "certain",
-    "t": 4.161,
-    "d": 0.2
-   },
-   {
-    "mot": "temps",
-    "t": 4.381,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 4.701,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.881,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 5.061,
-    "d": 0.2
-   },
-   {
-    "mot": "remarier.",
-    "t": 5.201,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    138862
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.786,
-  "entendu": "troisième partie. Après la séparation, la femme attend un certain temps avant de se remarier."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Ce délai s'appelle العِدَّة.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Ce",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "délai",
-    "t": 0.174,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 0.494,
-    "d": 0.2
-   },
-   {
-    "mot": "appelle",
-    "t": 0.574,
-    "d": 0.2
-   },
-   {
-    "mot": "العِدَّة",
-    "t": 1.032,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    23568
-   ],
-   [
-    true,
-    24768,
-    41152
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.715,
-  "entendu": "ce délai s'appelle Al-Adda."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Ainsi, on sait si elle attend un enfant. Et chacun a le temps de réfléchir.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Ainsi,",
-    "t": 0.022,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.982,
-    "d": 0.2
-   },
-   {
-    "mot": "sait",
-    "t": 1.062,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 1.262,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 1.442,
-    "d": 0.2
-   },
-   {
-    "mot": "attend",
-    "t": 1.562,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.802,
-    "d": 0.2
-   },
-   {
-    "mot": "enfant.",
-    "t": 1.942,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 3.242,
-    "d": 0.2
-   },
-   {
-    "mot": "chacun",
-    "t": 3.302,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 3.662,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.942,
-    "d": 0.2
-   },
-   {
-    "mot": "temps",
-    "t": 4.062,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.242,
-    "d": 0.2
-   },
-   {
-    "mot": "réfléchir.",
-    "t": 4.382,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    124614
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.192,
-  "entendu": "Ainsi, on sait si elle attend un enfant, et chacun a le temps de réfléchir."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Répète : العِدَّة.",
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : النِّكَاح.",
   "silence": 3.0,
   "mots": [
    {
@@ -2210,7 +757,7 @@
     "d": 0.2
    },
    {
-    "mot": "العِدَّة",
+    "mot": "النِّكَاح",
     "t": 0.932,
     "d": 0.2
    }
@@ -2224,135 +771,82 @@
    [
     true,
     22372,
-    38756
+    44608
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.615,
-  "entendu": "Répète. A l'aide."
+  "duree": 1.859,
+  "entendu": "Répète. Annikar."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Après un divorce, c'est à peu près trois cycles.",
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Que faut-il ? Trois choses, en plus de l'accord des deux mariés.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Après",
+    "mot": "Que",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 0.232,
+    "mot": "faut",
+    "t": 0.141,
     "d": 0.2
    },
    {
-    "mot": "divorce,",
-    "t": 0.392,
+    "mot": "il",
+    "t": 0.321,
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 1.112,
+    "mot": "Trois",
+    "t": 1.341,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 1.332,
+    "mot": "choses,",
+    "t": 1.581,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 1.392,
-    "d": 0.2
-   },
-   {
-    "mot": "peu",
-    "t": 1.492,
-    "d": 0.2
-   },
-   {
-    "mot": "près",
-    "t": 1.592,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 1.772,
-    "d": 0.2
-   },
-   {
-    "mot": "cycles.",
-    "t": 1.992,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    59339
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.472,
-  "entendu": "Après un divorce, c'est à peu près trois cycles."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "Celle qui n'a plus ses règles attend trois mois.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Celle",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.37,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.57,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.67,
+    "mot": "en",
+    "t": 1.841,
     "d": 0.2
    },
    {
     "mot": "plus",
-    "t": 0.73,
+    "t": 2.361,
     "d": 0.2
    },
    {
-    "mot": "ses",
-    "t": 0.95,
+    "mot": "de",
+    "t": 2.581,
     "d": 0.2
    },
    {
-    "mot": "règles",
-    "t": 1.23,
+    "mot": "l'",
+    "t": 2.721,
     "d": 0.2
    },
    {
-    "mot": "attend",
-    "t": 1.85,
+    "mot": "accord",
+    "t": 2.821,
     "d": 0.2
    },
    {
-    "mot": "trois",
-    "t": 2.03,
+    "mot": "des",
+    "t": 3.021,
     "d": 0.2
    },
    {
-    "mot": "mois.",
-    "t": 2.37,
+    "mot": "deux",
+    "t": 3.181,
+    "d": 0.2
+   },
+   {
+    "mot": "mariés.",
+    "t": 3.321,
     "d": 0.2
    }
   ],
@@ -2360,17 +854,432 @@
    [
     false,
     0,
-    66794
+    90265
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.783,
-  "entendu": "celle qui n'a plus ses règles, attend trois mois."
+  "duree": 3.761,
+  "entendu": "Que faut-il ? Trois choses, en plus de l'accord des deux mariés."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "Celle qui est enceinte attend la naissance du bébé.",
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Un : la mariée a un responsable, souvent son père. C'est lui qui conclut le contrat pour elle.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.64,
+    "d": 0.2
+   },
+   {
+    "mot": "mariée",
+    "t": 0.7,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.14,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.3,
+    "d": 0.2
+   },
+   {
+    "mot": "responsable,",
+    "t": 1.4,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent",
+    "t": 2.24,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.46,
+    "d": 0.2
+   },
+   {
+    "mot": "père.",
+    "t": 2.66,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.48,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.52,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 3.6,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.74,
+    "d": 0.2
+   },
+   {
+    "mot": "conclut",
+    "t": 3.92,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.32,
+    "d": 0.2
+   },
+   {
+    "mot": "contrat",
+    "t": 4.42,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.66,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 4.92,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    127110
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.296,
+  "entendu": "1. La mariée a un responsable, souvent son père. C'est lui qui conclut le contrat pour elle."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Deux : le mari fait un don à sa femme. Ce don est à elle, à personne d'autre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.779,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 0.859,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.159,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.459,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 1.619,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.779,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.979,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 2.099,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.019,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 3.239,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.499,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.739,
+    "d": 0.2
+   },
+   {
+    "mot": "elle,",
+    "t": 3.859,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.459,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 4.619,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.919,
+    "d": 0.2
+   },
+   {
+    "mot": "autre.",
+    "t": 5.179,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131010
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.459,
+  "entendu": "2. Le mari fait un don à sa femme. Ce don est à elle, à personne d'autre."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Trois : il y a deux témoins honnêtes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Trois",
+    "t": 0.081,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.861,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.941,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.101,
+    "d": 0.2
+   },
+   {
+    "mot": "témoins",
+    "t": 1.321,
+    "d": 0.2
+   },
+   {
+    "mot": "honnêtes.",
+    "t": 1.821,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58579
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.441,
+  "entendu": "Trois, il y a deux témoins honnêtes."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Arrêtons-nous sur l'accord de la femme. On ne marie personne de force.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Arrêtons",
+    "t": 0.053,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 0.453,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.613,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.753,
+    "d": 0.2
+   },
+   {
+    "mot": "accord",
+    "t": 0.873,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.053,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.213,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 1.333,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.453,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.533,
+    "d": 0.2
+   },
+   {
+    "mot": "marie",
+    "t": 2.673,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.933,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.273,
+    "d": 0.2
+   },
+   {
+    "mot": "force.",
+    "t": 3.493,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    105436
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.393,
+  "entendu": "Arrêtons-nous sur l'accord de la femme. On ne marie personne de force."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "La jeune fille peut montrer son accord simplement.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jeune",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "fille",
+    "t": 0.306,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.606,
+    "d": 0.2
+   },
+   {
+    "mot": "montrer",
+    "t": 0.826,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.146,
+    "d": 0.2
+   },
+   {
+    "mot": "accord",
+    "t": 1.366,
+    "d": 0.2
+   },
+   {
+    "mot": "simplement.",
+    "t": 1.626,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58712
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.446,
+  "entendu": "La jeune fille peut montrer son accord simplement."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Celle qui a déjà été mariée le dit avec des mots.",
   "silence": 0.6,
   "mots": [
    {
@@ -2380,42 +1289,52 @@
    },
    {
     "mot": "qui",
-    "t": 0.37,
+    "t": 0.283,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.57,
+    "mot": "a",
+    "t": 0.503,
     "d": 0.2
    },
    {
-    "mot": "enceinte",
-    "t": 0.711,
+    "mot": "déjà",
+    "t": 0.583,
     "d": 0.2
    },
    {
-    "mot": "attend",
-    "t": 1.31,
+    "mot": "été",
+    "t": 0.783,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 1.67,
+    "mot": "mariée",
+    "t": 0.983,
     "d": 0.2
    },
    {
-    "mot": "naissance",
-    "t": 1.91,
+    "mot": "le",
+    "t": 1.523,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 2.29,
+    "mot": "dit",
+    "t": 1.583,
     "d": 0.2
    },
    {
-    "mot": "bébé.",
-    "t": 2.51,
+    "mot": "avec",
+    "t": 1.763,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.983,
+    "d": 0.2
+   },
+   {
+    "mot": "mots.",
+    "t": 2.183,
     "d": 0.2
    }
   ],
@@ -2423,17 +1342,17 @@
    [
     false,
     0,
-    69852
+    60320
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.91,
-  "entendu": "celle qui est enceinte attend la naissance du bébé."
+  "duree": 2.513,
+  "entendu": "celle qui a déjà été mariée, le dit avec des mots."
  },
  {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Et celle dont le mari est mort attend quatre mois et dix jours. Pendant ce deuil, elle ne se maquille pas, et elle ne met ni bijoux, ni parfum.",
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Et rappelle-toi : dans ton pays, la loi fixe un âge, et elle demande l'accord des deux. On respecte cette loi.",
   "silence": 0.9,
   "mots": [
    {
@@ -2442,143 +1361,108 @@
     "d": 0.2
    },
    {
-    "mot": "celle",
-    "t": 0.155,
+    "mot": "rappelle",
+    "t": 0.148,
     "d": 0.2
    },
    {
-    "mot": "dont",
-    "t": 0.435,
+    "mot": "toi",
+    "t": 0.388,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.675,
+    "mot": "dans",
+    "t": 1.328,
     "d": 0.2
    },
    {
-    "mot": "mari",
-    "t": 0.815,
+    "mot": "ton",
+    "t": 1.428,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 1.035,
+    "mot": "pays,",
+    "t": 1.608,
     "d": 0.2
    },
    {
-    "mot": "mort",
-    "t": 1.235,
+    "mot": "la",
+    "t": 2.388,
     "d": 0.2
    },
    {
-    "mot": "attend",
-    "t": 1.485,
+    "mot": "loi",
+    "t": 2.508,
     "d": 0.2
    },
    {
-    "mot": "quatre",
-    "t": 1.935,
+    "mot": "fixe",
+    "t": 2.668,
     "d": 0.2
    },
    {
-    "mot": "mois",
-    "t": 2.175,
+    "mot": "un",
+    "t": 3.128,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 2.575,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 2.795,
-    "d": 0.2
-   },
-   {
-    "mot": "jours.",
-    "t": 3.055,
-    "d": 0.2
-   },
-   {
-    "mot": "Pendant",
-    "t": 3.735,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 4.055,
-    "d": 0.2
-   },
-   {
-    "mot": "deuil,",
-    "t": 4.195,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 4.875,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 4.975,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 5.115,
-    "d": 0.2
-   },
-   {
-    "mot": "maquille",
-    "t": 5.255,
-    "d": 0.2
-   },
-   {
-    "mot": "pas,",
-    "t": 5.535,
+    "mot": "âge,",
+    "t": 3.228,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 5.795,
+    "t": 3.648,
     "d": 0.2
    },
    {
     "mot": "elle",
-    "t": 6.235,
+    "t": 4.108,
     "d": 0.2
    },
    {
-    "mot": "ne",
-    "t": 6.355,
+    "mot": "demande",
+    "t": 4.208,
     "d": 0.2
    },
    {
-    "mot": "met",
-    "t": 6.455,
+    "mot": "l'",
+    "t": 4.488,
     "d": 0.2
    },
    {
-    "mot": "ni",
-    "t": 6.595,
+    "mot": "accord",
+    "t": 4.688,
     "d": 0.2
    },
    {
-    "mot": "bijoux,",
-    "t": 6.775,
+    "mot": "des",
+    "t": 4.908,
     "d": 0.2
    },
    {
-    "mot": "ni",
-    "t": 7.575,
+    "mot": "deux.",
+    "t": 5.088,
     "d": 0.2
    },
    {
-    "mot": "parfum.",
-    "t": 7.635,
+    "mot": "On",
+    "t": 5.988,
+    "d": 0.2
+   },
+   {
+    "mot": "respecte",
+    "t": 6.148,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 6.708,
+    "d": 0.2
+   },
+   {
+    "mot": "loi.",
+    "t": 6.888,
     "d": 0.2
    }
   ],
@@ -2586,22 +1470,775 @@
    [
     false,
     0,
-    196196
+    175879
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.175,
-  "entendu": "et celle dont le mari est mort a tant quatre mois et dix jours. Pendant ce deuil, elle ne se maquille pas et elle ne met ni bijoux, ni parfum."
+  "duree": 7.328,
+  "entendu": "et rappelle-toi, dans ton pays, la loi fixe un âge et elle demande l'accord des deux. On respecte cette loi."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Quatrième partie. Pendant ce délai, la femme n'est pas mise à la rue.",
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie. Il y a des personnes que l'on ne peut jamais épouser.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.521,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.861,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.181,
+    "d": 0.2
+   },
+   {
+    "mot": "personnes",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.661,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.941,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.041,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.081,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.241,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 3.381,
+    "d": 0.2
+   },
+   {
+    "mot": "épouser.",
+    "t": 3.661,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108499
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.521,
+  "entendu": "Troisième partie, il y a des personnes que l'on ne peut jamais épouser."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.175,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.415,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.555,
+    "d": 0.2
+   },
+   {
+    "mot": "marie",
+    "t": 0.715,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.035,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.195,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.355,
+    "d": 0.2
+   },
+   {
+    "mot": "mère,",
+    "t": 1.595,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.275,
+    "d": 0.2
+   },
+   {
+    "mot": "fille,",
+    "t": 2.435,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 3.375,
+    "d": 0.2
+   },
+   {
+    "mot": "sœur,",
+    "t": 3.535,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 4.455,
+    "d": 0.2
+   },
+   {
+    "mot": "tantes,",
+    "t": 4.575,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 5.595,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 5.895,
+    "d": 0.2
+   },
+   {
+    "mot": "nièces.",
+    "t": 6.095,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    161527
+   ]
+  ],
+  "liaisons_absentes": [
+   "pas‿avec"
+  ],
+  "duree": 6.73,
+  "entendu": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Il ne se marie pas non plus avec la mère de sa femme.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.283,
+    "d": 0.2
+   },
+   {
+    "mot": "marie",
+    "t": 0.403,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.663,
+    "d": 0.2
+   },
+   {
+    "mot": "non",
+    "t": 0.783,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.883,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.083,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.263,
+    "d": 0.2
+   },
+   {
+    "mot": "mère",
+    "t": 1.463,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.623,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.743,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 1.903,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56712
+   ]
+  ],
+  "liaisons_absentes": [
+   "plus‿avec"
+  ],
+  "duree": 2.363,
+  "entendu": "Il ne se marie pas non plus avec la mère de sa femme."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Pour une femme, c'est pareil : ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 0.312,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.772,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil",
+    "t": 0.852,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 1.792,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.972,
+    "d": 0.2
+   },
+   {
+    "mot": "père,",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 2.752,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.812,
+    "d": 0.2
+   },
+   {
+    "mot": "fils,",
+    "t": 2.992,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.752,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.892,
+    "d": 0.2
+   },
+   {
+    "mot": "frère,",
+    "t": 4.072,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 4.632,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 4.692,
+    "d": 0.2
+   },
+   {
+    "mot": "oncles,",
+    "t": 4.892,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 5.492,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 5.592,
+    "d": 0.2
+   },
+   {
+    "mot": "neveux.",
+    "t": 5.752,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    148603
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.192,
+  "entendu": "Pour une femme c'est pareil, ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Voici une règle que l'on connaît peu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.012,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.332,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 0.432,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.732,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.952,
+    "d": 0.2
+   },
+   {
+    "mot": "connaît",
+    "t": 1.032,
+    "d": 0.2
+   },
+   {
+    "mot": "peu.",
+    "t": 1.392,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    40617
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.692,
+  "entendu": "Voici une règle que l'on connaît peu."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.194,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 0.494,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.834,
+    "d": 0.2
+   },
+   {
+    "mot": "lait",
+    "t": 1.154,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 1.474,
+    "d": 0.2
+   },
+   {
+    "mot": "bébé",
+    "t": 1.574,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.934,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.054,
+    "d": 0.2
+   },
+   {
+    "mot": "autre,",
+    "t": 2.174,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.774,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.094,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 3.394,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 3.654,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 4.794,
+    "d": 0.2
+   },
+   {
+    "mot": "bébé",
+    "t": 4.894,
+    "d": 0.2
+   },
+   {
+    "mot": "devient",
+    "t": 5.214,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 5.474,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.714,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant.",
+    "t": 5.914,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153445
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.394,
+  "entendu": "Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Cela compte pendant les deux premières années.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cela",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "compte",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.012,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.172,
+    "d": 0.2
+   },
+   {
+    "mot": "premières",
+    "t": 1.452,
+    "d": 0.2
+   },
+   {
+    "mot": "années.",
+    "t": 1.912,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57409
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.392,
+  "entendu": "Cela compte pendant les deux premières années."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Plus",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tard,",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.068,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.188,
+    "d": 0.2
+   },
+   {
+    "mot": "pourra",
+    "t": 1.308,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.468,
+    "d": 0.2
+   },
+   {
+    "mot": "épouser",
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.068,
+    "d": 0.2
+   },
+   {
+    "mot": "enfants",
+    "t": 2.168,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.608,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 2.788,
+    "d": 0.2
+   },
+   {
+    "mot": "Ils",
+    "t": 3.828,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.988,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 4.148,
+    "d": 0.2
+   },
+   {
+    "mot": "frères",
+    "t": 4.328,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.708,
+    "d": 0.2
+   },
+   {
+    "mot": "sœurs",
+    "t": 4.888,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.128,
+    "d": 0.2
+   },
+   {
+    "mot": "lait.",
+    "t": 5.228,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131238
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.468,
+  "entendu": "Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Certains mariages ne sont pas permis.",
   "silence": 0.6,
   "mots": [
    {
     "mot": "Quatrième",
-    "t": 0.114,
+    "t": 0.0,
     "d": 0.2
    },
    {
@@ -2610,63 +2247,33 @@
     "d": 0.2
    },
    {
-    "mot": "Pendant",
+    "mot": "Certains",
+    "t": 1.214,
+    "d": 0.2
+   },
+   {
+    "mot": "mariages",
     "t": 1.614,
     "d": 0.2
    },
    {
-    "mot": "ce",
-    "t": 1.974,
+    "mot": "ne",
+    "t": 2.034,
     "d": 0.2
    },
    {
-    "mot": "délai,",
-    "t": 2.074,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.854,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 2.994,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 3.214,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.354,
+    "mot": "sont",
+    "t": 2.194,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 3.414,
+    "t": 2.314,
     "d": 0.2
    },
    {
-    "mot": "mise",
-    "t": 3.554,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.754,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.934,
-    "d": 0.2
-   },
-   {
-    "mot": "rue.",
-    "t": 4.014,
+    "mot": "permis.",
+    "t": 2.474,
     "d": 0.2
    }
   ],
@@ -2674,130 +2281,107 @@
    [
     false,
     0,
-    102577
+    71389
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.274,
-  "entendu": "4e partie. Pendant ce délai, la femme n'est pas mise à la rue."
+  "duree": 2.975,
+  "entendu": "Quatrième partie. Certains mariages ne sont pas permis."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "Elle garde son logement.",
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Elle",
+    "mot": "Le",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "garde",
-    "t": 0.17,
+    "mot": "mariage",
+    "t": 0.116,
     "d": 0.2
    },
    {
-    "mot": "son",
-    "t": 0.43,
+    "mot": "pour",
+    "t": 0.596,
     "d": 0.2
    },
    {
-    "mot": "logement.",
-    "t": 0.67,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    29032
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.21,
-  "entendu": "Elle garde son logement."
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Si elle est enceinte, le mari paie aussi de quoi vivre, jusqu'à la naissance.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
+    "mot": "une",
+    "t": 0.776,
     "d": 0.2
    },
    {
-    "mot": "elle",
-    "t": 0.188,
+    "mot": "durée",
+    "t": 0.916,
+    "d": 0.2
+   },
+   {
+    "mot": "fixée,",
+    "t": 1.236,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.716,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple",
+    "t": 1.876,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.126,
+    "d": 0.2
+   },
+   {
+    "mot": "mois,",
+    "t": 2.376,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 0.288,
+    "t": 2.556,
     "d": 0.2
    },
    {
-    "mot": "enceinte,",
-    "t": 0.408,
+    "mot": "interdit.",
+    "t": 3.296,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 1.288,
+    "mot": "On",
+    "t": 4.416,
     "d": 0.2
    },
    {
-    "mot": "mari",
-    "t": 1.388,
+    "mot": "se",
+    "t": 4.696,
     "d": 0.2
    },
    {
-    "mot": "paie",
-    "t": 1.588,
+    "mot": "marie",
+    "t": 4.856,
     "d": 0.2
    },
    {
-    "mot": "aussi",
-    "t": 2.008,
+    "mot": "pour",
+    "t": 5.156,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 2.248,
+    "mot": "rester",
+    "t": 5.296,
     "d": 0.2
    },
    {
-    "mot": "quoi",
-    "t": 2.448,
-    "d": 0.2
-   },
-   {
-    "mot": "vivre,",
-    "t": 2.608,
-    "d": 0.2
-   },
-   {
-    "mot": "jusqu'",
-    "t": 3.008,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.568,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.768,
-    "d": 0.2
-   },
-   {
-    "mot": "naissance.",
-    "t": 3.848,
+    "mot": "ensemble.",
+    "t": 5.496,
     "d": 0.2
    }
   ],
@@ -2805,17 +2389,80 @@
    [
     false,
     0,
-    109789
+    146782
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.575,
-  "entendu": "Si elle est enceinte, le mari paie aussi de quoi vivre jusqu'à la naissance."
+  "duree": 6.116,
+  "entendu": "Le mariage pour une durée fixée, par exemple à moi, est interdit. On se marie pour rester ensemble."
  },
  {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "Et il est beau qu'il lui fasse un cadeau, pour se quitter avec respect.",
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "On ne prive pas la femme de son don.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "prive",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.561,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.701,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.201,
+    "d": 0.2
+   },
+   {
+    "mot": "don.",
+    "t": 1.361,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39875
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.661,
+  "entendu": "On ne prife pas la femme de son don."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise.",
   "silence": 0.9,
   "mots": [
    {
@@ -2824,73 +2471,88 @@
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 0.15,
+    "mot": "deux",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "hommes",
+    "t": 0.377,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.597,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.777,
+    "d": 0.2
+   },
+   {
+    "mot": "échangent",
+    "t": 0.857,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.157,
+    "d": 0.2
+   },
+   {
+    "mot": "leurs",
+    "t": 1.317,
+    "d": 0.2
+   },
+   {
+    "mot": "filles,",
+    "t": 1.477,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.117,
+    "d": 0.2
+   },
+   {
+    "mot": "don.",
+    "t": 2.377,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 3.297,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.557,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.837,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 0.27,
+    "t": 3.997,
     "d": 0.2
    },
    {
-    "mot": "beau",
-    "t": 0.37,
+    "mot": "pas",
+    "t": 4.057,
     "d": 0.2
    },
    {
-    "mot": "qu'",
-    "t": 0.51,
+    "mot": "une",
+    "t": 4.177,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 0.65,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 0.73,
-    "d": 0.2
-   },
-   {
-    "mot": "fasse",
-    "t": 0.81,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.07,
-    "d": 0.2
-   },
-   {
-    "mot": "cadeau,",
-    "t": 1.17,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 1.69,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.95,
-    "d": 0.2
-   },
-   {
-    "mot": "quitter",
-    "t": 2.13,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 2.43,
-    "d": 0.2
-   },
-   {
-    "mot": "respect.",
-    "t": 2.63,
+    "mot": "marchandise.",
+    "t": 4.357,
     "d": 0.2
    }
   ],
@@ -2898,17 +2560,236 @@
    [
     false,
     0,
-    77536
+    121857
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.231,
-  "entendu": "et il est beau qu'il lui fasse un cadeau pour se quitter avec respect."
+  "duree": 5.077,
+  "entendu": "Et deux hommes ne s'échangent pas leurs filles, sans dons. Une femme n'est pas une marchandise."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quelqu'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.306,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.406,
+    "d": 0.2
+   },
+   {
+    "mot": "demandé",
+    "t": 0.466,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.766,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.966,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage,",
+    "t": 1.246,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.726,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.126,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.226,
+    "d": 0.2
+   },
+   {
+    "mot": "familles",
+    "t": 2.386,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.766,
+    "d": 0.2
+   },
+   {
+    "mot": "presque",
+    "t": 2.906,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.106,
+    "d": 0.2
+   },
+   {
+    "mot": "accord.",
+    "t": 3.346,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92310
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.846,
+  "entendu": "quelqu'un a demandé une femme en mariage et les deux familles sont presque d'accord."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Alors, un autre ne vient pas faire sa demande par-dessus.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Alors,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.753,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 1.053,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.273,
+    "d": 0.2
+   },
+   {
+    "mot": "vient",
+    "t": 1.473,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.633,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 1.853,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.113,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 2.233,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.553,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus.",
+    "t": 2.733,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77775
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.241,
+  "entendu": "Alors, un autre ne vient pas faire sa demande par-dessus."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "C'est une question de respect.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.252,
+    "d": 0.2
+   },
+   {
+    "mot": "question",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "respect.",
+    "t": 0.952,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34372
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.432,
+  "entendu": "C'est une question de respect."
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Et les enfants ?",
+  "texte": "Cinquième partie. Vous voilà mariés. Et maintenant ?",
   "silence": 0.6,
   "mots": [
    {
@@ -2922,18 +2803,28 @@
     "d": 0.2
    },
    {
-    "mot": "Et",
-    "t": 1.138,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
+    "mot": "Vous",
     "t": 1.398,
     "d": 0.2
    },
    {
-    "mot": "enfants",
-    "t": 1.498,
+    "mot": "voilà",
+    "t": 1.478,
+    "d": 0.2
+   },
+   {
+    "mot": "mariés.",
+    "t": 1.728,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.618,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant",
+    "t": 2.698,
     "d": 0.2
    }
   ],
@@ -2941,316 +2832,17 @@
    [
     false,
     0,
-    46522
+    76640
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.938,
-  "entendu": "cinquième partie. Et les enfants ?"
+  "duree": 3.193,
+  "entendu": "Cinquième partie. Vous voilà marié. Et maintenant..."
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Après la séparation, c'est d'abord la mère qui les garde.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Après",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.273,
-    "d": 0.2
-   },
-   {
-    "mot": "séparation,",
-    "t": 0.453,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.493,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.493,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 1.593,
-    "d": 0.2
-   },
-   {
-    "mot": "abord",
-    "t": 1.693,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.893,
-    "d": 0.2
-   },
-   {
-    "mot": "mère",
-    "t": 2.073,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.433,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.693,
-    "d": 0.2
-   },
-   {
-    "mot": "garde.",
-    "t": 2.833,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    80479
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.353,
-  "entendu": "Après la séparation, c'est d'abord la mère qui les garde."
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Si elle n'est plus là, ou si elle se remarie, c'est la grand-mère, puis la sœur de la mère.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 0.199,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.299,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.379,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 0.459,
-    "d": 0.2
-   },
-   {
-    "mot": "là,",
-    "t": 0.599,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 1.179,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 1.419,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 1.579,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.699,
-    "d": 0.2
-   },
-   {
-    "mot": "remarie,",
-    "t": 1.879,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 2.739,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.919,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.979,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 3.079,
-    "d": 0.2
-   },
-   {
-    "mot": "mère,",
-    "t": 3.279,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 4.179,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.279,
-    "d": 0.2
-   },
-   {
-    "mot": "sœur",
-    "t": 4.499,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.879,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.979,
-    "d": 0.2
-   },
-   {
-    "mot": "mère.",
-    "t": 5.099,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    134365
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.599,
-  "entendu": "Si elle n'est plus là, ou si elle se remarie, c'est la grand-mère, puis la sœur de la mère."
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Aujourd'hui, un juge décide selon le bien de l'enfant. On suit sa décision.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Aujourd'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "hui,",
-    "t": 0.19,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.95,
-    "d": 0.2
-   },
-   {
-    "mot": "juge",
-    "t": 1.07,
-    "d": 0.2
-   },
-   {
-    "mot": "décide",
-    "t": 1.37,
-    "d": 0.2
-   },
-   {
-    "mot": "selon",
-    "t": 1.79,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.99,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 2.17,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.35,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.49,
-    "d": 0.2
-   },
-   {
-    "mot": "enfant.",
-    "t": 2.57,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 3.39,
-    "d": 0.2
-   },
-   {
-    "mot": "suit",
-    "t": 3.55,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 3.73,
-    "d": 0.2
-   },
-   {
-    "mot": "décision.",
-    "t": 3.87,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    105354
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.39,
-  "entendu": "Aujourd'hui, un juge décide selon le bien de l'enfant. On suit sa décision."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
-  "texte": "Le père paie pour ses enfants, même s'ils ne vivent pas avec lui. Pour un garçon, jusqu'à ce qu'il soit grand. Pour une fille, jusqu'à son mariage.",
+  "texte": "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
   "silence": 0.6,
   "mots": [
    {
@@ -3259,153 +2851,73 @@
     "d": 0.2
    },
    {
-    "mot": "père",
-    "t": 0.163,
+    "mot": "mari",
+    "t": 0.116,
     "d": 0.2
    },
    {
-    "mot": "paie",
-    "t": 0.403,
+    "mot": "donne",
+    "t": 0.276,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 0.683,
+    "mot": "à",
+    "t": 0.476,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 0.616,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.736,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.956,
+    "d": 0.2
+   },
+   {
+    "mot": "toit",
+    "t": 1.076,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.496,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.616,
+    "d": 0.2
+   },
+   {
+    "mot": "quoi",
+    "t": 1.736,
+    "d": 0.2
+   },
+   {
+    "mot": "vivre,",
+    "t": 1.916,
+    "d": 0.2
+   },
+   {
+    "mot": "selon",
+    "t": 2.296,
     "d": 0.2
    },
    {
     "mot": "ses",
-    "t": 0.823,
+    "t": 2.636,
     "d": 0.2
    },
    {
-    "mot": "enfants,",
-    "t": 0.983,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 1.843,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 2.103,
-    "d": 0.2
-   },
-   {
-    "mot": "ils",
-    "t": 2.283,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.323,
-    "d": 0.2
-   },
-   {
-    "mot": "vivent",
-    "t": 2.443,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.723,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 2.843,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 3.023,
-    "d": 0.2
-   },
-   {
-    "mot": "Pour",
-    "t": 3.903,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.103,
-    "d": 0.2
-   },
-   {
-    "mot": "garçon,",
-    "t": 4.283,
-    "d": 0.2
-   },
-   {
-    "mot": "jusqu'",
-    "t": 4.663,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.143,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 5.343,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 5.383,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.443,
-    "d": 0.2
-   },
-   {
-    "mot": "soit",
-    "t": 5.503,
-    "d": 0.2
-   },
-   {
-    "mot": "grand.",
-    "t": 5.683,
-    "d": 0.2
-   },
-   {
-    "mot": "Pour",
-    "t": 6.503,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 6.823,
-    "d": 0.2
-   },
-   {
-    "mot": "fille,",
-    "t": 6.963,
-    "d": 0.2
-   },
-   {
-    "mot": "jusqu'",
-    "t": 7.203,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 7.823,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 8.003,
-    "d": 0.2
-   },
-   {
-    "mot": "mariage.",
-    "t": 8.143,
+    "mot": "moyens.",
+    "t": 2.856,
     "d": 0.2
    }
   ],
@@ -3413,109 +2925,67 @@
    [
     false,
     0,
-    211353
+    79589
    ]
   ],
-  "liaisons_absentes": [
-   "pas‿avec"
-  ],
-  "duree": 8.806,
-  "entendu": "Le père paie pour ses enfants, même s'ils ne vivent pas avec lui. Pour un garçon, jusqu'à ce qu'il soit grand. Pour une fille, jusqu'à son mariage."
+  "liaisons_absentes": [],
+  "duree": 3.316,
+  "entendu": "Le mari donne à sa femme un toit et de quoi vivre selon ses moyens."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Et toi, quand tu seras grand, si tes parents sont pauvres, tu devras les aider à ton tour.",
-  "silence": 0.6,
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Même si elle est riche. Son argent reste à elle.",
+  "silence": 0.9,
   "mots": [
    {
-    "mot": "Et",
+    "mot": "Même",
     "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "toi,",
-    "t": 0.144,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 0.924,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.984,
-    "d": 0.2
-   },
-   {
-    "mot": "seras",
-    "t": 1.124,
-    "d": 0.2
-   },
-   {
-    "mot": "grand,",
-    "t": 1.424,
     "d": 0.2
    },
    {
     "mot": "si",
-    "t": 2.244,
+    "t": 0.256,
     "d": 0.2
    },
    {
-    "mot": "tes",
-    "t": 2.344,
+    "mot": "elle",
+    "t": 0.536,
     "d": 0.2
    },
    {
-    "mot": "parents",
-    "t": 2.444,
+    "mot": "est",
+    "t": 0.676,
     "d": 0.2
    },
    {
-    "mot": "sont",
-    "t": 2.704,
+    "mot": "riche.",
+    "t": 0.776,
     "d": 0.2
    },
    {
-    "mot": "pauvres,",
-    "t": 2.924,
+    "mot": "Son",
+    "t": 1.496,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 3.764,
+    "mot": "argent",
+    "t": 1.636,
     "d": 0.2
    },
    {
-    "mot": "devras",
-    "t": 3.864,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.144,
-    "d": 0.2
-   },
-   {
-    "mot": "aider",
-    "t": 4.284,
+    "mot": "reste",
+    "t": 1.976,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 4.504,
+    "t": 2.256,
     "d": 0.2
    },
    {
-    "mot": "ton",
-    "t": 4.664,
-    "d": 0.2
-   },
-   {
-    "mot": "tour.",
-    "t": 4.764,
+    "mot": "elle.",
+    "t": 2.496,
     "d": 0.2
    }
   ],
@@ -3523,67 +2993,67 @@
    [
     false,
     0,
-    123930
+    66619
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.164,
-  "entendu": "Et toi, quand tu seras grand, si tes parents sont pauvres, tu devras les aider à ton tour."
+  "duree": 2.776,
+  "entendu": "Même si elle est riche, son argent reste à elle."
  },
  {
-  "id": "t11p2",
+  "id": "t11p0",
   "scene": 11,
-  "texte": "Ce n'est pas un cadeau. C'est un devoir.",
-  "silence": 0.9,
+  "texte": "En islam, un homme peut avoir jusqu'à quatre femmes.",
+  "silence": 0.6,
   "mots": [
    {
-    "mot": "Ce",
+    "mot": "En",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "n'",
-    "t": 0.172,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.272,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.372,
+    "mot": "islam,",
+    "t": 0.165,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 0.532,
+    "t": 0.945,
     "d": 0.2
    },
    {
-    "mot": "cadeau.",
-    "t": 0.732,
+    "mot": "homme",
+    "t": 1.066,
     "d": 0.2
    },
    {
-    "mot": "C'",
-    "t": 1.512,
+    "mot": "peut",
+    "t": 1.305,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 1.592,
+    "mot": "avoir",
+    "t": 1.506,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 1.692,
+    "mot": "jusqu'",
+    "t": 1.786,
     "d": 0.2
    },
    {
-    "mot": "devoir.",
-    "t": 1.832,
+    "mot": "à",
+    "t": 2.046,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 2.266,
+    "d": 0.2
+   },
+   {
+    "mot": "femmes.",
+    "t": 2.466,
     "d": 0.2
    }
   ],
@@ -3591,12 +3061,228 @@
    [
     false,
     0,
-    63175
+    74052
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.632,
-  "entendu": "Ce n'est pas un cadeau, c'est un devoir."
+  "duree": 3.086,
+  "entendu": "En Islame, un homme peut avoir jusqu'à quatre femmes."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Mais il y a une condition sérieuse : être juste avec chacune. Le même soin, et le même temps.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.176,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.336,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.436,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.476,
+    "d": 0.2
+   },
+   {
+    "mot": "condition",
+    "t": 0.596,
+    "d": 0.2
+   },
+   {
+    "mot": "sérieuse",
+    "t": 0.996,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 2.076,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 2.276,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.656,
+    "d": 0.2
+   },
+   {
+    "mot": "chacune.",
+    "t": 2.896,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 3.996,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 4.196,
+    "d": 0.2
+   },
+   {
+    "mot": "soin,",
+    "t": 4.336,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.816,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.236,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 5.336,
+    "d": 0.2
+   },
+   {
+    "mot": "temps.",
+    "t": 5.476,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    140282
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.845,
+  "entendu": "Mais il y a une condition sérieuse, être juste avec chacune, le même soin et le même temps."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Dans beaucoup de pays, la loi n'autorise qu'un seul mariage. Là aussi, on respecte la loi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup",
+    "t": 0.216,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.596,
+    "d": 0.2
+   },
+   {
+    "mot": "pays,",
+    "t": 0.776,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.816,
+    "d": 0.2
+   },
+   {
+    "mot": "loi",
+    "t": 2.036,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.216,
+    "d": 0.2
+   },
+   {
+    "mot": "autorise",
+    "t": 2.376,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.776,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.956,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 3.096,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage.",
+    "t": 3.276,
+    "d": 0.2
+   },
+   {
+    "mot": "Là",
+    "t": 4.776,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 5.056,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 6.016,
+    "d": 0.2
+   },
+   {
+    "mot": "respecte",
+    "t": 6.076,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.616,
+    "d": 0.2
+   },
+   {
+    "mot": "loi.",
+    "t": 6.756,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    171271
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.136,
+  "entendu": "Dans beaucoup de pays, la loi n'autorise qu'un seul mariage. Là aussi, on respecte la loi."
  },
  {
   "id": "t12p0",
@@ -3639,7 +3325,7 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Dans la bonne manière, combien de fois prononce-t-on le divorce ?",
+  "texte": "Première question. Pour un mariage, combien de témoins faut-il ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3653,63 +3339,43 @@
     "d": 0.2
    },
    {
-    "mot": "Dans",
-    "t": 1.391,
+    "mot": "Pour",
+    "t": 1.311,
     "d": 0.2
    },
    {
-    "mot": "la",
+    "mot": "un",
+    "t": 1.471,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage,",
     "t": 1.611,
     "d": 0.2
    },
    {
-    "mot": "bonne",
-    "t": 1.731,
-    "d": 0.2
-   },
-   {
-    "mot": "manière,",
-    "t": 1.871,
-    "d": 0.2
-   },
-   {
     "mot": "combien",
-    "t": 2.811,
+    "t": 2.631,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.011,
+    "t": 2.811,
     "d": 0.2
    },
    {
-    "mot": "fois",
-    "t": 3.211,
+    "mot": "témoins",
+    "t": 2.971,
     "d": 0.2
    },
    {
-    "mot": "prononce",
-    "t": 3.431,
+    "mot": "faut",
+    "t": 3.311,
     "d": 0.2
    },
    {
-    "mot": "t",
-    "t": 3.911,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.051,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.131,
-    "d": 0.2
-   },
-   {
-    "mot": "divorce",
-    "t": 4.231,
+    "mot": "il",
+    "t": 3.451,
     "d": 0.2
    }
   ],
@@ -3717,32 +3383,32 @@
    [
     false,
     0,
-    118363
+    90506
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.932,
-  "entendu": "Première question. Dans la bonne manière, combien de fois prononce-t-on le divorce ?"
+  "duree": 3.771,
+  "entendu": "Première question, pour un mariage, combien de témoins faut-il ?"
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Une seule fois.",
+  "texte": "Deux témoins honnêtes.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Une",
+    "mot": "Deux",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "seule",
-    "t": 0.201,
+    "mot": "témoins",
+    "t": 0.274,
     "d": 0.2
    },
    {
-    "mot": "fois.",
-    "t": 0.421,
+    "mot": "honnêtes.",
+    "t": 0.694,
     "d": 0.2
    }
   ],
@@ -3750,17 +3416,17 @@
    [
     false,
     0,
-    17777
+    31059
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.741,
-  "entendu": "une seule fois."
+  "duree": 1.294,
+  "entendu": "Deux témoins honnêtes."
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Deuxième question. Une femme a perdu son mari. Combien de temps attend-elle ?",
+  "texte": "Deuxième question. Le don du mari, à qui est-il ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3774,58 +3440,43 @@
     "d": 0.2
    },
    {
-    "mot": "Une",
-    "t": 1.944,
+    "mot": "Le",
+    "t": 1.284,
     "d": 0.2
    },
    {
-    "mot": "femme",
-    "t": 2.024,
+    "mot": "don",
+    "t": 1.364,
     "d": 0.2
    },
    {
-    "mot": "a",
-    "t": 2.244,
+    "mot": "du",
+    "t": 1.624,
     "d": 0.2
    },
    {
-    "mot": "perdu",
+    "mot": "mari,",
+    "t": 1.784,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.304,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
     "t": 2.404,
     "d": 0.2
    },
    {
-    "mot": "son",
-    "t": 2.644,
+    "mot": "est",
+    "t": 2.624,
     "d": 0.2
    },
    {
-    "mot": "mari.",
-    "t": 2.904,
-    "d": 0.2
-   },
-   {
-    "mot": "Combien",
-    "t": 3.904,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.224,
-    "d": 0.2
-   },
-   {
-    "mot": "temps",
-    "t": 4.344,
-    "d": 0.2
-   },
-   {
-    "mot": "attend",
-    "t": 4.594,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 4.784,
+    "mot": "il",
+    "t": 2.744,
     "d": 0.2
    }
   ],
@@ -3833,42 +3484,52 @@
    [
     false,
     0,
-    124406
+    74489
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.184,
-  "entendu": "Deuxième question. Une femme a perdu son mari. Combien de temps a-t-elle ?"
+  "duree": 3.104,
+  "entendu": "Deuxième question, le don du mari, à qui est-il ?"
  },
  {
   "id": "t12p4",
   "scene": 12,
-  "texte": "Quatre mois et dix jours.",
+  "texte": "À la femme, et à elle seule.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Quatre",
+    "mot": "À",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "mois",
-    "t": 0.323,
+    "mot": "la",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 0.253,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 0.703,
+    "t": 0.573,
     "d": 0.2
    },
    {
-    "mot": "dix",
-    "t": 0.953,
+    "mot": "à",
+    "t": 1.233,
     "d": 0.2
    },
    {
-    "mot": "jours.",
-    "t": 1.103,
+    "mot": "elle",
+    "t": 1.353,
+    "d": 0.2
+   },
+   {
+    "mot": "seule.",
+    "t": 1.533,
     "d": 0.2
    }
   ],
@@ -3876,17 +3537,17 @@
    [
     false,
     0,
-    34152
+    47826
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.423,
-  "entendu": "quatre mois et dix jours"
+  "duree": 1.993,
+  "entendu": "à la femme et à elle seule."
  },
  {
   "id": "t12p5",
   "scene": 12,
-  "texte": "Troisième question. Après une séparation, qui garde les enfants ?",
+  "texte": "Troisième question. Peut-on se marier juste pour un mois ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3896,42 +3557,47 @@
    },
    {
     "mot": "question.",
-    "t": 0.441,
+    "t": 0.42,
     "d": 0.2
    },
    {
-    "mot": "Après",
-    "t": 1.521,
+    "mot": "Peut",
+    "t": 1.56,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 1.821,
+    "mot": "on",
+    "t": 1.78,
     "d": 0.2
    },
    {
-    "mot": "séparation,",
-    "t": 2.001,
+    "mot": "se",
+    "t": 1.9,
     "d": 0.2
    },
    {
-    "mot": "qui",
-    "t": 2.661,
+    "mot": "marier",
+    "t": 2.06,
     "d": 0.2
    },
    {
-    "mot": "garde",
-    "t": 3.021,
+    "mot": "juste",
+    "t": 2.4,
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 3.281,
+    "mot": "pour",
+    "t": 2.68,
     "d": 0.2
    },
    {
-    "mot": "enfants",
-    "t": 3.521,
+    "mot": "un",
+    "t": 2.98,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 3.12,
     "d": 0.2
    }
   ],
@@ -3939,37 +3605,37 @@
    [
     false,
     0,
-    95059
+    81552
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.961,
-  "entendu": "Troisième question, après une séparation qui garde les enfants."
+  "duree": 3.398,
+  "entendu": "Troisième question, peut-on se marier juste pour un mois ?"
  },
  {
   "id": "t12p6",
   "scene": 12,
-  "texte": "D'abord la mère.",
+  "texte": "Non, c'est interdit.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "D'",
+    "mot": "Non,",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "abord",
-    "t": 0.141,
+    "mot": "c'",
+    "t": 0.537,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.321,
+    "mot": "est",
+    "t": 0.657,
     "d": 0.2
    },
    {
-    "mot": "mère.",
-    "t": 0.481,
+    "mot": "interdit.",
+    "t": 0.717,
     "d": 0.2
    }
   ],
@@ -3977,12 +3643,12 @@
    [
     false,
     0,
-    20656
+    33531
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.861,
-  "entendu": "D'abord la mer."
+  "duree": 1.397,
+  "entendu": "Non, c'est interdit."
  },
  {
   "id": "t13p0",
@@ -4012,7 +3678,7 @@
    },
    {
     "mot": "voici",
-    "t": 1.541,
+    "t": 1.421,
     "d": 0.2
    },
    {
@@ -4040,72 +3706,52 @@
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Cette semaine, quand la colère monte, tais-toi un moment avant de parler.",
+  "texte": "Redis les trois choses nécessaires, sans regarder l'écran.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Cette",
+    "mot": "Redis",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "semaine,",
-    "t": 0.212,
+    "mot": "les",
+    "t": 0.438,
     "d": 0.2
    },
    {
-    "mot": "quand",
-    "t": 0.732,
+    "mot": "trois",
+    "t": 0.638,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.812,
+    "mot": "choses",
+    "t": 0.818,
     "d": 0.2
    },
    {
-    "mot": "colère",
-    "t": 0.952,
+    "mot": "nécessaires,",
+    "t": 1.098,
     "d": 0.2
    },
    {
-    "mot": "monte,",
-    "t": 1.272,
+    "mot": "sans",
+    "t": 1.878,
     "d": 0.2
    },
    {
-    "mot": "tais",
-    "t": 1.522,
+    "mot": "regarder",
+    "t": 2.478,
     "d": 0.2
    },
    {
-    "mot": "toi",
-    "t": 1.772,
+    "mot": "l'",
+    "t": 2.898,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 2.512,
-    "d": 0.2
-   },
-   {
-    "mot": "moment",
-    "t": 2.592,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 2.832,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.012,
-    "d": 0.2
-   },
-   {
-    "mot": "parler.",
-    "t": 3.172,
+    "mot": "écran.",
+    "t": 3.058,
     "d": 0.2
    }
   ],
@@ -4113,17 +3759,17 @@
    [
     false,
     0,
-    87127
+    84682
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.63,
-  "entendu": "Cette semaine, quand la colère monte, t'étoie un moment avant de parler."
+  "duree": 3.528,
+  "entendu": "redissent les trois choses nécessaires sans regarder l'écran."
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Et rends un service à tes parents, ou à une personne âgée.",
+  "texte": "Et si tu as un vrai projet de mariage, parle avec un imam, et avec ta mairie.",
   "silence": 0.6,
   "mots": [
    {
@@ -4132,58 +3778,83 @@
     "d": 0.2
    },
    {
-    "mot": "rends",
-    "t": 0.25,
+    "mot": "si",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.282,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.382,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 0.33,
+    "t": 0.482,
     "d": 0.2
    },
    {
-    "mot": "service",
-    "t": 0.47,
+    "mot": "vrai",
+    "t": 0.582,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 0.75,
+    "mot": "projet",
+    "t": 0.742,
     "d": 0.2
    },
    {
-    "mot": "tes",
-    "t": 0.91,
+    "mot": "de",
+    "t": 1.102,
     "d": 0.2
    },
    {
-    "mot": "parents,",
-    "t": 0.95,
+    "mot": "mariage,",
+    "t": 1.222,
     "d": 0.2
    },
    {
-    "mot": "ou",
-    "t": 1.35,
+    "mot": "parle",
+    "t": 2.302,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 1.93,
+    "mot": "avec",
+    "t": 2.462,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 2.01,
+    "mot": "un",
+    "t": 2.742,
     "d": 0.2
    },
    {
-    "mot": "personne",
-    "t": 2.11,
+    "mot": "imam,",
+    "t": 2.922,
     "d": 0.2
    },
    {
-    "mot": "âgée.",
-    "t": 2.39,
+    "mot": "et",
+    "t": 3.302,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.722,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 3.902,
+    "d": 0.2
+   },
+   {
+    "mot": "mairie.",
+    "t": 4.082,
     "d": 0.2
    }
   ],
@@ -4191,17 +3862,17 @@
    [
     false,
     0,
-    68391
+    106598
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.85,
-  "entendu": "et rend un service à tes parents ou à une personne âgée."
+  "duree": 4.442,
+  "entendu": "Et si tu as un vrai projet de mariage, parle avec un imam et avec ta mairie."
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon trente-cinq, nous irons au marché, pour apprendre à vendre et à acheter avec honnêteté.",
+  "texte": "Dans la leçon trente-quatre, nous parlerons d'un sujet plus triste : la séparation.",
   "silence": 0.6,
   "mots": [
    {
@@ -4211,7 +3882,7 @@
    },
    {
     "mot": "la",
-    "t": 0.181,
+    "t": 0.201,
     "d": 0.2
    },
    {
@@ -4225,73 +3896,53 @@
     "d": 0.2
    },
    {
-    "mot": "cinq,",
+    "mot": "quatre,",
     "t": 0.861,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 1.681,
+    "t": 1.721,
     "d": 0.2
    },
    {
-    "mot": "irons",
-    "t": 1.801,
+    "mot": "parlerons",
+    "t": 1.781,
     "d": 0.2
    },
    {
-    "mot": "au",
-    "t": 2.121,
+    "mot": "d'",
+    "t": 2.301,
     "d": 0.2
    },
    {
-    "mot": "marché,",
-    "t": 2.201,
+    "mot": "un",
+    "t": 2.421,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 2.601,
+    "mot": "sujet",
+    "t": 2.501,
     "d": 0.2
    },
    {
-    "mot": "apprendre",
-    "t": 3.241,
+    "mot": "plus",
+    "t": 2.781,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 3.621,
+    "mot": "triste",
+    "t": 3.081,
     "d": 0.2
    },
    {
-    "mot": "vendre",
-    "t": 3.801,
+    "mot": "la",
+    "t": 4.161,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 4.221,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.361,
-    "d": 0.2
-   },
-   {
-    "mot": "acheter",
-    "t": 4.461,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 4.741,
-    "d": 0.2
-   },
-   {
-    "mot": "honnêteté.",
-    "t": 4.901,
+    "mot": "séparation.",
+    "t": 4.261,
     "d": 0.2
    }
   ],
@@ -4299,12 +3950,12 @@
    [
     false,
     0,
-    134913
+    121474
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.621,
-  "entendu": "Dans la leçon 35, nous irons au marché pour apprendre à vendre et à acheter avec honnêteté."
+  "duree": 5.061,
+  "entendu": "Dans la leçon 34, nous parlerons d'un sujet plus triste, la séparation."
  },
  {
   "id": "t13p4",
@@ -4344,7 +3995,7 @@
    },
    {
     "mot": "soin",
-    "t": 1.871,
+    "t": 1.891,
     "d": 0.2
    },
    {

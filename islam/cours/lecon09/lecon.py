@@ -1,161 +1,172 @@
-# Leçon 9. Tout vient du livre, avec la page. Choix du propriétaire : premier avis du livre, puis signaler l'autre. Dessins : cours/dessins.js.
-NUMERO, TITRE = 9, "Les cinq prières et leurs heures"
-PLAN = ["Rappel", "Les cinq noms", "Le jour", "Le soir", "Pratique et révision"]
-B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
-C8 = "رِسَالَة, chapitre 8, p. 31. " + B
-C82 = "رِسَالَة, chapitre 8, p. 31-32. " + B
-T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la neuvième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
- ("Bienvenue dans cette neuvième leçon.", .8)]),
-dict(p=0, e=[dict(t="titre", q=0, n="Leçon 9", x="Les cinq prières et leurs heures", s="Lecture guidée de la رِسَالَة, chapitre 8")], d=[
- ("Tu sais maintenant te purifier. Il est temps de parler de la prière.", .5),
- ("Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune.", .9)]),
-dict(p=1, h="Rappel de la leçon 8", e=[
- dict(t="qu", q=1, r=2, x="Que veut dire le mot التَّيَمُّم ?", y="Se purifier avec la terre, sans eau"),
- dict(t="qu", q=3, r=4, x="Combien de fois pose-t-on les mains sur la terre ?", y="Deux fois")],
- s="رِسَالَة, chapitre 6, p. 29", d=[
- ("D'abord, deux questions sur la leçon précédente.", .5),
- ("Que veut dire le mot التَّيَمُّم ?", 4.0), ("Se purifier avec la terre, sans eau.", .8),
- ("Et combien de fois pose-t-on les mains sur la terre ?", 4.0), ("Deux fois.", .9)]),
-dict(p=2, h="Cinq prières, chaque jour", e=[
- dict(t="cit", q=1, a="وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ", f="« Les cinq prières sont d'obligation divine. »")],
- s="رِسَالَة, chapitre 40, p. 120. " + B, d=[
- ("Deuxième partie. Combien y a-t-il de prières dans une journée ?", 0.7),
- ("Il y en a cinq, et elles sont obligatoires pour chaque musulman.", 0.6),
- ("C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.", 0.9)]),
-dict(p=2, h="Chaque prière a son heure", e=[
- dict(t="mot", q=0, a="فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا", f="« … la Salât demeure, pour les croyants, une prescription, à des temps déterminés. »")],
- s="Coran, sourate 4, verset 103. Récitation : Aaqib Azeez. Trad. M. Hamidullah", d=[
- ("Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en entier.", 0.7),
- ("@004103", 1),
- ("As-tu compris ? La prière est obligatoire, et chaque prière se fait à son heure.", 0.9)]),
-dict(p=2, h="Les cinq noms", e=[
- dict(t="lig", q=1, a="الصُّبْح", f="À l'aube"), dict(t="lig", q=2, a="الظُّهْر", f="Au milieu du jour"),
- dict(t="lig", q=3, a="العَصْر", f="L'après-midi"), dict(t="lig", q=4, a="المَغْرِب", f="Au coucher du soleil"), dict(t="lig", q=5, a="العِشَاء", f="La nuit")],
- s=C8, d=[
- ("Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi.", .6),
- ("À l'aube, c'est الصُّبْح.", 3.0), ("Au milieu du jour, c'est الظُّهْر.", 3.0), ("L'après-midi, c'est العَصْر.", 3.0),
- ("Au coucher du soleil, c'est المَغْرِب.", 3.0), ("Et la nuit, c'est العِشَاء.", 3.0)]),
-dict(p=3, h="1. La prière de l'aube", g=[["aube", 1], ["aubeFin", 2]], e=[
- dict(t="geste", q=1, a="فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ", f="Début : « quand l'aurore fend [les ténèbres] en répandant de la lumière à l'extrême Est »"),
- dict(t="pt", q=2, x="Fin : « la clarté brillante qui … accompagne l'apparition du bord du disque solaire »")],
- s=C8, d=[
- ("Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube.", 0.6),
- ("Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. Le temps de la prière commence.", 1),
- ("Il se termine quand il fait bien clair, et que le bord du soleil va se montrer.", 0.8),
- ("Mais le mieux, c'est de prier au début.", 0.9)]),
-dict(p=3, h="Une astuce : regarder l'ombre", g=[["midi", 1], ["ombre1", 3]], e=[
- dict(t="pt", q=1, x="Plante un bâton dans le sol : il fait une ombre"),
- dict(t="pt", q=2, x="Au milieu du jour, l'ombre est très courte"),
- dict(t="pt", q=3, x="Puis le soleil descend, et l'ombre grandit")],
- s="Exemple de la chaîne, pour comprendre l'ombre dont parle la رِسَالَة, chapitre 8, p. 31", d=[
- ("Pour les deux prières suivantes, on regarde l'ombre. Voici un exemple, pour bien comprendre.", 0.5),
- ("Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre.", 0.7),
- ("Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte.", 0.7),
- ("Ensuite, le soleil descend, et l'ombre grandit.", 2.4)]),
-dict(p=3, h="2. La prière du milieu du jour", g=[["midi", 0], ["ombre1", 2]], e=[
- dict(t="geste", q=1, a="إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ", f="Début : « le moment où le soleil décline du milieu du ciel et où l'ombre commence à augmenter »"),
- dict(t="pt", q=2, x="Fin : « le moment où l'ombre de chaque objet devient égale à cet objet »")],
- s=C8, d=[
- ("La deuxième prière est الظُّهْر, la prière du milieu du jour.", 0.5),
- ("Le soleil est tout en haut. Dès qu'il commence à descendre, l'ombre commence à grandir. C'est l'heure de prier.", 0.8),
- ("Ce temps se termine quand l'ombre a grandi de la taille du bâton.", 1.6),
- ("On ne compte donc pas la petite ombre du milieu du jour.", 0.9)]),
-dict(p=3, h="Et en été ?", g=[["midi", 0]], e=[
- dict(t="cit", q=1, f="« En été, il est recommandé de retarder cette prière jusqu'au moment où l'ombre de chaque chose a augmenté d'un quart »"),
- dict(t="pt", q=3, x="Le livre cite aussi d'autres avis")],
- s=C8, d=[
- ("Et en été ?", 0.5),
- ("En été, il est recommandé de prier un peu plus tard, quand l'ombre a grandi d'un quart du bâton.", 0.7),
- ("Un quart, c'est un petit morceau : quatre quarts font un bâton entier.", 0.7),
- ("Il existe aussi d'autres avis sur ce point.", 0.9)]),
-dict(p=3, h="3. La prière de l'après-midi", g=[["ombre1", 0], ["ombre2", 2]], e=[
- dict(t="geste", q=1, a="وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ", f="Début : la fin du temps de la prière précédente"),
- dict(t="pt", q=2, x="Fin : « le moment où l'ombre de chaque objet devient égale à deux fois celui-ci »"),
- dict(t="pt", q=3, x="Un autre avis, celui de Malik : « tant que le soleil ne pâlit pas »")],
- s=C8, d=[
- ("La troisième prière est العَصْر, la prière de l'après-midi.", 0.5),
- ("Son temps commence quand celui de la prière précédente se termine. L'une finit, et l'autre commence.", 0.8),
- ("Il se termine quand l'ombre a grandi de deux fois la taille du bâton.", 1.6),
- ("Il existe un autre avis, celui de مَالِك : ce temps dure tant que le soleil ne pâlit pas. Pâlir, c'est devenir moins brillant.", 0.9)]),
-dict(p=4, h="4. La prière du coucher du soleil", g=[["couchant", 1]], e=[
- dict(t="geste", q=1, a="فَوَقْتُهَا غُرُوبُ الشَّمْسِ", f="« … son temps, c'est le coucher du soleil. »"),
- dict(t="pt", q=2, x="« Quand donc le soleil se cache derrière le voile [de la nuit tombante] cette prière est obligatoire et on ne peut la retarder. »")],
- s=C8, d=[
- ("Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب.", 0.5),
- ("Son temps, c'est le coucher du soleil.", 1.8),
- ("Quand le soleil se cache, cette prière est obligatoire, et on ne la retarde pas. On la fait donc tout de suite.", 0.9)]),
-dict(p=4, h="5. La prière de la nuit", g=[["rouge", 0], ["nuit", 2]], e=[
- dict(t="geste", q=1, a="غَيْبُوبَةُ الشَّفَقِ", f="Début : quand « disparaît la lueur crépusculaire du soir »"),
- dict(t="pt", q=3, x="Jusqu'au « premier tiers de la nuit pour ceux qui veulent la différer en raison d'une occupation ou d'une excuse »"),
- dict(t="pt", q=4, x="« Mais il vaut mieux faire cette prière tout au début de son temps. »")],
- s=C82, d=[
- ("La cinquième prière est العِشَاء, la prière de la nuit.", 0.5),
- ("Après le coucher du soleil, il reste une lueur rouge dans le ciel. Il faut attendre qu'elle disparaisse.", 0.8),
- ("Quand il n'y a plus de rouge, le temps de la prière commence.", 1.6),
- ("Tu as une occupation, ou une excuse ? Tu peux attendre jusqu'à la fin du premier tiers de la nuit. On coupe la nuit en trois parts, et on prend la première.", 0.8),
- ("Mais il vaut mieux prier tout au début.", 0.9)]),
-dict(p=4, h="Avant et après cette prière", e=[
- dict(t="cit", q=0, f="« Il est réprouvable de dormir avant et, après, de s'entretenir de choses qui n'ont point un caractère d'occupation [sérieuse]. »")],
- s="رِسَالَة, chapitre 8, p. 32. " + B, d=[
- ("Encore un conseil pour le soir : ne dors pas avant d'avoir fait cette prière. Ce n'est pas bien vu.", 0.6),
- ("Et après la prière, évite de discuter sans raison sérieuse.", 0.9)]),
+# Leçon 9. Suit le livre passage après passage, dans son ordre, sans rien prendre plus loin. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
+from communs import *
+neuf()
+NUMERO, TITRE = 9, "Quand on n'a pas d'eau"
+PLAN = ["Rappel", "Quand ?", "Les gestes", "Les chaussures", "Pratique et révision"]
+C6, C7 = "رِسَالَة, chapitre 6, p. 29. " + B, "رِسَالَة, chapitre 7, p. 30. " + B
+T = debut(9, "neuvième", "Quand on n'a pas d'eau", "chapitres 6 et 7", [
+ "Pour prier, on se lave avec de l'eau. Mais que faire quand il n'y en a pas, ou quand on est malade ?",
+ "Aujourd'hui, tu vas découvrir deux facilités. La première remplace l'eau. La seconde concerne les chaussures."]) + [
+rappel(9, "رِسَالَة, chapitre 5, p. 28", [
+ ("Que veut dire le mot الغُسْل ?", "Le grand lavage", "Que veut dire le mot الغُسْل ?", "Le grand lavage."),
+ ("Par quel côté du corps commence-t-on ?", "Par le côté droit", "Et par quel côté du corps commence-t-on ?", "Par le côté droit.")]),
+dict(p=2, h="Le mot à retenir", e=[
+ dict(t="mot", q=0, a="التَّيَمُّم", f="se purifier avec la terre, sans eau"), dict(t="rep", q=1)],
+ s="Mot tiré du livre, رِسَالَة, titre du chapitre 6", d=[
+ ("Deuxième partie. Le premier mot de cette leçon est التَّيَمُّم. C'est se purifier avec de la terre propre, quand on ne peut pas utiliser l'eau.", .8),
+ ("Écoute, puis répète : التَّيَمُّم.", 3.0), ("Encore une fois : التَّيَمُّم.", 3.0)]),
+dict(p=2, h="Premier cas : pas d'eau en voyage", e=[
+ dict(t="cit", q=1, a="التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ<br>إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ", f="Il est obligatoire « quand on n'a pas d'eau en voyage et qu'on désespère d'en trouver au moment fixé pour la prière. »")],
+ s=C6, d=[
+ ("Quand peut-on le faire ? Voici le premier cas.", 0.5),
+ ("Tu es en voyage. C'est l'heure de prier, et tu n'as pas d'eau. Tu penses que tu n'en trouveras pas à temps.", 0.7),
+ ("Alors, tu te purifies avec la terre. C'est obligatoire.", 0.9)]),
+dict(p=2, h="Trois autres cas", e=[
+ dict(t="pt", q=1, x="« quand le fidèle ne peut toucher l'eau, en voyage ou en stationnement dans une agglomération, en raison d'une maladie »"),
+ dict(t="pt", q=2, x="« quand, bien que malade, il peut toucher l'eau mais ne trouve personne pour la lui donner »"),
+ dict(t="pt", q=3, x="« le voyageur qui a de l'eau à sa portée, mais qui ne peut y accéder par crainte des brigands ou des bêtes fauves »")],
+ s=C6, d=[
+ ("Parfois, il y a de l'eau, mais tu ne peux pas l'utiliser. Il y a trois cas.", 0.5),
+ ("Tu es malade, et tu ne peux pas toucher l'eau. En voyage ou chez toi, c'est la même règle.", 0.7),
+ ("Ou bien tu es malade, tu peux toucher l'eau, mais il n'y a personne pour te la donner.", 0.7),
+ ("Ou bien tu voyages, et il y a de l'eau tout près. Mais tu as peur des voleurs, ou des animaux sauvages.", 0.9)]),
+dict(p=2, h="Faut-il attendre l'eau ?", e=[
+ dict(t="lig", q=1, a="آخِرِهِ", f="« certain qu'il trouvera de l'eau »", s="« il attendra jusqu'à la fin de ce temps »"),
+ dict(t="lig", q=2, a="أَوَّلِهِ", f="« s'il désespère de trouver de l'eau »", s="« dès le commencement du moment de la prière »"),
+ dict(t="lig", q=3, a="وَسَطِهِ", f="« S'il ignore s'il trouvera de l'eau »", s="« au milieu de la période fixée pour la prière »")],
+ s=C6, d=[
+ ("Tu es en voyage. Faut-il attendre de trouver de l'eau ? Cela dépend.", 0.6),
+ ("Tu es sûr d'en trouver à temps ? Alors, tu attends, jusqu'à la fin du temps de la prière.", 0.7),
+ ("Tu penses que tu n'en trouveras pas ? Alors, n'attends pas : purifie-toi avec la terre dès le début.", 0.7),
+ ("Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière. C'est pareil si tu espères arriver à l'eau, mais que tu as peur d'arriver trop tard.", 0.9)]),
+dict(p=2, h="Qui doit recommencer sa prière ?", e=[
+ dict(t="pt", q=1, x="« le malade qui n'aura trouvé personne pour lui donner de l'eau »"),
+ dict(t="pt", q=2, x="« celui qui a été retenu par la crainte des bêtes fauves et autres »"),
+ dict(t="pt", q=3, x="« le voyageur qui craignait de ne pas arriver à l'eau en temps voulu, tout en espérant y arriver à temps »"),
+ dict(t="pt", q=4, x="« Seuls ceux-là sont tenus de recommencer la prière. »")],
+ s="رِسَالَة, chapitre 6, p. 29. " + B, d=[
+ ("Parfois, on a déjà prié sans eau, et on trouve de l'eau avant la fin du temps de la prière. Trois personnes recommencent alors leur prière.", 0.5),
+ ("Le malade qui n'avait personne pour lui donner de l'eau.", 0.6),
+ ("Celui qui avait peur des animaux sauvages, ou d'un autre danger.", 0.6),
+ ("Et le voyageur qui espérait arriver à l'eau, mais qui craignait de ne pas y arriver à temps.", 0.6),
+ ("Les autres n'ont rien à refaire.", 0.9)]),
+dict(p=2, h="Pour combien de prières ?", e=[
+ dict(t="pt", q=1, x="« Aucune des personnes ci-dessus énumérées ne peut faire deux prières avec un seul … »"),
+ dict(t="pt", q=2, x="« sauf le malade qui ne peut toucher l'eau en raison d'un mal corporel persistant »"),
+ dict(t="pt", q=3, x="Un autre avis : ce malade aussi le refait « pour chaque prière »"),
+ dict(t="pt", q=4, x="« d'après Mâlik, … celui qui se rappelle des prières omises … peut les faire »")],
+ s=C6, d=[
+ ("Peut-on faire deux prières de suite, sans refaire ces gestes ?", 0.6),
+ ("Non. On les refait pour chaque prière.", 0.7),
+ ("Il y a une exception : le malade qui ne peut pas toucher l'eau, quand son mal dure encore à la prière suivante.", 0.7),
+ ("Mais il existe un autre avis : même ce malade refait les gestes pour chaque prière.", 0.7),
+ ("Et les prières oubliées ? D'après مَالِك, on peut les rattraper toutes après une seule fois.", 0.9)]),
+dict(p=3, h="Avec quoi ?", g=[["sol", 0]], e=[
+ dict(t="geste", q=1, a="مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ", f="« C'est ce qui apparaît à la surface du sol : terre, sable, pierre ou terrain salin »"),
+ dict(t="pt", q=2, x="Cette terre est pure, c'est-à-dire propre")],
+ s=C6, d=[
+ ("Troisième partie : les gestes. Et d'abord, avec quoi ?", 0.6),
+ ("Avec ce qu'il y a à la surface du sol : de la terre, du sable, de la pierre, ou un sol où il y a du sel.", 0.7),
+ ("Mais attention : cette terre doit être propre.", 0.9)]),
+dict(p=3, h="1. Les mains sur la terre", g=[["sol", 0], ["secouer", 2]], e=[
+ dict(t="geste", q=1, a="يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="« Le fidèle posera les mains sur le sol »"),
+ dict(t="pt", q=2, x="« si quelque chose adhère à celles-ci, il les secouera légèrement »")],
+ s=C6, d=[
+ ("Avant tout, il y a l'intention, dans ton cœur. Tu t'en souviens ? Aucun acte ne vaut sans elle.", 0.6),
+ ("Premier geste : pose tes mains sur le sol.", 1),
+ ("S'il reste de la poussière dessus, secoue-les légèrement.", 1.6)]),
+dict(p=3, h="2. Le visage", g=[["visageS", 0]], e=[
+ dict(t="geste", q=0, a="ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا", f="« puis il se les passera sur tout le visage en frottant légèrement »")],
+ s=C6, d=[
+ ("Deuxième geste : le visage. Passe tes mains sur tout ton visage, en frottant légèrement.", 1.8)]),
+dict(p=3, h="3. Les mains sur la terre, encore", g=[["sol", 0]], e=[
+ dict(t="geste", q=0, a="ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ", f="« puis il les posera à nouveau sur le sol »")],
+ s=C6, d=[
+ ("Troisième geste : pose encore tes mains sur le sol. Cette fois, c'est pour les bras.", 1.6)]),
+dict(p=3, h="4. Le bras droit : le dessus", g=[["avDos", 0]], e=[
+ dict(t="geste", q=1, a="فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ", f="La main gauche passe sur le bras droit."),
+ dict(t="pt", q=2, x="« il passera ses doigts sur le dos de la main et sur l'avant-bras … et il devra prolonger ce geste jusqu'au coude »")],
+ s=C6, d=[
+ ("Quatrième geste : le bras droit. Regarde bien le dessin.", 0.5),
+ ("Avec ta main gauche, commence au bout des doigts de ta main droite.", 0.7),
+ ("Passe sur le dos de la main, puis sur l'avant-bras, jusqu'au coude. L'avant-bras, c'est la partie du bras entre la main et le coude.", 1.4)]),
+dict(p=3, h="4. Le bras droit : l'intérieur", g=[["avDed", 0], ["pouce", 1]], e=[
+ dict(t="pt", q=0, x="« Puis il saisira avec la main la face interne de l'avant-bras à partir du pli du coude et glissera ainsi jusqu'au poignet »"),
+ dict(t="pt", q=1, x="« Puis il se passera la face interne du pouce gauche sur la face externe du pouce droit. »")],
+ s="رِسَالَة, chapitre 6, p. 29-30. " + B, d=[
+ ("Puis passe à l'intérieur du bras. Reviens du pli du coude jusqu'au poignet.", 1),
+ ("Et passe l'intérieur de ton pouce gauche sur le dessus de ton pouce droit.", 1.6)]),
+dict(p=3, h="5. Le bras gauche, puis les paumes", g=[["avG", 0], ["paumes", 1]], e=[
+ dict(t="geste", q=0, a="ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا", f="« Il fera les mêmes opérations pour la main gauche avec la main droite. »"),
+ dict(t="pt", q=1, x="« Ayant atteint le poignet, il se frottera le creux de la main droite avec le creux de la main gauche jusqu'aux extrémités des doigts. »")],
+ s="رِسَالَة, chapitre 6, p. 30. " + B, d=[
+ ("Cinquième geste : le bras gauche. Avec ta main droite, fais la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet.", 1),
+ ("Pour finir, frotte tes deux paumes l'une contre l'autre, jusqu'au bout des doigts. La paume, c'est le creux de la main.", 1.4)]),
+dict(p=3, h="C'est trop difficile ?", e=[
+ dict(t="cit", q=1, a="كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ<br>وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ", f="« … comme cela lui est le plus commode, pourvu que le frottement porte sur toutes les parties prescrites, cela serait valable et suffisant. »")],
+ s="رِسَالَة, chapitre 6, p. 30. " + B, d=[
+ ("Tu trouves cela difficile à retenir ? Rassure-toi.", 0.5),
+ ("Tu peux aussi passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme c'est le plus facile pour toi.", 0.7),
+ ("Il y a une seule condition : ne rien oublier, des doigts jusqu'aux coudes.", 0.9)]),
+dict(p=3, h="Il remplace aussi le grand lavage", e=[
+ dict(t="pt", q=1, x="Quand ils « ne trouvent pas d'eau pour la purification par lavage », ils font ces gestes « et pourront prier »"),
+ dict(t="pt", q=2, x="« Mais, s'ils trouvent ensuite de l'eau, ils se purifieront par lavage et ne recommenceront pas les prières déjà faites. »"),
+ dict(t="pt", q=3, x="« Il devra attendre de trouver de l'eau en quantité »")],
+ s="رِسَالَة, chapitre 6, p. 30. " + B, d=[
+ ("Et ceux qui doivent faire le grand lavage de la leçon huit, après l'intimité ou après les règles ?", 0.5),
+ ("S'ils ne trouvent pas d'eau, ils font les mêmes gestes, et ils peuvent prier.", 0.7),
+ ("Et si l'eau arrive plus tard ? Alors, ils font le grand lavage. Mais ils ne refont pas les prières déjà faites.", 0.7),
+ ("Une femme s'est purifiée avec la terre après ses règles, ou après un accouchement ? Son mari et elle attendent d'avoir assez d'eau avant toute relation intime.", 0.9)]),
+dict(p=4, h="Une facilité pour les pieds", e=[
+ dict(t="mot", q=0, a="الخُفّ", f="une chaussure en cuir, qui couvre le pied et les chevilles"), dict(t="rep", q=1)],
+ s="Mot tiré du livre, رِسَالَة, titre du chapitre 7. Définition donnée par la chaîne", d=[
+ ("Quatrième partie : les chaussures. Voici un nouveau mot : الخُفّ. C'est une chaussure en cuir, qui couvre le pied et les chevilles.", 0.8),
+ ("Écoute, puis répète : الخُفّ.", 3),
+ ("Pendant l'ablution, tu peux passer tes mains mouillées dessus, au lieu de laver tes pieds. C'est une facilité.", 0.9)]),
+dict(p=4, h="À quelle condition ?", e=[
+ dict(t="cit", q=1, a="فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا", f="« Le fidèle peut passer la main sur ses chaussures pour les humecter » … « à la condition qu'il ne se soit pas [préalablement] déchaussé »"),
+ dict(t="pt", q=1, x="« quand il se sera chaussé après s'être lavé les pieds au cours d'ablutions rendant la prière valable »")],
+ s=C7, d=[
+ ("Mais il y a une condition.", 0.5),
+ ("D'abord, tu fais une ablution complète, et tu laves tes pieds. Ensuite, tu mets ces chaussures.", 0.7),
+ ("Depuis, tu ne les as pas enlevées ? Alors, tu peux passer tes mains mouillées dessus, chez toi comme en voyage.", 0.9)]),
+dict(p=4, h="Le geste, avec les mains mouillées", g=[["khuffD", 0], ["khuffG", 3]], e=[
+ dict(t="pt", q=1, x="« … sa main droite sur la partie supérieure de la chaussure, à partir de l'extrémité des orteils. Il placera sa main gauche par-dessous et fera ainsi glisser les mains jusqu'aux chevilles »"),
+ dict(t="pt", q=3, x="« Il fera de même pour la chaussure du pied gauche en mettant sa main gauche par-dessus et sa main droite par-dessous. »")],
+ s=C7, d=[
+ ("Voici le geste. On commence par le pied droit.", 0.5),
+ ("Pose ta main droite sur le dessus de la chaussure, au bout des orteils, et ta main gauche en dessous. Les orteils, ce sont les doigts de pied.", 0.7),
+ ("Fais glisser tes deux mains jusqu'aux chevilles.", 1),
+ ("Pour le pied gauche, c'est l'inverse : la main gauche au-dessus, et la main droite en dessous.", 1.6)]),
+dict(p=4, h="Une chaussure propre", e=[
+ dict(t="pt", q=0, x="« … il ne passera pas la main sur la terre qui pourrait se trouver sous sa chaussure, ou sur le crottin d'une bête de somme. Il devra au préalable enlever cela en frottant ou en le lavant. »"),
+ dict(t="pt", q=1, x="Un autre avis pour le dessous : « en commençant aux chevilles pour aboutir aux extrémités des orteils »")],
+ s="رِسَالَة, chapitre 7, p. 30-31. " + B, d=[
+ ("Et si la chaussure est sale en dessous ? Nettoie-la avant, en la frottant ou en la lavant.", 0.7),
+ ("Pour le dessous, il existe aussi un autre avis : on va des chevilles jusqu'au bout des orteils.", 0.7),
+ ("Attention, je te parle ici de cette chaussure en cuir. Pour tes chaussures de tous les jours, pose la question à un imam.", 0.9)]),
 dict(p=5, h="On recommence ensemble", e=[
- dict(t="gril", q=0, m=[["aube", 1, 0, "L'aube"], ["midi", 2, 0, "Milieu du jour"], ["ombre1", 3, 0, "L'après-midi"], ["couchant", 4, 0, "Coucher du soleil"], ["nuit", 5, 0, "La nuit"]])],
- s="رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne", d=[
- ("Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi.", .8),
- ("C'est l'aube : الصُّبْح.", 3.0), ("C'est le milieu du jour : الظُّهْر.", 3.0), ("C'est l'après-midi : العَصْر.", 3.0),
- ("C'est le coucher du soleil : المَغْرِب.", 3.0), ("C'est la nuit : العِشَاء.", 3.0)]),
-dict(p=5, h="Dans la vie de tous les jours", e=[
- dict(t="pt", q=1, x="Beaucoup de mosquées donnent un calendrier avec les heures de prière"),
- dict(t="pt", q=2, x="Les heures changent un peu chaque jour, car elles suivent le soleil")],
- s="Conseil pratique de la chaîne, qui ne vient pas du livre", d=[
- ("Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi.", .5),
- ("Beaucoup de mosquées donnent un calendrier, avec les heures de prière de ta ville.", .7),
- ("Ces heures changent un peu chaque jour, car elles suivent le soleil. Maintenant, tu sais pourquoi.", .9)]),
-dict(p=5, h="Vérifions", e=[
- dict(t="qu", q=1, r=2, x="Combien y a-t-il de prières obligatoires par jour ?", y="Cinq"),
- dict(t="qu", q=3, r=4, x="Comment s'appelle la prière de l'aube ?", y="الصُّبْح"),
- dict(t="qu", q=5, r=6, x="Quelle prière fait-on au coucher du soleil ?", y="المَغْرِب")],
- s="Réponses : رِسَالَة, chapitre 8, p. 31, et chapitre 40, p. 120", d=[
- ("Terminons par trois questions.", .5),
- ("Première question. Combien y a-t-il de prières obligatoires par jour ?", 4.0), ("Cinq.", .8),
- ("Deuxième question. Comment s'appelle la prière de l'aube ?", 4.0), ("C'est الصُّبْح.", .8),
- ("Troisième question. Quelle prière fait-on au coucher du soleil ?", 4.0), ("C'est المَغْرِب.", .9)]),
-dict(p=5, h="Pour la prochaine fois", e=[
- dict(t="pt", q=1, x="Apprendre les cinq noms, dans l'ordre"),
- dict(t="pt", q=2, x="Regarder le ciel à l'aube, au milieu du jour et au coucher du soleil"),
- dict(t="suite", q=3, n="Leçon 10", x="Chapitre 9 : l'appel à la prière")],
- s="رِسَالَة, chapitres 8 et 9, p. 31-32. " + B, d=[
- ("Pour la prochaine fois, voici ton travail.", .4),
- ("Apprends les cinq noms, dans l'ordre.", .5),
- ("Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil.", .6),
- ("Dans la leçon dix, tu apprendras l'appel à la prière.", .6),
- ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
+ dict(t="gril", q=0, m=[["sol", 1, 0, "Les mains au sol"], ["secouer", 2, 0, "Secouer un peu"], ["visageS", 3, 0, "Le visage"], ["sol", 4, 0, "Les mains au sol"], ["avDos", 5, 0, "Bras droit"], ["avG", 6, 0, "Bras gauche"], ["paumes", 7, 0, "Les paumes"]])],
+ s="رِسَالَة, chapitre 6, p. 29-30. Visage et mains : dessins de la chaîne", d=[
+ ("Cinquième partie. Reprenons les gestes sans eau, dans l'ordre.", .8),
+ ("Je pose mes mains sur la terre.", 1.4), ("Je les secoue un peu.", 1.4), ("Je les passe sur tout mon visage.", 1.6),
+ ("Je pose à nouveau mes mains sur la terre.", 1.4), ("Le bras droit, jusqu'au coude.", 1.6), ("Le bras gauche, jusqu'au coude.", 1.6), ("Et je frotte mes deux paumes.", 1.8)]),
 ]
-# Contrôlé lettre pour lettre par outils/verifier_sources.py
-SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
+T += fin(9, 5, "رِسَالَة, chapitre 6, p. 29-30", [
+ ("Que veut dire le mot التَّيَمُّم ?", "Se purifier avec la terre, sans eau", "Que veut dire le mot التَّيَمُّم ?", "Se purifier avec la terre, sans eau."),
+ ("Combien de fois pose-t-on les mains sur la terre ?", "Deux fois", "Combien de fois pose-t-on les mains sur la terre ?", "Deux fois."),
+ ("Quelles parties du corps essuie-t-on ?", "Le visage, puis les bras jusqu'aux coudes", "Quelles parties du corps essuie-t-on ?", "Le visage, puis les bras, jusqu'aux coudes.")], [
+ ("Revoir les gestes, avec les dessins", "Regarde encore une fois les gestes, avec les dessins."),
+ ("Retenir le mot التَّيَمُّم", "Et retiens le mot التَّيَمُّم.")],
+ ("Chapitre 8 : les cinq prières et leurs heures", "Dans la leçon dix, nous verrons les cinq prières, et leurs heures."), "رِسَالَة, chapitres 6 à 8, p. 29-31")
 
-**Risâla, chapitre 8**
-> فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ
-> إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ
-> وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ
-> فَوَقْتُهَا غُرُوبُ الشَّمْسِ
-> غَيْبُوبَةُ الشَّفَقِ
+SOURCES = sources("chapitre 6", ["التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ", "مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ", "يَضْرِبُ بِيَدَيْهِ الأَرْضَ", "ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا", "ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ", "ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا", "كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ"]) + """
 
-**Risâla, chapitre 40**
-> وَالصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ
-
-**Coran 4:103** (traduction Hamidullah ; récitation entière du verset)
-> فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا'''
-RELECTEUR = '''- **À vérifier en priorité** : le début et la fin de chaque heure. La leçon donne l'heure « de choix » que décrit le chapitre ; elle ne parle pas de l'heure « de nécessité » (ضَرُورِي), qui n'est pas dans ce chapitre. Faut-il l'ajouter ?
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ? « La prière de l'après-midi » pour العَصْر est de nous : la traduction garde le mot arabe.
-- L'ombre : la leçon dit « l'ombre a grandi d'une fois, puis de deux fois, la taille du bâton, à partir de l'ombre de midi » (مِثْلَهُ, مِثْلَيْهِ بَعْدَ ظِلِّ نِصْفِ النَّهَارِ). Est-ce assez clair ?
-- En été : le livre dit que l'ombre augmente « d'un quart » de chaque chose, dans le texte arabe ; la traduction dit un quart de l'ombre de midi. La leçon suit l'arabe (un quart du bâton).
-- Pour العَصْر, un autre avis du livre (regarder le soleil debout, sans baisser la tête) n'est pas détaillé.
-- « Prière du milieu » : le livre dit que c'est celle de l'aube pour les gens de Médine. La leçon ne le dit pas. Faut-il l'ajouter ?
-- Dans les mosquées, le livre permet de retarder un peu la prière de la nuit pour attendre les gens. La leçon ne le dit pas.
-- « Que Dieu les demande à chaque musulman » : le livre fixe ailleurs l'âge et les conditions. Faut-il préciser ?
-- Le tableau « Dans la vie de tous les jours » est de nous, et il est signalé comme tel à l'écran.
-- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''
+**Risâla, chapitre 7**
+> فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا"""
+RELECTEUR = """- **À vérifier en priorité, car c'est de la pratique** : l'ordre des gestes et le sens des mains. Le découpage en cinq gestes est de nous ; l'ordre est celui du livre.
+- « يَضْرِبُ » veut dire « frapper » ; la traduction du livre dit « poser les mains sur le sol ». La leçon suit la traduction. Convient-il ?
+- La traduction inverse les mains au début (« sa main droite sur sa main gauche ») ; l'arabe dit que la gauche essuie la droite. La leçon suit l'arabe.
+- L'intention vient du chapitre 1 : le chapitre 6 ne la répète pas. Est-elle bien placée ?
+- Le malade et les deux prières : le livre précise « un malade résidant » (مُقِيم). La leçon ne le dit pas.
+- La définition du الخُفّ (chaussure en cuir couvrant les chevilles) n'est pas dans le chapitre : elle est de nous. Est-elle juste ? La leçon renvoie à un imam pour les chaussures d'aujourd'hui.""" + REGLES

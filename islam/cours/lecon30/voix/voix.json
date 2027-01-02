@@ -45,32 +45,37 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trentième leçon.",
+  "texte": "Bienvenue dans cette vingt-neuvième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.114,
+    "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.574,
+    "t": 0.543,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.754,
+    "t": 0.723,
     "d": 0.2
    },
    {
-    "mot": "trentième",
-    "t": 1.004,
+    "mot": "vingt",
+    "t": 0.973,
+    "d": 0.2
+   },
+   {
+    "mot": "neuvième",
+    "t": 1.223,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.494,
+    "t": 1.683,
     "d": 0.2
    }
   ],
@@ -78,18 +83,191 @@
    [
     false,
     0,
-    44984
+    55177
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.874,
-  "entendu": "Bienvenue dans cette 30ème leçon."
+  "duree": 2.299,
+  "entendu": "Bienvenue dans cette 29ème leçon."
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Le pèlerin est prêt. Il arrive enfin devant la Ka'ba, la maison que l'on a construite pour adorer اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "texte": "Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Chaque",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "année,",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.006,
+    "d": 0.2
+   },
+   {
+    "mot": "gens",
+    "t": 1.406,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.586,
+    "d": 0.2
+   },
+   {
+    "mot": "monde",
+    "t": 1.706,
+    "d": 0.2
+   },
+   {
+    "mot": "entier",
+    "t": 1.906,
+    "d": 0.2
+   },
+   {
+    "mot": "arrivent",
+    "t": 2.446,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.006,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 3.126,
+    "d": 0.2
+   },
+   {
+    "mot": "Mecque.",
+    "t": 3.376,
+    "d": 0.2
+   },
+   {
+    "mot": "Ils",
+    "t": 4.126,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.366,
+    "d": 0.2
+   },
+   {
+    "mot": "parlent",
+    "t": 4.486,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.726,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.866,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 4.946,
+    "d": 0.2
+   },
+   {
+    "mot": "langue,",
+    "t": 5.106,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 5.666,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 6.026,
+    "d": 0.2
+   },
+   {
+    "mot": "disent",
+    "t": 6.186,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 6.426,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.626,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 6.806,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 6.966,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 7.286,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 7.836,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 8.388,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 9.202,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    186861
+   ],
+   [
+    true,
+    188061,
+    200119
+   ],
+   [
+    true,
+    201319,
+    240364
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 10.015,
+  "entendu": "Chaque année, des gens du monde entier arrivent à la Mec. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à… Allah subhanahu wa ta'al !"
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour.",
+  "silence": 0.9,
   "mots": [
    {
     "mot": "Le",
@@ -97,113 +275,93 @@
     "d": 0.2
    },
    {
-    "mot": "pèlerin",
+    "mot": "pèlerinage",
     "t": 0.153,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.533,
+    "mot": "demande",
+    "t": 0.813,
     "d": 0.2
    },
    {
-    "mot": "prêt.",
-    "t": 0.773,
+    "mot": "deux",
+    "t": 1.133,
     "d": 0.2
    },
    {
-    "mot": "Il",
-    "t": 1.773,
+    "mot": "leçons.",
+    "t": 1.493,
     "d": 0.2
    },
    {
-    "mot": "arrive",
-    "t": 1.893,
+    "mot": "Aujourd'",
+    "t": 2.333,
     "d": 0.2
    },
    {
-    "mot": "enfin",
-    "t": 2.153,
-    "d": 0.2
-   },
-   {
-    "mot": "devant",
-    "t": 2.453,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.673,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 2.923,
-    "d": 0.2
-   },
-   {
-    "mot": "ba,",
-    "t": 3.173,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.633,
-    "d": 0.2
-   },
-   {
-    "mot": "maison",
-    "t": 3.733,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 4.013,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.213,
+    "mot": "hui,",
+    "t": 2.533,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 4.313,
+    "t": 3.213,
     "d": 0.2
    },
    {
-    "mot": "a",
-    "t": 4.353,
+    "mot": "se",
+    "t": 3.353,
     "d": 0.2
    },
    {
-    "mot": "construite",
-    "t": 4.473,
+    "mot": "prépare.",
+    "t": 3.513,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 4.953,
+    "mot": "La",
+    "t": 4.833,
     "d": 0.2
    },
    {
-    "mot": "adorer",
-    "t": 5.113,
+    "mot": "prochaine",
+    "t": 5.013,
     "d": 0.2
    },
    {
-    "mot": "اللَّه",
-    "t": 6.033,
+    "mot": "fois,",
+    "t": 5.273,
     "d": 0.2
    },
    {
-    "mot": "سُبْحَانَهُ",
-    "t": 6.585,
+    "mot": "on",
+    "t": 6.013,
     "d": 0.2
    },
    {
-    "mot": "وَتَعَالَى",
-    "t": 7.402,
+    "mot": "y",
+    "t": 6.073,
+    "d": 0.2
+   },
+   {
+    "mot": "va,",
+    "t": 6.193,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 6.773,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 6.953,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 7.173,
     "d": 0.2
    }
   ],
@@ -211,65 +369,12 @@
    [
     false,
     0,
-    143589
-   ],
-   [
-    true,
-    144789,
-    156847
-   ],
-   [
-    true,
-    158047,
-    197228
+    181761
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.218,
-  "entendu": "Le pèlerin est prêt. Il arrive enfin devant la caba, la maison que l'on a construite pour adorer. Allah subhanahu wa ta'al."
- },
- {
-  "id": "t01p1",
-  "scene": 1,
-  "texte": "Suivons-le, étape par étape.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Suivons",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le,",
-    "t": 0.472,
-    "d": 0.2
-   },
-   {
-    "mot": "étape",
-    "t": 0.652,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 1.532,
-    "d": 0.2
-   },
-   {
-    "mot": "étape.",
-    "t": 1.772,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    53576
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.232,
-  "entendu": "Suivons-le, étape par étape."
+  "duree": 7.573,
+  "entendu": "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour."
  },
  {
   "id": "t02p0",
@@ -332,1169 +437,72 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Comment s'appelle l'état du pèlerin ?",
+  "texte": "La zakat de la fin du jeûne, pour qui la donne-t-on ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Comment",
+    "mot": "La",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "s'",
-    "t": 0.22,
-    "d": 0.2
-   },
-   {
-    "mot": "appelle",
-    "t": 0.44,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.68,
-    "d": 0.2
-   },
-   {
-    "mot": "état",
-    "t": 0.86,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 1.1,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 1.24,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    45824
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.909,
-  "entendu": "Comment s'appelle l'état du pèlerin ?"
- },
- {
-  "id": "t02p2",
-  "scene": 2,
-  "texte": "C'est الإِحْرَام.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.194,
-    "d": 0.2
-   },
-   {
-    "mot": "الإِحْرَام",
-    "t": 0.481,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    10339
-   ],
-   [
-    true,
-    11539,
-    32785
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.366,
-  "entendu": "C'est l'Ihram !"
- },
- {
-  "id": "t02p3",
-  "scene": 2,
-  "texte": "Dans cet état, peut-on se parfumer ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "cet",
-    "t": 0.147,
-    "d": 0.2
-   },
-   {
-    "mot": "état,",
-    "t": 0.347,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 1.087,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.167,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.327,
-    "d": 0.2
-   },
-   {
-    "mot": "parfumer",
-    "t": 1.447,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    49607
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.067,
-  "entendu": "Dans cet état, peut-on se parfumer ?"
- },
- {
-  "id": "t02p4",
-  "scene": 2,
-  "texte": "Non.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Non.",
-    "t": 0.0,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    8497
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.354,
-  "entendu": "non"
- },
- {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.524,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.964,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 2.144,
-    "d": 0.2
-   },
-   {
-    "mot": "entre",
-    "t": 2.504,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.964,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.164,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée,",
-    "t": 3.304,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.824,
-    "d": 0.2
-   },
-   {
-    "mot": "va",
-    "t": 4.364,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 4.524,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.724,
-    "d": 0.2
-   },
-   {
-    "mot": "pierre",
-    "t": 4.864,
-    "d": 0.2
-   },
-   {
-    "mot": "noire,",
-    "t": 5.164,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 5.624,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 6.144,
-    "d": 0.2
-   },
-   {
-    "mot": "coin",
-    "t": 6.384,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 6.624,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 6.804,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 7.054,
-    "d": 0.2
-   },
-   {
-    "mot": "ba.",
-    "t": 7.304,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    176247
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.344,
-  "entendu": "deuxième partie. Le pèlerin entre dans la mosquée et va vers la pierre noire dans un coin de la caba."
- },
- {
-  "id": "t03p1",
-  "scene": 3,
-  "texte": "S'il le peut, il l'embrasse, ou il la touche. Puis il tourne sept fois autour de la Ka'ba, qui reste à sa gauche.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "S'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.172,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.252,
-    "d": 0.2
-   },
-   {
-    "mot": "peut,",
-    "t": 0.432,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.152,
-    "d": 0.2
-   },
-   {
-    "mot": "embrasse,",
-    "t": 1.312,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 1.732,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.952,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.072,
-    "d": 0.2
-   },
-   {
-    "mot": "touche.",
-    "t": 2.232,
-    "d": 0.2
-   },
-   {
-    "mot": "Puis",
-    "t": 3.112,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.352,
-    "d": 0.2
-   },
-   {
-    "mot": "tourne",
-    "t": 3.552,
-    "d": 0.2
-   },
-   {
-    "mot": "sept",
-    "t": 3.802,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 4.112,
-    "d": 0.2
-   },
-   {
-    "mot": "autour",
-    "t": 4.412,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.652,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.852,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 5.102,
-    "d": 0.2
-   },
-   {
-    "mot": "ba,",
-    "t": 5.352,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 5.352,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 5.652,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.872,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 6.012,
-    "d": 0.2
-   },
-   {
-    "mot": "gauche.",
-    "t": 6.112,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    172612
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.192,
-  "entendu": "S'il le peut, il l'embrasse ou il la touche, puis il tourne cette fois autour de la caba qui reste à sa gauche."
- },
- {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit : اللَّهُ أَكْبَرُ.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "S'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.15,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.23,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.33,
-    "d": 0.2
-   },
-   {
-    "mot": "trop",
-    "t": 0.37,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.49,
-    "d": 0.2
-   },
-   {
-    "mot": "monde,",
-    "t": 0.61,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.97,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.03,
-    "d": 0.2
-   },
-   {
-    "mot": "pousse",
-    "t": 1.13,
-    "d": 0.2
-   },
-   {
-    "mot": "personne.",
-    "t": 1.29,
-    "d": 0.2
-   },
-   {
-    "mot": "À",
-    "t": 2.43,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 2.55,
-    "d": 0.2
-   },
-   {
-    "mot": "passage,",
-    "t": 2.75,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.43,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 3.51,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 4.13,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 4.574,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    91927
-   ],
-   [
-    true,
-    99127,
-    120443
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.018,
-  "entendu": "S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit. Allahu akbar"
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "À la fin, il prie deux tours.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.133,
-    "d": 0.2
-   },
-   {
-    "mot": "fin,",
-    "t": 0.213,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.893,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 1.143,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.313,
-    "d": 0.2
-   },
-   {
-    "mot": "tours.",
-    "t": 1.513,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    47826
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.993,
-  "entendu": "A la fin, il prit deux tours."
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Ensuite, il va à Safa, une petite colline. Il s'arrête, et il demande à Dieu ce qu'il veut.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Ensuite,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.865,
-    "d": 0.2
-   },
-   {
-    "mot": "va",
-    "t": 1.225,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.405,
-    "d": 0.2
-   },
-   {
-    "mot": "Safa,",
-    "t": 1.655,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.065,
-    "d": 0.2
-   },
-   {
-    "mot": "petite",
-    "t": 2.205,
-    "d": 0.2
-   },
-   {
-    "mot": "colline.",
-    "t": 2.445,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.425,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 3.505,
-    "d": 0.2
-   },
-   {
-    "mot": "arrête,",
-    "t": 3.685,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.025,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 4.445,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 4.545,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.845,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 5.005,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 5.225,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 5.445,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.585,
-    "d": 0.2
-   },
-   {
-    "mot": "veut.",
-    "t": 5.645,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    143157
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.965,
-  "entendu": "Ensuite, il va à sa fa à une petite colline, il s'arrête et il demande à Dieu ce qu'il veut."
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Puis il marche jusqu'à Marwa, l'autre colline, et il fait la même chose.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Puis",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.23,
-    "d": 0.2
-   },
-   {
-    "mot": "marche",
-    "t": 0.55,
-    "d": 0.2
-   },
-   {
-    "mot": "jusqu'",
-    "t": 0.81,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.07,
-    "d": 0.2
-   },
-   {
-    "mot": "Marwa,",
-    "t": 1.32,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.89,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 1.95,
-    "d": 0.2
-   },
-   {
-    "mot": "colline,",
-    "t": 2.09,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.93,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.09,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 3.21,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.37,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 3.49,
-    "d": 0.2
-   },
-   {
-    "mot": "chose.",
-    "t": 3.63,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    101885
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.245,
-  "entendu": "Puis il marche jusqu'à Marois, l'autre colline, et il fait la même chose."
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Il fait sept trajets. Le premier commence à Safa, le dernier finit à Marwa.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.151,
-    "d": 0.2
-   },
-   {
-    "mot": "sept",
-    "t": 0.391,
-    "d": 0.2
-   },
-   {
-    "mot": "trajets.",
-    "t": 0.711,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.891,
-    "d": 0.2
-   },
-   {
-    "mot": "premier",
-    "t": 1.951,
-    "d": 0.2
-   },
-   {
-    "mot": "commence",
-    "t": 2.251,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.531,
-    "d": 0.2
-   },
-   {
-    "mot": "Safa,",
-    "t": 2.781,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.571,
-    "d": 0.2
-   },
-   {
-    "mot": "dernier",
-    "t": 3.671,
-    "d": 0.2
-   },
-   {
-    "mot": "finit",
-    "t": 4.031,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.371,
-    "d": 0.2
-   },
-   {
-    "mot": "Marwa.",
-    "t": 4.621,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    120253
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.011,
-  "entendu": "Il fait sept trajets. Le premier commence à sa fa, le dernier finit à Marois."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.081,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.481,
-    "d": 0.2
-   },
-   {
-    "mot": "Voici",
-    "t": 1.261,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.541,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 1.641,
-    "d": 0.2
-   },
-   {
-    "mot": "voyage.",
-    "t": 1.821,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.801,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 2.901,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 3.081,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 3.241,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.421,
-    "d": 0.2
-   },
-   {
-    "mot": "mois",
-    "t": 3.621,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.821,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerinage.",
-    "t": 3.961,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    116179
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.841,
-  "entendu": "Troisième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Le huit du mois, tout le monde part à Mina, et y passe la nuit.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "huit",
+    "mot": "zakat",
     "t": 0.25,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 0.437,
-    "d": 0.2
-   },
-   {
-    "mot": "mois,",
-    "t": 0.557,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 0.957,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.057,
-    "d": 0.2
-   },
-   {
-    "mot": "monde",
-    "t": 1.177,
-    "d": 0.2
-   },
-   {
-    "mot": "part",
-    "t": 1.357,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.597,
-    "d": 0.2
-   },
-   {
-    "mot": "Mina,",
-    "t": 1.777,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.937,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 2.187,
-    "d": 0.2
-   },
-   {
-    "mot": "passe",
-    "t": 2.537,
+    "mot": "de",
+    "t": 0.651,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.777,
+    "t": 0.831,
     "d": 0.2
    },
    {
-    "mot": "nuit.",
-    "t": 2.997,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    81520
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.397,
-  "entendu": "Le 8 du mois, tout le monde part à Mina et il passe la nuit."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Le neuf, on va à Arafat.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
+    "mot": "fin",
+    "t": 0.951,
     "d": 0.2
    },
    {
-    "mot": "neuf,",
-    "t": 0.158,
+    "mot": "du",
+    "t": 1.211,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.818,
+    "mot": "jeûne,",
+    "t": 1.391,
     "d": 0.2
    },
    {
-    "mot": "va",
-    "t": 0.918,
+    "mot": "pour",
+    "t": 2.191,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 1.098,
+    "mot": "qui",
+    "t": 2.551,
     "d": 0.2
    },
    {
-    "mot": "Arafat.",
-    "t": 1.238,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    46086
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.92,
-  "entendu": "Le neuf, on va à Arafat."
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Le soir, on dort à Mouzdalifa.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
+    "mot": "la",
+    "t": 2.791,
     "d": 0.2
    },
    {
-    "mot": "soir,",
-    "t": 0.125,
+    "mot": "donne",
+    "t": 2.931,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 3.091,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 0.805,
-    "d": 0.2
-   },
-   {
-    "mot": "dort",
-    "t": 0.965,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.245,
-    "d": 0.2
-   },
-   {
-    "mot": "Mouzdalifa.",
-    "t": 1.495,
+    "t": 3.271,
     "d": 0.2
    }
   ],
@@ -1502,18 +510,66 @@
    [
     false,
     0,
-    56613
+    85337
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.359,
-  "entendu": "Le soir, on dort à Mouss d'Alifa."
+  "duree": 3.556,
+  "entendu": "La Zacate de la fin du jeûne, pour qui la donne-t-on ?"
  },
  {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Et le dix, au matin, on revient à Mina.",
-  "silence": 0.9,
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Pour chaque personne de la famille.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 0.14,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 0.36,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.84,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.04,
+    "d": 0.2
+   },
+   {
+    "mot": "famille.",
+    "t": 1.16,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39359
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.64,
+  "entendu": "pour chaque personne de la famille."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Et quel est le meilleur moment ?",
+  "silence": 4.0,
   "mots": [
    {
     "mot": "Et",
@@ -1521,43 +577,86 @@
     "d": 0.2
    },
    {
+    "mot": "quel",
+    "t": 0.134,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.354,
+    "d": 0.2
+   },
+   {
     "mot": "le",
-    "t": 0.274,
+    "t": 0.494,
     "d": 0.2
    },
    {
-    "mot": "dix,",
-    "t": 0.524,
+    "mot": "meilleur",
+    "t": 0.634,
     "d": 0.2
    },
    {
-    "mot": "au",
-    "t": 0.654,
+    "mot": "moment",
+    "t": 0.894,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34416
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.434,
+  "entendu": "Et quel est le meilleur moment ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Le matin de la fête, à l'aube.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "matin,",
-    "t": 0.914,
+    "mot": "matin",
+    "t": 0.119,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.474,
+    "mot": "de",
+    "t": 0.379,
     "d": 0.2
    },
    {
-    "mot": "revient",
-    "t": 1.554,
+    "mot": "la",
+    "t": 0.579,
+    "d": 0.2
+   },
+   {
+    "mot": "fête,",
+    "t": 0.719,
     "d": 0.2
    },
    {
     "mot": "à",
-    "t": 1.934,
+    "t": 1.099,
     "d": 0.2
    },
    {
-    "mot": "Mina.",
-    "t": 2.114,
+    "mot": "l'",
+    "t": 1.419,
+    "d": 0.2
+   },
+   {
+    "mot": "aube.",
+    "t": 1.579,
     "d": 0.2
    }
   ],
@@ -1565,72 +664,145 @@
    [
     false,
     0,
-    61712
+    45103
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.571,
-  "entendu": "Et le 10 au matin, on revient à Mina."
+  "duree": 1.879,
+  "entendu": "Le matin de la fête à l'aube."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Arafat est une grande plaine. C'est le cœur du pèlerinage.",
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Il y a deux voyages à La Mecque.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Arafat",
-    "t": 0.133,
+    "mot": "Deuxième",
+    "t": 0.083,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.573,
+    "mot": "partie.",
+    "t": 0.483,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 0.753,
+    "mot": "Il",
+    "t": 1.883,
     "d": 0.2
    },
    {
-    "mot": "grande",
-    "t": 0.913,
+    "mot": "y",
+    "t": 2.043,
     "d": 0.2
    },
    {
-    "mot": "plaine.",
+    "mot": "a",
+    "t": 2.163,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.243,
+    "d": 0.2
+   },
+   {
+    "mot": "voyages",
+    "t": 2.463,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.043,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 3.223,
+    "d": 0.2
+   },
+   {
+    "mot": "Mecque.",
+    "t": 3.473,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87921
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.663,
+  "entendu": "Deuxième partie, il y a deux voyages à la mec."
+ },
+ {
+  "id": "t03p1",
+  "scene": 3,
+  "texte": "Le grand, à des jours précis de l'année : c'est الحَجّ.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "grand,",
+    "t": 0.173,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.533,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.893,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 1.033,
+    "d": 0.2
+   },
+   {
+    "mot": "précis",
     "t": 1.173,
     "d": 0.2
    },
    {
-    "mot": "C'",
-    "t": 2.013,
+    "mot": "de",
+    "t": 1.593,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.813,
+    "d": 0.2
+   },
+   {
+    "mot": "année",
+    "t": 1.913,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.493,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 2.213,
+    "t": 2.773,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 2.313,
-    "d": 0.2
-   },
-   {
-    "mot": "cœur",
-    "t": 2.433,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.653,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerinage.",
-    "t": 2.873,
+    "mot": "الحَجّ",
+    "t": 3.152,
     "d": 0.2
    }
   ],
@@ -1638,17 +810,800 @@
    [
     false,
     0,
-    88156
+    74437
+   ],
+   [
+    true,
+    75637,
+    91556
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.673,
-  "entendu": "Arafat est une grande plaine. C'est le cœur du pèlerinage."
+  "duree": 3.815,
+  "entendu": "Le grand à des jours précis de l'année, c'est Al-Hajj."
  },
  {
-  "id": "t06p1",
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Le petit, plus court, que l'on peut faire presque toute l'année : c'est العُمْرَة.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "petit,",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.758,
+    "d": 0.2
+   },
+   {
+    "mot": "court,",
+    "t": 0.858,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.218,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.498,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.538,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 1.678,
+    "d": 0.2
+   },
+   {
+    "mot": "presque",
+    "t": 1.918,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 2.218,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.458,
+    "d": 0.2
+   },
+   {
+    "mot": "année",
+    "t": 2.638,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 3.158,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.298,
+    "d": 0.2
+   },
+   {
+    "mot": "العُمْرَة",
+    "t": 3.569,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84457
+   ],
+   [
+    true,
+    85657,
+    102722
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.28,
+  "entendu": "Le petit plus court que l'on peut faire presque toute l'année, c'est Alhambra."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : الحَجّ.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَجّ",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    38291
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.595,
+  "entendu": "Répète. « Al-Hajj »"
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "العُمْرَة.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "العُمْرَة",
+    "t": 0.0,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    17065
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.711,
+  "entendu": "العمر"
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Le grand pèlerinage est obligatoire une seule fois dans la vie, pour l'adulte qui le peut.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerinage",
+    "t": 0.41,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.17,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire",
+    "t": 1.33,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.95,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 2.23,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 2.45,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.71,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.85,
+    "d": 0.2
+   },
+   {
+    "mot": "vie,",
+    "t": 2.99,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.21,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.77,
+    "d": 0.2
+   },
+   {
+    "mot": "adulte",
+    "t": 3.89,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 4.25,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.39,
+    "d": 0.2
+   },
+   {
+    "mot": "peut.",
+    "t": 4.53,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    115919
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.83,
+  "entendu": "Le grand pèlerinage est obligatoire une seule fois dans la vie pour l'adulte qui le peut."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Pouvoir, qu'est-ce que cela veut dire ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pouvoir,",
+    "t": 0.07,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.97,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.19,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.25,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 1.45,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 1.65,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.85,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57455
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.394,
+  "entendu": "pouvoir, qu'est-ce que cela veut dire ?"
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "La route est sûre, tu as assez d'argent pour le voyage, et tu es en bonne santé.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "route",
+    "t": 0.155,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.335,
+    "d": 0.2
+   },
+   {
+    "mot": "sûre,",
+    "t": 0.515,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.415,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.495,
+    "d": 0.2
+   },
+   {
+    "mot": "assez",
+    "t": 1.635,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.975,
+    "d": 0.2
+   },
+   {
+    "mot": "argent",
+    "t": 2.135,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.355,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.535,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage,",
+    "t": 2.655,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.055,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.835,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 4.055,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.175,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne",
+    "t": 4.315,
+    "d": 0.2
+   },
+   {
+    "mot": "santé.",
+    "t": 4.555,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121804
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.075,
+  "entendu": "La route est sûre, tu as assez d'argent pour le voyage et tu es en bonne santé."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "S'il te manque une de ces choses, tu n'as rien à te reprocher.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "manque",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.586,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.926,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 1.086,
+    "d": 0.2
+   },
+   {
+    "mot": "choses,",
+    "t": 1.286,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.026,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.066,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 2.186,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 2.246,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.506,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.726,
+    "d": 0.2
+   },
+   {
+    "mot": "reprocher.",
+    "t": 2.806,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82217
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.426,
+  "entendu": "S'il te manque une de ces choses, tu n'as rien à te reprocher."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Avant d'arriver à La Mecque, le pèlerin entre dans un état spécial.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.441,
+    "d": 0.2
+   },
+   {
+    "mot": "Avant",
+    "t": 1.521,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.721,
+    "d": 0.2
+   },
+   {
+    "mot": "arriver",
+    "t": 1.901,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "Mecque,",
+    "t": 2.531,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.101,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin",
+    "t": 3.241,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 3.541,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 4.021,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.241,
+    "d": 0.2
+   },
+   {
+    "mot": "état",
+    "t": 4.421,
+    "d": 0.2
+   },
+   {
+    "mot": "spécial.",
+    "t": 4.681,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    125779
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.241,
+  "entendu": "Troisième partie, avant d'arriver à la mec, le pèlerin entre dans un état spécial."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Cela s'appelle الإِحْرَام.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Cela",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.234,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 0.434,
+    "d": 0.2
+   },
+   {
+    "mot": "الإِحْرَام",
+    "t": 0.917,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    20815
+   ],
+   [
+    true,
+    22015,
+    43261
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.803,
+  "entendu": "Sula Sapil, Al-Ihram"
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "À partir de ce moment, certaines choses lui sont interdites, jusqu'à la fin.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partir",
+    "t": 0.154,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.374,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.594,
+    "d": 0.2
+   },
+   {
+    "mot": "moment,",
+    "t": 0.734,
+    "d": 0.2
+   },
+   {
+    "mot": "certaines",
+    "t": 1.474,
+    "d": 0.2
+   },
+   {
+    "mot": "choses",
+    "t": 1.774,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.234,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.394,
+    "d": 0.2
+   },
+   {
+    "mot": "interdites,",
+    "t": 2.594,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 3.274,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.894,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.114,
+    "d": 0.2
+   },
+   {
+    "mot": "fin.",
+    "t": 4.214,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109296
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.554,
+  "entendu": "À partir de ce moment, certaines choses lui sont interdites jusqu'à la fin."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Répète : الإِحْرَام.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الإِحْرَام",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    43618
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.817,
+  "entendu": "Repet. L'Éhram."
+ },
+ {
+  "id": "t06p0",
   "scene": 6,
-  "texte": "On prie, on demande pardon, et on reste là jusqu'au coucher du soleil.",
+  "texte": "On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits précis, selon la route par laquelle tu arrives.",
   "silence": 0.6,
   "mots": [
    {
@@ -1657,68 +1612,118 @@
     "d": 0.2
    },
    {
-    "mot": "prie,",
-    "t": 0.16,
+    "mot": "ne",
+    "t": 0.121,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 0.76,
+    "mot": "commence",
+    "t": 0.241,
     "d": 0.2
    },
    {
-    "mot": "demande",
-    "t": 0.78,
+    "mot": "pas",
+    "t": 0.481,
     "d": 0.2
    },
    {
-    "mot": "pardon,",
-    "t": 1.04,
+    "mot": "n'",
+    "t": 0.761,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 1.86,
+    "mot": "importe",
+    "t": 0.861,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.9,
+    "mot": "où.",
+    "t": 1.081,
     "d": 0.2
    },
    {
-    "mot": "reste",
-    "t": 2.0,
+    "mot": "Autour",
+    "t": 2.161,
     "d": 0.2
    },
    {
-    "mot": "là",
-    "t": 2.26,
+    "mot": "de",
+    "t": 2.441,
     "d": 0.2
    },
    {
-    "mot": "jusqu'",
-    "t": 2.54,
+    "mot": "La",
+    "t": 2.561,
     "d": 0.2
    },
    {
-    "mot": "au",
-    "t": 2.78,
+    "mot": "Mecque,",
+    "t": 2.811,
     "d": 0.2
    },
    {
-    "mot": "coucher",
-    "t": 3.0,
+    "mot": "il",
+    "t": 3.461,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 3.38,
+    "mot": "y",
+    "t": 3.601,
     "d": 0.2
    },
    {
-    "mot": "soleil.",
-    "t": 3.54,
+    "mot": "a",
+    "t": 3.681,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.741,
+    "d": 0.2
+   },
+   {
+    "mot": "endroits",
+    "t": 3.861,
+    "d": 0.2
+   },
+   {
+    "mot": "précis,",
+    "t": 4.221,
+    "d": 0.2
+   },
+   {
+    "mot": "selon",
+    "t": 5.201,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.521,
+    "d": 0.2
+   },
+   {
+    "mot": "route",
+    "t": 5.741,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 5.921,
+    "d": 0.2
+   },
+   {
+    "mot": "laquelle",
+    "t": 6.121,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 6.401,
+    "d": 0.2
+   },
+   {
+    "mot": "arrives.",
+    "t": 6.641,
     "d": 0.2
    }
   ],
@@ -1726,17 +1731,550 @@
    [
     false,
     0,
-    99504
+    176193
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.146,
-  "entendu": "On prie, on demande pardon et on reste là jusqu'au coucher du soleil."
+  "duree": 7.341,
+  "entendu": "On ne commence pas n'importe où. Autour de la Mec, il y a des endroits précis, selon la route par laquelle tu arrives."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "On ne les dépasse pas sans être en état de pèlerin.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.281,
+    "d": 0.2
+   },
+   {
+    "mot": "dépasse",
+    "t": 0.401,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.881,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.081,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 1.321,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "état",
+    "t": 1.741,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.021,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin.",
+    "t": 2.271,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    64371
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.682,
+  "entendu": "On ne les dépasse pas sans être en état de pèlerins."
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Puis on part vers Mouzdalifa. Là, on fait les prières du soir, on dort, et on prie l'aube.",
+  "texte": "Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Al Jouhfa.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.14,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.32,
+    "d": 0.2
+   },
+   {
+    "mot": "viennent",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.76,
+    "d": 0.2
+   },
+   {
+    "mot": "Maghreb,",
+    "t": 0.88,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.74,
+    "d": 0.2
+   },
+   {
+    "mot": "Égypte",
+    "t": 1.94,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.48,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.58,
+    "d": 0.2
+   },
+   {
+    "mot": "Syrie,",
+    "t": 2.7,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.68,
+    "d": 0.2
+   },
+   {
+    "mot": "endroit",
+    "t": 3.78,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.12,
+    "d": 0.2
+   },
+   {
+    "mot": "Al",
+    "t": 4.37,
+    "d": 0.2
+   },
+   {
+    "mot": "Jouhfa.",
+    "t": 4.62,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120002
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.0,
+  "entendu": "Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Aljoufa."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.14,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.32,
+    "d": 0.2
+   },
+   {
+    "mot": "passent",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.8,
+    "d": 0.2
+   },
+   {
+    "mot": "Médine,",
+    "t": 0.94,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.66,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.7,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.8,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.9,
+    "d": 0.2
+   },
+   {
+    "mot": "sortie",
+    "t": 1.96,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.2,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.34,
+    "d": 0.2
+   },
+   {
+    "mot": "ville.",
+    "t": 2.44,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 3.28,
+    "d": 0.2
+   },
+   {
+    "mot": "avion,",
+    "t": 3.38,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.26,
+    "d": 0.2
+   },
+   {
+    "mot": "équipage",
+    "t": 4.3,
+    "d": 0.2
+   },
+   {
+    "mot": "prévient",
+    "t": 4.72,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent",
+    "t": 5.08,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 5.32,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.62,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.8,
+    "d": 0.2
+   },
+   {
+    "mot": "survoler.",
+    "t": 5.9,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    154565
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.44,
+  "entendu": "Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "D'abord, on fait le grand lavage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.124,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.824,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.924,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.064,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 1.164,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage.",
+    "t": 1.364,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    45706
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.904,
+  "entendu": "D'abord, on fait le grand lavage."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ensuite,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.706,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.966,
+    "d": 0.2
+   },
+   {
+    "mot": "enlève",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.526,
+    "d": 0.2
+   },
+   {
+    "mot": "habits",
+    "t": 1.666,
+    "d": 0.2
+   },
+   {
+    "mot": "cousus.",
+    "t": 1.926,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.986,
+    "d": 0.2
+   },
+   {
+    "mot": "met",
+    "t": 3.146,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.306,
+    "d": 0.2
+   },
+   {
+    "mot": "grands",
+    "t": 3.566,
+    "d": 0.2
+   },
+   {
+    "mot": "tissus",
+    "t": 3.786,
+    "d": 0.2
+   },
+   {
+    "mot": "simples,",
+    "t": 4.166,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent",
+    "t": 4.826,
+    "d": 0.2
+   },
+   {
+    "mot": "blancs,",
+    "t": 4.926,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.706,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 5.766,
+    "d": 0.2
+   },
+   {
+    "mot": "sandales.",
+    "t": 5.906,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    155631
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.485,
+  "entendu": "Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs et des sandales."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Riche ou pauvre, on ne voit plus la différence.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Riche",
+    "t": 0.114,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.454,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvre,",
+    "t": 0.534,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.274,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.314,
+    "d": 0.2
+   },
+   {
+    "mot": "voit",
+    "t": 1.434,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.574,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.774,
+    "d": 0.2
+   },
+   {
+    "mot": "différence.",
+    "t": 1.894,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    64636
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.693,
+  "entendu": "Riche ou pauvre, on ne voit plus la différence."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite.",
   "silence": 0.9,
   "mots": [
    {
@@ -1746,539 +2284,97 @@
    },
    {
     "mot": "on",
-    "t": 0.21,
+    "t": 0.209,
     "d": 0.2
    },
    {
-    "mot": "part",
-    "t": 0.45,
+    "mot": "prie.",
+    "t": 0.409,
     "d": 0.2
    },
    {
-    "mot": "vers",
-    "t": 0.75,
+    "mot": "Et",
+    "t": 1.209,
     "d": 0.2
    },
    {
-    "mot": "Mouzdalifa.",
-    "t": 1.0,
+    "mot": "juste",
+    "t": 1.389,
     "d": 0.2
    },
    {
-    "mot": "Là,",
-    "t": 2.59,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.77,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 2.99,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.17,
-    "d": 0.2
-   },
-   {
-    "mot": "prières",
-    "t": 3.31,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.69,
-    "d": 0.2
-   },
-   {
-    "mot": "soir,",
-    "t": 3.83,
+    "mot": "après,",
+    "t": 1.649,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 4.67,
+    "t": 2.429,
     "d": 0.2
    },
    {
-    "mot": "dort,",
-    "t": 4.75,
+    "mot": "décide",
+    "t": 2.609,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 4.99,
+    "mot": "dans",
+    "t": 3.049,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 5.63,
+    "mot": "son",
+    "t": 3.209,
     "d": 0.2
    },
    {
-    "mot": "prie",
-    "t": 5.88,
+    "mot": "cœur",
+    "t": 3.369,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 6.01,
+    "mot": "je",
+    "t": 4.369,
     "d": 0.2
    },
    {
-    "mot": "aube.",
-    "t": 6.13,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    154791
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.45,
-  "entendu": "Puis, on part vers Mouss d'Alifa. Là, on fait les prières du soir, on dort et on prit l'aube."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Quatrième partie. Le dixième jour est le jour de la fête, et il est bien rempli.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.073,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.473,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.553,
-    "d": 0.2
-   },
-   {
-    "mot": "dixième",
-    "t": 1.653,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 2.073,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.373,
+    "mot": "fais",
+    "t": 4.469,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 2.593,
+    "t": 4.729,
     "d": 0.2
    },
    {
-    "mot": "jour",
-    "t": 2.713,
+    "mot": "pèlerinage,",
+    "t": 4.869,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 2.893,
+    "mot": "ou",
+    "t": 5.749,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 3.013,
+    "mot": "je",
+    "t": 6.149,
     "d": 0.2
    },
    {
-    "mot": "fête,",
-    "t": 3.133,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.473,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 4.173,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.293,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 4.373,
-    "d": 0.2
-   },
-   {
-    "mot": "rempli.",
-    "t": 4.533,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    119840
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.993,
-  "entendu": "Quatrième partie. Le dixième jour est le jour de la fête et il est bien rempli."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "À Mina, le pèlerin lance sept petits cailloux contre un pilier. À chaque caillou, il dit : اللَّهُ أَكْبَرُ.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "Mina,",
-    "t": 0.25,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.872,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 1.072,
-    "d": 0.2
-   },
-   {
-    "mot": "lance",
-    "t": 1.512,
-    "d": 0.2
-   },
-   {
-    "mot": "sept",
-    "t": 1.752,
-    "d": 0.2
-   },
-   {
-    "mot": "petits",
-    "t": 2.112,
-    "d": 0.2
-   },
-   {
-    "mot": "cailloux",
-    "t": 2.432,
-    "d": 0.2
-   },
-   {
-    "mot": "contre",
-    "t": 2.812,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.052,
-    "d": 0.2
-   },
-   {
-    "mot": "pilier.",
-    "t": 3.172,
-    "d": 0.2
-   },
-   {
-    "mot": "À",
-    "t": 4.172,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 4.312,
-    "d": 0.2
-   },
-   {
-    "mot": "caillou,",
-    "t": 4.562,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 4.972,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 5.072,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 5.854,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 6.297,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    133296
-   ],
-   [
-    true,
-    140496,
-    161774
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.741,
-  "entendu": "Amina, le pèlerin lance sept petits cailloux contre un pilier. À chaque cailloux, il dit... Allahu akbar."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Ce sont de tout petits cailloux, pas plus gros qu'un noyau de datte.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Ce",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 0.163,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.343,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 0.503,
-    "d": 0.2
-   },
-   {
-    "mot": "petits",
-    "t": 0.753,
-    "d": 0.2
-   },
-   {
-    "mot": "cailloux,",
-    "t": 0.943,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.643,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 1.783,
-    "d": 0.2
-   },
-   {
-    "mot": "gros",
-    "t": 2.003,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 2.223,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.383,
-    "d": 0.2
-   },
-   {
-    "mot": "noyau",
-    "t": 2.443,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.803,
-    "d": 0.2
-   },
-   {
-    "mot": "datte.",
-    "t": 3.053,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    83338
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.472,
-  "entendu": "Ce sont de tout petit cailloux, pas plus gros qu'un noyau de date."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Ensuite, il sacrifie sa bête, s'il en a une. Il se rase la tête, et il retourne faire sept tours autour de la Ka'ba.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Ensuite,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.865,
-    "d": 0.2
-   },
-   {
-    "mot": "sacrifie",
-    "t": 1.165,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.705,
-    "d": 0.2
-   },
-   {
-    "mot": "bête,",
-    "t": 1.865,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 2.205,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.665,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 2.725,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.845,
-    "d": 0.2
-   },
-   {
-    "mot": "une.",
-    "t": 2.965,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.985,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 4.145,
-    "d": 0.2
-   },
-   {
-    "mot": "rase",
-    "t": 4.305,
+    "mot": "fais",
+    "t": 6.269,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 4.525,
+    "t": 6.469,
     "d": 0.2
    },
    {
-    "mot": "tête,",
-    "t": 4.645,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.945,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.765,
-    "d": 0.2
-   },
-   {
-    "mot": "retourne",
-    "t": 5.865,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 6.325,
-    "d": 0.2
-   },
-   {
-    "mot": "sept",
-    "t": 6.565,
-    "d": 0.2
-   },
-   {
-    "mot": "tours",
-    "t": 6.865,
-    "d": 0.2
-   },
-   {
-    "mot": "autour",
-    "t": 7.325,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 7.945,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 8.145,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 8.395,
-    "d": 0.2
-   },
-   {
-    "mot": "ba.",
-    "t": 8.645,
+    "mot": "visite.",
+    "t": 6.589,
     "d": 0.2
    }
   ],
@@ -2286,57 +2382,82 @@
    [
     false,
     0,
-    209012
+    173225
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.709,
-  "entendu": "Ensuite, il sacrifie sa bête, s'il en a une. Il se rase la tête et il retourne faire sept tours autour de la caba."
+  "duree": 7.218,
+  "entendu": "Puis on prie, et juste après, on décide dans son cœur. Je fais le pêlerinage ou je fais la visite."
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Après cela, il reste trois jours à Mina.",
+  "texte": "Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Après",
+    "mot": "Quatrième",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "cela,",
-    "t": 0.253,
+    "mot": "partie.",
+    "t": 0.528,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 1.113,
+    "mot": "Le",
+    "t": 1.268,
     "d": 0.2
    },
    {
-    "mot": "reste",
-    "t": 1.213,
+    "mot": "pèlerin",
+    "t": 1.348,
     "d": 0.2
    },
    {
-    "mot": "trois",
-    "t": 1.573,
+    "mot": "dit",
+    "t": 1.748,
     "d": 0.2
    },
    {
-    "mot": "jours",
-    "t": 1.913,
+    "mot": "alors",
+    "t": 2.008,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 2.153,
+    "mot": "une",
+    "t": 2.188,
     "d": 0.2
    },
    {
-    "mot": "Mina.",
-    "t": 2.333,
+    "mot": "phrase",
+    "t": 2.368,
+    "d": 0.2
+   },
+   {
+    "mot": "célèbre.",
+    "t": 2.628,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 3.728,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.988,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 4.088,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié.",
+    "t": 4.408,
     "d": 0.2
    }
   ],
@@ -2344,210 +2465,152 @@
    [
     false,
     0,
-    65123
+    118282
    ]
   ],
-  "liaisons_absentes": [],
-  "duree": 2.713,
-  "entendu": "Après cela, il reste trois jours à Mina."
+  "liaisons_absentes": [
+   "dit‿alors"
+  ],
+  "duree": 4.928,
+  "entendu": "Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié."
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Chaque jour, l'après-midi, il lance sept cailloux contre chacun des trois piliers.",
-  "silence": 0.6,
+  "texte": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ.",
+  "silence": 1.2,
   "mots": [
    {
-    "mot": "Chaque",
+    "mot": "لَبَّيْكَ",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "jour,",
-    "t": 0.366,
+    "mot": "اللَّهُمَّ",
+    "t": 0.405,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.986,
+    "mot": "لَبَّيْكَ",
+    "t": 0.811,
     "d": 0.2
    },
    {
-    "mot": "après",
-    "t": 1.166,
+    "mot": "لَبَّيْكَ",
+    "t": 1.216,
     "d": 0.2
    },
    {
-    "mot": "midi,",
-    "t": 1.266,
+    "mot": "لَا",
+    "t": 1.622,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 2.246,
+    "mot": "شَرِيكَ",
+    "t": 2.027,
     "d": 0.2
    },
    {
-    "mot": "lance",
-    "t": 2.286,
+    "mot": "لَكَ",
+    "t": 2.433,
     "d": 0.2
    },
    {
-    "mot": "sept",
-    "t": 2.526,
-    "d": 0.2
-   },
-   {
-    "mot": "cailloux",
-    "t": 2.906,
-    "d": 0.2
-   },
-   {
-    "mot": "contre",
-    "t": 3.306,
-    "d": 0.2
-   },
-   {
-    "mot": "chacun",
-    "t": 3.526,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 3.926,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 4.146,
-    "d": 0.2
-   },
-   {
-    "mot": "piliers.",
-    "t": 4.366,
+    "mot": "لَبَّيْكَ",
+    "t": 2.838,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    false,
+    true,
     0,
-    118263
+    77840
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.928,
-  "entendu": "Chaque jour, l'après-midi, il lance sept cailloux contre chacun des trois piliers."
+  "duree": 3.243,
+  "entendu": "لبيك لهم لبيك لبيك لشريك لك لبيك"
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Après le premier, puis après le deuxième, il s'arrête pour faire des invocations. Après le dernier, il s'en va.",
+  "texte": "Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Après",
+    "mot": "Me",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.243,
+    "mot": "voici,",
+    "t": 0.174,
     "d": 0.2
    },
    {
-    "mot": "premier,",
-    "t": 0.403,
+    "mot": "ô",
+    "t": 0.424,
     "d": 0.2
    },
    {
-    "mot": "puis",
-    "t": 1.043,
+    "mot": "mon",
+    "t": 1.074,
     "d": 0.2
    },
    {
-    "mot": "après",
-    "t": 1.103,
+    "mot": "Dieu,",
+    "t": 1.254,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 1.343,
+    "mot": "me",
+    "t": 1.874,
     "d": 0.2
    },
    {
-    "mot": "deuxième,",
-    "t": 1.503,
+    "mot": "voici.",
+    "t": 2.094,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 2.103,
+    "mot": "Tu",
+    "t": 3.154,
     "d": 0.2
    },
    {
-    "mot": "s'",
-    "t": 2.163,
+    "mot": "n'",
+    "t": 3.354,
     "d": 0.2
    },
    {
-    "mot": "arrête",
-    "t": 2.303,
+    "mot": "as",
+    "t": 3.454,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 2.603,
+    "mot": "pas",
+    "t": 3.514,
     "d": 0.2
    },
    {
-    "mot": "faire",
-    "t": 2.763,
+    "mot": "d'",
+    "t": 3.674,
     "d": 0.2
    },
    {
-    "mot": "des",
-    "t": 2.943,
+    "mot": "associé,",
+    "t": 3.924,
     "d": 0.2
    },
    {
-    "mot": "invocations.",
-    "t": 3.083,
+    "mot": "me",
+    "t": 4.614,
     "d": 0.2
    },
    {
-    "mot": "Après",
-    "t": 4.103,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.383,
-    "d": 0.2
-   },
-   {
-    "mot": "dernier,",
-    "t": 4.543,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.163,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 5.223,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 5.363,
-    "d": 0.2
-   },
-   {
-    "mot": "va.",
-    "t": 5.423,
+    "mot": "voici.",
+    "t": 4.814,
     "d": 0.2
    }
   ],
@@ -2555,62 +2618,77 @@
    [
     false,
     0,
-    139103
+    129407
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.796,
-  "entendu": "Après le premier, puis après le deuxième, il s'arrête pour faire des invocations. Après le dernier, il s'en va."
+  "duree": 5.392,
+  "entendu": "Me voici, oh mon Dieu, me voici, tu n'as pas d'associer, me voici."
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Celui qui est pressé peut partir après deux jours.",
-  "silence": 0.9,
+  "texte": "Écoute encore, et répète : لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ.",
+  "silence": 7.0,
   "mots": [
    {
-    "mot": "Celui",
+    "mot": "Écoute",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "qui",
-    "t": 0.402,
+    "mot": "encore,",
+    "t": 0.347,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.502,
+    "mot": "et",
+    "t": 0.707,
     "d": 0.2
    },
    {
-    "mot": "pressé",
-    "t": 0.582,
+    "mot": "répète",
+    "t": 1.507,
     "d": 0.2
    },
    {
-    "mot": "peut",
-    "t": 1.102,
+    "mot": "لَبَّيْكَ",
+    "t": 2.347,
     "d": 0.2
    },
    {
-    "mot": "partir",
-    "t": 1.302,
+    "mot": "اللَّهُمَّ",
+    "t": 2.752,
     "d": 0.2
    },
    {
-    "mot": "après",
-    "t": 1.662,
+    "mot": "لَبَّيْكَ",
+    "t": 3.158,
     "d": 0.2
    },
    {
-    "mot": "deux",
-    "t": 1.942,
+    "mot": "لَبَّيْكَ",
+    "t": 3.563,
     "d": 0.2
    },
    {
-    "mot": "jours.",
-    "t": 2.162,
+    "mot": "لَا",
+    "t": 3.969,
+    "d": 0.2
+   },
+   {
+    "mot": "شَرِيكَ",
+    "t": 4.374,
+    "d": 0.2
+   },
+   {
+    "mot": "لَكَ",
+    "t": 4.779,
+    "d": 0.2
+   },
+   {
+    "mot": "لَبَّيْكَ",
+    "t": 5.185,
     "d": 0.2
    }
   ],
@@ -2618,18 +2696,370 @@
    [
     false,
     0,
-    62974
+    49127
+   ],
+   [
+    true,
+    56327,
+    134167
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.624,
-  "entendu": "Celui qui est pressé peut partir après deux jours."
+  "duree": 5.59,
+  "entendu": "écoute encore et répète."
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir.",
+  "texte": "إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ.",
+  "silence": 1.2,
+  "mots": [
+   {
+    "mot": "إِنَّ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَمْدَ",
+    "t": 0.389,
+    "d": 0.2
+   },
+   {
+    "mot": "وَالنِّعْمَةَ",
+    "t": 0.777,
+    "d": 0.2
+   },
+   {
+    "mot": "لَكَ",
+    "t": 1.166,
+    "d": 0.2
+   },
+   {
+    "mot": "وَالمُلْكَ",
+    "t": 1.555,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 1.943,
+    "d": 0.2
+   },
+   {
+    "mot": "شَرِيكَ",
+    "t": 2.332,
+    "d": 0.2
+   },
+   {
+    "mot": "لَكَ",
+    "t": 2.72,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    74618
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.109,
+  "entendu": "إن الحمد والنعمة لك والملكة لا شريك لك"
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "louange",
+    "t": 0.154,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.594,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.814,
+    "d": 0.2
+   },
+   {
+    "mot": "Toi,",
+    "t": 0.934,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.854,
+    "d": 0.2
+   },
+   {
+    "mot": "bienfaits",
+    "t": 1.934,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.454,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.554,
+    "d": 0.2
+   },
+   {
+    "mot": "Toi,",
+    "t": 2.734,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.254,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.454,
+    "d": 0.2
+   },
+   {
+    "mot": "royaume",
+    "t": 3.574,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 3.934,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.794,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.934,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 5.034,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.054,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.194,
+    "d": 0.2
+   },
+   {
+    "mot": "associé.",
+    "t": 5.274,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    140966
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.874,
+  "entendu": "La louange est à toi, les bienfaits sont à toi et le royaume aussi, tu n'as pas d'associer."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "À toi : إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ.",
+  "silence": 7.0,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "إِنَّ",
+    "t": 0.853,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَمْدَ",
+    "t": 1.242,
+    "d": 0.2
+   },
+   {
+    "mot": "وَالنِّعْمَةَ",
+    "t": 1.63,
+    "d": 0.2
+   },
+   {
+    "mot": "لَكَ",
+    "t": 2.019,
+    "d": 0.2
+   },
+   {
+    "mot": "وَالمُلْكَ",
+    "t": 2.408,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 2.796,
+    "d": 0.2
+   },
+   {
+    "mot": "شَرِيكَ",
+    "t": 3.185,
+    "d": 0.2
+   },
+   {
+    "mot": "لَكَ",
+    "t": 3.574,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    13276
+   ],
+   [
+    true,
+    20476,
+    95094
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.962,
+  "entendu": "À toi. Ennemi. Ennemi. Ennemi."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.",
   "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.121,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.621,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.781,
+    "d": 0.2
+   },
+   {
+    "mot": "prières,",
+    "t": 0.941,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.801,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "hauteurs,",
+    "t": 1.981,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.501,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 3.001,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.181,
+    "d": 0.2
+   },
+   {
+    "mot": "rencontre",
+    "t": 3.301,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.841,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 3.981,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerins.",
+    "t": 4.121,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112835
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.701,
+  "entendu": "On la répète après les prières, sur les hauteurs et quand on rencontre d'autres pèlerins."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses.",
+  "silence": 0.6,
   "mots": [
    {
     "mot": "Cinquième",
@@ -2642,108 +3072,43 @@
     "d": 0.2
    },
    {
-    "mot": "Avant",
-    "t": 1.482,
+    "mot": "Pendant",
+    "t": 1.582,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 1.642,
+    "mot": "cet",
+    "t": 2.042,
     "d": 0.2
    },
    {
-    "mot": "rentrer",
-    "t": 1.822,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 2.182,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 2.342,
+    "mot": "état,",
+    "t": 2.202,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.142,
+    "t": 2.762,
     "d": 0.2
    },
    {
     "mot": "pèlerin",
-    "t": 3.202,
+    "t": 2.842,
     "d": 0.2
    },
    {
-    "mot": "fait",
-    "t": 3.542,
+    "mot": "évite",
+    "t": 3.222,
     "d": 0.2
    },
    {
-    "mot": "sept",
-    "t": 3.842,
+    "mot": "plusieurs",
+    "t": 3.722,
     "d": 0.2
    },
    {
-    "mot": "derniers",
-    "t": 4.122,
-    "d": 0.2
-   },
-   {
-    "mot": "tours",
-    "t": 4.542,
-    "d": 0.2
-   },
-   {
-    "mot": "autour",
-    "t": 4.802,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.082,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.282,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 5.532,
-    "d": 0.2
-   },
-   {
-    "mot": "ba.",
-    "t": 5.782,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 6.242,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 6.302,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 6.422,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 6.562,
-    "d": 0.2
-   },
-   {
-    "mot": "revoir.",
-    "t": 6.662,
+    "mot": "choses.",
+    "t": 4.042,
     "d": 0.2
    }
   ],
@@ -2751,346 +3116,92 @@
    [
     false,
     0,
-    173323
+    112622
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.222,
-  "entendu": "cinquième partie. Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la caba. C'est un au revoir."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Sur le chemin du retour, il dit une très belle phrase. Écoute.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Sur",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.204,
-    "d": 0.2
-   },
-   {
-    "mot": "chemin",
-    "t": 0.344,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 0.624,
-    "d": 0.2
-   },
-   {
-    "mot": "retour,",
-    "t": 0.804,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.764,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.864,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.024,
-    "d": 0.2
-   },
-   {
-    "mot": "très",
-    "t": 2.204,
-    "d": 0.2
-   },
-   {
-    "mot": "belle",
-    "t": 2.444,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase.",
-    "t": 2.664,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute.",
-    "t": 3.664,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    99931
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.164,
-  "entendu": "Sur le chemin du retour, il dit une très belle phrase, écoute."
+  "duree": 4.693,
+  "entendu": "Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses."
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ.",
-  "silence": 1.2,
-  "mots": [
-   {
-    "mot": "آيِبُونَ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "تَائِبُونَ",
-    "t": 0.665,
-    "d": 0.2
-   },
-   {
-    "mot": "عَابِدُونَ",
-    "t": 1.33,
-    "d": 0.2
-   },
-   {
-    "mot": "لِرَبِّنَا",
-    "t": 1.994,
-    "d": 0.2
-   },
-   {
-    "mot": "حَامِدُونَ",
-    "t": 2.659,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    79777
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.324,
-  "entendu": "أيبون تائبون عبدون لربنا حامدون"
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Nous revenons, nous nous repentons, nous adorons notre Seigneur, et nous Le louons.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Nous",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "revenons,",
-    "t": 0.195,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.455,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.655,
-    "d": 0.2
-   },
-   {
-    "mot": "repentons,",
-    "t": 1.815,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 3.055,
-    "d": 0.2
-   },
-   {
-    "mot": "adorons",
-    "t": 3.475,
-    "d": 0.2
-   },
-   {
-    "mot": "notre",
-    "t": 4.015,
-    "d": 0.2
-   },
-   {
-    "mot": "Seigneur,",
-    "t": 4.235,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.055,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 5.615,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 5.755,
-    "d": 0.2
-   },
-   {
-    "mot": "louons.",
-    "t": 5.915,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    150601
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.275,
-  "entendu": "Nous revenons, nous nous repentons. Nous adorons notre Seigneur et nous le louons."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
-  "texte": "Et la visite, العُمْرَة ? Elle est beaucoup plus simple. On se met en état de pèlerin, on fait les sept tours, puis Safa et Marwa.",
+  "texte": "Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Et",
+    "mot": "Les",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.146,
+    "mot": "rapports",
+    "t": 0.136,
     "d": 0.2
    },
    {
-    "mot": "visite,",
-    "t": 0.246,
+    "mot": "entre",
+    "t": 0.496,
     "d": 0.2
    },
    {
-    "mot": "العُمْرَة",
-    "t": 1.167,
+    "mot": "époux,",
+    "t": 0.716,
     "d": 0.2
    },
    {
-    "mot": "Elle",
-    "t": 2.178,
+    "mot": "le",
+    "t": 1.296,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 2.339,
-    "d": 0.2
-   },
-   {
-    "mot": "beaucoup",
-    "t": 2.439,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.679,
-    "d": 0.2
-   },
-   {
-    "mot": "simple.",
-    "t": 2.939,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 3.999,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 4.339,
-    "d": 0.2
-   },
-   {
-    "mot": "met",
-    "t": 4.479,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 4.619,
-    "d": 0.2
-   },
-   {
-    "mot": "état",
-    "t": 4.739,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.019,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin,",
-    "t": 5.269,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 6.039,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 6.219,
+    "mot": "parfum,",
+    "t": 1.336,
     "d": 0.2
    },
    {
     "mot": "les",
-    "t": 6.359,
+    "t": 2.216,
     "d": 0.2
    },
    {
-    "mot": "sept",
-    "t": 6.479,
+    "mot": "habits",
+    "t": 2.316,
     "d": 0.2
    },
    {
-    "mot": "tours,",
-    "t": 6.719,
+    "mot": "cousus",
+    "t": 2.556,
     "d": 0.2
    },
    {
-    "mot": "puis",
-    "t": 7.599,
+    "mot": "pour",
+    "t": 3.016,
     "d": 0.2
    },
    {
-    "mot": "Safa",
-    "t": 7.719,
+    "mot": "l'",
+    "t": 3.216,
+    "d": 0.2
+   },
+   {
+    "mot": "homme,",
+    "t": 3.376,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 8.279,
+    "t": 3.636,
     "d": 0.2
    },
    {
-    "mot": "Marwa.",
-    "t": 8.529,
+    "mot": "la",
+    "t": 4.176,
+    "d": 0.2
+   },
+   {
+    "mot": "chasse.",
+    "t": 4.296,
     "d": 0.2
    }
   ],
@@ -3098,28 +3209,86 @@
    [
     false,
     0,
-    20808
-   ],
-   [
-    true,
-    28008,
-    45072
-   ],
-   [
-    false,
-    52272,
-    217736
+    114620
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 9.072,
-  "entendu": "Et la visite, Alhomra, elle est beaucoup plus simple. On se met en état de pèlerins, on fait les sept tours, puis Safa et Marois."
+  "duree": 4.776,
+  "entendu": "Les rapports entre époux, le parfum, les habits cousus pour l'homme et la chasse."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "L'homme se rase la tête, ou se coupe les cheveux. La femme coupe seulement un peu ses cheveux.",
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Il ne se coupe ni les ongles, ni les cheveux.",
   "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.299,
+    "d": 0.2
+   },
+   {
+    "mot": "coupe",
+    "t": 0.439,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 0.639,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.839,
+    "d": 0.2
+   },
+   {
+    "mot": "ongles,",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 1.679,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.779,
+    "d": 0.2
+   },
+   {
+    "mot": "cheveux.",
+    "t": 1.919,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56624
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.359,
+  "entendu": "il ne se coupe ni les ongles ni les cheveux."
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil.",
+  "silence": 0.9,
   "mots": [
    {
     "mot": "L'",
@@ -3128,92 +3297,72 @@
    },
    {
     "mot": "homme",
-    "t": 0.18,
+    "t": 0.178,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.298,
     "d": 0.2
    },
    {
     "mot": "se",
-    "t": 0.32,
+    "t": 0.458,
     "d": 0.2
    },
    {
-    "mot": "rase",
-    "t": 0.6,
+    "mot": "couvre",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.998,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 0.9,
+    "t": 1.178,
     "d": 0.2
    },
    {
-    "mot": "tête,",
-    "t": 1.06,
+    "mot": "tête.",
+    "t": 1.338,
     "d": 0.2
    },
    {
-    "mot": "ou",
-    "t": 1.4,
+    "mot": "Une",
+    "t": 2.298,
     "d": 0.2
    },
    {
-    "mot": "se",
-    "t": 1.999,
+    "mot": "ombrelle",
+    "t": 2.398,
     "d": 0.2
    },
    {
-    "mot": "coupe",
-    "t": 2.18,
+    "mot": "peut",
+    "t": 2.878,
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 2.399,
+    "mot": "le",
+    "t": 3.078,
     "d": 0.2
    },
    {
-    "mot": "cheveux.",
-    "t": 2.56,
+    "mot": "protéger",
+    "t": 3.178,
     "d": 0.2
    },
    {
-    "mot": "La",
-    "t": 3.579,
+    "mot": "du",
+    "t": 3.678,
     "d": 0.2
    },
    {
-    "mot": "femme",
-    "t": 3.819,
-    "d": 0.2
-   },
-   {
-    "mot": "coupe",
-    "t": 4.119,
-    "d": 0.2
-   },
-   {
-    "mot": "seulement",
-    "t": 4.38,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.72,
-    "d": 0.2
-   },
-   {
-    "mot": "peu",
-    "t": 4.96,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 5.1,
-    "d": 0.2
-   },
-   {
-    "mot": "cheveux.",
-    "t": 5.26,
+    "mot": "soleil.",
+    "t": 3.818,
     "d": 0.2
    }
   ],
@@ -3221,17 +3370,221 @@
    [
     false,
     0,
-    137268
+    104600
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.72,
-  "entendu": "L'homme se rase la tête, ou se coupe les cheveux. La femme coupe seulement un peu ses cheveux."
+  "duree": 4.358,
+  "entendu": "L'homme ne se couvre pas la tête, une ombrelle peut le protéger du soleil."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "La femme garde ses habits normaux et ses chaussures.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 0.395,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.755,
+    "d": 0.2
+   },
+   {
+    "mot": "habits",
+    "t": 1.035,
+    "d": 0.2
+   },
+   {
+    "mot": "normaux",
+    "t": 1.295,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.835,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.975,
+    "d": 0.2
+   },
+   {
+    "mot": "chaussures.",
+    "t": 2.095,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66130
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.755,
+  "entendu": "La femme garde ses habits normaux et ses chaussures."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Mais elle laisse son visage et ses mains découverts.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.279,
+    "d": 0.2
+   },
+   {
+    "mot": "laisse",
+    "t": 0.539,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.779,
+    "d": 0.2
+   },
+   {
+    "mot": "visage",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.559,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.859,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 2.039,
+    "d": 0.2
+   },
+   {
+    "mot": "découverts.",
+    "t": 2.289,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71710
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.988,
+  "entendu": "mais elle laisse son visage et ses mains découvertes."
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Et c'est fini.",
+  "texte": "Pour le reste, les interdits sont les mêmes que pour l'homme.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "reste,",
+    "t": 0.288,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.788,
+    "d": 0.2
+   },
+   {
+    "mot": "interdits",
+    "t": 0.868,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.588,
+    "d": 0.2
+   },
+   {
+    "mot": "mêmes",
+    "t": 1.708,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.988,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.228,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.448,
+    "d": 0.2
+   },
+   {
+    "mot": "homme.",
+    "t": 2.588,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68363
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.848,
+  "entendu": "Pour le reste, les interdits sont les mêmes que pour l'homme."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Et si tu es malade, et que tu dois te raser la tête ? C'est permis.",
   "silence": 0.6,
   "mots": [
    {
@@ -3240,101 +3593,78 @@
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 0.142,
+    "mot": "si",
+    "t": 0.138,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.222,
+    "mot": "tu",
+    "t": 0.298,
     "d": 0.2
    },
    {
-    "mot": "fini.",
-    "t": 0.322,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    18768
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.782,
-  "entendu": "et c'est fini."
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "C'est une sunna très recommandée, au moins une fois dans la vie.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
+    "mot": "es",
+    "t": 0.418,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.166,
+    "mot": "malade,",
+    "t": 0.518,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 0.246,
+    "mot": "et",
+    "t": 1.018,
     "d": 0.2
    },
    {
-    "mot": "sunna",
-    "t": 0.496,
+    "mot": "que",
+    "t": 1.958,
     "d": 0.2
    },
    {
-    "mot": "très",
-    "t": 0.826,
+    "mot": "tu",
+    "t": 2.098,
     "d": 0.2
    },
    {
-    "mot": "recommandée,",
-    "t": 1.046,
+    "mot": "dois",
+    "t": 2.238,
     "d": 0.2
    },
    {
-    "mot": "au",
-    "t": 1.966,
+    "mot": "te",
+    "t": 2.438,
     "d": 0.2
    },
    {
-    "mot": "moins",
-    "t": 2.206,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.466,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 2.666,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.926,
+    "mot": "raser",
+    "t": 2.598,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 3.066,
+    "t": 2.858,
     "d": 0.2
    },
    {
-    "mot": "vie.",
-    "t": 3.166,
+    "mot": "tête",
+    "t": 3.038,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 4.238,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.238,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 4.698,
     "d": 0.2
    }
   ],
@@ -3342,16 +3672,109 @@
    [
     false,
     0,
-    84140
+    123785
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.506,
-  "entendu": "C'est une Suna très recommandée, au moins une fois dans la vie."
+  "duree": 5.158,
+  "entendu": "et si tu es malade et que tu dois te raser la tête, c'est permis."
  },
  {
-  "id": "t12p0",
+  "id": "t12p1",
   "scene": 12,
+  "texte": "Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "répares",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "ensuite,",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "choix",
+    "t": 1.262,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.602,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "nourrir",
+    "t": 3.742,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 4.122,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres,",
+    "t": 4.342,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.082,
+    "d": 0.2
+   },
+   {
+    "mot": "offrir",
+    "t": 5.322,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.682,
+    "d": 0.2
+   },
+   {
+    "mot": "mouton.",
+    "t": 5.882,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    151252
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.302,
+  "entendu": "Tu répars ensuite au choix, je n'ai trois jours, nourrir si pauvre ou offrir un mouton."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3388,9 +3811,9 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Première question. Combien de tours fait-on autour de la Ka'ba ?",
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Première question. Combien de fois le grand pèlerinage est-il obligatoire ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3400,57 +3823,100 @@
    },
    {
     "mot": "question.",
-    "t": 0.331,
+    "t": 0.411,
     "d": 0.2
    },
    {
     "mot": "Combien",
-    "t": 1.331,
+    "t": 1.411,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 1.711,
+    "t": 1.751,
     "d": 0.2
    },
    {
-    "mot": "tours",
-    "t": 1.831,
+    "mot": "fois",
+    "t": 1.871,
     "d": 0.2
    },
    {
-    "mot": "fait",
-    "t": 2.051,
+    "mot": "le",
+    "t": 2.111,
     "d": 0.2
    },
    {
-    "mot": "on",
+    "mot": "grand",
     "t": 2.271,
     "d": 0.2
    },
    {
-    "mot": "autour",
-    "t": 2.431,
+    "mot": "pèlerinage",
+    "t": 2.471,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 2.651,
+    "mot": "est",
+    "t": 3.131,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.291,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire",
+    "t": 3.411,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102027
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.251,
+  "entendu": "Première question, combien de fois le grand pèlerinage est-il obligatoire ?"
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Une seule fois dans la vie.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.373,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.552,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.811,
+    "t": 0.693,
     "d": 0.2
    },
    {
-    "mot": "Ka'",
-    "t": 3.061,
-    "d": 0.2
-   },
-   {
-    "mot": "ba",
-    "t": 3.311,
+    "mot": "vie.",
+    "t": 0.832,
     "d": 0.2
    }
   ],
@@ -3458,40 +3924,17 @@
    [
     false,
     0,
-    80770
+    26700
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.365,
-  "entendu": "Première question. Combien de tours fait-on autour de la caba ?"
+  "duree": 1.113,
+  "entendu": "une seule fois dans la vie."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Sept.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Sept.",
-    "t": 0.0,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    11962
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.498,
-  "entendu": "C'est..."
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Le neuvième jour, où est le pèlerin ?",
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Deuxième question. Comment s'appelle l'état du pèlerin ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3501,42 +3944,75 @@
    },
    {
     "mot": "question.",
-    "t": 0.507,
+    "t": 0.504,
     "d": 0.2
    },
    {
-    "mot": "Le",
-    "t": 1.567,
+    "mot": "Comment",
+    "t": 1.504,
     "d": 0.2
    },
    {
-    "mot": "neuvième",
-    "t": 1.817,
+    "mot": "s'",
+    "t": 1.724,
     "d": 0.2
    },
    {
-    "mot": "jour,",
-    "t": 2.427,
+    "mot": "appelle",
+    "t": 1.944,
     "d": 0.2
    },
    {
-    "mot": "où",
-    "t": 2.747,
+    "mot": "l'",
+    "t": 2.224,
+    "d": 0.2
+   },
+   {
+    "mot": "état",
+    "t": 2.764,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.984,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin",
+    "t": 3.124,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89845
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.744,
+  "entendu": "Deuxième question, comment s'appelle l'État du Pelerin ?"
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "C'est الإِحْرَام.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "est",
-    "t": 3.227,
+    "t": 0.194,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 3.347,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 3.467,
+    "mot": "الإِحْرَام",
+    "t": 0.481,
     "d": 0.2
    }
   ],
@@ -3544,95 +4020,67 @@
    [
     false,
     0,
-    94248
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.927,
-  "entendu": "2e question. Le 9e jour, où est le pèlerin ?"
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "À Arafat.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "Arafat.",
-    "t": 0.192,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
+    10339
+   ],
    [
-    false,
-    0,
-    29437
+    true,
+    11539,
+    32785
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.227,
-  "entendu": "à Arafat."
+  "duree": 1.366,
+  "entendu": "C'est à l'éhram !"
  },
  {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Entre quelles collines le pèlerin marche-t-il ?",
+  "id": "t13p5",
+  "scene": 13,
+  "texte": "Troisième question. Dans cet état, peut-on se parfumer ?",
   "silence": 4.0,
   "mots": [
    {
     "mot": "Troisième",
-    "t": 0.0,
+    "t": 0.041,
     "d": 0.2
    },
    {
     "mot": "question.",
-    "t": 0.42,
+    "t": 0.461,
     "d": 0.2
    },
    {
-    "mot": "Entre",
-    "t": 1.84,
+    "mot": "Dans",
+    "t": 1.221,
     "d": 0.2
    },
    {
-    "mot": "quelles",
-    "t": 2.09,
+    "mot": "cet",
+    "t": 1.321,
     "d": 0.2
    },
    {
-    "mot": "collines",
-    "t": 2.34,
+    "mot": "état,",
+    "t": 1.541,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 2.82,
+    "mot": "peut",
+    "t": 2.081,
     "d": 0.2
    },
    {
-    "mot": "pèlerin",
-    "t": 2.98,
+    "mot": "on",
+    "t": 2.201,
     "d": 0.2
    },
    {
-    "mot": "marche",
-    "t": 3.46,
+    "mot": "se",
+    "t": 2.361,
     "d": 0.2
    },
    {
-    "mot": "t",
-    "t": 3.7,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.94,
+    "mot": "parfumer",
+    "t": 2.501,
     "d": 0.2
    }
   ],
@@ -3640,37 +4088,22 @@
    [
     false,
     0,
-    102731
+    75270
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.28,
-  "entendu": "Troisième question. Entre quelle colline le pèlerin marche-t-il ?"
+  "duree": 3.136,
+  "entendu": "Troisième question. Dans cet état, peut-on se parfumer ?"
  },
  {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Entre Safa et Marwa.",
+  "id": "t13p6",
+  "scene": 13,
+  "texte": "Non.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Entre",
+    "mot": "Non.",
     "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "Safa",
-    "t": 0.276,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.896,
-    "d": 0.2
-   },
-   {
-    "mot": "Marwa.",
-    "t": 1.146,
     "d": 0.2
    }
   ],
@@ -3678,16 +4111,16 @@
    [
     false,
     0,
-    36378
+    8497
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.516,
-  "entendu": "entre Saffa et Marois."
+  "duree": 0.354,
+  "entendu": "non"
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3713,7 +4146,7 @@
    },
    {
     "mot": "voici",
-    "t": 1.541,
+    "t": 1.421,
     "d": 0.2
    },
    {
@@ -3739,79 +4172,59 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Raconte le chemin du pèlerin à une personne de ta famille, dans l'ordre.",
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Réécoute la phrase du pèlerin, et apprends-la par cœur.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Raconte",
-    "t": 0.103,
+    "mot": "Réécoute",
+    "t": 0.084,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.543,
+    "mot": "la",
+    "t": 0.524,
     "d": 0.2
    },
    {
-    "mot": "chemin",
-    "t": 0.683,
+    "mot": "phrase",
+    "t": 0.684,
     "d": 0.2
    },
    {
     "mot": "du",
-    "t": 1.003,
+    "t": 0.924,
     "d": 0.2
    },
    {
-    "mot": "pèlerin",
-    "t": 1.223,
+    "mot": "pèlerin,",
+    "t": 1.104,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 1.603,
+    "mot": "et",
+    "t": 1.464,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 1.783,
+    "mot": "apprends",
+    "t": 1.714,
     "d": 0.2
    },
    {
-    "mot": "personne",
-    "t": 1.883,
+    "mot": "la",
+    "t": 2.384,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 2.203,
+    "mot": "par",
+    "t": 2.504,
     "d": 0.2
    },
    {
-    "mot": "ta",
-    "t": 2.423,
-    "d": 0.2
-   },
-   {
-    "mot": "famille,",
-    "t": 2.523,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.923,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.443,
-    "d": 0.2
-   },
-   {
-    "mot": "ordre.",
-    "t": 3.603,
+    "mot": "cœur.",
+    "t": 2.684,
     "d": 0.2
    }
   ],
@@ -3819,17 +4232,17 @@
    [
     false,
     0,
-    95597
+    74489
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.983,
-  "entendu": "raconte le chemin du pèlerin à une personne de ta famille dans l'ordre."
+  "duree": 3.104,
+  "entendu": "réécoute la phrase du pèlerin et apprend la par cœur."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "Et écris une chose que tu aimerais demander à Dieu, là-bas.",
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Et si tu connais une personne qui a fait le voyage, écoute son récit.",
   "silence": 0.6,
   "mots": [
    {
@@ -3838,58 +4251,68 @@
     "d": 0.2
    },
    {
-    "mot": "écris",
-    "t": 0.25,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.548,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 0.768,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.048,
+    "mot": "si",
+    "t": 0.122,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 1.228,
+    "t": 0.262,
     "d": 0.2
    },
    {
-    "mot": "aimerais",
-    "t": 1.408,
+    "mot": "connais",
+    "t": 0.362,
     "d": 0.2
    },
    {
-    "mot": "demander",
-    "t": 1.788,
+    "mot": "une",
+    "t": 0.602,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 2.188,
+    "mot": "personne",
+    "t": 0.762,
     "d": 0.2
    },
    {
-    "mot": "Dieu,",
-    "t": 2.428,
+    "mot": "qui",
+    "t": 1.082,
     "d": 0.2
    },
    {
-    "mot": "là",
-    "t": 2.708,
+    "mot": "a",
+    "t": 1.382,
     "d": 0.2
    },
    {
-    "mot": "bas.",
-    "t": 2.948,
+    "mot": "fait",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.662,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage,",
+    "t": 1.782,
+    "d": 0.2
+   },
+   {
+    "mot": "écoute",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "récit.",
+    "t": 3.222,
     "d": 0.2
    }
   ],
@@ -3897,17 +4320,17 @@
    [
     false,
     0,
-    76040
+    89323
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.168,
-  "entendu": "et écrit une chose que tu aimerais demander à Dieu là-bas."
+  "duree": 3.722,
+  "entendu": "Et si tu connais une personne qui a fait le voyage, écoute son récit."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon trente et un, nous parlerons du sacrifice, et de la viande que l'on peut manger.",
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Dans la leçon trente, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape.",
   "silence": 0.6,
   "mots": [
    {
@@ -3917,92 +4340,77 @@
    },
    {
     "mot": "la",
-    "t": 0.181,
+    "t": 0.171,
     "d": 0.2
    },
    {
     "mot": "leçon",
-    "t": 0.321,
+    "t": 0.331,
     "d": 0.2
    },
    {
-    "mot": "trente",
-    "t": 0.571,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.821,
-    "d": 0.2
-   },
-   {
-    "mot": "un,",
-    "t": 1.071,
+    "mot": "trente,",
+    "t": 0.581,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 1.701,
+    "t": 1.271,
     "d": 0.2
    },
    {
-    "mot": "parlerons",
-    "t": 1.761,
+    "mot": "entrons",
+    "t": 1.351,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 2.241,
+    "mot": "à",
+    "t": 1.831,
     "d": 0.2
    },
    {
-    "mot": "sacrifice,",
-    "t": 2.381,
+    "mot": "La",
+    "t": 1.931,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 2.921,
+    "mot": "Mecque.",
+    "t": 2.011,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 3.721,
+    "mot": "Tu",
+    "t": 2.851,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 3.841,
+    "mot": "suivras",
+    "t": 3.191,
     "d": 0.2
    },
    {
-    "mot": "viande",
-    "t": 3.961,
+    "mot": "le",
+    "t": 3.651,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 4.281,
+    "mot": "pèlerin,",
+    "t": 3.771,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 4.421,
+    "mot": "étape",
+    "t": 4.551,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 4.521,
+    "mot": "par",
+    "t": 5.091,
     "d": 0.2
    },
    {
-    "mot": "peut",
-    "t": 4.561,
-    "d": 0.2
-   },
-   {
-    "mot": "manger.",
-    "t": 4.721,
+    "mot": "étape.",
+    "t": 5.391,
     "d": 0.2
    }
   ],
@@ -4010,16 +4418,16 @@
    [
     false,
     0,
-    126152
+    140911
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.256,
-  "entendu": "Dans la leçon 31, nous parlerons du sacrifice et de la viande que l'on peut manger."
+  "duree": 5.871,
+  "entendu": "Dans la leçon 30, nous entrons à la Mecque. Tu suivras le pèlerin, étape par étape."
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

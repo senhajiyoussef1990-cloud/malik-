@@ -1,78 +1,79 @@
 # Leçon 39. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 39, "Ma langue, ma famille et les autres"
-PLAN = ['Rappel', 'Surveiller sa langue', 'Ses parents', 'Les croyants entre eux', 'Quatre phrases à retenir']
-C = "رِسَالَة, chapitre 40, p. %s. " + B
-T = debut(39, "trente-neuvième", "Ma langue, ma famille<br>et les autres", "chapitre 40", [
- f"Prier et jeûner, c'est important. Mais {DIEU}, regarde aussi comment tu parles, et comment tu traites les gens.",
- "Cette leçon est l'une des plus utiles pour la vie de tous les jours."]) + [
-rappel(39, "رِسَالَة, chapitres 38 et 39, p. 112-115", [
- ("Peut-on faire du mal à son voisin ?", "Non", "Peut-on faire du mal à son voisin ?", "Non. On ne fait de mal à personne."),
- ("La femme, si le mari a un enfant ?", "Un huitième", "Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?", "Un huitième.")]),
-tb(2, "Garder sa langue", C % 123, [
- cit(1, "صَوْنُ اللِّسَانِ عَنِ الكَذِبِ وَالزُّورِ<br>وَالفَحْشَاءِ وَالغِيبَةِ وَالنَّمِيمَةِ", "sawnou l-lisâni ‘ani l-kadhibi wa z-zoûri wa l-fahchâ’i wa l-ghîbati wa n-namîma", "« garder sa langue du mensonge, des propos obscènes, de la médisance et de la délation »")], [
- "Deuxième partie. Ta langue est petite, mais elle peut faire très mal.",
- "On la garde donc du mensonge, des gros mots, et des paroles qui blessent.",
- "Et attention, c'est une obligation, pas un simple conseil."]),
-tb(2, "Deux mots à retenir", "Mots tirés du livre, رِسَالَة, chapitre 40, p. 123", [
- lig(1, "الغِيبَة", "al-ghîba", "Dire du mal d'un absent", "même si c'est vrai"),
- lig(2, "النَّمِيمَة", "an-namîma", "Répéter pour fâcher", "de l'un à l'autre"), rep(3)], [
- "Deux fautes sont très courantes.",
- ("La première : dire du mal de quelqu'un qui n'est pas là, même si c'est vrai. C'est الغِيبَة.", .7),
- ("La seconde : répéter les paroles de l'un à l'autre, pour les fâcher. C'est النَّمِيمَة.", .7),
- ("Répète : الغِيبَة.", 3.0), ("النَّمِيمَة.", 3.0)]),
-tb(2, "Quand a-t-on le droit d'en parler ?", C % 126, [
- pt(0, "« quand on est consulté en vue d'un mariage »"), pt(2, "Devant un juge")], [
- "Il y a des exceptions. Ton ami veut se marier, et il te demande ce que tu sais sur la personne. Tu lui dis la vérité, sans exagérer.",
- "Ce n'est pas de la méchanceté, c'est un conseil.",
- "C'est pareil devant un juge, ou pour protéger quelqu'un d'un danger."]),
-tb(3, "Être bon avec ses parents", C % 125, [
- cit(1, "فَلْيَقُلْ لَهُمَا قَوْلًا لَيِّنًا<br>وَلْيُعَاشِرْهُمَا بِالمَعْرُوفِ", "fa-l-yaqoul lahoumâ qawlan layyinan wa l-you‘âchirhoumâ bi-l-ma‘roûf", "« leur parler avec douceur, vivre avec eux en faisant le bien »")], [
- "Troisième partie. Être bon avec ses parents est une obligation.",
- "On leur parle avec douceur, et on vit avec eux en faisant le bien.",
- "Même si tes parents ne sont pas musulmans. Même s'ils font des erreurs.",
- "Si tu es converti, retiens bien cela : ta famille doit voir que tu es devenu meilleur avec elle."]),
-tb(3, "Une seule limite", C % 125, [
- cit(0, "وَلَا يُطِعْهُمَا فِي مَعْصِيَةٍ", "wa lâ youti‘houmâ fî ma‘siya", "« ne leur point obéir s'ils lui commandent de faire quelque chose qui soit un péché »")], [
- "Une seule limite : si on te demande une chose interdite par Dieu, tu ne la fais pas.",
- "Mais tu refuses avec politesse, et tu restes gentil.",
- "On garde aussi le lien avec le reste de la famille : un appel, une visite, un service."]),
-tb(4, "Ce que l'on doit à l'autre", C % 125, [
- pt(0, "Le saluer"), pt(1, "Le visiter, s'il est malade"), pt(2, "Lui répondre, s'il éternue"), pt(3, "Aller à son enterrement"), pt(4, "Le respecter, même s'il n'est pas là")], [
- "Quatrième partie. Quand tu rencontres un autre musulman, tu le salues.",
- "Quand il est malade, tu lui rends visite.",
- "Quand il éternue, et qu'il remercie Dieu, tu lui réponds : que Dieu te fasse miséricorde.",
- "Quand il meurt, tu vas à son enterrement.",
- "Et quand il est absent, tu protèges son honneur."]),
-tb(4, "Trois jours, pas plus", C % 125, [
- cit(1, "وَلَا يَهْجُرُ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ", "wa lâ yahjourou akhâhou fawqa thalâthi layâl", "« ne point se bouder plus de trois jours pleins »")], [
- "On s'est disputé. Cela arrive.",
- "Mais on ne reste pas fâché plus de trois jours.",
- "Le premier qui dit bonjour met fin à la dispute. Sois celui-là."]),
-tb(5, "Quatre phrases du Prophète", C % 126, [
- cit(1, "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ", "fa-l-yaqoul khayran aw li-yasmout", "« qu'il tienne de bons propos ou qu'il se taise »"),
- cit(2, "تَرْكُهُ مَا لَا يَعْنِيهِ", "tarkouhou mâ lâ ya‘nîh", "« il s'abstient de s'occuper de ce qui ne le concerne point »")], [
- "Cinquième partie. Tout le bon comportement tient dans quatre phrases du Prophète.",
- "Un : celui qui croit en Dieu et au dernier Jour dit du bien, ou se tait.",
- "Deux : un bon musulman ne se mêle pas de ce qui ne le regarde pas."]),
-tb(5, "Les deux autres", C % 126, [
- cit(0, "لَا تَغْضَبْ", "lâ taghdab", "« Ne te mets pas en colère »"),
- cit(3, "المُؤْمِنُ يُحِبُّ لِأَخِيهِ المُؤْمِنِ<br>مَا يُحِبُّ لِنَفْسِهِ", "al-mou’minou youhibbou li-akhîhi l-mou’mini mâ youhibbou li-nafsih", "« souhaiter pour son frère musulman ce qu'il souhaite pour lui-même »")], [
- ("Trois : لَا تَغْضَبْ.", .8),
- "Ne te mets pas en colère.",
- ("Répète : لَا تَغْضَبْ.", 3.0),
- "Et quatre : tu souhaites aux autres ce que tu souhaites pour toi."]),
-] + fin(39, 5, "رِسَالَة, chapitre 40, p. 123-126", [
- ("Dire du mal d'un absent, si c'est vrai ?", "C'est interdit", "Peut-on dire du mal d'un absent, si c'est vrai ?", "Non, c'est interdit aussi."),
- ("Combien de jours peut-on rester fâché ?", "Trois au plus", "Combien de jours peut-on rester fâché ?", "Trois jours, pas plus."),
- ("Mes parents ne sont pas musulmans : je fais quoi ?", "Je suis bon avec eux", "Mes parents ne sont pas musulmans. Comment dois-je être avec eux ?", "Bon, et doux.")],
- [("Une journée sans parler mal de quelqu'un", "Choisis une journée, et ne dis du mal de personne."),
-  ("Appeler quelqu'un avec qui l'on est fâché", "Et si tu es fâché avec quelqu'un, envoie-lui un message aujourd'hui.")],
- ("Chapitre 40, suite : le permis, l'interdit et le pardon", "Dans la leçon quarante, nous parlerons du permis, de l'interdit, et du pardon."), "رِسَالَة, chapitre 40, p. 120-127")
-SOURCES = sources("chapitre 40", ["وَمِنَ الفَرَائِضِ بِرُّ الوَالِدَيْنِ وَإِنْ كَانَا فَاسِقَيْنِ", "وَيَعُودُهُ إِذَا مَرِضَ وَيُشَمِّتُهُ إِذَا عَطَسَ"])
-RELECTEUR = '''- **À vérifier en priorité** : « même si c'est vrai » pour la ghîba n'est pas dans ce chapitre. C'est une explication connue, tirée d'un hadith.
-- Les exceptions : le livre cite aussi celui qui innove en religion, ou qui pèche en public. La leçon ne cite que le mariage et le témoin. « Protéger quelqu'un d'un danger » est de nous.
-- Rompre avec quelqu'un : le livre le permet avec celui qui innove ou pèche en public. La leçon n'en parle pas.
-- « Ta famille doit voir que tu es devenu meilleur », « sois celui-là », « un appel, une visite, un service » sont de nous.
-- Le début du chapitre résume les leçons passées (ce qui est obligatoire, recommandé ou en plus). La leçon ne le reprend pas.''' + REGLES
+NUMERO, TITRE = 39, "Partager un héritage"
+PLAN = ['Rappel', 'Qui hérite ?', 'Le mari et la femme', 'Les parents et les enfants', 'Un exemple']
+C = "رِسَالَة, chapitre 39, p. %s. " + B
+T = debut(39, "trente-neuvième", "Partager un héritage", "chapitre 39", [
+ f"Beaucoup de familles se disputent pour un héritage. {DIEU}, a donc fixé Lui-même la part de chacun, dans le Coran.",
+ "Nous allons voir les parts les plus simples. Pour un vrai partage, on va toujours voir un spécialiste."]) + [
+rappel(39, "رِسَالَة, chapitre 38, p. 110-115", [
+ ("Qui doit prouver ?", "Celui qui accuse", "Quelqu'un accuse une personne. Qui doit apporter la preuve ?", "Celui qui accuse."),
+ ("Les dettes ou l'héritage d'abord ?", "Les dettes", "Après une mort, que règle-t-on d'abord : les dettes, ou l'héritage ?", "Les dettes.")]),
+tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 39, p. 115", [
+ mot(1, "المِيرَاث", "al-mîrâth", "l'héritage"), rep(3)], [
+ "Deuxième partie. Le mot du jour.",
+ ("C'est المِيرَاث.", .7),
+ "C'est ce que la personne laisse, après avoir payé l'enterrement, les dettes, et le testament.",
+ ("Répète : المِيرَاث.", 3.0)]),
+tb(2, "Ceux qui héritent", C % 115, [
+ pt(0, "Hommes : le fils, le petit-fils, le père, le grand-père, le frère, l'oncle, le mari…"),
+ pt(1, "Femmes : la fille, la fille du fils, la mère, la grand-mère, la sœur, l'épouse")], [
+ "Du côté des hommes, il y a par exemple le fils, le père, le frère, et le mari.",
+ "Du côté des femmes, il y a la fille, la mère, la grand-mère, la sœur, et l'épouse.",
+ "Tout le monde n'hérite pas en même temps. Quand il y a un fils, par exemple, les frères du mort n'ont rien.",
+ "La règle générale : le plus proche passe avant le plus éloigné."]),
+tb(3, "La part du mari", C % 115, [
+ lig(1, "النِّصْفُ", "an-nisf", "La moitié", "si sa femme n'a pas laissé d'enfant"),
+ lig(2, "الرُّبُعُ", "ar-roubou‘", "Le quart", "si elle a laissé un enfant")], [
+ "Troisième partie. Une femme meurt. Que reçoit son mari ?",
+ "Si elle n'a pas d'enfant, il reçoit la moitié.",
+ "Si elle a un enfant, même d'un autre mariage, il reçoit le quart."]),
+tb(3, "La part de la femme", C % 115, [
+ lig(1, "الرُّبُعُ", "ar-roubou‘", "Le quart", "si son mari n'a pas laissé d'enfant"),
+ lig(2, "الثُّمُنُ", "ath-thoumoun", "Le huitième", "s'il a laissé un enfant")], [
+ "Un homme meurt. Que reçoit sa femme ?",
+ "S'il n'a pas d'enfant, elle reçoit le quart.",
+ "S'il a un enfant, elle reçoit le huitième.",
+ "Et son propre argent, à elle, n'entre pas dans le partage. Il reste à elle."]),
+tb(4, "La part des parents", C % "115-116", [
+ lig(0, "السُّدُسُ", "as-soudous", "Le sixième chacun", "si le mort a laissé un fils"),
+ lig(1, "الثُّلُثُ", "ath-thoulouth", "Le tiers pour la mère", "s'il n'a ni enfant, ni plusieurs frères et sœurs")], [
+ "Quatrième partie. Un homme meurt avant ses parents, et il laisse un fils. Son père et sa mère reçoivent chacun un sixième.",
+ "S'il n'a pas d'enfant, ni plusieurs frères et sœurs, sa mère reçoit en général un tiers.",
+ "Et son père prend ce qui reste."]),
+tb(4, "La part des enfants", C % 116, [
+ cit(1, "فَلِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ", "fa-li-dh-dhakari mithlou hazzi l-ounthayayn", "« la part du fils est égale à celle de deux filles »"),
+ pt(3, "Une fille seule : la moitié. Deux filles ou plus : les deux tiers")], [
+ "Les enfants prennent ce qui reste, après les parents et l'époux.",
+ "Quand il y a des fils et des filles, un fils reçoit autant que deux filles.",
+ "Tu te demandes pourquoi ? Rappelle-toi : le mari paie le don du mariage, le logement et la nourriture. La femme garde tout pour elle.",
+ "S'il n'y a qu'une fille, sans fils, elle reçoit la moitié. Deux filles ou plus se partagent les deux tiers."]),
+tb(5, "Un exemple", "Calcul de la leçon, d'après la رِسَالَة, chapitre 39, p. 115-116", [
+ pt(0, "Un homme laisse 24 000 euros, sa femme, un fils et une fille"),
+ pt(1, "La femme : un huitième, 3 000 euros"), pt(2, "Le fils : 14 000 euros"), pt(3, "La fille : 7 000 euros")], [
+ "Cinquième partie. Faisons un calcul ensemble. Un homme laisse vingt-quatre mille euros, sa femme, un fils et une fille.",
+ "Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros.",
+ "On fait trois parts de sept mille. Le fils en prend deux : quatorze mille.",
+ "La fille en prend une : sept mille."]),
+tb(5, "Des cas particuliers", C % "117-118", [
+ cit(1, "وَلَا يَرِثُ المُسْلِمُ الكَافِرَ وَلَا الكَافِرُ المُسْلِمَ", "wa lâ yarithou l-mouslimou l-kâfira wa la l-kâfirou l-mouslim", "Entre un musulman et un non-musulman : pas d'héritage"),
+ pt(3, "Celui qui a tué n'hérite pas")], [
+ "Deux cas à connaître, surtout si tu es converti.",
+ "Dans l'école malikite, on n'hérite pas entre un musulman et un non-musulman. Mais une personne peut faire un don, ou un testament.",
+ "D'autres savants ont permis à un converti d'hériter de ses parents. Avant de décider, parle avec un imam, et avec un notaire.",
+ "Et celui qui a tué quelqu'un exprès n'hérite pas de lui."]),
+] + fin(39, 5, "رِسَالَة, chapitre 39, p. 115-118", [
+ ("La femme, si le mari a un enfant ?", "Un huitième", "Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?", "Un huitième."),
+ ("Une fille seule, sans fils ?", "La moitié", "Il n'y a qu'une fille, sans fils. Quelle est sa part ?", "La moitié."),
+ ("Qui fait un vrai partage ?", "Un spécialiste", "Pour un vrai partage, qui va-t-on voir ?", "Un spécialiste.")],
+ [("Refaire le calcul avec 48 000 euros", "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros."),
+  ("Noter les adresses d'un imam et d'un notaire", "Et note l'adresse d'un imam, et celle d'un notaire.")],
+ ("Chapitre 40 : surveiller sa langue, et respecter les autres", "Dans la leçon quarante, nous parlerons de la langue, du respect, et de la famille."), "رِسَالَة, chapitres 39 et 40, p. 115-127")
+SOURCES = sources("chapitre 39", ["وَهَكَذَا يَكُونُ الأَقْرَبُ أَوْلَى", "وَلَا مِيرَاثَ لِلْإِخْوَةِ وَالأَخَوَاتِ مَعَ الأَبِ وَلَا مَعَ الوَلَدِ الذَّكَرِ"])
+RELECTEUR = '''- **À vérifier en priorité** : le calcul. 24 000 euros : la femme 1/8 = 3 000 ; reste 21 000 ; le fils 14 000, la fille 7 000.
+- **Le converti** : le livre dit qu'un musulman et un non-musulman n'héritent pas l'un de l'autre. La leçon le dit, puis signale que d'autres savants ont permis au converti d'hériter de ses parents. À valider, car la question est très fréquente.
+- « Rappelle-toi : le mari paie… » est une explication courante, pas une phrase de ce chapitre.
+- La part des parents : la leçon simplifie. Le livre donne deux cas spéciaux (époux et deux parents), et la réduction des parts (‘awl).
+- Non repris : le grand-père avec les frères, les sœurs, les petites-filles, les frères par la mère, l'affranchissement, et le divorce pendant une maladie.
+- La loi du pays fixe ses propres règles : la leçon renvoie au notaire.''' + REGLES

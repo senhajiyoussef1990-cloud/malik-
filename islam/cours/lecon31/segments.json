@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente et unième leçon.",
+  "texte": "Bienvenue dans cette trentième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Une bête est une créature de اللَّه, سُبْحَانَهُ وَتَعَالَى. On ne la tue pas pour s'amuser, et on ne la mange pas n'importe comment.",
+  "texte": "Le pèlerin est prêt. Il arrive enfin devant la Ka'ba, la maison que l'on a construite pour adorer اللَّه, سُبْحَانَهُ وَتَعَالَى.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Commençons par la fête du sacrifice. Ensuite, nous parlerons de la viande de tous les jours.",
+  "texte": "Suivons-le, étape par étape.",
   "silence": 0.9
  },
  {
@@ -32,229 +32,211 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Combien de tours fait-on autour de la Ka'ba ?",
+  "texte": "Comment s'appelle l'état du pèlerin ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Sept.",
+  "texte": "C'est الإِحْرَام.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Le neuvième jour, où est le pèlerin ?",
+  "texte": "Dans cet état, peut-on se parfumer ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "À Arafat.",
+  "texte": "Non.",
   "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Le jour de la grande fête, on offre une bête.",
+  "texte": "Deuxième partie. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "En arabe, c'est الأُضْحِيَّة.",
-  "silence": 0.7
+  "texte": "S'il le peut, il l'embrasse, ou il la touche. Puis il tourne sept fois autour de la Ka'ba, qui reste à sa gauche.",
+  "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "C'est une sunna très forte, pour celui qui a les moyens. Celui qui ne peut pas n'est pas en faute.",
+  "texte": "S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit : اللَّهُ أَكْبَرُ.",
   "silence": 0.6
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "Répète : الأُضْحِيَّة.",
-  "silence": 3.0
+  "texte": "À la fin, il prie deux tours.",
+  "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Le plus courant, c'est un mouton d'un an. On peut aussi offrir une chèvre, une vache ou un chameau.",
+  "texte": "Ensuite, il va à Safa, une petite colline. Il s'arrête, et il demande à Dieu ce qu'il veut.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Dans l'école malikite, le mouton est le meilleur choix.",
+  "texte": "Puis il marche jusqu'à Marwa, l'autre colline, et il fait la même chose.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "La bête est en bonne santé : elle n'est ni aveugle d'un œil, ni malade, ni boiteuse, ni toute maigre.",
-  "silence": 0.6
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "On offre quelque chose de beau.",
+  "texte": "Il fait sept trajets. Le premier commence à Safa, le dernier finit à Marwa.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. On attend la fin de la prière, et le sacrifice de l'imam. Celui qui fait le sien avant doit le refaire.",
+  "texte": "Troisième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Si tu n'as pas d'imam, tu te règles sur la mosquée la plus proche.",
+  "texte": "Le huit du mois, tout le monde part à Mina, et y passe la nuit.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "On a trois jours pour le faire, et le premier est le meilleur.",
+  "texte": "Le neuf, on va à Arafat.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "On ne le fait pas pendant la nuit.",
+  "texte": "Le soir, on dort à Mouzdalifa.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Et le dix, au matin, on revient à Mina.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Au moment du sacrifice, on dit :",
+  "texte": "Arafat est une grande plaine. C'est le cœur du pèlerinage.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ.",
-  "silence": 1.0
+  "texte": "On prie, on demande pardon, et on reste là jusqu'au coucher du soleil.",
+  "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Au nom de Dieu, et Dieu est le plus grand.",
-  "silence": 0.6
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne.",
-  "silence": 0.6
- },
- {
-  "id": "t06p4",
-  "scene": 6,
-  "texte": "Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.",
+  "texte": "Puis on part vers Mouzdalifa. Là, on fait les prières du soir, on dort, et on prie l'aube.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "La famille mange une partie de la viande.",
+  "texte": "Quatrième partie. Le dixième jour est le jour de la fête, et il est bien rempli.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Et on en donne aux pauvres : c'est encore mieux.",
+  "texte": "À Mina, le pèlerin lance sept petits cailloux contre un pilier. À chaque caillou, il dit : اللَّهُ أَكْبَرُ.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Mais on ne vend rien de la bête, ni la viande, ni la peau.",
+  "texte": "Ce sont de tout petits cailloux, pas plus gros qu'un noyau de datte.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Ensuite, il sacrifie sa bête, s'il en a une. Il se rase la tête, et il retourne faire sept tours autour de la Ka'ba.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Un bébé est né. Quelle joie !",
+  "texte": "Après cela, il reste trois jours à Mina.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة.",
-  "silence": 0.7
+  "texte": "Chaque jour, l'après-midi, il lance sept cailloux contre chacun des trois piliers.",
+  "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne compte pas le jour de la naissance.",
+  "texte": "Après le premier, puis après le deuxième, il s'arrête pour faire des invocations. Après le dernier, il s'en va.",
   "silence": 0.6
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "On en mange, et on en donne.",
-  "silence": 0.6
- },
- {
-  "id": "t08p4",
-  "scene": 8,
-  "texte": "On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres.",
-  "silence": 0.6
- },
- {
-  "id": "t08p5",
-  "scene": 8,
-  "texte": "Répète : العَقِيقَة.",
-  "silence": 3.0
+  "texte": "Celui qui est pressé peut partir après deux jours.",
+  "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Et la viande de tous les jours ?",
-  "silence": 0.6
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute.",
-  "silence": 0.6
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant.",
+  "texte": "Cinquième partie. Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nourriture, et les bêtes qu'ils ont égorgées.",
+  "texte": "Sur le chemin du retour, il dit une très belle phrase. Écoute.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande.",
-  "silence": 0.6
+  "texte": "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ.",
+  "silence": 1.2
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Dans le doute, choisis une viande dont tu connais l'origine.",
+  "texte": "Nous revenons, nous nous repentons, nous adorons notre Seigneur, et nous Le louons.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Et la chasse ? Chasser pour se nourrir est permis.",
+  "texte": "Et la visite, العُمْرَة ? Elle est beaucoup plus simple. On se met en état de pèlerin, on fait les sept tours, puis Safa et Marwa.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu.",
+  "texte": "L'homme se rase la tête, ou se coupe les cheveux. La femme coupe seulement un peu ses cheveux.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Et c'est fini.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "C'est une sunna très recommandée, au moins une fois dans la vie.",
   "silence": 0.9
  },
  {
@@ -266,37 +248,37 @@
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Peut-on vendre la peau de la bête que l'on a offerte ?",
+  "texte": "Première question. Combien de tours fait-on autour de la Ka'ba ?",
   "silence": 4.0
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Non, on ne vend rien.",
+  "texte": "Sept.",
   "silence": 0.8
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Deuxième question. Combien de jours a-t-on pour faire le sacrifice ?",
+  "texte": "Deuxième question. Le neuvième jour, où est le pèlerin ?",
   "silence": 4.0
  },
  {
   "id": "t12p4",
   "scene": 12,
-  "texte": "Trois jours.",
+  "texte": "À Arafat.",
   "silence": 0.8
  },
  {
   "id": "t12p5",
   "scene": 12,
-  "texte": "Troisième question. Est-ce bien de chasser juste pour s'amuser ?",
+  "texte": "Troisième question. Entre quelles collines le pèlerin marche-t-il ?",
   "silence": 4.0
  },
  {
   "id": "t12p6",
   "scene": 12,
-  "texte": "Non, c'est déconseillé.",
+  "texte": "Entre Safa et Marwa.",
   "silence": 0.8
  },
  {
@@ -308,19 +290,19 @@
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas.",
+  "texte": "Raconte le chemin du pèlerin à une personne de ta famille, dans l'ordre.",
   "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Et regarde d'où vient la viande que tu achètes.",
+  "texte": "Et écris une chose que tu aimerais demander à Dieu, là-bas.",
   "silence": 0.6
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon trente-deux, nous parlerons de la parole donnée : les serments et les vœux.",
+  "texte": "Dans la leçon trente et un, nous parlerons du sacrifice, et de la viande que l'on peut manger.",
   "silence": 0.6
  },
  {

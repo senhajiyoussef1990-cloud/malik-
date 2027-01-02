@@ -1,117 +1,115 @@
-# Leçon 28 : Les récoltes, les troupeaux et la fin du Ramadan
+# Leçon 27 : La zakat : donner une part de son argent
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-huitième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-septième leçon.
 
-Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part. Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan.
+Tout ce que nous avons vient de اللَّه, سُبْحَانَهُ وَتَعَالَى. Et dans cet argent, il y a une part pour les pauvres. Qui doit donner, combien, et quand ? Tu vas voir, le calcul est facile.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 27**
+**Rappel de la leçon 26**
 
-D'abord, deux questions sur la leçon précédente. Pour la zakat de l'argent, on divise par combien ? [silence 4 s] Par quarante. Combien de fois par an donne-t-on la zakat de l'argent ? [silence 4 s] Une fois.
+D'abord, deux questions sur la leçon précédente. La retraite, où la fait-on ? [silence 4 s] À la mosquée. Est-elle obligatoire ? [silence 4 s] Non, c'est une belle action en plus.
 
-*Source : رِسَالَة, chapitre 25, p. 59*
+*Source : رِسَالَة, chapitre 24, p. 58*
 
 
-### 2. Les récoltes
+### 2. Qu'est-ce que la zakat ?
 
-**Le jour de la récolte**
+**Le mot à retenir**
 
-Deuxième partie. Pour les récoltes, on n'attend pas un an. On donne le jour où l'on récolte. Cela concerne ce qui se garde longtemps : le blé, l'orge, les dattes, les raisins secs, ou les olives, pour leur huile.
+Deuxième partie. Le mot du jour est court. C'est الزَّكَاة. C'est l'un des cinq piliers de l'islam, comme la prière et le jeûne. Répète : الزَّكَاة. [silence 3 s]
+
+*Source : Mot tiré du livre, رِسَالَة, chapitre 25, p. 59*
+
+**C'est une obligation**
+
+La zakat est obligatoire sur trois choses : l'argent, les récoltes et les troupeaux. Aujourd'hui, nous parlons de l'argent. Le reste, ce sera dans la prochaine leçon. Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part.
 
 *Source : رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi*
 
-**Quel minimum ?**
 
-Là aussi, il y a un minimum : cinq charges. C'est une grande quantité, plusieurs centaines de kilos. Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien. Si tu as un petit potager, tu peux dormir tranquille.
+### 3. À partir de combien ?
+
+**Une quantité minimum**
+
+Troisième partie. Celui qui a peu d'argent ne paie pas la zakat. Il faut avoir une quantité minimum. Pour l'or, c'est vingt dinars. Le dinar était une pièce en or. Aujourd'hui, on compte environ quatre-vingt-cinq grammes d'or. Ta mosquée peut te dire combien cela fait en argent, cette année. Pour l'argent métal, c'était deux cents pièces, que l'on appelait des dirhams.
+
+*Source : رِسَالَة, chapitre 25, p. 59-60. Trad. L. Bercher, revue par M. Zawi*
+
+**Une année complète**
+
+Il y a une deuxième condition : le temps. Tu as gardé cet argent pendant une année entière ? Alors tu donnes la zakat. Une fois par an, pas plus. On compte l'année du calendrier musulman, celui de la lune.
 
 *Source : رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Les troupeaux
+### 4. Combien donner ?
 
-**À partir de combien de bêtes ?**
+**Le calcul**
 
-Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ? Cinq chameaux : il donne un mouton ou une chèvre. Trente vaches : il donne un veau de deux ans. Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.
+Quatrième partie. Combien donner ? Le quart du dixième. Cela fait un sur quarante. Ou, si tu préfères, deux et demi pour cent. Le plus simple : tu divises par quarante. Un exemple, si tu dépasses le minimum. Tu as quatre mille euros : tu divises par quarante, et tu donnes cent euros.
 
-*Source : رِسَالَة, chapitre 26, p. 62-63. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi*
 
-**Ni la pire, ni la meilleure**
+**Si tu dois de l'argent**
 
-On ne donne pas une bête trop jeune, ni une bête trop vieille. Mais on ne prend pas non plus les plus belles bêtes du berger. On cherche ce qui est juste, pour les pauvres et pour lui.
+Tu as des dettes ? Tu les retires d'abord de ton argent. S'il ne te reste plus assez, tu n'as pas de zakat à payer. Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la zakat, pour une seule année.
 
-*Source : رِسَالَة, chapitre 26, p. 63. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 4. La zakat de la fin du jeûne
-
-**La zakat de la fin du jeûne**
-
-Quatrième partie. Le Ramadan se termine. Avant de faire la fête, on pense aux pauvres. Ce don s'appelle زَكَاةُ الفِطْر. Ainsi, ce jour-là, tout le monde peut manger. Répète : زَكَاةُ الفِطْر. [silence 3 s]
-
-*Source : Mot tiré du livre, رِسَالَة, chapitre 27, p. 64*
-
-**Pour chaque personne**
-
-On la donne pour chaque personne de la famille : les grands et les petits, les hommes et les femmes. Même pour un bébé. Le père donne pour ses enfants, et pour ceux dont il a la charge.
-
-*Source : رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi*
-
-**Combien ?**
-
-Combien ? Quatre fois ce que contiennent deux mains réunies. Cela fait entre deux et trois kilos. On donne ce que les gens mangent le plus dans le pays : du blé, du riz, des dattes, ou de la semoule. Aujourd'hui, beaucoup de mosquées demandent une petite somme d'argent à la place. Il existe plusieurs avis : suis ta mosquée.
-
-*Source : رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 25, p. 60. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Quand la donner
+### 5. Ce qui ne compte pas
 
-**Le bon moment**
+**Ce qui ne compte pas**
 
-Cinquième partie. Le meilleur moment, c'est le matin de la fête, à l'aube, avant d'aller prier. En pratique, prépare ton don quelques jours avant, pour que les pauvres le reçoivent à temps. Ce matin-là, on mange aussi quelque chose avant de sortir. Le jeûne est bien fini.
+Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits : tu ne paies rien pour eux. Les bijoux qu'une femme porte ne comptent pas non plus. Il existe un autre avis : certaines écoles les comptent. Mais les marchandises d'un commerçant, celles qu'il achète pour les revendre, elles, comptent.
 
-*Source : رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 25, p. 61. Trad. L. Bercher, revue par M. Zawi*
+
+**À qui la donner ?**
+
+À qui la donner ? D'abord aux pauvres, et à ceux qui sont dans le besoin. Le Coran donne la liste complète, dans la sourate neuf, au verset soixante. Tu peux la donner toi-même, ou passer par une mosquée ou une association sérieuse. Et on la donne avec discrétion, sans jamais humilier celui qui reçoit.
+
+*Source : Coran, sourate 9, verset 60 (les personnes qui reçoivent la zakat)*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. La zakat d'une récolte, quand la donne-t-on ? [silence 4 s] Le jour de la récolte. Deuxième question. À partir de combien de moutons donne-t-on la zakat ? [silence 4 s] À partir de quarante. Troisième question. La zakat de la fin du jeûne, pour qui la donne-t-on ? [silence 4 s] Pour chaque personne de la famille.
+Terminons par trois questions. Première question. Pour payer la zakat, combien de temps faut-il avoir gardé l'argent ? [silence 4 s] Un an. Deuxième question. Pour faire le calcul, par combien divise-t-on ? [silence 4 s] Par quarante. Troisième question. Paie-t-on la zakat sur la maison que l'on habite ? [silence 4 s] Non.
 
-*Source : Réponses : رِسَالَة, chapitres 25 à 27, p. 59-64*
+*Source : Réponses : رِسَالَة, chapitre 25, p. 59-61*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Compte les personnes de ta famille. Tu sauras combien de parts donner. Et demande à ta mosquée comment elle organise ce don. Dans la leçon vingt-neuf, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents. Et si tu as assez d'argent, note la date, pour compter ton année. Dans la leçon vingt-huit, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 25 à 28, p. 59-67. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 25 à 27, p. 59-64. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitres 25 à 27**
-> فَأَمَّا زَكَاةُ الحَرْثِ فَيَوْمَ حَصَادِهِ
-> وَلَا زَكَاةَ فِي الفَوَاكِهِ وَالخُضَرِ
-> وَلَا خِيَارُ أَمْوَالِ النَّاسِ
-> عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى
-> صَاعًا عَنْ كُلِّ نَفْسٍ
-> وَيُسْتَحَبُّ إِخْرَاجُهَا إِذَا طَلَعَ الفَجْرُ مِنْ يَوْمِ الفِطْرِ
-> وَلَا زَكَاةَ مِنَ الحَبِّ وَالتَّمْرِ فِي أَقَلَّ مِنْ خَمْسَةِ أَوْسُقٍ
-> فَإِذَا بَلَغَتْهَا فَفِيهَا شَاةٌ جَذَعَةٌ أَوْ ثَنِيَّةٌ
-> وَتُؤَدَّى مِنْ جُلِّ عَيْشِ أَهْلِ ذَلِكَ البَلَدِ
+**Risâla, chapitre 25**
+> وَزَكَاةُ العَيْنِ وَالحَرْثِ وَالمَاشِيَةِ فَرِيضَةٌ
+> وَلَا زَكَاةَ مِنَ الذَّهَبِ فِي أَقَلَّ مِنْ عِشْرِينَ دِينَارًا
+> وَالعَيْنُ وَالمَاشِيَةُ فَفِي كُلِّ حَوْلٍ مَرَّةً
+> نِصْفُ دِينَارٍ رُبُعُ العُشْرِ
+> وَلَا مَا يُتَّخَذُ لِلْقِنْيَةِ مِنَ الرِّبَاعِ وَالعُرُوضِ
+> وَمَنْ لَهُ مَالٌ تَجِبُ فِيهِ الزَّكَاةُ وَعَلَيْهِ دَيْنٌ مِثْلُهُ أَوْ يَنْقُصُهُ عَنْ مِقْدَارِ مَالِ الزَّكَاةِ فَلَا زَكَاةَ عَلَيْهِ
+> وَلَا زَكَاةَ عَلَيْهِ فِي دَيْنٍ حَتَّى يَقْبِضَهُ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la zakat de la fin du jeûne en argent. Le livre parle de nourriture. La leçon dit qu'il existe plusieurs avis et renvoie à la mosquée.
-- « Entre deux et trois kilos » et « plusieurs centaines de kilos » (cinq charges, environ 650 kilos) sont des équivalents d'aujourd'hui, ajoutés par nous.
-- « Prépare ton don quelques jours avant » n'est pas dans le livre.
-- La part à donner sur une récolte (un dixième, ou un vingtième si l'on arrose soi-même) n'est pas dans ce chapitre : la leçon ne la dit pas. Faut-il l'ajouter ?
-- Les tableaux complets des chameaux, des vaches et des moutons ne sont pas repris : la leçon donne seulement le premier nombre.
-- Le livre cite aussi l'esclave pour la zakat de la fin du jeûne : la leçon ne le dit pas.
+- **À vérifier en priorité** : les équivalents d'aujourd'hui. Vingt dinars = environ 85 grammes d'or, et les billets comptés comme l'or : ce n'est pas dans le livre. Faut-il compter sur l'or ou sur l'argent métal (200 dirhams, environ 595 grammes) ?
+- La dette : le livre dit qu'elle ne retire la zakat que si la personne n'a pas d'autres biens pour la payer (un second logement, par exemple). La leçon simplifie. Est-ce acceptable ?
+- À qui donner : ce chapitre ne le dit pas. La leçon renvoie au Coran, sourate 9, verset 60.
+- Le commerçant : le livre distingue celui qui vend sans arrêt (il estime sa marchandise chaque année) et celui qui attend une hausse des prix. La leçon dit seulement que les marchandises comptent.
+- « La zakat est l'un des cinq piliers », la voiture, les meubles, et « on la donne avec discrétion » sont de nous.
+- Le chapitre parle aussi des esclaves, des mines, des trésors et de l'impôt des non-musulmans (jizya). La leçon n'en parle pas.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

@@ -1,29 +1,25 @@
 {
- "numero": 28,
- "titre": "Les récoltes, les troupeaux et la fin du Ramadan",
+ "numero": 27,
+ "titre": "La zakat : donner une part de son argent",
  "plan": [
   "Rappel",
-  "Les récoltes",
-  "Les troupeaux",
-  "La zakat de la fin du jeûne",
-  "Quand la donner"
+  "Qu'est-ce que la zakat ?",
+  "À partir de combien ?",
+  "Combien donner ?",
+  "Ce qui ne compte pas"
  ],
  "recitations": [],
  "phon": {
-  "أَرْبَعِينَ شَاةً": "arba‘îna châtan",
+  "الزَّكَاة": "az-zakât",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
-  "ثَلَاثِينَ": "thalâthîn",
-  "خَمْسِ ذَوْدٍ": "khamsi dhawd",
   "رِسَالَة": "Risâla",
-  "زَكَاةُ الفِطْر": "zakâtou l-fitr",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "صَاعًا عَنْ كُلِّ نَفْسٍ": "sâ‘an ‘an koulli nafs",
-  "عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى": "‘alâ koulli kabîrin aw saghîrin dhakarin aw ounthâ",
-  "فَأَمَّا زَكَاةُ الحَرْثِ فَيَوْمَ حَصَادِهِ": "fa-ammâ zakâtou l-harthi fa-yawma hasâdih",
-  "وَلَا خِيَارُ أَمْوَالِ النَّاسِ": "wa lâ khiyârou amwâli n-nâs",
-  "وَلَا زَكَاةَ فِي الفَوَاكِهِ وَالخُضَرِ": "wa lâ zakâta fi l-fawâkihi wa l-khoudar",
-  "وَيُسْتَحَبُّ إِخْرَاجُهَا إِذَا طَلَعَ الفَجْرُ مِنْ يَوْمِ الفِطْرِ": "wa youstahabbou ikhrâjouhâ idhâ tala‘a l-fajrou min yawmi l-fitr"
+  "نِصْفُ دِينَارٍ رُبُعُ العُشْرِ": "nisfou dînârin roubou‘ou l-‘ouchr",
+  "وَالعَيْنُ وَالمَاشِيَةُ فَفِي كُلِّ حَوْلٍ مَرَّةً": "wa l-‘aynou wa l-mâchiyatou fa-fî koulli hawlin marra",
+  "وَزَكَاةُ العَيْنِ وَالحَرْثِ وَالمَاشِيَةِ فَرِيضَةٌ": "wa zakâtou l-‘ayni wa l-harthi wa l-mâchiyati farîda",
+  "وَلَا زَكَاةَ مِنَ الذَّهَبِ فِي أَقَلَّ مِنْ عِشْرِينَ دِينَارًا": "wa lâ zakâta mina dh-dhahabi fî aqalla min ‘ichrîna dînâran",
+  "وَلَا مَا يُتَّخَذُ لِلْقِنْيَةِ مِنَ الرِّبَاعِ وَالعُرُوضِ": "wa lâ mâ youttakhadhou li-l-qinyati mina r-ribâ‘i wa l-‘ouroûd"
  },
  "tableaux": [
   {
@@ -33,7 +29,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-huitième leçon"
+     "f": "Bienvenue dans la vingt-septième leçon"
     }
    ]
   },
@@ -43,191 +39,168 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 28",
-     "x": "Les récoltes, les troupeaux,<br>et la fin du Ramadan",
-     "s": "Lecture guidée de la رِسَالَة, chapitres 25 à 27"
+     "n": "Leçon 27",
+     "x": "La zakat",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 25"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 27",
+   "h": "Rappel de la leçon 26",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "La zakat de l'argent : on divise par combien ?",
-     "y": "Par 40"
+     "x": "La retraite : où la fait-on ?",
+     "y": "À la mosquée"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Combien de fois par an ?",
-     "y": "Une fois"
+     "x": "Est-elle obligatoire ?",
+     "y": "Non"
     }
    ],
-   "s": "رِسَالَة, chapitre 25, p. 59"
+   "s": "رِسَالَة, chapitre 24, p. 58"
   },
   {
    "p": 2,
-   "h": "Le jour de la récolte",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "فَأَمَّا زَكَاةُ الحَرْثِ فَيَوْمَ حَصَادِهِ",
-     "f": "« Pour les récoltes, cet impôt doit être payé le jour de la moisson »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Le blé, l'orge, les dattes, les raisins secs, les olives…"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Quel minimum ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "Rien « pour moins de cinq charges de céréales ou de dattes »"
-    },
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا زَكَاةَ فِي الفَوَاكِهِ وَالخُضَرِ",
-     "f": "« Point de zakat sur les fruits et légumes frais »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "À partir de combien de bêtes ?",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "خَمْسِ ذَوْدٍ",
-     "f": "5 chameaux",
-     "s": "on donne un mouton ou une chèvre"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "ثَلَاثِينَ",
-     "f": "30 vaches",
-     "s": "on donne un veau de deux ans"
-    },
-    {
-     "t": "lig",
-     "q": 3,
-     "a": "أَرْبَعِينَ شَاةً",
-     "f": "40 moutons ou chèvres",
-     "s": "on donne une bête"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 26, p. 62-63. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Ni la pire, ni la meilleure",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا خِيَارُ أَمْوَالِ النَّاسِ",
-     "f": "ni « les animaux qui sont les meilleurs du troupeau »"
-    },
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "Ni les tout petits, ni les bêtes trop vieilles"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 26, p. 63. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "La zakat de la fin du jeûne",
+   "h": "Le mot à retenir",
    "e": [
     {
      "t": "mot",
      "q": 1,
-     "a": "زَكَاةُ الفِطْر",
-     "f": "la zakat de la fin du jeûne"
+     "a": "الزَّكَاة",
+     "f": "la part obligatoire pour les pauvres"
     },
     {
      "t": "rep",
      "q": 3
     }
    ],
-   "s": "Mot tiré du livre, رِسَالَة, chapitre 27, p. 64"
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 25, p. 59"
   },
   {
-   "p": 4,
-   "h": "Pour chaque personne",
+   "p": 2,
+   "h": "C'est une obligation",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى",
-     "f": "« tout musulman majeur ou mineur de l'un ou de l'autre sexe »"
+     "a": "وَزَكَاةُ العَيْنِ وَالحَرْثِ<br>وَالمَاشِيَةِ فَرِيضَةٌ",
+     "f": "« sur l'argent, sur les récoltes et le bétail »… « une prescription divine »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Une quantité minimum",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا زَكَاةَ مِنَ الذَّهَبِ<br>فِي أَقَلَّ مِنْ عِشْرِينَ دِينَارًا",
+     "f": "pas de zakat « sur l'or en quantité moindre que vingt dinars »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Pour l'enfant « qui n'a pas de biens propres, par son père »"
+     "x": "20 dinars : environ 85 grammes d'or"
     }
    ],
-   "s": "رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 25, p. 59-60. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
-   "h": "Combien ?",
+   "p": 3,
+   "h": "Une année complète",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "صَاعًا عَنْ كُلِّ نَفْسٍ",
-     "f": "un ṣâ‘ par personne : quatre fois deux mains pleines"
+     "a": "وَالعَيْنُ وَالمَاشِيَةُ فَفِي كُلِّ حَوْلٍ مَرَّةً",
+     "f": "« pour l'argent et le bétail, une fois par an »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le calcul",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "نِصْفُ دِينَارٍ رُبُعُ العُشْرِ",
+     "f": "« un demi dinar, soit le quart du dixième »"
     },
     {
      "t": "pt",
      "q": 1,
-     "x": "« de la nourriture la plus répandue dans chaque pays »"
+     "x": "1 sur 40, c'est-à-dire 2,5 %"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "4 000 euros : 100 euros"
     }
    ],
-   "s": "رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 5,
-   "h": "Le bon moment",
-   "g": [
-    [
-     "aube",
-     0
-    ]
-   ],
+   "p": 4,
+   "h": "Si tu dois de l'argent",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَيُسْتَحَبُّ إِخْرَاجُهَا إِذَا طَلَعَ الفَجْرُ<br>مِنْ يَوْمِ الفِطْرِ",
-     "f": "« dès l'aurore du jour de la rupture du jeûne »"
+     "x": "Ta dette se retire de ton argent"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Et manger « avant de se rendre » à la prière"
+     "x": "On te doit de l'argent : pas de zakat avant d'être remboursé"
     }
    ],
-   "s": "رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 25, p. 60. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ce qui ne compte pas",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا مَا يُتَّخَذُ لِلْقِنْيَةِ مِنَ الرِّبَاعِ وَالعُرُوضِ",
+     "f": "« ni sur sa maison, ni sur les acquisitions destinées à l'usage personnel »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« ni sur les bijoux d'usage personnel »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 25, p. 61. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "À qui la donner ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "D'abord, les pauvres et ceux qui sont dans le besoin"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Par une mosquée ou une association sérieuse"
+    }
+   ],
+   "s": "Coran, sourate 9, verset 60 (les personnes qui reçoivent la zakat)"
   },
   {
    "p": 5,
@@ -237,25 +210,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Zakat d'une récolte : quand la donner ?",
-     "y": "Le jour de la récolte"
+     "x": "Combien de temps faut-il garder l'argent ?",
+     "y": "Un an"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "À partir de combien de moutons ?",
-     "y": "40"
+     "x": "Par combien divise-t-on ?",
+     "y": "Par 40"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "La zakat de la fin du jeûne : pour qui ?",
-     "y": "Pour chaque personne"
+     "x": "Paie-t-on la zakat sur sa maison ?",
+     "y": "Non"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitres 25 à 27, p. 59-64"
+   "s": "Réponses : رِسَالَة, chapitre 25, p. 59-61"
   },
   {
    "p": 5,
@@ -264,21 +237,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Compter les personnes de sa famille"
+     "x": "Faire le calcul pour 8 000 euros"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Demander à sa mosquée comment elle fait"
+     "x": "Noter la date, si l'on a assez d'argent"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 29",
-     "x": "Chapitre 28 : se préparer au pèlerinage"
+     "n": "Leçon 28",
+     "x": "Chapitres 25 à 27 : les récoltes, les troupeaux, et la fin du Ramadan"
     }
    ],
-   "s": "رِسَالَة, chapitres 25 à 28, p. 59-67. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 25 à 27, p. 59-64. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

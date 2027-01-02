@@ -1,37 +1,53 @@
 {
- "numero": 16,
- "titre": "Prier derrière un imam",
+ "numero": 15,
+ "titre": "Les prières en plus",
  "plan": [
   "Rappel",
-  "L'imam",
-  "Où se placer",
-  "Suivre l'imam",
-  "Arriver en retard"
+  "Autour des cinq prières",
+  "Avant de dormir",
+  "La nuit",
+  "À la mosquée"
  ],
- "recitations": [],
+ "recitations": [
+  {
+   "apres": "t09p0",
+   "verset": "113001-113005",
+   "silence": 1.2
+  },
+  {
+   "apres": "t10p0",
+   "verset": "114001-114006",
+   "silence": 1.2
+  }
+ ],
  "phon": {
-  "الإِمَام": "al-imâm",
-  "الجَمَاعَة": "al-jamâ‘a",
+  "إِلَٰهِ النَّاسِ": "ilâhi n-nâs",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
+  "الشَّفْع": "ach-chaf‘",
+  "الظُّهْر": "adh-dhouhr",
+  "العَصْر": "al-‘asr",
   "اللَّه": "Allâh",
-  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
   "المَغْرِب": "al-maghrib",
+  "النَّوَافِل": "an-nawâfil",
   "الوِتْر": "al-witr",
+  "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ": "alladhî youwaswisou fî soudoûri n-nâs",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "صَلَّى عَنْ يَمِينِ الإِمَامِ وَالمَرْأَةُ خَلْفَهُمَا": "sallâ ‘an yamîni l-imâmi wa l-mar’atou khalfahoumâ",
-  "فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ": "fa-l-yaqdi ba‘da salâmi l-imâmi mâ fâtah",
-  "قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ": "qâmâ khalfahou in kâna s-sabiyyou ya‘qil",
-  "وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ يَقُومُ عَنْ يَمِينِهِ": "wa r-rajoulou l-wâhidou ma‘a l-imâmi yaqoûmou ‘an yamînih",
-  "وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ": "wa lâ yarfa‘ou ahadoun ra’sahou qabla l-imâm",
-  "وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ": "wa man adraka rak‘atan fa-akthara fa-qad adraka l-jamâ‘a",
-  "وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ": "wa man sallâ wahdahou fa-lahou an you‘îda fi l-jamâ‘a",
-  "وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ": "wa ya’oummou n-nâsa afdalouhoum wa afqahouhoum",
-  "وَيَفْتَتِحُ بَعْدَهُ": "wa yaftatihou ba‘dah",
-  "وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ": "wa yaqoûmou r-rajoulâni fa-aktharou khalfah",
-  "وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ": "wa yaqoûmou mina thnatayni ba‘da qiyâmih",
-  "وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ": "wa yaqra’ou ma‘a l-imâmi fîmâ yousirrou fîh, wa lâ yaqra’ou ma‘ahou fîmâ yajharou fîh",
-  "وَيُسَلِّمُ بَعْدَ سَلَامِهِ": "wa yousallimou ba‘da salâmih"
+  "قُلْ أَعُوذُ بِرَبِّ الفَلَقِ": "qoul a‘oûdhou bi-rabbi l-falaq",
+  "قُلْ أَعُوذُ بِرَبِّ النَّاسِ": "qoul a‘oûdhou bi-rabbi n-nâs",
+  "مَلِكِ النَّاسِ": "maliki n-nâs",
+  "مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "Mouhammad, salla Llâhou ‘alayhi wa sallam",
+  "مِنَ الجِنَّةِ وَالنَّاسِ": "mina l-jinnati wa n-nâs",
+  "مِنْ شَرِّ الوَسْوَاسِ الخَنَّاسِ": "min charri l-waswâsi l-khannâs",
+  "مِنْ شَرِّ مَا خَلَقَ": "min charri mâ khalaq",
+  "وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ": "wa afdalou l-layli âkhirouhou fi l-qiyâm",
+  "وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ": "wa lâ salâta nâfilatan ba‘da l-fajri illâ rak‘ata l-fajri ilâ touloû‘i ch-chams",
+  "وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ": "wa lâ yaqdi l-witra man dhakarahou ba‘da an salla s-soubh",
+  "وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ": "wa man dakhala l-masjida ‘alâ woudoû’in fa-lâ yajlis hattâ yousalliya rak‘atayn",
+  "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ": "wa min charri n-naffâthâti fi l-‘ouqad",
+  "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ": "wa min charri hâsidin idhâ hasad",
+  "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ": "wa min charri ghâsiqin idhâ waqab",
+  "وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ": "wa yarka‘ou rak‘atayi l-fajri qabla salâti s-soubhi ba‘da l-fajr"
  },
  "tableaux": [
   {
@@ -41,7 +57,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la seizième leçon"
+     "f": "Bienvenue dans la quinzième leçon"
     }
    ]
   },
@@ -51,101 +67,56 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 16",
-     "x": "Prier derrière un imam",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 11"
+     "n": "Leçon 15",
+     "x": "Les prières en plus",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 10"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 15",
+   "h": "Rappel de la leçon 14",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Quelle prière a un seul tour ?",
-     "y": "الوِتْر"
+     "x": "Combien de tours a la prière de midi ?",
+     "y": "Quatre"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Que fait-on en entrant à la mosquée, avant de s'asseoir ?",
-     "y": "Deux tours de prière"
+     "x": "À l'aube : voix haute ou voix basse ?",
+     "y": "Voix haute"
     }
    ],
-   "s": "رِسَالَة, chapitre 10, p. 38"
+   "s": "رِسَالَة, chapitre 10, p. 33 et 36"
   },
   {
    "p": 2,
-   "h": "Deux mots à retenir",
+   "h": "Le mot à retenir",
    "e": [
     {
-     "t": "lig",
+     "t": "mot",
      "q": 1,
-     "a": "الإِمَام",
-     "f": "L'imam",
-     "s": "celui qui dirige la prière"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "الجَمَاعَة",
-     "f": "Le groupe",
-     "s": "ceux qui prient ensemble"
+     "a": "النَّوَافِل",
+     "f": "les prières en plus"
     },
     {
      "t": "rep",
      "q": 4
     }
    ],
-   "s": "Mots tirés du livre, رِسَالَة, chapitre 11, p. 39"
+   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 10"
   },
   {
    "p": 2,
-   "h": "Qui dirige la prière ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ",
-     "f": "« La direction de la prière des fidèles est confiée au meilleur et au plus versé dans le fiqh parmi eux. »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« La femme ne dirige ni prière d'obligation divine, ni prière surérogatoire, ni les hommes, ni les femmes. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Tu es seul avec l'imam",
+   "h": "Avant la prière de l'aube",
    "g": [
     [
-     "place1",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ<br>يَقُومُ عَنْ يَمِينِهِ",
-     "f": "« L'homme qui est seul avec l'imam se tiendra debout à la droite de celui-ci »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Vous êtes deux, ou plus",
-   "g": [
-    [
-     "place2",
+     "aube",
      0
     ]
    ],
@@ -153,199 +124,276 @@
     {
      "t": "geste",
      "q": 0,
-     "a": "وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ",
-     "f": "« s'ils sont deux hommes et plus »… « ils se tiendront derrière lui »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Avec une femme",
-   "g": [
-    [
-     "place3",
-     0
-    ],
-    [
-     "place4",
-     2
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 0,
-     "a": "صَلَّى عَنْ يَمِينِ الإِمَامِ<br>وَالمَرْأَةُ خَلْفَهُمَا",
-     "f": "« il priera à la droite de l'imam et la femme derrière eux deux »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« Quand un homme prie avec son épouse, celle-ci se tient derrière lui. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Avec un enfant",
-   "g": [
-    [
-     "place5",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 0,
-     "a": "قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ",
-     "f": "« ils se tiendront tous les deux derrière celui-ci »"
+     "a": "وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ",
+     "f": "On les fait « avant la prière du ṣubḥ et après l'aube »"
     },
     {
      "t": "pt",
      "q": 1,
-     "x": "« à condition que l'impubère comprenne la portée de ce qu'il fait »"
+     "x": "« il récitera à voix basse la première sourate du Coran »"
     }
    ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
-   "h": "La règle d'or",
-   "g": [
-    [
-     "suivre",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ",
-     "f": "« Personne ne devra relever la tête avant l'imam »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« il vaut mieux qu'il le fasse après »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Trois moments importants",
+   "p": 2,
+   "h": "Dans la journée",
    "e": [
     {
      "t": "lig",
+     "q": 0,
+     "a": "الظُّهْر",
+     "f": "Après la prière de midi",
+     "s": "4 tours, deux par deux"
+    },
+    {
+     "t": "lig",
      "q": 1,
-     "a": "وَيَفْتَتِحُ بَعْدَهُ",
-     "f": "La phrase qui ouvre la prière",
-     "s": "après l'imam"
+     "a": "العَصْر",
+     "f": "Avant celle de l'après-midi",
+     "s": "4 tours, deux par deux"
     },
     {
      "t": "lig",
      "q": 2,
-     "a": "وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ",
-     "f": "Se lever après deux tours",
-     "s": "quand l'imam est debout"
+     "a": "المَغْرِب",
+     "f": "Après le coucher du soleil",
+     "s": "2 tours, ou plus"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Quand s'arrêter ?",
+   "g": [
+    [
+     "aubeFin",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ<br>إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ",
+     "f": "« Il n'y a pas de prière surérogatoire après le fajr »… « en dehors des deux rak'a-s du fajr »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Après la prière de la nuit",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الشَّفْع",
+     "f": "La paire",
+     "s": "au moins 2 tours"
     },
     {
      "t": "lig",
-     "q": 3,
-     "a": "وَيُسَلِّمُ بَعْدَ سَلَامِهِ",
-     "f": "Le salut de la fin",
-     "s": "après le sien"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Réciter, ou écouter ?",
-   "e": [
+     "q": 2,
+     "a": "الوِتْر",
+     "f": "L'impair",
+     "s": "1 seul tour, pour finir"
+    },
     {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ<br>وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ",
-     "f": "Le fidèle fera avec l'imam « les récitations que celui-ci fait à voix basse ; mais il ne récite pas avec lui ce qu'il dit à voix haute »"
+     "t": "rep",
+     "q": 4
     }
    ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 37-38. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
-   "h": "Si quelqu'un se trompe",
+   "p": 3,
+   "h": "Que réciter ?",
    "e": [
     {
      "t": "pt",
      "q": 1,
-     "x": "L'imam « se prosterne pour la réparer » : les fidèles « devront l'imiter »"
+     "x": "La paire, premier tour : la sourate 87"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "« L'imam porte la responsabilité de toute omission des fidèles qu'il dirige »"
+     "x": "La paire, second tour : la sourate 109"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "« sauf » : un tour, une prosternation, la phrase du début, le salut, l'intention"
+     "x": "L'impair : les sourates 112, 113 et 114"
     }
    ],
-   "s": "رِسَالَة, chapitre 11, p. 39-40. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi. Numéros des sourates donnés par le traducteur"
   },
   {
-   "p": 5,
-   "h": "Tu arrives en retard",
+   "p": 3,
+   "h": "La sourate 113",
    "e": [
     {
-     "t": "cit",
-     "q": 1,
-     "a": "وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ",
-     "f": "« Celui qui arrive assez à temps à la prière pour faire une rak'a ou plus est considéré comme ayant assisté à la prière en commun. »"
+     "t": "appel",
+     "q": 0,
+     "k": "r113001-113005",
+     "m": [
+      [
+       "قُلْ أَعُوذُ بِرَبِّ الفَلَقِ",
+       0.7,
+       "Dis : Je cherche protection auprès du Seigneur de l'aube naissante"
+      ],
+      [
+       "مِنْ شَرِّ مَا خَلَقَ",
+       5.7,
+       "contre le mal des êtres qu'Il a créés"
+      ],
+      [
+       "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+       10.6,
+       "contre le mal de l'obscurité quand elle s'approfondit"
+      ],
+      [
+       "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ",
+       17.3,
+       "contre le mal de celles qui soufflent [les sorcières] sur les nœuds"
+      ],
+      [
+       "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+       24.8,
+       "et contre le mal de l'envieux quand il envie"
+      ]
+     ]
     }
    ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+   "s": "Coran, sourate 113, versets 1 à 5. Trad. M. Hamidullah"
   },
   {
-   "p": 5,
-   "h": "Compléter ce qui manque",
+   "p": 3,
+   "h": "La sourate 114",
+   "e": [
+    {
+     "t": "appel",
+     "q": 0,
+     "k": "r114001-114006",
+     "m": [
+      [
+       "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+       0.5,
+       "Dis : Je cherche protection auprès du Seigneur des hommes"
+      ],
+      [
+       "مَلِكِ النَّاسِ",
+       6.4,
+       "Le Souverain des hommes"
+      ],
+      [
+       "إِلَٰهِ النَّاسِ",
+       10.6,
+       "Dieu des hommes"
+      ],
+      [
+       "مِنْ شَرِّ الوَسْوَاسِ الخَنَّاسِ",
+       15.1,
+       "contre le mal du mauvais conseiller, furtif"
+      ],
+      [
+       "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ",
+       23.0,
+       "qui souffle le mal dans les poitrines des hommes"
+      ],
+      [
+       "مِنَ الجِنَّةِ وَالنَّاسِ",
+       30.8,
+       "qu'il (le conseiller) soit un djinn, ou un être humain"
+      ]
+     ]
+    }
+   ],
+   "s": "Coran, sourate 114, versets 1 à 6. Trad. M. Hamidullah"
+  },
+  {
+   "p": 4,
+   "h": "Prier la nuit",
+   "g": [
+    [
+     "nuit",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ",
+     "f": "« La meilleure partie de la nuit pour les dévotions, c'est la fin. »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« douze rak'a-s, ou dix », puis un tour impair"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Et si je ne me réveille pas ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Tu te réveilles facilement : garde l'impair pour la fin de la nuit"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Tu n'es pas sûr : « qu'il fasse le witr »… « dès le début de la nuit »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« il ne recommencera pas le witr »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Si on l'a oubliée",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ",
-     "f": "« après le salut final dit par l'imam, il devra refaire, à titre compensatoire, ce qu'il a manqué »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Exemple, à l'aube : 1 tour avec l'imam, puis 1 tour seul"
+     "a": "وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ",
+     "f": "« Quand on a oublié le witr, on ne le fait pas à titre compensatoire après la prière du ṣubḥ. »"
     }
    ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
-   "h": "Tu as déjà prié seul ?",
+   "h": "En entrant à la mosquée",
+   "g": [
+    [
+     "mosquee",
+     0
+    ]
+   ],
    "e": [
     {
-     "t": "cit",
-     "q": 0,
-     "a": "وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ",
-     "f": "« Celui qui prie seul a licence [et avantage] de recommencer en commun la prière qu'il a déjà faite »"
+     "t": "geste",
+     "q": 1,
+     "a": "وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ<br>فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+     "f": "Il « ne s'assoira pas avant d'avoir fait deux rak'a-s »"
     },
     {
      "t": "pt",
-     "q": 1,
-     "x": "« Seule, la prière du maġrib ne devra pas être ainsi recommencée. »"
+     "q": 3,
+     "x": "« s'il s'agit d'un moment où il est permis de faire une prière surérogatoire »"
     }
    ],
-   "s": "رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -355,25 +403,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Tu es un homme, seul avec l'imam : de quel côté te mets-tu ?",
-     "y": "À sa droite"
+     "x": "Combien de tours a الوِتْر ?",
+     "y": "Un seul"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "L'imam récite à voix haute : que fais-tu ?",
-     "y": "J'écoute"
+     "x": "Quel est le meilleur moment de la nuit pour prier ?",
+     "y": "La fin de la nuit"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Peut-on relever la tête avant l'imam ?",
-     "y": "Non, jamais"
+     "x": "Que fait-on en entrant à la mosquée, avant de s'asseoir ?",
+     "y": "Deux tours de prière"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 11, p. 39"
+   "s": "Réponses : رِسَالَة, chapitre 10, p. 38"
   },
   {
    "p": 5,
@@ -382,21 +430,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Prier une fois en groupe, à la mosquée ou en famille"
+     "x": "Apprendre la sourate 113 ou la sourate 114"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "S'entraîner à attendre l'imam avant chaque geste"
+     "x": "Essayer la paire et l'impair, après la prière de la nuit"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 17",
-     "x": "Chapitre 12 : se tromper dans la prière"
+     "n": "Leçon 16",
+     "x": "Chapitre 11 : prier derrière un imam"
     }
    ],
-   "s": "رِسَالَة, chapitres 11 et 12, p. 39-42. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 10 et 11, p. 38-39. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

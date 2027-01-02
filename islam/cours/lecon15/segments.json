@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quinzième leçon.",
+  "texte": "Bienvenue dans cette quatorzième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Cinq prières sont obligatoires. Mais on peut en faire d'autres, par amour, pour se rapprocher de اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "texte": "Tu connais maintenant la prière de l'aube, du début à la fin.",
   "silence": 0.5
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Ce sont les prières en plus. Voyons lesquelles, et à quel moment.",
+  "texte": "Bonne nouvelle : les quatre autres se font presque de la même façon. Voyons ce qui change.",
   "silence": 0.9
  },
  {
@@ -32,324 +32,360 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Combien de tours a la prière de midi ?",
+  "texte": "Comment s'appellent les paroles que l'on dit assis ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Quatre.",
+  "texte": "C'est التَّشَهُّد.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "À l'aube, récite-t-on à voix haute ou à voix basse ?",
+  "texte": "Quels mots terminent la prière ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "À voix haute.",
+  "texte": "السَّلَامُ عَلَيْكُمْ.",
   "silence": 0.9
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Ces prières ont un nom.",
-  "silence": 0.5
+  "texte": "Dans certaines prières, on récite à voix haute. Dans d'autres, à voix basse.",
+  "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "النَّوَافِل.",
-  "silence": 0.7
+  "texte": "À voix basse, cela ne veut pas dire dans sa tête.",
+  "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Elles ne sont pas obligatoires. Si tu les fais, c'est un bien en plus.",
-  "silence": 0.6
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "On les fait deux tours par deux tours, avec le salut à la fin.",
-  "silence": 0.6
- },
- {
-  "id": "t03p4",
-  "scene": 3,
-  "texte": "Répète : النَّوَافِل.",
-  "silence": 3.0
+  "texte": "Ta langue bouge, et tu prononces vraiment les mots, tout doucement.",
+  "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "La première est à l'aube. Quand l'aube est apparue, avant la prière obligatoire, on prie deux tours.",
+  "texte": "À voix haute, tu t'entends toi-même, et la personne juste à côté de toi t'entend aussi.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Ils sont courts : dans chacun, on récite seulement la première sourate, à voix basse.",
+  "texte": "Il ne s'agit pas de crier.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "La femme récite aussi, mais moins fort que l'homme.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Après la prière de midi, il est recommandé de prier quatre tours, deux par deux.",
-  "silence": 0.6
+  "texte": "Troisième partie. Chaque prière a son nombre de tours.",
+  "silence": 0.5
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Avant celle de l'après-midi, quatre tours aussi.",
-  "silence": 0.6
+  "texte": "L'aube : deux.",
+  "silence": 0.5
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Après celle du coucher du soleil, deux tours. Et si tu en fais six, c'est très bien.",
-  "silence": 0.6
+  "texte": "Midi : quatre.",
+  "silence": 0.5
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "Tu débutes ? Garde d'abord bien les cinq prières. Le reste viendra après.",
+  "texte": "L'après-midi : quatre.",
+  "silence": 0.5
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Le coucher du soleil : trois.",
+  "silence": 0.5
+ },
+ {
+  "id": "t05p5",
+  "scene": 5,
+  "texte": "Et la nuit : quatre.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Il y a aussi un moment où l'on ne fait pas de prière en plus.",
-  "silence": 0.5
+  "texte": "Quand la prière a trois ou quatre tours, on s'assoit au milieu, après le deuxième.",
+  "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Quand l'aube est là, on fait seulement les deux petits tours, puis la prière obligatoire. Ensuite, on attend que le soleil soit levé.",
+  "texte": "On dit les paroles que tu as apprises, jusqu'à la fin de l'attestation de foi. Mais on ne fait pas encore le salut.",
+  "silence": 0.7
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "On se lève.",
+  "silence": 0.5
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Et une fois bien debout, pas avant, on dit :",
+  "silence": 0.4
+ },
+ {
+  "id": "t06p4",
+  "scene": 6,
+  "texte": "اللَّهُ أَكْبَرُ.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Troisième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières.",
-  "silence": 0.5
+  "texte": "Dans le troisième et le quatrième tour, c'est plus court.",
+  "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "La première s'appelle الشَّفْع. Elle a deux tours, avec le salut à la fin.",
+  "texte": "On récite seulement la première sourate, à voix basse. Pas d'autre sourate après.",
   "silence": 0.7
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "La seconde s'appelle الوِتْر. Elle a un seul tour. C'est la seule prière comme cela.",
-  "silence": 0.7
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "On les récite à voix haute.",
-  "silence": 0.5
- },
- {
-  "id": "t07p4",
-  "scene": 7,
-  "texte": "Répète : الشَّفْع.",
-  "silence": 3.0
- },
- {
-  "id": "t07p5",
-  "scene": 7,
-  "texte": "الوِتْر.",
-  "silence": 3.0
+  "texte": "À la fin du dernier tour, on s'assoit, on dit les paroles, et cette fois, on fait le salut.",
+  "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Dans chaque tour, on commence toujours par la première sourate. Puis on ajoute :",
+  "texte": "Quatrième partie. Prenons-les une par une.",
   "silence": 0.5
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Dans le premier tour de la paire, la sourate quatre-vingt-sept.",
-  "silence": 0.6
+  "texte": "الظُّهْر.",
+  "silence": 0.7
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Dans le second, la sourate cent neuf.",
+  "texte": "Tout se récite à voix basse.",
   "silence": 0.6
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Et dans le tour impair, les trois dernières sourates du Coran, l'une après l'autre.",
-  "silence": 0.6
- },
- {
-  "id": "t08p4",
-  "scene": 8,
-  "texte": "Tu connais déjà la cent douze, depuis la leçon deux. Écoutons les deux autres.",
+  "texte": "Dans les deux premiers tours, on récite des sourates assez longues, comme à l'aube, ou un peu moins.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "On y demande à Dieu de nous protéger du mal.",
-  "silence": 0.8
+  "texte": "العَصْر.",
+  "silence": 0.7
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "On fait exactement comme à midi, à voix basse.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Mais on choisit des sourates courtes. Par exemple, celle que tu vas entendre.",
+  "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Et voici la dernière sourate du Coran. On y demande la protection contre les mauvaises pensées.",
+  "texte": "Voici la sourate quatre-vingt-dix-sept. Elle parle de la nuit où le Coran est descendu.",
   "silence": 0.8
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Quatrième partie. Quand tout le monde dort, certains se lèvent pour prier.",
-  "silence": 0.5
+  "texte": "المَغْرِب.",
+  "silence": 0.7
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Le meilleur moment, c'est la fin de la nuit, juste avant l'aube.",
+  "texte": "Les deux premiers tours sont à voix haute, avec une sourate courte.",
   "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ priait ainsi, la nuit : dix ou douze tours, puis un seul pour finir.",
+  "texte": "Dans le troisième, on récite seulement la première sourate.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Quand faire la prière impaire ?",
-  "silence": 0.5
+  "texte": "العِشَاء.",
+  "silence": 0.7
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Si tu es sûr de te réveiller, garde-la pour la fin de la nuit. C'est mieux.",
+  "texte": "Les deux premiers tours sont à voix haute. La sourate est un peu plus longue que celle de l'après-midi.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Si tu n'es pas sûr, fais-la avant de dormir.",
-  "silence": 0.6
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Et si tu te réveilles quand même ? Tu peux prier encore, deux tours par deux tours. Mais tu ne refais pas l'impair.",
+  "texte": "Les deux derniers sont à voix basse, avec la première sourate seulement.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Tu as oublié la prière impaire, et tu as déjà fait celle de l'aube ? Alors, c'est passé : on ne la rattrape pas.",
-  "silence": 0.9
+  "texte": "Voici tout sur une seule page. À l'aube, deux tours, à voix haute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "À midi, quatre tours, à voix basse.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "L'après-midi, quatre tours, à voix basse aussi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Au coucher du soleil, trois tours. Les deux premiers sont à voix haute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "Et la nuit, quatre tours. Les deux premiers sont à voix haute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p5",
+  "scene": 13,
+  "texte": "Fais une photo de cet écran : elle t'aidera les premiers jours.",
+  "silence": 3.0
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Cinquième partie. Tu entres dans une mosquée, et tu as tes ablutions.",
-  "silence": 0.5
+  "texte": "Cinquième partie. La femme fait les mêmes gestes que l'homme.",
+  "silence": 0.6
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Avant de t'asseoir, tu pries deux tours.",
-  "silence": 0.6
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "C'est une belle façon de saluer ce lieu.",
-  "silence": 0.5
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "On le fait seulement si c'est un moment où les prières en plus sont permises.",
+  "texte": "Il y a une différence : elle garde les bras et les jambes plus près du corps, quand elle est assise et quand elle se prosterne.",
   "silence": 0.9
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Un dernier conseil. Évite de dormir avant la prière de la nuit : tu risques de la manquer.",
+  "silence": 0.6
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "Première question. Combien de tours a الوِتْر ?",
-  "silence": 4.0
- },
- {
-  "id": "t15p2",
-  "scene": 15,
-  "texte": "Un seul.",
-  "silence": 0.8
- },
- {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Deuxième question. Quel est le meilleur moment de la nuit pour prier ?",
-  "silence": 4.0
- },
- {
-  "id": "t15p4",
-  "scene": 15,
-  "texte": "La fin de la nuit.",
-  "silence": 0.8
- },
- {
-  "id": "t15p5",
-  "scene": 15,
-  "texte": "Troisième question. Que fait-on en entrant à la mosquée, avant de s'asseoir ?",
-  "silence": 4.0
- },
- {
-  "id": "t15p6",
-  "scene": 15,
-  "texte": "On prie deux tours.",
+  "texte": "Et après, évite de bavarder sans besoin. Va te reposer, car l'aube arrive vite.",
   "silence": 0.9
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Apprends une des deux sourates que tu viens d'entendre.",
-  "silence": 0.5
+  "texte": "Première question. Combien de tours a la prière du coucher du soleil ?",
+  "silence": 4.0
  },
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "Et essaie la paire et l'impair, un soir, après la prière de la nuit.",
-  "silence": 0.6
+  "texte": "Trois.",
+  "silence": 0.8
  },
  {
   "id": "t16p3",
   "scene": 16,
-  "texte": "Dans la leçon seize, tu apprendras à prier derrière un imam.",
-  "silence": 0.6
+  "texte": "Deuxième question. À midi, récite-t-on à voix haute ou à voix basse ?",
+  "silence": 4.0
  },
  {
   "id": "t16p4",
   "scene": 16,
+  "texte": "À voix basse.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Troisième question. Que récite-t-on dans les deux derniers tours ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p6",
+  "scene": 16,
+  "texte": "La première sourate seulement.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Apprends le nombre de tours des cinq prières.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et commence à prier, sans attendre de tout savoir par cœur. Au début, une feuille à côté de toi peut t'aider.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "اللَّه, سُبْحَانَهُ وَتَعَالَى, connaît ton effort. Dans la leçon quinze, nous verrons les prières que l'on fait en plus.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

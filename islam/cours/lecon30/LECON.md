@@ -1,99 +1,105 @@
-# Leçon 30 : Le pèlerinage (2) : jour après jour
+# Leçon 29 : Le pèlerinage (1) : se préparer
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trentième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-neuvième leçon.
 
-Le pèlerin est prêt. Il arrive enfin devant la Ka'ba, la maison que l'on a construite pour adorer اللَّه, سُبْحَانَهُ وَتَعَالَى. Suivons-le, étape par étape.
+Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à اللَّه, سُبْحَانَهُ وَتَعَالَى. Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 29**
+**Rappel de la leçon 28**
 
-D'abord, deux questions sur la leçon précédente. Comment s'appelle l'état du pèlerin ? [silence 4 s] C'est الإِحْرَام. Dans cet état, peut-on se parfumer ? [silence 4 s] Non.
+D'abord, deux questions sur la leçon précédente. La zakat de la fin du jeûne, pour qui la donne-t-on ? [silence 4 s] Pour chaque personne de la famille. Et quel est le meilleur moment ? [silence 4 s] Le matin de la fête, à l'aube.
 
-*Source : رِسَالَة, chapitre 28, p. 64-67*
+*Source : رِسَالَة, chapitre 27, p. 64*
 
 
-### 2. Arriver à La Mecque
+### 2. Qu'est-ce que le pèlerinage ?
 
-**Tourner autour de la Ka'ba**
+**Deux mots à retenir**
 
-Deuxième partie. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba. S'il le peut, il l'embrasse, ou il la touche. Puis il tourne sept fois autour de la Ka'ba, qui reste à sa gauche. S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit : اللَّهُ أَكْبَرُ. À la fin, il prie deux tours.
+Deuxième partie. Il y a deux voyages à La Mecque. Le grand, à des jours précis de l'année : c'est الحَجّ. Le petit, plus court, que l'on peut faire presque toute l'année : c'est العُمْرَة. Répète : الحَجّ. [silence 3 s] العُمْرَة. [silence 3 s]
+
+*Source : Mots tirés du livre, رِسَالَة, chapitre 28, p. 64*
+
+**Une fois dans la vie**
+
+Le grand pèlerinage est obligatoire une seule fois dans la vie, pour l'adulte qui le peut. Pouvoir, qu'est-ce que cela veut dire ? La route est sûre, tu as assez d'argent pour le voyage, et tu es en bonne santé. S'il te manque une de ces choses, tu n'as rien à te reprocher.
+
+*Source : رِسَالَة, chapitre 28, p. 64. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 3. Se mettre en état
+
+**L'état du pèlerin**
+
+Troisième partie. Avant d'arriver à La Mecque, le pèlerin entre dans un état spécial. Cela s'appelle الإِحْرَام. À partir de ce moment, certaines choses lui sont interdites, jusqu'à la fin. Répète : الإِحْرَام. [silence 3 s]
+
+*Source : Mot tiré du livre, رِسَالَة, chapitre 28, p. 64*
+
+**Où commence-t-il ?**
+
+On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits précis, selon la route par laquelle tu arrives. On ne les dépasse pas sans être en état de pèlerin. Pour ceux qui viennent du Maghreb, d'Égypte ou de Syrie, l'endroit est Al Jouhfa. Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler.
+
+*Source : رِسَالَة, chapitre 28, p. 64. Trad. L. Bercher, revue par M. Zawi*
+
+**Les gestes, dans l'ordre**
+
+D'abord, on fait le grand lavage. Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales. Riche ou pauvre, on ne voit plus la différence. Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite.
 
 *Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
 
-**Entre Safa et Marwa**
 
-Ensuite, il va à Safa, une petite colline. Il s'arrête, et il demande à Dieu ce qu'il veut. Puis il marche jusqu'à Marwa, l'autre colline, et il fait la même chose. Il fait sept trajets. Le premier commence à Safa, le dernier finit à Marwa.
+### 4. La phrase du pèlerin
 
-*Source : رِسَالَة, chapitre 28, p. 65-66. Trad. L. Bercher, revue par M. Zawi*
+**Me voici**
 
+Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié. لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici. Écoute encore, et répète : لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. [silence 7 s]
 
-### 3. Vers Arafat
+*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
 
-**Le chemin des jours**
+**La seconde moitié**
 
-Troisième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage. Le huit du mois, tout le monde part à Mina, et y passe la nuit. Le neuf, on va à Arafat. Le soir, on dort à Mouzdalifa. Et le dix, au matin, on revient à Mina.
+إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé. À toi : إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. [silence 7 s] On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.
 
-*Source : Résumé de la leçon. رِسَالَة, chapitre 28, p. 66*
-
-**Le jour d'Arafat**
-
-Arafat est une grande plaine. C'est le cœur du pèlerinage. On prie, on demande pardon, et on reste là jusqu'au coucher du soleil. Puis on part vers Mouzdalifa. Là, on fait les prières du soir, on dort, et on prie l'aube.
-
-*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Le jour du sacrifice
+### 5. Ce qui est interdit
 
-**Le dixième jour**
+**Ce que le pèlerin évite**
 
-Quatrième partie. Le dixième jour est le jour de la fête, et il est bien rempli. À Mina, le pèlerin lance sept petits cailloux contre un pilier. À chaque caillou, il dit : اللَّهُ أَكْبَرُ. Ce sont de tout petits cailloux, pas plus gros qu'un noyau de datte. Ensuite, il sacrifie sa bête, s'il en a une. Il se rase la tête, et il retourne faire sept tours autour de la Ka'ba.
+Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses. Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse. Il ne se coupe ni les ongles, ni les cheveux. L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil.
 
-*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
 
-**Les jours de Mina**
+**Et pour la femme ?**
 
-Après cela, il reste trois jours à Mina. Chaque jour, l'après-midi, il lance sept cailloux contre chacun des trois piliers. Après le premier, puis après le deuxième, il s'arrête pour faire des invocations. Après le dernier, il s'en va. Celui qui est pressé peut partir après deux jours.
+La femme garde ses habits normaux et ses chaussures. Mais elle laisse son visage et ses mains découverts. Pour le reste, les interdits sont les mêmes que pour l'homme.
 
-*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
 
+**Si l'on est obligé**
 
-### 5. La fin, et la visite
+Et si tu es malade, et que tu dois te raser la tête ? C'est permis. Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton.
 
-**Au revoir, La Mecque**
-
-Cinquième partie. Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir.
-
-*Source : رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi*
-
-**La phrase du retour**
-
-Sur le chemin du retour, il dit une très belle phrase. Écoute. آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ. Nous revenons, nous nous repentons, nous adorons notre Seigneur, et nous Le louons.
-
-*Source : رِسَالَة, chapitre 28, p. 68. Trad. L. Bercher, revue par M. Zawi*
-
-**La visite, plus courte**
-
-Et la visite, العُمْرَة ? Elle est beaucoup plus simple. On se met en état de pèlerin, on fait les sept tours, puis Safa et Marwa. L'homme se rase la tête, ou se coupe les cheveux. La femme coupe seulement un peu ses cheveux. Et c'est fini. C'est une sunna très recommandée, au moins une fois dans la vie.
-
-*Source : رِسَالَة, chapitre 28, p. 66 et 68. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Combien de tours fait-on autour de la Ka'ba ? [silence 4 s] Sept. Deuxième question. Le neuvième jour, où est le pèlerin ? [silence 4 s] À Arafat. Troisième question. Entre quelles collines le pèlerin marche-t-il ? [silence 4 s] Entre Safa et Marwa.
+Terminons par trois questions. Première question. Combien de fois le grand pèlerinage est-il obligatoire ? [silence 4 s] Une seule fois dans la vie. Deuxième question. Comment s'appelle l'état du pèlerin ? [silence 4 s] C'est الإِحْرَام. Troisième question. Dans cet état, peut-on se parfumer ? [silence 4 s] Non.
 
-*Source : Réponses : رِسَالَة, chapitre 28, p. 65-68*
+*Source : Réponses : رِسَالَة, chapitre 28, p. 64-67*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Raconte le chemin du pèlerin à une personne de ta famille, dans l'ordre. Et écris une chose que tu aimerais demander à Dieu, là-bas. Dans la leçon trente et un, nous parlerons du sacrifice, et de la viande que l'on peut manger. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Réécoute la phrase du pèlerin, et apprends-la par cœur. Et si tu connais une personne qui a fait le voyage, écoute son récit. Dans la leçon trente, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 28 et 29, p. 64-72. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 64-68. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
@@ -101,26 +107,24 @@ Pour la prochaine fois, voici ton travail. Raconte le chemin du pèlerin à une 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Risâla, chapitre 28**
-> يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ
-> ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ
-> فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ
-> رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ
-> وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ
-> فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ
-> آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ
-> وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ
-> ثُمَّ يَخْرُجُ يَوْمَ التَّرْوِيَةِ إِلَى مِنًى
-> وَسُنَّةُ المَرْأَةِ التَّقْصِيرُ
-> وَالإِفْرَادُ بِالحَجِّ أَفْضَلُ
+> فَرِيضَةٌ عَلَى كُلِّ مَنِ اسْتَطَاعَ إِلَى ذَلِكَ سَبِيلًا
+> وَإِنَّمَا يُؤْمَرُ أَنْ يُحْرِمَ مِنَ المِيقَاتِ
+> وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ
+> لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ
+> إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ
+> وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ
+> وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا
+> وَيُحْرِمُ الحَاجُّ أَوِ المُعْتَمِرُ بِإِثْرِ صَلَاةِ فَرِيضَةٍ أَوْ نَافِلَةٍ
+> وَلَا يُغَطِّي رَأْسَهُ فِي الإِحْرَامِ وَلَا يَحْلِقُهُ إِلَّا مِنْ ضَرُورَةٍ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : l'ordre des jours. Le 8 à Mina, le 9 à Arafat, la nuit à Mouzdalifa, le 10 à Mina, puis trois jours.
-- Les cailloux des jours suivants : l'arabe dit « quand le soleil décline » (après midi). La traduction française dit « au coucher du soleil ». La leçon suit l'arabe (« l'après-midi »).
-- « C'est le cœur du pèlerinage », « il ne pousse personne » et la traduction de Mouzdalifa par « on dort » sont de nous.
-- Le livre préfère le grand pèlerinage seul (ifrâd) aux deux autres façons (tamattou‘ et qirân), qui demandent un sacrifice. La leçon n'en parle pas. Faut-il l'ajouter ? Beaucoup de pèlerins font aujourd'hui la visite, puis le pèlerinage.
-- La porte d'entrée, le pas rapide des trois premiers tours, et l'angle yéménite ne sont pas dits.
-- Dessin des sept tours : vu du dessus, le pèlerin tourne dans le sens inverse des aiguilles d'une montre, la Ka'ba à sa gauche. Dessin du chemin : simple schéma, sans échelle.
-- La phrase du retour est dite par Muhammad Jumah (OpenDua). Le livre la continue par deux phrases que la leçon ne reprend pas.
+- **À vérifier en priorité** : l'ombrelle (« une ombrelle peut le protéger du soleil ») n'est pas dans le livre. Est-ce juste dans l'école malikite, ou faut-il l'enlever ?
+- La femme : le livre dit que son état concerne son visage et ses mains. La note du traducteur ajoute qu'elle peut laisser pendre un tissu devant son visage. La leçon n'en parle pas.
+- Les endroits de départ : seuls deux sont nommés. Le livre donne aussi ceux de l'Irak, du Yémen et du Najd. L'avion est ajouté par nous.
+- Les deux tissus blancs et les sandales : le livre dit seulement « sans vêtement cousu ».
+- La chasse : le livre détaille la réparation. La leçon n'en parle pas.
+- Le livre préfère le grand pèlerinage seul (ifrâd) à la visite suivie du pèlerinage (tamattou‘) ou aux deux ensemble (qirân). Ce sera signalé dans la leçon 30.
+- La phrase du pèlerin est dite par Muhammad Jumah (OpenDua), dans les mêmes mots que le livre.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

@@ -14,13 +14,13 @@
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Tu sais maintenant te purifier. Il est temps de parler de la prière.",
-  "silence": 0.5
+  "texte": "Pour prier, on se lave avec de l'eau. Mais que faire quand il n'y en a pas, ou quand on est malade ?",
+  "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Aujourd'hui, tu vas apprendre le nom des cinq prières, et l'heure de chacune.",
+  "texte": "Aujourd'hui, tu vas découvrir deux facilités. La première remplace l'eau. La seconde concerne les chaussures.",
   "silence": 0.9
  },
  {
@@ -32,396 +32,498 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Que veut dire le mot التَّيَمُّم ?",
+  "texte": "Que veut dire le mot الغُسْل ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Se purifier avec la terre, sans eau.",
+  "texte": "Le grand lavage.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Et combien de fois pose-t-on les mains sur la terre ?",
+  "texte": "Et par quel côté du corps commence-t-on ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Deux fois.",
-  "silence": 0.9
+  "texte": "Par le côté droit.",
+  "silence": 0.8
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Combien y a-t-il de prières dans une journée ?",
-  "silence": 0.7
+  "texte": "Deuxième partie. Le premier mot de cette leçon est التَّيَمُّم. C'est se purifier avec de la terre propre, quand on ne peut pas utiliser l'eau.",
+  "silence": 0.8
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Il y en a cinq, et elles sont obligatoires pour chaque musulman.",
-  "silence": 0.6
+  "texte": "Écoute, puis répète : التَّيَمُّم.",
+  "silence": 3.0
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "C'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous les demande.",
-  "silence": 0.9
+  "texte": "Encore une fois : التَّيَمُّم.",
+  "silence": 3.0
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Dans le Coran, Dieu dit que chaque prière a son heure. Écoute ce verset en entier.",
-  "silence": 0.7
+  "texte": "Quand peut-on le faire ? Voici le premier cas.",
+  "silence": 0.5
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "As-tu compris ? La prière est obligatoire, et chaque prière se fait à son heure.",
+  "texte": "Tu es en voyage. C'est l'heure de prier, et tu n'as pas d'eau. Tu penses que tu n'en trouveras pas à temps.",
+  "silence": 0.7
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Alors, tu te purifies avec la terre. C'est obligatoire.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Voici leurs noms, dans l'ordre de la journée. Écoute, puis répète après moi.",
-  "silence": 0.6
+  "texte": "Parfois, il y a de l'eau, mais tu ne peux pas l'utiliser. Il y a trois cas.",
+  "silence": 0.5
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "À l'aube, c'est الصُّبْح.",
-  "silence": 3.0
+  "texte": "Tu es malade, et tu ne peux pas toucher l'eau. En voyage ou chez toi, c'est la même règle.",
+  "silence": 0.7
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Au milieu du jour, c'est الظُّهْر.",
-  "silence": 3.0
+  "texte": "Ou bien tu es malade, tu peux toucher l'eau, mais il n'y a personne pour te la donner.",
+  "silence": 0.7
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "L'après-midi, c'est العَصْر.",
-  "silence": 3.0
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Au coucher du soleil, c'est المَغْرِب.",
-  "silence": 3.0
- },
- {
-  "id": "t05p5",
-  "scene": 5,
-  "texte": "Et la nuit, c'est العِشَاء.",
-  "silence": 3.0
+  "texte": "Ou bien tu voyages, et il y a de l'eau tout près. Mais tu as peur des voleurs, ou des animaux sauvages.",
+  "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie : les prières du jour. La première est الصُّبْح, la prière de l'aube.",
+  "texte": "Tu es en voyage. Faut-il attendre de trouver de l'eau ? Cela dépend.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Il fait encore nuit. Puis une première lumière apparaît dans le ciel, vers l'est. Le temps de la prière commence.",
-  "silence": 1
+  "texte": "Tu es sûr d'en trouver à temps ? Alors, tu attends, jusqu'à la fin du temps de la prière.",
+  "silence": 0.7
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Il se termine quand il fait bien clair, et que le bord du soleil va se montrer.",
-  "silence": 0.8
+  "texte": "Tu penses que tu n'en trouveras pas ? Alors, n'attends pas : purifie-toi avec la terre dès le début.",
+  "silence": 0.7
  },
  {
   "id": "t06p3",
   "scene": 6,
-  "texte": "Mais le mieux, c'est de prier au début.",
+  "texte": "Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière. C'est pareil si tu espères arriver à l'eau, mais que tu as peur d'arriver trop tard.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Pour les deux prières suivantes, on regarde l'ombre. Voici un exemple, pour bien comprendre.",
+  "texte": "Parfois, on a déjà prié sans eau, et on trouve de l'eau avant la fin du temps de la prière. Trois personnes recommencent alors leur prière.",
   "silence": 0.5
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Imagine un bâton planté dans le sol. Avec le soleil, il fait une ombre.",
-  "silence": 0.7
+  "texte": "Le malade qui n'avait personne pour lui donner de l'eau.",
+  "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Au milieu du jour, le soleil est tout en haut. L'ombre est alors très courte.",
-  "silence": 0.7
+  "texte": "Celui qui avait peur des animaux sauvages, ou d'un autre danger.",
+  "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Ensuite, le soleil descend, et l'ombre grandit.",
-  "silence": 2.4
+  "texte": "Et le voyageur qui espérait arriver à l'eau, mais qui craignait de ne pas y arriver à temps.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p4",
+  "scene": 7,
+  "texte": "Les autres n'ont rien à refaire.",
+  "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "La deuxième prière est الظُّهْر, la prière du milieu du jour.",
-  "silence": 0.5
+  "texte": "Peut-on faire deux prières de suite, sans refaire ces gestes ?",
+  "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Le soleil est tout en haut. Dès qu'il commence à descendre, l'ombre commence à grandir. C'est l'heure de prier.",
-  "silence": 0.8
+  "texte": "Non. On les refait pour chaque prière.",
+  "silence": 0.7
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Ce temps se termine quand l'ombre a grandi de la taille du bâton.",
-  "silence": 1.6
+  "texte": "Il y a une exception : le malade qui ne peut pas toucher l'eau, quand son mal dure encore à la prière suivante.",
+  "silence": 0.7
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "On ne compte donc pas la petite ombre du milieu du jour.",
+  "texte": "Mais il existe un autre avis : même ce malade refait les gestes pour chaque prière.",
+  "silence": 0.7
+ },
+ {
+  "id": "t08p4",
+  "scene": 8,
+  "texte": "Et les prières oubliées ? D'après مَالِك, on peut les rattraper toutes après une seule fois.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Et en été ?",
-  "silence": 0.5
+  "texte": "Troisième partie : les gestes. Et d'abord, avec quoi ?",
+  "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "En été, il est recommandé de prier un peu plus tard, quand l'ombre a grandi d'un quart du bâton.",
+  "texte": "Avec ce qu'il y a à la surface du sol : de la terre, du sable, de la pierre, ou un sol où il y a du sel.",
   "silence": 0.7
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Un quart, c'est un petit morceau : quatre quarts font un bâton entier.",
-  "silence": 0.7
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "Il existe aussi d'autres avis sur ce point.",
+  "texte": "Mais attention : cette terre doit être propre.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "La troisième prière est العَصْر, la prière de l'après-midi.",
-  "silence": 0.5
+  "texte": "Avant tout, il y a l'intention, dans ton cœur. Tu t'en souviens ? Aucun acte ne vaut sans elle.",
+  "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Son temps commence quand celui de la prière précédente se termine. L'une finit, et l'autre commence.",
-  "silence": 0.8
+  "texte": "Premier geste : pose tes mains sur le sol.",
+  "silence": 1
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Il se termine quand l'ombre a grandi de deux fois la taille du bâton.",
+  "texte": "S'il reste de la poussière dessus, secoue-les légèrement.",
   "silence": 1.6
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Il existe un autre avis, celui de مَالِك : ce temps dure tant que le soleil ne pâlit pas. Pâlir, c'est devenir moins brillant.",
-  "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Quatrième partie : les prières du soir. La quatrième prière est المَغْرِب.",
-  "silence": 0.5
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Son temps, c'est le coucher du soleil.",
+  "texte": "Deuxième geste : le visage. Passe tes mains sur tout ton visage, en frottant légèrement.",
   "silence": 1.8
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Quand le soleil se cache, cette prière est obligatoire, et on ne la retarde pas. On la fait donc tout de suite.",
-  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "La cinquième prière est العِشَاء, la prière de la nuit.",
-  "silence": 0.5
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Après le coucher du soleil, il reste une lueur rouge dans le ciel. Il faut attendre qu'elle disparaisse.",
-  "silence": 0.8
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Quand il n'y a plus de rouge, le temps de la prière commence.",
+  "texte": "Troisième geste : pose encore tes mains sur le sol. Cette fois, c'est pour les bras.",
   "silence": 1.6
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Tu as une occupation, ou une excuse ? Tu peux attendre jusqu'à la fin du premier tiers de la nuit. On coupe la nuit en trois parts, et on prend la première.",
-  "silence": 0.8
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Mais il vaut mieux prier tout au début.",
-  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Encore un conseil pour le soir : ne dors pas avant d'avoir fait cette prière. Ce n'est pas bien vu.",
-  "silence": 0.6
+  "texte": "Quatrième geste : le bras droit. Regarde bien le dessin.",
+  "silence": 0.5
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Et après la prière, évite de discuter sans raison sérieuse.",
-  "silence": 0.9
+  "texte": "Avec ta main gauche, commence au bout des doigts de ta main droite.",
+  "silence": 0.7
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Passe sur le dos de la main, puis sur l'avant-bras, jusqu'au coude. L'avant-bras, c'est la partie du bras entre la main et le coude.",
+  "silence": 1.4
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Cinquième partie. Reprenons la journée, du matin au soir. Répète chaque nom avec moi.",
-  "silence": 0.8
+  "texte": "Puis passe à l'intérieur du bras. Reviens du pli du coude jusqu'au poignet.",
+  "silence": 1
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "C'est l'aube : الصُّبْح.",
-  "silence": 3.0
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "C'est le milieu du jour : الظُّهْر.",
-  "silence": 3.0
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "C'est l'après-midi : العَصْر.",
-  "silence": 3.0
- },
- {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "C'est le coucher du soleil : المَغْرِب.",
-  "silence": 3.0
- },
- {
-  "id": "t14p5",
-  "scene": 14,
-  "texte": "C'est la nuit : العِشَاء.",
-  "silence": 3.0
+  "texte": "Et passe l'intérieur de ton pouce gauche sur le dessus de ton pouce droit.",
+  "silence": 1.6
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Dois-tu planter un bâton dans ton jardin ? Non, rassure-toi.",
-  "silence": 0.5
+  "texte": "Cinquième geste : le bras gauche. Avec ta main droite, fais la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet.",
+  "silence": 1
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "Beaucoup de mosquées donnent un calendrier, avec les heures de prière de ta ville.",
-  "silence": 0.7
- },
- {
-  "id": "t15p2",
-  "scene": 15,
-  "texte": "Ces heures changent un peu chaque jour, car elles suivent le soleil. Maintenant, tu sais pourquoi.",
-  "silence": 0.9
+  "texte": "Pour finir, frotte tes deux paumes l'une contre l'autre, jusqu'au bout des doigts. La paume, c'est le creux de la main.",
+  "silence": 1.4
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Terminons par trois questions.",
+  "texte": "Tu trouves cela difficile à retenir ? Rassure-toi.",
   "silence": 0.5
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Première question. Combien y a-t-il de prières obligatoires par jour ?",
-  "silence": 4.0
+  "texte": "Tu peux aussi passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme c'est le plus facile pour toi.",
+  "silence": 0.7
  },
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "Cinq.",
-  "silence": 0.8
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "Deuxième question. Comment s'appelle la prière de l'aube ?",
-  "silence": 4.0
- },
- {
-  "id": "t16p4",
-  "scene": 16,
-  "texte": "C'est الصُّبْح.",
-  "silence": 0.8
- },
- {
-  "id": "t16p5",
-  "scene": 16,
-  "texte": "Troisième question. Quelle prière fait-on au coucher du soleil ?",
-  "silence": 4.0
- },
- {
-  "id": "t16p6",
-  "scene": 16,
-  "texte": "C'est المَغْرِب.",
+  "texte": "Il y a une seule condition : ne rien oublier, des doigts jusqu'aux coudes.",
   "silence": 0.9
  },
  {
   "id": "t17p0",
   "scene": 17,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Et ceux qui doivent faire le grand lavage de la leçon huit, après l'intimité ou après les règles ?",
+  "silence": 0.5
  },
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "Apprends les cinq noms, dans l'ordre.",
-  "silence": 0.5
+  "texte": "S'ils ne trouvent pas d'eau, ils font les mêmes gestes, et ils peuvent prier.",
+  "silence": 0.7
  },
  {
   "id": "t17p2",
   "scene": 17,
-  "texte": "Et regarde le ciel à l'aube, au milieu du jour, et au coucher du soleil.",
-  "silence": 0.6
+  "texte": "Et si l'eau arrive plus tard ? Alors, ils font le grand lavage. Mais ils ne refont pas les prières déjà faites.",
+  "silence": 0.7
  },
  {
   "id": "t17p3",
   "scene": 17,
-  "texte": "Dans la leçon dix, tu apprendras l'appel à la prière.",
+  "texte": "Une femme s'est purifiée avec la terre après ses règles, ou après un accouchement ? Son mari et elle attendent d'avoir assez d'eau avant toute relation intime.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Quatrième partie : les chaussures. Voici un nouveau mot : الخُفّ. C'est une chaussure en cuir, qui couvre le pied et les chevilles.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Écoute, puis répète : الخُفّ.",
+  "silence": 3
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Pendant l'ablution, tu peux passer tes mains mouillées dessus, au lieu de laver tes pieds. C'est une facilité.",
+  "silence": 0.9
+ },
+ {
+  "id": "t19p0",
+  "scene": 19,
+  "texte": "Mais il y a une condition.",
+  "silence": 0.5
+ },
+ {
+  "id": "t19p1",
+  "scene": 19,
+  "texte": "D'abord, tu fais une ablution complète, et tu laves tes pieds. Ensuite, tu mets ces chaussures.",
+  "silence": 0.7
+ },
+ {
+  "id": "t19p2",
+  "scene": 19,
+  "texte": "Depuis, tu ne les as pas enlevées ? Alors, tu peux passer tes mains mouillées dessus, chez toi comme en voyage.",
+  "silence": 0.9
+ },
+ {
+  "id": "t20p0",
+  "scene": 20,
+  "texte": "Voici le geste. On commence par le pied droit.",
+  "silence": 0.5
+ },
+ {
+  "id": "t20p1",
+  "scene": 20,
+  "texte": "Pose ta main droite sur le dessus de la chaussure, au bout des orteils, et ta main gauche en dessous. Les orteils, ce sont les doigts de pied.",
+  "silence": 0.7
+ },
+ {
+  "id": "t20p2",
+  "scene": 20,
+  "texte": "Fais glisser tes deux mains jusqu'aux chevilles.",
+  "silence": 1
+ },
+ {
+  "id": "t20p3",
+  "scene": 20,
+  "texte": "Pour le pied gauche, c'est l'inverse : la main gauche au-dessus, et la main droite en dessous.",
+  "silence": 1.6
+ },
+ {
+  "id": "t21p0",
+  "scene": 21,
+  "texte": "Et si la chaussure est sale en dessous ? Nettoie-la avant, en la frottant ou en la lavant.",
+  "silence": 0.7
+ },
+ {
+  "id": "t21p1",
+  "scene": 21,
+  "texte": "Pour le dessous, il existe aussi un autre avis : on va des chevilles jusqu'au bout des orteils.",
+  "silence": 0.7
+ },
+ {
+  "id": "t21p2",
+  "scene": 21,
+  "texte": "Attention, je te parle ici de cette chaussure en cuir. Pour tes chaussures de tous les jours, pose la question à un imam.",
+  "silence": 0.9
+ },
+ {
+  "id": "t22p0",
+  "scene": 22,
+  "texte": "Cinquième partie. Reprenons les gestes sans eau, dans l'ordre.",
+  "silence": 0.8
+ },
+ {
+  "id": "t22p1",
+  "scene": 22,
+  "texte": "Je pose mes mains sur la terre.",
+  "silence": 1.4
+ },
+ {
+  "id": "t22p2",
+  "scene": 22,
+  "texte": "Je les secoue un peu.",
+  "silence": 1.4
+ },
+ {
+  "id": "t22p3",
+  "scene": 22,
+  "texte": "Je les passe sur tout mon visage.",
+  "silence": 1.6
+ },
+ {
+  "id": "t22p4",
+  "scene": 22,
+  "texte": "Je pose à nouveau mes mains sur la terre.",
+  "silence": 1.4
+ },
+ {
+  "id": "t22p5",
+  "scene": 22,
+  "texte": "Le bras droit, jusqu'au coude.",
+  "silence": 1.6
+ },
+ {
+  "id": "t22p6",
+  "scene": 22,
+  "texte": "Le bras gauche, jusqu'au coude.",
+  "silence": 1.6
+ },
+ {
+  "id": "t22p7",
+  "scene": 22,
+  "texte": "Et je frotte mes deux paumes.",
+  "silence": 1.8
+ },
+ {
+  "id": "t23p0",
+  "scene": 23,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t23p1",
+  "scene": 23,
+  "texte": "Première question. Que veut dire le mot التَّيَمُّم ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t23p2",
+  "scene": 23,
+  "texte": "Se purifier avec la terre, sans eau.",
+  "silence": 0.8
+ },
+ {
+  "id": "t23p3",
+  "scene": 23,
+  "texte": "Deuxième question. Combien de fois pose-t-on les mains sur la terre ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t23p4",
+  "scene": 23,
+  "texte": "Deux fois.",
+  "silence": 0.8
+ },
+ {
+  "id": "t23p5",
+  "scene": 23,
+  "texte": "Troisième question. Quelles parties du corps essuie-t-on ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t23p6",
+  "scene": 23,
+  "texte": "Le visage, puis les bras, jusqu'aux coudes.",
+  "silence": 0.8
+ },
+ {
+  "id": "t24p0",
+  "scene": 24,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t24p1",
+  "scene": 24,
+  "texte": "Regarde encore une fois les gestes, avec les dessins.",
   "silence": 0.6
  },
  {
-  "id": "t17p4",
-  "scene": 17,
+  "id": "t24p2",
+  "scene": 24,
+  "texte": "Et retiens le mot التَّيَمُّم.",
+  "silence": 0.6
+ },
+ {
+  "id": "t24p3",
+  "scene": 24,
+  "texte": "Dans la leçon dix, nous verrons les cinq prières, et leurs heures.",
+  "silence": 0.6
+ },
+ {
+  "id": "t24p4",
+  "scene": 24,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

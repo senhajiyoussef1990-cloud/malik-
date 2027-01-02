@@ -1,195 +1,140 @@
-# Leçon 11. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Formules : voix libres (outils/formules_libres.py). Gestes : dessins sans visage (cours/dessins.js).
-NUMERO, TITRE = 11, "La prière : debout et incliné"
-PLAN = ['Rappel', 'Se préparer', 'Debout', "L'inclinaison", 'Se relever']
-B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
-C = "رِسَالَة, chapitre 10, p. %s. " + B
-SAL, BI = "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
-FATIHA = [["الحَمْدُ لِلَّهِ رَبِّ العَالَمِينَ", 1.0, "Louange à Allah, Seigneur de l'univers"], ["الرَّحْمَٰنِ الرَّحِيمِ", 7.1, "Le Tout Miséricordieux, le Très Miséricordieux"],
- ["مَالِكِ يَوْمِ الدِّينِ", 11.9, "Maître du Jour de la rétribution"], ["إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", 16.7, "C'est Toi [Seul] que nous adorons, et c'est Toi [Seul] dont nous implorons secours"],
- ["اهْدِنَا الصِّرَاطَ المُسْتَقِيمَ", 24.2, "Guide-nous dans le droit chemin"], ["صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ", 30.5, "le chemin de ceux que Tu as comblés de faveurs"], ["غَيْرِ المَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ", 34.9, "non pas de ceux qui ont encouru Ta colère, ni des égarés"]]
-T = [
-dict(p=0, e=[dict(t="mot", q=0, a=BI, f="Bienvenue dans la onzième leçon")], d=[
- (SAL + ".", .5),
- ("Bienvenue dans cette onzième leçon.", .8)]),
-dict(p=0, e=[dict(t="titre", q=0, n="Leçon 11", x="La prière :<br>debout et incliné", s="Lecture guidée de la رِسَالَة, chapitre 10")], d=[
- ("Tu sais te laver. Tu connais les heures. Tu as entendu l'appel. Il est temps de prier.", .5),
- ("Nous allons apprendre la prière doucement, geste par geste, en deux leçons. Aujourd'hui, la première moitié.", .9)]),
-dict(p=1, h="Rappel de la leçon 10", e=[
- dict(t="qu", q=1, r=2, x="Que veut dire le mot الأَذَان ?", y="L'appel à la prière"),
- dict(t="qu", q=3, r=4, x="Comment s'appelle le second appel, juste avant de prier ?", y="الإِقَامَة")],
- s="رِسَالَة, chapitre 9, p. 32", d=[
- ("D'abord, deux questions sur la leçon précédente.", .5),
- ("Que veut dire le mot الأَذَان ?", 4.0), ("L'appel à la prière.", .8),
- ("Comment s'appelle le second appel, juste avant de prier ?", 4.0), ("C'est الإِقَامَة.", .9)]),
-dict(p=2, h="Dans quelle direction ?", e=[
- dict(t="mot", q=2, a="القِبْلَة", f="la direction de la prière"), dict(t="rep", q=4)],
- s="Mot tiré du livre, رِسَالَة, chapitre 10, p. 34", d=[
- ("Tu as fait tes ablutions, et l'heure est arrivée. Où te tourner ?", .5),
- ("Tous les musulmans du monde se tournent vers la même ville : La Mecque.", .6),
- ("Cette direction a un nom : القِبْلَة.", .7),
- ("Une boussole, ou une application sur ton téléphone, t'aidera à la trouver.", .7),
- ("Écoute, puis répète : القِبْلَة.", 3.0)]),
-dict(p=2, h="Les parties de la prière", e=[
- dict(t="mot", q=2, a="رَكْعَة", f="une unité de prière"), dict(t="rep", q=4)],
- s="Mot tiré du livre, رِسَالَة, chapitre 10, p. 36", d=[
- ("Une prière, c'est une suite de gestes et de paroles. On est debout, on s'incline, on se prosterne.", .6),
- ("Puis on recommence.", .5),
- ("Chaque tour s'appelle رَكْعَة.", .7),
- ("Pour apprendre, nous prenons la prière de l'aube. C'est la plus courte : elle a deux tours.", .7),
- ("Répète après moi : رَكْعَة.", 3.0)]),
-dict(p=3, h="1. La phrase qui ouvre la prière", e=[
- dict(t="mot", q=2, a="اللَّهُ أَكْبَرُ", f="Dieu est le plus Grand"),
- dict(t="pt", q=4, x="« Seule cette formule est suffisante et valable. »"), dict(t="rep", q=6)],
- s=C % 33, d=[
- ("La prière est un moment avec اللَّه, سُبْحَانَهُ وَتَعَالَى. On laisse tout le reste derrière soi.", .6),
- ("Pour y entrer, on dit une phrase.", .5),
- ("اللَّهُ أَكْبَرُ.", .8),
- ("Dieu est le plus Grand.", .6),
- ("Aucune autre phrase ne peut la remplacer.", .6),
- ("Dès que tu l'as dite, ta prière a commencé.", .6),
- ("À toi. اللَّهُ أَكْبَرُ.", 3.0)]),
-dict(p=3, h="2. Les mains", g=[["takbir", 0]], e=[
- dict(t="geste", q=1, a="وَتَرْفَعُ يَدَيْكَ حَذْوَ مَنْكِبَيْكَ أَوْ دُونَ ذَلِكَ", f="On lève « ses deux mains à la hauteur des épaules », ou un peu plus bas"),
- dict(t="pt", q=3, x="Et les bras, ensuite ? Le chapitre n'en parle pas.")],
- s=C % 33, d=[
- ("En disant cette phrase, on fait un geste.", .5),
- ("On lève les deux mains, à la hauteur des épaules, ou un peu plus bas.", .7),
- ("Et après, où mettre ses bras ?", .5),
- ("Tu verras deux façons de faire : les bras le long du corps, ou les mains posées l'une sur l'autre. Sur ce point, demande conseil à ton imam.", .9)]),
-dict(p=3, h="3. La première sourate du Coran", e=[
- dict(t="cit", q=2, a="قَرَأْتَ جَهْرًا بِأُمِّ القُرْآنِ", f="« il récitera à haute voix le chapitre initial »")],
- s=C % 33, d=[
- ("Tu es debout. Maintenant, tu récites.", .5),
- ("On commence par la première sourate du Coran. Elle s'appelle الفَاتِحَة.", .7),
- ("À la prière de l'aube, on la récite à voix haute.", .9)]),
-dict(p=3, h="4. On commence directement", e=[
- dict(t="cit", q=1, a="لَا تَسْتَفْتِحْ بِبِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ<br>فِي أُمِّ القُرْآنِ وَلَا فِي السُّورَةِ الَّتِي بَعْدَهَا", f="« sans le faire précéder, non plus que la sourate qui suit, de la formule » : au nom de Dieu…")],
- s=C % 33, d=[
- ("Dans le Coran, il y a une petite phrase avant cette sourate : au nom de Dieu, le Tout Miséricordieux, le Très Miséricordieux.", .6),
- ("Dans cette prière, on ne la dit pas. On commence directement par la suite.", .7),
- ("Tu entendras peut-être quelqu'un la dire. Ne sois pas surpris : c'est un autre avis.", .9)]),
-dict(p=3, h="Écoute la sourate", e=[
- dict(t="appel", q=0, k="r001002-001007", m=FATIHA)],
- s="Coran, sourate 1, versets 2 à 7. Trad. M. Hamidullah", d=[
- ("Écoute-la en entier, en suivant les mots à l'écran.", .8),
- ("@001002-001007", 1.2)]),
-dict(p=3, h="5. Le mot de la fin", e=[
- dict(t="mot", q=1, a="آمِينَ", f="Réponds-nous !"),
- dict(t="pt", q=3, x="« s'il prie seul ou derrière un imam, et il prononcera ce mot à voix basse »"), dict(t="rep", q=4)],
- s=C % 33, d=[
- ("À la fin de cette sourate, on ajoute un mot.", .5),
- ("آمِينَ.", .8),
- ("On demande à Dieu de nous répondre.", .6),
- ("On le dit à voix basse, quand on prie seul, et aussi derrière un imam.", .7),
- ("À toi, tout bas : آمِينَ.", 3.0)]),
-dict(p=3, h="6. Une autre sourate", e=[
- dict(t="cit", q=0, a="ثُمَّ تَقْرَأُ سُورَةً مِنْ طِوَالِ المُفَصَّلِ", f="« Puis, le fidèle récitera une sourate d'entre les sourates longues »"),
- dict(t="pt", q=1, x="« Cette sourate sera récitée à haute voix. »")],
- s=C % 33, d=[
- ("Ensuite, on récite une autre sourate. À l'aube, on en choisit une assez longue.", .6),
- ("On la récite aussi à voix haute.", .6),
- ("Tu n'en connais qu'une petite ? Commence avec elle. Tu en apprendras d'autres, une par une.", .9)]),
-dict(p=4, h="7. L'inclinaison", g=[["ruku", 1]], e=[
- dict(t="geste", q=1, a="كَبَّرْتَ فِي انْحِطَاطِكَ لِلرُّكُوعِ", f="« en se penchant pour faire l'inclinaison »"),
- dict(t="pt", q=3, x="Le mot arabe : الرُّكُوع")],
- s=C % 33, d=[
- ("Quatrième partie. Tu as fini de réciter.", .5),
- ("Tu te penches en avant, et tu dis en même temps :", .4),
- ("اللَّهُ أَكْبَرُ.", .8),
- ("Cette position s'appelle الرُّكُوع.", .9)]),
-dict(p=4, h="La bonne position", g=[["ruku2", 0]], e=[
- dict(t="geste", q=0, a="فَتُمَكِّنُ يَدَيْكَ مِنْ رُكْبَتَيْكَ<br>وَتُسَوِّي ظَهْرَكَ مُسْتَوِيًا", f="« De ses deux mains, il saisira ses genoux en ayant soin de ne pas voûter le dos »"),
- dict(t="pt", q=2, x="« de ne pas lever ni baisser la tête et en écartant les bras des côtés du corps »")],
- s=C % 33, d=[
- ("Tes deux mains tiennent tes genoux.", .5),
- ("Ton dos est bien droit, comme une table.", .6),
- ("Ta tête reste dans la ligne du dos : ni levée, ni baissée.", .6),
- ("Et tes bras sont un peu écartés du corps.", .9)]),
-dict(p=4, h="Que dit-on, incliné ?", e=[
- dict(t="mot", q=1, a="سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ", f="« Gloire à mon Seigneur, le Très Grand !<br>Que Sa louange soit proclamée ! »"), dict(t="rep", q=4)],
- s=C % 33, d=[
- ("Dans cette position, tu peux dire :", .4),
- ("سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ.", .8),
- ("Gloire à mon Seigneur, le Très Grand, et louange à Lui.", .6),
- ("Il n'y a pas de nombre fixé, ni de durée fixée. Mais ici, on ne fait pas de demandes. Elles viendront plus tard, dans la prosternation.", .8),
- ("À toi. سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ.", 6.0)]),
-dict(p=5, h="8. Se relever", g=[["releve", 0]], e=[
- dict(t="geste", q=1, a="سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ", f="« Dieu écoute celui qui le loue »")],
- s=C % 34, d=[
- ("Cinquième partie. Tu relèves la tête, et tu dis :", .4),
- ("سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ.", .8),
- ("Dieu écoute celui qui le loue.", .9)]),
-dict(p=5, h="Puis on répond", e=[
- dict(t="mot", q=1, a="اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ", f="« Ô mon Dieu, notre Seigneur, à toi la louange ! »"), dict(t="rep", q=3)],
- s=C % 34, d=[
- ("Ensuite, tu ajoutes :", .4),
- ("اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ.", .8),
- ("Ô mon Dieu, notre Seigneur, à Toi la louange.", .7),
- ("À toi. اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ.", 5.0)]),
-dict(p=5, h="Qui dit quoi ?", e=[
- dict(t="lig", q=1, a="سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ<br>اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ", f="Tu pries seul", s="les deux phrases"),
- dict(t="lig", q=2, a="سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ", f="Tu es l'imam", s="la première seulement"),
- dict(t="lig", q=3, a="اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ", f="Tu pries derrière un imam", s="la seconde seulement")],
- s=C % 34, d=[
- ("Qui dit ces deux phrases ?", .5),
- ("Quand tu pries seul, tu dis les deux.", .6),
- ("L'imam dit seulement la première.", .6),
- ("Et ceux qui prient derrière lui disent seulement la seconde.", .9)]),
-dict(p=5, h="Une pause, debout", e=[
- dict(t="cit", q=1, a="وَتَسْتَوِي قَائِمًا مُطْمَئِنًّا", f="« une immobilité sereine et soutenue »")],
- s=C % 34, d=[
- ("Ne te presse pas.", .5),
- ("Tu te tiens bien droit, et tu restes un moment sans bouger, calmement.", .6),
- ("La prière n'est pas une course.", .9)]),
-dict(p=5, h="Tout, dans l'ordre", e=[
- dict(t="gril", q=0, m=[["takbir", 1, 0, "1. On entre"], ["debout", 2, 0, "2. On récite"], ["ruku2", 3, 0, "3. On s'incline"], ["debout", 4, 0, "4. On se relève"]])],
- s="Résumé de la leçon. " + R + ", chapitre 10, p. 33-34", d=[
- ("Refaisons tout, dans l'ordre.", .5),
- ("Un. On lève les mains, et on dit que Dieu est le plus Grand.", .7),
- ("Deux. Debout, on récite la première sourate, puis une autre.", .7),
- ("Trois. On s'incline, le dos bien droit.", .7),
- ("Quatre. On se relève, et on reste un moment debout.", .9)]),
-dict(p=5, h="Vérifions", e=[
- dict(t="qu", q=1, r=2, x="Quelle phrase ouvre la prière ?", y="اللَّهُ أَكْبَرُ"),
- dict(t="qu", q=3, r=4, x="Quelle sourate récite-t-on en premier ?", y="الفَاتِحَة"),
- dict(t="qu", q=5, r=6, x="Comment est le dos quand on s'incline ?", y="Bien droit")],
- s="Réponses : رِسَالَة, chapitre 10, p. 33", d=[
- ("Terminons par trois questions.", .5),
- ("Première question. Quelle phrase ouvre la prière ?", 4.0), ("اللَّهُ أَكْبَرُ.", .8),
- ("Deuxième question. Quelle sourate récite-t-on en premier ?", 4.0), ("C'est الفَاتِحَة.", .8),
- ("Troisième question. Comment est le dos quand on s'incline ?", 4.0), ("Bien droit.", .9)]),
-dict(p=5, h="Pour la prochaine fois", e=[
- dict(t="pt", q=1, x="Réécouter la première sourate, chaque jour"),
- dict(t="pt", q=2, x="S'entraîner : debout, incliné, debout"),
- dict(t="suite", q=3, n="Leçon 12", x="Chapitre 10, suite : la prosternation")],
- s=C % "33-34", d=[
- ("Pour la prochaine fois, voici ton travail.", .4),
- ("Réécoute la première sourate chaque jour, et répète-la, verset par verset.", .5),
- ("Entraîne-toi aussi aux gestes : debout, incliné, puis debout.", .6),
- ("Dans la leçon douze, nous apprendrons la prosternation.", .6),
- ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)]),
+# Leçon 11. Suit le livre passage après passage, dans son ordre, sans rien prendre plus loin. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
+from communs import *
+neuf()
+NUMERO, TITRE = 11, "L'appel à la prière"
+PLAN = ["Rappel", "Qui appelle, et quand ?", "Les phrases", "Écouter l'appel", "Le second appel"]
+C9 = "رِسَالَة, chapitre 9, p. 32. " + B
+TA, S1, S2, HS, HF, LA = "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ", "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ", "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ", "حَيَّ عَلَى الصَّلَاةِ", "حَيَّ عَلَى الفَلَاحِ", "لَا إِلَٰهَ إِلَّا اللَّهُ"
+KH, QA = "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ", "قَدْ قَامَتِ الصَّلَاةُ"
+T = debut(11, "onzième", "L'appel à la prière", "chapitre 9", [
+ "Tu as peut-être déjà entendu une belle voix s'élever d'une mosquée. C'est l'appel à la prière.",
+ "Aujourd'hui, tu vas comprendre chacune de ses phrases."]) + [
+rappel(11, "رِسَالَة, chapitre 8, p. 31", [
+ ("Comment s'appelle la prière de l'aube ?", "الصُّبْح", "Comment s'appelle la prière de l'aube ?", "C'est الصُّبْح."),
+ ("Et celle du coucher du soleil ?", "المَغْرِب", "Et celle du coucher du soleil ?", "C'est المَغْرِب.")]),
+dict(p=2, h="Le mot à retenir", g=[["minaret", 0]], e=[
+ dict(t="mot", q=0, a="الأَذَان", f="l'appel à la prière"), dict(t="rep", q=1)],
+ s="Mot tiré du livre, رِسَالَة, titre du chapitre 9", d=[
+ ("Deuxième partie. Le mot de cette leçon est الأَذَان. C'est l'appel à la prière. Il annonce que l'heure de la prière est arrivée.", .8),
+ ("Écoute, puis répète : الأَذَان.", 3.0), ("Encore une fois : الأَذَان.", 3.0)]),
+dict(p=2, h="Qui le fait ?", e=[
+ dict(t="cit", q=1, a="وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ", f="Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »"),
+ dict(t="pt", q=2, x="« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant")],
+ s=C9, d=[
+ ("Qui doit faire cet appel ?", 0.6),
+ ("Dans les mosquées, il est obligatoire. Et aussi dans les groupes qui se retrouvent régulièrement pour prier.", 0.7),
+ ("Et l'homme qui prie tout seul ? S'il le fait, c'est bien.", 0.9)]),
+dict(p=2, h="Juste avant de prier", e=[
+ dict(t="mot", q=0, a="الإِقَامَة", f="le second appel, juste avant la prière"), dict(t="rep", q=1)],
+ s="Mot tiré du livre, رِسَالَة, titre du chapitre 9", d=[
+ ("Il y a aussi un second appel, plus court. Quand on est prêt à prier, on fait le second appel. Il s'appelle الإِقَامَة.", .8),
+ ("Écoute, puis répète : الإِقَامَة.", 3.0)]),
+dict(p=2, h="Pour qui ?", e=[
+ dict(t="pt", q=0, x="L'homme, même seul : « c'est pour lui une obligation »"),
+ dict(t="pt", q=1, x="La femme : si elle le fait, « cela est louable »"),
+ dict(t="pt", q=2, x="« sinon, elle n'encourt aucune responsabilité »")],
+ s=C9, d=[
+ ("L'homme doit le faire, même quand il prie seul. C'est une obligation pour lui.", 0.7),
+ ("Et la femme ? Si elle le fait, c'est bien.", 0.7),
+ ("Si elle ne le fait pas, on ne lui reproche rien.", 0.9)]),
+dict(p=2, h="À quel moment ?", e=[
+ dict(t="cit", q=1, a="وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ", f="On ne le fait pas « avant le temps de cette prière », sauf pour la prière de l'aube."),
+ dict(t="cit", q=2, a="فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ", f="dans le dernier sixième de la nuit")],
+ s="رِسَالَة, chapitre 9, p. 32. Texte arabe : « dernier sixième ». La traduction Bercher écrit : « dernier tiers de la nuit »", d=[
+ ("Revenons au premier appel. Peut-on appeler en avance ?", 0.5),
+ ("Non. On attend l'heure de la prière. Il y a une seule exception : la prière de l'aube.", 0.6),
+ ("Pour elle, on peut appeler plus tôt, dans le dernier sixième de la nuit. On coupe la nuit en six parts, et on prend la dernière, juste avant l'aube.", 0.9)]),
+dict(p=3, h="1. Dieu est le plus grand", e=[
+ dict(t="mot", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"), dict(t="rep", q=3)],
+ s=C9, d=[
+ ("Troisième partie : les phrases, une par une. Tu vas entendre une vraie voix humaine. Celui qui appelle à la prière s'appelle le muezzin.", 0.6),
+ ("اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 0.9),
+ ("Cela veut dire : Dieu est le plus Grand. On le dit deux fois.", 0.7),
+ ("À toi. اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 5)]),
+dict(p=3, h="2. Les deux témoignages", e=[
+ dict(t="cit", q=1, a=S1, f="« Je témoigne qu'il n'y a d'autre Divinité que Dieu ! »"),
+ dict(t="cit", q=3, a=S2, f="« Je témoigne que Muhammad est le Messager de Dieu ! »")],
+ s=C9, d=[
+ ("Ensuite viennent deux phrases très importantes. Ensemble, elles forment la شَهَادَة, le témoignage du musulman.", 0.5),
+ ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.", 0.8),
+ ("Je témoigne qu'il n'y a d'autre divinité que Dieu.", 0.7),
+ ("أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 0.8),
+ ("Je témoigne que مُحَمَّد est le Messager de Dieu.", 0.7),
+ ("On dit chaque phrase deux fois.", 0.9)]),
+dict(p=3, h="3. À voix basse, puis à voix haute", e=[
+ dict(t="cit", q=1, a="ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ", f="« Puis on répète [ce double témoignage] en haussant la voix »"),
+ dict(t="pt", q=2, x="Dans l'appel, on entend donc chaque témoignage deux fois")],
+ s=C9, d=[
+ ("Comment fait le muezzin pour ces deux témoignages ?", 0.5),
+ ("La première fois, à voix basse. Puis il les reprend, à voix haute.", 0.7),
+ ("C'est pourquoi, dans l'appel, tu entends chaque témoignage deux fois.", 0.9)]),
+dict(p=3, h="4. L'invitation", e=[
+ dict(t="cit", q=1, a=HS, f="« Venez à la prière ! »"),
+ dict(t="cit", q=3, a=HF, f="« Venez au succès ! »")],
+ s=C9, d=[
+ ("Maintenant, on invite les gens.", 0.5),
+ ("حَيَّ عَلَى الصَّلَاةِ.", 0.8),
+ ("Venez à la prière ! On le dit deux fois.", 0.7),
+ ("حَيَّ عَلَى الفَلَاحِ.", 0.8),
+ ("Venez au succès ! On le dit aussi deux fois.", 0.9)]),
+dict(p=3, h="Seulement pour la prière de l'aube", e=[
+ dict(t="mot", q=1, a=KH, f="« La prière vaut mieux que le sommeil. »")],
+ s=C9, d=[
+ ("Pour la prière de l'aube, on ajoute ici ces mots, deux fois.", 0.5),
+ ("الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ.", 0.8),
+ ("La prière vaut mieux que le sommeil.", 0.7),
+ ("On ne dit cette phrase pour aucune autre prière.", 0.7),
+ ("Notre muezzin ne dit donc pas cette phrase dans son appel.", 0.9)]),
+dict(p=3, h="5. La fin", e=[
+ dict(t="cit", q=1, a=TA, f="« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"),
+ dict(t="cit", q=3, a=LA, f="« Il n'y a d'autre divinité que Dieu. »")],
+ s=C9, d=[
+ ("L'appel se termine comme il a commencé.", 0.5),
+ ("اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ.", 0.8),
+ ("Puis vient la dernière phrase.", 0.5),
+ ("لَا إِلَٰهَ إِلَّا اللَّهُ.", 0.8),
+ ("Il n'y a d'autre divinité que Dieu.", 0.7),
+ ("Attention : cette dernière phrase, on la dit une seule fois.", 0.9)]),
+dict(p=4, h="L'appel en entier", e=[
+ dict(t="appel", q=0, m=[[TA, 0, ""], [S1, 1, "2 fois"], [S2, 2, "2 fois"], [HS, 3, "2 fois"], [HF, 4, "2 fois"], [TA + " " + LA, 5, ""]])],
+ s="رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez. Ce que l'on entend à voix haute", d=[
+ ("Quatrième partie. Voici maintenant l'appel complet, avec la voix de notre muezzin. Installe-toi bien, et suis les phrases à l'écran.", .8),
+ ("@adhan", 1.2)]),
+dict(p=5, h="Chaque phrase une seule fois", e=[
+ dict(t="appel", q=0, m=[[TA, "i", ""], [S1, "i", "1 fois"], [S2, "i", "1 fois"], [HS, "i", "1 fois"], [HF, "i", "1 fois"], [QA, "i", "1 fois : la phrase nouvelle"], [TA, "i", ""], [LA, "i", "1 fois"]])],
+ s="رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez ; la phrase nouvelle est dite par la voix arabe du cours", d=[
+ ("Cinquième partie : le second appel, الإِقَامَة. Cette fois, on dit chaque phrase une seule fois. Sauf une : Dieu est le plus Grand. Celle-là, on la dit deux fois, au début et à la fin. Écoute.", 0.7),
+ ("@iqama", 1)]),
+dict(p=5, h="La phrase nouvelle", e=[
+ dict(t="mot", q=1, a=QA, f="« Le temps de la prière est venu. »"), dict(t="rep", q=3)],
+ s=C9, d=[
+ ("As-tu remarqué la phrase nouvelle ?", 0.5),
+ ("قَدْ قَامَتِ الصَّلَاةُ.", 0.8),
+ ("Cela veut dire : le temps de la prière est venu. C'est le signal : la prière va commencer.", 0.7),
+ ("À toi. قَدْ قَامَتِ الصَّلَاةُ.", 4)]),
 ]
-# Contrôlé lettre pour lettre par outils/verifier_sources.py
-SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
+T += fin(11, 5, "رِسَالَة, chapitre 9, p. 32", [
+ ("Que veut dire le mot الأَذَان ?", "L'appel à la prière", "Que veut dire le mot الأَذَان ?", "L'appel à la prière."),
+ ("Combien de fois prononce-t-on la toute dernière phrase ?", "Une seule fois", "Combien de fois prononce-t-on la toute dernière phrase ?", "Une seule fois."),
+ ("Quelle prière a une phrase en plus dans son appel ?", "Celle de l'aube", "Quelle prière a une phrase en plus dans son appel ?", "Celle de l'aube.")], [
+ ("Réécouter l'appel en entier, en suivant les phrases", "Réécoute l'appel en entier, en suivant les phrases."),
+ ("Apprendre par cœur le second appel", "Et apprends par cœur le second appel, petit à petit.")],
+ ("Chapitre 10 : comment prier", "Dans la leçon douze, nous commencerons enfin la prière elle-même."), "رِسَالَة, chapitres 9 et 10, p. 32-33")
 
-**Risâla, chapitre 10**
-> وَتَرْفَعُ يَدَيْكَ حَذْوَ مَنْكِبَيْكَ أَوْ دُونَ ذَلِكَ
-> قَرَأْتَ جَهْرًا بِأُمِّ القُرْآنِ
-> لَا تَسْتَفْتِحْ بِبِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ فِي أُمِّ القُرْآنِ وَلَا فِي السُّورَةِ الَّتِي بَعْدَهَا
-> فَقُلْ آمِينَ إِنْ كُنْتَ وَحْدَكَ أَوْ خَلْفَ إِمَامٍ وَتُخْفِيهَا
-> ثُمَّ تَقْرَأُ سُورَةً مِنْ طِوَالِ المُفَصَّلِ
-> كَبَّرْتَ فِي انْحِطَاطِكَ لِلرُّكُوعِ فَتُمَكِّنُ يَدَيْكَ مِنْ رُكْبَتَيْكَ وَتُسَوِّي ظَهْرَكَ مُسْتَوِيًا
-> سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ
-> سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ ثُمَّ تَقُولُ اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ إِنْ كُنْتَ وَحْدَكَ
-> وَتَسْتَوِي قَائِمًا مُطْمَئِنًّا
+SOURCES = sources("chapitre 9") + f"""
 
-**Coran 1:2** (traduction Hamidullah ; récitation des versets 2 à 7)
-> ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ'''
-RELECTEUR = '''- **À vérifier en priorité** : les bras après le takbîr. Le chapitre n'en parle pas. La leçon dit qu'il existe deux façons (le long du corps, ou les mains posées l'une sur l'autre) et renvoie à l'imam. Faut-il enseigner les bras le long du corps ?
-- La phrase « au nom de Dieu… » n'est pas dite avant la première sourate, comme dans le livre. La leçon ajoute « c'est un autre avis » pour ceux qui la disent.
-- « Commence avec une petite sourate » est de nous.
-- L'explication de la direction (La Mecque, la boussole) est de nous ; le livre emploie seulement le mot القِبْلَة ici.
-- L'imam et le mot آمِينَ : le livre donne un détail et une divergence, non repris dans la leçon. Faut-il les ajouter ?
-- La formule de l'inclinaison est formée de deux enregistrements du même lecteur, joints entre deux mots. Est-elle bien dite ?
-- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?'''
+**Risâla, chapitre 9**
+> وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ
+> وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ
+> فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ
+> ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ
+> {TA} {S1} {S1} {S2} {S2}
+> {S1} {S1} {S2} {S2} {HS} {HS} {HF} {HF}
+> {KH} {KH}
+> {TA} {LA} مَرَّةً وَاحِدَةً
+> {TA} {S1} {S2} {HS} {HF} {QA} {TA} {LA}"""
+RELECTEUR = """- **À vérifier en priorité** : la forme de l'appel. Le livre donne chaque témoignage deux fois, puis une reprise plus forte (تَرْجِيع). La leçon explique que la première fois se dit à voix basse et la reprise à voix haute, donc qu'on entend chaque témoignage deux fois. Le livre dit seulement « plus fort que la première fois » : les mots « à voix basse » ne viennent pas de lui, mais de résumés trouvés en ligne. Est-ce juste ?
+- Le début suit le livre : deux « اللَّهُ أَكْبَرُ ». Le muezzin en dit quatre dans son enregistrement ; deux sont retirés. Faut-il prévenir l'élève ?
+- L'explication de l'appel est faite avec la même voix (Aaqib Azeez). La phrase de l'aube et « قد قامت الصلاة », absentes de son appel, sont dites par la voix arabe de synthèse.
+- Le second appel est composé avec les phrases du même lecteur, une fois chacune. « قد قامت الصلاة » n'est pas dans son enregistrement : la voix arabe du cours la dit. Est-ce acceptable ?
+- L'appel de l'aube avant l'heure : le texte arabe dit « le dernier sixième de la nuit » (السُّدُسِ الأَخِيرِ), la traduction écrit « le dernier tiers ». La leçon suit l'arabe, et l'écran signale la différence.""" + REGLES

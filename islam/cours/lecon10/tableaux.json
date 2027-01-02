@@ -1,46 +1,29 @@
 {
  "numero": 10,
- "titre": "L'appel à la prière",
+ "titre": "Les cinq prières et leurs heures",
  "plan": [
   "Rappel",
-  "À quoi ça sert ?",
-  "Les phrases",
-  "Écouter l'appel",
-  "Le second appel"
+  "Les cinq noms",
+  "Le jour",
+  "Le soir",
+  "Pratique et révision"
  ],
- "recitations": [
-  {
-   "apres": "t12p0",
-   "verset": "adhan",
-   "silence": 1.2
-  },
-  {
-   "apres": "t15p0",
-   "verset": "iqama",
-   "silence": 1
-  }
- ],
+ "recitations": [],
  "phon": {
-  "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ": "ach-hadou anna Mouhammadan rasoûlou Llâh",
-  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ": "ach-hadou an lâ ilâha illa Llâh",
-  "الأَذَان": "al-adhân",
-  "الإِقَامَة": "al-iqâma",
+  "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ": "idhâ zâlati ch-chamsou ‘an kabidi s-samâ’",
+  "التَّيَمُّم": "at-tayammoum",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ": "as-salâtou khayroun mina n-nawm",
   "الصُّبْح": "as-soubh",
-  "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ": "Allâhou akbar, Allâhou akbar",
-  "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَٰهَ إِلَّا اللَّهُ": "Allâhou akbar, Allâhou akbar, lâ ilâha illa Llâh",
+  "الظُّهْر": "adh-dhouhr",
+  "العَصْر": "al-‘asr",
+  "العِشَاء": "al-‘ichâ’",
   "المَغْرِب": "al-maghrib",
-  "ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ": "thoumma tourajji‘ou bi-arfa‘a min sawtika awwala marra",
-  "حَيَّ عَلَى الصَّلَاةِ": "hayya ‘ala s-salâh",
-  "حَيَّ عَلَى الفَلَاحِ": "hayya ‘ala l-falâh",
   "رِسَالَة": "Risâla",
-  "فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ": "fi s-soudousi l-akhîri mina l-layl",
-  "قَدْ قَامَتِ الصَّلَاةُ": "qad qâmati s-salâh",
-  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
-  "مُحَمَّد": "Mouhammad",
-  "وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ": "wa l-adhânou wâjiboun fi l-masâjid",
-  "وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ": "wa lâ you’adhdhanou li-salâtin qabla waqtihâ illa s-soubh"
+  "غَيْبُوبَةُ الشَّفَقِ": "ghayboûbatou ch-chafaq",
+  "فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ": "fa-awwalou waqtiha nsidâ‘ou l-fajr",
+  "فَوَقْتُهَا غُرُوبُ الشَّمْسِ": "fa-waqtouhâ ghouroûbou ch-chams",
+  "مَالِك": "Mâlik",
+  "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ": "wa awwalou waqti l-‘asri âkhirou waqti dh-dhouhr"
  },
  "tableaux": [
   {
@@ -61,14 +44,390 @@
      "t": "titre",
      "q": 0,
      "n": "Leçon 10",
-     "x": "L'appel à la prière",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 9"
+     "x": "Les cinq prières<br>et leurs heures",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 8"
     }
    ]
   },
   {
    "p": 1,
    "h": "Rappel de la leçon 9",
+   "e": [
+    {
+     "t": "qu",
+     "q": 1,
+     "r": 2,
+     "x": "Que veut dire le mot التَّيَمُّم ?",
+     "y": "Se purifier avec la terre, sans eau"
+    },
+    {
+     "t": "qu",
+     "q": 3,
+     "r": 4,
+     "x": "Combien de fois pose-t-on les mains sur la terre ?",
+     "y": "Deux fois"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 6, p. 29"
+  },
+  {
+   "p": 2,
+   "h": "Les cinq noms",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الصُّبْح",
+     "f": "À l'aube"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الظُّهْر",
+     "f": "Au milieu du jour"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "العَصْر",
+     "f": "L'après-midi"
+    },
+    {
+     "t": "lig",
+     "q": 4,
+     "a": "المَغْرِب",
+     "f": "Au coucher du soleil"
+    },
+    {
+     "t": "lig",
+     "q": 5,
+     "a": "العِشَاء",
+     "f": "La nuit"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "1. La prière de l'aube",
+   "g": [
+    [
+     "aube",
+     2
+    ],
+    [
+     "aubeFin",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« considérée comme la prière centrale [dont parle le Coran] chez les gens de Médine »"
+    },
+    {
+     "t": "geste",
+     "q": 2,
+     "a": "فَأَوَّلُ وَقْتِهَا انْصِدَاعُ الفَجْرِ",
+     "f": "Début : « quand l'aurore fend [les ténèbres] en répandant de la lumière à l'extrême Est »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Fin : « la clarté brillante qui … accompagne l'apparition du bord du disque solaire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Une astuce : regarder l'ombre",
+   "g": [
+    [
+     "midi",
+     1
+    ],
+    [
+     "ombre1",
+     3
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Plante un bâton dans le sol : il fait une ombre"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Au milieu du jour, l'ombre est très courte"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Puis le soleil descend, et l'ombre grandit"
+    }
+   ],
+   "s": "Exemple de la chaîne, pour comprendre l'ombre dont parle la رِسَالَة, chapitre 8, p. 31"
+  },
+  {
+   "p": 3,
+   "h": "2. La prière du milieu du jour",
+   "g": [
+    [
+     "midi",
+     0
+    ],
+    [
+     "ombre1",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "إِذَا زَالَتِ الشَّمْسُ عَنْ كَبِدِ السَّمَاءِ",
+     "f": "Début : « le moment où le soleil décline du milieu du ciel et où l'ombre commence à augmenter »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Et en été ?",
+   "g": [
+    [
+     "midi",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« En été, il est recommandé de retarder cette prière jusqu'au moment où l'ombre de chaque chose a augmenté d'un quart »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Un autre avis : seulement « dans les mosquées, pour permettre aux fidèles d'arriver à temps »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Un autre avis : « même s'il est seul »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La fin de ce temps",
+   "g": [
+    [
+     "ombre1",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« le moment où l'ombre de chaque objet devient égale à cet objet »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "3. La prière de l'après-midi",
+   "g": [
+    [
+     "ombre1",
+     0
+    ],
+    [
+     "ombre2",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَأَوَّلُ وَقْتِ العَصْرِ آخِرُ وَقْتِ الظُّهْرِ",
+     "f": "Début : la fin du temps de la prière précédente"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Fin : « le moment où l'ombre de chaque objet devient égale à deux fois celui-ci »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "3. Deux autres avis",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« faisant face au soleil, debout, sans baisser légèrement ni incliner totalement la tête, le fidèle aperçoit le soleil du regard »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "L'avis de Malik : « tant que le soleil ne pâlit pas »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "4. La prière du coucher du soleil",
+   "g": [
+    [
+     "couchant",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "فَوَقْتُهَا غُرُوبُ الشَّمْسِ",
+     "f": "« … son temps, c'est le coucher du soleil. »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Quand donc le soleil se cache derrière le voile [de la nuit tombante] cette prière est obligatoire et on ne peut la retarder. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« le voyageur ne peut l'abréger »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "5. La prière de la nuit",
+   "g": [
+    [
+     "rouge",
+     0
+    ],
+    [
+     "nuit",
+     2
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "غَيْبُوبَةُ الشَّفَقِ",
+     "f": "Début : quand « disparaît la lueur crépusculaire du soir »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Jusqu'au « premier tiers de la nuit pour ceux qui veulent la différer en raison d'une occupation ou d'une excuse »"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "« Mais il vaut mieux faire cette prière tout au début de son temps. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31-32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Avant et après cette prière",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Ceux qui prient dans les mosquées, pourront sans inconvénients la retarder un peu »"
+    },
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« Il est réprouvable de dormir avant et, après, de s'entretenir de choses qui n'ont point un caractère d'occupation [sérieuse]. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 32. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "On recommence ensemble",
+   "e": [
+    {
+     "t": "gril",
+     "q": 0,
+     "m": [
+      [
+       "aube",
+       1,
+       0,
+       "L'aube"
+      ],
+      [
+       "midi",
+       2,
+       0,
+       "Milieu du jour"
+      ],
+      [
+       "ombre1",
+       3,
+       0,
+       "L'après-midi"
+      ],
+      [
+       "couchant",
+       4,
+       0,
+       "Coucher du soleil"
+      ],
+      [
+       "nuit",
+       5,
+       0,
+       "La nuit"
+      ]
+     ]
+    }
+   ],
+   "s": "رِسَالَة, chapitre 8, p. 31-32. Dessins de la chaîne"
+  },
+  {
+   "p": 5,
+   "h": "Dans la vie de tous les jours",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Beaucoup de mosquées donnent un calendrier avec les heures de prière"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Les heures changent un peu chaque jour, car elles suivent le soleil"
+    }
+   ],
+   "s": "Conseil pratique de la chaîne, qui ne vient pas du livre"
+  },
+  {
+   "p": 5,
+   "h": "Vérifions",
    "e": [
     {
      "t": "qu",
@@ -81,356 +440,18 @@
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Et celle du coucher du soleil ?",
+     "x": "Quelle prière fait-on au coucher du soleil ?",
      "y": "المَغْرِب"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 8, p. 31"
-  },
-  {
-   "p": 2,
-   "h": "Le mot à retenir",
-   "g": [
-    [
-     "minaret",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "الأَذَان",
-     "f": "l'appel à la prière"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 9"
-  },
-  {
-   "p": 2,
-   "h": "Qui le fait ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالأَذَانُ وَاجِبٌ فِي المَسَاجِدِ",
-     "f": "Il a « un caractère obligatoire dans les mosquées et les réunions régulières et périodiques. »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« L'homme qui prie seul et pour son compte personnel agira louablement » en le faisant"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "À quel moment ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا يُؤَذَّنُ لِصَلَاةٍ قَبْلَ وَقْتِهَا إِلَّا الصُّبْحَ",
-     "f": "On ne le fait pas « avant le temps de cette prière », sauf pour la prière de l'aube."
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "a": "فِي السُّدُسِ الأَخِيرِ مِنَ اللَّيْلِ",
-     "f": "dans le dernier sixième de la nuit"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Texte arabe : « dernier sixième ». La traduction Bercher écrit : « dernier tiers de la nuit »"
-  },
-  {
-   "p": 3,
-   "h": "1. Dieu est le plus grand",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
-     "f": "« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "2. Les deux témoignages",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
-     "f": "« Je témoigne qu'il n'y a d'autre Divinité que Dieu ! »"
-    },
-    {
-     "t": "cit",
-     "q": 3,
-     "a": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
-     "f": "« Je témoigne que Muhammad est le Messager de Dieu ! »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "3. À voix basse, puis à voix haute",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "ثُمَّ تُرَجِّعُ بِأَرْفَعَ مِنْ صَوْتِكَ أَوَّلَ مَرَّةٍ",
-     "f": "« Puis on répète [ce double témoignage] en haussant la voix »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Dans l'appel, on entend donc chaque témoignage deux fois"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "4. L'invitation",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "حَيَّ عَلَى الصَّلَاةِ",
-     "f": "« Venez à la prière ! »"
-    },
-    {
-     "t": "cit",
-     "q": 3,
-     "a": "حَيَّ عَلَى الفَلَاحِ",
-     "f": "« Venez au succès ! »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Seulement pour la prière de l'aube",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ",
-     "f": "« La prière vaut mieux que le sommeil. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "5. La fin",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
-     "f": "« Dieu est [le] plus Grand ! Dieu est [le] plus Grand ! »"
-    },
-    {
-     "t": "cit",
-     "q": 3,
-     "a": "لَا إِلَٰهَ إِلَّا اللَّهُ",
-     "f": "« Il n'y a d'autre divinité que Dieu. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "L'appel en entier",
-   "e": [
-    {
-     "t": "appel",
-     "q": 0,
-     "m": [
-      [
-       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
-       0,
-       ""
-      ],
-      [
-       "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
-       1,
-       "2 fois"
-      ],
-      [
-       "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
-       2,
-       "2 fois"
-      ],
-      [
-       "حَيَّ عَلَى الصَّلَاةِ",
-       3,
-       "2 fois"
-      ],
-      [
-       "حَيَّ عَلَى الفَلَاحِ",
-       4,
-       "2 fois"
-      ],
-      [
-       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَٰهَ إِلَّا اللَّهُ",
-       5,
-       ""
-      ]
-     ]
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez. Ce que l'on entend à voix haute"
-  },
-  {
-   "p": 5,
-   "h": "Juste avant de prier",
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "الإِقَامَة",
-     "f": "le second appel, juste avant la prière"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 9"
-  },
-  {
-   "p": 5,
-   "h": "Pour qui ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "L'homme, même seul : « c'est pour lui une obligation »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "La femme : si elle le fait, « cela est louable »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« sinon, elle n'encourt aucune responsabilité »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Chaque phrase une seule fois",
-   "e": [
-    {
-     "t": "appel",
-     "q": 0,
-     "m": [
-      [
-       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
-       "i",
-       ""
-      ],
-      [
-       "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ",
-       "i",
-       "1 fois"
-      ],
-      [
-       "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
-       "i",
-       "1 fois"
-      ],
-      [
-       "حَيَّ عَلَى الصَّلَاةِ",
-       "i",
-       "1 fois"
-      ],
-      [
-       "حَيَّ عَلَى الفَلَاحِ",
-       "i",
-       "1 fois"
-      ],
-      [
-       "قَدْ قَامَتِ الصَّلَاةُ",
-       "i",
-       "1 fois : la phrase nouvelle"
-      ],
-      [
-       "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
-       "i",
-       ""
-      ],
-      [
-       "لَا إِلَٰهَ إِلَّا اللَّهُ",
-       "i",
-       "1 fois"
-      ]
-     ]
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Voix : Aaqib Azeez ; la phrase nouvelle est dite par la voix arabe du cours"
-  },
-  {
-   "p": 5,
-   "h": "La phrase nouvelle",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "قَدْ قَامَتِ الصَّلَاةُ",
-     "f": "« Le temps de la prière est venu. »"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Vérifions",
-   "e": [
-    {
-     "t": "qu",
-     "q": 1,
-     "r": 2,
-     "x": "Que veut dire le mot الأَذَان ?",
-     "y": "L'appel à la prière"
-    },
-    {
-     "t": "qu",
-     "q": 3,
-     "r": 4,
-     "x": "Combien de fois prononce-t-on la toute dernière phrase ?",
-     "y": "Une seule fois"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Quelle prière a une phrase en plus dans son appel ?",
-     "y": "Celle de l'aube"
+     "x": "Comment s'appelle la prière de la nuit ?",
+     "y": "العِشَاء"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 9, p. 32"
+   "s": "Réponses : رِسَالَة, chapitre 8, p. 31"
   },
   {
    "p": 5,
@@ -439,21 +460,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Réécouter l'appel en entier, en suivant les phrases"
+     "x": "Apprendre les cinq noms, dans l'ordre"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Apprendre par cœur le second appel"
+     "x": "Regarder le ciel à l'aube, au milieu du jour et au coucher du soleil"
     },
     {
      "t": "suite",
      "q": 3,
      "n": "Leçon 11",
-     "x": "Chapitre 10 : comment prier"
+     "x": "Chapitre 9 : l'appel à la prière"
     }
    ],
-   "s": "رِسَالَة, chapitres 9 et 10, p. 32-33. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 8 et 9, p. 31-32. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

@@ -1,132 +1,122 @@
-# Leçon 45 : Se soigner, et rester confiant
+# Leçon 44 : Les invocations de la journée
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-cinquième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-quatrième leçon.
 
-Tu es malade. Est-ce que tu pries, ou est-ce que tu vas chez le médecin ? Les deux ! اللَّه, سُبْحَانَهُ وَتَعَالَى, a créé la maladie, et aussi le remède. Voyons comment se soigner, sans tomber dans la peur ni dans la magie.
+On peut parler à اللَّه, سُبْحَانَهُ وَتَعَالَى, partout et tout le temps : au réveil, en sortant de chez soi, ou avant de dormir. Voici de petites phrases que le Prophète disait. Choisis-en une, et commence par celle-là.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 44**
+**Rappel de la leçon 43**
 
-D'abord, deux questions sur la leçon précédente. Après la prière, combien de fois répète-t-on chaque phrase ? [silence 4 s] Trente-trois fois. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
+D'abord, deux questions sur la leçon précédente. Quelqu'un te salue. Est-ce obligatoire de répondre ? [silence 4 s] Oui. Combien de fois demande-t-on la permission d'entrer ? [silence 4 s] Trois fois, pas plus.
 
-*Source : رِسَالَة, chapitre 43, p. 132-133*
-
-
-### 2. Se soigner
-
-**Prendre un médicament**
-
-Deuxième partie. Se soigner est permis, et même conseillé. Tu vas chez le médecin, et tu prends tes médicaments. Cela ne veut pas dire que tu manques de foi. Le médecin aide, et c'est Dieu qui guérit.
-
-*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
-
-**Avec quoi ?**
-
-On ne se soigne pas avec de l'alcool à boire, ni avec une chose sale ou interdite. Un médicament contient un produit interdit, et il n'y en a pas d'autre ? Parle à ton médecin et à un imam. Mais n'arrête jamais un traitement tout seul.
-
-*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
-
-**Quand une maladie se répand**
-
-Une maladie grave se répand dans une ville. Que fait-on ? Si tu es dehors, tu n'y entres pas. Si tu es dedans, tu ne t'enfuis pas. Ainsi, on protège les autres. Cette règle a plus de mille ans !
-
-*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 130-131*
 
 
-### 3. Le Coran et la protection
+### 2. Se souvenir de Dieu
 
-**Le mot à retenir**
+**Deux mots à retenir**
 
-Troisième partie. En plus du médicament, on peut réciter du Coran, pour demander à Dieu la guérison. Cela s'appelle الرُّقْيَة. On récite sur soi-même, ou sur un proche. Par exemple, la première sourate, ou les trois dernières. Répète : الرُّقْيَة. [silence 3 s]
+Deuxième partie. Il y a deux mots à connaître. Se souvenir de Dieu, c'est الذِّكْر. Demander quelque chose à Dieu, c'est الدُّعَاء. Répète : الذِّكْر. [silence 3 s] الدُّعَاء. [silence 3 s]
 
-*Source : Dans le livre, le mot est au pluriel : الرُّقَى. رِسَالَة, chapitre 44, p. 134*
+*Source : Mots tirés du livre, رِسَالَة, chapitre 43, p. 130*
 
-**Attention aux trompeurs**
+**Le plus beau souvenir**
 
-On récite avec le Livre de Dieu, et avec de bonnes paroles, c'est tout. Méfie-toi de celui qui demande beaucoup d'argent, qui dit des mots que personne ne comprend, ou qui te fait peur. Et personne n'a le droit de te frapper, ni de te toucher, pour te soigner.
+Dire le nom de Dieu avec sa langue, c'est bien. Mais il y a mieux : se souvenir de Lui au moment d'agir. Tu allais mentir, tu penses à Lui, et tu te tais. Voilà le plus beau souvenir.
 
-*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
-
-**Le mauvais œil**
-
-Le mauvais œil existe : c'est un regard plein de jalousie. Contre lui, on récite du Coran, et on demande la protection de Dieu. Mais ne vois pas le mauvais œil partout. Une mauvaise note, c'est souvent une leçon mal apprise !
-
-*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Les étoiles et la chance
+### 3. Après la prière
 
-**Les étoiles**
+**Trente-trois fois**
 
-Quatrième partie. Les étoiles servent à trouver la direction de la prière, et à connaître l'heure de la nuit. Elles ne disent pas ton avenir. On laisse donc l'horoscope et les voyantes. Seul Dieu sait ce qui arrivera demain.
+Troisième partie. Après chaque prière, on répète trois phrases. Chacune, trente-trois fois. سُبْحَانَ اللَّهِ. [silence 2.5 s] الحَمْدُ لِلَّهِ. [silence 2.5 s] اللَّهُ أَكْبَرُ. [silence 2.5 s] Compte sur tes doigts. Cela prend deux ou trois minutes.
 
-*Source : رِسَالَة, chapitre 44, p. 134-135. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
 
-**Les bonnes paroles**
+**Pour arriver à cent**
 
-Un chat noir, le chiffre treize : tout cela ne porte pas malheur. Le Prophète, lui, aimait les bonnes paroles, et les jolis noms. Il n'aimait pas les noms laids. Alors, dis des choses qui donnent du courage.
+Trente-trois, trois fois, cela fait quatre-vingt-dix-neuf. La centième phrase est celle-ci. Écoute. لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. Il n'y a pas d'autre dieu que Dieu, seul, sans associé. À Lui le royaume, à Lui la louange, et Il peut tout.
 
-*Source : رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Les animaux
+### 4. Du matin au soir
 
-**Le chien**
+**Le matin et le soir**
 
-Cinquième partie. Peut-on avoir un chien ? On ne le garde pas dans la maison, juste pour le plaisir. Mais il est permis pour garder un champ ou un troupeau, et pour chasser sa nourriture. D'autres besoins s'en rapprochent, comme guider une personne aveugle. Et dans tous les cas, on ne lui fait jamais de mal.
+Quatrième partie. Le matin et le soir, on dit à Dieu : Grâce à Toi, nous arrivons au matin et au soir. Grâce à Toi, nous vivons, et nous mourons. Le matin, on ajoute : et c'est vers Toi que nous serons ressuscités. Le soir : et c'est vers Toi que nous reviendrons. La phrase arabe est à l'écran. Mais tu peux commencer en français.
 
-*Source : رِسَالَة, chapitre 44, p. 135. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi*
 
-**La douceur avec les animaux**
+**En sortant de chez toi**
 
-On est doux avec ceux qui dépendent de nous : les gens qui travaillent pour nous, et les animaux. On ne leur demande pas un travail trop dur. On les nourrit, et on ne les fait pas souffrir. On ne marque jamais une bête au visage.
+Tu sors de chez toi ? Écoute cette phrase. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ. Mon Dieu, garde-moi de me perdre, et de perdre les autres. Garde-moi d'être injuste, et que l'on soit injuste avec moi. Quelle belle façon de commencer la journée !
 
-*Source : رِسَالَة, chapitre 44, p. 135. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
+
+**Quand tu as peur**
+
+Tu dors dans un nouvel endroit, ou tu as peur de quelque chose ? Dis ceci. أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ. Je me réfugie dans les paroles parfaites de Dieu, contre le mal de ce qu'Il a créé. Écoute encore, et répète : أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ. [silence 7 s]
+
+*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
+
+**Avant de dormir**
+
+Le soir, on se couche sur le côté droit, la main droite sous la joue. Et on dit : mon Dieu, c'est en Ton nom que je me couche, et c'est en Ton nom que je me lèverai. Si Tu prends mon âme, pardonne-lui. Si Tu me la laisses, protège-la. Essaie ce soir. On s'endort le cœur léger.
+
+*Source : رِسَالَة, chapitre 43, p. 131-132. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Lire le Coran
+
+**Peu, mais en comprenant**
+
+Cinquième partie. Et le Coran ? Lire tout le Coran en une semaine, c'est bien. Mais en lire peu, et bien le comprendre, c'est encore mieux. Alors, lis une page par jour, dans ta langue si tu ne lis pas l'arabe. Et réfléchis à ce que tu lis.
+
+*Source : رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Quand on est malade : le médicament, ou la prière ? [silence 4 s] Les deux. Deuxième question. Peut-on croire à l'horoscope ? [silence 4 s] Non, on le laisse. Troisième question. Une maladie se répand dans une ville. Peut-on y entrer ? [silence 4 s] Non.
+Terminons par trois questions. Première question. Après la prière, combien de fois répète-t-on chaque phrase ? [silence 4 s] Trente-trois fois. Deuxième question. De quel côté se couche-t-on ? [silence 4 s] Sur le côté droit. Troisième question. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
 
-*Source : Réponses : رِسَالَة, chapitre 44, p. 134-135*
+*Source : Réponses : رِسَالَة, chapitre 43, p. 131-133*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Dis une bonne parole à quelqu'un qui n'a pas le moral. Et le soir, récite les trois dernières sourates. La leçon quarante-six sera la dernière de ce livre. Nous parlerons des rêves, des jeux, et de la science. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Choisis une seule de ces phrases, et apprends-la cette semaine. Et lis une page du Coran par jour, dans ta langue. Dans la leçon quarante-cinq, nous parlerons des maladies, des médicaments, et du mauvais œil. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 44 et 45, p. 134-137. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 43 et 44, p. 131-135. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 44**
-> وَالتَّعَالُجِ وَشُرْبِ الدَّوَاءِ
-> وَلَا يُتَعَالَجُ بِالخَمْرِ
-> فَلَا يُقْدَمُ عَلَيْهِ وَمَنْ كَانَ بِهَا فَلَا يَخْرُجُ فِرَارًا مِنْهُ
-> وَالرُّقَى بِكِتَابِ اللَّهِ وَبِالكَلَامِ الطَّيِّبِ
-> وَلَا بَأْسَ بِالِاسْتِرْقَاءِ مِنَ العَيْنِ
-> وَلَا يُنْظَرُ فِي النُّجُومِ إِلَّا مَا يُسْتَدَلُّ بِهِ عَلَى القِبْلَةِ وَأَجْزَاءِ اللَّيْلِ
-> وَيُحِبُّ الفَأْلَ الحَسَنَ
-> وَلَا يُكَلَّفُ مِنَ العَمَلِ إِلَّا مَا يُطِيقُ
-> وَإِذَا وَقَعَ الوَبَاءُ بِأَرْضِ قَوْمٍ
-> وَيُكْرَهُ الوَسْمُ فِي الوَجْهِ
+**Risâla, chapitre 43**
+> ذِكْرُ اللَّهِ عِنْدَ أَمْرِهِ وَنَهْيِهِ
+> لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+> اللَّهُمَّ بِكَ نُصْبِحُ وَبِكَ نُمْسِي وَبِكَ نَحْيَا وَبِكَ نَمُوتُ
+> اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ
+> أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ
+> اللَّهُمَّ بِاسْمِكَ وَضَعْتُ جَنْبِي وَبِاسْمِكَ أَرْفَعُهُ
+> وَالتَّفَهُّمُ مَعَ قِلَّةِ القِرَاءَةِ أَفْضَلُ
+> أَنْ يُسَبِّحَ اللَّهَ ثَلَاثًا وَثَلَاثِينَ وَيُكَبِّرَ اللَّهَ ثَلَاثًا وَثَلَاثِينَ وَيَحْمَدَ اللَّهَ ثَلَاثًا وَثَلَاثِينَ
+> وَأَبْقَى فِي جِسْمِي قُوَّتَهُ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : les amulettes. Le livre permet de porter au cou une amulette qui contient du Coran (p. 134). D'autres savants l'interdisent. La leçon n'en parle pas. Faut-il l'ajouter ?
-- Le chien : le livre ne cite que les champs, les troupeaux et la chasse. Le chien d'aveugle est ajouté par nous.
-- Le mauvais œil : le livre décrit aussi un lavage de la personne qui a regardé. La leçon n'en parle pas.
-- Le livre cite un hadith sur le malheur « dans la maison, dans la femme et dans le cheval ». La leçon ne le reprend pas, car il serait mal compris sans explication.
-- « Se soigner est même conseillé » : le livre dit que c'est permis, et que les ventouses sont recommandées.
-- La dernière phrase du livre parle de l'esclave. Le traducteur ajoute les animaux. La leçon parle des gens qui travaillent pour nous, et des animaux.
-- L'horoscope, les voyantes, le chat noir, les trompeurs, et « n'arrête jamais un traitement » sont de nous.
-- Les sourates à réciter pour la guérison ne sont pas nommées dans ce chapitre.
+- **À vérifier en priorité** : la phrase du matin et du soir. Le livre dit « بِكَ نُصْبِحُ وَبِكَ نُمْسِي ». Le texte le plus connu dit « بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا ». La leçon garde les mots du livre, à l'écran seulement.
+- L'ordre des trois phrases : le livre met la louange en dernier. La leçon donne l'ordre le plus courant.
+- « Lis une page par jour », « dans ta langue », « on s'endort le cœur léger » et « compte sur tes doigts » sont de nous.
+- Les invocations longues (matin, sommeil, protection) sont raccourcies, et celle des toilettes n'est pas dite.
+- Quatre phrases sont dites par Muhammad Jumah (OpenDua) avec les mots du livre.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

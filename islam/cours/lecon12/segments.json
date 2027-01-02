@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette douzième leçon.",
+  "texte": "Bienvenue dans cette onzième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Il y a un geste où l'homme pose son front par terre, devant son Seigneur.",
+  "texte": "Tu sais te laver. Tu connais les heures. Tu as entendu l'appel. Il est temps de prier.",
   "silence": 0.5
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "C'est la prosternation. Nous l'apprenons aujourd'hui, et nous finissons les gestes de la prière.",
+  "texte": "Nous allons apprendre la prière doucement, geste par geste, en deux leçons. Aujourd'hui, la première moitié.",
   "silence": 0.9
  },
  {
@@ -32,402 +32,504 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Quelle phrase ouvre la prière ?",
+  "texte": "Que veut dire le mot الأَذَان ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "اللَّهُ أَكْبَرُ.",
+  "texte": "L'appel à la prière.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Comment s'appelle l'inclinaison ?",
+  "texte": "Comment s'appelle le second appel, juste avant de prier ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "C'est الرُّكُوع.",
+  "texte": "C'est الإِقَامَة.",
   "silence": 0.9
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Tu es debout, après l'inclinaison.",
+  "texte": "Tu as fait tes ablutions, et l'heure est arrivée. Où te tourner ?",
   "silence": 0.5
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Tu descends directement vers le sol, sans t'asseoir avant.",
-  "silence": 0.5
+  "texte": "Tous les musulmans du monde se tournent vers la même ville : La Mecque.",
+  "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "En descendant, tu dis :",
-  "silence": 0.4
+  "texte": "Cette direction a un nom : القِبْلَة.",
+  "silence": 0.7
  },
  {
   "id": "t03p3",
   "scene": 3,
-  "texte": "اللَّهُ أَكْبَرُ.",
-  "silence": 0.8
+  "texte": "Une boussole, ou une application sur ton téléphone, t'aidera à la trouver.",
+  "silence": 0.7
  },
  {
   "id": "t03p4",
   "scene": 3,
-  "texte": "Cette position s'appelle السُّجُود. C'est la prosternation.",
-  "silence": 0.9
+  "texte": "Écoute, puis répète : القِبْلَة.",
+  "silence": 3.0
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Ton front touche le sol, et ton nez aussi.",
+  "texte": "Une prière, c'est une suite de gestes et de paroles. On est debout, on s'incline, on se prosterne.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "On les pose bien, sans rester en l'air.",
-  "silence": 0.9
+  "texte": "Puis on recommence.",
+  "silence": 0.5
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Chaque tour s'appelle رَكْعَة.",
+  "silence": 0.7
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Pour apprendre, nous prenons la prière de l'aube. C'est la plus courte : elle a deux tours.",
+  "silence": 0.7
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Répète après moi : رَكْعَة.",
+  "silence": 3.0
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Tes deux mains sont ouvertes, à plat sur le sol.",
-  "silence": 0.5
+  "texte": "La prière est un moment avec اللَّه, سُبْحَانَهُ وَتَعَالَى. On laisse tout le reste derrière soi.",
+  "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Elles sont à côté des oreilles, ou un peu plus bas. Les doigts regardent vers القِبْلَة.",
-  "silence": 0.6
+  "texte": "Pour y entrer, on dit une phrase.",
+  "silence": 0.5
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Les avant-bras ne touchent pas le sol. Les bras sont un peu écartés du corps, sans exagérer.",
-  "silence": 0.9
+  "texte": "اللَّهُ أَكْبَرُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Dieu est le plus Grand.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Aucune autre phrase ne peut la remplacer.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p5",
+  "scene": 5,
+  "texte": "Dès que tu l'as dite, ta prière a commencé.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p6",
+  "scene": 5,
+  "texte": "À toi. اللَّهُ أَكْبَرُ.",
+  "silence": 3.0
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Tes deux pieds sont dressés.",
+  "texte": "En disant cette phrase, on fait un geste.",
   "silence": 0.5
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Le dessous des gros orteils touche le sol.",
+  "texte": "On lève les deux mains, à la hauteur des épaules, ou un peu plus bas.",
+  "silence": 0.7
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Et après, où mettre ses bras ?",
+  "silence": 0.5
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Tu verras deux façons de faire : les bras le long du corps, ou les mains posées l'une sur l'autre. Sur ce point, demande conseil à ton imam.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Dans la prosternation, tu peux dire par exemple :",
-  "silence": 0.4
+  "texte": "Tu es debout. Maintenant, tu récites.",
+  "silence": 0.5
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "سُبْحَانَكَ رَبِّي ظَلَمْتُ نَفْسِي وَعَمِلْتُ سُوءًا فَاغْفِرْ لِي.",
-  "silence": 0.8
+  "texte": "On commence par la première sourate du Coran. Elle s'appelle الفَاتِحَة.",
+  "silence": 0.7
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Gloire à Toi, mon Seigneur. J'ai été injuste envers moi-même, et j'ai mal agi. Pardonne-moi donc.",
-  "silence": 0.7
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "À toi. سُبْحَانَكَ رَبِّي ظَلَمْتُ نَفْسِي وَعَمِلْتُ سُوءًا فَاغْفِرْ لِي.",
-  "silence": 8.0
+  "texte": "À la prière de l'aube, on la récite à voix haute.",
+  "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Tu peux dire une autre phrase, si tu veux. Et tu peux demander à اللَّه, سُبْحَانَهُ وَتَعَالَى, ce dont tu as besoin.",
+  "texte": "Dans le Coran, il y a une petite phrase avant cette sourate : au nom de Dieu, le Tout Miséricordieux, le Très Miséricordieux.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Pour toi, pour ta famille, pour ceux que tu aimes.",
-  "silence": 0.6
+  "texte": "Dans cette prière, on ne la dit pas. On commence directement par la suite.",
+  "silence": 0.7
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Combien de temps rester ? Il n'y a pas de durée fixée.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Mais attends au moins que tout ton corps soit bien posé et ne bouge plus.",
+  "texte": "Tu entendras peut-être quelqu'un la dire. Ne sois pas surpris : c'est un autre avis.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Troisième partie. Tu relèves la tête, et tu t'assois. Tu dis encore :",
-  "silence": 0.4
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "اللَّهُ أَكْبَرُ.",
+  "texte": "Écoute-la en entier, en suivant les mots à l'écran.",
   "silence": 0.8
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Ton pied gauche est replié. Ton pied droit est dressé, les orteils au sol. Tes mains sont posées sur tes genoux.",
-  "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Puis tu te prosternes une seconde fois, exactement comme la première.",
-  "silence": 0.7
+  "texte": "À la fin de cette sourate, on ajoute un mot.",
+  "silence": 0.5
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Retiens bien : dans chaque tour, on s'incline une fois, et on se prosterne deux fois.",
-  "silence": 0.9
+  "texte": "آمِينَ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "On demande à Dieu de nous répondre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "On le dit à voix basse, quand on prie seul, et aussi derrière un imam.",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "À toi, tout bas : آمِينَ.",
+  "silence": 3.0
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Quatrième partie. Tu te lèves directement, sans te rasseoir. Tu t'appuies sur tes deux mains, et tu dis :",
-  "silence": 0.4
+  "texte": "Ensuite, on récite une autre sourate. À l'aube, on en choisit une assez longue.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "اللَّهُ أَكْبَرُ.",
-  "silence": 0.8
+  "texte": "On la récite aussi à voix haute.",
+  "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Le premier tour est fini. Le second commence.",
+  "texte": "Tu n'en connais qu'une petite ? Commence avec elle. Tu en apprendras d'autres, une par une.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Debout, tu récites comme la première fois : la première sourate, puis une autre. La seconde peut être plus courte.",
-  "silence": 0.7
+  "texte": "Quatrième partie. Tu as fini de réciter.",
+  "silence": 0.5
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Puis tu refais les mêmes gestes : l'inclinaison, et les deux prosternations.",
-  "silence": 0.7
+  "texte": "Tu te penches en avant, et tu dis en même temps :",
+  "silence": 0.4
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Mais à la prière de l'aube, il y a une chose en plus.",
+  "texte": "اللَّهُ أَكْبَرُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Cette position s'appelle الرُّكُوع.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Cinquième partie. Dans le second tour de la prière de l'aube, on fait une invocation. C'est-à-dire qu'on parle à Dieu, et qu'on lui demande.",
-  "silence": 0.6
+  "texte": "Tes deux mains tiennent tes genoux.",
+  "silence": 0.5
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Elle s'appelle القُنُوت.",
-  "silence": 0.7
+  "texte": "Ton dos est bien droit, comme une table.",
+  "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "On la dit debout, juste après l'inclinaison. On peut aussi la dire juste avant, quand on a fini de réciter.",
-  "silence": 0.7
+  "texte": "Ta tête reste dans la ligne du dos : ni levée, ni baissée.",
+  "silence": 0.6
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Elle fait partie de la façon malikite de prier. D'autres musulmans ne la disent pas à l'aube, et c'est un autre avis.",
-  "silence": 0.7
- },
- {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "Répète : القُنُوت.",
-  "silence": 3.0
+  "texte": "Et tes bras sont un peu écartés du corps.",
+  "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Voici ses mots, partie par partie. Écoute d'abord le début.",
-  "silence": 0.5
+  "texte": "Dans cette position, tu peux dire :",
+  "silence": 0.4
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ.",
-  "silence": 1.0
+  "texte": "سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ.",
+  "silence": 0.8
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Ô mon Dieu, nous te demandons ton aide et ton pardon. Nous croyons en Toi, et nous plaçons notre confiance en Toi.",
-  "silence": 0.9
+  "texte": "Gloire à mon Seigneur, le Très Grand, et louange à Lui.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Il n'y a pas de nombre fixé, ni de durée fixée. Mais ici, on ne fait pas de demandes. Elles viendront plus tard, dans la prosternation.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "À toi. سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ.",
+  "silence": 6.0
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "وَنَخْنَعُ لَكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَكْفُرُكَ.",
-  "silence": 1.0
+  "texte": "Cinquième partie. Tu relèves la tête, et tu dis :",
+  "silence": 0.4
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "Nous nous soumettons humblement à Toi. Nous renonçons à tout le reste, et nous nous écartons de celui qui Te renie.",
+  "texte": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Dieu écoute celui qui le loue.",
   "silence": 0.9
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ نَرْجُو رَحْمَتَكَ.",
-  "silence": 1.0
+  "texte": "Ensuite, tu ajoutes :",
+  "silence": 0.4
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "Ô mon Dieu, c'est Toi que nous adorons. C'est pour Toi que nous prions et que nous nous prosternons. Nous nous empressons vers Toi, et nous espérons ta miséricorde.",
-  "silence": 0.9
+  "texte": "اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Ô mon Dieu, notre Seigneur, à Toi la louange.",
+  "silence": 0.7
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "À toi. اللَّهُمَّ رَبَّنَا وَلَكَ الحَمْدُ.",
+  "silence": 5.0
  },
  {
   "id": "t17p0",
   "scene": 17,
-  "texte": "وَنَخَافُ عَذَابَكَ الجِدَّ إِنَّ عَذَابَكَ بِالكَافِرِينَ مُلْحِقٌ.",
-  "silence": 1.0
+  "texte": "Qui dit ces deux phrases ?",
+  "silence": 0.5
  },
  {
   "id": "t17p1",
   "scene": 17,
-  "texte": "Et nous craignons ton rude châtiment. Certes, ton châtiment atteindra ceux qui renient.",
-  "silence": 0.7
+  "texte": "Quand tu pries seul, tu dis les deux.",
+  "silence": 0.6
  },
  {
   "id": "t17p2",
   "scene": 17,
-  "texte": "C'est long, et c'est normal de ne pas la savoir tout de suite. Apprends une partie par semaine.",
+  "texte": "L'imam dit seulement la première.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Et ceux qui prient derrière lui disent seulement la seconde.",
   "silence": 0.9
  },
  {
   "id": "t18p0",
   "scene": 18,
-  "texte": "Refaisons tout, dans l'ordre.",
+  "texte": "Ne te presse pas.",
   "silence": 0.5
  },
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "Un. On se prosterne : le front et le nez au sol.",
-  "silence": 0.7
+  "texte": "Tu te tiens bien droit, et tu restes un moment sans bouger, calmement.",
+  "silence": 0.6
  },
  {
   "id": "t18p2",
   "scene": 18,
-  "texte": "Deux. On s'assoit un moment.",
-  "silence": 0.7
- },
- {
-  "id": "t18p3",
-  "scene": 18,
-  "texte": "Trois. On se prosterne une seconde fois.",
-  "silence": 0.7
- },
- {
-  "id": "t18p4",
-  "scene": 18,
-  "texte": "Quatre. On se lève pour le second tour.",
+  "texte": "La prière n'est pas une course.",
   "silence": 0.9
  },
  {
   "id": "t19p0",
   "scene": 19,
-  "texte": "Terminons par trois questions.",
+  "texte": "Refaisons tout, dans l'ordre.",
   "silence": 0.5
  },
  {
   "id": "t19p1",
   "scene": 19,
-  "texte": "Première question. Combien de fois se prosterne-t-on dans chaque tour ?",
-  "silence": 4.0
+  "texte": "Un. On lève les mains, et on dit que Dieu est le plus Grand.",
+  "silence": 0.7
  },
  {
   "id": "t19p2",
   "scene": 19,
-  "texte": "Deux fois.",
-  "silence": 0.8
+  "texte": "Deux. Debout, on récite la première sourate, puis une autre.",
+  "silence": 0.7
  },
  {
   "id": "t19p3",
   "scene": 19,
-  "texte": "Deuxième question. Qu'est-ce qui touche le sol avec le front ?",
-  "silence": 4.0
+  "texte": "Trois. On s'incline, le dos bien droit.",
+  "silence": 0.7
  },
  {
   "id": "t19p4",
   "scene": 19,
-  "texte": "Le nez.",
-  "silence": 0.8
- },
- {
-  "id": "t19p5",
-  "scene": 19,
-  "texte": "Troisième question. Comment s'appelle l'invocation de l'aube ?",
-  "silence": 4.0
- },
- {
-  "id": "t19p6",
-  "scene": 19,
-  "texte": "C'est القُنُوت.",
+  "texte": "Quatre. On se relève, et on reste un moment debout.",
   "silence": 0.9
  },
  {
   "id": "t20p0",
   "scene": 20,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t20p1",
   "scene": 20,
-  "texte": "Entraîne-toi aux gestes d'un tour complet, lentement.",
-  "silence": 0.5
+  "texte": "Première question. Quelle phrase ouvre la prière ?",
+  "silence": 4.0
  },
  {
   "id": "t20p2",
   "scene": 20,
-  "texte": "Et apprends le début de l'invocation de l'aube.",
-  "silence": 0.6
+  "texte": "اللَّهُ أَكْبَرُ.",
+  "silence": 0.8
  },
  {
   "id": "t20p3",
   "scene": 20,
-  "texte": "Dans la leçon treize, nous verrons comment terminer la prière.",
-  "silence": 0.6
+  "texte": "Deuxième question. Quelle sourate récite-t-on en premier ?",
+  "silence": 4.0
  },
  {
   "id": "t20p4",
   "scene": 20,
+  "texte": "C'est الفَاتِحَة.",
+  "silence": 0.8
+ },
+ {
+  "id": "t20p5",
+  "scene": 20,
+  "texte": "Troisième question. Comment est le dos quand on s'incline ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t20p6",
+  "scene": 20,
+  "texte": "Bien droit.",
+  "silence": 0.9
+ },
+ {
+  "id": "t21p0",
+  "scene": 21,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t21p1",
+  "scene": 21,
+  "texte": "Réécoute la première sourate chaque jour, et répète-la, verset par verset.",
+  "silence": 0.5
+ },
+ {
+  "id": "t21p2",
+  "scene": 21,
+  "texte": "Entraîne-toi aussi aux gestes : debout, incliné, puis debout.",
+  "silence": 0.6
+ },
+ {
+  "id": "t21p3",
+  "scene": 21,
+  "texte": "Dans la leçon douze, nous apprendrons la prosternation.",
+  "silence": 0.6
+ },
+ {
+  "id": "t21p4",
+  "scene": 21,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

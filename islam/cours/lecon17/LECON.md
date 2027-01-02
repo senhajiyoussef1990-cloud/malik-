@@ -1,135 +1,149 @@
-# Leçon 17 : Se tromper dans la prière
+# Leçon 16 : Prier derrière un imam
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette dix-septième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette seizième leçon.
 
-Tu pries devant اللَّه, سُبْحَانَهُ وَتَعَالَى, et soudain, tu as oublié quelque chose. Tout le monde se trompe. Aujourd'hui, tu vas apprendre à réparer ta prière.
+Tu sais prier seul. Aujourd'hui, tu vas apprendre à prier avec les autres, devant اللَّه, سُبْحَانَهُ وَتَعَالَى. Où te placer ? Que faire, et à quel moment ? Voyons cela, pas à pas.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 16**
+**Rappel de la leçon 15**
 
-D'abord, deux questions sur la leçon précédente. Où se met un homme, quand il est seul avec l'imam ? [silence 4 s] À sa droite. Au début de la prière, qui parle en premier : l'imam, ou toi ? [silence 4 s] L'imam, et toi ensuite.
+D'abord, deux questions sur la leçon précédente. Quelle prière a un seul tour ? [silence 4 s] C'est الوِتْر. Que fait-on en entrant à la mosquée, avant de s'asseoir ? [silence 4 s] On prie deux tours.
 
-*Source : رِسَالَة, chapitre 11, p. 39*
-
-
-### 2. S'habiller
-
-**Les vêtements pour prier**
-
-Deuxième partie. Avant de prier, on s'habille correctement. Pour un homme, un seul vêtement suffit, s'il est assez couvrant. Une femme porte une robe épaisse, qui descend jusque sur les pieds, et un voile. Et pendant la prière, le nez et le visage restent découverts, pour l'homme comme pour la femme.
-
-*Source : رِسَالَة, chapitre 12, p. 40. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 38*
 
 
-### 3. Réparer un oubli
+### 2. L'imam
 
-**Le mot à retenir**
+**Deux mots à retenir**
 
-Troisième partie. L'erreur que l'on fait sans le vouloir a un nom. السَّهْو. Pour la réparer, on ajoute deux prosternations à la fin de la prière. Tu connais déjà ce geste. Il faut seulement savoir quand le faire : avant le salut, ou après. Répète : السَّهْو. [silence 3 s]
+Quand on prie ensemble, une seule personne dirige la prière, et les autres la suivent. Celui qui dirige s'appelle الإِمَام. Et le groupe s'appelle الجَمَاعَة. Prier en groupe a un mérite en plus. Répète : الإِمَام. [silence 3 s] الجَمَاعَة. [silence 3 s]
 
-*Source : Mot tiré du livre, رِسَالَة, chapitre 12, p. 40*
+*Source : Mots tirés du livre, رِسَالَة, chapitre 11, p. 39*
 
-**Tu as fait quelque chose en trop**
+**Qui dirige la prière ?**
 
-Premier cas : tu as fait quelque chose en trop. Par exemple, une prosternation de plus. Tu finis ta prière, tu fais le salut, puis tu te prosternes deux fois. Tu redis les paroles assises, et tu salues de nouveau. C'est réparé.
+Qui choisit-on ? Le meilleur du groupe, et celui qui connaît le mieux les règles de la religion. Ce n'est donc pas le plus riche, ni le plus fort. C'est celui qui a appris. Tu vois encore une fois la place du savoir. Dans l'école malikite, c'est un homme qui dirige la prière, même pour un groupe de femmes. Il existe un autre avis : pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes.
 
-*Source : رِسَالَة, chapitre 12, p. 40. Trad. L. Bercher, revue par M. Zawi*
-
-**Tu as oublié quelque chose**
-
-Deuxième cas : il manque quelque chose. Par exemple, tu t'es levé après deux tours, sans t'asseoir. Tu finis ta prière, et tu dis les paroles assises. Avant le salut, tu te prosternes deux fois. Tu redis les paroles assises, puis tu fais le salut. Et si tu as fait les deux erreurs, une chose en trop et une chose en moins ? C'est aussi avant le salut.
-
-*Source : رِسَالَة, chapitre 12, p. 40. Trad. L. Bercher, revue par M. Zawi*
-
-**Une astuce pour retenir**
-
-En trop : après le salut. En moins : avant le salut. Si tu retiens ces deux lignes, tu sais presque tout.
-
-*Source : Résumé de la leçon. رِسَالَة, chapitre 12, p. 40*
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Que faire si…
+### 3. Où se placer
 
-**Ce qui ne se remplace pas**
+**Tu es seul avec l'imam**
 
-Quatrième partie. Attention : deux prosternations ne réparent pas tout. Si tu as oublié un tour entier, ou une prosternation de la prière, il faut les faire. Rien ne les remplace.
+Troisième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut. Un homme seul avec l'imam se met à sa droite.
 
-*Source : رِسَالَة, chapitre 12, p. 40-41. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
-**Les petits oublis**
+**Vous êtes deux, ou plus**
 
-Et il y a de petits oublis, pour lesquels on ne fait rien du tout. Oublier une seule fois اللَّهُ أَكْبَرُ, en changeant de position. Oublier une fois la phrase que l'on dit en se relevant. Ou oublier l'invocation de l'aube. Ta prière est bonne, continue.
+S'il y a deux hommes, ou plus, ils se mettent en ligne derrière l'imam. C'est ce que tu verras à la mosquée.
 
-*Source : رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
-**Trois tours, ou quatre ?**
+**Avec une femme**
 
-Tu ne sais plus si tu as fait trois tours, ou quatre ? Garde le nombre dont tu es sûr : trois. Tu fais donc le quatrième. Après le salut, tu te prosternes deux fois, car tu as peut-être fait un tour en trop.
+Avec l'imam, il y a un homme et une femme ? L'homme se met à droite de l'imam, et la femme derrière eux. Et à la maison ? Quand un homme prie avec sa femme, elle se place derrière lui.
 
-*Source : رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
-**Si tu doutes tout le temps**
+**Avec un enfant**
 
-Certaines personnes doutent à chaque prière. C'est fatigant, et cela fait perdre la paix. Si c'est ton cas, n'écoute pas ce doute, et ne refais rien. Tu te prosternes seulement deux fois, après le salut.
+Un enfant peut prier à côté d'un homme, tous les deux derrière l'imam. Il faut seulement qu'il comprenne ce qu'il fait, et qu'il reste à sa place jusqu'à la fin.
 
-*Source : رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Parler, rire, partir
+### 4. Suivre l'imam
 
-**Parler, rire, sourire**
+**La règle d'or**
 
-Cinquième partie. Tu as parlé sans y penser ? Tu te prosternes deux fois après le salut. Tu as ri ? Tu recommences ta prière. Mais tu ne refais pas tes ablutions. Tu as seulement souri ? Ce n'est rien.
+Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite. Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui. Tu ne fais pas la course avec lui. Tu le suis, tranquillement.
 
-*Source : رِسَالَة, chapitre 12, p. 41-42. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
-**Tu as fini, puis tu te souviens**
+**Trois moments importants**
 
-Ta prière est finie, et tu te rappelles qu'il manque un tour. Si c'est juste après, tu y retournes. Tu dis اللَّهُ أَكْبَرُ, et tu fais ce qui manque. Mais si beaucoup de temps est passé, ou si tu es déjà sorti de la mosquée, tu refais toute la prière.
+À trois moments, fais bien attention d'attendre. Au début : l'imam dit اللَّهُ أَكْبَرُ, puis tu le dis. Au milieu : il se lève après deux tours. Quand il est debout, tu te lèves. À la fin : il fait le salut, puis tu fais le tien.
 
-*Source : رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+**Réciter, ou écouter ?**
+
+Et le Coran, faut-il le réciter ? Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse. Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+**Si quelqu'un se trompe**
+
+Tout le monde peut se tromper. Si l'imam oublie quelque chose, et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié. Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi. Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.
+
+*Source : رِسَالَة, chapitre 11, p. 39-40. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Arriver en retard
+
+**Tu arrives en retard**
+
+Cinquième partie. La prière a déjà commencé, et tu arrives. Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe. Entre dans la prière, et suis l'imam là où il en est.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+**Compléter ce qui manque**
+
+Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent. Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second. Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour. Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+**Tu as déjà prié seul ?**
+
+Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite. Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Tu as fait une chose en trop. Tu te prosternes avant le salut, ou après ? [silence 4 s] Après le salut. Deuxième question. Tu ne sais plus si tu as fait trois tours ou quatre. Quel nombre gardes-tu ? [silence 4 s] Trois, car tu en es sûr. Troisième question. Tu as souri pendant la prière. Faut-il la recommencer ? [silence 4 s] Non, ce n'est rien.
+Terminons par trois questions. Première question. Un homme est seul avec l'imam. De quel côté se met-il ? [silence 4 s] À sa droite. Deuxième question. L'imam récite à voix haute. Que fais-tu ? [silence 4 s] Tu écoutes. Troisième question. Peut-on relever la tête avant l'imam ? [silence 4 s] Non, jamais.
 
-*Source : Réponses : رِسَالَة, chapitre 12, p. 40-42*
+*Source : Réponses : رِسَالَة, chapitre 11, p. 39*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Retiens la petite règle : en trop, après. En moins, avant. Et prie sans te presser. C'est le meilleur moyen de moins se tromper. Dans la leçon dix-huit, tu verras comment rattraper une prière, et comment prier quand on est malade. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Essaie de prier une fois en groupe, à la mosquée ou en famille. Et entraîne-toi à attendre l'imam avant chaque geste. Dans la leçon dix-sept, tu verras que faire quand on se trompe dans la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 12, p. 40-44. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 11 et 12, p. 39-42. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 12**
-> وَكُلُّ سَهْوٍ فِي الصَّلَاةِ بِزِيَادَةٍ فَلْيَسْجُدْ لَهُ سَجْدَتَيْنِ بَعْدَ السَّلَامِ
-> وَكُلُّ سَهْوٍ بِنَقْصٍ فَلْيَسْجُدْ لَهُ قَبْلَ السَّلَامِ
-> وَلَا يُجْزِىءُ سُجُودُ السَّهْوِ لِنَقْصِ رَكْعَةٍ وَلَا سَجْدَةٍ
-> وَمَنْ لَمْ يَدْرِ مَا صَلَّى أَثَلَاثَ رَكَعَاتٍ أَمْ أَرْبَعًا بَنَى عَلَى اليَقِينِ
-> وَمَنِ اسْتَنْكَحَهُ الشَّكُّ فِي السَّهْوِ فَلْيَلْهُ عَنْهُ
-> فَلْيَرْجِعْ إِنْ كَانَ بِقُرْبِ ذَلِكَ
-> وَيُجْزِىءُ الرَّجُلَ فِي الصَّلَاةِ ثَوْبٌ وَاحِدٌ
-> وَمَنْ نَقَصَ وَزَادَ سَجَدَ قَبْلَ السَّلَامِ
-> وَمَنْ تَكَلَّمَ سَاهِيًا سَجَدَ بَعْدَ السَّلَامِ
-> وَلَا شَيْءَ عَلَيْهِ فِي التَّبَسُّمِ
+**Risâla, chapitre 11**
+> وَيَؤُمُّ النَّاسَ أَفْضَلُهُمْ وَأَفْقَهُهُمْ وَلَا تَؤُمُّ المَرْأَةُ فِي فَرِيضَةٍ وَلَا نَافِلَةٍ لَا رِجَالًا وَلَا نِسَاءً
+> وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ
+> وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ
+> فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ
+> وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ
+> وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ يَقُومُ عَنْ يَمِينِهِ وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ
+> صَلَّى عَنْ يَمِينِ الإِمَامِ وَالمَرْأَةُ خَلْفَهُمَا
+> قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ
+> وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ
+> وَيَفْتَتِحُ بَعْدَهُ وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ وَيُسَلِّمُ بَعْدَ سَلَامِهِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la leçon simplifie le chapitre. Elle ne dit pas que l'oubli de la récitation dans un tour est discuté (trois avis dans le livre), ni ce qu'il faut faire si l'on oublie les deux prosternations elles-mêmes, ni qu'un oubli fréquent mais certain se répare sans prosternation.
-- « Par exemple, une prosternation de plus » est notre exemple. Est-il juste ?
-- Le livre signale un autre avis : après la prosternation faite avant le salut, on ne redit pas les paroles assises. La leçon ne le dit pas.
-- « S'il est assez couvrant » est ajouté par nous (voir chapitre 3).
-- Celui qui rit derrière un imam continue avec lui, puis recommence : la leçon ne le dit pas.
+- **À vérifier en priorité** : celui qui arrive en retard. Le livre distingue la récitation (on la refait comme l'imam l'a faite) et les positions (on continue comme celui qui prie seul). La leçon prend seulement l'exemple de l'aube, avec un tour manqué. Elle ne dit pas non plus à quel moment un tour est « attrapé » (avant que l'imam se relève de l'inclinaison), car le chapitre ne le précise pas. Faut-il l'ajouter ?
+- L'invocation de l'aube (القُنُوت) dans le tour refait : la leçon n'en parle pas.
+- « Pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes » n'est pas dans le livre : c'est ajouté par nous comme un autre avis.
+- Réciter derrière l'imam à voix haute : d'autres écoles demandent la première sourate. La leçon donne seulement la règle du livre.
+- Refaire la prière en groupe : le livre excepte seulement celle du coucher du soleil. Des commentateurs ajoutent celle de la nuit, si l'on a déjà fait الوِتْر. Faut-il le dire ? Le livre ajoute que celui qui a déjà fait un tour en groupe ne refait pas la prière, et que celui qui refait ne peut pas être imam ; la leçon ne le dit pas.
+- Le livre dit aussi qu'il est mal vu de faire deux fois la prière en groupe dans une mosquée qui a son imam, et que l'imam quitte sa place après le salut ; la leçon ne le dit pas.
+- « Ce n'est donc pas le plus riche, ni le plus fort » et « tu ne fais pas la course avec lui » sont de nous.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

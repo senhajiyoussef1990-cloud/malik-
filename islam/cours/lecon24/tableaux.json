@@ -1,29 +1,29 @@
 {
- "numero": 24,
- "titre": "Le jeûne du Ramadan",
+ "numero": 23,
+ "titre": "La prière pour le défunt",
  "plan": [
   "Rappel",
-  "Qu'est-ce que le jeûne ?",
-  "Quand commence-t-il ?",
-  "Une journée de jeûne",
-  "Ce qui le casse, ou non"
+  "Une prière debout",
+  "Les quatre étapes",
+  "Que dire ?",
+  "Pour un enfant"
  ],
  "recitations": [],
  "phon": {
+  "الجَنَازَة": "al-janâza",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "الصِّيَام": "as-siyâm",
   "اللَّه": "Allâh",
   "اللَّهُ أَكْبَرُ": "Allâhou akbar",
-  "رَمَضَان": "ramadân",
+  "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ": "Allâhoumma ghfir lahou wa rhamh",
+  "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا": "Allâhoumma ghfir li-hayyinâ wa mayyitinâ",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "وَصَوْمُ شَهْرِ رَمَضَانَ فَرِيضَةٌ": "wa sawmou chahri ramadâna farîda",
-  "وَلَا بَأْسَ بِالسِّوَاكِ لِلصَّائِمِ فِي جَمِيعِ نَهَارِهِ": "wa lâ ba’sa bi-s-siwâki li-s-sâ’imi fî jamî‘i nahârih",
-  "وَمَنْ أَفْطَرَ فِي نَهَارِ رَمَضَانَ نَاسِيًا فَعَلَيْهِ القَضَاءُ فَقَطْ": "wa man aftara fî nahâri ramadâna nâsiyan fa-‘alayhi l-qadâ’ou faqat",
-  "وَمِنَ السُّنَّةِ تَعْجِيلُ الفِطْرِ وَتَأْخِيرُ السَّحُورِ": "wa mina s-sounnati ta‘jîlou l-fitri wa ta’khîrou s-sahoûr",
-  "وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ": "wa yanbaghî li-s-sâ’imi an yahfadha lisânahou wa jawârihah",
-  "وَيُبَيِّتُ الصِّيَامَ فِي أَوَّلِهِ": "wa youbayyitou s-siyâma fî awwalih",
-  "يُصَامُ لِرُؤْيَةِ الهِلَالِ وَيُفْطَرُ لِرُؤْيَتِهِ": "yousâmou li-rou’yati l-hilâli wa youftarou li-rou’yatih"
+  "وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ": "wa abdilhou dâran khayran min dârih, wa ahlan khayran min ahlih",
+  "وَالتَّكْبِيرُ عَلَى الجَنَازَةِ أَرْبَعُ تَكْبِيرَاتٍ": "wa t-takbîrou ‘ala l-janâzati arba‘ou takbîrât",
+  "وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا": "wa saghîrinâ wa kabîrinâ wa dhakarinâ wa ounthânâ",
+  "وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ": "wa fi s-salâti ‘ala l-mayyiti qîrâtoun mina l-ajri wa qîrâtoun fî houdoûri dafnih",
+  "وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا": "wa yaqifou l-imâmou fi r-rajouli ‘inda wasatihi wa fi l-mar’ati ‘inda mankibayhâ",
+  "وَيُقَالُ فِي الدُّعَاءِ عَلَى المَيِّتِ غَيْرُ شَيْءٍ مَحْدُودٍ وَذَلِكَ كُلُّهُ وَاسِعٌ": "wa youqâlou fi d-dou‘â’i ‘ala l-mayyiti ghayrou chay’in mahdoûdin wa dhâlika koullouhou wâsi‘"
  },
  "tableaux": [
   {
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-quatrième leçon"
+     "f": "Bienvenue dans la vingt-troisième leçon"
     }
    ]
   },
@@ -43,201 +43,210 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 24",
-     "x": "Le jeûne du Ramadan",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 23"
+     "n": "Leçon 23",
+     "x": "La prière pour le défunt",
+     "s": "Lecture guidée de la رِسَالَة, chapitres 21 et 22"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 23",
+   "h": "Rappel de la leçon 22",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Prière pour le défunt : combien de fois اللَّهُ أَكْبَرُ ?",
-     "y": "Quatre"
+     "x": "Quand on perd quelqu'un, peut-on pleurer ?",
+     "y": "Oui, sans crier"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Y a-t-il une prosternation ?",
-     "y": "Non"
+     "x": "De quel côté pose-t-on le défunt dans la tombe ?",
+     "y": "Sur le côté droit"
     }
    ],
-   "s": "رِسَالَة, chapitre 21, p. 52"
+   "s": "رِسَالَة, chapitre 20, p. 50-51"
   },
   {
    "p": 2,
-   "h": "Deux mots à retenir",
+   "h": "Le mot à retenir",
    "e": [
     {
-     "t": "lig",
+     "t": "mot",
      "q": 1,
-     "a": "الصِّيَام",
-     "f": "Le jeûne",
-     "s": "ne pas manger, ne pas boire"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "رَمَضَان",
-     "f": "Le Ramadan",
-     "s": "le mois du jeûne"
+     "a": "الجَنَازَة",
+     "f": "les funérailles"
     },
     {
      "t": "rep",
-     "q": 3
+     "q": 4
     }
    ],
-   "s": "Mots tirés du livre, رِسَالَة, chapitre 23, p. 55"
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 21, p. 52"
   },
   {
    "p": 2,
-   "h": "C'est une obligation",
+   "h": "Où se place l'imam ?",
    "e": [
     {
      "t": "cit",
-     "q": 0,
-     "a": "وَصَوْمُ شَهْرِ رَمَضَانَ فَرِيضَةٌ",
-     "f": "« Le jeûne du mois de Ramadan est une prescription à caractère d'obligation divine »"
-    },
-    {
-     "t": "pt",
      "q": 1,
-     "x": "« Les impubères ne sont pas tenus du jeûne »"
+     "a": "وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ<br>وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا",
+     "f": "« à la hauteur du milieu du corps du défunt ; pour une femme, il se placera à la hauteur des épaules »"
     }
    ],
-   "s": "رِسَالَة, chapitre 23, p. 55-56. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Regarder la lune",
+   "h": "Quatre fois",
    "g": [
     [
-     "lune",
+     "takbir",
      0
-    ]
-   ],
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "يُصَامُ لِرُؤْيَةِ الهِلَالِ وَيُفْطَرُ لِرُؤْيَتِهِ",
-     "f": "« On commence le jeûne à la vue de la nouvelle lune »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« que le mois soit de trente ou de vingt-neuf jours »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Nuages : « on compte trente jours »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "L'intention",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيُبَيِّتُ الصِّيَامَ فِي أَوَّلِهِ",
-     "f": "l'intention de jeûner « dès la première nuit de Ramadan ; mais cette intention n'est pas requise pour le reste du mois »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Le matin et le soir",
-   "g": [
-    [
-     "aube",
-     0
-    ],
-    [
-     "couchant",
-     3
     ]
    ],
    "e": [
     {
      "t": "geste",
      "q": 1,
-     "a": "وَمِنَ السُّنَّةِ<br>تَعْجِيلُ الفِطْرِ وَتَأْخِيرُ السَّحُورِ",
-     "f": "« Que l'on fasse diligence pour rompre le jeûne »… prendre le repas de la nuit « le plus tard possible »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Jeûner avec tout son corps",
-   "e": [
+     "a": "وَالتَّكْبِيرُ عَلَى الجَنَازَةِ أَرْبَعُ تَكْبِيرَاتٍ",
+     "f": "« quatre formules »"
+    },
     {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ",
-     "f": "« Il convient que le jeûneur tienne sa langue et surveille ses gestes »"
+     "t": "pt",
+     "q": 3,
+     "x": "« L'imam élève les mains en prononçant la première formule »"
     }
    ],
-   "s": "رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
-   "h": "Les époux",
+   "p": 3,
+   "h": "Tout, dans l'ordre",
    "e": [
     {
      "t": "pt",
      "q": 0,
-     "x": "Le jour : ni rapports, ni caresses, ni baisers de désir"
+     "x": "1er takbîr, puis une invocation"
     },
     {
      "t": "pt",
      "q": 1,
-     "x": "« rien de cela ne lui est interdit pendant les nuits du Ramadan »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Ce qui ne casse pas le jeûne",
-   "e": [
+     "x": "2e takbîr, puis une invocation"
+    },
     {
-     "t": "cit",
+     "t": "pt",
      "q": 1,
-     "a": "وَلَا بَأْسَ بِالسِّوَاكِ لِلصَّائِمِ<br>فِي جَمِيعِ نَهَارِهِ",
-     "f": "Se nettoyer les dents « est permis pour le jeûneur durant toute la journée »"
+     "x": "3e takbîr, puis une invocation"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Vomir sans le vouloir : il « n'est pas tenu d'un jeûne compensatoire »"
+     "x": "4e takbîr, puis une invocation, si l'on veut"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Un seul salut, « à voix très basse »"
     }
    ],
-   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 21, p. 52-53"
   },
   {
-   "p": 5,
-   "h": "J'ai mangé sans y penser",
+   "p": 4,
+   "h": "Des mots libres",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَمَنْ أَفْطَرَ فِي نَهَارِ رَمَضَانَ نَاسِيًا<br>فَعَلَيْهِ القَضَاءُ فَقَطْ",
-     "f": "« Celui qui, par oubli, rompt le jeûne un jour de Ramadan est tenu de la compensation seulement »"
+     "a": "وَيُقَالُ فِي الدُّعَاءِ عَلَى المَيِّتِ غَيْرُ شَيْءٍ مَحْدُودٍ<br>وَذَلِكَ كُلُّهُ وَاسِعٌ",
+     "f": "« on n'est pas tenu par des formules précises et on a toute latitude à cet égard »"
     }
    ],
-   "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Pour le défunt",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ",
+     "f": "« Pardonne-lui, fais-lui miséricorde »"
+    },
+    {
+     "t": "rep",
+     "q": 2
+    }
+   ],
+   "s": "رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une maison meilleure",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ",
+     "f": "« Donne-lui en échange une demeure meilleure que la sienne, une famille meilleure que la sienne »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Pour nous tous",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا",
+     "f": "« pardonne à nos vivants et à nos morts »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا",
+     "f": "« qui sont jeunes ou âgés, du sexe masculin ou du sexe féminin »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Quand c'est un enfant",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Fais qu'il soit pour ses parents comme un gage fourni à l'avance et une réserve »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Donne-lui en échange une demeure meilleure que la sienne »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 22, p. 54. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Une grande récompense",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ<br>وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ",
+     "f": "« ce qui équivaut à une récompense égale au poids du mont Uḥud »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -247,25 +256,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Quand commence le jeûne, chaque jour ?",
-     "y": "À l'aube"
+     "x": "Combien de fois dit-on اللَّهُ أَكْبَرُ ?",
+     "y": "Quatre"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Quand finit-il ?",
-     "y": "Au coucher du soleil"
+     "x": "Y a-t-il une prosternation ?",
+     "y": "Non"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Se frotter les dents : est-ce permis ?",
-     "y": "Oui"
+     "x": "Combien de saluts à la fin ?",
+     "y": "Un seul"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 23, p. 55-57"
+   "s": "Réponses : رِسَالَة, chapitre 21, p. 52"
   },
   {
    "p": 5,
@@ -274,21 +283,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Essayer un jour de jeûne, si la santé le permet"
+     "x": "Apprendre la première phrase par cœur"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Ce jour-là, surveiller aussi sa langue"
+     "x": "La dire pour une personne que l'on a perdue"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 25",
-     "x": "Chapitre 23, suite : qui ne jeûne pas, et comment rattraper"
+     "n": "Leçon 24",
+     "x": "Chapitre 23 : le jeûne du Ramadan"
     }
    ],
-   "s": "رِسَالَة, chapitre 23, p. 55-58. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 21 à 23, p. 52-55. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

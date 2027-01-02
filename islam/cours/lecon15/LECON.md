@@ -1,117 +1,123 @@
-# Leçon 15 : Les prières en plus
+# Leçon 14 : Les cinq prières, une par une
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quinzième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quatorzième leçon.
 
-Cinq prières sont obligatoires. Mais on peut en faire d'autres, par amour, pour se rapprocher de اللَّه, سُبْحَانَهُ وَتَعَالَى. Ce sont les prières en plus. Voyons lesquelles, et à quel moment.
+Tu connais maintenant la prière de l'aube, du début à la fin. Bonne nouvelle : les quatre autres se font presque de la même façon. Voyons ce qui change.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 14**
+**Rappel de la leçon 13**
 
-D'abord, deux questions sur la leçon précédente. Combien de tours a la prière de midi ? [silence 4 s] Quatre. À l'aube, récite-t-on à voix haute ou à voix basse ? [silence 4 s] À voix haute.
+D'abord, deux questions sur la leçon précédente. Comment s'appellent les paroles que l'on dit assis ? [silence 4 s] C'est التَّشَهُّد. Quels mots terminent la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ.
 
-*Source : رِسَالَة, chapitre 10, p. 33 et 36*
+*Source : رِسَالَة, chapitre 10, p. 35-36*
 
 
-### 2. Autour des cinq prières
+### 2. Voix haute, voix basse
 
-**Le mot à retenir**
+**À voix basse**
 
-Ces prières ont un nom. النَّوَافِل. Elles ne sont pas obligatoires. Si tu les fais, c'est un bien en plus. On les fait deux tours par deux tours, avec le salut à la fin. Répète : النَّوَافِل. [silence 3 s]
-
-*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 10*
-
-**Avant la prière de l'aube**
-
-La première est à l'aube. Quand l'aube est apparue, avant la prière obligatoire, on prie deux tours. Ils sont courts : dans chacun, on récite seulement la première sourate, à voix basse.
-
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
-
-**Dans la journée**
-
-Après la prière de midi, il est recommandé de prier quatre tours, deux par deux. Avant celle de l'après-midi, quatre tours aussi. Après celle du coucher du soleil, deux tours. Et si tu en fais six, c'est très bien. Tu débutes ? Garde d'abord bien les cinq prières. Le reste viendra après.
+Dans certaines prières, on récite à voix haute. Dans d'autres, à voix basse. À voix basse, cela ne veut pas dire dans sa tête. Ta langue bouge, et tu prononces vraiment les mots, tout doucement.
 
 *Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
 
-**Quand s'arrêter ?**
+**À voix haute**
 
-Il y a aussi un moment où l'on ne fait pas de prière en plus. Quand l'aube est là, on fait seulement les deux petits tours, puis la prière obligatoire. Ensuite, on attend que le soleil soit levé.
+À voix haute, tu t'entends toi-même, et la personne juste à côté de toi t'entend aussi. Il ne s'agit pas de crier. La femme récite aussi, mais moins fort que l'homme.
 
-*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 3. Avant de dormir
-
-**Après la prière de la nuit**
-
-Troisième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières. La première s'appelle الشَّفْع. Elle a deux tours, avec le salut à la fin. La seconde s'appelle الوِتْر. Elle a un seul tour. C'est la seule prière comme cela. On les récite à voix haute. Répète : الشَّفْع. [silence 3 s] الوِتْر. [silence 3 s]
-
-*Source : رِسَالَة, chapitre 10, p. 37-38. Trad. L. Bercher, revue par M. Zawi*
-
-**Que réciter ?**
-
-Dans chaque tour, on commence toujours par la première sourate. Puis on ajoute : Dans le premier tour de la paire, la sourate quatre-vingt-sept. Dans le second, la sourate cent neuf. Et dans le tour impair, les trois dernières sourates du Coran, l'une après l'autre. Tu connais déjà la cent douze, depuis la leçon deux. Écoutons les deux autres.
-
-*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi. Numéros des sourates donnés par le traducteur*
-
-**La sourate 113**
-
-On y demande à Dieu de nous protéger du mal. [Coran 113:1-5, récité par Aaqib Azeez]
-
-*Source : Coran, sourate 113, versets 1 à 5. Trad. M. Hamidullah*
-
-**La sourate 114**
-
-Et voici la dernière sourate du Coran. On y demande la protection contre les mauvaises pensées. [Coran 114:1-6, récité par Aaqib Azeez]
-
-*Source : Coran, sourate 114, versets 1 à 6. Trad. M. Hamidullah*
+*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. La nuit
+### 3. Plus de deux tours
 
-**Prier la nuit**
+**Combien de tours ?**
 
-Quatrième partie. Quand tout le monde dort, certains se lèvent pour prier. Le meilleur moment, c'est la fin de la nuit, juste avant l'aube. مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ priait ainsi, la nuit : dix ou douze tours, puis un seul pour finir.
+Troisième partie. Chaque prière a son nombre de tours. L'aube : deux. Midi : quatre. L'après-midi : quatre. Le coucher du soleil : trois. Et la nuit : quatre.
 
-*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36-37. Trad. L. Bercher, revue par M. Zawi*
 
-**Et si je ne me réveille pas ?**
+**La pause du milieu**
 
-Quand faire la prière impaire ? Si tu es sûr de te réveiller, garde-la pour la fin de la nuit. C'est mieux. Si tu n'es pas sûr, fais-la avant de dormir. Et si tu te réveilles quand même ? Tu peux prier encore, deux tours par deux tours. Mais tu ne refais pas l'impair.
+Quand la prière a trois ou quatre tours, on s'assoit au milieu, après le deuxième. On dit les paroles que tu as apprises, jusqu'à la fin de l'attestation de foi. Mais on ne fait pas encore le salut. On se lève. Et une fois bien debout, pas avant, on dit : اللَّهُ أَكْبَرُ.
 
-*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
-**Si on l'a oubliée**
+**Les tours qui restent**
 
-Tu as oublié la prière impaire, et tu as déjà fait celle de l'aube ? Alors, c'est passé : on ne la rattrape pas.
+Dans le troisième et le quatrième tour, c'est plus court. On récite seulement la première sourate, à voix basse. Pas d'autre sourate après. À la fin du dernier tour, on s'assoit, on dit les paroles, et cette fois, on fait le salut.
 
-*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. À la mosquée
+### 4. Prière par prière
 
-**En entrant à la mosquée**
+**La prière de midi**
 
-Cinquième partie. Tu entres dans une mosquée, et tu as tes ablutions. Avant de t'asseoir, tu pries deux tours. C'est une belle façon de saluer ce lieu. On le fait seulement si c'est un moment où les prières en plus sont permises.
+Quatrième partie. Prenons-les une par une. الظُّهْر. Tout se récite à voix basse. Dans les deux premiers tours, on récite des sourates assez longues, comme à l'aube, ou un peu moins.
 
-*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
+
+**La prière de l'après-midi**
+
+العَصْر. On fait exactement comme à midi, à voix basse. Mais on choisit des sourates courtes. Par exemple, celle que tu vas entendre.
+
+*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+
+**Une sourate courte**
+
+Voici la sourate quatre-vingt-dix-sept. Elle parle de la nuit où le Coran est descendu. [Coran 97:1-5, récité par Aaqib Azeez]
+
+*Source : Coran, sourate 97, versets 1 à 5. Trad. M. Hamidullah*
+
+**La prière du coucher du soleil**
+
+المَغْرِب. Les deux premiers tours sont à voix haute, avec une sourate courte. Dans le troisième, on récite seulement la première sourate.
+
+*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+
+**La prière de la nuit**
+
+العِشَاء. Les deux premiers tours sont à voix haute. La sourate est un peu plus longue que celle de l'après-midi. Les deux derniers sont à voix basse, avec la première sourate seulement.
+
+*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+
+**Tout, sur une page**
+
+Voici tout sur une seule page. À l'aube, deux tours, à voix haute. À midi, quatre tours, à voix basse. L'après-midi, quatre tours, à voix basse aussi. Au coucher du soleil, trois tours. Les deux premiers sont à voix haute. Et la nuit, quatre tours. Les deux premiers sont à voix haute. Fais une photo de cet écran : elle t'aidera les premiers jours. [silence 3 s]
+
+*Source : Résumé de la leçon. رِسَالَة, chapitre 10, p. 36-37*
+
+
+### 5. À savoir
+
+**Pour la femme**
+
+Cinquième partie. La femme fait les mêmes gestes que l'homme. Il y a une différence : elle garde les bras et les jambes plus près du corps, quand elle est assise et quand elle se prosterne.
+
+*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
+
+**Autour de la prière de la nuit**
+
+Un dernier conseil. Évite de dormir avant la prière de la nuit : tu risques de la manquer. Et après, évite de bavarder sans besoin. Va te reposer, car l'aube arrive vite.
+
+*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Combien de tours a الوِتْر ? [silence 4 s] Un seul. Deuxième question. Quel est le meilleur moment de la nuit pour prier ? [silence 4 s] La fin de la nuit. Troisième question. Que fait-on en entrant à la mosquée, avant de s'asseoir ? [silence 4 s] On prie deux tours.
+Terminons par trois questions. Première question. Combien de tours a la prière du coucher du soleil ? [silence 4 s] Trois. Deuxième question. À midi, récite-t-on à voix haute ou à voix basse ? [silence 4 s] À voix basse. Troisième question. Que récite-t-on dans les deux derniers tours ? [silence 4 s] La première sourate seulement.
 
-*Source : Réponses : رِسَالَة, chapitre 10, p. 38*
+*Source : Réponses : رِسَالَة, chapitre 10, p. 36-37*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends une des deux sourates que tu viens d'entendre. Et essaie la paire et l'impair, un soir, après la prière de la nuit. Dans la leçon seize, tu apprendras à prier derrière un imam. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends le nombre de tours des cinq prières. Et commence à prier, sans attendre de tout savoir par cœur. Au début, une feuille à côté de toi peut t'aider. اللَّه, سُبْحَانَهُ وَتَعَالَى, connaît ton effort. Dans la leçon quinze, nous verrons les prières que l'on fait en plus. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 10 et 11, p. 38-39. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 36-38. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
@@ -119,25 +125,20 @@ Pour la prochaine fois, voici ton travail. Apprends une des deux sourates que tu
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Risâla, chapitre 10**
-> وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ
-> وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ
-> ثُمَّ يُصَلِّي الشَّفْعَ وَالوِتْرَ جَهْرًا وَكَذَلِكَ يُسْتَحَبُّ فِي نَوَافِلِ اللَّيْلِ الإِجْهَارُ
-> وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ
-> وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ
-> وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ
+> هِيَ بِتَحْرِيكِ اللِّسَانِ بِالتَّكَلُّمِ بِالقُرْآنِ
+> فَأَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ إِنْ كَانَ وَحْدَهُ
+> وَفِي الأَخِيرَتَيْنِ بِأُمِّ القُرْآنِ وَحْدَهَا سِرًّا وَيَتَشَهَّدُ فِي الجَلْسَةِ الأُولَى
+> وَهِيَ فِي هَيْأَةِ الصَّلَاةِ مِثْلُهُ
+> وَيُكْرَهُ النَّوْمُ قَبْلَهَا وَالحَدِيثُ بَعْدَهَا لِغَيْرِ ضَرُورَةٍ
 
-**Coran 113:1** (traduction Hamidullah ; récitation des versets 1 à 5)
-> قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ
-
-**Coran 114:1** (traduction Hamidullah ; récitation des versets 1 à 6)
-> قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ
+**Coran 97:1** (traduction Hamidullah ; récitation des versets 1 à 5)
+> إِنَّآ أَنزَلۡنَٰهُ فِي لَيۡلَةِ ٱلۡقَدۡرِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : les prières en plus la nuit. Le texte arabe recommande la voix haute la nuit et la voix basse le jour ; la traduction imprimée écrit l'inverse pour la nuit. La leçon parle seulement de la voix haute pour الشَّفْع et الوِتْر, sur laquelle les deux sont d'accord.
-- « On les fait deux tours par deux tours » : le livre le dit pour midi, l'après-midi et la nuit. Est-ce juste pour toutes ?
-- « C'est une belle façon de saluer ce lieu » et « garde d'abord bien les cinq prières » sont de nous.
-- « C'est la seule prière comme cela » (un seul tour) est de nous.
-- Le livre permet de prier la nuit manquée entre l'aube et la prière de l'aube ; la leçon ne le dit pas. Il parle aussi de celui qui a prié les deux tours de l'aube chez lui avant de venir à la mosquée (divergence) ; la leçon ne le dit pas.
+- **À vérifier en priorité** : le résumé des cinq prières (nombre de tours, voix, longueur des sourates).
+- « Même avec une feuille à côté de soi » : est-ce un bon conseil pour un débutant ? Il est de nous.
+- « Tu risques de la manquer » et « l'aube arrive vite » : les raisons sont de nous, le livre donne seulement la règle.
+- La prière en groupe (celui qui suit l'imam) sera vue dans la leçon sur l'imam, chapitre 11.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

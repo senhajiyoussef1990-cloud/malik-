@@ -45,37 +45,42 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-deuxième leçon.",
+  "texte": "Bienvenue dans cette trente et unième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.0,
+    "t": 0.134,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.677,
+    "t": 0.594,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.857,
+    "t": 0.734,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 1.107,
+    "t": 0.984,
     "d": 0.2
    },
    {
-    "mot": "deuxième",
-    "t": 1.357,
+    "mot": "et",
+    "t": 1.274,
+    "d": 0.2
+   },
+   {
+    "mot": "unième",
+    "t": 1.524,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.857,
+    "t": 1.834,
     "d": 0.2
    }
   ],
@@ -83,270 +88,147 @@
    [
     false,
     0,
-    55132
+    54582
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.297,
-  "entendu": "Bienvenue dans cette 32ème leçon."
+  "duree": 2.274,
+  "entendu": "Bienvenue dans cette 30 et 1e leçon."
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Je te le jure ! On le dit vite, parfois pour rien. Mais quand on jure par le nom de اللَّه, سُبْحَانَهُ وَتَعَالَى, on donne sa parole devant Lui.",
+  "texte": "Une bête est une créature de اللَّه, سُبْحَانَهُ وَتَعَالَى. On ne la tue pas pour s'amuser, et on ne la mange pas n'importe comment.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Je",
+    "mot": "Une",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "te",
-    "t": 0.147,
+    "mot": "bête",
+    "t": 0.318,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.267,
+    "mot": "est",
+    "t": 0.638,
     "d": 0.2
    },
    {
-    "mot": "jure",
-    "t": 0.387,
+    "mot": "une",
+    "t": 0.738,
     "d": 0.2
    },
    {
-    "mot": "On",
-    "t": 1.427,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.547,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.667,
-    "d": 0.2
-   },
-   {
-    "mot": "vite,",
-    "t": 1.827,
-    "d": 0.2
-   },
-   {
-    "mot": "parfois",
-    "t": 2.307,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.627,
-    "d": 0.2
-   },
-   {
-    "mot": "rien.",
-    "t": 2.867,
-    "d": 0.2
-   },
-   {
-    "mot": "Mais",
-    "t": 3.667,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 3.807,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.927,
-    "d": 0.2
-   },
-   {
-    "mot": "jure",
-    "t": 4.087,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 4.347,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.507,
-    "d": 0.2
-   },
-   {
-    "mot": "nom",
-    "t": 4.647,
+    "mot": "créature",
+    "t": 0.898,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.847,
+    "t": 1.478,
     "d": 0.2
    },
    {
     "mot": "اللَّه",
-    "t": 5.228,
+    "t": 1.927,
     "d": 0.2
    },
    {
     "mot": "سُبْحَانَهُ",
-    "t": 5.78,
+    "t": 2.48,
     "d": 0.2
    },
    {
     "mot": "وَتَعَالَى",
-    "t": 6.593,
+    "t": 3.293,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 7.707,
+    "mot": "On",
+    "t": 4.407,
     "d": 0.2
    },
    {
-    "mot": "donne",
-    "t": 7.817,
+    "mot": "ne",
+    "t": 4.548,
     "d": 0.2
    },
    {
-    "mot": "sa",
-    "t": 7.957,
+    "mot": "la",
+    "t": 4.648,
     "d": 0.2
    },
    {
-    "mot": "parole",
-    "t": 8.157,
-    "d": 0.2
-   },
-   {
-    "mot": "devant",
-    "t": 8.437,
-    "d": 0.2
-   },
-   {
-    "mot": "Lui.",
-    "t": 8.657,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    124261
-   ],
-   [
-    true,
-    125461,
-    137519
-   ],
-   [
-    true,
-    138719,
-    177764
-   ],
-   [
-    false,
-    184964,
-    218317
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 9.097,
-  "entendu": "Je te le jure, on le dit vite, parfois pour rien, mais quand on jure par le nom de… Allah subhanahu wa ta'al, on donne sa parole devant lui."
- },
- {
-  "id": "t01p1",
-  "scene": 1,
-  "texte": "Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Que",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 0.128,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.508,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.728,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.808,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.888,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.988,
+    "mot": "tue",
+    "t": 4.748,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 1.008,
+    "t": 4.948,
     "d": 0.2
    },
    {
-    "mot": "tenu",
-    "t": 1.148,
+    "mot": "pour",
+    "t": 5.128,
     "d": 0.2
    },
    {
-    "mot": "cette",
-    "t": 1.468,
+    "mot": "s'",
+    "t": 5.308,
     "d": 0.2
    },
    {
-    "mot": "parole",
-    "t": 1.628,
+    "mot": "amuser,",
+    "t": 5.448,
     "d": 0.2
    },
    {
-    "mot": "Tout",
-    "t": 2.568,
+    "mot": "et",
+    "t": 5.828,
     "d": 0.2
    },
    {
-    "mot": "se",
-    "t": 2.708,
+    "mot": "on",
+    "t": 6.388,
     "d": 0.2
    },
    {
-    "mot": "répare.",
-    "t": 2.888,
+    "mot": "ne",
+    "t": 6.508,
     "d": 0.2
    },
    {
-    "mot": "Voyons",
-    "t": 3.728,
+    "mot": "la",
+    "t": 6.608,
+    "d": 0.2
+   },
+   {
+    "mot": "mange",
+    "t": 6.708,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 6.888,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 7.148,
+    "d": 0.2
+   },
+   {
+    "mot": "importe",
+    "t": 7.268,
     "d": 0.2
    },
    {
     "mot": "comment.",
-    "t": 3.988,
+    "t": 7.508,
     "d": 0.2
    }
   ],
@@ -354,12 +236,125 @@
    [
     false,
     0,
-    105792
+    45056
+   ],
+   [
+    true,
+    46256,
+    58314
+   ],
+   [
+    true,
+    59514,
+    98559
+   ],
+   [
+    false,
+    105759,
+    193623
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.408,
-  "entendu": "Que faire si l'on n'a pas tenu cette parole ? Tout se répare, voyons comment."
+  "duree": 8.068,
+  "entendu": "Une bête est une créature de… Allah subhanahu wa ta'al ! On ne la tue pas pour s'amuser et on ne la mange pas n'importe comment."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Commençons par la fête du sacrifice. Ensuite, nous parlerons de la viande de tous les jours.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Commençons",
+    "t": 0.1,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.72,
+    "d": 0.2
+   },
+   {
+    "mot": "fête",
+    "t": 0.84,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.2,
+    "d": 0.2
+   },
+   {
+    "mot": "sacrifice.",
+    "t": 1.36,
+    "d": 0.2
+   },
+   {
+    "mot": "Ensuite,",
+    "t": 2.54,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 2.92,
+    "d": 0.2
+   },
+   {
+    "mot": "parlerons",
+    "t": 3.6,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.1,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.2,
+    "d": 0.2
+   },
+   {
+    "mot": "viande",
+    "t": 4.32,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.6,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 4.76,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.92,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 5.06,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130566
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.44,
+  "entendu": "Commençons par la fête du sacrifice. Ensuite, nous parlerons de la viande de tous les jours."
  },
  {
   "id": "t02p0",
@@ -379,7 +374,7 @@
    },
    {
     "mot": "deux",
-    "t": 0.763,
+    "t": 0.743,
     "d": 0.2
    },
    {
@@ -422,72 +417,57 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Peut-on vendre la peau de la bête que l'on a offerte ?",
+  "texte": "Combien de tours fait-on autour de la Ka'ba ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Peut",
+    "mot": "Combien",
     "t": 0.0,
     "d": 0.2
    },
    {
+    "mot": "de",
+    "t": 0.367,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.787,
+    "d": 0.2
+   },
+   {
     "mot": "on",
-    "t": 0.199,
+    "t": 1.047,
     "d": 0.2
    },
    {
-    "mot": "vendre",
-    "t": 0.319,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.679,
-    "d": 0.2
-   },
-   {
-    "mot": "peau",
-    "t": 0.799,
+    "mot": "autour",
+    "t": 1.227,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 1.059,
+    "t": 1.547,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.119,
+    "t": 1.707,
     "d": 0.2
    },
    {
-    "mot": "bête",
-    "t": 1.259,
+    "mot": "Ka'",
+    "t": 1.957,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 1.559,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.699,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.799,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.839,
-    "d": 0.2
-   },
-   {
-    "mot": "offerte",
-    "t": 1.979,
+    "mot": "ba",
+    "t": 2.207,
     "d": 0.2
    }
   ],
@@ -495,42 +475,22 @@
    [
     false,
     0,
-    61417
+    54881
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.559,
-  "entendu": "Peut-on vendre la peau de la bête que l'on a offerte ?"
+  "duree": 2.287,
+  "entendu": "Combien de tours fait-on autour de la caba ?"
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Non, on ne vend rien.",
+  "texte": "Sept.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Non,",
+    "mot": "Sept.",
     "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.753,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.853,
-    "d": 0.2
-   },
-   {
-    "mot": "vend",
-    "t": 0.993,
-    "d": 0.2
-   },
-   {
-    "mot": "rien.",
-    "t": 1.113,
     "d": 0.2
    }
   ],
@@ -538,62 +498,52 @@
    [
     false,
     0,
-    39084
+    11962
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.629,
-  "entendu": "Non, on ne vend rien."
+  "duree": 0.498,
+  "entendu": "C'est..."
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Est-ce bien de chasser juste pour s'amuser ?",
+  "texte": "Le neuvième jour, où est le pèlerin ?",
   "silence": 4.0,
   "mots": [
    {
-    "mot": "Est",
+    "mot": "Le",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "ce",
-    "t": 0.128,
+    "mot": "neuvième",
+    "t": 0.25,
     "d": 0.2
    },
    {
-    "mot": "bien",
-    "t": 0.248,
+    "mot": "jour,",
+    "t": 0.559,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 0.368,
+    "mot": "où",
+    "t": 1.299,
     "d": 0.2
    },
    {
-    "mot": "chasser",
-    "t": 0.508,
+    "mot": "est",
+    "t": 1.439,
     "d": 0.2
    },
    {
-    "mot": "juste",
-    "t": 0.827,
+    "mot": "le",
+    "t": 1.519,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 1.148,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 1.408,
-    "d": 0.2
-   },
-   {
-    "mot": "amuser",
-    "t": 1.568,
+    "mot": "pèlerin",
+    "t": 1.639,
     "d": 0.2
    }
   ],
@@ -601,37 +551,27 @@
    [
     false,
     0,
-    49326
+    55186
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.055,
-  "entendu": "Est-ce bien de chasser juste pour s'amuser ?"
+  "duree": 2.299,
+  "entendu": "Le 9e jour, où est le pèlerin ?"
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Non, c'est déconseillé.",
+  "texte": "À Arafat.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Non,",
+    "mot": "À",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "c'",
-    "t": 0.597,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.657,
-    "d": 0.2
-   },
-   {
-    "mot": "déconseillé.",
-    "t": 0.717,
+    "mot": "Arafat.",
+    "t": 0.192,
     "d": 0.2
    }
   ],
@@ -639,47 +579,77 @@
    [
     false,
     0,
-    38010
+    29437
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.584,
-  "entendu": "Non, c'est déconseillé."
+  "duree": 1.227,
+  "entendu": "à Arafat."
  },
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. La règle est courte.",
+  "texte": "Deuxième partie. Le jour de la grande fête, on offre une bête.",
   "silence": 0.6,
   "mots": [
    {
     "mot": "Deuxième",
-    "t": 0.0,
+    "t": 0.103,
     "d": 0.2
    },
    {
     "mot": "partie.",
-    "t": 0.524,
+    "t": 0.503,
     "d": 0.2
    },
    {
-    "mot": "La",
-    "t": 1.464,
+    "mot": "Le",
+    "t": 1.423,
     "d": 0.2
    },
    {
-    "mot": "règle",
-    "t": 1.584,
+    "mot": "jour",
+    "t": 1.503,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 1.924,
+    "mot": "de",
+    "t": 1.723,
     "d": 0.2
    },
    {
-    "mot": "courte.",
-    "t": 2.044,
+    "mot": "la",
+    "t": 1.863,
+    "d": 0.2
+   },
+   {
+    "mot": "grande",
+    "t": 1.963,
+    "d": 0.2
+   },
+   {
+    "mot": "fête,",
+    "t": 2.163,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.763,
+    "d": 0.2
+   },
+   {
+    "mot": "offre",
+    "t": 2.843,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.143,
+    "d": 0.2
+   },
+   {
+    "mot": "bête.",
+    "t": 3.243,
     "d": 0.2
    }
   ],
@@ -687,17 +657,726 @@
    [
     false,
     0,
-    61047
+    87919
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.544,
-  "entendu": "Deuxième partie, la règle est courte."
+  "duree": 3.663,
+  "entendu": "deuxième partie. Le jour de la grande fête, on offre une bête."
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Si tu dois jurer, tu jures par Dieu. Sinon, tu te tais.",
+  "texte": "En arabe, c'est الأُضْحِيَّة.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe,",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.846,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.146,
+    "d": 0.2
+   },
+   {
+    "mot": "الأُضْحِيَّة",
+    "t": 1.595,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37087
+   ],
+   [
+    true,
+    38287,
+    60940
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.539,
+  "entendu": "En arabe, c'est à l'Otahia."
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "C'est une sunna très forte, pour celui qui a les moyens. Celui qui ne peut pas n'est pas en faute.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.266,
+    "d": 0.2
+   },
+   {
+    "mot": "sunna",
+    "t": 0.516,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 0.846,
+    "d": 0.2
+   },
+   {
+    "mot": "forte,",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.526,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 1.886,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.166,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.386,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.466,
+    "d": 0.2
+   },
+   {
+    "mot": "moyens.",
+    "t": 2.566,
+    "d": 0.2
+   },
+   {
+    "mot": "Celui",
+    "t": 3.446,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.866,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.986,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 4.126,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.266,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.566,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.746,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.826,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.966,
+    "d": 0.2
+   },
+   {
+    "mot": "faute.",
+    "t": 5.166,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    134060
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.586,
+  "entendu": "C'est une suna très forte pour celui qui a les moyens, celui qui ne peut pas n'est pas en faute."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : الأُضْحِيَّة.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الأُضْحِيَّة",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    44797
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.867,
+  "entendu": "Répète. Al-Otchia."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Le plus courant, c'est un mouton d'un an. On peut aussi offrir une chèvre, une vache ou un chameau.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.151,
+    "d": 0.2
+   },
+   {
+    "mot": "courant,",
+    "t": 0.331,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.891,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.111,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.171,
+    "d": 0.2
+   },
+   {
+    "mot": "mouton",
+    "t": 1.331,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.651,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.771,
+    "d": 0.2
+   },
+   {
+    "mot": "an.",
+    "t": 1.891,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.611,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.751,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.911,
+    "d": 0.2
+   },
+   {
+    "mot": "offrir",
+    "t": 3.251,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.631,
+    "d": 0.2
+   },
+   {
+    "mot": "chèvre,",
+    "t": 3.851,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.611,
+    "d": 0.2
+   },
+   {
+    "mot": "vache",
+    "t": 4.731,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 5.171,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.491,
+    "d": 0.2
+   },
+   {
+    "mot": "chameau.",
+    "t": 5.741,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    144737
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.031,
+  "entendu": "Le plus courant, c'est un mouton d'un an. On peut aussi offrir une chèvre, une vache ou un chameau."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Dans l'école malikite, le mouton est le meilleur choix.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 0.264,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite,",
+    "t": 0.514,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.284,
+    "d": 0.2
+   },
+   {
+    "mot": "mouton",
+    "t": 1.384,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.744,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.844,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleur",
+    "t": 1.944,
+    "d": 0.2
+   },
+   {
+    "mot": "choix.",
+    "t": 2.124,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    62987
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.624,
+  "entendu": "Dans l'école maliquite, le mouton est le meilleur choix."
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "La bête est en bonne santé : elle n'est ni aveugle d'un œil, ni malade, ni boiteuse, ni toute maigre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.52,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne",
+    "t": 0.64,
+    "d": 0.2
+   },
+   {
+    "mot": "santé",
+    "t": 0.82,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.1,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.2,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.34,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 2.4,
+    "d": 0.2
+   },
+   {
+    "mot": "aveugle",
+    "t": 2.6,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.24,
+    "d": 0.2
+   },
+   {
+    "mot": "œil,",
+    "t": 3.32,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 4.0,
+    "d": 0.2
+   },
+   {
+    "mot": "malade,",
+    "t": 4.22,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 5.08,
+    "d": 0.2
+   },
+   {
+    "mot": "boiteuse,",
+    "t": 5.2,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 6.2,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 6.3,
+    "d": 0.2
+   },
+   {
+    "mot": "maigre.",
+    "t": 6.48,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    169912
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.08,
+  "entendu": "La bête est en bonne santé. Elle n'est ni aveugle d'un œil, ni malade, ni boiteuse, ni toute maigre."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "On offre quelque chose de beau.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "offre",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "quelque",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.062,
+    "d": 0.2
+   },
+   {
+    "mot": "beau.",
+    "t": 1.242,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    37957
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.582,
+  "entendu": "On offre quelque chose de beau."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. On attend la fin de la prière, et le sacrifice de l'imam. Celui qui fait le sien avant doit le refaire.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.041,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.481,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.461,
+    "d": 0.2
+   },
+   {
+    "mot": "attend",
+    "t": 1.541,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.761,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 1.921,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.121,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.221,
+    "d": 0.2
+   },
+   {
+    "mot": "prière,",
+    "t": 2.341,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.861,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.201,
+    "d": 0.2
+   },
+   {
+    "mot": "sacrifice",
+    "t": 3.321,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.741,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.961,
+    "d": 0.2
+   },
+   {
+    "mot": "imam.",
+    "t": 4.041,
+    "d": 0.2
+   },
+   {
+    "mot": "Celui",
+    "t": 4.861,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.261,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 5.441,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.601,
+    "d": 0.2
+   },
+   {
+    "mot": "sien",
+    "t": 5.741,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 6.021,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 6.241,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.481,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire.",
+    "t": 6.621,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    173721
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.238,
+  "entendu": "Troisième partie, on attend la fin de la prière et le sacrifice de l'Imam, celui qui fait le sien avant doit le refaire."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Si tu n'as pas d'imam, tu te règles sur la mosquée la plus proche.",
   "silence": 0.6,
   "mots": [
    {
@@ -711,53 +1390,73 @@
     "d": 0.2
    },
    {
-    "mot": "dois",
+    "mot": "n'",
     "t": 0.294,
     "d": 0.2
    },
    {
-    "mot": "jurer,",
-    "t": 0.474,
+    "mot": "as",
+    "t": 0.394,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.434,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.594,
+    "d": 0.2
+   },
+   {
+    "mot": "imam,",
+    "t": 0.715,
     "d": 0.2
    },
    {
     "mot": "tu",
-    "t": 1.374,
-    "d": 0.2
-   },
-   {
-    "mot": "jures",
-    "t": 1.474,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 1.715,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 1.914,
-    "d": 0.2
-   },
-   {
-    "mot": "Sinon,",
-    "t": 2.634,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.974,
+    "t": 1.455,
     "d": 0.2
    },
    {
     "mot": "te",
-    "t": 3.394,
+    "t": 1.695,
     "d": 0.2
    },
    {
-    "mot": "tais.",
-    "t": 3.554,
+    "mot": "règles",
+    "t": 1.835,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.194,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.354,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 2.474,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.835,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.954,
+    "d": 0.2
+   },
+   {
+    "mot": "proche.",
+    "t": 3.094,
     "d": 0.2
    }
   ],
@@ -765,17 +1464,923 @@
    [
     false,
     0,
-    93474
+    86268
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.895,
-  "entendu": "Si tu dois jurer, tu jures par Dieu, sinon tu te tais."
+  "duree": 3.595,
+  "entendu": "Si tu n'as pas d'imam, tu te règles sur la mosquée la plus proche."
  },
  {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "On ne jure donc pas sur la tête de sa mère, ni sur la vie de ses enfants.",
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "On a trois jours pour le faire, et le premier est le meilleur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 0.441,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.681,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.901,
+    "d": 0.2
+   },
+   {
+    "mot": "faire,",
+    "t": 1.021,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.721,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 1.821,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.181,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.361,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleur.",
+    "t": 2.461,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    72510
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.021,
+  "entendu": "On a trois jours pour le faire et le premier est le meilleur."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "On ne le fait pas pendant la nuit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.222,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 1.022,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    32197
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.342,
+  "entendu": "On ne le fait pas pendant la nuit."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Au moment du sacrifice, on dit :",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 0.105,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.305,
+    "d": 0.2
+   },
+   {
+    "mot": "sacrifice,",
+    "t": 0.465,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.225,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 1.345,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    41338
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.722,
+  "entendu": "au moment du sacrifice, on dit."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ.",
+  "silence": 1.0,
+  "mots": [
+   {
+    "mot": "بِسْمِ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 0.451,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاللَّهُ",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "أَكْبَرُ",
+    "t": 1.353,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    43311
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.805,
+  "entendu": "بسم الله والله أكبر"
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Au nom de Dieu, et Dieu est le plus grand.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "nom",
+    "t": 0.151,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.491,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.271,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.351,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.651,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.891,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.011,
+    "d": 0.2
+   },
+   {
+    "mot": "grand.",
+    "t": 2.191,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    62179
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.591,
+  "entendu": "au nom de Dieu et Dieu est le plus grand."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tourne",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 0.882,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.062,
+    "d": 0.2
+   },
+   {
+    "mot": "qibla.",
+    "t": 1.312,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.602,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "oublie",
+    "t": 2.582,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "mots,",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 3.302,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "vouloir,",
+    "t": 3.762,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.362,
+    "d": 0.2
+   },
+   {
+    "mot": "viande",
+    "t": 4.802,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 5.102,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne.",
+    "t": 5.302,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141642
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.902,
+  "entendu": "on tourne la bête vers la quibla. Et si l'on oublie ces mots sans le vouloir, la viande reste bonne."
+ },
+ {
+  "id": "t06p4",
+  "scene": 6,
+  "texte": "Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup",
+    "t": 0.91,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.23,
+    "d": 0.2
+   },
+   {
+    "mot": "pays,",
+    "t": 1.41,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 2.21,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.57,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.73,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.87,
+    "d": 0.2
+   },
+   {
+    "mot": "lieu",
+    "t": 3.05,
+    "d": 0.2
+   },
+   {
+    "mot": "prévu",
+    "t": 3.27,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 3.69,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.89,
+    "d": 0.2
+   },
+   {
+    "mot": "loi.",
+    "t": 4.01,
+    "d": 0.2
+   },
+   {
+    "mot": "Respecte",
+    "t": 5.03,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.41,
+    "d": 0.2
+   },
+   {
+    "mot": "loi",
+    "t": 5.53,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.71,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 5.87,
+    "d": 0.2
+   },
+   {
+    "mot": "pays.",
+    "t": 5.99,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    155272
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.47,
+  "entendu": "Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "La famille mange une partie de la viande.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 0.154,
+    "d": 0.2
+   },
+   {
+    "mot": "mange",
+    "t": 0.534,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.914,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 1.094,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.434,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.614,
+    "d": 0.2
+   },
+   {
+    "mot": "viande.",
+    "t": 1.734,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52654
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.194,
+  "entendu": "La famille mange une partie de la viande."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Et on en donne aux pauvres : c'est encore mieux.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.309,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 0.429,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 0.569,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres",
+    "t": 0.709,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.429,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.569,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 1.669,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux.",
+    "t": 1.849,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54940
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.289,
+  "entendu": "et on en donne aux pauvres, c'est encore mieux."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Mais on ne vend rien de la bête, ni la viande, ni la peau.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.179,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.279,
+    "d": 0.2
+   },
+   {
+    "mot": "vend",
+    "t": 0.419,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 0.559,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.879,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.059,
+    "d": 0.2
+   },
+   {
+    "mot": "bête,",
+    "t": 1.179,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 1.859,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.119,
+    "d": 0.2
+   },
+   {
+    "mot": "viande,",
+    "t": 2.279,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.099,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.479,
+    "d": 0.2
+   },
+   {
+    "mot": "peau.",
+    "t": 3.639,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95501
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.979,
+  "entendu": "Mais on ne vend rien de la bête, ni la viande, ni la peau."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Un bébé est né. Quelle joie !",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.513,
+    "d": 0.2
+   },
+   {
+    "mot": "bébé",
+    "t": 1.613,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.933,
+    "d": 0.2
+   },
+   {
+    "mot": "né.",
+    "t": 2.093,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelle",
+    "t": 2.793,
+    "d": 0.2
+   },
+   {
+    "mot": "joie",
+    "t": 2.993,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    79517
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.313,
+  "entendu": "Quatrième partie, un bébé est né, quelle joie."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "septième",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 0.584,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.164,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.224,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandé",
+    "t": 1.324,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.864,
+    "d": 0.2
+   },
+   {
+    "mot": "offrir",
+    "t": 1.984,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.304,
+    "d": 0.2
+   },
+   {
+    "mot": "mouton.",
+    "t": 2.484,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.224,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.524,
+    "d": 0.2
+   },
+   {
+    "mot": "العَقِيقَة",
+    "t": 3.749,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88770
+   ],
+   [
+    true,
+    89970,
+    112629
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.693,
+  "entendu": "Au septième jour, il est recommandé d'offrir un mouton. C'est..."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "On ne compte pas le jour de la naissance.",
   "silence": 0.6,
   "mots": [
    {
@@ -785,1196 +2390,42 @@
    },
    {
     "mot": "ne",
-    "t": 0.121,
-    "d": 0.2
-   },
-   {
-    "mot": "jure",
-    "t": 0.241,
-    "d": 0.2
-   },
-   {
-    "mot": "donc",
-    "t": 0.401,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.521,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 0.701,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.821,
-    "d": 0.2
-   },
-   {
-    "mot": "tête",
-    "t": 0.941,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.121,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.281,
-    "d": 0.2
-   },
-   {
-    "mot": "mère,",
-    "t": 1.421,
-    "d": 0.2
-   },
-   {
-    "mot": "ni",
-    "t": 1.721,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 2.301,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.521,
-    "d": 0.2
-   },
-   {
-    "mot": "vie",
-    "t": 2.641,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.781,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 2.861,
-    "d": 0.2
-   },
-   {
-    "mot": "enfants.",
-    "t": 2.961,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    82113
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.421,
-  "entendu": "On ne jure donc pas sur la tête de sa mère ni sur la vie de ses enfants."
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "Et on ne menace jamais de divorcer pour donner du poids à sa parole.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.148,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.288,
-    "d": 0.2
-   },
-   {
-    "mot": "menace",
-    "t": 0.428,
-    "d": 0.2
-   },
-   {
-    "mot": "jamais",
-    "t": 0.808,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.208,
-    "d": 0.2
-   },
-   {
-    "mot": "divorcer",
-    "t": 1.488,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.108,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 2.348,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.608,
-    "d": 0.2
-   },
-   {
-    "mot": "poids",
-    "t": 2.788,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.248,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 3.408,
-    "d": 0.2
-   },
-   {
-    "mot": "parole.",
-    "t": 3.528,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    97162
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.048,
-  "entendu": "et on ne menace jamais de divorcer pour donner du poids à sa parole."
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Il y a une petite phrase très utile.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.167,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.227,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.287,
-    "d": 0.2
-   },
-   {
-    "mot": "petite",
-    "t": 0.407,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 0.647,
-    "d": 0.2
-   },
-   {
-    "mot": "très",
-    "t": 1.047,
-    "d": 0.2
-   },
-   {
-    "mot": "utile.",
-    "t": 1.307,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    45288
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.887,
-  "entendu": "Il y a une petite phrase très utile."
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "إِنْ شَاءَ اللَّهُ.",
-  "silence": 1.0,
-  "mots": [
-   {
-    "mot": "إِنْ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "شَاءَ",
-    "t": 0.338,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 0.677,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    24366
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.015,
-  "entendu": "إن شاء الله"
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Si Dieu le veut.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 0.232,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "veut.",
-    "t": 0.752,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    29409
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.225,
-  "entendu": "si Dieu le veut."
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Si tu l'ajoutes tout de suite après ton serment, en le pensant vraiment, tu n'auras rien à réparer.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.194,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.294,
-    "d": 0.2
-   },
-   {
-    "mot": "ajoutes",
-    "t": 0.414,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 0.754,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.874,
-    "d": 0.2
-   },
-   {
-    "mot": "suite",
-    "t": 1.014,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 1.314,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 1.574,
-    "d": 0.2
-   },
-   {
-    "mot": "serment,",
-    "t": 1.775,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 2.754,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.794,
-    "d": 0.2
-   },
-   {
-    "mot": "pensant",
-    "t": 2.914,
-    "d": 0.2
-   },
-   {
-    "mot": "vraiment,",
-    "t": 3.294,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.094,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 4.194,
-    "d": 0.2
-   },
-   {
-    "mot": "auras",
-    "t": 4.294,
-    "d": 0.2
-   },
-   {
-    "mot": "rien",
-    "t": 4.454,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.674,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer.",
-    "t": 4.814,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    129553
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.398,
-  "entendu": "Si tu l'ajoutes tout de suite après ton serment, en le pensant vraiment, tu n'auras rien à réparer."
- },
- {
-  "id": "t04p4",
-  "scene": 4,
-  "texte": "Mais si tu t'arrêtes, et que tu la dis plus tard, elle ne compte plus.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.211,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.391,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 0.531,
-    "d": 0.2
-   },
-   {
-    "mot": "arrêtes,",
-    "t": 0.691,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.071,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.651,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.791,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.931,
-    "d": 0.2
-   },
-   {
-    "mot": "dis",
-    "t": 2.071,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.231,
-    "d": 0.2
-   },
-   {
-    "mot": "tard,",
-    "t": 2.391,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 3.451,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 3.511,
+    "t": 0.141,
     "d": 0.2
    },
    {
     "mot": "compte",
-    "t": 3.671,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 3.891,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    103060
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.294,
-  "entendu": "Mais si tu t'arrêtes et que tu la dis plus tard, elle ne compte plus."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Il existe quatre serments.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.501,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 1.521,
-    "d": 0.2
-   },
-   {
-    "mot": "existe",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 1.941,
-    "d": 0.2
-   },
-   {
-    "mot": "serments.",
-    "t": 2.301,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    68179
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.841,
-  "entendu": "Troisième partie. Il existe quatre serments."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Le premier : je jure que je ne ferai pas telle chose. Et je la fais. Il faut réparer.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "premier",
-    "t": 0.139,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 0.859,
-    "d": 0.2
-   },
-   {
-    "mot": "jure",
-    "t": 1.079,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.419,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 1.539,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.659,
-    "d": 0.2
-   },
-   {
-    "mot": "ferai",
-    "t": 1.759,
+    "t": 0.241,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 2.019,
-    "d": 0.2
-   },
-   {
-    "mot": "telle",
-    "t": 2.159,
-    "d": 0.2
-   },
-   {
-    "mot": "chose.",
-    "t": 2.439,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 3.359,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 3.519,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.639,
-    "d": 0.2
-   },
-   {
-    "mot": "fais.",
-    "t": 3.779,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 4.979,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 5.099,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer.",
-    "t": 5.279,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    141813
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.909,
-  "entendu": "Le premier, je jure que je ne ferai pas telle chose et je la fais, il faut réparer."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Le deuxième : je jure que je ferai telle chose. Et je ne la fais pas. Il faut réparer aussi.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "deuxième",
-    "t": 0.156,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 1.236,
-    "d": 0.2
-   },
-   {
-    "mot": "jure",
-    "t": 1.456,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.916,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 2.056,
-    "d": 0.2
-   },
-   {
-    "mot": "ferai",
-    "t": 2.196,
-    "d": 0.2
-   },
-   {
-    "mot": "telle",
-    "t": 2.496,
-    "d": 0.2
-   },
-   {
-    "mot": "chose.",
-    "t": 2.736,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 3.016,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 3.736,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 3.856,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.956,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 4.056,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 4.176,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 5.036,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 5.136,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer",
-    "t": 5.316,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi.",
-    "t": 5.716,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    148646
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.194,
-  "entendu": "Le deuxième, je jure que je ferai telle chose et je ne la fais pas, il faut réparer aussi."
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Le troisième : tu jures que ton ami est chez lui. Tu en es sûr, mais tu te trompes. Ce n'est pas une faute.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "troisième",
-    "t": 0.134,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.074,
-    "d": 0.2
-   },
-   {
-    "mot": "jures",
-    "t": 1.254,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.634,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 1.774,
-    "d": 0.2
-   },
-   {
-    "mot": "ami",
-    "t": 1.914,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.214,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 2.414,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 2.594,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 3.354,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.534,
-    "d": 0.2
-   },
-   {
-    "mot": "es",
-    "t": 3.674,
-    "d": 0.2
-   },
-   {
-    "mot": "sûr,",
-    "t": 3.814,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 4.594,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.694,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 4.814,
-    "d": 0.2
-   },
-   {
-    "mot": "trompes.",
-    "t": 4.994,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 5.934,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 6.054,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 6.134,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 6.194,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 6.314,
-    "d": 0.2
-   },
-   {
-    "mot": "faute.",
-    "t": 6.474,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    165928
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.914,
-  "entendu": "Le troisième, tu jures que ton ami est chez lui, tu en es sûr, mais tu te trompes, ce n'est pas une faute."
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Le quatrième : tu jures, et tu sais que c'est faux. C'est le plus grave.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "quatrième",
-    "t": 0.17,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.23,
-    "d": 0.2
-   },
-   {
-    "mot": "jures,",
-    "t": 1.41,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.87,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.25,
-    "d": 0.2
-   },
-   {
-    "mot": "sais",
-    "t": 2.43,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.69,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 2.89,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.05,
-    "d": 0.2
-   },
-   {
-    "mot": "faux.",
-    "t": 3.11,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.97,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.97,
+    "t": 0.481,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.09,
+    "t": 0.701,
     "d": 0.2
    },
    {
-    "mot": "plus",
-    "t": 4.17,
-    "d": 0.2
-   },
-   {
-    "mot": "grave.",
-    "t": 4.37,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    118807
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.95,
-  "entendu": "Le quatrième, tu jures et tu sais que c'est faux. C'est le plus grave."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Pour un mensonge volontaire, donner à manger aux pauvres ne suffit pas.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.13,
-    "d": 0.2
-   },
-   {
-    "mot": "mensonge",
-    "t": 0.33,
-    "d": 0.2
-   },
-   {
-    "mot": "volontaire,",
-    "t": 0.75,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 1.93,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.27,
-    "d": 0.2
-   },
-   {
-    "mot": "manger",
-    "t": 2.45,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 2.7,
-    "d": 0.2
-   },
-   {
-    "mot": "pauvres",
-    "t": 2.95,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 3.47,
-    "d": 0.2
-   },
-   {
-    "mot": "suffit",
-    "t": 3.65,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 4.05,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    104871
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.37,
-  "entendu": "Pour un mensonge volontaire, donner à manger au pauvre ne suffit pas."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "C'est trop grave pour se réparer avec de la nourriture ou de l'argent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.168,
-    "d": 0.2
-   },
-   {
-    "mot": "trop",
-    "t": 0.248,
-    "d": 0.2
-   },
-   {
-    "mot": "grave",
-    "t": 0.408,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.728,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.968,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer",
-    "t": 1.148,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 1.648,
+    "mot": "jour",
+    "t": 0.841,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 1.808,
+    "t": 1.081,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 1.988,
+    "t": 1.221,
     "d": 0.2
    },
    {
-    "mot": "nourriture",
-    "t": 2.108,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 2.768,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.968,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.048,
-    "d": 0.2
-   },
-   {
-    "mot": "argent.",
-    "t": 3.128,
+    "mot": "naissance.",
+    "t": 1.341,
     "d": 0.2
    }
   ],
@@ -1982,819 +2433,52 @@
    [
     false,
     0,
-    86270
+    47555
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.595,
-  "entendu": "C'est trop grave pour se réparer avec de la nourriture ou de l'argent."
+  "duree": 1.981,
+  "entendu": "On ne compte pas le jour de la naissance."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Il faut regretter, demander pardon à Dieu, et ne plus recommencer.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 0.145,
-    "d": 0.2
-   },
-   {
-    "mot": "regretter,",
-    "t": 0.305,
-    "d": 0.2
-   },
-   {
-    "mot": "demander",
-    "t": 1.245,
-    "d": 0.2
-   },
-   {
-    "mot": "pardon",
-    "t": 1.565,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.005,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 2.185,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.445,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 3.065,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 3.185,
-    "d": 0.2
-   },
-   {
-    "mot": "recommencer.",
-    "t": 3.405,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    100924
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.205,
-  "entendu": "Il faut regretter, demander pardon à Dieu et ne plus recommencer."
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Et si tu as fait du tort à une personne, répare ce tort.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.122,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.282,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.382,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.482,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 0.622,
-    "d": 0.2
-   },
-   {
-    "mot": "tort",
-    "t": 0.742,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.962,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.122,
-    "d": 0.2
-   },
-   {
-    "mot": "personne,",
-    "t": 1.242,
-    "d": 0.2
-   },
-   {
-    "mot": "répare",
-    "t": 2.082,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.382,
-    "d": 0.2
-   },
-   {
-    "mot": "tort.",
-    "t": 2.542,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    75444
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.143,
-  "entendu": "Et si tu as fait du tort à une personne, répare ce tort."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Quatrième partie. Tu n'as pas tenu ta parole. Que fais-tu ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.262,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.702,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.562,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 1.562,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 1.642,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.702,
-    "d": 0.2
-   },
-   {
-    "mot": "tenu",
-    "t": 1.842,
-    "d": 0.2
-   },
-   {
-    "mot": "ta",
-    "t": 2.162,
-    "d": 0.2
-   },
-   {
-    "mot": "parole.",
-    "t": 2.242,
-    "d": 0.2
-   },
-   {
-    "mot": "Que",
-    "t": 3.002,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 3.262,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.422,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    90373
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.766,
-  "entendu": "Quatrième partie. Tu n'as pas tenu ta parole. Que fais-tu ?"
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Tu donnes à manger à dix pauvres.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "donnes",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.502,
-    "d": 0.2
-   },
-   {
-    "mot": "manger",
-    "t": 0.522,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.862,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 1.112,
-    "d": 0.2
-   },
-   {
-    "mot": "pauvres.",
-    "t": 1.362,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    47571
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.982,
-  "entendu": "tu donnes à manger à 10 pauvres."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Pour chacun, au moins ce que contiennent deux mains réunies, avec la nourriture du pays.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "chacun,",
-    "t": 0.14,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 0.92,
-    "d": 0.2
-   },
-   {
-    "mot": "moins",
-    "t": 1.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 1.18,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.36,
-    "d": 0.2
-   },
-   {
-    "mot": "contiennent",
-    "t": 1.48,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.02,
-    "d": 0.2
-   },
-   {
-    "mot": "mains",
-    "t": 2.36,
-    "d": 0.2
-   },
-   {
-    "mot": "réunies,",
-    "t": 2.58,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.18,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.64,
-    "d": 0.2
-   },
-   {
-    "mot": "nourriture",
-    "t": 3.82,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.34,
-    "d": 0.2
-   },
-   {
-    "mot": "pays.",
-    "t": 4.46,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    116153
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.84,
-  "entendu": "pour chacun, au moins ce que contiennent deux mains réunies avec la nourriture du pays."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Ou bien, tu donnes un vêtement à chacun des dix.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Ou",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "bien,",
-    "t": 0.145,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.365,
-    "d": 0.2
-   },
-   {
-    "mot": "donnes",
-    "t": 0.585,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.825,
-    "d": 0.2
-   },
-   {
-    "mot": "vêtement",
-    "t": 0.905,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.285,
-    "d": 0.2
-   },
-   {
-    "mot": "chacun",
-    "t": 1.445,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 1.705,
-    "d": 0.2
-   },
-   {
-    "mot": "dix.",
-    "t": 1.885,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    55322
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.305,
-  "entendu": "ou bien tu donnes un vêtement à chacun des 10."
- },
- {
-  "id": "t07p4",
-  "scene": 7,
-  "texte": "Tu n'as pas les moyens ? Alors, et seulement alors, tu jeûnes trois jours. Le mieux, c'est trois jours de suite.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.123,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.243,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.282,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.402,
-    "d": 0.2
-   },
-   {
-    "mot": "moyens",
-    "t": 0.522,
-    "d": 0.2
-   },
-   {
-    "mot": "Alors,",
-    "t": 1.482,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.743,
-    "d": 0.2
-   },
-   {
-    "mot": "seulement",
-    "t": 2.242,
-    "d": 0.2
-   },
-   {
-    "mot": "alors,",
-    "t": 2.542,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.922,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûnes",
-    "t": 3.222,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 3.482,
-    "d": 0.2
-   },
-   {
-    "mot": "jours.",
-    "t": 3.702,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 4.623,
-    "d": 0.2
-   },
-   {
-    "mot": "mieux,",
-    "t": 4.842,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 5.222,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 5.283,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 5.363,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 5.562,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.703,
-    "d": 0.2
-   },
-   {
-    "mot": "suite.",
-    "t": 5.842,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153180
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.383,
-  "entendu": "Tu n'as pas les moyens ? Alors, et seulement alors, tu jeûnes trois jours. Le mieux, c'est trois jours de suite."
- },
- {
-  "id": "t08p0",
+  "id": "t08p3",
   "scene": 8,
-  "texte": "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
+  "texte": "On en mange, et on en donne.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Imagine",
+    "mot": "On",
     "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 0.926,
+    "t": 0.24,
     "d": 0.2
    },
    {
-    "mot": "colère,",
-    "t": 1.006,
-    "d": 0.2
-   },
-   {
-    "mot": "quelqu'",
-    "t": 1.946,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.006,
-    "d": 0.2
-   },
-   {
-    "mot": "jure",
-    "t": 2.286,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.606,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 2.746,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.946,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 3.066,
-    "d": 0.2
-   },
-   {
-    "mot": "interdite.",
-    "t": 3.346,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    99028
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.126,
-  "entendu": "Imagine, en colère, quelqu'un jure de faire une chose interdite."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Doit",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.367,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.507,
-    "d": 0.2
-   },
-   {
-    "mot": "faire,",
-    "t": 0.687,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 1.087,
-    "d": 0.2
-   },
-   {
-    "mot": "tenir",
-    "t": 1.387,
-    "d": 0.2
-   },
-   {
-    "mot": "parole",
-    "t": 1.627,
-    "d": 0.2
-   },
-   {
-    "mot": "Non.",
-    "t": 2.727,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.707,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 3.827,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.967,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 4.067,
-    "d": 0.2
-   },
-   {
-    "mot": "pas,",
-    "t": 4.247,
+    "mot": "mange,",
+    "t": 0.34,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 4.587,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.047,
-    "d": 0.2
-   },
-   {
-    "mot": "répare",
-    "t": 5.187,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 5.627,
-    "d": 0.2
-   },
-   {
-    "mot": "serment.",
-    "t": 5.787,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153897
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.412,
-  "entendu": "Doit-il la faire pour tenir parole ? Non, il ne la fait pas et il répare son serment."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "La colère passe, et on a évité le mal.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "colère",
-    "t": 0.137,
-    "d": 0.2
-   },
-   {
-    "mot": "passe,",
-    "t": 0.497,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.817,
+    "t": 0.74,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 1.257,
+    "t": 1.02,
     "d": 0.2
    },
    {
-    "mot": "a",
-    "t": 1.377,
+    "mot": "en",
+    "t": 1.18,
     "d": 0.2
    },
    {
-    "mot": "évité",
-    "t": 1.477,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.817,
-    "d": 0.2
-   },
-   {
-    "mot": "mal.",
-    "t": 1.937,
+    "mot": "donne.",
+    "t": 1.28,
     "d": 0.2
    }
   ],
@@ -2802,17 +2486,148 @@
    [
     false,
     0,
-    54640
+    43339
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.277,
-  "entendu": "La colère passe et on a évité le mal."
+  "duree": 1.806,
+  "entendu": "On en mange et on en donne."
+ },
+ {
+  "id": "t08p4",
+  "scene": 8,
+  "texte": "On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "raser",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.962,
+    "d": 0.2
+   },
+   {
+    "mot": "cheveux",
+    "t": 1.082,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.422,
+    "d": 0.2
+   },
+   {
+    "mot": "bébé,",
+    "t": 1.522,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "donner",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 2.562,
+    "d": 0.2
+   },
+   {
+    "mot": "poids",
+    "t": 2.722,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "argent",
+    "t": 3.162,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 3.542,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres.",
+    "t": 3.722,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101318
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.222,
+  "entendu": "On peut aussi raser les cheveux du bébé et donner leur poids en argent aux pauvres."
+ },
+ {
+  "id": "t08p5",
+  "scene": 8,
+  "texte": "Répète : العَقِيقَة.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "العَقِيقَة",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    45031
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.876,
+  "entendu": "Repet. Al-Aqiqah."
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu.",
+  "texte": "Cinquième partie. Et la viande de tous les jours ?",
   "silence": 0.6,
   "mots": [
    {
@@ -2826,274 +2641,38 @@
     "d": 0.2
    },
    {
-    "mot": "Un",
-    "t": 1.518,
-    "d": 0.2
-   },
-   {
-    "mot": "vœu,",
-    "t": 1.678,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 2.358,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.398,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.478,
-    "d": 0.2
-   },
-   {
-    "mot": "promesse",
-    "t": 2.618,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 3.098,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.218,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.298,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 3.338,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.498,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 3.658,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    96442
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.018,
-  "entendu": "Cinquième partie, un vœu, c'est une promesse que l'on fête à Dieu."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Par",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "exemple",
-    "t": 0.15,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 1.23,
-    "d": 0.2
-   },
-   {
-    "mot": "promets",
-    "t": 1.33,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.85,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner",
-    "t": 1.89,
-    "d": 0.2
-   },
-   {
-    "mot": "lundi.",
-    "t": 2.23,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.45,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.49,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.61,
-    "d": 0.2
-   },
-   {
-    "mot": "bonne",
-    "t": 3.77,
-    "d": 0.2
-   },
-   {
-    "mot": "action,",
-    "t": 3.99,
-    "d": 0.2
-   },
-   {
-    "mot": "alors",
-    "t": 4.71,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.97,
-    "d": 0.2
-   },
-   {
-    "mot": "dois",
-    "t": 5.17,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.37,
-    "d": 0.2
-   },
-   {
-    "mot": "faire.",
-    "t": 5.49,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    142318
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.93,
-  "entendu": "Par exemple, je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire."
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.179,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.339,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.419,
-    "d": 0.2
-   },
-   {
-    "mot": "promet",
-    "t": 0.499,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.799,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 0.979,
-    "d": 0.2
-   },
-   {
-    "mot": "interdite,",
-    "t": 1.219,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.379,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.499,
+    "mot": "Et",
+    "t": 1.138,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.619,
+    "t": 1.378,
     "d": 0.2
    },
    {
-    "mot": "fait",
-    "t": 2.719,
+    "mot": "viande",
+    "t": 1.498,
     "d": 0.2
    },
    {
-    "mot": "pas,",
-    "t": 2.879,
+    "mot": "de",
+    "t": 1.738,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 3.159,
+    "mot": "tous",
+    "t": 1.858,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 3.659,
+    "mot": "les",
+    "t": 1.978,
     "d": 0.2
    },
    {
-    "mot": "ne",
-    "t": 3.759,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 3.859,
-    "d": 0.2
-   },
-   {
-    "mot": "rien.",
-    "t": 3.999,
+    "mot": "jours",
+    "t": 2.118,
     "d": 0.2
    }
   ],
@@ -3101,158 +2680,17 @@
    [
     false,
     0,
-    105095
+    58025
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.379,
-  "entendu": "Mais si l'on promet une chose interdite, on ne la fait pas et on ne doit rien."
+  "duree": 2.418,
+  "entendu": "Cinquième partie. Et la viande de tous les jours ?"
  },
  {
-  "id": "t09p3",
+  "id": "t09p1",
   "scene": 9,
-  "texte": "Alors, réfléchis bien avant de promettre.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Alors,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "réfléchis",
-    "t": 0.273,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 1.233,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 1.473,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.753,
-    "d": 0.2
-   },
-   {
-    "mot": "promettre.",
-    "t": 1.893,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    59356
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.473,
-  "entendu": "Alors, réfléchis bien avant de promettre."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.139,
-    "d": 0.2
-   },
-   {
-    "mot": "quelqu'",
-    "t": 0.279,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.459,
-    "d": 0.2
-   },
-   {
-    "mot": "promet",
-    "t": 0.719,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.999,
-    "d": 0.2
-   },
-   {
-    "mot": "aller",
-    "t": 1.219,
-    "d": 0.2
-   },
-   {
-    "mot": "prier",
-    "t": 1.339,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.719,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.839,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée,",
-    "t": 2.019,
-    "d": 0.2
-   },
-   {
-    "mot": "loin",
-    "t": 2.859,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.139,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 3.319,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 3.479,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    93085
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.879,
-  "entendu": "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui..."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem.",
+  "texte": "On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute.",
   "silence": 0.6,
   "mots": [
    {
@@ -3262,102 +2700,82 @@
    },
    {
     "mot": "ne",
-    "t": 0.142,
+    "t": 0.141,
     "d": 0.2
    },
    {
-    "mot": "doit",
-    "t": 0.262,
+    "mot": "mange",
+    "t": 0.261,
     "d": 0.2
    },
    {
-    "mot": "faire",
-    "t": 0.382,
+    "mot": "pas",
+    "t": 0.421,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.602,
+    "mot": "une",
+    "t": 0.601,
     "d": 0.2
    },
    {
-    "mot": "voyage",
-    "t": 0.742,
+    "mot": "bête",
+    "t": 0.761,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 1.062,
+    "mot": "qui",
+    "t": 1.041,
     "d": 0.2
    },
    {
-    "mot": "pour",
-    "t": 1.262,
+    "mot": "est",
+    "t": 1.181,
     "d": 0.2
    },
    {
-    "mot": "trois",
-    "t": 1.462,
+    "mot": "morte",
+    "t": 1.261,
     "d": 0.2
    },
    {
-    "mot": "mosquées",
-    "t": 1.682,
+    "mot": "toute",
+    "t": 1.461,
     "d": 0.2
    },
    {
-    "mot": "celle",
-    "t": 1.932,
+    "mot": "seule,",
+    "t": 1.721,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 3.022,
+    "mot": "étranglée,",
+    "t": 2.341,
     "d": 0.2
    },
    {
-    "mot": "La",
-    "t": 3.082,
+    "mot": "assommée,",
+    "t": 3.181,
     "d": 0.2
    },
    {
-    "mot": "Mecque,",
-    "t": 3.222,
+    "mot": "ou",
+    "t": 3.661,
     "d": 0.2
    },
    {
-    "mot": "celle",
-    "t": 3.472,
+    "mot": "après",
+    "t": 4.021,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 4.322,
+    "mot": "une",
+    "t": 4.241,
     "d": 0.2
    },
    {
-    "mot": "Médine,",
-    "t": 4.422,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.922,
-    "d": 0.2
-   },
-   {
-    "mot": "celle",
-    "t": 5.172,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.822,
-    "d": 0.2
-   },
-   {
-    "mot": "Jérusalem.",
-    "t": 5.942,
+    "mot": "chute.",
+    "t": 4.401,
     "d": 0.2
    }
   ],
@@ -3365,87 +2783,97 @@
    [
     false,
     0,
-    160839
+    116668
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 6.702,
-  "entendu": "On ne doit faire le voyage que pour trois mosquées, celle de La Mecque, celle de Médine et celle de Jérusalem."
+  "duree": 4.861,
+  "entendu": "On ne mange pas une bête qui est morte toute seule, étranglée, assommée ou après une chute."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Pour toutes les autres, on prie là où l'on est. Dieu entend partout.",
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant.",
   "silence": 0.9,
   "mots": [
    {
-    "mot": "Pour",
+    "mot": "Mais",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "toutes",
-    "t": 0.128,
+    "mot": "celui",
+    "t": 0.188,
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 0.368,
+    "mot": "qui",
+    "t": 0.428,
     "d": 0.2
    },
    {
-    "mot": "autres,",
-    "t": 0.588,
+    "mot": "risque",
+    "t": 0.668,
     "d": 0.2
    },
    {
-    "mot": "on",
+    "mot": "de",
+    "t": 0.968,
+    "d": 0.2
+   },
+   {
+    "mot": "mourir",
     "t": 1.168,
     "d": 0.2
    },
    {
-    "mot": "prie",
-    "t": 1.248,
-    "d": 0.2
-   },
-   {
-    "mot": "là",
+    "mot": "de",
     "t": 1.568,
     "d": 0.2
    },
    {
-    "mot": "où",
-    "t": 1.768,
+    "mot": "faim",
+    "t": 1.688,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 1.908,
+    "mot": "peut",
+    "t": 2.048,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.988,
+    "mot": "en",
+    "t": 2.288,
     "d": 0.2
    },
    {
-    "mot": "est.",
-    "t": 2.068,
+    "mot": "manger.",
+    "t": 2.408,
     "d": 0.2
    },
    {
-    "mot": "Dieu",
-    "t": 2.708,
+    "mot": "Sauver",
+    "t": 3.608,
     "d": 0.2
    },
    {
-    "mot": "entend",
-    "t": 3.028,
+    "mot": "sa",
+    "t": 4.068,
     "d": 0.2
    },
    {
-    "mot": "partout.",
-    "t": 3.268,
+    "mot": "vie",
+    "t": 4.228,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 4.428,
+    "d": 0.2
+   },
+   {
+    "mot": "avant.",
+    "t": 4.628,
     "d": 0.2
    }
   ],
@@ -3453,16 +2881,541 @@
    [
     false,
     0,
-    91402
+    122581
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.808,
-  "entendu": "Pour toutes les autres, on prie là où l'on est. Dieu entend partout."
+  "duree": 5.108,
+  "entendu": "Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nourriture, et les bêtes qu'ils ont égorgées.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "gens",
+    "t": 0.183,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.343,
+    "d": 0.2
+   },
+   {
+    "mot": "Livre,",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.903,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.163,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.363,
+    "d": 0.2
+   },
+   {
+    "mot": "juifs",
+    "t": 1.483,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.903,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.083,
+    "d": 0.2
+   },
+   {
+    "mot": "chrétiens.",
+    "t": 2.183,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 3.443,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.523,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 3.703,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 3.953,
+    "d": 0.2
+   },
+   {
+    "mot": "nourriture,",
+    "t": 4.203,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.063,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.403,
+    "d": 0.2
+   },
+   {
+    "mot": "bêtes",
+    "t": 5.503,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 5.883,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 6.043,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 6.123,
+    "d": 0.2
+   },
+   {
+    "mot": "égorgées.",
+    "t": 6.243,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    162308
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.763,
+  "entendu": "Les gens du livre, ce sont les juifs et les chrétiens. On peut manger leurs nourritures et les bêtes qu'ils ont égorgées."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.641,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.701,
+    "d": 0.2
+   },
+   {
+    "mot": "abattoirs,",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.481,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.821,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.921,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.981,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours",
+    "t": 2.101,
+    "d": 0.2
+   },
+   {
+    "mot": "égorgée.",
+    "t": 2.361,
+    "d": 0.2
+   },
+   {
+    "mot": "Les",
+    "t": 3.421,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 3.541,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.901,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 4.021,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.161,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 4.341,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.541,
+    "d": 0.2
+   },
+   {
+    "mot": "accord",
+    "t": 4.661,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 4.921,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 5.121,
+    "d": 0.2
+   },
+   {
+    "mot": "viande.",
+    "t": 5.301,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    136823
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.701,
+  "entendu": "Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Dans le doute, choisis une viande dont tu connais l'origine.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.164,
+    "d": 0.2
+   },
+   {
+    "mot": "doute,",
+    "t": 0.304,
+    "d": 0.2
+   },
+   {
+    "mot": "choisis",
+    "t": 0.864,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.384,
+    "d": 0.2
+   },
+   {
+    "mot": "viande",
+    "t": 1.484,
+    "d": 0.2
+   },
+   {
+    "mot": "dont",
+    "t": 1.904,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.184,
+    "d": 0.2
+   },
+   {
+    "mot": "connais",
+    "t": 2.364,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.604,
+    "d": 0.2
+   },
+   {
+    "mot": "origine.",
+    "t": 2.744,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    80265
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.344,
+  "entendu": "Dans le doute, choisis une viande dont tu connais l'origine."
  },
  {
   "id": "t11p0",
   "scene": 11,
+  "texte": "Et la chasse ? Chasser pour se nourrir est permis.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.117,
+    "d": 0.2
+   },
+   {
+    "mot": "chasse",
+    "t": 0.237,
+    "d": 0.2
+   },
+   {
+    "mot": "Chasser",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.397,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.537,
+    "d": 0.2
+   },
+   {
+    "mot": "nourrir",
+    "t": 1.697,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 2.157,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    62808
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.617,
+  "entendu": "Et la chasse, chassée pour se nourrir et permis."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Chasser",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 0.706,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.986,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.306,
+    "d": 0.2
+   },
+   {
+    "mot": "amuser",
+    "t": 1.486,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.966,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.986,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.026,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 2.166,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 3.226,
+    "d": 0.2
+   },
+   {
+    "mot": "vie,",
+    "t": 3.386,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 4.006,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 4.246,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.566,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.706,
+    "d": 0.2
+   },
+   {
+    "mot": "animal,",
+    "t": 4.746,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 5.626,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.746,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.826,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.006,
+    "d": 0.2
+   },
+   {
+    "mot": "jeu.",
+    "t": 6.206,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    157103
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.546,
+  "entendu": "Chassère, juste pour s'amuser, n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3499,64 +3452,84 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Première question. Quand on doit jurer, par qui jure-t-on ?",
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Première question. Peut-on vendre la peau de la bête que l'on a offerte ?",
   "silence": 4.0,
   "mots": [
    {
     "mot": "Première",
-    "t": 0.0,
+    "t": 0.091,
     "d": 0.2
    },
    {
     "mot": "question.",
-    "t": 0.392,
+    "t": 0.371,
     "d": 0.2
    },
    {
-    "mot": "Quand",
-    "t": 1.272,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.392,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 1.572,
-    "d": 0.2
-   },
-   {
-    "mot": "jurer,",
-    "t": 1.732,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 2.132,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.372,
-    "d": 0.2
-   },
-   {
-    "mot": "jure",
-    "t": 2.632,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 2.852,
+    "mot": "Peut",
+    "t": 1.291,
     "d": 0.2
    },
    {
     "mot": "on",
-    "t": 2.972,
+    "t": 1.531,
+    "d": 0.2
+   },
+   {
+    "mot": "vendre",
+    "t": 1.631,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.051,
+    "d": 0.2
+   },
+   {
+    "mot": "peau",
+    "t": 2.191,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.451,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.531,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 2.651,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.951,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.071,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.171,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.211,
+    "d": 0.2
+   },
+   {
+    "mot": "offerte",
+    "t": 3.351,
     "d": 0.2
    }
   ],
@@ -3564,52 +3537,42 @@
    [
     false,
     0,
-    75637
+    94346
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.152,
-  "entendu": "Première question. Quand on doit jurer par qui jure-t-on ?"
+  "duree": 3.931,
+  "entendu": "Première question, peut-on vendre la peau de la bête que l'on a offerte ?"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Par Dieu. Ou bien on se tait.",
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Non, on ne vend rien.",
   "silence": 0.8,
   "mots": [
    {
-    "mot": "Par",
+    "mot": "Non,",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "Dieu.",
-    "t": 0.178,
-    "d": 0.2
-   },
-   {
-    "mot": "Ou",
-    "t": 0.798,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 1.078,
-    "d": 0.2
-   },
-   {
     "mot": "on",
-    "t": 1.298,
+    "t": 0.753,
     "d": 0.2
    },
    {
-    "mot": "se",
-    "t": 1.438,
+    "mot": "ne",
+    "t": 0.853,
     "d": 0.2
    },
    {
-    "mot": "tait.",
-    "t": 1.558,
+    "mot": "vend",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 1.093,
     "d": 0.2
    }
   ],
@@ -3617,17 +3580,17 @@
    [
     false,
     0,
-    45541
+    39084
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.898,
-  "entendu": "par Dieu ou bien on se tait."
+  "duree": 1.629,
+  "entendu": "Non, on ne vend rien."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Deuxième question. Pour réparer un serment, à combien de pauvres donne-t-on à manger ?",
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Deuxième question. Combien de jours a-t-on pour faire le sacrifice ?",
   "silence": 4.0,
   "mots": [
    {
@@ -3637,183 +3600,57 @@
    },
    {
     "mot": "question.",
-    "t": 0.405,
+    "t": 0.484,
     "d": 0.2
    },
    {
-    "mot": "Pour",
-    "t": 1.605,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer",
-    "t": 1.725,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.165,
-    "d": 0.2
-   },
-   {
-    "mot": "serment,",
-    "t": 2.285,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.085,
-    "d": 0.2
-   },
-   {
-    "mot": "combien",
-    "t": 3.185,
+    "mot": "Combien",
+    "t": 1.664,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.405,
+    "t": 2.004,
     "d": 0.2
    },
    {
-    "mot": "pauvres",
-    "t": 3.625,
-    "d": 0.2
-   },
-   {
-    "mot": "donne",
-    "t": 4.005,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 4.225,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.405,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.505,
-    "d": 0.2
-   },
-   {
-    "mot": "manger",
-    "t": 4.645,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    124861
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.203,
-  "entendu": "Deuxième question, pour réparer un serment, à combien de pauvres donne-t-on à manger ?"
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "À dix pauvres.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 0.153,
-    "d": 0.2
-   },
-   {
-    "mot": "pauvres.",
-    "t": 0.353,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    20957
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.873,
-  "entendu": "Adi pauvre."
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Troisième question. On a promis une chose interdite. Faut-il la faire ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.02,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.46,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.58,
+    "mot": "jours",
+    "t": 2.124,
     "d": 0.2
    },
    {
     "mot": "a",
-    "t": 1.68,
+    "t": 2.374,
     "d": 0.2
    },
    {
-    "mot": "promis",
-    "t": 1.8,
+    "mot": "t",
+    "t": 2.624,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 2.2,
+    "mot": "on",
+    "t": 2.874,
     "d": 0.2
    },
    {
-    "mot": "chose",
-    "t": 2.32,
-    "d": 0.2
-   },
-   {
-    "mot": "interdite.",
-    "t": 2.5,
-    "d": 0.2
-   },
-   {
-    "mot": "Faut",
-    "t": 3.52,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.64,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.78,
+    "mot": "pour",
+    "t": 2.874,
     "d": 0.2
    },
    {
     "mot": "faire",
-    "t": 3.94,
+    "t": 2.904,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.124,
+    "d": 0.2
+   },
+   {
+    "mot": "sacrifice",
+    "t": 3.244,
     "d": 0.2
    }
   ],
@@ -3821,17 +3658,118 @@
    [
     false,
     0,
-    106571
+    96222
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.44,
-  "entendu": "Troisième question. On a promis une chose interdite, faut-il la faire ?"
+  "duree": 4.009,
+  "entendu": "Deuxième question, combien de jours attend pour faire le sacrifice ?"
  },
  {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "Non, jamais.",
+  "id": "t12p4",
+  "scene": 12,
+  "texte": "Trois jours.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Trois",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 0.361,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    21887
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.912,
+  "entendu": "Trois jours."
+ },
+ {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. Est-ce bien de chasser juste pour s'amuser ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "Est",
+    "t": 1.641,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.741,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 1.861,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "chasser",
+    "t": 2.161,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 2.541,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.921,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 3.181,
+    "d": 0.2
+   },
+   {
+    "mot": "amuser",
+    "t": 3.321,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91219
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.801,
+  "entendu": "Troisième question, est-ce bien de chasser juste pour s'amuser ?"
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "Non, c'est déconseillé.",
   "silence": 0.8,
   "mots": [
    {
@@ -3840,8 +3778,18 @@
     "d": 0.2
    },
    {
-    "mot": "jamais.",
-    "t": 0.557,
+    "mot": "c'",
+    "t": 0.597,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.657,
+    "d": 0.2
+   },
+   {
+    "mot": "déconseillé.",
+    "t": 0.717,
     "d": 0.2
    }
   ],
@@ -3849,16 +3797,16 @@
    [
     false,
     0,
-    25844
+    38010
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.077,
-  "entendu": "Non. Jamais."
+  "duree": 1.584,
+  "entendu": "Non, c'est déconseillé."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3910,9 +3858,9 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Cette semaine, essaie de ne pas jurer du tout.",
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas.",
   "silence": 0.6,
   "mots": [
    {
@@ -3926,38 +3874,43 @@
     "d": 0.2
    },
    {
-    "mot": "essaie",
-    "t": 0.572,
+    "mot": "pense",
+    "t": 0.652,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 1.052,
+    "mot": "à",
+    "t": 0.792,
     "d": 0.2
    },
    {
-    "mot": "ne",
-    "t": 1.132,
+    "mot": "dire",
+    "t": 0.992,
     "d": 0.2
    },
    {
-    "mot": "pas",
-    "t": 1.232,
+    "mot": "بِسْمِ",
+    "t": 1.465,
     "d": 0.2
    },
    {
-    "mot": "jurer",
-    "t": 1.452,
+    "mot": "اللَّهِ",
+    "t": 1.833,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 1.812,
+    "mot": "avant",
+    "t": 2.251,
     "d": 0.2
    },
    {
-    "mot": "tout.",
-    "t": 1.932,
+    "mot": "chaque",
+    "t": 2.539,
+    "d": 0.2
+   },
+   {
+    "mot": "repas.",
+    "t": 2.779,
     "d": 0.2
    }
   ],
@@ -3965,17 +3918,27 @@
    [
     false,
     0,
-    55884
+    33953
+   ],
+   [
+    true,
+    35153,
+    52815
+   ],
+   [
+    false,
+    54015,
+    79658
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.329,
-  "entendu": "Cette semaine essaie de ne pas jurer du tout."
+  "duree": 3.319,
+  "entendu": "Cette semaine, pense à dire, «Bismillah !» avant chaque repas."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ.",
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et regarde d'où vient la viande que tu achètes.",
   "silence": 0.6,
   "mots": [
    {
@@ -3984,53 +3947,48 @@
     "d": 0.2
    },
    {
-    "mot": "quand",
-    "t": 0.108,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.248,
-    "d": 0.2
-   },
-   {
-    "mot": "parles",
-    "t": 0.388,
+    "mot": "regarde",
+    "t": 0.119,
     "d": 0.2
    },
    {
     "mot": "d'",
-    "t": 0.668,
+    "t": 0.459,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 0.728,
+    "mot": "où",
+    "t": 0.739,
     "d": 0.2
    },
    {
-    "mot": "projet,",
-    "t": 0.808,
+    "mot": "vient",
+    "t": 0.819,
     "d": 0.2
    },
    {
-    "mot": "ajoute",
-    "t": 1.058,
+    "mot": "la",
+    "t": 1.019,
     "d": 0.2
    },
    {
-    "mot": "إِنْ",
-    "t": 2.428,
+    "mot": "viande",
+    "t": 1.139,
     "d": 0.2
    },
    {
-    "mot": "شَاءَ",
-    "t": 2.766,
+    "mot": "que",
+    "t": 1.479,
     "d": 0.2
    },
    {
-    "mot": "اللَّهُ",
-    "t": 3.105,
+    "mot": "tu",
+    "t": 1.639,
+    "d": 0.2
+   },
+   {
+    "mot": "achètes.",
+    "t": 1.779,
     "d": 0.2
    }
   ],
@@ -4038,22 +3996,17 @@
    [
     false,
     0,
-    51068
-   ],
-   [
-    true,
-    58268,
-    82634
+    54707
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.443,
-  "entendu": "Et quand tu parles d'un projet, ajoute."
+  "duree": 2.279,
+  "entendu": "et regarde d'où vient la viande que tu achètes."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Dans la leçon trente-trois, nous parlerons du mariage.",
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Dans la leçon trente-deux, nous parlerons de la parole donnée : les serments et les vœux.",
   "silence": 0.6,
   "mots": [
    {
@@ -4068,37 +4021,72 @@
    },
    {
     "mot": "leçon",
-    "t": 0.321,
+    "t": 0.341,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 0.601,
+    "t": 0.591,
     "d": 0.2
    },
    {
-    "mot": "trois,",
-    "t": 0.851,
+    "mot": "deux,",
+    "t": 0.841,
     "d": 0.2
    },
    {
     "mot": "nous",
-    "t": 1.661,
+    "t": 1.601,
     "d": 0.2
    },
    {
     "mot": "parlerons",
-    "t": 1.721,
+    "t": 1.761,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 2.221,
+    "mot": "de",
+    "t": 2.261,
     "d": 0.2
    },
    {
-    "mot": "mariage.",
-    "t": 2.341,
+    "mot": "la",
+    "t": 2.361,
+    "d": 0.2
+   },
+   {
+    "mot": "parole",
+    "t": 2.461,
+    "d": 0.2
+   },
+   {
+    "mot": "donnée",
+    "t": 2.741,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.821,
+    "d": 0.2
+   },
+   {
+    "mot": "serments",
+    "t": 4.041,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.521,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.981,
+    "d": 0.2
+   },
+   {
+    "mot": "vœux.",
+    "t": 5.101,
     "d": 0.2
    }
   ],
@@ -4106,16 +4094,16 @@
    [
     false,
     0,
-    71551
+    131074
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.981,
-  "entendu": "Dans la leçon 33, nous parlerons du mariage."
+  "duree": 5.461,
+  "entendu": "Dans la leçon 32, nous parlerons de la parole donnée, les serments et les vœux."
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t13p4",
+  "scene": 13,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

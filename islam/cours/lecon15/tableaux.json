@@ -1,53 +1,44 @@
 {
- "numero": 15,
- "titre": "Les prières en plus",
+ "numero": 14,
+ "titre": "Les cinq prières, une par une",
  "plan": [
   "Rappel",
-  "Autour des cinq prières",
-  "Avant de dormir",
-  "La nuit",
-  "À la mosquée"
+  "Voix haute, voix basse",
+  "Plus de deux tours",
+  "Prière par prière",
+  "À savoir"
  ],
  "recitations": [
   {
-   "apres": "t09p0",
-   "verset": "113001-113005",
-   "silence": 1.2
-  },
-  {
    "apres": "t10p0",
-   "verset": "114001-114006",
+   "verset": "097001-097005",
    "silence": 1.2
   }
  ],
  "phon": {
-  "إِلَٰهِ النَّاسِ": "ilâhi n-nâs",
+  "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ القَدْرِ": "innâ anzalnâhou fî laylati l-qadr",
+  "التَّشَهُّد": "at-tachahhoud",
+  "السَّلَامُ عَلَيْكُمْ": "as-salâmou ‘alaykoum",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "الشَّفْع": "ach-chaf‘",
+  "الصُّبْح": "as-soubh",
   "الظُّهْر": "adh-dhouhr",
   "العَصْر": "al-‘asr",
+  "العِشَاء": "al-‘ichâ’",
   "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
   "المَغْرِب": "al-maghrib",
-  "النَّوَافِل": "an-nawâfil",
-  "الوِتْر": "al-witr",
-  "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ": "alladhî youwaswisou fî soudoûri n-nâs",
+  "تَنَزَّلُ المَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِمْ مِنْ كُلِّ أَمْرٍ": "tanazzalou l-malâ’ikatou wa r-roûhou fîhâ bi-idhni rabbihim min koulli amr",
   "رِسَالَة": "Risâla",
+  "سَلَامٌ هِيَ حَتَّى مَطْلَعِ الفَجْرِ": "salâmoun hiya hattâ matla‘i l-fajr",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "قُلْ أَعُوذُ بِرَبِّ الفَلَقِ": "qoul a‘oûdhou bi-rabbi l-falaq",
-  "قُلْ أَعُوذُ بِرَبِّ النَّاسِ": "qoul a‘oûdhou bi-rabbi n-nâs",
-  "مَلِكِ النَّاسِ": "maliki n-nâs",
-  "مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "Mouhammad, salla Llâhou ‘alayhi wa sallam",
-  "مِنَ الجِنَّةِ وَالنَّاسِ": "mina l-jinnati wa n-nâs",
-  "مِنْ شَرِّ الوَسْوَاسِ الخَنَّاسِ": "min charri l-waswâsi l-khannâs",
-  "مِنْ شَرِّ مَا خَلَقَ": "min charri mâ khalaq",
-  "وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ": "wa afdalou l-layli âkhirouhou fi l-qiyâm",
-  "وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ": "wa lâ salâta nâfilatan ba‘da l-fajri illâ rak‘ata l-fajri ilâ touloû‘i ch-chams",
-  "وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ": "wa lâ yaqdi l-witra man dhakarahou ba‘da an salla s-soubh",
-  "وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ": "wa man dakhala l-masjida ‘alâ woudoû’in fa-lâ yajlis hattâ yousalliya rak‘atayn",
-  "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ": "wa min charri n-naffâthâti fi l-‘ouqad",
-  "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ": "wa min charri hâsidin idhâ hasad",
-  "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ": "wa min charri ghâsiqin idhâ waqab",
-  "وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ": "wa yarka‘ou rak‘atayi l-fajri qabla salâti s-soubhi ba‘da l-fajr"
+  "فَأَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ إِنْ كَانَ وَحْدَهُ": "fa-an yousmi‘a nafsahou wa man yalîhi in kâna wahdah",
+  "لَيْلَةُ القَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ": "laylatou l-qadri khayroun min alfi chahr",
+  "هِيَ بِتَحْرِيكِ اللِّسَانِ بِالتَّكَلُّمِ بِالقُرْآنِ": "hiya bi-tahrîki l-lisâni bi-t-takalloumi bi-l-qour’ân",
+  "وَفِي الأَخِيرَتَيْنِ بِأُمِّ القُرْآنِ وَحْدَهَا سِرًّا": "wa fi l-akhîratayni bi-oummi l-qour’âni wahdahâ sirrâ",
+  "وَمَا أَدْرَاكَ مَا لَيْلَةُ القَدْرِ": "wa mâ adrâka mâ laylatou l-qadr",
+  "وَهِيَ فِي هَيْأَةِ الصَّلَاةِ مِثْلُهُ": "wa hiya fî hay’ati s-salâti mithlouh",
+  "وَيَتَشَهَّدُ فِي الجَلْسَةِ الأُولَى": "wa yatachahhadou fi l-jalsati l-oûlâ",
+  "وَيُكْرَهُ النَّوْمُ قَبْلَهَا وَالحَدِيثُ بَعْدَهَا لِغَيْرِ ضَرُورَةٍ": "wa youkrahou n-nawmou qablahâ wa l-hadîthou ba‘dahâ li-ghayri daroûra"
  },
  "tableaux": [
   {
@@ -57,7 +48,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quinzième leçon"
+     "f": "Bienvenue dans la quatorzième leçon"
     }
    ]
   },
@@ -67,316 +58,112 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 15",
-     "x": "Les prières en plus",
+     "n": "Leçon 14",
+     "x": "Les cinq prières,<br>une par une",
      "s": "Lecture guidée de la رِسَالَة, chapitre 10"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 14",
+   "h": "Rappel de la leçon 13",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Combien de tours a la prière de midi ?",
-     "y": "Quatre"
+     "x": "Comment s'appellent les paroles que l'on dit assis ?",
+     "y": "التَّشَهُّد"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "À l'aube : voix haute ou voix basse ?",
-     "y": "Voix haute"
+     "x": "Quels mots terminent la prière ?",
+     "y": "السَّلَامُ عَلَيْكُمْ"
     }
    ],
-   "s": "رِسَالَة, chapitre 10, p. 33 et 36"
+   "s": "رِسَالَة, chapitre 10, p. 35-36"
   },
   {
    "p": 2,
-   "h": "Le mot à retenir",
+   "h": "À voix basse",
    "e": [
     {
-     "t": "mot",
-     "q": 1,
-     "a": "النَّوَافِل",
-     "f": "les prières en plus"
-    },
-    {
-     "t": "rep",
-     "q": 4
-    }
-   ],
-   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 10"
-  },
-  {
-   "p": 2,
-   "h": "Avant la prière de l'aube",
-   "g": [
-    [
-     "aube",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 0,
-     "a": "وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ",
-     "f": "On les fait « avant la prière du ṣubḥ et après l'aube »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "« il récitera à voix basse la première sourate du Coran »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Dans la journée",
-   "e": [
-    {
-     "t": "lig",
-     "q": 0,
-     "a": "الظُّهْر",
-     "f": "Après la prière de midi",
-     "s": "4 tours, deux par deux"
-    },
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "العَصْر",
-     "f": "Avant celle de l'après-midi",
-     "s": "4 tours, deux par deux"
-    },
-    {
-     "t": "lig",
+     "t": "cit",
      "q": 2,
-     "a": "المَغْرِب",
-     "f": "Après le coucher du soleil",
-     "s": "2 tours, ou plus"
+     "a": "هِيَ بِتَحْرِيكِ اللِّسَانِ بِالتَّكَلُّمِ بِالقُرْآنِ",
+     "f": "« en remuant la langue pour prononcer les paroles coraniques »"
     }
    ],
    "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 2,
-   "h": "Quand s'arrêter ?",
-   "g": [
-    [
-     "aubeFin",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ<br>إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ",
-     "f": "« Il n'y a pas de prière surérogatoire après le fajr »… « en dehors des deux rak'a-s du fajr »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Après la prière de la nuit",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "الشَّفْع",
-     "f": "La paire",
-     "s": "au moins 2 tours"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "الوِتْر",
-     "f": "L'impair",
-     "s": "1 seul tour, pour finir"
-    },
-    {
-     "t": "rep",
-     "q": 4
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 37-38. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Que réciter ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "La paire, premier tour : la sourate 87"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "La paire, second tour : la sourate 109"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "L'impair : les sourates 112, 113 et 114"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi. Numéros des sourates donnés par le traducteur"
-  },
-  {
-   "p": 3,
-   "h": "La sourate 113",
-   "e": [
-    {
-     "t": "appel",
-     "q": 0,
-     "k": "r113001-113005",
-     "m": [
-      [
-       "قُلْ أَعُوذُ بِرَبِّ الفَلَقِ",
-       0.7,
-       "Dis : Je cherche protection auprès du Seigneur de l'aube naissante"
-      ],
-      [
-       "مِنْ شَرِّ مَا خَلَقَ",
-       5.7,
-       "contre le mal des êtres qu'Il a créés"
-      ],
-      [
-       "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ",
-       10.6,
-       "contre le mal de l'obscurité quand elle s'approfondit"
-      ],
-      [
-       "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ",
-       17.3,
-       "contre le mal de celles qui soufflent [les sorcières] sur les nœuds"
-      ],
-      [
-       "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ",
-       24.8,
-       "et contre le mal de l'envieux quand il envie"
-      ]
-     ]
-    }
-   ],
-   "s": "Coran, sourate 113, versets 1 à 5. Trad. M. Hamidullah"
-  },
-  {
-   "p": 3,
-   "h": "La sourate 114",
-   "e": [
-    {
-     "t": "appel",
-     "q": 0,
-     "k": "r114001-114006",
-     "m": [
-      [
-       "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
-       0.5,
-       "Dis : Je cherche protection auprès du Seigneur des hommes"
-      ],
-      [
-       "مَلِكِ النَّاسِ",
-       6.4,
-       "Le Souverain des hommes"
-      ],
-      [
-       "إِلَٰهِ النَّاسِ",
-       10.6,
-       "Dieu des hommes"
-      ],
-      [
-       "مِنْ شَرِّ الوَسْوَاسِ الخَنَّاسِ",
-       15.1,
-       "contre le mal du mauvais conseiller, furtif"
-      ],
-      [
-       "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ",
-       23.0,
-       "qui souffle le mal dans les poitrines des hommes"
-      ],
-      [
-       "مِنَ الجِنَّةِ وَالنَّاسِ",
-       30.8,
-       "qu'il (le conseiller) soit un djinn, ou un être humain"
-      ]
-     ]
-    }
-   ],
-   "s": "Coran, sourate 114, versets 1 à 6. Trad. M. Hamidullah"
-  },
-  {
-   "p": 4,
-   "h": "Prier la nuit",
-   "g": [
-    [
-     "nuit",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "وَأَفْضَلُ اللَّيْلِ آخِرُهُ فِي القِيَامِ",
-     "f": "« La meilleure partie de la nuit pour les dévotions, c'est la fin. »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« douze rak'a-s, ou dix », puis un tour impair"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Et si je ne me réveille pas ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Tu te réveilles facilement : garde l'impair pour la fin de la nuit"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Tu n'es pas sûr : « qu'il fasse le witr »… « dès le début de la nuit »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« il ne recommencera pas le witr »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Si on l'a oubliée",
+   "h": "À voix haute",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "وَلَا يَقْضِي الوِتْرَ مَنْ ذَكَرَهُ بَعْدَ أَنْ صَلَّى الصُّبْحَ",
-     "f": "« Quand on a oublié le witr, on ne le fait pas à titre compensatoire après la prière du ṣubḥ. »"
+     "a": "فَأَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ إِنْ كَانَ وَحْدَهُ",
+     "f": "« se faire entendre à lui-même sa propre voix et à la faire entendre à ses voisins immédiats »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« La femme, dans la récitation à haute voix, doit avoir le verbe moins haut que l'homme. »"
     }
    ],
-   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 5,
-   "h": "En entrant à la mosquée",
+   "p": 3,
+   "h": "Combien de tours ?",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الصُّبْح",
+     "f": "La prière de l'aube",
+     "s": "2 tours"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الظُّهْر",
+     "f": "La prière de midi",
+     "s": "4 tours"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "العَصْر",
+     "f": "La prière de l'après-midi",
+     "s": "4 tours"
+    },
+    {
+     "t": "lig",
+     "q": 4,
+     "a": "المَغْرِب",
+     "f": "La prière du coucher du soleil",
+     "s": "3 tours"
+    },
+    {
+     "t": "lig",
+     "q": 5,
+     "a": "العِشَاء",
+     "f": "La prière de la nuit",
+     "s": "4 tours"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36-37. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "La pause du milieu",
    "g": [
     [
-     "mosquee",
+     "assisF",
      0
     ]
    ],
@@ -384,16 +171,223 @@
     {
      "t": "geste",
      "q": 1,
-     "a": "وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ<br>فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
-     "f": "Il « ne s'assoira pas avant d'avoir fait deux rak'a-s »"
+     "a": "وَيَتَشَهَّدُ فِي الجَلْسَةِ الأُولَى",
+     "f": "« Dans la première position assise, il dira le tašahhud »"
     },
     {
      "t": "pt",
      "q": 3,
-     "x": "« s'il s'agit d'un moment où il est permis de faire une prière surérogatoire »"
+     "x": "« Puis, il se lèvera et ne récitera le takbîr que quand il sera tout à fait dans la position debout. »"
     }
    ],
-   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Les tours qui restent",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَفِي الأَخِيرَتَيْنِ بِأُمِّ القُرْآنِ وَحْدَهَا سِرًّا",
+     "f": "« Pour les deux dernières rak'a-s, il récitera la première sourate seulement et à voix basse. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La prière de midi",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "الظُّهْر",
+     "f": "4 tours, à voix basse"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Des sourates longues, comme à l'aube, « ou un peu moins »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La prière de l'après-midi",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "العَصْر",
+     "f": "4 tours, à voix basse"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« une des sourates courtes »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une sourate courte",
+   "e": [
+    {
+     "t": "appel",
+     "q": 0,
+     "k": "r097001-097005",
+     "m": [
+      [
+       "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ القَدْرِ",
+       0.6,
+       "Nous l'avons certes, fait descendre (le Coran) pendant la nuit d'Al-Qadr"
+      ],
+      [
+       "وَمَا أَدْرَاكَ مَا لَيْلَةُ القَدْرِ",
+       10.1,
+       "Et qui te dira ce qu'est la nuit d'Al-Qadr"
+      ],
+      [
+       "لَيْلَةُ القَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ",
+       17.4,
+       "La nuit d'Al-Qadr est meilleure que mille mois"
+      ],
+      [
+       "تَنَزَّلُ المَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِمْ مِنْ كُلِّ أَمْرٍ",
+       24.8,
+       "Durant celle-ci descendent les Anges ainsi que l'Esprit, par permission de leur Seigneur pour tout ordre"
+      ],
+      [
+       "سَلَامٌ هِيَ حَتَّى مَطْلَعِ الفَجْرِ",
+       38.5,
+       "Elle est paix et salut jusqu'à l'apparition de l'aube"
+      ]
+     ]
+    }
+   ],
+   "s": "Coran, sourate 97, versets 1 à 5. Trad. M. Hamidullah"
+  },
+  {
+   "p": 4,
+   "h": "La prière du coucher du soleil",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "المَغْرِب",
+     "f": "3 tours"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Les deux premiers à voix haute, avec « une sourate parmi les sourates courtes »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Dans la troisième, il récitera seulement la première sourate du Coran. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La prière de la nuit",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "العِشَاء",
+     "f": "4 tours"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Les deux premiers à voix haute ; la sourate « sera un peu plus longue que celle du » milieu d'après-midi"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Les deux derniers : la première sourate, « à voix basse »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Tout, sur une page",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "الصُّبْح",
+     "f": "2 tours, voix haute",
+     "s": "sourates longues"
+    },
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الظُّهْر",
+     "f": "4 tours, voix basse",
+     "s": "sourates assez longues"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "العَصْر",
+     "f": "4 tours, voix basse",
+     "s": "sourates courtes"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "المَغْرِب",
+     "f": "3 tours, voix haute au début",
+     "s": "sourates courtes"
+    },
+    {
+     "t": "lig",
+     "q": 4,
+     "a": "العِشَاء",
+     "f": "4 tours, voix haute au début",
+     "s": "un peu plus longues que l'après-midi"
+    }
+   ],
+   "s": "Résumé de la leçon. رِسَالَة, chapitre 10, p. 36-37"
+  },
+  {
+   "p": 5,
+   "h": "Pour la femme",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَهِيَ فِي هَيْأَةِ الصَّلَاةِ مِثْلُهُ",
+     "f": "« Pour les positions de la prière, elle fait comme l'homme »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« elle doit se ramasser sur elle-même », assise et prosternée"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Autour de la prière de la nuit",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيُكْرَهُ النَّوْمُ قَبْلَهَا وَالحَدِيثُ بَعْدَهَا لِغَيْرِ ضَرُورَةٍ",
+     "f": "Il n'est pas bien « de dormir avant »… « et de causer après, s'il n'y a pas nécessité de le faire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -403,25 +397,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Combien de tours a الوِتْر ?",
-     "y": "Un seul"
+     "x": "Combien de tours a la prière du coucher du soleil ?",
+     "y": "Trois"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Quel est le meilleur moment de la nuit pour prier ?",
-     "y": "La fin de la nuit"
+     "x": "Midi : voix haute ou voix basse ?",
+     "y": "Voix basse"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Que fait-on en entrant à la mosquée, avant de s'asseoir ?",
-     "y": "Deux tours de prière"
+     "x": "Que récite-t-on dans les deux derniers tours ?",
+     "y": "La première sourate seulement"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 10, p. 38"
+   "s": "Réponses : رِسَالَة, chapitre 10, p. 36-37"
   },
   {
    "p": 5,
@@ -430,21 +424,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Apprendre la sourate 113 ou la sourate 114"
+     "x": "Apprendre le nombre de tours des cinq prières"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Essayer la paire et l'impair, après la prière de la nuit"
+     "x": "Commencer à prier, même avec une feuille à côté de soi"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 16",
-     "x": "Chapitre 11 : prier derrière un imam"
+     "n": "Leçon 15",
+     "x": "Chapitre 10, fin : les prières en plus"
     }
    ],
-   "s": "رِسَالَة, chapitres 10 et 11, p. 38-39. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 10, p. 36-38. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Leçon 8 : Quand on n'a pas d'eau
+# Leçon 8 : Le grand lavage
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
@@ -6,196 +6,144 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette huitième leçon.
 
-Pour prier, on se lave avec de l'eau. Mais que faire quand il n'y en a pas, ou quand on est malade ? Aujourd'hui, tu vas découvrir deux facilités. La première remplace l'eau. La seconde concerne les chaussures.
+Dans la leçon sept, tu as appris l'ablution. On y lave certaines parties du corps. Aujourd'hui, tu vas apprendre un autre lavage. Cette fois, on lave tout le corps.
 
 
 ### 1. Rappel
 
 **Rappel de la leçon 7**
 
-D'abord, deux questions sur la leçon précédente. Que veut dire le mot الغُسْل ? [silence 4 s] Le grand lavage. Et par quel côté du corps commence-t-on ? [silence 4 s] Par le côté droit.
+D'abord, deux questions sur la leçon précédente. Que veut dire le mot الوُضُوء ? [silence 4 s] L'ablution. Et quel est le premier geste des ablutions ? [silence 4 s] Se laver les mains, trois fois.
 
-*Source : رِسَالَة, chapitre 5, p. 28*
+*Source : رِسَالَة, chapitre 4, p. 26*
 
 
 ### 2. Quand ?
 
 **Le mot à retenir**
 
-Deuxième partie. Le premier mot de cette leçon est التَّيَمُّم. C'est se purifier avec de la terre propre, quand on ne peut pas utiliser l'eau. Écoute, puis répète : التَّيَمُّم. [silence 3 s] Encore une fois : التَّيَمُّم. [silence 3 s]
+Le mot de cette leçon est الغُسْل. C'est le grand lavage : on lave tout son corps avec de l'eau, pour pouvoir prier. Écoute, puis répète : الغُسْل. [silence 3 s] Encore une fois : الغُسْل. [silence 3 s]
 
-*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 6*
+*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 5*
 
-**Une facilité donnée par Dieu**
+**Trois causes**
 
-Cette facilité vient du Coran. Quand on ne trouve pas d'eau, اللَّه, سُبْحَانَهُ وَتَعَالَى, dit de prendre une terre pure. Et il explique pourquoi. « اللَّه ne veut pas vous imposer quelque gêne, mais Il veut vous purifier. » Dieu ne veut donc pas te rendre la vie difficile.
+Quand faut-il faire ce grand lavage ? Tu connais déjà les trois cas, depuis la leçon six. Après l'intimité, après les règles, et après un accouchement. À chaque fois, c'est obligatoire.
 
-*Source : Coran, sourate 5, verset 6. Trad. M. Hamidullah*
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
-**Premier cas : pas d'eau en voyage**
+**Leurs noms en arabe**
 
-Quand peut-on le faire ? Voici le premier cas. Tu es en voyage. C'est l'heure de prier, et tu n'as pas d'eau. Tu penses que tu n'en trouveras pas à temps. Alors, tu te purifies avec la terre. C'est obligatoire.
+L'état où l'on est après l'intimité s'appelle الجَنَابَة. Les règles de la femme, c'est الحَيْضَة. Et le sang qui vient après un accouchement, c'est النِّفَاس.
 
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**Trois autres cas**
-
-Parfois, il y a de l'eau, mais tu ne peux pas l'utiliser. Il y a trois cas. Tu es malade, et tu ne peux pas toucher l'eau. En voyage ou chez toi, c'est la même règle. Ou bien tu es malade, tu peux toucher l'eau, mais il n'y a personne pour te la donner. Ou bien tu voyages, et il y a de l'eau tout près. Mais tu as peur des voleurs, ou des animaux sauvages.
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**Faut-il attendre l'eau ?**
-
-Tu es en voyage. Faut-il attendre de trouver de l'eau ? Cela dépend. Tu es sûr d'en trouver à temps ? Alors, tu attends, jusqu'à la fin du temps de la prière. Tu penses que tu n'en trouveras pas ? Alors, n'attends pas : purifie-toi avec la terre dès le début. Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière.
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Les gestes
+### 3. Avec ou sans l'ablution
 
-**Avec quoi ?**
+**Faut-il aussi l'ablution ?**
 
-Troisième partie : les gestes. Et d'abord, avec quoi ? Avec ce qu'il y a à la surface du sol : de la terre, du sable, de la pierre, ou un sol où il y a du sel. Mais attention : cette terre doit être propre.
+Troisième partie. Et si tu fais seulement le grand lavage, sans l'ablution ? C'est valable, et cela suffit. Mais il vaut mieux faire aussi l'ablution, comme je vais te le montrer.
 
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**1. Les mains sur la terre**
-
-Avant tout, il y a l'intention, dans ton cœur. Tu t'en souviens ? Aucun acte ne vaut sans elle. Premier geste : pose tes mains sur le sol. S'il reste de la poussière dessus, secoue-les légèrement. [silence 1.6 s]
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**2. Le visage**
-
-Deuxième geste : le visage. Passe tes mains sur tout ton visage, en frottant légèrement. [silence 1.8 s]
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**3. Les mains sur la terre, encore**
-
-Troisième geste : pose encore tes mains sur le sol. Cette fois, c'est pour les bras. [silence 1.6 s]
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**4. Le bras droit : le dessus**
-
-Quatrième geste : le bras droit. Regarde bien le dessin. Avec ta main gauche, commence au bout des doigts de ta main droite. Passe sur le dos de la main, puis sur l'avant-bras, jusqu'au coude. L'avant-bras, c'est la partie du bras entre la main et le coude.
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**4. Le bras droit : l'intérieur**
-
-Puis passe à l'intérieur du bras. Reviens du pli du coude jusqu'au poignet. Et passe l'intérieur de ton pouce gauche sur le dessus de ton pouce droit. [silence 1.6 s]
-
-*Source : رِسَالَة, chapitre 6, p. 29-30. Trad. L. Bercher, revue par M. Zawi*
-
-**5. Le bras gauche, puis les paumes**
-
-Cinquième geste : le bras gauche. Avec ta main droite, fais la même chose : le dessus jusqu'au coude, puis l'intérieur jusqu'au poignet. Pour finir, frotte tes deux paumes l'une contre l'autre, jusqu'au bout des doigts. La paume, c'est le creux de la main.
-
-*Source : رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi*
-
-**C'est trop difficile ?**
-
-Tu trouves cela difficile à retenir ? Rassure-toi. Tu peux aussi passer la main gauche sur le bras droit, puis la main droite sur le bras gauche, comme c'est le plus facile pour toi. Il y a une seule condition : ne rien oublier, des doigts jusqu'aux coudes.
-
-*Source : رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi*
-
-**Pour combien de prières ?**
-
-Peut-on faire deux prières de suite, sans refaire ces gestes ? Non. On les refait pour chaque prière. Il y a une exception : le malade qui ne peut pas toucher l'eau, quand son mal dure encore à la prière suivante. Mais il existe un autre avis : même ce malade refait les gestes pour chaque prière.
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
-
-**Il remplace aussi le grand lavage**
-
-Et ceux qui doivent faire le grand lavage de la leçon sept, après l'intimité ou après les règles ? S'ils ne trouvent pas d'eau, ils font les mêmes gestes, et ils peuvent prier. Et si l'eau arrive plus tard ? Alors, ils font le grand lavage. Mais ils ne refont pas les prières déjà faites.
-
-*Source : رِسَالَة, chapitre 6, p. 30. Trad. L. Bercher, revue par M. Zawi*
-
-**Qui doit recommencer sa prière ?**
-
-Parfois, on a déjà prié sans eau, et on trouve de l'eau avant la fin du temps de la prière. Trois personnes recommencent alors leur prière. Le malade qui n'avait personne pour lui donner de l'eau. Celui qui avait peur des animaux sauvages, ou d'un autre danger. Et le voyageur qui espérait arriver à l'eau, mais qui craignait de ne pas y arriver à temps. Les autres n'ont rien à refaire.
-
-*Source : رِسَالَة, chapitre 6, p. 29. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Les chaussures
+### 4. Les gestes
 
-**Une facilité pour les pieds**
+**1. Se préparer**
 
-Quatrième partie : les chaussures. Voici un nouveau mot : الخُفّ. C'est une chaussure en cuir, qui couvre le pied et les chevilles. Écoute, puis répète : الخُفّ. [silence 3 s] Pendant l'ablution, tu peux passer tes mains mouillées dessus, au lieu de laver tes pieds. C'est une facilité.
+Quatrième partie : les gestes. Il y a sept étapes. Avant tout, il y a l'intention, dans ton cœur. Tu l'as apprise dans la leçon cinq. Première étape : lave ce qui est sale, sur tes parties intimes, ou ailleurs sur ton corps.
 
-*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 7. Définition donnée par la chaîne*
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
-**À quelle condition ?**
+**2. Faire l'ablution**
 
-Mais il y a une condition. D'abord, tu fais une ablution complète, et tu laves tes pieds. Ensuite, tu mets ces chaussures. Depuis, tu ne les as pas enlevées ? Alors, tu peux passer tes mains mouillées dessus, chez toi comme en voyage.
+Deuxième étape : l'ablution. Fais les gestes que tu as appris dans la leçon sept. Et les pieds ? Tu as le choix : tu les laves maintenant, ou à la fin.
 
-*Source : رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
-**Le geste, avec les mains mouillées**
+**3. La racine des cheveux**
 
-Voici le geste. On commence par le pied droit. Pose ta main droite sur le dessus de la chaussure, au bout des orteils, et ta main gauche en dessous. Les orteils, ce sont les doigts de pied. Fais glisser tes deux mains jusqu'aux chevilles. Pour le pied gauche, c'est l'inverse : la main gauche au-dessus, et la main droite en dessous. [silence 1.6 s]
+Troisième étape : les cheveux. Plonge tes deux mains dans l'eau, et retire-les sans prendre d'eau. Tes mains sont mouillées. Passe-les à la racine de tes cheveux, là où le cheveu sort de la peau.
 
-*Source : رِسَالَة, chapitre 7, p. 30. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
 
-**Une chaussure propre**
+**4. L'eau sur la tête**
 
-Et si la chaussure est sale en dessous ? Nettoie-la avant, en la frottant ou en la lavant. Pour le dessous, il existe aussi un autre avis : on va des chevilles jusqu'au bout des orteils. Attention, je te parle ici de cette chaussure en cuir. Pour tes chaussures de tous les jours, pose la question à un imam.
+Quatrième étape : la tête. Prends de l'eau avec tes mains, verse-la sur ta tête, et lave-la. Fais-le trois fois.
 
-*Source : رِسَالَة, chapitre 7, p. 30-31. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+
+**4. Et pour la femme ?**
+
+La femme fait la même chose. Elle rassemble ses cheveux et elle les noue, pour que l'eau arrive jusqu'à la peau. Et si elle a des tresses ? Elle n'est pas obligée de les défaire.
+
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+
+**5. Le corps**
+
+Cinquième étape : le corps. Fais couler l'eau sur ton côté droit. Puis sur ton côté gauche. [silence 1.8 s]
+
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+
+**6. Frotter**
+
+Sixième étape : frotter. Juste après avoir versé l'eau, frotte tout ton corps avec tes deux mains. Tu n'es pas sûr que l'eau ait touché un endroit ? Mouille-le, et frotte-le encore.
+
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+
+**7. Les endroits cachés**
+
+Septième étape : les endroits cachés. L'eau n'y arrive pas toujours. Lave et frotte ton nombril, au milieu du ventre. Le dessous du menton. Et si tu as une barbe, passe tes doigts dedans. Les aisselles, sous les bras. Le dessous des genoux. Et le dessous des pieds. N'oublie pas les plis du corps, entre les fesses et en haut des cuisses, ni tes doigts. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.
+
+*Source : رِسَالَة, chapitre 5, p. 28. Trad. L. Bercher, revue par M. Zawi*
+
+**Un point d'attention pour l'homme**
+
+L'homme fait attention à ne pas toucher son sexe avec la paume, le creux de la main. Il l'a touché après avoir fini ? Il refait seulement l'ablution. Il l'a touché au début, après son ablution ? Il repasse de l'eau sur les parties de l'ablution, avec l'intention de la refaire.
+
+*Source : رِسَالَة, chapitre 5, p. 28-29. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 5. Pratique et révision
 
 **On recommence ensemble**
 
-Cinquième partie. Reprenons les gestes sans eau, dans l'ordre. Je pose mes mains sur la terre. Je les secoue un peu. Je les passe sur tout mon visage. [silence 1.6 s] Je pose à nouveau mes mains sur la terre. Le bras droit, jusqu'au coude. [silence 1.6 s] Le bras gauche, jusqu'au coude. [silence 1.6 s] Et je frotte mes deux paumes. [silence 1.8 s]
+Cinquième partie : reprenons tout, dans l'ordre. D'abord, je lave ce qui est sale. Je fais l'ablution. [silence 1.6 s] Je frotte la racine des cheveux. [silence 1.6 s] Je verse l'eau sur la tête, trois fois. [silence 1.6 s] Le côté droit, puis le côté gauche. [silence 2 s] Je frotte tout le corps. [silence 1.6 s] Je n'oublie pas les endroits cachés. [silence 1.6 s] Et mes pieds, si je ne les ai pas encore lavés. [silence 1.8 s]
 
-*Source : رِسَالَة, chapitre 6, p. 29-30. Visage et mains : dessins de la chaîne*
+*Source : رِسَالَة, chapitre 5, p. 28. Dessins d'après Healthicons, Font Awesome, Game-icons*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Que veut dire le mot التَّيَمُّم ? [silence 4 s] Se purifier avec la terre, sans eau. Deuxième question. Combien de fois pose-t-on les mains sur la terre ? [silence 4 s] Deux fois. Troisième question. Quelles parties du corps essuie-t-on ? [silence 4 s] Le visage, puis les bras, jusqu'aux coudes.
+Terminons par trois questions. Première question. Que veut dire le mot الغُسْل ? [silence 4 s] Le grand lavage. Deuxième question. Combien de fois verse-t-on l'eau sur la tête ? [silence 4 s] Trois fois. Troisième question. Par quel côté du corps commence-t-on ? [silence 4 s] Par le côté droit.
 
-*Source : Réponses : رِسَالَة, chapitre 6, p. 29-30*
+*Source : Réponses : رِسَالَة, chapitre 5, p. 28*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Regarde encore une fois les gestes, avec les dessins. Et retiens le mot التَّيَمُّم. Dans la leçon neuf, nous verrons les cinq prières, et leurs heures. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Regarde encore une fois les sept étapes, avec les dessins. Et retiens le mot الغُسْل. Dans la leçon neuf, nous verrons ce que l'on fait quand on n'a pas d'eau. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 6 et 8, p. 29-31. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 5 et 6, p. 28-29. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitre 6**
-> التَّيَمُّمُ يَجِبُ لِعَدَمِ المَاءِ فِي السَّفَرِ إِذَا يَئِسَ أَنْ يَجِدَهُ فِي الوَقْتِ
-> مِنْ تُرَابٍ أَوْ رَمْلٍ أَوْ حِجَارَةٍ أَوْ سَبَخَةٍ
-> يَضْرِبُ بِيَدَيْهِ الأَرْضَ
-> ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ كُلَّهُ مَسْحًا
-> ثُمَّ يَضْرِبُ بِيَدَيْهِ الأَرْضَ فَيَمْسَحُ يُمْنَاهُ بِيُسْرَاهُ
-> ثُمَّ يَمْسَحُ اليُسْرَى بِاليُمْنَى هَكَذَا
-> كَيْفَ شَاءَ وَتَيَسَّرَ عَلَيْهِ وَأَوْعَبَ المَسْحَ لَأَجْزَأَهُ
-
-**Risâla, chapitre 7**
-> فِي الحَضَرِ وَالسَّفَرِ مَا لَمْ يَنْزِعْهُمَا
-
-**Coran 5:6** (traduction Hamidullah)
-> مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمْ
+**Risâla, chapitre 5**
+> أَمَّا الطُّهْرُ فَهُوَ مِنَ الجَنَابَةِ وَمِنَ الحَيْضَةِ وَالنِّفَاسِ سَوَاءً
+> ثُمَّ يَتَوَضَّأُ وُضُوءَ الصَّلَاةِ
+> فَيُخَلِّلُ بِهِمَا أُصُولَ شَعْرِ رَأْسِهِ
+> ثُمَّ يَغْرِفُ بِهِمَا المَاءَ عَلَى رَأْسِهِ ثَلَاثَ غَرَفَاتٍ
+> ثُمَّ يُفِيضُ المَاءَ عَلَى شِقِّهِ الأَيْمَنِ ثُمَّ عَلَى شِقِّهِ الأَيْسَرِ
+> وَيَتَدَلَّكُ بِيَدَيْهِ بِإِثْرِ صَبِّ المَاءِ حَتَّى يَعُمَّ جَسَدَهُ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité, car c'est de la pratique** : l'ordre des gestes et le sens des mains. Le découpage en cinq gestes est de nous ; l'ordre est celui du livre.
-- « يَضْرِبُ » veut dire « frapper » ; la traduction du livre dit « poser les mains sur le sol ». La leçon suit la traduction. Convient-il ?
-- La traduction inverse les mains au début (« sa main droite sur sa main gauche ») ; l'arabe dit que la gauche essuie la droite, et la suite de la traduction aussi. La leçon suit l'arabe.
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- L'intention vient du chapitre 1 : le chapitre 6 ne la répète pas. Est-elle bien placée ?
-- Le malade et les deux prières : la leçon donne le premier avis du livre, puis signale l'autre. Le livre précise « un malade résidant » (مُقِيم) ; il donne aussi une parole de Mâlik sur les prières oubliées. La leçon ne dit pas ces deux points.
-- Le livre dit aussi qu'après les règles, les époux attendent l'eau avant l'intimité (p. 30). La leçon ne le dit pas. Faut-il l'ajouter ?
-- La définition du الخُفّ (chaussure en cuir couvrant les chevilles) n'est pas dans le chapitre : elle est de nous. Est-elle juste ? La leçon renvoie à un imam pour les chaussures d'aujourd'hui.
-- Le verset 5:6 est cité en français seulement : en arabe, il est long, et nous ne coupons jamais une récitation.
+- **À vérifier en priorité, car c'est de la pratique** : l'ordre des étapes. Le découpage en sept étapes est de nous ; l'ordre est celui du livre.
+- Les causes sont dites clairement et avec pudeur, à la demande du propriétaire de la chaîne.
+- L'intention n'est pas répétée au début du chapitre 5 : elle vient de la leçon cinq. Est-elle bien placée ?
+- Le lavage du converti, du vendredi et des deux fêtes n'est pas ici : il vient plus loin, à sa place dans le livre.
+- Les dessins : la silhouette des côtés droit et gauche est vue de dos. La partie dorée est-elle juste ?
+- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

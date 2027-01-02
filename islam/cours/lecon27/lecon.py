@@ -1,74 +1,73 @@
 # Leçon 27. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
 from communs import *
 neuf()
-NUMERO, TITRE = 27, "La zakat : donner une part de son argent"
-PLAN = ['Rappel', "Qu'est-ce que la zakat ?", 'À partir de combien ?', 'Combien donner ?', 'Ce qui ne compte pas']
-C = "رِسَالَة, chapitre 25, p. %s. " + B
-T = debut(27, "vingt-septième", "La zakat", "chapitre 25", [
- f"Tout ce que nous avons vient de {DIEU}. Et dans cet argent, il y a une part pour les pauvres.",
- "Qui doit donner, combien, et quand ? Tu vas voir, le calcul est facile."]) + [
-rappel(27, "رِسَالَة, chapitre 24, p. 58", [
- ("La retraite : où la fait-on ?", "À la mosquée", "La retraite, où la fait-on ?", "À la mosquée."),
- ("Est-elle obligatoire ?", "Non", "Est-elle obligatoire ?", "Non, c'est une belle action en plus.")]),
-tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 25, p. 59", [
- mot(1, "الزَّكَاة", "az-zakât", "la part obligatoire pour les pauvres"), rep(3)], [
- "Deuxième partie. Le mot du jour est court.",
- ("C'est الزَّكَاة.", .7),
- "C'est l'un des cinq piliers de l'islam, comme la prière et le jeûne.",
- ("Répète : الزَّكَاة.", 3.0)]),
-tb(2, "C'est une obligation", C % 59, [
- cit(0, "وَزَكَاةُ العَيْنِ وَالحَرْثِ<br>وَالمَاشِيَةِ فَرِيضَةٌ", "wa zakâtou l-‘ayni wa l-harthi wa l-mâchiyati farîda", "« sur l'argent, sur les récoltes et le bétail »… « une prescription divine »")], [
- "La zakat est obligatoire sur trois choses : l'argent, les récoltes et les troupeaux.",
- "Aujourd'hui, nous parlons de l'argent. Le reste, ce sera dans la prochaine leçon.",
- "Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part."]),
-tb(3, "Une quantité minimum", C % "59-60", [
- cit(1, "وَلَا زَكَاةَ مِنَ الذَّهَبِ<br>فِي أَقَلَّ مِنْ عِشْرِينَ دِينَارًا", "wa lâ zakâta mina dh-dhahabi fî aqalla min ‘ichrîna dînâran", "pas de zakat « sur l'or en quantité moindre que vingt dinars »"),
- pt(2, "20 dinars : environ 85 grammes d'or")], [
- "Troisième partie. Celui qui a peu d'argent ne paie pas la zakat. Il faut avoir une quantité minimum.",
- "Pour l'or, c'est vingt dinars. Le dinar était une pièce en or.",
- "Aujourd'hui, on compte environ quatre-vingt-cinq grammes d'or. Ta mosquée peut te dire combien cela fait en argent, cette année.",
- "Pour l'argent métal, c'était deux cents pièces, que l'on appelait des dirhams."]),
-tb(3, "Une année complète", C % 59, [
- cit(0, "وَالعَيْنُ وَالمَاشِيَةُ فَفِي كُلِّ حَوْلٍ مَرَّةً", "wa l-‘aynou wa l-mâchiyatou fa-fî koulli hawlin marra", "« pour l'argent et le bétail, une fois par an »")], [
- "Il y a une deuxième condition : le temps.",
- "Tu as gardé cet argent pendant une année entière ? Alors tu donnes la zakat. Une fois par an, pas plus.",
- "On compte l'année du calendrier musulman, celui de la lune."]),
-tb(4, "Le calcul", C % 59, [
- cit(0, "نِصْفُ دِينَارٍ رُبُعُ العُشْرِ", "nisfou dînârin roubou‘ou l-‘ouchr", "« un demi dinar, soit le quart du dixième »"),
- pt(1, "1 sur 40, c'est-à-dire 2,5 %"), pt(3, "4 000 euros : 100 euros")], [
- "Quatrième partie. Combien donner ? Le quart du dixième.",
- "Cela fait un sur quarante. Ou, si tu préfères, deux et demi pour cent.",
- "Le plus simple : tu divises par quarante.",
- "Un exemple, si tu dépasses le minimum. Tu as quatre mille euros : tu divises par quarante, et tu donnes cent euros."]),
-tb(4, "Si tu dois de l'argent", C % 60, [
- pt(0, "Ta dette se retire de ton argent"),
- pt(2, "On te doit de l'argent : pas de zakat avant d'être remboursé")], [
- "Tu as des dettes ? Tu les retires d'abord de ton argent.",
- "S'il ne te reste plus assez, tu n'as pas de zakat à payer.",
- "Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la zakat, pour une seule année."]),
-tb(5, "Ce qui ne compte pas", C % 61, [
- cit(0, "وَلَا مَا يُتَّخَذُ لِلْقِنْيَةِ مِنَ الرِّبَاعِ وَالعُرُوضِ", "wa lâ mâ youttakhadhou li-l-qinyati mina r-ribâ‘i wa l-‘ouroûd", "« ni sur sa maison, ni sur les acquisitions destinées à l'usage personnel »"),
- pt(1, "« ni sur les bijoux d'usage personnel »")], [
- "Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits : tu ne paies rien pour eux.",
- "Les bijoux qu'une femme porte ne comptent pas non plus. Il existe un autre avis : certaines écoles les comptent.",
- "Mais les marchandises d'un commerçant, celles qu'il achète pour les revendre, elles, comptent."]),
-tb(5, "À qui la donner ?", "Coran, sourate 9, verset 60 (les personnes qui reçoivent la zakat)", [
- pt(0, "D'abord, les pauvres et ceux qui sont dans le besoin"), pt(2, "Par une mosquée ou une association sérieuse")], [
- "À qui la donner ? D'abord aux pauvres, et à ceux qui sont dans le besoin.",
- "Le Coran donne la liste complète, dans la sourate neuf, au verset soixante.",
- "Tu peux la donner toi-même, ou passer par une mosquée ou une association sérieuse.",
- "Et on la donne avec discrétion, sans jamais humilier celui qui reçoit."]),
-] + fin(27, 5, "رِسَالَة, chapitre 25, p. 59-61", [
- ("Combien de temps faut-il garder l'argent ?", "Un an", "Pour payer la zakat, combien de temps faut-il avoir gardé l'argent ?", "Un an."),
- ("Par combien divise-t-on ?", "Par 40", "Pour faire le calcul, par combien divise-t-on ?", "Par quarante."),
- ("Paie-t-on la zakat sur sa maison ?", "Non", "Paie-t-on la zakat sur la maison que l'on habite ?", "Non.")],
- [("Faire le calcul pour 8 000 euros", "Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents."),
-  ("Noter la date, si l'on a assez d'argent", "Et si tu as assez d'argent, note la date, pour compter ton année.")],
- ("Chapitres 25 à 27 : les récoltes, les troupeaux, et la fin du Ramadan", "Dans la leçon vingt-huit, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan."), "رِسَالَة, chapitres 25 à 27, p. 59-64")
-SOURCES = sources("chapitre 25", ["وَمَنْ لَهُ مَالٌ تَجِبُ فِيهِ الزَّكَاةُ وَعَلَيْهِ دَيْنٌ مِثْلُهُ أَوْ يَنْقُصُهُ عَنْ مِقْدَارِ مَالِ الزَّكَاةِ فَلَا زَكَاةَ عَلَيْهِ", "وَلَا زَكَاةَ عَلَيْهِ فِي دَيْنٍ حَتَّى يَقْبِضَهُ"])
-RELECTEUR = '''- **À vérifier en priorité** : les équivalents d'aujourd'hui. Vingt dinars = environ 85 grammes d'or, et les billets comptés comme l'or : ce n'est pas dans le livre. Faut-il compter sur l'or ou sur l'argent métal (200 dirhams, environ 595 grammes) ?
-- La dette : le livre dit qu'elle ne retire la zakat que si la personne n'a pas d'autres biens pour la payer (un second logement, par exemple). La leçon simplifie. Est-ce acceptable ?
-- À qui donner : ce chapitre ne le dit pas. La leçon renvoie au Coran, sourate 9, verset 60.
-- Le commerçant : le livre distingue celui qui vend sans arrêt (il estime sa marchandise chaque année) et celui qui attend une hausse des prix. La leçon dit seulement que les marchandises comptent.
-- « La zakat est l'un des cinq piliers », la voiture, les meubles, et « on la donne avec discrétion » sont de nous.
-- Le chapitre parle aussi des esclaves, des mines, des trésors et de l'impôt des non-musulmans (jizya). La leçon n'en parle pas.''' + REGLES
+NUMERO, TITRE = 27, "La retraite à la mosquée"
+PLAN = ['Rappel', "Qu'est-ce que c'est ?", 'Entrer et rester', 'Ce que l\'on évite', 'Malade, ou sorti']
+C = "رِسَالَة, chapitre 24, p. %s. " + B
+T = debut(27, "vingt-septième", "La retraite à la mosquée", "chapitre 24", [
+ f"Parfois, on a besoin de silence. On laisse le travail, le téléphone et les visites, pour être seul avec {DIEU}.",
+ "C'est possible, pendant quelques jours, à la mosquée. Voyons comment."]) + [
+rappel(27, "رِسَالَة, chapitre 23, p. 55-57", [
+ ("Un jour de jeûne manqué : que fait-on ?", "On le refait", "Quand on a manqué un jour de jeûne, que fait-on ?", "On le refait, après le Ramadan."),
+ ("Jeûne-t-on le jour de la fête ?", "Non", "Peut-on jeûner le jour de la fête ?", "Non, c'est interdit.")]),
+tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 24, p. 58", [
+ mot(1, "الِاعْتِكَاف", "al-i‘tikâf", "la retraite à la mosquée"), rep(3)], [
+ "Deuxième partie. Cette retraite porte un nom.",
+ ("En arabe, c'est الِاعْتِكَاف.", .7),
+ "On reste à la mosquée, jour et nuit, pour prier, lire le Coran et penser à Dieu.",
+ ("Répète : الِاعْتِكَاف.", 3.0)]),
+tb(2, "Est-ce obligatoire ?", C % 58, [
+ cit(0, "وَالِاعْتِكَافُ مِنْ نَوَافِلِ الخَيْرِ", "wa l-i‘tikâfou min nawâfili l-khayr", "« La retraite spirituelle est parmi les pratiques surérogatoires excellentes »")], [
+ "Non, ce n'est pas obligatoire. C'est une très belle action, en plus.",
+ "Beaucoup de musulmans la font à la fin du Ramadan."]),
+tb(2, "Trois conditions", C % 58, [
+ cit(0, "وَلَا اعْتِكَافَ إِلَّا بِصِيَامٍ", "wa la ‘tikâfa illâ bi-siyâm", "« Le jeûne est une condition de la retraite spirituelle »"),
+ pt(1, "« Elle doit être ininterrompue »"),
+ pt(2, "elle « ne se fait que dans les mosquées »")], [
+ "Il y a trois conditions. Un : il faut jeûner, même en dehors du Ramadan.",
+ "Deux : les jours se suivent, sans coupure.",
+ "Trois : on la fait dans une mosquée, pas à la maison.",
+ "Et si un vendredi tombe pendant ta retraite, choisis une mosquée où l'on fait la prière du vendredi."]),
+tb(3, "Combien de jours ?", C % "58-59", [
+ cit(0, "وَأَقَلُّ مَا هُوَ أَحَبُّ إِلَيْنَا<br>مِنَ الِاعْتِكَافِ عَشَرَةُ أَيَّامٍ", "wa aqallou mâ houwa ahabbou ilaynâ mina l-i‘tikâfi ‘acharatou ayyâm", "Ce que l'école préfère : dix jours, au moins"),
+ pt(1, "On peut faire moins : un jour et une nuit")], [
+ "Combien de temps ? Dans l'école malikite, on aime que cela dure au moins dix jours.",
+ "Mais on peut faire moins, par exemple un jour et une nuit."]),
+tb(3, "Quand entrer, quand sortir", C % 59, [
+ cit(1, "وَلْيَدْخُلْ مُعْتَكَفَهُ قَبْلَ غُرُوبِ الشَّمْسِ", "wa l-yadkhoul mou‘takafahou qabla ghouroûbi ch-chams", "« Il y entrera avant le coucher du soleil »"),
+ pt(2, "Il sort « après le coucher du soleil du dernier jour »")], [
+ "Tu te rappelles ? En islam, la journée commence le soir.",
+ "On entre donc à la mosquée avant le coucher du soleil.",
+ "Et on sort le dernier jour, quand le soleil est couché.",
+ "Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête."], [["couchant", 1]]),
+tb(4, "On ne sort pas", C % 59, [
+ cit(0, "وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ<br>إِلَّا لِحَاجَةِ الإِنْسَانِ", "wa lâ yakhroujou l-mou‘takifou min mou‘takafihi illâ li-hâjati l-insân", "sortir seulement « pour satisfaire aux humaines nécessités »"),
+ pt(2, "Ni visite aux malades, ni funérailles, ni commerce")], [
+ "Quatrième partie. Pendant la retraite, on reste à l'intérieur.",
+ "On sort seulement pour les besoins naturels, comme aller aux toilettes.",
+ "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter.",
+ "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose."]),
+tb(4, "Ce qui fait tout recommencer", C % 58, [
+ cit(1, "وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا<br>فَلْيَبْتَدِىءِ اعْتِكَافَهُ", "wa man aftara fîhi mouta‘ammidan fa-l-yabtadi’i ‘tikâfah", "S'il rompt le jeûne exprès, « il devra la recommencer »"),
+ pt(2, "De même après des rapports, « soit de nuit, soit de jour »")], [
+ "Deux choses cassent la retraite, et il faut alors tout recommencer.",
+ "La première : manger exprès pendant la journée.",
+ "La seconde : avoir des rapports entre époux, même la nuit."]),
+tb(5, "Si tu tombes malade", C % 58, [
+ cit(0, "وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ<br>فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ", "wa in marida kharaja ilâ baytihi fa-idhâ sahha banâ ‘alâ mâ taqaddam", "« Quand il sera rétabli, il reprendra sa retraite au point où il l'avait laissée »")], [
+ "Cinquième partie. Tu tombes malade ? Tu rentres chez toi.",
+ "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
+ "Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient."]),
+] + fin(27, 5, "رِسَالَة, chapitre 24, p. 58-59", [
+ ("Où fait-on cette retraite ?", "À la mosquée", "Où fait-on cette retraite ?", "À la mosquée."),
+ ("Faut-il jeûner ?", "Oui", "Pendant la retraite, faut-il jeûner ?", "Oui, c'est une condition."),
+ ("Quand entre-t-on ?", "Avant le coucher du soleil", "À quel moment entre-t-on à la mosquée ?", "Avant le coucher du soleil.")],
+ [("Passer dix minutes au calme, sans téléphone", "Passe dix minutes au calme, sans téléphone, et pense à Dieu."),
+  ("Chercher une mosquée qui accueille les retraites", "Et cherche une mosquée qui accueille les retraites, près de chez toi.")],
+ ("Chapitre 25 : la zakat, donner une part de son argent", "Dans la leçon vingt-huit, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin."), "رِسَالَة, chapitres 24 et 25, p. 58-61")
+SOURCES = sources("chapitre 24", ["وَلَا يَكُونُ إِلَّا مُتَتَابِعًا وَلَا يَكُونُ إِلَّا فِي المَسَاجِدِ", "وَلَا يَعُودُ مَرِيضًا وَلَا يُصَلِّي عَلَى جَنَازَةٍ وَلَا يَخْرُجُ لِتِجَارَةٍ"])
+RELECTEUR = '''- **À vérifier en priorité** : la durée. Le texte arabe dit « le moins que nous préférons est dix jours ». La traduction française dit « la durée maximum ». La leçon suit l'arabe.
+- « Beaucoup de musulmans la font à la fin du Ramadan », « prier, lire le Coran et penser à Dieu » et le téléphone sont de nous.
+- « On peut faire moins, un jour et une nuit » est tiré de ce que le livre dit du vœu d'une nuit. Est-ce juste pour une retraite sans vœu ?
+- Le livre dit que l'on peut se marier pendant la retraite, et que l'imam peut la faire : la leçon n'en parle pas.
+- Le verset cité dans ce chapitre (sourate 2, verset 187) n'est pas montré.''' + REGLES

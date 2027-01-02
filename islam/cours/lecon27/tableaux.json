@@ -1,25 +1,27 @@
 {
- "numero": 27,
- "titre": "La zakat : donner une part de son argent",
+ "numero": 26,
+ "titre": "La retraite à la mosquée",
  "plan": [
   "Rappel",
-  "Qu'est-ce que la zakat ?",
-  "À partir de combien ?",
-  "Combien donner ?",
-  "Ce qui ne compte pas"
+  "Qu'est-ce que c'est ?",
+  "Entrer et rester",
+  "Ce que l'on évite",
+  "Malade, ou sorti"
  ],
  "recitations": [],
  "phon": {
-  "الزَّكَاة": "az-zakât",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
+  "الِاعْتِكَاف": "al-i‘tikâf",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "نِصْفُ دِينَارٍ رُبُعُ العُشْرِ": "nisfou dînârin roubou‘ou l-‘ouchr",
-  "وَالعَيْنُ وَالمَاشِيَةُ فَفِي كُلِّ حَوْلٍ مَرَّةً": "wa l-‘aynou wa l-mâchiyatou fa-fî koulli hawlin marra",
-  "وَزَكَاةُ العَيْنِ وَالحَرْثِ وَالمَاشِيَةِ فَرِيضَةٌ": "wa zakâtou l-‘ayni wa l-harthi wa l-mâchiyati farîda",
-  "وَلَا زَكَاةَ مِنَ الذَّهَبِ فِي أَقَلَّ مِنْ عِشْرِينَ دِينَارًا": "wa lâ zakâta mina dh-dhahabi fî aqalla min ‘ichrîna dînâran",
-  "وَلَا مَا يُتَّخَذُ لِلْقِنْيَةِ مِنَ الرِّبَاعِ وَالعُرُوضِ": "wa lâ mâ youttakhadhou li-l-qinyati mina r-ribâ‘i wa l-‘ouroûd"
+  "وَأَقَلُّ مَا هُوَ أَحَبُّ إِلَيْنَا مِنَ الِاعْتِكَافِ عَشَرَةُ أَيَّامٍ": "wa aqallou mâ houwa ahabbou ilaynâ mina l-i‘tikâfi ‘acharatou ayyâm",
+  "وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ": "wa in marida kharaja ilâ baytihi fa-idhâ sahha banâ ‘alâ mâ taqaddam",
+  "وَالِاعْتِكَافُ مِنْ نَوَافِلِ الخَيْرِ": "wa l-i‘tikâfou min nawâfili l-khayr",
+  "وَلَا اعْتِكَافَ إِلَّا بِصِيَامٍ": "wa la ‘tikâfa illâ bi-siyâm",
+  "وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ إِلَّا لِحَاجَةِ الإِنْسَانِ": "wa lâ yakhroujou l-mou‘takifou min mou‘takafihi illâ li-hâjati l-insân",
+  "وَلْيَدْخُلْ مُعْتَكَفَهُ قَبْلَ غُرُوبِ الشَّمْسِ": "wa l-yadkhoul mou‘takafahou qabla ghouroûbi ch-chams",
+  "وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا فَلْيَبْتَدِىءِ اعْتِكَافَهُ": "wa man aftara fîhi mouta‘ammidan fa-l-yabtadi’i ‘tikâfah"
  },
  "tableaux": [
   {
@@ -29,7 +31,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-septième leçon"
+     "f": "Bienvenue dans la vingt-sixième leçon"
     }
    ]
   },
@@ -39,32 +41,32 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 27",
-     "x": "La zakat",
-     "s": "Lecture guidée de la رِسَالَة, chapitre 25"
+     "n": "Leçon 26",
+     "x": "La retraite à la mosquée",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 24"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 26",
+   "h": "Rappel de la leçon 25",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "La retraite : où la fait-on ?",
-     "y": "À la mosquée"
+     "x": "Un jour de jeûne manqué : que fait-on ?",
+     "y": "On le refait"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Est-elle obligatoire ?",
+     "x": "Jeûne-t-on le jour de la fête ?",
      "y": "Non"
     }
    ],
-   "s": "رِسَالَة, chapitre 24, p. 58"
+   "s": "رِسَالَة, chapitre 23, p. 55-57"
   },
   {
    "p": 2,
@@ -73,134 +75,142 @@
     {
      "t": "mot",
      "q": 1,
-     "a": "الزَّكَاة",
-     "f": "la part obligatoire pour les pauvres"
+     "a": "الِاعْتِكَاف",
+     "f": "la retraite à la mosquée"
     },
     {
      "t": "rep",
      "q": 3
     }
    ],
-   "s": "Mot tiré du livre, رِسَالَة, chapitre 25, p. 59"
+   "s": "Mot tiré du livre, رِسَالَة, chapitre 24, p. 58"
   },
   {
    "p": 2,
-   "h": "C'est une obligation",
+   "h": "Est-ce obligatoire ?",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "وَزَكَاةُ العَيْنِ وَالحَرْثِ<br>وَالمَاشِيَةِ فَرِيضَةٌ",
-     "f": "« sur l'argent, sur les récoltes et le bétail »… « une prescription divine »"
+     "a": "وَالِاعْتِكَافُ مِنْ نَوَافِلِ الخَيْرِ",
+     "f": "« La retraite spirituelle est parmi les pratiques surérogatoires excellentes »"
     }
    ],
-   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Trois conditions",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا اعْتِكَافَ إِلَّا بِصِيَامٍ",
+     "f": "« Le jeûne est une condition de la retraite spirituelle »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Elle doit être ininterrompue »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "elle « ne se fait que dans les mosquées »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Une quantité minimum",
+   "h": "Combien de jours ?",
    "e": [
     {
      "t": "cit",
-     "q": 1,
-     "a": "وَلَا زَكَاةَ مِنَ الذَّهَبِ<br>فِي أَقَلَّ مِنْ عِشْرِينَ دِينَارًا",
-     "f": "pas de zakat « sur l'or en quantité moindre que vingt dinars »"
+     "q": 0,
+     "a": "وَأَقَلُّ مَا هُوَ أَحَبُّ إِلَيْنَا<br>مِنَ الِاعْتِكَافِ عَشَرَةُ أَيَّامٍ",
+     "f": "Ce que l'école préfère : dix jours, au moins"
     },
     {
      "t": "pt",
-     "q": 2,
-     "x": "20 dinars : environ 85 grammes d'or"
+     "q": 1,
+     "x": "On peut faire moins : un jour et une nuit"
     }
    ],
-   "s": "رِسَالَة, chapitre 25, p. 59-60. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 24, p. 58-59. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Une année complète",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَالعَيْنُ وَالمَاشِيَةُ فَفِي كُلِّ حَوْلٍ مَرَّةً",
-     "f": "« pour l'argent et le bétail, une fois par an »"
-    }
+   "h": "Quand entrer, quand sortir",
+   "g": [
+    [
+     "couchant",
+     1
+    ]
    ],
-   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Le calcul",
    "e": [
     {
      "t": "cit",
-     "q": 0,
-     "a": "نِصْفُ دِينَارٍ رُبُعُ العُشْرِ",
-     "f": "« un demi dinar, soit le quart du dixième »"
-    },
-    {
-     "t": "pt",
      "q": 1,
-     "x": "1 sur 40, c'est-à-dire 2,5 %"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "4 000 euros : 100 euros"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Si tu dois de l'argent",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "Ta dette se retire de ton argent"
+     "a": "وَلْيَدْخُلْ مُعْتَكَفَهُ قَبْلَ غُرُوبِ الشَّمْسِ",
+     "f": "« Il y entrera avant le coucher du soleil »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "On te doit de l'argent : pas de zakat avant d'être remboursé"
+     "x": "Il sort « après le coucher du soleil du dernier jour »"
     }
    ],
-   "s": "رِسَالَة, chapitre 25, p. 60. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 5,
-   "h": "Ce qui ne compte pas",
+   "p": 4,
+   "h": "On ne sort pas",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "وَلَا مَا يُتَّخَذُ لِلْقِنْيَةِ مِنَ الرِّبَاعِ وَالعُرُوضِ",
-     "f": "« ni sur sa maison, ni sur les acquisitions destinées à l'usage personnel »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "« ni sur les bijoux d'usage personnel »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 25, p. 61. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "À qui la donner ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "D'abord, les pauvres et ceux qui sont dans le besoin"
+     "a": "وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ<br>إِلَّا لِحَاجَةِ الإِنْسَانِ",
+     "f": "sortir seulement « pour satisfaire aux humaines nécessités »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Par une mosquée ou une association sérieuse"
+     "x": "Ni visite aux malades, ni funérailles, ni commerce"
     }
    ],
-   "s": "Coran, sourate 9, verset 60 (les personnes qui reçoivent la zakat)"
+   "s": "رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Ce qui fait tout recommencer",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا<br>فَلْيَبْتَدِىءِ اعْتِكَافَهُ",
+     "f": "S'il rompt le jeûne exprès, « il devra la recommencer »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "De même après des rapports, « soit de nuit, soit de jour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Si tu tombes malade",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ<br>فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ",
+     "f": "« Quand il sera rétabli, il reprendra sa retraite au point où il l'avait laissée »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -210,25 +220,25 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Combien de temps faut-il garder l'argent ?",
-     "y": "Un an"
+     "x": "Où fait-on cette retraite ?",
+     "y": "À la mosquée"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Par combien divise-t-on ?",
-     "y": "Par 40"
+     "x": "Faut-il jeûner ?",
+     "y": "Oui"
     },
     {
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Paie-t-on la zakat sur sa maison ?",
-     "y": "Non"
+     "x": "Quand entre-t-on ?",
+     "y": "Avant le coucher du soleil"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 25, p. 59-61"
+   "s": "Réponses : رِسَالَة, chapitre 24, p. 58-59"
   },
   {
    "p": 5,
@@ -237,21 +247,21 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Faire le calcul pour 8 000 euros"
+     "x": "Passer dix minutes au calme, sans téléphone"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Noter la date, si l'on a assez d'argent"
+     "x": "Chercher une mosquée qui accueille les retraites"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 28",
-     "x": "Chapitres 25 à 27 : les récoltes, les troupeaux, et la fin du Ramadan"
+     "n": "Leçon 27",
+     "x": "Chapitre 25 : la zakat, donner une part de son argent"
     }
    ],
-   "s": "رِسَالَة, chapitres 25 à 27, p. 59-64. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 24 et 25, p. 58-61. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

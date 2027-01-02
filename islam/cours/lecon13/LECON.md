@@ -1,129 +1,141 @@
-# Leçon 13 : Terminer la prière
+# Leçon 12 : La prière : la prosternation
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette treizième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette douzième leçon.
 
-On entre dans la prière avec une phrase. On en sort avec un salut. Aujourd'hui, nous apprenons la fin de la prière. Ensuite, tu sauras prier du début à la fin.
+Il y a un geste où l'homme pose son front par terre, devant son Seigneur. C'est la prosternation. Nous l'apprenons aujourd'hui, et nous finissons les gestes de la prière.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 12**
+**Rappel de la leçon 11**
 
-D'abord, deux questions sur la leçon précédente. Comment s'appelle la prosternation ? [silence 4 s] C'est السُّجُود. Combien de fois se prosterne-t-on dans chaque tour ? [silence 4 s] Deux fois.
+D'abord, deux questions sur la leçon précédente. Quelle phrase ouvre la prière ? [silence 4 s] اللَّهُ أَكْبَرُ. Comment s'appelle l'inclinaison ? [silence 4 s] C'est الرُّكُوع.
 
-*Source : رِسَالَة, chapitre 10, p. 34*
-
-
-### 2. S'asseoir
-
-**1. La dernière position**
-
-À la fin du dernier tour, après les deux prosternations, tu restes assis. Le pied gauche est replié, mais on ne s'assoit pas dessus. On s'assoit sur le sol. Le pied droit est dressé. Si c'est difficile, tu peux l'incliner un peu.
-
-*Source : رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi*
-
-**2. Les mains**
-
-Tes mains sont posées sur tes cuisses. À droite, tu fermes les doigts, et tu allonges l'index devant toi. À gauche, la main reste ouverte, et elle ne bouge pas. Ce doigt tendu rappelle une chose : اللَّه, سُبْحَانَهُ وَتَعَالَى, est unique. Faut-il le faire bouger ? Les savants ne sont pas tous du même avis.
-
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 33*
 
 
-### 3. Les mots
+### 2. La prosternation
 
-**Le mot à retenir**
+**1. Descendre**
 
-Troisième partie. Assis, on dit des paroles importantes. Elles ont un nom. التَّشَهُّد. À l'intérieur, tu vas reconnaître l'attestation de foi. Répète : التَّشَهُّد. [silence 3 s]
+Tu es debout, après l'inclinaison. Tu descends directement vers le sol, sans t'asseoir avant. En descendant, tu dis : اللَّهُ أَكْبَرُ. Cette position s'appelle السُّجُود. C'est la prosternation.
 
-*Source : Mot tiré du livre, رِسَالَة, chapitre 10, p. 35*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
-**Le début**
+**2. Le front et le nez**
 
-On commence par s'adresser à Dieu. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. Les salutations, les bonnes œuvres, les bonnes paroles et les prières : tout est pour Dieu. À toi. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. [silence 8 s]
+Ton front touche le sol, et ton nez aussi. On les pose bien, sans rester en l'air.
 
-*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
-**La suite**
+**3. Les mains et les bras**
 
-Puis on salue le Prophète, et on se salue les uns les autres. السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ. Que le salut soit sur toi, ô Prophète, avec la miséricorde de Dieu et ses bénédictions. Que le salut soit sur nous, et sur les bons serviteurs de Dieu.
+Tes deux mains sont ouvertes, à plat sur le sol. Elles sont à côté des oreilles, ou un peu plus bas. Les doigts regardent vers القِبْلَة. Les avant-bras ne touchent pas le sol. Les bras sont un peu écartés du corps, sans exagérer.
 
-*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
-**L'attestation de foi**
+**4. Les pieds**
 
-Enfin, l'attestation de foi, dans sa forme longue. Tu la connais depuis la leçon six. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. Je témoigne qu'il n'y a d'autre divinité que Dieu, unique, sans associé. Et je témoigne que مُحَمَّد est son serviteur et son envoyé.
+Tes deux pieds sont dressés. Le dessous des gros orteils touche le sol.
 
-*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
-**C'est suffisant**
+**Que dit-on, prosterné ?**
 
-Ces trois parties, tu peux les apprendre petit à petit. Quand tu les as dites, tu peux déjà terminer ta prière. C'est suffisant. Mais on peut aussi ajouter quelques belles paroles.
+Dans la prosternation, tu peux dire par exemple : سُبْحَانَكَ رَبِّي ظَلَمْتُ نَفْسِي وَعَمِلْتُ سُوءًا فَاغْفِرْ لِي. Gloire à Toi, mon Seigneur. J'ai été injuste envers moi-même, et j'ai mal agi. Pardonne-moi donc. À toi. سُبْحَانَكَ رَبِّي ظَلَمْتُ نَفْسِي وَعَمِلْتُ سُوءًا فَاغْفِرْ لِي. [silence 8 s]
 
-*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34. Traduit de l'arabe : la traduction imprimée est plus courte*
 
-**Une prière pour le Prophète**
+**Tu peux aussi demander**
 
-On demande à Dieu de bénir le Prophète. Cela commence ainsi : اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ. On demande aussi à Dieu de le bénir comme il a béni إِبْرَاهِيم, عَلَيْهِ السَّلَام, et sa famille.
+Tu peux dire une autre phrase, si tu veux. Et tu peux demander à اللَّه, سُبْحَانَهُ وَتَعَالَى, ce dont tu as besoin. Pour toi, pour ta famille, pour ceux que tu aimes. Combien de temps rester ? Il n'y a pas de durée fixée. Mais attends au moins que tout ton corps soit bien posé et ne bouge plus.
 
-*Source : رِسَالَة, chapitre 10, p. 35. Début de la formule, traduit de l'arabe*
-
-**Une demande pour ici et pour après**
-
-Et voici une demande facile à retenir. رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. Seigneur, donne-nous une belle part ici-bas, et une belle part dans l'au-delà. Et protège-nous du feu.
-
-*Source : رِسَالَة, chapitre 10, p. 35. Paroles du Coran, sourate 2, verset 201. Traduit de l'arabe*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Le salut
+### 3. S'asseoir
 
-**Le salut, quand on prie seul**
+**5. S'asseoir un moment**
 
-Quatrième partie. Pour sortir de la prière, tu dis le salut. السَّلَامُ عَلَيْكُمْ. Tu regardes devant toi, puis tu tournes un peu la tête à droite. Quand tu pries seul, une seule fois suffit. L'imam fait la même chose.
+Troisième partie. Tu relèves la tête, et tu t'assois. Tu dis encore : اللَّهُ أَكْبَرُ. Ton pied gauche est replié. Ton pied droit est dressé, les orteils au sol. Tes mains sont posées sur tes genoux.
 
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
-**Le salut, derrière un imam**
+**6. Une seconde prosternation**
 
-Derrière un imam, il y a au moins deux saluts. Le premier est vers la droite. Le deuxième est devant toi, pour répondre à l'imam. Et si quelqu'un à ta gauche t'a salué, tu lui réponds aussi, vers la gauche.
+Puis tu te prosternes une seconde fois, exactement comme la première. Retiens bien : dans chaque tour, on s'incline une fois, et on se prosterne deux fois.
 
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
-
-**Un autre avis : à droite, puis à gauche**
-
-Tu verras beaucoup de musulmans faire deux saluts, même quand ils prient seuls. Un salut à droite : puis un salut à gauche. Cela vient aussi du Prophète. Un de ses compagnons l'a vu saluer des deux côtés. Alors, un salut ou deux ? Les deux existent. Avec un seul, ta prière est terminée. Avec deux, elle est belle aussi.
-
-*Source : Hadith rapporté par Mouslim, n° 582*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Après la prière
+### 4. Le second tour
 
-**Après la prière**
+**7. Se lever pour le second tour**
 
-Cinquième partie. La prière est finie, mais ne pars pas tout de suite. Il est recommandé de dire trois petites phrases. سُبْحَانَ اللَّهِ. Gloire à Dieu. Trente-trois fois. الحَمْدُ لِلَّهِ. Louange à Dieu. Trente-trois fois. اللَّهُ أَكْبَرُ. Dieu est le plus Grand. Trente-trois fois. Compte sur tes doigts, tranquillement.
+Quatrième partie. Tu te lèves directement, sans te rasseoir. Tu t'appuies sur tes deux mains, et tu dis : اللَّهُ أَكْبَرُ. Le premier tour est fini. Le second commence.
 
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
 
-**La centième**
+**Le second tour**
 
-Trois fois trente-trois, cela fait quatre-vingt-dix-neuf. Pour arriver à cent, on dit : لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. Il n'y a d'autre divinité que Dieu, unique, sans associé. À lui le royaume, à lui la louange. Il est capable de tout.
+Debout, tu récites comme la première fois : la première sourate, puis une autre. La seconde peut être plus courte. Puis tu refais les mêmes gestes : l'inclinaison, et les deux prosternations. Mais à la prière de l'aube, il y a une chose en plus.
 
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. L'invocation
+
+**Une invocation pour l'aube**
+
+Cinquième partie. Dans le second tour de la prière de l'aube, on fait une invocation. C'est-à-dire qu'on parle à Dieu, et qu'on lui demande. Elle s'appelle القُنُوت. On la dit debout, juste après l'inclinaison. On peut aussi la dire juste avant, quand on a fini de réciter. Elle fait partie de la façon malikite de prier. D'autres musulmans ne la disent pas à l'aube, et c'est un autre avis. Répète : القُنُوت. [silence 3 s]
+
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
+
+**L'invocation : le début**
+
+Voici ses mots, partie par partie. Écoute d'abord le début. اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ. Ô mon Dieu, nous te demandons ton aide et ton pardon. Nous croyons en Toi, et nous plaçons notre confiance en Toi.
+
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
+
+**L'invocation : la suite**
+
+وَنَخْنَعُ لَكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَكْفُرُكَ. Nous nous soumettons humblement à Toi. Nous renonçons à tout le reste, et nous nous écartons de celui qui Te renie.
+
+*Source : رِسَالَة, chapitre 10, p. 34. Traduit de l'arabe, mot à mot*
+
+**L'invocation : le cœur**
+
+اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ نَرْجُو رَحْمَتَكَ. Ô mon Dieu, c'est Toi que nous adorons. C'est pour Toi que nous prions et que nous nous prosternons. Nous nous empressons vers Toi, et nous espérons ta miséricorde.
+
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
+
+**L'invocation : la fin**
+
+وَنَخَافُ عَذَابَكَ الجِدَّ إِنَّ عَذَابَكَ بِالكَافِرِينَ مُلْحِقٌ. Et nous craignons ton rude châtiment. Certes, ton châtiment atteindra ceux qui renient. C'est long, et c'est normal de ne pas la savoir tout de suite. Apprends une partie par semaine.
+
+*Source : رِسَالَة, chapitre 10, p. 34. Trad. L. Bercher, revue par M. Zawi*
+
+**Tout, dans l'ordre**
+
+Refaisons tout, dans l'ordre. Un. On se prosterne : le front et le nez au sol. Deux. On s'assoit un moment. Trois. On se prosterne une seconde fois. Quatre. On se lève pour le second tour.
+
+*Source : Résumé de la leçon. رِسَالَة, chapitre 10, p. 34*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Quel doigt allonge-t-on, quand on est assis ? [silence 4 s] L'index de la main droite. Deuxième question. Que dit-on pour sortir de la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ. Troisième question. Après la prière, il faut dire chaque petite phrase : combien de fois ? [silence 4 s] Trente-trois fois.
+Terminons par trois questions. Première question. Combien de fois se prosterne-t-on dans chaque tour ? [silence 4 s] Deux fois. Deuxième question. Qu'est-ce qui touche le sol avec le front ? [silence 4 s] Le nez. Troisième question. Comment s'appelle l'invocation de l'aube ? [silence 4 s] C'est القُنُوت.
 
-*Source : Réponses : رِسَالَة, chapitre 10, p. 35-36*
+*Source : Réponses : رِسَالَة, chapitre 10, p. 34*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends les paroles que l'on dit assis, partie par partie. Et revois les gestes des leçons onze et douze. Dans la leçon quatorze, nous verrons les cinq prières, une par une. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Entraîne-toi aux gestes d'un tour complet, lentement. Et apprends le début de l'invocation de l'aube. Dans la leçon treize, nous verrons comment terminer la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 10, p. 35-37. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
@@ -131,22 +143,25 @@ Pour la prochaine fois, voici ton travail. Apprends les paroles que l'on dit ass
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Risâla, chapitre 10**
-> وَلَا تَقْعُدْ عَلَى رِجْلِكَ اليُسْرَى
-> وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ
-> التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ فَإِنْ سَلَّمْتَ بَعْدَ هَذَا أَجْزَأَكَ
-> اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ
-> رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ
-> ثُمَّ تَقُولُ السَّلَامُ عَلَيْكُمْ تَسْلِيمَةً وَاحِدَةً عَنْ يَمِينِكَ
-> وَأَمَّا المَأْمُومُ فَيُسَلِّمُ وَاحِدَةً يَتَيَامَنُ بِهَا قَلِيلًا وَيَرُدُّ أُخْرَى عَلَى الإِمَامِ
-
-**Hors du livre** : les deux saluts, à droite puis à gauche : Sahîh Mouslim, n° 582, d'après Saad ibn Abî Waqqâs ([sunnah.com/muslim:582](https://sunnah.com/muslim:582)).
+> ثُمَّ تَهْوِي سَاجِدًا لَا تَجْلِسُ
+> فَتُمَكِّنُ جَبْهَتَكَ وَأَنْفَكَ مِنَ الأَرْضِ
+> بَاسِطًا يَدَيْكَ مُسْتَوِيَتَيْنِ إِلَى القِبْلَةِ
+> وَتَكُونُ رِجْلَاكَ فِي سُجُودِكَ قَائِمَتَيْنِ
+> سُبْحَانَكَ رَبِّي ظَلَمْتُ نَفْسِي وَعَمِلْتُ سُوءًا فَاغْفِرْ لِي
+> وَتَدْعُو فِي السُّجُودِ إِنْ شِئْتَ
+> ثُمَّ تَرْفَعُ رَأْسَكَ بِالتَّكْبِيرِ فَتَجْلِسُ
+> ثُمَّ تَسْجُدُ الثَّانِيَةَ كَمَا فَعَلْتَ أَوَّلًا ثُمَّ تَقُومُ مِنَ الأَرْضِ كَمَا أَنْتَ مُعْتَمِدًا عَلَى يَدَيْكَ
+> ثُمَّ تَقْرَأُ كَمَا قَرَأْتَ فِي الأُولَى أَوْ دُونَ ذَلِكَ
+> اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنَخْنَعُ لَكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَكْفُرُكَ
+> اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ نَرْجُو رَحْمَتَكَ
+> وَنَخَافُ عَذَابَكَ الجِدَّ إِنَّ عَذَابَكَ بِالكَافِرِينَ مُلْحِقٌ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : le salut final. Le livre dit un seul salut pour celui qui prie seul et pour l'imam. À la demande du propriétaire de la chaîne, la leçon montre aussi les deux saluts (droite, gauche), présentés comme un autre avis, avec le hadith de Mouslim n° 582. Est-ce bien dit ? « Avec deux, elle est belle aussi » est de nous.
-- Les mots du tachahhoud suivent la version du livre (التحيات لله الزاكيات لله…). Un vrai lecteur dit la deuxième et la troisième partie ; la première, propre à cette version, est dite par la voix arabe du cours.
-- La leçon dit de s'asseoir sur le sol, pied gauche replié. Est-ce assez clair ?
-- La prière pour le Prophète : la leçon ne donne que le début, sans la partie longue du livre.
-- Le verset 2:201, dit dans la prière, est dit par le lecteur des invocations.
+- **À vérifier en priorité** : les mots du qounoût et leurs voyelles (نَخْنَعُ، نَحْفِدُ، مُلْحِقٌ). La leçon suit le texte arabe du livre.
+- La phrase de la prosternation vient du texte arabe ; la traduction imprimée saute « ظلمت نفسي وعملت سوءا ». Notre traduction est-elle juste ?
+- « D'autres musulmans ne la disent pas à l'aube, et c'est un autre avis » est de nous.
+- « Pour toi, pour ta famille » (exemples de demandes) est de nous.
+- Une partie du qounoût est dite par un vrai lecteur, le reste par la voix arabe du cours.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?
