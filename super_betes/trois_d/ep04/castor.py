@@ -55,7 +55,7 @@ class Castor:
             d = smin(ell(P, (0, 0, 0), (.088, .046, .050)), ell(P, (0, .0, -.040), (.046, .036, .036)), .03)
             for c in (-1, 1): d = np.maximum(d, -ell(P, (c * .050, -.030, .002), (.018, .030, .020)))
             return np.maximum(d, .004 - np.hypot(P[..., 0], .6 * (P[..., 1] + .050)) + .0 * P[..., 2]) if 0 else d
-        V, F = sculpte(f_nez, (-.12, -.08, -.10), (.12, .08, .08), .0045); peau('nez', V, F, T1((.024, .018, .016), len(V)), T, realiste(matiere_attr('nez', .34, Coat_Weight=.6), 12, 60, 130, .2, .22)).location = (0, -.418, .008)
+        V, F = sculpte(f_nez, (-.12, -.08, -.10), (.12, .08, .08), .0045); peau('nez', V, F, T1((.024, .018, .016), len(V)), T, realiste(matiere_attr('nez', *((.62,) if 'd_chambre' in sys.argv[2] else (.34,)), Coat_Weight=0. if 'd_chambre' in sys.argv[2] else .6), 12, 60, 130, .2, .22)).location = (0, -.418, .008)
         MI = m_iris('oeil_ca', (.032, .016, .008), (.010, .006, .004), pup=.6, blanc=(.02, .012, .01)); s.Y = [oeil(T, (c * YO[0], YO[1], YO[2]), RY, MI, c, 1.0, (.05 * ec, .027 * ec, .014 * ec), 420, .007) for c in (-1, 1)]; s.O = []
         for c in (-1, 1): e = vide('oreille', T); e.location = (c * .225, .12, .178); e.rotation_euler = (.2, 0, c * .7); V, F = sculpte(lambda P: np.maximum(ell(P, (0, 0, .02), (.062, .032, .070)), -ell(P, (0, -.030, .025), (.045, .029, .050))), (-.1, -.08, -.1), (.1, .08, .13), .008); Piece('oreille', V, F, lambda P: T1(BRU * .7 * ec, len(P)), 5000, .028, (0, .2, .8), e, ray=.0020); s.O.append(e)
         s.m = vide('machoire', T); s.m.location = (0, -.10, -.14); n, m = 26, 14; ft = np.array(f_tuyau(n, m)); u = np.repeat(np.linspace(0, 1, n), m); DE = lambda a, b: mx(T1(a, n * m), T1(b, n * m), u ** 2.2)
