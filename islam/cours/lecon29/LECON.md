@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-neuvième leçon.
 
-Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part. Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan.
+Un troupeau de moutons, c'est aussi un cadeau de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part. Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan.
 
 
 ### 1. Rappel
@@ -94,22 +94,20 @@ Pour la prochaine fois, voici ton travail. Compte les personnes de ta famille. T
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Risâla, chapitres 25 à 27**
+**Risâla, chapitres 26 et 27**
 > وَلَا خِيَارُ أَمْوَالِ النَّاسِ
 > صَاعًا عَنْ كُلِّ نَفْسٍ
 > عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى
 > وَيُسْتَحَبُّ إِخْرَاجُهَا إِذَا طَلَعَ الفَجْرُ مِنْ يَوْمِ الفِطْرِ
-> وَلَا زَكَاةَ مِنَ الحَبِّ وَالتَّمْرِ فِي أَقَلَّ مِنْ خَمْسَةِ أَوْسُقٍ
 > فَإِذَا بَلَغَتْهَا فَفِيهَا شَاةٌ جَذَعَةٌ أَوْ ثَنِيَّةٌ
 > وَتُؤَدَّى مِنْ جُلِّ عَيْشِ أَهْلِ ذَلِكَ البَلَدِ
 
 ## À demander au relecteur
 
 - **À vérifier en priorité** : la zakat de la fin du jeûne en argent. Le livre parle de nourriture. La leçon dit qu'il existe plusieurs avis et renvoie à la mosquée.
-- « Entre deux et trois kilos » et « plusieurs centaines de kilos » (cinq charges, environ 650 kilos) sont des équivalents d'aujourd'hui, ajoutés par nous.
+- « Entre deux et trois kilos » est un équivalent d'aujourd'hui, ajouté par nous.
 - « Prépare ton don quelques jours avant » n'est pas dans le livre.
-- La part à donner sur une récolte (un dixième, ou un vingtième si l'on arrose soi-même) n'est pas dans ce chapitre : la leçon ne la dit pas. Faut-il l'ajouter ?
-- Les tableaux complets des chameaux, des vaches et des moutons ne sont pas repris : la leçon donne seulement le premier nombre.
+- Les tableaux des chameaux, des vaches et des moutons sont résumés à l'écran : les premiers nombres seulement.
 - Le livre cite aussi l'esclave pour la zakat de la fin du jeûne : la leçon ne le dit pas.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?
