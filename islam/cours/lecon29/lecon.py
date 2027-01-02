@@ -5,8 +5,8 @@ NUMERO, TITRE = 29, "Les troupeaux, et la zakat de la fin du Ramadan"
 PLAN = ['Rappel', 'Les troupeaux', 'Compter avec honnêteté', 'La zakat de la fin du jeûne', 'Quand la donner']
 C5, C6, C7 = "رِسَالَة, chapitre 25, p. 59. " + B, "رِسَالَة, chapitre 26, p. %s. " + B, "رِسَالَة, chapitre 27, p. 64. " + B
 T = [
-*debut(29, "vingt-neuvième", "Les récoltes, les troupeaux,<br>et la fin du Ramadan", "chapitres 25 à 27", [
- f"Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de {DIEU}. On en donne donc une part.",
+*debut(29, "vingt-neuvième", "Les troupeaux, et la zakat<br>de la fin du Ramadan", "chapitres 26 et 27", [
+ f"Un troupeau de moutons, c'est aussi un cadeau de {DIEU}. On en donne donc une part.",
  "Puis nous verrons un don que presque tout le monde fait, à la fin du Ramadan."]),
 rappel(29, "رِسَالَة, chapitre 25, p. 59", [
  ("La zakat de l'argent : on divise par combien ?", "Par 40", "Pour la zakat de l'argent, on divise par combien ?", "Par quarante."),
@@ -71,10 +71,9 @@ tb(5, "Le bon moment", C7, [
  [("Compter les personnes de sa famille", "Compte les personnes de ta famille. Tu sauras combien de parts donner."),
   ("Demander à sa mosquée comment elle fait", "Et demande à ta mosquée comment elle organise ce don.")],
  ("Chapitre 28 : se préparer au pèlerinage", "Dans la leçon trente, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage."), "رِسَالَة, chapitres 26 à 28, p. 62-67")]
-SOURCES = sources("chapitres 25 à 27", ["وَلَا زَكَاةَ مِنَ الحَبِّ وَالتَّمْرِ فِي أَقَلَّ مِنْ خَمْسَةِ أَوْسُقٍ", "فَإِذَا بَلَغَتْهَا فَفِيهَا شَاةٌ جَذَعَةٌ أَوْ ثَنِيَّةٌ", "وَتُؤَدَّى مِنْ جُلِّ عَيْشِ أَهْلِ ذَلِكَ البَلَدِ"])
+SOURCES = sources("chapitres 26 et 27", ["فَإِذَا بَلَغَتْهَا فَفِيهَا شَاةٌ جَذَعَةٌ أَوْ ثَنِيَّةٌ", "وَتُؤَدَّى مِنْ جُلِّ عَيْشِ أَهْلِ ذَلِكَ البَلَدِ"])
 RELECTEUR = '''- **À vérifier en priorité** : la zakat de la fin du jeûne en argent. Le livre parle de nourriture. La leçon dit qu'il existe plusieurs avis et renvoie à la mosquée.
-- « Entre deux et trois kilos » et « plusieurs centaines de kilos » (cinq charges, environ 650 kilos) sont des équivalents d'aujourd'hui, ajoutés par nous.
+- « Entre deux et trois kilos » est un équivalent d'aujourd'hui, ajouté par nous.
 - « Prépare ton don quelques jours avant » n'est pas dans le livre.
-- La part à donner sur une récolte (un dixième, ou un vingtième si l'on arrose soi-même) n'est pas dans ce chapitre : la leçon ne la dit pas. Faut-il l'ajouter ?
-- Les tableaux complets des chameaux, des vaches et des moutons ne sont pas repris : la leçon donne seulement le premier nombre.
+- Les tableaux des chameaux, des vaches et des moutons sont résumés à l'écran : les premiers nombres seulement.
 - Le livre cite aussi l'esclave pour la zakat de la fin du jeûne : la leçon ne le dit pas.''' + REGLES

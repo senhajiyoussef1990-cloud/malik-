@@ -7,7 +7,7 @@ permissions:
   contents: write
   actions: read
 concurrency: { group: islam-voix, cancel-in-progress: true }
-env: { REPRENDRE: "53227194224" }      # fabrication interrompue dont on garde les sons ; vide : rien à reprendre
+env: { REPRENDRE: "" }      # fabrication interrompue dont on garde les sons ; vide : rien à reprendre
 jobs:
   reprendre:
     runs-on: ubuntu-22.04
