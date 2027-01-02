@@ -96,6 +96,164 @@
   "entendu": "Bienvenue dans cette 30 et 1e leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Le pèlerin a tourné autour de la Ka'ba, et il a marché entre Safa et Marwa. Maintenant viennent les grands jours, pour اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.562,
+    "d": 0.2
+   },
+   {
+    "mot": "tourné",
+    "t": 0.802,
+    "d": 0.2
+   },
+   {
+    "mot": "autour",
+    "t": 1.122,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.522,
+    "d": 0.2
+   },
+   {
+    "mot": "Ka'",
+    "t": 1.772,
+    "d": 0.2
+   },
+   {
+    "mot": "ba,",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.642,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.762,
+    "d": 0.2
+   },
+   {
+    "mot": "marché",
+    "t": 2.822,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 3.162,
+    "d": 0.2
+   },
+   {
+    "mot": "Safa",
+    "t": 3.412,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.962,
+    "d": 0.2
+   },
+   {
+    "mot": "Marwa.",
+    "t": 4.212,
+    "d": 0.2
+   },
+   {
+    "mot": "Maintenant",
+    "t": 5.022,
+    "d": 0.2
+   },
+   {
+    "mot": "viennent",
+    "t": 5.442,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.822,
+    "d": 0.2
+   },
+   {
+    "mot": "grands",
+    "t": 6.002,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 6.182,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 6.482,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 7.189,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 7.741,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 8.576,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    171325
+   ],
+   [
+    true,
+    172525,
+    184583
+   ],
+   [
+    true,
+    185783,
+    225877
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.412,
+  "entendu": "Le pèlerin a tourné autour de la caba et il a marché entre Saffa et Maroua. Maintenant viennent les grands jours pour.. Allah subhanahu wa ta'al."
+ },
+ {
   "id": "t01p1",
   "scene": 1,
   "texte": "Suivons-le, étape par étape.",
@@ -377,6 +535,94 @@
   "liaisons_absentes": [],
   "duree": 0.498,
   "entendu": "C'est..."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.044,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.264,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 2.624,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.904,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.044,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.204,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 4.364,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.584,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 4.764,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.964,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerinage.",
+    "t": 5.104,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139769
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.824,
+  "entendu": "Deuxième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage."
  },
  {
   "id": "t03p1",
@@ -903,6 +1149,104 @@
   "liaisons_absentes": [],
   "duree": 6.45,
   "entendu": "Puis, on part vers Mouss d'Alifa. Là, on fait les prières du soir, on dort et on prit l'aube."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Le dixième jour est le jour de la fête, et il est bien rempli.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.481,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "dixième",
+    "t": 1.661,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 2.061,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.401,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.681,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 2.781,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.981,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.141,
+    "d": 0.2
+   },
+   {
+    "mot": "fête,",
+    "t": 3.261,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.621,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.081,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.201,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 4.301,
+    "d": 0.2
+   },
+   {
+    "mot": "rempli.",
+    "t": 4.501,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118099
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.921,
+  "entendu": "Troisième partie. Le dixième jour est le jour de la fête et il est bien rempli."
  },
  {
   "id": "t05p1",
@@ -1584,6 +1928,292 @@
   "liaisons_absentes": [],
   "duree": 2.624,
   "entendu": "Celui qui est pressé peut partir après deux jours."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.212,
+    "d": 0.2
+   },
+   {
+    "mot": "rentrer",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.852,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin",
+    "t": 1.932,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 2.432,
+    "d": 0.2
+   },
+   {
+    "mot": "derniers",
+    "t": 2.712,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 3.152,
+    "d": 0.2
+   },
+   {
+    "mot": "autour",
+    "t": 3.312,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.572,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.732,
+    "d": 0.2
+   },
+   {
+    "mot": "Ka'",
+    "t": 3.982,
+    "d": 0.2
+   },
+   {
+    "mot": "ba.",
+    "t": 4.232,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 4.872,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.912,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.032,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 5.172,
+    "d": 0.2
+   },
+   {
+    "mot": "revoir.",
+    "t": 5.272,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138052
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.752,
+  "entendu": "Avant de rentrer chez lui, le pêlerin fait sept derniers tours autour de la caba. C'est un au revoir."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Et la visite, العُمْرَة ? Elle est beaucoup plus simple. On se met en état de pèlerin, on fait les sept tours, puis Safa et Marwa.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.51,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.37,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.61,
+    "d": 0.2
+   },
+   {
+    "mot": "visite,",
+    "t": 1.73,
+    "d": 0.2
+   },
+   {
+    "mot": "العُمْرَة",
+    "t": 2.657,
+    "d": 0.2
+   },
+   {
+    "mot": "Elle",
+    "t": 3.668,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.828,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup",
+    "t": 3.928,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 4.168,
+    "d": 0.2
+   },
+   {
+    "mot": "simple.",
+    "t": 4.408,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 5.488,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 5.828,
+    "d": 0.2
+   },
+   {
+    "mot": "met",
+    "t": 5.968,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 6.108,
+    "d": 0.2
+   },
+   {
+    "mot": "état",
+    "t": 6.228,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.508,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin,",
+    "t": 6.758,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 7.528,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 7.708,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 7.848,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 7.968,
+    "d": 0.2
+   },
+   {
+    "mot": "tours,",
+    "t": 8.208,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 9.088,
+    "d": 0.2
+   },
+   {
+    "mot": "Safa",
+    "t": 9.208,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 9.768,
+    "d": 0.2
+   },
+   {
+    "mot": "Marwa.",
+    "t": 10.018,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56557
+   ],
+   [
+    true,
+    63757,
+    80822
+   ],
+   [
+    false,
+    88022,
+    253486
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 10.562,
+  "entendu": "quatrième partie. Et la visite, elle est beaucoup plus simple. On se met en état de Pelerin, on fait les sept tours, puis Safa et Marois."
  },
  {
   "id": "t08p1",
@@ -2454,6 +3084,712 @@
   "entendu": "Tu répars ensuite au choix, je n'ai trois jours, nourrir si pauvre ou offrir un mouton."
  },
  {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Le grand voyage et le petit, peut-on les faire ensemble ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage",
+    "t": 0.433,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.833,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.173,
+    "d": 0.2
+   },
+   {
+    "mot": "petit,",
+    "t": 1.293,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.973,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.213,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.353,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 2.453,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble",
+    "t": 2.633,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77467
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.228,
+  "entendu": "Le grand voyage et le petit, peut-on les faire ensemble ?"
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Dans l'école malikite, le mieux est de faire le grand pèlerinage seul.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 0.265,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite,",
+    "t": 0.515,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.505,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux",
+    "t": 1.705,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.925,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.145,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 2.245,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.445,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 2.645,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerinage",
+    "t": 2.885,
+    "d": 0.2
+   },
+   {
+    "mot": "seul.",
+    "t": 3.465,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93709
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.905,
+  "entendu": "Dans l'école maliquite, le mieux est de faire le grand pèlerinage seul."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Mais on peut aussi faire les deux dans le même voyage. On offre alors une bête.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.2,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.3,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.44,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.74,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.94,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.08,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.28,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.44,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.58,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 1.76,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.9,
+    "d": 0.2
+   },
+   {
+    "mot": "offre",
+    "t": 3.18,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 3.46,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.6,
+    "d": 0.2
+   },
+   {
+    "mot": "bête.",
+    "t": 3.82,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101284
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.22,
+  "entendu": "mais on peut aussi faire les deux dans le même voyage. On offre alors une bête."
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Celui qui n'a pas de bête jeûne dix jours : trois pendant le pèlerinage, et sept après son retour.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.542,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.602,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.722,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 1.142,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 1.522,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 1.822,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.022,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerinage,",
+    "t": 3.202,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 4.302,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.542,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.782,
+    "d": 0.2
+   },
+   {
+    "mot": "retour.",
+    "t": 5.002,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135468
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.644,
+  "entendu": "Celui qui n'a pas de bête jeûne dix jours, trois pendant le pèlerinage et sept après son retour."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Le pèlerin a chassé quand même ? Il doit réparer, avec une bête semblable.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.722,
+    "d": 0.2
+   },
+   {
+    "mot": "chassé",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.562,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "réparer,",
+    "t": 2.682,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.342,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 3.902,
+    "d": 0.2
+   },
+   {
+    "mot": "semblable.",
+    "t": 4.142,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    115237
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.802,
+  "entendu": "le pêlerin a chassé quand même, il doit réparer avec une bête semblable."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Ou bien il nourrit des pauvres, ou il jeûne. Mais il peut se défendre contre un animal dangereux, comme un serpent ou un scorpion.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ou",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.385,
+    "d": 0.2
+   },
+   {
+    "mot": "nourrit",
+    "t": 0.585,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.945,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres,",
+    "t": 1.065,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.625,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.085,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne.",
+    "t": 2.265,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 3.225,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.665,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.825,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.005,
+    "d": 0.2
+   },
+   {
+    "mot": "défendre",
+    "t": 4.165,
+    "d": 0.2
+   },
+   {
+    "mot": "contre",
+    "t": 4.685,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.945,
+    "d": 0.2
+   },
+   {
+    "mot": "animal",
+    "t": 5.125,
+    "d": 0.2
+   },
+   {
+    "mot": "dangereux,",
+    "t": 5.485,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 6.285,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.885,
+    "d": 0.2
+   },
+   {
+    "mot": "serpent",
+    "t": 7.065,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 7.445,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 7.865,
+    "d": 0.2
+   },
+   {
+    "mot": "scorpion.",
+    "t": 7.965,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    207004
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.625,
+  "entendu": "ou bien il nourrit des pauvres, ou il jeune, mais il peut se défendre contre un animal dangereux, comme un serpent ou un scorpion."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Et rappelle-toi : la visite, العُمْرَة, est une sunna très recommandée, au moins une fois dans la vie.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "rappelle",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.287,
+    "d": 0.2
+   },
+   {
+    "mot": "visite,",
+    "t": 1.427,
+    "d": 0.2
+   },
+   {
+    "mot": "العُمْرَة",
+    "t": 2.375,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.386,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.524,
+    "d": 0.2
+   },
+   {
+    "mot": "sunna",
+    "t": 3.774,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 4.104,
+    "d": 0.2
+   },
+   {
+    "mot": "recommandée,",
+    "t": 4.424,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 5.364,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 5.544,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.784,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 6.024,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 6.264,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.424,
+    "d": 0.2
+   },
+   {
+    "mot": "vie.",
+    "t": 6.544,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49805
+   ],
+   [
+    true,
+    57005,
+    74070
+   ],
+   [
+    false,
+    81270,
+    163765
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.824,
+  "entendu": "et rappelle-toi, la visite à l'Homera est une Suna très recommandée au moins une fois dans la vie."
+ },
+ {
   "id": "t15p0",
   "scene": 15,
   "texte": "Sur le chemin du retour, il dit une très belle phrase. Écoute.",
@@ -3213,850 +4549,6 @@
   "entendu": "et écrit une chose que tu aimerais demander à Dieu là-bas."
  },
  {
-  "id": "t17p4",
-  "scene": 17,
-  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 2.0,
-  "mots": [
-   {
-    "mot": "Merci",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "attention,",
-    "t": 0.672,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "soin",
-    "t": 1.871,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.192,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "السَّلَامُ",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْكُمْ",
-    "t": 3.583,
-    "d": 0.2
-   },
-   {
-    "mot": "وَرَحْمَةُ",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "وَبَرَكَاتُهُ",
-    "t": 5.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65398
-   ],
-   [
-    true,
-    72598,
-    139513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.813,
-  "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t01p0",
-  "scene": 1,
-  "texte": "Le pèlerin a tourné autour de la Ka'ba, et il a marché entre Safa et Marwa. Maintenant viennent les grands jours, pour اللَّه, سُبْحَانَهُ وَتَعَالَى.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 0.182,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.562,
-    "d": 0.2
-   },
-   {
-    "mot": "tourné",
-    "t": 0.802,
-    "d": 0.2
-   },
-   {
-    "mot": "autour",
-    "t": 1.122,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.362,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.522,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 1.772,
-    "d": 0.2
-   },
-   {
-    "mot": "ba,",
-    "t": 2.022,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.022,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.642,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.762,
-    "d": 0.2
-   },
-   {
-    "mot": "marché",
-    "t": 2.822,
-    "d": 0.2
-   },
-   {
-    "mot": "entre",
-    "t": 3.162,
-    "d": 0.2
-   },
-   {
-    "mot": "Safa",
-    "t": 3.412,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.962,
-    "d": 0.2
-   },
-   {
-    "mot": "Marwa.",
-    "t": 4.212,
-    "d": 0.2
-   },
-   {
-    "mot": "Maintenant",
-    "t": 5.022,
-    "d": 0.2
-   },
-   {
-    "mot": "viennent",
-    "t": 5.442,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 5.822,
-    "d": 0.2
-   },
-   {
-    "mot": "grands",
-    "t": 6.002,
-    "d": 0.2
-   },
-   {
-    "mot": "jours,",
-    "t": 6.182,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 6.482,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّه",
-    "t": 7.189,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 7.741,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 8.576,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    171325
-   ],
-   [
-    true,
-    172525,
-    184583
-   ],
-   [
-    true,
-    185783,
-    225877
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 9.412,
-  "entendu": "Le pèlerin a tourné autour de la caba et il a marché entre Saffa et Maroua. Maintenant viennent les grands jours pour.. Allah subhanahu wa ta'al."
- },
- {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Le pèlerin a chassé quand même ? Il doit réparer, avec une bête semblable.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 0.25,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.722,
-    "d": 0.2
-   },
-   {
-    "mot": "chassé",
-    "t": 0.862,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 1.362,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 1.562,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.382,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 2.482,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer,",
-    "t": 2.682,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.342,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.642,
-    "d": 0.2
-   },
-   {
-    "mot": "bête",
-    "t": 3.902,
-    "d": 0.2
-   },
-   {
-    "mot": "semblable.",
-    "t": 4.142,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    115237
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.802,
-  "entendu": "le pêlerin a chassé quand même, il doit réparer avec une bête semblable."
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Dans l'école malikite, le mieux est de faire le grand pèlerinage seul.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.145,
-    "d": 0.2
-   },
-   {
-    "mot": "école",
-    "t": 0.265,
-    "d": 0.2
-   },
-   {
-    "mot": "malikite,",
-    "t": 0.515,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.505,
-    "d": 0.2
-   },
-   {
-    "mot": "mieux",
-    "t": 1.705,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.925,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.145,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 2.245,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.445,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 2.645,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerinage",
-    "t": 2.885,
-    "d": 0.2
-   },
-   {
-    "mot": "seul.",
-    "t": 3.465,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    93709
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.905,
-  "entendu": "Dans l'école maliquite, le mieux est de faire le grand pèlerinage seul."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Le grand voyage et le petit, peut-on les faire ensemble ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 0.153,
-    "d": 0.2
-   },
-   {
-    "mot": "voyage",
-    "t": 0.433,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.833,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.173,
-    "d": 0.2
-   },
-   {
-    "mot": "petit,",
-    "t": 1.293,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 1.973,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.213,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.353,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 2.453,
-    "d": 0.2
-   },
-   {
-    "mot": "ensemble",
-    "t": 2.633,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    77467
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.228,
-  "entendu": "Le grand voyage et le petit, peut-on les faire ensemble ?"
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Avant de rentrer chez lui, le pèlerin fait sept derniers tours autour de la Ka'ba. C'est un au revoir.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Avant",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.212,
-    "d": 0.2
-   },
-   {
-    "mot": "rentrer",
-    "t": 0.412,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 0.712,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 0.892,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.852,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 1.932,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "sept",
-    "t": 2.432,
-    "d": 0.2
-   },
-   {
-    "mot": "derniers",
-    "t": 2.712,
-    "d": 0.2
-   },
-   {
-    "mot": "tours",
-    "t": 3.152,
-    "d": 0.2
-   },
-   {
-    "mot": "autour",
-    "t": 3.312,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.572,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.732,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 3.982,
-    "d": 0.2
-   },
-   {
-    "mot": "ba.",
-    "t": 4.232,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 4.872,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.912,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 5.032,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 5.172,
-    "d": 0.2
-   },
-   {
-    "mot": "revoir.",
-    "t": 5.272,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    138052
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.752,
-  "entendu": "Avant de rentrer chez lui, le pêlerin fait sept derniers tours autour de la caba. C'est un au revoir."
- },
- {
-  "id": "t14p0",
-  "scene": 14,
-  "texte": "Et rappelle-toi : la visite, العُمْرَة, est une sunna très recommandée, au moins une fois dans la vie.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "rappelle",
-    "t": 0.147,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 0.427,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.287,
-    "d": 0.2
-   },
-   {
-    "mot": "visite,",
-    "t": 1.427,
-    "d": 0.2
-   },
-   {
-    "mot": "العُمْرَة",
-    "t": 2.375,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.386,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.524,
-    "d": 0.2
-   },
-   {
-    "mot": "sunna",
-    "t": 3.774,
-    "d": 0.2
-   },
-   {
-    "mot": "très",
-    "t": 4.104,
-    "d": 0.2
-   },
-   {
-    "mot": "recommandée,",
-    "t": 4.424,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 5.364,
-    "d": 0.2
-   },
-   {
-    "mot": "moins",
-    "t": 5.544,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 5.784,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 6.024,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 6.264,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 6.424,
-    "d": 0.2
-   },
-   {
-    "mot": "vie.",
-    "t": 6.544,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    49805
-   ],
-   [
-    true,
-    57005,
-    74070
-   ],
-   [
-    false,
-    81270,
-    163765
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.824,
-  "entendu": "et rappelle-toi, la visite à l'Homera est une Suna très recommandée au moins une fois dans la vie."
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Celui qui n'a pas de bête jeûne dix jours : trois pendant le pèlerinage, et sept après son retour.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Celui",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.362,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.542,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.602,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.722,
-    "d": 0.2
-   },
-   {
-    "mot": "bête",
-    "t": 0.862,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne",
-    "t": 1.142,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 1.522,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 1.822,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 2.482,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 2.742,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.022,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerinage,",
-    "t": 3.202,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.882,
-    "d": 0.2
-   },
-   {
-    "mot": "sept",
-    "t": 4.302,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 4.542,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 4.782,
-    "d": 0.2
-   },
-   {
-    "mot": "retour.",
-    "t": 5.002,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    135468
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.644,
-  "entendu": "Celui qui n'a pas de bête jeûne dix jours, trois pendant le pèlerinage et sept après son retour."
- },
- {
   "id": "t17p3",
   "scene": 17,
   "texte": "Dans la leçon trente-deux, nous parlerons du sacrifice, et de la viande que l'on peut manger.",
@@ -4165,177 +4657,79 @@
   "entendu": "Dans la leçon 32, nous parlerons du sacrifice et de la viande que l'on peut manger."
  },
  {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage.",
-  "silence": 0.6,
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Deuxième",
-    "t": 0.044,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.484,
-    "d": 0.2
-   },
-   {
-    "mot": "Voici",
-    "t": 1.884,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.264,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 2.404,
-    "d": 0.2
-   },
-   {
-    "mot": "voyage.",
-    "t": 2.624,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.904,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 4.044,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 4.204,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 4.364,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.584,
-    "d": 0.2
-   },
-   {
-    "mot": "mois",
-    "t": 4.764,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.964,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerinage.",
-    "t": 5.104,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    139769
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.824,
-  "entendu": "Deuxième partie. Voici le grand voyage. Il se fait pendant le mois du pèlerinage."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Le dixième jour est le jour de la fête, et il est bien rempli.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
+    "mot": "Merci",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "partie.",
-    "t": 0.481,
+    "mot": "pour",
+    "t": 0.311,
     "d": 0.2
    },
    {
-    "mot": "Le",
-    "t": 1.561,
+    "mot": "ton",
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "dixième",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 2.061,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.401,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.681,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 2.781,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.981,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.141,
-    "d": 0.2
-   },
-   {
-    "mot": "fête,",
-    "t": 3.261,
+    "mot": "attention,",
+    "t": 0.672,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.621,
+    "t": 1.092,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 4.081,
+    "mot": "prends",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 4.201,
+    "mot": "soin",
+    "t": 1.871,
     "d": 0.2
    },
    {
-    "mot": "bien",
-    "t": 4.301,
+    "mot": "de",
+    "t": 2.192,
     "d": 0.2
    },
    {
-    "mot": "rempli.",
-    "t": 4.501,
+    "mot": "toi.",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 3.025,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -4343,109 +4737,16 @@
    [
     false,
     0,
-    118099
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.921,
-  "entendu": "Troisième partie. Le dixième jour est le jour de la fête et il est bien rempli."
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Mais on peut aussi faire les deux dans le même voyage. On offre alors une bête.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.2,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.3,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 0.44,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 0.74,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.94,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.08,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.28,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.44,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 1.58,
-    "d": 0.2
-   },
-   {
-    "mot": "voyage.",
-    "t": 1.76,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 2.9,
-    "d": 0.2
-   },
-   {
-    "mot": "offre",
-    "t": 3.18,
-    "d": 0.2
-   },
-   {
-    "mot": "alors",
-    "t": 3.46,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.6,
-    "d": 0.2
-   },
-   {
-    "mot": "bête.",
-    "t": 3.82,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
+    65398
+   ],
    [
-    false,
-    0,
-    101284
+    true,
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.22,
-  "entendu": "mais on peut aussi faire les deux dans le même voyage. On offre alors une bête."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

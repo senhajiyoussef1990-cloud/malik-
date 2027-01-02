@@ -229,6 +229,119 @@
   "entendu": "Un simple bonjour peut être une prière. Le salut des musulmans demande à Allah subhanahu wa ta'al. La paix pour l'autre."
  },
  {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Aujourd'hui, tu apprends à saluer, à entrer chez les gens avec respect, et à te souvenir de Dieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.189,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.509,
+    "d": 0.2
+   },
+   {
+    "mot": "apprends",
+    "t": 0.649,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.089,
+    "d": 0.2
+   },
+   {
+    "mot": "saluer,",
+    "t": 1.109,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.309,
+    "d": 0.2
+   },
+   {
+    "mot": "entrer",
+    "t": 2.329,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 2.829,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.969,
+    "d": 0.2
+   },
+   {
+    "mot": "gens",
+    "t": 3.129,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.309,
+    "d": 0.2
+   },
+   {
+    "mot": "respect,",
+    "t": 3.509,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.009,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.709,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 4.789,
+    "d": 0.2
+   },
+   {
+    "mot": "souvenir",
+    "t": 4.929,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.229,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 5.449,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139907
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.829,
+  "entendu": "Aujourd'hui tu apprends à saluer, à entrer chez les gens avec respect et à te souvenir de Dieu."
+ },
+ {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -1383,6 +1496,277 @@
   "entendu": "Se serrer la main est une belle habitude."
  },
  {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Une personne juive ou chrétienne n'est pas saluée en premier avec cette phrase-là. Si elle te salue ainsi, tu réponds : sur toi aussi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "juive",
+    "t": 0.408,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 0.888,
+    "d": 0.2
+   },
+   {
+    "mot": "chrétienne",
+    "t": 0.988,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.508,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.548,
+    "d": 0.2
+   },
+   {
+    "mot": "saluée",
+    "t": 1.708,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.048,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 2.128,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.428,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.608,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 2.808,
+    "d": 0.2
+   },
+   {
+    "mot": "là.",
+    "t": 3.068,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 3.908,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 4.028,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 4.108,
+    "d": 0.2
+   },
+   {
+    "mot": "salue",
+    "t": 4.248,
+    "d": 0.2
+   },
+   {
+    "mot": "ainsi,",
+    "t": 4.588,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.208,
+    "d": 0.2
+   },
+   {
+    "mot": "réponds",
+    "t": 5.248,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 5.888,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 6.168,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 6.448,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    169923
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.08,
+  "entendu": "Une personne juive ou chrétienne n'est pas saluée en premier avec cette phrase-là. Si elle te salue ainsi, tu réponds. Sur toi aussi."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Certains savants permettent de commencer. Et bien sûr, on reste toujours poli : on dit bonjour à sa famille et à ses voisins.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Certains",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 0.457,
+    "d": 0.2
+   },
+   {
+    "mot": "permettent",
+    "t": 0.737,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.157,
+    "d": 0.2
+   },
+   {
+    "mot": "commencer.",
+    "t": 1.237,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.317,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 2.557,
+    "d": 0.2
+   },
+   {
+    "mot": "sûr,",
+    "t": 2.697,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.377,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 3.437,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours",
+    "t": 3.677,
+    "d": 0.2
+   },
+   {
+    "mot": "poli",
+    "t": 3.927,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 5.057,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 5.117,
+    "d": 0.2
+   },
+   {
+    "mot": "bonjour",
+    "t": 5.277,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.677,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 5.797,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 5.917,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.317,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.617,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 6.737,
+    "d": 0.2
+   },
+   {
+    "mot": "voisins.",
+    "t": 6.837,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    176569
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.357,
+  "entendu": "Certains savants permettent de commencer. Et bien sûr, on reste toujours poli. On dit bonjour à sa famille et à ses voisins."
+ },
+ {
   "id": "t07p0",
   "scene": 7,
   "texte": "Quatrième partie. Tu arrives chez quelqu'un. Tu n'entres pas directement.",
@@ -2055,6 +2439,89 @@
   "entendu": "Elle pourrait croire que l'on parle d'elle, et cela fait de la peine."
  },
  {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Se souvenir de Dieu. Il y a deux mots à connaître.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "Se",
+    "t": 0.708,
+    "d": 0.2
+   },
+   {
+    "mot": "souvenir",
+    "t": 1.438,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.798,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 2.058,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.798,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.078,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.178,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.258,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 3.438,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.598,
+    "d": 0.2
+   },
+   {
+    "mot": "connaître.",
+    "t": 3.738,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103009
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.292,
+  "entendu": "Cinquième partie, ce souvenir de Dieu, il y a deux mots à connaître."
+ },
+ {
   "id": "t10p1",
   "scene": 10,
   "texte": "Se souvenir de Dieu, c'est الذِّكْر.",
@@ -2466,6 +2933,71 @@
   "liaisons_absentes": [],
   "duree": 8.62,
   "entendu": "Mais il y a mieux. Ce souvenir de lui, au moment d'agir, tu allais mentir, tu penses à lui et tu te tais. Voilà le plus beau souvenir."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Le matin et le soir, on dit à Dieu :",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "matin",
+    "t": 0.24,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.46,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.64,
+    "d": 0.2
+   },
+   {
+    "mot": "soir,",
+    "t": 0.72,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.36,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 1.46,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.6,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.7,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49429
+   ]
+  ],
+  "liaisons_absentes": [
+   "dit‿à"
+  ],
+  "duree": 2.06,
+  "entendu": "Le matin et le soir, on dit à Dieu."
  },
  {
   "id": "t12p1",
@@ -3714,6 +4246,124 @@
   "entendu": "et prend des nouvelles d'une personne malade."
  },
  {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon quarante-cinq, tu apprendras d'autres petites prières, et les règles de la mosquée et du voyage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.121,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante",
+    "t": 0.511,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.761,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.621,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendras",
+    "t": 1.701,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 2.261,
+    "d": 0.2
+   },
+   {
+    "mot": "petites",
+    "t": 2.361,
+    "d": 0.2
+   },
+   {
+    "mot": "prières,",
+    "t": 2.721,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.361,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.741,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 3.861,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.181,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.281,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 4.381,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.861,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.101,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 5.221,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139699
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.821,
+  "entendu": "Dans la leçon 45, tu apprendras d'autres petites prières et les règles de la mosquée et du voyage."
+ },
+ {
   "id": "t15p4",
   "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -3805,394 +4455,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "Certains savants permettent de commencer. Et bien sûr, on reste toujours poli : on dit bonjour à sa famille et à ses voisins.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Certains",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "savants",
-    "t": 0.457,
-    "d": 0.2
-   },
-   {
-    "mot": "permettent",
-    "t": 0.737,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.157,
-    "d": 0.2
-   },
-   {
-    "mot": "commencer.",
-    "t": 1.237,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 2.317,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 2.557,
-    "d": 0.2
-   },
-   {
-    "mot": "sûr,",
-    "t": 2.697,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.377,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 3.437,
-    "d": 0.2
-   },
-   {
-    "mot": "toujours",
-    "t": 3.677,
-    "d": 0.2
-   },
-   {
-    "mot": "poli",
-    "t": 3.927,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 5.057,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 5.117,
-    "d": 0.2
-   },
-   {
-    "mot": "bonjour",
-    "t": 5.277,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.677,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 5.797,
-    "d": 0.2
-   },
-   {
-    "mot": "famille",
-    "t": 5.917,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 6.317,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 6.617,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 6.737,
-    "d": 0.2
-   },
-   {
-    "mot": "voisins.",
-    "t": 6.837,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    176569
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.357,
-  "entendu": "Certains savants permettent de commencer. Et bien sûr, on reste toujours poli. On dit bonjour à sa famille et à ses voisins."
- },
- {
-  "id": "t01p1",
-  "scene": 1,
-  "texte": "Aujourd'hui, tu apprends à saluer, à entrer chez les gens avec respect, et à te souvenir de Dieu.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Aujourd'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "hui,",
-    "t": 0.189,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.509,
-    "d": 0.2
-   },
-   {
-    "mot": "apprends",
-    "t": 0.649,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.089,
-    "d": 0.2
-   },
-   {
-    "mot": "saluer,",
-    "t": 1.109,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.309,
-    "d": 0.2
-   },
-   {
-    "mot": "entrer",
-    "t": 2.329,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 2.829,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.969,
-    "d": 0.2
-   },
-   {
-    "mot": "gens",
-    "t": 3.129,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.309,
-    "d": 0.2
-   },
-   {
-    "mot": "respect,",
-    "t": 3.509,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.009,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.709,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 4.789,
-    "d": 0.2
-   },
-   {
-    "mot": "souvenir",
-    "t": 4.929,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.229,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 5.449,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    139907
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.829,
-  "entendu": "Aujourd'hui tu apprends à saluer, à entrer chez les gens avec respect et à te souvenir de Dieu."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Cinquième partie. Se souvenir de Dieu. Il y a deux mots à connaître.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "Se",
-    "t": 0.708,
-    "d": 0.2
-   },
-   {
-    "mot": "souvenir",
-    "t": 1.438,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.798,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 2.058,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.798,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 3.078,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 3.178,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 3.258,
-    "d": 0.2
-   },
-   {
-    "mot": "mots",
-    "t": 3.438,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.598,
-    "d": 0.2
-   },
-   {
-    "mot": "connaître.",
-    "t": 3.738,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    103009
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.292,
-  "entendu": "Cinquième partie, ce souvenir de Dieu, il y a deux mots à connaître."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Le matin et le soir, on dit à Dieu :",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "matin",
-    "t": 0.24,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.46,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.64,
-    "d": 0.2
-   },
-   {
-    "mot": "soir,",
-    "t": 0.72,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.36,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.46,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.6,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 1.7,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    49429
-   ]
-  ],
-  "liaisons_absentes": [
-   "dit‿à"
-  ],
-  "duree": 2.06,
-  "entendu": "Le matin et le soir, on dit à Dieu."
  }
 ]

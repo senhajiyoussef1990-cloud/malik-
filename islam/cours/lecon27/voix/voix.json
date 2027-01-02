@@ -1667,6 +1667,59 @@
   "entendu": "la seconde, avoir des rapports entre époux, même la nuit."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Tu tombes malade ? Tu rentres chez toi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tombes",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "malade",
+    "t": 0.363,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.283,
+    "d": 0.2
+   },
+   {
+    "mot": "rentres",
+    "t": 1.343,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 1.683,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 1.843,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54491
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.27,
+  "entendu": "Tu tombes malade ? Tu rentres chez toi."
+ },
+ {
   "id": "t08p1",
   "scene": 8,
   "texte": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
@@ -2210,6 +2263,84 @@
   "entendu": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose."
  },
  {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Tu te rappelles ? En islam, la journée commence le soir.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.27,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 1.31,
+    "d": 0.2
+   },
+   {
+    "mot": "rappelles",
+    "t": 1.43,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "islam,",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.13,
+    "d": 0.2
+   },
+   {
+    "mot": "journée",
+    "t": 3.25,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 3.51,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.93,
+    "d": 0.2
+   },
+   {
+    "mot": "soir.",
+    "t": 4.15,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109691
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.57,
+  "entendu": "Cinquième partie, tu te rappelles, en Islam, la journée commence le soir."
+ },
+ {
   "id": "t10p1",
   "scene": 10,
   "texte": "On entre donc à la mosquée avant le coucher du soleil.",
@@ -2497,6 +2628,147 @@
   "liaisons_absentes": [],
   "duree": 6.384,
   "entendu": "Si la retraite finit la veille de la fête, on dort à la mosquée et on part le matin à la prière de la fête."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "L'imam de la mosquée peut faire cette retraite, lui aussi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.152,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.452,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.592,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.172,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 1.332,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.592,
+    "d": 0.2
+   },
+   {
+    "mot": "retraite,",
+    "t": 1.772,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.512,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 2.812,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77567
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.232,
+  "entendu": "L'imam de la mosquée peut faire cette retraite, lui aussi."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Et même un mariage peut être conclu pendant ces jours.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.042,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 1.262,
+    "d": 0.2
+   },
+   {
+    "mot": "conclu",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 1.882,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 2.062,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 2.302,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66291
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.762,
+  "entendu": "Et même un mariage peut être conclu pendant ses jours."
  },
  {
   "id": "t12p0",
@@ -3044,6 +3316,139 @@
   "entendu": "et cherche une mosquée qui accueille les retraites, près de chez toi."
  },
  {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Dans la leçon vingt-huit, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.557,
+    "d": 0.2
+   },
+   {
+    "mot": "huit,",
+    "t": 0.807,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.567,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 1.747,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.067,
+    "d": 0.2
+   },
+   {
+    "mot": "zakat",
+    "t": 2.167,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.047,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 3.387,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.687,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.847,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.947,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.067,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.127,
+    "d": 0.2
+   },
+   {
+    "mot": "possède,",
+    "t": 4.187,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.747,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 5.087,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.287,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.467,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 5.587,
+    "d": 0.2
+   },
+   {
+    "mot": "besoin.",
+    "t": 5.687,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    147052
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.127,
+  "entendu": "Dans la leçon 28, nous verrons la Zakat, une part de ce que l'on possède pour ceux qui en ont besoin."
+ },
+ {
   "id": "t13p4",
   "scene": 13,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -3135,204 +3540,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Cinquième partie. Tu te rappelles ? En islam, la journée commence le soir.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.55,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.27,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 1.31,
-    "d": 0.2
-   },
-   {
-    "mot": "rappelles",
-    "t": 1.43,
-    "d": 0.2
-   },
-   {
-    "mot": "En",
-    "t": 2.27,
-    "d": 0.2
-   },
-   {
-    "mot": "islam,",
-    "t": 2.35,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.13,
-    "d": 0.2
-   },
-   {
-    "mot": "journée",
-    "t": 3.25,
-    "d": 0.2
-   },
-   {
-    "mot": "commence",
-    "t": 3.51,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.93,
-    "d": 0.2
-   },
-   {
-    "mot": "soir.",
-    "t": 4.15,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    109691
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.57,
-  "entendu": "Cinquième partie, tu te rappelles, en Islam, la journée commence le soir."
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Et même un mariage peut être conclu pendant ces jours.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.362,
-    "d": 0.2
-   },
-   {
-    "mot": "mariage",
-    "t": 0.502,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 1.042,
-    "d": 0.2
-   },
-   {
-    "mot": "être",
-    "t": 1.262,
-    "d": 0.2
-   },
-   {
-    "mot": "conclu",
-    "t": 1.402,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 1.882,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 2.062,
-    "d": 0.2
-   },
-   {
-    "mot": "jours.",
-    "t": 2.302,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66291
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.762,
-  "entendu": "Et même un mariage peut être conclu pendant ses jours."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Tu tombes malade ? Tu rentres chez toi.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tombes",
-    "t": 0.123,
-    "d": 0.2
-   },
-   {
-    "mot": "malade",
-    "t": 0.363,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.283,
-    "d": 0.2
-   },
-   {
-    "mot": "rentres",
-    "t": 1.343,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 1.683,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 1.843,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    54491
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.27,
-  "entendu": "Tu tombes malade ? Tu rentres chez toi."
  }
 ]

@@ -2853,6 +2853,119 @@
   "entendu": "On le dit à voix basse quand on prit seul et aussi derrière un imam."
  },
  {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "L'imam le dit tout bas, lui aussi. Certains savants pensent qu'il peut le dire à voix haute.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "bas,",
+    "t": 0.952,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.412,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 1.532,
+    "d": 0.2
+   },
+   {
+    "mot": "Certains",
+    "t": 2.852,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 3.272,
+    "d": 0.2
+   },
+   {
+    "mot": "pensent",
+    "t": 3.612,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 4.032,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.092,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 4.152,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.332,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 4.452,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.672,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 4.812,
+    "d": 0.2
+   },
+   {
+    "mot": "haute.",
+    "t": 4.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    132223
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.509,
+  "entendu": "L'Imam le dit tout bas, lui aussi. Certains savants pensent qu'il peut le dire à voix haute."
+ },
+ {
   "id": "t10p5",
   "scene": 10,
   "texte": "À toi, tout bas : آمِينَ.",
@@ -3539,6 +3652,119 @@
   "liaisons_absentes": [],
   "duree": 3.89,
   "entendu": "Ta tête reste dans la ligne du dos, ni levé, ni baissé."
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Et tes bras sont un peu écartés du corps. Le plus important, c'est d'être humble et sincère.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.178,
+    "d": 0.2
+   },
+   {
+    "mot": "bras",
+    "t": 0.258,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 0.898,
+    "d": 0.2
+   },
+   {
+    "mot": "écartés",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.498,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 1.598,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.578,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.598,
+    "d": 0.2
+   },
+   {
+    "mot": "important,",
+    "t": 2.738,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 3.538,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.718,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.798,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 3.878,
+    "d": 0.2
+   },
+   {
+    "mot": "humble",
+    "t": 4.038,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.358,
+    "d": 0.2
+   },
+   {
+    "mot": "sincère.",
+    "t": 4.638,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128227
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.343,
+  "entendu": "Et tes bras sont un peu écartés du corps. Le plus important, c'est d'être humble et sincère."
  },
  {
   "id": "t14p0",
@@ -5468,6 +5694,64 @@
   "entendu": "Entraîne-toi aussi au geste, debout, incliné, puis debout."
  },
  {
+  "id": "t21p3",
+  "scene": 21,
+  "texte": "Dans la leçon treize, nous apprendrons la prosternation.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.342,
+    "d": 0.2
+   },
+   {
+    "mot": "treize,",
+    "t": 0.592,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.482,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendrons",
+    "t": 1.582,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.102,
+    "d": 0.2
+   },
+   {
+    "mot": "prosternation.",
+    "t": 2.242,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    75411
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.142,
+  "entendu": "Dans la leçon 13, nous apprendrons la prosternation."
+ },
+ {
   "id": "t21p4",
   "scene": 21,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -5559,118 +5843,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Et tes bras sont un peu écartés du corps. Le plus important, c'est d'être humble et sincère.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 0.178,
-    "d": 0.2
-   },
-   {
-    "mot": "bras",
-    "t": 0.258,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 0.478,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.738,
-    "d": 0.2
-   },
-   {
-    "mot": "peu",
-    "t": 0.898,
-    "d": 0.2
-   },
-   {
-    "mot": "écartés",
-    "t": 1.078,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 1.498,
-    "d": 0.2
-   },
-   {
-    "mot": "corps.",
-    "t": 1.598,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.578,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.598,
-    "d": 0.2
-   },
-   {
-    "mot": "important,",
-    "t": 2.738,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 3.538,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.718,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.798,
-    "d": 0.2
-   },
-   {
-    "mot": "être",
-    "t": 3.878,
-    "d": 0.2
-   },
-   {
-    "mot": "humble",
-    "t": 4.038,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.358,
-    "d": 0.2
-   },
-   {
-    "mot": "sincère.",
-    "t": 4.638,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    128227
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.343,
-  "entendu": "Et tes bras sont un peu écartés du corps. Le plus important, c'est d'être humble et sincère."
  }
 ]

@@ -632,6 +632,89 @@
   "entendu": "bien le comprendre."
  },
  {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. On peut réciter du Coran, pour demander à Dieu la guérison.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.863,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.003,
+    "d": 0.2
+   },
+   {
+    "mot": "réciter",
+    "t": 2.143,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.543,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran,",
+    "t": 2.793,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.123,
+    "d": 0.2
+   },
+   {
+    "mot": "demander",
+    "t": 3.443,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.823,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 4.023,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.203,
+    "d": 0.2
+   },
+   {
+    "mot": "guérison.",
+    "t": 4.383,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116701
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.863,
+  "entendu": "deuxième partie. On peut réciter du courant pour demander à Dieu la guérison."
+ },
+ {
   "id": "t03p1",
   "scene": 3,
   "texte": "Cela s'appelle الرُّقْيَة.",
@@ -1078,6 +1161,84 @@
   "liaisons_absentes": [],
   "duree": 5.816,
   "entendu": "Mais ne vois pas le mauvais œil partout. Une mauvaise note, c'est souvent une leçon mal apprise."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Et les médicaments ? Se soigner est permis, et même conseillé.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.281,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.321,
+    "d": 0.2
+   },
+   {
+    "mot": "médicaments",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Se",
+    "t": 2.241,
+    "d": 0.2
+   },
+   {
+    "mot": "soigner",
+    "t": 2.541,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.881,
+    "d": 0.2
+   },
+   {
+    "mot": "permis,",
+    "t": 3.081,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.421,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 3.661,
+    "d": 0.2
+   },
+   {
+    "mot": "conseillé.",
+    "t": 3.881,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110419
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.601,
+  "entendu": "Troisième partie, et les médicaments, se soigner est permis et même conseillé."
  },
  {
   "id": "t05p1",
@@ -1863,6 +2024,232 @@
   "entendu": "et personne n'a le droit de te frapper ni de te toucher pour te soigner."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Peut-on porter au cou un petit étui avec des versets du Coran ? Dans l'école malikite, oui.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Peut",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.179,
+    "d": 0.2
+   },
+   {
+    "mot": "porter",
+    "t": 0.299,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.559,
+    "d": 0.2
+   },
+   {
+    "mot": "cou",
+    "t": 0.809,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.939,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 1.099,
+    "d": 0.2
+   },
+   {
+    "mot": "étui",
+    "t": 1.379,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.839,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.079,
+    "d": 0.2
+   },
+   {
+    "mot": "versets",
+    "t": 2.279,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.599,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran",
+    "t": 2.699,
+    "d": 0.2
+   },
+   {
+    "mot": "Dans",
+    "t": 3.639,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.119,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 4.219,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite,",
+    "t": 4.469,
+    "d": 0.2
+   },
+   {
+    "mot": "oui.",
+    "t": 5.119,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128618
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.359,
+  "entendu": "Peut-on porter au coup un petit étui avec des versets du Coran ? Dans l'école maliquite, oui."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "D'autres savants le refusent. Et un porte-bonheur sans Coran, comme un fer à cheval, ne sert à rien.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.802,
+    "d": 0.2
+   },
+   {
+    "mot": "refusent.",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.642,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.062,
+    "d": 0.2
+   },
+   {
+    "mot": "porte",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "bonheur",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.942,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran,",
+    "t": 3.192,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.742,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.942,
+    "d": 0.2
+   },
+   {
+    "mot": "fer",
+    "t": 4.082,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.242,
+    "d": 0.2
+   },
+   {
+    "mot": "cheval,",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.062,
+    "d": 0.2
+   },
+   {
+    "mot": "sert",
+    "t": 5.162,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.362,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 5.502,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    142570
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.94,
+  "entendu": "d'autres savants le refusent, et un porte-bonheur sans courant, comme un fer à cheval, ne sert à rien."
+ },
+ {
   "id": "t09p0",
   "scene": 9,
   "texte": "Une maladie grave se répand dans une ville. Que fait-on ?",
@@ -2122,6 +2509,94 @@
   "entendu": "Ainsi, on protège les autres. Cette règle a plus de mille ans."
  },
  {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. Un chat noir, le chiffre treize : tout cela ne porte pas malheur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.73,
+    "d": 0.2
+   },
+   {
+    "mot": "chat",
+    "t": 1.91,
+    "d": 0.2
+   },
+   {
+    "mot": "noir,",
+    "t": 2.11,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.79,
+    "d": 0.2
+   },
+   {
+    "mot": "chiffre",
+    "t": 2.87,
+    "d": 0.2
+   },
+   {
+    "mot": "treize",
+    "t": 3.12,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 4.09,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 4.21,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.55,
+    "d": 0.2
+   },
+   {
+    "mot": "porte",
+    "t": 4.71,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.97,
+    "d": 0.2
+   },
+   {
+    "mot": "malheur.",
+    "t": 5.29,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141357
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.89,
+  "entendu": "quatrième partie. Un chat noir, le chiffre 13, tout cela ne porte pas malheur."
+ },
+ {
   "id": "t10p1",
   "scene": 10,
   "texte": "Le Prophète, lui, aimait les bonnes paroles, et les jolis noms. Il n'aimait pas les noms laids.",
@@ -2286,6 +2761,114 @@
   "liaisons_absentes": [],
   "duree": 2.791,
   "entendu": "Alors, dis des choses qui donnent du courage."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Les étoiles servent à trouver la direction de la prière, et à connaître l'heure de la nuit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "étoiles",
+    "t": 0.164,
+    "d": 0.2
+   },
+   {
+    "mot": "servent",
+    "t": 0.524,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.864,
+    "d": 0.2
+   },
+   {
+    "mot": "trouver",
+    "t": 0.944,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.204,
+    "d": 0.2
+   },
+   {
+    "mot": "direction",
+    "t": 1.384,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.784,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.944,
+    "d": 0.2
+   },
+   {
+    "mot": "prière,",
+    "t": 2.064,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.644,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.164,
+    "d": 0.2
+   },
+   {
+    "mot": "connaître",
+    "t": 3.244,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.664,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 3.864,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.004,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.144,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 4.264,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110488
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.604,
+  "entendu": "Les étoiles servent à trouver la direction de la prière et à connaître l'heure de la nuit."
  },
  {
   "id": "t11p1",
@@ -3605,6 +4188,124 @@
   "entendu": "et le soir récite les trois dernières sourates."
  },
  {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "La leçon quarante-sept sera la dernière de ce livre. Nous parlerons des rêves, des jeux, et de la science.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante",
+    "t": 0.389,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 0.639,
+    "d": 0.2
+   },
+   {
+    "mot": "sera",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.299,
+    "d": 0.2
+   },
+   {
+    "mot": "dernière",
+    "t": 1.459,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.779,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.999,
+    "d": 0.2
+   },
+   {
+    "mot": "livre.",
+    "t": 2.159,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 2.859,
+    "d": 0.2
+   },
+   {
+    "mot": "parlerons",
+    "t": 2.859,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.299,
+    "d": 0.2
+   },
+   {
+    "mot": "rêves,",
+    "t": 3.439,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.059,
+    "d": 0.2
+   },
+   {
+    "mot": "jeux,",
+    "t": 4.159,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.439,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.879,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.979,
+    "d": 0.2
+   },
+   {
+    "mot": "science.",
+    "t": 5.099,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135325
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.639,
+  "entendu": "La leçon 47 sera la dernière de ce livre. Nous parlerons des rêves, des jeux et de la science."
+ },
+ {
   "id": "t15p4",
   "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -3696,480 +4397,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "D'autres savants le refusent. Et un porte-bonheur sans Coran, comme un fer à cheval, ne sert à rien.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "D'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "autres",
-    "t": 0.202,
-    "d": 0.2
-   },
-   {
-    "mot": "savants",
-    "t": 0.362,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.802,
-    "d": 0.2
-   },
-   {
-    "mot": "refusent.",
-    "t": 0.902,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 1.642,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.062,
-    "d": 0.2
-   },
-   {
-    "mot": "porte",
-    "t": 2.182,
-    "d": 0.2
-   },
-   {
-    "mot": "bonheur",
-    "t": 2.422,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 2.942,
-    "d": 0.2
-   },
-   {
-    "mot": "Coran,",
-    "t": 3.192,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 3.742,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.942,
-    "d": 0.2
-   },
-   {
-    "mot": "fer",
-    "t": 4.082,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.242,
-    "d": 0.2
-   },
-   {
-    "mot": "cheval,",
-    "t": 4.382,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 5.062,
-    "d": 0.2
-   },
-   {
-    "mot": "sert",
-    "t": 5.162,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.362,
-    "d": 0.2
-   },
-   {
-    "mot": "rien.",
-    "t": 5.502,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    142570
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.94,
-  "entendu": "d'autres savants le refusent, et un porte-bonheur sans courant, comme un fer à cheval, ne sert à rien."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
-  "texte": "Les étoiles servent à trouver la direction de la prière, et à connaître l'heure de la nuit.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Les",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "étoiles",
-    "t": 0.164,
-    "d": 0.2
-   },
-   {
-    "mot": "servent",
-    "t": 0.524,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.864,
-    "d": 0.2
-   },
-   {
-    "mot": "trouver",
-    "t": 0.944,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.204,
-    "d": 0.2
-   },
-   {
-    "mot": "direction",
-    "t": 1.384,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.784,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.944,
-    "d": 0.2
-   },
-   {
-    "mot": "prière,",
-    "t": 2.064,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.644,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.164,
-    "d": 0.2
-   },
-   {
-    "mot": "connaître",
-    "t": 3.244,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.664,
-    "d": 0.2
-   },
-   {
-    "mot": "heure",
-    "t": 3.864,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.004,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.144,
-    "d": 0.2
-   },
-   {
-    "mot": "nuit.",
-    "t": 4.264,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    110488
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.604,
-  "entendu": "Les étoiles servent à trouver la direction de la prière et à connaître l'heure de la nuit."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Quatrième partie. Un chat noir, le chiffre treize : tout cela ne porte pas malheur.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.55,
-    "d": 0.2
-   },
-   {
-    "mot": "Un",
-    "t": 1.73,
-    "d": 0.2
-   },
-   {
-    "mot": "chat",
-    "t": 1.91,
-    "d": 0.2
-   },
-   {
-    "mot": "noir,",
-    "t": 2.11,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.79,
-    "d": 0.2
-   },
-   {
-    "mot": "chiffre",
-    "t": 2.87,
-    "d": 0.2
-   },
-   {
-    "mot": "treize",
-    "t": 3.12,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 4.09,
-    "d": 0.2
-   },
-   {
-    "mot": "cela",
-    "t": 4.21,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 4.55,
-    "d": 0.2
-   },
-   {
-    "mot": "porte",
-    "t": 4.71,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 4.97,
-    "d": 0.2
-   },
-   {
-    "mot": "malheur.",
-    "t": 5.29,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    141357
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.89,
-  "entendu": "quatrième partie. Un chat noir, le chiffre 13, tout cela ne porte pas malheur."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Et les médicaments ? Se soigner est permis, et même conseillé.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 1.281,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "médicaments",
-    "t": 1.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Se",
-    "t": 2.241,
-    "d": 0.2
-   },
-   {
-    "mot": "soigner",
-    "t": 2.541,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.881,
-    "d": 0.2
-   },
-   {
-    "mot": "permis,",
-    "t": 3.081,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.421,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 3.661,
-    "d": 0.2
-   },
-   {
-    "mot": "conseillé.",
-    "t": 3.881,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    110419
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.601,
-  "entendu": "Troisième partie, et les médicaments, se soigner est permis et même conseillé."
- },
- {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. On peut réciter du Coran, pour demander à Dieu la guérison.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.483,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.863,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 2.003,
-    "d": 0.2
-   },
-   {
-    "mot": "réciter",
-    "t": 2.143,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.543,
-    "d": 0.2
-   },
-   {
-    "mot": "Coran,",
-    "t": 2.793,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.123,
-    "d": 0.2
-   },
-   {
-    "mot": "demander",
-    "t": 3.443,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.823,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 4.023,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.203,
-    "d": 0.2
-   },
-   {
-    "mot": "guérison.",
-    "t": 4.383,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    116701
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.863,
-  "entendu": "deuxième partie. On peut réciter du courant pour demander à Dieu la guérison."
  }
 ]

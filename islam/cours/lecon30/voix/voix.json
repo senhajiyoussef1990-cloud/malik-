@@ -259,6 +259,144 @@
   "entendu": "Chaque année, des gens du monde entier arrivent à la Mec. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à… Allah subhanahu wa ta'al !"
  },
  {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare, et on arrive à La Mecque. La prochaine fois, on suit les grands jours.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerinage",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.813,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.113,
+    "d": 0.2
+   },
+   {
+    "mot": "leçons.",
+    "t": 1.493,
+    "d": 0.2
+   },
+   {
+    "mot": "Aujourd'",
+    "t": 2.373,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 2.533,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.133,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.213,
+    "d": 0.2
+   },
+   {
+    "mot": "prépare,",
+    "t": 3.373,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.913,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.233,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive",
+    "t": 4.373,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.593,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 4.693,
+    "d": 0.2
+   },
+   {
+    "mot": "Mecque.",
+    "t": 4.813,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 5.493,
+    "d": 0.2
+   },
+   {
+    "mot": "prochaine",
+    "t": 5.653,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 5.913,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 6.653,
+    "d": 0.2
+   },
+   {
+    "mot": "suit",
+    "t": 6.693,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.913,
+    "d": 0.2
+   },
+   {
+    "mot": "grands",
+    "t": 7.053,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 7.233,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    185601
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.733,
+  "entendu": "Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare et on arrive à la Mecque. La prochaine fois, on suit les grands jours."
+ },
+ {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -1930,6 +2068,124 @@
   "entendu": "Pour ceux qui passent par Médine, c'est à la sortie de la ville. En avion, l'équipage prévient souvent avant de le survoler."
  },
  {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Quatrième partie. À cet endroit, le pèlerin prie. Et juste après, il dit une phrase célèbre. Voici la première moitié.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "À",
+    "t": 1.714,
+    "d": 0.2
+   },
+   {
+    "mot": "cet",
+    "t": 1.874,
+    "d": 0.2
+   },
+   {
+    "mot": "endroit,",
+    "t": 2.054,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.974,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin",
+    "t": 3.054,
+    "d": 0.2
+   },
+   {
+    "mot": "prie.",
+    "t": 3.354,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 4.514,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 4.534,
+    "d": 0.2
+   },
+   {
+    "mot": "après,",
+    "t": 4.774,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.554,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 5.654,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.794,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 5.954,
+    "d": 0.2
+   },
+   {
+    "mot": "célèbre.",
+    "t": 6.174,
+    "d": 0.2
+   },
+   {
+    "mot": "Voici",
+    "t": 7.314,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 7.554,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 7.674,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié.",
+    "t": 7.994,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    207605
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.65,
+  "entendu": "quatrième partie. À cet endroit, le pèlerin prit, et juste après, il dit une phrase célèbre. Voici la première moitié."
+ },
+ {
   "id": "t07p1",
   "scene": 7,
   "texte": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ.",
@@ -2413,6 +2669,109 @@
   "entendu": "À toi. Ennemi. Ennemi. Ennemi."
  },
  {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "En la disant, il décide dans son cœur : je fais le pèlerinage, ou je fais la visite.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "disant,",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.801,
+    "d": 0.2
+   },
+   {
+    "mot": "décide",
+    "t": 0.901,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.281,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 1.581,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 2.561,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 2.641,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.821,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerinage,",
+    "t": 3.071,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.641,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 4.141,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 4.261,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.401,
+    "d": 0.2
+   },
+   {
+    "mot": "visite.",
+    "t": 4.521,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    123583
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.149,
+  "entendu": "En la disant, il décide dans son cœur. Je fais le pédrinage ou je fais la visite."
+ },
+ {
   "id": "t08p4",
   "scene": 8,
   "texte": "On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.",
@@ -2511,6 +2870,197 @@
   "entendu": "On la répète après les prières, sur les hauteurs et quand on rencontre d'autres pèlerins."
  },
  {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Avant d'entrer dans cet état, il a fait le grand lavage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "entrer",
+    "t": 0.393,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.613,
+    "d": 0.2
+   },
+   {
+    "mot": "cet",
+    "t": 0.733,
+    "d": 0.2
+   },
+   {
+    "mot": "état,",
+    "t": 0.953,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.873,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.973,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.073,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.193,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 2.313,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage.",
+    "t": 2.513,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    72798
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.033,
+  "entendu": "Avant d'entrer dans cet état, il a fait le grand lavage."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "L'homme a aussi enlevé ses habits cousus. Il porte deux grands tissus simples, souvent blancs, et des sandales.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.179,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.359,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.499,
+    "d": 0.2
+   },
+   {
+    "mot": "enlevé",
+    "t": 0.799,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.299,
+    "d": 0.2
+   },
+   {
+    "mot": "habits",
+    "t": 1.499,
+    "d": 0.2
+   },
+   {
+    "mot": "cousus.",
+    "t": 1.779,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.719,
+    "d": 0.2
+   },
+   {
+    "mot": "porte",
+    "t": 2.879,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.239,
+    "d": 0.2
+   },
+   {
+    "mot": "grands",
+    "t": 3.559,
+    "d": 0.2
+   },
+   {
+    "mot": "tissus",
+    "t": 3.839,
+    "d": 0.2
+   },
+   {
+    "mot": "simples,",
+    "t": 4.259,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent",
+    "t": 5.179,
+    "d": 0.2
+   },
+   {
+    "mot": "blancs,",
+    "t": 5.359,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.139,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 6.219,
+    "d": 0.2
+   },
+   {
+    "mot": "sandales.",
+    "t": 6.399,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    167986
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.999,
+  "entendu": "L'homme a aussi enlevé ses habits cousus. Il porte deux grands tissus simples, souvent blancs et des sandales."
+ },
+ {
   "id": "t09p2",
   "scene": 9,
   "texte": "Riche ou pauvre, on ne voit plus la différence.",
@@ -2572,6 +3122,154 @@
   "liaisons_absentes": [],
   "duree": 2.693,
   "entendu": "Riche ou pauvre, on ne voit plus la différence."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. Le voilà à La Mecque. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.562,
+    "d": 0.2
+   },
+   {
+    "mot": "voilà",
+    "t": 1.642,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 2.042,
+    "d": 0.2
+   },
+   {
+    "mot": "Mecque.",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.822,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerin",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 3.282,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.702,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée,",
+    "t": 4.002,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.482,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 5.022,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 5.142,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.322,
+    "d": 0.2
+   },
+   {
+    "mot": "pierre",
+    "t": 5.442,
+    "d": 0.2
+   },
+   {
+    "mot": "noire,",
+    "t": 5.742,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 6.122,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.462,
+    "d": 0.2
+   },
+   {
+    "mot": "coin",
+    "t": 6.642,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.822,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.942,
+    "d": 0.2
+   },
+   {
+    "mot": "Ka'",
+    "t": 7.192,
+    "d": 0.2
+   },
+   {
+    "mot": "ba.",
+    "t": 7.442,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    181964
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.582,
+  "entendu": "Cinquième partie. Le voilà à la mec. Le pèlerin entre dans la mosquée et va vers la pierre noire dans un coin de la caba."
  },
  {
   "id": "t10p1",
@@ -3447,6 +4145,84 @@
   "entendu": "C'est à l'éhram !"
  },
  {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. Combien de tours fait-on autour de la Ka'ba ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.44,
+    "d": 0.2
+   },
+   {
+    "mot": "Combien",
+    "t": 1.58,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.98,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 2.12,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.4,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.62,
+    "d": 0.2
+   },
+   {
+    "mot": "autour",
+    "t": 2.82,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.1,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.35,
+    "d": 0.2
+   },
+   {
+    "mot": "Ka'",
+    "t": 3.6,
+    "d": 0.2
+   },
+   {
+    "mot": "ba",
+    "t": 3.8,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91211
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.8,
+  "entendu": "Troisième question. Combien de tours fait-on autour de la caba ?"
+ },
+ {
   "id": "t12p6",
   "scene": 12,
   "texte": "Sept.",
@@ -3679,360 +4455,6 @@
   "entendu": "Et si tu connais une personne qui a fait le voyage, écoute son récit."
  },
  {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 2.0,
-  "mots": [
-   {
-    "mot": "Merci",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "attention,",
-    "t": 0.672,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "soin",
-    "t": 1.871,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.192,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "السَّلَامُ",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْكُمْ",
-    "t": 3.583,
-    "d": 0.2
-   },
-   {
-    "mot": "وَرَحْمَةُ",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "وَبَرَكَاتُهُ",
-    "t": 5.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65398
-   ],
-   [
-    true,
-    72598,
-    139513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.813,
-  "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Cinquième partie. Le voilà à La Mecque. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.562,
-    "d": 0.2
-   },
-   {
-    "mot": "voilà",
-    "t": 1.642,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.862,
-    "d": 0.2
-   },
-   {
-    "mot": "La",
-    "t": 2.042,
-    "d": 0.2
-   },
-   {
-    "mot": "Mecque.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.822,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerin",
-    "t": 2.982,
-    "d": 0.2
-   },
-   {
-    "mot": "entre",
-    "t": 3.282,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.702,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.882,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée,",
-    "t": 4.002,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.482,
-    "d": 0.2
-   },
-   {
-    "mot": "va",
-    "t": 5.022,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 5.142,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.322,
-    "d": 0.2
-   },
-   {
-    "mot": "pierre",
-    "t": 5.442,
-    "d": 0.2
-   },
-   {
-    "mot": "noire,",
-    "t": 5.742,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 6.122,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 6.462,
-    "d": 0.2
-   },
-   {
-    "mot": "coin",
-    "t": 6.642,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 6.822,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 6.942,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 7.192,
-    "d": 0.2
-   },
-   {
-    "mot": "ba.",
-    "t": 7.442,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    181964
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.582,
-  "entendu": "Cinquième partie. Le voilà à la mec. Le pèlerin entre dans la mosquée et va vers la pierre noire dans un coin de la caba."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "L'homme a aussi enlevé ses habits cousus. Il porte deux grands tissus simples, souvent blancs, et des sandales.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "homme",
-    "t": 0.179,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.359,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 0.499,
-    "d": 0.2
-   },
-   {
-    "mot": "enlevé",
-    "t": 0.799,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 1.299,
-    "d": 0.2
-   },
-   {
-    "mot": "habits",
-    "t": 1.499,
-    "d": 0.2
-   },
-   {
-    "mot": "cousus.",
-    "t": 1.779,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.719,
-    "d": 0.2
-   },
-   {
-    "mot": "porte",
-    "t": 2.879,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 3.239,
-    "d": 0.2
-   },
-   {
-    "mot": "grands",
-    "t": 3.559,
-    "d": 0.2
-   },
-   {
-    "mot": "tissus",
-    "t": 3.839,
-    "d": 0.2
-   },
-   {
-    "mot": "simples,",
-    "t": 4.259,
-    "d": 0.2
-   },
-   {
-    "mot": "souvent",
-    "t": 5.179,
-    "d": 0.2
-   },
-   {
-    "mot": "blancs,",
-    "t": 5.359,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 6.139,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 6.219,
-    "d": 0.2
-   },
-   {
-    "mot": "sandales.",
-    "t": 6.399,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    167986
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.999,
-  "entendu": "L'homme a aussi enlevé ses habits cousus. Il porte deux grands tissus simples, souvent blancs et des sandales."
- },
- {
   "id": "t13p3",
   "scene": 13,
   "texte": "Dans la leçon trente et un, nous partons pour Arafat. Tu suivras le pèlerin, jour après jour.",
@@ -4136,172 +4558,79 @@
   "entendu": "Dans la leçon 31, nous partons pour Arafat. Tu suivras le pèlerin jour après jour."
  },
  {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "En la disant, il décide dans son cœur : je fais le pèlerinage, ou je fais la visite.",
-  "silence": 0.6,
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "En",
+    "mot": "Merci",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.141,
+    "mot": "pour",
+    "t": 0.311,
     "d": 0.2
    },
    {
-    "mot": "disant,",
-    "t": 0.241,
+    "mot": "ton",
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 0.801,
+    "mot": "attention,",
+    "t": 0.672,
     "d": 0.2
    },
    {
-    "mot": "décide",
-    "t": 0.901,
+    "mot": "et",
+    "t": 1.092,
     "d": 0.2
    },
    {
-    "mot": "dans",
-    "t": 1.281,
+    "mot": "prends",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "son",
-    "t": 1.421,
-    "d": 0.2
-   },
-   {
-    "mot": "cœur",
-    "t": 1.581,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 2.561,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 2.641,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.821,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerinage,",
-    "t": 3.071,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 3.641,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 4.141,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 4.261,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.401,
-    "d": 0.2
-   },
-   {
-    "mot": "visite.",
-    "t": 4.521,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    123583
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.149,
-  "entendu": "En la disant, il décide dans son cœur. Je fais le pédrinage ou je fais la visite."
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Combien de tours fait-on autour de la Ka'ba ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.44,
-    "d": 0.2
-   },
-   {
-    "mot": "Combien",
-    "t": 1.58,
+    "mot": "soin",
+    "t": 1.871,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 1.98,
+    "t": 2.192,
     "d": 0.2
    },
    {
-    "mot": "tours",
-    "t": 2.12,
+    "mot": "toi.",
+    "t": 2.292,
     "d": 0.2
    },
    {
-    "mot": "fait",
-    "t": 2.4,
+    "mot": "السَّلَامُ",
+    "t": 3.025,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 2.62,
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
     "d": 0.2
    },
    {
-    "mot": "autour",
-    "t": 2.82,
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 3.1,
+    "mot": "اللَّهِ",
+    "t": 4.698,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 3.35,
-    "d": 0.2
-   },
-   {
-    "mot": "Ka'",
-    "t": 3.6,
-    "d": 0.2
-   },
-   {
-    "mot": "ba",
-    "t": 3.8,
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -4309,89 +4638,16 @@
    [
     false,
     0,
-    91211
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.8,
-  "entendu": "Troisième question. Combien de tours fait-on autour de la caba ?"
- },
- {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Avant d'entrer dans cet état, il a fait le grand lavage.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Avant",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.213,
-    "d": 0.2
-   },
-   {
-    "mot": "entrer",
-    "t": 0.393,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 0.613,
-    "d": 0.2
-   },
-   {
-    "mot": "cet",
-    "t": 0.733,
-    "d": 0.2
-   },
-   {
-    "mot": "état,",
-    "t": 0.953,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.873,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.973,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 2.073,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.193,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 2.313,
-    "d": 0.2
-   },
-   {
-    "mot": "lavage.",
-    "t": 2.513,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
+    65398
+   ],
    [
-    false,
-    0,
-    72798
+    true,
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.033,
-  "entendu": "Avant d'entrer dans cet état, il a fait le grand lavage."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

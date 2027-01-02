@@ -2138,6 +2138,709 @@
   "entendu": "Le soir, dès que le soleil est couché, on mange sans attendre."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Le ciel était couvert, et tu ne sais pas si le Ramadan a commencé ? Ce jour-là, on ne jeûne pas par précaution.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ciel",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "était",
+    "t": 0.338,
+    "d": 0.2
+   },
+   {
+    "mot": "couvert,",
+    "t": 0.538,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.698,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.818,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 1.918,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.198,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.338,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan",
+    "t": 2.478,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.798,
+    "d": 0.2
+   },
+   {
+    "mot": "commencé",
+    "t": 2.918,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.258,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 4.278,
+    "d": 0.2
+   },
+   {
+    "mot": "là,",
+    "t": 4.478,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.298,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 5.438,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.698,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 5.858,
+    "d": 0.2
+   },
+   {
+    "mot": "précaution.",
+    "t": 6.038,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160277
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.678,
+  "entendu": "le ciel était couvert, et tu ne sais pas si le ramadan a commencé, ce jour-là, on ne jeûne pas par précaution."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Mais on peut jeûner ce jour pour une autre raison, par amour, comme un jeûne en plus.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.208,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner",
+    "t": 0.508,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.888,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 1.068,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.368,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "raison,",
+    "t": 1.928,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.908,
+    "d": 0.2
+   },
+   {
+    "mot": "amour,",
+    "t": 3.228,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 4.168,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.428,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 4.588,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.828,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 4.908,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130749
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.448,
+  "entendu": "Mais on peut jeûner ce jour pour une autre raison, par amour, comme un jeûne en plus."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Et si tu apprends, pendant la journée, que le Ramadan a commencé ? Tu arrêtes de manger jusqu'au soir, et tu refais ce jour plus tard.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.126,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.266,
+    "d": 0.2
+   },
+   {
+    "mot": "apprends,",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 1.046,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.046,
+    "d": 0.2
+   },
+   {
+    "mot": "journée,",
+    "t": 1.206,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.506,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.026,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan",
+    "t": 2.146,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.526,
+    "d": 0.2
+   },
+   {
+    "mot": "commencé",
+    "t": 2.686,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.106,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêtes",
+    "t": 4.046,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.386,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 4.506,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 4.766,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 4.986,
+    "d": 0.2
+   },
+   {
+    "mot": "soir,",
+    "t": 5.166,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.466,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.886,
+    "d": 0.2
+   },
+   {
+    "mot": "refais",
+    "t": 6.006,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 6.346,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 6.486,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 6.626,
+    "d": 0.2
+   },
+   {
+    "mot": "tard.",
+    "t": 6.786,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    174126
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.255,
+  "entendu": "Et si tu apprends pendant la journée, que le ramadan a commencé. Tu arrêtes de manger jusqu'au soir et tu refais ce jour plus tard."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Un voyageur qui ne jeûnait pas arrive chez lui dans la journée ? Il peut continuer à manger jusqu'au soir.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voyageur",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.743,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.883,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûnait",
+    "t": 1.133,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive",
+    "t": 1.543,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 1.843,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.083,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.283,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.483,
+    "d": 0.2
+   },
+   {
+    "mot": "journée",
+    "t": 2.603,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.703,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 4.143,
+    "d": 0.2
+   },
+   {
+    "mot": "continuer",
+    "t": 4.343,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.743,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 4.903,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 5.163,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 5.403,
+    "d": 0.2
+   },
+   {
+    "mot": "soir.",
+    "t": 5.583,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    146614
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.109,
+  "entendu": "Un voyageur qui ne je n'est pas arrive chez lui dans la journée, il peut continuer à manger jusqu'au soir."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "C'est pareil pour la femme, si ses règles s'arrêtent dans la journée.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.448,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.628,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 0.768,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 1.548,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 1.928,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.228,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêtent",
+    "t": 2.408,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.688,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.808,
+    "d": 0.2
+   },
+   {
+    "mot": "journée.",
+    "t": 2.928,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    80363
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.348,
+  "entendu": "C'est pareil pour la femme, si ces règles s'arrêtent dans la journée."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Cinquième partie. On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.538,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 1.778,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner",
+    "t": 2.058,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 2.518,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 2.658,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.938,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.098,
+    "d": 0.2
+   },
+   {
+    "mot": "année,",
+    "t": 3.198,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 3.438,
+    "d": 0.2
+   },
+   {
+    "mot": "amour.",
+    "t": 3.918,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 4.738,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.998,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.078,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.158,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 5.278,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    149218
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.217,
+  "entendu": "cinquième partie. On peut aussi jeûner d'autres jours dans l'année par amour. Ce n'est pas obligatoire."
+ },
+ {
   "id": "t10p1",
   "scene": 10,
   "texte": "Si tu manges par oubli un de ces jours, tu continues ton jeûne, et tu n'as rien à refaire.",
@@ -2673,6 +3376,69 @@
   "entendu": "Il existe un autre avis, pour d'autres écoles, ce jour reste bon et on ne le refait pas."
  },
  {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Et maintenant, trois choses que l'on demande souvent.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant,",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 1.229,
+    "d": 0.2
+   },
+   {
+    "mot": "choses",
+    "t": 1.61,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.01,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 2.33,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent.",
+    "t": 2.69,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    79908
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.329,
+  "entendu": "Et maintenant, trois choses que l'on demande souvent."
+ },
+ {
   "id": "t12p1",
   "scene": 12,
   "texte": "Se frotter les dents avec le bâton que l'on appelle siwak est permis toute la journée.",
@@ -2774,6 +3540,99 @@
   "liaisons_absentes": [],
   "duree": 4.393,
   "entendu": "se frotter les dents avec le bâton que l'on appelle Siwak et permis toute la journée."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Une prise de sang est permise aussi, si elle ne te rend pas trop faible.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "prise",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "sang",
+    "t": 0.667,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.987,
+    "d": 0.2
+   },
+   {
+    "mot": "permise",
+    "t": 1.147,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 1.627,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.547,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.667,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 2.807,
+    "d": 0.2
+   },
+   {
+    "mot": "rend",
+    "t": 2.927,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.087,
+    "d": 0.2
+   },
+   {
+    "mot": "trop",
+    "t": 3.227,
+    "d": 0.2
+   },
+   {
+    "mot": "faible.",
+    "t": 3.407,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93281
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.887,
+  "entendu": "Une prise de sang est permise aussi, si elle ne te rend pas trop faible."
  },
  {
   "id": "t12p3",
@@ -3454,345 +4313,6 @@
   "entendu": "Et ce jour-là, fais aussi attention à tes paroles."
  },
  {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 2.0,
-  "mots": [
-   {
-    "mot": "Merci",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "attention,",
-    "t": 0.672,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "soin",
-    "t": 1.891,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.212,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "السَّلَامُ",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْكُمْ",
-    "t": 3.583,
-    "d": 0.2
-   },
-   {
-    "mot": "وَرَحْمَةُ",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "وَبَرَكَاتُهُ",
-    "t": 5.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65398
-   ],
-   [
-    true,
-    72598,
-    139513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.813,
-  "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Le ciel était couvert, et tu ne sais pas si le Ramadan a commencé ? Ce jour-là, on ne jeûne pas par précaution.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ciel",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "était",
-    "t": 0.338,
-    "d": 0.2
-   },
-   {
-    "mot": "couvert,",
-    "t": 0.538,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.058,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.698,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.818,
-    "d": 0.2
-   },
-   {
-    "mot": "sais",
-    "t": 1.918,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.018,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 2.198,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.338,
-    "d": 0.2
-   },
-   {
-    "mot": "Ramadan",
-    "t": 2.478,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.798,
-    "d": 0.2
-   },
-   {
-    "mot": "commencé",
-    "t": 2.918,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 3.258,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 4.278,
-    "d": 0.2
-   },
-   {
-    "mot": "là,",
-    "t": 4.478,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 5.298,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne",
-    "t": 5.438,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 5.698,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 5.858,
-    "d": 0.2
-   },
-   {
-    "mot": "précaution.",
-    "t": 6.038,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    160277
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.678,
-  "entendu": "le ciel était couvert, et tu ne sais pas si le ramadan a commencé, ce jour-là, on ne jeûne pas par précaution."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Cinquième partie. On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.538,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 1.638,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 1.778,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner",
-    "t": 2.058,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.378,
-    "d": 0.2
-   },
-   {
-    "mot": "autres",
-    "t": 2.518,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 2.658,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.938,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.098,
-    "d": 0.2
-   },
-   {
-    "mot": "année,",
-    "t": 3.198,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 3.438,
-    "d": 0.2
-   },
-   {
-    "mot": "amour.",
-    "t": 3.918,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 4.738,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 4.998,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 5.078,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 5.158,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire.",
-    "t": 5.278,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    149218
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.217,
-  "entendu": "cinquième partie. On peut aussi jeûner d'autres jours dans l'année par amour. Ce n'est pas obligatoire."
- },
- {
   "id": "t14p3",
   "scene": 14,
   "texte": "Dans la leçon vingt-six, nous verrons qui a le droit de ne pas jeûner, et comment rattraper un jour.",
@@ -3911,187 +4431,79 @@
   "entendu": "Dans la leçon 26, nous verrons qui a le droit de ne pas jeûner et comment rattraper un jour."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "Mais on peut jeûner ce jour pour une autre raison, par amour, comme un jeûne en plus.",
-  "silence": 0.6,
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Mais",
+    "mot": "Merci",
     "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.208,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.328,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner",
-    "t": 0.508,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 0.888,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 1.068,
     "d": 0.2
    },
    {
     "mot": "pour",
-    "t": 1.368,
+    "t": 0.311,
     "d": 0.2
    },
    {
-    "mot": "une",
-    "t": 1.608,
+    "mot": "ton",
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "autre",
-    "t": 1.768,
+    "mot": "attention,",
+    "t": 0.672,
     "d": 0.2
    },
    {
-    "mot": "raison,",
-    "t": 1.928,
+    "mot": "et",
+    "t": 1.092,
     "d": 0.2
    },
    {
-    "mot": "par",
-    "t": 2.908,
+    "mot": "prends",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "amour,",
-    "t": 3.228,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 4.168,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.428,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne",
-    "t": 4.588,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 4.828,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 4.908,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    130749
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.448,
-  "entendu": "Mais on peut jeûner ce jour pour une autre raison, par amour, comme un jeûne en plus."
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Une prise de sang est permise aussi, si elle ne te rend pas trop faible.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Une",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "prise",
-    "t": 0.167,
+    "mot": "soin",
+    "t": 1.891,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 0.467,
+    "t": 2.212,
     "d": 0.2
    },
    {
-    "mot": "sang",
-    "t": 0.667,
+    "mot": "toi.",
+    "t": 2.292,
     "d": 0.2
    },
    {
-    "mot": "est",
-    "t": 0.987,
+    "mot": "السَّلَامُ",
+    "t": 3.025,
     "d": 0.2
    },
    {
-    "mot": "permise",
-    "t": 1.147,
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
     "d": 0.2
    },
    {
-    "mot": "aussi,",
-    "t": 1.627,
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
     "d": 0.2
    },
    {
-    "mot": "si",
-    "t": 1.947,
+    "mot": "اللَّهِ",
+    "t": 4.698,
     "d": 0.2
    },
    {
-    "mot": "elle",
-    "t": 2.547,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.667,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 2.807,
-    "d": 0.2
-   },
-   {
-    "mot": "rend",
-    "t": 2.927,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 3.087,
-    "d": 0.2
-   },
-   {
-    "mot": "trop",
-    "t": 3.227,
-    "d": 0.2
-   },
-   {
-    "mot": "faible.",
-    "t": 3.407,
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -4099,162 +4511,16 @@
    [
     false,
     0,
-    93281
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.887,
-  "entendu": "Une prise de sang est permise aussi, si elle ne te rend pas trop faible."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "C'est pareil pour la femme, si ses règles s'arrêtent dans la journée.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.148,
-    "d": 0.2
-   },
-   {
-    "mot": "pareil",
-    "t": 0.248,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.448,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.628,
-    "d": 0.2
-   },
-   {
-    "mot": "femme,",
-    "t": 0.768,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 1.548,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 1.768,
-    "d": 0.2
-   },
-   {
-    "mot": "règles",
-    "t": 1.928,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 2.228,
-    "d": 0.2
-   },
-   {
-    "mot": "arrêtent",
-    "t": 2.408,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.688,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.808,
-    "d": 0.2
-   },
-   {
-    "mot": "journée.",
-    "t": 2.928,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
+    65398
+   ],
    [
-    false,
-    0,
-    80363
+    true,
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.348,
-  "entendu": "C'est pareil pour la femme, si ces règles s'arrêtent dans la journée."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Et maintenant, trois choses que l'on demande souvent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "maintenant,",
-    "t": 0.13,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 1.229,
-    "d": 0.2
-   },
-   {
-    "mot": "choses",
-    "t": 1.61,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.01,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.19,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.27,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 2.33,
-    "d": 0.2
-   },
-   {
-    "mot": "souvent.",
-    "t": 2.69,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    79908
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.329,
-  "entendu": "Et maintenant, trois choses que l'on demande souvent."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

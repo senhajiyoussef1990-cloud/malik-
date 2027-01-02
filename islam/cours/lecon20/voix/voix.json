@@ -1198,6 +1198,247 @@
   "entendu": "Alors, celui qui récite se prosterne aussi."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Voici les sourates où ils se trouvent : la sept, la treize, la seize, la dix-sept et la dix-neuf.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.417,
+    "d": 0.2
+   },
+   {
+    "mot": "sourates",
+    "t": 0.667,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 0.957,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 1.097,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.197,
+    "d": 0.2
+   },
+   {
+    "mot": "trouvent",
+    "t": 1.357,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.017,
+    "d": 0.2
+   },
+   {
+    "mot": "sept,",
+    "t": 2.267,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.877,
+    "d": 0.2
+   },
+   {
+    "mot": "treize,",
+    "t": 3.127,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.677,
+    "d": 0.2
+   },
+   {
+    "mot": "seize,",
+    "t": 3.927,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.597,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 4.847,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 5.097,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.097,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.357,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 5.607,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf.",
+    "t": 5.857,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    147446
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.144,
+  "entendu": "Voici les sourats où ils se trouvent, la 7, la 13, la 16, la 17 et la 19."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Puis la vingt-deux, la vingt-cinq, la vingt-sept, la trente-deux, la trente-huit et la quarante et un.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "deux,",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 1.1,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 1.35,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.59,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 1.84,
+    "d": 0.2
+   },
+   {
+    "mot": "sept,",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.33,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 2.58,
+    "d": 0.2
+   },
+   {
+    "mot": "deux,",
+    "t": 2.83,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.23,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 3.48,
+    "d": 0.2
+   },
+   {
+    "mot": "huit",
+    "t": 3.73,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.79,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.11,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante",
+    "t": 4.36,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.61,
+    "d": 0.2
+   },
+   {
+    "mot": "un.",
+    "t": 4.86,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118311
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.93,
+  "entendu": "Puis la 22, la 25, la 27, la 32, la 38 et la 41."
+ },
+ {
   "id": "t06p0",
   "scene": 6,
   "texte": "Troisième partie. Comment faire ?",
@@ -2971,6 +3212,345 @@
   "entendu": "Un exemple, tu pars deux jours dans une ville lointaine, tu raccourcis, tu pars dix jours, tu pries en entier sur place et tu raccourcis seulement sur la route."
  },
  {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Tu n'as pas encore prié, et tu pars en voyage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.223,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.303,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 0.423,
+    "d": 0.2
+   },
+   {
+    "mot": "prié,",
+    "t": 0.603,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.143,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.363,
+    "d": 0.2
+   },
+   {
+    "mot": "pars",
+    "t": 1.503,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.683,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 1.783,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58564
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.44,
+  "entendu": "Tu n'as pas encore prié et tu pars en voyage."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "S'il reste assez de temps, tu fais les prières raccourcies, en chemin.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "assez",
+    "t": 0.472,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.652,
+    "d": 0.2
+   },
+   {
+    "mot": "temps,",
+    "t": 0.812,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.252,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.332,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.552,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 1.672,
+    "d": 0.2
+   },
+   {
+    "mot": "raccourcies,",
+    "t": 1.922,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.652,
+    "d": 0.2
+   },
+   {
+    "mot": "chemin.",
+    "t": 3.212,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88136
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.672,
+  "entendu": "S'il reste assez de temps, tu fais les prières raccourcis en chemin."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et si tu rentres chez toi avant la fin de l'heure, tu les fais en entier. Ce qui compte, c'est donc l'endroit où tu es quand l'heure se termine.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.348,
+    "d": 0.2
+   },
+   {
+    "mot": "rentres",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 0.788,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 1.008,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 1.228,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.968,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.108,
+    "d": 0.2
+   },
+   {
+    "mot": "heure,",
+    "t": 2.228,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.888,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.928,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 3.068,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.248,
+    "d": 0.2
+   },
+   {
+    "mot": "entier.",
+    "t": 3.368,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 4.328,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 4.468,
+    "d": 0.2
+   },
+   {
+    "mot": "compte,",
+    "t": 4.628,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.348,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.448,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 5.508,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.648,
+    "d": 0.2
+   },
+   {
+    "mot": "endroit",
+    "t": 5.868,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 6.188,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 6.388,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 6.548,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 6.668,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.808,
+    "d": 0.2
+   },
+   {
+    "mot": "heure",
+    "t": 6.948,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 7.028,
+    "d": 0.2
+   },
+   {
+    "mot": "termine.",
+    "t": 7.188,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    185471
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.728,
+  "entendu": "Et si tu rentres chez toi avant la fin de l'heure, tu les fais en entier. Ce qui compte, c'est donc l'endroit où tu es quand l'heure se termine."
+ },
+ {
   "id": "t14p0",
   "scene": 14,
   "texte": "Terminons par trois questions.",
@@ -3541,6 +4121,84 @@
   "entendu": "et retient ceci. En voyage, quatre tours deviennent deux."
  },
  {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon vingt et un, nous verrons la prière du vendredi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.375,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.715,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "un,",
+    "t": 1.088,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.875,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 2.055,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.435,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.555,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.095,
+    "d": 0.2
+   },
+   {
+    "mot": "vendredi.",
+    "t": 3.255,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94919
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.955,
+  "entendu": "Dans la leçon 21, nous verrons la prière du vendredi."
+ },
+ {
   "id": "t15p4",
   "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -3632,362 +4290,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Puis la vingt-deux, la vingt-cinq, la vingt-sept, la trente-deux, la trente-huit et la quarante et un.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Puis",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.17,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.42,
-    "d": 0.2
-   },
-   {
-    "mot": "deux,",
-    "t": 0.67,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.85,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 1.1,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq,",
-    "t": 1.35,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.59,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 1.84,
-    "d": 0.2
-   },
-   {
-    "mot": "sept,",
-    "t": 2.09,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.33,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 2.58,
-    "d": 0.2
-   },
-   {
-    "mot": "deux,",
-    "t": 2.83,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.23,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 3.48,
-    "d": 0.2
-   },
-   {
-    "mot": "huit",
-    "t": 3.73,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.79,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.11,
-    "d": 0.2
-   },
-   {
-    "mot": "quarante",
-    "t": 4.36,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.61,
-    "d": 0.2
-   },
-   {
-    "mot": "un.",
-    "t": 4.86,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    118311
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.93,
-  "entendu": "Puis la 22, la 25, la 27, la 32, la 38 et la 41."
- },
- {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "S'il reste assez de temps, tu fais les prières raccourcies, en chemin.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "S'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.132,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 0.232,
-    "d": 0.2
-   },
-   {
-    "mot": "assez",
-    "t": 0.472,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.652,
-    "d": 0.2
-   },
-   {
-    "mot": "temps,",
-    "t": 0.812,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.252,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 1.332,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.552,
-    "d": 0.2
-   },
-   {
-    "mot": "prières",
-    "t": 1.672,
-    "d": 0.2
-   },
-   {
-    "mot": "raccourcies,",
-    "t": 1.922,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 2.652,
-    "d": 0.2
-   },
-   {
-    "mot": "chemin.",
-    "t": 3.212,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    88136
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.672,
-  "entendu": "S'il reste assez de temps, tu fais les prières raccourcis en chemin."
- },
- {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Dans la leçon vingt et un, nous verrons la prière du vendredi.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.215,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.375,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.715,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.902,
-    "d": 0.2
-   },
-   {
-    "mot": "un,",
-    "t": 1.088,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.875,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 2.055,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.435,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 2.555,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.095,
-    "d": 0.2
-   },
-   {
-    "mot": "vendredi.",
-    "t": 3.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    94919
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.955,
-  "entendu": "Dans la leçon 21, nous verrons la prière du vendredi."
- },
- {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Tu n'as pas encore prié, et tu pars en voyage.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.123,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.223,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.303,
-    "d": 0.2
-   },
-   {
-    "mot": "encore",
-    "t": 0.423,
-    "d": 0.2
-   },
-   {
-    "mot": "prié,",
-    "t": 0.603,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.143,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.363,
-    "d": 0.2
-   },
-   {
-    "mot": "pars",
-    "t": 1.503,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 1.683,
-    "d": 0.2
-   },
-   {
-    "mot": "voyage.",
-    "t": 1.783,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58564
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.44,
-  "entendu": "Tu n'as pas encore prié et tu pars en voyage."
  }
 ]

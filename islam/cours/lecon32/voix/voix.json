@@ -1608,6 +1608,89 @@
   "entendu": "On ne le fait pas pendant la nuit."
  },
  {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "L'homme peut faire le sacrifice lui-même. À ce moment, on dit :",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.339,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.599,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.859,
+    "d": 0.2
+   },
+   {
+    "mot": "sacrifice",
+    "t": 0.979,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.479,
+    "d": 0.2
+   },
+   {
+    "mot": "même.",
+    "t": 1.779,
+    "d": 0.2
+   },
+   {
+    "mot": "À",
+    "t": 2.699,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.859,
+    "d": 0.2
+   },
+   {
+    "mot": "moment,",
+    "t": 3.019,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.819,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 3.959,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102705
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.279,
+  "entendu": "L'homme peut faire le sacrifice lui-même. À ce moment, on dit."
+ },
+ {
   "id": "t06p1",
   "scene": 6,
   "texte": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ.",
@@ -2179,6 +2262,280 @@
   "entendu": "Mais on ne vend rien de la bête, ni la viande, ni la peau."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Et la viande de tous les jours ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.67,
+    "d": 0.2
+   },
+   {
+    "mot": "viande",
+    "t": 1.77,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 2.25,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.49,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 2.67,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76077
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.17,
+  "entendu": "quatrième partie et la viande de tous les jours."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Pour qu'une viande soit permise, on égorge la bête d'un seul coup, à la gorge, sans s'arrêter au milieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.272,
+    "d": 0.2
+   },
+   {
+    "mot": "viande",
+    "t": 0.392,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 0.732,
+    "d": 0.2
+   },
+   {
+    "mot": "permise,",
+    "t": 0.932,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "égorge",
+    "t": 2.212,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.612,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 2.792,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.112,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.252,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 3.372,
+    "d": 0.2
+   },
+   {
+    "mot": "coup,",
+    "t": 3.552,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.252,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.412,
+    "d": 0.2
+   },
+   {
+    "mot": "gorge,",
+    "t": 4.552,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 5.272,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 5.512,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêter",
+    "t": 5.712,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 5.972,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu.",
+    "t": 6.132,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    158202
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.592,
+  "entendu": "Pour qu'une viande soit permise, on égorge la bête d'un seul coup, à la gorge, sans s'arrêter au milieu."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Jamais par la nuque. Pour un chameau, on pique au bas du cou.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Jamais",
+    "t": 0.057,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.437,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.617,
+    "d": 0.2
+   },
+   {
+    "mot": "nuque.",
+    "t": 0.757,
+    "d": 0.2
+   },
+   {
+    "mot": "Pour",
+    "t": 1.857,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.057,
+    "d": 0.2
+   },
+   {
+    "mot": "chameau,",
+    "t": 2.237,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.077,
+    "d": 0.2
+   },
+   {
+    "mot": "pique",
+    "t": 3.157,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.517,
+    "d": 0.2
+   },
+   {
+    "mot": "bas",
+    "t": 3.657,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.797,
+    "d": 0.2
+   },
+   {
+    "mot": "cou.",
+    "t": 3.937,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101698
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.237,
+  "entendu": "Jamais par la nuque. Pour un chameau, on pique au bas du cou."
+ },
+ {
   "id": "t09p0",
   "scene": 9,
   "texte": "On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute.",
@@ -2378,6 +2735,350 @@
   "liaisons_absentes": [],
   "duree": 5.108,
   "entendu": "Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "La peau d'une bête morte toute seule peut servir, quand elle est tannée. Mais on ne prie pas dessus.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peau",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.383,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 0.563,
+    "d": 0.2
+   },
+   {
+    "mot": "morte",
+    "t": 0.803,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 1.103,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 1.423,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.783,
+    "d": 0.2
+   },
+   {
+    "mot": "servir,",
+    "t": 1.963,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 2.423,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.883,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.083,
+    "d": 0.2
+   },
+   {
+    "mot": "tannée.",
+    "t": 3.333,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 4.303,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.423,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.543,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 4.663,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.883,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus.",
+    "t": 5.023,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131592
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.483,
+  "entendu": "La peau d'une bête morte toute seule peut servir, quand elle est année, mais on ne prie pas dessus."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Sa laine et ses poils peuvent servir aussi, après un bon lavage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Sa",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "laine",
+    "t": 0.177,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.437,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.557,
+    "d": 0.2
+   },
+   {
+    "mot": "poils",
+    "t": 0.677,
+    "d": 0.2
+   },
+   {
+    "mot": "peuvent",
+    "t": 1.037,
+    "d": 0.2
+   },
+   {
+    "mot": "servir",
+    "t": 1.237,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 1.657,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.057,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.617,
+    "d": 0.2
+   },
+   {
+    "mot": "bon",
+    "t": 2.877,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage.",
+    "t": 3.037,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87487
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.645,
+  "entendu": "Sa laine et ses poils peuvent servir aussi après un bon lavage."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Une souris est morte dans ton huile ? On jette toute l'huile. Dans du beurre dur ? On enlève seulement la souris, et ce qui l'entoure.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "souris",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.59,
+    "d": 0.2
+   },
+   {
+    "mot": "morte",
+    "t": 0.71,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.97,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.25,
+    "d": 0.2
+   },
+   {
+    "mot": "huile",
+    "t": 1.41,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.87,
+    "d": 0.2
+   },
+   {
+    "mot": "jette",
+    "t": 2.95,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 3.27,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.57,
+    "d": 0.2
+   },
+   {
+    "mot": "huile.",
+    "t": 3.75,
+    "d": 0.2
+   },
+   {
+    "mot": "Dans",
+    "t": 4.71,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.81,
+    "d": 0.2
+   },
+   {
+    "mot": "beurre",
+    "t": 4.97,
+    "d": 0.2
+   },
+   {
+    "mot": "dur",
+    "t": 5.27,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 6.37,
+    "d": 0.2
+   },
+   {
+    "mot": "enlève",
+    "t": 6.55,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 6.83,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 7.07,
+    "d": 0.2
+   },
+   {
+    "mot": "souris,",
+    "t": 7.29,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.77,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 8.27,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 8.41,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 8.55,
+    "d": 0.2
+   },
+   {
+    "mot": "entoure.",
+    "t": 8.65,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    218641
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.11,
+  "entendu": "Une souris est morte dans ton huile, on jette toute l'huile dans du beurre dur, on enlève seulement la souris et ce qui l'entoure."
  },
  {
   "id": "t11p0",
@@ -2905,6 +3606,182 @@
   "entendu": "Chassère, juste pour s'amuser, n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu."
  },
  {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Le chasseur dit le nom de Dieu. Si la bête est encore vivante quand il la trouve, il l'égorge.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "chasseur",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.619,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.759,
+    "d": 0.2
+   },
+   {
+    "mot": "nom",
+    "t": 0.919,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.119,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 1.239,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 2.219,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.459,
+    "d": 0.2
+   },
+   {
+    "mot": "bête",
+    "t": 2.599,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.859,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 2.979,
+    "d": 0.2
+   },
+   {
+    "mot": "vivante",
+    "t": 3.179,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 3.759,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.899,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.079,
+    "d": 0.2
+   },
+   {
+    "mot": "trouve,",
+    "t": 4.259,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.019,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.099,
+    "d": 0.2
+   },
+   {
+    "mot": "égorge.",
+    "t": 5.239,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139187
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.799,
+  "entendu": "Le chasseur dit le nom de Dieu. Si la bête est encore vivante quand il la trouve, il l'égorge."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Cinquième partie. Un bébé est né. Quelle joie !",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 1.462,
+    "d": 0.2
+   },
+   {
+    "mot": "bébé",
+    "t": 1.542,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "né.",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelle",
+    "t": 2.802,
+    "d": 0.2
+   },
+   {
+    "mot": "joie",
+    "t": 3.142,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86923
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.622,
+  "entendu": "Cinquième partie, un bébé est né, quelle joie."
+ },
+ {
   "id": "t13p1",
   "scene": 13,
   "texte": "Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة.",
@@ -3238,6 +4115,322 @@
   "liaisons_absentes": [],
   "duree": 1.876,
   "entendu": "Repet. Al-Aqiqah."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Pour les garçons, la circoncision est une sunna obligatoire. Aujourd'hui, c'est un médecin qui la fait.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "garçons,",
+    "t": 0.279,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.359,
+    "d": 0.2
+   },
+   {
+    "mot": "circoncision",
+    "t": 1.439,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.099,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.319,
+    "d": 0.2
+   },
+   {
+    "mot": "sunna",
+    "t": 2.569,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 2.879,
+    "d": 0.2
+   },
+   {
+    "mot": "Aujourd'",
+    "t": 4.439,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 4.759,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.419,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.579,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.659,
+    "d": 0.2
+   },
+   {
+    "mot": "médecin",
+    "t": 5.779,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 6.079,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.329,
+    "d": 0.2
+   },
+   {
+    "mot": "fait.",
+    "t": 6.339,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160537
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.689,
+  "entendu": "Pour les garçons, la circoncision est une suna obligatoire. Aujourd'hui, c'est un médecin qui l'a fait."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Il y a aussi des règles sur la guerre. Elles concernent un État et son chef, jamais une personne seule. Ce n'est pas ta vie de tous les jours, et nous n'en ferons pas de leçon.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 0.687,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.927,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "guerre.",
+    "t": 1.267,
+    "d": 0.2
+   },
+   {
+    "mot": "Elles",
+    "t": 1.517,
+    "d": 0.2
+   },
+   {
+    "mot": "concernent",
+    "t": 1.767,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.067,
+    "d": 0.2
+   },
+   {
+    "mot": "État",
+    "t": 3.227,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.647,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.867,
+    "d": 0.2
+   },
+   {
+    "mot": "chef,",
+    "t": 4.007,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 4.727,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.027,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 5.227,
+    "d": 0.2
+   },
+   {
+    "mot": "seule.",
+    "t": 5.507,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 6.747,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 6.967,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 7.067,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 7.107,
+    "d": 0.2
+   },
+   {
+    "mot": "ta",
+    "t": 7.247,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 7.387,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 7.507,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 7.627,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 7.767,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 7.907,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 8.167,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 8.587,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 8.707,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 8.787,
+    "d": 0.2
+   },
+   {
+    "mot": "ferons",
+    "t": 8.847,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 9.107,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 9.287,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 9.537,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    235368
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.807,
+  "entendu": "Il y a aussi des règles sur la guerre. Elle concerne un État et son chef, jamais une personne seule. Ce n'est pas ta vie de tous les jours, et nous n'en ferons pas de leçons."
  },
  {
   "id": "t16p0",
@@ -3830,712 +5023,6 @@
   "entendu": "et regarde d'où vient la viande que tu achètes."
  },
  {
-  "id": "t17p4",
-  "scene": 17,
-  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 2.0,
-  "mots": [
-   {
-    "mot": "Merci",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "attention,",
-    "t": 0.672,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "soin",
-    "t": 1.891,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.192,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "السَّلَامُ",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْكُمْ",
-    "t": 3.583,
-    "d": 0.2
-   },
-   {
-    "mot": "وَرَحْمَةُ",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "وَبَرَكَاتُهُ",
-    "t": 5.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65398
-   ],
-   [
-    true,
-    72598,
-    139513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.813,
-  "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Une souris est morte dans ton huile ? On jette toute l'huile. Dans du beurre dur ? On enlève seulement la souris, et ce qui l'entoure.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Une",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "souris",
-    "t": 0.19,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.59,
-    "d": 0.2
-   },
-   {
-    "mot": "morte",
-    "t": 0.71,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 0.97,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 1.25,
-    "d": 0.2
-   },
-   {
-    "mot": "huile",
-    "t": 1.41,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 2.87,
-    "d": 0.2
-   },
-   {
-    "mot": "jette",
-    "t": 2.95,
-    "d": 0.2
-   },
-   {
-    "mot": "toute",
-    "t": 3.27,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.57,
-    "d": 0.2
-   },
-   {
-    "mot": "huile.",
-    "t": 3.75,
-    "d": 0.2
-   },
-   {
-    "mot": "Dans",
-    "t": 4.71,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.81,
-    "d": 0.2
-   },
-   {
-    "mot": "beurre",
-    "t": 4.97,
-    "d": 0.2
-   },
-   {
-    "mot": "dur",
-    "t": 5.27,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 6.37,
-    "d": 0.2
-   },
-   {
-    "mot": "enlève",
-    "t": 6.55,
-    "d": 0.2
-   },
-   {
-    "mot": "seulement",
-    "t": 6.83,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 7.07,
-    "d": 0.2
-   },
-   {
-    "mot": "souris,",
-    "t": 7.29,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 7.77,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 8.27,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 8.41,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 8.55,
-    "d": 0.2
-   },
-   {
-    "mot": "entoure.",
-    "t": 8.65,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    218641
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 9.11,
-  "entendu": "Une souris est morte dans ton huile, on jette toute l'huile dans du beurre dur, on enlève seulement la souris et ce qui l'entoure."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Quatrième partie. Et la viande de tous les jours ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.55,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 1.39,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.67,
-    "d": 0.2
-   },
-   {
-    "mot": "viande",
-    "t": 1.77,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.09,
-    "d": 0.2
-   },
-   {
-    "mot": "tous",
-    "t": 2.25,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.49,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 2.67,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    76077
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.17,
-  "entendu": "quatrième partie et la viande de tous les jours."
- },
- {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Cinquième partie. Un bébé est né. Quelle joie !",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "Un",
-    "t": 1.462,
-    "d": 0.2
-   },
-   {
-    "mot": "bébé",
-    "t": 1.542,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.862,
-    "d": 0.2
-   },
-   {
-    "mot": "né.",
-    "t": 1.982,
-    "d": 0.2
-   },
-   {
-    "mot": "Quelle",
-    "t": 2.802,
-    "d": 0.2
-   },
-   {
-    "mot": "joie",
-    "t": 3.142,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    86923
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.622,
-  "entendu": "Cinquième partie, un bébé est né, quelle joie."
- },
- {
-  "id": "t14p0",
-  "scene": 14,
-  "texte": "Pour les garçons, la circoncision est une sunna obligatoire. Aujourd'hui, c'est un médecin qui la fait.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.139,
-    "d": 0.2
-   },
-   {
-    "mot": "garçons,",
-    "t": 0.279,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.359,
-    "d": 0.2
-   },
-   {
-    "mot": "circoncision",
-    "t": 1.439,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.099,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.319,
-    "d": 0.2
-   },
-   {
-    "mot": "sunna",
-    "t": 2.569,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire.",
-    "t": 2.879,
-    "d": 0.2
-   },
-   {
-    "mot": "Aujourd'",
-    "t": 4.439,
-    "d": 0.2
-   },
-   {
-    "mot": "hui,",
-    "t": 4.759,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 5.419,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 5.579,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 5.659,
-    "d": 0.2
-   },
-   {
-    "mot": "médecin",
-    "t": 5.779,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 6.079,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 6.329,
-    "d": 0.2
-   },
-   {
-    "mot": "fait.",
-    "t": 6.339,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    160537
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.689,
-  "entendu": "Pour les garçons, la circoncision est une suna obligatoire. Aujourd'hui, c'est un médecin qui l'a fait."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "La peau d'une bête morte toute seule peut servir, quand elle est tannée. Mais on ne prie pas dessus.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "peau",
-    "t": 0.163,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.383,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.483,
-    "d": 0.2
-   },
-   {
-    "mot": "bête",
-    "t": 0.563,
-    "d": 0.2
-   },
-   {
-    "mot": "morte",
-    "t": 0.803,
-    "d": 0.2
-   },
-   {
-    "mot": "toute",
-    "t": 1.103,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 1.423,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 1.783,
-    "d": 0.2
-   },
-   {
-    "mot": "servir,",
-    "t": 1.963,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 2.423,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 2.883,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.083,
-    "d": 0.2
-   },
-   {
-    "mot": "tannée.",
-    "t": 3.333,
-    "d": 0.2
-   },
-   {
-    "mot": "Mais",
-    "t": 4.303,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.423,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 4.543,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 4.663,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 4.883,
-    "d": 0.2
-   },
-   {
-    "mot": "dessus.",
-    "t": 5.023,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    131592
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.483,
-  "entendu": "La peau d'une bête morte toute seule peut servir, quand elle est année, mais on ne prie pas dessus."
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Le chasseur dit le nom de Dieu. Si la bête est encore vivante quand il la trouve, il l'égorge.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "chasseur",
-    "t": 0.139,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 0.619,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.759,
-    "d": 0.2
-   },
-   {
-    "mot": "nom",
-    "t": 0.919,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.119,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 1.239,
-    "d": 0.2
-   },
-   {
-    "mot": "Si",
-    "t": 2.219,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.459,
-    "d": 0.2
-   },
-   {
-    "mot": "bête",
-    "t": 2.599,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.859,
-    "d": 0.2
-   },
-   {
-    "mot": "encore",
-    "t": 2.979,
-    "d": 0.2
-   },
-   {
-    "mot": "vivante",
-    "t": 3.179,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 3.759,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.899,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.079,
-    "d": 0.2
-   },
-   {
-    "mot": "trouve,",
-    "t": 4.259,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.019,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 5.099,
-    "d": 0.2
-   },
-   {
-    "mot": "égorge.",
-    "t": 5.239,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    139187
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.799,
-  "entendu": "Le chasseur dit le nom de Dieu. Si la bête est encore vivante quand il la trouve, il l'égorge."
- },
- {
   "id": "t17p3",
   "scene": 17,
   "texte": "Dans la leçon trente-trois, nous parlerons de la parole donnée : les serments et les vœux.",
@@ -4634,69 +5121,79 @@
   "entendu": "Dans la leçon 33, nous parlerons de la parole donnée, les serments et les vœux."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "Sa laine et ses poils peuvent servir aussi, après un bon lavage.",
-  "silence": 0.6,
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Sa",
+    "mot": "Merci",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "laine",
-    "t": 0.177,
+    "mot": "pour",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "attention,",
+    "t": 0.672,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 0.437,
+    "t": 1.092,
     "d": 0.2
    },
    {
-    "mot": "ses",
-    "t": 0.557,
+    "mot": "prends",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "poils",
-    "t": 0.677,
+    "mot": "soin",
+    "t": 1.891,
     "d": 0.2
    },
    {
-    "mot": "peuvent",
-    "t": 1.037,
+    "mot": "de",
+    "t": 2.192,
     "d": 0.2
    },
    {
-    "mot": "servir",
-    "t": 1.237,
+    "mot": "toi.",
+    "t": 2.292,
     "d": 0.2
    },
    {
-    "mot": "aussi,",
-    "t": 1.657,
+    "mot": "السَّلَامُ",
+    "t": 3.025,
     "d": 0.2
    },
    {
-    "mot": "après",
-    "t": 2.057,
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 2.617,
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
     "d": 0.2
    },
    {
-    "mot": "bon",
-    "t": 2.877,
+    "mot": "اللَّهِ",
+    "t": 4.698,
     "d": 0.2
    },
    {
-    "mot": "lavage.",
-    "t": 3.037,
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -4704,177 +5201,16 @@
    [
     false,
     0,
-    87487
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.645,
-  "entendu": "Sa laine et ses poils peuvent servir aussi après un bon lavage."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "L'homme peut faire le sacrifice lui-même. À ce moment, on dit :",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "homme",
-    "t": 0.159,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.339,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 0.599,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.859,
-    "d": 0.2
-   },
-   {
-    "mot": "sacrifice",
-    "t": 0.979,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 1.479,
-    "d": 0.2
-   },
-   {
-    "mot": "même.",
-    "t": 1.779,
-    "d": 0.2
-   },
-   {
-    "mot": "À",
-    "t": 2.699,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.859,
-    "d": 0.2
-   },
-   {
-    "mot": "moment,",
-    "t": 3.019,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.819,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 3.959,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
+    65398
+   ],
    [
-    false,
-    0,
-    102705
+    true,
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.279,
-  "entendu": "L'homme peut faire le sacrifice lui-même. À ce moment, on dit."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "Jamais par la nuque. Pour un chameau, on pique au bas du cou.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Jamais",
-    "t": 0.057,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 0.437,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.617,
-    "d": 0.2
-   },
-   {
-    "mot": "nuque.",
-    "t": 0.757,
-    "d": 0.2
-   },
-   {
-    "mot": "Pour",
-    "t": 1.857,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.057,
-    "d": 0.2
-   },
-   {
-    "mot": "chameau,",
-    "t": 2.237,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.077,
-    "d": 0.2
-   },
-   {
-    "mot": "pique",
-    "t": 3.157,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 3.517,
-    "d": 0.2
-   },
-   {
-    "mot": "bas",
-    "t": 3.657,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.797,
-    "d": 0.2
-   },
-   {
-    "mot": "cou.",
-    "t": 3.937,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    101698
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.237,
-  "entendu": "Jamais par la nuque. Pour un chameau, on pique au bas du cou."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

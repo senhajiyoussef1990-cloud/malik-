@@ -5085,6 +5085,74 @@
   "entendu": "et apprend le début de l'invocation de l'aube."
  },
  {
+  "id": "t20p3",
+  "scene": 20,
+  "texte": "Dans la leçon quatorze, nous verrons comment terminer la prière.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.217,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.377,
+    "d": 0.2
+   },
+   {
+    "mot": "quatorze,",
+    "t": 0.627,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.857,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 2.037,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 2.397,
+    "d": 0.2
+   },
+   {
+    "mot": "terminer",
+    "t": 2.637,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.217,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.357,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    96397
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.017,
+  "entendu": "Dans la leçon 14, nous verrons comment terminer la prière."
+ },
+ {
   "id": "t20p4",
   "scene": 20,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",

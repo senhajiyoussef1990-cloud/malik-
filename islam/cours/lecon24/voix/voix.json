@@ -837,6 +837,49 @@
   "entendu": "Répète. Al-Janaza."
  },
  {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Comment se passe cette prière ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Comment",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.243,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 0.463,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.703,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 0.983,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    42171
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.757,
+  "entendu": "Comment se passe cette prière ?"
+ },
+ {
   "id": "t04p1",
   "scene": 4,
   "texte": "On dit quatre fois اللَّهُ أَكْبَرُ. C'est tout son plan.",
@@ -1084,6 +1127,114 @@
   "liaisons_absentes": [],
   "duree": 3.301,
   "entendu": "Après chaque fois, on demande du bien pour le défunt."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Le défunt est posé devant l'imam, et les gens se mettent en rangs derrière lui.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.341,
+    "d": 0.2
+   },
+   {
+    "mot": "défunt",
+    "t": 1.501,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.881,
+    "d": 0.2
+   },
+   {
+    "mot": "posé",
+    "t": 1.981,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 2.321,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.501,
+    "d": 0.2
+   },
+   {
+    "mot": "imam,",
+    "t": 2.681,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.981,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.461,
+    "d": 0.2
+   },
+   {
+    "mot": "gens",
+    "t": 3.581,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.761,
+    "d": 0.2
+   },
+   {
+    "mot": "mettent",
+    "t": 3.941,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.201,
+    "d": 0.2
+   },
+   {
+    "mot": "rangs",
+    "t": 4.451,
+    "d": 0.2
+   },
+   {
+    "mot": "derrière",
+    "t": 4.541,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 4.741,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    123859
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.161,
+  "entendu": "Troisième partie, le défunt est posé devant l'IMAM et les gens se mettent en rang derrière lui."
  },
  {
   "id": "t05p1",
@@ -2891,6 +3042,240 @@
   "entendu": "aux jeunes et aux âgés, aux hommes et aux femmes."
  },
  {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Il y a plusieurs défunts ? On fait une seule prière pour tous.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "défunts",
+    "t": 0.557,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.687,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.967,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.167,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 2.407,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.707,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.207,
+    "d": 0.2
+   },
+   {
+    "mot": "tous.",
+    "t": 3.407,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95214
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.967,
+  "entendu": "Il y a plusieurs défens, on fait une seule prière pour tous."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Quelqu'un a été enterré sans prière ? On prie alors devant sa tombe.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quelqu'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.306,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.406,
+    "d": 0.2
+   },
+   {
+    "mot": "été",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "enterré",
+    "t": 0.686,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.246,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.386,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 2.466,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 2.726,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 2.866,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 3.146,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe.",
+    "t": 3.366,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90392
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.766,
+  "entendu": "Quelqu'un a été enterré sans prière, on prie alors devant sa tombe."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Mais on ne prie pas deux fois pour la même personne.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.279,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 0.379,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.579,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.719,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.979,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.299,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.499,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.619,
+    "d": 0.2
+   },
+   {
+    "mot": "personne.",
+    "t": 1.799,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    59015
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.459,
+  "entendu": "mais on ne prie pas deux fois pour la même personne."
+ },
+ {
   "id": "t13p0",
   "scene": 13,
   "texte": "Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais les mots sont pour lui, et pour ses parents.",
@@ -3188,6 +3573,267 @@
   "liaisons_absentes": [],
   "duree": 3.089,
   "entendu": "et on demande pour lui une maison meilleure que la sienne."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Pour un bébé mort avant la naissance, qui n'a jamais poussé de cri, on ne fait pas cette prière.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "bébé",
+    "t": 0.31,
+    "d": 0.2
+   },
+   {
+    "mot": "mort",
+    "t": 0.59,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.11,
+    "d": 0.2
+   },
+   {
+    "mot": "naissance,",
+    "t": 1.29,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.83,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.29,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "poussé",
+    "t": 2.59,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.99,
+    "d": 0.2
+   },
+   {
+    "mot": "cri,",
+    "t": 3.24,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.09,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.19,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.31,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.43,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.59,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 4.77,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129520
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.397,
+  "entendu": "Pour un bébé mort avant la naissance qui n'a jamais poussé de cris, on ne fait pas cette prière."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Et pour laver un petit garçon de six ou sept ans, une femme peut le faire. Une petite fille, elle, est lavée par des femmes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "laver",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.567,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 0.707,
+    "d": 0.2
+   },
+   {
+    "mot": "garçon",
+    "t": 0.887,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.327,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 1.577,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.807,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 2.057,
+    "d": 0.2
+   },
+   {
+    "mot": "ans,",
+    "t": 2.307,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.047,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.167,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.587,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.827,
+    "d": 0.2
+   },
+   {
+    "mot": "faire.",
+    "t": 3.967,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 5.027,
+    "d": 0.2
+   },
+   {
+    "mot": "petite",
+    "t": 5.187,
+    "d": 0.2
+   },
+   {
+    "mot": "fille,",
+    "t": 5.447,
+    "d": 0.2
+   },
+   {
+    "mot": "elle,",
+    "t": 6.187,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 7.027,
+    "d": 0.2
+   },
+   {
+    "mot": "lavée",
+    "t": 7.147,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 7.527,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 7.687,
+    "d": 0.2
+   },
+   {
+    "mot": "femmes.",
+    "t": 7.887,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    200802
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.367,
+  "entendu": "Et pour laver un petit garçon de 6 ou 7 ans, une femme peut le faire. Une petite fille, elle, est lavée par des femmes."
  },
  {
   "id": "t15p0",
@@ -3737,6 +4383,94 @@
   "entendu": "Et dis là pour une personne que tu as perdu."
  },
  {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Dans la leçon vingt-cinq, nous commencerons un grand sujet : le jeûne du Ramadan.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.395,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.895,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.775,
+    "d": 0.2
+   },
+   {
+    "mot": "commencerons",
+    "t": 1.855,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.395,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 2.595,
+    "d": 0.2
+   },
+   {
+    "mot": "sujet",
+    "t": 2.795,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.755,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 3.875,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.255,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan.",
+    "t": 4.375,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    119882
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.995,
+  "entendu": "Dans la leçon 25, nous commencerons un grand sujet, le jeûne du ramadan."
+ },
+ {
   "id": "t16p4",
   "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -3828,478 +4562,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Le défunt est posé devant l'imam, et les gens se mettent en rangs derrière lui.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.341,
-    "d": 0.2
-   },
-   {
-    "mot": "défunt",
-    "t": 1.501,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.881,
-    "d": 0.2
-   },
-   {
-    "mot": "posé",
-    "t": 1.981,
-    "d": 0.2
-   },
-   {
-    "mot": "devant",
-    "t": 2.321,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.501,
-    "d": 0.2
-   },
-   {
-    "mot": "imam,",
-    "t": 2.681,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.981,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.461,
-    "d": 0.2
-   },
-   {
-    "mot": "gens",
-    "t": 3.581,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 3.761,
-    "d": 0.2
-   },
-   {
-    "mot": "mettent",
-    "t": 3.941,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 4.201,
-    "d": 0.2
-   },
-   {
-    "mot": "rangs",
-    "t": 4.451,
-    "d": 0.2
-   },
-   {
-    "mot": "derrière",
-    "t": 4.541,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 4.741,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    123859
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.161,
-  "entendu": "Troisième partie, le défunt est posé devant l'IMAM et les gens se mettent en rang derrière lui."
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "Dans la leçon vingt-cinq, nous commencerons un grand sujet : le jeûne du Ramadan.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.215,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.395,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.645,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq,",
-    "t": 0.895,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.775,
-    "d": 0.2
-   },
-   {
-    "mot": "commencerons",
-    "t": 1.855,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.395,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 2.595,
-    "d": 0.2
-   },
-   {
-    "mot": "sujet",
-    "t": 2.795,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.755,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne",
-    "t": 3.875,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.255,
-    "d": 0.2
-   },
-   {
-    "mot": "Ramadan.",
-    "t": 4.375,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    119882
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.995,
-  "entendu": "Dans la leçon 25, nous commencerons un grand sujet, le jeûne du ramadan."
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Quelqu'un a été enterré sans prière ? On prie alors devant sa tombe.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quelqu'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.306,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.406,
-    "d": 0.2
-   },
-   {
-    "mot": "été",
-    "t": 0.506,
-    "d": 0.2
-   },
-   {
-    "mot": "enterré",
-    "t": 0.686,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 1.126,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 1.246,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 2.386,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 2.466,
-    "d": 0.2
-   },
-   {
-    "mot": "alors",
-    "t": 2.726,
-    "d": 0.2
-   },
-   {
-    "mot": "devant",
-    "t": 2.866,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 3.146,
-    "d": 0.2
-   },
-   {
-    "mot": "tombe.",
-    "t": 3.366,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    90392
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.766,
-  "entendu": "Quelqu'un a été enterré sans prière, on prie alors devant sa tombe."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Il y a plusieurs défunts ? On fait une seule prière pour tous.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.167,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.247,
-    "d": 0.2
-   },
-   {
-    "mot": "plusieurs",
-    "t": 0.307,
-    "d": 0.2
-   },
-   {
-    "mot": "défunts",
-    "t": 0.557,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.687,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 1.967,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.167,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 2.407,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 2.707,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.207,
-    "d": 0.2
-   },
-   {
-    "mot": "tous.",
-    "t": 3.407,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    95214
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.967,
-  "entendu": "Il y a plusieurs défens, on fait une seule prière pour tous."
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Mais on ne prie pas deux fois pour la même personne.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.159,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.279,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 0.379,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.579,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 0.719,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 0.979,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 1.299,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.499,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 1.619,
-    "d": 0.2
-   },
-   {
-    "mot": "personne.",
-    "t": 1.799,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    59015
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.459,
-  "entendu": "mais on ne prie pas deux fois pour la même personne."
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Comment se passe cette prière ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Comment",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.243,
-    "d": 0.2
-   },
-   {
-    "mot": "passe",
-    "t": 0.463,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 0.703,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 0.983,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    42171
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.757,
-  "entendu": "Comment se passe cette prière ?"
  }
 ]

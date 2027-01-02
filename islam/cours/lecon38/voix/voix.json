@@ -587,6 +587,139 @@
   "entendu": "Ano."
  },
  {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Il existe, dans le droit musulman, des règles sur les crimes et les peines. Elles concernent un État et ses juges.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.904,
+    "d": 0.2
+   },
+   {
+    "mot": "existe,",
+    "t": 2.004,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.724,
+    "d": 0.2
+   },
+   {
+    "mot": "droit",
+    "t": 2.824,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman,",
+    "t": 3.044,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.604,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 4.124,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 4.504,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.704,
+    "d": 0.2
+   },
+   {
+    "mot": "crimes",
+    "t": 4.864,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.224,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.404,
+    "d": 0.2
+   },
+   {
+    "mot": "peines.",
+    "t": 5.564,
+    "d": 0.2
+   },
+   {
+    "mot": "Elles",
+    "t": 6.364,
+    "d": 0.2
+   },
+   {
+    "mot": "concernent",
+    "t": 6.864,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 7.444,
+    "d": 0.2
+   },
+   {
+    "mot": "État",
+    "t": 7.644,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 8.104,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 8.264,
+    "d": 0.2
+   },
+   {
+    "mot": "juges.",
+    "t": 8.404,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    212730
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.864,
+  "entendu": "Deuxième partie. Il existe dans le droit musulman des règles sur les crimes et les peines. Elles concernent un état et ses juges."
+ },
+ {
   "id": "t03p1",
   "scene": 3,
   "texte": "Elles demandent des preuves très difficiles à réunir.",
@@ -856,6 +989,124 @@
   "entendu": "Si tu vois un crime, tu appelles la police. Voilà pourquoi nous n'étudions pas ces règles ici."
  },
  {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Dans la vie de tous les jours, maintenant. Quelqu'un dit : tu m'as volé cent euros ! Qui doit prouver ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 0.362,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 1.062,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant.",
+    "t": 1.262,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelqu'",
+    "t": 1.662,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "m'",
+    "t": 3.762,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "volé",
+    "t": 3.942,
+    "d": 0.2
+   },
+   {
+    "mot": "cent",
+    "t": 4.192,
+    "d": 0.2
+   },
+   {
+    "mot": "euros",
+    "t": 4.482,
+    "d": 0.2
+   },
+   {
+    "mot": "Qui",
+    "t": 4.782,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 5.562,
+    "d": 0.2
+   },
+   {
+    "mot": "prouver",
+    "t": 5.742,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153099
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.379,
+  "entendu": "dans la vie de tous les jours maintenant quelqu'un dit tu m'as volé 100 euros qui doit prouver"
+ },
+ {
   "id": "t04p1",
   "scene": 4,
   "texte": "C'est celui qui accuse. Il doit apporter une preuve.",
@@ -1017,6 +1268,69 @@
   "liaisons_absentes": [],
   "duree": 3.026,
   "entendu": "s'il n'en a pas, celui qui est accusé jure que c'est faux."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Retiens cette règle : on n'accuse personne sans preuve.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Retiens",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.481,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 0.641,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.901,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.151,
+    "d": 0.2
+   },
+   {
+    "mot": "accuse",
+    "t": 2.151,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.801,
+    "d": 0.2
+   },
+   {
+    "mot": "preuve.",
+    "t": 3.141,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90264
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.761,
+  "entendu": "Retiens cette règle. On accuse personne sans preuve."
  },
  {
   "id": "t05p0",
@@ -1628,6 +1942,222 @@
   "liaisons_absentes": [],
   "duree": 3.474,
   "entendu": "c'est permis tant que l'accord ne contient rien d'interdit."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Quatrième partie. Deux personnes habitent la même maison, l'une en bas, l'autre en haut. Celle du bas doit garder ses murs solides, car ils portent l'étage.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.07,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.51,
+    "d": 0.2
+   },
+   {
+    "mot": "Deux",
+    "t": 1.27,
+    "d": 0.2
+   },
+   {
+    "mot": "personnes",
+    "t": 1.41,
+    "d": 0.2
+   },
+   {
+    "mot": "habitent",
+    "t": 1.79,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.15,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "maison,",
+    "t": 2.45,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.21,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.29,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.37,
+    "d": 0.2
+   },
+   {
+    "mot": "bas,",
+    "t": 3.51,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.95,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 3.99,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.15,
+    "d": 0.2
+   },
+   {
+    "mot": "haut.",
+    "t": 4.33,
+    "d": 0.2
+   },
+   {
+    "mot": "Celle",
+    "t": 5.07,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.17,
+    "d": 0.2
+   },
+   {
+    "mot": "bas",
+    "t": 5.33,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 5.53,
+    "d": 0.2
+   },
+   {
+    "mot": "garder",
+    "t": 5.65,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 5.93,
+    "d": 0.2
+   },
+   {
+    "mot": "murs",
+    "t": 6.17,
+    "d": 0.2
+   },
+   {
+    "mot": "solides,",
+    "t": 6.39,
+    "d": 0.2
+   },
+   {
+    "mot": "car",
+    "t": 6.99,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 7.24,
+    "d": 0.2
+   },
+   {
+    "mot": "portent",
+    "t": 7.49,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 7.61,
+    "d": 0.2
+   },
+   {
+    "mot": "étage.",
+    "t": 7.77,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    199179
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.299,
+  "entendu": "Quatrième partie. Deux personnes habitent la même maison, l'une en bas, l'autre en haut. Celle du bas doit garder ses murs solides car ils portent l'étage."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Voici une phrase courte, et très importante.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.449,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 0.609,
+    "d": 0.2
+   },
+   {
+    "mot": "courte,",
+    "t": 0.869,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.529,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 1.649,
+    "d": 0.2
+   },
+   {
+    "mot": "importante.",
+    "t": 1.869,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66100
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.754,
+  "entendu": "Voici une phrase courte et très importante."
  },
  {
   "id": "t08p1",
@@ -2445,6 +2975,144 @@
   "entendu": "Un bon voisin, c'est un trésor."
  },
  {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Tes moutons ont mangé le champ du voisin, pendant la nuit ? Tu paies. En plein jour, c'est à lui de surveiller son champ.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tes",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "moutons",
+    "t": 0.131,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 0.571,
+    "d": 0.2
+   },
+   {
+    "mot": "mangé",
+    "t": 0.751,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.111,
+    "d": 0.2
+   },
+   {
+    "mot": "champ",
+    "t": 1.251,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.491,
+    "d": 0.2
+   },
+   {
+    "mot": "voisin,",
+    "t": 1.631,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 2.071,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.491,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit",
+    "t": 2.691,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.451,
+    "d": 0.2
+   },
+   {
+    "mot": "paies.",
+    "t": 3.531,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 4.671,
+    "d": 0.2
+   },
+   {
+    "mot": "plein",
+    "t": 4.851,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 5.091,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.631,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.691,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.771,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 5.891,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.011,
+    "d": 0.2
+   },
+   {
+    "mot": "surveiller",
+    "t": 6.191,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 6.651,
+    "d": 0.2
+   },
+   {
+    "mot": "champ.",
+    "t": 6.831,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    173554
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.231,
+  "entendu": "tes moutons ont mangé le champ du voisin pendant la nuit, tu paies. En plein jour, c'est à lui de surveiller son champ."
+ },
+ {
   "id": "t12p0",
   "scene": 12,
   "texte": "Cinquième partie. Une personne doit de l'argent, et elle n'a vraiment rien.",
@@ -2795,6 +3463,187 @@
   "liaisons_absentes": [],
   "duree": 3.992,
   "entendu": "S'il ne peut pas payer, c'est toi qui paie. Réfléchis avant de signer."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Une maison appartient à plusieurs personnes ? Si l'on peut la partager sans l'abîmer, on la partage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "maison",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "appartient",
+    "t": 0.46,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.88,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 0.98,
+    "d": 0.2
+   },
+   {
+    "mot": "personnes",
+    "t": 1.16,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 2.42,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.84,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.94,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.12,
+    "d": 0.2
+   },
+   {
+    "mot": "partager",
+    "t": 3.24,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 3.66,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.94,
+    "d": 0.2
+   },
+   {
+    "mot": "abîmer,",
+    "t": 4.08,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.7,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.78,
+    "d": 0.2
+   },
+   {
+    "mot": "partage.",
+    "t": 4.9,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    131524
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.48,
+  "entendu": "Une maison appartient à plusieurs personnes. Si l'on peut la partager sans l'abîmer, on la partage."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Sinon, on la vend, et chacun prend sa part d'argent.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Sinon,",
+    "t": 0.083,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.863,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.113,
+    "d": 0.2
+   },
+   {
+    "mot": "vend,",
+    "t": 1.363,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.363,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun",
+    "t": 1.583,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 1.843,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.103,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 2.283,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.463,
+    "d": 0.2
+   },
+   {
+    "mot": "argent.",
+    "t": 2.583,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71121
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.963,
+  "entendu": "Sinon, on l'avance et chacun prend sa part d'argent."
  },
  {
   "id": "t14p0",
@@ -3658,6 +4507,84 @@
   "entendu": "et ne répète aucune histoire sur quelqu'un si tu n'as pas de preuve."
  },
  {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Dans la leçon trente-neuf, nous verrons comment on partage un héritage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.341,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 0.591,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf,",
+    "t": 0.841,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 2.381,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.661,
+    "d": 0.2
+   },
+   {
+    "mot": "partage",
+    "t": 2.901,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.421,
+    "d": 0.2
+   },
+   {
+    "mot": "héritage.",
+    "t": 3.581,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103942
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.331,
+  "entendu": "Dans la leçon 39, nous verrons comment on partage un héritage."
+ },
+ {
   "id": "t16p4",
   "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -3749,631 +4676,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Il existe, dans le droit musulman, des règles sur les crimes et les peines. Elles concernent un État et ses juges.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.484,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 1.904,
-    "d": 0.2
-   },
-   {
-    "mot": "existe,",
-    "t": 2.004,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.404,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.724,
-    "d": 0.2
-   },
-   {
-    "mot": "droit",
-    "t": 2.824,
-    "d": 0.2
-   },
-   {
-    "mot": "musulman,",
-    "t": 3.044,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 3.604,
-    "d": 0.2
-   },
-   {
-    "mot": "règles",
-    "t": 4.124,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 4.504,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.704,
-    "d": 0.2
-   },
-   {
-    "mot": "crimes",
-    "t": 4.864,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.224,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 5.404,
-    "d": 0.2
-   },
-   {
-    "mot": "peines.",
-    "t": 5.564,
-    "d": 0.2
-   },
-   {
-    "mot": "Elles",
-    "t": 6.364,
-    "d": 0.2
-   },
-   {
-    "mot": "concernent",
-    "t": 6.864,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 7.444,
-    "d": 0.2
-   },
-   {
-    "mot": "État",
-    "t": 7.644,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 8.104,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 8.264,
-    "d": 0.2
-   },
-   {
-    "mot": "juges.",
-    "t": 8.404,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    212730
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.864,
-  "entendu": "Deuxième partie. Il existe dans le droit musulman des règles sur les crimes et les peines. Elles concernent un état et ses juges."
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Dans la vie de tous les jours, maintenant. Quelqu'un dit : tu m'as volé cent euros ! Qui doit prouver ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.202,
-    "d": 0.2
-   },
-   {
-    "mot": "vie",
-    "t": 0.362,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.522,
-    "d": 0.2
-   },
-   {
-    "mot": "tous",
-    "t": 0.682,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.902,
-    "d": 0.2
-   },
-   {
-    "mot": "jours,",
-    "t": 1.062,
-    "d": 0.2
-   },
-   {
-    "mot": "maintenant.",
-    "t": 1.262,
-    "d": 0.2
-   },
-   {
-    "mot": "Quelqu'",
-    "t": 1.662,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.522,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 2.842,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.982,
-    "d": 0.2
-   },
-   {
-    "mot": "m'",
-    "t": 3.762,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 3.882,
-    "d": 0.2
-   },
-   {
-    "mot": "volé",
-    "t": 3.942,
-    "d": 0.2
-   },
-   {
-    "mot": "cent",
-    "t": 4.192,
-    "d": 0.2
-   },
-   {
-    "mot": "euros",
-    "t": 4.482,
-    "d": 0.2
-   },
-   {
-    "mot": "Qui",
-    "t": 4.782,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 5.562,
-    "d": 0.2
-   },
-   {
-    "mot": "prouver",
-    "t": 5.742,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153099
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.379,
-  "entendu": "dans la vie de tous les jours maintenant quelqu'un dit tu m'as volé 100 euros qui doit prouver"
- },
- {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Une maison appartient à plusieurs personnes ? Si l'on peut la partager sans l'abîmer, on la partage.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Une",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "maison",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "appartient",
-    "t": 0.46,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.88,
-    "d": 0.2
-   },
-   {
-    "mot": "plusieurs",
-    "t": 0.98,
-    "d": 0.2
-   },
-   {
-    "mot": "personnes",
-    "t": 1.16,
-    "d": 0.2
-   },
-   {
-    "mot": "Si",
-    "t": 2.42,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.84,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.94,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 3.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.12,
-    "d": 0.2
-   },
-   {
-    "mot": "partager",
-    "t": 3.24,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 3.66,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.94,
-    "d": 0.2
-   },
-   {
-    "mot": "abîmer,",
-    "t": 4.08,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.7,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.78,
-    "d": 0.2
-   },
-   {
-    "mot": "partage.",
-    "t": 4.9,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    131524
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.48,
-  "entendu": "Une maison appartient à plusieurs personnes. Si l'on peut la partager sans l'abîmer, on la partage."
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "Dans la leçon trente-neuf, nous verrons comment on partage un héritage.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.341,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 0.591,
-    "d": 0.2
-   },
-   {
-    "mot": "neuf,",
-    "t": 0.841,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.841,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 2.041,
-    "d": 0.2
-   },
-   {
-    "mot": "comment",
-    "t": 2.381,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.661,
-    "d": 0.2
-   },
-   {
-    "mot": "partage",
-    "t": 2.901,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.421,
-    "d": 0.2
-   },
-   {
-    "mot": "héritage.",
-    "t": 3.581,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    103942
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.331,
-  "entendu": "Dans la leçon 39, nous verrons comment on partage un héritage."
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Retiens cette règle : on n'accuse personne sans preuve.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Retiens",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 0.481,
-    "d": 0.2
-   },
-   {
-    "mot": "règle",
-    "t": 0.641,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.901,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 2.151,
-    "d": 0.2
-   },
-   {
-    "mot": "accuse",
-    "t": 2.151,
-    "d": 0.2
-   },
-   {
-    "mot": "personne",
-    "t": 2.281,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 2.801,
-    "d": 0.2
-   },
-   {
-    "mot": "preuve.",
-    "t": 3.141,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    90264
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.761,
-  "entendu": "Retiens cette règle. On accuse personne sans preuve."
- },
- {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Sinon, on la vend, et chacun prend sa part d'argent.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Sinon,",
-    "t": 0.083,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.863,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.113,
-    "d": 0.2
-   },
-   {
-    "mot": "vend,",
-    "t": 1.363,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.363,
-    "d": 0.2
-   },
-   {
-    "mot": "chacun",
-    "t": 1.583,
-    "d": 0.2
-   },
-   {
-    "mot": "prend",
-    "t": 1.843,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 2.103,
-    "d": 0.2
-   },
-   {
-    "mot": "part",
-    "t": 2.283,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.463,
-    "d": 0.2
-   },
-   {
-    "mot": "argent.",
-    "t": 2.583,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    71121
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.963,
-  "entendu": "Sinon, on l'avance et chacun prend sa part d'argent."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Voici une phrase courte, et très importante.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Voici",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.449,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 0.609,
-    "d": 0.2
-   },
-   {
-    "mot": "courte,",
-    "t": 0.869,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.529,
-    "d": 0.2
-   },
-   {
-    "mot": "très",
-    "t": 1.649,
-    "d": 0.2
-   },
-   {
-    "mot": "importante.",
-    "t": 1.869,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66100
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.754,
-  "entendu": "Voici une phrase courte et très importante."
  }
 ]

@@ -842,6 +842,64 @@
   "entendu": "الأضحة"
  },
  {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Quand le soleil est levé, on prie ensemble.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.658,
+    "d": 0.2
+   },
+   {
+    "mot": "levé,",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.378,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 1.538,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble.",
+    "t": 1.758,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57556
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.398,
+  "entendu": "Quand le soleil est levé, on prie ensemble."
+ },
+ {
   "id": "t04p1",
   "scene": 4,
   "texte": "Il n'y a pas d'appel, ni le premier, ni le second.",
@@ -1458,6 +1516,124 @@
   "entendu": "Et pour entrer, on prend un autre chemin qu'à l'aller."
  },
  {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Troisième partie. Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.401,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 1.481,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.661,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.821,
+    "d": 0.2
+   },
+   {
+    "mot": "fête",
+    "t": 1.921,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.161,
+    "d": 0.2
+   },
+   {
+    "mot": "sacrifice,",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 3.241,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 3.461,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.841,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.041,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 4.181,
+    "d": 0.2
+   },
+   {
+    "mot": "offre",
+    "t": 4.341,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.741,
+    "d": 0.2
+   },
+   {
+    "mot": "bête,",
+    "t": 4.841,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent",
+    "t": 5.341,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.721,
+    "d": 0.2
+   },
+   {
+    "mot": "mouton.",
+    "t": 6.041,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    154579
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.441,
+  "entendu": "Troisième partie, le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton."
+ },
+ {
   "id": "t07p1",
   "scene": 7,
   "texte": "On prie d'abord. L'imam fait son sacrifice, puis les gens font le leur.",
@@ -1602,6 +1778,262 @@
   "liaisons_absentes": [],
   "duree": 1.958,
   "entendu": "Nous en parlerons dans une autre leçon."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Pour les deux fêtes, en sortant de la maison, on dit à voix haute : اللَّهُ أَكْبَرُ.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.309,
+    "d": 0.2
+   },
+   {
+    "mot": "fêtes,",
+    "t": 0.489,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.049,
+    "d": 0.2
+   },
+   {
+    "mot": "sortant",
+    "t": 1.169,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.549,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.629,
+    "d": 0.2
+   },
+   {
+    "mot": "maison,",
+    "t": 1.729,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.529,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 2.629,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.769,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 2.869,
+    "d": 0.2
+   },
+   {
+    "mot": "haute",
+    "t": 2.989,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 3.789,
+    "d": 0.2
+   },
+   {
+    "mot": "أَكْبَرُ",
+    "t": 4.233,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83728
+   ],
+   [
+    true,
+    90928,
+    112244
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.677,
+  "entendu": "Pour les deux fêtes en sortant de la maison, on dit à voix haute."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "On le répète jusqu'au lieu de la prière. Et quand l'imam le dit dans son discours, on le dit aussi, puis on écoute en silence.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "lieu",
+    "t": 1.062,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.202,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.342,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 1.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.982,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 2.542,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.682,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 2.932,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.022,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 3.182,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.322,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.462,
+    "d": 0.2
+   },
+   {
+    "mot": "discours,",
+    "t": 3.602,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.522,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.662,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 4.782,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 4.942,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 5.602,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 5.882,
+    "d": 0.2
+   },
+   {
+    "mot": "écoute",
+    "t": 6.042,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 6.342,
+    "d": 0.2
+   },
+   {
+    "mot": "silence.",
+    "t": 6.462,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    170186
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.091,
+  "entendu": "On le répète jusqu'au lieu de la prière, et quand l'Immam le dit dans son discours, on le dit aussi, puis on écoute en silence."
  },
  {
   "id": "t09p0",
@@ -2092,6 +2524,69 @@
   "liaisons_absentes": [],
   "duree": 4.282,
   "entendu": "On commence à midi, le premier jour, et on s'arrête à l'aube du quatrième."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Enfin, le matin de la fête, on se prépare.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Enfin,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.805,
+    "d": 0.2
+   },
+   {
+    "mot": "matin",
+    "t": 0.905,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.225,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.405,
+    "d": 0.2
+   },
+   {
+    "mot": "fête,",
+    "t": 1.525,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.145,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.225,
+    "d": 0.2
+   },
+   {
+    "mot": "prépare.",
+    "t": 2.365,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    70210
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.925,
+  "entendu": "Enfin, le matin de la fête, on se prépare."
  },
  {
   "id": "t10p1",
@@ -2663,6 +3158,99 @@
   "liaisons_absentes": [],
   "duree": 1.422,
   "entendu": "On peut aussi la faire chez soi."
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Il n'y a pas de vrai discours, mais l'imam peut donner quelques conseils.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.222,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "vrai",
+    "t": 0.622,
+    "d": 0.2
+   },
+   {
+    "mot": "discours,",
+    "t": 0.782,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.742,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 2.142,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "donner",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "quelques",
+    "t": 2.762,
+    "d": 0.2
+   },
+   {
+    "mot": "conseils.",
+    "t": 3.022,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87400
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.642,
+  "entendu": "Il n'y a pas de vrai discours, mais l'IMAM peut donner quelques conseils."
  },
  {
   "id": "t12p4",
@@ -3957,6 +4545,134 @@
   "entendu": "et cherche la date de la prochaine fête."
  },
  {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "La leçon vingt-trois sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.387,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.637,
+    "d": 0.2
+   },
+   {
+    "mot": "sera",
+    "t": 0.937,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.237,
+    "d": 0.2
+   },
+   {
+    "mot": "grave,",
+    "t": 1.497,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 2.157,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 2.237,
+    "d": 0.2
+   },
+   {
+    "mot": "utile.",
+    "t": 2.457,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 3.477,
+    "d": 0.2
+   },
+   {
+    "mot": "parlerons",
+    "t": 3.637,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.097,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 4.237,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.397,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.537,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.617,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.677,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 4.917,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 5.117,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.357,
+    "d": 0.2
+   },
+   {
+    "mot": "meurt.",
+    "t": 5.597,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    142967
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.957,
+  "entendu": "La leçon 23 sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt."
+ },
+ {
   "id": "t16p4",
   "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -4048,440 +4764,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Troisième partie. Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.461,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.401,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 1.481,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.821,
-    "d": 0.2
-   },
-   {
-    "mot": "fête",
-    "t": 1.921,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.161,
-    "d": 0.2
-   },
-   {
-    "mot": "sacrifice,",
-    "t": 2.281,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 3.241,
-    "d": 0.2
-   },
-   {
-    "mot": "famille",
-    "t": 3.461,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 3.841,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.041,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 4.181,
-    "d": 0.2
-   },
-   {
-    "mot": "offre",
-    "t": 4.341,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 4.741,
-    "d": 0.2
-   },
-   {
-    "mot": "bête,",
-    "t": 4.841,
-    "d": 0.2
-   },
-   {
-    "mot": "souvent",
-    "t": 5.341,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 5.721,
-    "d": 0.2
-   },
-   {
-    "mot": "mouton.",
-    "t": 6.041,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    154579
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.441,
-  "entendu": "Troisième partie, le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Pour les deux fêtes, en sortant de la maison, on dit à voix haute : اللَّهُ أَكْبَرُ.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.149,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 0.309,
-    "d": 0.2
-   },
-   {
-    "mot": "fêtes,",
-    "t": 0.489,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 1.049,
-    "d": 0.2
-   },
-   {
-    "mot": "sortant",
-    "t": 1.169,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.549,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.629,
-    "d": 0.2
-   },
-   {
-    "mot": "maison,",
-    "t": 1.729,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.529,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 2.629,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.769,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 2.869,
-    "d": 0.2
-   },
-   {
-    "mot": "haute",
-    "t": 2.989,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 3.789,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 4.233,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    83728
-   ],
-   [
-    true,
-    90928,
-    112244
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.677,
-  "entendu": "Pour les deux fêtes en sortant de la maison, on dit à voix haute."
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Il n'y a pas de vrai discours, mais l'imam peut donner quelques conseils.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.162,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.222,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.302,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.302,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "vrai",
-    "t": 0.622,
-    "d": 0.2
-   },
-   {
-    "mot": "discours,",
-    "t": 0.782,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 1.742,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.022,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 2.142,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 2.342,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 2.522,
-    "d": 0.2
-   },
-   {
-    "mot": "quelques",
-    "t": 2.762,
-    "d": 0.2
-   },
-   {
-    "mot": "conseils.",
-    "t": 3.022,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    87400
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.642,
-  "entendu": "Il n'y a pas de vrai discours, mais l'IMAM peut donner quelques conseils."
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Quand le soleil est levé, on prie ensemble.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "soleil",
-    "t": 0.278,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.658,
-    "d": 0.2
-   },
-   {
-    "mot": "levé,",
-    "t": 0.738,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.378,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 1.538,
-    "d": 0.2
-   },
-   {
-    "mot": "ensemble.",
-    "t": 1.758,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    57556
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.398,
-  "entendu": "Quand le soleil est levé, on prie ensemble."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Enfin, le matin de la fête, on se prépare.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Enfin,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.805,
-    "d": 0.2
-   },
-   {
-    "mot": "matin",
-    "t": 0.905,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.225,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.405,
-    "d": 0.2
-   },
-   {
-    "mot": "fête,",
-    "t": 1.525,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.145,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 2.225,
-    "d": 0.2
-   },
-   {
-    "mot": "prépare.",
-    "t": 2.365,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    70210
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.925,
-  "entendu": "Enfin, le matin de la fête, on se prépare."
  }
 ]

@@ -5052,6 +5052,94 @@
   "entendu": "et avant une bonne action, demande-toi, pour qui est-ce que je la fais ?"
  },
  {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon six, nous passons à la pratique : comment se préparer à prier.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.201,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.361,
+    "d": 0.2
+   },
+   {
+    "mot": "six,",
+    "t": 0.611,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "passons",
+    "t": 1.481,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.881,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.981,
+    "d": 0.2
+   },
+   {
+    "mot": "pratique",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 3.141,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.301,
+    "d": 0.2
+   },
+   {
+    "mot": "préparer",
+    "t": 3.541,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.021,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 4.121,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112099
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.671,
+  "entendu": "Dans la leçon 6, nous passons à la pratique. Comment se préparer à prier ?"
+ },
+ {
   "id": "t18p4",
   "scene": 18,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",

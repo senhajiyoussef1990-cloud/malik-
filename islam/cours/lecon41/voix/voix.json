@@ -96,6 +96,217 @@
   "entendu": "Bienvenue dans cette 40 et 1e leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Prier et jeûner, c'est important. Mais اللَّه, سُبْحَانَهُ وَتَعَالَى, regarde aussi comment tu traites les gens.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Prier",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.389,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner,",
+    "t": 0.639,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.149,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.209,
+    "d": 0.2
+   },
+   {
+    "mot": "important.",
+    "t": 1.249,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 2.349,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 2.853,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 3.405,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 4.218,
+    "d": 0.2
+   },
+   {
+    "mot": "regarde",
+    "t": 5.497,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 5.777,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 6.077,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 6.317,
+    "d": 0.2
+   },
+   {
+    "mot": "traites",
+    "t": 6.517,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.797,
+    "d": 0.2
+   },
+   {
+    "mot": "gens.",
+    "t": 6.957,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67263
+   ],
+   [
+    true,
+    68463,
+    80521
+   ],
+   [
+    true,
+    81721,
+    120766
+   ],
+   [
+    false,
+    127966,
+    176857
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.369,
+  "entendu": "Prier et jeûner, c'est important. Mais, regarde aussi comment tu traites les gens."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Aujourd'hui : tes parents, les autres, et le chemin du retour quand on a fauté.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.775,
+    "d": 0.2
+   },
+   {
+    "mot": "parents,",
+    "t": 0.915,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.635,
+    "d": 0.2
+   },
+   {
+    "mot": "autres,",
+    "t": 1.755,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.075,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.415,
+    "d": 0.2
+   },
+   {
+    "mot": "chemin",
+    "t": 2.535,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.815,
+    "d": 0.2
+   },
+   {
+    "mot": "retour",
+    "t": 3.015,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 3.395,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.575,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.735,
+    "d": 0.2
+   },
+   {
+    "mot": "fauté.",
+    "t": 3.875,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101149
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.215,
+  "entendu": "Aujourd'hui, tes parents, les autres et le chemin du retour quand on a faute."
+ },
+ {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -152,6 +363,64 @@
   "liaisons_absentes": [],
   "duree": 2.737,
   "entendu": "D'abord, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Un seul verre d'alcool, est-ce permis ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "seul",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "verre",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.678,
+    "d": 0.2
+   },
+   {
+    "mot": "alcool,",
+    "t": 0.678,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.038,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "permis",
+    "t": 1.778,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57793
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.408,
+  "entendu": "Un seul verre d'alcool est-ce permis ?"
  },
  {
   "id": "t02p2",
@@ -296,6 +565,74 @@
   "liaisons_absentes": [],
   "duree": 0.851,
   "entendu": "Je la laisse."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Être bon avec ses parents est une obligation.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.481,
+    "d": 0.2
+   },
+   {
+    "mot": "Être",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "bon",
+    "t": 1.961,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.561,
+    "d": 0.2
+   },
+   {
+    "mot": "parents",
+    "t": 2.761,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.121,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.621,
+    "d": 0.2
+   },
+   {
+    "mot": "obligation.",
+    "t": 3.801,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    107071
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.461,
+  "entendu": "Deuxième partie, être bon avec ses parents est une obligation."
  },
  {
   "id": "t03p1",
@@ -851,6 +1188,79 @@
   "entendu": "On garde aussi le lien avec le reste de la famille, un appel, une visite, un service."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie. Quand tu rencontres un autre musulman, tu le salues.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.441,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.901,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "rencontres",
+    "t": 2.201,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.701,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 2.821,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman,",
+    "t": 3.081,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.141,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.221,
+    "d": 0.2
+   },
+   {
+    "mot": "salues.",
+    "t": 4.361,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116179
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.841,
+  "entendu": "troisième partie. Quand tu rencontres un autre musulman, tu le salues."
+ },
+ {
   "id": "t05p1",
   "scene": 5,
   "texte": "Quand il est malade, tu lui rends visite.",
@@ -1327,6 +1737,214 @@
   "entendu": "Le premier qui dit bonjour met fin à la dispute, soit celui-là."
  },
  {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "On ne dit pas de mal d'un absent. Mais il y a des exceptions. Ton ami veut se marier, et il te demande ce que tu sais sur la personne. Tu lui dis la vérité, sans exagérer.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.121,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.381,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.561,
+    "d": 0.2
+   },
+   {
+    "mot": "mal",
+    "t": 0.701,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.921,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "absent.",
+    "t": 1.101,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.121,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.341,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.441,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.481,
+    "d": 0.2
+   },
+   {
+    "mot": "exceptions.",
+    "t": 2.601,
+    "d": 0.2
+   },
+   {
+    "mot": "Ton",
+    "t": 3.561,
+    "d": 0.2
+   },
+   {
+    "mot": "ami",
+    "t": 3.641,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 3.881,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.041,
+    "d": 0.2
+   },
+   {
+    "mot": "marier,",
+    "t": 4.201,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.581,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.101,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 5.201,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 5.341,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 5.621,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 5.781,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.921,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 6.041,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 6.221,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.361,
+    "d": 0.2
+   },
+   {
+    "mot": "personne.",
+    "t": 6.461,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 7.341,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 7.421,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 7.601,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 7.721,
+    "d": 0.2
+   },
+   {
+    "mot": "vérité,",
+    "t": 7.841,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 8.281,
+    "d": 0.2
+   },
+   {
+    "mot": "exagérer.",
+    "t": 8.721,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    226115
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.421,
+  "entendu": "on ne dit pas de mal d'un absent. Mais il y a des exceptions. Ton ami veut se marier et il te demande ce que tu sais sur la personne. Tu lui dis la vérité sans exagérer."
+ },
+ {
   "id": "t07p1",
   "scene": 7,
   "texte": "Ce n'est pas de la méchanceté, c'est un conseil.",
@@ -1486,6 +2104,295 @@
   "liaisons_absentes": [],
   "duree": 3.432,
   "entendu": "C'est pareil devant un juge ou pour protéger quelqu'un d'un danger."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Le plus beau caractère, le voici.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.131,
+    "d": 0.2
+   },
+   {
+    "mot": "beau",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "caractère,",
+    "t": 0.491,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.271,
+    "d": 0.2
+   },
+   {
+    "mot": "voici.",
+    "t": 1.471,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48739
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.031,
+  "entendu": "Le plus beau caractère, le voici."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Tu pardonnes à celui qui t'a fait du tort. Tu donnes à celui qui t'a privé. Et tu vas vers celui qui s'est éloigné de toi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonnes",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.202,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.242,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "tort.",
+    "t": 1.482,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.462,
+    "d": 0.2
+   },
+   {
+    "mot": "donnes",
+    "t": 2.682,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 3.202,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.442,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.762,
+    "d": 0.2
+   },
+   {
+    "mot": "privé.",
+    "t": 3.802,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 4.242,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.882,
+    "d": 0.2
+   },
+   {
+    "mot": "vas",
+    "t": 5.002,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 5.122,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 5.302,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.562,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 5.722,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.822,
+    "d": 0.2
+   },
+   {
+    "mot": "éloigné",
+    "t": 5.882,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.262,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 6.362,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160856
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.702,
+  "entendu": "Tu pardonnes à celui qui t'a fait du tort, tu donnes à celui qui t'a privé et tu vas vers celui qui s'est éloigné de toi."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Quatrième partie. Tout le bon comportement tient dans quatre phrases du Prophète.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Tout",
+    "t": 1.653,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.753,
+    "d": 0.2
+   },
+   {
+    "mot": "bon",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "comportement",
+    "t": 2.053,
+    "d": 0.2
+   },
+   {
+    "mot": "tient",
+    "t": 2.693,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.993,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 3.133,
+    "d": 0.2
+   },
+   {
+    "mot": "phrases",
+    "t": 3.433,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.833,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète.",
+    "t": 4.033,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112160
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.673,
+  "entendu": "4e partie. Tout le bon comportement tient dans 4 phrases du prophète."
  },
  {
   "id": "t09p1",
@@ -1881,6 +2788,649 @@
   "entendu": "et quatre. Tu souhaites aux autres ce que tu souhaites pour toi."
  },
  {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "On fait aussi attention à ce que l'on écoute : pas de mensonges, pas de paroles sales, et pas de musique ni de chansons.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.217,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.357,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 0.577,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.897,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.217,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.297,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.417,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.477,
+    "d": 0.2
+   },
+   {
+    "mot": "écoute",
+    "t": 1.537,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.397,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.577,
+    "d": 0.2
+   },
+   {
+    "mot": "mensonges,",
+    "t": 2.717,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.637,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.697,
+    "d": 0.2
+   },
+   {
+    "mot": "paroles",
+    "t": 3.797,
+    "d": 0.2
+   },
+   {
+    "mot": "sales,",
+    "t": 4.137,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.477,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.977,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.137,
+    "d": 0.2
+   },
+   {
+    "mot": "musique",
+    "t": 5.257,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 5.677,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.917,
+    "d": 0.2
+   },
+   {
+    "mot": "chansons.",
+    "t": 6.037,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    158335
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.597,
+  "entendu": "On fait aussi attention à ce que l'on écoute. Pas de mensonges, pas de paroles sales et pas de musique ni de chansons."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Il existe un autre avis : certains savants en permettent une partie. Parle avec un imam.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.427,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "avis",
+    "t": 0.807,
+    "d": 0.2
+   },
+   {
+    "mot": "certains",
+    "t": 1.607,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.487,
+    "d": 0.2
+   },
+   {
+    "mot": "permettent",
+    "t": 2.627,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.067,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 3.187,
+    "d": 0.2
+   },
+   {
+    "mot": "Parle",
+    "t": 4.187,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.527,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.747,
+    "d": 0.2
+   },
+   {
+    "mot": "imam.",
+    "t": 4.967,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129774
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.407,
+  "entendu": "Il existe un autre avis. Certains savants en permettent une partie. Parle avec un imam."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Et le Coran ne se récite pas comme une chanson. On le récite avec calme et respect.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.608,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.768,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 0.928,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.488,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "chanson.",
+    "t": 1.848,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 3.088,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.328,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 3.468,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.888,
+    "d": 0.2
+   },
+   {
+    "mot": "calme",
+    "t": 4.048,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.608,
+    "d": 0.2
+   },
+   {
+    "mot": "respect.",
+    "t": 4.808,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129803
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.408,
+  "entendu": "et le coran ne se récite pas comme une chanson. On le récite avec calme et respect."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Tu vois quelque chose de mal ? Celui qui a l'autorité, comme un chef ou un juge, l'arrête.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "vois",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "quelque",
+    "t": 0.323,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.503,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.843,
+    "d": 0.2
+   },
+   {
+    "mot": "mal",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "Celui",
+    "t": 1.923,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.543,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.663,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.783,
+    "d": 0.2
+   },
+   {
+    "mot": "autorité,",
+    "t": 2.863,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.403,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.743,
+    "d": 0.2
+   },
+   {
+    "mot": "chef",
+    "t": 3.923,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.203,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.483,
+    "d": 0.2
+   },
+   {
+    "mot": "juge,",
+    "t": 4.603,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.243,
+    "d": 0.2
+   },
+   {
+    "mot": "arrête.",
+    "t": 5.423,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    142578
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.941,
+  "entendu": "tu vois quelque chose de mal, celui qui a l'autorité comme un chef ou un juge l'arrête."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Les autres en parlent avec douceur. Et si l'on ne peut pas parler, on n'est pas d'accord dans son cœur.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "parlent",
+    "t": 0.538,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.818,
+    "d": 0.2
+   },
+   {
+    "mot": "douceur.",
+    "t": 0.918,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.178,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.238,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.298,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.398,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.538,
+    "d": 0.2
+   },
+   {
+    "mot": "parler,",
+    "t": 2.678,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.438,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.518,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.578,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.658,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.818,
+    "d": 0.2
+   },
+   {
+    "mot": "accord",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 4.118,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.258,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur.",
+    "t": 4.398,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116105
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.838,
+  "entendu": "Les autres en parlent avec douceur, et si l'on ne peut pas parler, on n'est pas d'accord dans son cœur."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Cinquième partie. Tu fais une bonne action. Pour qui ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.078,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.318,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.378,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne",
+    "t": 1.738,
+    "d": 0.2
+   },
+   {
+    "mot": "action.",
+    "t": 1.918,
+    "d": 0.2
+   },
+   {
+    "mot": "Pour",
+    "t": 2.738,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.858,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    78361
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.265,
+  "entendu": "Cinquième partie, tu fais une bonne action. Pour qui ?"
+ },
+ {
   "id": "t13p1",
   "scene": 13,
   "texte": "Si c'est pour que les gens t'admirent, elle perd sa valeur.",
@@ -2065,6 +3615,89 @@
   "liaisons_absentes": [],
   "duree": 5.342,
   "entendu": "On l'a fait pour Dieu et parfois on la cache un peu pour garder son cœur propre."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Tout le monde fait des erreurs. Le chemin du retour a un nom.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tout",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "monde",
+    "t": 0.286,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.766,
+    "d": 0.2
+   },
+   {
+    "mot": "erreurs.",
+    "t": 0.946,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 2.026,
+    "d": 0.2
+   },
+   {
+    "mot": "chemin",
+    "t": 2.246,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.526,
+    "d": 0.2
+   },
+   {
+    "mot": "retour",
+    "t": 2.746,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.186,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.446,
+    "d": 0.2
+   },
+   {
+    "mot": "nom.",
+    "t": 3.646,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93267
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.886,
+  "entendu": "Tout le monde fait des erreurs. Le chemin du retour a un nom."
  },
  {
   "id": "t14p1",
@@ -2548,6 +4181,139 @@
   "entendu": "et tu demandes pardon à Dieu, si tu retombes, tu reviens encore."
  },
  {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Il te manque des prières, ou des jours de jeûne ? Tu les rattrapes dès maintenant, et tu demandes à Dieu de les accepter.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "manque",
+    "t": 0.399,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.609,
+    "d": 0.2
+   },
+   {
+    "mot": "prières,",
+    "t": 0.729,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.389,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.949,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 2.129,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.349,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 2.529,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.609,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.729,
+    "d": 0.2
+   },
+   {
+    "mot": "rattrapes",
+    "t": 3.869,
+    "d": 0.2
+   },
+   {
+    "mot": "dès",
+    "t": 4.529,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant,",
+    "t": 4.629,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.069,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.409,
+    "d": 0.2
+   },
+   {
+    "mot": "demandes",
+    "t": 5.549,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 6.009,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 6.149,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.349,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.529,
+    "d": 0.2
+   },
+   {
+    "mot": "accepter.",
+    "t": 6.649,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    173965
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.249,
+  "entendu": "Ils te manquent des prières ou des jours de jeûne. Tu les rattrapes dès maintenant et tu demandes à Dieu de les accepter."
+ },
+ {
   "id": "t17p0",
   "scene": 17,
   "texte": "Retiens surtout ceci : ne perds jamais espoir en la miséricorde de Dieu.",
@@ -2730,6 +4496,94 @@
   "liaisons_absentes": [],
   "duree": 1.41,
   "entendu": "Terminons par trois questions."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Première question. Mes parents ne sont pas musulmans. Comment dois-je être avec eux ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.331,
+    "d": 0.2
+   },
+   {
+    "mot": "Mes",
+    "t": 1.251,
+    "d": 0.2
+   },
+   {
+    "mot": "parents",
+    "t": 1.351,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.611,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.791,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.931,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmans.",
+    "t": 2.091,
+    "d": 0.2
+   },
+   {
+    "mot": "Comment",
+    "t": 3.131,
+    "d": 0.2
+   },
+   {
+    "mot": "dois",
+    "t": 3.381,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 3.591,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 3.731,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.871,
+    "d": 0.2
+   },
+   {
+    "mot": "eux",
+    "t": 4.091,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    105866
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.411,
+  "entendu": "Première question, mes parents ne sont pas musulmans. Comment dois-je être avec eux ?"
  },
  {
   "id": "t18p2",
@@ -3020,6 +4874,89 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
+  "id": "t19p1",
+  "scene": 19,
+  "texte": "Si tu es fâché avec quelqu'un, envoie-lui un message aujourd'hui.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.333,
+    "d": 0.2
+   },
+   {
+    "mot": "fâché",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.773,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 0.933,
+    "d": 0.2
+   },
+   {
+    "mot": "un,",
+    "t": 1.153,
+    "d": 0.2
+   },
+   {
+    "mot": "envoie",
+    "t": 2.013,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.333,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.493,
+    "d": 0.2
+   },
+   {
+    "mot": "message",
+    "t": 2.853,
+    "d": 0.2
+   },
+   {
+    "mot": "aujourd'",
+    "t": 3.173,
+    "d": 0.2
+   },
+   {
+    "mot": "hui.",
+    "t": 3.353,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90067
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.753,
+  "entendu": "Si tu es fâché avec quelqu'un, envoie lui un message aujourd'hui."
+ },
+ {
   "id": "t19p2",
   "scene": 19,
   "texte": "Et répare une faute, même toute petite.",
@@ -3071,262 +5008,6 @@
   "liaisons_absentes": [],
   "duree": 2.288,
   "entendu": "et répart une faute même toute petite."
- },
- {
-  "id": "t19p4",
-  "scene": 19,
-  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 2.0,
-  "mots": [
-   {
-    "mot": "Merci",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "attention,",
-    "t": 0.672,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "soin",
-    "t": 1.891,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.192,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "السَّلَامُ",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْكُمْ",
-    "t": 3.583,
-    "d": 0.2
-   },
-   {
-    "mot": "وَرَحْمَةُ",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "وَبَرَكَاتُهُ",
-    "t": 5.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65398
-   ],
-   [
-    true,
-    72598,
-    139513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.813,
-  "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "Tu pardonnes à celui qui t'a fait du tort. Tu donnes à celui qui t'a privé. Et tu vas vers celui qui s'est éloigné de toi.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pardonnes",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.642,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 0.662,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.862,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 1.102,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.202,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 1.242,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 1.362,
-    "d": 0.2
-   },
-   {
-    "mot": "tort.",
-    "t": 1.482,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.462,
-    "d": 0.2
-   },
-   {
-    "mot": "donnes",
-    "t": 2.682,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.062,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 3.202,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 3.442,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 3.642,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 3.762,
-    "d": 0.2
-   },
-   {
-    "mot": "privé.",
-    "t": 3.802,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 4.242,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.882,
-    "d": 0.2
-   },
-   {
-    "mot": "vas",
-    "t": 5.002,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 5.122,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 5.302,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 5.562,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 5.722,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 5.822,
-    "d": 0.2
-   },
-   {
-    "mot": "éloigné",
-    "t": 5.882,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 6.262,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 6.362,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    160856
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.702,
-  "entendu": "Tu pardonnes à celui qui t'a fait du tort, tu donnes à celui qui t'a privé et tu vas vers celui qui s'est éloigné de toi."
  },
  {
   "id": "t19p3",
@@ -3422,776 +5103,79 @@
   "entendu": "Dans la leçon 42, nous parlerons de la propreté du corps et des habits."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Quatrième partie. Tout le bon comportement tient dans quatre phrases du Prophète.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.473,
-    "d": 0.2
-   },
-   {
-    "mot": "Tout",
-    "t": 1.653,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.753,
-    "d": 0.2
-   },
-   {
-    "mot": "bon",
-    "t": 1.893,
-    "d": 0.2
-   },
-   {
-    "mot": "comportement",
-    "t": 2.053,
-    "d": 0.2
-   },
-   {
-    "mot": "tient",
-    "t": 2.693,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 2.993,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 3.133,
-    "d": 0.2
-   },
-   {
-    "mot": "phrases",
-    "t": 3.433,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.833,
-    "d": 0.2
-   },
-   {
-    "mot": "Prophète.",
-    "t": 4.033,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    112160
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.673,
-  "entendu": "4e partie. Tout le bon comportement tient dans 4 phrases du prophète."
- },
- {
-  "id": "t01p1",
-  "scene": 1,
-  "texte": "Aujourd'hui : tes parents, les autres, et le chemin du retour quand on a fauté.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Aujourd'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "hui",
-    "t": 0.215,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 0.775,
-    "d": 0.2
-   },
-   {
-    "mot": "parents,",
-    "t": 0.915,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.635,
-    "d": 0.2
-   },
-   {
-    "mot": "autres,",
-    "t": 1.755,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.075,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.415,
-    "d": 0.2
-   },
-   {
-    "mot": "chemin",
-    "t": 2.535,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.815,
-    "d": 0.2
-   },
-   {
-    "mot": "retour",
-    "t": 3.015,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 3.395,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.575,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 3.735,
-    "d": 0.2
-   },
-   {
-    "mot": "fauté.",
-    "t": 3.875,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    101149
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.215,
-  "entendu": "Aujourd'hui, tes parents, les autres et le chemin du retour quand on a faute."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Quand tu rencontres un autre musulman, tu le salues.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.441,
-    "d": 0.2
-   },
-   {
-    "mot": "Quand",
-    "t": 1.901,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.041,
-    "d": 0.2
-   },
-   {
-    "mot": "rencontres",
-    "t": 2.201,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.701,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 2.821,
-    "d": 0.2
-   },
-   {
-    "mot": "musulman,",
-    "t": 3.081,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.141,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.221,
-    "d": 0.2
-   },
-   {
-    "mot": "salues.",
-    "t": 4.361,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    116179
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.841,
-  "entendu": "troisième partie. Quand tu rencontres un autre musulman, tu le salues."
- },
- {
-  "id": "t19p1",
+  "id": "t19p4",
   "scene": 19,
-  "texte": "Si tu es fâché avec quelqu'un, envoie-lui un message aujourd'hui.",
-  "silence": 0.6,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Si",
+    "mot": "Merci",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 0.213,
-    "d": 0.2
-   },
-   {
-    "mot": "es",
-    "t": 0.333,
-    "d": 0.2
-   },
-   {
-    "mot": "fâché",
-    "t": 0.473,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 0.773,
-    "d": 0.2
-   },
-   {
-    "mot": "quelqu'",
-    "t": 0.933,
-    "d": 0.2
-   },
-   {
-    "mot": "un,",
-    "t": 1.153,
-    "d": 0.2
-   },
-   {
-    "mot": "envoie",
-    "t": 2.013,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 2.333,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.493,
-    "d": 0.2
-   },
-   {
-    "mot": "message",
-    "t": 2.853,
-    "d": 0.2
-   },
-   {
-    "mot": "aujourd'",
-    "t": 3.173,
-    "d": 0.2
-   },
-   {
-    "mot": "hui.",
-    "t": 3.353,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    90067
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.753,
-  "entendu": "Si tu es fâché avec quelqu'un, envoie lui un message aujourd'hui."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Le plus beau caractère, le voici.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 0.131,
-    "d": 0.2
-   },
-   {
-    "mot": "beau",
+    "mot": "pour",
     "t": 0.311,
     "d": 0.2
    },
    {
-    "mot": "caractère,",
-    "t": 0.491,
+    "mot": "ton",
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 1.271,
-    "d": 0.2
-   },
-   {
-    "mot": "voici.",
-    "t": 1.471,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    48739
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.031,
-  "entendu": "Le plus beau caractère, le voici."
- },
- {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Être bon avec ses parents est une obligation.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.481,
-    "d": 0.2
-   },
-   {
-    "mot": "Être",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "bon",
-    "t": 1.961,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 2.281,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 2.561,
-    "d": 0.2
-   },
-   {
-    "mot": "parents",
-    "t": 2.761,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.121,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.621,
-    "d": 0.2
-   },
-   {
-    "mot": "obligation.",
-    "t": 3.801,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    107071
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.461,
-  "entendu": "Deuxième partie, être bon avec ses parents est une obligation."
- },
- {
-  "id": "t02p1",
-  "scene": 2,
-  "texte": "Un seul verre d'alcool, est-ce permis ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "seul",
-    "t": 0.158,
-    "d": 0.2
-   },
-   {
-    "mot": "verre",
-    "t": 0.398,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.678,
-    "d": 0.2
-   },
-   {
-    "mot": "alcool,",
-    "t": 0.678,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.038,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 1.288,
-    "d": 0.2
-   },
-   {
-    "mot": "permis",
-    "t": 1.778,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    57793
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.408,
-  "entendu": "Un seul verre d'alcool est-ce permis ?"
- },
- {
-  "id": "t14p0",
-  "scene": 14,
-  "texte": "Tout le monde fait des erreurs. Le chemin du retour a un nom.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tout",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.146,
-    "d": 0.2
-   },
-   {
-    "mot": "monde",
-    "t": 0.286,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.546,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 0.766,
-    "d": 0.2
-   },
-   {
-    "mot": "erreurs.",
-    "t": 0.946,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.026,
-    "d": 0.2
-   },
-   {
-    "mot": "chemin",
-    "t": 2.246,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.526,
-    "d": 0.2
-   },
-   {
-    "mot": "retour",
-    "t": 2.746,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 3.186,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.446,
-    "d": 0.2
-   },
-   {
-    "mot": "nom.",
-    "t": 3.646,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    93267
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.886,
-  "entendu": "Tout le monde fait des erreurs. Le chemin du retour a un nom."
- },
- {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Cinquième partie. Tu fais une bonne action. Pour qui ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.078,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.318,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 1.378,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.558,
-    "d": 0.2
-   },
-   {
-    "mot": "bonne",
-    "t": 1.738,
-    "d": 0.2
-   },
-   {
-    "mot": "action.",
-    "t": 1.918,
-    "d": 0.2
-   },
-   {
-    "mot": "Pour",
-    "t": 2.738,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.858,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    78361
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.265,
-  "entendu": "Cinquième partie, tu fais une bonne action. Pour qui ?"
- },
- {
-  "id": "t11p0",
-  "scene": 11,
-  "texte": "On fait aussi attention à ce que l'on écoute : pas de mensonges, pas de paroles sales, et pas de musique ni de chansons.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.217,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 0.357,
-    "d": 0.2
-   },
-   {
-    "mot": "attention",
-    "t": 0.577,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.897,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 1.217,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.297,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.417,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.477,
-    "d": 0.2
-   },
-   {
-    "mot": "écoute",
-    "t": 1.537,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.397,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.577,
-    "d": 0.2
-   },
-   {
-    "mot": "mensonges,",
-    "t": 2.717,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 3.637,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.697,
-    "d": 0.2
-   },
-   {
-    "mot": "paroles",
-    "t": 3.797,
-    "d": 0.2
-   },
-   {
-    "mot": "sales,",
-    "t": 4.137,
+    "mot": "attention,",
+    "t": 0.672,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 4.477,
+    "t": 1.092,
     "d": 0.2
    },
    {
-    "mot": "pas",
-    "t": 4.977,
+    "mot": "prends",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 5.137,
-    "d": 0.2
-   },
-   {
-    "mot": "musique",
-    "t": 5.257,
-    "d": 0.2
-   },
-   {
-    "mot": "ni",
-    "t": 5.677,
+    "mot": "soin",
+    "t": 1.891,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 5.917,
+    "t": 2.192,
     "d": 0.2
    },
    {
-    "mot": "chansons.",
-    "t": 6.037,
+    "mot": "toi.",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "السَّلَامُ",
+    "t": 3.025,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
+    "d": 0.2
+   },
+   {
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -4199,659 +5183,16 @@
    [
     false,
     0,
-    158335
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.597,
-  "entendu": "On fait aussi attention à ce que l'on écoute. Pas de mensonges, pas de paroles sales et pas de musique ni de chansons."
- },
- {
-  "id": "t01p0",
-  "scene": 1,
-  "texte": "Prier et jeûner, c'est important. Mais اللَّه, سُبْحَانَهُ وَتَعَالَى, regarde aussi comment tu traites les gens.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Prier",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.389,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner,",
-    "t": 0.639,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.149,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.209,
-    "d": 0.2
-   },
-   {
-    "mot": "important.",
-    "t": 1.249,
-    "d": 0.2
-   },
-   {
-    "mot": "Mais",
-    "t": 2.349,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّه",
-    "t": 2.853,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 3.405,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 4.218,
-    "d": 0.2
-   },
-   {
-    "mot": "regarde",
-    "t": 5.497,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 5.777,
-    "d": 0.2
-   },
-   {
-    "mot": "comment",
-    "t": 6.077,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 6.317,
-    "d": 0.2
-   },
-   {
-    "mot": "traites",
-    "t": 6.517,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 6.797,
-    "d": 0.2
-   },
-   {
-    "mot": "gens.",
-    "t": 6.957,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    67263
+    65398
    ],
    [
     true,
-    68463,
-    80521
-   ],
-   [
-    true,
-    81721,
-    120766
-   ],
-   [
-    false,
-    127966,
-    176857
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.369,
-  "entendu": "Prier et jeûner, c'est important. Mais, regarde aussi comment tu traites les gens."
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Les autres en parlent avec douceur. Et si l'on ne peut pas parler, on n'est pas d'accord dans son cœur.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Les",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "autres",
-    "t": 0.158,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 0.398,
-    "d": 0.2
-   },
-   {
-    "mot": "parlent",
-    "t": 0.538,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 0.818,
-    "d": 0.2
-   },
-   {
-    "mot": "douceur.",
-    "t": 0.918,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 1.558,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 2.018,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.178,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.238,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.298,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 2.398,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.538,
-    "d": 0.2
-   },
-   {
-    "mot": "parler,",
-    "t": 2.678,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.438,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 3.518,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.578,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 3.658,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.818,
-    "d": 0.2
-   },
-   {
-    "mot": "accord",
-    "t": 3.898,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 4.118,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 4.258,
-    "d": 0.2
-   },
-   {
-    "mot": "cœur.",
-    "t": 4.398,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    116105
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.838,
-  "entendu": "Les autres en parlent avec douceur, et si l'on ne peut pas parler, on n'est pas d'accord dans son cœur."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Tu vois quelque chose de mal ? Celui qui a l'autorité, comme un chef ou un juge, l'arrête.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "vois",
-    "t": 0.143,
-    "d": 0.2
-   },
-   {
-    "mot": "quelque",
-    "t": 0.323,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 0.503,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.843,
-    "d": 0.2
-   },
-   {
-    "mot": "mal",
-    "t": 1.023,
-    "d": 0.2
-   },
-   {
-    "mot": "Celui",
-    "t": 1.923,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.543,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.663,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.783,
-    "d": 0.2
-   },
-   {
-    "mot": "autorité,",
-    "t": 2.863,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 3.403,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.743,
-    "d": 0.2
-   },
-   {
-    "mot": "chef",
-    "t": 3.923,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 4.203,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.483,
-    "d": 0.2
-   },
-   {
-    "mot": "juge,",
-    "t": 4.603,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 5.243,
-    "d": 0.2
-   },
-   {
-    "mot": "arrête.",
-    "t": 5.423,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    142578
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.941,
-  "entendu": "tu vois quelque chose de mal, celui qui a l'autorité comme un chef ou un juge l'arrête."
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Il existe un autre avis : certains savants en permettent une partie. Parle avec un imam.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "existe",
-    "t": 0.147,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.427,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 0.587,
-    "d": 0.2
-   },
-   {
-    "mot": "avis",
-    "t": 0.807,
-    "d": 0.2
-   },
-   {
-    "mot": "certains",
-    "t": 1.607,
-    "d": 0.2
-   },
-   {
-    "mot": "savants",
-    "t": 1.947,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 2.487,
-    "d": 0.2
-   },
-   {
-    "mot": "permettent",
-    "t": 2.627,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.067,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 3.187,
-    "d": 0.2
-   },
-   {
-    "mot": "Parle",
-    "t": 4.187,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 4.527,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.747,
-    "d": 0.2
-   },
-   {
-    "mot": "imam.",
-    "t": 4.967,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    129774
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.407,
-  "entendu": "Il existe un autre avis. Certains savants en permettent une partie. Parle avec un imam."
- },
- {
-  "id": "t18p1",
-  "scene": 18,
-  "texte": "Première question. Mes parents ne sont pas musulmans. Comment dois-je être avec eux ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Première",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.331,
-    "d": 0.2
-   },
-   {
-    "mot": "Mes",
-    "t": 1.251,
-    "d": 0.2
-   },
-   {
-    "mot": "parents",
-    "t": 1.351,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.611,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 1.791,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.931,
-    "d": 0.2
-   },
-   {
-    "mot": "musulmans.",
-    "t": 2.091,
-    "d": 0.2
-   },
-   {
-    "mot": "Comment",
-    "t": 3.131,
-    "d": 0.2
-   },
-   {
-    "mot": "dois",
-    "t": 3.381,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 3.591,
-    "d": 0.2
-   },
-   {
-    "mot": "être",
-    "t": 3.731,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.871,
-    "d": 0.2
-   },
-   {
-    "mot": "eux",
-    "t": 4.091,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    105866
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.411,
-  "entendu": "Première question, mes parents ne sont pas musulmans. Comment dois-je être avec eux ?"
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Et le Coran ne se récite pas comme une chanson. On le récite avec calme et respect.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.128,
-    "d": 0.2
-   },
-   {
-    "mot": "Coran",
-    "t": 0.248,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.608,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.768,
-    "d": 0.2
-   },
-   {
-    "mot": "récite",
-    "t": 0.928,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.288,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 1.488,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.688,
-    "d": 0.2
-   },
-   {
-    "mot": "chanson.",
-    "t": 1.848,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 3.088,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.328,
-    "d": 0.2
-   },
-   {
-    "mot": "récite",
-    "t": 3.468,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.888,
-    "d": 0.2
-   },
-   {
-    "mot": "calme",
-    "t": 4.048,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.608,
-    "d": 0.2
-   },
-   {
-    "mot": "respect.",
-    "t": 4.808,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    129803
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.408,
-  "entendu": "et le coran ne se récite pas comme une chanson. On le récite avec calme et respect."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

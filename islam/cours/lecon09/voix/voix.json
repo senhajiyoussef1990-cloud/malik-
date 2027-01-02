@@ -1916,6 +1916,189 @@
   "entendu": "Tu penses que tu n'en trouveras pas ? Alors n'attends pas, purifie-toi avec la terre dès le début."
  },
  {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière. C'est pareil si tu espères arriver à l'eau, mais que tu as peur d'arriver trop tard.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.102,
+    "d": 0.2
+   },
+   {
+    "mot": "sais",
+    "t": 0.242,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.682,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 1.822,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 1.962,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.162,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 2.382,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.582,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.702,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 2.822,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.862,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.022,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil",
+    "t": 4.142,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.702,
+    "d": 0.2
+   },
+   {
+    "mot": "espères",
+    "t": 4.842,
+    "d": 0.2
+   },
+   {
+    "mot": "arriver",
+    "t": 5.262,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.562,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.782,
+    "d": 0.2
+   },
+   {
+    "mot": "eau,",
+    "t": 5.862,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 6.522,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.682,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 6.822,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 6.982,
+    "d": 0.2
+   },
+   {
+    "mot": "peur",
+    "t": 7.102,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 7.322,
+    "d": 0.2
+   },
+   {
+    "mot": "arriver",
+    "t": 7.482,
+    "d": 0.2
+   },
+   {
+    "mot": "trop",
+    "t": 7.722,
+    "d": 0.2
+   },
+   {
+    "mot": "tard.",
+    "t": 7.922,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    202375
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.432,
+  "entendu": "Tu ne sais pas ? Alors fais-le au milieu du temps de la prière. C'est pareil si tu espères arriver à l'eau, mais que tu as peur d'arriver trop tard."
+ },
+ {
   "id": "t07p0",
   "scene": 7,
   "texte": "Parfois, on a déjà prié sans eau, et on trouve de l'eau avant la fin du temps de la prière. Trois personnes recommencent alors leur prière.",
@@ -2741,6 +2924,114 @@
   "liaisons_absentes": [],
   "duree": 4.651,
   "entendu": "Mais il existe un autre avis, même ce malade refait les gestes pour chaque prière."
+ },
+ {
+  "id": "t08p4",
+  "scene": 8,
+  "texte": "Et les prières oubliées ? D'après مَالِك, on peut les rattraper toutes après une seule fois.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 0.258,
+    "d": 0.2
+   },
+   {
+    "mot": "oubliées",
+    "t": 0.618,
+    "d": 0.2
+   },
+   {
+    "mot": "D'",
+    "t": 1.678,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.918,
+    "d": 0.2
+   },
+   {
+    "mot": "مَالِك",
+    "t": 2.431,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.897,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.977,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.117,
+    "d": 0.2
+   },
+   {
+    "mot": "rattraper",
+    "t": 4.237,
+    "d": 0.2
+   },
+   {
+    "mot": "toutes",
+    "t": 4.717,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.937,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.337,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 5.517,
+    "d": 0.2
+   },
+   {
+    "mot": "fois.",
+    "t": 5.677,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57156
+   ],
+   [
+    true,
+    58356,
+    75618
+   ],
+   [
+    false,
+    82818,
+    144408
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.017,
+  "entendu": "et les prières oubliées, d'après Malik, on peut les rattraper toutes après une seule fois."
  },
  {
   "id": "t09p0",
@@ -4529,6 +4820,119 @@
   "entendu": "Il y a une seule condition, ne rien oublier des doigts jusqu'au coude."
  },
  {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Et ceux qui doivent faire le grand lavage de la leçon huit, après l'intimité ou après les règles ?",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.322,
+    "d": 0.2
+   },
+   {
+    "mot": "doivent",
+    "t": 0.502,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.022,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 1.222,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage",
+    "t": 1.442,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 2.142,
+    "d": 0.2
+   },
+   {
+    "mot": "huit,",
+    "t": 2.392,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.482,
+    "d": 0.2
+   },
+   {
+    "mot": "intimité",
+    "t": 3.642,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.242,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.522,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.762,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 4.942,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129643
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.402,
+  "entendu": "et ceux qui doivent faire le grand lavage de la leçon 8 après l'intimité ou après les règles."
+ },
+ {
   "id": "t17p1",
   "scene": 17,
   "texte": "S'ils ne trouvent pas d'eau, ils font les mêmes gestes, et ils peuvent prier.",
@@ -4753,6 +5157,169 @@
   "liaisons_absentes": [],
   "duree": 7.362,
   "entendu": "Et si l'eau arrive plus tard, alors ils font le grand lavage. Mais ils ne refont pas les prières déjà faites."
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Une femme s'est purifiée avec la terre après ses règles, ou après un accouchement ? Son mari et elle attendent d'avoir assez d'eau avant toute relation intime.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.178,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.658,
+    "d": 0.2
+   },
+   {
+    "mot": "purifiée",
+    "t": 0.698,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.238,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.378,
+    "d": 0.2
+   },
+   {
+    "mot": "terre",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.938,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.158,
+    "d": 0.2
+   },
+   {
+    "mot": "règles,",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.938,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 3.198,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.398,
+    "d": 0.2
+   },
+   {
+    "mot": "accouchement",
+    "t": 3.598,
+    "d": 0.2
+   },
+   {
+    "mot": "Son",
+    "t": 4.858,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 5.098,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.398,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 5.818,
+    "d": 0.2
+   },
+   {
+    "mot": "attendent",
+    "t": 6.018,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 6.438,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 6.498,
+    "d": 0.2
+   },
+   {
+    "mot": "assez",
+    "t": 6.618,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 6.918,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 7.098,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 7.198,
+    "d": 0.2
+   },
+   {
+    "mot": "toute",
+    "t": 7.418,
+    "d": 0.2
+   },
+   {
+    "mot": "relation",
+    "t": 7.638,
+    "d": 0.2
+   },
+   {
+    "mot": "intime.",
+    "t": 8.078,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    206362
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.598,
+  "entendu": "Une femme s'est purifiée avec la terre après ses règles ou après un accouchement. Son mari et elle attendent d'avoir assez d'eau avant toute relation intime."
  },
  {
   "id": "t18p0",
@@ -7038,6 +7605,84 @@
   "entendu": "et retient le mot."
  },
  {
+  "id": "t24p3",
+  "scene": 24,
+  "texte": "Dans la leçon dix, nous verrons les cinq prières, et leurs heures.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.22,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.38,
+    "d": 0.2
+   },
+   {
+    "mot": "dix,",
+    "t": 0.63,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.38,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 1.46,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.8,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq",
+    "t": 1.92,
+    "d": 0.2
+   },
+   {
+    "mot": "prières,",
+    "t": 2.2,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.88,
+    "d": 0.2
+   },
+   {
+    "mot": "leurs",
+    "t": 3.52,
+    "d": 0.2
+   },
+   {
+    "mot": "heures.",
+    "t": 3.7,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    100321
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.18,
+  "entendu": "Dans la leçon 10, nous verrons les cinq prières et leurs heures."
+ },
+ {
   "id": "t24p4",
   "scene": 24,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -7129,374 +7774,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Tu ne sais pas ? Alors, fais-le au milieu du temps de la prière. C'est pareil si tu espères arriver à l'eau, mais que tu as peur d'arriver trop tard.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.102,
-    "d": 0.2
-   },
-   {
-    "mot": "sais",
-    "t": 0.242,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.322,
-    "d": 0.2
-   },
-   {
-    "mot": "Alors,",
-    "t": 1.102,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 1.362,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.682,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 1.822,
-    "d": 0.2
-   },
-   {
-    "mot": "milieu",
-    "t": 1.962,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.162,
-    "d": 0.2
-   },
-   {
-    "mot": "temps",
-    "t": 2.382,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.582,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.702,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 2.822,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.862,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.022,
-    "d": 0.2
-   },
-   {
-    "mot": "pareil",
-    "t": 4.142,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 4.382,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.702,
-    "d": 0.2
-   },
-   {
-    "mot": "espères",
-    "t": 4.842,
-    "d": 0.2
-   },
-   {
-    "mot": "arriver",
-    "t": 5.262,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.562,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 5.782,
-    "d": 0.2
-   },
-   {
-    "mot": "eau,",
-    "t": 5.862,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 6.522,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 6.682,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 6.822,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 6.982,
-    "d": 0.2
-   },
-   {
-    "mot": "peur",
-    "t": 7.102,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 7.322,
-    "d": 0.2
-   },
-   {
-    "mot": "arriver",
-    "t": 7.482,
-    "d": 0.2
-   },
-   {
-    "mot": "trop",
-    "t": 7.722,
-    "d": 0.2
-   },
-   {
-    "mot": "tard.",
-    "t": 7.922,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    202375
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.432,
-  "entendu": "Tu ne sais pas ? Alors fais-le au milieu du temps de la prière. C'est pareil si tu espères arriver à l'eau, mais que tu as peur d'arriver trop tard."
- },
- {
-  "id": "t08p4",
-  "scene": 8,
-  "texte": "Et les prières oubliées ? D'après مَالِك, on peut les rattraper toutes après une seule fois.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "prières",
-    "t": 0.258,
-    "d": 0.2
-   },
-   {
-    "mot": "oubliées",
-    "t": 0.618,
-    "d": 0.2
-   },
-   {
-    "mot": "D'",
-    "t": 1.678,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 1.918,
-    "d": 0.2
-   },
-   {
-    "mot": "مَالِك",
-    "t": 2.431,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.897,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 3.977,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.117,
-    "d": 0.2
-   },
-   {
-    "mot": "rattraper",
-    "t": 4.237,
-    "d": 0.2
-   },
-   {
-    "mot": "toutes",
-    "t": 4.717,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 4.937,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 5.337,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 5.517,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 5.677,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    57156
-   ],
-   [
-    true,
-    58356,
-    75618
-   ],
-   [
-    false,
-    82818,
-    144408
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.017,
-  "entendu": "et les prières oubliées, d'après Malik, on peut les rattraper toutes après une seule fois."
- },
- {
-  "id": "t24p3",
-  "scene": 24,
-  "texte": "Dans la leçon dix, nous verrons les cinq prières, et leurs heures.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.22,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.38,
-    "d": 0.2
-   },
-   {
-    "mot": "dix,",
-    "t": 0.63,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.38,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 1.46,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.8,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq",
-    "t": 1.92,
-    "d": 0.2
-   },
-   {
-    "mot": "prières,",
-    "t": 2.2,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.88,
-    "d": 0.2
-   },
-   {
-    "mot": "leurs",
-    "t": 3.52,
-    "d": 0.2
-   },
-   {
-    "mot": "heures.",
-    "t": 3.7,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    100321
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.18,
-  "entendu": "Dans la leçon 10, nous verrons les cinq prières et leurs heures."
  }
 ]

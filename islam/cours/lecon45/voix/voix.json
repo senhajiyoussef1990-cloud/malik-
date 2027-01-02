@@ -91,6 +91,154 @@
   "entendu": "Bienvenue dans cette 45ème leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "On peut parler à اللَّه, سُبْحَانَهُ وَتَعَالَى, partout et tout le temps : en sortant de chez soi, à la mosquée, ou en voyage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "parler",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.501,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 1.151,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 1.703,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 2.517,
+    "d": 0.2
+   },
+   {
+    "mot": "partout",
+    "t": 3.63,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 4.102,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.202,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 4.322,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.502,
+    "d": 0.2
+   },
+   {
+    "mot": "sortant",
+    "t": 4.922,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.222,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 5.342,
+    "d": 0.2
+   },
+   {
+    "mot": "soi,",
+    "t": 5.522,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.782,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.142,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée,",
+    "t": 6.222,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 6.662,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 6.982,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 7.062,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    26421
+   ],
+   [
+    true,
+    27621,
+    39679
+   ],
+   [
+    true,
+    40879,
+    79924
+   ],
+   [
+    false,
+    87124,
+    182867
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.619,
+  "entendu": "On peut parler à Partout et tout le temps, en sortant de chez soi, à la mosquée ou en voyage."
+ },
+ {
   "id": "t01p1",
   "scene": 1,
   "texte": "Voici de petites phrases que le Prophète disait. Choisis-en une, et commence par celle-là.",
@@ -437,6 +585,74 @@
   "liaisons_absentes": [],
   "duree": 1.663,
   "entendu": "trois fois, pas plus."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Tu sors de chez toi ? Écoute cette phrase.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.984,
+    "d": 0.2
+   },
+   {
+    "mot": "sors",
+    "t": 2.204,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 2.504,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 2.644,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute",
+    "t": 3.644,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.044,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase.",
+    "t": 4.204,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110970
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.624,
+  "entendu": "deuxième partie. Tu sors de chez toi, écoute cette phrase."
  },
  {
   "id": "t03p1",
@@ -1342,6 +1558,295 @@
   "entendu": "il n'y a pas d'autre Dieu que Dieu seul, sans associer. A Lui le Royaume, à Lui la louange et il peut tout."
  },
  {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Même en sortant des toilettes, on remercie Dieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Même",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.24,
+    "d": 0.2
+   },
+   {
+    "mot": "sortant",
+    "t": 0.44,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.88,
+    "d": 0.2
+   },
+   {
+    "mot": "toilettes,",
+    "t": 1.02,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.88,
+    "d": 0.2
+   },
+   {
+    "mot": "remercie",
+    "t": 1.96,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 2.46,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66723
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.78,
+  "entendu": "Même en sortant des toilettes, on remercie Dieu."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Il nous a donné le plaisir de manger, Il a fait sortir ce qui est mauvais, et Il a gardé notre force.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 0.125,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.265,
+    "d": 0.2
+   },
+   {
+    "mot": "donné",
+    "t": 0.425,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.605,
+    "d": 0.2
+   },
+   {
+    "mot": "plaisir",
+    "t": 0.745,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.145,
+    "d": 0.2
+   },
+   {
+    "mot": "manger,",
+    "t": 1.325,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.205,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.285,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.385,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir",
+    "t": 2.525,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.865,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.125,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.265,
+    "d": 0.2
+   },
+   {
+    "mot": "mauvais,",
+    "t": 3.325,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.605,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 4.405,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.525,
+    "d": 0.2
+   },
+   {
+    "mot": "gardé",
+    "t": 4.625,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 4.945,
+    "d": 0.2
+   },
+   {
+    "mot": "force.",
+    "t": 5.045,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137409
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.725,
+  "entendu": "Il nous a donné le plaisir de manger, il a fait sortir ce qui est mauvais et il a gardé notre force."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Quatrième partie. Tu dors dans un nouvel endroit, ou tu as peur de quelque chose ? Dis ceci.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.488,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.508,
+    "d": 0.2
+   },
+   {
+    "mot": "dors",
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.888,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.048,
+    "d": 0.2
+   },
+   {
+    "mot": "nouvel",
+    "t": 2.228,
+    "d": 0.2
+   },
+   {
+    "mot": "endroit,",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.808,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.548,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.688,
+    "d": 0.2
+   },
+   {
+    "mot": "peur",
+    "t": 3.808,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.028,
+    "d": 0.2
+   },
+   {
+    "mot": "quelque",
+    "t": 4.148,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 4.288,
+    "d": 0.2
+   },
+   {
+    "mot": "Dis",
+    "t": 5.148,
+    "d": 0.2
+   },
+   {
+    "mot": "ceci.",
+    "t": 5.388,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139402
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.808,
+  "entendu": "Quatrième partie. Tu dors dans un nouvel endroit où tu as peur de quelque chose, dit ceci."
+ },
+ {
   "id": "t07p1",
   "scene": 7,
   "texte": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
@@ -1589,6 +2094,177 @@
   "liaisons_absentes": [],
   "duree": 5.304,
   "entendu": "écoute encore et répète."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Tu rentres chez toi ? Tu dis : ce que Dieu veut arrive, il n'y a de force qu'avec Lui.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "rentres",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 1.602,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.542,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.702,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive,",
+    "t": 3.172,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.742,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.842,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.962,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.022,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.042,
+    "d": 0.2
+   },
+   {
+    "mot": "force",
+    "t": 4.142,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 4.442,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.622,
+    "d": 0.2
+   },
+   {
+    "mot": "Lui.",
+    "t": 4.902,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    126806
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.284,
+  "entendu": "Tu rentres chez toi ? Tu dis, ce que Dieu veut t'arrives, il n'y a de force qu'avec lui."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "La phrase arabe est à l'écran.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.921,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.1,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.24,
+    "d": 0.2
+   },
+   {
+    "mot": "écran.",
+    "t": 1.3,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    41292
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.72,
+  "entendu": "La phrase arabe est à l'écran."
  },
  {
   "id": "t09p0",
@@ -2591,6 +3267,252 @@
   "entendu": "Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant."
  },
  {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Pour un long voyage, un jour et une nuit ou plus, une femme part avec son mari, ou avec un proche de sa famille.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "long",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage,",
+    "t": 0.418,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.298,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 1.358,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.618,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.798,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit",
+    "t": 1.998,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.198,
+    "d": 0.2
+   },
+   {
+    "mot": "plus,",
+    "t": 2.318,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.138,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.238,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 3.478,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.778,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.978,
+    "d": 0.2
+   },
+   {
+    "mot": "mari,",
+    "t": 4.178,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.538,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.078,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.258,
+    "d": 0.2
+   },
+   {
+    "mot": "proche",
+    "t": 5.418,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.738,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 5.818,
+    "d": 0.2
+   },
+   {
+    "mot": "famille.",
+    "t": 5.958,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    158310
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.596,
+  "entendu": "Pour un long voyage, un jour et une nuit ou plus, une femme part avec son mari ou avec un proche de sa famille."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Pour le pèlerinage obligatoire, un groupe de confiance suffit. D'autres savants étendent cette permission aux voyages sûrs.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "pèlerinage",
+    "t": 0.29,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire,",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.85,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe",
+    "t": 1.91,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.13,
+    "d": 0.2
+   },
+   {
+    "mot": "confiance",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "suffit.",
+    "t": 2.65,
+    "d": 0.2
+   },
+   {
+    "mot": "D'",
+    "t": 3.75,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 3.83,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 4.08,
+    "d": 0.2
+   },
+   {
+    "mot": "étendent",
+    "t": 4.33,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 4.81,
+    "d": 0.2
+   },
+   {
+    "mot": "permission",
+    "t": 4.99,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 5.24,
+    "d": 0.2
+   },
+   {
+    "mot": "voyages",
+    "t": 5.49,
+    "d": 0.2
+   },
+   {
+    "mot": "sûrs.",
+    "t": 5.74,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160311
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.68,
+  "entendu": "Pour le pélérinage obligatoire, un groupe de confiance suffit. D'autres savent étendre cette permission au voyage sûr."
+ },
+ {
   "id": "t13p0",
   "scene": 13,
   "texte": "Terminons par trois questions.",
@@ -2743,6 +3665,127 @@
   "liaisons_absentes": [],
   "duree": 0.928,
   "entendu": "33 fois."
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Deuxième question. Peut-on faire son travail à la mosquée ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "Peut",
+    "t": 1.804,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.944,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 2.104,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.284,
+    "d": 0.2
+   },
+   {
+    "mot": "travail",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.744,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.924,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 2.984,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82166
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.424,
+  "entendu": "Deuxième question, peut-on faire son travail à la mosquée ?"
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "Non. C'est un lieu pour prier.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 1.037,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.217,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.297,
+    "d": 0.2
+   },
+   {
+    "mot": "lieu",
+    "t": 1.437,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.617,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 1.817,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56564
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.357,
+  "entendu": "Non, c'est un lieu pour prier."
  },
  {
   "id": "t13p5",
@@ -3065,544 +4108,6 @@
   "entendu": "et lit une page du courant par jour dans ta langue."
  },
  {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 2.0,
-  "mots": [
-   {
-    "mot": "Merci",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "attention,",
-    "t": 0.672,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "soin",
-    "t": 1.891,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.192,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "السَّلَامُ",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْكُمْ",
-    "t": 3.583,
-    "d": 0.2
-   },
-   {
-    "mot": "وَرَحْمَةُ",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "وَبَرَكَاتُهُ",
-    "t": 5.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65398
-   ],
-   [
-    true,
-    72598,
-    139513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.813,
-  "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Pour le pèlerinage obligatoire, un groupe de confiance suffit. D'autres savants étendent cette permission aux voyages sûrs.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.13,
-    "d": 0.2
-   },
-   {
-    "mot": "pèlerinage",
-    "t": 0.29,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire,",
-    "t": 0.85,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.85,
-    "d": 0.2
-   },
-   {
-    "mot": "groupe",
-    "t": 1.91,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.13,
-    "d": 0.2
-   },
-   {
-    "mot": "confiance",
-    "t": 2.27,
-    "d": 0.2
-   },
-   {
-    "mot": "suffit.",
-    "t": 2.65,
-    "d": 0.2
-   },
-   {
-    "mot": "D'",
-    "t": 3.75,
-    "d": 0.2
-   },
-   {
-    "mot": "autres",
-    "t": 3.83,
-    "d": 0.2
-   },
-   {
-    "mot": "savants",
-    "t": 4.08,
-    "d": 0.2
-   },
-   {
-    "mot": "étendent",
-    "t": 4.33,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 4.81,
-    "d": 0.2
-   },
-   {
-    "mot": "permission",
-    "t": 4.99,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 5.24,
-    "d": 0.2
-   },
-   {
-    "mot": "voyages",
-    "t": 5.49,
-    "d": 0.2
-   },
-   {
-    "mot": "sûrs.",
-    "t": 5.74,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    160311
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.68,
-  "entendu": "Pour le pélérinage obligatoire, un groupe de confiance suffit. D'autres savent étendre cette permission au voyage sûr."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "La phrase arabe est à l'écran.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "arabe",
-    "t": 0.42,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.921,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.1,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.24,
-    "d": 0.2
-   },
-   {
-    "mot": "écran.",
-    "t": 1.3,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    41292
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.72,
-  "entendu": "La phrase arabe est à l'écran."
- },
- {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "Non. C'est un lieu pour prier.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Non.",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 1.037,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.217,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.297,
-    "d": 0.2
-   },
-   {
-    "mot": "lieu",
-    "t": 1.437,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 1.617,
-    "d": 0.2
-   },
-   {
-    "mot": "prier.",
-    "t": 1.817,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    56564
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.357,
-  "entendu": "Non, c'est un lieu pour prier."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "Il nous a donné le plaisir de manger, Il a fait sortir ce qui est mauvais, et Il a gardé notre force.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 0.125,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.265,
-    "d": 0.2
-   },
-   {
-    "mot": "donné",
-    "t": 0.425,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.605,
-    "d": 0.2
-   },
-   {
-    "mot": "plaisir",
-    "t": 0.745,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.145,
-    "d": 0.2
-   },
-   {
-    "mot": "manger,",
-    "t": 1.325,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.205,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.285,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 2.385,
-    "d": 0.2
-   },
-   {
-    "mot": "sortir",
-    "t": 2.525,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.865,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 3.125,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.265,
-    "d": 0.2
-   },
-   {
-    "mot": "mauvais,",
-    "t": 3.325,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.605,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 4.405,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 4.525,
-    "d": 0.2
-   },
-   {
-    "mot": "gardé",
-    "t": 4.625,
-    "d": 0.2
-   },
-   {
-    "mot": "notre",
-    "t": 4.945,
-    "d": 0.2
-   },
-   {
-    "mot": "force.",
-    "t": 5.045,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    137409
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.725,
-  "entendu": "Il nous a donné le plaisir de manger, il a fait sortir ce qui est mauvais et il a gardé notre force."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Quatrième partie. Tu dors dans un nouvel endroit, ou tu as peur de quelque chose ? Dis ceci.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.488,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.508,
-    "d": 0.2
-   },
-   {
-    "mot": "dors",
-    "t": 1.688,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.888,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.048,
-    "d": 0.2
-   },
-   {
-    "mot": "nouvel",
-    "t": 2.228,
-    "d": 0.2
-   },
-   {
-    "mot": "endroit,",
-    "t": 2.468,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 2.808,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.548,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 3.688,
-    "d": 0.2
-   },
-   {
-    "mot": "peur",
-    "t": 3.808,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.028,
-    "d": 0.2
-   },
-   {
-    "mot": "quelque",
-    "t": 4.148,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 4.288,
-    "d": 0.2
-   },
-   {
-    "mot": "Dis",
-    "t": 5.148,
-    "d": 0.2
-   },
-   {
-    "mot": "ceci.",
-    "t": 5.388,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    139402
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.808,
-  "entendu": "Quatrième partie. Tu dors dans un nouvel endroit où tu as peur de quelque chose, dit ceci."
- },
- {
   "id": "t14p3",
   "scene": 14,
   "texte": "Dans la leçon quarante-six, nous parlerons des maladies, des médicaments, et du mauvais œil.",
@@ -3696,109 +4201,79 @@
   "entendu": "Dans la leçon 46, nous parlerons des maladies, des médicaments et du mauvais œil."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Tu rentres chez toi ? Tu dis : ce que Dieu veut arrive, il n'y a de force qu'avec Lui.",
-  "silence": 0.6,
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Tu",
+    "mot": "Merci",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "rentres",
-    "t": 0.142,
+    "mot": "pour",
+    "t": 0.311,
     "d": 0.2
    },
    {
-    "mot": "chez",
-    "t": 0.462,
+    "mot": "ton",
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "toi",
-    "t": 0.642,
+    "mot": "attention,",
+    "t": 0.672,
     "d": 0.2
    },
    {
-    "mot": "Tu",
-    "t": 1.362,
+    "mot": "et",
+    "t": 1.092,
     "d": 0.2
    },
    {
-    "mot": "dis",
-    "t": 1.602,
+    "mot": "prends",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "ce",
-    "t": 2.362,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.542,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 2.702,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 2.922,
-    "d": 0.2
-   },
-   {
-    "mot": "arrive,",
-    "t": 3.172,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.742,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 3.842,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 3.962,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 4.022,
+    "mot": "soin",
+    "t": 1.891,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 4.042,
+    "t": 2.192,
     "d": 0.2
    },
    {
-    "mot": "force",
-    "t": 4.142,
+    "mot": "toi.",
+    "t": 2.292,
     "d": 0.2
    },
    {
-    "mot": "qu'",
-    "t": 4.442,
+    "mot": "السَّلَامُ",
+    "t": 3.025,
     "d": 0.2
    },
    {
-    "mot": "avec",
-    "t": 4.622,
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
     "d": 0.2
    },
    {
-    "mot": "Lui.",
-    "t": 4.902,
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 4.698,
+    "d": 0.2
+   },
+   {
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -3806,205 +4281,16 @@
    [
     false,
     0,
-    126806
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.284,
-  "entendu": "Tu rentres chez toi ? Tu dis, ce que Dieu veut t'arrives, il n'y a de force qu'avec lui."
- },
- {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Tu sors de chez toi ? Écoute cette phrase.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.484,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.984,
-    "d": 0.2
-   },
-   {
-    "mot": "sors",
-    "t": 2.204,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.404,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 2.504,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 2.644,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute",
-    "t": 3.644,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 4.044,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase.",
-    "t": 4.204,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
+    65398
+   ],
    [
-    false,
-    0,
-    110970
+    true,
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.624,
-  "entendu": "deuxième partie. Tu sors de chez toi, écoute cette phrase."
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Deuxième question. Peut-on faire son travail à la mosquée ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.144,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.504,
-    "d": 0.2
-   },
-   {
-    "mot": "Peut",
-    "t": 1.804,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.944,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 2.104,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 2.284,
-    "d": 0.2
-   },
-   {
-    "mot": "travail",
-    "t": 2.404,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.744,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.924,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée",
-    "t": 2.984,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    82166
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.424,
-  "entendu": "Deuxième question, peut-on faire son travail à la mosquée ?"
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Même en sortant des toilettes, on remercie Dieu.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Même",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 0.24,
-    "d": 0.2
-   },
-   {
-    "mot": "sortant",
-    "t": 0.44,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 0.88,
-    "d": 0.2
-   },
-   {
-    "mot": "toilettes,",
-    "t": 1.02,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.88,
-    "d": 0.2
-   },
-   {
-    "mot": "remercie",
-    "t": 1.96,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 2.46,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66723
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.78,
-  "entendu": "Même en sortant des toilettes, on remercie Dieu."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

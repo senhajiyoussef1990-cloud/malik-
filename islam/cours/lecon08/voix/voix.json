@@ -86,6 +86,104 @@
   "entendu": "Bienvenue dans cette huitième leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Dans la leçon sept, tu as appris l'ablution. On y lave certaines parties du corps.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.321,
+    "d": 0.2
+   },
+   {
+    "mot": "sept,",
+    "t": 0.571,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.301,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 1.381,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 1.521,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.781,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 1.901,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 3.121,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.401,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 3.521,
+    "d": 0.2
+   },
+   {
+    "mot": "certaines",
+    "t": 3.781,
+    "d": 0.2
+   },
+   {
+    "mot": "parties",
+    "t": 3.981,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.421,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 4.621,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    123393
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.141,
+  "entendu": "Dans la leçon 7, tu as appris l'ablution. On y lave certaines parties du corps."
+ },
+ {
   "id": "t01p1",
   "scene": 1,
   "texte": "Aujourd'hui, tu vas apprendre un autre lavage. Cette fois, on lave tout le corps.",
@@ -658,6 +756,514 @@
   "entendu": "Encore une fois, Al-Russel."
  },
  {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Quand faut-il faire ce grand lavage ? Tu connais déjà les trois cas, depuis la leçon six.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.438,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.698,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 0.878,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.138,
+    "d": 0.2
+   },
+   {
+    "mot": "connais",
+    "t": 2.238,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 2.478,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.778,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.918,
+    "d": 0.2
+   },
+   {
+    "mot": "cas,",
+    "t": 3.158,
+    "d": 0.2
+   },
+   {
+    "mot": "depuis",
+    "t": 3.398,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.198,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 4.418,
+    "d": 0.2
+   },
+   {
+    "mot": "six.",
+    "t": 4.668,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    128460
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.353,
+  "entendu": "Quand faut-il faire ce grand lavage, tu connais déjà les trois cas depuis la Leçon 6."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Après l'intimité, après les règles, et après un accouchement. À chaque fois, c'est obligatoire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Après",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.293,
+    "d": 0.2
+   },
+   {
+    "mot": "intimité,",
+    "t": 0.453,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.233,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.353,
+    "d": 0.2
+   },
+   {
+    "mot": "règles,",
+    "t": 1.533,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.933,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.493,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.733,
+    "d": 0.2
+   },
+   {
+    "mot": "accouchement.",
+    "t": 2.873,
+    "d": 0.2
+   },
+   {
+    "mot": "À",
+    "t": 4.033,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 4.213,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 4.373,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.013,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.093,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 5.133,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143105
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.963,
+  "entendu": "après l'intimité, après les règles, et après un accouchement. À chaque fois, c'est obligatoire."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "L'état où l'on est après l'intimité s'appelle الجَنَابَة.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "état",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 0.344,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.604,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.684,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.764,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.924,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.264,
+    "d": 0.2
+   },
+   {
+    "mot": "intimité",
+    "t": 1.444,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.884,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 2.064,
+    "d": 0.2
+   },
+   {
+    "mot": "الجَنَابَة",
+    "t": 2.593,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61026
+   ],
+   [
+    true,
+    62226,
+    82497
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.437,
+  "entendu": "L'État où l'on est après l'intimité s'appelle Al-Janada."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Les règles de la femme, c'est الحَيْضَة.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "règles",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.459,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.599,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 0.759,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.359,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.819,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَيْضَة",
+    "t": 2.182,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51162
+   ],
+   [
+    true,
+    52362,
+    71349
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.973,
+  "entendu": "Les règles de la femme, c'est Al-Hayda"
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Et le sang qui vient après un accouchement, c'est النِّفَاس.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.129,
+    "d": 0.2
+   },
+   {
+    "mot": "sang",
+    "t": 0.249,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.509,
+    "d": 0.2
+   },
+   {
+    "mot": "vient",
+    "t": 0.709,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.949,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.149,
+    "d": 0.2
+   },
+   {
+    "mot": "accouchement,",
+    "t": 1.329,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.929,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.129,
+    "d": 0.2
+   },
+   {
+    "mot": "النِّفَاس",
+    "t": 2.507,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58973
+   ],
+   [
+    true,
+    60173,
+    87590
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.65,
+  "entendu": "Et le sang qui vient après un accouchement, c'est Anifès."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie. Et si tu fais seulement le grand lavage, sans l'ablution ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.061,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.441,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 1.501,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.661,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.741,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 1.921,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.201,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 2.381,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage,",
+    "t": 2.561,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 3.041,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.501,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution",
+    "t": 3.641,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    98899
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.121,
+  "entendu": "Troisième partie. Et si tu fais seulement le grand lavage sans l'ablution."
+ },
+ {
   "id": "t06p1",
   "scene": 6,
   "texte": "C'est valable, et cela suffit.",
@@ -704,6 +1310,94 @@
   "liaisons_absentes": [],
   "duree": 2.041,
   "entendu": "C'est valable et cela suffit."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Mais il vaut mieux faire aussi l'ablution, comme je vais te le montrer.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.279,
+    "d": 0.2
+   },
+   {
+    "mot": "vaut",
+    "t": 0.479,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux",
+    "t": 0.659,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 0.819,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 1.099,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.419,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution,",
+    "t": 1.559,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 2.499,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 2.839,
+    "d": 0.2
+   },
+   {
+    "mot": "vais",
+    "t": 2.999,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 3.159,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.259,
+    "d": 0.2
+   },
+   {
+    "mot": "montrer.",
+    "t": 3.379,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93565
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.899,
+  "entendu": "Mais il vaut mieux faire aussi l'ablution, comme je vais te le montrer."
  },
  {
   "id": "t07p0",
@@ -767,6 +1461,114 @@
   "liaisons_absentes": [],
   "duree": 4.086,
   "entendu": "Quatrième partie, les gestes. Il y a sept étapes."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Avant tout, il y a l'intention, dans ton cœur. Tu l'as apprise dans la leçon cinq.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Avant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tout,",
+    "t": 0.191,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.671,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.751,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.831,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.911,
+    "d": 0.2
+   },
+   {
+    "mot": "intention,",
+    "t": 0.971,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.451,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.871,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur.",
+    "t": 2.031,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.991,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.111,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.231,
+    "d": 0.2
+   },
+   {
+    "mot": "apprise",
+    "t": 3.251,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.591,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.751,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 3.891,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq.",
+    "t": 4.141,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112576
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.691,
+  "entendu": "Avant tout, il y a l'intention dans ton cœur. Tu l'as apprise dans la leçon 5."
  },
  {
   "id": "t07p2",
@@ -903,6 +1705,79 @@
   "liaisons_absentes": [],
   "duree": 1.984,
   "entendu": "Deuxième étape, l'ablution."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Fais les gestes que tu as appris dans la leçon sept.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Fais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.21,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes",
+    "t": 0.31,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.69,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.77,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.91,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 1.05,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.55,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 1.67,
+    "d": 0.2
+   },
+   {
+    "mot": "sept.",
+    "t": 1.92,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61710
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.571,
+  "entendu": "Fais les gestes que tu as appris dans la leçon 7."
  },
  {
   "id": "t08p2",
@@ -2281,6 +3156,513 @@
   "entendu": "et le dessous des pieds."
  },
  {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "N'oublie pas les plis du corps, entre les fesses et en haut des cuisses, ni tes doigts. Et si tu n'as pas encore lavé tes pieds, c'est maintenant.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "N'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "oublie",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.52,
+    "d": 0.2
+   },
+   {
+    "mot": "plis",
+    "t": 0.64,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.84,
+    "d": 0.2
+   },
+   {
+    "mot": "corps,",
+    "t": 0.96,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 1.34,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.82,
+    "d": 0.2
+   },
+   {
+    "mot": "fesses",
+    "t": 2.0,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.44,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.58,
+    "d": 0.2
+   },
+   {
+    "mot": "haut",
+    "t": 2.83,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.86,
+    "d": 0.2
+   },
+   {
+    "mot": "cuisses,",
+    "t": 2.98,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.74,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 3.92,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts.",
+    "t": 4.02,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 4.92,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 5.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 5.14,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 5.24,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 5.34,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.38,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 5.5,
+    "d": 0.2
+   },
+   {
+    "mot": "lavé",
+    "t": 5.74,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 6.06,
+    "d": 0.2
+   },
+   {
+    "mot": "pieds,",
+    "t": 6.14,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 6.74,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.82,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant.",
+    "t": 6.9,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    176159
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.34,
+  "entendu": "N'oublie pas les plis du corps, entre les fesses et en eau des cuisses, ni tes doigts. Et si tu n'as pas encore lavé tes pieds, c'est maintenant."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "L'homme fait attention à ne pas toucher son sexe avec la paume, le creux de la main.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 0.197,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.437,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 0.677,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.097,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.337,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.397,
+    "d": 0.2
+   },
+   {
+    "mot": "toucher",
+    "t": 1.577,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.997,
+    "d": 0.2
+   },
+   {
+    "mot": "sexe",
+    "t": 2.137,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.557,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.677,
+    "d": 0.2
+   },
+   {
+    "mot": "paume,",
+    "t": 2.877,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.637,
+    "d": 0.2
+   },
+   {
+    "mot": "creux",
+    "t": 3.817,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.197,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.257,
+    "d": 0.2
+   },
+   {
+    "mot": "main.",
+    "t": 4.377,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    113698
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.737,
+  "entendu": "L'homme fait attention à ne pas toucher son sexe avec la paume, le creux de la main."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Il l'a touché après avoir fini ? Il refait seulement l'ablution.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.418,
+    "d": 0.2
+   },
+   {
+    "mot": "touché",
+    "t": 0.479,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.819,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 0.978,
+    "d": 0.2
+   },
+   {
+    "mot": "fini",
+    "t": 1.219,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.419,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 2.538,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 2.919,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.238,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution.",
+    "t": 3.419,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94524
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.938,
+  "entendu": "Il l'a touché après avoir fini. Il refait seulement l'ablution."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Il l'a touché au début, après son ablution ? Il repasse de l'eau sur les parties de l'ablution, avec l'intention de la refaire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "touché",
+    "t": 0.438,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.819,
+    "d": 0.2
+   },
+   {
+    "mot": "début,",
+    "t": 0.918,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.739,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution",
+    "t": 2.218,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.258,
+    "d": 0.2
+   },
+   {
+    "mot": "repasse",
+    "t": 3.618,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.038,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.179,
+    "d": 0.2
+   },
+   {
+    "mot": "eau",
+    "t": 4.298,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 4.398,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.558,
+    "d": 0.2
+   },
+   {
+    "mot": "parties",
+    "t": 4.679,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.898,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.038,
+    "d": 0.2
+   },
+   {
+    "mot": "ablution,",
+    "t": 5.099,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.538,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.038,
+    "d": 0.2
+   },
+   {
+    "mot": "intention",
+    "t": 6.198,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 6.558,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.679,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire.",
+    "t": 6.758,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    175164
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.298,
+  "entendu": "Il l'a touché au début, après son ablution. Il repasse de l'eau sur les parties de l'ablution avec l'intention de la refaire."
+ },
+ {
   "id": "t16p0",
   "scene": 16,
   "texte": "Cinquième partie : reprenons tout, dans l'ordre.",
@@ -3283,1122 +4665,6 @@
   "entendu": "et retient le mot à le rosser."
  },
  {
-  "id": "t18p4",
-  "scene": 18,
-  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-  "silence": 2.0,
-  "mots": [
-   {
-    "mot": "Merci",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "attention,",
-    "t": 0.672,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.092,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 1.692,
-    "d": 0.2
-   },
-   {
-    "mot": "soin",
-    "t": 1.871,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.192,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "السَّلَامُ",
-    "t": 3.025,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَيْكُمْ",
-    "t": 3.583,
-    "d": 0.2
-   },
-   {
-    "mot": "وَرَحْمَةُ",
-    "t": 4.14,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 4.698,
-    "d": 0.2
-   },
-   {
-    "mot": "وَبَرَكَاتُهُ",
-    "t": 5.255,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65398
-   ],
-   [
-    true,
-    72598,
-    139513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.813,
-  "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t15p2",
-  "scene": 15,
-  "texte": "Il l'a touché au début, après son ablution ? Il repasse de l'eau sur les parties de l'ablution, avec l'intention de la refaire.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.298,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.398,
-    "d": 0.2
-   },
-   {
-    "mot": "touché",
-    "t": 0.438,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 0.819,
-    "d": 0.2
-   },
-   {
-    "mot": "début,",
-    "t": 0.918,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 1.739,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 2.018,
-    "d": 0.2
-   },
-   {
-    "mot": "ablution",
-    "t": 2.218,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.258,
-    "d": 0.2
-   },
-   {
-    "mot": "repasse",
-    "t": 3.618,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.038,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.179,
-    "d": 0.2
-   },
-   {
-    "mot": "eau",
-    "t": 4.298,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 4.398,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.558,
-    "d": 0.2
-   },
-   {
-    "mot": "parties",
-    "t": 4.679,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.898,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 5.038,
-    "d": 0.2
-   },
-   {
-    "mot": "ablution,",
-    "t": 5.099,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 5.538,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 6.038,
-    "d": 0.2
-   },
-   {
-    "mot": "intention",
-    "t": 6.198,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 6.558,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 6.679,
-    "d": 0.2
-   },
-   {
-    "mot": "refaire.",
-    "t": 6.758,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    175164
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.298,
-  "entendu": "Il l'a touché au début, après son ablution. Il repasse de l'eau sur les parties de l'ablution avec l'intention de la refaire."
- },
- {
-  "id": "t15p1",
-  "scene": 15,
-  "texte": "Il l'a touché après avoir fini ? Il refait seulement l'ablution.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.318,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.418,
-    "d": 0.2
-   },
-   {
-    "mot": "touché",
-    "t": 0.479,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 0.819,
-    "d": 0.2
-   },
-   {
-    "mot": "avoir",
-    "t": 0.978,
-    "d": 0.2
-   },
-   {
-    "mot": "fini",
-    "t": 1.219,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.419,
-    "d": 0.2
-   },
-   {
-    "mot": "refait",
-    "t": 2.538,
-    "d": 0.2
-   },
-   {
-    "mot": "seulement",
-    "t": 2.919,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.238,
-    "d": 0.2
-   },
-   {
-    "mot": "ablution.",
-    "t": 3.419,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    94524
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.938,
-  "entendu": "Il l'a touché après avoir fini. Il refait seulement l'ablution."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Et le sang qui vient après un accouchement, c'est النِّفَاس.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.129,
-    "d": 0.2
-   },
-   {
-    "mot": "sang",
-    "t": 0.249,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.509,
-    "d": 0.2
-   },
-   {
-    "mot": "vient",
-    "t": 0.709,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 0.949,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.149,
-    "d": 0.2
-   },
-   {
-    "mot": "accouchement,",
-    "t": 1.329,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.929,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.129,
-    "d": 0.2
-   },
-   {
-    "mot": "النِّفَاس",
-    "t": 2.507,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58973
-   ],
-   [
-    true,
-    60173,
-    87590
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.65,
-  "entendu": "Et le sang qui vient après un accouchement, c'est Anifès."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "L'état où l'on est après l'intimité s'appelle الجَنَابَة.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "état",
-    "t": 0.144,
-    "d": 0.2
-   },
-   {
-    "mot": "où",
-    "t": 0.344,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.604,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.684,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.764,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 0.924,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.264,
-    "d": 0.2
-   },
-   {
-    "mot": "intimité",
-    "t": 1.444,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 1.884,
-    "d": 0.2
-   },
-   {
-    "mot": "appelle",
-    "t": 2.064,
-    "d": 0.2
-   },
-   {
-    "mot": "الجَنَابَة",
-    "t": 2.593,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    61026
-   ],
-   [
-    true,
-    62226,
-    82497
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.437,
-  "entendu": "L'État où l'on est après l'intimité s'appelle Al-Janada."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "Fais les gestes que tu as appris dans la leçon sept.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Fais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.21,
-    "d": 0.2
-   },
-   {
-    "mot": "gestes",
-    "t": 0.31,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.69,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.77,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.91,
-    "d": 0.2
-   },
-   {
-    "mot": "appris",
-    "t": 1.05,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.39,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.55,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 1.67,
-    "d": 0.2
-   },
-   {
-    "mot": "sept.",
-    "t": 1.92,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    61710
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.571,
-  "entendu": "Fais les gestes que tu as appris dans la leçon 7."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Les règles de la femme, c'est الحَيْضَة.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Les",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "règles",
-    "t": 0.139,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.459,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.599,
-    "d": 0.2
-   },
-   {
-    "mot": "femme,",
-    "t": 0.759,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.359,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.819,
-    "d": 0.2
-   },
-   {
-    "mot": "الحَيْضَة",
-    "t": 2.182,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    51162
-   ],
-   [
-    true,
-    52362,
-    71349
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.973,
-  "entendu": "Les règles de la femme, c'est Al-Hayda"
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Quand faut-il faire ce grand lavage ? Tu connais déjà les trois cas, depuis la leçon six.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.298,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 0.438,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 0.698,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 0.878,
-    "d": 0.2
-   },
-   {
-    "mot": "lavage",
-    "t": 1.078,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.138,
-    "d": 0.2
-   },
-   {
-    "mot": "connais",
-    "t": 2.238,
-    "d": 0.2
-   },
-   {
-    "mot": "déjà",
-    "t": 2.478,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.778,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 2.918,
-    "d": 0.2
-   },
-   {
-    "mot": "cas,",
-    "t": 3.158,
-    "d": 0.2
-   },
-   {
-    "mot": "depuis",
-    "t": 3.398,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.198,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 4.418,
-    "d": 0.2
-   },
-   {
-    "mot": "six.",
-    "t": 4.668,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    128460
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.353,
-  "entendu": "Quand faut-il faire ce grand lavage, tu connais déjà les trois cas depuis la Leçon 6."
- },
- {
-  "id": "t15p0",
-  "scene": 15,
-  "texte": "L'homme fait attention à ne pas toucher son sexe avec la paume, le creux de la main.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "homme",
-    "t": 0.197,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.437,
-    "d": 0.2
-   },
-   {
-    "mot": "attention",
-    "t": 0.677,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.097,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.337,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.397,
-    "d": 0.2
-   },
-   {
-    "mot": "toucher",
-    "t": 1.577,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 1.997,
-    "d": 0.2
-   },
-   {
-    "mot": "sexe",
-    "t": 2.137,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 2.557,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.677,
-    "d": 0.2
-   },
-   {
-    "mot": "paume,",
-    "t": 2.877,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.637,
-    "d": 0.2
-   },
-   {
-    "mot": "creux",
-    "t": 3.817,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.197,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.257,
-    "d": 0.2
-   },
-   {
-    "mot": "main.",
-    "t": 4.377,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    113698
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.737,
-  "entendu": "L'homme fait attention à ne pas toucher son sexe avec la paume, le creux de la main."
- },
- {
-  "id": "t01p0",
-  "scene": 1,
-  "texte": "Dans la leçon sept, tu as appris l'ablution. On y lave certaines parties du corps.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.321,
-    "d": 0.2
-   },
-   {
-    "mot": "sept,",
-    "t": 0.571,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.301,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 1.381,
-    "d": 0.2
-   },
-   {
-    "mot": "appris",
-    "t": 1.521,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.781,
-    "d": 0.2
-   },
-   {
-    "mot": "ablution.",
-    "t": 1.901,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 3.121,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 3.401,
-    "d": 0.2
-   },
-   {
-    "mot": "lave",
-    "t": 3.521,
-    "d": 0.2
-   },
-   {
-    "mot": "certaines",
-    "t": 3.781,
-    "d": 0.2
-   },
-   {
-    "mot": "parties",
-    "t": 3.981,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.421,
-    "d": 0.2
-   },
-   {
-    "mot": "corps.",
-    "t": 4.621,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    123393
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.141,
-  "entendu": "Dans la leçon 7, tu as appris l'ablution. On y lave certaines parties du corps."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Avant tout, il y a l'intention, dans ton cœur. Tu l'as apprise dans la leçon cinq.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Avant",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tout,",
-    "t": 0.191,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.671,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.751,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.831,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.911,
-    "d": 0.2
-   },
-   {
-    "mot": "intention,",
-    "t": 0.971,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.451,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 1.871,
-    "d": 0.2
-   },
-   {
-    "mot": "cœur.",
-    "t": 2.031,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.991,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.111,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 3.231,
-    "d": 0.2
-   },
-   {
-    "mot": "apprise",
-    "t": 3.251,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.591,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.751,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 3.891,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq.",
-    "t": 4.141,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    112576
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.691,
-  "entendu": "Avant tout, il y a l'intention dans ton cœur. Tu l'as apprise dans la leçon 5."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Troisième partie. Et si tu fais seulement le grand lavage, sans l'ablution ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.061,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 1.441,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 1.501,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 1.741,
-    "d": 0.2
-   },
-   {
-    "mot": "seulement",
-    "t": 1.921,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.201,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 2.381,
-    "d": 0.2
-   },
-   {
-    "mot": "lavage,",
-    "t": 2.561,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 3.041,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.501,
-    "d": 0.2
-   },
-   {
-    "mot": "ablution",
-    "t": 3.641,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    98899
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.121,
-  "entendu": "Troisième partie. Et si tu fais seulement le grand lavage sans l'ablution."
- },
- {
   "id": "t18p3",
   "scene": 18,
   "texte": "Dans la leçon neuf, nous verrons ce que l'on fait quand on n'a pas d'eau.",
@@ -4507,79 +4773,79 @@
   "entendu": "Dans la leçon 9, nous verrons ce que l'on fait quand on n'a pas d'eau."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Mais il vaut mieux faire aussi l'ablution, comme je vais te le montrer.",
-  "silence": 0.9,
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+  "silence": 2.0,
   "mots": [
    {
-    "mot": "Mais",
+    "mot": "Merci",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "il",
-    "t": 0.279,
+    "mot": "pour",
+    "t": 0.311,
     "d": 0.2
    },
    {
-    "mot": "vaut",
-    "t": 0.479,
+    "mot": "ton",
+    "t": 0.532,
     "d": 0.2
    },
    {
-    "mot": "mieux",
-    "t": 0.659,
+    "mot": "attention,",
+    "t": 0.672,
     "d": 0.2
    },
    {
-    "mot": "faire",
-    "t": 0.819,
+    "mot": "et",
+    "t": 1.092,
     "d": 0.2
    },
    {
-    "mot": "aussi",
-    "t": 1.099,
+    "mot": "prends",
+    "t": 1.692,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 1.419,
+    "mot": "soin",
+    "t": 1.871,
     "d": 0.2
    },
    {
-    "mot": "ablution,",
-    "t": 1.559,
+    "mot": "de",
+    "t": 2.192,
     "d": 0.2
    },
    {
-    "mot": "comme",
-    "t": 2.499,
+    "mot": "toi.",
+    "t": 2.292,
     "d": 0.2
    },
    {
-    "mot": "je",
-    "t": 2.839,
+    "mot": "السَّلَامُ",
+    "t": 3.025,
     "d": 0.2
    },
    {
-    "mot": "vais",
-    "t": 2.999,
+    "mot": "عَلَيْكُمْ",
+    "t": 3.583,
     "d": 0.2
    },
    {
-    "mot": "te",
-    "t": 3.159,
+    "mot": "وَرَحْمَةُ",
+    "t": 4.14,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 3.259,
+    "mot": "اللَّهِ",
+    "t": 4.698,
     "d": 0.2
    },
    {
-    "mot": "montrer.",
-    "t": 3.379,
+    "mot": "وَبَرَكَاتُهُ",
+    "t": 5.255,
     "d": 0.2
    }
   ],
@@ -4587,11 +4853,16 @@
    [
     false,
     0,
-    93565
+    65398
+   ],
+   [
+    true,
+    72598,
+    139513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.899,
-  "entendu": "Mais il vaut mieux faire aussi l'ablution, comme je vais te le montrer."
+  "duree": 5.813,
+  "entendu": "Merci pour ton attention et prends soin de toi."
  }
 ]

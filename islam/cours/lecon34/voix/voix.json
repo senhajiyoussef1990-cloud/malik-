@@ -1078,6 +1078,104 @@
   "entendu": "2. Le mari fait un don à sa femme. Ce don est à elle, à personne d'autre."
  },
  {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Trois : il y a deux témoins honnêtes. Sans eux, les mariés ne vivent pas encore ensemble.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Trois",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.861,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.941,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.101,
+    "d": 0.2
+   },
+   {
+    "mot": "témoins",
+    "t": 1.341,
+    "d": 0.2
+   },
+   {
+    "mot": "honnêtes.",
+    "t": 1.801,
+    "d": 0.2
+   },
+   {
+    "mot": "Sans",
+    "t": 2.741,
+    "d": 0.2
+   },
+   {
+    "mot": "eux,",
+    "t": 3.021,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.721,
+    "d": 0.2
+   },
+   {
+    "mot": "mariés",
+    "t": 3.801,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.161,
+    "d": 0.2
+   },
+   {
+    "mot": "vivent",
+    "t": 4.301,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.561,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 4.661,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble.",
+    "t": 4.921,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133460
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.561,
+  "entendu": "Trois, il y a deux témoins honnêtes, sans eux, les mariés ne vivent pas encore ensemble."
+ },
+ {
   "id": "t05p0",
   "scene": 5,
   "texte": "Arrêtons-nous sur l'accord de la femme. On ne marie personne de force.",
@@ -1425,6 +1523,114 @@
   "entendu": "et rappelle-toi, dans ton pays, la loi fixe un âge et elle demande l'accord des deux. On respecte cette loi."
  },
  {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie. Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelqu'",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.741,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "demandé",
+    "t": 2.061,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.401,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 2.621,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.841,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage,",
+    "t": 3.001,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.541,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.001,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 4.121,
+    "d": 0.2
+   },
+   {
+    "mot": "familles",
+    "t": 4.281,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 4.621,
+    "d": 0.2
+   },
+   {
+    "mot": "presque",
+    "t": 4.801,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.061,
+    "d": 0.2
+   },
+   {
+    "mot": "accord.",
+    "t": 5.281,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    137299
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.721,
+  "entendu": "Troisième partie, quelqu'un a demandé une femme en mariage et les deux familles sont presque d'accord."
+ },
+ {
   "id": "t06p1",
   "scene": 6,
   "texte": "Alors, un autre ne vient pas faire sa demande par-dessus.",
@@ -1544,6 +1750,54 @@
   "liaisons_absentes": [],
   "duree": 1.432,
   "entendu": "C'est une question de respect."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Certains mariages ne sont pas permis.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Certains",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mariages",
+    "t": 0.433,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.833,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.153,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 1.393,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47285
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.97,
+  "entendu": "Certains mariages ne sont pas permis."
  },
  {
   "id": "t07p1",
@@ -1825,6 +2079,94 @@
   "entendu": "Et deux hommes ne s'échangent pas leurs filles, sans dons. Une femme n'est pas une marchandise."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Il y a des personnes que l'on ne peut jamais épouser.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.453,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.553,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.653,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "personnes",
+    "t": 1.793,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.173,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.453,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.573,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.613,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 2.753,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 2.933,
+    "d": 0.2
+   },
+   {
+    "mot": "épouser.",
+    "t": 3.233,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94880
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.953,
+  "entendu": "Quatrième partie, il y a des personnes que l'on ne peut jamais épouser."
+ },
+ {
   "id": "t08p1",
   "scene": 8,
   "texte": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces.",
@@ -1933,6 +2275,126 @@
   ],
   "duree": 6.73,
   "entendu": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Il ne se marie pas non plus avec la mère de sa femme, ni avec deux sœurs en même temps.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "marie",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.661,
+    "d": 0.2
+   },
+   {
+    "mot": "non",
+    "t": 0.781,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.881,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.081,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.241,
+    "d": 0.2
+   },
+   {
+    "mot": "mère",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.681,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 1.841,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.701,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.921,
+    "d": 0.2
+   },
+   {
+    "mot": "sœurs",
+    "t": 3.141,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.441,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 3.541,
+    "d": 0.2
+   },
+   {
+    "mot": "temps.",
+    "t": 3.661,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    98473
+   ]
+  ],
+  "liaisons_absentes": [
+   "plus‿avec"
+  ],
+  "duree": 4.103,
+  "entendu": "il ne se marie pas non plus avec la mère de sa femme, ni avec deux sœurs en même temps."
  },
  {
   "id": "t08p3",
@@ -2056,6 +2518,345 @@
   "liaisons_absentes": [],
   "duree": 6.192,
   "entendu": "Pour une femme c'est pareil, ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Une femme qui t'a donné son lait, quand tu étais bébé, est comme une mère pour toi. Ses filles sont comme tes sœurs. Nous verrons les détails dans la prochaine leçon.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.179,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.459,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 0.679,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.759,
+    "d": 0.2
+   },
+   {
+    "mot": "donné",
+    "t": 0.819,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.059,
+    "d": 0.2
+   },
+   {
+    "mot": "lait,",
+    "t": 1.279,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.879,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.139,
+    "d": 0.2
+   },
+   {
+    "mot": "étais",
+    "t": 2.299,
+    "d": 0.2
+   },
+   {
+    "mot": "bébé,",
+    "t": 2.539,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.259,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.359,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.559,
+    "d": 0.2
+   },
+   {
+    "mot": "mère",
+    "t": 3.679,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.859,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 4.059,
+    "d": 0.2
+   },
+   {
+    "mot": "Ses",
+    "t": 4.309,
+    "d": 0.2
+   },
+   {
+    "mot": "filles",
+    "t": 5.259,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 5.659,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 5.779,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 5.999,
+    "d": 0.2
+   },
+   {
+    "mot": "sœurs.",
+    "t": 6.179,
+    "d": 0.2
+   },
+   {
+    "mot": "Nous",
+    "t": 7.159,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 7.299,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 7.619,
+    "d": 0.2
+   },
+   {
+    "mot": "détails",
+    "t": 7.739,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 8.099,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 8.239,
+    "d": 0.2
+   },
+   {
+    "mot": "prochaine",
+    "t": 8.339,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 8.659,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    221532
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.23,
+  "entendu": "Une femme qui t'a donné son lait, quand tu étais bébé, et comme une mère pour toi. Ces filles sont comme tes soeurs. Nous verrons les détails dans la prochaine leçon."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Un musulman peut épouser une femme juive ou chrétienne. Mais pas une femme qui adore plusieurs dieux.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "épouser",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.322,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 1.442,
+    "d": 0.2
+   },
+   {
+    "mot": "juive",
+    "t": 1.682,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "chrétienne.",
+    "t": 2.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 3.602,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.722,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.962,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 4.122,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "adore",
+    "t": 4.542,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 4.702,
+    "d": 0.2
+   },
+   {
+    "mot": "dieux.",
+    "t": 5.082,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130606
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.442,
+  "entendu": "Un musulman peut épouser une femme juive ou chrétienne, mais pas une femme qui adore plusieurs dieux."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "La musulmane, elle, se marie avec un musulman.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmane,",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "elle,",
+    "t": 1.095,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.715,
+    "d": 0.2
+   },
+   {
+    "mot": "marie",
+    "t": 1.815,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.275,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.515,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman.",
+    "t": 2.695,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    79561
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.315,
+  "entendu": "La musulmane, elle, se marie avec un musulman."
  },
  {
   "id": "t11p0",
@@ -2342,6 +3143,49 @@
   "entendu": "Dans beaucoup de pays, la loi n'autorise qu'un seul mariage. Là aussi, on respecte la loi."
  },
  {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Et que doit le mari ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.266,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 0.406,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 0.666,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    23185
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.966,
+  "entendu": "Et que doit le mari ?"
+ },
+ {
   "id": "t12p1",
   "scene": 12,
   "texte": "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
@@ -2501,6 +3345,390 @@
   "liaisons_absentes": [],
   "duree": 2.776,
   "entendu": "Même si elle est riche, son argent reste à elle."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Deux époux deviennent musulmans ensemble ? Ils restent mariés.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "époux",
+    "t": 0.344,
+    "d": 0.2
+   },
+   {
+    "mot": "deviennent",
+    "t": 0.684,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmans",
+    "t": 1.124,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "Ils",
+    "t": 2.964,
+    "d": 0.2
+   },
+   {
+    "mot": "restent",
+    "t": 3.024,
+    "d": 0.2
+   },
+   {
+    "mot": "mariés.",
+    "t": 3.364,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91765
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.824,
+  "entendu": "deux époux deviennent musulmans ensemble, il reste marié."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Si c'est le mari d'une femme juive ou chrétienne qui devient musulman, ils restent mariés aussi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.227,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.707,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.847,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.927,
+    "d": 0.2
+   },
+   {
+    "mot": "juive",
+    "t": 1.107,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.487,
+    "d": 0.2
+   },
+   {
+    "mot": "chrétienne",
+    "t": 1.567,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.067,
+    "d": 0.2
+   },
+   {
+    "mot": "devient",
+    "t": 2.247,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman,",
+    "t": 2.507,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 2.757,
+    "d": 0.2
+   },
+   {
+    "mot": "restent",
+    "t": 3.007,
+    "d": 0.2
+   },
+   {
+    "mot": "mariés",
+    "t": 3.257,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 4.307,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    113926
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.747,
+  "entendu": "Si c'est le mari d'une femme juive ou chrétienne qui devient musulman, il reste marié aussi."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Si c'est la femme seule, c'est plus délicat : elle attend un certain temps, et si son mari devient musulman à son tour, ils restent ensemble. Dans ce cas, ne décide rien dans la précipitation. Parle avec un imam.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.187,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.367,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "seule,",
+    "t": 0.727,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.567,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.607,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.667,
+    "d": 0.2
+   },
+   {
+    "mot": "délicat",
+    "t": 1.807,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.767,
+    "d": 0.2
+   },
+   {
+    "mot": "attend",
+    "t": 2.867,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.107,
+    "d": 0.2
+   },
+   {
+    "mot": "certain",
+    "t": 3.227,
+    "d": 0.2
+   },
+   {
+    "mot": "temps,",
+    "t": 3.407,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.807,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 4.327,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.447,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 4.607,
+    "d": 0.2
+   },
+   {
+    "mot": "devient",
+    "t": 4.827,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 5.127,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.647,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.767,
+    "d": 0.2
+   },
+   {
+    "mot": "tour,",
+    "t": 5.907,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 6.157,
+    "d": 0.2
+   },
+   {
+    "mot": "restent",
+    "t": 6.407,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble.",
+    "t": 7.107,
+    "d": 0.2
+   },
+   {
+    "mot": "Dans",
+    "t": 8.007,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 8.167,
+    "d": 0.2
+   },
+   {
+    "mot": "cas,",
+    "t": 8.347,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 8.907,
+    "d": 0.2
+   },
+   {
+    "mot": "décide",
+    "t": 9.067,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 9.427,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 9.687,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 9.807,
+    "d": 0.2
+   },
+   {
+    "mot": "précipitation.",
+    "t": 9.927,
+    "d": 0.2
+   },
+   {
+    "mot": "Parle",
+    "t": 11.147,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 11.347,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 11.507,
+    "d": 0.2
+   },
+   {
+    "mot": "imam.",
+    "t": 11.687,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    294510
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 12.271,
+  "entendu": "Si c'est la femme seule, c'est plus délicat. Elle attend un certain temps et si son mari devient musulman à son tour, il reste t'ensemble. Dans ce cas, ne décide rien dans la précipitation. Parle avec un imam."
  },
  {
   "id": "t14p0",
@@ -3088,6 +4316,94 @@
   "entendu": "Et si tu as un vrai projet de mariage, parle avec un imam et avec ta mairie."
  },
  {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon trente-cinq, nous parlerons d'un sujet plus triste : la séparation.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.361,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 0.611,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.861,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.701,
+    "d": 0.2
+   },
+   {
+    "mot": "parlerons",
+    "t": 1.761,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.381,
+    "d": 0.2
+   },
+   {
+    "mot": "sujet",
+    "t": 2.461,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.781,
+    "d": 0.2
+   },
+   {
+    "mot": "triste",
+    "t": 3.061,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.961,
+    "d": 0.2
+   },
+   {
+    "mot": "séparation.",
+    "t": 4.081,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    115713
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.821,
+  "entendu": "Dans la leçon 35, nous parlerons d'un sujet plus triste, la séparation."
+ },
+ {
   "id": "t15p4",
   "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
@@ -3179,995 +4495,5 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
- },
- {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Une femme qui t'a donné son lait, quand tu étais bébé, est comme une mère pour toi. Ses filles sont comme tes sœurs. Nous verrons les détails dans la prochaine leçon.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Une",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.179,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.459,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 0.679,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.759,
-    "d": 0.2
-   },
-   {
-    "mot": "donné",
-    "t": 0.819,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 1.059,
-    "d": 0.2
-   },
-   {
-    "mot": "lait,",
-    "t": 1.279,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 1.879,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.139,
-    "d": 0.2
-   },
-   {
-    "mot": "étais",
-    "t": 2.299,
-    "d": 0.2
-   },
-   {
-    "mot": "bébé,",
-    "t": 2.539,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.259,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 3.359,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.559,
-    "d": 0.2
-   },
-   {
-    "mot": "mère",
-    "t": 3.679,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.859,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 4.059,
-    "d": 0.2
-   },
-   {
-    "mot": "Ses",
-    "t": 4.309,
-    "d": 0.2
-   },
-   {
-    "mot": "filles",
-    "t": 5.259,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 5.659,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 5.779,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 5.999,
-    "d": 0.2
-   },
-   {
-    "mot": "sœurs.",
-    "t": 6.179,
-    "d": 0.2
-   },
-   {
-    "mot": "Nous",
-    "t": 7.159,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 7.299,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 7.619,
-    "d": 0.2
-   },
-   {
-    "mot": "détails",
-    "t": 7.739,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 8.099,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 8.239,
-    "d": 0.2
-   },
-   {
-    "mot": "prochaine",
-    "t": 8.339,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon.",
-    "t": 8.659,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    221532
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 9.23,
-  "entendu": "Une femme qui t'a donné son lait, quand tu étais bébé, et comme une mère pour toi. Ces filles sont comme tes soeurs. Nous verrons les détails dans la prochaine leçon."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "La musulmane, elle, se marie avec un musulman.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "musulmane,",
-    "t": 0.135,
-    "d": 0.2
-   },
-   {
-    "mot": "elle,",
-    "t": 1.095,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.715,
-    "d": 0.2
-   },
-   {
-    "mot": "marie",
-    "t": 1.815,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 2.275,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.515,
-    "d": 0.2
-   },
-   {
-    "mot": "musulman.",
-    "t": 2.695,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    79561
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.315,
-  "entendu": "La musulmane, elle, se marie avec un musulman."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Certains mariages ne sont pas permis.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Certains",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "mariages",
-    "t": 0.433,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.833,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 0.993,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.153,
-    "d": 0.2
-   },
-   {
-    "mot": "permis.",
-    "t": 1.393,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    47285
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.97,
-  "entendu": "Certains mariages ne sont pas permis."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Et que doit le mari ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.266,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 0.406,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.546,
-    "d": 0.2
-   },
-   {
-    "mot": "mari",
-    "t": 0.666,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    23185
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.966,
-  "entendu": "Et que doit le mari ?"
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Un musulman peut épouser une femme juive ou chrétienne. Mais pas une femme qui adore plusieurs dieux.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "musulman",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.642,
-    "d": 0.2
-   },
-   {
-    "mot": "épouser",
-    "t": 0.842,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.322,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 1.442,
-    "d": 0.2
-   },
-   {
-    "mot": "juive",
-    "t": 1.682,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 2.182,
-    "d": 0.2
-   },
-   {
-    "mot": "chrétienne.",
-    "t": 2.462,
-    "d": 0.2
-   },
-   {
-    "mot": "Mais",
-    "t": 3.602,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 3.722,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.962,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 4.122,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 4.382,
-    "d": 0.2
-   },
-   {
-    "mot": "adore",
-    "t": 4.542,
-    "d": 0.2
-   },
-   {
-    "mot": "plusieurs",
-    "t": 4.702,
-    "d": 0.2
-   },
-   {
-    "mot": "dieux.",
-    "t": 5.082,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    130606
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.442,
-  "entendu": "Un musulman peut épouser une femme juive ou chrétienne, mais pas une femme qui adore plusieurs dieux."
- },
- {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Si c'est le mari d'une femme juive ou chrétienne qui devient musulman, ils restent mariés aussi.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.227,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.287,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.407,
-    "d": 0.2
-   },
-   {
-    "mot": "mari",
-    "t": 0.487,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.707,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.847,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.927,
-    "d": 0.2
-   },
-   {
-    "mot": "juive",
-    "t": 1.107,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 1.487,
-    "d": 0.2
-   },
-   {
-    "mot": "chrétienne",
-    "t": 1.567,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.067,
-    "d": 0.2
-   },
-   {
-    "mot": "devient",
-    "t": 2.247,
-    "d": 0.2
-   },
-   {
-    "mot": "musulman,",
-    "t": 2.507,
-    "d": 0.2
-   },
-   {
-    "mot": "ils",
-    "t": 2.757,
-    "d": 0.2
-   },
-   {
-    "mot": "restent",
-    "t": 3.007,
-    "d": 0.2
-   },
-   {
-    "mot": "mariés",
-    "t": 3.257,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi.",
-    "t": 4.307,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    113926
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.747,
-  "entendu": "Si c'est le mari d'une femme juive ou chrétienne qui devient musulman, il reste marié aussi."
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Trois : il y a deux témoins honnêtes. Sans eux, les mariés ne vivent pas encore ensemble.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Trois",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.861,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.941,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.041,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.101,
-    "d": 0.2
-   },
-   {
-    "mot": "témoins",
-    "t": 1.341,
-    "d": 0.2
-   },
-   {
-    "mot": "honnêtes.",
-    "t": 1.801,
-    "d": 0.2
-   },
-   {
-    "mot": "Sans",
-    "t": 2.741,
-    "d": 0.2
-   },
-   {
-    "mot": "eux,",
-    "t": 3.021,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.721,
-    "d": 0.2
-   },
-   {
-    "mot": "mariés",
-    "t": 3.801,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 4.161,
-    "d": 0.2
-   },
-   {
-    "mot": "vivent",
-    "t": 4.301,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 4.561,
-    "d": 0.2
-   },
-   {
-    "mot": "encore",
-    "t": 4.661,
-    "d": 0.2
-   },
-   {
-    "mot": "ensemble.",
-    "t": 4.921,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    133460
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.561,
-  "entendu": "Trois, il y a deux témoins honnêtes, sans eux, les mariés ne vivent pas encore ensemble."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "Il ne se marie pas non plus avec la mère de sa femme, ni avec deux sœurs en même temps.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.261,
-    "d": 0.2
-   },
-   {
-    "mot": "marie",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.661,
-    "d": 0.2
-   },
-   {
-    "mot": "non",
-    "t": 0.781,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 0.881,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 1.081,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.241,
-    "d": 0.2
-   },
-   {
-    "mot": "mère",
-    "t": 1.421,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.681,
-    "d": 0.2
-   },
-   {
-    "mot": "femme,",
-    "t": 1.841,
-    "d": 0.2
-   },
-   {
-    "mot": "ni",
-    "t": 2.141,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 2.701,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.921,
-    "d": 0.2
-   },
-   {
-    "mot": "sœurs",
-    "t": 3.141,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.441,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 3.541,
-    "d": 0.2
-   },
-   {
-    "mot": "temps.",
-    "t": 3.661,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    98473
-   ]
-  ],
-  "liaisons_absentes": [
-   "plus‿avec"
-  ],
-  "duree": 4.103,
-  "entendu": "il ne se marie pas non plus avec la mère de sa femme, ni avec deux sœurs en même temps."
- },
- {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Dans la leçon trente-cinq, nous parlerons d'un sujet plus triste : la séparation.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.361,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 0.611,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq,",
-    "t": 0.861,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.701,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 1.761,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.281,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.381,
-    "d": 0.2
-   },
-   {
-    "mot": "sujet",
-    "t": 2.461,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.781,
-    "d": 0.2
-   },
-   {
-    "mot": "triste",
-    "t": 3.061,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.961,
-    "d": 0.2
-   },
-   {
-    "mot": "séparation.",
-    "t": 4.081,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    115713
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.821,
-  "entendu": "Dans la leçon 35, nous parlerons d'un sujet plus triste, la séparation."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Quatrième partie. Il y a des personnes que l'on ne peut jamais épouser.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.153,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.473,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 1.453,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 1.553,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.653,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 1.693,
-    "d": 0.2
-   },
-   {
-    "mot": "personnes",
-    "t": 1.793,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.173,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.453,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.573,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.613,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 2.753,
-    "d": 0.2
-   },
-   {
-    "mot": "jamais",
-    "t": 2.933,
-    "d": 0.2
-   },
-   {
-    "mot": "épouser.",
-    "t": 3.233,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    94880
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.953,
-  "entendu": "Quatrième partie, il y a des personnes que l'on ne peut jamais épouser."
- },
- {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Deux époux deviennent musulmans ensemble ? Ils restent mariés.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deux",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "époux",
-    "t": 0.344,
-    "d": 0.2
-   },
-   {
-    "mot": "deviennent",
-    "t": 0.684,
-    "d": 0.2
-   },
-   {
-    "mot": "musulmans",
-    "t": 1.124,
-    "d": 0.2
-   },
-   {
-    "mot": "ensemble",
-    "t": 1.724,
-    "d": 0.2
-   },
-   {
-    "mot": "Ils",
-    "t": 2.964,
-    "d": 0.2
-   },
-   {
-    "mot": "restent",
-    "t": 3.024,
-    "d": 0.2
-   },
-   {
-    "mot": "mariés.",
-    "t": 3.364,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    91765
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.824,
-  "entendu": "deux époux deviennent musulmans ensemble, il reste marié."
  }
 ]
