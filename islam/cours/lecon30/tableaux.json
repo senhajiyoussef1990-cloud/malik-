@@ -1,12 +1,12 @@
 {
- "numero": 29,
- "titre": "Le pèlerinage (1) : se préparer",
+ "numero": 30,
+ "titre": "Le pèlerinage (1) : se préparer, et arriver",
  "plan": [
   "Rappel",
   "Qu'est-ce que le pèlerinage ?",
   "Se mettre en état",
   "La phrase du pèlerin",
-  "Ce qui est interdit"
+  "Arriver à La Mecque"
  ],
  "recitations": [],
  "phon": {
@@ -16,14 +16,15 @@
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "العُمْرَة": "al-‘oumra",
   "اللَّه": "Allâh",
+  "اللَّهُ أَكْبَرُ": "Allâhou akbar",
+  "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ": "thoumma yakhroujou ila s-safâ fa-yaqifou ‘alayhi li-d-dou‘â’",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "فَرِيضَةٌ عَلَى كُلِّ مَنِ اسْتَطَاعَ إِلَى ذَلِكَ سَبِيلًا": "farîdatoun ‘alâ koulli mani statâ‘a ilâ dhâlika sabîlâ",
   "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ": "Labbayka Llâhoumma labbayk, labbayka lâ charîka laka labbayk",
-  "وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا": "wa ihrâmou l-mar’ati fî wajhihâ wa kaffayhâ",
   "وَإِنَّمَا يُؤْمَرُ أَنْ يُحْرِمَ مِنَ المِيقَاتِ": "wa innamâ you’marou an youhrima mina l-mîqât",
-  "وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ": "wa yajtanibou fî hajjihi wa ‘oumratihi n-nisâ’a wa t-tîba wa makhîta th-thiyâbi wa s-sayd",
-  "وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ": "wa you’marou an yaghtasila ‘inda l-ihrâmi qabla an youhrima wa yatajarrada min makhîti th-thiyâb"
+  "وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ": "wa you’marou an yaghtasila ‘inda l-ihrâmi qabla an youhrima wa yatajarrada min makhîti th-thiyâb",
+  "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ": "yatoûfou wa l-baytou ‘alâ yasârihi sab‘ata atwâf"
  },
  "tableaux": [
   {
@@ -33,7 +34,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-neuvième leçon"
+     "f": "Bienvenue dans la trentième leçon"
     }
    ]
   },
@@ -43,7 +44,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 29",
+     "n": "Leçon 30",
      "x": "Le pèlerinage (1)<br>Se préparer",
      "s": "Lecture guidée de la رِسَالَة, chapitre 28"
     }
@@ -51,7 +52,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 28",
+   "h": "Rappel de la leçon 29",
    "e": [
     {
      "t": "qu",
@@ -154,24 +155,6 @@
    "s": "رِسَالَة, chapitre 28, p. 64. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
-   "h": "Les gestes, dans l'ordre",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ<br>وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ",
-     "f": "Le lavage, puis « il se dépouillera [à cet effet] de tout vêtement cousu »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Une prière, puis l'intention"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
    "p": 4,
    "h": "Me voici",
    "e": [
@@ -206,52 +189,60 @@
    "s": "رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 5,
-   "h": "Ce que le pèlerin évite",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ<br>النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ",
-     "f": "« le fidèle s'abstiendra de femmes, de parfums, de vêtements cousus »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« il ne se couvrira pas la tête et il ne la rasera pas »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Et pour la femme ?",
+   "p": 4,
+   "h": "Comment il se prépare",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا",
-     "f": "« La femme en état de sacralisation peut porter des chaussures et des vêtements ordinaires »"
+     "a": "وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ<br>وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ",
+     "f": "Le lavage, puis « il se dépouillera [à cet effet] de tout vêtement cousu »"
     }
    ],
-   "s": "رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
-   "h": "Si l'on est obligé",
+   "h": "Tourner autour de la Ka'ba",
+   "g": [
+    [
+     "tawaf",
+     1
+    ]
+   ],
    "e": [
     {
-     "t": "pt",
+     "t": "geste",
+     "q": 1,
+     "a": "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ",
+     "f": "« en ayant le temple à sa gauche. Ce circuit est de sept tours »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Entre Safa et Marwa",
+   "g": [
+    [
+     "safa",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
      "q": 0,
-     "x": "Se raser pour se soigner est permis"
+     "a": "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ",
+     "f": "« Ṣafā où il se tiendra debout pour prononcer des invocations »"
     },
     {
      "t": "pt",
-     "q": 1,
-     "x": "On compense : « jeûner trois jours » ou « nourrir six pauvres », ou offrir un mouton"
+     "q": 2,
+     "x": "« sept fois »"
     }
    ],
-   "s": "رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 28, p. 65-66. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -275,8 +266,8 @@
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Peut-on se parfumer dans cet état ?",
-     "y": "Non"
+     "x": "Combien de tours autour de la Ka'ba ?",
+     "y": "Sept"
     }
    ],
    "s": "Réponses : رِسَالَة, chapitre 28, p. 64-67"
@@ -298,7 +289,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 30",
+     "n": "Leçon 31",
      "x": "Chapitre 28, suite : les jours du pèlerinage"
     }
    ],

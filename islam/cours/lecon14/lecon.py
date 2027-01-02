@@ -1,4 +1,6 @@
 # Leçon 14. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Formules : voix libres (outils/formules_libres.py). Gestes : dessins sans visage (cours/dessins.js).
+from communs import *
+neuf()
 NUMERO, TITRE = 14, "Terminer la prière"
 PLAN = ['Rappel', "S'asseoir", 'Les mots', 'Le salut', 'Après la prière']
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
@@ -30,15 +32,6 @@ dict(p=2, h="1. La dernière position", g=[["assisF", 0]], e=[
  ("À la fin du dernier tour, après les deux prosternations, tu restes assis.", .6),
  ("Le pied gauche est replié, mais on ne s'assoit pas dessus. On s'assoit sur le sol.", .6),
  ("Le pied droit est dressé. Si c'est difficile, tu peux l'incliner un peu.", .9)]),
-dict(p=2, h="2. Les mains", g=[["index", 0]], e=[
- dict(t="geste", q=1, a="وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ", f="« Il fermera les doigts de la main droite et il allongera l'index »"),
- dict(t="pt", q=2, x="« Il étendra la main gauche sur la cuisse gauche »")],
- s=C % 36, d=[
- ("Tes mains sont posées sur tes cuisses.", .5),
- ("À droite, tu fermes les doigts, et tu allonges l'index devant toi.", .6),
- ("À gauche, la main reste ouverte, et elle ne bouge pas.", .6),
- ("Ce doigt tendu rappelle une chose : اللَّه, سُبْحَانَهُ وَتَعَالَى, est unique.", .6),
- ("Faut-il le faire bouger ? Les savants ne sont pas tous du même avis.", .9)]),
 dict(p=3, h="Le mot à retenir", e=[
  dict(t="mot", q=1, a="التَّشَهُّد", f="les paroles que l'on dit assis"), dict(t="rep", q=3)],
  s="Mot tiré du livre, رِسَالَة, chapitre 10, p. 35", d=[
@@ -49,7 +42,7 @@ dict(p=3, h="Le mot à retenir", e=[
 dict(p=3, h="Le début", e=[
  dict(t="mot", q=1, a=T1, f="« Les salutations sont destinées à Dieu, les œuvres pies sont pour Dieu ainsi que les pieuses paroles et les prières. »"), dict(t="rep", q=3)],
  s=C % 35, d=[
- ("On commence par s'adresser à Dieu.", .5),
+ ("On commence par s'adresser à اللَّه, سُبْحَانَهُ وَتَعَالَى.", .5),
  (T1 + ".", 1.0),
  ("Les salutations, les bonnes œuvres, les bonnes paroles et les prières : tout est pour Dieu.", .7),
  ("À toi. " + T1 + ".", 8.0)]),
@@ -65,12 +58,13 @@ dict(p=3, h="L'attestation de foi", e=[
  ("Enfin, l'attestation de foi, dans sa forme longue. Tu la connais depuis la leçon sept.", .5),
  (T3 + ".", 1.0),
  ("Je témoigne qu'il n'y a d'autre divinité que Dieu, unique, sans associé. Et je témoigne que مُحَمَّد est son serviteur et son envoyé.", .9)]),
-dict(p=3, h="C'est suffisant", e=[
- dict(t="cit", q=1, a="فَإِنْ سَلَّمْتَ بَعْدَ هَذَا أَجْزَأَكَ", f="« Si, après cela, le fidèle dit le salut final, cela est valable et suffisant. »")],
- s=C % 35, d=[
- ("Ces trois parties, tu peux les apprendre petit à petit.", .5),
- ("Quand tu les as dites, tu peux déjà terminer ta prière. C'est suffisant.", .7),
- ("Mais on peut aussi ajouter quelques belles paroles.", .9)]),
+tb(3, "C'est suffisant", C % 35, [
+ pt(1, "« Si, après cela, le fidèle dit le salut final, cela est valable et suffisant. »"),
+ pt(3, "« que le Paradis existe véritablement ; que l'Enfer existe véritablement ; que l'Heure viendra inéluctablement »")], [
+ "Ces trois parties, tu peux les apprendre petit à petit.",
+ "Quand tu les as dites, tu peux déjà terminer ta prière. C'est suffisant.",
+ "Mais on peut aussi ajouter quelques belles paroles.",
+ "Par exemple, on témoigne que le Paradis est vrai, que l'Enfer est vrai, et que le Jour Dernier viendra."]),
 dict(p=3, h="Une prière pour le Prophète", e=[
  dict(t="mot", q=1, a=SM, f="Ô mon Dieu, bénis Muhammad et la famille de Muhammad")],
  s="رِسَالَة, chapitre 10, p. 35. Début de la formule, traduit de l'arabe", d=[
@@ -83,6 +77,13 @@ dict(p=3, h="Une demande pour ici et pour après", e=[
  ("Et voici une demande facile à retenir.", .5),
  (RB + ".", 1.0),
  ("Seigneur, donne-nous une belle part ici-bas, et une belle part dans l'au-delà. Et protège-nous du feu.", .9)]),
+tb(3, "D'autres demandes", C % 35, [
+ pt(0, "« accorde-moi une miséricorde décisive, ainsi qu'à mes parents, à nos imams et à ceux qui nous précédés dans la foi »"),
+ pt(1, "« pardonne-nous les péchés que nous avons commis »"),
+ pt(2, "« Je me réfugie en Toi contre la séduction pendant la vie et au moment de la mort, contre l'épreuve du tombeau »")], [
+ "On peut aussi prier pour ses parents, pour nos imams, et pour les croyants qui ont vécu avant nous.",
+ "On peut demander pardon pour nos fautes, celles que l'on cache et celles que l'on montre.",
+ "Et on demande à Dieu de nous protéger des épreuves de la vie, de la mort et de la tombe."]),
 dict(p=4, h="Le salut, quand on prie seul", g=[["salamD", 1]], e=[
  dict(t="geste", q=1, a="السَّلَامُ عَلَيْكُمْ", f="« Que le salut soit sur vous »"),
  dict(t="pt", q=2, x="« une fois seulement »… « il tournera légèrement la tête à droite »")],
@@ -107,6 +108,15 @@ dict(p=4, h="Un autre avis : à droite, puis à gauche", g=[["salamD", 1], ["sal
  ("Un salut à droite :", .4), ("puis un salut à gauche.", .7),
  ("Cela vient aussi du Prophète. Un de ses compagnons l'a vu saluer des deux côtés.", .6),
  ("Alors, un salut ou deux ? Les deux existent. Avec un seul, ta prière est terminée. Avec deux, elle est belle aussi.", .9)]),
+dict(p=4, h="Et les mains, quand on est assis ?", g=[["index", 0]], e=[
+ dict(t="geste", q=1, a="وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ", f="« Il fermera les doigts de la main droite et il allongera l'index »"),
+ dict(t="pt", q=2, x="« Il étendra la main gauche sur la cuisse gauche »")],
+ s=C % 36, d=[
+ ("Revenons au moment où tu es assis. Tes mains sont posées sur tes cuisses.", .5),
+ ("À droite, tu fermes les doigts, et tu allonges l'index devant toi.", .6),
+ ("À gauche, la main reste ouverte, et elle ne bouge pas.", .6),
+ ("Ce doigt tendu rappelle une chose : Dieu est unique.", .6),
+ ("Faut-il le faire bouger ? Les savants ne sont pas tous du même avis.", .9)]),
 dict(p=5, h="Après la prière", e=[
  dict(t="lig", q=1, a="سُبْحَانَ اللَّهِ", f="« Gloire à Dieu ! »", s="33 fois"),
  dict(t="lig", q=3, a="الحَمْدُ لِلَّهِ", f="« Louange à Dieu ! »", s="33 fois"),
@@ -123,6 +133,12 @@ dict(p=5, h="La centième", e=[
  ("Trois fois trente-trois, cela fait quatre-vingt-dix-neuf. Pour arriver à cent, on dit :", .5),
  (TL + ".", 1.0),
  ("Il n'y a d'autre divinité que Dieu, unique, sans associé. À lui le royaume, à lui la louange. Il est capable de tout.", .9)]),
+tb(5, "Après la prière de l'aube", C % 36, [
+ pt(0, "« de continuer à faire le dikr, à prononcer la formule de demande de pardon … jusqu'au lever du soleil »"),
+ pt(2, "« cela n'a point le caractère obligatoire »")], [
+ "Après la prière de l'aube, il est recommandé de rester encore un peu, jusqu'au lever du soleil.",
+ "On se souvient de Dieu, on lui demande pardon, et on l'invoque.",
+ "Mais ce n'est pas obligatoire."]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Quel doigt allonge-t-on, assis ?", y="L'index de la main droite"),
  dict(t="qu", q=3, r=4, x="Que dit-on pour sortir de la prière ?", y="السَّلَامُ عَلَيْكُمْ"),
@@ -141,8 +157,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Apprends les paroles que l'on dit assis, partie par partie.", .5),
  ("Et revois les gestes des leçons douze et treize.", .6),
  ("Dans la leçon quinze, nous verrons les cinq prières, une par une.", .6),
- ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)]),
-]
+ ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)])]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 

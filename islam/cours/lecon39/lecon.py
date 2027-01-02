@@ -4,9 +4,10 @@ neuf()
 NUMERO, TITRE = 39, "Partager un héritage"
 PLAN = ['Rappel', 'Qui hérite ?', 'Le mari et la femme', 'Les parents et les enfants', 'Un exemple']
 C = "رِسَالَة, chapitre 39, p. %s. " + B
-T = debut(39, "trente-neuvième", "Partager un héritage", "chapitre 39", [
+T = [
+*debut(39, "trente-neuvième", "Partager un héritage", "chapitre 39", [
  f"Beaucoup de familles se disputent pour un héritage. {DIEU}, a donc fixé Lui-même la part de chacun, dans le Coran.",
- "Nous allons voir les parts les plus simples. Pour un vrai partage, on va toujours voir un spécialiste."]) + [
+ "Nous allons voir les parts les plus simples. Pour un vrai partage, on va toujours voir un spécialiste."]),
 rappel(39, "رِسَالَة, chapitre 38, p. 110-115", [
  ("Qui doit prouver ?", "Celui qui accuse", "Quelqu'un accuse une personne. Qui doit apporter la preuve ?", "Celui qui accuse."),
  ("Les dettes ou l'héritage d'abord ?", "Les dettes", "Après une mort, que règle-t-on d'abord : les dettes, ou l'héritage ?", "Les dettes.")]),
@@ -49,6 +50,13 @@ tb(4, "La part des enfants", C % 116, [
  "Quand il y a des fils et des filles, un fils reçoit autant que deux filles.",
  "Tu te demandes pourquoi ? Rappelle-toi : le mari paie le don du mariage, le logement et la nourriture. La femme garde tout pour elle.",
  "S'il n'y a qu'une fille, sans fils, elle reçoit la moitié. Deux filles ou plus se partagent les deux tiers."]),
+tb(4, 'Les frères, les sœurs, les grands-parents', "رِسَالَة, chapitre 39, p. 117-119. " + B, [
+ pt(0, 'Une sœur seule : la moitié. Deux ou plus : les deux tiers'),
+ pt(1, 'Frère ou sœur par la mère : un sixième ; plusieurs : un tiers'),
+ pt(2, 'La grand-mère : un sixième')], [
+ "Et les frères et sœurs ? Ils héritent seulement si le mort n'a laissé ni père, ni fils. Une sœur seule reçoit la moitié. Deux sœurs ou plus, les deux tiers.",
+ "Ceux qui ont la même mère, mais pas le même père, reçoivent un sixième chacun. S'ils sont plusieurs, ils se partagent un tiers.",
+ "La grand-mère reçoit un sixième, si la mère n'est plus là. Le grand-père remplace souvent le père."]),
 tb(5, "Un exemple", "Calcul de la leçon, d'après la رِسَالَة, chapitre 39, p. 115-116", [
  pt(0, "Un homme laisse 24 000 euros, sa femme, un fils et une fille"),
  pt(1, "La femme : un huitième, 3 000 euros"), pt(2, "Le fils : 14 000 euros"), pt(3, "La fille : 7 000 euros")], [
@@ -56,6 +64,10 @@ tb(5, "Un exemple", "Calcul de la leçon, d'après la رِسَالَة, chapitre
  "Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros.",
  "On fait trois parts de sept mille. Le fils en prend deux : quatorze mille.",
  "La fille en prend une : sept mille."]),
+tb(5, "Et s'il n'y a pas assez ?", "رِسَالَة, chapitre 39, p. 120. " + B, [
+ pt(1, '« la diminution est supportée par tous »')], [
+ "Parfois, on additionne toutes les parts, et l'on trouve plus que ce qu'il y a.",
+ "Alors, on baisse un peu la part de chacun. Personne n'est oublié."]),
 tb(5, "Des cas particuliers", C % "117-118", [
  cit(1, "وَلَا يَرِثُ المُسْلِمُ الكَافِرَ وَلَا الكَافِرُ المُسْلِمَ", "wa lâ yarithou l-mouslimou l-kâfira wa la l-kâfirou l-mouslim", "Entre un musulman et un non-musulman : pas d'héritage"),
  pt(3, "Celui qui a tué n'hérite pas")], [
@@ -63,13 +75,13 @@ tb(5, "Des cas particuliers", C % "117-118", [
  "Dans l'école malikite, on n'hérite pas entre un musulman et un non-musulman. Mais une personne peut faire un don, ou un testament.",
  "D'autres savants ont permis à un converti d'hériter de ses parents. Avant de décider, parle avec un imam, et avec un notaire.",
  "Et celui qui a tué quelqu'un exprès n'hérite pas de lui."]),
-] + fin(39, 5, "رِسَالَة, chapitre 39, p. 115-118", [
+*fin(39, 5, "رِسَالَة, chapitre 39, p. 115-118", [
  ("La femme, si le mari a un enfant ?", "Un huitième", "Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?", "Un huitième."),
  ("Une fille seule, sans fils ?", "La moitié", "Il n'y a qu'une fille, sans fils. Quelle est sa part ?", "La moitié."),
  ("Qui fait un vrai partage ?", "Un spécialiste", "Pour un vrai partage, qui va-t-on voir ?", "Un spécialiste.")],
  [("Refaire le calcul avec 48 000 euros", "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros."),
   ("Noter les adresses d'un imam et d'un notaire", "Et note l'adresse d'un imam, et celle d'un notaire.")],
- ("Chapitre 40 : surveiller sa langue, et respecter les autres", "Dans la leçon quarante, nous parlerons de la langue, du respect, et de la famille."), "رِسَالَة, chapitres 39 et 40, p. 115-127")
+ ("Chapitre 40 : surveiller sa langue, et respecter les autres", "Dans la leçon quarante, nous parlerons de la langue, du respect, et de la famille."), "رِسَالَة, chapitres 39 et 40, p. 115-127")]
 SOURCES = sources("chapitre 39", ["وَهَكَذَا يَكُونُ الأَقْرَبُ أَوْلَى", "وَلَا مِيرَاثَ لِلْإِخْوَةِ وَالأَخَوَاتِ مَعَ الأَبِ وَلَا مَعَ الوَلَدِ الذَّكَرِ"])
 RELECTEUR = '''- **À vérifier en priorité** : le calcul. 24 000 euros : la femme 1/8 = 3 000 ; reste 21 000 ; le fils 14 000, la fille 7 000.
 - **Le converti** : le livre dit qu'un musulman et un non-musulman n'héritent pas l'un de l'autre. La leçon le dit, puis signale que d'autres savants ont permis au converti d'hériter de ses parents. À valider, car la question est très fréquente.

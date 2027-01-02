@@ -1,11 +1,11 @@
 {
- "numero": 25,
+ "numero": 26,
  "titre": "Ramadan : qui ne jeûne pas, et comment rattraper",
  "plan": [
   "Rappel",
   "Ceux qui peuvent manger",
-  "Rattraper",
-  "Les jours interdits",
+  "Rattraper, et les jours interdits",
+  "Respecter son jeûne",
   "Les nuits du Ramadan"
  ],
  "recitations": [],
@@ -17,11 +17,11 @@
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "وَإِذَا خَافَتِ الحَامِلُ عَلَى مَا فِي بَطْنِهَا أَفْطَرَتْ": "wa idhâ khâfati l-hâmilou ‘alâ mâ fî batnihâ aftarat",
-  "وَإِنْ أَفْطَرَ سَاهِيًا فَلَا قَضَاءَ عَلَيْهِ": "wa in aftara sâhiyan fa-lâ qadâ’a ‘alayh",
   "وَلَا يَجُوزُ صِيَامُ يَوْمِ الفِطْرِ وَلَا يَوْمِ النَّحْرِ": "wa lâ yajoûzou siyâmou yawmi l-fitri wa lâ yawmi n-nahr",
   "وَمَنْ سَافَرَ سَفَرًا تُقْصَرُ فِيهِ الصَّلَاةُ فَلَهُ أَنْ يُفْطِرَ": "wa man sâfara safaran touqsarou fîhi s-salâtou fa-lahou an youftir",
   "وَمَنْ شَاءَ قَامَ فِي بَيْتِهِ وَهُوَ أَحْسَنُ لِمَنْ قَوِيَتْ نِيَّتُهُ وَحْدَهُ": "wa man châ’a qâma fî baytihi wa houwa ahsanou li-man qawiyat niyyatouhou wahdah",
   "وَمَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ": "wa man qâma ramadâna îmânan wa htisâban ghoufira lahou mâ taqaddama min dhanbih",
+  "وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ": "wa yanbaghî li-s-sâ’imi an yahfadha lisânahou wa jawârihah",
   "وَيُسْتَحَبُّ لِلشَّيْخِ الكَبِيرِ إِذَا أَفْطَرَ أَنْ يُطْعِمَ": "wa youstahabbou li-ch-chaykhi l-kabîri idhâ aftara an yout‘im"
  },
  "tableaux": [
@@ -32,7 +32,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-cinquième leçon"
+     "f": "Bienvenue dans la vingt-sixième leçon"
     }
    ]
   },
@@ -42,7 +42,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 25",
+     "n": "Leçon 26",
      "x": "Ne pas jeûner,<br>et rattraper",
      "s": "Lecture guidée de la رِسَالَة, chapitre 23"
     }
@@ -50,7 +50,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 24",
+   "h": "Rappel de la leçon 25",
    "e": [
     {
      "t": "qu",
@@ -68,24 +68,6 @@
     }
    ],
    "s": "رِسَالَة, chapitre 23, p. 55"
-  },
-  {
-   "p": 2,
-   "h": "Le malade et le voyageur",
-   "e": [
-    {
-     "t": "cit",
-     "q": 2,
-     "a": "وَمَنْ سَافَرَ سَفَرًا تُقْصَرُ فِيهِ الصَّلَاةُ<br>فَلَهُ أَنْ يُفْطِرَ",
-     "f": "« Celui qui fait un voyage dans les conditions où les prières peuvent être abrégées, peut rompre le jeûne »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« nous préférons qu'il jeûne »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 2,
@@ -147,6 +129,66 @@
   },
   {
    "p": 3,
+   "h": "Les enfants",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Les impubères ne sont pas tenus du jeûne »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« C'est la puberté qui entraîne pour eux l'obligation d'accomplir les actes religieux corporels. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Se laver après l'aube",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« l'un et l'autre jeûneront valablement ce jour-là »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Les jours où l'on ne jeûne pas",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يَجُوزُ صِيَامُ يَوْمِ الفِطْرِ وَلَا يَوْمِ النَّحْرِ",
+     "f": "« Il n'est pas permis de jeûner le jour de la fête de la rupture du jeûne, ni le jour des Sacrifices »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Le malade et le voyageur",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَمَنْ سَافَرَ سَفَرًا تُقْصَرُ فِيهِ الصَّلَاةُ<br>فَلَهُ أَنْ يُفْطِرَ",
+     "f": "« Celui qui fait un voyage dans les conditions où les prières peuvent être abrégées, peut rompre le jeûne »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« nous préférons qu'il jeûne »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
    "h": "Manger exprès, sans raison",
    "e": [
     {
@@ -165,29 +207,45 @@
   },
   {
    "p": 4,
-   "h": "Les jours où l'on ne jeûne pas",
+   "h": "S'évanouir la nuit",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Celui qui a un évanouissement pendant la nuit et qui reprend ses sens après le lever du jour, doit compenser le jeûne »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Jeûner avec tout son corps",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَلَا يَجُوزُ صِيَامُ يَوْمِ الفِطْرِ وَلَا يَوْمِ النَّحْرِ",
-     "f": "« Il n'est pas permis de jeûner le jour de la fête de la rupture du jeûne, ni le jour des Sacrifices »"
+     "a": "وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ",
+     "f": "« Il convient que le jeûneur tienne sa langue et surveille ses gestes »"
     }
    ],
-   "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
-   "h": "Un jeûne en plus",
+   "h": "Les époux",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَإِنْ أَفْطَرَ سَاهِيًا فَلَا قَضَاءَ عَلَيْهِ",
-     "f": "« s'il a rompu le jeûne par simple oubli, il n'est tenu d'aucune compensation »"
+     "x": "Le jour : ni rapports, ni caresses, ni baisers de désir"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« rien de cela ne lui est interdit pendant les nuits du Ramadan »"
     }
    ],
-   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -293,7 +351,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 26",
+     "n": "Leçon 27",
      "x": "Chapitre 24 : la retraite à la mosquée"
     }
    ],

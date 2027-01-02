@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-cinquième leçon.",
+  "texte": "Bienvenue dans cette vingt-sixième leçon.",
   "silence": 0.8
  },
  {
@@ -56,115 +56,91 @@
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Qui peut ne pas jeûner ?",
+  "texte": "Deuxième partie. Qui peut ne pas jeûner ? Une femme qui a ses règles ne jeûne pas. Elle refera ces jours plus tard.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "D'abord, le malade. Il se soigne, et il refera ses jours quand il ira mieux.",
+  "texte": "Une femme enceinte, si elle a peur pour son bébé, ne jeûne pas.",
   "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière.",
-  "silence": 0.6
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "S'il a la force de jeûner, c'est mieux. Sinon, il mange, et il refera ses jours.",
+  "texte": "Une femme qui allaite non plus, si elle a peur pour son enfant, et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre.",
   "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Une femme qui a ses règles ne jeûne pas. Elle refera ces jours plus tard.",
+  "texte": "Une personne très âgée, qui n'a plus la force de jeûner, mange.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Une femme enceinte, si elle a peur pour son bébé, ne jeûne pas.",
-  "silence": 0.6
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Une femme qui allaite non plus, si elle a peur pour son enfant, et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre.",
+  "texte": "Il lui est recommandé de nourrir un pauvre pour chaque jour. La mesure du livre s'appelle le moudd : c'est à peu près ce que contiennent deux mains réunies.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Une personne très âgée, qui n'a plus la force de jeûner, mange.",
+  "texte": "Troisième partie. Comment rattraper ?",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Il lui est recommandé de nourrir un pauvre pour chaque jour. La mesure du livre s'appelle le moudd : c'est à peu près ce que contiennent deux mains réunies.",
-  "silence": 0.9
+  "texte": "Refaire un jour manqué, en arabe, c'est القَضَاء.",
+  "silence": 0.7
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Un jour manqué, un jour refait, après le Ramadan.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Fais-le avant le Ramadan suivant. Si tu as trop attendu, par négligence, tu refais ces jours, et tu nourris aussi un pauvre pour chacun.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p4",
+  "scene": 5,
+  "texte": "Répète : القَضَاء.",
+  "silence": 3.0
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. Comment rattraper ?",
+  "texte": "Les enfants, eux, ne sont pas obligés de jeûner.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Refaire un jour manqué, en arabe, c'est القَضَاء.",
-  "silence": 0.7
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Un jour manqué, un jour refait, après le Ramadan.",
-  "silence": 0.6
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Fais-le avant le Ramadan suivant. Si tu as trop attendu, par négligence, tu refais ces jours, et tu nourris aussi un pauvre pour chacun.",
-  "silence": 0.6
- },
- {
-  "id": "t06p4",
-  "scene": 6,
-  "texte": "Répète : القَضَاء.",
-  "silence": 3.0
+  "texte": "L'obligation commence à la puberté, comme pour la prière.",
+  "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Et celui qui casse son jeûne exprès, sans aucune raison ? C'est une faute grave.",
+  "texte": "Tu devais faire le grand lavage, et l'aube est arrivée avant ?",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Il refait ce jour, et il doit aussi réparer : nourrir soixante pauvres.",
-  "silence": 0.6
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "C'est la réparation préférée dans l'école malikite. Celui qui le veut peut jeûner deux mois de suite à la place.",
-  "silence": 0.6
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Et il demande pardon à Dieu. Tu te souviens de la leçon quatre ? La porte du pardon reste ouverte.",
+  "texte": "Ton jeûne est bon. Tu te laves, et tu continues ta journée.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Il y a des jours où il est interdit de jeûner.",
+  "texte": "Il y a des jours où il est interdit de jeûner.",
   "silence": 0.6
  },
  {
@@ -182,144 +158,210 @@
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire.",
+  "texte": "Quatrième partie. Revenons à ceux qui peuvent manger.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Si tu manges par oubli un de ces jours, tu continues ton jeûne, et tu n'as rien à refaire.",
+  "texte": "D'abord, le malade. Il se soigne, et il refera ses jours quand il ira mieux.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Mais si tu l'arrêtes exprès, tu refais ce jour.",
+  "texte": "Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "S'il a la force de jeûner, c'est mieux. Sinon, il mange, et il refera ses jours.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Le Ramadan, c'est aussi la nuit.",
+  "texte": "Celui qui s'est trompé, parce qu'il avait mal compris la règle, refait seulement son jour. Et celui qui casse son jeûne exprès, sans aucune raison ? C'est une faute grave.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Après la prière de la nuit, on fait des prières en plus. Aujourd'hui, on les appelle souvent les tarawih.",
+  "texte": "Il refait ce jour, et il doit aussi réparer : nourrir soixante pauvres.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Celui qui prie ces nuits avec foi, en espérant la récompense de Dieu, ses fautes passées lui sont pardonnées.",
+  "texte": "C'est la réparation préférée dans l'école malikite. Celui qui le veut peut jeûner deux mois de suite à la place.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Et il demande pardon à Dieu.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "On prie à la mosquée, avec un imam. On peut aussi prier chez soi, et c'est mieux pour celui qui a la volonté de le faire seul.",
-  "silence": 0.6
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Combien de tours ? Certains en font douze, d'autres vingt, d'autres trente-six. Tout cela est permis.",
-  "silence": 0.6
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "On les fait deux par deux, avec le salut. Et on finit par la paire et l'impair, comme dans la leçon quinze.",
+  "texte": "Quelqu'un s'évanouit la nuit, et se réveille après l'aube ? Il refait ce jour.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Avec cette leçon, tu arrives à la moitié du livre.",
+  "texte": "Le jeûne, ce n'est pas seulement le ventre.",
   "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Tu as appris ce que croit un musulman. Tu sais te laver, prier, et jeûner.",
+  "texte": "Celui qui jeûne fait attention à sa langue : pas de mensonge, pas d'insulte, pas de moquerie.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Sois fier de ce chemin, et remercie Dieu. La suite t'attend.",
+  "texte": "Il fait aussi attention à ses gestes, et il respecte ce mois.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Pendant la journée, les époux s'abstiennent aussi des rapports, et de ce qui y mène.",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Première question. Le voyageur est-il obligé de jeûner ?",
-  "silence": 4.0
- },
- {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "Non. Il peut manger, et refaire ses jours.",
-  "silence": 0.8
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Deuxième question. Pour un jour manqué, combien de jours faut-il refaire ?",
-  "silence": 4.0
- },
- {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "Un seul.",
-  "silence": 0.8
- },
- {
-  "id": "t13p5",
-  "scene": 13,
-  "texte": "Troisième question. Peut-on jeûner le jour de la fête ?",
-  "silence": 4.0
- },
- {
-  "id": "t13p6",
-  "scene": 13,
-  "texte": "Non, c'est interdit.",
-  "silence": 0.8
+  "texte": "La nuit, tout cela est permis.",
+  "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Cinquième partie. Le Ramadan, c'est aussi la nuit.",
+  "silence": 0.6
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Si tu as des jours à rattraper, compte-les, et écris-les.",
+  "texte": "Après la prière de la nuit, on fait des prières en plus. Aujourd'hui, on les appelle souvent les tarawih.",
   "silence": 0.6
  },
  {
   "id": "t14p2",
   "scene": 14,
+  "texte": "Celui qui prie ces nuits avec foi, en espérant la récompense de Dieu, ses fautes passées lui sont pardonnées.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "On prie à la mosquée, avec un imam. On peut aussi prier chez soi, et c'est mieux pour celui qui a la volonté de le faire seul.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Combien de tours ? Certains en font douze, d'autres vingt, d'autres trente-six. Tout cela est permis.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "On les fait deux par deux, avec le salut. Et on finit par la paire et l'impair, comme dans la leçon seize.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Avec cette leçon, tu arrives à la moitié du livre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Tu as appris ce que croit un musulman. Tu sais te laver, prier, et jeûner.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Sois fier de ce chemin, et remercie Dieu. La suite t'attend.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Le voyageur est-il obligé de jeûner ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Non. Il peut manger, et refaire ses jours.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Pour un jour manqué, combien de jours faut-il refaire ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Un seul.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Peut-on jeûner le jour de la fête ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Non, c'est interdit.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Si tu as des jours à rattraper, compte-les, et écris-les.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
   "texte": "Puis choisis un premier jour, et commence.",
   "silence": 0.6
  },
  {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Dans la leçon vingt-six, nous parlerons de ceux qui restent plusieurs jours à la mosquée, pour prier.",
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon vingt-sept, nous parlerons de ceux qui restent plusieurs jours à la mosquée, pour prier.",
   "silence": 0.6
  },
  {
-  "id": "t14p4",
-  "scene": 14,
+  "id": "t18p4",
+  "scene": 18,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

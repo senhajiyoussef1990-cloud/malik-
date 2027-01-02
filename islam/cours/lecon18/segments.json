@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette dix-septième leçon.",
+  "texte": "Bienvenue dans cette dix-huitième leçon.",
   "silence": 0.8
  },
  {
@@ -170,180 +170,240 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Attention : deux prosternations ne réparent pas tout.",
+  "texte": "Tu as oublié ces deux prosternations elles-mêmes ?",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Si tu as oublié un tour entier, ou une prosternation de la prière, il faut les faire. Rien ne les remplace.",
+  "texte": "Celles d'après le salut, tu les fais dès que tu t'en souviens, même longtemps après.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Celles d'avant le salut, tu les fais si tu t'en souviens très vite.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Si c'est trop tard, tu refais ta prière. Sauf si l'oubli était léger, comme la petite sourate : là, tu n'as rien à faire.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Et il y a de petits oublis, pour lesquels on ne fait rien du tout.",
+  "texte": "Quatrième partie. Attention : deux prosternations ne réparent pas tout.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Oublier une seule fois اللَّهُ أَكْبَرُ, en changeant de position.",
-  "silence": 0.6
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Oublier une fois la phrase que l'on dit en se relevant.",
-  "silence": 0.6
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "Ou oublier l'invocation de l'aube. Ta prière est bonne, continue.",
+  "texte": "Si tu as oublié un tour entier, ou une prosternation de la prière, il faut les faire. Rien ne les remplace.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Tu ne sais plus si tu as fait trois tours, ou quatre ?",
+  "texte": "Oublier la première sourate dans toute la prière, ou dans deux tours, cela ne se répare pas non plus. Ni dans un seul tour, à l'aube.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Garde le nombre dont tu es sûr : trois. Tu fais donc le quatrième.",
+  "texte": "Et dans un seul tour des autres prières ? Les savants ont plusieurs avis.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Après le salut, tu te prosternes deux fois, car tu as peut-être fait un tour en trop.",
+  "texte": "Le meilleur : tu te prosternes avant le salut, puis tu refais ta prière, par prudence.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Certaines personnes doutent à chaque prière. C'est fatigant, et cela fait perdre la paix.",
+  "texte": "Et il y a de petits oublis, pour lesquels on ne fait rien du tout.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Si c'est ton cas, n'écoute pas ce doute, et ne refais rien. Tu te prosternes seulement deux fois, après le salut.",
+  "texte": "Oublier une seule fois اللَّهُ أَكْبَرُ, en changeant de position.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Oublier une fois la phrase que l'on dit en se relevant.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Ou oublier l'invocation de l'aube. Ta prière est bonne, continue.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie.",
+  "texte": "Ta prière est finie, et tu te rappelles qu'il manque un tour.",
   "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Tu as parlé sans y penser ? Tu te prosternes deux fois après le salut.",
+  "texte": "Si c'est juste après, tu y retournes. Tu dis اللَّهُ أَكْبَرُ, et tu fais ce qui manque.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Tu as ri ? Tu recommences ta prière. Mais tu ne refais pas tes ablutions.",
-  "silence": 0.6
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Tu as seulement souri ? Ce n'est rien.",
+  "texte": "Mais si beaucoup de temps est passé, ou si tu es déjà sorti de la mosquée, tu refais toute la prière. C'est pareil si tu as oublié le salut.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Ta prière est finie, et tu te rappelles qu'il manque un tour.",
+  "texte": "Tu ne sais plus si tu as fait trois tours, ou quatre ?",
   "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Si c'est juste après, tu y retournes. Tu dis اللَّهُ أَكْبَرُ, et tu fais ce qui manque.",
+  "texte": "Garde le nombre dont tu es sûr : trois. Tu fais donc le quatrième.",
   "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Mais si beaucoup de temps est passé, ou si tu es déjà sorti de la mosquée, tu refais toute la prière.",
+  "texte": "Après le salut, tu te prosternes deux fois, car tu as peut-être fait un tour en trop.",
   "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Cinquième partie.",
+  "silence": 0.6
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Première question. Tu as fait une chose en trop. Tu te prosternes avant le salut, ou après ?",
-  "silence": 4.0
+  "texte": "Tu as parlé sans y penser ? Tu te prosternes deux fois après le salut.",
+  "silence": 0.6
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Après le salut.",
-  "silence": 0.8
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Deuxième question. Tu ne sais plus si tu as fait trois tours ou quatre. Quel nombre gardes-tu ?",
-  "silence": 4.0
- },
- {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "Trois, car tu en es sûr.",
-  "silence": 0.8
- },
- {
-  "id": "t14p5",
-  "scene": 14,
-  "texte": "Troisième question. Tu as souri pendant la prière. Faut-il la recommencer ?",
-  "silence": 4.0
- },
- {
-  "id": "t14p6",
-  "scene": 14,
-  "texte": "Non, ce n'est rien.",
-  "silence": 0.8
+  "texte": "Tu ne sais plus si tu as fait le salut ? Fais-le, et c'est tout.",
+  "silence": 0.9
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Certaines personnes doutent à chaque prière. C'est fatigant, et cela fait perdre la paix.",
+  "silence": 0.6
  },
  {
   "id": "t15p1",
   "scene": 15,
+  "texte": "Si c'est ton cas, n'écoute pas ce doute, et ne refais rien. Tu te prosternes seulement deux fois, après le salut.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Et celui qui se trompe souvent, mais qui en est sûr ? Il répare sa prière, sans ajouter de prosternations.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Après deux tours, tu commences à te lever, et tu te rappelles qu'il fallait t'asseoir.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Tes mains et tes genoux touchent encore le sol ? Rassieds-toi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Sinon, continue, et prosterne-toi deux fois avant le salut.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Première question. Tu as fait une chose en trop. Tu te prosternes avant le salut, ou après ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Après le salut.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Deuxième question. Tu ne sais plus si tu as fait trois tours ou quatre. Quel nombre gardes-tu ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Trois, car tu en es sûr.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p5",
+  "scene": 18,
+  "texte": "Troisième question. Tu as parlé sans y penser pendant la prière. Que fais-tu ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t18p6",
+  "scene": 18,
+  "texte": "Tu te prosternes deux fois, après le salut.",
+  "silence": 0.8
+ },
+ {
+  "id": "t19p0",
+  "scene": 19,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t19p1",
+  "scene": 19,
   "texte": "Retiens la petite règle : en trop, après. En moins, avant.",
   "silence": 0.6
  },
  {
-  "id": "t15p2",
-  "scene": 15,
+  "id": "t19p2",
+  "scene": 19,
   "texte": "Et prie sans te presser. C'est le meilleur moyen de moins se tromper.",
   "silence": 0.6
  },
  {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Dans la leçon dix-huit, tu verras comment rattraper une prière, et comment prier quand on est malade.",
+  "id": "t19p3",
+  "scene": 19,
+  "texte": "Dans la leçon dix-neuf, tu verras comment rattraper une prière, et comment prier quand on est malade.",
   "silence": 0.6
  },
  {
-  "id": "t15p4",
-  "scene": 15,
+  "id": "t19p4",
+  "scene": 19,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

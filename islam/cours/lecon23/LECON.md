@@ -1,17 +1,17 @@
-# Leçon 22 : Quand quelqu'un meurt
+# Leçon 23 : Quand quelqu'un meurt
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-deuxième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-troisième leçon.
 
 Aujourd'hui, nous parlons doucement d'un sujet difficile. Chaque personne retourne un jour à اللَّه, سُبْحَانَهُ وَتَعَالَى. Quand on sait que faire, on peut aider sa famille, et rester calme le moment venu.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 21**
+**Rappel de la leçon 22**
 
 D'abord, deux questions sur la leçon précédente. Combien de fêtes y a-t-il dans l'année ? [silence 4 s] Deux. Pendant une éclipse, que fait-on ? [silence 4 s] On prie.
 
@@ -29,6 +29,12 @@ Deuxième partie. Une personne vit ses derniers instants. On la tourne vers la q
 **La dernière phrase**
 
 Près d'elle, on dit doucement cette phrase, pour qu'elle puisse la dire aussi. لَا إِلَٰهَ إِلَّا اللَّهُ. On ne la force pas. On la dit tranquillement, à côté d'elle. C'est la première phrase que l'on dit en entrant dans l'islam. C'est beau que ce soit aussi la dernière.
+
+*Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
+
+**Une sourate près de lui ?**
+
+Il vaut mieux que ceux qui sont près de cette personne aient fait le grand lavage, et que tout soit propre autour d'elle. Certains savants permettent de lire la sourate trente-six à côté d'elle. Mais pour l'imam Mâlik, ce n'était pas une habitude à suivre.
 
 *Source : رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi*
 
@@ -52,13 +58,19 @@ Quatrième partie. On lave le corps, avec beaucoup de respect. Le but est simple
 
 **Qui lave ?**
 
-Les hommes lavent un homme, et les femmes lavent une femme. Mais un mari peut laver sa femme, et une femme son mari. C'est un dernier geste d'amour.
+Les hommes lavent un homme, et les femmes lavent une femme. Mais un mari peut laver sa femme, et une femme son mari. C'est un dernier geste d'amour. Et si personne ne peut laver le corps, on lui fait seulement le tayammum, avec de la terre.
 
 *Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
 
 **Le tissu blanc**
 
 Puis on enveloppe le corps dans des tissus. Trois, cinq ou sept : encore un nombre impair. مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ a été enveloppé dans trois tissus blancs, tout simples. On met aussi du parfum, surtout aux endroits qui touchaient le sol pendant la prière.
+
+*Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
+
+**Celui qui meurt au combat**
+
+Il y a des cas particuliers. Celui qui est tué au combat est enterré avec ses vêtements, sans lavage et sans prière. Et celui qui s'est donné la mort ? On prie pour lui aussi, comme pour les autres. Seulement, ce n'est pas le grand imam qui dirige cette prière.
 
 *Source : رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi*
 
@@ -73,9 +85,15 @@ Cinquième partie. On fait d'abord la prière pour le défunt : c'est la prochai
 
 **Une tombe simple**
 
-La tombe reste simple. On ne construit rien au-dessus, et on ne la décore pas. Riche ou pauvre, connu ou inconnu : tout le monde part de la même façon.
+La tombe reste simple. Si le sol est dur, on creuse une petite place sur le côté, vers la qibla. On ne construit rien au-dessus, et on ne la décore pas. Riche ou pauvre, connu ou inconnu : tout le monde part de la même façon.
 
 *Source : رِسَالَة, chapitre 20, p. 51-52. Trad. L. Bercher, revue par M. Zawi*
+
+**Si ton père n'était pas musulman**
+
+Et si ton père n'était pas musulman ? Ce n'est pas toi qui laves son corps, ni qui l'enterres. Tu laisses sa famille s'en occuper, selon ses habitudes. Mais s'il n'y a personne d'autre, tu ne l'abandonnes pas : tu l'enterres.
+
+*Source : رِسَالَة, chapitre 20, p. 52. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
@@ -85,7 +103,7 @@ Terminons par trois questions. Première question. Quelle est la phrase que l'on
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Pense à une personne que tu as perdue, et demande à Dieu de lui faire du bien. Et parle de ce sujet avec ta famille, calmement. Dans la leçon vingt-trois, tu apprendras la prière pour le défunt. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Pense à une personne que tu as perdue, et demande à Dieu de lui faire du bien. Et parle de ce sujet avec ta famille, calmement. Dans la leçon vingt-quatre, tu apprendras la prière pour le défunt. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 20 à 22, p. 50-54. Trad. L. Bercher, revue par M. Zawi*
 

@@ -4,9 +4,10 @@ neuf()
 NUMERO, TITRE = 33, "Tenir sa parole : les serments et les vœux"
 PLAN = ['Rappel', 'Jurer', 'Quatre serments', 'Réparer', 'Les vœux']
 C = "رِسَالَة, chapitre 31, p. %s. " + B
-T = debut(33, "trente-troisième", "Tenir sa parole :<br>les serments et les vœux", "chapitre 31", [
+T = [
+*debut(33, "trente-troisième", "Tenir sa parole :<br>les serments et les vœux", "chapitre 31", [
  f"Je te le jure ! On le dit vite, parfois pour rien. Mais quand on jure par le nom de {DIEU}, on donne sa parole devant Lui.",
- "Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment."]) + [
+ "Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment."]),
 rappel(33, "رِسَالَة, chapitre 29, p. 69-71", [
  ("Peut-on vendre la peau de la bête offerte ?", "Non", "Peut-on vendre la peau de la bête que l'on a offerte ?", "Non, on ne vend rien."),
  ("Peut-on chasser juste pour s'amuser ?", "C'est déconseillé", "Est-ce bien de chasser juste pour s'amuser ?", "Non, c'est déconseillé.")]),
@@ -46,30 +47,45 @@ tb(4, "Comment réparer ?", C % 74, [
  "Pour chacun, au moins ce que contiennent deux mains réunies, avec la nourriture du pays.",
  "Ou bien, tu donnes un vêtement à chacun des dix.",
  "Tu n'as pas les moyens ? Alors, et seulement alors, tu jeûnes trois jours. Le mieux, c'est trois jours de suite."]),
-tb(4, "Un serment pour faire du mal", C % 75, [
- cit(1, "وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً<br>فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ", "wa in halafa bi-Llâhi la-yaf‘alanna ma‘siyatan fa-l-youkaffir ‘an yamînihi wa lâ yaf‘al dhâlik", "On répare son serment, « mais on s'abstiendra de commettre l'acte impie »")], [
- "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
- "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
- "La colère passe, et on a évité le mal."]),
 tb(5, "Faire un vœu", C % 74, [
  cit(2, "وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ<br>وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ", "wa man nadhara an youtî‘a Llâha fa-l-youti‘hou wa man nadhara an ya‘siya Llâha fa-lâ ya‘sih", "« Quand on a fait vœu d'accomplir un acte conforme aux commandements de Dieu, on est tenu d'exécuter ce vœu »")], [
  "Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu.",
  "Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire.",
  "Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien.",
  "Alors, réfléchis bien avant de promettre."]),
+tb(5, 'Un vœu sans détail', "رِسَالَة, chapitre 31, p. 75. " + B, [
+ pt(0, "« on est tenu de l'expiation dite du serment »"),
+ pt(1, "« n'est pas tenu par cet engagement »")], [
+ 'Tu dis seulement : je fais un vœu, sans dire lequel ? Tu répares comme pour un serment : dix pauvres.',
+ "Et l'on ne promet pas de donner ce qui est à quelqu'un d'autre. Ce vœu ne compte pas."]),
+tb(5, "Un serment pour faire du mal", C % 75, [
+ cit(1, "وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً<br>فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ", "wa in halafa bi-Llâhi la-yaf‘alanna ma‘siyatan fa-l-youkaffir ‘an yamînihi wa lâ yaf‘al dhâlik", "On répare son serment, « mais on s'abstiendra de commettre l'acte impie »")], [
+ "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
+ "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
+ "La colère passe, et on a évité le mal."]),
+tb(5, "D'autres paroles", "رِسَالَة, chapitre 31, p. 75. " + B, [
+ pt(0, '« devra seulement demander le pardon de Dieu »'),
+ pt(1, '« ne sera point tenu par ce serment »'),
+ pt(2, '« le tiers seulement de ses biens »')], [
+ 'Certains disent : si je fais cela, je ne suis plus musulman. On ne parle pas ainsi, et on demande pardon à Dieu.',
+ "Un autre jure de ne plus jamais manger de pain. Cela ne l'oblige à rien : le pain reste permis.",
+ "Un autre promet de donner tout ce qu'il possède. Il donne le tiers, et c'est suffisant."]),
+tb(5, "Promettre d'aller à La Mecque", "رِسَالَة, chapitre 31, p. 75-76. " + B, [
+ pt(0, '« est tenu de se rendre à pied à La Mecque »')], [
+ "Celui qui a promis d'aller à La Mecque à pied doit le faire, pour le grand ou le petit pèlerinage. S'il n'a plus la force de marcher, il monte, et il offre une bête."]),
 tb(5, "Trois mosquées seulement", C % 76, [
  pt(1, "La Mecque, Médine et Jérusalem"),
  cit(2, "وَلْيُصَلِّ بِمَوْضِعِهِ", "wa l-yousalli bi-mawdi‘ih", "Sinon, il « se bornera à prier là où il est »")], [
  "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ?",
  "On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem.",
  "Pour toutes les autres, on prie là où l'on est. Dieu entend partout."]),
-] + fin(33, 5, "رِسَالَة, chapitre 31, p. 74-76", [
+*fin(33, 5, "رِسَالَة, chapitre 31, p. 74-76", [
  ("Par qui jure-t-on ?", "Par Dieu, ou on se tait", "Quand on doit jurer, par qui jure-t-on ?", "Par Dieu. Ou bien on se tait."),
  ("Serment non tenu : combien de pauvres ?", "Dix", "Pour réparer un serment, à combien de pauvres donne-t-on à manger ?", "À dix pauvres."),
  ("Un vœu interdit : faut-il le tenir ?", "Non", "On a promis une chose interdite. Faut-il la faire ?", "Non, jamais.")],
  [("Passer la semaine sans jurer", "Cette semaine, essaie de ne pas jurer du tout."),
   ("Dire « إِنْ شَاءَ اللَّهُ » pour un projet", "Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ.")],
- ("Chapitre 32 : le mariage", "Dans la leçon trente-quatre, nous parlerons du mariage."), "رِسَالَة, chapitres 31 et 32, p. 74-84")
+ ("Chapitre 32 : le mariage", "Dans la leçon trente-quatre, nous parlerons du mariage."), "رِسَالَة, chapitres 31 et 32, p. 74-84")]
 SOURCES = sources("chapitre 31", ["وَمَنِ اسْتَثْنَى فَلَا كَفَّارَةَ عَلَيْهِ إِذَا قَصَدَ الِاسْتِثْنَاءَ", "فَإِنْ لَمْ يَجِدْ ذَلِكَ وَلَا إِطْعَامًا فَلْيَصُمْ ثَلَاثَةَ أَيَّامٍ"])
 RELECTEUR = '''- **À vérifier en priorité** : le chapitre 30 (la guerre) n'a pas de leçon. Ces règles concernent un État et son armée, pas une personne. Une vidéo courte serait mal comprise.
 - Jurer par le divorce : le livre dit que ce serment engage vraiment. La leçon dit seulement de ne jamais le faire. Faut-il le dire ?

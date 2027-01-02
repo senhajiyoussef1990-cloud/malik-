@@ -1,4 +1,6 @@
 # Leçon 12. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Formules : voix libres (outils/formules_libres.py). Gestes : dessins sans visage (cours/dessins.js).
+from communs import *
+neuf()
 NUMERO, TITRE = 12, "La prière : debout et incliné"
 PLAN = ['Rappel', 'Se préparer', 'Debout', "L'inclinaison", 'Se relever']
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
@@ -81,6 +83,7 @@ dict(p=3, h="5. Le mot de la fin", e=[
  ("آمِينَ.", .8),
  ("On demande à Dieu de nous répondre.", .6),
  ("On le dit à voix basse, quand on prie seul, et aussi derrière un imam.", .7),
+ ("L'imam le dit tout bas, lui aussi. Certains savants pensent qu'il peut le dire à voix haute.", .6),
  ("À toi, tout bas : آمِينَ.", 3.0)]),
 dict(p=3, h="6. Une autre sourate", e=[
  dict(t="cit", q=0, a="ثُمَّ تَقْرَأُ سُورَةً مِنْ طِوَالِ المُفَصَّلِ", f="« Puis, le fidèle récitera une sourate d'entre les sourates longues »"),
@@ -104,7 +107,7 @@ dict(p=4, h="La bonne position", g=[["ruku2", 0]], e=[
  ("Tes deux mains tiennent tes genoux.", .5),
  ("Ton dos est bien droit, comme une table.", .6),
  ("Ta tête reste dans la ligne du dos : ni levée, ni baissée.", .6),
- ("Et tes bras sont un peu écartés du corps.", .9)]),
+ ("Et tes bras sont un peu écartés du corps. Le plus important, c'est d'être humble et sincère.", .9)]),
 dict(p=4, h="Que dit-on, incliné ?", e=[
  dict(t="mot", q=1, a="سُبْحَانَ رَبِّيَ العَظِيمِ وَبِحَمْدِهِ", f="« Gloire à mon Seigneur, le Très Grand !<br>Que Sa louange soit proclamée ! »"), dict(t="rep", q=4)],
  s=C % 33, d=[
@@ -167,8 +170,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Réécoute la première sourate chaque jour, et répète-la, verset par verset.", .5),
  ("Entraîne-toi aussi aux gestes : debout, incliné, puis debout.", .6),
  ("Dans la leçon treize, nous apprendrons la prosternation.", .6),
- ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)]),
-]
+ ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)])]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 

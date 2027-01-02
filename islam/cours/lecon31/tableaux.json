@@ -1,12 +1,12 @@
 {
- "numero": 30,
+ "numero": 31,
  "titre": "Le pèlerinage (2) : jour après jour",
  "plan": [
   "Rappel",
-  "Arriver à La Mecque",
   "Vers Arafat",
   "Le jour du sacrifice",
-  "La fin, et la visite"
+  "La visite",
+  "Ce que le pèlerin évite"
  ],
  "recitations": [],
  "phon": {
@@ -16,15 +16,15 @@
   "العُمْرَة": "al-‘oumra",
   "اللَّه": "Allâh",
   "اللَّهُ أَكْبَرُ": "Allâhou akbar",
-  "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ": "thoumma yakhroujou ila s-safâ fa-yaqifou ‘alayhi li-d-dou‘â’",
   "رَمَى جَمْرَةَ العَقَبَةِ بِسَبْعِ حَصَيَاتٍ": "ramâ jamrata l-‘aqabati bi-sab‘i hasayât",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "فَإِذَا خَرَجَ مِنْ مَكَّةَ طَافَ لِلْوَدَاعِ": "fa-idhâ kharaja min makkata tâfa li-l-wadâ‘",
   "فَيَقِفُ مَعَهُ إِلَى غُرُوبِ الشَّمْسِ": "fa-yaqifou ma‘ahou ilâ ghouroûbi ch-chams",
+  "وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا": "wa ihrâmou l-mar’ati fî wajhihâ wa kaffayhâ",
   "وَإِنْ شَاءَ تَعَجَّلَ فِي يَوْمَيْنِ": "wa in châ’a ta‘ajjala fî yawmayn",
   "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ": "wa l-‘oumratou sounnatoun mou’akkadatoun marratan fi l-‘oumr",
-  "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ": "yatoûfou wa l-baytou ‘alâ yasârihi sab‘ata atwâf"
+  "وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ": "wa yajtanibou fî hajjihi wa ‘oumratihi n-nisâ’a wa t-tîba wa makhîta th-thiyâbi wa s-sayd"
  },
  "tableaux": [
   {
@@ -34,7 +34,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trentième leçon"
+     "f": "Bienvenue dans la trente et unième leçon"
     }
    ]
   },
@@ -44,7 +44,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 30",
+     "n": "Leçon 31",
      "x": "Le pèlerinage (2)<br>Jour après jour",
      "s": "Lecture guidée de la رِسَالَة, chapitre 28"
     }
@@ -52,7 +52,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 29",
+   "h": "Rappel de la leçon 30",
    "e": [
     {
      "t": "qu",
@@ -65,57 +65,14 @@
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Dans cet état, peut-on se parfumer ?",
-     "y": "Non"
+     "x": "Combien de tours autour de la Ka'ba ?",
+     "y": "Sept"
     }
    ],
    "s": "رِسَالَة, chapitre 28, p. 64-67"
   },
   {
    "p": 2,
-   "h": "Tourner autour de la Ka'ba",
-   "g": [
-    [
-     "tawaf",
-     1
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ",
-     "f": "« en ayant le temple à sa gauche. Ce circuit est de sept tours »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Entre Safa et Marwa",
-   "g": [
-    [
-     "safa",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 0,
-     "a": "ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ",
-     "f": "« Ṣafā où il se tiendra debout pour prononcer des invocations »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« sept fois »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 28, p. 65-66. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
    "h": "Le chemin des jours",
    "g": [
     [
@@ -148,7 +105,7 @@
    "s": "Résumé de la leçon. رِسَالَة, chapitre 28, p. 66"
   },
   {
-   "p": 3,
+   "p": 2,
    "h": "Le jour d'Arafat",
    "g": [
     [
@@ -167,7 +124,7 @@
    "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
+   "p": 3,
    "h": "Le dixième jour",
    "e": [
     {
@@ -185,7 +142,7 @@
    "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
+   "p": 3,
    "h": "Les jours de Mina",
    "e": [
     {
@@ -208,7 +165,7 @@
    "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 5,
+   "p": 3,
    "h": "Au revoir, La Mecque",
    "e": [
     {
@@ -219,6 +176,118 @@
     }
    ],
    "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La visite, plus courte",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "L'état du pèlerin, les sept tours, Safa et Marwa, puis les cheveux"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 66. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ce que le pèlerin évite",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ<br>النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ",
+     "f": "« le fidèle s'abstiendra de femmes, de parfums, de vêtements cousus »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« il ne se couvrira pas la tête et il ne la rasera pas »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Et pour la femme ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا",
+     "f": "« La femme en état de sacralisation peut porter des chaussures et des vêtements ordinaires »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Si l'on est obligé",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Se raser pour se soigner est permis"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "On compense : « jeûner trois jours » ou « nourrir six pauvres », ou offrir un mouton"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Trois façons de faire",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« destiné uniquement au ḥajj » : « plus méritoire, pour nous »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Les deux dans le même voyage : « doit une victime »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Sinon : « trois jours durant le pèlerinage » et « sept jours après son retour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 67-68. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Tuer une bête sauvage",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Quiconque tue du gibier, en doit réparation »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Il a le choix entre ce sacrifice et une expiation consistant à nourrir des pauvres »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 68. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La visite, au moins une fois",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ",
+     "f": "« au moins une fois dans la vie »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 28, p. 68. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -232,24 +301,6 @@
     }
    ],
    "s": "رِسَالَة, chapitre 28, p. 68. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La visite, plus courte",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "L'état du pèlerin, les sept tours, Safa et Marwa, puis les cheveux"
-    },
-    {
-     "t": "cit",
-     "q": 3,
-     "a": "وَالعُمْرَةُ سُنَّةٌ مُؤَكَّدَةٌ مَرَّةً فِي العُمْرِ",
-     "f": "« au moins une fois dans la vie »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 28, p. 66 et 68. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -296,7 +347,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 31",
+     "n": "Leçon 32",
      "x": "Chapitre 29 : le sacrifice, et ce que l'on mange"
     }
    ],

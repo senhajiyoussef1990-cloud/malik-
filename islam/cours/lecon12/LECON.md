@@ -1,17 +1,17 @@
-# Leçon 11 : La prière : debout et incliné
+# Leçon 12 : La prière : debout et incliné
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette onzième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette douzième leçon.
 
 Tu sais te laver. Tu connais les heures. Tu as entendu l'appel. Il est temps de prier. Nous allons apprendre la prière doucement, geste par geste, en deux leçons. Aujourd'hui, la première moitié.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 10**
+**Rappel de la leçon 11**
 
 D'abord, deux questions sur la leçon précédente. Que veut dire le mot الأَذَان ? [silence 4 s] L'appel à la prière. Comment s'appelle le second appel, juste avant de prier ? [silence 4 s] C'est الإِقَامَة.
 
@@ -67,7 +67,7 @@ Dans le Coran, il y a une petite phrase avant cette sourate : au nom de Dieu, le
 
 **5. Le mot de la fin**
 
-À la fin de cette sourate, on ajoute un mot. آمِينَ. On demande à Dieu de nous répondre. On le dit à voix basse, quand on prie seul, et aussi derrière un imam. À toi, tout bas : آمِينَ. [silence 3 s]
+À la fin de cette sourate, on ajoute un mot. آمِينَ. On demande à Dieu de nous répondre. On le dit à voix basse, quand on prie seul, et aussi derrière un imam. L'imam le dit tout bas, lui aussi. Certains savants pensent qu'il peut le dire à voix haute. À toi, tout bas : آمِينَ. [silence 3 s]
 
 *Source : رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi*
 
@@ -88,7 +88,7 @@ Quatrième partie. Tu as fini de réciter. Tu te penches en avant, et tu dis en 
 
 **La bonne position**
 
-Tes deux mains tiennent tes genoux. Ton dos est bien droit, comme une table. Ta tête reste dans la ligne du dos : ni levée, ni baissée. Et tes bras sont un peu écartés du corps.
+Tes deux mains tiennent tes genoux. Ton dos est bien droit, comme une table. Ta tête reste dans la ligne du dos : ni levée, ni baissée. Et tes bras sont un peu écartés du corps. Le plus important, c'est d'être humble et sincère.
 
 *Source : رِسَالَة, chapitre 10, p. 33. Trad. L. Bercher, revue par M. Zawi*
 
@@ -139,7 +139,7 @@ Terminons par trois questions. Première question. Quelle phrase ouvre la prièr
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Réécoute la première sourate chaque jour, et répète-la, verset par verset. Entraîne-toi aussi aux gestes : debout, incliné, puis debout. Dans la leçon douze, nous apprendrons la prosternation. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Réécoute la première sourate chaque jour, et répète-la, verset par verset. Entraîne-toi aussi aux gestes : debout, incliné, puis debout. Dans la leçon treize, nous apprendrons la prosternation. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 10, p. 33-34. Trad. L. Bercher, revue par M. Zawi*
 

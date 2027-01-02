@@ -1,5 +1,5 @@
 {
- "numero": 22,
+ "numero": 23,
  "titre": "Quand quelqu'un meurt",
  "plan": [
   "Rappel",
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-deuxième leçon"
+     "f": "Bienvenue dans la vingt-troisième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 22",
+     "n": "Leçon 23",
      "x": "Quand quelqu'un meurt",
      "s": "Lecture guidée de la رِسَالَة, chapitre 20"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 21",
+   "h": "Rappel de la leçon 22",
    "e": [
     {
      "t": "qu",
@@ -97,6 +97,28 @@
      "q": 1,
      "a": "لَا إِلَٰهَ إِلَّا اللَّهُ",
      "f": "« Il n'y a d'autre divinité que Dieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Une sourate près de lui ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« les personnes en état d'impureté ne l'approchent point »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Un certain savant admet qu'on lise à son chevet la sourate Yâ-Sîn »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Mais pour Mâlik, ce n'était pas une pratique à suivre. »"
     }
    ],
    "s": "رِسَالَة, chapitre 20, p. 50. Trad. L. Bercher, revue par M. Zawi"
@@ -175,6 +197,23 @@
    "s": "رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi"
   },
   {
+   "p": 4,
+   "h": "Celui qui meurt au combat",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« On l'inhume avec ses vêtements. »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« on fait la prière sur celui qui s'est donné la mort »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 51. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 5,
    "h": "Dans la tombe",
    "e": [
@@ -205,6 +244,18 @@
     }
    ],
    "s": "رِسَالَة, chapitre 20, p. 51-52. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Si ton père n'était pas musulman",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« il ne le mettra pas dans son tombeau à moins qu'il ne craigne que le cadavre ne reste à l'abandon. En ce cas, qu'il le mette en terre. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 20, p. 52. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -251,7 +302,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 23",
+     "n": "Leçon 24",
      "x": "Chapitres 21 et 22 : la prière pour le défunt"
     }
    ],

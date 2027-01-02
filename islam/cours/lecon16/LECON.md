@@ -1,57 +1,36 @@
-# Leçon 15 : Les prières en plus
+# Leçon 16 : Les prières de la nuit
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quinzième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette seizième leçon.
 
-Cinq prières sont obligatoires. Mais on peut en faire d'autres, par amour, pour se rapprocher de اللَّه, سُبْحَانَهُ وَتَعَالَى. Ce sont les prières en plus. Voyons lesquelles, et à quel moment.
+Cinq prières sont obligatoires. Mais on peut en faire d'autres, par amour, pour se rapprocher de اللَّه, سُبْحَانَهُ وَتَعَالَى. Tu connais déjà celles de la journée. Voyons celles de la nuit, et celles de la mosquée.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 14**
+**Rappel de la leçon 15**
 
 D'abord, deux questions sur la leçon précédente. Combien de tours a la prière de midi ? [silence 4 s] Quatre. À l'aube, récite-t-on à voix haute ou à voix basse ? [silence 4 s] À voix haute.
 
 *Source : رِسَالَة, chapitre 10, p. 33 et 36*
 
 
-### 2. Autour des cinq prières
-
-**Le mot à retenir**
-
-Ces prières ont un nom. النَّوَافِل. Elles ne sont pas obligatoires. Si tu les fais, c'est un bien en plus. On les fait deux tours par deux tours, avec le salut à la fin. Répète : النَّوَافِل. [silence 3 s]
-
-*Source : Mot tiré du livre, رِسَالَة, titre du chapitre 10*
-
-**Avant la prière de l'aube**
-
-La première est à l'aube. Quand l'aube est apparue, avant la prière obligatoire, on prie deux tours. Ils sont courts : dans chacun, on récite seulement la première sourate, à voix basse.
-
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
-
-**Dans la journée**
-
-Après la prière de midi, il est recommandé de prier quatre tours, deux par deux. Avant celle de l'après-midi, quatre tours aussi. Après celle du coucher du soleil, deux tours. Et si tu en fais six, c'est très bien. Tu débutes ? Garde d'abord bien les cinq prières. Le reste viendra après.
-
-*Source : رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi*
-
-**Quand s'arrêter ?**
-
-Il y a aussi un moment où l'on ne fait pas de prière en plus. Quand l'aube est là, on fait seulement les deux petits tours, puis la prière obligatoire. Ensuite, on attend que le soleil soit levé.
-
-*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 3. Avant de dormir
+### 2. Avant de dormir
 
 **Après la prière de la nuit**
 
-Troisième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières. La première s'appelle الشَّفْع. Elle a deux tours, avec le salut à la fin. La seconde s'appelle الوِتْر. Elle a un seul tour. C'est la seule prière comme cela. On les récite à voix haute. Répète : الشَّفْع. [silence 3 s] الوِتْر. [silence 3 s]
+Deuxième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières. La première s'appelle الشَّفْع. Elle a deux tours, avec le salut à la fin. La seconde s'appelle الوِتْر. Elle a un seul tour. C'est la seule prière comme cela. On les récite à voix haute. Répète : الشَّفْع. [silence 3 s] الوِتْر. [silence 3 s]
 
 *Source : رِسَالَة, chapitre 10, p. 37-38. Trad. L. Bercher, revue par M. Zawi*
+
+**À voix basse, ou à voix haute ?**
+
+Et les autres prières en plus, la nuit ? Il vaut mieux les réciter à voix basse. Mais si tu les récites à voix haute, c'est permis.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
 
 **Que réciter ?**
 
@@ -72,17 +51,23 @@ Et voici la dernière sourate du Coran. On y demande la protection contre les ma
 *Source : Coran, sourate 114, versets 1 à 6. Trad. M. Hamidullah*
 
 
-### 4. La nuit
+### 3. La nuit
 
 **Prier la nuit**
 
-Quatrième partie. Quand tout le monde dort, certains se lèvent pour prier. Le meilleur moment, c'est la fin de la nuit, juste avant l'aube. مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ priait ainsi, la nuit : dix ou douze tours, puis un seul pour finir.
+Troisième partie. Quand tout le monde dort, certains se lèvent pour prier. Le meilleur moment, c'est la fin de la nuit, juste avant l'aube. مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ priait ainsi, la nuit : dix ou douze tours, puis un seul pour finir.
 
 *Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
 
 **Et si je ne me réveille pas ?**
 
 Quand faire la prière impaire ? Si tu es sûr de te réveiller, garde-la pour la fin de la nuit. C'est mieux. Si tu n'es pas sûr, fais-la avant de dormir. Et si tu te réveilles quand même ? Tu peux prier encore, deux tours par deux tours. Mais tu ne refais pas l'impair.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+
+**Le sommeil a été plus fort**
+
+Tu pries d'habitude la nuit, mais cette fois, le sommeil a été plus fort ? Tu peux encore faire ces prières jusqu'aux premières lueurs du jour. Ensuite, prie l'impair, puis la prière de l'aube.
 
 *Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
 
@@ -93,13 +78,28 @@ Tu as oublié la prière impaire, et tu as déjà fait celle de l'aube ? Alors, 
 *Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. À la mosquée
+### 4. À la mosquée
 
 **En entrant à la mosquée**
 
-Cinquième partie. Tu entres dans une mosquée, et tu as tes ablutions. Avant de t'asseoir, tu pries deux tours. C'est une belle façon de saluer ce lieu. On le fait seulement si c'est un moment où les prières en plus sont permises.
+Quatrième partie. Tu entres dans une mosquée, et tu as tes ablutions. Avant de t'asseoir, tu pries deux tours. C'est une belle façon de saluer ce lieu. On le fait seulement si c'est un moment où les prières en plus sont permises.
 
 *Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+
+**À la mosquée, à l'aube**
+
+Tu entres à la mosquée à l'aube, sans avoir prié les deux petits tours ? Prie-les : ils suffisent aussi pour saluer le lieu. Tu les avais déjà priés chez toi ? Certains savants disent de prier encore deux tours. D'autres disent que ce n'est pas la peine.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+
+**Quand s'arrêter ?**
+
+Il y a aussi un moment où l'on ne fait pas de prière en plus. Quand l'aube est là, on fait seulement les deux petits tours, puis la prière obligatoire. Ensuite, on attend que le soleil soit levé.
+
+*Source : رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Réviser
 
 **Vérifions**
 
@@ -109,7 +109,7 @@ Terminons par trois questions. Première question. Combien de tours a الوِت
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends une des deux sourates que tu viens d'entendre. Et essaie la paire et l'impair, un soir, après la prière de la nuit. Dans la leçon seize, tu apprendras à prier derrière un imam. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends une des deux sourates que tu viens d'entendre. Et essaie la paire et l'impair, un soir, après la prière de la nuit. Dans la leçon dix-sept, tu apprendras à prier derrière un imam. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 10 et 11, p. 38-39. Trad. L. Bercher, revue par M. Zawi*
 

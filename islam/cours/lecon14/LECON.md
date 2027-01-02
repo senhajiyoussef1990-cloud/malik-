@@ -1,17 +1,17 @@
-# Leçon 13 : Terminer la prière
+# Leçon 14 : Terminer la prière
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette treizième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quatorzième leçon.
 
 On entre dans la prière avec une phrase. On en sort avec un salut. Aujourd'hui, nous apprenons la fin de la prière. Ensuite, tu sauras prier du début à la fin.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 12**
+**Rappel de la leçon 13**
 
 D'abord, deux questions sur la leçon précédente. Comment s'appelle la prosternation ? [silence 4 s] C'est السُّجُود. Combien de fois se prosterne-t-on dans chaque tour ? [silence 4 s] Deux fois.
 
@@ -26,12 +26,6 @@ D'abord, deux questions sur la leçon précédente. Comment s'appelle la proster
 
 *Source : رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi*
 
-**2. Les mains**
-
-Tes mains sont posées sur tes cuisses. À droite, tu fermes les doigts, et tu allonges l'index devant toi. À gauche, la main reste ouverte, et elle ne bouge pas. Ce doigt tendu rappelle une chose : اللَّه, سُبْحَانَهُ وَتَعَالَى, est unique. Faut-il le faire bouger ? Les savants ne sont pas tous du même avis.
-
-*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
-
 
 ### 3. Les mots
 
@@ -43,7 +37,7 @@ Troisième partie. Assis, on dit des paroles importantes. Elles ont un nom. ال
 
 **Le début**
 
-On commence par s'adresser à Dieu. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. Les salutations, les bonnes œuvres, les bonnes paroles et les prières : tout est pour Dieu. À toi. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. [silence 8 s]
+On commence par s'adresser à اللَّه, سُبْحَانَهُ وَتَعَالَى. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. Les salutations, les bonnes œuvres, les bonnes paroles et les prières : tout est pour Dieu. À toi. التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ. [silence 8 s]
 
 *Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 
@@ -55,13 +49,13 @@ Puis on salue le Prophète, et on se salue les uns les autres. السَّلَا�
 
 **L'attestation de foi**
 
-Enfin, l'attestation de foi, dans sa forme longue. Tu la connais depuis la leçon six. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. Je témoigne qu'il n'y a d'autre divinité que Dieu, unique, sans associé. Et je témoigne que مُحَمَّد est son serviteur et son envoyé.
+Enfin, l'attestation de foi, dans sa forme longue. Tu la connais depuis la leçon sept. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. Je témoigne qu'il n'y a d'autre divinité que Dieu, unique, sans associé. Et je témoigne que مُحَمَّد est son serviteur et son envoyé.
 
 *Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 
 **C'est suffisant**
 
-Ces trois parties, tu peux les apprendre petit à petit. Quand tu les as dites, tu peux déjà terminer ta prière. C'est suffisant. Mais on peut aussi ajouter quelques belles paroles.
+Ces trois parties, tu peux les apprendre petit à petit. Quand tu les as dites, tu peux déjà terminer ta prière. C'est suffisant. Mais on peut aussi ajouter quelques belles paroles. Par exemple, on témoigne que le Paradis est vrai, que l'Enfer est vrai, et que le Jour Dernier viendra.
 
 *Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 
@@ -76,6 +70,12 @@ On demande à Dieu de bénir le Prophète. Cela commence ainsi : اللَّهُ�
 Et voici une demande facile à retenir. رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. Seigneur, donne-nous une belle part ici-bas, et une belle part dans l'au-delà. Et protège-nous du feu.
 
 *Source : رِسَالَة, chapitre 10, p. 35. Paroles du Coran, sourate 2, verset 201. Traduit de l'arabe*
+
+**D'autres demandes**
+
+On peut aussi prier pour ses parents, pour nos imams, et pour les croyants qui ont vécu avant nous. On peut demander pardon pour nos fautes, celles que l'on cache et celles que l'on montre. Et on demande à Dieu de nous protéger des épreuves de la vie, de la mort et de la tombe.
+
+*Source : رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 4. Le salut
@@ -98,6 +98,12 @@ Tu verras beaucoup de musulmans faire deux saluts, même quand ils prient seuls.
 
 *Source : Hadith rapporté par Mouslim, n° 582*
 
+**Et les mains, quand on est assis ?**
+
+Revenons au moment où tu es assis. Tes mains sont posées sur tes cuisses. À droite, tu fermes les doigts, et tu allonges l'index devant toi. À gauche, la main reste ouverte, et elle ne bouge pas. Ce doigt tendu rappelle une chose : Dieu est unique. Faut-il le faire bouger ? Les savants ne sont pas tous du même avis.
+
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
+
 
 ### 5. Après la prière
 
@@ -113,6 +119,12 @@ Trois fois trente-trois, cela fait quatre-vingt-dix-neuf. Pour arriver à cent, 
 
 *Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
 
+**Après la prière de l'aube**
+
+Après la prière de l'aube, il est recommandé de rester encore un peu, jusqu'au lever du soleil. On se souvient de Dieu, on lui demande pardon, et on l'invoque. Mais ce n'est pas obligatoire.
+
+*Source : رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi*
+
 **Vérifions**
 
 Terminons par trois questions. Première question. Quel doigt allonge-t-on, quand on est assis ? [silence 4 s] L'index de la main droite. Deuxième question. Que dit-on pour sortir de la prière ? [silence 4 s] السَّلَامُ عَلَيْكُمْ. Troisième question. Après la prière, il faut dire chaque petite phrase : combien de fois ? [silence 4 s] Trente-trois fois.
@@ -121,7 +133,7 @@ Terminons par trois questions. Première question. Quel doigt allonge-t-on, quan
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends les paroles que l'on dit assis, partie par partie. Et revois les gestes des leçons onze et douze. Dans la leçon quatorze, nous verrons les cinq prières, une par une. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends les paroles que l'on dit assis, partie par partie. Et revois les gestes des leçons douze et treize. Dans la leçon quinze, nous verrons les cinq prières, une par une. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 10, p. 35-37. Trad. L. Bercher, revue par M. Zawi*
 

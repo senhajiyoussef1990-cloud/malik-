@@ -1,17 +1,17 @@
-# Leçon 23 : La prière pour le défunt
+# Leçon 24 : La prière pour le défunt
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-troisième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-quatrième leçon.
 
 Quand un musulman meurt, les autres se rassemblent, et ils demandent à اللَّه, سُبْحَانَهُ وَتَعَالَى de lui pardonner. C'est une prière courte. Tu pourras l'apprendre facilement.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 22**
+**Rappel de la leçon 23**
 
 D'abord, deux questions sur la leçon précédente. Quand on perd quelqu'un, peut-on pleurer ? [silence 4 s] Oui, mais sans pousser de cris. De quel côté pose-t-on le défunt dans la tombe ? [silence 4 s] Sur le côté droit.
 
@@ -26,18 +26,18 @@ Deuxième partie. Cette prière porte un nom. C'est la prière de الجَنَا
 
 *Source : Mot tiré du livre, رِسَالَة, chapitre 21, p. 52*
 
-**Où se place l'imam ?**
+**Quatre fois**
 
-Le défunt est posé devant l'imam, et les gens se mettent en rangs derrière lui. Si c'est un homme, l'imam se place devant le milieu du corps. Si c'est une femme, il se place devant les épaules.
+Comment se passe cette prière ? On dit quatre fois اللَّهُ أَكْبَرُ. C'est tout son plan. La première fois, on lève les mains. Pour les autres, on peut les lever ou non. Après chaque fois, on demande du bien pour le défunt.
 
 *Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 3. Les quatre étapes
 
-**Quatre fois**
+**Où se place l'imam ?**
 
-Troisième partie. Comment se passe cette prière ? On dit quatre fois اللَّهُ أَكْبَرُ. C'est tout son plan. La première fois, on lève les mains. Pour les autres, on peut les lever ou non. Après chaque fois, on demande du bien pour le défunt.
+Troisième partie. Le défunt est posé devant l'imam, et les gens se mettent en rangs derrière lui. Si c'est un homme, l'imam se place devant le milieu du corps. Si c'est une femme, il se place devant les épaules.
 
 *Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
 
@@ -46,6 +46,12 @@ Troisième partie. Comment se passe cette prière ? On dit quatre fois اللَ�
 Première fois, puis une invocation. Deuxième fois, troisième fois : la même chose. Quatrième fois : on peut encore faire une invocation, pour tous les musulmans. Enfin, un seul salut, à voix très basse. La prière est finie.
 
 *Source : Résumé de la leçon. رِسَالَة, chapitre 21, p. 52-53*
+
+**Une grande récompense**
+
+Celui qui fait cette prière a une grande récompense. Et celui qui reste jusqu'à la mise en terre en a une seconde. Chacune est comparée à une montagne entière. Alors, si tu entends que quelqu'un est mort, et que tu peux y aller, vas-y. Même si tu ne le connaissais pas.
+
+*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 4. Que dire ?
@@ -74,6 +80,12 @@ Et après la quatrième fois, on prie pour tout le monde. اللَّهُمَّ �
 
 *Source : رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi*
 
+**Plusieurs défunts, ou pas de prière**
+
+Il y a plusieurs défunts ? On fait une seule prière pour tous. Quelqu'un a été enterré sans prière ? On prie alors devant sa tombe. Mais on ne prie pas deux fois pour la même personne.
+
+*Source : رِسَالَة, chapitre 21, p. 53-54. Trad. L. Bercher, revue par M. Zawi*
+
 
 ### 5. Pour un enfant
 
@@ -83,11 +95,11 @@ Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais le
 
 *Source : رِسَالَة, chapitre 22, p. 54. Trad. L. Bercher, revue par M. Zawi*
 
-**Une grande récompense**
+**Un tout petit bébé**
 
-Celui qui fait cette prière a une grande récompense. Et celui qui reste jusqu'à la mise en terre en a une seconde. Chacune est comparée à une montagne entière. Alors, si tu entends que quelqu'un est mort, et que tu peux y aller, vas-y. Même si tu ne le connaissais pas.
+Pour un bébé mort avant la naissance, qui n'a jamais poussé de cri, on ne fait pas cette prière. Et pour laver un petit garçon de six ou sept ans, une femme peut le faire. Une petite fille, elle, est lavée par des femmes.
 
-*Source : رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 22, p. 54. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
@@ -97,7 +109,7 @@ Terminons par trois questions. Première question. Dans cette prière, combien d
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Apprends par cœur la première phrase, celle qui demande le pardon. Et dis-la pour une personne que tu as perdue. Dans la leçon vingt-quatre, nous commencerons un grand sujet : le jeûne du Ramadan. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Apprends par cœur la première phrase, celle qui demande le pardon. Et dis-la pour une personne que tu as perdue. Dans la leçon vingt-cinq, nous commencerons un grand sujet : le jeûne du Ramadan. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 21 à 23, p. 52-55. Trad. L. Bercher, revue par M. Zawi*
 
@@ -107,14 +119,14 @@ Pour la prochaine fois, voici ton travail. Apprends par cœur la première phras
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Risâla, chapitres 21 et 22**
-> وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا
 > وَالتَّكْبِيرُ عَلَى الجَنَازَةِ أَرْبَعُ تَكْبِيرَاتٍ
+> وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا
+> وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ
 > وَيُقَالُ فِي الدُّعَاءِ عَلَى المَيِّتِ غَيْرُ شَيْءٍ مَحْدُودٍ وَذَلِكَ كُلُّهُ وَاسِعٌ
 > اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ
 > وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ
 > اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا
 > وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا
-> وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ
 > وَالسَّلَامُ مِنَ الصَّلَاةِ عَلَى الجَنَائِزِ تَسْلِيمَةٌ وَاحِدَةٌ خَفِيَّةٌ لِلْإِمَامِ وَالمَأْمُومِ
 
 ## À demander au relecteur

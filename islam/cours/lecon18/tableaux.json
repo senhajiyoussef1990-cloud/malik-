@@ -1,12 +1,12 @@
 {
- "numero": 17,
+ "numero": 18,
  "titre": "Se tromper dans la prière",
  "plan": [
   "Rappel",
   "S'habiller",
   "Réparer un oubli",
   "Que faire si…",
-  "Parler, rire, partir"
+  "Parler, douter, se lever"
  ],
  "recitations": [],
  "phon": {
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la dix-septième leçon"
+     "f": "Bienvenue dans la dix-huitième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 17",
+     "n": "Leçon 18",
      "x": "Se tromper<br>dans la prière",
      "s": "Lecture guidée de la رِسَالَة, chapitre 12"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 16",
+   "h": "Rappel de la leçon 17",
    "e": [
     {
      "t": "qu",
@@ -179,6 +179,28 @@
    "s": "Résumé de la leçon. رِسَالَة, chapitre 12, p. 40"
   },
   {
+   "p": 3,
+   "h": "Et si tu oublies de te prosterner ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Après le salut : « à quelque moment qu'il se rappelle, même si c'est longtemps après »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Avant le salut : « il les fera s'il se rappelle peu après »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« à moins qu'il ne s'agisse que d'une légère omission »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 4,
    "h": "Ce qui ne se remplace pas",
    "e": [
@@ -187,6 +209,28 @@
      "q": 0,
      "a": "وَلَا يُجْزِىءُ سُجُودُ السَّهْوِ<br>لِنَقْصِ رَكْعَةٍ وَلَا سَجْدَةٍ",
      "f": "Elle « n'est valable, ni suffisante quand il s'agit de l'omission d'une rak'a, d'une prosternation »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 40-41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Oublier de réciter",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« de la récitation à faire au cours de toute la prière ou durant deux des rak'a-s »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« il y a controverse touchant l'omission de la récitation dans une rak'a des autres prières »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« il devra se prosterner avant le salut final, … mais recommencera la prière par précaution »"
     }
    ],
    "s": "رِسَالَة, chapitre 12, p. 40-41. Trad. L. Bercher, revue par M. Zawi"
@@ -215,6 +259,24 @@
   },
   {
    "p": 4,
+   "h": "Tu as fini, puis tu te souviens",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَلْيَرْجِعْ إِنْ كَانَ بِقُرْبِ ذَلِكَ",
+     "f": "Il « devra retourner si son omission lui revient à l'esprit peu de temps après »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« s'il est déjà sorti de la mosquée, il recommencera la prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
    "h": "Trois tours, ou quatre ?",
    "e": [
     {
@@ -227,7 +289,24 @@
    "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
+   "p": 5,
+   "h": "Parler sans y penser",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Parler par oubli : il « se prosternera après le salut final »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Celui qui ne sait s'il a fait le salut final ou non, le fera »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Si tu doutes tout le temps",
    "e": [
     {
@@ -241,40 +320,29 @@
   },
   {
    "p": 5,
-   "h": "Parler, rire, sourire",
+   "h": "Se tromper souvent",
    "e": [
     {
      "t": "pt",
-     "q": 1,
-     "x": "Parler par oubli : il « se prosternera après le salut final »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« Celui qui rit pendant la prière, devra la recommencer »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Sourire : « aucune obligation »"
+     "q": 0,
+     "x": "« il réparera sa prière et ne fera point de prosternation réparatoire »"
     }
    ],
-   "s": "رِسَالَة, chapitre 12, p. 41-42. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
-   "h": "Tu as fini, puis tu te souviens",
+   "h": "Se lever trop vite",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 1,
-     "a": "فَلْيَرْجِعْ إِنْ كَانَ بِقُرْبِ ذَلِكَ",
-     "f": "Il « devra retourner si son omission lui revient à l'esprit peu de temps après »"
+     "x": "« pourvu que ses mains et ses genoux n'aient pas encore quitté le sol »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "« s'il est déjà sorti de la mosquée, il recommencera la prière »"
+     "x": "« sinon, il continuera son mouvement … mais il se prosternera avant le salut final »"
     }
    ],
    "s": "رِسَالَة, chapitre 12, p. 41. Trad. L. Bercher, revue par M. Zawi"
@@ -301,8 +369,8 @@
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Tu as souri : faut-il recommencer ?",
-     "y": "Non"
+     "x": "Tu as parlé sans y penser : que fais-tu ?",
+     "y": "Deux prosternations, après le salut"
     }
    ],
    "s": "Réponses : رِسَالَة, chapitre 12, p. 40-42"
@@ -324,7 +392,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 18",
+     "n": "Leçon 19",
      "x": "Chapitre 12, suite : rattraper, regrouper, prier malade"
     }
    ],

@@ -1,21 +1,21 @@
 {
- "numero": 15,
- "titre": "Les prières en plus",
+ "numero": 16,
+ "titre": "Les prières de la nuit",
  "plan": [
   "Rappel",
-  "Autour des cinq prières",
   "Avant de dormir",
   "La nuit",
-  "À la mosquée"
+  "À la mosquée",
+  "Réviser"
  ],
  "recitations": [
   {
-   "apres": "t09p0",
+   "apres": "t06p0",
    "verset": "113001-113005",
    "silence": 1.2
   },
   {
-   "apres": "t10p0",
+   "apres": "t07p0",
    "verset": "114001-114006",
    "silence": 1.2
   }
@@ -24,11 +24,7 @@
   "إِلَٰهِ النَّاسِ": "ilâhi n-nâs",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "الشَّفْع": "ach-chaf‘",
-  "الظُّهْر": "adh-dhouhr",
-  "العَصْر": "al-‘asr",
   "اللَّه": "Allâh",
-  "المَغْرِب": "al-maghrib",
-  "النَّوَافِل": "an-nawâfil",
   "الوِتْر": "al-witr",
   "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ": "alladhî youwaswisou fî soudoûri n-nâs",
   "رِسَالَة": "Risâla",
@@ -46,8 +42,7 @@
   "وَمَنْ دَخَلَ المَسْجِدَ عَلَى وُضُوءٍ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ": "wa man dakhala l-masjida ‘alâ woudoû’in fa-lâ yajlis hattâ yousalliya rak‘atayn",
   "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي العُقَدِ": "wa min charri n-naffâthâti fi l-‘ouqad",
   "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ": "wa min charri hâsidin idhâ hasad",
-  "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ": "wa min charri ghâsiqin idhâ waqab",
-  "وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ": "wa yarka‘ou rak‘atayi l-fajri qabla salâti s-soubhi ba‘da l-fajr"
+  "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ": "wa min charri ghâsiqin idhâ waqab"
  },
  "tableaux": [
   {
@@ -57,7 +52,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quinzième leçon"
+     "f": "Bienvenue dans la seizième leçon"
     }
    ]
   },
@@ -67,15 +62,15 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 15",
-     "x": "Les prières en plus",
+     "n": "Leçon 16",
+     "x": "Les prières<br>de la nuit",
      "s": "Lecture guidée de la رِسَالَة, chapitre 10"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 14",
+   "h": "Rappel de la leçon 15",
    "e": [
     {
      "t": "qu",
@@ -96,94 +91,6 @@
   },
   {
    "p": 2,
-   "h": "Le mot à retenir",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "النَّوَافِل",
-     "f": "les prières en plus"
-    },
-    {
-     "t": "rep",
-     "q": 4
-    }
-   ],
-   "s": "Mot tiré du livre, رِسَالَة, titre du chapitre 10"
-  },
-  {
-   "p": 2,
-   "h": "Avant la prière de l'aube",
-   "g": [
-    [
-     "aube",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 0,
-     "a": "وَيَرْكَعُ رَكْعَتَيِ الفَجْرِ قَبْلَ صَلَاةِ الصُّبْحِ بَعْدَ الفَجْرِ",
-     "f": "On les fait « avant la prière du ṣubḥ et après l'aube »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "« il récitera à voix basse la première sourate du Coran »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Dans la journée",
-   "e": [
-    {
-     "t": "lig",
-     "q": 0,
-     "a": "الظُّهْر",
-     "f": "Après la prière de midi",
-     "s": "4 tours, deux par deux"
-    },
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "العَصْر",
-     "f": "Avant celle de l'après-midi",
-     "s": "4 tours, deux par deux"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "المَغْرِب",
-     "f": "Après le coucher du soleil",
-     "s": "2 tours, ou plus"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 37. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Quand s'arrêter ?",
-   "g": [
-    [
-     "aubeFin",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ<br>إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ",
-     "f": "« Il n'y a pas de prière surérogatoire après le fajr »… « en dehors des deux rak'a-s du fajr »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
    "h": "Après la prière de la nuit",
    "e": [
     {
@@ -208,7 +115,24 @@
    "s": "رِسَالَة, chapitre 10, p. 37-38. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
+   "p": 2,
+   "h": "À voix basse, ou à voix haute ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Pour les pratiques surérogatoires de la nuit, il est recommandé de faire la récitation à voix basse. »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "À voix haute, c'est permis aussi"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
    "h": "Que réciter ?",
    "e": [
     {
@@ -230,7 +154,7 @@
    "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi. Numéros des sourates donnés par le traducteur"
   },
   {
-   "p": 3,
+   "p": 2,
    "h": "La sourate 113",
    "e": [
     {
@@ -269,7 +193,7 @@
    "s": "Coran, sourate 113, versets 1 à 5. Trad. M. Hamidullah"
   },
   {
-   "p": 3,
+   "p": 2,
    "h": "La sourate 114",
    "e": [
     {
@@ -313,7 +237,7 @@
    "s": "Coran, sourate 114, versets 1 à 6. Trad. M. Hamidullah"
   },
   {
-   "p": 4,
+   "p": 3,
    "h": "Prier la nuit",
    "g": [
     [
@@ -337,7 +261,7 @@
    "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
+   "p": 3,
    "h": "Et si je ne me réveille pas ?",
    "e": [
     {
@@ -359,7 +283,19 @@
    "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
+   "p": 3,
+   "h": "Le sommeil a été plus fort",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« pourra les faire entre le moment où il s'est interrompu et le lever de l'aube »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
    "h": "Si on l'a oubliée",
    "e": [
     {
@@ -372,7 +308,7 @@
    "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 5,
+   "p": 4,
    "h": "En entrant à la mosquée",
    "g": [
     [
@@ -391,6 +327,42 @@
      "t": "pt",
      "q": 3,
      "x": "« s'il s'agit d'un moment où il est permis de faire une prière surérogatoire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "À la mosquée, à l'aube",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« les deux rak'a-s de la prière du fajr compenseront pour lui cette abstention »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« il y a divergence d'opinion sur ce cas »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Quand s'arrêter ?",
+   "g": [
+    [
+     "aubeFin",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَلَا صَلَاةَ نَافِلَةً بَعْدَ الفَجْرِ<br>إِلَّا رَكْعَتَا الفَجْرِ إِلَى طُلُوعِ الشَّمْسِ",
+     "f": "« Il n'y a pas de prière surérogatoire après le fajr »… « en dehors des deux rak'a-s du fajr »"
     }
    ],
    "s": "رِسَالَة, chapitre 10, p. 38. Trad. L. Bercher, revue par M. Zawi"
@@ -440,7 +412,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 16",
+     "n": "Leçon 17",
      "x": "Chapitre 11 : prier derrière un imam"
     }
    ],

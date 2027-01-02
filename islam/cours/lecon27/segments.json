@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-sixième leçon.",
+  "texte": "Bienvenue dans cette vingt-septième leçon.",
   "silence": 0.8
  },
  {
@@ -128,156 +128,168 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Tu te rappelles ? En islam, la journée commence le soir.",
+  "texte": "Deux choses cassent la retraite, et il faut alors tout recommencer.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "On entre donc à la mosquée avant le coucher du soleil.",
+  "texte": "La première : manger exprès pendant la journée.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Et on sort le dernier jour, quand le soleil est couché.",
-  "silence": 0.6
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête.",
+  "texte": "La seconde : avoir des rapports entre époux, même la nuit.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Pendant la retraite, on reste à l'intérieur.",
+  "texte": "Tu tombes malade ? Tu rentres chez toi.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "On sort seulement pour les besoins naturels, comme aller aux toilettes.",
+  "texte": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose.",
+  "texte": "Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Deux choses cassent la retraite, et il faut alors tout recommencer.",
+  "texte": "Quatrième partie. Pendant la retraite, on reste à l'intérieur.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "La première : manger exprès pendant la journée.",
+  "texte": "On sort seulement pour les besoins naturels, comme aller aux toilettes.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "La seconde : avoir des rapports entre époux, même la nuit.",
+  "texte": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Tu tombes malade ? Tu rentres chez toi.",
+  "texte": "Cinquième partie. Tu te rappelles ? En islam, la journée commence le soir.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
+  "texte": "On entre donc à la mosquée avant le coucher du soleil.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.",
+  "texte": "Et on sort le dernier jour, quand le soleil est couché.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "L'imam de la mosquée peut faire cette retraite, lui aussi.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Où fait-on cette retraite ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "À la mosquée.",
-  "silence": 0.8
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Deuxième question. Pendant la retraite, faut-il jeûner ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "Oui, c'est une condition.",
-  "silence": 0.8
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Troisième question. À quel moment entre-t-on à la mosquée ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "Avant le coucher du soleil.",
-  "silence": 0.8
+  "texte": "Et même un mariage peut être conclu pendant ces jours.",
+  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Passe dix minutes au calme, sans téléphone, et pense à Dieu.",
-  "silence": 0.6
+  "texte": "Première question. Où fait-on cette retraite ?",
+  "silence": 4.0
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et cherche une mosquée qui accueille les retraites, près de chez toi.",
-  "silence": 0.6
+  "texte": "À la mosquée.",
+  "silence": 0.8
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin.",
-  "silence": 0.6
+  "texte": "Deuxième question. Pendant la retraite, faut-il jeûner ?",
+  "silence": 4.0
  },
  {
   "id": "t12p4",
   "scene": 12,
+  "texte": "Oui, c'est une condition.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p5",
+  "scene": 12,
+  "texte": "Troisième question. À quel moment entre-t-on à la mosquée ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t12p6",
+  "scene": 12,
+  "texte": "Avant le coucher du soleil.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Passe dix minutes au calme, sans téléphone, et pense à Dieu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et cherche une mosquée qui accueille les retraites, près de chez toi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Dans la leçon vingt-huit, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

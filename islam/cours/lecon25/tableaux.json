@@ -1,5 +1,5 @@
 {
- "numero": 24,
+ "numero": 25,
  "titre": "Le jeûne du Ramadan",
  "plan": [
   "Rappel",
@@ -17,11 +17,11 @@
   "رَمَضَان": "ramadân",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "وَإِنْ أَفْطَرَ سَاهِيًا فَلَا قَضَاءَ عَلَيْهِ": "wa in aftara sâhiyan fa-lâ qadâ’a ‘alayh",
   "وَصَوْمُ شَهْرِ رَمَضَانَ فَرِيضَةٌ": "wa sawmou chahri ramadâna farîda",
   "وَلَا بَأْسَ بِالسِّوَاكِ لِلصَّائِمِ فِي جَمِيعِ نَهَارِهِ": "wa lâ ba’sa bi-s-siwâki li-s-sâ’imi fî jamî‘i nahârih",
   "وَمَنْ أَفْطَرَ فِي نَهَارِ رَمَضَانَ نَاسِيًا فَعَلَيْهِ القَضَاءُ فَقَطْ": "wa man aftara fî nahâri ramadâna nâsiyan fa-‘alayhi l-qadâ’ou faqat",
   "وَمِنَ السُّنَّةِ تَعْجِيلُ الفِطْرِ وَتَأْخِيرُ السَّحُورِ": "wa mina s-sounnati ta‘jîlou l-fitri wa ta’khîrou s-sahoûr",
-  "وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ": "wa yanbaghî li-s-sâ’imi an yahfadha lisânahou wa jawârihah",
   "وَيُبَيِّتُ الصِّيَامَ فِي أَوَّلِهِ": "wa youbayyitou s-siyâma fî awwalih",
   "يُصَامُ لِرُؤْيَةِ الهِلَالِ وَيُفْطَرُ لِرُؤْيَتِهِ": "yousâmou li-rou’yati l-hilâli wa youftarou li-rou’yatih"
  },
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-quatrième leçon"
+     "f": "Bienvenue dans la vingt-cinquième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 24",
+     "n": "Leçon 25",
      "x": "Le jeûne du Ramadan",
      "s": "Lecture guidée de la رِسَالَة, chapitre 23"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 23",
+   "h": "Rappel de la leçon 24",
    "e": [
     {
      "t": "qu",
@@ -104,11 +104,6 @@
      "q": 0,
      "a": "وَصَوْمُ شَهْرِ رَمَضَانَ فَرِيضَةٌ",
      "f": "« Le jeûne du mois de Ramadan est une prescription à caractère d'obligation divine »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "« Les impubères ne sont pas tenus du jeûne »"
     }
    ],
    "s": "رِسَالَة, chapitre 23, p. 55-56. Trad. L. Bercher, revue par M. Zawi"
@@ -180,48 +175,42 @@
   },
   {
    "p": 4,
-   "h": "Jeûner avec tout son corps",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ",
-     "f": "« Il convient que le jeûneur tienne sa langue et surveille ses gestes »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Les époux",
+   "h": "Le jour du doute",
    "e": [
     {
      "t": "pt",
      "q": 0,
-     "x": "Le jour : ni rapports, ni caresses, ni baisers de désir"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "« rien de cela ne lui est interdit pendant les nuits du Ramadan »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Ce qui ne casse pas le jeûne",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا بَأْسَ بِالسِّوَاكِ لِلصَّائِمِ<br>فِي جَمِيعِ نَهَارِهِ",
-     "f": "Se nettoyer les dents « est permis pour le jeûneur durant toute la journée »"
+     "x": "« On ne doit pas jeûner le jour du doute »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Vomir sans le vouloir : il « n'est pas tenu d'un jeûne compensatoire »"
+     "x": "« Il devra s'abstenir de manger pendant tout le reste de la journée et jeûner pendant un autre jour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Arriver au milieu du jour",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« l'un et l'autre pourront manger pendant le reste du jour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Un jeûne en plus",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَإِنْ أَفْطَرَ سَاهِيًا فَلَا قَضَاءَ عَلَيْهِ",
+     "f": "« s'il a rompu le jeûne par simple oubli, il n'est tenu d'aucune compensation »"
     }
    ],
    "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
@@ -238,6 +227,24 @@
     }
    ],
    "s": "رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Ce qui ne casse pas le jeûne",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا بَأْسَ بِالسِّوَاكِ لِلصَّائِمِ<br>فِي جَمِيعِ نَهَارِهِ",
+     "f": "Se nettoyer les dents « est permis pour le jeûneur durant toute la journée »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Vomir sans le vouloir : il « n'est pas tenu d'un jeûne compensatoire »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -284,7 +291,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 25",
+     "n": "Leçon 26",
      "x": "Chapitre 23, suite : qui ne jeûne pas, et comment rattraper"
     }
    ],

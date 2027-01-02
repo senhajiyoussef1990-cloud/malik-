@@ -1,17 +1,17 @@
-# Leçon 12 : La prière : la prosternation
+# Leçon 13 : La prière : la prosternation
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette douzième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette treizième leçon.
 
 Il y a un geste où l'homme pose son front par terre, devant son Seigneur. C'est la prosternation. Nous l'apprenons aujourd'hui, et nous finissons les gestes de la prière.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 11**
+**Rappel de la leçon 12**
 
 D'abord, deux questions sur la leçon précédente. Quelle phrase ouvre la prière ? [silence 4 s] اللَّهُ أَكْبَرُ. Comment s'appelle l'inclinaison ? [silence 4 s] C'est الرُّكُوع.
 
@@ -133,7 +133,7 @@ Terminons par trois questions. Première question. Combien de fois se prosterne-
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Entraîne-toi aux gestes d'un tour complet, lentement. Et apprends le début de l'invocation de l'aube. Dans la leçon treize, nous verrons comment terminer la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Entraîne-toi aux gestes d'un tour complet, lentement. Et apprends le début de l'invocation de l'aube. Dans la leçon quatorze, nous verrons comment terminer la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi*
 

@@ -1,5 +1,5 @@
 {
- "numero": 13,
+ "numero": 14,
  "titre": "Terminer la prière",
  "plan": [
   "Rappel",
@@ -27,7 +27,6 @@
   "سُبْحَانَ اللَّهِ": "soubhâna Llâh",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "عَلَيْهِ السَّلَام": "‘alayhi s-salâm",
-  "فَإِنْ سَلَّمْتَ بَعْدَ هَذَا أَجْزَأَكَ": "fa-in sallamta ba‘da hâdhâ ajza’ak",
   "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ": "lâ ilâha illa Llâhou wahdahou lâ charîka lah, lahou l-moulkou wa lahou l-hamd, wa houwa ‘alâ koulli chay’in qadîr",
   "مُحَمَّد": "Mouhammad",
   "وَأَمَّا المَأْمُومُ فَيُسَلِّمُ وَاحِدَةً يَتَيَامَنُ بِهَا قَلِيلًا": "wa amma l-ma’moûmou fa-yousallimou wâhidatan yatayâmanou bihâ qalîlâ",
@@ -42,7 +41,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la treizième leçon"
+     "f": "Bienvenue dans la quatorzième leçon"
     }
    ]
   },
@@ -52,7 +51,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 13",
+     "n": "Leçon 14",
      "x": "Terminer la prière",
      "s": "Lecture guidée de la رِسَالَة, chapitre 10"
     }
@@ -60,7 +59,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 12",
+   "h": "Rappel de la leçon 13",
    "e": [
     {
      "t": "qu",
@@ -102,30 +101,6 @@
     }
    ],
    "s": "رِسَالَة, chapitre 10, p. 34-35. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "2. Les mains",
-   "g": [
-    [
-     "index",
-     0
-    ]
-   ],
-   "e": [
-    {
-     "t": "geste",
-     "q": 1,
-     "a": "وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ",
-     "f": "« Il fermera les doigts de la main droite et il allongera l'index »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« Il étendra la main gauche sur la cuisse gauche »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -192,10 +167,14 @@
    "h": "C'est suffisant",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 1,
-     "a": "فَإِنْ سَلَّمْتَ بَعْدَ هَذَا أَجْزَأَكَ",
-     "f": "« Si, après cela, le fidèle dit le salut final, cela est valable et suffisant. »"
+     "x": "« Si, après cela, le fidèle dit le salut final, cela est valable et suffisant. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« que le Paradis existe véritablement ; que l'Enfer existe véritablement ; que l'Heure viendra inéluctablement »"
     }
    ],
    "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
@@ -225,6 +204,28 @@
     }
    ],
    "s": "رِسَالَة, chapitre 10, p. 35. Paroles du Coran, sourate 2, verset 201. Traduit de l'arabe"
+  },
+  {
+   "p": 3,
+   "h": "D'autres demandes",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« accorde-moi une miséricorde décisive, ainsi qu'à mes parents, à nos imams et à ceux qui nous précédés dans la foi »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« pardonne-nous les péchés que nous avons commis »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Je me réfugie en Toi contre la séduction pendant la vie et au moment de la mort, contre l'épreuve du tombeau »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 35. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
@@ -315,6 +316,30 @@
    "s": "Hadith rapporté par Mouslim, n° 582"
   },
   {
+   "p": 4,
+   "h": "Et les mains, quand on est assis ?",
+   "g": [
+    [
+     "index",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "geste",
+     "q": 1,
+     "a": "وَيَقْبِضُ أَصَابِعَ يَدِهِ اليُمْنَى وَيَبْسُطُ السَّبَّابَةَ",
+     "f": "« Il fermera les doigts de la main droite et il allongera l'index »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Il étendra la main gauche sur la cuisse gauche »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 5,
    "h": "Après la prière",
    "e": [
@@ -351,6 +376,23 @@
      "q": 1,
      "a": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
      "f": "« Il n'y a d'autre divinité que Dieu unique ; il n'a point d'associé.<br>À Lui le Royaume ; à Lui la louange. Il est tout-Puissant »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Après la prière de l'aube",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« de continuer à faire le dikr, à prononcer la formule de demande de pardon … jusqu'au lever du soleil »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« cela n'a point le caractère obligatoire »"
     }
    ],
    "s": "رِسَالَة, chapitre 10, p. 36. Trad. L. Bercher, revue par M. Zawi"
@@ -395,12 +437,12 @@
     {
      "t": "pt",
      "q": 2,
-     "x": "Revoir les gestes des leçons 11 et 12"
+     "x": "Revoir les gestes des leçons 12 et 13"
     },
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 14",
+     "n": "Leçon 15",
      "x": "Chapitre 10, suite : les cinq prières, une par une"
     }
    ],

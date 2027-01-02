@@ -1,12 +1,12 @@
 {
- "numero": 26,
+ "numero": 27,
  "titre": "La retraite à la mosquée",
  "plan": [
   "Rappel",
   "Qu'est-ce que c'est ?",
-  "Entrer et rester",
+  "Combien de temps ?",
   "Ce que l'on évite",
-  "Malade, ou sorti"
+  "Entrer et sortir"
  ],
  "recitations": [],
  "phon": {
@@ -31,7 +31,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-sixième leçon"
+     "f": "Bienvenue dans la vingt-septième leçon"
     }
    ]
   },
@@ -41,7 +41,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 26",
+     "n": "Leçon 27",
      "x": "La retraite à la mosquée",
      "s": "Lecture guidée de la رِسَالَة, chapitre 24"
     }
@@ -49,7 +49,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 25",
+   "h": "Rappel de la leçon 26",
    "e": [
     {
      "t": "qu",
@@ -141,6 +141,55 @@
   },
   {
    "p": 3,
+   "h": "Ce qui fait tout recommencer",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا<br>فَلْيَبْتَدِىءِ اعْتِكَافَهُ",
+     "f": "S'il rompt le jeûne exprès, « il devra la recommencer »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "De même après des rapports, « soit de nuit, soit de jour »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Si tu tombes malade",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ<br>فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ",
+     "f": "« Quand il sera rétabli, il reprendra sa retraite au point où il l'avait laissée »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "On ne sort pas",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ<br>إِلَّا لِحَاجَةِ الإِنْسَانِ",
+     "f": "sortir seulement « pour satisfaire aux humaines nécessités »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Ni visite aux malades, ni funérailles, ni commerce"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Quand entrer, quand sortir",
    "g": [
     [
@@ -164,50 +213,18 @@
    "s": "رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
-   "h": "On ne sort pas",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ<br>إِلَّا لِحَاجَةِ الإِنْسَانِ",
-     "f": "sortir seulement « pour satisfaire aux humaines nécessités »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Ni visite aux malades, ni funérailles, ni commerce"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Ce qui fait tout recommencer",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا<br>فَلْيَبْتَدِىءِ اعْتِكَافَهُ",
-     "f": "S'il rompt le jeûne exprès, « il devra la recommencer »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "De même après des rapports, « soit de nuit, soit de jour »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
    "p": 5,
-   "h": "Si tu tombes malade",
+   "h": "Ce qui reste permis",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ<br>فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ",
-     "f": "« Quand il sera rétabli, il reprendra sa retraite au point où il l'avait laissée »"
+     "x": "« L'imam de la mosquée peut, sans inconvénient, y faire retraite. »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« peut se marier lui-même et présider au mariage d'autrui »"
     }
    ],
    "s": "رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi"
@@ -257,7 +274,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 27",
+     "n": "Leçon 28",
      "x": "Chapitre 25 : la zakat, donner une part de son argent"
     }
    ],

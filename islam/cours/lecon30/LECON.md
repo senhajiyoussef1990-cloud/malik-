@@ -1,17 +1,17 @@
-# Leçon 29 : Le pèlerinage (1) : se préparer
+# Leçon 30 : Le pèlerinage (1) : se préparer, et arriver
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-neuvième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trentième leçon.
 
-Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à اللَّه, سُبْحَانَهُ وَتَعَالَى. Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare. La prochaine fois, on y va, jour après jour.
+Chaque année, des gens du monde entier arrivent à La Mecque. Ils ne parlent pas la même langue, mais ils disent tous la même phrase à اللَّه, سُبْحَانَهُ وَتَعَالَى. Le pèlerinage demande deux leçons. Aujourd'hui, on se prépare, et on arrive à La Mecque. La prochaine fois, on suit les grands jours.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 28**
+**Rappel de la leçon 29**
 
 D'abord, deux questions sur la leçon précédente. La zakat de la fin du jeûne, pour qui la donne-t-on ? [silence 4 s] Pour chaque personne de la famille. Et quel est le meilleur moment ? [silence 4 s] Le matin de la fête, à l'aube.
 
@@ -47,57 +47,51 @@ On ne commence pas n'importe où. Autour de La Mecque, il y a des endroits préc
 
 *Source : رِسَالَة, chapitre 28, p. 64. Trad. L. Bercher, revue par M. Zawi*
 
-**Les gestes, dans l'ordre**
-
-D'abord, on fait le grand lavage. Ensuite, l'homme enlève ses habits cousus. Il met deux grands tissus simples, souvent blancs, et des sandales. Riche ou pauvre, on ne voit plus la différence. Puis on prie. Et juste après, on décide dans son cœur : je fais le pèlerinage, ou je fais la visite.
-
-*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
-
 
 ### 4. La phrase du pèlerin
 
 **Me voici**
 
-Quatrième partie. Le pèlerin dit alors une phrase célèbre. Voici la première moitié. لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici. Écoute encore, et répète : لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. [silence 7 s]
+Quatrième partie. À cet endroit, le pèlerin prie. Et juste après, il dit une phrase célèbre. Voici la première moitié. لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. Me voici, ô mon Dieu, me voici. Tu n'as pas d'associé, me voici. Écoute encore, et répète : لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ. [silence 7 s]
 
 *Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
 
 **La seconde moitié**
 
-إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé. À toi : إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. [silence 7 s] On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.
+إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. La louange est à Toi, les bienfaits sont à Toi, et le royaume aussi. Tu n'as pas d'associé. À toi : إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ. [silence 7 s] En la disant, il décide dans son cœur : je fais le pèlerinage, ou je fais la visite. On la répète après les prières, sur les hauteurs, et quand on rencontre d'autres pèlerins.
+
+*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
+
+**Comment il se prépare**
+
+Avant d'entrer dans cet état, il a fait le grand lavage. L'homme a aussi enlevé ses habits cousus. Il porte deux grands tissus simples, souvent blancs, et des sandales. Riche ou pauvre, on ne voit plus la différence.
 
 *Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Ce qui est interdit
+### 5. Arriver à La Mecque
 
-**Ce que le pèlerin évite**
+**Tourner autour de la Ka'ba**
 
-Cinquième partie. Pendant cet état, le pèlerin évite plusieurs choses. Les rapports entre époux, le parfum, les habits cousus pour l'homme, et la chasse. Il ne se coupe ni les ongles, ni les cheveux. L'homme ne se couvre pas la tête. Une ombrelle peut le protéger du soleil.
+Cinquième partie. Le voilà à La Mecque. Le pèlerin entre dans la mosquée, et va vers la pierre noire, dans un coin de la Ka'ba. S'il le peut, il l'embrasse, ou il la touche. Puis il tourne sept fois autour de la Ka'ba, qui reste à sa gauche. S'il y a trop de monde, il ne pousse personne. À chaque passage, il dit : اللَّهُ أَكْبَرُ. À la fin, il prie deux tours.
 
-*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 65. Trad. L. Bercher, revue par M. Zawi*
 
-**Et pour la femme ?**
+**Entre Safa et Marwa**
 
-La femme garde ses habits normaux et ses chaussures. Mais elle laisse son visage et ses mains découverts. Pour le reste, les interdits sont les mêmes que pour l'homme.
+Ensuite, il va à Safa, une petite colline. Il s'arrête, et il demande à Dieu ce qu'il veut. Puis il marche jusqu'à Marwa, l'autre colline, et il fait la même chose. Il fait sept trajets. Le premier commence à Safa, le dernier finit à Marwa.
 
-*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
-
-**Si l'on est obligé**
-
-Et si tu es malade, et que tu dois te raser la tête ? C'est permis. Tu répares ensuite, au choix : jeûner trois jours, nourrir six pauvres, ou offrir un mouton.
-
-*Source : رِسَالَة, chapitre 28, p. 67. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 28, p. 65-66. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Combien de fois le grand pèlerinage est-il obligatoire ? [silence 4 s] Une seule fois dans la vie. Deuxième question. Comment s'appelle l'état du pèlerin ? [silence 4 s] C'est الإِحْرَام. Troisième question. Dans cet état, peut-on se parfumer ? [silence 4 s] Non.
+Terminons par trois questions. Première question. Combien de fois le grand pèlerinage est-il obligatoire ? [silence 4 s] Une seule fois dans la vie. Deuxième question. Comment s'appelle l'état du pèlerin ? [silence 4 s] C'est الإِحْرَام. Troisième question. Combien de tours fait-on autour de la Ka'ba ? [silence 4 s] Sept.
 
 *Source : Réponses : رِسَالَة, chapitre 28, p. 64-67*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Réécoute la phrase du pèlerin, et apprends-la par cœur. Et si tu connais une personne qui a fait le voyage, écoute son récit. Dans la leçon trente, nous entrons à La Mecque. Tu suivras le pèlerin, étape par étape. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Réécoute la phrase du pèlerin, et apprends-la par cœur. Et si tu connais une personne qui a fait le voyage, écoute son récit. Dans la leçon trente et un, nous partons pour Arafat. Tu suivras le pèlerin, jour après jour. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 28, p. 64-68. Trad. L. Bercher, revue par M. Zawi*
 
@@ -109,11 +103,11 @@ Pour la prochaine fois, voici ton travail. Réécoute la phrase du pèlerin, et 
 **Risâla, chapitre 28**
 > فَرِيضَةٌ عَلَى كُلِّ مَنِ اسْتَطَاعَ إِلَى ذَلِكَ سَبِيلًا
 > وَإِنَّمَا يُؤْمَرُ أَنْ يُحْرِمَ مِنَ المِيقَاتِ
-> وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ
 > لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ
 > إِنَّ الحَمْدَ وَالنِّعْمَةَ لَكَ وَالمُلْكَ لَا شَرِيكَ لَكَ
-> وَيَجْتَنِبُ فِي حَجِّهِ وَعُمْرَتِهِ النِّسَاءَ وَالطِّيبَ وَمَخِيطَ الثِّيَابِ وَالصَّيْدَ
-> وَإِحْرَامُ المَرْأَةِ فِي وَجْهِهَا وَكَفَّيْهَا
+> وَيُؤْمَرُ أَنْ يَغْتَسِلَ عِنْدَ الإِحْرَامِ قَبْلَ أَنْ يُحْرِمَ وَيَتَجَرَّدَ مِنْ مَخِيطِ الثِّيَابِ
+> يَطُوفُ وَالبَيْتُ عَلَى يَسَارِهِ سَبْعَةَ أَطْوَافٍ
+> ثُمَّ يَخْرُجُ إِلَى الصَّفَا فَيَقِفُ عَلَيْهِ لِلدُّعَاءِ
 > وَيُحْرِمُ الحَاجُّ أَوِ المُعْتَمِرُ بِإِثْرِ صَلَاةِ فَرِيضَةٍ أَوْ نَافِلَةٍ
 > وَلَا يُغَطِّي رَأْسَهُ فِي الإِحْرَامِ وَلَا يَحْلِقُهُ إِلَّا مِنْ ضَرُورَةٍ
 
@@ -124,7 +118,7 @@ Pour la prochaine fois, voici ton travail. Réécoute la phrase du pèlerin, et 
 - Les endroits de départ : seuls deux sont nommés. Le livre donne aussi ceux de l'Irak, du Yémen et du Najd. L'avion est ajouté par nous.
 - Les deux tissus blancs et les sandales : le livre dit seulement « sans vêtement cousu ».
 - La chasse : le livre détaille la réparation. La leçon n'en parle pas.
-- Le livre préfère le grand pèlerinage seul (ifrâd) à la visite suivie du pèlerinage (tamattou‘) ou aux deux ensemble (qirân). Ce sera signalé dans la leçon 30.
+- Le livre préfère le grand pèlerinage seul (ifrâd) à la visite suivie du pèlerinage (tamattou‘) ou aux deux ensemble (qirân). Ce sera signalé dans la leçon 31.
 - La phrase du pèlerin est dite par Muhammad Jumah (OpenDua), dans les mêmes mots que le livre.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

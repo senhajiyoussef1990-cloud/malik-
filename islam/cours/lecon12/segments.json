@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette onzième leçon.",
+  "texte": "Bienvenue dans cette douzième leçon.",
   "silence": 0.8
  },
  {
@@ -248,6 +248,12 @@
  {
   "id": "t10p4",
   "scene": 10,
+  "texte": "L'imam le dit tout bas, lui aussi. Certains savants pensent qu'il peut le dire à voix haute.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p5",
+  "scene": 10,
   "texte": "À toi, tout bas : آمِينَ.",
   "silence": 3.0
  },
@@ -314,7 +320,7 @@
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Et tes bras sont un peu écartés du corps.",
+  "texte": "Et tes bras sont un peu écartés du corps. Le plus important, c'est d'être humble et sincère.",
   "silence": 0.9
  },
  {
@@ -524,7 +530,7 @@
  {
   "id": "t21p3",
   "scene": 21,
-  "texte": "Dans la leçon douze, nous apprendrons la prosternation.",
+  "texte": "Dans la leçon treize, nous apprendrons la prosternation.",
   "silence": 0.6
  },
  {

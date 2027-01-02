@@ -1,5 +1,5 @@
 {
- "numero": 23,
+ "numero": 24,
  "titre": "La prière pour le défunt",
  "plan": [
   "Rappel",
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-troisième leçon"
+     "f": "Bienvenue dans la vingt-quatrième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 23",
+     "n": "Leçon 24",
      "x": "La prière pour le défunt",
      "s": "Lecture guidée de la رِسَالَة, chapitres 21 et 22"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 22",
+   "h": "Rappel de la leçon 23",
    "e": [
     {
      "t": "qu",
@@ -89,19 +89,6 @@
   },
   {
    "p": 2,
-   "h": "Où se place l'imam ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ<br>وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا",
-     "f": "« à la hauteur du milieu du corps du défunt ; pour une femme, il se placera à la hauteur des épaules »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
    "h": "Quatre fois",
    "g": [
     [
@@ -120,6 +107,19 @@
      "t": "pt",
      "q": 3,
      "x": "« L'imam élève les mains en prononçant la première formule »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Où se place l'imam ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيَقِفُ الإِمَامُ فِي الرَّجُلِ عِنْدَ وَسَطِهِ<br>وَفِي المَرْأَةِ عِنْدَ مَنْكِبَيْهَا",
+     "f": "« à la hauteur du milieu du corps du défunt ; pour une femme, il se placera à la hauteur des épaules »"
     }
    ],
    "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
@@ -155,6 +155,19 @@
     }
    ],
    "s": "Résumé de la leçon. رِسَالَة, chapitre 21, p. 52-53"
+  },
+  {
+   "p": 3,
+   "h": "Une grande récompense",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ<br>وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ",
+     "f": "« ce qui équivaut à une récompense égale au poids du mont Uḥud »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
@@ -219,6 +232,28 @@
    "s": "رِسَالَة, chapitre 21, p. 53. Trad. L. Bercher, revue par M. Zawi"
   },
   {
+   "p": 4,
+   "h": "Plusieurs défunts, ou pas de prière",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« faire sur plusieurs morts à enterrer une seule et même prière »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« on prie sur le tombeau »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« On ne fait pas la prière deux fois sur le même mort. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 21, p. 53-54. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 5,
    "h": "Quand c'est un enfant",
    "e": [
@@ -237,16 +272,20 @@
   },
   {
    "p": 5,
-   "h": "Une grande récompense",
+   "h": "Un tout petit bébé",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَفِي الصَّلَاةِ عَلَى المَيِّتِ قِيرَاطٌ مِنَ الأَجْرِ<br>وَقِيرَاطٌ فِي حُضُورِ دَفْنِهِ",
-     "f": "« ce qui équivaut à une récompense égale au poids du mont Uḥud »"
+     "x": "« On ne prie point sur l'enfant nouveau-né décédé sans avoir vagi à la naissance. »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« les femmes lavent la dépouille de l'impubère mâle de six ou de sept ans »"
     }
    ],
-   "s": "رِسَالَة, chapitre 21, p. 52. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 22, p. 54. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -293,7 +332,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 24",
+     "n": "Leçon 25",
      "x": "Chapitre 23 : le jeûne du Ramadan"
     }
    ],

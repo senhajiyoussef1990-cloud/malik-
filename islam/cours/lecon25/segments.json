@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-quatrième leçon.",
+  "texte": "Bienvenue dans cette vingt-cinquième leçon.",
   "silence": 0.8
  },
  {
@@ -87,12 +87,6 @@
   "id": "t04p0",
   "scene": 4,
   "texte": "Le jeûne de ce mois est obligatoire pour l'adulte qui en a la santé.",
-  "silence": 0.6
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Les enfants ne sont pas obligés. L'obligation commence quand ils deviennent grands, à la puberté.",
   "silence": 0.9
  },
  {
@@ -170,49 +164,49 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Le jeûne, ce n'est pas seulement le ventre.",
+  "texte": "Le ciel était couvert, et tu ne sais pas si le Ramadan a commencé ? Ce jour-là, on ne jeûne pas par précaution.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Celui qui jeûne fait attention à sa langue : pas de mensonge, pas d'insulte, pas de moquerie.",
+  "texte": "Mais on peut jeûner ce jour pour une autre raison, par amour, comme un jeûne en plus.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Il fait aussi attention à ses gestes, et il respecte ce mois.",
+  "texte": "Et si tu apprends, pendant la journée, que le Ramadan a commencé ? Tu arrêtes de manger jusqu'au soir, et tu refais ce jour plus tard.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Pendant la journée, les époux s'abstiennent aussi des rapports, et de ce qui y mène.",
+  "texte": "Un voyageur qui ne jeûnait pas arrive chez lui dans la journée ? Il peut continuer à manger jusqu'au soir.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "La nuit, tout cela est permis.",
+  "texte": "C'est pareil pour la femme, si ses règles s'arrêtent dans la journée.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Qu'est-ce qui casse le jeûne, et qu'est-ce qui ne le casse pas ?",
+  "texte": "Cinquième partie. On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Se frotter les dents avec le bâton que l'on appelle siwak est permis toute la journée.",
+  "texte": "Si tu manges par oubli un de ces jours, tu continues ton jeûne, et tu n'as rien à refaire.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Si tu vomis sans le vouloir, ton jeûne reste bon. Mais si tu te fais vomir exprès, tu devras refaire ce jour.",
+  "texte": "Mais si tu l'arrêtes exprès, tu refais ce jour.",
   "silence": 0.9
  },
  {
@@ -236,72 +230,96 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Et maintenant, trois choses que l'on demande souvent.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Chaque jour, à quel moment commence le jeûne ?",
-  "silence": 4.0
+  "texte": "Se frotter les dents avec le bâton que l'on appelle siwak est permis toute la journée.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "À l'aube.",
-  "silence": 0.8
+  "texte": "Une prise de sang est permise aussi, si elle ne te rend pas trop faible.",
+  "silence": 0.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Deuxième question. Et à quel moment finit-il ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Au coucher du soleil.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Quand on jeûne, peut-on se frotter les dents avec le siwak ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Oui, toute la journée.",
-  "silence": 0.8
+  "texte": "Si tu vomis sans le vouloir, ton jeûne reste bon. Mais si tu te fais vomir exprès, tu devras refaire ce jour.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Si ta santé le permet, essaie de jeûner un jour.",
-  "silence": 0.6
+  "texte": "Première question. Chaque jour, à quel moment commence le jeûne ?",
+  "silence": 4.0
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Et ce jour-là, fais aussi attention à tes paroles.",
-  "silence": 0.6
+  "texte": "À l'aube.",
+  "silence": 0.8
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon vingt-cinq, nous verrons qui a le droit de ne pas jeûner, et comment rattraper un jour.",
-  "silence": 0.6
+  "texte": "Deuxième question. Et à quel moment finit-il ?",
+  "silence": 4.0
  },
  {
   "id": "t13p4",
   "scene": 13,
+  "texte": "Au coucher du soleil.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p5",
+  "scene": 13,
+  "texte": "Troisième question. Quand on jeûne, peut-on se frotter les dents avec le siwak ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t13p6",
+  "scene": 13,
+  "texte": "Oui, toute la journée.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Si ta santé le permet, essaie de jeûner un jour.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Et ce jour-là, fais aussi attention à tes paroles.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Dans la leçon vingt-six, nous verrons qui a le droit de ne pas jeûner, et comment rattraper un jour.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

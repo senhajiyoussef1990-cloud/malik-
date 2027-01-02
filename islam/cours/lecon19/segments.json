@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette dix-huitième leçon.",
+  "texte": "Bienvenue dans cette dix-neuvième leçon.",
   "silence": 0.8
  },
  {
@@ -44,13 +44,13 @@
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Tu as ri pendant la prière. Que fais-tu ?",
+  "texte": "Tu as parlé sans y penser pendant la prière. Que fais-tu ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "Tu recommences ta prière.",
+  "texte": "Tu te prosternes deux fois, après le salut.",
   "silence": 0.8
  },
  {
@@ -92,133 +92,127 @@
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "S'il y en a beaucoup, fais d'abord la prière du moment, pour ne pas la manquer aussi.",
+  "texte": "S'il y en a beaucoup, fais d'abord la prière du moment, pour ne pas la manquer aussi. Et si tu te rappelles une prière oubliée pendant que tu pries, celle que tu fais ne compte pas.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Parfois, on a le droit de faire deux prières l'une après l'autre.",
+  "texte": "Tu as ri ? Tu recommences ta prière. Mais tu ne refais pas tes ablutions.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Celle de midi va avec celle de l'après-midi.",
+  "texte": "Si tu es derrière un imam, tu finis avec lui, puis tu la refais.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Celle du coucher du soleil va avec celle de la nuit.",
+  "texte": "Tu as seulement souri ? Ce n'est rien.",
   "silence": 0.6
  },
  {
   "id": "t05p3",
   "scene": 5,
-  "texte": "On ne regroupe jamais celle de l'aube. Et il faut une vraie raison. Voyons lesquelles.",
+  "texte": "Souffler exprès, pendant la prière, c'est comme parler exprès : la prière n'est plus valable.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Première raison : la pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil, puis celle de la nuit.",
-  "silence": 0.6
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "Ainsi, les gens ne ressortent pas sous la pluie, dans le noir.",
-  "silence": 0.6
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Deuxième raison : le voyage, quand on doit avancer vite.",
+  "texte": "Tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Troisième raison : la maladie.",
+  "texte": "Tu découvres que ton vêtement était sale, ou l'endroit, ou que l'eau n'était pas sûre ? C'est la même règle : tu refais ta prière, si son heure n'est pas passée.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Si tu crains de perdre connaissance, ou si regrouper les prières est plus facile pour toi, tu peux le faire.",
+  "texte": "Mais si l'eau avait changé de couleur, de goût ou d'odeur, tu refais toujours l'ablution et la prière.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Quand on est malade, on prie comme on peut.",
+  "texte": "Troisième partie. Parfois, on a le droit de faire deux prières l'une après l'autre.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Tu ne peux pas rester debout ? Prie assis, les jambes croisées si tu y arrives.",
+  "texte": "Celle de midi va avec celle de l'après-midi.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Tu ne peux pas te prosterner ? Penche-toi un peu pour l'inclinaison, et un peu plus pour la prosternation.",
+  "texte": "Celle du coucher du soleil va avec celle de la nuit.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "On ne regroupe jamais celle de l'aube. Et il faut une vraie raison. Voyons lesquelles.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Tu ne peux pas t'asseoir ? Prie allongé sur le côté droit, avec des signes.",
+  "texte": "Première raison : la pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil, puis celle de la nuit.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Et si tu ne peux rester que sur le dos, tu fais la même chose.",
+  "texte": "Ainsi, les gens ne ressortent pas sous la pluie, dans le noir.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Tant que tu as toute ta raison, tu ne laisses pas la prière. Tu fais ce que tu peux, et Dieu ne te demande pas plus.",
+  "texte": "Deuxième raison : le voyage, quand on doit avancer vite. On les regroupe aussi pendant le pèlerinage, nous le verrons plus tard.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Et les ablutions ?",
+  "texte": "Troisième raison : la maladie.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Si l'eau est mauvaise pour ta santé, ou si personne ne peut t'en apporter, tu fais le tayammum, comme dans la leçon huit.",
-  "silence": 0.6
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Personne pour t'apporter de la terre ? Un mur en terre, à côté du lit, suffit.",
+  "texte": "Si tu crains de perdre connaissance, ou si regrouper les prières est plus facile pour toi, tu peux le faire.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Cinquième partie. Trois petits accidents.",
+  "texte": "Tu t'es évanoui ? Tu ne rattrapes pas les prières dont l'heure est passée pendant ce temps.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Le premier : tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais.",
+  "texte": "Mais si tu reviens à toi, et qu'il reste assez de temps pour faire au moins un tour, tu fais cette prière.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "C'est la même idée pour la femme, quand ses règles s'arrêtent. Le calcul exact est un peu long : elle peut le demander à un imam.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Le deuxième : tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais, et ton cœur est tranquille.",
+  "texte": "Quatrième partie. Tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais, et ton cœur est tranquille.",
   "silence": 0.6
  },
  {
@@ -230,78 +224,204 @@
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Le troisième : ton nez saigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts, et tu continues.",
+  "texte": "Tu as oublié un geste obligatoire, et tu t'en souviens tout de suite ? Tu fais ce geste, et ceux qui suivent.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Tu t'en souviens longtemps après ? Tu fais seulement ce geste.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et si tu avais déjà prié, tu refais ta prière.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Si c'était une سُنَّة, comme la bouche ou le nez, ta prière est bonne. Tu fais ce geste pour la prochaine.",
   "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Un coin du tapis est sale ? Tu peux prier sur la partie propre.",
+  "silence": 0.6
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Première question. Quand rattrapes-tu une prière oubliée ?",
-  "silence": 4.0
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "Dès que tu t'en souviens.",
-  "silence": 0.8
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Deuxième question. Avec quelle prière peut-on regrouper celle de midi ?",
-  "silence": 4.0
- },
- {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "Avec celle de l'après-midi.",
-  "silence": 0.8
- },
- {
-  "id": "t14p5",
-  "scene": 14,
-  "texte": "Troisième question. Un malade ne peut pas se mettre debout. Comment prie-t-il ?",
-  "silence": 4.0
- },
- {
-  "id": "t14p6",
-  "scene": 14,
-  "texte": "Il prie assis.",
-  "silence": 0.8
+  "texte": "Un malade est couché dans un lit sale ? Il étend dessus un tissu propre et épais, et il prie.",
+  "silence": 0.9
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Quand on est malade, on prie comme on peut.",
+  "silence": 0.6
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "Si tu as une prière en retard, rattrape-la cette semaine.",
+  "texte": "Tu ne peux pas rester debout ? Prie assis, les jambes croisées si tu y arrives.",
   "silence": 0.6
  },
  {
   "id": "t15p2",
   "scene": 15,
+  "texte": "Tu ne peux pas te prosterner ? Penche-toi un peu pour l'inclinaison, et un peu plus pour la prosternation.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Tu ne peux pas t'asseoir ? Prie allongé sur le côté droit, avec des signes.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Et si tu ne peux rester que sur le dos, tu fais la même chose.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Tant que tu as toute ta raison, tu ne laisses pas la prière. Tu fais ce que tu peux, et Dieu ne te demande pas plus.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Et les ablutions ?",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Si l'eau est mauvaise pour ta santé, ou si personne ne peut t'en apporter, tu fais le tayammum, comme dans la leçon neuf.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Personne pour t'apporter de la terre ? Un mur en terre, à côté du lit, suffit.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Cinquième partie : les petits accidents. Tu voyages, et il n'y a que de la boue ? Tu pries debout, en faisant les gestes avec le corps, sans toucher le sol.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Pendant un vrai voyage, tu peux faire les prières en plus sur ta monture, dans la direction où elle va.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Mais pour les prières obligatoires, on descend. Sauf si l'on ne peut pas descendre, ou si l'on est trop malade.",
+  "silence": 0.9
+ },
+ {
+  "id": "t19p0",
+  "scene": 19,
+  "texte": "Ton nez saigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts, et tu continues.",
+  "silence": 0.6
+ },
+ {
+  "id": "t19p1",
+  "scene": 19,
+  "texte": "Et s'il saigne beaucoup ? Tu sors, tu te laves sans parler, puis tu reviens finir ta prière.",
+  "silence": 0.9
+ },
+ {
+  "id": "t20p0",
+  "scene": 20,
+  "texte": "Tu as un peu de sang sur ton vêtement ? Tu le laves, mais tu ne refais pas ta prière. S'il y en a beaucoup, tu la refais.",
+  "silence": 0.6
+ },
+ {
+  "id": "t20p1",
+  "scene": 20,
+  "texte": "Pour les autres saletés, même un peu, on refait la prière.",
+  "silence": 0.9
+ },
+ {
+  "id": "t21p0",
+  "scene": 21,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t21p1",
+  "scene": 21,
+  "texte": "Première question. Quand rattrapes-tu une prière oubliée ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t21p2",
+  "scene": 21,
+  "texte": "Dès que tu t'en souviens.",
+  "silence": 0.8
+ },
+ {
+  "id": "t21p3",
+  "scene": 21,
+  "texte": "Deuxième question. Avec quelle prière peut-on regrouper celle de midi ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t21p4",
+  "scene": 21,
+  "texte": "Avec celle de l'après-midi.",
+  "silence": 0.8
+ },
+ {
+  "id": "t21p5",
+  "scene": 21,
+  "texte": "Troisième question. Un malade ne peut pas se mettre debout. Comment prie-t-il ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t21p6",
+  "scene": 21,
+  "texte": "Il prie assis.",
+  "silence": 0.8
+ },
+ {
+  "id": "t22p0",
+  "scene": 22,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t22p1",
+  "scene": 22,
+  "texte": "Si tu as une prière en retard, rattrape-la cette semaine.",
+  "silence": 0.6
+ },
+ {
+  "id": "t22p2",
+  "scene": 22,
   "texte": "Et pense à une personne malade de ta famille : tu peux l'aider à prier.",
   "silence": 0.6
  },
  {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Dans la leçon dix-neuf, tu apprendras à prier en voyage.",
+  "id": "t22p3",
+  "scene": 22,
+  "texte": "Dans la leçon vingt, tu apprendras à prier en voyage.",
   "silence": 0.6
  },
  {
-  "id": "t15p4",
-  "scene": 15,
+  "id": "t22p4",
+  "scene": 22,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

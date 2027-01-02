@@ -1,5 +1,5 @@
 {
- "numero": 19,
+ "numero": 20,
  "titre": "La prosternation du Coran, et la prière en voyage",
  "plan": [
   "Rappel",
@@ -36,7 +36,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la dix-neuvième leçon"
+     "f": "Bienvenue dans la vingtième leçon"
     }
    ]
   },
@@ -46,7 +46,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 19",
+     "n": "Leçon 20",
      "x": "Le Coran, et le voyage",
      "s": "Lecture guidée de la رِسَالَة, chapitres 13 et 14"
     }
@@ -54,7 +54,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 18",
+   "h": "Rappel de la leçon 19",
    "e": [
     {
      "t": "qu",
@@ -98,6 +98,23 @@
     }
    ],
    "s": "Coran, sourate 7, verset 206, cité dans la رِسَالَة, chapitre 13, p. 45. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Les autres endroits",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Sourates 7, 13, 16, 17 et 19"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Sourates 22, 25, 27, 32, 38 et 41"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 13, p. 45-46. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -252,6 +269,23 @@
   },
   {
    "p": 5,
+   "h": "Partir ou rentrer au milieu de la journée",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« assez de temps diurne pour faire trois rak'a-s » : « ces deux prières écourtées »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "De retour : « il les fera toutes deux normalement »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 14, p. 46-47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Vérifions",
    "e": [
     {
@@ -295,7 +329,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 20",
+     "n": "Leçon 21",
      "x": "Chapitre 15 : la prière du vendredi"
     }
    ],

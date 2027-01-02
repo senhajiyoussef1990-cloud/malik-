@@ -1,10 +1,10 @@
 {
- "numero": 21,
+ "numero": 22,
  "titre": "Les deux fêtes, l'éclipse et la pluie",
  "plan": [
   "Rappel",
   "Les deux fêtes",
-  "La prière de la fête",
+  "Le sacrifice et la fête",
   "L'éclipse",
   "Demander la pluie"
  ],
@@ -36,7 +36,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt et unième leçon"
+     "f": "Bienvenue dans la vingt-deuxième leçon"
     }
    ]
   },
@@ -46,7 +46,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 21",
+     "n": "Leçon 22",
      "x": "Les deux fêtes,<br>l'éclipse et la pluie",
      "s": "Lecture guidée de la رِسَالَة, chapitres 17 à 19"
     }
@@ -54,7 +54,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 20",
+   "h": "Rappel de la leçon 21",
    "e": [
     {
      "t": "qu",
@@ -100,42 +100,6 @@
   },
   {
    "p": 2,
-   "h": "Se préparer",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ",
-     "f": "« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« L'usage du parfum est aussi recommandé »… « ainsi que le port de beaux vêtements »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "En chemin",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "« dire à haute voix » : اللَّهُ أَكْبَرُ, jusqu'au lieu de la prière"
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "a": "وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ<br>غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا",
-     "f": "Il est recommandé « qu'au retour il prenne un autre chemin »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 17, p. 48-49. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
    "h": "La prière de la fête",
    "e": [
     {
@@ -153,7 +117,7 @@
    "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
+   "p": 2,
    "h": "Ce qui est différent",
    "g": [
     [
@@ -180,6 +144,19 @@
    "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
   },
   {
+   "p": 2,
+   "h": "Rentrer par un autre chemin",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيُسْتَحَبُّ أَنْ يَرْجِعَ مِنْ طَرِيقٍ<br>غَيْرِ الطَّرِيقِ الَّتِي أَتَى مِنْهَا",
+     "f": "Il est recommandé « qu'au retour il prenne un autre chemin »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 48. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 3,
    "h": "La fête du sacrifice",
    "e": [
@@ -194,6 +171,18 @@
   },
   {
    "p": 3,
+   "h": "En chemin",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« dire à haute voix » : اللَّهُ أَكْبَرُ, jusqu'au lieu de la prière"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 48-49. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
    "h": "Après chaque prière",
    "e": [
     {
@@ -201,6 +190,24 @@
      "q": 1,
      "a": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الحَمْدُ",
      "f": "De la prière de midi, le premier jour, à celle de l'aube, le quatrième jour"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Se préparer",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالغُسْلُ لِلْعِيدَيْنِ حَسَنٌ وَلَيْسَ بِلَازِمٍ",
+     "f": "« Le lavage est recommandé pour les deux fêtes, mais il n'est pas de rigueur »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« L'usage du parfum est aussi recommandé »… « ainsi que le port de beaux vêtements »"
     }
    ],
    "s": "رِسَالَة, chapitre 17, p. 49. Trad. L. Bercher, revue par M. Zawi"
@@ -245,7 +252,7 @@
     },
     {
      "t": "pt",
-     "q": 3,
+     "q": 4,
      "x": "« La prière de l'éclipse de lune ne se fait pas en groupe »"
     }
    ],
@@ -337,7 +344,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 22",
+     "n": "Leçon 23",
      "x": "Chapitre 20 : accompagner un mourant, et le défunt"
     }
    ],

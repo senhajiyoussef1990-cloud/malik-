@@ -1,17 +1,17 @@
-# Leçon 16 : Prier derrière un imam
+# Leçon 17 : Prier derrière un imam
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette seizième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette dix-septième leçon.
 
 Tu sais prier seul. Aujourd'hui, tu vas apprendre à prier avec les autres, devant اللَّه, سُبْحَانَهُ وَتَعَالَى. Où te placer ? Que faire, et à quel moment ? Voyons cela, pas à pas.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 15**
+**Rappel de la leçon 16**
 
 D'abord, deux questions sur la leçon précédente. Quelle prière a un seul tour ? [silence 4 s] C'est الوِتْر. Que fait-on en entrant à la mosquée, avant de s'asseoir ? [silence 4 s] On prie deux tours.
 
@@ -32,12 +32,45 @@ Qui choisit-on ? Le meilleur du groupe, et celui qui connaît le mieux les règl
 
 *Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
+**Réciter, ou écouter ?**
 
-### 3. Où se placer
+Et le Coran, faut-il le réciter ? Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse. Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 3. Arriver en retard
+
+**Tu arrives en retard**
+
+Troisième partie. La prière a déjà commencé, et tu arrives. Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe. Entre dans la prière, et suis l'imam là où il en est.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+**Compléter ce qui manque**
+
+Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent. Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second. Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour. Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+**Tu as déjà prié seul ?**
+
+Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite. Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+**Et si tu as déjà prié en groupe ?**
+
+Tu as déjà fait au moins un tour avec un groupe ? Alors, tu ne recommences pas avec un autre groupe. Mais si tu es arrivé tout à la fin, quand les gens étaient déjà prosternés ou assis, tu peux la refaire avec un autre groupe.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Où se placer
 
 **Tu es seul avec l'imam**
 
-Troisième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut. Un homme seul avec l'imam se met à sa droite.
+Quatrième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut. Un homme seul avec l'imam se met à sa droite.
 
 *Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
@@ -59,12 +92,24 @@ Un enfant peut prier à côté d'un homme, tous les deux derrière l'imam. Il fa
 
 *Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
+**Une seule fois par mosquée**
 
-### 4. Suivre l'imam
+L'imam d'une mosquée est venu, mais personne d'autre ? Il prie seul, et cela compte comme une prière en groupe. Dans une mosquée qui a son imam, on ne refait pas la même prière en groupe une seconde fois. Ce n'est pas bien vu. Et celui qui refait sa prière ne peut pas être l'imam des autres.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Suivre l'imam
+
+**L'imam se trompe**
+
+Cinquième partie : suivre l'imam. L'imam oublie quelque chose, et il se prosterne pour le réparer ? Tu te prosternes avec lui, même si toi, tu n'as rien oublié.
+
+*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
 **La règle d'or**
 
-Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite. Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui. Tu ne fais pas la course avec lui. Tu le suis, tranquillement.
+Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite. Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui. Tu ne fais pas la course avec lui. Tu le suis, tranquillement.
 
 *Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
@@ -74,38 +119,17 @@ Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam 
 
 *Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
 
-**Réciter, ou écouter ?**
+**Si c'est toi qui te trompes**
 
-Et le Coran, faut-il le réciter ? Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse. Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
-
-**Si quelqu'un se trompe**
-
-Tout le monde peut se tromper. Si l'imam oublie quelque chose, et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié. Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi. Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.
+Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi. Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.
 
 *Source : رِسَالَة, chapitre 11, p. 39-40. Trad. L. Bercher, revue par M. Zawi*
 
+**Après le salut**
 
-### 5. Arriver en retard
+Après le salut, l'imam ne reste pas à sa place. Il se déplace, sauf s'il est chez lui.
 
-**Tu arrives en retard**
-
-Cinquième partie. La prière a déjà commencé, et tu arrives. Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe. Entre dans la prière, et suis l'imam là où il en est.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
-
-**Compléter ce qui manque**
-
-Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent. Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second. Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour. Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
-
-**Tu as déjà prié seul ?**
-
-Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite. Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.
-
-*Source : رِسَالَة, chapitre 11, p. 39. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 11, p. 40. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
@@ -115,7 +139,7 @@ Terminons par trois questions. Première question. Un homme est seul avec l'imam
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Essaie de prier une fois en groupe, à la mosquée ou en famille. Et entraîne-toi à attendre l'imam avant chaque geste. Dans la leçon dix-sept, tu verras que faire quand on se trompe dans la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Essaie de prier une fois en groupe, à la mosquée ou en famille. Et entraîne-toi à attendre l'imam avant chaque geste. Dans la leçon dix-huit, tu verras que faire quand on se trompe dans la prière. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 11 et 12, p. 39-42. Trad. L. Bercher, revue par M. Zawi*
 

@@ -1,17 +1,17 @@
-# Leçon 19 : La prosternation du Coran, et la prière en voyage
+# Leçon 20 : La prosternation du Coran, et la prière en voyage
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette dix-neuvième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingtième leçon.
 
 Certains versets du Coran nous invitent à nous prosterner devant اللَّه, سُبْحَانَهُ وَتَعَالَى, à l'instant même. Voyons cela. Puis tu apprendras à prier en voyage, car la prière devient plus courte.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 18**
+**Rappel de la leçon 19**
 
 D'abord, deux questions sur la leçon précédente. Quand rattrapes-tu une prière oubliée ? [silence 4 s] Dès que tu t'en souviens. Quand peut-on faire sa prière assis ? [silence 4 s] Quand on est malade, et que l'on ne peut pas rester debout.
 
@@ -31,6 +31,12 @@ Deuxième partie. Quand on récite le Coran, on rencontre des versets qui parlen
 Voici le premier endroit. C'est le tout dernier verset de la sourate sept. Il parle des anges : ils disent la gloire de Dieu, et se prosternent devant lui. Alors, celui qui récite se prosterne aussi.
 
 *Source : Coran, sourate 7, verset 206, cité dans la رِسَالَة, chapitre 13, p. 45. Trad. L. Bercher, revue par M. Zawi*
+
+**Les autres endroits**
+
+Voici les sourates où ils se trouvent : la sept, la treize, la seize, la dix-sept et la dix-neuf. Puis la vingt-deux, la vingt-cinq, la vingt-sept, la trente-deux, la trente-huit et la quarante et un.
+
+*Source : رِسَالَة, chapitre 13, p. 45-46. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 3. Comment la faire
@@ -83,6 +89,12 @@ Tu arrives, et tu as prévu de rester. Si tu restes quatre jours ou plus au mêm
 
 *Source : رِسَالَة, chapitre 14, p. 46. Trad. L. Bercher, revue par M. Zawi*
 
+**Partir ou rentrer au milieu de la journée**
+
+Tu n'as pas encore prié, et tu pars en voyage. S'il reste assez de temps, tu fais les prières raccourcies, en chemin. Et si tu rentres chez toi avant la fin de l'heure, tu les fais en entier. Ce qui compte, c'est donc l'endroit où tu es quand l'heure se termine.
+
+*Source : رِسَالَة, chapitre 14, p. 46-47. Trad. L. Bercher, revue par M. Zawi*
+
 **Vérifions**
 
 Terminons par trois questions. Première question. Après la prosternation du Coran, y a-t-il un salut ? [silence 4 s] Non, pas de salut. Deuxième question. En voyage, combien de tours a la prière de midi ? [silence 4 s] Deux tours. Troisième question. Et celle du coucher du soleil ? [silence 4 s] Trois tours, comme d'habitude.
@@ -91,7 +103,7 @@ Terminons par trois questions. Première question. Après la prosternation du Co
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Ouvre un Coran, et cherche un signe de prosternation au bord d'une page. Et retiens ceci : en voyage, quatre tours deviennent deux. Dans la leçon vingt, nous verrons la prière du vendredi. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Ouvre un Coran, et cherche un signe de prosternation au bord d'une page. Et retiens ceci : en voyage, quatre tours deviennent deux. Dans la leçon vingt et un, nous verrons la prière du vendredi. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 13 à 15, p. 45-47. Trad. L. Bercher, revue par M. Zawi*
 

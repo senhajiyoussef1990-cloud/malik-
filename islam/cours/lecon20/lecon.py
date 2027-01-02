@@ -4,9 +4,10 @@ neuf()
 NUMERO, TITRE = 20, "La prosternation du Coran, et la prière en voyage"
 PLAN = ['Rappel', 'La prosternation du Coran', 'Comment la faire', 'La prière en voyage', 'Quand raccourcir']
 C13, C14 = "رِسَالَة, chapitre 13, p. %s. " + B, "رِسَالَة, chapitre 14, p. %s. " + B
-T = debut(20, "vingtième", "Le Coran, et le voyage", "chapitres 13 et 14", [
+T = [
+*debut(20, "vingtième", "Le Coran, et le voyage", "chapitres 13 et 14", [
  f"Certains versets du Coran nous invitent à nous prosterner devant {DIEU}, à l'instant même.",
- "Voyons cela. Puis tu apprendras à prier en voyage, car la prière devient plus courte."]) + [
+ "Voyons cela. Puis tu apprendras à prier en voyage, car la prière devient plus courte."]),
 rappel(20, "رِسَالَة, chapitre 12, p. 41-44", [
  ("Quand rattraper une prière oubliée ?", "Dès que l'on s'en souvient", "Quand rattrapes-tu une prière oubliée ?", "Dès que tu t'en souviens."),
  ("Peut-on prier assis ?", "Oui, quand on est malade", "Quand peut-on faire sa prière assis ?", "Quand on est malade, et que l'on ne peut pas rester debout.")]),
@@ -21,6 +22,11 @@ tb(2, "Un exemple", "Coran, sourate 7, verset 206, cité dans la رِسَالَ�
  "Voici le premier endroit. C'est le tout dernier verset de la sourate sept.",
  "Il parle des anges : ils disent la gloire de Dieu, et se prosternent devant lui.",
  "Alors, celui qui récite se prosterne aussi."]),
+tb(2, "Les autres endroits", "رِسَالَة, chapitre 13, p. 45-46. " + B, [
+ pt(0, "Sourates 7, 13, 16, 17 et 19"),
+ pt(1, "Sourates 22, 25, 27, 32, 38 et 41")], [
+ "Voici les sourates où ils se trouvent : la sept, la treize, la seize, la dix-sept et la dix-neuf.",
+ "Puis la vingt-deux, la vingt-cinq, la vingt-sept, la trente-deux, la trente-huit et la quarante et un."]),
 tb(3, "Une seule prosternation", C13 % 46, [
  geste(1, "وَلَا يَسْجُدُ السَّجْدَةَ فِي التِّلَاوَةِ<br>إِلَّا عَلَى وُضُوءٍ وَيُكَبِّرُ لَهَا وَلَا يُسَلِّمُ مِنْهَا", "wa lâ yasjoudou s-sajdata fi t-tilâwati illâ ‘alâ woudoû’in wa youkabbirou lahâ wa lâ yousallimou minhâ", "« mais il ne dira pas le salut final après »"),
  pt(2, "« il est préférable » de dire aussi le takbîr en se relevant")], [
@@ -64,13 +70,19 @@ tb(5, "Si tu restes quatre jours", C14 % 46, [
  "Si tu restes quatre jours ou plus au même endroit, tu pries comme chez toi, avec tous les tours.",
  "Si tu restes moins, tu continues à raccourcir.",
  "Un exemple. Tu pars deux jours dans une ville lointaine : tu raccourcis. Tu pars dix jours : tu pries en entier sur place, et tu raccourcis seulement sur la route."]),
-] + fin(20, 5, "رِسَالَة, chapitres 13 et 14, p. 45-46", [
+tb(5, "Partir ou rentrer au milieu de la journée", "رِسَالَة, chapitre 14, p. 46-47. " + B, [
+ pt(1, "« assez de temps diurne pour faire trois rak'a-s » : « ces deux prières écourtées »"),
+ pt(2, "De retour : « il les fera toutes deux normalement »")], [
+ "Tu n'as pas encore prié, et tu pars en voyage.",
+ "S'il reste assez de temps, tu fais les prières raccourcies, en chemin.",
+ "Et si tu rentres chez toi avant la fin de l'heure, tu les fais en entier. Ce qui compte, c'est donc l'endroit où tu es quand l'heure se termine."]),
+*fin(20, 5, "رِسَالَة, chapitres 13 et 14, p. 45-46", [
  ("Prosternation du Coran : y a-t-il un salut à la fin ?", "Non", "Après la prosternation du Coran, y a-t-il un salut ?", "Non, pas de salut."),
  ("En voyage, combien de tours à midi ?", "Deux", "En voyage, combien de tours a la prière de midi ?", "Deux tours."),
  ("Et la prière du coucher du soleil ?", "Trois", "Et celle du coucher du soleil ?", "Trois tours, comme d'habitude.")],
  [("Chercher un signe de prosternation dans un Coran", "Ouvre un Coran, et cherche un signe de prosternation au bord d'une page."),
   ("Retenir : en voyage, quatre tours deviennent deux", "Et retiens ceci : en voyage, quatre tours deviennent deux.")],
- ("Chapitre 15 : la prière du vendredi", "Dans la leçon vingt et un, nous verrons la prière du vendredi."), "رِسَالَة, chapitres 13 à 15, p. 45-47")
+ ("Chapitre 15 : la prière du vendredi", "Dans la leçon vingt et un, nous verrons la prière du vendredi."), "رِسَالَة, chapitres 13 à 15, p. 45-47")]
 SOURCES = sources("chapitres 13 et 14")
 RELECTEUR = '''- **À vérifier en priorité** : la distance. Le livre dit quarante-huit milles. « Environ 80 kilomètres » est ajouté par nous. Est-ce la bonne conversion ?
 - « Dans beaucoup de Corans, un petit signe les montre » est de nous.

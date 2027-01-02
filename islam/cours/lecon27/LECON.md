@@ -1,17 +1,17 @@
-# Leçon 26 : La retraite à la mosquée
+# Leçon 27 : La retraite à la mosquée
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-sixième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-septième leçon.
 
 Parfois, on a besoin de silence. On laisse le travail, le téléphone et les visites, pour être seul avec اللَّه, سُبْحَانَهُ وَتَعَالَى. C'est possible, pendant quelques jours, à la mosquée. Voyons comment.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 25**
+**Rappel de la leçon 26**
 
 D'abord, deux questions sur la leçon précédente. Quand on a manqué un jour de jeûne, que fait-on ? [silence 4 s] On le refait, après le Ramadan. Peut-on jeûner le jour de la fête ? [silence 4 s] Non, c'est interdit.
 
@@ -39,7 +39,7 @@ Il y a trois conditions. Un : il faut jeûner, même en dehors du Ramadan. Deux 
 *Source : رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Entrer et rester
+### 3. Combien de temps ?
 
 **Combien de jours ?**
 
@@ -47,11 +47,17 @@ Combien de temps ? Dans l'école malikite, on aime que cela dure au moins dix jo
 
 *Source : رِسَالَة, chapitre 24, p. 58-59. Trad. L. Bercher, revue par M. Zawi*
 
-**Quand entrer, quand sortir**
+**Ce qui fait tout recommencer**
 
-Tu te rappelles ? En islam, la journée commence le soir. On entre donc à la mosquée avant le coucher du soleil. Et on sort le dernier jour, quand le soleil est couché. Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête.
+Deux choses cassent la retraite, et il faut alors tout recommencer. La première : manger exprès pendant la journée. La seconde : avoir des rapports entre époux, même la nuit.
 
-*Source : رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi*
+
+**Si tu tombes malade**
+
+Tu tombes malade ? Tu rentres chez toi. Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien. Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.
+
+*Source : رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 4. Ce que l'on évite
@@ -62,18 +68,18 @@ Quatrième partie. Pendant la retraite, on reste à l'intérieur. On sort seulem
 
 *Source : رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi*
 
-**Ce qui fait tout recommencer**
 
-Deux choses cassent la retraite, et il faut alors tout recommencer. La première : manger exprès pendant la journée. La seconde : avoir des rapports entre époux, même la nuit.
+### 5. Entrer et sortir
 
-*Source : رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi*
+**Quand entrer, quand sortir**
 
+Cinquième partie. Tu te rappelles ? En islam, la journée commence le soir. On entre donc à la mosquée avant le coucher du soleil. Et on sort le dernier jour, quand le soleil est couché. Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête.
 
-### 5. Malade, ou sorti
+*Source : رِسَالَة, chapitre 24, p. 59. Trad. L. Bercher, revue par M. Zawi*
 
-**Si tu tombes malade**
+**Ce qui reste permis**
 
-Cinquième partie. Tu tombes malade ? Tu rentres chez toi. Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien. Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.
+L'imam de la mosquée peut faire cette retraite, lui aussi. Et même un mariage peut être conclu pendant ces jours.
 
 *Source : رِسَالَة, chapitre 24, p. 58. Trad. L. Bercher, revue par M. Zawi*
 
@@ -85,7 +91,7 @@ Terminons par trois questions. Première question. Où fait-on cette retraite ? 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Passe dix minutes au calme, sans téléphone, et pense à Dieu. Et cherche une mosquée qui accueille les retraites, près de chez toi. Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Passe dix minutes au calme, sans téléphone, et pense à Dieu. Et cherche une mosquée qui accueille les retraites, près de chez toi. Dans la leçon vingt-huit, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 24 et 25, p. 58-61. Trad. L. Bercher, revue par M. Zawi*
 
@@ -98,10 +104,10 @@ Pour la prochaine fois, voici ton travail. Passe dix minutes au calme, sans tél
 > وَالِاعْتِكَافُ مِنْ نَوَافِلِ الخَيْرِ
 > وَلَا اعْتِكَافَ إِلَّا بِصِيَامٍ
 > وَأَقَلُّ مَا هُوَ أَحَبُّ إِلَيْنَا مِنَ الِاعْتِكَافِ عَشَرَةُ أَيَّامٍ
-> وَلْيَدْخُلْ مُعْتَكَفَهُ قَبْلَ غُرُوبِ الشَّمْسِ
-> وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ إِلَّا لِحَاجَةِ الإِنْسَانِ
 > وَمَنْ أَفْطَرَ فِيهِ مُتَعَمِّدًا فَلْيَبْتَدِىءِ اعْتِكَافَهُ
 > وَإِنْ مَرِضَ خَرَجَ إِلَى بَيْتِهِ فَإِذَا صَحَّ بَنَى عَلَى مَا تَقَدَّمَ
+> وَلَا يَخْرُجُ المُعْتَكِفُ مِنْ مُعْتَكَفِهِ إِلَّا لِحَاجَةِ الإِنْسَانِ
+> وَلْيَدْخُلْ مُعْتَكَفَهُ قَبْلَ غُرُوبِ الشَّمْسِ
 > وَلَا يَكُونُ إِلَّا مُتَتَابِعًا وَلَا يَكُونُ إِلَّا فِي المَسَاجِدِ
 > وَلَا يَعُودُ مَرِيضًا وَلَا يُصَلِّي عَلَى جَنَازَةٍ وَلَا يَخْرُجُ لِتِجَارَةٍ
 

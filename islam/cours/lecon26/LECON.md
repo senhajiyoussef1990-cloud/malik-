@@ -1,17 +1,17 @@
-# Leçon 25 : Ramadan : qui ne jeûne pas, et comment rattraper
+# Leçon 26 : Ramadan : qui ne jeûne pas, et comment rattraper
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-cinquième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette vingt-sixième leçon.
 
 Tout le monde ne peut pas jeûner. Des règles simples existent pour ces personnes, par la bonté de اللَّه, سُبْحَانَهُ وَتَعَالَى. Qui a le droit de manger pendant le Ramadan ? Et que faire ensuite ? Voyons cela.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 24**
+**Rappel de la leçon 25**
 
 D'abord, deux questions sur la leçon précédente. Chaque jour, à quel moment commence le jeûne ? [silence 4 s] À l'aube. Le soir, quand le soleil est couché, faut-il attendre, ou manger tout de suite ? [silence 4 s] On mange tout de suite.
 
@@ -20,15 +20,9 @@ D'abord, deux questions sur la leçon précédente. Chaque jour, à quel moment 
 
 ### 2. Ceux qui peuvent manger
 
-**Le malade et le voyageur**
-
-Deuxième partie. Qui peut ne pas jeûner ? D'abord, le malade. Il se soigne, et il refera ses jours quand il ira mieux. Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière. S'il a la force de jeûner, c'est mieux. Sinon, il mange, et il refera ses jours.
-
-*Source : رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi*
-
 **La femme**
 
-Une femme qui a ses règles ne jeûne pas. Elle refera ces jours plus tard. Une femme enceinte, si elle a peur pour son bébé, ne jeûne pas. Une femme qui allaite non plus, si elle a peur pour son enfant, et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre.
+Deuxième partie. Qui peut ne pas jeûner ? Une femme qui a ses règles ne jeûne pas. Elle refera ces jours plus tard. Une femme enceinte, si elle a peur pour son bébé, ne jeûne pas. Une femme qui allaite non plus, si elle a peur pour son enfant, et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre.
 
 *Source : رِسَالَة, chapitre 23, p. 55-56. Trad. L. Bercher, revue par M. Zawi*
 
@@ -39,7 +33,7 @@ Une personne très âgée, qui n'a plus la force de jeûner, mange. Il lui est r
 *Source : رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Rattraper
+### 3. Rattraper, et les jours interdits
 
 **Rattraper un jour**
 
@@ -47,26 +41,56 @@ Troisième partie. Comment rattraper ? Refaire un jour manqué, en arabe, c'est 
 
 *Source : Mot tiré du livre, رِسَالَة, chapitre 23, p. 55-56*
 
-**Manger exprès, sans raison**
+**Les enfants**
 
-Et celui qui casse son jeûne exprès, sans aucune raison ? C'est une faute grave. Il refait ce jour, et il doit aussi réparer : nourrir soixante pauvres. C'est la réparation préférée dans l'école malikite. Celui qui le veut peut jeûner deux mois de suite à la place. Et il demande pardon à Dieu. Tu te souviens de la leçon quatre ? La porte du pardon reste ouverte.
-
-*Source : رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 4. Les jours interdits
-
-**Les jours où l'on ne jeûne pas**
-
-Quatrième partie. Il y a des jours où il est interdit de jeûner. Ce sont les deux fêtes. Le jour de la fête, on mange, et on se réjouit. Après la fête du sacrifice, on ne jeûne pas non plus les deux jours suivants. Et le troisième, on ne choisit pas de le jeûner.
+Les enfants, eux, ne sont pas obligés de jeûner. L'obligation commence à la puberté, comme pour la prière.
 
 *Source : رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi*
 
-**Un jeûne en plus**
+**Se laver après l'aube**
 
-On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire. Si tu manges par oubli un de ces jours, tu continues ton jeûne, et tu n'as rien à refaire. Mais si tu l'arrêtes exprès, tu refais ce jour.
+Tu devais faire le grand lavage, et l'aube est arrivée avant ? Ton jeûne est bon. Tu te laves, et tu continues ta journée.
 
-*Source : رِسَالَة, chapitre 23, p. 55. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi*
+
+**Les jours où l'on ne jeûne pas**
+
+Il y a des jours où il est interdit de jeûner. Ce sont les deux fêtes. Le jour de la fête, on mange, et on se réjouit. Après la fête du sacrifice, on ne jeûne pas non plus les deux jours suivants. Et le troisième, on ne choisit pas de le jeûner.
+
+*Source : رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Respecter son jeûne
+
+**Le malade et le voyageur**
+
+Quatrième partie. Revenons à ceux qui peuvent manger. D'abord, le malade. Il se soigne, et il refera ses jours quand il ira mieux. Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière. S'il a la force de jeûner, c'est mieux. Sinon, il mange, et il refera ses jours.
+
+*Source : رِسَالَة, chapitre 23, p. 56. Trad. L. Bercher, revue par M. Zawi*
+
+**Manger exprès, sans raison**
+
+Celui qui s'est trompé, parce qu'il avait mal compris la règle, refait seulement son jour. Et celui qui casse son jeûne exprès, sans aucune raison ? C'est une faute grave. Il refait ce jour, et il doit aussi réparer : nourrir soixante pauvres. C'est la réparation préférée dans l'école malikite. Celui qui le veut peut jeûner deux mois de suite à la place. Et il demande pardon à Dieu.
+
+*Source : رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi*
+
+**S'évanouir la nuit**
+
+Quelqu'un s'évanouit la nuit, et se réveille après l'aube ? Il refait ce jour.
+
+*Source : رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi*
+
+**Jeûner avec tout son corps**
+
+Le jeûne, ce n'est pas seulement le ventre. Celui qui jeûne fait attention à sa langue : pas de mensonge, pas d'insulte, pas de moquerie. Il fait aussi attention à ses gestes, et il respecte ce mois.
+
+*Source : رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi*
+
+**Les époux**
+
+Pendant la journée, les époux s'abstiennent aussi des rapports, et de ce qui y mène. La nuit, tout cela est permis.
+
+*Source : رِسَالَة, chapitre 23, p. 57. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 5. Les nuits du Ramadan
@@ -79,7 +103,7 @@ Cinquième partie. Le Ramadan, c'est aussi la nuit. Après la prière de la nuit
 
 **À la mosquée, ou chez soi**
 
-On prie à la mosquée, avec un imam. On peut aussi prier chez soi, et c'est mieux pour celui qui a la volonté de le faire seul. Combien de tours ? Certains en font douze, d'autres vingt, d'autres trente-six. Tout cela est permis. On les fait deux par deux, avec le salut. Et on finit par la paire et l'impair, comme dans la leçon quinze.
+On prie à la mosquée, avec un imam. On peut aussi prier chez soi, et c'est mieux pour celui qui a la volonté de le faire seul. Combien de tours ? Certains en font douze, d'autres vingt, d'autres trente-six. Tout cela est permis. On les fait deux par deux, avec le salut. Et on finit par la paire et l'impair, comme dans la leçon seize.
 
 *Source : رِسَالَة, chapitre 23, p. 57-58. Trad. L. Bercher, revue par M. Zawi*
 
@@ -97,7 +121,7 @@ Terminons par trois questions. Première question. Le voyageur est-il obligé de
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Si tu as des jours à rattraper, compte-les, et écris-les. Puis choisis un premier jour, et commence. Dans la leçon vingt-six, nous parlerons de ceux qui restent plusieurs jours à la mosquée, pour prier. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Si tu as des jours à rattraper, compte-les, et écris-les. Puis choisis un premier jour, et commence. Dans la leçon vingt-sept, nous parlerons de ceux qui restent plusieurs jours à la mosquée, pour prier. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 23 et 24, p. 55-59. Trad. L. Bercher, revue par M. Zawi*
 
@@ -107,12 +131,12 @@ Pour la prochaine fois, voici ton travail. Si tu as des jours à rattraper, comp
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Risâla, chapitre 23**
-> وَمَنْ سَافَرَ سَفَرًا تُقْصَرُ فِيهِ الصَّلَاةُ فَلَهُ أَنْ يُفْطِرَ
 > وَإِذَا خَافَتِ الحَامِلُ عَلَى مَا فِي بَطْنِهَا أَفْطَرَتْ
 > وَيُسْتَحَبُّ لِلشَّيْخِ الكَبِيرِ إِذَا أَفْطَرَ أَنْ يُطْعِمَ
-> إِطْعَامُ سِتِّينَ مِسْكِينًا لِكُلِّ مِسْكِينٍ مُدٌّ
 > وَلَا يَجُوزُ صِيَامُ يَوْمِ الفِطْرِ وَلَا يَوْمِ النَّحْرِ
-> وَإِنْ أَفْطَرَ سَاهِيًا فَلَا قَضَاءَ عَلَيْهِ
+> وَمَنْ سَافَرَ سَفَرًا تُقْصَرُ فِيهِ الصَّلَاةُ فَلَهُ أَنْ يُفْطِرَ
+> إِطْعَامُ سِتِّينَ مِسْكِينًا لِكُلِّ مِسْكِينٍ مُدٌّ
+> وَيَنْبَغِي لِلصَّائِمِ أَنْ يَحْفَظَ لِسَانَهُ وَجَوَارِحَهُ
 > وَمَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ
 > وَمَنْ شَاءَ قَامَ فِي بَيْتِهِ وَهُوَ أَحْسَنُ لِمَنْ قَوِيَتْ نِيَّتُهُ وَحْدَهُ
 > وَكَذَلِكَ يُطْعِمُ مَنْ فَرَّطَ فِي قَضَاءِ رَمَضَانَ حَتَّى دَخَلَ عَلَيْهِ رَمَضَانُ آخَرُ

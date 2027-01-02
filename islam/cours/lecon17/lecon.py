@@ -1,6 +1,8 @@
 # Leçon 17. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Formules : voix libres (outils/formules_libres.py). Places et gestes : dessins sans visage (cours/dessins.js).
+from communs import *
+neuf()
 NUMERO, TITRE = 17, "Prier derrière un imam"
-PLAN = ['Rappel', "L'imam", 'Où se placer', "Suivre l'imam", 'Arriver en retard']
+PLAN = ['Rappel', "L'imam", 'Arriver en retard', 'Où se placer', "Suivre l'imam"]
 B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
 C = "رِسَالَة, chapitre 11, p. %s. " + B
 SAL, BI = "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
@@ -36,37 +38,78 @@ dict(p=2, h="Qui dirige la prière ?", e=[
  ("Tu vois encore une fois la place du savoir.", .6),
  ("Dans l'école malikite, c'est un homme qui dirige la prière, même pour un groupe de femmes.", .6),
  ("Il existe un autre avis : pour d'autres savants, une femme peut diriger la prière d'un groupe de femmes.", .9)]),
-dict(p=3, h="Tu es seul avec l'imam", g=[["place1", 0]], e=[
+dict(p=2, h="Réciter, ou écouter ?", e=[
+ dict(t="cit", q=1, a="وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ<br>وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ", f="Le fidèle fera avec l'imam « les récitations que celui-ci fait à voix basse ; mais il ne récite pas avec lui ce qu'il dit à voix haute »")],
+ s=C % 39, d=[
+ ("Et le Coran, faut-il le réciter ?", .5),
+ ("Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse.", .7),
+ ("Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.", .9)]),
+dict(p=3, h="Tu arrives en retard", e=[
+ dict(t="cit", q=1, a="وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ", f="« Celui qui arrive assez à temps à la prière pour faire une rak'a ou plus est considéré comme ayant assisté à la prière en commun. »")],
+ s=C % 39, d=[
+ ("Troisième partie. La prière a déjà commencé, et tu arrives.", .5),
+ ("Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe.", .6),
+ ("Entre dans la prière, et suis l'imam là où il en est.", .9)]),
+dict(p=3, h="Compléter ce qui manque", e=[
+ dict(t="cit", q=0, a="فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ", f="« après le salut final dit par l'imam, il devra refaire, à titre compensatoire, ce qu'il a manqué »"),
+ dict(t="pt", q=1, x="Exemple, à l'aube : 1 tour avec l'imam, puis 1 tour seul")],
+ s=C % 39, d=[
+ ("Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent.", .7),
+ ("Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second.", .6),
+ ("Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.", .7),
+ ("Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.", .9)]),
+dict(p=3, h="Tu as déjà prié seul ?", e=[
+ dict(t="cit", q=0, a="وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ", f="« Celui qui prie seul a licence [et avantage] de recommencer en commun la prière qu'il a déjà faite »"),
+ dict(t="pt", q=1, x="« Seule, la prière du maġrib ne devra pas être ainsi recommencée. »")],
+ s=C % 39, d=[
+ ("Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite.", .7),
+ ("Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.", .9)]),
+tb(3, "Et si tu as déjà prié en groupe ?", C % 39, [
+ pt(0, "« ne recommencera pas sa prière dans un autre groupe priant en commun »"),
+ pt(1, "« qui n'est arrivé qu'au moment du tašahhud ou de la prosternation » : il « est autorisé à refaire sa prière »")], [
+ "Tu as déjà fait au moins un tour avec un groupe ? Alors, tu ne recommences pas avec un autre groupe.",
+ "Mais si tu es arrivé tout à la fin, quand les gens étaient déjà prosternés ou assis, tu peux la refaire avec un autre groupe."]),
+dict(p=4, h="Tu es seul avec l'imam", g=[["place1", 0]], e=[
  dict(t="geste", q=1, a="وَالرَّجُلُ الوَاحِدُ مَعَ الإِمَامِ<br>يَقُومُ عَنْ يَمِينِهِ", f="« L'homme qui est seul avec l'imam se tiendra debout à la droite de celui-ci »")],
  s=C % 39, d=[
- ("Troisième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut.", .6),
+ ("Quatrième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut.", .6),
  ("Un homme seul avec l'imam se met à sa droite.", .9)]),
-dict(p=3, h="Vous êtes deux, ou plus", g=[["place2", 0]], e=[
+dict(p=4, h="Vous êtes deux, ou plus", g=[["place2", 0]], e=[
  dict(t="geste", q=0, a="وَيَقُومُ الرَّجُلَانِ فَأَكْثَرُ خَلْفَهُ", f="« s'ils sont deux hommes et plus »… « ils se tiendront derrière lui »")],
  s=C % 39, d=[
  ("S'il y a deux hommes, ou plus, ils se mettent en ligne derrière l'imam.", .6),
  ("C'est ce que tu verras à la mosquée.", .9)]),
-dict(p=3, h="Avec une femme", g=[["place3", 0], ["place4", 2]], e=[
+dict(p=4, h="Avec une femme", g=[["place3", 0], ["place4", 2]], e=[
  dict(t="geste", q=0, a="صَلَّى عَنْ يَمِينِ الإِمَامِ<br>وَالمَرْأَةُ خَلْفَهُمَا", f="« il priera à la droite de l'imam et la femme derrière eux deux »"),
  dict(t="pt", q=2, x="« Quand un homme prie avec son épouse, celle-ci se tient derrière lui. »")],
  s=C % 39, d=[
  ("Avec l'imam, il y a un homme et une femme ? L'homme se met à droite de l'imam, et la femme derrière eux.", .7),
  ("Et à la maison ?", .4),
  ("Quand un homme prie avec sa femme, elle se place derrière lui.", .9)]),
-dict(p=3, h="Avec un enfant", g=[["place5", 0]], e=[
+dict(p=4, h="Avec un enfant", g=[["place5", 0]], e=[
  dict(t="geste", q=0, a="قَامَا خَلْفَهُ إِنْ كَانَ الصَّبِيُّ يَعْقِلُ", f="« ils se tiendront tous les deux derrière celui-ci »"),
  dict(t="pt", q=1, x="« à condition que l'impubère comprenne la portée de ce qu'il fait »")],
  s=C % 39, d=[
  ("Un enfant peut prier à côté d'un homme, tous les deux derrière l'imam.", .6),
  ("Il faut seulement qu'il comprenne ce qu'il fait, et qu'il reste à sa place jusqu'à la fin.", .9)]),
-dict(p=4, h="La règle d'or", g=[["suivre", 0]], e=[
+tb(4, "Une seule fois par mosquée", C % 39, [
+ pt(0, "« L'imam régulièrement en charge, s'il prie seul, est considéré assimilé à un groupe entier. »"),
+ pt(1, "« Il est réprouvable … de faire deux fois la prière en commun »"),
+ pt(2, "« ne peut servir d'imam à personne dans cette prière »")], [
+ "L'imam d'une mosquée est venu, mais personne d'autre ? Il prie seul, et cela compte comme une prière en groupe.",
+ "Dans une mosquée qui a son imam, on ne refait pas la même prière en groupe une seconde fois. Ce n'est pas bien vu.",
+ "Et celui qui refait sa prière ne peut pas être l'imam des autres."]),
+tb(5, "L'imam se trompe", C % 39, [
+ pt(0, "« les fidèles dirigés par lui devront l'imiter, même s'ils n'ont rien omis »")], [
+ "Cinquième partie : suivre l'imam. L'imam oublie quelque chose, et il se prosterne pour le réparer ? Tu te prosternes avec lui, même si toi, tu n'as rien oublié."]),
+dict(p=5, h="La règle d'or", g=[["suivre", 0]], e=[
  dict(t="geste", q=1, a="وَلَا يَرْفَعُ أَحَدٌ رَأْسَهُ قَبْلَ الإِمَامِ", f="« Personne ne devra relever la tête avant l'imam »"),
  dict(t="pt", q=2, x="« il vaut mieux qu'il le fasse après »")],
  s=C % 39, d=[
- ("Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite.", .6),
+ ("Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite.", .6),
  ("Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui.", .6),
  ("Tu ne fais pas la course avec lui. Tu le suis, tranquillement.", .9)]),
-dict(p=4, h="Trois moments importants", e=[
+dict(p=5, h="Trois moments importants", e=[
  dict(t="lig", q=1, a="وَيَفْتَتِحُ بَعْدَهُ", f="La phrase qui ouvre la prière", s="après l'imam"),
  dict(t="lig", q=2, a="وَيَقُومُ مِنَ اثْنَتَيْنِ بَعْدَ قِيَامِهِ", f="Se lever après deux tours", s="quand l'imam est debout"),
  dict(t="lig", q=3, a="وَيُسَلِّمُ بَعْدَ سَلَامِهِ", f="Le salut de la fin", s="après le sien")],
@@ -75,41 +118,14 @@ dict(p=4, h="Trois moments importants", e=[
  ("Au début : l'imam dit اللَّهُ أَكْبَرُ, puis tu le dis.", .7),
  ("Au milieu : il se lève après deux tours. Quand il est debout, tu te lèves.", .7),
  ("À la fin : il fait le salut, puis tu fais le tien.", .9)]),
-dict(p=4, h="Réciter, ou écouter ?", e=[
- dict(t="cit", q=1, a="وَيَقْرَأُ مَعَ الإِمَامِ فِيمَا يُسِرُّ فِيهِ<br>وَلَا يَقْرَأُ مَعَهُ فِيمَا يَجْهَرُ فِيهِ", f="Le fidèle fera avec l'imam « les récitations que celui-ci fait à voix basse ; mais il ne récite pas avec lui ce qu'il dit à voix haute »")],
- s=C % 39, d=[
- ("Et le Coran, faut-il le réciter ?", .5),
- ("Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse.", .7),
- ("Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.", .9)]),
-dict(p=4, h="Si quelqu'un se trompe", e=[
- dict(t="pt", q=1, x="L'imam « se prosterne pour la réparer » : les fidèles « devront l'imiter »"),
- dict(t="pt", q=2, x="« L'imam porte la responsabilité de toute omission des fidèles qu'il dirige »"),
- dict(t="pt", q=3, x="« sauf » : un tour, une prosternation, la phrase du début, le salut, l'intention")],
- s=C % "39-40", d=[
- ("Tout le monde peut se tromper.", .5),
- ("Si l'imam oublie quelque chose, et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié.", .7),
- ("Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi.", .7),
- ("Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.", .9)]),
-dict(p=5, h="Tu arrives en retard", e=[
- dict(t="cit", q=1, a="وَمَنْ أَدْرَكَ رَكْعَةً فَأَكْثَرَ فَقَدْ أَدْرَكَ الجَمَاعَةَ", f="« Celui qui arrive assez à temps à la prière pour faire une rak'a ou plus est considéré comme ayant assisté à la prière en commun. »")],
- s=C % 39, d=[
- ("Cinquième partie. La prière a déjà commencé, et tu arrives.", .5),
- ("Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe.", .6),
- ("Entre dans la prière, et suis l'imam là où il en est.", .9)]),
-dict(p=5, h="Compléter ce qui manque", e=[
- dict(t="cit", q=0, a="فَلْيَقْضِ بَعْدَ سَلَامِ الإِمَامِ مَا فَاتَهُ", f="« après le salut final dit par l'imam, il devra refaire, à titre compensatoire, ce qu'il a manqué »"),
- dict(t="pt", q=1, x="Exemple, à l'aube : 1 tour avec l'imam, puis 1 tour seul")],
- s=C % 39, d=[
- ("Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent.", .7),
- ("Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second.", .6),
- ("Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.", .7),
- ("Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.", .9)]),
-dict(p=5, h="Tu as déjà prié seul ?", e=[
- dict(t="cit", q=0, a="وَمَنْ صَلَّى وَحْدَهُ فَلَهُ أَنْ يُعِيدَ فِي الجَمَاعَةِ", f="« Celui qui prie seul a licence [et avantage] de recommencer en commun la prière qu'il a déjà faite »"),
- dict(t="pt", q=1, x="« Seule, la prière du maġrib ne devra pas être ainsi recommencée. »")],
- s=C % 39, d=[
- ("Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite.", .7),
- ("Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.", .9)]),
+tb(5, "Si c'est toi qui te trompes", C % "39-40", [
+ pt(0, "« L'imam porte la responsabilité de toute omission des fidèles qu'il dirige »"),
+ pt(1, "« sauf » : un tour, une prosternation, la phrase du début, le salut, l'intention")], [
+ "Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi.",
+ "Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention."]),
+tb(5, "Après le salut", C % 40, [
+ pt(0, "« il ne doit point garder l'attitude de l'officiant ; il devra s'éloigner »")], [
+ "Après le salut, l'imam ne reste pas à sa place. Il se déplace, sauf s'il est chez lui."]),
 dict(p=5, h="Vérifions", e=[
  dict(t="qu", q=1, r=2, x="Tu es un homme, seul avec l'imam : de quel côté te mets-tu ?", y="À sa droite"),
  dict(t="qu", q=3, r=4, x="L'imam récite à voix haute : que fais-tu ?", y="J'écoute"),
@@ -128,8 +144,7 @@ dict(p=5, h="Pour la prochaine fois", e=[
  ("Essaie de prier une fois en groupe, à la mosquée ou en famille.", .5),
  ("Et entraîne-toi à attendre l'imam avant chaque geste.", .6),
  ("Dans la leçon dix-huit, tu verras que faire quand on se trompe dans la prière.", .6),
- ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)]),
-]
+ ("Merci pour ton attention, et prends soin de toi. " + SAL + ".", 2.0)])]
 # Contrôlé lettre pour lettre par outils/verifier_sources.py
 SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 

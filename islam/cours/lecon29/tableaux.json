@@ -1,10 +1,10 @@
 {
- "numero": 28,
- "titre": "Les récoltes, les troupeaux et la fin du Ramadan",
+ "numero": 29,
+ "titre": "Les troupeaux, et la zakat de la fin du Ramadan",
  "plan": [
   "Rappel",
-  "Les récoltes",
   "Les troupeaux",
+  "Compter avec honnêteté",
   "La zakat de la fin du jeûne",
   "Quand la donner"
  ],
@@ -20,9 +20,7 @@
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "صَاعًا عَنْ كُلِّ نَفْسٍ": "sâ‘an ‘an koulli nafs",
   "عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى": "‘alâ koulli kabîrin aw saghîrin dhakarin aw ounthâ",
-  "فَأَمَّا زَكَاةُ الحَرْثِ فَيَوْمَ حَصَادِهِ": "fa-ammâ zakâtou l-harthi fa-yawma hasâdih",
   "وَلَا خِيَارُ أَمْوَالِ النَّاسِ": "wa lâ khiyârou amwâli n-nâs",
-  "وَلَا زَكَاةَ فِي الفَوَاكِهِ وَالخُضَرِ": "wa lâ zakâta fi l-fawâkihi wa l-khoudar",
   "وَيُسْتَحَبُّ إِخْرَاجُهَا إِذَا طَلَعَ الفَجْرُ مِنْ يَوْمِ الفِطْرِ": "wa youstahabbou ikhrâjouhâ idhâ tala‘a l-fajrou min yawmi l-fitr"
  },
  "tableaux": [
@@ -33,7 +31,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingt-huitième leçon"
+     "f": "Bienvenue dans la vingt-neuvième leçon"
     }
    ]
   },
@@ -43,7 +41,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 28",
+     "n": "Leçon 29",
      "x": "Les récoltes, les troupeaux,<br>et la fin du Ramadan",
      "s": "Lecture guidée de la رِسَالَة, chapitres 25 à 27"
     }
@@ -51,7 +49,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 27",
+   "h": "Rappel de la leçon 28",
    "e": [
     {
      "t": "qu",
@@ -72,42 +70,6 @@
   },
   {
    "p": 2,
-   "h": "Le jour de la récolte",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "فَأَمَّا زَكَاةُ الحَرْثِ فَيَوْمَ حَصَادِهِ",
-     "f": "« Pour les récoltes, cet impôt doit être payé le jour de la moisson »"
-    },
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Le blé, l'orge, les dattes, les raisins secs, les olives…"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Quel minimum ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 0,
-     "x": "Rien « pour moins de cinq charges de céréales ou de dattes »"
-    },
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا زَكَاةَ فِي الفَوَاكِهِ وَالخُضَرِ",
-     "f": "« Point de zakat sur les fruits et légumes frais »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 25, p. 59. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
    "h": "À partir de combien de bêtes ?",
    "e": [
     {
@@ -133,6 +95,50 @@
     }
    ],
    "s": "رِسَالَة, chapitre 26, p. 62-63. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Et si le troupeau est plus grand ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "10 chameaux : 2 ; 15 : 3 ; 20 : 4 moutons ou chèvres. À partir de 25 : une jeune chamelle"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "40 vaches : une vache dans sa quatrième année"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Plus de 120 moutons : 2 bêtes ; plus de 200 : 3 ; puis une par centaine"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 26, p. 62-63. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Compter honnêtement",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "On compte ensemble « les ovins et les caprins »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Quand deux troupeaux sont mélangés » : chacun paie sa part"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Ni réunir, ni séparer les bêtes « pour échapper à l'impôt »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 26, p. 63. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -171,24 +177,6 @@
   },
   {
    "p": 4,
-   "h": "Pour chaque personne",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى",
-     "f": "« tout musulman majeur ou mineur de l'un ou de l'autre sexe »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Pour l'enfant « qui n'a pas de biens propres, par son père »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
    "h": "Combien ?",
    "e": [
     {
@@ -201,6 +189,24 @@
      "t": "pt",
      "q": 1,
      "x": "« de la nourriture la plus répandue dans chaque pays »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Pour chaque personne",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "عَلَى كُلِّ كَبِيرٍ أَوْ صَغِيرٍ ذَكَرٍ أَوْ أُنْثَى",
+     "f": "« tout musulman majeur ou mineur de l'un ou de l'autre sexe »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pour l'enfant « qui n'a pas de biens propres, par son père »"
     }
    ],
    "s": "رِسَالَة, chapitre 27, p. 64. Trad. L. Bercher, revue par M. Zawi"
@@ -237,8 +243,8 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Zakat d'une récolte : quand la donner ?",
-     "y": "Le jour de la récolte"
+     "x": "La zakat de la fin du jeûne : quel est le meilleur moment ?",
+     "y": "Le matin de la fête, à l'aube"
     },
     {
      "t": "qu",
@@ -255,7 +261,7 @@
      "y": "Pour chaque personne"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitres 25 à 27, p. 59-64"
+   "s": "Réponses : رِسَالَة, chapitres 26 et 27, p. 62-64"
   },
   {
    "p": 5,
@@ -274,11 +280,11 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 29",
+     "n": "Leçon 30",
      "x": "Chapitre 28 : se préparer au pèlerinage"
     }
    ],
-   "s": "رِسَالَة, chapitres 25 à 28, p. 59-67. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 26 à 28, p. 62-67. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

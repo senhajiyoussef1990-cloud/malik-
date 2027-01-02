@@ -1,11 +1,11 @@
 {
- "numero": 18,
+ "numero": 19,
  "titre": "Rattraper, regrouper, prier malade",
  "plan": [
   "Rappel",
   "Rattraper une prière",
   "Regrouper deux prières",
-  "Quand on est malade",
+  "L'ablution et la maladie",
   "Petits accidents"
  ],
  "recitations": [],
@@ -17,6 +17,7 @@
   "المَغْرِب": "al-maghrib",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "سُنَّة": "sounna",
   "مَنْ ذَكَرَ صَلَاةً صَلَّاهَا مَتَى مَا ذَكَرَهَا": "man dhakara salâtan sallâhâ matâ mâ dhakarahâ",
   "وَرُخِّصَ فِي الجَمْعِ بَيْنَ المَغْرِبِ وَالعِشَاءِ لَيْلَةَ المَطَرِ": "wa roukhkhisa fi l-jam‘i bayna l-maghribi wa l-‘ichâ’i laylata l-matar",
   "وَكَيْفَمَا تَيَسَّرَ لَهُ": "wa kayfamâ tayassara lah",
@@ -34,7 +35,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la dix-huitième leçon"
+     "f": "Bienvenue dans la dix-neuvième leçon"
     }
    ]
   },
@@ -44,7 +45,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 18",
+     "n": "Leçon 19",
      "x": "Rattraper, regrouper,<br>prier malade",
      "s": "Lecture guidée de la رِسَالَة, chapitre 12"
     }
@@ -52,7 +53,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 17",
+   "h": "Rappel de la leçon 18",
    "e": [
     {
      "t": "qu",
@@ -65,8 +66,8 @@
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Tu as ri : que fais-tu ?",
-     "y": "Je recommence"
+     "x": "Tu as parlé sans y penser : que fais-tu ?",
+     "y": "Deux prosternations, après le salut"
     }
    ],
    "s": "رِسَالَة, chapitre 12, p. 40-41"
@@ -111,6 +112,63 @@
     }
    ],
    "s": "رِسَالَة, chapitre 12, p. 41-42. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Rire, sourire, souffler",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Celui qui rit pendant la prière, devra la recommencer »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Derrière un imam : « il continuera à prier et recommencera sa prière ensuite »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Sourire : « aucune obligation »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« si le fidèle le fait exprès, sa prière sera viciée »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Je me suis trompé de direction",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ",
+     "f": "Il « recommencera la prière pendant le temps voulu pour celle-ci »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Un endroit sale, une eau sale",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« avec un vêtement souillé ou dans un endroit souillé »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« devra, dans tous les cas, recommencer prières et ablution »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -163,6 +221,80 @@
     }
    ],
    "s": "رِسَالَة, chapitre 12, p. 42-43. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "S'évanouir, ou avoir ses règles",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Celui qui a eu un évanouissement ne refait pas les prières dont le temps est passé »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« celles pour lesquelles il est revenu à lui assez tôt pour pouvoir participer à une rak'a ou plus »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Il en va de même pour la femme qui vient d'avoir ses menstrues. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Ai-je encore mes ablutions ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ<br>ابْتَدَأَ الوُضُوءَ",
+     "f": "Il « recommencera l'ablution »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Un geste oublié dans l'ablution",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« refera la prescription oubliée et ce qui suit, si cela lui revient en mémoire séance tenante »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« il recommencera seulement ce qu'il a oublié »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« il les refera en vue de la prochaine prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Un tapis, ou un lit, un peu sale",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« prier sur un endroit pur d'une natte, alors qu'un autre endroit de celle-ci est souillé »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« étendre dessus une étoffe pure et épaisse sur laquelle il priera »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 43-44. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
@@ -225,29 +357,25 @@
   },
   {
    "p": 5,
-   "h": "Je me suis trompé de direction",
+   "h": "En route, sans pouvoir s'arrêter",
    "e": [
     {
-     "t": "cit",
-     "q": 1,
-     "a": "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ",
-     "f": "Il « recommencera la prière pendant le temps voulu pour celle-ci »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Ai-je encore mes ablutions ?",
-   "e": [
-    {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ<br>ابْتَدَأَ الوُضُوءَ",
-     "f": "Il « recommencera l'ablution »"
+     "x": "« priera sur place, debout, en ébauchant les gestes »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« faire les prières surérogatoires sur sa monture, en quelque direction que celle-ci le porte »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« il ne pourra faire, à cheval, la prière d'obligation divine »"
     }
    ],
-   "s": "رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -258,9 +386,31 @@
      "q": 0,
      "a": "وَلَا يَنْصَرِفُ لِدَمٍ خَفِيفٍ",
      "f": "« Il ne quittera pas la prière pour un léger saignement de nez »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« poursuivra la prière suspendue, à la condition qu'il n'ait ni parlé, ni marché sur une souillure »"
     }
    ],
    "s": "رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Du sang sur le vêtement",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Ce n'est que s'il est abondant que la prière devra être refaite. »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« toute autre souillure … entraîne l'obligation de refaire la prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 12, p. 45. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -307,7 +457,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 19",
+     "n": "Leçon 20",
      "x": "Chapitres 13 et 14 : la prosternation du Coran, et le voyage"
     }
    ],

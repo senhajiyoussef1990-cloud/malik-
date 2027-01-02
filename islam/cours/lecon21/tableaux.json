@@ -1,11 +1,11 @@
 {
- "numero": 20,
+ "numero": 21,
  "titre": "La prière du vendredi",
  "plan": [
   "Rappel",
   "Une prière à part",
-  "Se préparer",
   "À la mosquée",
+  "Se préparer",
   "Et en cas de danger ?"
  ],
  "recitations": [],
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la vingtième leçon"
+     "f": "Bienvenue dans la vingt et unième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 20",
+     "n": "Leçon 21",
      "x": "La prière du vendredi",
      "s": "Lecture guidée de la رِسَالَة, chapitres 15 et 16"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 19",
+   "h": "Rappel de la leçon 20",
    "e": [
     {
      "t": "qu",
@@ -115,6 +115,60 @@
   },
   {
    "p": 2,
+   "h": "Quand l'appel commence",
+   "g": [
+    [
+     "minaret",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَيَحْرُمُ حِينَئِذٍ البَيْعُ",
+     "f": "« toute vente devient illicite ainsi que tout ce qui peut détourner de se hâter vers cette prière »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Le discours",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Dans « un centre urbain » et « un groupe de fidèles formant communauté »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Le prône y est obligatoire avant la prière elle-même »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« s'asseoir au début et au milieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Prier deux tours",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ<br>يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ",
+     "f": "« L'imam fait deux rak'a-s dans lesquelles il fait à voix haute les récitations coraniques »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
    "h": "Pour qui ?",
    "e": [
     {
@@ -138,6 +192,19 @@
   },
   {
    "p": 3,
+   "h": "Écouter le discours",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ",
+     "f": "« On doit écouter attentivement l'imam qui fait son prône et les fidèles lui feront face »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
    "h": "Se laver",
    "g": [
     [
@@ -156,7 +223,7 @@
    "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
+   "p": 4,
    "h": "Se faire beau",
    "e": [
     {
@@ -170,54 +237,11 @@
   },
   {
    "p": 4,
-   "h": "Quand l'appel commence",
-   "g": [
-    [
-     "minaret",
-     0
-    ]
-   ],
+   "h": "Après la prière",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَيَحْرُمُ حِينَئِذٍ البَيْعُ",
-     "f": "« toute vente devient illicite ainsi que tout ce qui peut détourner de se hâter vers cette prière »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Écouter le discours",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيُنْصِتُ لِلْإِمَامِ فِي خُطْبَتِهِ",
-     "f": "« On doit écouter attentivement l'imam qui fait son prône et les fidèles lui feront face »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "« s'asseoir au début et au milieu »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 15, p. 47. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Prier deux tours",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيُصَلِّي الإِمَامُ رَكْعَتَيْنِ<br>يَجْهَرُ فِيهِمَا بِالقِرَاءَةِ",
-     "f": "« L'imam fait deux rak'a-s dans lesquelles il fait à voix haute les récitations coraniques »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
      "x": "Il est préférable « que le fidèle se retire après avoir achevé cette prière »"
     }
    ],
@@ -281,7 +305,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 21",
+     "n": "Leçon 22",
      "x": "Chapitres 17 à 19 : les deux fêtes, l'éclipse et la pluie"
     }
    ],

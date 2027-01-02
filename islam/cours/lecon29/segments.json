@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-huitième leçon.",
+  "texte": "Bienvenue dans cette vingt-neuvième leçon.",
   "silence": 0.8
  },
  {
@@ -56,55 +56,67 @@
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Pour les récoltes, on n'attend pas un an. On donne le jour où l'on récolte.",
+  "texte": "Deuxième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ?",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Cela concerne ce qui se garde longtemps : le blé, l'orge, les dattes, les raisins secs, ou les olives, pour leur huile.",
+  "texte": "Cinq chameaux : il donne un mouton ou une chèvre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p2",
+  "scene": 3,
+  "texte": "Trente vaches : il donne un veau de deux ans.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.",
   "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Là aussi, il y a un minimum : cinq charges. C'est une grande quantité, plusieurs centaines de kilos.",
+  "texte": "Quand le troupeau grandit, la part grandit aussi, par étages. Dix chameaux, deux moutons. Et à partir de vingt-cinq, une jeune chamelle.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien.",
+  "texte": "Quarante vaches : une vache de quatre ans.",
   "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "Si tu as un petit potager, tu peux dormir tranquille.",
+  "texte": "Plus de cent vingt moutons : deux bêtes. Plus de deux cents : trois. Ensuite, une de plus à chaque centaine.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Inutile de tout apprendre. Le berger qui en a besoin regarde le tableau.",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Un berger regarde son troupeau. Il donne une part à partir de combien de bêtes ?",
+  "texte": "Troisième partie. Pour compter, on met ensemble les moutons et les chèvres.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Cinq chameaux : il donne un mouton ou une chèvre.",
+  "texte": "Deux bergers ont mélangé leurs bêtes ? Chacun paie selon ce qu'il possède.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Trente vaches : il donne un veau de deux ans.",
-  "silence": 0.6
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "Quarante moutons : il en donne un. Avec trente-neuf, il ne donne rien.",
+  "texte": "Et l'on ne sépare pas son troupeau, juste avant la date, pour payer moins.",
   "silence": 0.9
  },
  {
@@ -152,37 +164,37 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "On la donne pour chaque personne de la famille : les grands et les petits, les hommes et les femmes.",
+  "texte": "Combien ? Quatre fois ce que contiennent deux mains réunies. Cela fait entre deux et trois kilos.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Même pour un bébé.",
+  "texte": "On donne ce que les gens mangent le plus dans le pays : du blé, du riz, des dattes, ou de la semoule.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Le père donne pour ses enfants, et pour ceux dont il a la charge.",
+  "texte": "Aujourd'hui, beaucoup de mosquées demandent une petite somme d'argent à la place. Il existe plusieurs avis : suis ta mosquée.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Combien ? Quatre fois ce que contiennent deux mains réunies. Cela fait entre deux et trois kilos.",
+  "texte": "On la donne pour chaque personne de la famille : les grands et les petits, les hommes et les femmes.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "On donne ce que les gens mangent le plus dans le pays : du blé, du riz, des dattes, ou de la semoule.",
+  "texte": "Même pour un bébé.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Aujourd'hui, beaucoup de mosquées demandent une petite somme d'argent à la place. Il existe plusieurs avis : suis ta mosquée.",
+  "texte": "Le père donne pour ses enfants, et pour ceux dont il a la charge.",
   "silence": 0.9
  },
  {
@@ -212,13 +224,13 @@
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. La zakat d'une récolte, quand la donne-t-on ?",
+  "texte": "Première question. Quel est le meilleur moment pour donner la zakat de la fin du jeûne ?",
   "silence": 4.0
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Le jour de la récolte.",
+  "texte": "Le matin de la fête, à l'aube.",
   "silence": 0.8
  },
  {
@@ -266,7 +278,7 @@
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon vingt-neuf, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage.",
+  "texte": "Dans la leçon trente, nous partons pour La Mecque. Tu apprendras à te préparer au pèlerinage.",
   "silence": 0.6
  },
  {
