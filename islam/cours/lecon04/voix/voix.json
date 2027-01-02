@@ -86,282 +86,6 @@
   "entendu": "Bienvenue dans cette quatrième leçon."
  },
  {
-  "id": "t01p0",
-  "scene": 1,
-  "texte": "Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ?",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Aujourd'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "hui,",
-    "t": 0.189,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 0.769,
-    "d": 0.2
-   },
-   {
-    "mot": "abordons",
-    "t": 0.769,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.269,
-    "d": 0.2
-   },
-   {
-    "mot": "question",
-    "t": 1.369,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.709,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 1.949,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.189,
-    "d": 0.2
-   },
-   {
-    "mot": "monde",
-    "t": 2.329,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 2.509,
-    "d": 0.2
-   },
-   {
-    "mot": "pose",
-    "t": 2.729,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.929,
-    "d": 0.2
-   },
-   {
-    "mot": "jour.",
-    "t": 3.109,
-    "d": 0.2
-   },
-   {
-    "mot": "Qu'",
-    "t": 3.359,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 3.609,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 4.189,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 4.369,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 4.449,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 5.069,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.189,
-    "d": 0.2
-   },
-   {
-    "mot": "mort",
-    "t": 5.349,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    137980
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.749,
-  "entendu": "Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qui a-t-il, après la mort ?"
- },
- {
-  "id": "t01p1",
-  "scene": 1,
-  "texte": "À la fin de cette leçon, tu connaîtras la réponse de l'islam, et tu sauras demander pardon, en arabe, à اللَّه, سُبْحَانَهُ وَتَعَالَى.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.133,
-    "d": 0.2
-   },
-   {
-    "mot": "fin",
-    "t": 0.233,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.413,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 0.533,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon,",
-    "t": 0.713,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.153,
-    "d": 0.2
-   },
-   {
-    "mot": "connaîtras",
-    "t": 1.393,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.853,
-    "d": 0.2
-   },
-   {
-    "mot": "réponse",
-    "t": 1.973,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.273,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.493,
-    "d": 0.2
-   },
-   {
-    "mot": "islam,",
-    "t": 2.573,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.953,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.453,
-    "d": 0.2
-   },
-   {
-    "mot": "sauras",
-    "t": 3.573,
-    "d": 0.2
-   },
-   {
-    "mot": "demander",
-    "t": 3.813,
-    "d": 0.2
-   },
-   {
-    "mot": "pardon,",
-    "t": 4.153,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 4.613,
-    "d": 0.2
-   },
-   {
-    "mot": "arabe,",
-    "t": 5.133,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.913,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّه",
-    "t": 6.593,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 7.146,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 7.959,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    157044
-   ],
-   [
-    true,
-    158244,
-    170302
-   ],
-   [
-    true,
-    171502,
-    210547
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.773,
-  "entendu": "A la fin de cette leçon, tu connaitras la réponse de l'islam et tu sauras demander pardon en arabe à... Allah subhanahu wa ta'al"
- },
- {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -557,7 +281,7 @@
   "id": "t02p4",
   "scene": 2,
   "texte": "C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
-  "silence": 0.9,
+  "silence": 0.8,
   "mots": [
    {
     "mot": "C'",
@@ -1055,119 +779,54 @@
   "entendu": "est-ce difficile à croire ? Il nous a créé une première fois. Il nous fera revenir."
  },
  {
-  "id": "t05p0",
+  "id": "t05p1",
   "scene": 5,
-  "texte": "Troisième partie : le jugement. Au marché, on pèse les fruits avec une balance. Et ce jour-là, que va-t-on peser ?",
-  "silence": 0.7,
+  "texte": "Non. Dieu multiplie le bien que font les croyants.",
+  "silence": 0.6,
   "mots": [
    {
-    "mot": "Troisième",
+    "mot": "Non.",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "partie",
-    "t": 0.467,
+    "mot": "Dieu",
+    "t": 1.077,
+    "d": 0.2
+   },
+   {
+    "mot": "multiplie",
+    "t": 1.197,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 1.287,
+    "t": 1.857,
     "d": 0.2
    },
    {
-    "mot": "jugement.",
-    "t": 1.367,
-    "d": 0.2
-   },
-   {
-    "mot": "Au",
-    "t": 2.467,
-    "d": 0.2
-   },
-   {
-    "mot": "marché,",
-    "t": 2.607,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.647,
-    "d": 0.2
-   },
-   {
-    "mot": "pèse",
-    "t": 3.707,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.067,
-    "d": 0.2
-   },
-   {
-    "mot": "fruits",
-    "t": 4.227,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 4.467,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 4.787,
-    "d": 0.2
-   },
-   {
-    "mot": "balance.",
-    "t": 5.007,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 5.827,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 6.027,
-    "d": 0.2
-   },
-   {
-    "mot": "jour",
-    "t": 6.167,
-    "d": 0.2
-   },
-   {
-    "mot": "là,",
-    "t": 6.327,
+    "mot": "bien",
+    "t": 1.957,
     "d": 0.2
    },
    {
     "mot": "que",
-    "t": 7.087,
+    "t": 2.217,
     "d": 0.2
    },
    {
-    "mot": "va",
-    "t": 7.147,
+    "mot": "font",
+    "t": 2.417,
     "d": 0.2
    },
    {
-    "mot": "t",
-    "t": 7.327,
+    "mot": "les",
+    "t": 2.617,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 7.407,
-    "d": 0.2
-   },
-   {
-    "mot": "peser",
-    "t": 7.467,
+    "mot": "croyants.",
+    "t": 2.757,
     "d": 0.2
    }
   ],
@@ -1175,18 +834,788 @@
    [
     false,
     0,
-    191205
+    79598
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 7.967,
-  "entendu": "Troisième partie, le jugement. Au marché, on pèse les fruits avec une balance. Et ce jour-là, que va-t-on peser ?"
+  "duree": 3.317,
+  "entendu": "Non, Dieu multiplie le bien que font les croyants."
  },
  {
-  "id": "t05p1",
+  "id": "t05p2",
   "scene": 5,
-  "texte": "Nos actions. Tout ce que nous avons fait sera pesé.",
+  "texte": "Et il pardonne leurs fautes, même graves, s'ils se repentent.",
   "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonne",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "leurs",
+    "t": 0.728,
+    "d": 0.2
+   },
+   {
+    "mot": "fautes,",
+    "t": 0.808,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.708,
+    "d": 0.2
+   },
+   {
+    "mot": "graves,",
+    "t": 2.008,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.968,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 3.148,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.228,
+    "d": 0.2
+   },
+   {
+    "mot": "repentent.",
+    "t": 3.448,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    97144
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.048,
+  "entendu": "et ils pardonnent leurs fautes, même graves, s'ils se repentent."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Le mot de cette leçon est التَّوْبَة. C'est le repentir : regretter sa faute, et revenir vers Dieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.125,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.325,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.465,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.045,
+    "d": 0.2
+   },
+   {
+    "mot": "التَّوْبَة",
+    "t": 1.491,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.449,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.598,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.658,
+    "d": 0.2
+   },
+   {
+    "mot": "repentir",
+    "t": 2.758,
+    "d": 0.2
+   },
+   {
+    "mot": "regretter",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 4.338,
+    "d": 0.2
+   },
+   {
+    "mot": "faute,",
+    "t": 4.498,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.938,
+    "d": 0.2
+   },
+   {
+    "mot": "revenir",
+    "t": 5.398,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 5.798,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 6.038,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34576
+   ],
+   [
+    true,
+    35776,
+    51581
+   ],
+   [
+    false,
+    58781,
+    155354
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.473,
+  "entendu": "Le mot de cette leçon est « À ta haute ». C'est le repentir, regretter sa faute et revenir vers Dieu."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Écoute, puis répète : التَّوْبَة.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Écoute,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 0.727,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 1.007,
+    "d": 0.2
+   },
+   {
+    "mot": "التَّوْبَة",
+    "t": 1.947,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39528
+   ],
+   [
+    true,
+    46728,
+    62533
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.606,
+  "entendu": "Écoute, puis répète. Attends."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Encore une fois : التَّوْبَة.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Encore",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "التَّوْبَة",
+    "t": 1.244,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22668
+   ],
+   [
+    true,
+    29868,
+    45673
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.903,
+  "entendu": "Encore une fois, à ta haute."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. Où va-t-on ensuite ? D'abord, le Paradis.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.697,
+    "d": 0.2
+   },
+   {
+    "mot": "Où",
+    "t": 1.457,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 1.737,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 1.877,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.977,
+    "d": 0.2
+   },
+   {
+    "mot": "ensuite",
+    "t": 2.077,
+    "d": 0.2
+   },
+   {
+    "mot": "D'",
+    "t": 2.877,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 2.937,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.457,
+    "d": 0.2
+   },
+   {
+    "mot": "Paradis.",
+    "t": 3.537,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    100251
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.177,
+  "entendu": "quatrième partie. Où va-t-on ensuite ? D'abord le paradis."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Dieu l'a créé, et il l'a préparé pour ses fidèles.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.438,
+    "d": 0.2
+   },
+   {
+    "mot": "créé,",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.578,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.738,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.858,
+    "d": 0.2
+   },
+   {
+    "mot": "préparé",
+    "t": 1.938,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.418,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.538,
+    "d": 0.2
+   },
+   {
+    "mot": "fidèles.",
+    "t": 2.718,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    79625
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.318,
+  "entendu": "Dieu l'a créé et il l'a préparé pour ses fidèles."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "En arabe, on dit الجَنَّة. C'est une maison où l'on reste pour toujours.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "arabe,",
+    "t": 0.165,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.825,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.925,
+    "d": 0.2
+   },
+   {
+    "mot": "الجَنَّة",
+    "t": 1.406,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.335,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.463,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.583,
+    "d": 0.2
+   },
+   {
+    "mot": "maison",
+    "t": 2.743,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 3.003,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.303,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.403,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 3.483,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.743,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours.",
+    "t": 4.023,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    32555
+   ],
+   [
+    true,
+    33755,
+    48844
+   ],
+   [
+    false,
+    56044,
+    109506
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.563,
+  "entendu": "En arabe, on dit al-jen, c'est une maison où l'on reste pour toujours."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Il y a aussi l'Enfer.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.246,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.586,
+    "d": 0.2
+   },
+   {
+    "mot": "Enfer.",
+    "t": 0.786,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33737
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.406,
+  "entendu": "Il y a aussi l'enfer."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Dieu l'a créé pour ceux qui ne croient pas en lui, et qui s'écartent de la voie droite.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.418,
+    "d": 0.2
+   },
+   {
+    "mot": "créé",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.758,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.878,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.238,
+    "d": 0.2
+   },
+   {
+    "mot": "croient",
+    "t": 1.338,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.598,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.698,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 1.878,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.078,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.658,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.778,
+    "d": 0.2
+   },
+   {
+    "mot": "écartent",
+    "t": 2.938,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.298,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.418,
+    "d": 0.2
+   },
+   {
+    "mot": "voie",
+    "t": 3.538,
+    "d": 0.2
+   },
+   {
+    "mot": "droite.",
+    "t": 3.738,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    100748
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.198,
+  "entendu": "Dieu l'a créé pour ceux qui ne croient pas en lui et qui s'écartent de la voie droite."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Mais le juge, c'est Dieu. Ce n'est pas nous.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.18,
+    "d": 0.2
+   },
+   {
+    "mot": "juge,",
+    "t": 0.34,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.98,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.08,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 1.2,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 2.18,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.26,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.36,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.42,
+    "d": 0.2
+   },
+   {
+    "mot": "nous.",
+    "t": 2.56,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68644
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.86,
+  "entendu": "Mais le juge, c'est Dieu. Ce n'est pas nous."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Nos actions. Tout ce que nous avons fait sera pesé.",
+  "silence": 0.6,
   "mots": [
    {
     "mot": "Nos",
@@ -1251,437 +1680,8 @@
   "entendu": "Nos actions, tout ce que nous avons fait sera pesé."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Même un tout petit geste ? Écoute ces deux versets de la sourate quatre-vingt-dix-neuf, en suivant le texte à l'écran.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Même",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.255,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 0.515,
-    "d": 0.2
-   },
-   {
-    "mot": "petit",
-    "t": 0.575,
-    "d": 0.2
-   },
-   {
-    "mot": "geste",
-    "t": 0.815,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute",
-    "t": 1.835,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 2.295,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.455,
-    "d": 0.2
-   },
-   {
-    "mot": "versets",
-    "t": 2.695,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.035,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.135,
-    "d": 0.2
-   },
-   {
-    "mot": "sourate",
-    "t": 3.255,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 3.505,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 3.755,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 4.005,
-    "d": 0.2
-   },
-   {
-    "mot": "neuf,",
-    "t": 4.255,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 4.395,
-    "d": 0.2
-   },
-   {
-    "mot": "suivant",
-    "t": 5.135,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.495,
-    "d": 0.2
-   },
-   {
-    "mot": "texte",
-    "t": 5.615,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.955,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 5.995,
-    "d": 0.2
-   },
-   {
-    "mot": "écran.",
-    "t": 6.055,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    152997
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.375,
-  "entendu": "Même un tout petit geste écoute ces deux versets de la sourate 99 en suivant le texte à l'écran."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. »",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "En",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "voici",
-    "t": 0.145,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.465,
-    "d": 0.2
-   },
-   {
-    "mot": "sens",
-    "t": 0.605,
-    "d": 0.2
-   },
-   {
-    "mot": "Quiconque",
-    "t": 0.855,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 1.825,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.025,
-    "d": 0.2
-   },
-   {
-    "mot": "bien,",
-    "t": 2.145,
-    "d": 0.2
-   },
-   {
-    "mot": "fût",
-    "t": 2.395,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.645,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.085,
-    "d": 0.2
-   },
-   {
-    "mot": "poids",
-    "t": 3.265,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.545,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 3.625,
-    "d": 0.2
-   },
-   {
-    "mot": "atome,",
-    "t": 3.685,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.185,
-    "d": 0.2
-   },
-   {
-    "mot": "verra,",
-    "t": 4.525,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.005,
-    "d": 0.2
-   },
-   {
-    "mot": "quiconque",
-    "t": 5.255,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 5.845,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 6.005,
-    "d": 0.2
-   },
-   {
-    "mot": "mal,",
-    "t": 6.145,
-    "d": 0.2
-   },
-   {
-    "mot": "fût",
-    "t": 6.395,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 6.645,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 6.925,
-    "d": 0.2
-   },
-   {
-    "mot": "poids",
-    "t": 7.085,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 7.325,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 7.405,
-    "d": 0.2
-   },
-   {
-    "mot": "atome,",
-    "t": 7.445,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 7.865,
-    "d": 0.2
-   },
-   {
-    "mot": "verra.",
-    "t": 8.105,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    204599
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.525,
-  "entendu": "En voici le sens, qui conque fait un bien, fuse du poids d'un atome, le verra, et qui conque fait un mal, fuse du poids d'un atome, le verra."
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Un atome, c'est une chose minuscule. Aucun bien n'est perdu, même tout petit. Et aucun mal n'est oublié.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "atome,",
-    "t": 0.183,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.863,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.103,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.163,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 1.323,
-    "d": 0.2
-   },
-   {
-    "mot": "minuscule.",
-    "t": 1.583,
-    "d": 0.2
-   },
-   {
-    "mot": "Aucun",
-    "t": 3.063,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 3.423,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 3.673,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.723,
-    "d": 0.2
-   },
-   {
-    "mot": "perdu,",
-    "t": 3.863,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 4.923,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 5.043,
-    "d": 0.2
-   },
-   {
-    "mot": "petit.",
-    "t": 5.323,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 5.723,
-    "d": 0.2
-   },
-   {
-    "mot": "aucun",
-    "t": 6.343,
-    "d": 0.2
-   },
-   {
-    "mot": "mal",
-    "t": 6.563,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 6.823,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 6.943,
-    "d": 0.2
-   },
-   {
-    "mot": "oublié.",
-    "t": 7.003,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    182465
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.603,
-  "entendu": "Un atome, c'est une chose minuscule. Aucun bien est perdu, même tout petit, et aucun mal n'est oublié."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Chacun recevra aussi le compte de sa vie, par écrit.",
   "silence": 0.4,
   "mots": [
@@ -1748,8 +1748,8 @@
   "entendu": "chacun recevra aussi le compte de sa vie par écrit."
  },
  {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Il recevra des pages, où ses actions sont inscrites.",
   "silence": 0.9,
   "mots": [
@@ -1811,8 +1811,8 @@
   "entendu": "il recevra des pages où ses actions sont inscrites."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Et comment recevra-t-on ce livre ? Écoute ces versets de la sourate quatre-vingt-quatre.",
   "silence": 0.9,
   "mots": [
@@ -1909,8 +1909,8 @@
   "entendu": "Et comment recevra-t-on ce livre ? Écoute ces versets de la Sourate 84."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "En voici le sens : « Celui qui recevra son livre en sa main droite sera soumis à un jugement facile, et retournera réjoui auprès de sa famille. »",
   "silence": 0.9,
   "mots": [
@@ -2057,503 +2057,10 @@
   "entendu": "En voici le sens, celui qui recevra son livre en sa main droite sera soumis à un jugement facile et retournera réjoui auprès de sa famille."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Quatrième partie. Où va-t-on ensuite ? D'abord, le Paradis.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.697,
-    "d": 0.2
-   },
-   {
-    "mot": "Où",
-    "t": 1.457,
-    "d": 0.2
-   },
-   {
-    "mot": "va",
-    "t": 1.737,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 1.877,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.977,
-    "d": 0.2
-   },
-   {
-    "mot": "ensuite",
-    "t": 2.077,
-    "d": 0.2
-   },
-   {
-    "mot": "D'",
-    "t": 2.877,
-    "d": 0.2
-   },
-   {
-    "mot": "abord,",
-    "t": 2.937,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.457,
-    "d": 0.2
-   },
-   {
-    "mot": "Paradis.",
-    "t": 3.537,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    100251
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.177,
-  "entendu": "quatrième partie. Où va-t-on ensuite ? D'abord le paradis."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "Dieu l'a créé, et il l'a préparé pour ses fidèles.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dieu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.298,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.438,
-    "d": 0.2
-   },
-   {
-    "mot": "créé,",
-    "t": 0.518,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.398,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.578,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.738,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.858,
-    "d": 0.2
-   },
-   {
-    "mot": "préparé",
-    "t": 1.938,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.418,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 2.538,
-    "d": 0.2
-   },
-   {
-    "mot": "fidèles.",
-    "t": 2.718,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    79625
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.318,
-  "entendu": "Dieu l'a créé et il l'a préparé pour ses fidèles."
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "En arabe, on dit الجَنَّة. C'est une maison où l'on reste pour toujours.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "En",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "arabe,",
-    "t": 0.165,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.825,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 0.925,
-    "d": 0.2
-   },
-   {
-    "mot": "الجَنَّة",
-    "t": 1.406,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 2.335,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.463,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.583,
-    "d": 0.2
-   },
-   {
-    "mot": "maison",
-    "t": 2.743,
-    "d": 0.2
-   },
-   {
-    "mot": "où",
-    "t": 3.003,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.303,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.403,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 3.483,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.743,
-    "d": 0.2
-   },
-   {
-    "mot": "toujours.",
-    "t": 4.023,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    32555
-   ],
-   [
-    true,
-    33755,
-    48844
-   ],
-   [
-    false,
-    56044,
-    109506
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.563,
-  "entendu": "En arabe, on dit al-jen, c'est une maison où l'on reste pour toujours."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Il y a aussi l'Enfer.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.166,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.246,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 0.326,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.586,
-    "d": 0.2
-   },
-   {
-    "mot": "Enfer.",
-    "t": 0.786,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    33737
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.406,
-  "entendu": "Il y a aussi l'enfer."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "Dieu l'a créé pour ceux qui ne croient pas en lui, et qui s'écartent de la voie droite.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Dieu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.278,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.418,
-    "d": 0.2
-   },
-   {
-    "mot": "créé",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.758,
-    "d": 0.2
-   },
-   {
-    "mot": "ceux",
-    "t": 0.878,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 1.078,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.238,
-    "d": 0.2
-   },
-   {
-    "mot": "croient",
-    "t": 1.338,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.598,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 1.698,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 1.878,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.078,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.658,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 2.778,
-    "d": 0.2
-   },
-   {
-    "mot": "écartent",
-    "t": 2.938,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.298,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.418,
-    "d": 0.2
-   },
-   {
-    "mot": "voie",
-    "t": 3.538,
-    "d": 0.2
-   },
-   {
-    "mot": "droite.",
-    "t": 3.738,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    100748
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.198,
-  "entendu": "Dieu l'a créé pour ceux qui ne croient pas en lui et qui s'écartent de la voie droite."
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Mais le juge, c'est Dieu. Ce n'est pas nous.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.18,
-    "d": 0.2
-   },
-   {
-    "mot": "juge,",
-    "t": 0.34,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.98,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.08,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 1.2,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 2.18,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 2.26,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.36,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.42,
-    "d": 0.2
-   },
-   {
-    "mot": "nous.",
-    "t": 2.56,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    68644
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.86,
-  "entendu": "Mais le juge, c'est Dieu. Ce n'est pas nous."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t18p0",
+  "scene": 18,
   "texte": "Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط.",
-  "silence": 0.5,
+  "silence": 0.6,
   "mots": [
    {
     "mot": "Il",
@@ -2638,10 +2145,10 @@
   "entendu": "Il y a enfin un pont que chacun devra franchir, en arabe. As-sirat."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t18p1",
+  "scene": 18,
   "texte": "Chacun passera selon ce qu'il a fait.",
-  "silence": 0.9,
+  "silence": 0.6,
   "mots": [
    {
     "mot": "Chacun",
@@ -2696,1259 +2203,8 @@
   "entendu": "chacun passera selon ce qu'il a fait."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Cinquième partie : la pratique. Et si j'ai mal agi ? Est-ce que tout est perdu ?",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.216,
-    "d": 0.2
-   },
-   {
-    "mot": "partie",
-    "t": 0.556,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.336,
-    "d": 0.2
-   },
-   {
-    "mot": "pratique.",
-    "t": 1.516,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 2.516,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 2.596,
-    "d": 0.2
-   },
-   {
-    "mot": "j'",
-    "t": 2.716,
-    "d": 0.2
-   },
-   {
-    "mot": "ai",
-    "t": 2.836,
-    "d": 0.2
-   },
-   {
-    "mot": "mal",
-    "t": 2.876,
-    "d": 0.2
-   },
-   {
-    "mot": "agi",
-    "t": 2.996,
-    "d": 0.2
-   },
-   {
-    "mot": "Est",
-    "t": 3.736,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 3.836,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 3.936,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 3.996,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.176,
-    "d": 0.2
-   },
-   {
-    "mot": "perdu",
-    "t": 4.336,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    113671
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.736,
-  "entendu": "Cinquième partie, la pratique. Et si j'ai mal agi, est-ce que tout est perdu ?"
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Non. Dieu multiplie le bien que font les croyants.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Non.",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 1.077,
-    "d": 0.2
-   },
-   {
-    "mot": "multiplie",
-    "t": 1.197,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.857,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 1.957,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.217,
-    "d": 0.2
-   },
-   {
-    "mot": "font",
-    "t": 2.417,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.617,
-    "d": 0.2
-   },
-   {
-    "mot": "croyants.",
-    "t": 2.757,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    79598
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.317,
-  "entendu": "Non, Dieu multiplie le bien que font les croyants."
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "Et il pardonne leurs fautes, même graves, s'ils se repentent.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.25,
-    "d": 0.2
-   },
-   {
-    "mot": "pardonne",
-    "t": 0.5,
-    "d": 0.2
-   },
-   {
-    "mot": "leurs",
-    "t": 0.728,
-    "d": 0.2
-   },
-   {
-    "mot": "fautes,",
-    "t": 0.808,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 1.708,
-    "d": 0.2
-   },
-   {
-    "mot": "graves,",
-    "t": 2.008,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 2.968,
-    "d": 0.2
-   },
-   {
-    "mot": "ils",
-    "t": 3.148,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 3.228,
-    "d": 0.2
-   },
-   {
-    "mot": "repentent.",
-    "t": 3.448,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    97144
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.048,
-  "entendu": "et ils pardonnent leurs fautes, même graves, s'ils se repentent."
- },
- {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Le mot de cette leçon est التَّوْبَة. C'est le repentir : regretter sa faute, et revenir vers Dieu.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "mot",
-    "t": 0.125,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.325,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 0.465,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.645,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.045,
-    "d": 0.2
-   },
-   {
-    "mot": "التَّوْبَة",
-    "t": 1.491,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 2.449,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.598,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.658,
-    "d": 0.2
-   },
-   {
-    "mot": "repentir",
-    "t": 2.758,
-    "d": 0.2
-   },
-   {
-    "mot": "regretter",
-    "t": 3.898,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 4.338,
-    "d": 0.2
-   },
-   {
-    "mot": "faute,",
-    "t": 4.498,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.938,
-    "d": 0.2
-   },
-   {
-    "mot": "revenir",
-    "t": 5.398,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 5.798,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 6.038,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    34576
-   ],
-   [
-    true,
-    35776,
-    51581
-   ],
-   [
-    false,
-    58781,
-    155354
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.473,
-  "entendu": "Le mot de cette leçon est « À ta haute ». C'est le repentir, regretter sa faute et revenir vers Dieu."
- },
- {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Écoute, puis répète : التَّوْبَة.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Écoute,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 0.727,
-    "d": 0.2
-   },
-   {
-    "mot": "répète",
-    "t": 1.007,
-    "d": 0.2
-   },
-   {
-    "mot": "التَّوْبَة",
-    "t": 1.947,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    39528
-   ],
-   [
-    true,
-    46728,
-    62533
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.606,
-  "entendu": "Écoute, puis répète. Attends."
- },
- {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "Encore une fois : التَّوْبَة.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Encore",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.302,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "التَّوْبَة",
-    "t": 1.244,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    22668
-   ],
-   [
-    true,
-    29868,
-    45673
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.903,
-  "entendu": "Encore une fois, à ta haute."
- },
- {
-  "id": "t14p0",
-  "scene": 14,
-  "texte": "Comment fait-on ? En trois points.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Comment",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.191,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.411,
-    "d": 0.2
-   },
-   {
-    "mot": "En",
-    "t": 0.611,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 1.191,
-    "d": 0.2
-   },
-   {
-    "mot": "points.",
-    "t": 1.391,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    43946
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.831,
-  "entendu": "Comment fait-on, en trois points ?"
- },
- {
-  "id": "t14p1",
-  "scene": 14,
-  "texte": "Un : tu répares tes torts. Par exemple, si tu as pris quelque chose, tu le rends.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.019,
-    "d": 0.2
-   },
-   {
-    "mot": "répares",
-    "t": 1.269,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 1.539,
-    "d": 0.2
-   },
-   {
-    "mot": "torts.",
-    "t": 1.699,
-    "d": 0.2
-   },
-   {
-    "mot": "Par",
-    "t": 2.719,
-    "d": 0.2
-   },
-   {
-    "mot": "exemple,",
-    "t": 3.039,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 4.079,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.179,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 4.279,
-    "d": 0.2
-   },
-   {
-    "mot": "pris",
-    "t": 4.379,
-    "d": 0.2
-   },
-   {
-    "mot": "quelque",
-    "t": 4.519,
-    "d": 0.2
-   },
-   {
-    "mot": "chose,",
-    "t": 4.699,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 5.599,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.679,
-    "d": 0.2
-   },
-   {
-    "mot": "rends.",
-    "t": 5.859,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    147347
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.139,
-  "entendu": "1. Tu répars tes torts. Par exemple, si tu as pris quelque chose, tu le rends."
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "Deux : tu arrêtes de faire ce qui est interdit.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deux",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.619,
-    "d": 0.2
-   },
-   {
-    "mot": "arrêtes",
-    "t": 0.699,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.019,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 1.139,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 1.379,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 1.599,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.739,
-    "d": 0.2
-   },
-   {
-    "mot": "interdit.",
-    "t": 1.859,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    57098
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.379,
-  "entendu": "Deux, tu arrêtes de faire ce qui est interdit."
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Trois : tu décides vraiment de ne pas recommencer.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Trois",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.782,
-    "d": 0.2
-   },
-   {
-    "mot": "décides",
-    "t": 0.882,
-    "d": 0.2
-   },
-   {
-    "mot": "vraiment",
-    "t": 1.282,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.622,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.862,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.962,
-    "d": 0.2
-   },
-   {
-    "mot": "recommencer.",
-    "t": 2.142,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    69863
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.911,
-  "entendu": "Trois, tu décides vraiment de ne pas recommencer."
- },
- {
-  "id": "t15p0",
-  "scene": 15,
-  "texte": "Et si ma faute est trop grande ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "ma",
-    "t": 0.298,
-    "d": 0.2
-   },
-   {
-    "mot": "faute",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.818,
-    "d": 0.2
-   },
-   {
-    "mot": "trop",
-    "t": 0.918,
-    "d": 0.2
-   },
-   {
-    "mot": "grande",
-    "t": 1.158,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    39319
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.638,
-  "entendu": "Et si ma faute est trop grande ?"
- },
- {
-  "id": "t15p1",
-  "scene": 15,
-  "texte": "Ne désespère jamais de la miséricorde de Dieu. La miséricorde, c'est sa grande bonté.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Ne",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "désespère",
-    "t": 0.177,
-    "d": 0.2
-   },
-   {
-    "mot": "jamais",
-    "t": 0.717,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.057,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.237,
-    "d": 0.2
-   },
-   {
-    "mot": "miséricorde",
-    "t": 1.357,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.997,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 2.177,
-    "d": 0.2
-   },
-   {
-    "mot": "La",
-    "t": 3.037,
-    "d": 0.2
-   },
-   {
-    "mot": "miséricorde,",
-    "t": 3.237,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 4.017,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.197,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 4.277,
-    "d": 0.2
-   },
-   {
-    "mot": "grande",
-    "t": 4.397,
-    "d": 0.2
-   },
-   {
-    "mot": "bonté.",
-    "t": 4.697,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    128508
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.354,
-  "entendu": "Ne désespère jamais de la miséricorde de Dieu. La miséricorde, c'est sa grande bonté."
- },
- {
-  "id": "t15p2",
-  "scene": 15,
-  "texte": "Quoi que tu aies fait, tu peux toujours revenir vers lui.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Quoi",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.234,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.374,
-    "d": 0.2
-   },
-   {
-    "mot": "aies",
-    "t": 0.624,
-    "d": 0.2
-   },
-   {
-    "mot": "fait,",
-    "t": 0.654,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.354,
-    "d": 0.2
-   },
-   {
-    "mot": "peux",
-    "t": 1.434,
-    "d": 0.2
-   },
-   {
-    "mot": "toujours",
-    "t": 1.594,
-    "d": 0.2
-   },
-   {
-    "mot": "revenir",
-    "t": 1.934,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 2.314,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 2.494,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    70219
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.926,
-  "entendu": "Quoi que tu es fait, tu peux toujours revenir vers lui."
- },
- {
-  "id": "t16p0",
-  "scene": 16,
-  "texte": "Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Voici",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 0.415,
-    "d": 0.2
-   },
-   {
-    "mot": "mots",
-    "t": 0.575,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.795,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.035,
-    "d": 0.2
-   },
-   {
-    "mot": "Prophète",
-    "t": 1.155,
-    "d": 0.2
-   },
-   {
-    "mot": "disait",
-    "t": 1.655,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 2.115,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.535,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 2.735,
-    "d": 0.2
-   },
-   {
-    "mot": "endormir.",
-    "t": 2.855,
-    "d": 0.2
-   },
-   {
-    "mot": "Ils",
-    "t": 4.115,
-    "d": 0.2
-   },
-   {
-    "mot": "font",
-    "t": 4.295,
-    "d": 0.2
-   },
-   {
-    "mot": "partie",
-    "t": 4.475,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 4.795,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 4.935,
-    "d": 0.2
-   },
-   {
-    "mot": "invocation",
-    "t": 5.035,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 5.575,
-    "d": 0.2
-   },
-   {
-    "mot": "longue.",
-    "t": 5.875,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153273
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.386,
-  "entendu": "Voici des mots que le prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue."
- },
- {
-  "id": "t16p1",
-  "scene": 16,
-  "texte": "أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "أَسْتَغْفِرُكَ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "وَأَتُوبُ",
-    "t": 0.662,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَيْكَ",
-    "t": 1.324,
-    "d": 0.2
-   },
-   {
-    "mot": "Cela",
-    "t": 2.286,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 2.518,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 2.738,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 3.518,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 3.638,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 3.778,
-    "d": 0.2
-   },
-   {
-    "mot": "pardon,",
-    "t": 4.058,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.458,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 5.038,
-    "d": 0.2
-   },
-   {
-    "mot": "reviens",
-    "t": 5.158,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 5.518,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 5.658,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    47664
-   ],
-   [
-    false,
-    54864,
-    144911
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.038,
-  "entendu": "Est-ce que cela veut dire, je te demande pardon et je reviens vers toi."
- },
- {
-  "id": "t16p2",
-  "scene": 16,
-  "texte": "À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
-  "silence": 4.5,
-  "mots": [
-   {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 0.153,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute,",
-    "t": 1.093,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 1.633,
-    "d": 0.2
-   },
-   {
-    "mot": "répète",
-    "t": 2.093,
-    "d": 0.2
-   },
-   {
-    "mot": "أَسْتَغْفِرُكَ",
-    "t": 3.013,
-    "d": 0.2
-   },
-   {
-    "mot": "وَأَتُوبُ",
-    "t": 3.675,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَيْكَ",
-    "t": 4.337,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65102
-   ],
-   [
-    true,
-    72302,
-    119966
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.999,
-  "entendu": "à toi. Écoute puis répète. Astaghfirukha wa atubu ilayk"
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
-  "silence": 4.5,
-  "mots": [
-   {
-    "mot": "Encore",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.302,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "أَسْتَغْفِرُكَ",
-    "t": 1.244,
-    "d": 0.2
-   },
-   {
-    "mot": "وَأَتُوبُ",
-    "t": 1.906,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَيْكَ",
-    "t": 2.569,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    22668
-   ],
-   [
-    true,
-    29868,
-    77532
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.231,
-  "entendu": "Encore une fois ?"
- },
- {
-  "id": "t17p0",
-  "scene": 17,
+  "id": "t20p0",
+  "scene": 20,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3985,39 +2241,19 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t17p1",
-  "scene": 17,
-  "texte": "Première question. Que pèseront les balances ?",
-  "silence": 4.0,
+  "id": "t20p2",
+  "scene": 20,
+  "texte": "Le repentir.",
+  "silence": 0.8,
   "mots": [
    {
-    "mot": "Première",
+    "mot": "Le",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "question.",
-    "t": 0.311,
-    "d": 0.2
-   },
-   {
-    "mot": "Que",
-    "t": 1.131,
-    "d": 0.2
-   },
-   {
-    "mot": "pèseront",
-    "t": 1.271,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.671,
-    "d": 0.2
-   },
-   {
-    "mot": "balances",
-    "t": 1.811,
+    "mot": "repentir.",
+    "t": 0.14,
     "d": 0.2
    }
   ],
@@ -4025,16 +2261,16 @@
    [
     false,
     0,
-    55946
+    25910
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.331,
-  "entendu": "Première question, que pèseront les balances ?"
+  "duree": 1.08,
+  "entendu": "le repentir."
  },
  {
-  "id": "t17p2",
-  "scene": 17,
+  "id": "t20p4",
+  "scene": 20,
   "texte": "Les actions des hommes.",
   "silence": 0.8,
   "mots": [
@@ -4071,235 +2307,8 @@
   "entendu": "les actions des hommes."
  },
  {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "Deuxième question. Un tout petit bien sera-t-il oublié ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.464,
-    "d": 0.2
-   },
-   {
-    "mot": "Un",
-    "t": 1.464,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 1.624,
-    "d": 0.2
-   },
-   {
-    "mot": "petit",
-    "t": 1.784,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 2.064,
-    "d": 0.2
-   },
-   {
-    "mot": "sera",
-    "t": 2.364,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 2.604,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.804,
-    "d": 0.2
-   },
-   {
-    "mot": "oublié",
-    "t": 2.884,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    80251
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.344,
-  "entendu": "Deuxième question, un tout petit bien sera-t-il oublié ?"
- },
- {
-  "id": "t17p4",
-  "scene": 17,
-  "texte": "Non. Même du poids d'un atome, il sera compté.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Non.",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "Même",
-    "t": 1.443,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 1.803,
-    "d": 0.2
-   },
-   {
-    "mot": "poids",
-    "t": 2.003,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.323,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.383,
-    "d": 0.2
-   },
-   {
-    "mot": "atome,",
-    "t": 2.463,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.203,
-    "d": 0.2
-   },
-   {
-    "mot": "sera",
-    "t": 3.323,
-    "d": 0.2
-   },
-   {
-    "mot": "compté.",
-    "t": 3.583,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    100575
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.191,
-  "entendu": "Non, même du poids d'un atome, il sera compté."
- },
- {
-  "id": "t17p5",
-  "scene": 17,
-  "texte": "Troisième question. Que veut dire le mot التَّوْبَة ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.101,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.461,
-    "d": 0.2
-   },
-   {
-    "mot": "Que",
-    "t": 1.461,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 1.701,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.881,
-    "d": 0.2
-   },
-   {
-    "mot": "mot",
-    "t": 2.001,
-    "d": 0.2
-   },
-   {
-    "mot": "التَّوْبَة",
-    "t": 2.496,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58697
-   ],
-   [
-    true,
-    59897,
-    75702
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.154,
-  "entendu": "Troisième question, que veut dire le mot à ta haute ?"
- },
- {
-  "id": "t17p6",
-  "scene": 17,
-  "texte": "Le repentir.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "repentir.",
-    "t": 0.14,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    25910
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.08,
-  "entendu": "le repentir."
- },
- {
-  "id": "t18p0",
-  "scene": 18,
+  "id": "t21p0",
+  "scene": 21,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -4351,247 +2360,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t18p1",
-  "scene": 18,
-  "texte": "Le soir, avant de dormir, répète la phrase que tu viens d'apprendre.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "soir,",
-    "t": 0.134,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 0.814,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.034,
-    "d": 0.2
-   },
-   {
-    "mot": "dormir,",
-    "t": 1.214,
-    "d": 0.2
-   },
-   {
-    "mot": "répète",
-    "t": 2.274,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.734,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 2.874,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 3.234,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.394,
-    "d": 0.2
-   },
-   {
-    "mot": "viens",
-    "t": 3.514,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.714,
-    "d": 0.2
-   },
-   {
-    "mot": "apprendre.",
-    "t": 3.814,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    104508
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.354,
-  "entendu": "Le soir, avant de dormir, répète la phrase que tu viens d'apprendre."
- },
- {
-  "id": "t18p2",
-  "scene": 18,
-  "texte": "Et retiens le mot التَّوْبَة.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "retiens",
-    "t": 0.146,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.526,
-    "d": 0.2
-   },
-   {
-    "mot": "mot",
-    "t": 0.606,
-    "d": 0.2
-   },
-   {
-    "mot": "التَّوْبَة",
-    "t": 1.03,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    23509
-   ],
-   [
-    true,
-    24709,
-    40514
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.688,
-  "entendu": "Et retiens le mot. À tout."
- },
- {
-  "id": "t18p3",
-  "scene": 18,
-  "texte": "Dans la leçon cinq, nous finirons ce chapitre. Nous verrons que la foi se dit et se vit.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.222,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.382,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq,",
-    "t": 0.632,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.862,
-    "d": 0.2
-   },
-   {
-    "mot": "finirons",
-    "t": 2.002,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.482,
-    "d": 0.2
-   },
-   {
-    "mot": "chapitre.",
-    "t": 2.602,
-    "d": 0.2
-   },
-   {
-    "mot": "Nous",
-    "t": 3.782,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 3.862,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 4.222,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.362,
-    "d": 0.2
-   },
-   {
-    "mot": "foi",
-    "t": 4.502,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 4.722,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 4.942,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.162,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 5.542,
-    "d": 0.2
-   },
-   {
-    "mot": "vit.",
-    "t": 5.702,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    144471
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.02,
-  "entendu": "Dans la leçon 5, nous finirons ce chapitre, nous verrons que la foi se dit et se vit."
- },
- {
-  "id": "t18p4",
-  "scene": 18,
+  "id": "t21p4",
+  "scene": 21,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

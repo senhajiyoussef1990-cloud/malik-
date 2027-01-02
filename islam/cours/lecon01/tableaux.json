@@ -2,25 +2,19 @@
  "numero": 1,
  "titre": "Pourquoi apprendre sa religion, et comment",
  "plan": [
-  "Le livre que nous suivons",
-  "La place du savoir",
+  "Notre livre et son auteur",
+  "Merci à Dieu",
   "Ce que l'on va apprendre",
-  "Pratique : le salut",
+  "Apprendre dès l'enfance",
   "Révision"
  ],
- "recitations": [
-  {
-   "apres": "t10p1",
-   "verset": "096001-096005",
-   "silence": 1.2
-  }
- ],
+ "recitations": [],
  "phon": {
   "ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ": "Ibnou Abî Zayd al-Qayrawânî",
   "الأَلْسِنَة": "al-alsina",
   "الجَوَارِح": "al-jawârih",
+  "الحَمْدُ لِلَّهِ الَّذِي ابْتَدَأَ الإِنْسَانَ بِنِعْمَتِهِ": "al-hamdou li-Llâhi lladhî btada’a l-insâna bi-ni‘matih",
   "الرِّسَالَة": "ar-Risâla",
-  "السَّلَامُ عَلَيْكُم": "as-salâmou ‘alaykoum",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "السُّنَّة": "as-sounna",
   "القَيْرَوَان": "al-Qayrawân",
@@ -33,20 +27,14 @@
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "سُنَّة": "sounna",
   "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "salla Llâhou ‘alayhi wa sallam",
-  "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا": "talabou l-‘ilmi farîdatoun ‘âmmatoun yahmilouhâ man qâma bihâ",
   "عَلَيْهِ السَّلَام": "‘alayhi s-salâm",
-  "عِلْم": "‘ilm",
   "مَالِك": "Mâlik",
   "مَالِكُ بْنُ أَنَس": "Mâlikou bnou Anas",
   "مُحَمَّد": "Mouhammad",
+  "وَأَنَّ تَعْلِيمَ الشَّيْءِ فِي الصِّغَرِ كَالنَّقْشِ فِي الحَجَرِ": "wa anna ta‘lîma ch-chay’i fi s-sighari ka-n-naqchi fi l-hajar",
   "وَاجِب": "wâjib",
   "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ": "wa ‘lam anna khayra l-qouloûbi aw‘âhâ li l-khayr",
-  "وَالعِلْمُ أَفْضَلُ الأَعْمَالِ": "wa l-‘ilmou afdalou l-a‘mâl",
-  "وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا": "wa l-‘ilmou dalîloun ila l-khayrâti wa qâ’idoun ilayhâ",
-  "وَرَدُّ السَّلَامِ وَاجِبٌ وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا": "wa raddou s-salâmi wâjib, wa l-ibtidâ’ou bihi sounnatoun mouraghghaboun fîhâ",
-  "وَعَلَيْكُمُ السَّلَام": "wa ‘alaykoumou s-salâm",
-  "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "wa ‘alaykoumou s-salâmou wa rahmatou Llâhi wa barakâtouh",
-  "ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ۝١ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ۝٢ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ۝٣ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ۝٤ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ۝٥": "Iqra’ bismi rabbika lladhî khalaq. Khalaqa l-insâna min ‘alaq. Iqra’ wa rabbouka l-akram. Alladhî ‘allama bi l-qalam. ‘Allama l-insâna mâ lam ya‘lam."
+  "وَقَدْ جَاءَ أَنْ يُؤْمَرُوا بِالصَّلَاةِ لِسَبْعِ سِنِينَ": "wa qad jâ’a an you’marou bi-s-salâti li-sab‘i sinîn"
  },
  "tableaux": [
   {
@@ -167,161 +155,48 @@
    "s": "Formules employées dans le texte arabe de la رِسَالَة"
   },
   {
-   "p": 1,
-   "h": "Deux mots à connaître",
+   "p": 2,
+   "h": "« Louange à Dieu »",
    "e": [
     {
-     "t": "lig",
+     "t": "cit",
      "q": 1,
-     "a": "الوَاجِب",
-     "f": "L'obligation",
-     "s": "Ce que l'on doit faire"
+     "a": "الحَمْدُ لِلَّهِ الَّذِي ابْتَدَأَ الإِنْسَانَ بِنِعْمَتِهِ",
+     "f": "« Louange à Dieu qui a créé l'homme par un effet de Sa grâce »"
     },
     {
-     "t": "lig",
-     "q": 2,
-     "a": "السُّنَّة",
-     "f": "La sunna",
-     "s": "Ce que faisait le Prophète, et que l'on suit"
+     "t": "pt",
+     "q": 3,
+     "x": "« qui a appris à l'homme ce qu'il ne savait pas »"
     }
    ],
-   "s": "رِسَالَة, introduction de l'auteur, p. 10-11. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 1,
-   "h": "1. L'obligation",
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "الوَاجِب",
-     "f": "« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »"
-    }
-   ],
-   "s": "Note du livre, p. 10. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 1,
-   "h": "2. La sunna",
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "السُّنَّة",
-     "f": "« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »"
-    }
-   ],
-   "s": "Note du livre, p. 11. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 1,
-   "h": "Pour bien retenir",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "وَاجِب",
-     "f": "Répondre au salut",
-     "s": "C'est obligatoire"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "سُنَّة",
-     "f": "Saluer le premier",
-     "s": "C'est une sunna"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 43, p. 130"
+   "s": "رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 2,
-   "h": "Le savoir, dans le Coran",
+   "h": "Ceux qui ont cru",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 1,
-     "a": "ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ۝١ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ۝٢ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ۝٣ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ۝٤ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ۝٥",
-     "f": "« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
-     "qf": 2
-    }
-   ],
-   "s": "Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah"
-  },
-  {
-   "p": 2,
-   "h": "« La plus méritoire des œuvres »",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالعِلْمُ أَفْضَلُ الأَعْمَالِ",
-     "f": "« S'adonner à la science est la plus méritoire des œuvres. »"
+     "x": "« ils ont appris ce qu'il leur a enseigné »"
     },
     {
-     "t": "cit",
+     "t": "pt",
      "q": 2,
-     "a": "وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا",
-     "f": "« La science est un guide qui conduit au bien. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 45, p. 137. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Quelle science ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "f": "« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. »"
+     "x": "« ils se sont arrêtés aux limites qu'il leur a imposées »"
     },
     {
-     "t": "cit",
-     "q": 2,
-     "f": "Bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. »"
+     "t": "pt",
+     "q": 3,
+     "x": "« ils se sont contentés de ce qu'il leur a permis »"
     }
    ],
-   "s": "رِسَالَة, chapitre 45, p. 136-137. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Est-ce une obligation ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا",
-     "f": "« La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres… »"
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "f": "« …sauf en ce qui concerne les connaissances indispensables à tout fidèle. »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 121. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Le mot à retenir",
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "عِلْم",
-     "f": "la science, le savoir"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "Mot tiré des passages lus"
+   "s": "رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "La demande faite à l'auteur",
+   "h": "Trois choses à apprendre",
    "e": [
     {
      "t": "tri",
@@ -349,25 +224,128 @@
   },
   {
    "p": 3,
-   "h": "Une image de l'auteur",
+   "h": "Deux mots à connaître",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الوَاجِب",
+     "f": "L'obligation",
+     "s": "Ce que l'on doit faire"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "السُّنَّة",
+     "f": "La sunna",
+     "s": "Ce que faisait le Prophète, et que l'on suit"
+    }
+   ],
+   "s": "رِسَالَة, introduction de l'auteur, p. 10-11. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "1. L'obligation",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "الوَاجِب",
+     "f": "« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »"
+    }
+   ],
+   "s": "Note du livre, p. 10. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "2. La sunna",
+   "e": [
+    {
+     "t": "mot",
+     "q": 0,
+     "a": "السُّنَّة",
+     "f": "« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »"
+    }
+   ],
+   "s": "Note du livre, p. 11. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Les deux mots à retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 0,
+     "a": "وَاجِب",
+     "f": "obligatoire",
+     "s": "On doit le faire"
+    },
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "سُنَّة",
+     "f": "sunna",
+     "s": "On suit l'exemple du Prophète"
+    },
+    {
+     "t": "rep",
+     "q": 0
+    }
+   ],
+   "s": "Mots tirés du passage lu, رِسَالَة, introduction"
+  },
+  {
+   "p": 4,
+   "h": "Le meilleur des cœurs",
    "e": [
     {
      "t": "cit",
      "q": 1,
      "a": "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ",
-     "f": "« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. »"
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "f": "« Ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »"
+     "f": "« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu »"
     }
    ],
    "s": "رِسَالَة, introduction de l'auteur, p. 11. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
-   "h": "L'ordre du livre",
+   "p": 4,
+   "h": "Une gravure dans la pierre",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَأَنَّ تَعْلِيمَ الشَّيْءِ فِي الصِّغَرِ<br>كَالنَّقْشِ فِي الحَجَرِ",
+     "f": "« ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre »"
+    }
+   ],
+   "s": "رِسَالَة, introduction de l'auteur, p. 11. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "À sept ans",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَقَدْ جَاءَ أَنْ يُؤْمَرُوا بِالصَّلَاةِ لِسَبْعِ سِنِينَ",
+     "f": "« on doit leur ordonner de prier dès l'âge de sept ans »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« il convient qu'ils soient instruits avant leur puberté des obligations que Dieu impose »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« afin que, devenus pubères, ces choses soient profondément ancrées dans leurs cœurs »"
+    }
+   ],
+   "s": "رِسَالَة, introduction de l'auteur, p. 11-12. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Chapitre par chapitre",
    "e": [
     {
      "t": "pt",
@@ -392,96 +370,10 @@
     {
      "t": "pt",
      "q": 5,
-     "x": "Chapitres 41 à 45 : le comportement de tous les jours"
+     "x": "Chapitres 29 à 45 : la famille, l'argent, la justice, la vie de tous les jours"
     }
    ],
-   "s": "رِسَالَة, table des matières, p. 141-144. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Deux règles",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا",
-     "f": "« Répondre au salut est d'obligation divine », et l'adresser le premier est une sunna recommandée."
-    }
-   ],
-   "s": "رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »"
-  },
-  {
-   "p": 4,
-   "h": "Saluer",
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "السَّلَامُ عَلَيْكُم",
-     "f": "« Que le salut soit sur vous »"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Répondre",
-   "e": [
-    {
-     "t": "mot",
-     "q": 0,
-     "a": "وَعَلَيْكُمُ السَّلَام",
-     "f": "« Et sur vous le salut »"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "La réponse la plus complète",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "وَعَلَيْكُمُ السَّلَامُ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions »"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Qui salue le premier ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "« L'homme monté doit saluer le piéton »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "« Le piéton doit saluer celui qui est assis »"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Dans un groupe, le salut d'une seule personne suffit pour tous"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, introduction, p. 12, et table des matières, p. 141-144. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -505,11 +397,11 @@
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Saluer, répondre : lequel est obligatoire ?",
-     "y": "Répondre"
+     "x": "Que veut dire le mot الوَاجِب ?",
+     "y": "L'obligation"
     }
    ],
-   "s": "Réponses : رِسَالَة, p. 10 et 130"
+   "s": "Réponses : رِسَالَة, introduction, p. 10-11"
   },
   {
    "p": 5,
@@ -518,12 +410,12 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Répéter le mot عِلْم"
+     "x": "Répéter les mots الوَاجِب et السُّنَّة"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Répéter le salut et sa réponse"
+     "x": "Retenir leur différence"
     },
     {
      "t": "suite",

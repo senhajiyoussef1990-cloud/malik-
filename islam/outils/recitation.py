@@ -9,7 +9,7 @@ LECTEUR = "Aaqib Azeez"; D = Path(__file__).resolve().parents[1] / "cours/recita
 # passage : début et fin, en secondes, dans le fichier de la sourate entière
 PLACES = {"004103": (3608.5, 3640.9), "014027": (807.7, 832.0), "021025": (417.1, 439.6), "033040": (1180.3, 1206.9), "050016": (207.6, 224.3),
           "084007-084009": (53.2, 77.4), "001002-001007": (13.3, 58.2), "097001-097005": (7.4, 52.0), "113001-113005": (7.1, 38.4), "114001-114006": (6.3, 43.2),
-          "096001-096005": (7.1, 37.3), "099007-099008": (51.2, 70.6), "112001-112004": (7.4, 25.1)}
+          "096001-096005": (7.1, 37.3), "099007-099008": (51.2, 70.6), "099007": (51.2, 60.5), "112001-112004": (7.4, 25.1)}
 def lire(f, hz): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ar", str(hz), "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout, np.float32)
 def verset(code, _=None):
     f = D / f"{code}.flac"

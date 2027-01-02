@@ -15,43 +15,43 @@
   "id": "t01p0",
   "scene": 1,
   "texte": "Aujourd'hui, nous commençons par le plus important : la foi.",
-  "silence": 0.5
+  "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.",
+  "texte": "À la fin de cette leçon, tu sauras ce que le musulman croit au sujet de Dieu.",
   "silence": 0.9
  },
  {
   "id": "t02p0",
   "scene": 2,
-  "texte": "D'abord, un petit rappel. Deux questions sur la leçon précédente.",
+  "texte": "D'abord, deux questions sur la leçon précédente.",
   "silence": 0.5
  },
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Que veut dire le mot عِلْم ?",
+  "texte": "Que veut dire le mot السُّنَّة ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "C'est la science, le savoir.",
+  "texte": "C'est ce que faisait le Prophète, et que nous suivons.",
   "silence": 0.8
  },
  {
   "id": "t02p3",
   "scene": 2,
-  "texte": "Saluer le premier, est-ce une obligation, ou une سُنَّة ?",
+  "texte": "Et quelles sont les trois sortes de choses à apprendre ?",
   "silence": 4.0
  },
  {
   "id": "t02p4",
   "scene": 2,
-  "texte": "C'est une سُنَّة. Ce qui est obligatoire, c'est de répondre.",
-  "silence": 0.9
+  "texte": "Ce que l'on dit, ce que l'on croit, et ce que l'on fait.",
+  "silence": 0.8
  },
  {
   "id": "t03p0",
@@ -141,7 +141,7 @@
   "id": "t05p1",
   "scene": 5,
   "texte": "Il y a un seul Dieu. Il n'y en a pas d'autre.",
-  "silence": 0.7
+  "silence": 0.6
  },
  {
   "id": "t05p2",
@@ -159,13 +159,13 @@
   "id": "t06p1",
   "scene": 6,
   "texte": "Personne n'est son égal.",
-  "silence": 0.5
+  "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
   "texte": "Il n'a pas d'enfant, pas de parents, pas d'épouse. Et personne n'est Dieu avec lui.",
-  "silence": 0.7
+  "silence": 0.6
  },
  {
   "id": "t06p3",
@@ -207,7 +207,7 @@
   "id": "t08p1",
   "scene": 8,
   "texte": "Depuis toujours. Il n'a pas de commencement, et il n'a pas de fin.",
-  "silence": 0.7
+  "silence": 0.6
  },
  {
   "id": "t08p2",
@@ -219,7 +219,7 @@
   "id": "t09p0",
   "scene": 9,
   "texte": "Le mot de cette leçon est وَاحِد. Il veut dire : un, unique.",
-  "silence": 0.8
+  "silence": 0.6
  },
  {
   "id": "t09p1",
@@ -243,7 +243,7 @@
   "id": "t10p1",
   "scene": 10,
   "texte": "Regarde le ciel, la mer, la vie autour de toi. Ce sont des signes de Dieu. Réfléchir à ses signes, oui.",
-  "silence": 0.7
+  "silence": 0.6
  },
  {
   "id": "t10p2",
@@ -254,140 +254,104 @@
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Imagine une grande forêt, et une seule feuille qui tombe d'un arbre. Qui le sait ?",
-  "silence": 0.7
+  "texte": "Son Trône s'étend sur les cieux et sur la terre.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Dieu le sait. Aucune feuille ne tombe sans qu'il la connaisse.",
-  "silence": 0.7
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Il sait tout, même les plus petites choses.",
+  "texte": "Il les garde, et cela ne le fatigue jamais.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Il sait aussi ce que tu portes en toi. Écoute ce verset de la sourate cinquante.",
-  "silence": 0.9
+  "texte": "Comment connaître Dieu, alors ? Par ses noms. En voici trois.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. »",
-  "silence": 1
+  "texte": "القَدِير. Le Tout-Puissant.",
+  "silence": 0.8
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.",
+  "texte": "السَّمِيع. L'Entendant.",
+  "silence": 0.8
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "البَصِير. Le Voyant.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Comment connaître Dieu, alors ? Par ses noms. Ce sont les noms les plus beaux. En voici trois.",
+  "texte": "Dieu est sur son Trône. Et par sa science, il est partout : rien ne lui échappe.",
   "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "السَّمِيع. L'Entendant.",
-  "silence": 0.8
+  "texte": "Mais comment est-il sur son Trône ?",
+  "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "البَصِير. Le Voyant.",
-  "silence": 0.8
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "القَدِير. Le Tout-Puissant.",
+  "texte": "On ne cherche pas à l'imaginer. On y croit, tout simplement.",
   "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Cinquième partie : la pratique. Le cœur croit en un seul Dieu. Que dit la langue ?",
-  "silence": 0.5
+  "texte": "Il sait aussi ce que tu portes en toi. Écoute ce verset de la sourate cinquante.",
+  "silence": 0.9
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 0.8
+  "texte": "En voici le sens : « Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire. »",
+  "silence": 1
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Cette phrase a deux moitiés. La première : il n'y a pas de divinité.",
-  "silence": 0.5
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "La seconde : sauf Dieu.",
-  "silence": 0.5
- },
- {
-  "id": "t14p4",
-  "scene": 14,
-  "texte": "Donc, il n'y a d'autre divinité que Dieu.",
+  "texte": "La veine jugulaire, c'est celle du cou. Rien de ce que tu penses ne lui échappe.",
   "silence": 0.9
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Quand entend-on cette phrase ? À plusieurs moments de la vie du musulman.",
-  "silence": 0.4
+  "texte": "Imagine une grande forêt, et une seule feuille qui tombe d'un arbre. Qui le sait ?",
+  "silence": 0.6
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "Elle termine l'appel à la prière.",
-  "silence": 0.5
+  "texte": "Dieu le sait. Aucune feuille ne tombe sans qu'il la connaisse.",
+  "silence": 0.6
  },
  {
   "id": "t15p2",
   "scene": 15,
-  "texte": "Elle est recommandée après les prières, à la fin des formules de louange.",
-  "silence": 0.5
- },
- {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "Et on la dit auprès de celui qui va mourir, pour la lui rappeler.",
+  "texte": "Il sait tout, même les plus petites choses.",
   "silence": 0.9
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écouter.",
+  "texte": "À Dieu appartiennent les noms les plus beaux.",
   "silence": 0.6
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "À toi. Répète : لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 4.5
- },
- {
-  "id": "t16p2",
-  "scene": 16,
-  "texte": "Encore une fois : لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 4.5
- },
- {
-  "id": "t16p3",
-  "scene": 16,
-  "texte": "Une dernière fois : لَا إِلَٰهَ إِلَّا اللَّهُ.",
-  "silence": 4.5
+  "texte": "Ces noms, personne ne les a inventés. Il les a depuis toujours.",
+  "silence": 0.9
  },
  {
   "id": "t17p0",
@@ -423,13 +387,13 @@
   "id": "t17p5",
   "scene": 17,
   "texte": "Troisième question. Peut-on comprendre comment Dieu est en lui-même ?",
-  "silence": 5.0
+  "silence": 4.0
  },
  {
   "id": "t17p6",
   "scene": 17,
   "texte": "Non. Mais on réfléchit à ses signes.",
-  "silence": 0.9
+  "silence": 0.8
  },
  {
   "id": "t18p0",
@@ -440,8 +404,8 @@
  {
   "id": "t18p1",
   "scene": 18,
-  "texte": "Répète la phrase que tu viens d'apprendre, en pensant à son sens.",
-  "silence": 0.5
+  "texte": "Répète le mot وَاحِد, en pensant à son sens.",
+  "silence": 0.6
  },
  {
   "id": "t18p2",
@@ -452,7 +416,7 @@
  {
   "id": "t18p3",
   "scene": 18,
-  "texte": "Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés.",
+  "texte": "Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu, le destin et les prophètes.",
   "silence": 0.6
  },
  {

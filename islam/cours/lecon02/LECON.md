@@ -6,16 +6,16 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette deuxième leçon.
 
-Aujourd'hui, nous commençons par le plus important : la foi. À la fin de cette leçon, tu connaîtras la phrase qui résume cette foi, et tu sauras la dire en arabe.
+Aujourd'hui, nous commençons par le plus important : la foi. À la fin de cette leçon, tu sauras ce que le musulman croit au sujet de Dieu.
 
 
 ### 1. Rappel
 
 **Rappel de la leçon 1**
 
-D'abord, un petit rappel. Deux questions sur la leçon précédente. Que veut dire le mot عِلْم ? [silence 4 s] C'est la science, le savoir. Saluer le premier, est-ce une obligation, ou une سُنَّة ? [silence 4 s] C'est une سُنَّة. Ce qui est obligatoire, c'est de répondre.
+D'abord, deux questions sur la leçon précédente. Que veut dire le mot السُّنَّة ? [silence 4 s] C'est ce que faisait le Prophète, et que nous suivons. Et quelles sont les trois sortes de choses à apprendre ? [silence 4 s] Ce que l'on dit, ce que l'on croit, et ce que l'on fait.
 
-*Source : رِسَالَة, chapitre 43, p. 130, pour la seconde réponse*
+*Source : رِسَالَة, introduction, p. 10-11*
 
 
 ### 2. Le cœur et la langue
@@ -74,11 +74,23 @@ Quatrième partie. Que peut-on savoir de Dieu ? Regarde le ciel, la mer, la vie 
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
-**Il sait tout**
+**Il garde les cieux et la terre**
 
-Imagine une grande forêt, et une seule feuille qui tombe d'un arbre. Qui le sait ? Dieu le sait. Aucune feuille ne tombe sans qu'il la connaisse. Il sait tout, même les plus petites choses.
+Son Trône s'étend sur les cieux et sur la terre. Il les garde, et cela ne le fatigue jamais.
 
-*Source : رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
+
+**Il entend et il voit**
+
+Comment connaître Dieu, alors ? Par ses noms. En voici trois. القَدِير. Le Tout-Puissant. السَّمِيع. L'Entendant. البَصِير. Le Voyant.
+
+*Source : رِسَالَة, chapitre 1, p. 13-14. Trad. L. Bercher, revue par M. Zawi*
+
+**Sur son Trône, et il sait tout**
+
+Dieu est sur son Trône. Et par sa science, il est partout : rien ne lui échappe. Mais comment est-il sur son Trône ? On ne cherche pas à l'imaginer. On y croit, tout simplement.
+
+*Source : رِسَالَة, chapitre 1, p. 14, et note 4. Trad. L. Bercher, revue par M. Zawi*
 
 **Il sait ce que chacun porte en lui**
 
@@ -86,42 +98,30 @@ Il sait aussi ce que tu portes en toi. Écoute ce verset de la sourate cinquante
 
 *Source : Coran, sourate 50, verset 16. Trad. M. Hamidullah. Cité en note, رِسَالَة, p. 14*
 
+**Une seule feuille**
+
+Imagine une grande forêt, et une seule feuille qui tombe d'un arbre. Qui le sait ? Dieu le sait. Aucune feuille ne tombe sans qu'il la connaisse. Il sait tout, même les plus petites choses.
+
+*Source : رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi*
+
 **Les noms les plus beaux**
 
-Comment connaître Dieu, alors ? Par ses noms. Ce sont les noms les plus beaux. En voici trois. السَّمِيع. L'Entendant. البَصِير. Le Voyant. القَدِير. Le Tout-Puissant.
+À Dieu appartiennent les noms les plus beaux. Ces noms, personne ne les a inventés. Il les a depuis toujours.
 
-*Source : رِسَالَة, chapitre 1, p. 13-14. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Pratique et révision
-
-**La phrase qui résume tout**
-
-Cinquième partie : la pratique. Le cœur croit en un seul Dieu. Que dit la langue ? لَا إِلَٰهَ إِلَّا اللَّهُ. Cette phrase a deux moitiés. La première : il n'y a pas de divinité. La seconde : sauf Dieu. Donc, il n'y a d'autre divinité que Dieu.
-
-*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
-
-**Quand la dit-on ?**
-
-Quand entend-on cette phrase ? À plusieurs moments de la vie du musulman. Elle termine l'appel à la prière. Elle est recommandée après les prières, à la fin des formules de louange. Et on la dit auprès de celui qui va mourir, pour la lui rappeler.
-
-*Source : رِسَالَة. Trad. L. Bercher, revue par M. Zawi*
-
-**Apprends-la**
-
-Apprenons à la prononcer. Si tu es ici par curiosité, tu peux simplement écouter. À toi. Répète : لَا إِلَٰهَ إِلَّا اللَّهُ. [silence 4.5 s] Encore une fois : لَا إِلَٰهَ إِلَّا اللَّهُ. [silence 4.5 s] Une dernière fois : لَا إِلَٰهَ إِلَّا اللَّهُ. [silence 4.5 s]
-
-*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
+### 5. Révision
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Dieu a-t-il un égal ou un associé ? [silence 4 s] Non. Ni égal ni associé. Deuxième question. Que veut dire le mot وَاحِد ? [silence 4 s] Un, unique. Troisième question. Peut-on comprendre comment Dieu est en lui-même ? [silence 5 s] Non. Mais on réfléchit à ses signes.
+Terminons par trois questions. Première question. Dieu a-t-il un égal ou un associé ? [silence 4 s] Non. Ni égal ni associé. Deuxième question. Que veut dire le mot وَاحِد ? [silence 4 s] Un, unique. Troisième question. Peut-on comprendre comment Dieu est en lui-même ? [silence 4 s] Non. Mais on réfléchit à ses signes.
 
 *Source : Réponses : رِسَالَة, chapitre 1, p. 13*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'apprendre, en pensant à son sens. Et réécoute la sourate cent douze, plusieurs fois. Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu et ses envoyés. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète le mot وَاحِد, en pensant à son sens. Et réécoute la sourate cent douze, plusieurs fois. Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu, le destin et les prophètes. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 15-17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -129,6 +129,15 @@ Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'app
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
+
+**Risâla, chapitre 1**
+> الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ
+> أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ
+> وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ
+> لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ
+> يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ
+> وَهُوَ فِي كُلِّ مَكَانٍ بِعِلْمِهِ
+> لَمْ يَزَلْ بِجَمِيعِ صِفَاتِهِ وَأَسْمَائِهِ
 
 **Coran 112:1**
 > قُلۡ هُوَ ٱللَّهُ أَحَدٌ
@@ -148,23 +157,11 @@ Pour la prochaine fois, voici ton travail. Répète la phrase que tu viens d'app
 **Coran 42:11**
 > لَيۡسَ كَمِثۡلِهِۦ شَيۡءٞ
 
-**Risâla, chapitre 1**
-> الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ
-> أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ
-> وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ
-> لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ
-> يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ
-> القَدِيرُ السَّمِيعُ البَصِيرُ
-
-**Risâla, chapitres 9, 10 et 20**
-> لَا إِلَٰهَ إِلَّا اللَّهُ
 
 ## À demander au relecteur
 
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- La phrase de l'unicité est dite par un vrai lecteur, Muhammad Jumah (OpenDua, CC BY). Sa lecture convient-elle à un cours malikite ?
-- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?
-- Le chapitre dit aussi que Dieu « est sur Son Trône ». Les savants malikites expliquent cette phrase de plusieurs façons : la leçon n'en parle pas. Faut-il l'aborder, et comment ?
-- « Personne ne partage sa divinité », « on écarte tout le reste, on affirme Dieu seul » : ces explications courtes sont de nous. Conviennent-elles ?
-- « Percer ce qu'il est en lui-même » pour مَائِيَّةِ ذَاتِهِ : la formule convient-elle ?
-- La leçon fait répéter la formule de l'unicité, et dit aux curieux qu'ils peuvent simplement écouter. Faut-il ajouter une précision sur la conversion ?
+- **À vérifier en priorité** : « Dieu est sur son Trône ». Le livre ajoute بِذَاتِهِ, que la traduction rend par « Glorieux par Son essence même » et que les savants malikites ont beaucoup commenté. La leçon dit seulement « sur son Trône », et que l'on n'imagine pas le comment (note 4, p. 14). Convient-il ?
+- Les six articles de la foi et la sourate 112 viennent des notes de la page 13.
+- Le nom كُرْسِيّ est traduit par « Trône » dans le livre (note 6, p. 13). Faut-il faire la différence ?
+- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
+- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

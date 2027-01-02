@@ -4,13 +4,13 @@
  "plan": [
   "Rappel",
   "Qu'est-ce que la foi ?",
-  "L'intention",
-  "Ce que croit le musulman",
-  "Pratique : chaque jour"
+  "La vie après la mort",
+  "Les anges et les compagnons",
+  "Suivre et réviser"
  ],
  "recitations": [
   {
-   "apres": "t09p0",
+   "apres": "t11p0",
    "verset": "014027",
    "silence": 1.2
   }
@@ -19,26 +19,26 @@
   "أَبُو بَكْرٍ": "Aboû Bakr",
   "إِخْلَاصٌ بِالقَلْبِ": "ikhlâsoun bi l-qalb",
   "التَّوْبَة": "at-tawba",
-  "الحَمْدُ لِلَّهِ": "al-hamdou li-Llâh",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
-  "بِسْمِ اللَّهِ": "bismi Llâh",
   "ثُمَّ عَلِيٌّ": "thoumma ‘Alî",
   "ثُمَّ عُثْمَانُ": "thoumma ‘Outhmân",
   "ثُمَّ عُمَرُ": "thoumma ‘Oumar",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "سُنَّة": "sounna",
   "عَلِيٌّ": "‘Alî",
   "عَمَلٌ بِالجَوَارِحِ": "‘amaloun bi l-jawârih",
   "عُثْمَانُ": "‘Outhmân",
   "عُمَرُ": "‘Oumar",
   "قَوْلٌ بِاللِّسَانِ": "qawloun bi l-lisân",
-  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
   "نِيَّة": "niyya",
+  "وَأَنَّ المُؤْمِنِينَ يُفْتَنُونَ فِي قُبُورِهِمْ وَيُسْأَلُونَ": "wa anna l-mou’minîna youftanoûna fî qouboûrihim wa yous’aloûn",
   "وَأَنَّ عَلَى العِبَادِ حَفَظَةً يَكْتُبُونَ أَعْمَالَهُمْ": "wa anna ‘ala l-‘ibâdi hafadhatan yaktouboûna a‘mâlahoum",
   "وَأَنَّهُ لَا يَكْفُرُ أَحَدٌ بِذَنْبٍ مِنْ أَهْلِ القِبْلَةِ": "wa annahou lâ yakfourou ahadoun bi-dhanbin min ahli l-qibla",
+  "وَالطَّاعَةُ لِأَئِمَّةِ المُسْلِمِينَ مِنْ وُلَاةِ أُمُورِهِمْ وَعُلَمَائِهِمْ": "wa t-tâ‘atou li-a’immati l-mouslimîna min woulâti oumoûrihim wa ‘oulamâ’ihim",
+  "وَتَرْكُ المِرَاءِ وَالجِدَالِ فِي الدِّينِ": "wa tarkou l-mirâ’i wa l-jidâli fi d-dîn",
   "وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ": "wa lâ qawloun wa ‘amaloun illâ bi-niyya",
-  "يَرْحَمُكَ اللَّهُ": "yarhamouka Llâh",
   "يَزِيدُ بِزِيَادَةِ الأَعْمَالِ وَيَنْقُصُ بِنَقْصِهَا": "yazîdou bi-ziyâdati l-a‘mâl, wa yanqousou bi-naqsihâ",
   "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّـٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ ۝٢٧": "Youthabbitou Llâhou lladhîna âmanoû bi l-qawli th-thâbiti fi l-hayâti d-dounyâ wa fi l-âkhira, wa youdillou Llâhou dh-dhâlimîn, wa yaf‘alou Llâhou mâ yachâ’."
  },
@@ -85,7 +85,7 @@
      "y": "Les actions des hommes"
     }
    ],
-   "s": "رِسَالَة, chapitre 41, p. 126, et chapitre 1, p. 19"
+   "s": "رِسَالَة, chapitre 1, p. 17 et 19"
   },
   {
    "p": 2,
@@ -129,20 +129,25 @@
    "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
-   "h": "Pas d'acte sans intention",
+   "p": 2,
+   "h": "L'un ne va pas sans l'autre",
    "e": [
     {
      "t": "cit",
-     "q": 1,
+     "q": 0,
      "a": "وَلَا قَوْلٌ وَعَمَلٌ إِلَّا بِنِيَّةٍ",
      "f": "« aucune parole et aucun acte ne valent que par l'intention »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« paroles, actes et intentions ne valent que si elles sont conformes à la Sunna »"
     }
    ],
    "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
+   "p": 2,
    "h": "Une parole du Prophète",
    "e": [
     {
@@ -155,7 +160,7 @@
    "s": "Hadith rapporté par al-Boukhari et Mouslim, cité en note, رِسَالَة, p. 20"
   },
   {
-   "p": 3,
+   "p": 2,
    "h": "Le mot à retenir",
    "e": [
     {
@@ -172,7 +177,7 @@
    "s": "Mot tiré du passage lu, رِسَالَة, chapitre 1"
   },
   {
-   "p": 4,
+   "p": 2,
    "h": "La faute n'efface pas la foi",
    "e": [
     {
@@ -185,7 +190,47 @@
    "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
+   "p": 3,
+   "h": "Où vont les âmes ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« les martyrs sont vivants auprès de leur Seigneur »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« les âmes des croyants fidèles demeurent et sont dans la béatitude »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« les âmes des réprouvés sont tourmentées jusqu'au jour de la résurrection »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Les questions de la tombe",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَأَنَّ المُؤْمِنِينَ يُفْتَنُونَ فِي قُبُورِهِمْ وَيُسْأَلُونَ",
+     "f": "« les croyants seront mis à l'épreuve dans leurs tombeaux et subiront un interrogatoire »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« au sujet de Dieu, de la religion et du prophète »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 20, et note 8. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
    "h": "La parole ferme",
    "e": [
     {
@@ -196,7 +241,7 @@
      "qf": 1
     }
    ],
-   "s": "Coran, sourate 14, verset 27. Trad. M. Hamidullah. Cité dans la رِسَالَة, p. 20-21"
+   "s": "Coran, sourate 14, verset 27. Trad. M. Hamidullah. Cité dans la رِسَالَة, p. 20-21, et note 2"
   },
   {
    "p": 4,
@@ -207,6 +252,23 @@
      "q": 1,
      "a": "وَأَنَّ عَلَى العِبَادِ حَفَظَةً<br>يَكْتُبُونَ أَعْمَالَهُمْ",
      "f": "« toutes créatures ont des gardiens qui enregistrent leurs actions »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« l'ange de la mort prend possession des âmes par l'ordre de son Seigneur »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 21. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La meilleure génération",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« la meilleure génération est celle qui a vu le Messager de Dieu et a cru en lui, puis celle qui l'a suivie, puis encore la suivante »"
     }
    ],
    "s": "رِسَالَة, chapitre 1, p. 21. Trad. L. Bercher, revue par M. Zawi"
@@ -248,62 +310,39 @@
   },
   {
    "p": 5,
-   "h": "Avant de manger ou de boire",
+   "h": "Obéir et suivre",
    "e": [
     {
-     "t": "mot",
+     "t": "cit",
      "q": 1,
-     "a": "بِسْمِ اللَّهِ",
-     "f": "« au nom de Dieu »"
+     "a": "وَالطَّاعَةُ لِأَئِمَّةِ المُسْلِمِينَ<br>مِنْ وُلَاةِ أُمُورِهِمْ وَعُلَمَائِهِمْ",
+     "f": "« tant à ceux qui sont chargés de les gouverner qu'à leurs savants »"
     },
     {
-     "t": "rep",
-     "q": 2
+     "t": "pt",
+     "q": 2,
+     "x": "« tant qu'il ne lui est pas ordonné de commettre un péché »"
     }
    ],
-   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)"
+   "s": "رِسَالَة, chapitre 1, p. 21, et note 5. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
-   "h": "Après avoir mangé",
+   "h": "Ne pas se disputer",
    "e": [
     {
-     "t": "mot",
-     "q": 1,
-     "a": "الحَمْدُ لِلَّهِ",
-     "f": "« Louange à Dieu »"
-    },
-    {
-     "t": "rep",
-     "q": 2
-    }
-   ],
-   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Quand quelqu'un éternue",
-   "e": [
-    {
-     "t": "lig",
+     "t": "cit",
      "q": 0,
-     "a": "الحَمْدُ لِلَّهِ",
-     "f": "« Louange à Dieu »",
-     "s": "Dit par celui qui éternue"
+     "a": "وَتَرْكُ المِرَاءِ وَالجِدَالِ فِي الدِّينِ",
+     "f": "« on doit éviter les disputes de mauvaise foi »"
     },
     {
-     "t": "lig",
+     "t": "pt",
      "q": 1,
-     "a": "يَرْحَمُكَ اللَّهُ",
-     "f": "« Dieu te fasse miséricorde ! »",
-     "s": "Répondu par celui qui l'entend"
-    },
-    {
-     "t": "rep",
-     "q": 2
+     "x": "« l'on doit s'abstenir des innovations des novateurs »"
     }
    ],
-   "s": "رِسَالَة, chapitre 45, p. 135. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)"
+   "s": "رِسَالَة, chapitre 1, p. 21. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -327,11 +366,11 @@
      "t": "qu",
      "q": 5,
      "r": 6,
-     "x": "Que dit-on avant de manger ?",
-     "y": "بِسْمِ اللَّهِ"
+     "x": "Une faute fait-elle sortir de l'islam ?",
+     "y": "Non"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 1, p. 20, et chapitre 42, p. 129"
+   "s": "Réponses : رِسَالَة, chapitre 1, p. 20-21"
   },
   {
    "p": 5,
@@ -340,12 +379,12 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Dire بِسْمِ اللَّهِ avant chaque repas, et الحَمْدُ لِلَّهِ après"
+     "x": "Retenir le mot نِيَّة"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Retenir le mot نِيَّة"
+     "x": "Avant une bonne action, penser à son intention"
     },
     {
      "t": "suite",

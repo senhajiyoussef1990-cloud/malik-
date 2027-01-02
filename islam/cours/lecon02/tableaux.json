@@ -6,7 +6,7 @@
   "Le cœur et la langue",
   "Dieu est unique",
   "Ce que l'on sait de lui",
-  "Pratique et révision"
+  "Révision"
  ],
  "recitations": [
   {
@@ -15,31 +15,29 @@
    "silence": 1.2
   },
   {
-   "apres": "t12p0",
+   "apres": "t14p0",
    "verset": "050016",
    "silence": 1.2
   }
  ],
  "phon": {
   "أَنَّ اللَّهَ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ غَيْرُهُ": "anna Llâha ilâhoun wâhidoun lâ ilâha ghayrouh",
-  "إِلَّا اللَّهُ": "illa Llâh",
   "الإِيمَانُ بِالقَلْبِ وَالنُّطْقُ بِاللِّسَانِ": "al-îmânou bi l-qalbi wa n-noutqou bi l-lisân",
   "البَصِير": "al-Basîr",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "السَّمِيع": "as-Samî‘",
+  "السُّنَّة": "as-sounna",
   "القَدِير": "al-Qadîr",
   "اللَّه": "Allâh",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "سُنَّة": "sounna",
-  "عِلْم": "‘ilm",
   "قُلۡ هُوَ ٱللَّهُ أَحَدٌ ۝١ ٱللَّهُ ٱلصَّمَدُ ۝٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ۝٤": "Qoul houwa Llâhou ahad. Allâhou s-samad. Lam yalid wa lam yoûlad. Wa lam yakoun lahou koufouwan ahad.",
-  "لَا إِلَٰهَ": "lâ ilâha",
-  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
+  "لَمْ يَزَلْ بِجَمِيعِ صِفَاتِهِ وَأَسْمَائِهِ": "lam yazal bi-jamî‘i sifâtihi wa asmâ’ih",
   "لَيْسَ لِأَوَّلِيَّتِهِ ابْتِدَاءٌ وَلَا لِآخِرِيَّتِهِ انْقِضَاءٌ": "laysa li-awwaliyyatihi btidâ’, wa lâ li-âkhiriyyatihi nqidâ’",
   "وَاحِد": "wâhid",
   "وَلَا شَبِيهَ لَهُ وَلَا نَظِيرَ لَهُ وَلَا وَلَدَ لَهُ وَلَا وَالِدَ لَهُ وَلَا صَاحِبَةَ لَهُ وَلَا شَرِيكَ لَهُ": "wa lâ chabîha lah, wa lâ nadhîra lah, wa lâ walada lah, wa lâ wâlida lah, wa lâ sâhibata lah, wa lâ charîka lah",
   "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ۝١٦": "Wa laqad khalaqna l-insâna wa na‘lamou mâ touwaswisou bihi nafsouh, wa nahnou aqrabou ilayhi min habli l-warîd.",
+  "وَهُوَ فِي كُلِّ مَكَانٍ بِعِلْمِهِ": "wa houwa fî koulli makânin bi-‘ilmih",
   "يَعْتَبِرُ المُتَفَكِّرُونَ بِآيَاتِهِ وَلَا يَتَفَكَّرُونَ فِي مَائِيَّةِ ذَاتِهِ": "ya‘tabirou l-moutafakkiroûna bi-âyâtih, wa lâ yatafakkaroûna fî mâ’iyyati dhâtih"
  },
  "tableaux": [
@@ -74,18 +72,18 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Que veut dire le mot عِلْم ?",
-     "y": "La science, le savoir"
+     "x": "Que veut dire le mot السُّنَّة ?",
+     "y": "L'exemple du Prophète, que l'on suit"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Saluer le premier : obligation ou sunna ?",
-     "y": "Une sunna"
+     "x": "Quelles sont les trois sortes de choses à apprendre ?",
+     "y": "Ce que l'on dit, ce que l'on croit, ce que l'on fait"
     }
    ],
-   "s": "رِسَالَة, chapitre 43, p. 130, pour la seconde réponse"
+   "s": "رِسَالَة, introduction, p. 10-11"
   },
   {
    "p": 2,
@@ -232,15 +230,61 @@
   },
   {
    "p": 4,
-   "h": "Il sait tout",
+   "h": "Il garde les cieux et la terre",
    "e": [
     {
      "t": "cit",
-     "q": 1,
-     "f": "« Aucune feuille ne tombe sans qu'il la connaisse. »"
+     "q": 0,
+     "f": "« Son Trône s'étend sur les Cieux et sur la Terre et Il n'a point de peine à les conserver »"
     }
    ],
-   "s": "رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Il entend et il voit",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "القَدِير",
+     "f": "Le Tout-Puissant",
+     "s": "Il peut tout"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "السَّمِيع",
+     "f": "L'Entendant",
+     "s": "Il entend"
+    },
+    {
+     "t": "lig",
+     "q": 3,
+     "a": "البَصِير",
+     "f": "Le Voyant",
+     "s": "Il voit"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 13-14. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Sur son Trône, et il sait tout",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَهُوَ فِي كُلِّ مَكَانٍ بِعِلْمِهِ",
+     "f": "« il est sur Son Trône », « il est en tous lieux avec Sa science »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« on ne doit pas spéculer sur la modalité de cet établissement. On doit juste y croire. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 14, et note 4. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
@@ -258,91 +302,28 @@
   },
   {
    "p": 4,
+   "h": "Une seule feuille",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« Aucune feuille ne tombe sans qu'il la connaisse. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
    "h": "Les noms les plus beaux",
    "e": [
     {
-     "t": "lig",
-     "q": 1,
-     "a": "السَّمِيع",
-     "f": "L'Entendant",
-     "s": "Il entend"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "البَصِير",
-     "f": "Le Voyant",
-     "s": "Il voit"
-    },
-    {
-     "t": "lig",
-     "q": 3,
-     "a": "القَدِير",
-     "f": "Le Tout-Puissant",
-     "s": "Il peut tout"
+     "t": "cit",
+     "q": 0,
+     "a": "لَمْ يَزَلْ بِجَمِيعِ صِفَاتِهِ وَأَسْمَائِهِ",
+     "f": "« à Lui appartiennent les noms les plus beaux » ; « il n'a jamais cessé d'être avec tous ses attributs et tous ses noms »"
     }
    ],
-   "s": "رِسَالَة, chapitre 1, p. 13-14. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La phrase qui résume tout",
-   "e": [
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "لَا إِلَٰهَ",
-     "f": "Il n'y a pas de divinité",
-     "s": "Première moitié : on écarte tout le reste"
-    },
-    {
-     "t": "lig",
-     "q": 3,
-     "a": "إِلَّا اللَّهُ",
-     "f": "sauf Dieu",
-     "s": "Seconde moitié : on affirme Dieu seul"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Quand la dit-on ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "À la fin de l'appel à la prière (chapitre 9, p. 32)"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Après les prières, à la fin des formules de louange (chapitre 10, p. 36)"
-    },
-    {
-     "t": "pt",
-     "q": 3,
-     "x": "Auprès de celui qui va mourir (chapitre 20, p. 50)"
-    }
-   ],
-   "s": "رِسَالَة. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Apprends-la",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "لَا إِلَٰهَ إِلَّا اللَّهُ",
-     "f": "« Il n'y a d'autre divinité que Dieu »"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 1, p. 14. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -379,7 +360,7 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Répéter لَا إِلَٰهَ إِلَّا اللَّهُ et son sens"
+     "x": "Répéter le mot وَاحِد"
     },
     {
      "t": "pt",
@@ -390,7 +371,7 @@
      "t": "suite",
      "q": 3,
      "n": "Leçon 3",
-     "x": "Suite du chapitre 1 : la parole de Dieu et ses envoyés"
+     "x": "Suite du chapitre 1 : la parole de Dieu, le destin et les prophètes"
     }
    ],
    "s": "رِسَالَة, chapitre 1, p. 15-17. Trad. L. Bercher, revue par M. Zawi"

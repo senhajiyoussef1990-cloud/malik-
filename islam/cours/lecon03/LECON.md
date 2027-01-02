@@ -1,4 +1,4 @@
-# Leçon 3 : La parole de Dieu et ses envoyés
+# Leçon 3 : Sa parole, le destin et les prophètes
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
@@ -6,23 +6,23 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette troisième leçon.
 
-اللَّه, سُبْحَانَهُ وَتَعَالَى, a parlé aux hommes. Mais comment ? C'est ce que nous allons découvrir aujourd'hui. À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.
+Nous continuons à découvrir اللَّه, سُبْحَانَهُ وَتَعَالَى. Aujourd'hui, nous parlons de sa parole, du destin et des prophètes.
 
 
 ### 1. Rappel
 
 **Rappel de la leçon 2**
 
-D'abord, deux questions sur la leçon précédente. Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ? [silence 4 s] Il n'y a d'autre divinité que Dieu. Et à combien de choses faut-il croire ? [silence 4 s] Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.
+D'abord, deux questions sur la leçon précédente. Que veut dire le mot وَاحِد ? [silence 4 s] Un, unique. Et à combien de choses faut-il croire ? [silence 4 s] Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination.
 
-*Source : رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13*
+*Source : رِسَالَة, chapitre 1, p. 13*
 
 
-### 2. La parole de Dieu
+### 2. Dieu parle
 
-**Dieu parle**
+**Dieu a parlé à Moïse**
 
-Deuxième partie : la parole de Dieu. Dieu a-t-il déjà parlé à un homme ? Oui. Il a parlé à Moïse, que la paix soit sur lui. Moïse est un prophète, c'est-à-dire un homme envoyé par Dieu.
+Deuxième partie : la parole de Dieu. Dieu a-t-il déjà parlé à un homme ? Oui. Il a parlé à Moïse, que la paix soit sur lui. Moïse est un prophète, c'est-à-dire un homme envoyé par Dieu. Dieu s'est aussi montré à une montagne. Et la montagne s'est écroulée, devant sa grandeur.
 
 *Source : رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi*
 
@@ -32,26 +32,35 @@ Et le Coran ? Voici ce qu'il faut croire. C'est la parole de Dieu. Le ciel, la t
 
 *Source : رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi*
 
-**À quoi sert ce Livre ?**
 
-À quoi sert ce Livre ? Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître. Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.
+### 3. Le destin
 
-*Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
+**Le bien et le mal, le doux et l'amer**
+
+Troisième partie : le destin. Dans la vie, il y a des jours doux, et des jours amers. Le musulman croit que tout cela, c'est Dieu qui l'a décidé : le bien et le mal, le doux et l'amer.
+
+*Source : رِسَالَة, chapitre 1, p. 15-16. Trad. L. Bercher, revue par M. Zawi*
+
+**Il sait avant**
+
+Dieu connaît chaque chose avant qu'elle arrive. Nos paroles, nos actes : il les connaissait déjà, et il les avait décidés.
+
+*Source : رِسَالَة, chapitre 1, p. 16. Trad. L. Bercher, revue par M. Zawi*
+
+**Celui qu'il guide**
+
+Par sa grâce, Dieu guide qui il veut, et il l'aide. Et dans sa justice, il égare qui il veut. Rien n'arrive dans son royaume sans qu'il le veuille. Et personne ne peut se passer de lui.
+
+*Source : رِسَالَة, chapitre 1, p. 16. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Les envoyés
+### 4. Les prophètes
 
 **Pourquoi des envoyés ?**
 
-Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ? Pour que les hommes connaissent son message, et qu'ils en soient responsables. Quand le message est arrivé, personne ne peut plus dire : je ne savais pas.
+Quatrième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ? Pour que les hommes connaissent son message, et qu'ils en soient responsables. Quand le message est arrivé, personne ne peut plus dire : je ne savais pas.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
-
-**Un même message**
-
-Et quel était leur message ? Le Coran répond dans la sourate vingt et un. Écoute, en suivant le texte à l'écran. [Coran 21:25, récité par Aaqib Azeez] En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. » C'est exactement ce que nous avons appris dans la leçon deux. Tous les envoyés ont apporté le même message : un seul Dieu.
-
-*Source : Coran, sourate 21, verset 25. Trad. M. Hamidullah*
 
 **Le mot à retenir**
 
@@ -59,12 +68,9 @@ Le mot de cette leçon est رَسُول. Il veut dire : envoyé, messager. Écou
 
 *Source : Mot tiré du passage lu, رِسَالَة, chapitre 1*
 
-
-### 4. Le dernier Prophète
-
 **Le dernier des prophètes**
 
-Quatrième partie. Qui est le dernier de ces envoyés ? C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète. Tu te souviens de cette prière ? On l'ajoute toujours après son nom. Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.
+Qui est le dernier de ces envoyés ? C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète. Tu te souviens de cette prière ? On l'ajoute toujours après son nom. Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
@@ -80,78 +86,50 @@ Quelle est la mission du Prophète ? Dieu l'a envoyé annoncer une bonne nouvell
 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
+**Le Livre qu'il a reçu**
 
-### 5. La shahada
+À quoi sert ce Livre ? Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître. Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.
 
-**Le Messager de Dieu**
+*Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
-Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète. أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois. رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول. La seconde moitié veut donc dire : je témoigne que مُحَمَّد est le Messager de Dieu.
 
-*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
-
-**La première moitié**
-
-Apprenons-la pas à pas. Si tu es ici par curiosité, tu peux simplement écouter. D'abord, la première moitié. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ. [silence 5 s]
-
-*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
-
-**La seconde moitié**
-
-Puis la seconde moitié. Répète. وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 6 s]
-
-*Source : رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi*
-
-**La shahada complète**
-
-Maintenant, les deux moitiés ensemble. Écoute, puis répète. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 9 s] Encore une fois. أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. [silence 9 s]
-
-*Source : رِسَالَة, chapitre 9, p. 32. Voix : iSurrender (CC BY-SA)*
-
-**Où l'entend-on ?**
-
-Tu retrouveras ces mots tous les jours. D'abord, dans l'appel à la prière. Ce sont les deux mêmes témoignages. Ensuite, dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. La forme y est plus longue. Nous l'apprendrons avec la prière. Pour l'instant, retiens la forme courte.
-
-*Source : رِسَالَة. Trad. L. Bercher, revue par M. Zawi*
+### 5. Révision
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Le Coran est-il la parole d'un homme ? [silence 4 s] Non. C'est la parole de Dieu. Deuxième question. Que veut dire le mot رَسُول ? [silence 4 s] Envoyé, messager. Troisième question. Après مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, y a-t-il un nouveau prophète ? [silence 4 s] Non. Il est le dernier.
+Terminons par trois questions. Première question. Le Coran est-il la parole d'un homme ? [silence 4 s] Non. C'est la parole de Dieu. Deuxième question. Que veut dire le mot رَسُول ? [silence 4 s] Envoyé, messager. Troisième question. Y a-t-il un prophète après مُحَمَّد ? [silence 4 s] Non. Il est le dernier.
 
-*Source : Réponses : رِسَالَة, chapitre 1, p. 15 et 17*
+*Source : Réponses : رِسَالَة, chapitre 1, p. 15-17*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète la شَهَادَة, moitié par moitié, puis en entier. Et retiens le mot رَسُول. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète le mot رَسُول. Et réécoute le verset de la sourate trente-trois. Dans la leçon quatre, nous parlerons du Jour Dernier. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 1, p. 17-19. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 1, p. 17-20. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Coran 21:25**
-> وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ
+**Risâla, chapitre 1**
+> كَلَّمَ مُوسَى بِكَلَامِهِ
+> وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ
+> وَالإِيمَانُ بِالقَدَرِ خَيْرِهِ وَشَرِّهِ حُلْوِهِ وَمُرِّهِ
+> عَلِمَ كُلَّ شَيْءٍ قَبْلَ كَوْنِهِ
+> البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ
+> ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ
+> وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ
 
 **Coran 33:40**
 > مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا
 
-**Risâla, chapitre 1**
-> كَلَّمَ مُوسَى بِكَلَامِهِ
-> وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ
-> وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ
-> البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ
-> ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ
-
-**Risâla, chapitre 9**
-> أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ
-> أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
 
 ## À demander au relecteur
 
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- La shahada est donnée dans sa forme courte, avec les mots de l'appel à la prière (chapitre 9, p. 32) ; le « et » (وَ) entre les deux moitiés n'est pas dans ce passage du livre. La forme longue du tachahhoud est seulement annoncée. Cela convient-il ?
-- La leçon ne dit pas que prononcer la shahada avec foi fait entrer dans l'islam, ni comment se passe une conversion. Faut-il l'ajouter, et avec quels mots ?
-- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?
-- « Personne ne peut plus dire : je ne savais pas », « il transmet le message de Dieu » : ces explications courtes sont de nous. Conviennent-elles ?
-- « Le ciel, la terre, les hommes ont été créés. La parole de Dieu, non » : cette explication du Coran incréé convient-elle à des débutants ?
+- **À vérifier en priorité** : le destin. « Nos paroles, nos actes : il les avait décidés », « il égare qui il veut » : ce sont les mots du livre. Faut-il ajouter que l'homme reste responsable de ses choix ?
+- « Dieu s'est aussi montré à une montagne » : la traduction dit « il s'est manifesté au Mont ». Convient-il ?
+- Le verset 33:40 vient de la note 3 de la page 17.
+- La carte et la lampe sont des comparaisons de nous ; « un lumineux flambeau » est dans le livre.
+- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
+- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

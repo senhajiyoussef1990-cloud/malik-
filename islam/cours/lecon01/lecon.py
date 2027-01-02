@@ -1,9 +1,9 @@
-# Leçon 1. Règle : tout le contenu vient d'un livre cité, avec la page. Le professeur ne fait que lire, relier et faire répéter.
-# Chaque tableau : p = partie du plan ; e = éléments à l'écran (q = numéro de la phrase qui les fait apparaître) ; d = ce qui est dit, puis le silence.
-# Les versets sont affichés, jamais récités par la voix de synthèse.
+# Leçon 1. Suit le livre passage après passage, dans son ordre, sans rien prendre plus loin. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
+from communs import *
+neuf()
 NUMERO, TITRE = 1, "Pourquoi apprendre sa religion, et comment"
-PLAN = ["Le livre que nous suivons", "La place du savoir", "Ce que l'on va apprendre", "Pratique : le salut", "Révision"]
-B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
+PLAN = ["Notre livre et son auteur", "Merci à Dieu", "Ce que l'on va apprendre", "Apprendre dès l'enfance", "Révision"]
+I = "رِسَالَة, introduction de l'auteur, p. %s. " + B
 T = [
 dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue sur la chaîne")], d=[
  ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
@@ -18,7 +18,7 @@ dict(p=0, h="Tu es au bon endroit", e=[
  ("Ici, on apprend l'islam depuis le début, pas à pas. Tu n'as besoin de rien savoir avant. Nous suivons l'islam sunnite, selon l'école malikite.", 0.5),
  ("À chaque leçon, je t'explique une chose avec des mots simples, puis on s'entraîne ensemble.", 0.8)]),
 dict(p=0, e=[dict(t="titre", q=0, n="Leçon 1", x="Pourquoi apprendre<br>sa religion, et comment", s="Lecture guidée de la رِسَالَة d'Ibn Abî Zayd al-Qayrawânî")], d=[
- ("Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.", .9)]),
+ ("Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous lisons ses premières pages.", .9)]),
 dict(p=1, h="L'auteur", e=[
  dict(t="lig", q=0, a="ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ", f="Son nom", s="Né vers 922, mort en 996 (an 386 du calendrier musulman)"),
  dict(t="lig", q=1, a="القَيْرَوَان", f="Sa ville", s="Au dixième siècle, l'un des foyers du monde islamique"),
@@ -46,185 +46,83 @@ dict(p=1, h="Deux marques de respect", e=[
  ("Avant de continuer, voici deux marques de respect. Quand on dit اللَّه, on ajoute : سُبْحَانَهُ وَتَعَالَى. C'est-à-dire : gloire à lui, le Très-Haut.", 0.7),
  ("Quand on dit مُحَمَّد, on ajoute : صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. C'est-à-dire : que Dieu le bénisse et lui accorde le salut.", 0.7),
  ("On entend aussi une formule plus courte : عَلَيْهِ السَّلَام. Que la paix soit sur lui.", 0.7),
- ("Tu entendras ces mots dans nos leçons.", 0.9)]),
-dict(p=1, h="Deux mots à connaître", e=[
- dict(t="lig", q=1, a="الوَاجِب", f="L'obligation", s="Ce que l'on doit faire"),
- dict(t="lig", q=2, a="السُّنَّة", f="La sunna", s="Ce que faisait le Prophète, et que l'on suit")],
- s="رِسَالَة, introduction de l'auteur, p. 10-11. "+B, d=[
- ("Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons.", 0.5),
- ("Le premier est الوَاجِب, l'obligation.", 0.5),
- ("Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.", 0.9)]),
-dict(p=1, h="1. L'obligation", e=[
- dict(t="mot", q=0, a="الوَاجِب", f="« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »")],
- s="Note du livre, p. 10. "+B, d=[
- ("الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.", 0.7),
- ("Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé.", 0.7),
- ("Par exemple, les cinq prières de chaque jour.", 0.9)]),
-dict(p=1, h="2. La sunna", e=[
- dict(t="mot", q=0, a="السُّنَّة", f="« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »")],
- s="Note du livre, p. 11. "+B, d=[
- ("La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire.", 0.7),
- ("Alors, nous le faisons aussi, pour suivre son exemple.", 0.9)]),
-dict(p=1, h="Pour bien retenir", e=[
- dict(t="lig", q=1, a="وَاجِب", f="Répondre au salut", s="C'est obligatoire"),
- dict(t="lig", q=2, a="سُنَّة", f="Saluer le premier", s="C'est une sunna")],
- s="رِسَالَة, chapitre 43, p. 130", d=[
- ("Prenons un exemple, que nous verrons à la fin de cette leçon : le salut.", .5),
- ("Répondre au salut, c'est obligatoire.", .5),
- ("Saluer le premier, c'est une سُنَّة.", .7),
- ("Dans chaque leçon, je te dirai donc si un geste est obligatoire, ou si c'est une سُنَّة.", .9)]),
-dict(p=2, h="Le savoir, dans le Coran", e=[
- dict(t="cit", q=1, a="ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ۝١ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ۝٢ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ۝٣ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ۝٤ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ۝٥", f="« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »", qf=2)],
- s="Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah", d=[
- ("Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu.", 0.5),
- ("Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran.", 0.9),
- ("@096001-096005", 1.2),
- ("En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »", 1),
- ("Retiens ceci : c'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui a appris à l'homme ce qu'il ne savait pas.", 0.9)]),
-dict(p=2, h="« La plus méritoire des œuvres »", e=[
- dict(t="cit", q=1, a="وَالعِلْمُ أَفْضَلُ الأَعْمَالِ", f="« S'adonner à la science est la plus méritoire des œuvres. »"),
- dict(t="cit", q=2, a="وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا", f="« La science est un guide qui conduit au bien. »")],
- s="رِسَالَة, chapitre 45, p. 137. "+B, d=[
- ("Est-ce qu'apprendre, cela compte vraiment ?", 0.6),
- ("Oui. Apprendre, c'est la meilleure des actions !", 0.7),
- ("Pourquoi ? Parce que le savoir est un guide. Il te conduit vers le bien.", 0.9)]),
-dict(p=2, h="Quelle science ?", e=[
- dict(t="cit", q=1, f="« La meilleure des sciences, la plus méritoire, est celle qui rapproche le plus de Dieu, c'est celle de la religion de Dieu et de ses préceptes. »"),
- dict(t="cit", q=2, f="Bien le comprendre, puis « s'appliquer à l'observer et à le mettre en pratique. »")],
- s="رِسَالَة, chapitre 45, p. 136-137. "+B, d=[
- ("Mais apprendre quoi ?", 0.5),
- ("Le plus beau savoir, c'est celui qui te rapproche de Dieu : connaître sa religion, et ce qu'il nous demande.", 0.7),
- ("Et comment faire ? D'abord, on comprend. Ensuite, on met en pratique. C'est ce que nous ferons ici.", 0.9)]),
-dict(p=2, h="Est-ce une obligation ?", e=[
- dict(t="cit", q=1, a="طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا", f="« La recherche de la science est une obligation d'institution divine de caractère général. Ceux qui la remplissent en déchargent les autres… »"),
- dict(t="cit", q=2, f="« …sauf en ce qui concerne les connaissances indispensables à tout fidèle. »")],
- s="رِسَالَة, chapitre 40, p. 121. "+B, d=[
- ("Est-ce que tout le monde doit apprendre ?", 0.6),
- ("Devenir un grand savant, non. Quand certains le font, les autres n'y sont plus obligés.", 0.7),
- ("Mais il y a des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre.", 0.9)]),
-dict(p=2, h="Le mot à retenir", e=[
- dict(t="mot", q=0, a="عِلْم", f="la science, le savoir"), dict(t="rep", q=1)],
- s="Mot tiré des passages lus", d=[
- ("Voici le mot à retenir : عِلْم. C'est la science, le savoir.", 0.8),
- ("Écoute, puis répète : عِلْم.", 3),
- ("Encore une fois : عِلْم.", 3)]),
-dict(p=3, h="La demande faite à l'auteur", e=[
- dict(t="tri", q=0, m=[("الأَلْسِنَة", "« ce que les langues<br>doivent prononcer »", 1), ("القُلُوب", "« ce que les cœurs<br>doivent croire »", 2), ("الجَوَارِح", "« ce que les membres<br>doivent faire »", 3)])],
- s="رِسَالَة, introduction de l'auteur, p. 10. "+B, d=[
- ("Troisième partie : qu'allons-nous apprendre ? Il y a trois sortes de choses.", 0.5),
- ("La première, c'est ce que dit ta langue.", 0.5),
- ("La deuxième, c'est ce que croit ton cœur : la foi.", 0.5),
- ("La troisième, c'est ce que fait ton corps. Par exemple, la prière.", 0.7),
- ("Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre.", 0.9)]),
-dict(p=3, h="Une image de l'auteur", e=[
- dict(t="cit", q=1, a="وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ", f="« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu. »"),
- dict(t="cit", q=2, f="« Ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre. »")],
- s="رِسَالَة, introduction de l'auteur, p. 11. "+B, d=[
- ("Sais-tu quel est le meilleur des cœurs ?", 0.6),
- ("C'est celui qui contient le plus de bien. Alors, remplis le tien !", 0.7),
- ("Et les enfants ? Ce qu'on apprend quand on est petit, c'est comme une gravure dans la pierre : cela ne s'efface pas.", 0.9)]),
-dict(p=3, h="L'ordre du livre", e=[
- dict(t="pt", q=1, x="Chapitre 1 : ce que la bouche exprime et ce que le cœur croit"),
- dict(t="pt", q=2, x="Chapitres 2 à 7 : la purification"),
- dict(t="pt", q=3, x="Chapitres 8 à 22 : la prière"),
- dict(t="pt", q=4, x="Chapitres 23 à 28 : le jeûne, l'aumône obligatoire, le pèlerinage"),
- dict(t="pt", q=5, x="Chapitres 41 à 45 : le comportement de tous les jours")],
- s="رِسَالَة, table des matières, p. 141-144. "+B, d=[
- ("Voici maintenant l'ordre de nos leçons.", 0.4),
- ("D'abord la foi : ce que la bouche exprime et ce que le cœur croit.", 0.4),
- ("Ensuite, la purification : comment se laver avant de prier.", 0.4),
- ("Puis la prière, geste par geste.", 0.4),
- ("Puis le jeûne, l'aumône obligatoire, c'est-à-dire ce que l'on donne aux pauvres, et le pèlerinage.", 0.4),
- ("Et plus loin, la vie de tous les jours : la politesse, la nourriture et le salut.", 0.6),
- ("Justement, prenons tout de suite un point pratique.", 0.8)]),
-dict(p=4, h="Deux règles", e=[
- dict(t="cit", q=1, a="وَرَدُّ السَّلَامِ وَاجِبٌ<br>وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا", f="« Répondre au salut est d'obligation divine », et l'adresser le premier est une sunna recommandée.")],
- s="رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »", d=[
- ("Quatrième partie : la pratique. Nous apprenons le salut.", 0.5),
- ("Quand tu rencontres quelqu'un, sois le premier à saluer. C'est une سُنَّة recommandée.", 0.7),
- ("Et si c'est lui qui te salue ? Là, tu dois répondre. C'est obligatoire.", 0.9)]),
-dict(p=4, h="Saluer", e=[
- dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُم", f="« Que le salut soit sur vous »"), dict(t="rep", q=1)],
- s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
- ("Voici comment saluer : السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous.", 0.8),
- ("À toi. Répète : السَّلَامُ عَلَيْكُم.", 4),
- ("Encore une fois : السَّلَامُ عَلَيْكُم.", 4)]),
-dict(p=4, h="Répondre", e=[
- dict(t="mot", q=0, a="وَعَلَيْكُمُ السَّلَام", f="« Et sur vous le salut »"), dict(t="rep", q=1)],
- s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
- ("Et l'on répond : وَعَلَيْكُمُ السَّلَام. C'est-à-dire : et sur vous le salut.", 0.8),
- ("À toi. Répète : وَعَلَيْكُمُ السَّلَام.", 4),
- ("Encore une fois : وَعَلَيْكُمُ السَّلَام.", 4)]),
-dict(p=4, h="La réponse la plus complète", e=[
- dict(t="mot", q=1, a="وَعَلَيْكُمُ السَّلَامُ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="« Et sur vous le salut, la miséricorde de Dieu et ses bénédictions »"), dict(t="rep", q=3)],
- s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
- ("Tu veux donner une réponse encore plus belle ? Voici la plus complète.", 0.5),
- ("وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 0.8),
- ("Cela veut dire : et sur vous le salut, la miséricorde de Dieu et ses bénédictions. La miséricorde de Dieu, c'est sa grande bonté.", 0.7),
- ("À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 6)]),
-dict(p=4, h="Qui salue le premier ?", e=[
- dict(t="pt", q=1, x="« L'homme monté doit saluer le piéton »"),
- dict(t="pt", q=2, x="« Le piéton doit saluer celui qui est assis »"),
- dict(t="pt", q=3, x="Dans un groupe, le salut d'une seule personne suffit pour tous")],
- s="رِسَالَة, chapitre 43, p. 130. "+B, d=[
- ("Mais qui doit saluer le premier ?", 0.5),
- ("Celui qui est sur une monture, un cheval par exemple, salue celui qui marche.", 0.5),
- ("Celui qui marche salue celui qui est assis.", 0.5),
- ("Et dans un groupe, si une seule personne salue, cela suffit pour tout le groupe. Il en va de même pour la réponse.", 0.9)]),
-dict(p=5, h="Vérifions", e=[
- dict(t="qu", q=1, r=2, x="Quel livre étudions-nous ?", y="الرِّسَالَة"),
- dict(t="qu", q=3, r=4, x="Quelles sont les trois parties de ce que l'on apprend ?", y="La langue, le cœur, les membres"),
- dict(t="qu", q=5, r=6, x="Saluer, répondre : lequel est obligatoire ?", y="Répondre")],
- s="Réponses : رِسَالَة, p. 10 et 130", d=[
- ("Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre.", .6),
- ("Première question. Quel livre étudions-nous ?", 4.0), ("La réponse : الرِّسَالَة.", .8),
- ("Deuxième question. Quelles sont les trois parties de ce que l'on apprend ?", 5.0), ("La langue, le cœur et les membres.", .8),
- ("Troisième question. Saluer le premier ou répondre au salut : lequel est obligatoire ?", 5.0), ("C'est la réponse au salut.", .9)]),
-dict(p=5, h="Pour la prochaine fois", e=[
- dict(t="pt", q=1, x="Répéter le mot عِلْم"),
- dict(t="pt", q=2, x="Répéter le salut et sa réponse"),
- dict(t="suite", q=3, n="Leçon 2", x="Chapitre 1 : « Dieu est une divinité unique »")],
- s="رِسَالَة, chapitre 1, p. 13. "+B, d=[
- ("Pour la prochaine fois, voici ton travail.", .4),
- ("Répète le mot عِلْم, jusqu'à ce qu'il devienne familier.", .5),
- ("Et répète le salut, avec sa réponse.", .6),
- ("Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique.", .6),
- ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
-]
-# Contrôlé lettre pour lettre par outils/verifier_sources.py
-SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
-
-**Coran 96:1**
-> ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ
-
-**Coran 96:2**
-> خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ
-
-**Coran 96:3**
-> ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ
-
-**Coran 96:4**
-> ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ
-
-**Coran 96:5**
-> عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ
-
-**Risâla, chapitre 45**
-> وَالعِلْمُ أَفْضَلُ الأَعْمَالِ
-> وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا
-
-**Risâla, chapitre 40**
-> طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا
-
-**Risâla, introduction**
-> وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ
-
-**Risâla, chapitre 43**
-> وَرَدُّ السَّلَامِ وَاجِبٌ وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا
-> السَّلَامُ عَلَيْكُمْ وَيَقُولُ الرَّادُّ وَعَلَيْكُمُ السَّلَامُ
-> وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ'''
-RELECTEUR = '''- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- Les textes arabes en ligne n'ont pas de voyelles : nous les avons ajoutées pour la lecture. Sont-elles justes ?
-- Le texte français dit « le salam » ; nous écrivons « le salut » pour éviter la phonétique.
-- Le chapitre 43 dit aussi de ne pas saluer en premier les juifs et les chrétiens par cette formule. La leçon n'en parle pas : faut-il l'aborder, et comment ?
-- « Tout le monde n'a pas à devenir savant » : ce résumé du chapitre 40 convient-il ?'''
+ ("Tu entendras ces mots dans nos leçons.", 0.9)])] + [
+tb(2, "« Louange à Dieu »", I % 10, [
+ cit(1, "الحَمْدُ لِلَّهِ الَّذِي ابْتَدَأَ الإِنْسَانَ بِنِعْمَتِهِ", "al-hamdou li-Llâhi lladhî btada’a l-insâna bi-ni‘matih", "« Louange à Dieu qui a créé l'homme par un effet de Sa grâce »"),
+ pt(3, "« qui a appris à l'homme ce qu'il ne savait pas »")], [
+ "Deuxième partie. Par quoi commence-t-on ? Par un merci.",
+ f"Louange à {DIEU}. C'est lui qui a créé l'homme. Il l'a formé dans le ventre de sa mère.",
+ "Puis il l'a fait naître, et il lui a donné tout ce qu'il faut pour vivre.",
+ "Et il lui a appris ce qu'il ne savait pas."]),
+tb(2, "Ceux qui ont cru", I % 10, [
+ pt(1, "« ils ont appris ce qu'il leur a enseigné »"),
+ pt(2, "« ils se sont arrêtés aux limites qu'il leur a imposées »"),
+ pt(3, "« ils se sont contentés de ce qu'il leur a permis »")], [
+ "Que font les croyants ?",
+ "Ils apprennent ce que Dieu leur a enseigné.",
+ "Ils respectent les limites que Dieu a fixées.",
+ "Ce qui est permis leur suffit. Et ils laissent ce qui est interdit."]),
+tb(3, "Trois choses à apprendre", I % 10, [
+ dict(t="tri", q=0, m=[("الأَلْسِنَة", "« ce que les langues<br>doivent prononcer »", 1), ("القُلُوب", "« ce que les cœurs<br>doivent croire »", 2), ("الجَوَارِح", "« ce que les membres<br>doivent faire »", 3)])], [
+ "Troisième partie : qu'allons-nous apprendre ? Il y a trois sortes de choses.",
+ "La première, c'est ce que dit ta langue.",
+ "La deuxième, c'est ce que croit ton cœur : la foi.",
+ "La troisième, c'est ce que fait ton corps. Par exemple, la prière.",
+ "Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre."]),
+tb(3, "Deux mots à connaître", I % "10-11", [
+ lig(1, "الوَاجِب", None, "L'obligation", "Ce que l'on doit faire"),
+ lig(2, "السُّنَّة", None, "La sunna", "Ce que faisait le Prophète, et que l'on suit")], [
+ "Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons.",
+ "Le premier est الوَاجِب, l'obligation.",
+ "Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un."]),
+tb(3, "1. L'obligation", "Note du livre, p. 10. " + B, [
+ mot(0, "الوَاجِب", None, "« acte qui entraîne approbation quand on le fait<br>et désapprobation quand on s'en abstient »")], [
+ "الوَاجِب, c'est ce qui est obligatoire. Dieu nous le demande, dans le Coran, ou par la bouche de son Prophète.",
+ "Si on le fait, on est approuvé. Si on ne le fait pas, on est désapprouvé.",
+ "Par exemple, les cinq prières de chaque jour."]),
+tb(3, "2. La sunna", "Note du livre, p. 11. " + B, [
+ mot(0, "السُّنَّة", None, "« Un acte a le caractère de sunna quand, sans être wâjib,<br>il a été fait habituellement et publiquement<br>par le Prophète »")], [
+ "La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde, sans que ce soit obligatoire.",
+ "Alors, nous le faisons aussi, pour suivre son exemple."]),
+tb(3, "Les deux mots à retenir", "Mots tirés du passage lu, رِسَالَة, introduction", [
+ lig(0, "وَاجِب", None, "obligatoire", "On doit le faire"),
+ lig(1, "سُنَّة", None, "sunna", "On suit l'exemple du Prophète"), rep(0)], [
+ ("Écoute, puis répète : الوَاجِب.", 3.0), ("Et maintenant : السُّنَّة.", 3.0)]),
+tb(4, "Le meilleur des cœurs", I % 11, [
+ cit(1, "وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ", None, "« Sache que l'esprit le meilleur est celui qui a le plus de capacité pour recevoir la vertu »")], [
+ "Quatrième partie : apprendre. Sais-tu quel est le meilleur des cœurs ?",
+ "C'est celui qui contient le plus de bien. Alors, remplis le tien !"]),
+tb(4, "Une gravure dans la pierre", I % 11, [
+ cit(1, "وَأَنَّ تَعْلِيمَ الشَّيْءِ فِي الصِّغَرِ<br>كَالنَّقْشِ فِي الحَجَرِ", "wa anna ta‘lîma ch-chay’i fi s-sighari ka-n-naqchi fi l-hajar", "« ce qui est appris dans l'enfance est aussi durable que la gravure sur la pierre »")], [
+ "Quand faut-il commencer à apprendre ?",
+ "Dès l'enfance. Ce qu'on apprend quand on est petit, c'est comme une gravure dans la pierre : cela ne s'efface pas.",
+ "Et si tu commences plus tard ? Commence aujourd'hui. Ce cours est aussi fait pour les adultes."]),
+tb(4, "À sept ans", I % "11-12", [
+ cit(0, "وَقَدْ جَاءَ أَنْ يُؤْمَرُوا بِالصَّلَاةِ لِسَبْعِ سِنِينَ", "wa qad jâ’a an you’marou bi-s-salâti li-sab‘i sinîn", "« on doit leur ordonner de prier dès l'âge de sept ans »"),
+ pt(1, "« il convient qu'ils soient instruits avant leur puberté des obligations que Dieu impose »"),
+ pt(2, "« afin que, devenus pubères, ces choses soient profondément ancrées dans leurs cœurs »")], [
+ "À sept ans, on demande à l'enfant de prier, pour qu'il s'habitue.",
+ "La prière devient obligatoire pour lui quand il est pubère.",
+ "Ce jour-là, il la connaît déjà, et son cœur y est habitué."]),
+tb(4, "Chapitre par chapitre", "رِسَالَة, introduction, p. 12, et table des matières, p. 141-144. " + B, [
+ pt(1, "Chapitre 1 : ce que la bouche exprime et ce que le cœur croit"),
+ pt(2, "Chapitres 2 à 7 : la purification"),
+ pt(3, "Chapitres 8 à 22 : la prière"),
+ pt(4, "Chapitres 23 à 28 : le jeûne, l'aumône obligatoire, le pèlerinage"),
+ pt(5, "Chapitres 29 à 45 : la famille, l'argent, la justice, la vie de tous les jours")], [
+ "Voici maintenant l'ordre de nos leçons.",
+ "D'abord la foi : ce que la bouche exprime et ce que le cœur croit.",
+ "Ensuite, la purification : comment se laver avant de prier.",
+ "Puis la prière, geste par geste.",
+ "Puis le jeûne, l'aumône obligatoire, c'est-à-dire ce que l'on donne aux pauvres, et le pèlerinage.",
+ "Et plus loin, la famille, l'argent, la justice et la vie de tous les jours."])] + fin(1, 5, "رِسَالَة, introduction, p. 10-11", [
+ ("Quel livre étudions-nous ?", "الرِّسَالَة", "Quel livre étudions-nous ?", "La réponse : الرِّسَالَة."),
+ ("Quelles sont les trois parties de ce que l'on apprend ?", "La langue, le cœur, les membres", "Quelles sont les trois parties de ce que l'on apprend ?", "La langue, le cœur et les membres."),
+ ("Que veut dire le mot الوَاجِب ?", "L'obligation", "Que veut dire le mot الوَاجِب ?", "L'obligation : ce que l'on doit faire.")],
+ [("Répéter les mots الوَاجِب et السُّنَّة", "Répète les deux mots que tu viens d'apprendre."),
+  ("Retenir leur différence", "Et retiens bien la différence entre les deux.")],
+ ("Chapitre 1 : « Dieu est une divinité unique »", "Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique."), "رِسَالَة, chapitre 1, p. 13")
+SOURCES = sources("introduction de l'auteur")
+RELECTEUR = '''- **Décision du propriétaire** : le livre dit aussi de corriger l'enfant de dix ans qui ne prie pas, et de séparer les enfants au lit. La leçon ne le dit pas. Elle dit que la prière devient obligatoire à la puberté.
+- La biographie de l'auteur vient de l'avant-propos du traducteur, p. 6-7. Les deux marques de respect sont une demande du propriétaire.
+- « Les cinq prières » comme exemple d'obligation est de nous.''' + REGLES

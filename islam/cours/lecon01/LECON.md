@@ -10,10 +10,10 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 Si tu es curieux, si tu viens de te convertir, ou si tu veux tout simplement réapprendre ta religion, tu es au bon endroit. Ici, on apprend l'islam depuis le début, pas à pas. Tu n'as besoin de rien savoir avant. Nous suivons l'islam sunnite, selon l'école malikite. À chaque leçon, je t'explique une chose avec des mots simples, puis on s'entraîne ensemble.
 
-Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous apprenons à saluer.
+Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous lisons ses premières pages.
 
 
-### 1. Le livre que nous suivons
+### 1. Notre livre et son auteur
 
 **L'auteur**
 
@@ -33,6 +33,30 @@ Avant de continuer, voici deux marques de respect. Quand on dit اللَّه, on
 
 *Source : Formules employées dans le texte arabe de la رِسَالَة*
 
+
+### 2. Merci à Dieu
+
+**« Louange à Dieu »**
+
+Deuxième partie. Par quoi commence-t-on ? Par un merci. Louange à اللَّه, سُبْحَانَهُ وَتَعَالَى. C'est lui qui a créé l'homme. Il l'a formé dans le ventre de sa mère. Puis il l'a fait naître, et il lui a donné tout ce qu'il faut pour vivre. Et il lui a appris ce qu'il ne savait pas.
+
+*Source : رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi*
+
+**Ceux qui ont cru**
+
+Que font les croyants ? Ils apprennent ce que Dieu leur a enseigné. Ils respectent les limites que Dieu a fixées. Ce qui est permis leur suffit. Et ils laissent ce qui est interdit.
+
+*Source : رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 3. Ce que l'on va apprendre
+
+**Trois choses à apprendre**
+
+Troisième partie : qu'allons-nous apprendre ? Il y a trois sortes de choses. La première, c'est ce que dit ta langue. La deuxième, c'est ce que croit ton cœur : la foi. La troisième, c'est ce que fait ton corps. Par exemple, la prière. Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre.
+
+*Source : رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi*
+
 **Deux mots à connaître**
 
 Voici maintenant deux mots importants. Tu les entendras dans toutes nos leçons. Le premier est الوَاجِب, l'obligation. Le deuxième est السُّنَّة. Ce sont deux sortes d'actes. Voyons-les un par un.
@@ -51,111 +75,51 @@ La سُنَّة, c'est ce que le Prophète faisait souvent, devant tout le monde
 
 *Source : Note du livre, p. 11. Trad. L. Bercher, revue par M. Zawi*
 
-**Pour bien retenir**
+**Les deux mots à retenir**
 
-Prenons un exemple, que nous verrons à la fin de cette leçon : le salut. Répondre au salut, c'est obligatoire. Saluer le premier, c'est une سُنَّة. Dans chaque leçon, je te dirai donc si un geste est obligatoire, ou si c'est une سُنَّة.
+Écoute, puis répète : الوَاجِب. [silence 3 s] Et maintenant : السُّنَّة. [silence 3 s]
 
-*Source : رِسَالَة, chapitre 43, p. 130*
-
-
-### 2. La place du savoir
-
-**Le savoir, dans le Coran**
-
-Deuxième partie : pourquoi apprendre ? Commençons par le Coran. C'est la parole de Dieu. Une sourate, c'est un chapitre du Coran. Voici le début de la sourate quatre-vingt-seize. Écoute, en suivant le texte à l'écran. [Coran 96:1-5, récité par Aaqib Azeez] En voici le sens : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Noble, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. » Retiens ceci : c'est اللَّه, سُبْحَانَهُ وَتَعَالَى, qui a appris à l'homme ce qu'il ne savait pas.
-
-*Source : Coran, sourate 96, versets 1 à 5. Trad. M. Hamidullah*
-
-**« La plus méritoire des œuvres »**
-
-Est-ce qu'apprendre, cela compte vraiment ? Oui. Apprendre, c'est la meilleure des actions ! Pourquoi ? Parce que le savoir est un guide. Il te conduit vers le bien.
-
-*Source : رِسَالَة, chapitre 45, p. 137. Trad. L. Bercher, revue par M. Zawi*
-
-**Quelle science ?**
-
-Mais apprendre quoi ? Le plus beau savoir, c'est celui qui te rapproche de Dieu : connaître sa religion, et ce qu'il nous demande. Et comment faire ? D'abord, on comprend. Ensuite, on met en pratique. C'est ce que nous ferons ici.
-
-*Source : رِسَالَة, chapitre 45, p. 136-137. Trad. L. Bercher, revue par M. Zawi*
-
-**Est-ce une obligation ?**
-
-Est-ce que tout le monde doit apprendre ? Devenir un grand savant, non. Quand certains le font, les autres n'y sont plus obligés. Mais il y a des choses que chaque musulman doit savoir. Ce sont elles que nous allons apprendre.
-
-*Source : رِسَالَة, chapitre 40, p. 121. Trad. L. Bercher, revue par M. Zawi*
-
-**Le mot à retenir**
-
-Voici le mot à retenir : عِلْم. C'est la science, le savoir. Écoute, puis répète : عِلْم. [silence 3 s] Encore une fois : عِلْم. [silence 3 s]
-
-*Source : Mot tiré des passages lus*
+*Source : Mots tirés du passage lu, رِسَالَة, introduction*
 
 
-### 3. Ce que l'on va apprendre
+### 4. Apprendre dès l'enfance
 
-**La demande faite à l'auteur**
+**Le meilleur des cœurs**
 
-Troisième partie : qu'allons-nous apprendre ? Il y a trois sortes de choses. La première, c'est ce que dit ta langue. La deuxième, c'est ce que croit ton cœur : la foi. La troisième, c'est ce que fait ton corps. Par exemple, la prière. Ce que l'on dit, ce que l'on croit, ce que l'on fait. Voilà tout ce que nous allons apprendre.
-
-*Source : رِسَالَة, introduction de l'auteur, p. 10. Trad. L. Bercher, revue par M. Zawi*
-
-**Une image de l'auteur**
-
-Sais-tu quel est le meilleur des cœurs ? C'est celui qui contient le plus de bien. Alors, remplis le tien ! Et les enfants ? Ce qu'on apprend quand on est petit, c'est comme une gravure dans la pierre : cela ne s'efface pas.
+Quatrième partie : apprendre. Sais-tu quel est le meilleur des cœurs ? C'est celui qui contient le plus de bien. Alors, remplis le tien !
 
 *Source : رِسَالَة, introduction de l'auteur, p. 11. Trad. L. Bercher, revue par M. Zawi*
 
-**L'ordre du livre**
+**Une gravure dans la pierre**
 
-Voici maintenant l'ordre de nos leçons. D'abord la foi : ce que la bouche exprime et ce que le cœur croit. Ensuite, la purification : comment se laver avant de prier. Puis la prière, geste par geste. Puis le jeûne, l'aumône obligatoire, c'est-à-dire ce que l'on donne aux pauvres, et le pèlerinage. Et plus loin, la vie de tous les jours : la politesse, la nourriture et le salut. Justement, prenons tout de suite un point pratique.
+Quand faut-il commencer à apprendre ? Dès l'enfance. Ce qu'on apprend quand on est petit, c'est comme une gravure dans la pierre : cela ne s'efface pas. Et si tu commences plus tard ? Commence aujourd'hui. Ce cours est aussi fait pour les adultes.
 
-*Source : رِسَالَة, table des matières, p. 141-144. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, introduction de l'auteur, p. 11. Trad. L. Bercher, revue par M. Zawi*
 
+**À sept ans**
 
-### 4. Pratique : le salut
+À sept ans, on demande à l'enfant de prier, pour qu'il s'habitue. La prière devient obligatoire pour lui quand il est pubère. Ce jour-là, il la connaît déjà, et son cœur y est habitué.
 
-**Deux règles**
+*Source : رِسَالَة, introduction de l'auteur, p. 11-12. Trad. L. Bercher, revue par M. Zawi*
 
-Quatrième partie : la pratique. Nous apprenons le salut. Quand tu rencontres quelqu'un, sois le premier à saluer. C'est une سُنَّة recommandée. Et si c'est lui qui te salue ? Là, tu dois répondre. C'est obligatoire.
+**Chapitre par chapitre**
 
-*Source : رِسَالَة, chapitre 43, p. 130. Texte arabe : سُنَّة. La traduction Bercher écrit : « tradition »*
+Voici maintenant l'ordre de nos leçons. D'abord la foi : ce que la bouche exprime et ce que le cœur croit. Ensuite, la purification : comment se laver avant de prier. Puis la prière, geste par geste. Puis le jeûne, l'aumône obligatoire, c'est-à-dire ce que l'on donne aux pauvres, et le pèlerinage. Et plus loin, la famille, l'argent, la justice et la vie de tous les jours.
 
-**Saluer**
-
-Voici comment saluer : السَّلَامُ عَلَيْكُم. Cela veut dire : que le salut soit sur vous. À toi. Répète : السَّلَامُ عَلَيْكُم. [silence 4 s] Encore une fois : السَّلَامُ عَلَيْكُم. [silence 4 s]
-
-*Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
-
-**Répondre**
-
-Et l'on répond : وَعَلَيْكُمُ السَّلَام. C'est-à-dire : et sur vous le salut. À toi. Répète : وَعَلَيْكُمُ السَّلَام. [silence 4 s] Encore une fois : وَعَلَيْكُمُ السَّلَام. [silence 4 s]
-
-*Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
-
-**La réponse la plus complète**
-
-Tu veux donner une réponse encore plus belle ? Voici la plus complète. وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Cela veut dire : et sur vous le salut, la miséricorde de Dieu et ses bénédictions. La miséricorde de Dieu, c'est sa grande bonté. À toi. Répète lentement : وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 6 s]
-
-*Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
-
-**Qui salue le premier ?**
-
-Mais qui doit saluer le premier ? Celui qui est sur une monture, un cheval par exemple, salue celui qui marche. Celui qui marche salue celui qui est assis. Et dans un groupe, si une seule personne salue, cela suffit pour tout le groupe. Il en va de même pour la réponse.
-
-*Source : رِسَالَة, chapitre 43, p. 130. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, introduction, p. 12, et table des matières, p. 141-144. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 5. Révision
 
 **Vérifions**
 
-Terminons par trois questions. Je te laisse à chaque fois un moment pour répondre. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quelles sont les trois parties de ce que l'on apprend ? [silence 5 s] La langue, le cœur et les membres. Troisième question. Saluer le premier ou répondre au salut : lequel est obligatoire ? [silence 5 s] C'est la réponse au salut.
+Terminons par trois questions. Première question. Quel livre étudions-nous ? [silence 4 s] La réponse : الرِّسَالَة. Deuxième question. Quelles sont les trois parties de ce que l'on apprend ? [silence 4 s] La langue, le cœur et les membres. Troisième question. Que veut dire le mot الوَاجِب ? [silence 4 s] L'obligation : ce que l'on doit faire.
 
-*Source : Réponses : رِسَالَة, p. 10 et 130*
+*Source : Réponses : رِسَالَة, introduction, p. 10-11*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Répète le mot عِلْم, jusqu'à ce qu'il devienne familier. Et répète le salut, avec sa réponse. Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète les deux mots que tu viens d'apprendre. Et retiens bien la différence entre les deux. Dans la leçon deux, nous ouvrirons le premier chapitre du livre. Il commence par la foi en un Dieu unique. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 1, p. 13. Trad. L. Bercher, revue par M. Zawi*
 
@@ -164,40 +128,16 @@ Pour la prochaine fois, voici ton travail. Répète le mot عِلْم, jusqu'à 
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
-**Coran 96:1**
-> ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ
-
-**Coran 96:2**
-> خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ
-
-**Coran 96:3**
-> ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ
-
-**Coran 96:4**
-> ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ
-
-**Coran 96:5**
-> عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ
-
-**Risâla, chapitre 45**
-> وَالعِلْمُ أَفْضَلُ الأَعْمَالِ
-> وَالعِلْمُ دَلِيلٌ إِلَى الخَيْرَاتِ وَقَائِدٌ إِلَيْهَا
-
-**Risâla, chapitre 40**
-> طَلَبُ العِلْمِ فَرِيضَةٌ عَامَّةٌ يَحْمِلُهَا مَنْ قَامَ بِهَا
-
-**Risâla, introduction**
+**Risâla, introduction de l'auteur**
+> الحَمْدُ لِلَّهِ الَّذِي ابْتَدَأَ الإِنْسَانَ بِنِعْمَتِهِ
 > وَاعْلَمْ أَنَّ خَيْرَ القُلُوبِ أَوْعَاهَا لِلْخَيْرِ
-
-**Risâla, chapitre 43**
-> وَرَدُّ السَّلَامِ وَاجِبٌ وَالِابْتِدَاءُ بِهِ سُنَّةٌ مُرَغَّبٌ فِيهَا
-> السَّلَامُ عَلَيْكُمْ وَيَقُولُ الرَّادُّ وَعَلَيْكُمُ السَّلَامُ
-> وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ
+> وَأَنَّ تَعْلِيمَ الشَّيْءِ فِي الصِّغَرِ كَالنَّقْشِ فِي الحَجَرِ
+> وَقَدْ جَاءَ أَنْ يُؤْمَرُوا بِالصَّلَاةِ لِسَبْعِ سِنِينَ
 
 ## À demander au relecteur
 
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- Les textes arabes en ligne n'ont pas de voyelles : nous les avons ajoutées pour la lecture. Sont-elles justes ?
-- Le texte français dit « le salam » ; nous écrivons « le salut » pour éviter la phonétique.
-- Le chapitre 43 dit aussi de ne pas saluer en premier les juifs et les chrétiens par cette formule. La leçon n'en parle pas : faut-il l'aborder, et comment ?
-- « Tout le monde n'a pas à devenir savant » : ce résumé du chapitre 40 convient-il ?
+- **Décision du propriétaire** : le livre dit aussi de corriger l'enfant de dix ans qui ne prie pas, et de séparer les enfants au lit. La leçon ne le dit pas. Elle dit que la prière devient obligatoire à la puberté.
+- La biographie de l'auteur vient de l'avant-propos du traducteur, p. 6-7. Les deux marques de respect sont une demande du propriétaire.
+- « Les cinq prières » comme exemple d'obligation est de nous.
+- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
+- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

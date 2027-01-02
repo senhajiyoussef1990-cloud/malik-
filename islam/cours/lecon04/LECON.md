@@ -6,7 +6,7 @@ Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quatrième leçon.
 
-Aujourd'hui, nous abordons une question que tout le monde se pose un jour. Qu'y a-t-il après la mort ? À la fin de cette leçon, tu connaîtras la réponse de l'islam, et tu sauras demander pardon, en arabe, à اللَّه, سُبْحَانَهُ وَتَعَالَى.
+Que se passe-t-il après la mort ? Tout le monde se pose un jour cette question. Aujourd'hui, nous allons voir ce que nous promet اللَّه, سُبْحَانَهُ وَتَعَالَى.
 
 
 ### 1. Rappel
@@ -33,19 +33,73 @@ Que se passera-t-il ce jour-là ? Dieu ressuscitera les morts : ils reviendront 
 *Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Le jugement
+### 3. Dieu pardonne
 
-**La balance**
+**Les fautes graves**
 
-Troisième partie : le jugement. Au marché, on pèse les fruits avec une balance. Et ce jour-là, que va-t-on peser ? Nos actions. Tout ce que nous avons fait sera pesé.
+Troisième partie : le pardon. Et si j'ai mal agi ? Est-ce que tout est perdu ? Non. Dieu multiplie le bien que font les croyants. Et il pardonne leurs fautes, même graves, s'ils se repentent.
+
+*Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
+
+**Le mot à retenir**
+
+Le mot de cette leçon est التَّوْبَة. C'est le repentir : regretter sa faute, et revenir vers Dieu. Écoute, puis répète : التَّوْبَة. [silence 3 s] Encore une fois : التَّوْبَة. [silence 3 s]
+
+*Source : Mot tiré du passage lu, رِسَالَة, chapitre 1*
+
+**Les petites fautes, et la plus grave**
+
+Celui qui évite les fautes graves, Dieu lui pardonne aussi les petites. Et celui qui meurt sans s'être repenti d'une faute grave ? C'est Dieu qui décide. Mais Dieu ne pardonne pas qu'on adore un autre avec lui. Le reste, il le pardonne à qui il veut.
+
+*Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
+
+**Même un atome de bien**
+
+Un croyant peut être puni par le Feu pour ses fautes. Mais Dieu l'en fera sortir, grâce à sa foi. Et il le fera entrer dans son Paradis. Car aucun bien n'est perdu. Écoute ce verset de la sourate quatre-vingt-dix-neuf. [Coran 99:7, récité par Aaqib Azeez] En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra. » Un atome, c'est une chose minuscule.
+
+*Source : Coran, sourate 99, verset 7. Trad. M. Hamidullah. Cité dans la رِسَالَة, p. 17-18*
+
+**Le Prophète intercède**
+
+Le Prophète, lui aussi, aidera les siens. Il demandera pour eux le pardon de Dieu. Cela s'appelle l'intercession. Grâce à elle, des musulmans qui avaient fait des fautes graves sortiront de l'Enfer.
+
+*Source : رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Le Paradis et l'Enfer
+
+**Le Paradis**
+
+Quatrième partie. Où va-t-on ensuite ? D'abord, le Paradis. Dieu l'a créé, et il l'a préparé pour ses fidèles. En arabe, on dit الجَنَّة. C'est une maison où l'on reste pour toujours.
+
+*Source : رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi*
+
+**La plus belle récompense**
+
+Et quelle est la plus belle récompense du Paradis ? Ses habitants verront Dieu. C'est aussi de ce Paradis qu'Adam, que la paix soit sur lui, est descendu sur la terre.
+
+*Source : رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi*
+
+**L'Enfer**
+
+Il y a aussi l'Enfer. Dieu l'a créé pour ceux qui ne croient pas en lui, et qui s'écartent de la voie droite. Mais le juge, c'est Dieu. Ce n'est pas nous.
+
+*Source : رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Le jugement et le pont
+
+**Dieu vient juger**
+
+Cinquième partie : le jugement. Ce jour-là, Dieu viendra, avec les anges, en rangs. Et chacun rendra ses comptes.
 
 *Source : رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi*
 
-**Le poids d'un atome**
+**La balance**
 
-Même un tout petit geste ? Écoute ces deux versets de la sourate quatre-vingt-dix-neuf, en suivant le texte à l'écran. [Coran 99:7-8, récité par Aaqib Azeez] En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra, et quiconque fait un mal, fût-ce du poids d'un atome, le verra. » Un atome, c'est une chose minuscule. Aucun bien n'est perdu, même tout petit. Et aucun mal n'est oublié.
+Au marché, on pèse les fruits avec une balance. Et ce jour-là, que va-t-on peser ? Nos actions. Tout ce que nous avons fait sera pesé. Si le bien pèse lourd, on a réussi.
 
-*Source : Coran, sourate 99, versets 7 et 8. Trad. M. Hamidullah. Verset 7 cité dans la رِسَالَة, p. 17*
+*Source : رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi*
 
 **Le livre de chacun**
 
@@ -59,82 +113,57 @@ Et comment recevra-t-on ce livre ? Écoute ces versets de la sourate quatre-ving
 
 *Source : Coran, sourate 84, versets 7 à 9. Cités en note, رِسَالَة, p. 19*
 
+**Derrière le dos**
 
-### 4. Le Paradis et l'Enfer
-
-**Le Paradis**
-
-Quatrième partie. Où va-t-on ensuite ? D'abord, le Paradis. Dieu l'a créé, et il l'a préparé pour ses fidèles. En arabe, on dit الجَنَّة. C'est une maison où l'on reste pour toujours.
-
-*Source : رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi*
-
-**L'Enfer**
-
-Il y a aussi l'Enfer. Dieu l'a créé pour ceux qui ne croient pas en lui, et qui s'écartent de la voie droite. Mais le juge, c'est Dieu. Ce n'est pas nous.
-
-*Source : رِسَالَة, chapitre 1, p. 18. Trad. L. Bercher, revue par M. Zawi*
-
-**Le pont**
-
-Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط. Chacun passera selon ce qu'il a fait.
+Et les autres ? Certains recevront leur livre derrière leur dos. Ceux-là iront dans le Feu.
 
 *Source : رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi*
 
+**Le pont**
 
-### 5. Pratique : le repentir
+Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط. Chacun passera selon ce qu'il a fait. Les uns passeront vite, et seront sauvés. D'autres tomberont, à cause de leurs fautes.
 
-**Dieu pardonne**
+*Source : رِسَالَة, chapitre 1, p. 19. Trad. L. Bercher, revue par M. Zawi*
 
-Cinquième partie : la pratique. Et si j'ai mal agi ? Est-ce que tout est perdu ? Non. Dieu multiplie le bien que font les croyants. Et il pardonne leurs fautes, même graves, s'ils se repentent.
+**Le bassin du Prophète**
 
-*Source : رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi*
+Et le Prophète aura un bassin, où viendra sa communauté. Celui qui en boit n'aura plus jamais soif. Ceux qui ont abandonné ou changé la religion en seront écartés.
 
-**Le mot à retenir**
-
-Le mot de cette leçon est التَّوْبَة. C'est le repentir : regretter sa faute, et revenir vers Dieu. Écoute, puis répète : التَّوْبَة. [silence 3 s] Encore une fois : التَّوْبَة. [silence 3 s]
-
-*Source : Mot tiré des passages lus, رِسَالَة, chapitres 1 et 41*
-
-**Comment se repentir ?**
-
-Comment fait-on ? En trois points. Un : tu répares tes torts. Par exemple, si tu as pris quelque chose, tu le rends. Deux : tu arrêtes de faire ce qui est interdit. Trois : tu décides vraiment de ne pas recommencer.
-
-*Source : رِسَالَة, chapitre 41, p. 126-127. Trad. L. Bercher, revue par M. Zawi*
-
-**Ne jamais désespérer**
-
-Et si ma faute est trop grande ? Ne désespère jamais de la miséricorde de Dieu. La miséricorde, c'est sa grande bonté. Quoi que tu aies fait, tu peux toujours revenir vers lui.
-
-*Source : رِسَالَة, chapitre 41, p. 127. Trad. L. Bercher, revue par M. Zawi*
-
-**Demander pardon**
-
-Voici des mots que le Prophète disait avant de s'endormir. Ils font partie d'une invocation plus longue. أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. Cela veut dire : je te demande pardon, et je reviens vers toi. À toi. Écoute, puis répète : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s] Encore une fois : أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ. [silence 4.5 s]
-
-*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi. Voix : Muhammad Jumah, OpenDua (CC BY)*
+*Source : رِسَالَة, chapitre 1, p. 20. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Que pèseront les balances ? [silence 4 s] Les actions des hommes. Deuxième question. Un tout petit bien sera-t-il oublié ? [silence 4 s] Non. Même du poids d'un atome, il sera compté. Troisième question. Que veut dire le mot التَّوْبَة ? [silence 4 s] Le repentir.
+Terminons par trois questions. Première question. Que veut dire le mot التَّوْبَة ? [silence 4 s] Le repentir. Deuxième question. Que pèseront les balances, au Jour Dernier ? [silence 4 s] Les actions des hommes. Troisième question. Comment s'appelle le pont que chacun devra franchir ? [silence 4 s] الصِّرَاط.
 
-*Source : Réponses : رِسَالَة, chapitre 1, p. 17 et 19*
+*Source : Réponses : رِسَالَة, chapitre 1, p. 17-20*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Le soir, avant de dormir, répète la phrase que tu viens d'apprendre. Et retiens le mot التَّوْبَة. Dans la leçon cinq, nous finirons ce chapitre. Nous verrons que la foi se dit et se vit. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Répète le mot التَّوْبَة. Et réécoute le verset de l'atome. Il est très court. Dans la leçon cinq, nous terminerons ce chapitre : qu'est-ce que la foi ? Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitre 1, p. 20-21. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 1, p. 20-22. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées
 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
+**Risâla, chapitre 1**
+> وَصَفَحَ لَهُمْ بِالتَّوْبَةِ عَنْ كَبَائِرِ السَّيِّئَاتِ
+> وَغَفَرَ لَهُمُ الصَّغَائِرَ بِاجْتِنَابِ الكَبَائِرِ
+> وَيَخْرُجُ مِنْهَا بِشَفَاعَةِ النَّبِيِّ
+> وَأَكْرَمَهُمْ فِيهَا بِالنَّظَرِ إِلَى وَجْهِهِ الكَرِيمِ
+> وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ
+> وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ
+> تَرِدُهُ أُمَّتُهُ لَا يَظْمَأُ مَنْ شَرِبَ مِنْهُ
+> وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا
+> وَأَنَّ اللَّهَ يَبْعَثُ مَنْ يَمُوتُ كَمَا بَدَأَهُمْ يَعُودُونَ
+> خَلَقَ الجَنَّةَ فَأَعَدَّهَا دَارَ خُلُودٍ لِأَوْلِيَائِهِ
+> وَخَلَقَ النَّارَ فَأَعَدَّهَا دَارَ خُلُودٍ لِمَنْ كَفَرَ بِهِ
+> وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ
+
 **Coran 99:7**
 > فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ
-
-**Coran 99:8**
-> وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ
 
 **Coran 84:7**
 > فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ
@@ -145,25 +174,12 @@ Pour la prochaine fois, voici ton travail. Le soir, avant de dormir, répète la
 **Coran 84:9**
 > وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورٗا
 
-**Risâla, chapitre 1**
-> وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا
-> وَأَنَّ اللَّهَ يَبْعَثُ مَنْ يَمُوتُ كَمَا بَدَأَهُمْ يَعُودُونَ
-> وَصَفَحَ لَهُمْ بِالتَّوْبَةِ عَنْ كَبَائِرِ السَّيِّئَاتِ
-> خَلَقَ الجَنَّةَ فَأَعَدَّهَا دَارَ خُلُودٍ لِأَوْلِيَائِهِ
-> وَخَلَقَ النَّارَ فَأَعَدَّهَا دَارَ خُلُودٍ لِمَنْ كَفَرَ بِهِ
-> وَتُوضَعُ المَوَازِينُ لِوَزْنِ أَعْمَالِ العِبَادِ
-> وَيُؤْتَوْنَ صَحَائِفَهُمْ بِأَعْمَالِهِمْ
-> وَأَنَّ الصِّرَاطَ حَقٌّ يَجُوزُهُ العِبَادُ بِقَدْرِ أَعْمَالِهِمْ
-
-**Risâla, chapitre 43**
-> أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ
 
 ## À demander au relecteur
 
-- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- Le passage sur l'Enfer est lu tel qu'il est dans le livre, avec cette phrase de nous : « Le juge, c'est Dieu. Ce n'est pas nous. » Convient-elle, pour un public de curieux et de convertis ?
-- Points du livre laissés de côté : la vision de Dieu au Paradis, l'intercession du Prophète, la sortie de l'Enfer des croyants pécheurs, le bassin, la descente d'Adam. Faut-il en parler dès maintenant ?
-- « Dieu ne pardonne pas qu'on lui donne des associés » n'est pas cité dans la partie sur le pardon. La phrase « Quoi que tu aies fait, tu peux donc toujours revenir vers lui » est de nous : est-elle juste ainsi ?
-- « Si tu as pris quelque chose, tu le rends » : notre exemple pour « réparer ses torts ». Convient-il ?
-- La phrase à répéter est extraite d'une invocation plus longue du coucher. Peut-on l'apprendre seule ?
+- Les versets 84:7-9 viennent de la note 2 de la page 19 ; le verset 99:7 est repris dans le texte de l'auteur.
+- « Dieu ne pardonne pas qu'on adore un autre avec lui » : il s'agit de celui qui meurt sans s'être repenti. Faut-il le préciser ?
+- « Ses habitants verront Dieu » et « Dieu viendra » : ce sont les mots du livre, sans explication. Convient-il ?
+- « Ceux qui ont abandonné ou changé la religion » pour مَنْ بَدَّلَ وَغَيَّرَ : la formule convient-elle ?
+- **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

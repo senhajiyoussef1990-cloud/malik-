@@ -1,69 +1,60 @@
-# Leçon 3. Mêmes règles : tout vient du livre, avec la page. Versets : Aaqib Azeez. Shahada : iSurrender, CC BY-SA (outils/formules.py).
-NUMERO, TITRE = 3, "La parole de Dieu et ses envoyés"
-PLAN = ["Rappel", "La parole de Dieu", "Les envoyés", "Le dernier Prophète", "La shahada"]
-B, R = "Trad. L. Bercher, revue par M. Zawi", "رِسَالَة"
+# Leçon 3. Suit le livre passage après passage, dans son ordre, sans rien prendre plus loin. La voix parle comme un professeur ; les mots exacts du livre sont à l'écran, avec la page. Parties communes : cours/communs.py
+from communs import *
+neuf()
+NUMERO, TITRE = 3, "Sa parole, le destin et les prophètes"
+PLAN = ["Rappel", "Dieu parle", "Le destin", "Les prophètes", "Révision"]
 C1 = "رِسَالَة, chapitre 1, p. %s. " + B
-T = [
-dict(p=0, e=[dict(t="mot", q=0, a="السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", f="Bienvenue dans la troisième leçon")], d=[
- ("السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", .5),
- ("Bienvenue dans cette troisième leçon.", .8)]),
-dict(p=0, e=[dict(t="titre", q=0, n="Leçon 3", x="La parole de Dieu<br>et ses envoyés", s="Lecture guidée de la رِسَالَة, suite du chapitre 1")], d=[
- ("اللَّه, سُبْحَانَهُ وَتَعَالَى, a parlé aux hommes. Mais comment ? C'est ce que nous allons découvrir aujourd'hui.", 0.5),
- ("À la fin de cette leçon, tu connaîtras la شَهَادَة. C'est la phrase par laquelle le musulman dit ce qu'il croit.", 0.9)]),
-dict(p=1, h="Rappel de la leçon 2", e=[
- dict(t="qu", q=1, r=2, x="Que veut dire لَا إِلَٰهَ إِلَّا اللَّهُ ?", y="Il n'y a d'autre divinité que Dieu"),
- dict(t="qu", q=3, r=4, x="À combien de choses faut-il croire ?", y="Six")],
- s="رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13", d=[
- ("D'abord, deux questions sur la leçon précédente.", .5),
- ("Que veut dire cette phrase : لَا إِلَٰهَ إِلَّا اللَّهُ ?", 4.0), ("Il n'y a d'autre divinité que Dieu.", .8),
- ("Et à combien de choses faut-il croire ?", 4.0),
- ("Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination. Aujourd'hui, nous étudions les livres et les messagers.", .9)]),
-dict(p=2, h="Dieu parle", e=[
- dict(t="cit", q=1, a="كَلَّمَ مُوسَى بِكَلَامِهِ", f="« Il a parlé à Moïse avec Sa Parole. »")],
- s=C1 % 15, d=[
- ("Deuxième partie : la parole de Dieu. Dieu a-t-il déjà parlé à un homme ?", 0.6),
- ("Oui. Il a parlé à Moïse, que la paix soit sur lui.", 0.7),
- ("Moïse est un prophète, c'est-à-dire un homme envoyé par Dieu.", 0.9)]),
-dict(p=2, h="Le Coran", e=[
- dict(t="cit", q=1, a="وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ", f="« Le Coran est la parole de Dieu, non point créée. »")],
- s=C1 % 15, d=[
- ("Et le Coran ? Voici ce qu'il faut croire.", 0.6),
- ("C'est la parole de Dieu.", 0.6),
- ("Le ciel, la terre, les hommes ont été créés. Mais la parole de Dieu n'est pas créée.", 0.7),
- ("C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme.", 0.9)]),
-dict(p=2, h="À quoi sert ce Livre ?", e=[
- dict(t="cit", q=1, a="وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ<br>وَشَرَحَ بِهِ دِينَهُ القَوِيمَ", f="« Dieu a révélé à son Prophète son Livre plein de sagesse. » « Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »")],
- s=C1 % 17, d=[
- ("À quoi sert ce Livre ?", 0.6),
- ("Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître.", 0.6),
- ("Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin.", 0.9)]),
-dict(p=3, h="Pourquoi des envoyés ?", e=[
- dict(t="cit", q=1, a="البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ", f="« …qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »")],
- s=C1 % 17, d=[
- ("Troisième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ?", 0.5),
- ("Pour que les hommes connaissent son message, et qu'ils en soient responsables.", 0.7),
- ("Quand le message est arrivé, personne ne peut plus dire : je ne savais pas.", 0.9)]),
-dict(p=3, h="Un même message", e=[
- dict(t="cit", q=1, a="وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ ۝٢٥", f="« Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. »", qf=2)],
- s="Coran, sourate 21, verset 25. Trad. M. Hamidullah", d=[
- ("Et quel était leur message ? Le Coran répond dans la sourate vingt et un.", .4),
- ("Écoute, en suivant le texte à l'écran.", .9),
- ("@021025", 1.2),
- ("En voici le sens : « Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. »", 1.0),
- ("C'est exactement ce que nous avons appris dans la leçon deux. Tous les envoyés ont apporté le même message : un seul Dieu.", .9)]),
-dict(p=3, h="Le mot à retenir", e=[
+T = debut(3, "troisième", "Sa parole, le destin<br>et les prophètes", "chapitre 1", [
+ f"Nous continuons à découvrir {DIEU}.",
+ "Aujourd'hui, nous parlons de sa parole, du destin et des prophètes."]) + [
+rappel(3, "رِسَالَة, chapitre 1, p. 13", [
+ ("Que veut dire le mot وَاحِد ?", "Un, unique", "Que veut dire le mot وَاحِد ?", "Un, unique."),
+ ("À combien de choses faut-il croire ?", "Six", "Et à combien de choses faut-il croire ?", "Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination.")]),
+tb(2, "Dieu a parlé à Moïse", C1 % 15, [
+ cit(1, "كَلَّمَ مُوسَى بِكَلَامِهِ", None, "« Il a parlé à Moïse avec Sa Parole. »"),
+ pt(3, "« il s'est manifesté au Mont qui, frappé par sa Majesté, a été nivelé au sol »")], [
+ "Deuxième partie : la parole de Dieu. Dieu a-t-il déjà parlé à un homme ?",
+ "Oui. Il a parlé à Moïse, que la paix soit sur lui.",
+ "Moïse est un prophète, c'est-à-dire un homme envoyé par Dieu.",
+ "Dieu s'est aussi montré à une montagne. Et la montagne s'est écroulée, devant sa grandeur."]),
+tb(2, "Le Coran", C1 % 15, [
+ cit(1, "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ", None, "« Le Coran est la parole de Dieu, non point créée »")], [
+ "Et le Coran ? Voici ce qu'il faut croire.", "C'est la parole de Dieu.",
+ "Le ciel, la terre, les hommes ont été créés. Mais la parole de Dieu n'est pas créée.",
+ "C'est pourquoi le musulman lit le Coran avec tant de respect : ce n'est pas la parole d'un homme."]),
+tb(3, "Le bien et le mal, le doux et l'amer", C1 % "15-16", [
+ cit(1, "وَالإِيمَانُ بِالقَدَرِ خَيْرِهِ وَشَرِّهِ<br>حُلْوِهِ وَمُرِّهِ", "wa l-îmânou bi-l-qadari khayrihi wa charrihi houlwihi wa mourrih", "« croire à la prédestination du mal comme du bien ; de ce qui est douceur, comme de ce qui est amertume »")], [
+ "Troisième partie : le destin. Dans la vie, il y a des jours doux, et des jours amers.",
+ "Le musulman croit que tout cela, c'est Dieu qui l'a décidé : le bien et le mal, le doux et l'amer."]),
+tb(3, "Il sait avant", C1 % 16, [
+ cit(0, "عَلِمَ كُلَّ شَيْءٍ قَبْلَ كَوْنِهِ", "‘alima koulla chay’in qabla kawnih", "« Il a connaissance de toute chose avant qu'elle ne soit »"),
+ pt(1, "Ses serviteurs « ne prononcent point de parole et ne font point d'acte » qu'il n'ait décidé")], [
+ "Dieu connaît chaque chose avant qu'elle arrive.",
+ "Nos paroles, nos actes : il les connaissait déjà, et il les avait décidés."]),
+tb(3, "Celui qu'il guide", C1 % 16, [
+ dict(t="cit", q=0, f="« Par sa grâce, il dirige qui il veut dans la bonne voie et il l'assiste »"),
+ dict(t="cit", q=1, f="« Dans sa justice, il égare qui il veut et il l'abandonne »"),
+ pt(2, "Rien, « dans son royaume », « qui ne résulte point de sa volonté »")], [
+ "Par sa grâce, Dieu guide qui il veut, et il l'aide.",
+ "Et dans sa justice, il égare qui il veut.",
+ "Rien n'arrive dans son royaume sans qu'il le veuille. Et personne ne peut se passer de lui."]),
+tb(4, "Pourquoi des envoyés ?", C1 % 17, [
+ cit(1, "البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ", None, "« …qui leur a envoyé les Prophètes afin que ceux-ci engagent, par leur témoignage, la responsabilité des hommes. »")], [
+ "Quatrième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ?",
+ "Pour que les hommes connaissent son message, et qu'ils en soient responsables.",
+ "Quand le message est arrivé, personne ne peut plus dire : je ne savais pas."]),
+dict(p=4, h="Le mot à retenir", e=[
  dict(t="mot", q=0, a="رَسُول", f="envoyé, messager"), dict(t="rep", q=1)],
  s="Mot tiré du passage lu, رِسَالَة, chapitre 1", d=[
  ("Le mot de cette leçon est رَسُول. Il veut dire : envoyé, messager.", .8),
  ("Écoute, puis répète : رَسُول.", 3.0), ("Encore une fois : رَسُول.", 3.0),
  ("Tu entends la ressemblance avec le titre de notre livre ? الرِّسَالَة, c'est le message, la lettre que l'on envoie.", .9)]),
-dict(p=4, h="Le dernier des prophètes", e=[
- dict(t="cit", q=1, a="ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ", f="« Il a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec Muhammad, son Prophète. »")],
- s=C1 % 17, d=[
- ("Quatrième partie. Qui est le dernier de ces envoyés ?", 0.5),
- ("C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète.", 0.7),
- ("Tu te souviens de cette prière ? On l'ajoute toujours après son nom.", 0.6),
- ("Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut.", 0.9)]),
+tb(4, "Le dernier des prophètes", C1 % 17, [
+ cit(1, "ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ", None, "« Il a clos la série des Prophètes et mis un terme à leur mission d'avertisseurs, avec Muhammad, son Prophète. »")], [
+ "Qui est le dernier de ces envoyés ?",
+ "C'est مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. Après lui, il n'y a plus de prophète.",
+ "Tu te souviens de cette prière ? On l'ajoute toujours après son nom.",
+ "Par ces mots, on demande à Dieu de le bénir et de lui accorder le salut."]),
 dict(p=4, h="Ce que dit le Coran", e=[
  dict(t="cit", q=0, a="مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا ۝٤٠", f="« Muhammad n'a jamais été le père de l'un de vos hommes, mais le messager de Dieu et le dernier des prophètes. » « Allah est Omniscient. »", qf=1)],
  s="Coran, sourate 33, verset 40. Traduction citée en note, رِسَالَة, p. 17 ; fin : M. Hamidullah", d=[
@@ -83,81 +74,22 @@ dict(p=4, h="Sa mission", e=[
  ("Il l'a aussi envoyé avertir. Avertir, c'est prévenir.", 0.5),
  ("Il appelle les gens à la religion de Dieu.", 0.5),
  ("Il est comme une lampe allumée dans la nuit : une lumière qui montre le chemin.", 0.9)]),
-dict(p=5, h="Le Messager de Dieu", e=[
- dict(t="lig", q=1, a="أَشْهَدُ", f="Je témoigne", s="Le mot revient dans les deux moitiés"),
- dict(t="lig", q=2, a="رَسُولُ اللَّهِ", f="Le Messager de Dieu", s="Il transmet le message de Dieu")],
- s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
- ("Cinquième partie : la شَهَادَة. Tu connais déjà la première moitié. La seconde parle du Prophète.", 0.5),
- ("أَشْهَدُ. Je témoigne. C'est-à-dire : je le crois, et je le dis. Ce mot revient deux fois.", 0.6),
- ("رَسُولُ اللَّهِ. Le Messager de Dieu. Tu reconnais le mot رَسُول.", 0.6),
- ("La seconde moitié veut donc dire : je témoigne que مُحَمَّد est le Messager de Dieu.", 0.9)]),
-dict(p=5, h="La première moitié", e=[
- dict(t="mot", q=1, a="أَشْهَدُ أَنْ<br>لَا إِلَٰهَ إِلَّا اللَّهُ", f="« Je témoigne qu'il n'y a d'autre divinité que Dieu »"), dict(t="rep", q=1)],
- s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
- ("Apprenons-la pas à pas. Si tu es ici par curiosité, tu peux simplement écouter. D'abord, la première moitié.", .6),
- ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ.", 5.0)]),
-dict(p=5, h="La seconde moitié", e=[
- dict(t="mot", q=1, a="وَأَشْهَدُ أَنَّ مُحَمَّدًا<br>رَسُولُ اللَّهِ", f="« Je témoigne que Muhammad est le Messager de Dieu »"), dict(t="rep", q=1)],
- s="رِسَالَة, chapitre 9, p. 32. "+B, d=[
- ("Puis la seconde moitié. Répète.", .6),
- ("وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 6.0)]),
-dict(p=5, h="La shahada complète", e=[
- dict(t="mot", q=1, a="أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ", f="Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est le Messager de Dieu")],
- s="رِسَالَة, chapitre 9, p. 32. Voix : iSurrender (CC BY-SA)", d=[
- ("Maintenant, les deux moitiés ensemble. Écoute, puis répète.", .6),
- ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 9.0),
- ("Encore une fois.", .5),
- ("أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.", 9.0)]),
-dict(p=5, h="Où l'entend-on ?", e=[
- dict(t="pt", q=1, x="Dans l'appel à la prière : les deux mêmes témoignages (chapitre 9, p. 32)"),
- dict(t="pt", q=2, x="Dans la prière, en position assise : une forme plus longue, le تَشَهُّد (chapitre 10, p. 35)")],
- s="رِسَالَة. "+B, d=[
- ("Tu retrouveras ces mots tous les jours.", .4),
- ("D'abord, dans l'appel à la prière. Ce sont les deux mêmes témoignages.", .5),
- ("Ensuite, dans la prière, quand on est assis. Ce passage s'appelle le تَشَهُّد. La forme y est plus longue.", .6),
- ("Nous l'apprendrons avec la prière. Pour l'instant, retiens la forme courte.", .9)]),
-dict(p=5, h="Vérifions", e=[
- dict(t="qu", q=1, r=2, x="Le Coran est-il la parole d'un homme ?", y="Non, c'est la parole de Dieu"),
- dict(t="qu", q=3, r=4, x="Que veut dire le mot رَسُول ?", y="Envoyé, messager"),
- dict(t="qu", q=5, r=6, x="Y a-t-il un prophète après Muhammad ?", y="Non, il est le dernier")],
- s="Réponses : رِسَالَة, chapitre 1, p. 15 et 17", d=[
- ("Terminons par trois questions.", .5),
- ("Première question. Le Coran est-il la parole d'un homme ?", 4.0), ("Non. C'est la parole de Dieu.", .8),
- ("Deuxième question. Que veut dire le mot رَسُول ?", 4.0), ("Envoyé, messager.", .8),
- ("Troisième question. Après مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ, y a-t-il un nouveau prophète ?", 4.0), ("Non. Il est le dernier.", .9)]),
-dict(p=5, h="Pour la prochaine fois", e=[
- dict(t="pt", q=1, x="Répéter la shahada, moitié par moitié, puis en entier"),
- dict(t="pt", q=2, x="Retenir le mot رَسُول"),
- dict(t="suite", q=3, n="Leçon 4", x="Suite du chapitre 1 : le Jour Dernier")],
- s=C1 % "17-19", d=[
- ("Pour la prochaine fois, voici ton travail.", .4),
- ("Répète la شَهَادَة, moitié par moitié, puis en entier.", .5),
- ("Et retiens le mot رَسُول.", .6),
- ("Dans la leçon quatre, nous parlerons du Jour Dernier.", .6),
- ("Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.", 2.0)]),
-]
-# Contrôlé lettre pour lettre par outils/verifier_sources.py
-SOURCES = '''**Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
-
-**Coran 21:25**
-> وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ
+tb(4, "Le Livre qu'il a reçu", C1 % 17, [
+ cit(1, "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ<br>وَشَرَحَ بِهِ دِينَهُ القَوِيمَ", None, "« Dieu a révélé à son Prophète son Livre plein de sagesse. » « Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »")], [
+ "À quoi sert ce Livre ?", "Dieu l'a révélé à son Prophète. Révéler, c'est faire connaître.",
+ "Quand tu cherches ta route, tu regardes une carte. Le Coran, lui, explique la religion, et il te montre le bon chemin."])] + fin(3, 5, "رِسَالَة, chapitre 1, p. 15-17", [
+ ("Le Coran est-il la parole d'un homme ?", "Non, c'est la parole de Dieu", "Le Coran est-il la parole d'un homme ?", "Non. C'est la parole de Dieu."),
+ ("Que veut dire le mot رَسُول ?", "Envoyé, messager", "Que veut dire le mot رَسُول ?", "Envoyé, messager."),
+ ("Y a-t-il un prophète après Muhammad ?", "Non, il est le dernier", "Y a-t-il un prophète après مُحَمَّد ?", "Non. Il est le dernier.")],
+ [("Répéter le mot رَسُول", "Répète le mot رَسُول."),
+  ("Réécouter le verset de la sourate 33", "Et réécoute le verset de la sourate trente-trois.")],
+ ("Suite du chapitre 1 : le Jour Dernier", "Dans la leçon quatre, nous parlerons du Jour Dernier."), "رِسَالَة, chapitre 1, p. 17-20")
+SOURCES = sources("chapitre 1") + '''
 
 **Coran 33:40**
 > مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا
-
-**Risâla, chapitre 1**
-> كَلَّمَ مُوسَى بِكَلَامِهِ
-> وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ
-> وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ
-> البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ
-> ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ
-
-**Risâla, chapitre 9**
-> أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ
-> أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ'''
-RELECTEUR = '''- **Règle du propriétaire (nouvelle)** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
-- La shahada est donnée dans sa forme courte, avec les mots de l'appel à la prière (chapitre 9, p. 32) ; le « et » (وَ) entre les deux moitiés n'est pas dans ce passage du livre. La forme longue du tachahhoud est seulement annoncée. Cela convient-il ?
-- La leçon ne dit pas que prononcer la shahada avec foi fait entrer dans l'islam, ni comment se passe une conversion. Faut-il l'ajouter, et avec quels mots ?
-- Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ? Faut-il garder la phonétique sous les versets ?
-- « Personne ne peut plus dire : je ne savais pas », « il transmet le message de Dieu » : ces explications courtes sont de nous. Conviennent-elles ?
-- « Le ciel, la terre, les hommes ont été créés. La parole de Dieu, non » : cette explication du Coran incréé convient-elle à des débutants ?'''
+'''
+RELECTEUR = '''- **À vérifier en priorité** : le destin. « Nos paroles, nos actes : il les avait décidés », « il égare qui il veut » : ce sont les mots du livre. Faut-il ajouter que l'homme reste responsable de ses choix ?
+- « Dieu s'est aussi montré à une montagne » : la traduction dit « il s'est manifesté au Mont ». Convient-il ?
+- Le verset 33:40 vient de la note 3 de la page 17.
+- La carte et la lampe sont des comparaisons de nous ; « un lumineux flambeau » est dans le livre.''' + REGLES

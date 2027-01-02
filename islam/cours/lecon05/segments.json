@@ -15,12 +15,12 @@
   "id": "t01p0",
   "scene": 1,
   "texte": "Avec cette leçon, nous terminons la première partie de notre cours : la foi.",
-  "silence": 0.5
+  "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "À la fin, tu sauras ce qu'est la foi, et tu connaîtras trois formules à dire chaque jour.",
+  "texte": "À la fin, tu sauras ce qu'est la foi, et ce qui la fait grandir.",
   "silence": 0.9
  },
  {
@@ -51,7 +51,7 @@
   "id": "t02p4",
   "scene": 2,
   "texte": "Les actions des hommes.",
-  "silence": 0.9
+  "silence": 0.8
  },
  {
   "id": "t03p0",
@@ -98,19 +98,25 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie : l'intention. C'est une règle que nous retrouverons partout.",
-  "silence": 0.5
+  "texte": "Dire que l'on croit, c'est bien. Mais il faut aussi agir.",
+  "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
   "texte": "Ce que tu dis et ce que tu fais ne valent que par ton intention.",
-  "silence": 0.7
+  "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
   "texte": "L'intention, c'est ce que tu veux vraiment, au fond de toi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Et tout cela doit suivre la سُنَّة, l'exemple du Prophète.",
   "silence": 0.9
  },
  {
@@ -146,14 +152,14 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie : ce que croit le musulman. Voici une chose qui rassure beaucoup de monde.",
-  "silence": 0.5
+  "texte": "Voici une chose qui rassure beaucoup de monde.",
+  "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
   "texte": "Un musulman fait un péché, c'est-à-dire une faute. Est-il encore musulman ? Oui.",
-  "silence": 0.7
+  "silence": 0.6
  },
  {
   "id": "t08p2",
@@ -164,234 +170,258 @@
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Et qu'est-ce qui rend le croyant solide ? Écoute ce verset de la sourate quatorze.",
-  "silence": 0.9
+  "texte": "Troisième partie : après la mort, avant le Jour Dernier. Que deviennent les âmes ?",
+  "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. »",
+  "texte": "Les martyrs, ceux qui sont morts pour Dieu, sont vivants auprès de leur Seigneur.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Affermir, c'est rendre solide. Et quelle est cette parole ferme ? C'est لَا إِلَٰهَ إِلَّا اللَّهُ. Tu la connais déjà.",
+  "texte": "Les âmes des croyants sont heureuses, jusqu'au jour où ils reviendront à la vie.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Les âmes de ceux qui ont refusé Dieu souffrent, jusqu'à ce jour.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Le croyant sait aussi qu'il n'est jamais seul.",
-  "silence": 0.4
+  "texte": "Dans sa tombe, le croyant sera interrogé.",
+  "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Chacun a des anges gardiens, qui écrivent ce qu'il fait.",
-  "silence": 0.7
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Ce qu'ils écrivent, c'est le livre que chacun recevra au Jour Dernier.",
+  "texte": "On lui posera des questions sur Dieu, sur sa religion et sur son prophète.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Parlons enfin des compagnons : ceux qui ont vu le Prophète et ont cru en lui. Voici les quatre meilleurs, dans l'ordre.",
-  "silence": 0.5
+  "texte": "Et qu'est-ce qui rend le croyant solide ? Écoute ce verset de la sourate quatorze.",
+  "silence": 0.9
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "أَبُو بَكْرٍ.",
-  "silence": 0.5
+  "texte": "En voici le sens : « اللَّه affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. »",
+  "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "ثُمَّ عُمَرُ.",
-  "silence": 0.5
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "ثُمَّ عُثْمَانُ.",
-  "silence": 0.5
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "ثُمَّ عَلِيٌّ.",
-  "silence": 0.7
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Que Dieu les garde tous.",
-  "silence": 0.5
- },
- {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "Des compagnons, on ne parle qu'en bien, et avec respect.",
-  "silence": 0.7
- },
- {
-  "id": "t11p7",
-  "scene": 11,
-  "texte": "Bravo ! Tu as maintenant les bases de la foi.",
+  "texte": "Affermir, c'est rendre solide. Et quelle est cette parole ferme ? Il n'y a d'autre divinité que Dieu.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Cinquième partie : la pratique. La foi se dit avec la langue. Voici donc trois formules de tous les jours.",
-  "silence": 0.5
+  "texte": "Quatrième partie. Le croyant sait aussi qu'il n'est jamais seul.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Avant de manger ou de boire, tu dois dire : بِسْمِ اللَّهِ. Au nom de Dieu.",
-  "silence": 0.8
+  "texte": "Chacun a des anges gardiens, qui écrivent ce qu'il fait.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "À toi. Répète : بِسْمِ اللَّهِ.",
-  "silence": 3.5
+  "texte": "Ce qu'ils écrivent, c'est le livre que chacun recevra au Jour Dernier.",
+  "silence": 0.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Encore une fois : بِسْمِ اللَّهِ.",
-  "silence": 3.5
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Et tu prends la nourriture avec la main droite.",
+  "texte": "Et un autre ange prend les âmes, sur l'ordre de Dieu. C'est l'ange de la mort.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Quand tu as fini, tu remercies Dieu.",
-  "silence": 0.4
+  "texte": "Quels sont les meilleurs des musulmans ?",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Tu dis : الحَمْدُ لِلَّهِ. Louange à Dieu.",
-  "silence": 0.8
+  "texte": "Ceux qui ont vu le Prophète et ont cru en lui. Ce sont les compagnons.",
+  "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "À toi. Répète : الحَمْدُ لِلَّهِ.",
-  "silence": 3.5
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Encore une fois : الحَمْدُ لِلَّهِ.",
-  "silence": 3.5
+  "texte": "Puis ceux qui sont venus après eux. Puis ceux qui sont venus encore après.",
+  "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Ces mots servent aussi après un éternuement. Celui qui éternue dit : الحَمْدُ لِلَّهِ.",
-  "silence": 0.8
+  "texte": "Voici les quatre meilleurs compagnons, dans l'ordre.",
+  "silence": 0.5
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Et celui qui l'entend lui répond : يَرْحَمُكَ اللَّهُ. C'est-à-dire : que Dieu te fasse miséricorde, qu'il soit bon avec toi.",
-  "silence": 0.8
+  "texte": "أَبُو بَكْرٍ.",
+  "silence": 0.5
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "À toi. Répète la réponse : يَرْحَمُكَ اللَّهُ.",
-  "silence": 3.5
+  "texte": "ثُمَّ عُمَرُ.",
+  "silence": 0.5
  },
  {
   "id": "t14p3",
   "scene": 14,
-  "texte": "Encore une fois : يَرْحَمُكَ اللَّهُ.",
-  "silence": 3.5
+  "texte": "ثُمَّ عُثْمَانُ.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "ثُمَّ عَلِيٌّ.",
+  "silence": 0.7
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Ce sont les quatre premiers califes : ceux qui ont dirigé les musulmans après le Prophète. Que Dieu les garde tous.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "Des compagnons, on ne parle qu'en bien, et avec respect.",
+  "silence": 0.7
+ },
+ {
+  "id": "t14p7",
+  "scene": 14,
+  "texte": "Et s'ils n'étaient pas d'accord entre eux, on n'en parle pas.",
+  "silence": 0.9
  },
  {
   "id": "t15p0",
   "scene": 15,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Cinquième partie. Qui faut-il suivre ?",
+  "silence": 0.6
  },
  {
   "id": "t15p1",
   "scene": 15,
-  "texte": "Première question. Quelles sont les trois parties de la foi ?",
-  "silence": 5.0
+  "texte": "Le musulman obéit à ceux qui dirigent les musulmans, et à leurs savants.",
+  "silence": 0.6
  },
  {
   "id": "t15p2",
   "scene": 15,
-  "texte": "La parole, le cœur et les actes.",
-  "silence": 0.8
+  "texte": "Mais si quelqu'un lui demande de faire un péché, il n'obéit pas.",
+  "silence": 0.6
  },
  {
   "id": "t15p3",
   "scene": 15,
-  "texte": "Deuxième question. Que veut dire le mot نِيَّة ?",
-  "silence": 4.0
- },
- {
-  "id": "t15p4",
-  "scene": 15,
-  "texte": "L'intention.",
-  "silence": 0.8
- },
- {
-  "id": "t15p5",
-  "scene": 15,
-  "texte": "Troisième question. Que dit-on avant de manger ?",
-  "silence": 4.0
- },
- {
-  "id": "t15p6",
-  "scene": 15,
-  "texte": "بِسْمِ اللَّهِ.",
+  "texte": "Il suit aussi les premiers musulmans, et il demande à Dieu de leur pardonner.",
   "silence": 0.9
  },
  {
   "id": "t16p0",
   "scene": 16,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "En religion, on ne se dispute pas pour avoir raison.",
+  "silence": 0.6
  },
  {
   "id": "t16p1",
   "scene": 16,
-  "texte": "À chaque repas, utilise les deux formules : une avant, une après.",
-  "silence": 0.5
+  "texte": "Et on n'invente rien. On garde ce que le Prophète nous a appris.",
+  "silence": 0.6
  },
  {
   "id": "t16p2",
   "scene": 16,
-  "texte": "Et retiens le mot نِيَّة.",
+  "texte": "Bravo ! Tu as maintenant les bases de la foi.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Quelles sont les trois parties de la foi ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "La parole, le cœur et les actes.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Que veut dire le mot نِيَّة ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "L'intention.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Une faute fait-elle sortir de l'islam ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Non. Il faut se repentir.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Retiens le mot نِيَّة.",
   "silence": 0.6
  },
  {
-  "id": "t16p3",
-  "scene": 16,
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et avant une bonne action, demande-toi : pour qui est-ce que je la fais ?",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
   "texte": "Dans la leçon six, nous passons à la pratique : les ablutions, geste par geste.",
   "silence": 0.6
  },
  {
-  "id": "t16p4",
-  "scene": 16,
+  "id": "t18p4",
+  "scene": 18,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

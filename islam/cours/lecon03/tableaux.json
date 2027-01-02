@@ -1,49 +1,38 @@
 {
  "numero": 3,
- "titre": "La parole de Dieu et ses envoyés",
+ "titre": "Sa parole, le destin et les prophètes",
  "plan": [
   "Rappel",
-  "La parole de Dieu",
-  "Les envoyés",
-  "Le dernier Prophète",
-  "La shahada"
+  "Dieu parle",
+  "Le destin",
+  "Les prophètes",
+  "Révision"
  ],
  "recitations": [
   {
-   "apres": "t07p1",
-   "verset": "021025",
-   "silence": 1.2
-  },
-  {
-   "apres": "t10p0",
+   "apres": "t11p0",
    "verset": "033040",
    "silence": 1.2
   }
  ],
  "phon": {
-  "أَشْهَدُ": "ach-hadou",
-  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ": "ach-hadou an lâ ilâha illa Llâh",
-  "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ": "ach-hadou an lâ ilâha illa Llâh, wa ach-hadou anna Mouhammadan rasoûlou Llâh",
   "البَاعِثُ الرُّسُلَ إِلَيْهِمْ لِإِقَامَةِ الحُجَّةِ عَلَيْهِمْ": "al-bâ‘ithou r-rousoula ilayhim li-iqâmati l-houjjati ‘alayhim",
   "الرِّسَالَة": "ar-Risâla",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
-  "تَشَهُّد": "tachahhoud",
   "ثُمَّ خَتَمَ الرِّسَالَةَ وَالنِّذَارَةَ وَالنُّبُوَّةَ بِمُحَمَّدٍ نَبِيِّهِ": "thoumma khatama r-risâlata wa n-nidhârata wa n-noubouwwata bi-Mouhammadin nabiyyih",
   "رَسُول": "rasoûl",
-  "رَسُولُ اللَّهِ": "rasoûlou Llâh",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "شَهَادَة": "chahâda",
+  "عَلِمَ كُلَّ شَيْءٍ قَبْلَ كَوْنِهِ": "‘alima koulla chay’in qabla kawnih",
   "كَلَّمَ مُوسَى بِكَلَامِهِ": "kallama Moûsâ bi-kalâmih",
-  "لَا إِلَٰهَ إِلَّا اللَّهُ": "lâ ilâha illa Llâh",
   "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا ۝٤٠": "Mâ kâna Mouhammadoun abâ ahadin min rijâlikoum, wa lâkin rasoûla Llâhi wa khâtama n-nabiyyîn, wa kâna Llâhou bi-koulli chay’in ‘alîmâ.",
   "مُحَمَّد": "Mouhammad",
   "مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ": "Mouhammad, salla Llâhou ‘alayhi wa sallam",
-  "وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ": "wa ach-hadou anna Mouhammadan rasoûlou Llâh",
   "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ": "wa anna l-Qour’âna kalâmou Llâhi laysa bi-makhloûq",
   "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ وَشَرَحَ بِهِ دِينَهُ القَوِيمَ": "wa anzala ‘alayhi kitâbahou l-hakîm, wa charaha bihi dînahou l-qawîm",
-  "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ ۝٢٥": "Wa mâ arsalnâ min qablika min rasoûlin illâ noûhî ilayhi annahou lâ ilâha illâ ana fa‘boudoûn."
+  "وَاحِد": "wâhid",
+  "وَالإِيمَانُ بِالقَدَرِ خَيْرِهِ وَشَرِّهِ حُلْوِهِ وَمُرِّهِ": "wa l-îmânou bi-l-qadari khayrihi wa charrihi houlwihi wa mourrih"
  },
  "tableaux": [
   {
@@ -64,8 +53,8 @@
      "t": "titre",
      "q": 0,
      "n": "Leçon 3",
-     "x": "La parole de Dieu<br>et ses envoyés",
-     "s": "Lecture guidée de la رِسَالَة, suite du chapitre 1"
+     "x": "Sa parole, le destin<br>et les prophètes",
+     "s": "Lecture guidée de la رِسَالَة, chapitre 1"
     }
    ]
   },
@@ -77,8 +66,8 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Que veut dire لَا إِلَٰهَ إِلَّا اللَّهُ ?",
-     "y": "Il n'y a d'autre divinité que Dieu"
+     "x": "Que veut dire le mot وَاحِد ?",
+     "y": "Un, unique"
     },
     {
      "t": "qu",
@@ -88,17 +77,22 @@
      "y": "Six"
     }
    ],
-   "s": "رِسَالَة, chapitre 9, p. 32, et chapitre 1, p. 13"
+   "s": "رِسَالَة, chapitre 1, p. 13"
   },
   {
    "p": 2,
-   "h": "Dieu parle",
+   "h": "Dieu a parlé à Moïse",
    "e": [
     {
      "t": "cit",
      "q": 1,
      "a": "كَلَّمَ مُوسَى بِكَلَامِهِ",
      "f": "« Il a parlé à Moïse avec Sa Parole. »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« il s'est manifesté au Mont qui, frappé par sa Majesté, a été nivelé au sol »"
     }
    ],
    "s": "رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi"
@@ -111,26 +105,66 @@
      "t": "cit",
      "q": 1,
      "a": "وَأَنَّ القُرْآنَ كَلَامُ اللَّهِ لَيْسَ بِمَخْلُوقٍ",
-     "f": "« Le Coran est la parole de Dieu, non point créée. »"
+     "f": "« Le Coran est la parole de Dieu, non point créée »"
     }
    ],
    "s": "رِسَالَة, chapitre 1, p. 15. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 2,
-   "h": "À quoi sert ce Livre ?",
+   "p": 3,
+   "h": "Le bien et le mal, le doux et l'amer",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ<br>وَشَرَحَ بِهِ دِينَهُ القَوِيمَ",
-     "f": "« Dieu a révélé à son Prophète son Livre plein de sagesse. » « Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »"
+     "a": "وَالإِيمَانُ بِالقَدَرِ خَيْرِهِ وَشَرِّهِ<br>حُلْوِهِ وَمُرِّهِ",
+     "f": "« croire à la prédestination du mal comme du bien ; de ce qui est douceur, comme de ce qui est amertume »"
     }
    ],
-   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 1, p. 15-16. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
+   "h": "Il sait avant",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "عَلِمَ كُلَّ شَيْءٍ قَبْلَ كَوْنِهِ",
+     "f": "« Il a connaissance de toute chose avant qu'elle ne soit »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Ses serviteurs « ne prononcent point de parole et ne font point d'acte » qu'il n'ait décidé"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 16. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Celui qu'il guide",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "f": "« Par sa grâce, il dirige qui il veut dans la bonne voie et il l'assiste »"
+    },
+    {
+     "t": "cit",
+     "q": 1,
+     "f": "« Dans sa justice, il égare qui il veut et il l'abandonne »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Rien, « dans son royaume », « qui ne résulte point de sa volonté »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 1, p. 16. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
    "h": "Pourquoi des envoyés ?",
    "e": [
     {
@@ -143,21 +177,7 @@
    "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
-   "h": "Un même message",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ ۝٢٥",
-     "f": "« Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : Point de divinité en dehors de Moi. Adorez-Moi donc. »",
-     "qf": 2
-    }
-   ],
-   "s": "Coran, sourate 21, verset 25. Trad. M. Hamidullah"
-  },
-  {
-   "p": 3,
+   "p": 4,
    "h": "Le mot à retenir",
    "e": [
     {
@@ -228,89 +248,17 @@
    "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 5,
-   "h": "Le Messager de Dieu",
+   "p": 4,
+   "h": "Le Livre qu'il a reçu",
    "e": [
     {
-     "t": "lig",
+     "t": "cit",
      "q": 1,
-     "a": "أَشْهَدُ",
-     "f": "Je témoigne",
-     "s": "Le mot revient dans les deux moitiés"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "رَسُولُ اللَّهِ",
-     "f": "Le Messager de Dieu",
-     "s": "Il transmet le message de Dieu"
+     "a": "وَأَنْزَلَ عَلَيْهِ كِتَابَهُ الحَكِيمَ<br>وَشَرَحَ بِهِ دِينَهُ القَوِيمَ",
+     "f": "« Dieu a révélé à son Prophète son Livre plein de sagesse. » « Par lui, il a expliqué sa religion bien établie, a dirigé les hommes dans la voie droite. »"
     }
    ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La première moitié",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "أَشْهَدُ أَنْ<br>لَا إِلَٰهَ إِلَّا اللَّهُ",
-     "f": "« Je témoigne qu'il n'y a d'autre divinité que Dieu »"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La seconde moitié",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "وَأَشْهَدُ أَنَّ مُحَمَّدًا<br>رَسُولُ اللَّهِ",
-     "f": "« Je témoigne que Muhammad est le Messager de Dieu »"
-    },
-    {
-     "t": "rep",
-     "q": 1
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La shahada complète",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
-     "f": "Je témoigne qu'il n'y a d'autre divinité que Dieu,<br>et que Muhammad est le Messager de Dieu"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 9, p. 32. Voix : iSurrender (CC BY-SA)"
-  },
-  {
-   "p": 5,
-   "h": "Où l'entend-on ?",
-   "e": [
-    {
-     "t": "pt",
-     "q": 1,
-     "x": "Dans l'appel à la prière : les deux mêmes témoignages (chapitre 9, p. 32)"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Dans la prière, en position assise : une forme plus longue, le تَشَهُّد (chapitre 10, p. 35)"
-    }
-   ],
-   "s": "رِسَالَة. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 1, p. 17. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -338,7 +286,7 @@
      "y": "Non, il est le dernier"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 1, p. 15 et 17"
+   "s": "Réponses : رِسَالَة, chapitre 1, p. 15-17"
   },
   {
    "p": 5,
@@ -347,12 +295,12 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Répéter la shahada, moitié par moitié, puis en entier"
+     "x": "Répéter le mot رَسُول"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Retenir le mot رَسُول"
+     "x": "Réécouter le verset de la sourate 33"
     },
     {
      "t": "suite",
@@ -361,7 +309,7 @@
      "x": "Suite du chapitre 1 : le Jour Dernier"
     }
    ],
-   "s": "رِسَالَة, chapitre 1, p. 17-19. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 1, p. 17-20. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }
