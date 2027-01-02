@@ -1,25 +1,28 @@
 {
- "numero": 43,
- "titre": "Saluer, entrer et visiter",
+ "numero": 44,
+ "titre": "Saluer, visiter et se souvenir de Dieu",
  "plan": [
   "Rappel",
   "Saluer",
   "Qui salue qui ?",
-  "Entrer chez les gens",
-  "À la mosquée et en voyage"
+  "Entrer, et visiter",
+  "Se souvenir de Dieu"
  ],
  "recitations": [],
  "phon": {
   "الحَمْدُ لِلَّهِ": "al-hamdou li-Llâh",
+  "الدُّعَاء": "ad-dou‘â’",
+  "الذِّكْر": "adh-dhikr",
   "السَّلَامُ عَلَيْكُمْ": "as-salâmou ‘alaykoum",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
+  "اللَّهُمَّ بِاسْمِكَ وَضَعْتُ جَنْبِي وَبِاسْمِكَ أَرْفَعُهُ": "Allâhoumma bi-smika wada‘tou janbî wa bi-smika arfa‘ouh",
+  "اللَّهُمَّ بِكَ نُصْبِحُ وَبِكَ نُمْسِي وَبِكَ نَحْيَا وَبِكَ نَمُوتُ": "Allâhoumma bika nousbihou wa bika noumsî wa bika nahyâ wa bika namoût",
   "بِسْمِ اللَّهِ": "bismi Llâh",
+  "ذِكْرُ اللَّهِ عِنْدَ أَمْرِهِ وَنَهْيِهِ": "dhikrou Llâhi ‘inda amrihi wa nahyih",
   "رِسَالَة": "Risâla",
-  "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ": "soubhâna l-ladhî sakhkhara lanâ hâdhâ wa mâ kounnâ lahou mouqrinîn",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "فَلَا تَدْخُلْ بَيْتًا فِيهِ أَحَدٌ حَتَّى تَسْتَأْذِنَ ثَلَاثًا": "fa-lâ tadkhoul baytan fîhi ahadoun hattâ tasta’dhina thalâthâ",
-  "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ": "wa innâ ilâ rabbinâ la-mounqaliboûn",
   "وَرَدُّ السَّلَامِ وَاجِبٌ وَالِابْتِدَاءُ بِهِ سُنَّةٌ": "wa raddou s-salâmi wâjiboun wa l-ibtidâ’ou bihi sounna",
   "وَعَلَيْكُمُ السَّلَامُ": "wa ‘alaykoumou s-salâm",
   "وَلَا يَتَنَاجَى اثْنَانِ دُونَ وَاحِدٍ": "wa lâ yatanâja thnâni doûna wâhid",
@@ -34,7 +37,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quarante-troisième leçon"
+     "f": "Bienvenue dans la quarante-quatrième leçon"
     }
    ]
   },
@@ -44,15 +47,15 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 43",
-     "x": "Saluer, entrer<br>et visiter",
+     "n": "Leçon 44",
+     "x": "Saluer, visiter<br>et se souvenir de Dieu",
      "s": "Lecture guidée de la رِسَالَة, chapitre 43"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 42",
+   "h": "Rappel de la leçon 43",
    "e": [
     {
      "t": "qu",
@@ -126,13 +129,17 @@
   },
   {
    "p": 3,
-   "h": "Ne laisser personne de côté",
+   "h": "Avec les juifs et les chrétiens",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
+     "q": 0,
+     "x": "« On ne devra pas adresser le premier le salām aux Juifs ou aux Chrétiens »"
+    },
+    {
+     "t": "pt",
      "q": 1,
-     "a": "وَلَا يَتَنَاجَى اثْنَانِ دُونَ وَاحِدٍ",
-     "f": "« Deux personnes ne doivent pas faire des apartés »"
+     "x": "« il faut répondre : ʿalayka »"
     }
    ],
    "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
@@ -164,11 +171,81 @@
    "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
   },
   {
+   "p": 4,
+   "h": "Ne laisser personne de côté",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يَتَنَاجَى اثْنَانِ دُونَ وَاحِدٍ",
+     "f": "« Deux personnes ne doivent pas faire des apartés »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 5,
-   "h": "Respecter la mosquée",
+   "h": "Deux mots à retenir",
+   "e": [
+    {
+     "t": "lig",
+     "q": 1,
+     "a": "الذِّكْر",
+     "f": "Se souvenir de Dieu",
+     "s": "avec la langue et le cœur"
+    },
+    {
+     "t": "lig",
+     "q": 2,
+     "a": "الدُّعَاء",
+     "f": "Demander à Dieu",
+     "s": "dans ta langue aussi"
+    },
+    {
+     "t": "rep",
+     "q": 3
+    }
+   ],
+   "s": "Mots tirés du livre, رِسَالَة, chapitre 43, p. 130"
+  },
+  {
+   "p": 5,
+   "h": "Le plus beau souvenir",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "ذِكْرُ اللَّهِ عِنْدَ أَمْرِهِ وَنَهْيِهِ",
+     "f": "« l'évocation de Dieu dans ce qu'il ordonne et défend »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Le matin et le soir",
    "g": [
     [
-     "mosquee",
+     "aube",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "اللَّهُمَّ بِكَ نُصْبِحُ وَبِكَ نُمْسِي<br>وَبِكَ نَحْيَا وَبِكَ نَمُوتُ",
+     "f": "« c'est grâce à Toi que nous voyons le matin et le soir, grâce à Toi que nous vivons »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Avant de dormir",
+   "g": [
+    [
+     "etoiles",
      0
     ]
    ],
@@ -176,39 +253,16 @@
     {
      "t": "pt",
      "q": 0,
-     "x": "On n'y travaille pas"
+     "x": "La main droite sous la joue droite"
     },
     {
-     "t": "pt",
+     "t": "cit",
      "q": 1,
-     "x": "On n'y prend pas de repas, seulement « des choses légères »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "On ne s'y coupe ni la moustache, ni les ongles"
+     "a": "اللَّهُمَّ بِاسْمِكَ وَضَعْتُ جَنْبِي وَبِاسْمِكَ أَرْفَعُهُ",
+     "f": "« c'est en Ton nom que j'étends mon côté ; c'est en Ton nom que je le relèverai »"
     }
    ],
-   "s": "رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "Partir en voyage",
-   "e": [
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ",
-     "f": "« Gloire à Celui qui nous a soumis tout cela »"
-    },
-    {
-     "t": "mot",
-     "q": 1,
-     "a": "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
-     "f": "« C'est à notre Seigneur que nous ferons retour »"
-    }
-   ],
-   "s": "Coran, sourate 43, versets 13 et 14, cités dans la رِسَالَة, chapitre 43, p. 133"
+   "s": "رِسَالَة, chapitre 43, p. 131-132. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -236,7 +290,7 @@
      "y": "De parler bas à deux"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 43, p. 130-134"
+   "s": "Réponses : رِسَالَة, chapitre 43, p. 130-132"
   },
   {
    "p": 5,
@@ -255,8 +309,8 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 44",
-     "x": "Chapitre 43, suite : les invocations de la journée"
+     "n": "Leçon 45",
+     "x": "Chapitre 43, suite : les invocations, la mosquée et le voyage"
     }
    ],
    "s": "رِسَالَة, chapitre 43, p. 130-134. Trad. L. Bercher, revue par M. Zawi"

@@ -115,7 +115,7 @@ Terminons par trois questions. Première question. Pour payer la zakat, combien 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents. Et si tu as assez d'argent, note la date, pour compter ton année. Dans la leçon vingt-neuf, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents. Et si tu as assez d'argent, note la date, pour compter ton année. Dans la leçon vingt-neuf, nous verrons les troupeaux, et le don de la fin du Ramadan. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 25 à 27, p. 59-64. Trad. L. Bercher, revue par M. Zawi*
 

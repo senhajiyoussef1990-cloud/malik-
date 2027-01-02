@@ -1,17 +1,17 @@
-# Leçon 38 : Partager un héritage
+# Leçon 39 : Partager un héritage
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-huitième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-neuvième leçon.
 
 Beaucoup de familles se disputent pour un héritage. اللَّه, سُبْحَانَهُ وَتَعَالَى, a donc fixé Lui-même la part de chacun, dans le Coran. Nous allons voir les parts les plus simples. Pour un vrai partage, on va toujours voir un spécialiste.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 37**
+**Rappel de la leçon 38**
 
 D'abord, deux questions sur la leçon précédente. Quelqu'un accuse une personne. Qui doit apporter la preuve ? [silence 4 s] Celui qui accuse. Après une mort, que règle-t-on d'abord : les dettes, ou l'héritage ? [silence 4 s] Les dettes.
 
@@ -62,6 +62,12 @@ Les enfants prennent ce qui reste, après les parents et l'époux. Quand il y a 
 
 *Source : رِسَالَة, chapitre 39, p. 116. Trad. L. Bercher, revue par M. Zawi*
 
+**Les frères, les sœurs, les grands-parents**
+
+Et les frères et sœurs ? Ils héritent seulement si le mort n'a laissé ni père, ni fils. Une sœur seule reçoit la moitié. Deux sœurs ou plus, les deux tiers. Ceux qui ont la même mère, mais pas le même père, reçoivent un sixième chacun. S'ils sont plusieurs, ils se partagent un tiers. La grand-mère reçoit un sixième, si la mère n'est plus là. Le grand-père remplace souvent le père.
+
+*Source : رِسَالَة, chapitre 39, p. 117-119. Trad. L. Bercher, revue par M. Zawi*
+
 
 ### 5. Un exemple
 
@@ -70,6 +76,12 @@ Les enfants prennent ce qui reste, après les parents et l'époux. Quand il y a 
 Cinquième partie. Faisons un calcul ensemble. Un homme laisse vingt-quatre mille euros, sa femme, un fils et une fille. Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros. On fait trois parts de sept mille. Le fils en prend deux : quatorze mille. La fille en prend une : sept mille.
 
 *Source : Calcul de la leçon, d'après la رِسَالَة, chapitre 39, p. 115-116*
+
+**Et s'il n'y a pas assez ?**
+
+Parfois, on additionne toutes les parts, et l'on trouve plus que ce qu'il y a. Alors, on baisse un peu la part de chacun. Personne n'est oublié.
+
+*Source : رِسَالَة, chapitre 39, p. 120. Trad. L. Bercher, revue par M. Zawi*
 
 **Des cas particuliers**
 
@@ -85,7 +97,7 @@ Terminons par trois questions. Première question. Un homme meurt, et il a un en
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros. Et note l'adresse d'un imam, et celle d'un notaire. Dans la leçon trente-neuf, nous parlerons de la langue, du respect, et de la famille. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros. Et note l'adresse d'un imam, et celle d'un notaire. Dans la leçon quarante, nous verrons ce qui est permis, et ce qui est interdit. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 39 et 40, p. 115-127. Trad. L. Bercher, revue par M. Zawi*
 

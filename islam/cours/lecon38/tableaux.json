@@ -1,5 +1,5 @@
 {
- "numero": 37,
+ "numero": 38,
  "titre": "Être juste avec les autres",
  "plan": [
   "Rappel",
@@ -32,7 +32,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-septième leçon"
+     "f": "Bienvenue dans la trente-huitième leçon"
     }
    ]
   },
@@ -42,7 +42,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 37",
+     "n": "Leçon 38",
      "x": "Être juste<br>avec les autres",
      "s": "Lecture guidée de la رِسَالَة, chapitre 38"
     }
@@ -50,7 +50,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 36",
+   "h": "Rappel de la leçon 37",
    "e": [
     {
      "t": "qu",
@@ -71,19 +71,6 @@
   },
   {
    "p": 2,
-   "h": "Prouver ce que l'on dit",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالبَيِّنَةُ عَلَى المُدَّعِي وَاليَمِينُ عَلَى مَنْ أَنْكَرَ",
-     "f": "« Le demandeur est tenu de fournir la preuve »… « le serment incombe à celui qui nie »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 38, p. 110. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
    "h": "Et les punitions ?",
    "e": [
     {
@@ -98,6 +85,19 @@
     }
    ],
    "s": "Le chapitre 37 (p. 101-110) : les crimes et les peines"
+  },
+  {
+   "p": 2,
+   "h": "Prouver ce que l'on dit",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالبَيِّنَةُ عَلَى المُدَّعِي وَاليَمِينُ عَلَى مَنْ أَنْكَرَ",
+     "f": "« Le demandeur est tenu de fournir la preuve »… « le serment incombe à celui qui nie »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 38, p. 110. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -128,6 +128,18 @@
     }
    ],
    "s": "رِسَالَة, chapitre 38, p. 111. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une maison, deux étages",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« la mise en état du rez-de-chaussée est à la charge du propriétaire de celui-ci »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 38, p. 113. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
@@ -173,6 +185,18 @@
    "s": "رِسَالَة, chapitre 38, p. 112. Trad. L. Bercher, revue par M. Zawi"
   },
   {
+   "p": 4,
+   "h": "Si tes bêtes font des dégâts",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Les dégâts causés de nuit par les animaux … engagent la responsabilité des propriétaires »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 38, p. 113. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 5,
    "h": "Celui qui ne peut pas payer",
    "e": [
@@ -190,6 +214,18 @@
     }
    ],
    "s": "رِسَالَة, chapitre 38, p. 113-114. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Partager ce qui est à plusieurs",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Ce qui est partageable sans dommage est partagé »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 38, p. 114. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -249,7 +285,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 38",
+     "n": "Leçon 39",
      "x": "Chapitre 39 : partager un héritage"
     }
    ],

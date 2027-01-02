@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-huitième leçon.",
+  "texte": "Bienvenue dans cette trente-neuvième leçon.",
   "silence": 0.8
  },
  {
@@ -188,120 +188,150 @@
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Faisons un calcul ensemble. Un homme laisse vingt-quatre mille euros, sa femme, un fils et une fille.",
+  "texte": "Et les frères et sœurs ? Ils héritent seulement si le mort n'a laissé ni père, ni fils. Une sœur seule reçoit la moitié. Deux sœurs ou plus, les deux tiers.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros.",
+  "texte": "Ceux qui ont la même mère, mais pas le même père, reçoivent un sixième chacun. S'ils sont plusieurs, ils se partagent un tiers.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "On fait trois parts de sept mille. Le fils en prend deux : quatorze mille.",
-  "silence": 0.6
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "La fille en prend une : sept mille.",
+  "texte": "La grand-mère reçoit un sixième, si la mère n'est plus là. Le grand-père remplace souvent le père.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Deux cas à connaître, surtout si tu es converti.",
+  "texte": "Cinquième partie. Faisons un calcul ensemble. Un homme laisse vingt-quatre mille euros, sa femme, un fils et une fille.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Dans l'école malikite, on n'hérite pas entre un musulman et un non-musulman. Mais une personne peut faire un don, ou un testament.",
+  "texte": "Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "D'autres savants ont permis à un converti d'hériter de ses parents. Avant de décider, parle avec un imam, et avec un notaire.",
+  "texte": "On fait trois parts de sept mille. Le fils en prend deux : quatorze mille.",
   "silence": 0.6
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "Et celui qui a tué quelqu'un exprès n'hérite pas de lui.",
+  "texte": "La fille en prend une : sept mille.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Parfois, on additionne toutes les parts, et l'on trouve plus que ce qu'il y a.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Un huitième.",
-  "silence": 0.8
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Deuxième question. Il n'y a qu'une fille, sans fils. Quelle est sa part ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "La moitié.",
-  "silence": 0.8
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Troisième question. Pour un vrai partage, qui va-t-on voir ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "Un spécialiste.",
-  "silence": 0.8
+  "texte": "Alors, on baisse un peu la part de chacun. Personne n'est oublié.",
+  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Deux cas à connaître, surtout si tu es converti.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros.",
+  "texte": "Dans l'école malikite, on n'hérite pas entre un musulman et un non-musulman. Mais une personne peut faire un don, ou un testament.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et note l'adresse d'un imam, et celle d'un notaire.",
+  "texte": "D'autres savants ont permis à un converti d'hériter de ses parents. Avant de décider, parle avec un imam, et avec un notaire.",
   "silence": 0.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon trente-neuf, nous parlerons de la langue, du respect, et de la famille.",
+  "texte": "Et celui qui a tué quelqu'un exprès n'hérite pas de lui.",
+  "silence": 0.9
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Première question. Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Un huitième.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Deuxième question. Il n'y a qu'une fille, sans fils. Quelle est sa part ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t13p4",
+  "scene": 13,
+  "texte": "La moitié.",
+  "silence": 0.8
+ },
+ {
+  "id": "t13p5",
+  "scene": 13,
+  "texte": "Troisième question. Pour un vrai partage, qui va-t-on voir ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t13p6",
+  "scene": 13,
+  "texte": "Un spécialiste.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros.",
   "silence": 0.6
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Et note l'adresse d'un imam, et celle d'un notaire.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Dans la leçon quarante, nous verrons ce qui est permis, et ce qui est interdit.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

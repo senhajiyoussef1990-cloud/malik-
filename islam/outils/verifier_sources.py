@@ -5,6 +5,11 @@ import argparse, json, re, runpy, unicodedata
 from pathlib import Path
 p = argparse.ArgumentParser(); p.add_argument("lecon"); p.add_argument("--arabe", nargs="+"); p.add_argument("--francais"); p.add_argument("--coran"); a = p.parse_args()
 L = runpy.run_path(str(Path(__file__).resolve().parents[1] / "cours" / a.lecon / "lecon.py"))
+OCR = [("format communaut", "formant communaut"), ("donnc la", "donné la"), ("et Fautre", "et l'autre"), ("entrame", "entraîne"), ("dormer a qui vous a prive", "donner à qui vous a privé"), ("dormer a qui", "donner à qui"), ("vos meres qui vous allaites", "vos mères qui vous ont allaités"), ("Celio qui", "Celui qui"), ("hammdm", "hammam"), ("saldm", "salam"), ("dans les manages", "dans les mariages"), ("Pattitude", "l'attitude"), ("zakdt", "zakât"), ("rue du gibier", "tue du gibier"), ("reparation sous", "réparation sous")]
+def lire(f):
+    s = open(f).read()
+    for a, b in OCR: s = re.sub(r"\s+".join(map(re.escape, a.split())), b, s)
+    return s
 def ar(s):
     s = re.sub(r"PageV\d+P\d+|ms\d+|[أإآٱ]", lambda m: "ا" if len(m[0]) == 1 else "", s)
     return re.sub(r"[^\u0621-\u064a]", "", s.replace("ى", "ي").replace("ئ", "ي").replace("ؤ", "و").replace("ـ", ""))
@@ -12,12 +17,12 @@ def fr(s):
     s = re.sub("سُنَّة", "sunna", re.sub("وَاجِب", "wajib", s))      # dits en arabe, écrits en lettres latines dans la traduction
     s = unicodedata.normalize("NFD", s.lower().replace("œ", "oe").replace("cceur", "coeur").replace("cosur", "coeur"))
     return re.sub(r"[^a-z]", "", re.sub(r"\[.*?\]|<.*?>", "", s))
-Q = json.load(open(a.coran)); livres = [ar(open(f).read()) for f in a.arabe]; brut = open(a.francais).read()
+Q = json.load(open(a.coran)); livres = [ar(open(f).read()) for f in a.arabe]; brut = lire(a.francais)
 # fautes de numérisation connues, et « salam » que nous écrivons « salut »
 for x, y in ((r"\bII\b", "Il"), (r"\btaions\b", "talons"), (r"\bpares\b", "parcs"), (r"(?s)(quand\s+on\s+n.est\s+pas\s+sur)\s.{0,2600}?(de\s+leur\s+purete,)", r"\1 \2"), (r"\{bulug\)", ""), (r"<[^<>\n]{0,4}[)>]|[<>]", ""), (r"\{al-qadar\)", ""), (r"s.est\s+manifests\b", "s est manifeste"), (r"\bSurma\b", "Sunna"), (r"\bgouvemer\b", "gouverner"), (r"\be'est\b", "c'est"), (r"\b6\s+(mon|Prophete)", r"o \1"), (r"\bcsuvres\b", "oeuvres"), (r"\btoumera\b", "tournera"), (r"\bdone\b", "donc"), (r"\bdisapprobation", "desapprobation"), (r"\boil\b", "ou"), (r"\braeme\b", "meme"), (r"\(jandba\)m", ""), (r"\brhomme\b", "l'homme"), (r"(?s)commencant\s+par\s+la\s+\(\s*1.{0,260}?partie\s+anterieure", "commencant par la partie anterieure"), (r"\bappait\b", "apparait"), (r"(?s)sur\s+la\s+face\s+=\^\s+30.{0,150}?etc\s+externe", "sur la face externe"), (r"\b[I1]'", "l'"), (r"<[^<>\s]{0,3}[)>]", ""), ("afm", "afin"), (r"\bceuvres", "oeuvres"), (r"\bespnt\b", "esprit"), (r"\btoumer\b", "tourner"), (r"\bSata\b", "Safa"), (r"\bd\$ ta\b", "de ta"), (r"\bceil\b", "oeil"), (r"\bmines\b", "ruines"), (r"\bvceu\b", "voeu"), (r"\brallaitement\b", "l'allaitement"), (r"\bsejoumera\b", "sejournera"), (r"\bjeiine\b", "jeune"), (r"\b(que|si|et|ou|ce\s+que)\s+Ton\b", r"\1 l'on"), (r"acte\s+est\s+subordonne\s+a\b", "acte est subordonnee a"), (r"(?s)fais\s+que\s+je\s+sois\s+du\s.{0,260}?nombre\s+des\s+repentants", "fais que je sois du nombre des repentants"), ("husnaf>", "husna)"), (r"\([^()]*\)", ""), ("appns", "appris"), (r"\b(saldm|salam)\b", "salut")): brut = re.sub(x, y, brut)
 brutfr = lambda s: fr(s).replace("muhammad", "")      # dit en arabe, comme le nom de Dieu
 entier = lambda s: brutfr(re.sub(r"[\[\]]", "", s))       # avec les mots que le traducteur met entre crochets : ils sont dans le livre
-livre = brutfr(re.sub(r"\[[^\]]{0,200}\]", "", brut)) + "|" + entier(brut) + "|" + brutfr(brut) + "|" + brutfr(open(a.francais).read()) + "|" + brutfr(re.sub(r"<[^<>\n]{0,4}[)>]|[<>]|[({][^(){}\n]{1,30}\)", "", open(a.francais).read()).replace("manifests", "manifeste")); faux = n = 0
+livre = brutfr(re.sub(r"\[[^\]]{0,200}\]", "", brut)) + "|" + entier(brut) + "|" + brutfr(brut) + "|" + brutfr(lire(a.francais)) + "|" + brutfr(re.sub(r"<[^<>\n]{0,4}[)>]|[<>]|[({][^(){}\n]{1,30}\)", "", lire(a.francais)).replace("manifests", "manifeste")); faux = n = 0
 def dit(ok, quoi, ou):
     global faux, n; n += 1; faux += not ok; print("OK   " if ok else "ÉCART", ou, "|", quoi[:90])
 ref = None

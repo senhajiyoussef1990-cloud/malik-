@@ -121,9 +121,9 @@ Terminons par trois questions. Première question. Quelles sont les trois partie
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Retiens le mot نِيَّة. Et avant une bonne action, demande-toi : pour qui est-ce que je la fais ? Dans la leçon six, nous passons à la pratique : les ablutions, geste par geste. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Retiens le mot نِيَّة. Et avant une bonne action, demande-toi : pour qui est-ce que je la fais ? Dans la leçon six, nous passons à la pratique : comment se préparer à prier. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
-*Source : رِسَالَة, chapitres 2 à 4, p. 22-28. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitres 2 et 3, p. 22-26. Trad. L. Bercher, revue par M. Zawi*
 
 
 ## Sources vérifiées

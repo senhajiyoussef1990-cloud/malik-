@@ -1,30 +1,29 @@
 {
- "numero": 44,
- "titre": "Les invocations de la journée",
+ "numero": 45,
+ "titre": "Les invocations, la mosquée et le voyage",
  "plan": [
   "Rappel",
-  "Se souvenir de Dieu",
+  "En sortant de chez soi",
   "Après la prière",
-  "Du matin au soir",
-  "Lire le Coran"
+  "Être protégé",
+  "La mosquée, le Coran et le voyage"
  ],
  "recitations": [],
  "phon": {
   "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ": "a‘oûdhou bi-kalimâti Llâhi t-tâmmâti min charri mâ khalaq",
   "الحَمْدُ لِلَّهِ": "al-hamdou li-Llâh",
-  "الدُّعَاء": "ad-dou‘â’",
-  "الذِّكْر": "adh-dhikr",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
   "اللَّه": "Allâh",
   "اللَّهُ أَكْبَرُ": "Allâhou akbar",
   "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ": "Allâhoumma innî a‘oûdhou bika an adilla aw oudall, aw azilla aw ouzall, aw azlima aw ouzlam, aw ajhala aw youjhala ‘alayy",
-  "اللَّهُمَّ بِاسْمِكَ وَضَعْتُ جَنْبِي وَبِاسْمِكَ أَرْفَعُهُ": "Allâhoumma bi-smika wada‘tou janbî wa bi-smika arfa‘ouh",
-  "اللَّهُمَّ بِكَ نُصْبِحُ وَبِكَ نُمْسِي وَبِكَ نَحْيَا وَبِكَ نَمُوتُ": "Allâhoumma bika nousbihou wa bika noumsî wa bika nahyâ wa bika namoût",
-  "ذِكْرُ اللَّهِ عِنْدَ أَمْرِهِ وَنَهْيِهِ": "dhikrou Llâhi ‘inda amrihi wa nahyih",
+  "بِسْمِ اللَّهِ": "bismi Llâh",
   "رِسَالَة": "Risâla",
   "سُبْحَانَ اللَّهِ": "soubhâna Llâh",
+  "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ": "soubhâna l-ladhî sakhkhara lanâ hâdhâ wa mâ kounnâ lahou mouqrinîn",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
   "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ": "lâ ilâha illa Llâhou wahdahou lâ charîka lah, lahou l-moulkou wa lahou l-hamdou wa houwa ‘alâ koulli chay’in qadîr",
+  "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ": "mâ châ’a Llâh, lâ qouwwata illâ bi-Llâh",
+  "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ": "wa innâ ilâ rabbinâ la-mounqaliboûn",
   "وَالتَّفَهُّمُ مَعَ قِلَّةِ القِرَاءَةِ أَفْضَلُ": "wa t-tafahhoumou ma‘a qillati l-qirâ’ati afdal"
  },
  "tableaux": [
@@ -35,7 +34,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quarante-quatrième leçon"
+     "f": "Bienvenue dans la quarante-cinquième leçon"
     }
    ]
   },
@@ -45,15 +44,15 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 44",
-     "x": "Les invocations<br>de la journée",
+     "n": "Leçon 45",
+     "x": "Les invocations, la mosquée<br>et le voyage",
      "s": "Lecture guidée de la رِسَالَة, chapitre 43"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 43",
+   "h": "Rappel de la leçon 44",
    "e": [
     {
      "t": "qu",
@@ -74,41 +73,16 @@
   },
   {
    "p": 2,
-   "h": "Deux mots à retenir",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "الذِّكْر",
-     "f": "Se souvenir de Dieu",
-     "s": "avec la langue et le cœur"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "الدُّعَاء",
-     "f": "Demander à Dieu",
-     "s": "dans ta langue aussi"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "Mots tirés du livre, رِسَالَة, chapitre 43, p. 130"
-  },
-  {
-   "p": 2,
-   "h": "Le plus beau souvenir",
+   "h": "En sortant de chez toi",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "ذِكْرُ اللَّهِ عِنْدَ أَمْرِهِ وَنَهْيِهِ",
-     "f": "« l'évocation de Dieu dans ce qu'il ordonne et défend »"
+     "a": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ<br>أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ<br>أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ",
+     "f": "« garde-moi d'errer ou d'induire en erreur »… « de commettre ou de subir une iniquité »"
     }
    ],
-   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -152,33 +126,13 @@
    "s": "رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
-   "h": "Le matin et le soir",
-   "g": [
-    [
-     "aube",
-     0
-    ]
-   ],
+   "p": 3,
+   "h": "Aux toilettes",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 1,
-     "a": "اللَّهُمَّ بِكَ نُصْبِحُ وَبِكَ نُمْسِي<br>وَبِكَ نَحْيَا وَبِكَ نَمُوتُ",
-     "f": "« c'est grâce à Toi que nous voyons le matin et le soir, grâce à Toi que nous vivons »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "En sortant de chez toi",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ<br>أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ<br>أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ",
-     "f": "« garde-moi d'errer ou d'induire en erreur »… « de commettre ou de subir une iniquité »"
+     "x": "« Louange à Dieu qui m'a gratifié des délices de la nourriture »"
     }
    ],
    "s": "رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi"
@@ -202,10 +156,27 @@
   },
   {
    "p": 4,
-   "h": "Avant de dormir",
+   "h": "En rentrant chez toi",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Il n'y a de puissance qu'en Dieu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Respecter la mosquée",
    "g": [
     [
-     "etoiles",
+     "mosquee",
      0
     ]
    ],
@@ -213,16 +184,20 @@
     {
      "t": "pt",
      "q": 0,
-     "x": "La main droite sous la joue droite"
+     "x": "On n'y travaille pas"
     },
     {
-     "t": "cit",
+     "t": "pt",
      "q": 1,
-     "a": "اللَّهُمَّ بِاسْمِكَ وَضَعْتُ جَنْبِي وَبِاسْمِكَ أَرْفَعُهُ",
-     "f": "« c'est en Ton nom que j'étends mon côté ; c'est en Ton nom que je le relèverai »"
+     "x": "On n'y prend pas de repas, seulement « des choses légères »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "On ne s'y coupe ni la moustache, ni les ongles"
     }
    ],
-   "s": "رِسَالَة, chapitre 43, p. 131-132. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -239,6 +214,42 @@
   },
   {
    "p": 5,
+   "h": "Partir en voyage",
+   "e": [
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ",
+     "f": "« Gloire à Celui qui nous a soumis tout cela »"
+    },
+    {
+     "t": "mot",
+     "q": 1,
+     "a": "وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+     "f": "« C'est à notre Seigneur que nous ferons retour »"
+    }
+   ],
+   "s": "Coran, sourate 43, versets 13 et 14, cités dans la رِسَالَة, chapitre 43, p. 133"
+  },
+  {
+   "p": 5,
+   "h": "Voyager à plusieurs",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Un trajet « d'un jour et d'une nuit ou plus »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Pour le pèlerinage obligatoire : « accompagnée de gens sûrs »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 43, p. 133-134. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Vérifions",
    "e": [
     {
@@ -252,8 +263,8 @@
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "De quel côté se couche-t-on ?",
-     "y": "Le côté droit"
+     "x": "Peut-on faire son travail à la mosquée ?",
+     "y": "Non"
     },
     {
      "t": "qu",
@@ -282,7 +293,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 45",
+     "n": "Leçon 46",
      "x": "Chapitre 44 : se soigner, et rester confiant"
     }
    ],

@@ -1,5 +1,5 @@
 {
- "numero": 36,
+ "numero": 37,
  "titre": "Le testament, les dons et les objets trouvés",
  "plan": [
   "Rappel",
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-sixième leçon"
+     "f": "Bienvenue dans la trente-septième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 36",
+     "n": "Leçon 37",
      "x": "Le testament, les dons<br>et les objets trouvés",
      "s": "Lecture guidée de la رِسَالَة, chapitres 35 et 36"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 35",
+   "h": "Rappel de la leçon 36",
    "e": [
     {
      "t": "qu",
@@ -107,6 +107,18 @@
   },
   {
    "p": 2,
+   "h": "Le cas des esclaves",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« L'affranchissement » : chapitre 35"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 35, p. 94-97. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
    "h": "Qu'est-ce qu'on y écrit ?",
    "e": [
     {
@@ -126,6 +138,23 @@
     }
    ],
    "s": "Conseils de la leçon"
+  },
+  {
+   "p": 3,
+   "h": "Acheter la part de l'autre",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« La šuf'a ne s'exerce que sur les choses indivises »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Celui qui est présent sur les lieux ne peut plus user du droit … après un an »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 97-98. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -168,6 +197,18 @@
      "q": 2,
      "a": "وَلَا يُبَاعُ الحُبُسُ وَإِنْ خَرِبَ",
      "f": "« inaliénable par vente, même s'il tombe en ruines »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 36, p. 100. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Laisser un objet en garantie",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Le nantissement est licite. Il ne devient parfait que par la prise de possession. »"
     }
    ],
    "s": "رِسَالَة, chapitre 36, p. 100. Trad. L. Bercher, revue par M. Zawi"
@@ -262,7 +303,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 37",
+     "n": "Leçon 38",
      "x": "Chapitre 38 : être juste avec les autres"
     }
    ],

@@ -1,11 +1,11 @@
 {
- "numero": 34,
+ "numero": 35,
  "titre": "Se séparer, et protéger les enfants",
  "plan": [
   "Rappel",
   "Le divorce",
+  "Des cas particuliers",
   "Le délai d'attente",
-  "Les droits de la femme",
   "Les enfants et les parents"
  ],
  "recitations": [],
@@ -18,6 +18,7 @@
   "اللَّه": "Allâh",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
+  "فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً": "fa-innahou youharrimou wa in massatan wâhida",
   "وَالحَضَانَةُ لِلْأُمِّ بَعْدَ الطَّلَاقِ": "wa l-hadânatou li-l-oummi ba‘da t-talâq",
   "وَالسُّكْنَى لِكُلِّ مُطَلَّقَةٍ مَدْخُولٍ بِهَا": "wa s-souknâ li-koulli moutallaqatin madkhoûlin bihâ",
   "وَطَلَاقُ الثَّلَاثِ فِي كَلِمَةٍ وَاحِدَةٍ بِدْعَةٌ": "wa talâqou th-thalâthi fî kalimatin wâhidatin bid‘a",
@@ -32,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-quatrième leçon"
+     "f": "Bienvenue dans la trente-cinquième leçon"
     }
    ]
   },
@@ -42,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 34",
+     "n": "Leçon 35",
      "x": "Se séparer,<br>et protéger les enfants",
      "s": "Lecture guidée de la رِسَالَة, chapitres 32 et 33"
     }
@@ -50,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 33",
+   "h": "Rappel de la leçon 34",
    "e": [
     {
      "t": "qu",
@@ -88,19 +89,6 @@
   },
   {
    "p": 2,
-   "h": "La bonne manière",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "أَنْ يُطَلِّقَهَا فِي طُهْرٍ لَمْ يَقْرَبْهَا فِيهِ طَلْقَةً",
-     "f": "« une formule unique »… « durant laquelle il n'a pas eu de rapports sexuels avec elle »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 32, p. 80. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
    "h": "Trois fois d'un coup",
    "e": [
     {
@@ -114,6 +102,75 @@
   },
   {
    "p": 2,
+   "h": "La bonne manière",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "أَنْ يُطَلِّقَهَا فِي طُهْرٍ لَمْ يَقْرَبْهَا فِيهِ طَلْقَةً",
+     "f": "« une formule unique »… « durant laquelle il n'a pas eu de rapports sexuels avec elle »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 80. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 2,
+   "h": "Le partage et le cadeau",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« La femme répudiée avant la consommation du mariage a droit à la moitié de la dot »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Le mari répudiateur doit faire un don à la femme, mais cela reste facultatif. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 81. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Un mari malade, ou disparu",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« on laisse un délai d'un an »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« un délai de quatre années, à compter du jour où la femme a signalé officiellement la disparition »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 81-82. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Des paroles à ne jamais dire",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Jurer de s'éloigner « pendant plus de quatre mois »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« il jeûnera deux mois consécutifs » ou « il nourrira soixante pauvres »"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "« La séparation des époux … rend le mariage à jamais impossible entre eux. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 82-83. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
    "h": "La femme aussi peut partir",
    "e": [
     {
@@ -132,6 +189,24 @@
   },
   {
    "p": 3,
+   "h": "Le même lait",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً",
+     "f": "« même s'il n'y a eu qu'une seule succion »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Pendant les deux premières années"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 84. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
    "h": "Attendre avant de se remarier",
    "e": [
     {
@@ -148,7 +223,7 @@
    "s": "رِسَالَة, chapitre 33, p. 84. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 3,
+   "p": 4,
    "h": "Combien de temps ?",
    "e": [
     {
@@ -264,7 +339,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 35",
+     "n": "Leçon 36",
      "x": "Chapitre 34 : vendre et acheter avec honnêteté"
     }
    ],

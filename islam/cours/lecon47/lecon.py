@@ -4,9 +4,10 @@ neuf()
 NUMERO, TITRE = 47, "Les rêves, les jeux et la science"
 PLAN = ['Rappel', 'Les rêves', 'Bâiller et éternuer', 'Les jeux et les animaux', 'La science, et la fin du livre']
 C = "رِسَالَة, chapitre 45, p. %s. " + B
-T = debut(47, "quarante-septième", "Les rêves, les jeux<br>et la science", "chapitre 45", [
+T = [
+*debut(47, "quarante-septième", "Les rêves, les jeux<br>et la science", "chapitre 45", [
  f"Voici la dernière leçon de ce livre. Nous remercions {DIEU}, qui nous a aidés à arriver jusqu'ici.",
- "Il nous reste quelques petites règles, et un très beau conseil."]) + [
+ "Il nous reste quelques petites règles, et un très beau conseil."]),
 rappel(47, "رِسَالَة, chapitre 44, p. 134", [
  ("Le médicament ou la prière ?", "Les deux", "Quand on est malade : le médicament, ou la prière ?", "Les deux."),
  ("L'horoscope ?", "On le laisse", "Peut-on croire à l'horoscope ?", "Non, on le laisse.")]),
@@ -39,9 +40,9 @@ tb(3, "Quand on éternue", C % 135, [
 tb(4, "Les jeux", C % "135-136", [
  pt(0, "Permis : la course de chevaux, le tir à l'arc"),
  cit(1, "وَلَا يَجُوزُ اللَّعِبُ بِالنَّرْدِ وَلَا بِالشِّطْرَنْجِ", "wa lâ yajoûzou l-la‘ibou bi-n-nardi wa lâ bi-ch-chitranj", "« Ni le jeu de nard, ni le jeu d'échecs ne sont licites »")], [
- "Quatrième partie. A-t-on le droit de s'amuser ? Oui. Les courses de chevaux et le tir à l'arc, par exemple, sont permis.",
- "Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis.",
- "Un autre avis permet les échecs, sans argent, et sans oublier la prière."]),
+ "Quatrième partie. Peut-on jouer ? Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis.",
+ "Un autre avis permet les échecs, sans argent, et sans oublier la prière.",
+ "Mais on a le droit de s'amuser ! Les courses de chevaux et le tir à l'arc, par exemple, sont permis."]),
 tb(4, "Les petites bêtes", C % 136, [
  cit(1, "وَلَوْ لَمْ تُقْتَلْ كَانَ أَحَبَّ إِلَيْنَا", "wa law lam touqtal kâna ahabba ilaynâ", "« il est préférable de ne pas les tuer »")], [
  "Des fourmis entrent dans ta cuisine. Peux-tu les tuer ?",
@@ -52,10 +53,14 @@ tb(4, "Tous enfants d'Adam", C % 136, [
  "Certains sont fiers de leur famille, de leur pays, ou de leur couleur.",
  "Le Prophète a rappelé ceci : vous êtes tous les enfants d'Adam, et Adam vient de la terre.",
  "Personne n'est donc meilleur par sa naissance. Ce qui compte, c'est le cœur, et les actes."]),
+tb(5, 'Les poèmes', "رِسَالَة, chapitre 45, p. 136. " + B, [
+ pt(1, "« Il n'y a pas de mal à réciter des vers »")], [
+ 'Cinquième partie. Aimes-tu les poèmes ? Tu peux en réciter.',
+ 'Mais un peu seulement : cela ne doit pas prendre toute ta vie.']),
 tb(5, "Le mot à retenir", C % "136-137", [
  mot(1, "العِلْم", "al-‘ilm", "la science, le savoir"),
  pt(3, "« S'adonner à la science est la plus méritoire des œuvres »"), rep(4)], [
- "Cinquième partie. Le dernier mot de ce livre est aussi le plus beau.",
+ "Le dernier mot de ce livre est aussi le plus beau.",
  ("C'est العِلْم.", .7),
  "C'est ce que tu fais depuis la première leçon : apprendre.",
  "Et la meilleure science, c'est celle qui te rapproche de Dieu.",
@@ -65,13 +70,17 @@ tb(5, "Le plus savant", C % 137, [
  "Qui est le plus savant ? Ce n'est pas celui qui parle le plus.",
  "C'est celui qui respecte le plus Dieu, et qui agit avec ce qu'il sait.",
  "La science est un guide, qui conduit au bien. Alors, suis-la."]),
-] + fin(47, 5, "رِسَالَة, chapitre 45, p. 135-137", [
+tb(5, 'Suivre ceux qui savaient', "رِسَالَة, chapitre 45, p. 137. " + B, [
+ pt(0, '« Recourir au Livre de Dieu … et à la Sunna de son Prophète et des Compagnons »')], [
+ 'Et pour ne pas se perdre ? On suit le Coran, la سُنَّة du Prophète, et ceux qui ont appris avec lui.',
+ "C'est ce que tu as fait, leçon après leçon."]),
+*fin(47, 5, "رِسَالَة, chapitre 45, p. 135-137", [
  ("Que dit celui qui éternue ?", "الحَمْدُ لِلَّهِ", "Que dit celui qui éternue ?", "Il dit : الحَمْدُ لِلَّهِ."),
  ("De quoi Adam a-t-il été créé ?", "De terre", "De quoi Adam a-t-il été créé ?", "De terre."),
  ("Quelle est la meilleure science ?", "Celle qui rapproche de Dieu", "Quelle est la meilleure science ?", "Celle qui te rapproche de Dieu.")],
  [("Revoir la leçon que l'on a la plus oubliée", "Revois la leçon que tu as le plus oubliée."),
   ("Apprendre une chose à quelqu'un", "Et apprends une chose à quelqu'un. Un savoir que l'on donne ne diminue pas.")],
- ("Apprendre à lire l'arabe, sur cette chaîne", "Ce livre est terminé. Mais tu n'as pas fini d'apprendre : pour lire le Coran toi-même, suis nos cours de lecture de l'arabe, sur cette chaîne."), "رِسَالَة, chapitre 45, p. 135-137")
+ ("Apprendre à lire l'arabe, sur cette chaîne", "Ce livre est terminé. Mais tu n'as pas fini d'apprendre : pour lire le Coran toi-même, suis nos cours de lecture de l'arabe, sur cette chaîne."), "رِسَالَة, chapitre 45, p. 135-137")]
 T[-1]["h"] = "Et maintenant ?"; T[-1]["e"][-1]["n"] = "Pour continuer"
 T[-1]["d"][0] = ("Nous avons terminé le livre. Voici ton travail, pour garder ce que tu as appris.", .4)
 SOURCES = sources("chapitre 45", ["وَالعِلْمُ أَفْضَلُ الأَعْمَالِ", "وَلَا يَنْبَغِي أَنْ يُفَسِّرَ الرُّؤْيَا مَنْ لَا عِلْمَ لَهُ بِهَا", "وَلَا بَأْسَ بِالسَّبَقِ بِالخَيْلِ وَبِالإِبِلِ"])
@@ -79,6 +88,6 @@ RELECTEUR = '''- **À vérifier en priorité** : les échecs. Le livre les inter
 - Les rêves : le livre dit « une quarante-sixième partie de la prophétie ». La leçon dit « une petite partie ».
 - « Leur pays, ou leur couleur » et « ce qui compte, c'est le cœur, et les actes » sont de nous. Le livre oppose le croyant pieux et le pécheur malheureux.
 - Les paris sur une course : le livre donne des règles précises. La leçon n'en parle pas.
-- Non repris : les serpents, les lézards, les grenouilles, la poésie, et l'étude des ancêtres.
+- Non repris : les serpents, les lézards, les grenouilles, et l'étude des ancêtres.
 - La fin annonce des cours de lecture de l'arabe sur la chaîne. À garder seulement si ces cours existent à la date de publication.
 - « يهديكم الله ويصلح بالكم » est dit par Muhammad Jumah (OpenDua).''' + REGLES

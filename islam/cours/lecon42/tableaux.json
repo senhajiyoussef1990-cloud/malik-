@@ -1,5 +1,5 @@
 {
- "numero": 41,
+ "numero": 42,
  "titre": "La propreté du corps et les habits",
  "plan": [
   "Rappel",
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quarante et unième leçon"
+     "f": "Bienvenue dans la quarante-deuxième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 41",
+     "n": "Leçon 42",
      "x": "La propreté du corps<br>et les habits",
      "s": "Lecture guidée de la رِسَالَة, chapitre 41"
     }
@@ -51,14 +51,14 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 40",
+   "h": "Rappel de la leçon 41",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Une chose douteuse : que fait-on ?",
-     "y": "On la laisse"
+     "x": "Combien de jours peut-on rester fâché ?",
+     "y": "Trois au plus"
     },
     {
      "t": "qu",
@@ -150,14 +150,27 @@
      "t": "pt",
      "q": 0,
      "x": "Le henné est permis ; le noir est déconseillé"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Pour les femmes : ni « ajouter des cheveux », ni « se tatouer »"
     }
    ],
-   "s": "رِسَالَة, chapitre 41, p. 127-129. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 41, p. 127-128. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Pour les hommes",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Le Messager de Dieu a interdit »… la soie, et les « bagues d'or »"
+    },
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "فَهُوَ أَنْظَفُ لِثَوْبِهِ وَأَتْقَى لِرَبِّهِ",
+     "f": "« ce sera plus propre et plus modeste à l'égard du Seigneur »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 41, p. 128. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
@@ -179,21 +192,45 @@
   },
   {
    "p": 4,
-   "h": "Pour les hommes",
+   "h": "Aux bains, et aux fêtes",
    "e": [
     {
      "t": "pt",
      "q": 0,
-     "x": "« Le Messager de Dieu a interdit »… la soie, et les « bagues d'or »"
+     "x": "« L'homme n'entrera au ḥammâm que vêtu »"
     },
     {
-     "t": "cit",
+     "t": "pt",
      "q": 2,
-     "a": "فَهُوَ أَنْظَفُ لِثَوْبِهِ وَأَتْقَى لِرَبِّهِ",
-     "f": "« ce sera plus propre et plus modeste à l'égard du Seigneur »"
+     "x": "« Exception est faite pour le tambourin »"
     }
    ],
-   "s": "رِسَالَة, chapitre 41, p. 128. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 41, p. 128-129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Un homme et une femme",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يَخْلُو رَجُلٌ بِامْرَأَةٍ<br>لَيْسَتْ مِنْهُ بِمَحْرَمٍ",
+     "f": "« L'homme n'aura pas de tête à tête »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 41, p. 129. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Faux cheveux et tatouages",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Il est interdit aux femmes d'ajouter des cheveux à leur propre chevelure et de se tatouer. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 41, p. 129. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -215,13 +252,12 @@
   },
   {
    "p": 5,
-   "h": "Un homme et une femme",
+   "h": "Les images",
    "e": [
     {
-     "t": "cit",
-     "q": 1,
-     "a": "وَلَا يَخْلُو رَجُلٌ بِامْرَأَةٍ<br>لَيْسَتْ مِنْهُ بِمَحْرَمٍ",
-     "f": "« L'homme n'aura pas de tête à tête »"
+     "t": "pt",
+     "q": 0,
+     "x": "« Sont blâmables les représentations figurées sur les lits … sur les murs et sur les bagues »"
     }
    ],
    "s": "رِسَالَة, chapitre 41, p. 129. Trad. L. Bercher, revue par M. Zawi"
@@ -271,7 +307,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 42",
+     "n": "Leçon 43",
      "x": "Chapitre 42 : bien manger et bien boire"
     }
    ],

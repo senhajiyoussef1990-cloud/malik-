@@ -1,17 +1,17 @@
-# Leçon 37 : Être juste avec les autres
+# Leçon 38 : Être juste avec les autres
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-septième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-huitième leçon.
 
 اللَّه, سُبْحَانَهُ وَتَعَالَى, aime la justice. Mais être juste, c'est difficile, surtout quand on est en colère. Aujourd'hui, nous allons voir comment on règle un désaccord, et comment on vit avec ses voisins.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 36**
+**Rappel de la leçon 37**
 
 D'abord, deux questions sur la leçon précédente. Par testament, quelle part de ses biens peut-on donner, au maximum ? [silence 4 s] Un tiers. Tu trouves un objet. Combien de temps cherches-tu à qui il est ? [silence 4 s] Un an.
 
@@ -20,17 +20,17 @@ D'abord, deux questions sur la leçon précédente. Par testament, quelle part d
 
 ### 2. Accuser quelqu'un
 
-**Prouver ce que l'on dit**
-
-Deuxième partie. Quelqu'un dit : tu m'as volé cent euros ! Qui doit prouver ? C'est celui qui accuse. Il doit apporter une preuve. S'il n'en a pas, celui qui est accusé jure que c'est faux. Retiens cette règle pour la vie de tous les jours : on n'accuse personne sans preuve.
-
-*Source : رِسَالَة, chapitre 38, p. 110. Trad. L. Bercher, revue par M. Zawi*
-
 **Et les punitions ?**
 
-Il existe aussi, dans le droit musulman, des règles sur les crimes et les peines. Elles concernent un État et ses juges. Elles demandent des preuves très difficiles à réunir. Aucune personne n'a le droit de punir elle-même. Ni toi, ni moi, ni un groupe. Si tu vois un crime, tu appelles la police. Voilà pourquoi nous n'étudions pas ces règles ici.
+Deuxième partie. Il existe, dans le droit musulman, des règles sur les crimes et les peines. Elles concernent un État et ses juges. Elles demandent des preuves très difficiles à réunir. Aucune personne n'a le droit de punir elle-même. Ni toi, ni moi, ni un groupe. Si tu vois un crime, tu appelles la police. Voilà pourquoi nous n'étudions pas ces règles ici.
 
 *Source : Le chapitre 37 (p. 101-110) : les crimes et les peines*
+
+**Prouver ce que l'on dit**
+
+Dans la vie de tous les jours, maintenant. Quelqu'un dit : tu m'as volé cent euros ! Qui doit prouver ? C'est celui qui accuse. Il doit apporter une preuve. S'il n'en a pas, celui qui est accusé jure que c'est faux. Retiens cette règle : on n'accuse personne sans preuve.
+
+*Source : رِسَالَة, chapitre 38, p. 110. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 3. Témoigner
@@ -50,9 +50,15 @@ Le mieux, souvent, c'est de ne pas aller jusqu'au juge. Chacun accepte de perdre
 
 ### 4. Les voisins
 
+**Une maison, deux étages**
+
+Quatrième partie. Deux personnes habitent la même maison, l'une en bas, l'autre en haut. Celle du bas doit garder ses murs solides, car ils portent l'étage.
+
+*Source : رِسَالَة, chapitre 38, p. 113. Trad. L. Bercher, revue par M. Zawi*
+
 **Ne fais de mal à personne**
 
-Quatrième partie. Voici une phrase courte, et très importante. لَا ضَرَرَ وَلَا ضِرَارَ. On ne fait pas de mal, et on ne répond pas au mal par le mal. Répète : لَا ضَرَرَ وَلَا ضِرَارَ. [silence 4 s]
+Voici une phrase courte, et très importante. لَا ضَرَرَ وَلَا ضِرَارَ. On ne fait pas de mal, et on ne répond pas au mal par le mal. Répète : لَا ضَرَرَ وَلَا ضِرَارَ. [silence 4 s]
 
 *Source : رِسَالَة, chapitre 38, p. 112. Trad. L. Bercher, revue par M. Zawi*
 
@@ -68,6 +74,12 @@ Ton voisin a besoin d'appuyer une poutre sur ton mur ? Laisse-le faire, si cela 
 
 *Source : رِسَالَة, chapitre 38, p. 112. Trad. L. Bercher, revue par M. Zawi*
 
+**Si tes bêtes font des dégâts**
+
+Tes moutons ont mangé le champ du voisin, pendant la nuit ? Tu paies. En plein jour, c'est à lui de surveiller son champ.
+
+*Source : رِسَالَة, chapitre 38, p. 113. Trad. L. Bercher, revue par M. Zawi*
+
 
 ### 5. Les dettes
 
@@ -76,6 +88,12 @@ Ton voisin a besoin d'appuyer une poutre sur ton mur ? Laisse-le faire, si cela 
 Cinquième partie. Une personne doit de l'argent, et elle n'a vraiment rien. On ne la met pas en prison. On lui laisse du temps. Et toi, si tu dis : je me porte garant pour lui ? Alors, tu t'engages. S'il ne peut pas payer, c'est toi qui paies. Réfléchis avant de signer.
 
 *Source : رِسَالَة, chapitre 38, p. 113-114. Trad. L. Bercher, revue par M. Zawi*
+
+**Partager ce qui est à plusieurs**
+
+Une maison appartient à plusieurs personnes ? Si l'on peut la partager sans l'abîmer, on la partage. Sinon, on la vend, et chacun prend sa part d'argent.
+
+*Source : رِسَالَة, chapitre 38, p. 114. Trad. L. Bercher, revue par M. Zawi*
 
 **Après une mort**
 
@@ -91,7 +109,7 @@ Terminons par trois questions. Première question. Quelqu'un accuse une personne
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Cette semaine, rends un service à un voisin. Et ne répète aucune histoire sur quelqu'un, si tu n'as pas de preuve. Dans la leçon trente-huit, nous verrons comment on partage un héritage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Cette semaine, rends un service à un voisin. Et ne répète aucune histoire sur quelqu'un, si tu n'as pas de preuve. Dans la leçon trente-neuf, nous verrons comment on partage un héritage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 38 et 39, p. 110-120. Trad. L. Bercher, revue par M. Zawi*
 

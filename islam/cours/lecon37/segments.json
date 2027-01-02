@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-sixième leçon.",
+  "texte": "Bienvenue dans cette trente-septième leçon.",
   "silence": 0.8
  },
  {
@@ -104,210 +104,252 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Écris d'abord tes dettes. Ta famille pourra les rembourser.",
+  "texte": "À cette époque, il y avait encore des esclaves.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Écris aussi les objets que l'on t'a confiés.",
+  "texte": "On pouvait écrire dans son testament : il sera libre après ma mort. Leur rendre la liberté est une très belle action.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Et si tu es converti, écris que tu veux être enterré selon l'islam. Ta famille ne peut pas le deviner.",
+  "texte": "Aujourd'hui, l'esclavage est interdit partout. Nous n'étudions donc pas ces règles.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. Quand un don est-il vraiment un don ?",
+  "texte": "Écris d'abord tes dettes. Ta famille pourra les rembourser.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Quand l'autre l'a reçu. Promettre, ce n'est pas encore donner.",
+  "texte": "Écris aussi les objets que l'on t'a confiés.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Et ce que tu as donné aux pauvres, tu ne le reprends pas. Tu ne le rachètes pas non plus.",
+  "texte": "Et si tu es converti, écris que tu veux être enterré selon l'islam. Ta famille ne peut pas le deviner.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Un père ne donne pas tous ses biens à un seul de ses enfants.",
+  "texte": "Troisième partie. Deux personnes ont une maison ensemble, et l'une vend sa part. L'autre a le droit de la racheter avant un étranger, au même prix.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Les autres seraient tristes, et la famille serait divisée.",
-  "silence": 0.6
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Un petit cadeau à l'un d'eux, cela ne pose pas de problème.",
+  "texte": "Mais si elle est sur place, et qu'elle attend plus d'un an, elle perd ce droit.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Il existe un don très spécial. Une personne possède une maison, et elle la bloque, pour toujours, pour une bonne cause.",
+  "texte": "Quand un don est-il vraiment un don ?",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "C'est الحُبُس.",
-  "silence": 0.7
+  "texte": "Quand l'autre l'a reçu. Promettre, ce n'est pas encore donner.",
+  "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne peut plus la vendre. Elle peut servir aux pauvres, à une école, ou à une mosquée.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Beaucoup de mosquées anciennes vivent grâce à ces dons.",
+  "texte": "Et ce que tu as donné aux pauvres, tu ne le reprends pas. Tu ne le rachètes pas non plus. Un père, lui, peut reprendre un cadeau fait à son enfant.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Quatrième partie. On t'a prêté un livre ? Tu le rends. Si tu l'as abîmé ou perdu, tu le remplaces.",
+  "texte": "Un père ne donne pas tous ses biens à un seul de ses enfants.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "On te confie une chose à garder ? Tu la gardes, c'est tout.",
+  "texte": "Les autres seraient tristes, et la famille serait divisée.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Tu ne t'en sers pas, et tu ne fais pas de commerce avec.",
+  "texte": "Un petit cadeau à l'un d'eux, cela ne pose pas de problème.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ?",
+  "texte": "Il existe un don très spécial. Une personne possède une maison, et elle la bloque, pour toujours, pour une bonne cause.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Tu cherches à qui il est, pendant un an, là où on a le plus de chances de retrouver cette personne.",
-  "silence": 0.6
+  "texte": "C'est الحُبُس.",
+  "silence": 0.7
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Aujourd'hui, tu peux l'apporter aux objets trouvés, ou à la police.",
+  "texte": "On ne peut plus la vendre. Elle peut servir aux pauvres, à une école, ou à une mosquée.",
   "silence": 0.6
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends.",
+  "texte": "Beaucoup de mosquées anciennes vivent grâce à ces dons.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Et si quelqu'un a pris une chose par la force ?",
+  "texte": "Quatrième partie. Tu empruntes de l'argent ? Tu peux laisser un objet en garantie, jusqu'à ce que tu rembourses.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Il doit la rendre. Si elle est abîmée ou perdue, il paie.",
-  "silence": 0.6
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Demander pardon à Dieu ne suffit pas. Il faut aussi rendre ce que l'on a pris.",
+  "texte": "Celui qui le garde en est responsable, si c'est un petit objet qui peut se perdre.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "On t'a prêté un livre ? Tu le rends. Si tu l'as abîmé ou perdu, tu le remplaces.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Par testament, quelle part de ses biens peut-on donner, au maximum ?",
-  "silence": 4.0
+  "texte": "On te confie une chose à garder ? Tu la gardes, c'est tout.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Un tiers.",
-  "silence": 0.8
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Un an.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Quand est-ce qu'un don est vraiment complet ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Quand l'autre l'a reçu.",
-  "silence": 0.8
+  "texte": "Tu ne t'en sers pas, et tu ne fais pas de commerce avec.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ?",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Prends une feuille, et écris la liste de tes dettes.",
+  "texte": "Tu cherches à qui il est, pendant un an, là où on a le plus de chances de retrouver cette personne.",
   "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Regarde chez toi. Un objet n'est pas à toi ? Rends-le.",
+  "texte": "Aujourd'hui, tu peux l'apporter aux objets trouvés, ou à la police.",
   "silence": 0.6
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon trente-sept, nous parlerons de la justice, et de la vie avec les voisins.",
+  "texte": "Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends. Et si personne ne vient, après un an, tu peux le donner aux pauvres.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Et si quelqu'un a pris une chose par la force ?",
   "silence": 0.6
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Il doit la rendre. Si elle est abîmée ou perdue, il paie.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Demander pardon à Dieu ne suffit pas. Il faut aussi rendre ce que l'on a pris.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Première question. Par testament, quelle part de ses biens peut-on donner, au maximum ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Un tiers.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Deuxième question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t15p4",
+  "scene": 15,
+  "texte": "Un an.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p5",
+  "scene": 15,
+  "texte": "Troisième question. Quand est-ce qu'un don est vraiment complet ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t15p6",
+  "scene": 15,
+  "texte": "Quand l'autre l'a reçu.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Prends une feuille, et écris la liste de tes dettes.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Regarde chez toi. Un objet n'est pas à toi ? Rends-le.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Dans la leçon trente-huit, nous parlerons de la justice, et de la vie avec les voisins.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

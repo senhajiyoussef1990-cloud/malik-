@@ -1,11 +1,11 @@
 {
- "numero": 45,
+ "numero": 46,
  "titre": "Se soigner, et rester confiant",
  "plan": [
   "Rappel",
-  "Se soigner",
   "Le Coran et la protection",
-  "Les étoiles et la chance",
+  "Se soigner",
+  "La chance et les étoiles",
   "Les animaux"
  ],
  "recitations": [],
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quarante-cinquième leçon"
+     "f": "Bienvenue dans la quarante-sixième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 45",
+     "n": "Leçon 46",
      "x": "Se soigner,<br>et rester confiant",
      "s": "Lecture guidée de la رِسَالَة, chapitre 44"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 44",
+   "h": "Rappel de la leçon 45",
    "e": [
     {
      "t": "qu",
@@ -72,45 +72,6 @@
   },
   {
    "p": 2,
-   "h": "Prendre un médicament",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَالتَّعَالُجِ وَشُرْبِ الدَّوَاءِ",
-     "f": "« chercher à se soigner en usant de médicaments »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Avec quoi ?",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَلَا يُتَعَالَجُ بِالخَمْرِ",
-     "f": "« On ne devra pas se soigner avec du vin »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Quand une maladie se répand",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "فَلَا يُقْدَمُ عَلَيْهِ وَمَنْ كَانَ بِهَا<br>فَلَا يَخْرُجُ فِرَارًا مِنْهُ",
-     "f": "« on ne devra pas s'y rendre et ceux qui s'y trouvent ne devront point le quitter pour échapper au mal »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
    "h": "Le mot à retenir",
    "e": [
     {
@@ -127,6 +88,45 @@
    "s": "Dans le livre, le mot est au pluriel : الرُّقَى. رِسَالَة, chapitre 44, p. 134"
   },
   {
+   "p": 2,
+   "h": "Le mauvais œil",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا بَأْسَ بِالِاسْتِرْقَاءِ مِنَ العَيْنِ",
+     "f": "On peut demander une récitation « contre le mauvais œil »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Prendre un médicament",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَالتَّعَالُجِ وَشُرْبِ الدَّوَاءِ",
+     "f": "« chercher à se soigner en usant de médicaments »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Avec quoi ?",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا يُتَعَالَجُ بِالخَمْرِ",
+     "f": "« On ne devra pas se soigner avec du vin »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
    "p": 3,
    "h": "Attention aux trompeurs",
    "e": [
@@ -141,13 +141,38 @@
   },
   {
    "p": 3,
-   "h": "Le mauvais œil",
+   "h": "Du Coran autour du cou",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« On peut également faire usage d'amulettes … contenant des versets du Coran »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Quand une maladie se répand",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَلَا بَأْسَ بِالِاسْتِرْقَاءِ مِنَ العَيْنِ",
-     "f": "On peut demander une récitation « contre le mauvais œil »"
+     "a": "فَلَا يُقْدَمُ عَلَيْهِ وَمَنْ كَانَ بِهَا<br>فَلَا يَخْرُجُ فِرَارًا مِنْهُ",
+     "f": "« on ne devra pas s'y rendre et ceux qui s'y trouvent ne devront point le quitter pour échapper au mal »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Les bonnes paroles",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَيُحِبُّ الفَأْلَ الحَسَنَ",
+     "f": "« aimait tout ce qui est de bon augure »"
     }
    ],
    "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
@@ -170,19 +195,6 @@
     }
    ],
    "s": "رِسَالَة, chapitre 44, p. 134-135. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
-   "h": "Les bonnes paroles",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "وَيُحِبُّ الفَأْلَ الحَسَنَ",
-     "f": "« aimait tout ce qui est de bon augure »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 44, p. 134. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -254,7 +266,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 46",
+     "n": "Leçon 47",
      "x": "Chapitre 45 : les rêves, les jeux et la science"
     }
    ],

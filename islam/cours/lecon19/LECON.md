@@ -1,19 +1,19 @@
-# Leçon 18 : Rattraper, regrouper, prier malade
+# Leçon 19 : Rattraper, regrouper, prier malade
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette dix-huitième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette dix-neuvième leçon.
 
 La vie n'est pas toujours simple. On oublie, on voyage, on tombe malade. Mais on garde toujours son lien avec اللَّه, سُبْحَانَهُ وَتَعَالَى. Aujourd'hui, tu vas voir que la prière s'adapte à toi.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 17**
+**Rappel de la leçon 18**
 
-D'abord, deux questions sur la leçon précédente. Il manque une chose dans ta prière. Tu te prosternes avant le salut, ou après ? [silence 4 s] Avant le salut. Tu as ri pendant la prière. Que fais-tu ? [silence 4 s] Tu recommences ta prière.
+D'abord, deux questions sur la leçon précédente. Il manque une chose dans ta prière. Tu te prosternes avant le salut, ou après ? [silence 4 s] Avant le salut. Tu as parlé sans y penser pendant la prière. Que fais-tu ? [silence 4 s] Tu te prosternes deux fois, après le salut.
 
 *Source : رِسَالَة, chapitre 12, p. 40-41*
 
@@ -28,9 +28,27 @@ Deuxième partie. L'heure est passée, et tu n'as pas prié. Dès que tu t'en so
 
 **Tu en as plusieurs en retard**
 
-Tu as beaucoup de prières en retard ? Rattrape-les peu à peu, comme c'est le plus facile pour toi. Le jour ou la nuit, à n'importe quelle heure. S'il y en a moins de cinq, commence par elles, avant la prière du moment. S'il y en a beaucoup, fais d'abord la prière du moment, pour ne pas la manquer aussi.
+Tu as beaucoup de prières en retard ? Rattrape-les peu à peu, comme c'est le plus facile pour toi. Le jour ou la nuit, à n'importe quelle heure. S'il y en a moins de cinq, commence par elles, avant la prière du moment. S'il y en a beaucoup, fais d'abord la prière du moment, pour ne pas la manquer aussi. Et si tu te rappelles une prière oubliée pendant que tu pries, celle que tu fais ne compte pas.
 
 *Source : رِسَالَة, chapitre 12, p. 41-42. Trad. L. Bercher, revue par M. Zawi*
+
+**Rire, sourire, souffler**
+
+Tu as ri ? Tu recommences ta prière. Mais tu ne refais pas tes ablutions. Si tu es derrière un imam, tu finis avec lui, puis tu la refais. Tu as seulement souri ? Ce n'est rien. Souffler exprès, pendant la prière, c'est comme parler exprès : la prière n'est plus valable.
+
+*Source : رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi*
+
+**Je me suis trompé de direction**
+
+Tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais.
+
+*Source : رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi*
+
+**Un endroit sale, une eau sale**
+
+Tu découvres que ton vêtement était sale, ou l'endroit, ou que l'eau n'était pas sûre ? C'est la même règle : tu refais ta prière, si son heure n'est pas passée. Mais si l'eau avait changé de couleur, de goût ou d'odeur, tu refais toujours l'ablution et la prière.
+
+*Source : رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 3. Regrouper deux prières
@@ -43,7 +61,7 @@ Troisième partie. Parfois, on a le droit de faire deux prières l'une après l'
 
 **La pluie et le voyage**
 
-Première raison : la pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil, puis celle de la nuit. Ainsi, les gens ne ressortent pas sous la pluie, dans le noir. Deuxième raison : le voyage, quand on doit avancer vite.
+Première raison : la pluie. Le soir, à la mosquée, on peut faire la prière du coucher du soleil, puis celle de la nuit. Ainsi, les gens ne ressortent pas sous la pluie, dans le noir. Deuxième raison : le voyage, quand on doit avancer vite. On les regroupe aussi pendant le pèlerinage, nous le verrons plus tard.
 
 *Source : رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi*
 
@@ -53,12 +71,36 @@ Troisième raison : la maladie. Si tu crains de perdre connaissance, ou si regro
 
 *Source : رِسَالَة, chapitre 12, p. 42-43. Trad. L. Bercher, revue par M. Zawi*
 
+**S'évanouir, ou avoir ses règles**
 
-### 4. Quand on est malade
+Tu t'es évanoui ? Tu ne rattrapes pas les prières dont l'heure est passée pendant ce temps. Mais si tu reviens à toi, et qu'il reste assez de temps pour faire au moins un tour, tu fais cette prière. C'est la même idée pour la femme, quand ses règles s'arrêtent. Le calcul exact est un peu long : elle peut le demander à un imam.
+
+*Source : رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. L'ablution et la maladie
+
+**Ai-je encore mes ablutions ?**
+
+Quatrième partie. Tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais, et ton cœur est tranquille. Il existe un autre avis : pour d'autres savants, un simple doute n'annule pas les ablutions.
+
+*Source : رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi*
+
+**Un geste oublié dans l'ablution**
+
+Tu as oublié un geste obligatoire, et tu t'en souviens tout de suite ? Tu fais ce geste, et ceux qui suivent. Tu t'en souviens longtemps après ? Tu fais seulement ce geste. Et si tu avais déjà prié, tu refais ta prière. Si c'était une سُنَّة, comme la bouche ou le nez, ta prière est bonne. Tu fais ce geste pour la prochaine.
+
+*Source : رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi*
+
+**Un tapis, ou un lit, un peu sale**
+
+Un coin du tapis est sale ? Tu peux prier sur la partie propre. Un malade est couché dans un lit sale ? Il étend dessus un tissu propre et épais, et il prie.
+
+*Source : رِسَالَة, chapitre 12, p. 43-44. Trad. L. Bercher, revue par M. Zawi*
 
 **Je ne peux pas rester debout**
 
-Quatrième partie. Quand on est malade, on prie comme on peut. Tu ne peux pas rester debout ? Prie assis, les jambes croisées si tu y arrives. Tu ne peux pas te prosterner ? Penche-toi un peu pour l'inclinaison, et un peu plus pour la prosternation.
+Quand on est malade, on prie comme on peut. Tu ne peux pas rester debout ? Prie assis, les jambes croisées si tu y arrives. Tu ne peux pas te prosterner ? Penche-toi un peu pour l'inclinaison, et un peu plus pour la prosternation.
 
 *Source : رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi*
 
@@ -70,30 +112,30 @@ Tu ne peux pas t'asseoir ? Prie allongé sur le côté droit, avec des signes. E
 
 **Je ne peux pas toucher l'eau**
 
-Et les ablutions ? Si l'eau est mauvaise pour ta santé, ou si personne ne peut t'en apporter, tu fais le tayammum, comme dans la leçon huit. Personne pour t'apporter de la terre ? Un mur en terre, à côté du lit, suffit.
+Et les ablutions ? Si l'eau est mauvaise pour ta santé, ou si personne ne peut t'en apporter, tu fais le tayammum, comme dans la leçon neuf. Personne pour t'apporter de la terre ? Un mur en terre, à côté du lit, suffit.
 
 *Source : رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 5. Petits accidents
 
-**Je me suis trompé de direction**
+**En route, sans pouvoir s'arrêter**
 
-Cinquième partie. Trois petits accidents. Le premier : tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais.
+Cinquième partie : les petits accidents. Tu voyages, et il n'y a que de la boue ? Tu pries debout, en faisant les gestes avec le corps, sans toucher le sol. Pendant un vrai voyage, tu peux faire les prières en plus sur ta monture, dans la direction où elle va. Mais pour les prières obligatoires, on descend. Sauf si l'on ne peut pas descendre, ou si l'on est trop malade.
 
-*Source : رِسَالَة, chapitre 12, p. 42. Trad. L. Bercher, revue par M. Zawi*
-
-**Ai-je encore mes ablutions ?**
-
-Le deuxième : tu as fait tes ablutions, mais tu ne sais plus si tu les as perdues. Tu les refais, et ton cœur est tranquille. Il existe un autre avis : pour d'autres savants, un simple doute n'annule pas les ablutions.
-
-*Source : رِسَالَة, chapitre 12, p. 43. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi*
 
 **Mon nez saigne**
 
-Le troisième : ton nez saigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts, et tu continues.
+Ton nez saigne un tout petit peu pendant la prière. Tu ne t'arrêtes pas. Tu essuies avec le bout des doigts, et tu continues. Et s'il saigne beaucoup ? Tu sors, tu te laves sans parler, puis tu reviens finir ta prière.
 
 *Source : رِسَالَة, chapitre 12, p. 44. Trad. L. Bercher, revue par M. Zawi*
+
+**Du sang sur le vêtement**
+
+Tu as un peu de sang sur ton vêtement ? Tu le laves, mais tu ne refais pas ta prière. S'il y en a beaucoup, tu la refais. Pour les autres saletés, même un peu, on refait la prière.
+
+*Source : رِسَالَة, chapitre 12, p. 45. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
@@ -103,7 +145,7 @@ Terminons par trois questions. Première question. Quand rattrapes-tu une prièr
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Si tu as une prière en retard, rattrape-la cette semaine. Et pense à une personne malade de ta famille : tu peux l'aider à prier. Dans la leçon dix-neuf, tu apprendras à prier en voyage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Si tu as une prière en retard, rattrape-la cette semaine. Et pense à une personne malade de ta famille : tu peux l'aider à prier. Dans la leçon vingt, tu apprendras à prier en voyage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 12 à 14, p. 41-47. Trad. L. Bercher, revue par M. Zawi*
 
@@ -115,19 +157,18 @@ Pour la prochaine fois, voici ton travail. Si tu as une prière en retard, rattr
 **Risâla, chapitre 12**
 > مَنْ ذَكَرَ صَلَاةً صَلَّاهَا مَتَى مَا ذَكَرَهَا
 > وَكَيْفَمَا تَيَسَّرَ لَهُ
+> وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ
 > وَرُخِّصَ فِي الجَمْعِ بَيْنَ المَغْرِبِ وَالعِشَاءِ لَيْلَةَ المَطَرِ
 > وَلِلْمَرِيضِ أَنْ يَجْمَعَ
+> وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ
 > إِنْ لَمْ يَقْدِرْ عَلَى القِيَامِ صَلَّى جَالِسًا
 > وَلَا يُؤَخِّرُ الصَّلَاةَ إِذَا كَانَ فِي عَقْلِهِ
-> وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ
-> وَمَنْ أَيْقَنَ بِالوُضُوءِ وَشَكَّ فِي الحَدَثِ ابْتَدَأَ الوُضُوءَ
 > وَلَا يَنْصَرِفُ لِدَمٍ خَفِيفٍ
 > وَإِذَا جَدَّ السَّيْرُ بِالمُسَافِرِ فَلَهُ أَنْ يَجْمَعَ بَيْنَ الصَّلَاتَيْنِ
 
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la leçon ne parle pas des prières de la femme dont les règles commencent ou s'arrêtent près de la fin d'une heure de prière, ni de celui qui s'est évanoui. Le livre donne des règles précises. Faut-il une leçon à part ?
-- Le livre dit aussi que celui qui se souvient d'une prière manquée pendant une autre prière doit arrêter celle-ci. La leçon ne le dit pas.
+- **À vérifier en priorité** : la leçon résume en une phrase les prières de la femme dont les règles commencent ou s'arrêtent près de la fin d'une heure de prière. Le livre donne un calcul précis (p. 43).
 - « Moins de cinq » : le livre écrit « moins que les prières d'un jour et d'une nuit ». Est-ce bien cela ?
 - « On ne regroupe jamais celle de l'aube » n'est pas écrit dans le chapitre : c'est une conséquence.
 - Le regroupement au pèlerinage sera vu avec le pèlerinage.

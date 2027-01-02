@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quarante-cinquième leçon.",
+  "texte": "Bienvenue dans cette quarante-sixième leçon.",
   "silence": 0.8
  },
  {
@@ -56,74 +56,74 @@
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Se soigner est permis, et même conseillé.",
+  "texte": "Deuxième partie. On peut réciter du Coran, pour demander à Dieu la guérison.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Tu vas chez le médecin, et tu prends tes médicaments.",
-  "silence": 0.6
+  "texte": "Cela s'appelle الرُّقْيَة.",
+  "silence": 0.7
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Cela ne veut pas dire que tu manques de foi. Le médecin aide, et c'est Dieu qui guérit.",
-  "silence": 0.9
+  "texte": "On récite sur soi-même, ou sur un proche. Par exemple, la première sourate, ou les trois dernières.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Répète : الرُّقْيَة.",
+  "silence": 3.0
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "On ne se soigne pas avec de l'alcool à boire, ni avec une chose sale ou interdite.",
+  "texte": "Le mauvais œil existe : c'est un regard plein de jalousie.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Un médicament contient un produit interdit, et il n'y en a pas d'autre ? Parle à ton médecin et à un imam. Mais n'arrête jamais un traitement tout seul.",
+  "texte": "Contre lui, on récite du Coran, et on demande la protection de Dieu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "Mais ne vois pas le mauvais œil partout. Une mauvaise note, c'est souvent une leçon mal apprise !",
   "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Une maladie grave se répand dans une ville. Que fait-on ?",
+  "texte": "Troisième partie. Et les médicaments ? Se soigner est permis, et même conseillé.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Si tu es dehors, tu n'y entres pas. Si tu es dedans, tu ne t'enfuis pas.",
+  "texte": "Tu vas chez le médecin, et tu prends tes médicaments.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Ainsi, on protège les autres. Cette règle a plus de mille ans !",
+  "texte": "Cela ne veut pas dire que tu manques de foi. Le médecin aide, et c'est Dieu qui guérit.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. En plus du médicament, on peut réciter du Coran, pour demander à Dieu la guérison.",
+  "texte": "On ne se soigne pas avec de l'alcool à boire, ni avec une chose sale ou interdite.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Cela s'appelle الرُّقْيَة.",
-  "silence": 0.7
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "On récite sur soi-même, ou sur un proche. Par exemple, la première sourate, ou les trois dernières.",
-  "silence": 0.6
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Répète : الرُّقْيَة.",
-  "silence": 3.0
+  "texte": "Un médicament contient un produit interdit, et il n'y en a pas d'autre ? Parle à ton médecin et à un imam. Mais n'arrête jamais un traitement tout seul.",
+  "silence": 0.9
  },
  {
   "id": "t07p0",
@@ -146,43 +146,37 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Le mauvais œil existe : c'est un regard plein de jalousie.",
+  "texte": "Peut-on porter au cou un petit étui avec des versets du Coran ? Dans l'école malikite, oui.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Contre lui, on récite du Coran, et on demande la protection de Dieu.",
-  "silence": 0.6
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "Mais ne vois pas le mauvais œil partout. Une mauvaise note, c'est souvent une leçon mal apprise !",
+  "texte": "D'autres savants le refusent. Et un porte-bonheur sans Coran, comme un fer à cheval, ne sert à rien.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Quatrième partie. Les étoiles servent à trouver la direction de la prière, et à connaître l'heure de la nuit.",
+  "texte": "Une maladie grave se répand dans une ville. Que fait-on ?",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Elles ne disent pas ton avenir. On laisse donc l'horoscope et les voyantes.",
+  "texte": "Si tu es dehors, tu n'y entres pas. Si tu es dedans, tu ne t'enfuis pas.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Seul Dieu sait ce qui arrivera demain.",
+  "texte": "Ainsi, on protège les autres. Cette règle a plus de mille ans !",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Un chat noir, le chiffre treize : tout cela ne porte pas malheur.",
+  "texte": "Quatrième partie. Un chat noir, le chiffre treize : tout cela ne porte pas malheur.",
   "silence": 0.6
  },
  {
@@ -200,114 +194,132 @@
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Cinquième partie. Peut-on avoir un chien ?",
+  "texte": "Les étoiles servent à trouver la direction de la prière, et à connaître l'heure de la nuit.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "On ne le garde pas dans la maison, juste pour le plaisir.",
+  "texte": "Elles ne disent pas ton avenir. On laisse donc l'horoscope et les voyantes.",
   "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Mais il est permis pour garder un champ ou un troupeau, et pour chasser sa nourriture. D'autres besoins s'en rapprochent, comme guider une personne aveugle.",
-  "silence": 0.6
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Et dans tous les cas, on ne lui fait jamais de mal.",
+  "texte": "Seul Dieu sait ce qui arrivera demain.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "On est doux avec ceux qui dépendent de nous : les gens qui travaillent pour nous, et les animaux.",
+  "texte": "Cinquième partie. Peut-on avoir un chien ?",
   "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "On ne leur demande pas un travail trop dur.",
+  "texte": "On ne le garde pas dans la maison, juste pour le plaisir.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "On les nourrit, et on ne les fait pas souffrir. On ne marque jamais une bête au visage.",
+  "texte": "Mais il est permis pour garder un champ ou un troupeau, et pour chasser sa nourriture. D'autres besoins s'en rapprochent, comme guider une personne aveugle.",
+  "silence": 0.6
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Et dans tous les cas, on ne lui fait jamais de mal.",
   "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "On est doux avec ceux qui dépendent de nous : les gens qui travaillent pour nous, et les animaux.",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Première question. Quand on est malade : le médicament, ou la prière ?",
-  "silence": 4.0
+  "texte": "On ne leur demande pas un travail trop dur.",
+  "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Les deux.",
-  "silence": 0.8
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Deuxième question. Peut-on croire à l'horoscope ?",
-  "silence": 4.0
- },
- {
-  "id": "t13p4",
-  "scene": 13,
-  "texte": "Non, on le laisse.",
-  "silence": 0.8
- },
- {
-  "id": "t13p5",
-  "scene": 13,
-  "texte": "Troisième question. Une maladie se répand dans une ville. Peut-on y entrer ?",
-  "silence": 4.0
- },
- {
-  "id": "t13p6",
-  "scene": 13,
-  "texte": "Non.",
-  "silence": 0.8
+  "texte": "On les nourrit, et on ne les fait pas souffrir. On ne marque jamais une bête au visage.",
+  "silence": 0.9
  },
  {
   "id": "t14p0",
   "scene": 14,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
  },
  {
   "id": "t14p1",
   "scene": 14,
-  "texte": "Dis une bonne parole à quelqu'un qui n'a pas le moral.",
-  "silence": 0.6
+  "texte": "Première question. Quand on est malade : le médicament, ou la prière ?",
+  "silence": 4.0
  },
  {
   "id": "t14p2",
   "scene": 14,
-  "texte": "Et le soir, récite les trois dernières sourates.",
-  "silence": 0.6
+  "texte": "Les deux.",
+  "silence": 0.8
  },
  {
   "id": "t14p3",
   "scene": 14,
-  "texte": "La leçon quarante-six sera la dernière de ce livre. Nous parlerons des rêves, des jeux, et de la science.",
-  "silence": 0.6
+  "texte": "Deuxième question. Peut-on croire à l'horoscope ?",
+  "silence": 4.0
  },
  {
   "id": "t14p4",
   "scene": 14,
+  "texte": "Non, on le laisse.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Troisième question. Une maladie se répand dans une ville. Peut-on y entrer ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "Non.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Dis une bonne parole à quelqu'un qui n'a pas le moral.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Et le soir, récite les trois dernières sourates.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "La leçon quarante-sept sera la dernière de ce livre. Nous parlerons des rêves, des jeux, et de la science.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

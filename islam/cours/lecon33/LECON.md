@@ -1,17 +1,17 @@
-# Leçon 32 : Tenir sa parole : les serments et les vœux
+# Leçon 33 : Tenir sa parole : les serments et les vœux
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-deuxième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-troisième leçon.
 
 Je te le jure ! On le dit vite, parfois pour rien. Mais quand on jure par le nom de اللَّه, سُبْحَانَهُ وَتَعَالَى, on donne sa parole devant Lui. Que faire si l'on n'a pas tenu cette parole ? Tout se répare. Voyons comment.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 31**
+**Rappel de la leçon 32**
 
 D'abord, deux questions sur la leçon précédente. Peut-on vendre la peau de la bête que l'on a offerte ? [silence 4 s] Non, on ne vend rien. Est-ce bien de chasser juste pour s'amuser ? [silence 4 s] Non, c'est déconseillé.
 
@@ -56,12 +56,6 @@ Quatrième partie. Tu n'as pas tenu ta parole. Que fais-tu ? Tu donnes à manger
 
 *Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
 
-**Un serment pour faire du mal**
-
-Imagine : en colère, quelqu'un jure de faire une chose interdite. Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment. La colère passe, et on a évité le mal.
-
-*Source : رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi*
-
 
 ### 5. Les vœux
 
@@ -70,6 +64,30 @@ Imagine : en colère, quelqu'un jure de faire une chose interdite. Doit-il la fa
 Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu. Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire. Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien. Alors, réfléchis bien avant de promettre.
 
 *Source : رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi*
+
+**Un vœu sans détail**
+
+Tu dis seulement : je fais un vœu, sans dire lequel ? Tu répares comme pour un serment : dix pauvres. Et l'on ne promet pas de donner ce qui est à quelqu'un d'autre. Ce vœu ne compte pas.
+
+*Source : رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi*
+
+**Un serment pour faire du mal**
+
+Imagine : en colère, quelqu'un jure de faire une chose interdite. Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment. La colère passe, et on a évité le mal.
+
+*Source : رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi*
+
+**D'autres paroles**
+
+Certains disent : si je fais cela, je ne suis plus musulman. On ne parle pas ainsi, et on demande pardon à Dieu. Un autre jure de ne plus jamais manger de pain. Cela ne l'oblige à rien : le pain reste permis. Un autre promet de donner tout ce qu'il possède. Il donne le tiers, et c'est suffisant.
+
+*Source : رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi*
+
+**Promettre d'aller à La Mecque**
+
+Celui qui a promis d'aller à La Mecque à pied doit le faire, pour le grand ou le petit pèlerinage. S'il n'a plus la force de marcher, il monte, et il offre une bête.
+
+*Source : رِسَالَة, chapitre 31, p. 75-76. Trad. L. Bercher, revue par M. Zawi*
 
 **Trois mosquées seulement**
 
@@ -85,7 +103,7 @@ Terminons par trois questions. Première question. Quand on doit jurer, par qui 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Cette semaine, essaie de ne pas jurer du tout. Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ. Dans la leçon trente-trois, nous parlerons du mariage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Cette semaine, essaie de ne pas jurer du tout. Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ. Dans la leçon trente-quatre, nous parlerons du mariage. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 31 et 32, p. 74-84. Trad. L. Bercher, revue par M. Zawi*
 
@@ -100,8 +118,8 @@ Pour la prochaine fois, voici ton travail. Cette semaine, essaie de ne pas jurer
 > وَالأَيْمَانُ بِاللَّهِ أَرْبَعَةٌ فَيَمِينَانِ تُكَفَّرَانِ
 > وَلْيَتُبْ مِنْ ذَلِكَ إِلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى
 > إِطْعَامُ عَشَرَةِ مَسَاكِينَ
-> وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ
 > وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ
+> وَإِنْ حَلَفَ بِاللَّهِ لَيَفْعَلَنَّ مَعْصِيَةً فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلَا يَفْعَلْ ذَلِكَ
 > وَلْيُصَلِّ بِمَوْضِعِهِ
 > وَمَنِ اسْتَثْنَى فَلَا كَفَّارَةَ عَلَيْهِ إِذَا قَصَدَ الِاسْتِثْنَاءَ
 > فَإِنْ لَمْ يَجِدْ ذَلِكَ وَلَا إِطْعَامًا فَلْيَصُمْ ثَلَاثَةَ أَيَّامٍ

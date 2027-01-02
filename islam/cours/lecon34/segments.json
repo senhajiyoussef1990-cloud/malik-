@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-troisième leçon.",
+  "texte": "Bienvenue dans cette trente-quatrième leçon.",
   "silence": 0.8
  },
  {
@@ -98,7 +98,7 @@
  {
   "id": "t04p3",
   "scene": 4,
-  "texte": "Trois : il y a deux témoins honnêtes.",
+  "texte": "Trois : il y a deux témoins honnêtes. Sans eux, les mariés ne vivent pas encore ensemble.",
   "silence": 0.9
  },
  {
@@ -128,109 +128,85 @@
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. Il y a des personnes que l'on ne peut jamais épouser.",
+  "texte": "Troisième partie. Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces.",
+  "texte": "Alors, un autre ne vient pas faire sa demande par-dessus.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Il ne se marie pas non plus avec la mère de sa femme.",
-  "silence": 0.6
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Pour une femme, c'est pareil : ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux.",
+  "texte": "C'est une question de respect.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Voici une règle que l'on connaît peu.",
+  "texte": "Certains mariages ne sont pas permis.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant.",
+  "texte": "Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "Cela compte pendant les deux premières années.",
+  "texte": "On ne prive pas la femme de son don.",
   "silence": 0.6
  },
  {
   "id": "t07p3",
   "scene": 7,
-  "texte": "Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait.",
+  "texte": "Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Certains mariages ne sont pas permis.",
+  "texte": "Quatrième partie. Il y a des personnes que l'on ne peut jamais épouser.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble.",
+  "texte": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne prive pas la femme de son don.",
+  "texte": "Il ne se marie pas non plus avec la mère de sa femme, ni avec deux sœurs en même temps.",
   "silence": 0.6
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise.",
+  "texte": "Pour une femme, c'est pareil : ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord.",
-  "silence": 0.6
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "Alors, un autre ne vient pas faire sa demande par-dessus.",
-  "silence": 0.6
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "C'est une question de respect.",
+  "texte": "Une femme qui t'a donné son lait, quand tu étais bébé, est comme une mère pour toi. Ses filles sont comme tes sœurs. Nous verrons les détails dans la prochaine leçon.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Vous voilà mariés. Et maintenant ?",
+  "texte": "Un musulman peut épouser une femme juive ou chrétienne. Mais pas une femme qui adore plusieurs dieux.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
-  "silence": 0.6
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Même si elle est riche. Son argent reste à elle.",
+  "texte": "La musulmane, elle, se marie avec un musulman.",
   "silence": 0.9
  },
  {
@@ -254,72 +230,108 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Et que doit le mari ?",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Pour un mariage, combien de témoins faut-il ?",
-  "silence": 4.0
+  "texte": "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Deux témoins honnêtes.",
-  "silence": 0.8
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Le don du mari, à qui est-il ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "À la femme, et à elle seule.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Peut-on se marier juste pour un mois ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Non, c'est interdit.",
-  "silence": 0.8
+  "texte": "Même si elle est riche. Son argent reste à elle.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Deux époux deviennent musulmans ensemble ? Ils restent mariés.",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Redis les trois choses nécessaires, sans regarder l'écran.",
+  "texte": "Si c'est le mari d'une femme juive ou chrétienne qui devient musulman, ils restent mariés aussi.",
   "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
+  "texte": "Si c'est la femme seule, c'est plus délicat : elle attend un certain temps, et si son mari devient musulman à son tour, ils restent ensemble. Dans ce cas, ne décide rien dans la précipitation. Parle avec un imam.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Première question. Pour un mariage, combien de témoins faut-il ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Deux témoins honnêtes.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Deuxième question. Le don du mari, à qui est-il ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "À la femme, et à elle seule.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Troisième question. Peut-on se marier juste pour un mois ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "Non, c'est interdit.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Redis les trois choses nécessaires, sans regarder l'écran.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Et si tu as un vrai projet de mariage, parle avec un imam, et avec ta mairie.",
   "silence": 0.6
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon trente-quatre, nous parlerons d'un sujet plus triste : la séparation.",
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon trente-cinq, nous parlerons d'un sujet plus triste : la séparation.",
   "silence": 0.6
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

@@ -1,9 +1,9 @@
 {
- "numero": 42,
+ "numero": 43,
  "titre": "Bien manger et bien boire",
  "plan": [
   "Rappel",
-  "Avant de manger",
+  "Deux phrases à dire",
   "Pendant le repas",
   "Boire",
   "Après, et chez les autres"
@@ -29,7 +29,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quarante-deuxième leçon"
+     "f": "Bienvenue dans la quarante-troisième leçon"
     }
    ]
   },
@@ -39,7 +39,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 42",
+     "n": "Leçon 43",
      "x": "Bien manger<br>et bien boire",
      "s": "Lecture guidée de la رِسَالَة, chapitre 42"
     }
@@ -47,7 +47,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 41",
+   "h": "Rappel de la leçon 42",
    "e": [
     {
      "t": "qu",
@@ -85,20 +85,20 @@
   },
   {
    "p": 2,
-   "h": "Les mains propres",
+   "h": "Dire merci",
    "e": [
     {
-     "t": "pt",
-     "q": 0,
-     "x": "Se laver les mains avant, si elles sont sales"
+     "t": "cit",
+     "q": 1,
+     "a": "الحَمْدُ لِلَّهِ",
+     "f": "« Louanges à Dieu »"
     },
     {
-     "t": "pt",
-     "q": 1,
-     "x": "Se laver les mains et la bouche après"
+     "t": "rep",
+     "q": 3
     }
    ],
-   "s": "رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -173,29 +173,29 @@
   },
   {
    "p": 5,
-   "h": "Dire merci",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "الحَمْدُ لِلَّهِ",
-     "f": "« Louanges à Dieu »"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
    "h": "Avant d'aller à la mosquée",
    "e": [
     {
      "t": "pt",
      "q": 0,
      "x": "Ni ail, ni oignon, ni poireau crus"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Les mains propres",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "Se laver les mains avant, si elles sont sales"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "Se laver les mains et la bouche après"
     }
    ],
    "s": "رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi"
@@ -258,7 +258,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 43",
+     "n": "Leçon 44",
      "x": "Chapitre 43 : saluer, entrer et visiter"
     }
    ],

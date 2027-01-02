@@ -1,12 +1,12 @@
 {
- "numero": 31,
+ "numero": 32,
  "titre": "Le sacrifice, et ce que l'on mange",
  "plan": [
   "Rappel",
   "Le sacrifice de la fête",
   "Comment faire ?",
-  "Une naissance",
-  "La viande permise"
+  "La viande permise",
+  "Une naissance"
  ],
  "recitations": [],
  "phon": {
@@ -33,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente et unième leçon"
+     "f": "Bienvenue dans la trente-deuxième leçon"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 31",
+     "n": "Leçon 32",
      "x": "Le sacrifice,<br>et ce que l'on mange",
      "s": "Lecture guidée de la رِسَالَة, chapitre 29"
     }
@@ -51,7 +51,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 30",
+   "h": "Rappel de la leçon 31",
    "e": [
     {
      "t": "qu",
@@ -166,6 +166,89 @@
   },
   {
    "p": 4,
+   "h": "Égorger, et rien d'autre",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« trancher la gorge et les jugulaires de l'animal »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« L'égorgement pratiqué par la nuque rend la bête inconsommable. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 29, p. 70. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Ce que l'on ne mange pas",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "La bête morte toute seule, étranglée, assommée, ou tombée"
+    },
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا بَأْسَ لِلْمُضْطَرِّ أَنْ يَأْكُلَ المَيْتَةَ",
+     "f": "« En cas de nécessité absolue, on peut »… « manger la chair des animaux morts »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Peau, laine, et souris dans l'huile",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« On peut utiliser la peau … quand elle est tannée. Mais on ne priera pas dessus »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« On peut utiliser la laine » et les poils"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Liquide : il doit « être jeté ». Solide : « on jettera la souris avec la partie qui l'entoure »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La viande des autres",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَلَا بَأْسَ بِطَعَامِ أَهْلِ الكِتَابِ وَذَبَائِحِهِمْ",
+     "f": "« On peut sans inconvénient manger des aliments des gens du Livre »… « et des animaux immolés par eux »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La chasse",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "وَالصَّيْدُ لِلَّهْوِ مَكْرُوهٌ<br>وَالصَّيْدُ لِغَيْرِ اللَّهْوِ مُبَاحٌ",
+     "f": "« Chasser pour se divertir est blâmable, mais chasser dans un autre but que la distraction est licite »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Quand un enfant naît",
    "e": [
     {
@@ -188,47 +271,27 @@
   },
   {
    "p": 5,
-   "h": "Ce que l'on ne mange pas",
+   "h": "La circoncision",
    "e": [
     {
      "t": "pt",
-     "q": 1,
-     "x": "La bête morte toute seule, étranglée, assommée, ou tombée"
-    },
-    {
-     "t": "cit",
-     "q": 2,
-     "a": "وَلَا بَأْسَ لِلْمُضْطَرِّ أَنْ يَأْكُلَ المَيْتَةَ",
-     "f": "« En cas de nécessité absolue, on peut »… « manger la chair des animaux morts »"
+     "q": 0,
+     "x": "« La circoncision est une pratique d'obligation pour les enfants mâles »"
     }
    ],
-   "s": "رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 29, p. 72. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
-   "h": "La viande des autres",
+   "h": "Un mot sur la guerre",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَلَا بَأْسَ بِطَعَامِ أَهْلِ الكِتَابِ وَذَبَائِحِهِمْ",
-     "f": "« On peut sans inconvénient manger des aliments des gens du Livre »… « et des animaux immolés par eux »"
+     "x": "« Le Jihâd » : chapitre 30"
     }
    ],
-   "s": "رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 5,
-   "h": "La chasse",
-   "e": [
-    {
-     "t": "cit",
-     "q": 0,
-     "a": "وَالصَّيْدُ لِلَّهْوِ مَكْرُوهٌ<br>وَالصَّيْدُ لِغَيْرِ اللَّهْوِ مُبَاحٌ",
-     "f": "« Chasser pour se divertir est blâmable, mais chasser dans un autre but que la distraction est licite »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 30, p. 72-74. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -275,7 +338,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 32",
+     "n": "Leçon 33",
      "x": "Chapitre 31 : tenir sa parole, les serments et les vœux"
     }
    ],

@@ -1,28 +1,55 @@
-# Leçon 39 : Ma langue, ma famille et les autres
+# Leçon 40 : Ma langue, le permis et l'interdit
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-neuvième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarantième leçon.
 
-Prier et jeûner, c'est important. Mais اللَّه, سُبْحَانَهُ وَتَعَالَى, regarde aussi comment tu parles, et comment tu traites les gens. Cette leçon est l'une des plus utiles pour la vie de tous les jours.
+Presque tout est permis. اللَّه, سُبْحَانَهُ وَتَعَالَى, a interdit peu de choses, et ce sont des choses qui nous font du mal. Voyons lesquelles. Mais d'abord, rassemblons ce que tu as appris depuis le début.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 38**
+**Rappel de la leçon 39**
 
 D'abord, deux questions sur la leçon précédente. Peut-on faire du mal à son voisin ? [silence 4 s] Non. On ne fait de mal à personne. Un homme meurt, et il a un enfant. Quelle est la part de sa femme ? [silence 4 s] Un huitième.
 
 *Source : رِسَالَة, chapitres 38 et 39, p. 112-115*
 
 
-### 2. Surveiller sa langue
+### 2. Obligatoire, ou recommandé ?
+
+**Obligatoire, ou recommandé ?**
+
+Deuxième partie. Tout n'a pas le même poids. Il y a ce qui est obligatoire : l'ablution, les cinq prières, le jeûne du Ramadan, la zakat, et le pèlerinage. Il y a la سُنَّة : l'impair, la prière des deux fêtes, ou la visite à La Mecque. Et il y a ce que l'on fait en plus, par amour : prier la nuit, ou jeûner d'autres jours.
+
+*Source : رِسَالَة, chapitre 40, p. 120-122. Trad. L. Bercher, revue par M. Zawi*
+
+**Les grands lavages**
+
+Prenons l'exemple du grand lavage. Il est obligatoire après les rapports, et après les règles. Tu viens de devenir musulman ? Il est obligatoire pour toi aussi. Pour le vendredi, c'est une سُنَّة très forte. Et pour les deux fêtes, c'est recommandé.
+
+*Source : رِسَالَة, chapitre 40, p. 120. Trad. L. Bercher, revue par M. Zawi*
+
+**Prier ensemble, apprendre**
+
+Prier en groupe vaut vingt-sept fois plus que prier seul. Mais les prières en plus, il vaut mieux les faire chez soi. Et apprendre ce dont tu as besoin pour ta religion, c'est une obligation. C'est ce que tu fais ici.
+
+*Source : رِسَالَة, chapitre 40, p. 121-122. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 3. Son regard et sa langue
+
+**Garder son regard**
+
+Troisième partie. On garde son regard. Un homme ne fixe pas une femme avec désir, et une femme fait de même. Un premier regard, sans le vouloir, n'est pas une faute. On tourne simplement les yeux. Et quand on veut se marier, on a le droit de se voir.
+
+*Source : رِسَالَة, chapitre 40, p. 123. Trad. L. Bercher, revue par M. Zawi*
 
 **Garder sa langue**
 
-Deuxième partie. Ta langue est petite, mais elle peut faire très mal. On la garde donc du mensonge, des gros mots, et des paroles qui blessent. Et attention, c'est une obligation, pas un simple conseil.
+Et la langue ? Elle est petite, mais elle peut faire très mal. On la garde donc du mensonge, des gros mots, et des paroles qui blessent. Et attention, c'est une obligation, pas un simple conseil.
 
 *Source : رِسَالَة, chapitre 40, p. 123. Trad. L. Bercher, revue par M. Zawi*
 
@@ -32,66 +59,69 @@ Deux fautes sont très courantes. La première : dire du mal de quelqu'un qui n'
 
 *Source : Mots tirés du livre, رِسَالَة, chapitre 40, p. 123*
 
-**Quand a-t-on le droit d'en parler ?**
+**La vie, les biens, l'honneur**
 
-Il y a des exceptions. Ton ami veut se marier, et il te demande ce que tu sais sur la personne. Tu lui dis la vérité, sans exagérer. Ce n'est pas de la méchanceté, c'est un conseil. C'est pareil devant un juge, ou pour protéger quelqu'un d'un danger.
+Trois choses sont sacrées : la vie des gens, leurs biens, et leur honneur. On n'y touche pas.
 
-*Source : رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 40, p. 123. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 3. Ses parents
+### 4. Gagner ce qui est permis
 
-**Être bon avec ses parents**
+**Permis, interdit**
 
-Troisième partie. Être bon avec ses parents est une obligation. On leur parle avec douceur, et on vit avec eux en faisant le bien. Même si tes parents ne sont pas musulmans. Même s'ils font des erreurs. Si tu es converti, retiens bien cela : ta famille doit voir que tu es devenu meilleur avec elle.
+Quatrième partie. Tu connais peut-être déjà ces deux mots. Le premier veut dire permis : حَلَال. Le second veut dire interdit : حَرَام. Répète : حَلَال. [silence 3 s] حَرَام. [silence 3 s]
+
+*Source : Mots tirés du livre, رِسَالَة, chapitre 40, p. 124*
+
+**Pas seulement la viande**
+
+Ces mots ne concernent pas seulement la viande. Ta nourriture, tes habits, ta maison, ton argent : tout doit être gagné honnêtement. Un repas permis, acheté avec de l'argent volé, n'est pas un bon repas.
+
+*Source : رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi*
+
+**Entre les deux**
+
+Entre le permis et l'interdit, il y a des choses douteuses. On ne sait pas trop. Le plus sûr, c'est de les laisser. Imagine un berger. Si ses moutons mangent tout au bord du champ du voisin, ils finiront par y entrer.
+
+*Source : رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi*
+
+**L'argent mal gagné**
+
+Quel argent est mal gagné ? Le vol, la tricherie, l'usure, l'argent que l'on donne pour acheter quelqu'un, et les jeux d'argent. Le loto et les paris en font partie.
+
+*Source : رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Manger et boire
+
+**Ce que l'on ne mange pas**
+
+Cinquième partie. On ne mange pas de porc. On ne mange pas non plus le sang, ni une bête morte toute seule. Mais tu te rappelles : celui qui meurt de faim peut en manger, pour sauver sa vie.
+
+*Source : رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi*
+
+**Le vin et les drogues**
+
+L'alcool est interdit, même un seul verre. La règle est claire : si une boisson rend ivre quand on en boit beaucoup, alors un peu est interdit aussi. Tout ce qui fait perdre la raison est pareil. On ne le boit pas, et on ne le vend pas. Tu as du mal à arrêter ? Tu n'es pas seul. Parle à un médecin, et demande l'aide de Dieu.
 
 *Source : رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi*
 
-**Une seule limite**
+**D'autres viandes**
 
-Une seule limite : si on te demande une chose interdite par Dieu, tu ne la fais pas. Mais tu refuses avec politesse, et tu restes gentil. On garde aussi le lien avec le reste de la famille : un appel, une visite, un service.
-
-*Source : رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 4. Les croyants entre eux
-
-**Ce que l'on doit à l'autre**
-
-Quatrième partie. Quand tu rencontres un autre musulman, tu le salues. Quand il est malade, tu lui rends visite. Quand il éternue, et qu'il remercie Dieu, tu lui réponds : que Dieu te fasse miséricorde. Quand il meurt, tu vas à son enterrement. Et quand il est absent, tu protèges son honneur.
+On ne mange pas non plus le lion, le loup, ni l'âne. Dans l'école malikite, on ne mange pas le cheval. D'autres savants le permettent. Les oiseaux, eux, sont permis.
 
 *Source : رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi*
-
-**Trois jours, pas plus**
-
-On s'est disputé. Cela arrive. Mais on ne reste pas fâché plus de trois jours. Le premier qui dit bonjour met fin à la dispute. Sois celui-là.
-
-*Source : رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 5. Quatre phrases à retenir
-
-**Quatre phrases du Prophète**
-
-Cinquième partie. Tout le bon comportement tient dans quatre phrases du Prophète. Un : celui qui croit en Dieu et au dernier Jour dit du bien, ou se tait. Deux : un bon musulman ne se mêle pas de ce qui ne le regarde pas.
-
-*Source : رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi*
-
-**Les deux autres**
-
-Trois : لَا تَغْضَبْ. Ne te mets pas en colère. Répète : لَا تَغْضَبْ. [silence 3 s] Et quatre : tu souhaites aux autres ce que tu souhaites pour toi.
-
-*Source : رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
-Terminons par trois questions. Première question. Peut-on dire du mal d'un absent, si c'est vrai ? [silence 4 s] Non, c'est interdit aussi. Deuxième question. Combien de jours peut-on rester fâché ? [silence 4 s] Trois jours, pas plus. Troisième question. Mes parents ne sont pas musulmans. Comment dois-je être avec eux ? [silence 4 s] Bon, et doux.
+Terminons par trois questions. Première question. Peut-on dire du mal d'un absent, si c'est vrai ? [silence 4 s] Non, c'est interdit aussi. Deuxième question. Un seul verre d'alcool, est-ce permis ? [silence 4 s] Non, c'est interdit aussi. Troisième question. Tu as un doute sur une chose. Que fais-tu ? [silence 4 s] Je la laisse.
 
-*Source : Réponses : رِسَالَة, chapitre 40, p. 123-126*
+*Source : Réponses : رِسَالَة, chapitre 40, p. 120-125*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Choisis une journée, et ne dis du mal de personne. Et si tu es fâché avec quelqu'un, envoie-lui un message aujourd'hui. Dans la leçon quarante, nous parlerons du permis, de l'interdit, et du pardon. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Choisis une journée, et ne dis du mal de personne. Et demande-toi si ton argent est gagné honnêtement. Dans la leçon quarante et un, nous parlerons de tes parents, des autres, et du pardon. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitre 40, p. 120-127. Trad. L. Bercher, revue par M. Zawi*
 
@@ -102,22 +132,22 @@ Pour la prochaine fois, voici ton travail. Choisis une journée, et ne dis du ma
 
 **Risâla, chapitre 40**
 > صَوْنُ اللِّسَانِ عَنِ الكَذِبِ وَالزُّورِ وَالفَحْشَاءِ وَالغِيبَةِ وَالنَّمِيمَةِ
-> فَلْيَقُلْ لَهُمَا قَوْلًا لَيِّنًا وَلْيُعَاشِرْهُمَا بِالمَعْرُوفِ
-> وَلَا يُطِعْهُمَا فِي مَعْصِيَةٍ
-> وَلَا يَهْجُرُ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ
-> فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ
-> تَرْكُهُ مَا لَا يَعْنِيهِ
-> لَا تَغْضَبْ
-> المُؤْمِنُ يُحِبُّ لِأَخِيهِ المُؤْمِنِ مَا يُحِبُّ لِنَفْسِهِ
-> وَمِنَ الفَرَائِضِ بِرُّ الوَالِدَيْنِ وَإِنْ كَانَا فَاسِقَيْنِ
-> وَيَعُودُهُ إِذَا مَرِضَ وَيُشَمِّتُهُ إِذَا عَطَسَ
+> فَلَا يَحِلُّ لَكَ أَنْ تَأْكُلَ إِلَّا طَيِّبًا وَلَا تَلْبَسَ إِلَّا طَيِّبًا
+> مَنْ تَرَكَهَا سَلِمَ
+> الغَصْبُ وَالتَّعَدِّي وَالخِيَانَةُ وَالرِّبَا وَالسُّحْتُ وَالقِمَارُ وَالغَرَرُ وَالغِشُّ
+> وَكُلُّ شَيْءٍ مِنَ الخِنْزِيرِ حَرَامٌ
+> كُلُّ مَا أَسْكَرَ كَثِيرُهُ مِنَ الأَشْرِبَةِ فَقَلِيلُهُ حَرَامٌ
+> وَحَرَّمَ اللَّهُ سُبْحَانَهُ شُرْبَ الخَمْرِ قَلِيلَهَا وَكَثِيرَهَا
 
 ## À demander au relecteur
 
 - **À vérifier en priorité** : « même si c'est vrai » pour la ghîba n'est pas dans ce chapitre. C'est une explication connue, tirée d'un hadith.
 - Les exceptions : le livre cite aussi celui qui innove en religion, ou qui pèche en public. La leçon ne cite que le mariage et le témoin. « Protéger quelqu'un d'un danger » est de nous.
-- Rompre avec quelqu'un : le livre le permet avec celui qui innove ou pèche en public. La leçon n'en parle pas.
 - « Ta famille doit voir que tu es devenu meilleur », « sois celui-là », « un appel, une visite, un service » sont de nous.
-- Le début du chapitre résume les leçons passées (ce qui est obligatoire, recommandé ou en plus). La leçon ne le reprend pas.
+- Le début du chapitre (p. 120-122) est une longue liste de ce qui est obligatoire ou recommandé. La leçon en garde les exemples principaux.
+- Le lavage du vendredi : p. 47 le livre écrit « obligatoire », ici (p. 120) « pratique traditionnelle ». La leçon dit « une sunna très forte ».
+- « Une femme fait de même », le lion et le loup sont de nous. Le cheval : l'autre avis est ajouté par nous.
+- Le livre (p. 123) dit dans quels cas le sang d'un musulman peut être versé. La leçon n'en parle pas (voir la leçon 38).
+- « Des choses qui nous font du mal », le loto, les paris, les drogues et le médecin sont de nous.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

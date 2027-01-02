@@ -1,36 +1,30 @@
-# Leçon 44 : Les invocations de la journée
+# Leçon 45 : Les invocations, la mosquée et le voyage
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-quatrième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-cinquième leçon.
 
-On peut parler à اللَّه, سُبْحَانَهُ وَتَعَالَى, partout et tout le temps : au réveil, en sortant de chez soi, ou avant de dormir. Voici de petites phrases que le Prophète disait. Choisis-en une, et commence par celle-là.
+On peut parler à اللَّه, سُبْحَانَهُ وَتَعَالَى, partout et tout le temps : en sortant de chez soi, à la mosquée, ou en voyage. Voici de petites phrases que le Prophète disait. Choisis-en une, et commence par celle-là.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 43**
+**Rappel de la leçon 44**
 
 D'abord, deux questions sur la leçon précédente. Quelqu'un te salue. Est-ce obligatoire de répondre ? [silence 4 s] Oui. Combien de fois demande-t-on la permission d'entrer ? [silence 4 s] Trois fois, pas plus.
 
 *Source : رِسَالَة, chapitre 43, p. 130-131*
 
 
-### 2. Se souvenir de Dieu
+### 2. En sortant de chez soi
 
-**Deux mots à retenir**
+**En sortant de chez toi**
 
-Deuxième partie. Il y a deux mots à connaître. Se souvenir de Dieu, c'est الذِّكْر. Demander quelque chose à Dieu, c'est الدُّعَاء. Répète : الذِّكْر. [silence 3 s] الدُّعَاء. [silence 3 s]
+Deuxième partie. Tu sors de chez toi ? Écoute cette phrase. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ. Mon Dieu, garde-moi de me perdre, et de perdre les autres. Garde-moi d'être injuste, et que l'on soit injuste avec moi. Quelle belle façon de commencer la journée !
 
-*Source : Mots tirés du livre, رِسَالَة, chapitre 43, p. 130*
-
-**Le plus beau souvenir**
-
-Dire le nom de Dieu avec sa langue, c'est bien. Mais il y a mieux : se souvenir de Lui au moment d'agir. Tu allais mentir, tu penses à Lui, et tu te tais. Voilà le plus beau souvenir.
-
-*Source : رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 3. Après la prière
@@ -47,35 +41,35 @@ Trente-trois, trois fois, cela fait quatre-vingt-dix-neuf. La centième phrase e
 
 *Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
 
+**Aux toilettes**
 
-### 4. Du matin au soir
-
-**Le matin et le soir**
-
-Quatrième partie. Le matin et le soir, on dit à Dieu : Grâce à Toi, nous arrivons au matin et au soir. Grâce à Toi, nous vivons, et nous mourons. Le matin, on ajoute : et c'est vers Toi que nous serons ressuscités. Le soir : et c'est vers Toi que nous reviendrons. La phrase arabe est à l'écran. Mais tu peux commencer en français.
-
-*Source : رِسَالَة, chapitre 43, p. 131. Trad. L. Bercher, revue par M. Zawi*
-
-**En sortant de chez toi**
-
-Tu sors de chez toi ? Écoute cette phrase. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ. Mon Dieu, garde-moi de me perdre, et de perdre les autres. Garde-moi d'être injuste, et que l'on soit injuste avec moi. Quelle belle façon de commencer la journée !
+Même en sortant des toilettes, on remercie Dieu. Il nous a donné le plaisir de manger, Il a fait sortir ce qui est mauvais, et Il a gardé notre force.
 
 *Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 4. Être protégé
 
 **Quand tu as peur**
 
-Tu dors dans un nouvel endroit, ou tu as peur de quelque chose ? Dis ceci. أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ. Je me réfugie dans les paroles parfaites de Dieu, contre le mal de ce qu'Il a créé. Écoute encore, et répète : أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ. [silence 7 s]
+Quatrième partie. Tu dors dans un nouvel endroit, ou tu as peur de quelque chose ? Dis ceci. أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ. Je me réfugie dans les paroles parfaites de Dieu, contre le mal de ce qu'Il a créé. Écoute encore, et répète : أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ. [silence 7 s]
 
 *Source : رِسَالَة, chapitre 43, p. 132. Trad. L. Bercher, revue par M. Zawi*
 
-**Avant de dormir**
+**En rentrant chez toi**
 
-Le soir, on se couche sur le côté droit, la main droite sous la joue. Et on dit : mon Dieu, c'est en Ton nom que je me couche, et c'est en Ton nom que je me lèverai. Si Tu prends mon âme, pardonne-lui. Si Tu me la laisses, protège-la. Essaie ce soir. On s'endort le cœur léger.
+Tu rentres chez toi ? Tu dis : ce que Dieu veut arrive, il n'y a de force qu'avec Lui. La phrase arabe est à l'écran.
 
-*Source : رِسَالَة, chapitre 43, p. 131-132. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 5. Lire le Coran
+### 5. La mosquée, le Coran et le voyage
+
+**Respecter la mosquée**
+
+Cinquième partie. La mosquée n'est pas un atelier. On n'y fait pas son travail. On n'y mange pas un vrai repas. Quelque chose de léger et de sec, comme une datte, c'est permis. On la garde propre, comme la maison d'une personne que l'on aime.
+
+*Source : رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi*
 
 **Peu, mais en comprenant**
 
@@ -83,15 +77,27 @@ Cinquième partie. Et le Coran ? Lire tout le Coran en une semaine, c'est bien. 
 
 *Source : رِسَالَة, chapitre 43, p. 133. Trad. L. Bercher, revue par M. Zawi*
 
+**Partir en voyage**
+
+Tu pars en voyage ? En montant, dis : بِسْمِ اللَّهِ. Une fois installé, on récite ces mots du Coran. Ils sont à l'écran, avec les lettres françaises. On y remercie Dieu : sans Lui, nous ne pourrions pas conduire ces machines, ni ces animaux. Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant.
+
+*Source : Coran, sourate 43, versets 13 et 14, cités dans la رِسَالَة, chapitre 43, p. 133*
+
+**Voyager à plusieurs**
+
+Pour un long voyage, un jour et une nuit ou plus, une femme part avec son mari, ou avec un proche de sa famille. Pour le pèlerinage obligatoire, un groupe de confiance suffit. D'autres savants étendent cette permission aux voyages sûrs.
+
+*Source : رِسَالَة, chapitre 43, p. 133-134. Trad. L. Bercher, revue par M. Zawi*
+
 **Vérifions**
 
-Terminons par trois questions. Première question. Après la prière, combien de fois répète-t-on chaque phrase ? [silence 4 s] Trente-trois fois. Deuxième question. De quel côté se couche-t-on ? [silence 4 s] Sur le côté droit. Troisième question. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
+Terminons par trois questions. Première question. Après la prière, combien de fois répète-t-on chaque phrase ? [silence 4 s] Trente-trois fois. Deuxième question. Peut-on faire son travail à la mosquée ? [silence 4 s] Non. C'est un lieu pour prier. Troisième question. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ? [silence 4 s] Bien le comprendre.
 
 *Source : Réponses : رِسَالَة, chapitre 43, p. 131-133*
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Choisis une seule de ces phrases, et apprends-la cette semaine. Et lis une page du Coran par jour, dans ta langue. Dans la leçon quarante-cinq, nous parlerons des maladies, des médicaments, et du mauvais œil. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Choisis une seule de ces phrases, et apprends-la cette semaine. Et lis une page du Coran par jour, dans ta langue. Dans la leçon quarante-six, nous parlerons des maladies, des médicaments, et du mauvais œil. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 43 et 44, p. 131-135. Trad. L. Bercher, revue par M. Zawi*
 
@@ -101,22 +107,27 @@ Pour la prochaine fois, voici ton travail. Choisis une seule de ces phrases, et 
 **Livre suivi** : *La Risâla, ou Épître sur les éléments du dogme et de la loi de l'Islam selon le rite malikite*, Ibn Abî Zayd al-Qayrawânî, traduction Léon Bercher, revue et corrigée par Mohammed Zawi, Dar Al-Kotob Al-Ilmiyah, Beyrouth. [Lire en ligne](https://archive.org/details/AlQayrawaniLaRissala). Texte arabe : corpus OpenITI (0386IbnAbiZaydQayrawani.Risala).
 
 **Risâla, chapitre 43**
-> ذِكْرُ اللَّهِ عِنْدَ أَمْرِهِ وَنَهْيِهِ
-> لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
-> اللَّهُمَّ بِكَ نُصْبِحُ وَبِكَ نُمْسِي وَبِكَ نَحْيَا وَبِكَ نَمُوتُ
 > اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ
+> لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
 > أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ
-> اللَّهُمَّ بِاسْمِكَ وَضَعْتُ جَنْبِي وَبِاسْمِكَ أَرْفَعُهُ
 > وَالتَّفَهُّمُ مَعَ قِلَّةِ القِرَاءَةِ أَفْضَلُ
 > أَنْ يُسَبِّحَ اللَّهَ ثَلَاثًا وَثَلَاثِينَ وَيُكَبِّرَ اللَّهَ ثَلَاثًا وَثَلَاثِينَ وَيَحْمَدَ اللَّهَ ثَلَاثًا وَثَلَاثِينَ
 > وَأَبْقَى فِي جِسْمِي قُوَّتَهُ
 
+**Coran 43:13** (traduction Hamidullah)
+> سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ
+
+**Coran 43:14** (traduction Hamidullah)
+> وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ
+
 ## À demander au relecteur
 
-- **À vérifier en priorité** : la phrase du matin et du soir. Le livre dit « بِكَ نُصْبِحُ وَبِكَ نُمْسِي ». Le texte le plus connu dit « بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا ». La leçon garde les mots du livre, à l'écran seulement.
+- **À vérifier en priorité** : le voyage d'une femme. Le livre demande un proche, sauf pour le pèlerinage obligatoire avec des gens sûrs. Le mari, et l'autre avis, sont ajoutés par nous.
 - L'ordre des trois phrases : le livre met la louange en dernier. La leçon donne l'ordre le plus courant.
-- « Lis une page par jour », « dans ta langue », « on s'endort le cœur léger » et « compte sur tes doigts » sont de nous.
-- Les invocations longues (matin, sommeil, protection) sont raccourcies, et celle des toilettes n'est pas dite.
+- « Lis une page par jour », « dans ta langue » et « compte sur tes doigts » sont de nous.
+- Les invocations longues sont raccourcies. Celle des toilettes et celle de la maison sont dites en français seulement.
+- « Rentre vite chez toi » vient de la suite du hadith, qui n'est pas dans le livre.
+- Les mots du Coran (sourate 43, versets 13 et 14) sont écrits, pas récités.
 - Quatre phrases sont dites par Muhammad Jumah (OpenDua) avec les mots du livre.
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?
 - Les voyelles de l'arabe et la phonétique ont été ajoutées par nous. Sont-elles justes ?

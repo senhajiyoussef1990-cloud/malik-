@@ -1,5 +1,5 @@
 {
- "numero": 32,
+ "numero": 33,
  "titre": "Tenir sa parole : les serments et les vœux",
  "plan": [
   "Rappel",
@@ -31,7 +31,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-deuxième leçon"
+     "f": "Bienvenue dans la trente-troisième leçon"
     }
    ]
   },
@@ -41,7 +41,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 32",
+     "n": "Leçon 33",
      "x": "Tenir sa parole :<br>les serments et les vœux",
      "s": "Lecture guidée de la رِسَالَة, chapitre 31"
     }
@@ -49,7 +49,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 31",
+   "h": "Rappel de la leçon 32",
    "e": [
     {
      "t": "qu",
@@ -169,7 +169,37 @@
    "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
   },
   {
-   "p": 4,
+   "p": 5,
+   "h": "Faire un vœu",
+   "e": [
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ<br>وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ",
+     "f": "« Quand on a fait vœu d'accomplir un acte conforme aux commandements de Dieu, on est tenu d'exécuter ce vœu »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Un vœu sans détail",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« on est tenu de l'expiation dite du serment »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« n'est pas tenu par cet engagement »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Un serment pour faire du mal",
    "e": [
     {
@@ -183,16 +213,37 @@
   },
   {
    "p": 5,
-   "h": "Faire un vœu",
+   "h": "D'autres paroles",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
+     "q": 0,
+     "x": "« devra seulement demander le pardon de Dieu »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« ne sera point tenu par ce serment »"
+    },
+    {
+     "t": "pt",
      "q": 2,
-     "a": "وَمَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ<br>وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلَا يَعْصِهِ",
-     "f": "« Quand on a fait vœu d'accomplir un acte conforme aux commandements de Dieu, on est tenu d'exécuter ce vœu »"
+     "x": "« le tiers seulement de ses biens »"
     }
    ],
-   "s": "رِسَالَة, chapitre 31, p. 74. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 31, p. 75. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "Promettre d'aller à La Mecque",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« est tenu de se rendre à pied à La Mecque »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 31, p. 75-76. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -257,7 +308,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 33",
+     "n": "Leçon 34",
      "x": "Chapitre 32 : le mariage"
     }
    ],

@@ -8,19 +8,19 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-neuvième leçon.",
+  "texte": "Bienvenue dans cette quarantième leçon.",
   "silence": 0.8
  },
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Prier et jeûner, c'est important. Mais اللَّه, سُبْحَانَهُ وَتَعَالَى, regarde aussi comment tu parles, et comment tu traites les gens.",
+  "texte": "Presque tout est permis. اللَّه, سُبْحَانَهُ وَتَعَالَى, a interdit peu de choses, et ce sont des choses qui nous font du mal.",
   "silence": 0.6
  },
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Cette leçon est l'une des plus utiles pour la vie de tous les jours.",
+  "texte": "Voyons lesquelles. Mais d'abord, rassemblons ce que tu as appris depuis le début.",
   "silence": 0.9
  },
  {
@@ -56,270 +56,342 @@
  {
   "id": "t03p0",
   "scene": 3,
-  "texte": "Deuxième partie. Ta langue est petite, mais elle peut faire très mal.",
+  "texte": "Deuxième partie. Tout n'a pas le même poids.",
   "silence": 0.6
  },
  {
   "id": "t03p1",
   "scene": 3,
-  "texte": "On la garde donc du mensonge, des gros mots, et des paroles qui blessent.",
+  "texte": "Il y a ce qui est obligatoire : l'ablution, les cinq prières, le jeûne du Ramadan, la zakat, et le pèlerinage.",
   "silence": 0.6
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Et attention, c'est une obligation, pas un simple conseil.",
+  "texte": "Il y a la سُنَّة : l'impair, la prière des deux fêtes, ou la visite à La Mecque.",
+  "silence": 0.6
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Et il y a ce que l'on fait en plus, par amour : prier la nuit, ou jeûner d'autres jours.",
   "silence": 0.9
  },
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Deux fautes sont très courantes.",
+  "texte": "Prenons l'exemple du grand lavage. Il est obligatoire après les rapports, et après les règles.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "La première : dire du mal de quelqu'un qui n'est pas là, même si c'est vrai. C'est الغِيبَة.",
-  "silence": 0.7
+  "texte": "Tu viens de devenir musulman ? Il est obligatoire pour toi aussi.",
+  "silence": 0.6
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "La seconde : répéter les paroles de l'un à l'autre, pour les fâcher. C'est النَّمِيمَة.",
-  "silence": 0.7
- },
- {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Répète : الغِيبَة.",
-  "silence": 3.0
- },
- {
-  "id": "t04p4",
-  "scene": 4,
-  "texte": "النَّمِيمَة.",
-  "silence": 3.0
+  "texte": "Pour le vendredi, c'est une سُنَّة très forte. Et pour les deux fêtes, c'est recommandé.",
+  "silence": 0.9
  },
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Il y a des exceptions. Ton ami veut se marier, et il te demande ce que tu sais sur la personne. Tu lui dis la vérité, sans exagérer.",
+  "texte": "Prier en groupe vaut vingt-sept fois plus que prier seul.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Ce n'est pas de la méchanceté, c'est un conseil.",
+  "texte": "Mais les prières en plus, il vaut mieux les faire chez soi.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "C'est pareil devant un juge, ou pour protéger quelqu'un d'un danger.",
+  "texte": "Et apprendre ce dont tu as besoin pour ta religion, c'est une obligation. C'est ce que tu fais ici.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. Être bon avec ses parents est une obligation.",
+  "texte": "Troisième partie. On garde son regard. Un homme ne fixe pas une femme avec désir, et une femme fait de même.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "On leur parle avec douceur, et on vit avec eux en faisant le bien.",
+  "texte": "Un premier regard, sans le vouloir, n'est pas une faute. On tourne simplement les yeux.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "Même si tes parents ne sont pas musulmans. Même s'ils font des erreurs.",
-  "silence": 0.6
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Si tu es converti, retiens bien cela : ta famille doit voir que tu es devenu meilleur avec elle.",
+  "texte": "Et quand on veut se marier, on a le droit de se voir.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Une seule limite : si on te demande une chose interdite par Dieu, tu ne la fais pas.",
+  "texte": "Et la langue ? Elle est petite, mais elle peut faire très mal.",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Mais tu refuses avec politesse, et tu restes gentil.",
+  "texte": "On la garde donc du mensonge, des gros mots, et des paroles qui blessent.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "On garde aussi le lien avec le reste de la famille : un appel, une visite, un service.",
+  "texte": "Et attention, c'est une obligation, pas un simple conseil.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Quand tu rencontres un autre musulman, tu le salues.",
+  "texte": "Deux fautes sont très courantes.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Quand il est malade, tu lui rends visite.",
-  "silence": 0.6
+  "texte": "La première : dire du mal de quelqu'un qui n'est pas là, même si c'est vrai. C'est الغِيبَة.",
+  "silence": 0.7
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "Quand il éternue, et qu'il remercie Dieu, tu lui réponds : que Dieu te fasse miséricorde.",
-  "silence": 0.6
+  "texte": "La seconde : répéter les paroles de l'un à l'autre, pour les fâcher. C'est النَّمِيمَة.",
+  "silence": 0.7
  },
  {
   "id": "t08p3",
   "scene": 8,
-  "texte": "Quand il meurt, tu vas à son enterrement.",
-  "silence": 0.6
+  "texte": "Répète : الغِيبَة.",
+  "silence": 3.0
  },
  {
   "id": "t08p4",
   "scene": 8,
-  "texte": "Et quand il est absent, tu protèges son honneur.",
-  "silence": 0.9
+  "texte": "النَّمِيمَة.",
+  "silence": 3.0
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "On s'est disputé. Cela arrive.",
-  "silence": 0.6
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "Mais on ne reste pas fâché plus de trois jours.",
-  "silence": 0.6
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Le premier qui dit bonjour met fin à la dispute. Sois celui-là.",
+  "texte": "Trois choses sont sacrées : la vie des gens, leurs biens, et leur honneur. On n'y touche pas.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Tout le bon comportement tient dans quatre phrases du Prophète.",
+  "texte": "Quatrième partie. Tu connais peut-être déjà ces deux mots.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Un : celui qui croit en Dieu et au dernier Jour dit du bien, ou se tait.",
-  "silence": 0.6
+  "texte": "Le premier veut dire permis : حَلَال.",
+  "silence": 0.7
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Deux : un bon musulman ne se mêle pas de ce qui ne le regarde pas.",
-  "silence": 0.9
+  "texte": "Le second veut dire interdit : حَرَام.",
+  "silence": 0.7
+ },
+ {
+  "id": "t10p3",
+  "scene": 10,
+  "texte": "Répète : حَلَال.",
+  "silence": 3.0
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "حَرَام.",
+  "silence": 3.0
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Trois : لَا تَغْضَبْ.",
-  "silence": 0.8
+  "texte": "Ces mots ne concernent pas seulement la viande.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Ne te mets pas en colère.",
+  "texte": "Ta nourriture, tes habits, ta maison, ton argent : tout doit être gagné honnêtement.",
   "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Répète : لَا تَغْضَبْ.",
-  "silence": 3.0
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Et quatre : tu souhaites aux autres ce que tu souhaites pour toi.",
+  "texte": "Un repas permis, acheté avec de l'argent volé, n'est pas un bon repas.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Entre le permis et l'interdit, il y a des choses douteuses. On ne sait pas trop.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Peut-on dire du mal d'un absent, si c'est vrai ?",
-  "silence": 4.0
+  "texte": "Le plus sûr, c'est de les laisser.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Non, c'est interdit aussi.",
-  "silence": 0.8
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Combien de jours peut-on rester fâché ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Trois jours, pas plus.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Mes parents ne sont pas musulmans. Comment dois-je être avec eux ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Bon, et doux.",
-  "silence": 0.8
+  "texte": "Imagine un berger. Si ses moutons mangent tout au bord du champ du voisin, ils finiront par y entrer.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Quel argent est mal gagné ?",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Choisis une journée, et ne dis du mal de personne.",
+  "texte": "Le vol, la tricherie, l'usure, l'argent que l'on donne pour acheter quelqu'un, et les jeux d'argent.",
   "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Et si tu es fâché avec quelqu'un, envoie-lui un message aujourd'hui.",
+  "texte": "Le loto et les paris en font partie.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Cinquième partie. On ne mange pas de porc.",
   "silence": 0.6
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon quarante, nous parlerons du permis, de l'interdit, et du pardon.",
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "On ne mange pas non plus le sang, ni une bête morte toute seule.",
   "silence": 0.6
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Mais tu te rappelles : celui qui meurt de faim peut en manger, pour sauver sa vie.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "L'alcool est interdit, même un seul verre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "La règle est claire : si une boisson rend ivre quand on en boit beaucoup, alors un peu est interdit aussi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Tout ce qui fait perdre la raison est pareil. On ne le boit pas, et on ne le vend pas.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Tu as du mal à arrêter ? Tu n'es pas seul. Parle à un médecin, et demande l'aide de Dieu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "On ne mange pas non plus le lion, le loup, ni l'âne. Dans l'école malikite, on ne mange pas le cheval. D'autres savants le permettent.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Les oiseaux, eux, sont permis.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Première question. Peut-on dire du mal d'un absent, si c'est vrai ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Non, c'est interdit aussi.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Deuxième question. Un seul verre d'alcool, est-ce permis ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
+  "texte": "Non, c'est interdit aussi.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Tu as un doute sur une chose. Que fais-tu ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Je la laisse.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Choisis une journée, et ne dis du mal de personne.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et demande-toi si ton argent est gagné honnêtement.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon quarante et un, nous parlerons de tes parents, des autres, et du pardon.",
+  "silence": 0.6
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

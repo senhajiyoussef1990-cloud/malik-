@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-cinquième leçon.",
+  "texte": "Bienvenue dans cette trente-sixième leçon.",
   "silence": 0.8
  },
  {
@@ -92,210 +92,300 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Quand tu prêtes, tu ne demandes rien en plus. Ni argent, ni service.",
+  "texte": "Il y a une autre usure. Tu échanges de l'or contre de l'or ? Le même poids, et tout de suite, de la main à la main.",
   "silence": 0.6
  },
  {
   "id": "t05p1",
   "scene": 5,
-  "texte": "Tu prêtes cent, on te rend cent.",
+  "texte": "C'est pareil pour le blé contre du blé, ou les dattes contre des dattes.",
   "silence": 0.6
  },
  {
   "id": "t05p2",
   "scene": 5,
-  "texte": "Un prêt, c'est une aide. Ce n'est pas un commerce.",
+  "texte": "Et si tu achètes de la nourriture pour la revendre, attends de l'avoir reçue.",
   "silence": 0.9
  },
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Troisième partie. Tu vends ton vélo, et le frein ne marche plus très bien. Est-ce que tu le dis ?",
+  "texte": "Troisième partie. On ne vend pas au hasard. L'objet, le prix et la date sont clairs.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Oui, tu le dis. On ne trompe pas l'acheteur.",
+  "texte": "On ne vend pas une boîte fermée, sans dire ce qu'il y a dedans.",
   "silence": 0.6
  },
  {
   "id": "t06p2",
   "scene": 6,
-  "texte": "On ne cache pas un défaut, et on ne mélange pas le bon avec le mauvais.",
+  "texte": "On ne vend pas non plus les poissons qui nagent encore dans la rivière, ni des fruits qui n'ont pas commencé à mûrir.",
   "silence": 0.6
  },
  {
   "id": "t06p3",
   "scene": 6,
-  "texte": "Même si tu le vends moins cher, ton argent sera propre.",
+  "texte": "Pourquoi ? Parce que personne ne sait ce qu'il aura. Et après, on se dispute.",
   "silence": 0.9
  },
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Et si c'est toi qui achètes, et que tu trouves un défaut caché ?",
+  "texte": "Tu vends ton vélo, et le frein ne marche plus très bien. Est-ce que tu le dis ?",
   "silence": 0.6
  },
  {
   "id": "t07p1",
   "scene": 7,
-  "texte": "Tu as le choix : tu gardes l'objet, ou tu le rends, et on te rend ton argent.",
+  "texte": "Oui, tu le dis. On ne trompe pas l'acheteur.",
   "silence": 0.6
  },
  {
   "id": "t07p2",
   "scene": 7,
-  "texte": "On peut aussi se mettre d'accord avant : je l'essaie deux jours, puis je décide.",
+  "texte": "On ne cache pas un défaut, et on ne mélange pas le bon avec le mauvais.",
+  "silence": 0.6
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Même si tu le vends moins cher, ton argent sera propre.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. On ne vend pas au hasard. L'objet, le prix et la date sont clairs.",
+  "texte": "Et si c'est toi qui achètes, et que tu trouves un défaut caché ?",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "On ne vend pas une boîte fermée, sans dire ce qu'il y a dedans.",
+  "texte": "Tu as le choix : tu gardes l'objet, ou tu le rends, et on te rend ton argent.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne vend pas non plus les poissons qui nagent encore dans la rivière, ni des fruits qui n'ont pas commencé à mûrir.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Pourquoi ? Parce que personne ne sait ce qu'il aura. Et après, on se dispute.",
+  "texte": "On peut aussi se mettre d'accord avant : je l'essaie deux jours, puis je décide.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Deux personnes discutent un prix, et elles sont presque d'accord.",
+  "texte": "Quatrième partie. Quand tu prêtes, tu ne demandes rien en plus. Ni argent, ni service.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Alors, un troisième ne vient pas prendre l'affaire.",
+  "texte": "Tu prêtes cent, on te rend cent.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Tu te rappelles ? C'était pareil pour une demande en mariage.",
+  "texte": "Un prêt, c'est une aide. Ce n'est pas un commerce.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Tu fais travailler quelqu'un ?",
+  "texte": "On ne dit pas : c'est cinq si tu paies maintenant, ou dix si tu paies plus tard, sans choisir. On se met d'accord sur un seul prix.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Avant de commencer, vous fixez deux choses : la durée, et le prix.",
+  "texte": "On ne vend pas non plus ce que l'on n'a pas.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Comme cela, à la fin, personne n'est déçu.",
+  "texte": "Et l'on ne vend pas un chien. Pour un chien utile, les savants ont plusieurs avis.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "On peut aussi ouvrir un commerce à deux.",
+  "texte": "Peut-on payer aujourd'hui, et recevoir plus tard ? Oui, si tout est clair.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Chacun met de l'argent. Les gains se partagent selon ce que chacun a mis.",
-  "silence": 0.6
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Si tu as mis la moitié, tu prends la moitié. C'est clair, et c'est juste.",
+  "texte": "On décrit bien la chose, on fixe la date, et on paie au début.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Deux personnes discutent un prix, et elles sont presque d'accord.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Je prête cent euros. Combien doit-on me rendre ?",
-  "silence": 4.0
+  "texte": "Alors, un troisième ne vient pas prendre l'affaire.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Cent euros, pas plus.",
-  "silence": 0.8
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Tu vends un objet qui a un défaut. Que fais-tu ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Je le dis à l'acheteur.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Avant un travail payé, quelles sont les deux choses que l'on fixe ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "La durée et le prix.",
-  "silence": 0.8
+  "texte": "Tu te rappelles ? C'était pareil pour une demande en mariage.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
+  "texte": "À quel moment la vente est-elle faite ? Quand les deux ont dit qu'ils sont d'accord. Une parole donnée compte déjà.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Cinquième partie. Tu fais travailler quelqu'un ?",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Avant de commencer, vous fixez deux choses : la durée, et le prix.",
+  "silence": 0.6
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Comme cela, à la fin, personne n'est déçu.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Tu loues une maison, et elle s'écroule avant la fin ? Tu ne paies que le temps passé.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Un professeur peut être payé quand l'élève sait réciter le Coran.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Et l'artisan à qui l'on confie un objet doit le rendre. S'il le perd, il le rembourse.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "On peut aussi ouvrir un commerce à deux.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Chacun met de l'argent. Les gains se partagent selon ce que chacun a mis.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Si tu as mis la moitié, tu prends la moitié. C'est clair, et c'est juste.",
+  "silence": 0.9
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "On peut aussi s'associer autrement : l'un met l'argent, l'autre fait le commerce, et ils partagent le gain.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Pour un jardin, c'est pareil. L'un a les arbres, l'autre les arrose et les soigne, et ils partagent les fruits.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et si tu as acheté des fruits encore sur l'arbre, et que la grêle en détruit le tiers ou plus, on baisse le prix.",
+  "silence": 0.9
+ },
+ {
+  "id": "t18p0",
+  "scene": 18,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Première question. Je prête cent euros. Combien doit-on me rendre ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Cent euros, pas plus.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Deuxième question. Tu vends un objet qui a un défaut. Que fais-tu ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t18p4",
+  "scene": 18,
+  "texte": "Je le dis à l'acheteur.",
+  "silence": 0.8
+ },
+ {
+  "id": "t18p5",
+  "scene": 18,
+  "texte": "Troisième question. Avant un travail payé, quelles sont les deux choses que l'on fixe ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t18p6",
+  "scene": 18,
+  "texte": "La durée et le prix.",
+  "silence": 0.8
+ },
+ {
+  "id": "t19p0",
+  "scene": 19,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t19p1",
+  "scene": 19,
   "texte": "As-tu emprunté quelque chose ? Rends-le cette semaine.",
   "silence": 0.6
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t19p2",
+  "scene": 19,
   "texte": "Et si tu vends un objet, dis ses défauts en premier.",
   "silence": 0.6
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon trente-six, nous parlerons du testament, des dons, et des objets trouvés.",
+  "id": "t19p3",
+  "scene": 19,
+  "texte": "Dans la leçon trente-sept, nous parlerons du testament, des dons, et des objets trouvés.",
   "silence": 0.6
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t19p4",
+  "scene": 19,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quarante et unième leçon.",
+  "texte": "Bienvenue dans cette quarante-deuxième leçon.",
   "silence": 0.8
  },
  {
@@ -32,13 +32,13 @@
  {
   "id": "t02p1",
   "scene": 2,
-  "texte": "Tu as un doute sur une chose. Que fais-tu ?",
+  "texte": "Combien de jours peut-on rester fâché ?",
   "silence": 4.0
  },
  {
   "id": "t02p2",
   "scene": 2,
-  "texte": "Je la laisse.",
+  "texte": "Trois jours, pas plus.",
   "silence": 0.8
  },
  {
@@ -147,78 +147,66 @@
   "id": "t07p1",
   "scene": 7,
   "texte": "La couleur noire est déconseillée, mais elle n'est pas interdite.",
-  "silence": 0.6
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "On n'ajoute pas de faux cheveux aux siens, et on ne se fait pas de tatouage.",
-  "silence": 0.6
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Tu as déjà un tatouage d'avant ? Ta prière est valable. Ne t'inquiète pas.",
   "silence": 0.9
  },
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Comment s'habiller ?",
+  "texte": "Quatrième partie. Comment s'habiller ? L'homme ne porte ni soie, ni or. Une bague en argent, c'est permis. La femme, elle, peut porter de l'or.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "On cache les parties intimes, et la cuisse aussi.",
+  "texte": "Il ne laisse pas traîner son vêtement par terre, pour se montrer.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "La femme, quand elle sort, se couvre.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Son vêtement n'est pas transparent, et il ne montre pas ses formes.",
+  "texte": "Le vêtement s'arrête aux chevilles. C'est plus propre, et plus modeste.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "L'homme ne porte ni soie, ni or. Une bague en argent, c'est permis. La femme, elle, peut porter de l'or.",
+  "texte": "Hommes et femmes, on s'habille avec pudeur.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Il ne laisse pas traîner son vêtement par terre, pour se montrer.",
+  "texte": "On cache les parties intimes, et la cuisse aussi.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Le vêtement s'arrête aux chevilles. C'est plus propre, et plus modeste.",
+  "texte": "La femme, quand elle sort, se couvre.",
+  "silence": 0.6
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Son vêtement n'est pas transparent, et il ne montre pas ses formes.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Cinquième partie. Pour mettre tes chaussures, commence par le pied droit.",
+  "texte": "Aux bains publics, l'homme garde un vêtement autour de la taille.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Pour les enlever, commence par le pied gauche.",
+  "texte": "La femme y va seulement si elle en a besoin, pour sa santé par exemple.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Et ne marche pas avec une seule chaussure. Tu pourrais tomber !",
+  "texte": "Et pour un mariage, on peut jouer du tambourin.",
   "silence": 0.9
  },
  {
@@ -242,72 +230,108 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "On n'ajoute pas de faux cheveux aux siens, et on ne se fait pas de tatouage.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Quelle chaussure met-on en premier ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p2",
-  "scene": 12,
-  "texte": "La droite.",
-  "silence": 0.8
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Un homme peut-il porter une bague en or ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Non. En argent, oui.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Peut-on colorer ses cheveux avec du henné ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Oui, c'est permis.",
-  "silence": 0.8
+  "texte": "Tu as déjà un tatouage d'avant ? Ta prière est valable. Ne t'inquiète pas.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Pour mettre tes chaussures, commence par le pied droit.",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Coupe-toi les ongles avant vendredi.",
+  "texte": "Pour les enlever, commence par le pied gauche.",
   "silence": 0.6
  },
  {
   "id": "t13p2",
   "scene": 13,
+  "texte": "Et ne marche pas avec une seule chaussure. Tu pourrais tomber !",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Une dernière chose. On évite les images d'êtres vivants sur les murs et sur les bagues. Sur un vêtement, c'est moins grave, mais s'en passer est mieux.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Première question. Quelle chaussure met-on en premier ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "La droite.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Deuxième question. Un homme peut-il porter une bague en or ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t15p4",
+  "scene": 15,
+  "texte": "Non. En argent, oui.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p5",
+  "scene": 15,
+  "texte": "Troisième question. Peut-on colorer ses cheveux avec du henné ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t15p6",
+  "scene": 15,
+  "texte": "Oui, c'est permis.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Coupe-toi les ongles avant vendredi.",
+  "silence": 0.6
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Et toute la semaine, mets ta chaussure droite en premier.",
   "silence": 0.6
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon quarante-deux, nous passerons à table.",
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Dans la leçon quarante-trois, nous passerons à table.",
   "silence": 0.6
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t16p4",
+  "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente et unième leçon.",
+  "texte": "Bienvenue dans cette trente-deuxième leçon.",
   "silence": 0.8
  },
  {
@@ -128,7 +128,7 @@
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Au moment du sacrifice, on dit :",
+  "texte": "L'homme peut faire le sacrifice lui-même. À ce moment, on dit :",
   "silence": 0.6
  },
  {
@@ -176,53 +176,29 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Un bébé est né. Quelle joie !",
+  "texte": "Quatrième partie. Et la viande de tous les jours ?",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة.",
-  "silence": 0.7
+  "texte": "Pour qu'une viande soit permise, on égorge la bête d'un seul coup, à la gorge, sans s'arrêter au milieu.",
+  "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "On ne compte pas le jour de la naissance.",
-  "silence": 0.6
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "On en mange, et on en donne.",
-  "silence": 0.6
- },
- {
-  "id": "t08p4",
-  "scene": 8,
-  "texte": "On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres.",
-  "silence": 0.6
- },
- {
-  "id": "t08p5",
-  "scene": 8,
-  "texte": "Répète : العَقِيقَة.",
-  "silence": 3.0
+  "texte": "Jamais par la nuque. Pour un chameau, on pique au bas du cou.",
+  "silence": 0.9
  },
  {
   "id": "t09p0",
-  "scene": 9,
-  "texte": "Cinquième partie. Et la viande de tous les jours ?",
-  "silence": 0.6
- },
- {
-  "id": "t09p1",
   "scene": 9,
   "texte": "On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute.",
   "silence": 0.6
  },
  {
-  "id": "t09p2",
+  "id": "t09p1",
   "scene": 9,
   "texte": "Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant.",
   "silence": 0.9
@@ -230,102 +206,174 @@
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nourriture, et les bêtes qu'ils ont égorgées.",
+  "texte": "La peau d'une bête morte toute seule peut servir, quand elle est tannée. Mais on ne prie pas dessus.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande.",
+  "texte": "Sa laine et ses poils peuvent servir aussi, après un bon lavage.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Dans le doute, choisis une viande dont tu connais l'origine.",
+  "texte": "Une souris est morte dans ton huile ? On jette toute l'huile. Dans du beurre dur ? On enlève seulement la souris, et ce qui l'entoure.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Et la chasse ? Chasser pour se nourrir est permis.",
+  "texte": "Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nourriture, et les bêtes qu'ils ont égorgées.",
   "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu.",
+  "texte": "Aujourd'hui, dans les abattoirs, la bête n'est pas toujours égorgée. Les savants ne sont pas tous d'accord sur cette viande.",
+  "silence": 0.6
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Dans le doute, choisis une viande dont tu connais l'origine.",
   "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Et la chasse ? Chasser pour se nourrir est permis.",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Première question. Peut-on vendre la peau de la bête que l'on a offerte ?",
-  "silence": 4.0
+  "texte": "Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu.",
+  "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Non, on ne vend rien.",
-  "silence": 0.8
- },
- {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. Combien de jours a-t-on pour faire le sacrifice ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Trois jours.",
-  "silence": 0.8
- },
- {
-  "id": "t12p5",
-  "scene": 12,
-  "texte": "Troisième question. Est-ce bien de chasser juste pour s'amuser ?",
-  "silence": 4.0
- },
- {
-  "id": "t12p6",
-  "scene": 12,
-  "texte": "Non, c'est déconseillé.",
-  "silence": 0.8
+  "texte": "Le chasseur dit le nom de Dieu. Si la bête est encore vivante quand il la trouve, il l'égorge.",
+  "silence": 0.9
  },
  {
   "id": "t13p0",
   "scene": 13,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Cinquième partie. Un bébé est né. Quelle joie !",
+  "silence": 0.6
  },
  {
   "id": "t13p1",
   "scene": 13,
-  "texte": "Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas.",
-  "silence": 0.6
+  "texte": "Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة.",
+  "silence": 0.7
  },
  {
   "id": "t13p2",
   "scene": 13,
-  "texte": "Et regarde d'où vient la viande que tu achètes.",
+  "texte": "On ne compte pas le jour de la naissance.",
   "silence": 0.6
  },
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon trente-deux, nous parlerons de la parole donnée : les serments et les vœux.",
+  "texte": "On en mange, et on en donne.",
   "silence": 0.6
  },
  {
   "id": "t13p4",
   "scene": 13,
+  "texte": "On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p5",
+  "scene": 13,
+  "texte": "Répète : العَقِيقَة.",
+  "silence": 3.0
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Pour les garçons, la circoncision est une sunna obligatoire. Aujourd'hui, c'est un médecin qui la fait.",
+  "silence": 0.9
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Il y a aussi des règles sur la guerre. Elles concernent un État et son chef, jamais une personne seule. Ce n'est pas ta vie de tous les jours, et nous n'en ferons pas de leçon.",
+  "silence": 0.9
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Première question. Peut-on vendre la peau de la bête que l'on a offerte ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Non, on ne vend rien.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Deuxième question. Combien de jours a-t-on pour faire le sacrifice ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p4",
+  "scene": 16,
+  "texte": "Trois jours.",
+  "silence": 0.8
+ },
+ {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Troisième question. Est-ce bien de chasser juste pour s'amuser ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t16p6",
+  "scene": 16,
+  "texte": "Non, c'est déconseillé.",
+  "silence": 0.8
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "Et regarde d'où vient la viande que tu achètes.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Dans la leçon trente-trois, nous parlerons de la parole donnée : les serments et les vœux.",
+  "silence": 0.6
+ },
+ {
+  "id": "t17p4",
+  "scene": 17,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

@@ -1,11 +1,11 @@
 {
- "numero": 33,
+ "numero": 34,
  "titre": "Le mariage",
  "plan": [
   "Rappel",
   "Ce qu'il faut",
-  "Avec qui ?",
   "Ce qui est interdit",
+  "Avec qui ?",
   "Vivre ensemble"
  ],
  "recitations": [],
@@ -17,7 +17,6 @@
   "رِسَالَة": "Risâla",
   "سَبْعًا بِالقَرَابَةِ وَسَبْعًا بِالرَّضَاعِ وَالصِّهْرِ": "sab‘an bi-l-qarâbati wa sab‘an bi-r-radâ‘i wa s-sihr",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً": "fa-innahou youharrimou wa in massatan wâhida",
   "وَعَلَيْهِ النَّفَقَةُ وَالسُّكْنَى بِقَدْرِ وُجْدِهِ": "wa ‘alayhi n-nafaqatou wa s-souknâ bi-qadri woujdih",
   "وَلَا نِكَاحَ إِلَّا بِوَلِيٍّ وَصَدَاقٍ وَشَاهِدَيْ عَدْلٍ": "wa lâ nikâha illâ bi-waliyyin wa sadâqin wa châhiday ‘adl",
   "وَلَا نِكَاحُ المُتْعَةِ وَهُوَ النِّكَاحُ إِلَى أَجَلٍ": "wa lâ nikâhou l-mout‘ati wa houwa n-nikâhou ilâ ajal",
@@ -32,7 +31,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-troisième leçon"
+     "f": "Bienvenue dans la trente-quatrième leçon"
     }
    ]
   },
@@ -42,7 +41,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 33",
+     "n": "Leçon 34",
      "x": "Le mariage",
      "s": "Lecture guidée de la رِسَالَة, chapitre 32"
     }
@@ -50,7 +49,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 32",
+   "h": "Rappel de la leçon 33",
    "e": [
     {
      "t": "qu",
@@ -129,42 +128,19 @@
   },
   {
    "p": 3,
-   "h": "La famille proche",
+   "h": "Une demande à la fois",
    "e": [
     {
      "t": "cit",
-     "q": 0,
-     "a": "سَبْعًا بِالقَرَابَةِ وَسَبْعًا بِالرَّضَاعِ وَالصِّهْرِ",
-     "f": "« sept catégories de femmes, en raison de la parenté »… « en raison de l'allaitement ou de l'alliance »"
-    },
-    {
-     "t": "pt",
      "q": 1,
-     "x": "La mère, la fille, la sœur, la tante, la nièce"
+     "a": "وَلَا يَخْطُبُ أَحَدٌ عَلَى خِطْبَةِ أَخِيهِ",
+     "f": "« On ne devra pas demander en mariage une femme déjà demandée par un autre Musulman »"
     }
    ],
-   "s": "رِسَالَة, chapitre 32, p. 78. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 32, p. 77. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Le même lait",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "فَإِنَّهُ يُحَرِّمُ وَإِنْ مَصَّةً وَاحِدَةً",
-     "f": "« même s'il n'y a eu qu'une seule succion »"
-    },
-    {
-     "t": "pt",
-     "q": 2,
-     "x": "Pendant les deux premières années"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 32, p. 84. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 4,
    "h": "Des mariages interdits",
    "e": [
     {
@@ -188,16 +164,58 @@
   },
   {
    "p": 4,
-   "h": "Une demande à la fois",
+   "h": "La famille proche",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "سَبْعًا بِالقَرَابَةِ وَسَبْعًا بِالرَّضَاعِ وَالصِّهْرِ",
+     "f": "« sept catégories de femmes, en raison de la parenté »… « en raison de l'allaitement ou de l'alliance »"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "La mère, la fille, la sœur, la tante, la nièce"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 78. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Et par le lait ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« vos mères qui vous ont allaités et vos sœurs de lait »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 78. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Une autre religion ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Les femmes libres appartenant à ces religions peuvent être épousées »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 32, p. 78. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "La justice",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "وَلَا يَخْطُبُ أَحَدٌ عَلَى خِطْبَةِ أَخِيهِ",
-     "f": "« On ne devra pas demander en mariage une femme déjà demandée par un autre Musulman »"
+     "a": "وَلْيَعْدِلْ بَيْنَ نِسَائِهِ",
+     "f": "« Le mari devra traiter ses épouses avec égalité »"
     }
    ],
-   "s": "رِسَالَة, chapitre 32, p. 77. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 32, p. 79. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -214,13 +232,22 @@
   },
   {
    "p": 5,
-   "h": "La justice",
+   "h": "Devenir musulman quand on est marié",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
+     "q": 0,
+     "x": "« Quand deux époux … se convertissent à l'islam, leur mariage est maintenu. »"
+    },
+    {
+     "t": "pt",
      "q": 1,
-     "a": "وَلْيَعْدِلْ بَيْنَ نِسَائِهِ",
-     "f": "« Le mari devra traiter ses épouses avec égalité »"
+     "x": "« Si le mari d'une femme juive ou chrétienne se convertit, le mariage est maintenu. »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« le mari aura un droit de préférence pour la reprendre, s'il se convertit pendant la période de retraite légale »"
     }
    ],
    "s": "رِسَالَة, chapitre 32, p. 79. Trad. L. Bercher, revue par M. Zawi"
@@ -270,7 +297,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 34",
+     "n": "Leçon 35",
      "x": "Chapitres 32 et 33 : se séparer, et s'occuper des enfants"
     }
    ],

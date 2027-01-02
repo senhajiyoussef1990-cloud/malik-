@@ -1,11 +1,11 @@
 {
- "numero": 35,
+ "numero": 36,
  "titre": "Vendre et acheter avec honnêteté",
  "plan": [
   "Rappel",
   "L'usure",
-  "Ne rien cacher",
-  "Savoir ce que l'on achète",
+  "Être clair et honnête",
+  "Prêter, commander, acheter",
   "Travailler ensemble"
  ],
  "recitations": [],
@@ -32,7 +32,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la trente-cinquième leçon"
+     "f": "Bienvenue dans la trente-sixième leçon"
     }
    ]
   },
@@ -42,7 +42,7 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 35",
+     "n": "Leçon 36",
      "x": "Vendre et acheter<br>avec honnêteté",
      "s": "Lecture guidée de la رِسَالَة, chapitre 34"
     }
@@ -50,7 +50,7 @@
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 34",
+   "h": "Rappel de la leçon 35",
    "e": [
     {
      "t": "qu",
@@ -101,16 +101,38 @@
   },
   {
    "p": 2,
-   "h": "Prêter, c'est aider",
+   "h": "De la main à la main",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« de l'or contre de l'or qu'à condition que les deux valeurs soient exactement semblables et que la transaction soit faite de la main à la main »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Quiconque achète des aliments ne peut les vendre avant »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 34, p. 87. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Savoir ce que l'on achète",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "وَلَا يَجُوزُ سَلَفٌ يَجُرُّ مَنْفَعَةً",
-     "f": "« Est illicite le prêt entraînant un profit »"
+     "a": "وَلَا يَجُوزُ بَيْعُ الغَرَرِ وَلَا بَيْعُ شَيْءٍ مَجْهُولٍ",
+     "f": "illicite : « la vente de choses aléatoires ou inconnues »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Ni les poissons encore dans la rivière, ni un fruit qui n'est pas mûr"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 89. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
@@ -145,21 +167,45 @@
   },
   {
    "p": 4,
-   "h": "Savoir ce que l'on achète",
+   "h": "Prêter, c'est aider",
    "e": [
     {
      "t": "cit",
      "q": 0,
-     "a": "وَلَا يَجُوزُ بَيْعُ الغَرَرِ وَلَا بَيْعُ شَيْءٍ مَجْهُولٍ",
-     "f": "illicite : « la vente de choses aléatoires ou inconnues »"
+     "a": "وَلَا يَجُوزُ سَلَفٌ يَجُرُّ مَنْفَعَةً",
+     "f": "« Est illicite le prêt entraînant un profit »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 34, p. 89. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Un seul prix",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« On ne peut, non plus, faire deux ventes en une »"
     },
     {
      "t": "pt",
      "q": 2,
-     "x": "Ni les poissons encore dans la rivière, ni un fruit qui n'est pas mûr"
+     "x": "« La vente des chiens est interdite, mais il y a divergence d'opinions »"
     }
    ],
-   "s": "رِسَالَة, chapitre 34, p. 88. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 34, p. 90. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Commander à l'avance",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« l'objet du contrat étant nettement défini qualitativement et le terme en étant fixé »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 34, p. 90. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
@@ -170,6 +216,18 @@
      "q": 1,
      "a": "وَلَا يَسُومُ أَحَدٌ عَلَى سَوْمِ أَخِيهِ",
      "f": "« Nul ne devra surenchérir sur le prix offert par un premier acheteur »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 34, p. 91. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "La vente est faite",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Le contrat de vente se forme par les paroles de consentement mutuel »"
     }
    ],
    "s": "رِسَالَة, chapitre 34, p. 91. Trad. L. Bercher, revue par M. Zawi"
@@ -189,6 +247,23 @@
   },
   {
    "p": 5,
+   "h": "Louer, réparer, transporter",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« le louage est annulé pour la valeur correspondant au reste »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« Les artisans sont responsables des objets, à eux confiés »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 34, p. 92. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "S'associer",
    "e": [
     {
@@ -199,6 +274,23 @@
     }
    ],
    "s": "رِسَالَة, chapitre 34, p. 92. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
+   "h": "L'argent de l'un, le travail de l'autre",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« La commandite » est permise avec de l'argent"
+    },
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Les parties conviennent librement de la répartition des bénéfices. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 34, p. 93-94. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 5,
@@ -245,7 +337,7 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 36",
+     "n": "Leçon 37",
      "x": "Chapitres 35 et 36 : le testament, les dons et les objets trouvés"
     }
    ],

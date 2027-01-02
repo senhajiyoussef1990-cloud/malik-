@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quarante-deuxième leçon.",
+  "texte": "Bienvenue dans cette quarante-troisième leçon.",
   "silence": 0.8
  },
  {
@@ -86,19 +86,31 @@
  {
   "id": "t04p0",
   "scene": 4,
-  "texte": "Si tes mains sont sales, lave-les avant de manger.",
+  "texte": "Et quand le repas est fini ? On remercie Dieu.",
   "silence": 0.6
  },
  {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras.",
-  "silence": 0.6
+  "texte": "الحَمْدُ لِلَّهِ.",
+  "silence": 1.0
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "On ne se lave pas les mains avec de la nourriture.",
+  "texte": "Louange à Dieu.",
+  "silence": 0.6
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Répète : الحَمْدُ لِلَّهِ.",
+  "silence": 3.5
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Ces deux phrases, tu peux les dire dès aujourd'hui.",
   "silence": 0.9
  },
  {
@@ -176,43 +188,31 @@
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Le repas est fini. On remercie Dieu.",
+  "texte": "Cinquième partie. Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "الحَمْدُ لِلَّهِ.",
-  "silence": 1.0
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Louange à Dieu.",
-  "silence": 0.6
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "Répète : الحَمْدُ لِلَّهِ.",
-  "silence": 3.5
- },
- {
-  "id": "t09p4",
-  "scene": 9,
-  "texte": "Puis tu te nettoies les dents.",
+  "texte": "L'odeur gênerait les autres. Cuits, il n'y a pas de problème.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant.",
+  "texte": "Si tes mains sont sales, lave-les avant de manger.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "L'odeur gênerait les autres. Cuits, il n'y a pas de problème.",
+  "texte": "Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras. Nettoie aussi tes dents.",
+  "silence": 0.6
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "On ne se lave pas les mains avec de la nourriture.",
   "silence": 0.9
  },
  {
@@ -296,7 +296,7 @@
  {
   "id": "t13p3",
   "scene": 13,
-  "texte": "Dans la leçon quarante-trois, tu apprendras à bien saluer, et à entrer chez les gens.",
+  "texte": "Dans la leçon quarante-quatre, tu apprendras à bien saluer, et à entrer chez les gens.",
   "silence": 0.6
  },
  {

@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quarante-troisième leçon.",
+  "texte": "Bienvenue dans cette quarante-quatrième leçon.",
   "silence": 0.8
  },
  {
@@ -20,7 +20,7 @@
  {
   "id": "t01p1",
   "scene": 1,
-  "texte": "Aujourd'hui, tu apprends à saluer, et à entrer chez les gens avec respect.",
+  "texte": "Aujourd'hui, tu apprends à saluer, à entrer chez les gens avec respect, et à te souvenir de Dieu.",
   "silence": 0.9
  },
  {
@@ -134,19 +134,13 @@
  {
   "id": "t06p0",
   "scene": 6,
-  "texte": "Vous êtes trois.",
+  "texte": "Une personne juive ou chrétienne n'est pas saluée en premier avec cette phrase-là. Si elle te salue ainsi, tu réponds : sur toi aussi.",
   "silence": 0.6
  },
  {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Deux personnes ne se parlent pas à voix basse, en laissant la troisième toute seule.",
-  "silence": 0.6
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Elle pourrait croire que l'on parle d'elle. Et cela fait de la peine.",
+  "texte": "Certains savants permettent de commencer. Et bien sûr, on reste toujours poli : on dit bonjour à sa famille et à ses voisins.",
   "silence": 0.9
  },
  {
@@ -188,114 +182,180 @@
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. La mosquée n'est pas un atelier. On n'y fait pas son travail.",
+  "texte": "Vous êtes trois.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "On n'y mange pas un vrai repas. Quelque chose de léger et de sec, comme une datte, c'est permis.",
+  "texte": "Deux personnes ne se parlent pas à voix basse, en laissant la troisième toute seule.",
   "silence": 0.6
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "On la garde propre, comme la maison d'une personne que l'on aime.",
+  "texte": "Elle pourrait croire que l'on parle d'elle. Et cela fait de la peine.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Tu pars en voyage ? En montant, dis : بِسْمِ اللَّهِ.",
+  "texte": "Cinquième partie. Se souvenir de Dieu. Il y a deux mots à connaître.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "Une fois installé, on récite ces mots du Coran. Ils sont à l'écran, avec les lettres françaises.",
-  "silence": 0.6
+  "texte": "Se souvenir de Dieu, c'est الذِّكْر.",
+  "silence": 0.7
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "On y remercie Dieu : sans Lui, nous ne pourrions pas conduire ces machines, ni ces animaux.",
-  "silence": 0.6
+  "texte": "Demander quelque chose à Dieu, c'est الدُّعَاء.",
+  "silence": 0.7
  },
  {
   "id": "t10p3",
   "scene": 10,
-  "texte": "Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant.",
-  "silence": 0.9
+  "texte": "Répète : الذِّكْر.",
+  "silence": 3.0
+ },
+ {
+  "id": "t10p4",
+  "scene": 10,
+  "texte": "الدُّعَاء.",
+  "silence": 3.0
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Dire le nom de Dieu avec sa langue, c'est bien.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Quelqu'un te salue. Est-ce obligatoire de répondre ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Oui.",
-  "silence": 0.8
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Deuxième question. Combien de fois demande-t-on la permission d'entrer ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "Trois fois, pas plus.",
-  "silence": 0.8
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Troisième question. Vous êtes trois. Que faut-il éviter ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "De parler à voix basse à deux.",
-  "silence": 0.8
+  "texte": "Mais il y a mieux : se souvenir de Lui au moment d'agir. Tu allais mentir, tu penses à Lui, et tu te tais. Voilà le plus beau souvenir.",
+  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "Pour la prochaine fois, voici ton travail.",
-  "silence": 0.4
+  "texte": "Le matin et le soir, on dit à Dieu :",
+  "silence": 0.6
  },
  {
   "id": "t12p1",
   "scene": 12,
-  "texte": "Cette semaine, chaque jour, salue quelqu'un le premier.",
+  "texte": "Grâce à Toi, nous arrivons au matin et au soir. Grâce à Toi, nous vivons, et nous mourons.",
   "silence": 0.6
  },
  {
   "id": "t12p2",
   "scene": 12,
-  "texte": "Et prends des nouvelles d'une personne malade.",
+  "texte": "Le matin, on ajoute : et c'est vers Toi que nous serons ressuscités. Le soir : et c'est vers Toi que nous reviendrons.",
   "silence": 0.6
  },
  {
   "id": "t12p3",
   "scene": 12,
-  "texte": "Dans la leçon quarante-quatre, tu apprendras les petites prières de la journée, du matin au soir.",
+  "texte": "La phrase arabe est à l'écran. Mais tu peux commencer en français.",
+  "silence": 0.9
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Le soir, on se couche sur le côté droit, la main droite sous la joue.",
   "silence": 0.6
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Et on dit : mon Dieu, c'est en Ton nom que je me couche, et c'est en Ton nom que je me lèverai.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Si Tu prends mon âme, pardonne-lui. Si Tu me la laisses, protège-la.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p3",
+  "scene": 13,
+  "texte": "Essaie ce soir. On s'endort le cœur léger.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Première question. Quelqu'un te salue. Est-ce obligatoire de répondre ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Oui.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Deuxième question. Combien de fois demande-t-on la permission d'entrer ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "Trois fois, pas plus.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Troisième question. Vous êtes trois. Que faut-il éviter ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "De parler à voix basse à deux.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Pour la prochaine fois, voici ton travail.",
+  "silence": 0.4
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Cette semaine, chaque jour, salue quelqu'un le premier.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Et prends des nouvelles d'une personne malade.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon quarante-cinq, tu apprendras d'autres petites prières, et les règles de la mosquée et du voyage.",
+  "silence": 0.6
+ },
+ {
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

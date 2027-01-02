@@ -35,7 +35,7 @@ tb(2, "Rire, sourire, souffler", C % 42, [
  "Tu as seulement souri ? Ce n'est rien.",
  "Souffler exprès, pendant la prière, c'est comme parler exprès : la prière n'est plus valable."]),
 tb(2, "Je me suis trompé de direction", C % 42, [
- cit(1, "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ", "wa man akhta’a l-qiblata a‘âda fi l-waqt", "Il « recommencera la prière pendant le temps voulu pour celle-ci »")], [
+ cit(0, "وَمَنْ أَخْطَأَ القِبْلَةَ أَعَادَ فِي الوَقْتِ", "wa man akhta’a l-qiblata a‘âda fi l-waqt", "Il « recommencera la prière pendant le temps voulu pour celle-ci »")], [
  "Tu as prié, et tu découvres que ce n'était pas la bonne direction. Si l'heure de cette prière n'est pas passée, tu la refais."]),
 tb(2, "Un endroit sale, une eau sale", C % 42, [
  pt(0, "« avec un vêtement souillé ou dans un endroit souillé »"),

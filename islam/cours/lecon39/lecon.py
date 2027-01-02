@@ -81,7 +81,7 @@ tb(5, "Des cas particuliers", C % "117-118", [
  ("Qui fait un vrai partage ?", "Un spécialiste", "Pour un vrai partage, qui va-t-on voir ?", "Un spécialiste.")],
  [("Refaire le calcul avec 48 000 euros", "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros."),
   ("Noter les adresses d'un imam et d'un notaire", "Et note l'adresse d'un imam, et celle d'un notaire.")],
- ("Chapitre 40 : surveiller sa langue, et respecter les autres", "Dans la leçon quarante, nous parlerons de la langue, du respect, et de la famille."), "رِسَالَة, chapitres 39 et 40, p. 115-127")]
+ ("Chapitre 40 : surveiller sa langue, et respecter les autres", "Dans la leçon quarante, nous verrons ce qui est permis, et ce qui est interdit."), "رِسَالَة, chapitres 39 et 40, p. 115-127")]
 SOURCES = sources("chapitre 39", ["وَهَكَذَا يَكُونُ الأَقْرَبُ أَوْلَى", "وَلَا مِيرَاثَ لِلْإِخْوَةِ وَالأَخَوَاتِ مَعَ الأَبِ وَلَا مَعَ الوَلَدِ الذَّكَرِ"])
 RELECTEUR = '''- **À vérifier en priorité** : le calcul. 24 000 euros : la femme 1/8 = 3 000 ; reste 21 000 ; le fils 14 000, la fille 7 000.
 - **Le converti** : le livre dit qu'un musulman et un non-musulman n'héritent pas l'un de l'autre. La leçon le dit, puis signale que d'autres savants ont permis au converti d'hériter de ses parents. À valider, car la question est très fréquente.

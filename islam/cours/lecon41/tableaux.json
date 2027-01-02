@@ -1,30 +1,29 @@
 {
- "numero": 40,
- "titre": "Le permis, l'interdit et le pardon",
+ "numero": 41,
+ "titre": "Ma famille, les autres et le pardon",
  "plan": [
   "Rappel",
-  "Manger et gagner ce qui est permis",
-  "Le vin et le reste",
-  "L'intention",
-  "Le pardon"
+  "Ses parents",
+  "Les croyants entre eux",
+  "Quatre phrases à retenir",
+  "Revenir vers Dieu"
  ],
  "recitations": [],
  "phon": {
   "التَّوْبَة": "at-tawba",
   "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ": "as-salâmou ‘alaykoum wa rahmatou Llâhi wa barakâtouh",
-  "الغَصْبُ وَالتَّعَدِّي وَالخِيَانَةُ وَالرِّبَا وَالسُّحْتُ وَالقِمَارُ وَالغَرَرُ وَالغِشُّ": "al-ghasbou wa t-ta‘addî wa l-khiyânatou wa r-ribâ wa s-souhtou wa l-qimârou wa l-ghararou wa l-ghichch",
   "اللَّه": "Allâh",
-  "حَرَام": "harâm",
-  "حَلَال": "halâl",
+  "المُؤْمِنُ يُحِبُّ لِأَخِيهِ المُؤْمِنِ مَا يُحِبُّ لِنَفْسِهِ": "al-mou’minou youhibbou li-akhîhi l-mou’mini mâ youhibbou li-nafsih",
+  "تَرْكُهُ مَا لَا يَعْنِيهِ": "tarkouhou mâ lâ ya‘nîh",
   "رِسَالَة": "Risâla",
   "سُبْحَانَهُ وَتَعَالَى": "soubhânahou wa ta‘âlâ",
-  "فَلَا يَحِلُّ لَكَ أَنْ تَأْكُلَ إِلَّا طَيِّبًا وَلَا تَلْبَسَ إِلَّا طَيِّبًا": "fa-lâ yahillou laka an ta’koula illâ tayyiban wa lâ talbasa illâ tayyiba",
-  "كُلُّ مَا أَسْكَرَ كَثِيرُهُ مِنَ الأَشْرِبَةِ فَقَلِيلُهُ حَرَامٌ": "koullou mâ askara kathîrouhou mina l-achribati fa-qalîlouhou harâm",
+  "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ": "fa-l-yaqoul khayran aw li-yasmout",
+  "فَلْيَقُلْ لَهُمَا قَوْلًا لَيِّنًا وَلْيُعَاشِرْهُمَا بِالمَعْرُوفِ": "fa-l-yaqoul lahoumâ qawlan layyinan wa l-you‘âchirhoumâ bi-l-ma‘roûf",
   "لَا تَغْضَبْ": "lâ taghdab",
-  "مَنْ تَرَكَهَا سَلِمَ": "man tarakahâ salim",
   "وَالرِّيَاءُ الشِّرْكُ الأَصْغَرُ": "wa r-riyâ’ou ch-chirkou l-asghar",
-  "وَكُلُّ شَيْءٍ مِنَ الخِنْزِيرِ حَرَامٌ": "wa koullou chay’in mina l-khinzîri harâm",
-  "وَلَا يَيْأَسْ مِنْ رَحْمَةِ اللَّهِ": "wa lâ yay’as min rahmati Llâh"
+  "وَلَا يَهْجُرُ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ": "wa lâ yahjourou akhâhou fawqa thalâthi layâl",
+  "وَلَا يَيْأَسْ مِنْ رَحْمَةِ اللَّهِ": "wa lâ yay’as min rahmati Llâh",
+  "وَلَا يُطِعْهُمَا فِي مَعْصِيَةٍ": "wa lâ youti‘houmâ fî ma‘siya"
  },
  "tableaux": [
   {
@@ -34,7 +33,7 @@
      "t": "mot",
      "q": 0,
      "a": "السَّلَامُ عَلَيْكُمْ<br>وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "f": "Bienvenue dans la quarantième leçon"
+     "f": "Bienvenue dans la quarante et unième leçon"
     }
    ]
   },
@@ -44,130 +43,202 @@
     {
      "t": "titre",
      "q": 0,
-     "n": "Leçon 40",
-     "x": "Le permis, l'interdit<br>et le pardon",
+     "n": "Leçon 41",
+     "x": "Ma famille, les autres<br>et le pardon",
      "s": "Lecture guidée de la رِسَالَة, chapitre 40"
     }
    ]
   },
   {
    "p": 1,
-   "h": "Rappel de la leçon 39",
+   "h": "Rappel de la leçon 40",
    "e": [
     {
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Combien de jours peut-on rester fâché ?",
-     "y": "Trois au plus"
+     "x": "Un seul verre d'alcool ?",
+     "y": "Interdit aussi"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "« Ne te mets pas en colère » : en arabe ?",
-     "y": "لَا تَغْضَبْ"
+     "x": "Une chose douteuse : que fait-on ?",
+     "y": "On la laisse"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 123-126"
+   "s": "رِسَالَة, chapitre 40, p. 123-125"
   },
   {
    "p": 2,
-   "h": "Deux mots à retenir",
-   "e": [
-    {
-     "t": "lig",
-     "q": 1,
-     "a": "حَلَال",
-     "f": "Permis",
-     "s": "bon pour toi"
-    },
-    {
-     "t": "lig",
-     "q": 2,
-     "a": "حَرَام",
-     "f": "Interdit",
-     "s": "à éviter"
-    },
-    {
-     "t": "rep",
-     "q": 3
-    }
-   ],
-   "s": "Mots tirés du livre, رِسَالَة, chapitre 40, p. 124"
-  },
-  {
-   "p": 2,
-   "h": "Pas seulement la viande",
+   "h": "Être bon avec ses parents",
    "e": [
     {
      "t": "cit",
      "q": 1,
-     "a": "فَلَا يَحِلُّ لَكَ أَنْ تَأْكُلَ إِلَّا طَيِّبًا<br>وَلَا تَلْبَسَ إِلَّا طَيِّبًا",
-     "f": "« tout ce que tu utiliseras pour en tirer profit devra être bon, c'est-à-dire licite »"
+     "a": "فَلْيَقُلْ لَهُمَا قَوْلًا لَيِّنًا<br>وَلْيُعَاشِرْهُمَا بِالمَعْرُوفِ",
+     "f": "« leur parler avec douceur, vivre avec eux en faisant le bien »"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 2,
-   "h": "L'argent mal gagné",
+   "h": "Une seule limite",
    "e": [
     {
      "t": "cit",
-     "q": 1,
-     "a": "الغَصْبُ وَالتَّعَدِّي وَالخِيَانَةُ وَالرِّبَا<br>وَالسُّحْتُ وَالقِمَارُ وَالغَرَرُ وَالغِشُّ",
-     "f": "« l'usure »… « la corruption vénale »… « jeu d'argent »… « la fraude »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 2,
-   "h": "Entre les deux",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "مَنْ تَرَكَهَا سَلِمَ",
-     "f": "« Quand on les évite, on est sauvé »"
-    }
-   ],
-   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
-  },
-  {
-   "p": 3,
-   "h": "Le vin et les drogues",
-   "e": [
-    {
-     "t": "cit",
-     "q": 1,
-     "a": "كُلُّ مَا أَسْكَرَ كَثِيرُهُ مِنَ الأَشْرِبَةِ<br>فَقَلِيلُهُ حَرَامٌ",
-     "f": "Si beaucoup rend ivre, un peu est interdit aussi"
+     "q": 0,
+     "a": "وَلَا يُطِعْهُمَا فِي مَعْصِيَةٍ",
+     "f": "« ne leur point obéir s'ils lui commandent de faire quelque chose qui soit un péché »"
     }
    ],
    "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 3,
-   "h": "Ce que l'on ne mange pas",
+   "h": "Ce que l'on doit à l'autre",
    "e": [
     {
-     "t": "cit",
+     "t": "pt",
      "q": 0,
-     "a": "وَكُلُّ شَيْءٍ مِنَ الخِنْزِيرِ حَرَامٌ",
-     "f": "« tout ce qui provient de cet animal est légalement prohibé »"
+     "x": "Le saluer"
     },
     {
      "t": "pt",
      "q": 1,
-     "x": "Ni le sang, ni une bête morte toute seule"
+     "x": "Le visiter, s'il est malade"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Lui répondre, s'il éternue"
+    },
+    {
+     "t": "pt",
+     "q": 3,
+     "x": "Aller à son enterrement"
+    },
+    {
+     "t": "pt",
+     "q": 4,
+     "x": "Le respecter, même s'il n'est pas là"
     }
    ],
-   "s": "رِسَالَة, chapitre 40, p. 124. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Trois jours, pas plus",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "وَلَا يَهْجُرُ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ",
+     "f": "« ne point se bouder plus de trois jours pleins »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 125. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Quand a-t-on le droit d'en parler ?",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« quand on est consulté en vue d'un mariage »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "Devant un juge"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 3,
+   "h": "Pardonner",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« pardonner à qui vous a fait tort, de donner à qui vous a privé »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
   },
   {
    "p": 4,
+   "h": "Quatre phrases du Prophète",
+   "e": [
+    {
+     "t": "cit",
+     "q": 1,
+     "a": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+     "f": "« qu'il tienne de bons propos ou qu'il se taise »"
+    },
+    {
+     "t": "cit",
+     "q": 2,
+     "a": "تَرْكُهُ مَا لَا يَعْنِيهِ",
+     "f": "« il s'abstient de s'occuper de ce qui ne le concerne point »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Les deux autres",
+   "e": [
+    {
+     "t": "cit",
+     "q": 0,
+     "a": "لَا تَغْضَبْ",
+     "f": "« Ne te mets pas en colère »"
+    },
+    {
+     "t": "cit",
+     "q": 3,
+     "a": "المُؤْمِنُ يُحِبُّ لِأَخِيهِ المُؤْمِنِ<br>مَا يُحِبُّ لِنَفْسِهِ",
+     "f": "« souhaiter pour son frère musulman ce qu'il souhaite pour lui-même »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Ce que l'on écoute",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« ni d'écouter la musique et le chant profanes »"
+    },
+    {
+     "t": "pt",
+     "q": 2,
+     "x": "« qu'avec une grave componction »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 4,
+   "h": "Appeler au bien",
+   "e": [
+    {
+     "t": "pt",
+     "q": 1,
+     "x": "« Si on n'est pas en mesure de le faire par les actes, on le fera par la parole, si on ne peut le faire par la parole, on le fera par le cœur. »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 126. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Pour qui le fais-tu ?",
    "e": [
     {
@@ -220,6 +291,18 @@
   },
   {
    "p": 5,
+   "h": "Rattraper ce qui manque",
+   "e": [
+    {
+     "t": "pt",
+     "q": 0,
+     "x": "« Quant aux prescriptions d'obligation divine qu'il a omises, il devra les exécuter sur-le-champ »"
+    }
+   ],
+   "s": "رِسَالَة, chapitre 40, p. 127. Trad. L. Bercher, revue par M. Zawi"
+  },
+  {
+   "p": 5,
    "h": "Ne perds jamais espoir",
    "e": [
     {
@@ -239,15 +322,15 @@
      "t": "qu",
      "q": 1,
      "r": 2,
-     "x": "Un seul verre d'alcool ?",
-     "y": "Interdit aussi"
+     "x": "Mes parents ne sont pas musulmans : je fais quoi ?",
+     "y": "Je suis bon avec eux"
     },
     {
      "t": "qu",
      "q": 3,
      "r": 4,
-     "x": "Une chose douteuse : que fait-on ?",
-     "y": "On la laisse"
+     "x": "Combien de jours peut-on rester fâché ?",
+     "y": "Trois au plus"
     },
     {
      "t": "qu",
@@ -257,7 +340,7 @@
      "y": "التَّوْبَة"
     }
    ],
-   "s": "Réponses : رِسَالَة, chapitre 40, p. 124-127"
+   "s": "Réponses : رِسَالَة, chapitre 40, p. 125-127"
   },
   {
    "p": 5,
@@ -266,7 +349,7 @@
     {
      "t": "pt",
      "q": 1,
-     "x": "Faire une bonne action en secret"
+     "x": "Appeler quelqu'un avec qui l'on est fâché"
     },
     {
      "t": "pt",
@@ -276,11 +359,11 @@
     {
      "t": "suite",
      "q": 3,
-     "n": "Leçon 41",
+     "n": "Leçon 42",
      "x": "Chapitre 41 : la propreté du corps et les habits"
     }
    ],
-   "s": "رِسَالَة, chapitres 40 et 41, p. 124-130. Trad. L. Bercher, revue par M. Zawi"
+   "s": "رِسَالَة, chapitres 40 et 41, p. 125-129. Trad. L. Bercher, revue par M. Zawi"
   }
  ]
 }

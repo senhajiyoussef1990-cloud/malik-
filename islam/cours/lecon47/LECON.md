@@ -1,17 +1,17 @@
-# Leçon 46 : Les rêves, les jeux et la science
+# Leçon 47 : Les rêves, les jeux et la science
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-sixième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-septième leçon.
 
 Voici la dernière leçon de ce livre. Nous remercions اللَّه, سُبْحَانَهُ وَتَعَالَى, qui nous a aidés à arriver jusqu'ici. Il nous reste quelques petites règles, et un très beau conseil.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 45**
+**Rappel de la leçon 46**
 
 D'abord, deux questions sur la leçon précédente. Quand on est malade : le médicament, ou la prière ? [silence 4 s] Les deux. Peut-on croire à l'horoscope ? [silence 4 s] Non, on le laisse.
 
@@ -52,7 +52,7 @@ Troisième partie. Quand on bâille, on met la main devant la bouche. C'est une 
 
 **Les jeux**
 
-Quatrième partie. A-t-on le droit de s'amuser ? Oui. Les courses de chevaux et le tir à l'arc, par exemple, sont permis. Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis. Un autre avis permet les échecs, sans argent, et sans oublier la prière.
+Quatrième partie. Peut-on jouer ? Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis. Un autre avis permet les échecs, sans argent, et sans oublier la prière. Mais on a le droit de s'amuser ! Les courses de chevaux et le tir à l'arc, par exemple, sont permis.
 
 *Source : رِسَالَة, chapitre 45, p. 135-136. Trad. L. Bercher, revue par M. Zawi*
 
@@ -71,15 +71,27 @@ Certains sont fiers de leur famille, de leur pays, ou de leur couleur. Le Proph�
 
 ### 5. La science, et la fin du livre
 
+**Les poèmes**
+
+Cinquième partie. Aimes-tu les poèmes ? Tu peux en réciter. Mais un peu seulement : cela ne doit pas prendre toute ta vie.
+
+*Source : رِسَالَة, chapitre 45, p. 136. Trad. L. Bercher, revue par M. Zawi*
+
 **Le mot à retenir**
 
-Cinquième partie. Le dernier mot de ce livre est aussi le plus beau. C'est العِلْم. C'est ce que tu fais depuis la première leçon : apprendre. Et la meilleure science, c'est celle qui te rapproche de Dieu. Répète : العِلْم. [silence 3 s]
+Le dernier mot de ce livre est aussi le plus beau. C'est العِلْم. C'est ce que tu fais depuis la première leçon : apprendre. Et la meilleure science, c'est celle qui te rapproche de Dieu. Répète : العِلْم. [silence 3 s]
 
 *Source : رِسَالَة, chapitre 45, p. 136-137. Trad. L. Bercher, revue par M. Zawi*
 
 **Le plus savant**
 
 Qui est le plus savant ? Ce n'est pas celui qui parle le plus. C'est celui qui respecte le plus Dieu, et qui agit avec ce qu'il sait. La science est un guide, qui conduit au bien. Alors, suis-la.
+
+*Source : رِسَالَة, chapitre 45, p. 137. Trad. L. Bercher, revue par M. Zawi*
+
+**Suivre ceux qui savaient**
+
+Et pour ne pas se perdre ? On suit le Coran, la سُنَّة du Prophète, et ceux qui ont appris avec lui. C'est ce que tu as fait, leçon après leçon.
 
 *Source : رِسَالَة, chapitre 45, p. 137. Trad. L. Bercher, revue par M. Zawi*
 
@@ -118,7 +130,7 @@ Nous avons terminé le livre. Voici ton travail, pour garder ce que tu as appris
 - Les rêves : le livre dit « une quarante-sixième partie de la prophétie ». La leçon dit « une petite partie ».
 - « Leur pays, ou leur couleur » et « ce qui compte, c'est le cœur, et les actes » sont de nous. Le livre oppose le croyant pieux et le pécheur malheureux.
 - Les paris sur une course : le livre donne des règles précises. La leçon n'en parle pas.
-- Non repris : les serpents, les lézards, les grenouilles, la poésie, et l'étude des ancêtres.
+- Non repris : les serpents, les lézards, les grenouilles, et l'étude des ancêtres.
 - La fin annonce des cours de lecture de l'arabe sur la chaîne. À garder seulement si ces cours existent à la date de publication.
 - « يهديكم الله ويصلح بالكم » est dit par Muhammad Jumah (OpenDua).
 - **Règle du propriétaire** : la voix enseigne comme un professeur, avec des mots simples ; les mots exacts du livre sont à l'écran, avec la page. Les règles dites par la voix sont-elles bien les mêmes que celles de l'écran ?

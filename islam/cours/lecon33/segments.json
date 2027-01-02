@@ -8,7 +8,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-deuxième leçon.",
+  "texte": "Bienvenue dans cette trente-troisième leçon.",
   "silence": 0.8
  },
  {
@@ -194,132 +194,168 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
+  "texte": "Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu.",
   "silence": 0.6
  },
  {
   "id": "t08p1",
   "scene": 8,
-  "texte": "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
+  "texte": "Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire.",
   "silence": 0.6
  },
  {
   "id": "t08p2",
   "scene": 8,
-  "texte": "La colère passe, et on a évité le mal.",
+  "texte": "Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien.",
+  "silence": 0.6
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Alors, réfléchis bien avant de promettre.",
   "silence": 0.9
  },
  {
   "id": "t09p0",
   "scene": 9,
-  "texte": "Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu.",
+  "texte": "Tu dis seulement : je fais un vœu, sans dire lequel ? Tu répares comme pour un serment : dix pauvres.",
   "silence": 0.6
  },
  {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire.",
-  "silence": 0.6
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien.",
-  "silence": 0.6
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "Alors, réfléchis bien avant de promettre.",
+  "texte": "Et l'on ne promet pas de donner ce qui est à quelqu'un d'autre. Ce vœu ne compte pas.",
   "silence": 0.9
  },
  {
   "id": "t10p0",
   "scene": 10,
-  "texte": "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ?",
+  "texte": "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
   "silence": 0.6
  },
  {
   "id": "t10p1",
   "scene": 10,
-  "texte": "On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem.",
+  "texte": "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
   "silence": 0.6
  },
  {
   "id": "t10p2",
   "scene": 10,
-  "texte": "Pour toutes les autres, on prie là où l'on est. Dieu entend partout.",
+  "texte": "La colère passe, et on a évité le mal.",
   "silence": 0.9
  },
  {
   "id": "t11p0",
   "scene": 11,
-  "texte": "Terminons par trois questions.",
-  "silence": 0.5
+  "texte": "Certains disent : si je fais cela, je ne suis plus musulman. On ne parle pas ainsi, et on demande pardon à Dieu.",
+  "silence": 0.6
  },
  {
   "id": "t11p1",
   "scene": 11,
-  "texte": "Première question. Quand on doit jurer, par qui jure-t-on ?",
-  "silence": 4.0
+  "texte": "Un autre jure de ne plus jamais manger de pain. Cela ne l'oblige à rien : le pain reste permis.",
+  "silence": 0.6
  },
  {
   "id": "t11p2",
   "scene": 11,
-  "texte": "Par Dieu. Ou bien on se tait.",
-  "silence": 0.8
- },
- {
-  "id": "t11p3",
-  "scene": 11,
-  "texte": "Deuxième question. Pour réparer un serment, à combien de pauvres donne-t-on à manger ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p4",
-  "scene": 11,
-  "texte": "À dix pauvres.",
-  "silence": 0.8
- },
- {
-  "id": "t11p5",
-  "scene": 11,
-  "texte": "Troisième question. On a promis une chose interdite. Faut-il la faire ?",
-  "silence": 4.0
- },
- {
-  "id": "t11p6",
-  "scene": 11,
-  "texte": "Non, jamais.",
-  "silence": 0.8
+  "texte": "Un autre promet de donner tout ce qu'il possède. Il donne le tiers, et c'est suffisant.",
+  "silence": 0.9
  },
  {
   "id": "t12p0",
   "scene": 12,
+  "texte": "Celui qui a promis d'aller à La Mecque à pied doit le faire, pour le grand ou le petit pèlerinage. S'il n'a plus la force de marcher, il monte, et il offre une bête.",
+  "silence": 0.9
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ?",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem.",
+  "silence": 0.6
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Pour toutes les autres, on prie là où l'on est. Dieu entend partout.",
+  "silence": 0.9
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Première question. Quand on doit jurer, par qui jure-t-on ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Par Dieu. Ou bien on se tait.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Deuxième question. Pour réparer un serment, à combien de pauvres donne-t-on à manger ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p4",
+  "scene": 14,
+  "texte": "À dix pauvres.",
+  "silence": 0.8
+ },
+ {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Troisième question. On a promis une chose interdite. Faut-il la faire ?",
+  "silence": 4.0
+ },
+ {
+  "id": "t14p6",
+  "scene": 14,
+  "texte": "Non, jamais.",
+  "silence": 0.8
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Cette semaine, essaie de ne pas jurer du tout.",
   "silence": 0.6
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ.",
   "silence": 0.6
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Dans la leçon trente-trois, nous parlerons du mariage.",
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon trente-quatre, nous parlerons du mariage.",
   "silence": 0.6
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0
  }

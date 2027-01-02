@@ -89,7 +89,7 @@ tb(5, "À qui la donner ?", "Coran, sourate 9, verset 60 (les personnes qui reç
  ("Paie-t-on la zakat sur sa maison ?", "Non", "Paie-t-on la zakat sur la maison que l'on habite ?", "Non.")],
  [("Faire le calcul pour 8 000 euros", "Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents."),
   ("Noter la date, si l'on a assez d'argent", "Et si tu as assez d'argent, note la date, pour compter ton année.")],
- ("Chapitres 25 à 27 : les récoltes, les troupeaux, et la fin du Ramadan", "Dans la leçon vingt-neuf, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan."), "رِسَالَة, chapitres 25 à 27, p. 59-64")]
+ ("Chapitres 26 et 27 : les troupeaux, et la fin du Ramadan", "Dans la leçon vingt-neuf, nous verrons les troupeaux, et le don de la fin du Ramadan."), "رِسَالَة, chapitres 25 à 27, p. 59-64")]
 SOURCES = sources("chapitre 25", ["وَمَنْ لَهُ مَالٌ تَجِبُ فِيهِ الزَّكَاةُ وَعَلَيْهِ دَيْنٌ مِثْلُهُ أَوْ يَنْقُصُهُ عَنْ مِقْدَارِ مَالِ الزَّكَاةِ فَلَا زَكَاةَ عَلَيْهِ", "وَلَا زَكَاةَ عَلَيْهِ فِي دَيْنٍ حَتَّى يَقْبِضَهُ"])
 RELECTEUR = '''- **À vérifier en priorité** : les équivalents d'aujourd'hui. Vingt dinars = environ 85 grammes d'or, et les billets comptés comme l'or : ce n'est pas dans le livre. Faut-il compter sur l'or ou sur l'argent métal (200 dirhams, environ 595 grammes) ?
 - La dette : le livre dit qu'elle ne retire la zakat que si la personne n'a pas d'autres biens pour la payer (un second logement, par exemple). La leçon simplifie. Est-ce acceptable ?

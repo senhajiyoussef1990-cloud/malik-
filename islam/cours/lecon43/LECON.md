@@ -1,24 +1,24 @@
-# Leçon 42 : Bien manger et bien boire
+# Leçon 43 : Bien manger et bien boire
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-deuxième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette quarante-troisième leçon.
 
 Trois fois par jour, tu peux penser à اللَّه, سُبْحَانَهُ وَتَعَالَى, sans te lever de ta chaise. Comment ? En mangeant ! Cette leçon est facile, et tu peux l'appliquer dès ton prochain repas.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 41**
+**Rappel de la leçon 42**
 
 D'abord, deux questions sur la leçon précédente. Quelle chaussure met-on en premier ? [silence 4 s] La droite. Un homme peut-il porter une bague en or ? [silence 4 s] Non.
 
 *Source : رِسَالَة, chapitre 41, p. 128-129*
 
 
-### 2. Avant de manger
+### 2. Deux phrases à dire
 
 **Au nom de Dieu**
 
@@ -26,11 +26,11 @@ Deuxième partie. Avant la première bouchée, on dit deux mots. بِسْمِ ا
 
 *Source : رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi*
 
-**Les mains propres**
+**Dire merci**
 
-Si tes mains sont sales, lave-les avant de manger. Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras. On ne se lave pas les mains avec de la nourriture.
+Et quand le repas est fini ? On remercie Dieu. الحَمْدُ لِلَّهِ. Louange à Dieu. Répète : الحَمْدُ لِلَّهِ. [silence 3.5 s] Ces deux phrases, tu peux les dire dès aujourd'hui.
 
-*Source : رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi*
+*Source : رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi*
 
 
 ### 3. Pendant le repas
@@ -65,15 +65,15 @@ Tu partages une boisson ? Après toi, tu passes le verre à ton voisin de droite
 
 ### 5. Après, et chez les autres
 
-**Dire merci**
-
-Cinquième partie. Le repas est fini. On remercie Dieu. الحَمْدُ لِلَّهِ. Louange à Dieu. Répète : الحَمْدُ لِلَّهِ. [silence 3.5 s] Puis tu te nettoies les dents.
-
-*Source : رِسَالَة, chapitre 42, p. 129. Trad. L. Bercher, revue par M. Zawi*
-
 **Avant d'aller à la mosquée**
 
-Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant. L'odeur gênerait les autres. Cuits, il n'y a pas de problème.
+Cinquième partie. Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant. L'odeur gênerait les autres. Cuits, il n'y a pas de problème.
+
+*Source : رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi*
+
+**Les mains propres**
+
+Si tes mains sont sales, lave-les avant de manger. Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras. Nettoie aussi tes dents. On ne se lave pas les mains avec de la nourriture.
 
 *Source : رِسَالَة, chapitre 42, p. 130. Trad. L. Bercher, revue par M. Zawi*
 
@@ -91,7 +91,7 @@ Terminons par trois questions. Première question. Que dit-on avant de manger ? 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Dis ces deux phrases à chaque repas, jusqu'à la prochaine leçon. Et arrête-toi de manger avant d'être trop plein. Dans la leçon quarante-trois, tu apprendras à bien saluer, et à entrer chez les gens. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Dis ces deux phrases à chaque repas, jusqu'à la prochaine leçon. Et arrête-toi de manger avant d'être trop plein. Dans la leçon quarante-quatre, tu apprendras à bien saluer, et à entrer chez les gens. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 42 et 43, p. 129-134. Trad. L. Bercher, revue par M. Zawi*
 
@@ -102,10 +102,10 @@ Pour la prochaine fois, voici ton travail. Dis ces deux phrases à chaque repas,
 
 **Risâla, chapitre 42**
 > بِسْمِ اللَّهِ
+> الحَمْدُ لِلَّهِ
 > ثُلُثًا لِلطَّعَامِ وَثُلُثًا لِلشَّرَابِ وَثُلُثًا لِلنَّفَسِ
 > وَإِذَا أَكَلْتَ مَعَ غَيْرِكَ أَكَلْتَ مِمَّا يَلِيكَ
 > وَلَا تَعُبَّ المَاءَ عَبًّا وَلْتَمُصَّهُ مَصًّا
-> الحَمْدُ لِلَّهِ
 > وَلْتُجِبْ إِذَا دُعِيتَ إِلَى وَلِيمَةِ المُعْرِسِ
 > وَإِذَا أَكَلْتَ أَوْ شَرِبْتَ فَوَاجِبٌ عَلَيْكَ أَنْ تَقُولَ بِسْمِ اللَّهِ
 > وَلَا بَأْسَ بِالشُّرْبِ قَائِمًا

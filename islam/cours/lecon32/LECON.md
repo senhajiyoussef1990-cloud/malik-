@@ -1,17 +1,17 @@
-# Leçon 31 : Le sacrifice, et ce que l'on mange
+# Leçon 32 : Le sacrifice, et ce que l'on mange
 
 Statut : écrit, à faire relire. Fichier fabriqué depuis `lecon.py`.
 
 ## Ce que dit le professeur
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente et unième leçon.
+السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. Bienvenue dans cette trente-deuxième leçon.
 
 Une bête est une créature de اللَّه, سُبْحَانَهُ وَتَعَالَى. On ne la tue pas pour s'amuser, et on ne la mange pas n'importe comment. Commençons par la fête du sacrifice. Ensuite, nous parlerons de la viande de tous les jours.
 
 
 ### 1. Rappel
 
-**Rappel de la leçon 30**
+**Rappel de la leçon 31**
 
 D'abord, deux questions sur la leçon précédente. Combien de tours fait-on autour de la Ka'ba ? [silence 4 s] Sept. Le neuvième jour, où est le pèlerin ? [silence 4 s] À Arafat.
 
@@ -43,7 +43,7 @@ Troisième partie. On attend la fin de la prière, et le sacrifice de l'imam. Ce
 
 **Les mots à dire**
 
-Au moment du sacrifice, on dit : بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ. Au nom de Dieu, et Dieu est le plus grand. On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne. Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.
+L'homme peut faire le sacrifice lui-même. À ce moment, on dit : بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ. Au nom de Dieu, et Dieu est le plus grand. On tourne la bête vers la qibla. Et si l'on oublie ces mots, sans le vouloir, la viande reste bonne. Aujourd'hui, dans beaucoup de pays, cela se fait dans un lieu prévu par la loi. Respecte la loi de ton pays.
 
 *Source : رِسَالَة, chapitre 29, p. 69. Trad. L. Bercher, revue par M. Zawi*
 
@@ -54,20 +54,23 @@ La famille mange une partie de la viande. Et on en donne aux pauvres : c'est enc
 *Source : رِسَالَة, chapitre 29, p. 69-70. Trad. L. Bercher, revue par M. Zawi*
 
 
-### 4. Une naissance
+### 4. La viande permise
 
-**Quand un enfant naît**
+**Égorger, et rien d'autre**
 
-Quatrième partie. Un bébé est né. Quelle joie ! Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة. On ne compte pas le jour de la naissance. On en mange, et on en donne. On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres. Répète : العَقِيقَة. [silence 3 s]
+Quatrième partie. Et la viande de tous les jours ? Pour qu'une viande soit permise, on égorge la bête d'un seul coup, à la gorge, sans s'arrêter au milieu. Jamais par la nuque. Pour un chameau, on pique au bas du cou.
 
-*Source : رِسَالَة, chapitre 29, p. 71-72. Trad. L. Bercher, revue par M. Zawi*
-
-
-### 5. La viande permise
+*Source : رِسَالَة, chapitre 29, p. 70. Trad. L. Bercher, revue par M. Zawi*
 
 **Ce que l'on ne mange pas**
 
-Cinquième partie. Et la viande de tous les jours ? On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute. Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant.
+On ne mange pas une bête qui est morte toute seule, étranglée, assommée, ou après une chute. Mais celui qui risque de mourir de faim peut en manger. Sauver sa vie passe avant.
+
+*Source : رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi*
+
+**Peau, laine, et souris dans l'huile**
+
+La peau d'une bête morte toute seule peut servir, quand elle est tannée. Mais on ne prie pas dessus. Sa laine et ses poils peuvent servir aussi, après un bon lavage. Une souris est morte dans ton huile ? On jette toute l'huile. Dans du beurre dur ? On enlève seulement la souris, et ce qui l'entoure.
 
 *Source : رِسَالَة, chapitre 29, p. 70-71. Trad. L. Bercher, revue par M. Zawi*
 
@@ -79,9 +82,30 @@ Les gens du Livre, ce sont les juifs et les chrétiens. On peut manger leur nour
 
 **La chasse**
 
-Et la chasse ? Chasser pour se nourrir est permis. Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu.
+Et la chasse ? Chasser pour se nourrir est permis. Chasser juste pour s'amuser n'est pas bien. Une vie, même celle d'un animal, n'est pas un jeu. Le chasseur dit le nom de Dieu. Si la bête est encore vivante quand il la trouve, il l'égorge.
 
 *Source : رِسَالَة, chapitre 29, p. 71. Trad. L. Bercher, revue par M. Zawi*
+
+
+### 5. Une naissance
+
+**Quand un enfant naît**
+
+Cinquième partie. Un bébé est né. Quelle joie ! Au septième jour, il est recommandé d'offrir un mouton. C'est العَقِيقَة. On ne compte pas le jour de la naissance. On en mange, et on en donne. On peut aussi raser les cheveux du bébé, et donner leur poids en argent aux pauvres. Répète : العَقِيقَة. [silence 3 s]
+
+*Source : رِسَالَة, chapitre 29, p. 71-72. Trad. L. Bercher, revue par M. Zawi*
+
+**La circoncision**
+
+Pour les garçons, la circoncision est une sunna obligatoire. Aujourd'hui, c'est un médecin qui la fait.
+
+*Source : رِسَالَة, chapitre 29, p. 72. Trad. L. Bercher, revue par M. Zawi*
+
+**Un mot sur la guerre**
+
+Il y a aussi des règles sur la guerre. Elles concernent un État et son chef, jamais une personne seule. Ce n'est pas ta vie de tous les jours, et nous n'en ferons pas de leçon.
+
+*Source : رِسَالَة, chapitre 30, p. 72-74. Trad. L. Bercher, revue par M. Zawi*
 
 **Vérifions**
 
@@ -91,7 +115,7 @@ Terminons par trois questions. Première question. Peut-on vendre la peau de la 
 
 **Pour la prochaine fois**
 
-Pour la prochaine fois, voici ton travail. Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas. Et regarde d'où vient la viande que tu achètes. Dans la leçon trente-deux, nous parlerons de la parole donnée : les serments et les vœux. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
+Pour la prochaine fois, voici ton travail. Cette semaine, pense à dire بِسْمِ اللَّهِ avant chaque repas. Et regarde d'où vient la viande que tu achètes. Dans la leçon trente-trois, nous parlerons de la parole donnée : les serments et les vœux. Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. [silence 2 s]
 
 *Source : رِسَالَة, chapitres 29 à 31, p. 68-76. Trad. L. Bercher, revue par M. Zawi*
 
@@ -114,6 +138,9 @@ Pour la prochaine fois, voici ton travail. Cette semaine, pense à dire بِسْ
 
 ## À demander au relecteur
 
+- **À vérifier en priorité** : le livre (p. 72) parle aussi de l'excision des filles, qu'il dit recommandable. La leçon ne l'enseigne pas et n'en parle pas : c'est une mutilation interdite par la loi, et dangereuse.
+- « Aujourd'hui, c'est un médecin qui la fait » (circoncision) est de nous.
+- Le chapitre 30 (la guerre) est nommé en une phrase, sans leçon.
 - **À vérifier en priorité** : la viande des abattoirs d'aujourd'hui. Le livre permet la viande des juifs et des chrétiens. La leçon le dit, puis signale le désaccord des savants sur les bêtes qui ne sont pas égorgées.
 - **Laissé de côté volontairement** : la dernière phrase du chapitre sur la circoncision des garçons et l'excision des filles. L'excision est dangereuse et interdite par la loi dans beaucoup de pays. La leçon n'en parle pas.
 - La loi du pays et l'abattoir ne sont pas dans le livre.
