@@ -220,12 +220,18 @@ def rendu(pose, acteurs, ombre=.45, marge=.05):   # acteurs : objets recalculés
             if z_ == 'sansact': [setattr(o, 'hide_render', True) for o in acteurs]
             if z_ == 'plat': cy.max_bounces = cy.diffuse_bounces = cy.transmission_bounces = cy.glossy_bounces = 1
             if z_ == 'transp': cy.transparent_max_bounces = 2
+    CALQUE = MODE == 'animal' and os.path.exists(os.environ.get('CALQUE', ''))   # vues larges : seuls les acteurs sont recalculés, puis posés sur le décor déjà fini
+    if CALQUE:
+        import cv2; FD = cv2.imread(os.environ['CALQUE'], cv2.IMREAD_UNCHANGED)[..., :3].astype(np.float32); FD = FD / 257 if FD.max() > 255 else FD
+        r_.film_transparent = True; r_.image_settings.color_mode = 'RGBA'
+        for o in bpy.data.objects:
+            if o not in acteurs and o.type in ('MESH', 'CURVES', 'CURVE'): (setattr(o, 'is_holdout', True) if 'CACHE' in os.environ else setattr(o, 'visible_camera', False))
     mailles = [o for o in acteurs if o.type == 'MESH' and len(o.data.vertices)]
     def zone():
         X = []
         for o in mailles:
             if o.hide_render: continue
-            V = np.empty(len(o.data.vertices) * 3, np.float32); o.data.vertices.foreach_get('co', V); V = V.reshape(-1, 3)[::max(1, len(V) // 3 // 300)]; M = np.array(o.matrix_world); W = V @ M[:3, :3].T + M[:3, 3]; W = W[W[:, 2] > (-6 if str(PLAN) in ('t_brin', 't_tete') else -1.5)]; X.append(W)
+            V = np.empty(len(o.data.vertices) * 3, np.float32); o.data.vertices.foreach_get('co', V); V = V.reshape(-1, 3)[::max(1, len(V) // 3 // 300)]; M = np.array(o.matrix_world); W = V @ M[:3, :3].T + M[:3, 3]; W = W[W[:, 2] > -1.5]; X.append(W)
         W = np.concatenate(X); g = W.copy(); g[:, 2] = 0; g[:, 0] += ombre * np.clip(W[:, 2], 0, 1.2); W = np.concatenate([W, g]); Mi = np.array(co.matrix_world.inverted()); C = W @ Mi[:3, :3].T + Mi[:3, 3]; C = C[C[:, 2] < -.5]; k = sc.camera.data.lens / 18; x = .5 + .5 * C[:, 0] / -C[:, 2] * k; y = .5 + .5 * C[:, 1] / -C[:, 2] * k * LX / LY
         e = marge * k / np.median(-C[:, 2]) * 1.6; return max(0, x.min() - e), min(1, x.max() + e), max(0, y.min() - e * 1.6), min(1, y.max() + e * 1.6)
     if MODE == 'animal': r_.use_border = r_.use_crop_to_border = True
@@ -239,5 +245,10 @@ def rendu(pose, acteurs, ombre=.45, marge=.05):   # acteurs : objets recalculés
             for o in acteurs: o.hide_render = True
         if MODE == 'animal':
             z = zone(); mx, my = 16 / LX, 16 / LY; x0, y0 = min(max(z[0], 0), 1 - mx), min(max(z[2], 0), 1 - my)   # animal hors cadre : vignette minimale au bord
-            z = (x0, min(1, max(z[1], x0 + mx)), y0, min(1, max(z[3], y0 + my))); z = (round(z[0] * LX) / LX, round(z[1] * LX) / LX, round(z[2] * LY) / LY, round(z[3] * LY) / LY); r_.border_min_x, r_.border_max_x, r_.border_min_y, r_.border_max_y = z; open(f[:-3] + 'txt', 'w').write(' '.join(map(str, z)))
-        t1 = time.time(); sc.render.filepath = f; bpy.ops.render.render(write_still=True); print(f'IMAGE {n} pose {t1 - t0:.1f}s rendu {time.time() - t1:.1f}s', flush=True)
+            z = (x0, min(1, max(z[1], x0 + mx)), y0, min(1, max(z[3], y0 + my))); z = (round(z[0] * LX) / LX, round(z[1] * LX) / LX, round(z[2] * LY) / LY, round(z[3] * LY) / LY); 
+            if 'ZONES' in os.environ: print('ZONE', n, *z, flush=True); continue
+            r_.border_min_x, r_.border_max_x, r_.border_min_y, r_.border_max_y = z; open(f[:-3] + 'txt', 'w').write(' '.join(map(str, z)))
+        t1 = time.time(); sc.render.filepath = f; bpy.ops.render.render(write_still=True)
+        if CALQUE:
+            A = cv2.imread(f, cv2.IMREAD_UNCHANGED).astype(np.float32); al = A[..., 3:] / 255; h, w_ = A.shape[:2]; x0 = round(z[0] * LX); y0 = LY - round(z[2] * LY) - h; F_ = FD[y0:y0 + h, x0:x0 + w_]; cv2.imwrite(f, np.clip(A[..., :3] * al + F_ * (1 - al), 0, 255).round().astype(np.uint8))
+        print(f'IMAGE {n} pose {t1 - t0:.1f}s rendu {time.time() - t1:.1f}s', flush=True)
