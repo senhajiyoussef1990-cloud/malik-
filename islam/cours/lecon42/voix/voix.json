@@ -3331,5 +3331,488 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Comment s'habiller ? L'homme ne porte ni soie, ni or. Une bague en argent, c'est permis. La femme, elle, peut porter de l'or.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.054,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.514,
+    "d": 0.2
+   },
+   {
+    "mot": "Comment",
+    "t": 1.694,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.854,
+    "d": 0.2
+   },
+   {
+    "mot": "habiller",
+    "t": 2.074,
+    "d": 0.2
+   },
+   {
+    "mot": "L'",
+    "t": 2.814,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 2.914,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.014,
+    "d": 0.2
+   },
+   {
+    "mot": "porte",
+    "t": 3.134,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.334,
+    "d": 0.2
+   },
+   {
+    "mot": "soie,",
+    "t": 3.584,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.794,
+    "d": 0.2
+   },
+   {
+    "mot": "or.",
+    "t": 4.154,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 4.874,
+    "d": 0.2
+   },
+   {
+    "mot": "bague",
+    "t": 5.094,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.374,
+    "d": 0.2
+   },
+   {
+    "mot": "argent,",
+    "t": 5.454,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.994,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.154,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 6.234,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 6.994,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 7.134,
+    "d": 0.2
+   },
+   {
+    "mot": "elle,",
+    "t": 7.554,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 8.074,
+    "d": 0.2
+   },
+   {
+    "mot": "porter",
+    "t": 8.154,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 8.394,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 8.554,
+    "d": 0.2
+   },
+   {
+    "mot": "or.",
+    "t": 8.674,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    216375
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.016,
+  "entendu": "Quatrième partie, comment s'habiller ? L'homme ne porte ni soi ni or. Une bague en argent, c'est permis. La femme, elle, peut porter de l'or."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Aux bains publics, l'homme garde un vêtement autour de la taille.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Aux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "bains",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "publics,",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.086,
+    "d": 0.2
+   },
+   {
+    "mot": "homme",
+    "t": 1.426,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 1.606,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.906,
+    "d": 0.2
+   },
+   {
+    "mot": "vêtement",
+    "t": 2.066,
+    "d": 0.2
+   },
+   {
+    "mot": "autour",
+    "t": 2.506,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.766,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.946,
+    "d": 0.2
+   },
+   {
+    "mot": "taille.",
+    "t": 3.086,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84155
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.506,
+  "entendu": "Au bain public, l'homme garde un vêtement autour de la taille."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pour mettre tes chaussures, commence par le pied droit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mettre",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.403,
+    "d": 0.2
+   },
+   {
+    "mot": "chaussures,",
+    "t": 0.663,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 1.563,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.883,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.203,
+    "d": 0.2
+   },
+   {
+    "mot": "pied",
+    "t": 2.343,
+    "d": 0.2
+   },
+   {
+    "mot": "droit.",
+    "t": 2.503,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    70154
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.923,
+  "entendu": "Pour mettre tes chaussures, commence par le pied droit."
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Dans la leçon quarante-trois, nous passerons à table.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.341,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante",
+    "t": 0.591,
+    "d": 0.2
+   },
+   {
+    "mot": "trois,",
+    "t": 0.841,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.761,
+    "d": 0.2
+   },
+   {
+    "mot": "passerons",
+    "t": 1.921,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.341,
+    "d": 0.2
+   },
+   {
+    "mot": "table.",
+    "t": 2.421,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67714
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.821,
+  "entendu": "Dans la leçon 43, nous passerons à table."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Et pour un mariage, on peut jouer du tambourin.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.126,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.266,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage,",
+    "t": 0.406,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.046,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.106,
+    "d": 0.2
+   },
+   {
+    "mot": "jouer",
+    "t": 1.266,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.486,
+    "d": 0.2
+   },
+   {
+    "mot": "tambourin.",
+    "t": 1.626,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52946
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.206,
+  "entendu": "Et pour un mariage, on peut jouer du tambourin."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Hommes et femmes, on s'habille avec pudeur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Hommes",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "femmes,",
+    "t": 0.458,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.098,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.198,
+    "d": 0.2
+   },
+   {
+    "mot": "habille",
+    "t": 1.318,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "pudeur.",
+    "t": 1.918,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    63794
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.658,
+  "entendu": "Hommes et femmes, on s'habille avec pudeur."
  }
 ]

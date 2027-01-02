@@ -3632,5 +3632,362 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Puis la vingt-deux, la vingt-cinq, la vingt-sept, la trente-deux, la trente-huit et la quarante et un.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "deux,",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 1.1,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 1.35,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.59,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 1.84,
+    "d": 0.2
+   },
+   {
+    "mot": "sept,",
+    "t": 2.09,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.33,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 2.58,
+    "d": 0.2
+   },
+   {
+    "mot": "deux,",
+    "t": 2.83,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.23,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 3.48,
+    "d": 0.2
+   },
+   {
+    "mot": "huit",
+    "t": 3.73,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.79,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.11,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante",
+    "t": 4.36,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.61,
+    "d": 0.2
+   },
+   {
+    "mot": "un.",
+    "t": 4.86,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118311
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.93,
+  "entendu": "Puis la 22, la 25, la 27, la 32, la 38 et la 41."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "S'il reste assez de temps, tu fais les prières raccourcies, en chemin.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "assez",
+    "t": 0.472,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.652,
+    "d": 0.2
+   },
+   {
+    "mot": "temps,",
+    "t": 0.812,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.252,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.332,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.552,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 1.672,
+    "d": 0.2
+   },
+   {
+    "mot": "raccourcies,",
+    "t": 1.922,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.652,
+    "d": 0.2
+   },
+   {
+    "mot": "chemin.",
+    "t": 3.212,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88136
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.672,
+  "entendu": "S'il reste assez de temps, tu fais les prières raccourcis en chemin."
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon vingt et un, nous verrons la prière du vendredi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.375,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.715,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "un,",
+    "t": 1.088,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.875,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 2.055,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.435,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.555,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.095,
+    "d": 0.2
+   },
+   {
+    "mot": "vendredi.",
+    "t": 3.255,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94919
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.955,
+  "entendu": "Dans la leçon 21, nous verrons la prière du vendredi."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Tu n'as pas encore prié, et tu pars en voyage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.223,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.303,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 0.423,
+    "d": 0.2
+   },
+   {
+    "mot": "prié,",
+    "t": 0.603,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.143,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.363,
+    "d": 0.2
+   },
+   {
+    "mot": "pars",
+    "t": 1.503,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.683,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage.",
+    "t": 1.783,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58564
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.44,
+  "entendu": "Tu n'as pas encore prié et tu pars en voyage."
  }
 ]

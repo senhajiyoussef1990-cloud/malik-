@@ -3182,5 +3182,842 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Tu entres à la mosquée à l'aube, sans avoir prié les deux petits tours ? Prie-les : ils suffisent aussi pour saluer le lieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "entres",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.182,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.282,
+    "d": 0.2
+   },
+   {
+    "mot": "aube,",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.642,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 2.322,
+    "d": 0.2
+   },
+   {
+    "mot": "prié",
+    "t": 2.562,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.002,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 3.102,
+    "d": 0.2
+   },
+   {
+    "mot": "petits",
+    "t": 3.242,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 3.422,
+    "d": 0.2
+   },
+   {
+    "mot": "Prie",
+    "t": 3.672,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.922,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 4.172,
+    "d": 0.2
+   },
+   {
+    "mot": "suffisent",
+    "t": 5.502,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 5.982,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 6.242,
+    "d": 0.2
+   },
+   {
+    "mot": "saluer",
+    "t": 6.422,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.782,
+    "d": 0.2
+   },
+   {
+    "mot": "lieu.",
+    "t": 6.902,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    176021
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.334,
+  "entendu": "tu entres à la mosquée à l'aube, sans avoir prié les deux petits tours, prilés, il suffisent aussi pour saluer le lieu."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Mais si tu les récites à voix haute, c'est permis.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.211,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.431,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.551,
+    "d": 0.2
+   },
+   {
+    "mot": "récites",
+    "t": 0.731,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.171,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 1.291,
+    "d": 0.2
+   },
+   {
+    "mot": "haute,",
+    "t": 1.451,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 2.091,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.171,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 2.251,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65535
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.731,
+  "entendu": "Mais si tu les récites à voix haute, c'est permis."
+ },
+ {
+  "id": "t03p0",
+  "scene": 3,
+  "texte": "Deuxième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.486,
+    "d": 0.2
+   },
+   {
+    "mot": "Après",
+    "t": 1.486,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.726,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.906,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.266,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.406,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 2.526,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.166,
+    "d": 0.2
+   },
+   {
+    "mot": "termine",
+    "t": 3.266,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 3.646,
+    "d": 0.2
+   },
+   {
+    "mot": "journée",
+    "t": 3.806,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.126,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 4.446,
+    "d": 0.2
+   },
+   {
+    "mot": "petites",
+    "t": 4.726,
+    "d": 0.2
+   },
+   {
+    "mot": "prières.",
+    "t": 4.966,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    132141
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.506,
+  "entendu": "deuxième partie. Après la prière de la nuit, on termine sa journée avec deux petites prières."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Tu connais déjà celles de la journée. Voyons celles de la nuit, et celles de la mosquée.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "connais",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 0.342,
+    "d": 0.2
+   },
+   {
+    "mot": "celles",
+    "t": 0.592,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.942,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.082,
+    "d": 0.2
+   },
+   {
+    "mot": "journée.",
+    "t": 1.182,
+    "d": 0.2
+   },
+   {
+    "mot": "Voyons",
+    "t": 2.122,
+    "d": 0.2
+   },
+   {
+    "mot": "celles",
+    "t": 2.372,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.662,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.822,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 2.942,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.162,
+    "d": 0.2
+   },
+   {
+    "mot": "celles",
+    "t": 3.412,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.982,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.142,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée.",
+    "t": 4.262,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116690
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.862,
+  "entendu": "Tu connais déjà celle de la journée, voyons celle de la nuit et celle de la mosquée."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Et les autres prières en plus, la nuit ? Il vaut mieux les réciter à voix basse.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "prières",
+    "t": 0.428,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.868,
+    "d": 0.2
+   },
+   {
+    "mot": "plus,",
+    "t": 0.988,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.668,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit",
+    "t": 1.788,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.928,
+    "d": 0.2
+   },
+   {
+    "mot": "vaut",
+    "t": 3.028,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux",
+    "t": 3.208,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.328,
+    "d": 0.2
+   },
+   {
+    "mot": "réciter",
+    "t": 3.468,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.848,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 3.968,
+    "d": 0.2
+   },
+   {
+    "mot": "basse.",
+    "t": 4.088,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108680
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.528,
+  "entendu": "et les autres prières en plus, la nuit, il vaut mieux les réciter à voix basse."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Troisième partie. Quand tout le monde dort, certains se lèvent pour prier.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.54,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 1.68,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.9,
+    "d": 0.2
+   },
+   {
+    "mot": "monde",
+    "t": 2.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dort,",
+    "t": 2.16,
+    "d": 0.2
+   },
+   {
+    "mot": "certains",
+    "t": 2.66,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.9,
+    "d": 0.2
+   },
+   {
+    "mot": "lèvent",
+    "t": 3.24,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.62,
+    "d": 0.2
+   },
+   {
+    "mot": "prier.",
+    "t": 3.78,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104651
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.36,
+  "entendu": "Troisième partie, quand tout le monde dort, certains se lèvent pour prier."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Tu pries d'habitude la nuit, mais cette fois, le sommeil a été plus fort ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pries",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.402,
+    "d": 0.2
+   },
+   {
+    "mot": "habitude",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 0.982,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.742,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "sommeil",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.262,
+    "d": 0.2
+   },
+   {
+    "mot": "été",
+    "t": 3.362,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 3.502,
+    "d": 0.2
+   },
+   {
+    "mot": "fort",
+    "t": 3.702,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101054
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.211,
+  "entendu": "Tu pries d'habitude la nuit, mais cette fois, le sommeil a été plus fort."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Quatrième partie. Tu entres dans une mosquée, et tu as tes ablutions.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.508,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "entres",
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.128,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.308,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée,",
+    "t": 2.528,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.988,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.308,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.488,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 3.608,
+    "d": 0.2
+   },
+   {
+    "mot": "ablutions.",
+    "t": 3.748,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104842
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.368,
+  "entendu": "Quatrième partie. Tu entres dans une mosquée et tu as tes ablutions."
+ },
+ {
+  "id": "t16p3",
+  "scene": 16,
+  "texte": "Dans la leçon dix-sept, tu apprendras à prier derrière un imam.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.22,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.38,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 0.63,
+    "d": 0.2
+   },
+   {
+    "mot": "sept,",
+    "t": 0.88,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.82,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendras",
+    "t": 1.94,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.46,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 2.56,
+    "d": 0.2
+   },
+   {
+    "mot": "derrière",
+    "t": 2.96,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.2,
+    "d": 0.2
+   },
+   {
+    "mot": "imam.",
+    "t": 3.52,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94563
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.94,
+  "entendu": "Dans la leçon 17, tu apprendras à prier derrière un imam."
  }
 ]

@@ -4015,5 +4015,422 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Ceux qui ont la même mère, mais pas le même père, reçoivent un sixième chacun. S'ils sont plusieurs, ils se partagent un tiers.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ceux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.384,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 0.464,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.604,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 0.724,
+    "d": 0.2
+   },
+   {
+    "mot": "mère,",
+    "t": 0.924,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.664,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.864,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 1.984,
+    "d": 0.2
+   },
+   {
+    "mot": "père,",
+    "t": 2.144,
+    "d": 0.2
+   },
+   {
+    "mot": "reçoivent",
+    "t": 2.904,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.364,
+    "d": 0.2
+   },
+   {
+    "mot": "sixième",
+    "t": 3.564,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun.",
+    "t": 3.984,
+    "d": 0.2
+   },
+   {
+    "mot": "S'",
+    "t": 5.044,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 5.164,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 5.264,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs,",
+    "t": 5.444,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 6.024,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 6.064,
+    "d": 0.2
+   },
+   {
+    "mot": "partagent",
+    "t": 6.224,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 6.724,
+    "d": 0.2
+   },
+   {
+    "mot": "tiers.",
+    "t": 6.864,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    178642
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.443,
+  "entendu": "Ceux qui ont la même mère, mais pas le même père, reçoivent un sixième chacun. S'ils sont plusieurs, ils se partagent un tiers."
+ },
+ {
+  "id": "t14p3",
+  "scene": 14,
+  "texte": "Dans la leçon quarante, nous verrons ce qui est permis, et ce qui est interdit.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.201,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.361,
+    "d": 0.2
+   },
+   {
+    "mot": "quarante,",
+    "t": 0.611,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.781,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 2.121,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.501,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.641,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.801,
+    "d": 0.2
+   },
+   {
+    "mot": "permis,",
+    "t": 2.921,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.301,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.921,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 4.061,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.261,
+    "d": 0.2
+   },
+   {
+    "mot": "interdit.",
+    "t": 4.401,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121472
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.061,
+  "entendu": "Dans la leçon 40, nous verrons ce qui est permis et ce qui est interdit."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Parfois, on additionne toutes les parts, et l'on trouve plus que ce qu'il y a.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Parfois,",
+    "t": 0.218,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "additionne",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "toutes",
+    "t": 1.258,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "parts,",
+    "t": 1.618,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.898,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.458,
+    "d": 0.2
+   },
+   {
+    "mot": "trouve",
+    "t": 2.498,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 2.718,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.958,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.138,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 3.258,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.298,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.398,
+    "d": 0.2
+   },
+   {
+    "mot": "a.",
+    "t": 3.498,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.618,
+  "entendu": "Parfois, on additionne toutes les parts et l'on trouve plus que ce qu'il y a."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Alors, on baisse un peu la part de chacun. Personne n'est oublié.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Alors,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.693,
+    "d": 0.2
+   },
+   {
+    "mot": "baisse",
+    "t": 0.933,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.213,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 1.333,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.493,
+    "d": 0.2
+   },
+   {
+    "mot": "part",
+    "t": 1.633,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.813,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun.",
+    "t": 1.953,
+    "d": 0.2
+   },
+   {
+    "mot": "Personne",
+    "t": 3.013,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.433,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.493,
+    "d": 0.2
+   },
+   {
+    "mot": "oublié.",
+    "t": 3.533,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    97755
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.073,
+  "entendu": "Alors, on baisse un peu la part de chacun, personne n'est oublié."
  }
 ]

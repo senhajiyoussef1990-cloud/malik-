@@ -5020,5 +5020,938 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "On peut aussi prier pour ses parents, pour nos imams, et pour les croyants qui ont vécu avant nous.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.301,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 0.601,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.021,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.181,
+    "d": 0.2
+   },
+   {
+    "mot": "parents,",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 2.061,
+    "d": 0.2
+   },
+   {
+    "mot": "imams,",
+    "t": 2.221,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.721,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.181,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.321,
+    "d": 0.2
+   },
+   {
+    "mot": "croyants",
+    "t": 3.441,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.921,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 4.081,
+    "d": 0.2
+   },
+   {
+    "mot": "vécu",
+    "t": 4.221,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 4.541,
+    "d": 0.2
+   },
+   {
+    "mot": "nous.",
+    "t": 4.701,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    122433
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.101,
+  "entendu": "On peut aussi prier pour ses parents, pour nos imams et pour les croyants qui ont vécu avant nous."
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Ce doigt tendu rappelle une chose : Dieu est unique.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "doigt",
+    "t": 0.164,
+    "d": 0.2
+   },
+   {
+    "mot": "tendu",
+    "t": 0.464,
+    "d": 0.2
+   },
+   {
+    "mot": "rappelle",
+    "t": 0.744,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.944,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 1.184,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.924,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.184,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 2.464,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    70648
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.944,
+  "entendu": "Ce doigt tendu rappelle une chose, Dieu est unique."
+ },
+ {
+  "id": "t20p2",
+  "scene": 20,
+  "texte": "Et revois les gestes des leçons douze et treize.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "revois",
+    "t": 0.12,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.52,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes",
+    "t": 0.62,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.04,
+    "d": 0.2
+   },
+   {
+    "mot": "leçons",
+    "t": 1.12,
+    "d": 0.2
+   },
+   {
+    "mot": "douze",
+    "t": 1.37,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.78,
+    "d": 0.2
+   },
+   {
+    "mot": "treize.",
+    "t": 2.03,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    63242
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.635,
+  "entendu": "et revois les gestes des leçons 12 et 13."
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Mais ce n'est pas obligatoire.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.191,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.371,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.431,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.551,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 0.691,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    36736
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.531,
+  "entendu": "Mais ce n'est pas obligatoire."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "On peut demander pardon pour nos fautes, celles que l'on cache et celles que l'on montre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "demander",
+    "t": 0.302,
+    "d": 0.2
+   },
+   {
+    "mot": "pardon",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.122,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 1.342,
+    "d": 0.2
+   },
+   {
+    "mot": "fautes,",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "celles",
+    "t": 2.242,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.742,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.842,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "cache",
+    "t": 2.962,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.382,
+    "d": 0.2
+   },
+   {
+    "mot": "celles",
+    "t": 3.882,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.202,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.322,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.442,
+    "d": 0.2
+   },
+   {
+    "mot": "montre.",
+    "t": 4.482,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120517
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.022,
+  "entendu": "On peut demander pardon pour nos fautes, celles que l'on cache et celles que l'on montre."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Et on demande à Dieu de nous protéger des épreuves de la vie, de la mort et de la tombe.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.169,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.289,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.649,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.809,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.029,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.229,
+    "d": 0.2
+   },
+   {
+    "mot": "protéger",
+    "t": 1.369,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.929,
+    "d": 0.2
+   },
+   {
+    "mot": "épreuves",
+    "t": 2.089,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.669,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.769,
+    "d": 0.2
+   },
+   {
+    "mot": "vie,",
+    "t": 2.909,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.489,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.569,
+    "d": 0.2
+   },
+   {
+    "mot": "mort",
+    "t": 3.689,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.049,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.349,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.469,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe.",
+    "t": 4.589,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124047
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.169,
+  "entendu": "et on demande à Dieu de nous protéger des épreuves de la vie, de la mort et de la tombe."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Enfin, l'attestation de foi, dans sa forme longue. Tu la connais depuis la leçon sept.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Enfin,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "attestation",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.567,
+    "d": 0.2
+   },
+   {
+    "mot": "foi,",
+    "t": 1.727,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 2.067,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.507,
+    "d": 0.2
+   },
+   {
+    "mot": "forme",
+    "t": 2.687,
+    "d": 0.2
+   },
+   {
+    "mot": "longue.",
+    "t": 2.967,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.047,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.147,
+    "d": 0.2
+   },
+   {
+    "mot": "connais",
+    "t": 4.287,
+    "d": 0.2
+   },
+   {
+    "mot": "depuis",
+    "t": 4.547,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.807,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 5.007,
+    "d": 0.2
+   },
+   {
+    "mot": "sept.",
+    "t": 5.257,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139366
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.807,
+  "entendu": "Enfin, la testation de foi dans sa forme longue. Tu la connais depuis la leçon 7."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Revenons au moment où tu es assis. Tes mains sont posées sur tes cuisses.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Revenons",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 0.558,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.938,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "assis.",
+    "t": 1.178,
+    "d": 0.2
+   },
+   {
+    "mot": "Tes",
+    "t": 2.098,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 2.218,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "posées",
+    "t": 2.558,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.878,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 2.998,
+    "d": 0.2
+   },
+   {
+    "mot": "cuisses.",
+    "t": 3.098,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87144
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.631,
+  "entendu": "Revenons au moment où tu es assis. Tes mains sont posées sur tes cuisses."
+ },
+ {
+  "id": "t20p3",
+  "scene": 20,
+  "texte": "Dans la leçon quinze, nous verrons les cinq prières, une par une.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.202,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "quinze,",
+    "t": 0.632,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 1.942,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.322,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "prières,",
+    "t": 2.782,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.842,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 4.242,
+    "d": 0.2
+   },
+   {
+    "mot": "une.",
+    "t": 4.502,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    117649
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.902,
+  "entendu": "Dans la leçon 15, nous verrons les cinq prières, une par une."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "On se souvient de Dieu, on lui demande pardon, et on l'invoque.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.121,
+    "d": 0.2
+   },
+   {
+    "mot": "souvient",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.641,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.801,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.441,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.501,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 1.621,
+    "d": 0.2
+   },
+   {
+    "mot": "pardon,",
+    "t": 1.981,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.401,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.021,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.141,
+    "d": 0.2
+   },
+   {
+    "mot": "invoque.",
+    "t": 3.281,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89786
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.741,
+  "entendu": "On se souvient de Dieu, on lui demande pardon et on l'invoque."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "On commence par s'adresser à اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.702,
+    "d": 0.2
+   },
+   {
+    "mot": "adresser",
+    "t": 0.822,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.202,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 1.852,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 3.218,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    43243
+   ],
+   [
+    true,
+    44443,
+    56501
+   ],
+   [
+    true,
+    57701,
+    96746
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.031,
+  "entendu": "On commence par s'adresser à... Allah subhanahu wa ta'an."
  }
 ]

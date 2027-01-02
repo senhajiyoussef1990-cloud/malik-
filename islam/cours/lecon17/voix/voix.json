@@ -4692,5 +4692,954 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Mais si tu es arrivé tout à la fin, quand les gens étaient déjà prosternés ou assis, tu peux la refaire avec un autre groupe.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.211,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.411,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 0.511,
+    "d": 0.2
+   },
+   {
+    "mot": "arrivé",
+    "t": 0.651,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.911,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.091,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.251,
+    "d": 0.2
+   },
+   {
+    "mot": "fin,",
+    "t": 1.351,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 1.571,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.131,
+    "d": 0.2
+   },
+   {
+    "mot": "gens",
+    "t": 2.271,
+    "d": 0.2
+   },
+   {
+    "mot": "étaient",
+    "t": 2.431,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 2.631,
+    "d": 0.2
+   },
+   {
+    "mot": "prosternés",
+    "t": 2.971,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.651,
+    "d": 0.2
+   },
+   {
+    "mot": "assis,",
+    "t": 3.771,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.151,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 4.771,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.931,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire",
+    "t": 5.051,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.351,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 5.531,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 5.691,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe.",
+    "t": 5.871,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    154118
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.422,
+  "entendu": "Mais si tu es arrivé tout à la fin, quand les gens étaient déjà prosternés ou assis, tu peux la refaire avec un autre groupe."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie. La prière a déjà commencé, et tu arrives.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.501,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 1.481,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "commencé,",
+    "t": 2.321,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.861,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.341,
+    "d": 0.2
+   },
+   {
+    "mot": "arrives.",
+    "t": 3.481,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    95059
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.961,
+  "entendu": "Troisième partie. La prière a déjà commencé et tu arrives."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "L'imam d'une mosquée est venu, mais personne d'autre ? Il prie seul, et cela compte comme une prière en groupe.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.152,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.592,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 0.692,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.112,
+    "d": 0.2
+   },
+   {
+    "mot": "venu,",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 2.032,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.492,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 2.732,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.412,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 3.662,
+    "d": 0.2
+   },
+   {
+    "mot": "seul,",
+    "t": 3.852,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.652,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 4.752,
+    "d": 0.2
+   },
+   {
+    "mot": "compte",
+    "t": 4.892,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 5.252,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 5.452,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 5.592,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.972,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe.",
+    "t": 6.092,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    156284
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.512,
+  "entendu": "L'imam d'une mosquée est venue, mais personne d'autre, il prit seul, et cela compte comme une prière en groupe."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Tu as déjà fait au moins un tour avec un groupe ? Alors, tu ne recommences pas avec un autre groupe.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.082,
+    "d": 0.2
+   },
+   {
+    "mot": "tour",
+    "t": 1.322,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.702,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors,",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.902,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.622,
+    "d": 0.2
+   },
+   {
+    "mot": "recommences",
+    "t": 3.762,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.202,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.602,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 4.762,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe.",
+    "t": 4.982,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133382
+   ]
+  ],
+  "liaisons_absentes": [
+   "pas‿avec"
+  ],
+  "duree": 5.558,
+  "entendu": "Tu as déjà fait au moins un tour avec un groupe, alors tu ne recommences pas avec un autre groupe."
+ },
+ {
+  "id": "t19p0",
+  "scene": 19,
+  "texte": "Après le salut, l'imam ne reste pas à sa place. Il se déplace, sauf s'il est chez lui.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Après",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.272,
+    "d": 0.2
+   },
+   {
+    "mot": "salut,",
+    "t": 0.452,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.412,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 1.452,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 1.992,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.232,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.572,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.752,
+    "d": 0.2
+   },
+   {
+    "mot": "place.",
+    "t": 2.872,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.952,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.052,
+    "d": 0.2
+   },
+   {
+    "mot": "déplace,",
+    "t": 4.232,
+    "d": 0.2
+   },
+   {
+    "mot": "sauf",
+    "t": 4.732,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 5.372,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.512,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.612,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 5.712,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 5.832,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    149576
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.232,
+  "entendu": "Après le salut, l'Imam ne reste pas à sa place, il se déplace sauf s'il est chez lui."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "Où",
+    "t": 1.71,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "placer",
+    "t": 2.33,
+    "d": 0.2
+   },
+   {
+    "mot": "Regarde",
+    "t": 3.17,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.53,
+    "d": 0.2
+   },
+   {
+    "mot": "dessin",
+    "t": 3.75,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.69,
+    "d": 0.2
+   },
+   {
+    "mot": "voit",
+    "t": 4.81,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.99,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe",
+    "t": 5.15,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.41,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 5.61,
+    "d": 0.2
+   },
+   {
+    "mot": "haut.",
+    "t": 5.71,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143277
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.97,
+  "entendu": "quatrième partie. Où se placer, regarde le dessin, on voit le groupe d'en haut."
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe,",
+    "t": 0.872,
+    "d": 0.2
+   },
+   {
+    "mot": "retiens",
+    "t": 1.612,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.272,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 2.532,
+    "d": 0.2
+   },
+   {
+    "mot": "règle",
+    "t": 2.772,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.612,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 3.812,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.052,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 4.212,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 4.992,
+    "d": 0.2
+   },
+   {
+    "mot": "ensuite.",
+    "t": 5.132,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    148636
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.193,
+  "entendu": "Pour bien prier en groupe, retiens une seule règle. L'imam d'abord, toi, ensuite."
+ },
+ {
+  "id": "t21p3",
+  "scene": 21,
+  "texte": "Dans la leçon dix-huit, tu verras que faire quand on se trompe dans la prière.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.267,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 0.517,
+    "d": 0.2
+   },
+   {
+    "mot": "huit,",
+    "t": 0.767,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.447,
+    "d": 0.2
+   },
+   {
+    "mot": "verras",
+    "t": 1.687,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.987,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 2.127,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 2.427,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.647,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.787,
+    "d": 0.2
+   },
+   {
+    "mot": "trompe",
+    "t": 2.907,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.227,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.307,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 3.427,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    98566
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.107,
+  "entendu": "Dans la leçon 18, tu verras que faire quand on se trompe dans la prière."
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Et celui qui refait sa prière ne peut pas être l'imam des autres.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.378,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 0.618,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 0.978,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.118,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.598,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 1.758,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.898,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 2.098,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.358,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 2.558,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.738,
+    "d": 0.2
+   },
+   {
+    "mot": "autres.",
+    "t": 2.918,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82077
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.42,
+  "entendu": "et celui qui refait sa prière ne peut pas être l'imam des autres."
  }
 ]

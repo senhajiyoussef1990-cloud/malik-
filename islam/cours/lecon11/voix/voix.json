@@ -4202,5 +4202,327 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Il y a aussi un second appel, plus court. Quand on est prêt à prier, on fait le second appel. Il s'appelle الإِقَامَة.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.16,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.24,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.28,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.52,
+    "d": 0.2
+   },
+   {
+    "mot": "second",
+    "t": 0.7,
+    "d": 0.2
+   },
+   {
+    "mot": "appel,",
+    "t": 0.96,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.66,
+    "d": 0.2
+   },
+   {
+    "mot": "court.",
+    "t": 1.76,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 2.7,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.88,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.02,
+    "d": 0.2
+   },
+   {
+    "mot": "prêt",
+    "t": 3.14,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.32,
+    "d": 0.2
+   },
+   {
+    "mot": "prier,",
+    "t": 3.44,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.24,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.34,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.46,
+    "d": 0.2
+   },
+   {
+    "mot": "second",
+    "t": 4.56,
+    "d": 0.2
+   },
+   {
+    "mot": "appel.",
+    "t": 4.88,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 5.88,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 6.0,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 6.16,
+    "d": 0.2
+   },
+   {
+    "mot": "الإِقَامَة",
+    "t": 6.712,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    159895
+   ],
+   [
+    true,
+    161095,
+    181752
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.573,
+  "entendu": "Il y a aussi un second appel, plus court. Quand on est prêt à prier, on fait le second appel. Il s'appelle Al Ekram."
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon douze, nous commencerons enfin la prière elle-même.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.342,
+    "d": 0.2
+   },
+   {
+    "mot": "douze,",
+    "t": 0.592,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.602,
+    "d": 0.2
+   },
+   {
+    "mot": "commencerons",
+    "t": 1.742,
+    "d": 0.2
+   },
+   {
+    "mot": "enfin",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.722,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.922,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 3.322,
+    "d": 0.2
+   },
+   {
+    "mot": "même.",
+    "t": 3.422,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92689
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.862,
+  "entendu": "Dans la leçon 12, nous commencerons enfin la prière elle-même."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Revenons au premier appel. Peut-on appeler en avance ?",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Revenons",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "premier",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "appel.",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "Peut",
+    "t": 1.738,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "appeler",
+    "t": 2.118,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.378,
+    "d": 0.2
+   },
+   {
+    "mot": "avance",
+    "t": 2.498,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    73778
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.074,
+  "entendu": "Revenons au premier appel. Peut-on appeler en avance ?"
+ },
+ {
+  "id": "t00p1",
+  "scene": 0,
+  "texte": "Bienvenue dans cette onzième leçon.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Bienvenue",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "onzième",
+    "t": 0.992,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon.",
+    "t": 1.592,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48765
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.032,
+  "entendu": "Bienvenue dans cette onzième leçon."
  }
 ]

@@ -3316,5 +3316,541 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Deux tours seulement, et l'imam récite à voix haute. Tu l'écoutes, comme dans la leçon dix-sept.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 0.379,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement,",
+    "t": 0.559,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.979,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.499,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 1.599,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 1.859,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.319,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 2.439,
+    "d": 0.2
+   },
+   {
+    "mot": "haute.",
+    "t": 2.559,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.399,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.559,
+    "d": 0.2
+   },
+   {
+    "mot": "écoutes,",
+    "t": 3.659,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 4.319,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 4.539,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.679,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 4.819,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 5.069,
+    "d": 0.2
+   },
+   {
+    "mot": "sept.",
+    "t": 5.319,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139672
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.82,
+  "entendu": "deux tours seulement, et l'IMAM récite à voix haute. Tu l'écoutes, comme dans la leçon 17."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Troisième partie. Cette prière se fait là où vit une communauté.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.005,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.405,
+    "d": 0.2
+   },
+   {
+    "mot": "Cette",
+    "t": 1.185,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 1.345,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.785,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.925,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 2.125,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 2.305,
+    "d": 0.2
+   },
+   {
+    "mot": "vit",
+    "t": 2.525,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.665,
+    "d": 0.2
+   },
+   {
+    "mot": "communauté.",
+    "t": 2.865,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    85555
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.565,
+  "entendu": "Troisième partie, cette prière se fait là où vit une communauté."
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon vingt-deux, nous parlerons des deux grandes fêtes.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.395,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "deux,",
+    "t": 0.895,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.735,
+    "d": 0.2
+   },
+   {
+    "mot": "parlerons",
+    "t": 2.035,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.615,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.775,
+    "d": 0.2
+   },
+   {
+    "mot": "grandes",
+    "t": 3.015,
+    "d": 0.2
+   },
+   {
+    "mot": "fêtes.",
+    "t": 3.255,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91082
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.795,
+  "entendu": "Dans la leçon 22, nous parlerons des deux grandes fêtes."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Il s'assoit au début, puis encore un petit moment au milieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "assoit",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "début,",
+    "t": 0.598,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 1.118,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 1.218,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 1.898,
+    "d": 0.2
+   },
+   {
+    "mot": "moment",
+    "t": 2.118,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.438,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu.",
+    "t": 2.658,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    75781
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.158,
+  "entendu": "Il s'assoit au début, puis encore un petit moment au milieu."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "L'imam parle avant la prière. Ce discours est obligatoire.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 0.392,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.212,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 1.392,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 2.652,
+    "d": 0.2
+   },
+   {
+    "mot": "discours",
+    "t": 2.992,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.412,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 3.652,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108284
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.512,
+  "entendu": "l'Imam parle avant la prière. Ce discours est obligatoire."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "L'imam s'assoit, et l'appel à la prière commence.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.432,
+    "d": 0.2
+   },
+   {
+    "mot": "assoit,",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.472,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.632,
+    "d": 0.2
+   },
+   {
+    "mot": "appel",
+    "t": 1.752,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.052,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.252,
+    "d": 0.2
+   },
+   {
+    "mot": "commence.",
+    "t": 2.692,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    81403
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.392,
+  "entendu": "L'Immam s'assoit et l'appel à la prière commence."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. On se prépare avant de partir.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.108,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.548,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.468,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.608,
+    "d": 0.2
+   },
+   {
+    "mot": "prépare",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.248,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "partir.",
+    "t": 2.628,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74122
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.088,
+  "entendu": "Quatrième partie. On se prépare avant de partir."
  }
 ]

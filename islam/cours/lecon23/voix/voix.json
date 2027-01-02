@@ -3209,5 +3209,959 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "La tombe reste simple. Si le sol est dur, on creuse une petite place sur le côté, vers la qibla. On ne construit rien au-dessus, et on ne la décore pas.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 0.415,
+    "d": 0.2
+   },
+   {
+    "mot": "simple.",
+    "t": 0.575,
+    "d": 0.2
+   },
+   {
+    "mot": "Si",
+    "t": 1.475,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.575,
+    "d": 0.2
+   },
+   {
+    "mot": "sol",
+    "t": 1.715,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.875,
+    "d": 0.2
+   },
+   {
+    "mot": "dur,",
+    "t": 2.015,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.655,
+    "d": 0.2
+   },
+   {
+    "mot": "creuse",
+    "t": 2.695,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.975,
+    "d": 0.2
+   },
+   {
+    "mot": "petite",
+    "t": 3.095,
+    "d": 0.2
+   },
+   {
+    "mot": "place",
+    "t": 3.335,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 3.635,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.835,
+    "d": 0.2
+   },
+   {
+    "mot": "côté,",
+    "t": 3.935,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 4.655,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.815,
+    "d": 0.2
+   },
+   {
+    "mot": "qibla.",
+    "t": 5.065,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 5.855,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 6.055,
+    "d": 0.2
+   },
+   {
+    "mot": "construit",
+    "t": 6.175,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 6.575,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 6.775,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus,",
+    "t": 6.935,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.275,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 7.655,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 7.755,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 7.875,
+    "d": 0.2
+   },
+   {
+    "mot": "décore",
+    "t": 7.955,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 8.275,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    208207
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 8.675,
+  "entendu": "La tombe reste simple. Si le sol est dur, on creuse une petite place sur le côté vers la quibla. On ne construit rien au-dessus et on ne la décore pas."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Et celui qui s'est donné la mort ? On prie pour lui aussi, comme pour les autres. Seulement, ce n'est pas le grand imam qui dirige cette prière.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.388,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.628,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "donné",
+    "t": 0.808,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.008,
+    "d": 0.2
+   },
+   {
+    "mot": "mort",
+    "t": 1.168,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.068,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 2.268,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.528,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.688,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 2.848,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.568,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.668,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.848,
+    "d": 0.2
+   },
+   {
+    "mot": "autres.",
+    "t": 3.988,
+    "d": 0.2
+   },
+   {
+    "mot": "Seulement,",
+    "t": 4.928,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 5.648,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 5.768,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.828,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.908,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.068,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 6.188,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 6.368,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 6.728,
+    "d": 0.2
+   },
+   {
+    "mot": "dirige",
+    "t": 6.928,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 7.268,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 7.428,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    191242
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.968,
+  "entendu": "Et celui qui s'est donné la mort, on prie pour lui aussi, comme pour les autres. Seulement, ce n'est pas le grand imam qui dirige cette prière."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Il vaut mieux que ceux qui sont près de cette personne aient fait le grand lavage, et que tout soit propre autour d'elle.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "vaut",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.958,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.118,
+    "d": 0.2
+   },
+   {
+    "mot": "près",
+    "t": 1.298,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.518,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 1.638,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 1.798,
+    "d": 0.2
+   },
+   {
+    "mot": "aient",
+    "t": 2.048,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.438,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.578,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 2.698,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage,",
+    "t": 2.878,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 4.038,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 4.178,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 4.338,
+    "d": 0.2
+   },
+   {
+    "mot": "propre",
+    "t": 4.558,
+    "d": 0.2
+   },
+   {
+    "mot": "autour",
+    "t": 4.878,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.138,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 5.358,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133400
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.558,
+  "entendu": "Il vaut mieux que ceux qui sont près de cette personne et fait le grand lavage et que tout soit propre autour d'elle."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Il y a des cas particuliers. Celui qui est tué au combat est enterré avec ses vêtements, sans lavage et sans prière.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.267,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "cas",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "particuliers.",
+    "t": 0.567,
+    "d": 0.2
+   },
+   {
+    "mot": "Celui",
+    "t": 1.747,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.047,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.187,
+    "d": 0.2
+   },
+   {
+    "mot": "tué",
+    "t": 2.307,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.667,
+    "d": 0.2
+   },
+   {
+    "mot": "combat",
+    "t": 2.807,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.127,
+    "d": 0.2
+   },
+   {
+    "mot": "enterré",
+    "t": 3.467,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.867,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 3.987,
+    "d": 0.2
+   },
+   {
+    "mot": "vêtements,",
+    "t": 4.187,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 4.587,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage",
+    "t": 4.947,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.467,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 5.567,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 5.687,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    150751
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.281,
+  "entendu": "Il y a des cas particuliers, celui qui est tué au combat est enterré avec ses vêtements sans lavage et sans prière."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Mais s'il n'y a personne d'autre, tu ne l'abandonnes pas : tu l'enterres.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.208,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.408,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.588,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.648,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 0.688,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.988,
+    "d": 0.2
+   },
+   {
+    "mot": "autre,",
+    "t": 1.248,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.828,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.988,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.128,
+    "d": 0.2
+   },
+   {
+    "mot": "abandonnes",
+    "t": 2.248,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.668,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.268,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.348,
+    "d": 0.2
+   },
+   {
+    "mot": "enterres.",
+    "t": 3.468,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    98250
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.094,
+  "entendu": "Mais s'il n'y a personne d'autre, tu ne l'abandonnes pas, tu l'enterres."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Certains savants permettent de lire la sourate trente-six à côté d'elle.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Certains",
+    "t": 0.578,
+    "d": 0.2
+   },
+   {
+    "mot": "savants",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "permettent",
+    "t": 1.378,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.818,
+    "d": 0.2
+   },
+   {
+    "mot": "lire",
+    "t": 1.938,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.138,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 2.358,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 2.608,
+    "d": 0.2
+   },
+   {
+    "mot": "six",
+    "t": 2.858,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.418,
+    "d": 0.2
+   },
+   {
+    "mot": "côté",
+    "t": 3.658,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.818,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 3.998,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103799
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.325,
+  "entendu": "Certains savants permettent de lire la sourate 36 à côté d'elle."
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Dans la leçon vingt-quatre, tu apprendras la prière pour le défunt.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.395,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre,",
+    "t": 0.895,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.735,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendras",
+    "t": 1.795,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.335,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.455,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.895,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.075,
+    "d": 0.2
+   },
+   {
+    "mot": "défunt.",
+    "t": 3.215,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89624
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.734,
+  "entendu": "Dans la leçon 24, tu apprendras la prière pour le défunt."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Mais pour l'imam Mâlik, ce n'était pas une habitude à suivre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.259,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.559,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.739,
+    "d": 0.2
+   },
+   {
+    "mot": "Mâlik,",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.219,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.299,
+    "d": 0.2
+   },
+   {
+    "mot": "était",
+    "t": 2.399,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.519,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.759,
+    "d": 0.2
+   },
+   {
+    "mot": "habitude",
+    "t": 2.959,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.399,
+    "d": 0.2
+   },
+   {
+    "mot": "suivre.",
+    "t": 3.559,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99325
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.139,
+  "entendu": "Mais pour l'Imam Malik, ce n'était pas une habitude à suivre."
  }
 ]

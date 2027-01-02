@@ -3734,5 +3734,930 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Un commerçant compte, chaque année, ce que valent ses marchandises. Il ajoute son argent, et il donne la zakat sur le tout.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "commerçant",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "compte,",
+    "t": 0.583,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 1.243,
+    "d": 0.2
+   },
+   {
+    "mot": "année,",
+    "t": 1.403,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.223,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.323,
+    "d": 0.2
+   },
+   {
+    "mot": "valent",
+    "t": 2.443,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.693,
+    "d": 0.2
+   },
+   {
+    "mot": "marchandises.",
+    "t": 2.823,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 4.223,
+    "d": 0.2
+   },
+   {
+    "mot": "ajoute",
+    "t": 4.483,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 4.763,
+    "d": 0.2
+   },
+   {
+    "mot": "argent,",
+    "t": 4.903,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.223,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.763,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 5.883,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 6.123,
+    "d": 0.2
+   },
+   {
+    "mot": "zakat",
+    "t": 6.373,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 6.723,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.883,
+    "d": 0.2
+   },
+   {
+    "mot": "tout.",
+    "t": 7.023,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    176226
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.343,
+  "entendu": "Un commerce en compte, chaque année, ce que valent ses marchandises. Il ajoute son argent et il donne la zacate sur le tout."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Il y a une autre condition : le temps.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.407,
+    "d": 0.2
+   },
+   {
+    "mot": "condition",
+    "t": 0.567,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.707,
+    "d": 0.2
+   },
+   {
+    "mot": "temps.",
+    "t": 1.987,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54888
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.287,
+  "entendu": "Il y a une autre condition, le temps."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Combien donner ? Le quart du dixième.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Combien",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "donner",
+    "t": 0.367,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "quart",
+    "t": 1.387,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.627,
+    "d": 0.2
+   },
+   {
+    "mot": "dixième.",
+    "t": 1.807,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56797
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.367,
+  "entendu": "Combien donner le quart du dixième ?"
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Un enfant a de l'argent à lui, un héritage par exemple ? On donne aussi la zakat sur cet argent.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.702,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.822,
+    "d": 0.2
+   },
+   {
+    "mot": "argent",
+    "t": 0.942,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.242,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 1.382,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "héritage",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.882,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple",
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 4.202,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 4.342,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 4.542,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.842,
+    "d": 0.2
+   },
+   {
+    "mot": "zakat",
+    "t": 5.092,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 5.422,
+    "d": 0.2
+   },
+   {
+    "mot": "cet",
+    "t": 5.562,
+    "d": 0.2
+   },
+   {
+    "mot": "argent.",
+    "t": 5.742,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    147899
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.162,
+  "entendu": "Un enfant a de l'argent à lui, un héritage par exemple, on donne aussi la zacquette sur cet argent."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Il y a un minimum : cinq charges. C'est une grande quantité, plusieurs centaines de kilos.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.287,
+    "d": 0.2
+   },
+   {
+    "mot": "minimum",
+    "t": 0.387,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq",
+    "t": 0.637,
+    "d": 0.2
+   },
+   {
+    "mot": "charges.",
+    "t": 1.467,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.287,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.507,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.587,
+    "d": 0.2
+   },
+   {
+    "mot": "grande",
+    "t": 2.747,
+    "d": 0.2
+   },
+   {
+    "mot": "quantité,",
+    "t": 2.967,
+    "d": 0.2
+   },
+   {
+    "mot": "plusieurs",
+    "t": 3.487,
+    "d": 0.2
+   },
+   {
+    "mot": "centaines",
+    "t": 3.767,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.307,
+    "d": 0.2
+   },
+   {
+    "mot": "kilos.",
+    "t": 4.447,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116334
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.847,
+  "entendu": "Il y a un minimum, 5 charges, c'est une grande quantité, plusieurs centaines de kilos."
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Dans la leçon vingt-neuf, nous verrons les troupeaux, et le don de la fin du Ramadan.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.215,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.395,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 0.645,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf,",
+    "t": 0.895,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.715,
+    "d": 0.2
+   },
+   {
+    "mot": "verrons",
+    "t": 1.795,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.155,
+    "d": 0.2
+   },
+   {
+    "mot": "troupeaux,",
+    "t": 2.295,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.815,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.315,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 3.435,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.655,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.795,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 3.915,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.155,
+    "d": 0.2
+   },
+   {
+    "mot": "Ramadan.",
+    "t": 4.295,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    117405
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.892,
+  "entendu": "Dans la leçon 29, nous verrons les troupeaux et le don de la fin du ramadan."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Celui qui tire de l'or ou de l'argent d'une mine donne un quarantième, le jour même.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.049,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.409,
+    "d": 0.2
+   },
+   {
+    "mot": "tire",
+    "t": 0.469,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.729,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.869,
+    "d": 0.2
+   },
+   {
+    "mot": "or",
+    "t": 1.069,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.209,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.369,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.429,
+    "d": 0.2
+   },
+   {
+    "mot": "argent",
+    "t": 1.509,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.729,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.889,
+    "d": 0.2
+   },
+   {
+    "mot": "mine",
+    "t": 1.949,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 2.249,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.749,
+    "d": 0.2
+   },
+   {
+    "mot": "quarantième,",
+    "t": 2.999,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.849,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 4.049,
+    "d": 0.2
+   },
+   {
+    "mot": "même.",
+    "t": 4.229,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111104
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.629,
+  "entendu": "Celui qui tire de l'or ou de l'argent d'une mine donne un 40e, le jour même."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Quatrième partie. Les objets ne comptent pas, sauf si l'on en fait commerce.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Les",
+    "t": 1.273,
+    "d": 0.2
+   },
+   {
+    "mot": "objets",
+    "t": 1.393,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.773,
+    "d": 0.2
+   },
+   {
+    "mot": "comptent",
+    "t": 1.893,
+    "d": 0.2
+   },
+   {
+    "mot": "pas,",
+    "t": 2.213,
+    "d": 0.2
+   },
+   {
+    "mot": "sauf",
+    "t": 2.913,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.333,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.473,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.573,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.613,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 3.753,
+    "d": 0.2
+   },
+   {
+    "mot": "commerce.",
+    "t": 3.913,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108320
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.513,
+  "entendu": "Quatrième partie. Les objets ne comptent pas, sauf si l'on en fait commerce."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Pour les récoltes, on n'attend pas un an. On donne le jour où l'on récolte.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "récoltes,",
+    "t": 0.309,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.949,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.009,
+    "d": 0.2
+   },
+   {
+    "mot": "attend",
+    "t": 1.129,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.249,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.429,
+    "d": 0.2
+   },
+   {
+    "mot": "an.",
+    "t": 1.669,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.189,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 2.349,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.549,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 2.709,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 2.969,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.169,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.229,
+    "d": 0.2
+   },
+   {
+    "mot": "récolte.",
+    "t": 3.269,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93327
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.889,
+  "entendu": "Pour les récoltes, on n'attend pas un an, on donne le jour où l'on récolte."
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Celui qui découvre un trésor très ancien donne un cinquième.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.401,
+    "d": 0.2
+   },
+   {
+    "mot": "découvre",
+    "t": 0.501,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.961,
+    "d": 0.2
+   },
+   {
+    "mot": "trésor",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 1.461,
+    "d": 0.2
+   },
+   {
+    "mot": "ancien",
+    "t": 1.681,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 2.181,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.381,
+    "d": 0.2
+   },
+   {
+    "mot": "cinquième.",
+    "t": 2.541,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76824
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.201,
+  "entendu": "Celui qui découvre un trésor très ancien donne un cinquième."
  }
 ]

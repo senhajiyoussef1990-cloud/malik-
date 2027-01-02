@@ -2891,5 +2891,254 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Cinquième partie. Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.102,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 1.302,
+    "d": 0.2
+   },
+   {
+    "mot": "vas",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.582,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 1.642,
+    "d": 0.2
+   },
+   {
+    "mot": "Ne",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
+    "mot": "mange",
+    "t": 2.552,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.642,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.802,
+    "d": 0.2
+   },
+   {
+    "mot": "ail,",
+    "t": 2.902,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.302,
+    "d": 0.2
+   },
+   {
+    "mot": "oignon",
+    "t": 3.552,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.722,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.842,
+    "d": 0.2
+   },
+   {
+    "mot": "poireau",
+    "t": 4.092,
+    "d": 0.2
+   },
+   {
+    "mot": "cru",
+    "t": 4.282,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 4.482,
+    "d": 0.2
+   },
+   {
+    "mot": "avant.",
+    "t": 4.682,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    123403
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.142,
+  "entendu": "Cinquième partie. Tu vas à la mosquée, ne manges pas d'ail, d'oignons ou de poire au cru juste avant."
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Ces deux phrases, tu peux les dire dès aujourd'hui.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ces",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.188,
+    "d": 0.2
+   },
+   {
+    "mot": "phrases,",
+    "t": 0.328,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.968,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 1.048,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.208,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.328,
+    "d": 0.2
+   },
+   {
+    "mot": "dès",
+    "t": 1.588,
+    "d": 0.2
+   },
+   {
+    "mot": "aujourd'",
+    "t": 1.808,
+    "d": 0.2
+   },
+   {
+    "mot": "hui.",
+    "t": 2.028,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57302
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.388,
+  "entendu": "Ces deux phrases, tu peux les dire dès aujourd'hui."
+ },
+ {
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Et quand le repas est fini ? On remercie Dieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.108,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.228,
+    "d": 0.2
+   },
+   {
+    "mot": "repas",
+    "t": 0.368,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.648,
+    "d": 0.2
+   },
+   {
+    "mot": "fini",
+    "t": 0.768,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.208,
+    "d": 0.2
+   },
+   {
+    "mot": "remercie",
+    "t": 2.308,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 2.868,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77950
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.248,
+  "entendu": "Et quand le repas est fini, on remercie Dieu."
  }
 ]

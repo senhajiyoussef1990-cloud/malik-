@@ -4222,5 +4222,1188 @@
   "liaisons_absentes": [],
   "duree": 5.813,
   "entendu": "Merci pour ton attention et prends soin de toi."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "S'il lui dit : tu es pour moi comme ma mère, il doit réparer, avant de l'approcher de nouveau. Il jeûne deux mois de suite, ou il nourrit soixante pauvres.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.152,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 0.392,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.012,
+    "d": 0.2
+   },
+   {
+    "mot": "es",
+    "t": 1.232,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.332,
+    "d": 0.2
+   },
+   {
+    "mot": "moi",
+    "t": 1.452,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.672,
+    "d": 0.2
+   },
+   {
+    "mot": "ma",
+    "t": 1.892,
+    "d": 0.2
+   },
+   {
+    "mot": "mère,",
+    "t": 2.112,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.932,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 3.012,
+    "d": 0.2
+   },
+   {
+    "mot": "réparer,",
+    "t": 3.192,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 4.232,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.452,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.632,
+    "d": 0.2
+   },
+   {
+    "mot": "approcher",
+    "t": 4.692,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.072,
+    "d": 0.2
+   },
+   {
+    "mot": "nouveau.",
+    "t": 5.172,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 6.172,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 6.372,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 6.712,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 6.892,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 7.072,
+    "d": 0.2
+   },
+   {
+    "mot": "suite,",
+    "t": 7.172,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 7.452,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 8.112,
+    "d": 0.2
+   },
+   {
+    "mot": "nourrit",
+    "t": 8.252,
+    "d": 0.2
+   },
+   {
+    "mot": "soixante",
+    "t": 8.572,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres.",
+    "t": 9.072,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    233195
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.716,
+  "entendu": "S'il lui dit, tu es pour moi comme ma mère, il doit réparer avant de l'approcher de nouveau, il jeune deux mois de suite où il nourrit soixante pauvres."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Voici une autre règle, que l'on connaît peu : celle du lait.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.394,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.554,
+    "d": 0.2
+   },
+   {
+    "mot": "règle,",
+    "t": 0.734,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.194,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.634,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.735,
+    "d": 0.2
+   },
+   {
+    "mot": "connaît",
+    "t": 1.795,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 2.194,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 2.854,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.114,
+    "d": 0.2
+   },
+   {
+    "mot": "lait.",
+    "t": 3.334,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89148
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.715,
+  "entendu": "Voici une autre règle que l'on connaît peu, celle du lait."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pendant ce délai, la femme n'est pas mise à la rue.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pendant",
+    "t": 0.004,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "délai,",
+    "t": 0.424,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.984,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 1.084,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.344,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.464,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.584,
+    "d": 0.2
+   },
+   {
+    "mot": "mise",
+    "t": 1.744,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.964,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.124,
+    "d": 0.2
+   },
+   {
+    "mot": "rue.",
+    "t": 2.204,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    59626
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.484,
+  "entendu": "Pendant ce délai, la femme n'est pas mise à la rue."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Aujourd'hui, c'est un juge qui s'en occupe.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.69,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.95,
+    "d": 0.2
+   },
+   {
+    "mot": "juge",
+    "t": 1.11,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.41,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.53,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 1.67,
+    "d": 0.2
+   },
+   {
+    "mot": "occupe.",
+    "t": 1.71,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    55034
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.293,
+  "entendu": "Aujourd'hui, c'est un juge qui s'en occupe."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Un mari ne joue pas avec sa femme.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 0.133,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.393,
+    "d": 0.2
+   },
+   {
+    "mot": "joue",
+    "t": 0.593,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.733,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.933,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.093,
+    "d": 0.2
+   },
+   {
+    "mot": "femme.",
+    "t": 1.293,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    44309
+   ]
+  ],
+  "liaisons_absentes": [
+   "pas‿avec"
+  ],
+  "duree": 1.846,
+  "entendu": "un mari ne joue pas avec sa femme."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Le mari a disparu ? On le cherche pendant quatre ans. Puis elle fait le deuil, et elle peut se remarier.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.365,
+    "d": 0.2
+   },
+   {
+    "mot": "disparu",
+    "t": 0.525,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.825,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.925,
+    "d": 0.2
+   },
+   {
+    "mot": "cherche",
+    "t": 2.065,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 2.305,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 2.625,
+    "d": 0.2
+   },
+   {
+    "mot": "ans.",
+    "t": 3.005,
+    "d": 0.2
+   },
+   {
+    "mot": "Puis",
+    "t": 3.885,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 4.165,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.425,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.625,
+    "d": 0.2
+   },
+   {
+    "mot": "deuil,",
+    "t": 4.765,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.185,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 5.785,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 5.905,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 6.105,
+    "d": 0.2
+   },
+   {
+    "mot": "remarier.",
+    "t": 6.285,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    164290
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.845,
+  "entendu": "Le mari a disparu, on le cherche pendant 4 ans, puis elle fait le deuil et elle peut se remarier."
+ },
+ {
+  "id": "t17p3",
+  "scene": 17,
+  "texte": "Dans la leçon trente-six, nous irons au marché, pour apprendre à vendre et à acheter avec honnêteté.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.184,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.384,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 0.634,
+    "d": 0.2
+   },
+   {
+    "mot": "six,",
+    "t": 0.884,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.944,
+    "d": 0.2
+   },
+   {
+    "mot": "irons",
+    "t": 2.084,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.484,
+    "d": 0.2
+   },
+   {
+    "mot": "marché,",
+    "t": 2.624,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.064,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre",
+    "t": 3.724,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.124,
+    "d": 0.2
+   },
+   {
+    "mot": "vendre",
+    "t": 4.284,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.824,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.964,
+    "d": 0.2
+   },
+   {
+    "mot": "acheter",
+    "t": 5.064,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 5.384,
+    "d": 0.2
+   },
+   {
+    "mot": "honnêteté.",
+    "t": 5.564,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153037
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.377,
+  "entendu": "Dans la leçon 36, nous irons au marché pour apprendre à vendre et à acheter avec honnêteté."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "S'il jure de ne plus l'approcher, il a quatre mois pour revenir vers elle. Sinon, on les sépare.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "jure",
+    "t": 0.246,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.586,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.706,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.806,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.986,
+    "d": 0.2
+   },
+   {
+    "mot": "approcher,",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.046,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.066,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 2.166,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 2.426,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.706,
+    "d": 0.2
+   },
+   {
+    "mot": "revenir",
+    "t": 2.926,
+    "d": 0.2
+   },
+   {
+    "mot": "vers",
+    "t": 3.306,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 3.486,
+    "d": 0.2
+   },
+   {
+    "mot": "Sinon,",
+    "t": 4.386,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 5.166,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.246,
+    "d": 0.2
+   },
+   {
+    "mot": "sépare.",
+    "t": 5.346,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    142820
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.951,
+  "entendu": "S'il jure de ne plus l'approcher, il a quatre mois pour revenir vers elle. Sinon, on les sépare."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Quatrième partie. Après la séparation, la femme attend un certain temps avant de se remarier.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.034,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "Après",
+    "t": 1.894,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.134,
+    "d": 0.2
+   },
+   {
+    "mot": "séparation,",
+    "t": 2.294,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.374,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.454,
+    "d": 0.2
+   },
+   {
+    "mot": "attend",
+    "t": 3.654,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.934,
+    "d": 0.2
+   },
+   {
+    "mot": "certain",
+    "t": 4.134,
+    "d": 0.2
+   },
+   {
+    "mot": "temps",
+    "t": 4.334,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 4.674,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.854,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 5.034,
+    "d": 0.2
+   },
+   {
+    "mot": "remarier.",
+    "t": 5.194,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138734
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.781,
+  "entendu": "Quatrième partie. Après la séparation, la femme attend un certain temps avant de se remarier."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Ils se séparent avant d'avoir vécu ensemble ? La femme garde la moitié du don du mariage.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ils",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "séparent",
+    "t": 0.388,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.918,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "vécu",
+    "t": 1.178,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 1.898,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 2.618,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 2.898,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.218,
+    "d": 0.2
+   },
+   {
+    "mot": "moitié",
+    "t": 3.438,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.838,
+    "d": 0.2
+   },
+   {
+    "mot": "don",
+    "t": 3.998,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 4.158,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage.",
+    "t": 4.298,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118042
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.918,
+  "entendu": "Il se sépare avant d'avoir vécu ensemble la femme garde la moitié du don du mariage."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Et il est beau que le mari lui fasse un cadeau, pour se quitter avec respect.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.15,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.27,
+    "d": 0.2
+   },
+   {
+    "mot": "beau",
+    "t": 0.37,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.53,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 0.79,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.01,
+    "d": 0.2
+   },
+   {
+    "mot": "fasse",
+    "t": 1.17,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.43,
+    "d": 0.2
+   },
+   {
+    "mot": "cadeau,",
+    "t": 1.53,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.45,
+    "d": 0.2
+   },
+   {
+    "mot": "quitter",
+    "t": 2.63,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.91,
+    "d": 0.2
+   },
+   {
+    "mot": "respect.",
+    "t": 3.09,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87591
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.65,
+  "entendu": "Et il est beau que le mari lui fasse un cadeau pour se quitter avec respect."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Il existe donc une bonne manière de faire. On la suit pas à pas.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "existe",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "donc",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.678,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne",
+    "t": 0.898,
+    "d": 0.2
+   },
+   {
+    "mot": "manière",
+    "t": 1.078,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.418,
+    "d": 0.2
+   },
+   {
+    "mot": "faire.",
+    "t": 1.578,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.338,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.478,
+    "d": 0.2
+   },
+   {
+    "mot": "suit",
+    "t": 2.598,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.798,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.018,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 3.178,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83479
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.478,
+  "entendu": "Il existe donc une bonne manière de faire, on la suit pas à pas."
  }
 ]
