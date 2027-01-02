@@ -38,8 +38,8 @@ tb(3, "Quand on éternue", C % 135, [
  ("يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ.", 1.2),
  "Que Dieu vous guide, et qu'Il améliore votre vie."]),
 tb(4, "Les jeux", C % "135-136", [
- pt(0, "Permis : la course de chevaux, le tir à l'arc"),
- cit(1, "وَلَا يَجُوزُ اللَّعِبُ بِالنَّرْدِ وَلَا بِالشِّطْرَنْجِ", "wa lâ yajoûzou l-la‘ibou bi-n-nardi wa lâ bi-ch-chitranj", "« Ni le jeu de nard, ni le jeu d'échecs ne sont licites »")], [
+ cit(0, "وَلَا يَجُوزُ اللَّعِبُ بِالنَّرْدِ وَلَا بِالشِّطْرَنْجِ", "wa lâ yajoûzou l-la‘ibou bi-n-nardi wa lâ bi-ch-chitranj", "« Ni le jeu de nard, ni le jeu d'échecs ne sont licites »"),
+ pt(2, "Permis : la course de chevaux, le tir à l'arc")], [
  "Quatrième partie. Peut-on jouer ? Dans l'école malikite, les jeux de dés et les échecs ne sont pas permis.",
  "Un autre avis permet les échecs, sans argent, et sans oublier la prière.",
  "Mais on a le droit de s'amuser ! Les courses de chevaux et le tir à l'arc, par exemple, sont permis."]),

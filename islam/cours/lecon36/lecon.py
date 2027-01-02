@@ -23,7 +23,7 @@ tb(2, "Le mot à retenir", "Mot tiré du livre, رِسَالَة, chapitre 34, p
  ("Répète : الرِّبَا.", 3.0)]),
 tb(2, 'De la main à la main', "رِسَالَة, chapitre 34, p. 87. " + B, [
  pt(0, "« de l'or contre de l'or qu'à condition que les deux valeurs soient exactement semblables et que la transaction soit faite de la main à la main »"),
- pt(2, '« Quiconque achète des aliments ne peut les vendre avant »')], [
+ pt(2, "« Quiconque achète des aliments ne peut les vendre avant d'en avoir pris livraison »")], [
  "Il y a une autre usure. Tu échanges de l'or contre de l'or ? Le même poids, et tout de suite, de la main à la main.",
  "C'est pareil pour le blé contre du blé, ou les dattes contre des dattes.",
  "Et si tu achètes de la nourriture pour la revendre, attends de l'avoir reçue."]),

@@ -41,8 +41,8 @@ tb(4, "Quand tu as peur", C % 132, [
  (K + ".", 1.2),
  "Je me réfugie dans les paroles parfaites de Dieu, contre le mal de ce qu'Il a créé.",
  ("Écoute encore, et répète : " + K + ".", 7.0)]),
-tb(4, 'En rentrant chez toi', "رِسَالَة, chapitre 43, p. 133. " + B, [
- pt(1, 'مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ'),
+tb(4, "En rentrant chez toi", C % 133, [
+ cit(1, "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ", "mâ châ’a Llâh, lâ qouwwata illâ bi-Llâh", "« Que la volonté de Dieu soit faite ! »"),
  pt(1, "« Il n'y a de puissance qu'en Dieu »")], [
  "Tu rentres chez toi ? Tu dis : ce que Dieu veut arrive, il n'y a de force qu'avec Lui.",
  "La phrase arabe est à l'écran."]),
