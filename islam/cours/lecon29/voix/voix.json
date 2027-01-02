@@ -93,7 +93,7 @@
  {
   "id": "t01p0",
   "scene": 1,
-  "texte": "Un champ de blé, un troupeau de moutons : ce sont aussi des cadeaux de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part.",
+  "texte": "Un troupeau de moutons, c'est aussi un cadeau de اللَّه, سُبْحَانَهُ وَتَعَالَى. On en donne donc une part.",
   "silence": 0.6,
   "mots": [
    {
@@ -102,113 +102,93 @@
     "d": 0.2
    },
    {
-    "mot": "champ",
+    "mot": "troupeau",
     "t": 0.181,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 0.401,
+    "t": 0.641,
     "d": 0.2
    },
    {
-    "mot": "blé,",
-    "t": 0.521,
+    "mot": "moutons,",
+    "t": 0.891,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 1.301,
+    "mot": "c'",
+    "t": 1.461,
     "d": 0.2
    },
    {
-    "mot": "troupeau",
-    "t": 1.381,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.801,
-    "d": 0.2
-   },
-   {
-    "mot": "moutons",
-    "t": 2.051,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.301,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 2.821,
+    "mot": "est",
+    "t": 1.521,
     "d": 0.2
    },
    {
     "mot": "aussi",
-    "t": 3.021,
+    "t": 1.581,
     "d": 0.2
    },
    {
-    "mot": "des",
-    "t": 3.321,
+    "mot": "un",
+    "t": 1.861,
     "d": 0.2
    },
    {
-    "mot": "cadeaux",
-    "t": 3.461,
+    "mot": "cadeau",
+    "t": 2.001,
     "d": 0.2
    },
    {
     "mot": "de",
-    "t": 3.711,
+    "t": 2.251,
     "d": 0.2
    },
    {
     "mot": "اللَّه",
-    "t": 4.05,
+    "t": 2.871,
     "d": 0.2
    },
    {
     "mot": "سُبْحَانَهُ",
-    "t": 4.603,
+    "t": 3.423,
     "d": 0.2
    },
    {
     "mot": "وَتَعَالَى",
-    "t": 5.416,
+    "t": 4.24,
     "d": 0.2
    },
    {
     "mot": "On",
-    "t": 6.53,
+    "t": 5.356,
     "d": 0.2
    },
    {
     "mot": "en",
-    "t": 6.691,
+    "t": 5.517,
     "d": 0.2
    },
    {
     "mot": "donne",
-    "t": 6.811,
+    "t": 5.637,
     "d": 0.2
    },
    {
     "mot": "donc",
-    "t": 7.091,
+    "t": 5.917,
     "d": 0.2
    },
    {
     "mot": "une",
-    "t": 7.451,
+    "t": 6.277,
     "d": 0.2
    },
    {
     "mot": "part.",
-    "t": 7.811,
+    "t": 6.637,
     "d": 0.2
    }
   ],
@@ -216,27 +196,27 @@
    [
     false,
     0,
-    96008
+    67701
    ],
    [
     true,
-    97208,
-    109266
+    68901,
+    80959
    ],
    [
     true,
-    110466,
-    149511
+    82159,
+    121340
    ],
    [
     false,
-    156711,
-    198495
+    128540,
+    170324
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 8.271,
-  "entendu": "Un champ de blé, un troupeau de mouton, ce sont aussi des cadeaux d'œufs. Allah subhanahu wa ta'al. On en donne donc une part."
+  "duree": 7.097,
+  "entendu": "Un troupeau de mouton, c'est aussi un cadeau d'œuf. Allah subhanahu wa ta'al. On en donne donc une part."
  },
  {
   "id": "t01p1",
